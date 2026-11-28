@@ -117,12 +117,14 @@
   },
   {
    "jour": "2026-11-28",
-   "le": "2026-11-28T16:07:51.366Z",
+   "le": "2026-11-28T17:13:40.489Z",
    "ok": [
-    "pret-2026-11-28-reel-samedi : pas encore publié (repris au prochain passage)",
     "story soirees : 3 image(s) en ligne"
    ],
-   "problemes": []
+   "problemes": [
+    "pret-2026-11-28-reel-samedi (https://www.instagram.com/reel/DgSwuP9BaeM/) : attendu une image, Instagram dit VIDEO",
+    "story repost : 1 image(s) pas publiée(s)"
+   ]
   }
  ]
 }
