@@ -7698,7 +7698,8 @@
  },
  "v2|680052a0abcd": {
   "ok": false,
-  "le": "2026-11-24T13:17:26.184Z",
+  "vide": true,
+  "le": "2026-11-28T21:12:42.523Z",
   "nom": "Reading hour (Nice)",
   "lu": {
    "titre": "",
@@ -9391,6 +9392,22 @@
    "vibes",
    "marcus",
    "davidson"
+  ]
+ },
+ "v2|e0089755e9bf": {
+  "ok": true,
+  "le": "2026-11-28T21:12:40.158Z",
+  "nom": "Aperitivo Night",
+  "lu": {
+   "titre": "APERITIVO NIGHT",
+   "dates": [
+    "2026-11-28"
+   ],
+   "artistes": [],
+   "lieu": "PaneOlio Nizza. Bd Jean Jaurès"
+  },
+  "commun": [
+   "aperitivo"
   ]
  }
 }
