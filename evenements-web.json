@@ -7,32 +7,6 @@
   "evenements": [
     {
       "source": "web",
-      "source_site": "instagram",
-      "name": "Groovz Night",
-      "start": "2026-11-28T16:00:00.000Z",
-      "venue": "Groovz",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgQGJ7QCK4A/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/929128460_18108827945371948_1843287625975633660_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6gjEgpPEqcAQ7kNvwGU1Bgh&_nc_oc=AdqljyWJv0Wu61Lo0lS-E5FdoGsrKqR_IQV4eH1js9PZcKQxAPPIefvCVyB1AvhJCT4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BdT7viXhCG_-LWf6ADK9sA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUjIAUblUUA7OSQ9QYgez1lHE9ybPHN8mVH5SIoj0knAA&oe=6B10B642",
-      "price": null,
-      "tags": [
-        "house",
-        "techno",
-        "electro"
-      ],
-      "description": "Groovz, club à Cannes, ouvre ses portes du mardi au samedi de 17h à 2h30. L’ambiance est décontractée, avec du house, techno et électro. Le lieu propose un espace intérieur cosy et une terrasse extérieure, idéal pour se retrouver entre amis. Pas de dress code, l’entrée est libre, mais les soirées peuvent être très fréquentées, surtout les week‑ends. Le club est connu pour ses soirées conviviales et son atmosphère détendue.",
-      "public_cible": 0.7,
-      "confiance": 0.8,
-      "buzz": 0.5,
-      "buzz_raison": "Club établi, fréquenté par les jeunes de la Côte d’Azur, soirées régulières.",
-      "accroche": "Un soir où la musique et la convivialité se rencontrent à Groovz, Cannes.",
-      "instagram": [
-        "groovzcannes"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "shotgun.live",
       "name": "Roller Disco - Gratuit @ Frigo 16",
       "start": "2026-12-18T17:00:00.000Z",
@@ -5355,6 +5329,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-11-28T21:12:22.706Z",
+  "maj_instagram": "2026-11-28T22:12:37.454Z",
   "echec_web": "2026-11-28T16:12:49.212Z"
 }
