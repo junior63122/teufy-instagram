@@ -5051,14 +5051,18 @@
       "url": "https://www.instagram.com/reel/DgIS-3ZtP2x/",
       "image": "",
       "price": null,
-      "tags": [],
+      "tags": [
+        "Créatif",
+        "Art"
+      ],
       "description": "",
       "public_cible": 0.6,
       "confiance": 0.8,
       "accroche": "Atelier aquarelle le 1er déc. à Goya Nice – créez vos cartes de vœux.",
       "instagram": [
         "lesaperosartistiques"
-      ]
+      ],
+      "offres": []
     },
     {
       "source": "web",
