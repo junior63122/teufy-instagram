@@ -4,11 +4,12 @@
  "total": {
   "anthropic": 32,
   "gemini": 284,
-  "groq": 1675,
-  "tavily": 133
+  "groq": 1693,
+  "tavily": 139
  },
  "aujourdhui": {
-  "groq": 85
+  "groq": 103,
+  "tavily": 6
  },
  "euros_jour": 0.12,
  "euros_mois": 9.524,

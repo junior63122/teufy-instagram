@@ -477,27 +477,45 @@
  },
  "site/partenaires/042.png": {
   "lu": true,
-  "nom": "Les French Nights"
+  "nom": "Les French Nights",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/043.png": {
   "lu": true,
-  "nom": "Vilprod Agency"
+  "nom": "Vilprod Agency",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/044.png": {
   "lu": true,
-  "nom": "Hype Type"
+  "nom": "Hype Type",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/045.png": {
   "lu": true,
-  "nom": "Lou Castelet"
+  "nom": "Lou Castelet",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/046.png": {
   "lu": true,
-  "nom": "Naï B'Event"
+  "nom": "Naï B'Event",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/047.png": {
   "lu": true,
-  "nom": "O'Sullivans Mandelieu"
+  "nom": "O'Sullivans Mandelieu",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/048.png": {
   "lu": true,
@@ -505,59 +523,109 @@
  },
  "site/partenaires/049.png": {
   "lu": true,
-  "nom": "Le Swing"
+  "nom": "Le Swing",
+  "fiche": {
+   "categorie": "bar",
+   "ville": "Nice",
+   "adresse": "10 Rue Defly, 06000 Nice",
+   "instagram": "le.swingnice",
+   "site": "",
+   "description": "Bar cabaret gay‑friendly proposant cocktails, karaoké, drag‑shows et animations nocturnes.",
+   "date": true,
+   "date_raison": "Ambiance intimiste et musicale propice à un rendez‑vous à deux.",
+   "prix": "€€"
+  }
  },
  "site/partenaires/050.png": {
   "lu": true,
-  "nom": "Panda Events"
+  "nom": "Panda Events",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/051.png": {
   "lu": true,
-  "nom": "FRIGO 16"
+  "nom": "FRIGO 16",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/052.png": {
   "lu": true,
-  "nom": "Festival Couleurs Urbaines"
+  "nom": "Festival Couleurs Urbaines",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/053.png": {
   "lu": true,
-  "nom": "AZUR & BOAT LOCATION"
+  "nom": "AZUR & BOAT LOCATION",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/054.png": {
   "lu": true,
-  "nom": "SPE - Summer Party Events"
+  "nom": "SPE - Summer Party Events",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/055.png": {
   "lu": true,
-  "nom": "Day to Night Marseille"
+  "nom": "Day to Night Marseille",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/056.png": {
   "lu": true,
-  "nom": "Le Beer Truck Le Baràthym"
+  "nom": "Le Beer Truck Le Baràthym",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/057.png": {
   "lu": true,
-  "nom": "La Star C'est Toi"
+  "nom": "La Star C'est Toi",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/058.png": {
   "lu": true,
-  "nom": "DP Events Production"
+  "nom": "DP Events Production",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/059.png": {
   "lu": true,
-  "nom": "Barrio Chicago"
+  "nom": "Barrio Chicago",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/060.png": {
   "lu": true,
-  "nom": "Le Pointu de la Cale Sèche"
+  "nom": "Le Pointu de la Cale Sèche",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/061.png": {
   "lu": true,
-  "nom": "Art & Drink"
+  "nom": "Art & Drink",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/062.png": {
   "lu": true,
-  "nom": "Fiesta Beach Club"
+  "nom": "Fiesta Beach Club",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/063.png": {
   "lu": true,
@@ -565,7 +633,10 @@
  },
  "site/partenaires/064.png": {
   "lu": true,
-  "nom": "89"
+  "nom": "89",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/065.png": {
   "lu": true,
@@ -577,7 +648,10 @@
  },
  "site/partenaires/067.png": {
   "lu": true,
-  "nom": "Soweto Lesprit"
+  "nom": "Soweto Lesprit",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/068.png": {
   "lu": true,

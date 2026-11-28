@@ -36,7 +36,8 @@
  "la suite restaurant festif|vallauris": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-22T22:14:51.290Z"
+  "le": "2026-11-22T22:14:51.290Z",
+  "ia": true
  },
  "le barathym|toulon": {
   "lat": 43.1221,
@@ -75,7 +76,8 @@
  "so blue hotel restaurant|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:33.427Z"
+  "le": "2026-11-24T07:23:33.427Z",
+  "ia": true
  },
  "le calypso - frejus plage|frejus": {
   "lat": 43.38772,
@@ -128,7 +130,8 @@
  "switch club|roquebrune-sur-argens": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-22T22:14:46.680Z"
+  "le": "2026-11-22T22:14:46.680Z",
+  "ia": true
  },
  "skyfall cannes x kingdom|cannes": {
   "introuvable": true,
@@ -172,7 +175,8 @@
  "le green musik|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-22T22:46:11.182Z"
+  "le": "2026-11-22T22:46:11.182Z",
+  "ia": true
  },
  "le 109 / frigo 16|nice": {
   "lat": 43.7196,
@@ -817,13 +821,15 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-11-17T00:17:16.147Z",
-  "adr": true
+  "adr": true,
+  "ia": true
  },
  "alt f4|nice": {
   "introuvable": true,
   "v": 2,
   "le": "2026-11-17T00:17:21.157Z",
-  "adr": true
+  "adr": true,
+  "ia": true
  },
  "la cave parallele|cagnes-sur-mer": {
   "introuvable": true,
@@ -1400,7 +1406,8 @@
  "le chaperon rouge|marseille": {
   "lat": 44.36176,
   "lng": 6.60495,
-  "le": "2026-11-20T12:48:39.009Z"
+  "le": "2026-11-20T12:48:39.009Z",
+  "ia": true
  },
  "panama|nice": {
   "lat": 43.70046,
@@ -1800,7 +1807,8 @@
  "la cale seche, toulon|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:22:28.386Z"
+  "le": "2026-11-24T07:22:28.386Z",
+  "ia": true
  },
  "opera garnier de monte-carlo|monaco": {
   "introuvable": true,
@@ -1840,17 +1848,20 @@
  "playa chica & glass club cannes|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:22:55.622Z"
+  "le": "2026-11-24T07:22:55.622Z",
+  "ia": true
  },
  "le live (zenith toulon)|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:00.056Z"
+  "le": "2026-11-24T07:23:00.056Z",
+  "ia": true
  },
  "le factory la farlede|la farlede": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:04.190Z"
+  "le": "2026-11-24T07:23:04.190Z",
+  "ia": true
  },
  "jardin albert 1er|nice": {
   "lat": 43.69649,
@@ -1860,12 +1871,14 @@
  "skyfall cannes|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:07.343Z"
+  "le": "2026-11-24T07:23:07.343Z",
+  "ia": true
  },
  "playa chica|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:10.153Z"
+  "le": "2026-11-24T07:23:10.153Z",
+  "ia": true
  },
  "esterel arena|saint-raphael": {
   "lat": 43.43457,
@@ -1875,12 +1888,14 @@
  "altherax music|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:14.310Z"
+  "le": "2026-11-24T07:23:14.310Z",
+  "ia": true
  },
  "sky club / sky beach – casino de beaulieu|beaulieu-sur-mer": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:20.338Z"
+  "le": "2026-11-24T07:23:20.338Z",
+  "ia": true
  },
  "casino de beaulieu|beaulieu-sur-mer": {
   "lat": 43.70401,
@@ -1895,7 +1910,8 @@
  "espace indigo - grimaldi forum monaco|monaco": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:27.523Z"
+  "le": "2026-11-24T07:23:27.523Z",
+  "ia": true
  },
  "the boiler r***|la valette-du-var": {
   "introuvable": true,
@@ -1920,17 +1936,20 @@
  "salons vip est – stade allianz riviera|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:46.055Z"
+  "le": "2026-11-24T07:23:46.055Z",
+  "ia": true
  },
  "hyatt regency palais de la mediterranee|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:50.255Z"
+  "le": "2026-11-24T07:23:50.255Z",
+  "ia": true
  },
  "arev saint-tropez|saint-tropez": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:23:51.643Z"
+  "le": "2026-11-24T07:23:51.643Z",
+  "ia": true
  },
  "jimmy'z monte-carlo|monaco": {
   "lat": 43.74704,
@@ -1945,7 +1964,8 @@
  "baie de cannes & plages de la croisette|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-24T07:44:32.141Z"
+  "le": "2026-11-24T07:44:32.141Z",
+  "ia": true
  },
  "zenith de toulon|toulon": {
   "lat": 43.12856,
@@ -2090,7 +2110,8 @@
  "monte carlo bay resort & hotel|monaco": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-27T09:17:42.707Z"
+  "le": "2026-11-27T09:17:42.707Z",
+  "ia": true
  },
  "le bar a thym – 32 bd dr cuneo|toulon": {
   "lat": 43.10786,
@@ -2130,6 +2151,7 @@
  "the saloon|tourrettes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-28T15:18:39.940Z"
+  "le": "2026-11-28T15:18:39.940Z",
+  "ia": true
  }
 }
