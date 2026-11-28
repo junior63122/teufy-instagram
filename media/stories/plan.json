@@ -1,14 +1,22 @@
 {
-  "jour": "2026-11-27",
+  "jour": "2026-11-28",
   "plan": [
     {
-      "type": "coeur",
+      "type": "soirees",
       "cles": [
-        "c-Ref Session #18 Acid Pauli @ Frigo 16"
+        "Do You Like... Tekno ? @ Frigo16 - Le 109",
+        "The Show by Club Sonore x Maraka",
+        "Le Mas d'Hiver : Soirée Culture 80"
       ],
       "frames": [
         {
-          "image": "2026-11-27-coeur.jpg"
+          "image": "2026-11-28-soirees-0.jpg"
+        },
+        {
+          "image": "2026-11-28-soirees-1.jpg"
+        },
+        {
+          "image": "2026-11-28-soirees-2.jpg"
         }
       ]
     }
