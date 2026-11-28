@@ -2,21 +2,14 @@
   "jour": "2026-11-28",
   "plan": [
     {
-      "type": "soirees",
+      "type": "repost",
       "cles": [
-        "Do You Like... Tekno ? @ Frigo16 - Le 109",
-        "The Show by Club Sonore x Maraka",
-        "Le Mas d'Hiver : Soirée Culture 80"
+        "r-18506192326103484"
       ],
       "frames": [
         {
-          "image": "2026-11-28-soirees-0.jpg"
-        },
-        {
-          "image": "2026-11-28-soirees-1.jpg"
-        },
-        {
-          "image": "2026-11-28-soirees-2.jpg"
+          "video": "2026-11-28-repost.mp4",
+          "local": true
         }
       ]
     }
