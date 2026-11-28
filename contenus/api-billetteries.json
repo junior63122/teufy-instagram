@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T13:38:03.456Z",
+ "maj": "2026-11-28T20:12:19.064Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -227,22 +227,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
-   "start": "2026-12-04T18:00:00.000Z",
-   "end": "2026-12-04T20:30:00.000Z",
-   "venue": "Kyriad Montpellier Centre-Antigone",
-   "city": "Montpellier",
-   "address": "890 Avenue Jean Mermoz, 34000 Montpellier",
-   "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197858500%2F3012762233479%2F1%2Foriginal.20261112-170359?auto=format%2Ccompress&q=75&sharp=10&s=3e6ae91ff0cdfc7d8b5e8d20169bff5f",
-   "price": 0,
-   "tags": [],
-   "description": "A Christmas night in person for students and beginners.",
-   "popularite": null,
-   "pays": "FR"
-  },
-  {
-   "source": "eventbrite",
    "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
    "start": "2026-12-04T20:00:00.000Z",
    "end": "2026-12-05T01:00:00.000Z",
@@ -366,6 +350,22 @@
    "price": 27.84,
    "tags": [],
    "description": "Concert de Noël à Nice avec Musicâme France : vivez un moment musical magique entre grands classiques et mélodies de Noël.",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
+   "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
+   "start": "2026-12-18T18:00:00.000Z",
+   "end": "2026-12-18T20:00:00.000Z",
+   "venue": "Kyriad Montpellier Centre-Antigone",
+   "city": "Montpellier",
+   "address": "890 Avenue Jean Mermoz, 34000 Montpellier",
+   "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197858500%2F3012762233479%2F1%2Foriginal.20261112-170359?auto=format%2Ccompress&q=75&sharp=10&s=3e6ae91ff0cdfc7d8b5e8d20169bff5f",
+   "price": 0,
+   "tags": [],
+   "description": "A Christmas night in person for students and beginners.",
    "popularite": null,
    "pays": "FR"
   },
