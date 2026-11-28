@@ -2,14 +2,13 @@
   "jour": "2026-11-28",
   "plan": [
     {
-      "type": "repost",
+      "type": "question",
       "cles": [
-        "r-18082878002394130"
+        "q-faim-antibes"
       ],
       "frames": [
         {
-          "video": "2026-11-28-repost.mp4",
-          "local": true
+          "image": "2026-11-28-question.jpg"
         }
       ]
     }
