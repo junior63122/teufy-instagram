@@ -342,7 +342,7 @@ async function controlerPage(p, nom, u) {
     await p.goto(B + 'ce-soir/', { waitUntil: 'load' }); await p.waitForTimeout(600);
     if (await p.locator('.voir-fermes').isVisible().catch(() => false)) {
       await p.locator('.voir-fermes').scrollIntoViewIfNeeded(); await p.locator('.voir-fermes').click(); await p.waitForTimeout(900);
-      const f = await p.evaluate(() => { const sec = document.querySelector('.lieux-fermes'); if (!sec) return null; const v = [...sec.querySelectorAll('.fiche-lieu')].filter((x) => x.offsetParent); const r = sec.getBoundingClientRect(); return { n: v.length, autres: v.filter((x) => x.dataset.statut !== 'ferme').length, enVue: r.top < innerHeight && r.bottom > 0 }; });
+      const f = await p.evaluate(() => { const sec = document.querySelector('.lieux-fermes'); if (!sec) return null; const v = [...sec.querySelectorAll('.fiche-lieu')].filter((x) => x.offsetParent); const r = sec.getBoundingClientRect(); return { n: v.length, autres: v.filter((x) => !['ferme', 'inconnu'].includes(x.dataset.statut)).length /* 23/11 : « Horaires non confirmés » est replié avec les fermés */, enVue: r.top < innerHeight && r.bottom > 0 }; });
       ok(f && f.n > 0 && f.autres === 0 && f.enVue, `${nom} : « Voir les lieux fermés » n'affiche pas les lieux fermés à l'écran (${JSON.stringify(f)})`);
     }
     // « Voir les N autres lieux » : affiche exactement N lieux de plus.
