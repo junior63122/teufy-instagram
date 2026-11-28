@@ -381,27 +381,45 @@
  },
  "site/partenaires/029.png": {
   "lu": true,
-  "nom": "La Cale Sèche"
+  "nom": "La Cale Sèche",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/030.png": {
   "lu": true,
-  "nom": "Louis Albert"
+  "nom": "Louis Albert",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/031.png": {
   "lu": true,
-  "nom": "Fraté"
+  "nom": "Fraté",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/032.png": {
   "lu": true,
-  "nom": "MY SAFE CUP"
+  "nom": "MY SAFE CUP",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/033.png": {
   "lu": true,
-  "nom": "EVENJOY"
+  "nom": "EVENJOY",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/034.png": {
   "lu": true,
-  "nom": "Soon Event"
+  "nom": "Soon Event",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/035.png": {
   "lu": true,
@@ -409,27 +427,53 @@
  },
  "site/partenaires/036.png": {
   "lu": true,
-  "nom": "MAAT CLUB"
+  "nom": "MAAT CLUB",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/037.png": {
   "lu": true,
-  "nom": "Makao"
+  "nom": "Makao",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/038.png": {
   "lu": true,
-  "nom": "R&F Festival"
+  "nom": "R&F Festival",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/039.png": {
   "lu": true,
-  "nom": "Magnolia Café"
+  "nom": "Magnolia Café",
+  "fiche": {
+   "categorie": "restaurant",
+   "ville": "Toulouse",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Magnolia Café est un restaurant enregistré à Toulouse, France.",
+   "date": true,
+   "date_raison": "Un restaurant convient généralement à un rendez‑vous à deux.",
+   "prix": ""
+  }
  },
  "site/partenaires/040.png": {
   "lu": true,
-  "nom": "Place de l'Équerre"
+  "nom": "Place de l'Équerre",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/041.png": {
   "lu": true,
-  "nom": "Balancia Bar"
+  "nom": "Balancia Bar",
+  "fiche": {
+   "inconnu": true
+  }
  },
  "site/partenaires/042.png": {
   "lu": true,

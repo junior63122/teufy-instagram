@@ -1,49 +1,50 @@
-## Analyse de la semaine du 2026-11-27
+## Analyse de la semaine du 2026-11-28
 
-Semaine contrastée : 23 posts du bot notés, mais avec une portée faible (150 à 1 500), donc chaque note bouge beaucoup et les tendances restent fragiles. Ce qui marche, c'est la techno (Édition Tekno 95, 8 partages ; techno du 26/11 50), les annonces de noms vérifiés (HUGEL 100, 8 partages) et les concours (Frigo 16 45, l'historique de l'équipe entre 56 et 100). Ce qui coule : les incontournables commerciaux (6, 15, 38), les guides et les reels de situation sans plan concret (manger tard 4, pan bagnat 8). La veille vient surtout de blogs d'agences : seule la limite de 5 hashtags est confirmée officiellement, et des éléments comme le filtre « Neon Glow » ou le challenge Silent Disco ne sont pas vérifiés, donc on ne les utilise pas. Cap sur la semaine prochaine : plus de techno, des annonces de noms, un concours, et des reels qui posent une question simple ou visent le Nouvel An.
+On a assez de recul cette semaine (plus de 30 posts notés), mais chaque option n'a que 2 à 6 essais : les conclusions restent des pistes à confirmer, pas des certitudes. La techno et les annonces de line-up écrasent tout le reste : Édition Tekno 95/100 avec 8 partages, HUGEL 100/100 avec 8 partages, contre 6 à 35 pour les incontournables commerciaux. Les bons plans utiles (petits prix, manger tard) font la plus grosse portée, et les concours restent nos meilleurs posts historiques. Les reels « situation » plafonnent entre 8 et 31 : on arrête de les multiplier et on teste des concepts plus faciles à envoyer à un pote, inspirés de Partiful (saison du Sagittaire, anniversaires). On vise 30/100 la semaine prochaine, avec moins de commercial, plus de techno, un concours et un test de publication à 19 h UTC.
 
-**Objectif des prochains posts : 38/100**
+**Objectif des prochains posts : 30/100**
 
 ### Nouveautés Instagram / Meta
-- 🟢 officiel · 2025-12-18 · **Limite de 5 hashtags par publication** : On garde au plus 5 hashtags, choisis pour la ville et le style, en fin de légende. ([source](Annonce @creators citée par https://nerubi.com/blog/algorithme-instagram-2026))
-- 🟡 non officiel · 2026-11-23 · **Réglage « Your Algorithm » : chaque utilisateur filtre son fil** : L'heure de publication pèse moins. Les envois en message privé deviennent le levier principal pour toucher les non-abonnés : chaque post doit avoir une cible à qui l'envoyer. ([source](https://vu-magazine.com/blog/meilleure-heure-pour-publier-sur-les-reseaux-sociaux))
-- 🟡 non officiel · 2026-04-30 · **Originalité : un compte trop peu original n'est plus recommandé** : Les visuels restent toujours recomposés, sans repost brut ni filigrane. Ça confirme la règle actuelle. ([source](https://kommia.com/blog/algorithme-instagram.html))
-- 🟡 non officiel · 2026 · **Reels d'essai (Trial Reels) pour tester auprès de non-abonnés** : Les concepts de reels risqués (VTC, galerie photo) passent d'abord en essai, et on ne pousse que ceux qui retiennent. ([source](https://blog.hubspot.fr/marketing/algorithme-instagram))
-- 🟡 non officiel · 2026-06 · **Carrousels avec musique diffusés comme des reels** : Ajouter une musique aux carrousels techno pourrait leur donner une portée de reel. À tester sur 1 post avant de généraliser. ([source](https://embedsocial.com/fr/blog/nouvelles-fonctionnalites-instagram-2026))
+- 🟡 non officiel · 2026-11-15 · **Champ is_ai_generated dans l'API de publication** : Si c'est confirmé sur la doc développeurs Meta, les posts assemblés automatiquement devront être déclarés. À vérifier avant de modifier le bot, pour éviter un déclassement. ([source](https://releasebot.io/updates/meta/instagram-platform))
+- 🟡 non officiel · 2026-11-15 · **Sondages et invites à commenter (comment_prompt) via l'API pour posts et reels** : Nos posts récoltent presque zéro commentaire. Tester une invite courte sur les incontournables techno (« écris juste le nom de ta date »). ([source](https://releasebot.io/updates/meta/instagram-platform))
+- 🟡 non officiel · 2026-11-12 · **Carrousels avec musique éligibles à l'onglet Reels** : Chez les autres comptes, le carrousel fait 112,8 de score contre 25,6 pour le reel. Le tester sur les line-ups techno pourrait cumuler les deux avantages. ([source](https://embedsocial.com/blog/new-instagram-features-2026))
+- 🟡 non officiel · 2026-11-13 · **Partages en message privé mis en avant dans la diffusion des reels** : C'est cohérent avec nos chiffres : nos meilleurs posts sont ceux qui sont partagés (8 partages pour la Tekno et pour HUGEL). Chaque contenu doit avoir un destinataire évident. ([source](https://www.youtube.com/watch?v=j3WILAPvgzo))
+- 🟡 non officiel · 2026-11-07 · **Trial Reels limités (environ 30 par mois) et programmables dans l'app** : Tester les nouveaux concepts en Trial Reel (2 à 3 par semaine) avant de les publier pour les abonnés. Ça ne passe pas par l'API, donc la publication est manuelle. ([source](https://socialbee.com/blog/instagram-updates-news-features))
+- 🟡 non officiel · 2026-04-30 · **Protection d'originalité étendue aux photos et carrousels** : Les visuels repris des organisateurs doivent toujours être recomposés. Notre règle actuelle couvre déjà ce point. ([source](https://creatorflow.so/blog/instagram-algorithm))
 
 ### Pourquoi certains posts marchent mieux
-- **La techno bat nettement le commercial.** (Édition Tekno 95 (8 partages, 3 com, 2 abonnés) et techno du 26/11 à 50, contre 6, 15 et 38 pour les incontournables commerciaux. Le trait genre:commercial vaut -35 et #hardtechno +41.) → Faire 2 posts techno par semaine (titre-techno 1r3r9v3, moyenne 72). Limiter le commercial à 1 post, formulé comme un vote 1, 2 ou 3.
-- **Les annonces de noms et les concours génèrent des partages et des commentaires.** (Veille HUGEL : note 100, 980 de portée, 8 partages. Concours Frigo 16 : 45, 500 de portée, 2 com. Concours de l'équipe : 73 à 100, avec 18 à 28 com.) → Publier 1 annonce de nom vérifiée par semaine et 1 concours par quinzaine, avec la consigne « tague le pote qui vient avec toi ».
-- **Les reels de situation sans plan concret ne sont pas partagés.** (Manger tard : 4. Pan bagnat : 8. Tague ton pote : 11. Ne rate plus : 14. Ces reels font 0 partage. À l'inverse, « Tu sais jamais où sortir le soir ? » obtient 67 avec 3 partages, et « Entrée gratuite avant 1 h » 51 avec 4 partages.) → Chaque reel pose une question que tout le monde se pose, ou donne une info utile, et termine sur une personne précise à qui l'envoyer.
-- **Les petits prix et les guides touchent du monde mais ne convertissent pas.** (Petits prix : 1 487 de portée, 4 enregistrements, mais une note de 37. Guide Monaco : 1 129 de portée, 19. Le trait type:guide vaut -36.) → Garder le sujet petits prix, mais finir la légende par « envoie-le à celui qui est à découvert le 29 » et ajouter une question en commentaire.
-- **Les hashtags locaux larges fonctionnent mieux que #nightlife ou #nice.** (#cotedazur : moyenne 66. #riviera : 64. #nightlifecotedazur : 44. Contre #nicefrance 27, #nightlife 26 et #nice 23.) → Prioriser #cotedazur, #riviera, #technocotedazur et #hardtechno. Retirer #nightlife et #nice.
-- **Le créneau 16 h UTC tient, et le 17 h a porté le meilleur post.** (Créneau 16 : moyenne 36. Créneau 17 : moyenne 31 sur 9 posts, mais Tekno 95 et reel 67 y sont publiés. Les autres comptes ont un pic à 16 h UTC (score 168).) → Publier entre 16 et 18 h UTC, et tester 19 h UTC (20 h à Paris) pour 1 post du week-end.
+- **La techno et les annonces de line-up sont notre moteur, le commercial nous tire vers le bas.** (Édition Tekno 95 et HUGEL 100 (8 partages chacun), techno du 26/11 à 47. Incontournables commerciaux à 6, 8, 14 et 35, avec un effet -41 pour ce type et -37 pour le genre commercial.) → Passer à 2 incontournables techno par semaine et 1 seul commercial. Publier une annonce de line-up dès qu'un nom tombe.
+- **Les concours restent le meilleur levier pour les commentaires et les abonnés.** (Frigo 16 à 44 avec 2 commentaires et 1 partage. Historique : 56 à 100, avec 18 à 28 commentaires et jusqu'à 8 abonnés gagnés.) → Faire un concours toutes les 2 semaines en décembre, sur une date techno ou un gros événement, avec une mécanique « tague le pote qui vient avec toi ».
+- **Les posts utiles font la portée, mais pas encore la note.** (Petits prix : portée de 1 524, 4 enregistrements, 3 partages. Guide manger tard à Monaco : portée de 1 143. Ces deux posts restent pourtant à 37 et 19.) → Garder un post petits prix par semaine autour de la fin du mois, et finir par une question à réponse en un mot pour transformer la portée en commentaires.
+- **Les reels « situation » de niche ne déclenchent pas d'envoi.** (Grand Débat à 8 et 31 (effet -37), Tague ton pote à 11, manger tard à 10. Le reel à question large « Tu sais jamais où sortir le soir ? » fait 66 avec 3 partages.) → Moins de reels situation, plus de concepts où chacun se reconnaît (signe astro, mois de naissance, bilan de l'année), testés d'abord en Trial Reels.
+- **La couverture en bas fonctionne nettement mieux qu'au centre.** (Couverture en bas : 46 de moyenne sur 5 posts. Au centre : 7 sur 2 posts.) → Arrêter la couverture au centre et garder le titre en bas sur tous les carrousels.
+- **L'heure de 18 h UTC est la plus faible, et les autres comptes performent le soir.** (Créneau 18 h : 25 de moyenne, contre 35 à 16 h et 33 à 15 h. Chez les autres comptes, 19 h donne 275,7 de score.) → Tester 19 h UTC (20 h à Paris) sur 2 posts techno, et garder 16 h comme créneau de base.
 
 ### Formats et manières de poster à tester
-- **Carrousel annonce de nom vérifié (1 nom, 1 date, 1 lieu, une personne à qui l'envoyer)** : C'est le seul format du bot à 100 avec 8 partages. Il passe le test du « on y va ? ». ([source](Chiffres du compte : veille HUGEL du 09/11))
-- **Concours 2 places avec « tague le pote qui vient »** : Il produit commentaires, partages et abonnés. Les concours de l'équipe ont noté entre 56 et 100. ([source](Chiffres du compte : Frigo 16 (45), LQB (100), Crossover (100)))
-- **Carrousel « place-toi sur le schéma » pour le Nouvel An** : Le carrousel est le format le plus fort chez les autres comptes (score 644). Le post Nouvel An 2025 a eu 58 partages. ([source](https://www.instagram.com/p/Df40odgm5q-/ (partiful) + chiffres du compte))
-- **Reel question ouverte de 10 à 15 s avec un plan concret** : « Tu sais jamais où sortir le soir ? » a obtenu 67 et 3 partages, contre 4 à 14 pour les reels sans info. ([source](Chiffres du compte, reel du 19/11))
-- **Reel d'essai (Trial Reel) avant de pousser un concept humour** : On teste sur des non-abonnés sans risquer la moyenne du compte. ([source](https://blog.hubspot.fr/marketing/algorithme-instagram))
+- **Carrousel line-up techno avec musique (5 visuels et un extrait du son), couverture en bas** : Il serait éligible à l'onglet Reels. Le carrousel domine chez les autres comptes (112,8 contre 25,6) et la techno est notre meilleur thème. ([source](https://embedsocial.com/blog/new-instagram-features-2026 + tendances_autres_comptes))
+- **Annonce flash « un nom vient de tomber » le jour même** : HUGEL a fait 100/100 avec 8 partages : c'est l'info qu'on envoie direct à son binôme. ([source](Chiffres du compte (veille du 09/11)))
+- **Concours avec mécanique « tague le pote qui vient avec toi »** : C'est notre meilleur historique en commentaires et en abonnés gagnés, avec un envoi naturel au pote tagué. ([source](Chiffres du compte (concours de mars à août et Frigo 16)))
+- **Invite à commenter en un mot (comment_prompt) sur les incontournables** : Presque tous les posts du bot sont à 0 commentaire. Une réponse en un mot fait baisser l'effort à fournir. ([source](https://releasebot.io/updates/meta/instagram-platform))
+- **Trial Reels pour les nouveaux concepts, 2 à 3 par semaine** : On teste l'accroche auprès de non-abonnés sans plomber le feed, où les reels situation plafonnent. ([source](https://socialbee.com/blog/instagram-updates-news-features))
 
 ### Concepts de reels inventés cette semaine (à valider)
-- **Ta galerie photo, de 23 h à 6 h** (avant-apres, inspiré de partiful, humour du quotidien des soirées : https://www.instagram.com/p/Df40odgm5q-/) : « Ta galerie photo un samedi, de 23 h à 6 h » → Tout le monde a cette galerie. La chute du pied et de la photo floue fait rire, et la Prom' rend le reel local.
-- **5 h, le prix du VTC s'affiche** (reaction, inspiré de partiful, reels d'humour sur les soirées : https://www.instagram.com/reel/Df-MTyXs-tQ/) : « 5 h. Tu ouvres l'appli VTC. Le prix s'affiche. » → La galère du retour est vécue par tous, surtout à Sophia. La réaction de silence est très visuelle, et le tag vise une personne précise.
-- **Nouvel An : trop tôt pour en parler ?** (classement, inspiré de partiful, « How early is too early to host your holiday party? » : https://www.instagram.com/p/Df7YQlonBp8/) : « Nouvel An : à partir de quand c'est trop tôt ? » → C'est le sujet du moment dans tous les groupes. Le post Nouvel An 2025 a fait 58 partages, et chacun se reconnaît à une étape.
+- **Ton signe astro, ta soirée sur la Côte** (classement, inspiré de partiful (carrousel « Please see the chart » et reel « HAPPY SAG SEASON »)) : « Ton signe astro décide comment tu sors samedi » → L'astro, c'est de l'identité pure : chacun cherche son signe et se reconnaît. La suite promise en com fait revenir les gens.
+- **Né en décembre, anniv' perdu dans les fêtes** (POV, inspiré de partiful (reel « HAPPY SAG SEASON! Comment your birthday below »)) : « POV : t'es né en décembre et ton anniv' disparaît » → Une frustration que chaque personne née en décembre vit chaque année, et un tag quasi obligatoire pour ses potes ce mois-ci.
+- **Ton bilan 2026 de fêtard de la Côte** (autre, inspiré de partiful (carrousel « chart » à cases où chacun se reconnaît)) : « Ton bilan 2026 de fêtard de la Côte est tombé » → Les bilans de fin d'année sont partout en décembre. Version fêtard azuréen : chaque case est une situation vécue à taguer.
 
 ### Ce que le bot a changé
-- accroche weekend : « Il a dit « 5 min ». Ça fait 40 min. »
-- accroche weekend : « Marché de Noël à 19 h. Dancefloor à 1 h. »
-- accroche techno : « Dernier morceau du set. Personne bouge. »
-- accroche petits-prix : « La paye est tombée. Elle tient jusqu'au 15 ? »
-- intro techno : « Décembre, les warehouses ouvrent tard et ferment encore plus tard. Les dates qui tapent ce week-end sur la Côte, à envoyer à celui avec qui tu fais toutes tes afters. »
-- intro techno : « Basses lourdes, mer froide, lever du jour. Les soirées techno du week-end de Nice à Toulon. Tu fais laquelle ? Écris juste le nom en com. »
-- intro commercial : « Marché de Noël à 19 h, dancefloor à 1 h. Les soirées du week-end de Nice à Monaco. Tague celui qui dit « juste un tour et je rentre ». »
-- intro commercial : « Trois soirées, trois ambiances, un seul samedi. Réponds 1, 2 ou 3 en com et envoie-le au groupe : la majorité décide. »
-- débat « Nouvel An : on réserve maintenant ou on décide le 31 ? »
-- débat « Ce samedi : techno jusqu'au matin ou club jusqu'à 5 h ? »
-- sujet de reel « HUGEL en clôture des Plages Électroniques 2027 »
-- heures de publication (UTC) 15, 16, 17, 19 → 16, 17, 18, 19
-- concept de reel « Ta galerie photo, de 23 h à 6 h » (avant-apres, inspiré de partiful, humour du quotidien des soirées : https://www.instagram.com/p/Df40odgm5q-/)
-- concept de reel « 5 h, le prix du VTC s'affiche » (reaction, inspiré de partiful, reels d'humour sur les soirées : https://www.instagram.com/reel/Df-MTyXs-tQ/)
-- concept de reel « Nouvel An : trop tôt pour en parler ? » (classement, inspiré de partiful, « How early is too early to host your holiday party? » : https://www.instagram.com/p/Df7YQlonBp8/)
+- accroche weekend : « Né en décembre ? Ton anniv' passe après Noël. »
+- accroche techno : « Saison du Sagittaire : il verra le lever du jour »
+- accroche petits-prix : « Décembre : les cadeaux ou la prévente ? »
+- accroche weekend : « Ton bilan 2026 : phrase n°1, « je rentre tôt » »
+- intro techno : « Le froid tombe, les line-ups aussi. Les dates qui tapent ce week-end de Nice à Toulon. Enregistre, envoie à ton binôme, écris juste le nom de ta date en com. »
+- intro techno : « Une date par camp ce week-end sur la Côte : tekno, hard techno, trance. Ton camp en un mot dans les com, on compte. »
+- intro commercial : « Trois soirées ce week-end, une par ville. Nice, Cannes ou Monaco ? Défends la tienne en com. »
+- intro commercial : « Premier samedi de décembre. Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais. »
+- débat « Le 31 décembre, tu le fais où ? »
+- débat « Ton anniv', tu le fêtes comment ? »
+- sujet de reel « Glorious le 5 décembre au Palais Nikaïa »
+- heures de publication (UTC) 16, 17, 18, 19 → 15, 16, 17, 19
+- concept de reel « Ton signe astro, ta soirée sur la Côte » (classement, inspiré de partiful (carrousel « Please see the chart » et reel « HAPPY SAG SEASON »))
+- concept de reel « Né en décembre, anniv' perdu dans les fêtes » (POV, inspiré de partiful (reel « HAPPY SAG SEASON! Comment your birthday below »))
+- concept de reel « Ton bilan 2026 de fêtard de la Côte » (autre, inspiré de partiful (carrousel « chart » à cases où chacun se reconnaît))
