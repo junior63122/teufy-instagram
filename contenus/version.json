@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.20.06",
+   "date": "2026-11-28",
+   "titre": "Plus d'affiches, moins d'erreurs",
+   "public": [
+    "Beaucoup plus de soirées s'affichent avec leur affiche officielle. Le compteur « Ce soir » ne compte plus les soirées déjà finies, et plusieurs prix et emplacements affichés à tort sont corrigés."
+   ],
+   "notes": [
+    "Contrôle terrain du 28/11 (audits/terrain-2026-11-28.md) : lecture vide d'affiche ≠ refus (62 soirées avec affiche au lieu de 44), pastille et filtre Ce soir, fiches figées supprimées, « Gratuit » à tort, Tourrettes, Marseille, lieux hors ville, Près de moi, sources d'actus, grille Instagram, contraste du lieu fermé, CLS, Tout effacer."
+   ]
+  },
+  {
    "numero": "1.20.05",
    "date": "2026-11-27",
    "titre": "Qui sommes-nous complété",
