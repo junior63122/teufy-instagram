@@ -4661,6 +4661,48 @@
         "barriochicagotoulon",
         "lebarathymtoulon"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Ballet Cassenoisette",
+      "start": "2026-12-08T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgSy_gylIIG/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/933702303_18452975251131431_6649750335637422553_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e_zAgWezoVQQ7kNvwG9zh-c&_nc_oc=AdpV1KBgQUiDBloohkcJvImeVgJZY3SUHu9nxpRPnN-ir50uOGXJU4N2WeBc5d2_xjA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5ydzYXZa-E7irS--_uOiIQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUIOWRDYE0HvbHmV0yBwBdJpsKpTB2v4kQLt8rlT1M46w&oe=6B11C16A",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Ballet « Cassenoisette » à Nice le 8 décembre 2026.",
+      "instagram": [
+        "palaisnikaia"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "SDM – IN INFINITUM Tour",
+      "start": "2027-03-19T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "SDM en concert le 19 mars 2027 au Palais Nikaïa.",
+      "instagram": [
+        "palaisnikaia"
+      ]
     }
   ],
   "maj_instagram": "2026-11-29T08:12:25.345Z",
