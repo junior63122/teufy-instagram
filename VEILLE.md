@@ -4,6 +4,16 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 29/11/2026 : veille quotidienne
+- Relevé technique d'hier (15 h 14) lu ; celui de ce matin pas encore passé. Failles npm : 0. API Instagram en v26.0.
+- Sources : les pages Eventbrite répondent de nouveau (8 à 20 soirées chacune) ; Shotgun toujours bloqué (429, trop de requêtes),
+  bizouk et allevents muets.
+- Soirées des 7 prochains jours : 36 (Nice 15, Toulon 5, Cannes 5…), relevé fait samedi après-midi : le week-end sort de la
+  fenêtre et le début de semaine est calme. Le correctif des affiches (lecture vide ≠ refus) passe en ligne avec la
+  reconstruction du site ; « Tourette » sera corrigé au prochain relevé.
+- Sauvegarde Drive : aucune nouvelle vidéo depuis le 27/11.
+- Instagram : réel en vraies vidéos publié samedi à 18 h 11, relu en ligne (contrôle corrigé pour les réels prêts).
+
 ## 28/11/2026 : veille quotidienne
 - Relevé technique : celui de 6 h 17 pas encore passé à 7 h 50 ; relevé d'hier (16 h 08) lu. Failles npm : 0. API Instagram :
   Teufy en v26.0 (v27.0 disponible, journal des changements toujours pas lisible d'ici).
