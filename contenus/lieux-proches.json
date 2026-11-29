@@ -9683,5 +9683,50 @@
    "m": 172
   },
   "taxi": null
+ },
+ "43.742,7.42955": {
+  "le": "2026-11-29T13:47:54.702Z",
+  "parkings": [
+   {
+    "nom": "Metropole",
+    "type": "",
+    "payant": null,
+    "m": 93
+   },
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": null,
+    "m": 161
+   },
+   {
+    "nom": "Parking Saint-Laurent",
+    "type": "underground",
+    "payant": true,
+    "m": 186
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Portier",
+    "type": "bus",
+    "m": 69,
+    "lignes": ""
+   },
+   {
+    "nom": "Jardin Japonais",
+    "type": "bus",
+    "m": 82,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Citronniers",
+   "m": 55
+  },
+  "taxi": {
+   "nom": "",
+   "m": 393
+  }
  }
 }
