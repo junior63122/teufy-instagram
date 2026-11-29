@@ -959,5 +959,39 @@
   "vide": true,
   "ids": [],
   "le": "2026-11-29T15:08:21.575Z"
+ },
+ {
+  "jour": "2026-11-29",
+  "type": "offre",
+  "cles": [
+   "code-TEUFYxPANDA20"
+  ],
+  "ids": [
+   "18139608814659659"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-11-29T17:24:29.214Z"
+ },
+ {
+  "jour": "2026-11-29",
+  "type": "astuce",
+  "cles": [
+   "a-vestiaire"
+  ],
+  "ids": [
+   "18103504613541425"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-11-29T17:24:45.753Z"
  }
 ]
