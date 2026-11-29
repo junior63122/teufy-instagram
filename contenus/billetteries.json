@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T09:13:11.696Z",
+ "maj": "2026-11-29T17:19:26.399Z",
  "evenements": [
   {
    "source": "dice",
@@ -55,7 +55,7 @@
    "city": "Nice",
    "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
    "url": "https://xceed.me/fr/nice/event/high-winter-students/253976",
-   "image": "https://images.xceed.me/events/banners/high-winter-students-nice-xceed-square-b98f.png?w=1920&ar=16%3A9&fm=auto",
+   "image": "https://images.xceed.me/events/banners/high-winter-students-nice-xceed-square-e041.png?w=1920&ar=16%3A9&fm=auto",
    "price": 20,
    "tags": [],
    "description": "Jeudi 17décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
@@ -104,21 +104,6 @@
    "price": 23.18,
    "tags": [],
    "description": "You sign up. We book. Connect with new friends over dinner while supporting locally owned restaurants.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "French Riviera: 3 Local Wines & French Charcuterie Tasting",
-   "start": "2026-11-29T11:00:00.000Z",
-   "end": "2026-11-29T12:00:00.000Z",
-   "venue": "LOU'BAR",
-   "city": "Villeneuve-Loubet",
-   "address": "3 Rue des Mesures 06270 Villeneuve-Loubet",
-   "url": "https://www.eventbrite.fr/e/french-riviera-3-local-wines-french-charcuterie-tasting-tickets-2004347923595",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177927568%2F2149570374853%2F1%2Foriginal.20260219-132432?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C724%2C1200%2C600&s=6d5fbd913540e66dba00e9fb76190e6d",
-   "price": 40.64,
-   "tags": [],
-   "description": "Taste 3 local wines from the French Riviera paired with French charcuterie in a guided gourmet experience.",
    "popularite": null
   },
   {
@@ -329,21 +314,6 @@
    "price": 23.18,
    "tags": [],
    "description": "You sign up. We book. Connect with new friends over dinner while supporting locally owned restaurants.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "French Riviera: 3 Local Wines & French Charcuterie Tasting",
-   "start": "2026-11-29T11:00:00.000Z",
-   "end": "2026-11-29T12:00:00.000Z",
-   "venue": "LOU'BAR",
-   "city": "Villeneuve-Loubet",
-   "address": "3 Rue des Mesures 06270 Villeneuve-Loubet",
-   "url": "https://www.eventbrite.fr/e/french-riviera-3-local-wines-french-charcuterie-tasting-tickets-2004347923595",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177927568%2F2149570374853%2F1%2Foriginal.20260219-132432?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C724%2C1200%2C600&s=6d5fbd913540e66dba00e9fb76190e6d",
-   "price": 40.64,
-   "tags": [],
-   "description": "Taste 3 local wines from the French Riviera paired with French charcuterie in a guided gourmet experience.",
    "popularite": null
   },
   {
@@ -2103,10 +2073,10 @@
   }
  ],
  "en_panne": [
-  "https://shotgun.live/fr/cities/nice",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
-  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
@@ -2115,7 +2085,7 @@
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+  "https://shotgun.live/fr/cities/nice",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]
