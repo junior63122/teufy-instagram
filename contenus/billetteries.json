@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T03:08:29.746Z",
+ "maj": "2026-11-29T09:13:11.696Z",
  "evenements": [
   {
    "source": "dice",
@@ -14,21 +14,6 @@
    "price": 23,
    "tags": [],
    "description": "",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "MARWA LOUD TICKETS HIGH CLUB",
-   "start": "2026-11-28T22:59:00.000Z",
-   "end": "2026-11-29T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/marwa-loud-tickets-high-club/252164",
-   "image": "https://images.xceed.me/events/banners/marwa-loud-fast-pass-high-club-nice-xceed-square-3947.png?w=1920&ar=16%3A9&fm=auto",
-   "price": null,
-   "tags": [],
-   "description": "Samedi 28 novembre @ High club - NICE 🤩🤗😍 Saturday November 28th @ High club - NICE ❌ => Ticket 25€ ❌ => Ticket Fast Pass 30€ en ligne / Tickets FAST PASS 30€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -59,6 +44,21 @@
    "price": 20,
    "tags": [],
    "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH WINTER STUDENTS",
+   "start": "2026-12-17T22:59:00.000Z",
+   "end": "2026-12-18T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-winter-students/253976",
+   "image": "https://images.xceed.me/events/banners/high-winter-students-nice-xceed-square-b98f.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Jeudi 17décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -914,21 +914,6 @@
    "price": 0,
    "tags": [],
    "description": "02 // THE CONFIRM",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "SCANTI — LIFE ON MARS",
-   "start": "2026-11-28T22:00:00.000Z",
-   "end": "2026-11-29T05:00:00.000Z",
-   "venue": "Str. del Colle, 46",
-   "city": "Colle della Maddalena",
-   "address": "46 Strada del Colle 10020 Colle della Maddalena",
-   "url": "https://www.eventbrite.it/e/scanti-life-on-mars-tickets-2005014427125",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198225574%2F233860908834%2F1%2Foriginal.20261118-084149?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.027&fp-y=0.513&s=0873aa832d1eae598f1346c352c850c5",
-   "price": 11.88,
-   "tags": [],
-   "description": "Sabato 28 novembre cambiamo pianeta. Destinazione Marte, coordinate Rendez-vous.",
    "popularite": null
   },
   {
@@ -2119,18 +2104,18 @@
  ],
  "en_panne": [
   "https://shotgun.live/fr/cities/nice",
-  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]

@@ -1,13 +1,9 @@
 {
- "maj": "2026-11-28T20:13:48.063Z",
+ "maj": "2026-11-29T09:14:28.371Z",
  "evenements": [],
  "sites": {
   "https://kwartzclub.com/": {
    "lieu": "Kwartz Club",
-   "erreur": "fetch failed"
-  },
-  "https://highclub.com/": {
-   "lieu": "High Club",
    "erreur": "fetch failed"
   },
   "https://waynespub.com/": {
@@ -20,6 +16,10 @@
   },
   "https://bostoncocktailbar.com/": {
    "lieu": "Le Boston Cocktail Bar",
+   "erreur": "fetch failed"
+  },
+  "https://highclub.com/": {
+   "lieu": "High Club",
    "erreur": "fetch failed"
   },
   "https://boccanissa.com/": {
@@ -46,21 +46,21 @@
    "pages": 2,
    "soirees": 0
   },
-  "https://delibo.fr/": {
-   "lieu": "Les Bains Déli Bo",
-   "pages": 2,
-   "soirees": 0
+  "https://www.aubureau.fr/restaurant/cagnes-sur-mer/": {
+   "lieu": "Au Bureau (Polygone Riviera)",
+   "erreur": "HTTP 404"
   },
   "https://lecigalon-plage.com/": {
    "lieu": "Le Cigalon Plage",
    "erreur": "fetch failed"
   },
-  "https://www.aubureau.fr/restaurant/cagnes-sur-mer/": {
-   "lieu": "Au Bureau (Polygone Riviera)",
-   "erreur": "HTTP 404"
-  },
   "https://quai-ouest-pub.fr/": {
    "lieu": "Quai Ouest Pub",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://carrebleuplage.com/": {
+   "lieu": "Le Carré Bleu",
    "pages": 1,
    "soirees": 0
   },
@@ -72,6 +72,11 @@
   "https://charlysbarclub.com/": {
    "lieu": "Charly’s Bar",
    "erreur": "fetch failed"
+  },
+  "https://delibo.fr/": {
+   "lieu": "Les Bains Déli Bo",
+   "pages": 2,
+   "soirees": 0
   },
   "https://www.hotelsbarriere.com/en/cannes/le-majestic/restaurants-and-bars/bisous-bisous.html": {
    "lieu": "Bisous Bisous",
@@ -88,8 +93,16 @@
    "pages": 2,
    "soirees": 0
   },
+  "http://www.pampam.fr": {
+   "lieu": "Le Pam Pam",
+   "erreur": "HTTP 403"
+  },
   "https://honeyclub.fr": {
    "lieu": "Honey Club",
+   "erreur": "fetch failed"
+  },
+  "https://www.thehopstore.fr": {
+   "lieu": "The Hop Store",
    "erreur": "fetch failed"
   },
   "https://plagenicebeaurivage.com/": {
@@ -97,37 +110,23 @@
    "pages": 2,
    "soirees": 0
   },
-  "https://www.thehopstore.fr": {
-   "lieu": "The Hop Store",
-   "erreur": "fetch failed"
-  },
   "https://www.facebook.com/thedrinkersclubantibes": {
    "lieu": "The Drinkers Club",
    "erreur": "HTTP 400"
-  },
-  "http://www.pampam.fr": {
-   "lieu": "Le Pam Pam",
-   "pages": 1,
-   "soirees": 0
   },
   "https://www.marea-restaurant.com": {
    "lieu": "Marea Cannes (Canopy by Hilton)",
    "pages": 1,
    "soirees": 0
   },
+  "https://www.jimbaran-plage.com": {
+   "lieu": "Jimbaran Plage",
+   "erreur": "fetch failed"
+  },
   "http://www.juanbynight.com": {
    "lieu": "Le Village",
    "pages": 1,
    "soirees": 0
-  },
-  "http://www.absinthebar.com": {
-   "lieu": "Absinthe Bar",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.jimbaran-plage.com": {
-   "lieu": "Jimbaran Plage",
-   "erreur": "fetch failed"
   },
   "https://www.mkmonaco.com/": {
    "lieu": "MK Club Monaco",
@@ -137,32 +136,28 @@
    "lieu": "Jimmy’z Monte-Carlo",
    "erreur": "HTTP 404"
   },
-  "https://glasscannes.com": {
-   "lieu": "Glass Club Cannes",
-   "pages": 2,
-   "soirees": 0
-  },
   "https://lamaisonbellevue.com": {
    "lieu": "Le Petit Bellevue (La Maison Bellevue)",
    "pages": 1,
    "soirees": 0
-  },
-  "https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse": {
-   "lieu": "La Rascasse",
-   "erreur": "HTTP 404"
   },
   "https://www.osullivans-pubs.com": {
    "lieu": "O'Sullivans By The Beach",
    "pages": 5,
    "soirees": 0
   },
-  "https://www.amazonico.com/monte-carlo": {
-   "lieu": "Amazónico Monte-Carlo",
+  "http://www.absinthebar.com": {
+   "lieu": "Absinthe Bar",
    "pages": 1,
    "soirees": 0
   },
   "https://www.sasscafe.com/": {
    "lieu": "Sass Café",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.amazonico.com/monte-carlo": {
+   "lieu": "Amazónico Monte-Carlo",
    "pages": 1,
    "soirees": 0
   },
@@ -175,9 +170,18 @@
    "lieu": "Blue Gin",
    "erreur": "HTTP 404"
   },
+  "https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse": {
+   "lieu": "La Rascasse",
+   "erreur": "HTTP 404"
+  },
   "https://www.slammers-bar.com/": {
    "lieu": "Slammers",
    "pages": 1,
+   "soirees": 0
+  },
+  "https://glasscannes.com": {
+   "lieu": "Glass Club Cannes",
+   "pages": 2,
    "soirees": 0
   },
   "https://www.bar-tapas-monaco.fr/": {
@@ -190,22 +194,17 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.facebook.com/lenewpubmenton/": {
-   "lieu": "Le New Pub",
-   "erreur": "HTTP 400"
-  },
   "https://lesincompris.fr/": {
    "lieu": "Les Incompris",
    "erreur": "fetch failed"
   },
+  "https://www.facebook.com/lenewpubmenton/": {
+   "lieu": "Le New Pub",
+   "erreur": "HTTP 400"
+  },
   "https://www.rhumerieferdinand.com/": {
    "lieu": "Rhumerie Ferdinand",
    "pages": 2,
-   "soirees": 0
-  },
-  "https://www.ports-menton.fr/activites-commerces/inky-bar/": {
-   "lieu": "Inky Bar",
-   "pages": 1,
    "soirees": 0
   },
   "https://www.facebook.com/bokaclubdelmagot": {
@@ -228,6 +227,11 @@
    "lieu": "Jeanne Cocktail Club",
    "erreur": "fetch failed"
   },
+  "https://www.ports-menton.fr/activites-commerces/inky-bar/": {
+   "lieu": "Inky Bar",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://bastapinsa.com/": {
    "lieu": "Rooftop Basta Pinsa",
    "pages": 1,
@@ -242,11 +246,6 @@
    "lieu": "La Javanaise",
    "erreur": "fetch failed"
   },
-  "https://brasseriedemonaco.com/": {
-   "lieu": "Brasserie de Monaco",
-   "pages": 3,
-   "soirees": 0
-  },
   "https://www.no-stresss-discotheque.fr/": {
    "lieu": "No Stresss Discothèque",
    "pages": 1,
@@ -256,8 +255,8 @@
    "lieu": "Le Sax",
    "erreur": "HTTP 400"
   },
-  "https://www.restaurantmadamem.fr/": {
-   "lieu": "Madame aMore",
+  "https://lepetitbainhyeres.fr/": {
+   "lieu": "Le Petit Bain",
    "pages": 1,
    "soirees": 0
   },
@@ -265,8 +264,8 @@
    "lieu": "L'Eden Bar",
    "erreur": "HTTP 400"
   },
-  "https://lepetitbainhyeres.fr/": {
-   "lieu": "Le Petit Bain",
+  "https://www.lespotmourillon.fr/": {
+   "lieu": "Le Spot Mourillon",
    "pages": 1,
    "soirees": 0
   },
@@ -275,35 +274,36 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.restaurantmadamem.fr/": {
+   "lieu": "Madame aMore",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.opetitmonde.fr/": {
    "lieu": "Ô Petit Monde",
    "erreur": "fetch failed"
-  },
-  "https://www.lespotmourillon.fr/": {
-   "lieu": "Le Spot Mourillon",
-   "pages": 1,
-   "soirees": 0
   },
   "https://www.facebook.com/poupounebandol": {
    "lieu": "Poupoune Bandol",
    "erreur": "HTTP 400"
   },
-  "https://carrebleuplage.com/": {
-   "lieu": "Le Carré Bleu",
-   "erreur": "fetch failed"
+  "https://brasseriedemonaco.com/": {
+   "lieu": "Brasserie de Monaco",
+   "pages": 3,
+   "soirees": 0
   },
   "https://www.le-bardo.com/": {
    "lieu": "Le Bard'Ô",
    "pages": 1,
    "soirees": 0
   },
-  "https://sams-klub.com/": {
-   "lieu": "Sam's Klub",
+  "https://hotel-pleinlarge.com/": {
+   "lieu": "Le Spot (Hôtel Plein Large)",
    "pages": 1,
    "soirees": 0
   },
-  "https://hotel-pleinlarge.com/": {
-   "lieu": "Le Spot (Hôtel Plein Large)",
+  "https://sams-klub.com/": {
+   "lieu": "Sam's Klub",
    "pages": 1,
    "soirees": 0
   },
