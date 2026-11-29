@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-23T16:03:46.638Z",
+ "maj": "2026-11-29T20:21:29.463Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -738,7 +738,7 @@
    "nom": "Kokonut",
    "osm": "bar",
    "ville": "Fréjus",
-   "adresse": "55 Quai de Cleopatre",
+   "adresse": "55 Quai de Cléopâtre",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -2298,7 +2298,7 @@
    "nom": "Bar Tabac de la Mairie",
    "osm": "bar",
    "ville": "Fréjus",
-   "adresse": "28 Rue Sieyes",
+   "adresse": "28 Rue Siéyes",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -2310,7 +2310,7 @@
    "nom": "Bar du Marché",
    "osm": "bar",
    "ville": "Fréjus",
-   "adresse": "65 Place de la Liberte",
+   "adresse": "",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -2790,7 +2790,7 @@
    "nom": "Au Coq Hardi",
    "osm": "pub",
    "ville": "Saint-Raphaël",
-   "adresse": "33 Boulevard de la Liberation",
+   "adresse": "33 Boulevard de la Libération",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -3186,7 +3186,7 @@
    "nom": "La Gueule de Bois",
    "osm": "pub",
    "ville": "Saint-Raphaël",
-   "adresse": "451 Boulevard de la Liberation",
+   "adresse": "451 Boulevard de la Libération",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -3289,18 +3289,6 @@
    "lat": 43.1235815,
    "lng": 5.9337648,
    "source": "https://www.openstreetmap.org/node/6752026502"
-  },
-  {
-   "nom": "BorsaVino",
-   "osm": "bar",
-   "ville": "Toulon",
-   "adresse": "2 Place Gustave Lambert, 83137",
-   "site": "",
-   "instagram": "",
-   "horaires": "",
-   "lat": 43.1215291,
-   "lng": 5.9317503,
-   "source": "https://www.openstreetmap.org/node/6752440155"
   },
   {
    "nom": "Castle",
@@ -4777,6 +4765,18 @@
    "lat": 43.3986901,
    "lng": 6.7301889,
    "source": "https://www.openstreetmap.org/node/11085654905"
+  },
+  {
+   "nom": "La Bodeguita de Noche",
+   "osm": "bar",
+   "ville": "Fréjus",
+   "adresse": "",
+   "site": "",
+   "instagram": "",
+   "horaires": "",
+   "lat": 43.4379241,
+   "lng": 6.7212596,
+   "source": "https://www.openstreetmap.org/node/11118487806"
   },
   {
    "nom": "Mada Lounge (Part of Mada One)",

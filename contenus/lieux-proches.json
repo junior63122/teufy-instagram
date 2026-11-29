@@ -9728,5 +9728,44 @@
    "nom": "",
    "m": 393
   }
+ },
+ "43.53784,7.03683": {
+  "le": "2026-11-29T20:10:12.891Z",
+  "parkings": [
+   {
+    "nom": "Square Verdun",
+    "type": "surface",
+    "payant": true,
+    "m": 182
+   },
+   {
+    "nom": "Port Pierre Canto",
+    "type": "surface",
+    "payant": true,
+    "m": 737
+   },
+   {
+    "nom": "Port du Mouré Rouge",
+    "type": "surface",
+    "payant": false,
+    "m": 802
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Bijou Plage",
+    "type": "bus",
+    "m": 57,
+    "lignes": ""
+   },
+   {
+    "nom": "Palm Beach",
+    "type": "bus",
+    "m": 84,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
