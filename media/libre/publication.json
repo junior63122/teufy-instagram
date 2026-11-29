@@ -1,28 +1,381 @@
 {
   "id": "libre",
-  "type": "reel",
-  "variante": "spot-promo",
-  "date": "2026-11-23",
-  "video": "reel-2026-11-23.mp4",
-  "couverture": "reel-2026-11-23-couverture.jpg",
-  "legende": "Défi : une soirée gratuite en moins de 10 secondes\n\n1. Ouvre teufyparty.com\n2. Gratuit et bons plans\n3. Choisis ta ville (Nice, Cannes, Monaco, Antibes, le Var…)\nEt voilà : entrée libre ou petits prix (10 € max).\n\nTon temps ? Dis-le en commentaire\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #soireegratuite #bonplan #nice #cannes",
-  "titre": "Teufy · 03 defi gratuit",
-  "concept": "spot-promo-03-defi-gratuit",
-  "duree": 12.8,
-  "rubrique": "Spot Teufy",
-  "hors_grille": false,
-  "photo": "rire",
-  "mise": "cadre",
+  "type": "incontournables",
+  "variante": "commercial",
+  "date": "2026-11-29",
+  "images": [
+    "carrousel-00.jpg",
+    "carrousel-01.jpg",
+    "carrousel-02.jpg",
+    "carrousel-03.jpg",
+    "carrousel-04.jpg",
+    "carrousel-05.jpg",
+    "carrousel-06.jpg"
+  ],
+  "legende": "La nuit azuréenne s'allume. Cocktails, dancefloors bondés et sons du moment : voici le menu du week-end.\n- Soirées à Nice, Cannes et Beaulieu-sur-Mer du 4 au 12 décembre\n\n- La plus attendue : Showcase Exclusif : La Fouine, showcase en club très exclusif d'un monument du rap français.\n\n→ Ven 4 · HIGH STUDENTS (Techno · Trance) · High Club, Nice · minuit · 20 €\nLe grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais. @highclubnice\n→ Sam 5 · La Dinette - Santa À La Playa (Afro · Hip-hop) · Playa Chica, Cannes · 19h00 · 14,99 €\nEsprit de Noël décalé et sons hip hop les pieds dans le sable. @playachica_official @la_dinette__\n→ Sam 5 · Showcase Exclusif : La Fouine (Afro · Rap) · Sky Club / Sky Beach – Casino de Beaulieu · 23h30 · 19 €\nTous les classiques de La Fouine en showcase intime au Sky Club. @lafouine78\n→ Sam 5 · Mamacita @ Frigo 16 (Shatta · Reggaeton) · Frigo 16, Nice · 23h30 · 12,49 €\nLa folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice. @frigo.16 @pandaevents06\n→ Sam 12 · The First Talk Show — Cabaret Icônes 3 · Stockfish, Nice · 19h30 · 16,5 €\nShow drag et talk-show hybride avec Tati Galaxy et la scène niçoise au Stockfish. @stockfishnice\n\nTu sors où du 4 au 12 décembre ? Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte.\n\n- Toutes les soirées de la Côte, par ville, style et prix : teufyparty.com\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #nicenightlife #cotedazur #toulonbynight #club",
+  "soirees": [
+    {
+      "source": "xceed",
+      "name": "HIGH STUDENTS",
+      "start": "2026-12-04T22:59:00.000Z",
+      "end": "2026-12-05T04:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+      "url": "https://xceed.me/fr/nice/event/high-students/253250",
+      "image": "evenements/auto/dd82cf723be0.jpg",
+      "price": 20,
+      "tags": [
+        "Généraliste",
+        "Hip-Hop",
+        "House",
+        "Reggaeton",
+        "house",
+        "electro",
+        "clubbing",
+        "urban",
+        "commercial",
+        "Techno"
+      ],
+      "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+      "popularite": null,
+      "source_site": "highclub.fr",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Grosse affluence étudiante bimensuelle dans le principal club niçois.",
+      "accroche": "Le grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais.",
+      "instagram": [
+        "highclubnice"
+      ],
+      "billetterie_cherchee": true,
+      "offres": [
+        {
+          "plateforme": "highclub.fr",
+          "url": "https://www.highclub.fr/event/whats-up-nice/",
+          "prix": 15
+        },
+        {
+          "plateforme": "xceed.me",
+          "url": "https://xceed.me/en/nice/venue/high-club",
+          "prix": 15
+        }
+      ],
+      "offres_cherchees": true,
+      "sources_sites": [
+        "highclub.fr",
+        "xceed.me"
+      ],
+      "sources": [
+        "xceed",
+        "web"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "La Dinette - Santa À La Playa",
+      "start": "2026-12-05T18:00:00.000Z",
+      "venue": "Playa Chica",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
+      "image": "evenements/auto/6119e38960e7.jpg",
+      "price": 14.99,
+      "tags": [
+        "hip hop",
+        "rnb",
+        "afro house",
+        "Hip Hop",
+        "R&B",
+        "Afro House",
+        "house",
+        "electro",
+        "pop",
+        "Hip-Hop",
+        "Open Format",
+        "hip-hop",
+        "hits festifs",
+        "House",
+        "Pop festive",
+        "Electro",
+        "généraliste",
+        "hits",
+        "Pop",
+        "Electro House",
+        "Hits Club",
+        "Hits Throwback",
+        "Commercial",
+        "clubbing",
+        "r&b",
+        "funk",
+        "festif"
+      ],
+      "description": "Le 5 décembre, la Dinette transforme Playa Chica à Mandelieu en une piste de danse festive pour Noël. DJ Greenhigh assure le gros son avec des house et électro hits, pendant que des jeux, une tombola et des lutins déchaînés animent la soirée. Terrasse couverte, parking gratuit, ambiance décontractée et tenues de Père Noël sont de mise. Les places sont limitées, réservez vite via le lien en bio. Idéal pour les 17‑30 ans qui veulent fêter Noël sous les palmiers.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Concept original de Noël sur la plage réunissant une communauté festive fidèle.",
+      "accroche": "Esprit de Noël décalé et sons hip hop les pieds dans le sable.",
+      "instagram": [
+        "playachica_cannes",
+        "playachica_mandelieu",
+        "la_dinette__"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
+          "prix": 14.99
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Shotgun",
+        "Instagram",
+        "instagram.com",
+        "instagram"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Showcase Exclusif : La Fouine",
+      "start": "2026-12-05T22:30:00.000Z",
+      "venue": "Sky Club / Sky Beach – Casino de Beaulieu",
+      "city": "Beaulieu-sur-Mer",
+      "address": "",
+      "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
+      "image": "evenements/auto/b3a90459f614.jpg",
+      "price": 19,
+      "tags": [
+        "Rap Français",
+        "Hip-hop",
+        "Trap",
+        "Clubbing",
+        "Hip Hop"
+      ],
+      "description": "Légende vivante du rap français, La Fouine débarque au Sky Club du Casino de Beaulieu pour un showcase clubbing exceptionnel. Viens chanter ses classiques et bangers dans un cadre intimiste au bord de l'eau. Les DJs résidents assureront les sets hip-hop et afro dès 23h30. Tenue soignée exigée, places dispo dès 19 euros.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.88,
+      "buzz_raison": "Showcase en club très exclusif d'un monument du rap français.",
+      "accroche": "Tous les classiques de La Fouine en showcase intime au Sky Club.",
+      "instagram": [
+        "casinodebeaulieu",
+        "lafouine78",
+        "lafouine78officiel"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
+          "prix": 19
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Mamacita @ Frigo 16",
+      "start": "2026-12-05T22:30:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/mamacita-frigo-16",
+      "image": "evenements/auto/a0789db8ad82.jpg",
+      "price": 12.49,
+      "tags": [
+        "reggaeton",
+        "baile funk",
+        "urban latino",
+        "shatta",
+        "dembow",
+        "Rap",
+        "Hip-Hop",
+        "Trap",
+        "Reggaeton",
+        "Baile Funk",
+        "Dembow",
+        "Shatta",
+        "Latin Urban",
+        "latin urban",
+        "urban",
+        "Latin Urbain"
+      ],
+      "description": "Le crew parisien Mamacita revient à Nice pour une troisième édition très chaude au Frigo 16. Au programme, une nuit clubbing perreo et musiques urbaines avec les DJs Driver MC, Kana J et ATNN. Attends-toi à une déferlante de reggaeton, dembow, shatta et baile funk pour danser jusqu'au bout de la nuit. Ouverture des portes à 23h30 avec des préventes dès 13,70 euros en ligne. Des navettes gratuites relient le centre-ville de Nice au 109.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.86,
+      "buzz_raison": "Marque de soirée reggaeton très rassembleuse auprès des 18-25 ans de la région.",
+      "accroche": "La folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice.",
+      "instagram": [
+        "frigo.16",
+        "pandaevents06",
+        "mamacitaparis"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/mamacita-frigo-16",
+          "prix": 0
+        },
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/mamacita-billet/idmanif/677083",
+          "prix": 13.7
+        },
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/agenda/mamacita-a-nice-05-12-2026/",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "ticketmaster.fr",
+        "panda-events.com",
+        "Panda Events",
+        "Shotgun"
+      ],
+      "via_veille": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "The First Talk Show — Cabaret Icônes 3",
+      "start": "2026-12-12T18:30:00.000Z",
+      "venue": "Stockfish",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/the-first-talk-show-icones-3",
+      "image": "evenements/auto/8a36a1bb8a65.jpg",
+      "price": 16.5,
+      "tags": [
+        "pop",
+        "drag show",
+        "variété festive",
+        "cabaret"
+      ],
+      "description": "",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Format cabaret pop déjanté et inclusif dans la salle étudiante du Stockfish.",
+      "accroche": "Show drag et talk-show hybride avec Tati Galaxy et la scène niçoise au Stockfish.",
+      "instagram": [
+        "tatigalaxy",
+        "le_stockfish"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/the-first-talk-show-icones-3",
+          "prix": 16.5
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "enrichi": true
+    }
+  ],
+  "titre": "6 sorties qu'on valide",
+  "tags": [
+    [],
+    [
+      "highclubnice"
+    ],
+    [
+      "playachica_official",
+      "la_dinette__"
+    ],
+    [
+      "lafouine78"
+    ],
+    [
+      "frigo.16",
+      "pandaevents06"
+    ],
+    [
+      "stockfishnice"
+    ]
+  ],
+  "collabs": [
+    "lafouine78",
+    "highclubnice",
+    "stockfishnice"
+  ],
+  "photo": "danse",
+  "mise": "haut",
   "choix": {
-    "creneau": "18",
-    "accroche-spot": "defi",
-    "fonction-spot": [
-      "gratuit",
-      "filtre-ville"
+    "creneau": "16",
+    "seuil-qualite": 0.55,
+    "titre-commercial": "fvehbq",
+    "mise-couverture": "bas",
+    "intro-commercial": "14w9owd",
+    "question-commercial": "1bug7ub",
+    "suivre": "15xhszt",
+    "site": "1mt90u2",
+    "hashtags-local": [
+      "#nicenightlife",
+      "#cotedazur"
+    ],
+    "hashtags-commercial": [
+      "#toulonbynight",
+      "#club"
     ]
   },
-  "features": [],
-  "nb_images": 0,
-  "story_video": "reel-2026-11-23.mp4",
+  "features": [
+    "genre:commercial",
+    "source:xceed",
+    "style:techno",
+    "style:trance",
+    "lieu:high-club",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "style:afro",
+    "style:hip-hop",
+    "lieu:playa-chica",
+    "ville:cannes",
+    "prix:moyen",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "style:afro",
+    "style:rap",
+    "lieu:sky-club-sky-beach-casino-de-beaulieu",
+    "ville:beaulieu-sur-mer",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "style:shatta",
+    "style:reggaeton",
+    "lieu:frigo-16",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:stockfish",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:jour"
+  ],
+  "nb_images": 7,
+  "story": "story.jpg",
   "a_tester": []
 }
