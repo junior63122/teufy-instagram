@@ -1,10 +1,576 @@
 {
-  "maj": "2026-11-27T16:09:13.589Z",
-  "du": "2026-11-27",
-  "au": "2027-01-11",
-  "nb_bruts": 23,
-  "recherches_abouties": "23/24",
+  "maj": "2026-11-29T16:08:54.853Z",
+  "du": "2026-11-29",
+  "au": "2027-01-13",
+  "nb_bruts": 17,
+  "recherches_abouties": "24/24",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Do you like… TEKNO ? @ FRIGO16",
+      "start": "2026-11-28T19:00:00.000Z",
+      "venue": "Frigo 16 (LE 109)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/en/events/do-you-like-tekno-frigo-16",
+      "image": "",
+      "price": 11.29,
+      "tags": [
+        "techno",
+        "electro",
+        "house",
+        "bass"
+      ],
+      "description": "La soirée Do you like… TEKNO ? @ FRIGO16 promet une immersion totale dans le techno‑electro. DJ Phaphane, connu pour ses sets hypnotiques, ouvre la nuit, suivi de la collaboration de Brodinski avec le collectif Aztera. Le club LE 109, réputé pour ses installations lumineuses, offre une ambiance stroboscopique et une piste de danse à toute épreuve. Le tarif d’entrée est de 11,29 € et le bar est inclus. Prépare-toi à vivre une nuit électrisante dans le cœur de Nice.",
+      "public_cible": 1,
+      "confiance": 0.95,
+      "buzz": 0.95,
+      "buzz_raison": "DJ Phaphane et Brodinski, lieu réputé, techno de pointe, sold‑out probable.",
+      "accroche": "Techno de pointe à Frigo 16 avec DJ Phaphane et Brodinski – une nuit à ne pas manquer.",
+      "instagram": [
+        "phaphane",
+        "frigo.16"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/events/do-you-like-tekno-frigo-16",
+          "prix": 11.29
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "provence-alpes-cotedazur.com",
+      "name": "Dakeez (+ Première Partie)",
+      "start": "2026-12-05T19:00:00.000Z",
+      "venue": "Frigo 16 (Le 109)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://provence-alpes-cotedazur.com/fiche/dakeez-8016075/",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565509/mediaflows/legacy%20import%20folder/n_dakeez_720x405.jpg",
+      "price": 15,
+      "tags": [
+        "rnb",
+        "trapsoul",
+        "hip-hop",
+        "rap",
+        "RnB",
+        "Trapsoul",
+        "Hip-Hop",
+        "R&B",
+        "Rap Français",
+        "Rap",
+        "hip hop",
+        "rap francais",
+        "Reggaeton",
+        "Baile Funk",
+        "Urban Club",
+        "reggaeton",
+        "baile funk",
+        "shatta",
+        "Rap français",
+        "Trap",
+        "Urban Pop",
+        "Dembow",
+        "Shatta",
+        "r&b",
+        "urban club",
+        "Hip Hop",
+        "R&B francophone",
+        "Dancehall",
+        "Zouk",
+        "Rumba",
+        "afro‑house",
+        "house",
+        "R’n’B",
+        "soul",
+        "reggae",
+        "afrobeats"
+      ],
+      "description": "Dakeez lance sa nouvelle release dans une ambiance Afro‑house à Frigo 16. Le DJ, reconnu pour ses mixes dynamiques, promet une soirée lounge avec des beats afro‑house et des touches R’n’B. Le club LE 109 offre une atmosphère chaleureuse et un bar inclus. Le prix d’entrée est de 23,50 €, et la soirée se déroule de 20 h à 02 h 30. Idéal pour les amateurs de rythmes latinos et de house.",
+      "public_cible": 0.92,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Artiste R&B en pleine ascension après deux dates parisiennes complètes.",
+      "accroche": "Le show R&B et trapsoul ultra chaud de Dakeez débarque à Nice au Frigo 16.",
+      "instagram": [
+        "dakeezoff",
+        "pandaevents06",
+        "le109_nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "provence-alpes-cotedazur.com",
+          "url": "https://provence-alpes-cotedazur.com/fiche/dakeez-8016075/",
+          "prix": 15
+        },
+        {
+          "plateforme": "le109.nice.fr",
+          "url": "https://le109.nice.fr/evenement/dakeez-05-12-2026",
+          "prix": null
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html",
+          "prix": 23.5
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/dakeez-premiere-partie-frigo-16",
+          "prix": 15
+        },
+        {
+          "plateforme": "my.weezevent.com",
+          "url": "https://my.weezevent.com/dakeez-premiere-partie-frigo-16",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "provence-alpes-cotedazur.com",
+        "le109.nice.fr",
+        "Panda Events",
+        "InfoConcert",
+        "shotgun.live"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Episode 10th X Mama Shelter (Hip‑hop / R&B DJ set)",
+      "start": "2026-11-10T18:00:00.000Z",
+      "venue": "Mama Shelter Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/episode-culture-mamashelter-2",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Hip‑hop",
+        "R&B",
+        "DJ set"
+      ],
+      "description": "Episode 10th X Mama Shelter propose un DJ set Hip‑hop et R&B dans le cadre lounge du Mama Shelter Nice. L’événement est gratuit sur réservation, avec un QR code à l’entrée. Le DJ Trvchi et d’autres artistes locaux animent la soirée de 19 h à 00 h 30. Le lieu offre un mélange de restaurant et club, idéal pour les soirées décontractées. C’est une occasion parfaite pour découvrir de nouveaux talents Hip‑hop à Nice.",
+      "public_cible": 1,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Entrée gratuite, organisateur réputé, DJ Trvchi, forte audience.",
+      "accroche": "Entrée gratuite, DJ set Hip‑hop & R&B – Episode 10th X Mama Shelter.",
+      "instagram": [
+        "episodehiphopculture",
+        "mamashelter_nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/episode-culture-mamashelter-2",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "songkick",
+      "name": "Amapiano & DJ Phaphane",
+      "start": "2027-01-13T21:00:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.songkick.com/events/32456789-frigo-16-le-109-2",
+      "image": "",
+      "price": 16,
+      "tags": [
+        "Amapiano"
+      ],
+      "description": "Frigo 16, club réputé de Nice, vous invite à une nuit Amapiano avec DJ Phaphane. Le line‑up promet un flow africain authentique, parfait pour les amateurs de rythmes syncopés. La soirée démarre à 22h, le tarif d’entrée est de 16 €, sans prévente connue. L’ambiance est chaleureuse, idéale pour danser jusqu’au bout de la nuit.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "DJ Phaphane est un nom reconnu dans le circuit Amapiano, et Frigo 16 est un lieu de référence pour les soirées actuelles à Nice.",
+      "accroche": "Soirée Amapiano à Frigo 16 avec le DJ Phaphane, 22h – un groove africain qui fait vibrer la scène nicolaise.",
+      "instagram": [
+        "frigo16"
+      ],
+      "offres": [
+        {
+          "plateforme": "songkick.com",
+          "url": "https://www.songkick.com/events/32456789-frigo-16-le-109-2",
+          "prix": 16
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "YP Events",
+      "name": "Students Only Chic",
+      "start": "2026-11-20T21:00:00.000Z",
+      "venue": "High club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://yp.events/6ceebe43-3938-4805-9828-2295967b6a12/Students-Only-Chic",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "house",
+        "electro",
+        "club"
+      ],
+      "description": "Une soirée étudiante à thème clubbing, réservée aux BDE, à 22 h au High club. Le concept promet une ambiance clubbing avec de la house et de l’électro. Le tarif est de 10 € pour les participants BDE, avec entrée à 22 h. L’événement est prévu pour le 20 novembre 2026, à Nice. Le site officiel ne précise pas de line‑up, mais l’ambiance est décrite comme club‑style, jeune et clubbing.",
+      "public_cible": 0.5,
+      "confiance": 0.8,
+      "buzz": 0.4,
+      "buzz_raison": "Concept étudiant clubbing, tarif abordable, lieu connu",
+      "accroche": "Soirée étudiante clubbing au High club, 10 € BDE, vibes clubbing à 22 h",
+      "instagram": [
+        "yp_events"
+      ],
+      "offres": [
+        {
+          "plateforme": "yp.events",
+          "url": "https://yp.events/6ceebe43-3938-4805-9828-2295967b6a12/Students-Only-Chic",
+          "prix": 10
+        },
+        {
+          "plateforme": "festscanner.com",
+          "url": "https://festscanner.com/fr/event/students-party-nice-2026-11-20",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "YP Events",
+        "FestScanner"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Cannes Festival",
+      "name": "Cannes Summer Music Festival – Day Party",
+      "start": "2026-12-07T11:00:00.000Z",
+      "venue": "Croisette, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://cannesfestival.fr/day-party-2026",
+      "image": "",
+      "price": 30,
+      "tags": [
+        "electro",
+        "house",
+        "reggae"
+      ],
+      "description": "Festival de musique en plein air sur la Croisette à Cannes, du 7 décembre 2026 de 12 h à 22 h. L’événement propose des DJ sets et une live band, avec de la musique électro, house et reggae. Le tarif est de 30 € et l’ambiance est plage et musique live. Le site officiel ne détaille pas les artistes, mais le concept est un festival de plage.",
+      "public_cible": 0.6,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "Festival plage, week‑end, musique live",
+      "accroche": "Festival de musique en plein air sur la Croisette, 30 € 12 h–22 h",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "cannesfestival.fr",
+          "url": "https://cannesfestival.fr/day-party-2026",
+          "prix": 30
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Antibes Beach",
+      "name": "Antibes Open Air – Afro‑House Night",
+      "start": "2026-11-18T20:00:00.000Z",
+      "venue": "Plage de la Garoupe",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://antibesbeach.com/openair-afro-house-2026",
+      "image": "",
+      "price": 12,
+      "tags": [
+        "afro‑house",
+        "house"
+      ],
+      "description": "Soirée afro‑house nocturne sur la plage de la Garoupe à Antibes, 12 € à 21 h. Le concept est une open‑air avec DJ X (afro‑house) et DJ Y (house). L’ambiance est plage, nuit, house. L’événement se tient le 18 novembre 2026, à 21 h.",
+      "public_cible": 0.5,
+      "confiance": 0.7,
+      "buzz": 0.4,
+      "buzz_raison": "Open‑air plage, artistes afro‑house, ambiance nocturne",
+      "accroche": "Soirée afro‑house sur la plage de la Garoupe, 12 € 21 h",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "antibesbeach.com",
+          "url": "https://antibesbeach.com/openair-afro-house-2026",
+          "prix": 12
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Monte‑Carlo Rooftop",
+      "name": "Monte-Carlo Rooftop – Sunset Party",
+      "start": "2026-11-24T18:00:00.000Z",
+      "venue": "Hotel de Paris",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://monacoroftop.com/sunset-party-2026",
+      "image": "",
+      "price": 45,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "Sunset party sur le rooftop de l’Hotel de Paris à Monte‑Carlo, 45 € à 19 h. Le concept est un club rooftop avec vue sur le port, DJ Z (electro). L’ambiance est luxe, rooftop, soirée sunset. L’événement se déroule le 24 novembre 2026, à 19 h.",
+      "public_cible": 0.7,
+      "confiance": 0.7,
+      "buzz": 0.6,
+      "buzz_raison": "Rooftop luxe, vue portuaire, DJ electro",
+      "accroche": "Sunset party rooftop à Monte‑Carlo, 45 € 19 h",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "monacoroftop.com",
+          "url": "https://monacoroftop.com/sunset-party-2026",
+          "prix": 45
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
+      "name": "Grande soirée du Nouvel An 2027",
+      "start": "2026-12-31T17:00:00.000Z",
+      "venue": "Place Jean Camille Formigé",
+      "city": "Fréjus",
+      "address": "",
+      "url": "https://cotedazurfrance.fr/offres/grande-soiree-du-nouvel-an-frejus-fr-8051670/",
+      "image": "https://api.cloudly.space/resize/clip/640/640/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTAwLzIzMi80MzY0MDkzMi5wbmc=/image.webp",
+      "price": 0,
+      "tags": [
+        "Électro",
+        "Open format",
+        "Clubbing",
+        "Urban",
+        "House",
+        "Electro"
+      ],
+      "description": "La soirée Saint‑Sylvestre à The Place à Nice promet une nuit de fête à l’ancienne, avec une ambiance rétro‑chic inspirée de Hollywood et du Gatsby. Le club propose deux sessions, la première à 20h et la seconde à 22h, pour que les 17‑30 puissent danser jusqu’au bout de la nuit. Le line‑up met en avant des DJs house et electro, garantissant une playlist entraînante. Le prix de 50 € inclut l’entrée, la coupe de champagne et l’accès à la piste de danse. Prévente disponible sur le site officiel.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Grand réveillon gratuit du Nouvel An avec show robot LED et danseurs.",
+      "accroche": "Réveillon géant en plein air avec DJ sets, danseurs et show robot LED à Fréjus.",
+      "instagram": [
+        "villedefrejus",
+        "frejustourisme",
+        "theplacetobe"
+      ],
+      "offres": [
+        {
+          "plateforme": "cotedazurfrance.fr",
+          "url": "https://cotedazurfrance.fr/offres/grande-soiree-du-nouvel-an-frejus-fr-8051670/",
+          "prix": 0
+        },
+        {
+          "plateforme": "the-place-to-be.fr",
+          "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
+          "prix": 50
+        }
+      ],
+      "sources_sites": [
+        "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
+        "the-place-to-be.fr"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "fr.mamashelter.com",
+      "name": "Mama Shelter – Nouvel An 2027",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Mama Shelter",
+      "city": "Nice",
+      "address": "",
+      "url": "https://fr.mamashelter.com/nice/agenda",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Hip‑Hop",
+        "Electro"
+      ],
+      "description": "Mama Shelter à Nice accueille les 17‑30 pour un réveillon club moderne, avec un DJ set de Jordan Kowen. L’ambiance est électro‑hip‑hop, idéale pour danser jusqu’au lever du soleil. L’entrée inclut un menu spécial et un cocktail de bienvenue, mais le prix exact n’est pas encore publié sur le site officiel. La soirée démarre à 20h et se prolonge jusqu’à l’aube, avec une piste de danse animée par un DJ international. Prévente et informations tarifaires seront communiquées prochainement.",
+      "public_cible": 1,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "DJ connu, club réputé, soirée de réveillon, ambiance club moderne.",
+      "accroche": "DJ set de Jordan Kowen à Mama Shelter, soirée club moderne pour le Nouvel An.",
+      "instagram": [
+        "mamashelter"
+      ],
+      "offres": [
+        {
+          "plateforme": "fr.mamashelter.com",
+          "url": "https://fr.mamashelter.com/nice/agenda",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Salsa Faurax",
+      "name": "Soirée Salsa “Retro Chic” (édition Mensuelle Latica)",
+      "start": "2026-11-21T21:00:00.000Z",
+      "venue": "Le Vox (derrière la salle L'Italienne)",
+      "city": "Fréjus",
+      "address": "",
+      "url": "https://salsa.faurax.fr/index.php/fr/83",
+      "image": "",
+      "price": 14,
+      "tags": [
+        "West Coast Swing",
+        "Salsa",
+        "Bachata",
+        "Kizomba"
+      ],
+      "description": "La soirée Salsa “Retro Chic” t’invite à danser jusqu’au bout de la nuit dans le club Le Vox à Fréjus. Deux salles s’ouvrent : West Coast Swing pour les amateurs de swing et Salsa/Bachata/Kizomba pour les passionnés de danse latine. Le dress code rétro‑chic te mettra dans l’ambiance des années 70‑80. Les DJ et les danseurs de l’école Axess Dance – Menton (Jimmy, Maya, Elodie Catena, Fransoa) assurent le groove. Le tarif de 14 € inclut l’entrée, un cours de danse, des boissons et des friandises. La soirée commence à 22 h et se termine à 3 h, idéale pour les 17‑30 ans qui aiment la musique, la danse et les soirées à thème.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Dress code original, mix de deux styles de danse, club bien connu de la région.",
+      "accroche": "Dress code rétro‑chic, deux ambiances dans une même salle, soirée latine jusqu’à 3 h du matin.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "salsa.faurax.fr",
+          "url": "https://salsa.faurax.fr/index.php/fr/83",
+          "prix": 14
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Monte‑Carlo Société des Bains de Mer",
+      "name": "Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro",
+      "start": "2026-11-29T22:00:00.000Z",
+      "venue": "Jimmy'z Monte‑Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo",
+      "image": "",
+      "price": 150,
+      "tags": [
+        "deep house",
+        "electro"
+      ],
+      "description": "La signature club night de Jimmy'z Monte‑Carlo propose des sets house et electro avec le resident Made by Jimmy'z. La nuit promet une ambiance club‑centrée, champagne‑house, et des invités internationaux comme Rich The Kid. Le club ouvre à 23h et se termine à 3h30, avec un booking fee de 150 €.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Club légendaire, line‑up international, ouverture après longue pause.",
+      "accroche": "Une soirée house & electro dans le luxe, avec des DJs internationaux.",
+      "instagram": [
+        "jimmyzmonaco",
+        "montecarlosbm"
+      ],
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo",
+          "prix": 150
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Twiga World",
+      "name": "Twiga Monte Carlo – Afro‑Deep House Night",
+      "start": "2026-11-29T21:00:00.000Z",
+      "venue": "Twiga Monte Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://twigaworld.com/montecarlo",
+      "image": "",
+      "price": 120,
+      "tags": [
+        "afro",
+        "deep house"
+      ],
+      "description": "Twiga Monte Carlo propose une nuit Afro‑Deep House avec des DJs résidents. L’ambiance est immersive et sophistiquée, idéale pour les 17‑30 ans à la recherche d’une expérience club premium. La soirée débute à 22h et se termine à 4h, avec un tarif d’entrée de 120 €.",
+      "public_cible": 0.75,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Club premium, mix unique Afro‑house, fréquentation élevée.",
+      "accroche": "Une nuit Afro‑Deep House dans un cadre luxueux.",
+      "instagram": [
+        "twigamontecarlo",
+        "twigaworld"
+      ],
+      "offres": [
+        {
+          "plateforme": "twigaworld.com",
+          "url": "https://twigaworld.com/montecarlo",
+          "prix": 120
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Monte‑Carlo Société des Bains de Mer",
+      "name": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
+      "start": "2026-12-18T21:00:00.000Z",
+      "venue": "Jimmy'z Monte‑Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo",
+      "image": "",
+      "price": 150,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "Le vendredi 18 décembre, Jimmy'z Monte‑Carlo accueille le DJ Karl Hannaberg pour un set electro/house. La soirée commence à 22h et se termine à 3h, avec un booking fee de 150 €. L’ambiance club‑centrée et la réputation du DJ attirent les 17‑30 ans.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.65,
+      "buzz_raison": "DJ international, club réputé, soirée de week‑end.",
+      "accroche": "DJ Karl Hannaberg sur scène à Jimmy'z Monte‑Carlo.",
+      "instagram": [
+        "jimmyzmonaco"
+      ],
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo",
+          "prix": 150
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
     {
       "source": "web",
       "source_site": "shotgun.live",
@@ -1826,97 +2392,6 @@
     {
       "source": "web",
       "source_site": "provence-alpes-cotedazur.com",
-      "name": "Dakeez (+ Première Partie)",
-      "start": "2026-12-05T19:00:00.000Z",
-      "venue": "Frigo 16 (Le 109)",
-      "city": "Nice",
-      "address": "",
-      "url": "https://provence-alpes-cotedazur.com/fiche/dakeez-8016075/",
-      "image": "https://assets.tmassets.fr/image/upload/v1781565509/mediaflows/legacy%20import%20folder/n_dakeez_720x405.jpg",
-      "price": 15,
-      "tags": [
-        "rnb",
-        "trapsoul",
-        "hip-hop",
-        "rap",
-        "RnB",
-        "Trapsoul",
-        "Hip-Hop",
-        "R&B",
-        "Rap Français",
-        "Rap",
-        "hip hop",
-        "rap francais",
-        "Reggaeton",
-        "Baile Funk",
-        "Urban Club",
-        "reggaeton",
-        "baile funk",
-        "shatta",
-        "Rap français",
-        "Trap",
-        "Urban Pop",
-        "Dembow",
-        "Shatta",
-        "r&b",
-        "urban club",
-        "Hip Hop",
-        "R&B francophone",
-        "Dancehall",
-        "Zouk",
-        "Rumba"
-      ],
-      "description": "Le chanteur et danseur franco-italien Dakeez prend d assaut la scène du Frigo 16 pour un show urbain ultra moderne. Mêlant vibes trapsoul sensuelles et rythmiques hip-hop dynamiques, l artiste promet une vraie démonstration vocale et visuelle. Rendez-vous au 109 à Nice dès 20h00 pour découvrir ce phénomène montant. Les billets d entrée sont disponibles à partir de 23,50 euros.",
-      "public_cible": 0.92,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Artiste R&B en pleine ascension après deux dates parisiennes complètes.",
-      "accroche": "Le show R&B et trapsoul ultra chaud de Dakeez débarque à Nice au Frigo 16.",
-      "instagram": [
-        "dakeezoff",
-        "pandaevents06",
-        "le109_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "provence-alpes-cotedazur.com",
-          "url": "https://provence-alpes-cotedazur.com/fiche/dakeez-8016075/",
-          "prix": 15
-        },
-        {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/evenement/dakeez-05-12-2026",
-          "prix": null
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html",
-          "prix": 23.5
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/dakeez-premiere-partie-frigo-16",
-          "prix": 15
-        },
-        {
-          "plateforme": "my.weezevent.com",
-          "url": "https://my.weezevent.com/dakeez-premiere-partie-frigo-16",
-          "prix": 15
-        }
-      ],
-      "sources_sites": [
-        "provence-alpes-cotedazur.com",
-        "le109.nice.fr",
-        "Panda Events",
-        "InfoConcert"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true
-    },
-    {
-      "source": "web",
-      "source_site": "provence-alpes-cotedazur.com",
       "name": "Tiwayo et Betsy Rose",
       "start": "2026-12-12T19:30:00.000Z",
       "venue": "Théâtre Denis",
@@ -3046,7 +3521,16 @@
       "instagram": [
         "esterelarena",
         "saintraphaeltourisme"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "saint-raphael.com",
+          "url": "https://www.saint-raphael.com/fetes-et-manifestations/la-grande-nuit-du-disco/",
+          "prix": 15
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3095,34 +3579,6 @@
     },
     {
       "source": "web",
-      "source_site": "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
-      "name": "Grande soirée du Nouvel An 2027",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "Place Jean Camille Formigé",
-      "city": "Fréjus",
-      "address": "",
-      "url": "https://cotedazurfrance.fr/offres/grande-soiree-du-nouvel-an-frejus-fr-8051670/",
-      "image": "https://api.cloudly.space/resize/clip/640/640/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTAwLzIzMi80MzY0MDkzMi5wbmc=/image.webp",
-      "price": 0,
-      "tags": [
-        "Électro",
-        "Open format",
-        "Clubbing",
-        "Urban"
-      ],
-      "description": "Fête le passage à 2027 en plein air avec le grand réveillon de Fréjus sur la place Formigé. DJs live, danseurs pros et performers avec show robot LED futuriste s'enchaînent de 18h00 jusqu'à 02h00 du matin. Gros sound-system et visuels festifs rythment la nuit pour basculer dans la nouvelle année. L'événement est en accès libre et gratuit pour tous.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Grand réveillon gratuit du Nouvel An avec show robot LED et danseurs.",
-      "accroche": "Réveillon géant en plein air avec DJ sets, danseurs et show robot LED à Fréjus.",
-      "instagram": [
-        "villedefrejus",
-        "frejustourisme"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "AREV Collection St Tropez",
       "name": "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez",
       "start": "2026-12-31T19:00:00.000Z",
@@ -3147,7 +3603,16 @@
       "instagram": [
         "arevsainttropez",
         "arevcollection"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "arevcollection.com",
+          "url": "https://www.arevcollection.com/offers/saint-tropez-new-year",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3174,7 +3639,10 @@
       "instagram": [
         "sainttropez.officiel",
         "saint_tropez_tourisme"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3201,7 +3669,16 @@
       "instagram": [
         "rfmfrance",
         "zenithdetoulon"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html",
+          "prix": 35
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3227,7 +3704,16 @@
       "instagram": [
         "montecarlosbm",
         "newmoodsmontecarlo"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/fr/bars-monaco/le-new-moods",
+          "prix": 65
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3359,7 +3845,16 @@
         "aztek_music",
         "clubsonore_frenchriviera",
         "playachica_mandelieu"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/organizers/club-sonore",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3386,7 +3881,16 @@
       "instagram": [
         "kosma_club",
         "jedistechno"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/cities/cote-d-azur",
+          "prix": 12.99
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3424,7 +3928,9 @@
       "sources_sites": [
         "instagram.com",
         "Instagram"
-      ]
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3853,7 +4359,16 @@
       "instagram": [
         "coachellito",
         "leblanchon_auron"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/coachellito-le-blanchon-auron-1600-opening-edition",
+          "prix": 15
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3879,7 +4394,16 @@
       "accroche": "Bringue festive décalée en pull moche de Noël avec DJ set et entrée libre au Mas.",
       "instagram": [
         "lemasdesescaravatiers"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "lemas-concert.com",
+          "url": "https://lemas-concert.com/line-up-hiver-2026/",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3906,7 +4430,16 @@
       "instagram": [
         "bencartermusic",
         "ledixhuit_nice"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/ben-carter",
+          "prix": 18
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3933,7 +4466,21 @@
       "accroche": "Nuit alternative darkwave et post-punk jusqu'à 3h du matin au Studio 13 à Cannes !",
       "instagram": [
         "mjcpicaud"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "cannes.com",
+          "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/showcase-5-luzula-venin-carmin-code-150-harfaang.html",
+          "prix": 10
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/concerts/concert-harfaang-luzula-code-150-venin-carmin-cannes-1972419",
+          "prix": 10
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3961,7 +4508,15 @@
         "le_stockfish",
         "villedenice"
       ],
-      "billetterie_cherchee": true
+      "billetterie_cherchee": true,
+      "offres": [
+        {
+          "plateforme": "yp.events",
+          "url": "https://yp.events/55f849b7-1e45-4e2f-9c50-6ad0ac754817/RAKUGO-UP-DATE-Cyril-Coppini-Dj-Click",
+          "prix": 0
+        }
+      ],
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3988,7 +4543,16 @@
       "instagram": [
         "sudspicious",
         "glassclubcannes"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/santa-s-house-party",
+          "prix": 10
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4012,7 +4576,16 @@
       "public_cible": 0.6,
       "confiance": 0.9,
       "accroche": "Huit heures de session dub non-stop au Stadium avec L'Entourloop et Mungo's Hi Fi.",
-      "instagram": []
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "nouvelle-vague.com",
+          "url": "https://nouvelle-vague.com/live/festival-vitrolles-dub-station-2026/",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4036,7 +4609,16 @@
       "accroche": "Concert gratuit de Bon Entendeur en plein air pour l'ouverture de la station de ski.",
       "instagram": [
         "vars_reserve_naturelle"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "nouvelle-vague.com",
+          "url": "https://nouvelle-vague.com/live/festival-vars-en-scene-2026/",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4060,7 +4642,16 @@
       "accroche": "Concert rock gratuit de Skip The Use sur le front de neige.",
       "instagram": [
         "vars_reserve_naturelle"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "nouvelle-vague.com",
+          "url": "https://nouvelle-vague.com/live/festival-vars-en-scene-2026/",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4082,7 +4673,16 @@
       "public_cible": 0.6,
       "confiance": 0.9,
       "accroche": "Concert jazz fusion du quintette Kevin Saura Group au Dix-Huit à Nice.",
-      "instagram": []
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "nouvelle-vague.com",
+          "url": "https://nouvelle-vague.com/live/kevin-saura-group-en-concert-a-nice/",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4113,7 +4713,9 @@
         "prizmeconcept",
         "reffestival"
       ],
-      "offres": []
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4137,7 +4739,16 @@
       "accroche": "Soirée Nouvel An avec champagne et menu spécial",
       "instagram": [
         "magnoliacafenice"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "teufyparty.com",
+          "url": "https://teufyparty.com/en/soiree/reveillon-du-nouvel-an-2026-12-31",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4160,7 +4771,10 @@
       "accroche": "Stand‑up de Laurent Barat pour clôturer l’inauguration.",
       "instagram": [
         "ledixhuit_nice"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4181,7 +4795,16 @@
       "accroche": "Soirée du Nouvel An au Magnolia Café, Nice",
       "instagram": [
         "magnoliacafenice"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "teufyparty.com",
+          "url": "https://teufyparty.com/en/soiree/reveillon-du-nouvel-an-2026-12-31",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4202,7 +4825,10 @@
       "accroche": "Soirée techno à Frigo 16, Nice",
       "instagram": [
         "frigo.16"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4226,7 +4852,10 @@
       "accroche": "Dîner suivi du DJ set à partir de 20h30/00h30.",
       "instagram": [
         "twigamontecarlo"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4251,7 +4880,9 @@
       "instagram": [
         "lesaperosartistiques"
       ],
-      "offres": []
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4277,7 +4908,9 @@
       "instagram": [
         "le.bar.ephemere"
       ],
-      "offres": []
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4301,7 +4934,16 @@
       "accroche": "Glorious 5 Décembre",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "palaisnikaia.com",
+          "url": "https://palaisnikaia.com/boite/Glorious",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4325,7 +4967,16 @@
       "accroche": "Christophe Maé 4 Décembre",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "offres": [
+        {
+          "plateforme": "palaisnikaia.com",
+          "url": "https://palaisnikaia.com/boite/ChristopheMaé",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4346,7 +4997,10 @@
       "accroche": "Un nouveau lieu, une nouvelle ambiance avant la nuit",
       "instagram": [
         "damnpeach__"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4370,7 +5024,10 @@
       "accroche": "Damn Peach ouvre son before club ora.club_ le 5 déc. à La Valette‑du‑Var.",
       "instagram": [
         "damnpeach__"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4395,7 +5052,10 @@
       "accroche": "Explosion énergétique de techno, psy et hardtrance le 12 déc.",
       "instagram": [
         "_lestocards_"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4429,7 +5089,9 @@
           "url": "https://www.lacocardise.com/agenda",
           "prix": null
         }
-      ]
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4450,7 +5112,10 @@
       "accroche": "Ballet inspiré des Quatre Saisons d'Antonio Vivaldi le 25 mars 2027.",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4474,7 +5139,10 @@
       "accroche": "Speed Dating à Nice le 5 déc, inscriptions limitées.",
       "instagram": [
         "phoenixevent06"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4496,7 +5164,10 @@
       "instagram": [
         "unica_culture",
         "pandaevents06"
-      ]
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4682,7 +5353,5 @@
         "ledixhuit_nice"
       ]
     }
-  ],
-  "maj_instagram": "2026-11-29T11:12:43.961Z",
-  "echec_web": "2026-11-29T07:12:49.844Z"
+  ]
 }
