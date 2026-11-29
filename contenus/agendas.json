@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T07:13:40.792Z",
+ "maj": "2026-11-29T14:18:51.699Z",
  "rapport": [
   {
    "source": "datatourisme",
@@ -99,23 +99,6 @@
   },
   {
    "source": "datatourisme",
-   "name": "La grande farandole - Aix Balèti",
-   "start": "2026-12-05T16:00:00.000Z",
-   "end": "2026-12-05T17:30:00.000Z",
-   "venue": "",
-   "city": "Aix-en-Provence",
-   "address": "Remontée du cours Mirabeau jusqu’à la scène, 13090, Aix-en-Provence",
-   "lat": 43.526499,
-   "lng": 5.447102,
-   "url": "https://aixbaleti.wixsite.com/aixbaleti",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/245/115/35943413.jpg",
-   "price": null,
-   "tags": [],
-   "description": "C'est sur le cours Mirabeau que vous pourrez participer à une farandole géante, la plus grande du monde peut-être avec votre participation !",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
    "name": "Brahim Samba",
    "start": "2027-01-08T19:30:00.000Z",
    "end": "2027-01-08T22:30:00.000Z",
@@ -175,6 +158,27 @@
     "CulturalEvent"
    ],
    "description": "LE 6MIC et la Boite à MUS' vous invitent à danser sous les rythmes du Cap Vert et d'ailleurs avec Radio Mindelo !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Music & Wine",
+   "start": "2026-12-07T17:30:00.000Z",
+   "end": "2026-12-07T21:00:00.000Z",
+   "venue": "Drôle d'Endroit",
+   "city": "Aix-en-Provence",
+   "address": "14 rue Annonerie Vieille, 13100, Aix-en-Provence",
+   "lat": 43.528113,
+   "lng": 5.447756,
+   "url": "http://droledendroit-aix.com/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/78/211/43832142.jpeg",
+   "price": null,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Drôle d’Endroit vous invite à une Music & Wine Session placée sous le signe de la musique, du partage et de la bonne humeur. Luc Stach et Olivier El Capitan prennent les platines pour une soirée DJ aux couleurs des années 60.",
    "popularite": null
   }
  ]
