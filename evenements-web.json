@@ -862,52 +862,6 @@
     {
       "source": "web",
       "source_site": "shotgun.live",
-      "name": "Dj K-Net (Resident) : Techno / Tribe",
-      "start": "2026-11-29T04:00:00.000Z",
-      "venue": "L'Antre Bar Electro",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/dj-k-net-resident-techno-tribe",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/IMG_1888_ctuzyw.jpg",
-      "price": 11,
-      "tags": [
-        "techno",
-        "tribe",
-        "Techno",
-        "Tribe",
-        "Acid House",
-        "Techno Old School"
-      ],
-      "description": "Pour prolonger ton week-end, le résident emblématique DJ K-Net prend le contrôle des platines pour un set authentique exclusivement sur vinyles. Il enchaînera pépites techno, tribe et acid house dans le sous-sol de L'Antre de 05h00 à 09h00 du matin. Une formule idéale pour les puristes qui veulent danser jusqu'à l'aube. Tarif unique de 11 € comprenant un shot.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "L'un des rares afters électro officiels ouverts dès 5h du matin à Nice.",
-      "accroche": "L'after techno officiel au petit matin pour prolonger la nuit à Nice.",
-      "instagram": [
-        "lantre_nice",
-        "lantretechno"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/dj-k-net-resident-techno-tribe",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun",
-        "Shotgun.live",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
       "name": "Ref Session #18 Acid Pauli @ Frigo 16",
       "start": "2026-12-04T19:00:00.000Z",
       "venue": "Frigo 16",
@@ -4422,30 +4376,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "After techno – DJ K‑NET",
-      "start": "2026-11-29T04:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/event/lantretechno-2026-11-29",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "techno",
-        "tribe"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After techno avec le resident DJ K‑NET, 05h‑09h le 29/11 à L'Antre.",
-      "instagram": [
-        "lantretechno"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Tocardise 12/12 – Galingas",
       "start": "2026-12-11T23:00:00.000Z",
       "venue": "Lieu à confirmer (probable Antibes)",
@@ -4705,6 +4635,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-11-29T08:12:25.345Z",
+  "maj_instagram": "2026-11-29T10:12:43.506Z",
   "echec_web": "2026-11-29T07:12:49.844Z"
 }
