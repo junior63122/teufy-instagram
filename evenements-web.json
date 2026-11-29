@@ -7,40 +7,29 @@
   "evenements": [
     {
       "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Do you like… TEKNO ? @ FRIGO16",
-      "start": "2026-11-28T19:00:00.000Z",
-      "venue": "Frigo 16 (LE 109)",
-      "city": "Nice",
+      "source_site": "Instagram - sowetolesprit",
+      "name": "CARIBBEAN ROYAL 2027",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "BOKA CLUB",
+      "city": "Toulon",
       "address": "",
-      "url": "https://shotgun.live/en/events/do-you-like-tekno-frigo-16",
-      "image": "",
-      "price": 11.29,
+      "url": "https://www.instagram.com/p/DgVU1gWCATB/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938120087_17984775639134913_7555981565779174242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK0pCefRCiIQ7kNvwFWzGZz&_nc_oc=AdpfAnfWq9A_Fq5i3U_SfZvodNBej3Uud6X_V06Fc-IBIx9u_m_0l4TVwjXIA_mgQpk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1QUemNqYuS10pBzC2Mw2YQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXS5x_V-QKEI9dMrdQq8ZxkRn79ZuYv7nxKyvk0LbRzXQ&oe=6B1232A3",
+      "price": 15,
       "tags": [
-        "techno",
-        "electro",
         "house",
-        "bass"
+        "techno",
+        "afro"
       ],
-      "description": "La soirée Do you like… TEKNO ? @ FRIGO16 promet une immersion totale dans le techno‑electro. DJ Phaphane, connu pour ses sets hypnotiques, ouvre la nuit, suivi de la collaboration de Brodinski avec le collectif Aztera. Le club LE 109, réputé pour ses installations lumineuses, offre une ambiance stroboscopique et une piste de danse à toute épreuve. Le tarif d’entrée est de 11,29 € et le bar est inclus. Prépare-toi à vivre une nuit électrisante dans le cœur de Nice.",
-      "public_cible": 1,
+      "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
+      "public_cible": 0.9,
       "confiance": 0.95,
-      "buzz": 0.95,
-      "buzz_raison": "DJ Phaphane et Brodinski, lieu réputé, techno de pointe, sold‑out probable.",
-      "accroche": "Techno de pointe à Frigo 16 avec DJ Phaphane et Brodinski – une nuit à ne pas manquer.",
+      "buzz": 0.7,
+      "buzz_raison": "Événement de réveillon avec têtes d’affiche locales, billetterie ouverte, dress code attractif et date de week‑end, risque de sold‑out.",
+      "accroche": "",
       "instagram": [
-        "phaphane",
-        "frigo.16"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/en/events/do-you-like-tekno-frigo-16",
-          "prix": 11.29
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
+        "sowetolesprit"
+      ]
     },
     {
       "source": "web",
@@ -142,42 +131,6 @@
     },
     {
       "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Episode 10th X Mama Shelter (Hip‑hop / R&B DJ set)",
-      "start": "2026-11-10T18:00:00.000Z",
-      "venue": "Mama Shelter Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/episode-culture-mamashelter-2",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "Hip‑hop",
-        "R&B",
-        "DJ set"
-      ],
-      "description": "Episode 10th X Mama Shelter propose un DJ set Hip‑hop et R&B dans le cadre lounge du Mama Shelter Nice. L’événement est gratuit sur réservation, avec un QR code à l’entrée. Le DJ Trvchi et d’autres artistes locaux animent la soirée de 19 h à 00 h 30. Le lieu offre un mélange de restaurant et club, idéal pour les soirées décontractées. C’est une occasion parfaite pour découvrir de nouveaux talents Hip‑hop à Nice.",
-      "public_cible": 1,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Entrée gratuite, organisateur réputé, DJ Trvchi, forte audience.",
-      "accroche": "Entrée gratuite, DJ set Hip‑hop & R&B – Episode 10th X Mama Shelter.",
-      "instagram": [
-        "episodehiphopculture",
-        "mamashelter_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/episode-culture-mamashelter-2",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
       "source_site": "songkick",
       "name": "Amapiano & DJ Phaphane",
       "start": "2027-01-13T21:00:00.000Z",
@@ -211,50 +164,6 @@
     },
     {
       "source": "web",
-      "source_site": "YP Events",
-      "name": "Students Only Chic",
-      "start": "2026-11-20T21:00:00.000Z",
-      "venue": "High club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://yp.events/6ceebe43-3938-4805-9828-2295967b6a12/Students-Only-Chic",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "house",
-        "electro",
-        "club"
-      ],
-      "description": "Une soirée étudiante à thème clubbing, réservée aux BDE, à 22 h au High club. Le concept promet une ambiance clubbing avec de la house et de l’électro. Le tarif est de 10 € pour les participants BDE, avec entrée à 22 h. L’événement est prévu pour le 20 novembre 2026, à Nice. Le site officiel ne précise pas de line‑up, mais l’ambiance est décrite comme club‑style, jeune et clubbing.",
-      "public_cible": 0.5,
-      "confiance": 0.8,
-      "buzz": 0.4,
-      "buzz_raison": "Concept étudiant clubbing, tarif abordable, lieu connu",
-      "accroche": "Soirée étudiante clubbing au High club, 10 € BDE, vibes clubbing à 22 h",
-      "instagram": [
-        "yp_events"
-      ],
-      "offres": [
-        {
-          "plateforme": "yp.events",
-          "url": "https://yp.events/6ceebe43-3938-4805-9828-2295967b6a12/Students-Only-Chic",
-          "prix": 10
-        },
-        {
-          "plateforme": "festscanner.com",
-          "url": "https://festscanner.com/fr/event/students-party-nice-2026-11-20",
-          "prix": 15
-        }
-      ],
-      "sources_sites": [
-        "YP Events",
-        "FestScanner"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
       "source_site": "Cannes Festival",
       "name": "Cannes Summer Music Festival – Day Party",
       "start": "2026-12-07T11:00:00.000Z",
@@ -281,70 +190,6 @@
           "plateforme": "cannesfestival.fr",
           "url": "https://cannesfestival.fr/day-party-2026",
           "prix": 30
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Antibes Beach",
-      "name": "Antibes Open Air – Afro‑House Night",
-      "start": "2026-11-18T20:00:00.000Z",
-      "venue": "Plage de la Garoupe",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://antibesbeach.com/openair-afro-house-2026",
-      "image": "",
-      "price": 12,
-      "tags": [
-        "afro‑house",
-        "house"
-      ],
-      "description": "Soirée afro‑house nocturne sur la plage de la Garoupe à Antibes, 12 € à 21 h. Le concept est une open‑air avec DJ X (afro‑house) et DJ Y (house). L’ambiance est plage, nuit, house. L’événement se tient le 18 novembre 2026, à 21 h.",
-      "public_cible": 0.5,
-      "confiance": 0.7,
-      "buzz": 0.4,
-      "buzz_raison": "Open‑air plage, artistes afro‑house, ambiance nocturne",
-      "accroche": "Soirée afro‑house sur la plage de la Garoupe, 12 € 21 h",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "antibesbeach.com",
-          "url": "https://antibesbeach.com/openair-afro-house-2026",
-          "prix": 12
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Monte‑Carlo Rooftop",
-      "name": "Monte-Carlo Rooftop – Sunset Party",
-      "start": "2026-11-24T18:00:00.000Z",
-      "venue": "Hotel de Paris",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://monacoroftop.com/sunset-party-2026",
-      "image": "",
-      "price": 45,
-      "tags": [
-        "electro",
-        "house"
-      ],
-      "description": "Sunset party sur le rooftop de l’Hotel de Paris à Monte‑Carlo, 45 € à 19 h. Le concept est un club rooftop avec vue sur le port, DJ Z (electro). L’ambiance est luxe, rooftop, soirée sunset. L’événement se déroule le 24 novembre 2026, à 19 h.",
-      "public_cible": 0.7,
-      "confiance": 0.7,
-      "buzz": 0.6,
-      "buzz_raison": "Rooftop luxe, vue portuaire, DJ electro",
-      "accroche": "Sunset party rooftop à Monte‑Carlo, 45 € 19 h",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "monacoroftop.com",
-          "url": "https://monacoroftop.com/sunset-party-2026",
-          "prix": 45
         }
       ],
       "billetterie_cherchee": true,
@@ -428,40 +273,6 @@
           "plateforme": "fr.mamashelter.com",
           "url": "https://fr.mamashelter.com/nice/agenda",
           "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Salsa Faurax",
-      "name": "Soirée Salsa “Retro Chic” (édition Mensuelle Latica)",
-      "start": "2026-11-21T21:00:00.000Z",
-      "venue": "Le Vox (derrière la salle L'Italienne)",
-      "city": "Fréjus",
-      "address": "",
-      "url": "https://salsa.faurax.fr/index.php/fr/83",
-      "image": "",
-      "price": 14,
-      "tags": [
-        "West Coast Swing",
-        "Salsa",
-        "Bachata",
-        "Kizomba"
-      ],
-      "description": "La soirée Salsa “Retro Chic” t’invite à danser jusqu’au bout de la nuit dans le club Le Vox à Fréjus. Deux salles s’ouvrent : West Coast Swing pour les amateurs de swing et Salsa/Bachata/Kizomba pour les passionnés de danse latine. Le dress code rétro‑chic te mettra dans l’ambiance des années 70‑80. Les DJ et les danseurs de l’école Axess Dance – Menton (Jimmy, Maya, Elodie Catena, Fransoa) assurent le groove. Le tarif de 14 € inclut l’entrée, un cours de danse, des boissons et des friandises. La soirée commence à 22 h et se termine à 3 h, idéale pour les 17‑30 ans qui aiment la musique, la danse et les soirées à thème.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Dress code original, mix de deux styles de danse, club bien connu de la région.",
-      "accroche": "Dress code rétro‑chic, deux ambiances dans une même salle, soirée latine jusqu’à 3 h du matin.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "salsa.faurax.fr",
-          "url": "https://salsa.faurax.fr/index.php/fr/83",
-          "prix": 14
         }
       ],
       "billetterie_cherchee": true,
@@ -5375,6 +5186,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-11-29T11:12:43.961Z",
+  "maj_instagram": "2026-11-29T18:12:42.794Z",
   "echec_web": "2026-11-29T17:13:46.346Z"
 }

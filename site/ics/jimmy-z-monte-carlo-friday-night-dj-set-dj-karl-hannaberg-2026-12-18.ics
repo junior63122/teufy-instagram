@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18@te
+ ufy
+DTSTAMP:20261129T182013Z
+DTSTART:20261218T210000Z
+DTEND:20261219T020000Z
+SUMMARY:Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaber
+ g)
+LOCATION:Jimmy'z Monte‑Carlo\, Monaco
+DESCRIPTION:DJ Karl Hannaberg sur scène à Jimmy'z Monte‑Carlo.\nBillets
+  : https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo\nVia Teuf
+ y @teufy_official
+URL:https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Ka
+ rl Hannaberg)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ 
+ Karl Hannaberg)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

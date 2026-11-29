@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29@teufy
+DTSTAMP:20261129T182012Z
+DTSTART:20261129T220000Z
+DTEND:20261130T030000Z
+SUMMARY:Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro
+LOCATION:Jimmy'z Monte‑Carlo\, Monaco
+DESCRIPTION:Une soirée house & electro dans le luxe\, avec des DJs interna
+ tionaux.\nBillets : https://www.montecarlosbm.com/en/nightlife/jimmyz-mont
+ e-carlo\nVia Teufy @teufy_official
+URL:https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & 
+ Electro
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Jimmy'z Monte‑Carlo – Made by Jimmy'z – House 
+ & Electro
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -196,7 +196,7 @@
    "score": 0,
    "soirs": [],
    "details": {
-    "le": "2026-11-29T17:21:45.278Z",
+    "le": "2026-11-29T18:15:52.599Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -1239,9 +1239,19 @@
    "site": "https://www.montecarlosbm.com/fr/bar-monaco/jimmy-z-monte-carlo",
    "description": "Boîte de nuit de la SBM au Sporting Monte-Carlo, avec lagon, jardin japonais et Summer Bar flottant ; saison 2026 mêlant électro, rap et disco.",
    "soirees": [
+    "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
+    "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
    ],
    "prochaines": [
+    {
+     "id": "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
+     "nom": "Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro"
+    },
+    {
+     "id": "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
+     "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)"
+    },
     {
      "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
      "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
@@ -1270,6 +1280,18 @@
     "relu": "verification 2026-11-13"
    },
    "soirs": [
+    [
+     "2026-11-29",
+     "23:00",
+     "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
+     "Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro"
+    ],
+    [
+     "2026-12-18",
+     "22:00",
+     "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
+     "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)"
+    ],
     [
      "2026-12-31",
      "22:00",
@@ -1330,8 +1352,15 @@
    "instagram": "twigamontecarlo",
    "site": "https://twigamontecarlo.com/",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
-   "soirees": [],
-   "prochaines": [],
+   "soirees": [
+    "twiga-monte-carlo-afro-deep-house-night-2026-11-29"
+   ],
+   "prochaines": [
+    {
+     "id": "twiga-monte-carlo-afro-deep-house-night-2026-11-29",
+     "nom": "Twiga Monte Carlo – Afro‑Deep House Night"
+    }
+   ],
    "insta": null,
    "slug": "twiga-monte-carlo-monaco",
    "score": 0,
@@ -1354,9 +1383,19 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "soirs": [],
+   "soirs": [
+    [
+     "2026-11-29",
+     "22:00",
+     "twiga-monte-carlo-afro-deep-house-night-2026-11-29",
+     "Twiga Monte Carlo – Afro‑Deep House Night"
+    ]
+   ],
    "instagram_non_verifie": "twigamontecarlo",
-   "stylesSoirees": []
+   "stylesSoirees": [
+    "house",
+    "afro"
+   ]
   },
   {
    "nom": "Sass Café",
