@@ -2,24 +2,13 @@
   "jour": "2026-11-29",
   "plan": [
     {
-      "type": "offre",
+      "type": "question",
       "cles": [
-        "code-TEUFYxPANDA20"
+        "d-ia-2026-11-20-geh25d"
       ],
       "frames": [
         {
-          "image": "2026-11-29-offre.jpg"
-        }
-      ]
-    },
-    {
-      "type": "astuce",
-      "cles": [
-        "a-vestiaire"
-      ],
-      "frames": [
-        {
-          "image": "2026-11-29-astuce.jpg"
+          "image": "2026-11-29-question.jpg"
         }
       ]
     }
