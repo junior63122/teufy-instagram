@@ -732,7 +732,8 @@
         "clubbing",
         "urban",
         "commercial",
-        "Techno"
+        "Techno",
+        "French Urban Rap"
       ],
       "description": "Rejoins tous les étudiants de la Côte d'Azur pour la soirée High Students dans la boîte incontournable de Nice. Les résidents s'occupent du mix sur deux salles distinctes, entre hits clubbing, bangers hip-hop et reggaeton bouillant. La fête commence à 23h59 pour s'achever au petit matin. Entrée sur place à 15 € ou fast pass coupe-file à 20 € en ligne.",
       "public_cible": 0.95,
@@ -759,8 +760,10 @@
       "offres_cherchees": true,
       "sources_sites": [
         "highclub.fr",
-        "xceed.me"
-      ]
+        "xceed.me",
+        "instagram.com"
+      ],
+      "via_veille": true
     },
     {
       "source": "web",
