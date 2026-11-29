@@ -9821,5 +9821,44 @@
    "m": 183
   },
   "taxi": null
+ },
+ "43.54903,7.0291": {
+  "le": "2026-11-29T22:54:21.586Z",
+  "parkings": [
+   {
+    "nom": "Palais Stéphanie",
+    "type": "underground",
+    "payant": true,
+    "m": 337
+   },
+   {
+    "nom": "Parc Montfleury",
+    "type": "surface",
+    "payant": true,
+    "m": 587
+   },
+   {
+    "nom": "Parking Roseraie",
+    "type": "underground",
+    "payant": true,
+    "m": 600
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Miramar",
+    "type": "bus",
+    "m": 77,
+    "lignes": ""
+   },
+   {
+    "nom": "Pont des Gabres",
+    "type": "bus",
+    "m": 234,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
