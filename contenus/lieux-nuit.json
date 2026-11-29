@@ -10,7 +10,6 @@
    "site": "https://highclub.com/",
    "description": "Grand club de la Promenade des Anglais réunissant plusieurs salles, dont le Studio 47 (années 80 et disco).",
    "soirees": [
-    "showcase-de-marwa-loud-2026-11-28",
     "high-students-2026-12-04",
     "bad-girls-2026-12-05",
     "les-copains-d-abord-2026-12-10",
@@ -20,16 +19,16 @@
    ],
    "prochaines": [
     {
-     "id": "showcase-de-marwa-loud-2026-11-28",
-     "nom": "Showcase de MARWA LOUD"
-    },
-    {
      "id": "high-students-2026-12-04",
      "nom": "HIGH STUDENTS"
     },
     {
      "id": "bad-girls-2026-12-05",
      "nom": "Bad Girls"
+    },
+    {
+     "id": "les-copains-d-abord-2026-12-10",
+     "nom": "Les Copains d'Abord"
     }
    ],
    "insta": {
@@ -60,12 +59,6 @@
     "relu": "verification 2026-11-13"
    },
    "soirs": [
-    [
-     "2026-11-28",
-     "22:00",
-     "showcase-de-marwa-loud-2026-11-28",
-     "Showcase de MARWA LOUD"
-    ],
     [
      "2026-12-04",
      "minuit",
@@ -108,9 +101,9 @@
    "lng": 7.2559561,
    "stylesSoirees": [
     "house",
+    "latino",
     "rap",
-    "commercial",
-    "latino"
+    "commercial"
    ]
   },
   {
@@ -201,7 +194,7 @@
    "score": 0,
    "soirs": [],
    "details": {
-    "le": "2026-11-28T22:37:46.125Z",
+    "le": "2026-11-29T03:10:43.992Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -720,15 +713,10 @@
    "site": "https://glasscannes.com",
    "description": "Bar à cocktails haut de gamme doublé d'un petit club (80 à 90 personnes) à une minute de la Croisette et du Palais des Festivals, tourné vers la house et la deep house.",
    "soirees": [
-    "alex-duff-overdrive-2026-11-28",
     "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
     "nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli-2026-12-31"
    ],
    "prochaines": [
-    {
-     "id": "alex-duff-overdrive-2026-11-28",
-     "nom": "Alex Duff / Overdrive"
-    },
     {
      "id": "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
      "nom": "Santa's House Party — Sud'Spicious X Glass Club"
@@ -745,12 +733,6 @@
    "score": 0,
    "photo": "site/lieux/site-ac23a09caae7-176.webp",
    "soirs": [
-    [
-     "2026-11-28",
-     "minuit",
-     "alex-duff-overdrive-2026-11-28",
-     "Alex Duff / Overdrive"
-    ],
     [
      "2026-12-21",
      "23:00",
@@ -1967,26 +1949,12 @@
    "instagram": "",
    "site": "https://www.facebook.com/bokaclubdelmagot",
    "description": "Discothèque et club karaoké en haut de la corniche du Mourillon, avec soirées DJ et terrasse.",
-   "soirees": [
-    "zouk-love-toulon-edition-chic-2026-11-28"
-   ],
-   "prochaines": [
-    {
-     "id": "zouk-love-toulon-edition-chic-2026-11-28",
-     "nom": "Zouk Love Toulon Edition Chic"
-    }
-   ],
+   "soirees": [],
+   "prochaines": [],
    "insta": null,
    "slug": "boka-club-del-magot-toulon",
    "score": 0,
-   "soirs": [
-    [
-     "2026-11-28",
-     "23:45",
-     "zouk-love-toulon-edition-chic-2026-11-28",
-     "Zouk Love Toulon Edition Chic"
-    ]
-   ],
+   "soirs": [],
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
     "styles": "Discothèque et karaoké · DJ et live : jazz, funk, rock, techno, reggae",
@@ -2003,10 +1971,7 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "stylesSoirees": [
-    "shatta",
-    "latino"
-   ]
+   "stylesSoirees": []
   },
   {
    "nom": "Le Boy's Paradise",

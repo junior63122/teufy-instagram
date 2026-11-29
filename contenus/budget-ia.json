@@ -1,21 +1,21 @@
 {
  "mois": "2026-11",
- "jour": "2026-11-28",
+ "jour": "2026-11-29",
  "total": {
   "anthropic": 32,
   "gemini": 284,
-  "groq": 1726,
-  "tavily": 163
+  "groq": 1741,
+  "tavily": 190
  },
  "aujourdhui": {
-  "groq": 136,
-  "tavily": 30
+  "tavily": 27,
+  "groq": 15
  },
- "euros_jour": 0.12,
+ "euros_jour": 0,
  "euros_mois": 9.524,
  "euros_ia": {
   "anthropic": {
-   "jour": 0.12,
+   "jour": 0,
    "mois": 4.32
   },
   "gemini": {

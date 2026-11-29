@@ -4246,6 +4246,38 @@
         "auteur:bot"
       ],
       "note": null
+    },
+    {
+      "media": "17997413337059541",
+      "id": "pret-2026-11-28-reel-samedi",
+      "type": "pret",
+      "variante": "2026-11-28-reel-samedi",
+      "date": "2026-11-28",
+      "choix": {
+        "creneau": "17"
+      },
+      "features": [],
+      "nb_images": 0,
+      "legende": "Samedi 23 h, le groupe a enfin choisi. Et toi, c'est où ce soir ?\n\nQuelques soirées de ce samedi 28 novembre :\n1. Do You Like... Tekno ? au Frigo 16, Nice, 20 h\n2. Showcase de Marwa Loud, Nice, 22 h\n3. PROVOK et Christian Sims au Bar à Thym, Toulon, 23 h\n4. Spicy Saturday au Honey Club, Juan-les-Pins, minuit\n5. Alex Duff / Overdrive, Cannes, minuit\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça à ton groupe avant qu'il dise « on verra ».\n\n#TeufyParty #soiréenice #cotedazur #nightlife #samedisoir",
+      "titre": "Samedi 23 h, le groupe a enfin choisi",
+      "publie_le": "2026-11-28T17:11:55.232Z",
+      "source": "bot",
+      "caption": "Samedi 23 h, le groupe a enfin choisi. Et toi, c'est où ce soir ?\n\nQuelques soirées de ce samedi 28 novembre :\n1. Do You Like... Tekno ? au Frigo 16, Nice, 20 h\n2. Showcase de Marwa Loud, Nice, 22 h\n3. PROVOK et Christian Sims au Bar à Thym, Toulon, 23 h\n4. Spicy Saturday au Honey Club, Juan-les-Pins, minuit\n5. Alex Duff / Overdrive, Cannes, minuit\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça à ton groupe avant qu'il dise « on verra ».\n\n#TeufyParty #soiréenice #cotedazur #nightlife #samedisoir",
+      "features_generales": [
+        "heure:18h",
+        "jour:sam",
+        "format:carrousel",
+        "type:pret-2026-11-28-reel-samedi",
+        "legende:moyenne",
+        "accroche:question",
+        "hashtag:#teufyparty",
+        "hashtag:#soiréenice",
+        "hashtag:#cotedazur",
+        "hashtag:#nightlife",
+        "hashtag:#samedisoir",
+        "auteur:bot"
+      ],
+      "note": null
     }
   ],
   "abonnes": [
@@ -4332,6 +4364,10 @@
     {
       "date": "2026-11-28",
       "n": 14417
+    },
+    {
+      "date": "2026-11-29",
+      "n": 14415
     }
   ]
 }
