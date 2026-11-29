@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:amapiano-et-dj-phaphane-2027-01-13@teufy
+DTSTAMP:20261129T212014Z
+DTSTART:20270113T210000Z
+DTEND:20270114T020000Z
+SUMMARY:Amapiano & DJ Phaphane
+LOCATION:Frigo 16\, Nice
+DESCRIPTION:Soirée Amapiano à Frigo 16 avec le DJ Phaphane\, 22h –
+  un groove africain qui fait vibrer la scène nicolaise.\nBillets : http
+ s://www.songkick.com/events/32456789-frigo-16-le-109-2\nVia Teufy @teufy_o
+ fficial
+URL:https://www.songkick.com/events/32456789-frigo-16-le-109-2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Amapiano & DJ Phaphane
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Amapiano & DJ Phaphane
+END:VALARM
+END:VEVENT
+END:VCALENDAR
