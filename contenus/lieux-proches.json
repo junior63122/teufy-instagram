@@ -9860,5 +9860,25 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.14865,6.03598": {
+  "le": "2026-11-30T16:09:38.861Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "Digne 1",
+    "type": "bus",
+    "m": 78,
+    "lignes": ""
+   },
+   {
+    "nom": "Léo Lagrange",
+    "type": "bus",
+    "m": 245,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
