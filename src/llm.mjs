@@ -266,6 +266,20 @@ async function githubModels({ L, system, prompt, schema, nom }) {
 
 // --- Claude (optionnel, payant) ---------------------------------------------------
 
+// 30/11/2026 : l'API refuse un tableau avec « minItems » autre que 0 ou 1 (erreur 400 à chaque appel du scénariste : Claude
+// ne pouvait jamais prendre le relais). Le schéma envoyé ramène ces bornes à 1 ; le nombre voulu reste dans la consigne et
+// la réponse est relue ensuite (conforme, relecture du script).
+export function schemaClaude(schema) {
+  const copie = (x) => {
+    if (Array.isArray(x)) return x.map(copie);
+    if (!x || typeof x !== 'object') return x;
+    const o = Object.fromEntries(Object.entries(x).map(([k, v]) => [k, copie(v)]));
+    if (o.type === 'array' && Number.isFinite(o.minItems) && o.minItems > 1) o.minItems = 1;
+    return o;
+  };
+  return copie(schema);
+}
+
 async function claude({ system, prompt, schema, outils = false, L = {} }) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const client = new Anthropic();
@@ -274,7 +288,7 @@ async function claude({ system, prompt, schema, outils = false, L = {} }) {
     const res = await client.beta.messages.stream({
       model: L.modele_claude || 'claude-opus-5-5', max_tokens: 32000, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default', thinking: { type: 'adaptive' }, system, messages,
       ...(outils ? { tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: L.max_recherches_claude ?? 20 }, { type: 'web_fetch_20260209', name: 'web_fetch', max_uses: 25 }] } : {}),
-      ...(schema ? { output_config: { effort: 'medium', format: { type: 'json_schema', schema } } } : {}),
+      ...(schema ? { output_config: { effort: 'medium', format: { type: 'json_schema', schema: schemaClaude(schema) } } } : {}),
     }).finalMessage();
     if (res.stop_reason === 'refusal') throw new Error('refus');
     if (res.stop_reason === 'pause_turn') { messages.push({ role: 'assistant', content: res.content }); continue; }
