@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-au-calypso-decembre-2026-12-01@teufy
+DTSTAMP:20261130T081648Z
+DTSTART:20261201T210000Z
+DTEND:20261202T020000Z
+SUMMARY:Soirée au Calypso – Décembre
+LOCATION:Le Calypso\, Fréjus‑Plage
+DESCRIPTION:Le Calypso enflamme Fréjus‑Plage dès le 1er décembre ave
+ c une soirée électro‑house à ne pas manquer !\nBillets : https://ww
+ w.instagram.com/p/DgVon0tMQkM/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DgVon0tMQkM/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée au Calypso – Décembre
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée au Calypso – Décembre
+END:VALARM
+END:VEVENT
+END:VCALENDAR

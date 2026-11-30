@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:blind-test-party-special-noel-2026-12-03@teufy
+DTSTAMP:20261130T081648Z
+DTSTART:20261203T200000Z
+DTEND:20261204T010000Z
+SUMMARY:Blind Test Party – Spécial Noël
+LOCATION:Le Barathym\, Toulon
+DESCRIPTION:Billets : https://www.instagram.com/p/DgV3WU7uqeB/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/p/DgV3WU7uqeB/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Blind Test Party – Spécial Noël
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Blind Test Party – Spécial Noël
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T17:19:26.399Z",
+ "maj": "2026-11-30T07:18:11.321Z",
  "evenements": [
   {
    "source": "dice",
@@ -18,21 +18,6 @@
   },
   {
    "source": "xceed",
-   "name": "HIGH STUDENTS",
-   "start": "2026-12-04T22:59:00.000Z",
-   "end": "2026-12-05T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-students/253250",
-   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
    "name": "HIGH RED MILL NIGHT STUDENTS",
    "start": "2026-12-11T22:59:00.000Z",
    "end": "2026-12-12T04:00:00.000Z",
@@ -44,6 +29,21 @@
    "price": 20,
    "tags": [],
    "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH STUDENTS",
+   "start": "2026-12-04T22:59:00.000Z",
+   "end": "2026-12-05T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-students/253250",
+   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -134,21 +134,6 @@
    "price": 41.7,
    "tags": [],
    "description": "Taste 3 local wines from the French Riviera paired with French cheeses in a guided and intimate tasting experience.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
    "popularite": null
   },
   {
@@ -374,21 +359,6 @@
    "price": 17.85,
    "tags": [],
    "description": "Join us for a cozy dinner with a new friend, support a local business, and give back! A different restaurant each outing.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
    "popularite": null
   },
   {
@@ -584,21 +554,6 @@
    "price": 0,
    "tags": [],
    "description": "Blind test musical en équipe, 3 manches, des lots à gagner. Team music quiz in 3 rounds with prizes, Old Town Nice.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "L'Apéro Kanaille avec Laka-Naïa aux Folies d'Edmonde",
-   "start": "2026-11-29T17:00:00.000Z",
-   "end": "2026-11-29T23:30:00.000Z",
-   "venue": "Les folies d'Edmonde",
-   "city": "Nice",
-   "address": "16 Rue Benoît Bunico 06300 Nice",
-   "url": "https://www.eventbrite.com/e/billets-lapero-kanaille-avec-laka-naia-aux-folies-dedmonde-2004689447101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197731077%2F1005056076123%2F1%2Foriginal.20261111-001354?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b28591ec4c9a434d5c70273f254090c7",
-   "price": 0,
-   "tags": [],
-   "description": "Apéro drag avec Laka-Naïa : tombola, Kan-Kan et minute de gloire. Drag apéro with Laka-Naïa in Old Town Nice. Free entry.",
    "popularite": null
   },
   {
@@ -813,21 +768,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "L'Apéro Kanaille avec Laka-Naïa aux Folies d'Edmonde",
-   "start": "2026-11-29T17:00:00.000Z",
-   "end": "2026-11-29T23:30:00.000Z",
-   "venue": "Les folies d'Edmonde",
-   "city": "Nice",
-   "address": "16 Rue Benoît Bunico 06300 Nice",
-   "url": "https://www.eventbrite.com/e/billets-lapero-kanaille-avec-laka-naia-aux-folies-dedmonde-2004689447101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197731077%2F1005056076123%2F1%2Foriginal.20261111-001354?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b28591ec4c9a434d5c70273f254090c7",
-   "price": 0,
-   "tags": [],
-   "description": "Apéro drag avec Laka-Naïa : tombola, Kan-Kan et minute de gloire. Drag apéro with Laka-Naïa in Old Town Nice. Free entry.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Soirée Live Music avec Dolce Farniente",
    "start": "2026-12-13T18:30:00.000Z",
    "end": "2026-12-13T21:00:00.000Z",
@@ -918,21 +858,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Now Girls Torino – Incontra nuove amiche a Torino",
-   "start": "2026-11-29T18:30:00.000Z",
-   "end": "2026-11-29T20:00:00.000Z",
-   "venue": "Officine Ferroviarie",
-   "city": "Torino",
-   "address": "12 Corso Germano Sommeiller 10125 Torino",
-   "url": "https://www.eventbrite.it/e/biglietti-now-girls-torino-incontra-nuove-amiche-a-torino-2004062495873",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1183416703%2F2020221083873%2F1%2Foriginal.20260430-101942?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1e175168b15b0777cb664f54547366ea",
-   "price": 9.74,
-   "tags": [],
-   "description": "Un evento per ragazze che vogliono conoscere nuove amiche, condividere esperienze e divertirsi in un ambiente unico !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "IL PAESE DEGLI ZEROMATTI",
    "start": "2027-04-10T19:00:00.000Z",
    "end": "2027-04-10T21:56:00.000Z",
@@ -989,21 +914,6 @@
    "price": 0,
    "tags": [],
    "description": "Interprétation d'œuvres d'orgue et de transcriptions orchestrales",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
    "popularite": null
   },
   {
@@ -1143,21 +1053,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Soirée Speak Easy & animation magicien à Nice (40-50 ans)",
    "start": "2026-12-04T18:00:00.000Z",
    "end": "2026-12-04T22:30:00.000Z",
@@ -1263,21 +1158,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "L'Apéro Kanaille avec Laka-Naïa aux Folies d'Edmonde",
-   "start": "2026-11-29T17:00:00.000Z",
-   "end": "2026-11-29T23:30:00.000Z",
-   "venue": "Les folies d'Edmonde",
-   "city": "Nice",
-   "address": "16 Rue Benoît Bunico 06300 Nice",
-   "url": "https://www.eventbrite.com/e/billets-lapero-kanaille-avec-laka-naia-aux-folies-dedmonde-2004689447101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197731077%2F1005056076123%2F1%2Foriginal.20261111-001354?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b28591ec4c9a434d5c70273f254090c7",
-   "price": 0,
-   "tags": [],
-   "description": "Apéro drag avec Laka-Naïa : tombola, Kan-Kan et minute de gloire. Drag apéro with Laka-Naïa in Old Town Nice. Free entry.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Soirée Live Music avec Dolce Farniente",
    "start": "2026-12-13T18:30:00.000Z",
    "end": "2026-12-13T21:00:00.000Z",
@@ -1334,21 +1214,6 @@
    "price": 0,
    "tags": [],
    "description": "02 // THE CONFIRM",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "PLATEAU D'ACTUALITÉ | Marseille Comedy Club",
-   "start": "2026-11-29T17:30:00.000Z",
-   "end": "2026-11-29T19:00:00.000Z",
-   "venue": "59 Rue de Rome",
-   "city": "Marseille",
-   "address": "59 Rue de Rome 13001 Marseille",
-   "url": "https://www.eventbrite.fr/e/billets-plateau-dactualite-marseille-comedy-club-2002559651826",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194633337%2F2995537418926%2F1%2Foriginal.20260929-150320?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9612d35ea0185fd042643dd268ee4e0e",
-   "price": 12,
-   "tags": [],
-   "description": "Chaque dernier dimanche du mois, le MCC réunit 7 humoristes pour un plateau unique consacré à l’info, avec des sketchs préparés spécialement",
    "popularite": null
   },
   {
@@ -1443,21 +1308,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Eclat de Bach",
    "start": "2026-12-06T15:30:00.000Z",
    "end": "2026-12-06T16:30:00.000Z",
@@ -1499,21 +1349,6 @@
    "price": 154.69,
    "tags": [],
    "description": "Fun karaoke, music quiz night in the heart of Nice. Sing, compete, laugh and enjoy an unforgettable social evening. (group of 10 people max)",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "PLATEAU D'ACTUALITÉ | Marseille Comedy Club",
-   "start": "2026-11-29T17:30:00.000Z",
-   "end": "2026-11-29T19:00:00.000Z",
-   "venue": "59 Rue de Rome",
-   "city": "Marseille",
-   "address": "59 Rue de Rome 13001 Marseille",
-   "url": "https://www.eventbrite.fr/e/billets-plateau-dactualite-marseille-comedy-club-2002559651826",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194633337%2F2995537418926%2F1%2Foriginal.20260929-150320?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9612d35ea0185fd042643dd268ee4e0e",
-   "price": 12,
-   "tags": [],
-   "description": "Chaque dernier dimanche du mois, le MCC réunit 7 humoristes pour un plateau unique consacré à l’info, avec des sketchs préparés spécialement",
    "popularite": null
   },
   {
@@ -1728,21 +1563,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "L'Apéro Kanaille avec Laka-Naïa aux Folies d'Edmonde",
-   "start": "2026-11-29T17:00:00.000Z",
-   "end": "2026-11-29T23:30:00.000Z",
-   "venue": "Les folies d'Edmonde",
-   "city": "Nice",
-   "address": "16 Rue Benoît Bunico 06300 Nice",
-   "url": "https://www.eventbrite.com/e/billets-lapero-kanaille-avec-laka-naia-aux-folies-dedmonde-2004689447101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197731077%2F1005056076123%2F1%2Foriginal.20261111-001354?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b28591ec4c9a434d5c70273f254090c7",
-   "price": 0,
-   "tags": [],
-   "description": "Apéro drag avec Laka-Naïa : tombola, Kan-Kan et minute de gloire. Drag apéro with Laka-Naïa in Old Town Nice. Free entry.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Concert d'orgue du Nouvel An 2027",
    "start": "2027-01-03T15:00:00.000Z",
    "end": "2027-01-03T16:00:00.000Z",
@@ -1814,21 +1634,6 @@
    "price": 17.18,
    "tags": [],
    "description": "Les Quatre Saisons, In furore, La Folia... Un concentré d'énergie et de virtuosité à la lueur des bougies. À ne pas manquer !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Après-midi dansant avec Joël et Dédé à Nice",
-   "start": "2026-11-29T13:30:00.000Z",
-   "end": "2026-11-29T17:00:00.000Z",
-   "venue": "Le quartier du poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/apres-midi-dansant-avec-joel-et-dede-a-nice-tickets-2003569095098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197826110%2F2988009644804%2F1%2Foriginal.20261112-070752?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.557&fp-y=0.263&s=0687cfe1bbe22574bfa13d63bbe319e5",
-   "price": 11.85,
-   "tags": [],
-   "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
    "popularite": null
   },
   {
@@ -2073,19 +1878,19 @@
   }
  ],
  "en_panne": [
+  "https://shotgun.live/fr/cities/nice",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--nice/parties/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
-  "https://shotgun.live/fr/cities/nice",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]

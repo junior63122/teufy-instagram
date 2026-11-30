@@ -201,7 +201,7 @@
    "score": 0,
    "soirs": [],
    "details": {
-    "le": "2026-11-29T22:57:23.274Z",
+    "le": "2026-11-30T08:16:25.548Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -1266,15 +1266,10 @@
    "site": "https://www.montecarlosbm.com/fr/bar-monaco/jimmy-z-monte-carlo",
    "description": "Boîte de nuit de la SBM au Sporting Monte-Carlo, avec lagon, jardin japonais et Summer Bar flottant ; saison 2026 mêlant électro, rap et disco.",
    "soirees": [
-    "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
     "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
    ],
    "prochaines": [
-    {
-     "id": "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
-     "nom": "Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro"
-    },
     {
      "id": "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
      "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)"
@@ -1307,12 +1302,6 @@
     "relu": "verification 2026-11-13"
    },
    "soirs": [
-    [
-     "2026-11-29",
-     "23:00",
-     "jimmy-z-monte-carlo-made-by-jimmy-z-house-et-electro-2026-11-29",
-     "Jimmy'z Monte‑Carlo – Made by Jimmy'z – House & Electro"
-    ],
     [
      "2026-12-18",
      "22:00",
@@ -1379,15 +1368,8 @@
    "instagram": "twigamontecarlo",
    "site": "https://twigamontecarlo.com/",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
-   "soirees": [
-    "twiga-monte-carlo-afro-deep-house-night-2026-11-29"
-   ],
-   "prochaines": [
-    {
-     "id": "twiga-monte-carlo-afro-deep-house-night-2026-11-29",
-     "nom": "Twiga Monte Carlo – Afro‑Deep House Night"
-    }
-   ],
+   "soirees": [],
+   "prochaines": [],
    "insta": null,
    "slug": "twiga-monte-carlo-monaco",
    "score": 0,
@@ -1410,19 +1392,9 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "soirs": [
-    [
-     "2026-11-29",
-     "22:00",
-     "twiga-monte-carlo-afro-deep-house-night-2026-11-29",
-     "Twiga Monte Carlo – Afro‑Deep House Night"
-    ]
-   ],
+   "soirs": [],
    "instagram_non_verifie": "twigamontecarlo",
-   "stylesSoirees": [
-    "house",
-    "afro"
-   ]
+   "stylesSoirees": []
   },
   {
    "nom": "Sass Café",
@@ -2051,14 +2023,39 @@
    "description": "Bar musical du Mourillon (ancien Bar à Thym) avec terrasse, concerts et DJ sets, servant bières, rhums, whiskies et tapas.",
    "partenaire": true,
    "photo": "site/partenaires/023-176.webp",
-   "soirees": [],
-   "prochaines": [],
+   "soirees": [
+    "blind-test-party-special-noel-2026-12-03",
+    "ski-party-2026-12-05"
+   ],
+   "prochaines": [
+    {
+     "id": "blind-test-party-special-noel-2026-12-03",
+     "nom": "Blind Test Party – Spécial Noël"
+    },
+    {
+     "id": "ski-party-2026-12-05",
+     "nom": "Ski Party"
+    }
+   ],
    "insta": {
     "abonnes": 11002
    },
    "slug": "le-barathym-toulon",
    "score": 0,
-   "soirs": [],
+   "soirs": [
+    [
+     "2026-12-03",
+     "21:00",
+     "blind-test-party-special-noel-2026-12-03",
+     "Blind Test Party – Spécial Noël"
+    ],
+    [
+     "2026-12-05",
+     "20:00",
+     "ski-party-2026-12-05",
+     "Ski Party"
+    ]
+   ],
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
     "styles": "Concerts live · DJ sets",
@@ -2076,7 +2073,9 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "stylesSoirees": []
+   "stylesSoirees": [
+    "commercial"
+   ]
   },
   {
    "nom": "Le Spot Mourillon",

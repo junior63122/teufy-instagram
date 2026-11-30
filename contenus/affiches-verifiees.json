@@ -9348,7 +9348,8 @@
  "og|https://www.eventbrite.fr/e/soiree-apres-ski-tickets-2005267477004": "https://www.eventbrite.fr/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198524676%252F2698702644301%252F1%252Foriginal.20261123-112613%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D0ecfbf60e7e87d13edb65b7b3292011b&w=940&q=75",
  "v2|bc76544a68f1": {
   "ok": false,
-  "le": "2026-11-28T07:16:48.035Z",
+  "vide": true,
+  "le": "2026-11-30T07:20:59.889Z",
   "nom": "Soirée après-ski:)",
   "lu": {
    "titre": "",
@@ -9579,5 +9580,96 @@
    "lieu": "Trafalbar"
   },
   "commun": []
+ },
+ "v2|d6d1c43610e1": {
+  "ok": false,
+  "le": "2026-11-30T07:19:37.533Z",
+  "nom": "Soirée au Calypso – Décembre",
+  "lu": {
+   "titre": "NOTRE AGENDA 2026",
+   "dates": [
+    "2026-11-30",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "artistes": [
+    "DJ TAMS"
+   ],
+   "lieu": "aly pso"
+  },
+  "commun": []
+ },
+ "og|https://www.instagram.com/p/DgVon0tMQkM/": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/930932900_122148106785067888_7060864457034608241_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xBFO7x0RKo8Q7kNvwHg2eTt&_nc_oc=AdqRDs1TbpBKJbqVU-CXmXZ3833Fky709swjLNb7tgdU2rxO8icdSR9F6vdlSOGkYxY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=MZy-zOAYgdTmEAHZPAeVbQ&_nc_ss=7c789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVlPeHdjYIlT1nMYB8Skz2DbOZP5dTY4WnUxc-cqrELqw&oe=6B12E5D9",
+ "v2|bb36cc145dfd": {
+  "ok": false,
+  "le": "2026-11-30T07:19:38.709Z",
+  "nom": "Soirée au Calypso – Décembre",
+  "lu": {
+   "titre": "SOIRÉE ÉTUDIANTE",
+   "dates": [
+    "2026-11-30",
+    "2026-12-06"
+   ],
+   "artistes": [
+    "DJ TAMS"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|4db789d190e4": {
+  "ok": true,
+  "le": "2026-11-30T07:19:58.645Z",
+  "nom": "Blind Test Party – Spécial Noël",
+  "lu": {
+   "titre": "BLINDTEST PARTY Spécial Noël",
+   "dates": [
+    "2026-12-03"
+   ],
+   "artistes": [],
+   "lieu": "Le BARATHYM"
+  },
+  "commun": [
+   "noel"
+  ]
+ },
+ "v2|c994b459f342": {
+  "ok": true,
+  "le": "2026-11-30T07:20:18.887Z",
+  "nom": "Ski Party",
+  "lu": {
+   "titre": "SKI PARTY",
+   "dates": [
+    "2026-12-05"
+   ],
+   "artistes": [
+    "DJ BABA"
+   ],
+   "lieu": "Le Barathym"
+  },
+  "commun": []
+ },
+ "v2|6358eb15dc93": {
+  "ok": true,
+  "le": "2026-11-30T07:20:39.154Z",
+  "nom": "Nouvel An : Je Dis Techno + After",
+  "lu": {
+   "titre": "JE DIS TECHNO",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "BLAKEYS",
+    "FURIOUS",
+    "PROST",
+    "ZEP"
+   ],
+   "lieu": "KOSMA CLUB"
+  },
+  "commun": [
+   "techno"
+  ]
  }
 }
