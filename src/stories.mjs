@@ -39,6 +39,10 @@ export function planDuJour(now) {
 /** Story vraiment terminée : toutes ses images publiées, ou rien à montrer ce jour-là. Une story restée vide à cause
  *  d'une panne (rendu, API, quota : `erreur`) n'est PAS terminée : elle est reprise tant que sa fenêtre est ouverte
  *  (20/11/2026 : avant, une panne passagère la notait « vide » pour toute la journée et l'auto-contrôle la disait ok). */
+/** Fichiers déposés chez nous qu'Instagram ira chercher : images ET vidéos copiées (repost). Avant le 30/11/2026, seules
+ * les images étaient attendues en ligne : la vidéo du repost, déposée à l'instant, n'était pas encore sur le site quand
+ * Instagram la demandait (erreur 2207076 les 26 et 28/11), et la story ne partait qu'au passage suivant. */
+export const fichiersEnLigne = (plan = []) => plan.flatMap((p) => (p.frames || []).filter((x) => x.image || x.local).map((x) => x.image || x.video));
 export const storyFaite = (x) => !!x && !x.manquantes?.length && !(x.vide && x.erreur);
 
 /** Stories dues maintenant : heure passée (moins de 3 h de retard), pas encore faites aujourd'hui. */
