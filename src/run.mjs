@@ -20,7 +20,7 @@ import { TITRES_COMMERCIAL, fenetreNouvelAn } from './themes-posts.mjs';
 import { windowFor, rolling, isoLocal, plage, slotOfDay, daysOfMonth } from './dates.mjs';
 import { isTechno, isUnderground } from './genres.mjs';
 import { captionIncontournables, captionBonPlan, captionDebat, captionReel, captionOrgas, captionExplicatif, rng } from './captions.mjs';
-import { nettoyerComptes, legendeFinale, abonnesDe, comptesConfirmes } from './comptes.mjs';
+import { nettoyerComptes, legendeFinale, abonnesDe, comptesConfirmes, comptesSursVeille, mentionsSuresVeille } from './comptes.mjs';
 import { igConfig, publishCarousel, publishSingle, publishReel, publishStory, permalink, insights, followers, businessDiscovery, compteMedia, publicationInconnue } from './instagram.mjs';
 const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 import { TENDANCES, analyserComptes } from './tendances.mjs';
@@ -568,7 +568,7 @@ async function prepare(slot, now, id) {
     }
     const jourH = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(s.date_publication)).toUpperCase();
     const domaine = (() => { try { return new URL(s.source_url).hostname.replace(/^www\./, ''); } catch { return s.source_url; } })();
-    const f = { type: s.type, surtitre: s.post.surtitre.toUpperCase().slice(0, 22), titre: s.post.titre, sous_titre: s.post.sous_titre, faits: s.post.faits.slice(0, 4), source: s.comptes_instagram?.[0] ? `@${s.comptes_instagram[0]} · ${domaine}` : domaine, date: jourH, image };
+    const f = { type: s.type, surtitre: s.post.surtitre.toUpperCase().slice(0, 22), titre: s.post.titre, sous_titre: s.post.sous_titre, faits: s.post.faits.slice(0, 4), source: comptesSursVeille(s.comptes_instagram)[0] ? `@${comptesSursVeille(s.comptes_instagram)[0]} · ${domaine}` : domaine, date: jourH, image };
     if (!existsSync(path.join(STUDIO, 'node_modules'))) spawnSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd: STUDIO, stdio: 'inherit' });
     const fichier = path.join(dir, `flash-${stamp}.jpg`);
     // 25/11/2026 (directeur : « tu as utilisé 3 fois la même photo sur les 3 derniers posts ») : le post de veille prenait toujours
@@ -577,7 +577,7 @@ async function prepare(slot, now, id) {
     const B = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
     const rr = spawnSync(path.join(STUDIO, 'node_modules', '.bin', 'remotion'), ['still', 'src/index.ts', 'flash', fichier, `--props=${JSON.stringify({ ...(await import('./captions.mjs')).sansEmoji({ f }), photo: photoVeille })}`, '--image-format=jpeg', '--jpeg-quality=92', '--log=error', ...(existsSync(B) ? [`--browser-executable=${B}`] : [])], { cwd: STUDIO, stdio: 'inherit' });
     if (rr.status !== 0) throw new Error('Rendu du post de veille impossible');
-    pub = { images: [fichier], legende: s.post.legende, titre: s.post.titre, veille: { titre: s.titre, source: s.source_url, importance: s.importance }, tags: [(s.comptes_instagram || []).map((h) => h.replace(/^@/, '')).slice(0, 5)] };
+    pub = { images: [fichier], legende: mentionsSuresVeille(s.post.legende, comptesSursVeille((s.comptes_instagram || []).concat([...String(s.post.legende || '').matchAll(/@([A-Za-z0-9._]{2,30})/g)].map((m) => m[1])))), titre: s.post.titre, veille: { titre: s.titre, source: s.source_url, importance: s.importance }, tags: [comptesSursVeille(s.comptes_instagram).slice(0, 5)] }; // seulement des comptes déjà vérifiés (30/11/2026)
     console.log(`[${id}] post de veille : « ${s.post.titre} » (${s.importance}/100, ${s.source_url})`);
     }
   } else if (format === 'orgas') {

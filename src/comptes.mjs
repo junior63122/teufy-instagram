@@ -73,6 +73,19 @@ export async function verifierComptes(handles, { ig, businessDiscovery, now = Da
 }
 
 // --- Retrouver le vrai compte derrière un identifiant approximatif ---------------------------------------------
+/** Comptes déjà vérifiés par nous (partenaires, organisateurs suivis, comptes confirmés des lieux). 30/11/2026, revue de
+ * sécurité : le post de veille ne tague et n'affiche QUE ceux-là. Les comptes proposés par l'IA à partir d'une page web
+ * n'étaient vérifiés que sur leur existence (aucun contexte) : une page piégée pouvait faire taguer un compte d'arnaque. */
+export function comptesVerifies() {
+  const s = suivis();
+  for (const h of Object.values(lire(path.join(ROOT, 'contenus', 'comptes-lieux.json'), {}))) if (typeof h === 'string' && h) s.add(propre(h));
+  s.delete('teufy_official');
+  return s;
+}
+/** Légende du post de veille : une @mention hors des comptes vérifiés devient le nom sans @ (aucun tag, aucun lien). */
+export const mentionsSuresVeille = (legende = '', surs = []) => String(legende || '').replace(/(^|[^\w.@])@([A-Za-z0-9._]{2,30})(?![\w])/g, (m, avant, h) => (surs.includes(propre(h).replace(/\.+$/, '')) ? m : `${avant}${h}`)); // « @compte. » : le point final n'est pas dans le nom
+export const comptesSursVeille = (liste = [], surs = comptesVerifies()) => [...new Set((liste || []).map(propre))].filter((h) => surs.has(h));
+
 // Annuaire des comptes sûrs : suivis par @teufy_official, confirmés par l'API (cache), profils de partenaires lus
 // par l'API (contenus/partenaires-infos.json). Les comptes cités dans leurs bios (ex. « Before : @lantretechno »)
 // sont des candidats, vérifiés avant usage.
