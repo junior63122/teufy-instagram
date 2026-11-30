@@ -7,7 +7,7 @@
 // Règles (non négociables) :
 //  - Seulement des contacts PROFESSIONNELS PUBLIÉS par l'établissement (site officiel), vérifiés sur la page source.
 //    Jamais de numéro ou d'e-mail personnel, jamais de connexion à LinkedIn / Instagram pour aspirer des données.
-//  - Chaque e-mail dit qui écrit (Teufy, société de droit monégasque), pourquoi, et comment ne plus être contacté
+//  - Chaque e-mail dit qui écrit (Teufy, société privée monégasque), pourquoi, et comment ne plus être contacté
 //    (réponse « STOP » ou en-tête List-Unsubscribe ; les adresses bloquées dans Brevo sont respectées).
 //  - Au plus 2 relances (J+7, J+14), jamais le week-end, et un nombre limité d'envois par jour.
 //  - Le fichier de suivi est CHIFFRÉ (le dépôt est public) : contenus/prospection.enc, clé = secret PROSPECTION_CLE.
@@ -159,7 +159,7 @@ const nf = (n) => new Intl.NumberFormat('fr-FR').format(n);
 const SOIREES = (() => { const e = lire('evenements-web.json', []); const l = Array.isArray(e) ? e : Object.values(e).find(Array.isArray) || []; return l.filter((x) => Date.parse(x.start) > Date.now()).length; })();
 const T = config.site?.tarifs?.formules || [];
 const prix = (k) => T.find((f) => f.cle === k)?.prix;
-const SIGNATURE = `Junior Joyant\nDirecteur de Teufy · teufyparty.com · Instagram @teufy_official\nTeufy, société de droit monégasque.\n\nVous ne souhaitez plus recevoir de message de Teufy ? Répondez simplement « STOP ».`;
+const SIGNATURE = `Junior Joyant\nDirecteur de Teufy · teufyparty.com · Instagram @teufy_official\nTeufy, société privée monégasque.\n\nVous ne souhaitez plus recevoir de message de Teufy ? Répondez simplement « STOP ».`;
 // Vidéos de soirée des partenaires (13/11/2026, directeur : « en WeTransfer pour la qualité ») : adresse de réception.
 const MAIL_VIDEOS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'config.json'), 'utf8')).site?.email || 'teufy.app@gmail.com'; } catch { return 'teufy.app@gmail.com'; } })();
 export function message(p, etape = 0) {
