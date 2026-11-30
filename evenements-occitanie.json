@@ -1,6 +1,24 @@
 {
-  "maj": "2026-11-28T07:12:53.610Z",
+  "maj": "2026-11-30T22:17:15.325Z",
   "evenements": [
+    {
+      "source": "eventbrite",
+      "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
+      "start": "2026-12-18T18:00:00.000Z",
+      "end": "2026-12-18T20:00:00.000Z",
+      "venue": "Kyriad Montpellier Centre-Antigone",
+      "city": "Montpellier",
+      "address": "890 Avenue Jean Mermoz 34000 Montpellier",
+      "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197858500%2F3012762233479%2F1%2Foriginal.20261112-170359?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=638c4c6cb8b40c32353a2c890c34081d",
+      "price": 0,
+      "tags": [],
+      "description": "A Christmas night in person for students and beginners.",
+      "popularite": null,
+      "confiance": 0.9,
+      "verifie": true,
+      "instagram": []
+    },
     {
       "source": "eventbrite",
       "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
@@ -46,82 +64,6 @@
     },
     {
       "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "LB aka LABAT curated tour with RONI",
-      "start": "2026-11-28T22:59:00.000Z",
-      "venue": "Rockstore",
-      "city": "Montpellier",
-      "address": "",
-      "url": "https://ra.co/events/1990503",
-      "image": "",
-      "price": 15,
-      "tags": [
-        "House",
-        "Acid",
-        "Rave",
-        "Breaks"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.85,
-      "accroche": "LB aka LABAT invite RONI au Rockstore pour une nuit frénétique entre acid, rave et breaks.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "La Wave \"Full Black\" - Montpellier",
-      "start": "2026-11-28T19:00:00.000Z",
-      "venue": "O'Sullivans Pub Montpellier",
-      "city": "Montpellier",
-      "address": "",
-      "url": "https://shotgun.live/events/la-wave-full-black-montpellier",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/28_NOV_FULL_BLACK_COUV_nkarcw.png",
-      "price": 7,
-      "tags": [
-        "Afro",
-        "Zouk",
-        "Trap",
-        "Rap",
-        "Shatta",
-        "Dancehall"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "Dress code full black pour une soirée explosive afro, trap et dancehall au O'Sullivans.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Blue Moon Winter Edition",
-      "start": "2026-11-28T19:00:00.000Z",
-      "venue": "Mélomane Club",
-      "city": "Montpellier",
-      "address": "",
-      "url": "https://shotgun.live/events/blue-moon-winter-edition",
-      "image": "",
-      "price": 18.99,
-      "tags": [
-        "Acid Techno",
-        "Hard Techno",
-        "Psytrance"
-      ],
-      "description": "",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Édition hivernale de Blue Moon : 9 heures d'acid techno et psytrance au Mélomane.",
-      "instagram": []
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "Hortense De Beauharnais All Night Long",
       "start": "2026-12-05T22:59:00.000Z",
@@ -142,55 +84,6 @@
       "verifie": true,
       "buzz": 0.8,
       "accroche": "Marathon sonore en all night long par Hortense De Beauharnais au Dieze Warehouse.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Five Stars",
-      "start": "2026-11-28T22:59:00.000Z",
-      "venue": "L'Étoile Club",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://shotgun.live/events/five-stars",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/BANNIERE_FIVE_STARS_1920x1080px_28_uugabz.png",
-      "price": 6.7,
-      "tags": [
-        "Club",
-        "Hip Hop",
-        "Afrobeat",
-        "Shatta"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Mix urbain, afro et shatta jusqu'a 6h a L'Etoile Club pour petits budgets.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "La Rubia, Closing 2026 : Alvama Ice X La Dune Club",
-      "start": "2026-11-28T22:00:00.000Z",
-      "venue": "La Dune Club",
-      "city": "La Grande-Motte",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/la-rubia-closing-2026-alvama-ice-x-la-dune-club-vrai",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto/production/artworks/ALVAMA_DUNE_SHOTGUN_kjzjg6.png",
-      "price": 14.99,
-      "tags": [
-        "dance",
-        "reggaeton",
-        "latin"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.85,
-      "accroche": "Closing officiel 2026 à La Dune avec Alvama Ice aux platines.",
       "instagram": []
     },
     {
@@ -359,28 +252,6 @@
       "verifie": false,
       "buzz": 0.6,
       "accroche": "Soirée électro de Noël au Minotaure, 10 € avec une conso incluse.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "narbonne-arena.fr",
-      "name": "BigFlo & Oli – Karma Tour",
-      "start": "2026-11-28T19:00:00.000Z",
-      "venue": "Narbonne Arena",
-      "city": "Narbonne",
-      "address": "",
-      "url": "https://www.narbonne-arena.fr/evenement/bigflo-oli/",
-      "image": "https://www.narbonne-arena.fr/wp/wp-content/uploads/sites/9/2026/02/Big-Flo-Oli_40x60_originale-350x524.jpg",
-      "price": 45,
-      "tags": [
-        "rap"
-      ],
-      "description": "",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.85,
-      "accroche": "Le Karma Tour de BigFlo & Oli débarque à la Narbonne Arena un samedi.",
       "instagram": []
     },
     {

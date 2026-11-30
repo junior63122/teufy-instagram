@@ -6912,7 +6912,8 @@
  },
  "v2|5e07af5c72ee": {
   "ok": false,
-  "le": "2026-11-24T10:19:37.893Z",
+  "vide": true,
+  "le": "2026-11-30T22:22:42.344Z",
   "nom": "Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour",
   "lu": {
    "titre": "",
@@ -7126,7 +7127,7 @@
  "v2|53132285f798": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-28T14:12:59.333Z",
+  "le": "2026-11-30T22:22:43.843Z",
   "nom": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
   "lu": {
    "titre": "",
@@ -8090,7 +8091,8 @@
  },
  "v2|037a38fd4c2d": {
   "ok": false,
-  "le": "2026-11-25T08:16:44.715Z",
+  "vide": true,
+  "le": "2026-11-30T22:22:52.603Z",
   "nom": "Language Exchange Rooftop by Event Nice - Free Entry",
   "lu": {
    "titre": "",
@@ -9805,6 +9807,65 @@
   },
   "commun": [
    "after"
+  ]
+ },
+ "og|https://www.eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406555087": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F873110609%252F1360195259553%252F1%252Foriginal.20241012-184023%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C270%252C1080%252C540%26s%3D7b19bcf47f21ad8f67b3659ce11e076a&w=940&q=75",
+ "og|https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198821052%252F2988009644804%252F1%252Foriginal.20261128-091757%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D70716d1e11f266a3c314ac3f56f86308&w=940&q=75",
+ "v2|b84505e02d9c": {
+  "ok": true,
+  "le": "2026-11-30T22:23:13.384Z",
+  "nom": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+  "lu": {
+   "titre": "Roots Reggae Vibes",
+   "dates": [
+    "2026-12-12"
+   ],
+   "artistes": [
+    "Marcus Davidson",
+    "Wax Digga"
+   ],
+   "lieu": "Le quartier du poulpe"
+  },
+  "commun": [
+   "roots",
+   "reggae",
+   "vibes",
+   "marcus",
+   "davidson"
+  ]
+ },
+ "og|https://www.eventbrite.com/e/fat-cat-live-le-retour-du-groove-au-quartier-du-poulpe-tickets-2005561705048": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198817774%252F2988009644804%252F1%252Foriginal.20261128-054304%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.343%26fp-y%3D0.204%26s%3Ddea0eb612868d1e3d7bab7f388631514&w=940&q=75",
+ "v2|be78e27450db": {
+  "ok": true,
+  "le": "2026-11-30T22:23:33.965Z",
+  "nom": "FAT CAT LIVE – Le retour du groove au Quartier du Poulpe",
+  "lu": {
+   "titre": "FAT CAT LIVE",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [
+    "FAT CAT"
+   ],
+   "lieu": "LE QDP"
+  },
+  "commun": []
+ },
+ "og|https://www.eventbrite.com/e/cannes-social-club-foodies-new-friends-tickets-1994633658968": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1189275566%252F2821698611161%252F1%252Foriginal.20260721-033526%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.512%26fp-y%3D0.175%26s%3D62fe5c84459fb1a10c9cbcade8cccc8d&w=940&q=75",
+ "v2|9806cbed9a07": {
+  "ok": true,
+  "le": "2026-11-30T22:23:53.515Z",
+  "nom": "NEW YEAR FAST PASS HIGH CLUB",
+  "lu": {
+   "titre": "NEW YEAR PARTY",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "45 PROMENADE DES ANGLAIS"
+  },
+  "commun": [
+   "year"
   ]
  }
 }
