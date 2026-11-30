@@ -68,6 +68,13 @@ img.hero-photo{animation:zoom 22s ease-in-out infinite alternate}
 .piste span{display:flex;gap:22px;padding-right:22px;font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:26px;text-transform:uppercase;white-space:nowrap}
 .piste i{font-style:normal;opacity:.6}
 @keyframes defile{to{transform:translateX(-50%)}}
+/* 30/11/2026 (WCAG 2.2.2) : pause du bandeau (bouton, survol) */
+.defile-zone{position:relative}
+.defile-zone.pause .piste,.defile-zone:hover .piste{animation-play-state:paused}
+.defile-pause{position:absolute;right:10px;top:50%;transform:translateY(-50%);z-index:3;width:32px;height:32px;border-radius:50%;border:0;background:var(--nuit);color:var(--corail);box-shadow:0 0 0 3px var(--corail);display:grid;place-items:center;cursor:pointer;padding:0}
+.defile-pause .ico-lecture,.defile-zone.pause .defile-pause .ico-pause{display:none}
+.defile-zone.pause .defile-pause .ico-lecture{display:inline}
+[dir=rtl] .defile-pause{right:auto;left:10px}
 
 /* ce soir / en ce moment */
 .ce-soir{max-width:1180px;margin:48px auto 0;padding:0 16px}
