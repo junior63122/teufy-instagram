@@ -7,6 +7,92 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "BOKA CLUB – Soirée MALADIE",
+      "start": "2026-12-03T22:00:00.000Z",
+      "venue": "BOKA CLUB",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgYFzitszYv/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/937961508_18152533675552654_6412616583455422492_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vwfaf3wOuVIQ7kNvwGRa50V&_nc_oc=Adrn-3Qf0VkbLkwoOHRUcmQ5DfojdND-ICF02O5kYhL5Lc7H_ROI-IscJfCH1NpVW0Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yNUyn0n0du-UE0X_72zqcw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWL5VOhHY_CKf8Cze3u-Mgw7fGpt_LMKFgFu4ntWSQb4w&oe=6B13A3B3",
+      "price": 10,
+      "tags": [
+        "techno",
+        "house"
+      ],
+      "description": "Le BOKA CLUB de Toulon propose le Garden BOKA le vendredi 4 décembre, de 00 h à 05 h. L’entrée est à 10 €, réservations possibles au 04 94 27 08 55. Le concept mêle ambiance raffinée et dancefloor, idéal pour commencer le week‑end. Le lieu, 3261 Av. de la Résistance, offre un espace extérieur stylé pour profiter de la nuit toulonnaise. Dress‑code libre, prépare‑toi à danser sur des sons house et techno jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.6,
+      "buzz_raison": "DJ MITCH reconnu localement, entrée abordable, soirée en semaine mais promotion forte sur Instagram",
+      "accroche": "Jeudi 3 décembre, DJ MITCH enflamme le BOKA CLUB avec une soirée MALADIE à 10 € d’entrée !",
+      "instagram": [
+        "boka_officiel"
+      ],
+      "offres": []
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "BAD JUNGLE – 3 NUITS AU BOKA",
+      "start": "2026-11-29T23:00:00.000Z",
+      "venue": "BOKA CLUB",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgX4SdfMAs6/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/936578451_18152524906552654_8193541870583393967_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DkANEe3IxRcQ7kNvwG8XfP6&_nc_oc=AdqZd8cTs0iIXBhym5yuzaKyv4aI-7tJoKYyresGzA94oMkvSDZPSB5Czeb1yML4WG0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yNUyn0n0du-UE0X_72zqcw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVVXFzFGqGlOAy1J0bcoRbGGQquu84ULeix929IWpEP9A&oe=6B13A6BB",
+      "price": 10,
+      "tags": [
+        "shatta",
+        "afro",
+        "hip‑hop",
+        "amapiano"
+      ],
+      "description": "Le BOKA CLUB de Toulon lance BAD JUNGLE, un événement de trois nuits du 30 novembre au 2 décembre. Chaque soir, de 00 h à 05 h, le dancefloor s’enflamme sur du shatta, afro, hip‑hop et amapiano. L’entrée est à 10 €, réservations au 04 94 27 08 55. Le lieu, 3261 Av. de la Résistance, propose une ambiance survoltée et une programmation éclectique pour les amateurs de sons chauds et rythmés. Réserve vite, les places partent rapidement.",
+      "public_cible": 0.9,
+      "confiance": 0.96,
+      "buzz": 0.7,
+      "buzz_raison": "Événement multi‑nuit, styles variés, forte promotion Instagram, risque de sold‑out",
+      "accroche": "Du 30 nov. au 2 déc., BAD JUNGLE envahit le BOKA CLUB avec shatta, afro, hip‑hop et amapiano.",
+      "instagram": [
+        "boka_officiel"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "AFTER NYE 2027 – Hard Techno at Kosma Club",
+      "start": "2027-01-01T05:00:00.000Z",
+      "venue": "KOSMA CLUB",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgYGCY0gO6f/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938528725_18078583697766120_7507668827932959450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6B_fztUz7UQQ7kNvwH4Qbk9&_nc_oc=Adrry5Gr7K4CnA2vxa1dIWNJQeIVv0i-UH-7Fp8-rvK4i_Orard-y6z1xg3pZMVKSEs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kLUhV6oRyTOtz1tEZHGFoQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWeTAGHiNFfWAs53wREK0jw5RMB6ltAyQz9cES0-KPkCg&oe=6B13D22F",
+      "price": null,
+      "tags": [
+        "techno",
+        "DJ",
+        "Sound system XXL",
+        "Techno"
+      ],
+      "description": "Le 1er janvier 2027, le Kosma Club de Nice accueille l’after officiel NYE 2027 de 6 h à 11 h. Le collectif propose un marathon hard techno avec un sound system XXL, réservé aux fans d’underground. L’événement se situe derrière les Galeries Lafayette, en plein cœur de la ville. La billetterie est en mode shotgun (lien en bio), donc arrive tôt pour sécuriser ta place. Pas de dress‑code imposé, prépare‑toi à danser jusqu’au petit matin dans une ambiance électrique.",
+      "public_cible": 0.95,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "After‑NYE très attendu, première heure de l’an, forte notoriété du collectif, billetterie limitée",
+      "accroche": "1er janvier 2027, 6h‑11h, after NYE hard techno au Kosma Club, Nice.",
+      "instagram": [
+        "je_dis_techno_nice"
+      ],
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com",
       "name": "LA MESCLA – BACHANAL EDITION",
       "start": "2026-12-03T23:00:00.000Z",
@@ -5306,33 +5392,8 @@
       "instagram": [
         "cdr_cannes"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "After NYE 2027",
-      "start": "2027-01-01T05:00:00.000Z",
-      "venue": "Kosma Club – Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgYGCY0gO6f/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938528725_18078583697766120_7507668827932959450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=6B_fztUz7UQQ7kNvwFxqj97&_nc_oc=AdqHfa3ZJ-2EpOakRlKrVNB2OVbEn_sbvFIN27nPjkyvmt9LPFyqnvEAuLVjwd8zjh4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Jo8NKIRQ4R457rxCcfD1kg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU7itCcHvFlDVy1qz3ILxFrQoyR6Qbv39pOJdDUvRB38g&oe=6B1399EF",
-      "price": null,
-      "tags": [
-        "DJ",
-        "Sound system XXL",
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After officiel du Nouvel An à Nice",
-      "instagram": [
-        "je_dis_techno_nice"
-      ]
     }
   ],
-  "maj_instagram": "2026-11-30T20:11:38.713Z",
+  "maj_instagram": "2026-11-30T21:12:34.549Z",
   "echec_web": "2026-11-30T17:13:25.101Z"
 }

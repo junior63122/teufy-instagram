@@ -9746,5 +9746,65 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|76ef0402003d": {
+  "ok": true,
+  "le": "2026-11-30T21:13:05.768Z",
+  "nom": "BAD JUNGLE – 3 NUITS AU BOKA",
+  "lu": {
+   "titre": "BAD JUNGLE",
+   "dates": [
+    "2026-11-30",
+    "2026-12-02"
+   ],
+   "artistes": [
+    "SHATTA",
+    "AFRO",
+    "HIP HOP",
+    "AMAPIANO"
+   ],
+   "lieu": "BOKA CLUB"
+  },
+  "commun": [
+   "jungle"
+  ]
+ },
+ "v2|b53587cebd70": {
+  "ok": false,
+  "le": "2026-11-30T21:13:19.519Z",
+  "nom": "AFTER NYE 2027 – Hard Techno at Kosma Club",
+  "lu": {
+   "titre": "JE DIS TECHNO NOUVEL AN AFTER PARTY",
+   "dates": [
+    "2026-01-12"
+   ],
+   "artistes": [
+    "INSOLENTE",
+    "JOSHY",
+    "GUIZZBLANC"
+   ],
+   "lieu": "8 RUE SACHA-GUITRY"
+  },
+  "commun": [
+   "techno",
+   "after"
+  ]
+ },
+ "og|https://www.instagram.com/p/DgYGCY0gO6f/": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938528725_18078583697766120_7507668827932959450_n.jpg?stp=c289.0.867.867a_dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6B_fztUz7UQQ7kNvwH4Qbk9&_nc_oc=Adrry5Gr7K4CnA2vxa1dIWNJQeIVv0i-UH-7Fp8-rvK4i_Orard-y6z1xg3pZMVKSEs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=PZncThq8QJUexLceNm__cA&_nc_ss=7c789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW0mnFdjFjEgkZscmsfgYKhqNNRvLZzVwC71XanC_uDvA&oe=6B13D22F",
+ "v2|b444dfe570f5": {
+  "ok": false,
+  "le": "2026-11-30T21:13:33.809Z",
+  "nom": "AFTER NYE 2027 – Hard Techno at Kosma Club",
+  "lu": {
+   "titre": "JE DIS TECHANO NOUVEL AN AFTER PARTY",
+   "dates": [
+    "2026-12-01"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "after"
+  ]
  }
 }

@@ -196,7 +196,7 @@
    "score": 0,
    "soirs": [],
    "details": {
-    "le": "2026-11-30T19:21:17.061Z",
+    "le": "2026-11-30T21:14:07.217Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -1905,12 +1905,26 @@
    "instagram": "",
    "site": "https://www.facebook.com/bokaclubdelmagot",
    "description": "Discothèque et club karaoké en haut de la corniche du Mourillon, avec soirées DJ et terrasse.",
-   "soirees": [],
-   "prochaines": [],
+   "soirees": [
+    "bad-jungle-3-nuits-au-boka-2026-11-30"
+   ],
+   "prochaines": [
+    {
+     "id": "bad-jungle-3-nuits-au-boka-2026-11-30",
+     "nom": "BAD JUNGLE – 3 NUITS AU BOKA"
+    }
+   ],
    "insta": null,
    "slug": "boka-club-del-magot-toulon",
    "score": 0,
-   "soirs": [],
+   "soirs": [
+    [
+     "2026-11-30",
+     "00:00",
+     "bad-jungle-3-nuits-au-boka-2026-11-30",
+     "BAD JUNGLE – 3 NUITS AU BOKA"
+    ]
+   ],
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
     "styles": "Discothèque et karaoké · DJ et live : jazz, funk, rock, techno, reggae",
@@ -1927,7 +1941,11 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "stylesSoirees": []
+   "stylesSoirees": [
+    "afro",
+    "shatta",
+    "rap"
+   ]
   },
   {
    "nom": "Le Boy's Paradise",
