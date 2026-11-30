@@ -65,7 +65,7 @@ test('bilan de story : jamais « ok » sans preuve', async () => {
   assert.ok(bilanStory(st, { vide: true, erreur: 'rendu cassé', ids: [] }, 23).probleme, 'panne jamais rattrapée = problème');
   assert.ok(bilanStory(st, { vide: true, erreur: 'rendu cassé', ids: [] }, 21).ok, 'panne : reprise possible avant la fin de la fenêtre');
   assert.ok(bilanStory(st, { ids: ['1'], absentes: ['1'] }, 21).probleme, 'acceptée par l\'API mais absente en ligne');
-  assert.match(bilanStory(st, { ids: ['1'], relue: false }, 21).ok, /pas relues/);
+  assert.match(bilanStory(st, { ids: ['1'], relue: false }, 21).ok, /relecture sur Instagram en attente/);
   assert.match(bilanStory(st, { ids: ['1'], absentes: [], relue: true }, 21).ok, /en ligne/);
   assert.ok(bilanStory(st, { ids: [] }, 21).probleme);
   assert.ok(bilanStory(st, undefined, 23).probleme);
@@ -75,4 +75,13 @@ test('stories : un plan préparé un autre jour n\'est jamais publié', async ()
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
   assert.match(run, /jour !== S\.jourParis\(NOW\)/);
   assert.match(run, /S\.bilanStory\(/);
+});
+
+test('story acceptée par l\'API mais jamais relue sur Instagram : jamais « ok » une fois la fenêtre passée (30/11/2026)', async () => {
+  const { bilanStory } = await import('../src/stories.mjs');
+  const st = { type: 'soirees', h: 17, jusqu: 23 };
+  const e = { ids: ['1', '2'], faites: [0, 1], relue: false, absentes: [], manquantes: [] };
+  assert.ok(bilanStory(st, e, 23).probleme, 'non relue après la fenêtre = problème (état inconnu), pas un succès');
+  assert.ok(bilanStory(st, e, 18).ok, 'avant la fin de la fenêtre : en attente de relecture');
+  assert.ok(bilanStory(st, { ...e, relue: true }, 23).ok, 'relue et présente = ok');
 });

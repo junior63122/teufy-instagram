@@ -57,7 +57,9 @@ export function bilanStory(st, e, h) {
   if (e.manquantes?.length) return { probleme: `story ${st.type} : ${e.manquantes.length} image(s) pas publiée(s)` };
   if (!e.ids?.length) return { probleme: `story ${st.type} : notée faite sans aucune image en ligne` };
   if (e.absentes?.length) return { probleme: `story ${st.type} : ${e.absentes.length} image(s) acceptée(s) par l'API mais absente(s) des stories en ligne` };
-  if (e.relue === false) return { ok: `story ${st.type} : ${e.ids.length} image(s) publiée(s), pas relues sur Instagram (liste des stories illisible)` };
+  // 30/11/2026 (audit des fausses validations) : une story acceptée par l'API mais jamais relue sur Instagram n'est pas une
+  // preuve. Tant que la fenêtre est ouverte, on attend (UNKNOWN temporaire) ; après, c'est un problème, jamais un « ok ».
+  if (e.relue === false) return h >= fin ? { probleme: `story ${st.type} : ${e.ids.length} image(s) acceptée(s) par l'API mais jamais relue(s) sur Instagram (état inconnu)` } : { ok: `story ${st.type} : ${e.ids.length} image(s) acceptée(s), relecture sur Instagram en attente` };
   return { ok: `story ${st.type} : ${e.ids.length} image(s) en ligne` };
 }
 
