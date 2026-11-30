@@ -1,3 +1,22 @@
+# Rapport qualité du site Teufy — audit du 30 novembre 2026 (semaine ISO 49)
+
+Détail complet : `audits/2026-11-30.md` (partie B). Notes mesurées aujourd'hui ; pas une certification indépendante.
+
+- **A. Note générale** : **90,7 / 100** en ligne (corrections sur branches, non fusionnées) ; environ 92,5 une fois fusionnées (estimation). 94,2 le 23/11 : écart dû à la sécurité (nouvelle revue) et à une mesure plus stricte des performances, pas à une régression (sauvegarde du 23/11 remesurée : mêmes chiffres).
+- **B. Notes** : design 9,5/10 ; UX 9,4/10 ; performances 8,0/10 ; animations 9/10 ; fonctionnalités 14,2/15 ; compatibilité 9,3/10 ; SEO 9/10 ; contenus 4,4/5 ; médias 4,4/5 ; sécurité 4,3/5 ; accessibilité 4,6/5 ; innovation 4,6/5.
+- **C. Inventaire** : 2 655 pages, 528 078 liens internes, 7 704 fichiers contrôlés, 124 fiches soirée, 10 000 parcours simulés (robots, pas des humains), 13 scénarios, 4 écrans.
+- **D. Bugs** : actus injectables par une page piégée ; post de veille pouvant taguer un compte non vérifié ; rapports internes publics ; vidéos Drive ouvertes par lien ; bandeau qui défile sans pause ; Nouvel an non relié ; traductions manquantes ; pages saisonnières vides indexées.
+- **E. Corrections** : 8 branches `veille/2026-11-30-…` (non fusionnées, en attente d'accord) ; sur `main` : « société privée monégasque » (1.20.07).
+- **F. Tests** : 198 à 200 tests verts ; tester-site, robustesse, sécurité, données, scénarios, liens, SEO verts. Non exécutés : Firefox et WebKit en local, lecteurs d'écran.
+- **G. Performances** (local, sans compression, mobile / ordinateur) : accueil 70 / 98 ; Ce soir 56 / 93 ; Nice 80 / 99 ; fiche 88 / 99 ; Actus 81 / 99 ; Manger tard 82 / 99 ; CLS ≤ 0,026.
+- **H. SEO** : 2 652 URL, hreflang réciproques, 0 orpheline, JSON-LD sans erreur ; à faire : traductions, pages vides, `performer`, `lastmod`.
+- **I. Compatibilité** : Chromium (iPhone 13, Pixel, tablette, ordinateur 1350-1440 px, 320 px). Aucun appareil physique.
+- **J. Limites** : production non mesurée ; Search Console et tableaux de bord inaccessibles ; aucun test humain.
+- **K. À améliorer** : LCP mobile de Ce soir (sprite d'icônes) ; traductions ; photos Monaco et Antibes ; prix contredits ; liens externes en https seulement.
+- **L. Verdict** : 90,7 / 100 mesuré, objectif 99 non atteint ; 1 cycle complet d'amélioration fait (2 pour l'accessibilité).
+
+---
+
 # Rapport qualité du site Teufy — audit du 23 novembre 2026 (veille hebdomadaire, semaine ISO 48)
 
 Détail complet : `audits/2026-11-23.md`. Notes honnêtes, mesurées aujourd'hui ; ce n'est pas une certification indépendante.
