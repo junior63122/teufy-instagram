@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.20.08",
+   "date": "2026-11-30",
+   "titre": "Plus sûr et plus accessible",
+   "public": [
+    "Le site est plus sûr et plus facile à utiliser pour tous : le bandeau des villes peut être mis en pause, et la page du Nouvel an est accessible dès maintenant depuis le menu."
+   ],
+   "notes": [
+    "Veille hebdomadaire et audit du 30/11 (audits/2026-11-30.md, branche veille-hebdo), 8 branches fusionnées à la demande du directeur : stories repost attendues en ligne (2207076) ; story jamais relue = problème après la fenêtre ; actus : liste blanche des champs, lien de soirée encodé, bouton Instagram limité à instagram.com ; post de veille : tags, source et @mentions limités aux comptes vérifiés ; audits/ et .md exclus de la mise en ligne ; image locale sans « .. » ; temps forts à 30 jours dans le menu ; bouton pause du bandeau (WCAG 2.2.2), recherches nommées, identifiant unique sur Ce soir."
+   ]
+  },
+  {
    "numero": "1.20.07",
    "date": "2026-11-30",
    "titre": "Société privée monégasque",
