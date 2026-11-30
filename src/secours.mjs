@@ -1,0 +1,26 @@
+// Formats de secours (sans IA) quand le format prévu ne se prépare pas.
+// 30/11/2026 : le post libre ET le reel tendance ont échoué le même soir et sont tous deux retombés sur le premier secours
+// (« 5 soirées à ne pas rater » à 20 h 21, « 4 soirées à ne pas rater » à 21 h 20). Un genre déjà publié aujourd'hui est
+// maintenant sauté : le second secours prend le format suivant (bon plan, guide…).
+import { readdirSync, readFileSync, existsSync } from 'node:fs';
+import path from 'node:path';
+
+export const SECOURS = [{ type: 'incontournables', variante: 'commercial' }, { type: 'bonplan', variante: 'petits-prix' }, { type: 'bonplan', variante: 'a-reserver' }, { type: 'incontournables', variante: 'techno' }, { type: 'guide' }];
+
+/** Genres (type) déjà préparés pour publication aujourd'hui par un autre créneau (media/<id>/publication.json). */
+export function genresDuJour(dossierMedia, jour, saufId) {
+  const g = new Set();
+  if (!existsSync(dossierMedia)) return g;
+  for (const d of readdirSync(dossierMedia)) {
+    if (d === saufId) continue;
+    try { const p = JSON.parse(readFileSync(path.join(dossierMedia, d, 'publication.json'), 'utf8')); if (p.date === jour && p.type) g.add(p.type); } catch { /* pas de publication dans ce dossier */ }
+  }
+  return g;
+}
+
+/** Ordre des secours à essayer pour un créneau qui a échoué. */
+export function secoursPossibles(slot, deja = new Set()) {
+  return SECOURS.filter((sl) => !(sl.type === slot.type && sl.variante === slot.variante))
+    .filter((sl) => !(sl.type === 'incontournables' && slot.type === 'incontournables')) // même moteur que ce qui vient d'échouer
+    .filter((sl) => !deja.has(sl.type)); // jamais deux fois le même genre le même jour
+}

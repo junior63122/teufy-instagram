@@ -411,12 +411,12 @@ for (const j of jobs) {
         // Jour sans IA disponible (crédit épuisé, panne) : plutôt que de ne rien publier, le carrousel des soirées
         // à venir, construit sans IA, part à la place du reel (même créneau, même identifiant pour l'historique).
         // Texte refusé par le contrôle : le carrousel des soirées (déjà contrôlé) part à la place.
-        if (cible === 'auto' && /Texte refusé|Post incohérent/.test(err.message) && j.slot.type !== 'incontournables') { console.error(`[${id}] ✗ ${err.message} → carrousel des soirées à la place.`); await prepare({ type: 'incontournables', variante: 'commercial' }, j.now, id); continue; }
+        if (cible === 'auto' && /Texte refusé|Post incohérent/.test(err.message) && j.slot.type !== 'incontournables') { console.error(`[${id}] ✗ ${err.message} → carrousel des soirées à la place.`); await prepareSecours(j, id, err); continue; }
         // Carrousel Guide sans 3 adresses vérifiées : reel Flash à la place (le post sort toujours).
         if (cible === 'auto' && ['guide', 'libre'].includes(j.slot.type) && /Guide/.test(err.message)) { console.error(`[${id}] ✗ ${err.message} → reel Flash à la place.`); await prepare({ type: 'reel', variante: 'flash' }, j.now, id); continue; }
         if (cible === 'auto' && j.slot.type === 'reel' && /IA|Scénariste|reel écrit/i.test(err.message)) {
-          console.error(`[${id}] ✗ ${err.message} → carrousel des soirées à la place (sans IA).`);
-          await prepare({ type: 'incontournables', variante: 'commercial' }, j.now, id);
+          console.error(`[${id}] ✗ ${err.message} → format de secours sans IA (30/11/2026 : jamais deux fois le même genre le même jour).`);
+          await prepareSecours(j, id, err);
           continue;
         }
         // Toute autre panne (bug, fichier abîmé…) : la publication du jour sort quand même (règle « les publications
@@ -443,11 +443,11 @@ async function prepareSecours(j, id, erreur) {
   // 25/11/2026 : plus de spot promo en secours (directeur : « on avait dit qu'on arrêtait les réels comme ça »).
   // 27/11/2026 : le carrousel du vendredi n'a pas trouvé 3 affiches officielles et le secours a publié un « Tague ton pote »,
   // format arrêté le jour même. Plus aucun format arrêté en secours : d'autres carrousels de soirées, puis le guide d'adresses.
-  const SECOURS = [{ type: 'incontournables', variante: 'commercial' }, { type: 'bonplan', variante: 'petits-prix' }, { type: 'bonplan', variante: 'a-reserver' }, { type: 'incontournables', variante: 'techno' }, { type: 'guide' }];
+  // 30/11/2026 : liste et ordre dans src/secours.mjs ; un genre déjà publié aujourd'hui par un autre créneau est sauté.
+  const { secoursPossibles, genresDuJour } = await import('./secours.mjs');
+  const deja = genresDuJour(path.join(ROOT, 'media'), jourParisDe(j.now), id);
   let derniere = erreur;
-  for (const sl of SECOURS) {
-    if (sl.type === j.slot.type && sl.variante === j.slot.variante) continue;
-    if (sl.type === 'incontournables' && j.slot.type === 'incontournables') continue; // même moteur que ce qui vient d'échouer
+  for (const sl of secoursPossibles(j.slot, deja)) {
     try { await prepare(sl, j.now, id); console.error(`::warning::[${id}] publié en secours : ${sl.type} ${sl.variante}.`); return; }
     catch (err) { console.error(`[${id}] secours ${sl.type} ${sl.variante} impossible : ${err.message}`); derniere = err; }
   }
