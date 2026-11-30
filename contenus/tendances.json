@@ -34,7 +34,9 @@
       "#sortiracannes",
       "#cotedazurfrance",
       "#cannesbynight",
-      "#vieuxnice"
+      "#vieuxnice",
+      "#soireecotedazur",
+      "#sortircannes"
     ],
     "commercial": [
       "#clubbing",
@@ -229,6 +231,16 @@
         "titre": "Ton bilan 2026 : phrase n°1, « je rentre tôt »",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-11-28"
+      },
+      {
+        "titre": "Groupe renommé « Nouvel An ». 0 message depuis.",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-11-30"
+      },
+      {
+        "titre": "Ton cadeau de Noël pour le pote qui « rentre tôt » ?",
+        "sous": "Tague-le",
+        "ajout": "2026-11-30"
       }
     ],
     "techno": [
@@ -342,6 +354,11 @@
         "titre": "Saison du Sagittaire : il verra le lever du jour",
         "sous": "Tague ton binôme",
         "ajout": "2026-11-28"
+      },
+      {
+        "titre": "Kicks lourds, lumières basses. Ton binôme suit ?",
+        "sous": "Techno · Côte d'Azur",
+        "ajout": "2026-11-30"
       }
     ],
     "petits-prix": [
@@ -436,6 +453,11 @@
         "titre": "Décembre : les cadeaux ou la prévente ?",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-11-28"
+      },
+      {
+        "titre": "Secret Santa, cadeaux, préventes : décembre pique",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-11-30"
       }
     ]
   },
@@ -482,7 +504,9 @@
       "Marché de Noël à 19 h, dancefloor à 1 h. Les soirées du week-end de Nice à Monaco. Tague celui qui dit « juste un tour et je rentre ».",
       "Trois soirées, trois ambiances, un seul samedi. Réponds 1, 2 ou 3 en com et envoie-le au groupe : la majorité décide.",
       "Trois soirées ce week-end, une par ville. Nice, Cannes ou Monaco ? Défends la tienne en com.",
-      "Premier samedi de décembre. Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais."
+      "Premier samedi de décembre. Le plan est là, la tenue c'est ton problème. Envoie-le à celui qui décide jamais.",
+      "Le groupe s'appelle « Nouvel An » et personne a rien décidé. Commence par ce week-end : trois soirées de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a créé le groupe.",
+      "Nice, Cannes ou Monaco ce week-end ? Une soirée par ville, à toi de défendre la tienne. Écris ta ville en com et tague le pote qui sort toujours chez le voisin."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -513,11 +537,13 @@
       "Décembre, les warehouses ouvrent tard et ferment encore plus tard. Les dates qui tapent ce week-end sur la Côte, à envoyer à celui avec qui tu fais toutes tes afters.",
       "Basses lourdes, mer froide, lever du jour. Les soirées techno du week-end de Nice à Toulon. Tu fais laquelle ? Écris juste le nom en com.",
       "Le froid tombe, les line-ups aussi. Les dates qui tapent ce week-end de Nice à Toulon. Enregistre, envoie à ton binôme, écris juste le nom de ta date en com.",
-      "Une date par camp ce week-end sur la Côte : tekno, hard techno, trance. Ton camp en un mot dans les com, on compte."
+      "Une date par camp ce week-end sur la Côte : tekno, hard techno, trance. Ton camp en un mot dans les com, on compte.",
+      "Kicks lourds, lumières basses, jusqu'au lever du jour. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
+      "Les noms de 2027 commencent à tomber, mais décembre tape déjà. Les soirées techno du week-end sur la Côte, à envoyer à celui qui finit toujours au premier rang."
     ]
   },
   "objectif_semaine": 30,
-  "derniere_analyse": "2026-11-28T15:07:59.339Z",
+  "derniere_analyse": "2026-11-30T15:08:07.129Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -541,34 +567,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel line-up techno avec musique (5 visuels et un extrait du son), couverture en bas",
-      "pourquoi": "Il serait éligible à l'onglet Reels. Le carrousel domine chez les autres comptes (112,8 contre 25,6) et la techno est notre meilleur thème.",
-      "source": "https://embedsocial.com/blog/new-instagram-features-2026 + tendances_autres_comptes",
-      "ajout": "2026-11-28"
+      "format": "Carrousel « tableau » qui classe les profils de potes (guide cadeaux, Nouvel An), chacun se reconnaît dans une case",
+      "pourquoi": "Le carrousel « chart » de Partiful a fait 21 125 de score, et les carrousels des autres comptes scorent 118 contre 26 pour les reels. On tague le pote de sa case.",
+      "source": "https://www.instagram.com/p/DgIlFW0HE20/",
+      "ajout": "2026-11-30"
     },
     {
-      "format": "Annonce flash « un nom vient de tomber » le jour même",
-      "pourquoi": "HUGEL a fait 100/100 avec 8 partages : c'est l'info qu'on envoie direct à son binôme.",
+      "format": "Concours places à gagner avec « tague le pote avec qui tu y vas »",
+      "pourquoi": "Nos concours font 74 à 100 avec 18 à 28 commentaires et jusqu'à 8 abonnés : c'est le meilleur levier abonnés du compte.",
+      "source": "Chiffres du compte (LQB Festival 100, Electro Symphony 100, Crossover 100)",
+      "ajout": "2026-11-30"
+    },
+    {
+      "format": "Post « un nom vient de tomber » sur un line-up confirmé",
+      "pourquoi": "HUGEL aux Plages Électroniques : note 100, 8 partages, 983 de portée. L'info fraîche se partage au binôme en message privé.",
       "source": "Chiffres du compte (veille du 09/11)",
-      "ajout": "2026-11-28"
+      "ajout": "2026-11-30"
     },
     {
-      "format": "Concours avec mécanique « tague le pote qui vient avec toi »",
-      "pourquoi": "C'est notre meilleur historique en commentaires et en abonnés gagnés, avec un envoi naturel au pote tagué.",
-      "source": "Chiffres du compte (concours de mars à août et Frigo 16)",
-      "ajout": "2026-11-28"
+      "format": "Reel défi ou question utile en 10 secondes (soirée gratuite, où sortir ce soir)",
+      "pourquoi": "Où sortir le soir 64 et Défi gratuit 55, avec la fonction gratuit en moyenne à 60 : promesse concrète, lisible sans le son.",
+      "source": "Chiffres du compte (reels spot du 19 et 23/11)",
+      "ajout": "2026-11-30"
     },
     {
-      "format": "Invite à commenter en un mot (comment_prompt) sur les incontournables",
-      "pourquoi": "Presque tous les posts du bot sont à 0 commentaire. Une réponse en un mot fait baisser l'effort à fournir.",
-      "source": "https://releasebot.io/updates/meta/instagram-platform",
-      "ajout": "2026-11-28"
-    },
-    {
-      "format": "Trial Reels pour les nouveaux concepts, 2 à 3 par semaine",
-      "pourquoi": "On teste l'accroche auprès de non-abonnés sans plomber le feed, où les reels situation plafonnent.",
-      "source": "https://socialbee.com/blog/instagram-updates-news-features",
-      "ajout": "2026-11-28"
+      "format": "Carrousel Nouvel An qui invite les organisateurs à poster leur soirée en com",
+      "pourquoi": "Le post Nouvel An du 24/12/2025 a fait 100 avec 58 partages et 18 enregistrements : c'est le post le plus envoyé de l'histoire du compte.",
+      "source": "Chiffres du compte (24/12/2025)",
+      "ajout": "2026-11-30"
     }
   ],
   "inspirations_internationales": {
