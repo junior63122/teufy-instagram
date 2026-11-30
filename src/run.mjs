@@ -1464,12 +1464,12 @@ async function storiesPublier(S) {
   const histo = existsSync(fh) ? JSON.parse(readFileSync(fh, 'utf8')) : [];
   let base = MEDIA_BASE;
   const url = (n) => `${base}/stories/${n}`;
-  const images = plan.flatMap((p) => p.frames.filter((x) => x.image).map((x) => url(x.image)));
+  const images = S.fichiersEnLigne(plan).map(url); // images et vidéos copiées (repost)
   if (images.length && !DRY && ig && !(await waitOnline(images, 4 * 60e3))) { // sinon l'adresse de secours GitHub, en ligne dès l'envoi
     const fb = process.env.MEDIA_FALLBACK_URL;
     if (!fb) throw new Error('Stories : fichiers pas en ligne.');
     base = fb.replace(/\/$/, '');
-    if (!(await waitOnline(plan.flatMap((p) => p.frames.filter((x) => x.image || x.local).map((x) => url(x.image || x.video))), 3 * 60e3))) throw new Error('Stories : fichiers introuvables.');
+    if (!(await waitOnline(S.fichiersEnLigne(plan).map(url), 3 * 60e3))) throw new Error('Stories : fichiers introuvables.');
   }
   // Auto-contrôle (19/11/2026) : une story n'est notée « faite » que si TOUTES ses images sont en ligne ; sinon le passage
   // suivant republie seulement celles qui manquent (avant, une story ratée était notée faite et jamais refaite).

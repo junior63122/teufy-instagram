@@ -1,7 +1,7 @@
 // Stories du jour : programme, pas de doublon, contenus encore utiles seulement (jamais Halloween ni « ce week-end » passé).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { planDuJour, storiesDues, soireesDuSoir, offreDuJour, questionDuJour, repostDuJour, coupDeCoeur } from '../src/stories.mjs';
+import { planDuJour, storiesDues, soireesDuSoir, offreDuJour, questionDuJour, repostDuJour, coupDeCoeur, fichiersEnLigne } from '../src/stories.mjs';
 
 const ven20h = new Date('2026-11-13T19:10:00Z'); // vendredi 20h10 à Paris
 test('programme : 3 à 4 stories par jour, chacune une seule fois, jamais 3 h après son heure (sauf « ce soir », jusqu\'à 23 h)', () => {
@@ -75,4 +75,15 @@ test('stories : un plan préparé un autre jour n\'est jamais publié', async ()
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
   assert.match(run, /jour !== S\.jourParis\(NOW\)/);
   assert.match(run, /S\.bilanStory\(/);
+});
+
+test('la vidéo copiée du repost est attendue en ligne avant l\'envoi, comme les images (30/11/2026)', () => {
+  const plan = [
+    { type: 'soirees', frames: [{ image: 'a.jpg' }, { image: 'b.jpg' }] },
+    { type: 'repost', frames: [{ video: '2026-11-28-repost.mp4', local: true }] },
+    { type: 'lien', frames: [{ video: 'https://exemple.test/v.mp4' }] }, // vidéo externe : pas chez nous
+    { type: 'vide', frames: [] },
+  ];
+  assert.deepEqual(fichiersEnLigne(plan), ['a.jpg', 'b.jpg', '2026-11-28-repost.mp4']);
+  assert.deepEqual(fichiersEnLigne([{ type: 'repost', frames: [{ video: 'r.mp4', local: true }] }]), ['r.mp4']); // repost seul : attendu aussi
 });
