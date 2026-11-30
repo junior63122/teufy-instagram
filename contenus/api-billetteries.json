@@ -1,22 +1,6 @@
 {
- "maj": "2026-11-29T17:19:26.402Z",
+ "maj": "2026-11-30T07:18:11.323Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Concert à Montpellier : Mozart, Verdi, Bizet, Waxman, Puccini, Rossini",
-   "start": "2026-11-29T16:00:00.000Z",
-   "end": "2026-11-29T17:15:00.000Z",
-   "venue": "Basilique Notre-Dame-des-Tables",
-   "city": "Montpellier",
-   "address": "43 Rue de l'Aiguillerie, 34000 Montpellier",
-   "url": "https://www.eventbrite.fr/e/concert-a-montpellier-mozart-verdi-bizet-waxman-puccini-rossini-tickets-2004217672009",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197071052%2F465876791261%2F1%2Foriginal.20261102-113527?auto=format%2Ccompress&q=75&sharp=10&s=5991a383b7511786e5be923d9c9fcd83",
-   "price": 27.84,
-   "tags": [],
-   "description": "Concert de musique classique et airs d’opéra à Montpellier le 29 novembre. Rossini, Verdi, Puccini, Mozart et Bizet avec Musicâme France.",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Dinner with Entrepreneurs Nice: Girls Night Out Edition",
@@ -421,7 +405,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 26
+   "evenements": 25
   },
   {
    "source": "ticketmaster-api",
