@@ -2,7 +2,7 @@
 
 > Tenu par la veille hebdomadaire (`outils/PROMPT-VEILLE-HEBDO.md`). Jamais de valeur de secret ici : seulement leur nom
 > et leur emplacement. « Vérifié le » = date du dernier contrôle réel ; « non vérifié » si le contrôle n'a pas pu être fait.
-> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48).
+> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48) et le 30/11/2026 (S49, `audits/2026-11-30.md`).
 
 ## 1. Site teufyparty.com
 
@@ -24,13 +24,13 @@
 
 | Robot | Fichier | Déclenchement | Rôle | IA | Vérifié le | État |
 |---|---|---|---|---|---|---|
-| Instagram automatique | `.github/workflows/teufy-instagram.yml` | chaque heure de 15 h à 22 h UTC (déclencheur externe + horaire) | posts, reels, stories, auto-contrôle | Groq (Gemini en pause jusqu'au 01/12) | 23/11/2026 | 9 à 10 passages par jour du 16 au 22/11 ; 12 passages en échec du 16 au 21/11, 0 le 22/11 ; un test en échec ne bloque plus la publication (21/11) ; **planning sans post le dimanche corrigé le 23/11** |
-| Veille et publication réactive | `teufy-veille.yml` | toutes les 30 min (déclencheur externe), pause 2 h-8 h | actus, reconstruction du site, API billetteries | Groq + Tavily | 23/11/2026 | SUCCESS_VERIFIED (24 passages réussis sur 25 en 20 h, 1 en cours) |
+| Instagram automatique | `.github/workflows/teufy-instagram.yml` | chaque heure de 15 h à 22 h UTC (déclencheur externe + horaire) | posts, reels, stories, auto-contrôle | Groq (Gemini en secours secondaire) | 30/11/2026 | PARTIAL_SUCCESS : 65 passages, 10 échecs du 23 au 29/11 (causes lues, toutes réparées) ; story repost envoyée avant que la vidéo soit en ligne (26 et 28/11), correction sur `veille/2026-11-30-story-repost`, pas fusionnée |
+| Veille et publication réactive | `teufy-veille.yml` | toutes les 2 h de 6 h à 20 h UTC + déclencheur externe | actus, reconstruction du site, API billetteries | Groq + Tavily | 30/11/2026 | SUCCESS_VERIFIED (237 passages réussis sur 237 du 23 au 29/11) |
 | Lieux (images, carte, transports) | `teufy-site.yml` | 4 h 37, 12 h 37, 16 h 37 UTC | photos, carte, OpenStreetMap | aucune | 20/11/2026 | SUCCESS_VERIFIED (passage complet de 15 h 27, enregistré) |
-| Veille technique | `teufy-veille-technique.yml` | 5 h 17 UTC | versions, modèles, billetteries, infos manquantes | aucune (liste des modèles seulement) | 23/11/2026 | SUCCESS_VERIFIED le 23/11 à 8 h 41 (relancé par la veille) après un échec à 7 h 11 (fichier absent, corrigé) ; Drive, agendas, visites, sauvegarde du jour |
+| Veille technique | `teufy-veille-technique.yml` | 5 h 17 UTC (lancé par GitHub vers 14 h 15 UTC depuis le 28/11) | versions, modèles, billetteries, infos manquantes | aucune | 30/11/2026 | SUCCESS_VERIFIED (15 réussis sur 16 ; 1 échec le 23/11 réparé) ; horaire très en retard côté GitHub |
 | Mise en ligne | `teufy-pages.yml` | après les robots | GitHub Pages | aucune | 23/11/2026 | SUCCESS_VERIFIED (58 mises en ligne réussies sur 58 en 20 h) |
-| Contrôle qualité du site | `teufy-qualite.yml` | à la main / à chaque modification | Playwright 3 navigateurs | aucune | non vérifié cette semaine | UNKNOWN |
-| Prospection | `teufy-prospection.yml` | 8 h 20 UTC du lundi au vendredi | partenaires | Groq | non vérifié | UNKNOWN |
+| Contrôle qualité du site | `teufy-qualite.yml` | à chaque modification du site | Playwright 3 navigateurs | aucune | 30/11/2026 | SUCCESS_VERIFIED depuis le 28/11 15 h 22 UTC (échecs de la semaine : test devenu faux, corrigé) |
+| Prospection | `teufy-prospection.yml` | 8 h 20 UTC du lundi au vendredi | partenaires | Groq | 30/11/2026 | SUCCESS_VERIFIED (5 passages réussis sur 5) |
 | Paiements | `teufy-paiements.yml` | toutes les heures | suivi des paiements | Groq | 23/11/2026 | SUCCESS_VERIFIED (3 passages réussis sur 3 en 20 h) |
 | Studio, test IA | `teufy-studio.yml`, `teufy-test-ia.yml` | à la main | décors, essais | selon exception | — | — |
 
@@ -67,5 +67,12 @@ Contrôle quotidien des publications (19 h 52), veille quotidienne (7 h 47), chi
 - Comptes critiques (GitHub, Meta, registrar, e-mail) et double authentification : **non vérifiable d'ici** (UNKNOWN).
 - Sauvegarde : historique Git complet + sauvegarde quotidienne `sauvegarde-AAAA-MM-JJ` (gardée 90 jours, créée par le robot
   « Veille technique ») ; remise en ligne d'une sauvegarde : `outils/RESTAURER.md` (workflow « Mise en ligne du site », champ
-  « sauvegarde », ou gel par `contenus/gel-site.txt`). Test de restauration : à faire une fois par mois (veille hebdomadaire). Au 23/11 : tags `sauvegarde-2026-11-22` et `sauvegarde-2026-11-23` présents ; aucun test de restauration réel fait (à faire avant le 20/12).
+  « sauvegarde », ou gel par `contenus/gel-site.txt`). Test de restauration : à faire une fois par mois (veille hebdomadaire). **Fait le 30/11/2026** : sauvegarde du 29/11 remise en service sur une copie locale (2 707 pages, accueil, Ce soir, anglais, sitemap en 200) ; remise en ligne réelle jamais essayée. 8 sauvegardes du 22 au 29/11. Au 23/11 : tags `sauvegarde-2026-11-22` et `sauvegarde-2026-11-23` présents ; aucun test de restauration réel fait (à faire avant le 20/12).
 - Surveillance : auto-contrôle horaire des publications, contrôle quotidien et veille quotidienne par Claude, veille technique.
+
+## 6. Historique des veilles
+
+| Date | Rapport | Site | Bots | Audience | Connecteurs | Sécurité | SEO | Sauvegardes |
+|---|---|---|---|---|---|---|---|---|
+| 23/11/2026 (S48) | `audits/2026-11-23.md` | 94 | 82 | — | 76 | 95 | 95 | 70 |
+| 30/11/2026 (S49) | `audits/2026-11-30.md` | 93 | 80 | 45 | 76 | 95 | 95 | 88 |
