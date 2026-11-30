@@ -4,6 +4,25 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 30/11/2026 : veille quotidienne
+- Relevé technique : celui d'hier (14 h 17 UTC) est le dernier ; l'horaire de 5 h 17 UTC est lancé par GitHub avec 9 h de
+  retard depuis 3 jours (14 h 13 le 28/11, 14 h 17 le 29/11). Pas une panne ; pas relancé à la main (seul le robot Lieux
+  peut l'être). Failles npm : 0 (racine et studio). API Instagram v26.0, Meta en v27.0, repli v21.0 jusqu'au 21/01/2027.
+- Annonces officielles :
+  - **Meta** : rien de nouveau depuis le 05/10 (réponses rapides par téléphone ou e-mail désactivées, sans effet pour Teufy).
+  - **Groq** : aucun retrait prévu ; les noms déjà retirés (compound, llama-3.3) sont ignorés automatiquement, car la liste
+    des modèles ouverts est lue à chaque passage.
+  - **Gemini** : modèles vocaux et audio en aperçu retirés le 17/11 ; aucun n'est utilisé par Teufy. La 3.7 Flash est
+    redirigée vers la 3.8 Flash, que nous utilisons déjà.
+  - Rien à changer dans le code.
+- **Panne trouvée (veille hebdomadaire)** : la story repost était refusée par Instagram (erreur 2207076) les 26 et 28/11,
+  car la vidéo était envoyée avant d'être en ligne sur le site. Correction sur la branche `veille/2026-11-30-story-repost`,
+  en attente de l'accord du directeur (règle de la veille hebdomadaire : rien sur `main`).
+- Soirées des 7 prochains jours : 36 au relevé d'hier. Manquent : 5 heures, 13 prix, 9 affiches, 1 billetterie.
+  Shotgun est toujours bloqué (429) ; Bizouk, Allevents et Xceed ne donnent rien.
+- Drive : 81 vidéos dans le dossier du directeur, aucune nouvelle depuis le 21/11. Les 73 non doublons sont déjà dans
+  « Teufy / Sauvegarde vidéos de soirée (Claude) » : rien à copier.
+
 ## 29/11/2026 : veille quotidienne
 - Relevé technique d'hier (15 h 14) lu ; celui de ce matin pas encore passé. Failles npm : 0. API Instagram en v26.0.
 - Sources : les pages Eventbrite répondent de nouveau (8 à 20 soirées chacune) ; Shotgun toujours bloqué (429, trop de requêtes),
