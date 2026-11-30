@@ -61,7 +61,7 @@ jobs:
             --exclude='.git*' --exclude='.github' --exclude='.claude' \
             --exclude='src/' --exclude='outils/' --exclude='tests/' --exclude='studio/' --exclude='contenus/' \
             --exclude='node_modules/' --exclude='out/' --exclude='livrables/' --exclude='veille/' --exclude='apercus/' \
-            --exclude='/*.json' --exclude='/*.md' --exclude='*.mjs' --exclude='*.cjs' \
+            --exclude='/*.json' --exclude='*.md' --exclude='audits/' --exclude='*.mjs' --exclude='*.cjs' \
             --exclude='site/sw-source.js' --exclude='site/app.js' --exclude='site/style.css' \
             ./ ../_site/
           mv ../_site ./_site
