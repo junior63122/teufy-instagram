@@ -5059,6 +5059,18 @@
       "accroche": "DJ Révoltek ouvre la nuit avec un set techno groove jusqu’à 02h30.",
       "instagram": [
         "lantretechno"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/event/antre-revoltek",
+          "prix": 5
+        },
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 5
+        }
       ]
     },
     {
@@ -5105,6 +5117,113 @@
       "public_cible": 0.6,
       "confiance": 0.8,
       "accroche": "Le resident K‑NET hypnotise le dancefloor dès l’aube du 6 déc.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/event/antre-knet",
+          "prix": 10
+        },
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 10
+        }
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Moussayon Baltaz'Art – After",
+      "start": "2026-12-05T04:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.fr/lantre",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Indie Dance",
+        "Acid House"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Set indie‑dance/acid house jusqu’à 9 h du matin.",
+      "instagram": [
+        "lantretechno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑Net – After (Techno Berlinoise)",
+      "start": "2026-12-13T04:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.fr/lantre",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno Berlinoise"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Techno brute et répétitive, vinyle uniquement.",
+      "instagram": [
+        "lantretechno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Dïdjøk – After",
+      "start": "2026-12-19T04:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.fr/lantre",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "House",
+        "Tech‑House",
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Set house/tech‑house/techno pour accueillir le lever du jour.",
+      "instagram": [
+        "lantretechno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑Net – After (Old‑School Techno)",
+      "start": "2026-12-20T04:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.fr/lantre",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dernier after avant la pause de Noël, techno old‑school.",
       "instagram": [
         "lantretechno"
       ]
