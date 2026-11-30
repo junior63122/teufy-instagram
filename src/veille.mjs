@@ -278,7 +278,7 @@ Pour chaque point : titre, date et heure de publication, URL de la source la plu
     const actus = lire(ACTUS, []);
     for (const s of sujets.filter((x) => x.importance >= (V.seuil_site ?? 60) && x.source_officielle && /^https?:\/\//.test(x.source_url) && x.article?.paragraphes?.length >= 2)) {
       if (actus.some((a) => a.cle === cle(s))) continue;
-      actus.push({ cle: cle(s), date: s.date_publication || now.toISOString(), ajout: now.toISOString(), type: s.type, importance: s.importance, source: s.source_url, image: s.image || '', ...s.article });
+      actus.push({ cle: cle(s), date: s.date_publication || now.toISOString(), ajout: now.toISOString(), type: s.type, importance: s.importance, source: s.source_url, image: s.image || '', titre: s.article.titre, chapo: s.article.chapo, paragraphes: s.article.paragraphes, ville: s.article.ville }); // champs nommés un par un : une clé en trop de l IA n entre pas (30/11/2026)
     }
     await writeFile(ACTUS, JSON.stringify(actus.slice(-200), null, 1) + '\n');
     await mkdir(path.join(ROOT, 'veille'), { recursive: true });
