@@ -884,7 +884,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
 
   // Actus (rubrique alimentée par la veille, src/veille.mjs), chacune avec une image : le visuel d'alerte publié
   // sur Instagram, sinon l'affiche de la soirée dont elle parle, sinon l'image de la source.
-  const actus = await imagesActus(lire(path.join(ROOT, 'contenus', 'actus.json'), [])
+  const actus = await imagesActus(lire(path.join(ROOT, 'contenus', 'actus.json'), []).map(actuSure)
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
     .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` })), { soirees, hist });
 
@@ -2230,8 +2230,8 @@ function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj }) {
   <p class="actu-partage">${boutonPartage(t.partager)}<span>${esc(t.partager)}</span></p>
   ${a.image_site ? `<figure class="actu-figure${a.visuel ? ' visuel' : ''}">${imageActu(a, { base, cadre: false, sizes: '(min-width:760px) 680px, 92vw', attrs: 'decoding="async"' })}${a.illustration ? `<figcaption>${esc(tr("Photo d'illustration"))}</figcaption>` : ''}</figure>` : ''}
   ${a.paragraphes.map((p) => `<p>${esc(tr(p))}</p>`).join('\n  ')}
-  ${a.soiree ? `<p><a class="bouton" href="${base}${pre(lang)}soiree/${a.soiree}/">${esc(t.voir)}</a></p>` : ''}
-  ${a.insta ? `<p><a class="bouton" href="${esc(a.insta)}" target="_blank" rel="noopener">${esc(t.voirInsta)}</a></p>` : ''}
+  ${a.soiree ? `<p><a class="bouton" href="${base}${pre(lang)}soiree/${encodeURIComponent(a.soiree)}/">${esc(t.voir)}</a></p>` : ''}
+  ${/^https:\/\/(www\.)?instagram\.com\//.test(a.insta || '') ? `<p><a class="bouton" href="${esc(a.insta)}" target="_blank" rel="noopener">${esc(t.voirInsta)}</a></p>` : ''}
   <p class="source">${esc(t.source)} : ${(() => { const dom = (() => { try { return new URL(a.source).hostname.replace(/^www\./, ''); } catch { return a.source; } })(); /* 28/11/2026 : un lien vers une image ou la page d'accueil d'un site n'est pas une source : nom du site sans lien */ const vrai = /^https?:\/\//.test(a.source || '') && !/\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(a.source) && !/^https?:\/\/[^/]+\/?(\?.*)?$/.test(a.source); return vrai ? `<a href="${esc(a.source)}" target="_blank" rel="noopener nofollow">${esc(dom)}</a>` : esc(dom); })()}</p>
 </article>
 ${autres.length ? `<section class="bloc-large reveal"><h2>${esc(t.autresActus)}</h2><div class="actus">${autres.map((x) => `<a class="actu" href="${base}${pre(lang)}actus/${x.id}/"><span class="actu-img${x.visuel ? ' visuel' : ''}">${imageActu(x, { base })}</span><p class="genre">${esc(dateActu(x, t))}</p><h3>${esc(tr(x.titre))}</h3><b>${esc(t.lire)} →</b></a>`).join('')}</div></section>` : ''}`;
@@ -2816,6 +2816,19 @@ const TR_LEG = { fr: 'Confidentialité et cookies', en: 'Privacy and cookies', i
 const VERSIONS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', 'version.json'), 'utf8')).versions || []; } catch { return []; } })();
 // Forme de la société, affichée dans le pied de page de chaque page (directeur, 30/11/2026 : « Teufy est une société
 // privée monégasque »). Écrite à la main dans les 6 langues : jamais laissée à la traduction automatique.
+// Actus écrites par l'IA (30/11/2026, revue de sécurité) : seuls les champs connus sont gardés, en texte, et
+// l'image seulement en https. Les champs calculés ensuite par le site (soirée liée, post Instagram, image locale) ne
+// peuvent plus venir du fichier : une clé en trop glissée par une page piégée n'atteint jamais le HTML.
+export function actuSure(a = {}) {
+  const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : '');
+  return {
+    cle: txt(a.cle, 200), date: txt(a.date, 40), ajout: txt(a.ajout, 40), type: txt(a.type, 40),
+    importance: Number.isFinite(a.importance) ? a.importance : 0, source: /^https?:\/\//.test(a.source || '') ? txt(a.source, 500) : '',
+    image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: txt(a.titre, 200), chapo: txt(a.chapo, 600),
+    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => x.slice(0, 1500)) : [],
+    ville: txt(a.ville, 60),
+  };
+}
 const FORME_PIED = { fr: 'Teufy, société privée monégasque', en: 'Teufy, a private Monegasque company', it: 'Teufy, società privata monegasca', es: 'Teufy, sociedad privada monegasca', zh: 'Teufy，摩纳哥私营公司', ar: 'Teufy، شركة خاصة موناكية' };
 const LIB_MAJ = { fr: 'Version ', en: 'Version ', it: 'Versione ', es: 'Versión ', zh: '版本 ', ar: 'الإصدار ' };
 // Page « Nouveautés » (20/11/2026, directeur : « une page où tu marques les nouvelles mises à jour, afin que les gens sachent
