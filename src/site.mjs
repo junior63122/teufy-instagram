@@ -1702,7 +1702,13 @@ function ldOrganisation(T, compte, t, lang) {
 }
 
 // Bandeau qui défile sous le hero.
-const defile = (t) => `<div class="defile" aria-hidden="true" dir="ltr"><div class="piste">${[0, 1].map(() => `<span>${t.defile.map((x) => `${esc(x)}<i>✦</i>`).join('')}</span>`).join('')}</div></div>`;
+const NOM_RECHERCHE = { // 30/11/2026 (audit accessibilité) : deux zones de recherche sur l'accueil, chacune avec son nom
+  rapide: { fr: 'Recherche rapide', en: 'Quick search', it: 'Ricerca rapida', es: 'Búsqueda rápida', zh: '快速搜索', ar: 'بحث سريع' },
+  agenda: { fr: "Rechercher dans l'agenda", en: 'Search the listings', it: "Cerca nell'agenda", es: 'Buscar en la agenda', zh: '搜索活动', ar: 'البحث في جدول الحفلات' },
+};
+// 30/11/2026 (audit accessibilité, WCAG 2.2.2) : le bandeau qui défile en boucle se met en pause (bouton, survol).
+const PAUSE_DEFILE = { fr: 'Mettre en pause le bandeau qui défile', en: 'Pause the scrolling banner', it: 'Metti in pausa il banner scorrevole', es: 'Pausar la banda en movimiento', zh: '暂停滚动横幅', ar: 'إيقاف الشريط المتحرك مؤقتًا' };
+const defile = (t, lang = 'fr') => `<div class="defile-zone"><div class="defile" aria-hidden="true" dir="ltr"><div class="piste">${[0, 1].map(() => `<span>${t.defile.map((x) => `${esc(x)}<i>✦</i>`).join('')}</span>`).join('')}</div></div><button type="button" class="defile-pause" aria-pressed="false" aria-label="${esc(PAUSE_DEFILE[lang] || PAUSE_DEFILE.fr)}"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path class="ico-pause" d="M7 5h3v14H7zM14 5h3v14h-3z" fill="currentColor"/><path class="ico-lecture" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></div>`;
 
 // « Ce soir / En ce moment » : pré-rempli à la génération (le robot régénère le site plusieurs fois par jour) pour que
 // rien ne bouge à l'affichage ; app.js le recalcule ensuite à l'heure du visiteur (cartes finies retirées, statuts).
@@ -1725,7 +1731,7 @@ const ceSoir = (t, soirees = [], base = '', lang = 'fr') => {
 </section>`;
 };
 
-const champRecherche = (t, id = 'recherche') => `<div class="recherche" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="${id}" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" enterkeyhint="search"><button type="button" class="effacer" aria-label="${esc(t.effacer)}" hidden>×</button></div>`;
+const champRecherche = (t, id = 'recherche', lang = 'fr') => `<div class="recherche" role="search" aria-label="${esc(NOM_RECHERCHE.agenda[lang] || NOM_RECHERCHE.agenda.fr)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="${id}" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" enterkeyhint="search"><button type="button" class="effacer" aria-label="${esc(t.effacer)}" hidden>×</button></div>`;
 
 function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = true }) {
   const parJour = {};
@@ -1738,7 +1744,7 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   return `<section id="agenda" class="agenda">
   <div class="filtres-place"><div class="filtres" role="toolbar" aria-label="${esc(t.js.filtres)}">
     <div class="vues"><button type="button" class="fermer-filtres">${esc(t.js.fermer)}</button></div>
-    ${champRecherche(t)}
+    ${champRecherche(t, 'recherche', lang)}
     <div class="menus">
     ${groupe('quand', ['tout', 'soir', 'weekend', 'semaine', 'favoris'], [...t.quand, t.favoris]).replace('</div></details>', `<label class="choix-date"><span>${esc(t.choisirDate)}</span><input type="date" min="${cle(new Date().toISOString())}"></label></div></details>`)}
     ${filtresVille ? groupe('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var', 'autres'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var, t.ailleurs]) : ''}
@@ -1866,12 +1872,12 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
     <p class="etiquette">${esc(t.heroEtiquette)}</p>
     <h1>${t.heroH1}</h1>
     <p>${esc(t.heroP(soirees.length))}</p>
-    <form class="hero-recherche" action="" method="get" role="search">${champRecherche(t, 'recherche-hero').replace('<div class="recherche" role="search">', '<div class="recherche">')}<button class="bouton" type="submit">${esc(t.rechercher)}</button></form>
+    <form class="hero-recherche" action="" method="get" role="search" aria-label="${esc(NOM_RECHERCHE.rapide[lang] || NOM_RECHERCHE.rapide.fr)}">${champRecherche(t, 'recherche-hero').replace(/<div class="recherche" role="search" aria-label="[^"]*">/, '<div class="recherche">')}<button class="bouton" type="submit">${esc(t.rechercher)}</button></form>
     <p class="populaires">${esc(t.populaires)} ${populaires.map((k) => `<a href="${base}${pre(lang)}soirees-${k}/">${esc(nomStyle(k, t, lang))}</a>`).join('')}</p>
     <div class="hero-actions"><a class="bouton contour" href="#agenda">${esc(t.toutes)}</a><a class="pastille-live" href="#ce-soir" hidden><i class="point"></i><span></span></a></div>
   </div>
 </section>
-${defile(t)}
+${defile(t, lang)}
 ${ceSoir(t, soirees, base, lang)}
 ${vedette ? `<section class="la-plus reveal"><h2 class="etiquette">${esc(t.laPlus)}</h2>${carte(vedette, { t, base, lang, vedette: true })}</section>` : ''}
 ${agenda(soirees, { t, base, lang })}
@@ -2596,7 +2602,7 @@ ${filtreTypes(L, tr)}
 <p class="liens-styles filtre-villes"><button type="button" class="puce actif" data-ville="">${esc(tr('Partout'))}</button><button type="button" class="puce pres-moi" data-pres>${ICO_INFO.lieu}${esc(tr('Près de moi'))}</button>${villes.map((v) => `<button type="button" class="puce" data-ville="${esc(slug(v))}">${esc(v)}</button>`).join('')}</p>
 <div class="fiches lieux-ce-soir" id="lieux-ce-soir" data-replier="1" data-grouper="1">${L.map((l, i) => carteLieu(l, ctx, i)).join('')}</div>
 <p class="cta"><button type="button" class="bouton contour voir-fermes" hidden>${esc(({ fr: 'Voir les lieux fermés ou aux horaires non confirmés', en: 'See closed places and unconfirmed hours', it: 'Vedi i locali chiusi o con orari non confermati', es: 'Ver los locales cerrados o con horario sin confirmar', zh: '查看已关闭或营业时间未确认的场所', ar: 'عرض الأماكن المغلقة أو غير المؤكدة المواعيد' })[lang] || 'Voir les lieux fermés')} (<span></span>)</button></p></section>
-${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien commencer la soirée ou pour un date : ces restos servent encore à 23 h. Réserve, puis enchaîne.")], ['manger-tard', tr('3 h du mat, <em>t\'as faim</em> ?'), tr("La boîte ferme, l'estomac crie : kebabs, pizzas, snacks et boulangeries encore ouverts après 2 h, triés par ville, les ouverts en premier.")], ['after', tr('Pas fatigué ? <em>Les afters</em>'), tr("La nuit n'est pas finie : les lieux et soirées qui continuent quand les boîtes ferment.")]].map(([type, h, p]) => { const l = TARDIFS.filter((x) => x.type === type); const clubsTard = type === 'after' ? afterLieux : []; return l.length || clubsTard.length ? `<section class="bloc-large" id="${type}" data-rubrique="${type}"><h2>${h}</h2><p class="avert">${esc(p)} ${esc(tr("Vérifie toujours avant d'y aller : les horaires de nuit changent souvent."))}</p><div class="fiches lieux-tard" data-grouper="1">${clubsTard.map((x, i) => carteLieu(x, ctx, i)).join('')}${l.map((x, i) => carteTardive(x, tr, i)).join('')}</div></section>` : ''; }).join('\n')}`;
+${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien commencer la soirée ou pour un date : ces restos servent encore à 23 h. Réserve, puis enchaîne.")], ['manger-tard', tr('3 h du mat, <em>t\'as faim</em> ?'), tr("La boîte ferme, l'estomac crie : kebabs, pizzas, snacks et boulangeries encore ouverts après 2 h, triés par ville, les ouverts en premier.")], ['after', tr('Pas fatigué ? <em>Les afters</em>'), tr("La nuit n'est pas finie : les lieux et soirées qui continuent quand les boîtes ferment.")]].map(([type, h, p]) => { const l = TARDIFS.filter((x) => x.type === type); const clubsTard = type === 'after' ? afterLieux : []; return l.length || clubsTard.length ? `<section class="bloc-large" id="${type}" data-rubrique="${type}"><h2>${h}</h2><p class="avert">${esc(p)} ${esc(tr("Vérifie toujours avant d'y aller : les horaires de nuit changent souvent."))}</p><div class="fiches lieux-tard" data-grouper="1">${clubsTard.map((x, i) => carteLieu(x, ctx, i).replace(' id="', ' id="tard-')).join('')}${l.map((x, i) => carteTardive(x, tr, i)).join('')}</div></section>` : ''; }).join('\n')}`;
   // Les questions qu'on pose à Google ou à ChatGPT (« on fait quoi ce soir à Cannes ? », « quelle boîte est ouverte ? »,
   // « on mange où après la boîte ? ») : réponses réelles, ville par ville, tirées des données du jour (13/11/2026).
   const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(now - 6 * 3600e3))];

@@ -565,6 +565,12 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   const finies = new Set(cartes.filter((c) => c.dataset.jour < auj || maintenant > debut(c) + DUREE));
   document.querySelectorAll('.la-plus .carte').forEach((c) => { if (c.dataset.jour < auj) c.closest('.la-plus').hidden = true; });
 
+  // --- Bandeau qui défile : bouton pause (30/11/2026, WCAG 2.2.2) ----------------------------------------------
+  document.querySelectorAll('.defile-pause').forEach((b) => b.addEventListener('click', () => {
+    const p = b.closest('.defile-zone').classList.toggle('pause');
+    b.setAttribute('aria-pressed', String(p));
+  }));
+
   // --- Ce soir / En ce moment -------------------------------------------------------------------------------
   const ceSoir = document.getElementById('ce-soir');
   const soir = cartes.filter((c) => !finies.has(c) && c.dataset.jour === auj && duSoir(c)).sort((a, b) => enCours(b) - enCours(a) || debut(a) - debut(b));
