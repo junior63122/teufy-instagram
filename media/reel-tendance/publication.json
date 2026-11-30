@@ -2,126 +2,74 @@
   "id": "reel-tendance",
   "type": "incontournables",
   "variante": "commercial",
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
     "carrousel-02.jpg",
     "carrousel-03.jpg",
-    "carrousel-04.jpg"
+    "carrousel-04.jpg",
+    "carrousel-05.jpg"
   ],
-  "legende": "Décembre commence, les pots de Noël aussi. Les soirées du week-end de Nice à Monaco, à envoyer à ceux qui disent encore « on verra ».\n- Soirées à Nice et Mandelieu-la-Napoule cette semaine\n\n- La plus attendue : COACHELLITO - HIGH CLUB, privatisation du High Club et B4B XXL réunissant Chaps, Shayan, Cavalli et Macew.\n\n→ Jeu 26 · Jerrycans Release Party @ Frigo 16 (Disco · Électro) · Frigo 16 / Le 109, Nice · 20h00 · gratuit\nRelease party funk et italo disco en entrée gratuite au Frigo 16 avec Les Jerrycans. @le109_officiel\n→ Ven 27 · COACHELLITO - HIGH CLUB (House · Électro) · High Club, Nice · minuit · 11 €\nTakeover total du High Club par Coachellito avec B4B exclusif et nouvelle scénographie. @highclubnice\n→ Sam 28 · THE SHOW CLUB SONORE × MARAKA × PLAYA CHICA (House · Électro) · PLAYA CHICA, 100 avenue du Général de Gaulle, 06210 Mandelieu-la-Napoule · 20h00\nSamedi 28 nov, 20h‑02h, des artistes du monde entier live à Playa Chica ! @playachica_official\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Suis le compte : chaque semaine, les soirées à ne pas rater.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #nice #cotedazur #nightlife06 #plageselectroniques",
+  "legende": "Le physio regarde ta tenue, ton groupe regarde son téléphone. Les soirées du week-end de Cannes à Monaco, pour arriver prêt. Tague celui qui se change trois fois.\n- Soirées à Nice, Cannes et Beaulieu-sur-Mer ce week-end\n\n- La plus attendue : Showcase Exclusif : La Fouine, showcase en club très exclusif d'un monument du rap français.\n\n→ Ven 4 · HIGH STUDENTS (Techno · Trance) · High Club, Nice · minuit · 20 €\nLe grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais. @highclubnice\n→ Sam 5 · La Dinette - Santa À La Playa (Afro · Hip-hop) · Playa Chica, Cannes · 19h00 · 14,99 €\nEsprit de Noël décalé et sons hip hop les pieds dans le sable. @playachica_official @la_dinette__\n→ Sam 5 · Showcase Exclusif : La Fouine (Afro · Rap) · Sky Club / Sky Beach – Casino de Beaulieu · 23h30 · 19 €\nTous les classiques de La Fouine en showcase intime au Sky Club. @lafouine78\n→ Sam 5 · Mamacita @ Frigo 16 (Shatta · Reggaeton) · Frigo 16, Nice · 23h30 · 12,49 €\nLa folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice. @frigo.16 @pandaevents06\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Chaque semaine, les meilleures soirées de la Côte sont ici.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #cannes #frenchriviera #shatta #teuf",
   "soirees": [
     {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Jerrycans Release Party @ Frigo 16",
-      "start": "2026-11-26T19:00:00.000Z",
-      "venue": "Frigo 16 / Le 109",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/jerrycans-release-party-frigo-16",
-      "image": "evenements/auto/e6aaf229775a.jpg",
-      "price": 0,
-      "tags": [
-        "pop-funk",
-        "italo disco",
-        "groove",
-        "pop festive",
-        "Italo Disco",
-        "Synth-Pop",
-        "Disco Electro",
-        "pop rock",
-        "live",
-        "Synthwave",
-        "Electro Pop",
-        "Indie",
-        "Rock alternati",
-        "Electronic",
-        "Groove",
-        "hip‑hop",
-        "dance"
-      ],
-      "description": "Le jeudi 26 novembre, Frigo 16 accueille la release party de Jerrycans, accompagnés des TheGroovyBoyz. La soirée commence à 20 h, se termine à minuit 30, avec food & bar. L’événement est gratuit sur inscription, idéal pour les jeunes fans de hip‑hop et de groove. L’ambiance est décontractée, les beats dynamiques et la scène animée.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Gratuit sur réservation pour la sortie d'EP du groupe montant niçois.",
-      "accroche": "Release party funk et italo disco en entrée gratuite au Frigo 16 avec Les Jerrycans.",
-      "instagram": [
-        "panda_events",
-        "frigo16",
-        "lesjerrycans"
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "panda-events.com / le109.nice.fr",
-        "Shotgun",
-        "Panda Events / Shotgun",
-        "instagram.com",
-        "instagram"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/jerrycans-release-party-frigo-16",
-          "prix": 0
-        }
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "enrichi": true
-    },
-    {
       "source": "xceed",
-      "name": "COACHELLITO - HIGH CLUB",
-      "start": "2026-11-27T22:59:00.000Z",
-      "end": "2026-11-28T04:00:00.000Z",
+      "name": "HIGH STUDENTS",
+      "start": "2026-12-04T22:59:00.000Z",
+      "end": "2026-12-05T04:00:00.000Z",
       "venue": "High Club",
       "city": "Nice",
       "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-      "url": "https://xceed.me/fr/nice/event/coachellito-high-club/251510",
-      "image": "evenements/auto/6974f57bf1c2.jpg",
-      "price": 11,
+      "url": "https://xceed.me/fr/nice/event/high-students/253250",
+      "image": "evenements/auto/dd82cf723be0.jpg",
+      "price": 20,
       "tags": [
+        "Généraliste",
+        "Hip-Hop",
+        "House",
+        "Reggaeton",
         "house",
         "electro",
         "clubbing",
-        "edm",
-        "electro house",
-        "urbain"
+        "urban",
+        "commercial",
+        "Techno",
+        "French Urban Rap",
+        "rap"
       ],
-      "description": "COACHELLITO & LE HIGH CLUB — NICE PRIVATISATION COMPLÈTE — FRIENDS & FAMILY EDITION LINE-UP : CHAPS B4B SHAYAN B4B CAVALLI B4B MACEW Retour sur le dancefloor de nos premières nuits ! Il y a des lieux qui font partie de notre histoire. Le High Club, c’est un peu celle de toute une génération de Niçois : les premières soirées, les rencontres et les souvenirs qu’on raconte encore. Le temps d’une nuit, COACHELLITO prend les clés de cette boîte mythique pour une édition Friends & Family. L’occasion de se retrouver entre amis, de raviver quelques souvenirs et surtout d’en créer de nouveaux. Nouveau",
+      "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
       "popularite": null,
-      "source_site": "Xceed",
-      "public_cible": 0.9,
+      "source_site": "highclub.fr",
+      "public_cible": 0.95,
       "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Privatisation du High Club et B4B XXL réunissant Chaps, Shayan, Cavalli et Macew.",
-      "accroche": "Takeover total du High Club par Coachellito avec B4B exclusif et nouvelle scénographie.",
+      "buzz": 0.7,
+      "buzz_raison": "Grosse affluence étudiante bimensuelle dans le principal club niçois.",
+      "accroche": "Le grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais.",
       "instagram": [
-        "coachellito",
         "highclubnice"
       ],
+      "billetterie_cherchee": true,
       "offres": [
         {
-          "plateforme": "xceed.me",
-          "url": "https://xceed.me/fr/nice/event/coachellito-high-club",
+          "plateforme": "highclub.fr",
+          "url": "https://www.highclub.fr/event/whats-up-nice/",
           "prix": 15
         },
         {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/event/coachellito/",
+          "plateforme": "xceed.me",
+          "url": "https://xceed.me/en/nice/venue/high-club",
           "prix": 15
         }
       ],
-      "sources_sites": [
-        "Xceed",
-        "highclub.fr"
-      ],
-      "billetterie_cherchee": true,
       "offres_cherchees": true,
+      "sources_sites": [
+        "highclub.fr",
+        "xceed.me",
+        "instagram.com",
+        "Instagram"
+      ],
+      "via_veille": true,
       "sources": [
         "xceed",
         "web"
@@ -129,110 +77,261 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "THE SHOW CLUB SONORE × MARAKA × PLAYA CHICA",
-      "start": "2026-11-28T19:00:00.000Z",
-      "venue": "PLAYA CHICA, 100 avenue du Général de Gaulle, 06210 Mandelieu-la-Napoule",
-      "city": "Mandelieu-la-Napoule",
+      "source_site": "shotgun.live",
+      "name": "La Dinette - Santa À La Playa",
+      "start": "2026-12-05T18:00:00.000Z",
+      "venue": "Playa Chica",
+      "city": "Cannes",
       "address": "",
-      "url": "https://www.instagram.com/p/DgEL5lGIi8Q/",
-      "image": "evenements/auto/8386d785dc37.jpg",
-      "price": null,
+      "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
+      "image": "evenements/auto/6119e38960e7.jpg",
+      "price": 14.99,
       "tags": [
+        "hip hop",
+        "rnb",
+        "afro house",
+        "Hip Hop",
+        "R&B",
+        "Afro House",
+        "house",
         "electro",
-        "live",
-        "house"
+        "pop",
+        "Hip-Hop",
+        "Open Format",
+        "hip-hop",
+        "hits festifs",
+        "House",
+        "Pop festive",
+        "Electro",
+        "généraliste",
+        "hits",
+        "Pop",
+        "Electro House",
+        "Hits Club",
+        "Hits Throwback",
+        "Commercial",
+        "clubbing",
+        "r&b",
+        "funk",
+        "festif"
       ],
-      "description": "Le Show Club Sonore débarque le samedi 28 novembre à Playa Chica, 100 avenue du Général de Gaulle, Mandelieu‑la‑Napoule. De 20 h à 2 h, profite d’un dîner festif suivi de performances live : Yori, Dany Bnk en percussions, Axelino en show live et le set électro de Plezy. Ambiance club‑house, son électro‑house et moments improvisés. Réserve via le lien en bio, dress‑code décontracté, entrée libre ou tarif à préciser sur la billetterie. Une soirée idéale pour les 18‑30 ans qui veulent danser et découvrir des artistes du monde entier.",
-      "public_cible": 1,
+      "description": "Le 5 décembre, La Dinette transforme Playa Chica à Mandelieu en un Noël tropical. DJ Greenhigh aux platines mixe hip‑hop, R&B, funk et électro, avec les gros hits des années 90‑2000 et les sons du moment. Le dancefloor s’enflamme dès 19 h, entre jeux d’arcade, ping‑pong, tombola et un écran géant qui projette des scènes cultes de Noël. L’entrée est gratuite mais la réservation se fait via le lien en bio, alors ne tarde pas ! Dress‑code libre, viens comme tu es et prépare‑toi à danser jusqu’à 2 h du matin.",
+      "public_cible": 0.85,
       "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Tête d'affiche internationale, lieu populaire, post Instagram récent, date week‑end.",
-      "accroche": "Samedi 28 nov, 20h‑02h, des artistes du monde entier live à Playa Chica ! 🎶",
+      "buzz": 0.8,
+      "buzz_raison": "Concept original de Noël sur la plage réunissant une communauté festive fidèle.",
+      "accroche": "Esprit de Noël décalé et sons hip hop les pieds dans le sable.",
       "instagram": [
-        "playachica_official"
+        "playachica_cannes",
+        "playachica_mandelieu",
+        "la_dinette__"
       ],
-      "par_le_lieu": true,
       "offres": [
         {
           "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/the-show-club-sonore-nice-novembre-2026?fbclid=PAZnRzaAVvdeNleHRuA2FlbQExAHBkb2YCZmRpZBZRK0SHQh77KMz3q-tNxQrrCKQy0TQ8c3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnYf2VTaHVO9yt35knXDrgnt-z8IbakKxpL82tL0cvmN2Shz6t7fZ5kobcJKw_aem_MLJp_gsbYYouc7J8_Euhjw",
-          "prix": null
+          "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
+          "prix": 14.99
         }
       ],
       "sources_sites": [
+        "shotgun.live",
+        "Shotgun",
         "Instagram",
-        "Instagram (playachica_official)"
+        "instagram.com",
+        "instagram",
+        "Instagram la_dinette__"
       ],
-      "enrichi": true,
-      "verifie": false
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Showcase Exclusif : La Fouine",
+      "start": "2026-12-05T22:30:00.000Z",
+      "venue": "Sky Club / Sky Beach – Casino de Beaulieu",
+      "city": "Beaulieu-sur-Mer",
+      "address": "",
+      "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
+      "image": "evenements/auto/b3a90459f614.jpg",
+      "price": 19,
+      "tags": [
+        "Rap Français",
+        "Hip-hop",
+        "Trap",
+        "Clubbing",
+        "Hip Hop"
+      ],
+      "description": "Légende vivante du rap français, La Fouine débarque au Sky Club du Casino de Beaulieu pour un showcase clubbing exceptionnel. Viens chanter ses classiques et bangers dans un cadre intimiste au bord de l'eau. Les DJs résidents assureront les sets hip-hop et afro dès 23h30. Tenue soignée exigée, places dispo dès 19 euros.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.88,
+      "buzz_raison": "Showcase en club très exclusif d'un monument du rap français.",
+      "accroche": "Tous les classiques de La Fouine en showcase intime au Sky Club.",
+      "instagram": [
+        "casinodebeaulieu",
+        "lafouine78",
+        "lafouine78officiel"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
+          "prix": 19
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Mamacita @ Frigo 16",
+      "start": "2026-12-05T22:30:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/mamacita-frigo-16",
+      "image": "evenements/auto/a0789db8ad82.jpg",
+      "price": 12.49,
+      "tags": [
+        "reggaeton",
+        "baile funk",
+        "urban latino",
+        "shatta",
+        "dembow",
+        "Rap",
+        "Hip-Hop",
+        "Trap",
+        "Reggaeton",
+        "Baile Funk",
+        "Dembow",
+        "Shatta",
+        "Latin Urban",
+        "latin urban",
+        "urban",
+        "Latin Urbain"
+      ],
+      "description": "Le crew parisien Mamacita revient à Nice pour une troisième édition très chaude au Frigo 16. Au programme, une nuit clubbing perreo et musiques urbaines avec les DJs Driver MC, Kana J et ATNN. Attends-toi à une déferlante de reggaeton, dembow, shatta et baile funk pour danser jusqu'au bout de la nuit. Ouverture des portes à 23h30 avec des préventes dès 13,70 euros en ligne. Des navettes gratuites relient le centre-ville de Nice au 109.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.86,
+      "buzz_raison": "Marque de soirée reggaeton très rassembleuse auprès des 18-25 ans de la région.",
+      "accroche": "La folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice.",
+      "instagram": [
+        "frigo.16",
+        "pandaevents06",
+        "mamacitaparis"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/mamacita-frigo-16",
+          "prix": 0
+        },
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/mamacita-billet/idmanif/677083",
+          "prix": 13.7
+        },
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/agenda/mamacita-a-nice-05-12-2026/",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "ticketmaster.fr",
+        "panda-events.com",
+        "Panda Events",
+        "Shotgun"
+      ],
+      "via_veille": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     }
   ],
-  "titre": "Ta semaine est réglée",
+  "titre": "4 soirées à ne pas rater",
   "tags": [
     [],
-    [
-      "le109_officiel"
-    ],
     [
       "highclubnice"
     ],
     [
-      "playachica_official"
+      "playachica_official",
+      "la_dinette__"
+    ],
+    [
+      "lafouine78"
+    ],
+    [
+      "frigo.16",
+      "pandaevents06"
     ]
   ],
   "collabs": [
+    "lafouine78",
     "highclubnice",
-    "le109_officiel",
-    "playachica_official"
+    "pandaevents06"
   ],
   "photo": "terrasse",
   "mise": "bandeau",
   "choix": {
-    "creneau": "18",
-    "seuil-qualite": 0.55,
-    "titre-commercial": "1avowyl",
+    "creneau": "19",
+    "seuil-qualite": 0.7,
+    "titre-commercial": "140lf6o",
     "mise-couverture": "bas",
-    "intro-commercial": "amke8v",
-    "question-commercial": "1yehf49",
-    "suivre": "h7y61e",
-    "site": "992dqy",
+    "intro-commercial": "1xjicu",
+    "question-commercial": "1nfynmi",
+    "suivre": "xlf2qa",
+    "site": "1p8scyo",
     "hashtags-local": [
-      "#nice",
-      "#cotedazur"
+      "#cannes",
+      "#frenchriviera"
     ],
     "hashtags-commercial": [
-      "#nightlife06",
-      "#plageselectroniques"
+      "#shatta",
+      "#teuf"
     ]
   },
   "features": [
     "genre:commercial",
-    "source:web",
-    "style:disco",
-    "style:electro",
-    "lieu:frigo-16-le-109",
-    "ville:nice",
-    "prix:gratuit",
-    "horaire:nuit",
-    "genre:commercial",
     "source:xceed",
-    "style:house",
-    "style:electro",
+    "style:techno",
+    "style:trance",
     "lieu:high-club",
     "ville:nice",
     "prix:moyen",
     "horaire:nuit",
     "genre:commercial",
     "source:web",
-    "style:house",
-    "style:electro",
-    "lieu:playa-chica-100-avenue-du-general-de-gaulle-06210-mandelieu-la-napoule",
-    "ville:mandelieu-la-napoule",
-    "prix:inconnu",
+    "style:afro",
+    "style:hip-hop",
+    "lieu:playa-chica",
+    "ville:cannes",
+    "prix:moyen",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "style:afro",
+    "style:rap",
+    "lieu:sky-club-sky-beach-casino-de-beaulieu",
+    "ville:beaulieu-sur-mer",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "style:shatta",
+    "style:reggaeton",
+    "lieu:frigo-16",
+    "ville:nice",
+    "prix:moyen",
     "horaire:nuit"
   ],
-  "nb_images": 5,
+  "nb_images": 6,
   "story": "story.jpg",
   "a_tester": []
 }
