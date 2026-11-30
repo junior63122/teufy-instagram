@@ -1,5 +1,5 @@
 {
- "le": "2026-11-29T14:18:10.833Z",
+ "le": "2026-11-30T07:43:06.099Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -184,38 +184,39 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-11-29T09:14:28.371Z",
-  "lus": 37,
+  "maj": "2026-11-29T22:12:45.299Z",
+  "lus": 36,
   "avec_soirees": 0,
   "total": 68
  },
  "donnees": {
   "semaine": 39,
   "sans_heure": 5,
-  "sans_prix": 16,
+  "sans_prix": 11,
   "sans_affiche": 11,
-  "sans_billetterie": 1,
+  "sans_billetterie": 0,
   "par_ville": {
-   "Cannes": 4,
+   "Toulon": 3,
+   "Fréjus‑Plage": 1,
    "Nice": 18,
+   "Cannes": 4,
    "Antibes": 1,
-   "Toulon": 4,
    "Roquebrune-sur-Argens": 1,
    "Beaulieu-sur-Mer": 1,
-   "La Farlède": 1,
    "La Seyne-sur-Mer": 2,
+   "La Farlède": 1,
    "Saint-Raphaël": 1,
    "Montpellier": 1,
+   "Vallauris": 1,
    "Puget-sur-Argens": 1,
    "Vars": 1,
-   "Monaco": 1,
    "La Valette-du-Var": 2
   }
  },
  "images": {
-  "total": 102,
+  "total": 105,
   "sans_image": 34,
-  "dans_7_jours": 8
+  "dans_7_jours": 11
  },
  "alertes": [
   {
@@ -228,7 +229,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : La Cale Sèche – France / Afrique du Sud + karaoké (La Cale Sèche, Toulon, 2026-11-29) ; Rencontre d’échecs à Marseille · Le Chaperon Rouge (Le Chaperon Rouge, 2026-12-03) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Dakeez (+ Première Partie) (Frigo 16 (Le 109), 2026-12-05) ; Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers (Hostel Villa Saint Exupery Beach, 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05)"
+   "detail": "11 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée au Calypso – Décembre (Le Calypso, 2026-12-01) ; Rencontre d’échecs à Marseille · Le Chaperon Rouge (Le Chaperon Rouge, 2026-12-03) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Dakeez (+ Première Partie) (Frigo 16 (Le 109), 2026-12-05) ; Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers (Hostel Villa Saint Exupery Beach, 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05) ; PLK — Tournée des Zéniths 2026 (Palais Nikaïa, 2026-12-06) ; Concert PLK – Palais Nikaïa (Palais Nikaïa, 2026-12-06) ; Afrobbean (Bobar) (Le Factory La Farlède, 2026-12-06)"
   }
  ]
 }
