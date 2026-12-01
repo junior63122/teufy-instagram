@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-k-net-after-berlin-techno-2026-12-13@teufy
+DTSTAMP:20261201T112510Z
+DTSTART:20261213T040000Z
+DTEND:20261213T090000Z
+SUMMARY:DJ K‑NET (after) – Berlin Techno
+LOCATION:L’Antre\, Nice
+DESCRIPTION:After techno berlinoise de DJ K‑NET\, pur\, brut et 100 % v
+ inyle.\nBillets : https://www.instagram.com/reel/DgYM00mxSB4/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/reel/DgYM00mxSB4/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : DJ K‑NET (after) – Berlin Techno
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : DJ K‑NET (after) – Berlin Techno
+END:VALARM
+END:VEVENT
+END:VCALENDAR

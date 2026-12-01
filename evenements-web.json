@@ -7,6 +7,221 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram @lantretechno",
+      "name": "MANSORY MUZIK",
+      "start": "2026-12-27T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgYUQmoxqAB/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "tech-house",
+        "techno"
+      ],
+      "description": "Dimanche 27 décembre, l’after de L’Antre accueille Mansory Muzik pour un set entre tech‑house et techno, avec des basses rondes et une montée progressive. Le club propose climatisation, lumière pro et son Martin Audio. Tickets 10 € avec un shot offert et vestiaire inclus, à prendre sur Shotgun ou sur place. Dress code club, 18+.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Dernier after de l'année, visibilité moyenne sur Instagram.",
+      "accroche": "Le dernier after de 2026 à L’Antre, un set tech‑house/techno qui groove jusqu’au petit matin.",
+      "instagram": [
+        "lantretechno",
+        "mansory.muzik"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram @lantretechno",
+      "name": "DJ K‑NET (after)",
+      "start": "2026-12-20T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgYOCWCxlCh/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "techno",
+        "Techno"
+      ],
+      "description": "Le 20 décembre, DJ K‑NET clôture le week‑end avec un after techno old school. Fidèle au vinyle, il propose un set direct, porté par la culture old school qu’il transmet à une nouvelle génération de clubbers. La climatisation puissante, le système de lumière professionnel et le son Martin Audio garantissent une expérience club optimale. Le tarif est de 10 € avec un shot offert et le vestiaire inclus. L’after dure de 5 h à 9 h.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Résident connu localement, audience stable.",
+      "accroche": "After du résident K‑NET, techno old‑school vinyle pour clôturer le week‑end.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Instagram @lantretechno",
+        "Instagram – @lantretechno",
+        "instagram.com"
+      ],
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram @lantretechno",
+      "name": "DJ K‑NET (after) – Berlin Techno",
+      "start": "2026-12-13T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgYM00mxSB4/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "techno",
+        "Techno Berlinoise"
+      ],
+      "description": "Le 13 décembre, DJ K‑NET, résident de L’Antre, revient pour un after Berlin techno. Le set est 100 % vinyle, brut et répétitif, sans fioritures, porté par son expérience sur les scènes acid, tribe et hardcore. La climatisation puissante, le système de lumière professionnel et le son Martin Audio assurent une expérience club optimale. Le tarif est de 10 € avec un shot offert et le vestiaire inclus. L’after dure de 5 h à 9 h.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Programmation niche mais fidèle aux amateurs de techno pure.",
+      "accroche": "After techno berlinoise de DJ K‑NET, pur, brut et 100 % vinyle.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Instagram @lantretechno",
+        "Instagram – @lantretechno",
+        "instagram.com"
+      ],
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram @lantretechno",
+      "name": "DÏDJØK",
+      "start": "2026-12-19T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgYM-UqRDnK/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "house",
+        "tech-house",
+        "techno",
+        "House",
+        "Tech‑House",
+        "Techno"
+      ],
+      "description": "Dïdjøk ouvre l’after du 19 décembre à L’Antre avec un set qui navigue entre house, tech‑house et techno. Le groove soutenu et les transitions fluides créent une montée progressive qui accompagne le lever du jour. L’ambiance club est garantie grâce à une climatisation puissante, un système de lumière professionnel et un son Martin Audio. Le tarif est de 10 € avec un shot offert et le vestiaire inclus. L’after dure de 5 h à 9 h.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.55,
+      "buzz_raison": "Artiste local avec un profil éclectique, bonne visibilité sur le compte.",
+      "accroche": "After de DÏDJØK, un voyage house‑tech‑house qui glisse vers la techno groovy.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Instagram @lantretechno",
+        "Instagram – @lantretechno",
+        "instagram.com"
+      ],
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram @lantretechno",
+      "name": "Xmas Party by Nightcore",
+      "start": "2026-12-26T20:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgYce0-EVTu/",
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwHDknld&_nc_oc=AdpqJowTjT_d22eaijU_D7bnR6oAevK36if015fNBJZw6yajuh-dMMJx-AXCQHquGTA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yIwXg0hyAcmhusH4seoYRA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVCESjcCjYMU4CyxwLI-S2f6l9m4MGXl-aWf1EeT8gSAg&oe=6B147DAE",
+      "price": 5,
+      "tags": [
+        "techno",
+        "hard rave",
+        "psytrance",
+        "dub",
+        "house",
+        "tribe"
+      ],
+      "description": "Le samedi 26 décembre, L’Antre ouvre ses portes à 21 h pour la Xmas Party by Nightcore. Avant de 21 h à 02h30, le line‑up propose techno, hard rave, psytrance, dub, house et tribe. Tickets 5 € en before, achetables sur Shotgun ou sur place, vestiaire inclus. Le club dispose d’une climatisation puissante, d’un système de lumière pro et d’un son Martin Audio. Dress code festif, 18+, entrée libre jusqu’à 02 h30, after possible jusqu’à 9 h.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Première soirée de fin d’année, forte visibilité sur Instagram et potentiel de sold‑out.",
+      "accroche": "Xmas Party by Nightcore : un before explosif pour lancer les fêtes de fin d’année.",
+      "instagram": [
+        "lantretechno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram – @lantretechno",
+      "name": "DJ RÉVOLTEK – Before Party",
+      "start": "2026-12-12T20:00:00.000Z",
+      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgXoZdgKq5F/",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "techno",
+        "Techno"
+      ],
+      "description": "Le 12 décembre, DJ RÉVOLTEK ouvre la nuit à L’Antre avec un set techno direct, centré sur le groove et la puissance du kick. Le set est conçu pour faire monter le dancefloor jusqu’à la fermeture. La climatisation puissante, le système de lumière professionnel et le son Martin Audio assurent une expérience club optimale. Le tarif est de 5 € et l’événement dure de 21 h à 2h30.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "DJ RÉVOLTEK, before party, lieu réputé.",
+      "accroche": "Before party à L’Antre avec DJ RÉVOLTEK : techno directe et groove.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "via_veille": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/event/antre-revoltek",
+          "prix": 5
+        },
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/lantre",
+          "prix": 5
+        }
+      ],
+      "sources_sites": [
+        "Instagram – @lantretechno",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "BOKA CLUB – Soirée MALADIE",
       "start": "2026-12-03T22:00:00.000Z",
@@ -186,32 +401,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "via_veille": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "THEATRO",
-      "start": "2026-11-30T23:00:00.000Z",
-      "venue": "116 Av. de Digne",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgVUgfaiP35/",
-      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/937255266_18129539107917771_1346049627235281906_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5zZXJ2aWNlX3VybGdlbi5DMyJ9&_nc_ohc=XpYbLBTTEbgQ7kNvwFSd7PK&_nc_oc=AdpYIHoEXGAiYTRxNQhJnuL8UFzKOq8Aoh5c_4rLa-7_pu89PaPTwo4tVT0RLumdf7M&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vD6hBLWa8t0WKwLTIdjvag&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVzBlJ6GHSV21Do9rCSHEebsMKMbsq7oyS9sEU5U-9M-w&oe=6B1312BD",
-      "price": null,
-      "tags": [
-        "urban",
-        "rap",
-        "hip‑hop"
-      ],
-      "description": "Ce jeudi 1 decembre, le Naho Club (116 Av. de Digne, La Garde) devient THEATRO, un cabaret‑club où le spectacle se mêle à la fête. Le line‑up ___ozenn___ et delviinleak promettent une ambiance urbaine et électrisante. Ouverture à minuit, porte ouverte jusqu’à 5 h. Entrée gratuite ou prix non indiqué, vérifie le post Instagram. Dress‑code libre, ambiance 18‑30 ans, soirée à ne pas manquer.",
-      "public_cible": 0.9,
-      "confiance": 0.8,
-      "buzz": 0.6,
-      "buzz_raison": "Première soirée à thème cabaret du club, line‑up connu localement, post Instagram avec 80 likes.",
-      "accroche": "Le Naho Club se transforme en cabaret pour une nuit d’excès avec ___ozenn___ & delviinleak.",
-      "instagram": [
-        "naho_club"
-      ]
     },
     {
       "source": "web",
@@ -5159,41 +5348,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DJ Révoltek – BEFORE",
-      "start": "2026-12-12T20:00:00.000Z",
-      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/event/antre-revoltek",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "DJ Révoltek ouvre la nuit avec un set techno groove jusqu’à 02h30.",
-      "instagram": [
-        "lantretechno"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/event/antre-revoltek",
-          "prix": 5
-        },
-        {
-          "plateforme": "shotgun.fr",
-          "url": "https://shotgun.fr/lantre",
-          "prix": 5
-        }
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Okilebo – AFTER",
       "start": "2026-12-12T04:00:00.000Z",
       "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
@@ -5278,77 +5432,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DJ K‑Net – After (Techno Berlinoise)",
-      "start": "2026-12-13T04:00:00.000Z",
-      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.fr/lantre",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Techno Berlinoise"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Techno brute et répétitive, vinyle uniquement.",
-      "instagram": [
-        "lantretechno"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Dïdjøk – After",
-      "start": "2026-12-19T04:00:00.000Z",
-      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.fr/lantre",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "House",
-        "Tech‑House",
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Set house/tech‑house/techno pour accueillir le lever du jour.",
-      "instagram": [
-        "lantretechno"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "DJ K‑Net – After (Old‑School Techno)",
-      "start": "2026-12-20T04:00:00.000Z",
-      "venue": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.fr/lantre",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Dernier after avant la pause de Noël, techno old‑school.",
-      "instagram": [
-        "lantretechno"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "KeBlack showcase",
       "start": "2026-12-04T19:00:00.000Z",
       "venue": "NAYA Cannes",
@@ -5371,6 +5454,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-11-30T22:17:15.325Z",
-  "echec_web": "2026-11-30T17:13:25.101Z"
+  "maj_instagram": "2026-12-01T11:17:07.307Z",
+  "echec_web": "2026-12-01T11:17:07.307Z"
 }
