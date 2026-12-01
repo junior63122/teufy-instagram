@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:live-music-jazz-aux-folies-d-edmonde-2026-12-04@teufy
+DTSTAMP:20261201T183033Z
+DTSTART:20261204T193000Z
+DTEND:20261205T003000Z
+SUMMARY:Live Music jazz aux Folies d'Edmonde
+LOCATION:Les folies d'Edmonde\, 16 Rue Benoît Bunico\, 06300 Nice\, Nice
+DESCRIPTION:Billets : https://www.eventbrite.com/e/billets-live-music-jazz-
+ aux-folies-dedmonde-2005707545260\nVia Teufy @teufy_official
+URL:https://www.eventbrite.com/e/billets-live-music-jazz-aux-folies-dedmond
+ e-2005707545260
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Live Music jazz aux Folies d'Edmonde
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Live Music jazz aux Folies d'Edmonde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -7668,7 +7668,8 @@
  },
  "v2|30c3f0cc9a9c": {
   "ok": false,
-  "le": "2026-11-24T13:16:45.808Z",
+  "vide": true,
+  "le": "2026-12-01T18:27:47.314Z",
   "nom": "Rencontre d’échecs à Nice · The Sailor's Pub",
   "lu": {
    "titre": "",
@@ -7700,7 +7701,7 @@
  "v2|680052a0abcd": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-28T21:12:42.523Z",
+  "le": "2026-12-01T18:27:47.985Z",
   "nom": "Reading hour (Nice)",
   "lu": {
    "titre": "",
@@ -9367,7 +9368,7 @@
  "v2|9101c3e9c279": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-28T14:17:39.363Z",
+  "le": "2026-12-01T18:28:05.792Z",
   "nom": "Rencontre d’échecs à Mougins · Ami-Amie",
   "lu": {
    "titre": "",
@@ -9471,7 +9472,7 @@
  "v2|1c4b2e13f82f": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-29T18:14:20.863Z",
+  "le": "2026-12-01T18:28:45.234Z",
   "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
   "lu": {
    "titre": "",
@@ -9485,7 +9486,7 @@
  "v2|57d829d68609": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-29T18:14:41.155Z",
+  "le": "2026-12-01T18:29:04.911Z",
   "nom": "Réveillon du Nouvel An",
   "lu": {
    "titre": "",
@@ -10193,6 +10194,22 @@
     "DJ K-NET"
    ],
    "lieu": "L'ANTRE_TECHNO"
+  },
+  "commun": []
+ },
+ "og|https://www.eventbrite.com/e/billets-live-music-jazz-aux-folies-dedmonde-2005707545260": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197418918%252F1005056076123%252F1%252Foriginal.20261106-105310%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D36f20ec020b582872bb80b9751bf7177&w=940&q=75",
+ "og|https://www.eventbrite.co.uk/e/reading-hour-nice-tickets-1995469510021": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1189465397%252F2830687274421%252F1%252Foriginal.20260723-115749%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D0f687c004ce8dc53a0d9e7d0e2d25816&w=940&q=75",
+ "og|https://www.eventbrite.fr/e/rencontre-dechecs-a-cagnes-sur-mer-la-cave-parallele-tickets-2005572389004": "https://www.eventbrite.fr/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197697977%252F2827791142421%252F1%252Foriginal.20261110-171959%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.29%26fp-y%3D0.497%26s%3Da06e2c124598572ca82cf9d9e48915ee&w=940&q=75",
+ "v2|ef43a42b15d9": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-01T18:28:25.356Z",
+  "nom": "Rencontre d’échecs à Cagnes-sur-Mer · LA CAVE PARALLELE",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
   },
   "commun": []
  }

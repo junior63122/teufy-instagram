@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T12:17:46.882Z",
+ "maj": "2026-12-01T18:25:42.248Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -147,6 +147,22 @@
   },
   {
    "source": "eventbrite",
+   "name": "Live Music jazz aux Folies d'Edmonde",
+   "start": "2026-12-04T19:30:00.000Z",
+   "end": "2026-12-04T22:30:00.000Z",
+   "venue": "Les folies d'Edmonde",
+   "city": "Nice",
+   "address": "16 Rue Benoît Bunico, 06300 Nice",
+   "url": "https://www.eventbrite.com/e/billets-live-music-jazz-aux-folies-dedmonde-2005707545260",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197418918%2F1005056076123%2F1%2Foriginal.20261106-105310?auto=format%2Ccompress&q=75&sharp=10&s=fbbfb9eead00c8bc2945fca52bf6e4a3",
+   "price": 0,
+   "tags": [],
+   "description": "Musique live dans notre cave voûtée du XVIIe, Vieux-Nice. Live music in our 17th-century vaulted cellar in Old Town Nice.",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
    "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
    "start": "2026-12-04T20:00:00.000Z",
    "end": "2026-12-05T01:00:00.000Z",
@@ -206,6 +222,22 @@
    "price": 22.51,
    "tags": [],
    "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Soirée Speak Easy & animation magicien à Lyon (40-50 ans)",
+   "start": "2026-12-11T18:00:00.000Z",
+   "end": "2026-12-11T22:30:00.000Z",
+   "venue": "Les Sept Marches - Bar Restaurant - Croix-Rousse",
+   "city": "Lyon",
+   "address": "75 Boulevard de la Croix-Rousse, 69004 Lyon",
+   "url": "https://www.eventbrite.com/e/billets-soiree-speak-easy-animation-magicien-a-lyon-40-50-ans-2005705931433",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190975648%2F1189724529443%2F1%2Foriginal.20260813-131029?auto=format%2Ccompress&q=75&sharp=10&s=ee892ade6a1aba3167f14127a5e07d70",
+   "price": 19,
+   "tags": [],
+   "description": "Envie de faire de vraies rencontres à  Lyon ? Participe à notre soirée le 11/12 dédiée aux rencontres entre hommes et femmes célibataires.",
    "popularite": null,
    "pays": "FR"
   },
@@ -421,7 +453,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 26
+   "evenements": 28
   },
   {
    "source": "ticketmaster-api",
