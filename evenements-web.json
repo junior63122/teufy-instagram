@@ -7,6 +7,31 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Glass Club Night",
+      "start": "2026-11-30T23:00:00.000Z",
+      "venue": "6 rue des Frères Pradignac",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgQ4kMlqV0V/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/929095080_18001821576105115_7440101934249144871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=P9kwLokNNn8Q7kNvwEUwYsY&_nc_oc=Adr9BVdnq7P3taX1LoklTGIU_sL-goIWHrrFv5vS9kRhEGYE3sEYTUtwQLAj4phcFBM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t5wk3_Tfi7LsCxQ1IBHDGQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVRU3puBB06FZurouSsLzOLxtT_V1vLBF6u3Z4DxcO4ag&oe=6B148BD0",
+      "price": null,
+      "tags": [
+        "techno",
+        "house"
+      ],
+      "description": "Rejoins la Glass Club pour une soirée qui débute à minuit et file jusqu’à six heures du matin, du jeudi au samedi. Le lieu, 6 rue des Frères Pradignac, offre une ambiance underground avec des sets techno et house qui font vibrer la foule. Pas de dress code imposé, l’entrée est libre mais prépare-toi à danser jusqu’au petit matin. Idéal pour les 18‑30 ans qui veulent prolonger le week‑end dans une atmosphère intime et énergique.",
+      "public_cible": 1,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "Événement récurrent dans un club connu de Cannes, bonne visibilité sur Instagram.",
+      "accroche": "Des nuits à la Glass Club où les tracks s’allongent jusqu’à l’aube, dans un spot intime au cœur de Cannes.",
+      "instagram": [
+        "glass_club_cannes"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram @lantretechno",
       "name": "MANSORY MUZIK",
       "start": "2026-12-27T04:00:00.000Z",
@@ -5457,6 +5482,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-01T12:16:31.863Z",
+  "maj_instagram": "2026-12-01T13:16:47.027Z",
   "echec_web": "2026-12-01T11:17:07.307Z"
 }
