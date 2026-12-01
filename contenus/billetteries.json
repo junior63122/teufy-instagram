@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T22:21:13.878Z",
+ "maj": "2026-12-01T05:46:12.830Z",
  "evenements": [
   {
    "source": "dice",
@@ -14,6 +14,51 @@
    "price": 23,
    "tags": [],
    "description": "",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR FAST PASS HIGH CLUB",
+   "start": "2026-12-31T22:59:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036",
+   "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 300,
+   "tags": [],
+   "description": "La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH RED MILL NIGHT STUDENTS",
+   "start": "2026-12-11T22:59:00.000Z",
+   "end": "2026-12-12T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
+   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH STUDENTS",
+   "start": "2026-12-04T22:59:00.000Z",
+   "end": "2026-12-05T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-students/253250",
+   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -1352,51 +1397,6 @@
    "popularite": null
   },
   {
-   "source": "xceed",
-   "name": "NEW YEAR FAST PASS HIGH CLUB",
-   "start": "2026-12-31T22:59:00.000Z",
-   "end": "2027-01-01T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036",
-   "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 300,
-   "tags": [],
-   "description": "La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "HIGH RED MILL NIGHT STUDENTS",
-   "start": "2026-12-11T22:59:00.000Z",
-   "end": "2026-12-12T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
-   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "HIGH STUDENTS",
-   "start": "2026-12-04T22:59:00.000Z",
-   "end": "2026-12-05T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-students/253250",
-   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
    "source": "allevents",
    "name": "Bigfoot's Winter Wanderland",
    "start": "2026-12-12T00:00:00.000Z",
@@ -1504,6 +1504,18 @@
  ],
  "en_panne": [
   "https://shotgun.live/fr/cities/nice",
+  "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
+  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
+  "https://www.eventbrite.fr/d/france--toulon/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/france--nice/music--events/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/music--events/",
+  "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+  "https://www.eventbrite.fr/d/france--saint-tropez/events/",
+  "https://www.eventbrite.fr/d/france--frejus/events/",
+  "https://www.eventbrite.fr/d/france--toulon/music--events/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]
