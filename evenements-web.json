@@ -317,7 +317,8 @@
       "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/935358427_18078668954766120_1661749797243258062_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hU8dm6agrDsQ7kNvwGlSCqe&_nc_oc=AdpHO2JxKGTXnjmclXlJuxaz1Qt-56zPO2n7VEbc8VJFmpY6QxYOXrPkn2XMoAHo2Ak&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VgMMPf6XJaNVbjX6Pnx4wg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUZhc2rTX8u607F8GVrEqoIw6JqowN8-DUN2DLnDeEUEA&oe=6B14CA8E",
       "price": null,
       "tags": [
-        "techno"
+        "techno",
+        "Techno"
       ],
       "description": "Le jeudi 3 décembre, prépare‑toi à vibrer du before jusqu’au petit matin. Le before démarre à 22 h à L'ANTRE (22 bis, rue Benoît Bunico) avec INSOLENTE, SVAYN et BO/RON, suivi d’une full‑night à KOSMA (8, rue Sacha‑Guitry) dès 00 h 15 jusqu’à 5 h. Une ambiance underground, des basses puissantes et des kicks percutants pour les fans de techno qui ne veulent pas dormir. Entrée gratuite, dress‑code libre, âge minimum 18 ans.",
       "public_cible": 1,
@@ -328,6 +329,18 @@
       "instagram": [
         "je_dis_techno_nice",
         "kosma.liveclub"
+      ],
+      "via_veille": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.fr",
+          "url": "https://shotgun.fr/je-dis-techno-03-12",
+          "prix": null
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
       ]
     },
     {
