@@ -289,7 +289,10 @@
       "price": 10,
       "tags": [
         "techno",
-        "house"
+        "house",
+        "Electro",
+        "Hip‑hop",
+        "Techno"
       ],
       "description": "Le BOKA CLUB de Toulon propose le Garden BOKA le vendredi 4 décembre, de 00 h à 05 h. L’entrée est à 10 €, réservations possibles au 04 94 27 08 55. Le concept mêle ambiance raffinée et dancefloor, idéal pour commencer le week‑end. Le lieu, 3261 Av. de la Résistance, offre un espace extérieur stylé pour profiter de la nuit toulonnaise. Dress‑code libre, prépare‑toi à danser sur des sons house et techno jusqu’au petit matin.",
       "public_cible": 0.9,
@@ -300,7 +303,12 @@
       "instagram": [
         "boka_officiel"
       ],
-      "offres": []
+      "offres": [],
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
     },
     {
       "source": "web",
