@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T05:50:50.787Z",
+ "maj": "2026-12-01T12:17:46.882Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -387,6 +387,22 @@
   },
   {
    "source": "eventbrite",
+   "name": "Concert d'orgue  du Nouvel An 2027 et Epiphanie - EPUF Antibes",
+   "start": "2027-01-10T16:00:00.000Z",
+   "end": "2027-01-10T17:00:00.000Z",
+   "venue": "7 Av. Niquet",
+   "city": "Antibes",
+   "address": "7 Avenue Niquet, 06600 Antibes",
+   "url": "https://www.eventbrite.fr/e/concert-dorgue-du-nouvel-an-2027-et-epiphanie-epuf-antibes-tickets-2005676190477",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196509812%2F246664469747%2F1%2Foriginal.20261024-181542?auto=format%2Ccompress&q=75&sharp=10&s=3d7a5bf2e1e4047503abc4d7dfe4ccb5",
+   "price": 0,
+   "tags": [],
+   "description": "Interprétation d'œuvres d'orgue, chants de Noël et transcriptions orchestrales",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
    "name": "Le Piume di Morris – Concert live au Quartier du Poulpe",
    "start": "2027-02-12T19:45:00.000Z",
    "end": "2027-02-12T22:59:00.000Z",
@@ -405,7 +421,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 25
+   "evenements": 26
   },
   {
    "source": "ticketmaster-api",
