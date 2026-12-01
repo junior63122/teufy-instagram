@@ -26,10 +26,11 @@ test('secours : aucun format arrêté par le directeur', () => {
 
 test('secours : jamais deux fois le même genre le même jour', () => {
   const reel = { type: 'reel', variante: 'tendance' };
-  assert.deepEqual(secoursPossibles(reel)[0], { type: 'incontournables', variante: 'commercial' });
-  const ordre = secoursPossibles(reel, new Set(['incontournables']));
-  assert.ok(ordre.every((x) => x.type !== 'incontournables'), 'carrousel de soirées déjà publié aujourd\'hui : pas un second');
-  assert.deepEqual(ordre[0], { type: 'bonplan', variante: 'petits-prix' });
+  assert.deepEqual(secoursPossibles(reel)[0], { type: 'bonplan', variante: 'petits-prix' }, '01/12 : le format qui touche le plus en premier');
+  assert.deepEqual(SECOURS.at(-2), { type: 'incontournables', variante: 'commercial' }, 'le plus faible en dernier (avant le guide)');
+  const ordre = secoursPossibles(reel, new Set(['bonplan']));
+  assert.ok(ordre.every((x) => x.type !== 'bonplan'), 'bon plan déjà publié aujourd\'hui : pas un second');
+  assert.deepEqual(ordre[0], { type: 'incontournables', variante: 'techno' });
   // Lecture des publications du jour sur le disque (dossier du créneau en cours ignoré, autres jours ignorés).
   const d = mkdtempSync(path.join(tmpdir(), 'secours-'));
   const ecrire = (id, p) => { mkdirSync(path.join(d, id)); writeFileSync(path.join(d, id, 'publication.json'), JSON.stringify(p)); };

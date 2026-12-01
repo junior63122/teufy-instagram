@@ -5,7 +5,9 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 
-export const SECOURS = [{ type: 'incontournables', variante: 'commercial' }, { type: 'bonplan', variante: 'petits-prix' }, { type: 'bonplan', variante: 'a-reserver' }, { type: 'incontournables', variante: 'techno' }, { type: 'guide' }];
+// 01/12/2026 (revue de croissance) : ordre selon les comptes touchés mesurés. « Petits prix » 1 582 (18/11) ; « À réserver »
+// 750 puis 248 ; techno 245 ; « commercial » 132 à 295 (sorti 6 fois en 8 jours car premier secours) : il passe en dernier.
+export const SECOURS = [{ type: 'bonplan', variante: 'petits-prix' }, { type: 'bonplan', variante: 'a-reserver' }, { type: 'incontournables', variante: 'techno' }, { type: 'incontournables', variante: 'commercial' }, { type: 'guide' }];
 
 /** Genres (type) déjà préparés pour publication aujourd'hui par un autre créneau (media/<id>/publication.json). */
 export function genresDuJour(dossierMedia, jour, saufId) {
