@@ -1388,7 +1388,8 @@
         "pop",
         "dance",
         "pop‑rock",
-        "indie"
+        "indie",
+        "electro pop"
       ],
       "description": "Gros plan festif au Stockfish avec un plateau taillé pour la fête étudiante. Les cultes Pony Pony Run Run viennent chanter leurs hymnes électro-pop comme Hey You, suivis par le producteur Alastair Lane et sa sélection nu-disco et house entraînante. La salle niçoise ouvre à 20h00 avec une entrée imbattable à seulement 5 euros. Une opportunité parfaite pour danser sans exploser son budget.",
       "public_cible": 0.9,
@@ -2526,10 +2527,12 @@
         "le109.nice.fr",
         "Panda Events",
         "Shotgun Live",
-        "InfoConcert"
+        "InfoConcert",
+        "instagram.com"
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "via_veille": true
     },
     {
       "source": "web",
