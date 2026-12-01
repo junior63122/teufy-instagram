@@ -1,5 +1,5 @@
 {
- "le": "2026-12-01T07:43:21.011Z",
+ "le": "2026-12-01T23:56:17.571Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -78,10 +78,10 @@
    "vulnerabilites": {
     "info": 0,
     "low": 0,
-    "moderate": 0,
-    "high": 0,
+    "moderate": 1,
+    "high": 6,
     "critical": 1,
-    "total": 1
+    "total": 8
    }
   }
  },
@@ -95,55 +95,55 @@
    "soirees": 1
   },
   "https://www.eventbrite.fr/d/france--nice/nightlife/": {
-   "http": 200,
-   "soirees": 18
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--nice/parties/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--cannes/parties/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--antibes/nightlife/": {
-   "http": 200,
-   "soirees": 19
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--toulon/nightlife/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--nice/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--cannes/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--saint-tropez/events/": {
-   "http": 200,
-   "soirees": 16
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--frejus/events/": {
-   "http": 200,
-   "soirees": 16
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--toulon/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.bizouk.com/": {
-   "http": 200,
+   "http": 403,
    "soirees": 0
   },
   "https://allevents.in/nice/all": {
@@ -184,24 +184,24 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-01T05:52:12.425Z",
-  "lus": 34,
+  "maj": "2026-12-01T18:27:17.137Z",
+  "lus": 37,
   "avec_soirees": 0,
-  "total": 66
+  "total": 68
  },
  "donnees": {
-  "semaine": 48,
-  "sans_heure": 8,
-  "sans_prix": 14,
-  "sans_affiche": 14,
+  "semaine": 50,
+  "sans_heure": 9,
+  "sans_prix": 16,
+  "sans_affiche": 9,
   "sans_billetterie": 1,
   "par_ville": {
+   "Nice": 22,
+   "Cannes": 7,
    "Toulon": 4,
    "Juan-les-Pins": 2,
-   "Cannes": 6,
    "La Garde": 1,
    "Fréjus‑Plage": 1,
-   "Nice": 21,
    "Antibes": 1,
    "Roquebrune-sur-Argens": 1,
    "Beaulieu-sur-Mer": 1,
@@ -216,22 +216,22 @@
   }
  },
  "images": {
-  "total": 105,
-  "sans_image": 33,
-  "dans_7_jours": 10
+  "total": 116,
+  "sans_image": 39,
+  "dans_7_jours": 13
  },
  "alertes": [
   {
    "sujet": "npm",
-   "detail": "studio : 1 faille(s) critique(s), 0 haute(s) (npm audit)."
+   "detail": "studio : 1 faille(s) critique(s), 6 haute(s) (npm audit)."
   },
   {
    "sujet": "Sources",
-   "detail": "10 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.bizouk.com/ (200) ; https://allevents.in/nice/all (404) ; https://allevents.in/cannes/all (200) ; https://allevents.in/antibes/all (200) ; https://allevents.in/toulon/all (404) ; https://allevents.in/saint-tropez/all (200) ; https://allevents.in/frejus/all (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/events (200)"
+   "detail": "22 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://www.bizouk.com/ (403) ; https://allevents.in/nice/all (404) ; https://allevents.in/cannes/all (20"
   },
   {
    "sujet": "Images",
-   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée au Calypso – Décembre (Le Calypso, 2026-12-01) ; Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour (Hôtel Beauséjour, 2026-12-04) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Dakeez (+ Première Partie) (Frigo 16 (Le 109), 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05) ; PLK — Tournée des Zéniths 2026 (Palais Nikaïa, 2026-12-06) ; Concert PLK – Palais Nikaïa (Palais Nikaïa, 2026-12-06) ; Afrobbean (Bobar) (Le Factory La Farlède, 2026-12-06)"
+   "detail": "13 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée au Calypso – Décembre (Le Calypso, 2026-12-01) ; Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour (Hôtel Beauséjour, 2026-12-04) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Dakeez (+ Première Partie) (Frigo 16 (Le 109), 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; MAMACITA – Reggaeton & Shatta (Frigo 16, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05) ; Rencontre d’échecs à Nice · The Sailor's Pub (The Sailor's Pub, 2026-12-06) ; PLK — Tournée des Zéniths 2026 (Palais Nikaïa, 2026-12-06) ; Concert PLK – Palais Nikaïa (Palais Nikaïa, 2026-12-06) ; Afrobbean (Bobar) (Le Factory La Farlède, 2026-12-06) ; Rencontre d’échecs à Mougins · Ami-Amie (Ami-Amie, 2026-12-08)"
   }
  ]
 }
