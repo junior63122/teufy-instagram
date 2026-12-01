@@ -9,6 +9,16 @@
       "cree_le": "2026-11-27T12:00:00Z",
       "premier": true,
       "heure_utc": 17
+    },
+    {
+      "date": "2026-12-05",
+      "type": "pret",
+      "variante": "2026-12-05-reel-samedi",
+      "remplace": "reel",
+      "raison": "Revue de croissance du 01/12 : 2e réel en vraies vidéos de soirée à la place du réel « tendance » du samedi (28/11 : 1 058 comptes touchés). Publié seulement si validé (publication.json « valide »).",
+      "cree_le": "2026-12-01T11:00:00Z",
+      "premier": true,
+      "heure_utc": 17
     }
   ],
   "jours": {

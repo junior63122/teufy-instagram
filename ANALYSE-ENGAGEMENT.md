@@ -1,5 +1,39 @@
 # Journal des revues de croissance
 
+## Revue du 01/12/2026, 11 h (mardi)
+- **Chiffres** (apprentissage.json, mesurés le 30/11 ; comptes touchés) :
+
+  | Format | Comptes touchés |
+  |---|---|
+  | Bon plan « petits prix » (18/11) | 1 582, le meilleur |
+  | Réel en vraies vidéos de soirée (28/11) | 1 058 |
+  | « À réserver » (16/11, puis 24/11) | 750, puis 248 |
+  | Concours Frigo 16 | 529 |
+  | Spots promo et « Tague ton pote » | 186 à 276 |
+  | Liste techno (26/11) | 245 |
+  | Carrousel « commercial » (23 au 29/11) | 132 à 295 |
+
+  - **Abonnés** : 14 423 (24/11) → 14 403 (01/12), soit −20 en 7 jours, dont −12 sur les 2 derniers jours.
+  - **Petits prix du 25/11** : pas mesuré, aucun petit prix n'est sorti ce jour-là (le secours a publié « commercial »).
+    L'objectif de plus de 1 000 comptes touchés n'est donc pas tranché.
+  - **Réels** : les réels du robot restent sous 400 (186 à 342). Le seul au-dessus, à 1 058, est celui en vraies vidéos.
+- **Hypothèses** : le « commercial » est générique, et il est sorti 6 fois en 8 jours parce qu'il était le premier secours
+  (le 30/11, deux fois le même soir). Les bons plans chiffrés et les vraies images de soirée touchent 2 à 6 fois plus.
+- **Mesures prises** :
+  1. Secours réordonnés par comptes touchés : petits prix, à réserver, techno, commercial, guide. Un genre déjà publié dans
+     la journée est sauté (30/11).
+  2. Vendredi : « commercial » remplacé par une liste techno.
+  3. Samedi 05/12 : 2e réel en vraies vidéos de soirée, prêt dans `media/posts-prets/2026-12-05-reel-samedi/` (14 plans de
+     nuit différents, musique libre de droits « House Vibez », accroche « T'as trouvé ta soirée en 2 minutes », 5 vraies
+     soirées du samedi dans la légende). **En attente de la validation du directeur** ; sans accord, le réel « tendance » sort.
+- **Concurrents** : le relevé `tendances-auto.json` du 30/11 n'a pas été retravaillé cette fois (priorité aux formats qui
+  coulent). À faire vendredi.
+- **Prochaine revue (vendredi 04/12)** :
+  - comptes touchés de la liste techno du jeudi 03/12 ;
+  - comptes touchés du bon plan « petits prix » du mercredi 02/12 (objectif : plus de 1 000) ;
+  - courbe des abonnés ;
+  - si le réel du 05/12 est validé, mesure lundi.
+
 ## Revue du 24/11/2026, 11 h (mardi)
 - Chiffres : identiques à l'analyse complète de 10 h 40 (ci-dessous) ; abonnés 14 426 le 23/11 (−48 depuis le 08/11).
 - Stock de vidéos : « Tague ton pote » 6 épisodes en attente (6 mardis) ; spots promo : 0 en attente (les 3 publiés).
