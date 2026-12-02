@@ -940,16 +940,31 @@
       "tags": [
         "house",
         "techno",
-        "afro"
+        "afro",
+        "electro",
+        "party"
       ],
       "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
       "public_cible": 0.9,
       "confiance": 0.95,
       "buzz": 0.7,
       "buzz_raison": "Événement de réveillon avec têtes d’affiche locales, billetterie ouverte, dress code attractif et date de week‑end, risque de sold‑out.",
-      "accroche": "",
+      "accroche": "Réveillon 2026‑2027 au Boka Club avec line‑up complet et dress code rouge & noir",
       "instagram": [
-        "sowetolesprit"
+        "sowetolesprit",
+        "boka_officiel"
+      ],
+      "via_veille": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.co",
+          "url": "https://shotgun.co/boka-club/caribbean-royal-2027",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "Instagram - sowetolesprit",
+        "instagram.com"
       ]
     },
     {
