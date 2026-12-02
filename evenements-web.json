@@ -7,6 +7,110 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram - reffestival",
+      "name": "REF SESSION #18 – Acid Pauli",
+      "start": "2026-12-04T19:00:00.000Z",
+      "venue": "Frigo 16, Le 109",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgdJ77AokZE/",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/REFSESSION18-ACID-PAULI-cover_ihgs9i.jpg",
+      "price": 12.49,
+      "tags": [
+        "house",
+        "techno",
+        "minimal",
+        "acid house",
+        "acid techno",
+        "melodic techno",
+        "psychedelic house",
+        "ambient",
+        "Acid House",
+        "Acid Techno",
+        "Melodic Techno",
+        "Minimal Techno",
+        "Psychedelic House",
+        "Minimal",
+        "Techno",
+        "Deep House",
+        "Downtempo",
+        "organic house",
+        "downtempo",
+        "psychedelic electronic",
+        "melodic house",
+        "House",
+        "Electro",
+        "electro",
+        "Ambient Techno",
+        "Organic",
+        "Ambient",
+        "Musique électronique",
+        "electronic",
+        "Groove",
+        "House psychédélique",
+        "Expérimentation sonore"
+      ],
+      "description": "Le vendredi 4 décembre, la REF Session #18 se réunit à Frigo 16, Nice, pour une nuit de house hypnotique et d’expérimentations sonores. Headliner, Acid Pauli, est reconnu pour ses sets libres et immersifs mêlant house, electronica et ambient. Il ouvre la soirée après un set d’Emma, qui propose une house groovy et percussive, avant que Legri, ancien duo Cab25, ne clôture le programme avec son mélange de funk, hip‑hop et house des années 90. L’ambiance promet d’être électrisante, avec food & drinks sur place et parking disponible. L’événement est accessible aux 17‑30 ans, sans restriction d’âge.",
+      "public_cible": 1,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Tête d'affiche reconnue internationalement, première session du club en décembre, public jeune et actif, post Instagram avec modestes engagements.",
+      "accroche": "Acid Pauli prend les commandes de la REF SESSION #18 pour une nuit électro‑expérimentale à Nice.",
+      "instagram": [
+        "reffestival",
+        "pandaevents06",
+        "frigo.16"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16",
+          "prix": 10
+        },
+        {
+          "plateforme": "ra.co",
+          "url": "https://ra.co/events/2041280",
+          "prix": 10
+        },
+        {
+          "plateforme": "provence-alpes-cotedazur.com",
+          "url": "https://provence-alpes-cotedazur.com/fiche/acid-pauli-x-ref-session-18-8016059/",
+          "prix": 12.49
+        },
+        {
+          "plateforme": "le109.nice.fr",
+          "url": "https://le109.nice.fr/evenement/acid-pauli-x-ref-session-18-04-12-2026",
+          "prix": 10
+        },
+        {
+          "plateforme": "allevents.in",
+          "url": "https://allevents.in/nice/ref-session-18-acid-pauli-ven-04-d%C3%A9cembre-2026-frigo-16-nice/200028793980969",
+          "prix": 15
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/acid-pauli-112702/concerts.html",
+          "prix": 12.49
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Resident Advisor",
+        "provence-alpes-cotedazur.com",
+        "le109.nice.fr",
+        "Shotgun",
+        "Panda Events",
+        "InfoConcert",
+        "Shotgun / Resident Advisor",
+        "instagram.com"
+      ],
+      "via_veille": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16"
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "New Year’s Eve L'Antre",
@@ -1972,110 +2076,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.instagram.com/p/DgIVeOPjeSW/"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Ref Session #18 Acid Pauli @ Frigo 16",
-      "start": "2026-12-04T19:00:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/REFSESSION18-ACID-PAULI-cover_ihgs9i.jpg",
-      "price": 12.49,
-      "tags": [
-        "acid house",
-        "acid techno",
-        "melodic techno",
-        "house",
-        "psychedelic house",
-        "minimal",
-        "techno",
-        "ambient",
-        "Acid House",
-        "Acid Techno",
-        "Melodic Techno",
-        "Minimal Techno",
-        "Psychedelic House",
-        "Minimal",
-        "Techno",
-        "Deep House",
-        "Downtempo",
-        "organic house",
-        "downtempo",
-        "psychedelic electronic",
-        "melodic house",
-        "House",
-        "Electro",
-        "electro",
-        "Ambient Techno",
-        "Organic",
-        "Ambient",
-        "Musique électronique",
-        "electronic",
-        "Groove",
-        "House psychédélique",
-        "Expérimentation sonore"
-      ],
-      "description": "Le vendredi 4 décembre, la REF Session #18 se réunit à Frigo 16, Nice, pour une nuit de house hypnotique et d’expérimentations sonores. Headliner, Acid Pauli, est reconnu pour ses sets libres et immersifs mêlant house, electronica et ambient. Il ouvre la soirée après un set d’Emma, qui propose une house groovy et percussive, avant que Legri, ancien duo Cab25, ne clôture le programme avec son mélange de funk, hip‑hop et house des années 90. L’ambiance promet d’être électrisante, avec food & drinks sur place et parking disponible. L’événement est accessible aux 17‑30 ans, sans restriction d’âge.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Venue rare d'Acid Pauli, artiste de renommée mondiale sur la scène électro.",
-      "accroche": "La légende Acid Pauli en session hypnotique et immersive au 109.",
-      "instagram": [
-        "reffestival",
-        "pandaevents06",
-        "frigo.16"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16",
-          "prix": 10
-        },
-        {
-          "plateforme": "ra.co",
-          "url": "https://ra.co/events/2041280",
-          "prix": 10
-        },
-        {
-          "plateforme": "provence-alpes-cotedazur.com",
-          "url": "https://provence-alpes-cotedazur.com/fiche/acid-pauli-x-ref-session-18-8016059/",
-          "prix": 12.49
-        },
-        {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/evenement/acid-pauli-x-ref-session-18-04-12-2026",
-          "prix": 10
-        },
-        {
-          "plateforme": "allevents.in",
-          "url": "https://allevents.in/nice/ref-session-18-acid-pauli-ven-04-d%C3%A9cembre-2026-frigo-16-nice/200028793980969",
-          "prix": 15
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/acid-pauli-112702/concerts.html",
-          "prix": 12.49
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Resident Advisor",
-        "provence-alpes-cotedazur.com",
-        "le109.nice.fr",
-        "Shotgun",
-        "Panda Events",
-        "InfoConcert",
-        "Shotgun / Resident Advisor",
-        "instagram.com"
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16"
     },
     {
       "source": "web",
@@ -5904,6 +5904,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-02T19:26:24.024Z",
+  "maj_instagram": "2026-12-02T20:27:33.444Z",
   "echec_web": "2026-12-02T19:26:24.024Z"
 }
