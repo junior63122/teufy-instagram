@@ -5308,7 +5308,9 @@
       "price": null,
       "tags": [
         "rencontre",
-        "social"
+        "social",
+        "Rencontre",
+        "Social"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -5732,6 +5734,30 @@
       "accroche": "Tottenham / Arsenal à 17h30, puis Blindtest juste après",
       "instagram": [
         "lacalesechetoulon"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Soirée rétro 80’s‑2000’s",
+      "start": "2026-12-03T23:00:00.000Z",
+      "venue": "Kosma, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgaERdhBemd/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Rétro",
+        "Dance"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Kosma Nice, 4 déc., soirée 80’s‑2000’s de minuit à 5 h.",
+      "instagram": [
+        "kosma.liveclub"
       ]
     }
   ],
