@@ -268,7 +268,7 @@
   "site": "https://bit.ly/AuraNight",
   "avatar": "site/artistes/a-u-r-a-avatar.jpg",
   "photo": "site/artistes/a-u-r-a.jpg",
-  "le": "2026-11-25T01:03:44.650Z"
+  "le": "2026-12-02T11:18:12.048Z"
  },
  "la-fouine": {
   "nom": "La Fouine",
@@ -282,5 +282,17 @@
   "avatar": "site/artistes/la-fouine-avatar.jpg",
   "photo": "site/artistes/la-fouine.jpg",
   "le": "2026-11-25T14:54:32.549Z"
+ },
+ "mansory-muzik": {
+  "nom": "Mansory Muzik",
+  "compte": "mansory.muzik",
+  "bio": "Music is the answer ....",
+  "abonnes": 447,
+  "soirees": [
+   "MANSORY MUZIK|2026-12-27T04:00:00.000Z"
+  ],
+  "site": "https://youtube.com/@mansorymuzik",
+  "avatar": "site/artistes/mansory-muzik-avatar.jpg",
+  "le": "2026-12-02T11:18:10.141Z"
  }
 }
