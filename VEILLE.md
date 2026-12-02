@@ -4,6 +4,22 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 02/12/2026 : veille quotidienne
+- **Relevé technique** du 01/12 à 23 h 56 UTC (réussi). API Instagram v26.0 (Meta en v27.0). Aucune nouvelle annonce
+  trouvée chez Meta, Groq ou Google.
+- **Réparé : npm audit du studio** (1 critique, 6 hautes, 1 moyenne). `ws` est imposé en 8.23.0 (publié le 12/11, plus de
+  2 semaines) : les 6 failles hautes (Remotion via `ws`) disparaissent. Rendu d'image et de vidéo vérifiés, 212 tests verts.
+  Restent :
+  - `cross-spawn` : critique mais seulement sous Windows (nos robots sont sous Linux), correctif publié le 28/11, à
+    reprendre le 12/12 ;
+  - `terser` : moyenne, outil de compilation, correctif du 20/11, à reprendre le 04/12.
+  La solution proposée par npm (Remotion 3.0.23, très ancienne) est écartée : elle casserait le studio.
+- **Sources** : toujours 22 sans soirée lue (pages Eventbrite en 405 anti-robot depuis GitHub, Shotgun 429, Allevents,
+  Bizouk, Xceed hors Nice) ; l'API Eventbrite et la recherche web continuent d'alimenter l'agenda.
+- **Soirées des 7 prochains jours** : 49 (Nice 22, Cannes 7, Toulon 4…). Manquent : 9 heures, 16 prix, 9 affiches,
+  1 billetterie.
+- **Drive** : aucune nouvelle vidéo.
+
 ## 01/12/2026 : veille quotidienne
 - **Relevé technique** du 30/11 à 16 h 58 UTC (l'horaire de 5 h 17 UTC est toujours lancé avec environ 9 h de retard par
   GitHub). Échec du 30/11 à 7 h 11 : conflit d'envoi Git, réussi au passage suivant. Failles npm : 0. API Instagram v26.0
