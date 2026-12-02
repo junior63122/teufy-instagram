@@ -150,3 +150,14 @@ test('commune mal orthographiée : « Tourette » → Tourrettes (Var)', () => {
   const [e] = corrigerVilles([{ name: 'Kontakt Road', city: 'Tourette', venue: 'The Saloon', start: '2026-11-28T19:00:00Z' }]);
   assert.equal(e.city, 'Tourrettes');
 });
+
+test('billet de groupe (« 10 People Group ») : le prix du groupe n\'est jamais affiché comme prix d\'entrée (02/12/2026)', async () => {
+  const { prixDeGroupe, nettoyerSoirees } = await import('../src/qualite-soirees.mjs');
+  const k = prixDeGroupe({ name: '10 People Group Nice: Karao-Quiz Night', price: 154.69 });
+  assert.equal(k.price, null);
+  assert.deepEqual(k.prix_groupe, { personnes: 10, prix: 154.69 });
+  assert.equal(prixDeGroupe({ name: 'Techno au Frigo 16', price: 15 }).price, 15, 'billet normal inchangé');
+  assert.equal(prixDeGroupe({ name: 'Soirée', description: 'Table pour 8 personnes', price: 300 }).price, null);
+  const [e] = nettoyerSoirees([{ name: '10 People Group Nice: Karao-Quiz Night', start: '2026-12-02T20:00:00Z', city: 'Nice', price: 154.69 }]);
+  assert.equal(e?.price ?? null, null, 'appliqué dans le nettoyage des soirées');
+});

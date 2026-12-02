@@ -136,6 +136,17 @@ export function titreDateIncoherente(e) {
 export function estDeJour(e) { const t = Date.parse(e.start); if (!t) return false; const h = +partsParis(t).hour; return h >= 6 && h < 17; }
 
 /** Les règles, dans l'ordre. */
+/** Billet vendu pour un groupe (« 10 People Group », « groupe de 6 », « table pour 8 ») : le prix de la source n'est pas
+ * le prix d'une entrée (02/12/2026, contrôle terrain : Karao-Quiz annoncé « dès 154,69 € », prix d'un groupe de 10).
+ * Le prix par personne n'est jamais calculé ni deviné : il est retiré (le site renvoie vers la billetterie) et la taille du
+ * groupe est gardée à part. */
+export function prixDeGroupe(e) {
+  const t = `${e.name || ''} ${e.description || ''}`;
+  const m = t.match(/\b(\d{1,2})\s*(?:people|persons|personnes|pers\.?)\s*(?:group|groupe)\b/i) || t.match(/\b(?:groupe|group|table)\s*(?:de|of|pour|for)\s*(\d{1,2})\b/i);
+  if (!m || !(+m[1] >= 2) || !(e.price > 0)) return e;
+  return { ...e, price: null, prix_groupe: { personnes: +m[1], prix: e.price } };
+}
+
 export function nettoyerSoirees(events, { log = () => {} } = {}) {
   let n = 0;
   const corriges = corrigerVilles(events.map((e) => ({ ...e, name: nettoyerTexte(e.name), description: nettoyerTexte(e.description), venue: nettoyerTexte(e.venue) })))
@@ -147,7 +158,7 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const exclu = (e) => weekEndIncoherent(e) || !pourJeunes(e) || titreDateIncoherente(e) || estCorrigee(e) || /\*{2,}/.test(e.name);
   const faux = corriges.filter(exclu);
   for (const e of faux.filter((e) => titreDateIncoherente(e) || estCorrigee(e))) log(`  Contrôle : « ${e.name} » écartée (${estCorrigee(e) ? 'signalée par le contrôle des données' : 'le titre annonce une autre date'}).`);
-  const fusion = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e));
+  const fusion = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe);
   log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion.length} doublon(s) fusionné(s).`);
   return fusion;
 }

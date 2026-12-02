@@ -1990,7 +1990,11 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // Suggestions dans la même zone (23/11/2026 : une soirée à Marseille proposait Lille, Grenoble, Rennes) : sur la Côte, toute la
   // Côte ; ailleurs en France ou en Occitanie, la même ville seulement.
   const proche = (x) => (s.zone === 'cote' || !s.zone ? (x.zone || 'cote') === 'cote' : x.zone === s.zone && x.filtreVille === s.filtreVille);
-  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x))).slice(0, 6);
+  // 02/12/2026 (contrôle terrain) : « Le même soir » proposait jusqu'à 132 km (Nice → Saint-Tropez). Quand les deux soirées ont
+  // des coordonnées : 50 km au plus, les plus proches d'abord ; sinon, la ville d'abord comme avant.
+  const kmDe = (x) => (Number.isFinite(s.lat) && Number.isFinite(x.lat) ? Math.hypot((x.lat - s.lat) * 111, (x.lng - s.lng) * 80) : null);
+  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && !(kmDe(x) > 50)))
+    .sort((a, b) => (kmDe(a) ?? 25) - (kmDe(b) ?? 25)).slice(0, 6);
   const style = villeDabord(soirees.filter((x) => x.id !== s.id && x.jour !== s.jour && proche(x) && x.styles.some((k) => s.styles.includes(k)))).slice(0, 6);
   const mini = (l, titre) => (l.length ? `<section class="similaires reveal"><h2>${titre}</h2><div class="grille">${l.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : '');
   const offres = s.offres.length ? `<div class="offres"><p class="pied-titre">${esc(t.comparer)}</p>${s.offres.map((o, i) => `<a href="${esc(o.url)}" target="_blank" rel="noopener"><span>${esc(nomPlateforme(o.url))}</span><b>${esc(o.prix == null ? t.prixBillet : prixTexte(o.prix, t))}</b>${i === 0 && o.prix != null && s.offres.slice(1).some((x) => x.prix != null) && s.offres.slice(1).every((x) => x.prix == null || x.prix > o.prix) ? `<i>${esc(t.meilleurPrix)}</i>` : ''}</a>`).join('')}</div>` : '';

@@ -8,6 +8,11 @@ const hh = (h, m) => `${String(+h % 24).padStart(2, '0')}:${String(m || '00').pa
 const RE_JOUR = '\\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|lun|mar|mer|jeu|ven|sam|dim|mon|tue|wed|thu|fri|sat|sun)\\b\\.?'; // \\b : « mer » n'est pas dans « confirmer »
 const RE_HEURE = /(\d{1,2})\s*h\s*(\d{2})?(?:\s*\/\s*\d{1,2}\s*h\s*(?:\d{2})?)?\s*(?:–|-|à|a|to)\s*(\d{1,2})\s*(?:h\s*(\d{2})?)?/;
 
+// Deux plages se chevauchent-elles dans la journée (minutes, une fin après minuit compte comme le lendemain) ?
+const minutes = (x) => { const [h, m] = x.split(':').map(Number); return h * 60 + m; };
+const intervalle = (p) => { const d = minutes(p.de); let f = minutes(p.a); if (f <= d) f += 1440; return [d, f]; };
+const chevauche = (p, q) => { const [a, b] = intervalle(p), [c, d] = intervalle(q); return a < d && c < b; };
+
 export function lireHoraires(texte) {
   if (!texte || typeof texte !== 'string') return null;
   const t = sansAccent(texte).replace(/7\s*j\s*\/\s*7|tous les jours|every ?day|daily/g, 'lun–dim');
@@ -31,11 +36,17 @@ export function lireHoraires(texte) {
       // « jeu, dim, lun 19h30–1h » : les jours listés sans heure s'ajoutent au groupe suivant.
       if (set.size) jours = [...new Set([...(enAttente || []), ...set])].sort((x, y) => x - y);
     }
-    const h = m.match(RE_HEURE);
-    enAttente = dj.length && !h ? jours : null;
-    // « 0h–0h » ou « 0h–24h » : ouvert 24 h sur 24 (fin notée 24:00).
-    if (h && jours) { const de = hh(h[1], h[2]), a0 = hh(h[3], h[4]); plages.push({ j: jours, de, a: de === '00:00' && a0 === '00:00' ? '24:00' : a0 }); }
+    // 02/12/2026 (contrôle terrain) : toutes les plages du morceau (« 12h–15h et 19h–2h »), plus seulement la première.
+    const hs = [...m.matchAll(new RegExp(RE_HEURE.source, 'g'))];
+    enAttente = dj.length && !hs.length ? jours : null;
+    if (!hs.length || !jours) continue;
+    // Une règle plus précise remplace la générale (« lun–dim 9h–1h · ven–sam 9h–2h30 » : le vendredi ferme à 2 h 30, plus à
+    // 1 h, Bard'Ô) quand les heures se chevauchent ; deux services distincts du même jour (midi et soir) restent tous les deux.
+    const nouvelles = hs.map((h) => { const de = hh(h[1], h[2]), a0 = hh(h[3], h[4]); return { j: jours, de, a: de === '00:00' && a0 === '00:00' ? '24:00' : a0 }; });
+    for (const n of nouvelles) for (const p of plages) if (p.seg !== morceaux.indexOf(m) && chevauche(p, n)) p.j = p.j.filter((x) => !n.j.includes(x));
+    plages.push(...nouvelles.map((n) => ({ ...n, seg: morceaux.indexOf(m) })));
   }
+  for (let i = plages.length - 1; i >= 0; i--) { if (!plages[i].j.length) plages.splice(i, 1); else delete plages[i].seg; }
   // Saison (23/11/2026 : le Bâoli, « 1er mai–31 oct. », était annoncé « ouvre ce soir » en novembre) : la période publiée
   // est gardée ({ de: 'MM-JJ', a: 'MM-JJ' }) ; « true » si le lieu est saisonnier sans dates publiées.
   // Saisonnier = une période publiée (« 1er mai–31 oct. ») ou une fermeture d'hiver dite clairement. « été : jusqu'à 3 h »
