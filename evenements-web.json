@@ -1703,7 +1703,8 @@
         "techno",
         "house",
         "Techno",
-        "Melodic"
+        "Melodic",
+        "electro"
       ],
       "description": "Le 11 décembre, La Nonchalance à Nice accueille DEMAYÄ, l'artiste qui a séduit les dancefloors du monde avec son track « YOU ARE ». En soutien, Black Coffee et d'autres DJs feront vibrer la piste. Ambiance haut de gamme, son techno/house puissant, et une soirée qui promet d'aller au-delà de l'ordinaire. L'entrée est libre, mais prépare-toi à danser jusqu'au petit matin. Dress code libre, l'âge minimum est de 18 ans.",
       "public_cible": 0.9,
@@ -5901,6 +5902,30 @@
         "bringue_party",
         "nemes.reims",
         "vampti_12"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "TOCARDISE B2B",
+      "start": "2026-12-12T19:00:00.000Z",
+      "venue": "À confirmer",
+      "city": "Côte d'Azur",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgdAW-MiIeb/",
+      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/940094464_17959202202300142_7718662673587060259_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zxx9giJ6T0QQ7kNvwEHp_mv&_nc_oc=AdoSbvsp3uNwXybTnfnYfEQfkRKVXhjqx3QMLVeUW91FISNbrNyK5WEb6mQFQE8ItMk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=RYyqZEff-CFEm4r453-s3A&_nc_ct=RQosPBUKFQoAAAA",
+      "price": null,
+      "tags": [
+        "hardtechno",
+        "schranz"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "B2B inédit avec CAUCHEMARDA et un guest secret le 12 décembre.",
+      "instagram": [
+        "_lestocards_"
       ]
     }
   ],
