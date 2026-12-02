@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T18:25:42.245Z",
+ "maj": "2026-12-02T07:18:41.365Z",
  "evenements": [
   {
    "source": "dice",
@@ -14,6 +14,51 @@
    "price": 23,
    "tags": [],
    "description": "",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR FAST PASS HIGH CLUB",
+   "start": "2026-12-31T22:59:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036",
+   "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 300,
+   "tags": [],
+   "description": "La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH RED MILL NIGHT STUDENTS",
+   "start": "2026-12-11T22:59:00.000Z",
+   "end": "2026-12-12T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
+   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH STUDENTS",
+   "start": "2026-12-04T22:59:00.000Z",
+   "end": "2026-12-05T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-students/253250",
+   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -149,21 +194,6 @@
    "price": 0,
    "tags": [],
    "description": "Venez profiter d'une soirée musicale chaleureuse et conviviale en compagnie de Dolce Farniente",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Rencontre d’échecs à Nice · ALT F4",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T20:00:00.000Z",
-   "venue": "ALT F4",
-   "city": "Nice",
-   "address": "20 Rue Jules Bianchi, 06200 Nice, France 06200 Nice",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-nice-alt-f4-tickets-2004718161988",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197697977%2F2827791142421%2F1%2Foriginal.20261110-171959?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.29&fp-y=0.497&s=a06e2c124598572ca82cf9d9e48915ee",
-   "price": 0,
-   "tags": [],
-   "description": "Échecs gratuits et conviviaux à Nice. Tous niveaux. Inscrivez-vous ici, puis confirmez votre place par e-mail.",
    "popularite": null
   },
   {
@@ -333,21 +363,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Dinner with Entrepreneurs Nice: Girls Night Out Edition",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Pastorelli 06000 Nice",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-nice-girls-night-out-edition-tickets-1902509921389",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1068727843%2F2774186649331%2F1%2Foriginal.20250708-073331?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.581151832461&fp-y=0.245210727969&s=612ee99f05c7ce182c2eab755a7d9b2b",
-   "price": 23.18,
-   "tags": [],
-   "description": "Meet your next gal pals over dinner with entrepreneurs! Make new connections in your city in fun, laid back environments and amazing food.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
    "start": "2026-12-04T20:00:00.000Z",
    "end": "2026-12-05T01:00:00.000Z",
@@ -434,21 +449,6 @@
    "price": 23.18,
    "tags": [],
    "description": "Connect with other locals and support a small business. Make new friends in your town over fun food and a relaxed atmosphere!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "French Riviera: 3 Local Wines & French Charcuterie Tasting",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T19:00:00.000Z",
-   "venue": "LOU'BAR",
-   "city": "Villeneuve-Loubet",
-   "address": "3 Rue des Mesures 06270 Villeneuve-Loubet",
-   "url": "https://www.eventbrite.fr/e/french-riviera-3-local-wines-french-charcuterie-tasting-tickets-2004348244555",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177927568%2F2149570374853%2F1%2Foriginal.20260219-132432?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C724%2C1200%2C600&s=6d5fbd913540e66dba00e9fb76190e6d",
-   "price": 40.64,
-   "tags": [],
-   "description": "Taste 3 local wines from the French Riviera paired with French charcuterie in a guided gourmet experience.",
    "popularite": null
   },
   {
@@ -873,21 +873,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Rencontre d’échecs à Nice · ALT F4",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T20:00:00.000Z",
-   "venue": "ALT F4",
-   "city": "Nice",
-   "address": "20 Rue Jules Bianchi, 06200 Nice, France 06200 Nice",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-nice-alt-f4-tickets-2004718161988",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197697977%2F2827791142421%2F1%2Foriginal.20261110-171959?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.29&fp-y=0.497&s=a06e2c124598572ca82cf9d9e48915ee",
-   "price": 0,
-   "tags": [],
-   "description": "Échecs gratuits et conviviaux à Nice. Tous niveaux. Inscrivez-vous ici, puis confirmez votre place par e-mail.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Soirée Live Music avec Dolce Farniente",
    "start": "2026-12-13T18:30:00.000Z",
    "end": "2026-12-13T21:00:00.000Z",
@@ -1049,21 +1034,6 @@
    "price": 0,
    "tags": [],
    "description": "Venez profiter d'une soirée musicale chaleureuse et conviviale en compagnie de Dolce Farniente",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Rencontre d’échecs à Nice · ALT F4",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T20:00:00.000Z",
-   "venue": "ALT F4",
-   "city": "Nice",
-   "address": "20 Rue Jules Bianchi, 06200 Nice, France 06200 Nice",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-nice-alt-f4-tickets-2004718161988",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197697977%2F2827791142421%2F1%2Foriginal.20261110-171959?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.29&fp-y=0.497&s=a06e2c124598572ca82cf9d9e48915ee",
-   "price": 0,
-   "tags": [],
-   "description": "Échecs gratuits et conviviaux à Nice. Tous niveaux. Inscrivez-vous ici, puis confirmez votre place par e-mail.",
    "popularite": null
   },
   {
@@ -1248,21 +1218,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Dinner with Entrepreneurs Nice: Girls Night Out Edition",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Pastorelli 06000 Nice",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-nice-girls-night-out-edition-tickets-1902509921389",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1068727843%2F2774186649331%2F1%2Foriginal.20250708-073331?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.581151832461&fp-y=0.245210727969&s=612ee99f05c7ce182c2eab755a7d9b2b",
-   "price": 23.18,
-   "tags": [],
-   "description": "Meet your next gal pals over dinner with entrepreneurs! Make new connections in your city in fun, laid back environments and amazing food.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
    "start": "2026-12-04T20:00:00.000Z",
    "end": "2026-12-05T01:00:00.000Z",
@@ -1304,21 +1259,6 @@
    "price": 27.84,
    "tags": [],
    "description": "The wildest pub crawl in Nice. 5 party venues, drinking games, 5 free shots and VIP club entry with an international crowd.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "French Riviera: 3 Local Wines & French Charcuterie Tasting",
-   "start": "2026-12-01T18:00:00.000Z",
-   "end": "2026-12-01T19:00:00.000Z",
-   "venue": "LOU'BAR",
-   "city": "Villeneuve-Loubet",
-   "address": "3 Rue des Mesures 06270 Villeneuve-Loubet",
-   "url": "https://www.eventbrite.fr/e/french-riviera-3-local-wines-french-charcuterie-tasting-tickets-2004348244555",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177927568%2F2149570374853%2F1%2Foriginal.20260219-132432?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C724%2C1200%2C600&s=6d5fbd913540e66dba00e9fb76190e6d",
-   "price": 40.64,
-   "tags": [],
-   "description": "Taste 3 local wines from the French Riviera paired with French charcuterie in a guided gourmet experience.",
    "popularite": null
   },
   {
@@ -2387,51 +2327,6 @@
    "popularite": null
   },
   {
-   "source": "xceed",
-   "name": "NEW YEAR FAST PASS HIGH CLUB",
-   "start": "2026-12-31T22:59:00.000Z",
-   "end": "2027-01-01T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036",
-   "image": "https://images.xceed.me/events/banners/new-year-fast-pass-high-club-nice-xceed-square-5be0.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 300,
-   "tags": [],
-   "description": "La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "HIGH RED MILL NIGHT STUDENTS",
-   "start": "2026-12-11T22:59:00.000Z",
-   "end": "2026-12-12T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
-   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "HIGH STUDENTS",
-   "start": "2026-12-04T22:59:00.000Z",
-   "end": "2026-12-05T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-students/253250",
-   "image": "https://images.xceed.me/events/banners/high-students-nice-xceed-square-2765.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
    "source": "allevents",
    "name": "Bigfoot's Winter Wanderland",
    "start": "2026-12-12T00:00:00.000Z",
@@ -2539,6 +2434,18 @@
  ],
  "en_panne": [
   "https://shotgun.live/fr/cities/nice",
+  "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
+  "https://www.eventbrite.fr/d/france--toulon/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/music--events/",
+  "https://www.eventbrite.fr/d/france--cannes/music--events/",
+  "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+  "https://www.eventbrite.fr/d/france--saint-tropez/events/",
+  "https://www.eventbrite.fr/d/france--toulon/music--events/",
+  "https://www.eventbrite.fr/d/france--frejus/events/",
+  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]

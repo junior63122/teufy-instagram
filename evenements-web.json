@@ -7,6 +7,32 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "ILTM Congress – Official After Party",
+      "start": "2026-12-01T23:00:00.000Z",
+      "venue": "Naya Club Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgaPgNCoh10/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "house",
+        "techno",
+        "electro"
+      ],
+      "description": "Le after‑party officiel du ILTM Congress s’installe au Naya Club Cannes, 15 Rue des Frères Pradignac. Ouvert les vendredis et samedis de minuit à 5 h, c’est le spot idéal pour prolonger les rencontres du jour avec des sets house et techno dans une ambiance lounge‑club. Réserve ta table via le lien en bio, l’entrée est libre mais le lieu se remplit vite, alors prépare‑toi à danser jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.55,
+      "buzz_raison": "After‑party du grand congrès ILTM, lieu connu, soirée week‑end, visibilité sur Instagram.",
+      "accroche": "Après le congrès ILTM, la nuit s’allonge au Naya Club Cannes jusqu’à 5 h du mat’ !",
+      "instagram": [
+        "nayaclubcannes"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "shotgun.live",
       "name": "MAMACITA – Reggaeton & Shatta",
       "start": "2026-12-05T22:30:00.000Z",
@@ -776,31 +802,6 @@
       "sources_sites": [
         "Instagram",
         "instagram.com"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Soirée au Calypso – Décembre",
-      "start": "2026-12-01T21:00:00.000Z",
-      "venue": "Le Calypso",
-      "city": "Fréjus‑Plage",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgVon0tMQkM/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/930932900_122148106785067888_7060864457034608241_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xBFO7x0RKo8Q7kNvwHg2eTt&_nc_oc=AdqRDs1TbpBKJbqVU-CXmXZ3833Fky709swjLNb7tgdU2rxO8icdSR9F6vdlSOGkYxY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0G_0OMVjR_oVsR58cU-boA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV0yg5Oqd-K0Q11Q2c6ymB6N2y19TiMOYAETze_eWfTnQ&oe=6B12E5D9",
-      "price": 0,
-      "tags": [
-        "electro",
-        "house"
-      ],
-      "description": "Le Calypso te donne rendez‑vous le 1er décembre à 22 h pour une soirée électro‑house sur la plage de Fréjus. Lieu : 320 rue Louis Pasteur, Fréjus‑Plage. Entrée gratuite, happy‑hour et ambiance festive garantis. Parfait pour lancer le mois de décembre entre potes.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.45,
-      "buzz_raison": "Première soirée du mois dans un club populaire, visibilité locale",
-      "accroche": "Le Calypso enflamme Fréjus‑Plage dès le 1er décembre avec une soirée électro‑house à ne pas manquer !",
-      "instagram": [
-        "le_calypso_frejus"
       ]
     },
     {
@@ -4285,39 +4286,6 @@
       "source": "web",
       "source_site": "Instagram",
       "name": "Naya Cannes Night",
-      "start": "2026-12-01T23:00:00.000Z",
-      "venue": "Naya Club Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dfu1NcdEYA8/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/902440821_18019706546975157_2530539391866746462_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V0Ahj4wk_lEQ7kNvwFhsKLz&_nc_oc=AdqiVtmkwOvPJDZYncPCRRy5GsrbS8gzUTLPWpYOZXAyHaRg-p1KdN-xEVZocd_ThyI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iejl43GiEmrKp-nycvK08Q&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQ58MaZpdVaV9wHhetutVccf2KDJcx6hiCaERwWd_Fofg&oe=6B06046D",
-      "price": null,
-      "tags": [
-        "house",
-        "techno"
-      ],
-      "description": "Le premier vendredi de décembre, la programmation électro‑house/techno reprend à Naya Club. Lieu, horaires et ambiance restent identiques : 00 h–05 h, 15 Rue des Frères Pradignac. Réserve ta table, l’entrée est libre, dress‑code chic‑décontracté. Une soirée idéale pour finir l’automne en beauté.",
-      "public_cible": 0.95,
-      "confiance": 0.8,
-      "buzz": 0.6,
-      "buzz_raison": "Régularité du concept, visibilité Instagram, période festive.",
-      "accroche": "Naya Cannes reprend le feu le premier vendredi de décembre.",
-      "instagram": [
-        "nayaclubcannes"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true,
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Naya Cannes Night",
       "start": "2026-12-08T23:00:00.000Z",
       "venue": "Naya Club Cannes",
       "city": "Cannes",
@@ -4996,33 +4964,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Atelier aquarelle de Noël",
-      "start": "2026-12-01T17:30:00.000Z",
-      "venue": "Goya Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgIS-3ZtP2x/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Créatif",
-        "Art"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Atelier aquarelle le 1er déc. à Goya Nice – créez vos cartes de vœux.",
-      "instagram": [
-        "lesaperosartistiques"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Golden Vibes & Birthday Party",
       "start": "2026-12-12T18:00:00.000Z",
       "venue": "Playa Chica, Mandelieu",
@@ -5566,6 +5507,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-01T22:17:04.201Z",
-  "echec_web": "2026-12-01T17:18:17.394Z"
+  "maj_instagram": "2026-12-02T07:17:26.081Z",
+  "echec_web": "2026-12-02T07:17:26.081Z"
 }
