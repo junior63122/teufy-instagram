@@ -1,0 +1,18 @@
+{
+ "soirees": [
+  {
+   "nom": "Bad Girls",
+   "nom_cle": "badgirls",
+   "nuit": "2026-12-05",
+   "raison": "Contrôle terrain du 02/12 : non confirmée (source : page générique de 2022 ; l'agenda xceed du High Club ne liste rien le 5/12).",
+   "le": "2026-12-02"
+  },
+  {
+   "nom": "Concert PLK – Palais Nikaïa",
+   "nom_cle": "concertplkpalaisnikaia",
+   "nuit": "2026-12-06",
+   "raison": "Contrôle terrain du 02/12 : doublon de « PLK — Tournée des Zéniths 2026 » avec une heure fausse (20 h tirée d'un post Instagram tiers ; offices de tourisme : 19 h).",
+   "le": "2026-12-02"
+  }
+ ]
+}

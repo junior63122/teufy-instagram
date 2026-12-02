@@ -223,6 +223,7 @@ export async function rechercherSoirees({ config, now = new Date(), ig = null, a
   const anciennes = (cache.evenements || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3);
   const uniques = fusionner([...evenements, ...anciennes]);
   if (!instagramSeul) await completerBilletterie({ liste: uniques, ia, config, log });
+  if (!instagramSeul) await retirerLiensMorts(uniques, { log });
   const nouveaux = (d.comptes_instagram || []).map((h) => String(h).replace(/^@/, '').trim().toLowerCase()).filter((h) => /^[a-z0-9._]{2,30}$/.test(h));
   orgas.suggeres = [...new Set([...(orgas.suggeres || []), ...nouveaux])].filter((h) => !(orgas.comptes || []).includes(h)).slice(0, 80);
   const webRate = !instagramSeul && !okWeb;
@@ -339,6 +340,26 @@ export function fusionner(liste) {
     out[out.indexOf(prev)] = garde;
   }
   return out;
+}
+
+// --- Liens morts (02/12/2026, contrôle terrain) ------------------------------------------------------------
+// Des liens « Billets » et « Infos vérifiées sur » trouvés par la recherche web menaient à des pages inexistantes (404 :
+// adresses devinées sur provence-alpes-cotedazur.com, saint-raphael.com, cannes.com…). Chaque lien est ouvert une fois :
+// 404 ou 410 = retiré (avec ses offres) ; un refus anti-robot (401, 403, 405, 429) ou une panne laisse le lien (pas une preuve).
+export async function lienMort(url, { fetchFn = fetch } = {}) {
+  try {
+    const r = await fetchFn(url, { redirect: 'follow', signal: AbortSignal.timeout(12000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; TeufyBot/1.0; +https://teufyparty.com)' } });
+    return r.status === 404 || r.status === 410;
+  } catch { return false; }
+}
+export async function retirerLiensMorts(liste, { log = console.log, fetchFn = fetch, max = 120 } = {}) {
+  const a = liste.filter((e) => /^https?:\/\//.test(e.url || '') && e.lien_verifie !== e.url).slice(0, max);
+  let morts = 0;
+  for (let i = 0; i < a.length; i += 8) await Promise.all(a.slice(i, i + 8).map(async (e) => {
+    if (await lienMort(e.url, { fetchFn })) { morts++; e.offres = (e.offres || []).filter((o) => o.url !== e.url); e.url = e.offres?.[0]?.url || ''; }
+    else e.lien_verifie = e.url;
+  }));
+  if (a.length) log(`  liens : ${a.length} vérifié(s), ${morts} mort(s) retiré(s).`);
 }
 
 // --- Billetterie et prix manquants -----------------------------------------------------------

@@ -1603,6 +1603,38 @@
    "saison": true,
    "_saison_preuve": "déjeuner toute l'année, dîner et soirées en saison estivale seulement (horaires du soir non publiés)",
    "_verifie": "2026-11-23"
+  },
+  {
+   "nom": "Bistro Canaille",
+   "ville": "Saint-Tropez",
+   "retirer": true,
+   "_raison": "restaurant (Lonely Planet le classe en restaurants), pas un lieu de nuit ; classé bar par OpenStreetMap",
+   "_verifie": "2026-12-02",
+   "_source": "Contrôle terrain du 02/12/2026 (audits/terrain-2026-12-02.md)"
+  },
+  {
+   "nom": "Le SaintBARth",
+   "ville": "Saint-Tropez",
+   "retirer": true,
+   "_raison": "introuvable sur les sources officielles depuis le 23/11 ; adresse incohérente (« 33, 83350 », code postal de Ramatuelle)",
+   "_verifie": "2026-12-02",
+   "_source": "Contrôle terrain du 02/12/2026 (audits/terrain-2026-12-02.md)"
+  },
+  {
+   "nom": "Local Saint Michel",
+   "ville": "Beausoleil",
+   "retirer": true,
+   "_raison": "introuvable sur les sources officielles depuis le 23/11",
+   "_verifie": "2026-12-02",
+   "_source": "Contrôle terrain du 02/12/2026 (audits/terrain-2026-12-02.md)"
+  },
+  {
+   "nom": "Le Petit Bain",
+   "ville": "Saint-Tropez",
+   "retirer": true,
+   "_raison": "introuvable à Saint-Tropez depuis le 23/11 (le Petit Bain de Hyères, lui, existe et reste)",
+   "_verifie": "2026-12-02",
+   "_source": "Contrôle terrain du 02/12/2026 (audits/terrain-2026-12-02.md)"
   }
  ]
 }

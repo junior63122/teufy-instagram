@@ -161,3 +161,12 @@ test('billet de groupe (« 10 People Group ») : le prix du groupe n\'est jamais
   const [e] = nettoyerSoirees([{ name: '10 People Group Nice: Karao-Quiz Night', start: '2026-12-02T20:00:00Z', city: 'Nice', price: 154.69 }]);
   assert.equal(e?.price ?? null, null, 'appliqué dans le nettoyage des soirées');
 });
+
+test('ville d\'après le lieu même quand les autres soirées écrivent la ville autrement (Playa Chica, 02/12/2026)', () => {
+  const ev = [
+    { name: 'La Dinette - Santa À La Playa', venue: 'Playa Chica', city: 'Cannes', start: '2026-12-05T17:00:00Z' },
+    { name: 'Aztek New Year Eve', venue: 'Playa Chica', city: 'Mandelieu-la-Napoule', start: '2026-12-31T21:00:00Z' },
+    { name: 'Golden Vibes', venue: 'Playa Chica', city: 'Mandelieu', start: '2026-12-12T21:00:00Z' },
+  ];
+  assert.equal(corrigerVilles(ev)[0].city, 'Mandelieu-la-Napoule');
+});

@@ -25,3 +25,9 @@ test('page Actus : lien vers la soirée encodé, bouton Instagram seulement vers
   assert.ok(site.includes("/^https:\\/\\/(www\\.)?instagram\\.com\\//.test(a.insta || '')"), 'bouton Instagram filtré');
   assert.doesNotMatch(readFileSync(new URL('../src/veille.mjs', import.meta.url), 'utf8'), /\.\.\.s\.article/);
 });
+
+test('offre à 0 € à côté d\'offres payantes : prix inconnu, jamais « 0 € » dans les données (Mamacita, 02/12/2026)', async () => {
+  const { offresPropres } = await import('../src/site.mjs');
+  assert.deepEqual(offresPropres([{ url: 'a', prix: 0 }, { url: 'b', prix: 10 }]), [{ url: 'a', prix: null }, { url: 'b', prix: 10 }]);
+  assert.deepEqual(offresPropres([{ url: 'a', prix: 0 }, { url: 'b', prix: 0 }]), [{ url: 'a', prix: 0 }, { url: 'b', prix: 0 }], 'gratuit partout : reste gratuit');
+});

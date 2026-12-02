@@ -815,7 +815,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     pris.add(id);
     // Jamais un lien interne de recherche (redirection Google « vertexaisearch ») à la place de la vraie billetterie.
     const url = /^https?:\/\//.test(e.url || '') && !/^https?:\/\/[^/]+\/?$/.test(e.url) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(e.url) ? e.url : '';
-    const offres = (e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url))) /* https seulement (revue de sécurité du 27/11/2026) */.sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
+    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url))) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
     return {
       // Adresse sans « France » collé par la fusion de deux sources (« …, 06000 Nice, France Nice », 23/11/2026).
       id, zone, nom: e.name, debut: e.start, jour: cle(e.start), lieu: e.venue || '', ville: e.city || '', adresse: String(e.address || '').replace(/,?\s*France\b/gi, '').replace(/\s{2,}/g, ' ').trim(), filtreVille: ville,
@@ -2835,6 +2835,10 @@ const VERSIONS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, '
 // Actus écrites par l'IA (30/11/2026, revue de sécurité) : seuls les champs connus sont gardés, en texte, et
 // l'image seulement en https. Les champs calculés ensuite par le site (soirée liée, post Instagram, image locale) ne
 // peuvent plus venir du fichier : une clé en trop glissée par une page piégée n'atteint jamais le HTML.
+// 02/12/2026 (contrôle terrain) : une offre à 0 € à côté d'offres payantes est un prix mal lu (Shotgun bloque les robots :
+// Mamacita « 0 € » dans les données pour Google, « dès 10 € » sur la page). Son prix devient inconnu (le lien reste).
+export const offresPropres = (l = []) => (l.some((o) => o.prix > 0) ? l.map((o) => (o.prix === 0 ? { ...o, prix: null } : o)) : l);
+
 export function actuSure(a = {}) {
   const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : '');
   return {
