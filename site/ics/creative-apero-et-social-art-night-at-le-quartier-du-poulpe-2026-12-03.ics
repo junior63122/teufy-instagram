@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:creative-apero-et-social-art-night-at-le-quartier-du-poulpe-2026-12-03@
+ teufy
+DTSTAMP:20261202T133021Z
+DTSTART:20261203T180000Z
+DTEND:20261203T230000Z
+SUMMARY:Creative Apero & Social Art Night at Le Quartier du Poulpe (Nice\, 
+ FR)
+LOCATION:Le Quartier du Poulpe by Delphine’s\, 34 Boulevard Auguste Rayna
+ ud\, 06100 Nice\, Nice
+DESCRIPTION:Billets : https://www.eventbrite.com/e/creative-apero-social-ar
+ t-night-at-le-quartier-du-poulpe-nice-fr-registration-2005756486645\nVia T
+ eufy @teufy_official
+URL:https://www.eventbrite.com/e/creative-apero-social-art-night-at-le-quar
+ tier-du-poulpe-nice-fr-registration-2005756486645
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Creative Apero & Social Art Night at Le Quartier du Po
+ ulpe (Nice\, FR)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Creative Apero & Social Art Night at Le Quartier du 
+ Poulpe (Nice\, FR)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

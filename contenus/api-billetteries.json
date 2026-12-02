@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T07:18:41.367Z",
+ "maj": "2026-12-02T13:25:06.638Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -32,6 +32,22 @@
    "description": "Un concerto di Natale in presenza.",
    "popularite": null,
    "pays": "MC"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Creative Apero & Social Art Night at Le Quartier du Poulpe (Nice, FR)",
+   "start": "2026-12-03T18:00:00.000Z",
+   "end": "2026-12-03T20:00:00.000Z",
+   "venue": "Le Quartier du Poulpe by Delphine’s",
+   "city": "Nice",
+   "address": "34 Boulevard Auguste Raynaud, 06100 Nice",
+   "url": "https://www.eventbrite.com/e/creative-apero-social-art-night-at-le-quartier-du-poulpe-nice-fr-registration-2005756486645",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199045529%2F228865826314%2F1%2Foriginal.20261202-081958?auto=format%2Ccompress&q=75&sharp=10&s=4116baa7fc782c1bf6c2ecce040e826b",
+   "price": 11.85,
+   "tags": [],
+   "description": "Experiment with unusual drawing tools and collaborative drawing games, including sharing one pencil with a partner. Beginner friendly, suppl",
+   "popularite": null,
+   "pays": "FR"
   },
   {
    "source": "eventbrite",
@@ -307,6 +323,22 @@
   },
   {
    "source": "eventbrite",
+   "name": "Naughty or Nice - Gift Grab & Game Nite at Le Quartier du Poulpe (Nice, FR)",
+   "start": "2026-12-17T18:00:00.000Z",
+   "end": "2026-12-17T20:00:00.000Z",
+   "venue": "Le Quartier du Poulpe by Delphine’s",
+   "city": "Nice",
+   "address": "34 Boulevard Auguste Raynaud, 06100 Nice",
+   "url": "https://www.eventbrite.com/e/naughty-or-nice-gift-grab-game-nite-at-le-quartier-du-poulpe-nice-fr-registration-2005760786506",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199046112%2F228865826314%2F1%2Foriginal.20261202-083857?auto=format%2Ccompress&q=75&sharp=10&s=7e95abd0434c0bf87fb926b85214bbd1",
+   "price": 11.85,
+   "tags": [],
+   "description": "Our last event of the year: a white elephant gift grab and game night. Bring a wrapped gift and get ready to steal.",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
    "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
    "start": "2026-12-18T18:00:00.000Z",
    "end": "2026-12-18T20:00:00.000Z",
@@ -437,7 +469,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 27
+   "evenements": 29
   },
   {
    "source": "ticketmaster-api",
