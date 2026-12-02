@@ -9931,5 +9931,62 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.71344,7.25878": {
+  "le": "2026-12-02T14:24:05.892Z",
+  "parkings": [
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": null,
+    "m": 366
+   },
+   {
+    "nom": "Gare du Sud",
+    "type": "underground",
+    "payant": true,
+    "m": 513
+   },
+   {
+    "nom": "Monoprix",
+    "type": "surface",
+    "payant": null,
+    "m": 658
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Michelet",
+    "type": "bus",
+    "m": 75,
+    "lignes": "72"
+   },
+   {
+    "nom": "Institut Claude Pompidou",
+    "type": "bus",
+    "m": 77,
+    "lignes": "L"
+   },
+   {
+    "nom": "Borriglione",
+    "type": "tram",
+    "m": 298,
+    "lignes": ""
+   },
+   {
+    "nom": "Valrose Université",
+    "type": "tram",
+    "m": 319,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 76
+  },
+  "taxi": {
+   "nom": "",
+   "m": 333
+  }
  }
 }
