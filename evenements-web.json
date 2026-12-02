@@ -7,6 +7,30 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (naho_club)",
+      "name": "EN PÉTARD",
+      "start": "2026-12-04T23:00:00.000Z",
+      "venue": "116 Av. de Digne",
+      "city": "La Garde",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgcTKzBCsLx/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/936856912_18129759478917771_6761177763162785498_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZJbPn4IT6bYQ7kNvwEgFSXn&_nc_oc=Adqfunp75v4IeQxB1A_Zl0VgSZqL2EL_sXjTuemFd2aJ6rAQ1vhrXB2R3-HHfo9gqoo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Oa0XFG5pl8MLifbzSEuc8w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW0Wr64R6B8aweq6N4Y9DaUDzaDnt3Kluho7zm_RUYrWA&oe=6B15BBF8",
+      "price": null,
+      "tags": [],
+      "description": "Le 5 décembre, le club EN PÉTARD revient pour une soirée explosive à La Garde, 116 Av. de Digne. Le concept « En Pétard » promet une ambiance électrisante, avec des DJ sets qui font vibrer les fans de techno et house. L’entrée inclut la possibilité de gagner des goodies exclusifs (t‑shirts, casquettes, table VIP). Réserve ta place ou tente ta chance via le concours Instagram. Lieu : La Garde, proche de Toulon, accessible en voiture avec parking sur place. Pas de dress code imposé, l’âge minimum est de 18 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Première édition du concours, présence d’un grand nombre d’abonnés, soirée le week‑end, risque de sold‑out rapide.",
+      "accroche": "Une nuit explosive le 5 décembre avec EN PÉTARD au cœur de La Garde !",
+      "instagram": [
+        "naho_club",
+        "enpetard__"
+      ],
+      "par_le_lieu": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "CARIBBEAN ROYAL 2027",
       "start": "2027-12-31T19:00:00.000Z",
@@ -5547,6 +5571,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-02T10:15:25.285Z",
+  "maj_instagram": "2026-12-02T11:17:51.954Z",
   "echec_web": "2026-12-02T07:17:26.081Z"
 }
