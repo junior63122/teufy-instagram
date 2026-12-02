@@ -4,15 +4,16 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nouvel-an-2027-le-mas-d-hiver-2026-12-31@teufy
-DTSTAMP:20261202T182053Z
+DTSTAMP:20261202T193521Z
 DTSTART:20261231T210000Z
 DTEND:20270101T020000Z
 SUMMARY:Nouvel An 2027 @ Le Mas d'Hiver
 LOCATION:Le Mas d'Hiver\, Puget-sur-Argens
 DESCRIPTION:Le réveillon mythique du Mas d'Hiver pour célébrer le passag
- e en 2027.\nBillets : https://lemas-concert.com/line-up-hiver\nVia Teufy @
- teufy_official
-URL:https://lemas-concert.com/line-up-hiver
+ e en 2027.\nBillets : https://masevenement.seetickets.com/event/nouvel-an-
+ 2027/le-mas-d-hiver/3201407\nVia Teufy @teufy_official
+URL:https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver
+ /3201407
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

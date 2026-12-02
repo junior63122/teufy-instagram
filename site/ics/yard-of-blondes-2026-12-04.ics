@@ -4,16 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:yard-of-blondes-2026-12-04@teufy
-DTSTAMP:20261202T182053Z
+DTSTAMP:20261202T193521Z
 DTSTART:20261204T200000Z
 DTEND:20261205T010000Z
 SUMMARY:Yard of Blondes
 LOCATION:MJC Picaud / La Tangente\, Cannes
 DESCRIPTION:Concert grunge et post-rock énergique en entrée libre à La T
- angente.\nBillets : https://www.cannes.com/fr/agenda/annee-2026/decembre/y
- ard-of-blondes.html\nVia Teufy @teufy_official
-URL:https://www.cannes.com/fr/agenda/annee-2026/decembre/yard-of-blondes.ht
- ml
+ angente.\nVia Teufy @teufy_official
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
