@@ -782,7 +782,8 @@
       "buzz_raison": "After‑NYE très attendu, première heure de l’an, forte notoriété du collectif, billetterie limitée",
       "accroche": "1er janvier 2027, 6h‑11h, after NYE hard techno au Kosma Club, Nice.",
       "instagram": [
-        "je_dis_techno_nice"
+        "je_dis_techno_nice",
+        "lantretechno"
       ],
       "via_veille": true,
       "offres": [],
@@ -5871,6 +5872,35 @@
       "accroche": "Tournoi Punch Pong chaque mercredi avec happy hour",
       "instagram": [
         "barracuda.cannes"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Bringue Party Girls Only",
+      "start": "2026-12-04T19:00:00.000Z",
+      "venue": "Nemes",
+      "city": "Reims",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgc47GYCE48/",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/939930398_18351940648254355_8280676022478745362_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=ICQlEur-MDsQ7kNvwEE_-g7&_nc_oc=AdpX4zZNY4G56J1U8Vc6IGdZKtcRqoFjeGiqNI4Q22OPiXpd45S-tf9hHYcAJw4SYJ0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZJ-GufphCTrJe9lDPQUrHg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXizs2lLbe_gcnaYuUlRy3Goc8zMWv0mWzJVxylaF4NGg&oe=6B1633CD",
+      "price": null,
+      "tags": [
+        "Y2K",
+        "Pop",
+        "Afro",
+        "Shatta",
+        "R&B"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Girls Only à Reims, dress code Y2K, DJ sets de Vampti 12 & llanamour",
+      "instagram": [
+        "bringue_party",
+        "nemes.reims",
+        "vampti_12"
       ]
     }
   ],
