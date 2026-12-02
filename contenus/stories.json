@@ -1126,5 +1126,42 @@
   "absentes": [],
   "manquantes": [],
   "le": "2026-12-01T19:17:59.605Z"
+ },
+ {
+  "jour": "2026-12-02",
+  "type": "soirees",
+  "cles": [
+   "Blind Test Party – Spécial Noël",
+   "JE DIS TECHNO"
+  ],
+  "ids": [
+   "17981615205148804",
+   "18130477148478062"
+  ],
+  "faites": [
+   0,
+   1
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-02T16:27:05.201Z"
+ },
+ {
+  "jour": "2026-12-02",
+  "type": "astuce",
+  "cles": [
+   "a-retour"
+  ],
+  "ids": [
+   "18103847156434991"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-02T16:27:11.863Z"
  }
 ]
