@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30T15:08:07.159Z",
+  "maj": "2026-12-02T13:03:27.328Z",
   "comptes": {
     "downtown.nice": {
       "abonnes": 2394,
@@ -110,19 +110,19 @@
       "posts": 25
     },
     "bazaarcannes": {
-      "abonnes": 3745,
+      "abonnes": 3747,
       "posts": 25
     },
     "mixparty_cannes": {
-      "abonnes": 6963,
+      "abonnes": 6957,
       "posts": 25
     },
     "lelixirclub": {
-      "abonnes": 1441,
+      "abonnes": 1436,
       "posts": 25
     },
     "jokerplay17": {
-      "abonnes": 39662,
+      "abonnes": 39633,
       "posts": 25
     },
     "sowetolesprit": {
@@ -149,20 +149,20 @@
   "hashtags": {
     "#soirée": 1,
     "#fyp": 0.665,
-    "#pourtoi": 0.62,
+    "#pourtoi": 0.621,
     "#dj": 0.583,
     "#club": 0.289,
     "#shatta": 0.218,
     "#party": 0.193,
     "#toulon": 0.168,
     "#dancehall": 0.111,
-    "#discotheque": 0.109,
+    "#discotheque": 0.111,
     "#oldtownnice": 0.094,
+    "#clubbing": 0.081,
     "#3": 0.079,
     "#clubs": 0.077,
     "#vieuxnice": 0.077,
     "#nightlife": 0.075,
-    "#clubbing": 0.071,
     "#djset": 0.071,
     "#nice": 0.07,
     "#toulonbynight": 0.07,
@@ -180,12 +180,12 @@
       "posts": 181
     },
     "reel": {
-      "score": 26.46,
-      "posts": 288
+      "score": 26.37,
+      "posts": 289
     },
     "image": {
-      "score": 1.92,
-      "posts": 115
+      "score": 1.93,
+      "posts": 114
     }
   },
   "heures": {
@@ -239,7 +239,7 @@
     },
     "12": {
       "score": 1.81,
-      "posts": 25
+      "posts": 26
     },
     "13": {
       "score": 2.44,
@@ -258,8 +258,8 @@
       "posts": 33
     },
     "17": {
-      "score": 1.76,
-      "posts": 66
+      "score": 1.77,
+      "posts": 65
     },
     "18": {
       "score": 5.06,
@@ -437,7 +437,7 @@
     },
     "la_dinette__": {
       "abonnes": 5661,
-      "posts_par_semaine": 3.4,
+      "posts_par_semaine": 3.2,
       "likes": 25,
       "commentaires": 3,
       "taux_pour_cent": 0.48,
@@ -468,7 +468,7 @@
     },
     "lebarathymtoulon": {
       "abonnes": 10996,
-      "posts_par_semaine": 2.6,
+      "posts_par_semaine": 2.5,
       "likes": 74,
       "commentaires": 1,
       "taux_pour_cent": 0.67,
@@ -530,7 +530,7 @@
     },
     "dicefm": {
       "abonnes": 93968,
-      "posts_par_semaine": 4.2,
+      "posts_par_semaine": 4,
       "likes": 434,
       "commentaires": 10,
       "taux_pour_cent": 0.47,
@@ -561,7 +561,7 @@
     },
     "boilerroomtv": {
       "abonnes": 2884425,
-      "posts_par_semaine": 10.3,
+      "posts_par_semaine": 9.3,
       "likes": 840,
       "commentaires": 10,
       "taux_pour_cent": 0.03,
@@ -592,7 +592,7 @@
     },
     "partiful": {
       "abonnes": 52401,
-      "posts_par_semaine": 25,
+      "posts_par_semaine": 20.9,
       "likes": 0,
       "commentaires": 0,
       "taux_pour_cent": 0,
@@ -623,7 +623,7 @@
     },
     "posh.vip": {
       "abonnes": 103915,
-      "posts_par_semaine": 12.5,
+      "posts_par_semaine": 11,
       "likes": 417,
       "commentaires": 5,
       "taux_pour_cent": 0.4,
@@ -654,7 +654,7 @@
     },
     "timeoutnewyork": {
       "abonnes": 777947,
-      "posts_par_semaine": 13,
+      "posts_par_semaine": 11.4,
       "likes": 304,
       "commentaires": 14,
       "taux_pour_cent": 0.04,
@@ -685,7 +685,7 @@
     },
     "duolingo": {
       "abonnes": 5461300,
-      "posts_par_semaine": 6.8,
+      "posts_par_semaine": 6.3,
       "likes": 56716,
       "commentaires": 560,
       "taux_pour_cent": 1.05,
@@ -747,7 +747,7 @@
     },
     "ryanair": {
       "abonnes": 1907293,
-      "posts_par_semaine": 19.8,
+      "posts_par_semaine": 16.3,
       "likes": 825,
       "commentaires": 18,
       "taux_pour_cent": 0.04,
@@ -778,7 +778,7 @@
     },
     "eater": {
       "abonnes": 1599761,
-      "posts_par_semaine": 9.8,
+      "posts_par_semaine": 8.8,
       "likes": 540,
       "commentaires": 17,
       "taux_pour_cent": 0.03,
@@ -809,7 +809,7 @@
     },
     "bringue_party": {
       "abonnes": 92277,
-      "posts_par_semaine": 5.3,
+      "posts_par_semaine": 5,
       "likes": 402,
       "commentaires": 6,
       "taux_pour_cent": 0.44,
@@ -839,7 +839,7 @@
       ]
     },
     "bazaarcannes": {
-      "abonnes": 3745,
+      "abonnes": 3747,
       "posts_par_semaine": 1,
       "likes": 16,
       "commentaires": 0,
@@ -870,7 +870,7 @@
       ]
     },
     "mixparty_cannes": {
-      "abonnes": 6963,
+      "abonnes": 6957,
       "posts_par_semaine": 1.1,
       "likes": 32,
       "commentaires": 11,
@@ -901,7 +901,7 @@
       ]
     },
     "lelixirclub": {
-      "abonnes": 1441,
+      "abonnes": 1436,
       "posts_par_semaine": 0.3,
       "likes": 4,
       "commentaires": 0,
@@ -932,12 +932,12 @@
       ]
     },
     "jokerplay17": {
-      "abonnes": 39662,
-      "posts_par_semaine": 1.8,
+      "abonnes": 39633,
+      "posts_par_semaine": 1.9,
       "likes": 0,
       "commentaires": 6,
       "taux_pour_cent": 0.02,
-      "part_reels": 0.36,
+      "part_reels": 0.4,
       "meilleurs": [
         {
           "format": "reel",
@@ -995,7 +995,7 @@
     },
     "tetris.owl": {
       "abonnes": 11501,
-      "posts_par_semaine": 1.2,
+      "posts_par_semaine": 1.1,
       "likes": 128,
       "commentaires": 47,
       "taux_pour_cent": 1.49,
@@ -1057,7 +1057,7 @@
     },
     "djmvlarosa_officiel": {
       "abonnes": 3178,
-      "posts_par_semaine": 1.4,
+      "posts_par_semaine": 1.3,
       "likes": 0,
       "commentaires": 1,
       "taux_pour_cent": 0.09,
@@ -4441,8 +4441,8 @@
       ]
     },
     "bazaarcannes": {
-      "maj": "2026-11-24T15:08:02.258Z",
-      "abonnes": 3745,
+      "maj": "2026-12-02T13:03:27.328Z",
+      "abonnes": 3747,
       "posts": [
         {
           "ts": "2026-11-17T06:46:31+0000",
@@ -4618,7 +4618,7 @@
         {
           "ts": "2026-06-20T11:13:41+0000",
           "format": "reel",
-          "likes": 14,
+          "likes": 13,
           "comm": 0,
           "accroche": "",
           "caption": "",
@@ -4672,8 +4672,8 @@
       ]
     },
     "mixparty_cannes": {
-      "maj": "2026-11-24T15:08:02.258Z",
-      "abonnes": 6963,
+      "maj": "2026-12-02T13:03:27.328Z",
+      "abonnes": 6957,
       "posts": [
         {
           "ts": "2026-08-19T09:09:13+0000",
@@ -4723,7 +4723,7 @@
         {
           "ts": "2026-07-24T15:42:41+0000",
           "format": "reel",
-          "likes": 30,
+          "likes": 29,
           "comm": 10,
           "accroche": "Samedi 1 Août 2026, Mix Party, en partenariat avec Kiss FM, présente la soirée \"Célibataires\" sur l’une des plus belles plages de la Côte d'",
           "caption": "Samedi 1 Août 2026, Mix Party, en partenariat avec Kiss FM, présente la soirée \"Célibataires\" sur l’une des plus belles plages de la Côte d'Azur.\n\nQue tu viennes pour rencontrer du monde, célébrer ton couple ou simplement profiter d'une soirée d'été dans un cadre exceptionnel, cette soirée est faite pour toi.\n\n★ CHOISIS TON BRACELET\n💚 Bracelet vert fluo : Tu es célibataire.\n❤️ Bracelet rouge fluo : Tu es déjà en couple.\n\nUn concept simple, convivial et sans prise de tête pour profiter d'une ambiance festive, rencontrer de nouvelles personnes ou simplement passer une excellente soirée entre am",
@@ -4858,7 +4858,7 @@
         {
           "ts": "2026-06-22T18:34:38+0000",
           "format": "reel",
-          "likes": 78,
+          "likes": 79,
           "comm": 7,
           "accroche": "🎉 Samedi 11 juillet 2026, Mix Party, en partenariat avec Kiss FM, présente la soirée \"Flower Power\" sur l’une des plus belles plages de la ",
           "caption": "🎉 Samedi 11 juillet 2026, Mix Party, en partenariat avec Kiss FM, présente la soirée \"Flower Power\" sur l’une des plus belles plages de la Côte d'Azur.\n\n📍 Waikiki Plage – Cannes\nBoulevard Jean Hibert, 06400 Cannes, France\n📅 À partir de 19h30 jusqu'à 1h\n🎶 French hits, summer vibes & tubes incontournables\n\nPrépare-toi pour la soirée la plus caliente sur la plage !\nUn coucher de soleil féérique, les pieds dans le sable, les meilleurs sons du moment, un cocktail à la main et une ambiance festive made in Mix Party 🌅🍹🔥\n\n💿 DJ LIVE BY MERRILL – (Ex Dj résident Hydebeach, Cbeach..) French & Sum",
@@ -4903,8 +4903,8 @@
       ]
     },
     "lelixirclub": {
-      "maj": "2026-11-24T15:08:02.258Z",
-      "abonnes": 1441,
+      "maj": "2026-12-02T13:03:27.328Z",
+      "abonnes": 1436,
       "posts": [
         {
           "ts": "2025-12-07T09:59:56+0000",
@@ -5134,14 +5134,23 @@
       ]
     },
     "jokerplay17": {
-      "maj": "2026-11-24T15:08:02.258Z",
-      "abonnes": 39662,
+      "maj": "2026-12-02T13:03:27.328Z",
+      "abonnes": 39633,
       "posts": [
+        {
+          "ts": "2026-11-25T11:54:09+0000",
+          "format": "reel",
+          "likes": 0,
+          "comm": 11,
+          "accroche": "PRET A VIVRE L AVENTURE? AVEC JOKERPLAY? ",
+          "caption": "PRET A VIVRE L AVENTURE? AVEC JOKERPLAY? \n\nINFOBOOKINGJOKER@GMAIL.COM\n\n#jokerplay #discotheque #clubbing #bookingdj",
+          "lien": "https://www.instagram.com/reel/DgKd66rRt1E/"
+        },
         {
           "ts": "2026-11-23T17:02:00+0000",
           "format": "image",
           "likes": 0,
-          "comm": 2,
+          "comm": 3,
           "accroche": "Mood black ",
           "caption": "Mood black \n\n#jokerplay #djane #POURTOI #artist",
           "lien": "https://www.instagram.com/p/DgF3q7XRqlh/"
@@ -5159,7 +5168,7 @@
           "ts": "2026-11-16T16:06:33+0000",
           "format": "carrousel",
           "likes": 0,
-          "comm": 3,
+          "comm": 4,
           "accroche": "GET SMIIIILEEE",
           "caption": "GET SMIIIILEEE",
           "lien": "https://www.instagram.com/p/Dfzvw9hEVm4/"
@@ -5352,15 +5361,6 @@
           "accroche": "BREF",
           "caption": "BREF\nLES SOIREES JOKERPLAY \nCEST QUE DU FUN 🎉",
           "lien": "https://www.instagram.com/p/DctYauDDJ1s/"
-        },
-        {
-          "ts": "2026-08-24T15:52:29+0000",
-          "format": "image",
-          "likes": 0,
-          "comm": 8,
-          "accroche": "KENNY MOOD",
-          "caption": "KENNY MOOD",
-          "lien": "https://www.instagram.com/p/DcbbYCBMkP-/"
         }
       ]
     },

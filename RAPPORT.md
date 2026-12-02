@@ -2,20 +2,20 @@
 
 Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habituelle du compte pour ce format, 100 = deux fois mieux. Elle combine likes, commentaires (×2), enregistrements (×3), partages (×4), abonnés gagnés (×10), visites du profil, portée et, pour les reels, la part de la vidéo regardée.
 
-**Abonnés** : 14403 (-71 sur 30 jours) · **Posts notés** : 87 · **Moyenne bot** : 32 · **Moyenne posts de l'équipe** : 67
+**Abonnés** : 14399 (-75 sur 30 jours) · **Posts notés** : 89 · **Moyenne bot** : 32 · **Moyenne posts de l'équipe** : 68
 
-## Objectif du prochain post : 22/100
+## Objectif du prochain post : 21/100
 
+- 2026-11-30 reel-tendance : 29/100 ✅
+- 2026-11-30 libre : 13/100 ❌
 - 2026-11-29 libre : 34/100 ✅
-- 2026-11-28 pret-2026-11-28-reel-samedi : 17/100 ❌
-- 2026-11-26 reel-viral : 7/100 ❌
+- 2026-11-28 pret-2026-11-28-reel-samedi : 19/100 ❌
+- 2026-11-26 reel-viral : 6/100 ❌
 - 2026-11-26 incontournables-techno : 45/100 ✅
-- 2026-11-25 bonplan-petits-prix : 13/100 ❌
+- 2026-11-25 bonplan-petits-prix : 12/100 ❌
 - 2026-11-25 veille : 16/100 ❌
 - 2026-11-24 reel-tague-ton-pote : 10/100 ❌
 - 2026-11-24 bonplan-a-reserver : 11/100 ❌
-- 2026-11-23 reel-tendance : 34/100 ✅
-- 2026-11-23 libre : 55/100 ✅
 
 ## Meilleurs posts
 
@@ -36,74 +36,74 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 
 | Date | Par | Post | Note /100 | Portée | Likes | Comm. | Enreg. | Partages | Abonnés gagnés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-26 | bot | reel-viral | **6** | 157 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-08 | bot | incontournables-commercial | **6** | 355 | 1 | 0 | 0 | 0 | 0 |
-| 2026-11-26 | bot | reel-viral | **7** | 132 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-14 | bot | reel-grand-debat | **8** | 439 | 0 | 0 | 0 | 0 | - |
 | 2026-11-24 | bot | reel-tague-ton-pote | **10** | 186 | 1 | 0 | 0 | 0 | - |
-| 2026-11-21 | bot | reel-spot-promo | **10** | 276 | 1 | 0 | 0 | 0 | - |
+| 2026-11-21 | bot | reel-spot-promo | **10** | 283 | 1 | 0 | 0 | 0 | - |
 
 ## Pourquoi : ce qui fait monter ou baisser la note
 
 Écart de note moyen quand le post a ce trait (heure, jour, format, type, style, lieu, ville, source, prix, hashtags, forme de la légende…), sur 2 posts minimum.
 
-**Ce qui fait monter** : hashtag:#acidtechno (+43, 2 posts) · hashtag:#technocotedazur (+43, 3 posts) · hashtag:#technoparty (+43, 2 posts) · hashtag:#soiréetechno (+43, 2 posts) · hashtag:#hardtechno (+42, 3 posts) · hashtag:#danse (+34, 3 posts) · heure:22h (+31, 2 posts) · hashtag:#evenement (+30, 2 posts) · hashtag:#france (+30, 2 posts) · hashtag:#sudest (+30, 2 posts) · hashtag:#fun (+30, 2 posts) · hashtag:#goodvibes (+30, 2 posts)
+**Ce qui fait monter** : hashtag:#acidtechno (+43, 2 posts) · hashtag:#technocotedazur (+43, 3 posts) · hashtag:#technoparty (+43, 2 posts) · hashtag:#soiréetechno (+43, 2 posts) · hashtag:#hardtechno (+42, 3 posts) · hashtag:#danse (+34, 3 posts) · heure:22h (+33, 2 posts) · hashtag:#evenement (+30, 2 posts) · hashtag:#france (+30, 2 posts) · hashtag:#sudest (+30, 2 posts) · hashtag:#fun (+30, 2 posts) · hashtag:#goodvibes (+30, 2 posts)
 
-**Ce qui fait baisser** : lieu:playa-chica-glass-club-cannes (-47, 2 posts) · style:latino (-47, 2 posts) · style:amapiano (-47, 2 posts) · jour:sam (-43, 4 posts) · style:afro (-42, 4 posts) · style:tech-house (-42, 4 posts) · style:reggaeton (-41, 4 posts) · type:reel-grand-debat (-38, 2 posts) · type:incontournables-commercial (-38, 5 posts) · lieu:high-club (-37, 5 posts)
+**Ce qui fait baisser** : lieu:playa-chica-glass-club-cannes (-48, 2 posts) · style:latino (-48, 2 posts) · style:amapiano (-48, 2 posts) · jour:sam (-42, 4 posts) · style:tech-house (-42, 4 posts) · style:afro (-40, 6 posts) · style:reggaeton (-39, 6 posts) · type:reel-grand-debat (-38, 2 posts) · type:incontournables-commercial (-38, 7 posts) · lieu:high-club (-37, 7 posts)
 
-## Analyse de la semaine du 2026-11-30
+## Analyse de la semaine du 2026-12-02
 
-Semaine contrastée : sur 25 posts du bot, ce qui marche reste la techno et l'info fraîche (HUGEL aux Plages Électroniques 100, Édition Tekno 97, 8 partages chacun), puis les reels qui promettent un gain concret (Où sortir le soir 64, Défi soirée gratuite 55, Entrée gratuite avant 1 h 50). Les incontournables commerciaux s'effondrent (6, 7, 13, 34, 34) et les Grands Débats ne prennent pas (8 et 30). Les volumes par option restent faibles (2 à 6 posts), donc on garde des tests variés plutôt que des conclusions définitives. Rien dans les annonces Meta des 14 derniers jours ne change nos règles pour la France. Décembre 2025 avait été notre meilleur mois (Nouvel An à 58 partages) : on attaque le Nouvel An dès maintenant et on vise 30/100.
+Les données sont suffisantes (plus de 25 posts notés depuis novembre), mais chaque option n'a que 2 à 10 posts : on garde des tests variés. Le constat est net : la techno et l'actu marchent, le commercial plafonne. Édition Tekno (98, 8 partages) et HUGEL aux Plages Électroniques (100, 8 partages) écrasent les incontournables commerciaux (moyenne autour de 18, effet -38). Les concours restent notre meilleure arme historique (jusqu'à 100 avec 20 à 28 commentaires), et le bon plan petits prix a la plus grosse portée récente (1 623). Cette semaine : moins de commercial, plus de techno, un concours avant les fêtes et des reels de fierté locale qu'on envoie au pote.
 
-**Objectif des prochains posts : 30/100**
+**Objectif des prochains posts : 32/100**
 
 ### Nouveautés Instagram / Meta
-- 🟢 officiel · 2026-11-27 · **Instagram for TV arrive en Inde, nouvelles façons de regarder les reels ensemble** : Aucun impact direct en France pour l'instant. Confirme que le visionnage en groupe des reels compte : on continue les reels pensés pour être montrés entre potes. ([source](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/))
-- 🟢 officiel · 2026-11-24 · **Muse disponible au Royaume-Uni** : Outil non disponible en France, aucun changement pour Teufy. ([source](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/))
-- 🟢 officiel · 2026-11-18 · **Loblaw premier partenaire canadien de Muse** : Commerce de détail au Canada, sans effet sur notre compte. ([source](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/))
-- 🟢 officiel · 2026-11-30 · **Shah Rukh Khan à la House of Instagram : storytelling et prise de risque créative** : Pas de changement de règle. Conforte l'idée de reels narratifs avec une chute plutôt que des listes. ([source](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/))
+- 🟢 officiel · 2026-12-01 · **Threads : nouvelles façons de trouver, créer et rejoindre des communautés** : Faible pour Instagram. Piste à surveiller : une communauté Threads « soirées Côte d'Azur » pourrait relayer les posts techno, sans changer nos règles. ([source](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/))
+- 🟢 officiel · 2026-11-30 · **Shah Rukh Khan à la House of Instagram** : Aucun impact direct. Rappel général : la narration et la prise de risque créative sont mises en avant par Instagram. ([source](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/))
+- 🟢 officiel · 2026-11-27 · **Instagram pour la TV arrive en Inde, regarder des reels ensemble** : Pas disponible en France. Rien à changer, le format vertical reste la priorité. ([source](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/))
+- 🟢 officiel · 2026-11-24 · **Muse disponible au Royaume-Uni** : Pas disponible en France, aucun impact sur nos posts. ([source](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/))
 
 ### Pourquoi certains posts marchent mieux
-- **La techno et les annonces de line-up battent largement le commercial.** (HUGEL veille 100 (983 de portée, 8 partages), Édition Tekno 97 (8 partages, 3 com, 2 abonnés), titre-techno 1r3r9v3 en moyenne 71. Incontournables commerciaux : 6, 7, 13, 34, 34 (effet -38), genre commercial effet -35.) → Deux posts techno par semaine dont un « nom qui tombe », réutiliser le titre 1r3r9v3 et la couverture en bas. Commercial réduit à un seul post, construit comme un vote 1, 2 ou 3.
-- **Les reels qui promettent un gain concret font partager, les reels d'opinion pure non.** (Où sortir le soir 64 (3 partages), Défi soirée gratuite 55, Entrée gratuite avant 1 h 50 (4 partages). Grand Débat pan bagnat 8 (0 interaction), Tague ton pote 10, Plus jamais « c'était hier » 14.) → Chaque reel doit soit faire économiser, soit être une situation qu'on tague. Abandonner les débats culinaires, garder les débats liés à la soirée (Nouvel An, villes).
-- **La portée ne se transforme pas en partages quand l'appel à l'envoi manque.** (Petits prix 1582 de portée mais note 38 (3 partages), reel du samedi 1058 de portée, note 17, 0 partage, 0 com.) → Finir chaque post sur un destinataire précis : « envoie-le à celui qui… ». Le gratuit et le pas cher restent les sujets qui portent le plus loin.
-- **Les concours restent la meilleure machine à commentaires et abonnés.** (Concours de l'équipe : 74 à 100, 18 à 28 commentaires, 4 à 8 abonnés. Frigo 16 : 529 de portée, 10 likes, 1 abonné, meilleur post bot hors techno en likes.) → Lancer un concours en décembre (places pour une date du Nouvel An ou Glorious si un partenaire suit), mécanique : taguer le pote avec qui tu y vas.
-- **Décembre et le Nouvel An sont historiquement nos pics.** (1er décembre 2025 : 75 (16 partages), 5 décembre : 73, 24 décembre Nouvel An : 100 (58 partages, 18 enregistrements), 2 janvier techno : 100 (80 partages).) → Carrousel « soirées du Nouvel An » à publier dès la mi-décembre, et appel aux organisateurs à poster leur soirée en com comme l'an dernier.
-- **Couverture, hashtags et heure : quelques signaux nets.** (Couverture centre 6 contre bas 44. #riviera 65 et #cotedazur 55 contre #nice 22 et #nicefrance 26. Créneau 16 h UTC 34, 17 et 18 h 30. Chez les autres comptes, 19 h UTC écrase tout (score 265,8 sur 80 posts).) → Couverture toujours en bas, privilégier #riviera, #cotedazur, #technocotedazur. Tester 19 h UTC sur deux posts cette semaine.
+- **La techno fait partager, le commercial non.** (Édition Tekno : note 98, 8 partages, 3 commentaires. Techno du 26/11 : 45 et 1 abonné. Incontournables commerciaux : 7 posts, effet -38, notes de 6 à 34, 0 partage sur 5 d'entre eux.) → Passer à 2 posts techno pour 1 commercial. Garder titre-techno 1r3r9v3 (moyenne 71) et la mise en couverture en bas. Le commercial doit devenir un match de villes, pas une liste.
+- **Une info qui tombe (un nom, une date) se partage plus qu'une sélection.** (HUGEL en clôture des Plages Électroniques : note 100, 8 partages. À l'inverse, Glorious présenté en une ligne : 16, 0 partage.) → Chaque annonce vérifiée = un visuel fort avec le nom en gros, une phrase sensorielle et « envoie-le à ton binôme ». Plus jamais une annonce en simple ligne de liste.
+- **Les concours restent le meilleur moteur de commentaires et d'abonnés.** (Concours équipe : 100, 100, 77, 59, avec 18 à 28 commentaires et 4 à 8 abonnés. Concours Frigo 16 : 44 et 538 de portée, meilleur score bot hors techno.) → Lancer un concours de places en décembre sur une date techno ou Nouvel An, mécanique simple : tague le pote avec qui tu y vas.
+- **Le budget attire la portée, les reels qui posent une question font partager.** (Bon plan petits prix : 1 623 de portée, 4 enregistrements, 3 partages. Reel « Tu sais jamais où sortir le soir ? » : 65 et 3 partages. Défi gratuit : 54. Entrée gratuite avant 1 h : 50 et 4 partages.) → Un post petits prix par semaine, accroche liée à décembre (cadeaux, paye). Reels courts avec question ou défi, réponse à la fin.
+- **L'humour générique et les débats sans enjeu local ne prennent pas.** (Grand Débat pan bagnat : 8, 0 partage. Tague ton pote : 10. Manger tard en POV : 10. Effet reel-grand-debat : -38.) → Les débats doivent opposer deux camps de fêtards (été contre hiver, club contre appart au Nouvel An), et les reels humour s'ancrer dans un lieu réel de la Côte.
+- **Le créneau compte moins que le sujet, mais 19 h UTC est le pic des autres comptes.** (Créneaux 15, 16, 17, 18 : moyennes 30 à 34. 19 h : 21 sur 2 posts, tous deux commerciaux. Autres comptes : score 265 à 19 h contre moins de 5 entre 15 et 18 h.) → Retester 19 h UTC avec un post techno ou un concours pour isoler l'effet de l'heure de celui du sujet.
 
 ### Formats et manières de poster à tester
-- **Carrousel « tableau » qui classe les profils de potes (guide cadeaux, Nouvel An), chacun se reconnaît dans une case** : Le carrousel « chart » de Partiful a fait 21 125 de score, et les carrousels des autres comptes scorent 118 contre 26 pour les reels. On tague le pote de sa case. ([source](https://www.instagram.com/p/DgIlFW0HE20/))
-- **Concours places à gagner avec « tague le pote avec qui tu y vas »** : Nos concours font 74 à 100 avec 18 à 28 commentaires et jusqu'à 8 abonnés : c'est le meilleur levier abonnés du compte. ([source](Chiffres du compte (LQB Festival 100, Electro Symphony 100, Crossover 100)))
-- **Post « un nom vient de tomber » sur un line-up confirmé** : HUGEL aux Plages Électroniques : note 100, 8 partages, 983 de portée. L'info fraîche se partage au binôme en message privé. ([source](Chiffres du compte (veille du 09/11)))
-- **Reel défi ou question utile en 10 secondes (soirée gratuite, où sortir ce soir)** : Où sortir le soir 64 et Défi gratuit 55, avec la fonction gratuit en moyenne à 60 : promesse concrète, lisible sans le son. ([source](Chiffres du compte (reels spot du 19 et 23/11)))
-- **Carrousel Nouvel An qui invite les organisateurs à poster leur soirée en com** : Le post Nouvel An du 24/12/2025 a fait 100 avec 58 partages et 18 enregistrements : c'est le post le plus envoyé de l'histoire du compte. ([source](Chiffres du compte (24/12/2025)))
+- **Concours de places avant les fêtes : tague le pote avec qui tu y vas** : Meilleur historique du compte (100, 100, 77) avec 18 à 28 commentaires et jusqu'à 8 abonnés. Passe le test du partage : on tague son pote pour gagner à deux. ([source](Chiffres du compte : concours LQB Festival, Electro Symphony, Crossover, Frigo 16))
+- **Annonce d'un nom qui tombe, visuel plein cadre avec le nom en gros** : HUGEL : 100 et 8 partages. On l'envoie au binôme en 1 seconde avec « on y va ? ». ([source](Chiffres du compte : post veille du 09/11))
+- **Carrousel tableau à deux axes (style « chart ») : place tes potes de soirée** : Le carrousel domine chez les autres comptes (118 contre 26 pour le reel) et le chart Partiful explose (21 125). On tague chaque pote dans sa case. ([source](https://www.instagram.com/p/DgIlFW0HE20/ et tendances autres comptes))
+- **Reel question ou défi de 7 à 10 s, réponse à la dernière seconde** : « Tu sais jamais où sortir le soir ? » : 65 et 3 partages. Défi gratuit : 54. Entrée gratuite avant 1 h : 50 et 4 partages. ([source](Chiffres du compte : reels spot-promo et reel-tendance))
+- **Reel avis tranché : « Ne touche pas à X. Juste non. »** : Une opinion ferme sur un rituel de soirée fait réagir et taguer celui qui ose. Format court qui marche chez Eater. ([source](https://www.instagram.com/reel/DgIOo-kF2g3/))
 
 ### Concepts de reels inventés cette semaine (à valider)
-- **Le guide cadeaux du pote de soirée** (classement, inspiré de partiful, carrousel « Hard to shop for? Please see the chart » https://www.instagram.com/p/DgIlFW0HE20/) : « Quoi offrir à ton pote qui « rentre tôt » ? » → Reprend le guide cadeaux de Partiful (21 125 de score) avec nos profils de soirée : chacun se reconnaît, on tague le pote concerné, et le timing Noël est parfait.
-- **Le groupe « Nouvel An » du 1er au 31** (autre, inspiré de partiful (application d'organisation de soirées, reels du 27 au 30/11)) : « Le groupe « Nouvel An », du 1er au 31 décembre » → Situation vécue par tous les groupes en décembre, une chute à 23 h 59 qui récompense ceux qui restent jusqu'au bout, et un envoi direct dans le vrai groupe concerné.
-- **Les avis Google de ton before** (autre, inspiré de eater, reel « Don't mess with the stuffing. Just don't. » https://www.instagram.com/reel/DgIOo-kF2g3/) : « Les avis 1 étoile de ton before » → Format avis en étoiles lisible sans le son, chaque plan est une situation vraie, la 5e étoile retourne tout, et les com deviennent des avis.
+- **Les lignes rouges du fêtard azuréen** (autre, inspiré de https://www.instagram.com/reel/DgIOo-kF2g3/ (Eater, « Don't mess with the stuffing. Just don't. »)) : « Il y a des choses qu'on touche pas. Juste non. » → Opinions fermes et vraies, chaque ligne vise un pote précis, et la dernière ligne touche la fierté locale : on veut répondre et en ajouter une.
+- **La Côte en août, la Côte en décembre** (avant-apres, inspiré de partiful (contenus saisonniers type « Sag season », https://www.instagram.com/reel/DgLPXJKhe6r/)) : « La Côte en août. La Côte en décembre. » → Fierté locale pure, locaux contre touristes sans méchanceté, et chacun choisit son camp en commentaire.
+- **Tu sais que t'es de la famille techno quand…** (classement, inspiré de partiful (chart « Please see the chart », https://www.instagram.com/p/DgIlFW0HE20/)) : « Tu sais que t'es de la famille techno sur la Côte quand… » → La techno est notre meilleur sujet (Édition Tekno 98). Score sur 5 = commentaire facile, et chaque ligne est un clin d'œil d'initié.
 
 ### Ce que le bot a changé
-- accroche weekend : « Groupe renommé « Nouvel An ». 0 message depuis. »
-- accroche weekend : « Ton cadeau de Noël pour le pote qui « rentre tôt » ? »
-- accroche techno : « Kicks lourds, lumières basses. Ton binôme suit ? »
-- accroche petits-prix : « Secret Santa, cadeaux, préventes : décembre pique »
-- intro commercial : « Le groupe s'appelle « Nouvel An » et personne a rien décidé. Commence par ce week-end : trois soirées de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a créé le groupe. »
-- intro commercial : « Nice, Cannes ou Monaco ce week-end ? Une soirée par ville, à toi de défendre la tienne. Écris ta ville en com et tague le pote qui sort toujours chez le voisin. »
-- intro techno : « Kicks lourds, lumières basses, jusqu'au lever du jour. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com. »
-- intro techno : « Les noms de 2027 commencent à tomber, mais décembre tape déjà. Les soirées techno du week-end sur la Côte, à envoyer à celui qui finit toujours au premier rang. »
-- hashtag #soireecotedazur
-- hashtag #sortircannes
-- débat « Nouvel An sur la Côte : t'es plutôt ? »
-- heures de publication (UTC) 15, 16, 17, 19 → 16, 17, 18, 19
-- concept de reel « Le guide cadeaux du pote de soirée » (classement, inspiré de partiful, carrousel « Hard to shop for? Please see the chart » https://www.instagram.com/p/DgIlFW0HE20/)
-- concept de reel « Le groupe « Nouvel An » du 1er au 31 » (autre, inspiré de partiful (application d'organisation de soirées, reels du 27 au 30/11))
-- concept de reel « Les avis Google de ton before » (autre, inspiré de eater, reel « Don't mess with the stuffing. Just don't. » https://www.instagram.com/reel/DgIOo-kF2g3/)
+- accroche techno : « Tes potes : « c'est quoi ce bruit ? » Toi : 145 BPM. »
+- accroche techno : « 6 degrés dehors. T'as pris un tee-shirt pour la warehouse. »
+- accroche weekend : « Décembre sur la Côte : la Prom' rien que pour nous »
+- accroche petits-prix : « Les cadeaux ont vidé ton compte. Samedi est encore là. »
+- intro techno : « Dehors, 6 degrés. Dedans, personne a froid. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com. »
+- intro techno : « Décembre, les noms tombent pour 2027 et les warehouses chauffent déjà. Les soirées techno du week-end sur la Côte. Enregistre, envoie à celui qui finit toujours au premier rang. »
+- intro commercial : « Une soirée à Nice, une à Cannes, une à Monaco. Ce week-end, ta ville affronte les deux autres. Écris-la en com et tague le pote qui sort toujours chez le voisin. »
+- intro commercial : « L'été, la Croisette est à tout le monde. En décembre, elle est à nous. Les soirées du week-end de Cannes à Monaco, à envoyer à ceux qui restent l'hiver. »
+- débat « Nouvel An : grosse soirée en club ou appart entre potes ? »
+- débat « Fin de soirée : la plage au lever du jour ou le lit direct ? »
+- sujet de reel « Samedi 5 décembre : Glorious au Palais Nikaïa »
+- heures de publication (UTC) 16, 17, 18, 19 → 15, 16, 17, 19
+- concept de reel « Les lignes rouges du fêtard azuréen » (autre, inspiré de https://www.instagram.com/reel/DgIOo-kF2g3/ (Eater, « Don't mess with the stuffing. Just don't. »))
+- concept de reel « La Côte en août, la Côte en décembre » (avant-apres, inspiré de partiful (contenus saisonniers type « Sag season », https://www.instagram.com/reel/DgLPXJKhe6r/))
+- concept de reel « Tu sais que t'es de la famille techno quand… » (classement, inspiré de partiful (chart « Please see the chart », https://www.instagram.com/p/DgIlFW0HE20/))
 
-## Tendances des autres comptes (2026-11-30)
+## Tendances des autres comptes (2026-12-02)
 
-- **Formats qui marchent** : carrousel 118.37 (181 posts) · reel 26.46 (288 posts) · image 1.92 (115 posts)
+- **Formats qui marchent** : carrousel 118.37 (181 posts) · reel 26.37 (289 posts) · image 1.93 (114 posts)
 - **Meilleures heures** : 19h (265.8), 20h (99.12), 5h (38.35)
-- **Hashtags qui accompagnent les meilleurs posts** : #soirée #fyp #pourtoi #dj #club #shatta #party #toulon #dancehall #discotheque #oldtownnice #3
+- **Hashtags qui accompagnent les meilleurs posts** : #soirée #fyp #pourtoi #dj #club #shatta #party #toulon #dancehall #discotheque #oldtownnice #clubbing
 
 **Accroches des meilleurs posts** (pour inspiration) :
 - @partiful (carrousel, ×21125.55) : « Independent? Yes! Hard to shop for? Not anymore. Please see the chart ♐  »
@@ -123,26 +123,26 @@ Semaine contrastée : sur 25 posts du bot, ce qui marche reste la techno et l'in
 | @uptown.nice | 1865 | 2.1 | 40 | 1 | 2.31 % | 56 % | reel, 160 likes : « Bah voilà, on vous présente le bar 👋 » |
 | @downtown.nice | 2394 | 1.3 | 52 | 0 | 2.17 % | 20 % | image, 132 likes : « Le maître des soirées Afro Dancehall est de retour vendredi 23 octobre » |
 | @monaco.nightlife | 5402 | 0.1 | 104 | 2 | 1.96 % | 0 % | image, 248 likes : « M O N A C O  F I N E S T » |
-| @tetris.owl | 11501 | 1.2 | 128 | 47 | 1.49 % | 28 % | reel, 322 likes : « Spotify PREMIUM could never.  » |
+| @tetris.owl | 11501 | 1.1 | 128 | 47 | 1.49 % | 28 % | reel, 322 likes : « Spotify PREMIUM could never.  » |
 | @hinge | 323145 | 0 | 3697 | 0 | 1.14 % | 0 % | image, 39223 likes : «  » |
-| @duolingo | 5461300 | 6.8 | 56716 | 560 | 1.05 % | 56 % | reel, 1199391 likes : « the birthday girl is muy bonita » |
+| @duolingo | 5461300 | 6.3 | 56716 | 560 | 1.05 % | 56 % | reel, 1199391 likes : « the birthday girl is muy bonita » |
 | @xka_music | 32043 | 0.1 | 189 | 62 | 0.81 % | 60 % | image, 2660 likes : « Ça y est j’ai 30 ans & je peux dire que je suis une femme épanouie et  » |
 | @sowetolesprit | 3438 | 1.2 | 25 | 0 | 0.73 % | 72 % | image, 233 likes : « 🔥 TOULON, PRÉPARE-TOI ! 🔥 » |
-| @lebarathymtoulon | 10996 | 2.6 | 74 | 1 | 0.67 % | 32 % | image, 189 likes : « 🍻 LE PETIT RITUEL DE L’ÉQUIPE… » |
-| @mixparty_cannes | 6963 | 1.1 | 32 | 11 | 0.65 % | 80 % | reel, 75 likes : « 🎉 ÉVÉNEMENT EXCEPTIONNEL – ANNIVERSAIRE JÉRÉMY KIFFEL 🎉 » |
-| @la_dinette__ | 5661 | 3.4 | 25 | 3 | 0.48 % | 40 % | reel, 64 likes : « 🥶🎅 NOËL SUR LA PLAGE EN DÉCEMBRE… MAIS VOUS ÊTES FOUS ?! 😂🌴 » |
-| @dicefm | 93968 | 4.2 | 434 | 10 | 0.47 % | 12 % | carrousel, 3014 likes : « A new BICEP album. A live performance on the River Thames. What next? » |
-| @bazaarcannes | 3745 | 1 | 16 | 0 | 0.45 % | 96 % | carrousel, 89 likes : «  » |
-| @bringue_party | 92277 | 5.3 | 402 | 6 | 0.44 % | 20 % | reel, 11679 likes : « 🎤 On a demandé aux Parisiennes ce qui les font venir à la Bringue 💬� » |
-| @posh.vip | 103915 | 12.5 | 417 | 5 | 0.4 % | 12 % | carrousel, 7438 likes : « In a world that spent decades trying to define what beauty should look » |
-| @lelixirclub | 1441 | 0.3 | 4 | 0 | 0.28 % | 100 % | reel, 17 likes : « UTILISEZ vous des services de covoiturage ? » |
-| @djmvlarosa_officiel | 3178 | 1.4 | 0 | 1 | 0.09 % | 92 % | reel, 375 likes : « Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ » |
-| @timeoutnewyork | 777947 | 13 | 304 | 14 | 0.04 % | 36 % | carrousel, 3664 likes : « NYC has officially elected a new mayor, and she's a very good girl! 🐶 » |
-| @ryanair | 1907293 | 19.8 | 825 | 18 | 0.04 % | 36 % | image, 17754 likes : « there isn't one » |
-| @boilerroomtv | 2884425 | 10.3 | 840 | 10 | 0.03 % | 84 % | reel, 8416 likes : « We touched down in Osaka last month, showcasing the sounds of the city » |
-| @eater | 1599761 | 9.8 | 540 | 17 | 0.03 % | 64 % | reel, 162620 likes : « Don't mess with the stuffing. Just don't. » |
-| @jokerplay17 | 39662 | 1.8 | 0 | 6 | 0.02 % | 36 % | reel, 0 likes : « Bref on te balance une exclu qu on a cuisiné avec kriptor_dj  » |
-| @partiful | 52401 | 25 | 0 | 0 | 0 % | 96 % | carrousel, 1050 likes : « Independent? Yes! Hard to shop for? Not anymore. Please see the chart  » |
+| @lebarathymtoulon | 10996 | 2.5 | 74 | 1 | 0.67 % | 32 % | image, 189 likes : « 🍻 LE PETIT RITUEL DE L’ÉQUIPE… » |
+| @mixparty_cannes | 6957 | 1.1 | 32 | 11 | 0.65 % | 80 % | reel, 75 likes : « 🎉 ÉVÉNEMENT EXCEPTIONNEL – ANNIVERSAIRE JÉRÉMY KIFFEL 🎉 » |
+| @la_dinette__ | 5661 | 3.2 | 25 | 3 | 0.48 % | 40 % | reel, 64 likes : « 🥶🎅 NOËL SUR LA PLAGE EN DÉCEMBRE… MAIS VOUS ÊTES FOUS ?! 😂🌴 » |
+| @dicefm | 93968 | 4 | 434 | 10 | 0.47 % | 12 % | carrousel, 3014 likes : « A new BICEP album. A live performance on the River Thames. What next? » |
+| @bazaarcannes | 3747 | 1 | 16 | 0 | 0.45 % | 96 % | carrousel, 89 likes : «  » |
+| @bringue_party | 92277 | 5 | 402 | 6 | 0.44 % | 20 % | reel, 11679 likes : « 🎤 On a demandé aux Parisiennes ce qui les font venir à la Bringue 💬� » |
+| @posh.vip | 103915 | 11 | 417 | 5 | 0.4 % | 12 % | carrousel, 7438 likes : « In a world that spent decades trying to define what beauty should look » |
+| @lelixirclub | 1436 | 0.3 | 4 | 0 | 0.28 % | 100 % | reel, 17 likes : « UTILISEZ vous des services de covoiturage ? » |
+| @djmvlarosa_officiel | 3178 | 1.3 | 0 | 1 | 0.09 % | 92 % | reel, 375 likes : « Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ » |
+| @timeoutnewyork | 777947 | 11.4 | 304 | 14 | 0.04 % | 36 % | carrousel, 3664 likes : « NYC has officially elected a new mayor, and she's a very good girl! 🐶 » |
+| @ryanair | 1907293 | 16.3 | 825 | 18 | 0.04 % | 36 % | image, 17754 likes : « there isn't one » |
+| @boilerroomtv | 2884425 | 9.3 | 840 | 10 | 0.03 % | 84 % | reel, 8416 likes : « We touched down in Osaka last month, showcasing the sounds of the city » |
+| @eater | 1599761 | 8.8 | 540 | 17 | 0.03 % | 64 % | reel, 162620 likes : « Don't mess with the stuffing. Just don't. » |
+| @jokerplay17 | 39633 | 1.9 | 0 | 6 | 0.02 % | 40 % | reel, 0 likes : « Bref on te balance une exclu qu on a cuisiné avec kriptor_dj  » |
+| @partiful | 52401 | 20.9 | 0 | 0 | 0 % | 96 % | carrousel, 1050 likes : « Independent? Yes! Hard to shop for? Not anymore. Please see the chart  » |
 
 
 ## Planning réactif (changements faits par le robot)
