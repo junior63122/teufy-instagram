@@ -2,28 +2,13 @@
   "jour": "2026-12-02",
   "plan": [
     {
-      "type": "soirees",
+      "type": "offre",
       "cles": [
-        "Blind Test Party – Spécial Noël",
-        "JE DIS TECHNO"
+        "code-TEUFYxPANDA20"
       ],
       "frames": [
         {
-          "image": "2026-12-02-soirees-0.jpg"
-        },
-        {
-          "image": "2026-12-02-soirees-1.jpg"
-        }
-      ]
-    },
-    {
-      "type": "astuce",
-      "cles": [
-        "a-retour"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-02-astuce.jpg"
+          "image": "2026-12-02-offre.jpg"
         }
       ]
     }
