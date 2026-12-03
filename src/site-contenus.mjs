@@ -4,7 +4,7 @@
 
 // --- Styles musicaux : filtres de l'agenda + pages « Soirées techno / shatta / … » (référencement) -------------
 export const STYLES = [
-  { cle: 'techno', re: /techno|hard ?(groove|techno|core)|acid|trance|rave|indus|minimal|tekno|schranz/i, nom: 'Techno',
+  { cle: 'techno', re: /techno|hard ?(groove|techno|core)|\bacid|\btrance|\brave|\bindus|minimal|tekno|schranz/i /* 03/12/2026 : « travelers », « entrance » ne font plus techno */, nom: 'Techno',
     intro: "Hard groove, acid, minimal ou techno industrielle : toutes les soirées techno de Nice, Cannes, Monaco et de la Côte d'Azur, des caves du Vieux-Nice aux open airs, vérifiées chaque jour." },
   { cle: 'house', re: /house|disco|deep|garage|french touch|electro|nu.?disco|balearic/i, nom: 'House',
     intro: "Deep house, tech house, disco et french touch : les soirées house de la Côte d'Azur, rooftops, beach clubs et clubs, avec horaires, prix et billetterie." },
