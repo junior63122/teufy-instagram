@@ -15,6 +15,29 @@
           "image": "2026-12-03-soirees-1.jpg"
         }
       ]
+    },
+    {
+      "type": "repost",
+      "cles": [
+        "r-18082878002394130"
+      ],
+      "frames": [
+        {
+          "video": "2026-12-03-repost.mp4",
+          "local": true
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "cles": [
+        "d-musique-mieux-avant"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-03-question.jpg"
+        }
+      ]
     }
   ]
 }
