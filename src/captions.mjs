@@ -201,9 +201,15 @@ export function sansEmoji(v) {
   return v;
 }
 export const APPEL_PARTAGE = ['Envoie-le à ceux avec qui tu sors.', 'Envoie-le au pote qui dit toujours « on verra ».', 'Envoie-le à ton binôme de soirée.'];
+/** Texte écrit par l'IA (02/12/2026, post de veille « Nouvel An à [2h] l'Antre », « déc‑2026 », « serez‑les ») : crochets
+ * parasites courts retirés, traits d'union insécables (U+2011) remplacés par de vrais tirets, espaces doublées resserrées. */
+export function nettoyerTexteIA(texte) {
+  return String(texte || '').replace(/\s*\[[^\]\n]{0,12}\]\s*/g, ' ').replace(/\u2011(?=\d)/g, ' ').replace(/\u2011/g, '-').replace(/[ \t]{2,}/g, ' ').trim();
+}
+
 export function nettoyerLegende(texte, k = 0) {
   const E = EMOJI.source;
-  let t = String(texte || '')
+  let t = nettoyerTexteIA(texte).replace(/ ?\n ?/g, '\n')
     .replace(new RegExp(`^[ \\t]*(?:${E})+[ \\t]*(?=\\S)`, 'gmu'), '- ') // puce emoji en début de ligne → tiret
     .replace(new RegExp(`([\\p{L}\\p{N}])[ \\t]*(?:${E})+[ \\t]+(?=\\p{Lu})`, 'gu'), '$1. ') // emoji entre deux phrases → point
     .replace(EMOJI, '');
