@@ -44,8 +44,8 @@
   fonctionnalités à rajouter ; contrôle complet, tests de hacking, de pénétration, de contrôle d'accès et de tentative malveillante
   de modification des textes ou images ; si tu trouves des failles, répare-les dans la mise à jour ; mets le numéro de la mise à jour
   sur le site ») : chaque semaine, `node outils/tester-securite.cjs` (site servi par `outils/serveur-local.cjs`),
-  `node outils/tester-donnees-piegees.mjs`, `npm audit --omit=dev` (racine et `studio/`, versions corrigées publiées depuis plus de
-  2 semaines), recherche de clés dans le code et l'historique, revue des workflows (aucune entrée collée dans une commande),
+  `node outils/tester-donnees-piegees.mjs`, `npm audit --omit=dev` (racine et `studio/`, faille corrigée dès que la version corrigée
+  a 2 jours au plus tard, directeur, 03/12/2026 : « 2 jours c'est le max »), recherche de clés dans le code et l'historique, revue des workflows (aucune entrée collée dans une commande),
   vérification que la veille et les posts actus tournent, idées de fonctionnalités ; puis réparer, tester (`npm test`), ajouter la
   version suivante en tête de `contenus/version.json` (format « 1.13.02 » : corrections → dernier nombre +1 ; nouvelle
   fonctionnalité → nombre du milieu +1 et dernier à 01 ; énorme nouveauté → premier nombre +1, « 2.01.01 » ; date ; « public » : 1 à 3 phrases simples pour les visiteurs, sans détail technique, sans nom de prestataire ni de clé (directeur, 20/11/2026 : « pas autant de détails ») ; « notes » : détail interne, jamais affiché) et faire un rapport au directeur.

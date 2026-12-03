@@ -11,8 +11,10 @@ mises à jour, sources de soirées réparées ou ajoutées, décisions prises. T
   - Actions GitHub et Node : rien en fin de vie.
 - **Annonces officielles** : rien de nouveau depuis fin octobre au changelog Instagram, ni dans les dépréciations Groq, ni au
   changelog Gemini. Rien à adapter.
-- **npm du studio** : inchangé. Les failles sont `cross-spawn` (critique sous Windows seulement, correctif du 29/11, à
-  reprendre le 13/12) et `terser` (moyenne, correctif du 20/11, à reprendre le 04/12).
+- **npm du studio : réparé**. Nouvelle règle du directeur (03/12) : une faille est corrigée dès que la version corrigée a
+  2 jours (au lieu de 2 semaines). `cross-spawn` est imposé en 7.1.2 (publié le 29/11) et `terser` en 5.51.4 (publié le
+  20/11). npm audit : 0 faille, à la racine comme dans le studio. Rendus vérifiés : une couverture (image) et une vidéo de
+  3 s, l'une et l'autre correctes.
 - **Sources** : 10 sans soirée lue (Shotgun 429, Allevents, Xceed Cannes et Monaco, Bizouk). Sur la Côte, l'API
   Eventbrite et la recherche web alimentent toujours l'agenda.
 - **Soirées des 7 prochains jours** : 58 (Nice 25, Toulon 8, Cannes 6…). Manquent : 12 heures, 24 prix, 11 affiches,
