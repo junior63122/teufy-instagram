@@ -24,6 +24,17 @@ mises à jour, sources de soirées réparées ou ajoutées, décisions prises. T
 - **Contrôle terrain du 02/12 terminé** (audits/terrain-2026-12-02.md, version 1.20.09).
 - **Drive** : aucune nouvelle vidéo dans le dossier des vidéos depuis le 01/12. La sauvegarde est à jour.
 
+## 03/12/2026 : contrôle des publications
+- **Passages de 15 h 07 et 16 h 07 UTC bloqués** 110 min dans la préparation, coupés par GitHub, sans publication. Cause :
+  la vérification des affiches par Gemini (`studio/scripts/affiches.mjs`) n'avait aucun délai maximal, et l'échéance d'IA ne
+  valait que pour Groq. Réparé : délais sur chaque appel, script limité à 15 min, échéance pour toutes les IA, préparation
+  limitée à 35 min d'IA (test `tests/delais-reseau.test.mjs`). En local, la préparation tourne en 2 min.
+- **Post du jeudi publié au passage de 18 h 07** (19 h 06 UTC) : les incontournables Tekno n'avaient que 2 affiches
+  officielles vérifiées (il en faut 3), les deux bons plans non plus, donc guide « Les afters à Nice » en secours, relu en
+  ligne et conforme (https://www.instagram.com/p/Dgf2TLWEQnp/). Stories : soirées (2), repost, question, toutes relues.
+- **Défaut de la légende** : les noms reprenaient « – AFTER @ L'Antre – 22 bis rue… » (4 fois). Corrigé pour les prochains
+  guides (`nomAfter`, `lieuCourt`) ; le post publié n'est pas modifié.
+
 ## 02/12/2026 : veille quotidienne
 - **Relevé technique** du 01/12 à 23 h 56 UTC (réussi). API Instagram v26.0 (Meta en v27.0). Aucune nouvelle annonce
   trouvée chez Meta, Groq ou Google.
