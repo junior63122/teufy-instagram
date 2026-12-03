@@ -1,5 +1,5 @@
 {
- "le": "2026-12-02T07:13:17.922Z",
+ "le": "2026-12-03T05:04:13.677Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -100,11 +100,11 @@
   },
   "https://www.eventbrite.fr/d/france--nice/parties/": {
    "http": 200,
-   "soirees": 19
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--cannes/parties/": {
    "http": 200,
-   "soirees": 17
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--antibes/nightlife/": {
    "http": 200,
@@ -184,23 +184,24 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-01T18:27:17.137Z",
-  "lus": 37,
+  "maj": "2026-12-02T19:33:42.568Z",
+  "lus": 35,
   "avec_soirees": 0,
   "total": 68
  },
  "donnees": {
-  "semaine": 48,
-  "sans_heure": 8,
-  "sans_prix": 15,
-  "sans_affiche": 9,
-  "sans_billetterie": 1,
+  "semaine": 58,
+  "sans_heure": 12,
+  "sans_prix": 24,
+  "sans_affiche": 11,
+  "sans_billetterie": 5,
   "par_ville": {
-   "Nice": 22,
+   "Nice": 25,
+   "La Garde": 2,
+   "Fréjus": 1,
    "Cannes": 6,
-   "Toulon": 4,
+   "Toulon": 8,
    "Juan-les-Pins": 2,
-   "La Garde": 1,
    "Antibes": 1,
    "Roquebrune-sur-Argens": 1,
    "Beaulieu-sur-Mer": 1,
@@ -211,13 +212,14 @@
    "Vallauris": 1,
    "Puget-sur-Argens": 1,
    "Vars": 1,
-   "La Valette-du-Var": 2
+   "La Valette-du-Var": 2,
+   "Reims": 1
   }
  },
  "images": {
-  "total": 116,
-  "sans_image": 39,
-  "dans_7_jours": 13
+  "total": 115,
+  "sans_image": 37,
+  "dans_7_jours": 11
  },
  "alertes": [
   {
@@ -230,7 +232,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "13 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée au Calypso – Décembre (Le Calypso, 2026-12-01) ; Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour (Hôtel Beauséjour, 2026-12-04) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Dakeez (+ Première Partie) (Frigo 16 (Le 109), 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; MAMACITA – Reggaeton & Shatta (Frigo 16, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05) ; Rencontre d’échecs à Nice · The Sailor's Pub (The Sailor's Pub, 2026-12-06) ; PLK — Tournée des Zéniths 2026 (Palais Nikaïa, 2026-12-06) ; Concert PLK – Palais Nikaïa (Palais Nikaïa, 2026-12-06) ; Afrobbean (Bobar) (Le Factory La Farlède, 2026-12-06) ; Rencontre d’échecs à Mougins · Ami-Amie (Ami-Amie, 2026-12-08)"
+   "detail": "11 soirée(s) des 7 prochains jours sans affiche ni photo : Creative Apero & Social Art Night at Le Quartier du Poulpe (Nice, FR) (Le Quartier du Poulpe by Delphine’s, 2026-12-03) ; Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour (Hôtel Beauséjour, 2026-12-04) ; Dub Coast Sound System / Magam & Lyff (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice, 2026-12-04) ; La Grande Nuit du Disco (Estérel Aréna, 2026-12-05) ; Ohm Family @ L'Antre (L'Antre Bar Electro Bar à Cocktails, 2026-12-05) ; MAMACITA – Reggaeton & Shatta (Frigo 16, 2026-12-05) ; Switch Dimension (Psytrance Edition) W/ Ranyo - Hug'ette (switch Club, 2026-12-05) ; Rencontre d’échecs à Nice · The Sailor's Pub (The Sailor's Pub, 2026-12-06) ; PLK — Tournée des Zéniths 2026 (Palais Nikaïa, 2026-12-06) ; Afrobbean (Bobar) (Le Factory La Farlède, 2026-12-06) ; Rencontre d’échecs à Mougins · Ami-Amie (Ami-Amie, 2026-12-08)"
   }
  ]
 }
