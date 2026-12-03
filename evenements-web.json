@@ -7,6 +7,31 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "La Jam Session",
+      "start": "2026-12-17T19:00:00.000Z",
+      "venue": "Zitto Speakeasy",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgfgj8BMTnL/",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/926875642_1146395345050567_1817483059197054264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sj0QtxBybywQ7kNvwHwO0Qb&_nc_oc=AdpBwFLt8sIttBvzSSGIMAMEuYtddA5hPd3mOJwxTeVaC4VAme3Et5co9TSuXtPPPk8&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QekxCveEF6MJVrZqbEE_ug&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUk1hOKcgjOwWlIRN_RkXL-OyXkhp9czVjEmAc6W2Dkvw&oe=6B178D9A",
+      "price": null,
+      "tags": [
+        "live music",
+        "improvisation"
+      ],
+      "description": "Venez découvrir la Jam Session de Zitto Speakeasy le 17 décembre. L’ambiance est intime, les musiciens improvisent sur scène et vous invitent à partager des moments uniques. L’événement se déroule dans le speakeasy de Nice, à partir de 20h, sans dress code. Le tarif est libre, mais la billetterie est ouverte sur la page Instagram de l’organisateur. C’est l’occasion de rencontrer d’autres passionnés de musique et de profiter d’une soirée conviviale.",
+      "public_cible": 0.8,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "Jam Sessions peu fréquentes, ambiance conviviale, audience locale",
+      "accroche": "Une soirée Jam Session à Zitto Speakeasy, 17 décembre, pour vivre la musique en direct dans un speakeasy cosy.",
+      "instagram": [
+        "zittospeakeasy"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "shotgun.live",
       "name": "La Dinette - Santa À La Playa",
       "start": "2026-12-05T18:00:00.000Z",
@@ -5924,6 +5949,6 @@
       "lien_verifie": "https://www.instagram.com/p/DgemJnUIG18/"
     }
   ],
-  "maj_instagram": "2026-12-03T19:40:27.857Z",
+  "maj_instagram": "2026-12-03T20:08:40.706Z",
   "echec_web": "2026-12-03T16:13:16.554Z"
 }
