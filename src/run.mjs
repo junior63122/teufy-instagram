@@ -266,6 +266,10 @@ async function ecrirePlanningInstagram(jours = 14) {
 }
 if (cible === 'planning') { const p = await ecrirePlanningInstagram(); for (const j of p) console.log(j.date, j.publications.map((x) => `${x.heure} ${x.id}`).join(' | ')); process.exit(0); }
 
+// Échéance de la préparation (03/12/2026) : les passages de 15 h 07 et 16 h 07 ont tourné 110 min (coupés par GitHub,
+// aucun post). Passé ce délai, plus aucun appel d'IA n'est lancé : la préparation finit sans IA et le post sort.
+if (etape === 'preparer') (await import('./llm.mjs')).plafondGlobalIA(Date.now() + (Number(process.env.PREP_BUDGET_MIN) || 35) * 60e3);
+
 if (cible === 'auto') {
   const s = slotDuMoment();
   if (flag('quoi')) {
@@ -449,7 +453,7 @@ async function prepareSecours(j, id, erreur) {
   const deja = genresDuJour(path.join(ROOT, 'media'), jourParisDe(j.now), id);
   let derniere = erreur;
   for (const sl of secoursPossibles(j.slot, deja)) {
-    try { await prepare(sl, j.now, id); console.error(`::warning::[${id}] publié en secours : ${sl.type} ${sl.variante}.`); return; }
+    try { await prepare(sl, j.now, id); console.error(`::warning::[${id}] publié en secours : ${[sl.type, sl.variante].filter(Boolean).join(' ')}.`); return; }
     catch (err) { console.error(`[${id}] secours ${sl.type} ${sl.variante} impossible : ${err.message}`); derniere = err; }
   }
   throw derniere;
@@ -1228,7 +1232,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
       entree.mise = miseCouv();
-      const lancer = async () => { await writeFile(fe, JSON.stringify(entree)); return spawnSync('node', [path.join(ROOT, 'studio', 'scripts', 'affiches.mjs'), fe, dir], { cwd: path.join(ROOT, 'studio'), stdio: 'inherit', env: { ...process.env, NODE_USE_ENV_PROXY: '1', GEMINI_EN_PAUSE: (await import('./llm.mjs')).geminiEnPause(config) ? '1' : '0' } }); };
+      const lancer = async () => { await writeFile(fe, JSON.stringify(entree)); return spawnSync('node', [path.join(ROOT, 'studio', 'scripts', 'affiches.mjs'), fe, dir], { cwd: path.join(ROOT, 'studio'), stdio: 'inherit', timeout: 15 * 60e3, env: { ...process.env, NODE_USE_ENV_PROXY: '1', GEMINI_EN_PAUSE: (await import('./llm.mjs')).geminiEnPause(config) ? '1' : '0' } }); };
       let r = await lancer();
       // Mise en page refusée par le contrôle visuel (texte trop long…) : on refait avec la composition d'origine.
       if (r.status !== 0 && r.status !== 3 && entree.mise !== 'bas') { console.error(`Couverture « ${entree.mise} » refusée : mise « bas » à la place.`); entree.mise = MISE_COUV = 'bas'; r = await lancer(); }

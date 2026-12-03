@@ -114,7 +114,8 @@ export function fournisseurs(config = {}, { gratuit = false } = {}) {
 export const rechercheWebDisponible = (config) => fournisseurs(config).some((f) => ['gemini', 'anthropic', 'groq'].includes(f));
 
 async function post(url, body, headers = {}) {
-  const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(body?.tools ? 150000 : 180000) });
+  // L'échéance du passage (resteIA) vaut pour tous les fournisseurs, pas seulement Groq (03/12/2026 : deux passages bloqués 110 min).
+  const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(Math.min(body?.tools ? 150000 : 180000, resteIA())) });
   const txt = await res.text();
   if (!res.ok) { const e = new Error(`HTTP ${res.status} ${txt.slice(0, 300)}`); e.status = res.status; throw e; }
   return JSON.parse(txt);
@@ -244,7 +245,7 @@ async function githubModels({ L, system, prompt, schema, nom }) {
   const acces = [[GH, modele], ['https://models.inference.ai.azure.com/chat/completions', modele.split('/').pop()]];
   for (const [url, mod] of acces) for (const format of formats) {
     try {
-      const res = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(180000), headers: h,
+      const res = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(Math.min(180000, resteIA())), headers: h,
         body: JSON.stringify({ model: mod, stream: false, messages: [{ role: 'system', content: `${system}\nRéponds uniquement en JSON valide${format?.type === 'json_schema' ? '' : ` selon ce schéma : ${JSON.stringify(schema)}`}.` }, { role: 'user', content: prompt.slice(0, 60000) }], ...(format ? { response_format: format } : {}) }) });
       const txt = await res.text();
       if (!res.ok) { journal.push(`${format?.type || 'texte'} : HTTP ${res.status} ${txt.slice(0, 120)}`); continue; }

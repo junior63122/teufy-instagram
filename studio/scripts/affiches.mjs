@@ -29,7 +29,7 @@ for (const [i, s] of E.soirees.entries()) {
   let image = s.image;
   if (/^https?:/.test(image)) {
     const f = path.join(dir, `${i}-${(s.id || 'soiree').replace(/[^a-z0-9-]/gi, '').slice(0, 40)}.jpg`);
-    const res = await fetch(image).catch(() => null);
+    const res = await fetch(image, {signal: AbortSignal.timeout(20000)}).catch(() => null); // 03/12/2026 : sans délai, un serveur muet bloquait le passage
     if (!res?.ok) continue; // pas d'affiche officielle : on n'invente pas d'image
     await writeFile(f, Buffer.from(await res.arrayBuffer()));
     image = path.relative(path.join(STUDIO, 'public'), f);
@@ -103,7 +103,7 @@ async function verifierAffiche(s) {
   if (!CLE || process.env.TEUFY_IA_MANUEL === '1') return ocrAffiche(s); // contrôle gratuit (lecture du texte de l'affiche)
   const API = 'https://generativelanguage.googleapis.com/v1beta/models';
   try {
-    const liste = await (await fetch(`${API}?pageSize=200&key=${CLE}`)).json();
+    const liste = await (await fetch(`${API}?pageSize=200&key=${CLE}`, {signal: AbortSignal.timeout(20000)})).json();
     const noms = (liste.models || []).filter((m) => (m.supportedGenerationMethods || []).includes('generateContent')).map((m) => m.name.replace('models/', ''))
       .filter((n) => /^gemini-[\d.]+-flash/.test(n) && !/image|tts|audio|live|lite/.test(n)).sort((a, b) => parseFloat(b.slice(7)) - parseFloat(a.slice(7)));
     const brut = readFileSync(path.join(STUDIO, 'public', s.image)); const img = brut.toString('base64');
@@ -112,7 +112,7 @@ async function verifierAffiche(s) {
       `Regarde le texte et les noms sur l'image. Réponds en JSON {"correspond": true|false, "raison": "..."} : false seulement si l'affiche annonce clairement une AUTRE soirée (autre nom, autre artiste principal, autre lieu ou autre date). ` +
       `Une affiche sans texte, un visuel d'artiste ou de lieu cohérent = true.`;
     for (const m of noms.slice(0, 3)) {
-      const r = await fetch(`${API}/${m}:generateContent?key=${CLE}`, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({
+      const r = await fetch(`${API}/${m}:generateContent?key=${CLE}`, {method: 'POST', headers: {'content-type': 'application/json'}, signal: AbortSignal.timeout(60000), body: JSON.stringify({
         contents: [{role: 'user', parts: [{inline_data: {mime_type: mime, data: img}}, {text: consigne}]}], generationConfig: {responseMimeType: 'application/json'}})});
       if (r.status === 404) continue;
       const j = await r.json();
