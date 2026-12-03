@@ -1,14 +1,18 @@
 {
-  "jour": "2026-12-02",
+  "jour": "2026-12-03",
   "plan": [
     {
-      "type": "question",
+      "type": "soirees",
       "cles": [
-        "q-tenue"
+        "Blind Test Party – Spécial Noël",
+        "JE DIS TECHNO"
       ],
       "frames": [
         {
-          "image": "2026-12-02-question.jpg"
+          "image": "2026-12-03-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-03-soirees-1.jpg"
         }
       ]
     }
