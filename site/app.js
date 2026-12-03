@@ -445,7 +445,12 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     const JS = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
     let jour = JS[p.find((x) => x.type === 'weekday').value]; const h = +p.find((x) => x.type === 'hour').value;
     if (h < 6) jour = jour === 1 ? 7 : jour - 1; // à 3 h du matin, c'est encore la nuit d'hier
-    const fmt = (m) => (m >= 1440 ? (document.documentElement.lang === 'fr' ? 'toute la nuit' : '24/7') : `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`);
+    // 03/12/2026 (contrôle terrain) : les pastilles étaient en anglais sur les pages it, es, zh et ar ; l'heure suit la langue.
+    const LG = (document.documentElement.lang || 'fr').slice(0, 2);
+    const TARD = { fr: ["Ce soir jusqu'à {h}", 'Ouvre dès {h}', 'Fermé tard ce soir', 'toute la nuit'], en: ['Tonight until {h}', 'Opens at {h}', 'Not open late tonight', 'all night'],
+      it: ['Stasera fino alle {h}', 'Apre alle {h}', 'Chiuso stanotte', 'tutta la notte'], es: ['Esta noche hasta las {h}', 'Abre a las {h}', 'Cerrado esta noche', 'toda la noche'],
+      zh: ['今晚营业至 {h}', '{h} 开门', '今晚不营业到深夜', '通宵'], ar: ['الليلة حتى {h}', 'يفتح الساعة {h}', 'مغلق في وقت متأخر الليلة', 'طوال الليل'] }[LG] || null;
+    const fmt = (m) => (m >= 1440 ? (TARD || [])[3] || '24/7' : LG === 'fr' ? `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}` : `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`);
     tard.forEach((el) => {
       let f = 0, o = 0; try { f = JSON.parse(el.dataset.ferme)[jour] || 0; o = JSON.parse(el.dataset.ouvre || '{}')[jour] || 0; } catch { /* données illisibles */ }
       // 23/11/2026 (testeur pratique) : une boulangerie qui ouvre à 5 h n'est pas « ouverte ce soir jusqu'à 5 h » : elle reste dans
@@ -453,7 +458,8 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
       el.dataset.ceSoir = f || 0;
       const fr = document.documentElement.lang === 'fr';
       const b = document.createElement('p'); b.className = `tard-ce-soir${f || o ? '' : ' ferme'}`;
-      b.textContent = f ? (fr ? `Ce soir jusqu'à ${fmt(f)}` : `Tonight until ${fmt(f)}`) : o ? (fr ? `Ouvre dès ${fmt(o)}` : `Opens at ${fmt(o)}`) : (fr ? 'Fermé tard ce soir' : 'Not open late tonight');
+      const L3 = TARD || (fr ? ["Ce soir jusqu'à {h}", 'Ouvre dès {h}', 'Fermé tard ce soir'] : ['Tonight until {h}', 'Opens at {h}', 'Not open late tonight']);
+      b.textContent = f ? L3[0].replace('{h}', fmt(f)) : o ? L3[1].replace('{h}', fmt(o)) : L3[2];
       if (!f && o) el.querySelector('h3')?.after(b); // l'état « ouvert / fermé » est déjà affiché : badge seulement pour « Ouvre dès 5h »
     });
     document.querySelectorAll('.filtre-tard').forEach((g) => g.addEventListener('click', (e) => {

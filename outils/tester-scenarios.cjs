@@ -71,6 +71,15 @@ const B = process.env.BASE || 'http://localhost:8765/';
     await x.clock.install({ time: nuit }); await x.goto(B + 'ce-soir/', { waitUntil: 'networkidle' }); await x.waitForTimeout(300);
     const r = await x.evaluate(() => ({ p: +(document.querySelector('.nav a[href$="ce-soir/"] .nb-notif')?.textContent || 0), n: [...document.querySelectorAll('.ce-soir-liste .carte')].filter((k) => !k.hidden).length }));
     ok('Pastille « Ce soir » à 2 h = soirées encore visibles sur la page', r.p === r.n, `${r.p} / ${r.n}`); await c.close(); }
+  // 03/12/2026 (contrôle terrain) : fil d'Ariane des actus avec le titre ; aucun emoji dans le menu (temps forts).
+  { const x = await b.newPage(); await x.goto(B + 'actus/', { waitUntil: 'networkidle' });
+    const lien = await x.evaluate(() => document.querySelector('a[href*="actus/"][href$="/"]:not([href$="actus/"])')?.getAttribute('href'));
+    if (lien) { await x.goto(new URL(lien, B + 'actus/').href, { waitUntil: 'networkidle' });
+      const r = await x.evaluate(() => ({ ariane: document.querySelector('.ariane')?.textContent || '', h1: document.querySelector('h1')?.textContent.trim() || '' }));
+      ok('Fil d\'Ariane des actus : titre de l\'actu présent', r.h1 && r.ariane.includes(r.h1.slice(0, 20)), r.ariane.slice(0, 120)); }
+    await x.goto(B, { waitUntil: 'networkidle' });
+    const emo = await x.evaluate(() => /\p{Extended_Pictographic}/u.test([...document.querySelectorAll('nav, .menu-complet, .bandeau-saison, footer')].map((n) => n.textContent).join(' ')));
+    ok('Menu, bandeau et pied de page sans emoji', !emo, String(emo)); await x.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);
