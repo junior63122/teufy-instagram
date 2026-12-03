@@ -2,40 +2,13 @@
   "jour": "2026-12-03",
   "plan": [
     {
-      "type": "soirees",
+      "type": "coeur",
       "cles": [
-        "Blind Test Party – Spécial Noël",
-        "JE DIS TECHNO"
+        "c-Showcase Exclusif : La Fouine"
       ],
       "frames": [
         {
-          "image": "2026-12-03-soirees-0.jpg"
-        },
-        {
-          "image": "2026-12-03-soirees-1.jpg"
-        }
-      ]
-    },
-    {
-      "type": "repost",
-      "cles": [
-        "r-18082878002394130"
-      ],
-      "frames": [
-        {
-          "video": "2026-12-03-repost.mp4",
-          "local": true
-        }
-      ]
-    },
-    {
-      "type": "question",
-      "cles": [
-        "d-musique-mieux-avant"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-03-question.jpg"
+          "image": "2026-12-03-coeur.jpg"
         }
       ]
     }
