@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.20.09",
+   "date": "2026-12-03",
+   "titre": "Recherche plus juste",
+   "public": [
+    "La recherche comprend mieux ce que tu tapes, même avec une faute ou « près de moi », et les fiches des soirées sont plus fiables : billets, prix et adresses."
+   ],
+   "notes": [
+    "Contrôle terrain du 02/12 (audits/terrain-2026-12-02.md) : 36 défauts (15 importants, 21 mineurs) ; « techno près de moi », menu tablette, styles (travelers), contrastes, flèches en arabe, liens morts, prix de groupe, Mandelieu, renvois des anciennes adresses."
+   ]
+  },
+  {
    "numero": "1.20.08",
    "date": "2026-11-30",
    "titre": "Plus sûr et plus accessible",

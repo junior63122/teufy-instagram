@@ -107,7 +107,10 @@ for (const [id, html] of parId) {
 // Même affiche sur deux soirées différentes (12/11/2026 : l'affiche d'Halloween du High Club sur 5 soirées) : erreur.
 { const parAffiche = new Map();
   for (const [id, html] of parId) { const a = (html.match(/class="fiche-affiche[^"]*"[^>]*>(?:<img class="fond-flou"[^>]*>)?<img[^>]*src="[^"]*?(site\/affiches\/[0-9a-f]{12})/) || [])[1]; if (a) parAffiche.set(a, [...(parAffiche.get(a) || []), id]); }
-  for (const [a, ids] of parAffiche) if (ids.length > 1) err(`soiree/${ids[0]}/`, `même affiche (${a}.jpg) que ${ids.slice(1).map((x) => `soiree/${x}/`).join(', ')}`); }
+  // 03/12/2026 : une même soirée sur plusieurs dates (série Eventbrite « The Glow », 04 et 18/12) garde son affiche : seul un nom
+  // différent est une erreur.
+  const nomSans = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '');
+  for (const [a, ids] of parAffiche) if (new Set(ids.map(nomSans)).size > 1) err(`soiree/${ids[0]}/`, `même affiche (${a}.jpg) que ${ids.slice(1).map((x) => `soiree/${x}/`).join(', ')}`); }
 // Photo d'un lieu sur une carte : jamais une affiche (texte, date) — lue par Tesseract si disponible.
 { const t = lire('contenus/photos-texte.json', {});
   const vues = new Set(); for (const [, html] of parId) for (const m of html.matchAll(/site\/lieux\/([a-z0-9._-]+-couv\d?)-(?:480|800)\.webp/g)) vues.add(m[1]);
