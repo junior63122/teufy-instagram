@@ -31,3 +31,11 @@ test('offre à 0 € à côté d\'offres payantes : prix inconnu, jamais « 0 �
   assert.deepEqual(offresPropres([{ url: 'a', prix: 0 }, { url: 'b', prix: 10 }]), [{ url: 'a', prix: null }, { url: 'b', prix: 10 }]);
   assert.deepEqual(offresPropres([{ url: 'a', prix: 0 }, { url: 'b', prix: 0 }]), [{ url: 'a', prix: 0 }, { url: 'b', prix: 0 }], 'gratuit partout : reste gratuit');
 });
+
+test('« Billets » jamais vers une page générale (agenda d\'une ville, page d\'un club ou d\'une salle) — contrôle terrain du 03/12/2026', async () => {
+  const { PAGE_GENERALE } = await import('../src/site.mjs');
+  for (const u of ['https://ra.co/events/fr/nantes', 'https://ra.co/clubs/12345', 'https://shotgun.live/fr/venues/l-antre', 'https://shotgun.live/venues/jwles', 'https://www.infoconcert.com/salle/palais-nikaia-1234/concerts.html', 'https://www.infoconcert.com/artiste/dakeez-5/concerts.html'])
+    assert.match(u, PAGE_GENERALE, u);
+  for (const u of ['https://ra.co/events/2201234', 'https://shotgun.live/events/mamacita-frigo-16', 'https://www.infoconcert.com/ticket/concert-dakeez-nice/billets.html', 'https://www.eventbrite.fr/e/soiree-123456789012'])
+    assert.doesNotMatch(u, PAGE_GENERALE, u);
+});

@@ -815,7 +815,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     pris.add(id);
     // Jamais un lien interne de recherche (redirection Google « vertexaisearch ») à la place de la vraie billetterie.
     const url = /^https?:\/\//.test(e.url || '') && !/^https?:\/\/[^/]+\/?$/.test(e.url) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(e.url) ? e.url : '';
-    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url))) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
+    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && !PAGE_GENERALE.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
     return {
       // Adresse sans « France » collé par la fusion de deux sources (« …, 06000 Nice, France Nice », 23/11/2026).
       id, zone, nom: e.name, debut: e.start, jour: cle(e.start), lieu: e.venue || '', ville: e.city || '', adresse: String(e.address || '').replace(/,?\s*France\b/gi, '').replace(/\s{2,}/g, ' ').trim(), filtreVille: ville,
@@ -971,7 +971,20 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     // 28/11/2026 (contrôle terrain) : on garde seulement les fiches vraiment générées ce passage (avant : tout identifiant
     // réservé, même pour une soirée retirée ensuite, d'où des fiches figées et des .ics en 404 encore en ligne).
     const faites = new Set(pages.map(([c]) => c.match(/(?:^|\/)soiree\/([^/]+)\/$/)?.[1]).filter(Boolean));
-    if (existsSync(d)) for (const x of readdirSync(d)) if (!faites.has(x)) rmSync(path.join(d, x), { recursive: true, force: true });
+    if (existsSync(d)) for (const x of readdirSync(d)) if (!faites.has(x)) {
+      rmSync(path.join(d, x), { recursive: true, force: true });
+      // 03/12/2026 (contrôle terrain) : une soirée encore à venir dont l'adresse a changé (nom corrigé par la source) ou qui a
+      // été retirée laissait une 404 (liens partagés, favoris cassés). Son ancienne adresse renvoie vers la fiche de la même
+      // nuit au nom le plus proche, sinon vers l'agenda ; jamais indexée.
+      const jour = x.match(/-(\d{4}-\d{2}-\d{2})$/)?.[1];
+      if (!jour || jour < new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now)) continue;
+      const mots = new Set(x.replace(/-\d{4}-\d{2}-\d{2}$/, '').split('-').filter((m) => m.length >= 4));
+      const proche = [...faites].filter((y) => y.endsWith(jour)).map((y) => [y, y.split('-').filter((m) => mots.has(m)).length]).sort((a, b) => b[1] - a[1])[0];
+      const rel = pre(l) ? '../../../' : '../../';
+      const cible = proche?.[1] ? `${rel}${pre(l)}soiree/${proche[0]}/` : `${rel}${pre(l)}#agenda`;
+      mkdirSync(path.join(d, x), { recursive: true });
+      writeFileSync(path.join(d, x, 'index.html'), `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${cible}"><link rel="canonical" href="${cible}"><title>Teufy</title></head><body><p><a href="${cible}">Teufy</a></p></body></html>`);
+    }
     // Pages de villes (France, Occitanie) sans soirée à venir : supprimées elles aussi.
     for (const r of ['france', 'occitanie']) { const dr = path.join(ROOT, pre(l), r); if (existsSync(dr)) for (const x of readdirSync(dr, { withFileTypes: true })) if (x.isDirectory() && !pages.some(([c]) => c === `${pre(l)}${r}/${x.name}/`)) rmSync(path.join(dr, x.name), { recursive: true, force: true }); }
     // Fiches artistes qui n'ont plus de date (ou retirées) : supprimées, comme les soirées passées.
@@ -1197,7 +1210,7 @@ const PHOTOS = ['danse', 'foule', 'selfie', 'rire', 'dj', 'lasers', 'rooftop', '
 // Photos d'ambiance du hero d'accueil (diaporama) : pas de visage de l'équipe (seul le portrait du directeur est montré, page « Qui sommes-nous »).
 const GALERIE = [];
 const DIAPORAMA = ['danse', 'rooftop', 'selfie'];
-const nombre = (p, t) => new Intl.NumberFormat(t.locale, { maximumFractionDigits: 2 }).format(p);
+const nombre = (p, t) => new Intl.NumberFormat(t.locale, { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p); // 03/12/2026 : « 10,90 € », plus « 10,9 € »
 const prixTexte = (p, t) => (p == null ? '' : p === 0 ? t.gratuit : t.des(nombre(Math.round(p * 100) / 100, t)));
 // 27/11/2026 (audit SEO) : hors français, « 00:00 » faisait croire à la nuit d'avant ; le mot « minuit » est traduit.
 // « à Nice » dans les titres des pages lieux (27/11/2026 : « 夜店 à Nice » en chinois).
@@ -1495,11 +1508,15 @@ function vignette(s, base = '') {
 // 23/11/2026 (testeur fiches) : « Billets » seulement vers une vraie billetterie ; vers une publication Instagram ou une recherche,
 // le bouton dit « Infos » (jamais une recherche Google présentée comme une billetterie).
 const RESEAU_SOCIAL = /instagram\.com|facebook\.com|tiktok\.com|google\./i;
-const boutonBillets = (s, t) => (s.url && !RESEAU_SOCIAL.test(s.url)
-  ? `<a class="bouton" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(t.billets)}</a>`
+// 03/12/2026 (contrôle terrain) : « Billets » menait à des pages générales (agenda RA d'une ville, page d'un club sur RA,
+// page d'une salle sur Shotgun ou Infoconcert, liste des concerts d'un artiste) : ce ne sont pas les billets de la soirée.
+export const PAGE_GENERALE = /ra\.co\/(clubs|promoters|dj)\/|ra\.co\/events\/[a-z]{2}\/[a-z-]+\/?$|shotgun\.live\/(?:[a-z]{2}\/)?(venues|cities|organizers|organisateurs)\/|infoconcert\.com\/(salle|artiste|ville)\/|xceed\.me\/[a-z]{2}\/[a-z-]+\/(events|venue|club)\/?$/i;
+const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u);
+const boutonBillets = (s, t) => { const b = lienBillet(s.url) ? s.url : (s.offres || []).map((o) => o.url).find(lienBillet); return (b
+  ? `<a class="bouton" href="${esc(b)}" target="_blank" rel="noopener">${esc(t.billets)}</a>`
   : s.url || s.instagram ? `<a class="bouton" href="${esc(s.url || `https://www.instagram.com/${s.instagram}/`)}" target="_blank" rel="noopener">${esc(t.infos || 'Infos')}</a>`
   // Pas de lien de billetterie connu : même bouton (un seul style sur tout le site, directeur 13/11), « Infos » si l'entrée est gratuite.
-  : `<a class="bouton" href="https://www.google.com/search?q=${encodeURIComponent(`${s.nom} ${s.lieu}`.trim())}" target="_blank" rel="noopener nofollow">${esc(t.trouverBillets || t.billets)}</a>`);
+  : `<a class="bouton" href="https://www.google.com/search?q=${encodeURIComponent(`${s.nom} ${s.lieu}`.trim())}" target="_blank" rel="noopener nofollow">${esc(t.trouverBillets || t.billets)}</a>`); };
 
 function jsonEvent(s, lang) {
   const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix }] : [];
@@ -1983,7 +2000,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // Lieu, adresse et ville sans répétition (23/11/2026 : « Nice, Nice », « 40 Rue Droite, 40 Rue Droite », « 06000 Nice, France Nice »).
   const lieu = (() => { const parts = [];
     for (const x of [s.lieu, String(s.adresse || '').replace(/,?\s*France\s*$/i, ''), s.ville].map((x) => String(x || '').trim()).filter(Boolean))
-      for (const y0 of x.split(/\s*,\s*/)) { const y = y0.replace(/\bFrance\b/gi, '').replace(/\s{2,}/g, ' ').trim(); const k = sa(y); if (k && !parts.some((p) => sa(p).includes(k))) parts.push(y); }
+      for (const y0 of x.split(/\s*,\s*/)) { const y = y0.replace(/\bFrance\b/gi, '').replace(/\s{2,}/g, ' ').trim().replace(/^(.{3,}?)\s+\1$/u, '$1').replace(/(\d{5}\s+)?(\p{Lu}[\p{L}'-]+)\s+\2$/u, '$1$2'); /* 03/12/2026 : « 06000 Nice Nice », « 13006 Marseille 13006 Marseille » */ const k = sa(y); if (k && !parts.some((p) => sa(p).includes(k))) parts.push(y); }
     return parts.join(', '); })();
   // La même ville d'abord (puis le reste de la région), pour que les suggestions soient utiles.
   const villeDabord = (l) => [...l.filter((x) => x.filtreVille === s.filtreVille), ...l.filter((x) => x.filtreVille !== s.filtreVille)];

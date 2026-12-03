@@ -1192,7 +1192,8 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     for (const e of rebours) {
       const r = Date.parse(e.dataset.debut) - t0;
       const bloc = e.closest('.rebours-bloc, .demande');
-      if (r <= 0) { e.textContent = t0 - Date.parse(e.dataset.debut) < 6 * 3600e3 ? (T.cestParti || '') : ''; if (bloc && !e.textContent) bloc.hidden = true; continue; }
+      // 03/12/2026 (contrôle terrain) : « LA SOIRÉE COMMENCE DANS C'est parti ! » : une fois commencée, le titre « commence dans » se cache.
+      if (r <= 0) { e.textContent = t0 - Date.parse(e.dataset.debut) < 6 * 3600e3 ? (T.cestParti || '') : ''; if (bloc && !e.textContent) bloc.hidden = true; const titre = bloc?.querySelector('.pied-titre'); if (titre) titre.hidden = true; continue; }
       if (!e.dataset.long && r > 7 * 864e5) { if (bloc?.classList.contains('demande')) e.textContent = ''; continue; }
       const j = Math.floor(r / 864e5), h = Math.floor(r / 3600e3) % 24, m = Math.floor(r / 60e3) % 60, sec = Math.floor(r / 1000) % 60;
       e.textContent = e.dataset.long
