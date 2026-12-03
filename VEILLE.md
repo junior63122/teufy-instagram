@@ -4,6 +4,24 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 03/12/2026 : veille quotidienne
+- **Relevé technique** du 03/12 à 5 h 04 UTC, réussi. Pour la première fois depuis le 28/11, l'horaire est tenu à l'heure.
+  - API Instagram en v26.0 (Meta est en v27.0 ; la v21.0 de secours reste valable jusqu'au 21/01/2027).
+  - Modèles Groq et Gemini utilisés : tous ouverts.
+  - Actions GitHub et Node : rien en fin de vie.
+- **Annonces officielles** : rien de nouveau depuis fin octobre au changelog Instagram, ni dans les dépréciations Groq, ni au
+  changelog Gemini. Rien à adapter.
+- **npm du studio** : inchangé. Les failles sont `cross-spawn` (critique sous Windows seulement, correctif du 29/11, à
+  reprendre le 13/12) et `terser` (moyenne, correctif du 20/11, à reprendre le 04/12).
+- **Sources** : 10 sans soirée lue (Shotgun 429, Allevents, Xceed Cannes et Monaco, Bizouk). Sur la Côte, l'API
+  Eventbrite et la recherche web alimentent toujours l'agenda.
+- **Soirées des 7 prochains jours** : 58 (Nice 25, Toulon 8, Cannes 6…). Manquent : 12 heures, 24 prix, 11 affiches,
+  5 billetteries.
+  - Parmi les soirées sans affiche : La Grande Nuit du Disco, Mamacita, Switch Dimension avec Ranyo, PLK au Palais Nikaïa.
+  - Rien n'est inventé : les affiches viennent des billetteries et des organisateurs quand elles y sont publiées.
+- **Contrôle terrain du 02/12 terminé** (audits/terrain-2026-12-02.md, version 1.20.09).
+- **Drive** : aucune nouvelle vidéo dans le dossier des vidéos depuis le 01/12. La sauvegarde est à jour.
+
 ## 02/12/2026 : veille quotidienne
 - **Relevé technique** du 01/12 à 23 h 56 UTC (réussi). API Instagram v26.0 (Meta en v27.0). Aucune nouvelle annonce
   trouvée chez Meta, Groq ou Google.
