@@ -1918,7 +1918,7 @@
       "venue": "La Chapa",
       "city": "Nice",
       "address": "",
-      "url": "",
+      "url": "https://www.instagram.com/p/DgfrwN_oLsy/",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
       "price": 30,
       "tags": [
@@ -1947,10 +1947,12 @@
       "offres": [],
       "sources_sites": [
         "eventbrite.fr",
-        "AllEvents"
+        "AllEvents",
+        "instagram.com"
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "via_veille": true
     },
     {
       "source": "web",
