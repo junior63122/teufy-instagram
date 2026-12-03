@@ -7,6 +7,96 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "provence-alpes-cotedazur.com",
+      "name": "Dakeez (+ Première Partie)",
+      "start": "2026-12-05T19:00:00.000Z",
+      "venue": "Frigo 16 (Le 109)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565509/mediaflows/legacy%20import%20folder/n_dakeez_720x405.jpg",
+      "price": 15,
+      "tags": [
+        "rnb",
+        "trapsoul",
+        "hip-hop",
+        "rap",
+        "RnB",
+        "Trapsoul",
+        "Hip-Hop",
+        "R&B",
+        "Rap Français",
+        "Rap",
+        "hip hop",
+        "rap francais",
+        "Reggaeton",
+        "Baile Funk",
+        "Urban Club",
+        "reggaeton",
+        "baile funk",
+        "shatta",
+        "Rap français",
+        "Trap",
+        "Urban Pop",
+        "Dembow",
+        "Shatta",
+        "r&b",
+        "urban club",
+        "Hip Hop",
+        "R&B francophone",
+        "Dancehall",
+        "Zouk",
+        "Rumba",
+        "afro‑house",
+        "house",
+        "R’n’B",
+        "soul",
+        "reggae",
+        "afrobeats",
+        "electro"
+      ],
+      "description": "Dakeez lance sa nouvelle release dans une ambiance Afro‑house à Frigo 16. Le DJ, reconnu pour ses mixes dynamiques, promet une soirée lounge avec des beats afro‑house et des touches R’n’B. Le club LE 109 offre une atmosphère chaleureuse et un bar inclus. Le prix d’entrée est de 23,50 €, et la soirée se déroule de 20 h à 02 h 30. Idéal pour les amateurs de rythmes latinos et de house.",
+      "public_cible": 0.92,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Artiste R&B en pleine ascension après deux dates parisiennes complètes.",
+      "accroche": "Le show R&B et trapsoul ultra chaud de Dakeez débarque à Nice au Frigo 16.",
+      "instagram": [
+        "dakeezoff",
+        "pandaevents06",
+        "le109_nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html",
+          "prix": 23.5
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/dakeez-premiere-partie-frigo-16",
+          "prix": 15
+        },
+        {
+          "plateforme": "my.weezevent.com",
+          "url": "https://my.weezevent.com/dakeez-premiere-partie-frigo-16",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "provence-alpes-cotedazur.com",
+        "le109.nice.fr",
+        "Panda Events",
+        "InfoConcert",
+        "shotgun.live",
+        "Instagram"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram - reffestival",
       "name": "REF SESSION #18 – Acid Pauli",
       "start": "2026-12-04T19:00:00.000Z",
@@ -107,7 +197,7 @@
       "via_veille": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/ref-session-18-acid-pauli-frigo-16"
+      "lien_verifie": "https://www.instagram.com/reel/DgdJ77AokZE/"
     },
     {
       "source": "web",
@@ -1158,99 +1248,6 @@
     },
     {
       "source": "web",
-      "source_site": "provence-alpes-cotedazur.com",
-      "name": "Dakeez (+ Première Partie)",
-      "start": "2026-12-05T19:00:00.000Z",
-      "venue": "Frigo 16 (Le 109)",
-      "city": "Nice",
-      "address": "",
-      "url": "https://le109.nice.fr/evenement/dakeez-05-12-2026",
-      "image": "https://assets.tmassets.fr/image/upload/v1781565509/mediaflows/legacy%20import%20folder/n_dakeez_720x405.jpg",
-      "price": 15,
-      "tags": [
-        "rnb",
-        "trapsoul",
-        "hip-hop",
-        "rap",
-        "RnB",
-        "Trapsoul",
-        "Hip-Hop",
-        "R&B",
-        "Rap Français",
-        "Rap",
-        "hip hop",
-        "rap francais",
-        "Reggaeton",
-        "Baile Funk",
-        "Urban Club",
-        "reggaeton",
-        "baile funk",
-        "shatta",
-        "Rap français",
-        "Trap",
-        "Urban Pop",
-        "Dembow",
-        "Shatta",
-        "r&b",
-        "urban club",
-        "Hip Hop",
-        "R&B francophone",
-        "Dancehall",
-        "Zouk",
-        "Rumba",
-        "afro‑house",
-        "house",
-        "R’n’B",
-        "soul",
-        "reggae",
-        "afrobeats"
-      ],
-      "description": "Dakeez lance sa nouvelle release dans une ambiance Afro‑house à Frigo 16. Le DJ, reconnu pour ses mixes dynamiques, promet une soirée lounge avec des beats afro‑house et des touches R’n’B. Le club LE 109 offre une atmosphère chaleureuse et un bar inclus. Le prix d’entrée est de 23,50 €, et la soirée se déroule de 20 h à 02 h 30. Idéal pour les amateurs de rythmes latinos et de house.",
-      "public_cible": 0.92,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Artiste R&B en pleine ascension après deux dates parisiennes complètes.",
-      "accroche": "Le show R&B et trapsoul ultra chaud de Dakeez débarque à Nice au Frigo 16.",
-      "instagram": [
-        "dakeezoff",
-        "pandaevents06",
-        "le109_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/evenement/dakeez-05-12-2026",
-          "prix": null
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html",
-          "prix": 23.5
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/dakeez-premiere-partie-frigo-16",
-          "prix": 15
-        },
-        {
-          "plateforme": "my.weezevent.com",
-          "url": "https://my.weezevent.com/dakeez-premiere-partie-frigo-16",
-          "prix": 15
-        }
-      ],
-      "sources_sites": [
-        "provence-alpes-cotedazur.com",
-        "le109.nice.fr",
-        "Panda Events",
-        "InfoConcert",
-        "shotgun.live"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true
-    },
-    {
-      "source": "web",
       "source_site": "songkick",
       "name": "Amapiano & DJ Phaphane",
       "start": "2027-01-13T21:00:00.000Z",
@@ -1352,7 +1349,8 @@
         "the-place-to-be.fr"
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes"
     },
     {
       "source": "web",
@@ -1891,7 +1889,7 @@
       "venue": "La Chapa",
       "city": "Nice",
       "address": "",
-      "url": "https://allevents.in/nice/nice-new-years-eve-2026-2027-%E2%80%94-guaranteed-vip-club-entry-and-5-free-shots/10000193821549447",
+      "url": "",
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
       "price": 30,
       "tags": [
@@ -1917,13 +1915,7 @@
         "lachapa",
         "lachapanice"
       ],
-      "offres": [
-        {
-          "plateforme": "allevents.in",
-          "url": "https://allevents.in/nice/nice-new-years-eve-2026-2027-%E2%80%94-guaranteed-vip-club-entry-and-5-free-shots/10000193821549447",
-          "prix": 50
-        }
-      ],
+      "offres": [],
       "sources_sites": [
         "eventbrite.fr",
         "AllEvents"
@@ -2825,7 +2817,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/tiwayo-betsy-rose-billet/idmanif/670861/idtier/43209120"
     },
     {
       "source": "web",
@@ -3555,7 +3548,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407"
     },
     {
       "source": "web",
@@ -4753,7 +4747,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.infoconcert.com/concerts/concert-harfaang-luzula-code-150-venin-carmin-cannes-1972419"
     },
     {
       "source": "web",
@@ -4960,7 +4955,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://nouvelle-vague.com/live/kevin-saura-group-en-concert-a-nice/"
     },
     {
       "source": "web",
@@ -4993,7 +4989,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/Df7kPhpgDQb/"
     },
     {
       "source": "web",
@@ -5026,7 +5023,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/"
     },
     {
       "source": "web",
@@ -5056,7 +5054,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/"
     },
     {
       "source": "web",
@@ -5080,7 +5079,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/reel/DgIcITAtZPB/"
     },
     {
       "source": "web",
@@ -5108,7 +5108,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgIe44COVrW/"
     },
     {
       "source": "web",
@@ -5142,7 +5143,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://palaisnikaia.com/boite/Glorious"
     },
     {
       "source": "web",
@@ -5176,7 +5178,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://palaisnikaia.com/boite/ChristopheMaé"
     },
     {
       "source": "web",
@@ -5200,7 +5203,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/reel/DgLBUwYo8QN/"
     },
     {
       "source": "web",
@@ -5227,7 +5231,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/reel/DgLBUwYo8QN/"
     },
     {
       "source": "web",
@@ -5255,7 +5260,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgLCI7PiKMJ/"
     },
     {
       "source": "web",
@@ -5291,7 +5297,8 @@
         }
       ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgNnPcdiHyW/"
     },
     {
       "source": "web",
@@ -5315,7 +5322,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.nikaia.fr"
     },
     {
       "source": "web",
@@ -5344,7 +5352,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgPa8RUI01Q/"
     },
     {
       "source": "web",
@@ -5369,7 +5378,8 @@
       ],
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgP1BXCBtKJ/"
     },
     {
       "source": "web",
@@ -5390,30 +5400,8 @@
       "accroche": "Concert de Florent Pagny le 7 décembre à Nice – places à gagner via le concours.",
       "instagram": [
         "palaisnikaia"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Soirée techno Prizmeconcept",
-      "start": "2026-12-02T21:00:00.000Z",
-      "venue": "Frigo16, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgR9N-WgEfc/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/934600800_18036361097913950_2172118911102683056_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KV9v1BcvMEoQ7kNvwGP4yYO&_nc_oc=AdrZrcDF4tj8-SsxoNbhJXo7OYLFFalT8lGVkb6LNY-IujZVWpOZa8t1Ke7dUnOo7t4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5YDIwM6ysAnoVoe9pv_feQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWWaeKDX5uolxX_Na-C6Co6XId08S1YAfhHUlQNuR9Y_g&oe=6B11B836",
-      "price": null,
-      "tags": [
-        "Techno"
       ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Nuit techno sold out au Frigo16, accès uniquement aux détenteurs de billets.",
-      "instagram": [
-        "prizmeconcept"
-      ]
+      "lien_verifie": "https://www.nikaia.fr/"
     },
     {
       "source": "web",
@@ -5434,7 +5422,8 @@
       "accroche": "Ballet « Cassenoisette » à Nice le 8 décembre 2026.",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgSy_gylIIG/"
     },
     {
       "source": "web",
@@ -5455,7 +5444,8 @@
       "accroche": "SDM en concert le 19 mars 2027 au Palais Nikaïa.",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "lien_verifie": "https://www.nikaia.fr"
     },
     {
       "source": "web",
@@ -5480,7 +5470,8 @@
       "accroche": "Concert de Noël avec Vanina & Friends et The Golden Voices Stars le 12 déc. à Cannes.",
       "instagram": [
         "vanina_aronica"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgSw4mLIII0/"
     },
     {
       "source": "web",
@@ -5512,7 +5503,8 @@
           "url": "https://shotgun.live/event/antre-okilebo",
           "prix": 10
         }
-      ]
+      ],
+      "lien_verifie": "https://shotgun.live/event/antre-okilebo"
     },
     {
       "source": "web",
@@ -5548,7 +5540,8 @@
           "url": "https://shotgun.fr/lantre",
           "prix": 10
         }
-      ]
+      ],
+      "lien_verifie": "https://shotgun.live/event/antre-knet"
     },
     {
       "source": "web",
@@ -5579,7 +5572,8 @@
           "url": "https://shotgun.fr/lantre",
           "prix": 10
         }
-      ]
+      ],
+      "lien_verifie": "https://shotgun.fr/lantre"
     },
     {
       "source": "web",
@@ -5604,7 +5598,8 @@
       "accroche": "KeBlack revient au NAYA Cannes pour un showcase exceptionnel le 4 déc.",
       "instagram": [
         "cdr_cannes"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgXx6QSNobF/"
     },
     {
       "source": "web",
@@ -5628,7 +5623,8 @@
       "accroche": "Soirée stand‑up avec 5 humoristes au Dix‑Huit le 16 déc.",
       "instagram": [
         "ledixhuit_nice"
-      ]
+      ],
+      "lien_verifie": "https://directoprod.com"
     },
     {
       "source": "web",
@@ -5652,28 +5648,8 @@
       "accroche": "Admiral T en showcase au BÔBAR le 4 décembre à Nice.",
       "instagram": [
         "sowetolesprit"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Bouteille de planteur + Premier League",
-      "start": "2026-12-02T19:30:00.000Z",
-      "venue": "La Cale Sèche",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgahSDtIT20/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940697695_18474079726186229_3001206802994589784_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YljFN1gnufgQ7kNvwERe9Vo&_nc_oc=Adp5ozauFKXFIzBuW5RgS-LZkleMvBvsRxH5ROKlz7BRd-mvbhb6KzdhCZ2e5NEDrEU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jULMSlemS3BY8tlKDhwNiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWYwfxvcfQnv8qxCawpZNS0exVkVkk4xiD5UQ17lPBjAA&oe=6B15ED61",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Bouteille de planteur à 15€ + Premier League à 20h30",
-      "instagram": [
-        "lacalesechetoulon"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/reel/DgaS6MbIPbp/"
     },
     {
       "source": "web",
@@ -5694,7 +5670,8 @@
       "accroche": "Tottenham / Fulham à 21h",
       "instagram": [
         "lacalesechetoulon"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgahSDtIT20/"
     },
     {
       "source": "web",
@@ -5715,7 +5692,8 @@
       "accroche": "Soirée Spritz : Aperol, Campari, Hugo & Sarti Rosa",
       "instagram": [
         "lacalesechetoulon"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgahSDtIT20/"
     },
     {
       "source": "web",
@@ -5736,7 +5714,8 @@
       "accroche": "Tournoi de fléchettes + Brentford / Manchester City à 21h",
       "instagram": [
         "lacalesechetoulon"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgahSDtIT20/"
     },
     {
       "source": "web",
@@ -5757,7 +5736,8 @@
       "accroche": "Tottenham / Arsenal à 17h30, puis Blindtest juste après",
       "instagram": [
         "lacalesechetoulon"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgahSDtIT20/"
     },
     {
       "source": "web",
@@ -5781,7 +5761,8 @@
       "accroche": "Kosma Nice, 4 déc., soirée 80’s‑2000’s de minuit à 5 h.",
       "instagram": [
         "kosma.liveclub"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/reel/DgaERdhBemd/"
     },
     {
       "source": "web",
@@ -5805,7 +5786,8 @@
       "accroche": "COCLUB le 5 décembre 2026 au Frigo 16",
       "instagram": [
         "pandaevents06"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgZ3v-VgNYj/"
     },
     {
       "source": "web",
@@ -5828,7 +5810,8 @@
       "accroche": "Pony Pony Run Run au Stockfish le 10 décembre 2026",
       "instagram": [
         "pandaevents06"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgZ3v-VgNYj/"
     },
     {
       "source": "web",
@@ -5852,28 +5835,8 @@
       "accroche": "Brodinski, Tobhi & Friends le 11 décembre 2026 au Frigo 16",
       "instagram": [
         "pandaevents06"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Punch Pong Barracuda",
-      "start": "2026-12-02T19:00:00.000Z",
-      "venue": "9 Rue du Batéguier, Carré d’Or, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgdEKl3CtBw/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938433789_17965445556250848_4160457528370428800_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qd_kDfByEh8Q7kNvwE5sg0w&_nc_oc=AdoF-m8QgnAH18WQ-UxBQZY0vWOhjmc2pr0w8kbg6MhVcq95Ypzmomk7f0BTbDq14Vk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=oB1qgLMj67yY7anTUZwgeg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWzAituSA3m0xHf_bM9ZQr7r5JQdExvhLO-rYEwoKmFMA&oe=6B162B16",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Tournoi Punch Pong chaque mercredi avec happy hour",
-      "instagram": [
-        "barracuda.cannes"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgZ3v-VgNYj/"
     },
     {
       "source": "web",
@@ -5902,7 +5865,8 @@
         "bringue_party",
         "nemes.reims",
         "vampti_12"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/Dgc47GYCE48/"
     },
     {
       "source": "web",
@@ -5926,9 +5890,10 @@
       "accroche": "B2B inédit avec CAUCHEMARDA et un guest secret le 12 décembre.",
       "instagram": [
         "_lestocards_"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgdAW-MiIeb/"
     }
   ],
-  "maj_instagram": "2026-12-02T22:17:35.544Z",
-  "echec_web": "2026-12-02T19:26:24.024Z"
+  "maj_instagram": "2026-12-03T07:16:15.148Z",
+  "echec_web": "2026-12-03T07:16:15.148Z"
 }
