@@ -71,3 +71,15 @@ test('couvertures : coins de la grille Instagram libres (nombre de vues en bas, 
   assert.match(tsx, /bottom: 1920 - 1500/); // reels : texte au-dessus de y 1500
   assert.doesNotMatch(tsx, /droite=\{<MarqueReel/); // pastille RÉEL hors du coin de l'icône Instagram
 });
+
+// 03/12/2026 (capture de la grille par le directeur) : « terrasse » puis « terrasse-2 » (même scène) à 7 cases ; même photo et
+// même mise pour deux « À réserver » consécutifs.
+test('grille : une variante compte comme sa photo d\'origine, fenêtre de 4 rangées', async () => {
+  const { choisirPhoto, FENETRE, famille, choisirMise } = await import('../src/photos.mjs');
+  assert.ok(FENETRE >= 12);
+  assert.equal(famille('terrasse-2'), 'terrasse');
+  const banque = ['terrasse', 'terrasse-2', 'rire', 'dj'];
+  assert.equal(choisirPhoto(['terrasse'], ['terrasse', 'dj'], banque), 'rire');
+  assert.equal(choisirMise(['haut'], ['bas', 'haut', 'centre'], 'centre'), 'bas');
+  assert.notEqual(choisirMise([], ['bas', 'haut', 'centre'], 'bas'), 'bas');
+});

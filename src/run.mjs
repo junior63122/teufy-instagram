@@ -51,6 +51,7 @@ const hist = existsSync(HIST_FILE) ? JSON.parse(await readFile(HIST_FILE, 'utf8'
 let PHOTO_COUV = null; // photo de couverture choisie pour la publication en cours (src/photos.mjs)
 let COUV_SECOURS = false; // couverture de reel tombée en secours (image de la vidéo) : signalée par l'auto-contrôle
 let MISE_COUV; // mise en page de la couverture de la publication en cours (null = à choisir ; undefined = hors publication)
+let ID_COUV = null; // créneau de la publication en cours : sa mise précédente est évitée (03/12/2026)
 const AMORCE_PHOTOS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', 'photos-grille.json'), 'utf8')).amorce || []; } catch { return []; } })();
 const usedHere = new Set(); // débats / bons plans déjà pris dans ce lancement (aperçu du mois)
 const MODEL = buildModel();
@@ -455,7 +456,7 @@ async function prepareSecours(j, id, erreur) {
 }
 
 async function prepare(slot, now, id) {
-  PHOTO_COUV = null; MISE_COUV = null; COUV_SECOURS = false;
+  PHOTO_COUV = null; MISE_COUV = null; COUV_SECOURS = false; ID_COUV = id;
   const { renderPages, carouselPages, reelPages, debatPage, bonPlanManuelPage, afficheProgramme } = await import('./render.mjs');
   const { photoSource } = await import('./photos.mjs');
   const dir = path.join(MEDIA_DIR, id);
@@ -635,9 +636,13 @@ async function prepare(slot, now, id) {
       need(list, 2);
       const chosen = chrono(lesBonnes(list));
       const reserve = variante === 'a-reserver';
+      // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
+      const dernierTitre = [...hist].reverse().find((h) => h.id === id && h.titre)?.titre;
+      const titresBP = reserve ? ['À réserver avant le [sold out]', 'Les grosses dates à [réserver]', 'Prends ta place [maintenant]', 'Les dates à [bloquer]'] : [`Sortir à moins de [${R.petit_prix_max} €]`];
+      const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
-        titreFlash: reserve ? 'À réserver avant le [sold out]' : `Sortir à moins de [${R.petit_prix_max} €]`, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
-      pub = { images: files, legende: captionBonPlan({ variante, events: chosen, ...win, ch, r }), soirees: chosen, coherence: coh };
+        titreFlash: titreBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
+      pub = { images: files, legende: captionBonPlan({ variante, events: chosen, ...win, ch, r }), titre: titreBP.replace(/[[\]]/g, ''), soirees: chosen, coherence: coh };
     }
   } else if (slot.type === 'incontournables') {
     // « Édition Tekno » (chaque jeudi) : soirées techno UNDERGROUND des 7 prochains jours, jamais de house.
@@ -1137,7 +1142,7 @@ function photoCouv(preferees) { PHOTO_COUV = choisirPhoto(preferees, photosRecen
 
 // Mise en page de la couverture : choisie une fois par publication (toutes les images d'un même post gardent la même),
 // celle qui n'a pas servi depuis le plus longtemps dans la grille (src/photos.mjs).
-function miseCouv() { if (MISE_COUV === null) MISE_COUV = choisirMise(misesRecentes([...AMORCE_PHOTOS, ...hist])); return MISE_COUV || 'bas'; }
+function miseCouv() { if (MISE_COUV === null) MISE_COUV = choisirMise(misesRecentes([...AMORCE_PHOTOS, ...hist]), undefined, [...hist].reverse().find((h) => h.id === ID_COUV && h.mise)?.mise); return MISE_COUV || 'bas'; }
 
 // Couverture de reel : gabarit de la DA (bouton lecture, mise en page qui tourne), deux essais ; l'image de la vidéo
 // seulement en dernier recours, et alors signalée (::error:: dans le journal + auto-contrôle du jour).

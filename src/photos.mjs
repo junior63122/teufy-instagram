@@ -90,7 +90,11 @@ const BANQUE_DE_BASE = ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'la
 // 23/11/2026 (directeur : « tout se ressemble ») : la banque grandit chaque jour (variantes « danse-2 », « foule-3 »… générées par
 // le robot dans le style de la DA, src/run.mjs enrichirDA) ; elle est lue sur le disque.
 export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public', 'decors', 'da'); const l = readdirSync(d).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')); return [...new Set([...BANQUE_DE_BASE.filter((x) => l.includes(x)), ...l])]; } catch { return BANQUE_DE_BASE; } })();
-export const FENETRE = 9;
+// 03/12/2026 (directeur, capture de la grille : « t'étais pas censé faire un beau flux ? ») : la même photo des deux garçons
+// au cocktail revenait à 7 cases (« terrasse » puis « terrasse-2 », variante générée de la même scène). Une variante compte
+// maintenant comme sa photo d'origine (famille), et la fenêtre couvre 4 rangées (ce qu'on voit d'un coup sur un téléphone).
+export const FENETRE = 12;
+export const famille = (p) => String(p).replace(/-\d+$/, '');
 // Photos des dernières couvertures de la grille, la plus récente d'abord (historique.json : champ `photo`).
 export function photosRecentes(historique, n = FENETRE) {
   return historique.filter((h) => h.photo && !h.hors_grille).slice(-n).reverse().map((h) => h.photo);
@@ -100,7 +104,8 @@ export function choisirPhoto(preferees, recentes, banque = BANQUE) {
   // Chaque thème préféré compte avec toutes ses variantes (« danse », « danse-2 »…), la moins vue en premier.
   const variantes = (p) => banque.filter((b) => b === p || b.startsWith(`${p}-`)).sort((a, b) => (recentes.indexOf(a) < 0 ? -1 : recentes.indexOf(a)) - (recentes.indexOf(b) < 0 ? -1 : recentes.indexOf(b)));
   const ordre = [...new Set([...preferees.flatMap((p) => { const v = variantes(p); return v.length ? v : [p]; }), ...banque])];
-  const libre = ordre.find((x) => !recentes.includes(x));
+  const familles = new Set(recentes.map(famille));
+  const libre = ordre.find((x) => !familles.has(famille(x))) || ordre.find((x) => !recentes.includes(x));
   if (libre) return libre;
   return [...ordre].sort((a, b) => recentes.indexOf(b) - recentes.indexOf(a))[0];
 }
@@ -113,7 +118,10 @@ export const MISE_FENETRE = 3;
 export function misesRecentes(historique, n = 12) {
   return historique.filter((h) => (h.photo || h.mise) && !h.hors_grille).slice(-n).reverse().map((h) => h.mise || 'bas');
 }
-export function choisirMise(recentes, mises = MISES) {
+// `eviter` : mise de la dernière publication du même créneau (03/12/2026 : « À réserver avant le sold out » sorti deux mardis de
+// suite avec la même photo ET la même mise en page : deux cases identiques dans la grille).
+export function choisirMise(recentes, mises = MISES, eviter = null) {
   const age = (m) => { const i = recentes.indexOf(m); return i < 0 ? Infinity : i; };
-  return [...mises].sort((a, b) => age(b) - age(a) || mises.indexOf(a) - mises.indexOf(b))[0];
+  const l = mises.filter((m) => m !== eviter);
+  return [...(l.length ? l : mises)].sort((a, b) => age(b) - age(a) || mises.indexOf(a) - mises.indexOf(b))[0];
 }

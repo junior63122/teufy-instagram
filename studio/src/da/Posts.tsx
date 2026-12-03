@@ -14,7 +14,9 @@ import type {Soiree} from '../posts/Affiches';
 export type Mise = 'bas' | 'haut' | 'cadre' | 'bandeau' | 'centre';
 // Grille du profil Instagram (relevé sur capture du 20/11/2026) : vignettes en 3:4, nombre de vues en bas à gauche (≈ 10 % de
 // la hauteur), icône (carrousel, réel) en haut à droite (≈ 14 %). Rien d'important dans ces deux coins.
-const BAS_GRILLE = 150;
+// 03/12/2026 (capture du directeur) : 150 px ne suffisaient pas, la date passait sous le nombre de vues (icône + chiffres jusqu'à
+// ≈ 175 px du bas sur 1350) : 210 px libres.
+const BAS_GRILLE = 210;
 
 /** Couverture générique (carrousel, débat, bon plan, actu, couverture de reel). */
 export const Couverture: React.FC<{photo?: string; position?: string; rubrique: string; titre: string; sous?: string; fond?: 'photo' | 'creme' | 'nuit'; grand?: string; vignettes?: string[]; glisse?: boolean; options?: string[]; mise?: Mise}> = ({photo, position, rubrique, titre, sous, fond = 'photo', grand, vignettes, glisse, options, mise = 'bas'}) => {
@@ -203,11 +205,12 @@ export const PostFlashDA: React.FC<{f: FlashDA; photo?: string}> = ({f, photo}) 
         </div>
       </div>
       {f.image ? (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 280, height: 480, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-          <Img data-verif="image" src={staticFile(f.image)} style={{maxWidth: 860, maxHeight: 470, minHeight: 430, borderRadius: 14, boxShadow: '0 30px 80px rgba(0,0,0,.6)', transform: 'rotate(-2deg)'}} />
+        <div style={{position: 'absolute', left: 0, right: 0, top: 270, height: 420, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <Img data-verif="image" src={staticFile(f.image)} style={{maxWidth: 860, maxHeight: 410, minHeight: 380, borderRadius: 14, boxShadow: '0 30px 80px rgba(0,0,0,.6)', transform: 'rotate(-2deg)'}} />
         </div>
       ) : null}
-      <div style={{position: 'absolute', left: 56, right: 56, bottom: 64}}>
+      {/* 03/12/2026 : la source passait sous le nombre de vues de la grille (bottom 64) */}
+      <div style={{position: 'absolute', left: 56, right: 56, bottom: BAS_GRILLE}}>
         <Etiquette style={{marginBottom: 24}} fond={ALERTE} couleur={C.creme}>{f.surtitre}</Etiquette>
         <Titre taille={f.titre.length > 45 ? 92 : 112}>{f.titre}</Titre>
         {f.sous_titre ? <Ajuste max={38} lignes={2} interligne={1.25} style={{fontFamily: B, fontWeight: 600, color: C.creme, marginTop: 20}}>{f.sous_titre}</Ajuste> : null}
