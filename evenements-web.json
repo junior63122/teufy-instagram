@@ -93,7 +93,8 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "via_veille": true
+      "via_veille": true,
+      "lien_verifie": "https://www.infoconcert.com/artiste/dakeez-206777/concerts.html"
     },
     {
       "source": "web",
@@ -5918,9 +5919,10 @@
       "accroche": "Soirée Latino avec DJ Kenzo",
       "instagram": [
         "bulldogpompeipub"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgemJnUIG18/"
     }
   ],
-  "maj_instagram": "2026-12-03T09:17:22.761Z",
-  "echec_web": "2026-12-03T07:16:15.148Z"
+  "maj_instagram": "2026-12-03T16:13:16.554Z",
+  "echec_web": "2026-12-03T16:13:16.554Z"
 }
