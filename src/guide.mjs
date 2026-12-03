@@ -25,6 +25,10 @@ export function ouvertApresBoite(horaires, categorie = '') {
 const fermeTard = (horaires) => Math.max(0, ...(lireHoraires(horaires)?.plages || []).filter((p) => p.a <= p.de).map((p) => +p.a.slice(0, 2)));
 
 /** Adresses par thème et par ville, à partir des données du site. */
+// Noms et lieux tels que la billetterie les écrit (03/12/2026 : « K-NET – AFTER @ L'Antre – 22 bis rue Benoît Bunico – 06300
+// Vieux-Nice » publié tel quel, quatre fois) : le mot « after » est déjà dans l'étiquette, l'adresse complète est sur le site.
+export const nomAfter = (n = '') => String(n).replace(/\s*@.*$/, '').replace(/\s*\(after\)/gi, '').replace(/\s*[–-]\s*after(\s*party)?\s*$/i, '').trim() || String(n);
+export const lieuCourt = (v = '') => String(v || '').replace(/\s+[–-]\s+\d.*$/, '').trim();
 export function adressesGuide({ now = new Date(), tard = lire('contenus/nuit-tardive.json', { lieux: [] }).lieux || [], lieux = lire('contenus/lieux-nuit.json', { lieux: [] }).lieux || [], soirees = lire('evenements-web.json', {}).evenements || [] } = {}) {
   const out = { manger: {}, after: {} };
   const ajoute = (theme, ville, x) => { if (!ville) return; const v = VILLES.find((n) => sa(n) === sa(ville)) || ville; const l = (out[theme][v] ||= []); if (!l.some((y) => sa(y.nom) === sa(x.nom))) l.push(x); };
@@ -41,7 +45,7 @@ export function adressesGuide({ now = new Date(), tard = lire('contenus/nuit-tar
     const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(d));
     if ((h >= 4 && h < 8) || /\bafter\b|afterparty/i.test(e.name || '')) { // 9 h = brunch, pas un after
       const jour = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(d));
-      ajoute('after', e.city, { nom: e.name, lieu: e.venue || '', quoi: 'Soirée after', horaires: `${jour}, dès ${h} h`, source: e.url || '', quand: d });
+      ajoute('after', e.city, { nom: nomAfter(e.name), lieu: lieuCourt(e.venue), quoi: 'Soirée after', horaires: `${jour}, dès ${h} h`, source: e.url || '', quand: d });
     }
   }
   for (const v of Object.values(out.after)) v.sort((a, b) => (a.quand || Infinity) - (b.quand || Infinity));
