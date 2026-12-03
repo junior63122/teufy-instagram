@@ -834,7 +834,15 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     p.style.translate = '';
     const r = p.getBoundingClientRect(), W = document.documentElement.clientWidth;
     const dx = r.right > W - 12 ? W - 12 - r.right : r.left < 12 ? 12 - r.left : 0;
-    if (dx) p.style.translate = `${Math.round(dx)}px 0`;
+    // 03/12/2026 (contrôle terrain, tablette 768 px) : un menu resté ouvert (choix multiples) recouvrait le titre « Trier » de la
+    // ligne suivante : toucher « Trier » cochait « Tous les sons ». La liste descend sous les titres qu'elle recouvrirait.
+    const r2 = p.getBoundingClientRect(); let dy = 0;
+    for (const s of document.querySelectorAll('details.filtre>summary')) {
+      if (d.contains(s)) continue;
+      const q = s.getBoundingClientRect();
+      if (q.width && q.left < r2.right + dx && q.right > r2.left + dx && q.top < r2.bottom && q.bottom > r2.top) dy = Math.max(dy, q.bottom + 8 - r2.top);
+    }
+    if (dx || dy) p.style.translate = `${Math.round(dx)}px ${Math.round(dy)}px`;
   }, true);
   document.addEventListener('click', (e) => { if (feuille || e.target.closest('details.filtre')) return; document.querySelectorAll('details.filtre[open]').forEach((x) => x.removeAttribute('open')); });
   // Échap ferme le filtre ouvert et rend le focus à son titre (27/11/2026, audit d'accessibilité : le focus se perdait).
@@ -919,7 +927,10 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
       lu.push(k);
     }
     // « près de moi » tapé dans la recherche : on demande la position comme le bouton (avant : étiquette vide, rien ne se passait).
-    if (trouve.acces.has('pres') && !position) demanderPosition().then((ok) => { if (ok) { interpreter(); appliquer(); } });
+    // 03/12/2026 (contrôle terrain) : « techno près de moi » accepté affichait toute la Côte : le second passage relisait etat.q,
+    // déjà vidé par la recherche élargie. On le relance avec la phrase d'origine.
+    const qTape = etat.q;
+    if (trouve.acces.has('pres') && !position) demanderPosition().then((ok) => { if (ok) { etat.q = qTape; interpreter(); appliquer(); } });
     reste = reste.replace(/\stomorrow\s/, ' demain ');
     for (const [i, j] of JOURS_EN.entries()) reste = reste.replace(new RegExp(`\\s${j}\\s`), ` ${JOURS[i]} `);
     if (/\sdemain\s/.test(reste)) { quand = 'date'; date = jPlus(1); reste = reste.replace(/\sdemain\s/, ' '); lu.push('demain'); }
