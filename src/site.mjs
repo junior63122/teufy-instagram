@@ -999,7 +999,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   }
   for (const [dossier, html] of pages) {
     await mkdir(path.join(ROOT, dossier), { recursive: true });
-    await writeFile(path.join(ROOT, dossier, 'index.html'), html);
+    // 03/12/2026 (contrôle terrain) : en arabe (droite à gauche), « → » pointait vers l'arrière (« › » est retourné tout seul).
+    await writeFile(path.join(ROOT, dossier, 'index.html'), dossier.startsWith('ar/') ? html.replace(/→/g, '←') : html);
   }
   await writeFile(path.join(ROOT, '404.html'), page404(TXT.fr));
   await ics([...soirees, ...soireesOccitanie, ...soireesFrance.filter((x) => !soirees.some((s) => s.id === x.id))], compte); // pages France aussi (bouton « Ajouter au calendrier »)

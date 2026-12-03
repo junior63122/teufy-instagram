@@ -383,7 +383,7 @@ a.puce:hover{background:var(--corail);color:var(--nuit)}
 .article h2{font-size:30px;margin-top:18px}
 .article p{font-size:18px;line-height:1.65;opacity:.92}
 .article .chapo{font-size:21px;font-weight:600;opacity:1}
-.article .source{font-size:15px;opacity:.75}
+.article .source{font-size:15px;opacity:.9} /* 03/12/2026 : contraste ≥ 4,5:1 */
 .article a{color:var(--corail)}
 
 /* pied de page */
@@ -465,7 +465,7 @@ html.bloque body{position:fixed;left:0;right:0;width:100%}
 .code-ligne b{font-family:var(--titre);font-size:34px;color:var(--corail);line-height:1}
 .code{font:inherit;font-weight:800;font-size:18px;letter-spacing:.06em;background:var(--creme);color:var(--nuit);border:0;border-radius:10px;padding:10px 14px;cursor:pointer}
 .code span{font-size:12px;letter-spacing:0;opacity:.7;margin-inline-start:6px}
-.code-promo .petit{font-size:14px;opacity:.8}
+.code-promo .petit{font-size:14px;opacity:.92} /* 03/12/2026 : contraste ≥ 4,5:1 */
 .code-promo a{color:var(--corail)}
 .vitrine-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:16px}
 .vitrine-item{display:flex;align-items:center;gap:12px;background:var(--nuit2);border:1px solid #ffffff1a;border-radius:16px;padding:10px 12px;text-decoration:none;transition:transform .25s var(--doux),border-color .25s}
@@ -1834,7 +1834,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 @media (max-width:760px){.avantage-carte .av-bandeau{max-height:none}}
 /* Affiche de remplacement : place réservée en bas pour la pastille ville (ne cache plus le titre) */
 .affiche.sans .vignette{padding-bottom:56px}
-.je-cherche .puce.zero{opacity:.38}
+.je-cherche .puce.zero{opacity:.62}
 .je-cherche .puce.zero.actif{opacity:1}
 /* Boutons-filtres lisibles partout (les heures de « Manger tard » étaient noir sur noir) */
 button.puce{color:var(--creme);background:var(--nuit2);border-color:#ffffff2a}
