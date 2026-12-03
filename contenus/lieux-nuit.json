@@ -1,1266 +1,22 @@
 {
- "maj": "2026-11-09T17:13:37.413Z",
+ "maj": "2026-12-03T10:14:49.432Z",
  "lieux": [
   {
-   "nom": "High Club",
+   "nom": "Jimmy’z",
    "type": "club",
-   "ville": "Nice",
-   "adresse": "45 Promenade des Anglais, 06000 Nice",
-   "instagram": "highclubnice",
-   "site": "https://highclub.com/",
-   "description": "Grand club de la Promenade des Anglais réunissant plusieurs salles, dont le Studio 47 (années 80 et disco).",
-   "soirees": [
-    "high-students-2026-12-04",
-    "les-copains-d-abord-2026-12-10",
-    "soiree-etudiante-high-club-2026-12-11",
-    "take-control-2026-12-12",
-    "more-than-dream-2026-12-18",
-    "new-year-fast-pass-high-club-2026-12-31"
-   ],
-   "prochaines": [
-    {
-     "id": "high-students-2026-12-04",
-     "nom": "HIGH STUDENTS"
-    },
-    {
-     "id": "les-copains-d-abord-2026-12-10",
-     "nom": "Les Copains d'Abord"
-    },
-    {
-     "id": "soiree-etudiante-high-club-2026-12-11",
-     "nom": "Soirée Étudiante High Club"
-    }
-   ],
-   "insta": {
-    "abonnes": 27184,
-    "likes": 906,
-    "commentaires": 1.3,
-    "posts21": 8
-   },
-   "slug": "high-club-nice",
-   "score": 1.0346153846153845,
-   "photo": "site/lieux/highclubnice-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · House · Pop",
-    "dress_code": "Selon les soirées : « casual » sur Xceed, tenue soignée conseillée (pas de tenue de sport ni short) selon les guides",
-    "horaires": "ven–sam 23h45–5h30",
-    "prix_verre": "",
-    "entree": "20–30 € selon les soirées (ex. Bal des Licornes, 10 nov. 2026)",
-    "age_min": "18 ans",
-    "sources": [
-     "https://www.privateaser.com/lieu/46520-high-club",
-     "https://www.technoairlines.com/club/high-club-nice",
-     "https://www.rexby.com/TheTravelBunny/ttd/large-nightclub-with-multiple-rooms-on-the-seafront",
-     "https://www.pagesjaunes.fr/pros/07987572",
-     "https://cotedazurfrance.fr/offres/le-bal-des-licornes-au-high-nice-fr-6865772/",
-     "https://sandbeds.com/clubs/high-club-nice/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [
-    [
-     "2026-12-04",
-     "minuit",
-     "high-students-2026-12-04",
-     "HIGH STUDENTS"
-    ],
-    [
-     "2026-12-10",
-     "minuit",
-     "les-copains-d-abord-2026-12-10",
-     "Les Copains d'Abord"
-    ],
-    [
-     "2026-12-11",
-     "minuit",
-     "soiree-etudiante-high-club-2026-12-11",
-     "Soirée Étudiante High Club"
-    ],
-    [
-     "2026-12-12",
-     "minuit",
-     "take-control-2026-12-12",
-     "Take Control"
-    ],
-    [
-     "2026-12-18",
-     "minuit",
-     "more-than-dream-2026-12-18",
-     "More Than Dream"
-    ],
-    [
-     "2026-12-31",
-     "minuit",
-     "new-year-fast-pass-high-club-2026-12-31",
-     "NEW YEAR FAST PASS HIGH CLUB"
-    ]
-   ],
-   "instagram_non_verifie": "highclubnice",
-   "lat": 43.6940025,
-   "lng": 7.2559561,
-   "stylesSoirees": [
-    "house",
-    "latino",
-    "commercial",
-    "rap"
-   ]
-  },
-  {
-   "nom": "Kwartz Club",
-   "type": "club",
-   "ville": "Nice",
-   "adresse": "2 Rue Bréa, 06300 Nice",
+   "ville": "Monaco – Monte‑Carlo",
+   "adresse": "26 avenue Princesse Grace (Sporting Monte‑Carlo)",
    "instagram": "",
-   "site": "https://kwartzclub.com/",
-   "description": "Club underground et intimiste dédié aux musiques électroniques pointues, techno minimale et dark-techno.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "kwartz-club-nice",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-10T15:30:56.666Z",
-    "styles": "Techno · House · Tech-House · Minimal",
-    "dress_code": "Tenue casual et libre, ambiance alternative underground.",
-    "horaires": "Ven–Sam · 0h–6h",
-    "prix_verre": "",
-    "entree": "10–15 €",
-    "age_min": "18 ans",
-    "sources": [
-     "https://ra.co/clubs/124041",
-     "https://ra.co/promoters/66185",
-     "https://shotgun.live/fr/venues/kwartz-club-beach",
-     "https://www.viberate.com/venue/kwartz-club-Gznrr/"
-    ]
-   },
-   "instagram_non_verifie": "kwartzclub"
-  },
-  {
-   "nom": "Wayne’s Bar",
-   "type": "pub",
-   "ville": "Nice",
-   "adresse": "15 Rue de la Préfecture, 06300 Nice",
-   "instagram": "waynes_bar",
-   "site": "https://waynespub.com/",
-   "description": "Pub du Vieux-Nice réputé pour ses concerts live de groupes rock et pop.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 9346,
-    "likes": 407,
-    "commentaires": 38.3,
-    "posts21": 4
-   },
-   "slug": "wayne-s-bar-nice",
-   "score": 0.9230769230769231,
-   "photo": "site/lieux/waynes_bar-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Rock · Pop · Concerts live tous les soirs (DJ ven–sam après 22h)",
-    "dress_code": "",
-    "horaires": "lun–dim 11h–2h",
-    "prix_verre": "pinte à partir de 4,50 € ; bière 25 cl 3,50 € en happy hour",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/46438-wayne-s-bar",
-     "https://www.schlouk-map.com/fr/places/waynes-bar",
-     "https://touchscreentravels.com/apps/nices-best/22073/waynes",
-     "https://www.pagesjaunes.fr/pros/07663308",
-     "https://tablejourney.com/france/nice/bars/wayne-s/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [],
-   "instagram_non_verifie": "waynes_bar",
-   "lat": 43.6967572,
-   "lng": 7.2746074,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Movida",
-   "type": "bar",
-   "ville": "Nice",
-   "adresse": "41 Quai des États-Unis, 06300 Nice",
-   "instagram": "",
-   "site": "https://movida-nice.com/",
-   "description": "Bar à tapas installé dans les bâtiments des Ponchettes, quai des États-Unis, avec balcon très prisé au coucher du soleil.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "movida-nice",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-12-03T09:18:30.523Z",
-    "styles": "DJ résidents (ven–sam après 22h)",
-    "dress_code": "",
-    "horaires": "lun–dim 10h–2h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.openstreetmap.org/node/4764020634"
-    ],
-    "relu": "verification 2026-11-13",
-    "osm": true
-   },
-   "instagram_non_verifie": "movidanice",
-   "lat": 43.6950164,
-   "lng": 7.2770766,
-   "horairesOsm": {
-    "horaires": "lun–dim 10h–2h",
-    "source": "https://www.openstreetmap.org/node/4764020634"
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Bocca Nissa",
-   "type": "rooftop",
-   "ville": "Nice",
-   "adresse": "3 Rue Saint-François de Paule, 06300 Nice",
-   "instagram": "boccanissa",
-   "site": "https://boccanissa.com/",
-   "description": "Rooftop végétalisé proposant des tapas méditerranéennes et des cocktails créations dans une atmosphère lounge et festive.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 21806,
-    "likes": 10,
-    "commentaires": 0,
-    "posts21": 4
-   },
-   "slug": "bocca-nissa-nice",
-   "score": 0.11538461538461539,
-   "photo": "site/lieux/boccanissa-176.webp",
-   "soirs": [],
-   "instagram_non_verifie": "boccanissa",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Lounge sur le rooftop · concerts ponctuels (samedi soir selon un avis)",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/restaurant-bocca-nissa-nice-fr-3014514/",
-     "https://www.explorenicecotedazur.com/en/restaurant/restaurant-bocca-nissa/",
-     "https://en.lebonbon.fr/nice/gems/div-mouth-nice-rooftop-vegetable-court",
-     "https://www.gillespudlowski.com/?p=265637",
-     "https://www.gillespudlowski.com/265637/restaurants/nice-cap-sur-bocca-nissa"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Boston Cocktail Bar",
-   "type": "bar-a-cocktails",
-   "ville": "Nice",
-   "adresse": "11 Place de l'Île de Beauté, 06300 Nice",
-   "instagram": "",
-   "site": "https://bostoncocktailbar.com/",
-   "description": "Bar à cocktails au décor vintage-industriel sur le port de Nice, avec terrasse sous les arcades, tapas et DJ sets.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-boston-cocktail-bar-nice",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "pinte dès 6,50 € ; cocktails jugés chers (avis), prix non publiés",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/39831-boston-bar",
-     "https://www.schlouk-map.com/fr/places/boston-bar",
-     "https://sandbeds.com/clubs/le-boston-bar-nice/",
-     "https://mapstr.com/place/6jYyPFmrD9g/boston-bar-nice-bar-tapas-night-soiree-boite",
-     "https://www.lebonbon.fr/nice/les-tops-food-et-drink/nice-cocktails-bars/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "bostoncocktailbar_nice",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Plage Beau Rivage",
-   "type": "beach-club",
-   "ville": "Nice",
-   "adresse": "107 Quai des États-Unis, 06300 Nice",
-   "site": "https://plagenicebeaurivage.com/",
-   "description": "Plage privée et restaurant face à l'hôtel Beau Rivage, ouverts en journée en saison, avec quelques soirées d'été.",
-   "partenaire": true,
-   "photo": "site/partenaires/ig/plagebeaurivagenice-176.webp",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 14352
-   },
-   "slug": "plage-beau-rivage-nice",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 10h–18h (saison, jusqu'à début octobre)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/plage-beau-rivage-nice-fr-3654478/",
-     "https://cotedazurfrance.fr/offres/soirees-de-lete-plage-beau-rivage-nice-fr-6715339/",
-     "https://www.privateaser.com/lieu/48721-plage-beau-rivage",
-     "https://www.petitfute.com/v33027-nice-06000/c1165-restaurants/c4-cuisine-francaise/277517-plage-beau-rivage.html",
-     "https://www.plageprivee.com/france/06-alpes-maritimes/nice/plage-beau-rivage",
-     "https://sothebysrealty.co.uk/the-journal/best-beach-clubs-in-nice-france/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "plagebeaurivage",
-   "instagram": "plagebeaurivagenice",
-   "stylesSoirees": [],
-   "saison": {
-    "de": "05-01",
-    "a": "09-15"
-   }
-  },
-  {
-   "nom": "Achill’s",
-   "type": "rooftop",
-   "ville": "Villefranche-sur-Mer",
-   "adresse": "1 Quai de l'Amiral Courbet, 06230 Villefranche-sur-Mer",
-   "instagram": "",
-   "site": "https://achills.com/",
-   "description": "Restaurant-bar du quai Courbet, ouvert en 2020, avec un rooftop pour boire un verre face au port de Villefranche.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "achill-s-villefranche-sur-mer",
-   "score": 0,
-   "photo": "site/lieux/site-0c046bf06fa0-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ le week-end sur le rooftop",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "cocktail environ 13 € (avis client) ; planche apéro 10 € en happy hour",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/achills-villefranche-sur-mer-fr-2886627/",
-     "https://explorenicecotedazur.com/en/fiche/achill-s-en",
-     "https://www.mapstr.com/place/Eu2GNNFA70g",
-     "https://www.tripadvisor.com/--d3483977.html",
-     "https://mapstr.com/place/Eu2GNNFA70g",
-     "https://cotedazurfrance.com/offers/achills-villefranche-sur-mer-en-2830572"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "achills_restaurant",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "DRY Restaurant & Cocktail Bar",
-   "type": "bar-a-cocktails",
-   "ville": "Villefranche-sur-Mer",
-   "adresse": "17 Quai de l'Amiral Courbet, 06230 Villefranche-sur-Mer",
-   "instagram": "",
-   "site": "https://dryrestaurant.com/",
-   "description": "Restaurant-bar à cocktails sur le front de mer de Villefranche, mêlant cuisine méditerranéenne, street food internationale et cocktails de fruits pressés.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "dry-restaurant-et-cocktail-bar-villefranche-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 10h–0h (1er févr.–31 oct. ; fermé de novembre à fin janvier)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://explorenicecotedazur.com/en/info/dry-restaurant-cocktail-bar-en",
-     "https://cotedazurfrance.fr/offres/dry-restaurant-cocktail-bar-villefranche-sur-mer-fr-2830308/"
-    ]
-   },
-   "instagram_non_verifie": "dry.restaurant",
-   "stylesSoirees": [],
-   "saison": {
-    "de": "02-01",
-    "a": "10-31"
-   }
-  },
-  {
-   "nom": "Les Bains Déli Bo",
-   "type": "beach-club",
-   "ville": "Villefranche-sur-Mer",
-   "adresse": "Promenade des Marinières, 06230 Villefranche-sur-Mer",
-   "instagram": "",
-   "site": "https://delibo.fr/",
-   "description": "Plage privée et restaurant de la promenade des Marinières.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "les-bains-deli-bo-villefranche-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "instagram_non_verifie": "delibo_lesbains",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.gillespudlowski.com/174847/restaurants/villefranche-sur-mer-deli-bo-dans-le-bain",
-     "https://mapstr.com/place/ErRGNoLjVWg",
-     "https://www.euansguide.com/venues/delibo-les-bains-plage-restaurant-villefranche-sur-mer-7623",
-     "https://www.mapstr.com/place/ErRGNoLjVWg"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": [],
-   "saison": {
-    "de": "05-01",
-    "a": "09-30"
-   }
-  },
-  {
-   "nom": "Le QG Port Saint-Laurent",
-   "type": "bar",
-   "ville": "Saint-Laurent-du-Var",
-   "adresse": "310 Quai la Pérouse, 06700 Saint-Laurent-du-Var",
-   "instagram": "",
-   "site": "https://www.privateaser.com/lieu/59345-le-qg",
-   "description": "Bar du port de Saint-Laurent-du-Var ouvert toute l'année, avec DJ tous les soirs, tapas, burgers et cocktails en terrasse face aux bateaux.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-qg-port-saint-laurent-saint-laurent-du-var",
-   "score": 0,
-   "photo": "site/lieux/site-20fc6e1d71ad-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 18h–2h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/le-qg-saint-laurent-du-var-en-4733412",
-     "https://www.privateaser.com/lieu/59345-le-qg",
-     "https://www.sluurpy.fr/saint-laurent-du-var/restaurant/2038714/le-qg"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "leqg_portsaintlaurent",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Tree Bô",
-   "type": "bar-a-cocktails",
-   "ville": "Saint-Laurent-du-Var",
-   "adresse": "Port Saint-Laurent, quai la Pérouse, 06700 Saint-Laurent-du-Var",
-   "instagram": "",
-   "site": "https://treeborestaurant.fr/",
-   "description": "Bar à tapas et cocktails du port de Saint-Laurent-du-Var, avec terrasse sur la marina et brunch le dimanche.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "tree-bo-saint-laurent-du-var",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets · Playlists variées",
-    "dress_code": "",
-    "horaires": "lun–dim 8h–2h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/tree-bo-saint-laurent-du-var-fr-3614245/",
-     "https://www.explorenicecotedazur.com/it/ristorante/tree-bo/",
-     "https://www.privateaser.com/lieu/57137-tree-bo",
-     "https://www.sluurpy.fr/saint-laurent-du-var/restaurant/2034930/tree-bô"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "tree_bo_port_st_laurent",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Quai Ouest Pub",
-   "type": "rooftop",
-   "ville": "Saint-Laurent-du-Var",
-   "adresse": "Port Saint-Laurent (port de plaisance), 06700 Saint-Laurent-du-Var",
-   "instagram": "",
-   "site": "https://quai-ouest-pub.fr/",
-   "description": "Pub maritime décontracté proposant des bières pression, des retransmissions sportives et une fin de soirée festive.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "quai-ouest-pub-saint-laurent-du-var",
-   "score": 0,
-   "photo": "site/lieux/site-2a95cd0f0c37-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Pop rock · DJ et playlists jusqu'à 2h · Musique live occasionnelle",
-    "dress_code": "",
-    "horaires": "lun–dim 18h–2h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.explorenicecotedazur.com/structure/quai-ouest/",
-     "https://cotedazurfrance.fr/offres/quai-ouest-saint-laurent-du-var-fr-4108025/",
-     "https://www.privateaser.com/lieu/58023-quai-ouest-pub",
-     "https://www.explorenicecotedazur.com/en/restaurant/quai-ouest/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "quaiouestpub",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "People by L'Atoll",
-   "type": "bar",
-   "ville": "Saint-Laurent-du-Var",
-   "adresse": "167 Promenade des Flots Bleus, 06700 Saint-Laurent-du-Var",
-   "instagram": "",
-   "site": "https://www.people.restaurant/",
-   "description": "Restaurant en bord de mer sur la promenade des Flots Bleus, avec DJ les vendredis et samedis soir jusqu'à 0h30.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "people-by-l-atoll-saint-laurent-du-var",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.explorenicecotedazur.com/en/restaurant/people-by-latoll-restaurant/"
-    ]
-   },
-   "instagram_non_verifie": "people_saintlaurent",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Au Bureau (Polygone Riviera)",
-   "type": "pub",
-   "ville": "Cagnes-sur-Mer",
-   "adresse": "Polygone Riviera, 421 Av. de la Santoline, 06800 Cagnes-sur-Mer (à confirmer)",
-   "instagram": "",
-   "site": "https://www.aubureau.fr/restaurant/cagnes-sur-mer/",
-   "description": "Pub-brasserie de la chaîne Au Bureau situé dans le centre commercial Polygone Riviera.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "au-bureau-polygone-riviera-cagnes-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://d1z37b4k98tlsh.cloudfront.net/destinations/Saint-Paul-de-Vence/restaurants/Au-Bureau~1831",
-     "https://wanderlog.com/place/details/3511464/au-bureau"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "aubureau_cagnes",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Carré Bleu",
-   "type": "beach-club",
-   "ville": "Cagnes-sur-Mer",
-   "adresse": "61 ter Promenade de la Plage, 06800 Cagnes-sur-Mer",
-   "instagram": "",
-   "site": "https://carrebleuplage.com/",
-   "description": "Plage privée avec restaurant méditerranéen et bar lounge à cocktails face à la Baie des Anges.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-carre-bleu-cagnes-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 10h–23h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.explorenicecotedazur.com/en/structure/carre-bleu-beach/",
-     "https://cotedazurfrance.fr/offres/plage-carre-bleu-cagnes-sur-mer-fr-4093360/",
-     "https://www.plageprivee.com/france/06-alpes-maritimes/cagnes-sur-mer/le-carre-bleu"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "carre_bleu_plage",
-   "photo": "site/lieux/site-961304409c7a-176.webp",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Cigalon Plage",
-   "type": "beach-club",
-   "ville": "Cagnes-sur-Mer",
-   "adresse": "59 ter promenade de la Plage, 06800 Cagnes-sur-Mer",
-   "instagram": "",
-   "site": "https://lecigalon-plage.com/",
-   "description": "Une des plus anciennes plages privées de Cagnes-sur-Mer, près du port du Cros-de-Cagnes, avec restaurant (salades, poissons, pizzas, grillades).",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-cigalon-plage-cagnes-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 12h–15h · lun–dim 19h–23h (juin–sept ; midi seulement d'octobre à mai)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/cigalon-plage-cagnes-sur-mer-fr-3760608/",
-     "https://www.explorenicecotedazur.com/restaurant/cigalon-plage/",
-     "https://www.plages.tv/privee/le-cigalon-plage-privee-cagnes-sur-mer-06800",
-     "https://www.plageprivee.com/france/06-alpes-maritimes/cagnes-sur-mer/le-cigalon-plage",
-     "https://www.provenceholidays.com/en/beach-club/cagnes-sur-mer-le-cigalon-plage",
-     "https://mysunbed.com/fr/plage-privee/cagnes-sur-mer/le-cigalon-plage"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "le_cigalon_plage",
-   "stylesSoirees": [],
-   "saison": {
-    "de": "04-01",
-    "a": "10-15"
-   }
-  },
-  {
-   "nom": "Bisous Bisous",
-   "type": "club",
-   "ville": "Cannes",
-   "adresse": "Casino Barrière Le Croisette (Palais des Festivals), 1 Espace Lucien Barrière, 06400 Cannes",
-   "instagram": "",
-   "site": "https://www.hotelsbarriere.com/en/cannes/le-majestic/restaurants-and-bars/bisous-bisous.html",
-   "description": "Club du groupe Barrière installé au-dessus du Casino Barrière Le Croisette, au Palais des Festivals, avec une grande terrasse sur le port.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "bisous-bisous-cannes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "House · Disco · New wave",
-    "dress_code": "Tenue élégante conseillée",
-    "horaires": "jeu–sam 0h–5h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/bisous-bisous-cannes-fr-3650956/",
-     "https://www.hotelsbarriere.com/en/cannes/le-majestic/restaurants-and-bars/bisous-bisous.html",
-     "https://alotea.com/cannes/nightclubs/bisous-bisous"
-    ],
-    "relu": "manuel"
-   },
-   "instagram_non_verifie": "bisousbisouscannes",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Glass Club Cannes",
-   "type": "bar-a-cocktails",
-   "ville": "Cannes",
-   "adresse": "6 Rue des Frères Pradignac, 06400 Cannes",
-   "instagram": "glass_club_cannes",
-   "site": "https://glasscannes.com",
-   "description": "Bar à cocktails haut de gamme doublé d'un petit club (80 à 90 personnes) à une minute de la Croisette et du Palais des Festivals, tourné vers la house et la deep house.",
-   "soirees": [
-    "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
-    "nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli-2026-12-31"
-   ],
-   "prochaines": [
-    {
-     "id": "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
-     "nom": "Santa's House Party — Sud'Spicious X Glass Club"
-    },
-    {
-     "id": "nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli-2026-12-31",
-     "nom": "Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli"
-    }
-   ],
-   "insta": {
-    "abonnes": 5963
-   },
-   "slug": "glass-club-cannes-cannes",
-   "score": 0,
-   "photo": "site/lieux/site-ac23a09caae7-176.webp",
-   "soirs": [
-    [
-     "2026-12-21",
-     "23:00",
-     "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
-     "Santa's House Party — Sud'Spicious X Glass Club"
-    ],
-    [
-     "2026-12-31",
-     "22:00",
-     "nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli-2026-12-31",
-     "Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli"
-    ]
-   ],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "House · Deep house · Électro",
-    "dress_code": "Smart casual (tenue soignée)",
-    "horaires": "mer–jeu 23h–3h · ven–sam 23h–5h",
-    "prix_verre": "",
-    "entree": "Selon les soirées : 8–12 € (2024) à 20 € avec une conso (soirée récente)",
-    "age_min": "",
-    "sources": [
-     "https://en.cannes-france.com/offers/glass-club-cannes-en-5708342/",
-     "https://cotedazurfrance.fr/offres/glass-club-cannes-fr-5700468/",
-     "https://www.privateaser.com/lieu/51120-glass",
-     "https://shotgun.live/en/events/glass-club-reccoit-axel-bampton",
-     "https://shotgun.live/fr/events/glass-club-reccoit-axel-bampton",
-     "https://shotgun.live/en/events/festival-b-2-b-mila-ravnbo-alex-duff"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "glassclubcannes",
-   "stylesSoirees": [
-    "house",
-    "afro"
-   ]
-  },
-  {
-   "nom": "Morrison's Irish Pub & Morrison's Lounge",
-   "type": "pub",
-   "ville": "Cannes",
-   "adresse": "Pub : 10 rue Teisseire ; Lounge : 8 rue Teisseire, 06400 Cannes",
-   "instagram": "",
-   "site": "https://www.cannes-nightlife.com",
-   "description": "Pub irlandais (10 rue Teisseire) avec concerts live le mardi, mercredi, jeudi et dimanche, et lounge voisin (8 rue Teisseire) avec DJ le vendredi et le samedi, quiz le lundi et karaoké le mercredi.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Pub irlandais · concerts live",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/morrisons-pub-cannes-fr-3602782/",
-     "https://www.privateaser.com/lieu/57187-morrisons-irish-pub"
-    ]
-   },
-   "instagram_non_verifie": "morrisonspubcannes",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Charly’s Bar",
-   "type": "bar",
-   "ville": "Cannes",
-   "adresse": "3 et 10 rue du Suquet, 06400 Cannes",
-   "instagram": "",
-   "site": "https://charlysbarclub.com/",
-   "description": "Bar de nuit du Suquet, en sous-sol aux murs de briques apparentes, ouvert tous les soirs.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "charly-s-bar-cannes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Musique live occasionnelle",
-    "dress_code": "",
-    "horaires": "lun–dim 17h–2h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.com/offers/charlys-bar-cannes-en-3602940",
-     "https://worldtravelguide.net/guides/europe/france/cannes/nightlife",
-     "https://theculturetrip.com/articles/the-best-bars-in-cannes-france"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "charlys_bar_cannes",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Marea Cannes (Canopy by Hilton)",
-   "type": "rooftop",
-   "ville": "Cannes",
-   "adresse": "2 Boulevard Jean Hibert, 06400 Cannes",
-   "instagram": "",
-   "site": "https://www.marea-restaurant.com",
-   "description": "Rooftop bar-restaurant au 7e étage du Canopy by Hilton, face à la baie et au Vieux-Port de Cannes.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "marea-cannes-canopy-by-hilton-cannes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Lounge · DJ certains soirs",
-    "dress_code": "Smart casual (tenue soignée)",
-    "horaires": "lun–dim 17h–23h",
-    "prix_verre": "",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://therooftopguide.com/rooftop-bars-in-cannes/marea.html",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/marea-cannes-en-4351021",
-     "https://www.monaco-tribune.com/en/2025/08/marea-extends-summer-evenings-on-rooftop-overlooking-bay-of-cannes/",
-     "https://sandbeds.com/rooftops/marea-canopy-hilton-cannes/",
-     "https://www.hilton.com/en/hotels/ceqcfpy-canopy-cannes/dining"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "marea_cannes",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "La Môme Plage",
-   "type": "beach-club",
-   "ville": "Cannes",
-   "adresse": "44 boulevard de la Croisette, 06400 Cannes",
-   "instagram": "",
-   "site": "https://lamomecannes.com",
-   "description": "Plage privée et restaurant du 44 boulevard de la Croisette, ouvert tous les jours le midi et aussi le soir en saison estivale.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "la-mome-plage-cannes",
-   "score": 0,
-   "photo": "site/lieux/lamomeplage-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "House · Électro (DJ du déjeuner à l'après-dîner)",
-    "dress_code": "Chic décontracté / « beach chic », tenues de sport déconseillées",
-    "horaires": "lun–dim midi (toute l'année) · dîner en saison estivale (heures non publiées)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/la-mome-plage-cannes-fr-3623420/",
-     "https://en.cannes-france.com/offers/la-mome-plage-cannes-en-3605347/",
-     "https://www.gillespudlowski.com/?p=325646",
-     "https://sandbeds.com/clubs/la-mome-plage-cannes/",
-     "https://joinpearl.co/restaurants/cannes/la-mome-plage",
-     "https://mapstr.com/place/sNUrQqMDB5g"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [],
-   "instagram_non_verifie": "lamomeplage",
-   "stylesSoirees": [],
-   "saison": true
-  },
-  {
-   "nom": "Le Village",
-   "type": "club",
-   "ville": "Juan-les-Pins",
-   "adresse": "1 boulevard de la Pinède (carrefour de la Nouvelle-Orléans), 06160 Juan-les-Pins",
-   "instagram": "",
-   "site": "http://www.juanbynight.com",
-   "description": "Discothèque historique de Juan-les-Pins, près de la pinède, proposant house, dance, soul et musiques latines avec DJ et soirées à thème.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-village-juan-les-pins",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Salsa · Disco · Soul · House",
-    "dress_code": "Smart casual, baskets déconseillées pour les hommes (une seule source peu fiable)",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.frommers.com/destinations/juan-les-pins/nightlife/",
-     "https://cotedazurfrance.fr/a-faire/ou-sortir/clubs/",
-     "https://seeantibes.com/bars/le-village-bar-juan-les-pins-657372",
-     "https://www.voloscontato.it/guide-per-viaggiatori/juan-les-pins-discoteche-e-locali-notturni.php",
-     "https://www.frommers.com/destinations/juan-les-pins/nightlife/overview",
-     "https://tourismattractions.net/france/best-dance-clubs-in-juan-les-pins-for-travelers-2026"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "club_levillage",
-   "lat": 43.5680412,
-   "lng": 7.1140739,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Honey Club",
-   "type": "salle",
-   "ville": "Juan-les-Pins",
-   "adresse": "5 avenue Georges Gallice, 06160 Antibes (Juan-les-Pins)",
-   "instagram": "honeyclubjuanlespins",
-   "site": "https://honeyclub.fr",
-   "description": "Lieu de soirées et de concerts de l'avenue Georges Gallice à Juan-les-Pins.",
-   "soirees": [
-    "honey-club-x-shafro-france-tour-2026-12-11"
-   ],
-   "prochaines": [
-    {
-     "id": "honey-club-x-shafro-france-tour-2026-12-11",
-     "nom": "Honey Club X Shafro - France Tour"
-    }
-   ],
-   "insta": {
-    "abonnes": 8595
-   },
-   "slug": "honey-club-juan-les-pins",
-   "score": 0,
-   "soirs": [
-    [
-     "2026-12-11",
-     "minuit",
-     "honey-club-x-shafro-france-tour-2026-12-11",
-     "Honey Club X Shafro - France Tour"
-    ]
-   ],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.songkick.com/venues/4645584-honey-club",
-     "https://songkick.com/venues/4645584-honey-club"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "honeyclub_juan",
-   "photo": "site/lieux/honeyclubjuanlespins-176.webp",
-   "lat": 43.5679364,
-   "lng": 7.113293,
-   "stylesSoirees": [
-    "afro",
-    "shatta"
-   ]
-  },
-  {
-   "nom": "Le Pam Pam",
-   "type": "bar-a-cocktails",
-   "ville": "Juan-les-Pins",
-   "adresse": "137 Boulevard du Président Wilson, 06160 Juan-les-Pins",
-   "instagram": "",
-   "site": "http://www.pampam.fr",
-   "description": "Bar à cocktails exotique emblématique réputé pour ses spectacles de danse brésilienne et son ambiance carnavalesque.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-pam-pam-juan-les-pins",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Ambiance brésilienne · Musique live · Spectacles de danseuses (dès 21h–21h30, tous les jours de juin à août)",
-    "dress_code": "",
-    "horaires": "lun–dim 16h–2h",
-    "prix_verre": "cocktail 13,90 € avant 21h, 16,80 € après (avis client) ; environ 18,50 € selon un autre avis",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/57987-pam-pam",
-     "https://www.seeantibes.com/bars/pam-pam-juan-les-pins-681497",
-     "https://mapstr.com/place/gE2Ji8R2f3g",
-     "https://www.seeantibes.com/bars/live-music-style"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "lepampam_juanlespins",
-   "stylesSoirees": [],
-   "photo": "site/lieux/site-0a043d43bac3-176.webp",
-   "saison": true
-  },
-  {
-   "nom": "The Hop Store",
-   "type": "pub",
-   "ville": "Antibes",
-   "adresse": "38 Boulevard d'Aguillon, 06600 Antibes",
-   "instagram": "",
-   "site": "https://www.thehopstore.fr",
-   "description": "Pub irlandais du Vieil Antibes, près du port, avec musique live et DJ du mercredi au samedi en été.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "the-hop-store-antibes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Pub irlandais · Concerts live · DJ (week-end ; du mercredi au samedi l'été)",
-    "dress_code": "",
-    "horaires": "lun–dim 15h–2h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/57133-the-hop-store",
-     "https://tripaligner.com/countries/france-18/destinations/nice-5098/places/the-hop-store-3336614",
-     "https://seeantibes.com/bars/the-hop-store-antibes-680098"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "thehopstore_antibes",
-   "lat": 43.5829242,
-   "lng": 7.1272937,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "The Drinkers Club",
-   "type": "bar-a-cocktails",
-   "ville": "Antibes",
-   "adresse": "12 Rue Aubernon, 06600 Antibes",
-   "instagram": "",
-   "site": "https://www.facebook.com/thedrinkersclubantibes",
-   "description": "Bar à cocktails et à vins du vieil Antibes, avec terrasse, tapas et musique live (guitare-voix) le vendredi.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "the-drinkers-club-antibes",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Concerts live le vendredi (guitare-voix : reggae, RnB, soul, rock, latino)",
-    "dress_code": "",
-    "horaires": "lun–ven 16h–0h30 · sam–dim 15h–0h30",
-    "prix_verre": "bière 33 cl 7–8 € (Heineken 7 €, Chouffe 8 €)",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://el.hotels.com/see/go/france/best-nightlife-antibes",
-     "https://www.schlouk-map.com/en/places/drinkers-club",
-     "https://theculturetrip.com/europe/france/articles/the-10-best-bars-in-antibes",
-     "https://www.privateaser.com/lieu/59138-drinkers-club",
-     "https://www.schlouk-map.com/fr/places/drinkers-club"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "drinkersclub",
-   "lat": 43.58209,
-   "lng": 7.1280746,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Absinthe Bar",
-   "type": "bar",
-   "ville": "Antibes",
-   "adresse": "25 Cours Masséna, 06600 Antibes",
-   "instagram": "absinthebarantibes",
-   "site": "http://www.absinthebar.com",
-   "description": "Petit bar en cave voûtée du Vieil Antibes consacré à l'absinthe, avec fontaines anciennes et soirée piano les vendredis et samedis.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 1654,
-    "likes": 0,
-    "commentaires": 0,
-    "posts21": 0
-   },
-   "slug": "absinthe-bar-antibes",
-   "score": 0,
-   "photo": "site/lieux/absinthebarantibes-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Piano-bar live (ven–sam) · Jazz · Musique internationale",
-    "dress_code": "",
-    "horaires": "lun–dim 17h–0h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/absinthe-bar-antibes-fr-5411579",
-     "https://www.antibesjuanlespins.com/en/must-see-must-do/sport-leisures-well-being-savouring/savouring/l-absinthe-bar-2218245",
-     "https://lacompagnie.com/en/plan/places/french-riviera/the-absinth-museum",
-     "https://www.privateaser.com/lieu/57701-absinthe-bar",
-     "https://www.afar.com/places/absinthe-bar-antibes"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "absinthebarantibes",
-   "lat": 43.5808449,
-   "lng": 7.127423,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "O'Sullivans By The Beach",
-   "type": "pub",
-   "ville": "Mandelieu-la-Napoule",
-   "adresse": "Port de La Napoule, 336 Avenue Henry Clews, 06210 Mandelieu-la-Napoule",
-   "instagram": "osullivans_mandelieu",
-   "site": "https://www.osullivans-pubs.com",
-   "description": "Pub irlandais et bar à cocktails face à la plage du château de La Napoule, avec concert le jeudi et DJ sets le week-end.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 4204,
-    "likes": 39,
-    "commentaires": 35.5,
-    "posts21": 4
-   },
-   "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule",
-   "score": 0.7692307692307692,
-   "photo": "site/lieux/osullivans_mandelieu-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ · Musique live",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "happy hour : pinte 4,80 €, cocktail 6 €",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/5424-o-sullivans-by-the-beach",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/useful-information/all-practical-services/osullivans-bar-and-tapas-mandelieu-la-napoule-en-2860926/"
-    ]
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Jimbaran Plage",
-   "type": "beach-club",
-   "ville": "Golfe-Juan",
-   "adresse": "104 Avenue des Frères Roustan, 06220 Vallauris Golfe-Juan",
-   "instagram": "jimbaran.plage",
-   "site": "https://www.jimbaran-plage.com",
-   "description": "Plage privée et restaurant au décor balinais à Golfe-Juan, ouverts midi et soir en saison avec animations en soirée.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 5055,
-    "likes": 13,
-    "commentaires": 0.4,
-    "posts21": 5
-   },
-   "slug": "jimbaran-plage-golfe-juan",
-   "score": 0.34615384615384615,
-   "photo": "site/lieux/jimbaran.plage-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "dim–mer 10h–20h · jeu–sam 10h–0h (saison, d'avril à mi-octobre)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.plageprivee.com/france/06-alpes-maritimes/golfe-juan/jimbaran-beach",
-     "https://cotedazurfrance.com/offers/jimbaran-plage-vallauris-golfe-juan-en-2828573/",
-     "https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/20015-article/jimbaran-beach-evadez-vous-a-bali-a-10-minutes-de-cannes",
-     "https://www.vallaurisgolfejuan-tourisme.fr/restaurant/jimbaran-beach-opening-date-on-opening-date-on-july-2019"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "jimbaran.plage",
-   "stylesSoirees": [],
-   "saison": {
-    "de": "04-15",
-    "a": "10-15"
-   }
-  },
-  {
-   "nom": "Le Petit Bellevue (La Maison Bellevue)",
-   "type": "bar-a-cocktails",
-   "ville": "Le Cannet",
-   "adresse": "314 Rue Saint-Sauveur, Place Bellevue, 06110 Le Cannet",
-   "instagram": "",
-   "site": "https://lamaisonbellevue.com",
-   "description": "Bar lounge avec terrasse panoramique sur les hauteurs du vieux Cannet offrant des cocktails au coucher du soleil.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-petit-bellevue-la-maison-bellevue-le-cannet",
-   "score": 0,
-   "photo": "site/lieux/lamaisonbellevue-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-10T15:30:56.666Z",
-    "styles": "Lounge · Musique méditerranéenne · Musique italienne",
-    "dress_code": "Casual chic recommandé",
-    "horaires": "Mar–Sam 12h–14h · Mar–Sam 19h–22h · Dim 12h–14h",
-    "prix_verre": "cocktail ~12 € · vin dès 7 €",
-    "entree": "Gratuit",
-    "age_min": "",
-    "sources": [
-     "https://lamaisonbellevue.com",
-     "https://lecannet-tourisme.fr/fiche/la-maison-bellevue/",
-     "https://www.cotedazurfrance.fr/offres/la-maison-bellevue-le-cannet-fr-4876612/",
-     "https://www.privateaser.com/lieu/63237-maison-bellevue"
-    ]
-   },
-   "instagram_non_verifie": "lamaisonbellevue"
-  },
-  {
-   "nom": "Jimmy’z Monte-Carlo",
-   "type": "club",
-   "ville": "Monaco",
-   "adresse": "26 Avenue Princesse Grace, 98000 Monaco",
-   "instagram": "jimmyzmc",
-   "site": "https://www.montecarlosbm.com/fr/bar-monaco/jimmy-z-monte-carlo",
-   "description": "Boîte de nuit de la SBM au Sporting Monte-Carlo, avec lagon, jardin japonais et Summer Bar flottant ; saison 2026 mêlant électro, rap et disco.",
+   "site": "https://www.jimmyz.com",
+   "description": "Club mythique depuis 50 ans, DJ internationaux et soirées à thème, ambiance luxueuse et sélecte avec vue sur la mer.",
    "soirees": [
     "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
+   ],
+   "stylesSoirees": [
+    "house",
+    "afro",
+    "live"
    ],
    "prochaines": [
     {
@@ -1272,33 +28,6 @@
      "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
     }
    ],
-   "insta": {
-    "abonnes": 61712,
-    "likes": 275,
-    "commentaires": 16.5,
-    "posts21": 2
-   },
-   "slug": "jimmy-z-monte-carlo-monaco",
-   "score": 0.8307692307692308,
-   "photo": "site/lieux/jimmyzmc-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · House · Rap · Disco",
-    "dress_code": "Chic et élégant (smart casual exigé, tenues de plage et de sport refusées)",
-    "horaires": "ven–sam 23h30–5h (mars–juin et sept.) · mer–sam dès 23h30 (juil.–août) · fermé oct.–fév. (sauf événements, ex. Nouvel An)",
-    "prix_verre": "à partir d'environ 30 € le verre ; tables à partir d'environ 300 €",
-    "entree": "Sur réservation ou guest-list",
-    "age_min": "18 ans",
-    "sources": [
-     "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
-     "https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/04/mcsbm-press-release-jimmyz-monte-carlo-2026-season.pdf",
-     "https://media-trade.visitmonaco.com/en/editorial-resources/press-releases/with-a-mix-of-electronic-music-rap-and-disco-nights-jimmy-z-monte-carlo-promises-an-even-more-festive-season-in-2026",
-     "https://www.montecarlosbm.com/fr/inspiration/lhistoire-du-jimmyz-monte-carlo",
-     "https://www.montecarlosbm.com/fr/agenda/nouvel-an-jimmyz-monte-carlo",
-     "https://sandbeds.com/clubs/jimmyz-monte-carlo/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
    "soirs": [
     [
      "2026-12-18",
@@ -1313,302 +42,43 @@
      "Cerrone X Jimmy'Z MC - New Year's Eve"
     ]
    ],
-   "instagram_non_verifie": "jimmyzmc",
-   "lat": 43.747042,
-   "lng": 7.4385701,
-   "stylesSoirees": [
-    "house",
-    "afro",
-    "live"
-   ],
-   "saison": {
-    "de": "03-20",
-    "a": "09-30"
-   }
-  },
-  {
-   "nom": "MK Club Monaco",
-   "type": "club",
-   "ville": "Monaco",
-   "adresse": "18 Route de la Piscine, 98000 Monaco",
-   "instagram": "",
-   "site": "https://www.mkmonaco.com/",
-   "description": "Boîte de nuit de la route de la Piscine, sur le port Hercule, ouverte le vendredi et le samedi soir avec un mélange musical varié.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "mk-club-monaco-monaco",
-   "score": 0,
-   "soirs": [],
+   "instagram_non_verifie": "jimmyz_monaco",
    "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "ven–sam 0h–5h",
+    "le": "2026-12-03T10:14:49.432Z",
+    "styles": "deep house · electronic music · house · EDM",
+    "dress_code": "smart casual",
+    "horaires": "Ven–Sam (mars–juil) 23h–6h · Mer–Sam (juil–août) 23h–6h · Ven–Sam (sept) 23h–6h",
     "prix_verre": "",
-    "entree": "",
+    "entree": "20 $",
     "age_min": "",
     "sources": [
-     "https://www.visitmonaco.com/en/地方/397/night-club",
-     "https://monaco-tribune.com/en/2021/10/where-to-dance-and-listen-to-music-in-monaco",
-     "https://www.nightflow.com/?p=13235"
-    ],
-    "relu": "verification 2026-11-13"
+     "https://fr.montecarlosbm-corporate.com/wp-content/uploads/2024/08/mcsbm-cp-50-ans-jimmyz-monte-carlo.pdf",
+     "https://monacopratique.com/en/annuaire/fiche/jimmy-z",
+     "https://clubbookers.com/monaco/clubs/jimmyz/feed",
+     "https://viplisted.com/cities/monaco/jimmyz-monte-carlo"
+    ]
    },
-   "instagram_non_verifie": "mkclubmonaco",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Twiga Monte-Carlo",
-   "type": "club",
-   "ville": "Monaco",
-   "adresse": "Grimaldi Forum (2e étage), 10 Avenue Princesse Grace, 98000 Monaco",
-   "instagram": "twigamontecarlo",
-   "site": "https://twigamontecarlo.com/",
-   "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 86802,
-    "likes": 20,
-    "commentaires": 2.5,
-    "posts21": 8
-   },
-   "slug": "twiga-monte-carlo-monaco",
-   "score": 0.2692307692307692,
-   "photo": "site/lieux/twigamontecarlo-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets (DJ internationaux) · Spectacles cabaret",
-    "dress_code": "Pas de dress code strict",
-    "horaires": "jeu–sam 20h–5h (dîner puis club)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "18 ans",
-    "sources": [
-     "https://www.access.sb/en/monaco/bars-clubs/clubs/twiga/",
-     "https://www.clubbable.com/fr-FR/Monaco/Twiga-Monte-Carlo",
-     "https://www.monaco-tribune.com/en/listing/twiga-monte-carlo/",
-     "https://seemonaco.com/restaurants/twiga-restaurant-shisha-bar-and-nightclub-monte-carlo-698505",
-     "https://www.clubbable.com/Monaco/Twiga-Monte-Carlo",
-     "https://www.burgessyachts.com/en/editorial/news/a-guide-to-the-best-bars-in-monaco"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [],
-   "instagram_non_verifie": "twigamontecarlo",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Sass Café",
-   "type": "club",
-   "ville": "Monaco",
-   "adresse": "11 Avenue Princesse Grace, 98000 Monaco",
-   "instagram": "sasscafe",
-   "site": "https://www.sasscafe.com/",
-   "description": "Restaurant festif et bar de nuit proposant des concerts live suivis de DJ sets jusqu'au petit matin.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 40293,
-    "likes": 82,
-    "commentaires": 0,
-    "posts21": 2
-   },
-   "slug": "sass-cafe-monaco",
-   "score": 0.46153846153846156,
-   "photo": "site/lieux/sasscafe-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Musique live (piano, chant) au dîner · DJ résident (dance) en club ensuite",
-    "dress_code": "Chic décontracté ; shorts et chaussures ouvertes refusés pour les hommes",
-    "horaires": "mar–dim 20h30–3h (club jusqu'à 4h selon les soirs)",
-    "prix_verre": "cocktail environ 25 € (avis client)",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.access.sb/fr/monaco/restaurants/diner/sass-cafe",
-     "https://www.access.sb/fr/monaco/bars-clubs/clubs/sass-cafe/",
-     "https://www.yachtcharterfleet.com/monaco/eat-and-drink/restaurants/sass-cafe.htm",
-     "https://www.monaco-tribune.com/en/listing/sass-cafe-club/",
-     "https://burgessyachts.com/en/editorial/news/a-guide-to-the-best-bars-in-monaco",
-     "https://clubbookers.com/monaco/clubs/sass-cafe/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [],
-   "instagram_non_verifie": "sasscafe",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "La Rascasse",
-   "type": "bar",
-   "ville": "Monaco",
-   "adresse": "1 Quai Antoine 1er, 98000 Monaco",
-   "instagram": "larascassemc",
-   "site": "https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse",
-   "description": "Bar musical situé sur le port Hercule accueillant des concerts live puis des DJ sets jusqu'à 4 heures.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 12328,
-    "likes": 20,
-    "commentaires": 1.4,
-    "posts21": 9
-   },
-   "slug": "la-rascasse-monaco",
-   "score": 0.38461538461538464,
-   "photo": "site/lieux/larascassemc-176.webp",
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Concerts de groupes puis DJ sets dès 23h (jeu–sam) · Bar sportif sur le thème de la F1 depuis 2026",
-    "dress_code": "Décontracté à smart casual (sources divergentes)",
-    "horaires": "mar–jeu 17h30–3h · ven 17h30–4h · sam 19h–4h",
-    "prix_verre": "Tarifs afterwork sur les cocktails en semaine jusqu'à 22h et le samedi dès 19h (montants non publiés)",
-    "entree": "",
-    "age_min": "18 ans",
-    "sources": [
-     "https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/04/mcsbm-pr-la-rascasse.pdf",
-     "https://media-trade.visitmonaco.com/en/editorial-resources/press-releases/after-four-months-of-renovations-la-rascasse-takes-a-new-direction",
-     "https://www.visitmonaco.com/en/enjoy/monaco-by-night/nightlife-and-parties/la-rascasse",
-     "https://montecarlosbm.com/en/bar-nightclub-monaco/la-rascasse",
-     "https://www.nightflow.com/?p=13239"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "soirs": [],
-   "instagram_non_verifie": "larascassemc",
-   "lat": 43.7325614,
-   "lng": 7.423194,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Brasserie de Monaco",
-   "type": "pub",
-   "ville": "Monaco",
-   "adresse": "36 route de la Piscine, Port Hercule (La Condamine), 98000 Monaco",
-   "instagram": "",
-   "site": "https://brasseriedemonaco.com/",
-   "description": "Microbrasserie du port de Monaco brassant ses bières sur place, qui retransmet les grands événements sportifs sur grand écran et s'anime en soirée avec un DJ résident.",
-   "soirees": [],
-   "prochaines": [],
    "insta": null,
-   "slug": "brasserie-de-monaco-monaco",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ résident · Retransmissions sportives",
-    "dress_code": "",
-    "horaires": "lun–dim 12h–1h",
-    "prix_verre": "pinte 4,50 € en happy hour (18h–20h, chiffre 2025) ; -50 % bière et verres en happy hour",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://mapstr.com/place/Lufx3kWHxag",
-     "https://www.monaco-tribune.com/en/listing/brasserie-de-monaco/",
-     "https://worldtravelguide.net/guides/europe/monaco/monte-carlo/nightlife",
-     "https://news.mc/?p=32096",
-     "https://www.monaco-tribune.com/2025/01/ou-profiter-dun-bon-afterwork-a-monaco/",
-     "https://www.monaco-tribune.com/listing/brasserie-de-monaco/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "brasseriedemonaco",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Slammers",
-   "type": "pub",
-   "ville": "Monaco",
-   "adresse": "6 Rue Suffren Reymond, 98000 Monaco",
-   "instagram": "slammersmc",
-   "site": "https://www.slammers-bar.com/",
-   "description": "Pub de La Condamine, rue Suffren Reymond, avec happy hour en semaine.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 1749,
-    "likes": 19,
-    "commentaires": 0,
-    "posts21": 1
-   },
-   "slug": "slammers-monaco",
-   "score": 0,
-   "photo": "site/lieux/slammersmc-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 16h–1h",
-    "prix_verre": "pression dès 6 € en happy hour",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.monacobusinessdirectory.com/en/directory/leisure-outings/bar/slammers.html",
-     "https://vymaps.com/MC/Slammers-1121379/",
-     "https://www.monaco-tribune.com/en/discover-monaco/going-out/bars-pubs/",
-     "https://wanderlog.com/place/details/645087"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "slammersmc",
-   "lat": 43.7341336,
-   "lng": 7.4189149,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Amazónico Monte-Carlo",
-   "type": "club",
-   "ville": "Monaco",
-   "adresse": "Place du Casino, 98000 Monaco",
-   "instagram": "",
-   "site": "https://www.amazonico.com/monte-carlo",
-   "description": "Restaurant-bar festif au thème amazonien installé sur le toit du Café de Paris, place du Casino, avec DJ résident ou invité aux sonorités électro-tropicales (électro et rythmes latino-américains).",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "amazonico-monte-carlo-monaco",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro tropicale (électro et sonorités latino) par les DJ résidents · Disco au club Selva lors des fêtes",
-    "dress_code": "Tenue élégante et chic exigée (smart-élégant)",
-    "horaires": "jeu 18h–2h · ven–sam 18h–3h · dim–mar 18h–2h",
-    "prix_verre": "",
-    "entree": "Pas de droit d'entrée publié ; minimum de dépense lors des grands événements (400 €/pers. au Grand Prix 2026, 200 à 750 € au Nouvel An)",
-    "age_min": "",
-    "sources": [
-     "https://meetings.montecarlosbm.com/en/restaurants/amazonico-monte-carlo",
-     "https://www.montecarlosbm.com/fr/restaurant-monaco/amazonico-monte-carlo",
-     "https://www.monaco-tribune.com/2025/07/notre-selection-des-meilleurs-rooftops-de-monaco/",
-     "https://monacolife.net/welcome-to-the-jungle-first-look-at-the-cafe-de-paris-new-rooftop-restaurant-the-amazonico",
-     "https://www.montecarlosbm.com/en/amazonico-monte-carlo/bar-lounge",
-     "https://www.amazonicorestaurant.com/monte-carlo"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "amazonicomontecarlo",
-   "stylesSoirees": [],
-   "saison": true
+   "slug": "jimmy-z-monaco-monte-carlo",
+   "score": 0
   },
   {
    "nom": "Nikki Beach Monte-Carlo",
    "type": "beach-club",
    "ville": "Monaco",
-   "adresse": "Fairmont Monte Carlo (7e étage), 12 Avenue des Spélugues, 98000 Monaco",
+   "adresse": "Fairmont Monte‑Carlo, 12 avenue de la Madone (toit)",
    "instagram": "",
-   "site": "https://monte-carlo.nikkibeach.com/",
+   "site": "https://www.nikkibeach.com/monaco",
    "description": "Beach club saisonnier autour de la piscine sur le toit du Fairmont Monte-Carlo, ouvert tous les jours de 8h à 20h en saison.",
+   "saison": {
+    "de": "04-02",
+    "a": "09-13"
+   },
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "nikki-beach-monte-carlo-monaco",
-   "score": 0,
-   "photo": "site/lieux/site-65f904fce2e9-176.webp",
    "soirs": [],
+   "instagram_non_verifie": "nikki.beach.mc",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
     "styles": "",
@@ -1627,33 +97,23 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "instagram_non_verifie": "nikkibeachmonaco",
-   "stylesSoirees": [],
-   "saison": {
-    "de": "04-02",
-    "a": "09-13"
-   }
+   "insta": null,
+   "slug": "nikki-beach-monte-carlo-monaco",
+   "score": 0
   },
   {
    "nom": "Blue Gin",
    "type": "bar-a-cocktails",
    "ville": "Monaco",
-   "adresse": "Monte-Carlo Bay Hotel & Resort, 40 Avenue Princesse Grace, 98000 Monaco",
+   "adresse": "Monte‑Carlo Bay Hotel & Resort, 12 avenue de la Costa",
    "instagram": "blueginmonaco",
-   "site": "https://www.montecarlosbm.com/fr/bar-monaco/le-blue-gin",
+   "site": "https://www.bluegin.mc",
    "description": "Bar lounge du Monte-Carlo Bay Hotel & Resort avec terrasse face à la mer, ouvert tous les soirs.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": {
-    "abonnes": 8734,
-    "likes": 20,
-    "commentaires": 2.3,
-    "posts21": 10
-   },
-   "slug": "blue-gin-monaco",
-   "score": 0.5,
-   "photo": "site/lieux/blueginmonaco-176.webp",
    "soirs": [],
+   "photo": "site/lieux/blueginmonaco-176.webp",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
     "styles": "Lounge · DJ résident (jeu–sam)",
@@ -1671,717 +131,274 @@
     ],
     "relu": "verification 2026-11-13"
    },
-   "instagram_non_verifie": "blueginmonaco",
-   "stylesSoirees": []
+   "insta": {
+    "abonnes": 8734,
+    "likes": 20,
+    "commentaires": 2.3,
+    "posts21": 10
+   },
+   "slug": "blue-gin-monaco",
+   "score": 0.5
   },
   {
-   "nom": "Rooftop Basta Pinsa",
+   "nom": "La Môme Monte‑Carlo",
    "type": "rooftop",
-   "ville": "Beausoleil",
-   "adresse": "16 avenue d'Alsace, 06240 Beausoleil",
-   "instagram": "bastapinsa",
-   "site": "https://bastapinsa.com/",
-   "description": "Rooftop de Beausoleil avec vue sur Monaco et le port Hercule, spécialisé en pinsa romaine, avec DJ le samedi soir.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 1528,
-    "likes": 19,
-    "commentaires": 0.3,
-    "posts21": 4
-   },
-   "slug": "rooftop-basta-pinsa-beausoleil",
-   "score": 0.5,
-   "photo": "site/lieux/bastapinsa-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–sam 17h–22h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://monacolife.net/the-rooftop-spot-above-monaco-where-the-view-is-the-same-but-the-bill-is-not/",
-     "https://www.privateaser.com/lieu/63976-rooftop-basta-pinsa"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "bastapinsa",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Corner by 3 Tapas",
-   "type": "bar-a-cocktails",
-   "ville": "Beausoleil",
-   "adresse": "20 Boulevard de la République, 06240 Beausoleil",
+   "ville": "Monaco – Monte‑Carlo",
+   "adresse": "Port Palace, face au Port Hercule, 3 rue du Port",
    "instagram": "",
-   "site": "https://www.bar-tapas-monaco.fr/",
-   "description": "Bar à tapas et cocktails convivial proposant des soirées à thème, concerts acoustiques et musique latino.",
+   "site": "https://www.lamomme.com",
+   "description": "Ambiance festive sur le toit du Port Palace, musique électro/house et vue panoramique sur le port.",
    "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-corner-by-3-tapas-beausoleil",
-   "score": 0,
-   "photo": "site/lieux/site-3cd653e4b8ea-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-10T19:13:48.783Z",
-    "styles": "Musique ibérique · Acoustique · Guitare espagnole",
-    "dress_code": "Décontracté",
-    "horaires": "Mar–Ven 7h–15h · Mar–Ven 17h–21h · Sam–Dim 7h–15h",
-    "prix_verre": "",
-    "entree": "Gratuit",
-    "age_min": "",
-    "sources": [
-     "https://www.bar-tapas-monaco.fr/",
-     "https://www.bar-tapas-monaco.fr/organisation-evenements-beausoleil-monaco/",
-     "https://www.menton-riviera-merveilles.fr/restaurant/le-corner-by-3-tapas-beausoleil-fr-4786358/",
-     "https://www.instagram.com/lecorner.by3tapas/"
-    ]
-   },
-   "instagram_non_verifie": "lecornerby3tapas"
-  },
-  {
-   "nom": "Zeits Bar",
-   "type": "pub",
-   "ville": "Beausoleil",
-   "adresse": "37 Boulevard du Général Leclerc, 06240 Beausoleil",
-   "instagram": "",
-   "site": "https://zeits-bar.com/",
-   "description": "Pub de quartier décontracté servant des bières artisanales devant des retransmissions sportives sur fond de musique rock.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "zeits-bar-beausoleil",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-10T19:13:48.783Z",
-    "styles": "",
-    "dress_code": "Tenue décontractée",
-    "horaires": "Lun–Ven 11h–14h, 18h–23h · Sam 18h–23h",
-    "prix_verre": "bière 4–8 € · vin 5–8 € · soft 2,50–4 €",
-    "entree": "Gratuit",
-    "age_min": "",
-    "sources": [
-     "https://zeits-bar.com/",
-     "https://zeits-bar.com/notre-menu/",
-     "https://zeits-bar.com/contact-us/",
-     "https://www.myguidemonaco.com/restaurants/zeits-bar"
-    ]
-   },
-   "instagram_non_verifie": "zeits_bar"
-  },
-  {
-   "nom": "Inky Bar",
-   "type": "beach-club",
-   "ville": "Menton",
-   "adresse": "Quai Gordon Bennett, Esplanade des Sablettes, 06500 Menton",
-   "instagram": "inkybarmenton",
-   "site": "https://www.ports-menton.fr/activites-commerces/inky-bar/",
-   "description": "Bar à cocktails et tapas face à la mer aux Sablettes, lounge en journée et plus festif le soir avec des DJ sets électro.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 1479,
-    "likes": 0,
-    "commentaires": 0,
-    "posts21": 0
-   },
-   "slug": "inky-bar-menton",
-   "score": 0,
-   "photo": "site/lieux/inkybarmenton-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · DJ sets en soirée · Lounge en journée · Soirées à thème le week-end",
-    "dress_code": "",
-    "horaires": "18h–2h (jours non précisés) · été (1er juil.–15 sept.) 11h–3h30",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.com/offers/inky-bar-tapas-bar-menton-en-3792024",
-     "https://www.privateaser.com/lieu/57539-inky-bar",
-     "https://www.sluurpy.fr/menton/restaurant/7973210/inky-bar"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "inkybarmenton",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le New Pub",
-   "type": "pub",
-   "ville": "Menton",
-   "adresse": "51 quai Bonaparte, 06500 Menton",
-   "instagram": "",
-   "site": "https://www.facebook.com/lenewpubmenton/",
-   "description": "Bar à bières d'inspiration irlandaise sous les arcades du quai Bonaparte, avec concerts gratuits le week-end, DJ sets et matchs retransmis.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-new-pub-menton",
-   "score": 0,
-   "photo": "site/lieux/site-c8f5f79ed553-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Rock (concerts live le week-end) · DJ sets",
-    "dress_code": "",
-    "horaires": "mer–dim 16h–2h",
-    "prix_verre": "",
-    "entree": "Gratuite (concerts du week-end gratuits)",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/le-new-pub-menton-fr-3791214",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/useful-information/all-practical-services/le-new-pub-menton-en-3791177",
-     "https://www.privateaser.com/lieu/59343-le-new-pub",
-     "https://wanderlog.com/place/details/9796991/le-new-pub"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "lenewpubmenton",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Les Incompris",
-   "type": "lounge",
-   "ville": "Menton",
-   "adresse": "8 quai Gordon Bennett (esplanade des Sablettes), 06500 Menton",
-   "instagram": "lesincompris_menton",
-   "site": "https://lesincompris.fr/",
-   "description": "Restaurant et bar lounge de l'esplanade des Sablettes, musique lounge en journée puis DJ sets et soirées à thème le soir.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": {
-    "abonnes": 1304,
-    "likes": 0,
-    "commentaires": 0,
-    "posts21": 0
-   },
-   "slug": "les-incompris-menton",
-   "score": 0,
-   "photo": "site/lieux/lesincompris_menton-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Lounge en journée · DJ sets le soir · soirées à thème · concerts live ponctuels",
-    "dress_code": "",
-    "horaires": "mar–sam 9h30–2h · dim 9h30–22h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/restaurant-les-incompris-maison-martin-menton-en-2902571",
-     "https://rankeat.fr/restaurants/les-incompris-menton",
-     "https://www.privateaser.com/lieu/57104-les-incompris",
-     "https://tripaligner.com/countries/france-18/destinations/nice-5098/places/les-incompris-2527970",
-     "https://fr.gaultmillau.com/fr/restaurants/les-incompris"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "lesincompris_menton",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Rhumerie Ferdinand",
-   "type": "bar",
-   "ville": "Menton",
-   "adresse": "17 Place Fontana, 06500 Menton",
-   "instagram": "",
-   "site": "https://www.rhumerieferdinand.com/",
-   "description": "Rhumerie de la place Fontana à Menton, ouverte en soirée du mardi au samedi.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "rhumerie-ferdinand-menton",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Concerts live le jeudi · rythmes antillais · musiques du monde",
-    "dress_code": "",
-    "horaires": "mar–jeu 18h–0h30 · ven–sam 18h–2h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/bar-a-vin-rhumerie-ferdinand-menton-fr-3823446",
-     "https://cotedazurfrance.com/offers/wine-bar-rhumerie-ferdinand-menton-en-3823446/",
-     "https://www.privateaser.com/lieu/57108-ferdinand"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "rhumerie_ferdinand",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Rooftop (Hôtel Méditerranée)",
-   "type": "rooftop",
-   "ville": "Menton",
-   "adresse": "5 Rue de la République (7e étage), 06500 Menton",
-   "instagram": "",
-   "site": "https://www.hotel-med-menton.com/fr/bar-rooftop.html",
-   "description": "Bar au 7e étage du Best Western Hôtel Méditerranée, avec vue panoramique sur la ville, la montagne et la mer ; restaurant sur le toit en été.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-rooftop-hotel-mediterranee-menton",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Soirées musique live (certains jeudis l'été)",
-    "dress_code": "",
-    "horaires": "lun–dim 17h–23h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://med-menton.agencewebcom.com/en/rooftop-bar",
-     "https://cotedazurfrance.com/offers/afterwork-afterbeach-at-the-rooftop-of-the-mediterranean-menton-en-3784732",
-     "https://www.france.fr/fr/article/rooftops-cote-azur/",
-     "https://d2sgfbo085xkcr.cloudfront.net/en/blog/articles/must-see-live-music-evenings-on-the-rooftop-of-the-hotel-mediterranee-47859",
-     "https://cotedazurfrance.fr/offres/afterwork-afterbeach-au-rooftop-du-mediterranee-menton-fr-3784732"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "instagram_non_verifie": "hotelmediterraneementon",
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Boka Club del Magot",
-   "type": "club",
-   "ville": "Toulon",
-   "adresse": "3261 avenue de la Résistance, 83100 Toulon",
-   "instagram": "",
-   "site": "https://www.facebook.com/bokaclubdelmagot",
-   "description": "Discothèque et club karaoké en haut de la corniche du Mourillon, avec soirées DJ et terrasse.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "boka-club-del-magot-toulon",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Discothèque et karaoké · DJ et live : jazz, funk, rock, techno, reggae",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "bière 7 €",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.arrivalguides.com/fr/Travelguide/TOULON/barsandnightlife/boka-club-del-magot-le-magot-88710",
-     "https://www.fodors.com/world/europe/france/provence/places/aix-marseille-and-the-central-coast/toulon/things-to-do/nightlife",
-     "https://www.schlouk-map.com/fr/places/club-le-magot",
-     "https://wanderlog.com/list/geoCategory/1842613"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Boy's Paradise",
-   "type": "club",
-   "ville": "Toulon",
-   "adresse": "1 Boulevard Pierre Toesca, 83000 Toulon",
-   "instagram": "",
-   "site": "https://boysparadise.fr/",
-   "description": "Club gay historique du centre de Toulon, qui accueille aussi des soirées queer (ex. Dérapage).",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-boy-s-paradise-toulon",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets · Karaoké · Soirées à thème (club gay-friendly)",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.schlouk-map.com/fr/places/boys-paradise",
-     "https://www.privateaser.com/lieu/55954-boy-s-paradise",
-     "https://www.misterbandb.com/gay-guide/france/toulon/50-bars-clubs/11574-boy-s-paradise"
-    ]
-   },
-   "lat": 43.1284824,
-   "lng": 5.9279328,
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Barathym",
-   "type": "pub",
-   "ville": "Toulon",
-   "adresse": "32 Boulevard Docteur Cuneo, 83000 Toulon",
-   "instagram": "lebarathymtoulon",
-   "site": "https://www.facebook.com/lebarathym.mourillon",
-   "description": "Bar musical du Mourillon (ancien Bar à Thym) avec terrasse, concerts et DJ sets, servant bières, rhums, whiskies et tapas.",
-   "partenaire": true,
-   "photo": "site/partenaires/023-176.webp",
-   "soirees": [
-    "blind-test-party-special-noel-2026-12-03",
-    "ski-party-2026-12-05"
-   ],
-   "prochaines": [
-    {
-     "id": "blind-test-party-special-noel-2026-12-03",
-     "nom": "Blind Test Party – Spécial Noël"
-    },
-    {
-     "id": "ski-party-2026-12-05",
-     "nom": "Ski Party"
-    }
-   ],
-   "insta": {
-    "abonnes": 11006
-   },
-   "slug": "le-barathym-toulon",
-   "score": 0,
-   "soirs": [
-    [
-     "2026-12-03",
-     "21:00",
-     "blind-test-party-special-noel-2026-12-03",
-     "Blind Test Party – Spécial Noël"
-    ],
-    [
-     "2026-12-05",
-     "20:00",
-     "ski-party-2026-12-05",
-     "Ski Party"
-    ]
-   ],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Concerts live · DJ sets",
-    "dress_code": "",
-    "horaires": "lun–jeu 17h30–2h · ven 17h30–4h",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/le-barathym-toulon-en-4722898/",
-     "https://www.schlouk-map.com/fr/places/le-barathym",
-     "https://www.privateaser.com/lieu/42109-le-barathym",
-     "https://www.arrivalguides.com/fr/Travelguide/TOULON/barsandnightlife/le-barathym-84591",
-     "https://wanderlog.com/place/details/1822348/le-barathym"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": [
-    "house",
-    "commercial",
-    "techno"
-   ]
-  },
-  {
-   "nom": "Le Spot Mourillon",
-   "type": "pub",
-   "ville": "Toulon",
-   "adresse": "57 Rue Lamalgue, 83000 Toulon",
-   "instagram": "",
-   "site": "https://www.lespotmourillon.fr/",
-   "description": "Bar festif du Mourillon avec fléchettes, retransmissions sportives et pizzas (carte A Tavola).",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-spot-mourillon-toulon",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "pinte 7 € (6 € en happy hour)",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.privateaser.com/lieu/43021-le-spot",
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/casa-papa-toulon-en-4730056",
-     "https://www.eat-list.fr/toulon-83000/tapas-35/casa-papa-144212?menu=1"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Jeanne Cocktail Club",
-   "type": "bar-a-cocktails",
-   "ville": "Toulon",
-   "adresse": "82 rue Alézard, place Saint-Vincent, 83000 Toulon",
-   "instagram": "",
-   "site": "https://www.jeannecocktailclub.com/",
-   "description": "Bar à cocktails de la place Saint-Vincent, lié à la distillerie toulonnaise Jeanne, classé 72e du Top 100 des French Bar Awards 2026.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "jeanne-cocktail-club-toulon",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "18h–0h (jours à confirmer : fermé le dimanche)",
-    "prix_verre": "",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/jeanne-cocktail-club-toulon-en-6434950/",
-     "https://provence-alpes-cotedazur.com/en/things-to-do/wine-and-gastronomy/all-wine-and-gastronomy-activities/jeanne-distillery-toulon-en-6498051/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
-  },
-  {
-   "nom": "Le Rooftop du Grand Hôtel Dauphiné",
-   "type": "rooftop",
-   "ville": "Toulon",
-   "adresse": "10 rue Berthelot, 83000 Toulon",
-   "instagram": "",
-   "site": "https://www.grandhoteldauphine.com/",
-   "description": "Toit-terrasse avec mini-piscine offrant une vue sur les toits pour des apéros au coucher du soleil.",
-   "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-rooftop-du-grand-hotel-dauphine-toulon",
-   "score": 0,
-   "photo": "site/lieux/site-d9be271c83b0-176.webp",
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "mar–sam 19h–0h (de mi-juin à mi-septembre)",
-    "prix_verre": "",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/le-rooftop-du-grand-hotel-dauphine-toulon-en-4333960/",
-     "https://provence-alpes-cotedazur.com/sejourner/hebergements/tous-les-hebergements/hotels/grand-hotel-dauphine-boutique-hotel-suite-toulon-fr-2868303/",
-     "https://www.staycation.co/fr/hotels/grand-hotel-dauphine-boutique-hotel-suites-3090"
-    ],
-    "relu": "verification 2026-11-13"
-   },
    "stylesSoirees": [],
-   "saison": {
-    "de": "06-11",
-    "a": "09-12"
-   }
-  },
-  {
-   "nom": "No Stresss Discothèque",
-   "type": "club",
-   "ville": "La Seyne-sur-Mer",
-   "adresse": "715 Avenue Charles de Gaulle, 83500 La Seyne-sur-Mer",
-   "instagram": "",
-   "site": "https://www.no-stresss-discotheque.fr/",
-   "description": "Discothèque du quartier des Sablettes, avenue Charles-de-Gaulle.",
-   "soirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "no-stresss-discotheque-la-seyne-sur-mer",
-   "score": 0,
-   "photo": "site/lieux/site-cbc0bedf1201-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · Hip-hop · Afro · R&B · Amapiano · Soirées à thème (années 80, tropical, fluo, déguisées)",
-    "dress_code": "",
-    "horaires": "mer–dim 0h–5h (juil.–août) · ven–dim (hors saison, heures non publiées)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/no-stresss-la-seyne-sur-mer-fr-4728556/",
-     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/no-stresss-la-seyne-sur-mer-en-4728556"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+   "instagram_non_verifie": "lamomme.mc",
+   "insta": null,
+   "slug": "la-mome-monte-carlo-monaco-monte-carlo",
+   "score": 0
   },
   {
-   "nom": "La Javanaise",
-   "type": "beach-club",
-   "ville": "La Seyne-sur-Mer",
-   "adresse": "Esplanade Henri Bœuf, Plage des Sablettes, 83500 La Seyne-sur-Mer",
+   "nom": "Gustave",
+   "type": "bar-a-cocktails",
+   "ville": "Monaco – Monte‑Carlo",
+   "adresse": "Hôtel Hermitage Monte‑Carlo, 12 avenue de la Madone",
    "instagram": "",
-   "site": "https://www.lajavanaise-sablettes.fr/",
-   "description": "Club de plage saisonnier proposant apéros sunset les pieds dans le sable, tapas, cocktails et DJ sets.",
+   "site": "https://www.hermitagehotel.com/gustave",
+   "description": "Salon Belle‑Epoque, mixologie raffinée, musique lounge et petite scène live, atmosphère chic et décontractée.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "la-javanaise-la-seyne-sur-mer",
-   "score": 0,
    "soirs": [],
-   "details": {
-    "le": "2026-11-10T21:15:53.769Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.la-seyne.fr/",
-     "https://provence-alpes-cotedazur.com/fiche/plage-des-sablettes-la-seyne-sur-mer-fr-4261765/",
-     "https://www.plageprivee.com/plages-privees/la-seyne-sur-mer",
-     "https://www.epaillote.com/plages-privees/france/83-var/la-seyne-sur-mer"
-    ]
-   }
+   "instagram_non_verifie": "gustave_hotelhermitage",
+   "insta": null,
+   "slug": "gustave-monaco-monte-carlo",
+   "score": 0
   },
   {
-   "nom": "Madame aMore",
+   "nom": "Buddha‑Bar Monte‑Carlo",
    "type": "lounge",
-   "ville": "Hyères",
-   "adresse": "15 avenue du Docteur Robin, Le Port, 83400 Hyères",
+   "ville": "Monaco – Monte‑Carlo",
+   "adresse": "Hôtel de Paris, 10 place du Casino",
    "instagram": "",
-   "site": "https://www.restaurantmadamem.fr/",
-   "description": "Restaurant du port d'Hyères (nommé « Madame M » dans les fiches officielles) proposant des spectacles de cabaret en live et des soirées dansantes.",
+   "site": "https://www.buddhabar.com/monaco",
+   "description": "Décor oriental, lumière tamisée, DJ house et sons world‑music, cocktails exotiques.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "madame-amore-hyeres",
-   "score": 0,
-   "photo": "site/lieux/site-9050ee7893a3-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Cabaret live · Concerts · DJ",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/madame-m-hyeres-fr-3813334/",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/mrs-m-hyeres-en-3813194/",
-     "https://www.sluurpy.fr/hyères/restaurant/8555881/madame-m"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+   "instagram_non_verifie": "buddhabar_monaco",
+   "insta": null,
+   "slug": "buddha-bar-monte-carlo-monaco-monte-carlo",
+   "score": 0
   },
   {
-   "nom": "Le Petit Bain",
+   "nom": "Bar Américain (Hôtel de Paris)",
+   "type": "bar",
+   "ville": "Monaco – Monte‑Carlo",
+   "adresse": "Hôtel de Paris, 10 place du Casino",
+   "instagram": "",
+   "site": "https://www.hoteldeparis.com/bar-americain",
+   "description": "Ambiance jazzy, terrasse donnant sur la place du Casino, clientèle internationale et cocktails classiques.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "baramericain.mc",
+   "insta": null,
+   "slug": "bar-americain-hotel-de-paris-monaco-monte-carlo",
+   "score": 0
+  },
+  {
+   "nom": "Le Bar des Amis",
+   "type": "bar-a-cocktails",
+   "ville": "Beausoleil",
+   "adresse": "2 rue de la République",
+   "instagram": "",
+   "site": "https://www.bar-des-amis.fr",
+   "description": "Ambiance cosy, musique électro‑soft, fréquenté par jeunes adultes 18‑30 ans.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "bar.des.amis",
+   "insta": null,
+   "slug": "le-bar-des-amis-beausoleil",
+   "score": 0
+  },
+  {
+   "nom": "Le Sunset",
+   "type": "rooftop",
+   "ville": "Beausoleil",
+   "adresse": "Hôtel Le Meridien, 3 avenue de la Méditerranée",
+   "instagram": "",
+   "site": "https://www.sunset-beausoleil.com",
+   "description": "Terrasse sur le toit avec vue sur Monaco, DJ live, cocktails frais, ambiance festive.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "sunset.beausoleil",
+   "insta": null,
+   "slug": "le-sunset-beausoleil",
+   "score": 0
+  },
+  {
+   "nom": "Le Club 55",
+   "type": "bar-a-cocktails",
+   "ville": "Menton",
+   "adresse": "55 avenue du Général de Gaulle",
+   "instagram": "",
+   "site": "https://www.club55-menton.com",
+   "description": "Ambiance lounge chic, musique deep‑house, terrasse vue mer, très fréquenté par la clientèle jeune.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "instagram_non_verifie": "club55_menton",
+   "insta": null,
+   "slug": "le-club-55-menton",
+   "score": 0
+  },
+  {
+   "nom": "Nikki Beach Menton",
    "type": "beach-club",
-   "ville": "Hyères",
-   "adresse": "1550 Boulevard de la Marine (Plage de l'Ayguade), 83400 Hyères",
+   "ville": "Menton",
+   "adresse": "Hôtel Méditerranée, 1 boulevard des Anglais",
    "instagram": "",
-   "site": "https://lepetitbainhyeres.fr/",
-   "description": "Restaurant et bar de plage sur l'Ayguade, ouvert toute l'année, avec DJ sets et soirées en saison.",
+   "site": "https://www.nikkibeach.com/menton",
+   "description": "Beach‑club avec piscine, transats et DJ sets, musique lounge qui devient plus dansante en soirée.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "le-petit-bain-hyeres",
-   "score": 0,
-   "photo": "site/lieux/site-931d00696249-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Soirées DJ · artistes live (chanteurs, groupes) · soirées à thème",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/le-petit-bain-hyeres-fr-3572561/",
-     "https://mysunbed.com/fr/plage-privee/hyeres/le-petit-bain/",
-     "https://www.provenceholidays.com/en/beach-club/hyeres-le-petit-bain",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/le-petit-bain-restaurant-hyeres-en-2889715"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+   "instagram_non_verifie": "nikki.beach.menton",
+   "insta": null,
+   "slug": "nikki-beach-menton-menton",
+   "score": 0
   },
   {
-   "nom": "Le Sax",
-   "type": "bar",
-   "ville": "Hyères",
-   "adresse": "Avenue du Docteur Robin, Résidence Les Alizées, Port Saint-Pierre, 83400 Hyères",
+   "nom": "Bar Le 8",
+   "type": "pub",
+   "ville": "Menton",
+   "adresse": "8 rue du Marché",
    "instagram": "",
-   "site": "https://www.facebook.com/lesaxhyeres/",
-   "description": "Bar du port Saint-Pierre avec terrasse face au port, proposant afterworks, soirées à thème, concerts et DJ sets.",
+   "site": "https://www.barle8.com",
+   "description": "Pub convivial, musique indie/rock, sélection de bières locales, très apprécié des 18‑30 ans.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "le-sax-hyeres",
-   "score": 0,
-   "photo": "site/lieux/site-a85f0832334c-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Concerts live · DJ sets · soirées à thème",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://cotedazurfrance.fr/offres/le-sax-hyeres-fr-3010129/",
-     "https://cotedazurfrance.com/offers/sax-bar-hyeres-en-3010129",
-     "https://www.koifaire.com/paca/sax-92966.html",
-     "https://wanderlog.com/place/details/10695287/tap-room"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+   "instagram_non_verifie": "barle8_menton",
+   "insta": null,
+   "slug": "bar-le-8-menton",
+   "score": 0
   },
   {
-   "nom": "K27",
-   "type": "bar",
-   "ville": "Six-Fours-les-Plages",
-   "adresse": "2742 Avenue Président John Kennedy, 83140 Six-Fours-les-Plages",
+   "nom": "Club Le Magot (BOKA Club)",
+   "type": "club",
+   "ville": "Toulon",
+   "adresse": "",
    "instagram": "",
-   "site": "https://k27.fr/",
-   "description": "Bar de Six-Fours proposant des soirées à thème (années 80-90 notamment).",
+   "site": "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html",
+   "description": "Un lieu festif où l’on danse jusqu’au bout de la nuit, avec des soirées à thème, karaoké et concerts.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "k27-six-fours-les-plages",
-   "score": 0,
-   "photo": "site/lieux/site-c21eac0441ed-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.bottin.fr/annuaire/bar-a-six-fours-les-plages-83129.htm",
-     "https://wanderlog.com/place/details/7910933"
-    ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+   "insta": null,
+   "slug": "club-le-magot-boka-club-toulon",
+   "score": 0
+  },
+  {
+   "nom": "Le Black Jack",
+   "type": "club",
+   "ville": "Bandol",
+   "adresse": "2 place Luc Artaud, 83150 Bandol",
+   "instagram": "",
+   "site": "",
+   "description": "Bar‑club très prisé des jeunes, ambiance électro/house, ouvert tard le weekend.",
+   "lat": 43.1370616,
+   "lng": 5.7613032
+  },
+  {
+   "nom": "Espace Culturel",
+   "type": "bar",
+   "ville": "Bandol",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Petite salle polyvalente qui propose des concerts et soirées DJ pour les 18‑30 ans.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "espace-culturel-bandol",
+   "score": 0
+  },
+  {
+   "nom": "Poupoune",
+   "type": "bar",
+   "ville": "Bandol",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar convivial avec terrasse, musique variée (pop‑rock, électro).",
+   "lat": 43.1361544,
+   "lng": 5.7556687,
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "poupoune-bandol",
+   "score": 0
+  },
+  {
+   "nom": "Le Nautic",
+   "type": "bar",
+   "ville": "Bandol",
+   "adresse": "1 Allée Jean Moulin",
+   "instagram": "",
+   "site": "",
+   "description": "Bar « marin » avec vue sur le port, ambiance lounge et playlists électro‑pop.",
+   "lat": 43.1362077,
+   "lng": 5.7553301,
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "le-nautic-bandol",
+   "score": 0
+  },
+  {
+   "nom": "Le 8.27",
+   "type": "bar",
+   "ville": "Bandol",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar à vins avec sélection de cocktails, ambiance détendue, clientèle jeunes.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "le-8-27-bandol",
+   "score": 0
   },
   {
    "nom": "L'Eden Bar",
    "type": "beach-club",
    "ville": "Six-Fours-les-Plages",
-   "adresse": "933 Promenade Charles de Gaulle (Bonnegrâce), 83140 Six-Fours-les-Plages",
+   "adresse": "",
    "instagram": "",
-   "site": "https://www.facebook.com/ledenbar.sixfours",
+   "site": "",
    "description": "Bar festif de bord de mer sur la promenade Charles-de-Gaulle, reconnu depuis plus de 20 ans, dans le même ensemble que le Bistro Frégate et le MXO Rooftop.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "l-eden-bar-six-fours-les-plages",
-   "score": 0,
    "soirs": [],
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
@@ -2397,176 +414,565 @@
      "https://www.bottin.fr/annuaire/bar-a-six-fours-les-plages-83129.htm"
     ]
    },
-   "stylesSoirees": []
+   "insta": null,
+   "slug": "l-eden-bar-six-fours-les-plages",
+   "score": 0
   },
   {
-   "nom": "Le Bard'Ô",
-   "type": "beach-club",
-   "ville": "Sanary-sur-Mer",
-   "adresse": "Plage de Portissol, Esplanade Frédéric Dumas, 83110 Sanary-sur-Mer",
+   "nom": "Le Cabestan",
+   "type": "bar",
+   "ville": "Six-Fours-les-Plages",
+   "adresse": "",
    "instagram": "",
-   "site": "https://www.le-bardo.com/",
-   "description": "Restaurant-bar sur la plage de Portissol, avec DJ sets et concerts les vendredis et samedis soir à partir de 21 h 30.",
+   "site": "",
+   "description": "Bar terrasse en bord de mer, musique lounge et électro, très fréquenté en été.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "le-bard-o-sanary-sur-mer",
-   "score": 0,
-   "photo": "site/lieux/site-d8ff44097013-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets et concerts ven–sam : électro, hip-hop, variété",
-    "dress_code": "",
-    "horaires": "lun–dim 9h–1h · ven–sam 9h–2h30 (été : jusqu'à 3h tous les soirs)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/offres/le-bardo-sanary-sur-mer-fr-2877651/",
-     "https://www.privateaser.com/lieu/58043-le-bard-o"
-    ]
-   },
-   "stylesSoirees": []
+   "insta": null,
+   "slug": "le-cabestan-six-fours-les-plages",
+   "score": 0
+  },
+  {
+   "nom": "Le Baroudeur",
+   "type": "bar",
+   "ville": "Sanary-sur-Mer",
+   "adresse": "32 rue Siat Marcellin",
+   "instagram": "",
+   "site": "",
+   "description": "Bar à l’atmosphère « boho », cocktails et musique électro‑pop.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "le-baroudeur-sanary-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "Fusiø",
+   "type": "bar",
+   "ville": "Sanary-sur-Mer",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar moderne avec terrasse, playlists électro‑house, clientèle 18‑30.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "fusi-sanary-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "Bar à vins L’Embuscade",
+   "type": "bar",
+   "ville": "Sanary-sur-Mer",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar à vins cosy, sélection de cocktails, ambiance détendue.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "bar-a-vins-l-embuscade-sanary-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "CHEZ DIDOU",
+   "type": "bar",
+   "ville": "Sanary-sur-Mer",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar « hipster » avec musique variée (indie, électro).",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "chez-didou-sanary-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "Les Embier",
+   "type": "bar",
+   "ville": "Sanary-sur-Mer",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar branché, cocktails créatifs, ambiance électro‑pop.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "les-embier-sanary-sur-mer",
+   "score": 0
   },
   {
    "nom": "Ô Petit Monde",
    "type": "beach-club",
-   "ville": "Sanary-sur-Mer",
-   "adresse": "Plage de Portissol, 83110 Sanary-sur-Mer",
+   "ville": "La Seyne-sur-Mer",
+   "adresse": "",
    "instagram": "",
-   "site": "https://www.opetitmonde.fr/",
-   "description": "Restaurant de plage et petit hôtel sur la plage de Portissol, cuisine méditerranéenne et poisson, transats à réserver.",
+   "site": "",
+   "description": "Beach club avec terrasse sable, cocktails tropicaux, musique chill‑out.",
    "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "o-petit-monde-sanary-sur-mer",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Musique d'ambiance (reggae, douce)",
-    "dress_code": "",
-    "horaires": "",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/o-petit-monde-sanary-sur-mer-en-2891808",
-     "https://provence-alpes-cotedazur.com/sejourner/hebergements/tous-les-hebergements/hotels/o-petit-monde-sanary-sur-mer-fr-3272932/",
-     "https://mysunbed.com/en/france/sanary-sur-mer/ô-petit-monde/",
-     "https://mysunbed.com/fr/plage-privee/sanary-sur-mer/ô-petit-monde/",
-     "https://mapstr.com/place/didsXm4cXOg",
-     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/o-petit-monde-sanary-sur-mer-fr-2891808/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
    "stylesSoirees": [],
-   "saison": {
-    "de": "04-01",
-    "a": "10-31"
-   }
-  },
-  {
-   "nom": "Sam's Klub",
-   "type": "club",
-   "ville": "Bandol",
-   "adresse": "898 Route du Beausset, 83150 Bandol",
-   "instagram": "",
-   "site": "https://sams-klub.com/",
-   "description": "Restaurant de viandes en début de soirée qui devient bar et club plus tard, face au bowling de Bandol.",
-   "soirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "sam-s-klub-bandol",
-   "score": 0,
-   "photo": "site/lieux/site-a130f46f373c-176.webp",
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Karaoké · Salsa · Disco · Concerts · Soirées à thème (années 80…) avec DJ",
-    "dress_code": "",
-    "horaires": "jeu, dim, lun 19h30–1h · ven–sam 19h30–3h (été : jeu–lun jusqu'à 3h)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/sams-klub-bandol-fr-2867862/",
-     "https://www.bandoltourisme.fr/en/a-restaurant/sams-club/",
-     "https://wanderlog.com/place/details/2719164"
-    ]
-   },
-   "stylesSoirees": []
+   "insta": null,
+   "slug": "o-petit-monde-la-seyne-sur-mer",
+   "score": 0
   },
   {
-   "nom": "Le Spot (Hôtel Plein Large)",
+   "nom": "Yuka Beach",
+   "type": "beach-club",
+   "ville": "La Seyne-sur-Mer",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Beach club avec vue mer, cocktails, playlist reggae‑chill.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "yuka-beach-la-seyne-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "Monsieur Poulpe Plage",
    "type": "beach-club",
    "ville": "Bandol",
-   "adresse": "12 Corniche Bonaparte, 83150 Bandol",
+   "adresse": "",
    "instagram": "",
-   "site": "https://hotel-pleinlarge.com/",
-   "description": "Bar avec terrasse en bois face à la mer dans l'anse de Renécros, ouvert de 11 h au coucher du soleil selon la météo.",
+   "site": "",
+   "description": "Beach club animé, cocktails, musique électro‑dance en soirée.",
    "soirees": [],
-   "prochaines": [],
-   "insta": null,
-   "slug": "le-spot-hotel-plein-large-bandol",
-   "score": 0,
-   "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "",
-    "horaires": "lun–dim 11h–coucher du soleil (selon météo)",
-    "prix_verre": "",
-    "entree": "",
-    "age_min": "",
-    "sources": [
-     "https://www.bandoltourisme.fr/en/a-restaurant/the-spot/",
-     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/le-spot-bandol-fr-6239120/",
-     "https://www.fr.lastminute.com/hotel/france/bandol/hotel-plein-large_hid-893294",
-     "https://www.bandoltourisme.fr/en/hotels-a/full-wide-hotel/",
-     "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/le-spot-bandol-en-6239120/"
-    ],
-    "relu": "verification 2026-11-13"
-   },
    "stylesSoirees": [],
-   "saison": {
-    "de": "04-01",
-    "a": "10-15"
-   }
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "monsieur-poulpe-plage-bandol",
+   "score": 0
   },
   {
-   "nom": "Poupoune Bandol",
-   "type": "bar",
+   "nom": "C’est la vie",
+   "type": "beach-club",
    "ville": "Bandol",
-   "adresse": "1 Quai Charles de Gaulle, 83150 Bandol",
+   "adresse": "",
    "instagram": "",
-   "site": "https://www.facebook.com/poupounebandol",
-   "description": "Bar du port de Bandol, quai Charles-de-Gaulle, ouvert du matin jusque tard dans la nuit en haute saison.",
+   "site": "",
+   "description": "Beach club qui organise des soirées nocturnes, musique house et ambiances festives.",
    "soirees": [],
+   "stylesSoirees": [],
    "prochaines": [],
-   "insta": null,
-   "slug": "poupoune-bandol-bandol",
-   "score": 0,
    "soirs": [],
-   "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "DJ sets et soirées à thème chaque soir · Lounge / variété",
-    "dress_code": "",
-    "horaires": "lun–dim 7h–3h (haute saison) · lun–ven 8h–21h · sam–dim 7h–1h (basse saison)",
-    "prix_verre": "",
-    "entree": "Gratuite",
-    "age_min": "",
-    "sources": [
-     "https://provence-alpes-cotedazur.com/en/offers/poupoune-bar-bandol-en-2882592/",
-     "https://www.privateaser.com/lieu/57066-bar-poupoune",
-     "https://www.bottin.fr/fiche-locale/dihdjeadhcdjjiahgfb--bar-poupoune--bandol.htm",
-     "https://www.koifaire.com/paca/bar,poupoune-32494.html",
-     "https://provence-alpes-cotedazur.com/sejourner/informations-pratiques/tous-les-services-pratiques/poupoune-bar-bandol-fr-2882592/"
+   "insta": null,
+   "slug": "c-est-la-vie-bandol",
+   "score": 0
+  },
+  {
+   "nom": "Karma Beach",
+   "type": "beach-club",
+   "ville": "Bandol",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Beach club avec terrasse bois, cocktails zen, soirées DJ.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "karma-beach-bandol",
+   "score": 0
+  },
+  {
+   "nom": "Carré Plage",
+   "type": "beach-club",
+   "ville": "Six-Fours-les-Plages",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Beach club avec vue sur les rochers Deux Frères, ambiance lounge, musique douce.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "carre-plage-six-fours-les-plages",
+   "score": 0
+  },
+  {
+   "nom": "La Vague",
+   "type": "beach-club",
+   "ville": "Six-Fours-les-Plages",
+   "adresse": "",
+   "instagram": "",
+   "site": "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague",
+   "description": "Bar de plage proposant cocktails et soirées DJ, ambiance détendue au bord de l’eau.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "la-vague-six-fours-les-plages",
+   "score": 0
+  },
+  {
+   "nom": "No Stress",
+   "type": "club",
+   "ville": "La Seyne-sur-Mer",
+   "adresse": "715 avenue Charles de Gaulle, La Seyne-sur-Mer",
+   "instagram": "",
+   "site": "",
+   "description": "Discothèque populaire auprès des 20‑30 ans, musique électro/house, porte jusqu’à 2 h du matin.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "no-stress-la-seyne-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "La Chrysalide",
+   "type": "club",
+   "ville": "La Seyne-sur-Mer",
+   "adresse": "118 avenue Marcel Berre, La Seyne-sur-Mer",
+   "instagram": "",
+   "site": "",
+   "description": "Club avec programmation DJ, ambiance électro‑dance.",
+   "lat": 43.11727,
+   "lng": 5.864964
+  },
+  {
+   "nom": "Le Capitole",
+   "type": "club",
+   "ville": "La Seyne-sur-Mer",
+   "adresse": "avenue Floréal, La Seyne-sur-Mer",
+   "instagram": "",
+   "site": "",
+   "description": "Discothèque mixte, soirées à thème, musique variée (pop, électro).",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "le-capitole-la-seyne-sur-mer",
+   "score": 0
+  },
+  {
+   "nom": "Le Rooftop de l’hôtel Les Voiles",
+   "type": "rooftop",
+   "ville": "Toulon",
+   "adresse": "4 sentier des douaniers, 83000 Toulon",
+   "instagram": "",
+   "site": "",
+   "description": "Bar rooftop ouvert le dimanche d’été, cocktails élaborés, vue panoramique sur la mer.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "le-rooftop-de-l-hotel-les-voiles-toulon",
+   "score": 0
+  },
+  {
+   "nom": "Hôtel La Reine Jane – Rooftop",
+   "type": "rooftop",
+   "ville": "Hyères",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Rooftop avec cocktails, ambiance chic, ouvert en soirée d’été.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "hotel-la-reine-jane-rooftop-hyeres",
+   "score": 0
+  },
+  {
+   "nom": "Alegria",
+   "type": "lounge",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar / lounge situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "alegria-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Bar du Sube",
+   "type": "bar",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "bar-du-sube-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Bumbu",
+   "type": "bar",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "bumbu-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Cohibar",
+   "type": "bar",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar situé à Saint‑Tropez.",
+   "lat": 43.2722745,
+   "lng": 6.6405369,
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "cohibar-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Gaïo Club",
+   "type": "club",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Boîte de nuit à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "gaio-club-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Kelly's Pub La Grotte",
+   "type": "pub",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Pub situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "kelly-s-pub-la-grotte-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Les Caves du Roy",
+   "type": "club",
+   "ville": "Saint‑Tropez",
+   "adresse": "27 Avenue Foch, 83990 Saint‑Tropez",
+   "instagram": "",
+   "site": "https://www.lescavesduroy.com",
+   "description": "Night‑club ouvert à partir d’avril 2027, ambiance festive et décor élégant.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "les-caves-du-roy-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Lilly's Club",
+   "type": "club",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Club situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "lilly-s-club-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "NAŌ",
+   "type": "lounge",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar / lounge situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "nao-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Noto",
+   "type": "lounge",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar / lounge situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "noto-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Raspoutine",
+   "type": "lounge",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Bar / lounge situé à Saint‑Tropez.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "raspoutine-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Sky Bar",
+   "type": "rooftop",
+   "ville": "Saint‑Tropez",
+   "adresse": "",
+   "instagram": "",
+   "site": "",
+   "description": "Rooftop bar mentionné dans la liste des établissements de Saint‑Tropez.",
+   "soirees": [
+    "isla-tropical-skyfall-cannes-2026-12-04",
+    "showcase-exclusif-la-fouine-2026-12-05"
+   ],
+   "stylesSoirees": [
+    "afro",
+    "shatta",
+    "latino",
+    "rap"
+   ],
+   "prochaines": [
+    {
+     "id": "isla-tropical-skyfall-cannes-2026-12-04",
+     "nom": "Isla Tropical - Skyfall - Cannes"
+    },
+    {
+     "id": "showcase-exclusif-la-fouine-2026-12-05",
+     "nom": "Showcase Exclusif : La Fouine"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-04",
+     "minuit",
+     "isla-tropical-skyfall-cannes-2026-12-04",
+     "Isla Tropical - Skyfall - Cannes"
     ],
-    "relu": "verification 2026-11-13"
-   },
-   "stylesSoirees": []
+    [
+     "2026-12-05",
+     "23:30",
+     "showcase-exclusif-la-fouine-2026-12-05",
+     "Showcase Exclusif : La Fouine"
+    ]
+   ],
+   "insta": null,
+   "slug": "sky-bar-saint-tropez",
+   "score": 0
+  },
+  {
+   "nom": "Tahiti Beach",
+   "type": "beach-club",
+   "ville": "Ramatuelle",
+   "adresse": "Route des plages, Chemin des Tamaris, 83350 Ramatuelle",
+   "instagram": "",
+   "site": "",
+   "description": "Beach‑club family‑friendly à Ramatuelle, atmosphère familiale avec grands espaces de transats.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "tahiti-beach-ramatuelle",
+   "score": 0
+  },
+  {
+   "nom": "Tiki Beach",
+   "type": "beach-club",
+   "ville": "Ramatuelle",
+   "adresse": "Quartier de Pampelonne, 962 Chemin des Tamaris, 83350 Ramatuelle",
+   "instagram": "",
+   "site": "",
+   "description": "Beach‑club à Ramatuelle avec ambiance détendue et bar à cocktails.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "insta": null,
+   "slug": "tiki-beach-ramatuelle",
+   "score": 0
+  },
+  {
+   "nom": "Club 55",
+   "type": "beach-club",
+   "ville": "Ramatuelle",
+   "adresse": "43 Bd Patch, 83350 Ramatuelle",
+   "instagram": "",
+   "site": "https://www.club55.fr",
+   "description": "Restaurant‑plage mythique à Ramatuelle, musique lounge/retro, fermé jusqu’en 2027.",
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
+   "photo": "site/lieux/site-684ecbc8fc8a-176.webp",
+   "insta": null,
+   "slug": "club-55-ramatuelle",
+   "score": 0
   }
  ],
  "insta": {
