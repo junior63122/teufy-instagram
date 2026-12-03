@@ -1197,5 +1197,59 @@
   "absentes": [],
   "manquantes": [],
   "le": "2026-12-02T20:12:56.554Z"
+ },
+ {
+  "jour": "2026-12-03",
+  "type": "soirees",
+  "cles": [
+   "Blind Test Party – Spécial Noël",
+   "JE DIS TECHNO"
+  ],
+  "ids": [
+   "18037988096671980",
+   "18442201339181763"
+  ],
+  "faites": [
+   0,
+   1
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-03T19:12:57.769Z"
+ },
+ {
+  "jour": "2026-12-03",
+  "type": "repost",
+  "cles": [
+   "r-18082878002394130"
+  ],
+  "ids": [
+   "18101105066112385"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-03T19:13:32.246Z"
+ },
+ {
+  "jour": "2026-12-03",
+  "type": "question",
+  "cles": [
+   "d-musique-mieux-avant"
+  ],
+  "ids": [
+   "17959232118298705"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-03T19:13:47.779Z"
  }
 ]
