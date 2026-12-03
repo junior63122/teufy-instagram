@@ -1341,16 +1341,18 @@
         {
           "plateforme": "the-place-to-be.fr",
           "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
-          "prix": 50
+          "prix": 0
         }
       ],
       "sources_sites": [
         "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
-        "the-place-to-be.fr"
+        "the-place-to-be.fr",
+        "instagram.com"
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes"
+      "lien_verifie": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
+      "via_veille": true
     },
     {
       "source": "web",
