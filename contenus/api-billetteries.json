@@ -1,38 +1,6 @@
 {
- "maj": "2026-12-03T15:19:45.270Z",
+ "maj": "2026-12-03T21:22:39.262Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "IL CONCERTO DI NATALE 2026",
-   "start": "2026-12-03T17:00:00.000Z",
-   "end": "2026-12-03T19:00:00.000Z",
-   "venue": "Léo Ferré space",
-   "city": "Monaco",
-   "address": "25 Avenue Albert II, 98000 Monaco",
-   "url": "https://www.eventbrite.fr/e/il-concerto-di-natale-2026-tickets-2004033932439",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197172474%2F1282814167223%2F1%2Foriginal.20261103-142522?auto=format%2Ccompress&q=75&sharp=10&s=20202a575e301cf4231d831bbc0cfc55",
-   "price": 0,
-   "tags": [],
-   "description": "Un concerto di Natale in presenza.",
-   "popularite": null,
-   "pays": "MC"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Creative Apero & Social Art Night at Le Quartier du Poulpe (Nice, FR)",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe by Delphine’s",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud, 06100 Nice",
-   "url": "https://www.eventbrite.com/e/creative-apero-social-art-night-at-le-quartier-du-poulpe-nice-fr-registration-2005756486645",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199045529%2F228865826314%2F1%2Foriginal.20261202-081958?auto=format%2Ccompress&q=75&sharp=10&s=4116baa7fc782c1bf6c2ecce040e826b",
-   "price": 11.85,
-   "tags": [],
-   "description": "Experiment with unusual drawing tools and collaborative drawing games, including sharing one pencil with a partner. Beginner friendly, suppl",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "La Golden Ski",
@@ -196,7 +164,7 @@
   {
    "source": "eventbrite",
    "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T17:30:00.000Z",
+   "start": "2026-12-06T18:00:00.000Z",
    "end": "2026-12-06T20:00:00.000Z",
    "venue": "Le Quartier du Poulpe",
    "city": "Nice",
@@ -453,7 +421,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 28
+   "evenements": 26
   },
   {
    "source": "ticketmaster-api",

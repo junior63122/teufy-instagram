@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T15:19:45.268Z",
+ "maj": "2026-12-03T21:22:39.259Z",
  "evenements": [
   {
    "source": "dice",
@@ -14,6 +14,21 @@
    "price": 23,
    "tags": [],
    "description": "",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR'S EVE 2026",
+   "start": "2026-12-31T00:00:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "Twiga Monte Carlo",
+   "city": "Monaco",
+   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 100,
+   "tags": [],
+   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés. Notre équipe s’engage à",
    "popularite": null
   },
   {
@@ -33,21 +48,6 @@
   },
   {
    "source": "xceed",
-   "name": "HIGH RED MILL NIGHT STUDENTS",
-   "start": "2026-12-11T22:59:00.000Z",
-   "end": "2026-12-12T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
-   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
    "name": "HIGH STUDENTS",
    "start": "2026-12-04T22:59:00.000Z",
    "end": "2026-12-05T04:00:00.000Z",
@@ -59,6 +59,21 @@
    "price": 20,
    "tags": [],
    "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH RED MILL NIGHT STUDENTS",
+   "start": "2026-12-11T22:59:00.000Z",
+   "end": "2026-12-12T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-red-mill-night-students/253973",
+   "image": "https://images.xceed.me/events/banners/high-red-mill-night-students-nice-xceed-square-64c9.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 11 décembre @ High club - NICE 🤩🤗😍 Friday December 11th @ High club - NICE ❌ => HIGH RED MILL NIGHT STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null
   },
   {
@@ -1698,21 +1713,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "How to Choose a (New) Career Fast",
-   "start": "2026-12-03T13:00:00.000Z",
-   "end": "2026-12-03T14:00:00.000Z",
-   "venue": "",
-   "city": "",
-   "address": "",
-   "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189702565%2F63677645%2F1%2Foriginal.20260727-143841?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.784&fp-y=0.437&s=379d737ad8b5ace5db89627f80d17d26",
-   "price": 37.5,
-   "tags": [],
-   "description": "Steve Dalton shares a quick method of identifying potential new careers.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Suicide Assessment and Brief Interventions",
    "start": "2026-12-04T17:00:00.000Z",
    "end": "2026-12-04T19:00:00.000Z",
@@ -1784,21 +1784,6 @@
    "price": 75,
    "tags": [],
    "description": "",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "How to Choose a (New) Career Fast",
-   "start": "2026-12-03T13:00:00.000Z",
-   "end": "2026-12-03T14:00:00.000Z",
-   "venue": "",
-   "city": "",
-   "address": "",
-   "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189702565%2F63677645%2F1%2Foriginal.20260727-143841?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.784&fp-y=0.437&s=379d737ad8b5ace5db89627f80d17d26",
-   "price": 37.5,
-   "tags": [],
-   "description": "Steve Dalton shares a quick method of identifying potential new careers.",
    "popularite": null
   },
   {
@@ -2284,18 +2269,18 @@
  ],
  "en_panne": [
   "https://shotgun.live/fr/cities/nice",
-  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
-  "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
+  "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]
