@@ -246,6 +246,16 @@
         "titre": "Décembre sur la Côte : la Prom' rien que pour nous",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-02"
+      },
+      {
+        "titre": "1 h, la file, le vent de la mer. T'as pas pris de veste.",
+        "sous": "Tague-le",
+        "ajout": "2026-12-03"
+      },
+      {
+        "titre": "Le 31 approche. Ton plan tient sur un post-it ?",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-03"
       }
     ],
     "techno": [
@@ -374,6 +384,11 @@
         "titre": "6 degrés dehors. T'as pris un tee-shirt pour la warehouse.",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-02"
+      },
+      {
+        "titre": "3 extraits. Hard techno, trance ou tekno ?",
+        "sous": "Réponds en com",
+        "ajout": "2026-12-03"
       }
     ],
     "petits-prix": [
@@ -478,6 +493,11 @@
         "titre": "Les cadeaux ont vidé ton compte. Samedi est encore là.",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-02"
+      },
+      {
+        "titre": "Une soirée gratuite en 10 secondes : défi accepté ?",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-03"
       }
     ]
   },
@@ -528,7 +548,9 @@
       "Le groupe s'appelle « Nouvel An » et personne a rien décidé. Commence par ce week-end : trois soirées de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a créé le groupe.",
       "Nice, Cannes ou Monaco ce week-end ? Une soirée par ville, à toi de défendre la tienne. Écris ta ville en com et tague le pote qui sort toujours chez le voisin.",
       "Une soirée à Nice, une à Cannes, une à Monaco. Ce week-end, ta ville affronte les deux autres. Écris-la en com et tague le pote qui sort toujours chez le voisin.",
-      "L'été, la Croisette est à tout le monde. En décembre, elle est à nous. Les soirées du week-end de Cannes à Monaco, à envoyer à ceux qui restent l'hiver."
+      "L'été, la Croisette est à tout le monde. En décembre, elle est à nous. Les soirées du week-end de Cannes à Monaco, à envoyer à ceux qui restent l'hiver.",
+      "Le vent souffle sur la Croisette, la file avance quand même. Les soirées du week-end de Cannes à Monaco. Tague celui qui sort toujours sans veste.",
+      "Petit budget ou grosse envie, décembre ne t'attend pas. Les soirées du week-end de Nice à Monaco. Envoie-le au pote qui dit « j'ai plus de sous » depuis le 1er."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -563,11 +585,13 @@
       "Kicks lourds, lumières basses, jusqu'au lever du jour. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Les noms de 2027 commencent à tomber, mais décembre tape déjà. Les soirées techno du week-end sur la Côte, à envoyer à celui qui finit toujours au premier rang.",
       "Dehors, 6 degrés. Dedans, personne a froid. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
-      "Décembre, les noms tombent pour 2027 et les warehouses chauffent déjà. Les soirées techno du week-end sur la Côte. Enregistre, envoie à celui qui finit toujours au premier rang."
+      "Décembre, les noms tombent pour 2027 et les warehouses chauffent déjà. Les soirées techno du week-end sur la Côte. Enregistre, envoie à celui qui finit toujours au premier rang.",
+      "6 degrés sur la Prom', 145 BPM dans la warehouse. Les dates techno qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
+      "Un nom tombe, ton binôme t'écrit avant toi. Tekno, hard techno, trance : les soirées du week-end sur la Côte. Enregistre, et dis-nous ton camp en un mot."
     ]
   },
-  "objectif_semaine": 32,
-  "derniere_analyse": "2026-12-02T13:03:27.300Z",
+  "objectif_semaine": 38,
+  "derniere_analyse": "2026-12-03T15:08:16.411Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -591,34 +615,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Concours de places avant les fêtes : tague le pote avec qui tu y vas",
-      "pourquoi": "Meilleur historique du compte (100, 100, 77) avec 18 à 28 commentaires et jusqu'à 8 abonnés. Passe le test du partage : on tague son pote pour gagner à deux.",
-      "source": "Chiffres du compte : concours LQB Festival, Electro Symphony, Crossover, Frigo 16",
-      "ajout": "2026-12-02"
+      "format": "Reel défi ou devinette avec réponse à la fin (style à deviner, soirée gratuite à trouver)",
+      "pourquoi": "Le défi soirée gratuite a fait 54 et la question où sortir 65 : la mécanique fait regarder jusqu'au bout et comparer entre potes.",
+      "source": "Chiffres du compte (reel-spot-promo 19/11 et 23/11)",
+      "ajout": "2026-12-03"
     },
     {
-      "format": "Annonce d'un nom qui tombe, visuel plein cadre avec le nom en gros",
-      "pourquoi": "HUGEL : 100 et 8 partages. On l'envoie au binôme en 1 seconde avec « on y va ? ».",
-      "source": "Chiffres du compte : post veille du 09/11",
-      "ajout": "2026-12-02"
+      "format": "Carrousel « tableau » qui classe les potes ou les soirées, une case par profil",
+      "pourquoi": "Chez les autres comptes, le carrousel score 119,7 contre 26 pour le reel, et le tableau de Partiful sur le Sagittaire est leur post le plus fort.",
+      "source": "https://www.instagram.com/p/DgIlFW0HE20/",
+      "ajout": "2026-12-03"
     },
     {
-      "format": "Carrousel tableau à deux axes (style « chart ») : place tes potes de soirée",
-      "pourquoi": "Le carrousel domine chez les autres comptes (118 contre 26 pour le reel) et le chart Partiful explose (21 125). On tague chaque pote dans sa case.",
-      "source": "https://www.instagram.com/p/DgIlFW0HE20/ et tendances autres comptes",
-      "ajout": "2026-12-02"
+      "format": "Annonce « un nom vient de tomber » sur une grosse date techno",
+      "pourquoi": "HUGEL aux Plages Électroniques : 100 et 8 partages, le binôme veut l'apprendre en premier.",
+      "source": "Chiffres du compte (veille 09/11)",
+      "ajout": "2026-12-03"
     },
     {
-      "format": "Reel question ou défi de 7 à 10 s, réponse à la dernière seconde",
-      "pourquoi": "« Tu sais jamais où sortir le soir ? » : 65 et 3 partages. Défi gratuit : 54. Entrée gratuite avant 1 h : 50 et 4 partages.",
-      "source": "Chiffres du compte : reels spot-promo et reel-tendance",
-      "ajout": "2026-12-02"
+      "format": "Trial Reels : deux accroches pour le même montage",
+      "pourquoi": "On garde celle qui génère le plus de partages avant de publier à tous les abonnés.",
+      "source": "https://kommia.com/blog/algorithme-instagram.html",
+      "ajout": "2026-12-03"
     },
     {
-      "format": "Reel avis tranché : « Ne touche pas à X. Juste non. »",
-      "pourquoi": "Une opinion ferme sur un rituel de soirée fait réagir et taguer celui qui ose. Format court qui marche chez Eater.",
-      "source": "https://www.instagram.com/reel/DgIOo-kF2g3/",
-      "ajout": "2026-12-02"
+      "format": "Concours de places avec tag d'un pote",
+      "pourquoi": "Les concours montent à 59 à 100 avec jusqu'à 28 commentaires et 8 abonnés gagnés.",
+      "source": "Chiffres du compte (concours Frigo 16, LQB, Electro Symphony)",
+      "ajout": "2026-12-03"
     }
   ],
   "inspirations_internationales": {

@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-02T13:03:27.328Z",
+  "maj": "2026-12-03T15:08:16.626Z",
   "comptes": {
     "downtown.nice": {
       "abonnes": 2394,
@@ -126,19 +126,19 @@
       "posts": 25
     },
     "sowetolesprit": {
-      "abonnes": 3438,
+      "abonnes": 3437,
       "posts": 25
     },
     "tetris.owl": {
-      "abonnes": 11501,
+      "abonnes": 11458,
       "posts": 25
     },
     "xka_music": {
-      "abonnes": 32043,
+      "abonnes": 31997,
       "posts": 25
     },
     "djmvlarosa_officiel": {
-      "abonnes": 3178,
+      "abonnes": 3164,
       "posts": 25
     },
     "lesfrench_nghts": {
@@ -150,42 +150,41 @@
     "#soirée": 1,
     "#fyp": 0.665,
     "#pourtoi": 0.621,
-    "#dj": 0.583,
-    "#club": 0.289,
-    "#shatta": 0.218,
+    "#dj": 0.586,
+    "#club": 0.29,
     "#party": 0.193,
-    "#toulon": 0.168,
-    "#dancehall": 0.111,
+    "#shatta": 0.174,
+    "#toulon": 0.135,
     "#discotheque": 0.111,
+    "#dancehall": 0.099,
     "#oldtownnice": 0.094,
     "#clubbing": 0.081,
-    "#3": 0.079,
     "#clubs": 0.077,
     "#vieuxnice": 0.077,
     "#nightlife": 0.075,
+    "#music": 0.073,
     "#djset": 0.071,
     "#nice": 0.07,
-    "#toulonbynight": 0.07,
-    "#music": 0.069,
     "#cocktails": 0.066,
     "#bar": 0.065,
-    "#festival": 0.059,
+    "#festival": 0.063,
+    "#toulonbynight": 0.058,
+    "#techno": 0.056,
     "#nice06": 0.055,
-    "#technomusic": 0.053,
-    "#techno": 0.052
+    "#technomusic": 0.055
   },
   "formats": {
     "carrousel": {
-      "score": 118.37,
-      "posts": 181
+      "score": 119.7,
+      "posts": 179
     },
     "reel": {
-      "score": 26.37,
-      "posts": 289
+      "score": 26.09,
+      "posts": 292
     },
     "image": {
-      "score": 1.93,
-      "posts": 114
+      "score": 1.82,
+      "posts": 113
     }
   },
   "heures": {
@@ -230,51 +229,51 @@
       "posts": 3
     },
     "10": {
-      "score": 1.8,
+      "score": 1.49,
       "posts": 7
     },
     "11": {
-      "score": 1.63,
+      "score": 1.48,
       "posts": 18
     },
     "12": {
-      "score": 1.81,
-      "posts": 26
+      "score": 1.7,
+      "posts": 27
     },
     "13": {
-      "score": 2.44,
-      "posts": 26
+      "score": 2.32,
+      "posts": 27
     },
     "14": {
       "score": 2.15,
       "posts": 24
     },
     "15": {
-      "score": 1.59,
-      "posts": 34
+      "score": 1.61,
+      "posts": 33
     },
     "16": {
-      "score": 2.66,
-      "posts": 33
+      "score": 2.64,
+      "posts": 34
     },
     "17": {
       "score": 1.77,
       "posts": 65
     },
     "18": {
-      "score": 5.06,
-      "posts": 89
+      "score": 5.09,
+      "posts": 88
     },
     "19": {
-      "score": 265.8,
+      "score": 265.72,
       "posts": 80
     },
     "20": {
-      "score": 99.12,
-      "posts": 63
+      "score": 100.72,
+      "posts": 62
     },
     "21": {
-      "score": 4.17,
+      "score": 4.13,
       "posts": 24
     },
     "22": {
@@ -339,7 +338,7 @@
     {
       "compte": "djmvlarosa_officiel",
       "format": "reel",
-      "score": 52.33,
+      "score": 52.44,
       "accroche": "Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ ",
       "lien": "https://www.instagram.com/reel/Dbqki0vti6Y/"
     },
@@ -406,7 +405,7 @@
     },
     "uptown.nice": {
       "abonnes": 1865,
-      "posts_par_semaine": 2.1,
+      "posts_par_semaine": 2,
       "likes": 40,
       "commentaires": 1,
       "taux_pour_cent": 2.31,
@@ -530,7 +529,7 @@
     },
     "dicefm": {
       "abonnes": 93968,
-      "posts_par_semaine": 4,
+      "posts_par_semaine": 3.9,
       "likes": 434,
       "commentaires": 10,
       "taux_pour_cent": 0.47,
@@ -561,7 +560,7 @@
     },
     "boilerroomtv": {
       "abonnes": 2884425,
-      "posts_par_semaine": 9.3,
+      "posts_par_semaine": 8.8,
       "likes": 840,
       "commentaires": 10,
       "taux_pour_cent": 0.03,
@@ -592,7 +591,7 @@
     },
     "partiful": {
       "abonnes": 52401,
-      "posts_par_semaine": 20.9,
+      "posts_par_semaine": 18.5,
       "likes": 0,
       "commentaires": 0,
       "taux_pour_cent": 0,
@@ -623,7 +622,7 @@
     },
     "posh.vip": {
       "abonnes": 103915,
-      "posts_par_semaine": 11,
+      "posts_par_semaine": 10.3,
       "likes": 417,
       "commentaires": 5,
       "taux_pour_cent": 0.4,
@@ -654,7 +653,7 @@
     },
     "timeoutnewyork": {
       "abonnes": 777947,
-      "posts_par_semaine": 11.4,
+      "posts_par_semaine": 10.6,
       "likes": 304,
       "commentaires": 14,
       "taux_pour_cent": 0.04,
@@ -685,7 +684,7 @@
     },
     "duolingo": {
       "abonnes": 5461300,
-      "posts_par_semaine": 6.3,
+      "posts_par_semaine": 6.1,
       "likes": 56716,
       "commentaires": 560,
       "taux_pour_cent": 1.05,
@@ -747,7 +746,7 @@
     },
     "ryanair": {
       "abonnes": 1907293,
-      "posts_par_semaine": 16.3,
+      "posts_par_semaine": 14.8,
       "likes": 825,
       "commentaires": 18,
       "taux_pour_cent": 0.04,
@@ -778,7 +777,7 @@
     },
     "eater": {
       "abonnes": 1599761,
-      "posts_par_semaine": 8.8,
+      "posts_par_semaine": 8.4,
       "likes": 540,
       "commentaires": 17,
       "taux_pour_cent": 0.03,
@@ -809,7 +808,7 @@
     },
     "bringue_party": {
       "abonnes": 92277,
-      "posts_par_semaine": 5,
+      "posts_par_semaine": 4.9,
       "likes": 402,
       "commentaires": 6,
       "taux_pour_cent": 0.44,
@@ -963,11 +962,11 @@
       ]
     },
     "sowetolesprit": {
-      "abonnes": 3438,
-      "posts_par_semaine": 1.2,
-      "likes": 25,
+      "abonnes": 3437,
+      "posts_par_semaine": 1.3,
+      "likes": 35,
       "commentaires": 0,
-      "taux_pour_cent": 0.73,
+      "taux_pour_cent": 1.05,
       "part_reels": 0.72,
       "meilleurs": [
         {
@@ -978,28 +977,28 @@
           "lien": "https://www.instagram.com/p/Dd3ZTzVOmYb/"
         },
         {
+          "format": "carrousel",
+          "likes": 169,
+          "comm": 5,
+          "accroche": "👑🔥 CARIBBEAN ROYAL 2027 – LE 31, ON LE FÊTE EN GRAND ! ❤️",
+          "lien": "https://www.instagram.com/p/DgVU1gWCATB/"
+        },
+        {
           "format": "reel",
           "likes": 113,
           "comm": 5,
           "accroche": "🌴 LA SAUVAGERIE débarque à Antibes ! 🦍🔥",
           "lien": "https://www.instagram.com/reel/DdyahO-Oqak/"
-        },
-        {
-          "format": "reel",
-          "likes": 111,
-          "comm": 2,
-          "accroche": "On se retrouve le 16 octobre à honeyclubjuanlespins pour retrouver LA SAUVAGERIE 🔥",
-          "lien": "https://www.instagram.com/reel/DeBqxneOthk/"
         }
       ]
     },
     "tetris.owl": {
-      "abonnes": 11501,
-      "posts_par_semaine": 1.1,
-      "likes": 128,
-      "commentaires": 47,
-      "taux_pour_cent": 1.49,
-      "part_reels": 0.28,
+      "abonnes": 11458,
+      "posts_par_semaine": 1.3,
+      "likes": 146,
+      "commentaires": 49,
+      "taux_pour_cent": 1.79,
+      "part_reels": 0.36,
       "meilleurs": [
         {
           "format": "reel",
@@ -1010,14 +1009,14 @@
         },
         {
           "format": "carrousel",
-          "likes": 359,
+          "likes": 358,
           "comm": 99,
           "accroche": "🦉Everybody supports women until a woman's doing better than you",
           "lien": "https://www.instagram.com/p/DeeyFgXiCNg/"
         },
         {
           "format": "reel",
-          "likes": 507,
+          "likes": 481,
           "comm": 47,
           "accroche": "enjooyfestival  vous avez encore fait très fort cette année 🙉",
           "lien": "https://www.instagram.com/reel/Ddt0XxMIz3u/"
@@ -1025,38 +1024,38 @@
       ]
     },
     "xka_music": {
-      "abonnes": 32043,
+      "abonnes": 31997,
       "posts_par_semaine": 0.1,
-      "likes": 189,
-      "commentaires": 62,
-      "taux_pour_cent": 0.81,
-      "part_reels": 0.6,
+      "likes": 164,
+      "commentaires": 56,
+      "taux_pour_cent": 0.72,
+      "part_reels": 0.64,
       "meilleurs": [
         {
           "format": "image",
-          "likes": 2660,
+          "likes": 2656,
           "comm": 87,
           "accroche": "Ça y est j’ai 30 ans & je peux dire que je suis une femme épanouie et heureuse ! Je connais la définition du mot « Bonheur » et c’est magnif",
           "lien": "https://www.instagram.com/tv/CfRp9rPK4HM/"
         },
         {
           "format": "image",
-          "likes": 2359,
-          "comm": 95,
-          "accroche": "🤍",
-          "lien": "https://www.instagram.com/p/CYMqzLOqDcN/"
+          "likes": 1779,
+          "comm": 39,
+          "accroche": "Hâte de partir au soleil ☀️ ",
+          "lien": "https://www.instagram.com/p/CcLJE3mKUZo/"
         },
         {
           "format": "image",
-          "likes": 1831,
-          "comm": 80,
-          "accroche": "La vie est faite de choix, pour nous emmener vers la vie que nous rêvons ! ",
-          "lien": "https://www.instagram.com/p/CZM7EY1qT49/"
+          "likes": 446,
+          "comm": 54,
+          "accroche": "“Il faut avoir une musique en soi pour faire danser le monde.” Nietzsche 💋",
+          "lien": "https://www.instagram.com/p/DDfHOn8Ns7B/"
         }
       ]
     },
     "djmvlarosa_officiel": {
-      "abonnes": 3178,
+      "abonnes": 3164,
       "posts_par_semaine": 1.3,
       "likes": 0,
       "commentaires": 1,
@@ -1065,7 +1064,7 @@
       "meilleurs": [
         {
           "format": "reel",
-          "likes": 375,
+          "likes": 376,
           "comm": 32,
           "accroche": "Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ ",
           "lien": "https://www.instagram.com/reel/Dbqki0vti6Y/"
@@ -5365,14 +5364,41 @@
       ]
     },
     "sowetolesprit": {
-      "maj": "2026-11-25T16:34:53.862Z",
-      "abonnes": 3438,
+      "maj": "2026-12-03T15:08:16.626Z",
+      "abonnes": 3437,
       "posts": [
+        {
+          "ts": "2026-12-01T15:36:51+0000",
+          "format": "reel",
+          "likes": 36,
+          "comm": 0,
+          "accroche": "🔥 ADMIRAL T EN SHOWCASE AU BÔBAR 🇬🇵",
+          "caption": "🔥 ADMIRAL T EN SHOWCASE AU BÔBAR 🇬🇵\n\nSi tu connais déjà le refrain de « You and Me » tu sera là ce Vendredi 4 décembre.\n\nUne figure incontournable du dancehall guadeloupéen. Admiral T a fait chanter toute une génération avec « Gwadada » et Mozaïk Kréyòl », en mêlant l’énergie du dancehall aux sonorités de son île et il fait encore danser avec ses dernières sorties musicales qui sont devenus viral.\n\nPour rappel c’est un véritable showman donc vous allez prendre une bonne dose d’énergie, accrochez-vous !\n\nLa Mescla × BÔBAR × Soweto Lesprit\n🎧 DJ Badberone & DJ Delviin Leak aux platines\n🗓️ Ve",
+          "lien": "https://www.instagram.com/reel/DgaS6MbIPbp/"
+        },
+        {
+          "ts": "2026-11-29T17:05:01+0000",
+          "format": "carrousel",
+          "likes": 169,
+          "comm": 5,
+          "accroche": "👑🔥 CARIBBEAN ROYAL 2027 – LE 31, ON LE FÊTE EN GRAND ! ❤️",
+          "caption": "👑🔥 CARIBBEAN ROYAL 2027 – LE 31, ON LE FÊTE EN GRAND ! ❤️\n\nLe jeudi 31 décembre, préparez-vous à vivre un réveillon inoubliable au BOKA CLUB ! 🥂\n\n🎤 ZICIANO • PERNS\n✨ CANDIE en première partie\n🎧 DJ BADBERONE • DJ MITCH • DJ BABTOU • DJ SEVEN\n\n❤️🖤 Dress code : ROUGE & NOIR\n\nPossibilité de restauration uniquement sur réservation à 69€\n\n🎟️ 15 € en prévente | 20 € sur place\n\n📍 Boka Club – Toulon\n\n🔥 La billetterie est ouverte ! Retrouvez le lien Shotgun directement dans notre bio et réservez vos places dès maintenant !\n\n👑 LE 31, TOUT LE MONDE AU CARIBBEAN ROYAL !\n\n#CaribbeanRoyal2027 #Sowe",
+          "lien": "https://www.instagram.com/p/DgVU1gWCATB/"
+        },
+        {
+          "ts": "2026-11-25T17:50:57+0000",
+          "format": "image",
+          "likes": 6,
+          "comm": 0,
+          "accroche": "📅 Samedi 5 DÉCEMBRE 2026",
+          "caption": "📅 Samedi 5 DÉCEMBRE 2026\n🕛 20h00 — 00h45\n\nPRIVILUX & LE MOREX CUSTOM\nvous donnent rendez-vous pour le showcase de TIITOF le samedi 5 Décembre\n\nAfro, Dancehall, Shatta, Bouyon …\nUne seule soirée, VYBZ ONLY BE THERE\n\n« ONE NIGHT, ALL CULTURES «\n\n🎤 TITOF EN SHOWCASE\n🎧 MUSIC : DJ SON BEST | DJ MKILLA\n\nUne nuit, toutes les cultures, une seule ambiance.\n\n━━━━━━━━━━━━━━━━━━━━\n\n📍 ADRESSE :\nMOREX CUSTOM\n11 rue du Lieutenant-Colonel Dubois\n\n🎟️ BILLETTERIE :\n\nhttps://shotgun.live/fr/events/tiitof-en-showcase\n\n⬛ Prévente sur Shotgun : à partir 7,99€\n⬛ Sur place : 15€\n\nENTRÉE SUR PLACE POSSIBLE\n⚠️ QU",
+          "lien": "https://www.instagram.com/p/DgLGsH5oNL_/"
+        },
         {
           "ts": "2026-11-24T19:59:16+0000",
           "format": "reel",
-          "likes": 14,
-          "comm": 0,
+          "likes": 36,
+          "comm": 16,
           "accroche": "🇨🇮 IVOIR 83 : UNE SOIRÉE 100% IVOIRIENNE ! 🔥",
           "caption": "🇨🇮 IVOIR 83 : UNE SOIRÉE 100% IVOIRIENNE ! 🔥\n\nLa Soweto Family vous donne rendez-vous pour une soirée aux couleurs de la Côte d’Ivoire ! 💚🤍🧡\n\nAu programme : ambiance festive, sonorités africaines et saveurs ivoiriennes ! 🌴\n\n🍽️ MENU IVOIRIEN – 35€\n\n• Alloco, foutou banane & sauce graine\n• Ou alloco, riz & sauce graine\n\n🎟️ Entrée comprise dans le prix du menu !\n\n📅 Samedi 5 décembre\n🕗 De 20H à 23H\n📍 Boka Club – Toulon\n\n⚠️ Réservation obligatoire uniquement sur Instagram : sowetolesprit\n\n🎧 Afro | Coupé Décalé | Dembolow | Amapiano | Caraïbeen | Shatta | Zouk | Kompa\n\nLa Côte d’Ivoire ",
           "lien": "https://www.instagram.com/reel/DgIwrZ4o_rA/"
@@ -5380,7 +5406,7 @@
         {
           "ts": "2026-11-08T18:21:06+0000",
           "format": "reel",
-          "likes": 25,
+          "likes": 26,
           "comm": 0,
           "accroche": "🇯🇲🌴 LA JAMAÏCAINE débarque au BOKA CLUB ! 🔥",
           "caption": "🇯🇲🌴 LA JAMAÏCAINE débarque au BOKA CLUB ! 🔥\n\nDirection les Caraïbes pour une nuit aux couleurs de la Jamaïque ! 🇯🇲☀️ Du shatta, du dancehall, de l’afro et toutes les vibes pour faire monter la température ! 🌶️\n\n🎧 MIX BY DJ SEVEN & DJ BADBERONE\n\n📅 Mardi 10 novembre\n⏰ 00H – 05H\n🎟️ Entrée : 10€\n🔥 Veille de jour férié !\n\n📍 BOKA CLUB\n3261 avenue de la Résistance, 83000 Toulon\n\nRamène ta team, prépare ton meilleur déhanché et viens faire trembler le dancefloor ! 🌴💃🏽\n\n#LaJamaïcaine #BokaClub #ToulonByNight #Dancehall #SowetoLesprit",
@@ -5407,7 +5433,7 @@
         {
           "ts": "2026-11-02T20:48:31+0000",
           "format": "image",
-          "likes": 78,
+          "likes": 79,
           "comm": 4,
           "accroche": "SAMEDI 14 NOVEMBRE :",
           "caption": "SAMEDI 14 NOVEMBRE :\n\nSOWETO LESPRIT x PRIVILUX PRÉSENTENT : \n\nTITRE : URBAN SHATTA\nDJ : BADBERONE \nSPÉCIAL GUEST : DJ FLEXTOUCH\n( officiel la mano )\n\nSHOW | AMBIANCE | CADEAUX \n\nENTRÉE : 10€ AVANT 1H | 15€ APRÈS 1H\n\n📍Adresse : BOKA CLUB - 3261 avenue \nde la résistance, 83000 Toulon\n\nINFOS | SNAPCHAT : ESPOIRMB01 | SOWETO_SOWE",
@@ -5425,8 +5451,8 @@
         {
           "ts": "2026-10-19T09:25:46+0000",
           "format": "image",
-          "likes": 56,
-          "comm": 4,
+          "likes": 57,
+          "comm": 5,
           "accroche": "🏀🔥 UNE PAIRE DE JORDAN À GAGNER, ÇA TE DIT ?! 🔥🏀",
           "caption": "🏀🔥 UNE PAIRE DE JORDAN À GAGNER, ÇA TE DIT ?! 🔥🏀\n\nCe samedi, le Boka Club passe en mode JORDAN 🏀🔴 ! Une ambiance US, du gros son et une paire de Jordan à la clé. 👟💥\n\n🎁 TENTE DE REMPORTER TA PAIRE DE JORDAN !\n\n📅 SAMEDI 7 NOVEMBRE\n🕛 00H – 01H : 10€\n🕐 01H – 05H : 15€\n\n🎧 MIX BY dj SEVEN\n\n👟 DRESS CODE :\n🔴 Jordan aux pieds\n🏀 Ou maillot de basket\n\n📍 BOKA CLUB\n3261 avenue de la Résistance, 83000 Toulon\n\n🔥 Sors ta meilleure tenue basket, ramène ta team et viens mettre l’ambiance !\n\n⚠️ Le style peut te faire gagner gros… 👀🏆\n\n#SowetoLesprit #BokaClub #Jordan #JordanGiveaway #Basketbal",
           "lien": "https://www.instagram.com/p/Deq7eYnOwyR/"
@@ -5443,7 +5469,7 @@
         {
           "ts": "2026-10-03T08:51:51+0000",
           "format": "reel",
-          "likes": 111,
+          "likes": 112,
           "comm": 2,
           "accroche": "On se retrouve le 16 octobre à honeyclubjuanlespins pour retrouver LA SAUVAGERIE 🔥",
           "caption": "On se retrouve le 16 octobre à honeyclubjuanlespins pour retrouver LA SAUVAGERIE 🔥\n\nDj Badberone et Dj Killa seront présent pour vous faire danser toute la night 🥵\n\nOn vous attend nombreux et nombreuses pour une soirée où tout est permis 🥵🔥",
@@ -5533,7 +5559,7 @@
         {
           "ts": "2026-08-30T11:05:32+0000",
           "format": "reel",
-          "likes": 8,
+          "likes": 9,
           "comm": 0,
           "accroche": "🚨 🍑 EJAY DÉBARQUE À TOULON POUR LA PREMIERE FOIS 🍑 🚨 ",
           "caption": "🚨 🍑 EJAY DÉBARQUE À TOULON POUR LA PREMIERE FOIS 🍑 🚨 \n\nLe samedi 15 août, Privilux & Soweto l’esprit s’associe pour la première fois, et vous prépare un Showcase exclusif avec EJAY, DJ officiel d’SDM pour vivre une soirée 100 % Shatta 💥 \n\nAu programme :\n🍑 Une ambiance survoltée\n🎶 Les plus gros sons Shatta, Dancehall, Afro & Urban jusqu’au bout de la nuit.\n\n📍 BOKA CLUB\n3261 Avenue de la Résistance, 83000 Toulon\n 🎟️ Tarifs :\n* ��10€ en prévente (lien en bio)\n* ��15€ sur place\n\nViens avec ton équipe, chauffe le dancefloor et prépare-toi à une nuit qui risque de faire parler d’elle longte",
@@ -5565,45 +5591,45 @@
           "accroche": "🎥 Showcase Tiitof",
           "caption": "🎥 Showcase Tiitof",
           "lien": "https://www.instagram.com/p/DbGXh_MDMuX/"
-        },
-        {
-          "ts": "2026-07-22T15:01:05+0000",
-          "format": "carrousel",
-          "likes": 18,
-          "comm": 0,
-          "accroche": "🎥 Showcase Tiitof",
-          "caption": "🎥 Showcase Tiitof",
-          "lien": "https://www.instagram.com/p/DbGXRELjsJ4/"
-        },
-        {
-          "ts": "2026-07-22T14:59:56+0000",
-          "format": "carrousel",
-          "likes": 14,
-          "comm": 0,
-          "accroche": "🎥 Showcase Tiitof",
-          "caption": "🎥 Showcase Tiitof",
-          "lien": "https://www.instagram.com/p/DbGXIpQDlTd/"
-        },
-        {
-          "ts": "2026-07-09T18:19:31+0000",
-          "format": "reel",
-          "likes": 32,
-          "comm": 1,
-          "accroche": "🇯🇲 LA JAMAÏCAINE #3 🇯🇲",
-          "caption": "🇯🇲 LA JAMAÏCAINE #3 🇯🇲\n\nVous l’attendiez… elle est de retour ! 🔥\nAprès deux éditions mémorables, La Jamaïcaine revient pour une 3ᵉ édition encore plus caliente. 🌴💚💛🖤\n\nPréparez-vous à une nuit 100% vibes :\n🎶 Dancehall • Shatta • Afro • Reggae • Kompa\n🎧 DJ KILLA x DJ BAD\n🗓️ Samedi 11 juillet\n🕙 22h - 03h\n📍 Haely’s Café, Six-Fours-les-Plages\n🎟️ Entrée gratuite\n\nViens avec ton meilleur outfit aux couleurs de la Jamaïque 🇯🇲 et laisse le reste au son des basses. Une seule mission : profiter jusqu’au bout de la nuit. 🍹🔥\n\nLa 3ᵉ s’annonce déjà légendaire… Tu connais l’adresse. 😏\n\n#La",
-          "lien": "https://www.instagram.com/reel/DalPmKZueQ7/"
         }
       ]
     },
     "tetris.owl": {
-      "maj": "2026-11-25T16:34:53.862Z",
-      "abonnes": 11501,
+      "maj": "2026-12-03T15:08:16.626Z",
+      "abonnes": 11458,
       "posts": [
+        {
+          "ts": "2026-12-02T16:55:11+0000",
+          "format": "reel",
+          "likes": 220,
+          "comm": 73,
+          "accroche": "MERCI 2026 🥹🥹🥹🥹",
+          "caption": "MERCI 2026 🥹🥹🥹🥹\nAussi loin que je me souvienne, \nJ'ai toujours eu cette envie presque insatiable de vivre plusieurs vies en une seule. \nDe découvrir ailleurs, de commencer de nouveaux projets, d'apprendre de nouvelles choses sans forcément savoir où tout ça allait me mener.\nJe n'ai jamais rêvé de monter sur scène. \n\nJ'ai simplement toujours cherché un moyen de m'exprimer et ça a toujours été à travers la musique, elle a accompagné toutes les versions de moi, mes contradictions, mes périodes de doute et de noirceur, comme mes plus grands moments de bonheur.\n\nJ'ai vu ma fille grandir pendant",
+          "lien": "https://www.instagram.com/reel/DgdB_OAO_qU/"
+        },
+        {
+          "ts": "2026-11-29T15:03:41+0000",
+          "format": "carrousel",
+          "likes": 181,
+          "comm": 42,
+          "accroche": "12 decembre : pas de warmup - pas de closing - juste moi toute la nuit pour une soiree speciale au boumboum_montpellier ",
+          "caption": "12 decembre : pas de warmup - pas de closing - juste moi toute la nuit pour une soiree speciale au boumboum_montpellier \n\n18 decembre : le Noel absurde de saucisses_mafia avec des artistes de fou au diezewarehouse , on s'y retrouve pour le warmup dès l'ouverture ❤️\n\nNYE -> TO BE ANNOUNCED \nAFTER NYE -> TO BE ANNOUNCED \n\nShooting photo by studioclotis - jordan_couche",
+          "lien": "https://www.instagram.com/p/DgVG54xiFUR/"
+        },
+        {
+          "ts": "2026-11-26T18:59:40+0000",
+          "format": "reel",
+          "likes": 120,
+          "comm": 25,
+          "accroche": "Je participe au dj contest de l'after illusion.rave ",
+          "caption": "Je participe au dj contest de l'after illusion.rave \n\n🤞🤞🤞\n\nnosignal.mtp",
+          "lien": "https://www.instagram.com/reel/DgNzPzBIekM/"
+        },
         {
           "ts": "2026-11-24T12:30:08+0000",
           "format": "reel",
-          "likes": 128,
-          "comm": 43,
+          "likes": 149,
+          "comm": 52,
           "accroche": "Je m'attendais à ce que ce soit incroyable, je ne m'attendais pas à ce que ce soit SI INCROYABLE ",
           "caption": "Je m'attendais à ce que ce soit incroyable, je ne m'attendais pas à ce que ce soit SI INCROYABLE \n\nVous avez été phenomenaux, avec la No signal, nous sommes ravis de l'engouement que cet événement a eu. Vous avez été très très nombreux et c'était exceptionnel \n\nENORME MERCI aux plus fidèles d'entre vous\nENORME MERCI aux nouveaux qui nous ont découvert ce weekend et nous ont fait confiance \nENORME MERCI AUX 17 DJS qui ont joué le jeu du b2b \nENORME MERCI AU puravida.montpellier pour leur acceuil \n\nJe n'ajouterais qu'une chose : \n\nRENDEZ VOUS EN 2027 ❤️🦉\n\n📹 margot_antoine_\n\nTrack id schrotthag",
           "lien": "https://www.instagram.com/reel/DgH8rxuIX3j/"
@@ -5611,8 +5637,8 @@
         {
           "ts": "2026-11-19T16:41:23+0000",
           "format": "carrousel",
-          "likes": 39,
-          "comm": 23,
+          "likes": 45,
+          "comm": 24,
           "accroche": "Thailande / part3 / ",
           "caption": "Thailande / part3 / \n\naether_bkk \ncha.tds \nloadjaxx \nbatlex_",
           "lien": "https://www.instagram.com/p/Df7iInDiBR4/"
@@ -5620,8 +5646,8 @@
         {
           "ts": "2026-11-16T16:46:03+0000",
           "format": "carrousel",
-          "likes": 66,
-          "comm": 25,
+          "likes": 70,
+          "comm": 26,
           "accroche": "On est biiiiiien là ",
           "caption": "On est biiiiiien là \n\nBouh\n\nMeilleur soupe de ma vie \n\nMeilleur team cha.tds loadjaxx batlex_ \n\nBouh\n\nRe bouh (oui j'ai zéro inspi ce soir) \n\nNon je ne suis pas riche. C'est juste la thailande qui coûte pas cher. \n\nRiche de mes souvenirs par contre , oui. \n\nEt c'est pas de l'i.a \n\nBangkok by night \n\n🦂🦂 joyeux anniversaire very soon à tous les scorpions ♏️ \n\nSawadi kaaaa \n\nPour vous prouver que j'étais bien là \n\nPour vous prouver que j'étais bien là mais de face \n\n😲",
           "lien": "https://www.instagram.com/p/Dfz0SPvCDwF/"
@@ -5638,7 +5664,7 @@
         {
           "ts": "2026-11-05T18:07:29+0000",
           "format": "carrousel",
-          "likes": 102,
+          "likes": 101,
           "comm": 32,
           "accroche": "Je vous ai soûlé avec mes storys en thailande alors j'ai décidé de vous envoyer les photos les plus random que j'ai dans ma pellicule de ces",
           "caption": "Je vous ai soûlé avec mes storys en thailande alors j'ai décidé de vous envoyer les photos les plus random que j'ai dans ma pellicule de ces 15 derniers jours. \n\n1. Quand j'ai attendu 7 h mon vol apres m'être déjà tapé 7h de vol mais que l'aéroport de Doha est tellement confortable que c'est pas grave en fait \n\nMay your delulu become trululu \n\nAnd your problems goes byelulu\n\nSo you can finally chillulu\n\nQuand tu te disais justement ne pas comprendre pourquoi les gens se COLLENT au carrousel de bagages et empêchent ceux qui voient leur bagage de les recuperer et que ce mec random decide de s'as",
@@ -5656,7 +5682,7 @@
         {
           "ts": "2026-10-14T16:11:24+0000",
           "format": "carrousel",
-          "likes": 359,
+          "likes": 358,
           "comm": 99,
           "accroche": "🦉Everybody supports women until a woman's doing better than you",
           "caption": "🦉Everybody supports women until a woman's doing better than you\n\nEverybody wants you to love yourself until you actually do\n\nIt was something about her hair, so perfectly fallen\n\nShe was nice, and smart, and funny, and got everything she wanted\n\nAnd she does charity, isn't that the most obnoxious thing you've heard?\n\nHer popularity, she's too pretty for her own good\n\nShe's probably self-centered, we hate her and she's nothing\n\nIf everybody leaves her, then she had it coming\n\nIs there anything you'd like to put on the record\n\nYou know, while everyone is listening?\n\nI would like it to be known ",
@@ -5665,16 +5691,16 @@
         {
           "ts": "2026-10-12T16:49:52+0000",
           "format": "reel",
-          "likes": 74,
+          "likes": 76,
           "comm": 37,
           "accroche": "🦉Gotta drop the acid 🦉",
-          "caption": "🦉Gotta drop the acid 🦉\nIf you wanna have some fun😋\nCome with me, ecstasy🤭\n303 101 🚀\n\nenjooyfestival 💜😍\n track id : marievaunt 303 101\n📹 benalavideo",
+          "caption": "🦉Gotta drop the acid 🦉\nIf you wanna have some fun😋\nCome with me, ecstasy🤭\n303 101 🚀❤️‍🔥\n\nenjooyfestival 💜😍\n track id : marievaunt 303 101\n📹 benalavideo",
           "lien": "https://www.instagram.com/reel/DeZsPg3Iv_2/"
         },
         {
           "ts": "2026-10-08T16:00:01+0000",
           "format": "carrousel",
-          "likes": 162,
+          "likes": 161,
           "comm": 88,
           "accroche": "J’ai l’immense absence d’honneur de vous annoncer officiellement que je n'ai PAS été selectionné dans le top 100 DJ MAG 2026 djmagfr 🏆❌",
           "caption": "J’ai l’immense absence d’honneur de vous annoncer officiellement que je n'ai PAS été selectionné dans le top 100 DJ MAG 2026 djmagfr 🏆❌\n\nAprès des années de travail, des centaines d’heures derrière les platines, des nuits beaucoup trop courtes, des kilomètres, des festivals, des clubs, des drops douteux et un nombre préoccupant d’acouphènes… le résultat est enfin pas là :\n\n#180000 and beyond — 📉 (paraît que nous sommes + de 180000 artistes techno dans le monde )\n\nJe ne pourrais pas être moins fière de moi. 🥹\n\nJe tiens à ne remercier absolument personne pour cette non-récompense.\n\nNi mon pub",
@@ -5692,7 +5718,7 @@
         {
           "ts": "2026-09-30T16:10:52+0000",
           "format": "carrousel",
-          "likes": 167,
+          "likes": 166,
           "comm": 42,
           "accroche": "Before studioclotis shooting with jordan_couche ",
           "caption": "Before studioclotis shooting with jordan_couche \n📸 smilingflore ❤️\n\n☆~~~~~~~~~~~~~~~~~~~~☆~~~~~~~~~~~~~~~~~~~~☆\n\n-> 02/10 -> boumboum_montpellier X unknownboy_off \n-> 03/10 -> yoka_airport_sttropez X eemoz_prz & 9h_aoa \n-> 10/10 -> nosignal.mtp (get.a.room.events & mor.circle ) puravida.montpellier",
@@ -5701,7 +5727,7 @@
         {
           "ts": "2026-09-25T16:00:15+0000",
           "format": "reel",
-          "likes": 507,
+          "likes": 481,
           "comm": 47,
           "accroche": "enjooyfestival  vous avez encore fait très fort cette année 🙉",
           "caption": "enjooyfestival  vous avez encore fait très fort cette année 🙉\n12 000 personnes, une énergie de malade, une prog de dingue, du très très lourd du début à la fin.\n\nEt moi au milieu de tout ça, avec 1h pour faire lever des bras… pendant que mes jambes improvisaient un truc qu’aucun chorégraphe n’aurait validé 😭 \n\nÉnorme merci à toute l’équipe d’Enjooy pour votre confiance une nouvelle fois, pour l’accueil, l’énergie et cette édition complètement folle.\n\nEt merci à vous surtout sur la boiler, parce que vous avez rendu ce moment énorme. 🤍\n\nENJOOY 2026, c’était beaucoup trop bien. 🔥\n\nENORME MERC",
@@ -5719,7 +5745,7 @@
         {
           "ts": "2026-09-15T17:02:04+0000",
           "format": "carrousel",
-          "likes": 212,
+          "likes": 211,
           "comm": 53,
           "accroche": "Aussi excitée qu'un pop corn dans une casserole",
           "caption": "Aussi excitée qu'un pop corn dans une casserole\nAussi excitée qu'un acarien dans le métro \nAussi excitée qu'un labrador qui voit une flaque de boue \nAussi excitee qu'un fetichiste des pieds dans un magasin de tongs \n\nEt toi tu es excité comment à propos d'enjooyfestival ? 🥹🥹🥹🥹\n\n-> 19 /09 enjooy festival - boiler stage \n-> 26 /09 terminus_cruzy\n-> 02/10 boumboum_montpellier \n-> 03/10 yoka_airport_sttropez \n-> 10/10 nosignal.mtp get.a.room.events puravida.montpellier mor.circle \n\n----18/10 -> 1/11 -------> thailande 🇹🇭\n\nPuis de retour pour de nouvelles dates en novembre ❤️\nÀ samedi !\n\n📸 u",
@@ -5728,7 +5754,7 @@
         {
           "ts": "2026-09-09T16:52:57+0000",
           "format": "carrousel",
-          "likes": 115,
+          "likes": 114,
           "comm": 54,
           "accroche": "BON... J'AI VACHEMENT TARDÉ À POSTER MAIS C'EST ENFIN FAIT.",
           "caption": "BON... J'AI VACHEMENT TARDÉ À POSTER MAIS C'EST ENFIN FAIT.\nDE TOUTE FAÇON IL PARAIT QUE ÇA SERT À RIEN D'ÉCRIRE EN LEGENDE ET QUE LES IMAGES SUFFISENT PARCE PLUS PERSONNE NE LIT EN DESSOUS DES IMAGES MAINTENANT. SI TU AS LU JUSQU'ICI C'EST QUE TU N'EST PAS COMME LES AUTRES , PROUVE LE ET ÉCRIT \"J'ADORE LES MARSUPIAUX\" EN COMMENTAIRE.\n\nOUI j'écris en majuscule parce que revoir les images m'ont donné de l'énergie \nCoucou la.punky vous me manquez ❤️🦉",
@@ -5737,8 +5763,8 @@
         {
           "ts": "2026-08-31T16:36:46+0000",
           "format": "carrousel",
-          "likes": 111,
-          "comm": 97,
+          "likes": 110,
+          "comm": 98,
           "accroche": "Tu n'as pas ta place pour enjooyfestival et tu n'as plus de sous parce que tu as trop fait la bringue cet été ? ",
           "caption": "Tu n'as pas ta place pour enjooyfestival et tu n'as plus de sous parce que tu as trop fait la bringue cet été ? \nJe débarque avec mes 2x1 place à faire gagner 🥰\n\nRaconte moi ta meilleure anecdote de soiree en commentaire et si ton anecdote remporte le + de like, tu gagnes ta place ! \n\nLes 2 commentaires qui auront eu le + de likes gagnent une place pour cet event de dingue le 19 septembre à montpellier avec trinix , mosimann , yann_muller , upsilone_paris , durdenhauer , montrouge.music supermassivemusic , moi même et j'en passe ! \n\nConditions : \n\nTu dois me suivre sur insta, taguer un/une po",
           "lien": "https://www.instagram.com/p/DctiA0PCPEX/"
@@ -5746,7 +5772,7 @@
         {
           "ts": "2026-08-27T15:51:28+0000",
           "format": "reel",
-          "likes": 147,
+          "likes": 146,
           "comm": 61,
           "accroche": "SELF PRESERVATION IS OUT ! ",
           "caption": "SELF PRESERVATION IS OUT ! \n\nLe public me sort souvent cette phrase en fin de set et en sortant cette nouvelle track \"self Preservation\" ( qui porte un titre assez parlant pour moi), je voulais revenir sur cette fameuse phrase : \" je te souhaite d’exploser en tant qu’artiste.\"\n\nLa vérité assumée est que je n’ai jamais rêvé d’exploser.\n\nParce qu’une explosion, c’est spectaculaire, oui mais c’est aussi brutal, soudain, parfois destructeur et parfois juste éphémère et hypocrite.\nJe n’ai aucune envie de sacrifier ce que j’aime dans la musique pour correspondre à la définition que les autres se fon",
@@ -5796,40 +5822,31 @@
           "accroche": "NEXT 3 WEEKS GIGS JUST WAITING FOR YOU TO SHOW UP ❤️",
           "caption": "NEXT 3 WEEKS GIGS JUST WAITING FOR YOU TO SHOW UP ❤️\n\nTONIGHT \n\n0:00 - 2:00 -> _tetris_party_ \n\nTOMORROW \n\nClosing -> mor.circle -> viavino , entre vignes \n\n01ER AOUT\n\nAFTER FESTIVAL-> diezewarehouse , MTP\n\n08 AOUT \n\nla.punky festival - Mayans rave -> La Favela, Narbonne \n\n15 AOUT \n\nTo be announced \n\n📸 MALAGA MUSIC MUSEUM",
           "lien": "https://www.instagram.com/p/DbLtdD2iI7e/"
-        },
-        {
-          "ts": "2026-07-14T16:28:28+0000",
-          "format": "carrousel",
-          "likes": 189,
-          "comm": 73,
-          "accroche": "Je vous présente Self Preservation, mon prochain titre, qui sortira le 26 août sur onna_music",
-          "caption": "Je vous présente Self Preservation, mon prochain titre, qui sortira le 26 août sur onna_music\n\nC’est un morceau un peu à part, presque une introduction. Il ne rentre pas vraiment dans les cases habituelles de ce que je propose depuis le début de ma carrière car il se propose davantage comme une transition, un passage vers autre chose, mais aussi comme une manière d’assumer pleinement que je n’ai pas envie de rentrer dans une case.\n\nSelf Preservation, c’est choisir de rester entière plutôt que de me perdre en essayant d’aller plus loin.\nC'est ce moment où l’on cesse de confondre le mouvement av",
-          "lien": "https://www.instagram.com/p/Dax66C_iKDC/"
-        },
-        {
-          "ts": "2026-07-05T13:36:35+0000",
-          "format": "carrousel",
-          "likes": 100,
-          "comm": 36,
-          "accroche": "Plaisir immense d'être de retour cette année sur la boiler stage pour enjooyfestival 🥹",
-          "caption": "Plaisir immense d'être de retour cette année sur la boiler stage pour enjooyfestival 🥹\n\nPresque un an depuis la dernière, un record de festivaliers, des artistes de dingue sur toutes les scenes, un souvenir impossible à oublier lorsque mosimann a pris le relai derriere moi, l'énergie etait dingue, vous étiez dingues, j'étais dingue, c'était DINGUE \n\ncette année ils font encore tres fort et je ne pourrais etre plus heureuse de revenir defoncer la scene.\n\nÉnorme merci à la team enjooy pour leur confiance 🙏 \n\nRetour en images de mon passage sur enjooy l'an dernier \n\n🦉❤️🩷❤️🩷❤️🩷❤️🩷🦉",
-          "lien": "https://www.instagram.com/p/DaacFSBiBRt/"
-        },
-        {
-          "ts": "2026-07-02T16:21:31+0000",
-          "format": "carrousel",
-          "likes": 65,
-          "comm": 43,
-          "accroche": "Retour en image sur la Conjuration des dames à l' abbayedevalmagne_ 🥰 avec leblanc",
-          "caption": "Retour en image sur la Conjuration des dames à l' abbayedevalmagne_ 🥰 avec leblanc\n\nBonheur \n\n🦉❤️",
-          "lien": "https://www.instagram.com/p/DaTAkoDCKIK/"
         }
       ]
     },
     "xka_music": {
-      "maj": "2026-11-25T16:34:53.862Z",
-      "abonnes": 32043,
+      "maj": "2026-12-03T15:08:16.626Z",
+      "abonnes": 31997,
       "posts": [
+        {
+          "ts": "2026-11-27T11:38:26+0000",
+          "format": "carrousel",
+          "likes": 0,
+          "comm": 10,
+          "accroche": "Mon évidence ♡",
+          "caption": "Mon évidence ♡",
+          "lien": "https://www.instagram.com/p/DgPl0x-iNWb/"
+        },
+        {
+          "ts": "2026-11-26T12:26:04+0000",
+          "format": "reel",
+          "likes": 0,
+          "comm": 33,
+          "accroche": "MERCI à tous pour votre énergie au  divergent_festival c’était fou ! 🔥 ",
+          "caption": "MERCI à tous pour votre énergie au  divergent_festival c’était fou ! 🔥 \n\n📸: photographeflorianmathieu33 \n\n#FestivalDJ #FestivalVibes #EDM #LiveDJ #crowdenergy",
+          "lien": "https://www.instagram.com/reel/DgNGIAFICzw/"
+        },
         {
           "ts": "2026-09-24T17:37:46+0000",
           "format": "reel",
@@ -5844,8 +5861,8 @@
           "format": "reel",
           "likes": 0,
           "comm": 54,
-          "accroche": "Thank you for everything ♡ ",
-          "caption": "Thank you for everything ♡ \n\n🎥: _nathandebray_ \n\n#dj #festival #techno #girls #electronicmusıc",
+          "accroche": "Thank you Bordeaux for everything ♡ ",
+          "caption": "Thank you Bordeaux for everything ♡ \n\n🎥: _nathandebray_ \n\n#dj #festival #techno #girls #electronicmusıc",
           "lien": "https://www.instagram.com/reel/Db_VTJ3ha4E/"
         },
         {
@@ -5860,7 +5877,7 @@
         {
           "ts": "2026-08-05T10:08:13+0000",
           "format": "reel",
-          "likes": 134,
+          "likes": 135,
           "comm": 49,
           "accroche": "MERCI ♡ ",
           "caption": "MERCI ♡ \nMille merci à tous, une énergie de folie, merci à osmosefest pour l’invitation et l’accueil incroyable ! C’était magique ! ✨ \n\n#festival #techno #rave #dj #djgirl \n\n📹: _nathandebray_",
@@ -5878,8 +5895,8 @@
         {
           "ts": "2026-05-15T09:44:36+0000",
           "format": "reel",
-          "likes": 199,
-          "comm": 104,
+          "likes": 200,
+          "comm": 103,
           "accroche": "Mon remix de « Running Up That Hill » de Kate Bush est enfin disponible ✨",
           "caption": "Mon remix de « Running Up That Hill » de Kate Bush est enfin disponible ✨\nUne parenthèse émotionnelle que j’avais besoin de créer. Le lien soundcloud est dispo dans ma bio ! ♡ \n\n#festival #techno #dj #music #emotion \n\nTournage effectué à labastidedubonrepos , merci pour l’accueil incroyable ♡\nCaptation : jayh_\nInspi : strangerthings.things",
           "lien": "https://www.instagram.com/reel/DYWs691Bw7P/"
@@ -5887,7 +5904,7 @@
         {
           "ts": "2026-04-06T18:22:14+0000",
           "format": "carrousel",
-          "likes": 189,
+          "likes": 190,
           "comm": 65,
           "accroche": "Merci pour ces moments magiques avec vous, hâte de vous revoir 🦄 poneyclub_festival ! ",
           "caption": "Merci pour ces moments magiques avec vous, hâte de vous revoir 🦄 poneyclub_festival ! \n\n#festival #dj #techno #guadeloupe #passion",
@@ -5924,7 +5941,7 @@
           "ts": "2025-12-26T16:42:34+0000",
           "format": "reel",
           "likes": 164,
-          "comm": 94,
+          "comm": 93,
           "accroche": "« Cradle of the universe » ",
           "caption": "« Cradle of the universe » \n\n2e track né entre le ciel et la terre,\nentre l’origine de tout… et le retour à l’essentiel.\n\nFerme les yeux, monte le son,\net dis-moi ce que ça te fait ressentir 🤍 \n\nA track born between sky and earth,\nbetween the origin of everything… and the return to what truly matters.\n\nClose your eyes, turn the volume up,\nand tell me how it makes you feel 🤍\n\n📹: _nathandebray_ \n\n#melodictechno\n#newmusicfriday\n#technomusic\n#independentartist\n#electronicmusic",
           "lien": "https://www.instagram.com/reel/DSu9DNgCDIs/"
@@ -5933,7 +5950,7 @@
           "ts": "2025-12-22T16:27:57+0000",
           "format": "reel",
           "likes": 102,
-          "comm": 111,
+          "comm": 110,
           "accroche": "Hâte de vous retrouver pour le nouvel an, au festival osmosefest & la.molecule ! 🥳",
           "caption": "Hâte de vous retrouver pour le nouvel an, au festival osmosefest & la.molecule ! 🥳\n\n#festival #music #bordeaux #techno #foryou",
           "lien": "https://www.instagram.com/reel/DSkoqgtCM2m/"
@@ -5941,8 +5958,8 @@
         {
           "ts": "2025-12-12T11:21:45+0000",
           "format": "reel",
-          "likes": 178,
-          "comm": 52,
+          "likes": 179,
+          "comm": 51,
           "accroche": "Nothing beats this feeling 🎶",
           "caption": "Nothing beats this feeling 🎶\n\n#reels #reelsinstagram #viralreels #musicreels #ᴇxᴘʟᴏʀᴇᴘᴀɢᴇ",
           "lien": "https://www.instagram.com/reel/DSKVSvaiCrH/"
@@ -5951,7 +5968,7 @@
           "ts": "2025-11-28T10:51:47+0000",
           "format": "reel",
           "likes": 203,
-          "comm": 90,
+          "comm": 88,
           "accroche": "My first track, Gaia’s Whisper.",
           "caption": "My first track, Gaia’s Whisper.\nA vibration from within 💋\n\nOut now on all platforms.\n\n📸 : _nathandebray_ \n\n#newmusic #outnow #melodictechno #femaledj #reelstrending",
           "lien": "https://www.instagram.com/reel/DRmPBX3CMxi/"
@@ -5960,7 +5977,7 @@
           "ts": "2025-10-06T14:03:52+0000",
           "format": "reel",
           "likes": 289,
-          "comm": 90,
+          "comm": 88,
           "accroche": "Cette sensation … ",
           "caption": "Cette sensation … \nSoon 🤫\n\n📹: klv_production / _nathandebray_ \n📸 : ocean.lrg.studio \n\n#festival #music #passion #onelife #fyp #foryou #techno",
           "lien": "https://www.instagram.com/reel/DPeG6eeCPby/"
@@ -6022,7 +6039,7 @@
         {
           "ts": "2022-06-26T17:01:33+0000",
           "format": "image",
-          "likes": 2660,
+          "likes": 2656,
           "comm": 87,
           "accroche": "Ça y est j’ai 30 ans & je peux dire que je suis une femme épanouie et heureuse ! Je connais la définition du mot « Bonheur » et c’est magnif",
           "caption": "Ça y est j’ai 30 ans & je peux dire que je suis une femme épanouie et heureuse ! Je connais la définition du mot « Bonheur » et c’est magnifique !\nJe suis fière du chemin que j’ai parcouru, mais surtout fière d’avoir été une femme droite et en accord avec moi-même! \nJe remercie l’univers de m’avoir offert des enfants merveilleux Sans oublier ma famille et mes amis à qui je souhaite l’épanouissement et le bonheur 🙏🤍\n\n#happybirthday #love #chill #smile #epanouissement",
@@ -6036,30 +6053,12 @@
           "accroche": "Hâte de partir au soleil ☀️ ",
           "caption": "Hâte de partir au soleil ☀️ \n& vous ?",
           "lien": "https://www.instagram.com/p/CcLJE3mKUZo/"
-        },
-        {
-          "ts": "2022-01-26T17:37:21+0000",
-          "format": "image",
-          "likes": 1831,
-          "comm": 80,
-          "accroche": "La vie est faite de choix, pour nous emmener vers la vie que nous rêvons ! ",
-          "caption": "La vie est faite de choix, pour nous emmener vers la vie que nous rêvons ! \nDis moi quel est ton rêve ? \n\n#naturelle #loveyou #foryou",
-          "lien": "https://www.instagram.com/p/CZM7EY1qT49/"
-        },
-        {
-          "ts": "2022-01-01T18:43:48+0000",
-          "format": "image",
-          "likes": 2359,
-          "comm": 95,
-          "accroche": "🤍",
-          "caption": "🤍",
-          "lien": "https://www.instagram.com/p/CYMqzLOqDcN/"
         }
       ]
     },
     "djmvlarosa_officiel": {
-      "maj": "2026-11-25T16:34:53.862Z",
-      "abonnes": 3178,
+      "maj": "2026-12-03T15:08:16.626Z",
+      "abonnes": 3164,
       "posts": [
         {
           "ts": "2026-10-27T16:36:25+0000",
@@ -6181,7 +6180,7 @@
         {
           "ts": "2026-08-17T15:30:19+0000",
           "format": "reel",
-          "likes": 226,
+          "likes": 225,
           "comm": 2,
           "accroche": "1 an sépare ses deux vidéos - MV LA ROSA 🥵🫢 ",
           "caption": "1 an sépare ses deux vidéos - MV LA ROSA 🥵🫢 \n#fyp #pourtoi #party #dj #soirée",
@@ -6235,7 +6234,7 @@
         {
           "ts": "2026-08-05T16:33:18+0000",
           "format": "reel",
-          "likes": 375,
+          "likes": 376,
           "comm": 32,
           "accroche": "Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ ",
           "caption": "Closing adixia + Le Roi de Lloret de Mar à la fin de la vidéo… ⭐️⭐️🌶️ \n\n#fyp #pourtoi #dj #soirée #lloretdemar",
