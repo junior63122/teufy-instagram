@@ -7,6 +7,28 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "CASSÉ-NOISETTE",
+      "start": "2026-12-08T19:00:00.000Z",
+      "venue": "À confirmer (probable Nice)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgfIncQlCV5/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/939516523_18453655234131431_7502828909887949398_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZDQ0aWvMl0sQ7kNvwH2JFfX&_nc_oc=AdrRgFLnD9Q5AW1ddEygJ_BxaSfEkBIU8i8JPJp09PqbJtMqbQKAgLzPM2Vtcv3Ur-A&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=rHCbOSu9WmnWOcTkmdpLYg&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
+      "price": null,
+      "tags": [],
+      "description": "Le 8 décembre, le collectif Palais Nikaïa lance CASSÉ‑NOISETTE, une nuit dédiée aux sons électro et aux beats qui font bouger la Côte d’Azur. Le lieu exact reste à confirmer, mais l’événement se prépare à attirer les jeunes de 17 à 30 ans avec une programmation surprise. Inscris‑toi au concours Instagram pour tenter de gagner tes invitations, et prépare‑toi à danser jusqu’au bout de la nuit. Dress‑code libre, entrée gratuite sur tirage au sort, alors reste à l’affût des annonces du club.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "Concours Instagram, première édition du concept, date proche du week‑end.",
+      "accroche": "CASSÉ-NOISETTE le 8 décembre, une soirée qui promet une ambiance électro‑débridée au cœur de Nice.",
+      "instagram": [
+        "palaisnikaia"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram",
       "name": "The biggest Party to welcome 2027",
       "start": "2026-12-31T22:00:00.000Z",
@@ -5791,6 +5813,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-04T13:12:04.245Z",
+  "maj_instagram": "2026-12-04T15:12:57.068Z",
   "echec_web": "2026-12-04T14:13:48.162Z"
 }

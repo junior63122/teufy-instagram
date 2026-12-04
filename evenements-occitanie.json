@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30T22:17:15.325Z",
+  "maj": "2026-12-04T15:12:57.068Z",
   "evenements": [
     {
       "source": "eventbrite",
@@ -17,7 +17,14 @@
       "popularite": null,
       "confiance": 0.9,
       "verifie": true,
-      "instagram": []
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "eventbrite.com",
+          "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
+          "prix": 0
+        }
+      ]
     },
     {
       "source": "eventbrite",
