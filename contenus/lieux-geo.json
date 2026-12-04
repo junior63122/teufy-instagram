@@ -1290,7 +1290,7 @@
  "inky bar|menton": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-18T23:07:43.601Z",
+  "le": "2026-12-04T09:00:53.650Z",
   "adr": true
  },
  "k27|six-fours-les-plages": {
@@ -1331,12 +1331,12 @@
  "le spot (hotel plein large)|bandol": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-18T23:07:54.541Z"
+  "le": "2026-12-04T09:00:58.205Z"
  },
  "les bains deli bo|villefranche-sur-mer": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-18T23:08:00.502Z"
+  "le": "2026-12-04T09:01:03.918Z"
  },
  "madame amore|hyeres": {
   "lat": 43.08276,
@@ -1361,7 +1361,7 @@
  "rhumerie ferdinand|menton": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-18T23:08:08.642Z"
+  "le": "2026-12-04T09:01:06.223Z"
  },
  "slammers|monaco": {
   "lat": 43.73413,
@@ -2270,5 +2270,30 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-12-03T15:10:26.815Z"
+ },
+ "le dix‑huit, 18 boulevard carabacel, nice|nice": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-04T09:00:47.560Z"
+ },
+ "bistro canaille|saint-tropez": {
+  "lat": 43.27279,
+  "lng": 6.64111,
+  "le": "2026-12-04T09:01:07.767Z"
+ },
+ "le saintbarth|saint-tropez": {
+  "lat": 43.21671,
+  "lng": 6.61155,
+  "le": "2026-12-04T09:01:11.750Z"
+ },
+ "local saint michel|beausoleil": {
+  "lat": 43.76032,
+  "lng": 7.45561,
+  "le": "2026-12-04T09:01:16.700Z"
+ },
+ "le petit bain|saint-tropez": {
+  "lat": 43.09286,
+  "lng": 6.16341,
+  "le": "2026-12-04T09:01:19.126Z"
  }
 }

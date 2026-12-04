@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T20:23:52.216Z",
+ "maj": "2026-12-04T09:02:52.136Z",
  "evenements": [],
  "sites": {
   "https://www.jimmyz.com": {
@@ -14,12 +14,12 @@
    "lieu": "Blue Gin",
    "erreur": "fetch failed"
   },
-  "https://www.sunset-beausoleil.com": {
-   "lieu": "Le Sunset",
-   "erreur": "fetch failed"
-  },
   "https://www.bar-des-amis.fr": {
    "lieu": "Le Bar des Amis",
+   "erreur": "fetch failed"
+  },
+  "https://www.sunset-beausoleil.com": {
+   "lieu": "Le Sunset",
    "erreur": "fetch failed"
   },
   "https://www.club55-menton.com": {
@@ -38,8 +38,8 @@
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
   },
-  "https://www.nikkibeach.com/monaco": {
-   "lieu": "Nikki Beach Monte-Carlo",
+  "https://www.buddhabar.com/monaco": {
+   "lieu": "Buddha‑Bar Monte‑Carlo",
    "erreur": "HTTP 404"
   },
   "https://www.lescavesduroy.com": {
@@ -47,21 +47,21 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
+   "lieu": "La Vague",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.nikkibeach.com/monaco": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "erreur": "HTTP 404"
+  },
   "https://www.nikkibeach.com/menton": {
    "lieu": "Nikki Beach Menton",
    "erreur": "HTTP 404"
   },
-  "https://www.buddhabar.com/monaco": {
-   "lieu": "Buddha‑Bar Monte‑Carlo",
-   "erreur": "HTTP 404"
-  },
   "https://www.club55.fr": {
    "lieu": "Club 55",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
-   "lieu": "La Vague",
    "pages": 1,
    "soirees": 0
   },
