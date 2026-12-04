@@ -5757,7 +5757,9 @@
       "price": null,
       "tags": [
         "Jazz",
-        "Chanson française"
+        "Chanson française",
+        "jazz",
+        "chanson française"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -5766,7 +5768,8 @@
       "instagram": [
         "ledixhuit_nice"
       ],
-      "lien_verifie": "https://directoprod.com"
+      "lien_verifie": "https://directoprod.com",
+      "offres": []
     },
     {
       "source": "web",
@@ -5926,6 +5929,53 @@
       "accroche": "Soirée brésilienne à la gare Croisette, Cannes, 5 déc. dès 22h.",
       "instagram": [
         "tweltyprod"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Twiga Monte-Carlo – Étoile Dinner Show",
+      "start": "2026-12-31T00:00:00.000Z",
+      "venue": "Twiga Monte-Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.twigaworld.com",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938275917_18661646944026487_1433676274228944674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=yfvVd3Nijm8Q7kNvwGWBEOM&_nc_oc=Adoc_Ta9zzVh6BUUCOT3e7nceA7mH3Q_CtLKxlCTGLUTurzWrfkbqycHdmrvcv71ktY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Vn9EgnhMt9gPR52_5-prIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVkbhuce7RiXScnr-Kb8Z2QPOOMmm5PJQOJcMWPsBQHcw&oe=6B191359",
+      "price": null,
+      "tags": [
+        "house",
+        "dj set"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dîner‑spectacle + DJ set pour finir l’année en beauté",
+      "instagram": [
+        "twigamontecarlo"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Le Dix‑Huit – Inauguration Roxie & Yuksek",
+      "start": "2026-12-04T21:00:00.000Z",
+      "venue": "Le Dix‑Huit",
+      "city": "Nice",
+      "address": "",
+      "url": "https://directoprod.com",
+      "image": "",
+      "price": null,
+      "tags": [
+        "electro"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Première soirée de la nouvelle scène électro à Nice",
+      "instagram": [
+        "ledixhuit_nice"
       ]
     }
   ],
