@@ -1,22 +1,6 @@
 {
- "maj": "2026-12-04T14:14:04.375Z",
+ "maj": "2026-12-04T21:13:20.344Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Soirée Speak Easy & animation magicien à Marseille (40-50 ans)",
-   "start": "2026-12-04T18:00:00.000Z",
-   "end": "2026-12-04T20:00:00.000Z",
-   "venue": "Annette",
-   "city": "Marseille",
-   "address": "9 Rue Molière, 13001 Marseille",
-   "url": "https://www.eventbrite.com/e/billets-soiree-speak-easy-animation-magicien-a-marseille-40-50-ans-2004643665166",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190963556%2F1189724529443%2F1%2Foriginal.20260813-090725?auto=format%2Ccompress&q=75&sharp=10&s=aca009d6d4f8e19bf481c84850e03998",
-   "price": 19,
-   "tags": [],
-   "description": "Envie de faire de vraies rencontres à Marseille ? Participe à notre soirée dédiée aux rencontres entre femmes et hommes, le 4 décembre.",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Soirée Speak Easy & animation magicien à Nice (40-50 ans)",
@@ -405,7 +389,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 25
+   "evenements": 24
   },
   {
    "source": "ticketmaster-api",

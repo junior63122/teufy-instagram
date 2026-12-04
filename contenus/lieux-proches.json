@@ -10101,5 +10101,62 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.70157,7.26726": {
+  "le": "2026-12-04T21:12:16.158Z",
+  "parkings": [
+   {
+    "nom": "Parking Nicetoile",
+    "type": "underground",
+    "payant": true,
+    "m": 67
+   },
+   {
+    "nom": "Parking Longchamp",
+    "type": "underground",
+    "payant": null,
+    "m": 199
+   },
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": true,
+    "m": 251
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Jean Médecin",
+    "type": "tram",
+    "m": 13,
+    "lignes": ""
+   },
+   {
+    "nom": "Jean Médecin",
+    "type": "bus",
+    "m": 118,
+    "lignes": "38;99"
+   },
+   {
+    "nom": "Victor Hugo",
+    "type": "bus",
+    "m": 147,
+    "lignes": "57;CADAM"
+   },
+   {
+    "nom": "Masséna",
+    "type": "tram",
+    "m": 396,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 119
+  },
+  "taxi": {
+   "nom": "",
+   "m": 133
+  }
  }
 }
