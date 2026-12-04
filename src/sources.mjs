@@ -20,10 +20,14 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   const FICHIER_BIL = path.join(root || '.', 'contenus', 'billetteries.json');
   const bil = !fixturesDir && existsSync(FICHIER_BIL) ? JSON.parse(await readFile(FICHIER_BIL, 'utf8').catch(() => '{}')) : {};
   const frais = !fixturesDir && bil.maj && Date.now() - Date.parse(bil.maj) < 6 * 3600e3;
+  // Revue du 04/12/2026 : les pages des billetteries passaient sans le filtre « pas une soirée » (rencontres d'échecs, échange
+  // de langues, heure de lecture se retrouvaient candidates au bon plan « petits prix ») ; même règle que pour l'API.
+  const { PAS_SOIREE: PAS } = await import('./recherche.mjs');
+  const soiree = (e) => !PAS.test(`${e.name || ''} ${e.description || ''}`);
   if (frais) {
     const evs = (bil.evenements || []).filter((e) => Date.parse(e.start) > Date.now() - 6 * 3600e3);
     report.push({ source: 'billetteries', evenements: evs.length, url: `(relevé du ${bil.maj.slice(11, 16)} UTC)` });
-    all.push(...evs);
+    all.push(...evs.filter(soiree));
   } else {
     const taches = Object.entries(config.sources).filter(([, urls]) => Array.isArray(urls)).flatMap(([source, urls]) => urls.map((url) => ({ source, url })));
     const trouves = [];
@@ -54,7 +58,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
     const repris = fixturesDir ? [] : reprendreEnPanne(report, bil.evenements || [], Date.now());
     if (repris.length) report.push({ source: 'billetteries', evenements: repris.length, url: '(relevé précédent des billetteries en panne)' });
     trouves.push(...repris);
-    all.push(...trouves);
+    all.push(...trouves.filter(soiree));
     if (!fixturesDir && trouves.length) await writeFile(FICHIER_BIL, JSON.stringify({ maj: new Date().toISOString(), evenements: trouves, en_panne: [...new Set(report.filter((r) => r.erreur).map((r) => r.url))] }, null, 1) + '\n').catch(() => {});
   }
   if (!fixturesDir && nouvelles.n) await writeFile(FICHIER_EB, JSON.stringify(Object.fromEntries([...vus].map(([k, d]) => [k, { le: ebCache[k]?.le || new Date().toISOString(), d }])), null, 1) + '\n').catch(() => {});

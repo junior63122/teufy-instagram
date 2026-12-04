@@ -78,3 +78,11 @@ test('billetteries : une source en panne garde ses soirées du relevé précéde
   const report = [{ source: 'shotgun', url: 'https://shotgun.live/x', erreur: 'HTTP 503' }, { source: 'dice', url: 'https://dice.fm/x', evenements: 4 }];
   assert.deepEqual(reprendreEnPanne(report, anciennes, now).map((e) => e.name), ['A']);
 });
+
+test('pas une soirée : échecs, échange de langues, heure de lecture écartés (revue du 04/12/2026)', async () => {
+  const { PAS_SOIREE } = await import('../src/recherche.mjs');
+  for (const t of ['Rencontre d’échecs à Nice · The Sailor\'s Pub', 'Language Exchange Rooftop by Event Nice - Free Entry', 'Reading hour (Nice)']) assert.ok(PAS_SOIREE.test(t), t);
+  for (const t of ['Ski Party', 'La Tocardise – édition Hard', 'DJ RÉVOLTEK – Before Party']) assert.ok(!PAS_SOIREE.test(t), t);
+  const src = (await import('node:fs')).readFileSync(new URL('../src/sources.mjs', import.meta.url), 'utf8');
+  assert.equal((src.match(/\.filter\(soiree\)/g) || []).length, 2, 'pages des billetteries filtrées, relevé frais et relevé gardé');
+});

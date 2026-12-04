@@ -1,5 +1,47 @@
 # Journal des revues de croissance
 
+## Revue du 04/12/2026, 11 h (vendredi)
+- **Chiffres** (apprentissage.json ; comptes touchés, mesurés jusqu'au 02/12) :
+
+  | Publication | Comptes touchés | Partages / enregistrements |
+  |---|---|---|
+  | Réel en vraies vidéos de soirée (28/11) | 1 133 | 0 / 1 |
+  | Liste techno (26/11) | 255 | 0 / 0 |
+  | Veille (25/11, 02/12) | 262, 221 | 0 / 0 |
+  | Commercial (29 et 30/11) | 130 à 239 | 1 partage au total |
+  | « À réserver » (01/12) | 170 | 0 / 0 |
+  | Mercredi 02/12 (prévu : petits prix ; sorti : techno en secours) | 157 | 0 / 1 |
+
+  - Pas encore mesurés : la veille, le guide des afters (secours de l'édition Tekno) et « À réserver » du 03/12.
+  - **Abonnés** : 14 403 (01/12) → 14 392 (04/12), soit −11 en 3 jours et −82 sur 30 jours.
+  - **Petits prix : toujours pas tranché**. Il n'est pas sorti les 25/11 et 02/12, alors que c'est notre meilleur post du
+    robot (1 643 comptes touchés le 18/11).
+  - **Réels** : seul le réel en vraies vidéos dépasse 1 000. Les autres formats du robot restent sous 320.
+- **Pourquoi le bon plan ne sort pas** (rejoué en local) :
+  1. Il y a 27 soirées à 10 € ou moins dans les 10 jours. Mais le robot n'en choisissait que 3 quand peu passaient le
+     seuil de qualité, sans regarder si leur affiche était fiable.
+  2. Les affiches étaient ensuite écartées au contrôle : image partagée par les 4 soirées de L'Antre, vignette trop
+     petite, image Eventbrite refusée au téléchargement. Résultat : moins de 3 affiches et carrousel annulé.
+  3. Les pages des billetteries ne passaient pas le filtre « ce n'est pas une soirée ». Des rencontres d'échecs, un échange
+     de langues et une « reading hour » étaient candidats au bon plan.
+- **Mesures prises** (code poussé, 228 tests bons) :
+  1. Le choix part d'abord des soirées à affiche fiable : la même règle que le contrôle, sans image partagée.
+  2. Quand peu de soirées passent le seuil de qualité, le robot en garde 5 au lieu de 3.
+  3. Filtre « pas une soirée » appliqué aux pages des billetteries, avec « language exchange » et « reading hour » en plus.
+  4. Essai d'un plafond à 15 € pour avoir plus de soirées : **abandonné**. En local, les affiches ajoutées étaient trop
+     petites.
+  - Cette semaine, sans IA (en local), il reste moins de 3 affiches nettes à 10 € ou moins : le bon plan peut encore
+    tomber en secours mercredi. En ligne, la lecture des affiches par l'IA en valide davantage.
+- **Concurrents** : le relevé du 03/12 (RAPPORT.md, « Tendances des autres comptes ») confirme :
+  - techno, Tekno et vraies images de soirée en tête ;
+  - carrousels « tableau » et défis forts chez les comptes comparables ;
+  - pas d'autre compte à remplacer cette fois.
+- **Prochaine revue (mardi 08/12)** :
+  - le bon plan du mercredi 09/12 sort-il en « petits prix » ? Objectif : plus de 1 000 comptes touchés ;
+  - réel du samedi 05/12, s'il est validé ;
+  - liste techno de ce vendredi ;
+  - courbe des abonnés.
+
 ## Revue du 01/12/2026, 11 h (mardi)
 - **Chiffres** (apprentissage.json, mesurés le 30/11 ; comptes touchés) :
 

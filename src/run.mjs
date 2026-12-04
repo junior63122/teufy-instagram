@@ -498,14 +498,23 @@ async function prepare(slot, now, id) {
   const best = (list, n) => selectBest(list, n, MODEL, r);
   // Carrousel : jusqu'à 8 soirées (10 diapos avec couverture et fin), mais seulement les bonnes. Le seuil de qualité
   // (potentiel de buzz minimum) est lui-même appris : le bot garde celui qui donne les meilleures notes.
+  // Revue du 04/12/2026 : le bon plan « petits prix » (1 643 comptes touchés le 18/11, notre meilleur post) n'est plus sorti :
+  // le choix prenait des soirées dont l'affiche était ensuite écartée (non vérifiée), et le carrousel tombait sous 3 affiches
+  // alors que d'autres soirées à petit prix avaient une affiche fiable. On choisit d'abord parmi celles-là.
+  const { afficheFiable } = await import('./site.mjs');
+  // Même règle que le contrôle du carrousel : affiche vérifiée, et jamais une image partagée par plusieurs soirées.
+  const affichesFiables = (l) => { const nb = {}; for (const e of l) if (e.image && afficheFiable(e)) nb[e.image] = (nb[e.image] || 0) + 1; return l.filter((e) => e.image && nb[e.image] === 1); };
   const lesBonnes = (list) => {
     const max = Math.min(8, R.soirees_par_carrousel ?? 8);
+    const fiables = affichesFiables(list);
+    if (fiables.length >= 3) list = fiables;
     // Rappel du directeur (12/11/2026) : toujours les soirées au plus fort potentiel de clics (buzz + audience des
     // comptes de l'organisateur et du lieu), pas les premières venues.
     const classees = best(list, Math.max(max * 3, 18)).filter((e) => e.image).sort((a, b) => potentiel(b) - potentiel(a));
     const seuil = ch.pick('seuil-qualite', [0.55, 0.6, 0.65, 0.7], (x) => x);
     const bonnes = classees.filter((e) => (e.buzz ?? 0.6) >= seuil);
-    return (bonnes.length >= 3 ? bonnes : classees.slice(0, 3)).slice(0, max);
+    // Pas assez de « bonnes » : les 5 meilleures (pas 3), pour qu'une affiche écartée au contrôle ne fasse pas tomber le carrousel.
+    return (bonnes.length >= 3 ? bonnes : classees.slice(0, 5)).slice(0, max);
   };
   // Les programmes de soirées sont toujours en carrousel : le post unique est réservé aux annonces
   // exceptionnelles repérées par la veille (une vraie raison d'exister, pas une soirée parmi d'autres).
@@ -632,17 +641,18 @@ async function prepare(slot, now, id) {
       const pickEv0 = pickEv; const pickEvN = async (w, pr) => { const l = await pickEv0(w, pr); const f = l.filter((e) => !vues.has(cleSoiree(e))); return f.length >= 3 ? f : l; };
       let win = rolling(now, 0, 10);
       let list = variante === 'petits-prix' ? await pickEvN(win, cheap) : [];
+      const prixMax = R.petit_prix_max;
       if (list.length < 3) { variante = 'a-reserver'; win = rolling(now, 7, 45); list = await pickEvN(win); }
       if (list.length < 3) { win = rolling(now, 2, 45); list = await pickEvN(win); }
       // Cohérence avec le titre (« moins de X € » = prix connu et sous le plafond ; « à réserver » = pas complet).
-      const coh = { format: variante, fenetre: { from: win.from, to: win.to }, now, prixMax: R.petit_prix_max };
+      const coh = { format: variante, fenetre: { from: win.from, to: win.to }, now, prixMax };
       list = filtrerCoherentes(list, coh);
       need(list, 2);
       const chosen = chrono(lesBonnes(list));
       const reserve = variante === 'a-reserver';
       // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
       const dernierTitre = [...hist].reverse().find((h) => h.id === id && h.titre)?.titre;
-      const titresBP = reserve ? ['À réserver avant le [sold out]', 'Les grosses dates à [réserver]', 'Prends ta place [maintenant]', 'Les dates à [bloquer]'] : [`Sortir à moins de [${R.petit_prix_max} €]`];
+      const titresBP = reserve ? ['À réserver avant le [sold out]', 'Les grosses dates à [réserver]', 'Prends ta place [maintenant]', 'Les dates à [bloquer]'] : [`Sortir à moins de [${prixMax} €]`];
       const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
         titreFlash: titreBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
