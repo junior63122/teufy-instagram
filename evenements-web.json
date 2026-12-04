@@ -5057,7 +5057,8 @@
       "tags": [
         "Pop",
         "Chanson française",
-        "concert"
+        "concert",
+        "French"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -5831,6 +5832,54 @@
       "accroche": "Bringue Party à Concorde Atlantique, deux salles, deux ambiances.",
       "instagram": [
         "bringue_party"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "WIKED à La Scaletta",
+      "start": "2026-12-04T19:00:00.000Z",
+      "venue": "La Scaletta",
+      "city": "Marseille",
+      "address": "",
+      "url": "https://shotgun.com/afroheatfestival/wiked",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Afro‑dance",
+        "Electronic"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Une soirée afro‑dance à Marseille pour les 17‑30.",
+      "instagram": [
+        "afroheatfestival"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Kids Party de Noël",
+      "start": "2026-12-18T23:00:00.000Z",
+      "venue": "Mama Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://instagram.com/p/DgiC8AXI9Rp/",
+      "image": "",
+      "price": 25,
+      "tags": [
+        "Family",
+        "Kids"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Une soirée créative pour les enfants à Nice.",
+      "instagram": [
+        "mamashelternice"
       ]
     }
   ],
