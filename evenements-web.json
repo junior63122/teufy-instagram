@@ -1801,7 +1801,8 @@
         "Open Format",
         "Électro",
         "Hip-Hop",
-        "Club"
+        "Club",
+        "New Year"
       ],
       "description": "Passe le réveillon de la Saint-Sylvestre dans une immense fête internationale réunissant des jeunes du monde entier. Le programme inclut une tournée des bars avec 5 shots offerts, décompte festif à minuit et un accès VIP coupe-file garanti en discothèque partenaire pour finir au petit matin. Rendez-vous fixé dès 21h00 au bar La Chapa à Nice. Le pass démarre à 50 euros pour s assurer une soirée complète.",
       "public_cible": 0.9,
@@ -5742,6 +5743,27 @@
         "ledixhuit_nice"
       ],
       "lien_verifie": "https://directoprod.com"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "NO SLEEP MODE",
+      "start": "2026-12-04T21:00:00.000Z",
+      "venue": "Bulldog Pompei Pub, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DghN7m5Ik9R/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943200453_18218898136369532_5448674752360492901_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0q53r_2MTIoQ7kNvwH6pgc-&_nc_oc=Adqp0WHxycx5gJFPgszUwht4KFIe8n0WW_nsCPLziluJAxrfWhXhHglr5dlAiXZrk_A&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vUwps9D-HLBjltlz4m0_Bg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV1Y5Kp0crZ0VP3V7cfCsjiuNq5KwBg-FKm40T44yHY2A&oe=6B188535",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée hebdomadaire chaque vendredi, pas de bouton OFF.",
+      "instagram": [
+        "bulldogpompeipub"
+      ]
     }
   ],
   "maj_instagram": "2026-12-04T07:27:37.989Z",
