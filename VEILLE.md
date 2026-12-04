@@ -4,6 +4,22 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 04/12/2026 : veille quotidienne
+- **Relevé technique** du 04/12 à 5 h 58 UTC, réussi.
+  - API Instagram en v26.0 (Meta est en v27.0, la v21.0 de secours reste valable jusqu'au 21/01/2027).
+  - Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : tous ouverts.
+  - Actions GitHub et Node : rien en fin de vie. npm : 0 faille, à la racine comme dans le studio.
+- **Annonces officielles** : rien de nouveau au changelog Instagram (dernier ajout le 05/10), ni aux dépréciations Groq et
+  Gemini (dernier changement le 08/10 : 3.7-flash remplacé par 3.8-flash, déjà utilisé). Rien à adapter.
+- **Eventbrite** : ses 12 pages web répondent 405 aux machines de GitHub ce matin (déjà le 01/12, normales les 02 et 03/12).
+  Depuis une autre machine, elles répondent 200 : c'est un blocage passager des robots, pas un changement de site. Le
+  robot garde les soirées déjà lues d'une source en panne, et l'API officielle d'Eventbrite alimente toujours l'agenda
+  (relevé du 03/12 à 21 h 22). Rien à réparer.
+- **Soirées des 7 prochains jours** : 55 (Nice 27, Cannes 6, Toulon 5…), aucune à Monaco ni à Saint-Tropez cette semaine
+  (sources lues, la soirée du Nouvel An au Jimmy'z est bien relevée). Manquent : 12 heures, 21 prix, 12 affiches,
+  5 billetteries. Les « rencontres d'échecs » du relevé de 6 h sont déjà écartées du fichier des soirées (filtre `PAS_SOIREE`).
+- **Drive** : aucune nouvelle vidéo depuis le 01/12. La sauvegarde est à jour.
+
 ## 03/12/2026 : veille quotidienne
 - **Relevé technique** du 03/12 à 5 h 04 UTC, réussi. Pour la première fois depuis le 28/11, l'horaire est tenu à l'heure.
   - API Instagram en v26.0 (Meta est en v27.0 ; la v21.0 de secours reste valable jusqu'au 21/01/2027).
