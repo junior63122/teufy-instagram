@@ -1293,7 +1293,8 @@
   "angle": "C’est le premier soir de la nouvelle scène électro de Nice, un must pour les amateurs de musique urbaine.",
   "resume": "Le club Le Dix‑Huit à Nice ouvre ses portes avec une soirée inaugurale animée par Roxie et Yuksek. L’événement se tient le 4 décembre à 22:00 et dure jusqu’à 4 h du matin. L’entrée est payante et la billetterie est disponible sur directoprod.com.",
   "source": "https://www.instagram.com/reel/DgiJt63JHJf/",
-  "importance": 60
+  "importance": 60,
+  "actu_refusee": "non confirmée par la source"
  },
  {
   "id": "idee-akc7ng",
@@ -1305,5 +1306,27 @@
   "resume": "Le club Le Dix‑Huit accueille le Nice Jazz Club le 10 décembre avec Yvan Cujious et Louis Winsberg. La soirée se déroule de 19:00 à 23:00 et propose un duo revisitant le répertoire de Claude Nougaro. L’entrée est payante et la billetterie est disponible sur directoprod.com.",
   "source": "https://www.instagram.com/p/DgfgkHRPjTV/",
   "importance": 55
+ },
+ {
+  "id": "idee-1pzngk6",
+  "ajout": "2026-12-04T21:42:04.121Z",
+  "type": "annonce",
+  "format": "post-annonce",
+  "titre": "Trafalbar Nice lance Happy Hours 20h-22h",
+  "angle": "L’angle Teufy : cette promo permet de profiter d’une soirée à moindre coût, idéale pour les 17‑30 ans qui cherchent à maximiser leur expérience nocturne.",
+  "resume": "Trafalbar Nice ouvre ses portes du 20h à 22h avec un happy‑hour 1 acheté = 1 offert, puis reste ouvert jusqu’à 02h30. La promotion est valable chaque vendredi.",
+  "source": "https://www.instagram.com/p/DgiTWdPm71L/",
+  "importance": 55
+ },
+ {
+  "id": "idee-rjh0ct",
+  "ajout": "2026-12-04T21:42:04.121Z",
+  "type": "annonce",
+  "format": "post-annonce",
+  "titre": "Barracuda Cannes double ses consommations 20h-22h",
+  "angle": "L’angle Teufy : cette promo permet de profiter d’une soirée à moindre coût, idéale pour les 17‑30 ans qui cherchent à maximiser leur expérience nocturne.",
+  "resume": "Barracuda Cannes propose un happy‑hour 1 acheté = 1 offert de 20h à 22h, suivi d’une soirée ouverte du mercredi au samedi jusqu’à 02h30.",
+  "source": "https://www.instagram.com/p/DgiRnMGm0H7/",
+  "importance": 60
  }
 ]
