@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:resident-advisor-lodeva-in-dub-4-tba-2026-12-05@teufy
+DTSTAMP:20261204T072226Z
+DTSTART:20261205T210000Z
+DTEND:20261206T020000Z
+SUMMARY:Resident Advisor – LODEVA IN DUB #4 (TBA)
+LOCATION:Lodève – Lieu indéterminé\, Aix‑en‑Provence
+DESCRIPTION:Soirée dub‑reggae et afro‑beat à Lodève\, à confirmer.\
+ nBillets : https://fr.ra.co/events/fr/southeast\nVia Teufy @teufy_official
+URL:https://fr.ra.co/events/fr/southeast
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Resident Advisor – LODEVA IN DUB #4 (TBA)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Resident Advisor – LODEVA IN DUB #4 (TBA)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

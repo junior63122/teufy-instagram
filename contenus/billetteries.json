@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T21:22:39.259Z",
+ "maj": "2026-12-04T07:19:51.231Z",
  "evenements": [
   {
    "source": "dice",
@@ -303,21 +303,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "La Golden Ski",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T22:00:00.000Z",
-   "venue": "Golden Tulip Marseille Euromed",
-   "city": "MARSEILLE",
-   "address": "6 Place Henri Verneuil 13002 MARSEILLE",
-   "url": "https://www.eventbrite.fr/e/la-golden-ski-tickets-2004818511135",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197926899%2F3002803717442%2F1%2Foriginal.20261113-161749?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=af3b791ac39628b4c87880e8ff949b9a",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée ambiance chalet de ski + DJ set",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "EUPHORIA - I LOVE IT!",
    "start": "2026-12-04T22:30:00.000Z",
    "end": "2026-12-05T02:30:00.000Z",
@@ -359,21 +344,6 @@
    "price": 27.84,
    "tags": [],
    "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create your memories now",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Foodies + New Friends: Nice",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Gubernatis 06000 Nice",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-nice-tickets-1976266120165",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171943921%2F935412228013%2F1%2Foriginal.20251128-234433?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b368544781f2ecd17881e2ea747044fa",
-   "price": 23.18,
-   "tags": [],
-   "description": "You sign up. We book. Connect with new friends over dinner while supporting locally owned restaurants.",
    "popularite": null
   },
   {
@@ -479,21 +449,6 @@
    "price": 11.85,
    "tags": [],
    "description": "Tous les dimanches à partir du 8 novembre 2026, de 14h30 à 18h00",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Foodies + New Friends: Nice | Giving Back Edition",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Clément Roassal 06000 Nice",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-nice-giving-back-edition-tickets-1989238521968",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170751990%2F2983062185328%2F1%2Foriginal.20251112-024414?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fc9b4d6340ad68ebc0b212e835d6db37",
-   "price": 17.85,
-   "tags": [],
-   "description": "Join us for a cozy dinner with a new friend, support a local business, and give back! A different restaurant each outing.",
    "popularite": null
   },
   {
@@ -633,36 +588,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "La Golden Ski",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T22:00:00.000Z",
-   "venue": "Golden Tulip Marseille Euromed",
-   "city": "MARSEILLE",
-   "address": "6 Place Henri Verneuil 13002 MARSEILLE",
-   "url": "https://www.eventbrite.fr/e/la-golden-ski-tickets-2004818511135",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197926899%2F3002803717442%2F1%2Foriginal.20261113-161749?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=af3b791ac39628b4c87880e8ff949b9a",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée ambiance chalet de ski + DJ set",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Rencontre d’échecs à Marseille · Le Chaperon Rouge",
-   "start": "2026-12-03T19:00:00.000Z",
-   "end": "2026-12-03T21:00:00.000Z",
-   "venue": "Le Chaperon Rouge",
-   "city": "Marseille",
-   "address": "16 Cr Pierre Puget, 13006 Marseille, France 13006 Marseille",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-marseille-le-chaperon-rouge-tickets-2004937813973",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197697977%2F2827791142421%2F1%2Foriginal.20261110-171959?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.29&fp-y=0.497&s=a06e2c124598572ca82cf9d9e48915ee",
-   "price": 0,
-   "tags": [],
-   "description": "Échecs gratuits et conviviaux à Marseille. Tous niveaux. Inscrivez-vous ici, puis confirmez votre place par e-mail.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Rencontre d’échecs à Saint-Raphaël · Hôtel Beauséjour",
    "start": "2026-12-04T18:00:00.000Z",
    "end": "2026-12-04T20:00:00.000Z",
@@ -779,21 +704,6 @@
    "price": 50,
    "tags": [],
    "description": "The biggest NYE party in Nice: 120+ international travelers, 5 free shots and guaranteed VIP club entry when every club is sold out.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Carton Comedy Club @ Le Honky Tonk (Arles)",
-   "start": "2026-12-03T16:00:00.000Z",
-   "end": "2026-12-03T00:00:00.000Z",
-   "venue": "Le Honky tonk",
-   "city": "Arles",
-   "address": "7 Rue Molière 13200 Arles",
-   "url": "https://www.eventbrite.fr/e/billets-carton-comedy-club-le-honky-tonk-arles-2004398169883",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191586027%2F631198162423%2F1%2Foriginal.20260821-113102?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d98dfd5bc5fa0eaabcd5b090c1d97167",
-   "price": 0,
-   "tags": [],
-   "description": "Découvrez les meilleurs talents émergents du stand-up francophone près de chez vous autour de verres et grignotages en toute convivialité !",
    "popularite": null
   },
   {
@@ -1143,21 +1053,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Foodies + New Friends: Nice",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Gubernatis 06000 Nice",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-nice-tickets-1976266120165",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171943921%2F935412228013%2F1%2Foriginal.20251128-234433?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b368544781f2ecd17881e2ea747044fa",
-   "price": 23.18,
-   "tags": [],
-   "description": "You sign up. We book. Connect with new friends over dinner while supporting locally owned restaurants.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Nice Orange Pub Crawl – 5 Shots, Party Games & VIP Club Entry",
    "start": "2027-03-19T21:00:00.000Z",
    "end": "2027-03-20T01:00:00.000Z",
@@ -1199,21 +1094,6 @@
    "price": 41.7,
    "tags": [],
    "description": "Taste 3 local wines from the French Riviera paired with French cheeses in a guided and intimate tasting experience.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Foodies + New Friends: Nice | Giving Back Edition",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T21:00:00.000Z",
-   "venue": "Restaurant of the Week",
-   "city": "Nice",
-   "address": "Rue Clément Roassal 06000 Nice",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-nice-giving-back-edition-tickets-1989238521968",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170751990%2F2983062185328%2F1%2Foriginal.20251112-024414?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fc9b4d6340ad68ebc0b212e835d6db37",
-   "price": 17.85,
-   "tags": [],
-   "description": "Join us for a cozy dinner with a new friend, support a local business, and give back! A different restaurant each outing.",
    "popularite": null
   },
   {
@@ -2269,18 +2149,18 @@
  ],
  "en_panne": [
   "https://shotgun.live/fr/cities/nice",
-  "https://www.eventbrite.fr/d/france--nice/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/parties/",
+  "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
-  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]

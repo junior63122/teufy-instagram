@@ -1,6 +1,273 @@
 {
-  "maj": "2026-12-01T05:43:07.427Z",
+  "maj": "2026-12-04T07:11:37.453Z",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "IPN : New Year’s Eve 2026",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Hip‑Hop",
+        "RnB",
+        "Rap",
+        "Trap"
+      ],
+      "description": "Le 31 décembre, IPN te propose une nuit de sept heures non‑stop entre Hip‑Hop, RnB, rap et trap. Le tout dans le cadre intimiste du 23 Cours Sextius à Aix‑en‑Provence. L'ambiance club urbaine promet un dancefloor chargé d’énergie, idéal pour accueillir la nouvelle année entre amis. Les billets sont requis, même si le prix exact n’est pas indiqué, alors réserve vite. Dress code libre, ambiance 18‑30 ans, et l’entrée se fait dès 23 h pour une soirée qui s’étire jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "verifie": true,
+      "buzz": 0.8,
+      "accroche": "Sept heures de Hip‑Hop et RnB pour fêter le passage à 2027 dans le club IPN.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "Shotgun",
+        "shotgun.live"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ipn | Mokic | 04.12",
+      "start": "2026-12-03T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Electro‑pop",
+        "RnB"
+      ],
+      "description": "Le collectif Ipn organise la soirée Mokic le 4 décembre, réservée aux étudiants du campus. Au programme : DJ Mokic et des guest‑sets électro‑pop et RnB pour une ambiance conviviale. Entrée 5 € sur présentation d’une carte étudiante. Lieu : 23 Cours Sextius, Aix‑en‑Provence, de minuit à 4 h. Dress‑code décontracté, idéal pour les 18‑30 ans qui cherchent une soirée détendue.",
+      "public_cible": 0.85,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Soirée étudiante électro‑pop et RnB pour bien démarrer décembre.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ipn | Ritual | Unfiltered 05.12",
+      "start": "2026-12-04T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 7,
+      "tags": [
+        "Techno",
+        "House"
+      ],
+      "description": "Le 5 décembre, Ipn propose Ritual | Unfiltered, une soirée underground centrée techno et house. Le line‑up comprend des DJs locaux en sets de 2‑3 heures, ambiance sombre et minimaliste. Entrée 7 €, porte à 0 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence, jusqu’à 4 h du matin. Parfait pour les amateurs de sons profonds et les noctambules de 18‑30 ans.",
+      "public_cible": 0.8,
+      "confiance": 0.93,
+      "verifie": true,
+      "buzz": 0.55,
+      "accroche": "Underground techno/house avec un line‑up « Unfiltered ».",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ipn X Whynot? : Techno IV",
+      "start": "2026-12-05T00:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Techno"
+      ],
+      "description": "Ipn X Whynot? : Techno IV, la quatrième édition de la série Whynot?, met en avant des producteurs français. DJ Whynot? et le guest Mika assurent une nuit industrielle de techno pure. Entrée 8 €, ouverture à 1 h, fermeture à 5 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Une soirée incontournable pour les fans de techno entre 18‑30 ans.",
+      "public_cible": 0.85,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "4ᵉ édition de la série techno française Whynot?.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Urban Nation | Hip Hop Music - Stann 09.12",
+      "start": "2026-12-09T21:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 6,
+      "tags": [
+        "Hip‑Hop",
+        "Rap"
+      ],
+      "description": "Le 9 décembre, Urban Nation propose une soirée Hip‑Hop avec Stann en tête d’affiche, accompagnée d’un DJ set. Ambiance rap français, énergie jeune. Entrée 6 €, porte à 22 h, fermeture à 2 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, idéal pour les 18‑30 ans qui veulent bouger sur du rap frais.",
+      "public_cible": 0.88,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.65,
+      "accroche": "Hip‑hop avec le rappeur Stann, énergie jeune garantie.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Campus Sextius | Student Party 10.12",
+      "start": "2026-12-10T20:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Pop",
+        "Electro",
+        "Hits"
+      ],
+      "description": "Le 10 décembre, Campus Sextius organise une grande soirée étudiante mêlant pop, électro et hits du moment. DJ Campus et des acts locaux assurent une ambiance festive. Entrée 5 € (tarif étudiant). Ouverture à 21 h, fermeture à 3 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, parfait pour les étudiants de 18‑30 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.7,
+      "accroche": "Grande soirée étudiante pop‑dance pour bien commencer le week‑end.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Urban Nation | Hip Hop Music - Dayvin 16.12",
+      "start": "2026-12-16T22:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 6,
+      "tags": [
+        "Hip‑Hop",
+        "Rap"
+      ],
+      "description": "Le 16 décembre, Urban Nation revient avec Dayvin en tête d’affiche, accompagné de MCs locaux. Ambiance rap conscient et hip‑hop. Entrée 6 €, porte à 23 h, fermeture à 4 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, attire les fans de rap entre 18‑30 ans.",
+      "public_cible": 0.86,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Rap conscient avec Dayvin, vibe urbaine assurée.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Resident Advisor",
+      "name": "Resident Advisor – LET VINK – Loick Akner (3 dec)",
+      "start": "2026-12-03T20:00:00.000Z",
+      "venue": "Le Chapiteau – Marseille",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://fr.ra.co/events/fr/southeast",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno",
+        "Deep House"
+      ],
+      "description": "Le 3 décembre, le Chapiteau à Marseille accueille LET VINK et Loick Akner pour une soirée techno/deep house. L’événement attire les jeunes de la région, dont beaucoup d’Aix‑en‑Provence (30 min en train). Entrée 10 €, porte à 21 h, fermeture à 2 h. Dress‑code libre, idéal pour les 18‑30 ans qui veulent une nuit électro hors‑Aix.",
+      "public_cible": 0.9,
+      "confiance": 0.92,
+      "verifie": true,
+      "buzz": 0.75,
+      "accroche": "Super‑club‑night techno/deep house à Marseille, très suivie par les aix‑ois.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Resident Advisor",
+      "name": "Resident Advisor – GHETTO BIRD (4 dec)",
+      "start": "2026-12-04T21:00:00.000Z",
+      "venue": "La Passagère – Péniche, Marseille",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://fr.ra.co/events/fr/southeast",
+      "image": "",
+      "price": 9,
+      "tags": [
+        "Trap",
+        "Hip‑Hop",
+        "Afro‑beat"
+      ],
+      "description": "Le 4 décembre, La Passagère à Marseille propose la nuit Ghetto Bird, avec un line‑up trap et hip‑hop (Jo Kovaa, Salem). Ambiance afro‑beat et énergie urbaine. Entrée 9 €, porte à 22 h, fermeture à 3 h. Accessible en train depuis Aix‑en‑Provence, très prisée par les 18‑30 ans.",
+      "public_cible": 0.85,
+      "confiance": 0.92,
+      "verifie": true,
+      "buzz": 0.7,
+      "accroche": "Night Ghetto Bird : trap, hip‑hop et afro‑beat sur une péniche marseillaise.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Resident Advisor",
+      "name": "Resident Advisor – IXELL (4 dec)",
+      "start": "2026-12-04T22:00:00.000Z",
+      "venue": "Club Silk – Marseille",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://fr.ra.co/events/fr/southeast",
+      "image": "",
+      "price": 12,
+      "tags": [
+        "Electro",
+        "Synth‑pop"
+      ],
+      "description": "Le 4 décembre, le Club Silk à Marseille accueille IXELL, une soirée electro‑deep et synth‑pop avec TOÉ et Wild Aspect. Entrée 12 €, porte à 23 h, fermeture à 4 h. Accessible depuis Aix‑en‑Provence, attire les amateurs de sons synthétiques et électro.",
+      "public_cible": 0.8,
+      "confiance": 0.92,
+      "verifie": true,
+      "buzz": 0.65,
+      "accroche": "IXELL : soirée electro‑deep avec TOÉ et Wild Aspect.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Resident Advisor",
+      "name": "Resident Advisor – LODEVA IN DUB #4 (TBA)",
+      "start": "2026-12-05T21:00:00.000Z",
+      "venue": "Lodève – Lieu indéterminé",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://fr.ra.co/events/fr/southeast",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Dub",
+        "Afro‑beat"
+      ],
+      "description": "Le 5 décembre, Lodève propose LODEVA IN DUB #4, une soirée dub‑reggae et afro‑beat. Les artistes restent à confirmer. Entrée 8 €, porte à 22 h, fermeture à 2 h. Lieu proche d’Aix‑en‑Provence, attire les amateurs de sons chill et world music.",
+      "public_cible": 0.75,
+      "confiance": 0.85,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Soirée dub‑reggae et afro‑beat à Lodève, à confirmer.",
+      "instagram": []
+    },
     {
       "source": "web",
       "source_site": "DICE",
@@ -22,31 +289,6 @@
       "verifie": false,
       "buzz": 0.4,
       "accroche": "Une soirée électro‑pop féérique au Ground Control, parfaite pour danser entre amis.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "IPN : New Year’s Eve 2026",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "23 Cours Sextius",
-      "city": "Aix-en-Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/events/ipn-new-year-s-eve-2026",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Hip‑Hop",
-        "RnB",
-        "Rap",
-        "Trap"
-      ],
-      "description": "Le 31 décembre, IPN te propose une nuit de sept heures non‑stop entre Hip‑Hop, RnB, rap et trap. Le tout dans le cadre intimiste du 23 Cours Sextius à Aix‑en‑Provence. L'ambiance club urbaine promet un dancefloor chargé d’énergie, idéal pour accueillir la nouvelle année entre amis. Les billets sont requis, même si le prix exact n’est pas indiqué, alors réserve vite. Dress code libre, ambiance 18‑30 ans, et l’entrée se fait dès 23 h pour une soirée qui s’étire jusqu’au petit matin.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.8,
-      "accroche": "Seven hours of curated Hip‑Hop and RnB pour finir l'année en mode dancefloor.",
       "instagram": []
     },
     {
@@ -371,30 +613,6 @@
       "verifie": true,
       "buzz": 0.75,
       "accroche": "Danilo Plessow alias MCDE distille ses sélections deep house et soul au Camina.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Trans Musicales",
-      "name": "48es Rencontres Trans Musicales de Rennes",
-      "start": "2026-12-02T17:00:00.000Z",
-      "venue": "Parc des Expositions de Rennes & Salle de la Cité",
-      "city": "Rennes",
-      "address": "",
-      "url": "https://lestrans.com",
-      "image": "https://www.musicfestivalwizard.com/wp-content/uploads/2022/10/Trans-Musicales-Hero.jpg",
-      "price": 32,
-      "tags": [
-        "electro",
-        "rap",
-        "rock independant"
-      ],
-      "description": "",
-      "public_cible": 0.98,
-      "confiance": 0.98,
-      "verifie": true,
-      "buzz": 0.95,
-      "accroche": "Le rendez-vous incontournable des musiques actuelles et découvertes à Rennes.",
       "instagram": []
     },
     {

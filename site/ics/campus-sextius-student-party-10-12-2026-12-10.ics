@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:campus-sextius-student-party-10-12-2026-12-10@teufy
+DTSTAMP:20261204T072226Z
+DTSTART:20261210T200000Z
+DTEND:20261211T010000Z
+SUMMARY:Campus Sextius | Student Party 10.12
+LOCATION:23 Cours Sextius\, 13100 Aix‑en‑Provence\, Aix‑en‑Provence
+DESCRIPTION:Grande soirée étudiante pop‑dance pour bien commencer le we
+ ek‑end.\nBillets : https://shotgun.live/en/venues/ipnaix\nVia Teufy @teu
+ fy_official
+URL:https://shotgun.live/en/venues/ipnaix
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Campus Sextius | Student Party 10.12
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Campus Sextius | Student Party 10.12
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,38 +1,6 @@
 {
- "maj": "2026-12-03T21:22:39.262Z",
+ "maj": "2026-12-04T07:19:51.233Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "La Golden Ski",
-   "start": "2026-12-03T18:00:00.000Z",
-   "end": "2026-12-03T22:00:00.000Z",
-   "venue": "Golden Tulip Marseille Euromed",
-   "city": "MARSEILLE",
-   "address": "6 Place Henri Verneuil, 13002 MARSEILLE",
-   "url": "https://www.eventbrite.fr/e/la-golden-ski-tickets-2004818511135",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197926899%2F3002803717442%2F1%2Foriginal.20261113-161749?auto=format%2Ccompress&q=75&sharp=10&s=766b7cddcc7dcb7858b1965ae8252d9b",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée ambiance chalet de ski + DJ set",
-   "popularite": null,
-   "pays": "FR"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-03T19:30:00.000Z",
-   "end": "2026-12-04T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1286200312759",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Soirée Speak Easy & animation magicien à Marseille (40-50 ans)",
@@ -174,6 +142,22 @@
    "price": 22.51,
    "tags": [],
    "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-08T19:30:00.000Z",
+   "end": "2026-12-09T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500401032879",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
    "popularite": null,
    "pays": "FR"
   },
@@ -421,7 +405,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 26
+   "evenements": 25
   },
   {
    "source": "ticketmaster-api",
