@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-03T05:05:22.627Z",
+ "maj": "2026-12-04T05:59:33.739Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 7
+   "evenements": 8
   },
   {
    "source": "openagenda",
@@ -11,7 +11,7 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 4,
+  "occitanie": 5,
   "france": 3
  },
  "evenements": [
@@ -34,6 +34,26 @@
     "CulturalEvent"
    ],
    "description": "<p>Les professeurs du département Jazz &amp; Musiques Actuelles vous invitent à découvrir un programme inédit, imaginé comme un terrain de jeu musical en constante évolution",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Soirée brillante : balade lumineuse à vélo",
+   "start": "2026-12-10T16:00:00.000Z",
+   "end": "",
+   "venue": "",
+   "city": "Cahors",
+   "address": "Allée François de Fenelon, 46000, Cahors",
+   "lat": 44.4458223,
+   "lng": 1.44094591,
+   "url": "https://www.laveloteriecahors.fr/",
+   "image": "https://cdt46.media.tourinsoft.eu/upload/WhatsApp-Image-2026-11-26-at-16.46.44.jpeg",
+   "price": null,
+   "tags": [
+    "SocialEvent",
+    "LocalAnimation"
+   ],
+   "description": "<p><span style=\"font-size: inherit;\">Dans le cadre de la campagne de la Fédération française des usagers de la bicyclette (FUB) &quot;Cyclistes brillez&quot;, </span>la véloterie en partenariat avec la ligue contre la violence routière organise une soirée centrée sur la visibilité des vélos en hiver",
    "popularite": null
   },
   {
