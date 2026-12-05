@@ -10158,5 +10158,44 @@
    "nom": "",
    "m": 133
   }
+ },
+ "43.27279,6.64111": {
+  "le": "2026-12-05T13:43:36.587Z",
+  "parkings": [
+   {
+    "nom": "Dépose minute",
+    "type": "street_side",
+    "payant": false,
+    "m": 102
+   },
+   {
+    "nom": "Parking du XVème Corps",
+    "type": "surface",
+    "payant": true,
+    "m": 369
+   },
+   {
+    "nom": "Parking des Lices",
+    "type": "underground",
+    "payant": true,
+    "m": 528
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Citadelle",
+    "type": "bus",
+    "m": 102,
+    "lignes": ""
+   },
+   {
+    "nom": "Avenue Paul Signac",
+    "type": "bus",
+    "m": 280,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

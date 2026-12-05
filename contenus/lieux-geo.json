@@ -1529,7 +1529,7 @@
  "barrio chicago – place de l’equerre|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-20T22:09:44.772Z"
+  "le": "2026-12-05T13:43:31.804Z"
  },
  "la rascasse monaco|monaco": {
   "lat": 43.73256,
@@ -1554,7 +1554,7 @@
  "dieze warehouse|montpellier": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-21T13:00:18.577Z"
+  "le": "2026-12-05T13:43:26.874Z"
  },
  "boka club, 3261 avenue de la resistance, 83000 toulon|toulon": {
   "introuvable": true,
@@ -2335,5 +2335,10 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-12-04T21:11:36.670Z"
+ },
+ "107 quai des etats-unis, nice|nice": {
+  "lat": 43.6947,
+  "lng": 7.26981,
+  "le": "2026-12-05T13:43:33.335Z"
  }
 }
