@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-05T07:12:44.277Z",
+ "maj": "2026-12-05T14:25:14.080Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 9
+   "evenements": 7
   },
   {
    "source": "openagenda",
@@ -11,51 +11,10 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 5,
+  "occitanie": 3,
   "france": 4
  },
  "evenements": [
-  {
-   "source": "datatourisme",
-   "name": "Concert à l'Auditorium : Open Jazz That's all",
-   "start": "2026-12-15T17:30:00.000Z",
-   "end": "2026-12-15T18:30:00.000Z",
-   "venue": "",
-   "city": "Cahors",
-   "address": "Place des Consuls, 46000, Cahors",
-   "lat": 44.4547986,
-   "lng": 1.4382339,
-   "url": "https://www.saisonculturellecahors.fr/",
-   "image": "https://cdt46.media.tourinsoft.eu/upload/1453.gif",
-   "price": 5,
-   "tags": [
-    "MusicEvent",
-    "Concert",
-    "CulturalEvent"
-   ],
-   "description": "<p>Les professeurs du département Jazz &amp; Musiques Actuelles vous invitent à découvrir un programme inédit, imaginé comme un terrain de jeu musical en constante évolution",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "Soirée brillante : balade lumineuse à vélo",
-   "start": "2026-12-10T16:00:00.000Z",
-   "end": "",
-   "venue": "",
-   "city": "Cahors",
-   "address": "Allée François de Fenelon, 46000, Cahors",
-   "lat": 44.4458223,
-   "lng": 1.44094591,
-   "url": "https://www.laveloteriecahors.fr/",
-   "image": "https://cdt46.media.tourinsoft.eu/upload/WhatsApp-Image-2026-11-26-at-16.46.44.jpeg",
-   "price": null,
-   "tags": [
-    "SocialEvent",
-    "LocalAnimation"
-   ],
-   "description": "<p><span style=\"font-size: inherit;\">Dans le cadre de la campagne de la Fédération française des usagers de la bicyclette (FUB) &quot;Cyclistes brillez&quot;, </span>la véloterie en partenariat avec la ligue contre la violence routière organise une soirée centrée sur la visibilité des vélos en hiver",
-   "popularite": null
-  },
   {
    "source": "datatourisme",
    "name": "LE KALINKA FÊTE 2027",
