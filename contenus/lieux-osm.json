@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T20:21:29.463Z",
+ "maj": "2026-12-05T22:52:31.459Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -1578,7 +1578,7 @@
    "nom": "Balibar",
    "osm": "bar",
    "ville": "Saint-Raphaël",
-   "adresse": "47 Boulevard Général de Gaulle",
+   "adresse": "",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -1590,12 +1590,12 @@
    "nom": "Café des Bains",
    "osm": "bar",
    "ville": "Saint-Raphaël",
-   "adresse": "133 Rue Jules Barbier, 83700 Saint-Raphaël",
+   "adresse": "",
    "site": "",
    "instagram": "",
    "horaires": "",
-   "lat": 43.4218286,
-   "lng": 6.7686464,
+   "lat": 43.4218037,
+   "lng": 6.7686438,
    "source": "https://www.openstreetmap.org/node/3405313948"
   },
   {
@@ -2022,7 +2022,7 @@
    "nom": "Pub Excelsior",
    "osm": "pub",
    "ville": "Saint-Raphaël",
-   "adresse": "Promenade René Coty",
+   "adresse": "",
    "site": "",
    "instagram": "",
    "horaires": "",
@@ -2754,7 +2754,7 @@
    "nom": "Le Carré",
    "osm": "pub",
    "ville": "Saint-Raphaël",
-   "adresse": "Boulevard du Général de Gaule, 83700 Saint-Raphaël",
+   "adresse": "Boulevard du Général de Gaule",
    "site": "",
    "instagram": "",
    "horaires": "",

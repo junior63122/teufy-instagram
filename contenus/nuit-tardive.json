@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T20:21:18.154Z",
+ "maj": "2026-12-05T22:52:20.155Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -99,7 +99,7 @@
    "type": "resto-soir",
    "categorie": "Restaurant",
    "ville": "Nice",
-   "adresse": "16 Avenue Félix Faure",
+   "adresse": "",
    "horaires": "lun–jeu 11h30–23h · ven–sam 11h30–0h · dim 11h30–23h",
    "fermetures": {
     "1": 0,
@@ -3453,7 +3453,7 @@
    "type": "resto-soir",
    "categorie": "Restaurant",
    "ville": "Nice",
-   "adresse": "55 Rue Gioffrédo",
+   "adresse": "",
    "horaires": "ven–sam 8h–23h",
    "fermetures": {
     "1": 0,
@@ -3771,29 +3771,6 @@
    "slug": "le-kalliste-hyeres"
   },
   {
-   "nom": "Sixsa",
-   "type": "manger-tard",
-   "categorie": "Restaurant",
-   "ville": "Nice",
-   "adresse": "",
-   "horaires": "ven–sam 19h30–11h30",
-   "fermetures": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 690,
-    "6": 690,
-    "7": 0
-   },
-   "lat": 43.6990572,
-   "lng": 7.2709265,
-   "instagram": "",
-   "site": "https://restaurantsixsa.com/",
-   "source": "https://www.openstreetmap.org/node/10571502709",
-   "slug": "sixsa-nice"
-  },
-  {
    "nom": "La Vela",
    "type": "resto-soir",
    "categorie": "Restaurant",
@@ -3876,7 +3853,7 @@
    "type": "resto-soir",
    "categorie": "Restaurant",
    "ville": "Nice",
-   "adresse": "32 Rue de l'Hôtel des Postes",
+   "adresse": "",
    "horaires": "sam 19h–23h",
    "fermetures": {
     "1": 0,
@@ -4364,6 +4341,29 @@
    "slug": "tonton-barbac-nice"
   },
   {
+   "nom": "Giorgia",
+   "type": "resto-soir",
+   "categorie": "Restaurant",
+   "ville": "Nice",
+   "adresse": "",
+   "horaires": "mar–sam 8h–0h30",
+   "fermetures": {
+    "1": 0,
+    "2": 30,
+    "3": 30,
+    "4": 30,
+    "5": 30,
+    "6": 30,
+    "7": 0
+   },
+   "lat": 43.6978167,
+   "lng": 7.2711914,
+   "instagram": "",
+   "site": "https://giorgia-restaurant.com",
+   "source": "https://www.openstreetmap.org/node/11242196311",
+   "slug": "giorgia-nice"
+  },
+  {
    "nom": "Le Bao (Bouche À Oreille)",
    "type": "resto-soir",
    "categorie": "Restaurant",
@@ -4546,6 +4546,29 @@
    "site": "https://www.restaurantonice.com/",
    "source": "https://www.openstreetmap.org/node/11807301737",
    "slug": "onice-nice"
+  },
+  {
+   "nom": "Al Capone",
+   "type": "resto-soir",
+   "categorie": "Restaurant",
+   "ville": "Nice",
+   "adresse": "",
+   "horaires": "lun–mer 18h–23h · jeu–dim 12h–23h",
+   "fermetures": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "lat": 43.6980563,
+   "lng": 7.2713868,
+   "instagram": "",
+   "site": "https://alcapone-nice.fr",
+   "source": "https://www.openstreetmap.org/node/11826224847",
+   "slug": "al-capone-nice"
   },
   {
    "nom": "Ou Pastre",
@@ -5452,7 +5475,7 @@
    "type": "manger-tard",
    "categorie": "Boulangerie",
    "ville": "Toulon",
-   "adresse": "6 Place d'Armes",
+   "adresse": "6 Place d'Armes, 83000 Toulon",
    "horaires": "lun–sam 5h30–19h30",
    "fermetures": {
     "1": 0,
@@ -5473,7 +5496,7 @@
    },
    "lat": 43.124312,
    "lng": 5.928562,
-   "instagram": "",
+   "instagram": "latelieroriginalplacedarmes",
    "site": "",
    "source": "https://www.openstreetmap.org/way/145382854",
    "slug": "l-atelier-original-toulon"
