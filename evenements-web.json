@@ -1194,7 +1194,9 @@
         "Oldschool",
         "Hard‑Music",
         "Gabber",
-        "roller"
+        "roller",
+        "Roller",
+        "Free"
       ],
       "description": "Le vendredi 18 décembre, Frigo 16 te donne rendez‑vous pour une Roller Disco endiablée. Dès 18 h, tu pourras enfiler tes patins et danser sur des sons disco dans une ambiance rétro et festive. L’entrée est gratuite sur inscription, avec bar et food sur place, et le parking est disponible. Le club se situe au 89 route de Turin, 06300 Nice, et la soirée dure jusqu’à 2 h30. N’oublie pas de réserver rapidement, les places partent comme des petits pains !",
       "public_cible": 0.9,
@@ -3842,31 +3844,39 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "Technoël",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Technoël 2026",
       "start": "2026-12-19T21:00:00.000Z",
       "venue": "Dieze Warehouse",
-      "city": "Montpellier",
+      "city": "Nice",
       "address": "",
-      "url": "https://www.instagram.com/p/Df4-Jq1DRSF/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/913805424_18102717524655466_854149010016952969_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VSflLfE7Z0oQ7kNvwFRW10J&_nc_oc=AdrMiFRNaf6xPe80ocBJlc4JUFPb0rb0ua6Ta6Gw_fPQoHOn0snlOdFnLTt_3brO_J8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iMVm1qlpJVPAKFl-LyL53w&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQQwkNceNq1ZuNACFyPqW1YQniKGht4MCo-7G8mI6U1pcA&oe=6B075050",
+      "url": "https://www.instagram.com/p/DgiaoucDVKp/",
+      "image": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-15/943265237_18104616434655466_3886475160900736771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oC29JTnxvGkQ7kNvwE7jDts&_nc_oc=AdoLMlSzRsyOVfnkmLKHZr0XTGfAd0Yv8aoTDNawEi2QeSQlAEHDKagBt2ct7iKkJlQ&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4dY3f0kdM2ciFbWzeTbg-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWR-HEvDketf0LccHnduL-uJ8jIfsxmnnwi81y--4TEpA&oe=6B1A598F",
       "price": 0,
       "tags": [
+        "Techno",
+        "Electronic",
         "techno",
         "hard techno"
       ],
       "description": "Le 19 décembre, Prostcrastination transforme le Dieze Warehouse en une rave de Noël. L'entrée est gratuite et la soirée est centrée sur la techno et le hard techno. Le dress code est « Noël version rave » : pères Noël, lutins, rennes et autres déguisements festifs sont encouragés. Le line‑up comprend BLAKEYS, HEARTREAVER, MIDO, PROST et NOA, garantissant une nuit pleine d’énergie. La soirée se déroule en soirée, avec un début à 22h, et se termine vers minuit.",
-      "public_cible": 1,
-      "confiance": 0.7,
-      "buzz": 0.7,
-      "buzz_raison": "Soirée gratuite, thème festif, line‑up connu, hype de Noël.",
-      "accroche": "Technoël : une rave de Noël gratuite, déguisements et beats hard techno.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Technoël 2026 à Dieze Warehouse, 90 % des places déjà vendues.",
       "instagram": [
         "prostcrastination"
       ],
+      "buzz": 0.7,
+      "buzz_raison": "Soirée gratuite, thème festif, line‑up connu, hype de Noël.",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Df4-Jq1DRSF/"
+      "lien_verifie": "https://www.instagram.com/p/Df4-Jq1DRSF/",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
     },
     {
       "source": "web",
