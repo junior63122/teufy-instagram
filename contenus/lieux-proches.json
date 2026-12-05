@@ -10197,5 +10197,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.55416,7.01995": {
+  "le": "2026-12-05T21:19:14.388Z",
+  "parkings": [
+   {
+    "nom": "Parking Saint-Nicolas",
+    "type": "underground",
+    "payant": null,
+    "m": 70
+   },
+   {
+    "nom": "Parking Saint-Nicolas",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 88
+   },
+   {
+    "nom": "Gare SNCF",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 143
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 1,
+    "lignes": ""
+   },
+   {
+    "nom": "Gare Centrale",
+    "type": "bus",
+    "m": 41,
+    "lignes": ""
+   },
+   {
+    "nom": "Square Vahanian",
+    "type": "bus",
+    "m": 144,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 89
+  },
+  "taxi": {
+   "nom": "",
+   "m": 75
+  }
  }
 }
