@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-04T05:59:33.739Z",
+ "maj": "2026-12-05T07:12:44.277Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 8
+   "evenements": 9
   },
   {
    "source": "openagenda",
@@ -12,7 +12,7 @@
  ],
  "par_rubrique": {
   "occitanie": 5,
-  "france": 3
+  "france": 4
  },
  "evenements": [
   {
@@ -157,6 +157,23 @@
     "CulturalEvent"
    ],
    "description": "La JAM JAM JAZZ est une soirée d’improvisation musicale. Que vous soyez musicien(ne) jazz amateurs, passionnés, mélomanes, ou simplement curieux de savourer un verre et une délicieuse terrine tout en écoutant du jazz, le 3C est l’endroit idéal !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Événement Exceptionnel de Noël Chez Bistro Wu",
+   "start": "2026-12-19T18:00:00.000Z",
+   "end": "2026-12-19T22:30:00.000Z",
+   "venue": "Bistro Wu",
+   "city": "Aix-en-Provence",
+   "address": "15 rue Boulegon, 13100, Aix-en-Provence",
+   "lat": 43.530937,
+   "lng": 5.449753,
+   "url": "http://www.bistrowu.com/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/10/96/43868170.jpg",
+   "price": 100,
+   "tags": [],
+   "description": "Bistro WU a le plaisir d’accueillir Chef Zhao Yao, révélé par l’émission culinaire chinoise Chef of China (« 一饭封神 ») et ancien sous-chef du restaurant Maison Ariber, pour deux soirées gastronomiques exceptionnelles.",
    "popularite": null
   },
   {
