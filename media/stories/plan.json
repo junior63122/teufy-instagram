@@ -2,21 +2,13 @@
   "jour": "2026-12-05",
   "plan": [
     {
-      "type": "soirees",
+      "type": "repost",
       "cles": [
-        "Showcase Exclusif : La Fouine",
-        "La Dinette - Santa À La Playa",
-        "La Java 3"
+        "q-faim-monaco"
       ],
       "frames": [
         {
-          "image": "2026-12-05-soirees-0.jpg"
-        },
-        {
-          "image": "2026-12-05-soirees-1.jpg"
-        },
-        {
-          "image": "2026-12-05-soirees-2.jpg"
+          "image": "2026-12-05-repost.jpg"
         }
       ]
     }
