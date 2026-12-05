@@ -4585,7 +4585,8 @@
       "tags": [
         "Rock",
         "Alternative",
-        "concert"
+        "concert",
+        "rock"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -5304,6 +5305,51 @@
         "plagebeaurivagenice"
       ],
       "lien_verifie": "https://www.instagram.com/p/DghQASZo27p/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Redouane BougheraB",
+      "start": "2026-12-16T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgkxiowDRkW/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/945581652_18453928750131431_8318352901296709808_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=go42aeQH7IAQ7kNvwH0pe8N&_nc_oc=Adpv7gQ_I8rRqht3Pjk2brCwh3ptn-geHTYKpKR8XlDbcxuKUfgBb0npFpeXhTG1FZI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hXIpGcGDm8PuFgx89-NYpg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVTGrnoSD3gHSLHkYLRu99GaMDx3gBWeIz6tJaNDpRoXQ&oe=6B1A3940",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Spectacle de Redouane BougheraB le 16 déc, places à gagner via concours",
+      "instagram": [
+        "palaisnikaia"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Jingle Rocks – Celtic Legends",
+      "start": "2027-03-14T19:00:00.000Z",
+      "venue": "La Case 5",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgjo9U3iO6z/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/940859324_18453869125131431_1231781056071296098_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e4Qk2TQjkVkQ7kNvwGJacj8&_nc_oc=Ado7DHyE4IBa0HzSAEQ8fcYZ4a2OSsE4kcsUj8A5A-efypB2OBaXlVYVZEUO7MlJdgE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hXIpGcGDm8PuFgx89-NYpg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWX6lteNTcqLjb-XC2ml9cYfeencvDHdBm7xCvchZETXw&oe=6B1A2CE4",
+      "price": null,
+      "tags": [
+        "folk",
+        "celtic"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Jingle Rocks le 14 mars, concours jusqu'au 31 déc",
+      "instagram": [
+        "palaisnikaia"
+      ]
     }
   ],
   "maj_instagram": "2026-12-05T17:16:35.712Z",
