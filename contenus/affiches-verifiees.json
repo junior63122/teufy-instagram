@@ -10356,5 +10356,24 @@
  },
  "og|https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955": "",
  "og|https://fr.ra.co/events/fr/southeast": "",
- "og|https://shotgun.live/en/venues/ipnaix": ""
+ "og|https://shotgun.live/en/venues/ipnaix": "",
+ "v2|60f42634eff1": {
+  "ok": true,
+  "le": "2026-12-05T18:18:35.438Z",
+  "nom": "La Showoff",
+  "lu": {
+   "titre": "LA SHOWOFF",
+   "dates": [
+    "2026-12-05"
+   ],
+   "artistes": [
+    "Aemona",
+    "Stella Star"
+   ],
+   "lieu": "Le Swing"
+  },
+  "commun": [
+   "showoff"
+  ]
+ }
 }

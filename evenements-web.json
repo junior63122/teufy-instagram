@@ -8,6 +8,30 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "La Showoff",
+      "start": "2026-12-05T20:00:00.000Z",
+      "venue": "LE SWING",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgkk4s1oJQh/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/944914358_18121301813321373_3619375873279732366_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LlzJd7gdZA8Q7kNvwFT6kpd&_nc_oc=AdooyegtNxeSFfh71RpmcrQz3dQxapHPM-12xcEr6b1UEEW-sjLxrEyIgjuLj5kRLpE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=2JPgwh4CioPhg3sbrT_4Mg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVznexI5uw6FnFtyf-iuRq47wZdYnhNzjGQXt2pfXtotw&oe=6B1A0EC7",
+      "price": 0,
+      "tags": [
+        "electro"
+      ],
+      "description": "Le Swing te donne rendez‑vous le 5 décembre à 21 h pour La Showoff, une soirée cabaret‑rock où strass, paillettes et performances live se mêlent à des sets DJ électro. Le show démarre à 21 h, le karaoké s’enchaîne dès 21 h et continue jusqu’à 2 h 30, le tout dans une ambiance adulte‑only. L’entrée est libre mais la consommation est obligatoire, alors prépare‑toi à déguster pizzas, hot‑dogs et croques‑monsieur. Le lieu, 10 Rue Defly, est au cœur du centre de Nice, à deux minutes du tram Garibaldi, avec parking à proximité.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.6,
+      "buzz_raison": "Première édition de La Showoff, soirée thématique originale, promotion active sur Instagram, weekend de début décembre.",
+      "accroche": "Ce soir, La Showoff revient au Swing avec un cabaret‑rock électrisant et un karaoké ouvert jusqu’à 2h 30 !",
+      "instagram": [
+        "le.swingnice"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "CASSÉ-NOISETTE",
       "start": "2026-12-08T19:00:00.000Z",
       "venue": "À confirmer (probable Nice)",
@@ -5352,6 +5376,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-05T17:16:35.712Z",
+  "maj_instagram": "2026-12-05T18:18:09.456Z",
   "echec_web": "2026-12-05T17:16:35.712Z"
 }
