@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-06T07:42:45.169Z",
+ "maj": "2026-12-06T14:27:05.544Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 6
+   "evenements": 7
   },
   {
    "source": "openagenda",
@@ -12,7 +12,7 @@
  ],
  "par_rubrique": {
   "occitanie": 2,
-  "france": 4
+  "france": 5
  },
  "evenements": [
   {
@@ -76,6 +76,23 @@
     "CulturalEvent"
    ],
    "description": "Reggae, musiques latines et du monde – concert live",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Club Infiné invite Nathan Fake Live et invités",
+   "start": "2026-12-11T22:00:00.000Z",
+   "end": "2026-12-12T04:00:00.000Z",
+   "venue": "Cabaret Aléatoire",
+   "city": "Marseille 3e Arrondissement",
+   "address": "41 rue Jobin, 13003, Marseille 3e Arrondissement",
+   "lat": 43.310187,
+   "lng": 5.390442,
+   "url": "http://www.cabaret-aleatoire.com/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/109/185/43891053.jpg",
+   "price": 17,
+   "tags": [],
+   "description": "Bi:Pole invite Club InFiné au Petit Cab pour une nuit immersive avec Nathan Fake en live, entre techno, hypnose, émotion et percussions.",
    "popularite": null
   },
   {
