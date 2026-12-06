@@ -1,8 +1,8 @@
 {
   "id": "libre",
-  "type": "incontournables",
-  "variante": "commercial",
-  "date": "2026-11-30",
+  "type": "bonplan",
+  "variante": "a-reserver",
+  "date": "2026-12-06",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
@@ -11,325 +11,219 @@
     "carrousel-04.jpg",
     "carrousel-05.jpg"
   ],
-  "legende": "Avant les fêtes, on se fait plaisir. Les soirées du week-end de Cannes à Monaco, triées pour ton groupe. Tague celui qui choisit sa tenue trois heures avant.\n- Soirées à Nice, Cannes et Beaulieu-sur-Mer ce week-end\n\n- La plus attendue : Showcase Exclusif : La Fouine, showcase en club très exclusif d'un monument du rap français.\n\n→ Ven 4 · HIGH STUDENTS (Techno · Trance) · High Club, Nice · minuit · 20 €\nLe grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais. @highclubnice\n→ Sam 5 · La Dinette - Santa À La Playa (Afro · Hip-hop) · Playa Chica, Cannes · 19h00 · 14,99 €\nEsprit de Noël décalé et sons hip hop les pieds dans le sable. @playachica_official @la_dinette__\n→ Sam 5 · Showcase Exclusif : La Fouine (Afro · Rap) · Sky Club / Sky Beach – Casino de Beaulieu · 23h30 · 19 €\nTous les classiques de La Fouine en showcase intime au Sky Club. @lafouine78\n→ Sam 5 · Mamacita @ Frigo 16 (Shatta · Reggaeton) · Frigo 16, Nice · 23h30 · 12,49 €\nLa folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice. @frigo.16 @pandaevents06\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Tu cherches autre chose ? Toutes les soirées sont sur teufyparty.com\n\n#TeufyParty #cannesnightlife #riviera #party #soirée",
+  "legende": "Petit conseil : ces soirées vont partir vite. Les places sont souvent moins chères maintenant que la veille.\n\n→ Ven 18 déc · NŌR - Nights Oriental Rhythms | Édition #2 (Afro · House) · So Blue Hôtel Restaurant, Antibes · 19h30 · 16,5 €\nPercussions live, tapas et clubbing afro-oriental pour la 2e édition de NŌR à Antibes.\n→ Jeu 31 déc · Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera · Salons VIP Est – Stade Allianz Riviera, Nice · 19h30\nCélèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.\n→ Jeu 31 déc · NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée (Années 2000) · Hyatt Regency Palais de la Méditerranée, Nice · 20h00\nRéveillon masqué et rétro au cœur d'un palace de la Promenade des Anglais.\n→ Jeu 31 déc · Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli (Tech house) · Glass Club Cannes · 22h00 · 15,99 €\nPasse le réveillon 2027 au rythme de la house et tech house au Glass Club. @glass_club_cannes\n\nLaquelle vous tente le plus ?\n\nBillets sur les pages des soirées (Shotgun, DICE, organisateurs). Abonne-toi pour ne rien rater de ce qui se passe sur la Côte.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #nicebynight #soireecotedazur #party #soirée",
+  "titre": "À réserver avant le sold out",
   "soirees": [
     {
-      "source": "xceed",
-      "name": "HIGH STUDENTS",
-      "start": "2026-12-04T22:59:00.000Z",
-      "end": "2026-12-05T04:00:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-      "url": "https://xceed.me/fr/nice/event/high-students/253250",
-      "image": "evenements/auto/dd82cf723be0.jpg",
-      "price": 20,
-      "tags": [
-        "Généraliste",
-        "Hip-Hop",
-        "House",
-        "Reggaeton",
-        "house",
-        "electro",
-        "clubbing",
-        "urban",
-        "commercial",
-        "Techno",
-        "French Urban Rap",
-        "rap"
-      ],
-      "description": "Vendredi 04 décembre @ High club - NICE 🤩🤗😍 Friday December 04th @ High club - NICE ❌ => HIGH STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-      "popularite": null,
-      "source_site": "highclub.fr",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Grosse affluence étudiante bimensuelle dans le principal club niçois.",
-      "accroche": "Le grand rendez-vous étudiant du vendredi soir sur la Promenade des Anglais.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "billetterie_cherchee": true,
-      "offres": [
-        {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/event/whats-up-nice/",
-          "prix": 15
-        },
-        {
-          "plateforme": "xceed.me",
-          "url": "https://xceed.me/en/nice/venue/high-club",
-          "prix": 15
-        }
-      ],
-      "offres_cherchees": true,
-      "sources_sites": [
-        "highclub.fr",
-        "xceed.me",
-        "instagram.com",
-        "Instagram"
-      ],
-      "via_veille": true,
-      "sources": [
-        "xceed",
-        "web"
-      ]
-    },
-    {
       "source": "web",
-      "source_site": "shotgun.live",
-      "name": "La Dinette - Santa À La Playa",
-      "start": "2026-12-05T18:00:00.000Z",
-      "venue": "Playa Chica",
-      "city": "Cannes",
+      "source_site": "Shotgun Live",
+      "name": "NŌR - Nights Oriental Rhythms | Édition #2",
+      "start": "2026-12-18T18:30:00.000Z",
+      "venue": "So Blue Hôtel Restaurant",
+      "city": "Antibes",
       "address": "",
-      "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
-      "image": "evenements/auto/6119e38960e7.jpg",
-      "price": 14.99,
+      "url": "https://shotgun.live/events/nor-nights-oriental-rhythms-edition-2",
+      "image": "evenements/auto/92a01b2458f0.jpg",
+      "price": 16.5,
       "tags": [
-        "hip hop",
-        "rnb",
+        "arabic house",
         "afro house",
-        "Hip Hop",
-        "R&B",
+        "chaabi",
+        "mediterranean",
+        "arabic pop",
         "Afro House",
-        "house",
-        "electro",
-        "pop",
-        "Hip-Hop",
-        "Open Format",
-        "hip-hop",
-        "hits festifs",
-        "House",
-        "Pop festive",
-        "Electro",
-        "généraliste",
-        "hits",
-        "Pop",
-        "Electro House",
-        "Hits Club",
-        "Hits Throwback",
-        "Commercial",
-        "clubbing",
-        "r&b",
-        "funk",
-        "festif"
+        "Arabic Pop",
+        "Chaâbi Électro"
       ],
-      "description": "Le 5 décembre, La Dinette transforme Playa Chica à Mandelieu en un Noël tropical. DJ Greenhigh aux platines mixe hip‑hop, R&B, funk et électro, avec les gros hits des années 90‑2000 et les sons du moment. Le dancefloor s’enflamme dès 19 h, entre jeux d’arcade, ping‑pong, tombola et un écran géant qui projette des scènes cultes de Noël. L’entrée est gratuite mais la réservation se fait via le lien en bio, alors ne tarde pas ! Dress‑code libre, viens comme tu es et prépare‑toi à danser jusqu’à 2 h du matin.",
+      "description": "Le concept NŌR revient pour une deuxième édition envoûtante au So Blue Hôtel Restaurant à Antibes. La soirée se découpe en deux temps : apéro tapas avec show percussions live dès 19h30, puis passage en mode clubbing jusqu'à 01h00 sur des sonorités afro house et rythmes orientaux. Une immersion musicale chaleureuse au bord de la Méditerranée. Billets early bird à partir de 16,50 euros.",
       "public_cible": 0.85,
       "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Concept original de Noël sur la plage réunissant une communauté festive fidèle.",
-      "accroche": "Esprit de Noël décalé et sons hip hop les pieds dans le sable.",
+      "buzz": 0.72,
+      "buzz_raison": "Deuxième édition d'un concept immersif combinant percussions live et clubbing.",
+      "accroche": "Percussions live, tapas et clubbing afro-oriental pour la 2e édition de NŌR à Antibes.",
       "instagram": [
-        "playachica_cannes",
-        "playachica_mandelieu",
-        "la_dinette__"
+        "sobluehotel",
+        "nor_nights",
+        "nor.nights"
       ],
       "offres": [
         {
           "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/la-dinette-santa-a-la-playa",
-          "prix": 14.99
+          "url": "https://shotgun.live/events/nor-nights-oriental-rhythms-edition-2",
+          "prix": 16.5
         }
       ],
       "sources_sites": [
+        "Shotgun Live",
         "shotgun.live",
-        "Shotgun",
-        "Instagram",
-        "instagram.com",
-        "instagram",
-        "Instagram la_dinette__"
+        "Shotgun"
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "via_veille": true,
+      "lien_verifie": "https://shotgun.live/events/nor-nights-oriental-rhythms-edition-2",
       "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Weezevent",
+      "name": "Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera",
+      "start": "2026-12-31T18:30:00.000Z",
+      "venue": "Salons VIP Est – Stade Allianz Riviera",
+      "city": "Nice",
+      "address": "",
+      "url": "https://recherche.weezevent.com/",
+      "image": "evenements/auto/27e42dccf388.jpg",
+      "price": null,
+      "tags": [
+        "chanson française",
+        "pop",
+        "hits francophones"
+      ],
+      "description": "L'apéro des Frenchy s'installe dans les espaces lounge du stade Allianz Riviera pour le Nouvel An. Au programme: DJ set festif dédié aux classiques français et tubes populaires, karaoké en live, photobox et compte à rebours de minuit sous les strass et paillettes. Rendez-vous de 19h30 à 01h30 pour fêter le passage à 2027 dans un cadre atypique.",
+      "public_cible": 0.8,
+      "confiance": 0.85,
+      "buzz": 0.75,
+      "buzz_raison": "Soirée du Nouvel An dans les salons VIP du grand stade Allianz Riviera.",
+      "accroche": "Célèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.",
+      "instagram": [
+        "aperodesfrenchy",
+        "allianzriviera"
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://recherche.weezevent.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "Weezevent",
+      "name": "NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Hyatt Regency Palais de la Méditerranée",
+      "city": "Nice",
+      "address": "",
+      "url": "https://recherche.weezevent.com/",
+      "image": "evenements/auto/dec2e1da42e0.jpg",
+      "price": null,
+      "tags": [
+        "hits 90s",
+        "hits 2000s",
+        "eurodance",
+        "pop"
+      ],
+      "description": "Passe le Nouvel An au prestigieux Hyatt Regency Palais de la Méditerranée sur le thème mascarade. Les DJs résidents de La compil revisitent les plus gros hymnes des années 90 et 2000, de Britney Spears à Rihanna en passant par les Black Eyed Peas. Une consommation est offerte avec le billet d'entrée. Soirée interdite aux mineurs, de 20h à 2h du matin avec masques recommandés.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Réveillon du Nouvel An dans un palace emblématique avec dress code mascarade.",
+      "accroche": "Réveillon masqué et rétro au cœur d'un palace de la Promenade des Anglais.",
+      "instagram": [
+        "lacompilevents",
+        "hyattregencynice"
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://recherche.weezevent.com/"
     },
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Showcase Exclusif : La Fouine",
-      "start": "2026-12-05T22:30:00.000Z",
-      "venue": "Sky Club / Sky Beach – Casino de Beaulieu",
-      "city": "Beaulieu-sur-Mer",
+      "name": "Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Glass Club Cannes",
+      "city": "Cannes",
       "address": "",
-      "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
-      "image": "evenements/auto/b3a90459f614.jpg",
-      "price": 19,
+      "url": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli",
+      "image": "evenements/auto/dd9c5cfabfd1.jpg",
+      "price": 15.99,
       "tags": [
-        "Rap Français",
-        "Hip-hop",
-        "Trap",
-        "Clubbing",
-        "Hip Hop"
+        "House",
+        "Deep House",
+        "Tech House"
       ],
-      "description": "Légende vivante du rap français, La Fouine débarque au Sky Club du Casino de Beaulieu pour un showcase clubbing exceptionnel. Viens chanter ses classiques et bangers dans un cadre intimiste au bord de l'eau. Les DJs résidents assureront les sets hip-hop et afro dès 23h30. Tenue soignée exigée, places dispo dès 19 euros.",
-      "public_cible": 0.9,
+      "description": "Direction le Carré d'Or à Cannes pour fêter la nouvelle année dans le club house par excellence. Ambre Ballester et Ugo Puccinelli s'associent en B2B pour une nuit entière de house et tech house groovy de 22h00 jusqu'à 07h00 du matin. Cocktails léchés et dancefloor brûlant pour célébrer 2027. Prévente conseillée à partir de 15,99 euros.",
+      "public_cible": 0.85,
       "confiance": 0.95,
-      "buzz": 0.88,
-      "buzz_raison": "Showcase en club très exclusif d'un monument du rap français.",
-      "accroche": "Tous les classiques de La Fouine en showcase intime au Sky Club.",
+      "buzz": 0.75,
+      "buzz_raison": "Soirée du Nouvel An incontournable dans le club house intimiste de Cannes.",
+      "accroche": "Passe le réveillon 2027 au rythme de la house et tech house au Glass Club.",
       "instagram": [
-        "casinodebeaulieu",
-        "lafouine78",
-        "lafouine78officiel"
+        "glassclubcannes",
+        "ugopuccinelli",
+        "ambreballester"
       ],
       "offres": [
         {
           "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/la-fouine-x-skyclub-showcase-exclusif",
-          "prix": 19
+          "url": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli",
+          "prix": 15.99
         }
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Mamacita @ Frigo 16",
-      "start": "2026-12-05T22:30:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/mamacita-frigo-16",
-      "image": "evenements/auto/a0789db8ad82.jpg",
-      "price": 12.49,
-      "tags": [
-        "reggaeton",
-        "baile funk",
-        "urban latino",
-        "shatta",
-        "dembow",
-        "Rap",
-        "Hip-Hop",
-        "Trap",
-        "Reggaeton",
-        "Baile Funk",
-        "Dembow",
-        "Shatta",
-        "Latin Urban",
-        "latin urban",
-        "urban",
-        "Latin Urbain"
-      ],
-      "description": "Le crew parisien Mamacita revient à Nice pour une troisième édition très chaude au Frigo 16. Au programme, une nuit clubbing perreo et musiques urbaines avec les DJs Driver MC, Kana J et ATNN. Attends-toi à une déferlante de reggaeton, dembow, shatta et baile funk pour danser jusqu'au bout de la nuit. Ouverture des portes à 23h30 avec des préventes dès 13,70 euros en ligne. Des navettes gratuites relient le centre-ville de Nice au 109.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.86,
-      "buzz_raison": "Marque de soirée reggaeton très rassembleuse auprès des 18-25 ans de la région.",
-      "accroche": "La folie 100% reggaeton et latino urbain s'empare du Frigo 16 à Nice.",
-      "instagram": [
-        "frigo.16",
-        "pandaevents06",
-        "mamacitaparis"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/mamacita-frigo-16",
-          "prix": 0
-        },
-        {
-          "plateforme": "ticketmaster.fr",
-          "url": "https://www.ticketmaster.fr/fr/manifestation/mamacita-billet/idmanif/677083",
-          "prix": 13.7
-        },
-        {
-          "plateforme": "panda-events.com",
-          "url": "https://www.panda-events.com/agenda/mamacita-a-nice-05-12-2026/",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "ticketmaster.fr",
-        "panda-events.com",
-        "Panda Events",
-        "Shotgun"
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "enrichi": true
+      "lien_verifie": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli"
     }
   ],
-  "titre": "5 soirées à ne pas rater",
   "tags": [
     [],
+    [],
+    [],
+    [],
     [
-      "highclubnice"
-    ],
-    [
-      "playachica_official",
-      "la_dinette__"
-    ],
-    [
-      "lafouine78"
-    ],
-    [
-      "frigo.16",
-      "pandaevents06"
+      "glass_club_cannes"
     ]
   ],
   "collabs": [
-    "lafouine78",
-    "highclubnice",
-    "pandaevents06"
+    "glass_club_cannes"
   ],
-  "photo": "rire",
-  "mise": "cadre",
+  "photo": "dj",
+  "mise": "haut",
   "choix": {
-    "creneau": "19",
-    "seuil-qualite": 0.55,
-    "titre-commercial": "140lf6o",
-    "mise-couverture": "bas",
-    "intro-commercial": "7gxwiu",
-    "question-commercial": "1nfynmi",
-    "suivre": "tgkzd2",
-    "site": "1p8scyo",
+    "post-libre": "a-reserver",
+    "creneau": "15",
+    "seuil-qualite": 0.65,
+    "titre-bonplan": "1xj5ox4",
+    "suivre": "15xhszt",
+    "intro-a-reserver": "7l1inf",
+    "fin-a-reserver": "3exg31",
+    "site": "v0kxs6",
     "hashtags-local": [
-      "#cannesnightlife",
-      "#riviera"
+      "#nicebynight",
+      "#soireecotedazur"
     ],
-    "hashtags-commercial": [
+    "hashtags-general": [
       "#party",
       "#soirée"
     ]
   },
   "features": [
     "genre:commercial",
-    "source:xceed",
-    "style:techno",
-    "style:trance",
-    "lieu:high-club",
-    "ville:nice",
-    "prix:moyen",
-    "horaire:nuit",
-    "genre:commercial",
     "source:web",
     "style:afro",
-    "style:hip-hop",
-    "lieu:playa-chica",
-    "ville:cannes",
+    "style:house",
+    "lieu:so-blue-hotel-restaurant",
+    "ville:antibes",
     "prix:moyen",
     "horaire:jour",
     "genre:commercial",
     "source:web",
-    "style:afro",
-    "style:rap",
-    "lieu:sky-club-sky-beach-casino-de-beaulieu",
-    "ville:beaulieu-sur-mer",
-    "prix:moyen",
+    "lieu:salons-vip-est-stade-allianz-riviera",
+    "ville:nice",
+    "prix:inconnu",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "style:annees-2000",
+    "lieu:hyatt-regency-palais-de-la-mediterranee",
+    "ville:nice",
+    "prix:inconnu",
     "horaire:nuit",
     "genre:commercial",
     "source:web",
-    "style:shatta",
-    "style:reggaeton",
-    "lieu:frigo-16",
-    "ville:nice",
+    "style:tech-house",
+    "lieu:glass-club-cannes",
+    "ville:cannes",
     "prix:moyen",
     "horaire:nuit"
   ],
