@@ -36,7 +36,10 @@
       "#cannesbynight",
       "#vieuxnice",
       "#soireecotedazur",
-      "#sortircannes"
+      "#sortircannes",
+      "#technonice",
+      "#nicebynight",
+      "#nouvelannice"
     ],
     "commercial": [
       "#clubbing",
@@ -256,6 +259,16 @@
         "titre": "Le 31 approche. Ton plan tient sur un post-it ?",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-03"
+      },
+      {
+        "titre": "Entrée offerte avant 1 h. Il arrive à 0 h 59.",
+        "sous": "Tague-le",
+        "ajout": "2026-12-06"
+      },
+      {
+        "titre": "3 h que t'attends LA chanson. Toujours rien.",
+        "sous": "Tague celui qui la réclame",
+        "ajout": "2026-12-06"
       }
     ],
     "techno": [
@@ -394,6 +407,11 @@
         "titre": "Pas juste des soirées. Des nuits entières.",
         "sous": "Techno · Côte d'Azur",
         "ajout": "2026-12-05"
+      },
+      {
+        "titre": "Le drop tombe. Ton binôme cherche son téléphone.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-06"
       }
     ],
     "petits-prix": [
@@ -508,6 +526,11 @@
         "titre": "Mi-décembre : la paye est loin, le 31 est proche",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-05"
+      },
+      {
+        "titre": "Le 31 sans se ruiner sur la Côte, t'y crois ?",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-06"
       }
     ]
   },
@@ -562,7 +585,9 @@
       "Le vent souffle sur la Croisette, la file avance quand même. Les soirées du week-end de Cannes à Monaco. Tague celui qui sort toujours sans veste.",
       "Petit budget ou grosse envie, décembre ne t'attend pas. Les soirées du week-end de Nice à Monaco. Envoie-le au pote qui dit « j'ai plus de sous » depuis le 1er.",
       "Le DJ passera peut-être pas ta chanson, mais la soirée vaut le déplacement. Trois soirées ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le au groupe.",
-      "Jeudi, le pot de Noël déborde. Vendredi, le groupe veut remettre ça. Les soirées du week-end de Cannes à Monaco. Tague celui qui a dit « juste un verre »."
+      "Jeudi, le pot de Noël déborde. Vendredi, le groupe veut remettre ça. Les soirées du week-end de Cannes à Monaco. Tague celui qui a dit « juste un verre ».",
+      "Il arrive toujours à 0 h 59 et il passe. Une soirée à Nice, une à Cannes, une à Monaco ce week-end. Écris ta ville en com et tague celui qui arrive toujours en retard.",
+      "Décembre, le groupe parle du 31 et oublie samedi. Trois soirées ce week-end sur la Côte, une par ambiance. Réponds 1, 2 ou 3 en com, la majorité décide."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -601,11 +626,13 @@
       "6 degrés sur la Prom', 145 BPM dans la warehouse. Les dates techno qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Un nom tombe, ton binôme t'écrit avant toi. Tekno, hard techno, trance : les soirées du week-end sur la Côte. Enregistre, et dis-nous ton camp en un mot.",
       "Pas juste des soirées. Des nuits entières. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
-      "Des kicks jusqu'au lever du jour, même en décembre. Les soirées techno du week-end sur la Côte. Enregistre, et envoie-le à celui avec qui tu finis toujours au premier rang."
+      "Des kicks jusqu'au lever du jour, même en décembre. Les soirées techno du week-end sur la Côte. Enregistre, et envoie-le à celui avec qui tu finis toujours au premier rang.",
+      "Les nuits les plus longues de l'année arrivent. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
+      "Pas de table, pas de photo, juste le premier rang jusqu'au matin. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste toujours jusqu'au dernier morceau."
     ]
   },
   "objectif_semaine": 42,
-  "derniere_analyse": "2026-12-05T15:07:35.179Z",
+  "derniere_analyse": "2026-12-06T15:07:44.115Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -629,34 +656,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel techno du week-end avec titre 1r3r9v3, couverture en bas, publié à 16 h UTC",
-      "pourquoi": "Nos 2 meilleures notes récentes (92 et 100) et 8 à 11 partages en message privé",
-      "source": "Chiffres du compte, posts du 04/12 et du 12/11",
-      "ajout": "2026-12-05"
+      "format": "Carrousel « une soirée par ville » ou classement de situations, 5 à 7 slides",
+      "pourquoi": "Chez les autres comptes, le carrousel écrase tout (score 121 contre 26 pour les reels, 177 posts). Nos carrousels techno font nos meilleures notes.",
+      "source": "tendances_autres_comptes + incontournables techno du 4/12 (100/100)",
+      "ajout": "2026-12-06"
     },
     {
-      "format": "Reel à chute ou défi, avec la réponse au dernier plan",
-      "pourquoi": "Les reels question et défi font 50 à 65 de note avec des partages ; les reels d'ambiance seuls font 0 partage",
-      "source": "Chiffres du compte, reels du 13/11, du 19/11 et du 23/11",
-      "ajout": "2026-12-05"
+      "format": "Reels d'essai : même montage, 2 accroches différentes, montrées d'abord aux non-abonnés",
+      "pourquoi": "Nos reels ont de la portée mais pas de partages ; on garde l'accroche qui fait partager avant de publier à tous.",
+      "source": "https://www.nevesformation.com/blog/algorithme-instagram-2026",
+      "ajout": "2026-12-06"
     },
     {
-      "format": "Carrousel « tableau » à la Partiful : une grille qui classe les potes de soirée",
-      "pourquoi": "Format qu'on tague instantanément, très au-dessus des autres comptes suivis",
-      "source": "https://www.instagram.com/p/DgIlFW0HE20/",
-      "ajout": "2026-12-05"
+      "format": "Mème POV « celui qui arrive juste avant la limite »",
+      "pourquoi": "Situation que tout le monde a vécue, on tague le coupable : test du partage en message privé réussi.",
+      "source": "https://www.dropapost.io/fr/blog/algorithme-instagram-2026-ce-qui-a-change-et-comment-sadapter",
+      "ajout": "2026-12-06"
     },
     {
-      "format": "Concours de places en partenariat avec un organisateur",
-      "pourquoi": "21 à 28 commentaires et jusqu'à 8 abonnés par concours",
-      "source": "Chiffres du compte, posts équipe de mars à août 2026",
-      "ajout": "2026-12-05"
+      "format": "Concours de places, règle : tague le pote avec qui tu y vas",
+      "pourquoi": "Historique du compte : 80 à 100/100, jusqu'à 28 commentaires et 8 abonnés gagnés par post.",
+      "source": "Chiffres du compte (concours LQB, Electro Symphony, Crossover)",
+      "ajout": "2026-12-06"
     },
     {
-      "format": "Trial Reel pour tester 2 accroches avant publication",
-      "pourquoi": "Tester sur des non-abonnés sans plomber l'engagement du compte",
-      "source": "https://viewsboostly.com/guides/instagram-algorithm-update",
-      "ajout": "2026-12-05"
+      "format": "Stories sondage locales (Nice, Cannes ou Monaco ce samedi ?)",
+      "pourquoi": "Réponses directes et partages de stories, sans coût de production, et matière pour le carrousel « défends ta ville ».",
+      "source": "https://dropapost.io/fr/blog/algorithme-instagram-2026-ce-qui-a-change-et-comment-sadapter",
+      "ajout": "2026-12-06"
     }
   ],
   "inspirations_internationales": {
