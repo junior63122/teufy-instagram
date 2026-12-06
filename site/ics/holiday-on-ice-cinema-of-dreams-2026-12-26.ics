@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:holiday-on-ice-cinema-of-dreams-2026-12-26@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261226T170000Z
+DTEND:20261226T220000Z
+SUMMARY:Holiday on Ice – Cinema of Dreams
+LOCATION:Nice\, Nice
+DESCRIPTION:Cinéma de rêve et spectacle de glace\, 18h.\nVia Teufy @teufy
+ _official
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Holiday on Ice – Cinema of Dreams
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Holiday on Ice – Cinema of Dreams
+END:VALARM
+END:VEVENT
+END:VCALENDAR

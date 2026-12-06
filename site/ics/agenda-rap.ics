@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:plk-tournee-des-zeniths-2026-2026-12-06@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:PLK — Tournée des Zéniths 2026
@@ -25,8 +25,27 @@ DESCRIPTION:Ce soir : PLK — Tournée des Zéniths 2026
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:the-fast-and-the-furious-seance-minuit-2026-12-06@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261206T220000Z
+DTEND:20261207T030000Z
+SUMMARY:The Fast and the Furious – Séance Minuit
+LOCATION:Plage Magnum\, Cannes
+DESCRIPTION:Projection‑soirée‑film « Fast & Furious » combinée à u
+ n set musical sur la plage de Cannes.\nFiche et billets : https://teufypar
+ ty.com/soiree/the-fast-and-the-furious-seance-minuit-2026-12-06/\nVia Teuf
+ y @teufy_official
+URL:https://teufyparty.com/soiree/the-fast-and-the-furious-seance-minuit-20
+ 26-12-06/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : The Fast and the Furious – Séance Minuit
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:soiree-etudiante-high-club-2026-12-11@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:Soirée Étudiante High Club
@@ -43,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiwayo-et-betsy-rose-2026-12-12@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261212T193000Z
 DTEND:20261213T003000Z
 SUMMARY:Tiwayo et Betsy Rose
@@ -60,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:roller-disco-gratuit-frigo-16-2026-12-18@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261218T170000Z
 DTEND:20261218T220000Z
 SUMMARY:Roller Disco - Gratuit @ Frigo 16
@@ -77,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:le-mome-et-adame-2026-12-18@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
 SUMMARY:LE MOME & ADAME
@@ -94,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:more-than-dream-2026-12-18@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261218T230000Z
 DTEND:20261219T040000Z
 SUMMARY:More Than Dream
@@ -111,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-set-nico-pac-2026-12-26@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261226T193000Z
 DTEND:20261227T003000Z
 SUMMARY:Dj Set - Nico Pac
@@ -127,26 +146,8 @@ DESCRIPTION:Ce soir : Dj Set - Nico Pac
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:grande-soiree-du-nouvel-an-2027-2026-12-31@teufy
-DTSTAMP:20261206T135758Z
-DTSTART:20261231T170000Z
-DTEND:20261231T220000Z
-SUMMARY:Grande soirée du Nouvel An 2027
-LOCATION:Place Jean Camille Formigé\, Fréjus
-DESCRIPTION:Réveillon géant en plein air avec DJ sets\, danseurs et show 
- robot LED à Fréjus.\nFiche et billets : https://teufyparty.com/soiree/gr
- ande-soiree-du-nouvel-an-2027-2026-12-31/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/grande-soiree-du-nouvel-an-2027-2026-12-3
- 1/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Grande soirée du Nouvel An 2027
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:new-year-s-eve-bar-crawl-party-nice-2026-12-31@teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:New Year’s Eve Bar Crawl Party Nice
@@ -165,15 +166,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31
  @teufy
-DTSTAMP:20261206T135758Z
+DTSTAMP:20261206T162004Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:Nice New Year's Eve 2026-2027 — Guaranteed VIP Club Entry & 5 Fre
  e Shots
 LOCATION:La Chapa\, Nice
-DESCRIPTION:Vibe club\, VIP\, 5 shots gratuits pour fêter le Nouvel An\nFi
- che et billets : https://teufyparty.com/soiree/nice-new-year-s-eve-2026-20
- 27-guaranteed-vip-club-entry-et-5-2026-12-31/\nVia Teufy @teufy_official
+DESCRIPTION:Le plus grand NYE de Nice : 120+ voyageurs internationaux\, 5 s
+ hots gratuits\, entrée VIP garantie.\nFiche et billets : https://teufypar
+ ty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5
+ -2026-12-31/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-
  vip-club-entry-et-5-2026-12-31/
 BEGIN:VALARM

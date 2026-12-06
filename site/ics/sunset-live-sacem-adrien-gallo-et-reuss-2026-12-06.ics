@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sunset-live-sacem-adrien-gallo-et-reuss-2026-12-06@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261206T180000Z
+DTEND:20261206T230000Z
+SUMMARY:Sunset Live Sacem – Adrien Gallo & Reuss
+LOCATION:Jardin Sacem\, Cannes
+DESCRIPTION:Showcase des compositeurs Sacem avec Adrien Gallo et Reuss.\nBi
+ llets : https://www.sacem-cannes.com/sunsetlive\nVia Teufy @teufy_official
+URL:https://www.sacem-cannes.com/sunsetlive
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Sunset Live Sacem – Adrien Gallo & Reuss
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Sunset Live Sacem – Adrien Gallo & Reuss
+END:VALARM
+END:VEVENT
+END:VCALENDAR

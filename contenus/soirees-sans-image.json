@@ -1,7 +1,16 @@
 {
- "le": "2026-12-06T13:55:15.204Z",
- "total": 77,
+ "le": "2026-12-06T16:12:02.021Z",
+ "total": 87,
  "sans_image": [
+  {
+   "id": "sunset-live-sacem-adrien-gallo-et-reuss-2026-12-06",
+   "nom": "Sunset Live Sacem – Adrien Gallo & Reuss",
+   "jour": "2026-12-06",
+   "lieu": "Jardin Sacem",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://www.sacem-cannes.com/sunsetlive"
+  },
   {
    "id": "plk-tournee-des-zeniths-2026-2026-12-06",
    "nom": "PLK — Tournée des Zéniths 2026",
@@ -12,6 +21,15 @@
    "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844"
   },
   {
+   "id": "magic-night-2026-12-06",
+   "nom": "Magic Night",
+   "jour": "2026-12-06",
+   "lieu": "Casino Barrière Le Ruhl",
+   "ville": "Nice",
+   "instagram": "",
+   "url": ""
+  },
+  {
    "id": "afrobbean-bobar-2026-12-06",
    "nom": "Afrobbean (Bobar)",
    "jour": "2026-12-06",
@@ -19,6 +37,51 @@
    "ville": "La Farlède",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/afrobbean-bobar"
+  },
+  {
+   "id": "klub-the-hybrid-electronic-live-set-2026-12-06",
+   "nom": "KLUB – The Hybrid Electronic Live Set",
+   "jour": "2026-12-06",
+   "lieu": "KLUB Cannes",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://www.klub-cannes.com/hybridlive"
+  },
+  {
+   "id": "silencio-cannes-dj-tennis-set-2026-12-06",
+   "nom": "Silencio Cannes – DJ Tennis Set",
+   "jour": "2026-12-06",
+   "lieu": "Silencio Cannes",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://www.silencio-cannes.com/soirees/dj-tennis"
+  },
+  {
+   "id": "the-fast-and-the-furious-seance-minuit-2026-12-06",
+   "nom": "The Fast and the Furious – Séance Minuit",
+   "jour": "2026-12-06",
+   "lieu": "Plage Magnum",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://www.magnum-cannes.com/fastandfurious"
+  },
+  {
+   "id": "baoli-the-deep-house-night-2026-12-06",
+   "nom": "Baôli – The Deep House Night",
+   "jour": "2026-12-06",
+   "lieu": "Baôli Cannes",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://www.baoli-cannes.com/deephouse"
+  },
+  {
+   "id": "the-jeff-panacloc-company-tour-nice-2026-12-10",
+   "nom": "The Jeff Panacloc Company – Tour – Nice",
+   "jour": "2026-12-10",
+   "lieu": "Palais Nikaïa",
+   "ville": "Nice",
+   "instagram": "palaisnikaia",
+   "url": ""
   },
   {
    "id": "brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11",
@@ -48,13 +111,13 @@
    "url": "https://provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/"
   },
   {
-   "id": "mungo-s-hi-fi-1ere-partie-red-echoes-2026-12-12",
-   "nom": "MUNGO'S HI FI (+ 1ère partie : Red Echoes)",
+   "id": "soiree-cannes-series-2026-12-12",
+   "nom": "Soirée Cannes‑Series",
    "jour": "2026-12-12",
-   "lieu": "Le 109 - Frigo 16",
-   "ville": "Nice",
-   "instagram": "le109_officiel",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086"
+   "lieu": "Cannes",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": ""
   },
   {
    "id": "ben-carter-2026-12-12",
@@ -82,6 +145,15 @@
    "ville": "Nice",
    "instagram": "lantretechno",
    "url": "https://www.instagram.com/reel/DgXoZdgKq5F/"
+  },
+  {
+   "id": "mungo-s-hi-fi-2026-12-12",
+   "nom": "Mungo’S Hi Fi",
+   "jour": "2026-12-12",
+   "lieu": "Le 109",
+   "ville": "Nice",
+   "instagram": "le109_officiel",
+   "url": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B"
   },
   {
    "id": "thursday-live-sessions-dirty-deep-2026-12-17",
@@ -174,6 +246,15 @@
    "url": "https://www.instagram.com/reel/DgYOCWCxlCh/"
   },
   {
+   "id": "holiday-on-ice-cinema-of-dreams-2026-12-26",
+   "nom": "Holiday on Ice – Cinema of Dreams",
+   "jour": "2026-12-26",
+   "lieu": "Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": ""
+  },
+  {
    "id": "soirees-dj-du-village-de-noel-de-bandol-2026-12-26",
    "nom": "Soirées DJ du Village de Noël de Bandol",
    "jour": "2026-12-26",
@@ -192,13 +273,13 @@
    "url": "https://www.instagram.com/reel/DgYUQmoxqAB/"
   },
   {
-   "id": "grande-soiree-du-nouvel-an-2027-2026-12-31",
-   "nom": "Grande soirée du Nouvel An 2027",
+   "id": "nouvel-an-ininterrompu-2026-12-31",
+   "nom": "Nouvel An ininterrompu",
    "jour": "2026-12-31",
-   "lieu": "Place Jean Camille Formigé",
-   "ville": "Fréjus",
+   "lieu": "L'Antre",
+   "ville": "Nice",
    "instagram": "",
-   "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes"
+   "url": ""
   },
   {
    "id": "reveillon-du-nouvel-an-2026-12-31",

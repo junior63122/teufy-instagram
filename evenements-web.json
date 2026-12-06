@@ -7,44 +7,6 @@
   "evenements": [
     {
       "source": "web",
-      "source_site": "Shotgun live",
-      "name": "Mamacita",
-      "start": "2026-12-05T22:30:00.000Z",
-      "venue": "Frigo 16 – Le 109",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Reggaeton",
-        "Baile Funk",
-        "Shatta",
-        "Afro‑Latino"
-      ],
-      "description": "Mamacita revient pour la 3ᵉ fois au Frigo 16, après‑party reggaeton/baile funk organisée par Panda Events. La soirée promet une vibe urbaine avec du shatta et d’autres sons afro‑latinos, mixés par les DJs du collectif. Le club Le 109 offre food & bar, parking et paiement cashless. L’événement démarre à 23h30 et se termine vers 4h00, idéal pour les soirées de fin de semaine. Pas de line‑up confirmé, mais le concept et le lieu garantissent une ambiance festive pour les 17‑30 ans.",
-      "public_cible": 0.8,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "3ᵉ édition reconnue, lieu populaire, genre tendance",
-      "accroche": "After‑party reggaeton & baile funk au Frigo 16, 3ᵉ édition de Mamacita",
-      "instagram": [
-        "panda_events",
-        "frigo.16"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/mamacita-frigo16-2026"
-    },
-    {
-      "source": "web",
       "source_site": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
       "name": "Nice New Year’s Eve 2026‑2027 — Guaranteed VIP Club Entry & 5 Free Shots",
       "start": "2026-12-31T20:00:00.000Z",
@@ -538,35 +500,6 @@
     },
     {
       "source": "web",
-      "source_site": "bulldogpompei.com",
-      "name": "Latino Party",
-      "start": "2026-12-03T19:00:00.000Z",
-      "venue": "Bulldog Pompei Pub",
-      "city": "Nice",
-      "address": "",
-      "url": "https://bulldogpompei.com/",
-      "image": "https://bulldogpompei.com/event/latino-party-3-dec-2026",
-      "price": 10,
-      "tags": [
-        "latin",
-        "afro"
-      ],
-      "description": "DJ Kenzo en house latino à Bulldog Pompei Pub, 20h, prix à partir de 10 €. Ambiance Afro, soirée à thème.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "DJ Kenzo in‑house",
-      "accroche": "DJ Kenzo en house latino, soirée Afro à 20h.",
-      "instagram": [
-        "bulldogpompei"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://bulldogpompei.com/"
-    },
-    {
-      "source": "web",
       "source_site": "casino.barriere.fr",
       "name": "Magic Night",
       "start": "2026-12-06T18:45:00.000Z",
@@ -590,59 +523,6 @@
         "casino_barriere"
       ],
       "lien_verifie": "https://casino.barriere.fr/"
-    },
-    {
-      "source": "web",
-      "source_site": "my.weezevent.com",
-      "name": "Soirée des Trophées Nice‑Matin",
-      "start": "2026-12-01T17:00:00.000Z",
-      "venue": "Lieu non défini",
-      "city": "Nice",
-      "address": "",
-      "url": "",
-      "image": "https://my.weezevent.com/soiree-des-trophees-nice-matin-2026",
-      "price": 12,
-      "tags": [
-        "pop",
-        "r&b",
-        "rap"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "buzz": 0.5,
-      "buzz_raison": "tête‑d’affiche Nice‑Matin",
-      "accroche": "Tête‑d’affiche Nice‑Matin, pop/rap/R&B.",
-      "instagram": [
-        "nicematim"
-      ],
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "takeovertwelty.com",
-      "name": "Electronic Night",
-      "start": "2026-11-05T21:00:00.000Z",
-      "venue": "Takeover Twelty",
-      "city": "Nice",
-      "address": "",
-      "url": "https://takeovertwelty.com/",
-      "image": "https://takeovertwelty.com/event/electronic-night-5-nov",
-      "price": 10,
-      "tags": [
-        "electro",
-        "house"
-      ],
-      "description": "",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "mix local‑and‑guest house talents",
-      "accroche": "DJ Vanetty + guests, electro/house, 22h.",
-      "instagram": [
-        "takeovertwelty"
-      ],
-      "lien_verifie": "https://takeovertwelty.com/"
     },
     {
       "source": "web",
@@ -727,32 +607,6 @@
     {
       "source": "web",
       "source_site": "palaisnikaia.com",
-      "name": "Christophe Maé – Tour – Nice",
-      "start": "2026-12-04T19:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://palaisnikaia.com/",
-      "image": "https://palaisnikaia.com/event/christophe-mae-4-dec",
-      "price": 18,
-      "tags": [
-        "pop",
-        "folk"
-      ],
-      "description": "",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "tête‑d’affiche pop‑folk",
-      "accroche": "Pop‑folk, Christophe Maé en tournée.",
-      "instagram": [
-        "palaisnikaia"
-      ],
-      "lien_verifie": "https://palaisnikaia.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "palaisnikaia.com",
       "name": "The Jeff Panacloc Company – Tour – Nice",
       "start": "2026-12-10T19:00:00.000Z",
       "venue": "Palais Nikaïa",
@@ -771,32 +625,6 @@
       "buzz": 0.5,
       "buzz_raison": "spectacle interactif",
       "accroche": "Cabaret interactif, Jeff Panacloc en tournée.",
-      "instagram": [
-        "palaisnikaia"
-      ],
-      "lien_verifie": "https://palaisnikaia.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "palaisnikaia.com",
-      "name": "Candlelight Hommage à ABBA",
-      "start": "2026-12-04T18:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://palaisnikaia.com/",
-      "image": "https://palaisnikaia.com/event/candlelight-4-dec",
-      "price": 20,
-      "tags": [
-        "cover",
-        "chanson"
-      ],
-      "description": "",
-      "public_cible": 0.4,
-      "confiance": 0.9,
-      "buzz": 0.4,
-      "buzz_raison": "fans ABBA",
-      "accroche": "Hommage ABBA, soirée cover.",
       "instagram": [
         "palaisnikaia"
       ],
@@ -857,58 +685,6 @@
     {
       "source": "web",
       "source_site": "nicepremium.fr",
-      "name": "Concert STOP est de retour",
-      "start": "2026-11-22T19:00:00.000Z",
-      "venue": "Salle de la Cuisine",
-      "city": "Nice",
-      "address": "",
-      "url": "https://nicepremium.fr/",
-      "image": "https://nicepremium.fr/soiree/concert-stop-2026",
-      "price": 10,
-      "tags": [
-        "rock",
-        "pop"
-      ],
-      "description": "",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.4,
-      "buzz_raison": "musique alternatif",
-      "accroche": "Rock/Pop alternatif, 20h.",
-      "instagram": [
-        "nicepremium"
-      ],
-      "lien_verifie": "https://nicepremium.fr/"
-    },
-    {
-      "source": "web",
-      "source_site": "nicepremium.fr",
-      "name": "SO FLOYD – Nice",
-      "start": "2026-11-22T19:30:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://nicepremium.fr/",
-      "image": "https://nicepremium.fr/soiree/so-floyd-2026",
-      "price": 15,
-      "tags": [
-        "rock",
-        "indie"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "rock indépendant",
-      "accroche": "Rock indépendant, 20h30.",
-      "instagram": [
-        "nicepremium"
-      ],
-      "lien_verifie": "https://nicepremium.fr/"
-    },
-    {
-      "source": "web",
-      "source_site": "nicepremium.fr",
       "name": "Marché de Noël à Nice 2026",
       "start": "2026-12-24T09:00:00.000Z",
       "venue": "Nice",
@@ -957,148 +733,6 @@
         "cotedazurdream"
       ],
       "lien_verifie": "https://cotedazurdream.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "name": "Roller Disco “Saut de Lune”",
-      "start": "2026-12-05T19:00:00.000Z",
-      "venue": "Place du XVe Corps",
-      "city": "Saint‑Tropez",
-      "address": "",
-      "url": "https://www.sttropez.fr/roller-disco-saut-de-lune",
-      "image": "",
-      "price": 15,
-      "tags": [
-        "Disco",
-        "House",
-        "Electro"
-      ],
-      "description": "Une soirée roller disco qui fait vibrer la place du XVe Corps. Les DJs remixent de la house et de la techno pour un mix électro rétro. L’ambiance est festive, lumineuse, idéale pour danser à deux roues. L’entrée coûte 15 € et la soirée commence à 20 h jusqu’à 2 h du matin. Pas de dress code, mais le style rétro est bienvenu.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Ambiance unique, lieu emblématique, soirée continue pendant les fêtes.",
-      "accroche": "Roller disco à Saint‑Tropez : DJs remixant house/techno, ambiance rétro et lumière disco.",
-      "instagram": [
-        "sttropez_events",
-        "sttropez_placexv"
-      ],
-      "lien_verifie": "https://www.sttropez.fr/roller-disco-saut-de-lune"
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "name": "Fêtes de Noël “Noël à Saint‑Raphaël”",
-      "start": "2026-12-05T17:00:00.000Z",
-      "venue": "Port de Saint‑Raphaël",
-      "city": "Saint‑Raphaël",
-      "address": "",
-      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Pop",
-        "Electro"
-      ],
-      "description": "Le port de Saint‑Raphaël s’anime le 5 déc. avec une parade de musiciens, un mapping lumineux sur les quais et un feu d’artifice. L’entrée est de 10 € et la soirée dure de 18 h à 22 h. L’ambiance est festive, idéale pour les 17‑30 ans qui aiment la musique pop et l’électro.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Feu d’artifice gratuit, mapping, scène sur quai.",
-      "accroche": "Parade de musiciens, mapping lumineux et feu d’artifice sur le port de Saint‑Raphaël.",
-      "instagram": [
-        "straphael_fete",
-        "straphael_port"
-      ],
-      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "name": "Noël sur la Côte d’Azur – “Spectacle de Lumières”",
-      "start": "2026-12-05T19:00:00.000Z",
-      "venue": "Port de Saint‑Tropez",
-      "city": "Saint‑Tropez",
-      "address": "",
-      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "Electro",
-        "Ambient"
-      ],
-      "description": "Du 5 déc. au 3 jan., le port de Saint‑Tropez propose un spectacle de lumières féérique avec projections sur les façades, musique live et un feu d’artifice. L’entrée est gratuite, mais le feu d’artifice est réservé aux visiteurs. L’ambiance est immersive, idéale pour les 17‑30 ans à la recherche d’une expérience visuelle.",
-      "public_cible": 0.6,
-      "confiance": 0.9,
-      "buzz": 0.4,
-      "buzz_raison": "Projection immersive, expérience unique.",
-      "accroche": "Projection féérique sur les façades du port de Saint‑Tropez, musique live et feu d’artifice.",
-      "instagram": [
-        "sttropez_events",
-        "sttropez_placexv"
-      ],
-      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "name": "Noël à Sainte‑Maxime",
-      "start": "2026-12-05T17:00:00.000Z",
-      "venue": "Centre‑ville, Sainte‑Maxime",
-      "city": "Sainte‑Maxime",
-      "address": "",
-      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Pop"
-      ],
-      "description": "Le 5 déc., le centre‑ville de Sainte‑Maxime s’anime avec des marchés de Noël, des animations festives et de la musique pop. L’entrée est de 5 € et la soirée dure de 18 h à 22 h. L’ambiance est familiale mais les 17‑30 ans apprécieront la musique pop et les animations.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.3,
-      "buzz_raison": "Marché de Noël, animations familiales.",
-      "accroche": "Marchés de Noël, animations et musique pop dans le centre‑ville de Sainte‑Maxime.",
-      "instagram": [
-        "sainte_maxime_fete",
-        "sainte_maxime_centre"
-      ],
-      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "name": "Fêtes de Noël à Puget‑sur‑Argens",
-      "start": "2026-12-05T17:00:00.000Z",
-      "venue": "Rue principale, Puget‑sur‑Argens",
-      "city": "Puget‑sur‑Argens",
-      "address": "",
-      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Pop"
-      ],
-      "description": "Le 5 déc., Roquebrune‑sur‑Argens propose une projection de Noël sur les façades, de la musique live et un feu d’artifice. L’entrée est gratuite, mais le feu d’artifice est réservé aux visiteurs. L’ambiance est familiale, mais les 17‑30 ans apprécieront la musique pop.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.3,
-      "buzz_raison": "Parade Disney, marché de Noël.",
-      "accroche": "Parade Disney, marché de Noël et brasero party à Puget‑sur‑Argens.",
-      "instagram": [
-        "pugetsurargens_fete",
-        "pugetsurargens",
-        "roquebrune_fete"
-      ],
-      "offres": [
-        {
-          "plateforme": "frequence-sud.fr",
-          "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
-          "prix": 0
-        }
-      ],
-      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
     },
     {
       "source": "web",
@@ -5242,5 +4876,6 @@
         "mamashelternice"
       ]
     }
-  ]
+  ],
+  "maj_instagram": "2026-12-06T16:12:02.021Z"
 }

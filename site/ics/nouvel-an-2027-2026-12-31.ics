@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nouvel-an-2027-2026-12-31@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261231T170000Z
+DTEND:20261231T220000Z
+SUMMARY:Nouvel An 2027
+LOCATION:High Club Nice\, Nice
+DESCRIPTION:24h de techno/house avec DJ sets internationaux\, 100+ particip
+ ants garantis.\nBillets : https://highclubnice.com/soiree-nouvel-an-2027\n
+ Via Teufy @teufy_official
+URL:https://highclubnice.com/soiree-nouvel-an-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Nouvel An 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Nouvel An 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

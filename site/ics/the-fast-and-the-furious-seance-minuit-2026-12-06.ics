@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-fast-and-the-furious-seance-minuit-2026-12-06@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261206T220000Z
+DTEND:20261207T030000Z
+SUMMARY:The Fast and the Furious – Séance Minuit
+LOCATION:Plage Magnum\, Cannes
+DESCRIPTION:Projection‑soirée‑film « Fast & Furious » combinée à u
+ n set musical sur la plage de Cannes.\nBillets : https://www.magnum-cannes
+ .com/fastandfurious\nVia Teufy @teufy_official
+URL:https://www.magnum-cannes.com/fastandfurious
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : The Fast and the Furious – Séance Minuit
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : The Fast and the Furious – Séance Minuit
+END:VALARM
+END:VEVENT
+END:VCALENDAR

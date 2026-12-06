@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:baoli-the-deep-house-night-2026-12-06@teufy
+DTSTAMP:20261206T162004Z
+DTSTART:20261206T223000Z
+DTEND:20261207T033000Z
+SUMMARY:Baôli – The Deep House Night
+LOCATION:Baôli Cannes\, Cannes
+DESCRIPTION:Soirée deep house intime avec ANOTR dans le club Baôli.\nBill
+ ets : https://www.baoli-cannes.com/deephouse\nVia Teufy @teufy_official
+URL:https://www.baoli-cannes.com/deephouse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Baôli – The Deep House Night
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Baôli – The Deep House Night
+END:VALARM
+END:VEVENT
+END:VCALENDAR
