@@ -99,14 +99,16 @@
         "Mental",
         "techno",
         "tribe",
-        "mental"
+        "mental",
+        "New Year"
       ],
       "description": "Le 31 décembre, L’Antre reste ouvert toute la nuit pour accueillir 2027 sur un dancefloor chargé de techno tribe et mentale. Au programme, SKENO, fondateur du Teknical Punch Crew, et le résident K‑NET, co‑fondateur de Trakkass, qui font vibrer le club de 21 h jusqu’au lever du jour. Le lieu, climatisé et équipé d’un sound system puissant, promet une ambiance immersive jusqu’à 9 h du matin. Entrée gratuite, mais prépare‑toi à danser jusqu’à l’aube dans le Vieux‑Nice. Dress code libre, ambiance résolument underground.",
       "public_cible": 0.6,
       "confiance": 0.8,
       "accroche": "L'Antre ouvre toute la nuit du 31 déc au 1 jan pour le Nouvel An.",
       "instagram": [
-        "lantretechno"
+        "lantretechno",
+        "mamashelternice"
       ],
       "buzz": 0.8,
       "buzz_raison": "Nouvel an, deux têtes d’affiche reconnues dans la scène techno, soirée toute la nuit, risque de sold‑out.",
@@ -4401,6 +4403,146 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://www.instagram.com/p/Dgjo9U3iO6z/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Kids Party",
+      "start": "2026-12-19T17:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Kids Party"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée pour enfants le 19 déc",
+      "instagram": [
+        "mamashelternice"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Brunch festif",
+      "start": "2026-12-25T10:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Brunch"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Brunch festif du 25 déc",
+      "instagram": [
+        "mamashelternice"
+      ],
+      "offres": []
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Brunch festif",
+      "start": "2026-12-27T10:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Brunch"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Brunch festif du 27 déc",
+      "instagram": [
+        "mamashelternice"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Brunch festif",
+      "start": "2027-01-01T10:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Brunch"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Brunch festif du 1 jan",
+      "instagram": [
+        "mamashelternice"
+      ],
+      "offres": []
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Brunch festif",
+      "start": "2027-01-03T10:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Brunch"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Brunch festif du 3 jan",
+      "instagram": [
+        "mamashelternice"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ Set",
+      "start": "2026-12-09T21:00:00.000Z",
+      "venue": "Mama Claus",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "DJ Set"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "DJ Set le 9 déc",
+      "instagram": [
+        "mamashelternice"
+      ]
     }
   ],
   "maj_instagram": "2026-12-06T12:16:28.628Z",
