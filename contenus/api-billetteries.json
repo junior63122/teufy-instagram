@@ -1,54 +1,6 @@
 {
- "maj": "2026-12-05T20:16:55.074Z",
+ "maj": "2026-12-06T07:16:30.443Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Carol Nakari Quintet – Pourquoi pas ce soir ? | Concert live",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:59:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud, 06100 Nice",
-   "url": "https://www.eventbrite.com/e/carol-nakari-quintet-pourquoi-pas-ce-soir-concert-live-tickets-2005397934205",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198610795%2F2988009644804%2F1%2Foriginal.20261124-144318?auto=format%2Ccompress&q=75&sharp=10&s=ef8dbbfddf38c8fcb67499451bd37e65",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée musicale entre jazz, pop, world music, compositions originales et reprises incontournables au QDP!",
-   "popularite": null,
-   "pays": "FR"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-05T19:30:00.000Z",
-   "end": "2026-12-06T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1286200332819",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-05T20:00:00.000Z",
-   "end": "2026-12-06T01:00:00.000Z",
-   "venue": "Hostel Villa Saint Exupery Beach",
-   "city": "Nice",
-   "address": "6 Rue Sacha Guitry, 06000 Nice",
-   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313160289",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
-   "price": 27.84,
-   "tags": [],
-   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Lillian Palmer en concert – A Swingin’ Noël",
@@ -110,6 +62,22 @@
    "price": 19,
    "tags": [],
    "description": "Envie de faire de vraies rencontres à  Lyon ? Participe à notre soirée le 11/12 dédiée aux rencontres entre hommes et femmes célibataires.",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-11T19:30:00.000Z",
+   "end": "2026-12-12T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500409488169",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
    "popularite": null,
    "pays": "FR"
   },
@@ -259,6 +227,22 @@
   },
   {
    "source": "eventbrite",
+   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-18T20:00:00.000Z",
+   "end": "2026-12-19T01:00:00.000Z",
+   "venue": "Hostel Villa Saint Exupery Beach",
+   "city": "Nice",
+   "address": "6 Rue Sacha Guitry, 06000 Nice",
+   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313190379",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
+   "price": 27.84,
+   "tags": [],
+   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
    "name": "Concert à Strasbourg : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli,",
    "start": "2026-12-19T19:00:00.000Z",
    "end": "2026-12-19T20:15:00.000Z",
@@ -357,7 +341,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 22
+   "evenements": 21
   },
   {
    "source": "ticketmaster-api",

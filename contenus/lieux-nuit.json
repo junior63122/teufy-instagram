@@ -901,28 +901,10 @@
    "instagram": "",
    "site": "",
    "description": "Rooftop bar mentionné dans la liste des établissements de Saint‑Tropez.",
-   "soirees": [
-    "showcase-exclusif-la-fouine-2026-12-05"
-   ],
-   "stylesSoirees": [
-    "afro",
-    "rap",
-    "live"
-   ],
-   "prochaines": [
-    {
-     "id": "showcase-exclusif-la-fouine-2026-12-05",
-     "nom": "Showcase Exclusif : La Fouine"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-05",
-     "23:30",
-     "showcase-exclusif-la-fouine-2026-12-05",
-     "Showcase Exclusif : La Fouine"
-    ]
-   ],
+   "soirees": [],
+   "stylesSoirees": [],
+   "prochaines": [],
+   "soirs": [],
    "insta": null,
    "slug": "sky-bar-saint-tropez",
    "score": 0

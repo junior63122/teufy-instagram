@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T20:16:55.072Z",
+ "maj": "2026-12-06T07:16:30.441Z",
  "evenements": [
   {
    "source": "dice",
@@ -14,6 +14,21 @@
    "price": 23,
    "tags": [],
    "description": "",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR'S EVE 2026",
+   "start": "2026-12-31T00:00:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "Twiga Monte Carlo",
+   "city": "Monaco",
+   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 100,
+   "tags": [],
+   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés. Notre équipe s’engage à",
    "popularite": null
   },
   {
@@ -59,21 +74,6 @@
    "price": 20,
    "tags": [],
    "description": "Jeudi 17décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "NEW YEAR'S EVE 2026",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": "2027-01-01T04:00:00.000Z",
-   "venue": "Twiga Monte Carlo",
-   "city": "Monaco",
-   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
-   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
-   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 100,
-   "tags": [],
-   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés. Notre équipe s’engage à",
    "popularite": null
   },
   {
@@ -149,21 +149,6 @@
    "price": 0,
    "tags": [],
    "description": "Venez profiter d'une soirée musicale chaleureuse et conviviale en compagnie de Dolce Farniente",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Carol Nakari Quintet – Pourquoi pas ce soir ? | Concert live",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:59:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/carol-nakari-quintet-pourquoi-pas-ce-soir-concert-live-tickets-2005397934205",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198610795%2F2988009644804%2F1%2Foriginal.20261124-144318?w=1080&auto=format%2Ccompress&q=75&sharp=10&s=a86e435979987924d0e2a05c881f9472",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée musicale entre jazz, pop, world music, compositions originales et reprises incontournables au QDP!",
    "popularite": null
   },
   {
@@ -378,21 +363,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Language Exchange Rooftop by Event Nice - Free Entry",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:30:00.000Z",
-   "venue": "Hôtel Mercure Nice Centre Notre Dame",
-   "city": "Nice",
-   "address": "28 Avenue Notre Dame 06000 Nice",
-   "url": "https://www.eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406555087",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F873110609%2F1360195259553%2F1%2Foriginal.20241012-184023?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C270%2C1080%2C540&s=7b19bcf47f21ad8f67b3659ce11e076a",
-   "price": 0,
-   "tags": [],
-   "description": "Language Exchange à Nice! ️ Tous les samedis, 20h-00h, Mercure Notre-Dame Pratiquez des langues, faites des rencontres!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "AFTERWORK 06 - NICE",
    "start": "2026-12-16T18:00:00.000Z",
    "end": "2026-12-16T20:00:00.000Z",
@@ -528,21 +498,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Carol Nakari Quintet – Pourquoi pas ce soir ? | Concert live",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:59:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/carol-nakari-quintet-pourquoi-pas-ce-soir-concert-live-tickets-2005397934205",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198610795%2F2988009644804%2F1%2Foriginal.20261124-144318?w=1080&auto=format%2Ccompress&q=75&sharp=10&s=a86e435979987924d0e2a05c881f9472",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée musicale entre jazz, pop, world music, compositions originales et reprises incontournables au QDP!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
    "start": "2026-12-12T19:00:00.000Z",
    "end": "2026-12-12T23:30:00.000Z",
@@ -618,21 +573,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Carol Nakari Quintet – Pourquoi pas ce soir ? | Concert live",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:59:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/carol-nakari-quintet-pourquoi-pas-ce-soir-concert-live-tickets-2005397934205",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198610795%2F2988009644804%2F1%2Foriginal.20261124-144318?w=1080&auto=format%2Ccompress&q=75&sharp=10&s=a86e435979987924d0e2a05c881f9472",
-   "price": 0,
-   "tags": [],
-   "description": "Une soirée musicale entre jazz, pop, world music, compositions originales et reprises incontournables au QDP!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Ghetto Boogie",
    "start": "2026-12-12T21:00:00.000Z",
    "end": "2026-12-13T02:00:00.000Z",
@@ -648,21 +588,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "NATALE A LOA",
-   "start": "2026-12-05T22:30:45.000Z",
-   "end": "2026-12-06T02:00:45.000Z",
-   "venue": "La Marinella Loano",
-   "city": "Loano",
-   "address": "2 Lungomare Nazario Sauro 17025 Loano",
-   "url": "https://www.eventbrite.it/e/natale-a-loa-tickets-2005594708763",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198866091%2F1183140360643%2F1%2Foriginal.20261129-173328?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C39%2C1672%2C836&s=28e10374222a5267b1cd335da88daeaf",
-   "price": 0,
-   "tags": [],
-   "description": "Sabato 05 Dicembre Ingresso gratuito Start 23:30",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "IL PAESE DEGLI ZEROMATTI",
    "start": "2027-04-10T19:00:00.000Z",
    "end": "2027-04-10T21:56:00.000Z",
@@ -674,36 +599,6 @@
    "price": 11.88,
    "tags": [],
    "description": "Concerto Tributo a RENATO ZERO degli ZERO IN CONDOTTA",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Apericena col Mentalista – Speciale serata single over 35",
-   "start": "2026-12-05T18:30:00.000Z",
-   "end": "2026-12-05T22:30:00.000Z",
-   "venue": "Caffe OLTRESTAZIONE",
-   "city": "Nichelino",
-   "address": "29 Via Guido Gozzano 10042 Nichelino",
-   "url": "https://www.eventbrite.it/e/apericena-col-mentalista-speciale-serata-single-over-35-tickets-2003960428587",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196671794%2F3017687441276%2F1%2Foriginal.20261027-110854?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=0.418&s=70ef4bb4286e54e3707567255d807268",
-   "price": 15,
-   "tags": [],
-   "description": "Speciale Serata Single Over 35: apericena, drink e nuove conoscenze! Il mentalista Nill rompe il ghiaccio con mentalismo e illusioni.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "FLOP CLUB",
-   "start": "2026-12-05T20:00:00.000Z",
-   "end": "2026-12-05T22:00:00.000Z",
-   "venue": "CpgTorino // centro del protagonismo giovanile",
-   "city": "Torino",
-   "address": "36 Strada delle Cacce 10135 Torino",
-   "url": "https://www.eventbrite.it/e/flop-club-tickets-2005296286173",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196684567%2F2503638849421%2F1%2Foriginal.20261027-143151?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=de91e3d044e7ed17608fb5a346809df6",
-   "price": 0,
-   "tags": [],
-   "description": "Prenotazione gratuita, ingresso a offerta libera.",
    "popularite": null
   },
   {
@@ -824,21 +719,6 @@
    "price": 38.5,
    "tags": [],
    "description": "Epic NYE 2027 in Nice! VIP entry to 3 bars & 1 club, 4 free shots, massive drink deals, and an international crowd. Book early & save!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Language Exchange Rooftop by Event Nice - Free Entry",
-   "start": "2026-12-05T19:00:00.000Z",
-   "end": "2026-12-05T22:30:00.000Z",
-   "venue": "Hôtel Mercure Nice Centre Notre Dame",
-   "city": "Nice",
-   "address": "28 Avenue Notre Dame 06000 Nice",
-   "url": "https://www.eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406555087",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F873110609%2F1360195259553%2F1%2Foriginal.20241012-184023?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C270%2C1080%2C540&s=7b19bcf47f21ad8f67b3659ce11e076a",
-   "price": 0,
-   "tags": [],
-   "description": "Language Exchange à Nice! ️ Tous les samedis, 20h-00h, Mercure Notre-Dame Pratiquez des langues, faites des rencontres!",
    "popularite": null
   },
   {
@@ -1518,21 +1398,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "NATALE A LOA",
-   "start": "2026-12-05T22:30:45.000Z",
-   "end": "2026-12-06T02:00:45.000Z",
-   "venue": "La Marinella Loano",
-   "city": "Loano",
-   "address": "2 Lungomare Nazario Sauro 17025 Loano",
-   "url": "https://www.eventbrite.it/e/natale-a-loa-tickets-2005594708763",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198866091%2F1183140360643%2F1%2Foriginal.20261129-173328?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C39%2C1672%2C836&s=28e10374222a5267b1cd335da88daeaf",
-   "price": 0,
-   "tags": [],
-   "description": "Sabato 05 Dicembre Ingresso gratuito Start 23:30",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Capodanno al Casinò — Imaginarium Experience a Villa Somis",
    "start": "2026-12-31T19:15:00.000Z",
    "end": "2027-01-01T01:00:00.000Z",
@@ -1559,21 +1424,6 @@
    "price": 38.5,
    "tags": [],
    "description": "Epic NYE 2027 in Nice! VIP entry to 3 bars & 1 club, 4 free shots, massive drink deals, and an international crowd. Book early & save!",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "DJ Set - Dance & Chat",
-   "start": "2026-12-05T17:00:00.000Z",
-   "end": "2026-12-05T19:00:00.000Z",
-   "venue": "Via Giuseppe Luigi Lagrange, 29",
-   "city": "Torino",
-   "address": "29 Via Giuseppe Luigi Lagrange 10123 Torino",
-   "url": "https://www.eventbrite.it/e/dj-set-dance-chat-tickets-2004428264898",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197343322%2F3019604280881%2F1%2Foriginal.20261105-135352?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=85590b95000a7da7a8f2c24b658b1e7b",
-   "price": 0,
-   "tags": [],
-   "description": "Un DJ set tra sonorità elettroniche e tech-house per vivere l’atmosfera dello store.",
    "popularite": null
   },
   {
@@ -1634,21 +1484,6 @@
    "price": 0,
    "tags": [],
    "description": "BRAZILIAN VIBES – TWERK IT! Preparati a vivere una notte dal ritmo tutto brasiliano! Una notte esplosiva tra Funk Brazil,",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Apericena col Mentalista – Speciale serata single over 35",
-   "start": "2026-12-05T18:30:00.000Z",
-   "end": "2026-12-05T22:30:00.000Z",
-   "venue": "Caffe OLTRESTAZIONE",
-   "city": "Nichelino",
-   "address": "29 Via Guido Gozzano 10042 Nichelino",
-   "url": "https://www.eventbrite.it/e/apericena-col-mentalista-speciale-serata-single-over-35-tickets-2003960428587",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196671794%2F3017687441276%2F1%2Foriginal.20261027-110854?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.504&fp-y=0.418&s=70ef4bb4286e54e3707567255d807268",
-   "price": 15,
-   "tags": [],
-   "description": "Speciale Serata Single Over 35: apericena, drink e nuove conoscenze! Il mentalista Nill rompe il ghiaccio con mentalismo e illusioni.",
    "popularite": null
   },
   {
@@ -1728,21 +1563,6 @@
   },
   {
    "source": "allevents",
-   "name": "Girls Gone Shopping Holiday Show 🎄🛍️✨",
-   "start": "2026-12-06T00:00:00.000Z",
-   "end": "2026-12-06T00:00:00.000Z",
-   "venue": "Monaca Turners Gymnastics",
-   "city": "Monaca",
-   "address": "1700 Old Brodhead Road,Monaca,PA,United States Monaca",
-   "url": "https://allevents.in/monaca/girls-gone-shopping-holiday-show/200030788086330",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9iZGNkYTZlMmI3OWNlMWQxYzc3YTY0MTc2M2ZhYjg5OGI1NTU5M2FiNTI4ZTlkN2MxYTA2NzkyYTEzMmZhZTliLXJpbWctdzEwODAtaDEwODAtZGNmOGI4ZjgtZ21pcj92PTE3OTEyOTE1MTA.avif",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
    "name": "Christmas Cookie Decorating Class",
    "start": "2026-12-08T00:00:00.000Z",
    "end": null,
@@ -1773,21 +1593,6 @@
   },
   {
    "source": "allevents",
-   "name": "Blue Christmas Service",
-   "start": "2026-12-06T00:00:00.000Z",
-   "end": null,
-   "venue": "Monacrest FM Church",
-   "city": "Monaca",
-   "address": "995 Elmira St, Monaca, PA 15061-1118, United States Monaca",
-   "url": "https://allevents.in/monaca/blue-christmas-service/200031015513543",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNmNkYTNjYjhjOWJkNjNiYWI0YWI3NzQxNmRiNmQ0YmYzYzU2ZTZiMjU5ZDliMmVhYTI0ZDZkMjMzNDMwNjA0Zi1yaW1nLXcxMjAwLWg2NzUtZGMxODE4MjgtZ21pcj92PTE3OTQyNzg4MDM.avif",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
    "name": "Rust Valley Revival @ Beaver Valley Sportsman's Club",
    "start": "2027-02-20T00:00:00.000Z",
    "end": "2027-02-20T00:00:00.000Z",
@@ -1803,17 +1608,18 @@
   }
  ],
  "en_panne": [
+  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://shotgun.live/fr/cities/nice",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
-  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
-  "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
+  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
+  "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"

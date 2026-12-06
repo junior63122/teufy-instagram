@@ -1,12 +1,6 @@
 {
+ "_note": "Soirées écartées automatiquement par le contrôle des données (outils/controle-donnees.mjs) : jamais affichées ni publiées tant que l'erreur n'est pas corrigée à la source. Retirer une ligne pour remettre la soirée.",
  "soirees": [
-  {
-   "nom": "Bad Girls",
-   "nom_cle": "badgirls",
-   "nuit": "2026-12-05",
-   "raison": "Contrôle terrain du 02/12 : non confirmée (source : page générique de 2022 ; l'agenda xceed du High Club ne liste rien le 5/12).",
-   "le": "2026-12-02"
-  },
   {
    "nom": "Concert PLK – Palais Nikaïa",
    "nom_cle": "concertplkpalaisnikaia",

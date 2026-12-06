@@ -1,25 +1,25 @@
 {
- "maj": "2026-12-05T13:45:11.462Z",
+ "maj": "2026-12-06T07:17:50.145Z",
  "evenements": [],
  "sites": {
   "https://www.lamomme.com": {
    "lieu": "La Môme Monte‑Carlo",
    "erreur": "fetch failed"
   },
-  "https://www.jimmyz.com": {
-   "lieu": "Jimmy’z",
-   "erreur": "fetch failed"
-  },
   "https://www.bluegin.mc": {
    "lieu": "Blue Gin",
    "erreur": "fetch failed"
   },
-  "https://www.bar-des-amis.fr": {
-   "lieu": "Le Bar des Amis",
+  "https://www.jimmyz.com": {
+   "lieu": "Jimmy’z",
    "erreur": "fetch failed"
   },
   "https://www.sunset-beausoleil.com": {
    "lieu": "Le Sunset",
+   "erreur": "fetch failed"
+  },
+  "https://www.bar-des-amis.fr": {
+   "lieu": "Le Bar des Amis",
    "erreur": "fetch failed"
   },
   "https://www.club55-menton.com": {
@@ -30,25 +30,24 @@
    "lieu": "Bar Le 8",
    "erreur": "fetch failed"
   },
+  "https://www.hermitagehotel.com/gustave": {
+   "lieu": "Gustave",
+   "erreur": "HTTP 404"
+  },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
   },
-  "https://www.hermitagehotel.com/gustave": {
-   "lieu": "Gustave",
+  "https://www.nikkibeach.com/monaco": {
+   "lieu": "Nikki Beach Monte-Carlo",
    "erreur": "HTTP 404"
   },
   "https://www.buddhabar.com/monaco": {
    "lieu": "Buddha‑Bar Monte‑Carlo",
    "erreur": "HTTP 404"
   },
-  "https://www.lescavesduroy.com": {
-   "lieu": "Les Caves du Roy",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.nikkibeach.com/monaco": {
-   "lieu": "Nikki Beach Monte-Carlo",
+  "https://www.nikkibeach.com/menton": {
+   "lieu": "Nikki Beach Menton",
    "erreur": "HTTP 404"
   },
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
@@ -56,9 +55,10 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.nikkibeach.com/menton": {
-   "lieu": "Nikki Beach Menton",
-   "erreur": "HTTP 404"
+  "https://www.lescavesduroy.com": {
+   "lieu": "Les Caves du Roy",
+   "pages": 1,
+   "soirees": 0
   },
   "https://www.club55.fr": {
    "lieu": "Club 55",

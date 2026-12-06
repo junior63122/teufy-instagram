@@ -1,43 +1,6 @@
 {
- "le": "2026-12-05T22:52:37.535Z",
+ "le": "2026-12-06T07:15:00.226Z",
  "jours": [
-  {
-   "date": "2026-12-05",
-   "pause": null,
-   "publications": [
-    {
-     "id": "pret-2026-12-05-reel-samedi",
-     "type": "pret",
-     "variante": "2026-12-05-reel-samedi",
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": true,
-     "lien": "https://www.instagram.com/reel/DgkyvKTtRM-/"
-    }
-   ],
-   "stories": [
-    {
-     "heure": "16 h",
-     "type": "soirees",
-     "cle": null
-    },
-    {
-     "heure": "18 h",
-     "type": "repost",
-     "cle": null
-    },
-    {
-     "heure": "20 h",
-     "type": "question",
-     "cle": null
-    },
-    {
-     "heure": "22 h",
-     "type": "coeur",
-     "cle": null
-    }
-   ]
-  },
   {
    "date": "2026-12-06",
    "pause": null,
@@ -541,6 +504,43 @@
     {
      "heure": "18 h",
      "type": "offre",
+     "cle": null
+    },
+    {
+     "heure": "20 h",
+     "type": "question",
+     "cle": null
+    },
+    {
+     "heure": "22 h",
+     "type": "coeur",
+     "cle": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "pause": null,
+   "publications": [
+    {
+     "id": "reel-tendance",
+     "type": "reel",
+     "variante": "tendance",
+     "heure": "19 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
+   "stories": [
+    {
+     "heure": "16 h",
+     "type": "soirees",
+     "cle": null
+    },
+    {
+     "heure": "18 h",
+     "type": "repost",
      "cle": null
     },
     {
