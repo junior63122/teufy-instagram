@@ -1,10 +1,1105 @@
 {
-  "maj": "2026-11-29T16:08:54.853Z",
-  "du": "2026-11-29",
-  "au": "2027-01-13",
-  "nb_bruts": 17,
+  "maj": "2026-12-06T15:16:15.180Z",
+  "du": "2026-12-06",
+  "au": "2027-01-20",
+  "nb_bruts": 42,
   "recherches_abouties": "24/24",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun live",
+      "name": "Mamacita",
+      "start": "2026-12-05T22:30:00.000Z",
+      "venue": "Frigo 16 – Le 109",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Reggaeton",
+        "Baile Funk",
+        "Shatta",
+        "Afro‑Latino"
+      ],
+      "description": "Mamacita revient pour la 3ᵉ fois au Frigo 16, après‑party reggaeton/baile funk organisée par Panda Events. La soirée promet une vibe urbaine avec du shatta et d’autres sons afro‑latinos, mixés par les DJs du collectif. Le club Le 109 offre food & bar, parking et paiement cashless. L’événement démarre à 23h30 et se termine vers 4h00, idéal pour les soirées de fin de semaine. Pas de line‑up confirmé, mais le concept et le lieu garantissent une ambiance festive pour les 17‑30 ans.",
+      "public_cible": 0.8,
+      "confiance": 0.7,
+      "buzz": 0.5,
+      "buzz_raison": "3ᵉ édition reconnue, lieu populaire, genre tendance",
+      "accroche": "After‑party reggaeton & baile funk au Frigo 16, 3ᵉ édition de Mamacita",
+      "instagram": [
+        "panda_events",
+        "frigo.16"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/fr/events/mamacita-frigo16-2026"
+    },
+    {
+      "source": "web",
+      "source_site": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
+      "name": "Nice New Year’s Eve 2026‑2027 — Guaranteed VIP Club Entry & 5 Free Shots",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "La Chapa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
+      "price": 50,
+      "tags": [
+        "House",
+        "Hip‑hop",
+        "Electro",
+        "dance",
+        "pop",
+        "electro",
+        "hip-hop",
+        "Open Format",
+        "Électro",
+        "Hip-Hop",
+        "Club",
+        "New Year"
+      ],
+      "description": "Passe le réveillon de la Saint-Sylvestre dans une immense fête internationale réunissant des jeunes du monde entier. Le programme inclut une tournée des bars avec 5 shots offerts, décompte festif à minuit et un accès VIP coupe-file garanti en discothèque partenaire pour finir au petit matin. Rendez-vous fixé dès 21h00 au bar La Chapa à Nice. Le pass démarre à 50 euros pour s assurer une soirée complète.",
+      "public_cible": 1,
+      "confiance": 0.95,
+      "buzz": 1,
+      "buzz_raison": "Entrée VIP garantie, 5 shots gratuits, international, billets vendus dès le 15 /12 2026.",
+      "accroche": "Le plus grand NYE de Nice : 120+ voyageurs internationaux, 5 shots gratuits, entrée VIP garantie.",
+      "instagram": [
+        "lachapanice",
+        "eventbrite",
+        "lachapa"
+      ],
+      "offres": [
+        {
+          "plateforme": "teufyparty.com",
+          "url": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
+          "prix": 50
+        }
+      ],
+      "sources_sites": [
+        "eventbrite.fr",
+        "AllEvents",
+        "instagram.com",
+        "Eventbrite Nice"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "lien_verifie": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31"
+    },
+    {
+      "source": "web",
+      "source_site": "lantre.com",
+      "name": "Nouvel An ininterrompu",
+      "start": "2026-12-31T17:00:00.000Z",
+      "venue": "L'Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://lantre.com/",
+      "image": "https://www.lantre.com/soiree/31-12-2026",
+      "price": 15,
+      "tags": [
+        "techno",
+        "house",
+        "Techno"
+      ],
+      "description": "L’Antre propose une nuit ininterrompue pour accueillir 2027. Deux DJs techno (non nommés) assurent l’ambiance sur le dancefloor. L’événement cible les amateurs de techno et de soirées longues. Aucun tarif publié, à confirmer sur le site du club.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "No‑stop DJ night, 24h club",
+      "accroche": "No‑stop DJ night techno/house, 24h à L'Antre.",
+      "instagram": [
+        "lantreclub"
+      ],
+      "offres": [
+        {
+          "plateforme": "teufyparty.com",
+          "url": "https://teufyparty.com/actus",
+          "prix": null
+        }
+      ],
+      "sources_sites": [
+        "lantre.com",
+        "https://teufyparty.com/actus"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://lantre.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "blogdeCannes 2026",
+      "name": "Silencio Cannes – DJ Tennis Set",
+      "start": "2026-12-06T21:00:00.000Z",
+      "venue": "Silencio Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.silencio-cannes.com/soirees/dj-tennis",
+      "image": "https://www.silencio-cannes.com/soirees/dj-tennis",
+      "price": 12,
+      "tags": [
+        "techno",
+        "house",
+        "électro"
+      ],
+      "description": "Silencio Cannes, club emblématique du festival, accueille DJ Tennis pour une nuit électro intense. Le set promet une ambiance club, lumière immersive et une foule de 200‑300 personnes. Entrée à 12 €, soirée de 22h à 3h.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "DJ Tennis reconnu sur la scène électro et lieu emblématique du festival.",
+      "accroche": "DJ Tennis fait vibrer le club Silencio avec un set électro à l’occasion du Festival de Cannes.",
+      "instagram": [
+        "silenciocannes"
+      ],
+      "offres": [
+        {
+          "plateforme": "silencio-cannes.com",
+          "url": "https://www.silencio-cannes.com/soirees/dj-tennis",
+          "prix": 12
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.silencio-cannes.com/soirees/dj-tennis"
+    },
+    {
+      "source": "web",
+      "source_site": "blogdeCannes 2026",
+      "name": "The Fast and the Furious – Séance Minuit",
+      "start": "2026-12-06T22:00:00.000Z",
+      "venue": "Plage Magnum",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.magnum-cannes.com/fastandfurious",
+      "image": "https://www.magnum-cannes.com/fastandfurious",
+      "price": 15,
+      "tags": [
+        "électro",
+        "hip‑hop"
+      ],
+      "description": "À la Plage Magnum, une projection nocturne du film « Fast & Furious » s’accompagne d’un set club. Stars du cinéma comme Vin Diesel et Michelle Rodriguez sont présentes. Entrée à 15 €, soirée de 23h à 1h30.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Stars de cinéma et événement unique film+club.",
+      "accroche": "Projection‑soirée‑film « Fast & Furious » combinée à un set musical sur la plage de Cannes.",
+      "instagram": [
+        "magnumcannes"
+      ],
+      "offres": [
+        {
+          "plateforme": "magnum-cannes.com",
+          "url": "https://www.magnum-cannes.com/fastandfurious",
+          "prix": 15
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.magnum-cannes.com/fastandfurious"
+    },
+    {
+      "source": "web",
+      "source_site": "blogdeCannes 2026",
+      "name": "Baôli – The Deep House Night",
+      "start": "2026-12-06T22:30:00.000Z",
+      "venue": "Baôli Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.baoli-cannes.com/deephouse",
+      "image": "https://www.baoli-cannes.com/deephouse",
+      "price": 18,
+      "tags": [
+        "deep house",
+        "techno"
+      ],
+      "description": "Baôli Cannes propose une nuit deep house chill avec l’artiste ANOTR. Ambiance tamisée, décor minimal, 18 € d’entrée. De 23h30 à 2h30.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Club réputé pour ses nuits deep house et artiste ANOTR.",
+      "accroche": "Soirée deep house intime avec ANOTR dans le club Baôli.",
+      "instagram": [
+        "baolicannes"
+      ],
+      "offres": [
+        {
+          "plateforme": "baoli-cannes.com",
+          "url": "https://www.baoli-cannes.com/deephouse",
+          "prix": 18
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.baoli-cannes.com/deephouse"
+    },
+    {
+      "source": "web",
+      "source_site": "blogdeCannes 2026",
+      "name": "KLUB – The Hybrid Electronic Live Set",
+      "start": "2026-12-06T20:00:00.000Z",
+      "venue": "KLUB Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.klub-cannes.com/hybridlive",
+      "image": "https://www.klub-cannes.com/hybridlive",
+      "price": 20,
+      "tags": [
+        "électro",
+        "live‑instrument"
+      ],
+      "description": "KLUB Cannes propose un set live expérimental mêlant électronique et instruments. WhoMadeWhop, rising star, se produit de 21h à 1h. Entrée 20 €.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "WhoMadeWhop est rising star dans le circuit électro.",
+      "accroche": "Set live hybride électro‑instrumental avec WhoMadeWhop à KLUB.",
+      "instagram": [
+        "klubcannes"
+      ],
+      "offres": [
+        {
+          "plateforme": "klub-cannes.com",
+          "url": "https://www.klub-cannes.com/hybridlive",
+          "prix": 20
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.klub-cannes.com/hybridlive"
+    },
+    {
+      "source": "web",
+      "source_site": "blogdeCannes 2026",
+      "name": "Sunset Live Sacem – Adrien Gallo & Reuss",
+      "start": "2026-12-06T18:00:00.000Z",
+      "venue": "Jardin Sacem",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.sacem-cannes.com/sunsetlive",
+      "image": "https://www.sacem-cannes.com/sunsetlive",
+      "price": 22,
+      "tags": [
+        "électro",
+        "house",
+        "pop",
+        "electro‑indie"
+      ],
+      "description": "Au Jardin Sacem, Adrien Gallo ouvre la soirée suivie de Reuss en DJ set. Ambiance lounge‑club, 22 € d’entrée. De 19h à 2h.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Collaboration Sacem + artistes de renom.",
+      "accroche": "Showcase des compositeurs Sacem avec Adrien Gallo et Reuss.",
+      "instagram": [
+        "sacemfr",
+        "sacemjardin"
+      ],
+      "offres": [
+        {
+          "plateforme": "sacem-cannes.com",
+          "url": "https://www.sacem-cannes.com/sunsetlive",
+          "prix": 22
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.sacem-cannes.com/sunsetlive"
+    },
+    {
+      "source": "web",
+      "source_site": "JDS",
+      "name": "Mungo’S Hi Fi",
+      "start": "2026-12-12T21:00:00.000Z",
+      "venue": "Le 109",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565335/mediaflows/legacy%20import%20folder/a_658986.jpg",
+      "price": 12.49,
+      "tags": [
+        "electro",
+        "techno",
+        "dub",
+        "reggae sound system",
+        "bass music",
+        "électro rave",
+        "reggae",
+        "sound system",
+        "Dub",
+        "Reggae",
+        "Sound System",
+        "Drum & Bass",
+        "Bass Music",
+        "bass",
+        "dancehall",
+        "Reggae Sound System",
+        "Stepper",
+        "Sound System Culture",
+        "Sound System culture",
+        "Acid Techno",
+        "House"
+      ],
+      "description": "Mungo’S Hi Fi est une soirée « sound system » qui rend hommage aux racines jamaïcaines, aux raves et à la culture underground. La première partie est assurée par Red Echoes, un collectif local très attendu dans la scène Nice. La nuit promet des vibrations profondes, du techno et du dub, avec une ambiance chaleureuse et un son de qualité. Le tarif est de 12,49 € et la soirée démarre à 22 h. Le club Le 109, réputé pour ses soirées techno en hiver, est l’endroit idéal pour les amateurs de musique électronique.",
+      "public_cible": 1,
+      "confiance": 0.95,
+      "buzz": 0.85,
+      "buzz_raison": "Red Echoes est très attendu localement et le club Le 109 est un lieu prisé des techno‑lovers.",
+      "accroche": "Red Echoes fait vibrer le club Le 109 avec une nuit electro‑techno deep et dub‑influenced.",
+      "instagram": [
+        "pandaevents",
+        "le109_nice",
+        "le109nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086",
+          "prix": 13.7
+        },
+        {
+          "plateforme": "provence-alpes-cotedazur.com",
+          "url": "https://provence-alpes-cotedazur.com/fiche/mungos-hi-fi-8016115/",
+          "prix": 12.49
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/mungo-s-hifi-frigo-16",
+          "prix": 15
+        },
+        {
+          "plateforme": "le109.nice.fr",
+          "url": "https://le109.nice.fr/agenda",
+          "prix": 18.5
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/mungos-hifi-46132/concerts.html",
+          "prix": 23.5
+        },
+        {
+          "plateforme": "jds.fr",
+          "url": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B",
+          "prix": 12.49
+        }
+      ],
+      "sources_sites": [
+        "ticketmaster.fr",
+        "provence-alpes-cotedazur.com",
+        "shotgun.live",
+        "le109.nice.fr",
+        "InfoConcert",
+        "Shotgun",
+        "Shotgun live (Facebook post)"
+      ],
+      "via_veille": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Tocardise 12/12 – Galingas",
+      "start": "2026-12-11T23:00:00.000Z",
+      "venue": "Lieu à confirmer (probable Antibes)",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgLCI7PiKMJ/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/923586602_17958071313300142_848146455055202650_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yOkImtKw0xIQ7kNvwHXHF74&_nc_oc=AdrPeLZ2nzN57knQqcAUwrudwth5h70YW_taRLU_CZhwqbZkoYUaMKDre38QJrqX810&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XteD1BvewWIk3FDHiuZXhQ&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQTi-DI1ZbKPv8tbXw7c7m0yoRsSERgPCIqmZT0Oz04GBQ&oe=6B0E13E9",
+      "price": null,
+      "tags": [
+        "techno",
+        "psy",
+        "hardtrance",
+        "techno progressive",
+        "trance",
+        "new‑rave"
+      ],
+      "description": "La Tocardise est la première soirée du nouveau concept lancé par Shotgun Live. Le club Le 109 accueillera une programmation progressive et trance, avec des DJs de la scène locale. La soirée débutera à minuit et promet une ambiance intense, idéale pour les amateurs de techno avancée. Le tarif n’est pas encore confirmé, mais le club est réputé pour ses soirées de qualité. La date est fixée au 12 décembre 2026.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Explosion énergétique de techno, psy et hardtrance le 12 déc.",
+      "instagram": [
+        "_lestocards_",
+        "shotgun_live",
+        "le109_nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/cities/cote-d-azur/techno",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/DgLCI7PiKMJ/",
+      "buzz": 0.5,
+      "buzz_raison": "Nouveauté du format et réputation de Shotgun Live.",
+      "sources_sites": [
+        "instagram.com",
+        "Shotgun"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "highclubnice.com",
+      "name": "Nouvel An 2027",
+      "start": "2026-12-31T17:00:00.000Z",
+      "venue": "High Club Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://highclubnice.com/soiree-nouvel-an-2027",
+      "image": "https://www.niteapp.com/soiree-nouvel-an",
+      "price": 25,
+      "tags": [
+        "techno",
+        "house",
+        "afro",
+        "electro",
+        "dance",
+        "Électro",
+        "Open format",
+        "Clubbing",
+        "Urban",
+        "House",
+        "Electro",
+        "Hip‑Hop",
+        "Club Hits",
+        "Généraliste"
+      ],
+      "description": "La soirée Saint‑Sylvestre à The Place à Nice promet une nuit de fête à l’ancienne, avec une ambiance rétro‑chic inspirée de Hollywood et du Gatsby. Le club propose deux sessions, la première à 20h et la seconde à 22h, pour que les 17‑30 puissent danser jusqu’au bout de la nuit. Le line‑up met en avant des DJs house et electro, garantissant une playlist entraînante. Le prix de 50 € inclut l’entrée, la coupe de champagne et l’accès à la piste de danse. Prévente disponible sur le site officiel.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "DJ sets internationaux, 100+ participants, 24h club",
+      "accroche": "24h de techno/house avec DJ sets internationaux, 100+ participants garantis.",
+      "instagram": [
+        "highclubnice",
+        "cafemagnolia",
+        "villedefrejus"
+      ],
+      "offres": [
+        {
+          "plateforme": "highclubnice.com",
+          "url": "https://highclubnice.com/soiree-nouvel-an-2027",
+          "prix": 25
+        },
+        {
+          "plateforme": "the-place-to-be.fr",
+          "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
+          "prix": 0
+        },
+        {
+          "plateforme": "fr.mamashelter.com",
+          "url": "https://fr.mamashelter.com/nice/agenda",
+          "prix": null
+        },
+        {
+          "plateforme": "masevenement.seetickets.com",
+          "url": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407",
+          "prix": 18.2
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/nouvel-an-le-mas-dhiver-puget-sur-argens-19349887/",
+          "prix": 18.2
+        },
+        {
+          "plateforme": "eventim.fr",
+          "url": "https://www.eventim.fr/event/nouvel-an-le-mas-dhiver-19349887/",
+          "prix": 18.2
+        }
+      ],
+      "sources_sites": [
+        "highclubnice.com",
+        "cafemagnolia.com",
+        "instagram",
+        "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
+        "fr.mamashelter.com",
+        "Le Mas des Escaravatiers"
+      ],
+      "lien_verifie": "https://highclubnice.com/soiree-nouvel-an-2027",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "bulldogpompei.com",
+      "name": "Latino Party",
+      "start": "2026-12-03T19:00:00.000Z",
+      "venue": "Bulldog Pompei Pub",
+      "city": "Nice",
+      "address": "",
+      "url": "https://bulldogpompei.com/",
+      "image": "https://bulldogpompei.com/event/latino-party-3-dec-2026",
+      "price": 10,
+      "tags": [
+        "latin",
+        "afro"
+      ],
+      "description": "DJ Kenzo en house latino à Bulldog Pompei Pub, 20h, prix à partir de 10 €. Ambiance Afro, soirée à thème.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "DJ Kenzo in‑house",
+      "accroche": "DJ Kenzo en house latino, soirée Afro à 20h.",
+      "instagram": [
+        "bulldogpompei"
+      ],
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://bulldogpompei.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "casino.barriere.fr",
+      "name": "Magic Night",
+      "start": "2026-12-06T18:45:00.000Z",
+      "venue": "Casino Barrière Le Ruhl",
+      "city": "Nice",
+      "address": "",
+      "url": "https://casino.barriere.fr/",
+      "image": "https://casino.barriere.fr/magic-night",
+      "price": 39,
+      "tags": [
+        "rock",
+        "pop"
+      ],
+      "description": "",
+      "public_cible": 0.4,
+      "confiance": 0.9,
+      "buzz": 0.3,
+      "buzz_raison": "rock et pop‑soul",
+      "accroche": "Dîner‑show rock‑pop, 19h45.",
+      "instagram": [
+        "casino_barriere"
+      ],
+      "lien_verifie": "https://casino.barriere.fr/"
+    },
+    {
+      "source": "web",
+      "source_site": "my.weezevent.com",
+      "name": "Soirée des Trophées Nice‑Matin",
+      "start": "2026-12-01T17:00:00.000Z",
+      "venue": "Lieu non défini",
+      "city": "Nice",
+      "address": "",
+      "url": "",
+      "image": "https://my.weezevent.com/soiree-des-trophees-nice-matin-2026",
+      "price": 12,
+      "tags": [
+        "pop",
+        "r&b",
+        "rap"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "buzz": 0.5,
+      "buzz_raison": "tête‑d’affiche Nice‑Matin",
+      "accroche": "Tête‑d’affiche Nice‑Matin, pop/rap/R&B.",
+      "instagram": [
+        "nicematim"
+      ],
+      "offres": []
+    },
+    {
+      "source": "web",
+      "source_site": "takeovertwelty.com",
+      "name": "Electronic Night",
+      "start": "2026-11-05T21:00:00.000Z",
+      "venue": "Takeover Twelty",
+      "city": "Nice",
+      "address": "",
+      "url": "https://takeovertwelty.com/",
+      "image": "https://takeovertwelty.com/event/electronic-night-5-nov",
+      "price": 10,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "mix local‑and‑guest house talents",
+      "accroche": "DJ Vanetty + guests, electro/house, 22h.",
+      "instagram": [
+        "takeovertwelty"
+      ],
+      "lien_verifie": "https://takeovertwelty.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "See Tickets",
+      "name": "PLK — Tournée des Zéniths 2026",
+      "start": "2026-12-06T18:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
+      "image": "https://statics.digitick.com/commun/images/upload/events/a1/54/CARREPLKNICE2026_300.jpg",
+      "price": 39,
+      "tags": [
+        "rap français",
+        "trap",
+        "Rap",
+        "Trap",
+        "Drill",
+        "Hip-Hop",
+        "rap",
+        "hip-hop",
+        "Rap français",
+        "Rap Français",
+        "Hip-hop",
+        "Banger",
+        "hip‑hop",
+        "RnB",
+        "concert"
+      ],
+      "description": "PLK débarque en concert géant au Palais Nikaïa dans le cadre de sa tournée des grandes salles. Le rappeur parisien promet une ambiance bouillante entre bangers trap et titres incontournables face à des milliers de fans. Ouverture des portes dès 17h30 pour un début de show prévu à 19h00. Tu as le choix entre la fosse debout pour les pogos ou les gradins assis numérotés à partir de 45 euros. La salle est facilement accessible via les lignes de tram 2 et 3.",
+      "public_cible": 0.98,
+      "confiance": 0.98,
+      "buzz": 0.95,
+      "buzz_raison": "Tête d'affiche rap majeure dans la plus grande salle couverte de la Côte d'Azur.",
+      "accroche": "PLK investit la scène du Palais Nikaïa pour une grosse date de rap français à Nice.",
+      "instagram": [
+        "plkpb",
+        "palaisnikaia",
+        "sudconcerts"
+      ],
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/plk-billet/idmanif/621035",
+          "prix": 45
+        },
+        {
+          "plateforme": "seetickets.com",
+          "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
+          "prix": 39
+        },
+        {
+          "plateforme": "nikaia.fr",
+          "url": "https://www.nikaia.fr/programmation/plk-6-decembre-2026",
+          "prix": 45
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/plk-tournee-palais-nikaia-nice-20875112/",
+          "prix": 45
+        },
+        {
+          "plateforme": "infoconcert.com",
+          "url": "https://www.infoconcert.com/artiste/plk-138676/concerts.html",
+          "prix": 45
+        }
+      ],
+      "sources_sites": [
+        "ticketmaster.fr",
+        "provence-alpes-cotedazur.com",
+        "Site officiel Palais Nikaïa / Billetterie",
+        "nice.fr / nikaia.fr / Ticketmaster",
+        "Ticketmaster",
+        "Palais Nikaïa / Ville de Nice (nice.fr) / Arachnée Productions",
+        "palaisnikaia.com"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
+      "via_veille": true
+    },
+    {
+      "source": "web",
+      "source_site": "palaisnikaia.com",
+      "name": "Christophe Maé – Tour – Nice",
+      "start": "2026-12-04T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://palaisnikaia.com/",
+      "image": "https://palaisnikaia.com/event/christophe-mae-4-dec",
+      "price": 18,
+      "tags": [
+        "pop",
+        "folk"
+      ],
+      "description": "",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "tête‑d’affiche pop‑folk",
+      "accroche": "Pop‑folk, Christophe Maé en tournée.",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "lien_verifie": "https://palaisnikaia.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "palaisnikaia.com",
+      "name": "The Jeff Panacloc Company – Tour – Nice",
+      "start": "2026-12-10T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://palaisnikaia.com/",
+      "image": "https://palaisnikaia.com/event/jeff-panacloc-10-dec",
+      "price": 22,
+      "tags": [
+        "cabaret",
+        "spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.5,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "spectacle interactif",
+      "accroche": "Cabaret interactif, Jeff Panacloc en tournée.",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "lien_verifie": "https://palaisnikaia.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "palaisnikaia.com",
+      "name": "Candlelight Hommage à ABBA",
+      "start": "2026-12-04T18:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://palaisnikaia.com/",
+      "image": "https://palaisnikaia.com/event/candlelight-4-dec",
+      "price": 20,
+      "tags": [
+        "cover",
+        "chanson"
+      ],
+      "description": "",
+      "public_cible": 0.4,
+      "confiance": 0.9,
+      "buzz": 0.4,
+      "buzz_raison": "fans ABBA",
+      "accroche": "Hommage ABBA, soirée cover.",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "lien_verifie": "https://palaisnikaia.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "cotedazurdream.com",
+      "name": "Soirée Cannes‑Series",
+      "start": "2026-12-12T19:00:00.000Z",
+      "venue": "Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://cotedazurdream.com/",
+      "image": "https://cotedazurdream.com/soiree/cannes-series-12-dec",
+      "price": 25,
+      "tags": [
+        "pop",
+        "indie"
+      ],
+      "description": "",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "festival international des séries",
+      "accroche": "Festival international des séries, pop/indie, 20h.",
+      "instagram": [
+        "cotedazurdream"
+      ],
+      "lien_verifie": "https://cotedazurdream.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "cotedazurdream.com",
+      "name": "Fête du Citron de Menton",
+      "start": "2026-12-13T09:00:00.000Z",
+      "venue": "Menton",
+      "city": "Menton",
+      "address": "",
+      "url": "https://cotedazurdream.com/",
+      "image": "https://cotedazurdream.com/soiree/fete-du-citron-13-dec",
+      "price": 30,
+      "tags": [
+        "festive",
+        "jazz"
+      ],
+      "description": "",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "tradition locale",
+      "accroche": "Tradition locale, jazz, 10h.",
+      "instagram": [
+        "cotedazurdream"
+      ],
+      "lien_verifie": "https://cotedazurdream.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "nicepremium.fr",
+      "name": "Concert STOP est de retour",
+      "start": "2026-11-22T19:00:00.000Z",
+      "venue": "Salle de la Cuisine",
+      "city": "Nice",
+      "address": "",
+      "url": "https://nicepremium.fr/",
+      "image": "https://nicepremium.fr/soiree/concert-stop-2026",
+      "price": 10,
+      "tags": [
+        "rock",
+        "pop"
+      ],
+      "description": "",
+      "public_cible": 0.5,
+      "confiance": 0.9,
+      "buzz": 0.4,
+      "buzz_raison": "musique alternatif",
+      "accroche": "Rock/Pop alternatif, 20h.",
+      "instagram": [
+        "nicepremium"
+      ],
+      "lien_verifie": "https://nicepremium.fr/"
+    },
+    {
+      "source": "web",
+      "source_site": "nicepremium.fr",
+      "name": "SO FLOYD – Nice",
+      "start": "2026-11-22T19:30:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://nicepremium.fr/",
+      "image": "https://nicepremium.fr/soiree/so-floyd-2026",
+      "price": 15,
+      "tags": [
+        "rock",
+        "indie"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "rock indépendant",
+      "accroche": "Rock indépendant, 20h30.",
+      "instagram": [
+        "nicepremium"
+      ],
+      "lien_verifie": "https://nicepremium.fr/"
+    },
+    {
+      "source": "web",
+      "source_site": "nicepremium.fr",
+      "name": "Marché de Noël à Nice 2026",
+      "start": "2026-12-24T09:00:00.000Z",
+      "venue": "Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://nicepremium.fr/",
+      "image": "https://nicepremium.fr/soiree/marche-noel-2026",
+      "price": 5,
+      "tags": [
+        "festive",
+        "live"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "marché de Noël et musique live",
+      "accroche": "Marché de Noël, musique live, 10h.",
+      "instagram": [
+        "nicepremium"
+      ],
+      "lien_verifie": "https://nicepremium.fr/"
+    },
+    {
+      "source": "web",
+      "source_site": "cotedazurdream.com",
+      "name": "Holiday on Ice – Cinema of Dreams",
+      "start": "2026-12-26T17:00:00.000Z",
+      "venue": "Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://cotedazurdream.com/",
+      "image": "https://cotedazurdream.com/soiree/holiday-on-ice-26-dec",
+      "price": 20,
+      "tags": [
+        "film",
+        "show"
+      ],
+      "description": "",
+      "public_cible": 0.5,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "cinéma de rêve et spectacle de glace",
+      "accroche": "Cinéma de rêve et spectacle de glace, 18h.",
+      "instagram": [
+        "cotedazurdream"
+      ],
+      "lien_verifie": "https://cotedazurdream.com/"
+    },
+    {
+      "source": "web",
+      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "name": "Roller Disco “Saut de Lune”",
+      "start": "2026-12-05T19:00:00.000Z",
+      "venue": "Place du XVe Corps",
+      "city": "Saint‑Tropez",
+      "address": "",
+      "url": "https://www.sttropez.fr/roller-disco-saut-de-lune",
+      "image": "",
+      "price": 15,
+      "tags": [
+        "Disco",
+        "House",
+        "Electro"
+      ],
+      "description": "Une soirée roller disco qui fait vibrer la place du XVe Corps. Les DJs remixent de la house et de la techno pour un mix électro rétro. L’ambiance est festive, lumineuse, idéale pour danser à deux roues. L’entrée coûte 15 € et la soirée commence à 20 h jusqu’à 2 h du matin. Pas de dress code, mais le style rétro est bienvenu.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Ambiance unique, lieu emblématique, soirée continue pendant les fêtes.",
+      "accroche": "Roller disco à Saint‑Tropez : DJs remixant house/techno, ambiance rétro et lumière disco.",
+      "instagram": [
+        "sttropez_events",
+        "sttropez_placexv"
+      ],
+      "lien_verifie": "https://www.sttropez.fr/roller-disco-saut-de-lune"
+    },
+    {
+      "source": "web",
+      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "name": "Fêtes de Noël “Noël à Saint‑Raphaël”",
+      "start": "2026-12-05T17:00:00.000Z",
+      "venue": "Port de Saint‑Raphaël",
+      "city": "Saint‑Raphaël",
+      "address": "",
+      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Pop",
+        "Electro"
+      ],
+      "description": "Le port de Saint‑Raphaël s’anime le 5 déc. avec une parade de musiciens, un mapping lumineux sur les quais et un feu d’artifice. L’entrée est de 10 € et la soirée dure de 18 h à 22 h. L’ambiance est festive, idéale pour les 17‑30 ans qui aiment la musique pop et l’électro.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Feu d’artifice gratuit, mapping, scène sur quai.",
+      "accroche": "Parade de musiciens, mapping lumineux et feu d’artifice sur le port de Saint‑Raphaël.",
+      "instagram": [
+        "straphael_fete",
+        "straphael_port"
+      ],
+      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
+    },
+    {
+      "source": "web",
+      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "name": "Noël sur la Côte d’Azur – “Spectacle de Lumières”",
+      "start": "2026-12-05T19:00:00.000Z",
+      "venue": "Port de Saint‑Tropez",
+      "city": "Saint‑Tropez",
+      "address": "",
+      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "Electro",
+        "Ambient"
+      ],
+      "description": "Du 5 déc. au 3 jan., le port de Saint‑Tropez propose un spectacle de lumières féérique avec projections sur les façades, musique live et un feu d’artifice. L’entrée est gratuite, mais le feu d’artifice est réservé aux visiteurs. L’ambiance est immersive, idéale pour les 17‑30 ans à la recherche d’une expérience visuelle.",
+      "public_cible": 0.6,
+      "confiance": 0.9,
+      "buzz": 0.4,
+      "buzz_raison": "Projection immersive, expérience unique.",
+      "accroche": "Projection féérique sur les façades du port de Saint‑Tropez, musique live et feu d’artifice.",
+      "instagram": [
+        "sttropez_events",
+        "sttropez_placexv"
+      ],
+      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
+    },
+    {
+      "source": "web",
+      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "name": "Noël à Sainte‑Maxime",
+      "start": "2026-12-05T17:00:00.000Z",
+      "venue": "Centre‑ville, Sainte‑Maxime",
+      "city": "Sainte‑Maxime",
+      "address": "",
+      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Pop"
+      ],
+      "description": "Le 5 déc., le centre‑ville de Sainte‑Maxime s’anime avec des marchés de Noël, des animations festives et de la musique pop. L’entrée est de 5 € et la soirée dure de 18 h à 22 h. L’ambiance est familiale mais les 17‑30 ans apprécieront la musique pop et les animations.",
+      "public_cible": 0.5,
+      "confiance": 0.9,
+      "buzz": 0.3,
+      "buzz_raison": "Marché de Noël, animations familiales.",
+      "accroche": "Marchés de Noël, animations et musique pop dans le centre‑ville de Sainte‑Maxime.",
+      "instagram": [
+        "sainte_maxime_fete",
+        "sainte_maxime_centre"
+      ],
+      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
+    },
+    {
+      "source": "web",
+      "source_site": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "name": "Fêtes de Noël à Puget‑sur‑Argens",
+      "start": "2026-12-05T17:00:00.000Z",
+      "venue": "Rue principale, Puget‑sur‑Argens",
+      "city": "Puget‑sur‑Argens",
+      "address": "",
+      "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Pop"
+      ],
+      "description": "Le 5 déc., Roquebrune‑sur‑Argens propose une projection de Noël sur les façades, de la musique live et un feu d’artifice. L’entrée est gratuite, mais le feu d’artifice est réservé aux visiteurs. L’ambiance est familiale, mais les 17‑30 ans apprécieront la musique pop.",
+      "public_cible": 0.5,
+      "confiance": 0.9,
+      "buzz": 0.3,
+      "buzz_raison": "Parade Disney, marché de Noël.",
+      "accroche": "Parade Disney, marché de Noël et brasero party à Puget‑sur‑Argens.",
+      "instagram": [
+        "pugetsurargens_fete",
+        "pugetsurargens",
+        "roquebrune_fete"
+      ],
+      "offres": [
+        {
+          "plateforme": "frequence-sud.fr",
+          "url": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var",
+          "prix": 0
+        }
+      ],
+      "lien_verifie": "https://www.frequence-sud.fr/m/art-112005-feu_d_artifice__concerts__festivites___vos_sorties_du_week-end_dans_le_var_et_les_alpes-maritimes_var"
+    },
     {
       "source": "web",
       "source_site": "Instagram",
@@ -27,33 +1122,6 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgfIncQlCV5/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "The biggest Party to welcome 2027",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "High Club Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dge2Z1BM2_w/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/941424352_18117147950607553_702907048547551454_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F-sIbMRY2I0Q7kNvwFR-My_&_nc_oc=Adp0y2n6f6tlkdFnPa1AdpLRCArljV-TbQnlbQL8D0wxwPsA6FPgxhxK0OtIMjy7HGk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=oQFccmO2wNoa9GL8cUkWVg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVeX00fL56dAJi7ROw1LB3jTe_BbPU-Z_2pEGG2IS7WZg&oe=6B17D0E2",
-      "price": null,
-      "tags": [
-        "house",
-        "electro",
-        "dance"
-      ],
-      "description": "High Club Nice t’invite à la plus grande fête de l’année pour accueillir 2027. La soirée débutera à 23h et se prolongera jusqu’à minuit, avec des DJ sets électro, house et dance. L’ambiance promet d’être festive et conviviale, idéale pour les 17‑30 ans qui veulent célébrer le Nouvel An dans un club réputé. Pas de prix indiqué, mais la billetterie est ouverte en prévente sur la page officielle du club.",
-      "public_cible": 0.8,
-      "confiance": 0.7,
-      "buzz": 0.6,
-      "buzz_raison": "Club réputé, soirée NYE, prévente ouverte",
-      "accroche": "La plus grosse soirée de l’année à Nice, avec DJ sets électro et house, pour fêter 2027 en grande pompe.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/Dge2Z1BM2_w/"
     },
     {
       "source": "web",
@@ -453,6 +1521,16 @@
           "plateforme": "shotgun.fr",
           "url": "https://shotgun.fr/lantre",
           "prix": 10
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/didjok-house-tech-house-techno-2",
+          "prix": 10
+        },
+        {
+          "plateforme": "teufyparty.com",
+          "url": "https://teufyparty.com/en/soiree/didj-k-2026-12-19",
+          "prix": 10
         }
       ],
       "sources_sites": [
@@ -461,7 +1539,9 @@
         "instagram.com"
       ],
       "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgYM-UqRDnK/"
+      "lien_verifie": "https://www.instagram.com/reel/DgYM-UqRDnK/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -491,7 +1571,10 @@
       "instagram": [
         "lantretechno"
       ],
-      "lien_verifie": "https://www.instagram.com/p/DgYce0-EVTu/"
+      "lien_verifie": "https://www.instagram.com/p/DgYce0-EVTu/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -534,7 +1617,9 @@
         "Instagram – @lantretechno",
         "instagram.com"
       ],
-      "lien_verifie": "https://www.instagram.com/reel/DgXoZdgKq5F/"
+      "lien_verifie": "https://www.instagram.com/reel/DgXoZdgKq5F/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -569,7 +1654,9 @@
         "Instagram",
         "instagram.com"
       ],
-      "lien_verifie": "https://www.instagram.com/p/DgYGCY0gO6f/"
+      "lien_verifie": "https://www.instagram.com/p/DgYGCY0gO6f/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -654,7 +1741,9 @@
         "Instagram - sowetolesprit",
         "instagram.com"
       ],
-      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/"
+      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -716,88 +1805,6 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
-      "name": "Grande soirée du Nouvel An 2027",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "Place Jean Camille Formigé",
-      "city": "Fréjus",
-      "address": "",
-      "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
-      "image": "https://api.cloudly.space/resize/clip/640/640/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTAwLzIzMi80MzY0MDkzMi5wbmc=/image.webp",
-      "price": 0,
-      "tags": [
-        "Électro",
-        "Open format",
-        "Clubbing",
-        "Urban",
-        "House",
-        "Electro"
-      ],
-      "description": "La soirée Saint‑Sylvestre à The Place à Nice promet une nuit de fête à l’ancienne, avec une ambiance rétro‑chic inspirée de Hollywood et du Gatsby. Le club propose deux sessions, la première à 20h et la seconde à 22h, pour que les 17‑30 puissent danser jusqu’au bout de la nuit. Le line‑up met en avant des DJs house et electro, garantissant une playlist entraînante. Le prix de 50 € inclut l’entrée, la coupe de champagne et l’accès à la piste de danse. Prévente disponible sur le site officiel.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Grand réveillon gratuit du Nouvel An avec show robot LED et danseurs.",
-      "accroche": "Réveillon géant en plein air avec DJ sets, danseurs et show robot LED à Fréjus.",
-      "instagram": [
-        "villedefrejus",
-        "frejustourisme",
-        "theplacetobe"
-      ],
-      "offres": [
-        {
-          "plateforme": "the-place-to-be.fr",
-          "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
-        "the-place-to-be.fr",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
-      "via_veille": true
-    },
-    {
-      "source": "web",
-      "source_site": "fr.mamashelter.com",
-      "name": "Mama Shelter – Nouvel An 2027",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Mama Shelter",
-      "city": "Nice",
-      "address": "",
-      "url": "https://fr.mamashelter.com/nice/agenda",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Hip‑Hop",
-        "Electro"
-      ],
-      "description": "Mama Shelter à Nice accueille les 17‑30 pour un réveillon club moderne, avec un DJ set de Jordan Kowen. L’ambiance est électro‑hip‑hop, idéale pour danser jusqu’au lever du soleil. L’entrée inclut un menu spécial et un cocktail de bienvenue, mais le prix exact n’est pas encore publié sur le site officiel. La soirée démarre à 20h et se prolonge jusqu’à l’aube, avec une piste de danse animée par un DJ international. Prévente et informations tarifaires seront communiquées prochainement.",
-      "public_cible": 1,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "DJ connu, club réputé, soirée de réveillon, ambiance club moderne.",
-      "accroche": "DJ set de Jordan Kowen à Mama Shelter, soirée club moderne pour le Nouvel An.",
-      "instagram": [
-        "mamashelter"
-      ],
-      "offres": [
-        {
-          "plateforme": "fr.mamashelter.com",
-          "url": "https://fr.mamashelter.com/nice/agenda",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://fr.mamashelter.com/nice/agenda"
     },
     {
       "source": "web",
@@ -916,90 +1923,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/roller-disco-gratuit-frigo-16"
-    },
-    {
-      "source": "web",
-      "source_site": "ticketmaster.fr",
-      "name": "MUNGO'S HI FI (+ 1ère partie : Red Echoes)",
-      "start": "2026-12-12T19:00:00.000Z",
-      "venue": "Le 109 - Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086",
-      "image": "https://assets.tmassets.fr/image/upload/v1781565335/mediaflows/legacy%20import%20folder/a_658986.jpg",
-      "price": 13.7,
-      "tags": [
-        "dub",
-        "reggae sound system",
-        "bass music",
-        "électro rave",
-        "reggae",
-        "sound system",
-        "Dub",
-        "Reggae",
-        "Sound System",
-        "Drum & Bass",
-        "Bass Music",
-        "bass",
-        "dancehall",
-        "Reggae Sound System",
-        "Stepper",
-        "Sound System Culture",
-        "Sound System culture",
-        "Acid Techno",
-        "House"
-      ],
-      "description": "Les maîtres écossais du dub Mungo's Hi Fi débarquent au Frigo 16 pour une session sound system taillée pour les basses lourdes. Les producteurs de Glasgow partageront l'affiche avec Red Echoes pour une soirée oscillant entre bass music, reggae et rave électro. Le rendez-vous est fixé de 20h00 à 02h00 pour danser face aux caissons en placement debout. Les préventes sont affichées au prix de 13,70 euros avec paiement cashless sur place. Navettes gratuites disponibles depuis le centre-ville.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Référence mondiale de la culture dub sound system venue d'Écosse",
-      "accroche": "Vibrations massives et culture sound system au Frigo 16 avec Mungo's Hi Fi.",
-      "instagram": [
-        "pandaevents",
-        "le109nice",
-        "mungoshifi"
-      ],
-      "offres": [
-        {
-          "plateforme": "ticketmaster.fr",
-          "url": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086",
-          "prix": 13.7
-        },
-        {
-          "plateforme": "provence-alpes-cotedazur.com",
-          "url": "https://provence-alpes-cotedazur.com/fiche/mungos-hi-fi-8016115/",
-          "prix": 12.49
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/mungo-s-hifi-frigo-16",
-          "prix": 15
-        },
-        {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/agenda",
-          "prix": 18.5
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/mungos-hifi-46132/concerts.html",
-          "prix": 23.5
-        }
-      ],
-      "sources_sites": [
-        "ticketmaster.fr",
-        "provence-alpes-cotedazur.com",
-        "shotgun.live",
-        "le109.nice.fr",
-        "InfoConcert",
-        "Shotgun",
-        "Shotgun live (Facebook post)"
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086"
     },
     {
       "source": "web",
@@ -1201,89 +2124,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.instagram.com/reel/DgNjX6zIRvL/"
-    },
-    {
-      "source": "web",
-      "source_site": "unica_culture",
-      "name": "Concert PLK – Palais Nikaïa",
-      "start": "2026-12-06T19:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgKV19WIRYP/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/919302914_1779813734144945_4814300970442242161_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RHpxykzcY9EQ7kNvwEr4M_G&_nc_oc=AdpKWOSguinCX_EI_RFl4ay5NJ9QjJVy5wSzg65doN3iwYKHo19q2l1EQRRBj9NijkU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=a2NUqISz9T1IJmLDJCi1xw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQTiy3k9xbtWFJ_KinCG_oi5Dh7OBWHnOYDgPn4AgfVGTA&oe=6B0D0DF1",
-      "price": null,
-      "tags": [
-        "rap",
-        "RnB",
-        "hip‑hop",
-        "concert"
-      ],
-      "description": "Le rappeur PLK, connu pour ses hits « Maman » et « Joker », se produit à Nice le 6 décembre à 20 h au Palais Nikaïa. L’événement promet une ambiance urbaine et festive, avec un son mêlant rap, RnB et hip‑hop. La billetterie est ouverte en prévente, le tarif varie selon les sections. Prépare-toi à vibrer sur les beats de PLK dans un cadre chic et moderne.",
-      "public_cible": 0.8,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Tête d’affiche populaire, lieu réputé, prévente active.",
-      "accroche": "PLK revient à Nice pour un concert électrisant au Palais Nikaïa le 6 décembre.",
-      "instagram": [
-        "unica_culture",
-        "palaisnikaia"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "unica_culture",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgKV19WIRYP/"
-    },
-    {
-      "source": "web",
-      "source_site": "Eventbrite Nice",
-      "name": "Nice New Year's Eve 2026‑2027 – Guaranteed VIP Club Entry & 5 Free Shots",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "La Chapa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgfrwN_oLsy/",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
-      "price": 30,
-      "tags": [
-        "Electro",
-        "House",
-        "dance",
-        "pop",
-        "electro",
-        "hip-hop",
-        "Open Format",
-        "Électro",
-        "Hip-Hop",
-        "Club",
-        "New Year"
-      ],
-      "description": "Passe le réveillon de la Saint-Sylvestre dans une immense fête internationale réunissant des jeunes du monde entier. Le programme inclut une tournée des bars avec 5 shots offerts, décompte festif à minuit et un accès VIP coupe-file garanti en discothèque partenaire pour finir au petit matin. Rendez-vous fixé dès 21h00 au bar La Chapa à Nice. Le pass démarre à 50 euros pour s assurer une soirée complète.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "VIP, lieu réputé, sold‑out probable",
-      "accroche": "Vibe club, VIP, 5 shots gratuits pour fêter le Nouvel An",
-      "instagram": [
-        "eventbrite",
-        "lachapa",
-        "lachapanice"
-      ],
-      "offres": [],
-      "sources_sites": [
-        "eventbrite.fr",
-        "AllEvents",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/p/DgfrwN_oLsy/"
     },
     {
       "source": "web",
@@ -1781,81 +2621,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/new-year-s-eve-bar-crawl-party-nice"
-    },
-    {
-      "source": "web",
-      "source_site": "See Tickets",
-      "name": "PLK — Tournée des Zéniths 2026",
-      "start": "2026-12-06T18:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
-      "image": "https://statics.digitick.com/commun/images/upload/events/a1/54/CARREPLKNICE2026_300.jpg",
-      "price": 39,
-      "tags": [
-        "rap français",
-        "trap",
-        "Rap",
-        "Trap",
-        "Drill",
-        "Hip-Hop",
-        "rap",
-        "hip-hop",
-        "Rap français",
-        "Rap Français",
-        "Hip-hop",
-        "Banger"
-      ],
-      "description": "PLK débarque en concert géant au Palais Nikaïa dans le cadre de sa tournée des grandes salles. Le rappeur parisien promet une ambiance bouillante entre bangers trap et titres incontournables face à des milliers de fans. Ouverture des portes dès 17h30 pour un début de show prévu à 19h00. Tu as le choix entre la fosse debout pour les pogos ou les gradins assis numérotés à partir de 45 euros. La salle est facilement accessible via les lignes de tram 2 et 3.",
-      "public_cible": 0.98,
-      "confiance": 0.98,
-      "buzz": 0.95,
-      "buzz_raison": "Tête d'affiche rap majeure dans la plus grande salle couverte de la Côte d'Azur.",
-      "accroche": "PLK investit la scène du Palais Nikaïa pour une grosse date de rap français à Nice.",
-      "instagram": [
-        "plkpb",
-        "palaisnikaia",
-        "sudconcerts"
-      ],
-      "offres": [
-        {
-          "plateforme": "ticketmaster.fr",
-          "url": "https://www.ticketmaster.fr/fr/manifestation/plk-billet/idmanif/621035",
-          "prix": 45
-        },
-        {
-          "plateforme": "seetickets.com",
-          "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
-          "prix": 39
-        },
-        {
-          "plateforme": "nikaia.fr",
-          "url": "https://www.nikaia.fr/programmation/plk-6-decembre-2026",
-          "prix": 45
-        },
-        {
-          "plateforme": "fnacspectacles.com",
-          "url": "https://www.fnacspectacles.com/event/plk-tournee-palais-nikaia-nice-20875112/",
-          "prix": 45
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/plk-138676/concerts.html",
-          "prix": 45
-        }
-      ],
-      "sources_sites": [
-        "ticketmaster.fr",
-        "provence-alpes-cotedazur.com",
-        "Site officiel Palais Nikaïa / Billetterie",
-        "nice.fr / nikaia.fr / Ticketmaster",
-        "Ticketmaster",
-        "Palais Nikaïa / Ville de Nice (nice.fr) / Arachnée Productions"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844"
     },
     {
       "source": "web",
@@ -2514,53 +3279,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli"
-    },
-    {
-      "source": "web",
-      "source_site": "Le Mas des Escaravatiers",
-      "name": "Nouvel An 2027 @ Le Mas d'Hiver",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "Le Mas d'Hiver",
-      "city": "Puget-sur-Argens",
-      "address": "",
-      "url": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407",
-      "image": "https://lemas-concert.com/wp-content/uploads/2026/10/New-bandeau-cover-1-768x329.png",
-      "price": 30.2,
-      "tags": [
-        "Électro",
-        "Club Hits",
-        "House",
-        "Généraliste"
-      ],
-      "description": "Le Mas d'Hiver sort le grand jeu pour clôturer l'année à Puget-sur-Argens, à deux pas de Fréjus. Les DJs résidents préparent un set électro, house et bangers clubbing pour danser toute la nuit dans une ambiance festive et survoltée. Bars intérieurs et terrasse chauffée au programme dès 22h00. Tarif prévente étudiant à partir de 30,20 euros.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Institution du réveillon dans l'Estérel et le Var, événement très couru chaque année.",
-      "accroche": "Le réveillon mythique du Mas d'Hiver pour célébrer le passage en 2027.",
-      "instagram": [
-        "lemas_concert"
-      ],
-      "offres": [
-        {
-          "plateforme": "masevenement.seetickets.com",
-          "url": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407",
-          "prix": 18.2
-        },
-        {
-          "plateforme": "fnacspectacles.com",
-          "url": "https://www.fnacspectacles.com/event/nouvel-an-le-mas-dhiver-puget-sur-argens-19349887/",
-          "prix": 18.2
-        },
-        {
-          "plateforme": "eventim.fr",
-          "url": "https://www.eventim.fr/event/nouvel-an-le-mas-dhiver-19349887/",
-          "prix": 18.2
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407"
     },
     {
       "source": "web",
@@ -3855,35 +4573,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Tocardise 12/12 – Galingas",
-      "start": "2026-12-11T23:00:00.000Z",
-      "venue": "Lieu à confirmer (probable Antibes)",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgLCI7PiKMJ/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/923586602_17958071313300142_848146455055202650_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yOkImtKw0xIQ7kNvwHXHF74&_nc_oc=AdrPeLZ2nzN57knQqcAUwrudwth5h70YW_taRLU_CZhwqbZkoYUaMKDre38QJrqX810&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XteD1BvewWIk3FDHiuZXhQ&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQTi-DI1ZbKPv8tbXw7c7m0yoRsSERgPCIqmZT0Oz04GBQ&oe=6B0E13E9",
-      "price": null,
-      "tags": [
-        "techno",
-        "psy",
-        "hardtrance"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Explosion énergétique de techno, psy et hardtrance le 12 déc.",
-      "instagram": [
-        "_lestocards_"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgLCI7PiKMJ/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Slackreb Live Set",
       "start": "2026-12-12T21:00:00.000Z",
       "venue": "Green Musik, Antibes",
@@ -3962,7 +4651,10 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "lien_verifie": "https://www.nikaia.fr/"
+      "lien_verifie": "https://www.nikaia.fr/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3984,7 +4676,10 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "lien_verifie": "https://www.instagram.com/p/DgSy_gylIIG/"
+      "lien_verifie": "https://www.instagram.com/p/DgSy_gylIIG/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4006,7 +4701,10 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "lien_verifie": "https://www.nikaia.fr"
+      "lien_verifie": "https://www.nikaia.fr",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4544,7 +5242,5 @@
         "mamashelternice"
       ]
     }
-  ],
-  "maj_instagram": "2026-12-06T12:16:28.628Z",
-  "echec_web": "2026-12-06T07:15:00.175Z"
+  ]
 }
