@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-05T14:25:14.080Z",
+ "maj": "2026-12-06T07:42:45.169Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 7
+   "evenements": 6
   },
   {
    "source": "openagenda",
@@ -11,7 +11,7 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 3,
+  "occitanie": 2,
   "france": 4
  },
  "evenements": [
@@ -55,25 +55,6 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "Gala de l'ENIT",
-   "start": "2026-12-05T20:30:00.000Z",
-   "end": "2026-12-06T04:00:00.000Z",
-   "venue": "TARBES",
-   "city": "Tarbes",
-   "address": "Boulevard Kennedy, 65000, Tarbes",
-   "lat": 43.2186231,
-   "lng": 0.08569064,
-   "url": "https://gala.enit.fr/",
-   "image": "",
-   "price": null,
-   "tags": [
-    "SocialEvent"
-   ],
-   "description": "Pour sa 63ᵉ édition, le Gala de l’ENIT vous embarque dans La Légende de Libertalia, une immersion au cœur de la mythique cité pirate fondée sur des idéaux de liberté, de fraternité et d’aventure.\nPortée par la 60ᵉ promotion, cette soirée d’exception lève l’ancre pour célébrer l’aboutissement de notre parcours d’ingénieurs dans un décor majestueux, mêlant mystère, élégance et esprit de conquête.\n\nF",
    "popularite": null
   },
   {
