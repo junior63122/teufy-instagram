@@ -1,16 +1,6 @@
 {
   "extras": [
     {
-      "date": "2026-11-28",
-      "type": "pret",
-      "variante": "2026-11-28-reel-samedi",
-      "remplace": "reel",
-      "raison": "Premier réel en vraies vidéos de soirée (Drive du directeur) à la place du réel « tendance » du samedi ; publié seulement si validé (publication.json « valide »). Avancé au premier créneau de la journée (18 h à Paris (heure_utc 17), 27/11 : la vidéo parle aux gens qui choisissent encore leur soirée).",
-      "cree_le": "2026-11-27T12:00:00Z",
-      "premier": true,
-      "heure_utc": 17
-    },
-    {
       "date": "2026-12-05",
       "type": "pret",
       "variante": "2026-12-05-reel-samedi",
@@ -84,6 +74,6 @@
     }
   ],
   "_note": "Écrit par le robot (src/reactif.mjs) : suites programmées après un engouement, jours déplacés selon les résultats, journal des changements.",
-  "dernier_controle": "2026-12-05T22:07:33.508Z",
+  "dernier_controle": "2026-12-06T15:15:44.825Z",
   "dernier_replanning": "2026-11-30T15:08:07.129Z"
 }
