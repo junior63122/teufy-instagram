@@ -873,7 +873,8 @@
         "instagram",
         "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
         "fr.mamashelter.com",
-        "Le Mas des Escaravatiers"
+        "Le Mas des Escaravatiers",
+        "instagram.com"
       ],
       "lien_verifie": "https://highclubnice.com/soiree-nouvel-an-2027",
       "billetterie_cherchee": true,
@@ -4927,6 +4928,31 @@
         "lebarathymtoulon"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgoDGJSMfzJ/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Blakeys Birthday w/ SO JUICE",
+      "start": "2027-01-23T21:00:00.000Z",
+      "venue": "Switch.place, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/blakeys-invits-so-juice-prost-zep",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946875605_18104938799655466_4165867011950074714_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NAz8OTCNnA0Q7kNvwGWd2xt&_nc_oc=AdoWftSjZXubhiv5nbrNuO-P6uqDYPmyA88PLaIftPnR2f2F6qd_pDgAIQGAYuesxik&_nc_zt=23&_nc_ht=scontent-iad6-01.cdninstagram.com",
+      "price": null,
+      "tags": [
+        "Hard Techno",
+        "Acid",
+        "Rawstyle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Anniversaire de Blakeys avec guest SO JUICE, soirée techno explosive.",
+      "instagram": [
+        "prostcrastination"
+      ]
     }
   ],
   "maj_instagram": "2026-12-07T18:12:17.148Z",
