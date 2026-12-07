@@ -21,7 +21,11 @@
         "rave",
         "techno",
         "hardtek",
-        "acid"
+        "acid",
+        "Hard Techno",
+        "Psytrance Progressive",
+        "New Rave",
+        "Techno Berlinoise"
       ],
       "description": "La Hard Night revient au Dieze Warehouse pour une édition explosive. En tête d’affiche, HANNIBASS, artiste underground, apporte une fusion de tekno, acid et hardtek. La soirée promet des kicks puissants, des basses percutantes et une énergie rave sans limites. Le set se déroule de 00h00 à 06h00, avec billetterie disponible sur Shotgun. Attendez une ambiance brute et intense qui vous fera vibrer jusqu’au petit matin.",
       "public_cible": 0.9,
@@ -33,10 +37,21 @@
         "lantretechno",
         "diezewarehouse"
       ],
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "lantretechno.com",
+          "url": "https://www.lantretechno.com/billetterie",
+          "prix": null
+        }
+      ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/"
+      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
     },
     {
       "source": "web",
