@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Gare Croisette – Week of Parties",
+      "start": "2026-12-10T17:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgnmaeMEv4I/",
+      "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/945687163_18037837316854803_3079567518409259028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q4xcm-AUaHoQ7kNvwG39Yqj&_nc_oc=AdoWa3kZtzT28NYbG3DpqnAoCGkQ9jFUgOzlW8bqM2YC6DChJy3YM2V55U2lNmJym8w&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=aZolN0sSGOlVAJgnYa2gYg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVm7zfG5EfbZJ30bu6lZ_BoVVH1ba-1YlcXwUjCz1Khgw&oe=6B1C73FF",
+      "price": 0,
+      "tags": [
+        "hip‑hop",
+        "pop",
+        "drag‑DJ set",
+        "karaoké"
+      ],
+      "description": "Du jeudi 10 au dimanche 13 décembre, la Gare Maritime de Cannes se transforme en un véritable parc d’attractions nocturne. Après‑work Picon dès 18 h le jeudi, un tournoi de beer‑pong, puis karaoké à 22 h. Vendredi, soirée spéciale Madonna avec drag‑DJ set jusqu’à 2 h du matin. Samedi, le Festival des Créateurs débute à 11 h, suivi d’un set \"California Love\" de tweltyprod de 22 h à 4 h. Dimanche, le programme créateurs se poursuit jusqu’à 20 h. Entrée libre, aucune réservation nécessaire, dress‑code libre, et l’ambiance est résolument jeune et festive.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.4,
+      "buzz_raison": "Programme varié sur plusieurs jours, gratuit, visibilité locale forte sur Instagram.",
+      "accroche": "Une semaine de folie à la Gare Maritime : afterwork, karaoké, drag‑DJ set et festival créateurs, tout gratuit à Cannes !",
+      "instagram": [
+        "garecroisette"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "https://www.instagram.com/p/DgnZXH4ipqK/",
       "name": "ICON",
       "start": "2026-12-10T22:00:00.000Z",
@@ -4715,5 +4742,5 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-07T11:15:35.013Z"
+  "maj_instagram": "2026-12-07T12:16:06.160Z"
 }
