@@ -20,7 +20,7 @@
         "kompa",
         "afro"
       ],
-      "description": "Le 12 décembre, BOKA CLUB à Toulon s’enflamme avec le Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font vibrer sur des rythmes haïtiens, entre good vibes et ambiance explosive. L’entrée à 10 € inclut une consommation, alors ramène ta team et prépare tes meilleurs pas de danse. Lieu : 3261 avenue de la Résistance, 83000 Toulon. Ouvert dès minuit, la soirée promet une nuit caliente jusqu’au petit matin.",
+      "description": "Le 12 décembre, le Boka Club de Toulon accueille la soirée Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font voyager entre rythmes haïtiens et good vibes. L'entrée à 10 € inclut une consommation, alors prépare tes meilleurs pas de danse et viens faire vibrer la piste jusqu'au petit matin. Lieu : 3261 avenue de la Résistance, 83000 Toulon. Ouvert à partir de minuit, ambiance caliente garantie pour les 17‑30 ans.",
       "public_cible": 1,
       "confiance": 0.95,
       "buzz": 0.6,
@@ -29,11 +29,16 @@
       "instagram": [
         "sowetolesprit"
       ],
-      "lien_verifie": "https://www.instagram.com/reel/DgnpO6lzQ83/"
+      "lien_verifie": "https://www.instagram.com/reel/DgnpO6lzQ83/",
+      "offres": [],
+      "sources_sites": [
+        "Instagram sowetolesprit",
+        "Instagram"
+      ]
     },
     {
       "source": "web",
-      "source_site": "Instagram sowetolesprit",
+      "source_site": "Instagram",
       "name": "La Sauvagerie de Noël",
       "start": "2026-12-24T23:00:00.000Z",
       "venue": "HONEY CLUB",
@@ -49,64 +54,6 @@
       ],
       "description": "Le 25 décembre, le Honey Club d’Antibes ouvre ses portes pour une nuit de Noël hors du commun. DJ BADBERONE et DJ MIIXTERIO enflamment les platines de house et d’électro, de minuit à 5 h du matin. L’entrée à 15 € te donne accès à la piste et à l’ambiance survoltée, avec un dress‑code festif recommandé. Adresse : 5 avenue Georges Galice, 06160 Antibes. Viens prolonger la magie de Noël en mode bruit et good vibes.",
       "public_cible": 1,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Événement de Noël, DJ locaux reconnus, post avec 12 likes, 0 commentaires, date festive.",
-      "accroche": "La Sauvagerie de Noël – fête de fin d’année sauvage au Honey Club d’Antibes !",
-      "instagram": [
-        "sowetolesprit"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram sowetolesprit",
-        "instagram.com"
-      ],
-      "lien_verifie": "https://www.instagram.com/reel/DgnpDO5z1M0/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Kompa Raboday",
-      "start": "2026-12-11T23:00:00.000Z",
-      "venue": "BOKA CLUB",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgnpO6lzQ83/",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "kompa",
-        "afro"
-      ],
-      "description": "Le 12 décembre, le Boka Club de Toulon accueille la soirée Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font voyager entre rythmes haïtiens et good vibes. L'entrée à 10 € inclut une consommation, alors prépare tes meilleurs pas de danse et viens faire vibrer la piste jusqu'au petit matin. Lieu : 3261 avenue de la Résistance, 83000 Toulon. Ouvert à partir de minuit, ambiance caliente garantie pour les 17‑30 ans.",
-      "public_cible": 1,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Niche haïtienne, weekend, bonne visibilité sur Instagram.",
-      "accroche": "Kompa Raboday le 12 déc à Boka Club, Toulon : danse, vibes haïtiennes et DJ Badberone.",
-      "instagram": [
-        "sowetolesprit"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "La Sauvagerie de Noël",
-      "start": "2026-12-24T23:00:00.000Z",
-      "venue": "HONEY CLUB",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgnpDO5z1M0/",
-      "image": "",
-      "price": 15,
-      "tags": [
-        "house",
-        "electro",
-        "Electro‑dance"
-      ],
-      "description": "Le 25 décembre, le Honey Club d'Antibes transforme Noël en une nuit sauvage. DJ BADBERONE et DJ MIIXTERIO assurent le son house/electro jusqu'à 5 h du matin. L'entrée est de 15 € et le dress code est libre, mais on attend du feu sur la piste. Adresse : 5 avenue Georges Galice, 06160 Antibes. Une soirée idéale pour finir les fêtes en mode clubbing avec tes potes.",
-      "public_cible": 1,
       "confiance": 0.96,
       "buzz": 0.7,
       "buzz_raison": "Événement de Noël, club connu, forte attente sur les réseaux.",
@@ -118,8 +65,10 @@
       "offres": [],
       "sources_sites": [
         "Instagram",
-        "instagram.com"
-      ]
+        "instagram.com",
+        "Instagram sowetolesprit"
+      ],
+      "lien_verifie": "https://www.instagram.com/reel/DgnpDO5z1M0/"
     },
     {
       "source": "web",
@@ -4990,6 +4939,6 @@
       "lien_verifie": "https://www.instagram.com/p/DgoDGJSMfzJ/"
     }
   ],
-  "maj_instagram": "2026-12-07T15:16:35.756Z",
+  "maj_instagram": "2026-12-07T16:18:52.496Z",
   "echec_web": "2026-12-07T15:16:35.756Z"
 }
