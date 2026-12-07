@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T20:10:36.635Z",
+ "maj": "2026-12-07T08:16:58.891Z",
  "evenements": [],
  "sites": {
   "https://www.lamomme.com": {
@@ -22,28 +22,24 @@
    "lieu": "Le Sunset",
    "erreur": "fetch failed"
   },
-  "https://www.hermitagehotel.com/gustave": {
-   "lieu": "Gustave",
-   "erreur": "HTTP 404"
+  "https://www.club55-menton.com": {
+   "lieu": "Le Club 55",
+   "erreur": "fetch failed"
   },
   "https://www.barle8.com": {
    "lieu": "Bar Le 8",
    "erreur": "fetch failed"
   },
-  "https://www.club55-menton.com": {
-   "lieu": "Le Club 55",
-   "erreur": "fetch failed"
+  "https://www.hermitagehotel.com/gustave": {
+   "lieu": "Gustave",
+   "erreur": "HTTP 404"
   },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
   },
-  "https://www.nikkibeach.com/monaco": {
-   "lieu": "Nikki Beach Monte-Carlo",
-   "erreur": "HTTP 404"
-  },
-  "https://www.nikkibeach.com/menton": {
-   "lieu": "Nikki Beach Menton",
+  "https://www.buddhabar.com/monaco": {
+   "lieu": "Buddha‑Bar Monte‑Carlo",
    "erreur": "HTTP 404"
   },
   "https://www.lescavesduroy.com": {
@@ -51,8 +47,12 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.buddhabar.com/monaco": {
-   "lieu": "Buddha‑Bar Monte‑Carlo",
+  "https://www.nikkibeach.com/menton": {
+   "lieu": "Nikki Beach Menton",
+   "erreur": "HTTP 404"
+  },
+  "https://www.nikkibeach.com/monaco": {
+   "lieu": "Nikki Beach Monte-Carlo",
    "erreur": "HTTP 404"
   },
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
