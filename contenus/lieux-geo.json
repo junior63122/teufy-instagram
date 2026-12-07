@@ -129,7 +129,8 @@
  "switch club|roquebrune-sur-argens": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-06T22:55:33.783Z"
+  "le": "2026-12-06T22:55:33.783Z",
+  "ia": true
  },
  "skyfall cannes x kingdom|cannes": {
   "introuvable": true,
@@ -2403,5 +2404,10 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-12-06T20:08:59.963Z"
+ },
+ "honey club|antibes": {
+  "lat": 43.56794,
+  "lng": 7.11329,
+  "le": "2026-12-07T15:18:16.701Z"
  }
 }

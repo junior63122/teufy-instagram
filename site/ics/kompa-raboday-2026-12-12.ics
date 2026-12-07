@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kompa-raboday-2026-12-12@teufy
+DTSTAMP:20261207T151848Z
+DTSTART:20261212T230000Z
+DTEND:20261213T040000Z
+SUMMARY:Kompa Raboday
+LOCATION:BOKA CLUB\, Toulon
+DESCRIPTION:Kompa Raboday le 12 déc à Boka Club\, Toulon : danse\, vibes 
+ haïtiennes et DJ Badberone.\nBillets : https://www.instagram.com/reel/Dgn
+ pO6lzQ83/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/reel/DgnpO6lzQ83/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Kompa Raboday
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Kompa Raboday
+END:VALARM
+END:VEVENT
+END:VCALENDAR
