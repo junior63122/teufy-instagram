@@ -7,6 +7,118 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram",
+      "name": "Soirée étudiante Fac de Médecine – High club",
+      "start": "2026-12-11T22:00:00.000Z",
+      "venue": "High club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgpN1idMezd/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944730037_18117577187607553_3931861981922594563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=38L8lEbf_kYQ7kNvwH7EAsL&_nc_oc=AdoW3MJqeKx6latRxuvupTS1S52ntwzVuqxVULVS8Bn-LO1Z6RVfKxi6k4jg9W_ban0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZQUz9cJ7s4376F7q96MWug&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUCCynOxy2gHzhjNzJ3aZe0frOc3-CWZd5xbC6SF917Dg&oe=6B1D0290",
+      "price": 15,
+      "tags": [
+        "French Urban Rap",
+        "Hip-Hop",
+        "Électro"
+      ],
+      "description": "Fin de partiels oblige, les étudiants de Nice et des environs se rassemblent au High Club pour relâcher la pression avant les vacances. Les résidents mixeront les plus gros bangers électro, urbains et hits radio dans les différentes salles du club de la Promenade des Anglais. Début de la soirée à 23h59 pour faire la fête jusqu'à 05h00 du matin.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.65,
+      "buzz_raison": "événement étudiant, lieu connu, entrée modérée",
+      "accroche": "Soirée étudiante Fac de Médecine à High club – French Urban Rap, entrée 15€",
+      "instagram": [
+        "highclubnice"
+      ],
+      "offres": [
+        {
+          "plateforme": "highclub.fr",
+          "url": "https://www.highclub.fr/agenda/soiree-etudiante/",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.highclub.fr/agenda/soiree-etudiante/",
+      "sources_sites": [
+        "instagram",
+        "highclub.fr"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram",
+      "name": "GLASS – Nuit techno à Cannes",
+      "start": "2026-12-08T23:00:00.000Z",
+      "venue": "GLASS",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgpcTn8IyoF/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/944620255_18003030081105115_2185990724687808632_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mlvC1djvgZEQ7kNvwEOQ9b_&_nc_oc=AdoZQYCANWSUsTQYFsGqFUFq1yT_KqqNU9R7tQM1hjT512J-fBn_lu79awM23OmAZa0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=o7SM72nW0jkS5c5SOLPetw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVc0W20D_s98ZjJhuwXfP_5pqbCMMJbafShVrZlu5H9VQ&oe=6B1D1A44",
+      "price": null,
+      "tags": [
+        "Techno"
+      ],
+      "description": "GLASS à Cannes propose une nuit techno du jeudi au samedi, de minuit à 6h. L’événement se déroule au 6 rue des Frères Pradignac. Aucun tarif d’entrée n’est précisé, mais le club est réputé pour ses soirées endiablées. L’ambiance est électrisante, idéale pour les 17‑30 ans.",
+      "public_cible": 1,
+      "confiance": 0.7,
+      "buzz": 0.5,
+      "buzz_raison": "club réputé, soirée techno, week‑end",
+      "accroche": "Nuit techno GLASS – 00:00 à 06:00 à Cannes",
+      "instagram": [
+        "glass_club_cannes"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Honey Club X Shafro - France Tour",
+      "start": "2026-12-11T22:59:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944710131_18113854847255127_5035287038178449710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MuVJVCts8MUQ7kNvwF6sBJG&_nc_oc=AdqfwIuc7_B_kUSsy60OA9KNNVy4A32tZN1rj37GTzZW7fbYnju13kkQcL640Dlzr10&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZEH-bwPo5iRshUI1H5UkpA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVnPznxqedJbBcqRyEktS759R3Z9fwDiUVal1zPb3aFqA&oe=6B1CF1D0",
+      "price": 10,
+      "tags": [
+        "afro",
+        "afrobeat",
+        "shatta",
+        "dancehall",
+        "Afro",
+        "Afrobeat",
+        "Shatta",
+        "House"
+      ],
+      "description": "Le phénomène national Shafro fait escale au Honey Club pour une nuit explosive mêlant shatta caribéen, dancehall et afrobeats. Les DJs officiels de la tournée viennent enflammer le club pour faire danser les foules jusqu'à 05h00 du matin. Coup d'envoi dès 23h59 à Juan-les-Pins. Entrée club accessible à 10 euros avec contrôle de majorité.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.77,
+      "buzz_raison": "Tournée nationale Shafro très populaire chez les 18-25 ans.",
+      "accroche": "L'étape officielle du Shafro France Tour pose ses valises à Juan-les-Pins.",
+      "instagram": [
+        "honeyclub_juanlespins",
+        "honeyclubnice",
+        "honeyclubjuanlespins"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Shotgun",
+        "instagram"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour"
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
       "start": "2026-12-10T20:00:00.000Z",
@@ -2104,51 +2216,6 @@
     {
       "source": "web",
       "source_site": "shotgun.live",
-      "name": "Honey Club X Shafro - France Tour",
-      "start": "2026-12-11T22:59:00.000Z",
-      "venue": "Honey Club",
-      "city": "Juan-les-Pins",
-      "address": "",
-      "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "afro",
-        "afrobeat",
-        "shatta",
-        "dancehall",
-        "Afro",
-        "Afrobeat",
-        "Shatta"
-      ],
-      "description": "Le phénomène national Shafro fait escale au Honey Club pour une nuit explosive mêlant shatta caribéen, dancehall et afrobeats. Les DJs officiels de la tournée viennent enflammer le club pour faire danser les foules jusqu'à 05h00 du matin. Coup d'envoi dès 23h59 à Juan-les-Pins. Entrée club accessible à 10 euros avec contrôle de majorité.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.77,
-      "buzz_raison": "Tournée nationale Shafro très populaire chez les 18-25 ans.",
-      "accroche": "L'étape officielle du Shafro France Tour pose ses valises à Juan-les-Pins.",
-      "instagram": [
-        "honeyclub_juanlespins",
-        "honeyclubnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
       "name": "Switch To Vido - Odyze B2b Nzø - Furious - Tao",
       "start": "2026-12-12T22:30:00.000Z",
       "venue": "switch Club",
@@ -2778,41 +2845,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.highclub.fr/agenda/les-copains-dabord/"
-    },
-    {
-      "source": "web",
-      "source_site": "highclub.fr",
-      "name": "Soirée Étudiante High Club",
-      "start": "2026-12-11T22:59:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.highclub.fr/agenda/soiree-etudiante/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Hip-Hop",
-        "Électro"
-      ],
-      "description": "Fin de partiels oblige, les étudiants de Nice et des environs se rassemblent au High Club pour relâcher la pression avant les vacances. Les résidents mixeront les plus gros bangers électro, urbains et hits radio dans les différentes salles du club de la Promenade des Anglais. Début de la soirée à 23h59 pour faire la fête jusqu'à 05h00 du matin.",
-      "public_cible": 0.95,
-      "confiance": 0.85,
-      "buzz": 0.65,
-      "buzz_raison": "Période de fin d'examens garantissant une forte affluence étudiante.",
-      "accroche": "Grosse teuf de décompression de fin de partiels pour les étudiants niçois au High Club.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/agenda/soiree-etudiante/",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.highclub.fr/agenda/soiree-etudiante/"
     },
     {
       "source": "web",
@@ -5046,6 +5078,6 @@
       "lien_verifie": "https://www.instagram.com/p/Dgp4CFLIyzD/"
     }
   ],
-  "maj_instagram": "2026-12-07T21:16:44.118Z",
+  "maj_instagram": "2026-12-07T22:19:54.144Z",
   "echec_web": "2026-12-07T21:16:44.118Z"
 }
