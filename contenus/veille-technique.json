@@ -1,5 +1,5 @@
 {
- "le": "2026-12-07T07:42:14.616Z",
+ "le": "2026-12-07T17:02:36.114Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -184,21 +184,24 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-06T20:10:36.635Z",
+  "maj": "2026-12-07T08:16:58.891Z",
   "lus": 3,
   "avec_soirees": 0,
   "total": 16
  },
  "donnees": {
-  "semaine": 46,
-  "sans_heure": 10,
-  "sans_prix": 20,
-  "sans_affiche": 15,
-  "sans_billetterie": 8,
+  "semaine": 54,
+  "sans_heure": 11,
+  "sans_prix": 27,
+  "sans_affiche": 16,
+  "sans_billetterie": 7,
   "par_ville": {
-   "Nice": 24,
+   "Toulon": 5,
+   "Cannes": 6,
+   "La Garde": 2,
+   "Mandelieu": 1,
+   "Nice": 25,
    "Antibes": 3,
-   "Cannes": 5,
    "Menton": 1,
    "Beaulieu-sur-Mer": 1,
    "Juan-les-Pins": 1,
@@ -210,13 +213,11 @@
    "Valbonne": 1,
    "Vitrolles": 1,
    "Vars": 1,
-   "Mandelieu": 1,
-   "Côte d'Azur": 1,
-   "Toulon": 1
+   "Côte d'Azur": 1
   }
  },
  "images": {
-  "total": 77,
+  "total": 80,
   "sans_image": 29,
   "dans_7_jours": 9
  },
