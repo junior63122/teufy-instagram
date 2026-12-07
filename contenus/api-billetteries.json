@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T07:16:30.772Z",
+ "maj": "2026-12-07T13:17:10.226Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -179,6 +179,22 @@
   },
   {
    "source": "eventbrite",
+   "name": "JAM SESSION & CONCERT DE JAZZ — Jeudi 17 décembre à partir de 20h",
+   "start": "2026-12-17T19:00:00.000Z",
+   "end": "2026-12-17T23:00:00.000Z",
+   "venue": "5 Quai des Deux Emmanuels",
+   "city": "Nice",
+   "address": "5 Quai des Deux Emmanuels, 06300 Nice",
+   "url": "https://www.eventbrite.fr/e/jam-session-concert-de-jazz-jeudi-17-decembre-a-partir-de-20h-tickets-2006058304390",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199326724%2F609772142863%2F1%2Foriginal.20261207-112631?auto=format%2Ccompress&q=75&sharp=10&s=9ee0dfd707be78abd2bd0e5588897d7e",
+   "price": 0,
+   "tags": [],
+   "description": "Une soirée jazz, vivante, intime, et 100% good vibes dans un speakeasy à Nice...",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
    "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
    "start": "2026-12-18T18:00:00.000Z",
    "end": "2026-12-18T20:00:00.000Z",
@@ -325,7 +341,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 20
+   "evenements": 21
   },
   {
    "source": "ticketmaster-api",
