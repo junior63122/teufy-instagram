@@ -2,9 +2,15 @@
   "jour": "2026-12-07",
   "plan": [
     {
-      "type": "soirees",
-      "cles": [],
-      "frames": []
+      "type": "offre",
+      "cles": [
+        "av-Le Barathym-1 shooter offert sur présentation de Teufy"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-07-offre.jpg"
+        }
+      ]
     }
   ]
 }
