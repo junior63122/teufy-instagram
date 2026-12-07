@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T20:09:15.794Z",
+ "maj": "2026-12-07T07:16:30.770Z",
  "evenements": [
   {
    "source": "dice",
@@ -768,36 +768,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Rencontre d’échecs à Nice · The Sailor's Pub",
-   "start": "2026-12-06T17:30:00.000Z",
-   "end": "2026-12-06T19:30:00.000Z",
-   "venue": "The Sailor's Pub",
-   "city": "Nice",
-   "address": "2 Rue Jules Gilly, 06300 Nice, France 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/rencontre-dechecs-a-nice-the-sailors-pub-tickets-2004899524448",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197697977%2F2827791142421%2F1%2Foriginal.20261110-171959?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.29&fp-y=0.497&s=a06e2c124598572ca82cf9d9e48915ee",
-   "price": 0,
-   "tags": [],
-   "description": "Échecs gratuits et conviviaux à Nice. Tous niveaux. Inscrivez-vous ici, puis confirmez votre place par e-mail.",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T17:30:00.000Z",
-   "end": "2026-12-06T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/lillian-palmer-en-concert-a-swingin-noel-tickets-1998868741213",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192121706%2F2988009644804%2F1%2Foriginal.20260828-144445?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f3eda468d807f99b1be487372abb9870",
-   "price": 22.51,
-   "tags": [],
-   "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Concert à Nice : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli, Monti,",
    "start": "2026-12-16T19:00:00.000Z",
    "end": "2026-12-16T20:15:00.000Z",
@@ -839,21 +809,6 @@
    "price": 17.18,
    "tags": [],
    "description": "Les Quatre Saisons, In furore, La Folia... Un concentré d'énergie et de virtuosité à la lueur des bougies. À ne pas manquer !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Eclat de Bach",
-   "start": "2026-12-06T15:30:00.000Z",
-   "end": "2026-12-06T16:30:00.000Z",
-   "venue": "Église Saint-François-de-Paule de Nice",
-   "city": "Nice",
-   "address": "9 Rue Saint-François de Paule 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/eclat-de-bach-tickets-2005227628817",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198496390%2F2256150570093%2F1%2Foriginal.20261122-211925?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.121&s=7729b9ad61ab1664d40d59e683eb5346",
-   "price": 17.18,
-   "tags": [],
-   "description": "Quand la voix et la trompette font éclater toute la splendeur du baroque !",
    "popularite": null
   },
   {
@@ -903,21 +858,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T17:30:00.000Z",
-   "end": "2026-12-06T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/lillian-palmer-en-concert-a-swingin-noel-tickets-1998868741213",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192121706%2F2988009644804%2F1%2Foriginal.20260828-144445?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f3eda468d807f99b1be487372abb9870",
-   "price": 22.51,
-   "tags": [],
-   "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Concert à Nice : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli, Monti,",
    "start": "2026-12-16T19:00:00.000Z",
    "end": "2026-12-16T20:15:00.000Z",
@@ -944,21 +884,6 @@
    "price": 17.18,
    "tags": [],
    "description": "Les Quatre Saisons, In furore, La Folia... Un concentré d'énergie et de virtuosité à la lueur des bougies. À ne pas manquer !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Eclat de Bach",
-   "start": "2026-12-06T15:30:00.000Z",
-   "end": "2026-12-06T16:30:00.000Z",
-   "venue": "Église Saint-François-de-Paule de Nice",
-   "city": "Nice",
-   "address": "9 Rue Saint-François de Paule 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/eclat-de-bach-tickets-2005227628817",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198496390%2F2256150570093%2F1%2Foriginal.20261122-211925?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.121&s=7729b9ad61ab1664d40d59e683eb5346",
-   "price": 17.18,
-   "tags": [],
-   "description": "Quand la voix et la trompette font éclater toute la splendeur du baroque !",
    "popularite": null
   },
   {
@@ -1008,21 +933,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T17:30:00.000Z",
-   "end": "2026-12-06T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/lillian-palmer-en-concert-a-swingin-noel-tickets-1998868741213",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192121706%2F2988009644804%2F1%2Foriginal.20260828-144445?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f3eda468d807f99b1be487372abb9870",
-   "price": 22.51,
-   "tags": [],
-   "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Concert à Nice : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli, Monti,",
    "start": "2026-12-16T19:00:00.000Z",
    "end": "2026-12-16T20:15:00.000Z",
@@ -1049,21 +959,6 @@
    "price": 17.18,
    "tags": [],
    "description": "Les Quatre Saisons, In furore, La Folia... Un concentré d'énergie et de virtuosité à la lueur des bougies. À ne pas manquer !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Eclat de Bach",
-   "start": "2026-12-06T15:30:00.000Z",
-   "end": "2026-12-06T16:30:00.000Z",
-   "venue": "Église Saint-François-de-Paule de Nice",
-   "city": "Nice",
-   "address": "9 Rue Saint-François de Paule 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/eclat-de-bach-tickets-2005227628817",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198496390%2F2256150570093%2F1%2Foriginal.20261122-211925?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.121&s=7729b9ad61ab1664d40d59e683eb5346",
-   "price": 17.18,
-   "tags": [],
-   "description": "Quand la voix et la trompette font éclater toute la splendeur du baroque !",
    "popularite": null
   },
   {
@@ -1218,21 +1113,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T17:30:00.000Z",
-   "end": "2026-12-06T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud 06100 Nice",
-   "url": "https://www.eventbrite.com/e/lillian-palmer-en-concert-a-swingin-noel-tickets-1998868741213",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192121706%2F2988009644804%2F1%2Foriginal.20260828-144445?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f3eda468d807f99b1be487372abb9870",
-   "price": 22.51,
-   "tags": [],
-   "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
    "name": "Vivaldi à la bougie",
    "start": "2026-12-13T15:30:00.000Z",
    "end": "2026-12-13T16:30:00.000Z",
@@ -1244,21 +1124,6 @@
    "price": 17.18,
    "tags": [],
    "description": "Les Quatre Saisons, In furore, La Folia... Un concentré d'énergie et de virtuosité à la lueur des bougies. À ne pas manquer !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Eclat de Bach",
-   "start": "2026-12-06T15:30:00.000Z",
-   "end": "2026-12-06T16:30:00.000Z",
-   "venue": "Église Saint-François-de-Paule de Nice",
-   "city": "Nice",
-   "address": "9 Rue Saint-François de Paule 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/eclat-de-bach-tickets-2005227628817",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198496390%2F2256150570093%2F1%2Foriginal.20261122-211925?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.121&s=7729b9ad61ab1664d40d59e683eb5346",
-   "price": 17.18,
-   "tags": [],
-   "description": "Quand la voix et la trompette font éclater toute la splendeur du baroque !",
    "popularite": null
   },
   {
@@ -1548,19 +1413,19 @@
   }
  ],
  "en_panne": [
-  "https://shotgun.live/fr/cities/nice",
-  "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/parties/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/",
+  "https://shotgun.live/fr/cities/nice",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]

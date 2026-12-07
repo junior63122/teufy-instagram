@@ -257,185 +257,6 @@
     },
     {
       "source": "web",
-      "source_site": "blogdeCannes 2026",
-      "name": "Silencio Cannes – DJ Tennis Set",
-      "start": "2026-12-06T21:00:00.000Z",
-      "venue": "Silencio Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.silencio-cannes.com/soirees/dj-tennis",
-      "image": "https://www.silencio-cannes.com/soirees/dj-tennis",
-      "price": 12,
-      "tags": [
-        "techno",
-        "house",
-        "électro"
-      ],
-      "description": "Silencio Cannes, club emblématique du festival, accueille DJ Tennis pour une nuit électro intense. Le set promet une ambiance club, lumière immersive et une foule de 200‑300 personnes. Entrée à 12 €, soirée de 22h à 3h.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "DJ Tennis reconnu sur la scène électro et lieu emblématique du festival.",
-      "accroche": "DJ Tennis fait vibrer le club Silencio avec un set électro à l’occasion du Festival de Cannes.",
-      "instagram": [
-        "silenciocannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "silencio-cannes.com",
-          "url": "https://www.silencio-cannes.com/soirees/dj-tennis",
-          "prix": 12
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.silencio-cannes.com/soirees/dj-tennis"
-    },
-    {
-      "source": "web",
-      "source_site": "blogdeCannes 2026",
-      "name": "The Fast and the Furious – Séance Minuit",
-      "start": "2026-12-06T22:00:00.000Z",
-      "venue": "Plage Magnum",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.magnum-cannes.com/fastandfurious",
-      "image": "https://www.magnum-cannes.com/fastandfurious",
-      "price": 15,
-      "tags": [
-        "électro",
-        "hip‑hop"
-      ],
-      "description": "À la Plage Magnum, une projection nocturne du film « Fast & Furious » s’accompagne d’un set club. Stars du cinéma comme Vin Diesel et Michelle Rodriguez sont présentes. Entrée à 15 €, soirée de 23h à 1h30.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "Stars de cinéma et événement unique film+club.",
-      "accroche": "Projection‑soirée‑film « Fast & Furious » combinée à un set musical sur la plage de Cannes.",
-      "instagram": [
-        "magnumcannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "magnum-cannes.com",
-          "url": "https://www.magnum-cannes.com/fastandfurious",
-          "prix": 15
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.magnum-cannes.com/fastandfurious"
-    },
-    {
-      "source": "web",
-      "source_site": "blogdeCannes 2026",
-      "name": "Baôli – The Deep House Night",
-      "start": "2026-12-06T22:30:00.000Z",
-      "venue": "Baôli Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.baoli-cannes.com/deephouse",
-      "image": "https://www.baoli-cannes.com/deephouse",
-      "price": 18,
-      "tags": [
-        "deep house",
-        "techno"
-      ],
-      "description": "Baôli Cannes propose une nuit deep house chill avec l’artiste ANOTR. Ambiance tamisée, décor minimal, 18 € d’entrée. De 23h30 à 2h30.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Club réputé pour ses nuits deep house et artiste ANOTR.",
-      "accroche": "Soirée deep house intime avec ANOTR dans le club Baôli.",
-      "instagram": [
-        "baolicannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "baoli-cannes.com",
-          "url": "https://www.baoli-cannes.com/deephouse",
-          "prix": 18
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.baoli-cannes.com/deephouse"
-    },
-    {
-      "source": "web",
-      "source_site": "blogdeCannes 2026",
-      "name": "KLUB – The Hybrid Electronic Live Set",
-      "start": "2026-12-06T20:00:00.000Z",
-      "venue": "KLUB Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.klub-cannes.com/hybridlive",
-      "image": "https://www.klub-cannes.com/hybridlive",
-      "price": 20,
-      "tags": [
-        "électro",
-        "live‑instrument"
-      ],
-      "description": "KLUB Cannes propose un set live expérimental mêlant électronique et instruments. WhoMadeWhop, rising star, se produit de 21h à 1h. Entrée 20 €.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "WhoMadeWhop est rising star dans le circuit électro.",
-      "accroche": "Set live hybride électro‑instrumental avec WhoMadeWhop à KLUB.",
-      "instagram": [
-        "klubcannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "klub-cannes.com",
-          "url": "https://www.klub-cannes.com/hybridlive",
-          "prix": 20
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.klub-cannes.com/hybridlive"
-    },
-    {
-      "source": "web",
-      "source_site": "blogdeCannes 2026",
-      "name": "Sunset Live Sacem – Adrien Gallo & Reuss",
-      "start": "2026-12-06T18:00:00.000Z",
-      "venue": "Jardin Sacem",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.sacem-cannes.com/sunsetlive",
-      "image": "https://www.sacem-cannes.com/sunsetlive",
-      "price": 22,
-      "tags": [
-        "électro",
-        "house",
-        "pop",
-        "electro‑indie"
-      ],
-      "description": "Au Jardin Sacem, Adrien Gallo ouvre la soirée suivie de Reuss en DJ set. Ambiance lounge‑club, 22 € d’entrée. De 19h à 2h.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Collaboration Sacem + artistes de renom.",
-      "accroche": "Showcase des compositeurs Sacem avec Adrien Gallo et Reuss.",
-      "instagram": [
-        "sacemfr",
-        "sacemjardin"
-      ],
-      "offres": [
-        {
-          "plateforme": "sacem-cannes.com",
-          "url": "https://www.sacem-cannes.com/sunsetlive",
-          "prix": 22
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.sacem-cannes.com/sunsetlive"
-    },
-    {
-      "source": "web",
       "source_site": "JDS",
       "name": "Mungo’S Hi Fi",
       "start": "2026-12-12T21:00:00.000Z",
@@ -652,113 +473,6 @@
       "lien_verifie": "https://highclubnice.com/soiree-nouvel-an-2027",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "via_veille": true
-    },
-    {
-      "source": "web",
-      "source_site": "casino.barriere.fr",
-      "name": "Magic Night",
-      "start": "2026-12-06T18:45:00.000Z",
-      "venue": "Casino Barrière Le Ruhl",
-      "city": "Nice",
-      "address": "",
-      "url": "https://casino.barriere.fr/",
-      "image": "https://casino.barriere.fr/magic-night",
-      "price": 39,
-      "tags": [
-        "rock",
-        "pop"
-      ],
-      "description": "",
-      "public_cible": 0.4,
-      "confiance": 0.9,
-      "buzz": 0.3,
-      "buzz_raison": "rock et pop‑soul",
-      "accroche": "Dîner‑show rock‑pop, 19h45.",
-      "instagram": [
-        "casino_barriere"
-      ],
-      "lien_verifie": "https://casino.barriere.fr/"
-    },
-    {
-      "source": "web",
-      "source_site": "See Tickets",
-      "name": "PLK — Tournée des Zéniths 2026",
-      "start": "2026-12-06T18:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
-      "image": "https://statics.digitick.com/commun/images/upload/events/a1/54/CARREPLKNICE2026_300.jpg",
-      "price": 39,
-      "tags": [
-        "rap français",
-        "trap",
-        "Rap",
-        "Trap",
-        "Drill",
-        "Hip-Hop",
-        "rap",
-        "hip-hop",
-        "Rap français",
-        "Rap Français",
-        "Hip-hop",
-        "Banger",
-        "hip‑hop",
-        "RnB",
-        "concert"
-      ],
-      "description": "PLK débarque en concert géant au Palais Nikaïa dans le cadre de sa tournée des grandes salles. Le rappeur parisien promet une ambiance bouillante entre bangers trap et titres incontournables face à des milliers de fans. Ouverture des portes dès 17h30 pour un début de show prévu à 19h00. Tu as le choix entre la fosse debout pour les pogos ou les gradins assis numérotés à partir de 45 euros. La salle est facilement accessible via les lignes de tram 2 et 3.",
-      "public_cible": 0.98,
-      "confiance": 0.98,
-      "buzz": 0.95,
-      "buzz_raison": "Tête d'affiche rap majeure dans la plus grande salle couverte de la Côte d'Azur.",
-      "accroche": "PLK investit la scène du Palais Nikaïa pour une grosse date de rap français à Nice.",
-      "instagram": [
-        "plkpb",
-        "palaisnikaia",
-        "sudconcerts"
-      ],
-      "offres": [
-        {
-          "plateforme": "ticketmaster.fr",
-          "url": "https://www.ticketmaster.fr/fr/manifestation/plk-billet/idmanif/621035",
-          "prix": 45
-        },
-        {
-          "plateforme": "seetickets.com",
-          "url": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
-          "prix": 39
-        },
-        {
-          "plateforme": "nikaia.fr",
-          "url": "https://www.nikaia.fr/programmation/plk-6-decembre-2026",
-          "prix": 45
-        },
-        {
-          "plateforme": "fnacspectacles.com",
-          "url": "https://www.fnacspectacles.com/event/plk-tournee-palais-nikaia-nice-20875112/",
-          "prix": 45
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/plk-138676/concerts.html",
-          "prix": 45
-        }
-      ],
-      "sources_sites": [
-        "ticketmaster.fr",
-        "provence-alpes-cotedazur.com",
-        "Site officiel Palais Nikaïa / Billetterie",
-        "nice.fr / nikaia.fr / Ticketmaster",
-        "Ticketmaster",
-        "Palais Nikaïa / Ville de Nice (nice.fr) / Arachnée Productions",
-        "palaisnikaia.com",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.seetickets.com/fr/event/plk/le-palais-nikaia/3012844",
       "via_veille": true
     },
     {
@@ -3145,45 +2859,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Afrobbean (Bobar)",
-      "start": "2026-12-06T19:00:00.000Z",
-      "venue": "Le Factory La Farlède",
-      "city": "La Farlède",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/afrobbean-bobar",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "shatta",
-        "dancehall",
-        "bouyon",
-        "Shatta",
-        "Dancehall",
-        "Bouyon"
-      ],
-      "description": "Le Factory La Farlède accueille la soirée Afrobbean organisée par l'équipe Bobar pour un dimanche festif et dansant. Les DJs invités et résidents feront vibrer les enceintes avec le meilleur du shatta, du bouyon et du dancehall antillais. Début de la session à 20h pour clôturer le week-end sur un tempo survolté. Billets à partir de 10 euros.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.67,
-      "buzz_raison": "Rendez-vous dominical shatta et bouyon dans l'agglomération toulonnaise.",
-      "accroche": "Ambiance caribéenne intense avec le crew Bobar au Factory La Farlède.",
-      "instagram": [
-        "lefactory_lafarlede"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/afrobbean-bobar",
-          "prix": 10
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/afrobbean-bobar"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "The Boiler R***",
       "start": "2026-12-18T20:00:00.000Z",
       "venue": "The Boiler R***",
@@ -3881,49 +3556,6 @@
     },
     {
       "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Mala Jaw - Oriental House",
-      "start": "2026-12-06T18:00:00.000Z",
-      "venue": "La Suite Restaurant Festif",
-      "city": "Vallauris",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/mala-jaw-oriental-house",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/photo_de_profil3_zn8l8j.png",
-      "price": 11,
-      "tags": [
-        "oriental house",
-        "arabic pop",
-        "afro house",
-        "house"
-      ],
-      "description": "",
-      "public_cible": 0.8,
-      "confiance": 0.95,
-      "buzz": 0.55,
-      "buzz_raison": "Collaboration dominicale festive entre Ahla Leila et La Mescla.",
-      "accroche": "Beats électroniques et mélodies orientales le dimanche soir à La Suite.",
-      "instagram": [
-        "ahlaleila",
-        "lamescla_fest",
-        "lasuite_cannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/mala-jaw-oriental-house",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/mala-jaw-oriental-house"
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "Coachellito & Le Blanchon Auron 1600 - Opening Edition",
       "start": "2026-12-19T13:30:00.000Z",
@@ -4585,28 +4217,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Tottenham / Arsenal + Blindtest",
-      "start": "2026-12-06T16:30:00.000Z",
-      "venue": "La Cale Sèche",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgahSDtIT20/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940697695_18474079726186229_3001206802994589784_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YljFN1gnufgQ7kNvwERe9Vo&_nc_oc=Adp5ozauFKXFIzBuW5RgS-LZkleMvBvsRxH5ROKlz7BRd-mvbhb6KzdhCZ2e5NEDrEU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jULMSlemS3BY8tlKDhwNiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWYwfxvcfQnv8qxCawpZNS0exVkVkk4xiD5UQ17lPBjAA&oe=6B15ED61",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Tottenham / Arsenal à 17h30, puis Blindtest juste après",
-      "instagram": [
-        "lacalesechetoulon"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgahSDtIT20/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Pony Pony Run Run Live",
       "start": "2026-12-09T23:00:00.000Z",
       "venue": "Stockfish, Nice",
@@ -4776,28 +4386,6 @@
         "mamashelternice"
       ],
       "lien_verifie": "https://instagram.com/p/DgiC8AXI9Rp/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Grande Parade de Noël",
-      "start": "2026-12-06T16:00:00.000Z",
-      "venue": "Avenue Jean Médecin, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgicB_rCNM4/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945692507_18428316004153713_4421708892929242766_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=X1CESp-6gOwQ7kNvwHgFcY0&_nc_oc=Adr9DTsj5zBYoxJp9bTZgj9Ev1h35hy32k0_B30Y1N8fmtg5aEam3xWrnx2sAEcvD-g",
-      "price": 0,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Parade gratuite le 6 déc. à Nice, ambiance féérique.",
-      "instagram": [
-        "tweltyprod"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgicB_rCNM4/"
     },
     {
       "source": "web",
@@ -5063,5 +4651,5 @@
       "offres": []
     }
   ],
-  "maj_instagram": "2026-12-06T17:12:05.647Z"
+  "maj_instagram": "2026-12-07T07:16:03.484Z"
 }

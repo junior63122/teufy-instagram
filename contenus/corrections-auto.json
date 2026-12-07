@@ -1,12 +1,4 @@
 {
  "_note": "Soirées écartées automatiquement par le contrôle des données (outils/controle-donnees.mjs) : jamais affichées ni publiées tant que l'erreur n'est pas corrigée à la source. Retirer une ligne pour remettre la soirée.",
- "soirees": [
-  {
-   "nom": "Concert PLK – Palais Nikaïa",
-   "nom_cle": "concertplkpalaisnikaia",
-   "nuit": "2026-12-06",
-   "raison": "Contrôle terrain du 02/12 : doublon de « PLK — Tournée des Zéniths 2026 » avec une heure fausse (20 h tirée d'un post Instagram tiers ; offices de tourisme : 19 h).",
-   "le": "2026-12-02"
-  }
- ]
+ "soirees": []
 }

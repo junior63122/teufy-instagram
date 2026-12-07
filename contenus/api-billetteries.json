@@ -1,22 +1,6 @@
 {
- "maj": "2026-12-06T20:09:15.796Z",
+ "maj": "2026-12-07T07:16:30.772Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Lillian Palmer en concert – A Swingin’ Noël",
-   "start": "2026-12-06T18:00:00.000Z",
-   "end": "2026-12-06T20:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud, 06100 Nice",
-   "url": "https://www.eventbrite.com/e/lillian-palmer-en-concert-a-swingin-noel-tickets-1998868741213",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192121706%2F2988009644804%2F1%2Foriginal.20260828-144445?auto=format%2Ccompress&q=75&sharp=10&s=ee3482db3f7e7e715bd041fb59134809",
-   "price": 22.51,
-   "tags": [],
-   "description": "Venez découvrir Lillian Palmer au QDP pour une soirée musicale placée sous le signe de l’élégance, de l’émotion et des grands standards US",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
@@ -341,7 +325,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 21
+   "evenements": 20
   },
   {
    "source": "ticketmaster-api",
