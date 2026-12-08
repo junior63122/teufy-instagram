@@ -929,7 +929,7 @@ function cibleAppui(cible) {
       if (!g) continue;
       // Version pré-remplie à la génération : remplacée par le calcul à l'heure du visiteur.
       g.querySelector('.rangee').replaceChildren(); g.querySelector('.voir-tout-soir')?.remove();
-      if (!liste.length) { g.hidden = true; continue; }
+      if (!liste.length) { g.hidden = true; const sp = g.querySelector('h3 span'); if (sp) sp.textContent = T.pasAnnoncee || 'Pas de soirée annoncée'; continue; }
       g.querySelector('h3 span').textContent = `${nom === 'live' ? T.live : (T.plusTard || T.ceSoir)} · ${nb(liste.length)}`;
       const rangee = g.querySelector('.rangee');
       for (const c of liste) {
@@ -1109,7 +1109,7 @@ function cibleAppui(cible) {
     } catch { /* facultatif */ }
     // Vue Favoris : les favoris des autres pages comptent aussi (23/11 : « 0 soirées » affiché à côté de favoris listés plus bas).
     const nbVus = visibles + (typeof horsPage !== 'undefined' ? horsPage.length : 0);
-    document.querySelectorAll('.nb-res').forEach((p) => { p.textContent = etat.q ? accordArabe((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
+    document.querySelectorAll('.nb-res').forEach((p) => { p.textContent = etat.q ? (!visibles ? '' : accordArabe((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles)) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
     document.querySelectorAll('.ouvrir-filtres .compte, .voir-n').forEach((b) => { b.textContent = cartes.length ? (b.classList.contains('voir-n') ? (T.voirN || '{n}').replace('{n}', visibles) : visibles) : ''; });
     majBoutons();
     trier();
@@ -1265,7 +1265,8 @@ function cibleAppui(cible) {
     // Les correspondances exactes d'abord (23/11/2026 : « Cannes » proposait d'abord des lieux de Cagnes-sur-Mer).
     const exacts = INDEX.filter((x) => mots.every((m) => x.q.includes(m)));
     const trouves = (exacts.length ? exacts : INDEX.filter((x) => mots.every((m) => contient(x.q, m)))).slice(0, 6);
-    if (!bloc) { bloc = document.createElement('div'); bloc.id = 'autres-res'; bloc.className = 'autres-res'; (document.getElementById('aucune') || document.querySelector('.liste'))?.before(bloc); }
+    if (!bloc) { bloc = document.createElement('div'); bloc.id = 'autres-res'; bloc.className = 'autres-res'; // 08/12/2026 (panel tour 5) : un seul message « aucune soirée », puis ce que Teufy propose à la place (dessous).
+      const aucune = document.getElementById('aucune'); if (aucune) aucune.after(bloc); else document.querySelector('.liste')?.before(bloc); }
     if (!bloc) return;
     bloc.hidden = !trouves.length;
     bloc.innerHTML = trouves.length ? `<p class="pied-titre">${visibles ? (T.aussi || 'Aussi sur Teufy') : (T.pasDeSoireeMais || 'Pas de soirée à venir, mais sur Teufy')}</p><div class="autres-liste">${trouves.map((x) => `<a class="autre" href="${RACINE}${PRE}${x.u}"><b>${nomIndex(x.n, langueCourte()).replace(/[<>&]/g, '')}</b><small>${descIndex(x.d, langueCourte()).replace(/[<>&]/g, '')}</small><span aria-hidden="true">→</span></a>`).join('')}</div>` : '';
@@ -1737,7 +1738,11 @@ function cibleAppui(cible) {
       // Panel tour 4 (08/12/2026) : fixé en bas, le bandeau recouvrait les filtres de style et « Organisé par ». Il est
       // maintenant posé dans la page, sous l'en-tête, avant le contenu : il ne recouvre plus rien (et rien ne le recouvre).
       const main = document.querySelector('main');
-      if (main) { b.classList.add('dans-page'); main.before(b); } else {
+      // Panel tour 5 : la place est réservée dès le premier affichage (.pl-place, classe « pl » posée dans l'en-tête) :
+      // le bandeau s'y glisse sans décaler la page.
+      const place = document.querySelector('.pl-place');
+      if (place) { document.documentElement.classList.add('pl'); b.classList.add('dans-page'); place.append(b); b.querySelector('button').addEventListener('click', () => { document.documentElement.classList.remove('pl'); }); }
+      else if (main) { b.classList.add('dans-page'); main.before(b); } else {
         // Page sans <main> (cas de secours) : fixé en bas, au-dessus des éléments fixés (onglets, barre Billets), comme avant.
         const placer = () => {
           let haut = innerHeight;
