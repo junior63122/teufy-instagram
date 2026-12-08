@@ -679,6 +679,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .code-promo .petit a{color:var(--creme);text-decoration:underline;text-underline-offset:3px} /* contraste suffisant sur fond sombre atténué */
 .article a.bouton{color:var(--nuit);align-self:flex-start}
 .article a.bouton:hover{color:var(--nuit)}
+.article a.bouton.contour,.article a.bouton.contour:hover{color:var(--creme)} /* 08/12 : bouton « Écrire sur Instagram » de /presse/ et /contact/ invisible (nuit sur nuit) */
 .actu-figure{align-self:center;width:100%;max-width:560px}
 .actu-figure.visuel{max-width:460px;box-shadow:0 30px 60px -30px #000}
 .reseaux{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
