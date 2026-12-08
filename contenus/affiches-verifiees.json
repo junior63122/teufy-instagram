@@ -10834,5 +10834,145 @@
    "miziki",
    "vilaine"
   ]
+ },
+ "v2|00195a539e1f": {
+  "ok": true,
+  "le": "2026-12-08T22:13:53.989Z",
+  "nom": "Char Bell",
+  "lu": {
+   "titre": "Char Bell",
+   "dates": [
+    "2026-12-11"
+   ],
+   "artistes": [
+    "Char Bell"
+   ],
+   "lieu": "CASINO DE BEAULIEU"
+  },
+  "commun": [
+   "char",
+   "bell"
+  ]
+ },
+ "v2|6f0cd1870dd0": {
+  "ok": false,
+  "le": "2026-12-08T22:13:57.337Z",
+  "nom": "Ben Carter (Neon Experience)",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [
+    "Le Dix-Huit"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|2642b8ca7af8": {
+  "ok": true,
+  "le": "2026-12-08T22:14:10.055Z",
+  "nom": "Roller Disco - Gratuit",
+  "lu": {
+   "titre": "ROLLER DISCO",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [],
+   "lieu": "FRIGO 16 ET GRANDE HALLE LE 109"
+  },
+  "commun": [
+   "roller",
+   "disco"
+  ]
+ },
+ "v2|a599efd251b7": {
+  "ok": true,
+  "le": "2026-12-08T22:14:29.267Z",
+  "nom": "NŌR - Nights Oriental Rhythms · Édition #2",
+  "lu": {
+   "titre": "NÖR NIGHTS · ORIENTAL · RHYTHMS",
+   "dates": [],
+   "artistes": [
+    "Maison ALEXIA",
+    "HOBI"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "nights",
+   "oriental",
+   "rhythms"
+  ]
+ },
+ "v2|7a761d1b002c": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-08T22:14:48.782Z",
+  "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": "JIMMY'S"
+  },
+  "commun": []
+ },
+ "og|https://shotgun.live/fr/events/didjok-house-tech-house-techno-2": "",
+ "v2|664e7054c48a": {
+  "ok": true,
+  "le": "2026-12-08T22:15:08.635Z",
+  "nom": "Shafro #3 - Afro, Shatta, Bouyon",
+  "lu": {
+   "titre": "SHAFRO TOULON",
+   "dates": [
+    "2026-12-20"
+   ],
+   "artistes": [
+    "SHAFRO",
+    "SHATTA",
+    "BOUYON",
+    "BÔBAR"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "shafro",
+   "shatta",
+   "bouyon"
+  ]
+ },
+ "og|https://shotgun.live/fr/events/x-mas-party-by-nightcore": "",
+ "v2|e89e23eb86df": {
+  "ok": true,
+  "le": "2026-12-08T22:15:34.475Z",
+  "nom": "Le nouvel an des Frenchy",
+  "lu": {
+   "titre": "Le nouvel an des Frenchy",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "ALLIANZ RIVIERA"
+  },
+  "commun": [
+   "nouvel",
+   "frenchy"
+  ]
+ },
+ "v2|fcc278a6e895": {
+  "ok": true,
+  "le": "2026-12-08T22:15:53.118Z",
+  "nom": "NEW YEAR'S EVE - La compil' Hits 90s 2000s",
+  "lu": {
+   "titre": "la compil",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "PALAIS DE LA MÉDITERRANÉE"
+  },
+  "commun": [
+   "compil"
+  ]
  }
 }

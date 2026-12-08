@@ -8,78 +8,25 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261211T190000Z
-DTEND:20261212T000000Z
-SUMMARY:BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-LOCATION:Le 109 - Frigo 16\, Nice
-DESCRIPTION:Brodinski et le Lariate Club fusionnent techno sombre et trap a
- u Frigo 16.\nFiche et billets : https://teufyparty.com/soiree/brodinski-to
- bhi-tm-et-friends-lariate-club-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/brodinski-tobhi-tm-et-friends-lariate-clu
- b-2026-12-11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:blackout-party-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261211T230000Z
-DTEND:20261212T040000Z
-SUMMARY:BLACKOUT PARTY
-LOCATION:Boka Club\, Toulon
-DESCRIPTION:Blackout Party : DJ SEVEN & DJ BL4KOS enflamment le Boka Club j
- usqu’à l’aube.\nFiche et billets : https://teufyparty.com/soiree/blac
- kout-party-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/blackout-party-2026-12-11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : BLACKOUT PARTY
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:kompa-raboday-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261212T230000Z
-DTEND:20261213T040000Z
-SUMMARY:Kompa Raboday
-LOCATION:BOKA CLUB\, Toulon
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/kompa-raboday-
- 2026-12-12/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/kompa-raboday-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Kompa Raboday
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ben-carter-le-dix-huit-neon-experience-2026-12-17@teufy
-DTSTAMP:20261208T211947Z
+UID:ben-carter-neon-experience-2026-12-17@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261217T193000Z
 DTEND:20261218T003000Z
-SUMMARY:Ben Carter @ Le Dix-Huit (Neon Experience)
+SUMMARY:Ben Carter (Neon Experience)
 LOCATION:Le Dix-Huit - Adresse d'Expériences\, Nice
 DESCRIPTION:Neon Experience invite Ben Carter au Dix-Huit pour un set afro 
  house et tech house percutant.\nFiche et billets : https://teufyparty.com/
- soiree/ben-carter-le-dix-huit-neon-experience-2026-12-17/\nVia Teufy @teuf
- y_official
-URL:https://teufyparty.com/soiree/ben-carter-le-dix-huit-neon-experience-20
- 26-12-17/
+ soiree/ben-carter-neon-experience-2026-12-17/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/ben-carter-neon-experience-2026-12-17/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Ben Carter @ Le Dix-Huit (Neon Experience)
+DESCRIPTION:Ce soir : Ben Carter (Neon Experience)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:more-than-dream-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T230000Z
 DTEND:20261219T040000Z
 SUMMARY:More Than Dream
@@ -96,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zona-de-perreo-frigo-16-nice-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T190000Z
 DTEND:20261220T000000Z
 SUMMARY:Zona De Perreo • Frigo 16 Nice
@@ -112,60 +59,8 @@ DESCRIPTION:Ce soir : Zona De Perreo • Frigo 16 Nice
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dj-set-karl-zen-k-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261219T193000Z
-DTEND:20261220T003000Z
-SUMMARY:Dj Set - Karl Zen K
-LOCATION:Mama Shelter Nice\, Nice
-DESCRIPTION:Set house élégant par Karl Zen K dans l'ambiance cosy du Mama
-  Shelter.\nFiche et billets : https://teufyparty.com/soiree/dj-set-karl-ze
- n-k-2026-12-19/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/dj-set-karl-zen-k-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Dj Set - Karl Zen K
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:la-sauvagerie-de-noel-2026-12-25@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261225T230000Z
-DTEND:20261226T040000Z
-SUMMARY:La Sauvagerie de Noël
-LOCATION:HONEY CLUB\, Antibes
-DESCRIPTION:La Sauvagerie de Noël le 25 déc au Honey Club d'Antibes : No
- ël sauvage\, beats house et DJ Badberone.\nFiche et billets : https://teu
- fyparty.com/soiree/la-sauvagerie-de-noel-2026-12-25/\nVia Teufy @teufy_off
- icial
-URL:https://teufyparty.com/soiree/la-sauvagerie-de-noel-2026-12-25/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : La Sauvagerie de Noël
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:x-mas-party-by-nightcore-2026-12-26@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261226T200000Z
-DTEND:20261227T010000Z
-SUMMARY:X-Mas Party by Nightcore
-LOCATION:L’Antre\, Nice
-DESCRIPTION:Nightcore Music fête Noël à L’Antre : hard techno\, hard g
- roove et hard bounce.\nFiche et billets : https://teufyparty.com/soiree/x-
- mas-party-by-nightcore-2026-12-26/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/x-mas-party-by-nightcore-2026-12-26/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : X-Mas Party by Nightcore
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:new-year-s-eve-bar-crawl-party-nice-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:New Year’s Eve Bar Crawl Party Nice

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T09:18:05.105Z",
+ "maj": "2026-12-08T22:13:39.730Z",
  "evenements": [],
  "sites": {
   "https://www.jimmyz.com": {
@@ -10,13 +10,13 @@
    "lieu": "La Môme Monte‑Carlo",
    "erreur": "fetch failed"
   },
+  "https://www.bluegin.mc": {
+   "lieu": "Blue Gin",
+   "erreur": "fetch failed"
+  },
   "https://www.bar-des-amis.fr": {
    "lieu": "Le Bar des Amis",
    "erreur": "fetch failed"
-  },
-  "https://www.hermitagehotel.com/gustave": {
-   "lieu": "Gustave",
-   "erreur": "HTTP 404"
   },
   "https://www.sunset-beausoleil.com": {
    "lieu": "Le Sunset",
@@ -30,16 +30,13 @@
    "lieu": "Bar Le 8",
    "erreur": "fetch failed"
   },
+  "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
+   "lieu": "Gustave",
+   "pages": 2,
+   "soirees": 0
+  },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
-   "erreur": "fetch failed"
-  },
-  "https://www.buddhabar.com/monaco": {
-   "lieu": "Buddha‑Bar Monte‑Carlo",
-   "erreur": "HTTP 404"
-  },
-  "https://www.bluegin.mc": {
-   "lieu": "Blue Gin",
    "erreur": "fetch failed"
   },
   "https://www.nikkibeach.com/monaco": {
@@ -64,6 +61,10 @@
    "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
+  },
+  "https://www.buddhabar.com/monaco": {
+   "lieu": "Buddha‑Bar Monte‑Carlo",
+   "erreur": "HTTP 404"
   },
   "https://www.hoteldeparis.com/bar-americain": {
    "lieu": "Bar Américain (Hôtel de Paris)",

@@ -4,10 +4,10 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ipn-new-year-s-eve-2026-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
-SUMMARY:IPN : New Year’s Eve 2026
+SUMMARY:IPN : New Year’s Eve 2026
 LOCATION:23 Cours Sextius\, 13100 Aix‑en‑Provence\, Aix‑en‑Provence
 DESCRIPTION:Sept heures de Hip‑Hop et RnB pour fêter le passage à 2027 
  dans le club IPN.\nBillets : https://shotgun.live/en/events/ipn-new-year-s
@@ -16,12 +16,12 @@ URL:https://shotgun.live/en/events/ipn-new-year-s-eve-2026
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : IPN : New Year’s Eve 2026
+DESCRIPTION:Demain : IPN : New Year’s Eve 2026
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : IPN : New Year’s Eve 2026
+DESCRIPTION:Dans 2 h : IPN : New Year’s Eve 2026
 END:VALARM
 END:VEVENT
 END:VCALENDAR

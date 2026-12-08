@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:la-spicy-100-shatta-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:LA SPICY — 100% SHATTA
@@ -25,42 +25,8 @@ DESCRIPTION:Ce soir : LA SPICY — 100% SHATTA
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:honey-club-x-shafro-france-tour-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261211T230000Z
-DTEND:20261212T040000Z
-SUMMARY:Honey Club X Shafro - France Tour
-LOCATION:Honey Club\, Juan-les-Pins
-DESCRIPTION:L'étape officielle du Shafro France Tour pose ses valises à J
- uan-les-Pins.\nFiche et billets : https://teufyparty.com/soiree/honey-club
- -x-shafro-france-tour-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/honey-club-x-shafro-france-tour-2026-12-1
- 1/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Honey Club X Shafro - France Tour
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mungo-s-hi-fi-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261212T210000Z
-DTEND:20261213T020000Z
-SUMMARY:Mungo’s Hi Fi
-LOCATION:Le 109\, Nice
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/mungo-s-hi-fi-
- 2026-12-12/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/mungo-s-hi-fi-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Mungo’s Hi Fi
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:kompa-raboday-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Kompa Raboday
@@ -75,38 +41,20 @@ DESCRIPTION:Ce soir : Kompa Raboday
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:zona-de-perreo-frigo-16-nice-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
-DTSTART:20261219T190000Z
-DTEND:20261220T000000Z
-SUMMARY:Zona De Perreo • Frigo 16 Nice
-LOCATION:Frigo 16\, Nice
-DESCRIPTION:Le temple du perreo et du dembow réinvestit le Frigo 16 avec L
- atin Addict.\nFiche et billets : https://teufyparty.com/soiree/zona-de-per
- reo-frigo-16-nice-2026-12-19/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/zona-de-perreo-frigo-16-nice-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Zona De Perreo • Frigo 16 Nice
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:shafro-toulon-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261208T211947Z
+UID:shafro-3-afro-shatta-bouyon-2026-12-20@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
-SUMMARY:Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
+SUMMARY:Shafro #3 - Afro\, Shatta\, Bouyon
 LOCATION:Le Factory La Farlède\, La Farlède
 DESCRIPTION:Dernière teuf shatta et bouyon avant Noël avec le crew SHAFRO
-  au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-toul
- on-3-afro-shatta-bouyon-2026-12-20/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/shafro-toulon-3-afro-shatta-bouyon-2026-1
- 2-20/
+  au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-3-af
+ ro-shatta-bouyon-2026-12-20/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/shafro-3-afro-shatta-bouyon-2026-12-20/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
+DESCRIPTION:Ce soir : Shafro #3 - Afro\, Shatta\, Bouyon
 END:VALARM
 END:VEVENT
 END:VCALENDAR

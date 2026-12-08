@@ -1,5 +1,5 @@
 {
- "le": "2026-12-08T21:12:12.802Z",
+ "le": "2026-12-08T22:12:27.503Z",
  "total": 67,
  "sans_image": [
   {
@@ -39,6 +39,15 @@
    "url": "https://shotgun.live/fr/events/ben-carter"
   },
   {
+   "id": "dj-revoltek-before-party-2026-12-12",
+   "nom": "DJ RÉVOLTEK – Before Party",
+   "jour": "2026-12-12",
+   "lieu": "L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://www.instagram.com/reel/DgXoZdgKq5F/"
+  },
+  {
    "id": "mungo-s-hi-fi-2026-12-12",
    "nom": "Mungo’s Hi Fi",
    "jour": "2026-12-12",
@@ -46,6 +55,15 @@
    "ville": "Nice",
    "instagram": "le109_officiel",
    "url": "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086"
+  },
+  {
+   "id": "dj-k-net-after-berlin-techno-2026-12-13",
+   "nom": "DJ K‑NET (after) – Berlin Techno",
+   "jour": "2026-12-13",
+   "lieu": "L’Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://www.instagram.com/reel/DgYM00mxSB4/"
   },
   {
    "id": "thursday-live-sessions-dirty-deep-2026-12-17",
@@ -57,8 +75,8 @@
    "url": "https://www.grimaldiforum.com/fr/agenda-manifestations-monaco/thursday-live-sessions-dirty-deep"
   },
   {
-   "id": "ben-carter-le-dix-huit-neon-experience-2026-12-17",
-   "nom": "Ben Carter @ Le Dix-Huit (Neon Experience)",
+   "id": "ben-carter-neon-experience-2026-12-17",
+   "nom": "Ben Carter (Neon Experience)",
    "jour": "2026-12-17",
    "lieu": "Le Dix-Huit - Adresse d'Expériences",
    "ville": "Nice",
@@ -120,13 +138,22 @@
    "url": "https://www.instagram.com/reel/DgYOCWCxlCh/"
   },
   {
+   "id": "x-mas-party-by-nightcore-2026-12-26",
+   "nom": "X-Mas Party by Nightcore",
+   "jour": "2026-12-26",
+   "lieu": "L’Antre",
+   "ville": "Nice",
+   "instagram": "nightcore_musicoff",
+   "url": "https://shotgun.live/fr/events/x-mas-party-by-nightcore"
+  },
+  {
    "id": "mansory-muzik-2026-12-27",
    "nom": "MANSORY MUZIK",
    "jour": "2026-12-27",
    "lieu": "L’Antre",
    "ville": "Nice",
    "instagram": "lantretechno",
-   "url": "https://www.instagram.com/reel/DgYUQmoxqAB/"
+   "url": "https://shotgun.fr/lantre"
   },
   {
    "id": "nouvel-an-ininterrompu-2026-12-31",

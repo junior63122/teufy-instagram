@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:gare-croisette-week-of-parties-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T170000Z
 DTEND:20261210T220000Z
 SUMMARY:Gare Croisette – Week of Parties
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pony-pony-run-run-alastair-lane-en-concert-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T190000Z
 DTEND:20261211T000000Z
 SUMMARY:PONY PONY RUN RUN / ALASTAIR LANE en concert
@@ -46,15 +46,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:l-antre-hard-techno-rave-je-dis-techno-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T200000Z
 DTEND:20261211T010000Z
 SUMMARY:L’Antre – Hard Techno / Rave – Je-Dis-Techno
 LOCATION:L’Antre – 22 bis rue Benoît Bunico\, Nice
 DESCRIPTION:Hard techno et rave enflammées avec Je‑Dis‑Techno\, le bef
- ore qui met le feu dès 21 h !\nFiche et billets : https://teufyparty.
- com/soiree/l-antre-hard-techno-rave-je-dis-techno-2026-12-10/\nVia Teufy @
- teufy_official
+ ore dès 21 h !\nFiche et billets : https://teufyparty.com/soiree/l-an
+ tre-hard-techno-rave-je-dis-techno-2026-12-10/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/l-antre-hard-techno-rave-je-dis-techno-20
  26-12-10/
 BEGIN:VALARM
@@ -65,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:les-copains-d-abord-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:Les Copains d'Abord
@@ -82,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-spicy-100-shatta-2026-12-10@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:LA SPICY — 100% SHATTA
@@ -99,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T190000Z
 DTEND:20261212T000000Z
 SUMMARY:BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
@@ -118,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:riviera-bar-crawl-nice-s-social-club-for-global-travelers-et-2026-12-11
  @teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T200000Z
 DTEND:20261212T010000Z
 SUMMARY:Riviera Bar Crawl Nice’s Social Club for Global Travelers & Party
@@ -138,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:l-antre-progressive-psytrance-shai-hulud-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T200000Z
 DTEND:20261212T010000Z
 SUMMARY:L’Antre – Progressive Psytrance – SHAÏ HULUD
@@ -156,27 +155,25 @@ DESCRIPTION:Ce soir : L’Antre – Progressive Psytrance – SHAÏ HULUD
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nice-char-bell-11-december-casino-de-beaulieu-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+UID:char-bell-2026-12-11@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T200000Z
 DTEND:20261212T010000Z
-SUMMARY:Nice | Char Bell | 11 December @ Casino De Beaulieu
+SUMMARY:Char Bell
 LOCATION:Casino de Beaulieu\, Beaulieu-sur-Mer
 DESCRIPTION:L'Arabic House Night avec Char Bell dans le cadre magique du Ca
- sino de Beaulieu.\nFiche et billets : https://teufyparty.com/soiree/nice-c
- har-bell-11-december-casino-de-beaulieu-2026-12-11/\nVia Teufy @teufy_offi
- cial
-URL:https://teufyparty.com/soiree/nice-char-bell-11-december-casino-de-beau
- lieu-2026-12-11/
+ sino de Beaulieu.\nFiche et billets : https://teufyparty.com/soiree/char-b
+ ell-2026-12-11/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/char-bell-2026-12-11/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Nice | Char Bell | 11 December @ Casino De Beaulieu
+DESCRIPTION:Ce soir : Char Bell
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soiree-etudiante-fac-de-medecine-high-club-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T220000Z
 DTEND:20261212T030000Z
 SUMMARY:Soirée étudiante Fac de Médecine – High club
@@ -195,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:honey-club-x-shafro-france-tour-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:Honey Club X Shafro - France Tour
@@ -213,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:blackout-party-2026-12-11@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:BLACKOUT PARTY
@@ -230,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soirees-dj-du-village-de-noel-de-bandol-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T170000Z
 DTEND:20261212T220000Z
 SUMMARY:Soirées DJ du Village de Noël de Bandol
@@ -249,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soiree-annees-80-frejus-remonte-le-temps-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T170000Z
 DTEND:20261212T220000Z
 SUMMARY:Soirée Années 80 : Fréjus remonte le temps !
@@ -269,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:roots-reggae-vibes-marcus-davidson-et-wax-digga-au-quartier-2026-12-12@
  teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T190000Z
 DTEND:20261213T000000Z
 SUMMARY:ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du P
@@ -289,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soiree-cannes-series-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T190000Z
 DTEND:20261213T000000Z
 SUMMARY:Soirée Cannes‑Series
@@ -306,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiwayo-et-betsy-rose-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T193000Z
 DTEND:20261213T003000Z
 SUMMARY:Tiwayo et Betsy Rose
@@ -323,7 +320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ben-carter-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T193000Z
 DTEND:20261213T003000Z
 SUMMARY:Ben Carter
@@ -340,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-revoltek-before-party-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T200000Z
 DTEND:20261213T010000Z
 SUMMARY:DJ RÉVOLTEK – Before Party
@@ -357,7 +354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mungo-s-hi-fi-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T210000Z
 DTEND:20261213T020000Z
 SUMMARY:Mungo’s Hi Fi
@@ -373,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-tocardise-edition-hard-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:La Tocardise – édition Hard
@@ -390,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:showcase-5-luzula-venin-carmin-code-150-harfaang-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang
@@ -410,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:switch-to-vido-odyze-b2b-nz-furious-tao-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T223000Z
 DTEND:20261213T033000Z
 SUMMARY:Switch To Vido - Odyze B2b Nzø - Furious - Tao
@@ -428,7 +425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:take-control-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Take Control
@@ -445,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kompa-raboday-2026-12-12@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Kompa Raboday
@@ -461,7 +458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-k-net-after-berlin-techno-2026-12-13@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261213T040000Z
 DTEND:20261213T090000Z
 SUMMARY:DJ K‑NET (after) – Berlin Techno
@@ -478,7 +475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thursday-live-sessions-dirty-deep-2026-12-17@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261217T173000Z
 DTEND:20261217T223000Z
 SUMMARY:Thursday Live Sessions - DIRTY DEEP
@@ -495,27 +492,25 @@ DESCRIPTION:Ce soir : Thursday Live Sessions - DIRTY DEEP
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ben-carter-le-dix-huit-neon-experience-2026-12-17@teufy
-DTSTAMP:20261208T211947Z
+UID:ben-carter-neon-experience-2026-12-17@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261217T193000Z
 DTEND:20261218T003000Z
-SUMMARY:Ben Carter @ Le Dix-Huit (Neon Experience)
+SUMMARY:Ben Carter (Neon Experience)
 LOCATION:Le Dix-Huit - Adresse d'Expériences\, Nice
 DESCRIPTION:Neon Experience invite Ben Carter au Dix-Huit pour un set afro 
  house et tech house percutant.\nFiche et billets : https://teufyparty.com/
- soiree/ben-carter-le-dix-huit-neon-experience-2026-12-17/\nVia Teufy @teuf
- y_official
-URL:https://teufyparty.com/soiree/ben-carter-le-dix-huit-neon-experience-20
- 26-12-17/
+ soiree/ben-carter-neon-experience-2026-12-17/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/ben-carter-neon-experience-2026-12-17/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Ben Carter @ Le Dix-Huit (Neon Experience)
+DESCRIPTION:Ce soir : Ben Carter (Neon Experience)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:high-winter-students-2026-12-17@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261217T230000Z
 DTEND:20261218T040000Z
 SUMMARY:HIGH WINTER STUDENTS
@@ -530,28 +525,28 @@ DESCRIPTION:Ce soir : HIGH WINTER STUDENTS
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:roller-disco-gratuit-frigo-16-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+UID:roller-disco-gratuit-2026-12-18@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T170000Z
 DTEND:20261218T220000Z
-SUMMARY:Roller Disco - Gratuit @ Frigo 16
+SUMMARY:Roller Disco - Gratuit
 LOCATION:Frigo 16\, Nice
 DESCRIPTION:Patins\, boules à facettes et son disco gratuit au Frigo 16.\n
- Fiche et billets : https://teufyparty.com/soiree/roller-disco-gratuit-frig
- o-16-2026-12-18/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/roller-disco-gratuit-frigo-16-2026-12-18/
+ Fiche et billets : https://teufyparty.com/soiree/roller-disco-gratuit-2026
+ -12-18/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/roller-disco-gratuit-2026-12-18/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Roller Disco - Gratuit @ Frigo 16
+DESCRIPTION:Ce soir : Roller Disco - Gratuit
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nor-nights-oriental-rhythms-edition-2-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T183000Z
 DTEND:20261218T233000Z
-SUMMARY:NŌR - Nights Oriental Rhythms | Édition #2
+SUMMARY:NŌR - Nights Oriental Rhythms · Édition #2
 LOCATION:So Blue Hôtel Restaurant\, Antibes
 DESCRIPTION:Percussions live\, tapas et clubbing afro-oriental pour la 2e 
  édition de NŌR à Antibes.\nFiche et billets : https://teufyparty.com/so
@@ -562,12 +557,12 @@ URL:https://teufyparty.com/soiree/nor-nights-oriental-rhythms-edition-2-202
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : NŌR - Nights Oriental Rhythms | Édition #2
+DESCRIPTION:Ce soir : NŌR - Nights Oriental Rhythms · Édition #2
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fat-cat-live-le-retour-du-groove-au-quartier-du-poulpe-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
 SUMMARY:FAT CAT LIVE – Le retour du groove au Quartier du Poulpe
@@ -586,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:le-mome-et-adame-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
 SUMMARY:LE MOME & ADAME
@@ -604,11 +599,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18@te
  ufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T210000Z
 DTEND:20261219T020000Z
-SUMMARY:Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaber
- g)
+SUMMARY:Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)
 LOCATION:Jimmy'z Monte‑Carlo\, Monaco
 DESCRIPTION:DJ Karl Hannaberg sur scène à Jimmy'z Monte‑Carlo.\nFiche e
  t billets : https://teufyparty.com/soiree/jimmy-z-monte-carlo-friday-night
@@ -618,13 +612,13 @@ URL:https://teufyparty.com/soiree/jimmy-z-monte-carlo-friday-night-dj-set-d
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ K
- arl Hannaberg)
+DESCRIPTION:Ce soir : Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Kar
+ l Hannaberg)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:more-than-dream-2026-12-18@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261218T230000Z
 DTEND:20261219T040000Z
 SUMMARY:More Than Dream
@@ -641,7 +635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:didj-k-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T040000Z
 DTEND:20261219T090000Z
 SUMMARY:DÏDJØK
@@ -658,7 +652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coachellito-et-le-blanchon-auron-1600-opening-edition-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T133000Z
 DTEND:20261219T183000Z
 SUMMARY:Coachellito & Le Blanchon Auron 1600 - Opening Edition
@@ -678,7 +672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:damn-peach-x-cafe-toulonnais-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T180000Z
 DTEND:20261219T230000Z
 SUMMARY:Damn Peach X Café Toulonnais
@@ -694,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zona-de-perreo-frigo-16-nice-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T190000Z
 DTEND:20261220T000000Z
 SUMMARY:Zona De Perreo • Frigo 16 Nice
@@ -711,7 +705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-set-karl-zen-k-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T193000Z
 DTEND:20261220T003000Z
 SUMMARY:Dj Set - Karl Zen K
@@ -728,7 +722,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:les-bonnes-franquettes-christmas-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T193000Z
 DTEND:20261220T003000Z
 SUMMARY:Les Bonnes Franquettes - Christmas
@@ -746,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wado-x-l-antre-2-2026-12-19@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261219T210000Z
 DTEND:20261220T020000Z
 SUMMARY:Wado X L'Antre 2
@@ -763,7 +757,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-k-net-after-2026-12-20@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261220T040000Z
 DTEND:20261220T090000Z
 SUMMARY:DJ K‑NET (after)
@@ -779,26 +773,25 @@ DESCRIPTION:Ce soir : DJ K‑NET (after)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:shafro-toulon-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261208T211947Z
+UID:shafro-3-afro-shatta-bouyon-2026-12-20@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
-SUMMARY:Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
+SUMMARY:Shafro #3 - Afro\, Shatta\, Bouyon
 LOCATION:Le Factory La Farlède\, La Farlède
 DESCRIPTION:Dernière teuf shatta et bouyon avant Noël avec le crew SHAFRO
-  au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-toul
- on-3-afro-shatta-bouyon-2026-12-20/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/shafro-toulon-3-afro-shatta-bouyon-2026-1
- 2-20/
+  au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-3-af
+ ro-shatta-bouyon-2026-12-20/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/shafro-3-afro-shatta-bouyon-2026-12-20/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
+DESCRIPTION:Ce soir : Shafro #3 - Afro\, Shatta\, Bouyon
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:santa-s-house-party-sud-spicious-x-glass-club-2026-12-21@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261221T220000Z
 DTEND:20261222T030000Z
 SUMMARY:Santa's House Party — Sud'Spicious X Glass Club
@@ -817,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-sauvagerie-de-noel-2026-12-25@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261225T230000Z
 DTEND:20261226T040000Z
 SUMMARY:La Sauvagerie de Noël
@@ -835,7 +828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-set-nico-pac-2026-12-26@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261226T193000Z
 DTEND:20261227T003000Z
 SUMMARY:Dj Set - Nico Pac
@@ -852,7 +845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:x-mas-party-by-nightcore-2026-12-26@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261226T200000Z
 DTEND:20261227T010000Z
 SUMMARY:X-Mas Party by Nightcore
@@ -869,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mansory-muzik-2026-12-27@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261227T040000Z
 DTEND:20261227T090000Z
 SUMMARY:MANSORY MUZIK
@@ -886,7 +879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nouvel-an-ininterrompu-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T170000Z
 DTEND:20261231T220000Z
 SUMMARY:Nouvel An ininterrompu
@@ -903,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nouvel-an-2027-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Nouvel An 2027
@@ -919,7 +912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reveillon-du-nouvel-an-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T170000Z
 DTEND:20261231T220000Z
 SUMMARY:Réveillon du Nouvel An
@@ -936,7 +929,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:la-grande-nuit-de-la-saint-sylvestre-sur-le-port-de-saint-tr-2026-12-31
  @teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T173000Z
 DTEND:20261231T223000Z
 SUMMARY:La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez
@@ -956,7 +949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
 SUMMARY:Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
@@ -976,7 +969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:le-reveillon-du-bar-ephemere-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
 SUMMARY:Le Réveillon du Bar Éphémère
@@ -992,72 +985,62 @@ DESCRIPTION:Ce soir : Le Réveillon du Bar Éphémère
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:le-nouvel-an-des-frenchy-salons-vip-stade-allianz-riviera-2026-12-31@te
- ufy
-DTSTAMP:20261208T211947Z
+UID:le-nouvel-an-des-frenchy-2026-12-31@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T183000Z
 DTEND:20261231T233000Z
-SUMMARY:Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera
+SUMMARY:Le nouvel an des Frenchy
 LOCATION:Salons VIP Est – Stade Allianz Riviera\, Nice
 DESCRIPTION:Célèbre le réveillon du 31 décembre dans les salons VIP de 
  l'Allianz Riviera.\nFiche et billets : https://teufyparty.com/soiree/le-no
- uvel-an-des-frenchy-salons-vip-stade-allianz-riviera-2026-12-31/\nVia Teuf
- y @teufy_official
-URL:https://teufyparty.com/soiree/le-nouvel-an-des-frenchy-salons-vip-stade
- -allianz-riviera-2026-12-31/
+ uvel-an-des-frenchy-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/le-nouvel-an-des-frenchy-2026-12-31/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Le nouvel an des Frenchy @ Salons VIP Stade Allianz R
- iviera
+DESCRIPTION:Ce soir : Le nouvel an des Frenchy
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:new-year-s-eve-la-compil-hits-90s-2000s-palais-de-la-mediter-2026-12-31
- @teufy
-DTSTAMP:20261208T211947Z
+UID:new-year-s-eve-la-compil-hits-90s-2000s-2026-12-31@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
-SUMMARY:NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerr
- anée
+SUMMARY:NEW YEAR'S EVE - La compil' Hits 90s 2000s
 LOCATION:Hyatt Regency Palais de la Méditerranée\, Nice
 DESCRIPTION:Réveillon masqué et rétro au cœur d'un palace de la Promena
  de des Anglais.\nFiche et billets : https://teufyparty.com/soiree/new-year
- -s-eve-la-compil-hits-90s-2000s-palais-de-la-mediter-2026-12-31/\nVia Teuf
- y @teufy_official
-URL:https://teufyparty.com/soiree/new-year-s-eve-la-compil-hits-90s-2000s-p
- alais-de-la-mediter-2026-12-31/
+ -s-eve-la-compil-hits-90s-2000s-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/new-year-s-eve-la-compil-hits-90s-2000s-2
+ 026-12-31/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais d
- e la Méditerranée
+DESCRIPTION:Ce soir : NEW YEAR'S EVE - La compil' Hits 90s 2000s
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:new-year-s-eve-prohibition-edition-casino-de-beaulieu-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+UID:new-year-s-eve-prohibition-edition-2026-12-31@teufy
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
-SUMMARY:New Year's Eve : Prohibition Edition @ Casino de Beaulieu
+SUMMARY:New Year's Eve : Prohibition Edition
 LOCATION:Casino de Beaulieu\, Beaulieu-sur-Mer
 DESCRIPTION:Réveillon thème Années Folles et Prohibition face à la mer 
  au Casino de Beaulieu.\nFiche et billets : https://teufyparty.com/soiree/n
- ew-year-s-eve-prohibition-edition-casino-de-beaulieu-2026-12-31/\nVia Teuf
- y @teufy_official
-URL:https://teufyparty.com/soiree/new-year-s-eve-prohibition-edition-casino
- -de-beaulieu-2026-12-31/
+ ew-year-s-eve-prohibition-edition-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/new-year-s-eve-prohibition-edition-2026-1
+ 2-31/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : New Year's Eve : Prohibition Edition @ Casino de Beau
- lieu
+DESCRIPTION:Ce soir : New Year's Eve : Prohibition Edition
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nouvel-an-saint-sylvestre-au-zelli-s-club-arev-saint-tropez-2026-12-31@
  teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
 SUMMARY:Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez
@@ -1077,7 +1060,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-bar-crawl-party-nice-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:New Year’s Eve Bar Crawl Party Nice
@@ -1095,7 +1078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nice-new-year-s-eve-2026-2027-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:Nice New Year's Eve 2026-2027
@@ -1111,7 +1094,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T210000Z
 DTEND:20270101T020000Z
 SUMMARY:Cerrone X Jimmy'Z MC - New Year's Eve
@@ -1130,7 +1113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T210000Z
 DTEND:20270101T020000Z
 SUMMARY:Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli
@@ -1150,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-fast-pass-high-club-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:NEW YEAR FAST PASS HIGH CLUB
@@ -1166,7 +1149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nouvel-an-je-dis-techno-after-2026-12-31@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Nouvel An : Je Dis Techno + After
@@ -1184,7 +1167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fete-de-la-saint-sylvestre-drone-show-et-nuit-du-nouvel-an-s-2026-12-31
  @teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20261231T223000Z
 DTEND:20270101T033000Z
 SUMMARY:Fête de la Saint-Sylvestre : Drone Show & Nuit du Nouvel An sur la
@@ -1205,7 +1188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rfm-party-80-les-20-ans-2027-01-07@teufy
-DTSTAMP:20261208T211947Z
+DTSTAMP:20261208T222009Z
 DTSTART:20270107T190000Z
 DTEND:20270108T000000Z
 SUMMARY:RFM PARTY 80 - LES 20 ANS !
