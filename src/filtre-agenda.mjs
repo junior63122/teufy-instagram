@@ -230,7 +230,73 @@ export function titreVerifie(nom) {
 }
 
 /** Texte affiché d'une soirée (description ou accroche) : urgence, promesses, prix faux et fautes retirés. */
-export function texteVerifie(s, e) { return corrigerFautes(sansPrixNiPromesseFausse(sansUrgence(s), e)).replace(/\s{2,}/g, ' ').trim(); }
+export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(s), e))).replace(/\s{2,}/g, ' ').trim(); }
+
+// --- Tour 5 du panel (08/12/2026) ---------------------------------------------------------------------------------------
+// Titres bruts des billetteries (« Urban Nation | Hip Hop Music - Stann 09.12 », « Nice | Char Bell | 11 December @ Casino De
+// Beaulieu », « Roller Disco - Gratuit @ Frigo 16 ») : le lieu, la ville et la date sont déjà affichés à part sur la fiche.
+const MOIS_TITRE = 'janvier|fevrier|février|mars|avril|mai|juin|juillet|aout|août|septembre|octobre|novembre|decembre|décembre|january|february|march|april|may|june|july|august|september|october|november|december|janv|fevr|févr|dec|déc';
+const DATE_SEULE = new RegExp(`^(?:(?:lun|mar|mer|jeu|ven|sam|dim)\\w*\\.?\\s+|(?:mon|tue|wed|thu|fri|sat|sun)\\w*\\.?\\s+)?(?:\\d{1,2}(?:er|st|nd|rd|th)?\\s+(?:${MOIS_TITRE})\\.?(?:\\s+\\d{4})?|(?:${MOIS_TITRE})\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s+\\d{4})?|\\d{1,2}[./]\\d{1,2}(?:[./]\\d{2,4})?)$`, 'i');
+const VILLES_TITRE = /^(?:nice|cannes|antibes|juan.les.pins|monaco|monte.carlo|menton|toulon|hy[eè]res|fr[ée]jus|saint.rapha[eë]l|saint.tropez|cagnes(?:.sur.mer)?|grasse|mougins|beaulieu(?:.sur.mer)?|villefranche(?:.sur.mer)?|mandelieu(?:.la.napoule)?|valbonne|sophia.antipolis|bandol|sanary|la seyne(?:.sur.mer)?|draguignan|aix(?:.en.provence)?|marseille|paris|lyon|nantes|lille|bordeaux|toulouse|montpellier|c[ôo]te d.azur|french riviera|riviera|var)$/i;
+/** Titre sans les morceaux bruts des billetteries (« | » et « @ ») : lieu, ville et date retirés, le reste gardé dans l'ordre. */
+export function titrePropre(e) {
+  const n = String(e?.name || '').replace(/\s+/g, ' ').trim();
+  if (!/[|@]/.test(n)) return n;
+  const motsDe = (x) => sansAccent(x).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !/^(les|the|club|bar|des|chez)$/.test(w));
+  const lieu = new Set(motsDe(`${e.venue || ''} ${e.city || ''}`));
+  const villeSeule = (x) => VILLES_TITRE.test(sansAccent(x).trim()) || (e.city && sansAccent(x).trim() === sansAccent(e.city).trim());
+  // « @ Lieu » : le lieu (ou la ville) est affiché à part ; un autre nom après « @ » reste, sans l'arobase.
+  let t = n.replace(/\s*@\s*([^|()@#,]+?)(?=\s*(?:$|[|()#,])|\s+[-–—]\s)/g, (m, x) => {
+    const w = motsDe(x);
+    return villeSeule(x) || (w.length && w.every((y) => lieu.has(y))) || (w.length && w.filter((y) => lieu.has(y)).length >= Math.ceil(w.length / 2)) ? '' : ` · ${x.trim()}`;
+  });
+  // Morceaux séparés par « | » : ville seule et date seule retirés ; date en fin de morceau (« Student Party 10.12 ») retirée.
+  const jour = (() => { const x = Date.parse(e.start); if (!x) return null; const [, m, d] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(x - 6 * 3600e3)).split('-').map(Number); const [, m2, d2] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(x)).split('-').map(Number); return [[d, m], [d2, m2]]; })();
+  const memeJour = (j, mo) => !jour || jour.some(([d, m]) => d === +j && m === +mo);
+  const morceaux = t.split(/\s*\|\s*/).map((x) => x.trim().replace(/\s+(\d{1,2})[./](\d{1,2})(?:[./]\d{2,4})?$/, (m, j, mo) => (memeJour(j, mo) ? '' : m)).trim())
+    .filter((x) => x && !DATE_SEULE.test(x) && !villeSeule(x));
+  t = morceaux.join(' · ').replace(/\s*·\s*·\s*/g, ' · ').replace(/^[\s·\-–—]+|[\s·\-–—]+$/g, '').replace(/\s{2,}/g, ' ').trim();
+  return t.length >= 3 ? t : n;
+}
+
+// Phrases creuses (« le before qui met le feu », « du tech-house qui fait vibrer la piste », « Deux DJs techno (non nommés) ») :
+// la tournure est retirée ; une phrase qui n'existe que pour elle part.
+const PROPOSITION_CREUSE = /\s*,?\s*(?:qui|pour)\s+(?:met|mettent|mettra|mettront|va mettre|vont mettre|fait|font|fera|feront|va faire|vont faire)\s+(?:le feu|vibrer)(?:\s+(?:[àa]|au|aux|sur)?\s*(?:la|le|les|l['’]|ton|ta|tes)?\s*(?:piste|dancefloor|club|salle|foule|nuit|soir[ée]e|sc[eè]ne|murs|public|c[oœ]urs?)\b)?/gi;
+const CREUX = /\b(?:met(?:tent|tra|tront)?|mettre)\s+le feu\b|\b(?:fait|font|fera|feront|faire)\s+vibrer\b|\bnon[\s-]nomm[ée]s?\b|\bnon identifi[ée]s?\b/i;
+export function sansPhrasesCreuses(s) {
+  return phrases(s).map((p) => {
+    let x = p.replace(PROPOSITION_CREUSE, '').replace(/\s*,?\s*\btr[eè]s attendue?s?\b/gi, '').replace(/\s+([,.])/g, '$1').replace(/,\s*([.!?])$/, '$1');
+    if (CREUX.test(x)) return '';
+    return x.trim();
+  }).filter((x) => x && /[a-z0-9]/i.test(x)).join(' ');
+}
+
+// Line-up : « Joshy B2B Monpetit » = deux artistes (b2b, vs, &), sauf un nom d'artiste vérifié qui contient « & ».
+const SEPARATEUR_ARTISTES = /\s+(?:b2b|b3b|vs\.?|versus|&)\s+/i;
+export function separerArtistes(liste = []) {
+  const out = [];
+  for (const a of Array.isArray(liste) ? liste : []) {
+    if (typeof a !== 'string') { out.push(a); continue; }
+    const x = a.replace(/\s+/g, ' ').trim(); if (!x) continue;
+    const parts = artistesInsta().has(cleArtiste(x)) ? [x] : x.split(SEPARATEUR_ARTISTES).map((y) => y.trim());
+    const ok = parts.length > 1 && parts.every((y) => y.length >= 2 && y.split(' ').length <= 4);
+    for (const y of ok ? parts : [x]) if (!out.some((z) => typeof z === 'string' && cleArtiste(z) === cleArtiste(y))) out.push(y);
+  }
+  return out;
+}
+/** Le texte ne répète pas le line-up déjà affiché (« Aux platines : Reckless, Bo/Ron, Joshy B2B Monpetit et Aloha, de 21h à 2h30. »). */
+export function sansLineUpRepete(texte, artistes = []) {
+  const connus = new Set(separerArtistes(artistes).filter((x) => typeof x === 'string').map(cleArtiste));
+  if (!texte || !connus.size) return texte;
+  return phrases(texte).map((p) => {
+    const m = p.match(/^(?:aux platines|derri[eè]re les platines|line[\s-]?up|au line[\s-]?up|au programme)\s*(?::|,)\s*(.+?)(?:,\s*((?:de|d[èe]s|à|a|jusqu|à partir|a partir|from)\b.*))?$/i);
+    if (!m) return p;
+    const noms = m[1].replace(/[.!?…]+$/, '').split(/\s*,\s*|\s+(?:et|and)\s+/).flatMap((x) => x.split(SEPARATEUR_ARTISTES)).map((x) => x.trim()).filter(Boolean);
+    if (!noms.length || !noms.every((x) => connus.has(cleArtiste(x)))) return p;
+    const reste = (m[2] || '').trim();
+    return reste ? `${reste[0].toUpperCase()}${reste.slice(1)}`.replace(/([^.!?…])$/, '$1.') : '';
+  }).filter(Boolean).join(' ');
+}
 
 // --- Ce qui n'est pas une soirée ----------------------------------------------------------------------------------------
 // Spectacles, ateliers, rencontres, sports… : jamais dans l'agenda des soirées, même avec un DJ (« Sip & Sketch », échecs).
@@ -545,7 +611,7 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     let e = liensPropres(e0, morts);
     // Soirée qui ne tient qu'à un lien inventé (source Songkick, aucune autre adresse) : rien ne prouve qu'elle existe.
     if (e0.url && lienInvente(e0.url, e0) && !e.url && !(e.offres || []).length && !(e.sources_sites || []).some((x) => !/songkick|bandsintown/i.test(x) && x !== e0.source_site)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'source non vérifiable (lien inventé)' }); continue; }
-    const titre = titreVerifie(e.name);
+    const titre = titrePropre({ ...e, name: titreVerifie(e.name) });
     if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
     const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description);
     const a = dateContredite(e, e.accroche) || lieuContredit(e, e.accroche, lieux);
@@ -556,6 +622,11 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     if (desc !== (e.description || '') || acc !== (e.accroche || '')) e = { ...e, ...(e.description != null ? { description: desc } : {}), ...(e.accroche != null ? { accroche: acc } : {}) };
     // Artistes du titre (sans IA) quand la source n'en donne pas : leur page artiste revient (panel tour 3).
     if (!(Array.isArray(e.artistes) && e.artistes.length)) { const a = artistesDuTitre(e); if (a.length) e = { ...e, artistes: a, _artistes_du_titre: true }; }
+    // Tour 5 : « Joshy B2B Monpetit » = deux artistes ; le texte ne répète pas le line-up affiché à part.
+    if (Array.isArray(e.artistes) && e.artistes.length) {
+      const a = separerArtistes(e.artistes), d = sansLineUpRepete(e.description, a);
+      if (a.length !== e.artistes.length || d !== e.description) e = { ...e, artistes: a, ...(e.description != null ? { description: d } : {}) };
+    }
     gardees.push(stylesVerifies(e));
   }
   return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now), ecartees };

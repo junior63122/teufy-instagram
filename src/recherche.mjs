@@ -368,19 +368,28 @@ export function assainir(e) {
   if (o.price != null && (typeof o.price !== 'number' || !isFinite(o.price) || o.price < 0 || o.price > 2000)) o.price = null;
   return o;
 }
+// Fiabilité des styles (08/12/2026, panel tour 5 : Nightcore, « hard techno, hard groove, hard bounce » sur Shotgun et chez
+// l'organisateur, affiché « techno, house, trance » par la recherche web) : saisie de l'équipe > billetterie ou organisateur >
+// recherche web. À la fusion, les styles d'une source moins fiable ne s'ajoutent jamais à ceux d'une source plus fiable ; des
+// styles qui ne viennent que de la recherche web sont marqués `styles_web` (moins fiables : à confirmer avant d'en faire une page de style).
+export const rangStyles = (x) => (!Array.isArray(x?.tags) || !x.tags.length ? 0 : x.manuel ? 3 : x.source && x.source !== 'web' ? 2 : x.styles_web === false ? 2 : 1);
 export function fusionner(liste) {
   const out = [];
+  const marquer = (x) => { const r = x._rang_styles ?? rangStyles(x); delete x._rang_styles; if (r === 1) x.styles_web = true; else if (r === 2 && x.source === 'web' && !x.manuel) x.styles_web = false; else delete x.styles_web; return x; };
   for (const e0 of liste) {
     const e = assainir(e0);
     const prev = out.find((x) => memeSoiree(x, e));
-    if (!prev) { out.push({ ...e }); continue; }
+    if (!prev) { out.push({ ...e, _rang_styles: rangStyles(e) }); continue; }
     // On garde la version la plus fiable et on complète les champs vides.
     // Une soirée saisie à la main par l'équipe (vérifiée) l'emporte toujours sur ce que la recherche web a trouvé.
     const rang = (x) => (x.manuel ? 2 : 0) + (x.confiance ?? 0);
     const [garde, autre] = rang(e) > rang(prev) ? [{ ...e }, prev] : [prev, e];
+    const rangDe = (x) => (x === prev ? (prev._rang_styles ?? rangStyles(prev)) : rangStyles(x)), rg = rangDe(garde), ra = rangDe(autre), tagsG = garde.tags, tagsA = autre.tags;
     for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null) garde[k] = autre[k];
     garde.instagram = [...new Set([...(garde.instagram || []), ...(autre.instagram || [])])].slice(0, 3);
-    garde.tags = garde.manuel && garde.tags?.length ? garde.tags : [...new Set([...(garde.tags || []), ...(autre.tags || [])])]; // styles saisis par l'équipe : pas de mélange
+    // Styles : seuls ceux de la source la plus fiable (équipe > billetterie / organisateur > recherche web), jamais mélangés.
+    garde.tags = rg > ra ? tagsG : ra > rg ? [...tagsA] : [...new Set([...(tagsG || []), ...(tagsA || [])])];
+    garde._rang_styles = Math.max(rg, ra);
     if (!garde.manuel && (autre.description || '').length > (garde.description || '').length) garde.description = autre.description; // la présentation la plus complète
     garde.buzz = Math.max(garde.buzz ?? 0, autre.buzz ?? 0) || garde.buzz;
     garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...(autre.offres || []), ...offresDe([autre])]);
@@ -394,7 +403,7 @@ export function fusionner(liste) {
     if (t) { garde.venue = t.venue; if (t.address) garde.address = t.address; if (/instagram\.com\//i.test(garde.url || '')) garde.url = t.url; }
     out[out.indexOf(prev)] = garde;
   }
-  return out;
+  return out.map(marquer);
 }
 
 // --- Liens morts (02/12/2026, contrôle terrain) ------------------------------------------------------------

@@ -99,7 +99,10 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   // Doublons exacts, puis la même soirée vue sur plusieurs sources (même nuit + même lieu ou nom proche).
   // 23/11/2026 (directeur, captures) : les pages Eventbrite mélangent tout ; webinaires et dégustations (journée, alcool mis
   // en avant) ne sont pas des soirées. Stand-up, blind tests, quiz restent (sorties du soir, en attente de l'avis du directeur).
-  const garde = all.filter((e) => e.source !== 'eventbrite' || !HORS_SOIREE_EB.test(`${e.name} ${e.description || ''}`));
+  // 08/12/2026 (panel tour 5 : soirées de Monaca en Pennsylvanie via allevents, de Turin, Cuneo et Marseille via les pages
+  // Eventbrite) : le filtre de zone (Côte d'Azur, Var, Monaco) s'applique à toutes les sources ajoutées (billetteries, allevents,
+  // API, agendas, recherche web, sites des clubs), pas seulement à l'affichage. Les soirées saisies par l'équipe restent.
+  const garde = dansZoneCollecte(all, config.villes).filter((e) => e.source !== 'eventbrite' || !HORS_SOIREE_EB.test(`${e.name} ${e.description || ''}`));
   const { nettoyerSoirees } = await import('./qualite-soirees.mjs');
   return { events: nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) }), report };
 }
@@ -178,6 +181,8 @@ const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-
 // États-Unis, de Marseille et de Vars apparaissaient dans « Le même soir »).
 export const VILLES_SITE = ['toulon', 'seyne', 'la-garde', 'farlede', 'valette', 'hyeres', 'six-fours', 'sanary', 'bandol', 'ollioules', 'pradet', 'carqueiranne', 'la-crau', 'cuers', 'sollies', 'draguignan', 'puget', 'roquebrune', 'lavandou', 'bormes', 'londe', 'mandrier', 'cogolin', 'gassin', 'grimaud', 'brignoles', 'maximin', 'le-luc', 'le-muy', 'les-arcs', 'isola', 'auron', 'valberg', 'tende', 'vesubie', 'beausoleil', 'turbie', 'tourrette', 'tourette', 'opio', 'roquefort', 'rouret', 'chateauneuf', 'peymeinade', 'cezaire', 'fayence', 'aygulf', 'agay', 'saint-jeannet', 'gattieres', 'levens', 'contes', 'drap', 'trinite', 'falicon', 'mouans', 'pegomas', 'tanneron', 'la-gaude'];
 export const dansZoneSite = (e, villes = []) => isCoteAzur(e, [...villes, ...VILLES_SITE]);
+/** Soirées de la collecte dans la zone du site (les soirées saisies par l'équipe restent toujours). */
+export const dansZoneCollecte = (events, villes = []) => events.filter((e) => e.manuel || dansZoneSite(e, villes || []));
 const HORS_SOIREE_EB = /webinar|webinaire|d[ée]gustation|tasting|wines? (?:&|and) (?:\w+ )?(?:cheese|charcuterie)/i;
 const EN_LIGNE = /webinar|webinaire|\ben ligne\b|\bonline\b|\bvirtual\b|\bvirtuel(le)?\b|livestream/i;
 export function isCoteAzur(e, villes) {

@@ -392,7 +392,9 @@ if (cible === 'site') {
   LLM_SITE.echeanceIA();
   // Rubriques France et Occitanie : même règle « pour les jeunes » que la Côte (directeur, 24/11/2026).
   // 08/12/2026 (panel tour 4) : textes qui contredisent la fiche (Urban Nation 6 € / « 10 € », « porte à minuit »), superlatifs et emoji.
-  { const { pourJeunes, verifierFiche } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = filtrerAgenda((r.evenements || []).filter(pourJeunes)).soirees.map(verifierFiche); }
+  // 08/12/2026 (panel tour 5) : hors de notre zone, une soirée de la recherche web sans aucun lien précis (seulement la page lieu
+  // d'un club d'Aix, textes inventés) n'est pas vérifiable : pas montrée ; affiches de programme mises de côté.
+  { const { pourJeunes, verifierFiche, sourceVerifiable, affichesNonSpecifiques } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = affichesNonSpecifiques(filtrerAgenda((r.evenements || []).filter(pourJeunes)).soirees.map(verifierFiche).filter(sourceVerifiable)); }
   await construireSite({ events: evCote, eventsFrance: france.evenements || [], eventsOccitanie: occitanie.evenements || [], hist, config, now: NOW, ig: igSite, api: igSite ? { businessDiscovery, compteMedia } : {} });
   await writeFile(marque, signature + '\n');
   process.exit(0);
