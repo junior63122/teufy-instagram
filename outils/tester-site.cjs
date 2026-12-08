@@ -17,8 +17,10 @@ const samediSoir = () => { const j = new Date(); j.setUTCDate(j.getUTCDate() + (
   const h = Number(decalage.split(':')[0]); return new Date(Date.parse(`${jour}T23:30:00Z`) - h * 3600e3); };
 const nbVisibles = (p) => p.locator('.liste .carte:not([hidden])').count();
 const ok = (cond, msg) => { if (!cond) echecs.push(msg); return !!cond; };
-const premiereSoiree = fs.readdirSync(path.join(ROOT, 'soiree'))[0];
-const soireePromo = fs.readdirSync(path.join(ROOT, 'soiree')).find((d) => /frigo|ref-session/.test(d)) || premiereSoiree;
+// 08/12/2026 : la première fiche par ordre alphabétique était une page de redirection (soirée retirée) : on prend une vraie fiche.
+const vraieFiche = (d) => { try { return !/http-equiv="refresh"/.test(fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8')); } catch { return false; } };
+const premiereSoiree = fs.readdirSync(path.join(ROOT, 'soiree')).find(vraieFiche);
+const soireePromo = fs.readdirSync(path.join(ROOT, 'soiree')).filter(vraieFiche).find((d) => /frigo|ref-session/.test(d)) || premiereSoiree;
 const PAGES = ['', 'en/', 'ar/', 'zh/', 'soirees-nice/', 'soirees-cannes/', 'soirees-monaco/', 'soirees-antibes/', 'soirees-shatta/', 'soirees-techno/', `soiree/${premiereSoiree}/`, `ar/soiree/${premiereSoiree}/`,
   'festivals/', 'clubs-bars/', 'france/', 'actus/', 'partenaires/', 'ambassadeurs/', 'bde/', 'dates/', 'restaurants/', 'activites/', 'a-propos/', 'faq/', 'occitanie/', 'ce-soir/', 'clubs-bars/high-club-nice/', 'soirees-toulon/', 'mentions-legales/', 'cgu/', 'cgv/', 'confidentialite/', 'existe-pas/'];
 const APPAREILS = { mobile: devices['iPhone 13'], tablette: devices['iPad Mini'], ordi: { viewport: { width: 1440, height: 900 } }, grand: { viewport: { width: 1920, height: 1080 } } };

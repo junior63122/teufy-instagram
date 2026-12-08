@@ -911,7 +911,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
 
   // Actus (rubrique alimentée par la veille, src/veille.mjs), chacune avec une image : le visuel d'alerte publié
   // sur Instagram, sinon l'affiche de la soirée dont elle parle, sinon l'image de la source.
-  const actus = await imagesActus(lire(path.join(ROOT, 'contenus', 'actus.json'), []).map(actuSure)
+  const actus = await imagesActus(lire(path.join(ROOT, 'contenus', 'actus.json'), []).map((a) => actuSure(a, nomsComptes()))
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
     .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` })), { soirees, hist });
 
@@ -2935,13 +2935,18 @@ const VERSIONS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, '
 // Mamacita « 0 € » dans les données pour Google, « dès 10 € » sur la page). Son prix devient inconnu (le lien reste).
 export const offresPropres = (l = []) => (l.some((o) => o.prix > 0) ? l.map((o) => (o.prix === 0 ? { ...o, prix: null } : o)) : l);
 
-export function actuSure(a = {}) {
-  const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : '');
+// Pseudo Instagram écrit nu dans un titre d'actu (« avec unica_culture », relevé des clients simulés du 08/12/2026) :
+// remplacé par le nom vérifié du compte, sinon écrit « @pseudo » pour qu'on comprenne que c'est un compte.
+export const sansPseudo = (t, noms = {}) => String(t).replace(/(^|[^@\w.\/])([a-z0-9]+(?:[._][a-z0-9]+)*_[a-z0-9_]+)\b(?![.\/]\w)/g, (m, avant, ps) => `${avant}${noms[ps] || `@${ps}`}`);
+let NOMS_COMPTES;
+const nomsComptes = () => (NOMS_COMPTES ??= Object.fromEntries(Object.entries(lire(path.join(ROOT, 'contenus', 'comptes-verifies.json'), {})).filter(([, v]) => v?.ok && typeof v.nom === 'string' && v.nom.trim()).map(([k, v]) => [k, v.nom.trim().slice(0, 60)])));
+export function actuSure(a = {}, noms = {}) {
+  const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : ''), lisible = (v, n) => sansPseudo(txt(v, n), noms);
   return {
     cle: txt(a.cle, 200), date: txt(a.date, 40), ajout: txt(a.ajout, 40), type: txt(a.type, 40),
     importance: Number.isFinite(a.importance) ? a.importance : 0, source: /^https?:\/\//.test(a.source || '') ? txt(a.source, 500) : '',
-    image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: txt(a.titre, 200), chapo: txt(a.chapo, 600),
-    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => x.slice(0, 1500)) : [],
+    image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: lisible(a.titre, 200), chapo: lisible(a.chapo, 600),
+    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => sansPseudo(x.slice(0, 1500), noms)) : [],
     ville: txt(a.ville, 60),
   };
 }

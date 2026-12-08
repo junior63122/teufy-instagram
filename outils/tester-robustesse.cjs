@@ -23,10 +23,10 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
     const c = await b.newContext({ viewport: { width: 1280, height: 800 } }); const p = await c.newPage(); erreurs(p, 'saisies');
     await p.goto(B);
     for (const q of ['<script>alert(1)</script>', '(.*[', '😀🔥', '   ', 'a'.repeat(400), "l'antre", 'ÉTÉ', '%27%22', '\\']) {
-      await p.locator('#recherche').fill(q); await p.waitForTimeout(250);
+      await p.locator('#recherche, #recherche-hero').first().fill(q); await p.waitForTimeout(250);
       ok(await p.locator('script:text("alert(1)")').count() === 0, `saisies : texte injecté dans la page (${q})`);
     }
-    await p.locator('#recherche').fill('antre'); await p.waitForTimeout(250);
+    await p.locator('#recherche, #recherche-hero').first().fill('antre'); await p.waitForTimeout(250);
     ok(await visibles(p) > 0, 'saisies : « antre » ne trouve pas L\'Antre (accents, apostrophes)');
     await p.goto(B + '?q=' + encodeURIComponent('<img src=x onerror=alert(1)>'));
     ok(await p.locator('img[src="x"]').count() === 0, 'saisies : paramètre ?q injecté dans la page');
@@ -85,7 +85,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
 
   await etape('navigation arrière', async () => {
     const c = await b.newContext({ viewport: { width: 1280, height: 800 } }); const p = await c.newPage(); erreurs(p, 'arrière');
-    await p.goto(B); await p.locator('#recherche').fill('techno'); await p.waitForTimeout(400);
+    await p.goto(B); await p.locator('#recherche, #recherche-hero').first().fill('techno'); await p.waitForTimeout(400);
     const n = await visibles(p);
     await p.locator('.liste .carte:not([hidden]) h3 a').first().click(); await p.waitForLoadState('load');
     await p.goBack(); await p.waitForLoadState('load'); await p.waitForTimeout(400);

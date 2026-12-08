@@ -36,11 +36,17 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     for (let i = 1; i <= a.length; i++) { const cur = [i]; let mini = i; for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); mini = Math.min(mini, cur[j]); } if (mini > max) return false; prev = cur; } return prev[b.length] <= max; };
   // Mots utiles d'une recherche (lettres ou chiffres) ; une recherche faite seulement de symboles ne trouve rien.
   const motsUtiles = (q) => String(q || '').split(/\s+/).filter((m) => /[\p{L}\p{N}]/u.test(m));
-  const trouveTexte = (texte, q) => { const m = motsUtiles(q); return m.length > 0 && m.every((x) => contient(texte || '', x)); };
+  // 08/12/2026 (clients simulés : « Ls Copains d'Abord », « Wado X L'Ante » ne trouvaient rien) : un mot de 1 ou 2 lettres
+  // mal tapé ne bloque plus la recherche quand elle contient aussi un vrai mot.
+  const court = (x) => norm(x).replace(/[^a-z0-9]+/g, '').length < 3;
+  const trouveTexte = (texte, q) => { const m = motsUtiles(q), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x)); };
   const contient = (texte, m) => { if (!m || texte.includes(m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
     // 23/11/2026 : « % », « ( », « 中文 » ne correspondent plus à tout (mot sans lettre ni chiffre = aucune correspondance).
     if (!mc) return false; if (t.includes(mc)) return true; if (mc.length < 3) return false; const max = mc.length >= 8 ? 2 : 1;
-    return texte.split(/[^a-z0-9]+/).some((w) => w.length >= Math.max(3, mc.length - max) && (mc.length > 3 || w.length === 4) && proche(w, mc, max)); };
+    if (texte.split(/[^a-z0-9]+/).some((w) => w.length >= Math.max(3, mc.length - max) && (mc.length > 3 || w.length === 4) && proche(w, mc, max))) return true;
+    // Faute dans un nom coupé par un tiret, une apostrophe ou une lettre spéciale (« Dix-uit », « L'Ante », « DDJØK ») :
+    // on compare aussi aux suites de lettres du texte sans séparateurs (08/12/2026).
+    if (mc.length < 4) return false; for (let i = 0; i + mc.length - max <= t.length; i++) for (let n = mc.length - max; n <= mc.length + max; n++) if (i + n <= t.length && t[i] === mc[0] && proche(t.slice(i, i + n), mc, max)) return true; return false; };
   // Peu de soirées ce soir (ordinateur) : tuiles de suggestion à côté des cartes au lieu d'un grand vide.
   const lienLang = (chemin) => `${T.base || '/'}${T.langue && T.langue !== 'fr' ? T.langue + '/' : ''}${chemin}`;
   const suggerer = (conteneur, nbCartes) => {

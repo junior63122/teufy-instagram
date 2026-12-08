@@ -11,7 +11,7 @@ const pages = [];
 (function parcourir(d) {
   for (const f of readdirSync(d)) {
     const p = path.join(d, f);
-    if (statSync(p).isDirectory()) { if (!IGNORES.has(f) || d !== ROOT) parcourir(p); } else if (f.endsWith('.html')) pages.push(p);
+    if (statSync(p).isDirectory()) { if (!IGNORES.has(f) || d !== ROOT) parcourir(p); } else if (f.endsWith('.html') && !/http-equiv="refresh"[^>]*>|name="robots" content="noindex"><meta http-equiv="refresh"/.test(readFileSync(p, 'utf8').slice(0, 600))) pages.push(p); // 08/12/2026 : pages de redirection (soirées retirées) ignorées
   }
 })(ROOT);
 

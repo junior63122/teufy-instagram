@@ -13,17 +13,17 @@ const B = process.env.BASE || 'http://localhost:8765/';
   const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   const visibles = () => p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).length);
   await p.goto(B, { waitUntil: 'networkidle' });
-  await p.fill('.filtres .recherche input', '%'); await p.waitForTimeout(800);
+  await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('%'); await p.waitForTimeout(800);
   ok('Recherche « % » ne montre plus tout', (await visibles()) === 0, String(await visibles()));
-  await p.goto(B + 'en/', { waitUntil: 'networkidle' }); await p.fill('.filtres .recherche input', 'this weekend techno'); await p.waitForTimeout(900);
+  await p.goto(B + 'en/', { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('this weekend techno'); await p.waitForTimeout(900);
   ok('EN « this weekend techno » comprend', (await visibles()) > 1, `${await visibles()} résultats`);
   // 02/12/2026 (contrôle terrain) : « nisse » (2 fautes) donnait 0 résultat ; la ville la plus proche est maintenant comprise.
-  await p.goto(B, { waitUntil: 'networkidle' }); await p.fill('.filtres .recherche input', 'nisse'); await p.waitForTimeout(900);
+  await p.goto(B, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('nisse'); await p.waitForTimeout(900);
   { const n = await visibles(); const nice = await p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).every((c) => /nice/i.test(c.dataset.ville || c.dataset.villeNom || c.dataset.q || '')));
     ok('Recherche « nisse » comprise comme Nice', n > 0 && nice, `${n} résultats, tous à Nice : ${nice}`); }
   ok('Bouton « Clear all » visible avec une recherche', await p.evaluate(() => !document.querySelector('.reinit-filtres').hidden));
   await p.click('.reinit-filtres'); await p.waitForTimeout(400);
-  ok('Tout effacer remet tout', await p.evaluate(() => document.querySelector('.reinit-filtres').hidden && !document.querySelector('.filtres .recherche input').value));
+  ok('Tout effacer remet tout', await p.evaluate(() => document.querySelector('.reinit-filtres').hidden && !document.querySelector('.filtres .recherche input, .hero-recherche input').value));
   await p.goto(B, { waitUntil: 'networkidle' });
   await p.evaluate(() => document.querySelector('.groupe[data-filtre="ville"]').closest('details').setAttribute('open', ''));
   await p.click('.groupe[data-filtre="ville"] button[data-v="nice"]'); await p.waitForTimeout(300);

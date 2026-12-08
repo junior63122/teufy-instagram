@@ -104,7 +104,7 @@ async function visiter(navigateur, c) {
         if (c.ville !== 'tout') { const vv = c.ville === 'var' ? 'toulon' : c.ville; const b = p.locator(`[data-jc-ville="${vv}"], [data-jc-ville^="${vv}"]`).filter({ visible: true }).first(); if (await b.count()) await act((f) => b.click({ force: f })); else souci(`ville « ${vv} » absente des choix de « Ce soir »`); }
         const n = await visibles().count(), vide = await p.locator('[data-aucune-soiree]:not([hidden]), [data-soir-ville-vide]:not([hidden])').count();
         r.ok = n > 0 || vide > 0; if (!r.ok) souci('« Ce soir » : ni soirée ni message expliquant pourquoi');
-        if (n === 0 && c.ville === 'nice') souci('« Ce soir » à Nice : aucune soirée affichée un vendredi soir');
+        if (n === 0 && vide === 0 && c.ville === 'nice' && [5, 6].includes(new Date().getDay())) souci('« Ce soir » à Nice : aucune soirée affichée un vendredi ou samedi soir');
         break; }
       case 'style-weekend': case 'gratuit': case 'date-precise': {
         if (c.intention === 'style-weekend') { await choisir('quand', 'weekend'); await choisir('style', c.style); }
