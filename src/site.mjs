@@ -2019,7 +2019,7 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
   <div class="hero-texte">
     <p class="etiquette">${esc(t.heroEtiquette)}</p>
     <h1>${t.heroH1}</h1>
-    <p>${esc(lang === 'fr' ? `${soirees.length} soirées à venir ${PERIMETRE_SOIREES}, de Nice à Saint-Tropez.` : t.heroP(soirees.length))}</p>
+    <p>${esc(lang === 'fr' ? `${soirees.length} soirées à venir ${PERIMETRE_SOIREES}.` : t.heroP(soirees.length))}</p>
     <form class="hero-recherche" action="" method="get" role="search" aria-label="${esc(NOM_RECHERCHE.rapide[lang] || NOM_RECHERCHE.rapide.fr)}">${champRecherche(t, 'recherche-hero').replace(/<div class="recherche" role="search" aria-label="[^"]*">/, '<div class="recherche">')}<button class="bouton" type="submit">${esc(t.rechercher)}</button></form>
     <nav class="gestes" aria-label="${esc(GESTES_NOM[lang] || GESTES_NOM.fr)}">${gestes(lang).map(([u, txt, ico]) => `<a href="${base}${pre(lang)}${u}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ico}</svg><span>${esc(txt)}</span></a>`).join('')}</nav>
   </div>
