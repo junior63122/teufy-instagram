@@ -99,6 +99,15 @@ function motVille(cle, n, L) {
   if (typeof m === 'string') return m;
   return L === 'zh' ? `${n}${m[0]}` : `${n} ${n > 1 ? m[1] : m[0]}`;
 }
+// Compte à rebours discret de la fiche (panel tour 4) : jours et heures, ou heures et minutes le jour même ; jamais de secondes.
+function texteRebours(r, [uj, uh, um] = ['j', 'h', 'min']) {
+  const j = Math.floor(r / 864e5), h = Math.floor(r / 3600e3) % 24, m = Math.floor(r / 60e3) % 60, deux = (n) => String(n).padStart(2, '0');
+  return j ? `${j} ${uj} ${deux(h)} ${uh}` : `${deux(h)} ${uh} ${deux(m)} ${um}`;
+}
+// Envoi de soirée (panel tour 4) : date, billetterie et affiche, une ligne par champ rempli (« Date de la soirée : … »).
+function lignesExtra(f) {
+  return [...f.querySelectorAll('label.extra')].map((l) => { const c = l.querySelector('input, select, textarea'), x = (c?.value || '').trim(); return x ? `${l.querySelector('span').textContent} : ${x}` : ''; }).filter(Boolean);
+}
 // Encadré « pas de soirée annoncée ce soir » (accueil et Ce soir seulement) : une vraie réponse, jamais un chiffre inventé.
 const TEXTES_PAS_CE_SOIR = {
   fr: { titre: 'Pas de soirée annoncée ce soir.', ouverts: (n) => `${n} ${n > 1 ? 'boîtes et bars sont ouverts ou ouvrent' : 'boîte ou bar est ouvert ou ouvre'} ce soir.`, lien: 'Voir les clubs et bars ouverts ce soir', prochaine: 'Prochaine soirée :', ouvertsTitre: 'Ouverts ce soir', tous: 'Tous les lieux ouverts ce soir' },
@@ -176,6 +185,8 @@ const RACCOURCIS_BASE = [
   // pas la page de Noël (qui existe toute l'année). « date » seul : la page ; « date du concert » reste une recherche.
   ['\\bdates?\\b|date night|rendez vous|rencard|en amoureux|romanti|\\bcita\\b|appuntamento', ['Idées de sorties pour un date', 'Date spots', 'Per un appuntamento', 'Para una cita', '约会好去处', 'أماكن للمواعيد'], 'dates/'],
   ['\\bnoel\\b|christmas|xmas|natale|navidad', ['Les soirées de Noël', 'Christmas parties', 'Serate di Natale', 'Fiestas de Navidad', '圣诞派对', 'حفلات عيد الميلاد'], 'noel/'],
+  // Panel tour 4 (08/12/2026) : « bar ouvert » répondait « Aucune soirée » sans montrer les lieux ouverts ce soir.
+  ['(bar|boite|club|lieu|pub)s? ouverts?|ouverts? (ce soir|maintenant|tard)|ouverts?|(bar|club)s? open|open (now|tonight)|still open|aperti?|abiertos?', ['Clubs et bars ouverts ce soir', 'Clubs and bars open tonight', 'Club e bar aperti stasera', 'Clubs y bares abiertos esta noche', '今晚营业的夜店和酒吧', 'النوادي والحانات المفتوحة الليلة'], 'ce-soir/#lieux-ouverts'],
   ['club|boite|bar|rooftop|discotheque|discoteca|discoth|nightclub', ['Tous les clubs et bars', 'All clubs and bars', 'Tutti i club e i bar', 'Todos los clubes y bares', '所有夜店和酒吧', 'كل النوادي والحانات'], 'clubs-bars/'],
 ];
 function raccourcisRecherche(L) { const i = Math.max(0, ['fr', 'en', 'it', 'es', 'zh', 'ar'].indexOf(L)); return RACCOURCIS_BASE.map(([re, noms, u]) => [new RegExp(re), noms[i], u]); }
@@ -186,6 +197,14 @@ function raccourciSeul(q, raccourcis) {
   if (!t) return null;
   for (const [re, , u] of raccourcis) if (new RegExp(`^(?:${re.source})[a-z]{0,3}$`).test(t)) return u;
   return null;
+}
+
+// Panel tour 4 (08/12/2026) : « after », « bar ouvert » : la rubrique qui répond vraiment s'affiche en tête des résultats
+// (avant : seulement dans les suggestions, et Entrée menait à des soirées de 18 h). q : texte normalisé (a-z0-9).
+function reponseRaccourci(q, L) {
+  const r = raccourcisRecherche(L), u = raccourciSeul(q, r);
+  if (!u) return null;
+  return { u, n: r.find((x) => x[2] === u)[1] };
 }
 
 // Panel tour 3 (08/12/2026) : les suggestions de recherche montraient « Bar à cocktails », « Ville · agenda », « Artiste » (index
@@ -822,7 +841,7 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
       if (!v(c1) || !v(c2)) { e.preventDefault(); dire(f.dataset.manque, false); (v(c1) ? f.elements[c2] : f.elements[c1]).focus(); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
-        : [`Bonjour Teufy ! ${f.dataset.objet}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, '', v('message')].join('\n');
+        : [`Bonjour Teufy ! ${f.dataset.objet}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f), '', v('message')].join('\n');
       if (b.dataset.envoi === 'mail') {
         b.href = `${b.href.split('?')[0]}?subject=${encodeURIComponent(`Teufy · ${f.dataset.objet}${avantage ? ` · ${v('etab')}` : ''}`)}&body=${encodeURIComponent(texte)}`;
         dire(f.dataset.okMail, true);
@@ -1006,17 +1025,25 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
     document.querySelectorAll('.reinit-filtres').forEach((b) => { b.hidden = !filtresActifs(); });
     // Pendant une recherche ou avec des filtres, l'encadré « pas de soirée ce soir » de l'accueil n'a plus de sens.
     // Exception (panel tour 3) : seule une ville est choisie → les lieux ouverts de cette ville restent affichés.
+    // Panel tour 4 : « monaco samedi » élargi à « Monaco » (rien samedi) remontait « Ouverts ce soir » et « Pas de soirée ce
+    // soir » AVANT la réponse pour samedi. Pendant une recherche tapée, ce bloc du soir reste caché.
     document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = !!(etat.q || filtresActifs()); });
-    const seuleVille = etat.ville.size && !etat.q && etat.quand === 'tout' && etat.prix === 'tout' && etat.moment === 'tout' && !etat.style.size && !etat.acces.size;
+    if (etat.qBrut) document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = true; });
+    const seuleVille = etat.ville.size && !etat.q && !etat.qBrut && etat.quand === 'tout' && etat.prix === 'tout' && etat.moment === 'tout' && !etat.style.size && !etat.acces.size;
     document.querySelectorAll('.pcs-accueil').forEach((p) => { if (!p.villes) return; if (seuleVille) p.hidden = !p.villes(etat.ville); else if (!etat.ville.size) p.villes(null); });
     limite = PAS;
     visibles = 0;
+    // Panel tour 4 : « rap nice » montrait Roller Disco (tech house, « rap » seulement dans ses mots-clés) en 2e. Quand le
+    // style vient de la recherche tapée et que des soirées l'ont comme style principal, on ne garde que celles-là.
+    const premier = (c) => (c.dataset.styles || '').split(' ')[0];
+    const stylePrem = !!(compris && etat.qBrut && etat.style.size) && cartes.some((k) => !finies.has(k) && dansQuand(k) && (!etat.ville.size || etat.ville.has(k.dataset.ville)) && etat.style.has(premier(k)));
     for (const c of cartes) {
       const p = c.dataset.prix === '' ? null : +c.dataset.prix;
       const ok = !finies.has(c) && dansQuand(c)
         && texteOk(c)
         && (!etat.ville.size || etat.ville.has(c.dataset.ville))
         && (!etat.style.size || c.dataset.styles.split(' ').some((s) => etat.style.has(s)))
+        && (!stylePrem || etat.style.has(premier(c)))
         && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10))
         && momentOk(c) && accesOk(c);
       c.hidden = !ok;
@@ -1047,6 +1074,16 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
     const aucune = document.getElementById('aucune');
     if (aucune) { aucune.hidden = visibles > 0 || !cartes.length; aucune.textContent = etat.q && !visibles ? (T.aucunRes || '').replace('{q}', etat.qBrut) : aucune.dataset.texte || aucune.textContent; }
     autresResultats(etat.qBrut || '', visibles);
+    try { // rubrique qui répond (« after », « bar ouvert ») : en tête, avant les soirées
+      const r = etat.qBrut ? reponseRaccourci(norm(etat.qBrut).replace(/[^a-z0-9]+/g, ' ').trim(), langueCourte()) : null;
+      let b = document.getElementById('rac-res'); const liste = document.querySelector('.liste');
+      if (r && liste) {
+        if (!b) { b = document.createElement('p'); b.id = 'rac-res'; b.className = 'rac-res'; }
+        (document.querySelector('.compris') || document.getElementById('autres-res') || document.getElementById('aucune') || liste).before(b);
+        const a = document.createElement('a'); a.className = 'bouton'; a.href = `${lienLang(r.u)}`; a.textContent = `${r.n} →`;
+        b.replaceChildren(a); b.hidden = false;
+      } else if (b) b.hidden = true;
+    } catch { /* facultatif */ }
     // Vue Favoris : les favoris des autres pages comptent aussi (23/11 : « 0 soirées » affiché à côté de favoris listés plus bas).
     const nbVus = visibles + (typeof horsPage !== 'undefined' ? horsPage.length : 0);
     document.querySelectorAll('.nb-res').forEach((p) => { p.textContent = etat.q ? accordArabe((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
@@ -1555,12 +1592,15 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
       if (r <= 0) { e.textContent = t0 - Date.parse(e.dataset.debut) < 6 * 3600e3 ? (T.cestParti || '') : ''; if (bloc && !e.textContent) bloc.hidden = true; const titre = bloc?.querySelector('.pied-titre'); if (titre) titre.hidden = true; continue; }
       if (!e.dataset.long && r > 7 * 864e5) { if (bloc?.classList.contains('demande')) e.textContent = ''; continue; }
       const j = Math.floor(r / 864e5), h = Math.floor(r / 3600e3) % 24, m = Math.floor(r / 60e3) % 60, sec = Math.floor(r / 1000) % 60;
+      // Panel tour 4 (08/12/2026) : le compte à rebours de la fiche défilait à la seconde en très gros : il dit maintenant
+      // discrètement « 3 j 04 h » (ou « 04 h 12 min » le jour même), mis à jour toutes les 30 s, sans secondes.
       e.textContent = e.dataset.long
-        ? `${j ? `${j} ${uj} ` : ''}${deux(h)} ${uh} ${deux(m)} ${um} ${deux(sec)} ${us}`
+        ? texteRebours(r, [uj, uh, um])
         : `${T.dans || ''} ${j ? `${j} ${uj} ` : ''}${deux(h)} ${uh} ${deux(m)} ${um}`;
+      void sec; void us;
     }
   };
-  if (rebours.length) { majRebours(); setInterval(majRebours, 1000); }
+  if (rebours.length) { majRebours(); setInterval(majRebours, 30000); }
 
   // --- Mini-carte du lieu (page d'une soirée) : chargée seulement quand elle arrive à l'écran ---------------------
   const mini = document.querySelector('.mini-carte');
@@ -1671,21 +1711,22 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
       const b = document.createElement('div'); b.className = 'propose-langue'; b.lang = l; b.dir = l === 'ar' ? 'rtl' : 'ltr'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', txt);
       b.innerHTML = `<span>${echap(txt)}</span><a href="${echap(u.pathname + location.search + location.hash)}" hreflang="${l}">${echap(voir)}</a><button type="button" aria-label="${echap(fermerTxt)}">×</button>`;
       b.querySelector('button').addEventListener('click', () => { b.remove(); try { localStorage.setItem('teufy-langue-refus', l); } catch { /* stockage refusé */ } });
-      // Panel tour 2 (08/12/2026) : le bandeau se posait sur la barre « dès 18 € · Billets » des fiches. Il se place toujours
-      // au-dessus de tout ce qui est fixé en bas de l'écran (onglets, barre Billets), et suit leurs mouvements au défilement.
-      const placer = () => {
-        let haut = innerHeight;
-        document.querySelectorAll('.onglets, .barre-billets').forEach((el) => {
-          if (el.hidden || getComputedStyle(el).position !== 'fixed' || getComputedStyle(el).display === 'none') return;
-          const r = el.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2 && r.top < haut) haut = r.top;
-        });
-        b.style.setProperty('--pl-bas', `${Math.max(0, Math.round(innerHeight - haut))}px`);
-      };
-      let attente = 0; const replacer = () => { if (!attente) attente = requestAnimationFrame(() => { attente = 0; placer(); }); };
-      addEventListener('scroll', replacer, { passive: true }); addEventListener('resize', replacer);
-      document.addEventListener('transitionend', replacer, true);
-      new MutationObserver(replacer).observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['hidden', 'class'] });
-      document.body.append(b); placer(); setTimeout(placer, 400);
+      // Panel tour 4 (08/12/2026) : fixé en bas, le bandeau recouvrait les filtres de style et « Organisé par ». Il est
+      // maintenant posé dans la page, sous l'en-tête, avant le contenu : il ne recouvre plus rien (et rien ne le recouvre).
+      const main = document.querySelector('main');
+      if (main) { b.classList.add('dans-page'); main.before(b); } else {
+        // Page sans <main> (cas de secours) : fixé en bas, au-dessus des éléments fixés (onglets, barre Billets), comme avant.
+        const placer = () => {
+          let haut = innerHeight;
+          document.querySelectorAll('.onglets, .barre-billets').forEach((el) => {
+            if (el.hidden || getComputedStyle(el).position !== 'fixed' || getComputedStyle(el).display === 'none') return;
+            const r = el.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2 && r.top < haut) haut = r.top;
+          });
+          b.style.setProperty('--pl-bas', `${Math.max(0, Math.round(innerHeight - haut))}px`);
+        };
+        addEventListener('scroll', placer, { passive: true }); addEventListener('resize', placer);
+        document.body.append(b); placer();
+      }
     }
   } catch { /* proposition facultative */ }
   // Pastilles « Ce soir » (nombre de soirées de ce soir) et « Actus » (actus pas encore lues sur cet appareil).

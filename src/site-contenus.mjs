@@ -5,7 +5,7 @@
 // --- Styles musicaux : filtres de l'agenda + pages « Soirées techno / shatta / … » (référencement) -------------
 export const STYLES = [
   { cle: 'techno', re: /techno|hard ?(groove|techno|core)|\bacid|\btrance|\brave|\bindus|minimal|tekno|schranz/i /* 03/12/2026 : « travelers », « entrance » ne font plus techno */, nom: 'Techno',
-    intro: "Hard groove, acid, minimal ou techno industrielle : toutes les soirées techno de Nice, Cannes, Monaco et de la Côte d'Azur, des caves du Vieux-Nice aux open airs, vérifiées chaque jour." },
+    intro: "Hard groove, acid, minimal ou techno industrielle : toutes les soirées techno de Nice, Cannes, Monaco et de la Côte d'Azur, des caves du Vieux-Nice aux open airs, mises à jour chaque jour." },
   { cle: 'house', re: /house|disco|deep|garage|french touch|electro|nu.?disco|balearic/i, nom: 'House',
     intro: "Deep house, tech house, disco et french touch : les soirées house de la Côte d'Azur, rooftops, beach clubs et clubs, avec horaires, prix et billetterie." },
   { cle: 'afro', re: /afro|amapiano|afrobeat|afro.?house|ndombolo|coup[ée].?d[ée]cal[ée]/i, nom: 'Afro',
@@ -13,7 +13,7 @@ export const STYLES = [
   { cle: 'shatta', re: /shatta|dancehall|bouyon|kompa|kompas|zouk|soca|kizomba|konpa|antillais|carib/i, nom: 'Shatta · Dancehall',
     intro: "Shatta, dancehall, bouyon, kompa et zouk : les soirées caribéennes et shatta de la Côte d'Azur, avec horaires, prix et billetterie." },
   { cle: 'latino', re: /reggaeton|latin|latino|salsa|bachata|perreo|cumbia|baile|dembow/i, nom: 'Latino · Reggaeton',
-    intro: "Reggaeton, perreo, salsa et bachata : toutes les soirées latino de Nice, Cannes, Antibes et Monaco, vérifiées chaque jour." },
+    intro: "Reggaeton, perreo, salsa et bachata : toutes les soirées latino de Nice, Cannes, Antibes et Monaco, mises à jour chaque jour." },
   { cle: 'rap', re: /\brap\b|hip.?hop|\brnb\b|r&b|r'n'b|trap|drill|urban|urbain/i, nom: 'Rap · RnB',
     intro: "Rap, hip-hop, RnB, trap et drill : les soirées urbaines de la Côte d'Azur et les concerts rap de Nice à Monaco." },
   { cle: 'commercial', re: /commercial|ann[ée]es ?(80|90|2000)|\b(80|90|2000)s?\b|pop|g[ée]n[ée]raliste|open format|hits|tubes|disco ?fever/i, nom: 'Commercial',
@@ -26,7 +26,7 @@ export const PAGES_STYLES = ['techno', 'house', 'afro', 'shatta', 'latino', 'rap
 // --- Festivals : guide (sans dates inventées : « généralement ») ----------------------------------------------
 export const FESTIVALS = [
   { nom: 'Nice Jazz Festival', ville: 'Nice', quand: 'Généralement en juillet', style: 'Jazz, soul, rap, électro', texte: "Le grand festival de l'été à Nice, dans les jardins au bord de la Promenade. Malgré son nom, la programmation va bien au-delà du jazz : soul, funk, rap, pop et électro." },
-  { nom: 'Jazz à Juan', ville: 'Juan-les-Pins', quand: 'Généralement en juillet', style: 'Jazz, soul, blues', texte: "L'un des plus vieux festivals de jazz d'Europe, sous les pins face à la mer. Ambiance plus posée, cadre unique, et des soirées qui continuent dans les bars de Juan." },
+  { nom: 'Jazz à Juan', ville: 'Juan-les-Pins', quand: 'Généralement en juillet', style: 'Jazz, soul, blues', texte: "Le festival de jazz de Juan-les-Pins, sous les pins face à la mer. Ambiance plus posée, cadre unique, et des soirées qui continuent dans les bars de Juan." },
   { nom: 'Les Nuits du Sud', ville: 'Vence', quand: "Généralement de juillet à début août", style: 'Musiques du monde, latino, afro, reggae', texte: "Le festival des musiques du monde sur la place du Grand Jardin à Vence : on y danse sur du latino, de l'afro, du reggae et de la cumbia." },
   { nom: 'Monte-Carlo Sporting Summer Festival', ville: 'Monaco', quand: "Généralement de juillet à août", style: 'Têtes d\'affiche internationales', texte: "La série de concerts de l'été à la Salle des Étoiles du Sporting Monte-Carlo, avec de très grosses têtes d'affiche internationales. Plus chic, plus cher." },
   { nom: 'Les Plages Électroniques', ville: 'Cannes', quand: "Généralement en été", style: 'Électro, house, techno', texte: "Le rendez-vous électro de l'été à Cannes, sur la plage, les pieds dans le sable, avec des DJ internationaux." },
@@ -75,7 +75,7 @@ export const PARTENAIRE = {
   ],
   faq: [
     ["Est-ce que c'est payant ?", "L'ajout de ta soirée dans l'agenda est gratuit. Pour les contenus dédiés (reel, post sponsorisé, campagne), on te fait une proposition adaptée."],
-    ['Comment ajouter ma soirée ?', "Envoie l'affiche, la date, l'heure, le lieu et le lien de billetterie en message à @teufy_official. On vérifie et on l'ajoute."],
+    ['Comment ajouter ma soirée ?', "Envoie l'affiche, la date, l'heure, le lieu et le lien de billetterie en message à @teufy_official. On l'ajoute à l'agenda."],
     ['Ma soirée est déjà sur Shotgun ou DICE, est-ce utile ?', "Oui : Teufy la montre à des gens qui ne te suivent pas encore, sur Instagram, sur Google et dans six langues, et renvoie directement vers ta billetterie."],
     ['Une information est fausse ou mon affiche a changé', "Écris-nous : on corrige dans la journée."],
   ],
@@ -112,11 +112,11 @@ export const BDE = {
   titre: 'BDE et associations étudiantes · Partenariat Teufy',
   desc: "BDE, BDS, associations étudiantes de Nice, Sophia Antipolis, Cannes et Monaco : faites connaître vos soirées gratuitement sur Teufy et organisez vos événements avec nos partenaires.",
   etiquette: 'BDE · Associations', h1: 'Vos soirées étudiantes, <em>en grand</em>',
-  chapo: "BDE, BDS, BDA, associations d'Université Côte d'Azur, de Sophia Antipolis, des écoles de Nice, Cannes et Monaco : Teufy vous aide à remplir vos soirées et à les organiser.",
+  chapo: "BDE, BDS, BDA, associations d'Université Côte d'Azur, de Sophia Antipolis, des écoles de Nice, Cannes et Monaco : Teufy vous aide à faire connaître vos soirées et à les organiser.",
   offreH2: 'Ce que Teufy vous <em>propose</em>',
   offre: [
     ['Vos soirées dans l\'agenda, gratuitement', "Votre soirée apparaît sur le site, dans la page de votre ville et sur Google, avec le lien vers votre billetterie (HelloAsso, Shotgun, Weezevent…)."],
-    ['Une mise en avant sur Instagram', "Les soirées étudiantes qui se démarquent entrent dans les sélections Teufy, en collaboration avec votre compte."],
+    ['Une mise en avant sur Instagram', "Les soirées étudiantes qui se démarquent entrent dans les sélections Teufy, publiées sur le compte Teufy."],
     ['Le bon lieu pour votre soirée', "Teufy travaille avec de nombreux clubs, bars, beach clubs et salles de la Côte : on vous met en relation avec ceux qui accueillent des soirées étudiantes."],
     ["Des conditions négociées", "Quand c'est possible, on vous aide à obtenir de meilleures conditions auprès de nos partenaires pour vos événements (privatisation, tarifs de groupe)."],
     ['Un ambassadeur dans votre école', "Un membre du bureau peut devenir ambassadeur Teufy et relayer vos événements en priorité."],
@@ -149,7 +149,7 @@ export const LEGAL = (T, compte) => ({
     ]],
     ['Hébergement', ['Le site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.']],
     ['Informations sur les soirées', [
-      "Les informations (dates, horaires, lieux, prix, liens de billetterie) proviennent des pages officielles des soirées et sont vérifiées chaque jour, mais elles peuvent changer à tout moment. Vérifie toujours sur la billetterie de l'organisateur avant de sortir.",
+      "Les informations (dates, horaires, lieux, prix, liens de billetterie) proviennent des pages officielles des soirées et sont mises à jour chaque jour, mais elles peuvent changer à tout moment. Vérifie toujours sur la billetterie de l'organisateur avant de sortir.",
       "Les billets sont vendus par les organisateurs et leurs billetteries, pas par Teufy, et leur prix est fixé par l'organisateur. La commission de Teufy sur les billets vendus grâce à la plateforme est déjà comprise dans ce prix : l'acheteur ne paie aucun coût supplémentaire en passant par Teufy.",
     ]],
     ['Affiches et marques', [
@@ -166,7 +166,7 @@ export const CGU = (T, compte) => ({
   blocs: [
     ['1. Objet', [MAJ(T), `Les présentes conditions générales d'utilisation (CGU) encadrent l'accès et l'utilisation du site Teufy, guide des soirées de la Côte d'Azur et du Var, édité par ${EDITEUR(T)}. Utiliser le site vaut acceptation de ces CGU.`]],
     ['2. Accès au site', ["Le site est gratuit, sans inscription et accessible à tous. Les soirées présentées sont destinées à un public majeur : l'accès aux événements est fixé par chaque organisateur (âge minimum, tenue, pièce d'identité).", "Teufy fait le maximum pour que le site soit disponible et à jour, sans pouvoir le garantir en permanence (maintenance, panne de l'hébergeur, mise à jour)."]],
-    ['3. Les informations publiées', ["L'agenda, les fiches des lieux, les festivals et les actus sont établis à partir des sources officielles (sites, billetteries et comptes Instagram des organisateurs) et vérifiés chaque jour. Ils peuvent néanmoins changer sans préavis : seule la billetterie ou l'organisateur fait foi.", "Les tendances et compteurs reflètent des données mesurées (intérêt, engagement Instagram) et ne sont jamais achetées. Une mise en avant payée est toujours signalée comme partenariat."]],
+    ['3. Les informations publiées', ["L'agenda, les fiches des lieux, les festivals et les actus sont établis à partir des sources officielles (sites, billetteries et comptes Instagram des organisateurs) et mis à jour chaque jour. Ils peuvent néanmoins changer sans préavis : seule la billetterie ou l'organisateur fait foi.", "Les tendances et compteurs reflètent des données mesurées (intérêt, engagement Instagram) et ne sont jamais achetées. Une mise en avant payée est toujours signalée comme partenariat."]],
     ['4. Billets et liens externes', ["Teufy ne vend aucun billet. Les boutons « Billets » mènent vers les billetteries des organisateurs ou leurs revendeurs, dont les conditions de vente s'appliquent. Teufy n'est pas responsable du contenu, des prix ni du fonctionnement des sites tiers (billetteries, Instagram, Google Maps, OpenStreetMap)."]],
     ['5. Propriété intellectuelle', ["La marque Teufy, son logo, ses textes, visuels, bases de données et l'ensemble du site sont protégés. Toute reproduction ou réutilisation sans autorisation écrite est interdite.", "Teufy s'oppose expressément à toute fouille de textes et de données (text and data mining) de son site, notamment pour entraîner des systèmes d'intelligence artificielle, au sens de l'article 4 de la directive (UE) 2019/790. Cette réserve est aussi exprimée de façon lisible par machine (robots.txt, protocole TDMRep). L'extraction systématique de l'agenda ou de la base de données est interdite. La simple citation d'une page avec un lien vers Teufy reste bienvenue.", "Les affiches, logos et noms des soirées et des établissements restent la propriété de leurs titulaires et ne sont montrés que pour présenter leurs événements."]],
     ['6. Signaler un contenu', [`Tout contenu inexact, illicite ou portant atteinte à tes droits peut nous être signalé par e-mail (${T.email || 'teufy.app@gmail.com'}) ou en message privé Instagram ${compte}. Il est vérifié et, si besoin, retiré rapidement.`]],
@@ -277,7 +277,7 @@ export const FAQ = {
   chapo: "Comment on choisit les soirées, où acheter tes billets, à quoi servent les codes promo, d'où viennent nos infos : tout est ici.",
   groupes: [
     ['Teufy', [
-      ["C'est quoi Teufy ?", "Teufy, c'est le guide des soirées de la Côte d'Azur et du Var, de Montpellier à Menton. Concrètement : un agenda de toutes les soirées vérifié chaque jour sur teufyparty.com (clubs, bars, beach clubs, collectifs, festivals, soirées étudiantes), un média Instagram (@teufy_official) qui sélectionne les meilleures et une app. L'idée est simple : savoir en 10 secondes où sortir ce soir, à quel prix, et comment y aller. Teufy est une société privée monégasque."],
+      ["C'est quoi Teufy ?", "Teufy, c'est le guide des soirées de la Côte d'Azur et du Var, de Montpellier à Menton. Concrètement : un agenda des soirées mis à jour chaque jour sur teufyparty.com (clubs, bars, beach clubs, collectifs, festivals, soirées étudiantes), un média Instagram (@teufy_official) qui sélectionne les meilleures et une app. L'idée est simple : savoir en 10 secondes où sortir ce soir, à quel prix, et comment y aller. Teufy est une société privée monégasque."],
       ['Quelles villes sont couvertes ?', "Toute la Côte d'Azur, notre cœur : Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Cagnes-sur-Mer, Saint-Laurent-du-Var… Le Var aussi : Toulon, Hyères, Fréjus, Saint-Raphaël, Saint-Tropez, Sanary, Bandol. Le site présente en plus toute l'Occitanie (Montpellier, Toulouse, Nîmes, Perpignan, Sète…) et les grandes villes de France, dans des rubriques séparées pour ne pas noyer l'agenda de la Côte."],
       ["Le compte Instagram parle aussi de l'Occitanie ?", "Non : le compte Instagram reste 100 % Côte d'Azur et Var. Les soirées d'Occitanie sont uniquement sur le site, dans la rubrique Occitanie (menu Villes)."],
       ['Le site est-il gratuit ?', "Oui, entièrement : pas d'inscription, pas de compte, pas d'abonnement. Tu consultes l'agenda, tu enregistres tes favoris, tu compares les prix, et tu ne paies que ton billet, directement sur la billetterie de la soirée."],
@@ -288,7 +288,7 @@ export const FAQ = {
       ['Comment trouver vite une soirée qui me correspond ?', "Le plus rapide : écris ce que tu veux dans la recherche, comme tu le dirais à un pote. Par exemple « soirée techno ce soir à Cannes », « rap gratuit samedi Toulon » ou « house ce week-end Nice ». Teufy comprend le moment (ce soir, demain, samedi, ce week-end, cette semaine), la ville, le style de musique et le prix (gratuit, pas cher), et applique les bons filtres. S'il n'y a rien d'exact, il te montre les soirées les plus proches et te dit ce qu'il a élargi (une autre date, un autre style…)."],
       ['Je peux combiner plusieurs filtres ?', "Oui. Dans l'agenda (bouton « Chercher » sur mobile), tu peux choisir quand (ce soir, ce week-end, 7 jours, une date précise), une ou plusieurs villes, un ou plusieurs styles, un prix (gratuit, moins de 10 €) et l'accès (près de moi, tram, train, bus, parking), tout en même temps. Le nombre de soirées trouvées s'affiche en direct, et tu peux trier par date, par prix ou par soirées les plus attendues."],
       ['Que trouver sur la page « Ce soir » ?', "Les soirées de ce soir pas encore terminées, les clubs et bars ouverts ce soir (avec un compteur par ville), où manger tard après la soirée et les afters, avec leurs horaires publiés. C'est la page à ouvrir quand tu te décides au dernier moment."],
-      ['Comment vous choisissez les soirées ?', "On repère tout ce qui se passe : billetteries, clubs, organisateurs, agendas des villes, comptes Instagram. Chaque soirée est ensuite vérifiée sur sa page officielle (date, lieu, prix, lien des billets). Les soirées douteuses ou introuvables ne sont pas publiées, et notre équipe se déplace dans les spots qu'on conseille."],
+      ['Comment vous choisissez les soirées ?', "On repère tout ce qui se passe : billetteries, clubs, organisateurs, agendas des villes, comptes Instagram. Chaque fiche indique la page officielle d'où viennent la date, le lieu, le prix et le lien des billets. Une soirée sans source officielle n'est pas publiée."],
       ["L'agenda est mis à jour quand ?", "Chaque jour. Les soirées passées disparaissent automatiquement, les nouvelles arrivent dès qu'elles sont confirmées, et une soirée annulée ou déplacée est corrigée dès qu'on le sait."],
       ["Pourquoi certaines soirées n'ont pas d'affiche ?", "On ne montre que l'affiche officielle de la soirée, et on vérifie qu'elle correspond bien (date, lieu, artistes). Quand on ne la trouve pas ou qu'elle ne correspond pas, on préfère une vignette Teufy plutôt qu'une image trompeuse."],
       ["Une info est fausse ou a changé, je fais comment ?", "Écris-nous sur Instagram (@teufy_official) ou utilise le lien « Signale-la » en bas de chaque soirée : on corrige au plus vite. Avant de partir, vérifie toujours l'heure et le lieu sur la billetterie officielle, qui fait foi."],
@@ -311,8 +311,8 @@ export const FAQ = {
       ['Teufy utilise des cookies ?', "Non : Teufy ne dépose aucun cookie. Les visites sont comptées de façon anonyme, sans cookie (GoatCounter). Tes favoris et ta position (« Près de moi ») restent sur ton téléphone. Les détails sont dans la page Confidentialité et cookies."],
     ]],
     ['Organisateurs et pros', [
-      ['Comment ajouter ma soirée ?', "Gratuitement : envoie l'affiche, la date et le lien de billetterie par message Instagram (@teufy_official) ou via le formulaire de la page Partenaires. On vérifie et on l'ajoute à l'agenda."],
-      ['Quelles sont les formules pour les établissements ?', "Il existe une offre gratuite (ta soirée dans l'agenda) et des formules payantes sans engagement, présentées sur la page Partenaires : Visibilité à 20 € HT par mois, Premium à 50 € HT par mois (la plus complète : post ou reel en collaboration, stories et bilan chiffré), un post dédié à 40 € HT ou une story dédiée à 15 € HT. Le paiement se fait en ligne et ta mise en avant (badge, logo) s'active automatiquement."],
+      ['Comment ajouter ma soirée ?', "Gratuitement : envoie l'affiche, la date et le lien de billetterie par message Instagram (@teufy_official) ou via le formulaire de la page Partenaires. On l'ajoute à l'agenda."],
+      ['Quelles sont les formules pour les établissements ?', "Il existe une offre gratuite (ta soirée dans l'agenda) et des formules payantes sans engagement, présentées sur la page Partenaires : Visibilité à 20 € HT par mois, Premium à 50 € HT par mois (la plus complète : post ou reel sur le compte Teufy, stories et bilan chiffré), un post dédié à 40 € HT ou une story dédiée à 15 € HT. Le paiement se fait en ligne et ta mise en avant (badge, logo) s'active automatiquement."],
       ['Comment proposer un avantage à vos lecteurs ?', "Avec le formulaire « Propose ton avantage » de la page Partenaires (une minute) : verre offert, entrée offerte, code promo… C'est gratuit, et ton avantage est mis en avant sur la page Avantages et dans nos stories."],
       ['Comment résilier ou retrouver mes factures ?', "Depuis l'espace client accessible sur la page Partenaires (lien « Gérer mon abonnement ») : résiliation en un clic à la fin de la période en cours, carte bancaire et historique des factures."],
       ['Comment devenir ambassadeur ou BDE partenaire ?', "Tout est expliqué sur les pages Ambassadeurs et BDE · Associations, avec le formulaire pour candidater."],
@@ -320,7 +320,7 @@ export const FAQ = {
     ]],
   ],
   sourcesH2: 'Nos <em>sources</em>',
-  sourcesP: "Chaque soirée vient d'une source publique, et la page de chaque soirée indique où ses infos ont été vérifiées. Les dates, horaires et prix font toujours foi sur la billetterie officielle.",
+  sourcesP: "Chaque soirée vient d'une source publique, et la page de chaque soirée indique d'où viennent ses infos. Les dates, horaires et prix font toujours foi sur la billetterie officielle.",
   sources: [
     ['Billetteries', 'Shotgun, DICE, Resident Advisor, Eventbrite, Ticketmaster, Weezevent, Bizouk, See Tickets, HelloAsso, Billetweb, Fever, Xceed, Festik, Yurplan.'],
     ['Lieux et organisateurs', "Les sites et comptes Instagram officiels des clubs, bars, beach clubs, collectifs et festivals (comptes vérifiés par Teufy)."],
