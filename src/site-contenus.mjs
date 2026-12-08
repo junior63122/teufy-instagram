@@ -45,7 +45,7 @@ export const RENDEZ_VOUS = [
 export const PARTENAIRE = {
   titre: 'Devenir partenaire Teufy · Clubs, organisateurs, BDE, marques',
   desc: "Clubs, bars, beach clubs, organisateurs, festivals, artistes : rejoins les partenaires de Teufy, le guide des soirées de la Côte d'Azur. Agenda en six langues, posts, stories et reels.",
-  etiquette: 'Partenaires', h1: 'Remplis ta soirée avec <em>Teufy</em>',
+  etiquette: 'Partenaires', h1: 'Fais connaître ta soirée avec <em>Teufy</em>',
   chapo: "Teufy, c'est l'agenda des soirées de la Côte d'Azur et le média Instagram des 18-30 ans qui sortent. On met ta soirée devant les gens qui cherchent où sortir ce soir.",
   pourquoiH2: 'Pourquoi <em>Teufy</em>',
   pourquoi: [
