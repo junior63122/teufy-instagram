@@ -1798,7 +1798,7 @@
  "fiesta beach|frejus (saint-aygulf)": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-23T22:08:39.682Z"
+  "le": "2026-12-08T04:16:03.602Z"
  },
  "la cale seche, toulon|toulon": {
   "introuvable": true,
@@ -2429,5 +2429,25 @@
   "lat": 43.69683,
   "lng": 7.27672,
   "le": "2026-12-07T18:20:56.971Z"
+ },
+ "glass|cannes": {
+  "lat": 44.19757,
+  "lng": 5.94468,
+  "le": "2026-12-08T04:15:52.166Z"
+ },
+ "switch.place, nice|nice": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-08T04:15:55.024Z"
+ },
+ "25 rue benoit bunico - vieux nice|nice": {
+  "lat": 43.69699,
+  "lng": 7.27682,
+  "le": "2026-12-08T04:15:56.379Z"
+ },
+ "lieu secret|nice": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-08T04:15:59.298Z"
  }
 }

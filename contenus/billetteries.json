@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T20:18:44.464Z",
+ "maj": "2026-12-08T04:16:45.397Z",
  "evenements": [
   {
    "source": "dice",
@@ -18,9 +18,24 @@
   },
   {
    "source": "xceed",
-   "name": "NEW YEAR FAST PASS HIGH CLUB",
-   "start": "2026-12-31T22:59:00.000Z",
+   "name": "NEW YEAR'S EVE 2026",
+   "start": "2026-12-31T00:00:00.000Z",
    "end": "2027-01-01T04:00:00.000Z",
+   "venue": "Twiga Monte Carlo",
+   "city": "Monaco",
+   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 100,
+   "tags": [],
+   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés. Notre équipe s’engage à",
+   "popularite": null
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR FAST PASS HIGH CLUB",
+   "start": "2026-12-31T22:00:00.000Z",
+   "end": "2027-01-01T05:00:00.000Z",
    "venue": "High Club",
    "city": "Nice",
    "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
@@ -59,21 +74,6 @@
    "price": 20,
    "tags": [],
    "description": "Jeudi 17décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null
-  },
-  {
-   "source": "xceed",
-   "name": "NEW YEAR'S EVE 2026",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": "2027-01-01T04:00:00.000Z",
-   "venue": "Twiga Monte Carlo",
-   "city": "Monaco",
-   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
-   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
-   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
-   "price": 100,
-   "tags": [],
-   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés. Notre équipe s’engage à",
    "popularite": null
   },
   {
@@ -704,21 +704,6 @@
    "price": 0,
    "tags": [],
    "description": "​Tu es de Nice ou de ses environs ? Alors cette soirée de réseautage est faite pour toi !",
-   "popularite": null
-  },
-  {
-   "source": "eventbrite",
-   "name": "Reading hour (Nice)",
-   "start": "2026-12-07T17:00:00.000Z",
-   "end": "2026-12-07T18:00:00.000Z",
-   "venue": "Jardin Albert 1er",
-   "city": "Nice",
-   "address": "2-16 Avenue de Verdun 06000 Nice",
-   "url": "https://www.eventbrite.co.uk/e/reading-hour-nice-tickets-1995469510021",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189465397%2F2830687274421%2F1%2Foriginal.20260723-115749?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0f687c004ce8dc53a0d9e7d0e2d25816",
-   "price": 0,
-   "tags": [],
-   "description": "Take a moment to slow down, and just read a good book.",
    "popularite": null
   },
   {
@@ -1415,17 +1400,17 @@
  "en_panne": [
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/parties/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
-  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
   "https://www.eventbrite.fr/d/france--nice/music--events/",
-  "https://shotgun.live/fr/cities/nice",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
-  "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
-  "https://www.eventbrite.fr/d/france--toulon/music--events/",
+  "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+  "https://www.eventbrite.fr/d/france--antibes/nightlife/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
+  "https://www.eventbrite.fr/d/france--toulon/music--events/",
+  "https://shotgun.live/fr/cities/nice",
   "https://allevents.in/nice/all",
   "https://allevents.in/toulon/all"
  ]
