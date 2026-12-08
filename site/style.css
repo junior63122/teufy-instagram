@@ -2025,3 +2025,57 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
 /* 08/12/2026 (panel tour 2) : en arabe, l'étiquette « Illustration » chevauchait le nom du lieu (aligné à droite) : elle passe à gauche. */
 [dir=rtl] .vignette .illustration{right:auto;left:10px}
 @media(max-width:759px){[dir=rtl] .liste .carte .vignette .illustration{right:auto;left:4px}}
+
+/* ---------------------------------------------------------------------------------------------------------------
+   08/12/2026 (panel critique simulé, tour 3, lot « style3 »). Marche avec le HTML déjà en ligne et le prochain.
+   --------------------------------------------------------------------------------------------------------------- */
+/* 1. Fiche sans affiche : la photo d'illustration remplissait la moitié haute du cadre (« .fiche-affiche img{height:auto} »
+   l'emportait sur la vignette). Elle couvre toute la vignette, sans déformation, et le cadre prend le format de la photo
+   (3:2) : plus de grand aplat vide, et l'image n'est plus agrandie au-delà de sa taille (pas de flou). */
+.affiche-fiche:has(>.vignette.avec-photo-lieu){aspect-ratio:3/2}
+.fiche-affiche .vignette img.vignette-ville,.vignette>img.vignette-ville{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:50% 50%}
+.affiche-fiche .vignette img.vignette-ville{filter:saturate(.95) brightness(.82)} /* aucun texte par-dessus sur la fiche */
+/* 2. Mot « Illustration » : petite étiquette discrète et lisible dans un coin (jamais sur le titre ni sur la ville). */
+.vignette em.illustration{max-width:calc(100% - 16px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:0.6875rem;font-weight:600;letter-spacing:.02em;text-transform:none;line-height:1.3;padding:2px 8px;background:#0b0b0fcc;color:#fff;pointer-events:none}
+.affiche:has(em.illustration) .ville-tag{max-width:calc(100% - 120px)}
+[dir=rtl] .affiche:has(em.illustration) .ville-tag{left:auto;right:12px}
+@media(max-width:759px){
+  .liste .carte .vignette em.illustration{font-size:0.625rem;line-height:1.3;right:4px;bottom:4px;padding:1px 5px;letter-spacing:0;max-width:calc(100% - 8px)}
+  [dir=rtl] .liste .carte .vignette em.illustration{right:auto;left:4px}
+}
+/* 3. Pastilles « ouvert » et point « Live » : 3 pulsations puis fixes (≈ 200 animations sans fin sur Ce soir),
+   rien du tout avec « réduire les animations ». */
+.lieu-statut.ouvert::before{animation:pulse-ouvert 2s ease-out 3}
+.point,.repere.en-cours{animation-iteration-count:3}
+@media(prefers-reduced-motion:reduce){.lieu-statut.ouvert::before,.point,.repere.en-cours{animation:none!important}}
+/* 4. Petits liens (« source » des lieux, fil d'Ariane, « Voir la soirée ») : zone tactile d'au moins 24 x 44 px
+   (WCAG 2.2 AA 2.5.8 : 24 px minimum, ici avec un espacement). « Voir la soirée » (21 px) est assez espacé du bouton Billets. */
+.lieu-maj a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:44px;padding:0 8px;margin-block:-4px;text-decoration:underline;text-underline-offset:2px}
+.ariane a{display:inline-flex;align-items:center;min-height:32px;min-width:32px;padding-inline:4px;margin-inline:-4px}
+.ariane{align-items:center}
+/* 5. Contraste forcé (Windows) : le logo blanc disparaissait sur le fond clair. On garde son fond nuit. */
+@media(forced-colors:active){
+  img[src*="img/logo-"]{forced-color-adjust:none;background:#0b0b0f;border-radius:8px}
+  .lieu-statut::before{forced-color-adjust:none;background:CanvasText}
+}
+/* 6. Titre de la fiche soirée : il suit le réglage « grand texte » (rem), au lieu de rester figé à 30 px. */
+main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
+/* 7. Tuiles de chiffres (page Partenaires) : plus de trou à droite quand il n'y a que 2 tuiles (ou 1, ou 4). */
+.tarifs-preuves{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+@media(min-width:760px){
+  .chiffres-teufy li:first-child:nth-last-child(1){grid-column:1/-1}
+  .chiffres-teufy li:first-child:nth-last-child(2),.chiffres-teufy li:first-child:nth-last-child(2)~li,
+  .chiffres-teufy li:first-child:nth-last-child(4),.chiffres-teufy li:first-child:nth-last-child(4)~li{grid-column:span 3}
+}
+/* 8. « Ouverts ce soir » (accueil) : tuiles avec la vraie image du lieu en grand (72 px, coins arrondis au lieu d'un
+   rond de 48 px), 2 par ligne sur téléphone, 6 sur une ligne sur ordinateur. Rien d'inventé : l'image est celle du lieu. */
+.pas-ce-soir .pcs-lieux{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px}
+@media(max-width:759px){.pas-ce-soir .pcs-lieux{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pas-ce-soir .pcs-lieux .fiche-lieu.lieu-mini{flex-direction:column;align-items:flex-start;gap:10px;padding:12px;min-width:0;transition:border-color .2s,background .2s}
+.pas-ce-soir .pcs-lieux .fiche-lieu.lieu-mini:hover{background:#ffffff0f}
+.pas-ce-soir .pcs-lieux .lieu-mini img{width:72px;height:72px;border-radius:16px;object-fit:cover;background:#ffffff14;box-shadow:0 10px 22px -10px #000,0 0 0 1px #ffffff1f}
+.pas-ce-soir .pcs-lieux .lieu-mini>span{width:100%;gap:3px}
+.pas-ce-soir .pcs-lieux .lieu-mini small{font-size:0.6875rem;letter-spacing:.05em;line-height:1.3}
+.pas-ce-soir .pcs-lieux .lieu-mini b{font-size:1.0625rem;line-height:1.2}
+.pas-ce-soir .pcs-lieux .lieu-statut{margin-top:4px;padding:0;background:none;border-radius:0;gap:6px;font-size:0.8125rem;line-height:1.3;max-width:100%;align-items:flex-start}
+.pas-ce-soir .pcs-lieux .lieu-statut::before{margin-top:.32em;flex:none}

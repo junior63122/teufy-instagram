@@ -118,10 +118,14 @@ function htmlPasCeSoir(L, { ouverts = null, lienLieux, prochaine = null, lieux =
   return `<span class="pcs-titre">${t.titre}${phrase}</span><span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.lien}</a>${proch}</span>`;
 }
 // Lieux de la source cachée de l'accueil, ouverts ou qui ouvrent ce soir (statut calculé par le script), les ouverts d'abord.
-function lieuxOuvertsSource(doc, n = 6) {
+// 08/12/2026 (panel tour 3) : à statut égal, Nice d'abord (Monaco et Toulon passaient avant, dans l'ordre de la source) ;
+// avec une ville choisie dans les filtres, seulement les lieux de cette ville (le bloc ne disparaît plus).
+function lieuxOuvertsSource(doc, n = 6, villes = null) {
   const RANG = { soiree: 0, ouvert: 0, bientot: 1 };
-  return [...doc.querySelectorAll('#soir-lieux-source .fiche-lieu')].filter((x) => x.dataset.statut in RANG)
-    .sort((a, b) => RANG[a.dataset.statut] - RANG[b.dataset.statut]).slice(0, n).map((x) => x.outerHTML);
+  const tete = (x) => (x.dataset.ville === 'nice' ? 0 : 1);
+  return [...doc.querySelectorAll('#soir-lieux-source .fiche-lieu')]
+    .filter((x) => x.dataset.statut in RANG && (!villes || !villes.size || villes.has(x.dataset.ville)))
+    .sort((a, b) => RANG[a.dataset.statut] - RANG[b.dataset.statut] || tete(a) - tete(b)).slice(0, n).map((x) => x.outerHTML);
 }
 // Accueil (toutes langues) : d'après l'adresse canonique de la page.
 function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
@@ -791,6 +795,8 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
       const ouv = lieuxOuvertsSource(document);
       if (ouv.length) p.classList.add('pcs-avec-lieux');
       p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineSoiree(cartes), lieux: ouv }, echap);
+      // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
+      if (ouv.length) p.villes = (villes) => { const o = lieuxOuvertsSource(document, 6, villes); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
       l.before(p);
     } }
   document.querySelectorAll('.la-plus .carte').forEach((c) => { if (c.dataset.jour < auj) c.closest('.la-plus').hidden = true; });
@@ -932,7 +938,10 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
     garderFiltres();
     document.querySelectorAll('.reinit-filtres').forEach((b) => { b.hidden = !filtresActifs(); });
     // Pendant une recherche ou avec des filtres, l'encadré « pas de soirée ce soir » de l'accueil n'a plus de sens.
+    // Exception (panel tour 3) : seule une ville est choisie → les lieux ouverts de cette ville restent affichés.
     document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = !!(etat.q || filtresActifs()); });
+    const seuleVille = etat.ville.size && !etat.q && etat.quand === 'tout' && etat.prix === 'tout' && etat.moment === 'tout' && !etat.style.size && !etat.acces.size;
+    document.querySelectorAll('.pcs-accueil').forEach((p) => { if (!p.villes) return; if (seuleVille) p.hidden = !p.villes(etat.ville); else if (!etat.ville.size) p.villes(null); });
     limite = PAS;
     visibles = 0;
     for (const c of cartes) {
