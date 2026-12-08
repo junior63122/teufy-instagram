@@ -41,7 +41,7 @@ export function corrigerNuit(e) {
   // « vendredi 27 » ou « 27 novembre » (24/11/2026 : « Soirée Shatta 26 novembre », affiche « Jeudi 26 novembre 00h-05h », lue à
   // 0 h le 26 et donc affichée mercredi 25).
   const mois = MOIS[+p.month - 1];
-  if (new RegExp(`\\b${jour}\\s+${d}\\b|\\b${d}(er)?\\s+${mois}\\b`).test(texte(e))) return { ...e, start: new Date(t + 864e5).toISOString(), ...(e.end && Date.parse(e.end) ? { end: new Date(Date.parse(e.end) + 864e5).toISOString() } : {}), _nuit_corrigee: true };
+  if (new RegExp(`\\b${jour}\\s+${d}\\b|\\b${d}(er)?\\s+${mois}\\b`).test(texte(e))) return { ...e, start: new Date(t + 864e5).toISOString(), ...(e.end && Date.parse(e.end) && Date.parse(e.end) <= t + 864e5 ? { end: new Date(Date.parse(e.end) + 864e5).toISOString() } : {}) /* fin déjà après le nouveau début (Twiga, 31/12 1 h → 1er/01 5 h) : gardée, 08/12/2026 */, _nuit_corrigee: true };
   return e;
 }
 

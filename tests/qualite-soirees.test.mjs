@@ -170,3 +170,12 @@ test('ville d\'après le lieu même quand les autres soirées écrivent la ville
   ];
   assert.equal(corrigerVilles(ev)[0].city, 'Mandelieu-la-Napoule');
 });
+
+// 08/12/2026 : Xceed donne le réveillon du Twiga « 31/12 à 1 h » (en fait 1 h le 1er janvier) avec une fin déjà juste
+// (1er janvier 5 h) : le début est décalé d'un jour, la fin ne l'est pas (sinon soirée de 28 h).
+test('réveillon lu à 1 h le 31 : début décalé, fin gardée', async () => {
+  const { corrigerNuit } = await import('../src/qualite-soirees.mjs');
+  const r = corrigerNuit({ name: "NEW YEAR'S EVE 2026", start: '2026-12-31T00:00:00.000Z', end: '2027-01-01T04:00:00.000Z', description: '31 décembre 2026 – À partir de 1h00 Célébrez le réveillon' });
+  assert.equal(r.start, '2027-01-01T00:00:00.000Z');
+  assert.equal(r.end, '2027-01-01T04:00:00.000Z');
+});
