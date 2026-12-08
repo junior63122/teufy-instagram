@@ -922,8 +922,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   NOTIF.soirs = Object.fromEntries(Object.entries(NOTIF.soirs).sort().filter(([j]) => j >= cle(new Date(now.getTime() - 864e5).toISOString())).slice(0, 4));
   const compte = config.compte || '@teufy_official';
   const T = { ...TEUFY, ...(config.site || {}) };
-  // Nombre de partenaires = ceux réellement affichés, arrondi à la dizaine inférieure (23/11/2026 : « plus de 200 » annoncés, 163 affichés).
-  { const n = (partenaires || []).filter((p) => p.nom && p.fichier).length; T.nbPartenaires = String(n >= 20 ? Math.floor(n / 10) * 10 : n); T.partenaires = `plus de ${T.nbPartenaires}`; }
+  // Nombre total de partenaires annoncé : « plus de 200 » partout (décision du directeur du 08/12/2026, source de vérité),
+  // lu dans config.site.partenaires. La vitrine de la page Partenaires compte, elle, les logos réellement affichés.
+  { const m = String(T.partenaires || '').match(/\d+/); T.nbPartenaires = m ? m[0] : '200'; T.partenaires = `plus de ${T.nbPartenaires}`; }
   GOOGLE = (config.site?.google_verification || '').trim(); BING = (config.site?.bing_verification || '').trim();
   // Domaine propre (ex. teufyparty.com) : fichier CNAME lu par GitHub Pages ; vide = adresse GitHub Pages.
   const domaine = (config.site?.domaine || '').trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
