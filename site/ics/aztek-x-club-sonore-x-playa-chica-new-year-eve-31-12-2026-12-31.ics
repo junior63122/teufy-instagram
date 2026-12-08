@@ -4,15 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31@teufy
-DTSTAMP:20261208T182455Z
+DTSTAMP:20261208T192641Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
 SUMMARY:Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
 LOCATION:Playa Chica\, Mandelieu-la-Napoule
 DESCRIPTION:Le réveillon électro du 31 décembre signé Aztek et Club Son
- ore en bord de mer.\nBillets : https://shotgun.live/fr/organizers/club-son
- ore\nVia Teufy @teufy_official
-URL:https://shotgun.live/fr/organizers/club-sonore
+ ore en bord de mer.\nVia Teufy @teufy_official
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

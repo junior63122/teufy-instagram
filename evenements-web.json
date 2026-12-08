@@ -1586,7 +1586,8 @@
         "psytrance",
         "dub",
         "house",
-        "tribe"
+        "tribe",
+        "Techno"
       ],
       "description": "Le samedi 26 décembre, L’Antre ouvre ses portes à 21 h pour la Xmas Party by Nightcore. Avant de 21 h à 02h30, le line‑up propose techno, hard rave, psytrance, dub, house et tribe. Tickets 5 € en before, achetables sur Shotgun ou sur place, vestiaire inclus. Le club dispose d’une climatisation puissante, d’un système de lumière pro et d’un son Martin Audio. Dress code festif, 18+, entrée libre jusqu’à 02 h30, after possible jusqu’à 9 h.",
       "public_cible": 0.95,
@@ -1595,12 +1596,18 @@
       "buzz_raison": "Première soirée de fin d’année, forte visibilité sur Instagram et potentiel de sold‑out.",
       "accroche": "Xmas Party by Nightcore : un before explosif pour lancer les fêtes de fin d’année.",
       "instagram": [
-        "lantretechno"
+        "lantretechno",
+        "nightcore_musicoff"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgYce0-EVTu/",
       "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram @lantretechno",
+        "instagram.com"
+      ]
     },
     {
       "source": "web",
@@ -5185,8 +5192,33 @@
       "instagram": [
         "bulldogpompeipub"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Rooftop New Year",
+      "start": "2027-01-01T19:00:00.000Z",
+      "venue": "Victoria Maison Albar, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgsHVB_DdWx/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/945581670_18120790391030968_7566958197278913970_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LDoGm24GXz4Q7kNvwHGZKbk&_nc_oc=AdrHt3vnjRFmHnVUzvfhRRa_f0KJ2ArCH7lBnRX8-FeyH0JRd5LjvM7Rm9cqzIjaVvI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y9TkB8a_1j7tCnASgnYhzQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVYZ_393pgdrIgKP7MCrH9xaRUdic_t8bdR9RQdiy813w&oe=6B1E32BE",
+      "price": null,
+      "tags": [
+        "House",
+        "Electronic"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Rooftop party du 1er janvier à Victoria Maison Albar, Nice, avec Alac Music.",
+      "instagram": [
+        "charpagency",
+        "alac.music"
+      ]
     }
   ],
-  "maj_instagram": "2026-12-08T18:16:08.159Z",
+  "maj_instagram": "2026-12-08T19:18:49.691Z",
   "echec_web": "2026-12-08T14:17:29.415Z"
 }

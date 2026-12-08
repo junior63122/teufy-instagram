@@ -4,15 +4,17 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:mungo-s-hi-fi-2026-12-12@teufy
-DTSTAMP:20261208T182455Z
+DTSTAMP:20261208T192641Z
 DTSTART:20261212T210000Z
 DTEND:20261213T020000Z
 SUMMARY:Mungo’S Hi Fi
 LOCATION:Le 109\, Nice
 DESCRIPTION:Red Echoes fait vibrer le club Le 109 avec une nuit electro
- ‑techno deep et dub‑influenced.\nBillets : https://www.jds.fr/provence
- -alpes-cote-d-azur/agenda/electro-335_B\nVia Teufy @teufy_official
-URL:https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B
+ ‑techno deep et dub‑influenced.\nBillets : https://www.ticketmaster.fr
+ /fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086\nVia Teufy @teufy_of
+ ficial
+URL:https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idman
+ if/677086
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
