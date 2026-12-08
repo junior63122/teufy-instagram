@@ -44,30 +44,33 @@ export const RENDEZ_VOUS = [
 // --- Pages « pros » ----------------------------------------------------------------------------------------
 export const PARTENAIRE = {
   titre: 'Devenir partenaire Teufy · Clubs, organisateurs, BDE, marques',
-  desc: "Clubs, bars, beach clubs, organisateurs, festivals, artistes : rejoins les partenaires de Teufy, le guide des soirées de la Côte d'Azur. Agenda vérifié, posts en collaboration, stories et reels.",
+  desc: "Clubs, bars, beach clubs, organisateurs, festivals, artistes : rejoins les partenaires de Teufy, le guide des soirées de la Côte d'Azur. Agenda en six langues, posts, stories et reels.",
   etiquette: 'Partenaires', h1: 'Remplis ta soirée avec <em>Teufy</em>',
   chapo: "Teufy, c'est l'agenda des soirées de la Côte d'Azur et le média Instagram des 18-30 ans qui sortent. On met ta soirée devant les gens qui cherchent où sortir ce soir.",
   pourquoiH2: 'Pourquoi <em>Teufy</em>',
   pourquoi: [
     ["Un public qui sort vraiment", "Les 18-30 ans de Nice, Cannes, Antibes et Monaco qui cherchent leur prochaine soirée, au moment où ils la cherchent."],
-    ['Un agenda vérifié chaque jour', "Chaque soirée est vérifiée sur sa page officielle : date, heure, lieu, prix et lien de billetterie. Ce sérieux fait revenir les gens."],
+    // 08/12/2026 (panel tour 2) : « agenda vérifié chaque jour » est une affirmation à prouver (registre agenda_verifie) :
+    // on décrit ce qui est fait, sans promesse.
+    ['Les infos de la source officielle', "Date, heure, lieu, prix et lien de billetterie sont repris de la page officielle de la soirée (billetterie ou organisateur), et chaque fiche indique sa source."],
     ['Six langues, Google compris', "Le site est traduit en anglais, italien, espagnol, chinois et arabe, et chaque soirée a sa page optimisée pour Google : les touristes et les étudiants étrangers te trouvent aussi."],
     ['Le lien direct vers ta billetterie', "Le bouton « Billets » envoie directement sur ta page Shotgun, DICE, Weezevent ou ton site."],
   ],
   offreH2: 'Ce que Teufy fait pour <em>toi</em>',
   offre: [
-    ["Ta soirée dans l'agenda", "Elle apparaît sur le site (dans 6 langues), dans la page de ta ville et de ton style, avec ton affiche officielle et le plan d'accès au lieu."],
-    ['Le carrousel du lundi', "Chaque lundi, Teufy publie la sélection des meilleures soirées de la semaine. Les plus attendues sont publiées en collaboration avec l'organisateur."],
-    ['Posts en collaboration et stories', "Ta soirée relayée sur le compte Teufy, ton compte identifié sur ton affiche pour que l'audience arrive chez toi."],
+    // 08/12/2026 (panel tour 2) : promesses alignées sur ce qui est vraiment fait (affiche seulement si l'organisateur l'envoie,
+    // plus de carrousel du lundi, plus d'invitations en collaboration ni d'annonces de dernière minute : décisions du directeur).
+    ["Ta soirée dans l'agenda", "Elle apparaît sur le site (dans 6 langues), dans la page de ta ville et de ton style, avec le plan d'accès au lieu, et ton affiche officielle dès que tu nous l'envoies."],
+    ['Les sélections de la semaine', "Chaque semaine, Teufy publie sur Instagram des sélections de soirées (petits prix, techno, week-end). Ta soirée peut y être retenue."],
+    ['Stories', "Ta soirée relayée en story sur le compte Teufy, avec ton compte mentionné pour que l'audience arrive chez toi."],
     ['Reels et contenus sur mesure', "Annonce de line-up, ouverture de billetterie, aftermovie, présentation de ton lieu : on en parle ensemble."],
-    ["Annonces urgentes", "Line-up dévoilé, date ajoutée, billetterie qui ouvre : la veille Teufy repère les grosses annonces et peut les publier dans l'heure."],
   ],
   pourQuiH2: 'Pour <em>qui</em> ?',
   pourQui: ['Clubs et discothèques', 'Bars et rooftops', 'Beach clubs et plages privées', 'Organisateurs et collectifs', 'Festivals', 'DJ et artistes', 'BDE et associations', 'Marques et lieux'],
   etapesH2: 'Comment ça <em>marche</em>',
   etapes: [
     ['Écris-nous sur Instagram', 'Présente ton lieu ou ton projet, ton compte Instagram et tes prochaines dates.'],
-    ['On en parle', "On te propose ce qui colle à ta soirée : agenda, carrousel, collaboration, reel."],
+    ['On en parle', "On te propose ce qui colle à ta soirée : agenda, carrousel, story, reel."],
     ['Ta soirée est en ligne', "Elle apparaît sur le site et sur Instagram. Envoie-nous tes nouvelles dates au fil de l'eau."],
   ],
   faq: [
@@ -130,7 +133,10 @@ export const BDE = {
 export const RE_ETUDIANT = /[ée]tudiant|student|\bbde\b|\bbds\b|erasmus|\besn\b|integ|campus|universit|[ée]cole|skema|edhec|iae|polytech|kedge|ipag|sup de co/i;
 export const RE_FESTIVAL = /festival|open ?air|fest\b|plages [ée]lectroniques|nuits (du sud|carr[ée]es)|jazz [àa] juan/i;
 
-const EDITEUR = (T) => `${T.raison_sociale || 'Teufy'}${T.forme ? `, ${T.forme}` : ''}${T.siren ? `, SIREN ${T.siren}` : T.siret ? `, SIRET ${T.siret}` : ''}${T.adresse ? `, ${T.adresse}` : ''}${T.fondation ? `, créée en ${T.fondation}` : ''}`;
+// Date de création (source de vérité : février 2022, décision du fondateur du 08/12/2026) : « 2022-02 » → « février 2022 ».
+const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+export const dateFondation = (f) => { const m = String(f || '').match(/^(\d{4})-(\d{2})/); return m ? `${MOIS_FR[Number(m[2]) - 1]} ${m[1]}` : String(f || ''); };
+const EDITEUR = (T) => `${T.raison_sociale || 'Teufy'}${T.forme ? `, ${T.forme}` : ''}${T.siren ? `, SIREN ${T.siren}` : T.siret ? `, SIRET ${T.siret}` : ''}${T.adresse ? `, ${T.adresse}` : ''}${T.fondation ? `, créée en ${dateFondation(T.fondation)}` : ''}`;
 const MAJ = (T) => `Dernière mise à jour : ${T.maj_legales || '2026'}.`;
 
 export const LEGAL = (T, compte) => ({
