@@ -300,6 +300,14 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     }
   }
   window.__regrouper = regrouper;
+  // Localisation (08/12/2026, directeur sur iPhone : « ça ne me demande même pas l'autorisation ») : quand le téléphone a déjà
+  // bloqué la position pour le site, aucune fenêtre ne s'affiche. On dit pourquoi et comment débloquer, selon l'erreur.
+  const erreurGeo = (e) => { const L = (document.documentElement.lang || 'fr').slice(0, 2), fr = L === 'fr', ios = /iPhone|iPad|iPod/.test(navigator.userAgent), insta = /Instagram|FBAN|FBAV/.test(navigator.userAgent);
+    if (e && e.code === 1) return insta ? (fr ? 'Instagram bloque la localisation : ouvre teufyparty.com dans Safari (••• puis « Ouvrir dans le navigateur »), ou choisis ta ville.' : 'Instagram blocks location: open teufyparty.com in your browser, or pick your city.')
+      : ios ? (fr ? 'Ton iPhone bloque la localisation pour ce site : touche « aA » dans la barre d\'adresse, Réglages du site web, Localisation : Demander. Sinon : Réglages, Confidentialité, Service de localisation, Sites Safari. Ou choisis ta ville.' : 'Your iPhone blocks location for this site: tap “aA” in the address bar, Website Settings, Location: Ask. Or pick your city.')
+      : (fr ? 'Localisation bloquée pour ce site : autorise-la dans les réglages du navigateur (cadenas à gauche de l\'adresse), ou choisis ta ville.' : 'Location blocked for this site: allow it in your browser settings (padlock next to the address), or pick your city.');
+    return fr ? 'Position introuvable pour l\'instant (réseau ou GPS) : réessaie dehors, ou choisis ta ville.' : 'Location unavailable right now: try again, or pick your city.'; };
+  const toastLong = (m) => { toast(m); clearTimeout(toast.t); toast.t = setTimeout(() => { const t = document.querySelector('.toast'); if (t) t.hidden = true; }, 9000); }; // le temps de lire la marche à suivre
   // « Près de moi » (13/11, directeur : « des gens ne veulent que ce qui est autour d'eux ») : sur Ce soir, Manger tard
   // et After, un tap trie TOUT par distance (soirées, boîtes, bars, restos, snacks) et affiche « à 350 m ».
   {
@@ -308,7 +316,7 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
       if (moi) { ok(true); return; }
       if (!navigator.geolocation) { toast(T.geoImpossible || 'Localisation impossible'); ok(false); return; }
       if (T.geoAttente) toast(T.geoAttente);
-      navigator.geolocation.getCurrentPosition((p) => { moi = [p.coords.latitude, p.coords.longitude]; ok(true); }, () => { toast(T.geoRefus || 'Localisation refusée'); ok(false); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
+      navigator.geolocation.getCurrentPosition((p) => { moi = [p.coords.latitude, p.coords.longitude]; ok(true); }, (e) => { toastLong(erreurGeo(e)); ok(false); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
     });
     const metres = (a, b) => Math.round(Math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * Math.cos(a[0] * Math.PI / 180)));
     const txt = (m) => (m < 1000 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`);
@@ -828,7 +836,7 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   const demanderPosition = () => new Promise((ok) => {
     if (!navigator.geolocation) { toast(T.geoImpossible); ok(false); return; }
     if (T.geoAttente) toast(T.geoAttente); // tout de suite : la demande d'autorisation peut rester sans réponse
-    navigator.geolocation.getCurrentPosition((p) => { position = { lat: p.coords.latitude, lng: p.coords.longitude }; ok(true); }, () => { toast(T.geoRefus); ok(false); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
+    navigator.geolocation.getCurrentPosition((p) => { position = { lat: p.coords.latitude, lng: p.coords.longitude }; ok(true); }, (e) => { toastLong(erreurGeo(e)); ok(false); }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
   });
   document.addEventListener('click', async (ev) => {
     const b = ev.target.closest('.filtres .groupe button'); if (!b) return;
