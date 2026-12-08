@@ -46,7 +46,7 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
           if (document.documentElement.scrollWidth > W + 2) S.push(`la page déborde sur le côté (${document.documentElement.scrollWidth} px pour ${W})`);
           // 2. Décor (neige, guirlande…) DEVANT un texte : on rend le décor cliquable un instant et on regarde ce qui est au
           // centre de chaque texte du premier écran.
-          const decor = [...document.querySelectorAll('.decor-saison i, .decor-saison i *, .guirlande')]; // les flocons eux-mêmes (la couche entière couvre l'écran)
+          const decor = [...document.querySelectorAll('.decor-saison i, .decor-saison i *, .guirlande, canvas.decor-hero')]; // flocons (ancienne couche) ou neige dessinée dans le haut de page (08/12/2026)
           const textes = [...document.querySelectorAll('h1, h2, h3, p, a, button, label, li, span')].filter((e) => vis(e) && e.getBoundingClientRect().top < H && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim().length > 2));
           if (decor.length) {
             decor.forEach((d) => { d.dataset.pe = d.style.pointerEvents; d.style.pointerEvents = 'auto'; });
@@ -59,7 +59,7 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
           const coupes = [...document.querySelectorAll('h1, h2, h3, button, .bouton, nav a')].filter((e) => vis(e) && e.getBoundingClientRect().top < H * 2 && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).textOverflow !== 'ellipsis' && /hidden|clip/.test(getComputedStyle(e).overflowX));
           if (coupes.length) S.push(`texte coupé : ${coupes.slice(0, 3).map(nomEl).join(' ; ')}`);
           // 4. Grand vide : plus de 40 % de la hauteur d'écran sans texte, image ni champ dans les 2 premiers écrans.
-          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure')].filter((e) => vis(e) && !e.closest('.decor-saison, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
+          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure')].filter((e) => vis(e) && !e.closest('.decor-saison, canvas.decor-hero, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
             .map((e) => { const r = e.getBoundingClientRect(); return [r.top + scrollY, r.bottom + scrollY]; }).filter(([t]) => t < H * 2).sort((a, b) => a[0] - b[0]);
           let fin = 0, vide = 0, ou = 0; for (const [t, bas] of blocs) { if (t - fin > vide) { vide = t - fin; ou = fin; } fin = Math.max(fin, bas); }
           if (vide > H * 0.4) S.push(`grand vide de ${Math.round(vide)} px (${Math.round(vide / H * 100)} % de l'écran) à ${Math.round(ou)} px du haut`);
