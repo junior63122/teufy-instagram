@@ -1923,6 +1923,9 @@ const collage = (base, k, logos = null, images = null, seules = false) => {
 };
 const ICO_PARTAGE = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11H6.5A1.5 1.5 0 0 0 5 12.5v7A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-7a1.5 1.5 0 0 0-1.5-1.5H16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const boutonPartage = (label, cls = '') => `<button type="button" class="partager icone-rond${cls ? ` ${cls}` : ''}" aria-label="${esc(label)}" title="${esc(label)}">${ICO_PARTAGE}</button>`;
+// Affiches à mettre en tête de page (08/12/2026, revue visuelle : premier écran sans aucune soirée sur l'accueil, les villes et
+// les styles) : les soirées des 7 prochains jours qui ont une affiche, les plus attendues d'abord.
+const affichesTete = (soirees, now = new Date()) => soirees.filter((x) => x.affiche && Date.parse(x.debut) < now.getTime() + 7 * 864e5).sort((a, b) => (b.buzz ?? 0) - (a.buzz ?? 0)).concat(soirees.filter((x) => x.affiche && Date.parse(x.debut) >= now.getTime() + 7 * 864e5)).map((x) => x.affiche).filter((a, i, l) => l.indexOf(a) === i).slice(0, 8);
 const heroCourt = ({ base, photo, video, alt, etiquette, h1, p, live = false, k = 0, logos = null, images = null, seules = false, partage = '', actions = '' }) => `<section class="hero court${photo ? '' : ' sans-photo'}">
   ${photo ? `<div class="hero-media">${fond(base, photo, video, alt)}</div>` : `<div class="hero-deco" aria-hidden="true"><span></span><span></span><span></span></div>${collage(base, k, logos, images, seules)}`}
   <div class="hero-texte">
@@ -1954,8 +1957,9 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
   const ctx = { lang, t, tr, base, T, partenaires };
   const populaires = PAGES_STYLES.filter((k) => soirees.some((s) => s.styles.includes(k)));
   const faq = t.faqHome;
-  const corps = `<section class="hero">
-  <div class="hero-media"><div class="diaporama n${DIAPORAMA.length}" aria-hidden="true">${DIAPORAMA.map((f, i) => { const img = image(base, `site/img/${f}.jpg`, { sizes: TAILLE_HERO, attrs: `class="hero-photo" style="--i:${i}"${i ? '' : ' fetchpriority="high"'}` }); return i ? img.replace(' src="', ' data-src="').replace(' srcset="', ' data-srcset="') : img; }).join('')}</div></div>
+  const tete = affichesTete(soirees, now), avecAffiches = tete.length >= 3 && collage(base, 0, null, tete);
+  const corps = `<section class="hero${avecAffiches ? ' court sans-photo hero-affiches' : ''}">
+  ${avecAffiches ? `<div class="hero-deco" aria-hidden="true"><span></span><span></span><span></span></div>${avecAffiches}` : `<div class="hero-media"><div class="diaporama n${DIAPORAMA.length}" aria-hidden="true">${DIAPORAMA.map((f, i) => { const img = image(base, `site/img/${f}.jpg`, { sizes: TAILLE_HERO, attrs: `class="hero-photo" style="--i:${i}"${i ? '' : ' fetchpriority="high"'}` }); return i ? img.replace(' src="', ' data-src="').replace(' srcset="', ' data-srcset="') : img; }).join('')}</div></div>`}
   <div class="hero-texte">
     <p class="etiquette">${esc(t.heroEtiquette)}</p>
     <h1>${t.heroH1}</h1>
@@ -1991,7 +1995,7 @@ function pageVille({ lang, t, tr, base, compte, T, chemin, v, soirees, now, maj 
   const ville = t.villes[v.cle];
   const n = soirees.filter((s) => s.jour === cle(now.toISOString())).length;
   const faq = t.faq(ville, n);
-  const corps = `${heroCourt({ partage: t.partager, base, photo: v.photo, video: v.video, images: v.photo ? null : soirees.filter((x) => x.affiche).map((x) => x.affiche), k: 8, alt: ville, etiquette: t.villeEtiquette(ville), h1: t.villeH1(esc(ville)), p: `${esc(t.intro[v.cle])} ${esc(t.villeN(soirees.length))}`, live: true })}
+  const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees, now).length >= 3 ? { photo: null, images: affichesTete(soirees, now) } : { photo: v.photo, video: v.video, images: null }), k: 8, alt: ville, etiquette: t.villeEtiquette(ville), h1: t.villeH1(esc(ville)), p: `${esc(t.intro[v.cle])} ${esc(t.villeN(soirees.length))}`, live: true })}
 ${ceSoir(t, soirees, base, lang)}
 ${agenda(soirees, { t, base, lang, filtresVille: false })}
 ${blocFaq(esc(t.faqH2(ville)), faq)}
@@ -2003,7 +2007,7 @@ ${blocOrga({ t, tr, base, handle: compte.replace(/^@/, ''), lang })}`;
 function pageStyle({ lang, t, tr, base, compte, T, chemin, cleStyle, soirees, maj }) {
   const st = STYLES_MUSIQUE.find((x) => x.cle === cleStyle);
   const nom = nomStyle(cleStyle, t, lang);
-  const corps = `${heroCourt({ partage: t.partager, base, photo: PHOTO_STYLE[cleStyle], alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: `${esc(tr(st.intro))} ${esc(t.villeN(soirees.length))}`, live: true })}
+  const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees).length >= 3 ? { photo: null, images: affichesTete(soirees) } : { photo: PHOTO_STYLE[cleStyle] }), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: `${esc(tr(st.intro))} ${esc(t.villeN(soirees.length))}`, live: true })}
 ${ceSoir(t, soirees, base, lang)}
 ${agenda(soirees, { t, base, lang, filtreStyle: false })}
 ${blocAbonnement({ tr, base, nom: `agenda-${cleStyle}`, libelle: nom })}
