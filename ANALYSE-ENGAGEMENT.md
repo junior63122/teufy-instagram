@@ -290,3 +290,15 @@ Mesures prises :
 
 À mesurer mardi 1er/12 : carrousel « petits prix » du 25/11 (objectif : plus de 1 000 comptes touchés), réels du lundi et du samedi
 (s'ils restent sous 400 vues, on passe à 2 réels par semaine), courbe des abonnés.
+
+## 08/12/2026 (après-midi) : guide « Où manger après la boîte » retiré
+
+Post du 7/12 « Où manger à Saint-Tropez après la boîte » : 769 vues, 4 j'aime. Jugé « pas possible » puis « nul » par le directeur.
+- Adresses fermées l'hiver (Gaïo 1/04-31/10, L'Opéra 30/04-4/10, fiches des offices de tourisme) : horaires OpenStreetMap lus sans saison.
+- Photos IA de gens sans rapport avec les lieux, étiquette « Contenu IA » ; aucune vraie photo des restaurants ; nom sans type de cuisine.
+
+Décisions :
+- `contenus/saisons-nuit.json` : stations (Saint-Tropez, Ramatuelle, Juan-les-Pins) et adresses saisonnières écartées hors saison (guide et site).
+- Guide retiré du dimanche : 3 posts forts par semaine (mercredi, jeudi, vendredi) + réel du samedi s'il est validé, comme en 2025.
+- Verrou : un guide ne part que si chaque adresse a une vraie photo du lieu et son type de cuisine.
+- Règle permanente « test des 15 000 personnes » (CLAUDE.md).

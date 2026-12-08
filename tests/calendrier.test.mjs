@@ -12,7 +12,7 @@ const debats = JSON.parse(readFileSync(new URL('../contenus/debats.json', import
 
 // 08/12/2026 (refonte, directeur : « à toi de voir ce qui est le mieux ») : la règle « 3 reels par semaine » du 13/11 est levée ;
 // 4 posts forts par semaine, plus aucun reel de remplissage dans le calendrier (réels = vrais montages prêts et validés).
-test('chaque semaine : 4 posts forts, aucun reel de remplissage (refonte du 08/12/2026)', () => {
+test('chaque semaine : 3 à 5 posts forts, aucun reel de remplissage (refonte du 08/12/2026)', () => {
   const FORMATS_REELS = ['viral', 'guide', 'humour', 'histoire', 'teufy', 'grand-debat', 'serie-nuit', 'promo', 'tendance', 'tague-ton-pote'];
   for (let m = 0; m < 12; m++) {
     const jours = daysOfMonth(new Date(Date.UTC(2027, m, 15, 12)));
@@ -28,7 +28,7 @@ test('chaque semaine : 4 posts forts, aucun reel de remplissage (refonte du 08/1
         }
         for (const r of config.calendrier_reels.filter((x) => x.jour === s.jour)) { reels++; assert.ok(FORMATS_REELS.includes(r.variante), `${s.date} : reel ${r.variante} interdit`); }
       }
-      assert.ok(posts >= 4, `semaine du ${jours[i]} : ${posts} posts`);
+      assert.ok(posts >= 3, `semaine du ${jours[i]} : ${posts} posts`); // 08/12/2026 : guide du dimanche retiré, 3 posts forts
       assert.ok(posts <= 5, `semaine du ${jours[i]} : ${posts} posts (refonte : moins mais mieux)`);
       assert.equal(reels, 0, `semaine du ${jours[i]} : ${reels} reels de remplissage`);
     }

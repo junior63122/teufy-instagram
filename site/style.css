@@ -1161,9 +1161,10 @@ html[data-saison=halloween] .bandeau-saison{background:linear-gradient(90deg,#ff
 html[data-saison=nouvel-an] .bandeau-saison{background:linear-gradient(90deg,#d4af37,#f6e27a);color:var(--nuit)}
 html[data-saison=saint-valentin] .bandeau-saison{background:linear-gradient(90deg,#ff3c6e,#ff8fab);color:#fff}
 /* Ambiance de saison : un calque fixe, transparent aux clics, très léger (dégradés animés par transform). */
-html[data-saison=noel] body::after,html[data-saison=hiver] body::after{content:"";position:fixed;inset:-100vh 0 0;height:200vh;pointer-events:none;z-index:15;opacity:.55;
-  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 120px 80px,#fff,transparent),radial-gradient(2.5px 2.5px at 200px 160px,#ffffffcc,transparent),radial-gradient(1.5px 1.5px at 60px 220px,#fff,transparent),radial-gradient(2px 2px at 260px 40px,#ffffffaa,transparent);
-  background-size:300px 260px;animation:neige 22s linear infinite}
+html[data-saison=noel] body::after,html[data-saison=hiver] body::after,html[data-saison=noel] body::before{content:"";position:fixed;inset:-100vh 0 0;height:200vh;pointer-events:none;z-index:15;opacity:.8;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 120px 80px,#fff,transparent),radial-gradient(2.5px 2.5px at 200px 160px,#ffffffdd,transparent),radial-gradient(1.5px 1.5px at 60px 220px,#fff,transparent),radial-gradient(2px 2px at 260px 40px,#ffffffcc,transparent),radial-gradient(1.5px 1.5px at 160px 120px,#fff,transparent),radial-gradient(2px 2px at 90px 140px,#ffffffcc,transparent),radial-gradient(1.2px 1.2px at 230px 210px,#fff,transparent);
+  background-size:300px 260px;animation:neige 20s linear infinite}
+html[data-saison=noel] body::before{background-size:190px 170px;opacity:.5;animation-duration:34s}
 html[data-saison=hiver] body::after{opacity:.3}
 @keyframes neige{to{transform:translateY(100vh)}}
 /* Noël (08/12/2026) : guirlande d'ampoules qui scintillent (deux séries en alternance), flocons dessinés, neige sur la photo. */
@@ -1172,7 +1173,8 @@ html[data-saison=hiver] body::after{opacity:.3}
 .guirlande::before{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='128' height='20'><circle cx='16' cy='13.5' r='7' fill='%23ff3b3b' opacity='.22'/><rect x='14.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='16' cy='13.5' rx='2.6' ry='3.8' fill='%23ff3b3b'/><circle cx='80' cy='13.5' r='7' fill='%2333d17a' opacity='.22'/><rect x='78.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='80' cy='13.5' rx='2.6' ry='3.8' fill='%2333d17a'/></svg>")}
 .guirlande::after{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='128' height='20'><circle cx='48' cy='13.5' r='7' fill='%23ffd34d' opacity='.22'/><rect x='46.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='48' cy='13.5' rx='2.6' ry='3.8' fill='%23ffd34d'/><circle cx='112' cy='13.5' r='7' fill='%234db8ff' opacity='.22'/><rect x='110.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='112' cy='13.5' rx='2.6' ry='3.8' fill='%234db8ff'/></svg>");animation-delay:-.9s}
 @keyframes scintille{from{opacity:.35}to{opacity:1}}
-.decor-saison.neige i{width:calc(14px * var(--t));height:calc(14px * var(--t));opacity:var(--o);top:-30px}
+.decor-saison.neige i{width:calc(14px * var(--t));height:calc(14px * var(--t));opacity:var(--o);top:-40px;animation-name:flocon}
+@keyframes flocon{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--b),52vh) rotate(120deg)}100%{transform:translate(calc(var(--b) * -.4),calc(100vh + 80px)) rotate(240deg)}}
 .decor-saison.neige svg{display:block;width:100%;height:100%;filter:drop-shadow(0 0 2px #ffffff80)}
 html[data-saison=noel] .hero-media::before{content:"";position:absolute;left:0;right:0;top:-1px;height:28px;z-index:3;pointer-events:none;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='28' viewBox='0 0 160 28'><path d='M0 0H160V12C150 12 148 20 140 20S128 13 118 14 104 24 94 23 82 13 70 14 58 22 46 21 36 12 26 13 12 22 0 16Z' fill='%23f7f9ff'/><circle cx='94' cy='25.5' r='2' fill='%23f7f9ff'/><circle cx='46' cy='24' r='1.6' fill='%23f7f9ff'/></svg>") repeat-x 0 0/160px 28px}
 @keyframes guirlande{50%{filter:brightness(1.6)}}
@@ -1187,7 +1189,7 @@ html[data-saison=saint-valentin] .decor-saison i{color:#ff5c8a;animation-name:vo
 html[data-saison=nouvel-an] .decor-saison i{color:#f6e27a;text-shadow:0 0 8px #d4af37}
 @keyframes tombe{to{transform:translate(30px,calc(100vh + 80px)) rotate(200deg)}}
 @keyframes vole{0%{transform:translate(0,0)}50%{transform:translate(40px,-55vh)}100%{transform:translate(-20px,calc(-100vh - 80px))}}
-@media(prefers-reduced-motion:reduce){html[data-saison] body::after,.decor-saison{display:none}.guirlande::before,.guirlande::after{animation:none;opacity:1}html[data-saison=noel] .barre,html[data-saison=nouvel-an] .hero h1 em{animation:none}}
+@media(prefers-reduced-motion:reduce){html[data-saison] body::after,html[data-saison] body::before,.decor-saison{display:none}.guirlande::before,.guirlande::after{animation:none;opacity:1}html[data-saison=noel] .barre,html[data-saison=nouvel-an] .hero h1 em{animation:none}}
 /* Fiche soirée : lien vers la page du lieu */
 .fiche-lieu.lieu-mini{display:flex;flex-direction:row;align-items:center;gap:14px;padding:14px 16px;margin:14px 0;border-radius:18px;text-decoration:none;color:var(--creme);background:#ffffff08;border:1px solid #ffffff17;transform:none}
 .lieu-mini img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}

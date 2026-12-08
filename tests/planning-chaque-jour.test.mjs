@@ -10,7 +10,7 @@ test('planning : jours sans post seulement si le réglage chaque_jour est explic
   const c = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
   const vides = [1, 2, 3, 4, 5, 6, 7].filter((j) => !c.calendrier.some((x) => x.jour === j) && !(c.calendrier_reels || []).some((x) => x.jour === j));
   if (vides.length) assert.equal(c.reglages.chaque_jour, false, `jours ${vides} sans post alors que chaque_jour n'est pas coupé`);
-  assert.ok(vides.length <= 3, 'au moins 4 jours avec un post fort');
+  assert.ok(vides.length <= 4, 'au moins 3 jours avec un post fort'); // 08/12/2026 : guide du dimanche retiré
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
   assert.match(run, /config\.reglages\?\.chaque_jour !== false\) base\.push\(\{ type: 'libre' \}\)/);
 });

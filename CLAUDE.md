@@ -79,13 +79,20 @@
   format de secours si un post ne se prépare pas ; quota de l'API gardé pour les publications. Contrôle quotidien par Claude
   (tâche programmée) : lire le journal et les passages du jour, réparer ce qui a cassé, et vérifier que la réparation marche.
   Les reels portent la pastille « RÉEL » sur leur couverture (on les distingue des posts dans la grille).
+- **Test des 15 000 personnes** (directeur, 08/12/2026, guide « Où manger à 4 h » jugé nul : « aucun visuel des lieux, juste le nom
+  sans le style de nourriture ; avant de poster, demande-toi si 15 000 personnes tombent dessus, que vont-ils se dire, est-ce que ça
+  donne envie, est-ce que c'est pertinent ») : avant tout post (et avant d'ajouter ou de garder un format), se poser ces questions ;
+  si la réponse n'est pas un oui franc, on ne publie pas. Toujours montrer le sujet en vrai (affiche officielle, vraie photo du lieu)
+  et ce qui fait envie (style de musique, type de cuisine, prix, ambiance) ; jamais un nom seul sur une photo d'ambiance ; jamais
+  une adresse fermée à cette saison (`contenus/saisons-nuit.json`). Guide « après la boîte » retiré tant que chaque adresse n'a pas
+  une vraie photo du lieu et son type de cuisine (verrou dans `src/run.mjs`).
 - **Planning et croissance confiés à Claude** (directeur, 20/11/2026 : « je te fais confiance, à toi de gérer le planning ; tous les
   2-3 jours vérifie les chiffres, vois ce que font les concurrents et prends des mesures de toi-même ; respecte toujours le design
   de la grille ; ~~minimum 1 réel de promotion de Teufy par semaine~~ (levé le 25/11) ; les soirées tekno fonctionnent ; analyse bien les concurrents »).
   **Refonte du 08/12/2026** (directeur : « arrête avec tes infos de dernière minute inutiles ; re imagine tout le système de
   publication », puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts (2025 : 3 posts par semaine,
   1 450 comptes par post ; robot : 7 à 10 par semaine, 340 par post, et moins de vues au total). Mercredi petits prix, jeudi techno
-  ou Tekno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide ;
+  ou Tekno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé ; dimanche : plus de guide (retiré le 08/12, voir « test des 15 000 personnes ») ;
   lundi et mardi stories seulement (`reglages.chaque_jour: false`, règle du 23/11 levée) ; plus de reels de remplissage, de « À
   réserver » ni de post Instagram de veille (`veille.instagram: false`, Actus du site gardées). Test des vraies photos (CC0,
   `studio/public/decors/vraies/`, sans étiquette IA) sur les carrousels de soirées, bilan le 22/12. Détail : `ANALYSE-ENGAGEMENT.md`.

@@ -41,7 +41,7 @@ export const lieuCourt = (v = '') => String(v || '').replace(/\s+[–-]\s+\d.*$/
 export function adressesGuide({ now = new Date(), tard = lire('contenus/nuit-tardive.json', { lieux: [] }).lieux || [], lieux = lire('contenus/lieux-nuit.json', { lieux: [] }).lieux || [], soirees = lire('evenements-web.json', {}).evenements || [] } = {}) {
   const out = { manger: {}, after: {} };
   const ajoute = (theme, ville, x) => { if (!ville || horsSaison({ nom: x.nom, ville }, now)) return; const v = VILLES.find((n) => sa(n) === sa(ville)) || ville; const l = (out[theme][v] ||= []); if (!l.some((y) => sa(y.nom) === sa(x.nom))) l.push(x); };
-  for (const l of tard.filter((x) => /^https?:\/\//.test(x.source || '') && x.horaires && (x.type === 'after' || ouvertApresBoite(x.horaires, x.categorie)))) ajoute(l.type === 'after' ? 'after' : 'manger', l.ville, { nom: l.nom, quoi: l.categorie || '', horaires: l.horaires, source: l.source, adresse: String(l.adresse || '').split(',')[0].trim() });
+  for (const l of tard.filter((x) => /^https?:\/\//.test(x.source || '') && x.horaires && (x.type === 'after' || ouvertApresBoite(x.horaires, x.categorie)))) ajoute(l.type === 'after' ? 'after' : 'manger', l.ville, { nom: l.nom, quoi: l.categorie || '', horaires: l.horaires, source: l.source, adresse: String(l.adresse || '').split(',')[0].trim(), photo: l.photo || '', cuisine: l.cuisine || '' });
   for (const l of lieux) {
     const H = lireHoraires(l.details?.horaires);
     const src = (l.details?.sources || [])[0] || l.details?.source || l.site || '';

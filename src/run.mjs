@@ -611,6 +611,9 @@ async function prepare(slot, now, id) {
     const G = choisirGuide({ now, deja: hist.map((h) => h.guide).filter(Boolean) });
     if (!G) throw new Error('Guide : pas encore 3 adresses vérifiées pour une ville');
     const L = G.lieux.slice(0, 5);
+    // Test des 15 000 personnes (directeur, 08/12/2026) : un guide sans vraie photo du lieu ni type de cuisine ne donne envie à
+    // personne. Chaque adresse doit avoir les deux (« photo » : fichier d'une vraie photo du lieu, « cuisine » : ce qu'on y mange).
+    { const manque = L.filter((l) => !l.photo || !existsSync(path.join(ROOT, l.photo)) || (G.theme === 'manger' && !l.cuisine)); if (manque.length) throw new Error(`Guide refusé (pas de vraie photo du lieu ou pas de type de cuisine) : ${manque.map((l) => l.nom).join(', ')}`); }
     // Contrôle de cohérence AVANT publication (18/11/2026) : chaque adresse doit correspondre au titre du carrousel.
     if (G.theme === 'manger') { const { ouvertApresBoite } = await import('./guide.mjs'); const hors = L.filter((l) => !ouvertApresBoite(l.horaires, l.quoi)); if (hors.length) throw new Error(`Guide incohérent : ${hors.map((l) => `${l.nom} (${l.horaires})`).join(', ')} pas ouvert(s) après la boîte`); }
     const titre = G.theme === 'manger' ? `Où manger à [${G.ville}] après la boîte ?` : `Les [afters] à ${G.ville}`;

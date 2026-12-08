@@ -32,3 +32,10 @@ test('guide en vraies photos ou en fiches, jamais de photo IA de décor par adre
   assert.match(bloc, /fond: 'creme', grand: heureCle/);
   assert.match(bloc, /decors\/vraies\//);
 });
+
+test('test des 15 000 personnes : pas de guide sans vraie photo du lieu ni type de cuisine, plus de guide le dimanche', () => {
+  const src = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(src, /Guide refusé \(pas de vraie photo du lieu ou pas de type de cuisine\)/);
+  const config = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
+  assert.ok(!config.calendrier.some((x) => x.type === 'guide'));
+});

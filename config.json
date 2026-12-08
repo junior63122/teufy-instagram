@@ -1,623 +1,599 @@
 {
-  "fuseau": "Europe/Paris",
-  "marque": "Teufy",
-  "compte": "@teufy_official",
-  "villes": [
-    "nice",
-    "cannes",
-    "antibes",
-    "juan-les-pins",
-    "monaco",
-    "monte-carlo",
-    "menton",
-    "cagnes-sur-mer",
-    "saint-laurent-du-var",
-    "villefranche-sur-mer",
-    "beaulieu-sur-mer",
-    "eze",
-    "cap-d'ail",
-    "roquebrune-cap-martin",
-    "grasse",
-    "mandelieu",
-    "theoule-sur-mer",
-    "golfe-juan",
-    "vallauris",
-    "valbonne",
-    "sophia-antipolis",
-    "biot",
-    "villeneuve-loubet",
-    "saint-tropez",
-    "frejus",
-    "saint-raphael",
-    "sainte-maxime",
-    "ramatuelle",
-    "carros",
-    "la-colle-sur-loup",
-    "vence",
-    "saint-paul-de-vence",
-    "le-cannet",
-    "mougins"
+ "fuseau": "Europe/Paris",
+ "marque": "Teufy",
+ "compte": "@teufy_official",
+ "villes": [
+  "nice",
+  "cannes",
+  "antibes",
+  "juan-les-pins",
+  "monaco",
+  "monte-carlo",
+  "menton",
+  "cagnes-sur-mer",
+  "saint-laurent-du-var",
+  "villefranche-sur-mer",
+  "beaulieu-sur-mer",
+  "eze",
+  "cap-d'ail",
+  "roquebrune-cap-martin",
+  "grasse",
+  "mandelieu",
+  "theoule-sur-mer",
+  "golfe-juan",
+  "vallauris",
+  "valbonne",
+  "sophia-antipolis",
+  "biot",
+  "villeneuve-loubet",
+  "saint-tropez",
+  "frejus",
+  "saint-raphael",
+  "sainte-maxime",
+  "ramatuelle",
+  "carros",
+  "la-colle-sur-loup",
+  "vence",
+  "saint-paul-de-vence",
+  "le-cannet",
+  "mougins"
+ ],
+ "sources_occitanie": {
+  "_note": "Occitanie : pages lues pour le site seulement (jamais publiées sur Instagram). Les soirées non festives (stand-up, ateliers…) sont écartées.",
+  "eventbrite": [
+   "https://www.eventbrite.fr/d/france--montpellier/parties/",
+   "https://www.eventbrite.fr/d/france--montpellier/nightlife/",
+   "https://www.eventbrite.fr/d/france--toulouse/parties/",
+   "https://www.eventbrite.fr/d/france--toulouse/nightlife/",
+   "https://www.eventbrite.fr/d/france--perpignan/parties/",
+   "https://www.eventbrite.fr/d/france--b%C3%A9ziers/parties/"
+  ]
+ },
+ "sources": {
+  "shotgun": [
+   "https://shotgun.live/fr/cities/nice"
   ],
-  "sources_occitanie": {
-    "_note": "Occitanie : pages lues pour le site seulement (jamais publiées sur Instagram). Les soirées non festives (stand-up, ateliers…) sont écartées.",
-    "eventbrite": [
-      "https://www.eventbrite.fr/d/france--montpellier/parties/",
-      "https://www.eventbrite.fr/d/france--montpellier/nightlife/",
-      "https://www.eventbrite.fr/d/france--toulouse/parties/",
-      "https://www.eventbrite.fr/d/france--toulouse/nightlife/",
-      "https://www.eventbrite.fr/d/france--perpignan/parties/",
-      "https://www.eventbrite.fr/d/france--b%C3%A9ziers/parties/"
+  "dice": [
+   "https://dice.fm/browse/nice-60d0784c7645c67f491834e4"
+  ],
+  "eventbrite": [
+   "https://www.eventbrite.fr/d/france--nice/nightlife/",
+   "https://www.eventbrite.fr/d/france--nice/parties/",
+   "https://www.eventbrite.fr/d/france--cannes/parties/",
+   "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
+   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
+   "https://www.eventbrite.fr/d/france--nice/music--events/",
+   "https://www.eventbrite.fr/d/france--cannes/music--events/",
+   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
+   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
+   "https://www.eventbrite.fr/d/france--frejus/events/",
+   "https://www.eventbrite.fr/d/france--toulon/music--events/"
+  ],
+  "bizouk": [
+   "https://www.bizouk.com/"
+  ],
+  "allevents": [
+   "https://allevents.in/nice/all",
+   "https://allevents.in/cannes/all",
+   "https://allevents.in/antibes/all",
+   "https://allevents.in/toulon/all",
+   "https://allevents.in/saint-tropez/all",
+   "https://allevents.in/frejus/all"
+  ],
+  "xceed": [
+   "https://xceed.me/fr/nice/events",
+   "https://xceed.me/fr/cannes/events",
+   "https://xceed.me/fr/monaco/events"
+  ],
+  "_note_20_11": "Billetteries ajoutées le 20/11/2026 (concerts, festivals, soirées). Chacune est testée chaque jour par outils/veille-technique.mjs : une source qui ne donne plus rien est réparée ou remplacée."
+ },
+ "calendrier_explication": "Chaque ligne = une publication. jour : 1 = lundi … 7 = dimanche. rang : 1 = premier de ce jour dans le mois… (1 à 5). Depuis le 11 novembre 2026 (relance du compte après un an d'inactivité) : 1 publication par jour, 7 par semaine. Lundi : carrousel des sorties de la semaine ; jeudi : « Édition Tekno » (soirées techno underground des 7 prochains jours : hard techno, tekno, acid, tribe, psytrance, jamais de house) ; mardi, samedi, dimanche : reel « Flash » (astuce, explicatif, humour, actu) ; mercredi : reel « Tendance » (format viral repéré par la veille : POV, types de personnes, devinette… fait pour être partagé et toucher les non-abonnés) ; vendredi : bon plan ou débat en alternance. Les annonces exceptionnelles passent en plus par la veille (2 par jour au maximum). Heure : apprise par le cerveau (créneaux_utc). Titres calculés sur les dates réelles des soirées (cette semaine, ce week-end, en novembre, du 13 au 18 novembre).",
+ "calendrier": [
+  {
+   "jour": 3,
+   "rang": 1,
+   "type": "bonplan",
+   "variante": "petits-prix"
+  },
+  {
+   "jour": 3,
+   "rang": 2,
+   "type": "bonplan",
+   "variante": "petits-prix"
+  },
+  {
+   "jour": 3,
+   "rang": 3,
+   "type": "bonplan",
+   "variante": "petits-prix"
+  },
+  {
+   "jour": 3,
+   "rang": 4,
+   "type": "bonplan",
+   "variante": "petits-prix"
+  },
+  {
+   "jour": 3,
+   "rang": 5,
+   "type": "bonplan",
+   "variante": "petits-prix"
+  },
+  {
+   "jour": 4,
+   "rang": 1,
+   "type": "incontournables",
+   "variante": "tekno"
+  },
+  {
+   "jour": 4,
+   "rang": 2,
+   "type": "incontournables",
+   "variante": "techno"
+  },
+  {
+   "jour": 4,
+   "rang": 3,
+   "type": "incontournables",
+   "variante": "tekno"
+  },
+  {
+   "jour": 4,
+   "rang": 4,
+   "type": "incontournables",
+   "variante": "techno"
+  },
+  {
+   "jour": 4,
+   "rang": 5,
+   "type": "incontournables",
+   "variante": "techno"
+  },
+  {
+   "jour": 5,
+   "rang": 1,
+   "type": "incontournables",
+   "variante": "commercial",
+   "story": "debat"
+  },
+  {
+   "jour": 5,
+   "rang": 2,
+   "type": "incontournables",
+   "variante": "commercial",
+   "story": "debat"
+  },
+  {
+   "jour": 5,
+   "rang": 3,
+   "type": "incontournables",
+   "variante": "commercial",
+   "story": "debat"
+  },
+  {
+   "jour": 5,
+   "rang": 4,
+   "type": "incontournables",
+   "variante": "commercial",
+   "story": "debat"
+  },
+  {
+   "jour": 5,
+   "rang": 5,
+   "type": "incontournables",
+   "variante": "commercial",
+   "story": "debat"
+  }
+ ],
+ "reglages": {
+  "soirees_par_carrousel": 8,
+  "soirees_par_reel": 6,
+  "secondes_par_soiree_reel": 1.8,
+  "petit_prix_max": 10,
+  "creneaux_utc": [
+   16,
+   17,
+   18
+  ],
+  "_creneaux": "Heures (UTC) parmi lesquelles le bot choisit l'heure de publication selon ce qui marche (16h-19h l'hiver, 17h-20h l'été à Paris). Le passage de 19h UTC sert de rattrapage.",
+  "delai_min_heures": 24,
+  "_delai": "Une soirée n'est montrée que si elle commence au moins 24 h après la publication (le temps que les gens voient le post).",
+  "ecart_reel_h": 2,
+  "chaque_jour": false,
+  "_chaque_jour": "08/12/2026 : la règle « jamais un jour sans post » (23/11) est levée par le directeur (« à toi de voir ce qui est le mieux ») : les jours sans format fort n'ont que des stories.",
+  "vraies_photos": true,
+  "_vraies_photos": "08/12/2026 : test des vraies photos (sans étiquette IA) sur les carrousels de soirées, bilan le 22/12/2026 (src/photos.mjs BANQUE_VRAIES)."
+ },
+ "sources_note": "Shotgun protège ses pages par une vérification anti-robot (Vercel) : le bot ne la contourne pas. Ses soirées arrivent par la recherche web (moteurs de recherche) et les posts Instagram des organisateurs. DICE : dice.fm/browse/nice-<id>. Eventbrite : pages « nightlife » et « parties » des villes de la Côte (heure exacte lue sur la page de chaque soirée). Bizouk : page d'accueil filtrée sur les villes de la Côte et du Var. Ticketmaster bloque les robots (403) : ses soirées arrivent par la recherche web. Agenda PACA : chargé en JavaScript, couvert par la recherche web.",
+ "recherche_web": {
+  "actif": true,
+  "rafraichir_jours": 1,
+  "horizon_jours": 45,
+  "max_recherches": 20,
+  "max_pages": 25,
+  "max_comptes": 100,
+  "pertinence_min": 0.5,
+  "_note": "Recherche des soirées sur le web et chez les organisateurs Instagram par Claude (clé ANTHROPIC_API_KEY). Coût indicatif : 1 à 3 € par recherche, environ 2 par semaine.",
+  "pertinence_min_site": 0.35,
+  "passes_tavily": 12,
+  "_passes_tavily": "22/11/2026 : 12 recherches de soirées par jour (au lieu de 6) depuis qu'Eventbrite et Shotgun bloquent nos robots ; 15 résultats par recherche (même coût). Plafond Tavily : 30 par jour, 1 000 par mois.",
+  "comptes_par_passage": 16,
+  "_comptes_par_passage": "22/11/2026 : 16 comptes Instagram de clubs et organisateurs relus à chaque passage (au lieu de 8), pour voir chaque soirée annoncée dans l'heure ; reste loin de la limite de l'API (200 appels par heure)."
+ },
+ "voix_off": {
+  "fournisseur": "aucune",
+  "modele": "eleven_v3",
+  "voice_id": "",
+  "vitesse": 1.05,
+  "stabilite": 0.4,
+  "style": 0.45,
+  "tester_sans_voix": false,
+  "piper": false,
+  "_note": "Voix off ElevenLabs (secret ELEVENLABS_API_KEY ; usage commercial à partir de l'offre Starter). voice_id : l'identifiant d'une voix française de ta bibliothèque ElevenLabs (vide = le bot prend une voix française du compte). modele : eleven_v3 (ou eleven_v4 si disponible sur ton compte). Piper (voix de synthèse gratuite) est désactivé."
+ },
+ "llm": {
+  "explication": "Claude (secret ANTHROPIC_API_KEY, payant) en premier si payant_autorise = true ; sinon et en secours : Gemini (secret GEMINI_API_KEY, gratuit, recherche Google) puis GitHub Models (gratuit dans GitHub Actions). modele_gemini vide = le meilleur modèle Gemini « flash » disponible, choisi automatiquement.",
+  "payant_autorise": true,
+  "_gemini_pause_jusqu_au": "13/11/2026, directeur : plus de crédit Gemini jusqu'au mois prochain. Avant cette date, Gemini n'est plus appelé (ni texte, ni images, ni recherche web) : les posts sans IA, les stories et les secours prennent le relais. Vider ce champ quand le crédit est rechargé.",
+  "secours_payant": false,
+  "_secours_payant": "false (11/11/2026, demande du directeur : limiter les coûts) : les tâches fréquentes (prospection, veille, horaires, billetteries) n'utilisent jamais Claude ; si Gemini est indisponible elles passent par GitHub Models (gratuit) ou attendent le passage suivant",
+  "recherche_claude_en_premier": false,
+  "modele_claude": "claude-opus-5-5",
+  "max_appels_anthropic_jour": 30,
+  "max_appels_anthropic_mois": 2500,
+  "max_appels_gemini_jour": 200,
+  "max_appels_gemini_mois": 30000,
+  "max_recherches_claude": 20,
+  "budget_note": "Qualité inchangée (Claude Opus en premier, recherches complètes). Plafonds = garde-fou anti-emballement (boucle, panne), pas une limite de qualité. Continuité : une IA sans crédit est sautée pendant le passage et l'autre prend le relais ; GitHub Models gratuit en dernier recours ; sinon le site garde les dernières données valides. Seuls les appels réussis sont comptés (contenus/budget-ia.json).",
+  "github_models": false,
+  "modele_gemini": "gemini-3.8-flash",
+  "cerveau_jours": 1,
+  "budget_jour_eur": 2.5,
+  "budget_gemini_jour_eur": 2,
+  "budget_gemini_mois_eur": 40,
+  "_budget_par_ia": "Budgets séparés : budget_jour_eur / budget_mois_eur = Claude ; budget_gemini_* = Gemini. Une IA ne peut plus bloquer l'autre.",
+  "budget_mois_eur": 75,
+  "_budget": "Plafond de dépense IA (estimation) : au-delà, plus aucun appel payant jusqu'au lendemain (ou au mois suivant) ; le site garde ses dernières données. Coûts estimés par appel dans cout_eur.",
+  "cout_eur": {
+   "gemini_recherche": 0.04,
+   "gemini_appel": 0.004,
+   "anthropic_recherche": 0.6,
+   "anthropic_appel": 0.12
+  },
+  "lieux_par_passage": 15,
+  "modele_github": "openai/gpt-4.1-mini",
+  "_groq": "Groq (gratuit, sans carte bancaire) : secret GitHub GROQ_API_KEY (console.groq.com). Ajouté le 20/11/2026 : GitHub Models a été fermé par GitHub le 30/07/2026."
+ },
+ "studio": {
+  "explication": "Reels = format « Flash » (validé le 8 novembre 2026) : le scénariste IA (studio/scripts/ecrire-flash.mjs) choisit un sujet utile, écrit le script (voix Hugo, émotions), les plans (photo flash par scène, mots géants, objets animés) ; Gemini génère les photos verticales ; ElevenLabs la voix ; Remotion le rendu (studio/src/concepts/Flash.tsx) ; contrôle qualité ; couverture au gabarit de la DA ; publication + story. La rubrique (Explicatif, Astuce, Humour, Actu nuit) est choisie par l'apprentissage selon les notes. Chaque script est relu et noté /10 par l'IA ; sous 7 il est réécrit (2 fois max), sinon pas de reel.",
+  "actif": true,
+  "voix": {
+   "voice_id": "3Tp5mYhT9wrfnry9pzvV",
+   "nom": "Hugo",
+   "modele": "eleven_v3",
+   "stabilite": 0,
+   "style": 0.85,
+   "vitesse": 1.2
+  },
+  "animation_ia": {
+   "actif": false,
+   "explication": "Décidé le 8 novembre 2026 : photos animées en code (gratuit). Animation par IA vidéo (Veo, payant, ~10-35 €/mois) à proposer seulement si les notes des reels montrent que la rétention plafonne ; jamais sans accord explicite."
+  }
+ },
+ "veille": {
+  "recherche_minutes": 120,
+  "explication": "Veille toutes les 30 min de 8h à 23h (heure de Paris), déclencheur externe cron-job.org + GitHub en secours : une info importante et vérifiée est publiée tout de suite (importance ≥ seuil, source officielle, publiée il y a moins de fenetre_heures, pas déjà traitée). Le reste va dans contenus/idees.json. Ces posts sont des BONUS : ils ne remplacent ni ne décalent les publications du calendrier.",
+  "actif": true,
+  "seuil": 80,
+  "fenetre_heures": 36,
+  "max_par_jour": 2,
+  "heure_min": 8,
+  "heure_max": 23,
+  "intervalle_minutes": 60,
+  "nuit": [
+   2,
+   8
+  ],
+  "_rythme": "20/11/2026 : veille toutes les heures de 8 h à 2 h (Paris), pause la nuit. Pas toutes les 6 h : une annonce (« un nom vient de tomber ») vaut surtout dans les premières heures, et c'est notre format qui marche le mieux.",
+  "seuil_site": 60,
+  "_seuils": "Directeur (20/11/2026) : de 60 à 79/100, l'actu va seulement sur le site (rubrique Actus) ; un post Instagram seulement pour une annonce vraiment importante, qui fera liker et commenter (80/100 et plus, source officielle).",
+  "instagram": false,
+  "_instagram": "08/12/2026 (directeur : « arrête avec tes infos de dernière minute inutiles, ça intéresse personne ») : la veille ne publie plus de post Instagram « C'est officiel » (221 à 262 comptes, 1 à 2 likes). Elle continue d'alimenter les Actus du site et les idées."
+ },
+ "commentaires": {
+  "actif": false,
+  "explication": "Toutes les 30 min (workflow de veille) : réponse aux nouveaux commentaires des 14 derniers jours, dans le ton Teufy, uniquement avec les infos du post (src/commentaires.mjs). Spam et insultes ignorés. Suivi : contenus/commentaires.json. Désactivé le 8 novembre 2026 : le jeton n'a pas la permission instagram_manage_comments. Pour l'activer : ajouter cette permission à l'app Meta, régénérer IG_ACCESS_TOKEN, puis remettre actif à true."
+ },
+ "stories": {
+  "actif": true,
+  "explication": "Chaque publication est relayée en story juste après : visuel 9:16 de la DA pour les posts photo, la vidéo elle-même pour les reels. L'API Instagram ne permet pas d'ajouter un sticker lien."
+ },
+ "collaborations": {
+  "actif": true,
+  "explication": "Posts en collaboration (activé le 8 novembre 2026, revu le 12/11) : les soirées choisies sont celles au plus fort potentiel de clics (buzz + abonnés de l'organisateur et du lieu) ; sur chaque carrousel, les 3 comptes vérifiés les plus suivis parmi les organisateurs, lieux et artistes des soirées sont invités comme co-auteurs (leurs abonnés voient le post) ; les 3 soirées vedettes sont en couverture et chaque compte est identifié sur sa propre affiche."
+ },
+ "fetes": {
+  "actif": true,
+  "explication": "Jours de fête : un post spécial BONUS (hors calendrier) publié par la veille à partir de l'heure indiquée (heure de Paris), une fois par an. Photo générée par Gemini dans le style de la DA. {annee} = année en cours.",
+  "liste": [
+   {
+    "id": "halloween",
+    "date": "10-31",
+    "heure": 12,
+    "rubrique": "Halloween",
+    "titre": "Bon [Halloween] 🎃",
+    "sous": "Ce soir, la Côte se déguise. Et toi, tu viens en quoi ?",
+    "photo": "Halloween night party in a club on the French Riviera: young adults in elaborate, clearly recognizable Halloween costumes (vampire with fangs, witch hat, skeleton face paint, zombie makeup, devil horns), carved glowing jack-o'-lanterns and pumpkins everywhere, fake spiderwebs, orange and purple lights, smoke, candid direct flash.",
+    "legende": "Bon Halloween 🎃\n\nCe soir, la Côte se déguise. Ton costume, tu l'as ou tu improvises au dernier moment ?\n\nMontre-nous ta tenue en commentaire 👇\n\n#TeufyParty #halloween #soiree #nice #cotedazur"
+   },
+   {
+    "id": "noel",
+    "date": "12-25",
+    "heure": 11,
+    "rubrique": "Joyeux Noël",
+    "titre": "Joyeux [Noël] 🎄",
+    "sous": "Merci d'avoir fait la fête avec nous toute l'année.",
+    "photo": "Magical Christmas party night on the French Riviera: snow gently falling, young friends laughing in Santa hats and ugly Christmas sweaters, a big decorated Christmas tree with warm lights, wrapped presents, red and white decorations, string lights on palm trees, festive and cosy, candid direct flash.",
+    "legende": "Joyeux Noël 🎄\n\nMerci d'avoir fait la fête avec nous toute l'année. Profitez bien, mangez trop, et gardez des forces : le Nouvel An arrive vite.\n\nTu fêtes ça où cette année ? 👇\n\n#TeufyParty #noel #joyeuxnoel #nice #cotedazur"
+   },
+   {
+    "id": "reveillon",
+    "date": "12-31",
+    "heure": 15,
+    "rubrique": "Réveillon",
+    "titre": "Dernière nuit de l'[année] 🥂",
+    "sous": "Ce soir, on finit {annee} en beauté. Sois prudent, rentre en sécurité.",
+    "photo": "New Year's Eve party on the French Riviera: young friends in glamorous gold and black outfits counting down with sparklers, gold confetti raining, gold and silver balloons, glitter everywhere, fireworks exploding over the sea behind, candid direct flash.",
+    "legende": "Dernière nuit de {annee} 🥂\n\nCe soir, on termine l'année en beauté. Un conseil : prévois ton retour (navette, VTC, chauffeur désigné) et rentre en sécurité.\n\nTu passes le réveillon où ? 👇\n\n#TeufyParty #nouvelan #reveillon #nice #cotedazur"
+   },
+   {
+    "id": "nouvelan",
+    "date": "01-01",
+    "heure": 13,
+    "rubrique": "Bonne année",
+    "titre": "Bonne année [{annee}] ✨",
+    "sous": "Nouvelle année, nouvelles soirées. On a hâte de te retrouver.",
+    "photo": "New Year's party on the French Riviera at midnight: friends hugging and cheering under a shower of gold confetti and streamers, party hats and gold balloons, fireworks in the sky, glitter, euphoric faces, candid direct flash.",
+    "legende": "Bonne année {annee} ✨\n\nNouvelle année, nouvelles soirées. Merci pour cette année incroyable à vos côtés.\n\nTa bonne résolution de soirée pour {annee} ? 👇\n\n#TeufyParty #bonneannee #nouvelan #nice #cotedazur"
+   },
+   {
+    "id": "saintvalentin",
+    "date": "02-14",
+    "heure": 12,
+    "rubrique": "Saint-Valentin",
+    "titre": "Saint-[Valentin] ❤️",
+    "sous": "En couple, célibataire ou entre potes : ce soir, on sort.",
+    "photo": "Valentine's night party in a stylish bar on the French Riviera: red heart-shaped balloons, pink neon heart sign without text, rose petals, young couples and friends laughing, red and pink lights, candid direct flash.",
+    "legende": "Saint-Valentin ❤️\n\nEn couple, célibataire ou entre potes : ce soir, tout le monde a le droit de sortir.\n\nTague la personne avec qui tu sors ce soir 👇\n\n#TeufyParty #saintvalentin #soiree #nice #cotedazur"
+   },
+   {
+    "id": "fetemusique",
+    "date": "06-21",
+    "heure": 11,
+    "rubrique": "Fête de la musique",
+    "titre": "Fête de la [musique] 🎶",
+    "sous": "Toute la Côte joue dehors ce soir. Tu suis quel son ?",
+    "photo": "Fête de la musique in the streets of the old town of Nice: a live band and a DJ playing outside, guitars and speakers, a huge joyful crowd dancing in the street, warm string lights, summer night, candid direct flash.",
+    "legende": "Fête de la musique 🎶\n\nCe soir, toute la Côte joue dehors. Techno, afro, rap ou rock : tu suis quel son ?\n\nDis-nous où tu seras 👇\n\n#TeufyParty #fetedelamusique #nice #cotedazur #musique"
+   },
+   {
+    "id": "14juillet",
+    "date": "07-14",
+    "heure": 12,
+    "rubrique": "14 juillet",
+    "titre": "Bon [14 juillet] 🎆",
+    "sous": "Feu d'artifice, bal et soirée jusqu'au bout de la nuit.",
+    "photo": "Bastille Day night on the Promenade in Nice: huge blue, white and red fireworks over the sea, French tricolor flags waving, a cheering crowd of young people on the beach, summer outfits, candid direct flash.",
+    "legende": "Bon 14 juillet 🎆\n\nFeu d'artifice, bal, plage et soirée jusqu'au bout de la nuit : tu le fêtes où ?\n\nDis-le en commentaire 👇\n\n#TeufyParty #14juillet #nice #cotedazur #ete"
+   }
+  ]
+ },
+ "site": {
+  "explication": "Site internet (src/site.mjs). Champs modifiables : directeur, directeur_bio, equipe, partenaires, photo_directeur (chemin d'une photo dans le dépôt), google_verification (code fourni par Google Search Console). Mentions légales : raison_sociale, forme, capital, siret, adresse, email (affichés seulement si remplis).",
+  "directeur": "Junior William Joyant",
+  "equipe": "une dizaine de personnes",
+  "partenaires": "plus de 200",
+  "photo_directeur": "site/img/equipe/junior-joyant.jpg",
+  "google_verification": "",
+  "email": "teufy.app@gmail.com",
+  "domaine": "teufyparty.com",
+  "entreprise": {
+   "explication": "Chiffres affichés sur la page « Qui sommes-nous » (fournis par la direction). Laisser vide pour masquer.",
+   "chiffre_affaires": "≈ 400 000 €",
+   "chiffre_affaires_legende": "de chiffre d'affaires par an, à Monaco",
+   "benefice": "≈ 160 000 €",
+   "benefice_legende": "de bénéfice par an, après salaires, charges, déplacements, équipement et développement",
+   "telechargements": "15 000",
+   "telechargements_legende": "téléchargements de l'app en 2026",
+   "modele": [
+    [
+     "Investissement dans des événements",
+     "La plus grosse part de nos bénéfices : Teufy investit dans des événements et des festivals et les sponsorise."
+    ],
+    [
+     "Afters en coproduction",
+     "L'autre grande part : des afters coproduits avec d'autres organisateurs de la Côte d'Azur."
+    ],
+    [
+     "Soirées Teufy",
+     "Les soirées organisées par Teufy."
+    ],
+    [
+     "Partenariats",
+     "Des partenariats avec des lieux, des organisateurs et des marques qui veulent toucher les 18-30 ans qui sortent."
+    ],
+    [
+     "Location de matériel événementiel",
+     "Teufy loue aussi du matériel pour les événements, aux organisateurs et aux lieux."
+    ],
+    [
+     "Billetterie",
+     "Une commission sur chaque billet vendu grâce à la plateforme, déjà comprise dans le prix : aucun coût en plus pour toi."
     ]
+   ]
   },
-  "sources": {
-    "shotgun": [
-      "https://shotgun.live/fr/cities/nice"
-    ],
-    "dice": [
-      "https://dice.fm/browse/nice-60d0784c7645c67f491834e4"
-    ],
-    "eventbrite": [
-      "https://www.eventbrite.fr/d/france--nice/nightlife/",
-      "https://www.eventbrite.fr/d/france--nice/parties/",
-      "https://www.eventbrite.fr/d/france--cannes/parties/",
-      "https://www.eventbrite.fr/d/france--antibes/nightlife/",
-      "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
-      "https://www.eventbrite.fr/d/france--toulon/nightlife/",
-      "https://www.eventbrite.fr/d/france--nice/music--events/",
-      "https://www.eventbrite.fr/d/france--cannes/music--events/",
-      "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
-      "https://www.eventbrite.fr/d/france--saint-tropez/events/",
-      "https://www.eventbrite.fr/d/france--frejus/events/",
-      "https://www.eventbrite.fr/d/france--toulon/music--events/"
-    ],
-    "bizouk": [
-      "https://www.bizouk.com/"
-    ],
-    "allevents": [
-      "https://allevents.in/nice/all",
-      "https://allevents.in/cannes/all",
-      "https://allevents.in/antibes/all",
-      "https://allevents.in/toulon/all",
-      "https://allevents.in/saint-tropez/all",
-      "https://allevents.in/frejus/all"
-    ],
-    "xceed": [
-      "https://xceed.me/fr/nice/events",
-      "https://xceed.me/fr/cannes/events",
-      "https://xceed.me/fr/monaco/events"
-    ],
-    "_note_20_11": "Billetteries ajoutées le 20/11/2026 (concerts, festivals, soirées). Chacune est testée chaque jour par outils/veille-technique.mjs : une source qui ne donne plus rien est réparée ou remplacée."
+  "directeur_reseaux": {
+   "site": "https://juniorjoyant.com",
+   "instagram": "https://www.instagram.com/junior_joyant/",
+   "linkedin": "https://mc.linkedin.com/in/junior-joyant-99876622b"
   },
-  "calendrier_explication": "Chaque ligne = une publication. jour : 1 = lundi … 7 = dimanche. rang : 1 = premier de ce jour dans le mois… (1 à 5). Depuis le 11 novembre 2026 (relance du compte après un an d'inactivité) : 1 publication par jour, 7 par semaine. Lundi : carrousel des sorties de la semaine ; jeudi : « Édition Tekno » (soirées techno underground des 7 prochains jours : hard techno, tekno, acid, tribe, psytrance, jamais de house) ; mardi, samedi, dimanche : reel « Flash » (astuce, explicatif, humour, actu) ; mercredi : reel « Tendance » (format viral repéré par la veille : POV, types de personnes, devinette… fait pour être partagé et toucher les non-abonnés) ; vendredi : bon plan ou débat en alternance. Les annonces exceptionnelles passent en plus par la veille (2 par jour au maximum). Heure : apprise par le cerveau (créneaux_utc). Titres calculés sur les dates réelles des soirées (cette semaine, ce week-end, en novembre, du 13 au 18 novembre).",
-  "calendrier": [
+  "raison_sociale": "Teufy",
+  "forme": "société privée monégasque",
+  "maj_legales": "22 novembre 2026",
+  "bing_verification": "",
+  "indexnow_cle": "4e86e662d030e19a248eea9f706d3c34",
+  "tarifs": {
+   "explication": "Formules partenaires affichées sur la page Partenaires (prix en euros HORS TAXES, 0 = gratuit ; « tva » = taux en %, le prix TTC est calculé et affiché à côté). Pour activer le paiement en ligne, colle dans « paiement » le lien de paiement créé chez ton prestataire (ex. Stripe Payment Links) : le bouton « Payer » apparaît automatiquement. Lien vide = bouton « Choisir cette formule » qui prépare le message.",
+   "mention": "Sans engagement : chaque formule mensuelle s'arrête quand tu veux, à la fin du mois en cours.",
+   "formules": [
     {
-      "jour": 3,
-      "rang": 1,
-      "type": "bonplan",
-      "variante": "petits-prix"
+     "cle": "gratuit",
+     "nom": "Gratuit",
+     "prix": 0,
+     "periode": "",
+     "points": [
+      "Ta soirée dans l'agenda du site"
+     ],
+     "paiement": ""
     },
     {
-      "jour": 3,
-      "rang": 2,
-      "type": "bonplan",
-      "variante": "petits-prix"
+     "cle": "visibilite",
+     "nom": "Visibilité",
+     "prix": 20,
+     "periode": "mois",
+     "accroche": "Être vu chaque mois par ceux qui sortent sur la Côte.",
+     "points": [
+      "2 stories dédiées par mois, avec le lien de ta billetterie",
+      "Ton avantage (verre offert, code promo…) en vedette sur la page Avantages et dans la story à la une « Avantages »",
+      "Badge « Partenaire » sur ta fiche",
+      "Ton logo dans la vitrine des partenaires du site"
+     ],
+     "paiement": "https://buy.stripe.com/fZuaEXcuG42TfeZb9b4c801"
     },
     {
-      "jour": 3,
-      "rang": 3,
-      "type": "bonplan",
-      "variante": "petits-prix"
+     "cle": "premium",
+     "nom": "Premium",
+     "prix": 50,
+     "periode": "mois",
+     "vedette": true,
+     "badge": "Recommandé",
+     "accroche": "Pour remplir ta salle, pas juste être vu.",
+     "points": [
+      "1 post ou reel dédié par mois, publié en collaboration avec ton compte",
+      "4 stories dédiées par mois, avec le lien de ta billetterie",
+      "Tes grosses annonces (line-up, ouverture de billetterie) relayées en priorité",
+      "Un bilan chiffré chaque mois : portée, likes et enregistrements de tes contenus",
+      "Tout ce qu'inclut Visibilité"
+     ],
+     "paiement": "https://buy.stripe.com/5kQeVd66i8j9aYJ7WZ4c802"
     },
     {
-      "jour": 3,
-      "rang": 4,
-      "type": "bonplan",
-      "variante": "petits-prix"
+     "cle": "post",
+     "nom": "Post dédié",
+     "prix": 40,
+     "periode": "post",
+     "accroche": "Un post pour une soirée.",
+     "points": [
+      "Publié sur @teufy_official",
+      "Ton compte identifié"
+     ],
+     "paiement": "https://buy.stripe.com/4gM14nbqCgPFaYJ7WZ4c803"
     },
     {
-      "jour": 3,
-      "rang": 5,
-      "type": "bonplan",
-      "variante": "petits-prix"
-    },
-    {
-      "jour": 4,
-      "rang": 1,
-      "type": "incontournables",
-      "variante": "tekno"
-    },
-    {
-      "jour": 4,
-      "rang": 2,
-      "type": "incontournables",
-      "variante": "techno"
-    },
-    {
-      "jour": 4,
-      "rang": 3,
-      "type": "incontournables",
-      "variante": "tekno"
-    },
-    {
-      "jour": 4,
-      "rang": 4,
-      "type": "incontournables",
-      "variante": "techno"
-    },
-    {
-      "jour": 4,
-      "rang": 5,
-      "type": "incontournables",
-      "variante": "techno"
-    },
-    {
-      "jour": 5,
-      "rang": 1,
-      "type": "incontournables",
-      "variante": "commercial",
-      "story": "debat"
-    },
-    {
-      "jour": 5,
-      "rang": 2,
-      "type": "incontournables",
-      "variante": "commercial",
-      "story": "debat"
-    },
-    {
-      "jour": 5,
-      "rang": 3,
-      "type": "incontournables",
-      "variante": "commercial",
-      "story": "debat"
-    },
-    {
-      "jour": 5,
-      "rang": 4,
-      "type": "incontournables",
-      "variante": "commercial",
-      "story": "debat"
-    },
-    {
-      "jour": 5,
-      "rang": 5,
-      "type": "incontournables",
-      "variante": "commercial",
-      "story": "debat"
-    },
-    {
-      "jour": 7,
-      "rang": 1,
-      "type": "guide"
-    },
-    {
-      "jour": 7,
-      "rang": 2,
-      "type": "guide"
-    },
-    {
-      "jour": 7,
-      "rang": 3,
-      "type": "guide"
-    },
-    {
-      "jour": 7,
-      "rang": 4,
-      "type": "guide"
-    },
-    {
-      "jour": 7,
-      "rang": 5,
-      "type": "guide"
+     "cle": "story",
+     "nom": "Story dédiée",
+     "prix": 15,
+     "periode": "story",
+     "accroche": "Une story avec ton lien.",
+     "points": [
+      "Lien vers ta billetterie",
+      "Publiée le jour que tu choisis"
+     ],
+     "paiement": "https://buy.stripe.com/8x200j3YadDtc2Ngtv4c804"
     }
+   ],
+   "tva": 20,
+   "etapes": [
+    "Tu choisis ta formule",
+    "On te répond sous 24 h pour caler les dates",
+    "Tes contenus sont publiés, et tu reçois ton bilan"
+   ],
+   "portail": "https://billing.stripe.com/p/login/aFa3cvdyKdDt1o93GJ4c800",
+   "_stripe": "Produits Stripe créés le 11/11/2026 (metadata teufy_formule) : prix HT, TVA calculée par Stripe Tax (ajoutée automatiquement dès qu'une immatriculation TVA est enregistrée dans Stripe). portail = page où le partenaire gère son abonnement (résiliation en fin de mois, factures)."
+  },
+  "avantages": [
+   {
+    "partenaire_nom": "Le Barathym",
+    "instagram": "lebarathymtoulon",
+    "ville": "Toulon",
+    "type": "Verre offert",
+    "titre": "1 shooter offert sur présentation de Teufy",
+    "description": "Montre Teufy au bar (cette page ou notre Instagram) et ton shooter est offert.",
+    "conditions": "7 jours sur 7",
+    "jusqu_au": "2027-11-11",
+    "_source": "Formulaire « Propose ton avantage » reçu le 11/11/2026 (formule gratuite)"
+   }
   ],
-  "reglages": {
-    "soirees_par_carrousel": 8,
-    "soirees_par_reel": 6,
-    "secondes_par_soiree_reel": 1.8,
-    "petit_prix_max": 10,
-    "creneaux_utc": [
-      16,
-      17,
-      18
-    ],
-    "_creneaux": "Heures (UTC) parmi lesquelles le bot choisit l'heure de publication selon ce qui marche (16h-19h l'hiver, 17h-20h l'été à Paris). Le passage de 19h UTC sert de rattrapage.",
-    "delai_min_heures": 24,
-    "_delai": "Une soirée n'est montrée que si elle commence au moins 24 h après la publication (le temps que les gens voient le post).",
-    "ecart_reel_h": 2,
-    "chaque_jour": false,
-    "_chaque_jour": "08/12/2026 : la règle « jamais un jour sans post » (23/11) est levée par le directeur (« à toi de voir ce qui est le mieux ») : les jours sans format fort n'ont que des stories.",
-    "vraies_photos": true,
-    "_vraies_photos": "08/12/2026 : test des vraies photos (sans étiquette IA) sur les carrousels de soirées, bilan le 22/12/2026 (src/photos.mjs BANQUE_VRAIES)."
-  },
-  "sources_note": "Shotgun protège ses pages par une vérification anti-robot (Vercel) : le bot ne la contourne pas. Ses soirées arrivent par la recherche web (moteurs de recherche) et les posts Instagram des organisateurs. DICE : dice.fm/browse/nice-<id>. Eventbrite : pages « nightlife » et « parties » des villes de la Côte (heure exacte lue sur la page de chaque soirée). Bizouk : page d'accueil filtrée sur les villes de la Côte et du Var. Ticketmaster bloque les robots (403) : ses soirées arrivent par la recherche web. Agenda PACA : chargé en JavaScript, couvert par la recherche web.",
-  "recherche_web": {
-    "actif": true,
-    "rafraichir_jours": 1,
-    "horizon_jours": 45,
-    "max_recherches": 20,
-    "max_pages": 25,
-    "max_comptes": 100,
-    "pertinence_min": 0.5,
-    "_note": "Recherche des soirées sur le web et chez les organisateurs Instagram par Claude (clé ANTHROPIC_API_KEY). Coût indicatif : 1 à 3 € par recherche, environ 2 par semaine.",
-    "pertinence_min_site": 0.35,
-    "passes_tavily": 12,
-    "_passes_tavily": "22/11/2026 : 12 recherches de soirées par jour (au lieu de 6) depuis qu'Eventbrite et Shotgun bloquent nos robots ; 15 résultats par recherche (même coût). Plafond Tavily : 30 par jour, 1 000 par mois.",
-    "comptes_par_passage": 16,
-    "_comptes_par_passage": "22/11/2026 : 16 comptes Instagram de clubs et organisateurs relus à chaque passage (au lieu de 8), pour voir chaque soirée annoncée dans l'heure ; reste loin de la limite de l'API (200 appels par heure)."
-  },
-  "voix_off": {
-    "fournisseur": "aucune",
-    "modele": "eleven_v3",
-    "voice_id": "",
-    "vitesse": 1.05,
-    "stabilite": 0.4,
-    "style": 0.45,
-    "tester_sans_voix": false,
-    "piper": false,
-    "_note": "Voix off ElevenLabs (secret ELEVENLABS_API_KEY ; usage commercial à partir de l'offre Starter). voice_id : l'identifiant d'une voix française de ta bibliothèque ElevenLabs (vide = le bot prend une voix française du compte). modele : eleven_v3 (ou eleven_v4 si disponible sur ton compte). Piper (voix de synthèse gratuite) est désactivé."
-  },
-  "llm": {
-    "explication": "Claude (secret ANTHROPIC_API_KEY, payant) en premier si payant_autorise = true ; sinon et en secours : Gemini (secret GEMINI_API_KEY, gratuit, recherche Google) puis GitHub Models (gratuit dans GitHub Actions). modele_gemini vide = le meilleur modèle Gemini « flash » disponible, choisi automatiquement.",
-    "payant_autorise": true,
-    "_gemini_pause_jusqu_au": "13/11/2026, directeur : plus de crédit Gemini jusqu'au mois prochain. Avant cette date, Gemini n'est plus appelé (ni texte, ni images, ni recherche web) : les posts sans IA, les stories et les secours prennent le relais. Vider ce champ quand le crédit est rechargé.",
-    "secours_payant": false,
-    "_secours_payant": "false (11/11/2026, demande du directeur : limiter les coûts) : les tâches fréquentes (prospection, veille, horaires, billetteries) n'utilisent jamais Claude ; si Gemini est indisponible elles passent par GitHub Models (gratuit) ou attendent le passage suivant",
-    "recherche_claude_en_premier": false,
-    "modele_claude": "claude-opus-5-5",
-    "max_appels_anthropic_jour": 30,
-    "max_appels_anthropic_mois": 2500,
-    "max_appels_gemini_jour": 200,
-    "max_appels_gemini_mois": 30000,
-    "max_recherches_claude": 20,
-    "budget_note": "Qualité inchangée (Claude Opus en premier, recherches complètes). Plafonds = garde-fou anti-emballement (boucle, panne), pas une limite de qualité. Continuité : une IA sans crédit est sautée pendant le passage et l'autre prend le relais ; GitHub Models gratuit en dernier recours ; sinon le site garde les dernières données valides. Seuls les appels réussis sont comptés (contenus/budget-ia.json).",
-    "github_models": false,
-    "modele_gemini": "gemini-3.8-flash",
-    "cerveau_jours": 1,
-    "budget_jour_eur": 2.5,
-    "budget_gemini_jour_eur": 2,
-    "budget_gemini_mois_eur": 40,
-    "_budget_par_ia": "Budgets séparés : budget_jour_eur / budget_mois_eur = Claude ; budget_gemini_* = Gemini. Une IA ne peut plus bloquer l'autre.",
-    "budget_mois_eur": 75,
-    "_budget": "Plafond de dépense IA (estimation) : au-delà, plus aucun appel payant jusqu'au lendemain (ou au mois suivant) ; le site garde ses dernières données. Coûts estimés par appel dans cout_eur.",
-    "cout_eur": {
-      "gemini_recherche": 0.04,
-      "gemini_appel": 0.004,
-      "anthropic_recherche": 0.6,
-      "anthropic_appel": 0.12
-    },
-    "lieux_par_passage": 15,
-    "modele_github": "openai/gpt-4.1-mini",
-    "_groq": "Groq (gratuit, sans carte bancaire) : secret GitHub GROQ_API_KEY (console.groq.com). Ajouté le 20/11/2026 : GitHub Models a été fermé par GitHub le 30/07/2026."
-  },
-  "studio": {
-    "explication": "Reels = format « Flash » (validé le 8 novembre 2026) : le scénariste IA (studio/scripts/ecrire-flash.mjs) choisit un sujet utile, écrit le script (voix Hugo, émotions), les plans (photo flash par scène, mots géants, objets animés) ; Gemini génère les photos verticales ; ElevenLabs la voix ; Remotion le rendu (studio/src/concepts/Flash.tsx) ; contrôle qualité ; couverture au gabarit de la DA ; publication + story. La rubrique (Explicatif, Astuce, Humour, Actu nuit) est choisie par l'apprentissage selon les notes. Chaque script est relu et noté /10 par l'IA ; sous 7 il est réécrit (2 fois max), sinon pas de reel.",
-    "actif": true,
-    "voix": {
-      "voice_id": "3Tp5mYhT9wrfnry9pzvV",
-      "nom": "Hugo",
-      "modele": "eleven_v3",
-      "stabilite": 0,
-      "style": 0.85,
-      "vitesse": 1.2
-    },
-    "animation_ia": {
-      "actif": false,
-      "explication": "Décidé le 8 novembre 2026 : photos animées en code (gratuit). Animation par IA vidéo (Veo, payant, ~10-35 €/mois) à proposer seulement si les notes des reels montrent que la rétention plafonne ; jamais sans accord explicite."
-    }
-  },
-  "veille": {
-    "recherche_minutes": 120,
-    "explication": "Veille toutes les 30 min de 8h à 23h (heure de Paris), déclencheur externe cron-job.org + GitHub en secours : une info importante et vérifiée est publiée tout de suite (importance ≥ seuil, source officielle, publiée il y a moins de fenetre_heures, pas déjà traitée). Le reste va dans contenus/idees.json. Ces posts sont des BONUS : ils ne remplacent ni ne décalent les publications du calendrier.",
-    "actif": true,
-    "seuil": 80,
-    "fenetre_heures": 36,
-    "max_par_jour": 2,
-    "heure_min": 8,
-    "heure_max": 23,
-    "intervalle_minutes": 60,
-    "nuit": [
-      2,
-      8
-    ],
-    "_rythme": "20/11/2026 : veille toutes les heures de 8 h à 2 h (Paris), pause la nuit. Pas toutes les 6 h : une annonce (« un nom vient de tomber ») vaut surtout dans les premières heures, et c'est notre format qui marche le mieux.",
-    "seuil_site": 60,
-    "_seuils": "Directeur (20/11/2026) : de 60 à 79/100, l'actu va seulement sur le site (rubrique Actus) ; un post Instagram seulement pour une annonce vraiment importante, qui fera liker et commenter (80/100 et plus, source officielle).",
-    "instagram": false,
-    "_instagram": "08/12/2026 (directeur : « arrête avec tes infos de dernière minute inutiles, ça intéresse personne ») : la veille ne publie plus de post Instagram « C'est officiel » (221 à 262 comptes, 1 à 2 likes). Elle continue d'alimenter les Actus du site et les idées."
-  },
-  "commentaires": {
-    "actif": false,
-    "explication": "Toutes les 30 min (workflow de veille) : réponse aux nouveaux commentaires des 14 derniers jours, dans le ton Teufy, uniquement avec les infos du post (src/commentaires.mjs). Spam et insultes ignorés. Suivi : contenus/commentaires.json. Désactivé le 8 novembre 2026 : le jeton n'a pas la permission instagram_manage_comments. Pour l'activer : ajouter cette permission à l'app Meta, régénérer IG_ACCESS_TOKEN, puis remettre actif à true."
-  },
-  "stories": {
-    "actif": true,
-    "explication": "Chaque publication est relayée en story juste après : visuel 9:16 de la DA pour les posts photo, la vidéo elle-même pour les reels. L'API Instagram ne permet pas d'ajouter un sticker lien."
-  },
-  "collaborations": {
-    "actif": true,
-    "explication": "Posts en collaboration (activé le 8 novembre 2026, revu le 12/11) : les soirées choisies sont celles au plus fort potentiel de clics (buzz + abonnés de l'organisateur et du lieu) ; sur chaque carrousel, les 3 comptes vérifiés les plus suivis parmi les organisateurs, lieux et artistes des soirées sont invités comme co-auteurs (leurs abonnés voient le post) ; les 3 soirées vedettes sont en couverture et chaque compte est identifié sur sa propre affiche."
-  },
-  "fetes": {
-    "actif": true,
-    "explication": "Jours de fête : un post spécial BONUS (hors calendrier) publié par la veille à partir de l'heure indiquée (heure de Paris), une fois par an. Photo générée par Gemini dans le style de la DA. {annee} = année en cours.",
-    "liste": [
-      {
-        "id": "halloween",
-        "date": "10-31",
-        "heure": 12,
-        "rubrique": "Halloween",
-        "titre": "Bon [Halloween] 🎃",
-        "sous": "Ce soir, la Côte se déguise. Et toi, tu viens en quoi ?",
-        "photo": "Halloween night party in a club on the French Riviera: young adults in elaborate, clearly recognizable Halloween costumes (vampire with fangs, witch hat, skeleton face paint, zombie makeup, devil horns), carved glowing jack-o'-lanterns and pumpkins everywhere, fake spiderwebs, orange and purple lights, smoke, candid direct flash.",
-        "legende": "Bon Halloween 🎃\n\nCe soir, la Côte se déguise. Ton costume, tu l'as ou tu improvises au dernier moment ?\n\nMontre-nous ta tenue en commentaire 👇\n\n#TeufyParty #halloween #soiree #nice #cotedazur"
-      },
-      {
-        "id": "noel",
-        "date": "12-25",
-        "heure": 11,
-        "rubrique": "Joyeux Noël",
-        "titre": "Joyeux [Noël] 🎄",
-        "sous": "Merci d'avoir fait la fête avec nous toute l'année.",
-        "photo": "Magical Christmas party night on the French Riviera: snow gently falling, young friends laughing in Santa hats and ugly Christmas sweaters, a big decorated Christmas tree with warm lights, wrapped presents, red and white decorations, string lights on palm trees, festive and cosy, candid direct flash.",
-        "legende": "Joyeux Noël 🎄\n\nMerci d'avoir fait la fête avec nous toute l'année. Profitez bien, mangez trop, et gardez des forces : le Nouvel An arrive vite.\n\nTu fêtes ça où cette année ? 👇\n\n#TeufyParty #noel #joyeuxnoel #nice #cotedazur"
-      },
-      {
-        "id": "reveillon",
-        "date": "12-31",
-        "heure": 15,
-        "rubrique": "Réveillon",
-        "titre": "Dernière nuit de l'[année] 🥂",
-        "sous": "Ce soir, on finit {annee} en beauté. Sois prudent, rentre en sécurité.",
-        "photo": "New Year's Eve party on the French Riviera: young friends in glamorous gold and black outfits counting down with sparklers, gold confetti raining, gold and silver balloons, glitter everywhere, fireworks exploding over the sea behind, candid direct flash.",
-        "legende": "Dernière nuit de {annee} 🥂\n\nCe soir, on termine l'année en beauté. Un conseil : prévois ton retour (navette, VTC, chauffeur désigné) et rentre en sécurité.\n\nTu passes le réveillon où ? 👇\n\n#TeufyParty #nouvelan #reveillon #nice #cotedazur"
-      },
-      {
-        "id": "nouvelan",
-        "date": "01-01",
-        "heure": 13,
-        "rubrique": "Bonne année",
-        "titre": "Bonne année [{annee}] ✨",
-        "sous": "Nouvelle année, nouvelles soirées. On a hâte de te retrouver.",
-        "photo": "New Year's party on the French Riviera at midnight: friends hugging and cheering under a shower of gold confetti and streamers, party hats and gold balloons, fireworks in the sky, glitter, euphoric faces, candid direct flash.",
-        "legende": "Bonne année {annee} ✨\n\nNouvelle année, nouvelles soirées. Merci pour cette année incroyable à vos côtés.\n\nTa bonne résolution de soirée pour {annee} ? 👇\n\n#TeufyParty #bonneannee #nouvelan #nice #cotedazur"
-      },
-      {
-        "id": "saintvalentin",
-        "date": "02-14",
-        "heure": 12,
-        "rubrique": "Saint-Valentin",
-        "titre": "Saint-[Valentin] ❤️",
-        "sous": "En couple, célibataire ou entre potes : ce soir, on sort.",
-        "photo": "Valentine's night party in a stylish bar on the French Riviera: red heart-shaped balloons, pink neon heart sign without text, rose petals, young couples and friends laughing, red and pink lights, candid direct flash.",
-        "legende": "Saint-Valentin ❤️\n\nEn couple, célibataire ou entre potes : ce soir, tout le monde a le droit de sortir.\n\nTague la personne avec qui tu sors ce soir 👇\n\n#TeufyParty #saintvalentin #soiree #nice #cotedazur"
-      },
-      {
-        "id": "fetemusique",
-        "date": "06-21",
-        "heure": 11,
-        "rubrique": "Fête de la musique",
-        "titre": "Fête de la [musique] 🎶",
-        "sous": "Toute la Côte joue dehors ce soir. Tu suis quel son ?",
-        "photo": "Fête de la musique in the streets of the old town of Nice: a live band and a DJ playing outside, guitars and speakers, a huge joyful crowd dancing in the street, warm string lights, summer night, candid direct flash.",
-        "legende": "Fête de la musique 🎶\n\nCe soir, toute la Côte joue dehors. Techno, afro, rap ou rock : tu suis quel son ?\n\nDis-nous où tu seras 👇\n\n#TeufyParty #fetedelamusique #nice #cotedazur #musique"
-      },
-      {
-        "id": "14juillet",
-        "date": "07-14",
-        "heure": 12,
-        "rubrique": "14 juillet",
-        "titre": "Bon [14 juillet] 🎆",
-        "sous": "Feu d'artifice, bal et soirée jusqu'au bout de la nuit.",
-        "photo": "Bastille Day night on the Promenade in Nice: huge blue, white and red fireworks over the sea, French tricolor flags waving, a cheering crowd of young people on the beach, summer outfits, candid direct flash.",
-        "legende": "Bon 14 juillet 🎆\n\nFeu d'artifice, bal, plage et soirée jusqu'au bout de la nuit : tu le fêtes où ?\n\nDis-le en commentaire 👇\n\n#TeufyParty #14juillet #nice #cotedazur #ete"
-      }
-    ]
-  },
-  "site": {
-    "explication": "Site internet (src/site.mjs). Champs modifiables : directeur, directeur_bio, equipe, partenaires, photo_directeur (chemin d'une photo dans le dépôt), google_verification (code fourni par Google Search Console). Mentions légales : raison_sociale, forme, capital, siret, adresse, email (affichés seulement si remplis).",
-    "directeur": "Junior William Joyant",
-    "equipe": "une dizaine de personnes",
-    "partenaires": "plus de 200",
-    "photo_directeur": "site/img/equipe/junior-joyant.jpg",
-    "google_verification": "",
-    "email": "teufy.app@gmail.com",
-    "domaine": "teufyparty.com",
-    "entreprise": {
-      "explication": "Chiffres affichés sur la page « Qui sommes-nous » (fournis par la direction). Laisser vide pour masquer.",
-      "chiffre_affaires": "≈ 400 000 €",
-      "chiffre_affaires_legende": "de chiffre d'affaires par an, à Monaco",
-      "benefice": "≈ 160 000 €",
-      "benefice_legende": "de bénéfice par an, après salaires, charges, déplacements, équipement et développement",
-      "telechargements": "15 000",
-      "telechargements_legende": "téléchargements de l'app en 2026",
-      "modele": [
-        [
-          "Investissement dans des événements",
-          "La plus grosse part de nos bénéfices : Teufy investit dans des événements et des festivals et les sponsorise."
-        ],
-        [
-          "Afters en coproduction",
-          "L'autre grande part : des afters coproduits avec d'autres organisateurs de la Côte d'Azur."
-        ],
-        [
-          "Soirées Teufy",
-          "Les soirées organisées par Teufy."
-        ],
-        [
-          "Partenariats",
-          "Des partenariats avec des lieux, des organisateurs et des marques qui veulent toucher les 18-30 ans qui sortent."
-        ],
-        [
-          "Location de matériel événementiel",
-          "Teufy loue aussi du matériel pour les événements, aux organisateurs et aux lieux."
-        ],
-        [
-          "Billetterie",
-          "Une commission sur chaque billet vendu grâce à la plateforme, déjà comprise dans le prix : aucun coût en plus pour toi."
-        ]
-      ]
-    },
-    "directeur_reseaux": {
-      "site": "https://juniorjoyant.com",
-      "instagram": "https://www.instagram.com/junior_joyant/",
-      "linkedin": "https://mc.linkedin.com/in/junior-joyant-99876622b"
-    },
-    "raison_sociale": "Teufy",
-    "forme": "société privée monégasque",
-    "maj_legales": "22 novembre 2026",
-    "bing_verification": "",
-    "indexnow_cle": "4e86e662d030e19a248eea9f706d3c34",
-    "tarifs": {
-      "explication": "Formules partenaires affichées sur la page Partenaires (prix en euros HORS TAXES, 0 = gratuit ; « tva » = taux en %, le prix TTC est calculé et affiché à côté). Pour activer le paiement en ligne, colle dans « paiement » le lien de paiement créé chez ton prestataire (ex. Stripe Payment Links) : le bouton « Payer » apparaît automatiquement. Lien vide = bouton « Choisir cette formule » qui prépare le message.",
-      "mention": "Sans engagement : chaque formule mensuelle s'arrête quand tu veux, à la fin du mois en cours.",
-      "formules": [
-        {
-          "cle": "gratuit",
-          "nom": "Gratuit",
-          "prix": 0,
-          "periode": "",
-          "points": [
-            "Ta soirée dans l'agenda du site"
-          ],
-          "paiement": ""
-        },
-        {
-          "cle": "visibilite",
-          "nom": "Visibilité",
-          "prix": 20,
-          "periode": "mois",
-          "accroche": "Être vu chaque mois par ceux qui sortent sur la Côte.",
-          "points": [
-            "2 stories dédiées par mois, avec le lien de ta billetterie",
-            "Ton avantage (verre offert, code promo…) en vedette sur la page Avantages et dans la story à la une « Avantages »",
-            "Badge « Partenaire » sur ta fiche",
-            "Ton logo dans la vitrine des partenaires du site"
-          ],
-          "paiement": "https://buy.stripe.com/fZuaEXcuG42TfeZb9b4c801"
-        },
-        {
-          "cle": "premium",
-          "nom": "Premium",
-          "prix": 50,
-          "periode": "mois",
-          "vedette": true,
-          "badge": "Recommandé",
-          "accroche": "Pour remplir ta salle, pas juste être vu.",
-          "points": [
-            "1 post ou reel dédié par mois, publié en collaboration avec ton compte",
-            "4 stories dédiées par mois, avec le lien de ta billetterie",
-            "Tes grosses annonces (line-up, ouverture de billetterie) relayées en priorité",
-            "Un bilan chiffré chaque mois : portée, likes et enregistrements de tes contenus",
-            "Tout ce qu'inclut Visibilité"
-          ],
-          "paiement": "https://buy.stripe.com/5kQeVd66i8j9aYJ7WZ4c802"
-        },
-        {
-          "cle": "post",
-          "nom": "Post dédié",
-          "prix": 40,
-          "periode": "post",
-          "accroche": "Un post pour une soirée.",
-          "points": [
-            "Publié sur @teufy_official",
-            "Ton compte identifié"
-          ],
-          "paiement": "https://buy.stripe.com/4gM14nbqCgPFaYJ7WZ4c803"
-        },
-        {
-          "cle": "story",
-          "nom": "Story dédiée",
-          "prix": 15,
-          "periode": "story",
-          "accroche": "Une story avec ton lien.",
-          "points": [
-            "Lien vers ta billetterie",
-            "Publiée le jour que tu choisis"
-          ],
-          "paiement": "https://buy.stripe.com/8x200j3YadDtc2Ngtv4c804"
-        }
-      ],
-      "tva": 20,
-      "etapes": [
-        "Tu choisis ta formule",
-        "On te répond sous 24 h pour caler les dates",
-        "Tes contenus sont publiés, et tu reçois ton bilan"
-      ],
-      "portail": "https://billing.stripe.com/p/login/aFa3cvdyKdDt1o93GJ4c800",
-      "_stripe": "Produits Stripe créés le 11/11/2026 (metadata teufy_formule) : prix HT, TVA calculée par Stripe Tax (ajoutée automatiquement dès qu'une immatriculation TVA est enregistrée dans Stripe). portail = page où le partenaire gère son abonnement (résiliation en fin de mois, factures)."
-    },
-    "avantages": [
-      {
-        "partenaire_nom": "Le Barathym",
-        "instagram": "lebarathymtoulon",
-        "ville": "Toulon",
-        "type": "Verre offert",
-        "titre": "1 shooter offert sur présentation de Teufy",
-        "description": "Montre Teufy au bar (cette page ou notre Instagram) et ton shooter est offert.",
-        "conditions": "7 jours sur 7",
-        "jusqu_au": "2027-11-11",
-        "_source": "Formulaire « Propose ton avantage » reçu le 11/11/2026 (formule gratuite)"
-      }
-    ],
-    "_avantages": "Avantages des partenaires affichés sur la page Avantages (en plus des codes_promo) : {partenaire_nom, instagram, ville, type, titre, description, conditions, jusqu_au (AAAA-MM-JJ)}. Une offre expirée disparaît seule.",
-    "fondation": "2021",
-    "adresse": "Monaco",
-    "_identite_27_11_2026": "Directeur (27/11/2026) : nom complet « Junior William Joyant », liens juniorjoyant.com, LinkedIn et Instagram, Teufy créée en 2021, adresse : Monaco."
-  },
-  "codes_promo": [
-    {
-      "code": "TEUFYxPANDA20",
-      "remise": "-20 %",
-      "partenaire": "pandaevents06",
-      "description": "20 % de réduction sur chaque place achetée, saison 2026-2027.",
-      "s_applique": "(?i)frigo ?16|\\bref\\b",
-      "conditions": "Concerts au Frigo 16 (sélection éligible) et toutes les REF Sessions, hors Time Ticket, hors REF x UMA et hors Pass Family.",
-      "liens": [
-        "https://weez.li/billetterie-frigo-16",
-        "https://shotgun.live/fr/venues/ref"
-      ],
-      "jusqu_au": "2027-08-31",
-      "annonce_instagram": "À annoncer dans le prochain post concours (demande de Junior, 09/11/2026) ; épinglage à faire à la main (impossible par l'API).",
-      "partenaire_nom": "Panda Events"
-    }
+  "_avantages": "Avantages des partenaires affichés sur la page Avantages (en plus des codes_promo) : {partenaire_nom, instagram, ville, type, titre, description, conditions, jusqu_au (AAAA-MM-JJ)}. Une offre expirée disparaît seule.",
+  "fondation": "2021",
+  "adresse": "Monaco",
+  "_identite_27_11_2026": "Directeur (27/11/2026) : nom complet « Junior William Joyant », liens juniorjoyant.com, LinkedIn et Instagram, Teufy créée en 2021, adresse : Monaco."
+ },
+ "codes_promo": [
+  {
+   "code": "TEUFYxPANDA20",
+   "remise": "-20 %",
+   "partenaire": "pandaevents06",
+   "description": "20 % de réduction sur chaque place achetée, saison 2026-2027.",
+   "s_applique": "(?i)frigo ?16|\\bref\\b",
+   "conditions": "Concerts au Frigo 16 (sélection éligible) et toutes les REF Sessions, hors Time Ticket, hors REF x UMA et hors Pass Family.",
+   "liens": [
+    "https://weez.li/billetterie-frigo-16",
+    "https://shotgun.live/fr/venues/ref"
+   ],
+   "jusqu_au": "2027-08-31",
+   "annonce_instagram": "À annoncer dans le prochain post concours (demande de Junior, 09/11/2026) ; épinglage à faire à la main (impossible par l'API).",
+   "partenaire_nom": "Panda Events"
+  }
+ ],
+ "prospection": {
+  "explication": "Prospection des partenaires (src/prospection.mjs, workflow « Teufy - Prospection », chaque jour ouvré à 9h20). Cible : bars, clubs, organisateurs, anciens partenaires, activités (laser game, bowling, karting…), boutiques de soirée, beauté, restauration. Seulement des contacts professionnels publiés (site officiel, bio Instagram, ou OpenStreetMap — base ouverte et gratuite, interrogée chaque semaine sans IA pour tous les bars, clubs, restaurants, fast-foods, activités et boutiques de fête des Alpes-Maritimes, du Var et de Monaco). Chaque adresse est vérifiée avant l'envoi (le domaine doit recevoir du courrier) ; priorité aux anciens partenaires, aux lieux qui ont des soirées, puis à la nuit. 1er message puis 2 relances (J+7, J+14), jamais le week-end. Suivi chiffré : contenus/prospection.enc. Secrets GitHub requis : BREVO_API_KEY (envoi des e-mails) et PROSPECTION_CLE (une phrase secrète au choix, pour le chiffrement). actif = true pour envoyer vraiment.",
+  "actif": false,
+  "expediteur": "contact@teufyparty.com",
+  "_expediteur": "Adresse d'envoi validée dans Brevo (idéalement sur le domaine teufyparty.com, ex. contact@teufyparty.com). Vide = config.site.email. Les réponses arrivent toujours sur config.site.email.",
+  "nouveaux_par_jour": 20,
+  "relances_jours": [
+   7,
+   14
   ],
-  "prospection": {
-    "explication": "Prospection des partenaires (src/prospection.mjs, workflow « Teufy - Prospection », chaque jour ouvré à 9h20). Cible : bars, clubs, organisateurs, anciens partenaires, activités (laser game, bowling, karting…), boutiques de soirée, beauté, restauration. Seulement des contacts professionnels publiés (site officiel, bio Instagram, ou OpenStreetMap — base ouverte et gratuite, interrogée chaque semaine sans IA pour tous les bars, clubs, restaurants, fast-foods, activités et boutiques de fête des Alpes-Maritimes, du Var et de Monaco). Chaque adresse est vérifiée avant l'envoi (le domaine doit recevoir du courrier) ; priorité aux anciens partenaires, aux lieux qui ont des soirées, puis à la nuit. 1er message puis 2 relances (J+7, J+14), jamais le week-end. Suivi chiffré : contenus/prospection.enc. Secrets GitHub requis : BREVO_API_KEY (envoi des e-mails) et PROSPECTION_CLE (une phrase secrète au choix, pour le chiffrement). actif = true pour envoyer vraiment.",
-    "actif": false,
-    "expediteur": "contact@teufyparty.com",
-    "_expediteur": "Adresse d'envoi validée dans Brevo (idéalement sur le domaine teufyparty.com, ex. contact@teufyparty.com). Vide = config.site.email. Les réponses arrivent toujours sur config.site.email.",
-    "nouveaux_par_jour": 20,
-    "relances_jours": [
-      7,
-      14
-    ],
-    "recherches_par_jour": 4,
-    "_recherches": "Recherches web de nouveaux lieux par jour (Gemini ≈ 0,04 € l'une ; Claude en secours ≈ 0,60 €). Le plafond IA du jour (llm.budget_jour_eur) s'applique toujours.",
-    "contacts_par_jour": 200,
-    "recherches_contact_par_jour": 25,
-    "_volume": "Montée en charge automatique : 60, 100, 150, 200 e-mails les 4 premiers jours d'envoi, puis nouveaux_par_jour (250 ; Brevo gratuit = 300/jour, le reste sert aux relances, rapports et paiements).",
-    "_pause": "14/11/2026 : Brevo a suspendu l'envoi (examen du compte, politique anti-spam) après des envois de prospection à froid (jusqu'à 250 nouveaux contacts par jour). Envoi automatique coupé. À ne remettre en route qu'après accord de Brevo, et jamais plus de 20 nouveaux contacts par jour."
-  },
-  "_calendrier_note": "14/11/2026 (directeur). Posts : lun post « libre », mer bons plans, jeu Édition Tekno la 1re semaine du mois et post « libre » les autres jeudis, ven soirées du week-end (+ débat en story), sam guide. Post « libre » = guide ou bon plan, choisi par l'apprentissage selon ce qui marche (jamais de débat en post). Reels de base : jeu viral, dim « Teufy », mar et sam Le Grand Débat. Stories chaque jour. Le planning n'est PAS figé (directeur : « tu peux changer les jours sans moi, sois réactif ») : src/reactif.mjs déplace les jours selon les résultats et programme une suite dès le lendemain quand une publication décolle ; tout est noté dans contenus/planning-auto.json et RAPPORT.md. Aucune collaboration. 16/11/2026 : série « Et toi, t'aurais fait quoi ? » abandonnée (directeur : « oublie cette idée, on ne comprend pas le rapport avec Teufy »). 16/11/2026 (directeur, d'après les chiffres : annonces 6 549 vues, info de dernière minute 1 656, guide 1 475, Grand Débat 388) : priorité aux vraies infos et plans concrets en vraies images. Reel du jeudi = guide ou « Y'a Teufy » (plus d'illustré). Grand Débat à l'essai sur 2 à 3 épisodes ; sans épisode prêt, un guide part à la place (champ secours). 20/11/2026 (directeur) : une vidéo de promotion de Teufy tous les 2 jours (lun, mer, ven, dim) pour amener sur le site, faire suivre le compte et annoncer l'appli ; 7 scénarios à tour de rôle (studio/scripts/concepts/promo-*.json), captures du vrai site. Le reel du jeudi devient un guide. 18/11/2026 (directeur : « réarrange le planning pour le rendre plus cohérent sans enlever de contenu ») : bons plans le mardi (au lieu du mercredi : plus de temps pour réserver, et le mardi n'avait aucun post) ; mercredi = spot promo seul ; samedi, sans épisode du Grand Débat, « Y'a Teufy » (infos) part à la place d'un 2e guide (le samedi a déjà son post guide) ; jamais plus de 2 publications par jour ; le post « libre » évite le type déjà publié la veille ou prévu le jour même / le lendemain (pas 2 guides ou 2 bons plans d'affilée) ; créneaux promo : les spots promo (media/spot-promo/) passent en premier, le plus ancien d'abord tant que l'apprentissage n'a pas de mesure. 18/11/2026 (directeur) : Édition Tekno toutes les 2 semaines (1er et 3e jeudi du mois, 2 posts par mois), chacune couvre les 14 jours suivants (pas de trou entre deux éditions) ; les autres jeudis, post libre. 18/11/2026 (directeur : « si le Grand Débat ne fonctionne pas, trouve une autre idée ultra engageante pour des gens qui ne connaissent pas Teufy ») : après 3 épisodes mesurés, si sa note moyenne est sous 60 % de la note médiane des autres reels, ses créneaux (mar., sam.) passent à « Tague ton pote » (media/tague-ton-pote/, src/reactif.mjs serieEnEchec).",
-  "calendrier_reels": [],
-  "_grand_debat": "14/11/2026 (directeur) : « Le Grand Débat », série animée (Kévin / Léo), 2 épisodes par semaine (mardi et samedi). Épisodes déposés dans media/grand-debat/ (NN-sujet.mp4 + NN-sujet.txt pour la légende) ; le plus ancien non publié part ; sans épisode en attente, le créneau reste libre.",
-  "grand_debat": {
-    "explication": "14/11/2026 (directeur) : AUCUNE collaboration avec Riviera Studio. Le Grand Débat est publié uniquement sur le compte Teufy. Épisodes prêts à déposer dans media/grand-debat/ (mar. et sam., sur la grille), au format NN-sujet.mp4 + NN-sujet.txt (légende). Sans épisode en attente, le créneau est simplement sauté."
-  },
-  "_planning_20_11_2026": "Planning confié à Claude par le directeur le 20/11/2026 (« je te fais confiance, à toi de gérer le planning ; minimum 1 réel de promotion par semaine ; les soirées tekno fonctionnent ; respecte toujours le design de la grille »). Revu tous les 2-3 jours selon les chiffres et les comptes comparables (tâche programmée). Version du 20/11 : techno chaque jeudi (Tekno 1er et 3e jeudi), Tague ton pote à la place du Grand Débat (0 like), 2 spots promo, plus de guide « où manger » ni de post le samedi, créneaux 15-17 h UTC. Détail : ANALYSE-ENGAGEMENT.md.",
-  "_drive": "Dossiers Drive du directeur (22/11/2026) : vidéos de soirée (accord des créateurs obtenu par le directeur) et musiques (repères de rythme). Relevés chaque jour par src/drive.mjs (robot Veille technique).",
-  "drive": {
-    "videos": "16lDzJQr_L-AQfcmsDEWE3at4hHv-LT7u",
-    "musique": "1r9pcDqHsNDR6ylO2qatsPocWtQygWD4M",
-    "sauvegarde": "14GD5M4WWkPI0l0fUGyou9gIQ1bDat2XG",
-    "_sauvegarde": "27/11/2026 (directeur) : sauvegarde privée des vidéos de soirée, dossier « Sauvegarde vidéos de soirée (Claude) » dans le dossier Drive « Teufy ». Copie faite par Claude avec le connecteur Google Drive (le robot GitHub n'a pas d'accès en écriture au Drive) ; les nouvelles vidéos y sont copiées lors des sessions de Claude (veille quotidienne)."
-  },
-  "_planning_23_11_2026": "23/11/2026 (directeur : « la dernière publication date d'il y a deux jours, c'est absolument pas normal ») : un post chaque dimanche (créneau libre), et jamais un jour sans publication dans le fil (un jour vide reçoit un post libre).",
-  "_planning_24_11_2026": "24/11/2026 (analyse complète des publications, ANALYSE-ENGAGEMENT.md) : 1 seul spot promo par semaine (mercredi) au lieu de 2 ; le samedi passe en reel « tendance » (meilleur reel du robot : 1 140 vues, 6,8 s regardées ; spots promo : 268 à 524 vues, 3 à 4 s sur 13). Carrousel « commercial » : titres concrets (Ton week-end est réglé…) au lieu de « Nos coups de cœur » (355 comptes touchés, le pire) ; en décembre, « Les soirées du Nouvel An » une fois par semaine dès 4 soirées du 31 avec affiche (Nouvel An 2025 : 3 900 comptes touchés, 58 partages).",
-  "_planning_25_11_2026": "25/11/2026 (directeur : « ton dernier réel est vraiment horrible, on avait dit qu'on arrêtait les réels comme ça ») : plus aucun spot promo de l'appli sur Instagram (vues : 249 à 298, contre 4 076 pour le carrousel « Sortir à moins de 10 € »). Le mercredi passe en carrousel bon plan « petits prix » ; le mardi devient « à réserver » chaque semaine. Les spots restent possibles sur TikTok seulement.",
-  "_planning_27_11_2026": "27/11/2026 (revue de croissance) : « Tague ton pote » retiré du mardi (246 vues, 172 comptes touchés, 2,1 s regardées en moyenne, sous le seuil de 400 vues fixé le 25/11). Mardi : un seul post, le carrousel « à réserver ». Les comptes comparables misent sur le carrousel (score moyen 642 contre 12 pour les reels) et les clubs de Nice publient 1 à 2 fois par semaine : moins de publications faibles, plus de carrousels utiles.",
-  "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres).",
-  "_calendrier_refonte": "08/12/2026, refonte complète (directeur : « re imagine tout le système de publication » puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts. Mesures : en 2025 l'équipe publiait 3 posts par semaine et touchait 4 000 à 7 000 comptes par semaine (1 450 par post) ; le robot en a publié 7 à 10 par semaine pour 3 100 à 5 500 comptes au total (340 par post) : publier plus ne donne pas plus de vues, chaque post se partage le public. Planning : mercredi petits prix, jeudi Tekno (1er et 3e) ou techno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide. Lundi et mardi : stories seulement. Reels de remplissage (tendance, viral) retirés : 158 à 314 comptes depuis le 23/11.",
-  "_calendrier_reels_refonte": "08/12/2026 : reels de remplissage retirés (tendance 879 le 13/11 puis 314, 174 ; viral 158). Les réels sont de vrais montages préparés (media/posts-prets, validés), le samedi."
+  "recherches_par_jour": 4,
+  "_recherches": "Recherches web de nouveaux lieux par jour (Gemini ≈ 0,04 € l'une ; Claude en secours ≈ 0,60 €). Le plafond IA du jour (llm.budget_jour_eur) s'applique toujours.",
+  "contacts_par_jour": 200,
+  "recherches_contact_par_jour": 25,
+  "_volume": "Montée en charge automatique : 60, 100, 150, 200 e-mails les 4 premiers jours d'envoi, puis nouveaux_par_jour (250 ; Brevo gratuit = 300/jour, le reste sert aux relances, rapports et paiements).",
+  "_pause": "14/11/2026 : Brevo a suspendu l'envoi (examen du compte, politique anti-spam) après des envois de prospection à froid (jusqu'à 250 nouveaux contacts par jour). Envoi automatique coupé. À ne remettre en route qu'après accord de Brevo, et jamais plus de 20 nouveaux contacts par jour."
+ },
+ "_calendrier_note": "14/11/2026 (directeur). Posts : lun post « libre », mer bons plans, jeu Édition Tekno la 1re semaine du mois et post « libre » les autres jeudis, ven soirées du week-end (+ débat en story), sam guide. Post « libre » = guide ou bon plan, choisi par l'apprentissage selon ce qui marche (jamais de débat en post). Reels de base : jeu viral, dim « Teufy », mar et sam Le Grand Débat. Stories chaque jour. Le planning n'est PAS figé (directeur : « tu peux changer les jours sans moi, sois réactif ») : src/reactif.mjs déplace les jours selon les résultats et programme une suite dès le lendemain quand une publication décolle ; tout est noté dans contenus/planning-auto.json et RAPPORT.md. Aucune collaboration. 16/11/2026 : série « Et toi, t'aurais fait quoi ? » abandonnée (directeur : « oublie cette idée, on ne comprend pas le rapport avec Teufy »). 16/11/2026 (directeur, d'après les chiffres : annonces 6 549 vues, info de dernière minute 1 656, guide 1 475, Grand Débat 388) : priorité aux vraies infos et plans concrets en vraies images. Reel du jeudi = guide ou « Y'a Teufy » (plus d'illustré). Grand Débat à l'essai sur 2 à 3 épisodes ; sans épisode prêt, un guide part à la place (champ secours). 20/11/2026 (directeur) : une vidéo de promotion de Teufy tous les 2 jours (lun, mer, ven, dim) pour amener sur le site, faire suivre le compte et annoncer l'appli ; 7 scénarios à tour de rôle (studio/scripts/concepts/promo-*.json), captures du vrai site. Le reel du jeudi devient un guide. 18/11/2026 (directeur : « réarrange le planning pour le rendre plus cohérent sans enlever de contenu ») : bons plans le mardi (au lieu du mercredi : plus de temps pour réserver, et le mardi n'avait aucun post) ; mercredi = spot promo seul ; samedi, sans épisode du Grand Débat, « Y'a Teufy » (infos) part à la place d'un 2e guide (le samedi a déjà son post guide) ; jamais plus de 2 publications par jour ; le post « libre » évite le type déjà publié la veille ou prévu le jour même / le lendemain (pas 2 guides ou 2 bons plans d'affilée) ; créneaux promo : les spots promo (media/spot-promo/) passent en premier, le plus ancien d'abord tant que l'apprentissage n'a pas de mesure. 18/11/2026 (directeur) : Édition Tekno toutes les 2 semaines (1er et 3e jeudi du mois, 2 posts par mois), chacune couvre les 14 jours suivants (pas de trou entre deux éditions) ; les autres jeudis, post libre. 18/11/2026 (directeur : « si le Grand Débat ne fonctionne pas, trouve une autre idée ultra engageante pour des gens qui ne connaissent pas Teufy ») : après 3 épisodes mesurés, si sa note moyenne est sous 60 % de la note médiane des autres reels, ses créneaux (mar., sam.) passent à « Tague ton pote » (media/tague-ton-pote/, src/reactif.mjs serieEnEchec).",
+ "calendrier_reels": [],
+ "_grand_debat": "14/11/2026 (directeur) : « Le Grand Débat », série animée (Kévin / Léo), 2 épisodes par semaine (mardi et samedi). Épisodes déposés dans media/grand-debat/ (NN-sujet.mp4 + NN-sujet.txt pour la légende) ; le plus ancien non publié part ; sans épisode en attente, le créneau reste libre.",
+ "grand_debat": {
+  "explication": "14/11/2026 (directeur) : AUCUNE collaboration avec Riviera Studio. Le Grand Débat est publié uniquement sur le compte Teufy. Épisodes prêts à déposer dans media/grand-debat/ (mar. et sam., sur la grille), au format NN-sujet.mp4 + NN-sujet.txt (légende). Sans épisode en attente, le créneau est simplement sauté."
+ },
+ "_planning_20_11_2026": "Planning confié à Claude par le directeur le 20/11/2026 (« je te fais confiance, à toi de gérer le planning ; minimum 1 réel de promotion par semaine ; les soirées tekno fonctionnent ; respecte toujours le design de la grille »). Revu tous les 2-3 jours selon les chiffres et les comptes comparables (tâche programmée). Version du 20/11 : techno chaque jeudi (Tekno 1er et 3e jeudi), Tague ton pote à la place du Grand Débat (0 like), 2 spots promo, plus de guide « où manger » ni de post le samedi, créneaux 15-17 h UTC. Détail : ANALYSE-ENGAGEMENT.md.",
+ "_drive": "Dossiers Drive du directeur (22/11/2026) : vidéos de soirée (accord des créateurs obtenu par le directeur) et musiques (repères de rythme). Relevés chaque jour par src/drive.mjs (robot Veille technique).",
+ "drive": {
+  "videos": "16lDzJQr_L-AQfcmsDEWE3at4hHv-LT7u",
+  "musique": "1r9pcDqHsNDR6ylO2qatsPocWtQygWD4M",
+  "sauvegarde": "14GD5M4WWkPI0l0fUGyou9gIQ1bDat2XG",
+  "_sauvegarde": "27/11/2026 (directeur) : sauvegarde privée des vidéos de soirée, dossier « Sauvegarde vidéos de soirée (Claude) » dans le dossier Drive « Teufy ». Copie faite par Claude avec le connecteur Google Drive (le robot GitHub n'a pas d'accès en écriture au Drive) ; les nouvelles vidéos y sont copiées lors des sessions de Claude (veille quotidienne)."
+ },
+ "_planning_23_11_2026": "23/11/2026 (directeur : « la dernière publication date d'il y a deux jours, c'est absolument pas normal ») : un post chaque dimanche (créneau libre), et jamais un jour sans publication dans le fil (un jour vide reçoit un post libre).",
+ "_planning_24_11_2026": "24/11/2026 (analyse complète des publications, ANALYSE-ENGAGEMENT.md) : 1 seul spot promo par semaine (mercredi) au lieu de 2 ; le samedi passe en reel « tendance » (meilleur reel du robot : 1 140 vues, 6,8 s regardées ; spots promo : 268 à 524 vues, 3 à 4 s sur 13). Carrousel « commercial » : titres concrets (Ton week-end est réglé…) au lieu de « Nos coups de cœur » (355 comptes touchés, le pire) ; en décembre, « Les soirées du Nouvel An » une fois par semaine dès 4 soirées du 31 avec affiche (Nouvel An 2025 : 3 900 comptes touchés, 58 partages).",
+ "_planning_25_11_2026": "25/11/2026 (directeur : « ton dernier réel est vraiment horrible, on avait dit qu'on arrêtait les réels comme ça ») : plus aucun spot promo de l'appli sur Instagram (vues : 249 à 298, contre 4 076 pour le carrousel « Sortir à moins de 10 € »). Le mercredi passe en carrousel bon plan « petits prix » ; le mardi devient « à réserver » chaque semaine. Les spots restent possibles sur TikTok seulement.",
+ "_planning_27_11_2026": "27/11/2026 (revue de croissance) : « Tague ton pote » retiré du mardi (246 vues, 172 comptes touchés, 2,1 s regardées en moyenne, sous le seuil de 400 vues fixé le 25/11). Mardi : un seul post, le carrousel « à réserver ». Les comptes comparables misent sur le carrousel (score moyen 642 contre 12 pour les reels) et les clubs de Nice publient 1 à 2 fois par semaine : moins de publications faibles, plus de carrousels utiles.",
+ "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres).",
+ "_calendrier_refonte": "08/12/2026, refonte complète (directeur : « re imagine tout le système de publication » puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts. Mesures : en 2025 l'équipe publiait 3 posts par semaine et touchait 4 000 à 7 000 comptes par semaine (1 450 par post) ; le robot en a publié 7 à 10 par semaine pour 3 100 à 5 500 comptes au total (340 par post) : publier plus ne donne pas plus de vues, chaque post se partage le public. Planning : mercredi petits prix, jeudi Tekno (1er et 3e) ou techno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide. Lundi et mardi : stories seulement. Reels de remplissage (tendance, viral) retirés : 158 à 314 comptes depuis le 23/11.",
+ "_calendrier_reels_refonte": "08/12/2026 : reels de remplissage retirés (tendance 879 le 13/11 puis 314, 174 ; viral 158). Les réels sont de vrais montages préparés (media/posts-prets, validés), le samedi.",
+ "_guide_retire": "08/12/2026 (directeur, guide « Où manger à 4 h » : « c'est nul, il n'y a aucun visuel des lieux, ça n'a aucun sens de juste mettre le nom sans le style de nourriture ; avant de poster, demande-toi si 15 000 personnes tombent dessus, est-ce que ça donne envie, est-ce que c'est pertinent ») : guide retiré du dimanche. 3 posts forts par semaine (mercredi, jeudi, vendredi) + réel du samedi s'il est validé, comme en 2025 (1 450 comptes par post). Le guide ne revient que si chaque adresse a une vraie photo du lieu et son type de cuisine (verrou dans src/run.mjs)."
 }
