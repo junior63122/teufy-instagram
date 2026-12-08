@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.22.01",
+   "date": "2026-12-08",
+   "titre": "Accueil simplifié et Noël",
+   "public": [
+    "L'accueil va droit au but : quatre gros boutons (Ce soir, Ce week-end, Manger après la boîte, Clubs et bars) puis les soirées, avec les villes et les styles en un geste.",
+    "Des cartes de soirée plus claires sur téléphone, et la neige de Noël sur tout le site."
+   ],
+   "notes": "Refonte de l'accueil (gestes, agenda direct, pastilles ville et style sur mobile, « Plus de filtres », cartes compactes, menu court, message « pas de soirée ce soir »). 1 000 clients simulés par version (simulation, pas des humains) : 99,4 % de réussite et 87,1 % sans souci (contre 99,4 % et 87 %). 5 critiques simulées. Affiches : le lendemain seulement si la soirée est citée, titre entier accepté sans date, affiches refusées à la main (contenus/affiches-refusees.json). Noël : flocons SVG, guirlande d'ampoules, neige sur la photo d'accueil, coupés si mouvements réduits."
+  },
+  {
    "numero": "1.21.01",
    "date": "2026-12-08",
    "titre": "Recherche instantanée",

@@ -537,7 +537,9 @@ async function nuitTardive() {
     for (const p of H.plages) { const [ah, am] = p.a.split(':').map(Number), [dh] = p.de.split(':').map(Number); const a = ah * 60 + am; if (p.de === '00:00' && (a === 0 || a >= 1439)) for (const j of p.j) fermetures[j] = 1440; else if (a <= 720 && (ah < dh || dh >= 12)) for (const j of p.j) fermetures[j] = Math.max(fermetures[j], a); }
     osm.push({ nom: m.nom, type: m.type || 'manger-tard', categorie: m.categorie || 'Snack', ville: m.ville, adresse: m.adresse || '', horaires: m.horaires, fermetures, lat: m.lat, lng: m.lng, instagram: m.instagram || '', site: m.site || '', source: m.sources[0], slug: slug(`${m.nom}-${m.ville}`) });
   }
-  return osm;
+  // Hors saison (contenus/saisons-nuit.json, 08/12/2026) : pas affiché comme ouvert tard en hiver.
+  const { horsSaison } = await import('./guide.mjs');
+  return osm.filter((x) => !horsSaison(x));
 }
 async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   const cache = lire(LIEUX, { maj: null, lieux: [], insta: {} });

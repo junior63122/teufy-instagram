@@ -1,0 +1,51 @@
+{
+ "_note": "Saisons des adresses de nuit (08/12/2026 : le guide du 7/12 « Où manger à Saint-Tropez après la boîte » conseillait Gaïo et L'Opéra, fermés de l'automne au printemps). Hors saison : jamais dans un guide Instagram ni dans la liste « Manger tard » du site. « villes » : stations balnéaires où la nuit s'arrête l'hiver (pas de guide « après la boîte » hors saison). Dates au format MM-JJ, sources obligatoires.",
+ "villes": {
+  "Saint-Tropez": {
+   "de": "04-01",
+   "a": "10-15",
+   "source": "https://www.sainttropeztourisme.com/en/fiche/gaio-club-5912843"
+  },
+  "Ramatuelle": {
+   "de": "04-01",
+   "a": "10-15",
+   "source": "https://www.sainttropeztourisme.com/"
+  },
+  "Juan-les-Pins": {
+   "de": "04-01",
+   "a": "10-15",
+   "source": "https://fr.tripadvisor.ca/FAQ_Answers-g187229-d3166658-t7840245-Bonjour_le_pam_pam_est_il_ouvert_aujourd_hui.html"
+  }
+ },
+ "lieux": [
+  {
+   "nom": "GAÏO",
+   "ville": "Saint-Tropez",
+   "de": "04-01",
+   "a": "10-31",
+   "source": "https://www.golfe-saint-tropez-information.com/fr/sorties/restaurant/saint-tropez/gaio-5912797"
+  },
+  {
+   "nom": "Gaïo Club",
+   "ville": "Saint-Tropez",
+   "de": "04-01",
+   "a": "10-31",
+   "source": "https://www.sainttropeztourisme.com/en/fiche/gaio-club-5912843"
+  },
+  {
+   "nom": "L’Opéra",
+   "ville": "Saint-Tropez",
+   "de": "04-30",
+   "a": "10-04",
+   "source": "https://www.sainttropeztourisme.com/fr/fiche/l-opera-4762506"
+  },
+  {
+   "nom": "Castel",
+   "ville": "Nice",
+   "de": "05-01",
+   "a": "10-01",
+   "source": "https://www.explorenicecotedazur.com/restaurant/castel-plage-les-bains-du-castel/",
+   "_note": "Plage et soirées du 1er mai au 1er octobre ; fermeture à 4 h non confirmée l'hiver (sources contradictoires, 08/12/2026)."
+  }
+ ]
+}

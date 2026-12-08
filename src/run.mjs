@@ -614,14 +614,31 @@ async function prepare(slot, now, id) {
     // Contrôle de cohérence AVANT publication (18/11/2026) : chaque adresse doit correspondre au titre du carrousel.
     if (G.theme === 'manger') { const { ouvertApresBoite } = await import('./guide.mjs'); const hors = L.filter((l) => !ouvertApresBoite(l.horaires, l.quoi)); if (hors.length) throw new Error(`Guide incohérent : ${hors.map((l) => `${l.nom} (${l.horaires})`).join(', ')} pas ouvert(s) après la boîte`); }
     const titre = G.theme === 'manger' ? `Où manger à [${G.ville}] après la boîte ?` : `Les [afters] à ${G.ville}`;
+    // 08/12/2026 (directeur, guide de Saint-Tropez : « ce genre de post c'est vraiment pas possible ») : plus de photos IA de
+    // gens sans rapport avec l'adresse. Couverture et fin en vraies photos (sans étiquette IA), une fiche claire par adresse
+    // sur le papier crème (nom, rue, horaires). Sans banque de vraies photos : l'ancienne présentation.
+    const vraies = config.reglages?.vraies_photos !== false && BANQUE_VRAIES.length >= 4;
+    const sousCouv = G.theme === 'manger' ? 'Ouvert quand tout le reste est fermé. Enregistre-le.' : 'Pour ceux qui ne veulent pas rentrer. Enregistre-le.';
+    const ficheSous = (l) => [l.lieu || l.adresse, l.horaires].filter(Boolean).join(' · ');
+    let files;
+    if (vraies) {
+      const recentes = photosRecentes([...AMORCE_PHOTOS, ...hist]).filter((x) => String(x).startsWith('vraies/')).map((x) => x.slice(7));
+      const { heureCle } = await import('./guide.mjs');
+      const couv = choisirPhoto(['foule'], recentes, BANQUE_VRAIES), fin = choisirPhoto(['foule'], [couv, ...recentes], BANQUE_VRAIES);
+      PHOTO_COUV = `vraies/${couv}`; VRAIE_COUV = true; MISE_COUV = choisirMise(misesRecentes([...AMORCE_PHOTOS, ...hist]), ['centre', 'bas']);
+      files = [await rendreCouverture({ photo: `decors/vraies/${couv}.jpg`, mise: MISE_COUV, grand: G.theme === 'manger' ? '4h' : '6h', rubrique: 'Guide', titre, sous: sousCouv }, path.join(dir, `guide-${stamp}-0.jpg`), 'couverture')];
+      for (const [i, l] of L.entries()) files.push(await rendreCouverture({ fond: 'creme', grand: heureCle(l.horaires, l.quoi) || undefined, rubrique: `${i + 1}/${L.length} · ${l.quoi || (G.theme === 'manger' ? 'Manger tard' : 'After')}`, titre: l.nom.replace(/[[\]]/g, ''), sous: ficheSous(l) }, path.join(dir, `guide-${stamp}-${i + 1}.jpg`), 'couverture'));
+      files.push(await rendreCouverture({ photo: `decors/vraies/${fin}.jpg`, mise: 'bas', rubrique: 'La liste complète', titre: `Toutes les adresses sur [teufyparty.com]`, sous: 'Horaires publiés, mis à jour chaque jour. Vérifie avant d\'y aller.' }, path.join(dir, `guide-${stamp}-fin.jpg`), 'couverture'));
+    } else {
     const photos = G.theme === 'manger' ? ['taxi', 'terrasse', 'rire', 'plage', 'rooftop', 'taxi', 'terrasse'] : ['dj', 'lasers', 'danse', 'rooftop', 'selfie', 'rire', 'terrasse']; // une photo différente par slide
     { const c = photoCouv(photos); photos.splice(photos.indexOf(c) >= 0 ? photos.indexOf(c) : 0, photos.includes(c) ? 1 : 0); photos.unshift(c); }
-    const files = [await couvertureDA({ photo: `decors/da/${photos[0]}.jpg`, rubrique: 'Guide', titre, sous: G.theme === 'manger' ? 'Ouvert quand tout le reste est fermé. Enregistre-le.' : 'Pour ceux qui ne veulent pas rentrer. Enregistre-le.' }, path.join(dir, `guide-${stamp}-0.jpg`))];
-    for (const [i, l] of L.entries()) files.push(await couvertureDA({ photo: `decors/da/${photos[(i + 1) % photos.length]}.jpg`, rubrique: `${i + 1}/${L.length} · ${l.quoi || (G.theme === 'manger' ? 'Manger tard' : 'After')}`, titre: l.nom.replace(/[[\]]/g, ''), sous: [l.lieu, l.horaires].filter(Boolean).join(' · ') }, path.join(dir, `guide-${stamp}-${i + 1}.jpg`)));
+    files = [await couvertureDA({ photo: `decors/da/${photos[0]}.jpg`, rubrique: 'Guide', titre, sous: sousCouv }, path.join(dir, `guide-${stamp}-0.jpg`))];
+    for (const [i, l] of L.entries()) files.push(await couvertureDA({ photo: `decors/da/${photos[(i + 1) % photos.length]}.jpg`, rubrique: `${i + 1}/${L.length} · ${l.quoi || (G.theme === 'manger' ? 'Manger tard' : 'After')}`, titre: l.nom.replace(/[[\]]/g, ''), sous: ficheSous(l) }, path.join(dir, `guide-${stamp}-${i + 1}.jpg`)));
     files.push(await couvertureDA({ photo: `decors/da/${photos[L.length + 1] || photos.at(-1)}.jpg`, rubrique: 'La liste complète', titre: `Toutes les adresses sur [teufyparty.com]`, sous: 'Horaires publiés, mis à jour chaque jour. Vérifie avant d\'y aller.' }, path.join(dir, `guide-${stamp}-fin.jpg`)));
+    }
     const accroche = G.theme === 'manger' ? `4 h du matin à ${G.ville}, la boîte ferme et t'as faim. On a la liste.` : `La boîte ferme, mais toi tu ne rentres pas. Les afters à ${G.ville}.`;
     const legende = `${accroche}\n\n${L.map((l, i) => `${i + 1}. ${l.nom}${l.lieu ? ` @ ${l.lieu}` : l.quoi ? ` (${l.quoi})` : ''} · ${l.horaires}`).join('\n')}\n\nHoraires publiés : vérifie avant d'y aller. Toutes les adresses sur teufyparty.com (${G.theme === 'manger' ? 'Manger tard' : 'After'}).\n\n${ch.pick('cta-guide', ['Enregistre ce post pour ta prochaine sortie.', 'Envoie ça à ton pote qui a toujours faim à 4 h.', 'Envoie ça au groupe avant samedi.'])}\n\n#TeufyParty #${sansAccentTag(G.ville)} #cotedazur #nightlife #${G.theme === 'manger' ? 'streetfood' : 'afterparty'}`;
-    pub = { images: files, legende, titre: titre.replace(/[[\]]/g, ''), guide: `${G.theme}|${G.ville}`, textes_visuels: [titre, ...L.flatMap((l) => [l.nom, [l.lieu, l.horaires].filter(Boolean).join(' · ')])] };
+    pub = { images: files, legende, titre: titre.replace(/[[\]]/g, ''), guide: `${G.theme}|${G.ville}`, textes_visuels: [titre, ...L.flatMap((l) => [l.nom, ficheSous(l)])] };
   } else if (slot.type === 'debat') {
     const used = new Set([...hist.map((h) => h.debat).filter(Boolean), ...usedHere]);
     const all = JSON.parse(await readFile(path.join(ROOT, 'contenus', 'debats.json'), 'utf8'));
