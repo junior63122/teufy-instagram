@@ -2542,11 +2542,15 @@ export const RESEAUX_OFFICIELS = [
   { re: /monaco|monte-?carlo/i, nom: 'Compagnie des Autobus de Monaco (CAM)', url: 'https://www.cam.mc/', verifie: '2026-12-08' },
   { re: /antibes|juan|valbonne|sophia|biot|vallauris|golfe-juan|villeneuve-loubet/i, nom: 'Envibus', url: 'https://www.envibus.fr/', verifie: '2026-12-08' },
   { re: /menton|roquebrune|cap-martin/i, nom: 'Zestbus', url: 'https://www.zestbus.fr/', verifie: '2026-12-08' },
+  // Site protégé contre les robots : adresse confirmée par les documents officiels de la Métropole TPM (metropoletpm.fr), 08/12/2026.
+  { re: /toulon|la seyne|seyne-sur-mer|six-fours|hyeres|hyères|la garde|le pradet|la valette/i, nom: 'Réseau Mistral', url: 'https://www.reseaumistral.com/', verifie: '2026-12-08' },
 ];
 export const RESEAU_REGIONAL = { nom: 'ZOU ! Région Sud', url: 'https://zou.maregionsud.fr/', verifie: '2026-12-08' };
+// Le réseau régional n'est pas le bus de nuit de la ville (panel tour 8) : on le dit tel quel.
+const LIB_REGIONAL = { fr: 'Cars régionaux', en: 'Regional coaches', it: 'Pullman regionali', es: 'Autocares regionales', zh: '地区大巴', ar: 'الحافلات الإقليمية' };
 const LIB_RESEAU = { fr: 'Horaires et lignes officiels', en: 'Official timetables and routes', it: 'Orari e linee ufficiali', es: 'Horarios y líneas oficiales', zh: '官方时刻表和线路', ar: 'المواعيد والخطوط الرسمية' };
 export const reseauOfficiel = (s) => { if (s?.zone === 'occitanie' || s?.zone === 'france') return null; const v = `${s?.ville || ''} ${s?.lieu || ''}`; return RESEAUX_OFFICIELS.find((r) => r.re.test(v)) || RESEAU_REGIONAL; };
-export const lienRentrer = (s, t) => { const r = reseauOfficiel(s); if (!r) return ''; const l = String(t?.locale || 'fr').slice(0, 2); return ` <a class="lien lien-reseau" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(LIB_RESEAU[l] || LIB_RESEAU.fr)} : ${esc(r.nom)}</a>`; };
+export const lienRentrer = (s, t) => { const r = reseauOfficiel(s); if (!r) return ''; const l = String(t?.locale || 'fr').slice(0, 2); return ` <a class="lien lien-reseau" href="${esc(r.url)}" target="_blank" rel="noopener">${esc((r === RESEAU_REGIONAL ? LIB_REGIONAL : LIB_RESEAU)[l] || (r === RESEAU_REGIONAL ? LIB_REGIONAL : LIB_RESEAU).fr)} : ${esc(r.nom)}</a>`; };
 const texteRentrer = (s, t) => { const x = s.proches?.taxi; return x?.nom && t.rentrerTaxi ? t.rentrerTaxi(x.nom, t.aPied.replace('{m}', x.m).replace('{min}', Math.max(1, Math.round(x.m / 80)))) : t.rentrer; };
 // Adresse e-mail de contact officielle (source de vérité : entreprises/teufy.yaml, contacts.general), comme les pages légales.
 const emailContact = (T) => (T && T.email) || 'teufy.app@gmail.com';

@@ -133,3 +133,10 @@ test('panel7 : âge minimum de la soirée (lot données) affiché avant celui du
   assert.doesNotMatch(sans, />99\+</);
   assert.match(readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8'), /age_min: ageMinSoiree\(e\.age_min\)/);
 });
+
+// Panel tour 8 : le lien régional ne se fait plus passer pour le réseau de la ville ; Toulon a le Réseau Mistral.
+test('pour rentrer : réseau régional nommé comme tel, Mistral à Toulon', async () => {
+  const { lienRentrer } = await import('../src/site.mjs');
+  assert.match(lienRentrer({ ville: 'Nice' }, { locale: 'fr' }), /Cars régionaux : ZOU/);
+  assert.match(lienRentrer({ ville: 'Toulon' }, { locale: 'fr' }), /reseaumistral\.com/);
+});
