@@ -1,8 +1,27 @@
 {
-  "note": "Liens confirmés morts (404 ou 410). Lus par src/filtre-agenda.mjs : bouton retiré, jamais un lien faux. Le contrôle des liens peut en ajouter.",
+  "note": "Liens confirmés morts (404 ou 410). Lus par src/filtre-agenda.mjs : bouton retiré, jamais un lien faux. Le contrôle des liens peut en ajouter. « domaines » : domaines qui n'existent pas (aucune résolution DNS) ; tout lien vers eux est retiré.",
   "liens": [
-    { "url": "https://provence-alpes-cotedazur.com/fiche/brodinski-en-concert-a-nice-8016105/", "le": "2026-12-08", "source": "panel concurrents, tour 1" },
-    { "url": "https://allevents.in/nice/new-years-eve-bar-crawl-party-nice/", "le": "2026-12-08", "source": "panel concurrents, tour 1" },
-    { "url": "https://hermitagehotel.com/gustave", "le": "2026-12-08", "source": "panel concurrents, tour 1" }
+    {
+      "url": "https://provence-alpes-cotedazur.com/fiche/brodinski-en-concert-a-nice-8016105/",
+      "le": "2026-12-08",
+      "source": "panel concurrents, tour 1"
+    },
+    {
+      "url": "https://allevents.in/nice/new-years-eve-bar-crawl-party-nice/",
+      "le": "2026-12-08",
+      "source": "panel concurrents, tour 1"
+    },
+    {
+      "url": "https://hermitagehotel.com/gustave",
+      "le": "2026-12-08",
+      "source": "panel concurrents, tour 1"
+    }
+  ],
+  "domaines": [
+    {
+      "domaine": "highclubnice.com",
+      "le": "2026-12-08",
+      "source": "panel concurrents, tour 3 ; vérifié : réponse DNS NXDOMAIN (dns.google et Cloudflare), alors que highclub.fr existe"
+    }
   ]
 }

@@ -279,7 +279,12 @@ export function memeSoiree(a, b) {
   const sansNom = (v) => !String(v || '').trim() || /^\d+[\s,]|^(?:rue|avenue|av\.|boulevard|bd|quai|place|chemin|route)\b/i.test(String(v).trim());
   const lieuInconnu = sansNom(a.venue) || sansNom(b.venue);
   const nomSeul = nom >= 0.8 && !generique && (lieu || (lieuInconnu && memeVille));
-  return nomSeul || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun);
+  // Panel tour 3 (08/12/2026) : « Réveillon du Nouvel An » (Magnolia Café) et « Nouvel An au Magnolia Café » (« 7 rue Bonaparte »)
+  // venaient du même post Instagram, la même nuit : deux cartes. Même post + même nuit + même lieu (ou lieu écrit comme une
+  // adresse d'un côté) = la même soirée. Un post qui annonce le programme de la semaine couvre plusieurs nuits : jamais fusionnées.
+  const post = (u) => String(u || '').match(/instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/)?.[1] || '';
+  const memePost = post(a.url) && post(a.url) === post(b.url) && (lieu || (lieuInconnu && memeVille));
+  return nomSeul || memePost || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun);
 }
 // Offres de billetterie (une par plateforme, prix le plus bas) : sert à comparer les prix sur le site.
 const plateforme = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };

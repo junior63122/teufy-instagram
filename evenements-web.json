@@ -991,15 +991,15 @@
     },
     {
       "source": "web",
-      "source_site": "highclubnice.com",
+      "source_site": "instagram",
       "name": "Nouvel An 2027",
       "start": "2026-12-31T17:00:00.000Z",
       "venue": "High Club Nice",
       "city": "Nice",
       "address": "",
-      "url": "https://highclubnice.com/soiree-nouvel-an-2027",
-      "image": "https://www.niteapp.com/soiree-nouvel-an",
-      "price": 25,
+      "url": "",
+      "image": "",
+      "price": null,
       "tags": [
         "techno",
         "house",
@@ -1025,21 +1025,16 @@
       "instagram": [
         "highclubnice"
       ],
-      "offres": [
-        {
-          "plateforme": "highclubnice.com",
-          "url": "https://highclubnice.com/soiree-nouvel-an-2027",
-          "prix": 25
-        }
-      ],
+      "offres": [],
       "sources_sites": [
-        "highclubnice.com"
+        "instagram"
       ],
-      "lien_verifie": "https://highclubnice.com/soiree-nouvel-an-2027",
+      "lien_verifie": "",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "via_veille": true,
-      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre."
+      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre. 08/12/2026 (panel tour 3) : highclubnice.com n'existe pas (DNS NXDOMAIN) : lien, prix (25 €) et heure (18h00) venus de cette page inventée retirés ; image retirée (page niteapp, pas une image). Soirée confirmée par le post Instagram du club du 03/12/2026 (« The biggest Party to welcome 2027, Thursday December 31th, Tickets and Tables booking online => Bio »), sans heure ni prix.",
+      "heure_inconnue": true
     },
     {
       "source": "web",

@@ -32,6 +32,12 @@
 // 12. Artistes : un nom n'a de page artiste que s'il est réellement programmé (pasUnArtiste, utilisé par src/site.mjs et
 //     outils/artistes-insta.mjs) : jamais un artiste cité dans une compil' ou un tribute, une ville, un office de tourisme,
 //     une organisation ou une marque.
+// Tour 3 du panel (08/12/2026) :
+// 13. Artistes du titre sans IA (artistesDuTitre) : Brodinski, Cerrone, Mungo's Hi Fi… retrouvent leur page ; jamais un
+//     concept, un collectif, un lieu ou une compil'.
+// 14. Jeux, dîners et musique d'ambiance qui finissent tôt (sortieHorsSoiree) : hors de l'agenda.
+// 15. Domaines inexistants (liens-morts.json « domaines », highclubnice.com) : jamais un lien ; doublons sans heure fusionnés
+//     seulement avec le même lieu ou trois mots propres en commun.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -244,10 +250,39 @@ export function concertHorsSoiree(e) {
   return !MARQUE_SOIREE.test(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`.replace(/jazz club/gi, ''));
 }
 
+// Panel tour 3 (08/12/2026) : « Naughty or Nice - Gift Grab & Game Nite » (échange de cadeaux et jeux de société), « Soirée
+// Live Music avec Dolce Farniente » (musique d'ambiance au restaurant, 19 h 30 - 22 h) et « Chilli No. 5 - 80s Après-Ski
+// Christmas Party » (75 € : tapas, raclette, dîner et karaoké, fin 23 h 30) étaient dans l'agenda des soirées.
+const JEUX = /\bgame ?n(?:ite|ight)s?\b|\bgames? night\b|gift grab|white elephant|secret santa|jeux? de soci[ée]t[ée]|board ?games?|soir[ée]e jeux\b|\bquiz night\b|pub quiz/i;
+// Repas au cœur de l'annonce (le prix paie un dîner) : une sortie, pas une soirée, quand l'événement finit avant minuit et demi.
+const REPAS = /\bdinner\b|\bd[iî]ners?\b|\brepas\b|raclette|fondue|\btapas\b|\bbuffet\b|\bbrunch\b|menu (?:compris|inclus|complet)|\bmeal\b/i;
+// Musique d'ambiance (« live music », « soirée musicale ») sans rien d'une soirée qui danse, finie avant 23 h 30.
+const MUSIQUE_AMBIANCE = /\blive music\b|musique live|soir[ée]e musicale|musique d'ambiance|\bacoustique\b|piano.?bar|\bunplugged\b/i;
+/** Heure de fin, en minutes après midi le jour de la nuit (heure de Paris ; une soirée qui commence à 1 h compte pour la
+ *  veille). null si inconnue ou incohérente. */
+function finApresMidi(e) {
+  const d = Date.parse(e.start), f = Date.parse(e.end); if (!d || !f || f <= d || f - d > 20 * 3600e3) return null;
+  const jour = (t) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)).split('-').map(Number);
+  const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(f)).split(':').map(Number);
+  const [a1, m1, j1] = jour(d - 6 * 3600e3), [a2, m2, j2] = jour(f);
+  const jours = Math.round((Date.UTC(a2, m2 - 1, j2) - Date.UTC(a1, m1 - 1, j1)) / 864e5);
+  return (jours * 24 + h - 12) * 60 + m;
+}
+/** Sortie qui finit tôt (avant 23 h 30, ou minuit et demi pour un repas) : jeux, dîner, musique d'ambiance. */
+export function sortieHorsSoiree(e) {
+  const nom = `${e.name || ''}`, t = `${nom} ${e.description || ''} ${e.accroche || ''}`;
+  if (JEUX.test(nom) || JEUX.test(String(e.description || '').slice(0, 200))) return !/\b(?:dj|clubbing|rave|techno|house)\b/i.test(nom);
+  const fin = finApresMidi(e);
+  if (fin == null) return false;
+  if (REPAS.test(t) && fin <= 12 * 60 + 30) return true;
+  return MUSIQUE_AMBIANCE.test(nom) && fin <= 11 * 60 + 30 && !MARQUE_SOIREE.test(t);
+}
+
 /** Pas une soirée : jamais dans l'agenda des soirées (les données restent dans les relevés). */
 export function horsSoiree(e) {
   const t = `${e.name || ''} ${e.description || ''} ${(e.tags || []).join(' ')}`;
   if (TOUJOURS_HORS.test(`${e.name || ''} ${(e.tags || []).join(' ')}`) || TOUJOURS_HORS.test(String(e.description || '').slice(0, 200))) return true;
+  if (sortieHorsSoiree(e)) return true;
   if (TRIBUTE_TXT.test(`${e.description || ''} ${e.accroche || ''}`) && !/\bdjs?\b|dj set|clubbing|\bafter\b/i.test(`${e.name || ''} ${e.description || ''}`)) return true;
   if (concertHorsSoiree(e)) return true;
   return HORS_SOIREE.test(`${e.name || ''} ${(e.tags || []).join(' ')}`) && !SOIREE.test(t);
@@ -282,10 +317,14 @@ export const lienGenerique = (u) => !!u && (LIEN_GENERIQUE.test(u) || PAGE_LISTE
 
 let MORTS;
 /** Liens confirmés morts (404 / 410 relevés par le contrôle des liens ou le panel) : contenus/liens-morts.json. */
-export function liensMorts() { return (MORTS ??= new Set((lire('contenus/liens-morts.json', {}).liens || []).map((x) => normUrl(x.url || x)))); }
+// Domaines qui n'existent pas (aucune résolution DNS, panel tour 3 : highclubnice.com, lien inventé par la recherche web pour le
+// Nouvel An du High Club, dont le vrai site est highclub.fr) : `domaines` de liens-morts.json, rangés sous « domaine:… ».
+export function liensMorts() { const d = lire('contenus/liens-morts.json', {}); return (MORTS ??= new Set([...(d.liens || []).map((x) => normUrl(x.url || x)), ...(d.domaines || []).map((x) => `domaine:${String(x.domaine || x).toLowerCase().replace(/^www\./, '')}`)])); }
+/** Lien mort : adresse relevée morte, ou domaine qui n'existe pas. */
+export const estMort = (u, morts = liensMorts()) => !!u && (morts.has(normUrl(u)) || morts.has(`domaine:${hote(u)}`));
 const normUrl = (u) => String(u || '').trim().replace(/^http:/, 'https:').replace(/^https:\/\/www\./i, 'https://').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
 /** Lien connu mort (liens-morts.json), avec ou sans « www. » : pour les liens des lieux (hermitagehotel.com/gustave). */
-export const lienMortConnu = (u, morts = liensMorts()) => !!u && morts.has(normUrl(u));
+export const lienMortConnu = (u, morts = liensMorts()) => estMort(u, morts);
 
 // --- Liens inventés (08/12/2026, panel tour 2 : songkick.com/events/32456789-frigo-16-le-109-2 menait à un concert aux
 // États-Unis) -------------------------------------------------------------------------------------------------------------
@@ -350,7 +389,7 @@ export function offreAutreSoiree(o, e) {
 
 /** Liens de la soirée : générique, mort ou d'une autre soirée = retiré ; le lien principal devient la première offre exacte, sinon rien. */
 export function liensPropres(e, morts = liensMorts()) {
-  const bon = (u) => /^https?:\/\//.test(u || '') && !lienGenerique(u) && !morts.has(normUrl(u)) && !lienInvente(u, e);
+  const bon = (u) => /^https?:\/\//.test(u || '') && !lienGenerique(u) && !estMort(u, morts) && !lienInvente(u, e);
   const offres = (e.offres || []).filter((o) => bon(o.url) && !offreAutreSoiree(o, e));
   const retires = (e.offres || []).length - offres.length;
   let url = e.url;
@@ -365,14 +404,24 @@ const heureParis = (t) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/
 const nomCle = (s) => sansAccent(s).replace(/[^a-z0-9]+/g, ' ').trim();
 const rangSource = (e) => (/instagram\.com/.test(e.url || '') || /instagram/i.test(e.source_site || '') ? 1 : 0);
 
+/** Même lieu, ou lieu inconnu d'un côté (mots du lieu, sans « le », « club », la ville…). */
+function memeLieu(a, b) {
+  const mots = (x) => new Set(sansAccent(x).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !/^(les|club|bar|the|nice|cannes|monaco|toulon|antibes)$/.test(w)));
+  const A = mots(a.venue), B = mots(b.venue);
+  if (!A.size || !B.size) return true;
+  return [...A].some((w) => B.has(w));
+}
 /** Même soirée lue sans heure (0 h 00, post Instagram) et avec son heure (billetterie), même ville, 2 mots du nom en commun. */
 export function fusionnerSansHeure(events) {
   const out = [...events];
   for (const e of events) {
     const t = Date.parse(e.start); if (!t || heureParis(t) !== 0) continue;
-    const m = motsSignif(e.name);
+    // Panel tour 3 (08/12/2026) : deux mots propres à la soirée (jamais « nouvel », « réveillon », « grande »…) et le même lieu
+    // (ou un lieu inconnu d'un côté), ou trois mots propres en commun (« Hard Industrial Techno – BEFORE - L'Antre » puis
+    // « … – Kosma Full Night ») ; sinon deux réveillons de la même ville se mêlaient (heure, prix et lien de l'autre).
+    const m = new Set([...motsSignif(e.name)].filter((w) => !MOTS_GENERIQUES.has(w)));
     const autre = out.find((g) => g !== e && Date.parse(g.start) && heureParis(Date.parse(g.start)) !== 0 && Math.abs(Date.parse(g.start) - t) < 24 * 3600e3
-      && nomCle(g.city) === nomCle(e.city) && [...motsSignif(g.name)].filter((w) => m.has(w)).length >= 2);
+      && nomCle(g.city) === nomCle(e.city) && (n => n >= 3 || (n >= 2 && memeLieu(g, e)))([...motsSignif(g.name)].filter((w) => m.has(w)).length));
     if (!autre || rangSource(autre) > rangSource(e)) continue;
     for (const [k, v] of Object.entries(e)) if (v && (autre[k] == null || autre[k] === '')) autre[k] = v;
     (autre.doublons ||= []).push(e.url || e.name);
@@ -404,6 +453,75 @@ export function regrouperRepetitions(events, now = Date.now()) {
   return out;
 }
 
+// --- Artistes du titre (panel tour 3, 08/12/2026) ---------------------------------------------------------------------
+// Le nettoyage des faux artistes (tour 2) a aussi fait disparaître les vrais : Cerrone, Brodinski, Mungo's Hi Fi, Pony Pony
+// Run Run n'avaient plus de page (leurs soirées n'avaient pas de champ `artistes`, et la lecture par l'IA n'avait rien rendu).
+// Ici, sans IA et sans rien deviner : seuls les noms que le titre présente comme la tête d'affiche, dans une tournure sans
+// ambiguïté, deviennent des artistes. pasUnArtiste garde le dernier mot (organisation, lieu, marque, citation).
+const MOTS_SOIREE = /\b(?:soir[ée]es?|party|parties|night|nuit|nouvel|an|reveillon|r[ée]veillon|nye|new|year'?s?|eve|celebration|f[eê]te|festival|edition|[ée]dition|session|closing|opening|after|before|afterwork|anniversaire|birthday|noel|no[eë]l|christmas|xmas|halloween|gala|brunch|apero|ap[ée]ro|tournee|tourn[ée]e|bar crawl|crawl|club|clubbing|techno|tekno|house|disco|rap|afro|shatta|latino|reggaeton|karaok[ée]|blind test|quiz|compil|hits|tribute|hommage|years|annees|ann[ée]es|special|sp[ée]ciale?|presente|pr[ée]sente|invite|takeover|showcase|release|dj set|open air|rave|edition|vol|chapitre|chapter|episode|[ée]pisode|friends|guests?|invit[ée]s?|crew|collectif|tour)\b/i;
+const sansAcc = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, ' ').trim();
+/** Nom plausible d'artiste : court, sans chiffre de date, sans mot de soirée, pas le lieu. */
+function nomArtistePlausible(n, e) {
+  const x = String(n || '').replace(/\s+/g, ' ').replace(/^[\s,:;|·-]+|[\s,:;|·-]+$/g, '').trim();
+  if (x.length < 2 || x.length > 40 || x.split(' ').length > 5) return '';
+  if (/\d{3,}|[@#|]|https?:/i.test(x) || MOTS_SOIREE.test(sansAccent(x)) || titreGenerique(x)) return '';
+  const lieu = sansAcc(e.venue), cle = sansAcc(x);
+  if (!cle || (lieu && (lieu === cle || lieu.includes(cle) || cle.includes(lieu)))) return '';
+  if (exclus().has(cleArtiste(x))) return '';
+  // Le texte en fait un concept, une soirée ou un collectif (« la soirée Kompa Raboday », « son concept Take Control »,
+  // « les collectifs Aztek et Club Sonore ») : pas un artiste.
+  const nr = cle.replace(/ /g, '\\W+');
+  if (new RegExp(`\\b(?:soir[ée]es?|concept|collectifs?|crew|label|association|organisateurs?|soiree)\\W+(?:[a-z]+\\W+){0,1}${nr}\\b`, 'i').test(sansAccent(`${e.description || ''} ${e.accroche || ''}`))) return '';
+  return pasUnArtiste(x, e) ? '' : x;
+}
+let EXCLUS;
+function exclus() { return (EXCLUS ??= new Set((lire('contenus/artistes-exclus.json', { noms: [] }).noms || []).map(cleArtiste))); }
+// Comptes Instagram d'artistes déjà vérifiés (outils/artistes-insta.mjs) : un titre qui est exactement l'un de ces noms est un artiste.
+let INSTA_ARTISTES;
+const cleArtiste = (n) => sansAccent(n).replace(/&/g, ' et ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function artistesInsta() { return (INSTA_ARTISTES ??= new Map(Object.entries(lire('contenus/artistes-insta.json', {})).filter(([, x]) => x?.nom).map(([k, x]) => [cleArtiste(x.nom) || k, x.nom]))); }
+/** Le texte présente ce nom comme celui qui joue (« X ouvre l'after avec un set », « DJ X », « X en live »). */
+function joueDansTexte(nom, e) {
+  const t = sansAccent(`${e.description || ''} ${e.accroche || ''}`), n = sansAcc(nom).replace(/ /g, '\\W+');
+  if (!n) return false;
+  // Dans la même phrase seulement (« la soirée Kompa Raboday. Aux platines, DJ … » ne fait pas de Kompa Raboday un DJ).
+  const mot = "[\\w'’-]+[^\\w.!?…]+";
+  return new RegExp(`(?:\\bdjs?|aux platines|line.?up|\\bavec|\\bfeat|\\bb2b|(?:after|set|live|concert|mix) de)[^\\w.!?…]+(?:${mot}){0,2}${n}\\b|\\b${n}[^\\w.!?…]+(?:${mot}){0,6}(?:aux platines|en live|en concert|sur sc[eè]ne|mixe|un set|son set|dj set|b2b)`, 'i').test(t);
+}
+/**
+ * Artistes que le titre présente lui-même, sans IA : « BRODINSKI (+ Tobhi TM & Friends) », « New Year Celebration with
+ * Cerrone », « Cerrone X Jimmy'Z MC » (le lieu après « x »), « PONY PONY RUN RUN / ALASTAIR LANE en concert »,
+ * « Pony Pony Run Run Live », « Brodinski + Tobhi + Friends » ; titre fait du seul nom (« Mungo's Hi Fi », « DÏDJØK ») quand un
+ * compte d'artiste vérifié porte ce nom ou que le texte dit qu'il joue. Rien pour « La compil' Hits 90s 2000s », « Nouvel An 2027 ».
+ */
+export function artistesDuTitre(e) {
+  const titre = String(e.name || '').replace(/\s+/g, ' ').trim(); if (!titre) return [];
+  const noms = [];
+  const garder = (n) => { const x = nomArtistePlausible(n, e); if (x && !noms.some((y) => sansAcc(y) === sansAcc(x))) noms.push(x); };
+  let m;
+  // « X (+ invités) » : la tête d'affiche avant la parenthèse des premières parties.
+  if ((m = titre.match(/^([^()]+?)\s*\(\s*\+/))) garder(m[1]);
+  // « … with X » / « … avec X » / « … feat. X » en fin de titre.
+  if ((m = titre.match(/\b(?:with|avec|feat\.?|ft\.?)\s+([^()\-–|@:/+]+?)\s*(?:$|[-–|@(])/i))) garder(m[1]);
+  // « X x Lieu » : l'autre côté nomme le lieu de la soirée.
+  if ((titre.match(/\s[xX×]\s/g) || []).length === 1 && (m = titre.match(/^([^()\-–|@:/+]+?)\s+[xX×]\s+([^()\-–|@:/+]+)/))) {
+    const lieu = new Set(sansAcc(e.venue).split(' ').filter((w) => w.length >= 3));
+    if (sansAcc(m[2]).split(' ').some((w) => w.length >= 3 && lieu.has(w))) garder(m[1]);
+  }
+  // « X / Y en concert », « X en concert », « X Live », « X en live ».
+  if ((m = titre.match(/^(.+?)\s+(?:en concert|in concert|en live|live|\(live\))$/i))) for (const x of m[1].split(/\s+\/\s+|\s+&\s+|\s*,\s*/)) garder(x);
+  // « X + Y + Friends » (affiche sans autre mot) : chaque nom.
+  if (!noms.length && /\s\+\s/.test(titre) && !/[()]/.test(titre)) for (const x of titre.split(/\s+\+\s+/)) garder(x);
+  // Titre fait du seul nom.
+  if (!noms.length && titre.split(' ').length <= 4) {
+    const insta = artistesInsta().get(cleArtiste(titre));
+    if (insta) garder(insta);
+    // « Tiwayo et Betsy Rose » : chaque nom, s'il est présenté comme jouant.
+    else for (const x of titre.split(/\s+(?:et|and|&)\s+|\s+\/\s+/i)) if (joueDansTexte(x, e)) garder(x);
+  }
+  return noms.slice(0, 4);
+}
+
 // --- Tout ensemble ------------------------------------------------------------------------------------------------------
 /**
  * Applique les règles 1 à 6 à une liste de soirées (déjà nettoyées par qualite-soirees : dates corrigées).
@@ -427,6 +545,8 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     if (a) e = { ...e, accroche: '', _accroche_retiree: a };
     const desc = texteVerifie(e.description, e), acc = texteVerifie(e.accroche, e);
     if (desc !== (e.description || '') || acc !== (e.accroche || '')) e = { ...e, ...(e.description != null ? { description: desc } : {}), ...(e.accroche != null ? { accroche: acc } : {}) };
+    // Artistes du titre (sans IA) quand la source n'en donne pas : leur page artiste revient (panel tour 3).
+    if (!(Array.isArray(e.artistes) && e.artistes.length)) { const a = artistesDuTitre(e); if (a.length) e = { ...e, artistes: a, _artistes_du_titre: true }; }
     gardees.push(stylesVerifies(e));
   }
   return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now), ecartees };
