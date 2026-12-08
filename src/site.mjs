@@ -1626,6 +1626,11 @@ const groupesNav = ({ t, lang, SA }) => { const L = LIB_NAV[lang] || LIB_NAV.fr;
   ['pros', L.pros, [['partenaires/', L.devenir], ['partenaires/#tarifs', L.tarifs], ['ambassadeurs/', t.ambassadeurs], ['bde/', t.bde]]],
   ['teufy', L.teufy, [['a-propos/', t.qui], ['a-propos/#modele', { fr: 'Comment Teufy se finance', en: 'How Teufy makes money', it: 'Come si finanzia Teufy', es: 'Cómo se financia Teufy', zh: 'Teufy 如何盈利', ar: 'كيف تموّل Teufy نفسها' }[lang] || 'Comment Teufy se finance'], ['actus/', t.actus], ['bien-sortir/', { fr: 'Bien sortir', en: 'Going out safely', it: 'Uscire sicuri', es: 'Salir seguro', zh: '安全出行', ar: 'الخروج بأمان' }[lang] || 'Bien sortir'], ...(VERSIONS.length ? [['mises-a-jour/', LIB_NOUV[lang] || LIB_NOUV.fr]] : []), ['faq/', 'FAQ']]],
 ]; };
+// Menu du téléphone réduit à l'essentiel (08/12/2026, directeur : « le site est vraiment très compliqué à utiliser » ; il y avait
+// environ 45 liens). Toutes les autres pages restent dans le pied de page.
+const menuCourt = ({ t, lang, SA }) => { const G = Object.fromEntries(groupesNav({ t, lang, SA }).map((g) => [g[0], g])); const garde = (cle, chemins) => [cle, G[cle][1], G[cle][2].filter(([d]) => chemins(d))];
+  return [garde('sortir', (d) => !/^(soirees-etudiantes|festivals|artistes|avantages)\//.test(d)), garde('lieux', (d) => /^(clubs-bars|manger-tard|after|restaurants)\//.test(d)),
+    garde('villes', (d) => !/^(#agenda|occitanie\/|france\/)/.test(d)), garde('teufy', (d) => /^(a-propos\/$|faq\/)/.test(d)).map((x, i) => (i === 2 ? [['partenaires/', (LIB_NAV[lang] || LIB_NAV.fr).devenir], ...x] : x))]; };
 const ICO_ONGLET = {
   agenda: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>', soir: '<path d="M15 3a8 8 0 1 0 6 13A7 7 0 0 1 15 3z"/>',
   chercher: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', favoris: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
@@ -1718,7 +1723,7 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
   <div class="menu-tete"><a class="marque" href="${accueil || './'}"><img src="${base}site/img/logo-96.webp" alt="Teufy" width="39" height="32"></a><a href="#" class="menu-x" role="button" aria-label="${esc(L.fermer)}">×</a></div>
   <div class="menu-corps">
     <a class="menu-cherche" href="${ici}#recherche" data-chercher>${ico('chercher')}<span>${esc(t.placeholder)}</span></a>
-    ${groupesNav({ t, lang, SA }).map(([cle, titreG, liens]) => `<section class="menu-groupe menu-${cle}"><h2>${esc(titreG)}</h2><div>${liens.map(([d, n]) => `<a href="${accueil}${d}"${d === chemin ? ' aria-current="page"' : ''}>${esc(n)}${d === 'mises-a-jour/' && majRecente() ? ` <small class="nb-nav nb-offre">${esc(LIB_NEUF[lang] || LIB_NEUF.fr)}</small>` : ''}${d === 'avantages/' && AVANTAGES.length + CODES.length ? ` <small class="nb-nav nb-offre">${AVANTAGES.length + CODES.length}</small>` : ''}${COMPTES_NAV[d] ? ` <small class="nb-nav">${COMPTES_NAV[d]}</small>` : ''}</a>`).join('')}</div></section>`).join('')}
+    ${menuCourt({ t, lang, SA }).map(([cle, titreG, liens]) => `<section class="menu-groupe menu-${cle}"><h2>${esc(titreG)}</h2><div>${liens.map(([d, n]) => `<a href="${accueil}${d}"${d === chemin ? ' aria-current="page"' : ''}>${esc(n)}${d === 'mises-a-jour/' && majRecente() ? ` <small class="nb-nav nb-offre">${esc(LIB_NEUF[lang] || LIB_NEUF.fr)}</small>` : ''}${d === 'avantages/' && AVANTAGES.length + CODES.length ? ` <small class="nb-nav nb-offre">${AVANTAGES.length + CODES.length}</small>` : ''}${COMPTES_NAV[d] ? ` <small class="nb-nav">${COMPTES_NAV[d]}</small>` : ''}</a>`).join('')}</div></section>`).join('')}
     <section class="menu-groupe menu-langue"><h2>${esc(t.langue)}</h2><div>${LANGUES.map((l) => `<a href="${base}${pre(l)}${chemin}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(TXT[l].nom)}</a>`).join('')}</div></section>
   </div>
 </div>
@@ -1789,7 +1794,7 @@ const ceSoir = (t, soirees = [], base = '', lang = 'fr') => {
 
 const champRecherche = (t, id = 'recherche', lang = 'fr') => `<div class="recherche" role="search" aria-label="${esc(NOM_RECHERCHE.agenda[lang] || NOM_RECHERCHE.agenda.fr)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="${id}" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" enterkeyhint="search"><button type="button" class="effacer" aria-label="${esc(t.effacer)}" hidden>×</button></div>`;
 
-function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = true }) {
+function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = true, rechercheIci = true }) {
   const parJour = {};
   for (const s of soirees) (parJour[s.jour] ||= []).push(s);
   const jours = Object.entries(parJour).map(([jour, l]) => `<section class="jour" data-jour="${jour}"><h2>${esc(dateLongue(`${jour}T12:00:00Z`, t))}</h2><div class="grille">${l.map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
@@ -1800,7 +1805,11 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   return `<section id="agenda" class="agenda">
   <div class="filtres-place"><div class="filtres" role="toolbar" aria-label="${esc(t.js.filtres)}">
     <div class="vues"><button type="button" class="fermer-filtres">${esc(t.js.fermer)}</button></div>
-    ${champRecherche(t, 'recherche', lang)}
+    ${rechercheIci ? champRecherche(t, 'recherche', lang) : ''}
+    ${(() => { // Pastilles toujours visibles sur téléphone (quand, ville) ; le reste dans « Plus de filtres » (08/12/2026).
+      const rang = (f, vals, libs) => `<div class="groupe rapide" data-filtre="${f}">${vals.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libs[i])}</button>`).join('')}</div>`;
+      const plus = { fr: 'Plus de filtres', en: 'More filters', it: 'Altri filtri', es: 'Más filtros', zh: '更多筛选', ar: 'مرشحات أكثر' }[lang] || 'Plus de filtres';
+      return `<div class="rapides">${rang('quand', ['tout', 'soir', 'weekend'], t.quand.slice(0, 3))}${filtresVille ? rang('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var]) : ''}<button type="button" class="plus-filtres"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>${esc(plus)}</button></div>`; })()}
     <div class="menus">
     ${groupe('quand', ['tout', 'soir', 'weekend', 'semaine', 'favoris'], [...t.quand, t.favoris]).replace('</div></details>', `<label class="choix-date"><span>${esc(t.choisirDate)}</span><input type="date" min="${cle(new Date().toISOString())}"></label></div></details>`)}
     ${filtresVille ? groupe('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var', 'autres'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var, t.ailleurs]) : ''}
@@ -1915,6 +1924,15 @@ const blocTendance = ({ t, tr, base, lang, lieux }) => {
   if (!top.length) return '';
   return `<section class="bloc-large reveal"><h2>${tr('Les spots du <em>moment</em>')}</h2><div class="fiches fiches-tendance">${top.map((l, i) => carteLieu(l, { t, tr, base, lang }, i, true)).join('')}</div><p class="cta"><a class="bouton contour" href="${base}${pre(lang)}clubs-bars/">${esc(t.lieuxNav)}</a><a class="bouton contour" href="${base}${pre(lang)}france/">${esc(t.franceNav)}</a></p></section>`;
 };
+// Accueil « 3 gestes » (08/12/2026, directeur : « le site est vraiment très compliqué à utiliser ») : sous la recherche, 4 gros
+// boutons pour les besoins les plus courants, puis directement la liste des soirées.
+const GESTES_NOM = { fr: 'Accès rapides', en: 'Quick links', it: 'Accesso rapido', es: 'Accesos rápidos', zh: '快捷入口', ar: 'روابط سريعة' };
+const gestes = (lang) => { const L = (o) => o[lang] || o.fr; return [
+  ['ce-soir/', L({ fr: 'Ce soir', en: 'Tonight', it: 'Stasera', es: 'Esta noche', zh: '今晚', ar: 'الليلة' }), '<path d="M15 3a8 8 0 1 0 6 13A7 7 0 0 1 15 3z"/>'],
+  ['ce-week-end/', L({ fr: 'Ce week-end', en: 'This weekend', it: 'Weekend', es: 'Este finde', zh: '本周末', ar: 'نهاية الأسبوع' }), '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>'],
+  ['manger-tard/', L({ fr: 'Manger après la boîte', en: 'Late-night food', it: 'Mangiare dopo', es: 'Comer de madrugada', zh: '深夜美食', ar: 'أكل بعد السهرة' }), '<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-3 4-3 7h3v11"/>'],
+  ['clubs-bars/', L({ fr: 'Clubs et bars', en: 'Clubs & bars', it: 'Club e bar', es: 'Clubs y bares', zh: '夜店与酒吧', ar: 'النوادي والحانات' }), '<path d="M6 3h12l-6 8zM12 11v9M8 21h8"/>'],
+]; };
 function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenaires, lieux }) {
   const handle = compte.replace(/^@/, '');
   const semaine = soirees.filter((s) => Date.parse(s.debut) < now.getTime() + 8 * 864e5);
@@ -1927,24 +1945,15 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
   <div class="hero-texte">
     <p class="etiquette">${esc(t.heroEtiquette)}</p>
     <h1>${t.heroH1}</h1>
-    <p>${esc(t.heroP(soirees.length))}</p>
+    <p>${esc(lang === 'fr' ? `${soirees.length} soirées vérifiées à Nice, Cannes, Monaco et dans le Var.` : t.heroP(soirees.length))}</p>
     <form class="hero-recherche" action="" method="get" role="search" aria-label="${esc(NOM_RECHERCHE.rapide[lang] || NOM_RECHERCHE.rapide.fr)}">${champRecherche(t, 'recherche-hero').replace(/<div class="recherche" role="search" aria-label="[^"]*">/, '<div class="recherche">')}<button class="bouton" type="submit">${esc(t.rechercher)}</button></form>
-    <p class="populaires">${esc(t.populaires)} ${populaires.map((k) => `<a href="${base}${pre(lang)}soirees-${k}/">${esc(nomStyle(k, t, lang))}</a>`).join('')}</p>
-    <div class="hero-actions"><a class="bouton contour" href="#agenda">${esc(t.toutes)}</a><a class="pastille-live" href="#ce-soir" hidden><i class="point"></i><span></span></a></div>
+    <nav class="gestes" aria-label="${esc(GESTES_NOM[lang] || GESTES_NOM.fr)}">${gestes(lang).map(([u, txt, ico]) => `<a href="${base}${pre(lang)}${u}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ico}</svg><span>${esc(txt)}</span></a>`).join('')}</nav>
   </div>
 </section>
-${defile(t, lang)}
-${ceSoir(t, soirees, base, lang)}
-${vedette ? `<section class="la-plus reveal"><h2 class="etiquette">${esc(t.laPlus)}</h2>${carte(vedette, { t, base, lang, vedette: true })}</section>` : ''}
-${agenda(soirees, { t, base, lang })}
-${blocAbonnement({ tr: (x) => trad(lang, x), base })}
+${agenda(soirees, { t, base, lang, rechercheIci: false })}
 ${CODES.length ? `<section class="bloc-large reveal"><h2>${t.bonsPlansH2}</h2><div class="cartes-texte">${CODES.map((c) => `<article class="carte-texte">${blocPromo(c, t, (x) => trad(lang, x))}</article>`).join('')}</div></section>` : ''}
-${blocTendance({ t, tr: (x) => trad(lang, x), base, lang, lieux })}
-${blocTeufy(ctx, soirees.length)}
-${blocPartenaires(ctx)}
-${blocFaq(t.faqH, faq)}
 ${grilleInsta(posts, { t, base, compte })}
-${blocOrga({ t, tr, base, handle, lang })}`;
+${blocFaq(t.faqH, faq)}`;
   return gabarit({ lang, t, titre: t.homeTitre, description: t.homeDesc(soirees.length), chemin: '', base, corps, ld: [...ldOrganisation(T, compte, t, lang), ldFaq(faq), ...jsonld(soirees, lang)], compte, maj, agendaIci: true });
 }
 

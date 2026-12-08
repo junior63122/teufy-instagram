@@ -1911,3 +1911,42 @@ button.bouton{font-family:var(--texte)}
 .recherche:has(.sugg:not([hidden])){z-index:35}
 .recherche:focus-within{z-index:35}
 :is(form,div,section,header):has(> .recherche .sugg:not([hidden])),.hero:has(.sugg:not([hidden])),.hero-texte:has(.sugg:not([hidden])){position:relative;z-index:35}
+/* Accueil « 3 gestes » et liste compacte (08/12/2026, directeur : « le site est vraiment très compliqué à utiliser »). */
+.gestes{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:620px;margin-top:6px}
+.gestes a{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 14px;border-radius:16px;background:#0b0b0fcc;border:1.5px solid #ffffff2a;color:var(--creme);text-decoration:none;font-weight:800;font-size:15.5px;line-height:1.15;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.gestes a svg{flex:none;color:var(--corail)}
+.gestes a:hover,.gestes a:focus-visible{border-color:var(--corail)}
+.rapides{display:none}
+@media(max-width:759px){
+  .hero:has(.gestes) h1{font-size:clamp(38px,10.5vw,56px);margin-bottom:10px}
+  .hero:has(.gestes) .hero-texte{padding:20px 16px 24px}
+  .hero:has(.gestes) .hero-texte p:not(.etiquette){font-size:16px;margin-bottom:14px}
+  .hero:has(.gestes) .etiquette{display:none}
+  .rapides{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .rapides .groupe.rapide{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
+  .rapides .groupe.rapide::-webkit-scrollbar{display:none}
+  .rapides .groupe.rapide button{flex:none;min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid #ffffff2e;background:#ffffff0f;color:var(--creme);font:inherit;font-weight:700;font-size:15px}
+  .rapides .groupe.rapide button.actif{background:var(--corail);border-color:var(--corail);color:var(--nuit)}
+  .rapides .plus-filtres{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px dashed #ffffff40;background:none;color:var(--creme);font:inherit;font-weight:700;font-size:14.5px}
+  .filtres-place .menus .filtre{display:none}
+  .feuille-filtres .rapides{display:none}
+  .liste .jour h2{font-size:26px;margin:22px 0 10px}
+  .liste .grille{gap:10px}
+  .liste .carte{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:stretch;border-radius:16px}
+  .liste .carte .infos{min-width:0;padding:10px 12px 12px;gap:4px}
+  .liste .carte .affiche{aspect-ratio:auto!important;width:104px;max-height:none;height:100%;min-height:136px}
+  .liste .carte .affiche img.principale{position:absolute;inset:0;height:100%;width:100%;max-width:none!important;object-fit:cover}
+  .liste .carte .affiche .fond-flou,.liste .carte .affiche .date,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer,.liste .carte .actions .lien{display:none}
+  .liste .carte .vignette small,.liste .carte .vignette b,.liste .carte .vignette .v-lieu{display:none}
+  .liste .carte .vignette .illustration{font-size:8.5px;right:4px;bottom:4px;padding:1px 5px}
+  .liste .carte .coeur{top:6px;right:6px;left:auto;width:36px;height:36px}
+  .liste .carte h3{font-size:19px;padding-inline-end:38px;-webkit-line-clamp:2}
+  .liste .carte .genre{font-size:10.5px}
+  .liste .carte .meta{gap:4px}
+  .liste .carte .meta span{font-size:12.5px;padding:3px 9px}
+  .liste .carte .meta .ou{flex-basis:100%;width:fit-content;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .liste .carte .actions{margin-top:4px}
+  .liste .carte .actions .bouton{padding:7px 16px;font-size:14px;min-height:36px}
+  .menu-complet .menu-groupe div{gap:4px}
+  .barre .loupe{display:none}
+}
