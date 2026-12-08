@@ -217,7 +217,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
 
   await etape('console propre et requêtes', async () => {
     const fs = require('fs'), path = require('path');
-    const un = (d) => { try { return fs.readdirSync(path.resolve(__dirname, '..', d)).filter((x) => !x.includes('.') && !/http-equiv="refresh"/.test(fs.readFileSync(path.resolve(__dirname, '..', d, x, 'index.html'), 'utf8').slice(0, 3000))).slice(0, 1).map((x) => `${d}/${x}/`); } catch { return []; } };
+    const un = (d) => { try { return fs.readdirSync(path.resolve(__dirname, '..', d)).filter((x) => !x.includes('.') && !/http-equiv="refresh"|name="teufy-ancienne-fiche"/.test(fs.readFileSync(path.resolve(__dirname, '..', d, x, 'index.html'), 'utf8').slice(0, 3000))).slice(0, 1).map((x) => `${d}/${x}/`); } catch { return []; } };
     for (const o of [{ viewport: { width: 1440, height: 900 } }, { ...devices['iPhone 13'] }]) {
       const c = await b.newContext(o); const p = await c.newPage(); erreurs(p, 'console');
       const pb = []; let page404 = false;

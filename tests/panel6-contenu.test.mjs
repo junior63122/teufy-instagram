@@ -53,24 +53,25 @@ test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le cont
 
 test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 langues ; renommée = renvoi immédiat', () => {
   for (const l of LANGUES) {
-    const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice' });
+    const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice', id: 'soiree-test-2026-12-12' });
     assert.doesNotMatch(r, /<title>Teufy<\/title>/, l);
     assert.match(r, /<title>[^<]{12,} · Teufy<\/title>/, l);
     assert.ok(r.includes(`<h1>${TXT[l].retireeTitre.replace(/'/g, '&#39;')}</h1>`), l);
     assert.ok(r.includes(TXT[l].retireeAgenda), l);
     assert.match(r, /<meta name="robots" content="noindex">/);
-    assert.match(r, /http-equiv="refresh" content="20; /); // le temps de lire ; les outils reconnaissent encore la page
+    assert.doesNotMatch(r, /http-equiv="refresh"/); // panel tour 7 : plus de renvoi automatique (axe meta-refresh)
+    assert.match(r, /<meta name="teufy-ancienne-fiche" content="retiree">/); // repère des outils de test
     assert.match(r, /<meta name="teufy-ville" content="Nice">/); // repère gardé pour le passage suivant
     assert.equal(nomAncienneFiche(r), 'Soirée Test');
     if (l === 'ar') assert.match(r, /<html lang="ar" dir="rtl">/);
   }
-  assert.match(pageAncienneFiche({ cible: 'nouvel-an/' }), /Voir les soirées du Nouvel an/);
+  assert.match(pageAncienneFiche({ cible: 'nouvel-an/', id: 'x-2026-12-31' }), /Voir les soirées du Nouvel an/);
   const ren = pageAncienneFiche({ cible: 'soiree/autre-2026-12-31/' });
   assert.match(ren, /http-equiv="refresh" content="0; url=\.\.\/\.\.\/soiree\/autre-2026-12-31\/"/);
-  assert.match(ren, /<link rel="canonical"/);
+  assert.match(ren, /<link rel="canonical" href="https:\/\/[^"]+\/soiree\/autre-2026-12-31\/">/); // panel tour 7 : adresse complète
   assert.equal(nomAncienneFiche(main(fiche({ ...S, nom: "L'Antre & co" })).replace(/^/, '')), "L'Antre & co");
   assert.equal(cibleRedirection('autre-soiree-2026-12-12', { ville: 'Toulon' }), '#agenda');
-  assert.match(site, /writeFileSync\(path\.join\(d, x, 'index\.html'\), pageAncienneFiche\(/);
+  assert.match(site, /const html = pageAncienneFiche\(\{ lang: l, rel, cible: c0/);
 });
 
 test('panel6 : « À propos » ne promet plus une source officielle sur chaque fiche ; traduit dans les 5 langues', () => {

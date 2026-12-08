@@ -138,12 +138,14 @@ export function captionBonPlan({ variante, events, from, to, ch, r, manuel }) {
     return clip(`${manuel.titre}\n\n${manuel.texte}\n\n${fin} ${suivre}\n\n${hashtags(ch)}`);
   }
   if (variante === 'a-reserver') {
+    // 08/12/2026 (panel tour 7, règle du directeur : pas de fausse rareté) : plus de « vont partir vite », « sold out » ni
+    // « c'est complet » ; on dit ce qui est vrai (billets en vente, dates à noter).
     const intro = ch.pick('intro-a-reserver', [
-      `Bon plan : les grosses dates qui arrivent sur la Côte. Prenez vos places avant que ce soit sold out.`,
-      `Petit conseil : ces soirées vont partir vite. Les places sont souvent moins chères maintenant que la veille.`,
-      `À réserver maintenant, pas le jour J. Les dates qu'on surveille pour les prochaines semaines.`,
+      `Bon plan : les grosses dates qui arrivent sur la Côte, billets déjà en vente.`,
+      `Les dates à noter pour les prochaines semaines, avec le lien des billets sur chaque page.`,
+      `À prévoir dès maintenant : les dates qu'on surveille pour les prochaines semaines.`,
     ]);
-    const fin = ch.pick('fin-a-reserver', ['Envoie ça à ton groupe avant d\'oublier.', 'Enregistre le post, ça t\'évitera le « c\'est complet ».', 'Laquelle vous tente le plus ?']);
+    const fin = ch.pick('fin-a-reserver', ['Envoie ça à ton groupe avant d\'oublier.', 'Enregistre le post pour t\'en souvenir.', 'Laquelle vous tente le plus ?']);
     return clip(`${intro}\n\n${liste(events)}\n\n${fin}\n\nBillets sur les pages des soirées (Shotgun, DICE, organisateurs). ${suivre}\n\n${ch.pick('site', SITE)}\n\n${hashtags(ch, "general", { events })}`);
   }
   const intro = ch.pick('intro-petits-prix', [

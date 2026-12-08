@@ -15,7 +15,7 @@ const OUT = path.join(ROOT, 'out', 'revue-visuelle', date);
 fs.mkdirSync(OUT, { recursive: true });
 
 // Une page de chaque modèle (vraie fiche, pas une page de redirection).
-const vraie = (d) => { try { return fs.readdirSync(path.join(ROOT, d)).filter((x) => { const f = path.join(ROOT, d, x, 'index.html'); return fs.existsSync(f) && !/http-equiv="refresh"/.test(fs.readFileSync(f, 'utf8').slice(0, 3000)); }); } catch { return []; } };
+const vraie = (d) => { try { return fs.readdirSync(path.join(ROOT, d)).filter((x) => { const f = path.join(ROOT, d, x, 'index.html'); return fs.existsSync(f) && !/http-equiv="refresh"|name="teufy-ancienne-fiche"/.test(fs.readFileSync(f, 'utf8').slice(0, 3000)); }); } catch { return []; } };
 const premiere = (d) => { const l = vraie(d); return l.length ? [`${d}/${l[Math.floor(l.length / 2)]}/`] : []; };
 const PAGES = ['', 'ce-soir/', 'ce-week-end/', 'soirees-nice/', 'soirees-techno/', 'soirees-gratuites/', 'soirees-etudiantes/', ...premiere('soiree'),
   'clubs-bars/', ...premiere('clubs-bars'), 'manger-tard/', 'after/', 'restaurants/', 'activites/', 'actus/', ...premiere('actus'), 'festivals/',

@@ -15,7 +15,7 @@ test('fiche soirée : nom, date, heure, prix et Billets avant l\'affiche', () =>
   const m = main(fiche({ ...S, affiche: 'site/affiches/x.jpg', dims: [1080, 1350] }));
   const pos = (re) => m.search(re);
   const affiche = pos(/class="fiche-affiche/);
-  for (const re of [/<h1>Hard Techno Night<\/h1>/, /Samedi 12 décembre · 23h00/, /dès 15 €/, /aria-label="Billets : Hard Techno Night"/]) {
+  for (const re of [/<h1>Hard Techno Night<\/h1>/, /Samedi 12 décembre\s·\s23h00/, /dès 15 €/, /aria-label="Billets : Hard Techno Night"/]) {
     assert.ok(pos(re) > 0 && pos(re) < affiche, `${re} doit précéder l'affiche`);
   }
   assert.match(m, /– 05h00/); // heure de fin donnée par la billetterie

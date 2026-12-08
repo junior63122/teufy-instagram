@@ -18,7 +18,7 @@ const samediSoir = () => { const j = new Date(); j.setUTCDate(j.getUTCDate() + (
 const nbVisibles = (p) => p.locator('.liste .carte:not([hidden])').count();
 const ok = (cond, msg) => { if (!cond) echecs.push(msg); return !!cond; };
 // 08/12/2026 : la première fiche par ordre alphabétique était une page de redirection (soirée retirée) : on prend une vraie fiche.
-const vraieFiche = (d) => { try { return !/http-equiv="refresh"/.test(fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8')); } catch { return false; } };
+const vraieFiche = (d) => { try { return !/http-equiv="refresh"|name="teufy-ancienne-fiche"/.test(fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8')); } catch { return false; } };
 const premiereSoiree = fs.readdirSync(path.join(ROOT, 'soiree')).find(vraieFiche);
 const soireePromo = fs.readdirSync(path.join(ROOT, 'soiree')).filter(vraieFiche).find((d) => /frigo|ref-session/.test(d)) || premiereSoiree;
 const PAGES = ['', 'en/', 'ar/', 'zh/', 'soirees-nice/', 'soirees-cannes/', 'soirees-monaco/', 'soirees-antibes/', 'soirees-shatta/', 'soirees-techno/', `soiree/${premiereSoiree}/`, `ar/soiree/${premiereSoiree}/`,
