@@ -147,3 +147,11 @@ test('menu du téléphone : rubrique « Organisateurs » visible (partenaires et
     assert.deepEqual(pros[2].map((x) => x[0]), ['partenaires/', 'partenaires/#tarifs']);
   }
 });
+
+test('branchements du lot données : artistes filtrés (soirées et comptes Instagram), sites morts retirés des lieux', () => {
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.match(src, /import \{ pasUnArtiste, lienMortConnu \} from '\.\/filtre-agenda\.mjs';/);
+  assert.match(src, /!pasUnArtiste\(a\.nom, s\) && !pasUnArtiste\(a\.nom, s, \{ type: a\.type \}\)/);
+  assert.match(src, /for \(const \[k, x\] of Object\.entries\(INSTA\)\) \{\n\s+if \(pasUnArtiste\(x\.nom, \{\}, \{ bio: x\.bio \}\)\) continue;/);
+  assert.match(src, /const tous = \[\.\.\.cache\.lieux\];\n\s+for \(const l of tous\) if \(lienMortConnu\(l\.site\)\) l\.site = '';/);
+});

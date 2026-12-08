@@ -17,6 +17,7 @@ import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
+import { pasUnArtiste, lienMortConnu } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { comptesConfirmes } from './comptes.mjs';
@@ -559,6 +560,7 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   // 2. On complète avec les partenaires (clubs, bars, rooftops, plages) et les lieux qui ont des soirées à venir.
   const norm = (x) => sansAccent(x).replace(/\b(le|la|les|l|club|bar|nice|cannes|monaco)\b/g, '').replace(/[^a-z0-9]/g, '');
   const tous = [...cache.lieux];
+  for (const l of tous) if (lienMortConnu(l.site)) l.site = ''; // site mort connu (lot données du tour 2) : jamais de lien cassé
   const trouver = (nom, ville) => tous.find((l) => norm(l.nom) && norm(l.nom) === norm(nom) && (!ville || !l.ville || sansAccent(l.ville).slice(0, 4) === sansAccent(ville).slice(0, 4)));
   for (const p of partenaires || []) {
     if (!['club', 'bar', 'rooftop', 'beach-club'].includes(p.categorie)) continue;
@@ -1457,7 +1459,8 @@ async function artistesDesSoirees({ soirees, log }) {
   const pasArtiste = (nom, s) => { const k = slugArtiste(nom); return EXCLUS.has(k) || /^(dj|mc|live|guest|guests|invite|invites|special guest)$/i.test(String(nom).trim()) || (s.lieu && k === slugArtiste(s.lieu)) || /[-#]\s?\d+$/.test(String(nom).trim()); };
   for (const s of soirees) {
     const liste0 = s.artistes.length ? s.artistes.map((nom) => ({ nom, type: 'artiste' })) : (cache[cleS(s)] || []);
-    const liste = liste0.filter((a) => !pasArtiste(a.nom, s));
+    // 08/12/2026 (lot données du tour 2) : plus de page artiste pour une organisation, une marque ou le lieu (Rihanna citée, Picon…).
+    const liste = liste0.filter((a) => !pasArtiste(a.nom, s) && !pasUnArtiste(a.nom, s) && !pasUnArtiste(a.nom, s, { type: a.type }));
     s.artistes = [];
     for (const a of liste) {
       const k = slugArtiste(a.nom); if (!k || k.length < 2) continue;
@@ -1470,6 +1473,7 @@ async function artistesDesSoirees({ soirees, log }) {
   // soirées où leur nom figure au titre.
   const INSTA = lire(path.join(ROOT, 'contenus', 'artistes-insta.json'), {});
   for (const [k, x] of Object.entries(INSTA)) {
+    if (pasUnArtiste(x.nom, {}, { bio: x.bio })) continue; // compte d'un lieu, d'une ville ou d'un promoteur (Office de tourisme…)
     const leurs = soirees.filter((s) => (x.soirees || []).includes(`${s.nom}|${new Date(s.debut).toISOString()}`) || s.artistes.some((a) => a.slug === k));
     if (!leurs.length) continue;
     const A = parNom.get(k) || { slug: k, nom: x.nom, type: 'artiste', soirees: [] };
