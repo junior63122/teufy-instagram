@@ -2079,3 +2079,17 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 .pas-ce-soir .pcs-lieux .lieu-mini b{font-size:1.0625rem;line-height:1.2}
 .pas-ce-soir .pcs-lieux .lieu-statut{margin-top:4px;padding:0;background:none;border-radius:0;gap:6px;font-size:0.8125rem;line-height:1.3;max-width:100%;align-items:flex-start}
 .pas-ce-soir .pcs-lieux .lieu-statut::before{margin-top:.32em;flex:none}
+/* Panel tour 3 (08/12/2026) : prochaines soirées (vraies affiches) dans le premier écran de l'accueil sur ordinateur, à la place du collage. */
+.hero-prochaines{display:none}
+@media(min-width:980px){
+  .hero.avec-prochaines .collage{display:none}
+  .hero-prochaines{display:flex;flex-direction:column;gap:10px;order:2;width:100%;max-width:440px;justify-self:end;padding:18px;border-radius:20px;background:#16161ccc;border:1px solid #ffffff1f;box-shadow:0 30px 60px -24px #000}
+  .hero-prochaines .hp-titre{margin:0 0 2px;font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:1.375rem;line-height:1.1;color:var(--creme)}
+  .hero-prochaines .hp-titre em{font-style:normal;color:var(--corail)}
+  .hp-soiree{display:flex;align-items:center;gap:14px;padding:8px;border-radius:14px;color:var(--creme);text-decoration:none;min-height:44px;transition:background .2s}
+  .hp-soiree:hover,.hp-soiree:focus-visible{background:#ffffff14}
+  .hp-soiree img{flex:none;width:64px;height:80px;object-fit:cover;border-radius:10px;box-shadow:0 0 0 1px #ffffff1a}
+  .hp-soiree span{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .hp-soiree b{font-size:1rem;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .hp-soiree small{font-size:0.8125rem;opacity:.8;text-transform:capitalize}
+}

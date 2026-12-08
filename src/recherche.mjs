@@ -10,6 +10,7 @@
 import * as LLM from './llm.mjs';
 import { dateParis } from './dates.mjs';
 import { lienInvente, titreGenerique } from './filtre-agenda.mjs';
+import { cleLieu } from './comptes.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -248,6 +249,8 @@ const pageBillet = (u) => { try { const x = new URL(u); const ch = x.pathname.re
 // Heure « bouche-trou » d'une source qui ne connaît que la date (00:00 ou 23:59, heure de Paris).
 const heureFloue = (d) => /^(00:00|23:59)$/.test(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(new Date(d)));
 const jourDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(d));
+const GENERIQUES = /^(session|sessions|soiree|soirees|party|night|nuit|edition|release|club|live|presente|presents|opening|closing|special|guest|guests|warm|before|after|techno|house|afro|shatta|latino|rap|music|musique|festival|frigo|concert|show|tour|tournee|avec|with|nice|cannes|monaco|antibes|toulon)$/;
+const distinctifs = (x) => new Set(sansAccents(x).replace(/[^a-z0-9]+/g, ' ').split(/\s+/).filter((w) => w.length >= 5 && !GENERIQUES.test(w)));
 export function memeSoiree(a, b) {
   const pa = pageBillet(a.url), pb = pageBillet(b.url);
   if (pa && pa === pb && jaccard(a.name, b.name) >= 0.8 && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 36 * 3600e3) return true; // une page peut couvrir plusieurs nuits (festival) : le nom doit aussi correspondre
@@ -264,8 +267,6 @@ export function memeSoiree(a, b) {
   const nom = jaccard(a.name, b.name);
   // Même lieu, même nuit et un mot distinctif commun (nom d'artiste, de concept) : la même soirée annoncée sous deux
   // noms par deux sources (« Caravel (+ No2theG, May-Li) » = « LQB Session #7 : Caravel », 12/11/2026).
-  const GENERIQUES = /^(session|sessions|soiree|soirees|party|night|nuit|edition|release|club|live|presente|presents|opening|closing|special|guest|guests|warm|before|after|techno|house|afro|shatta|latino|rap|music|musique|festival|frigo|concert|show|tour|tournee|avec|with|nice|cannes|monaco|antibes|toulon)$/;
-  const distinctifs = (x) => new Set(sansAccents(x).replace(/[^a-z0-9]+/g, ' ').split(/\s+/).filter((w) => w.length >= 5 && !GENERIQUES.test(w)));
   const da = distinctifs(a.name), db = distinctifs(b.name);
   const motCommun = [...da].some((w) => db.has(w));
   // Panel du 08/12/2026 (tour 2) : « Nouvel An 2027 » (High Club), « Nouvel An 2027 – Le Mas d'Hiver » (Puget-sur-Argens) et
@@ -284,7 +285,39 @@ export function memeSoiree(a, b) {
   // adresse d'un côté) = la même soirée. Un post qui annonce le programme de la semaine couvre plusieurs nuits : jamais fusionnées.
   const post = (u) => String(u || '').match(/instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/)?.[1] || '';
   const memePost = post(a.url) && post(a.url) === post(b.url) && (lieu || (lieuInconnu && memeVille));
-  return nomSeul || memePost || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun);
+  return nomSeul || memePost || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
+    || !!billetterieDuClub(a, b, { memeNuit: true });
+}
+// Panel tour 3 (08/12/2026) : Cerrone deux fois le 31/12 à Monaco. Le compte du Jimmy'z (jimmyzmc) avait annoncé la soirée
+// sur Instagram, et l'IA avait deviné le lieu « Monte Carlo Bay Resort & Hotel » ; la même soirée était sur Shotgun au
+// « Jimmy'z Monte-Carlo ». Un post Instagram d'un club et la soirée de billetterie de CE club (le lieu de la billetterie est
+// celui du compte, d'après contenus/comptes-lieux.json ou lieux-nuit.json), même nuit, même ville, avec un artiste ou un mot
+// propre à la soirée en commun = la même soirée ; on garde le lieu de la billetterie (celui du compte). Rend la soirée de
+// billetterie, sinon null. Un lieu de billetterie qui n'est pas celui du compte : jamais fusionné.
+let clubsLus = null;
+function compteDuLieuClub(venue) {
+  if (!clubsLus) {
+    const lire = (f, d) => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', f), 'utf8')); } catch { return d; } };
+    clubsLus = new Map(Object.entries(lire('comptes-lieux.json', {})));
+    for (const l of lire('lieux-nuit.json', {}).lieux || []) { const k = cleLieu(l.nom); if (k && l.instagram && !clubsLus.has(k)) clubsLus.set(k, String(l.instagram).toLowerCase()); }
+  }
+  return clubsLus.get(cleLieu(venue)) || '';
+}
+const estPostInsta = (e) => /instagram\.com\/(?:p|reel)\//i.test(String(e?.url || ''));
+export function billetterieDuClub(a, b, { memeNuit = nuitDe(a.start) === nuitDe(b.start) } = {}) {
+  if (!memeNuit) return null;
+  const [p, t] = estPostInsta(a) && !estPostInsta(b) ? [a, b] : estPostInsta(b) && !estPostInsta(a) ? [b, a] : [null, null];
+  if (!p || !t.url || PAS_BILLETTERIE.test(plateforme(t.url))) return null;
+  if (sansAccents(p.city).trim() !== sansAccents(t.city).trim()) return null;
+  const h = compteDuLieuClub(t.venue);
+  if (!h || !(p.instagram || []).map((x) => String(x).toLowerCase()).includes(h)) return null;
+  const artistes = (e) => new Set((e.artistes || []).map((x) => sansAccents(typeof x === 'string' ? x : x?.nom).trim()).filter(Boolean));
+  const [ap, at] = [artistes(p), artistes(t)];
+  const artisteCommun = [...ap].some((x) => at.has(x));
+  // Mot propre à la soirée (artiste, concept) : jamais le nom du lieu ou du compte (« Jimmy » dans « Friday Night au Jimmy'z »).
+  const duLieu = new Set([...distinctifs(t.venue), ...distinctifs(p.venue), ...distinctifs(h.replace(/[._]/g, ' '))]);
+  const dt = distinctifs(t.name), motCommun = [...distinctifs(p.name)].some((w) => dt.has(w) && !duLieu.has(w));
+  return artisteCommun || motCommun ? t : null;
 }
 // Offres de billetterie (une par plateforme, prix le plus bas) : sert à comparer les prix sur le site.
 const plateforme = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
@@ -355,6 +388,10 @@ export function fusionner(liste) {
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le
     // site) : son nom et son affiche l'emportent, le reste (heure, prix, billetterie) est complété par l'autre source.
     if (autre.par_le_lieu && !garde.manuel) { garde.name = autre.name; if (autre.image) garde.image = autre.image; garde.par_le_lieu = true; }
+    // Post Instagram d'un club fusionné avec la billetterie de ce club : le lieu (et son adresse) est celui de la billetterie,
+    // jamais le lieu deviné à partir du post (panel tour 3, Cerrone au « Monte Carlo Bay » au lieu du Jimmy'z).
+    const t = garde.manuel ? null : billetterieDuClub(garde, autre);
+    if (t) { garde.venue = t.venue; if (t.address) garde.address = t.address; if (/instagram\.com\//i.test(garde.url || '')) garde.url = t.url; }
     out[out.indexOf(prev)] = garde;
   }
   return out;
