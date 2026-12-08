@@ -23,3 +23,11 @@ test('un lien mort est retiré (la billetterie suivante prend sa place) ; un lie
   let appels = 0; await retirerLiensMorts([e2], { fetchFn: async () => { appels++; return { status: 200 }; }, log: () => {} });
   assert.equal(appels, 0, 'déjà vérifié : pas relu');
 });
+
+test('les offres de billetterie mortes sont aussi retirées (panel du 08/12/2026)', async () => {
+  const e = { url: 'https://ok.example/e', offres: [{ url: 'https://ok.example/e', prix: 10 }, { url: 'https://mort.example/x', prix: 12 }] };
+  const f = async (u) => ({ status: String(u).includes('mort') ? 404 : 200 });
+  await retirerLiensMorts([e], { fetchFn: f, log: () => {} });
+  assert.deepEqual(e.offres.map((o) => o.url), ['https://ok.example/e']);
+  assert.equal(e.url, 'https://ok.example/e');
+});

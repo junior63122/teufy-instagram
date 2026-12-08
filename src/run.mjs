@@ -391,7 +391,7 @@ if (cible === 'site') {
   const evCote = await events();
   LLM_SITE.echeanceIA();
   // Rubriques France et Occitanie : même règle « pour les jeunes » que la Côte (directeur, 24/11/2026).
-  { const { pourJeunes } = await import('./qualite-soirees.mjs'); for (const r of [france, occitanie]) r.evenements = (r.evenements || []).filter(pourJeunes); }
+  { const { pourJeunes } = await import('./qualite-soirees.mjs'); const { filtrerAgenda } = await import('./filtre-agenda.mjs'); for (const r of [france, occitanie]) r.evenements = filtrerAgenda((r.evenements || []).filter(pourJeunes)).soirees; }
   await construireSite({ events: evCote, eventsFrance: france.evenements || [], eventsOccitanie: occitanie.evenements || [], hist, config, now: NOW, ig: igSite, api: igSite ? { businessDiscovery, compteMedia } : {} });
   await writeFile(marque, signature + '\n');
   process.exit(0);

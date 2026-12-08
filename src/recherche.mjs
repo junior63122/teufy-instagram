@@ -359,6 +359,12 @@ export async function retirerLiensMorts(liste, { log = console.log, fetchFn = fe
     if (await lienMort(e.url, { fetchFn })) { morts++; e.offres = (e.offres || []).filter((o) => o.url !== e.url); e.url = e.offres?.[0]?.url || ''; }
     else e.lien_verifie = e.url;
   }));
+  // Offres de billetterie (comparateur) : un lien mort n'est jamais montré (panel du 08/12/2026).
+  const offres = liste.flatMap((e) => (e.offres || []).filter((o) => /^https?:\/\//.test(o.url || '') && o.url !== e.lien_verifie && !(e.offres_verifiees || []).includes(o.url)).map((o) => [e, o])).slice(0, max);
+  for (let i = 0; i < offres.length; i += 8) await Promise.all(offres.slice(i, i + 8).map(async ([e, o]) => {
+    if (await lienMort(o.url, { fetchFn })) { morts++; e.offres = e.offres.filter((x) => x !== o); if (e.url === o.url) e.url = e.offres[0]?.url || ''; }
+    else e.offres_verifiees = [...new Set([...(e.offres_verifiees || []), o.url])];
+  }));
   if (a.length) log(`  liens : ${a.length} vérifié(s), ${morts} mort(s) retiré(s).`);
 }
 
