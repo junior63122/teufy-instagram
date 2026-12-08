@@ -162,6 +162,8 @@ async function gemini(parts, { recherche = false, secondaire = false } = {}) {
 // Vérification d'une affiche (v2) : l'IA LIT l'affiche (titre, artistes, lieu, dates) et le code compare avec la
 // soirée. Acceptée si la date concorde (ou si l'affiche n'en montre pas) ET qu'un artiste, le lieu ou un mot du titre
 // se retrouve dans la soirée. Avant, une simple question « ça correspond ? » rejetait de bonnes affiches.
+// Titre principal d'une soirée (« PONY PONY RUN RUN / ALASTAIR LANE en concert » → « pony pony run run »).
+export const titreAffiche = (x) => sansAccent(String(x || '').split(/\s[\/|–—:-]\s|\sen concert\b|\s[x×]\s/i)[0]).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const motsAffiche = (x) => new Set(sansAccent(String(x || '')).toLowerCase().split(/[^a-z0-9]+/).filter((m) => m.length >= 4 && !/^(soiree|party|night|club|nice|cannes|monaco|antibes|toulon|edition|presente|presents|avec|with|special|session|live|music|musique|entree|gratuit|billets|tickets|novembre|decembre|2026|2027)$/.test(m)));
 // Image de partage officielle d'une page (balise og:image), ou '' si absente / page illisible.
 async function imageDePartage(url) {
@@ -1341,19 +1343,23 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     if (s.affiche) continue;
     // Affiche déjà retrouvée et copiée par outils/images-lieux.mjs (publication du lieu qui annonce la date).
     const deja = AI[`${normLieu(s.lieu)}|${s.jour}`];
-    if (deja && existsSync(path.join(ROOT, deja.fichier)) && !prises.has(deja.fichier)) { prises.add(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
+    if (deja && existsSync(path.join(ROOT, deja.fichier)) && !prises.has(deja.fichier) && !AFFICHES_REFUSEES.has(path.basename(deja.fichier, '.jpg'))) { prises.add(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
     const L = (lieux || []).find((l) => l.instagram && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
     // Le compte du lieu, sinon celui lié à la soirée (organisateur / lieu relevé par la recherche).
     const compte = L?.instagram || s.instagram, I = compte && cacheL[compte]; if (!I) continue;
     const lendemain = cle(new Date(Date.parse(`${s.jour}T12:00:00Z`) + 864e5).toISOString());
     const mots = [...motsAffiche(s.nom)];
     // 1. L'affiche : une publication des 45 jours avant la soirée qui annonce sa date (et, si possible, son nom).
-    const cand = (I.posts || []).filter((p) => Date.parse(p.t) <= Date.parse(s.debut) && Date.parse(s.debut) - Date.parse(p.t) < 45 * 864e5 && (annonceLaDate(p.c, s.jour) || annonceLaDate(p.c, lendemain)))
-      .sort((a, b) => (mots.filter((m) => sansAccent(b.c).includes(m)).length - mots.filter((m) => sansAccent(a.c).includes(m)).length) || Date.parse(b.t) - Date.parse(a.t));
+    // 08/12/2026 : l'affiche de Noëlle Perna (11/12) était donnée à PONY PONY RUN RUN (10/12) au Stockfish : une publication
+    // qui n'annonce que le lendemain doit citer la soirée ; une publication qui cite le titre en entier compte même sans date.
+    const cite = (c) => mots.some((m) => sansAccent(c || '').toLowerCase().includes(m)), titre = titreAffiche(s.nom);
+    const entier = (c) => titre.length >= 6 && sansAccent(c || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').includes(titre);
+    const cand = (I.posts || []).filter((p) => Date.parse(p.t) <= Date.parse(s.debut) && Date.parse(s.debut) - Date.parse(p.t) < 45 * 864e5 && (annonceLaDate(p.c, s.jour) || (annonceLaDate(p.c, lendemain) && cite(p.c)) || entier(p.c)))
+      .sort((a, b) => (entier(b.c) - entier(a.c)) || (mots.filter((m) => sansAccent(b.c).toLowerCase().includes(m)).length - mots.filter((m) => sansAccent(a.c).toLowerCase().includes(m)).length) || Date.parse(b.t) - Date.parse(a.t));
     for (const p of cand.slice(0, 2)) {
       if (!tempsOk()) break;
       const f = path.join(SITE, 'affiches', `${h(p.u.split('?')[0])}.jpg`);
-      if (prises.has(`site/affiches/${path.basename(f)}`)) continue;
+      if (prises.has(`site/affiches/${path.basename(f)}`) || AFFICHES_REFUSEES.has(path.basename(f, '.jpg'))) continue;
       if (!existsSync(f) && !(await telecharger(p.u, f))) continue;
       prises.add(`site/affiches/${path.basename(f)}`);
       s.affiche = `site/affiches/${path.basename(f)}`; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = `@${compte}`; affiches++; break;
