@@ -118,21 +118,25 @@ async function controlerPage(p, nom, u) {
     total = await p.locator('.liste .carte:not([hidden])').count();
     ok(total > 10, `${nom} : agenda presque vide (${total})`);
     ok(/\d/.test(await p.locator('.nb-res').first().textContent()), `${nom} : le nombre de soirées n'est pas affiché`);
+    // Accueil simplifié du 08/12/2026 : la rubrique « Ce soir » n'y est plus (page ce-soir/) ; contrôlée seulement si présente.
+    if (await p.locator('#ce-soir').count()) {
     ok(await p.locator('#ce-soir:not([hidden]) .carte').count() > 0, `${nom} : « Ce soir » vide un samedi soir`);
     ok(!(await p.locator('.pastille-live').first().isHidden()), `${nom} : pastille « En ce moment » absente`);
     // « En ce moment » ne contient que des soirées commencées, « Plus tard ce soir » que des soirées à venir.
     const g = await p.evaluate(() => { const live = document.querySelector('.groupe-soir[data-groupe="live"]'), tard = document.querySelector('.groupe-soir[data-groupe="tard"]');
       return { liveOk: !live || live.hidden || [...live.querySelectorAll('.carte')].every((c) => c.querySelector('.statut.en-cours')), tardOk: !tard || tard.hidden || [...tard.querySelectorAll('.carte')].every((c) => !c.querySelector('.statut.en-cours')), titres: [...document.querySelectorAll('.groupe-soir:not([hidden]) h3')].map((h) => h.textContent) }; });
     ok(g.liveOk && g.tardOk && g.titres.length >= 1, `${nom} : « En ce moment » et « Plus tard ce soir » mélangés (${g.titres.join(' / ')})`);
+    }
     await p.fill('#recherche-hero', 'shatta'); await p.locator('.hero-recherche button[type=submit]').click({ force: true }).catch(() => p.press('#recherche-hero', 'Enter'));
     await p.waitForURL(/[?&]q=shatta/, { timeout: 8000 }).catch(() => {});
     for (let i = 0; i < 20 && (await p.locator('.liste .carte:not([hidden])').count()) >= total; i++) await p.waitForTimeout(200);
     const nShatta = await p.locator('.liste .carte:not([hidden])').count();
     ok(nShatta > 0 && nShatta < total, `${nom} : la recherche « shatta » ne filtre pas (${nShatta}/${total})`);
     ok(new URL(p.url()).searchParams.get('q') === 'shatta', `${nom} : la recherche n'est pas dans l'adresse`);
-    await p.locator('#recherche').fill('zzzzzz'); await attendreNb(p, '.liste .carte:not([hidden])', 0); // CI plus lente ; pas de waitForFunction (eval bloqué par la CSP sous Firefox)
+    const champ = (await p.locator('#recherche').count()) ? '#recherche' : '#recherche-hero';
+    await p.locator(champ).fill('zzzzzz'); await attendreNb(p, '.liste .carte:not([hidden])', 0); // CI plus lente ; pas de waitForFunction (eval bloqué par la CSP sous Firefox)
     ok(await p.locator('.liste .carte:not([hidden])').count() === 0 && await p.locator('#aucune').isVisible(), `${nom} : pas de message « aucune soirée »`);
-    await p.locator('.agenda .recherche .effacer').click(); await attendreNb(p, '.liste .carte:not([hidden])', total);
+    if (await p.locator('.agenda .recherche .effacer').count()) await p.locator('.agenda .recherche .effacer').click(); else await p.locator(champ).fill(''); await attendreNb(p, '.liste .carte:not([hidden])', total);
     ok(await p.locator('.liste .carte:not([hidden])').count() === total, `${nom} : effacer la recherche ne remet pas tout`);
     // Villes multiples.
     const clic = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"] [data-v="${v}"]`).click(); await p.waitForTimeout(150); for (let i = 0, prec = -1; i < 10; i++) { const x = await p.locator('.liste .carte:not([hidden])').count(); if (x === prec) break; prec = x; await p.waitForTimeout(200); } }; // attend un compte stable (WebKit en CI plus lent)
@@ -221,7 +225,7 @@ async function controlerPage(p, nom, u) {
     await p.locator('.langues summary').click(); await p.locator('.langues a[hreflang="en"]').click(); await p.waitForLoadState('load');
     ok(/\/en\/a-propos\/$/.test(p.url()), `${nom} : le changement de langue ne garde pas la page (${p.url()})`);
     await p.locator('a.loupe').click(); await p.waitForLoadState('load'); await p.waitForTimeout(500);
-    ok(await p.evaluate(() => document.activeElement?.id === 'recherche'), `${nom} : la loupe ne place pas le curseur dans la recherche`);
+    ok(await p.evaluate(() => ['recherche', 'recherche-hero'].includes(document.activeElement?.id)), `${nom} : la loupe ne place pas le curseur dans la recherche`);
     if (await p.locator('.feuille-filtres').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(400); } // mobile : la loupe ouvre la feuille de recherche
     await p.evaluate(() => scrollTo(0, 4000)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, -150)); await p.waitForTimeout(500);
     for (let i = 0; i < 6 && !(await p.locator('.haut').isVisible()); i++) { await p.evaluate(() => scrollBy(0, -120)); await p.waitForTimeout(400); } // WebKit mobile en CI : défilement plus lent

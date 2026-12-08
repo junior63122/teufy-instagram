@@ -7,10 +7,12 @@
    "titre": "Recherche plus tolérante",
    "public": [
     "La recherche trouve maintenant la soirée même avec une faute de frappe dans un nom composé ou un petit mot mal tapé.",
-    "Les actus affichent le vrai nom des organisateurs au lieu de leur pseudo Instagram."
+    "Les actus affichent le vrai nom des organisateurs au lieu de leur pseudo Instagram.",
+    "La loupe en haut de l'accueil ouvre de nouveau la recherche."
    ],
    "notes": [
-    "Contrôle hebdomadaire du 08/12/2026 (10 000 clients simulés) : 11 recherches avec faute sans résultat corrigées (petits mots facultatifs, comparaison sans séparateurs) ; pseudo nu « unica_culture » remplacé par le nom vérifié (sansPseudo) ; CSP ajoutée aux pages de redirection ; outils de test adaptés au nouvel accueil (recherche du haut, pages de redirection ignorées) ; faux positif « Nice vendredi » de tester-clients corrigé (le relevé tombait un mardi)."
+    "Contrôle hebdomadaire du 08/12/2026 (10 000 clients simulés) : 11 recherches avec faute sans résultat corrigées (petits mots facultatifs, comparaison sans séparateurs) ; pseudo nu « unica_culture » remplacé par le nom vérifié (sansPseudo) ; CSP ajoutée aux pages de redirection ; outils de test adaptés au nouvel accueil (recherche du haut, pages de redirection ignorées) ; faux positif « Nice vendredi » de tester-clients corrigé (le relevé tombait un mardi).",
+    "Loupe de l'en-tête : sur le nouvel accueil (#recherche absent), elle vise #recherche-hero ; outils tester-site, robustesse et scénarios adaptés (rubrique « Ce soir » et filtres de l'accueil)."
    ]
   },
   {

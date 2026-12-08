@@ -89,7 +89,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
     const n = await visibles(p);
     await p.locator('.liste .carte:not([hidden]) h3 a').first().click(); await p.waitForLoadState('load');
     await p.goBack(); await p.waitForLoadState('load'); await p.waitForTimeout(400);
-    ok(await p.locator('#recherche').inputValue() === 'techno' && await visibles(p) === n, 'arrière : la recherche est perdue au retour');
+    ok(await p.locator('#recherche, #recherche-hero').first().inputValue() === 'techno' && await visibles(p) === n, 'arrière : la recherche est perdue au retour');
     await c.close();
   });
 

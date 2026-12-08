@@ -1335,7 +1335,8 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   completerRangees(); completerAutres(); new MutationObserver(() => { clearTimeout(completerAutres.t); completerAutres.t = setTimeout(completerAutres, 60); }).observe(document.querySelector('main') || document.body, { subtree: true, attributes: true, attributeFilter: ['hidden', 'class'], childList: true });
   // pages sans filtres (festivals, fiche soirée, lieux…)
   majFlottant();
-  const allerRecherche = (doux) => { const c = document.getElementById('recherche'); if (!c || !agenda) return false; agenda.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto' }); setTimeout(() => c.focus({ preventScroll: true }), doux ? 350 : 80); return true; };
+  // 08/12/2026 : l'accueil n'a plus de champ dans l'agenda, la loupe mène au champ du haut (#recherche-hero).
+  const allerRecherche = (doux) => { const ici = document.getElementById('recherche'), c = ici || document.getElementById('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus({ preventScroll: true }), doux ? 350 : 80); return true; };
   if (location.hash === '#recherche') allerRecherche(false);
   document.querySelector('a.loupe[href="#recherche"]')?.addEventListener('click', (e) => { if (allerRecherche(true)) e.preventDefault(); });
   addEventListener('hashchange', () => { if (location.hash === '#recherche') allerRecherche(true); });
