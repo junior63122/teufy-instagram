@@ -937,6 +937,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Nombre total de partenaires annoncé : « plus de 200 » partout (décision du directeur du 08/12/2026, source de vérité),
   // lu dans config.site.partenaires. La vitrine de la page Partenaires compte, elle, les logos réellement affichés.
   { const m = String(T.partenaires || '').match(/\d+/); T.nbPartenaires = m ? m[0] : '200'; T.partenaires = `plus de ${T.nbPartenaires}`; }
+  VIGNETTE_TEXTE = config.site?.vignette_texte === true;
   GOOGLE = (config.site?.google_verification || '').trim(); BING = (config.site?.bing_verification || '').trim();
   // Domaine propre (ex. teufyparty.com) : fichier CNAME lu par GitHub Pages ; vide = adresse GitHub Pages.
   const domaine = (config.site?.domaine || '').trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
@@ -1574,7 +1575,24 @@ export function photoIllustration(s = {}) {
   }
   return `site/ambiance/${f}`;
 }
+// Carte typographique (panel critique du 08/12/2026) ou photo « Illustration » (demande du directeur, 08/12/2026) :
+// la carte typographique n'est utilisée qu'après sa validation (config.json site.vignette_texte: true).
+let VIGNETTE_TEXTE = false;
+const grandeVille = (rel) => { const f = path.join(ROOT, rel); if (!existsSync(f) || (tailleJpeg(f)?.[0] || 0) < 1100) return null; const w = webp(f, 1200); return w ? path.relative(ROOT, w) : null; };
+function vignetteIllustration(s, base = '') {
+  const n = parseInt(h(s.nom), 16), teintes = [[255, 90, 60], [255, 46, 110], [130, 80, 255], [40, 170, 255], [61, 255, 138], [255, 200, 60]];
+  const [a, b] = [teintes[n % 6], teintes[(Math.floor(n / 7) % 5 + 1 + n % 6) % 6]];
+  const ph = photoDuLieu(s) || PHOTOS_COMPTES.get(String(s.instagram || '').toLowerCase()) || '';
+  // Jamais de paysage de ville à la place d'une soirée (retour du directeur, 11/11/2026) : vignette Teufy aux couleurs
+  // de la soirée, avec le logo du lieu quand on le connaît.
+  // Belle photo du lieu (sa publication Instagram la plus aimée) quand la soirée n'a aucune affiche.
+  const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? { fichier: s.photoLieu } : null;
+  const amb = !pl ? photoIllustration(s) : '';
+  const pv = pl || (amb ? { fichier: amb, illustration: true } : null);
+  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))} 1200w` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? '<em class="illustration">Illustration</em>' : ''}` : ''}<small>${esc((s.genres || '').split(' · ').slice(0, 2).join(' · ') || 'Soirée')}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
+}
 function vignette(s, base = '', t = null, lang = 'fr') {
+  if (!VIGNETTE_TEXTE) return vignetteIllustration(s, base);
   // 08/12/2026 (panel critique, tous publics : « des images Illustration, on se demande ce qui est vrai ») : une soirée sans
   // affiche n'a plus de photo de banque d'images. Carte typographique sobre dans la DA (nuit et corail) : style, nom, date,
   // lieu. Seule vraie image gardée : la photo du lieu lui-même (sa publication Instagram), ou son logo en pastille.
@@ -3159,4 +3177,4 @@ function page404(t) {
 }
 
 // Fonctions de rendu exposées aux tests (tests/panel-fiches.test.mjs) : aucune construction, aucun accès réseau.
-export const pourTests = { pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete };
+export const pourTests = { vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete };

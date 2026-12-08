@@ -34,13 +34,20 @@ test('cartes : « Billets » et « Voir la soirée » ont un nom accessible avec
   assert.match(c, /aria-label="Voir la soirée : Hard Techno Night">/);
 });
 
-test('soirée sans affiche : carte typographique, jamais de photo « Illustration »', () => {
+test('soirée sans affiche : carte typographique, jamais de photo « Illustration » (quand le directeur l\'a validée)', () => {
+  P.vignetteTexte(true);
   const c = P.carte({ ...S, genres: 'Latino', techno: false }, { t, base: '', lang: 'fr' });
   assert.doesNotMatch(c, /Illustration|site\/ambiance\//);
   assert.match(c, /vignette-typo/);
   const v = P.vignette(S, '', t);
   assert.match(v, /Hard Techno Night/); assert.match(v, /Samedi 12 décembre/); assert.match(v, /Le Club · Nice/); assert.match(v, /TECHNO|Techno/);
   assert.match(v, /--a:rgb\(255,90,60\)/); // corail de la DA
+  P.vignetteTexte(false);
+});
+
+test('sans validation du directeur : la photo « Illustration » demandée le 08/12/2026 reste', () => {
+  P.vignetteTexte(false);
+  assert.doesNotMatch(P.vignette({ ...S, nom: 'Autre soirée' }, '', t), /vignette-typo/);
 });
 
 test('Bien sortir : numéros d\'urgence en tête, en liens d\'appel et SMS, hors des volets', () => {
