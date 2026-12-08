@@ -61,7 +61,9 @@ async function visiter(navigateur, c) {
     if (await ouvrir.count()) await act((f) => ouvrir.first().click({ force: f }));
     const sum = p.locator(`details.filtre[data-bloc="${bloc}"] > summary`).filter({ visible: true }).first();
     if (await sum.count()) { const ouvert = await sum.evaluate((s) => s.parentElement.open); if (!ouvert) await act((f) => sum.click({ force: f })); }
-    const bouton = p.locator(`[data-filtre="${bloc}"] [data-v="${v}"]`).filter({ visible: true }).first();
+    let bouton = p.locator(`[data-filtre="${bloc}"] [data-v="${v}"]`).filter({ visible: true }).first();
+    // 08/12/2026 : sur téléphone, les filtres moins courants sont derrière « Plus de filtres » (pastilles pour le jour et la ville).
+    if (!(await bouton.count())) { const plus = p.locator('.plus-filtres:visible'); if (await plus.count()) { await act((f) => plus.first().click({ force: f })); bouton = p.locator(`[data-filtre="${bloc}"] [data-v="${v}"]`).filter({ visible: true }).first(); } }
     if (!(await bouton.count())) { souci(`filtre « ${bloc} = ${v} » introuvable à l'écran`); return false; }
     await act((f) => bouton.click({ force: f }));
     const fermer = p.locator('.feuille-filtres .fermer:visible, .filtres-fermer:visible, [data-fermer-filtres]:visible');

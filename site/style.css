@@ -1934,9 +1934,10 @@ button.bouton{font-family:var(--texte)}
   .liste .grille{gap:10px}
   .liste .carte{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:stretch;border-radius:16px}
   .liste .carte .infos{min-width:0;padding:10px 12px 12px;gap:4px}
-  .liste .carte .affiche{aspect-ratio:auto!important;width:104px;max-height:none;height:100%;min-height:136px}
-  .liste .carte .affiche img.principale{position:absolute;inset:0;height:100%;width:100%;max-width:none!important;object-fit:cover}
-  .liste .carte .affiche .fond-flou,.liste .carte .affiche .date,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer,.liste .carte .actions .lien{display:none}
+  .liste .carte .affiche{aspect-ratio:4/5!important;width:104px;max-height:none;height:auto;min-height:0;align-self:start;margin:10px 0 10px 10px;border-radius:10px;background:var(--nuit)}
+  .liste .carte .affiche img.principale{position:absolute;inset:0;height:100%!important;width:100%;max-width:none!important;max-height:none!important;object-fit:contain}
+  .liste .carte .affiche .vignette{position:absolute;inset:0;min-height:0}
+  .liste .carte .affiche .fond-flou,.liste .carte .affiche .date,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer,.liste .carte .actions .bouton-infos{display:none}
   .liste .carte .vignette small,.liste .carte .vignette b,.liste .carte .vignette .v-lieu{display:none}
   .liste .carte .vignette .illustration{font-size:8.5px;right:4px;bottom:4px;padding:1px 5px}
   .liste .carte .coeur{top:6px;right:6px;left:auto;width:36px;height:36px}
@@ -1947,6 +1948,13 @@ button.bouton{font-family:var(--texte)}
   .liste .carte .meta .ou{flex-basis:100%;width:fit-content;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .liste .carte .actions{margin-top:4px}
   .liste .carte .actions .bouton{padding:7px 16px;font-size:14px;min-height:36px}
+  .liste .carte .actions .bouton:not(.bouton-infos)~.lien{display:none}
+  .liste .carte .actions .bouton-infos~.lien{display:inline-flex;align-items:center;min-height:36px;padding:7px 16px;border-radius:999px;background:var(--nuit);color:var(--creme);text-decoration:none;font-weight:800;font-size:14px}
+  .haut{display:none!important}
+  .agenda .filtres{padding-bottom:4px}
+  .pas-ce-soir{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#ffffff10;font-weight:700;font-size:15px}
   .menu-complet .menu-groupe div{gap:4px}
   .barre .loupe{display:none}
 }
+/* La date du titre de section suffit : pas d'étiquette de date répétée sur chaque carte de la liste (critiques du 08/12/2026). */
+.liste .carte .affiche .date{display:none}
