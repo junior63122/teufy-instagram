@@ -1993,10 +1993,11 @@ html[data-saison=noel] .bandeau-saison{background:#7d1426;color:#fff;font-size:1
    (Shotgun, Dice) : un en-tête fin avec « Ce soir », recherche, favoris et menu ; plus rien de fixé en bas. */
 .seul-mobile{display:none}
 @media(max-width:759px){
-  .onglets{display:none!important}
-  body{padding-bottom:env(safe-area-inset-bottom)!important}
-  .barre{padding:8px 12px}
-  .barre .langues,.barre .ig,.barre .nav-haut{display:none}
+  /* Seulement quand la page a le nouvel en-tête (pages reconstruites par le robot) : sinon la barre d'onglets reste. */
+  html:has(.tete-btn) .onglets{display:none!important}
+  html:has(.tete-btn) body{padding-bottom:env(safe-area-inset-bottom)!important}
+  .barre:has(.tete-btn){padding:8px 12px}
+  .barre:has(.tete-btn) .langues,.barre:has(.tete-btn) .ig,.barre .nav-haut{display:none}
   .barre-droite{gap:2px}
   .seul-mobile{display:inline-flex}
   .tete-btn{position:relative;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;color:var(--creme)}
@@ -2005,6 +2006,6 @@ html[data-saison=noel] .bandeau-saison{background:#7d1426;color:#fff;font-size:1
   .tete-soir{align-items:center;gap:7px;height:34px;padding:0 13px;margin-inline-end:4px;border-radius:999px;border:1.5px solid #ffffff2e;font-weight:800;font-size:13.5px;text-decoration:none;color:var(--creme)}
   .tete-soir .point{width:7px;height:7px;border-radius:50%;background:var(--corail);box-shadow:0 0 0 3px #ff6b4a33}
   .tete-soir[aria-current]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
-  .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
-  .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}
+  html:has(.tete-btn) .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
+  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}
 }
