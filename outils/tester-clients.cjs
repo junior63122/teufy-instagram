@@ -233,12 +233,17 @@ async function visiter(navigateur, c) {
 
 (async () => {
   fs.mkdirSync(SORTIE, { recursive: true });
-  const nav = await pw.chromium.launch();
+  // 08/12/2026 : 10 000 clients en parallèle avec d'autres tests, le navigateur a fini par tomber (2 550/10 000) et tout
+  // le passage était perdu. Navigateur relancé s'il tombe, client rejoué une fois.
+  let nav = await pw.chromium.launch(), relance = null;
+  const navigateur = async () => { if (nav.isConnected()) return nav; relance ||= pw.chromium.launch().then((b) => { nav = b; relance = null; return b; }); return relance; };
   const clients = Array.from({ length: N }, (_, i) => client(i));
   const res = [];
   let i = 0;
-  await Promise.all(Array.from({ length: PARALLELE }, async () => { while (i < clients.length) { const c = clients[i++]; res.push(await visiter(nav, c)); if (res.length % 50 === 0) process.stdout.write(`${res.length}/${N} `); } }));
-  await nav.close();
+  await Promise.all(Array.from({ length: PARALLELE }, async () => { while (i < clients.length) { const c = clients[i++];
+    let r; for (let essai = 0; essai < 2 && !r; essai++) { try { r = await visiter(await navigateur(), c); } catch (e) { if (essai) r = { ...c, ok: false, actions: 0, ms: 0, soucis: [`le test n'a pas pu tourner : ${String(e.message || e).slice(0, 60)}`] }; } }
+    res.push(r); if (res.length % 50 === 0) process.stdout.write(`${res.length}/${N} `); } }));
+  await nav.close().catch(() => {});
   res.sort((a, b) => a.n - b.n);
   const parSouci = {};
   for (const r of res) for (const s of r.soucis) { const k = s.replace(/\d+(ms| ms|px|\/\d+)?/g, 'N').replace(/« [^»]* »/g, '«…»').slice(0, 110); (parSouci[k] ||= { nb: 0, exemples: [] }).nb++; if (parSouci[k].exemples.length < 3) parSouci[k].exemples.push(`#${r.n} ${r.appareil}/${r.langue}/${r.intention} : ${s}`); }
