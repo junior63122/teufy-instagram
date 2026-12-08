@@ -28,3 +28,18 @@ test('veille : hashtags et formats des comptes suivis', async () => {
   if (existsSync(AUTO)) unlinkSync(AUTO);
   if (avant) writeFileSync(AUTO, avant);
 });
+
+// 08/12/2026 : un compte illisible (« Invalid user id ») n'est plus retenté avant 14 jours (il usait le quota chaque matin).
+test('veille des comptes : un compte en erreur est mis de côté 14 jours', async () => {
+  const avant = existsSync(AUTO) ? readFileSync(AUTO) : null;
+  const now = new Date('2026-12-08T12:00:00Z');
+  writeFileSync(AUTO, JSON.stringify({ maj: '2026-12-01T00:00:00Z', comptes: { lebonbon: { erreur: 'Invalid user id', erreur_le: '2026-12-05T00:00:00Z' } }, detail: {} }));
+  const lus = [];
+  const api = { businessDiscovery: async (h) => { lus.push(h); throw new Error('Invalid user id'); } };
+  await analyserComptes({ ig: {}, api, now, force: true });
+  assert.ok(!lus.includes('lebonbon'), 'en pause depuis 3 jours');
+  assert.ok(lus.length > 0, 'les autres comptes sont lus');
+  const t = JSON.parse(readFileSync(AUTO, 'utf8'));
+  assert.ok(t.comptes[lus[0]].erreur_le, 'date de l\'erreur gardée');
+  if (avant) writeFileSync(AUTO, avant); else unlinkSync(AUTO);
+});

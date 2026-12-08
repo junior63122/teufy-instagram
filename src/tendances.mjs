@@ -38,7 +38,11 @@ export async function analyserComptes({ ig, api, now = new Date(), force = false
   // 20/11/2026 : le quota Instagram n'autorise qu'une partie des comptes par passage (src/instagram.mjs). Les comptes sont
   // relus à tour de rôle (le plus ancien d'abord) et le détail de leurs posts est gardé 10 jours entre deux lectures.
   const detail = prev.detail || {};
-  const ordre = comptesSuivis().sort((a, b) => Date.parse(detail[a]?.maj || 0) - Date.parse(detail[b]?.maj || 0));
+  // 08/12/2026 (revue de croissance) : 16 comptes répondent « Invalid user id » (comptes personnels ou à âge restreint, illisibles
+  // par l'API). Sans date de lecture, ils passaient en premier chaque jour et usaient le quota avant les comptes lisibles : un
+  // compte en erreur n'est plus retenté avant 14 jours.
+  const enPause = (h) => prev.comptes?.[h]?.erreur && now - Date.parse(prev.comptes[h].erreur_le || 0) < 14 * 864e5;
+  const ordre = comptesSuivis().filter((h) => !enPause(h)).sort((a, b) => Date.parse(detail[a]?.maj || 0) - Date.parse(detail[b]?.maj || 0));
   const comptes = { ...(prev.comptes || {}) };
   for (const handle of ordre) {
     try {
@@ -49,7 +53,7 @@ export async function analyserComptes({ ig, api, now = new Date(), force = false
       comptes[handle] = { abonnes: bd.followers_count, posts: detail[handle].posts.length };
     } catch (err) {
       if (/quota Instagram|request limit/i.test(err.message)) break; // la suite au prochain passage
-      comptes[handle] = { erreur: String(err.message || err).slice(0, 160) };
+      comptes[handle] = { erreur: String(err.message || err).slice(0, 160), erreur_le: now.toISOString() };
     }
   }
   for (const h of Object.keys(detail)) if (!comptesSuivis().includes(h) || now - Date.parse(detail[h].maj) > 10 * 864e5) delete detail[h];

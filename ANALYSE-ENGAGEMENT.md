@@ -1,5 +1,14 @@
 # Journal des revues de croissance
 
+## Revue du 08/12/2026, 11 h (mardi, tâche programmée)
+- Chiffres et décisions : voir la « Refonte du 08/12/2026 » juste en dessous (faite le même matin à la demande du directeur).
+- Concurrents : 16 comptes sur 31 sont illisibles par l'API (« Invalid user id » : comptes personnels ou à âge restreint,
+  dont Le Bonbon, Shotgun, Resident Advisor, Fever, Trax). Ils passaient en premier chaque matin et usaient le quota de lecture :
+  ils sont maintenant mis de côté 14 jours (`src/tendances.mjs`, test). Pas de remplaçant ajouté au hasard : un nom de compte
+  n'est ajouté que vérifié.
+- Prochaine revue (vendredi 11/12) : premier carrousel du Nouvel An en vraies photos (comptes touchés, partages), effet des jours
+  sans post sur la portée des autres, abonnés de la semaine.
+
 ## Refonte du 08/12/2026, réanalyse complète (directeur : « à toi de voir ce qui est le mieux, re analyse tout »)
 Données : apprentissage.json (106 publications mesurées, 2024-2026), historique.json, tendances-auto.json (comptes comparables, relevé
 du 07/12 ; 11 comptes illisibles par l'API : Le Bonbon, Shotgun, Nightly, sortiranice…).
