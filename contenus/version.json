@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.22.02",
+   "date": "2026-12-08",
+   "titre": "Nombre de partenaires",
+   "public": [
+    "La page À propos annonce désormais plus de 200 partenaires sur la Côte d'Azur."
+   ],
+   "notes": "Cohérence avec la source de vérité (décision du directeur du 08/12/2026) : nombre total de partenaires « plus de 200 » lu dans config.site.partenaires, au lieu du nombre de logos affichés arrondi (150+). La vitrine de la page Partenaires garde le compte réel des logos affichés."
+  },
+  {
    "numero": "1.22.01",
    "date": "2026-12-08",
    "titre": "Accueil simplifié et Noël",
