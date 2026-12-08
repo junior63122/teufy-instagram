@@ -8,7 +8,7 @@
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { filtrerAgenda, horsSoiree } from './filtre-agenda.mjs';
+import { filtrerAgenda, horsSoiree, prixConnus } from './filtre-agenda.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -122,7 +122,111 @@ export function pourJeunes(e) {
 /** 7. Texte abîmé par une source (24/11/2026, contrôle des données : « R&amp;amp;B », « The Boiler R*** ») : réparé avant affichage. */
 export function nettoyerTexte(t) {
   return String(t ?? '').replace(/&amp;(?=(amp|lt|gt|quot|#\d+);)/g, '&').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
-    .replace(/\*{2}([^*\n]{1,60})\*{2}/g, '$1').replace(/\s{2,}/g, ' ').trim();
+    .replace(/\*{2}([^*\n]{1,60})\*{2}/g, '$1')
+    // 08/12/2026 (panel tour 4) : « Mungo'S Hi Fi » (majuscule de titre après l'apostrophe) → « Mungo's Hi Fi » ; « MUNGO'S » reste.
+    .replace(/(\p{Ll})(['’])S\b/gu, '$1$2s')
+    // Pas d'emoji (règle du directeur) : « Opening at 11pm ❌ => Entrée 30€ » → « Opening at 11pm. Entrée 30€ ».
+    .replace(/\s*(?:[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]\uFE0F?\s*)+(?:=>|->|→)?\s*/gu, '. ').replace(/\s*(?:=>|→)\s*/g, ' : ')
+    .replace(/!{2,}/g, '.').replace(/\s+([.,])/g, '$1').replace(/([.!?])(?:\s*\.)+/g, '$1').replace(/^[.\s]+/, '')
+    .replace(/\s{2,}/g, ' ').trim();
+}
+
+/** Superlatifs recopiés des organisateurs (08/12/2026, panel tour 4 : « La plus grande soirée pour accueillir 2027 », « #1 Social
+ *  Club », « Réveillon XXL », « le mythique Zelli's ») : neutralisés, jamais remplacés par une autre promesse. */
+export function sansSuperlatif(t) {
+  const casse = (m, mot) => (m[0] === m[0].toUpperCase() ? mot[0].toUpperCase() + mot.slice(1) : mot);
+  return String(t ?? '')
+    .replace(/\b(la|le|les)\s+plus\s+grand(?:e|s|es)?\s+/gi, (m, art) => `${art} `)
+    .replace(/\b(?:the|our)\s+biggest\s+/gi, (m) => casse(m, 'the '))
+    .replace(/\s*\bXXL\b/g, '').replace(/\s*\bmythiques?\b/gi, '').replace(/(^|\s)#1\b(?![\d.,])\s*/g, '$1')
+    .replace(/\s{2,}/g, ' ').replace(/\s+([.,])/g, '$1').trim();
+}
+
+// --- Texte qui contredit la fiche (08/12/2026, panel tour 4, P0 : 7 fiches sur 86) ------------------------------------------
+// « Ben Carter au Dix-Huit » : en-tête jeudi 20 h 30, 18 € ; texte « ouvre ses portes à 22 h », « 15 € », « un vendredi soir ».
+// La donnée de la fiche (billetterie) fait foi : une phrase du texte qui cite un autre jour, une autre heure d'ouverture ou un
+// autre prix est retirée (jamais réécrite). Détails inventés par la recherche (« DJ Campus et des acts locaux ») : retirés aussi.
+const JOURS_RE = /\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)s?\b/g;
+const PLAGE_JOURS = /\bdu\s+(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b.{0,25}?\bau\s+(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b/;
+const DEBUT = /(?:ouvr\w*(?:\s+ses\s+portes)?|ouverture(?:\s+des\s+portes)?|portes?\s+ouvert\w*|debut(?:e|ent)?(?:\s+de\s+la\s+(?:soiree|fete|nuit))?|commence\w*|demarr\w*|\bdes|a\s+partir\s+de|rendez-vous|\brdv|opening(?:\s+at)?|starts?(?:\s+at)?|doors(?:\s+open)?(?:\s+at)?)\s*(?:a\s+|at\s+|de\s+)?(minuit|midnight|\d{1,2}\s*(?:h|:)\s*\d{0,2}(?!\s*(?:€|euro|eur\b|ans\b|%)))/g;
+const INVENTE = /\b(?:acts?|invit[ée]s|guests?|artistes|talents|djs|dj's)\s+locaux\b|\b(?:des|d')\s*(?:invit[ée]s|guests?)\s+surprises?\b/i;
+const QUALIFIE = /sur place|on site|\bdoor|pr[ée]ventes?|presale|early|formules?|d[iî]ners?|repas|restauration|menu|\bvip\b|\btables?\b|fast ?pass|plein tarif|tarif plein|tarif r[ée]duit|[ée]tudiant|groupe|paliers?|jusqu|ensuite|\bpuis\b|apr[eè]s|[àa] partir de|\bd[èe]s\b|\bou\b|\bor\b/i;
+const minutesParis = (t) => { const p = partsParis(t); const m = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', minute: '2-digit' }).format(new Date(t)); return (+p.hour % 24) * 60 + m; };
+const phrasesDe = (s) => String(s || '').split(/(?<=[.!?…])\s+/).map((x) => x.trim()).filter(Boolean);
+const prixDuTexte = (p) => {
+  const l = [];
+  for (const m of p.matchAll(/(\d+(?:[.,]\d{1,2})?)\s*[-‑–]\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|euros?\b|eur\b)/gi)) l.push(+m[1].replace(',', '.'), +m[2].replace(',', '.'));
+  for (const m of p.replace(/(\d+(?:[.,]\d{1,2})?)\s*[-‑–]\s*(?=\d)/g, ' ').matchAll(/(\d+(?:[.,]\d{1,2})?)\s*(?:€|euros?\b|eur\b)/gi)) l.push(+m[1].replace(',', '.'));
+  return [...new Set(l)];
+};
+
+/** Raison pour laquelle une phrase contredit la fiche (jour, heure d'ouverture, prix) ou invente un détail ; '' sinon. */
+export function phraseContredit(p, e, { joursOk, debut, connus, plage } = contexteFiche(e)) {
+  const n = sansAccent(p);
+  if (INVENTE.test(p)) return 'détail inventé';
+  if (!plage) {
+    for (const m of n.matchAll(JOURS_RE)) {
+      const avant = n.slice(Math.max(0, m.index - 12), m.index), apres = n.slice(m.index + m[0].length, m.index + m[0].length + 8);
+      if (/jusqu.{0,4}$/.test(avant) || /^\s+matin/.test(apres)) continue; // « jusqu'au samedi matin » : la fin, pas le jour
+      if (!joursOk.has(m[1])) return `jour : ${m[1]}`;
+    }
+    if (debut != null) for (const m of n.matchAll(DEBUT)) {
+      const h = /^(minuit|midnight)$/.test(m[1]) ? 0 : (() => { const x = m[1].match(/(\d{1,2})\s*(?:h|:)\s*(\d{0,2})/); return x && +x[1] <= 24 ? (+x[1] % 24) * 60 + (+x[2] || 0) : null; })();
+      if (h == null) continue;
+      const ecart = Math.min(Math.abs(h - debut), 1440 - Math.abs(h - debut));
+      if (ecart >= 30) return `heure : ${m[1]}`;
+    }
+  }
+  if (connus.length) {
+    const faux = prixDuTexte(p).filter((x) => !connus.some((c) => Math.abs(c - x) < 0.05));
+    // Un prix plus élevé que le « dès » ne le contredit que s'il est donné comme LE prix d'entrée (« L'entrée coûte 10 € » pour
+    // une soirée « dès 6 € ») ; « 20 € sur place », « formule dîner 120 € » restent vrais à côté d'un « dès 15 € ».
+    const min = Math.min(...connus);
+    if (faux.length && !(QUALIFIE.test(p) && faux.every((x) => x > min))) return `prix : ${faux.join(', ')} €`;
+  }
+  return '';
+}
+function contexteFiche(e) {
+  const t = Date.parse(e.start);
+  const joursOk = new Set();
+  for (const d of [e.start, ...(Array.isArray(e.autres_dates) ? e.autres_dates : [])]) { const x = Date.parse(d); if (x) for (const y of [x, x - 6 * 3600e3]) joursOk.add(JOURS[JOUR_EN[partsParis(y).weekday]]); }
+  const tous = prixConnus(e), payants = tous.filter((x) => x > 0);
+  // Une offre à 0 € à côté de prix payants est un prix mal lu (src/site.mjs offresPropres) : pas un prix connu.
+  const connus = payants.length ? [...new Set([...payants, ...(e.price === 0 ? [0] : [])])] : tous;
+  const plage = PLAGE_JOURS.test(sansAccent(`${e.description || ''} ${e.accroche || ''}`));
+  return { joursOk, debut: t && !e.heure_inconnue ? minutesParis(t) : null, connus, plage };
+}
+
+/** Prix de la source contredit par le texte de l'organisateur (« NEW YEAR FAST PASS HIGH CLUB » : 300 € sur Xceed, sans doute une
+ *  table, et « Entrée 30€ sur place / FAST PASS 40€ » dans le texte) : le prix douteux n'est pas affiché (jamais deviné). */
+export function prixContreditParTexte(e) {
+  if (!(e.price > 0)) return e;
+  const billets = phrasesDe(e.description).filter((p) => /entr[ée]e|billet|ticket|tarif|pr[ée]vente|\bpass\b|\bplaces?\b|\bprix\b|entrance/i.test(p)).flatMap(prixDuTexte).filter((x) => x > 0);
+  if (!billets.length) return e;
+  const max = Math.max(...billets);
+  if (max >= e.price / 2 || (e.offres || []).some((o) => o.prix > 0 && o.prix <= max)) return e;
+  return { ...e, price: null, offres: (e.offres || []).map((o) => (o.prix > 2 * max ? { ...o, prix: null } : o)), _prix_contredit: { source: e.price, texte: [...new Set(billets)] } };
+}
+
+/** Rubriques France et Occitanie (src/run.mjs), qui ne passent pas par nettoyerSoirees : mêmes contrôles des textes et des prix. */
+export function verifierFiche(e) {
+  const x = { ...e, name: sansSuperlatif(nettoyerTexte(e.name)), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
+  return texteFicheVerifie(prixContreditParTexte(x));
+}
+
+/** Retire du texte et de l'accroche les phrases qui contredisent la fiche ; un texte réduit à presque rien est retiré. */
+export function texteFicheVerifie(e) {
+  const ctx = contexteFiche(e), raisons = [];
+  const verifier = (s) => {
+    if (!s) return s;
+    const garde = phrasesDe(s).filter((p) => { const r = phraseContredit(p, e, ctx); if (r) raisons.push(r); return !r; }).join(' ');
+    return garde.length >= 40 ? garde : '';
+  };
+  // Texte d'une billetterie (celui de l'organisateur) : seul celui écrit par la recherche web (source « web ») est contrôlé ici ;
+  // l'accroche, toujours rédigée par la recherche, l'est toujours.
+  const description = !e.source || e.source === 'web' ? verifier(e.description) : e.description, accroche = verifier(e.accroche);
+  if (!raisons.length) return e;
+  return { ...e, ...(e.description != null ? { description } : {}), ...(e.accroche != null ? { accroche } : {}), _texte_contredit: raisons };
 }
 const MOIS_N = { janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12 };
 /** 8. Le titre annonce une date (« 26 novembre », « 26/11 ») qui n'est pas la nuit de la soirée (après corrigerNuit) : soirée écartée. */
@@ -152,7 +256,7 @@ export function prixDeGroupe(e) {
 
 export function nettoyerSoirees(events, { log = () => {} } = {}) {
   let n = 0;
-  const corriges = corrigerVilles(events.map((e) => ({ ...e, name: nettoyerTexte(e.name), description: nettoyerTexte(e.description), venue: nettoyerTexte(e.venue) })))
+  const corriges = corrigerVilles(events.map((e) => ({ ...e, name: sansSuperlatif(nettoyerTexte(e.name)), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
     .map((e) => { const x = corrigerRecurrence(corrigerNuit(e)); if (x !== e || e._ville_corrigee) n++; return x; });
   // 24/11/2026 (directeur : « il peut y avoir des événements en journée, ils peuvent intéresser les gens aussi, mais on doit très
   // bien différencier la nuit de la journée ») : les événements de journée restent, marqués « journee » ; le site les signale
@@ -164,7 +268,11 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const fusion0 = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe);
   // 08/12/2026 (panel) : texte d'une autre soirée, prix ou promesse faux, urgence, styles non confirmés, liens génériques ou
   // morts, doublons sans heure et annonces répétées (src/filtre-agenda.mjs).
-  const { soirees: fusion, ecartees } = filtrerAgenda(fusion0);
+  const { soirees: filtrees, ecartees } = filtrerAgenda(fusion0);
+  // 08/12/2026 (panel tour 4) : prix de la source contredit par le texte, puis phrases qui contredisent la fiche (jour, heure, prix).
+  const fusion = filtrees.map((e) => texteFicheVerifie(prixContreditParTexte(e)));
+  for (const e of fusion) if (e._prix_contredit) log(`  Contrôle : prix de « ${e.name} » retiré (${e._prix_contredit.source} € contredit par le texte : ${e._prix_contredit.texte.join(', ')} €).`);
+  for (const e of fusion) if (e._texte_contredit) log(`  Contrôle : phrase(s) de « ${e.name} » retirée(s) (${e._texte_contredit.join(' ; ')}).`);
   for (const x of ecartees.filter((x) => x.raison !== 'pas une soirée')) log(`  Contrôle : « ${x.name} » écartée (${x.raison}).`);
   for (const e of fusion) if (e._description_retiree) log(`  Contrôle : texte de « ${e.name} » retiré (${e._description_retiree}).`);
   log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion0.length} doublon(s) fusionné(s).`);

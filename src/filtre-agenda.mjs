@@ -302,9 +302,18 @@ export function stylesVerifies(e) {
   const txt = sansAccent(`${e.name || ''} ${desc} ${e.accroche || ''}`);
   // Sound system / dub (Mungo's Hi Fi, 08/12/2026) : une étiquette techno n'est gardée que si le titre dit techno.
   const soundSystem = /sound ?system|\bdub\b|\bhi.?fi\b|reggae|stepper/.test(sansAccent(`${e.name || ''} ${desc.split(/[.!?]/)[0]}`)) && !/techno|tekno/.test(sansAccent(e.name || ''));
-  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || !TECHNO_TXT.test(txt))) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
+  // Tour 4 (08/12/2026) : Mungo's Hi Fi toujours affiché « Techno · House » ; une soirée sound system / dub n'est ni techno ni house
+  // (sauf si son titre le dit), et les phrases du texte qui la disent techno (écrites par la recherche web) sont retirées.
+  const houseTitre = /house/.test(sansAccent(e.name || ''));
+  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || !TECHNO_TXT.test(txt))) || (soundSystem && /house/.test(n) && !houseTitre) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
   const retires = tags.filter(retirer);
-  return retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
+  let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
+  if (soundSystem) {
+    const sans = (s) => phrases(s).filter((p) => !/techno|tekno/.test(sansAccent(p))).join(' ');
+    const d = sans(x.description), a = sans(x.accroche);
+    if (d !== (x.description || '') || a !== (x.accroche || '')) x = { ...x, ...(x.description != null ? { description: d } : {}), ...(x.accroche != null ? { accroche: a } : {}) };
+  }
+  return x;
 }
 
 // --- Liens --------------------------------------------------------------------------------------------------------------

@@ -450,15 +450,20 @@
   "lu": true,
   "nom": "Magnolia Café",
   "fiche": {
-   "categorie": "restaurant",
-   "ville": "Toulouse",
-   "adresse": "",
-   "instagram": "",
-   "site": "",
-   "description": "Magnolia Café est un restaurant enregistré à Toulouse, France.",
-   "date": true,
-   "date_raison": "Un restaurant convient généralement à un rendez‑vous à deux.",
-   "prix": ""
+   "inconnu": true,
+   "hors_zone": "Toulouse",
+   "raison": "Fiche web trouvée à Toulouse (hors de la Côte d'Azur, du Var et de Monaco) : jamais listée dans les Restos (panel tour 4, 08/12/2026). Lieu réel du partenaire à confirmer.",
+   "fiche_ecartee": {
+    "categorie": "restaurant",
+    "ville": "Toulouse",
+    "adresse": "",
+    "instagram": "",
+    "site": "",
+    "description": "Magnolia Café est un restaurant enregistré à Toulouse, France.",
+    "date": true,
+    "date_raison": "Un restaurant convient généralement à un rendez‑vous à deux.",
+    "prix": ""
+   }
   }
  },
  "site/partenaires/040.png": {
