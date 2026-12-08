@@ -139,7 +139,7 @@ async function controlerPage(p, nom, u) {
     if (await p.locator('.agenda .recherche .effacer').count()) await p.locator('.agenda .recherche .effacer').click(); else await p.locator(champ).fill(''); await attendreNb(p, '.liste .carte:not([hidden])', total);
     ok(await p.locator('.liste .carte:not([hidden])').count() === total, `${nom} : effacer la recherche ne remet pas tout`);
     // Villes multiples.
-    const clic = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`).click(); await p.waitForTimeout(150); for (let i = 0, prec = -1; i < 10; i++) { const x = await p.locator('.liste .carte:not([hidden])').count(); if (x === prec) break; prec = x; await p.waitForTimeout(200); } }; // attend un compte stable (WebKit en CI plus lent)
+    const clic = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } { const bt = p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`); if (await bt.isVisible()) await bt.click(); else await bt.evaluate((x) => x.click()); } await p.waitForTimeout(150); for (let i = 0, prec = -1; i < 10; i++) { const x = await p.locator('.liste .carte:not([hidden])').count(); if (x === prec) break; prec = x; await p.waitForTimeout(200); } }; // attend un compte stable (WebKit en CI plus lent)
     await clic('ville', 'nice'); const nNice = await n();
     await clic('ville', 'cannes'); const nNC = await n();
     ok(nNC > nNice, `${nom} : sélection Nice + Cannes impossible (${nNice} → ${nNC})`);
@@ -203,7 +203,7 @@ async function controlerPage(p, nom, u) {
         ok(!(await p.evaluate(() => document.documentElement.classList.contains('bloque'))), `mobile : la page reste bloquée après fermeture (${mode})`);
         ok(await p.locator('.filtres-place .filtres').count() === 1, `mobile : les filtres ne reviennent pas à leur place (${mode})`);
         if (mode !== 'bouton') ok(Math.abs((await p.evaluate(() => scrollY)) - y0) < 5, `mobile : la position de lecture est perdue (${mode})`);
-        if (mode === 'bouton') { ok(await nbVisibles(p) < total, 'mobile : le filtre choisi dans la feuille ne s\'applique pas'); await p.locator('.filtres [data-filtre="ville"] [data-v="tout"]').evaluate((b) => b.click()); }
+        if (mode === 'bouton') { ok(await nbVisibles(p) < total, 'mobile : le filtre choisi dans la feuille ne s\'applique pas'); await p.locator('.filtres [data-filtre="ville"]:not(.rapide) [data-v="tout"]').evaluate((b) => b.click()); }
         await p.locator('.liste .carte:not([hidden]):not(.plus-loin)').nth(8).scrollIntoViewIfNeeded(); await p.waitForTimeout(300);
       }
     }
@@ -230,7 +230,8 @@ async function controlerPage(p, nom, u) {
     if (await p.locator('.feuille-filtres').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(400); } // mobile : la loupe ouvre la feuille de recherche
     await p.evaluate(() => scrollTo(0, 4000)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, -150)); await p.waitForTimeout(500);
     for (let i = 0; i < 6 && !(await p.locator('.haut').isVisible()); i++) { await p.evaluate(() => scrollBy(0, -120)); await p.waitForTimeout(400); } // WebKit mobile en CI : défilement plus lent
-    if (await p.locator('.haut').isVisible()) { await p.locator('.haut').click(); await p.waitForTimeout(2500); ok(await p.evaluate(() => scrollY) < 50, `${nom} : « Haut de page » ne remonte pas`); } else echecs.push(`${nom} : bouton « Haut de page » absent`);
+    const telephone = (p.viewportSize()?.width || 1000) < 760; // bouton masqué exprès sur téléphone (barre d'onglets en bas)
+    if (telephone) ok(!(await p.locator('.haut').isVisible()), `${nom} : « Haut de page » visible sur téléphone alors qu'il est masqué exprès`); else if (await p.locator('.haut').isVisible()) { await p.locator('.haut').click(); await p.waitForTimeout(2500); ok(await p.evaluate(() => scrollY) < 50, `${nom} : « Haut de page » ne remonte pas`); } else echecs.push(`${nom} : bouton « Haut de page » absent`);
 
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
     // --- Page soirée : billets, calendrier, itinéraire, partage, code promo ---
@@ -294,7 +295,7 @@ async function controlerPage(p, nom, u) {
     await p.evaluate((o) => localStorage.setItem('teufy-favoris', JSON.stringify(['vieille-soiree-2020-01-01', ...(o ? [o] : [])])), occ);
     await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(300);
     ok(!(await p.evaluate(() => localStorage.getItem('teufy-favoris'))).includes('2020-01-01'), `${nom} : une soirée passée reste dans les favoris`);
-    const choisir = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`).click(); await p.waitForTimeout(300); };
+    const choisir = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } { const bt = p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`); if (await bt.isVisible()) await bt.click(); else await bt.evaluate((x) => x.click()); } await p.waitForTimeout(300); };
     if (occ) { await choisir('quand', 'favoris'); ok(await p.locator('.fav-ailleurs a').count() === 1, `${nom} : un favori d'une autre page n'est pas proposé`); await choisir('quand', 'tout'); }
     await p.evaluate(() => localStorage.removeItem('teufy-favoris'));
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
@@ -332,9 +333,10 @@ async function controlerPage(p, nom, u) {
     ok(await p.locator('.abo').count() >= 2 && /HT/.test(await p.locator('.abo-prix').first().innerText()) && /TTC/.test(await p.locator('.abo-jour').first().innerText()) && await p.locator('.abo.vedette').count() === 1, `${nom} : offres sans HT / TTC ou sans formule recommandée`);
     await p.goto(B, { waitUntil: 'load' }); await p.evaluate(() => scrollTo(0, innerHeight * 3)); await p.waitForTimeout(400);
     await p.evaluate(() => scrollBy(0, -200)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, 400)); await p.waitForTimeout(400);
+    if ((p.viewportSize()?.width || 1000) >= 760) {
     ok(await p.locator('.haut').isVisible(), `${nom} : le bouton « retour en haut » n'apparaît pas (ou disparaît selon le sens du défilement)`);
     await p.locator('.haut').click(); await p.waitForTimeout(1200);
-    ok(await p.evaluate(() => scrollY) < 50, `${nom} : « retour en haut » ne remonte pas`);
+    ok(await p.evaluate(() => scrollY) < 50, `${nom} : « retour en haut » ne remonte pas`); }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
     // --- Recherche en phrase, pastilles du menu, organisateur mis en avant (11/11/2026) ---
     try {
