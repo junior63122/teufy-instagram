@@ -1,4 +1,29 @@
 {
  "_note": "Soirées écartées automatiquement par le contrôle des données (outils/controle-donnees.mjs) : jamais affichées ni publiées tant que l'erreur n'est pas corrigée à la source. Retirer une ligne pour remettre la soirée.",
- "soirees": []
+ "soirees": [
+  {
+   "nom": "Fulu Miziki + Il Est Vilaine + Sarra Wild. Bazr Festival",
+   "nom_cle": "fulumizikiilestvilainesarrawildbazrfestival",
+   "nuit": "2026-12-12",
+   "page": "soiree/fulu-miziki-il-est-vilaine-sarra-wild-bazr-festival-2026-12-12/",
+   "raison": "mot « undefined » affiché (…<a class=\"puce\" href=\"../../../ar/…)",
+   "le": "2026-12-08T20:32:30.023Z"
+  },
+  {
+   "nom": "Marta + Baby Berserk + Dab Rozer. Bazr Festival",
+   "nom_cle": "martababyberserkdabrozerbazrfestival",
+   "nuit": "2026-12-11",
+   "page": "soiree/marta-baby-berserk-dab-rozer-bazr-festival-2026-12-11/",
+   "raison": "mot « undefined » affiché (…<a class=\"puce\" href=\"../../../ar/…)",
+   "le": "2026-12-08T20:32:30.024Z"
+  },
+  {
+   "nom": "Rim'K",
+   "nom_cle": "rimk",
+   "nuit": "2026-12-18",
+   "page": "soiree/rim-k-2026-12-18/",
+   "raison": "mot « undefined » affiché (…<div class=\"rebours-blo…)",
+   "le": "2026-12-08T20:32:30.026Z"
+  }
+ ]
 }

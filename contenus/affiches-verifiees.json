@@ -10736,5 +10736,103 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|3b767a44c0c9": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-08T20:30:03.784Z",
+  "nom": "Riviera Bar Crawl Nice’s Social Club for Global Travelers & Party Lovers",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|eec527064ad3": {
+  "ok": false,
+  "le": "2026-12-08T20:30:07.749Z",
+  "nom": "Mungo’s Hi Fi",
+  "lu": {
+   "titre": "BÉBÉ À TOUT PRIX !",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|5252a04c8684": {
+  "ok": true,
+  "le": "2026-12-08T20:30:27.814Z",
+  "nom": "Shafro @Toulon #3 - Afro, Shatta, Bouyon",
+  "lu": {
+   "titre": "SHAFRO TOULON",
+   "dates": [
+    "2026-12-20"
+   ],
+   "artistes": [
+    "SHAFRO",
+    "SHATTA",
+    "BOUYON",
+    "BÔBAR"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "shafro",
+   "shatta",
+   "bouyon"
+  ]
+ },
+ "v2|e7f5a8f5e306": {
+  "ok": true,
+  "le": "2026-12-08T20:30:48.461Z",
+  "nom": "Marta + Baby Berserk + Dab Rozer. Bazr Festival",
+  "lu": {
+   "titre": "BAZR festival",
+   "dates": [
+    "2026-12-11"
+   ],
+   "artistes": [
+    "Marta",
+    "Baby Berserk",
+    "Dab Rozer",
+    "Cosmic Banana"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "bazr",
+   "festival",
+   "marta",
+   "baby",
+   "berserk"
+  ]
+ },
+ "v2|4d74e987c247": {
+  "ok": true,
+  "le": "2026-12-08T20:31:10.408Z",
+  "nom": "Fulu Miziki + Il Est Vilaine + Sarra Wild. Bazr Festival",
+  "lu": {
+   "titre": "BAZR festival",
+   "dates": [
+    "2026-12-12"
+   ],
+   "artistes": [
+    "Fulu Miziki",
+    "Il Est Vilaine",
+    "Sarra Wild",
+    "DJ Startup"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "bazr",
+   "festival",
+   "fulu",
+   "miziki",
+   "vilaine"
+  ]
  }
 }

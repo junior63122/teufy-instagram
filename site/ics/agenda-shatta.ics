@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:la-spicy-100-shatta-2026-12-10@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:LA SPICY — 100% SHATTA
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:honey-club-x-shafro-france-tour-2026-12-11@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:Honey Club X Shafro - France Tour
@@ -44,24 +44,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mungo-s-hi-fi-2026-12-12@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261212T210000Z
 DTEND:20261213T020000Z
-SUMMARY:Mungo’S Hi Fi
+SUMMARY:Mungo’s Hi Fi
 LOCATION:Le 109\, Nice
-DESCRIPTION:Red Echoes fait vibrer le club Le 109 avec une nuit electro
- ‑techno deep et dub‑influenced.\nFiche et billets : https://teufyparty
- .com/soiree/mungo-s-hi-fi-2026-12-12/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/mungo-s-hi-fi-
+ 2026-12-12/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/mungo-s-hi-fi-2026-12-12/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Mungo’S Hi Fi
+DESCRIPTION:Ce soir : Mungo’s Hi Fi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kompa-raboday-2026-12-12@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Kompa Raboday
@@ -77,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zona-de-perreo-frigo-16-nice-2026-12-19@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261219T190000Z
 DTEND:20261220T000000Z
 SUMMARY:Zona De Perreo • Frigo 16 Nice
@@ -94,10 +93,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shafro-toulon-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
-SUMMARY:Shafro @Toulon #3 - Afro\, Shatta \, Bouyon
+SUMMARY:Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
 LOCATION:Le Factory La Farlède\, La Farlède
 DESCRIPTION:Dernière teuf shatta et bouyon avant Noël avec le crew SHAFRO
   au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-toul
@@ -107,7 +106,7 @@ URL:https://teufyparty.com/soiree/shafro-toulon-3-afro-shatta-bouyon-2026-1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Shafro @Toulon #3 - Afro\, Shatta \, Bouyon
+DESCRIPTION:Ce soir : Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
 END:VALARM
 END:VEVENT
 END:VCALENDAR

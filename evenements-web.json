@@ -30,7 +30,8 @@
       "instagram": [
         "damnpeach__",
         "zedeu"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgsgN62iC7P/"
     },
     {
       "source": "web",
@@ -82,6 +83,9 @@
       "sources_sites": [
         "Instagram",
         "instagram.com"
+      ],
+      "offres_verifiees": [
+        "https://www.lantretechno.com/billetterie"
       ]
     },
     {
@@ -180,6 +184,9 @@
       "sources_sites": [
         "instagram",
         "highclub.fr"
+      ],
+      "offres_verifiees": [
+        "https://www.highclub.fr/agenda/soiree-etudiante/"
       ]
     },
     {
@@ -335,7 +342,11 @@
       ],
       "lien_verifie": "https://www.instagram.com/reel/DgXoZdgKq5F/",
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/event/antre-revoltek",
+        "https://shotgun.fr/lantre"
+      ]
     },
     {
       "source": "web",
@@ -377,7 +388,10 @@
         ""
       ],
       "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgYM00mxSB4/"
+      "lien_verifie": "https://www.instagram.com/reel/DgYM00mxSB4/",
+      "offres_verifiees": [
+        "https://shotgun.fr/lantre"
+      ]
     },
     {
       "source": "web",
@@ -850,7 +864,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://lantre.com/"
+      "lien_verifie": "https://lantre.com/",
+      "offres_verifiees": [
+        "https://teufyparty.com/actus"
+      ]
     },
     {
       "source": "web",
@@ -914,11 +931,6 @@
           "prix": 15
         },
         {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/agenda",
-          "prix": 18.5
-        },
-        {
           "plateforme": "infoconcert.com",
           "url": "https://www.infoconcert.com/artiste/mungos-hifi-46132/concerts.html",
           "prix": 23.5
@@ -941,7 +953,13 @@
       "via_veille": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B"
+      "lien_verifie": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B",
+      "offres_verifiees": [
+        "https://www.ticketmaster.fr/fr/manifestation/mungo-s-hi-fi-billet/idmanif/677086",
+        "https://provence-alpes-cotedazur.com/fiche/mungos-hi-fi-8016115/",
+        "https://shotgun.live/events/mungo-s-hifi-frigo-16",
+        "https://www.infoconcert.com/artiste/mungos-hifi-46132/concerts.html"
+      ]
     },
     {
       "source": "web",
@@ -987,6 +1005,9 @@
       "sources_sites": [
         "instagram.com",
         "Shotgun"
+      ],
+      "offres_verifiees": [
+        "https://shotgun.live/fr/cities/cote-d-azur/techno"
       ]
     },
     {
@@ -1337,7 +1358,10 @@
       "via_veille": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.infoconcert.com/artiste/pony-pony-run-run-41399/concerts.html"
+      "lien_verifie": "https://www.infoconcert.com/artiste/pony-pony-run-run-41399/concerts.html",
+      "offres_verifiees": [
+        "https://etudiants.nice.fr/evenement/pony-pony-run-run"
+      ]
     },
     {
       "source": "web",
@@ -1404,19 +1428,9 @@
           "prix": 15
         },
         {
-          "plateforme": "provence-alpes-cotedazur.com",
-          "url": "https://provence-alpes-cotedazur.com/fiche/brodinski-en-concert-a-nice-8016105/",
-          "prix": 15
-        },
-        {
           "plateforme": "shotgun.live",
           "url": "https://shotgun.live/events/mungo-s-hifi-frigo-16",
           "prix": 12.49
-        },
-        {
-          "plateforme": "le109.nice.fr",
-          "url": "https://le109.nice.fr/evenement/brodinski-11-12-2026",
-          "prix": 15
         },
         {
           "plateforme": "infoconcert.com",
@@ -1438,7 +1452,11 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "via_veille": true,
-      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085"
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085",
+      "offres_verifiees": [
+        "https://shotgun.live/events/mungo-s-hifi-frigo-16",
+        "https://www.infoconcert.com/artiste/brodinski-40919/concerts.html"
+      ]
     },
     {
       "source": "web",
@@ -1512,7 +1530,10 @@
         "instagram.com"
       ],
       "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgYOCWCxlCh/"
+      "lien_verifie": "https://www.instagram.com/reel/DgYOCWCxlCh/",
+      "offres_verifiees": [
+        "https://shotgun.fr/lantre"
+      ]
     },
     {
       "source": "web",
@@ -1567,7 +1588,12 @@
       "via_veille": true,
       "lien_verifie": "https://www.instagram.com/reel/DgYM-UqRDnK/",
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/didjok-house-tech-house-techno-2",
+        "https://teufyparty.com/en/soiree/didj-k-2026-12-19",
+        "https://shotgun.fr/lantre"
+      ]
     },
     {
       "source": "web",
@@ -1731,7 +1757,10 @@
       ],
       "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.co/boka-club/caribbean-royal-2027"
+      ]
     },
     {
       "source": "web",
@@ -1883,7 +1912,10 @@
       "via_veille": true,
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/roller-disco-gratuit-frigo-16"
+      "lien_verifie": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
+      "offres_verifiees": [
+        "https://www.panda-events.com/agenda/"
+      ]
     },
     {
       "source": "web",
@@ -2023,32 +2055,49 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "New Year Celebration with Cerrone",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "Monte Carlo Bay Resort & Hotel",
+      "source_site": "Shotgun",
+      "name": "Cerrone X Jimmy'Z MC - New Year's Eve",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Jimmy'z Monte-Carlo",
       "city": "Monaco",
       "address": "",
-      "url": "https://www.instagram.com/p/DgKIBCusUSL/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/928519419_18656119075032858_2803490088925152076_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SyJmuOhQju4Q7kNvwHtIy1U&_nc_oc=Adoj5gIujKtT6DXxpjASIbTVuOnw74b8wrLA-bliDavlXJUBJxYuximNBPMGApV2Sls&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=B7urmdStmPEbU0MiPE43KA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUrlYv4uB5iJS55kNutC6rricYI-B3wQe63uKj_S-InKw&oe=6B0F041B",
-      "price": null,
+      "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/DC56A1DB-CEA2-4D49-97CF-C06DB6306AAA_xd4wh9.jpg",
+      "price": 55,
       "tags": [
+        "House",
+        "Disco",
+        "Afro House",
+        "French Touch",
         "electro",
         "house"
       ],
-      "description": "Le 31 décembre, le Monte Carlo Bay Resort organise une soirée du Nouvel An avec le légendaire DJ Cerrone. La fête débute à 23 h et se poursuit jusqu’au petit matin, mêlant électro, house et un spectacle pyrotechnique. Les billets sont en vente via la billetterie officielle, avec plusieurs catégories de prix. Dress‑code chic, âge minimum 18 ans, accès réservé aux détenteurs de ticket. Une occasion unique de célébrer le passage à 2027 dans un cadre luxueux.",
-      "public_cible": 1,
-      "confiance": 0.93,
-      "buzz": 0.7,
-      "buzz_raison": "Artiste mondialement connu, événement de Nouvel An, forte interaction (159 likes).",
-      "accroche": "Cerrone en live pour accueillir 2027 au Monte Carlo Bay : électro et feu d’artifice garantis.",
+      "description": "Pour basculer en 2027, le Jimmy'z Monte-Carlo s'associe au collectif house TANTRÜM pour une nuit clubbing d'exception. En tête d'affiche, retrouve le pionnier mondial du disco et de la French Touch Cerrone pour un live DJ set exclusif jusqu'au petit matin. Prépare-toi à un mix percutant entre disco, house et afro house dans l'un des clubs les plus réputés du Rocher. Début de la soirée dès 22h00, préventes à partir de 55 euros sur Shotgun et tenue chic de rigueur.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Réveillon du Nouvel An 2027 avec Cerrone au Jimmy'z Monte-Carlo.",
+      "accroche": "Passe ton réveillon du Nouvel An au Jimmy'z avec la légende disco Cerrone et le crew TANTRÜM.",
       "instagram": [
-        "jimmyzmc"
+        "jimmyzmc",
+        "tantrum_music",
+        "cerroneofficial"
       ],
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+          "prix": 55
+        }
+      ],
+      "sources_sites": [
+        "Shotgun",
+        "shotgun.live",
+        "Instagram"
+      ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgKIBCusUSL/"
+      "lien_verifie": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve"
     },
     {
       "source": "web",
@@ -2162,7 +2211,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgIVeOPjeSW/"
+      "lien_verifie": "https://www.instagram.com/p/DgIVeOPjeSW/",
+      "offres_verifiees": [
+        "https://shotgun.live/en/events/modern-rave-2-yers-birthday-shlomo"
+      ]
     },
     {
       "source": "web",
@@ -2198,7 +2250,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgIVeOPjeSW/"
+      "lien_verifie": "https://www.instagram.com/p/DgIVeOPjeSW/",
+      "offres_verifiees": [
+        "https://shotgun.live/en/events/modern-rave-2-yers-birthday-shlomo"
+      ]
     },
     {
       "source": "web",
@@ -2291,7 +2346,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/switch-to-vido-odyze-b-2-b-nz-furious-tao"
+      "lien_verifie": "https://shotgun.live/events/switch-to-vido-odyze-b-2-b-nz-furious-tao",
+      "offres_verifiees": [
+        "https://shotgun.live/events/switch-to-vido-odyze-b2b-nzo-furious-tao"
+      ]
     },
     {
       "source": "web",
@@ -2515,16 +2573,6 @@
           "plateforme": "shotgun.live",
           "url": "https://shotgun.live/events/new-year-s-eve-bar-crawl-party-nice",
           "prix": 35
-        },
-        {
-          "plateforme": "eventbrite.fr",
-          "url": "https://www.eventbrite.fr/e/new-years-eve-bar-crawl-party-nice-tickets-1197332295",
-          "prix": 38.5
-        },
-        {
-          "plateforme": "allevents.in",
-          "url": "https://allevents.in/nice/new-years-eve-bar-crawl-party-nice/",
-          "prix": 39
         }
       ],
       "sources_sites": [
@@ -2589,7 +2637,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/le-mome-et-adame-billet/idmanif/676342"
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/le-mome-et-adame-billet/idmanif/676342",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/le-mome-adame"
+      ]
     },
     {
       "source": "web",
@@ -3006,50 +3057,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/wado-x-l-antre-2"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Cerrone X Jimmy'Z MC - New Year's Eve",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "Jimmy'z Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/DC56A1DB-CEA2-4D49-97CF-C06DB6306AAA_xd4wh9.jpg",
-      "price": 55,
-      "tags": [
-        "House",
-        "Disco",
-        "Afro House",
-        "French Touch"
-      ],
-      "description": "Pour basculer en 2027, le Jimmy'z Monte-Carlo s'associe au collectif house TANTRÜM pour une nuit clubbing d'exception. En tête d'affiche, retrouve le pionnier mondial du disco et de la French Touch Cerrone pour un live DJ set exclusif jusqu'au petit matin. Prépare-toi à un mix percutant entre disco, house et afro house dans l'un des clubs les plus réputés du Rocher. Début de la soirée dès 22h00, préventes à partir de 55 euros sur Shotgun et tenue chic de rigueur.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Réveillon du Nouvel An 2027 avec Cerrone au Jimmy'z Monte-Carlo.",
-      "accroche": "Passe ton réveillon du Nouvel An au Jimmy'z avec la légende disco Cerrone et le crew TANTRÜM.",
-      "instagram": [
-        "jimmyzmc",
-        "tantrum_music",
-        "cerroneofficial"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
-          "prix": 55
-        }
-      ],
-      "sources_sites": [
-        "Shotgun",
-        "shotgun.live"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve"
+      "lien_verifie": "https://shotgun.live/events/wado-x-l-antre-2",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/wado-x-l-antre-2"
+      ]
     },
     {
       "source": "web",
@@ -3193,7 +3204,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/ben-carter-nice"
+      "lien_verifie": "https://shotgun.live/events/ben-carter-nice",
+      "offres_verifiees": [
+        "https://shotgun.live/events/ben-carter"
+      ]
     },
     {
       "source": "web",
@@ -3230,7 +3244,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu"
+      "lien_verifie": "https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu",
+      "offres_verifiees": [
+        "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt"
+      ]
     },
     {
       "source": "web",
@@ -3613,7 +3630,10 @@
         "instagram.com",
         "Shotgun"
       ],
-      "lien_verifie": "https://www.instagram.com/reel/Dfz-kJDBQ-4/"
+      "lien_verifie": "https://www.instagram.com/reel/Dfz-kJDBQ-4/",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/cities/cote-d-azur"
+      ]
     },
     {
       "source": "web",
@@ -4251,38 +4271,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Nouvel An au Magnolia Café",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "7 rue Bonaparte, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgF3JP3o8Nk/",
-      "image": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/923948838_18400971427203902_6992547412365701511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NEV6Rsz-rrEQ7kNvwHYzBUP&_nc_oc=AdoA0UWBkllBve8DRGIKRMUDDS64ErSJ0CNUR-Cgworb2Z7B1y5t1S0JSzd48_Wa7Tc&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VfIyBnH-u-dgaqkZ0bFZ3Q&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQTLyyWv8aoBiG-tnu7g3fJ90cfP_LtxUcKXEzBQA-cEZg&oe=6B0BBDF2",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée du Nouvel An au Magnolia Café, Nice",
-      "instagram": [
-        "magnoliacafenice"
-      ],
-      "offres": [
-        {
-          "plateforme": "teufyparty.com",
-          "url": "https://teufyparty.com/en/soiree/reveillon-du-nouvel-an-2026-12-31",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/"
+      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/",
+      "offres_verifiees": [
+        "https://teufyparty.com/en/soiree/reveillon-du-nouvel-an-2026-12-31"
+      ]
     },
     {
       "source": "web",
@@ -4344,7 +4336,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgNnPcdiHyW/"
+      "lien_verifie": "https://www.instagram.com/p/DgNnPcdiHyW/",
+      "offres_verifiees": [
+        "https://www.lacocardise.com/agenda"
+      ]
     },
     {
       "source": "web",
@@ -5191,7 +5186,8 @@
       "accroche": "Soirée Ladies Night chaque mardi à partir de 20h",
       "instagram": [
         "bulldogpompeipub"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgrtQfuIKd_/"
     },
     {
       "source": "web",
@@ -5216,9 +5212,10 @@
       "instagram": [
         "charpagency",
         "alac.music"
-      ]
+      ],
+      "lien_verifie": "https://www.instagram.com/p/DgsHVB_DdWx/"
     }
   ],
-  "maj_instagram": "2026-12-08T19:18:49.691Z",
-  "echec_web": "2026-12-08T14:17:29.415Z"
+  "maj_instagram": "2026-12-08T20:24:13.719Z",
+  "echec_web": "2026-12-08T20:24:13.719Z"
 }

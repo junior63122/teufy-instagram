@@ -4,10 +4,10 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:shafro-toulon-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261208T192641Z
+DTSTAMP:20261208T203223Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
-SUMMARY:Shafro @Toulon #3 - Afro\, Shatta \, Bouyon
+SUMMARY:Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
 LOCATION:Le Factory La Farlède\, La Farlède
 DESCRIPTION:Dernière teuf shatta et bouyon avant Noël avec le crew SHAFRO
   au Factory.\nBillets : https://shotgun.live/fr/events/shafro-toulon-3-afr
@@ -16,12 +16,12 @@ URL:https://shotgun.live/fr/events/shafro-toulon-3-afro-shatta-bouyon
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Shafro @Toulon #3 - Afro\, Shatta \, Bouyon
+DESCRIPTION:Demain : Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Shafro @Toulon #3 - Afro\, Shatta \, Bouyon
+DESCRIPTION:Dans 2 h : Shafro @Toulon #3 - Afro\, Shatta\, Bouyon
 END:VALARM
 END:VEVENT
 END:VCALENDAR
