@@ -147,6 +147,6 @@ test('accessibilité : aucun texte sous 12 px, contour de focus du champ de rech
 
 test('Ce soir sur ordinateur : le bandeau de saison ne change plus de taille quand le script démarre (décalage 0,23)', () => {
   const base = css.match(/\.bandeau-saison\{[^}]*\}/)[0];
-  assert.match(base, /padding:7px 16px/); assert.match(base, /font-size:13px/);
+  assert.match(base, /padding:7px 16px/); assert.match(base, /font-size:(13px|0\.8125rem)/); // 08/12/2026 (panel tour 2) : tailles en rem (13 px)
   for (const m of css.matchAll(/html\[data-saison=[a-z-]+\][^{]*\.bandeau-saison[^{]*\{([^}]*)\}/g)) assert.doesNotMatch(m[1], /font-size|padding|line-height/, m[0]);
 });

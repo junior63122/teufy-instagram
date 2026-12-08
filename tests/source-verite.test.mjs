@@ -23,7 +23,7 @@ test('zone couverte : de Montpellier à Menton, plus « de Nice à Monaco » ni 
 test('chiffres : abonnés arrondis au millier inférieur, téléchargements masqués (non publiables)', () => {
   const nf = (n) => new Intl.NumberFormat('fr-FR', { notation: 'compact', maximumFractionDigits: 0 }).format(Math.floor(n / 1000) * 1000);
   assert.equal(nf(14393).replace(/\s/g, ' '), '14 k');
-  assert.match(lire('src/site.mjs'), /Math\.floor\(abonnes \/ 1000\) \* 1000/);
+  assert.match(lire('src/site.mjs'), /Math\.floor\((abonnes|n) \/ 1000\) \* 1000/); // abonnesCompact (panel tour 2)
   const cfg = JSON.parse(lire('config.json'));
   assert.equal(cfg.site.entreprise.telechargements, '', 'le nombre de téléchargements n\'est pas publiable (source de vérité)');
   assert.equal(cfg.site.email, 'teufy.app@gmail.com');
