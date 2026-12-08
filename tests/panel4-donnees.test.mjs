@@ -26,7 +26,7 @@ test('panel4 P0 : Urban Nation (6 €, 23 h) : « L\'entrée coûte 10 € », �
     description: "Le collectif Stann anime la soirée Urban Nation le 9 décembre au club IPN. DJ + MC, invités locaux, programme centré sur le rap français et le R&B. L’entrée coûte 10 €, la porte ouvre à minuit et la fête se prolonge jusqu’à 5 h. Ambiance urbaine, son puissant, dress‑code libre, parfait pour les jeunes fans de hip‑hop." };
   const x = verifierFiche(e);
   assert.doesNotMatch(x.description, /10 €|minuit|locaux/);
-  assert.match(x.description, /Le collectif Stann anime/);
+  assert.doesNotMatch(x.description, /collectif Stann/); // tour 5 : Stann est l'artiste du titre, « le collectif Stann » est inventé
   const c = verifierFiche({ source: 'web', name: 'Campus Sextius | Student Party 10.12', start: '2026-12-10T20:00:00.000Z', price: 5,
     description: 'Le 10 décembre, Campus Sextius organise une grande soirée étudiante mêlant pop, électro et hits du moment. DJ Campus et des acts locaux assurent une ambiance festive. Entrée 5 € (tarif étudiant).' });
   assert.doesNotMatch(c.description, /DJ Campus|acts locaux/);
@@ -52,7 +52,7 @@ test('panel4 P0 : High Club Nouvel An « dès 300 € » contredit par l\'organi
     || { source: 'xceed', name: 'NEW YEAR FAST PASS HIGH CLUB', start: '2026-12-31T22:00:00.000Z', venue: 'High Club', city: 'Nice', price: 300, url: 'https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036',
       description: 'La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online' };
   const x = verifierFiche(brut);
-  assert.equal(x.price, null);
+  assert.equal(x.price, 30); // tour 5 : le 300 € contredit part, puis le prix « sur place » écrit par l'organisateur (30 €) est affiché
   assert.deepEqual(x._prix_contredit, { source: 300, texte: [30, 40] });
   assert.doesNotMatch(x.description, /❌|!!|=>|\p{Extended_Pictographic}|plus grande|biggest/u);
   assert.match(x.description, /Entrée 30€ sur place/);
