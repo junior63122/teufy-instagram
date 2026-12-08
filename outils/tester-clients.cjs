@@ -110,7 +110,7 @@ async function visiter(navigateur, c) {
         if (c.intention === 'style-weekend') { await choisir('quand', 'weekend'); await choisir('style', c.style); }
         if (c.intention === 'gratuit') await choisir('prix', 'gratuit');
         if (c.intention === 'date-precise') {
-          const ouvrir = p.locator('.ouvrir-filtres:visible'); if (await ouvrir.count()) await act((f) => ouvrir.first().click({ force: f }));
+          const ouvrir = p.locator('.ouvrir-filtres:visible, .plus-filtres:visible'); if (await ouvrir.count()) await act((f) => ouvrir.first().click({ force: f }));
           const s = p.locator('details.filtre[data-bloc="quand"] > summary').filter({ visible: true }).first(); if (await s.count()) await act((f) => s.click({ force: f }));
           const jour = new Date(Date.now() + (1 + Math.floor(hasard() * 6)) * 864e5).toISOString().slice(0, 10);
           const inp = p.locator('.choix-date input[type=date]').filter({ visible: true }).first();
