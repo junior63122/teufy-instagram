@@ -739,13 +739,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-maj a{color:inherit}
 .mini-carte.sans-carte{height:auto;display:flex;align-items:center;justify-content:center;padding:22px;background:var(--nuit2)}
 .mini-carte.sans-carte::after{display:none}
-/* Transitions entre les pages (navigateurs récents) : fondu court ; rien si l'utilisateur réduit les mouvements */
-@view-transition{navigation:auto}
-::view-transition-old(root){animation:vt-sortie .18s ease both}
-::view-transition-new(root){animation:vt-entree .22s ease both}
-@keyframes vt-sortie{to{opacity:0}}
-@keyframes vt-entree{from{opacity:0}}
-@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 /* Accueil : les jours de l'agenda hors écran ne sont pas dessinés (moins de travail pour le téléphone) */
 .liste .jour{content-visibility:auto;contain-intrinsic-size:auto 1200px}
 
@@ -1070,15 +1063,57 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-pratique .lieu-infos{margin:0 8px 8px;border:0;background:transparent;padding:4px 6px}
 .lieu-pratique .lieu-maj{margin:0 14px 10px}
 .lieu-soirees a{overflow:hidden;text-overflow:ellipsis}
-/* Changements de page : en-tête fixe pendant la transition, affiche qui glisse de la carte à la fiche, barre de chargement. */
+/* === Fluidité (08/12/2026, directeur : « quand on appuie quelque part, qu'il y ait un suivi », « des changements de page
+   plus fluides, qu'on ressente bien la continuité ») ===
+   1. Changement de page : la page glisse légèrement (vers la gauche en avançant, vers la droite au retour, à l'inverse en
+      arabe) en fondu ; l'en-tête, le menu et la barre du bas restent en place ; l'affiche de la soirée touchée vole de sa
+      carte jusqu'à sa fiche (et revient au retour). Un seul élément porte le nom « affiche-soiree » à la fois (app.js le
+      pose au moment du départ), sinon le navigateur abandonne la transition.
+   2. Toucher : chaque bouton, pastille et carte s'enfonce tout de suite sous le doigt (app.js ajoute .appui dès le
+      contact, :active sert de repli) et revient en douceur (animation lancée par app.js au relâchement).
+   3. Chargement : fine barre corail en haut pendant qu'une page charge, terminée à l'arrivée (html.arrive).
+   Mouvements réduits : aucune transition de page, aucun enfoncement (léger changement d'opacité seulement). */
+@view-transition{navigation:auto}
+:root{--vt-dx:22px}
+html[dir=rtl],html.vt-retour{--vt-dx:-22px}
+html[dir=rtl].vt-retour{--vt-dx:22px}
+::view-transition-old(root){animation:vt-sortie .2s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:vt-entree .28s var(--doux) both}
+@keyframes vt-sortie{to{opacity:0;translate:calc(var(--vt-dx) * -.6) 0}}
+@keyframes vt-entree{from{opacity:0;translate:var(--vt-dx) 0}}
+@keyframes vt-fondu-sortie{to{opacity:0}}
+@keyframes vt-fondu-entree{from{opacity:0}}
 .barre{view-transition-name:barre}
-.fiche-affiche>img:not(.fond-flou){view-transition-name:affiche-soiree}
-::view-transition-group(affiche-soiree){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+@media(prefers-reduced-motion:no-preference){.fiche-affiche>img:not(.fond-flou),.fiche-affiche>.affiche-fiche{view-transition-name:affiche-soiree}}
+::view-transition-group(affiche-soiree){z-index:1;animation-duration:.36s;animation-timing-function:var(--doux)}
+::view-transition-old(affiche-soiree),::view-transition-new(affiche-soiree){height:100%;object-fit:cover;animation-duration:.36s}
+::view-transition-group(barre),::view-transition-group(nav),::view-transition-group(onglets){z-index:2}
 ::view-transition-old(barre),::view-transition-new(barre){animation:none}
-html.en-route::before{content:"";position:fixed;inset:0 auto auto 0;height:3px;width:100%;z-index:9999;background:linear-gradient(90deg,var(--corail),#ff9a5c);transform-origin:0 50%;animation:en-route 8s cubic-bezier(.1,.7,.2,1) .15s both;pointer-events:none}
-[dir=rtl] html.en-route::before,html[dir=rtl].en-route::before{transform-origin:100% 50%}
+/* Élément présent d'un seul côté (page sans affiche, sans menu…) : il suit le fondu de la page au lieu d'apparaître d'un coup. */
+::view-transition-old(affiche-soiree):only-child{animation:vt-sortie .2s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(affiche-soiree):only-child{animation:vt-entree .28s var(--doux) both}
+::view-transition-old(barre):only-child,::view-transition-old(nav):only-child,::view-transition-old(onglets):only-child{animation:vt-fondu-sortie .2s ease both}
+::view-transition-new(barre):only-child,::view-transition-new(nav):only-child,::view-transition-new(onglets):only-child{animation:vt-fondu-entree .28s ease both}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* Retour au toucher : pas de reflet gris du navigateur, pas d'attente du double toucher ; on enfonce, on relâche. */
+a,button,summary,label,select,[role=button]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:is(.bouton,.puce,.tete-btn,.tete-soir,.nav a,.onglets a,details.filtre>summary,.nav-groupe summary,.nav-villes summary,.ouvrir-filtres,.plus-filtres,.reinit-filtres,.fermer-filtres,.partager,.loupe,.haut,.pro-bouton,.menu-cherche,.menu-x,.effacer,.code):is(:active,.appui){scale:.96}
+:is(.carte-texte,.actu,.fiche-lieu,.vitrine-item,.spot-carte,.orga-carte,.hp-soiree,.carrousel,.av-bandeau-lieu,.bandeau-saison,.reel):is(:active,.appui),.carte.appui{scale:.985}
+.carte:has(>a.affiche:active,h3 a:active){scale:.985}
+a:not([class]):active,a:not([class]).appui{opacity:.65}
+/* Barre de chargement : n'apparaît qu'après 150 ms (rien pour une page déjà prête), finie à l'arrivée sur la page suivante. */
+html.en-route::before,html.arrive::before{content:"";position:fixed;inset:0 auto auto 0;height:3px;width:100%;z-index:9999;background:linear-gradient(90deg,var(--corail),#ff9a5c);transform-origin:0 50%;pointer-events:none}
+html[dir=rtl].en-route::before,html[dir=rtl].arrive::before{transform-origin:100% 50%}
+html.en-route::before{animation:en-route 8s cubic-bezier(.1,.7,.2,1) .15s both}
+html.arrive::before{animation:arrive .5s var(--doux) both}
 @keyframes en-route{from{transform:scaleX(0)}to{transform:scaleX(.92)}}
-@media(prefers-reduced-motion:reduce){html.en-route::before{animation:none;transform:scaleX(.6)}}
+@keyframes arrive{from{transform:scaleX(.7)}55%{transform:scaleX(1);opacity:1}to{transform:scaleX(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  html.en-route::before{animation:none;transform:scaleX(.6)}
+  html.arrive::before{animation:vt-fondu-sortie .3s ease both}
+  :is(.bouton,.puce,.tete-btn,.tete-soir,.nav a,.onglets a,details.filtre>summary,.nav-groupe summary,.nav-villes summary,.ouvrir-filtres,.plus-filtres,.reinit-filtres,.fermer-filtres,.partager,.loupe,.haut,.pro-bouton,.menu-cherche,.menu-x,.effacer,.code,.carte-texte,.actu,.fiche-lieu,.vitrine-item,.spot-carte,.orga-carte,.hp-soiree,.carrousel,.av-bandeau-lieu,.bandeau-saison,.reel):is(:active,.appui),.carte.appui{scale:none;opacity:.8}
+  .carte:has(>a.affiche:active,h3 a:active){scale:none;opacity:.8}
+}
 .fiches-tendance .lieu-soirees a:nth-child(n+2){display:none}
 /* Pages légales longues : sommaire cliquable */
 .sommaire-legal{margin:18px 0 26px;padding:16px 20px;border-radius:18px;background:#ffffff08;border:1px solid #ffffff14}

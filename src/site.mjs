@@ -1774,7 +1774,10 @@ export const titreCourt = ([nom, date, lieu]) => { const fin = ` · ${date} · T
 // Autres pages : titre raccourci en gardant la marque à la fin.
 export const titrePage = (x) => { x = String(x || '').replace(/…/g, '').replace(/\s+/g, ' ').trim(); if (x.length <= 90) return x; const m = x.match(/^(.*?)( · Teufy)$/); return m ? `${couperMot(m[1], 82)}${m[2]}` : couperMot(x, 90); };
 // Navigation instantanée (Chrome, Edge) : la page visée est préparée dès qu'on survole ou touche un lien interne.
-const SPECULATION = JSON.stringify({ prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*.(ics|mp4|jpg|png|webp|xml|json)' } }, { not: { selector_matches: '[target=_blank], [download]' } }] }, eagerness: 'moderate' }] });
+// Pages suivantes probables (08/12/2026, fluidité) : téléchargées au survol ou au toucher d'un lien du site (« moderate ») et
+// préparées en entier au moment du clic (« conservative ») : rapide sans gaspiller le forfait des téléphones.
+const LIENS_SPECULATION = { and: [{ href_matches: '/*' }, { not: { href_matches: '/*.(ics|mp4|jpg|png|webp|xml|json)' } }, { not: { selector_matches: '[target=_blank], [download], [rel~=nofollow]' } }] };
+const SPECULATION = JSON.stringify({ prefetch: [{ where: LIENS_SPECULATION, eagerness: 'moderate' }], prerender: [{ where: LIENS_SPECULATION, eagerness: 'conservative' }] });
 const HASH_SPECULATION = createHash('sha256').update(SPECULATION).digest('base64');
 // Navigation : une seule source pour le menu ordinateur (listes déroulantes), le menu plein écran du mobile et le pied
 // de page. Rubriques groupées par intention (Sortir, Villes, Lieux, Styles, Pros, Teufy) : on trouve en un geste.

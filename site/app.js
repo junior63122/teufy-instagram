@@ -267,6 +267,29 @@ const MOTS_LATINS = {
 const RE_LATINS = new RegExp(`(?<![\\u0600-\\u06ff])(?:${Object.keys(MOTS_LATINS).sort((a, b) => b.length - a.length).join('|')})(?![\\u0600-\\u06ff])`, 'g'); // un mot arabe entier seulement (« بار » pas dans « أخبار »)
 const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATINS[m]} `).replace(/\s+/g, ' ').trim();
 
+// --- Fluidité des changements de page (08/12/2026) : fonctions pures, testées par tests/fluidite.test.mjs -------------
+// Identifiant de la soirée d'une adresse de fiche (…/soiree/<id>/, dans toutes les langues), sinon null.
+function idSoiree(adresse) {
+  try { return (new URL(adresse, 'https://teufyparty.com/').pathname.match(/\/soiree\/([^/]+)\/?$/) || [])[1] || null; } catch { return null; }
+}
+// Retour en arrière (bouton « précédent » ou geste) : la page glisse dans l'autre sens. activation = navigation.activation.
+function estRetour(activation) {
+  const de = activation?.from?.index, vers = activation?.entry?.index;
+  return activation?.navigationType === 'traverse' && Number.isInteger(de) && Number.isInteger(vers) && vers < de;
+}
+// Barre de chargement finie à l'arrivée : seulement si elle a eu le temps d'apparaître (plus de 150 ms) et pour une
+// navigation récente partie d'un lien du site (pas un ancien onglet rouvert).
+function finirBarre(depart, maintenant) { const d = maintenant - depart; return Number.isFinite(d) && d > 150 && d < 15000; }
+// Élément qui s'enfonce sous le doigt : dans une carte de soirée, toute la carte (sauf le cœur et le bouton Billets,
+// qui réagissent seuls) ; ailleurs, le lien ou le bouton touché.
+const TOUCHABLES = 'a[href], button, summary, label, [role=button]';
+const CARTES_TOUCHABLES = '.carte, .carte-texte, .actu, .fiche-lieu, .vitrine-item, .spot-carte, .orga-carte, .hp-soiree';
+function cibleAppui(cible) {
+  const t = cible?.closest?.(TOUCHABLES); if (!t || t.disabled) return null;
+  if (t.matches('button, .bouton, label, summary')) return t;
+  return t.closest(CARTES_TOUCHABLES) || t;
+}
+
 (() => {
   const T = JSON.parse(document.getElementById('teufy-t')?.textContent || '{}');
   // Texte venu des données (nom de ville…) inséré en HTML : toujours échappé (revue de sécurité du 27/11/2026).
@@ -1781,7 +1804,11 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
   const racine = icone ? icone.href.replace(/site\/img\/[^/]+$/, '') : null;
   if (racine && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register(racine + 'sw.js', { scope: racine }).catch(() => {}));
   const vus = new Set();
+  // Les pages récentes demandent déjà au navigateur de précharger les liens survolés ou touchés (règles « speculationrules »
+  // de src/site.mjs) : le préchargement maison ne sert alors que de repli (Safari, Firefox).
+  const regles = HTMLScriptElement.supports?.('speculationrules') && document.querySelector('script[type=speculationrules]');
   const precharger = (e) => {
+    if (regles) return;
     const a = e.target.closest?.('a[href]');
     if (!a || a.target === '_blank' || a.origin !== location.origin || a.hash && a.pathname === location.pathname || vus.has(a.href) || /\.(ics|mp4|jpg|png|webp)$/.test(a.pathname)) return;
     if (navigator.connection?.saveData) return;
@@ -1800,22 +1827,82 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
     addEventListener('scroll', (e) => { if (e.target instanceof Element && e.target.matches(DEFILANTS)) bouge = true; }, { passive: true, capture: true });
     addEventListener('click', (e) => { const glisse = bouge; bouge = false; if (glisse && e.target.closest(DEFILANTS)) { e.preventDefault(); e.stopPropagation(); } }, { capture: true });
   }
-  // Changement de page fluide : l'affiche d'une soirée « glisse » de la carte vers sa fiche (et retour),
-  // une fine barre indique le chargement si la page met du temps ; l'en-tête reste en place (style.css).
+  // Changement de page fluide (08/12/2026, directeur : « qu'on voie que c'est lié, pas juste une page statique ») :
+  // la page glisse en fondu (style.css), l'en-tête reste en place, l'affiche de la soirée touchée vole de sa carte à sa
+  // fiche et revient au retour, une fine barre corail montre que la page suivante charge. Le nom « affiche-soiree » est
+  // posé ici au dernier moment, sur un seul élément de la page (deux éléments du même nom annulent la transition) ;
+  // les pages déjà en ligne (sans le nom dans leur style) en profitent aussi. Navigateurs sans transitions : rien ne change.
+  const html = document.documentElement, NOM = 'affiche-soiree';
+  const reduit = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const visuelCarte = (c) => c?.querySelector('.affiche img.principale, .affiche .vignette') || null;
+  const visuelFiche = () => document.querySelector('.fiche-affiche > img:not(.fond-flou), .fiche-affiche > .affiche-fiche');
+  const aLEcran = (el) => { const r = el?.getBoundingClientRect(); return !!r && r.height > 0 && r.bottom > 0 && r.top < innerHeight; };
+  const nommes = new Set();
+  const effacer = () => { nommes.forEach((el) => { el.style.viewTransitionName = ''; }); nommes.clear(); };
+  const nommer = (el, nom) => { el.style.viewTransitionName = nom; nommes.add(el); };
+  // el : l'affiche à faire voler (ou null : aucune). L'affiche de la fiche ouverte est neutralisée si ce n'est pas elle.
+  const lier = (el) => {
+    effacer(); const f = visuelFiche();
+    if (!el || reduit() || !aLEcran(el)) { if (f) nommer(f, 'none'); return; }
+    if (f && f !== el) nommer(f, 'none');
+    nommer(el, NOM);
+  };
+  const carteDe = (id) => [...document.querySelectorAll(`.carte[data-id="${CSS.escape(id)}"]`)].map(visuelCarte).find(aLEcran) || null;
+  let dernierLien = null;
+  // Affiche de départ pour aller vers « cible » : la carte touchée, sinon une carte visible de la même soirée ; depuis une
+  // fiche vers une page sans cette soirée, l'affiche de la fiche (elle revient vers sa carte au retour).
+  const depart = (cible) => {
+    const id = idSoiree(cible);
+    if (!id) return visuelFiche();
+    const c = dernierLien && idSoiree(dernierLien.href) === id ? dernierLien.closest('.carte') : null;
+    return (c && aLEcran(visuelCarte(c)) && visuelCarte(c)) || carteDe(id);
+  };
   const lienInterne = (e, a) => a && !e.defaultPrevented && e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && a.target !== '_blank' && !a.hasAttribute('download') && a.origin === location.origin && !(a.hash && a.pathname === location.pathname) && !/\.(ics|mp4|jpg|png|webp)$/.test(a.pathname);
   addEventListener('click', (e) => {
     const a = e.target.closest?.('a[href]'); if (!lienInterne(e, a)) return;
-    document.documentElement.classList.add('en-route'); clearTimeout(lienInterne.t); lienInterne.t = setTimeout(() => document.documentElement.classList.remove('en-route'), 10000);
-    const img = /\/soiree\/[^/]+\/$/.test(a.pathname) && a.closest('.carte')?.querySelector('.affiche img.principale');
-    if (img) { document.querySelectorAll('.fiche-affiche > img').forEach((x) => { x.style.viewTransitionName = 'none'; }); img.style.viewTransitionName = 'affiche-soiree'; }
+    dernierLien = a;
+    html.classList.remove('arrive'); html.classList.add('en-route'); clearTimeout(lienInterne.t); lienInterne.t = setTimeout(() => html.classList.remove('en-route'), 10000);
+    try { sessionStorage.setItem('teufy-depart', String(Date.now())); } catch { /* stockage bloqué : pas de fin de barre */ }
+    if (!('onpageswap' in window)) lier(depart(a.href)); // navigateurs sans « pageswap » (Safari) : on décide au clic
   });
-  addEventListener('pageshow', () => document.documentElement.classList.remove('en-route'));
+  // Juste avant la photo de la page de départ : on sait où l'on va (lien, bouton précédent, geste de retour).
+  addEventListener('pageswap', (e) => { if (e.viewTransition) lier(depart(e.activation?.entry?.url || dernierLien?.href || '')); });
+  // Page gardée en mémoire (retour) : on enlève les noms et la barre restés du départ.
+  addEventListener('pageshow', (e) => { html.classList.remove('en-route'); if (e.persisted) effacer(); });
   addEventListener('pagereveal', (e) => {
-    const de = window.navigation?.activation?.from?.url || ''; const id = (de.match(/\/soiree\/([^/]+)\/$/) || [])[1];
-    if (!e.viewTransition || !id || document.querySelector('.fiche-affiche')) return;
-    const img = [...document.querySelectorAll(`.carte[data-id="${CSS.escape(id)}"] .affiche img.principale`)].find((x) => x.getBoundingClientRect().height);
-    if (img) { img.style.viewTransitionName = 'affiche-soiree'; e.viewTransition.finished.finally(() => { img.style.viewTransitionName = ''; }); }
+    html.classList.remove('vt-retour');
+    const vt = e.viewTransition; if (!vt) return;
+    const act = window.navigation?.activation;
+    if (estRetour(act)) html.classList.add('vt-retour');
+    const id = idSoiree(act?.from?.url || '');
+    if (visuelFiche()) lier(visuelFiche()); // fiche d'arrivée : son affiche reçoit celle de la carte
+    else if (id) lier(carteDe(id)); // retour d'une fiche : l'affiche revient se poser sur sa carte
+    vt.finished.finally(() => { effacer(); html.classList.remove('vt-retour'); });
   });
+  // Fin de la barre de chargement sur la page d'arrivée (la page préchargée attend d'être vraiment affichée).
+  const arrivee = () => { try {
+    const t = Number(sessionStorage.getItem('teufy-depart')); sessionStorage.removeItem('teufy-depart');
+    if (finirBarre(t, Date.now())) { html.classList.add('arrive'); setTimeout(() => html.classList.remove('arrive'), 700); }
+  } catch { /* stockage bloqué */ } };
+  if (document.prerendering) document.addEventListener('prerenderingchange', arrivee, { once: true }); else arrivee();
+  // Retour au toucher : l'élément s'enfonce dès le contact (sans attendre la fin du geste) et revient en douceur.
+  // Au doigt, 50 ms d'attente : un simple défilement de la page n'enfonce rien.
+  { let appuye = null, minuterie = 0;
+    const relacher = () => {
+      clearTimeout(minuterie); const el = appuye; appuye = null; if (!el?.classList.contains('appui')) return;
+      const s = getComputedStyle(el).scale; el.classList.remove('appui');
+      if (s && s !== 'none' && s !== '1' && !reduit() && el.animate) el.animate({ scale: [s, '1'] }, { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    };
+    addEventListener('pointerdown', (e) => {
+      relacher(); if (!e.isPrimary || e.button > 0) return;
+      const el = cibleAppui(e.target); if (!el) return;
+      appuye = el;
+      if (e.pointerType === 'mouse') el.classList.add('appui'); else minuterie = setTimeout(() => appuye === el && el.classList.add('appui'), 50);
+    }, { passive: true, capture: true });
+    for (const t of ['pointerup', 'pointercancel', 'dragstart', 'contextmenu']) addEventListener(t, relacher, { passive: true, capture: true });
+    addEventListener('scroll', () => appuye && relacher(), { passive: true, capture: true });
+    addEventListener('pagehide', relacher);
+  }
   addEventListener('focusin', precharger);
 })();
 
@@ -1841,7 +1928,9 @@ document.querySelectorAll('.abonnement').forEach((a) => {
     u.searchParams.set('rnd', Math.random().toString(36).slice(2));
     new Image().src = u.href;
   };
-  envoi(location.pathname, document.title);
+  // Page préparée en avance par le navigateur (préchargement) : comptée seulement si elle est vraiment ouverte.
+  const vue = () => envoi(location.pathname, document.title);
+  if (document.prerendering) document.addEventListener('prerenderingchange', vue, { once: true }); else vue();
   document.addEventListener('click', (ev) => {
     const a = ev.target.closest && ev.target.closest('a.bouton[target="_blank"]');
     if (a) envoi(`billets${location.pathname}`, (a.closest('[data-nom]') || {}).dataset?.nom || document.title, true);
