@@ -572,6 +572,9 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   const cartes = [...document.querySelectorAll('.liste .carte')];
   // Soirées terminées : elles disparaissent d'elles-mêmes (la page n'est régénérée qu'une fois par jour).
   const finies = new Set(cartes.filter((c) => c.dataset.jour < auj || maintenant > debut(c) + DUREE));
+  // 08/12/2026 (tests) : « ce soir » dans le titre mais la liste commençait jeudi sans rien dire : on le dit clairement.
+  { const l = document.querySelector('#agenda .liste'), fr = (document.documentElement.lang || 'fr').startsWith('fr');
+    if (l && cartes.length && !cartes.some((c) => !finies.has(c) && c.dataset.jour === auj)) l.insertAdjacentHTML('afterbegin', `<p class="pas-ce-soir">${fr ? 'Pas de soirée annoncée ce soir : voici les prochaines.' : 'Nothing listed tonight: here are the next parties.'}</p>`); }
   document.querySelectorAll('.la-plus .carte').forEach((c) => { if (c.dataset.jour < auj) c.closest('.la-plus').hidden = true; });
 
   // --- Bandeau qui défile : bouton pause (30/11/2026, WCAG 2.2.2) ----------------------------------------------

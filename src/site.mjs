@@ -185,7 +185,11 @@ export function imageDeLaSource(e = {}) {
   const ALIAS = { 'tmassets.fr': 'ticketmaster', 'digitick.com': 'seetickets', 'apidae-tourisme.com': 'provence-alpes-cotedazur' };
   return !!(di === domaine2(e.url) || src.includes(di.split('.')[0])) || !!(ALIAS[di] && (src.includes(ALIAS[di]) || String(e.url || '').includes(ALIAS[di])));
 }
+// Affiches refusées à la main (08/12/2026 : l'affiche de Noëlle Perna, 11/12 « COMPLET », lue « PONY PONY RUN RUN » et montrée pour
+// cette soirée du 10/12 au Stockfish). Clé = nom du fichier d'affiche (empreinte de l'adresse de l'image).
+const AFFICHES_REFUSEES = new Set(Object.keys(lire(path.join(ROOT, 'contenus', 'affiches-refusees.json'), {})).filter((k) => !k.startsWith('_')));
 async function verifier(e, fichier, cache) {
+  if (AFFICHES_REFUSEES.has(path.basename(fichier, '.jpg'))) return false;
   const k = `v2|${h(`${e.image}|${e.name}`)}`, ancien = cache[h(`${e.image}|${e.name}`)];
   if (e.manuel) return true; // affiche fournie et vérifiée par l'équipe
   if (cache[k]?.lu && nuitDeLAffiche(e, cache[k].lu)) decaler(e);
@@ -1553,9 +1557,9 @@ export const PAGE_GENERALE = /ra\.co\/(clubs|promoters|dj)\/|ra\.co\/events\/[a-
 const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u);
 const boutonBillets = (s, t) => { const b = lienBillet(s.url) ? s.url : (s.offres || []).map((o) => o.url).find(lienBillet); return (b
   ? `<a class="bouton" href="${esc(b)}" target="_blank" rel="noopener">${esc(t.billets)}</a>`
-  : s.url || s.instagram ? `<a class="bouton" href="${esc(s.url || `https://www.instagram.com/${s.instagram}/`)}" target="_blank" rel="noopener">${esc(t.infos || 'Infos')}</a>`
+  : s.url || s.instagram ? `<a class="bouton bouton-infos" href="${esc(s.url || `https://www.instagram.com/${s.instagram}/`)}" target="_blank" rel="noopener">${esc(t.infos || 'Infos')}</a>`
   // Pas de lien de billetterie connu : même bouton (un seul style sur tout le site, directeur 13/11), « Infos » si l'entrée est gratuite.
-  : `<a class="bouton" href="https://www.google.com/search?q=${encodeURIComponent(`${s.nom} ${s.lieu}`.trim())}" target="_blank" rel="noopener nofollow">${esc(t.trouverBillets || t.billets)}</a>`); };
+  : `<a class="bouton bouton-infos" href="https://www.google.com/search?q=${encodeURIComponent(`${s.nom} ${s.lieu}`.trim())}" target="_blank" rel="noopener nofollow">${esc(t.trouverBillets || t.billets)}</a>`); };
 
 function jsonEvent(s, lang) {
   const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix }] : [];
@@ -1611,7 +1615,7 @@ const HASH_SPECULATION = createHash('sha256').update(SPECULATION).digest('base64
 // Seulement dans le texte entre les balises (jamais dans les attributs, scripts ou styles).
 const typo = (html, lang) => (lang === 'fr' ? html.replace(/(<(script|style)[\s\S]*?<\/\2>)|>([^<]+)</g, (m, bloc, _b, txt) => (bloc ? bloc : `>${txt.replace(/ ([?!»:])(?=\s|$|<|&)/g, '\u00a0$1').replace(/« /g, '«\u00a0')}<`)) : html);
 const LIB_NAV = {
-  fr: { avantages: 'Avantages', sortir: 'Sortir', villes: 'Villes', lieux: 'Lieux', styles: 'Styles', pros: 'Pros', teufy: 'Teufy', devenir: 'Devenir partenaire', tarifs: 'Nos tarifs', menu: 'Menu', chercher: 'Chercher', favoris: 'Favoris', fermer: 'Fermer le menu', ceWe: 'Ce week-end', gratuit: 'Gratuit et bons plans', etud: 'Soirées étudiantes', agenda: 'Agenda', raccourcis: 'Raccourcis' },
+  fr: { avantages: 'Avantages', sortir: 'Sortir', villes: 'Villes', lieux: 'Lieux', styles: 'Styles', pros: 'Organisateurs', teufy: 'À propos', devenir: 'Devenir partenaire', tarifs: 'Nos tarifs', menu: 'Menu', chercher: 'Chercher', favoris: 'Favoris', fermer: 'Fermer le menu', ceWe: 'Ce week-end', gratuit: 'Gratuit et bons plans', etud: 'Soirées étudiantes', agenda: 'Agenda', raccourcis: 'Raccourcis' },
   en: { avantages: 'Perks', sortir: 'Going out', villes: 'Cities', lieux: 'Places', styles: 'Styles', pros: 'Pros', teufy: 'Teufy', devenir: 'Become a partner', tarifs: 'Pricing', menu: 'Menu', chercher: 'Search', favoris: 'Saved', fermer: 'Close menu', ceWe: 'This weekend', gratuit: 'Free and cheap', etud: 'Student nights', agenda: 'Events', raccourcis: 'Shortcuts' },
   it: { avantages: 'Vantaggi', sortir: 'Uscire', villes: 'Città', lieux: 'Locali', styles: 'Stili', pros: 'Pro', teufy: 'Teufy', devenir: 'Diventa partner', tarifs: 'Prezzi', menu: 'Menu', chercher: 'Cerca', favoris: 'Preferiti', fermer: 'Chiudi il menu', ceWe: 'Questo weekend', gratuit: 'Gratis e low cost', etud: 'Serate universitarie', agenda: 'Agenda', raccourcis: 'Scorciatoie' },
   es: { avantages: 'Ventajas', sortir: 'Salir', villes: 'Ciudades', lieux: 'Locales', styles: 'Estilos', pros: 'Pros', teufy: 'Teufy', devenir: 'Hazte socio', tarifs: 'Tarifas', menu: 'Menú', chercher: 'Buscar', favoris: 'Favoritos', fermer: 'Cerrar el menú', ceWe: 'Este fin de semana', gratuit: 'Gratis y barato', etud: 'Fiestas universitarias', agenda: 'Agenda', raccourcis: 'Accesos directos' },
@@ -1809,7 +1813,8 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
     ${(() => { // Pastilles toujours visibles sur téléphone (quand, ville) ; le reste dans « Plus de filtres » (08/12/2026).
       const rang = (f, vals, libs) => `<div class="groupe rapide" data-filtre="${f}">${vals.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libs[i])}</button>`).join('')}</div>`;
       const plus = { fr: 'Plus de filtres', en: 'More filters', it: 'Altri filtri', es: 'Más filtros', zh: '更多筛选', ar: 'مرشحات أكثر' }[lang] || 'Plus de filtres';
-      return `<div class="rapides">${rang('quand', ['tout', 'soir', 'weekend'], t.quand.slice(0, 3))}${filtresVille ? rang('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var]) : ''}<button type="button" class="plus-filtres"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>${esc(plus)}</button></div>`; })()}
+      const stylesR = STYLES_MUSIQUE.map((x) => x.cle).filter((k) => soirees.some((s) => s.styles.includes(k)));
+      return `<div class="rapides">${filtresVille ? rang('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var]) : ''}${filtreStyle && stylesR.length > 1 ? rang('style', ['tout', ...stylesR], [t.sons[0], ...stylesR.map((k) => nomStyle(k, t, lang))]) : ''}<button type="button" class="plus-filtres"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>${esc(plus)}</button></div>`; })()}
     <div class="menus">
     ${groupe('quand', ['tout', 'soir', 'weekend', 'semaine', 'favoris'], [...t.quand, t.favoris]).replace('</div></details>', `<label class="choix-date"><span>${esc(t.choisirDate)}</span><input type="date" min="${cle(new Date().toISOString())}"></label></div></details>`)}
     ${filtresVille ? groupe('ville', ['tout', ...VILLES.map((v) => v.toLowerCase()), 'var', 'autres'], [t.partout, t.villes.nice, t.villes.cannes, t.villes.monaco, t.villes.antibesCourt, t.var, t.ailleurs]) : ''}
