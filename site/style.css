@@ -1639,7 +1639,14 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .artiste-fond img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .artiste-fond::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0f10 20%,#0b0b0fcc 62%,#0b0b0f 100%)}
 .artiste-texte{position:relative;padding:40px clamp(16px,5vw,64px) 44px;max-width:900px}
-.artiste-hero .hero-partage{position:absolute;top:24px;inset-inline-end:clamp(16px,5vw,64px)}
+.artiste-hero .hero-partage{position:absolute;top:24px;inset-inline-end:clamp(16px,5vw,64px);z-index:2}
+/* 08/12/2026 (panel tour 6 : « grand bloc vide de ~250 px au-dessus du nom ») : sans photo, l'en-tête prend la hauteur de son
+   texte ; le bouton de partage est en haut à droite de l'en-tête (et plus au milieu de la page). */
+.artiste-hero.sans-photo{min-height:0;align-items:flex-start;isolation:isolate;background:radial-gradient(60% 120% at 100% 0%,#ff5a3c26,transparent 60%),var(--nuit2)}
+.artiste-hero.sans-photo .artiste-texte{padding-top:clamp(20px,4vw,48px);padding-bottom:clamp(28px,4vw,48px)}
+.artiste-hero.sans-photo .hero-partage{top:clamp(20px,4vw,48px)}
+.artiste-hero.sans-photo .retour{margin-top:0}
+.artiste-hero.sans-photo .hero-deco{display:none} /* halos violets hors DA : fond nuit et lueur corail seulement */
 .artiste-avatar{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--creme);box-shadow:0 10px 30px #000a;margin-bottom:14px}
 .artiste-hero h1{font-size:clamp(2.75rem,8vw,6rem);line-height:.92;margin:6px 0 12px}
 .artiste-styles{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
@@ -1786,15 +1793,17 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .similaires .affiche .ville-tag{display:none}
 .fiche-tard{overflow:hidden;padding:0}
 .fiche-tard .fiche-corps{padding:16px 18px 18px}
-.tard-bandeau{position:relative;height:96px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#ff5a3c,#ff2e6e)}
-.fiche-tard.cat-pizza .tard-bandeau{background:linear-gradient(135deg,#ff9a3c,#ff3c3c)}
-.fiche-tard.cat-croissant .tard-bandeau{background:linear-gradient(135deg,#ffc83c,#ff8a3c)}
-.fiche-tard.cat-tasse .tard-bandeau{background:linear-gradient(135deg,#a0643c,#3c2814)}
-.fiche-tard.cat-verre .tard-bandeau{background:linear-gradient(135deg,#8250ff,#28aaff)}
-.fiche-tard.cat-couverts .tard-bandeau{background:linear-gradient(135deg,#3dff8a,#14966e)}
-.tard-bandeau svg{opacity:.95;filter:drop-shadow(0 6px 14px #0006)}
+.tard-bandeau{position:relative;display:flex;align-items:center}
 .tard-ville{position:absolute;left:12px;bottom:10px;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#0b0b0fcc;font-weight:800;font-size:0.8125rem}
 .tard-ville svg{width:13px;height:13px}
+/* 08/12/2026 (panel tour 6 : « bandes vertes, orange, jaunes avec icône, hors DA ») : bandeau dans la DA. Nuit pour les snacks,
+   pizzerias et bars, crème pour les boulangeries et cafés ; pictogramme corail au trait dans une pastille, ville à droite. */
+.fiche-tard .tard-bandeau{height:72px;justify-content:flex-start;gap:12px;padding-inline:16px;color:var(--corail);background:radial-gradient(120% 160% at 100% 0%,#ff5a3c33,transparent 62%),var(--nuit);border-bottom:1px solid #ff5a3c40}
+.fiche-tard.cat-croissant .tard-bandeau,.fiche-tard.cat-tasse .tard-bandeau{background:radial-gradient(120% 160% at 100% 0%,#ff5a3c2e,transparent 62%),var(--creme);color:#d93d20;border-bottom-color:#0b0b0f26}
+.fiche-tard .tard-bandeau>svg{width:44px;height:44px;padding:9px;border-radius:50%;opacity:1;filter:none;background:#ff5a3c1f;box-shadow:inset 0 0 0 1.5px #ff5a3c8c}
+.fiche-tard .tard-ville{left:auto;bottom:auto;inset-inline-end:14px;top:50%;translate:0 -50%;background:#0b0b0fcc;color:var(--creme)}
+.fiche-tard.cat-croissant .tard-ville,.fiche-tard.cat-tasse .tard-ville{background:var(--nuit)}
+.fiche-tard .tard-ville svg{color:var(--corail);width:13px;height:13px}
 .tard-adresse{opacity:.8;font-size:0.875rem;margin:0 0 4px}
 .fiche-tard .lieu-statut{font-size:0.9375rem}
 .je-cherche .jc-villes{margin:0;width:100%;align-items:center}
@@ -2185,6 +2194,45 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 /* Fiche : l'affiche texte garde ses proportions, sans dépasser la taille d'une affiche. */
 .affiche-fiche:has(>.vtypo){max-width:460px;margin-inline:auto;width:100%}
 
+/* 08/12/2026 (panel tour 6, lot visuel) : carte texte v3.
+   1. Le vide du haut est rempli par le mot du style répété en contour (rythme d'affiche de club), le style plein en dessous.
+   2. Crème : le mot du style sur un bloc corail et un cadre nuit franc (sur une carte crème, l'ancienne version passait pour
+      une image non chargée).
+   3. Petite vignette des listes (104 px) : date courte, style en gros, lieu ; lisible et contrastée.
+   4. Fiche : bandeau compact (16:10 sur téléphone, 4:3 à côté des infos) au lieu d'un carré plein écran à moitié vide. */
+.vtypo .vt-court{display:none}
+.vtypo .vt-echo{display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end;flex:1 1 0;min-height:0;overflow:hidden;margin-top:2cqmin;font-family:var(--titre);font-weight:800;font-stretch:80%;text-transform:uppercase;font-size:min(calc(var(--k) * 1cqw),calc(var(--k) * .8cqh));line-height:.86;letter-spacing:-.025em;color:transparent;-webkit-text-stroke:1.5px var(--vt-trait);white-space:nowrap;pointer-events:none}
+.vtypo .vt-echo>span{display:block;width:100%;overflow:hidden;padding-block:.14em .04em} /* une ligne qui ne tient pas entière passe dans une colonne masquée : jamais de mot coupé en hauteur */
+.vtypo .vt-echo>span:nth-child(1){opacity:.45}.vtypo .vt-echo>span:nth-child(2){opacity:.7}
+.vtypo .vt-style{margin-top:0}
+.vignette.vtypo.vt-nuit{--vt-trait:#ff5a3c80}
+.vignette.vtypo.vt-corail{--vt-trait:#0b0b0f59}
+.vignette.vtypo.vt-creme{--vt-trait:#0b0b0f40}
+.vignette.vtypo.vt-creme::before{border:2px solid var(--nuit)}
+.vtypo.vt-creme .vt-style{align-self:flex-start;max-width:100%;background:var(--corail);color:var(--nuit);padding:.16em .2em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.vtypo.vt-creme .vt-bas{border-top-color:var(--nuit)}
+/* Petite vignette (liste du téléphone, « Dans le même style ») : date courte en haut, style au milieu, lieu en bas. */
+@container (max-width:170px){.vignette.vtypo,.affiche.sans .vignette.vtypo,.affiche .vignette.vtypo{justify-content:space-between;align-items:stretch;padding:11px 9px 10px}}
+@container vt (max-width:170px){
+  .vtypo .vt-haut,.vtypo .vt-bas{display:flex}
+  .vtypo .vt-haut{padding:0;min-height:0}
+  .vtypo .vt-num,.vtypo .vt-date,.vtypo .vt-nom,.vtypo .vt-echo,.vtypo .vt-lieu img{display:none}
+  .vtypo .vt-court{display:block;font-weight:800;font-size:.6875rem;line-height:1.1;letter-spacing:.06em;text-transform:uppercase;color:var(--vt-accent)}
+  .vtypo .vt-style{font-size:min(calc(var(--k) * 1.05cqw),calc(var(--k) * .9cqh),2rem);text-align:start;margin:0}
+  .vtypo .vt-bas{gap:0;padding-top:5px;border-top-width:1.5px}
+  .vtypo .vt-lieu{font-size:.6875rem;line-height:1.15;color:var(--vt-texte)}
+  .vtypo .vt-lieu span{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+}
+/* Arabe : le cœur des favoris est posé sur le coin haut droit de la vignette ; la date courte passe à gauche. */
+@container vt (max-width:170px){[dir=rtl] .vtypo .vt-haut{justify-content:flex-end;padding-inline-start:30px}}
+/* Fiche : bandeau compact ; le nom est déjà écrit juste au-dessus, on garde date, style et lieu. */
+.affiche-fiche:has(>.vtypo){aspect-ratio:16/10;max-width:none}
+@media(min-width:860px){.affiche-fiche:has(>.vtypo){aspect-ratio:4/3}}
+.affiche-fiche .vtypo .vt-nom{display:none}
+.affiche-fiche .vtypo .vt-bas{padding-top:2.4cqmin}
+/* Paysage (bandeau de la fiche sur téléphone) : pas la place d'une ligne entière d'écho, le style reste en bas. */
+@container vt (orientation:landscape){.vtypo .vt-echo{display:none}.vtypo .vt-style{margin-top:auto}}
+
 /* 08/12/2026 (panel tour 5) : téléphone 375x667, pages d'agenda : la première soirée apparaît au premier écran. Le collage
    d'affiches (décor) est masqué, l'introduction tient en 2 lignes (texte complet gardé dans la page), « Plus de filtres » rejoint
    la rangée des villes. */
@@ -2199,6 +2247,19 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
   .agenda .filtres{padding-top:6px}
   .liste .jour:first-child h2{margin-top:6px}
   .hero.court~.agenda{padding-top:12px}
+  /* 08/12/2026 (panel tour 6 : /nouvel-an/ en 375x667, aucune soirée au premier écran) : environ 200 px gagnés sans retirer la
+     recherche ni les pastilles : l'étiquette (qui répète le titre) est masquée, titre plus compact, introduction sur une ligne,
+     « Plus de filtres » à côté des styles quand il y a deux rangées de pastilles, moins d'espace avant la première date. */
+  .hero.court:has(~.agenda) .hero-texte>.etiquette{display:none}
+  .hero.court:has(~.agenda){padding-top:10px;padding-bottom:8px}
+  .hero.court:has(~.agenda) h1{font-size:clamp(1.75rem,8vw,2.375rem);line-height:1;margin:0 0 6px;padding-inline-end:52px}
+  .hero.court:has(~.agenda) .hero-texte>p:not(.etiquette){-webkit-line-clamp:1;font-size:.9375rem}
+  .hero.court~.agenda{padding-top:4px}
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide)>.groupe.rapide:first-child{grid-column:1/-1}
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide)>.groupe.rapide{margin:0;min-width:0}
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide)>.plus-filtres{margin:0;padding:8px 12px}
+  .liste .jour:first-child{margin-top:8px}
 }
 /* Accueil sur téléphone (panel tour 5) : les 3 prochaines soirées (vraies affiches, nom, date) remplacent l'éventail
    d'affiches décoratif, sous la recherche : une vraie soirée est visible dès le premier écran. */

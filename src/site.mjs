@@ -1609,7 +1609,7 @@ export function presentationArtiste(a, liste, t, lang = 'fr') {
   const lieuV = (s) => [s.lieu, s.ville && !sansAccent(s.lieu || '').toLowerCase().includes(sansAccent(s.ville).toLowerCase()) ? s.ville : ''].filter(Boolean).join(lang === 'zh' ? '，' : lang === 'ar' ? '، ' : ', ');
   const date = lang === 'fr' ? dateLongue(p.debut, t).toLowerCase() : dateLongue(p.debut, t);
   const premiere = lang === 'fr' ? `${a.nom} joue ${prepLieu(p.lieu, p.ville)}${p.ville && p.lieu && !sansAccent(p.lieu).toLowerCase().includes(sansAccent(p.ville).toLowerCase()) ? ` (${p.ville})` : ''} le ${date}.` : P.prochaine(lieuV(p), date);
-  const styles = (a.styles || []).slice(0, 3).map((x) => trad(lang, x));
+  const styles = (a.styles || []).slice(0, 3).map((x) => (genresLangue(x, lang) !== x ? genresLangue(x, lang) : trad(lang, x)));
   const lieux = [...new Set(liste.map((s) => s.lieu).filter(Boolean))];
   return [premiere, styles.length ? `${P.styles}${styles.join(sep)}${lang === 'zh' ? '。' : '.'}` : '', liste.length > 1 ? P.dates(liste.length, lieux.slice(0, 4).join(sep)) : ''].filter(Boolean).join(' ');
 }
@@ -1640,13 +1640,14 @@ function pageArtiste({ lang, t, tr, base, compte, T, chemin, maj, a, soirees }) 
   <div class="artiste-texte">
     <a class="retour" href="${base}${pre(lang)}artistes/">← ${esc(tr('Tous les artistes'))}</a>
     ${a.avatar ? `<img class="artiste-avatar" src="${base}${a.avatar}" alt="${esc(a.nom)}" width="120" height="120">` : ''}
-    <p class="etiquette">${esc(type)}</p>${boutonPartage(t.partager, 'hero-partage')}
+    <p class="etiquette">${esc(type)}</p>
     <h1>${esc(a.nom)}</h1>
-    ${a.styles?.length ? `<p class="artiste-styles">${a.styles.map((x) => `<span class="puce">${esc(x)}</span>`).join('')}</p>` : ''}
+    ${a.styles?.length ? `<p class="artiste-styles">${a.styles.map((x) => `<span class="puce">${esc(genresLangue(x, lang))}</span>`).join('')}</p>` : ''}
     ${teasing ? `<p class="artiste-intro">${esc(teasing)}</p>` : intro ? `<p class="artiste-intro">${esc(intro)}</p>` : ''}
     ${a.bio ? `<blockquote class="artiste-bio">« ${esc(a.bio)} »<cite>${esc(tr('Sur son Instagram'))}</cite></blockquote>` : ''}
     <p class="artiste-actions">${a.insta ? `<a class="bouton" href="https://www.instagram.com/${esc(a.insta)}/" target="_blank" rel="noopener">@${esc(a.insta)}${a.abonnes ? ` · ${esc(abonnesTexte(a.abonnes))} ${esc(tr('abonnés'))}` : ''}</a>` : ''}${prochaine ? `<a class="bouton contour" href="#dates">${esc(liste.length > 1 ? `${liste.length} ${tr('dates à venir')}` : tr('Sa prochaine date'))}</a>` : ''}</p>
   </div>
+  ${boutonPartage(t.partager, 'hero-partage')}
 </section>`;
   const corps = `${hero}
 <section class="bloc-large reveal" id="dates"><h2>${tr('Prochaines <em>dates</em>')}</h2>${liste.length ? `<div class="grille">${liste.map((s) => carte(s, { t, base, lang })).join('')}</div>` : `<p class="vide">${esc(tr('Pas de date annoncée pour le moment.'))}</p>`}
@@ -1724,7 +1725,7 @@ function vignetteIllustration(s, base = '', lang = 'fr') {
   const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? { fichier: s.photoLieu } : null;
   const amb = !pl ? photoIllustration(s) : '';
   const pv = pl || (amb ? { fichier: amb, illustration: true } : null);
-  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))} 1200w` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}<small>${esc((s.genres || '').split(' · ').slice(0, 2).join(' · ') || 'Soirée')}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
+  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))} 1200w` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}<small>${esc(genresLangue((s.genres || '').split(' · ').slice(0, 2).join(' · '), lang) || trad(lang, 'Soirée'))}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
 }
 // 08/12/2026 (panel tour 5, cas Ben Carter au Dix-Huit) : la soirée n'a pas de photo du lieu à son nom (son compte Instagram
 // est celui de l'organisateur), mais le LIEU a la sienne (site/lieux/<compte du lieu>-couv.jpg, à côté de son logo) : c'est
@@ -1744,7 +1745,7 @@ const photoVraieDuLieu = (s) => {
 const PAS_UN_STYLE = /^(club|clubbing|soir[ée]e|bar|live|f[êe]te|party|after|before|dj|dj set|concert|show)$/i;
 export const styleAffiche = (s, t, lang = 'fr') => {
   const g = String(s.genres || '').split(' · ').map((x) => x.trim()).find((x) => x && !PAS_UN_STYLE.test(x));
-  if (g) return trad(lang, g);
+  if (g) return lang === 'fr' ? g : (genresLangue(g, lang) !== g ? genresLangue(g, lang) : trad(lang, g));
   const k = (s.styles || [])[0];
   return k && t ? nomStyle(k, t, lang).split(' · ')[0] : trad(lang, 'Soirée');
 };
@@ -1768,9 +1769,14 @@ function vignette(s, base = '', t = null, lang = 'fr') {
   const n = parseInt(h(`${s.nom}|${s.jour || ''}`), 16), compo = n % 2 ? 'c2' : 'c1';
   const quand = t && s.debut ? dateLongue(s.debut, t) : '';
   const jour = t && s.debut ? paris(nuit(s.debut), { day: 'numeric' }, 'fr-FR') : '';
+  // Date courte (« 31 déc. ») pour la petite vignette des listes (104 px), où la date longue ne tient pas.
+  const court = t && s.debut ? paris(nuit(s.debut), { day: 'numeric', month: 'short' }, t.locale || 'fr-FR') : '';
   const lieu = [s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · ');
   return `<span class="vignette vignette-typo vtypo vt-${teinteCarteTexte(s)} vt-${compo}" style="--a:rgb(255,90,60);--k:${Math.min(34, Math.round(170 / mot))}" aria-hidden="true">`
-    + `<span class="vt-haut">${quand ? `${compo === 'c2' && jour ? `<span class="vt-num">${esc(jour)}</span>` : ''}<span class="vt-date">${esc(quand)}${t ? `<span class="vt-h">${esc(avecHeure(s, t))}</span>` : ''}</span>` : ''}</span>`
+    + `<span class="vt-haut">${quand ? `${compo === 'c2' && jour ? `<span class="vt-num">${esc(jour)}</span>` : ''}<span class="vt-date">${esc(quand)}${t ? `<span class="vt-h">${esc(avecHeure(s, t))}</span>` : ''}</span>${court ? `<span class="vt-court">${esc(court)}</span>` : ''}` : ''}</span>`
+    // 08/12/2026 (panel tour 6 : « 60 % de vide », « ressemble à une image non chargée ») : le mot du style répété en
+    // contour remplit le haut de l'affiche (rythme typographique d'affiche de club, aucune image inventée).
+    + `<span class="vt-echo"><span>${esc(st)}</span><span>${esc(st)}</span><span>${esc(st)}</span></span>`
     + `<span class="vt-style" dir="auto">${esc(st)}</span>`
     + `<span class="vt-bas"><span class="vt-nom" dir="auto">${esc(nomCourtCarte(s))}</span>${lieu ? `<span class="vt-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="28" height="28" loading="lazy" decoding="async">` : ''}<span dir="auto">${esc(lieu)}</span></span>` : ''}</span></span>`;
 }
