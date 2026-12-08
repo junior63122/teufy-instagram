@@ -678,7 +678,7 @@ async function prepare(slot, now, id) {
       const reserve = variante === 'a-reserver';
       // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
       const dernierTitre = [...hist].reverse().find((h) => h.id === id && h.titre)?.titre;
-      const titresBP = reserve ? ['À réserver avant le [sold out]', 'Les grosses dates à [réserver]', 'Prends ta place [maintenant]', 'Les dates à [bloquer]'] : [`Sortir à moins de [${prixMax} €]`];
+      const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir à moins de [${prixMax} €]`];
       const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
         titreFlash: titreBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
