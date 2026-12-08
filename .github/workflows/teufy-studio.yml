@@ -50,4 +50,4 @@ jobs:
           git add studio/public/decors
           git diff --cached --quiet && exit 0
           git commit -m "Studio : décors illustrés ($CONCEPT)"
-          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done
