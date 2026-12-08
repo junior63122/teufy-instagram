@@ -2,6 +2,18 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.22.04",
+   "date": "2026-12-08",
+   "titre": "Infos À propos à jour",
+   "public": [
+    "La page À propos présente la zone couverte, de Montpellier à Menton, et la bonne ville du directeur.",
+    "Les chiffres affichés sont arrondis sans exagération."
+   ],
+   "notes": [
+    "Cohérence avec la source de vérité du directeur (08/12/2026) : bio du directeur « basé entre Cannes et Monaco » au lieu de « Niçois » (6 langues) ; zone « de Montpellier à Menton » au lieu de « de Nice à Monaco » (À propos, description, données structurées, texte Teufy de l'accueil) et dans la FAQ (« de Monaco à Saint-Tropez ») ; abonnés Instagram arrondis au millier inférieur (14 k et non 14,4 k) ; téléchargements de l'app masqués (chiffre non publiable, preuve à fournir) ; e-mail de la licence : teufy.app@gmail.com ; README : c'est la nouvelle app qui n'est pas encore disponible. Test : tests/source-verite.test.mjs."
+   ]
+  },
+  {
    "numero": "1.22.03",
    "date": "2026-12-08",
    "titre": "Recherche plus tolérante",
@@ -12,8 +24,8 @@
     "« Près de moi » explique comment autoriser la localisation quand le téléphone la bloque."
    ],
    "notes": [
-    "Contrôle hebdomadaire du 08/12/2026 (10 000 clients simulés) : 11 recherches avec faute sans résultat corrigées (petits mots facultatifs, comparaison sans séparateurs) ; pseudo nu « unica_culture » remplacé par le nom vérifié (sansPseudo) ; CSP ajoutée aux pages de redirection ; outils de test adaptés au nouvel accueil (recherche du haut, pages de redirection ignorées) ; faux positif « Nice vendredi » de tester-clients corrigé (le relevé tombait un mardi).",
-    "Loupe de l'en-tête : sur le nouvel accueil (#recherche absent), elle vise #recherche-hero ; outils tester-site, robustesse et scénarios adaptés (rubrique « Ce soir » et filtres de l'accueil).",
+    "Contrôle hebdomadaire du 08/12/2026 (10 000 clients simulés) : 11 recherches avec faute sans résultat corrigées (petits mots facultatifs, comparaison sans séparateurs) ; pseudo nu « unica_culture » remplacé par le nom vérifié (sansPseudo) ; CSP ajoutée aux pages de redirection ; outils de test adaptés au nouvel'accueil (recherche du haut, pages de redirection ignorées) ; faux positif « Nice vendredi » de tester-clients corrigé (le relevé tombait un mardi).",
+    "Loupe de l'en-tête : sur le nouvel'accueil (#recherche absent), elle vise #recherche-hero ; outils tester-site, robustesse et scénarios adaptés (rubrique « Ce soir » et filtres de l'accueil).",
     "Localisation : erreurGeo selon le code (1 = bloquée : marche à suivre iPhone, navigateur d'Instagram, autres ; 2/3 = position introuvable), message affiché 9 s ; avant, toute erreur affichait « Localisation refusée » sans fenêtre d'autorisation (iPhone du directeur, 08/12)."
    ]
   },
