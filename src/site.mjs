@@ -1010,7 +1010,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const rel = pre(l) ? '../../../' : '../../';
       const cible = proche?.[1] ? `${rel}${pre(l)}soiree/${proche[0]}/` : `${rel}${pre(l)}#agenda`;
       mkdirSync(path.join(d, x), { recursive: true });
-      writeFileSync(path.join(d, x, 'index.html'), `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${cible}"><link rel="canonical" href="${cible}"><title>Teufy</title></head><body><p><a href="${cible}">Teufy</a></p></body></html>`);
+      writeFileSync(path.join(d, x, 'index.html'), `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${cible}"><link rel="canonical" href="${cible}"><title>Teufy</title></head><body><p><a href="${cible}">Teufy</a></p></body></html>`);
     }
     // Pages de villes (France, Occitanie) sans soirée à venir : supprimées elles aussi.
     for (const r of ['france', 'occitanie']) { const dr = path.join(ROOT, pre(l), r); if (existsSync(dr)) for (const x of readdirSync(dr, { withFileTypes: true })) if (x.isDirectory() && !pages.some(([c]) => c === `${pre(l)}${r}/${x.name}/`)) rmSync(path.join(dr, x.name), { recursive: true, force: true }); }
