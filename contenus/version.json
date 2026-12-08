@@ -2,6 +2,18 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.01.01",
+   "date": "2026-12-08",
+   "titre": "Nouveau look du site",
+   "public": [
+    "Les vraies affiches des soirées s'affichent dès l'arrivée sur l'accueil et sur les pages des villes et des styles.",
+    "Sur téléphone, le menu passe en haut de l'écran : plus de barre en bas, plus de place pour les soirées."
+   ],
+   "notes": [
+    "Refonte visuelle validée par le directeur le 08/12/2026 (« oui met la refonte en ligne ») après son retour « on dirait une vieille web app » puis « c'est peut-être à cause du menu du bas » : collage d'affiches (affichesTete) en tête de l'accueil, des villes et des styles ; neige derrière le contenu, guirlande retirée ; bandeau Noël uni ; raccourcis en pastilles défilantes ; téléphone sans barre d'onglets (Ce soir, recherche, favoris, menu dans l'en-tête ; langue et Instagram dans le menu) ; page des clubs : « de Montpellier à Menton » (source de vérité)."
+   ]
+  },
+  {
    "numero": "1.22.04",
    "date": "2026-12-08",
    "titre": "Infos À propos à jour",
