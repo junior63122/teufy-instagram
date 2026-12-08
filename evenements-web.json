@@ -8,6 +8,33 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "Damn Peach X Café Toulonnais",
+      "start": "2026-12-19T18:00:00.000Z",
+      "venue": "Les Halles de Toulon",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgsgN62iC7P/",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/946297919_18012300104990129_821858906492716395_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Zy-2197yOvcQ7kNvwH4sc5G&_nc_oc=Ado7zghmQSy-OrtQjKpNQPMVz0ncuRpSozGoEc6c_c0YewINRdjhI4l-yXwcETnE1fs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Cf-T5SbCQItNmBUA6_qVSQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVHftY8Xg1CASUmqPwli2GXxoxZnUpebRL18aQtFawXyw&oe=6B1E2A6E",
+      "price": null,
+      "tags": [
+        "rap",
+        "hip-hop",
+        "urban"
+      ],
+      "description": "Le 19 décembre, le Café Toulonnais accueille Damn Peach pour une soirée urbaine qui mêle classiques urbains et hits actuels. Le DJ Zedeu assurera le set, tandis que les tables seront réservées sur place. La soirée commence à 19h et se termine à minuit, avec un programme de musique rap, hip‑hop et urban. Les participants devront respecter une tenue correcte et la réservation de tables est fortement conseillée. L’événement se déroule dans les Halles de Toulon, 83000 Toulon.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.6,
+      "buzz_raison": "Retour d’un artiste urbain reconnu, lieu populaire, soirée prévue en semaine.",
+      "accroche": "",
+      "instagram": [
+        "damnpeach__",
+        "zedeu"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
       "start": "2026-12-10T20:00:00.000Z",
       "venue": "L’Antre – 22 bis rue Benoît Bunico",
@@ -5197,6 +5224,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-08T17:16:34.650Z",
+  "maj_instagram": "2026-12-08T18:16:08.159Z",
   "echec_web": "2026-12-08T14:17:29.415Z"
 }

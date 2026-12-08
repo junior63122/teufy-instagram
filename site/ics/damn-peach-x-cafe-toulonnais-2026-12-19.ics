@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:damn-peach-x-cafe-toulonnais-2026-12-19@teufy
+DTSTAMP:20261208T182455Z
+DTSTART:20261219T180000Z
+DTEND:20261219T230000Z
+SUMMARY:Damn Peach X Café Toulonnais
+LOCATION:Les Halles de Toulon\, Toulon
+DESCRIPTION:Billets : https://www.instagram.com/p/DgsgN62iC7P/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/p/DgsgN62iC7P/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Damn Peach X Café Toulonnais
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Damn Peach X Café Toulonnais
+END:VALARM
+END:VEVENT
+END:VCALENDAR
