@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.04.02",
+   "date": "2026-12-08",
+   "titre": "Fiches plus nettes",
+   "public": [
+    "Les fiches des soirées vont à l'essentiel : la date, le lieu et le bouton Billets se voient tout de suite, et les styles de musique sont plus justes.",
+    "Une soirée qui n'est plus au programme le dit clairement, et les organisateurs peuvent nous écrire depuis chaque fiche."
+   ],
+   "notes": "Panel tour 6 (simulation) : lots contenu (infos pratiques regroupées, pageAncienneFiche, lien organisateurs, JSON-LD organisateur sans @, traductions Électro/Perks, bdi arabe, saison Plage Beau Rivage), données (styles DnB/kompa/RnB/latin, lieux normalisés L'Antre/Dix-Huit/Kosma/Boka, Bull-Dog pub, parkings dédoublonnés, FR+EN), visuel (carte texte v3, artistes sans vide, /manger-tard/ DA, en-tête agenda compact), bouton contour /presse/ /contact/, Hard Bounce, fusion clé par clé de traductions.json."
+  },
+  {
    "numero": "2.04.01",
    "date": "2026-12-08",
    "titre": "Plus fluide, plus clair",
