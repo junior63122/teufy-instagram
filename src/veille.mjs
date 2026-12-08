@@ -237,7 +237,8 @@ Pour chaque point : titre, date et heure de publication, URL de la source la plu
     .filter((s) => s.importance >= (V.seuil ?? 80) && s.source_officielle && /^https?:\/\//.test(s.source_url) && frais(s) && s.format === 'post-annonce')
     .filter((s) => texteOk(s.post.titre, 70) && texteOk(s.post.legende, 2000) && (s.post.faits || []).length >= 2)
     .sort((a, b) => b.importance - a.importance);
-  const apublier = fenetreOk && publiesAujourdhui < (V.max_par_jour ?? 1) ? eligibles[0] || null : null;
+  // 08/12/2026 : posts Instagram de veille arrêtés par le directeur (config veille.instagram = false) ; le site garde ses Actus.
+  const apublier = V.instagram !== false && fenetreOk && publiesAujourdhui < (V.max_par_jour ?? 1) ? eligibles[0] || null : null;
   const idees = sujets.filter((s) => s !== apublier && s.importance >= 50);
 
   if (!dryRun) {

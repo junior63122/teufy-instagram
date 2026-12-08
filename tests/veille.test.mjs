@@ -56,3 +56,15 @@ test('veille : une recherche web vide ne fait pas inventer de sujets', async () 
   assert.equal(tri, 0);
   assert.equal(r.apublier, null);
 });
+
+// 08/12/2026 (directeur : « arrête avec tes infos de dernière minute inutiles, ça intéresse personne ») : plus aucun post
+// Instagram « C'est officiel » ; la veille garde les sujets pour les Actus du site et les idées.
+test('veille : posts Instagram arrêtés (veille.instagram = false), sujets gardés en idées', async () => {
+  const { readFileSync } = await import('node:fs');
+  const config = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
+  assert.equal(config.veille.instagram, false, 'réglage du dépôt');
+  const ia = { rechercher: async () => 'signaux', json: async () => ({ sujets: [sujet('Grande annonce', { importance: 95 })] }) };
+  const r = await veiller({ config: { veille: { seuil: 80, recherche_minutes: 0, max_par_jour: 99, instagram: false } }, now: new Date('2026-11-10T20:30:00Z'), ia, dryRun: true, log: () => {} });
+  assert.equal(r.apublier, null);
+  assert.ok(r.idees.some((s) => s.titre === 'Grande annonce'));
+});

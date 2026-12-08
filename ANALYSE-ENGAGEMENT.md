@@ -1,5 +1,19 @@
 # Journal des revues de croissance
 
+## Refonte du 08/12/2026 (demande du directeur)
+- **Demande** : « Arrête avec tes infos de dernière minute inutiles […] re imagine tout le système de publication, ça tourne autour des 1 likes ».
+- **Constat** (apprentissage.json, 10/11 au 07/12, comptes touchés / likes / partages) :
+  - ce qui marche : techno du mois 04/12 (992 / 14 / 20 partages, 7 enregistrements), petits prix 18/11 (1 652 / 13), réels en vraies vidéos 28/11 et 05/12 (1 205 et 555), guide « où manger » 14 et 17/11 (1 143 et 650), Tekno 12/11 (509 / 8 partages) ; historique : Nouvel An 2025 3 900, Halloween 5 442 ;
+  - ce qui ne marche pas : veille « C'est officiel » (221 à 262, 1 à 2 likes, 0 partage), « À réserver » (161 à 261), carrousel « commercial » (158 à 314), spots et « Tague ton pote » (déjà arrêtés).
+  - « La techno en décembre » est sortie trois fois en six jours (02, 04, 07/12) : à surveiller à la revue du vendredi.
+- **Décisions appliquées** :
+  1. Posts Instagram de veille arrêtés (`config.json` `veille.instagram: false`) ; la veille nourrit seulement les Actus du site et les idées.
+  2. Planning : lundi et dimanche libre (petits prix ou guide), mardi guide, mercredi petits prix, jeudi Tekno (1er et 3e) ou techno du mois, vendredi liste à thème daté (en décembre « Les soirées du Nouvel An », chaque semaine), samedi réel en vraies vidéos. « À réserver » retiré partout (planning, post libre, secours).
+  3. Secours : petits prix, techno, guide, puis le carrousel des soirées en tout dernier recours sans IA.
+  4. Carrousel du Nouvel An : texte dédié (« le 31 décembre », plus « du 31 au 31 » ni « les soirées du week-end »). Rendu vérifié à l'œil : 6 vraies affiches du 31.
+- **Gardé tel quel, à décider par le directeur** : la règle « au moins 3 reels par semaine » (13/11) et « jamais un jour sans post » (23/11) gardent les reels du calendrier ; s'il les lève, on passe à 4 ou 5 posts forts par semaine.
+- **À mesurer le 11/12** : comptes touchés et partages du premier vendredi Nouvel An, abonnés gagnés ou perdus sur la semaine.
+
 ## Revue du 04/12/2026, 11 h (vendredi)
 - **Chiffres** (apprentissage.json ; comptes touchés, mesurés jusqu'au 02/12) :
 

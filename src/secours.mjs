@@ -5,9 +5,12 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 
-// 01/12/2026 (revue de croissance) : ordre selon les comptes touchés mesurés. « Petits prix » 1 582 (18/11) ; « À réserver »
-// 750 puis 248 ; techno 245 ; « commercial » 132 à 295 (sorti 6 fois en 8 jours car premier secours) : il passe en dernier.
-export const SECOURS = [{ type: 'bonplan', variante: 'petits-prix' }, { type: 'bonplan', variante: 'a-reserver' }, { type: 'incontournables', variante: 'techno' }, { type: 'incontournables', variante: 'commercial' }, { type: 'guide' }];
+// 01/12/2026 (revue de croissance) : ordre selon les comptes touchés mesurés.
+// 08/12/2026 (refonte demandée par le directeur) : seuls les formats qui marchent servent de secours : petits prix (1 652),
+// techno du mois (992, 20 partages), guide « où manger après la boîte » (650 à 1 143). « À réserver » (161 à 261) est retiré ; le carrousel
+// « commercial » (158 à 314) ne sont plus que le tout dernier recours, sans IA (« les publications passent toujours ») ; en
+// décembre ce carrousel devient « Les soirées du Nouvel An ».
+export const SECOURS = [{ type: 'bonplan', variante: 'petits-prix' }, { type: 'incontournables', variante: 'techno' }, { type: 'guide' }, { type: 'incontournables', variante: 'commercial' }];
 
 /** Genres (type) déjà préparés pour publication aujourd'hui par un autre créneau (media/<id>/publication.json). */
 export function genresDuJour(dossierMedia, jour, saufId) {

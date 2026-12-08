@@ -73,16 +73,22 @@ const SUIVRE = [
 
 // --- Les incontournables de la semaine ------------------------------------
 
-export function captionIncontournables({ variante, events, from, to, ch, r, periode }) {
+export function captionIncontournables({ variante, events, from, to, ch, r, periode, theme }) {
   const tekno = variante === 'tekno';
   const techno = variante === 'techno' || tekno;
   // Période réelle des soirées (« cette semaine », « ce week-end », « en novembre », « du 13 au 18 novembre ») :
   // jamais « cette semaine » sur des dates du mois (12/11/2026).
   const P = periode || { cle: techno ? 'mois' : 'semaine', label: techno ? 'ce mois-ci' : 'cette semaine' };
   const Lc = P.label, Lmaj = Lc.charAt(0).toUpperCase() + Lc.slice(1);
-  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t));
-  const ajoutees = (TENDANCES.intros_ajoutees?.[variante] || []).filter(coherente); // proposées par l'analyse hebdomadaire
-  const intro = ch.pick(`intro-${variante}`, [...ajoutees, ...(tekno
+  // 08/12/2026 : « week-end » seulement si les soirées sont bien du week-end (le carrousel du Nouvel An disait « les soirées du week-end »).
+  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t));
+  const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter(coherente); // proposées par l'analyse hebdomadaire
+  const nouvelAn = theme === 'nouvel-an';
+  const intro = nouvelAn ? ch.pick('intro-nouvel-an', [
+    'Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.',
+    'Réveillon au club, en after ou en dîner-spectacle.\nLes soirées du 31 décembre sur la Côte, à envoyer au groupe pour choisir ensemble.',
+    'Le Nouvel An se décide maintenant, pas le 30 au soir.\nVoilà où ça se passe le 31 sur la Côte.',
+  ]) : ch.pick(`intro-${variante}`, [...ajoutees, ...(tekno
     ? [
       `Édition Tekno 🔊 Hard techno, tekno, acid, tribe, psytrance : l'underground de la Côte ${Lc}.\nPas de house, pas de commercial. Que du son qui tape.`,
       `Pour ceux qui viennent pour le son, et rien d'autre.\nLa sélection underground ${Lc} : hard techno, tekno, acid, bounce.`,
@@ -100,7 +106,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
       `Certaines soirées se racontent pendant des semaines.\nCelles-là en font partie.`,
       `Afro, house, shatta, électro…\n${Lmaj}, il y en a pour toutes les envies.`,
     ])]);
-  const question = ch.pick(`question-${variante}`, techno
+  const question = nouvelAn ? ch.pick('question-nouvel-an', ['Tu passes le Nouvel An où ?', 'Le 31, on fait laquelle ?', 'Envoie-le au groupe : c\'est laquelle pour le 31 ?']) : ch.pick(`question-${variante}`, techno
     ? ['Tu seras à laquelle ?', 'On se retrouve où ?', 'Laquelle t\'attire le plus ?']
     : [`Tu sors où ${Lc} ?`, 'Laquelle on fait ensemble ?', 'Ta préférée, c\'est laquelle ?']);
   const suivre = ch.pick('suivre', SUIVRE);

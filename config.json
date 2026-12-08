@@ -118,32 +118,27 @@
     {
       "jour": 2,
       "rang": 1,
-      "type": "bonplan",
-      "variante": "a-reserver"
+      "type": "guide"
     },
     {
       "jour": 2,
       "rang": 2,
-      "type": "bonplan",
-      "variante": "a-reserver"
+      "type": "guide"
     },
     {
       "jour": 2,
       "rang": 3,
-      "type": "bonplan",
-      "variante": "a-reserver"
+      "type": "guide"
     },
     {
       "jour": 2,
       "rang": 4,
-      "type": "bonplan",
-      "variante": "a-reserver"
+      "type": "guide"
     },
     {
       "jour": 2,
       "rang": 5,
-      "type": "bonplan",
-      "variante": "a-reserver"
+      "type": "guide"
     },
     {
       "jour": 3,
@@ -209,35 +204,35 @@
       "jour": 5,
       "rang": 1,
       "type": "incontournables",
-      "variante": "techno",
+      "variante": "commercial",
       "story": "debat"
     },
     {
       "jour": 5,
       "rang": 2,
       "type": "incontournables",
-      "variante": "techno",
+      "variante": "commercial",
       "story": "debat"
     },
     {
       "jour": 5,
       "rang": 3,
       "type": "incontournables",
-      "variante": "techno",
+      "variante": "commercial",
       "story": "debat"
     },
     {
       "jour": 5,
       "rang": 4,
       "type": "incontournables",
-      "variante": "techno",
+      "variante": "commercial",
       "story": "debat"
     },
     {
       "jour": 5,
       "rang": 5,
       "type": "incontournables",
-      "variante": "techno",
+      "variante": "commercial",
       "story": "debat"
     },
     {
@@ -373,7 +368,9 @@
     ],
     "_rythme": "20/11/2026 : veille toutes les heures de 8 h à 2 h (Paris), pause la nuit. Pas toutes les 6 h : une annonce (« un nom vient de tomber ») vaut surtout dans les premières heures, et c'est notre format qui marche le mieux.",
     "seuil_site": 60,
-    "_seuils": "Directeur (20/11/2026) : de 60 à 79/100, l'actu va seulement sur le site (rubrique Actus) ; un post Instagram seulement pour une annonce vraiment importante, qui fera liker et commenter (80/100 et plus, source officielle)."
+    "_seuils": "Directeur (20/11/2026) : de 60 à 79/100, l'actu va seulement sur le site (rubrique Actus) ; un post Instagram seulement pour une annonce vraiment importante, qui fera liker et commenter (80/100 et plus, source officielle).",
+    "instagram": false,
+    "_instagram": "08/12/2026 (directeur : « arrête avec tes infos de dernière minute inutiles, ça intéresse personne ») : la veille ne publie plus de post Instagram « C'est officiel » (221 à 262 comptes, 1 à 2 likes). Elle continue d'alimenter les Actus du site et les idées."
   },
   "commentaires": {
     "actif": false,
@@ -682,5 +679,6 @@
   "_planning_24_11_2026": "24/11/2026 (analyse complète des publications, ANALYSE-ENGAGEMENT.md) : 1 seul spot promo par semaine (mercredi) au lieu de 2 ; le samedi passe en reel « tendance » (meilleur reel du robot : 1 140 vues, 6,8 s regardées ; spots promo : 268 à 524 vues, 3 à 4 s sur 13). Carrousel « commercial » : titres concrets (Ton week-end est réglé…) au lieu de « Nos coups de cœur » (355 comptes touchés, le pire) ; en décembre, « Les soirées du Nouvel An » une fois par semaine dès 4 soirées du 31 avec affiche (Nouvel An 2025 : 3 900 comptes touchés, 58 partages).",
   "_planning_25_11_2026": "25/11/2026 (directeur : « ton dernier réel est vraiment horrible, on avait dit qu'on arrêtait les réels comme ça ») : plus aucun spot promo de l'appli sur Instagram (vues : 249 à 298, contre 4 076 pour le carrousel « Sortir à moins de 10 € »). Le mercredi passe en carrousel bon plan « petits prix » ; le mardi devient « à réserver » chaque semaine. Les spots restent possibles sur TikTok seulement.",
   "_planning_27_11_2026": "27/11/2026 (revue de croissance) : « Tague ton pote » retiré du mardi (246 vues, 172 comptes touchés, 2,1 s regardées en moyenne, sous le seuil de 400 vues fixé le 25/11). Mardi : un seul post, le carrousel « à réserver ». Les comptes comparables misent sur le carrousel (score moyen 642 contre 12 pour les reels) et les clubs de Nice publient 1 à 2 fois par semaine : moins de publications faibles, plus de carrousels utiles.",
-  "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres)."
+  "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres).",
+  "_calendrier_refonte": "08/12/2026 (directeur : « re imagine tout le système de publication, ça tourne autour des 1 likes ») : uniquement les formats mesurés qui marchent. Lundi et dimanche libre (petits prix ou guide), mardi guide « où manger après la boîte » (650 à 1 143 comptes), mercredi petits prix (1 652), jeudi Tekno (1er et 3e) ou techno du mois (992, 20 partages), vendredi liste à thème daté (en décembre « Les soirées du Nouvel An », 3 900 comptes en 2025), samedi réel en vraies vidéos préparé par Claude (555 à 1 205). Retirés : « À réserver » (161 à 261), posts de veille « C'est officiel » (221 à 262)."
 }

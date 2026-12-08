@@ -17,6 +17,8 @@ export function periodeDe(dates, now = new Date()) {
   const jours = (js.at(-1) - js[0]) / 864e5;
   if (memeMois && jours > 10) return { cle: 'mois', label: `en ${MOIS[debut.m - 1]}`, mois: MOIS[debut.m - 1] };
   // Sinon : les dates exactes (« du 13 au 18 novembre »), jamais une période approximative.
+  // 08/12/2026 : un seul jour (Nouvel An) → « le 31 décembre », plus « du 31 au 31 décembre ».
+  if (memeMois && debut.d === fin.d) return { cle: 'jours', label: `le ${debut.d === 1 ? '1er' : debut.d} ${MOIS[debut.m - 1]}`, mois: MOIS[debut.m - 1] };
   const plage = memeMois ? `du ${debut.d === 1 ? '1er' : debut.d} au ${fin.d} ${MOIS[fin.m - 1]}` : `du ${debut.d === 1 ? '1er' : debut.d} ${MOIS[debut.m - 1]} au ${fin.d} ${MOIS[fin.m - 1]}`;
   return { cle: 'jours', label: plage, mois: MOIS[debut.m - 1] };
 }

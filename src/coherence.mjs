@@ -72,7 +72,8 @@ export function choixLibre({ now, historique = [], slots, jourDe }) {
   const proches = new Set([jourDe(j(-1)), jourDe(now)]);
   const prises = new Set([...historique.filter((h) => proches.has(h.date)).map(familleHist), ...[0, 1].flatMap((k) => slots(j(k)).map(familleSlot))]);
   // 20/11/2026 : guides « où manger » retirés du choix libre (15 et 16/100, aucun partage).
-  const toutes = ['a-reserver', 'petits-prix'];
+  // 08/12/2026 (refonte) : « À réserver » retiré (161 à 261 comptes) ; le guide revient (650 à 1 143 comptes, partages et enregistrements).
+  const toutes = ['petits-prix', 'guide'];
   const ok = toutes.filter((o) => !prises.has(o === 'guide' ? 'guide' : 'bonplan'));
   return ok.length ? ok : toutes;
 }

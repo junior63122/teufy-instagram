@@ -704,7 +704,7 @@ async function prepare(slot, now, id) {
       ...(estNouvelAn ? { titreFlash: 'Les soirées du [Nouvel An]', question: 'Tu passes le réveillon [où] ?', rubrique: "Nouvel An · Côte d'Azur" } : {}) });
     if (!files) throw new Error('Carrousel de la DA impossible (studio absent ou moins de 2 affiches) : rien n\'est publié.');
     files ||= await renderPages(programme(pages, chosen, { th, photos, titre, sous: fort ? `En ${MOIS(now)}` : elargi ? 'Ces prochains jours' : 'Cette semaine' }), dir, `incontournables-${stamp}`, { width: 1080, height: 1350 });
-    pub = { images: files, legende: captionIncontournables({ variante: enTechno || !techno ? slot.variante : 'commercial', events: chosen, ...win, ch, r, periode: chosen.periode }), soirees: chosen, titre: estNouvelAn ? titre : chosen.titrePost || titre, coherence: coh, ...(estNouvelAn ? { theme: 'nouvel-an' } : {}) };
+    pub = { images: files, legende: captionIncontournables({ variante: enTechno || !techno ? slot.variante : 'commercial', events: chosen, ...win, ch, r, periode: chosen.periode, theme: estNouvelAn ? 'nouvel-an' : undefined }), soirees: chosen, titre: estNouvelAn ? titre : chosen.titrePost || titre, coherence: coh, ...(estNouvelAn ? { theme: 'nouvel-an' } : {}) };
   } else if (slot.type === 'reel' && ['grand-debat', 'serie-nuit', 'spot-promo', 'tague-ton-pote'].includes(slot.variante)) {
     // « Le Grand Débat » (14/11/2026, directeur : 2 épisodes par semaine) : épisodes fabriqués à part (série animée
     // Kévin / Léo) et déposés dans media/grand-debat/ : episode.mp4 + episode.txt (légende). Le plus ancien non publié part.

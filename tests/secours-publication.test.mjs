@@ -27,7 +27,8 @@ test('secours : aucun format arrêté par le directeur', () => {
 test('secours : jamais deux fois le même genre le même jour', () => {
   const reel = { type: 'reel', variante: 'tendance' };
   assert.deepEqual(secoursPossibles(reel)[0], { type: 'bonplan', variante: 'petits-prix' }, '01/12 : le format qui touche le plus en premier');
-  assert.deepEqual(SECOURS.at(-2), { type: 'incontournables', variante: 'commercial' }, 'le plus faible en dernier (avant le guide)');
+  assert.deepEqual(SECOURS.at(-1), { type: 'incontournables', variante: 'commercial' }, '08/12 : le plus faible en tout dernier recours (sans IA)');
+  assert.doesNotMatch(JSON.stringify(SECOURS), /a-reserver/, '08/12 : « À réserver » retiré (161 à 261 comptes)');
   const ordre = secoursPossibles(reel, new Set(['bonplan']));
   assert.ok(ordre.every((x) => x.type !== 'bonplan'), 'bon plan déjà publié aujourd\'hui : pas un second');
   assert.deepEqual(ordre[0], { type: 'incontournables', variante: 'techno' });

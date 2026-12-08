@@ -23,15 +23,15 @@ const J = (s) => new Date(`${s}T12:00:00Z`);
 const jourDe = (d) => d.toISOString().slice(0, 10);
 test('post libre : pas de guide le jour du reel guide', () => {
   const slots = (d) => (jourDe(d) === '2026-11-26' ? [{ type: 'libre' }, { type: 'reel', variante: 'viral' }] : []);
-  assert.deepEqual(choixLibre({ now: J('2026-11-26'), slots, jourDe }), ['a-reserver', 'petits-prix']);
+  assert.deepEqual(choixLibre({ now: J('2026-11-26'), slots, jourDe }), ['petits-prix']);
 });
 test('post libre : pas de bon plan la veille du bon plan', () => {
   const slots = (d) => (jourDe(d) === '2026-11-24' ? [{ type: 'bonplan', variante: 'petits-prix' }] : [{ type: 'libre' }]);
-  assert.deepEqual(choixLibre({ now: J('2026-11-23'), slots, jourDe }), ['a-reserver', 'petits-prix']); // plus de guide « où manger » (20/11/2026) : on retombe sur les bons plans
+  assert.deepEqual(choixLibre({ now: J('2026-11-23'), slots, jourDe }), ['guide']); // 08/12/2026 : « À réserver » retiré, le guide revient
 });
 test('post libre : pas de guide le lendemain d\'un guide publié', () => {
   const slots = () => [];
-  assert.deepEqual(choixLibre({ now: J('2026-11-23'), historique: [{ id: 'guide', date: '2026-11-22' }], slots, jourDe }), ['a-reserver', 'petits-prix']);
+  assert.deepEqual(choixLibre({ now: J('2026-11-23'), historique: [{ id: 'guide', date: '2026-11-22' }], slots, jourDe }), ['petits-prix']);
 });
 test('post libre : si tout est pris, il reste un choix', () => {
   const slots = () => [{ type: 'guide' }, { type: 'bonplan' }];
@@ -48,3 +48,12 @@ test('Grand Débat : remplacé seulement après 3 épisodes mesurés et nettemen
   assert.equal(serieEnEchec([...base, R('grand-debat', 30, 14), R('grand-debat', 25, 16), R('grand-debat', 28, 21)], 'grand-debat', { now }), null, 'il marche : on garde');
 });
 
+
+// 08/12/2026 (refonte demandée par le directeur) : plus de format faible dans le calendrier des posts.
+test('refonte 08/12 : ni « À réserver » ni guide le même jour que le bon plan, Nouvel An le vendredi', async () => {
+  const { readFileSync } = await import('node:fs');
+  const c = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
+  assert.ok(!c.calendrier.some((s) => s.variante === 'a-reserver'), '« À réserver » retiré (161 à 261 comptes)');
+  assert.ok(c.calendrier.filter((s) => s.jour === 5).every((s) => s.type === 'incontournables' && s.variante === 'commercial'), 'vendredi : liste à thème (Nouvel An en décembre)');
+  assert.ok(c.calendrier.filter((s) => s.jour === 3).every((s) => s.variante === 'petits-prix'));
+});
