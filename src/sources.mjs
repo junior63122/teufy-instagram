@@ -5,7 +5,9 @@ import { extractEvents, dedupe, keyOf } from './extract.mjs';
 import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
 
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
+// 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
+// pareil ; celles qui les refusent (Shotgun, Eventbrite depuis les serveurs de GitHub) ne sont pas contournées.
+export const UA = 'Mozilla/5.0 (compatible; TeufyBot/1.0; +https://teufyparty.com)';
 
 export async function collectEvents(config, { root, debugDir, fixturesDir, webEvents = [] } = {}) {
   const all = [];
@@ -15,6 +17,11 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   const ebCache = existsSync(FICHIER_EB) ? JSON.parse(await readFile(FICHIER_EB, 'utf8').catch(() => '{}')) : {};
   const vus = new Map(Object.entries(ebCache).filter(([, v]) => Date.now() - Date.parse(v.le) < 7 * 864e5).map(([k, v]) => [k, v.d]));
   const nouvelles = { n: 0 };
+  // Pages allevents déjà lues (08/12/2026) : même principe, fichier à part (contenus/allevents-pages.json).
+  const FICHIER_AE = path.join(root || '.', 'contenus', 'allevents-pages.json');
+  const aeCache = existsSync(FICHIER_AE) ? JSON.parse(await readFile(FICHIER_AE, 'utf8').catch(() => '{}')) : {};
+  const aeVus = new Map(Object.entries(aeCache).filter(([, v]) => Date.now() - Date.parse(v.le) < 7 * 864e5).map(([k, v]) => [k, v.d]));
+  const aeNouvelles = { n: 0 };
   // Billetteries lues toutes les 6 h au plus, 4 à la fois (20/11/2026 : une vingtaine de sources, une billetterie lente ne
   // doit jamais retarder les publications) ; entre deux lectures, le dernier relevé (contenus/billetteries.json).
   const FICHIER_BIL = path.join(root || '.', 'contenus', 'billetteries.json');
@@ -46,7 +53,9 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
           await mkdir(debugDir, { recursive: true });
           await writeFile(path.join(debugDir, `${source}-${slug(url)}.html`), html);
         }
-        let evs = source === 'bizouk' && !fixturesDir ? await soireesBizouk(html) : extractEvents(html, { source, baseUrl: url });
+        let evs = source === 'bizouk' && !fixturesDir ? await soireesBizouk(html, url)
+          : source === 'allevents' && !fixturesDir ? await soireesAllevents(html, url, aeVus, aeNouvelles)
+          : extractEvents(html, { source, baseUrl: url });
         if (source === 'eventbrite' && !fixturesDir) evs = await heuresEventbrite(evs, vus, nouvelles);
         report.push({ source, url, evenements: evs.length });
         trouves.push(...evs);
@@ -61,6 +70,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
     all.push(...trouves.filter(soiree));
     if (!fixturesDir && trouves.length) await writeFile(FICHIER_BIL, JSON.stringify({ maj: new Date().toISOString(), evenements: trouves, en_panne: [...new Set(report.filter((r) => r.erreur).map((r) => r.url))] }, null, 1) + '\n').catch(() => {});
   }
+  if (!fixturesDir && aeNouvelles.n) await writeFile(FICHIER_AE, JSON.stringify(Object.fromEntries([...aeVus].map(([k, d]) => [k, { le: aeCache[k]?.le || new Date().toISOString(), d }])), null, 1) + '\n').catch(() => {});
   if (!fixturesDir && nouvelles.n) await writeFile(FICHIER_EB, JSON.stringify(Object.fromEntries([...vus].map(([k, d]) => [k, { le: ebCache[k]?.le || new Date().toISOString(), d }])), null, 1) + '\n').catch(() => {});
   // API officielles (Eventbrite, Ticketmaster), 22/11/2026 : remplacent la lecture des pages bloquées. Sans clé : sautées.
   if (!fixturesDir && root) {
@@ -100,26 +110,43 @@ export function reprendreEnPanne(report, anciennes, now = Date.now()) {
   return anciennes.filter((e) => enPanne.has(e.source) && Date.parse(e.start) > now - 6 * 3600e3);
 }
 
-async function fetchHtml(url, tries = 3) {
-  let last;
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Délai demandé par un « Retry-After » (secondes ou date HTTP), borné à 60 s ; 10 s s'il manque. */
+export function delaiRetryAfter(v, now = Date.now()) {
+  const s = String(v ?? '').trim();
+  let ms = /^\d+$/.test(s) ? Number(s) * 1000 : Date.parse(s) - now;
+  if (!Number.isFinite(ms) || ms <= 0) ms = 10000;
+  return Math.min(ms, 60000);
+}
+
+// Lecture d'une page de billetterie (08/12/2026) : en-têtes d'un robot honnête ; HTTP 429 → une seule nouvelle tentative
+// après le délai demandé (Retry-After) ; vérification anti-robot ou refus des robots (403, 405) → abandon immédiat, sans
+// insister ni contourner ; panne réseau ou 5xx → nouvelles tentatives espacées.
+export async function fetchHtml(url, tries = 3, { fetchFn = fetch, pause = attendre } = {}) {
+  let last, deja429 = false;
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, {
-        headers: { 'user-agent': UA, 'accept-language': 'fr-FR,fr;q=0.9,en;q=0.8', accept: 'text/html,application/xhtml+xml' },
+      const res = await fetchFn(url, {
+        headers: { 'user-agent': UA, 'accept-language': 'fr-FR,fr;q=0.9,en;q=0.8', accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8' },
         redirect: 'follow',
         signal: AbortSignal.timeout(20000),
       });
       if (!res.ok) {
         const txt = await res.text().catch(() => '');
-        // Page de vérification anti-robot (Vercel, Cloudflare…) : inutile d'insister, et on ne la contourne pas.
-        if (/Security Checkpoint|cf-chl|challenge-platform|captcha/i.test(txt)) { const e = new Error(`bloqué par une vérification anti-robot (HTTP ${res.status})`); e.definitif = true; throw e; }
-        throw new Error(`HTTP ${res.status}`);
+        // Page de vérification anti-robot (Vercel, Cloudflare, AWS…) : inutile d'insister, et on ne la contourne pas.
+        if (/Security Checkpoint|cf-chl|challenge-platform|captcha|awswaf/i.test(txt)) { const e = new Error(`bloqué par une vérification anti-robot (HTTP ${res.status})`); e.definitif = true; throw e; }
+        if (res.status === 429 && !deja429) { deja429 = true; await pause(delaiRetryAfter(res.headers?.get?.('retry-after'))); i--; continue; }
+        const e = new Error(res.status === 429 ? 'HTTP 429 (trop de requêtes, même après le délai demandé)' : `HTTP ${res.status}`);
+        // 403, 405, 429 répété : refus du site (robots), une 2e et une 3e tentative ne changent rien. 404 : page disparue.
+        if ([403, 404, 405, 410, 429].includes(res.status)) e.definitif = true;
+        throw e;
       }
       return await res.text();
     } catch (err) {
       last = err;
       if (err.definitif) break;
-      await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
+      if (i < tries - 1) await pause(2000 * (i + 1));
     }
   }
   throw last;
@@ -246,27 +273,88 @@ export function rubriqueDe(e) {
   return VILLES_FRANCE.some((v) => citeVille(t, v)) ? 'france' : '';
 }
 const VILLES_COTE = /\b(nice|cannes|antibes|juan|monaco|monte.?carlo|menton|cagnes|saint.?laurent.?du.?var|villeneuve.?loubet|grasse|mougins|le cannet|mandelieu|vallauris|golfe.?juan|beausoleil|villefranche|toulon|la seyne|hy[eè]res|six.?fours|sanary|bandol|fr[ée]jus|saint.?rapha[eë]l|sainte.?maxime|saint.?tropez|draguignan|puget|brignoles|la valette|la garde)\b/i;
-async function soireesBizouk(html) {
+/** Fiches Bizouk candidates d'une page de liste. Page d'accueil (nationale) : seulement celles dont la ville est sur la
+ * Côte ; page de la région PACA (« ?region=provence-alpes-cote-d-azur », 08/12/2026) : toutes, la ville est contrôlée sur
+ * la fiche (la carte ne donne que le nom du lieu). */
+export function liensBizouk(html, url = '') {
   const liens = new Map();
+  const region = /[?&]region=provence-alpes-cote-d-azur/.test(url);
   for (const m of html.matchAll(/<div class="[^"]*kicker[^"]*">([^<]*)<\/div>\s*<a[^>]+href="(https:\/\/www\.bizouk\.com\/events\/details\/[^"]+)"/g)) {
     const ville = (m[1].split('·').pop() || '').trim();
     if (VILLES_COTE.test(ville)) liens.set(m[2], ville);
   }
-  // Repli : toute fiche dont le texte voisin cite une ville de la Côte.
   for (const m of html.matchAll(/href="(https:\/\/www\.bizouk\.com\/events\/details\/[^"]+)"/g)) {
     if (liens.has(m[1])) continue;
+    if (region) { liens.set(m[1], ''); continue; }
+    // Repli : toute fiche dont le texte voisin cite une ville de la Côte.
     const autour = html.slice(Math.max(0, m.index - 600), m.index + 400).replace(/<[^>]+>/g, ' ');
     if (VILLES_COTE.test(autour)) liens.set(m[1], '');
   }
+  return [...liens.keys()];
+}
+export async function soireesBizouk(html, url = '', { lire = fetchHtml } = {}) {
   const evs = [];
-  for (const u of [...liens.keys()].slice(0, 30)) {
+  for (const u of liensBizouk(html, url).slice(0, 30)) {
     try {
-      await new Promise((r) => setTimeout(r, 1200));
-      const e = extractEvents(await fetchHtml(u, 2), { source: 'bizouk', baseUrl: u })[0];
+      await attendre(1200);
+      const e = extractEvents(await lire(u, 2), { source: 'bizouk', baseUrl: u })[0];
       if (e && VILLES_COTE.test(`${e.city} ${e.address} ${e.venue}`)) evs.push({ ...e, url: e.url || u });
     } catch { /* fiche illisible : ignorée */ }
   }
   return evs;
+}
+
+// allevents.in (08/12/2026) : les pages de ville ne contiennent plus de données structurées des soirées (0 lue depuis
+// des semaines) et « nice/all », « toulon/all » sont passées en 404. On lit les pages « parties » des villes de la Côte
+// (Nice : « nice-fr »), on garde les liens des soirées situées sur la Côte (la ville est dans l'adresse de la fiche), puis
+// on lit la fiche de chacune (JSON-LD : date et heure, lieu, adresse, affiche). Fiches gardées 7 jours
+// (contenus/allevents-pages.json), 40 nouvelles au plus par passage, une à la fois, espacées de 1,5 s.
+const VILLES_AE = /\b(nice|cannes|antibes|juan les pins|monaco|monte carlo|menton|cagnes sur mer|saint laurent du var|villeneuve loubet|grasse|mougins|le cannet|mandelieu|vallauris|golfe juan|beausoleil|villefranche sur mer|vence|saint paul de vence|cap d ail|eze|toulon|la seyne sur mer|hyeres|six fours les plages|sanary sur mer|bandol|frejus|saint raphael|sainte maxime|saint tropez|draguignan|la valette du var|la garde|roquebrune cap martin)\b/;
+/** Liens des fiches allevents d'une page de liste dont la ville (1er segment de l'adresse) est sur la Côte. */
+export function liensAllevents(html) {
+  const out = new Set();
+  for (const m of html.matchAll(/href="(https:\/\/allevents\.in\/([a-z0-9-]+)\/[^"/?#]+\/(\d{10,}))(?:[?#][^"]*)?"/gi)) {
+    const ville = m[2].toLowerCase().replace(/-/g, ' ').replace(/^st /, 'saint ').replace(/ city$/, '');
+    if (VILLES_AE.test(ville)) out.add(m[1]);
+  }
+  return [...out];
+}
+/** Soirée décrite par une fiche allevents (son JSON-LD), ou null. */
+export function soireeFicheAllevents(html, url) {
+  const evs = extractEvents(html, { source: 'allevents', baseUrl: url });
+  const id = (url.match(/\/(\d{10,})/) || [])[1];
+  const e = evs.find((x) => id && String(x.url).includes(id)) || evs[0];
+  return e ? { ...e, url: e.url || url } : null;
+}
+// Les pages « parties » d'allevents mélangent tout (chorales, jogging, ateliers, salons) : en plus des filtres communs, on
+// n'y garde que ce qui se présente comme une soirée (mêmes mots que pour l'API Eventbrite) et commence le soir (17 h à 5 h,
+// heure de Paris).
+const HEURE_PARIS = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' });
+export function soireeAllevents(e, { EST_SOIREE, PAS_SOIREE }) {
+  const t = `${e.name || ''} ${e.description || ''}`;
+  if (!EST_SOIREE.test(t) || PAS_SOIREE.test(t) || HORS_SOIREE_EB.test(t)) return false;
+  const d = new Date(e.start);
+  if (isNaN(d)) return false;
+  const h = parseInt(HEURE_PARIS.format(d), 10);
+  return h >= 17 || h < 5;
+}
+const fileAllevents = { p: Promise.resolve() };
+export async function soireesAllevents(html, url, vus = new Map(), nouvelles = { n: 0 }, { lire = fetchHtml, pause = 1500 } = {}) {
+  const evs = extractEvents(html, { source: 'allevents', baseUrl: url }); // si la page de liste en redonne un jour
+  for (const u of liensAllevents(html)) {
+    let d = vus.get(u);
+    if (d === undefined) {
+      if (nouvelles.n >= 40) continue;
+      nouvelles.n++;
+      // Une seule fiche à la fois pour tout allevents, même quand plusieurs villes sont lues en parallèle.
+      const tache = fileAllevents.p.then(async () => { await attendre(pause); return soireeFicheAllevents(await lire(u, 2), u); });
+      fileAllevents.p = tache.catch(() => {});
+      try { d = await tache; vus.set(u, d); } catch { continue; } // panne passagère : pas mise en cache, relue au passage suivant
+    }
+    if (d) evs.push(d);
+  }
+  const mots = await import('./recherche.mjs');
+  return dedupe(evs).filter((e) => soireeAllevents(e, mots));
 }
 
 // Pages de billetterie d'une autre région (Occitanie : rubrique du site seulement, jamais sur Instagram).

@@ -8,6 +8,7 @@ import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { extractEvents } from '../src/extract.mjs';
+import { liensAllevents, liensBizouk } from '../src/sources.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const alertes = [], R = { le: new Date().toISOString() };
@@ -100,7 +101,10 @@ await essai('sources', async () => {
   const cfg = JSON.parse(readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
   R.sources = {};
   for (const [source, urls] of Object.entries(cfg.sources || {})) for (const url of Array.isArray(urls) ? urls : []) {
-    try { const r = await get(url, { headers: { 'accept-language': 'fr-FR,fr;q=0.9' } }); const html = await r.text(); const n = r.ok ? extractEvents(html, { source, baseUrl: url }).length : 0; R.sources[url] = { http: r.status, soirees: n }; }
+    try { const r = await get(url, { headers: { 'accept-language': 'fr-FR,fr;q=0.9' } }); const html = await r.text(); // 08/12/2026 : allevents et Bizouk donnent des liens vers les fiches (lues ensuite par le robot), pas les soirées elles-mêmes :
+      // on compte ces liens (avant : toujours 0, la source paraissait morte).
+      const n = !r.ok ? 0 : source === 'allevents' ? liensAllevents(html).length : source === 'bizouk' ? liensBizouk(html, url).length : extractEvents(html, { source, baseUrl: url }).length;
+      R.sources[url] = { http: r.status, soirees: n, ...(['allevents', 'bizouk'].includes(source) ? { mesure: 'fiches de soirées de la Côte' } : {}) }; }
     catch (err) { R.sources[url] = { erreur: String(err.message || err).slice(0, 80) }; }
   }
   const muettes = Object.entries(R.sources).filter(([, s]) => !s.soirees);

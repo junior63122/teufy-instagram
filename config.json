@@ -71,21 +71,25 @@
    "https://www.eventbrite.fr/d/france--toulon/music--events/"
   ],
   "bizouk": [
-   "https://www.bizouk.com/"
+   "https://www.bizouk.com/",
+   "https://www.bizouk.com/?region=provence-alpes-cote-d-azur"
   ],
   "allevents": [
-   "https://allevents.in/nice/all",
-   "https://allevents.in/cannes/all",
-   "https://allevents.in/antibes/all",
-   "https://allevents.in/toulon/all",
-   "https://allevents.in/saint-tropez/all",
-   "https://allevents.in/frejus/all"
+   "https://allevents.in/nice-fr/parties",
+   "https://allevents.in/cannes/parties",
+   "https://allevents.in/antibes/parties",
+   "https://allevents.in/monte-carlo/parties",
+   "https://allevents.in/menton/parties",
+   "https://allevents.in/frejus/parties",
+   "https://allevents.in/saint-tropez/parties",
+   "https://allevents.in/la-seyne-sur-mer/parties"
   ],
   "xceed": [
    "https://xceed.me/fr/nice/events",
    "https://xceed.me/fr/cannes/events",
    "https://xceed.me/fr/monaco/events"
   ],
+  "_note_08_12": "Réparation du 08/12/2026 : allevents lu par ses pages « parties » (Nice = nice-fr ; Toulon et Saint-Raphaël n'ont plus de page, la Seyne couvre le Var ouest) puis la fiche de chaque soirée ; Bizouk aussi par sa page région PACA. Shotgun (vérification anti-robot Vercel) et Eventbrite (refus HTTP 405 des serveurs de GitHub) ne sont pas contournés : Eventbrite passe par son API officielle (src/api-billetteries.mjs).",
   "_note_20_11": "Billetteries ajoutées le 20/11/2026 (concerts, festivals, soirées). Chacune est testée chaque jour par outils/veille-technique.mjs : une source qui ne donne plus rien est réparée ou remplacée."
  },
  "calendrier_explication": "Chaque ligne = une publication. jour : 1 = lundi … 7 = dimanche. rang : 1 = premier de ce jour dans le mois… (1 à 5). Depuis le 11 novembre 2026 (relance du compte après un an d'inactivité) : 1 publication par jour, 7 par semaine. Lundi : carrousel des sorties de la semaine ; jeudi : « Édition Tekno » (soirées techno underground des 7 prochains jours : hard techno, tekno, acid, tribe, psytrance, jamais de house) ; mardi, samedi, dimanche : reel « Flash » (astuce, explicatif, humour, actu) ; mercredi : reel « Tendance » (format viral repéré par la veille : POV, types de personnes, devinette… fait pour être partagé et toucher les non-abonnés) ; vendredi : bon plan ou débat en alternance. Les annonces exceptionnelles passent en plus par la veille (2 par jour au maximum). Heure : apprise par le cerveau (créneaux_utc). Titres calculés sur les dates réelles des soirées (cette semaine, ce week-end, en novembre, du 13 au 18 novembre).",
