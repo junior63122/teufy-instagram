@@ -8,6 +8,7 @@
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { filtrerAgenda, horsSoiree } from './filtre-agenda.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -110,6 +111,8 @@ export function corrigerVilles(events) {
 
 /** Intéresse un public jeune : jamais d'orgue, de thé dansant, de chorale… ; en journée, une vraie sortie (day party, concert…). */
 export function pourJeunes(e) {
+  // 08/12/2026 (panel) : ventriloque, atelier sketch, rencontres, Holiday on Ice… ne sont pas des soirées (src/filtre-agenda.mjs).
+  if (horsSoiree(e)) return false;
   const t = texte(e);
   // Une vraie marque de soirée l'emporte (« ce quatuor envoie des basses funk », « DJ Dezze Recital aux platines »).
   if (PAS_JEUNE.test(t) && !SOIREE_JEUNE.test(t)) return false;
@@ -158,7 +161,12 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const exclu = (e) => weekEndIncoherent(e) || !pourJeunes(e) || titreDateIncoherente(e) || estCorrigee(e) || /\*{2,}/.test(e.name);
   const faux = corriges.filter(exclu);
   for (const e of faux.filter((e) => titreDateIncoherente(e) || estCorrigee(e))) log(`  Contrôle : « ${e.name} » écartée (${estCorrigee(e) ? 'signalée par le contrôle des données' : 'le titre annonce une autre date'}).`);
-  const fusion = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe);
-  log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion.length} doublon(s) fusionné(s).`);
+  const fusion0 = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe);
+  // 08/12/2026 (panel) : texte d'une autre soirée, prix ou promesse faux, urgence, styles non confirmés, liens génériques ou
+  // morts, doublons sans heure et annonces répétées (src/filtre-agenda.mjs).
+  const { soirees: fusion, ecartees } = filtrerAgenda(fusion0);
+  for (const x of ecartees.filter((x) => x.raison !== 'pas une soirée')) log(`  Contrôle : « ${x.name} » écartée (${x.raison}).`);
+  for (const e of fusion) if (e._description_retiree) log(`  Contrôle : texte de « ${e.name} » retiré (${e._description_retiree}).`);
+  log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion0.length} doublon(s) fusionné(s).`);
   return fusion;
 }
