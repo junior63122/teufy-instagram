@@ -101,6 +101,16 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   format de secours si un post ne se prépare pas ; quota de l'API gardé pour les publications. Contrôle quotidien par Claude
   (tâche programmée) : lire le journal et les passages du jour, réparer ce qui a cassé, et vérifier que la réparation marche.
   Les reels portent la pastille « RÉEL » sur leur couverture (on les distingue des posts dans la grille).
+- **Revue visuelle du site complet** (directeur, 08/12/2026 : « le site ne rend pas beau, on dirait une vieille web app, tu l'as
+  fait tester par des designers ? » puis « ta veille doit être faite sur le site complet ! ») : les robots vérifient que tout
+  MARCHE, pas que c'est BEAU. Chaque lundi (et après toute modification visible), `node outils/revue-visuelle.cjs` (site servi par
+  `outils/serveur-local.cjs`) : capture de chaque modèle de page sur téléphone et ordinateur, planche contact
+  `out/revue-visuelle/<date>/index.html`, et règles vérifiées : jamais de décor par-dessus un texte, de vraies affiches de soirée
+  au premier écran des pages d'agenda, pas de grand vide, pas de texte coupé ni de débordement, zones tactiles assez grandes, pas
+  d'image déformée. Puis regarder la planche à l'œil avec le test des 15 000 personnes (est-ce que ça donne envie ? est-ce que ça
+  fait pro, comme Shotgun ou Dice ?), corriger, et envoyer au directeur les captures avant / après de toute grosse modification
+  visuelle avant de la mettre en ligne. Aucun designer ni test humain n'a encore validé le site : le dire, et proposer des tests
+  avec de vraies personnes (5 jeunes de 18 à 25 ans, 10 minutes chacun).
 - **Test des 15 000 personnes** (directeur, 08/12/2026, guide « Où manger à 4 h » jugé nul : « aucun visuel des lieux, juste le nom
   sans le style de nourriture ; avant de poster, demande-toi si 15 000 personnes tombent dessus, que vont-ils se dire, est-ce que ça
   donne envie, est-ce que c'est pertinent ») : avant tout post (et avant d'ajouter ou de garder un format), se poser ces questions ;

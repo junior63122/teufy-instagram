@@ -261,6 +261,11 @@ Ne rajoute pas des animations uniquement pour augmenter artificiellement la note
 
 ## 9. RESPONSIVE DESIGN ET COMPATIBILITÉ MULTI-APPAREILS
 
+> **Ajout du directeur (08/12/2026)** : revue visuelle du site COMPLET à chaque audit : `node outils/revue-visuelle.cjs`
+> (toutes les pages, téléphone et ordinateur, planche contact `out/revue-visuelle/<date>/index.html`), puis regard à l'œil :
+> est-ce beau, pro, est-ce que ça donne envie ? Aucun décor sur un texte, de vraies affiches au premier écran, pas de grand vide.
+
+
 Le site doit être entièrement vérifié sur ordinateur, tablette et smartphone.
 
 Teste plusieurs résolutions et formats d’écran, en portrait et en paysage lorsque cela est pertinent.
