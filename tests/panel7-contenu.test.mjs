@@ -117,3 +117,19 @@ test('panel7 : /festivals/ hors saison sans bloc vide (une phrase en tête du gu
   assert.match(src, /const horsSaison = \(html\) => \(soirees\.length \? html :/);
   assert.doesNotMatch(src, /`<p class="vide">\$\{esc\(t\.festAgendaVide\)\}<\/p>`/);
 });
+
+test('panel7 : « Voir plus » sans « N left » ni « quedan » (aligné sur app.js)', () => {
+  for (const l of LANGUES) {
+    assert.match(TXT[l].js.voirPlus, /\{n\}/, l);
+    assert.doesNotMatch(TXT[l].js.voirPlus, /left|quedan|ancora|encore|متبقية|还有/, l);
+    assert.doesNotMatch(TXT[l].resultats, /\(s\)|\/i/, l);
+  }
+});
+
+test('panel7 : âge minimum de la soirée (lot données) affiché avant celui du lieu, jamais inventé', () => {
+  const avec = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: {}, chemin: 'soiree/essai/', s: S({ age_min: 18 }), soirees: [], maj: '', lieux: [] });
+  assert.match(avec, />18\+</);
+  const sans = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: {}, chemin: 'soiree/essai/', s: S({ age_min: 99 }), soirees: [], maj: '', lieux: [] });
+  assert.doesNotMatch(sans, />99\+</);
+  assert.match(readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8'), /age_min: ageMinSoiree\(e\.age_min\)/);
+});

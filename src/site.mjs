@@ -911,7 +911,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; return m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
-      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: propreTexte(e.accroche), description: propreTexte(e.description), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true,
+      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: propreTexte(e.accroche), description: propreTexte(e.description), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, age_min: ageMinSoiree(e.age_min), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       instagram: comptesConfirmes(e)[0] || '', organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
     };
@@ -2385,7 +2385,7 @@ function presentation(s, { t, L, lieu }) {
   if (s.instagram) p.push(`La soirée est portée par ${s.organisateur || `@${s.instagram}`}${s.organisateur ? ` (@${s.instagram})` : ''} : c'est sur leur Instagram que tombent les dernières annonces (line-up, horaires, préventes).`);
   if (L?.description) p.push(`Le lieu : ${String(L.description).replace(/\s+/g, ' ').trim().replace(/([^.!?])$/, '$1.')}`);
   const d = detailsDuLieu(s);
-  const pratique = [d?.dress_code && `dress code ${String(d.dress_code).toLowerCase()}`, d?.age_min && `âge minimum ${String(d.age_min).toLowerCase()}`].filter(Boolean);
+  const pratique = [d?.dress_code && `dress code ${String(d.dress_code).toLowerCase()}`, ageMinSoiree(s.age_min) ? `interdite aux moins de ${ageMinSoiree(s.age_min)} ans` : d?.age_min && `âge minimum ${String(d.age_min).toLowerCase()}`].filter(Boolean);
   // Le prix est déjà dans l'en-tête et la barre Billets : ici seulement la comparaison des billetteries et les infos pratiques.
   p.push(`${s.offres?.length >= 2 ? `La soirée est en vente sur ${s.offres.length} billetteries : compare les prix juste en dessous. ` : ''}${pratique.length ? `À savoir : ${liste(pratique)}. ` : ''}Ajoute-la à ton agenda, envoie-la à tes potes, et rendez-vous ${lieu ? 'sur place' : 'là-bas'}.`);
   return `<div class="presentation">${p.map((x) => `<p>${esc(x)}</p>`).join('')}</div>`;
@@ -2419,14 +2419,16 @@ function carteOrga(s, { t, tr = (x) => x, base = '', lang = 'fr', L = null, lieu
   if (L?.slug) return ''; // la carte « Le lieu » (page Teufy du lieu, horaires) est déjà sur la fiche
   return `<a class="orga-carte orga-lieu" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu || [nom, s.ville].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${ICO_ORGA}<span class="orga-txt"><small>${esc(t.lieuSoiree)}</small><b>${esc(nom)}</b>${ville ? `<em>${esc(ville)}</em>` : ''}</span><span class="orga-cta">${esc(t.itineraire)} →</span></a>`;
 }
+// Âge minimum relevé sur la soirée elle-même (lot données, 08/12/2026) : un nombre plausible seulement (16 à 25), sinon rien.
+export const ageMinSoiree = (x) => { const n = Number(x); return Number.isInteger(n) && n >= 16 && n <= 25 ? n : null; };
 // Infos pratiques de la fiche (08/12/2026, panel tour 6 : trois cases « non précisé » à la suite faisaient une fiche à moitié
 // vide). Seules les infos connues sont en cases (dress code, âge, verres, heure de fin) ; les inconnues tiennent sur une ligne
 // discrète. Accès fauteuil : jamais relevé (décision du directeur), mais la ligne donne un vrai moyen de demander (Instagram ou
 // site du lieu, sa page Teufy, sinon l'Instagram de l'organisateur), jamais « appelle le lieu » sans numéro. Rien d'inventé.
 function infosPratiques(s, { t, tr = (x) => x, base = '', lang = 'fr', L = null } = {}) {
-  const d = detailsDuLieu(s), fin = finConnue(s);
-  const cases = [[tr('Dress code'), d?.dress_code && tr(d.dress_code)], [t.ageMin, d?.age_min && tr(d.age_min)], [tr('Verres'), d?.prix_verre && tr(d.prix_verre)], [t.finSoiree, fin ? heure(s.fin, t) : '']].filter((x) => x[1]);
-  const inconnus = [!d?.age_min ? t.ncAge : '', !fin ? t.ncFin : ''].filter(Boolean);
+  const d = detailsDuLieu(s), fin = finConnue(s), age = ageMinSoiree(s.age_min) ? `${ageMinSoiree(s.age_min)}+` : d?.age_min ? tr(d.age_min) : ''; // celui de la soirée d'abord
+  const cases = [[tr('Dress code'), d?.dress_code && tr(d.dress_code)], [t.ageMin, age], [tr('Verres'), d?.prix_verre && tr(d.prix_verre)], [t.finSoiree, fin ? heure(s.fin, t) : '']].filter((x) => x[1]);
+  const inconnus = [!age ? t.ncAge : '', !fin ? t.ncFin : ''].filter(Boolean);
   const ext = ' target="_blank" rel="noopener"';
   const contact = L?.instagram ? `<a href="https://www.instagram.com/${esc(L.instagram)}/"${ext}>${esc(t.accesLieuInsta)} <bdi dir="ltr">@${esc(L.instagram)}</bdi></a>`
     : L?.site && /^https?:\/\//.test(L.site) ? `<a href="${esc(L.site)}"${ext}>${esc(t.accesLieuSite)}</a>`
