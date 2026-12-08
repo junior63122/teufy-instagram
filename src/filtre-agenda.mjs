@@ -229,8 +229,27 @@ export function titreVerifie(nom) {
   return garde.length >= 6 ? garde : n;
 }
 
+// Tour 6 (08/12/2026, High Winter) : « Jeudi 17 décembre @ High club - NICE. Thursday December 17th @ High club - NICE. …
+// Entrance fee 15€ on site » recopié en bloc sur la fiche française : quand un texte est écrit en français ET en anglais, on
+// garde seulement les phrases françaises (les autres langues du site sont traduites à partir du français).
+const MOTS_FR = new Set(['le', 'la', 'les', 'des', 'une', 'est', 'et', 'du', 'au', 'aux', 'pour', 'avec', 'dans', 'sur', 'ton', 'ta', 'tes', 'nous', 'vous', 'qui', 'que', 'pas', 'de', 'un', 'en', 'entree', 'soiree', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche', 'janvier', 'fevrier', 'avril', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'decembre', 'sur', 'place', 'billets', 'partir', 'jusqu', 'ouverture', 'gratuit', 'gratuite', 'ce', 'cette', 'ces', 'il', 'elle', 'son', 'sa', 'ses', 'par', 'plus', 'tout', 'toute', 'nuit', 'soir', 'ou', 'mais']);
+const MOTS_EN = new Set(['the', 'and', 'is', 'are', 'for', 'with', 'in', 'on', 'your', 'you', 'we', 'our', 'to', 'of', 'at', 'this', 'that', 'will', 'be', 'from', 'entrance', 'fee', 'tickets', 'night', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'january', 'february', 'april', 'june', 'july', 'august', 'september', 'october', 'december', 'site', 'free', 'doors', 'open', 'until', 'join', 'us', 'party', 'st', 'nd', 'rd', 'th']);
+const langueDe = (p) => {
+  const mots = sansAccent(p).replace(/['’]/g, ' ').split(/[^a-z0-9]+/).filter(Boolean).map((w) => w.replace(/^\d+(st|nd|rd|th)$/, '$1'));
+  const fr = mots.filter((w) => MOTS_FR.has(w)).length + (/[éèêàùçœ]/i.test(p) ? 1 : 0), en = mots.filter((w) => MOTS_EN.has(w)).length;
+  return fr > en ? 'fr' : en > fr ? 'en' : '';
+};
+export function uneSeuleLangue(s) {
+  const ps = phrases(s);
+  if (ps.length < 2) return String(s || '');
+  const l = ps.map(langueDe);
+  const fr = ps.filter((p, i) => l[i] === 'fr').join(' ');
+  if (fr.length < 25 || !l.includes('en')) return String(s || '');
+  return ps.filter((p, i) => l[i] !== 'en').join(' ');
+}
+
 /** Texte affiché d'une soirée (description ou accroche) : urgence, promesses, prix faux et fautes retirés. */
-export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(s), e))).replace(/\s{2,}/g, ' ').trim(); }
+export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(uneSeuleLangue(s)), e))).replace(/\s{2,}/g, ' ').trim(); }
 
 // --- Tour 5 du panel (08/12/2026) ---------------------------------------------------------------------------------------
 // Titres bruts des billetteries (« Urban Nation | Hip Hop Music - Stann 09.12 », « Nice | Char Bell | 11 December @ Casino De
@@ -262,10 +281,18 @@ export function titrePropre(e) {
 // Phrases creuses (« le before qui met le feu », « du tech-house qui fait vibrer la piste », « Deux DJs techno (non nommés) ») :
 // la tournure est retirée ; une phrase qui n'existe que pour elle part.
 const PROPOSITION_CREUSE = /\s*,?\s*(?:qui|pour)\s+(?:met|mettent|mettra|mettront|va mettre|vont mettre|fait|font|fera|feront|va faire|vont faire)\s+(?:le feu|vibrer)(?:\s+(?:[àa]|au|aux|sur)?\s*(?:la|le|les|l['’]|ton|ta|tes)?\s*(?:piste|dancefloor|club|salle|foule|nuit|soir[ée]e|sc[eè]ne|murs|public|c[oœ]urs?)\b)?/gi;
-const CREUX = /\b(?:met(?:tent|tra|tront)?|mettre)\s+le feu\b|\b(?:fait|font|fera|feront|faire)\s+vibrer\b|\bnon[\s-]nomm[ée]s?\b|\bnon identifi[ée]s?\b/i;
+const CREUX = /\benflamm|\b(?:met(?:tent|tra|tront)?|mettre)\s+le feu\b|\b(?:fait|font|fera|feront|faire)\s+vibrer\b|\bnon[\s-]nomm[ée]s?\b|\bnon identifi[ée]s?\b/i;
+// Tour 6 (08/12/2026) : « DJ SEVEN & DJ BL4KOS enflamment le Boka Club » (11 pages), « viennent enflammer le club », « rave
+// enflammées » : verbe neutre (« jouent au Boka Club »), adjectif retiré ; une autre tournure en « enflamm- » fait partir la phrase.
+const ART_LIEU = { le: 'au ', la: 'à la ', "l'": "à l'", 'l’': 'à l’', les: 'aux ' };
+const sansEnflamme = (p) => p
+  .replace(/\b(enflamm(?:e|ent))\s+les platines\b/gi, (m, v) => (/ent$/i.test(v) ? 'sont aux platines' : 'est aux platines'))
+  .replace(/\b(viennent|vient|va|vont|venir)\s+enflammer\s+(le|la|l['’]|les)\s*/gi, (m, v, a) => `${v} jouer ${ART_LIEU[a.toLowerCase()]}`)
+  .replace(/\benflamm(e|ent)\s+(le|la|l['’]|les)\s*/gi, (m, f, a) => `${f.toLowerCase() === 'ent' ? 'jouent' : 'joue'} ${ART_LIEU[a.toLowerCase()]}`)
+  .replace(/\s+enflamm[ée]e?s?\b/gi, '');
 export function sansPhrasesCreuses(s) {
   return phrases(s).map((p) => {
-    let x = p.replace(PROPOSITION_CREUSE, '').replace(/\s*,?\s*\btr[eè]s attendue?s?\b/gi, '').replace(/\s+([,.])/g, '$1').replace(/,\s*([.!?])$/, '$1');
+    let x = sansEnflamme(p).replace(PROPOSITION_CREUSE, '').replace(/\s*,?\s*\btr[eè]s attendue?s?\b/gi, '').replace(/\s+([,.])/g, '$1').replace(/,\s*([.!?])$/, '$1');
     if (CREUX.test(x)) return '';
     return x.trim();
   }).filter((x) => x && /[a-z0-9]/i.test(x)).join(' ');
@@ -358,6 +385,8 @@ export function horsSoiree(e) {
 const TECHNO_TAG = /techno|tekno|hardtek|acid|hard ?groove|schranz|industrial|rave|psytrance|trance|gabber|hardcore|tribe|mental|minimal|\bhard\b/;
 const TECHNO_TXT = /techno|tekno|hardtek|acid|rave|schranz|hard ?groove|industrial|psytrance|trance|gabber|hardcore|tribe|warehouse|minimal|\bbpm\b|berlin|mental|kick/;
 const SHATTA_TAG = /shatta|dancehall|reggae|\bdub\b|sound ?system|bouyon|kompa|zouk|soca|afro|amapiano|baile|caribb|carib/;
+const ROCK_TAG = /\brock\b|blues|\bmetal\b|\bpunk\b|grunge|stoner/;
+const ROCK_TXT = /\brock\b|blues|\bmetal\b|\bpunk\b|grunge|stoner/;
 const SHATTA_TXT = /shatta|dancehall|reggae|\bdub\b|sound ?system|bouyon|kompa|zouk|soca|afro|amapiano|baile|cara[iï]b|caribb|antill|tropical/;
 
 /** Étiquettes de style que le texte de la soirée ne confirme pas : retirées (seulement quand il y a un vrai texte). */
@@ -371,11 +400,17 @@ export function stylesVerifies(e) {
   // Tour 4 (08/12/2026) : Mungo's Hi Fi toujours affiché « Techno · House » ; une soirée sound system / dub n'est ni techno ni house
   // (sauf si son titre le dit), et les phrases du texte qui la disent techno (écrites par la recherche web) sont retirées.
   const houseTitre = /house/.test(sansAccent(e.name || ''));
-  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || !TECHNO_TXT.test(txt))) || (soundSystem && /house/.test(n) && !houseTitre) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
+  // Tour 6 (08/12/2026) : Mungo's Hi Fi encore sous le filtre Techno (6e tour) et sur House par « électro » ; un sound system
+  // n'est ni techno, ni house, ni électro (sauf si son titre le dit). Concert rock / blues (Thursday Live Sessions · Dirty Deep,
+  // « heavy blues rock ») présenté par la recherche web comme « deep house et techno » : étiquettes et phrases électro retirées.
+  const titre = sansAccent(e.name || '');
+  const rock = !soundSystem && tags.some((t) => ROCK_TAG.test(sansAccent(t))) && ROCK_TXT.test(sansAccent(`${e.name || ''} ${e.accroche || ''}`)) && !/techno|tekno|house|electro|\bdj\b/.test(titre);
+  const electroHorsTitre = (n) => /electro/.test(n) && !/electro/.test(titre);
+  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || rock || !TECHNO_TXT.test(txt))) || ((soundSystem || rock) && (/house|disco/.test(n) && !houseTitre)) || ((soundSystem || rock) && electroHorsTitre(n)) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
   const retires = tags.filter(retirer);
   let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
-  if (soundSystem) {
-    const sans = (s) => phrases(s).filter((p) => !/techno|tekno/.test(sansAccent(p))).join(' ');
+  if (soundSystem || rock) {
+    const sans = (s) => phrases(s).filter((p) => !(rock ? /techno|tekno|house|\bdjs?\b|beats?\b/ : /techno|tekno/).test(sansAccent(p))).join(' ');
     const d = sans(x.description), a = sans(x.accroche);
     if (d !== (x.description || '') || a !== (x.accroche || '')) x = { ...x, ...(x.description != null ? { description: d } : {}), ...(x.accroche != null ? { accroche: a } : {}) };
   }
@@ -597,6 +632,116 @@ export function artistesDuTitre(e) {
   return noms.slice(0, 4);
 }
 
+// --- Lieux (08/12/2026, panel tour 6) ----------------------------------------------------------------------------------
+// L'Antre écrit de 5 façons (« L’Antre », « L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice », « L'Antre Bar Electro Bar à
+// Cocktails », « BEFORE - L’Antre »…), Wado X L'Antre 2 placé ~900 m plus loin (autre nom, autre point), IPN affiché
+// « 23 Cours Sextius, 13100 Aix-en-Provence ». Un seul nom par lieu : adresse et ville sorties du nom (l'adresse va dans
+// `address` si elle manque), « BEFORE - » retiré, variantes ramenées au nom connu (annuaire OpenStreetMap, lieux vérifiés, ou
+// l'écriture la plus fréquente). Un nom n'est jamais inventé : une adresse seule reste une adresse, sauf si le texte de la
+// soirée nomme le club (« le club IPN »).
+const RE_ADRESSE = /^\s*\d{1,4}\s*(?:bis|ter)?\s*,?\s*(?:rue|av(?:enue)?\.?|boulevard|bd|cours|place|pl\.|quai|chemin|route|all[ée]e|impasse|promenade|esplanade|traverse|mont[ée]e)\b|\b\d{5}\b/i;
+const MOTS_VIDES_LIEU = new Set(['le', 'la', 'les', 'l', 'the', 'club', 'bar', 'pub', 'de', 'du', 'des', 'd', 'a', 'au']);
+const motsDuLieu = (x, ville = '') => {
+  const v = new Set(sansAccent(ville).split(/[^a-z0-9]+/).filter((w) => w.length >= 3));
+  return sansAccent(x).replace(/['’]/g, ' ').split(/[^a-z0-9]+/).filter((w) => w && !MOTS_VIDES_LIEU.has(w) && !v.has(w));
+};
+const cleDuLieu = (x, ville = '') => motsDuLieu(x, ville).join('');
+const estVille = (x, ville = '') => { const n = sansAccent(x).replace(/[\s‑-]+/g, ' ').trim(); return VILLES_TITRE.test(n) || /^vieux nice$/.test(n) || (ville && n === sansAccent(ville).replace(/[\s‑-]+/g, ' ').trim()); };
+const PLUSIEURS_LIEUX = /\s(?:&|et|x|\+)\s|\(|\//i;
+let LIEUX_CONNUS;
+function lieuxConnus() {
+  if (LIEUX_CONNUS) return LIEUX_CONNUS;
+  const m = new Map();
+  for (const l of [...(lire('contenus/lieux-manuels.json', {}).lieux || []), ...(lire('contenus/lieux-osm.json', {}).lieux || [])]) {
+    const k = `${sansAccent(l.ville || '')}|${cleDuLieu(l.nom, l.ville)}`;
+    if (l.nom && cleDuLieu(l.nom, l.ville).length >= 3 && !m.has(k)) m.set(k, l.nom);
+  }
+  return (LIEUX_CONNUS = m);
+}
+/** Nom de lieu sans adresse, ville ni « BEFORE - » ; l'adresse retirée est rendue à part. */
+export function lieuSansAdresse(e) {
+  const v0 = String(e?.venue || '').replace(/\s+/g, ' ').trim();
+  if (!v0) return { venue: v0, adresse: '' };
+  const v = v0.replace(/^(?:before|after|warm.?up)\s*[-–—:]\s*/i, '');
+  const morceaux = v.split(/\s+[–—-]\s+|\s*,\s+/);
+  const adresse = morceaux.filter((x) => RE_ADRESSE.test(x)).join(', ');
+  const garde = morceaux.filter((x) => !RE_ADRESSE.test(x) && !estVille(x, e.city));
+  if (garde.length) return { venue: garde.join(' – '), adresse };
+  // Adresse seule : le nom du club seulement s'il est écrit dans le texte de la soirée.
+  const m = `${e.accroche || ''} ${e.description || ''}`.match(/\b(?:[Ll]e|[Dd]u|[Aa]u|[Dd]ans le) club ([A-Z0-9][\w’'-]{1,24}(?: [A-Z0-9][\w’'-]{1,24}){0,2})(?=[\s.,;:!?)]|$)/);
+  if (m && !RE_ADRESSE.test(m[1]) && !estVille(m[1], e.city)) return { venue: m[1], adresse: adresse || v };
+  return { venue: v, adresse: '' };
+}
+/** Un seul nom par lieu dans la liste (par ville). */
+export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
+  const etape1 = events.map((e) => {
+    if (!e || !e.venue) return e;
+    const { venue, adresse } = lieuSansAdresse(e);
+    if (venue === e.venue) return e;
+    return { ...e, venue, _lieu_source: e.venue, ...(adresse && !e.address ? { address: adresse } : {}) };
+  });
+  // Même adresse qu'une soirée dont le texte nomme le club (IPN, 23 Cours Sextius) : même lieu.
+  const parAdresse = new Map();
+  for (const e of etape1) if (e?._lieu_source && e.address && e.venue !== e._lieu_source && RE_ADRESSE.test(e._lieu_source) && !lieuSansAdresse({ ...e, venue: e._lieu_source, accroche: '', description: '' }).adresse) parAdresse.set(cleDuLieu(e._lieu_source), e.venue);
+  for (let i = 0; i < etape1.length; i++) {
+    const e = etape1[i]; const nom = e?.venue && !e._lieu_source && parAdresse.get(cleDuLieu(e.venue));
+    if (nom) etape1[i] = { ...e, venue: nom, _lieu_source: e.venue, ...(!e.address ? { address: e.venue } : {}) };
+  }
+  // Écritures par ville et par clé (« L’Antre » / « L'Antre » / « L'ANTRE »).
+  const ecritures = new Map();
+  for (const e of etape1) {
+    if (!e?.venue) continue;
+    const k = `${sansAccent(e.city || '')}|${cleDuLieu(e.venue, e.city)}`;
+    if (!ecritures.has(k)) ecritures.set(k, new Map());
+    const n = ecritures.get(k); n.set(e.venue, (n.get(e.venue) || 0) + 1);
+  }
+  const total = (k) => [...(ecritures.get(k)?.values() || [])].reduce((a, b) => a + b, 0);
+  // Écriture gardée : jamais tout en capitales s'il y a mieux (« Frigo 16 » plutôt que « FRIGO 16 »), puis le nom de l'annuaire,
+  // puis la plus fréquente, puis la plus courte.
+  const capitales = (x) => x === x.toUpperCase() && /[A-Z]{3}/.test(x);
+  const nomDe = (k) => [...new Map([...(connus.has(k) ? [[connus.get(k), 0]] : []), ...(ecritures.get(k) || new Map())])]
+    .sort((a, b) => capitales(a[0]) - capitales(b[0]) || (b[0] === connus.get(k)) - (a[0] === connus.get(k)) || b[1] - a[1] || a[0].length - b[0].length)[0]?.[0];
+  const existe = (k) => ecritures.has(k) || connus.has(k);
+  return etape1.map((e) => {
+    if (!e?.venue) return e;
+    const ville = sansAccent(e.city || ''), mots = motsDuLieu(e.venue, e.city), k = `${ville}|${mots.join('')}`;
+    let cible = k;
+    if (!PLUSIEURS_LIEUX.test(e.venue)) {
+      const parts = e.venue.split(/\s+[–—-]\s+/);
+      // « Le Dix-Huit - Adresse d'Expériences », « KOSMA - Live Club » : le premier morceau est un lieu connu, le reste n'en est pas un.
+      const k1 = `${ville}|${cleDuLieu(parts[0], e.city)}`;
+      if (parts.length > 1 && k1 !== k && cleDuLieu(parts[0], e.city).length >= 3 && existe(k1) && !parts.slice(1).some((x) => existe(`${ville}|${cleDuLieu(x, e.city)}`))) cible = k1;
+      else {
+        // « L'Antre Bar Electro Bar à Cocktails » : commence par un lieu connu de l'annuaire, ou plus souvent écrit ainsi.
+        for (let i = mots.length - 1; i >= 1; i--) {
+          const kp = `${ville}|${mots.slice(0, i).join('')}`, reste = `${ville}|${mots.slice(i).join('')}`;
+          if (mots.slice(0, i).join('').length >= 3 && (connus.has(kp) || total(kp) > total(k)) && !existe(reste)) { cible = kp; break; }
+        }
+      }
+    }
+    const nom = nomDe(cible);
+    if (!nom || nom === e.venue) return e;
+    return { ...e, venue: nom, _lieu_source: e._lieu_source || e.venue };
+  });
+}
+
+// Titres bruts « L’Antre – Hard Techno / Rave – Je-Dis-Techno », « Hard Industrial Techno – BEFORE - L’Antre » : le lieu et le
+// style sont affichés à part sur la carte.
+const MOTS_STYLE = new Set(['hard', 'techno', 'tekno', 'rave', 'new', 'neo', 'progressive', 'psytrance', 'psy', 'trance', 'house', 'tech', 'deep', 'acid', 'minimal', 'industrial', 'berlin', 'berlinoise', 'melodic', 'afro', 'shatta', 'dancehall', 'hip', 'hop', 'rap', 'rnb', 'latino', 'reggaeton', 'disco', 'electro', 'groove', 'hardgroove', 'bounce', 'mental', 'tribe', 'hardtek', 'dub', 'bass', 'drum', 'and', 'et']);
+const styleSeul = (x) => { const w = sansAccent(x).split(/[^a-z0-9]+/).filter(Boolean); return w.length > 0 && w.every((m) => MOTS_STYLE.has(m)); };
+export function titreSansLieu(e) {
+  const n = String(e?.name || '');
+  const cle = cleDuLieu(e?.venue || '', e?.city), cleSource = cleDuLieu(e?._lieu_source || '', e?.city);
+  if (cle.length < 3) return n;
+  const estLieu = (x) => { const c = cleDuLieu(x, e.city); return c === cle || (cleSource && c === cleSource); };
+  let parts = n.split(/\s+[–—-]\s+/);
+  if (parts.length < 2) return n;
+  if (parts.length >= 3 && estLieu(parts[0]) && styleSeul(parts[1])) parts = parts.slice(2);
+  if (parts.length >= 2 && estLieu(parts[parts.length - 1])) parts = parts.slice(0, -1);
+  const t = parts.join(' – ').trim();
+  return t.length >= 3 && t !== n.replace(/\s+[–—-]\s+/g, ' – ') && !titreGenerique(t, e.venue) ? t : n;
+}
+
 // --- Tout ensemble ------------------------------------------------------------------------------------------------------
 /**
  * Applique les règles 1 à 6 à une liste de soirées (déjà nettoyées par qualite-soirees : dates corrigées).
@@ -604,14 +749,14 @@ export function artistesDuTitre(e) {
  */
 export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(), morts = liensMorts() } = {}) {
   const ecartees = [], gardees = [];
-  for (const e0 of events) {
+  for (const e0 of lieuxNormalises(events)) {
     if (horsSoiree(e0)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'pas une soirée' }); continue; }
     const ailleurs = lieuAilleurs(e0, lieux);
     if (ailleurs) { ecartees.push({ name: e0.name, start: e0.start, raison: `lieu connu à ${ailleurs}` }); continue; }
     let e = liensPropres(e0, morts);
     // Soirée qui ne tient qu'à un lien inventé (source Songkick, aucune autre adresse) : rien ne prouve qu'elle existe.
     if (e0.url && lienInvente(e0.url, e0) && !e.url && !(e.offres || []).length && !(e.sources_sites || []).some((x) => !/songkick|bandsintown/i.test(x) && x !== e0.source_site)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'source non vérifiable (lien inventé)' }); continue; }
-    const titre = titrePropre({ ...e, name: titreVerifie(e.name) });
+    const titre = titreSansLieu({ ...e, name: titrePropre({ ...e, name: titreVerifie(e.name) }) });
     if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
     const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description);
     const a = dateContredite(e, e.accroche) || lieuContredit(e, e.accroche, lieux);
