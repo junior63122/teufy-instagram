@@ -1,20 +1,10 @@
 {
- "le": "2026-12-08T10:15:59.394Z",
+ "le": "2026-12-08T11:17:40.069Z",
  "jours": [
   {
    "date": "2026-12-08",
    "pause": null,
-   "publications": [
-    {
-     "id": "guide",
-     "type": "guide",
-     "variante": null,
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -87,15 +77,6 @@
      "suite": false,
      "fait": false,
      "lien": null
-    },
-    {
-     "id": "reel-viral",
-     "type": "reel",
-     "variante": "viral",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
     }
    ],
    "stories": [
@@ -161,17 +142,7 @@
   {
    "date": "2026-12-12",
    "pause": null,
-   "publications": [
-    {
-     "id": "reel-tendance",
-     "type": "reel",
-     "variante": "tendance",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -200,8 +171,8 @@
    "pause": null,
    "publications": [
     {
-     "id": "libre",
-     "type": "libre",
+     "id": "guide",
+     "type": "guide",
      "variante": null,
      "heure": "17 h 07",
      "suite": false,
@@ -235,26 +206,7 @@
   {
    "date": "2026-12-14",
    "pause": null,
-   "publications": [
-    {
-     "id": "libre",
-     "type": "libre",
-     "variante": null,
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    },
-    {
-     "id": "reel-tendance",
-     "type": "reel",
-     "variante": "tendance",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -281,17 +233,7 @@
   {
    "date": "2026-12-15",
    "pause": null,
-   "publications": [
-    {
-     "id": "guide",
-     "type": "guide",
-     "variante": null,
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -364,15 +306,6 @@
      "suite": false,
      "fait": false,
      "lien": null
-    },
-    {
-     "id": "reel-viral",
-     "type": "reel",
-     "variante": "viral",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
     }
    ],
    "stories": [
@@ -438,17 +371,7 @@
   {
    "date": "2026-12-19",
    "pause": null,
-   "publications": [
-    {
-     "id": "reel-tendance",
-     "type": "reel",
-     "variante": "tendance",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -477,8 +400,8 @@
    "pause": null,
    "publications": [
     {
-     "id": "libre",
-     "type": "libre",
+     "id": "guide",
+     "type": "guide",
      "variante": null,
      "heure": "17 h 07",
      "suite": false,
@@ -512,26 +435,7 @@
   {
    "date": "2026-12-21",
    "pause": null,
-   "publications": [
-    {
-     "id": "libre",
-     "type": "libre",
-     "variante": null,
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    },
-    {
-     "id": "reel-tendance",
-     "type": "reel",
-     "variante": "tendance",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
