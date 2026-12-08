@@ -105,7 +105,9 @@ async function conteneur(params, handles, ig, acceptes = []) {
 
 // Étiquette « IA info » (is_ai_generated, API de publication, 22/06/2026, toutes versions) : publications dont un visuel contient une
 // image réaliste générée par IA (directeur, 21/11/2026). Carrousel : sur le conteneur principal seulement, jamais sur les enfants.
-const etiquetteIA = (ia) => (ia ? { is_ai_generated: 'true' } : {});
+// 08/12/2026 (directeur : « enlève le contenu IA stp ») : l'étiquette n'est plus demandée. Pour la remettre : ETIQUETTE_IA = true.
+export const ETIQUETTE_IA = false;
+const etiquetteIA = (ia) => (ETIQUETTE_IA && ia ? { is_ai_generated: 'true' } : {});
 export async function publishCarousel(imageUrls, caption, ig, { tags = [], collabs = [], legende = null, ia = false } = {}) {
   const children = [], acceptes = [];
   for (const [i, image_url] of imageUrls.slice(0, 10).entries()) {
@@ -298,7 +300,7 @@ export async function verifierMedia(mediaId, ig, attendu = {}) {
   }
   if (type === 'reel' && !m.thumbnail_url) problemes.push('pas de couverture visible');
   // Étiquette IA demandée : relue à part (champ récent ; une erreur de lecture ne fait pas échouer le contrôle).
-  if (attendu.ia) {
+  if (ETIQUETTE_IA && attendu.ia) {
     try { const x = await call('GET', mediaId, { fields: 'is_ai_generated' }, ig); if (x.is_ai_generated === false) problemes.push('étiquette « IA info » absente'); m.is_ai_generated = x.is_ai_generated; }
     catch (err) { m.ia_illisible = err.message.slice(0, 120); }
   }

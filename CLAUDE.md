@@ -193,7 +193,8 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   (SUCCESS_VERIFIED, PENDING_VERIFICATION, FAILED, PARTIAL_SUCCESS, UNKNOWN, BLOCKED) ; jamais de note gonflée ; les 1 000 clients
   sont des simulations, pas des tests humains (toujours le dire). Modification importante du site → audit du site ; des bots ou des
   parcours → prompt parcours et bots (au moins la partie concernée). Jamais de publication Instagram pendant un audit.
-- **Étiquette « contenu généré par IA »** (directeur, 21/11/2026 : « oui, marque image générée par IA quand c'est nécessaire ») :
+- **Étiquette « contenu généré par IA » RETIRÉE le 08/12/2026** (directeur : « enlève le contenu IA stp ») : `ETIQUETTE_IA = false`
+  dans `src/instagram.mjs` ; ne la remettre que sur sa demande. Historique : **Étiquette « contenu généré par IA »** (directeur, 21/11/2026 : « oui, marque image générée par IA quand c'est nécessaire ») :
   sur Instagram, toute publication dont un visuel contient une image réaliste générée par IA (photos de décor `studio/public/decors/**`,
   générées par Gemini, voir `CREDITS.json`) porte l'étiquette IA de Meta ; jamais sur les affiches officielles ni les vraies photos.
   En place depuis le 24/11/2026 : paramètre `is_ai_generated` (carrousel : conteneur principal seulement), mis quand la publication
