@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "1.21.01",
+   "date": "2026-12-08",
+   "titre": "Recherche instantanée",
+   "public": [
+    "La recherche propose des résultats dès les premières lettres : un club, une soirée, ou « manger » pour trouver où manger après la boîte.",
+    "Sur la fiche d'un club, un bouton mène directement aux adresses encore ouvertes à sa fermeture.",
+    "Beaucoup plus de soirées affichent leur affiche ou une photo."
+   ],
+   "notes": "Demande du directeur (08/12) : trouver où manger après Bisous Bisous prenait 5 min ; 60 % des soirées sans photo. Suggestions sous le champ (raccourcis manger-tard, afters, ce soir, week-end, Nouvel An, gratuit ; lieux avec « Manger en sortant » ; soirées), villes ajoutées à recherche.json. Fiche lieu : raccourcis #manger #afters #soirees-lieu, adresses classées encore ouvertes à l'heure de fermeture du club (heureDeSortie, ouvertA), rayon 6 km. Affiches : celle de la page même de la soirée gardée quand la date lue est la bonne ; « image » qui est une page web : son og:image ; programme du mois partagé par plusieurs soirées s'il montre leurs dates ; sinon photo CC0 du genre marquée « Illustration ». Test tests/apres-boite.test.mjs."
+  },
+  {
    "numero": "1.20.09",
    "date": "2026-12-03",
    "titre": "Recherche plus juste",

@@ -1890,3 +1890,24 @@ button.bouton{font-family:var(--texte)}
 /* Bouton « Tout effacer » des filtres (28/11/2026 : il n'avait aucun style). */
 .reinit-filtres{font:inherit;font-weight:700;font-size:14px;color:var(--creme);background:transparent;border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14px;cursor:pointer}
 .reinit-filtres:hover{border-color:var(--corail);color:var(--corail)}
+/* 08/12/2026 : page d'un lieu, raccourcis « Manger en sortant / Les afters / Ses soirées » sous le titre ; adresses encore
+   ouvertes à l'heure de sortie du club signalées. */
+.raccourcis-lieu{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.raccourcis-lieu .bouton{min-height:44px}
+.fiche-lieu .ouvert-sortie{display:inline-block;margin:0 6px 4px 0;padding:3px 10px;border-radius:999px;background:#3dff8a26;color:#3dff8a;font-weight:800;font-size:13px}
+.apres-lieu [id],#apres,#soirees-lieu{scroll-margin-top:96px}
+.apres-lieu .sous-titre small{font-family:inherit;font-weight:600;font-size:14px;opacity:.7}
+.recherche .sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:#121218;border:1px solid #ffffff26;border-radius:16px;box-shadow:0 18px 40px #000a;padding:6px;max-height:min(60vh,520px);overflow:auto;text-align:left}
+.recherche .sugg[hidden]{display:none}
+.sugg-ligne{display:flex;align-items:center;gap:8px;border-radius:12px}
+.sugg-ligne>a:first-child{flex:1;min-width:0;display:flex;flex-direction:column;padding:10px 12px;min-height:44px;justify-content:center;color:var(--creme);text-decoration:none;border-radius:12px}
+.sugg-ligne>a:first-child:hover,.sugg-ligne>a:first-child:focus-visible{background:#ffffff14;outline:none}
+.sugg-ligne b{font-weight:800;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sugg-ligne small{font-size:12.5px;opacity:.7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sugg-raccourci b{color:var(--corail)}
+.sugg-apres{flex:none;padding:8px 12px;min-height:40px;display:flex;align-items:center;border-radius:999px;background:#3dff8a1f;color:#3dff8a;font-weight:800;font-size:13px;text-decoration:none;margin-right:6px}
+.sugg-vide{margin:0;padding:12px;font-size:14px;opacity:.8}
+.vignette .illustration{position:absolute;right:10px;bottom:10px;top:auto;left:auto;z-index:2;font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:#000a;color:#fffc}
+.recherche:has(.sugg:not([hidden])){z-index:35}
+.recherche:focus-within{z-index:35}
+:is(form,div,section,header):has(> .recherche .sugg:not([hidden])),.hero:has(.sugg:not([hidden])),.hero-texte:has(.sugg:not([hidden])){position:relative;z-index:35}

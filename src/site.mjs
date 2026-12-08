@@ -6,7 +6,7 @@
 //   (une affiche d'une autre soirée n'est pas montrée). Résultats gardés dans contenus/affiches-verifiees.json.
 // - Les lieux sont placés sur la carte grâce à OpenStreetMap (cache contenus/lieux-geo.json).
 // - Le JavaScript (site/app.js) gère les filtres, « Ce soir / En ce moment », la carte et les animations.
-import { readFileSync, existsSync, readdirSync, rmSync, renameSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, rmSync, renameSync, statSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
 import { writeFile, mkdir, copyFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -195,8 +195,12 @@ async function verifier(e, fichier, cache) {
   // comme « lecture impossible » : même règle que sans IA (affiche de la billetterie ou de l'organisateur acceptée), relue après 2 jours.
   const lueVide = (lu) => !lu || (!String(lu.titre || '').trim() && !(lu.artistes || []).length && !(lu.dates || []).length);
   const sansLecture = () => !e.via_veille && (e.source !== 'web' || imageDeLaSource(e));
-  if (cache[k]?.lu && lueVide(cache[k].lu) && Date.now() - Date.parse(cache[k].le || 0) < 2 * 864e5) return sansLecture();
-  if (cache[k] && !(cache[k].lu && lueVide(cache[k].lu))) return cache[k].lu ? jugerAffiche(e, cache[k].lu) : cache[k].ok;
+  // 08/12/2026 (directeur : « 60/100 des événements n'ont même pas de photo, ça rend ultra amateur ») : l'affiche de la page
+  // même de la soirée (billetterie, organisateur) dont la date lue est celle de la soirée (± 1 jour) est gardée, même si le
+  // titre lu diffère (« LARIATE CLUB » pour Brodinski). Une affiche à une autre date reste écartée (« Bébé à tout prix »).
+  const juger = (lu) => jugerAffiche(e, lu) || (sansLecture() && dateDeLaSoiree(e, lu));
+  if (cache[k]?.lu && lueVide(cache[k].lu) && (Date.now() - Date.parse(cache[k].le || 0) < 2 * 864e5 || !tempsOk() || !((process.env.GEMINI_API_KEY || '').trim() || (process.env.GROQ_API_KEY || '').trim()))) return sansLecture();
+  if (cache[k] && !(cache[k].lu && lueVide(cache[k].lu))) return cache[k].lu ? juger(cache[k].lu) : cache[k].ok;
   // Sans IA disponible (ou plus de temps) : ancien verdict s'il existe ; sinon on ne montre une affiche non vérifiée que
   // si elle vient de la billetterie ou de l'organisateur, jamais si c'est la recherche web qui l'a associée (risque
   // d'affiche d'une autre soirée, cas « La Tocardise » / « Noise Protocol » du 11/11/2026).
@@ -206,7 +210,7 @@ async function verifier(e, fichier, cache) {
   const lu = { titre: r.titre, dates: (r.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)), artistes: (r.artistes || []).slice(0, 6), lieu: r.lieu || '' };
   if (lueVide(lu)) { cache[k] = { ok: false, vide: true, le: new Date().toISOString(), nom: e.name, lu, commun: [] }; return sansLecture(); }
   if (nuitDeLAffiche(e, lu)) decaler(e);
-  const ok = jugerAffiche(e, lu);
+  const ok = juger(lu);
   if (dateContredite(e, lu)) DATES_CONTREDITES.add(`${e.name}|${e.start}`);
   cache[k] = { ok, le: new Date().toISOString(), nom: e.name, lu, commun: [...motsAffiche([lu.titre, ...lu.artistes].join(' '))].filter((m) => motsAffiche(`${e.name} ${(e.artistes || []).join(' ')}`).has(m)).slice(0, 5) };
   return ok;
@@ -227,6 +231,11 @@ export function dateContredite(e, lu = {}) {
   return [...titre].some((m) => nom.has(m));
 }
 export const DATES_CONTREDITES = new Set();
+/** L'affiche lue porte la date de la soirée (ou la veille / le lendemain, soirée après minuit). */
+export function dateDeLaSoiree(e, lu = {}) {
+  const j = Date.parse(`${cle(e.start)}T12:00:00Z`);
+  return (lu.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).some((d) => Math.abs(Date.parse(`${d}T12:00:00Z`) - j) <= 864e5);
+}
 /** Affiche « Jeudi 26 novembre, 00h-05h » et soirée lue le 26 à 0 h (donc rangée dans la nuit du 25) : c'est la nuit du 26
  *  (24/11/2026, « Soirée Shatta », La Spicy). Une seule date sur l'affiche, le titre de l'affiche = la soirée. */
 export function nuitDeLAffiche(e, lu = {}) {
@@ -786,6 +795,14 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
         else log(`Site : affiche écartée (ne correspond pas) pour « ${e.name} »`);
       }
     }
+    // L'« image » est en fait une page (fiche du Palais Nikaïa, de l'office de tourisme, de L'Antre…) : son image de partage.
+    if (!affiche && /^https?:\/\//.test(e.image || '') && !/\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(e.image) && e.image !== e.url && tempsOk()) {
+      const og = cache[`og|${e.image}`] ?? (cache[`og|${e.image}`] = await imageDePartage(e.image));
+      if (og && og !== e.image) {
+        const f = path.join(SITE, 'affiches', `${h(og)}.jpg`);
+        if ((existsSync(f) || await telecharger(og, f)) && await verifier({ ...e, image: og }, f, cache)) { affiche = `site/affiches/${path.basename(f)}`; dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); }
+      }
+    }
     // Pas d'affiche valable : l'image de partage officielle (og:image) de la page de billetterie, vérifiée elle aussi.
     if (!affiche && /^https?:\/\//.test(e.url || '') && tempsOk()) {
       const og = cache[`og|${e.url}`] ?? (cache[`og|${e.url}`] = await imageDePartage(e.url));
@@ -843,7 +860,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const lu = (x) => Object.values(verifs).find((v) => v?.lu && v.nom === x.nom)?.lu;
       const titreCorrespond = (x) => { const t = lu(x)?.titre; return t && [...motsAffiche(t)].some((m) => motsAffiche(x.nom).has(m)); };
       const garde = l.find(titreCorrespond) || [...l].sort((a, b) => a.debut.localeCompare(b.debut))[0];
-      for (const x of l) if (x !== garde) { x.affiche = ''; x.dims = null; }
+      // Sauf le programme du mois d'un lieu (08/12/2026, L'Antre) : l'affiche lue montre plusieurs dates dont celle de la soirée.
+      const auProgramme = (x) => { const d = lu(x)?.dates || []; return d.length >= 2 && d.includes(x.jour); };
+      for (const x of l) if (x !== garde && !auProgramme(x)) { x.affiche = ''; x.dims = null; }
     }
   }
   { const b = soirees.map((x) => x.buzz || 0).sort((x, y) => y - x); SEUIL_DEMANDE = Math.max(0.85, b[Math.floor(b.length / 8)] ?? 1); }
@@ -1036,6 +1055,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   { const q = (x) => sansAccent(x).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     const idx = [
       ...(lieux || []).filter((l) => l.slug).map((l) => ({ n: l.nom, d: `${TYPES_NOMS[l.type] || 'Lieu'}${l.ville ? ` · ${l.ville}` : ''}`, u: `clubs-bars/${l.slug}/`, q: q(`${l.nom} ${l.ville || ''}`) })),
+      ...VILLES_SEO.map((v) => ({ n: `Soirées à ${TXT.fr.villes[v.cle]}`, d: 'Ville · agenda', u: `${v.slug}/`, q: q(`${TXT.fr.villes[v.cle]} ${v.cle}`) })),
       ...ARTISTES.map((a) => ({ n: a.nom, d: 'Artiste', u: `artistes/${a.slug}/`, q: q(a.nom) })),
       ...[...new Set(soireesFrance.map((x) => x.filtreVille))].filter(Boolean).map((v) => ({ n: soireesFrance.find((x) => x.filtreVille === v)?.ville || v, d: `${soireesFrance.filter((x) => x.filtreVille === v).length} soirées · France`, u: `france/${v}/`, q: q(v) })),
       ...[...new Set(soireesOccitanie.map((x) => x.filtreVille))].filter(Boolean).map((v) => ({ n: soireesOccitanie.find((x) => x.filtreVille === v)?.ville || v, d: `${soireesOccitanie.filter((x) => x.filtreVille === v).length} soirées · Occitanie`, u: `occitanie/${v}/`, q: q(v) })),
@@ -1495,6 +1515,22 @@ const ICO_INFO = {
 };
 const nomCourtCarte = (s) => { const n = String(s.nom || '').replace(/\s*[@|–—-]\s*(?=[^@|–—-]*$)/, ' · ').trim(); const l = String(s.lieu || '');
   const sansLieu = l && n.toLowerCase().endsWith(l.toLowerCase()) && n.length > l.length + 3 ? n.slice(0, -l.length).replace(/[\s@·|–—-]+$/, '') : n; return sansLieu || n; };
+// Photo d'ambiance (08/12/2026, directeur : « 60/100 des événements n'ont même pas de photo, ça rend ultra amateur ») : quand une
+// soirée n'a ni affiche vérifiée ni photo de son lieu, une vraie photo libre de droits (CC0, studio/public/decors/vraies) du
+// genre de la soirée, marquée « Illustration » sur la carte : jamais présentée comme la photo de la soirée.
+const VRAIES = path.join(ROOT, 'studio', 'public', 'decors', 'vraies');
+const AMBIANCES = (() => { try { return readdirSync(VRAIES).filter((f) => /^(techno|foule|fetes)-\d+\.jpg$/.test(f)).sort(); } catch { return []; } })();
+export function photoIllustration(s = {}) {
+  const techno = s.techno || /techno|tekno|house|electro|trance|hard/i.test(s.genres || '');
+  const l = AMBIANCES.filter((f) => (techno ? /^techno-/ : /^(foule|fetes)-/).test(f));
+  if (!l.length) return '';
+  const f = l[parseInt(h(`${s.nom}|${s.jour}`), 16) % l.length], dir = path.join(SITE, 'ambiance'), cible = path.join(dir, f);
+  if (!existsSync(cible.replace(/\.jpg$/, '-800.webp'))) {
+    mkdirSync(dir, { recursive: true }); copyFileSync(path.join(VRAIES, f), cible);
+    if (!webp(cible, 480) || !webp(cible, 800)) return '';
+  }
+  return `site/ambiance/${f}`;
+}
 function vignette(s, base = '') {
   const n = parseInt(h(s.nom), 16), teintes = [[255, 90, 60], [255, 46, 110], [130, 80, 255], [40, 170, 255], [61, 255, 138], [255, 200, 60]];
   const [a, b] = [teintes[n % 6], teintes[(Math.floor(n / 7) % 5 + 1 + n % 6) % 6]];
@@ -1502,8 +1538,10 @@ function vignette(s, base = '') {
   // Jamais de paysage de ville à la place d'une soirée (retour du directeur, 11/11/2026) : vignette Teufy aux couleurs
   // de la soirée, avec le logo du lieu quand on le connaît.
   // Belle photo du lieu (sa publication Instagram la plus aimée) quand la soirée n'a aucune affiche.
-  const pv = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? { fichier: s.photoLieu } : null;
-  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))} 1200w` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">` : ''}<small>${esc((s.genres || '').split(' · ').slice(0, 2).join(' · ') || 'Soirée')}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
+  const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? { fichier: s.photoLieu } : null;
+  const amb = !pl ? photoIllustration(s) : '';
+  const pv = pl || (amb ? { fichier: amb, illustration: true } : null);
+  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))} 1200w` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? '<em class="illustration">Illustration</em>' : ''}` : ''}<small>${esc((s.genres || '').split(' · ').slice(0, 2).join(' · ') || 'Soirée')}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
 }
 
 // 23/11/2026 (testeur fiches) : « Billets » seulement vers une vraie billetterie ; vers une publication Instagram ou une recherche,
@@ -2341,17 +2379,32 @@ function coordDe(x) {
 }
 const metres = (a, b) => Math.round(Math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * Math.cos(a[0] * Math.PI / 180)));
 const distanceTexte = (m) => (m < 1000 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`);
-function blocApres({ nom, coord, ville, tr, base, lang, ctx, sauf = '' }) {
+// 08/12/2026 (directeur : « je cherchais où manger après Bisous Bisous, pas facile ni intuitif, 5 min pour trouver ») : la page
+// du club proposait un burger fermé à 2 h 30 alors que le club ferme à 5 h. Heure de sortie = fermeture du club (horaires
+// publiés, sinon 4 h) ; les adresses encore ouvertes à cette heure passent devant, dans un rayon élargi à 6 km.
+const enMinutes = (x) => { const [h, m] = String(x).split(':').map(Number); return h * 60 + (m || 0); };
+export function heureDeSortie(horaires) {
+  const fins = (lireHoraires(horaires)?.plages || []).map((p) => enMinutes(p.a)).filter((m) => m > 0 && m <= 12 * 60);
+  return fins.length ? Math.max(...fins) : null;
+}
+export function ouvertA(horaires, m) {
+  return (lireHoraires(horaires)?.plages || []).some((p) => { const d = enMinutes(p.de); let f = enMinutes(p.a); if (f <= d) f += 1440; return (m >= d && m < f) || (m + 1440 >= d && m + 1440 < f); });
+}
+const heureTexte = (m) => `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`;
+function blocApres({ nom, coord, ville, tr, base, lang, ctx, sauf = '', horaires = '' }) {
   const proche = (liste, max) => liste.map((x) => ({ x, d: coord && coordDe(x) ? metres(coord, coordDe(x)) : null }))
     .filter((y) => (y.d != null ? y.d <= max : sansAccent(y.x.ville || '') === sansAccent(ville || '')))
     .sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9));
-  const manger = proche(TARDIFS.filter((x) => x.type === 'manger-tard'), 3000).slice(0, 4);
+  const sortie = heureDeSortie(horaires) ?? 240;
+  const manger = proche(TARDIFS.filter((x) => x.type === 'manger-tard'), 6000)
+    .map((y) => ({ ...y, ouvert: ouvertA(y.x.horaires, Math.max(0, sortie - 30)) }))
+    .sort((a, b) => (b.ouvert - a.ouvert) || ((a.d ?? 1e9) - (b.d ?? 1e9))).slice(0, 4);
   const afters = proche([...TARDIFS.filter((x) => x.type === 'after'), ...LIEUX_TOUS.filter((x) => x.nom !== sauf && (lireHoraires(x.details?.horaires)?.plages || []).some((p) => p.a >= '06:00' && p.a < '12:00'))], 8000).slice(0, 3);
   if (!manger.length && !afters.length) return '';
-  const carteP = ({ x, d }, i) => (x.fermetures ? carteTardive(x, tr, i) : carteLieu(x, ctx, i)).replace('<h3>', `${d != null ? `<p class="distance">${esc(distanceTexte(d))} ${esc(tr('à pied ou en VTC'))}</p>` : ''}<h3>`);
-  return `<section class="bloc-large apres-lieu"><h2>${tr(`Après ${nom} :`)} <em>${tr('on fait quoi ?')}</em></h2>
-${manger.length ? `<h3 class="sous-titre">${esc(tr('Manger en sortant'))}</h3><div class="fiches lieux-tard">${manger.map(carteP).join('')}</div>` : ''}
-${afters.length ? `<h3 class="sous-titre">${esc(tr('Finir la nuit : les afters'))}</h3><div class="fiches lieux-tard">${afters.map(carteP).join('')}</div>` : ''}
+  const carteP = ({ x, d, ouvert }, i) => (x.fermetures ? carteTardive(x, tr, i) : carteLieu(x, ctx, i)).replace('<h3>', `${ouvert ? `<p class="ouvert-sortie">${esc(tr(`Encore ouvert à ${heureTexte(sortie)}`))}</p>` : ''}${d != null ? `<p class="distance">${esc(distanceTexte(d))} ${esc(tr('à pied ou en VTC'))}</p>` : ''}<h3>`);
+  return `<section class="bloc-large apres-lieu" id="apres"><h2>${tr(`Après ${nom} :`)} <em>${tr('on fait quoi ?')}</em></h2>
+${manger.length ? `<h3 class="sous-titre" id="manger">${esc(tr('Manger en sortant'))}${horaires && heureDeSortie(horaires) != null ? ` <small>${esc(tr(`(le club ferme à ${heureTexte(sortie)})`))}</small>` : ''}</h3><div class="fiches lieux-tard">${manger.map(carteP).join('')}</div>` : ''}
+${afters.length ? `<h3 class="sous-titre" id="afters">${esc(tr('Finir la nuit : les afters'))}</h3><div class="fiches lieux-tard">${afters.map(carteP).join('')}</div>` : ''}
 <p class="cta"><a class="bouton contour" href="${base}${pre(lang)}manger-tard/">${esc(tr('Toutes les adresses pour manger tard'))}</a><a class="bouton contour" href="${base}${pre(lang)}after/">${esc(tr('Tous les afters'))}</a></p></section>`;
 }
 function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux, toutes = [] }) {
@@ -2360,6 +2413,7 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
   const type = TYPES_NOMS[l.type] || '';
   const voisins = (lieux || []).filter((x) => x !== l && x.ville === l.ville && x.slug).slice(0, 6);
   const infos = [[ICO_INFO.musique, tr('Musique'), d.styles || (l.stylesSoirees?.length ? `${l.stylesSoirees.map((k) => nomStyle(k, t, lang)).join(' · ')} (${tr('d\'après ses soirées')})` : '')], [ICO_INFO.tenue, tr('Dress code'), d.dress_code], [ICO_INFO.horaires, tr('Horaires'), d.horaires && d.horaires.replace(/\b23h5[5-9]\b/g, 'minuit')], [ICO_INFO.verre, tr('Verres'), d.prix_verre], [ICO_INFO.entree, tr('Entrée'), d.entree], [ICO_INFO.age, tr('Âge'), d.age_min]].filter((x) => x[2]);
+  const apres = blocApres({ nom: l.nom, coord: coordDe(l), ville: l.ville, tr, base, lang, ctx: { t, tr, base, lang }, sauf: l.nom, horaires: d.horaires || '' });
   const carteL = carteLieu(l, { t, tr, base, lang }, 0);
   const statut = carteL.match(/^\s*<article [^>]*>/)[0].replace('class="fiche-lieu', 'class="fiche-lieu lieu-entete');
   const corps = `<div class="fiche lieu-page">
@@ -2370,7 +2424,8 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
       <h1>${esc(l.nom)}</h1>
       <p class="lieu-statut attente"${H ? '' : ' hidden'}></p>
       ${(() => { const a = avantageDe(l); return a ? `<a class="av-bandeau-lieu av-grand" href="${base}${pre(lang)}avantages/#${esc(slug(`av-${a.partenaire_nom}`))}"><b>${esc(tr('Avantage Teufy'))}</b> ${esc(tr(a.titre))}${a.conditions ? ` <small>· ${esc(tr(a.conditions))}</small>` : ''}</a>` : ''; })()}
-      ${l.description ? `<p class="chapo">${esc(tr(l.description))}</p>` : ''}</div></div>
+      ${l.description ? `<p class="chapo">${esc(tr(l.description))}</p>` : ''}
+      ${(() => { const r = [apres.includes('id="manger"') && ['#manger', tr('Manger en sortant')], apres.includes('id="afters"') && ['#afters', tr('Les afters')], soirees.length && ['#soirees-lieu', tr('Ses soirées')]].filter(Boolean); return r.length ? `<p class="raccourcis-lieu">${r.map(([h, x]) => `<a class="bouton contour" href="${h}">${esc(x)}</a>`).join('')}</p>` : ''; })()}</div></div>
   </article>
   </div>
   <div class="lieu-grille">
@@ -2378,9 +2433,9 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
       <p class="lieu-actions">${l.instagram ? `<a href="https://www.instagram.com/${esc(l.instagram)}/" target="_blank" rel="noopener">${ICO_LIEU.ig}<span>Instagram</span></a>` : ''}${l.site ? `<a href="${esc(l.site)}" target="_blank" rel="noopener">${ICO_LIEU.site}<span>${esc(t.siteWeb)}</span></a>` : ''}<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([l.nom, l.adresse || l.ville].filter(Boolean).join(' '))}" target="_blank" rel="noopener">${ICO_LIEU.map}<span>${esc(tr('Itinéraire'))}</span></a></p>
       ${l.adresse ? `<p class="lieu-adresse">${ICO_INFO.lieu}${esc(l.adresse)}</p>` : ''}
     </section>
-    ${soirees.length ? `<section class="lieu-bloc"><h2>${tr('Prochaines <em>soirées</em>')}</h2><div class="grille">${soirees.slice(0, 12).map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : (() => { const pres = toutes.filter((x) => l.ville && x.ville === l.ville).slice(0, 6); return pres.length ? `<section class="lieu-bloc"><h2>${tr('Les prochaines soirées à')} <em>${esc(l.ville)}</em></h2><div class="grille">${pres.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : ''; })()}
+    ${soirees.length ? `<section class="lieu-bloc" id="soirees-lieu"><h2>${tr('Prochaines <em>soirées</em>')}</h2><div class="grille">${soirees.slice(0, 12).map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : (() => { const pres = toutes.filter((x) => l.ville && x.ville === l.ville).slice(0, 6); return pres.length ? `<section class="lieu-bloc"><h2>${tr('Les prochaines soirées à')} <em>${esc(l.ville)}</em></h2><div class="grille">${pres.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : ''; })()}
   </div>
-  ${blocApres({ nom: l.nom, coord: coordDe(l), ville: l.ville, tr, base, lang, ctx: { t, tr, base, lang }, sauf: l.nom })}
+  ${apres}
   ${voisins.length ? `<section class="bloc-large"><h2>${tr('Ailleurs à')} <em>${esc(l.ville)}</em></h2><div class="fiches">${voisins.map((x, i) => carteLieu(x, { t, tr, base, lang }, i)).join('')}</div></section>` : ''}`;
   const ld = { '@context': 'https://schema.org', '@type': ['club', 'beach-club'].includes(l.type) ? 'NightClub' : 'BarOrPub', name: l.nom, url: `${URL_SITE}${pre(lang)}clubs-bars/${l.slug}/`,
     ...(l.description ? { description: l.description } : {}), ...(l.photo ? { image: URL_SITE + l.photo } : {}),
