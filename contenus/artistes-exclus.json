@@ -1,4 +1,21 @@
 {
  "_note": "Noms pris à tort pour des artistes (lieux, noms de soirées, mots génériques) : jamais de page artiste. Ajoutés après vérification (testeur fiches, 23/11/2026).",
- "noms": ["DJ", "MC", "Live", "Le Live Toulon", "Bad Girls", "Take Control", "Coachellito", "Psynaps-2"]
+ "noms": [
+  "DJ",
+  "MC",
+  "Live",
+  "Le Live Toulon",
+  "Bad Girls",
+  "Take Control",
+  "Coachellito",
+  "Psynaps-2",
+  "Rihanna",
+  "Britney Spears",
+  "Black Eyed Peas",
+  "Picon",
+  "Office de Tourisme de Bandol",
+  "Ville de Bandol",
+  "Mojito Social Club"
+ ],
+ "_note2": "08/12/2026 (panel tour 2) : artistes seulement cités dans une compil' (Rihanna, Britney Spears, Black Eyed Peas), marque (Picon), ville et office de tourisme : jamais de page artiste. Règle générale : pasUnArtiste (src/filtre-agenda.mjs)."
 }

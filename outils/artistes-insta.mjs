@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { igConfig, businessDiscovery } from '../src/instagram.mjs';
 import { correspond } from '../src/comptes.mjs';
+import { pasUnArtiste } from '../src/filtre-agenda.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (f, d) => { try { return JSON.parse(readFileSync(path.join(ROOT, f), 'utf8')); } catch { return d; } };
@@ -55,6 +56,8 @@ for (const e of evts) {
     if (!correspond(h, x, [e.name])) continue;            // nommé dans le titre de la soirée
     if (e.venue && correspond(h, x, [e.venue])) continue; // c'est le lieu
     if (PAS_ARTISTE.test(`${x.nom} ${x.bio}`) || !MUSIQUE.test(`${x.nom} ${x.bio}`)) continue;
+    // 08/12/2026 (panel) : ville, office de tourisme, lieu, promoteur, marque, nom seulement cité : jamais un artiste.
+    if (pasUnArtiste(nomPropre(h, x, e.name), { nom: e.name, description: e.description, accroche: e.accroche, lieu: e.venue }, { bio: x.bio })) continue;
     const c = candidats.get(h) || { titre: e.name, soirees: [] };
     c.soirees.push(cleSoiree(e)); candidats.set(h, c);
   }
@@ -116,6 +119,8 @@ for (const [h, c] of candidats) {
   }
   sortie[s] = A;
 }
+// Fiches déjà gardées qui ne passent plus la règle (« Ville de Bandol », « Office de Tourisme de Bandol », un club) : retirées.
+for (const [k, a] of Object.entries(sortie)) if (pasUnArtiste(a.nom, {}, { bio: a.bio })) { console.log(`Artiste retiré : ${a.nom} (pas un artiste programmé).`); delete sortie[k]; }
 writeFileSync(path.join(ROOT, 'contenus', 'artistes-insta.json'), `${JSON.stringify(sortie, null, 1)}\n`);
 writeFileSync(path.join(ROOT, 'contenus', 'comptes-verifies.json'), `${JSON.stringify(cache, null, 1)}\n`);
 console.log(`Artistes : ${candidats.size} artiste(s) avec compte Instagram vérifié, ${n} fiche(s) mise(s) à jour (photo, bio), ${appels} lecture(s) Instagram.`);
