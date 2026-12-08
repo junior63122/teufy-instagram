@@ -1986,3 +1986,4 @@ html[data-saison=noel] .bandeau-saison{background:#7d1426;color:#fff;font-size:1
 @media(min-width:760px){.gestes{flex-wrap:wrap;margin:6px 0 0;padding:0;overflow:visible}}
 .hero.hero-affiches .hero-texte h1{font-size:clamp(34px,8.5vw,64px)}
 @media(max-width:759px){.hero.hero-affiches .collage{height:200px;margin-top:4px}.hero.hero-affiches .hero-texte{padding-top:6px}}
+@media(max-width:759px){.hero.hero-affiches{padding-top:4px}.hero.hero-affiches .collage{height:190px;margin-top:0}.hero .gestes{margin-left:-16px!important;margin-right:-16px!important;padding-left:16px;padding-right:16px;width:auto;max-width:none}.hero.hero-affiches .gestes{margin-left:-32px!important;margin-right:-32px!important;padding-left:32px;padding-right:32px}}
