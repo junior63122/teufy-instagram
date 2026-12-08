@@ -9472,13 +9472,13 @@
  "v2|1c4b2e13f82f": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-06T08:16:46.304Z",
+  "le": "2026-12-08T08:18:22.318Z",
   "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
   "lu": {
    "titre": "",
    "dates": [],
    "artistes": [],
-   "lieu": "JIMMY'S"
+   "lieu": ""
   },
   "commun": []
  },
@@ -9486,7 +9486,7 @@
  "v2|57d829d68609": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-06T08:16:50.997Z",
+  "le": "2026-12-08T08:18:42.628Z",
   "nom": "Réveillon du Nouvel An",
   "lu": {
    "titre": "",
@@ -9558,7 +9558,7 @@
  "v2|916dfe6a6217": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-06T08:16:55.666Z",
+  "le": "2026-12-08T08:19:02.044Z",
   "nom": "Amapiano & DJ Phaphane",
   "lu": {
    "titre": "",
@@ -10626,6 +10626,43 @@
   },
   "commun": [
    "honey"
+  ]
+ },
+ "v2|19687ddff63c": {
+  "ok": true,
+  "le": "2026-12-08T08:18:01.492Z",
+  "nom": "LA SPICY — 100% SHATTA",
+  "lu": {
+   "titre": "100% SHATTA",
+   "dates": [
+    "2026-12-10"
+   ],
+   "artistes": [
+    "DJ MITCH"
+   ],
+   "lieu": "BOKA CLUB"
+  },
+  "commun": [
+   "shatta"
+  ]
+ },
+ "v2|585d06ccdb30": {
+  "ok": true,
+  "le": "2026-12-08T08:18:03.245Z",
+  "nom": "BLACKOUT PARTY",
+  "lu": {
+   "titre": "BLACKOUT PARTY",
+   "dates": [
+    "2026-12-11"
+   ],
+   "artistes": [
+    "DJ SEVEN",
+    "DJ BL4KOS"
+   ],
+   "lieu": "BOKA CLUB"
+  },
+  "commun": [
+   "blackout"
   ]
  }
 }
