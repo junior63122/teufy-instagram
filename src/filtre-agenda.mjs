@@ -406,7 +406,10 @@ export function stylesVerifies(e) {
   const titre = sansAccent(e.name || '');
   const rock = !soundSystem && tags.some((t) => ROCK_TAG.test(sansAccent(t))) && ROCK_TXT.test(sansAccent(`${e.name || ''} ${e.accroche || ''}`)) && !/techno|tekno|house|electro|\bdj\b/.test(titre);
   const electroHorsTitre = (n) => /electro/.test(n) && !/electro/.test(titre);
-  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || rock || !TECHNO_TXT.test(txt))) || ((soundSystem || rock) && (/house|disco/.test(n) && !houseTitre)) || ((soundSystem || rock) && electroHorsTitre(n)) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
+  // Tour 7 (08/12/2026) : Mungo's Hi Fi (sound system dub / drum & bass) sur la page Shatta par une étiquette « dancehall » que
+  // son texte ne dit pas : « shatta » et « dancehall » ne sont gardés que si le texte les écrit (un sound system ne suffit pas).
+  const shattaNonDit = (n) => /shatta|dancehall/.test(n) && !/shatta|dancehall|ragga|bouyon/.test(txt);
+  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || rock || !TECHNO_TXT.test(txt))) || ((soundSystem || rock) && (/house|disco/.test(n) && !houseTitre)) || ((soundSystem || rock) && electroHorsTitre(n)) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)) || shattaNonDit(n); };
   const retires = tags.filter(retirer);
   let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
   if (soundSystem || rock) {
@@ -506,7 +509,19 @@ export function liensPropres(e, morts = liensMorts()) {
   if (url && (!bon(url) || offreAutreSoiree({ url }, e))) url = offres[0]?.url || (bon(e.lien_verifie) ? e.lien_verifie : '');
   const lien_verifie = e.lien_verifie && !bon(e.lien_verifie) ? (url || '') : e.lien_verifie;
   if (url === e.url && !retires && lien_verifie === e.lien_verifie) return e;
-  return { ...e, url, ...(e.offres ? { offres } : {}), ...(e.lien_verifie !== undefined ? { lien_verifie } : {}), _lien_retire: (e.url !== url ? [e.url] : []).concat(retires ? ['offres'] : []) };
+  // 08/12/2026 (panel tour 7 : Kosma 31/12 « dès 12,99 € » avec un bouton vers Instagram) : un prix qui venait seulement d'un
+  // lien retiré (page ville Shotgun, offre d'une autre soirée) n'est pas sourcé pour cette soirée : retiré, sauf s'il est
+  // aussi écrit dans le texte de la soirée ou donné par une offre gardée.
+  const prixRetire = (() => {
+    if (!(typeof e.price === 'number' && e.price > 0)) return false;
+    const egal = (p) => typeof p === 'number' && Math.abs(p - e.price) < 0.01;
+    if (offres.some((o) => egal(o.prix))) return false;
+    const deRetire = (e.offres || []).some((o) => !offres.includes(o) && egal(o.prix)) || (url !== e.url && (!offres.length || (e.offres || []).some((o) => o.url === e.url && egal(o.prix))));
+    if (!deRetire) return false;
+    const ecrit = String(e.price).replace('.', '[.,]');
+    return !new RegExp(`(?<![\\d.,])${ecrit}0?\\s*(?:€|euros?\\b|eur\\b)`, 'i').test(`${e.description || ''} ${e.accroche || ''}`);
+  })();
+  return { ...e, url, ...(e.offres ? { offres } : {}), ...(e.lien_verifie !== undefined ? { lien_verifie } : {}), ...(prixRetire ? { price: null, _prix_sans_source: e.price } : {}), _lien_retire: (e.url !== url ? [e.url] : []).concat(retires ? ['offres'] : []) };
 }
 
 // --- Doublons -----------------------------------------------------------------------------------------------------------
@@ -610,7 +625,13 @@ export function artistesDuTitre(e) {
   const garder = (n) => { const x = nomArtistePlausible(n, e); if (x && !noms.some((y) => sansAcc(y) === sansAcc(x))) noms.push(x); };
   let m;
   // « X (+ invités) » : la tête d'affiche avant la parenthèse des premières parties.
-  if ((m = titre.match(/^([^()]+?)\s*\(\s*\+/))) garder(m[1]);
+  if ((m = titre.match(/^([^()]+?)\s*\(\s*\+/))) {
+    garder(m[1]);
+    // Tour 7 (08/12/2026) : « BRODINSKI (+ Tobhi TM & Friends / Lariate Club) » n'affichait que Brodinski : les invités nommés
+    // dans la parenthèse sont aussi sur l'affiche (« Friends », un club ou un collectif ne sont pas des artistes).
+    const p = titre.match(/\(\s*\+\s*([^)]+)\)/);
+    if (p) for (const x of p[1].split(/\s*(?:&|\/|,|\+|\band\b|\bet\b)\s*/i)) if (!/^(?:friends?|guests?|invit[ée]s?|amis|more|surprises?|special guests?)$/i.test(x.trim())) garder(x);
+  }
   // « … with X » / « … avec X » / « … feat. X » en fin de titre.
   if ((m = titre.match(/\b(?:with|avec|feat\.?|ft\.?)\s+([^()\-–|@:/+]+?)\s*(?:$|[-–|@(])/i))) garder(m[1]);
   // « X x Lieu » : l'autre côté nomme le lieu de la soirée.

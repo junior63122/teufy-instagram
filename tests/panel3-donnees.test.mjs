@@ -14,7 +14,7 @@ const SANS_MORTS = new Set();
 // --- 1. Régression : les têtes d'affiche n'avaient plus de page artiste ----------------------------------------------------
 test('panel3 : les têtes d\'affiche du titre deviennent des artistes (Brodinski, Cerrone, Mungo\'s Hi Fi, Pony Pony Run Run)', () => {
   const cas = [
-    [{ name: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)', venue: 'Le 109 - Frigo 16', city: 'Nice' }, ['BRODINSKI']],
+    [{ name: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)', venue: 'Le 109 - Frigo 16', city: 'Nice' }, ['BRODINSKI', 'Tobhi TM']], // tour 7 : invités de la parenthèse
     [{ name: 'New Year Celebration with Cerrone', venue: 'Monte Carlo Bay Resort & Hotel', city: 'Monaco' }, ['Cerrone']],
     [{ name: "Cerrone X Jimmy'Z MC - New Year's Eve", venue: "Jimmy'z Monte-Carlo", city: 'Monaco' }, ['Cerrone']],
     [{ name: 'Mungo’S Hi Fi', venue: 'Le 109', city: 'Nice', description: 'Mungo’S Hi Fi est une soirée « sound system ».' }, ["Mungo's Hi Fi"]],
@@ -46,7 +46,7 @@ test('panel3 : filtrerAgenda remplit les artistes du titre seulement quand la so
   const B = { name: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)', start: '2026-12-11T19:00:00.000Z', venue: 'Le 109 - Frigo 16', city: 'Nice', url: 'https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085' };
   const M = { ...B, name: 'Soirée manuelle', start: '2026-12-12T19:00:00.000Z', artistes: ['Saisi Par Equipe'] };
   const { soirees } = filtrerAgenda([B, M], { now: Date.parse('2026-12-08T12:00:00Z'), lieux: LIEUX, morts: SANS_MORTS });
-  assert.deepEqual(soirees.find((s) => s.name === B.name).artistes, ['BRODINSKI']);
+  assert.deepEqual(soirees.find((s) => s.name === B.name).artistes, ['BRODINSKI', 'Tobhi TM']); // tour 7
   assert.deepEqual(soirees.find((s) => s.name === 'Soirée manuelle').artistes, ['Saisi Par Equipe']);
 });
 

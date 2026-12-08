@@ -252,6 +252,36 @@ function texteCompteSoir(L, { vis, tot, ville = '' }, nb) {
 
 // Accord du mot « résultat » en arabe (08/12/2026, panel tour 2 : « 4 نتيجة » au lieu de « 4 نتائج ») : 2 → نتيجتان, 3 à 10 → نتائج.
 const accordArabe = (txt, n) => (/نتيجة/.test(txt) ? (n === 2 ? txt.replace(/2\s*نتيجة/, 'نتيجتان') : n % 100 >= 3 && n % 100 <= 10 ? txt.replace('نتيجة', 'نتائج') : txt) : txt);
+// Panel tour 7 (08/12/2026, curieux : « 5 result(s) for “lgbt” » fait robot) : singulier ou pluriel selon le nombre, dans les
+// 6 langues (« résultat(s) », « result(s) », « resultado(s) », « risultato/i » ; l'arabe garde son accord).
+const accordResultats = (txt, n) => accordArabe(String(txt || '').replace(/(\p{L}+)\(s\)/gu, (x, m) => (n === 1 ? m : `${m}s`)).replace(/risultato\/i/g, n === 1 ? 'risultato' : 'risultati'), n);
+// Bouton sous la liste (panel tour 7 : « Show more parties · 1 left », « quedan 1 » se lisaient comme « 1 place restante ») :
+// on dit combien de soirées de plus la liste va montrer, sans ambiguïté, au singulier ou au pluriel.
+const VOIR_PLUS = {
+  fr: ['Voir 1 soirée de plus', 'Voir {n} soirées de plus'], en: ['Show 1 more party', 'Show {n} more parties'],
+  it: ['Mostra 1 altra serata', 'Mostra altre {n} serate'], es: ['Ver 1 fiesta más', 'Ver {n} fiestas más'],
+  zh: ['再显示 1 场派对', '再显示 {n} 场派对'], ar: ['عرض حفلة أخرى', 'عرض حفلتين أخريين', 'عرض {n} حفلات أخرى', 'عرض {n} حفلة أخرى'],
+};
+function texteVoirPlus(L, n) {
+  const v = VOIR_PLUS[L] || VOIR_PLUS.fr;
+  const i = n === 1 ? 0 : L !== 'ar' ? 1 : n === 2 ? 1 : n % 100 >= 3 && n % 100 <= 10 ? 2 : 3;
+  return v[i].replace('{n}', n);
+}
+// Style en grand de la carte texte (panel tour 7, concurrents : « DRUM & BASS » coupé en bas sur la fiche en 375 px, « DRUM &… »
+// dans les vignettes) : le texte déborde s'il lui faut plus de lignes que permis (2), ou si sa dernière ligne dépasse la boîte
+// de plus d'un quart de la taille du texte (les capitales ont naturellement 2 ou 3 px de jeu, sans être coupées).
+const styleDeborde = ({ lignes, basTexte, basBoite, taille, max = 2 }) => lignes > max || basTexte - basBoite > taille * 0.25;
+// Recherche relancée sans les filtres posés avant (panel tour 7 : après « techno toulon », « brodinski » répondait « Aucune
+// soirée » avec Var + Techno restés actifs) : on le dit, avec les filtres retirés.
+const SANS_FILTRES = { fr: 'Trouvé sans tes filtres', en: 'Found without your filters', it: 'Trovato senza i tuoi filtri', es: 'Encontrado sin tus filtros', zh: '去掉筛选条件后找到', ar: 'وُجدت بدون عوامل التصفية' };
+const texteSansFiltres = (L, retires) => `${SANS_FILTRES[L] || SANS_FILTRES.fr}${retires.length ? ` (${retires.join(L === 'zh' ? '、' : ', ')})` : ''}${{ fr: ' :', zh: '：' }[L] ?? ':'}`;
+// Résultat de l'index trouvé seulement par un mot caché (« lgbt » → Le Swing) : on montre ce mot, pour que le résultat
+// s'explique. Les tags gay / lgbt / queer de l'index s'affichent « LGBTQ+ ».
+function motTrouveCache(mots, visible, cache) {
+  const caches = mots.filter((m) => m.length >= 3 && !visible.includes(m) && cache.includes(m));
+  if (!caches.length) return '';
+  return caches.some((m) => RE_LGBT.test(m)) ? 'LGBTQ+' : `« ${caches.join(' ')} »`;
+}
 // Recherche en chinois et en arabe (08/12/2026, panel « curieux » tour 2 : « 尼斯 » donnait Hyères, « 餐厅 » / « مطعم » rien,
 // aucune suggestion) : les noms de villes, de rubriques et de styles sont ramenés à leur mot latin avant la recherche
 // (« 尼斯 » → nice, « مطعم » → restaurant), qui marche alors comme en français.
@@ -329,7 +359,9 @@ function cibleAppui(cible) {
     if (texte.split(/[^a-z0-9]+/).some((w) => w.length >= Math.max(3, mc.length - max) && (mc.length > 3 || w.length === 4) && proche(w, mc, max))) return true;
     // Faute dans un nom coupé par un tiret, une apostrophe ou une lettre spéciale (« Dix-uit », « L'Ante », « DDJØK ») :
     // on compare aussi aux suites de lettres du texte sans séparateurs (08/12/2026).
-    if (mc.length < 4) return false; for (let i = 0; i + mc.length - max <= t.length; i++) for (let n = mc.length - max; n <= mc.length + max; n++) if (i + n <= t.length && t[i] === mc[0] && proche(t.slice(i, i + n), mc, max)) return true; return false; };
+    // Panel tour 7 : seulement à partir d'un début de mot (« lgbt » trouvait « c-lub t-oulon » dans « club toulon »).
+    if (mc.length < 4) return false; const debuts = new Set(); { let k = 0, sep = true; for (const ch of texte) { const l = /[a-z0-9]/.test(ch); if (l) { if (sep) debuts.add(k); k++; } sep = !l; } }
+    for (let i = 0; i + mc.length - max <= t.length; i++) if (debuts.has(i)) for (let n = mc.length - max; n <= mc.length + max; n++) if (i + n <= t.length && t[i] === mc[0] && proche(t.slice(i, i + n), mc, max)) return true; return false; };
   // Pertinence (08/12/2026, panel critique : « jazz » sortait « Roller Disco », dont un mot-clé caché de la billetterie
   // contenait « acid jazz ») : pour une recherche d'un seul mot, si des soirées l'affichent sur leur carte (titre, style,
   // description, lieu), on ne garde que celles-là ; sinon on cherche aussi dans les mots-clés cachés, comme avant.
@@ -1025,13 +1057,16 @@ function cibleAppui(cible) {
     let b = document.querySelector('.voir-plus');
     const reste = vis.length - limite;
     if (reste > 0) {
-      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAS; paginer(); animerCartes(); }); liste.after(b); }
-      b.textContent = (T.voirPlus || 'Voir plus de soirées ({n})').replace('{n}', reste); b.hidden = false;
+      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAS; paginer(); animerCartes(); ajusterStyles(); }); liste.after(b); }
+      b.textContent = texteVoirPlus(langueCourte(), reste); // panel tour 7 : plus de « 1 left » (lu comme une place restante) b.hidden = false;
     } else if (b) b.hidden = true;
   };
   // Filtres gardés pour la session (23/11/2026, testeur agenda : Nice + Techno perdus après « retour » depuis une fiche).
   const CLE_FILTRES = `teufy-filtres:${location.pathname}`;
-  const garderFiltres = () => { try { sessionStorage.setItem(CLE_FILTRES, JSON.stringify({ quand: etat.quand, date: etat.date, tri: etat.tri, prix: etat.prix, moment: etat.moment, ville: [...etat.ville], style: [...etat.style], acces: [...etat.acces].filter((a) => a !== 'pres') })); } catch { /* stockage indisponible */ } };
+  const avantAuto = { fait: false }; // filtres d'avant une recherche tapée traduite en filtres (voir interpreter)
+  // Panel tour 7 (jeunes) : les filtres qu'une recherche tapée a posés (« techno toulon » → Var + Techno) ne sont plus gardés :
+  // revenus à l'accueil, ils faisaient répondre « Aucune soirée » à « brodinski ». On garde ceux d'avant la recherche.
+  const garderFiltres = () => { const f = avantAuto.fait ? avantAuto : etat; try { sessionStorage.setItem(CLE_FILTRES, JSON.stringify({ quand: f.quand, date: f.date, tri: etat.tri, prix: f.prix, moment: f.moment, ville: [...f.ville], style: [...f.style], acces: [...f.acces].filter((a) => a !== 'pres') })); } catch { /* stockage indisponible */ } };
   const reprendreFiltres = () => { try { const f = JSON.parse(sessionStorage.getItem(CLE_FILTRES) || 'null'); if (!f) return false; if (f.quand === 'date' && (!f.date || f.date < auj)) { f.quand = 'tout'; f.date = ''; } /* 28/11/2026 : date passée gardée = agenda vide */ Object.assign(etat, { quand: f.quand || 'tout', date: f.date || '', tri: f.tri || 'date', prix: f.prix || 'tout', moment: f.moment || 'tout', ville: new Set(f.ville || []), style: new Set(f.style || []), acces: new Set(f.acces || []) }); return true; } catch { return false; } };
   // Bouton « Tout effacer » (23/11/2026, testeur agenda : il fallait remettre les 6 menus à zéro un par un).
   const filtresActifs = () => etat.quand !== 'tout' || etat.prix !== 'tout' || etat.moment !== 'tout' || etat.tri !== 'date' || etat.ville.size || etat.style.size || etat.acces.size || !!etat.q;
@@ -1109,7 +1144,7 @@ function cibleAppui(cible) {
     } catch { /* facultatif */ }
     // Vue Favoris : les favoris des autres pages comptent aussi (23/11 : « 0 soirées » affiché à côté de favoris listés plus bas).
     const nbVus = visibles + (typeof horsPage !== 'undefined' ? horsPage.length : 0);
-    document.querySelectorAll('.nb-res').forEach((p) => { p.textContent = etat.q ? (!visibles ? '' : accordArabe((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles)) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
+    document.querySelectorAll('.nb-res').forEach((p) => { p.textContent = etat.q ? (!visibles ? '' : accordResultats((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles)) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
     document.querySelectorAll('.ouvrir-filtres .compte, .voir-n').forEach((b) => { b.textContent = cartes.length ? (b.classList.contains('voir-n') ? (T.voirN || '{n}').replace('{n}', visibles) : visibles) : ''; });
     majBoutons();
     trier();
@@ -1118,6 +1153,7 @@ function cibleAppui(cible) {
     jourCourts();
     completerRangees();
     majCompris();
+    ajusterStyles();
     animerCartes();
   };
   // Tri : par date (groupé par jour, comme la page), ou en une seule liste par prix ou par soirées les plus attendues.
@@ -1215,12 +1251,24 @@ function cibleAppui(cible) {
     etat.qBrut = v.trim(); etat.q = norm(v);
     champs.forEach((c) => { if (c !== source) c.value = v; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = !v; });
     clearTimeout(minuteur);
-    minuteur = setTimeout(() => {
-      if (cartes.length) { interpreter(); appliquer(); }
-      const u = new URL(location.href); if (etat.qBrut) u.searchParams.set('q', etat.qBrut); else u.searchParams.delete('q'); // la phrase d'origine (même entièrement convertie en filtres)
-      history.replaceState(null, '', u);
-    }, 120);
+    minuteur = setTimeout(lancerRecherche, 120);
   };
+  function lancerRecherche() {
+    clearTimeout(minuteur); minuteur = 0;
+    if (cartes.length) { interpreter(); appliquer(); }
+    const u = new URL(location.href); if (etat.qBrut) u.searchParams.set('q', etat.qBrut); else u.searchParams.delete('q'); // la phrase d'origine (même entièrement convertie en filtres)
+    history.replaceState(null, '', u);
+  }
+  // Entrée ou « Rechercher » (panel tour 7, « monaco samedi » : « Rien d'exact… » restait au-dessus de l'écran, 3e tour) : la
+  // recherche est appliquée tout de suite, PUIS on défile jusqu'au premier message ou résultat visible (rubrique, « compris »,
+  // « aucune soirée », liste), une fois la page remise en place (avant : défilement calculé avant la mise à jour de la liste).
+  function allerResultats() {
+    if (minuteur) lancerRecherche();
+    requestAnimationFrame(() => {
+      const cible = ['#rac-res', '.compris', '#aucune', '.liste'].map((x) => document.querySelector(x)).find((e) => e && !e.hidden && e.offsetParent !== null);
+      cible?.scrollIntoView({ behavior: 'auto', block: 'start' });
+    });
+  }
   // --- Recherche en langage naturel : « soirée techno ce soir à Cannes », « gratuit demain Nice », « rap samedi Toulon ».
   // Si la phrase ne correspond telle quelle à aucune soirée, elle est traduite en filtres (quand, ville, style, prix,
   // accès) ; s'il n'y a rien d'exact, on élargit pas à pas et on montre les soirées les plus proches, en le disant.
@@ -1242,9 +1290,8 @@ function cibleAppui(cible) {
   const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
   const JOURS_EN = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
   const VIDES = new Set('i want looking look find party parties event events night nights in at the a an to go out where what something with for of on this tonight\'s je j cherche recherche veux voudrais trouve trouver une un des de du d la le les l a au aux en pour sur dans avec et ou soiree soirees fete fetes sortir sortie boite boites club clubs teuf teufs son sons musique style ambiance plan quoi faire ou qui moi on nous svp stp'.split(' '));
-  const avantAuto = { fait: false };
-  const restaurer = () => { if (!avantAuto.fait) return; Object.assign(etat, { quand: avantAuto.quand, date: avantAuto.date, prix: avantAuto.prix, ville: new Set(avantAuto.ville), style: new Set(avantAuto.style), acces: new Set(avantAuto.acces) }); avantAuto.fait = false; };
-  const sauverAvant = () => { Object.assign(avantAuto, { fait: true, quand: etat.quand, date: etat.date, prix: etat.prix, ville: [...etat.ville], style: [...etat.style], acces: [...etat.acces] }); };
+  const restaurer = () => { if (!avantAuto.fait) return; Object.assign(etat, { quand: avantAuto.quand, date: avantAuto.date, prix: avantAuto.prix, moment: avantAuto.moment, ville: new Set(avantAuto.ville), style: new Set(avantAuto.style), acces: new Set(avantAuto.acces) }); avantAuto.fait = false; };
+  const sauverAvant = () => { Object.assign(avantAuto, { fait: true, quand: etat.quand, date: etat.date, prix: etat.prix, moment: etat.moment, ville: [...etat.ville], style: [...etat.style], acces: [...etat.acces] }); };
   const compte = () => cartes.filter((c) => { const p = c.dataset.prix === '' ? null : +c.dataset.prix; return !finies.has(c) && dansQuand(c) && texteOk(c) && (!etat.ville.size || etat.ville.has(c.dataset.ville)) && (!etat.style.size || (c.dataset.styles || '').split(' ').some((x) => etat.style.has(x))) && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10)) && momentOk(c) && accesOk(c); }).length;
   let compris = null;
   // Lieux, artistes et villes qui correspondent à la recherche (« bisous bisous » → la fiche du club), même quand
@@ -1269,7 +1316,7 @@ function cibleAppui(cible) {
       const aucune = document.getElementById('aucune'); if (aucune) aucune.after(bloc); else document.querySelector('.liste')?.before(bloc); }
     if (!bloc) return;
     bloc.hidden = !trouves.length;
-    bloc.innerHTML = trouves.length ? `<p class="pied-titre">${visibles ? (T.aussi || 'Aussi sur Teufy') : (T.pasDeSoireeMais || 'Pas de soirée à venir, mais sur Teufy')}</p><div class="autres-liste">${trouves.map((x) => `<a class="autre" href="${RACINE}${PRE}${x.u}"><b>${nomIndex(x.n, langueCourte()).replace(/[<>&]/g, '')}</b><small>${descIndex(x.d, langueCourte()).replace(/[<>&]/g, '')}</small><span aria-hidden="true">→</span></a>`).join('')}</div>` : '';
+    bloc.innerHTML = trouves.length ? `<p class="pied-titre">${visibles ? (T.aussi || 'Aussi sur Teufy') : (T.pasDeSoireeMais || 'Pas de soirée à venir, mais sur Teufy')}</p><div class="autres-liste">${trouves.map((x) => `<a class="autre" href="${RACINE}${PRE}${x.u}"><b>${nomIndex(x.n, langueCourte()).replace(/[<>&]/g, '')}</b><small>${[descIndex(x.d, langueCourte()), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · ').replace(/[<>&]/g, '')}</small><span aria-hidden="true">→</span></a>`).join('')}</div>` : '';
   }
   // --- Suggestions instantanées sous le champ (08/12/2026, directeur : « je cherchais où manger après Bisous Bisous, pas
   // facile ni intuitif, 5 min pour trouver ») : dès 2 lettres, sans appuyer sur Entrée, une liste juste sous le champ :
@@ -1292,7 +1339,7 @@ function cibleAppui(cible) {
     for (const [re, txt, u] of RACCOURCIS) if (re.test(q)) lignes.push({ n: txt, d: MOT_RACCOURCI[langueCourte()] || MOT_RACCOURCI.en, u: `${RACINE}${PRE}${u}`, raccourci: true });
     const lieux = INDEX.filter((x) => !/^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 4);
     const L = langueCourte();
-    for (const x of lieux) lignes.push({ n: nomIndex(x.n, L), d: descIndex(x.d, L), u: `${RACINE}${PRE}${x.u}`, apres: /^(club|bar|rooftop|discoth|beach club|pub|lounge)/i.test(x.d) ? `${RACINE}${PRE}${x.u}#manger` : '' });
+    for (const x of lieux) lignes.push({ n: nomIndex(x.n, L), d: [descIndex(x.d, L), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · '), u: `${RACINE}${PRE}${x.u}`, apres: /^(club|bar|rooftop|discoth|beach club|pub|lounge)/i.test(x.d) ? `${RACINE}${PRE}${x.u}#manger` : '' });
     const artistes = INDEX.filter((x) => /^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 2);
     for (const x of artistes) lignes.push({ n: x.n, d: descIndex(x.d, L), u: `${RACINE}${PRE}${x.u}` });
     const soireesToutes = cartes.filter((c) => !finies.has(c) && mots.every((m) => (c.dataset.q || '').includes(m)));
@@ -1336,7 +1383,7 @@ function cibleAppui(cible) {
     if (/\sdemain\s/.test(reste)) { quand = 'date'; date = jPlus(1); reste = reste.replace(/\sdemain\s/, ' '); lu.push('demain'); }
     for (const [i, j] of JOURS.entries()) if (new RegExp(`\\s${j}\\s`).test(reste)) { quand = 'date'; date = jPlus((i - dow + 7) % 7); reste = reste.replace(new RegExp(`\\s${j}\\s`), ' '); lu.push(j); }
     const mots = reste.split(' ').filter((m) => m && !VIDES.has(m) && m.length > 1);
-    if (!lu.length) return; // rien de reconnu : recherche texte classique (« aucun résultat »)
+    if (!lu.length) { sansFiltres(); return; } // rien de reconnu : recherche texte classique (« aucun résultat »)
     sauverAvant();
     const tenter = (o) => { etat.q = o.q; etat.quand = o.quand || 'tout'; etat.date = o.date || ''; etat.prix = o.prix || 'tout'; etat.ville = new Set(o.ville); etat.style = new Set(o.style); etat.acces = new Set([...o.acces].filter((a) => a !== 'pres' || position)); return compte(); };
     const base = { q: [...texteVille, ...themes, ...mots].join(' '), quand, date, prix, ville: trouve.ville, style: trouve.style, acces: trouve.acces };
@@ -1353,7 +1400,7 @@ function cibleAppui(cible) {
     ];
     let choisi = null;
     for (const [o, raison] of etapes) if (tenter(o) > 0) { choisi = [o, raison]; break; }
-    if (!choisi) { restaurer(); return; }
+    if (!choisi) { restaurer(); sansFiltres(); return; }
     const [o, raison] = choisi; tenter(o);
     const btn = (f, v) => document.querySelector(`.filtres .groupe[data-filtre="${f}"] button[data-v="${v}"]`)?.textContent.trim();
     const etiquettes = [o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || o.quand : '',
@@ -1362,13 +1409,27 @@ function cibleAppui(cible) {
       o.prix ? btn('prix', o.prix) || '' : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.replace(/\s*teufyetudiant\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufyetudiant\s*/g, ' ').trim()} »` : ''].filter(Boolean);
     compris = { etiquettes, proche: !!raison && raison !== 'mots', raison, restos: /\s(restaurant|restaurants|resto|restos|manger|diner|bouffe|kebab|pizza)\s/.test(` ${etat.qBrut.toLowerCase()} `) };
   }
+  // Panel tour 7 (jeunes) : une recherche tapée qui ne trouve rien à cause des filtres déjà posés (ville, style, date, prix,
+  // moment, accès) est relancée sans eux, et on dit lesquels ont été retirés ; sinon « Aucune soirée » laissait croire que
+  // l'artiste ne venait pas. Les filtres reviennent dès que la recherche est effacée (restaurer).
+  function sansFiltres() {
+    const poses = etat.quand !== 'tout' || etat.prix !== 'tout' || etat.moment !== 'tout' || etat.ville.size || etat.style.size || etat.acces.size;
+    if (!etat.q || !poses || compte() > 0) return;
+    const nom = (f, v) => document.querySelector(`.filtres .groupe[data-filtre="${f}"] button[data-v="${v}"]`)?.textContent.trim() || v;
+    const retires = [etat.quand === 'date' && etat.date ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : etat.quand !== 'tout' ? nom('quand', etat.quand) : '',
+      ...[...etat.ville].map((v) => nom('ville', v)), ...[...etat.style].map((v) => nom('style', v)), etat.prix !== 'tout' ? nom('prix', etat.prix) : '', etat.moment !== 'tout' ? nom('moment', etat.moment) : '', ...[...etat.acces].map((v) => nom('acces', v))].filter(Boolean);
+    sauverAvant();
+    Object.assign(etat, { quand: 'tout', date: '', prix: 'tout', moment: 'tout', ville: new Set(), style: new Set(), acces: new Set() });
+    if (!compte()) { restaurer(); return; }
+    compris = { etiquettes: [`« ${etat.qBrut} »`], proche: false, raison: 'filtres', sansFiltres: texteSansFiltres(langueCourte(), retires), restos: false };
+  }
   function majCompris() {
     let bloc = document.querySelector('.compris');
     const liste = document.querySelector('.liste');
     if (!compris || !liste) { if (bloc) bloc.hidden = true; return; }
     if (!bloc) { bloc = document.createElement('div'); bloc.className = 'compris'; bloc.setAttribute('role', 'status'); liste.before(bloc); }
     const p = document.createElement('p');
-    p.textContent = `${compris.proche ? T.proches : T.compris} `;
+    p.textContent = `${compris.sansFiltres || (compris.proche ? T.proches : T.compris)} `;
     if (compris.proche && T['elargi_' + compris.raison]) p.textContent = `${T.proches.replace(/\s*[:：]\s*$/, '')} (${T['elargi_' + compris.raison]}) : `;
     const puces = compris.etiquettes.map((e) => Object.assign(document.createElement('span'), { className: 'puce', textContent: e }));
     const x = Object.assign(document.createElement('button'), { type: 'button', className: 'compris-x', textContent: T.effacerRech || '✕' });
@@ -1384,7 +1445,7 @@ function cibleAppui(cible) {
       if (e.key !== 'Enter') return;
       e.preventDefault(); c.blur();
       { const u = raccourciSeul(norm(c.value).replace(/[^a-z0-9]+/g, ' ').trim(), RACCOURCIS); if (u) { location.href = `${RACINE}${PRE}${u}`; return; } }
-      if (feuilleOuverte()) fermer(); else if (vue === 'liste') document.querySelector('.liste')?.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth' });
+      if (feuilleOuverte()) fermer(); else if (vue === 'liste') allerResultats();
     });
     c.parentElement.querySelector('.effacer')?.addEventListener('click', () => { c.value = ''; chercher('', null); c.focus(); });
   });
@@ -1393,7 +1454,7 @@ function cibleAppui(cible) {
     { const u = raccourciSeul(norm(e.target.querySelector('input')?.value).replace(/[^a-z0-9]+/g, ' ').trim(), RACCOURCIS); if (u) { location.href = `${RACINE}${PRE}${u}`; return; } }
     if (!agenda) return;
     chercher(e.target.querySelector('input')?.value || '', null);
-    agenda.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth' });
+    allerResultats();
   });
 
   // --- Favoris (gardés dans ce navigateur uniquement) ------------------------------------------------------
@@ -1677,6 +1738,22 @@ function cibleAppui(cible) {
     for (const b of blocs) { const avant = Math.abs(infos.offsetHeight - gauche()); aside.append(b); if (Math.abs(infos.offsetHeight - gauche()) >= avant) { (source ? source.before(b) : infos.append(b)); } }
   };
   equilibrerFiche(); addEventListener('resize', () => { clearTimeout(equilibrerFiche.t); equilibrerFiche.t = setTimeout(equilibrerFiche, 200); }, { passive: true });
+  // Carte texte : le style trop long pour la place (« Drum & Bass » sur 3 lignes dans une vignette de 86 px) est réduit pas à
+  // pas jusqu'à tenir entier, au lieu d'être coupé (« DRUM &… ») ; recalculé quand la largeur change.
+  function ajusterStyles() {
+    for (const e of document.querySelectorAll('.vtypo .vt-style')) {
+      if (e.offsetParent === null) continue;
+      e.style.fontSize = '';
+      for (let i = 0; i < 7; i++) {
+        const r = document.createRange(); r.selectNodeContents(e); const rr = [...r.getClientRects()].filter((q) => q.width); if (!rr.length) break;
+        const boite = e.getBoundingClientRect(), taille = parseFloat(getComputedStyle(e).fontSize);
+        if (!styleDeborde({ lignes: new Set(rr.map((q) => Math.round(q.top))).size, basTexte: Math.max(...rr.map((q) => q.bottom)), basBoite: boite.bottom, taille })) break;
+        e.style.fontSize = `${(taille * 0.88).toFixed(1)}px`;
+      }
+    }
+  }
+  ajusterStyles(); addEventListener('resize', () => { clearTimeout(ajusterStyles.t); ajusterStyles.t = setTimeout(ajusterStyles, 200); }, { passive: true });
+  if (document.fonts?.ready) document.fonts.ready.then(ajusterStyles);
   completerRangees(); completerAutres(); new MutationObserver(() => { clearTimeout(completerAutres.t); completerAutres.t = setTimeout(completerAutres, 60); }).observe(document.querySelector('main') || document.body, { subtree: true, attributes: true, attributeFilter: ['hidden', 'class'], childList: true });
   // pages sans filtres (festivals, fiche soirée, lieux…)
   majFlottant();
