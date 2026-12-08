@@ -234,7 +234,7 @@ export const SORTIES = {
 export const SPOTS_DATE = [
   { titre: 'Couchers de soleil et vues', lieux: [
     ['Colline du Château', 'Nice', "La vue sur la Baie des Anges, le port et le Vieux-Nice, à quelques minutes à pied de la Promenade. Parfait au coucher du soleil."],
-    ['Mont Boron', 'Nice', "Les sentiers boisés au-dessus du port, les points de vue sur la rade de Villefranche et la mer : calme, vue folle, idéal pour une balade à deux."],
+    ['Mont Boron', 'Nice', "Les sentiers boisés au-dessus du port, les points de vue sur la rade de Villefranche et la mer : calme, large vue sur la mer, idéal pour une balade à deux."],
     ['Le Suquet', 'Cannes', "La vieille ville de Cannes, en haut de ses ruelles : vue sur la baie, le port et les îles de Lérins."],
     ['Mont Faron', 'Toulon', "On monte en téléphérique au-dessus de la rade de Toulon : panorama sur la mer et la ville."],
   ] },
