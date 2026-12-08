@@ -10353,5 +10353,56 @@
    "m": 88
   },
   "taxi": null
+ },
+ "43.7747,7.49312": {
+  "le": "2026-12-08T05:25:03.404Z",
+  "parkings": [
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": true,
+    "m": 54
+   },
+   {
+    "nom": "Parking Georges V",
+    "type": "lane",
+    "payant": null,
+    "m": 284
+   },
+   {
+    "nom": "Parking Saint-Roch",
+    "type": "underground",
+    "payant": false,
+    "m": 604
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Menton",
+    "type": "train",
+    "m": 0,
+    "lignes": ""
+   },
+   {
+    "nom": "Menton - Gare SNCF",
+    "type": "bus",
+    "m": 84,
+    "lignes": ""
+   },
+   {
+    "nom": "Avenue Riviera",
+    "type": "bus",
+    "m": 197,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Greenlines",
+   "m": 427
+  },
+  "taxi": {
+   "nom": "",
+   "m": 56
+  }
  }
 }
