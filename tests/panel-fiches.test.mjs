@@ -139,3 +139,11 @@ test('carte sans affiche : étiquette de secours traduite', () => {
   assert.match(src, /\|\| trad\(lang, 'Soirée'\)\)/);
   assert.match(src, /: vignette\(s, base, null, lang\)/);
 });
+
+test('annonces regroupées : les autres dates restent visibles (carte et fiche)', () => {
+  const s = { ...S, autres_dates: ['2026-12-19T23:00:00+01:00', '2026-12-26T23:00:00+01:00'] };
+  const c = P.carte(s, { t, base: '', lang: 'fr' });
+  assert.match(c, /Autres dates\s:\s19\sdéc, 26\sdéc/);
+  assert.match(main(fiche(s)), /class="fc-autres">Autres dates\s:\s19\sdéc, 26\sdéc/);
+  assert.doesNotMatch(P.carte(S, { t, base: '', lang: 'fr' }), /Autres dates/);
+});
