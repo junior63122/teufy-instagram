@@ -1151,6 +1151,7 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   addEventListener('keydown', (e) => { if (e.key === 'Escape') fermer(); });
   if (place && flottant) {
     flottant.querySelector('button').addEventListener('click', ouvrir);
+    document.querySelectorAll('.plus-filtres').forEach((b) => b.addEventListener('click', ouvrir)); // 08/12/2026 : « Plus de filtres » sous les pastilles
     mobile.addEventListener?.('change', () => { if (!mobile.matches) fermer(); majFlottant(); });
   }
   // Boutons flottants (Filtres, retour en haut) : cachés quand on descend (ils ne masquent jamais une carte),
