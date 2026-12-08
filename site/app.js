@@ -567,6 +567,17 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
         for (let i = 0; i < 9; i++) { const e = document.createElement('i'); e.textContent = MOTIFS[saison]; e.style.cssText = `--x:${(i * 37 + 7) % 100}vw;--d:${9 + (i * 5) % 9}s;--r:${(i * 3) % 8}s;--t:${0.7 + (i % 4) * 0.25}`; d.append(e); }
         document.body.append(d);
       }
+      // Noël (08/12/2026, directeur : « il manque la version Noël avec des flocons de neige ») : vrais flocons dessinés
+      // (pas d'emoji), guirlande d'ampoules sous le menu ; décor seulement, coupé si mouvements réduits.
+      if ((saison === 'noel' || saison === 'hiver') && !reduit) {
+        const FLOCON = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"><path d="M12 1.5v21M2.9 6.75l18.2 10.5M2.9 17.25l18.2-10.5M12 1.5 9.6 3.9M12 1.5l2.4 2.4M12 22.5l-2.4-2.4M12 22.5l2.4-2.4M2.9 6.75l3.3.9M2.9 6.75l.9 3.3M21.1 17.25l-3.3-.9M21.1 17.25l-.9-3.3M2.9 17.25l.9-3.3M2.9 17.25l3.3-.9M21.1 6.75l-3.3.9M21.1 6.75l-.9 3.3"/></svg>';
+        const n = (saison === 'noel' ? 16 : 8) - (innerWidth < 760 ? 5 : 0);
+        const d = document.createElement('div'); d.className = 'decor-saison neige'; d.setAttribute('aria-hidden', 'true');
+        for (let i = 0; i < n; i++) { const e = document.createElement('i'); e.innerHTML = FLOCON; e.style.cssText = `--x:${(i * 41 + 5) % 100}vw;--d:${11 + (i * 7) % 12}s;--r:-${(i * 5) % 20}s;--t:${0.55 + (i % 5) * 0.22};--o:${0.45 + (i % 3) * 0.2}`; d.append(e); }
+        document.body.append(d);
+        const barre = document.querySelector('.barre');
+        if (saison === 'noel' && barre) { const g = document.createElement('div'); g.className = 'guirlande'; g.setAttribute('aria-hidden', 'true'); barre.append(g); }
+      }
     }
   }
   const cartes = [...document.querySelectorAll('.liste .carte')];
