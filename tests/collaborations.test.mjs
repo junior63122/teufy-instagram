@@ -10,8 +10,8 @@ test('collaborations coupées : aucune invitation envoyée', () => {
   assert.match(run, /collabs: config\.collaborations\?\.actif \? p\.collabs : \[\]/);
 });
 
-test('pages de redirection (soirées retirées) : politique de sécurité stricte (contrôle du 08/12/2026)', () => {
-  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  const l = src.split('\n').find((x) => x.includes('http-equiv="refresh" content="0; url=${cible}"'));
-  assert.match(l, /http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'/);
+test('pages de redirection (soirées retirées) : politique de sécurité stricte (contrôle du 08/12/2026)', async () => {
+  // Panel tour 6 : les pages d'anciennes fiches sont construites par pageAncienneFiche (retirée ou renommée).
+  const { pageAncienneFiche } = await import('../src/site.mjs');
+  for (const cible of ['#agenda', 'soiree/x-2026-12-31/']) assert.match(pageAncienneFiche({ cible }), /http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'/);
 });

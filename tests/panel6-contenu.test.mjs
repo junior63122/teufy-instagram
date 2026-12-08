@@ -1,0 +1,136 @@
+// 08/12/2026 : panel critique simulé, tour 6 (lot « contenu ») : infos inconnues regroupées sur la fiche, accès fauteuil avec
+// un vrai moyen de contact, lien pour l'organisateur, anciennes fiches qui disent qu'elles ne sont plus au programme,
+// « À propos » exact, données Event sans « @pseudo », traductions (styles, compteur d'offres, arabe), « verre avant »
+// seulement s'il est utile, premier écran du Nouvel an, adresses hors saison. Aucun appel réseau, aucune IA.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { pourTests as P, pageAncienneFiche, nomAncienneFiche, genresLangue, reouverture, cibleRedirection } from '../src/site.mjs';
+import { TXT, LANGUES } from '../src/site-langues.mjs';
+
+const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+const TR = JSON.parse(readFileSync(new URL('../contenus/traductions.json', import.meta.url), 'utf8'));
+const h = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
+const tr = (x) => x;
+const S = { id: 'essai', nom: 'Hard Techno Night', debut: '2026-12-12T23:00:00+01:00', fin: '', jour: '2026-12-12', lieu: 'Le Club Test', ville: 'Nice', adresse: '', prix: 15, offres: [], styles: ['techno'], tags: [], genres: 'Techno · Électro', url: 'https://shotgun.live/fr/events/hard-techno-night', filtreVille: 'nice', zone: 'cote', artistes: [], instagram: '' };
+const T = { directeur: 'X', nbPartenaires: '200' };
+const fiche = (s = S, lang = 'fr', lieux = []) => P.pageSoiree({ lang, t: TXT[lang], tr, base: '../../', compte: '@teufy_official', T, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux });
+const main = (html) => html.slice(html.indexOf('<main'), html.indexOf('</main>'));
+const ldEvent = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]).find((x) => x['@type'] === 'Event');
+const ETRANGERES = LANGUES.filter((l) => l !== 'fr');
+
+test('panel6 : âge, fin et accès inconnus sur une seule ligne discrète, plus trois cases « non précisé »', () => {
+  for (const l of LANGUES) {
+    const m = main(fiche(S, l));
+    assert.equal((m.match(/class="y-note infos-nc"/g) || []).length, 1, l);
+    assert.doesNotMatch(m, /class="age-nc"/, l);
+    for (const k of ['ageMin', 'finSoiree', 'accesFauteuil']) assert.ok(!m.includes(`<dt>${TXT[l][k]}</dt>`), `${l} ${k}`);
+    for (const k of ['ncTitre', 'ncAge', 'ncFin', 'accesNC', 'accesPlus']) assert.ok(TXT[l][k], `${l} ${k}`);
+  }
+  // Heure de fin connue : elle reste en case, et sort de la ligne « non précisé ».
+  const m = main(fiche({ ...S, fin: '2026-12-13T05:00:00+01:00' }));
+  assert.match(m, /<dt>Fin<\/dt><dd>/);
+  assert.doesNotMatch(m.match(/infos-nc">[^]*?<\/p>/)[0], /heure de fin/);
+});
+
+test('panel6 : accès fauteuil, jamais « appelle le lieu » sans numéro ; contact du lieu ou de l\'organisateur', () => {
+  for (const l of LANGUES) assert.doesNotMatch(TXT[l].accesNC, /appelle|call|chiama|llama|致电|اتصل/i, l);
+  const L = { nom: 'Le Club Test', slug: 'le-club-test', instagram: 'leclubtest', type: 'club', ville: 'Nice' };
+  assert.match(main(fiche(S, 'fr', [L])), /infos-nc">[^]*href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*>écris au lieu sur Instagram <bdi dir="ltr">@leclubtest<\/bdi>/);
+  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc">[^]*href="\.\.\/\.\.\/clubs-bars\/le-club-test\/">contacts sur la page du lieu/);
+  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc">[^]*écris à l&#39;organisateur sur Instagram <bdi dir="ltr">@orga_x/);
+  assert.match(main(fiche(S, 'en')), /infos-nc">[^]*href="\.\.\/\.\.\/en\/accessibilite\/"/);
+});
+
+test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le contact Partenaires, 6 langues', () => {
+  for (const l of LANGUES) {
+    const m = main(fiche(S, l));
+    assert.ok(TXT[l].orgaQ && TXT[l].orgaLien, l);
+    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/#contact">${TXT[l].orgaLien}</a>`), l);
+  }
+});
+
+test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 langues ; renommée = renvoi immédiat', () => {
+  for (const l of LANGUES) {
+    const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice' });
+    assert.doesNotMatch(r, /<title>Teufy<\/title>/, l);
+    assert.match(r, /<title>[^<]{12,} · Teufy<\/title>/, l);
+    assert.ok(r.includes(`<h1>${TXT[l].retireeTitre.replace(/'/g, '&#39;')}</h1>`), l);
+    assert.ok(r.includes(TXT[l].retireeAgenda), l);
+    assert.match(r, /<meta name="robots" content="noindex">/);
+    assert.match(r, /http-equiv="refresh" content="20; /); // le temps de lire ; les outils reconnaissent encore la page
+    assert.match(r, /<meta name="teufy-ville" content="Nice">/); // repère gardé pour le passage suivant
+    assert.equal(nomAncienneFiche(r), 'Soirée Test');
+    if (l === 'ar') assert.match(r, /<html lang="ar" dir="rtl">/);
+  }
+  assert.match(pageAncienneFiche({ cible: 'nouvel-an/' }), /Voir les soirées du Nouvel an/);
+  const ren = pageAncienneFiche({ cible: 'soiree/autre-2026-12-31/' });
+  assert.match(ren, /http-equiv="refresh" content="0; url=\.\.\/\.\.\/soiree\/autre-2026-12-31\/"/);
+  assert.match(ren, /<link rel="canonical"/);
+  assert.equal(nomAncienneFiche(main(fiche({ ...S, nom: "L'Antre & co" })).replace(/^/, '')), "L'Antre & co");
+  assert.equal(cibleRedirection('autre-soiree-2026-12-12', { ville: 'Toulon' }), '#agenda');
+  assert.match(site, /writeFileSync\(path\.join\(d, x, 'index\.html'\), pageAncienneFiche\(/);
+});
+
+test('panel6 : « À propos » ne promet plus une source officielle sur chaque fiche ; traduit dans les 5 langues', () => {
+  assert.doesNotMatch(site, /citée sur chaque fiche/);
+  const fr = "Date, heure, lieu, prix : repris de la billetterie ou de la page officielle de la soirée, citée sur la fiche quand elle existe.";
+  assert.ok(site.includes(fr));
+  for (const l of ETRANGERES) assert.ok(TR[`${l}|${h(fr)}`], l);
+});
+
+test('panel6 : données Event : organisateur sans « @ », adresse du lieu connue, pas d\'Instagram comme offre', () => {
+  const e = P.jsonEvent({ ...S, instagram: 'orga_x', url: 'https://www.instagram.com/p/abc/' }, 'fr', { adresse: '22 rue Test, Nice' });
+  assert.equal(e.organizer.name, 'orga_x');
+  assert.equal(e.location.address.streetAddress, '22 rue Test, Nice');
+  assert.ok(e.offers.every((o) => !o.url || !/instagram/.test(o.url)));
+  assert.equal(P.jsonEvent({ ...S, instagram: 'orga_x', organisateur: 'Orga Officielle' }, 'fr').organizer.name, 'Orga Officielle');
+  assert.equal(P.jsonEvent(S, 'fr').location.address.streetAddress, undefined); // rien d'inventé
+  assert.equal(P.jsonEvent(S, 'fr').endDate, undefined);
+  assert.equal(ldEvent(fiche({ ...S, instagram: 'orga_x' })).organizer.name, 'orga_x');
+});
+
+test('panel6 : traductions : styles (« Électro »), compteur d\'offres, recherche vide, « offert par », pseudo en arabe', () => {
+  assert.equal(genresLangue('Techno · Électro · Années 2000', 'en'), 'Techno · Electro · 2000s');
+  assert.equal(genresLangue('Électro', 'fr'), 'Électro');
+  for (const l of ETRANGERES) assert.doesNotMatch(main(fiche(S, l)).match(/<p class="genre">[^<]*/)[0], /Électro/, l);
+  assert.doesNotMatch(P.carte(S, { t: TXT.en, base: '', lang: 'en' }).match(/<p class="genre">[^<]*/)[0], /Électro/); // (la vignette texte est au lot visuel)
+  for (const l of LANGUES) assert.equal(typeof TXT[l].offre, 'function', l);
+  assert.equal(TXT.en.offre(2), '2 offers');
+  assert.doesNotMatch(site, /\? 'offres' : 'offre'/);
+  assert.equal(TXT.en.pasDeSoireeMais, 'Nothing coming up, but listed on Teufy');
+  assert.equal(TR[`zh|${h('offert par')}`], '提供方：');
+  assert.doesNotMatch(TR['en|a5f2367e2b50'], /in a 109/);
+  const ar = main(fiche({ ...S, instagram: 'latinaddict' }, 'ar'));
+  assert.match(ar, /<b dir="ltr"><bdi dir="ltr">@latinaddict<\/bdi><\/b>/);
+});
+
+test('panel6 : « Avant : un verre à côté » jamais devant un club ou un bar', () => {
+  const lieu = (nom, type, horaires = 'Lun–Dim 18h–2h') => ({ nom, ville: 'Nice', type, slug: nom.toLowerCase().replace(/\W+/g, '-'), details: { horaires } });
+  const autre = lieu('Bar Voisin', 'bar');
+  for (const type of ['club', 'bar', 'rooftop', 'beach-club']) {
+    const r = P.nuitComplete({ ...S, lieu: 'Le Lieu', debut: '2026-12-12T23:30:00+01:00' }, { lieux: [lieu('Le Lieu', type, 'Ven–Sam 23h–5h'), autre], tr, base: '', lang: 'fr' });
+    assert.doesNotMatch(r, /Avant : un verre/, type);
+  }
+});
+
+test('panel6 : /nouvel-an/ : pas de rangée de styles en pastilles (premier écran du téléphone)', () => {
+  const sel = P.SELECTIONS.find((x) => x.slug === 'nouvel-an');
+  const s = { ...S, jour: '2026-12-31', debut: '2026-12-31T23:00:00+01:00', styles: ['techno'] }, s2 = { ...s, id: 'b', styles: ['house'] };
+  const html = P.pageSelection({ lang: 'fr', t: TXT.fr, tr, base: '../', compte: '@teufy_official', T, chemin: 'nouvel-an/', maj: '', sel, soirees: [s, s2] });
+  assert.doesNotMatch(html, /class="groupe rapide" data-filtre="style"/);
+  assert.match(html, /class="groupe rapide" data-filtre="ville"/);
+  assert.match(html, /data-bloc="style"/); // toujours dans « Plus de filtres »
+});
+
+test('panel6 : adresse hors saison (saisons-nuit.json) en fin de liste avec sa réouverture', () => {
+  const S2 = { lieux: [{ nom: 'Plage Beau Rivage', ville: 'Nice', de: '12-18', a: '11-15', source: 'x' }] };
+  assert.equal(reouverture({ nom: 'Plage Beau Rivage', ville: 'Nice' }, new Date('2026-12-08T12:00:00Z'), S2), '12-18');
+  assert.equal(reouverture({ nom: 'Plage Beau Rivage', ville: 'Nice' }, new Date('2026-12-20T12:00:00Z'), S2), '');
+  assert.equal(reouverture({ nom: 'Gioia', ville: 'Nice' }, new Date('2026-12-08T12:00:00Z'), S2), '');
+  const vrai = JSON.parse(readFileSync(new URL('../contenus/saisons-nuit.json', import.meta.url), 'utf8'));
+  assert.ok(vrai.lieux.some((x) => x.nom === 'Plage Beau Rivage' && x.source));
+  for (const l of LANGUES) assert.match(TXT[l].horsSaison('18 décembre'), /18/, l);
+  assert.match(site, /p\.reouverture \? `<p class="petit hors-saison">/);
+});

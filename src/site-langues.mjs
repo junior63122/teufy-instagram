@@ -381,7 +381,7 @@ const PLUS = {
   },
   en: {
     toutCote: 'All of the Riviera and the Var',
-    aussi: 'Also on Teufy', pasDeSoireeMais: 'No upcoming party, but on Teufy',
+    aussi: 'Also on Teufy', pasDeSoireeMais: 'Nothing coming up, but listed on Teufy',
     rechercher: 'Search', placeholder: 'e.g. techno tonight Cannes, artist, venue…', resultats: '{n} result(s) for “{q}”', aucunRes: 'No party for “{q}” yet.', effacer: 'Clear', populaires: 'Popular:',
     favoris: '♥ Saved', ajouterFav: 'Save', partager: 'Share', lienCopie: 'Link copied!', calendrier: 'Add to calendar', itineraire: 'Directions', comparer: 'Compare prices', voir: 'See the party', memeSoir: 'Same night', memeStyle: 'Same style', toutes: 'All parties', ou: 'Where', quandL: 'When', prixL: 'Price', meilleurPrix: 'cheapest',
     festivals: 'Festivals', actus: 'News', partenaires: 'Partners', ambassadeurs: 'Ambassadors', bde: 'Student unions', legal: 'Legal notice', stylesL: 'Styles', villesL: 'Cities', teufyL: 'Teufy', haut: 'Back to top', contenu: 'Skip to content', majLe: 'Updated on {d}',
@@ -553,3 +553,45 @@ const PLUS_P4 = {
   ar: { accesFauteuil: 'الوصول بالكرسي المتحرك', accesNC: 'لم يتحقق منه Teufy بعد، اتصل بالمكان قبل الذهاب', surInstagram: 'على إنستغرام', ou: 'أو', parEmail: 'بالبريد الإلكتروني', ecrireEmail: 'راسلنا بالبريد الإلكتروني', finSoiree: 'النهاية', finNC: 'لم يحدده المنظم' },
 };
 for (const l of LANGUES) Object.assign(TXT[l], PLUS_P4[l]);
+// 08/12/2026 (panel critique simulé, tour 6) : les infos inconnues de la fiche (âge, heure de fin, accès fauteuil) regroupées
+// en une seule ligne discrète au lieu de trois cases « non précisé » ; accès fauteuil avec un vrai moyen de contacter le lieu
+// (ou l'organisateur) ; lien pour l'organisateur ; ancienne fiche retirée qui le dit en clair. Écrit à la main dans les 6 langues.
+const PLUS_P6 = {
+  fr: { ncTitre: "Non précisé par l'organisateur", ncAge: 'âge minimum', ncFin: 'heure de fin', accesNC: 'pas encore relevé par Teufy',
+    accesLieuInsta: 'écris au lieu sur Instagram', accesLieuSite: 'site du lieu', accesLieuPage: 'contacts sur la page du lieu', accesOrga: "écris à l'organisateur sur Instagram", accesPlus: 'Accessibilité de Teufy',
+    orgaQ: 'Tu organises cette soirée ?', orgaLien: 'Corrige-la ou mets-la en avant',
+    retireeTitre: "Cette soirée n'est plus au programme", retireeP: "Elle a pu être annulée, déplacée ou retirée de sa billetterie : Teufy ne la liste plus.", retireeNom: (n) => `« ${n} » n'est plus au programme`,
+    retireeAgenda: "Voir toutes les soirées à venir", retireeNouvelAn: 'Voir les soirées du Nouvel an', renommee: 'Cette soirée a changé d’adresse sur Teufy.', renommeeLien: 'Voir la fiche',
+    horsSaison: (d) => `Fermé en ce moment, réouverture annoncée le ${d}`, offre: (n) => `${n} ${n > 1 ? 'offres' : 'offre'}` },
+  en: { ncTitre: 'Not stated by the organiser', ncAge: 'minimum age', ncFin: 'end time', accesNC: 'not checked by Teufy yet',
+    accesLieuInsta: 'message the venue on Instagram', accesLieuSite: "venue's website", accesLieuPage: "contacts on the venue's page", accesOrga: 'message the organiser on Instagram', accesPlus: 'Accessibility at Teufy',
+    orgaQ: 'Are you organising this party?', orgaLien: 'Correct it or promote it',
+    retireeTitre: 'This party is no longer listed', retireeP: 'It may have been cancelled, moved or taken off its ticketing page: Teufy no longer lists it.', retireeNom: (n) => `“${n}” is no longer listed`,
+    retireeAgenda: 'See all upcoming parties', retireeNouvelAn: "See New Year's Eve parties", renommee: 'This party has moved to a new page on Teufy.', renommeeLien: 'Open the page',
+    horsSaison: (d) => `Closed at the moment, reopening announced for ${d}`, offre: (n) => `${n} ${n > 1 ? 'offers' : 'offer'}` },
+  it: { ncTitre: "Non indicato dall'organizzatore", ncAge: 'età minima', ncFin: 'orario di fine', accesNC: 'non ancora verificato da Teufy',
+    accesLieuInsta: 'scrivi al locale su Instagram', accesLieuSite: 'sito del locale', accesLieuPage: 'contatti nella pagina del locale', accesOrga: "scrivi all'organizzatore su Instagram", accesPlus: 'Accessibilità di Teufy',
+    orgaQ: 'Organizzi questa serata?', orgaLien: 'Correggila o mettila in evidenza',
+    retireeTitre: 'Questa serata non è più in programma', retireeP: "Potrebbe essere stata annullata, spostata o tolta dalla biglietteria: Teufy non la elenca più.", retireeNom: (n) => `«${n}» non è più in programma`,
+    retireeAgenda: 'Vedi tutte le prossime serate', retireeNouvelAn: 'Vedi le serate di Capodanno', renommee: 'Questa serata ha una nuova pagina su Teufy.', renommeeLien: 'Apri la pagina',
+    horsSaison: (d) => `Chiuso al momento, riapertura annunciata il ${d}`, offre: (n) => `${n} ${n > 1 ? 'offerte' : 'offerta'}` },
+  es: { ncTitre: 'No indicado por el organizador', ncAge: 'edad mínima', ncFin: 'hora de fin', accesNC: 'Teufy aún no lo ha comprobado',
+    accesLieuInsta: 'escribe al local en Instagram', accesLieuSite: 'web del local', accesLieuPage: 'contactos en la página del local', accesOrga: 'escribe al organizador en Instagram', accesPlus: 'Accesibilidad de Teufy',
+    orgaQ: '¿Organizas esta fiesta?', orgaLien: 'Corrígela o destácala',
+    retireeTitre: 'Esta fiesta ya no está en el programa', retireeP: 'Puede que se haya cancelado, cambiado de fecha o retirado de su ticketera: Teufy ya no la incluye.', retireeNom: (n) => `«${n}» ya no está en el programa`,
+    retireeAgenda: 'Ver todas las próximas fiestas', retireeNouvelAn: 'Ver las fiestas de Nochevieja', renommee: 'Esta fiesta tiene una nueva página en Teufy.', renommeeLien: 'Abrir la página',
+    horsSaison: (d) => `Cerrado por ahora, reapertura anunciada el ${d}`, offre: (n) => `${n} ${n > 1 ? 'ofertas' : 'oferta'}` },
+  zh: { ncTitre: '主办方未说明', ncAge: '最低年龄', ncFin: '结束时间', accesNC: 'Teufy 尚未核实',
+    accesLieuInsta: '在 Instagram 上联系场所', accesLieuSite: '场所官网', accesLieuPage: '场所页面上的联系方式', accesOrga: '在 Instagram 上联系主办方', accesPlus: 'Teufy 无障碍说明',
+    orgaQ: '你是这场派对的主办方吗？', orgaLien: '修改信息或推广这场派对',
+    retireeTitre: '这场派对已不在节目单上', retireeP: '派对可能已取消、改期或已从售票页面撤下：Teufy 不再收录。', retireeNom: (n) => `“${n}”已不在节目单上`,
+    retireeAgenda: '查看所有即将举行的派对', retireeNouvelAn: '查看跨年派对', renommee: '这场派对在 Teufy 上换了新页面。', renommeeLien: '打开页面',
+    horsSaison: (d) => `目前暂停营业，官方宣布 ${d} 重新开放`, offre: (n) => `${n} 个优惠` },
+  ar: { ncTitre: 'لم يحدده المنظم', ncAge: 'الحد الأدنى للسن', ncFin: 'وقت الانتهاء', accesNC: 'لم يتحقق منه Teufy بعد',
+    accesLieuInsta: 'راسل المكان على إنستغرام', accesLieuSite: 'موقع المكان', accesLieuPage: 'وسائل الاتصال في صفحة المكان', accesOrga: 'راسل المنظم على إنستغرام', accesPlus: 'إمكانية الوصول في Teufy',
+    orgaQ: 'هل أنت منظم هذه الحفلة؟', orgaLien: 'صحّح معلوماتها أو روّج لها',
+    retireeTitre: 'هذه الحفلة لم تعد في البرنامج', retireeP: 'ربما أُلغيت أو تغيّر موعدها أو سُحبت من صفحة التذاكر: لم يعد Teufy يدرجها.', retireeNom: (n) => `«${n}» لم تعد في البرنامج`,
+    retireeAgenda: 'عرض كل الحفلات القادمة', retireeNouvelAn: 'عرض حفلات رأس السنة', renommee: 'لهذه الحفلة صفحة جديدة على Teufy.', renommeeLien: 'فتح الصفحة',
+    horsSaison: (d) => `مغلق حاليًا، وأُعلن عن إعادة الافتتاح في ${d}`, offre: (n) => `${n} ${n > 1 ? 'عروض' : 'عرض'}` },
+};
+for (const l of LANGUES) Object.assign(TXT[l], PLUS_P6[l]);

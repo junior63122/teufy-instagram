@@ -15,7 +15,7 @@ const ldEvent = (html) => JSON.parse(html.match(/<script type="application\/ld\+
 
 test('fiche : « Organisé par » quand on connaît le compte de la soirée', () => {
   const m = main(fiche({ ...S, instagram: 'orga_test' }));
-  assert.match(m, /<small>Organisé par<\/small><b>@orga_test<\/b>/);
+  assert.match(m, /<small>Organisé par<\/small><b dir="ltr"><bdi dir="ltr">@orga_test<\/bdi><\/b>/); // panel tour 6 : pseudo isolé (arabe)
 });
 
 test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté comme organisateur ; sans lieu : rien', () => {
@@ -28,10 +28,12 @@ test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté c
   for (const l of LANGUES) assert.ok(TXT[l].lieuSoiree && TXT[l].voirInsta && TXT[l].voirLieu, l);
 });
 
-test('fiche : âge minimum « non précisé par l\'organisateur » quand on ne le sait pas, dans les 6 langues', () => {
+test('fiche : âge minimum inconnu dit honnêtement, dans les 6 langues (ligne regroupée depuis le panel tour 6)', () => {
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
-    assert.ok(m.includes(`<dt>${TXT[l].ageMin.replace(/'/g, '&#39;')}</dt><dd>${TXT[l].ageNC.replace(/'/g, '&#39;')}</dd>`) || m.includes(`<dt>${TXT[l].ageMin}</dt><dd>${TXT[l].ageNC}</dd>`), l);
+    assert.match(m, /<p class="y-note infos-nc">/, l);
+    assert.ok(m.includes(TXT[l].ncAge.replace(/'/g, '&#39;')), l);
+    assert.doesNotMatch(m, new RegExp(`<dt>${TXT[l].ageMin}</dt>`), l);
   }
   assert.equal(TXT.fr.ageNC, "non précisé par l'organisateur");
 });
@@ -96,8 +98,11 @@ test('« Ta nuit complète » : pas de « verre ailleurs » sur la fiche d\'une 
   const autre = lieu('Bar Voisin', 'Nice', 'bar', 'Lun–Dim 18h–2h');
   const auBar = P.nuitComplete({ ...S, lieu: 'Le Dix-Huit', debut: '2026-12-12T21:00:00+01:00' }, { lieux: [lieu('Le Dix-Huit', 'Nice', 'bar'), autre], tr, base: '', lang: 'fr' });
   assert.doesNotMatch(auBar, /Bar Voisin/);
+  // Panel tour 6 : plus de « verre ailleurs » devant un club non plus ; seulement devant une salle (concert, expo) le soir.
   const club = P.nuitComplete({ ...S, lieu: 'Club Nice', debut: '2026-12-12T23:30:00+01:00' }, { lieux: [lieu('Club Nice', 'Nice', 'club', 'Ven–Sam 23h–5h'), autre], tr, base: '', lang: 'fr' });
-  assert.match(club, /Bar Voisin/);
+  assert.doesNotMatch(club, /Bar Voisin/);
+  const salle = P.nuitComplete({ ...S, lieu: 'Salle Nice', debut: '2026-12-12T23:30:00+01:00' }, { lieux: [lieu('Salle Nice', 'Nice', 'salle', 'Ven–Sam 23h–5h'), autre], tr, base: '', lang: 'fr' });
+  assert.match(salle, /Bar Voisin/);
 });
 
 test('« Pour rentrer » : la station de taxis la plus proche quand on la connaît, sinon le conseil général', () => {

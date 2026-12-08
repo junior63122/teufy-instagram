@@ -85,9 +85,9 @@ test('panel4 : « Accès fauteuil : non précisé par le lieu » sur chaque fich
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesFauteuil && TXT[l].accesNC, l);
     const m = main(fiche(S, l));
-    assert.ok(m.includes(`<dt>${TXT[l].accesFauteuil}</dt><dd>${TXT[l].accesNC}</dd>`), l);
+    assert.match(m, new RegExp(`${TXT[l].accesFauteuil}\\s?:\\s?${TXT[l].accesNC}`), l); // ligne regroupée (panel tour 6)
   }
-  assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy, appelle le lieu avant'); // texte revu au tour 5 (panel « autres »)
+  assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy'); // revu au tour 6 : plus de « appelle le lieu » sans numéro
 });
 
 test('panel4 : « Signale-la » propose aussi l\'e-mail de contact officiel (fiche et page Accessibilité)', () => {

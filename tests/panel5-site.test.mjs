@@ -101,12 +101,12 @@ test('panel5 : arabe : codes promo, réductions et comptes isolés de gauche à 
 });
 
 test('panel5 : accès fauteuil dit honnêtement (pas encore relevé, appeler le lieu) ; heure de fin « non précisée »', () => {
-  assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy, appelle le lieu avant');
+  assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy'); // tour 6 : ligne regroupée, moyen de contact à côté
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesNC && TXT[l].finSoiree && TXT[l].finNC, l);
     const m = main(fiche(S, l));
-    assert.ok(m.includes(`<dt>${TXT[l].accesFauteuil}</dt><dd>${TXT[l].accesNC}</dd>`), l);
-    assert.ok(m.includes(`<dt>${TXT[l].finSoiree}</dt><dd>${esc(TXT[l].finNC)}</dd>`), l);
+    assert.match(m, new RegExp(`${TXT[l].accesFauteuil}\\s?:\\s?${TXT[l].accesNC}`), l);
+    assert.ok(m.includes(esc(TXT[l].ncFin)), l);
   }
 });
 
