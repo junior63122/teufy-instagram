@@ -49,9 +49,12 @@ const zoneCote = (txt) => { const x = String(txt || '');
   if (/monaco|monte.?carlo|beausoleil|cap.?d.?ail/i.test(x)) return 'monaco';
   if (/\bnice\b|saint.?laurent.?du.?var|villefranche/i.test(x)) return 'nice';
   return RE_VAR.test(x) ? 'var' : 'autres'; };
+// 08/12/2026 (panel tour 5, cas Nightcore) : « platines » contenait « latin » et la description entière décidait du style.
+// D'abord les étiquettes et le nom ; la description seulement si rien n'est trouvé.
 const styleDe = (e) => {
-  const t = [...(e.tags || []), e.name, e.description || ''].join(' ');
-  return STYLES_MUSIQUE.filter(({ re }) => re.test(t)).map(({ cle }) => cle).slice(0, 3);
+  const cherche = (t) => STYLES_MUSIQUE.filter(({ re }) => re.test(t)).map(({ cle }) => cle).slice(0, 3);
+  const st = cherche([...(e.tags || []), e.name].join(' '));
+  return st.length ? st : cherche(e.description || '');
 };
 const slug = (x) => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' et ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60).replace(/-$/, '');
 
@@ -3480,4 +3483,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
 
-export const pourTests = { lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit };
+export const pourTests = { styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit };
