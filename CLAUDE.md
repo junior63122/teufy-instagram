@@ -83,9 +83,12 @@
   2-3 jours vérifie les chiffres, vois ce que font les concurrents et prends des mesures de toi-même ; respecte toujours le design
   de la grille ; ~~minimum 1 réel de promotion de Teufy par semaine~~ (levé le 25/11) ; les soirées tekno fonctionnent ; analyse bien les concurrents »).
   **Refonte du 08/12/2026** (directeur : « arrête avec tes infos de dernière minute inutiles ; re imagine tout le système de
-  publication ») : plus de post Instagram de veille (`veille.instagram: false`, Actus du site gardées) ; plus de « À réserver » ;
-  planning sur les formats mesurés qui marchent (guide mardi, petits prix mercredi, techno jeudi, liste à thème daté vendredi,
-  réel en vraies vidéos samedi) ; secours : petits prix, techno, guide, puis carrousel des soirées. Détail : `ANALYSE-ENGAGEMENT.md`.
+  publication », puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts (2025 : 3 posts par semaine,
+  1 450 comptes par post ; robot : 7 à 10 par semaine, 340 par post, et moins de vues au total). Mercredi petits prix, jeudi techno
+  ou Tekno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide ;
+  lundi et mardi stories seulement (`reglages.chaque_jour: false`, règle du 23/11 levée) ; plus de reels de remplissage, de « À
+  réserver » ni de post Instagram de veille (`veille.instagram: false`, Actus du site gardées). Test des vraies photos (CC0,
+  `studio/public/decors/vraies/`, sans étiquette IA) sur les carrousels de soirées, bilan le 22/12. Détail : `ANALYSE-ENGAGEMENT.md`.
   Tâche programmée (mardi et vendredi) : chiffres (`apprentissage.json`, `RAPPORT.md`), comptes comparables (`tendances-auto.json`,
   `contenus/tendances.json`), décisions écrites dans `ANALYSE-ENGAGEMENT.md` (journal daté), planning dans `config.json`, plus de stock de
   spots ni de « Tague ton pote » (arrêtés les 25 et 27/11, trop peu vus). Ce qui marche le mieux (20/11) : ~~actus « un nom vient de

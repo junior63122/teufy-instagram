@@ -93,6 +93,12 @@ export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public
 // 03/12/2026 (directeur, capture de la grille : « t'étais pas censé faire un beau flux ? ») : la même photo des deux garçons
 // au cocktail revenait à 7 cases (« terrasse » puis « terrasse-2 », variante générée de la même scène). Une variante compte
 // maintenant comme sa photo d'origine (famille), et la fenêtre couvre 4 rangées (ce qu'on voit d'un coup sur un téléphone).
+// 08/12/2026 (refonte, directeur : « re analyse tout ») : depuis l'étiquette « IA info » (24/11), les posts dont la couverture
+// est une photo générée tournent à 158-290 comptes touchés, contre 555 à 1 205 pour les posts en vraies images la même période.
+// Test : les carrousels de soirées prennent de VRAIES photos (CC0, studio/public/decors/vraies, crédits dans CREDITS.json),
+// sans étiquette IA, en mise « cadre » ou « bandeau » (photo paysage, nette). Bilan à la revue du 22/12/2026.
+export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, 'studio', 'public', 'decors', 'vraies')).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')); } catch { return []; } })();
+export const MISES_VRAIES = ['cadre', 'bandeau'];
 export const FENETRE = 12;
 export const famille = (p) => String(p).replace(/-\d+$/, '');
 // Photos des dernières couvertures de la grille, la plus récente d'abord (historique.json : champ `photo`).

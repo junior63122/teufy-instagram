@@ -9,9 +9,9 @@ const famille = (c) => (c.type === 'guide' || (c.type === 'reel' && ['viral', 'g
 
 // 20/11/2026 : planning confié à Claude (directeur : « à toi de gérer le planning ; minimum 1 réel de promotion par semaine ;
 // les soirées tekno fonctionnent »). Règles qui restent : au moins 4 posts et 3 reels, 1 promo minimum, la techno chaque semaine.
-test('planning : au moins 4 posts et 3 reels par semaine, plus de réel promo, techno chaque jeudi', () => {
+test('planning : 4 posts forts par semaine, aucun reel de remplissage, techno chaque jeudi (refonte du 08/12/2026)', () => {
   const R = config.calendrier_reels;
-  assert.ok(R.length >= 3);
+  assert.equal(R.length, 0, 'reels de remplissage retirés (08/12/2026)');
   assert.ok(!R.some((r) => r.variante === 'promo'), 'réels promo arrêtés (directeur, 25/11/2026)');
   assert.ok(config.calendrier.filter((c) => c.jour === 3).every((c) => c.type === 'bonplan' && c.variante === 'petits-prix'), 'mercredi : petits prix');
   assert.ok(new Set(config.calendrier.map((c) => c.jour)).size >= 4);
@@ -50,10 +50,23 @@ test('Grand Débat : remplacé seulement après 3 épisodes mesurés et nettemen
 
 
 // 08/12/2026 (refonte demandée par le directeur) : plus de format faible dans le calendrier des posts.
-test('refonte 08/12 : ni « À réserver » ni guide le même jour que le bon plan, Nouvel An le vendredi', async () => {
+test('refonte 08/12 : plus de « À réserver », Nouvel An le vendredi, lundi et mardi sans post', async () => {
   const { readFileSync } = await import('node:fs');
   const c = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
   assert.ok(!c.calendrier.some((s) => s.variante === 'a-reserver'), '« À réserver » retiré (161 à 261 comptes)');
   assert.ok(c.calendrier.filter((s) => s.jour === 5).every((s) => s.type === 'incontournables' && s.variante === 'commercial'), 'vendredi : liste à thème (Nouvel An en décembre)');
+  assert.ok(!c.calendrier.some((s) => [1, 2].includes(s.jour)), 'lundi et mardi : stories seulement');
   assert.ok(c.calendrier.filter((s) => s.jour === 3).every((s) => s.variante === 'petits-prix'));
+});
+
+// 08/12/2026 : test des vraies photos sur les carrousels (pas d'étiquette IA) ; aucune photo d'alcool dans la banque.
+test('vraies photos : banque présente, crédits CC0, publication sans étiquette IA', async () => {
+  const { BANQUE_VRAIES, MISES_VRAIES } = await import('../src/photos.mjs');
+  const { readFileSync } = await import('node:fs');
+  const cr = JSON.parse(readFileSync(new URL('../studio/public/decors/vraies/CREDITS.json', import.meta.url), 'utf8'));
+  assert.ok(BANQUE_VRAIES.length >= 20);
+  for (const b of BANQUE_VRAIES) assert.equal(cr[b]?.licence, 'CC0', `${b} : crédit CC0`);
+  assert.deepEqual(MISES_VRAIES, ['cadre', 'bandeau'], 'photos paysage : mises encadrées seulement (nettes)');
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /VRAIE_COUV && pub\.ia == null \? \{ ia: false \}/);
 });

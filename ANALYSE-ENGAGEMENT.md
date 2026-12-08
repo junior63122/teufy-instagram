@@ -1,18 +1,42 @@
 # Journal des revues de croissance
 
-## Refonte du 08/12/2026 (demande du directeur)
-- **Demande** : « Arrête avec tes infos de dernière minute inutiles […] re imagine tout le système de publication, ça tourne autour des 1 likes ».
-- **Constat** (apprentissage.json, 10/11 au 07/12, comptes touchés / likes / partages) :
-  - ce qui marche : techno du mois 04/12 (992 / 14 / 20 partages, 7 enregistrements), petits prix 18/11 (1 652 / 13), réels en vraies vidéos 28/11 et 05/12 (1 205 et 555), guide « où manger » 14 et 17/11 (1 143 et 650), Tekno 12/11 (509 / 8 partages) ; historique : Nouvel An 2025 3 900, Halloween 5 442 ;
-  - ce qui ne marche pas : veille « C'est officiel » (221 à 262, 1 à 2 likes, 0 partage), « À réserver » (161 à 261), carrousel « commercial » (158 à 314), spots et « Tague ton pote » (déjà arrêtés).
-  - « La techno en décembre » est sortie trois fois en six jours (02, 04, 07/12) : à surveiller à la revue du vendredi.
-- **Décisions appliquées** :
-  1. Posts Instagram de veille arrêtés (`config.json` `veille.instagram: false`) ; la veille nourrit seulement les Actus du site et les idées.
-  2. Planning : lundi et dimanche libre (petits prix ou guide), mardi guide, mercredi petits prix, jeudi Tekno (1er et 3e) ou techno du mois, vendredi liste à thème daté (en décembre « Les soirées du Nouvel An », chaque semaine), samedi réel en vraies vidéos. « À réserver » retiré partout (planning, post libre, secours).
-  3. Secours : petits prix, techno, guide, puis le carrousel des soirées en tout dernier recours sans IA.
-  4. Carrousel du Nouvel An : texte dédié (« le 31 décembre », plus « du 31 au 31 » ni « les soirées du week-end »). Rendu vérifié à l'œil : 6 vraies affiches du 31.
-- **Gardé tel quel, à décider par le directeur** : la règle « au moins 3 reels par semaine » (13/11) et « jamais un jour sans post » (23/11) gardent les reels du calendrier ; s'il les lève, on passe à 4 ou 5 posts forts par semaine.
-- **À mesurer le 11/12** : comptes touchés et partages du premier vendredi Nouvel An, abonnés gagnés ou perdus sur la semaine.
+## Refonte du 08/12/2026, réanalyse complète (directeur : « à toi de voir ce qui est le mieux, re analyse tout »)
+Données : apprentissage.json (106 publications mesurées, 2024-2026), historique.json, tendances-auto.json (comptes comparables, relevé
+du 07/12 ; 11 comptes illisibles par l'API : Le Bonbon, Shotgun, Nightly, sortiranice…).
+
+1. **Publier plus a fait perdre des vues.** L'équipe (2025) : 3 posts par semaine, 4 000 à 7 000 comptes touchés par semaine,
+   1 450 par post, 42 likes et 13 partages en moyenne. Le robot : 7 à 10 posts par semaine, 3 100 à 5 500 comptes au total,
+   340 par post (4 likes). Chaque post en plus se partage le même public ; les posts faibles font baisser la portée des suivants.
+   Abonnés : 14 474 le 08/11, 14 393 le 08/12 (-81, perte régulière d'environ 3 par jour).
+2. **Étiquette IA et photos générées.** Depuis le 24/11 (étiquette « IA info » sur toute couverture en photo de la DA) : 158 à 290
+   comptes pour presque tous les posts étiquetés (une exception : techno du 04/12, 992) ; même période sans étiquette : réels en
+   vraies vidéos 1 205 et 555. Avant le 24/11, mêmes formats : 500 à 1 650. Corrélation, pas preuve (le nombre de posts a aussi
+   monté) : test de deux semaines en vraies photos.
+3. **Ce qui marche, ici et chez les autres.** Chez nous : listes à thème daté (festivals 7 772, Halloween 5 442 et 174 partages,
+   Nouvel An 3 900, techno du mois 1 749 à 3 821), concours (1 500 à 2 260, 18 à 30 commentaires, 6 à 13 abonnés gagnés : le
+   seul format qui fait des abonnés), petits prix (1 652), vraies vidéos. Comptes comparables : Bringue (92 000 abonnés) fait ses
+   meilleurs scores avec des micro-trottoirs (« On a demandé aux Parisiennes… », 11 679 likes) et des carrousels d'événements ;
+   les clubs locaux (Down Town, Up Town, Soweto) avec de vraies photos de leurs soirées et l'annonce de leur grosse date ;
+   Partiful, Posh, Time Out avec des listes utiles datées (« NYE plans », « holiday markets »). Personne ne publie d'images générées.
+4. **Ce qui ne marche pas** : infos « C'est officiel » (221 à 262), « À réserver » (161 à 261), carrousel générique « soirées à ne
+   pas rater » (158 à 314), reels de remplissage tendance et viral (158 à 314 depuis le 23/11), spots, « Tague ton pote ».
+   « La techno en décembre » est sortie trois fois en six jours.
+
+**Décisions appliquées** :
+- planning : mercredi petits prix, jeudi techno ou Tekno, vendredi liste à thème daté (Nouvel An tout le mois de décembre),
+  samedi réel en vraies vidéos (prêt et validé), dimanche guide ; lundi et mardi stories seulement (règles « 3 reels par semaine »
+  et « jamais un jour sans post » levées par le directeur) ;
+- plus de post Instagram de veille, plus de « À réserver », plus de reels de remplissage ; secours : petits prix, techno, guide,
+  carrousel des soirées ;
+- techno du mois une fois : si une liste techno est sortie dans les 10 jours, la suivante couvre 9 jours (autres dates, autre titre) ;
+- carrousels de soirées en vraies photos (CC0, sans étiquette IA, mise « cadre » ou « bandeau »), rendu vérifié à l'œil ;
+- carrousel du Nouvel An : texte dédié (« le 31 décembre »).
+
+**Proposé au directeur** (dépend de lui) : un concours toutes les deux semaines (le seul format qui gagne des abonnés) ; posts en
+collaboration avec les organisateurs (le post s'affiche aussi chez eux : Teufy x Panda Events, 1 444 comptes et 35 partages) ;
+vraies vidéos et photos de soirée à nous envoyer (les réels du samedi en dépendent) ; micro-trottoir façon Bringue.
+
+**Bilan prévu le 22/12** : comptes touchés par post et par semaine, partages, abonnés, vraies photos contre photos générées.
 
 ## Revue du 04/12/2026, 11 h (vendredi)
 - **Chiffres** (apprentissage.json ; comptes touchés, mesurés jusqu'au 02/12) :

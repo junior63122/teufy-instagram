@@ -4,10 +4,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-test('planning : au moins une publication chaque jour (lundi à dimanche)', () => {
+// 08/12/2026 : la règle « jamais un jour sans post » (23/11) est levée par le directeur (« à toi de voir ce qui est le mieux ») :
+// les jours sans format fort n'ont que des stories ; l'interrupteur est explicite dans config.json.
+test('planning : jours sans post seulement si le réglage chaque_jour est explicitement coupé', () => {
   const c = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
-  for (let j = 1; j <= 7; j++) {
-    const n = c.calendrier.filter((x) => x.jour === j).length + (c.calendrier_reels || []).filter((x) => x.jour === j).length;
-    assert.ok(n > 0, `jour ${j} sans aucune publication prévue`);
-  }
+  const vides = [1, 2, 3, 4, 5, 6, 7].filter((j) => !c.calendrier.some((x) => x.jour === j) && !(c.calendrier_reels || []).some((x) => x.jour === j));
+  if (vides.length) assert.equal(c.reglages.chaque_jour, false, `jours ${vides} sans post alors que chaque_jour n'est pas coupé`);
+  assert.ok(vides.length <= 3, 'au moins 4 jours avec un post fort');
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /config\.reglages\?\.chaque_jour !== false\) base\.push\(\{ type: 'libre' \}\)/);
 });

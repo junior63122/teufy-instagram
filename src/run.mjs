@@ -26,7 +26,7 @@ const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/
 import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
 import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
-import { BANQUE, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
+import { BANQUE, BANQUE_VRAIES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
 
@@ -49,6 +49,7 @@ const MEDIA_BASE = (config.site?.domaine ? `https://${config.site.domaine}/media
 const R = config.reglages;
 const hist = existsSync(HIST_FILE) ? JSON.parse(await readFile(HIST_FILE, 'utf8')) : [];
 let PHOTO_COUV = null; // photo de couverture choisie pour la publication en cours (src/photos.mjs)
+let VRAIE_COUV = false; // 08/12/2026 : couverture en vraie photo (pas d'étiquette IA)
 let COUV_SECOURS = false; // couverture de reel tombée en secours (image de la vidéo) : signalée par l'auto-contrôle
 let MISE_COUV; // mise en page de la couverture de la publication en cours (null = à choisir ; undefined = hors publication)
 let ID_COUV = null; // créneau de la publication en cours : sa mise précédente est évitée (03/12/2026)
@@ -130,7 +131,9 @@ const slotsFor = (d) => {
     .filter((x) => !SERIES.includes(x.variante) || episodeGrandDebat(x.variante));
   // 23/11/2026 (directeur : « la dernière publication date d'il y a deux jours, c'est absolument pas normal ») : jamais un jour
   // sans publication dans le fil ; un jour sans rien de prévu reçoit un post libre.
-  if (!base.length && !extras.length) base.push({ type: 'libre' });
+  // 08/12/2026 : levée par le directeur (« à toi de voir ce qui est le mieux ») : config.reglages.chaque_jour = false, les jours
+  // sans format fort n'ont que des stories (3 posts forts par semaine touchaient plus de monde que 7 à 10 faibles).
+  if (!base.length && !extras.length && config.reglages?.chaque_jour !== false) base.push({ type: 'libre' });
   return [...base, ...extras];
 };
 const optionsLibre = (now) => choixLibre({ now, historique: hist, slots: slotsFor, jourDe: (d) => slotOfDay(d).date });
@@ -460,7 +463,7 @@ async function prepareSecours(j, id, erreur) {
 }
 
 async function prepare(slot, now, id) {
-  PHOTO_COUV = null; MISE_COUV = null; COUV_SECOURS = false; ID_COUV = id;
+  PHOTO_COUV = null; VRAIE_COUV = false; MISE_COUV = null; COUV_SECOURS = false; ID_COUV = id;
   const { renderPages, carouselPages, reelPages, debatPage, bonPlanManuelPage, afficheProgramme } = await import('./render.mjs');
   const { photoSource } = await import('./photos.mjs');
   const dir = path.join(MEDIA_DIR, id);
@@ -664,7 +667,10 @@ async function prepare(slot, now, id) {
     const techno = slot.variante === 'techno' || tekno;
     const pred = tekno ? isUnderground : techno ? isTechno : (e) => !isTechno(e);
     // Techno : un carrousel des incontournables techno DU MOIS (30 jours), pour avoir de vraies grosses dates.
-    let win = tekno ? rolling(now, 0, 14) : techno ? rolling(now, 0, 30) : windowFor([1, 2, 3, 4, 5, 6, 7], now);
+    // 08/12/2026 : « La techno en décembre » est sortie trois fois en six jours. Une liste techno du mois déjà publiée dans les
+    // 10 derniers jours : celle-ci couvre les 9 prochains jours (moins de 10 jours : titre « N dates techno », jamais « en décembre » deux fois).
+    const technoRecente = techno && !tekno && hist.some((h) => /^incontournables-techno/.test(h.id || '') && (now - Date.parse(`${h.date}T12:00:00Z`)) / 864e5 < 10);
+    let win = tekno ? rolling(now, 0, 14) : techno ? rolling(now, 0, technoRecente ? 9 : 30) : windowFor([1, 2, 3, 4, 5, 6, 7], now);
     win.from = new Date(Math.max(win.from.getTime(), now.getTime() - 6 * 3600e3));
     // Analyse du 24/11/2026 : les listes à thème daté marchent 3 à 8 fois mieux que « nos coups de cœur » (Nouvel An 2025 :
     // 3 900 comptes touchés et 58 partages ; Halloween : 5 442 et 174 partages). En décembre (jusqu'au 30), le carrousel
@@ -920,7 +926,7 @@ async function prepare(slot, now, id) {
   // Dernière vérification avant publication : la moindre incohérence restante bloque le post.
   if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
   if (pub.coherence) delete pub.coherence;
-  const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, photo: pub.photo || PHOTO_COUV, mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
+  const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, photo: pub.photo || PHOTO_COUV, ...(VRAIE_COUV && pub.ia == null ? { ia: false } : {}), mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
     features: (pub.soirees || []).flatMap(eventFeatures), nb_images: pub.images?.length || 0 };
   if (out.images) out.images = out.images.map(rel);
   if (out.video) { out.video = rel(out.video); out.couverture = rel(out.couverture); if (out.video_instagram) out.video_instagram = rel(out.video_instagram); }
@@ -1242,6 +1248,17 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
       entree.mise = miseCouv();
+      // 08/12/2026 : test des vraies photos (src/photos.mjs, BANQUE_VRAIES) : couverture et diapo de fin en vraie photo, mise
+      // « cadre » ou « bandeau » (photos paysage), publication sans étiquette IA (aucune image générée).
+      if (config.reglages?.vraies_photos !== false && BANQUE_VRAIES.length >= 4) {
+        const recentes = photosRecentes([...AMORCE_PHOTOS, ...hist]).filter((x) => String(x).startsWith('vraies/')).map((x) => x.slice(7));
+        const pref = edition === 'tekno' || edition === 'techno' ? ['techno', 'foule'] : (chosen.periode?.label === 'le 31 décembre' ? ['fetes', 'foule'] : ['foule', 'potes', 'fetes']);
+        const couv = choisirPhoto(pref, recentes, BANQUE_VRAIES);
+        const fin = choisirPhoto(pref, [couv, ...recentes], BANQUE_VRAIES);
+        entree.photo = `decors/vraies/${couv}.jpg`; entree.photoFin = `decors/vraies/${fin}.jpg`;
+        PHOTO_COUV = `vraies/${couv}`; VRAIE_COUV = true;
+        if (!MISES_VRAIES.includes(entree.mise)) entree.mise = MISE_COUV = choisirMise(misesRecentes([...AMORCE_PHOTOS, ...hist]), MISES_VRAIES);
+      }
       const lancer = async () => { await writeFile(fe, JSON.stringify(entree)); return spawnSync('node', [path.join(ROOT, 'studio', 'scripts', 'affiches.mjs'), fe, dir], { cwd: path.join(ROOT, 'studio'), stdio: 'inherit', timeout: 15 * 60e3, env: { ...process.env, NODE_USE_ENV_PROXY: '1', GEMINI_EN_PAUSE: (await import('./llm.mjs')).geminiEnPause(config) ? '1' : '0' } }); };
       let r = await lancer();
       // Mise en page refusée par le contrôle visuel (texte trop long…) : on refait avec la composition d'origine.

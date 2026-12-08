@@ -91,56 +91,6 @@
   "calendrier_explication": "Chaque ligne = une publication. jour : 1 = lundi … 7 = dimanche. rang : 1 = premier de ce jour dans le mois… (1 à 5). Depuis le 11 novembre 2026 (relance du compte après un an d'inactivité) : 1 publication par jour, 7 par semaine. Lundi : carrousel des sorties de la semaine ; jeudi : « Édition Tekno » (soirées techno underground des 7 prochains jours : hard techno, tekno, acid, tribe, psytrance, jamais de house) ; mardi, samedi, dimanche : reel « Flash » (astuce, explicatif, humour, actu) ; mercredi : reel « Tendance » (format viral repéré par la veille : POV, types de personnes, devinette… fait pour être partagé et toucher les non-abonnés) ; vendredi : bon plan ou débat en alternance. Les annonces exceptionnelles passent en plus par la veille (2 par jour au maximum). Heure : apprise par le cerveau (créneaux_utc). Titres calculés sur les dates réelles des soirées (cette semaine, ce week-end, en novembre, du 13 au 18 novembre).",
   "calendrier": [
     {
-      "jour": 1,
-      "rang": 1,
-      "type": "libre"
-    },
-    {
-      "jour": 1,
-      "rang": 2,
-      "type": "libre"
-    },
-    {
-      "jour": 1,
-      "rang": 3,
-      "type": "libre"
-    },
-    {
-      "jour": 1,
-      "rang": 4,
-      "type": "libre"
-    },
-    {
-      "jour": 1,
-      "rang": 5,
-      "type": "libre"
-    },
-    {
-      "jour": 2,
-      "rang": 1,
-      "type": "guide"
-    },
-    {
-      "jour": 2,
-      "rang": 2,
-      "type": "guide"
-    },
-    {
-      "jour": 2,
-      "rang": 3,
-      "type": "guide"
-    },
-    {
-      "jour": 2,
-      "rang": 4,
-      "type": "guide"
-    },
-    {
-      "jour": 2,
-      "rang": 5,
-      "type": "guide"
-    },
-    {
       "jour": 3,
       "rang": 1,
       "type": "bonplan",
@@ -238,27 +188,27 @@
     {
       "jour": 7,
       "rang": 1,
-      "type": "libre"
+      "type": "guide"
     },
     {
       "jour": 7,
       "rang": 2,
-      "type": "libre"
+      "type": "guide"
     },
     {
       "jour": 7,
       "rang": 3,
-      "type": "libre"
+      "type": "guide"
     },
     {
       "jour": 7,
       "rang": 4,
-      "type": "libre"
+      "type": "guide"
     },
     {
       "jour": 7,
       "rang": 5,
-      "type": "libre"
+      "type": "guide"
     }
   ],
   "reglages": {
@@ -274,7 +224,11 @@
     "_creneaux": "Heures (UTC) parmi lesquelles le bot choisit l'heure de publication selon ce qui marche (16h-19h l'hiver, 17h-20h l'été à Paris). Le passage de 19h UTC sert de rattrapage.",
     "delai_min_heures": 24,
     "_delai": "Une soirée n'est montrée que si elle commence au moins 24 h après la publication (le temps que les gens voient le post).",
-    "ecart_reel_h": 2
+    "ecart_reel_h": 2,
+    "chaque_jour": false,
+    "_chaque_jour": "08/12/2026 : la règle « jamais un jour sans post » (23/11) est levée par le directeur (« à toi de voir ce qui est le mieux ») : les jours sans format fort n'ont que des stories.",
+    "vraies_photos": true,
+    "_vraies_photos": "08/12/2026 : test des vraies photos (sans étiquette IA) sur les carrousels de soirées, bilan le 22/12/2026 (src/photos.mjs BANQUE_VRAIES)."
   },
   "sources_note": "Shotgun protège ses pages par une vérification anti-robot (Vercel) : le bot ne la contourne pas. Ses soirées arrivent par la recherche web (moteurs de recherche) et les posts Instagram des organisateurs. DICE : dice.fm/browse/nice-<id>. Eventbrite : pages « nightlife » et « parties » des villes de la Côte (heure exacte lue sur la page de chaque soirée). Bizouk : page d'accueil filtrée sur les villes de la Côte et du Var. Ticketmaster bloque les robots (403) : ses soirées arrivent par la recherche web. Agenda PACA : chargé en JavaScript, couvert par la recherche web.",
   "recherche_web": {
@@ -646,23 +600,7 @@
     "_pause": "14/11/2026 : Brevo a suspendu l'envoi (examen du compte, politique anti-spam) après des envois de prospection à froid (jusqu'à 250 nouveaux contacts par jour). Envoi automatique coupé. À ne remettre en route qu'après accord de Brevo, et jamais plus de 20 nouveaux contacts par jour."
   },
   "_calendrier_note": "14/11/2026 (directeur). Posts : lun post « libre », mer bons plans, jeu Édition Tekno la 1re semaine du mois et post « libre » les autres jeudis, ven soirées du week-end (+ débat en story), sam guide. Post « libre » = guide ou bon plan, choisi par l'apprentissage selon ce qui marche (jamais de débat en post). Reels de base : jeu viral, dim « Teufy », mar et sam Le Grand Débat. Stories chaque jour. Le planning n'est PAS figé (directeur : « tu peux changer les jours sans moi, sois réactif ») : src/reactif.mjs déplace les jours selon les résultats et programme une suite dès le lendemain quand une publication décolle ; tout est noté dans contenus/planning-auto.json et RAPPORT.md. Aucune collaboration. 16/11/2026 : série « Et toi, t'aurais fait quoi ? » abandonnée (directeur : « oublie cette idée, on ne comprend pas le rapport avec Teufy »). 16/11/2026 (directeur, d'après les chiffres : annonces 6 549 vues, info de dernière minute 1 656, guide 1 475, Grand Débat 388) : priorité aux vraies infos et plans concrets en vraies images. Reel du jeudi = guide ou « Y'a Teufy » (plus d'illustré). Grand Débat à l'essai sur 2 à 3 épisodes ; sans épisode prêt, un guide part à la place (champ secours). 20/11/2026 (directeur) : une vidéo de promotion de Teufy tous les 2 jours (lun, mer, ven, dim) pour amener sur le site, faire suivre le compte et annoncer l'appli ; 7 scénarios à tour de rôle (studio/scripts/concepts/promo-*.json), captures du vrai site. Le reel du jeudi devient un guide. 18/11/2026 (directeur : « réarrange le planning pour le rendre plus cohérent sans enlever de contenu ») : bons plans le mardi (au lieu du mercredi : plus de temps pour réserver, et le mardi n'avait aucun post) ; mercredi = spot promo seul ; samedi, sans épisode du Grand Débat, « Y'a Teufy » (infos) part à la place d'un 2e guide (le samedi a déjà son post guide) ; jamais plus de 2 publications par jour ; le post « libre » évite le type déjà publié la veille ou prévu le jour même / le lendemain (pas 2 guides ou 2 bons plans d'affilée) ; créneaux promo : les spots promo (media/spot-promo/) passent en premier, le plus ancien d'abord tant que l'apprentissage n'a pas de mesure. 18/11/2026 (directeur) : Édition Tekno toutes les 2 semaines (1er et 3e jeudi du mois, 2 posts par mois), chacune couvre les 14 jours suivants (pas de trou entre deux éditions) ; les autres jeudis, post libre. 18/11/2026 (directeur : « si le Grand Débat ne fonctionne pas, trouve une autre idée ultra engageante pour des gens qui ne connaissent pas Teufy ») : après 3 épisodes mesurés, si sa note moyenne est sous 60 % de la note médiane des autres reels, ses créneaux (mar., sam.) passent à « Tague ton pote » (media/tague-ton-pote/, src/reactif.mjs serieEnEchec).",
-  "calendrier_reels": [
-    {
-      "jour": 1,
-      "type": "reel",
-      "variante": "tendance"
-    },
-    {
-      "jour": 4,
-      "type": "reel",
-      "variante": "viral"
-    },
-    {
-      "jour": 6,
-      "type": "reel",
-      "variante": "tendance"
-    }
-  ],
+  "calendrier_reels": [],
   "_grand_debat": "14/11/2026 (directeur) : « Le Grand Débat », série animée (Kévin / Léo), 2 épisodes par semaine (mardi et samedi). Épisodes déposés dans media/grand-debat/ (NN-sujet.mp4 + NN-sujet.txt pour la légende) ; le plus ancien non publié part ; sans épisode en attente, le créneau reste libre.",
   "grand_debat": {
     "explication": "14/11/2026 (directeur) : AUCUNE collaboration avec Riviera Studio. Le Grand Débat est publié uniquement sur le compte Teufy. Épisodes prêts à déposer dans media/grand-debat/ (mar. et sam., sur la grille), au format NN-sujet.mp4 + NN-sujet.txt (légende). Sans épisode en attente, le créneau est simplement sauté."
@@ -680,5 +618,6 @@
   "_planning_25_11_2026": "25/11/2026 (directeur : « ton dernier réel est vraiment horrible, on avait dit qu'on arrêtait les réels comme ça ») : plus aucun spot promo de l'appli sur Instagram (vues : 249 à 298, contre 4 076 pour le carrousel « Sortir à moins de 10 € »). Le mercredi passe en carrousel bon plan « petits prix » ; le mardi devient « à réserver » chaque semaine. Les spots restent possibles sur TikTok seulement.",
   "_planning_27_11_2026": "27/11/2026 (revue de croissance) : « Tague ton pote » retiré du mardi (246 vues, 172 comptes touchés, 2,1 s regardées en moyenne, sous le seuil de 400 vues fixé le 25/11). Mardi : un seul post, le carrousel « à réserver ». Les comptes comparables misent sur le carrousel (score moyen 642 contre 12 pour les reels) et les clubs de Nice publient 1 à 2 fois par semaine : moins de publications faibles, plus de carrousels utiles.",
   "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres).",
-  "_calendrier_refonte": "08/12/2026 (directeur : « re imagine tout le système de publication, ça tourne autour des 1 likes ») : uniquement les formats mesurés qui marchent. Lundi et dimanche libre (petits prix ou guide), mardi guide « où manger après la boîte » (650 à 1 143 comptes), mercredi petits prix (1 652), jeudi Tekno (1er et 3e) ou techno du mois (992, 20 partages), vendredi liste à thème daté (en décembre « Les soirées du Nouvel An », 3 900 comptes en 2025), samedi réel en vraies vidéos préparé par Claude (555 à 1 205). Retirés : « À réserver » (161 à 261), posts de veille « C'est officiel » (221 à 262)."
+  "_calendrier_refonte": "08/12/2026, refonte complète (directeur : « re imagine tout le système de publication » puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts. Mesures : en 2025 l'équipe publiait 3 posts par semaine et touchait 4 000 à 7 000 comptes par semaine (1 450 par post) ; le robot en a publié 7 à 10 par semaine pour 3 100 à 5 500 comptes au total (340 par post) : publier plus ne donne pas plus de vues, chaque post se partage le public. Planning : mercredi petits prix, jeudi Tekno (1er et 3e) ou techno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide. Lundi et mardi : stories seulement. Reels de remplissage (tendance, viral) retirés : 158 à 314 comptes depuis le 23/11.",
+  "_calendrier_reels_refonte": "08/12/2026 : reels de remplissage retirés (tendance 879 le 13/11 puis 314, 174 ; viral 158). Les réels sont de vrais montages préparés (media/posts-prets, validés), le samedi."
 }
