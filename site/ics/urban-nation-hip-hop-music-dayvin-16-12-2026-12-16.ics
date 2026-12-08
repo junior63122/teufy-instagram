@@ -4,14 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:urban-nation-hip-hop-music-dayvin-16-12-2026-12-16@teufy
-DTSTAMP:20261208T182455Z
+DTSTAMP:20261208T192641Z
 DTSTART:20261216T220000Z
 DTEND:20261217T030000Z
 SUMMARY:Urban Nation | Hip Hop Music - Dayvin 16.12
 LOCATION:23 Cours Sextius\, 13100 Aix‑en‑Provence\, Aix‑en‑Provence
-DESCRIPTION:Rap conscient avec Dayvin\, vibe urbaine assurée.\nBillets : h
- ttps://shotgun.live/en/venues/ipnaix\nVia Teufy @teufy_official
-URL:https://shotgun.live/en/venues/ipnaix
+DESCRIPTION:Rap conscient avec Dayvin\, vibe urbaine assurée.\nVia Teufy @
+ teufy_official
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
