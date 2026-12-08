@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { heureDeSortie, ouvertA, dateDeLaSoiree, photoIllustration } from '../src/site.mjs';
+import { heureDeSortie, ouvertA, dateDeLaSoiree, photoIllustration, titreAffiche } from '../src/site.mjs';
 
 test('heure de sortie du club lue dans ses horaires', () => {
   assert.equal(heureDeSortie('jeu–sam 0h–5h'), 300);
@@ -40,4 +40,19 @@ test('recherche : suggestions dès 2 lettres, raccourci « manger après la boî
   assert.match(app, /q\.length < 2/);
   assert.match(app, /manger-tard\//);
   assert.match(app, /#manger/);
+});
+
+test('affiche refusée à la main : bloquée sur tous les chemins (vérification et Instagram du lieu)', () => {
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.ok((src.match(/AFFICHES_REFUSEES\.has\(/g) || []).length >= 3);
+  const refus = JSON.parse(readFileSync(new URL('../contenus/affiches-refusees.json', import.meta.url), 'utf8'));
+  assert.ok(refus['3abd221f1230']);
+});
+
+test('affiche du lieu : titre principal, et le lendemain seulement si la soirée est citée', () => {
+  assert.equal(titreAffiche('PONY PONY RUN RUN / ALASTAIR LANE en concert'), 'pony pony run run');
+  assert.equal(titreAffiche('Noëlle Perna'), 'noelle perna');
+  assert.equal(titreAffiche('KOMPRESSOR x Friends'), 'kompressor');
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.match(src, /annonceLaDate\(p\.c, lendemain\) && cite\(p\.c\)/);
 });
