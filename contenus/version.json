@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.04.01",
+   "date": "2026-12-08",
+   "titre": "Plus fluide, plus clair",
+   "public": [
+    "Les pages s'enchaînent en douceur : l'affiche d'une soirée s'ouvre jusqu'à sa fiche, et chaque bouton répond au toucher.",
+    "Les soirées sans affiche officielle ont maintenant une carte claire avec le style, la date et le lieu, au lieu d'une photo d'ambiance. Nouvelles pages Presse et Contact."
+   ],
+   "notes": "Transitions entre pages (View Transitions, affiche partagée, retour au toucher, barre de chargement, préchargement) ; carte texte activée (site.vignette_texte) ; panel tour 5 : styles fiables (équipe > billetterie > web), line-up B2B, contradictions de prix et dates, titres Eventbrite nettoyés, zone, Shotgun du lieu, programmes du lieu non utilisés comme affiche, Latino « platines », traductions /a-propos/, arabe isolé LTR, accès fauteuil « pas encore relevé », heure de fin non précisée, /presse/ et /contact/, hauts de pages hors sujet retirés, première soirée visible sur téléphone, pages artistes factuelles."
+  },
+  {
    "numero": "2.03.02",
    "date": "2026-12-08",
    "titre": "Infos plus justes",

@@ -87,7 +87,7 @@ test('panel4 : « Accès fauteuil : non précisé par le lieu » sur chaque fich
     const m = main(fiche(S, l));
     assert.ok(m.includes(`<dt>${TXT[l].accesFauteuil}</dt><dd>${TXT[l].accesNC}</dd>`), l);
   }
-  assert.equal(TXT.fr.accesNC, 'non précisé par le lieu');
+  assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy, appelle le lieu avant'); // texte revu au tour 5 (panel « autres »)
 });
 
 test('panel4 : « Signale-la » propose aussi l\'e-mail de contact officiel (fiche et page Accessibilité)', () => {

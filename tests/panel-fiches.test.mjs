@@ -143,8 +143,8 @@ test('traductions : une copie du français ou du latin en zh/ar n\'entre pas dan
 test('carte sans affiche : étiquette de secours traduite', () => {
   // Le cache de traductions n'est chargé qu'à la construction : on vérifie que le texte passe par la traduction.
   const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  assert.match(src, /\|\| trad\(lang, 'Soirée'\)\)/);
-  assert.match(src, /: vignette\(s, base, null, lang\)/);
+  assert.match(src, /: trad\(lang, 'Soirée'\);/); // tour 5 : la carte texte reçoit la langue
+  assert.match(src, /: vignette\(s, base, t, lang\)/);
 });
 
 test('annonces regroupées : les autres dates restent visibles (carte et fiche)', () => {
