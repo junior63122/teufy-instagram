@@ -1987,3 +1987,24 @@ html[data-saison=noel] .bandeau-saison{background:#7d1426;color:#fff;font-size:1
 .hero.hero-affiches .hero-texte h1{font-size:clamp(34px,8.5vw,64px)}
 @media(max-width:759px){.hero.hero-affiches .collage{height:200px;margin-top:4px}.hero.hero-affiches .hero-texte{padding-top:6px}}
 @media(max-width:759px){.hero.hero-affiches{padding-top:4px}.hero.hero-affiches .collage{height:190px;margin-top:0}.hero .gestes{margin-left:-16px!important;margin-right:-16px!important;padding-left:16px;padding-right:16px;width:auto;max-width:none}.hero.hero-affiches .gestes{margin-left:-32px!important;margin-right:-32px!important;padding-left:32px;padding-right:32px}}
+
+/* ===== Téléphone sans barre d'onglets (proposition du 08/12/2026) ======================================
+   Le directeur : « on dirait encore une appli web, c'est peut-être le menu du bas ». Comme les sites de billetterie
+   (Shotgun, Dice) : un en-tête fin avec « Ce soir », recherche, favoris et menu ; plus rien de fixé en bas. */
+.seul-mobile{display:none}
+@media(max-width:759px){
+  .onglets{display:none!important}
+  body{padding-bottom:env(safe-area-inset-bottom)!important}
+  .barre{padding:8px 12px}
+  .barre .langues,.barre .ig,.barre .nav-haut{display:none}
+  .barre-droite{gap:2px}
+  .seul-mobile{display:inline-flex}
+  .tete-btn{position:relative;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;color:var(--creme)}
+  .tete-btn:active{background:#ffffff14}
+  .tete-btn .nb-fav{position:absolute;top:4px;inset-inline-start:auto;right:2px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--corail);color:var(--nuit);font-size:10.5px;font-weight:800;line-height:17px;text-align:center}
+  .tete-soir{align-items:center;gap:7px;height:34px;padding:0 13px;margin-inline-end:4px;border-radius:999px;border:1.5px solid #ffffff2e;font-weight:800;font-size:13.5px;text-decoration:none;color:var(--creme)}
+  .tete-soir .point{width:7px;height:7px;border-radius:50%;background:var(--corail);box-shadow:0 0 0 3px #ff6b4a33}
+  .tete-soir[aria-current]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
+  .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
+  .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}
+}
