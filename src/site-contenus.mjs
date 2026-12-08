@@ -4,17 +4,17 @@
 
 // --- Styles musicaux : filtres de l'agenda + pages « Soirées techno / shatta / … » (référencement) -------------
 export const STYLES = [
-  { cle: 'techno', re: /techno|hard ?(groove|techno|core)|\bacid|\btrance|\brave|\bindus|minimal|tekno|schranz/i /* 03/12/2026 : « travelers », « entrance » ne font plus techno */, nom: 'Techno',
+  { cle: 'techno', re: /techno|hard ?(groove|techno|core|bounce)|\bacid|\brave\b|\bindus|minimal|tekno|schranz/i /* 03/12/2026 : « travelers », « entrance » ne font plus techno. 08/12/2026 (panel tour 6) : ni la trance / psytrance (Shaï Hulud), ni « aux raves » dans un texte (Mungo's Hi Fi, sound system) */, nom: 'Techno',
     intro: "Hard groove, acid, minimal ou techno industrielle : toutes les soirées techno de Nice, Cannes, Monaco et de la Côte d'Azur, des caves du Vieux-Nice aux open airs, mises à jour chaque jour." },
-  { cle: 'house', re: /\b(?:(?:deep|tech|afro|melodic) ?)?house\b|\bdisco\b|\bdeep house\b|\bgarage\b|french touch|\b[ée]lectro\b|nu.?disco|balearic/i, nom: 'House',
+  { cle: 'house', re: /\b(?:(?:deep|tech|afro|melodic) ?)?house\b|\bdisco\b|\bdeep house\b|\bgarage\b(?![\s-]?rock)|french touch|nu.?disco|balearic/i /* 08/12/2026 (panel tour 6) : « électro » (toute musique électronique : « la scène électro niçoise », Skip The Use) et « garage rock » ne font plus house */, nom: 'House',
     intro: "Deep house, tech house, disco et french touch : les soirées house de la Côte d'Azur, rooftops, beach clubs et clubs, avec horaires, prix et billetterie." },
-  { cle: 'afro', re: /afro|amapiano|afrobeat|afro.?house|ndombolo|coup[ée].?d[ée]cal[ée]/i, nom: 'Afro',
+  { cle: 'afro', re: /afro(?![\s‑-]?latin)|amapiano|afrobeat|afro.?house|ndombolo|coup[ée].?d[ée]cal[ée]|\bkompas?\b|\bkonpa\b|kizomba/i /* 08/12/2026 (panel tour 6) : kompa et kizomba ici, plus dans Shatta (Kompa Raboday, étiquette « Afro · Kompa ») */, nom: 'Afro',
     intro: "Afrobeats, amapiano, afro house : toutes les soirées afro de Nice, Cannes, Antibes et Monaco, mises à jour chaque jour." },
-  { cle: 'shatta', re: /shatta|dancehall|bouyon|kompa|kompas|zouk|soca|kizomba|konpa|antillais|carib/i, nom: 'Shatta · Dancehall',
+  { cle: 'shatta', re: /shatta|dancehall|bouyon|zouk|soca|antillais|carib/i, nom: 'Shatta · Dancehall',
     intro: "Shatta, dancehall, bouyon, kompa et zouk : les soirées caribéennes et shatta de la Côte d'Azur, avec horaires, prix et billetterie." },
-  { cle: 'latino', re: /\b(?:reggaeton|latin[oa]?s?|salsa|bachata|perreo|cumbia|baile|dembow)\b/i, nom: 'Latino · Reggaeton',
+  { cle: 'latino', re: /\b(?:reggaeton|(?<!afro[\s‑-]?)latin[oa]?s?(?![\s‑-]?tech)|salsa|bachata|perreo|cumbia|baile|dembow)\b/i /* 08/12/2026 (panel tour 6) : « rythmes afro-latins » et « latin tech » (Ben Carter, afro house) ne font pas latino */, nom: 'Latino · Reggaeton',
     intro: "Reggaeton, perreo, salsa et bachata : toutes les soirées latino de Nice, Cannes, Antibes et Monaco, mises à jour chaque jour." },
-  { cle: 'rap', re: /\brap\b|hip.?hop|\brnb\b|r&b|r'n'b|trap|drill|urban|urbain/i, nom: 'Rap · RnB',
+  { cle: 'rap', re: /\brap\b|hip.?hop|\btrap\b|\bdrill\b|\burban\b|(?<!pop\s)\burbain(?:e|es|s)?\b|^(?![\s\S]*\b(?:soul|funk|blues)\b)[\s\S]*(?:\brnb\b|r&b|r'n'b)/i /* 08/12/2026 (panel tour 6) : le RnB soul / funk / old school (Tiwayo, Nico Pac) et la « pop urbaine » ne sont pas du rap */, nom: 'Rap · RnB',
     intro: "Rap, hip-hop, RnB, trap et drill : les soirées urbaines de la Côte d'Azur et les concerts rap de Nice à Monaco." },
   { cle: 'commercial', re: /commercial|ann[ée]es ?(80|90|2000)|\b(80|90|2000)s?\b|pop|g[ée]n[ée]raliste|open format|hits|tubes|disco ?fever/i, nom: 'Commercial',
     intro: "Hits, années 2000, généraliste et open format : les soirées commerciales de la Côte d'Azur." },

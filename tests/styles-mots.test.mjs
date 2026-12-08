@@ -6,5 +6,7 @@ import { STYLES } from '../src/site-contenus.mjs';
 test('techno : pas de faux positif dans un mot plus long', () => {
   const re = STYLES.find((s) => s.cle === 'techno').re;
   for (const t of ['Social Club for Global Travelers', 'Free entrance before midnight', 'Bar crawl']) assert.equal(re.test(t), false, t);
-  for (const t of ['Techno all night', 'Acid house rave', 'Trance classics', 'hard groove', 'Tekno free party']) assert.equal(re.test(t), true, t);
+  // 08/12/2026 (panel tour 6) : la trance seule n'est plus rangée en techno (Shaï Hulud, psytrance).
+  assert.equal(re.test('Trance classics'), false);
+  for (const t of ['Techno all night', 'Acid house rave', 'hard groove', 'Tekno free party']) assert.equal(re.test(t), true, t);
 });

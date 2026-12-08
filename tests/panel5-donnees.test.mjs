@@ -99,7 +99,7 @@ test('panel5 4 : titres bruts (« | », « @ ») nettoyés, lieu, ville et date 
 });
 
 test('panel5 4 : phrases creuses (« met le feu », « fait vibrer », « non nommés ») retirées', () => {
-  assert.equal(sansPhrasesCreuses('Hard techno et rave enflammées avec Je‑Dis‑Techno, le before qui met le feu dès 21 h !'), 'Hard techno et rave enflammées avec Je‑Dis‑Techno, le before dès 21 h !');
+  assert.equal(sansPhrasesCreuses('Hard techno et rave enflammées avec Je‑Dis‑Techno, le before qui met le feu dès 21 h !'), 'Hard techno et rave avec Je‑Dis‑Techno, le before dès 21 h !'); // tour 6 : « enflammées » retiré aussi
   assert.equal(sansPhrasesCreuses('Deuxième édition de Ritual, du tech‑house qui fait vibrer la piste.'), 'Deuxième édition de Ritual, du tech‑house.');
   assert.equal(sansPhrasesCreuses('Deux DJs techno (non nommés) assurent l’ambiance sur le dancefloor. Rendez-vous dès minuit pour fêter 2027.'), 'Rendez-vous dès minuit pour fêter 2027.');
   assert.equal(sansPhrasesCreuses('Mungo’s Hi Fi met le feu au Frigo 16. Sound system dub.'), 'Sound system dub.');

@@ -1087,8 +1087,9 @@
    "_fiabilite": "moyenne",
    "_source": "https://cotedazurfrance.com/offers/bulldog-pub-pompei-nice-en-3040832 https://www.schlouk-map.com/fr/places/bulldog-pub-pompei https://www.pagesjaunes.fr/pros/01939689",
    "adresse": "16 rue de l'Abbaye, 06300 Nice",
-   "type": "club",
-   "description": "Bar de nuit et discothèque du Vieux-Nice à l'ambiance pop-rock, entrée gratuite."
+   "type": "pub",
+   "description": "Pub du Vieux-Nice qui se transforme en club la nuit, ambiance pop-rock, entrée gratuite.",
+   "_corrige": "08/12/2026 (panel tour 6) : classé club par erreur, c'est un pub (OpenStreetMap : bar, nom « Pub »)."
   },
   {
    "nom": "DRY Restaurant & Cocktail Bar",

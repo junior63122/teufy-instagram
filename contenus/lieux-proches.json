@@ -1981,12 +1981,6 @@
     "type": "multi-storey",
     "payant": null,
     "m": 211
-   },
-   {
-    "nom": "bachettes",
-    "type": "multi-storey",
-    "payant": false,
-    "m": 244
    }
   ],
   "transports": [
@@ -4812,12 +4806,6 @@
     "type": "surface",
     "payant": true,
     "m": 89
-   },
-   {
-    "nom": "Parking du Ceinturon",
-    "type": "surface",
-    "payant": true,
-    "m": 278
    }
   ],
   "transports": [
@@ -5325,12 +5313,6 @@
     "type": "underground",
     "payant": true,
     "m": 312
-   },
-   {
-    "nom": "Parking Mignet",
-    "type": "underground",
-    "payant": true,
-    "m": 345
    },
    {
     "nom": "Parking Carnot",
@@ -6233,12 +6215,6 @@
     "type": "underground",
     "payant": true,
     "m": 336
-   },
-   {
-    "nom": "Parking du Larvotto",
-    "type": "underground",
-    "payant": true,
-    "m": 402
    }
   ],
   "transports": [
@@ -6734,12 +6710,6 @@
     "type": "surface",
     "payant": null,
     "m": 568
-   },
-   {
-    "nom": "Parking Visiteurs",
-    "type": "",
-    "payant": null,
-    "m": 608
    }
   ],
   "transports": [
@@ -9048,12 +9018,6 @@
     "type": "underground",
     "payant": true,
     "m": 143
-   },
-   {
-    "nom": "Parking du Larvotto",
-    "type": "underground",
-    "payant": true,
-    "m": 238
    }
   ],
   "transports": [
@@ -9482,12 +9446,6 @@
     "type": "",
     "payant": false,
     "m": 161
-   },
-   {
-    "nom": "Parking de la Calade",
-    "type": "",
-    "payant": false,
-    "m": 164
    }
   ],
   "transports": [
@@ -9521,12 +9479,6 @@
     "type": "underground",
     "payant": true,
     "m": 121
-   },
-   {
-    "nom": "Parking du Larvotto",
-    "type": "underground",
-    "payant": true,
-    "m": 221
    }
   ],
   "transports": [
@@ -10206,12 +10158,6 @@
     "type": "underground",
     "payant": null,
     "m": 70
-   },
-   {
-    "nom": "Parking Saint-Nicolas",
-    "type": "multi-storey",
-    "payant": true,
-    "m": 88
    },
    {
     "nom": "Gare SNCF",
