@@ -224,7 +224,8 @@
         "Hard Techno",
         "Psytrance Progressive",
         "New Rave",
-        "Techno Berlinoise"
+        "Techno Berlinoise",
+        "Rave"
       ],
       "description": "La Hard Night revient au Dieze Warehouse pour une édition explosive. En tête d’affiche, HANNIBASS, artiste underground, apporte une fusion de tekno, acid et hardtek. La soirée promet des kicks puissants, des basses percutantes et une énergie rave sans limites. Le set se déroule de 00h00 à 06h00, avec billetterie disponible sur Shotgun. Attendez une ambiance brute et intense qui vous fera vibrer jusqu’au petit matin.",
       "public_cible": 0.9,
@@ -5091,6 +5092,54 @@
       ],
       "lien_verifie": "https://www.instagram.com/p/Dgp4CFLIyzD/",
       "offres": []
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "OKILEBO",
+      "start": "2026-12-12T01:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JpuV93xD5QQQ7kNvwEDiCV9&_nc_oc=Adp4BVJMFLkYcNVirrfMyKCPTY2-Shdcz1WMFbWDdk05ZXWHaMgytUKAQIqvPQXSKT4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=h8tAH4Kww_56RRuuHbnCuQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUiI-WIxMEuKbJT7nUKyDGtXs8qCWeAhgXAM-qLtqCxCw&oe=6B1DAF0C",
+      "price": null,
+      "tags": [
+        "Techno Progressive",
+        "New Rave",
+        "Trance Progressive"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After techno progressive du 12 déc.",
+      "instagram": [
+        "lantretechno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑NET",
+      "start": "2026-12-13T01:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JpuV93xD5QQQ7kNvwEDiCV9&_nc_oc=Adp4BVJMFLkYcNVirrfMyKCPTY2-Shdcz1WMFbWDdk05ZXWHaMgytUKAQIqvPQXSKT4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=h8tAH4Kww_56RRuuHbnCuQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUiI-WIxMEuKbJT7nUKyDGtXs8qCWeAhgXAM-qLtqCxCw&oe=6B1DAF0C",
+      "price": null,
+      "tags": [
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After techno du 13 déc.",
+      "instagram": [
+        "lantretechno"
+      ]
     }
   ],
   "maj_instagram": "2026-12-08T08:17:02.127Z",
