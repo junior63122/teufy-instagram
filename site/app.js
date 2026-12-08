@@ -1506,7 +1506,8 @@ const versLatin = (x) => String(x || '').replace(RE_LATINS, (m) => ` ${MOTS_LATI
   }
 
   // --- Page d'une soirée sur téléphone : barre « Billets » en bas dès que les boutons principaux sont hors écran ---
-  const barre = document.querySelector('.barre-billets'), actions = document.querySelector('.fiche-actions');
+  // 08/12/2026 (panel tour 2) : le bouton Billets n'est plus que dans l'en-tête : c'est lui qu'on surveille.
+  const barre = document.querySelector('.barre-billets'), actions = document.querySelector('.fiche-cle-actions') || document.querySelector('.fiche-actions');
   if (barre && actions && 'IntersectionObserver' in window) {
     // 23/11/2026 (testeur visuel, 360 × 740) : la barre recouvrait le titre de la soirée à l'arrivée. Elle n'apparaît que quand ni
     // le titre ni les boutons ne sont à l'écran.

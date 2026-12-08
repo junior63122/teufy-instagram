@@ -155,3 +155,8 @@ test('branchements du lot données : artistes filtrés (soirées et comptes Inst
   assert.match(src, /for \(const \[k, x\] of Object\.entries\(INSTA\)\) \{\n\s+if \(pasUnArtiste\(x\.nom, \{\}, \{ bio: x\.bio \}\)\) continue;/);
   assert.match(src, /const tous = \[\.\.\.cache\.lieux\];\n\s+for \(const l of tous\) if \(lienMortConnu\(l\.site\)\) l\.site = '';/);
 });
+
+test('barre Billets : surveille le bouton Billets de l\'en-tête de la fiche', () => {
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  assert.match(app, /querySelector\('\.fiche-cle-actions'\) \|\| document\.querySelector\('\.fiche-actions'\)/);
+});
