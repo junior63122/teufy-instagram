@@ -217,7 +217,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
 
   await etape('console propre et requêtes', async () => {
     const fs = require('fs'), path = require('path');
-    const un = (d) => { try { return fs.readdirSync(path.resolve(__dirname, '..', d)).filter((x) => !x.includes('.')).slice(0, 1).map((x) => `${d}/${x}/`); } catch { return []; } };
+    const un = (d) => { try { return fs.readdirSync(path.resolve(__dirname, '..', d)).filter((x) => !x.includes('.') && !/http-equiv="refresh"/.test(fs.readFileSync(path.resolve(__dirname, '..', d, x, 'index.html'), 'utf8').slice(0, 3000))).slice(0, 1).map((x) => `${d}/${x}/`); } catch { return []; } };
     for (const o of [{ viewport: { width: 1440, height: 900 } }, { ...devices['iPhone 13'] }]) {
       const c = await b.newContext(o); const p = await c.newPage(); erreurs(p, 'console');
       const pb = []; let page404 = false;
@@ -231,7 +231,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
       p.on('response', (r) => { if (r.url().startsWith(B) && r.status() >= 400 && !/page-inexistante/.test(r.url())) pb.push(`HTTP ${r.status()} : ${r.url().replace(B, '/')}`); });
       for (const u of ['', 'a-propos/', 'actus/', ...un('actus'), ...un('soiree'), 'festivals/', 'clubs-bars/', 'partenaires/', 'dates/', 'restaurants/', 'activites/', 'france/', 'cgu/', 'confidentialite/', 'ar/', 'page-inexistante/']) {
         page404 = u === 'page-inexistante/'; // la page d'erreur répond 404 exprès
-        await p.goto(B + u).catch(() => {}); await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await p.waitForLoadState('networkidle').catch(() => {}); await p.waitForTimeout(300);
+        await p.goto(B + u).catch(() => {}); await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {}); // page qui redirige : contexte détruit, sans gravité await p.waitForLoadState('networkidle').catch(() => {}); await p.waitForTimeout(300);
       }
       for (const u of aVerifier) { const r = await c.request.get(u).catch(() => null); if (!r || r.status() !== 200) pb.push(`image cassée (service worker) : ${u.replace(B, '/')} (${r ? r.status() : 'injoignable'})`); }
       ok(!pb.length, `console ${o.viewport?.width || 'mobile'} : ${[...new Set(pb)].slice(0, 6).join(' | ')}`);

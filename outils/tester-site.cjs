@@ -139,7 +139,7 @@ async function controlerPage(p, nom, u) {
     if (await p.locator('.agenda .recherche .effacer').count()) await p.locator('.agenda .recherche .effacer').click(); else await p.locator(champ).fill(''); await attendreNb(p, '.liste .carte:not([hidden])', total);
     ok(await p.locator('.liste .carte:not([hidden])').count() === total, `${nom} : effacer la recherche ne remet pas tout`);
     // Villes multiples.
-    const clic = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"] [data-v="${v}"]`).click(); await p.waitForTimeout(150); for (let i = 0, prec = -1; i < 10; i++) { const x = await p.locator('.liste .carte:not([hidden])').count(); if (x === prec) break; prec = x; await p.waitForTimeout(200); } }; // attend un compte stable (WebKit en CI plus lent)
+    const clic = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`).click(); await p.waitForTimeout(150); for (let i = 0, prec = -1; i < 10; i++) { const x = await p.locator('.liste .carte:not([hidden])').count(); if (x === prec) break; prec = x; await p.waitForTimeout(200); } }; // attend un compte stable (WebKit en CI plus lent)
     await clic('ville', 'nice'); const nNice = await n();
     await clic('ville', 'cannes'); const nNC = await n();
     ok(nNC > nNice, `${nom} : sélection Nice + Cannes impossible (${nNice} → ${nNC})`);
@@ -197,7 +197,7 @@ async function controlerPage(p, nom, u) {
         ok(await p.locator('.feuille-filtres').count() === 1, `mobile : la feuille de filtres ne s'ouvre pas (${mode})`);
         await defiler(p, 600); await p.waitForTimeout(150);
         ok(await p.evaluate(() => document.documentElement.classList.contains('bloque')), `mobile : la page derrière la feuille n'est pas bloquée (${mode})`);
-        if (mode === 'bouton') { await p.locator('.feuille-filtres [data-filtre="ville"] [data-v="nice"]').click(); await p.waitForTimeout(150); ok(/\d/.test(await p.locator('.voir-n').textContent()), 'mobile : le bouton « Voir N soirées » n\'affiche pas le nombre'); }
+        if (mode === 'bouton') { await p.locator('.feuille-filtres [data-filtre="ville"]:not(.rapide) [data-v="nice"]').click(); await p.waitForTimeout(150); ok(/\d/.test(await p.locator('.voir-n').textContent()), 'mobile : le bouton « Voir N soirées » n\'affiche pas le nombre'); }
         await fermer(); await p.waitForTimeout(400);
         ok(await p.locator('.feuille-filtres').count() === 0, `mobile : la feuille ne se ferme pas (${mode})`);
         ok(!(await p.evaluate(() => document.documentElement.classList.contains('bloque'))), `mobile : la page reste bloquée après fermeture (${mode})`);
@@ -224,8 +224,9 @@ async function controlerPage(p, nom, u) {
     await p.goto(B + 'a-propos/', { waitUntil: 'load' });
     await p.locator('.langues summary').click(); await p.locator('.langues a[hreflang="en"]').click(); await p.waitForLoadState('load');
     ok(/\/en\/a-propos\/$/.test(p.url()), `${nom} : le changement de langue ne garde pas la page (${p.url()})`);
-    await p.locator('a.loupe').click(); await p.waitForLoadState('load'); await p.waitForTimeout(500);
-    ok(await p.evaluate(() => ['recherche', 'recherche-hero'].includes(document.activeElement?.id)), `${nom} : la loupe ne place pas le curseur dans la recherche`);
+    // Mobile : la loupe de l'en-tête est cachée (onglet « Chercher » contrôlé plus bas).
+    if (await p.locator('a.loupe:visible').count()) { await p.locator('a.loupe:visible').first().click(); await p.waitForLoadState('load'); await p.waitForTimeout(500);
+    ok(await p.evaluate(() => ['recherche', 'recherche-hero'].includes(document.activeElement?.id)), `${nom} : la loupe ne place pas le curseur dans la recherche`); }
     if (await p.locator('.feuille-filtres').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(400); } // mobile : la loupe ouvre la feuille de recherche
     await p.evaluate(() => scrollTo(0, 4000)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, -150)); await p.waitForTimeout(500);
     for (let i = 0; i < 6 && !(await p.locator('.haut').isVisible()); i++) { await p.evaluate(() => scrollBy(0, -120)); await p.waitForTimeout(400); } // WebKit mobile en CI : défilement plus lent
@@ -293,7 +294,7 @@ async function controlerPage(p, nom, u) {
     await p.evaluate((o) => localStorage.setItem('teufy-favoris', JSON.stringify(['vieille-soiree-2020-01-01', ...(o ? [o] : [])])), occ);
     await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(300);
     ok(!(await p.evaluate(() => localStorage.getItem('teufy-favoris'))).includes('2020-01-01'), `${nom} : une soirée passée reste dans les favoris`);
-    const choisir = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"] [data-v="${v}"]`).click(); await p.waitForTimeout(300); };
+    const choisir = async (f, v) => { const d = p.locator(`.filtres details[data-bloc="${f}"]`); if (await d.count() && !(await d.evaluate((x) => x.open))) { await d.locator('summary').click(); await p.waitForTimeout(120); } await p.locator(`.filtres [data-filtre="${f}"]:not(.rapide) [data-v="${v}"]`).click(); await p.waitForTimeout(300); };
     if (occ) { await choisir('quand', 'favoris'); ok(await p.locator('.fav-ailleurs a').count() === 1, `${nom} : un favori d'une autre page n'est pas proposé`); await choisir('quand', 'tout'); }
     await p.evaluate(() => localStorage.removeItem('teufy-favoris'));
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
@@ -306,7 +307,8 @@ async function controlerPage(p, nom, u) {
       ok(!(await p.locator('.nav').isVisible()), `${nom} : l'ancien menu défilant est encore affiché sur mobile`);
       await p.locator('.onglets [data-menu]').click(); await p.waitForTimeout(250);
       ok(await p.locator('#menu').isVisible(), `${nom} : le bouton Menu n'ouvre pas le menu`);
-      ok(await p.locator('#menu a[href$="partenaires/"]').count() >= 1 && await p.locator('#menu a[href$="partenaires/#tarifs"]').count() >= 1, `${nom} : « Devenir partenaire » / « Nos tarifs » absents du menu`);
+      // Menu court du 08/12/2026 : « Devenir partenaire » seulement ; les tarifs sont sur la page partenaires.
+      ok(await p.locator('#menu a[href$="partenaires/"]').count() >= 1, `${nom} : « Devenir partenaire » absent du menu`);
       await p.keyboard.press('Escape'); await p.waitForTimeout(200);
       ok(!(await p.locator('#menu').isVisible()), `${nom} : Échap ne ferme pas le menu`);
       await p.locator('.onglets [data-menu]').click(); await p.waitForTimeout(200); await p.locator('#menu .menu-x').click(); await p.waitForTimeout(200);
@@ -314,7 +316,7 @@ async function controlerPage(p, nom, u) {
       await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350); await p.locator('.onglets [data-chercher]').click(); await p.waitForTimeout(400);
       ok(await p.locator('.feuille-filtres').isVisible() && await p.evaluate(() => document.activeElement?.type === 'search'), `${nom} : « Chercher » n'ouvre pas la recherche et les filtres`);
       await p.keyboard.press('Escape'); await p.waitForTimeout(300);
-      await p.locator('.onglets [data-menu]').click(); await p.waitForTimeout(200); await p.locator('#menu a[href$="partenaires/#tarifs"]').first().click(); await p.waitForURL(/partenaires\/#tarifs/); await p.waitForTimeout(500);
+      await p.goto(B + 'partenaires/#tarifs', { waitUntil: 'load' }); await p.waitForTimeout(500);
     } else {
       ok(await p.locator('.nav').isVisible() && await p.locator('.nav-groupe').count() >= 5, `${nom} : menu ordinateur incomplet`);
       for (const g of ['villes', 'sortir', 'lieux', 'pros', 'teufy']) {
