@@ -1,3 +1,25 @@
+<!-- source-de-verite:debut -->
+## Source de vérité (obligatoire, dans CHAQUE conversation)
+
+Toutes les informations officielles (moi, mes entreprises, ce projet, ses chiffres, prix, clients, marque et décisions) sont dans le dépôt privé :
+**https://github.com/junior63122/source-de-verite**
+
+**Au début de chaque tâche :**
+1. Si `../source-de-verite` n'existe pas : `git clone https://github.com/junior63122/source-de-verite ../source-de-verite`. Sinon : `git -C ../source-de-verite pull --rebase`.
+2. Lis `../source-de-verite/CLAUDE.md` et suis ses règles. Il t'explique comment trouver la fiche de ce projet.
+
+**Pendant la tâche :**
+- En cas de différence entre ce dépôt de code et la source de vérité, **c'est la source de vérité qui a raison** : corrige ce dépôt.
+- N'écris jamais un chiffre, un prix, un nom de client ou une affirmation qui n'y est pas.
+
+**À la fin de chaque tâche (et dès qu'une info importante apparaît) :**
+- Lance **en arrière-plan** un sous-agent de synchronisation (`../source-de-verite/prompts/synchro.md`) qui relit la conversation et le code et met à jour la source de vérité (sections 5 à 8 de son `CLAUDE.md`). **Ne m'attends pas et ne me fais pas attendre** : je continue à te parler pendant ce temps.
+- Quand il a fini, dis-moi en 3 lignes ce qu'il a ajouté ou changé, et les conflits à trancher.
+- Tout travail long (première synchronisation, audit, corrections en série) se fait en **workflow multi-agents en arrière-plan** (section 8 de son `CLAUDE.md`).
+
+Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-test.md`.
+<!-- source-de-verite:fin -->
+
 # Teufy — consignes pour les sessions Claude
 
 - Textes destinés au directeur et au site : en français. Pousser directement sur `main` (pas de PR sauf demande).
