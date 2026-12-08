@@ -2,24 +2,13 @@
   "jour": "2026-12-08",
   "plan": [
     {
-      "type": "repost",
+      "type": "question",
       "cles": [
         "q-soiree-manque"
       ],
       "frames": [
         {
-          "image": "2026-12-08-repost.jpg"
-        }
-      ]
-    },
-    {
-      "type": "astuce",
-      "cles": [
-        "a-favoris"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-08-astuce.jpg"
+          "image": "2026-12-08-question.jpg"
         }
       ]
     }
