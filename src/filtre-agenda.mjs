@@ -19,6 +19,19 @@
 //  6. Liens : jamais un lien de billetterie générique (page ville, page lieu, accueil), jamais une offre d'une autre soirée
 //     (« mungo-s-hifi-frigo-16 » pour Brodinski), jamais un lien connu mort (contenus/liens-morts.json). Sans lien exact,
 //     pas de bouton (jamais un lien faux). Aucun appel réseau ici.
+// Tour 2 du panel (08/12/2026) :
+//  7. Annonces regroupées seulement si même lieu ET même titre (« Riviera Bar Crawl » ×3, liens différents) ; un titre
+//     générique (« Nouvel An 2027 », « Réveillon », « Soirée ») n'est jamais rapproché d'une soirée d'un autre lieu, et une
+//     offre dont l'adresse nomme un autre lieu (« le-mas-d-hiver » pour le High Club) est retirée.
+//  8. Liens inventés : Songkick n'est jamais une billetterie ; un identifiant fabriqué (« 32456789 ») ou un agrégateur
+//     étranger dont l'adresse ne nomme pas la soirée est refusé ; une soirée qui ne tient qu'à ce lien est écartée.
+//  9. Textes inventés : public « 17-30 ans » (sauf âge donné par la billetterie), « garanti(e) », champagne, shots,
+//     consommation offerte : retirés des textes et des titres (« — Guaranteed VIP Club Entry & 5 Free Shots »).
+// 10. Pas des soirées : tribute et hommages en salle (Coldplay Tribute, One Night of Queen), cabaret, rakugo, concert de jazz.
+// 11. Sound system / dub (Mungo's Hi Fi) : jamais classé techno sauf si le titre le dit.
+// 12. Artistes : un nom n'a de page artiste que s'il est réellement programmé (pasUnArtiste, utilisé par src/site.mjs et
+//     outils/artistes-insta.mjs) : jamais un artiste cité dans une compil' ou un tribute, une ville, un office de tourisme,
+//     une organisation ou une marque.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -98,6 +111,19 @@ export function lieuContredit(e, texte, lieux = lieuxAilleurs()) {
   return '';
 }
 
+/** Le texte présente un autre lieu (« La soirée Saint-Sylvestre à The Place à Nice » sur la fiche du High Club, panel tour 2) :
+ *  « à / au / chez <Nom du lieu> à <Ville> » dont aucun mot n'est dans le lieu de la soirée. */
+export function autreLieuNomme(e, texte) {
+  if (!texte || !e.venue) return '';
+  const lieu = new Set(motsLieu(`${e.venue} ${e.address || ''}`).split(' ').filter((w) => w.length >= 3));
+  const re = /(?:^|[\s(])(?:à|au|chez)\s+((?:The|Le|La|Les|L['’]|Chez|Club|Bar)\s*[A-Z][\p{L}'’-]+(?:\s+[A-Z0-9][\p{L}'’-]*)?)\s+(?:à|de|sur)\s+[A-Z]/gu;
+  for (const m of String(texte).matchAll(re)) {
+    const mots = motsLieu(m[1]).split(' ').filter((w) => w.length >= 3 && !['the', 'les', 'club', 'bar', 'chez'].includes(w));
+    if (mots.length && !mots.some((w) => lieu.has(w))) return `présente ${m[1]}`;
+  }
+  return '';
+}
+
 /** Le lieu de la soirée est connu dans une autre ville (Technoël au « Dieze Warehouse », Montpellier, classé à Nice). */
 export function lieuAilleurs(e, lieux = lieuxAilleurs()) {
   const lieu = ` ${motsLieu(e.venue)} `, ville = motsLieu(e.city);
@@ -108,9 +134,13 @@ export function lieuAilleurs(e, lieux = lieuxAilleurs()) {
 // --- Phrases ------------------------------------------------------------------------------------------------------------
 const phrases = (s) => String(s || '').split(/(?<=[.!?…])\s+/).map((x) => x.trim()).filter(Boolean);
 // Urgence et fausse rareté (CLAUDE.md : « pas de fausse rareté »).
-export const URGENCE = /\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s/i;
+export const URGENCE = /\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)/i;
 // Promesses qu'aucune source vérifiée ne porte (et alcool mis en avant) : jamais affichées.
-export const PROMESSE = /navettes?|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit/i;
+export const PROMESSE = /navettes?|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit|champagne|prosecco|\bcoupe de\b|bouteilles?\b|\b(?:est|sont) offert(?:e|es|s)?\b|offerte? avec (?:le|ton|votre) billet|consommations? (?:incluse|comprise)s?|boissons? (?:incluse|comprise)s?|happy hour|beer.?pong|inclu\w* (?:une|la|1|un) (?:consommation|conso|boisson|coupe|verre)|\bbi[eè]res?\b|\bcocktails?\b|\bspritz\b|\bpicon\b|\bap[ée]ro offert/i;
+// Garanties qu'aucune source vérifiée ne donne (« ambiance garantie », « 100+ participants garantis ») : jamais affichées.
+export const GARANTIE = /\bgarant(?:i|ie|ies|is|issant|issent|it)\b|\bguarantee[ds]?\b/i;
+// Public visé inventé (« soirée réservée aux 17-30 ans », « idéal pour les 17‑30 ») : seul un âge donné par la billetterie compte.
+export const AGE_INVENTE = /\b1[5-9]\s*[-‑–]\s*[2-3]\d\b(?:\s*ans)?|\b1[5-9]\s*[àa]\s*[2-3]\d\s*ans\b/i;
 
 /** Retire les tournures d'urgence : « …, alors prends vite ta place » est coupé ; sinon la phrase entière part. */
 export function sansUrgence(s) {
@@ -121,6 +151,8 @@ export function sansUrgence(s) {
   }).filter(Boolean).join(' ');
 }
 
+// Un début de phrase gardé seul doit rester une vraie phrase (« L'ambiance club. », « Une consommation. » : non).
+const assezLong = (x) => String(x).trim().split(/\s+/).length >= 5;
 const montant = (x) => Number(String(x).replace(',', '.'));
 /** Prix connus de la soirée (prix + offres), pour vérifier ceux du texte. */
 export const prixConnus = (e) => [e.price, ...(e.offres || []).map((o) => o.prix)].filter((x) => typeof x === 'number' && isFinite(x) && x >= 0);
@@ -128,12 +160,25 @@ export const prixConnus = (e) => [e.price, ...(e.offres || []).map((o) => o.prix
 /** Retire les phrases dont le prix contredit les prix connus, et les promesses non vérifiées. */
 export function sansPrixNiPromesseFausse(s, e) {
   const connus = prixConnus(e), payants = connus.filter((x) => x > 0), min = payants.length ? Math.min(...payants) : null;
+  const ageDonne = e && (e.age_min != null || e.age != null || /\b(1[5-9]|2\d)\s*ans\b|\+\s*1[89]\b|18\+/.test(`${e.billetterie_age || ''}`));
   return phrases(s).map((p) => {
+    // Public « 17-30 ans » inventé par la recherche web : la phrase part (jamais deviné), sauf âge donné par la billetterie.
+    if (AGE_INVENTE.test(p) && !ageDonne) {
+      const coupe = p.split(/\s*(?:,|;|:)\s*/)[0];
+      return coupe !== p && !AGE_INVENTE.test(coupe) && assezLong(coupe) && !GARANTIE.test(coupe) && !PROMESSE.test(coupe) ? `${coupe.replace(/[,;:\s]+$/, '')}.` : '';
+    }
+    // « garanti(e) » : on garde la partie avant la virgule si elle tient seule, sinon la phrase part.
+    if (GARANTIE.test(p)) {
+      const coupe = p.split(/\s*(?:,|;|:)\s*/).filter((x) => !GARANTIE.test(x));
+      const debut = p.split(/\s*(?:,|;|:)\s*/)[0];
+      if (!GARANTIE.test(debut) && assezLong(debut) && !PROMESSE.test(debut) && coupe.length) p = `${debut.replace(/[,;:\s]+$/, '')}.`;
+      else return '';
+    }
     // Promesse : on garde le début de la phrase s'il tient seul (« Le tarif est de 10 € avec un shot offert » → « Le tarif est de 10 €. »).
     const m = p.match(PROMESSE);
     if (m) {
       const debut = p.slice(0, m.index).replace(/\s*(?:,|;|:|\+|\bavec|\bet|\bdes|\bdu|\bun|\bune|\bles?|\bla|\bplus|\bainsi que|\binclut|\bcompris)\s*$/gi, '').replace(/\s*(?:,|;|:|\+|\bavec|\bet|\bdes|\bun|\bune|\bles?|\bla)\s*$/gi, '').trim();
-      p = debut.length >= 10 && !PROMESSE.test(debut) && !/\b(avec|et|de|des|du|un|une|les?|la)$/i.test(debut) ? `${debut}.` : '';
+      p = debut.length >= 10 && assezLong(debut) && !PROMESSE.test(debut) && !/\b(avec|et|de|des|du|un|une|les?|la)$/i.test(debut) ? `${debut}.` : '';
       if (!p) return '';
     }
     if (!connus.length) return p; // aucun prix connu : le texte est la seule information, il reste (le site le lit)
@@ -163,6 +208,21 @@ export function corrigerFautes(s) {
   return t.replace(/\b[A-Za-z]+\b/g, (w) => { const c = ACCENTS[w.toLowerCase()]; if (!c) return w; return w[0] === w[0].toUpperCase() && w[0] !== w[0].toLowerCase() ? c[0].toUpperCase() + c.slice(1) : c; });
 }
 
+/** Titre affiché : un morceau de titre qui promet de l'alcool ou une garantie (« — Guaranteed VIP Club Entry & 5 Free Shots »,
+ *  « – 5 Shots, Party Games & VIP Club Entry ») est retiré, s'il reste un vrai titre. */
+export function titreVerifie(nom) {
+  const n = String(nom || '');
+  const morceaux = n.split(/\s+[—–|-]\s+|\s*:\s+/);
+  if (morceaux.length < 2) return n;
+  const mauvais = (x) => PROMESSE.test(x) || GARANTIE.test(x) || URGENCE.test(x);
+  if (!morceaux.some(mauvais) || mauvais(morceaux[0])) return n;
+  // On coupe au premier séparateur qui précède un mauvais morceau (le reste du titre est gardé dans l'ordre).
+  let garde = n;
+  for (const x of morceaux.slice(1)) if (mauvais(x)) { const i = garde.indexOf(x); if (i > 0) garde = garde.slice(0, i); }
+  garde = garde.replace(/[\s—–|:-]+$/, '').trim();
+  return garde.length >= 6 ? garde : n;
+}
+
 /** Texte affiché d'une soirée (description ou accroche) : urgence, promesses, prix faux et fautes retirés. */
 export function texteVerifie(s, e) { return corrigerFautes(sansPrixNiPromesseFausse(sansUrgence(s), e)).replace(/\s{2,}/g, ' ').trim(); }
 
@@ -171,12 +231,25 @@ export function texteVerifie(s, e) { return corrigerFautes(sansPrixNiPromesseFau
 export const HORS_SOIREE = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|social club|speed.?dating|networking|marketing club|afterwork d'entreprise|holiday on ice|sur glace|patinoire|patin(age)? [àa] glace|\bateliers?\b|workshop|masterclass|cours de (danse|cuisine|yoga|dessin|peinture)|visite guid[ée]e|randonn[ée]e|\byoga\b|m[ée]ditation|d[ée]gustation|cin[ée]ma of|projection|cin[ée]-?(club|concert)|\bmagicien|\bcirque\b|marionnette|th[ée][âa]tre|\bop[ée]ra\b|\bballet\b|exposition|vernissage/i;
 // Une vraie marque de soirée (concert, DJ, club, festival) fait passer les cas limites (« vernissage + DJ set », « opéra » d'un club).
 const SOIREE = /\bdjs?\b|dj set|clubbing|\bclub\b|party|techno|tekno|\bhouse\b|\brave\b|festival|concert|\blive\b|showcase|open ?air|electro|shatta|afro|dancehall|reggaeton|hip.?hop|\brap\b|disco|after\b/i;
-const TOUJOURS_HORS = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|speed.?dating|networking|marketing club|holiday on ice|sur glace|patinoire/i;
+const TOUJOURS_HORS = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|speed.?dating|networking|marketing club|holiday on ice|sur glace|patinoire|\btribute\b|\bone night of\b|\bcabaret\b|rakugo|talk show|\bcover band\b/i;
+// Tribute en salle (« Ce show hommage reprend les hymnes de Queen ») : décrit comme un hommage ou des reprises, sans DJ.
+const TRIBUTE_TXT = /\bshow hommage|\bhommage [àa] (?!la |l'|aux )[A-Z]|\btribute\b|reprend(?:re)? les (?:plus grands )?(?:tubes|hymnes|titres|chansons)|\bcover band\b/;
+// Concert de jazz, blues, chanson ou classique : une sortie, pas une soirée (pas de DJ, pas de club).
+const GENRE_CONCERT = /^(?:jazz|blues|swing|manouche|bossa|groove|soul|gospel|chanson(?: fran[cç]aise)?|classique|lyrique|acoustique|folk|jazz manouche|latin jazz|jazz fusion|world|musique du monde)$/i;
+const MARQUE_SOIREE = /\bdjs?\b|dj set|clubbing|party|techno|tekno|\bhouse\b|\brave\b|electro|shatta|afro|dancehall|reggaeton|hip.?hop|\brap\b|disco|after\b|dancefloor|piste/i;
+/** Concert assis de jazz, blues, chanson… (tous les styles le disent, et rien d'une soirée dans le texte). */
+export function concertHorsSoiree(e) {
+  const tags = (e.tags || []).map((t) => String(t).trim()).filter(Boolean);
+  if (!tags.length || !tags.every((t) => GENRE_CONCERT.test(t))) return false;
+  return !MARQUE_SOIREE.test(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`.replace(/jazz club/gi, ''));
+}
 
 /** Pas une soirée : jamais dans l'agenda des soirées (les données restent dans les relevés). */
 export function horsSoiree(e) {
   const t = `${e.name || ''} ${e.description || ''} ${(e.tags || []).join(' ')}`;
   if (TOUJOURS_HORS.test(`${e.name || ''} ${(e.tags || []).join(' ')}`) || TOUJOURS_HORS.test(String(e.description || '').slice(0, 200))) return true;
+  if (TRIBUTE_TXT.test(`${e.description || ''} ${e.accroche || ''}`) && !/\bdjs?\b|dj set|clubbing|\bafter\b/i.test(`${e.name || ''} ${e.description || ''}`)) return true;
+  if (concertHorsSoiree(e)) return true;
   return HORS_SOIREE.test(`${e.name || ''} ${(e.tags || []).join(' ')}`) && !SOIREE.test(t);
 }
 
@@ -190,9 +263,11 @@ const SHATTA_TXT = /shatta|dancehall|reggae|\bdub\b|sound ?system|bouyon|kompa|z
 export function stylesVerifies(e) {
   const tags = Array.isArray(e.tags) ? e.tags : [];
   const desc = `${e.description || ''}`;
-  if (!tags.length || desc.length < 150) return e;
+  if (!tags.length || (desc.length < 150 && !/sound ?system|\bdub\b|\bhi.?fi\b/i.test(`${e.name || ''}`))) return e;
   const txt = sansAccent(`${e.name || ''} ${desc} ${e.accroche || ''}`);
-  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && !TECHNO_TXT.test(txt)) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
+  // Sound system / dub (Mungo's Hi Fi, 08/12/2026) : une étiquette techno n'est gardée que si le titre dit techno.
+  const soundSystem = /sound ?system|\bdub\b|\bhi.?fi\b|reggae|stepper/.test(sansAccent(`${e.name || ''} ${desc.split(/[.!?]/)[0]}`)) && !/techno|tekno/.test(sansAccent(e.name || ''));
+  const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || !TECHNO_TXT.test(txt))) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)); };
   const retires = tags.filter(retirer);
   return retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
 }
@@ -201,21 +276,63 @@ export function stylesVerifies(e) {
 // Page ville, lieu, organisateur, artiste, recherche ou accueil d'une billetterie : jamais un bouton « Billets ».
 export const LIEN_GENERIQUE = /shotgun\.live\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:cities|venues|organizers|organisateurs|artists|search)\b|ra\.co\/(?:clubs|promoters|dj)\/|ra\.co\/events\/[a-z]{2}\/[a-z-]+\/?$|infoconcert\.com\/(?:salle|artiste|ville)\/|xceed\.me\/[a-z]{2}\/[a-z-]+\/(?:events|venue|club)\/?$|dice\.fm\/(?:venue|browse|bundles?)\/|eventbrite\.[a-z.]+\/(?:d|o|b)\/|allevents\.in\/[a-z-]+\/?(?:all|events|tonight|this-weekend)?\/?$|ticketmaster\.fr\/fr\/(?:salle|ville|artiste|resultat)|fnacspectacles\.com\/(?:city|place|artist)\//i;
 // Page d'agenda, de programme ou de billetterie d'un lieu (toutes ses soirées), rubrique d'un agenda (jds « electro-335_B »).
-const PAGE_LISTE = /^https?:\/\/[^/]+\/(?:[a-z]{2}\/)?(?:agenda|evenements|events|billetterie|programmation|programme|soirees|tickets)\/?(?:[?#].*)?$|jds\.fr\/.*\/agenda\/[a-z-]+-\d+_[a-z]\/?$|teufyparty\.com|shotgun\.fr\/[a-z0-9-]+\/?$/i;
+const PAGE_LISTE = /^https?:\/\/[^/]+\/(?:[a-z-]{2,20}\/)?(?:agenda|evenements|events|billetterie|programmation|programme|soirees|tickets)\/?(?:[?#].*)?$|jds\.fr\/.*\/agenda\/[a-z-]+-\d+_[a-z]\/?$|teufyparty\.com|shotgun\.fr\/[a-z0-9-]+\/?$/i;
 const ACCUEIL = /^https?:\/\/[^/]+\/?(?:(?:fr|en)\/?)?(?:[?#].*)?$/i;
 export const lienGenerique = (u) => !!u && (LIEN_GENERIQUE.test(u) || PAGE_LISTE.test(u) || ACCUEIL.test(u));
 
 let MORTS;
 /** Liens confirmés morts (404 / 410 relevés par le contrôle des liens ou le panel) : contenus/liens-morts.json. */
 export function liensMorts() { return (MORTS ??= new Set((lire('contenus/liens-morts.json', {}).liens || []).map((x) => normUrl(x.url || x)))); }
-const normUrl = (u) => String(u || '').trim().replace(/^http:/, 'https:').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+const normUrl = (u) => String(u || '').trim().replace(/^http:/, 'https:').replace(/^https:\/\/www\./i, 'https://').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+/** Lien connu mort (liens-morts.json), avec ou sans « www. » : pour les liens des lieux (hermitagehotel.com/gustave). */
+export const lienMortConnu = (u, morts = liensMorts()) => !!u && morts.has(normUrl(u));
 
+// --- Liens inventés (08/12/2026, panel tour 2 : songkick.com/events/32456789-frigo-16-le-109-2 menait à un concert aux
+// États-Unis) -------------------------------------------------------------------------------------------------------------
+// Agrégateurs de concerts étrangers : jamais une billetterie (Songkick), ou seulement si l'adresse nomme la soirée.
+const JAMAIS_BILLETTERIE = /(^|\.)songkick\.com$/i;
+const AGREGATEUR_ETRANGER = /(^|\.)(bandsintown\.com|jambase\.com|concertful\.com|setlist\.fm|last\.fm|eventful\.com|evvnt\.com|stay22\.com|allevents\.in|everfest\.com|concertarchives\.org)$/i;
+const hote = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; } };
+/** Identifiant visiblement fabriqué : suite de chiffres (« 32456789 », « 123456 »), chiffre répété (« 000000 »). */
+export function identifiantFabrique(u) {
+  let chemin = ''; try { chemin = new URL(u).pathname; } catch { return false; }
+  for (const m of chemin.matchAll(/\d{6,}/g)) {
+    const d = m[0];
+    if (/(\d)\1{4,}/.test(d)) return true;
+    let monte = 1, descend = 1;
+    for (let i = 1; i < d.length; i++) {
+      monte = +d[i] === +d[i - 1] + 1 ? monte + 1 : 1; descend = +d[i] === +d[i - 1] - 1 ? descend + 1 : 1;
+      if (monte >= 5 || descend >= 5) return true;
+    }
+  }
+  return false;
+}
+/** Lien de billetterie refusé : Songkick, identifiant fabriqué, agrégateur étranger qui ne nomme pas la soirée. */
+export function lienInvente(u, e = {}) {
+  const h = hote(u); if (!h) return false;
+  if (JAMAIS_BILLETTERIE.test(h) || identifiantFabrique(u)) return true;
+  if (AGREGATEUR_ETRANGER.test(h) && e.name) { // sans nom de soirée (comparateur), on ne juge pas
+    const nom = motsSignif(`${e.name || ''}`), chemin = sansAccent(decodeURIComponent(String(u).replace(/^https?:\/\/[^/]+/, ''))).split(/[^a-z0-9]+/);
+    return ![...nom].some((w) => w.length >= 4 && chemin.includes(w));
+  }
+  return false;
+}
+
+const MOIS_MOTS = new Set(Object.keys(MOIS));
 const MOTS_VIDES = new Set(['billet', 'billets', 'tickets', 'ticket', 'event', 'events', 'evenement', 'soiree', 'party', 'night', 'club', 'live', 'with', 'avec', 'the', 'and', 'les', 'des', 'nice', 'cannes', 'monaco', 'toulon', 'antibes', 'france', 'concert', 'presente', 'presents', '2026', '2027']);
+// Mots d'un titre générique (« Nouvel An 2027 », « Réveillon », « Grande soirée du Nouvel An ») : ils ne désignent pas une soirée
+// précise, donc ils ne suffisent jamais à dire que deux annonces (ou une annonce et une offre) parlent de la même soirée.
+export const MOTS_GENERIQUES = new Set(['nouvel', 'an', 'nouvelan', 'reveillon', 'saint', 'sylvestre', 'nye', 'new', 'year', 'years', 'eve', 'fete', 'grande', 'grand', 'nuit', 'soiree', 'soirees', 'party', 'night', 'noel', 'christmas', 'xmas', 'halloween', 'celebration', 'special', 'speciale', 'edition', 'gala', 'diner', 'decembre', 'janvier', 'fevrier', 'happy', 'bonne', 'annee', 'the', 'and', 'des', 'les', 'une', 'evening', 'dinner', 'menu', 'concert', 'ou', 'sortir', 'reveillons']);
+/** Titre générique : aucun mot propre à la soirée une fois les mots de fête, de date et de lieu retirés. */
+export function titreGenerique(nom, lieu = '') {
+  const l = new Set(sansAccent(lieu).split(/[^a-z0-9]+/));
+  return ![...sansAccent(nom).split(/[^a-z0-9]+/)].some((w) => w.length >= 3 && !MOTS_GENERIQUES.has(w) && !/^\d+$/.test(w) && !l.has(w) && !MOTS_VIDES.has(w));
+}
 const motsSignif = (s) => new Set(sansAccent(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !MOTS_VIDES.has(w) && !/^\d+$/.test(w)));
 /** Morceau « nom de l'événement » d'une adresse de billetterie (sinon null : on ne juge pas). */
 function slugEvenement(u) {
-  const m = String(u || '').match(/shotgun\.live\/(?:[a-z]{2}\/)?events?\/([a-z0-9-]+)|ticketmaster\.[a-z.]+\/.*manifestation\/([a-z0-9-]+?)-billet|eventbrite\.[a-z.]+\/e\/([a-z0-9-]+?)-(?:tickets|billets)-\d|dice\.fm\/event\/[a-z0-9]+-([a-z0-9-]+)|xceed\.me\/.*\/event\/([a-z0-9-]+)|\/evenements?\/([a-z0-9-]+)/i);
-  return m ? m.slice(1).find(Boolean) : null;
+  const m = String(u || '').match(/shotgun\.live\/(?:[a-z]{2}\/)?events?\/([a-z0-9-]+)|ticketmaster\.[a-z.]+\/.*manifestation\/([a-z0-9-]+?)-billet|eventbrite\.[a-z.]+\/e\/([a-z0-9-]+?)-(?:tickets|billets)-\d|dice\.fm\/event\/[a-z0-9]+-([a-z0-9-]+)|xceed\.me\/.*\/event\/([a-z0-9-]+)|\/evenements?\/([a-z0-9-]+)|\/events?\/([a-z0-9-]+(?:\/[a-z][a-z0-9-]+)?)/i);
+  return m ? m.slice(1).find(Boolean)?.replace(/\//g, '-') : null;
 }
 /** L'offre vend une autre soirée : son adresse nomme d'autres artistes et aucun mot du nom de la soirée. */
 export function offreAutreSoiree(o, e) {
@@ -223,13 +340,17 @@ export function offreAutreSoiree(o, e) {
   const lieu = motsSignif(`${e.venue || ''} ${e.city || ''}`);
   const reste = [...motsSignif(s.replace(/-/g, ' '))].filter((w) => !lieu.has(w) && !/^\d/.test(w));
   if (!reste.length) return false;
-  const nom = motsSignif(`${e.name || ''} ${(e.artistes || []).join(' ')}`);
+  const nom = new Set([...motsSignif(`${e.name || ''} ${(e.artistes || []).join(' ')}`)].filter((w) => !MOTS_GENERIQUES.has(w)));
+  const propres = reste.filter((w) => !MOTS_GENERIQUES.has(w) && !MOIS_MOTS.has(w));
+  // Titre générique (« Nouvel An 2027 ») : l'offre est d'une autre soirée dès que son adresse nomme autre chose (« le-mas-d-hiver »).
+  if (!nom.size) return propres.length > 0;
+  if (!propres.length) return false;
   return !reste.some((w) => nom.has(w) || [...nom].some((n) => n.length >= 5 && (n.startsWith(w) || w.startsWith(n))));
 }
 
 /** Liens de la soirée : générique, mort ou d'une autre soirée = retiré ; le lien principal devient la première offre exacte, sinon rien. */
 export function liensPropres(e, morts = liensMorts()) {
-  const bon = (u) => /^https?:\/\//.test(u || '') && !lienGenerique(u) && !morts.has(normUrl(u));
+  const bon = (u) => /^https?:\/\//.test(u || '') && !lienGenerique(u) && !morts.has(normUrl(u)) && !lienInvente(u, e);
   const offres = (e.offres || []).filter((o) => bon(o.url) && !offreAutreSoiree(o, e));
   const retires = (e.offres || []).length - offres.length;
   let url = e.url;
@@ -260,20 +381,25 @@ export function fusionnerSansHeure(events) {
   return out;
 }
 
-/** Même annonce copiée sur plusieurs dates (même nom, même lieu, même lien) : une carte, la prochaine date, les autres à part. */
+/** Même annonce sur plusieurs dates : même titre ET même lieu (liens différents permis : « Riviera Bar Crawl » ×3 sur Eventbrite).
+ *  Jamais deux lieux ni deux titres différents (panel tour 2 : « Nouvel An 2027 » du High Club mêlé au Mas d'Hiver et à The Place).
+ *  Une carte, la prochaine date, les autres à part. */
 export function regrouperRepetitions(events, now = Date.now()) {
   const groupes = new Map();
   for (const e of events) {
-    const k = e.url && !lienGenerique(e.url) ? `${nomCle(e.name)}|${nomCle(e.venue)}|${normUrl(e.url)}` : null;
+    const k = nomCle(e.name) && nomCle(e.venue) && Date.parse(e.start) ? `${nomCle(e.name)}|${nomCle(e.venue)}|${nomCle(e.city)}` : null;
     if (!k) { groupes.set(Symbol('seul'), [e]); continue; }
     (groupes.get(k) || groupes.set(k, []).get(k)).push(e);
   }
   const out = [];
   for (const g of groupes.values()) {
-    if (g.length === 1) { out.push(g[0]); continue; }
+    // Même nuit (deux annonces de la même soirée) : ce n'est pas une répétition, la fusion des doublons s'en charge ailleurs.
+    if (g.length === 1 || new Set(g.map((x) => String(x.start).slice(0, 10))).size < g.length) { out.push(...g); continue; }
     const tri = [...g].sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
     const premier = tri.find((x) => Date.parse(x.start) > now - 6 * 3600e3) || tri[0];
-    out.push({ ...premier, autres_dates: tri.filter((x) => x !== premier).map((x) => x.start) });
+    // Une « autre date » à plus de 90 jours (CARIBBEAN ROYAL 2027 le 31/12/2026 et le 31/12/2027) n'est pas une série : à part.
+    const proches = tri.filter((x) => x !== premier && Math.abs(Date.parse(x.start) - Date.parse(premier.start)) <= 90 * 864e5);
+    out.push(proches.length ? { ...premier, autres_dates: proches.map((x) => x.start) } : premier, ...tri.filter((x) => x !== premier && !proches.includes(x)));
   }
   return out;
 }
@@ -290,7 +416,11 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     const ailleurs = lieuAilleurs(e0, lieux);
     if (ailleurs) { ecartees.push({ name: e0.name, start: e0.start, raison: `lieu connu à ${ailleurs}` }); continue; }
     let e = liensPropres(e0, morts);
-    const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux);
+    // Soirée qui ne tient qu'à un lien inventé (source Songkick, aucune autre adresse) : rien ne prouve qu'elle existe.
+    if (e0.url && lienInvente(e0.url, e0) && !e.url && !(e.offres || []).length && !(e.sources_sites || []).some((x) => !/songkick|bandsintown/i.test(x) && x !== e0.source_site)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'source non vérifiable (lien inventé)' }); continue; }
+    const titre = titreVerifie(e.name);
+    if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
+    const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description);
     const a = dateContredite(e, e.accroche) || lieuContredit(e, e.accroche, lieux);
     if (dateContredite(e, e.description) && dateContredite(e, e.accroche)) { ecartees.push({ name: e.name, start: e.start, raison: `date douteuse (texte et accroche : ${dateContredite(e, e.description)})` }); continue; }
     if (d) e = { ...e, description: '', _description_retiree: d };
@@ -300,4 +430,45 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     gardees.push(stylesVerifies(e));
   }
   return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now), ecartees };
+}
+
+// --- Artistes (08/12/2026, panel tour 2 : /artistes/rihanna/ pour une soirée « La compil' Hits 90s 2000s », « Office de
+// Tourisme de Bandol » et « Ville de Bandol » en DJ, « Picon » (une marque) sur scène) -------------------------------------
+// Organisations, collectivités, lieux et marques : jamais une page artiste.
+const ORGANISATION = /office de tourisme|\btourisme\b|ville de\b|mairie|\bcommune\b|municipal|m[ée]tropole|d[ée]partement|r[ée]gion\b|conseil (?:g[ée]n[ée]ral|d[ée]partemental|r[ée]gional)|\bcomit[ée]\b|association|\bassos?\b|\bagence\b|\bevents?\b|[ée]v[ée]nementiel|productions?\b|\bprod\b|billetterie|\bh[oô]tel\b|\bcasino\b|\brestaurant\b|\bbrasserie\b|\bcamping\b|\bh[oô]stel\b|\bclub\b|\bbar\b|\bdiscoth[eè]que\b|\bfestival\b|\buniversit[ée]|\bfacult[ée]|\bbde\b|\bcrous\b|\bofficiel(?:le)? de la ville|compte officiel/i;
+const BIO_ORGA = /organisat|promot|salle de|\bsalle\b|repaire|\bbefore\s*:|\bafter\s*:|office de tourisme|tourisme|compte officiel|ville de|mairie|\bclub\b|\bbar\b|restaurant|h[oô]tel|dinner|d[iî]ner/i;
+// Marques (alcool, boissons, sponsors) prises pour des artistes.
+const MARQUE = /^(?:picon|ricard|pastis 51|pernod|heineken|desperados|corona|kronenbourg|1664|grimbergen|leffe|affligeam|budweiser|jagermeister|j[äa]germeister|absolut|smirnoff|grey goose|belvedere|bacardi|captain morgan|malibu|martini|aperol|campari|moet|mo[eë]t (?:&|et) chandon|veuve clicquot|ruinart|dom perignon|red ?bull|monster|coca.?cola|pepsi|schweppes|get 27|get 31|clan campbell|jack daniel'?s|havana club|ciroc|hennessy|redbull)$/i;
+// Soirée où des noms célèbres sont seulement cités : tribute, compil', hits, hommage, « spécial X », « années 2000 », reprises.
+const CITATION_SOIREE = /\btribute\b|hommage|\bcompil|\bhits?\b|\btubes?\b|\bhymnes?\b|ann[ée]es? ?(?:19|20)?[0-9]0\b|\b[0-9]0'?s\b|\bsp[ée]ciale? [A-Z]|\bspecial [A-Z]|reprises?\b|\breprend|\bcover|best of|karaok|blind ?test|\bstyle\b|fa[cç]on\b|[àa] la mani[eè]re/i;
+// Phrase qui cite un nom sans le programmer (« de Britney Spears à Rihanna en passant par les Black Eyed Peas »).
+const CITATION_PHRASE = /\btribute\b|hommage|\bcompil|\bhits?\b|\btubes?\b|\bhymnes?\b|ann[ée]es? ?(?:19|20)?[0-9]0\b|reprises?\b|reprend|revisit|\bcover|en passant par|\bstyle\b|fa[cç]on\b|[àa] la mani[eè]re/i;
+/**
+ * Ce nom n'est pas un artiste réellement programmé à cette soirée : pas de page artiste.
+ * s : la soirée ({ nom|name, description, accroche, lieu|venue }) ; type : type donné par la lecture du texte (dj, chanteur,
+ * groupe…) ; bio : bio Instagram du compte, s'il y en a un.
+ */
+export function pasUnArtiste(nom, s = {}, { type = '', bio = '' } = {}) {
+  const n = String(nom || '').trim(); if (!n) return true;
+  const sa = sansAccent(n);
+  if (ORGANISATION.test(sa)) return true;
+  // Bio d'un compte qui organise, accueille ou représente (lieu, promoteur, ville) sans rien d'un artiste.
+  if (BIO_ORGA.test(bio) && !/\bdj\b|producer|producteur|productrice|chanteu|singer|rappeu|musicien|beatmaker|\bartist(?!ic)|\bartiste\b|drag/i.test(bio)) return true;
+  if (MARQUE.test(sa)) return true;
+  const lieu = sansAccent(s.lieu || s.venue || '');
+  if (lieu && (sa === lieu || (sa.length >= 4 && lieu.split(/[^a-z0-9]+/).join(' ').includes(sa.replace(/[^a-z0-9]+/g, ' ').trim())))) return true;
+  const titre = `${s.nom || s.name || ''}`, texte = `${s.description || ''} ${s.accroche || ''}`;
+  // Le nom est dans une phrase qui le cite comme référence (compil', tribute, « de X à Y en passant par Z ») : pas programmé.
+  const phrasesTexte = `${titre}. ${texte}`.split(/(?<=[.!?…])\s+/);
+  const cle = sa.replace(/[^a-z0-9]+/g, ' ').trim();
+  const phrase = phrasesTexte.find((p) => ` ${sansAccent(p).replace(/[^a-z0-9]+/g, ' ')} `.includes(` ${cle} `));
+  const nomRe = cle.replace(/ /g, '\\W+');
+  const programme = (p) => /^dj\b/.test(cle) || new RegExp(`(?:\\bdjs?\\b|aux platines|en live|en concert|sur sc[eè]ne|line.?up|\\bavec|\\bfeat|\\bb2b)\\W+(?:\\w+\\W+){0,3}${nomRe}|${nomRe}\\W+(?:\\w+\\W+){0,2}(?:aux platines|en live|en concert|sur sc[eè]ne|mixe|en dj set|b2b)`, 'i').test(sansAccent(p));
+  if (phrase && CITATION_PHRASE.test(phrase) && !programme(phrase)) return true;
+  // Soirée « compil' / tribute / hits / années 2000 » : seuls les DJ (et artistes saisis à la main) sont programmés, jamais
+  // les chanteurs ou groupes célèbres dont on passe les titres.
+  if (CITATION_SOIREE.test(`${titre} ${texte}`) && /chanteu|rappeu|groupe|band|singer/i.test(type)) return true;
+  // Nom d'une soirée ou d'une marque dans le titre (« SOIRÉE PICON ») : la soirée porte ce nom, personne ne le joue.
+  if (new RegExp(`\\bsoir[ée]e\\s+${cle.replace(/ /g, '\\s+')}\\b`, 'i').test(sansAccent(titre))) return true;
+  return false;
 }

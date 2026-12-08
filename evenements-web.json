@@ -1016,62 +1016,30 @@
         "Club Hits",
         "Généraliste"
       ],
-      "description": "La soirée Saint‑Sylvestre à The Place à Nice promet une nuit de fête à l’ancienne, avec une ambiance rétro‑chic inspirée de Hollywood et du Gatsby. Le club propose deux sessions, la première à 20h et la seconde à 22h, pour que les 17‑30 puissent danser jusqu’au bout de la nuit. Le line‑up met en avant des DJs house et electro, garantissant une playlist entraînante. Le prix de 50 € inclut l’entrée, la coupe de champagne et l’accès à la piste de danse. Prévente disponible sur le site officiel.",
+      "description": "",
       "public_cible": 0.9,
       "confiance": 0.95,
       "buzz": 0.9,
-      "buzz_raison": "DJ sets internationaux, 100+ participants, 24h club",
-      "accroche": "24h de techno/house avec DJ sets internationaux, 100+ participants garantis.",
+      "buzz_raison": "",
+      "accroche": "",
       "instagram": [
-        "highclubnice",
-        "cafemagnolia",
-        "villedefrejus"
+        "highclubnice"
       ],
       "offres": [
         {
           "plateforme": "highclubnice.com",
           "url": "https://highclubnice.com/soiree-nouvel-an-2027",
           "prix": 25
-        },
-        {
-          "plateforme": "the-place-to-be.fr",
-          "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
-          "prix": 0
-        },
-        {
-          "plateforme": "fr.mamashelter.com",
-          "url": "https://fr.mamashelter.com/nice/agenda",
-          "prix": null
-        },
-        {
-          "plateforme": "masevenement.seetickets.com",
-          "url": "https://masevenement.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/3201407",
-          "prix": 18.2
-        },
-        {
-          "plateforme": "fnacspectacles.com",
-          "url": "https://www.fnacspectacles.com/event/nouvel-an-le-mas-dhiver-puget-sur-argens-19349887/",
-          "prix": 18.2
-        },
-        {
-          "plateforme": "eventim.fr",
-          "url": "https://www.eventim.fr/event/nouvel-an-le-mas-dhiver-19349887/",
-          "prix": 18.2
         }
       ],
       "sources_sites": [
-        "highclubnice.com",
-        "cafemagnolia.com",
-        "instagram",
-        "Office de Tourisme de Fréjus / CRT Côte d'Azur France",
-        "fr.mamashelter.com",
-        "Le Mas des Escaravatiers",
-        "instagram.com"
+        "highclubnice.com"
       ],
       "lien_verifie": "https://highclubnice.com/soiree-nouvel-an-2027",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "via_veille": true
+      "via_veille": true,
+      "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre."
     },
     {
       "source": "web",

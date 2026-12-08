@@ -9,6 +9,7 @@
 // Résultat mis en cache dans evenements-web.json (rafraîchi tous les N jours).
 import * as LLM from './llm.mjs';
 import { dateParis } from './dates.mjs';
+import { lienInvente, titreGenerique } from './filtre-agenda.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -267,7 +268,18 @@ export function memeSoiree(a, b) {
   const distinctifs = (x) => new Set(sansAccents(x).replace(/[^a-z0-9]+/g, ' ').split(/\s+/).filter((w) => w.length >= 5 && !GENERIQUES.test(w)));
   const da = distinctifs(a.name), db = distinctifs(b.name);
   const motCommun = [...da].some((w) => db.has(w));
-  return nom >= 0.8 || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun);
+  // Panel du 08/12/2026 (tour 2) : « Nouvel An 2027 » (High Club), « Nouvel An 2027 – Le Mas d'Hiver » (Puget-sur-Argens) et
+  // « Grande soirée du Nouvel An 2027 » (The Place) étaient fusionnées sur le seul titre : heure, prix, comparateur et texte
+  // d'autres soirées sur la fiche du High Club. Un titre proche ne suffit plus : il faut le même lieu (ou un lieu inconnu
+  // d'un côté, dans la même ville, avec un mot propre à la soirée en commun). Un titre générique (Nouvel An, Réveillon,
+  // Soirée…) n'est jamais rapproché d'un autre lieu.
+  const generique = titreGenerique(a.name, a.venue) || titreGenerique(b.name, b.venue);
+  const memeVille = sansAccents(a.city).trim() === sansAccents(b.city).trim();
+  // Lieu inconnu ou écrit comme une adresse (« 5 Quai des Deux Emmanuels ») d'un côté : même ville et nom proche suffisent.
+  const sansNom = (v) => !String(v || '').trim() || /^\d+[\s,]|^(?:rue|avenue|av\.|boulevard|bd|quai|place|chemin|route)\b/i.test(String(v).trim());
+  const lieuInconnu = sansNom(a.venue) || sansNom(b.venue);
+  const nomSeul = nom >= 0.8 && !generique && (lieu || (lieuInconnu && memeVille));
+  return nomSeul || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun);
 }
 // Offres de billetterie (une par plateforme, prix le plus bas) : sert à comparer les prix sur le site.
 const plateforme = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
@@ -278,7 +290,8 @@ export function offresDe(l) {
   const m = new Map();
   for (const o of l) {
     const url = o.url || '', p = plateforme(url);
-    if (!lienPrecis(url) || !p || PAS_BILLETTERIE.test(p)) continue;
+    // Songkick, identifiant fabriqué (« 32456789 »), agrégateur étranger qui ne nomme pas la soirée : jamais une offre (08/12/2026).
+    if (!lienPrecis(url) || !p || PAS_BILLETTERIE.test(p) || lienInvente(url, { name: o.nom || '' })) continue;
     const prix = typeof (o.prix ?? o.price) === 'number' ? (o.prix ?? o.price) : null;
     const prev = m.get(p);
     if (!prev || (prix != null && (prev.prix == null || prix < prev.prix))) m.set(p, { plateforme: p, url, prix });
@@ -393,6 +406,7 @@ export async function completerBilletterie({ liste, ia, config, log = console.lo
       for (const x of r.soirees || []) {
         const e = lot[x.n - 1];
         if (!e) continue;
+        if (lienInvente(x.url, e)) x.url = ''; // lien inventé par la recherche (songkick.com/events/32456789…) : refusé
         if (lienPrecis(x.url) && !lienPrecis(e.url)) { e.url = x.url; trouves++; }
         if (e.price == null && typeof x.prix === 'number' && x.prix >= 0 && x.prix < 500) e.price = x.prix;
         const autres = (x.autres || []).filter((o) => o.prix == null || (o.prix >= 0 && o.prix < 500));

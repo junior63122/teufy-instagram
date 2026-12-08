@@ -119,7 +119,7 @@ test('3. urgence, fausse rareté et fautes (Kosma, Technoël, « Les entrees son
 test('4. ce qui n\'est pas une soirée sort de l\'agenda (ventriloque, sketch, rencontres, échecs, Holiday on Ice) ; les soirées restent', () => {
   for (const name of ['The Jeff Panacloc Company – Tour – Nice', 'Sketch the Halls – Holiday Market Sip & Sketch', 'Foodies + New Friends: Nice', 'Rencontre d’échecs à Mougins · Ami-Amie', 'Holiday on Ice – Cinema of Dreams', 'Cannes Social Club | Foodies + New Friends'])
     assert.equal(horsSoiree({ name }), true, name), assert.equal(pourJeunes({ name, start: '2026-12-12T21:00:00.000Z' }), false, name);
-  for (const e of [BRODINSKI, KOSMA, BLACKOUT, { name: 'Soirées DJ du Village de Noël de Bandol', tags: ['house'] }, { name: 'Coldplay Tribute by Coldshivers - New Moods Monte-Carlo', description: 'concert live' }, { name: 'Vernissage + DJ set' }])
+  for (const e of [BRODINSKI, KOSMA, BLACKOUT, { name: 'Soirées DJ du Village de Noël de Bandol', tags: ['house'] }, { name: 'Vernissage + DJ set' }])
     assert.equal(horsSoiree(e), false, e.name);
 });
 
