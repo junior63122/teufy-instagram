@@ -160,7 +160,7 @@ Limites de l'API : impossible d'ajouter un son tendance de la bibliothèque Inst
 
 ## Pas d'invitation à télécharger l'app
 
-L'app n'est pas encore disponible. Les visuels et légendes poussent à **s'abonner au compte**, à enregistrer, à partager et à commenter. Le test `npm test` vérifie qu'aucune légende ne parle de téléchargement ou de « lien en bio ».
+La nouvelle app n'est pas encore disponible (l'ancienne app est abandonnée). Les visuels et légendes poussent à **s'abonner au compte**, à enregistrer, à partager et à commenter. Le test `npm test` vérifie qu'aucune légende ne parle de téléchargement ou de « lien en bio ».
 
 ## Contenus écrits à la main
 
