@@ -10,7 +10,7 @@ const fr = {
   quand: ['Tout', 'Ce soir', 'Ce week-end', '7 jours'], partout: 'Partout', ailleurs: 'Ailleurs',
   sons: ['Tous les sons', 'Techno', 'House', 'Afro · Latino', 'Rap · RnB', 'Commercial'], prix: ['Tous les prix', 'Gratuit', 'Moins de 10 €'],
   aucune: 'Aucune soirée ne correspond à ces filtres.', vide: 'Pas encore de soirée vérifiée pour les prochains jours : reviens demain.',
-  js: { listePartagee: 'Liste partagée par un ami · {n}', toutAjouter: 'Tout ajouter à mes favoris', partagerListe: 'Partager ma liste', voirAgenda: 'Voir tout l\'agenda', ouvertJusqua: 'Ouvert maintenant · jusqu\'à {h}', ouvreA: 'Ouvre ce soir à {h}', fermeCeSoir: 'Fermé ce soir', nonConfirmes: 'Horaires non confirmés', fermeMaint: 'Fermé maintenant', soireeA: 'Soirée ce soir à {h}', horairesInconnus: 'Horaires non confirmés', saison: 'horaires de saison', horsSaison: 'Fermé hors saison', filtres: 'Filtres', fermer: 'Voir les soirées', soirees: '{n} soirées', soiree: '1 soirée', live: 'En ce moment', ceSoir: 'Ce soir', plusTard: 'Plus tard ce soir', dansH: 'Dans {d}', bientot: 'Commence à {h}', carteVide: 'Aucune soirée à placer sur la carte avec ces filtres.', approx: 'emplacement approximatif', billets: 'Billets' },
+  js: { toutCote: 'Toute la Côte d\'Azur et le Var', listePartagee: 'Liste partagée par un ami · {n}', toutAjouter: 'Tout ajouter à mes favoris', partagerListe: 'Partager ma liste', voirAgenda: 'Voir tout l\'agenda', ouvertJusqua: 'Ouvert maintenant · jusqu\'à {h}', ouvreA: 'Ouvre ce soir à {h}', fermeCeSoir: 'Fermé ce soir', nonConfirmes: 'Horaires non confirmés', fermeMaint: 'Fermé maintenant', soireeA: 'Soirée ce soir à {h}', horairesInconnus: 'Horaires non confirmés', saison: 'horaires de saison', horsSaison: 'Fermé hors saison', filtres: 'Filtres', fermer: 'Voir les soirées', soirees: '{n} soirées', soiree: '1 soirée', live: 'En ce moment', ceSoir: 'Ce soir', plusTard: 'Plus tard ce soir', dansH: 'Dans {d}', bientot: 'Commence à {h}', carteVide: 'Aucune soirée à placer sur la carte avec ces filtres.', approx: 'emplacement approximatif', billets: 'Billets' },
   heroEtiquette: "Agenda · Côte d'Azur", heroH1: "Où sortir ce soir sur la <em>Côte d'Azur</em>&nbsp;?",
   heroP: (n) => `Toutes les soirées de Nice, Cannes, Monaco et Antibes réunies et vérifiées chaque jour par Teufy : ${n} soirées à venir, avec affiches officielles, horaires, prix et billetterie.`,
   heroBouton: "Voir l'agenda", heroCarte: 'Voir la carte',
@@ -250,7 +250,7 @@ const zh = {
   quand: ['全部', '今晚', '本周末', '7 天内'], partout: '所有地区', ailleurs: '其他地区',
   sons: ['全部音乐', 'Techno', 'House', '非洲 · 拉丁', '说唱 · R&B', '流行'], prix: ['全部价格', '免费', '10 欧元以下'],
   aucune: '没有符合这些筛选条件的派对。', vide: '未来几天暂无已核实的派对，请明天再来看看。',
-  js: { toutCote: '整个蓝色海岸和瓦尔省', listePartagee: '朋友分享的清单 · {n}', toutAjouter: '全部加入收藏', partagerListe: '分享我的清单', voirAgenda: '查看全部活动', ouvertJusqua: '营业中 · 至 {h}', ouvreA: '今晚 {h} 开门', fermeCeSoir: '今晚不营业', nonConfirmes: '营业时间未确认', fermeMaint: '现已打烊', soireeA: '今晚 {h} 有派对', horairesInconnus: '营业时间未确认', saison: '季节性营业', horsSaison: '淡季休息', filtres: '筛选', fermer: '查看派对', soirees: '{n} 场派对', soiree: '1 场派对', live: '正在进行', ceSoir: '今晚', plusTard: '今晚稍后', dansH: '{d}后开始', bientot: '{h} 开始', carteVide: '在当前筛选条件下，地图上没有可显示的派对。', approx: '大致位置', billets: '购票' },
+  js: { toutCote: '整个蔚蓝海岸和瓦尔省', listePartagee: '朋友分享的清单 · {n}', toutAjouter: '全部加入收藏', partagerListe: '分享我的清单', voirAgenda: '查看全部活动', ouvertJusqua: '营业中 · 至 {h}', ouvreA: '今晚 {h} 开门', fermeCeSoir: '今晚不营业', nonConfirmes: '营业时间未确认', fermeMaint: '现已打烊', soireeA: '今晚 {h} 有派对', horairesInconnus: '营业时间未确认', saison: '季节性营业', horsSaison: '淡季休息', filtres: '筛选', fermer: '查看派对', soirees: '{n} 场派对', soiree: '1 场派对', live: '正在进行', ceSoir: '今晚', plusTard: '今晚稍后', dansH: '{d}后开始', bientot: '{h} 开始', carteVide: '在当前筛选条件下，地图上没有可显示的派对。', approx: '大致位置', billets: '购票' },
   heroEtiquette: '活动 · 蔚蓝海岸', heroH1: '今晚在<em>蔚蓝海岸</em>去哪里玩？',
   heroP: (n) => `尼斯、戛纳、摩纳哥和昂蒂布的所有派对，由 Teufy 每天汇总并核实：即将举行的派对共 ${n} 场，附官方海报、时间、价格和购票链接。`,
   heroBouton: '查看活动', heroCarte: '查看地图',
@@ -488,14 +488,14 @@ const PLUS_MOMENT = {
   ar: { momentL: 'التوقيت', moments: ['نهارًا وليلًا', 'ليلًا', 'نهارًا'], enJournee: 'نهارًا', enJourneeInfo: 'فعالية نهارية (تبدأ قبل الساعة 17)، وليست حفلة ليلية.' },
 };
 for (const l of LANGUES) Object.assign(TXT[l], PLUS_MOMENT[l]);
-// Compte à rebours et « très demandée ».
+// Compte à rebours (pastille « Très demandée » retirée le 08/12/2026 : fausse rareté).
 const PLUS6 = {
-  fr: { tresDemandee: 'Très demandée', commenceDans: 'La soirée commence dans', reserveTot: 'Soirée très attendue (mesuré sur l\'intérêt du public) : vérifie les places sur la billetterie.', js: { dans: 'Dans', u: ['j', 'h', 'min', 's'], cestParti: "C'est parti !" } },
-  en: { tresDemandee: 'In high demand', commenceDans: 'The party starts in', reserveTot: 'Highly anticipated (based on measured public interest): check availability on the ticket site.', js: { dans: 'In', u: ['d', 'h', 'm', 's'], cestParti: "It's on!" } },
-  it: { tresDemandee: 'Molto richiesta', commenceDans: 'La serata inizia tra', reserveTot: 'Serata molto attesa (in base all\'interesse misurato del pubblico): verifica i posti sulla biglietteria.', js: { dans: 'Tra', u: ['g', 'h', 'min', 's'], cestParti: 'Si parte!' } },
-  es: { tresDemandee: 'Muy solicitada', commenceDans: 'La fiesta empieza en', reserveTot: 'Fiesta muy esperada (según el interés medido del público): consulta las plazas en la ticketera.', js: { dans: 'En', u: ['d', 'h', 'min', 's'], cestParti: '¡Empieza!' } },
-  zh: { tresDemandee: '热门', commenceDans: '距离派对开始', reserveTot: '备受期待（根据实测的公众关注度）：请在售票网站查看余票。', js: { dans: '还有', u: ['天', '时', '分', '秒'], cestParti: '开始啦！' } },
-  ar: { tresDemandee: 'مطلوبة جدًا', commenceDans: 'تبدأ الحفلة بعد', reserveTot: 'حفلة منتظرة جدًا (حسب الاهتمام المقاس للجمهور): تحقق من الأماكن على موقع التذاكر.', js: { dans: 'بعد', u: ['ي', 'س', 'د', 'ث'], cestParti: 'بدأت!' } },
+  fr: { commenceDans: 'La soirée commence dans', js: { dans: 'Dans', u: ['j', 'h', 'min', 's'], cestParti: "C'est parti !" } },
+  en: { commenceDans: 'The party starts in', js: { dans: 'In', u: ['d', 'h', 'm', 's'], cestParti: "It's on!" } },
+  it: { commenceDans: 'La serata inizia tra', js: { dans: 'Tra', u: ['g', 'h', 'min', 's'], cestParti: 'Si parte!' } },
+  es: { commenceDans: 'La fiesta empieza en', js: { dans: 'En', u: ['d', 'h', 'min', 's'], cestParti: '¡Empieza!' } },
+  zh: { commenceDans: '距离派对开始', js: { dans: '还有', u: ['天', '时', '分', '秒'], cestParti: '开始啦！' } },
+  ar: { commenceDans: 'تبدأ الحفلة بعد', js: { dans: 'بعد', u: ['يوم', 'ساعة', 'دقيقة', 'ثانية'], cestParti: 'بدأت!' } },
 };
 for (const l of LANGUES) { const { js, ...reste } = PLUS6[l]; Object.assign(TXT[l], reste); Object.assign(TXT[l].js, js); }
 const PLUS7 = {

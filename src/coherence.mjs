@@ -3,6 +3,7 @@
 // une soirée qui ne la tient pas est retirée AVANT la fabrication, et le post entier est bloqué juste avant la publication
 // s'il reste la moindre incohérence (mieux vaut un autre post qu'une fausse info).
 import { isTechno, isUnderground } from './genres.mjs';
+import { horsSoiree, dateContredite, URGENCE, PROMESSE } from './filtre-agenda.mjs';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -35,6 +36,11 @@ export function problemesSoiree(e, { format, fenetre, now = new Date(), prixMax 
   }
   if (ANNULE.test(texte(e))) p.push('annulée ou reportée');
   if (estRetiree(e)) p.push('démentie (soirees-retirees.json)');
+  // 08/12/2026 (panel) : garde-fous avant publication, même si la soirée n'est pas passée par filtre-agenda.
+  if (horsSoiree(e)) p.push('pas une soirée');
+  { const d = dateContredite(e, e.description) || dateContredite(e, e.accroche); if (d) p.push(`texte d'une autre date (${d})`); }
+  if (URGENCE.test(`${e.description || ''} ${e.accroche || ''}`)) p.push('urgence ou fausse rareté dans le texte');
+  if (PROMESSE.test(`${e.description || ''} ${e.accroche || ''}`)) p.push('promesse non vérifiée dans le texte');
   if (format === 'tekno' && !isUnderground(e)) p.push('pas techno underground');
   if (format === 'techno' && !isTechno(e)) p.push('pas techno');
   if (format === 'commercial' && isTechno(e)) p.push('techno dans un post commercial');
