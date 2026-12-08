@@ -1,14 +1,14 @@
 {
- "le": "2026-12-08T09:16:50.952Z",
+ "le": "2026-12-08T10:15:59.394Z",
  "jours": [
   {
    "date": "2026-12-08",
    "pause": null,
    "publications": [
     {
-     "id": "bonplan-a-reserver",
-     "type": "bonplan",
-     "variante": "a-reserver",
+     "id": "guide",
+     "type": "guide",
+     "variante": null,
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
@@ -126,9 +126,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "incontournables-techno",
+     "id": "incontournables-commercial",
      "type": "incontournables",
-     "variante": "techno",
+     "variante": "commercial",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
@@ -283,9 +283,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "bonplan-a-reserver",
-     "type": "bonplan",
-     "variante": "a-reserver",
+     "id": "guide",
+     "type": "guide",
+     "variante": null,
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
@@ -403,9 +403,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "incontournables-techno",
+     "id": "incontournables-commercial",
      "type": "incontournables",
-     "variante": "techno",
+     "variante": "commercial",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
