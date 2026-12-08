@@ -6,7 +6,7 @@
 - **Commande « audit »** : quand le directeur écrit simplement `audit` (ou `/audit`), lancer immédiatement l'audit
   intégral décrit dans `outils/PROMPT-AUDIT.md` (prompt complet du directeur) en suivant `.claude/commands/audit.md`.
 - Ne jamais demander ni afficher de clé secrète dans la conversation ; ne jamais utiliser une clé trouvée ailleurs.
-- Instagram : ne taguer / mentionner que des comptes vérifiés (`src/comptes.mjs`).
+- Instagram : ne taguer / mentionner que des comptes vérifiés (`src/comptes.mjs`). **Plus aucune invitation en collaboration** (directeur, 08/12/2026 : « arrête de demander tout le monde en collaboration, Jeudi Techno refuse à chaque fois ») : `collaborations.actif: false`, à ne relancer que sur sa demande.
 - Pas de fausse rareté (jamais « plus que X places ») ; ne jamais inventer d'informations.
 - **Crédit IA (Gemini, Claude) réservé aux robots automatiques** (règle du directeur, tous dépôts et tous projets) :
   posts, veille, prospection, site, lancés par l'horaire GitHub ou par le déclencheur externe. Tout le reste (développement,

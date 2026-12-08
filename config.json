@@ -310,8 +310,9 @@
   "explication": "Chaque publication est relayée en story juste après : visuel 9:16 de la DA pour les posts photo, la vidéo elle-même pour les reels. L'API Instagram ne permet pas d'ajouter un sticker lien."
  },
  "collaborations": {
-  "actif": true,
-  "explication": "Posts en collaboration (activé le 8 novembre 2026, revu le 12/11) : les soirées choisies sont celles au plus fort potentiel de clics (buzz + abonnés de l'organisateur et du lieu) ; sur chaque carrousel, les 3 comptes vérifiés les plus suivis parmi les organisateurs, lieux et artistes des soirées sont invités comme co-auteurs (leurs abonnés voient le post) ; les 3 soirées vedettes sont en couverture et chaque compte est identifié sur sa propre affiche."
+  "actif": false,
+  "explication": "Posts en collaboration (activé le 8 novembre 2026, revu le 12/11) : les soirées choisies sont celles au plus fort potentiel de clics (buzz + abonnés de l'organisateur et du lieu) ; sur chaque carrousel, les 3 comptes vérifiés les plus suivis parmi les organisateurs, lieux et artistes des soirées sont invités comme co-auteurs (leurs abonnés voient le post) ; les 3 soirées vedettes sont en couverture et chaque compte est identifié sur sa propre affiche.",
+  "_arret": "08/12/2026 (directeur : « arrête de demander tout le monde en collaboration, par exemple Jeudi Techno refuse à chaque fois ») : plus aucune invitation en collaboration. Les comptes vérifiés restent identifiés sur leur affiche (identification simple, pas d'invitation). À ne relancer que sur demande du directeur, compte par compte, avec un organisateur qui a dit oui."
  },
  "fetes": {
   "actif": true,
