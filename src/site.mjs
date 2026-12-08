@@ -1634,7 +1634,7 @@ const groupesNav = ({ t, lang, SA }) => { const L = LIB_NAV[lang] || LIB_NAV.fr;
 // environ 45 liens). Toutes les autres pages restent dans le pied de page.
 const menuCourt = ({ t, lang, SA }) => { const G = Object.fromEntries(groupesNav({ t, lang, SA }).map((g) => [g[0], g])); const garde = (cle, chemins) => [cle, G[cle][1], G[cle][2].filter(([d]) => chemins(d))];
   return [garde('sortir', (d) => !/^(soirees-etudiantes|festivals|artistes|avantages)\//.test(d)), garde('lieux', (d) => /^(clubs-bars|manger-tard|after|restaurants)\//.test(d)),
-    garde('villes', (d) => !/^(#agenda|occitanie\/|france\/)/.test(d)), garde('teufy', (d) => /^(a-propos\/$|faq\/)/.test(d)).map((x, i) => (i === 2 ? [['partenaires/', (LIB_NAV[lang] || LIB_NAV.fr).devenir], ...x] : x))]; };
+    garde('villes', (d) => !/^(#agenda|occitanie\/|france\/)/.test(d)), garde('teufy', (d) => /^(a-propos\/$|faq\/|mises-a-jour\/|bien-sortir\/)/.test(d)).map((x, i) => (i === 2 ? [['partenaires/', (LIB_NAV[lang] || LIB_NAV.fr).devenir], ...x] : x))]; };
 const ICO_ONGLET = {
   agenda: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>', soir: '<path d="M15 3a8 8 0 1 0 6 13A7 7 0 0 1 15 3z"/>',
   chercher: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', favoris: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
