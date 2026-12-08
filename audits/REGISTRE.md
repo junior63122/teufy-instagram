@@ -69,3 +69,11 @@ Contrôle quotidien des publications (19 h 52), veille quotidienne (7 h 47), chi
   « Veille technique ») ; remise en ligne d'une sauvegarde : `outils/RESTAURER.md` (workflow « Mise en ligne du site », champ
   « sauvegarde », ou gel par `contenus/gel-site.txt`). Test de restauration : à faire une fois par mois (veille hebdomadaire). Au 23/11 : tags `sauvegarde-2026-11-22` et `sauvegarde-2026-11-23` présents ; aucun test de restauration réel fait (à faire avant le 20/12).
 - Surveillance : auto-contrôle horaire des publications, contrôle quotidien et veille quotidienne par Claude, veille technique.
+
+## Contrôle du 08/12/2026 (veille hebdomadaire S50, en retard d'un jour)
+
+Rapport : `audits/2026-12-08.md`. Sécurité : 42 alertes CSP sur les pages de redirection, corrigées dans le générateur
+(PENDING_VERIFICATION en ligne). Données piégées, npm audit, clés, workflows : SUCCESS_VERIFIED. `npm test` : 249 réussis.
+10 000 clients **simulés** (robots, pas des humains) : 9 904 aboutis, 8 818 sans souci ; recherche avec fautes et pseudos
+d'actus corrigés (v1.22.03). Compétences d'audit externes non lancées (BLOCKED). Accès à la source de vérité : BLOCKED
+(autorisation du directeur nécessaire).
