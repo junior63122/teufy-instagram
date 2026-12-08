@@ -56,21 +56,28 @@ const GENRES = [
   'Drum & Bass', 'Dubstep', 'Afrobeat', 'Amapiano', 'Afro', 'Shatta', 'Dancehall', 'Reggaeton', 'Baile Funk', 'Latino', 'Kompa', 'Zouk',
   'Hip Hop', 'Rap', 'RnB', 'Jersey Club', 'Disco', 'Funk', 'Électro', 'Variété Française', 'Années 2000', 'Années 80', 'Pop', 'Indie', 'Progressive', 'Club',
 ];
-const ALIAS = { 'hip-hop': 'hip hop', 'r&b': 'rnb', 'r n b': 'rnb', electro: 'électro', 'variete francaise': 'variété française', 'annees 2000': 'années 2000', '2000s': 'années 2000', 'annees 80': 'années 80', 'dnb': 'drum & bass', 'drum and bass': 'drum & bass', 'hard groove': 'hardgroove', hardbounce: 'hard bounce' };
+const LARGES = new Set(['Club', 'Électro', 'Pop', 'Indie', 'Progressive', 'Variété Française']);
+const ALIAS = { 'hip-hop': 'hip hop', 'r&b': 'rnb', 'r n b': 'rnb', electro: 'électro', 'variete francaise': 'variété française', 'annees 2000': 'années 2000', '2000s': 'années 2000', 'annees 80': 'années 80', 'dnb': 'drum & bass', 'drum and bass': 'drum & bass', 'hard groove': 'hardgroove', hardbounce: 'hard bounce', hardtechno: 'hard techno' };
 
 export function genresList(e, max = 6) {
   let txt = ' ' + norm([...(e.tags || []), e.name, e.description].join(' | ')).replace(/[^a-z0-9&|]+/g, ' ') + ' ';
   for (const [a, b] of Object.entries(ALIAS)) txt = txt.split(` ${norm(a).replace(/[^a-z0-9&]+/g, ' ')} `).join(` ${norm(b)} `);
-  const out = [];
+  // 08/12/2026 (panel tour 7 : « DJ RÉVOLTEK » étiqueté Trance alors que ses étiquettes disent d'abord techno, Coachellito
+  // « Melodic Techno » alors que la source dit « afro house », « Zona de Perreo » étiquetée Shatta) : les styles sont rangés
+  // dans l'ordre où la source les donne (étiquettes d'abord, puis nom et texte), plus dans l'ordre de cette liste. Le
+  // texte trouvé est masqué à longueur égale pour garder les positions.
+  const trouves = [];
   for (const g of GENRES) {
     const k = ` ${norm(g)} `;
-    if (txt.includes(k)) {
-      txt = txt.split(k).join(' | ');
-      if (!out.some((o) => norm(o).startsWith(norm(g)))) out.push(g); // « Afro » inutile si « Afrobeat »
+    const i = txt.indexOf(k);
+    if (i >= 0) {
+      txt = txt.split(k).join(` ${'|'.repeat(k.length - 2)} `);
+      if (!trouves.some((o) => norm(o.g).startsWith(norm(g)))) trouves.push({ g, i }); // « Afro » inutile si « Afrobeat »
     }
-    if (out.length >= max) break;
   }
-  return out;
+  // Les mots larges (« Club », « Électro », « Pop »…) passent après les styles précis (« Électro · Techno · Club » pour Brodinski).
+  const large = (g) => LARGES.has(g);
+  return trouves.sort((a, b) => large(a.g) - large(b.g) || a.i - b.i).slice(0, max).map((x) => x.g);
 }
 
 // Techno UNDERGROUND (« Édition Tekno », demande du directeur 12/11/2026) : tekno, hard techno, hardtek, tribe, acid,

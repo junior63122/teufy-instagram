@@ -127,6 +127,8 @@ export function nettoyerTexte(t) {
     .replace(/(\p{Ll})(['’])S\b/gu, '$1$2s')
     // Pas d'emoji (règle du directeur) : « Opening at 11pm ❌ => Entrée 30€ » → « Opening at 11pm. Entrée 30€ ».
     .replace(/\s*(?:[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]\uFE0F?\s*)+(?:=>|->|→)?\s*/gu, '. ').replace(/\s*(?:=>|→)\s*/g, ' : ')
+    // Tour 7 : émoticône collée au titre (« Soirée après-ski:) ») retirée.
+    .replace(/\s*[:;]-?[)(](?=\s|$)/g, '')
     .replace(/!{2,}/g, '.').replace(/\s+([.,])/g, '$1').replace(/([.!?])(?:\s*\.)+/g, '$1').replace(/^[.\s]+/, '')
     .replace(/\s{2,}/g, ' ').trim();
 }
@@ -243,7 +245,7 @@ export function prixSurPlace(e) {
 /** « Gratuit » qui n'en est pas un (tour 5, IPN New Year's Eve : prix 0 donné par la recherche web, bouton « Billets » et texte
  *  « Les billets sont requis, même si le prix exact n'est pas indiqué ») : le prix devient inconnu, jamais « Gratuit » ; la phrase
  *  creuse sur le prix non indiqué part. Un texte qui dit gratuit / entrée libre garde le 0. */
-const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu)\w*/i;
+const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu)\w*|aucun (?:tarif|prix) (?:n['’]est )?(?:encore )?(?:publi|annonc|communiqu|indiqu)\w*/i; // tour 7 : « Aucun tarif publié »
 export function gratuitContredit(e) {
   if (e.price !== 0) return e;
   const t = `${e.description || ''} ${e.accroche || ''}`;
@@ -256,7 +258,7 @@ export function gratuitContredit(e) {
 /** Rubriques France et Occitanie (src/run.mjs), qui ne passent pas par nettoyerSoirees : mêmes contrôles des textes et des prix. */
 export function verifierFiche(e) {
   const x = { ...e, name: sansSuperlatif(nettoyerTexte(e.name)), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
-  return texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(x))));
+  return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(x))))));
 }
 
 /** Rubriques France et Occitanie (tour 5 : 7 fiches d'un même club d'Aix tirées de sa page lieu Shotgun, textes inventés
@@ -351,6 +353,81 @@ export function prixDeGroupe(e) {
   return { ...e, price: null, prix_groupe: { personnes: +m[1], prix: e.price } };
 }
 
+// --- Heure de fin et âge écrits dans le texte (08/12/2026, panel tour 7, P1) --------------------------------------------------
+// 20 fiches sur 81 affichaient « Non précisé par l'organisateur : heure de fin » alors que leur texte la donne (Kosma « jusqu'à
+// 11 h du matin », Char Bell « de 21h à 02h ») ; une fiche disait « âge minimum non précisé » et « interdite aux mineurs ».
+// Seulement quand le texte l'écrit sans ambiguïté : une seule heure de fin trouvée (sinon rien), jamais une heure d'entrée
+// (« gratuit jusqu'à minuit »), ni l'horaire d'ouverture du lieu (« l'établissement est ouvert jusqu'à 5 h »), ni « le petit
+// matin » ; « de X à Y » seulement si X est l'heure de début de la fiche. La fin va dans `end` (le site et le JSON-LD endDate).
+const HEURE = '(minuit|midi|\\d{1,2}\\s*(?:h|:)\\s*(?:\\d{2})?)(?!\\s*(?:€|euros?|ans\\b|%|personnes))';
+const minutesDe = (x) => { const s = String(x).trim(); if (s === 'minuit') return 0; if (s === 'midi') return 720; const m = s.match(/^(\d{1,2})\s*(?:h|:)\s*(\d{2})?$/); if (!m || +m[1] > 24 || +(m[2] || 0) > 59) return null; return (+m[1] % 24) * 60 + +(m[2] || 0); };
+const PAS_LA_FIN = /gratuit|entree|tarif|prevente|happy|offert|reduc|€|prix|ouvert|etablissement|cuisine|restaurant|vestiaire|billet|reservation|inscription|navette|parking|consigne|early/;
+// Les mots juste avant, dans la même phrase seulement (« … billet d'entrée. Soirée interdite aux mineurs, de 20h à 2h »).
+const memePhrase = (txt, i, n) => txt.slice(Math.max(0, i - n), i).split(/[.!?;|]/).pop();
+export function finDuTexte(e) {
+  if (e.heure_inconnue === true || !Date.parse(e.start)) return null;
+  const txt = sansAccent(`${e.description || ''} ${e.accroche || ''}`).replace(/[  ]/g, ' ').replace(/[‑–]/g, '-').replace(/’/g, "'");
+  const debut = minutesParis(Date.parse(e.start)), fins = new Set();
+  // « de 21h à 02h », « de 22h00 jusqu'à 07h00 », « de minuit à 5h », « 6h-11h »
+  for (const m of txt.matchAll(new RegExp(`(?:\\bde\\s+|\\b)${HEURE}\\s*(?:a|-|jusqu'(?:a|au))\\s*${HEURE}`, 'g'))) {
+    const a = minutesDe(m[1]), b = minutesDe(m[2]); if (a == null || b == null) continue;
+    if (Math.min(Math.abs(a - debut), 1440 - Math.abs(a - debut)) > 60) continue; // pas la plage de la soirée (after d'une autre nuit, apéro…)
+    if (PAS_LA_FIN.test(memePhrase(txt, m.index, 40))) continue;
+    fins.add(b);
+  }
+  // « jusqu'à 5 h (du matin) », « se termine à minuit », « fin à 3h », « dure jusqu'à 2 h 30 »
+  for (const m of txt.matchAll(new RegExp(`(?:jusqu'(?:a|au)|se termine (?:a|vers)?|termine a|fin (?:prevue )?a)\\s*${HEURE}(?:\\s*(\\d{2})\\b)?`, 'g'))) {
+    if (/vers\s*$/.test(m[0].slice(0, m[0].search(/\d|minuit|midi/)))) continue; // « vers 2 h » : approximatif
+    const avant = memePhrase(txt, m.index, 45);
+    if (PAS_LA_FIN.test(avant) || /\bde\s+\S+\s*$/.test(avant)) continue; // « de X jusqu'à Y » : vu plus haut
+    let b = minutesDe(m[1]); if (b == null) continue;
+    if (m[2] && !/\d{2}\s*$/.test(m[1])) b += +m[2]; // « 2 h 30 »
+    fins.add(b);
+  }
+  if (fins.size !== 1) return null; // aucune heure, ou plusieurs (programme sur plusieurs jours) : rien
+  const fin = [...fins][0], duree = (fin - debut + 1440) % 1440;
+  if (!duree || duree > 14 * 60) return null;
+  return new Date(Date.parse(e.start) - (Date.parse(e.start) % 60000) + duree * 60000).toISOString();
+}
+const MINEURS = /interdit\w* aux mineurs|reserve\w* aux (?:majeurs|plus de 18)|(?:^|[\s,(])(?:18 ?\+|\+ ?18)(?:\s*ans)?(?=[\s,.)]|$)|18 ans (?:et plus|minimum|revolus|requis)|(?:age|ages?) minimum (?:requis )?(?:de |: ?)?18 ans|a partir de 18 ans|des 18 ans|majeurs uniquement/;
+/** Âge minimum écrit dans le texte de la soirée (« interdite aux mineurs », « 18+ ») ; '' sinon. */
+export function ageDuTexte(e) {
+  const t = sansAccent(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`).replace(/[  ]/g, ' ');
+  const m = t.match(/interdit\w* aux moins de (\d{2}) ans/);
+  if (m && +m[1] >= 16 && +m[1] <= 25) return `${m[1]} ans`;
+  return MINEURS.test(t) ? '18 ans' : '';
+}
+export function finEtAgeDuTexte(e) {
+  let x = e;
+  if (!(e.end && Date.parse(e.end) > Date.parse(e.start))) { const f = finDuTexte(e); if (f) x = { ...x, end: f, _fin_du_texte: true }; }
+  if (!e.age_min) { const a = ageDuTexte(e); if (a) x = { ...x, age_min: a }; }
+  return x;
+}
+
+// --- Accroches et phrases en anglais sur les fiches françaises (08/12/2026, panel tour 7) ------------------------------------
+// « No-stop DJ night techno/house, 24h à L'Antre », « Experience the best of Nice nightlife… » (Riviera Bar Crawl), « A Christmas
+// night in person for students and beginners » (The Glow) : la phrase anglaise est retirée, jamais traduite ni réécrite ici (la
+// fiche garde ses autres phrases, ou n'a pas d'accroche).
+const MOTS_EN = new Set(['the', 'and', 'with', 'of', 'for', 'your', 'you', 'our', 'we', 'best', 'enjoy', 'meet', 'people', 'experience', 'presents', 'night', 'no', 'stop', 'in', 'at', 'to', 'a', 'an', 'is', 'are', 'will', 'join', 'get', 'come', 'create', 'memories', 'now', 'this', 'that', 'from', 'by', 'all', 'worldwide', 'exclusive', 'deals', 'person', 'students', 'beginners', 'beginner', 'tickets', 'free', 'drinks', 'until', 'doors', 'open', 'only', 'more', 'new', 'year', 'eve', 'its', "it's", 'be', 'have', 'has', 'dance', 'music', 'live', 'friends']);
+const MOTS_FR = new Set(['le', 'la', 'les', 'des', 'du', 'de', 'd', 'l', 'a', 'au', 'aux', 'et', 'pour', 'avec', 'une', 'un', 'en', 'sur', 'dans', 'soiree', 'nuit', 'est', 'son', 'sa', 'ses', 'te', 'ton', 'ta', 'tes', 'qui', 'que', 'par', 'chez', 'jusqu', 'dès', 'des', 'nouvel', 'an', 'fete', 'sous', 'entre', 'puis', 'plus', 'ou', 'ce', 'cette', 'il', 'elle', 'on', 'nous', 'vous']);
+export function phraseAnglaise(p) {
+  const brut = String(p || ''), mots = sansAccent(brut).replace(/[‐-―]/g, '-').split(/[^a-z']+/).filter(Boolean);
+  // « à » (accentué) est français, « a » sans accent est l'article anglais.
+  const accA = (brut.match(/(?:^|\s)[àÀ](?=\s)/g) || []).length;
+  const fr = mots.filter((w) => MOTS_FR.has(w) && w !== 'a').length + accA;
+  const en = mots.filter((w) => MOTS_EN.has(w)).length - accA;
+  return en >= 2 && en > fr && en >= Math.ceil(mots.length / 4);
+}
+export function sansAnglais(e) {
+  const garder = (s) => (s == null ? s : phrasesDe(s).filter((p) => !phraseAnglaise(p)).join(' '));
+  const d = garder(e.description), a = garder(e.accroche);
+  if (d === e.description && a === e.accroche) return e;
+  const x = { ...e, _anglais_retire: true };
+  if (e.description != null) x.description = d;
+  if (e.accroche != null) x.accroche = a;
+  return x;
+}
+
 export function nettoyerSoirees(events, { log = () => {} } = {}) {
   let n = 0;
   const corriges = corrigerVilles(events.map((e) => ({ ...e, ...(/shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`) ? { _cite_shotgun: true } : {}), name: sansSuperlatif(nettoyerTexte(e.name)), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
@@ -368,7 +445,8 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const { soirees: filtrees, ecartees } = filtrerAgenda(fusion0);
   // 08/12/2026 (panel tour 4) : prix de la source contredit par le texte, puis phrases qui contredisent la fiche (jour, heure, prix).
   // Tour 5 : prix « sur place » plus bas, « gratuit » contredit ; puis affiches de programme et billetterie citée (liste entière).
-  const fusion = billetterieCitee(affichesNonSpecifiques(filtrees.map((e) => texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(e)))))), events);
+  // Tour 7 : phrases en anglais retirées, heure de fin et âge lus dans le texte quand il les écrit sans ambiguïté.
+  const fusion = billetterieCitee(affichesNonSpecifiques(filtrees.map((e) => finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(e)))))))), events);
   for (const e of fusion) if (e._affiche_retiree) log(`  Contrôle : affiche de « ${e.name} » mise de côté (${e._affiche_retiree}).`);
   for (const e of fusion) if (e._prix_contredit) log(`  Contrôle : prix de « ${e.name} » retiré (${e._prix_contredit.source} € contredit par le texte : ${e._prix_contredit.texte.join(', ')} €).`);
   for (const e of fusion) if (e._texte_contredit) log(`  Contrôle : phrase(s) de « ${e.name} » retirée(s) (${e._texte_contredit.join(' ; ')}).`);
