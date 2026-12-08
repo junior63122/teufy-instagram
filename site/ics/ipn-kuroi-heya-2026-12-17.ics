@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ipn-kuroi-heya-2026-12-17@teufy
+DTSTAMP:20261208T042631Z
+DTSTART:20261217T230000Z
+DTEND:20261218T040000Z
+SUMMARY:Ipn | Kuroi Heya
+LOCATION:23 Cours Sextius\, 13100 Aix-en-Provence\, Aix-en-Provence
+DESCRIPTION:Entrez dans la « chambre noire » de Kuroi Heya\, techno i
+ ndustrielle sombre et immersive.\nBillets : https://shotgun.live/en/venues
+ /ipnaix\nVia Teufy @teufy_official
+URL:https://shotgun.live/en/venues/ipnaix
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Ipn | Kuroi Heya
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Ipn | Kuroi Heya
+END:VALARM
+END:VEVENT
+END:VCALENDAR

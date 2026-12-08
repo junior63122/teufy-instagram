@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ritual-unfiltered-2026-12-18@teufy
+DTSTAMP:20261208T042631Z
+DTSTART:20261218T230000Z
+DTEND:20261219T040000Z
+SUMMARY:Ritual – Unfiltered
+LOCATION:23 Cours Sextius\, 13100 Aix-en-Provence\, Aix-en-Provence
+DESCRIPTION:Troisième round de Ritual\, des sons « unfiltered » qui 
+ poussent les limites.\nBillets : https://shotgun.live/en/venues/ipnaix\nVi
+ a Teufy @teufy_official
+URL:https://shotgun.live/en/venues/ipnaix
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Ritual – Unfiltered
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Ritual – Unfiltered
+END:VALARM
+END:VEVENT
+END:VCALENDAR

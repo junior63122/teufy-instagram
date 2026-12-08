@@ -1,6 +1,260 @@
 {
-  "maj": "2026-12-04T07:11:37.453Z",
+  "maj": "2026-12-08T04:15:41.639Z",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Campus Sextius – Student Party",
+      "start": "2026-12-02T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 6,
+      "tags": [
+        "Electro-pop",
+        "House",
+        "Student-party"
+      ],
+      "description": "Le club IPN propose une soirée étudiante « Campus Sextius » le 3 décembre. Au programme : DJ résident + invités, une playlist electro‑pop et house décontractée pour danser jusqu’à 5 h du matin. L’entrée est à 6 €, tarif étudiant, et le lieu est facilement accessible au cœur d’Aix‑en‑Provence. Dress‑code casual, ambiance conviviale et prix abordable pour les 18‑30 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Soirée étudiante décontractée avec DJ résident et hits du moment, idéale pour se défouler entre amis.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ipn | Tino",
+      "start": "2026-12-03T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Techno",
+        "Dark-Techno",
+        "Acid",
+        "Minimal"
+      ],
+      "description": "Le collectif Tino anime une soirée techno‑deep le 4 décembre au club IPN. DJ Tino et ses invités, dont Mokic, livrent un line‑up sombre et filtré, parfait pour les amateurs de techno et dark‑techno. L’entrée coûte 8 € et la porte ouvre à minuit pour une session jusqu’à 5 h. Ambiance industrielle, son puissant et atmosphère immersive pour les noctambules de 18‑30 ans.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Plonge dans les sons sombres de Tino, une nuit techno‑deep qui ne laisse pas de place à la banalité.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/venues/ipnaix",
+          "prix": 8
+        }
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Urban Nation | Hip Hop Music - Stann 09.12",
+      "start": "2026-12-09T21:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 6,
+      "tags": [
+        "Hip‑Hop",
+        "Rap",
+        "Hip-Hop",
+        "R&B"
+      ],
+      "description": "Le collectif Stann anime la soirée Urban Nation le 9 décembre au club IPN. DJ + MC, invités locaux, programme centré sur le rap français et le R&B. L’entrée coûte 10 €, la porte ouvre à minuit et la fête se prolonge jusqu’à 5 h. Ambiance urbaine, son puissant, dress‑code libre, parfait pour les jeunes fans de hip‑hop.",
+      "public_cible": 0.88,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.65,
+      "accroche": "Hip‑hop avec le rappeur Stann, énergie jeune garantie.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/venues/ipnaix",
+          "prix": 6
+        }
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Urban Nation | Hip Hop Music - Dayvin 16.12",
+      "start": "2026-12-16T22:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 6,
+      "tags": [
+        "Hip‑Hop",
+        "Rap",
+        "Hip-Hop"
+      ],
+      "description": "Le 16 décembre, Urban Nation revient avec le collectif Dayvin, focalisé sur le rap underground. DJ Dayvin et des invités locaux offrent une programmation brute et authentique. Entrée à 10 €, porte ouverte à 00 h, soirée jusqu’à 5 h. Ambiance underground, son lourd, idéal pour les amateurs de rap entre 18‑30 ans.",
+      "public_cible": 0.86,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Rap conscient avec Dayvin, vibe urbaine assurée.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/venues/ipnaix",
+          "prix": 6
+        }
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ipn | Kuroi Heya",
+      "start": "2026-12-17T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 9,
+      "tags": [
+        "Techno",
+        "Industrial",
+        "Dark-Techno"
+      ],
+      "description": "Le 18 décembre, le club IPN accueille Kuroi Heya, soirée techno/industrial avec décor sombre. DJ Kuroi Heya et les résidents offrent des sons lourds et hypnotiques. L’entrée est à 9 €, porte ouverte à minuit, jusqu’à 5 h. Ambiance sombre, lumière tamisée, parfait pour les fans de techno industrielle.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.55,
+      "accroche": "Entrez dans la « chambre noire » de Kuroi Heya, techno industrielle sombre et immersive.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/venues/ipnaix",
+          "prix": 9
+        }
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ritual – Unfiltered",
+      "start": "2026-12-04T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 7,
+      "tags": [
+        "Deep-House",
+        "Electro-experimental"
+      ],
+      "description": "Le 5 décembre, la série Ritual lance une soirée « Unfiltered » au club IPN. DJ Ritual et résidents, dont Mokic, livrent un mix deep‑house et électro‑expérimental. Entrée à 7 €, porte ouverte à 00 h, jusqu’à 5 h. Ambiance underground, son riche et varié, idéal pour les 18‑30 ans qui aiment découvrir de nouveaux sons.",
+      "public_cible": 0.88,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Ritual te propose une nuit d’électro‑expérimental sans filtres, pour danser jusqu’à l’aube.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ritual – Unfiltered",
+      "start": "2026-12-11T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 7,
+      "tags": [
+        "Deep-House",
+        "Tech-House"
+      ],
+      "description": "Le 12 décembre, Ritual revient avec une programmation renouvelée. DJ Ritual 2 et invités offrent du deep‑house et tech‑house. Entrée à 7 €, porte ouverte à minuit, jusqu’à 5 h. Ambiance club, son percutant, parfait pour les noctambules à la recherche de nouvelles vibes.",
+      "public_cible": 0.88,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Deuxième édition de Ritual, du tech‑house qui fait vibrer la piste.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ritual – Unfiltered",
+      "start": "2026-12-18T23:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix-en-Provence",
+      "city": "Aix-en-Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 7,
+      "tags": [
+        "Electro",
+        "House",
+        "Minimal"
+      ],
+      "description": "Le 19 décembre, la troisième édition de Ritual propose un mix d’électro‑house et minimal. DJ Ritual 3 et résidents livrent une sélection pointue. Entrée à 7 €, porte ouverte à 00 h, jusqu’à 5 h. Ambiance énergique, son varié, idéal pour les fans de découvertes électroniques.",
+      "public_cible": 0.88,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.5,
+      "accroche": "Troisième round de Ritual, des sons « unfiltered » qui poussent les limites.",
+      "instagram": []
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Campus Sextius | Student Party 10.12",
+      "start": "2026-12-10T20:00:00.000Z",
+      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
+      "city": "Aix‑en‑Provence",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/ipnaix",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Pop",
+        "Electro",
+        "Hits",
+        "Electro-pop",
+        "House",
+        "Student-party"
+      ],
+      "description": "Le 10 décembre, Campus Sextius organise une grande soirée étudiante mêlant pop, électro et hits du moment. DJ Campus et des acts locaux assurent une ambiance festive. Entrée 5 € (tarif étudiant). Ouverture à 21 h, fermeture à 3 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, parfait pour les étudiants de 18‑30 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.94,
+      "verifie": true,
+      "buzz": 0.7,
+      "accroche": "Grande soirée étudiante pop‑dance pour bien commencer le week‑end.",
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/en/venues/ipnaix",
+          "prix": 5
+        }
+      ]
+    },
     {
       "source": "web",
       "source_site": "Shotgun",
@@ -16,7 +270,9 @@
         "Hip‑Hop",
         "RnB",
         "Rap",
-        "Trap"
+        "Trap",
+        "Hip-Hop",
+        "R&B"
       ],
       "description": "Le 31 décembre, IPN te propose une nuit de sept heures non‑stop entre Hip‑Hop, RnB, rap et trap. Le tout dans le cadre intimiste du 23 Cours Sextius à Aix‑en‑Provence. L'ambiance club urbaine promet un dancefloor chargé d’énergie, idéal pour accueillir la nouvelle année entre amis. Les billets sont requis, même si le prix exact n’est pas indiqué, alors réserve vite. Dress code libre, ambiance 18‑30 ans, et l’entrée se fait dès 23 h pour une soirée qui s’étire jusqu’au petit matin.",
       "public_cible": 0.9,
@@ -36,237 +292,6 @@
         "Shotgun",
         "shotgun.live"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ipn | Mokic | 04.12",
-      "start": "2026-12-03T23:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Electro‑pop",
-        "RnB"
-      ],
-      "description": "Le collectif Ipn organise la soirée Mokic le 4 décembre, réservée aux étudiants du campus. Au programme : DJ Mokic et des guest‑sets électro‑pop et RnB pour une ambiance conviviale. Entrée 5 € sur présentation d’une carte étudiante. Lieu : 23 Cours Sextius, Aix‑en‑Provence, de minuit à 4 h. Dress‑code décontracté, idéal pour les 18‑30 ans qui cherchent une soirée détendue.",
-      "public_cible": 0.85,
-      "confiance": 0.94,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Soirée étudiante électro‑pop et RnB pour bien démarrer décembre.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ipn | Ritual | Unfiltered 05.12",
-      "start": "2026-12-04T23:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 7,
-      "tags": [
-        "Techno",
-        "House"
-      ],
-      "description": "Le 5 décembre, Ipn propose Ritual | Unfiltered, une soirée underground centrée techno et house. Le line‑up comprend des DJs locaux en sets de 2‑3 heures, ambiance sombre et minimaliste. Entrée 7 €, porte à 0 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence, jusqu’à 4 h du matin. Parfait pour les amateurs de sons profonds et les noctambules de 18‑30 ans.",
-      "public_cible": 0.8,
-      "confiance": 0.93,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Underground techno/house avec un line‑up « Unfiltered ».",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ipn X Whynot? : Techno IV",
-      "start": "2026-12-05T00:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 8,
-      "tags": [
-        "Techno"
-      ],
-      "description": "Ipn X Whynot? : Techno IV, la quatrième édition de la série Whynot?, met en avant des producteurs français. DJ Whynot? et le guest Mika assurent une nuit industrielle de techno pure. Entrée 8 €, ouverture à 1 h, fermeture à 5 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Une soirée incontournable pour les fans de techno entre 18‑30 ans.",
-      "public_cible": 0.85,
-      "confiance": 0.94,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "4ᵉ édition de la série techno française Whynot?.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Urban Nation | Hip Hop Music - Stann 09.12",
-      "start": "2026-12-09T21:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 6,
-      "tags": [
-        "Hip‑Hop",
-        "Rap"
-      ],
-      "description": "Le 9 décembre, Urban Nation propose une soirée Hip‑Hop avec Stann en tête d’affiche, accompagnée d’un DJ set. Ambiance rap français, énergie jeune. Entrée 6 €, porte à 22 h, fermeture à 2 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, idéal pour les 18‑30 ans qui veulent bouger sur du rap frais.",
-      "public_cible": 0.88,
-      "confiance": 0.94,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "Hip‑hop avec le rappeur Stann, énergie jeune garantie.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Campus Sextius | Student Party 10.12",
-      "start": "2026-12-10T20:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Pop",
-        "Electro",
-        "Hits"
-      ],
-      "description": "Le 10 décembre, Campus Sextius organise une grande soirée étudiante mêlant pop, électro et hits du moment. DJ Campus et des acts locaux assurent une ambiance festive. Entrée 5 € (tarif étudiant). Ouverture à 21 h, fermeture à 3 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, parfait pour les étudiants de 18‑30 ans.",
-      "public_cible": 0.9,
-      "confiance": 0.94,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Grande soirée étudiante pop‑dance pour bien commencer le week‑end.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Urban Nation | Hip Hop Music - Dayvin 16.12",
-      "start": "2026-12-16T22:00:00.000Z",
-      "venue": "23 Cours Sextius, 13100 Aix‑en‑Provence",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/ipnaix",
-      "image": "",
-      "price": 6,
-      "tags": [
-        "Hip‑Hop",
-        "Rap"
-      ],
-      "description": "Le 16 décembre, Urban Nation revient avec Dayvin en tête d’affiche, accompagné de MCs locaux. Ambiance rap conscient et hip‑hop. Entrée 6 €, porte à 23 h, fermeture à 4 h. Lieu : 23 Cours Sextius, Aix‑en‑Provence. Dress‑code libre, attire les fans de rap entre 18‑30 ans.",
-      "public_cible": 0.86,
-      "confiance": 0.94,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Rap conscient avec Dayvin, vibe urbaine assurée.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Resident Advisor – LET VINK – Loick Akner (3 dec)",
-      "start": "2026-12-03T20:00:00.000Z",
-      "venue": "Le Chapiteau – Marseille",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/southeast",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Techno",
-        "Deep House"
-      ],
-      "description": "Le 3 décembre, le Chapiteau à Marseille accueille LET VINK et Loick Akner pour une soirée techno/deep house. L’événement attire les jeunes de la région, dont beaucoup d’Aix‑en‑Provence (30 min en train). Entrée 10 €, porte à 21 h, fermeture à 2 h. Dress‑code libre, idéal pour les 18‑30 ans qui veulent une nuit électro hors‑Aix.",
-      "public_cible": 0.9,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Super‑club‑night techno/deep house à Marseille, très suivie par les aix‑ois.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Resident Advisor – GHETTO BIRD (4 dec)",
-      "start": "2026-12-04T21:00:00.000Z",
-      "venue": "La Passagère – Péniche, Marseille",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/southeast",
-      "image": "",
-      "price": 9,
-      "tags": [
-        "Trap",
-        "Hip‑Hop",
-        "Afro‑beat"
-      ],
-      "description": "Le 4 décembre, La Passagère à Marseille propose la nuit Ghetto Bird, avec un line‑up trap et hip‑hop (Jo Kovaa, Salem). Ambiance afro‑beat et énergie urbaine. Entrée 9 €, porte à 22 h, fermeture à 3 h. Accessible en train depuis Aix‑en‑Provence, très prisée par les 18‑30 ans.",
-      "public_cible": 0.85,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Night Ghetto Bird : trap, hip‑hop et afro‑beat sur une péniche marseillaise.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Resident Advisor – IXELL (4 dec)",
-      "start": "2026-12-04T22:00:00.000Z",
-      "venue": "Club Silk – Marseille",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/southeast",
-      "image": "",
-      "price": 12,
-      "tags": [
-        "Electro",
-        "Synth‑pop"
-      ],
-      "description": "Le 4 décembre, le Club Silk à Marseille accueille IXELL, une soirée electro‑deep et synth‑pop avec TOÉ et Wild Aspect. Entrée 12 €, porte à 23 h, fermeture à 4 h. Accessible depuis Aix‑en‑Provence, attire les amateurs de sons synthétiques et électro.",
-      "public_cible": 0.8,
-      "confiance": 0.92,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "IXELL : soirée electro‑deep avec TOÉ et Wild Aspect.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Resident Advisor – LODEVA IN DUB #4 (TBA)",
-      "start": "2026-12-05T21:00:00.000Z",
-      "venue": "Lodève – Lieu indéterminé",
-      "city": "Aix‑en‑Provence",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/southeast",
-      "image": "",
-      "price": 8,
-      "tags": [
-        "Dub",
-        "Afro‑beat"
-      ],
-      "description": "Le 5 décembre, Lodève propose LODEVA IN DUB #4, une soirée dub‑reggae et afro‑beat. Les artistes restent à confirmer. Entrée 8 €, porte à 22 h, fermeture à 2 h. Lieu proche d’Aix‑en‑Provence, attire les amateurs de sons chill et world music.",
-      "public_cible": 0.75,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.5,
-      "accroche": "Soirée dub‑reggae et afro‑beat à Lodève, à confirmer.",
-      "instagram": []
     },
     {
       "source": "web",
@@ -319,39 +344,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "1KR Invite Area Øne",
-      "start": "2026-12-05T21:00:00.000Z",
-      "venue": "Studio Saglio",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://shotgun.live/events/1-kr-invite-area-one",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto/production/artworks/1000031884_eeeleg.jpg",
-      "price": 9.99,
-      "tags": [
-        "Hard Bounce",
-        "Acid Techno",
-        "Hard Techno",
-        "Industrial",
-        "Psytrance"
-      ],
-      "description": "Le collectif 1KR investit le Studio Saglio pour une nuit centree sur le hard bounce et l'acid techno. En tete de liste figure le producteur neerlandais Area One, entoure d'une suite de b2b locaux survoltes. Rendez-vous des 22h pour taper du pied au milieu des basses lourdes. Les preventes de lancement sont proposees des 9,99 euros.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "Le producteur neerlandais Area One invite a Strasbourg par le crew 1KR.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/1-kr-invite-area-one",
-          "prix": 9.99
-        }
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "Dakeez - Première Tournée Solo",
       "start": "2026-12-12T19:00:00.000Z",
       "venue": "L'Étage",
@@ -371,126 +363,6 @@
       "verifie": true,
       "buzz": 0.85,
       "accroche": "Le phenomene R&B et quadruple champion de hip-hop Dakeez en concert a Rennes.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "6MIC",
-      "name": "La P'tite Fumée",
-      "start": "2026-12-04T17:30:00.000Z",
-      "venue": "6MIC",
-      "city": "Aix-en-Provence",
-      "address": "",
-      "url": "https://billetterie.6mic-aix.fr/evenement/04-12-2026-20-30-la-ptite-fumee",
-      "image": "",
-      "price": 24,
-      "tags": [
-        "Psytrance",
-        "World Electro",
-        "Tribal"
-      ],
-      "description": "Piliers de la natural trance, les musiciens de La P'tite Fumée débarquent au 6MIC avec leur scénographie immersive et leur énergie de festival. Le groupe fusionne instruments traditionnels comme le didgeridoo avec des beats psytrance effrénés pour un live ultra physique. Bar et restauration ouverts dès 18h30 avant le live à 20h30. Tarif accessible dès 24 euros pour les étudiants.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Trance tribale survoltée et didgeridoo au 6MIC avec La P'tite Fumée.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Mézigue All Night Long",
-      "start": "2026-12-05T22:59:00.000Z",
-      "venue": "Le Trabendo",
-      "city": "Paris",
-      "address": "",
-      "url": "https://shotgun.live/events/mezigue-all-night-long",
-      "image": "https://assets.shotgun.live/image/upload/v1793184640/production/artworks/1920X1080_ywola8.jpg",
-      "price": 15.3,
-      "tags": [
-        "French Touch",
-        "Acid House",
-        "Electro"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.85,
-      "accroche": "Mézigue prend les commandes du Trabendo toute la nuit jusqu'à 6h.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Encore x Winson [All Night Long]",
-      "start": "2026-12-04T22:00:00.000Z",
-      "venue": "Le Petit Salon",
-      "city": "Lyon",
-      "address": "",
-      "url": "https://ra.co/clubs/88921",
-      "image": "https://www.lpslyon.fr/wp-content/uploads/2026/10/shotgun-cover-1316-1794189605.webp",
-      "price": 17,
-      "tags": [
-        "Hard Groove",
-        "Fast Techno",
-        "Industrial Techno"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.8,
-      "accroche": "Winson en all night long pour faire trembler Le Petit Salon au rythme du hard groove.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Monafro À Marseille",
-      "start": "2026-12-05T20:00:00.000Z",
-      "venue": "O'Warm",
-      "city": "Marseille",
-      "address": "",
-      "url": "https://shotgun.live/events/monafro-a-marseille",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/5ED5AD90-AD60-4044-9BBD-7B4C759DF157_ufbsa0.png",
-      "price": 7.99,
-      "tags": [
-        "Afrobeats",
-        "Amapiano",
-        "Afro House"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "Vibrations afrobeats, amapiano et afro house chez O'Warm jusqu'à 2h.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Zapravka à Bordeaux",
-      "start": "2026-12-04T22:30:00.000Z",
-      "venue": "Hangar DS",
-      "city": "Bordeaux",
-      "address": "",
-      "url": "https://shotgun.live/events/zapravka-a-bordeaux",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Hard Techno",
-        "Rave",
-        "Industrial Techno"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Ambiance rave industrielle sans concession au Hangar DS avec le crew Zapravka.",
       "instagram": []
     },
     {
@@ -515,128 +387,6 @@
       "verifie": true,
       "buzz": 0.9,
       "accroche": "Disiz en grand format au Zénith de Lille pour clore sa tournée des Zéniths.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "2Much Nantes : Panteros666, Dj Schnake, Kichta",
-      "start": "2026-12-04T22:59:00.000Z",
-      "venue": "Warehouse Nantes",
-      "city": "Nantes",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/nantes",
-      "image": "https://imgproxy.ra.co/_/quality:50/aHR0cHM6Ly9pbWFnZXMucmEuY28vYmZmMzA1ODZhOWM1Nzg0ZTkwODAzZjRhMGVlZWUzN2U2N2ZkMzZlOC5qcGc=",
-      "price": 16.99,
-      "tags": [
-        "Eurodance",
-        "Fast Techno",
-        "Neorave",
-        "Club"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Soirée 2Much déjantée avec Panteros666 pour faire vibrer le Warehouse.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Macadam • Binary Digit (live) ~ Multifun ~ Somoine B2B Choreophila",
-      "start": "2026-12-04T22:59:00.000Z",
-      "venue": "Macadam",
-      "city": "Nantes",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/macadam-binary-digit-live-multifun-somoine-b-2-b",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/dev/artworks/BINARY_DIGIT-04_12-COVER-FB_lmuhc6.png",
-      "price": 15,
-      "tags": [
-        "Electro",
-        "Acid",
-        "Braindance"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.65,
-      "accroche": "Live acid et braindance avec Binary Digit dans le clubbing sombre du Macadam.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "Gloria • Bambi B2B Akira ~ Youl B2B Mimuza ~ CaubX B2B Diafan",
-      "start": "2026-12-06T15:00:00.000Z",
-      "venue": "Macadam",
-      "city": "Nantes",
-      "address": "",
-      "url": "https://fr.ra.co/events/fr/nantes",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto/dev/artworks/GLORIA-08_11-COVER-FB-V1_lpbjej.png",
-      "price": 10,
-      "tags": [
-        "House",
-        "Groove",
-        "Leftfield House",
-        "Électro"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "verifie": true,
-      "buzz": 0.6,
-      "accroche": "Format dominical de 16h à minuit au Macadam avec une série de b2b exclusifs.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Sound Of Karmen [Danilo Plessow (MCDE), Orele, Phil]",
-      "start": "2026-12-04T22:00:00.000Z",
-      "venue": "Karmen Camina",
-      "city": "Strasbourg",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/sound-of-karmen-danilo-plessow-mcde-orele-phil",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto/production/artworks/ban-DANILO_wxwmhu.jpg",
-      "price": 13,
-      "tags": [
-        "House",
-        "Deep House",
-        "Soulful Électro"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Danilo Plessow alias MCDE distille ses sélections deep house et soul au Camina.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Scourge Présente : Zku All Night Long + Guests",
-      "start": "2026-12-04T22:00:00.000Z",
-      "venue": "Drak-Art",
-      "city": "Grenoble",
-      "address": "",
-      "url": "https://shotgun.live/events/scourge-presente-zku-all-night-long-guests",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto/production/artworks/IMG_1760_g639pz.jpg",
-      "price": 9.99,
-      "tags": [
-        "uptempo",
-        "hardcore",
-        "industrial techno"
-      ],
-      "description": "",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Zku en all night long pour une session hardcore et uptempo au Drak-Art.",
       "instagram": []
     }
   ]
