@@ -7,6 +7,58 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
+      "start": "2026-12-10T20:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
+      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5uwgKoYRP50Q7kNvwFDf3pw&_nc_oc=AdpIaRJEsEpFItktAiw7T4dKG_SDVkEvzWVRgd70edp8pSwrJUv_Yh6b9R6jFOfRBME&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BW7wud6BaN3SNeMIzJvHIw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVfYlVu38bJLTLlJAWLlIE3O8mDiTX3Ig82aswDh1e12A&oe=6B1CCE0C",
+      "price": 5,
+      "tags": [
+        "hard techno",
+        "rave",
+        "techno",
+        "hardtek",
+        "acid",
+        "Hard Techno",
+        "Psytrance Progressive",
+        "New Rave",
+        "Techno Berlinoise",
+        "Rave",
+        "Hard techno",
+        "hardgroove"
+      ],
+      "description": "Le Dieze Warehouse de Montpellier accueille la Hard Night le vendredi 11 décembre. Au line‑up : vido.fr, iamnoyse, Emoc Music et Tidjani Official, promettant des kicks percutants et des BPM survoltés. La soirée démarre à minuit et file jusqu'à 6 h du matin, idéale pour les fans de techno hardgroove et d’énergie rave. Les billets sont en vente sur Shotgun, alors prends vite ta place pour ne pas rater ce moment brut et intense.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Before de milieu de semaine avec un DJ local connu, prix abordable, post Instagram avec 3 likes.",
+      "accroche": "Hard techno et rave enflammées avec Je‑Dis‑Techno, le before qui met le feu dès 21 h !",
+      "instagram": [
+        "lantretechno",
+        "diezewarehouse",
+        "emoc_music"
+      ],
+      "offres": [
+        {
+          "plateforme": "lantretechno.com",
+          "url": "https://www.lantretechno.com/billetterie",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com/_boka_officiel_",
       "name": "BLACKOUT PARTY",
       "start": "2026-12-10T23:00:00.000Z",
@@ -175,56 +227,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
-      "start": "2026-12-10T20:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5uwgKoYRP50Q7kNvwFDf3pw&_nc_oc=AdpIaRJEsEpFItktAiw7T4dKG_SDVkEvzWVRgd70edp8pSwrJUv_Yh6b9R6jFOfRBME&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BW7wud6BaN3SNeMIzJvHIw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVfYlVu38bJLTLlJAWLlIE3O8mDiTX3Ig82aswDh1e12A&oe=6B1CCE0C",
-      "price": 5,
-      "tags": [
-        "hard techno",
-        "rave",
-        "techno",
-        "hardtek",
-        "acid",
-        "Hard Techno",
-        "Psytrance Progressive",
-        "New Rave",
-        "Techno Berlinoise",
-        "Rave",
-        "Hard techno"
-      ],
-      "description": "La Hard Night revient au Dieze Warehouse pour une édition explosive. En tête d’affiche, HANNIBASS, artiste underground, apporte une fusion de tekno, acid et hardtek. La soirée promet des kicks puissants, des basses percutantes et une énergie rave sans limites. Le set se déroule de 00h00 à 06h00, avec billetterie disponible sur Shotgun. Attendez une ambiance brute et intense qui vous fera vibrer jusqu’au petit matin.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Before de milieu de semaine avec un DJ local connu, prix abordable, post Instagram avec 3 likes.",
-      "accroche": "Hard techno et rave enflammées avec Je‑Dis‑Techno, le before qui met le feu dès 21 h !",
-      "instagram": [
-        "lantretechno",
-        "diezewarehouse"
-      ],
-      "offres": [
-        {
-          "plateforme": "lantretechno.com",
-          "url": "https://www.lantretechno.com/billetterie",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "via_veille": true,
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ]
     },
     {
       "source": "web",
@@ -5195,6 +5197,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-08T16:16:46.861Z",
+  "maj_instagram": "2026-12-08T17:16:34.650Z",
   "echec_web": "2026-12-08T14:17:29.415Z"
 }
