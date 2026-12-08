@@ -7,6 +7,159 @@ try { if (window.top !== window.self) window.top.location.replace(window.locatio
 try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); console.log('%cCette console est réservée aux développeurs. Si quelqu\'un t\'a demandé d\'y coller du code, c\'est une arnaque. Rien de ce qui est fait ici ne modifie teufyparty.com.', 'font-size:15px'); } catch { /* console indisponible */ }
 // filtres en feuille sur mobile, partage et animations. Les soirées sont déjà dans la page (bon pour Google) :
 // le script ne fait que trier, masquer et animer.
+// --- Décor de saison (08/12/2026) : fonctions pures, testées par tests/neige-hero.test.mjs -------------------------------
+const PERIODES_SAISON = [['nouvel-an', '12-27', '01-02'], ['noel', '12-01', '12-26'], ['halloween', '10-20', '11-01'], ['saint-valentin', '02-07', '02-15'], ['fete-musique', '06-14', '06-22'], ['hiver', '12-21', '03-10'], ['ete', '06-15', '08-31']];
+function saisonDu(mmjj, voulu) {
+  if (PERIODES_SAISON.some(([k]) => k === voulu)) return voulu;
+  const dans = (a, b) => (a <= b ? mmjj >= a && mmjj <= b : mmjj >= a || mmjj <= b);
+  return (PERIODES_SAISON.find(([, a, b]) => dans(a, b)) || [])[0] || null;
+}
+// Motif, couleur et nombre (ordinateur, téléphone) de chaque saison ; l'été n'a qu'une lumière chaude (style.css).
+const MOTIFS_SAISON = { noel: ['flocon', '#ffffff', 160, 100], hiver: ['flocon', '#eef4ff', 70, 44], 'nouvel-an': ['etoile', '#f6e27a', 50, 30], 'saint-valentin': ['coeur', '#ff5c8a', 26, 16], 'fete-musique': ['note', '#ffd6a8', 26, 16], halloween: ['chauve', '#ff7a00', 14, 9] };
+// Pages d'agenda seulement (accueil, villes, styles, week-end, Ce soir) : jamais une fiche soirée, un lieu ou une page d'info.
+function pageAgenda(doc) { return !!(doc.getElementById('agenda') || doc.getElementById('lieux-ouverts')); }
+// Distance d'un point au plus proche bloc de texte (0 dedans) : le décor s'efface en approchant d'un texte.
+function distanceTexte(x, y, rects) { let m = Infinity; for (const r of rects) { const dx = Math.max(r.l - x, 0, x - r.r), dy = Math.max(r.t - y, 0, y - r.b); m = Math.min(m, Math.hypot(dx, dy)); if (!m) return 0; } return m; }
+// Position d'un motif au temps t (secondes) : il tombe en se balançant, puis se pose au sol (neige) ou disparaît.
+// Tout est fini à DUREE_DECOR secondes au plus (WCAG 2.2.2 : pas de mouvement automatique de plus de 5 s).
+const DUREE_DECOR = 4.8;
+function etatFlocon(f, t) {
+  const u = Math.min(1, Math.max(0, (t - f.delai) / f.chute));
+  const e = 1 - (1 - u) * (1 - u) * 0.35 - 0.65 * (1 - u); // ralentit un peu en se posant
+  return { x: f.x + Math.sin(f.phase + u * f.tours) * f.ampl * (1 - u * 0.6), y: f.y0 + (f.sol - f.y0) * e, pose: u >= 1, angle: f.rot * u };
+}
+function creerFlocons(n, W, H, alea = Math.random) {
+  return Array.from({ length: n }, () => {
+    const delai = alea() * 1.4, chute = 2.2 + alea() * (DUREE_DECOR - 2.2 - delai);
+    const bas = 3 + alea() * 12;
+    return { x: alea() * W, y0: -20 + alea() * H * 0.55 - H * 0.15, bas, sol: H - bas, delai, chute, phase: alea() * 6.28, tours: 2 + alea() * 3, ampl: 6 + alea() * 16, r: 1.6 + alea() * alea() * 5.4, rot: (alea() - 0.5) * 4, a: 0.55 + alea() * 0.45 };
+  });
+}
+function decorSaison(hero, saison, reduit) {
+  const [motif, couleur, nOrdi, nTel] = MOTIFS_SAISON[saison];
+  const toile = document.createElement('canvas'); toile.className = 'decor-hero'; toile.setAttribute('aria-hidden', 'true');
+  (hero.querySelector('.hero-deco') || hero.firstElementChild)?.after(toile);
+  if (!toile.isConnected) hero.prepend(toile);
+  const ctx = toile.getContext && toile.getContext('2d'); if (!ctx) return;
+  let W = 0, H = 0, rects = [], flocons = [], debut = 0, images = 0;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const mesurer = () => {
+    const b = hero.getBoundingClientRect(); W = b.width; H = b.height;
+    if (toile.width !== Math.round(W * dpr) || toile.height !== Math.round(H * dpr)) { toile.width = Math.round(W * dpr); toile.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    // Tout ce qui porte du texte ou une image (titres, phrases, recherche, boutons, affiches), avec une marge.
+    rects = [...hero.querySelectorAll('h1,h2,h3,p,li,a,button,label,.recherche,.etiquette,.collage img,img:not(.hero-photo)')].map((el) => el.getBoundingClientRect())
+      .filter((r) => r.width && r.height).map((r) => ({ l: r.left - b.left - 12, r: r.right - b.left + 12, t: r.top - b.top - 10, b: r.bottom - b.top + 10 }));
+  };
+  const dessiner = (f, x, y, ang, alpha) => {
+    ctx.save(); ctx.globalAlpha = alpha; ctx.translate(x, y); ctx.rotate(ang); ctx.fillStyle = ctx.strokeStyle = couleur;
+    if (motif === 'flocon') {
+      if (f.r < 3) { ctx.beginPath(); ctx.arc(0, 0, f.r * 0.7, 0, 6.283); ctx.fill(); }
+      else { ctx.lineWidth = Math.max(1, f.r / 4); ctx.lineCap = 'round'; ctx.beginPath(); for (let k = 0; k < 6; k++) { const c = Math.cos(k * 1.0472), s = Math.sin(k * 1.0472); ctx.moveTo(0, 0); ctx.lineTo(c * f.r * 1.5, s * f.r * 1.5); ctx.moveTo(c * f.r, s * f.r); ctx.lineTo(c * f.r + (c * 0.5 - s * 0.45) * f.r * 0.6, s * f.r + (s * 0.5 + c * 0.45) * f.r * 0.6); } ctx.stroke(); }
+    } else if (motif === 'etoile') { const r = f.r * 1.4; ctx.beginPath(); ctx.moveTo(0, -r); ctx.quadraticCurveTo(0, 0, r, 0); ctx.quadraticCurveTo(0, 0, 0, r); ctx.quadraticCurveTo(0, 0, -r, 0); ctx.quadraticCurveTo(0, 0, 0, -r); ctx.fill(); }
+    else if (motif === 'coeur') { const r = f.r * 1.3; ctx.beginPath(); ctx.moveTo(0, r * 0.9); ctx.bezierCurveTo(-r * 1.6, -r * 0.2, -r * 0.6, -r * 1.4, 0, -r * 0.4); ctx.bezierCurveTo(r * 0.6, -r * 1.4, r * 1.6, -r * 0.2, 0, r * 0.9); ctx.fill(); }
+    else if (motif === 'note') { const r = f.r * 1.2; ctx.beginPath(); ctx.ellipse(0, r, r * 0.75, r * 0.55, -0.4, 0, 6.283); ctx.fill(); ctx.fillRect(r * 0.55, -r * 1.8, r * 0.28, r * 2.8); }
+    else { const r = f.r * 1.6; ctx.beginPath(); ctx.moveTo(0, -r * 0.2); ctx.quadraticCurveTo(-r * 0.6, -r * 0.8, -r * 1.6, -r * 0.4); ctx.quadraticCurveTo(-r, 0, -r * 1.1, r * 0.5); ctx.quadraticCurveTo(-r * 0.5, r * 0.1, 0, r * 0.4); ctx.quadraticCurveTo(r * 0.5, r * 0.1, r * 1.1, r * 0.5); ctx.quadraticCurveTo(r, 0, r * 1.6, -r * 0.4); ctx.quadraticCurveTo(r * 0.6, -r * 0.8, 0, -r * 0.2); ctx.fill(); }
+    ctx.restore();
+  };
+  // Seule la neige se pose ; les autres motifs s'effacent en arrivant en bas.
+  const image = (t) => {
+    ctx.clearRect(0, 0, W, H);
+    for (const f of flocons) {
+      const e = etatFlocon(f, t); if (t < f.delai) continue;
+      let alpha = f.a * Math.min(1, distanceTexte(e.x, e.y, rects) / 18);
+      if (motif !== 'flocon') alpha *= 1 - Math.max(0, (t - f.delai) / f.chute - 0.75) * 4;
+      if (alpha > 0.02 && e.y > -10) dessiner(f, e.x, e.y, e.angle, Math.min(1, alpha));
+    }
+  };
+  mesurer();
+  flocons = creerFlocons(innerWidth < 760 ? nTel : nOrdi, W, H);
+  // Après la chute : on redessine la neige posée si la taille change (rotation du téléphone, recherche ouverte).
+  let attente = 0;
+  addEventListener('resize', () => { clearTimeout(attente); attente = setTimeout(() => { if (!debut || performance.now() - debut > DUREE_DECOR * 1000) { const w = W; mesurer(); flocons.forEach((f) => { f.x = f.x * W / (w || W); f.sol = H - f.bas; }); image(DUREE_DECOR + 1); } }, 150); });
+  if (reduit) { image(DUREE_DECOR + 1); return; } // pas de mouvement : la neige est déjà posée
+  const pas = (ts) => {
+    if (!debut) debut = ts;
+    const t = (ts - debut) / 1000;
+    if (++images % 12 === 0) { const w = W, h = H; mesurer(); if (w !== W || h !== H) flocons.forEach((f) => { f.sol = H - f.bas; }); }
+    image(t);
+    if (t < DUREE_DECOR + 0.2) requestAnimationFrame(pas);
+  };
+  requestAnimationFrame(pas);
+}
+
+// --- Textes courts écrits par le script, dans les 6 langues du site (08/12/2026 : it, es, zh et ar affichaient de l'anglais) ---
+function langueCourte(doc = document) { const l = (doc.documentElement.lang || 'fr').slice(0, 2); return ['fr', 'en', 'it', 'es', 'zh', 'ar'].includes(l) ? l : 'fr'; }
+const MOTS_VILLE = {
+  adresses: { fr: ['adresse', 'adresses'], en: ['place', 'places'], it: ['locale', 'locali'], es: ['lugar', 'lugares'], zh: ['个地点', '个地点'], ar: ['مكان', 'أماكن'] },
+  ouverts: { fr: ['ouvert', 'ouverts'], en: ['open', 'open'], it: ['aperto', 'aperti'], es: ['abierto', 'abiertos'], zh: ['家营业中', '家营业中'], ar: ['مفتوح', 'مفتوحة'] },
+  fermes: { fr: 'fermés ce soir', en: 'closed tonight', it: 'chiusi stasera', es: 'cerrados esta noche', zh: '今晚不营业', ar: 'مغلقة الليلة' },
+};
+function motVille(cle, n, L) {
+  const m = MOTS_VILLE[cle][L] || MOTS_VILLE[cle].fr;
+  if (typeof m === 'string') return m;
+  return L === 'zh' ? `${n}${m[0]}` : `${n} ${n > 1 ? m[1] : m[0]}`;
+}
+// Encadré « pas de soirée annoncée ce soir » (accueil et Ce soir seulement) : une vraie réponse, jamais un chiffre inventé.
+const TEXTES_PAS_CE_SOIR = {
+  fr: { titre: 'Pas de soirée annoncée ce soir.', ouverts: (n) => `${n} ${n > 1 ? 'boîtes et bars sont ouverts ou ouvrent' : 'boîte ou bar est ouvert ou ouvre'} ce soir.`, lien: 'Voir les clubs et bars ouverts ce soir', prochaine: 'Prochaine soirée :' },
+  en: { titre: 'No party listed tonight.', ouverts: (n) => `${n} ${n > 1 ? 'clubs and bars are open or opening' : 'club or bar is open or opening'} tonight.`, lien: 'See the clubs and bars open tonight', prochaine: 'Next party:' },
+  it: { titre: 'Nessuna serata annunciata stasera.', ouverts: (n) => `${n} ${n > 1 ? 'discoteche e bar sono aperti o aprono' : 'discoteca o bar è aperto o apre'} stasera.`, lien: 'Vedi discoteche e bar aperti stasera', prochaine: 'Prossima serata:' },
+  es: { titre: 'No hay fiesta anunciada esta noche.', ouverts: (n) => `${n} ${n > 1 ? 'discotecas y bares están abiertos o abren' : 'discoteca o bar está abierto o abre'} esta noche.`, lien: 'Ver discotecas y bares abiertos esta noche', prochaine: 'Próxima fiesta:' },
+  zh: { titre: '今晚暂无已公布的派对。', ouverts: (n) => `今晚有 ${n} 家夜店和酒吧营业或即将开门。`, lien: '查看今晚营业的夜店和酒吧', prochaine: '下一场派对：' },
+  ar: { titre: 'لا توجد حفلة معلنة الليلة.', ouverts: (n) => `${n} من النوادي والحانات مفتوحة أو تفتح الليلة.`, lien: 'شاهد النوادي والحانات المفتوحة الليلة', prochaine: 'الحفلة القادمة:' },
+};
+function htmlPasCeSoir(L, { ouverts = null, lienLieux, prochaine = null }, echap) {
+  const t = TEXTES_PAS_CE_SOIR[L] || TEXTES_PAS_CE_SOIR.fr;
+  const phrase = ouverts > 0 ? ` ${t.ouverts(ouverts)}` : '';
+  const proch = prochaine ? `<a class="pcs-prochaine" href="${echap(prochaine.url)}"><b>${t.prochaine}</b>${echap(prochaine.nom)}${prochaine.quand ? ` · ${echap(prochaine.quand)}` : ''}</a>` : '';
+  return `<span class="pcs-titre">${t.titre}${phrase}</span><span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.lien}</a>${proch}</span>`;
+}
+// Accueil (toutes langues) : d'après l'adresse canonique de la page.
+function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
+// Proposition de langue : navigateur en en/it/es/zh/ar (et pas en français) sur une page française qui existe dans cette langue.
+const TEXTES_LANGUE = { en: ['This page exists in English', 'View', 'Close'], it: ['Questa pagina esiste in italiano', 'Apri', 'Chiudi'], es: ['Esta página existe en español', 'Ver', 'Cerrar'], zh: ['本页面有中文版', '查看', '关闭'], ar: ['هذه الصفحة متوفرة بالعربية', 'عرض', 'إغلاق'] };
+function langueProposee(langPage, langues) {
+  if (!String(langPage || '').startsWith('fr')) return null;
+  for (const l of langues || []) { const c = String(l).toLowerCase().slice(0, 2); if (c === 'fr') return null; if (TEXTES_LANGUE[c]) return c; }
+  return null;
+}
+// Pastilles « nouveautés » : comptées depuis la visite précédente ; rien à la toute première visite (08/12/2026).
+function depuisVisite(stockLocal, stockSession, maintenant) {
+  const lire = (st, k) => { try { return +st?.getItem(k) || 0; } catch { return 0; } };
+  const ecrire = (st, k, v) => { try { st?.setItem(k, String(v)); } catch { /* stockage refusé */ } };
+  let depuis = lire(stockSession, 'teufy-depuis');
+  if (!depuis) { depuis = lire(stockLocal, 'teufy-derniere-visite') || maintenant; ecrire(stockSession, 'teufy-depuis', depuis); }
+  ecrire(stockLocal, 'teufy-derniere-visite', maintenant);
+  return Math.max(depuis, lire(stockLocal, 'teufy-actus-vu'));
+}
+
+// --- Raccourcis de la recherche (page de rubrique), 6 langues (08/12/2026) ---------------------------------------------------
+// [expression (texte sans accents), libellés fr/en/it/es/zh/ar, page]. La recherche est normalisée en a-z0-9 : les mots
+// chinois et arabes ne passent pas par ici (ils trouvent les lieux et soirées par l'index).
+const MOT_RACCOURCI = { fr: 'Rubrique', en: 'Section', it: 'Sezione', es: 'Sección', zh: '栏目', ar: 'قسم' };
+const RACCOURCIS_BASE = [
+  ['festiv|festival', ['Les festivals', 'Festivals', 'Festival', 'Festivales', '音乐节', 'المهرجانات'], 'festivals/'],
+  ['mang|faim|bouf|kebab|pizz|snack|burger|grec|tacos|food|eat|hungry|apres (la )?boite|apres le club|after the club|mangiare|comer', ['Où manger après la boîte (ouvert de 2 h à 5 h)', 'Late-night food (open 2am–5am)', 'Mangiare dopo la discoteca (aperto dalle 2 alle 5)', 'Comer después de la discoteca (abierto de 2 a 5 h)', '散场后吃宵夜（凌晨2点至5点营业）', 'أين تأكل بعد السهرة (من 2 إلى 5 صباحًا)'], 'manger-tard/'],
+  ['resto|restaurant|ristorant|diner|dinner|cena|avant de sortir', ['Restos du soir avant de sortir', 'Dinner before going out', 'Cena prima di uscire', 'Cenar antes de salir', '出门前吃晚餐', 'عشاء قبل السهرة'], 'restaurants/'],
+  ['after|finir la nuit|au matin|6 ?h|lever du soleil', ['Les afters : finir la nuit', 'After-parties', 'Gli after', 'Los afters', '续摊派对', 'حفلات ما بعد السهرة'], 'after/'],
+  ['ce soir|tonight|maintenant|now|stasera|esta noche', ['Les soirées de ce soir', 'Tonight', 'Stasera', 'Esta noche', '今晚', 'الليلة'], 'ce-soir/'],
+  ['week|samedi|vendredi|dimanche|saturday|friday|sabato|venerdi|sabado|viernes', ['Les soirées du week-end', 'This weekend', 'Questo fine settimana', 'Este fin de semana', '本周末', 'نهاية هذا الأسبوع'], 'ce-week-end/'],
+  ['nouvel an|reveillon|new year|nye|31 dec|capodanno|nochevieja', ['Le Nouvel An sur la Côte', 'New Year\'s Eve', 'Capodanno', 'Nochevieja', '跨年夜', 'ليلة رأس السنة'], 'nouvel-an/'],
+  ['gratuit|free|gratis', ['Soirées gratuites', 'Free parties', 'Serate gratuite', 'Fiestas gratis', '免费派对', 'حفلات مجانية'], 'soirees-gratuites/'],
+  ['etudiant|student|bde|studenti|estudiant', ['Soirées étudiantes', 'Student parties', 'Serate universitarie', 'Fiestas universitarias', '学生派对', 'حفلات الطلاب'], 'soirees-etudiantes/'],
+  ['activite|activit|que faire|things to do', ['Activités', 'Activities', 'Attività', 'Actividades', '活动', 'أنشطة'], 'activites/'],
+  ['club|boite|bar|rooftop|discotheque|discoteca|discoth|nightclub', ['Tous les clubs et bars', 'All clubs and bars', 'Tutti i club e i bar', 'Todos los clubes y bares', '所有夜店和酒吧', 'كل النوادي والحانات'], 'clubs-bars/'],
+];
+function raccourcisRecherche(L) { const i = Math.max(0, ['fr', 'en', 'it', 'es', 'zh', 'ar'].indexOf(L)); return RACCOURCIS_BASE.map(([re, noms, u]) => [new RegExp(re), noms[i], u]); }
+// La recherche ne contient qu'un nom de rubrique (« restaurant », « festival », « les clubs », « manger ») : sa page.
+// « techno club » ou « festival jazz » restent des recherches dans l'agenda.
+function raccourciSeul(q, raccourcis) {
+  const t = String(q || '').replace(/^(les|le|la|l|un|une|des|the|a|i|il|el|los|las|gli)\s+/, '').trim();
+  if (!t) return null;
+  for (const [re, , u] of raccourcis) if (new RegExp(`^(?:${re.source})[a-z]{0,3}$`).test(t)) return u;
+  return null;
+}
+
 (() => {
   const T = JSON.parse(document.getElementById('teufy-t')?.textContent || '{}');
   // Texte venu des données (nom de ville…) inséré en HTML : toujours échappé (revue de sécurité du 27/11/2026).
@@ -47,6 +200,18 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     // Faute dans un nom coupé par un tiret, une apostrophe ou une lettre spéciale (« Dix-uit », « L'Ante », « DDJØK ») :
     // on compare aussi aux suites de lettres du texte sans séparateurs (08/12/2026).
     if (mc.length < 4) return false; for (let i = 0; i + mc.length - max <= t.length; i++) for (let n = mc.length - max; n <= mc.length + max; n++) if (i + n <= t.length && t[i] === mc[0] && proche(t.slice(i, i + n), mc, max)) return true; return false; };
+  // Pertinence (08/12/2026, panel critique : « jazz » sortait « Roller Disco », dont un mot-clé caché de la billetterie
+  // contenait « acid jazz ») : pour une recherche d'un seul mot, si des soirées l'affichent sur leur carte (titre, style,
+  // description, lieu), on ne garde que celles-là ; sinon on cherche aussi dans les mots-clés cachés, comme avant.
+  const texteVisible = (c) => (c.__qv ??= norm(c.querySelector('.infos')?.textContent || c.textContent || '').replace(/\s+/g, ' '));
+  let pertinence = { q: null, fort: false };
+  const texteOk = (c) => {
+    if (!etat.q) return true;
+    if (!trouveTexte(c.dataset.q, etat.q)) return false;
+    if (motsUtiles(etat.q).filter((x) => !court(x)).length !== 1) return true;
+    if (pertinence.q !== etat.q) pertinence = { q: etat.q, fort: cartes.some((k) => !finies.has(k) && trouveTexte(k.dataset.q, etat.q) && trouveTexte(texteVisible(k), etat.q)) };
+    return !pertinence.fort || trouveTexte(texteVisible(c), etat.q);
+  };
   // Peu de soirées ce soir (ordinateur) : tuiles de suggestion à côté des cartes au lieu d'un grand vide.
   const lienLang = (chemin) => `${T.base || '/'}${T.langue && T.langue !== 'fr' ? T.langue + '/' : ''}${chemin}`;
   const suggerer = (conteneur, nbCartes) => {
@@ -264,11 +429,22 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   // Pages des lieux et suggestions : une soirée déjà passée disparaît (la page n'est régénérée qu'une fois par jour).
   document.querySelectorAll('.lieu-bloc .carte, .similaires .carte').forEach((c) => { if (c.dataset.jour && (c.dataset.jour < auj || maintenant > debut(c) + DUREE)) c.hidden = true; });
   // Page « Ce soir » : seulement les soirées de ce soir pas encore finies ; filtre des lieux par ville.
+  // Prochaine soirée annoncée (pas encore finie), pour l'encadré « pas de soirée ce soir ».
+  const prochaineSoiree = (liste) => { const c = liste.filter((k) => k.dataset.jour >= auj && maintenant < debut(k) + DUREE).sort((a, b) => debut(a) - debut(b))[0]; const a = c?.querySelector('h3 a');
+    return a ? { nom: a.textContent.trim(), url: a.getAttribute('href'), quand: [c.querySelector('.quand-long')?.textContent.trim(), c.querySelector('.ville-tag')?.textContent.trim()].filter(Boolean).join(' · ') } : null; };
   const listeSoir = document.querySelector('.ce-soir-liste');
   if (listeSoir) {
     const restantes = [...listeSoir.querySelectorAll('.carte')].filter((c) => { const ok = c.dataset.jour === auj && maintenant < debut(c) + DUREE; c.hidden = !ok; return ok; });
     const n = document.querySelector('[data-compte-soir]'); if (n) n.textContent = `· ${nb(restantes.length)}`;
-    if (!restantes.length) document.querySelector('[data-aucune-soiree]')?.removeAttribute('hidden');
+    if (!restantes.length) {
+      // Panel critique du 08/12/2026 : « rien ce soir » ne suffit pas. On compte les boîtes et bars ouverts ou qui ouvrent ce
+      // soir (statuts calculés plus haut à partir des horaires vérifiés), et on montre la prochaine soirée annoncée.
+      const vide = document.querySelector('[data-aucune-soiree]');
+      const ouverts = [...document.querySelectorAll('#lieux-ce-soir .fiche-lieu')].filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
+      const p = document.createElement('div'); p.className = 'pas-ce-soir'; p.setAttribute('role', 'status');
+      p.innerHTML = htmlPasCeSoir(langueCourte(), { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]) }, echap);
+      if (vide) vide.replaceWith(p); else listeSoir.after(p);
+    }
     else suggerer(listeSoir, restantes.length); // peu de soirées ce soir : panneau « week-end » à côté
   }
   // Listes de lieux regroupées par ville (titre « Nice · 6 ouverts »), les ouverts d'abord, les fermés grisés à la fin
@@ -292,8 +468,8 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
         const ouverts = items.filter((y) => visible(y) && (y.dataset.villeNom || '') === v && ['ouvert', 'soiree', 'bientot'].includes(y.dataset.statut)).length;
         const h = document.createElement('h3'); h.className = 'groupe-ville';
         const tous = items.filter((y) => visible(y) && (y.dataset.villeNom || '') === v), fermes = tous.filter((y) => y.dataset.statut === 'ferme').length;
-        const sansStatut = !items.some((y) => y.dataset.statut), fr = (document.documentElement.lang || 'fr').startsWith('fr');
-        h.innerHTML = `<span>${echap(v) || ({ fr: 'Autres lieux', en: 'Other places', it: 'Altri locali', es: 'Otros lugares', zh: '其他地点', ar: 'أماكن أخرى' })[(document.documentElement.lang || 'fr').slice(0, 2)] || 'Autres lieux'}</span><small${ouverts || sansStatut || fermes < tous.length ? '' : ' class="gris"'}>${sansStatut ? `${tous.length} ${fr ? (tous.length > 1 ? 'adresses' : 'adresse') : (tous.length > 1 ? 'places' : 'place')}` : ouverts ? `${ouverts} ${fr ? (ouverts > 1 ? 'ouverts' : 'ouvert') : 'open'}` : fermes === tous.length ? (fr ? 'fermés ce soir' : 'closed tonight') : `${tous.length} ${fr ? (tous.length > 1 ? 'adresses' : 'adresse') : (tous.length > 1 ? 'places' : 'place')}`}</small>`;
+        const sansStatut = !items.some((y) => y.dataset.statut), L = langueCourte();
+        h.innerHTML = `<span>${echap(v) || ({ fr: 'Autres lieux', en: 'Other places', it: 'Altri locali', es: 'Otros lugares', zh: '其他地点', ar: 'أماكن أخرى' })[L] || 'Autres lieux'}</span><small${ouverts || sansStatut || fermes < tous.length ? '' : ' class="gris"'}>${sansStatut ? motVille('adresses', tous.length, L) : ouverts ? motVille('ouverts', ouverts, L) : fermes === tous.length ? motVille('fermes', 0, L) : motVille('adresses', tous.length, L)}</small>`;
         g.append(h); cur = v;
       }
       g.append(x);
@@ -565,41 +741,29 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   });
 
   // Ambiance de saison (heure de Paris) : neige à Noël et en hiver, chauves-souris à Halloween, paillettes au Nouvel an,
-  // cœurs à la Saint-Valentin, lumière chaude l'été. Décor seulement : jamais cliquable, coupé si mouvements réduits.
-  // Aperçu possible avec ?saison=noel (halloween, nouvel-an, saint-valentin, fete-musique, hiver, ete).
-  {
-    const mmjj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(maintenant).replace('/', '-');
-    const dans = (a, b) => (a <= b ? mmjj >= a && mmjj <= b : mmjj >= a || mmjj <= b);
-    const PERIODES = [['nouvel-an', '12-27', '01-02'], ['noel', '12-01', '12-26'], ['halloween', '10-20', '11-01'], ['saint-valentin', '02-07', '02-15'], ['fete-musique', '06-14', '06-22'], ['hiver', '12-21', '03-10'], ['ete', '06-15', '08-31']];
-    const voulu = new URLSearchParams(location.search).get('saison');
-    const saison = PERIODES.some(([k]) => k === voulu) ? voulu : (PERIODES.find(([, a, b]) => dans(a, b)) || [])[0];
-    if (saison) {
-      document.documentElement.dataset.saison = saison;
-      const MOTIFS = { halloween: '🦇', 'saint-valentin': '❤', 'nouvel-an': '✦', 'fete-musique': '♪' };
-      if (MOTIFS[saison] && !reduit) {
-        const d = document.createElement('div'); d.className = 'decor-saison'; d.setAttribute('aria-hidden', 'true');
-        for (let i = 0; i < 9; i++) { const e = document.createElement('i'); e.textContent = MOTIFS[saison]; e.style.cssText = `--x:${(i * 37 + 7) % 100}vw;--d:${9 + (i * 5) % 9}s;--r:${(i * 3) % 8}s;--t:${0.7 + (i % 4) * 0.25}`; d.append(e); }
-        document.body.append(d);
-      }
-      // Noël (08/12/2026, directeur : « il manque la version Noël avec des flocons de neige ») : vrais flocons dessinés
-      // (pas d'emoji), guirlande d'ampoules sous le menu ; décor seulement, coupé si mouvements réduits.
-      if ((saison === 'noel' || saison === 'hiver') && !reduit) {
-        const FLOCON = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"><path d="M12 1.5v21M2.9 6.75l18.2 10.5M2.9 17.25l18.2-10.5M12 1.5 9.6 3.9M12 1.5l2.4 2.4M12 22.5l-2.4-2.4M12 22.5l2.4-2.4M2.9 6.75l3.3.9M2.9 6.75l.9 3.3M21.1 17.25l-3.3-.9M21.1 17.25l-.9-3.3M2.9 17.25l.9-3.3M2.9 17.25l3.3-.9M21.1 6.75l-3.3.9M21.1 6.75l-.9 3.3"/></svg>';
-        const n = Math.round((saison === 'noel' ? 46 : 22) * (innerWidth < 760 ? 0.6 : 1)); // 08/12/2026 (directeur : « mets plus de flocons, ça doit vraiment faire hiver et Noël »)
-        const d = document.createElement('div'); d.className = 'decor-saison neige'; d.setAttribute('aria-hidden', 'true');
-        for (let i = 0; i < n; i++) { const e = document.createElement('i'); e.innerHTML = FLOCON; const t = [0.45, 0.6, 0.8, 1, 1.3, 1.7, 2.1][(i * 3) % 7]; e.style.cssText = `--x:${(i * 37 + 11) % 100}vw;--d:${(9 + 14 / t + (i * 5) % 6).toFixed(1)}s;--r:-${(i * 7) % 24}s;--t:${t};--o:${(0.5 + Math.min(t, 1.7) * 0.25).toFixed(2)};--b:${(i % 2 ? 40 : -30) * t}px`; d.append(e); }
-        document.body.append(d);
-        const barre = document.querySelector('.barre');
-        if (saison === 'noel' && barre) { const g = document.createElement('div'); g.className = 'guirlande'; g.setAttribute('aria-hidden', 'true'); barre.append(g); }
-      }
-    }
-  }
+  // cœurs à la Saint-Valentin, notes à la Fête de la musique. Aperçu possible avec ?saison=noel (halloween, nouvel-an…).
+  // 08/12/2026 (panel critique, WCAG 2.2.2 ; directeur : « beaucoup de flocons » mais « jamais de décor sur un texte ») :
+  // le décor ne tombe plus en plein écran ni en boucle. Il tombe seulement dans la grande image du haut des pages d'agenda
+  // (accueil, villes, styles, Ce soir), environ 5 s, puis la neige se pose en bas de l'image et tout s'arrête. Il est
+  // dessiné derrière les textes et les affiches, et effacé tout autour de chaque bloc de texte : jamais devant ni entre
+  // les lignes. Jamais sur les fiches soirée ni les pages d'info. Sans animation si « réduire les animations ».
+  const mmjjSaison = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(maintenant).replace('/', '-');
+  const saison = saisonDu(mmjjSaison, new URLSearchParams(location.search).get('saison'));
+  if (saison) document.documentElement.dataset.saison = saison;
+  const heroDecor = document.querySelector('main .hero');
+  if (saison && MOTIFS_SAISON[saison] && heroDecor && pageAgenda(document)) decorSaison(heroDecor, saison, reduit);
   const cartes = [...document.querySelectorAll('.liste .carte')];
   // Soirées terminées : elles disparaissent d'elles-mêmes (la page n'est régénérée qu'une fois par jour).
   const finies = new Set(cartes.filter((c) => c.dataset.jour < auj || maintenant > debut(c) + DUREE));
   // 08/12/2026 (tests) : « ce soir » dans le titre mais la liste commençait jeudi sans rien dire : on le dit clairement.
-  { const l = document.querySelector('#agenda .liste'), fr = (document.documentElement.lang || 'fr').startsWith('fr');
-    if (l && cartes.length && !cartes.some((c) => !finies.has(c) && c.dataset.jour === auj)) l.insertAdjacentHTML('afterbegin', `<p class="pas-ce-soir">${fr ? 'Pas de soirée annoncée ce soir : voici les prochaines.' : 'Nothing listed tonight: here are the next parties.'}</p>`); }
+  // Panel critique du 08/12/2026 : seulement sur l'accueil (plus sur les pages de style, de week-end ni dans la recherche),
+  // avec une vraie réponse : les clubs et bars ouverts ce soir (page Ce soir) et la prochaine soirée.
+  { const l = document.querySelector('#agenda .liste');
+    if (l && estAccueil(document) && cartes.length && !cartes.some((c) => !finies.has(c) && c.dataset.jour === auj && duSoir(c))) {
+      const p = document.createElement('div'); p.className = 'pas-ce-soir pcs-accueil'; p.setAttribute('role', 'status');
+      p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineSoiree(cartes) }, echap);
+      l.before(p);
+    } }
   document.querySelectorAll('.la-plus .carte').forEach((c) => { if (c.dataset.jour < auj) c.closest('.la-plus').hidden = true; });
 
   // --- Bandeau qui défile : bouton pause (30/11/2026, WCAG 2.2.2) ----------------------------------------------
@@ -738,12 +902,14 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   const appliquer = () => {
     garderFiltres();
     document.querySelectorAll('.reinit-filtres').forEach((b) => { b.hidden = !filtresActifs(); });
+    // Pendant une recherche ou avec des filtres, l'encadré « pas de soirée ce soir » de l'accueil n'a plus de sens.
+    document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = !!(etat.q || filtresActifs()); });
     limite = PAS;
     visibles = 0;
     for (const c of cartes) {
       const p = c.dataset.prix === '' ? null : +c.dataset.prix;
       const ok = !finies.has(c) && dansQuand(c)
-        && (!etat.q || trouveTexte(c.dataset.q, etat.q))
+        && texteOk(c)
         && (!etat.ville.size || etat.ville.has(c.dataset.ville))
         && (!etat.style.size || c.dataset.styles.split(' ').some((s) => etat.style.has(s)))
         && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10))
@@ -911,7 +1077,7 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   const avantAuto = { fait: false };
   const restaurer = () => { if (!avantAuto.fait) return; Object.assign(etat, { quand: avantAuto.quand, date: avantAuto.date, prix: avantAuto.prix, ville: new Set(avantAuto.ville), style: new Set(avantAuto.style), acces: new Set(avantAuto.acces) }); avantAuto.fait = false; };
   const sauverAvant = () => { Object.assign(avantAuto, { fait: true, quand: etat.quand, date: etat.date, prix: etat.prix, ville: [...etat.ville], style: [...etat.style], acces: [...etat.acces] }); };
-  const compte = () => cartes.filter((c) => { const p = c.dataset.prix === '' ? null : +c.dataset.prix; return !finies.has(c) && dansQuand(c) && (!etat.q || trouveTexte(c.dataset.q, etat.q)) && (!etat.ville.size || etat.ville.has(c.dataset.ville)) && (!etat.style.size || (c.dataset.styles || '').split(' ').some((x) => etat.style.has(x))) && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10)) && momentOk(c) && accesOk(c); }).length;
+  const compte = () => cartes.filter((c) => { const p = c.dataset.prix === '' ? null : +c.dataset.prix; return !finies.has(c) && dansQuand(c) && texteOk(c) && (!etat.ville.size || etat.ville.has(c.dataset.ville)) && (!etat.style.size || (c.dataset.styles || '').split(' ').some((x) => etat.style.has(x))) && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10)) && momentOk(c) && accesOk(c); }).length;
   let compris = null;
   // Lieux, artistes et villes qui correspondent à la recherche (« bisous bisous » → la fiche du club), même quand
   // aucune soirée ne correspond. Index : site/recherche.json (généré avec le site).
@@ -940,17 +1106,9 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   // facile ni intuitif, 5 min pour trouver ») : dès 2 lettres, sans appuyer sur Entrée, une liste juste sous le champ :
   // raccourcis (manger tard, afters, ce soir…), lieux (avec « Manger en sortant » pour un club), soirées qui correspondent.
   const FR = LANGUE.startsWith('fr');
-  const RACCOURCIS = [
-    [/mang|faim|bouf|kebab|pizz|snack|burger|grec|tacos|food|eat|hungry|apres (la )?boite|apres le club|after the club/, FR ? 'Où manger après la boîte (ouvert de 2 h à 5 h)' : 'Late-night food (open 2am–5am)', 'manger-tard/'],
-    [/after|finir la nuit|au matin|6 ?h|lever du soleil/, FR ? 'Les afters : finir la nuit' : 'After-parties', 'after/'],
-    [/resto|restaurant|diner|dinner|avant de sortir/, FR ? 'Restos du soir avant de sortir' : 'Dinner before going out', 'restaurants/'],
-    [/ce soir|tonight|maintenant|now/, FR ? 'Les soirées de ce soir' : 'Tonight', 'ce-soir/'],
-    [/week|samedi|vendredi|dimanche|saturday|friday/, FR ? 'Les soirées du week-end' : 'This weekend', 'ce-week-end/'],
-    [/nouvel an|reveillon|new year|nye|31 dec/, FR ? 'Le Nouvel An sur la Côte' : 'New Year\'s Eve', 'nouvel-an/'],
-    [/gratuit|free|gratis/, FR ? 'Soirées gratuites' : 'Free parties', 'soirees-gratuites/'],
-    [/etudiant|student|bde/, FR ? 'Soirées étudiantes' : 'Student parties', 'soirees-etudiantes/'],
-    [/club|boite|bar|rooftop/, FR ? 'Tous les clubs et bars' : 'All clubs and bars', 'clubs-bars/'],
-  ];
+  // 08/12/2026 (panel critique : « festival », « restaurant », « club » ne proposaient pas la page de la rubrique) : une
+  // recherche qui nomme une rubrique la propose en premier, et Entrée y mène directement (raccourciSeul). Libellés en 6 langues.
+  const RACCOURCIS = raccourcisRecherche(langueCourte());
   const echapper = (x) => String(x).replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]));
   let jetonSugg = 0;
   async function suggestions(champ) {
@@ -963,13 +1121,15 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     if (jeton !== jetonSugg) return;
     const mots = q.split(' ');
     const lignes = [];
-    for (const [re, txt, u] of RACCOURCIS) if (re.test(q)) lignes.push({ n: txt, d: FR ? 'Raccourci' : 'Shortcut', u: `${RACINE}${PRE}${u}`, raccourci: true });
+    for (const [re, txt, u] of RACCOURCIS) if (re.test(q)) lignes.push({ n: txt, d: MOT_RACCOURCI[langueCourte()] || MOT_RACCOURCI.en, u: `${RACINE}${PRE}${u}`, raccourci: true });
     const lieux = INDEX.filter((x) => !/^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 4);
     for (const x of lieux) lignes.push({ n: x.n, d: x.d, u: `${RACINE}${PRE}${x.u}`, apres: /club|bar|rooftop|discoth/i.test(x.d) ? `${RACINE}${PRE}${x.u}#manger` : '' });
     const artistes = INDEX.filter((x) => /^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 2);
     for (const x of artistes) lignes.push({ n: x.n, d: x.d, u: `${RACINE}${PRE}${x.u}` });
-    const soirees = cartes.filter((c) => !finies.has(c) && mots.every((m) => (c.dataset.q || '').includes(m))).slice(0, 3);
-    for (const c of soirees) { const a = c.querySelector('h3 a'); if (a) lignes.push({ n: a.textContent, d: [c.querySelector('.quand-long')?.textContent, c.dataset.commune].filter(Boolean).join(' · ') || (FR ? 'Soirée' : 'Party'), u: a.getAttribute('href') }); }
+    const soireesToutes = cartes.filter((c) => !finies.has(c) && mots.every((m) => (c.dataset.q || '').includes(m)));
+    const soireesVues = soireesToutes.filter((c) => mots.every((m) => texteVisible(c).includes(m)));
+    const soirees = (soireesVues.length ? soireesVues : soireesToutes).slice(0, 3); // ce qui se lit sur la carte d'abord (« jazz »)
+    for (const c of soirees) { const a = c.querySelector('h3 a'); if (a) lignes.push({ n: a.textContent, d: [c.querySelector('.quand-long')?.textContent, c.querySelector('.ville-tag')?.textContent || c.dataset.commune].filter(Boolean).join(' · ') || (FR ? 'Soirée' : 'Party'), u: a.getAttribute('href') }); }
     if (!panneau) { panneau = document.createElement('div'); panneau.className = 'sugg'; panneau.setAttribute('role', 'listbox'); panneau.id = `sugg-${champ.id || 'q'}`; boite.append(panneau); champ.setAttribute('aria-controls', panneau.id); }
     panneau.innerHTML = lignes.slice(0, 8).map((l) => `<div class="sugg-ligne${l.raccourci ? ' sugg-raccourci' : ''}" role="option"><a href="${echapper(l.u)}"><b>${echapper(l.n)}</b><small>${echapper(l.d)}</small></a>${l.apres ? `<a class="sugg-apres" href="${echapper(l.apres)}">${FR ? 'Manger en sortant' : 'Eat after'}</a>` : ''}</div>`).join('')
       || `<p class="sugg-vide">${FR ? 'Rien de trouvé tout de suite : appuie sur Entrée pour chercher dans l\'agenda.' : 'Nothing yet: press Enter to search the agenda.'}</p>`;
@@ -1052,12 +1212,14 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
     c.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter') return;
       e.preventDefault(); c.blur();
+      { const u = raccourciSeul(norm(c.value).replace(/[^a-z0-9]+/g, ' ').trim(), RACCOURCIS); if (u) { location.href = `${RACINE}${PRE}${u}`; return; } }
       if (feuilleOuverte()) fermer(); else if (vue === 'liste') document.querySelector('.liste')?.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth' });
     });
     c.parentElement.querySelector('.effacer')?.addEventListener('click', () => { c.value = ''; chercher('', null); c.focus(); });
   });
   document.querySelector('.hero-recherche')?.addEventListener('submit', (e) => {
     e.preventDefault();
+    { const u = raccourciSeul(norm(e.target.querySelector('input')?.value).replace(/[^a-z0-9]+/g, ' ').trim(), RACCOURCIS); if (u) { location.href = `${RACINE}${PRE}${u}`; return; } }
     if (!agenda) return;
     chercher(e.target.querySelector('input')?.value || '', null);
     agenda.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth' });
@@ -1386,6 +1548,23 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
   };
   document.querySelectorAll('[data-favoris]').forEach((a) => a.addEventListener('click', (e) => { if (montrerFavoris()) e.preventDefault(); }));
   if (location.hash === '#favoris') setTimeout(montrerFavoris, 120);
+  // Proposition de langue (panel critique du 08/12/2026 : un touriste dont le téléphone est en anglais, italien, espagnol,
+  // chinois ou arabe arrivait sur une page française sans le savoir). Petit bandeau en bas, jamais pour un visiteur dont le
+  // navigateur est en français, jamais de redirection forcée ; « × » le referme pour de bon sur cet appareil.
+  try {
+    const l = langueProposee(document.documentElement.lang, navigator.languages?.length ? navigator.languages : [navigator.language]);
+    const alt = l && document.querySelector(`link[rel="alternate"][hreflang="${l}"]`);
+    let refus = false; try { refus = !!localStorage.getItem('teufy-langue-refus'); } catch { /* stockage refusé */ }
+    if (alt && !refus) {
+      const u = new URL(alt.href, location.href), [txt, voir, fermerTxt] = TEXTES_LANGUE[l];
+      const b = document.createElement('div'); b.className = 'propose-langue'; b.lang = l; b.dir = l === 'ar' ? 'rtl' : 'ltr'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', txt);
+      b.innerHTML = `<span>${echap(txt)}</span><a href="${echap(u.pathname + location.search + location.hash)}" hreflang="${l}">${echap(voir)}</a><button type="button" aria-label="${echap(fermerTxt)}">×</button>`;
+      b.querySelector('button').addEventListener('click', () => { b.remove(); try { localStorage.setItem('teufy-langue-refus', l); } catch { /* stockage refusé */ } });
+      const o = document.querySelector('.onglets');
+      if (o && getComputedStyle(o).position === 'fixed' && o.offsetHeight && o.getBoundingClientRect().top > innerHeight / 2) b.style.setProperty('--pl-bas', `${o.offsetHeight}px`);
+      document.body.append(b);
+    }
+  } catch { /* proposition facultative */ }
   // Pastilles « Ce soir » (nombre de soirées de ce soir) et « Actus » (actus pas encore lues sur cet appareil).
   try {
     const N = JSON.parse(document.querySelector('.onglets')?.dataset.notif || '{}');
@@ -1397,9 +1576,11 @@ try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); c
       document.querySelectorAll('.nav a[href$="ce-soir/"], .menu-complet a[href$="ce-soir/"]').forEach((a) => pastille(a, nSoir, 'n-soir'));
     }
     const surActus = /\/actus\/?$/.test(location.pathname);
-    let vu = 0; try { vu = +localStorage.getItem('teufy-actus-vu') || 0; } catch { /* privé */ }
+    // Panel critique du 08/12/2026 (pastille « 6 » sur Menu dès la première visite, prise pour des messages non lus) :
+    // seulement les actus parues depuis la visite précédente sur cet appareil ; rien à la toute première visite.
+    let ls = null, ss = null; try { ls = localStorage; ss = sessionStorage; } catch { /* stockage refusé */ }
+    const depuis = depuisVisite(ls, ss, Date.now());
     if (surActus) { try { localStorage.setItem('teufy-actus-vu', Date.now()); } catch { /* privé */ } }
-    const depuis = vu || Date.now() - 3 * 864e5; // première visite : les actus des 3 derniers jours
     const nActus = surActus ? 0 : (N.actus || []).filter((d) => d > depuis).length;
     if (nActus) {
       document.querySelectorAll('.nb-actus').forEach((b) => { b.textContent = nActus > 9 ? '9+' : nActus; b.hidden = false; });
