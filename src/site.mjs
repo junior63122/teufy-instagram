@@ -3041,6 +3041,8 @@ ${spots}
 }
 
 // Panel tour 3 (08/12/2026) : « TOULON ET NICE » restait en français dans les 6 langues ; les villes sont séparées par « · ».
+// Nom d'un rendez-vous dans la langue de la page (panel tour 13 : « 14 juillet » non traduit).
+export const nomRendezVous = (f, lang) => (f.noms && f.noms[lang]) || f.nom;
 export const villesFestival = (v) => String(v || '').split(/\s+(?:et|&)\s+/i).join(' · ');
 function pageFestivals({ lang, t, tr, base, compte, T, chemin, soirees, maj, festivalsGuide, partenaires }) {
   // 08/12/2026 (panel tour 7 : hors saison, « Coming up in the guide » puis une ligne au milieu de 250 px vides) : sans
@@ -3057,7 +3059,7 @@ ${horsSaison((festivalsGuide || []).length ? (() => {
   const ete = festivalsGuide.filter((f) => f.saison !== 'annee').sort(tri), annee = festivalsGuide.filter((f) => f.saison === 'annee').sort(tri);
   return `${ete.length ? `<section class="bloc-large reveal"><h2>${t.festGuideH2}</h2><div class="cartes-texte" tabindex="0">${ete.map(carteF).join('')}</div></section>` : ''}${annee.length ? `<section class="bloc-large reveal"><h2>${tr("Toute l'<em>année</em>")}</h2><div class="cartes-texte" tabindex="0">${annee.map(carteF).join('')}</div></section>` : ''}`;
 })() : `<section class="bloc-large reveal"><h2>${t.festGuideH2}</h2><div class="cartes-texte" tabindex="0">${FESTIVALS.map((f, i) => `<article class="carte-texte" style="--i:${i}"><p class="genre">${esc(tr(f.quand))} · ${esc(f.ville === 'Partout' ? tr(f.ville) : f.ville)}</p><h3>${esc(f.nom)}</h3><p class="petit">${esc(tr(f.style))}</p><p>${esc(tr(f.texte))}</p><a class="lien" href="${recherche(f.nom)}" target="_blank" rel="noopener">${esc(t.siteOfficiel)}</a></article>`).join('')}</div></section>`)}
-<section class="bloc-large reveal"><h2>${t.festRdvH2}</h2><div class="cartes-texte" tabindex="0">${RENDEZ_VOUS.map((f, i) => `<article class="carte-texte" style="--i:${i}"><p class="genre">${esc(tr(f.quand))}${f.ville ? ` · ${esc(f.ville)}` : ''}</p><h3>${esc(f.nom)}</h3><p>${esc(tr(f.texte))}</p></article>`).join('')}</div><p class="avert">${esc(t.festAvert)}</p></section>
+<section class="bloc-large reveal"><h2>${t.festRdvH2}</h2><div class="cartes-texte" tabindex="0">${RENDEZ_VOUS.map((f, i) => `<article class="carte-texte" style="--i:${i}"><p class="genre">${esc(tr(f.quand))}${f.ville ? ` · ${esc(f.ville)}` : ''}</p><h3>${esc(nomRendezVous(f, lang))}</h3><p>${esc(tr(f.texte))}</p></article>`).join('')}</div><p class="avert">${esc(t.festAvert)}</p></section>
 ${blocOrga({ t, tr, base, handle: compte.replace(/^@/, ''), lang })}`;
   return gabarit({ lang, t, titre: t.festTitre, description: t.festDesc, chemin, base, corps, compte, maj, image: soirees.find((x) => x.affiche)?.affiche, ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang), fil(lang, [['Teufy', ''], [t.festivals, chemin]])] });
 }
@@ -3315,6 +3317,13 @@ export function heureDeSortie(horaires) {
 export function ouvertA(horaires, m) {
   return (lireHoraires(horaires)?.plages || []).some((p) => { const d = enMinutes(p.de); let f = enMinutes(p.a); if (f <= d) f += 1440; return (m >= d && m < f) || (m + 1440 >= d && m + 1440 < f); });
 }
+// Vrai lieu d'after : une plage d'horaires qui passe minuit et finit au petit matin (entre 6 h et midi) ; pour les adresses
+// OpenStreetMap sans plages, une fermeture relevée à 6 h ou plus tard (ou ouvert toute la nuit). Un café ouvert de 6 h à 11 h n'en est pas un.
+export function estVraiAfter(x) {
+  const plages = lireHoraires(x?.horaires)?.plages || [];
+  if (plages.length) return plages.some((p) => { const d = enMinutes(p.de), f = enMinutes(p.a); return (d === 0 && f >= 1440) || ((f <= d || d === 0) && f >= 360 && f < 720); });
+  return Object.values(x?.fermetures || {}).some((m) => +m >= 360);
+}
 const heureTexte = (m) => `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`;
 function blocApres({ nom, coord, ville, tr, base, lang, ctx, sauf = '', horaires = '' }) {
   const proche = (liste, max) => liste.map((x) => ({ x, d: coord && coordDe(x) ? metres(coord, coordDe(x)) : null }))
@@ -3324,7 +3333,8 @@ function blocApres({ nom, coord, ville, tr, base, lang, ctx, sauf = '', horaires
   const manger = proche(TARDIFS.filter((x) => x.type === 'manger-tard'), 6000)
     .map((y) => ({ ...y, ouvert: ouvertA(y.x.horaires, Math.max(0, sortie - 30)) }))
     .sort((a, b) => (b.ouvert - a.ouvert) || ((a.d ?? 1e9) - (b.d ?? 1e9))).slice(0, 4);
-  const afters = proche([...TARDIFS.filter((x) => x.type === 'after'), ...LIEUX_TOUS.filter((x) => x.nom !== sauf && (lireHoraires(x.details?.horaires)?.plages || []).some((p) => p.a >= '06:00' && p.a < '12:00'))], 8000).slice(0, 3);
+  // Panel tour 13 (curieux, fiche de la Zona) : une adresse qui ferme avant minuit n'est jamais proposée comme « after ».
+  const afters = proche([...TARDIFS.filter((x) => x.type === 'after' && estVraiAfter(x)), ...LIEUX_TOUS.filter((x) => x.nom !== sauf && estVraiAfter({ horaires: x.details?.horaires }))], 8000).slice(0, 3);
   if (!manger.length && !afters.length) return '';
   const carteP = ({ x, d, ouvert }, i) => (x.fermetures ? carteTardive(x, tr, i, lang) : carteLieu(x, ctx, i)).replace('<h3>', `${ouvert ? `<p class="ouvert-sortie">${esc(tr(`Encore ouvert à ${heureTexte(sortie)}`))}</p>` : ''}${d != null ? `<p class="distance">${esc(distanceTexte(d))} ${esc(tr('à pied ou en VTC'))}</p>` : ''}<h3>`);
   return `<section class="bloc-large apres-lieu" id="apres"><h2>${tr(`Après ${nom} :`)} <em>${tr('on fait quoi ?')}</em></h2>
@@ -4378,4 +4388,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
 
-export const pourTests = { miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };
+export const pourTests = { miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };

@@ -38,7 +38,8 @@ export const RENDEZ_VOUS = [
   { nom: 'Fête du Citron', ville: 'Menton', quand: 'Généralement en février', texte: "Le grand rendez-vous de Menton, avec ses sculptures géantes d'agrumes et ses corsos." },
   { nom: 'Festival de Cannes', quand: 'Généralement en mai', texte: "Douze jours où Cannes ne dort plus : plages privées, soirées de films et clubs pleins. Beaucoup de soirées sont privées, l'agenda Teufy montre celles qui sont ouvertes." },
   { nom: 'Grand Prix de Monaco', quand: 'Généralement fin mai ou début juin', texte: "Le week-end le plus fou de Monaco : soirées sur le port, sur les yachts et dans les clubs de Monte-Carlo." },
-  { nom: '14 juillet', quand: 'Le 14 juillet', texte: "Feux d'artifice sur toute la Côte (Nice, Cannes, Antibes, Monaco) et soirées en plein air." },
+  // Panel tour 13 (09/12/2026) : « 14 juillet » restait en français sur /en/festivals/ ; le nom est traduit (les autres sont des noms propres).
+  { nom: '14 juillet', noms: { en: 'Bastille Day (14 July)', it: '14 luglio, festa nazionale', es: '14 de julio, fiesta nacional', zh: '7月14日 法国国庆节', ar: '14 يوليو، العيد الوطني الفرنسي' }, quand: 'Le 14 juillet', texte: "Feux d'artifice sur toute la Côte (Nice, Cannes, Antibes, Monaco) et soirées en plein air." },
 ];
 
 // --- Pages « pros » ----------------------------------------------------------------------------------------

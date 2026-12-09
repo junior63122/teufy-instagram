@@ -4,9 +4,10 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import {
   pourTests as P, marquerProgrammes, espacerMemesAffiches, estProgramme, affichesTete, imagePrioritaire, ratioActu,
-  visuelLieuMini, ligneAcces, ACCES_COURT, ACCES_REPONSE, titreFiche, ligneSource, kitPresse, PRESSE_KIT, attribuerPhotosVraies,
+  visuelLieuMini, ligneAcces, ACCES_COURT, ACCES_REPONSE, titreFiche, ligneSource, kitPresse, PRESSE_KIT, attribuerPhotosVraies, estVraiAfter, nomRendezVous,
 } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
+import { RENDEZ_VOUS } from '../src/site-contenus.mjs';
 
 const lireF = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
 const site = lireF('src/site.mjs'), app = lireF('site/app.js'), css = lireF('site/style.css');
@@ -167,4 +168,40 @@ test('panel13 11 : e-mail « Accès fauteuil » : aucun délai promis, la répon
     assert.ok(ACCES_REPONSE[l], l);
     assert.doesNotMatch(ACCES_REPONSE[l], /\d|heures?|jours?|hours?|days?|semaine|week|ore|giorni|horas|días|小时|天|ساعة|يوم/i, `${l} : aucun délai`);
   }
+});
+
+// Ajouts du panel « curieux » (simulation).
+test('panel13 curieux 1 : manger tard : « Ouvert » seulement entre 22 h et 6 h, adresses de 2 h et plus d\'abord, jamais un lieu qui ferme avant minuit en « after »', () => {
+  const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
+  const { pastilleNuit, fermeTard } = new Function(`${tete}; return { pastilleNuit, fermeTard };`)();
+  assert.equal(pastilleNuit(true, 'ouvert', 15 * 60), false, 'Multari à 15 h : pas de « Ouvert maintenant »');
+  assert.equal(pastilleNuit(true, 'ouvert', 21 * 60 + 59), false);
+  assert.equal(pastilleNuit(true, 'ouvert', 22 * 60), true);
+  assert.equal(pastilleNuit(true, 'ouvert', 1440 + 3 * 60), true, '3 h du matin');
+  assert.equal(pastilleNuit(false, 'ouvert', 15 * 60), true, 'les clubs et bars gardent leur statut');
+  assert.equal(pastilleNuit(true, 'ferme', 15 * 60), true);
+  assert.match(app, /if \(!pastilleNuit\(el\.classList\.contains\('fiche-tard'\), cls, min\)\) \{ txt = ''; cls = ''; \}/);
+  const el = (f) => ({ dataset: { ferme: JSON.stringify(f) } });
+  assert.equal(fermeTard(el({ 1: 0, 5: 180 })), true);
+  assert.equal(fermeTard(el({ 1: 60, 5: 90 })), false);
+  assert.equal(fermeTard({ dataset: {} }), false);
+  assert.match(app, /tardG \? fermeTard\(b\) - fermeTard\(a\) : 0/);
+  // « After » sur la fiche d'un club : la plage doit passer minuit et finir au petit matin.
+  assert.equal(estVraiAfter({ horaires: 'lun–dim 23h–6h' }), true);
+  assert.equal(estVraiAfter({ horaires: 'lun 0h–7h' }), true);
+  assert.equal(estVraiAfter({ horaires: 'lun–dim 6h–11h' }), false, 'café du matin');
+  assert.equal(estVraiAfter({ horaires: 'lun–dim 10h–23h' }), false, 'ferme avant minuit');
+  assert.equal(estVraiAfter({ fermetures: { 1: 0, 5: 300 } }), false, 'ferme à 5 h : manger tard, pas after');
+  assert.equal(estVraiAfter({ fermetures: { 6: 420 } }), true);
+  assert.match(site, /TARDIFS\.filter\(\(x\) => x\.type === 'after' && estVraiAfter\(x\)\)/);
+  assert.match(site, /LIEUX_TOUS\.filter\(\(x\) => x\.nom !== sauf && estVraiAfter\(\{ horaires: x\.details\?\.horaires \}\)\)/);
+});
+
+test('panel13 curieux 2 : « 14 juillet » traduit sur /festivals/ dans chaque langue', () => {
+  const f = RENDEZ_VOUS.find((x) => x.nom === '14 juillet');
+  assert.equal(nomRendezVous(f, 'fr'), '14 juillet');
+  for (const l of LANGUES.filter((x) => x !== 'fr')) assert.notEqual(nomRendezVous(f, l), '14 juillet', l);
+  assert.match(nomRendezVous(f, 'en'), /Bastille Day/);
+  assert.equal(nomRendezVous(RENDEZ_VOUS[0], 'en'), RENDEZ_VOUS[0].nom, 'les noms propres restent');
+  assert.match(site, /<h3>\$\{esc\(nomRendezVous\(f, lang\)\)\}<\/h3>/);
 });

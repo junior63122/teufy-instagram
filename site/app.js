@@ -207,6 +207,11 @@ function pageDecor(doc) {
   const ici = chemin(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href), saison = chemin(a.getAttribute('href') || '');
   return !!ici && ici === saison;
 }
+// Panel tour 13 (curieux, page « Manger tard » : « Open now · until 7 pm » sur Multari à 15 h) : sur une adresse de nuit,
+// la pastille « Ouvert » ne s'affiche qu'entre 22 h et 6 h (min = minutes depuis minuit, 1440 et plus entre minuit et 6 h).
+function pastilleNuit(estTard, cls, min) { return !estTard || cls !== 'ouvert' || min >= 1320; }
+// Adresses de nuit triées : celles qui ferment à 2 h ou plus tard d'abord (data-ferme : minutes après minuit par jour).
+function fermeTard(el) { try { return Math.max(0, ...Object.values(JSON.parse(el.dataset.ferme || '{}')).map(Number)) >= 120; } catch { return false; } }
 // Proposition de langue : navigateur en en/it/es/zh/ar (et pas en français) sur une page française qui existe dans cette langue.
 const TEXTES_LANGUE = { en: ['This page exists in English', 'View', 'Close'], it: ['Questa pagina esiste in italiano', 'Apri', 'Chiudi'], es: ['Esta página existe en español', 'Ver', 'Cerrar'], zh: ['本页面有中文版', '查看', '关闭'], ar: ['هذه الصفحة متوفرة بالعربية', 'عرض', 'إغلاق'] };
 // 09/12/2026 (panel tour 10 : rien pour un navigateur en allemand, néerlandais, russe ou portugais, l'Erasmus allemand restait
@@ -589,6 +594,7 @@ function cibleAppui(cible) {
         if (p2) { const de2 = enMin(p2.de); let a2 = enMin(p2.a); if (a2 <= de2) a2 += 1440; if (m2 >= de2 && m2 < a2) { txt = (T.ouvertJusqua || '{h}').replace('{h}', fmt(p2.a)); cls = 'ouvert'; } }
       }
       if (soir && cls !== 'ouvert') { txt = (T.soireeA || '{h}').replace('{h}', fmt(soir[1])); cls = 'soiree'; }
+      if (!pastilleNuit(el.classList.contains('fiche-tard'), cls, min)) { txt = ''; cls = ''; }
       // Sans horaires vérifiés : aucune étiquette (jamais « horaires non confirmés », jamais deviné).
       if (!txt) { st.hidden = true; el.dataset.statut = 'inconnu'; }
       else {
@@ -695,7 +701,8 @@ function cibleAppui(cible) {
     const ouv = {}; items.filter(visible).forEach((x) => { if (['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)) ouv[x.dataset.villeNom || ''] = (ouv[x.dataset.villeNom || ''] || 0) + 1; });
     const ordre = Object.keys(nb).sort((a, b) => ((PRIO.indexOf(a) + 1 || 99) - (PRIO.indexOf(b) + 1 || 99)) || (ouv[b] || 0) - (ouv[a] || 0) || nb[b] - nb[a]);
     const pos = (x) => { const k = ordre.indexOf(x.dataset.villeNom || ''); return k < 0 ? 999 : k; };
-    items.sort((a, b) => pos(a) - pos(b) || (RANG[a.dataset.statut] ?? 2) - (RANG[b.dataset.statut] ?? 2));
+    const tardG = g.classList.contains('lieux-tard');
+    items.sort((a, b) => pos(a) - pos(b) || (tardG ? fermeTard(b) - fermeTard(a) : 0) || (RANG[a.dataset.statut] ?? 2) - (RANG[b.dataset.statut] ?? 2));
     let cur = null;
     for (const x of items) {
       const v = x.dataset.villeNom || '';
