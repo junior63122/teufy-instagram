@@ -3,6 +3,8 @@
 // « organisé par X », « by X » dans le titre, la description ou le texte lu sur l'affiche (Tesseract, contenus/affiches-dates-lues.json).
 // Jamais deviné : un nom qui n'est pas écrit tel quel n'est pas repris ; dans le doute, rien.
 import { contexteComptes } from './comptes.mjs';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 const sansAccent = (x) => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const VIDES = /^(?:on|nous|il|elle|ils|elles|qui|que|ce|cette|ceci|cela|ca|voici|la ville|la mairie|teufy|l'equipe|le club|le bar|le lieu|la soiree|la nuit|this|we|he|she|they|it|who|and|et|ou|the|le|la|les|un|une|des|du|de|a|en|avec|pour|par|sur|chez|tout|toute|tous|all|new|nouvelle|nouveau|edition|soiree|party|night|event|evenement)$/;
 // Mots trop courants pour confirmer un nom lu sur une affiche (styles, fêtes, mots de soirée).
@@ -45,6 +47,28 @@ export function casseNom(n) {
   if (!/[A-ZÀ-Ý]{3}/.test(x) || /[a-zà-ÿ]/.test(x)) return x;
   return x.split(/(\s+)/).map((m, i) => (/^\s+$/.test(m) || m.length <= 3 || /\d/.test(m) ? m : m[0] + m.slice(1).toLowerCase())).join('');
 }
+// Panel tour 20 (NŌR, So Blue Antibes : « A CREATIVE COLLABORATION / Maison ALEXIA × HOBI » sur l'affiche) : la ligne qui suit
+// « collaboration » (ou « collaboration entre / between / avec / with X ») nomme les organisateurs associés. Lue sur l'affiche
+// seulement, et créditée seulement si elle est confirmée (compte de la soirée, mot propre de ses textes ou compte d'organisateur
+// connu de Teufy, contenus/organisateurs.json, au nom identique).
+const RE_COLLAB = /\bcollaboration\s*(?:(?:entre|between|avec|with)\s+|[:\-–—]?\s*\n\s*)([\p{Lu}\p{N}][^\n]{2,44})/giu;
+/** « Maison ALEXIA × HOBI » → « Maison Alexia × Hobi » : mots en capitales de 4 lettres ou plus remis en casse normale, sigles gardés. */
+export const casseMots = (n) => String(n || '').split(/(\s+)/).map((m) => (/^[A-ZÀ-Ý]{4,}$/.test(m) ? m[0] + m.slice(1).toLowerCase() : m)).join('');
+export function collaborationDuTexte(texte) {
+  const out = [];
+  for (const m of String(texte || '').matchAll(RE_COLLAB)) {
+    const parts = m[1].replace(/[|•·].*$/, '').split(/\s+(?:x|×|&|et|and)\s+/i).map((p) => casseMots(propre(p))).filter(Boolean);
+    if (parts.length >= 1 && parts.length <= 3 && parts.every(nomOrganisateurPlausible)) out.push(parts.join(' × '));
+  }
+  return out;
+}
+// Comptes d'organisateurs connus de Teufy (suivis ou repérés par la recherche) : servent seulement à confirmer l'orthographe d'un nom lu.
+let ANNUAIRE;
+const annuaireOrganisateurs = () => (ANNUAIRE ??= (() => { try { const o = JSON.parse(readFileSync(fileURLToPath(new URL('../contenus/organisateurs.json', import.meta.url)), 'utf8'));
+  return [...(o.comptes || []), ...(o.suggeres || []), ...(o.partenaires || []).map((x) => (typeof x === 'string' ? x : x?.instagram))].map((h) => sansAccent(h).replace(/[^a-z0-9]/g, '')).filter((h) => h.length >= 5); } catch { return []; } })());
+/** Le nom (ou une de ses parties « A × B ») est exactement celui d'un compte d'organisateur connu (« Maison Alexia » = @maisonalexia). */
+export const nomDeLAnnuaire = (n, annuaire = annuaireOrganisateurs()) => String(n || '').split(/\s+×\s+/).some((p) => { const k = sansAccent(p).replace(/[^a-z0-9]/g, ''); return k.length >= 6 && annuaire.includes(k); });
+
 /** Organisateurs nommés dans un texte, dans l'ordre de confiance (« organisé par » > « présente » > « by »). */
 export function organisateursDuTexte(texte, { titre = false } = {}) {
   const t = String(texte || '');
@@ -69,13 +93,15 @@ export function organisateurDeLaSoiree(e = {}, texteAffiche = '') {
   const artistes = new Set((e.artistes || []).map((a) => sansAccent(typeof a === 'string' ? a : a?.nom)));
   // Lecture d'affiche (Tesseract) : elle coupe des lettres (« CHARD WALTER PRODUCTIONS » pour « RICHARD WALTER… ») ; un nom lu
   // sur l'affiche n'est repris que s'il est confirmé par un compte Instagram de la soirée ou par un mot propre de ses textes.
-  const textes = sansAccent(`${e.name || e.nom || ''} ${e.description || ''} ${e.accroche || ''} ${e.url || ''}`);
+  const textes = sansAccent(`${e.name || e.nom || ''} ${e.description || ''} ${e.accroche || ''} ${e.texte_complet || ''} ${e.url || ''}`);
   const confirme = (n) => (e.instagram || []).some((c) => compteDuNom(c, n))
-    || (sansAccent(n).match(/[a-z0-9]{4,}/g) || []).some((m) => !MOTS_COMMUNS.has(m) && new RegExp(`\\b${m}\\b`).test(textes));
+    || (sansAccent(n).match(/[a-z0-9]{4,}/g) || []).some((m) => !MOTS_COMMUNS.has(m) && new RegExp(`\\b${m}\\b`).test(textes))
+    || nomDeLAnnuaire(n);
   const candidats = [
     ...organisateursDuTexte(e.name || e.nom, { titre: true }),
-    ...organisateursDuTexte(`${e.description || ''}\n${e.accroche || ''}`),
-    ...organisateursDuTexte(texteAffiche).filter(confirme),
+    // Panel tour 20 : description complète de la page de la billetterie (texte_complet, src/extract.mjs) lue aussi.
+    ...organisateursDuTexte(`${e.description || ''}\n${e.accroche || ''}\n${e.texte_complet || ''}`),
+    ...[...organisateursDuTexte(texteAffiche), ...collaborationDuTexte(texteAffiche)].filter(confirme),
   ];
   const nom = candidats.find((c) => !artistes.has(sansAccent(c)) && !/teufy/i.test(c));
   return nom || '';

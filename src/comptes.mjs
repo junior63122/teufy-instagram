@@ -41,7 +41,10 @@ export function correspond(h, fiche, textes = []) {
   const profil = `${propre(h).replace(/[._]/g, '')} ${mots(fiche?.nom).join(' ')} ${mots(fiche?.bio).join(' ')}`.replace(/\s+/g, ' ');
   const ctx = mots(textes.join(' '));
   const c = coeur(h);
-  return ctx.some((m) => profil.includes(m)) || (c.length >= 4 && ctx.join('').includes(c));
+  // Panel tour 20 (La Tocardise, édition Hard : @_lestocards_, « LES TOCARDS », non reconnu) : un mot du NOM du compte (6 lettres
+  // ou plus, sans le « s » du pluriel) qui commence un mot du titre ou du lieu (« tocard » → « Tocardise ») désigne aussi ce compte.
+  const racines = mots(fiche?.nom).map((m) => m.replace(/s$/, '')).filter((m) => m.length >= 6);
+  return ctx.some((m) => profil.includes(m)) || (c.length >= 4 && ctx.join('').includes(c)) || ctx.some((m) => racines.some((r) => m.startsWith(r)));
 }
 const convient = (h, fiche, contextes) => correspond(h, fiche, contextes?.get?.(propre(h)) || []);
 // Corrections confirmées (directeur ou robot) : faux compte → vrai compte. contenus/comptes-corrections.json

@@ -41,6 +41,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spectacleSansStyle } from './genres.mjs';
+import { comptesConfirmes, cleLieu } from './comptes.mjs';
 
 const sansAccent = (s) => String(s || '').replace(/[øØ]/g, 'o').replace(/[æÆ]/g, 'ae').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const lire = (rel, def) => { try { return JSON.parse(readFileSync(fileURLToPath(new URL(`../${rel}`, import.meta.url)), 'utf8')); } catch { return def; } };
@@ -603,7 +604,32 @@ export function liensPropres(e, morts = liensMorts()) {
     const ecrit = String(e.price).replace('.', '[.,]');
     return !new RegExp(`(?<![\\d.,])${ecrit}0?\\s*(?:€|euros?\\b|eur\\b)`, 'i').test(`${e.description || ''} ${e.accroche || ''}`);
   })();
-  return { ...e, url, ...(e.offres ? { offres } : {}), ...(e.lien_verifie !== undefined ? { lien_verifie } : {}), ...(prixRetire ? { price: null, _prix_sans_source: e.price } : {}), _lien_retire: (e.url !== url ? [e.url] : []).concat(retires ? ['offres'] : []) };
+  // Panel tour 20 (lot données) : Aztek x Club Sonore, Nouvel An Je Dis Techno : le seul lien était une page générale (page
+  // d'organisateur ou de ville Shotgun), retirée comme bouton ; la fiche perdait aussi « Infos relevées sur… ». La page où les infos
+  // ont été lues reste la source affichée (`source_page`), jamais un bouton « Billets ». Jamais un lien mort ni inventé.
+  const sourcePage = !url && !e.source_page ? [e.url, e.lien_verifie].find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && lienGenerique(u) && !ACCUEIL.test(u) && !PAGE_RECHERCHE.test(u) && !estMort(u, morts) && !lienInvente(u, e)) : '';
+  const orga = organisateurDuLien(e);
+  return { ...e, url, ...(e.offres ? { offres } : {}), ...(e.lien_verifie !== undefined ? { lien_verifie } : {}), ...(prixRetire ? { price: null, _prix_sans_source: e.price } : {}), ...(sourcePage ? { source_page: sourcePage } : {}), ...orga, _lien_retire: (e.url !== url ? [e.url] : []).concat(retires ? ['offres'] : []) };
+}
+
+// Panel tour 20 (lot données) : page d'organisateur Shotgun donnée comme lien de la soirée (« shotgun.live/fr/organizers/club-sonore »)
+// dont l'adresse reprend des mots du titre (« Aztek X Club Sonore X Playa Chica ») : la billetterie nomme cet organisateur. Il est
+// crédité tel qu'écrit dans le titre (« Club Sonore »), et sa page gardée comme billetterie de l'organisateur. Rien si l'adresse ne
+// correspond pas exactement à une suite de mots du titre, ni si la soirée a déjà un organisateur.
+const PAGE_ORGA_SHOTGUN = /^https:\/\/(?:www\.)?shotgun\.live\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?organizers\/([a-z0-9-]{3,60})\/?$/i;
+export function organisateurDuLien(e = {}) {
+  if (e.organisateur || e.manuel) return {};
+  const cle = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  for (const u of [e.url, e.lien_verifie, ...(e.offres || []).map((o) => o?.url)]) {
+    const m = PAGE_ORGA_SHOTGUN.exec(String(u || '')); if (!m) continue;
+    const slug = cle(m[1]); if (slug.length < 4) continue;
+    const mots = String(e.name || '').split(/\s+/).filter(Boolean);
+    for (let i = 0; i < mots.length; i++) for (let j = i + 1; j <= Math.min(mots.length, i + 5); j++) {
+      const nom = mots.slice(i, j).join(' ').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+      if (cle(nom) === slug) return { organisateur: nom, ...(e.billetterie_organisateur ? {} : { billetterie_organisateur: { url: u, compte: '' } }) };
+    }
+  }
+  return {};
 }
 
 // Panel tour 11 (09/12/2026) : une soirée dont la seule source est morte ou fausse disparaît. Source morte = adresse ou domaine
@@ -986,6 +1012,32 @@ export function billetterieOrganisateur(e, { comptes = (COMPTES_VERIFIES ??= lir
   return { ...e, billetterie_organisateur: { url, compte } };
 }
 
+// --- Site officiel du lieu (panel tour 20, lot données) ------------------------------------------------------------------
+// 15 fiches sur 73 n'avaient qu'un bouton « Instagram » (Boka Club, Kosma, Bull-Dog Pompei…) alors que le compte Instagram
+// CONFIRMÉ du lieu donne son site officiel en lien de bio (« bokaclub.fr », « kosmaclub.com »). Sans billetterie de la soirée ni de
+// l'organisateur, ce site est gardé à part (`site_lieu`) : la fiche le montre comme « Site du lieu », jamais comme « Billets ».
+// Compte du lieu : celui de contenus/comptes-lieux.json, ou un compte confirmé de la soirée au nom du lieu. Jamais une page de
+// liens (Linktree…), un réseau social ni une page de billetterie (souvent une autre soirée) ; un seul site, sinon rien.
+const PAS_SITE_LIEU = /(?:^|\.)(?:linktr\.ee|linkin\.bio|beacons\.ai|lnk\.bio|bio\.link|campsite\.bio|taplink\.cc|linkfly\.to|allmylinks\.com|carrd\.co|instagram\.com|facebook\.com|fb\.me|tiktok\.com|wa\.me|whatsapp\.com|bit\.ly|t\.co|youtube\.com|spotify\.com|soundcloud\.com|google\.[a-z.]+|goo\.gl)$/i;
+const compact = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+export function siteDuLieu(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/comptes-verifies.json', {})), lieux = lire('contenus/comptes-lieux.json', {}), confirmes = comptesConfirmes } = {}) {
+  if (!e || e.site_lieu || e.billetterie_organisateur || !e.venue) return e;
+  if (BILLETTERIES.test(e.url || '') || (e.offres || []).some((o) => BILLETTERIES.test(o?.url || ''))) return e;
+  const v = compact(e.venue);
+  const auNomDuLieu = (h) => { const c = compact(h).replace(/(?:officiel|official|club|nice|cannes|monaco|antibes|toulon)+$/, ''); return v.length >= 4 && c.length >= 4 && (c.includes(v.slice(0, 8)) || v.includes(c.slice(0, 8))); };
+  const k = cleLieu(e.venue);
+  const candidats = [...new Set([k && lieux[k], ...confirmes(e).filter(auNomDuLieu)].filter(Boolean).map((h) => String(h).toLowerCase().replace(/^@/, '')))];
+  const sites = new Set();
+  for (const h of candidats) {
+    const x = comptes[h]; if (x?.ok !== true) continue;
+    const u = String(x.site || '').trim().replace(/^http:/, 'https:');
+    let hote = ''; try { hote = new URL(u).hostname.replace(/^www\./, ''); } catch { continue; }
+    if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u)) continue;
+    sites.add(u.replace(/\/$/, ''));
+  }
+  return sites.size === 1 ? { ...e, site_lieu: [...sites][0] } : e;
+}
+
 // --- Tout ensemble ------------------------------------------------------------------------------------------------------
 /**
  * Applique les règles 1 à 6 à une liste de soirées (déjà nettoyées par qualite-soirees : dates corrigées).
@@ -1023,7 +1075,7 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     }
     gardees.push(stylesVerifies(e));
   }
-  return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now).map((e) => billetterieOrganisateur(e)), ecartees };
+  return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now).map((e) => siteDuLieu(billetterieOrganisateur(e))), ecartees };
 }
 
 // --- Artistes (08/12/2026, panel tour 2 : /artistes/rihanna/ pour une soirée « La compil' Hits 90s 2000s », « Office de
