@@ -5145,7 +5145,8 @@ export const nomRetirePropre = (nom = '') => { let x = String(nom || '').replace
   return x.charAt(0).toUpperCase() + x.slice(1); };
 // Panel tour 26 : adresse d'une fiche de lieu fusionnée avec son double. Jamais indexée, canonique vers la fiche gardée.
 export function pageAliasLieu({ lang = 'fr', rel = '../../', cible = '', nom = '' } = {}) {
-  const url = `${rel}${pre(lang)}${cible}`, csp = "default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+  // Même politique de sécurité que les autres pages de renvoi (script-src explicite, contrôlé par outils/tester-securite.cjs).
+  const url = `${rel}${pre(lang)}${cible}`, csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
   return `<!doctype html><html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="lieu-fusionne"><meta http-equiv="refresh" content="0; url=${esc(url)}"><link rel="canonical" href="${URL_SITE}${pre(lang)}${esc(cible)}"><title>${esc(nom || 'Teufy')} · Teufy</title></head><body><p><a href="${esc(url)}">${esc(nom || cible)}</a></p></body></html>
 `;
 }

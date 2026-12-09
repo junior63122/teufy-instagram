@@ -57,11 +57,19 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
     // Mobile : la recherche et les filtres s'ouvrent depuis la loupe « Chercher » de l'en-tête, où qu'on soit
     // (08/12/2026 : la barre d'onglets du bas est retirée sur téléphone, ses raccourcis sont dans l'en-tête).
     await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
-    { const bb = await p.locator('.barre [data-chercher]').boundingBox(); // appui sur place (sans défilement), l'en-tête collant doit être à l'écran
-      ok(bb && bb.y >= 0 && bb.y + bb.height <= await p.evaluate(() => innerHeight), 'rotation : le bouton « Chercher » de l\'en-tête n\'est pas à l\'écran au milieu de la liste');
-      if (bb) await p.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2); else await p.locator('.barre [data-chercher]').click(); }
-    await p.waitForTimeout(300);
-    ok(await p.locator('.feuille-filtres').count() === 1, 'rotation : le bouton « Chercher » de l\'en-tête n\'ouvre pas la feuille de filtres');
+    // Appui sur place (sans défilement) : le bouton doit être à l'écran au milieu de la liste.
+    const toucher = async (sel, nomBouton) => { const bb = await p.locator(sel).boundingBox();
+      ok(bb && bb.y >= 0 && bb.y + bb.height <= await p.evaluate(() => innerHeight), `rotation : le bouton « ${nomBouton} » n'est pas à l'écran au milieu de la liste`);
+      if (bb) await p.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2); else await p.locator(sel).click(); await p.waitForTimeout(300); };
+    // 2.07.13 : « Chercher » ouvre la couche de recherche (curseur dedans, page bloquée), plus la feuille des filtres.
+    await toucher('.barre [data-chercher]', 'Chercher');
+    ok(await p.locator('#couche-rech').isVisible() && await p.evaluate(() => document.activeElement?.id === 'couche-q' && document.documentElement.classList.contains('rech-ouverte')), 'rotation : le bouton « Chercher » de l\'en-tête n\'ouvre pas la recherche (curseur dans le champ, page bloquée)');
+    await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+    ok(!(await p.locator('#couche-rech').isVisible()), 'rotation : Échap ne ferme pas la recherche');
+    // La feuille de filtres s'ouvre par le bouton flottant « Filtres » (il apparaît en remontant un peu dans la liste).
+    await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
+    await toucher('.flottant .ouvrir-filtres', 'Filtres');
+    ok(await p.locator('.feuille-filtres').count() === 1 && await p.evaluate(() => document.documentElement.classList.contains('bloque')), 'rotation : le bouton « Filtres » n\'ouvre pas la feuille de filtres');
     await p.setViewportSize({ width: 1024, height: 700 }); await p.waitForTimeout(400);
     ok(await p.locator('.feuille-filtres').count() === 0 && await p.locator('.filtres-place .filtres').count() === 1, 'rotation : la feuille reste ouverte ou les filtres sont perdus en passant en grand écran');
     ok(!(await p.evaluate(() => document.documentElement.classList.contains('bloque'))), 'rotation : la page reste bloquée');
