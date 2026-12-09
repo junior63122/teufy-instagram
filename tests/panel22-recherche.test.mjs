@@ -153,7 +153,7 @@ test('panel22 6 : « Reggae Lovers 06 », « Maison Alexia » : l\'organisateur 
 
 // --- 7. Jamais d'impasse ----------------------------------------------------------------------------------------------------------
 test('panel22 7 : sans résultat, toujours une piste vers une page ; « appuie sur Entrée » ne reste plus affiché', () => {
-  assert.deepEqual(A.pistesPages('fr').map((x) => x[0]), ['manger-tard/', 'restaurants/', 'clubs-bars/', 'after/']);
+  assert.deepEqual(A.pistesPages('fr').map((x) => x[0]), ['clubs-bars/', 'after/', 'restaurants/', 'manger-tard/'] /* ordre changé au panel tour 30 (lieux de sortie d'abord) */);
   assert.ok(A.pistesPages('en').every(([, n]) => n && !/^[a-z-]+\/$/.test(n)), 'libellés traduits');
   const sugg = app.slice(app.indexOf('async function suggestions(champ)'), app.indexOf('function interpreter()'));
   assert.doesNotMatch(sugg, /texteSugg\('vide'/, 'plus de « Nothing yet: press Enter »');

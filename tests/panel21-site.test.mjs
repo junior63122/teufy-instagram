@@ -46,7 +46,7 @@ test('panel21 3 : recherche : un nombre qui fait partie d\'un nom connu n\'est p
   assert.equal(A.jourDuMois(' 31 ', jPlus, noms).date, '2026-12-31');
   // Panel tour 23 : lecture partagée (comprendreRecherche), les noms des cartes et de l'index lui sont toujours passés.
   assert.match(app, /const jm = jourDuMois\(reste, ctx\.jPlus, ctx\.noms \|\| \[\]\)/);
-  assert.match(app, /comprendreRecherche\(etat\.q, \{ jPlus, dow, noms: \[\.\.\.cartes\.map\(\(k\) => k\.dataset\.q\), \.\.\.\(INDEX \|\| \[\]\)\.map\(\(x\) => x\.q\)\] \}\)/);
+  assert.match(app, /comprendreRecherche\(etat\.q, \{ (?:auj, )?jPlus, dow, noms: \[\.\.\.cartes\.map\(\(k\) => k\.dataset\.q\), \.\.\.\(INDEX \|\| \[\]\)\.map\(\(x\) => x\.q\)\] \}\)/);
   // « le 109 » : le domaine de la billetterie (le109.nice.fr) entre dans le texte cherché, coupé en mots. Rien d'inventé.
   assert.equal(motsDomaines({ url: 'https://le109.nice.fr/programmation/brodinski', offres: [{ url: 'https://shotgun.live/fr/events/x' }] }), 'le 109');
   assert.equal(motsDomaines({ url: 'https://www.weezevent.com/x' }), '');

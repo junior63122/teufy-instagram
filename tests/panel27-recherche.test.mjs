@@ -107,7 +107,7 @@ test('panel27 5 : style + ville + moment : d’abord les villes voisines, puis l
   assert.equal(r.raison, 'voisines'); assert.equal(r[0].n, 'La Tocardise');
   assert.equal(B.texteVoisines(r.c, r.raison, 'en'), 'No techno party listed in Cannes: close by, in nearby towns:');
   assert.match(app, /textePasCeSoir\(soirees\.c, soirees\.raison, L\) \|\| texteVoisines\(soirees\.c, soirees\.raison, L\)/);
-  assert.match(app, /texteSansMot\(c, raison, langueCourte\(\), lieuxCompris\(etat\.q\)\) \|\| texteVoisines\(c, raison, langueCourte\(\)\)/);
+  assert.match(app, /texteSansMot\(c, raison, langueCourte\(\), lieuxCompris\(etat\.q\)(?:, etat\.qBrut)?\) \|\| texteVoisines\(c, raison, langueCourte\(\)\)/);
   // « samedi à Monaco » : clubs et bars ouverts le samedi d'après leurs horaires publiés ; jamais un lieu sans horaires.
   const idx = [{ n: 'Twiga', d: 'Club · Monaco', u: 'a/', h: [{ j: [4, 5, 6], de: '20:00', a: '05:00' }] }, { n: 'Fermé Sam', d: 'Bar · Monaco', u: 'b/', h: [{ j: [1, 2], de: '18:00', a: '01:00' }] },
     { n: 'Sans horaires', d: 'Club · Monaco', u: 'c/' }, { n: 'Rascasse', d: 'Bar · Monaco', u: 'd/', h: [{ j: [6], de: '19:00', a: '04:00' }] }, { n: 'Nice Bar', d: 'Bar · Nice', u: 'e/', h: [{ j: [6], de: '18:00', a: '02:00' }] }];

@@ -47,7 +47,7 @@ const INDEX = [
   { n: 'Royal Food by Night', d: 'Manger tard · Nice', u: 'manger-tard/#royal', q: 'royal food by night nice snack manger tard' },
 ];
 const SOIREES = [
-  { n: 'Brodinski', j: '2026-12-11', d: Date.parse('2026-12-11T22:00:00Z'), v: 'Nice', q: 'brodinski nice techno high club', s: ['techno'], u: 'brodinski' },
+  { n: 'Brodinski', j: '2026-12-11', d: Date.parse('2026-12-11T22:00:00Z'), v: 'Nice', q: 'brodinski nice techno high club', s: ['techno'], u: 'brodinski', b: 1 /* panel tour 30 : billetterie connue */ },
   { n: 'La Spicy', j: '2026-12-10', d: Date.parse('2026-12-10T23:00:00Z'), v: 'Toulon', q: 'la spicy toulon shatta', s: ['shatta'], u: 'la-spicy', p: 15 },
   { n: 'Gare Croisette', j: '2026-12-12', d: Date.parse('2026-12-12T18:00:00Z'), v: 'Cannes', q: 'gare croisette cannes drag dj set karaoke', s: ['house'], u: 'gare' },
   { n: 'Friday Night DJ Set', j: '2026-12-18', d: Date.parse('2026-12-18T22:00:00Z'), v: 'Monaco', q: 'friday night dj set monaco', s: ['house'], u: 'friday', p: 30 },

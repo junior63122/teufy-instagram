@@ -51,7 +51,7 @@ test('panel25 1 : style + ce soir : jamais des bars au hasard ; « Pas de soiré
   assert.match(app, /texteOrganise\(x, q, L\), texteAutreStyle\(soirees\.o\?\.style, x\.s, x\.g, L, x\.n, soirees\.c\?\.lu\)\]/); // panel tour 26 : + titre (soirée DJ)
   assert.match(app, /trier\(\);\n    marquerAutreStyle\(\);/);
   // Même phrase sur la page après Entrée (bandeau « Compris »).
-  assert.match(app, /honnete: textePasCeSoir\(c, raison, langueCourte\(\)\) \|\| texteSansMot\(c, raison, langueCourte\(\), lieuxCompris\(etat\.q\)\)/); // panel tour 26 : + lieux montrés
+  assert.match(app, /honnete: textePasCeSoir\(c, raison, langueCourte\(\)\) \|\| texteSansMot\(c, raison, langueCourte\(\), lieuxCompris\(etat\.q\)(?:, etat\.qBrut)?\)/); // panel tour 26 : + lieux montrés
   assert.match(app, /if \(compris\.honnete && !compris\.sansFiltres\) p\.textContent = `\$\{compris\.honnete\} `;/);
 });
 
@@ -121,7 +121,7 @@ test('panel25 4 : « jazz concert » / « concert jazz » : « Pas de « jazz »
   assert.equal(A.texteSansMot(A.comprendreRecherche('techno', CTX), '', 'fr'), '', 'rien de retiré : rien à dire');
   assert.equal(A.texteSansMot(A.comprendreRecherche('nightclub in cannes', CTX), 'mots', 'en'), '', 'un mot de lieu n\'est pas « annoncé »');
   // Couche : la phrase vient en premier (avant la rubrique « Les festivals » et les soirées).
-  assert.match(app, /honnete\?\.info \? infoDediee : sansMot \|\| infoDediee/); // panel tour 28 : réponse dédiée calculée une fois (reponseRecherche)
+  assert.match(app, /honnete\?\.info(?: \|\| RE_TENUE\.test\(` \$\{q\} `\))? \? infoDediee : sansMot \|\| infoDediee/); // panel tour 28 : réponse dédiée calculée une fois (reponseRecherche)
 });
 
 test('panel25 5 : un lieu avec une soirée à venir n\'est jamais « fermé jusqu\'au … » (Honey Club)', () => {
