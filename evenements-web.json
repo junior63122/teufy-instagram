@@ -3473,24 +3473,24 @@
       "source": "web",
       "source_site": "Ville de Saint-Tropez / Saint-Tropez Tourisme",
       "name": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
-      "start": "2026-12-31T17:30:00.000Z",
+      "start": "2026-12-31T18:30:00.000Z",
       "venue": "Port de Saint-Tropez",
       "city": "Saint-Tropez",
       "address": "",
-      "url": "https://www.ville-sainttropez.fr/",
-      "image": "https://gassin.eu/wp-content/plugins/apidae/public/files/poster/le-chalet-du-pere-noel_7136906_1.jpeg",
+      "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+      "image": "https://synapi.sainttropeztourisme.com/apidae/filestore/objets-touristiques/images/47/220/43441199.jpeg",
       "price": 0,
       "tags": [
         "Open format",
         "Pop",
         "Club hits"
       ],
-      "description": "Rends-toi sur les quais du port de Saint-Tropez pour célébrer la nuit de la Saint-Sylvestre au bord de l'eau. Musique open format et DJ rythment la soirée dès 18h30 avant le traditionnel spectacle pyrotechnique tiré à minuit pile au-dessus de la baie. L'ambiance continue ensuite tard dans la nuit sur le quai Suffren. Le rassemblement est en accès entièrement libre et gratuit.",
+      "description": "Pour le passage à la nouvelle année, rendez-vous sur le port de Saint-Tropez, au môle Jean-Réveille : feu d'artifice au-dessus de la mer, à partir de 19h30. L'accès est libre et gratuit.",
       "public_cible": 0.8,
       "confiance": 0.95,
       "buzz": 0.75,
       "buzz_raison": "Rassemblement incontournable du Nouvel An avec feu d'artifice sur le port.",
-      "accroche": "Feu d'artifice à minuit et ambiance DJ sur les quais du port de Saint-Tropez.",
+      "accroche": "Feu d'artifice de la Saint-Sylvestre sur le port de Saint-Tropez, gratuit, dès 19h30.",
       "instagram": [
         "sainttropez.officiel",
         "saint_tropez_tourisme"
@@ -3498,8 +3498,9 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.ville-sainttropez.fr/",
-      "styles_web": true
+      "lien_verifie": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+      "styles_web": true,
+      "_note": "Corrigée le 09/12/2026 (panel tour 19, lot données) d'après la fiche officielle de l'Office de Tourisme (sainttropeztourisme.com) : « Feu d'artifice du 31 décembre », jeudi 31 décembre à partir de 19h30, gratuit, port de Saint-Tropez. Le DJ et l'heure de 18h30 n'étaient dans aucune source ; l'image était celle d'un chalet du père Noël (gassin.eu)."
     },
     {
       "source": "web",
@@ -4056,15 +4057,15 @@
     },
     {
       "source": "web",
-      "source_site": "cannes.com",
+      "source_site": "MJC Picaud",
       "name": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
-      "start": "2026-12-12T22:00:00.000Z",
+      "start": "2026-12-12T19:00:00.000Z",
       "venue": "MJC Picaud / Studio 13",
       "city": "Cannes",
       "address": "",
-      "url": "https://www.infoconcert.com/concerts/concert-harfaang-luzula-code-150-venin-carmin-cannes-1972419",
+      "url": "https://mjcpicaud.fr/concert/",
       "image": "https://www.cannes.com/_object/ametys-internal%3Asites/www/ametys-internal%3Acontents/nouvelle-page-evenement-16/_attribute/illustration/image/luzula_960x640.jpg",
-      "price": 10,
+      "price": 0,
       "tags": [
         "dark electro",
         "post-punk",
@@ -4076,21 +4077,17 @@
       "confiance": 0.95,
       "buzz": 0.65,
       "buzz_raison": "Nuit clubbing alternative darkwave underground dans le spot musiques actuelles cannois.",
-      "accroche": "Nuit alternative darkwave et post-punk jusqu'à 3h du matin au Studio 13 à Cannes !",
+      "accroche": "Soirée darkwave, post-punk et rock au Studio 13 de la MJC Picaud, à Cannes.",
       "instagram": [
         "mjcpicaud"
       ],
-      "offres": [
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/concerts/concert-harfaang-luzula-code-150-venin-carmin-cannes-1972419",
-          "prix": 10
-        }
-      ],
+      "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.infoconcert.com/concerts/concert-harfaang-luzula-code-150-venin-carmin-cannes-1972419",
-      "styles_web": true
+      "lien_verifie": "https://mjcpicaud.fr/concert/",
+      "styles_web": true,
+      "end": "2026-12-12T23:00:00.000Z",
+      "_note": "Corrigée le 09/12/2026 (panel tour 19, lot données) d'après la page Concerts de la MJC Picaud (mjcpicaud.fr/concert/) : 12/12/2026 à 20h00, durée 4h00, « Showcase #5 : Luzula (entrée libre) ». L'heure (23h), la fin à 3h et le prix de 10 € venaient d'un agrégateur (Infoconcert)."
     },
     {
       "source": "web",

@@ -128,3 +128,23 @@ export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes
  *  précisé · c'est toi ? » avec le lien du formulaire de correction (Roots Reggae Vibes : « Reggae Lovers 06 » n'est écrit que dans
  *  la description complète d'Eventbrite, lue seulement par le robot avec sa clé). Jamais un nom deviné. */
 export const organisateurNonPrecise = (s = {}) => !String(s.organisateur || '').trim() && !String(s.instagram || '').trim() && !s.billetterieOrga?.url;
+
+// --- Panel tour 19 (lot données) : fêtes des villes -----------------------------------------------------------------------
+// « Organisateur non précisé · C'est toi ? » sous la Saint-Sylvestre de la Ville de Cannes ou les soirées gratuites de la place
+// Formigé (Fréjus) : la mairie lisait qu'on ne sait pas qui organise sa propre fête. Sans IA, la ville n'est créditée que si :
+//  - le texte de la source la nomme comme celle qui organise (« La ville de Cannes propose… », « Fréjus installe… ») ;
+//  - ou la source est le site de la ville (« Ville de Saint-Tropez / … ») et la soirée est gratuite, dans un lieu public.
+// Toujours la ville de la soirée (jamais une autre), sinon rien.
+const ESPACE_PUBLIC = /\b(?:place|port|quais?|plages?|croisette|baie|esplanade|parvis|jardins?|parc|promenade|centre[- ]ville|village (?:de no[eë]l|d['’]hiver)|cours|square|m[ôo]le|front de mer)\b/i;
+const VERBE_VILLE = '(?:propose|organise|offre|installe|t[\'’]invite|vous invite|pr[ée]sente|met en place|lance|c[ée]l[èe]bre)';
+const motsVille = (v) => sansAccent(v).replace(/[^a-z0-9]+/g, ' ').trim();
+export function organisateurPublic(e = {}) {
+  const ville = String(e.city || e.ville || '').trim(); if (ville.length < 3 || /c[ôo]te d.azur|var\b|alpes/i.test(ville)) return '';
+  const v = motsVille(ville), nomVille = `Ville de ${ville}`;
+  const texte = sansAccent(`${e.description || ''} ${e.accroche || ''}`).replace(/[’]/g, "'").replace(/-/g, ' ');
+  const vRe = v.replace(/ /g, '[ -]');
+  if (new RegExp(`(?:^|[.!?]\\s+|\\bla ville de |\\bla mairie de )${vRe} ${VERBE_VILLE}\\b`).test(texte) || new RegExp(`\\b(?:la ville|la mairie) de ${vRe} ${VERBE_VILLE}\\b`).test(texte)) return nomVille;
+  const src = motsVille(String(e.source_site || '').split(/[/|,]/)[0]);
+  if (src === `ville de ${v}` || src === `mairie de ${v}`) return e.price === 0 && ESPACE_PUBLIC.test(`${e.venue || ''}`) ? nomVille : '';
+  return '';
+}

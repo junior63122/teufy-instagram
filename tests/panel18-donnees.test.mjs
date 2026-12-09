@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fusionner, assainir } from '../src/recherche.mjs';
-import { fusionnerMemeNuit, couvertureDeReel } from '../src/qualite-soirees.mjs';
+import { fusionnerMemeNuit, couvertureDeReel, imagePartageInterdite } from '../src/qualite-soirees.mjs';
 import { fusionnerSansHeure, champSansSource, texteAutreSoiree, filtrerAgenda, soireeDeLActu, datesActuSoiree, sansPromesse } from '../src/filtre-agenda.mjs';
 import { dateParis, heureAbsente } from '../src/dates.mjs';
 import { organisateurNonPrecise } from '../src/organisateur-texte.mjs';
@@ -110,7 +110,9 @@ test("couverture de reel (bouton lecture) jamais affiche de la soirée, sauf si 
   assert.equal(couvertureDeReel({ ...REVOLTEK, url: 'https://www.instagram.com/p/ABC/', lien_verifie: '' }, { lecture: () => null }).image, REVOLTEK.image);
   assert.equal(couvertureDeReel({ ...REVOLTEK, affiche_programme: true }, { lecture: () => null }).image, REVOLTEK.image);
   // Le site ne la reprend pas par l'image de partage de la même publication.
-  assert.match(lire('src/site.mjs'), /!\(e\.affiche_non_specifique && \/instagram\\\.com\/i\.test\(e\.url\)\)/);
+  // (panel tour 19 : règle déplacée dans imagePartageInterdite, src/qualite-soirees.mjs, qui couvre aussi tout lien de reel)
+  assert.match(lire('src/site.mjs'), /!imagePartageInterdite\(e\)/);
+  assert.equal(imagePartageInterdite({ affiche_non_specifique: 'x', url: 'https://www.instagram.com/p/ABC/' }), true);
 });
 
 test("actus : « Voir la soirée » seulement vers la soirée du même lieu à la même date (Twiga ≠ Jimmy'z ; Bulldog relié sans affiche)", () => {

@@ -75,13 +75,50 @@ function toEvent(o, { source, baseUrl }) {
 
   const price = priceOf(o);
   const tags = tagsOf(o);
-  const description = clean(str(o.description) || str(o.about) || str(o.summary)).slice(0, 600);
+  // Panel tour 19 (Twiga sur Xceed : « Notre équipe s'engage à » coupé en plein milieu) : coupe propre, sur une fin de phrase.
+  const description = coupePropre(clean(str(o.description) || str(o.about) || str(o.summary)), 600);
+  // Panel tour 19 (lot données) : organisateur et artistes donnés par la billetterie elle-même (schema.org organizer / performer,
+  // Xceed : « Twiga Monte Carlo », Francis Key). Jamais la billetterie comme organisateur ; rien de deviné.
+  const organisateur = nomOrganisateurSource(first(o.organizer, o.organiser, Array.isArray(o.organizers) ? o.organizers[0] : o.organizers, o.promoter, Array.isArray(o.promoters) ? o.promoters[0] : undefined));
+  const artistes = isLd ? artistesSource(o.performer ?? o.performers, name) : [];
 
   const popularite = num(o.interestedCount ?? o.interested_count ?? o.attendeesCount ?? o.attendees_count ?? o.goingCount ?? o.going_count ??
     o.likesCount ?? o.likes_count ?? o.favouritesCount ?? o.favourites_count ?? o.followersCount ?? o.ticketsSold ?? o.tickets_sold ?? o.savesCount);
 
   const disponibilite = disponibiliteOf(o);
-  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite, ...(disponibilite ? { disponibilite } : {}) };
+  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite, ...(disponibilite ? { disponibilite } : {}), ...(organisateur ? { organisateur } : {}), ...(artistes.length ? { artistes } : {}) };
+}
+
+/** Texte coupé à `max` caractères sur une fin de phrase (sinon sur un espace, avec « … ») : jamais en plein mot. */
+export function coupePropre(t, max = 600) {
+  const x = String(t || '');
+  if (x.length <= max) return x;
+  const c = x.slice(0, max + 1);
+  const fin = Math.max(...['. ', '! ', '? ', '… '].map((p) => c.lastIndexOf(p)));
+  if (fin >= Math.min(120, max / 3)) return c.slice(0, fin + 1).trim();
+  const esp = c.lastIndexOf(' ');
+  return `${(esp > 0 ? c.slice(0, esp) : x.slice(0, max)).replace(/[\s,;:–—-]+$/, '')}…`;
+}
+// Billetteries et intitulés génériques : jamais crédités comme organisateur.
+const PAS_ORGANISATEUR = /^(?:xceed|shotgun|dice|eventbrite|ticketmaster|live nation|fnac(?: spectacles)?|see ?tickets|weezevent|billetweb|resident advisor|ra|allevents|infoconcert|bizouk|festik|helloasso|yurplan|fever|digitick|tickeasy|promoter|promoteur|organizer|organiser|organisateur|unknown|inconnu|n\/a|-+)$/i;
+/** Nom d'organisateur donné par la source (objet schema.org ou texte), '' s'il est vide, générique ou une billetterie. */
+export function nomOrganisateurSource(v) {
+  const n = clean(typeof v === 'string' ? v : str(v?.name) || str(v?.title) || str(v?.displayName));
+  return n.length >= 2 && n.length <= 60 && !PAS_ORGANISATEUR.test(n) && /\p{L}/u.test(n) ? n : '';
+}
+const TYPES_ARTISTE = /^(?:person|musicgroup|performinggroup|dancegroup|theatergroup)$/i;
+/** Artistes donnés par la billetterie (performer schema.org) : personnes ou groupes nommés, au plus 10 ; jamais le titre de la soirée. */
+export function artistesSource(v, titre = '') {
+  const cle = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '');
+  const out = [];
+  for (const p of [].concat(v || [])) {
+    const type = typeof p === 'object' && p ? [].concat(p['@type'] || []).join(' ') : '';
+    if (type && !type.split(/\s+/).some((x) => TYPES_ARTISTE.test(x))) continue;
+    const n = clean(typeof p === 'string' ? p : str(p?.name));
+    if (n.length < 2 || n.length > 60 || cle(n) === cle(titre) || out.some((x) => cle(x) === cle(n))) continue;
+    out.push(n);
+  }
+  return out.slice(0, 10);
 }
 
 // Styles musicaux / catégories (Shotgun : tags, genres ; DICE : genre_tags, tags…)

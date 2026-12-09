@@ -143,7 +143,9 @@ test('source officielle des soirées gratuites (ville, office de tourisme) prép
   const e = WEB.find((x) => x.name === 'Soirée Années 80 : Fréjus remonte le temps !');
   assert.deepEqual(sourceOfficielle(e), { nom: 'Ville de Fréjus / Estérel Côte d\'Azur', url: 'https://www.esterel-cotedazur.com/fiches/soiree-annees-80/' });
   const st = WEB.find((x) => /Grande Nuit de la Saint-Sylvestre/.test(x.name));
-  assert.deepEqual(sourceOfficielle(st), { nom: 'Ville de Saint-Tropez / Saint-Tropez Tourisme', url: '' }, 'accueil du site seulement : nom sans lien');
+  // Panel tour 19 : la fiche officielle de l'Office de Tourisme est maintenant connue (avant : accueil du site seulement, nom sans lien).
+  assert.deepEqual(sourceOfficielle(st), { nom: 'Ville de Saint-Tropez / Saint-Tropez Tourisme', url: 'https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640' });
+  assert.deepEqual(sourceOfficielle({ ...st, url: 'https://www.ville-sainttropez.fr/', lien_verifie: 'https://www.ville-sainttropez.fr/' }), { nom: 'Ville de Saint-Tropez / Saint-Tropez Tourisme', url: '' }, 'accueil du site seulement : nom sans lien');
   assert.equal(sourceOfficielle({ source_site: 'shotgun.live', url: 'https://shotgun.live/events/x' }), null);
 });
 

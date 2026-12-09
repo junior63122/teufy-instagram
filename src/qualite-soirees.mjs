@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { filtrerAgenda, horsSoiree, prixConnus, champSansSource } from './filtre-agenda.mjs';
+import { organisateurPublic } from './organisateur-texte.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -427,6 +428,9 @@ export function couvertureDeReel(e, { lecture = (x) => lectureAffiche(x) } = {})
   return { ...e, image: '', affiche_non_specifique: e.image, _affiche_retiree: 'couverture de reel (vidéo), pas une affiche de la soirée' };
 }
 export const couverturesDeReel = (events, opts) => events.map((e) => couvertureDeReel(e, opts));
+// Panel tour 19 (La Sauvagerie de Noël : image de partage de son reel, triangle de lecture au centre) : l'image de partage d'un
+// lien de reel est la couverture de la vidéo, jamais l'affiche ; src/site.mjs ne la prend pas (affiche ou billet sans visuel).
+export const imagePartageInterdite = (e = {}) => REEL.test(String(e.url || '')) || (!!e.affiche_non_specifique && /instagram\.com/i.test(String(e.url || '')));
 
 // Billetterie citée par le texte (tour 5, L'Antre : « à prendre sur Shotgun ou sur place », bouton vers Instagram) : le bouton
 // mène à la page Shotgun de la soirée si une offre la donne, sinon à la page Shotgun du lieu déjà relevée dans les données
@@ -615,7 +619,8 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const vivantes = sourcesVivantes(fusion);
   for (const x of vivantes.retirees) log(`  Contrôle : « ${x.name} » écartée (${x.raison}).`);
   for (const e of vivantes.soirees) if (e._prix_agregateur_retire != null) log(`  Contrôle : prix de « ${e.name} » retiré (relevé sur un agrégateur, source : ${sourceOfficielle(e)?.nom}).`);
-  return vivantes.soirees;
+  // Panel tour 19 : fête d'une ville sans organisateur connu, organisée par la ville d'après sa source (src/organisateur-texte.mjs).
+  return vivantes.soirees.map((e) => { if (e.organisateur || e.manuel) return e; const o = organisateurPublic(e); return o ? { ...e, organisateur: o, _organisateur_public: true } : e; });
 }
 
 // Panel tour 13 (09/12/2026) : soirées gratuites « Entrée libre » d'une ville (Fréjus années 80, Électro Party, Saint-Sylvestre
@@ -665,4 +670,16 @@ export function sourcesVivantes(events = []) {
     soirees.push({ ...e, price: null, prix: null, offres: (e.offres || []).map((o) => ({ ...o, prix: null })), _prix_agregateur_retire: e.price ?? null });
   }
   return { soirees, retirees };
+}
+
+// Panel tour 19 (/after/ ouvrait sur « Nouvel An : Je Dis Techno + After » à 23 h) : un after commence après 2 h (et avant 11 h),
+// ou s'annonce comme un after (« After NYE », « Afterparty ») ; une soirée « + After », « & After », « avec after » ou un
+// afterwork n'en est pas un.
+export function estAfterSoiree(nom, debut) {
+  const t = Date.parse(debut || '');
+  const h = Number.isNaN(t) ? -1 : +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(t));
+  if (h >= 2 && h < 11) return true;
+  const n = String(nom || '');
+  if (/after\s*-?\s*works?\b/i.test(n) || /(?:\+|&|\bet\b|\bavec\b|\band\b|\bpuis\b)\s*(?:l['’]\s*|un\s+|the\s+)?after\b/i.test(n)) return false;
+  return /\bafter\b|afterparty|after-party/i.test(n);
 }
