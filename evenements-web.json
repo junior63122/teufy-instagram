@@ -5295,6 +5295,52 @@
         "jetlagang"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Ladies Night",
+      "start": "2026-12-13T20:00:00.000Z",
+      "venue": "Bulldog Pompei Pub, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgrtQfuIKd_/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944602932_18219233383369532_922016108902606341_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YekSzpJzSXcQ7kNvwES5NMZ&_nc_oc=Adq8LIN1p4e93nYg0ByH8H81EzDdWdaSdCyHa1g0vRgVN2XCWfr1hANitdfVMP72zj0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6SAvpCgYUF511OJ-M-VokQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWZrDCMXFgxzNwrkAzUeb4_UvxPCnFx8h4FIlabsZyRbw&oe=6B1EE779",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Ladies Night chaque mardi, happy hour long island et DJ Kenzo",
+      "instagram": [
+        "bulldogpompeipub"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Soirée Karaoké & Ambiance Pub",
+      "start": "2026-12-10T20:00:00.000Z",
+      "venue": "O’Sullivans Mandelieu, Mandelieu-La Napoule",
+      "city": "Mandelieu-La Napoule",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgse2Zch30O/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "karaoké",
+        "pub"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Karaoké gratuit, 21h-01h, Guinness à volonté",
+      "instagram": [
+        "osullivans_mandelieu"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-09T08:18:09.756Z",
