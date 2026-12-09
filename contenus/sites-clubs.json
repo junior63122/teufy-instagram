@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T22:18:45.054Z",
+ "maj": "2026-12-09T22:22:43.331Z",
  "evenements": [],
  "sites": {
   "https://nikkibeach.com/monte-carlo/": {
@@ -19,6 +19,11 @@
   "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
    "lieu": "Jimmy’z",
    "pages": 4,
+   "soirees": 0
+  },
+  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
+   "lieu": "La Vague",
+   "pages": 1,
    "soirees": 0
   },
   "https://www.lescavesduroy.com": {
