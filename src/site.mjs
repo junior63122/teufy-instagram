@@ -20,16 +20,20 @@ import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETT
 import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
-import { compteOrganisateur, cleLieu as cleNomLieu } from './comptes.mjs';
+import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche } from './affiches-dates.mjs';
-import { organisateurDeLaSoiree, compteDuNom } from './organisateur-texte.mjs';
+import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
 export const orgaEcrit = (e, affiche = '') => { const n = organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : ''); const c = compteOrganisateur(e); return n && (!c || compteDuNom(c, n)) ? n : ''; };
+// Panel tour 16 (lot données) : { instagram, organisateur } de la fiche. Nom fourni par l'équipe d'abord, puis le nom écrit dans la
+// source ou sur l'affiche (« Panda Events… présentent », « présentée par Reggae Lovers 06 »), puis celui de la billetterie.
+export const creditSoiree = (e, affiche = '') => creditOrganisateur({ nom: (e.manuel && e.organisateur) || organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : '') || e.organisateur || '',
+  compte: compteOrganisateur(e), comptes: comptesConfirmes(e), nommes: e.instagram, compteLieu: compteDuLieu({ lieu: e.venue }), lieu: e.venue, soiree: [e.name, ...(Array.isArray(e.artistes) ? e.artistes : [])].join(' ') });
 const VILLES_POSTS = (() => { try { return JSON.parse(readFileSync(path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'config.json'), 'utf8')).villes || []; } catch { return []; } })();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -202,6 +206,8 @@ async function imageDePartage(url) {
 // image de la billetterie ou du site où la soirée a été lue, ou du post Instagram du compte qui l'annonce. Une image
 // d'un autre site, associée par la recherche, reste écartée.
 const domaine2 = (u) => { try { return new URL(u).hostname.split('.').slice(-2).join('.').toLowerCase(); } catch { return ''; } };
+/** L'image est celle de la publication Instagram d'où la soirée a été lue (lien principal = une publication, image du CDN Instagram). */
+export const imageDeSaPublication = (e = {}) => /instagram/i.test(String(e.source_site || '')) && /^https?:\/\/(www\.)?instagram\.com\/(?:[A-Za-z0-9._]+\/)?(p|reel|reels|tv)\/[A-Za-z0-9_-]+/i.test(e.url || '') && domaine2(e.image) !== '' && /cdninstagram\.com|fbcdn\.net/.test(domaine2(e.image)) && e.affiche_non_specifique == null;
 export function imageDeLaSource(e = {}) {
   const di = domaine2(e.image); if (!di) return false;
   const src = String(e.source_site || '').toLowerCase().replace(/\s+/g, '');
@@ -234,7 +240,10 @@ async function verifier(e, fichier, cache) {
   // 08/12/2026 (directeur : « 60/100 des événements n'ont même pas de photo, ça rend ultra amateur ») : l'affiche de la page
   // même de la soirée (billetterie, organisateur) dont la date lue est celle de la soirée (± 1 jour) est gardée, même si le
   // titre lu diffère (« LARIATE CLUB » pour Brodinski). Une affiche à une autre date reste écartée (« Bébé à tout prix »).
-  const juger = (lu) => jugerAffiche(e, lu) || (sansLecture() && dateDeLaSoiree(e, lu));
+  // Panel tour 16 (lot données, « PP1 Red Mill Night » pour la soirée Fac de Médecine du High Club) : l'image de la publication même
+  // d'où la soirée a été lue (lien = cette publication Instagram) est son annonce : gardée quand sa lecture ne montre aucune date
+  // (titre de soirée différent du nom donné par la source). Une date lue reste jugée comme avant ; un programme est traité à part.
+  const juger = (lu) => jugerAffiche(e, lu) || (sansLecture() && (dateDeLaSoiree(e, lu) || (imageDeSaPublication(e) && !(lu?.dates || []).length)));
   if (cache[k]?.lu && lueVide(cache[k].lu) && (Date.now() - Date.parse(cache[k].le || 0) < 2 * 864e5 || !tempsOk() || !((process.env.GEMINI_API_KEY || '').trim() || (process.env.GROQ_API_KEY || '').trim()))) return sansLecture();
   if (cache[k] && !(cache[k].lu && lueVide(cache[k].lu))) return cache[k].lu ? juger(cache[k].lu) : cache[k].ok;
   // Sans IA disponible (ou plus de temps) : ancien verdict s'il existe ; sinon on ne montre une affiche non vérifiée que
@@ -980,8 +989,11 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     for (let k = 2; pris.has(id); k++) id = `${slug(e.name)}-${cle(e.start)}-${k}`;
     pris.add(id);
     // Jamais un lien interne de recherche (redirection Google « vertexaisearch ») à la place de la vraie billetterie.
-    const url = /^https?:\/\//.test(e.url || '') && !/^https?:\/\/[^/]+\/?$/.test(e.url) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(e.url) ? e.url : '';
-    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && !PAGE_GENERALE.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
+    const url0 = /^https?:\/\//.test(e.url || '') && !/^https?:\/\/[^/]+\/?$/.test(e.url) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(e.url) ? e.url : '';
+    // Panel tour 16 (concurrents : « Infos » vers allevents.in et infoconcert.com) : jamais un agrégateur concurrent comme lien de la
+    // soirée ; le lien vérifié (publication de l'organisateur, page du lieu) ou une vraie billetterie à la place, sinon rien.
+    const url = lienSansAgregateur(url0, [e.lien_verifie, ...(e.offres || []).map((o) => o?.url)]);
+    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && !PAGE_GENERALE.test(o.url) && !AGREGATEUR.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
     return {
       // Adresse sans « France » collé par la fusion de deux sources (« …, 06000 Nice, France Nice », 23/11/2026).
       id, zone, nom: e.name, debut: e.start, jour: cle(e.start), lieu: e.venue || '', adresse: typeof e.address === 'string' && RE_VOIE.test(e.address) ? e.address.trim().slice(0, 160) : '', ville: e.city || '', adresse: String(e.address || '').replace(/,?\s*France\b/gi, '').replace(/\s{2,}/g, ' ').trim(), filtreVille: ville,
@@ -990,7 +1002,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
       url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
-      instagram: compteOrganisateur(e), /* panel tour 11 (lot données) : jamais le lieu présenté en organisateur d'une annonce d'agrégateur */ organisateur: e.organisateur || orgaEcrit(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
+      .../* panel tour 11 : jamais le lieu en organisateur d'une annonce d'agrégateur ; tour 16 : l'organisateur écrit passe devant le compte du lieu */ creditSoiree(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
@@ -1063,7 +1075,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   const actusLues = lire(path.join(ROOT, 'contenus', 'actus.json'), []).map((a) => actuSure(a, nomsComptes()))
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
     .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` }));
-  const triActus = filtrerActus(actusLues, { retirees: soireesRetirees(soirees, now) });
+  const triActus = filtrerActus(actusLues, { retirees: soireesRetirees(soirees, now), now }); // panel tour 16 : actus d'événements passés après les autres
   for (const x of triActus.ecartees) log(`Site : actu « ${x.titre} » écartée (${x.raison})`);
   const actus = await imagesActus(triActus.actus, { soirees, hist });
 
@@ -1987,7 +1999,7 @@ function genererImagePartage(s, rel) {
   return c.status === 0 && existsSync(path.join(ROOT, rel));
 }
 export const imagePartage = (s) => {
-  if (s?.affiche) return s.affiche;
+  if (s?.affiche && !afficheEstProgramme(s)) return s.affiche; // panel tour 16 : jamais le programme du mois en image de partage
   const photo = s ? photoVraieDuLieu(s) : '';
   if (photo) return photo;
   if (!s?.id || !s?.nom) return IMAGE_MARQUE;
@@ -2086,6 +2098,9 @@ export const PAGE_GENERALE = /ra\.co\/(clubs|promoters|dj)\/|ra\.co\/events\/[a-
 // son lien reste un bouton « Infos ».
 // Panel tour 13 : Infoconcert est un agenda (il renvoie vers les vraies billetteries), pas une billetterie : « Infos ».
 const AGREGATEUR = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:allevents\.in|infoconcert\.com)\//i;
+// Panel tour 16 : lien principal d'une soirée sans agrégateur (Allevents, Infoconcert) : sinon le premier lien https de la liste qui
+// n'en est pas un ni une page générale, sinon ''.
+export const lienSansAgregateur = (url, autres = []) => (!url || !AGREGATEUR.test(url) ? url : (autres || []).find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !AGREGATEUR.test(u) && !PAGE_GENERALE.test(u)) || '');
 const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u);
 // 08/12/2026 (panel, lecteurs d'écran : 41 liens « Billets » identiques sur l'accueil) : nom accessible distinct, qui commence
 // par le texte visible (« Billets : <nom de la soirée> »).
@@ -2116,7 +2131,10 @@ export const RESERVER_GRATUIT = { fr: 'Réserver (gratuit)', en: 'Book (free)', 
 export const VOIR_ANNONCE = { fr: "Voir l'annonce", en: 'See the post', it: "Vedi l'annuncio", es: 'Ver el anuncio', zh: '查看公告', ar: 'عرض الإعلان' };
 export const PUBLICATION_INSTA = /^https?:\/\/(www\.)?instagram\.com\/(?:[A-Za-z0-9._]+\/)?(p|reel|reels|tv)\/[A-Za-z0-9_-]+/i;
 export const ENTREE_LIBRE = { fr: 'Entrée libre', en: 'Free entry', it: 'Ingresso libero', es: 'Entrada libre', zh: '免费入场', ar: 'دخول حر' };
-export const estPlateforme = (u) => { const p = nomPlateforme(u); return !!p && Object.values(PLATEFORMES).includes(p); };
+// Panel tour 16 (Bandol : « Réserver (gratuit) » vers une fiche d'office de tourisme où l'on ne réserve rien) : un agenda ou un site
+// d'information (office de tourisme, OpenAgenda, Allevents, Infoconcert, Songkick, Bandsintown) n'est pas une billetterie : « Infos ».
+export const SITE_INFO_SEULE = /(?:^|\.)(?:provence-alpes-cotedazur\.com|openagenda\.com|allevents\.in|infoconcert\.com|songkick\.com|bandsintown\.com)$/i;
+export const estPlateforme = (u) => { const p = nomPlateforme(u); return !!p && Object.values(PLATEFORMES).includes(p) && !SITE_INFO_SEULE.test(nomDomaine(u)); };
 export const lienBilletDe = (s) => (lienBillet(s.url) ? s.url : (s.offres || []).map((o) => o.url).find(lienBillet)) || '';
 const boutonBillets = (s, t, { L = null } = {}) => { const b = lienBilletDe(s); const lang = langDe(t); const infos = t.infos || 'Infos';
   if (b && s.prix === 0 && estPlateforme(b)) { const lib = RESERVER_GRATUIT[lang] || RESERVER_GRATUIT.fr; return `<a class="bouton" href="${esc(b)}" target="_blank" rel="noopener"${nomAcc(lib, s)}>${esc(lib)}</a>`; }
@@ -2154,7 +2172,7 @@ function jsonEvent(s, lang, L = null) {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', url: `${URL_SITE}${pre(lang)}soiree/${s.id}/`,
     ...(s.accroche ? { description: s.accroche } : {}),
     location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: /monaco|monte/i.test(s.ville) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },
-    ...(s.affiche ? { image: [URL_SITE + s.affiche] } : {}),
+    ...(s.affiche && !afficheEstProgramme(s) ? { image: [URL_SITE + s.affiche] } : {}), // panel tour 16 : jamais le programme du mois du lieu donné à Google
     ...(offres.length ? { offers: offres.filter((o) => o.prix != null).map((o) => ({ '@type': 'Offer', price: o.prix, priceCurrency: 'EUR', ...(DISPO_OFFRE[o.disponibilite] ? { availability: DISPO_OFFRE[o.disponibilite] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */, ...(o.url && lienBillet(o.url) ? { url: o.url } : {}) /* panel tour 6 : jamais un lien Instagram comme billetterie */ })) } : {}),
     // 08/12/2026 (panel tour 6) : organisateur nommé par son nom quand on le connaît, sinon par son compte sans « @ » (49
     // fiches sur 81 avaient « @pseudo » comme nom) ; adresse du lieu reprise de sa fiche Teufy quand la soirée n'en a pas.
@@ -2635,6 +2653,8 @@ export function marquerProgrammes(soirees = []) {
   return soirees;
 }
 export const estProgramme = (rel) => !!rel && PROGRAMMES.has(empreinteAffiche(rel));
+// Panel tour 16 : affiche-programme d'une soirée (marque des données, programme repéré au build, ou image lue avec plusieurs dates).
+export const afficheEstProgramme = (s) => !!s?.affiche && (s.programme === true || s.afficheProgramme === true || estProgramme(s.affiche));
 // Jamais deux cartes de suite avec la même image (dans une journée, une rangée, les suggestions) : l'ordre change le moins possible.
 export function espacerMemesAffiches(l = []) {
   const r = [...l], k = (x) => (x?.affiche ? empreinteAffiche(x.affiche) : '');
@@ -2884,7 +2904,7 @@ function enTeteFiche(s, { t, lieu, tr = (x) => x, lang = 'fr', L = null, sousBil
   return `${STYLE_TETE_FICHE}<header class="fiche-tete">
     ${s.genres ? `<p class="genre">${esc(genresLangue(s.genres, lang))}</p>` : ''}
     ${enJournee(s) ? `<p class="moment-jour haut-fiche" title="${esc(t.enJourneeInfo)}">${esc(t.enJournee)}</p>` : ''}${(() => { const { titre, sous } = titreFiche(s); return `<h1>${esc(titre)}</h1>${sous ? `<p class="sous-titre-fiche" dir="auto">${esc(sous)}</p>` : ''}`; })()}
-    <p class="fiche-cle"><span class="fc-quand"><time datetime="${esc(s.heureInconnue ? s.jour : s.debut)}">${esc(dateLongue(s.debut, t))}${esc(heureFiche(s, t))}</time>${esc(finTexte(s, t))}</span>${ou ? `<span class="fc-ou">${esc(ou)}</span>` : ''}<span class="fc-prix">${esc(prixAffiche(s, t))}</span>${s.autres_dates?.length ? `<span class="fc-autres">${esc(autresDatesTexte(s, t, tr))}</span>` : ''}</p>
+    <p class="fiche-cle"><span class="fc-quand"><time datetime="${esc(s.heureInconnue ? s.jour : debutLd(s.debut)) /* panel tour 16 : « minuit » 23:59 = 00:00, comme le JSON-LD */}">${esc(dateLongue(s.debut, t))}${esc(heureFiche(s, t))}</time>${esc(finTexte(s, t))}</span>${ou ? `<span class="fc-ou">${esc(ou)}</span>` : ''}<span class="fc-prix">${esc(prixAffiche(s, t))}</span>${s.autres_dates?.length ? `<span class="fc-autres">${esc(autresDatesTexte(s, t, tr))}</span>` : ''}</p>
     <p class="fiche-cle-actions">${boutonBillets(s, t, { L })}${boutonOrga(s, lang)}</p>${ligneSource(s, lang)}${sousBillets}
   </header>`;
 }

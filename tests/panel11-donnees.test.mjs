@@ -53,7 +53,7 @@ test('panel11 2 : « Organisé par » seulement si la source le confirme (jamais
   assert.equal(origineAgregateur(club), false);
   assert.equal(compteOrganisateur(club), 'highclubnice');
   // Le site s'en sert pour la carte « Organisé par ».
-  assert.match(readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8'), /instagram: compteOrganisateur\(e\)/);
+  assert.match(readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8'), /compte: compteOrganisateur\(e\)/ /* panel tour 16 : via creditSoiree */);
 });
 
 test('panel11 3 : une soirée dont la seule source est morte ou fausse disparaît (Cannes-Series, Nouvel An ininterrompu)', () => {

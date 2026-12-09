@@ -10,6 +10,7 @@
 // Sans clé : la source est simplement sautée (rien n'est inventé). Relevé gardé 6 h (contenus/api-billetteries.json).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
+import { organisateursDuTexte } from './organisateur-texte.mjs';
 
 const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
 const attendre = (ms) => new Promise((ok) => setTimeout(ok, ms));
@@ -42,6 +43,12 @@ export function depuisEventbrite(e) {
     url: e.url || '', image: e.logo?.original?.url || e.logo?.url || '', price: prix, tags: [], description: (e.summary || '').slice(0, 400), popularite: null, pays: a.country || '',
     // Panel tour 15 (lot données) : l'organisateur donné par la billetterie (son nom de compte Eventbrite), jamais deviné.
     organisateur: nomOrganisateurBilletterie(e.organizer?.name) };
+}
+/** Panel tour 16 (Roots Reggae Vibes : le compte Eventbrite est celui du bar, la page dit « Une soirée présentée par Reggae Lovers
+ *  06 ») : organisateur écrit dans la description complète de la soirée (HTML d'Eventbrite), '' si rien de sûr. Sans IA. */
+export function organisateurDeLaDescription(html) {
+  const t = String(html || '').replace(/<br\s*\/?>|<\/p>|<\/li>|<\/h\d>/gi, '\n').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/[ \t]+/g, ' ');
+  return organisateursDuTexte(t)[0] || '';
 }
 /** Nom d'organisateur donné par une billetterie, gardé s'il est propre (pas un intitulé générique de la billetterie). */
 export function nomOrganisateurBilletterie(n) {
@@ -110,6 +117,13 @@ async function eventbrite({ root, token, log, villes }) {
   const parNom = {};
   const garde = sortie.filter((x) => { const k = `${x.name.toLowerCase().replace(/\s+/g, ' ').trim()}|${x.venue}`; parNom[k] = (parNom[k] || 0) + 1; return parNom[k] <= 3; });
   sortie.length = 0; sortie.push(...garde);
+  // Panel tour 16 : l'organisateur écrit dans la description complète (« présentée par X », « X présente ») passe devant le nom du
+  // compte Eventbrite (souvent le lieu). Une lecture par soirée gardée, 60 au plus par passage.
+  for (const x of sortie.slice(0, 60)) {
+    const id = idEventbrite(x.url); if (!id) continue;
+    try { const d = await json(`https://www.eventbriteapi.com/v3/events/${id}/description/`, H); const n = organisateurDeLaDescription(d?.description); if (n) x.organisateur = n; } catch { /* description illisible : rien d'inventé */ }
+    await attendre(250);
+  }
   writeFileSync(path.join(root, 'contenus', 'eventbrite-organisateurs.json'), JSON.stringify(etat, null, 1) + '\n');
   log(`  Eventbrite (API) : ${Object.keys(etat.organisateurs).length} organisateur(s), ${sortie.length} soirée(s) dans nos villes.`);
   return sortie;

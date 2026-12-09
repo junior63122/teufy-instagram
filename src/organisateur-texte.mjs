@@ -29,7 +29,8 @@ export function nomOrganisateurPlausible(n) {
 }
 
 const RE_PRESENTE = /(?:^|[\n|•·:.!?]\s*|\s[-–—]\s)([A-Z0-9À-Ý@][^\n|•·:.!?]{1,40}?)\s+(?:pr[ée]sentent|pr[ée]sente|presents|present|PR[ÉE]SENTENT|PR[ÉE]SENTE|PRESENTS?)\b/gu;
-const RE_ORGANISE = /\borganis[ée]e?s?\s+par\s+([A-Z0-9À-Ý@][^\n,;.!?()]{1,40})/giu;
+// Panel tour 16 : « Une soirée présentée par Reggae Lovers 06 » (Eventbrite) compte comme « organisé par ».
+const RE_ORGANISE = /\b(?:organis[ée]e?s?|pr[ée]sent[ée]e?s?)\s+par\s+([A-Z0-9À-Ý@][^\n,;.!?()]{1,40})/giu;
 // « by X » seulement après un mot de soirée (« X-Mas Party by Nightcore ») : « Coldplay Tribute by Coldshivers » nomme le groupe.
 const RE_BY = /\b(?:party|soir[ée]e|night|rave|session|sessions|edition|showcase|club|takeover|nite)\s+(?:by|par)\s+([A-Z0-9À-Ý@][\w'’&.\- ]{1,30}?)(?=\s*(?:$|[\n,;:!?()|•\-–—]|\s(?:au|at|à|a|@|le|la|les|du|de|pour|for)\b))/giu;
 
@@ -37,11 +38,19 @@ const RE_BY = /\b(?:party|soir[ée]e|night|rave|session|sessions|edition|showcas
 // (« le cofondateur du label Bromance » nomme le label de l'artiste) ni « l'album collectif X ».
 const RE_COLLECTIF = /\b(?:[Ll]e|[Dd]u|[Aa]u|[Tt]he)\s+(?:collectif|crew|association|asso)\s+(?:(?:house|techno|electro|rap|afro|reggae|tekno|niçois|nicois|toulonnais|cannois|local|de\s+DJs?)\s+)?((?:[\p{Lu}\p{N}][\p{L}\p{N}'’&-]*)(?:\s+(?:(?:de|des|du|d'|la|le|les|of|the)\s+)?[\p{Lu}\p{N}][\p{L}\p{N}'’&-]*){0,4})/gu;
 
+/** Nom écrit tout en capitales (affiche lue) remis en casse normale : « PANDA EVENTS » → « Panda Events » ; mots de 3 lettres ou moins (« DJ », « QDP ») et chiffres gardés. */
+export function casseNom(n) {
+  const x = String(n || '');
+  if (!/[A-ZÀ-Ý]{3}/.test(x) || /[a-zà-ÿ]/.test(x)) return x;
+  return x.split(/(\s+)/).map((m, i) => (/^\s+$/.test(m) || m.length <= 3 || /\d/.test(m) ? m : m[0] + m.slice(1).toLowerCase())).join('');
+}
 /** Organisateurs nommés dans un texte, dans l'ordre de confiance (« organisé par » > « présente » > « by »). */
 export function organisateursDuTexte(texte, { titre = false } = {}) {
   const t = String(texte || '');
   const out = [];
-  const ajoute = (n) => { const x = propre(n); if (nomOrganisateurPlausible(x) && !out.some((y) => sansAccent(y) === sansAccent(x))) out.push(x); };
+  // Panel tour 16 (Brodinski : « PANDA EVENTS, LE 109 ET LA VILLE DE NICE PRÉSENTENT ») : une liste de co-organisateurs donne le
+  // premier nommé ; un nom écrit tout en capitales sur l'affiche est remis en casse normale (« Panda Events »).
+  const ajoute = (n) => { for (const brut of [n, String(n || '').split(/\s*,\s*|\s+(?:et|and|&)\s+/i)[0]]) { const x = casseNom(propre(brut)); if (nomOrganisateurPlausible(x)) { if (!out.some((y) => sansAccent(y) === sansAccent(x))) out.push(x); return; } } };
   for (const m of t.matchAll(RE_ORGANISE)) ajoute(m[1]);
   for (const m of t.matchAll(RE_PRESENTE)) ajoute(m[1]);
   for (const m of t.matchAll(RE_COLLECTIF)) ajoute(m[1]);
@@ -77,4 +86,25 @@ export function compteDuNom(compte, nom) {
   const c = sansAccent(compte).replace(/[^a-z0-9]/g, ''), n = sansAccent(nom).replace(/[^a-z0-9]/g, '');
   if (!c || n.length < 3) return false;
   return c.includes(n.slice(0, Math.min(n.length, 8))) || n.includes(c.slice(0, Math.min(c.length, 8)));
+}
+
+/**
+ * Crédit « Organisé par » d'une soirée (panel tour 16, 09/12/2026). `nom` : organisateur écrit (source, affiche, billetterie) ;
+ * `compte` : compte retenu par défaut ; `comptes` : comptes confirmés de la soirée ; `nommes` : comptes donnés par la source, dans
+ * l'ordre ; `compteLieu` : compte Instagram du lieu.
+ *  - Un nom écrit passe devant le compte du lieu : il garde le compte qui porte son nom, sinon aucun compte (jamais « Panda Events
+ *    @frigo.16 »).
+ *  - Sans nom écrit, le compte du lieu n'est pas crédité quand la source nomme d'abord un autre compte (RFM Party 80 : « rfmfrance »
+ *    puis « zenithdetoulon » ; la salle n'est pas le producteur de la tournée).
+ */
+export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes = [], compteLieu = '', lieu = '', soiree = '' } = {}) {
+  const net = (c) => String(c || '').trim().replace(/^@/, '').toLowerCase();
+  const n = String(nom || '').trim();
+  if (n) return { organisateur: n, instagram: [compte, ...comptes].map(net).find((c) => c && compteDuNom(c, n)) || '' };
+  const c = net(compte), l = (Array.isArray(nommes) ? nommes : [nommes]).map(net).filter(Boolean);
+  const duLieu = (x) => !!x && (x === net(compteLieu) || (String(lieu || '').trim().length >= 3 && compteDuNom(x, lieu)));
+  // Le premier compte nommé est celui d'un artiste de la soirée (« bencartermusic » pour Ben Carter) : il ne remplace pas le lieu.
+  const artiste = (x) => String(soiree || '').trim().length >= 3 && compteDuNom(x, soiree);
+  if (c && duLieu(c) && l.length && l[0] !== c && !duLieu(l[0]) && !artiste(l[0])) return { organisateur: '', instagram: '' };
+  return { organisateur: '', instagram: c };
 }
