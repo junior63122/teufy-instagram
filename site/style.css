@@ -10,7 +10,9 @@
 *{box-sizing:border-box;margin:0}
 /* 08/12/2026 (panel tour 2) : tailles de texte en rem (1rem = 16 px par défaut) : le réglage « grand texte » du navigateur s'applique. */
 html{scroll-padding-top:70px;font-size:100%}html.doux{scroll-behavior:smooth}
-body{background:var(--nuit);color:var(--creme);font-family:var(--texte);font-size:1.0625rem;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--nuit);color:var(--creme);font-family:var(--texte);font-size:1.0625rem;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
+/* 09/12/2026 : « clip » et non « hidden » sur body : avec html{overflow-x:clip} (06/12), « hidden » faisait de body un conteneur
+   de défilement et l'en-tête collant (.barre) ne restait plus en haut ; sur téléphone, Chercher, Favoris et Menu y sont. */
 img,video{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:var(--titre);font-weight:800;font-stretch:80%;letter-spacing:-.02em;line-height:.95}

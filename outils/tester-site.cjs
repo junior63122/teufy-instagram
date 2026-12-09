@@ -28,6 +28,13 @@ const APPAREILS = { mobile: devices['iPhone 13'], tablette: devices['iPad Mini']
 // Défilement : molette sur ordinateur, défilement de page sur mobile (WebKit mobile n'a pas de molette).
 // Attend qu'un sélecteur compte n éléments (3 s max), sans eval.
 const attendreNb = async (p, sel, n) => { for (let i = 0; i < 15; i++) { if (await p.locator(sel).count() === n) return; await p.waitForTimeout(200); } };
+// Téléphone : appui sur un bouton de l'en-tête là où il est, sans faire défiler la page (un clic Playwright fait défiler
+// l'en-tête collant et faussait la position de lecture) ; il doit être à l'écran où qu'on soit (en-tête collant).
+const toucherEnTete = async (p, sel, contexte) => {
+  const bb = await p.locator(sel).boundingBox(), h = await p.evaluate(() => innerHeight);
+  if (!bb || bb.y < 0 || bb.y + bb.height > h) { echecs.push(`${contexte} : « ${sel} » n'est pas à l'écran (en-tête qui ne reste pas en haut ?)`); return p.locator(sel).click(); }
+  return p.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2);
+};
 const defiler = (p, dy) => p.mouse.wheel(0, dy).catch(() => p.evaluate((d) => window.scrollBy(0, d), dy));
 async function controlerPage(p, nom, u) {
   const r = await p.goto(B + u, { waitUntil: 'load' });
@@ -183,7 +190,8 @@ async function controlerPage(p, nom, u) {
     if (nom === 'mobile') {
       await p.goto(B, { waitUntil: 'load' });
       await p.locator('.liste .carte:not([hidden]):not(.plus-loin)').nth(8).scrollIntoViewIfNeeded(); await p.waitForTimeout(400);
-      ok(await p.locator('.onglets [data-chercher]').isVisible(), 'mobile : l\'onglet « Chercher » n\'est pas visible');
+      // 08/12/2026 : plus de barre d'onglets en bas sur téléphone ; « Chercher » est la loupe de l'en-tête, visible partout.
+      ok(await p.locator('.barre [data-chercher]').isVisible(), 'mobile : le bouton « Chercher » de l\'en-tête n\'est pas visible');
       const fermetures = { bouton: async () => p.locator('.feuille-filtres .voir-n').click(), croix: async () => p.locator('.feuille-x').click(), fond: async () => p.mouse.click(195, 30), echap: async () => p.keyboard.press('Escape'),
         // Vrai geste tactile (objets Touch), accepté par tous les moteurs ; repli en événements simples si Touch n'existe pas.
         glisser: async () => { await p.locator('.feuille-poignee').evaluate((el) => {
@@ -193,7 +201,7 @@ async function controlerPage(p, nom, u) {
       for (const [mode, fermer] of Object.entries(fermetures)) {
         await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
         const y0 = await p.evaluate(() => scrollY);
-        await p.locator('.onglets [data-chercher]').click(); await p.waitForTimeout(400);
+        await toucherEnTete(p, '.barre [data-chercher]', `mobile (${mode})`); await p.waitForTimeout(400);
         ok(await p.locator('.feuille-filtres').count() === 1, `mobile : la feuille de filtres ne s'ouvre pas (${mode})`);
         await defiler(p, 600); await p.waitForTimeout(150);
         ok(await p.evaluate(() => document.documentElement.classList.contains('bloque')), `mobile : la page derrière la feuille n'est pas bloquée (${mode})`);
@@ -222,7 +230,10 @@ async function controlerPage(p, nom, u) {
     // --- Langues, loupe, retour en haut ---
     try {
     await p.goto(B + 'a-propos/', { waitUntil: 'load' });
-    await p.locator('.langues summary').click(); await p.locator('.langues a[hreflang="en"]').click(); await p.waitForLoadState('load');
+    // Téléphone (08/12/2026) : le choix de langue n'est plus dans l'en-tête mais dans le menu (rubrique « Langue »).
+    if (await p.locator('.barre .langues summary').isVisible()) { await p.locator('.langues summary').click(); await p.locator('.langues a[hreflang="en"]').click(); }
+    else { await p.locator('.barre [data-menu]').click(); await p.waitForTimeout(250); await p.locator('#menu .menu-langue a[hreflang="en"]').click(); }
+    await p.waitForLoadState('load');
     ok(/\/en\/a-propos\/$/.test(p.url()), `${nom} : le changement de langue ne garde pas la page (${p.url()})`);
     // Mobile : la loupe de l'en-tête est cachée (onglet « Chercher » contrôlé plus bas).
     if (await p.locator('a.loupe:visible').count()) { await p.locator('a.loupe:visible').first().click(); await p.waitForLoadState('load'); await p.waitForTimeout(500);
@@ -299,22 +310,25 @@ async function controlerPage(p, nom, u) {
     if (occ) { await choisir('quand', 'favoris'); ok(await p.locator('.fav-ailleurs a').count() === 1, `${nom} : un favori d'une autre page n'est pas proposé`); await choisir('quand', 'tout'); }
     await p.evaluate(() => localStorage.removeItem('teufy-favoris'));
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
-    // --- Navigation : barre d'onglets + menu plein écran (mobile), listes déroulantes (ordinateur), tarifs, retour en haut ---
+    // --- Navigation : raccourcis de l'en-tête + menu plein écran (mobile), listes déroulantes (ordinateur), tarifs, retour en haut ---
     try {
     await p.goto(B + 'soirees-nice/', { waitUntil: 'load' }); await p.waitForTimeout(300);
     const larg = await p.evaluate(() => innerWidth);
     if (larg < 760) {
-      ok(await p.locator('.onglets a').count() === 5 && await p.locator('.onglets').isVisible(), `${nom} : barre d'onglets absente`);
+      // 08/12/2026 : la barre d'onglets du bas est retirée sur téléphone (effet « appli web ») ; ses raccourcis (Ce soir,
+      // Chercher, Favoris, Menu) sont dans l'en-tête : ils doivent tous y être visibles, et la barre du bas ne doit plus s'afficher.
+      ok(await p.locator('.barre .tete-soir').isVisible() && await p.locator('.barre [data-chercher]').isVisible() && await p.locator('.barre [data-favoris]').isVisible() && await p.locator('.barre [data-menu]').isVisible(), `${nom} : raccourcis de l'en-tête absents (Ce soir, Chercher, Favoris, Menu)`);
+      ok(!(await p.locator('.onglets').isVisible()), `${nom} : la barre d'onglets du bas s'affiche encore sur téléphone`);
       ok(!(await p.locator('.nav').isVisible()), `${nom} : l'ancien menu défilant est encore affiché sur mobile`);
-      await p.locator('.onglets [data-menu]').click(); await p.waitForTimeout(250);
+      await toucherEnTete(p, '.barre [data-menu]', nom); await p.waitForTimeout(250);
       ok(await p.locator('#menu').isVisible(), `${nom} : le bouton Menu n'ouvre pas le menu`);
       // Menu court du 08/12/2026 : « Devenir partenaire » seulement ; les tarifs sont sur la page partenaires.
       ok(await p.locator('#menu a[href$="partenaires/"]').count() >= 1, `${nom} : « Devenir partenaire » absent du menu`);
       await p.keyboard.press('Escape'); await p.waitForTimeout(200);
       ok(!(await p.locator('#menu').isVisible()), `${nom} : Échap ne ferme pas le menu`);
-      await p.locator('.onglets [data-menu]').click(); await p.waitForTimeout(200); await p.locator('#menu .menu-x').click(); await p.waitForTimeout(200);
+      await toucherEnTete(p, '.barre [data-menu]', nom); await p.waitForTimeout(200); await p.locator('#menu .menu-x').click(); await p.waitForTimeout(200);
       ok(!(await p.locator('#menu').isVisible()), `${nom} : la croix ne ferme pas le menu`);
-      await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350); await p.locator('.onglets [data-chercher]').click(); await p.waitForTimeout(400);
+      await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350); await toucherEnTete(p, '.barre [data-chercher]', nom); await p.waitForTimeout(400);
       ok(await p.locator('.feuille-filtres').isVisible() && await p.evaluate(() => document.activeElement?.type === 'search'), `${nom} : « Chercher » n'ouvre pas la recherche et les filtres`);
       await p.keyboard.press('Escape'); await p.waitForTimeout(300);
       await p.goto(B + 'partenaires/#tarifs', { waitUntil: 'load' }); await p.waitForTimeout(500);

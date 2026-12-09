@@ -130,7 +130,7 @@ async function visiter(navigateur, c) {
         const q = deforme(cible.split(/[–—(@:|]/)[0].trim().split(/\s+/).slice(0, 3).join(' '));
         r.requete = q;
         const champ = p.locator('#recherche-hero:visible, #recherche:visible').first();
-        if (!(await champ.count())) { await act((f) => p.locator('nav.onglets [data-chercher]').first().click({ force: f })); }
+        if (!(await champ.count())) { await act((f) => p.locator('.barre [data-chercher], nav.onglets [data-chercher]').filter({ visible: true }).first().click({ force: f })); }
         // Panneau de recherche (mobile) : le bouton × doit être visible et touchable, même après avoir fait défiler la liste
         // (20/11/2026, vidéo du directeur : le × passait sous le champ de recherche).
         if (await p.locator('.feuille-filtres').count()) {
@@ -163,7 +163,7 @@ async function visiter(navigateur, c) {
         break; }
       case 'manger-tard': case 'partenaire': case 'nouveautes': case 'bien-sortir': {
         const cible = { 'manger-tard': 'manger-tard/', partenaire: 'partenaires/', nouveautes: 'mises-a-jour/', 'bien-sortir': 'bien-sortir/' }[c.intention];
-        const menu = p.locator('nav.onglets [data-menu]').first();
+        const menu = p.locator('.barre [data-menu], nav.onglets [data-menu]').filter({ visible: true }).first(); // 08/12/2026 : raccourcis dans l'en-tête sur téléphone
         if (await menu.isVisible().catch(() => false)) await act((f) => menu.click({ force: f }));
         // Le menu ouvert d'abord (le pied de page est derrière lui), sinon l'en-tête (ordinateur), sinon le pied de page.
         let lien = p.locator(`#menu:not([hidden]) a[href$="${cible}"]`).filter({ visible: true }).first();

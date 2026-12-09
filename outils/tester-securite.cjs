@@ -36,8 +36,13 @@ for (const bot of ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended']) if (!new 
   p.on('dialog', async (d) => { alerte = true; await d.dismiss(); }); window_ = null;
   const PIEGES = ['?q=%3Cimg%20src%3Dx%20onerror%3Dalert(1)%3E', '?q=%22%3E%3Cscript%3Ealert(1)%3C%2Fscript%3E', '#%3Cimg%20src%3Dx%20onerror%3Dalert(1)%3E', '?q=javascript:alert(1)', 'soirees-nice/?q=%3Csvg%20onload%3Dalert(1)%3E'];
   for (const u of PIEGES) {
+    // Scripts en ligne du site lui-même dans <main> (ex. réserve de place de « Pour ce soir », panel tour 8) : relevés sur la
+    // page sans piège ; tout autre script en ligne apparu dans <main> avec le piège est une injection (09/12/2026).
+    const scriptsMain = () => [...document.querySelectorAll('main script:not([src]):not([type])')].map((x) => x.textContent);
+    await p.goto(B + u.replace(/[?#].*$/, ''), { waitUntil: 'load' }); await p.waitForTimeout(300);
+    const propres = new Set(await p.evaluate(scriptsMain));
     await p.goto(B + u, { waitUntil: 'load' }); await p.waitForTimeout(500);
-    const injecte = await p.evaluate(() => !!document.querySelector('main img[src="x"], main svg[onload], main script:not([src]):not([type])'));
+    const injecte = await p.evaluate(() => !!document.querySelector('main img[src="x"], main svg[onload]')) || (await p.evaluate(scriptsMain)).some((t) => !propres.has(t));
     if (alerte || injecte) ko(`injection réussie avec ${u}`); alerte = false;
   }
   // Formulaire de contact : du code saisi n'est jamais exécuté ni inséré tel quel.

@@ -54,9 +54,14 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
   await etape('feuille + rotation', async () => {
     const c = await b.newContext({ ...devices['iPhone 13'] }); const p = await c.newPage(); erreurs(p, 'rotation');
     await p.goto(B); await p.locator('.liste .jour:not([hidden]) .carte:not([hidden])').nth(5).scrollIntoViewIfNeeded(); // 6e soirée visible (un vendredi chargé n'affiche qu'un jour avant « Voir plus ») await p.waitForTimeout(300);
-    // Mobile : la recherche et les filtres s'ouvrent depuis l'onglet « Chercher » de la barre du bas, où qu'on soit.
-    await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350); await p.locator('.onglets [data-chercher]').click(); await p.waitForTimeout(300);
-    ok(await p.locator('.feuille-filtres').count() === 1, 'rotation : l\'onglet « Chercher » n\'ouvre pas la feuille de filtres');
+    // Mobile : la recherche et les filtres s'ouvrent depuis la loupe « Chercher » de l'en-tête, où qu'on soit
+    // (08/12/2026 : la barre d'onglets du bas est retirée sur téléphone, ses raccourcis sont dans l'en-tête).
+    await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
+    { const bb = await p.locator('.barre [data-chercher]').boundingBox(); // appui sur place (sans défilement), l'en-tête collant doit être à l'écran
+      ok(bb && bb.y >= 0 && bb.y + bb.height <= await p.evaluate(() => innerHeight), 'rotation : le bouton « Chercher » de l\'en-tête n\'est pas à l\'écran au milieu de la liste');
+      if (bb) await p.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2); else await p.locator('.barre [data-chercher]').click(); }
+    await p.waitForTimeout(300);
+    ok(await p.locator('.feuille-filtres').count() === 1, 'rotation : le bouton « Chercher » de l\'en-tête n\'ouvre pas la feuille de filtres');
     await p.setViewportSize({ width: 1024, height: 700 }); await p.waitForTimeout(400);
     ok(await p.locator('.feuille-filtres').count() === 0 && await p.locator('.filtres-place .filtres').count() === 1, 'rotation : la feuille reste ouverte ou les filtres sont perdus en passant en grand écran');
     ok(!(await p.evaluate(() => document.documentElement.classList.contains('bloque'))), 'rotation : la page reste bloquée');
