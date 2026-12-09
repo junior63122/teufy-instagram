@@ -43,7 +43,7 @@ test('panel29 2 : en-tête d\'un lieu sans visuel : infos pratiques à droite, s
   assert.doesNotMatch(vide, /class="lieu-grille/);
   const m = css.match(/@media\(min-width:900px\)\{\.lieu-tete\.avec-infos\{([^}]*)\}/)?.[1] || '';
   assert.match(m, /display:grid;grid-template-columns:minmax\(0,1fr\) minmax\(340px,440px\)/);
-  assert.match(css, /@media\(min-width:980px\)\{\.lieu-grille\.seule\{grid-template-columns:minmax\(0,1fr\)\}\.lieu-grille\.seule>\.lieu-bloc:first-child\{position:static\}\.lieu-grille\.seule \.grille\{grid-template-columns:repeat\(auto-fill,minmax\(300px,1fr\)\)\}\}/,
+  assert.match(css, /@media\(min-width:980px\)\{\.lieu-grille\.seule\{grid-template-columns:minmax\(0,1fr\)\}\.lieu-grille\.seule>\.lieu-bloc:first-child\{position:static\}\.lieu-grille\.seule \.grille\{grid-template-columns:repeat\(auto-fill,minmax\(320px,1fr\)\)\}\}/,
     'la colonne des soirées ne devient pas collante ; 3 colonnes (texte des cartes compactes lisible)');
   // La grille rangée par le script (colonnes tassées) n'apparaît qu'une fois rangée : pas de cartes qui sautent (CLS 0,09 à 0,14 mesuré).
   assert.match(css, /@media\(min-width:980px\) and \(scripting:enabled\)\{\.lieu-grille\.seule \.grille:not\(\[data-tasse\]\)\{visibility:hidden;animation:lieu-montre 0s 1\.5s forwards\}\}/);
