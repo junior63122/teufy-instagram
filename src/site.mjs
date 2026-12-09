@@ -1709,6 +1709,10 @@ async function artistesDesSoirees({ soirees, log }) {
       cache[cleS(s)] = (x.artistes || []).filter((a) => a?.nom && a.nom.length >= 2 && a.nom.length <= 40 && texte.includes(sansAccent(a.nom))).slice(0, 8); }
     for (const s of lot) cache[cleS(s)] ??= [];
   }
+  // 09/12/2026 : les noms exclus (Rihanna, Picon, Ville de Bandol…, contenus/artistes-exclus.json) ne sont plus gardés dans le
+  // cache : l'IA du robot les relisait dans les descriptions (reprises de chansons, marques) et ils revenaient à chaque passage.
+  { const ex = new Set((lire(path.join(ROOT, 'contenus', 'artistes-exclus.json'), { noms: [] }).noms || []).map((x) => slugArtiste(x)));
+    for (const k of Object.keys(cache)) if (Array.isArray(cache[k])) cache[k] = cache[k].filter((a) => !ex.has(slugArtiste(a?.nom || ''))); }
   await writeFile(F, JSON.stringify(cache, null, 1) + '\n');
   const parNom = new Map();
   // 23/11/2026 (testeur fiches) : « DJ », « Le Live Toulon » (un lieu), « Psynaps-2 » (une soirée)… avaient une page artiste.

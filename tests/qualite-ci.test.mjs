@@ -17,3 +17,15 @@ test('taille demandée : celle de la carte, en paysage comme en hauteur', () => 
   assert.equal(taillesCarte({ affiche: 'a.jpg', dims: [1080, 1350] }), base);
   assert.equal(taillesCarte({ affiche: 'a.jpg', dims: [1080, 608] }), base);
 });
+
+// 09/12/2026 : le robot écrasait la page officielle d'une soirée (« lien_verifie », RFM Party 80 : page de l'office de tourisme)
+// par le lien de billetterie à chaque vérification des liens morts.
+test('vérification des liens morts : la page officielle déjà relevée est gardée', async () => {
+  const { retirerLiensMorts } = await import('../src/recherche.mjs');
+  const e = { url: 'https://www.ticketmaster.fr/fr/manifestation/x/idmanif/1', lien_verifie: 'https://provence-alpes-cotedazur.com/que-faire/x/' };
+  const f = { url: 'https://billets.example/y' };
+  await retirerLiensMorts([e, f], { log: () => {}, fetchFn: async () => ({ status: 200 }) });
+  assert.equal(e.lien_verifie, 'https://provence-alpes-cotedazur.com/que-faire/x/');
+  assert.equal(e.url_verifiee, e.url);
+  assert.equal(f.lien_verifie, f.url);
+});

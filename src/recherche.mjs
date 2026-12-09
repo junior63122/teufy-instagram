@@ -456,11 +456,13 @@ export async function lienMort(url, { fetchFn = fetch } = {}) {
   } catch { return false; }
 }
 export async function retirerLiensMorts(liste, { log = console.log, fetchFn = fetch, max = 120 } = {}) {
-  const a = liste.filter((e) => /^https?:\/\//.test(e.url || '') && e.lien_verifie !== e.url).slice(0, max);
+  // 09/12/2026 : l'adresse vérifiée est notée à part (url_verifiee) ; « lien_verifie » peut être la page officielle de la soirée
+  // (office de tourisme, site du lieu) et n'est plus écrasé par le lien de billetterie à chaque passage du robot (RFM Party 80).
+  const a = liste.filter((e) => /^https?:\/\//.test(e.url || '') && e.lien_verifie !== e.url && e.url_verifiee !== e.url).slice(0, max);
   let morts = 0;
   for (let i = 0; i < a.length; i += 8) await Promise.all(a.slice(i, i + 8).map(async (e) => {
     if (await lienMort(e.url, { fetchFn })) { morts++; e.offres = (e.offres || []).filter((o) => o.url !== e.url); e.url = e.offres?.[0]?.url || ''; }
-    else e.lien_verifie = e.url;
+    else { e.url_verifiee = e.url; if (!/^https?:\/\//.test(e.lien_verifie || '')) e.lien_verifie = e.url; }
   }));
   // Offres de billetterie (comparateur) : un lien mort n'est jamais montré (panel du 08/12/2026).
   const offres = liste.flatMap((e) => (e.offres || []).filter((o) => /^https?:\/\//.test(o.url || '') && o.url !== e.lien_verifie && !(e.offres_verifiees || []).includes(o.url)).map((o) => [e, o])).slice(0, max);
