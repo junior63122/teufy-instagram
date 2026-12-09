@@ -62,7 +62,7 @@ const motsFr = (s) => new Set((s.match(MOTS_FR) || []).map((x) => x.toLowerCase(
 
 test('les textes fixes du site sont repérés', () => {
   assert.ok(CLES.size > 200, `seulement ${CLES.size} textes trouvés : l'extraction des appels tr() est cassée`);
-  for (const x of ['Toutes les adresses pour manger tard', 'Où manger <em>après la boîte</em> ?', 'Boîtes de nuit, bars, rooftops et beach clubs de Montpellier à Menton, avec les plus actifs sur Instagram ces trois dernières semaines.', 'Clique sur « Billets »', 'Line-up', 'Bar à cocktails'])
+  for (const x of ['Toutes les adresses pour manger tard', 'Où manger <em>après la boîte</em> ?', "Boîtes de nuit, bars, rooftops et beach clubs de la Côte d'Azur, de Monaco et du Var, avec les plus actifs sur Instagram ces trois dernières semaines.", 'Clique sur « Billets »', 'Line-up', 'Bar à cocktails'])
     assert.ok(CLES.has(x), `texte non repéré : ${x}`);
 });
 
