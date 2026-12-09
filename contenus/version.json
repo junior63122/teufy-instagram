@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.05",
+   "date": "2026-12-09",
+   "titre": "Fiches plus claires",
+   "public": [
+    "Les soirées sans affiche ont une carte claire avec la date, l'heure et le lieu.",
+    "Les listes Manger tard et Restaurants sont plus lisibles, et le site se parcourt mieux au clavier."
+   ],
+   "notes": "Panel tour 14 : lot données (affiche-programme une seule fois par nuit, Nouvel An des Frenchy avec Weezevent et Frenchy Prod, RFM Party 80 avec Ticketmaster via le CRT, Zelli's/AREV retiré faute de source, minuit = 00:00 du lendemain pour Google, actus tutoyées et factuelles, complet au lieu de sold out, feu d'artifice sans style, titres génériques traduits, apostrophes, Cannes) ; lot site (accès fauteuil visible, billet date/styles/lieu à la place de l'image, listes compactes manger-tard et restaurants, recherche club/bar ce soir vers /ce-soir/?type=, festivals avec image d'abord, Ouverts ce soir à partir de 2 lieux, rangée finale sans trou, lien d'évitement, kit presse avec capture ordinateur et date de création, légende Programme du mois, Voir l'annonce pour les publications Instagram, types MIME du serveur local)."
+  },
+  {
    "numero": "2.07.04",
    "date": "2026-12-09",
    "titre": "Actus plus nettes",
