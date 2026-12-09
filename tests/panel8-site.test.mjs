@@ -156,7 +156,7 @@ test('panel8 : lot données branché : photos de lieu refusées, une photo par s
   assert.match(site, /import \{ photoLieuRefusee, unePhotoParSoiree \} from '\.\/photos-lieux\.mjs'/);
   assert.match(site, /!ressembleAffiche\(x\) && !photoLieuRefusee\(x\)/);
   assert.match(site, /unePhotoParSoiree\(soirees, \{ autres:/);
-  assert.match(site, /=== false && !photoLieuRefusee\(x\); \}\) \|\| ''/);
+  assert.match(site, /\|\| photoLieuRefusee\(x\)\) return false;/); // panel tour 12 : contrôle regroupé dans photoRelue
   const s = S({ billetterieOrga: { url: 'https://shotgun.live/fr/venues/le-club', compte: 'leclub' } });
   for (const l of LANGUES) assert.match(boutonOrga(s, l), /class="lien-orga"/, l); // libellé honnête : voir panel9-site.test.mjs
   assert.equal(boutonOrga({ ...s, url: 'https://dice.fm/event/x' }, 'fr'), ''); // jamais à côté de vrais billets

@@ -59,7 +59,7 @@ test('fiche soirée : en-tête + barre Billets, sans doublons (Quand / Où / Pri
   // Panel tour 10 : sans billetterie connue, plus de bouton « Rechercher sur le web » : une étiquette en contour dans l'en-tête
   // seulement, et pas de barre collante.
   assert.doesNotMatch(m, /Rechercher sur le web|google\.com\/search/);
-  assert.equal((m.match(/class="pas-billets bouton-infos">Billets pas encore annoncés<\/span>/g) || []).length, 1, 'en-tête seulement');
+  assert.equal((m.match(/class="pas-billets">Billets pas encore annoncés<\/span>/g) || []).length, 1, 'en-tête seulement');
   assert.doesNotMatch(m, /class="barre-billets"/);
   assert.match(fiche({ ...S, url: 'https://shotgun.live/fr/events/x' }), /<div class="barre-billets" hidden>[^]*>Billets<\/a><\/div>/);
   assert.match(m, /<span class="fc-prix">Prix non communiqué<\/span>/);

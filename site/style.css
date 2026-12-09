@@ -1568,6 +1568,9 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 /* Montage d'une seule ou deux affiches (fiche artiste) : centré, sans rotation forcée. */
 .collage.collage-1 img,.collage.collage-1:hover img{transform:translate(-50%,-50%)!important;width:min(340px,90%)!important;aspect-ratio:auto!important;object-fit:contain}
 .bloc-large>.petit{margin-top:14px;color:#b8b2a8;font-size:0.8125rem}
+/* Panel tour 12 : deux affiches de la page seulement (jamais complétées par d'autres soirées) : centrées en paire. */
+.hero .collage.collage-2 img,.hero .collage.collage-2 img:nth-child(2){transform:translate(calc(-50% + (var(--i) - .5) * 130px),-50%) rotate(calc((var(--i) - .5) * 7deg))}
+@media(max-width:979px){.hero .collage.collage-2 img,.hero .collage.collage-2 img:nth-child(2){width:110px;transform:translate(calc(-50% + (var(--i) - .5) * 96px),-50%) rotate(calc((var(--i) - .5) * 7deg))}}
 /* Fiche soirée : la colonne de l'affiche accueille « Y aller », « Le lieu » et « Ta nuit complète » (plus de vide sous
    l'affiche sur ordinateur) ; sur mobile, ces blocs viennent après les infos principales. */
 .fiche-aside{display:grid;gap:18px;align-content:start;min-width:0}
@@ -2002,7 +2005,7 @@ button.bouton{font-family:var(--texte)}
   .liste .carte .affiche{aspect-ratio:4/5!important;width:104px;max-height:none;height:auto;min-height:0;align-self:start;margin:10px 0 10px 10px;border-radius:10px;background:var(--nuit)}
   .liste .carte .affiche img.principale{position:absolute;inset:0;height:100%!important;width:100%;max-width:none!important;max-height:none!important;object-fit:contain}
   .liste .carte .affiche .vignette{position:absolute;inset:0;min-height:0}
-  .liste .carte .affiche .fond-flou,.liste .carte .affiche .date,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer,.liste .carte .actions .bouton-infos{display:none}
+  .liste .carte .affiche .fond-flou,.liste .carte .affiche .date,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer{display:none}
   .liste .carte .vignette small,.liste .carte .vignette b,.liste .carte .vignette .v-lieu{display:none}
   .liste .carte .vignette .illustration{font-size:0.75rem;right:4px;bottom:4px;padding:1px 5px}
   .liste .carte .coeur{top:6px;right:6px;left:auto;width:36px;height:36px}
@@ -2013,9 +2016,7 @@ button.bouton{font-family:var(--texte)}
   .liste .carte .meta .ou{flex-basis:100%;width:fit-content;max-width:100%;white-space:normal;overflow:visible;line-height:1.3}
   .liste .carte .actions{margin-top:4px}
   .liste .carte .actions .bouton{padding:7px 16px;font-size:0.875rem;min-height:36px}
-  .liste .carte .actions .bouton:not(.bouton-infos)~.lien{display:none}
   /* Panel tour 4 : un seul style de bouton sur les cartes (le bouton corail) ; « Voir la soirée » redevient un simple lien. */
-  .liste .carte .actions .bouton-infos~.lien{display:inline-flex;align-items:center;min-height:36px;padding:7px 4px;border-radius:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700;font-size:0.875rem}
   .haut{display:none!important}
   .agenda .filtres{padding-bottom:4px}
   .pas-ce-soir{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#ffffff10;font-weight:700;font-size:0.9375rem}
@@ -2380,7 +2381,7 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
   .compacte .carte .affiche{aspect-ratio:4/5!important;width:104px;max-height:none;height:auto;min-height:0;align-self:start;margin:10px 0 10px 10px;border-radius:10px;background:var(--nuit)}
   .compacte .carte .affiche img.principale{position:absolute;inset:0;height:100%!important;width:100%;max-width:none!important;max-height:none!important;object-fit:contain}
   .compacte .carte .affiche .vignette{position:absolute;inset:0;min-height:0}
-  .compacte .carte .affiche .fond-flou,.compacte .carte .affiche .date,.compacte .carte .affiche .ville-tag,.compacte .carte .affiche .moment-jour,.compacte .carte .accroche,.compacte .carte .demande,.compacte .carte .quand-long,.compacte .carte .meta .promo,.compacte .carte .meta .comparer,.compacte .carte .actions .bouton-infos{display:none}
+  .compacte .carte .affiche .fond-flou,.compacte .carte .affiche .date,.compacte .carte .affiche .ville-tag,.compacte .carte .affiche .moment-jour,.compacte .carte .accroche,.compacte .carte .demande,.compacte .carte .quand-long,.compacte .carte .meta .promo,.compacte .carte .meta .comparer{display:none}
   .compacte .carte .vignette small,.compacte .carte .vignette b,.compacte .carte .vignette .v-lieu{display:none}
   .compacte .carte .vignette .illustration{font-size:0.75rem;right:4px;bottom:4px;padding:1px 5px}
   .compacte .carte .coeur{top:6px;right:6px;left:auto;width:36px;height:36px}
@@ -2391,13 +2392,11 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
   .compacte .carte .meta .ou{flex-basis:100%;width:fit-content;max-width:100%;white-space:normal;overflow:visible;line-height:1.3}
   .compacte .carte .actions{margin-top:4px}
   .compacte .carte .actions .bouton{padding:7px 16px;font-size:0.875rem;min-height:36px}
-  .compacte .carte .actions .bouton:not(.bouton-infos)~.lien{display:none}
-  .compacte .carte .actions .bouton-infos~.lien{display:inline-flex;align-items:center;min-height:36px;padding:7px 4px;border-radius:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700;font-size:0.875rem}
 }
 /* 09/12/2026 (panel tour 10) ------------------------------------------------------------------------------------------- */
 /* Pas de billetterie connue : étiquette en contour, pas un bouton (jamais de gros bouton corail sans vraie billetterie). */
-.pas-billets{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px dashed #ffffff59;color:#e8e2d8;font-weight:700;font-size:0.875rem;line-height:1.2;cursor:default}
-.carte .pas-billets{border-color:#5f5a5366;color:#5f5a53}
+.pas-billets{display:inline-flex;align-items:center;min-height:24px;padding:0;color:#e8e2d8;font-weight:600;font-size:0.875rem;line-height:1.3;cursor:default}
+.carte .pas-billets{color:#5f5a53}
 /* Lien « Tu as l'affiche ? Envoie-la » sous la carte texte d'une fiche sans affiche. */
 .envoie-affiche{margin:0;padding:10px 16px 12px;font-size:0.875rem;color:#cfc8bd}
 .envoie-affiche a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:4px}
@@ -2456,3 +2455,48 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 html.pl .pl-place{display:flow-root}
 /* Panel tour 11 : libellé « Couper la neige » plus long que « Sans neige » : plus de place réservée dans le bandeau. */
 .bandeau-zone:has(>.arret-decor)>.bandeau-saison{padding-inline:12px 136px}
+/* Panel tour 12 (09/12/2026) : une seule action par carte dans les listes (Billets, Réserver (gratuit) ou Infos) ; « Voir la
+   soirée » ne reste que dans les suggestions compactes de la fiche, où le bouton est masqué. Étiquettes sans lien = texte simple. */
+.carte .actions .lien{display:none}
+@media(max-width:759px){.similaires .carte .actions .lien{display:inline}}
+/* Panel tour 12 (ordinateur : une grande tuile de date à gauche d'une seule carte, 1,5 soirée par écran) : dans les listes
+   d'agenda, cartes horizontales compactes (affiche, styles, nom, heure, prix, lieu, bouton) en grille, la date en bandeau
+   (tablette) ou en colonne étroite qui reste visible pendant la journée (ordinateur). */
+@media(min-width:760px){
+  .liste .jour{contain-intrinsic-size:auto 420px}
+  .liste .jour h2{font-size:1.75rem;margin:26px 0 12px}
+  .liste .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .liste .carte{display:grid;grid-template-columns:136px minmax(0,1fr);align-items:stretch;border-radius:18px}
+  .liste .carte .infos{min-width:0;padding:12px 14px 14px;gap:5px}
+  .liste .carte .affiche{aspect-ratio:4/5!important;width:124px;max-height:none;height:auto;min-height:0;align-self:start;margin:12px 0 12px 12px;border-radius:12px;background:var(--nuit)}
+  .liste .carte .affiche img.principale{position:absolute;inset:0;height:100%!important;width:100%;max-width:none!important;max-height:none!important;object-fit:contain}
+  .liste .carte .affiche .vignette{position:absolute;inset:0;min-height:0}
+  .liste .carte .affiche .fond-flou,.liste .carte .affiche .ville-tag,.liste .carte .affiche .moment-jour,.liste .carte .accroche,.liste .carte .demande,.liste .carte .quand-long,.liste .carte .meta .promo,.liste .carte .meta .comparer{display:none}
+  .liste .carte .vignette small,.liste .carte .vignette b,.liste .carte .vignette .v-lieu{display:none}
+  .liste .carte .coeur{top:8px;right:8px;left:auto;width:38px;height:38px}
+  .liste .carte h3{font-size:1.3125rem;padding-inline-end:40px;-webkit-line-clamp:2}
+  .liste .carte .genre{font-size:0.75rem;padding-inline-end:42px;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  .liste .carte .meta{gap:5px}
+  .liste .carte .meta span{font-size:0.8125rem;padding:3px 10px}
+  .liste .carte .meta .ou{max-width:100%;white-space:normal;overflow:visible;line-height:1.3}
+  .liste .carte .actions{margin-top:6px;padding-top:4px}
+  .liste .carte .actions .bouton{padding:8px 18px;font-size:0.9062rem;min-height:40px}
+  .liste .carte.solo-large{grid-column:auto!important}
+}
+@media(min-width:980px){
+  .liste .jour{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 22px;align-items:start;padding-top:18px;border-top:1px solid #ffffff14;margin-top:18px}
+  .liste .jour h2,.liste .jour:first-child h2{position:sticky;top:96px;margin:0;font-size:1.625rem;line-height:1.05;text-transform:none}
+  .liste .jour>.grille{min-width:0}
+}
+@media(min-width:1240px){.liste .grille{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Panel tour 12 (téléphone couché, 640x360 : la barre Billets fixe prenait 11 % de l'écran) : sur un écran bas, elle reste
+   dans la page, à sa place, toujours visible (aucun saut de mise en page). */
+@media(max-height:400px) and (min-height:300px) and (max-width:759px){.barre-billets,.barre-billets[hidden],html:has(.tete-btn) .barre-billets{position:static!important;display:flex!important;margin:16px 0;left:auto;right:auto;bottom:auto!important;box-shadow:none}}
+/* Panel tour 12 (/partenaires/ à 390 px : tuile « 6 langues » seule sur sa ligne) : jamais de tuile orpheline ; 3 preuves =
+   3 colonnes compactes, 4 = 2 x 2. */
+.tarifs-preuves[style*="--n"]{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+@media(max-width:479px){.tarifs-preuves[style*="--n"] li{padding:12px 9px}.tarifs-preuves[style*="--n"] b{font-size:1.375rem}.tarifs-preuves[style*="--n"] span{font-size:0.75rem}}
+/* Panel tour 12 (ordinateur 1440 px : « Trier » seul sur une 2e ligne) : le tri suit le compteur, à droite de la barre. */
+@media(min-width:760px){.menus .filtre[data-bloc="tri"]{margin-inline-start:auto}.menus .filtre[data-bloc="tri"]~.nb-res{margin-inline-start:4px}}
+/* Panel tour 12 : le texte des cartes compactes ne touche plus l'affiche (la colonne comptait la vignette sans sa marge). */
+@media(max-width:759px){.liste .carte,.compacte .carte{grid-template-columns:114px minmax(0,1fr)}}

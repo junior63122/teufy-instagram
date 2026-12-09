@@ -99,11 +99,11 @@ test('panel11 4b : « non précisé » dans les infos pratiques, accès fauteuil
   assert.match(m, /nc-pratique"><span class="nc-ligne"><b>Non précisé par l&#39;organisateur<\/b>[\s\u00a0]: âge minimum, heure de fin\.<\/span>/);
   for (const l of LANGUES) assert.ok(fiche(S(), { lang: l }).includes('class="y-note nc-pratique"'), l);
   assert.match(css, /\.y-note\.nc-pratique\{font-size:0\.9375rem/);
-  // Gratuit : « Infos » à la place de « Billets », sur la fiche et sur la carte.
+  // Gratuit sur une billetterie : panel tour 12, « Réserver (gratuit) » à la place de « Billets », sur la fiche et sur la carte.
   const g = S({ prix: 0, url: 'https://shotgun.live/fr/events/gratuit' });
-  assert.match(fiche(g), /<a class="bouton" href="https:\/\/shotgun\.live\/fr\/events\/gratuit"[^>]*>Infos<\/a>/);
+  assert.match(fiche(g), /<a class="bouton" href="https:\/\/shotgun\.live\/fr\/events\/gratuit"[^>]*>Réserver \(gratuit\)<\/a>/);
   assert.doesNotMatch(fiche(g).slice(0, fiche(g).indexOf('</header>')), />Billets<\/a>/);
-  assert.match(P.carte(g, { t: TXT.fr, base: '', lang: 'fr' }), />Infos<\/a>/);
+  assert.match(P.carte(g, { t: TXT.fr, base: '', lang: 'fr' }), />Réserver \(gratuit\)<\/a>/);
   assert.match(P.carte(S({ url: 'https://shotgun.live/fr/events/x' }), { t: TXT.fr, base: '', lang: 'fr' }), />Billets<\/a>/);
   assert.match(css, /\.carte p\.autres-dates\{font-family:var\(--texte\);font-size:0\.8125rem;font-weight:600/);
 });
@@ -113,7 +113,8 @@ test('panel11 5 : accueil 375 px : « Plus de filtres » dans le flux ; « Ouver
   const cartes = Array.from({ length: 9 }, (_, i) => `<article class="carte" data-id="c${i}"></article>`);
   const html = `<div class="liste">\n<section class="jour" data-jour="a"><h2>A</h2><div class="grille">${cartes.slice(0, 4).join('\n')}</div></section>\n<section class="jour" data-jour="b"><h2>B</h2><div class="grille">${cartes.slice(4).join('\n')}</div></section>\n  <p class="vide" id="aucune" hidden>x</p>\n  </div>`;
   const r = apresCartes(html, '<div id="pcs-place"></div>', 6);
-  assert.ok(r.indexOf('id="pcs-place"') > r.indexOf('data-id="c5"') && r.indexOf('id="pcs-place"') < r.indexOf('data-id="c6"'));
+  // Panel tour 12 : jamais au milieu d'une journée (avant la journée qui contient la 6e carte).
+  assert.ok(r.indexOf('id="pcs-place"') > r.indexOf('data-id="c3"') && r.indexOf('id="pcs-place"') < r.indexOf('<section class="jour" data-jour="b"'));
   // La 6e carte finit une journée : le bloc va avant la journée suivante (jamais entre un titre de jour et ses cartes).
   const r2 = apresCartes(html, '<div id="pcs-place"></div>', 4);
   assert.ok(r2.indexOf('id="pcs-place"') < r2.indexOf('<section class="jour" data-jour="b"') && r2.indexOf('id="pcs-place"') > r2.indexOf('data-id="c3"'));
@@ -165,7 +166,7 @@ test('panel11 8 : « Envoie-la » : champ affiche en premier avec le curseur ; c
   assert.doesNotMatch(site, /<input name="\w+" type="url"(?![^>]*dir="ltr")/);
   assert.match(site, /<input name="date" type="date" dir="ltr">/);
   assert.equal(nomVignette({ nom: "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez", lieu: '' }), "Nouvel An Saint-Sylvestre au Zelli's Club");
-  assert.equal(nomVignette({ nom: 'PONY / RUN', lieu: '' }), 'PONY / RUN');
+  assert.equal(nomVignette({ nom: 'PONY / RUN', lieu: '' }), 'Pony / Run'); // panel tour 12 : casse propre à l'affichage
   P.vignetteTexte(true);
   const v = P.vignette(S({ nom: "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez", affiche: '' }), '', TXT.fr, 'fr');
   assert.doesNotMatch(v, /Club \//);

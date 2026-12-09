@@ -35,7 +35,7 @@ test('panel10 1 : /nouvel-an/ (page d\'un seul jour) : réservables avec vraie a
 test('panel10 2 : jamais de gros bouton corail sans billetterie : « Billets pas encore annoncés » en contour, compte du lieu, pas de barre collante', () => {
   const sans = fiche(S({ affiche: '', lieu: 'Le Dix-Huit' }), [{ nom: 'Le Dix-Huit', slug: 'le-dix-huit', instagram: 'leclub_nice', ville: 'Nice' }]);
   assert.doesNotMatch(sans, /Rechercher sur le web|google\.com\/search/);
-  assert.match(sans, /<p class="fiche-cle-actions"><span class="pas-billets bouton-infos">Billets pas encore annoncés<\/span><a class="lien-orga" href="https:\/\/www\.instagram\.com\/leclub_nice\/"[^>]*>Suivre l&#39;annonce sur @leclub_nice<\/a>/);
+  assert.match(sans, /<p class="fiche-cle-actions"><span class="pas-billets">Billets pas encore annoncés<\/span><a class="lien-orga" href="https:\/\/www\.instagram\.com\/leclub_nice\/"[^>]*>Suivre l&#39;annonce sur @leclub_nice<\/a>/);
   assert.doesNotMatch(sans, /class="barre-billets"/);
   // Publication Instagram connue : « Infos » en contour (plus en corail), pas de barre collante.
   const infos = fiche(S({ url: 'https://www.instagram.com/p/abc/' }));
@@ -43,11 +43,13 @@ test('panel10 2 : jamais de gros bouton corail sans billetterie : « Billets pas
   assert.doesNotMatch(infos, /class="barre-billets"/);
   // Vraie billetterie : bouton corail + barre collante.
   assert.match(fiche(S({ url: 'https://shotgun.live/fr/events/x' })), /<div class="barre-billets" hidden>[^]*<a class="bouton" href="https:\/\/shotgun\.live/);
-  // Carte de l'agenda : étiquette, jamais un lien de recherche.
+  // Carte de l'agenda : jamais un lien de recherche ; panel tour 12 : bouton « Infos » vers la fiche (une seule action par carte),
+  // l'étiquette « Billets pas encore annoncés » reste sur la fiche, en texte simple (plus de bordure en pointillés).
   const c = P.carte(S(), { t: TXT.fr, base: '', lang: 'fr' });
-  assert.match(c, /<span class="pas-billets bouton-infos">Billets pas encore annoncés<\/span><a class="lien"/);
-  for (const l of LANGUES) { assert.ok(PAS_BILLETS[l] && SUIVRE_ANNONCE[l]('x').includes('@x'), l); assert.match(P.carte(S(), { t: TXT[l], base: '', lang: l }), new RegExp(`>${PAS_BILLETS[l]}</span>`), l); }
-  assert.match(css, /\.pas-billets\{[^}]*border:1\.5px dashed/);
+  assert.match(c, /<p class="actions"><a class="bouton contour bouton-infos" href="soiree\/[^"]+\/"/);
+  assert.doesNotMatch(c, /google\.com\/search/);
+  for (const l of LANGUES) { assert.ok(PAS_BILLETS[l] && SUIVRE_ANNONCE[l]('x').includes('@x'), l); assert.match(fiche(S({ affiche: '' }), [], l), new RegExp(`>${PAS_BILLETS[l]}</span>`), l); }
+  assert.doesNotMatch(css, /\.pas-billets\{[^}]*dashed/);
   assert.match(css, /\.carte \.bouton\.contour\.bouton-infos\{color:var\(--nuit\)/); // contour lisible sur la carte crème
 });
 

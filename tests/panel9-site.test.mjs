@@ -38,7 +38,7 @@ test('panel9 : image de partage d\'une fiche sans affiche : jamais la photo de M
   assert.match(site, /image: imagePartage\(s\), ld: \[jsonEvent/);
   assert.match(site, /PARTAGE_ACTIF = true;[^\n]*\n  let pages = rendre\(\);/);
   const tx = textesPartage(S({ nom: 'X-Mas Party by Nightcore : Hard Techno Christmas Special Edition', debut: '2026-12-26T20:00:00Z', lieu: "L'Antre", ville: 'Nice' }));
-  assert.equal(tx.date, '26.12.2026');
+  assert.equal(tx.date, '26.12.2026 · TECHNO'); // panel tour 12 : le style connu suit la date
   assert.ok(tx.nom.length <= 3 && tx.nom.every((x) => x.length <= 25));
   assert.equal(tx.lieu, "L'Antre, Nice");
   assert.deepEqual(lignesPartage('Un deux trois', 25, 3), ['Un deux trois']);

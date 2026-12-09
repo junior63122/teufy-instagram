@@ -184,7 +184,7 @@ test('panel4 : « Bar à cocktails » et les types de lieux traduits à la main 
 
 // --- 13. Un seul style de bouton sur les cartes --------------------------------------------------------------------------
 test('panel4 : cartes : « Voir la soirée » n\'est plus un second bouton noir à côté du bouton corail', () => {
-  const r = css.match(/\.liste \.carte \.actions \.bouton-infos~\.lien\{([^}]*)\}/)[1];
-  assert.doesNotMatch(r, /background:var\(--nuit\)/);
-  assert.match(r, /background:none/);
+  // Panel tour 12 : une seule action par carte ; « Voir la soirée » n'est plus affiché du tout dans les listes.
+  assert.match(css, /\.carte \.actions \.lien\{display:none\}/);
+  assert.doesNotMatch(css, /\.liste \.carte \.actions \.bouton-infos~\.lien\{[^}]*background:var\(--nuit\)/);
 });
