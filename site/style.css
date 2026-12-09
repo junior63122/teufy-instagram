@@ -2955,7 +2955,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 @media(min-width:980px){
   .lieu-grille.seule{grid-template-columns:minmax(0,1fr)}
   .lieu-grille.seule>.lieu-bloc:first-child{position:static}
-  .lieu-grille.seule .grille{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))} /* 3 colonnes : texte des cartes compactes lisible */
+  .lieu-grille.seule .grille{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))} /* 3 colonnes : texte des cartes compactes lisible */
 }
 /* Panel tour 29 (autres : /ce-soir/ mesurait 43 000 px au chargement pour 11 000 px de contenu) : la section des lieux ouverts
    gardait en content-visibility la taille « souvenir » d'avant le tri du script (57 fiches masquées sur 67). Elle est mise en
