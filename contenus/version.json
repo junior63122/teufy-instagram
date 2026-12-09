@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.09",
+   "date": "2026-12-09",
+   "titre": "Fiches plus fiables",
+   "public": [
+    "Plus jamais de prix ou d'heure qui ne viennent pas de la source de la soirée.",
+    "Sur ordinateur, l'affiche est à côté du titre ; Ce soir montre les prochaines soirées datées."
+   ],
+   "notes": "Panel tour 18 : lot données (champSansSource dans les 3 fusions : saisie équipe sans prix ne reçoit pas le prix d'une autre source, pas de fin sans début ; date T00:00:00Z lue sans heure (heureAbsente) ; description d'une autre soirée du lieu retirée (Révoltek) ; couverture de reel jamais affiche sauf nom lu ; Voir la soirée seulement si lieu + date écrits et une seule soirée ; conso incluse retirée ; organisateurNonPrecise) ; lot site (Ce soir : Prochaines soirées datées, message lisible, puces à 0 masquées ; bandeau Noël sur une ligne ; /after/ compact, visuel d'abord ; 1re carte du jour avec visuel ; fiche ordinateur en grille affiche + titre ; /manger-tard/ 3 adresses à droite ; /noel/ Ailleurs compact ; recherche Nouvel An et 1 résultat ; gay bar 5 lieux ; titres traduits sur /en/clubs-bars/ ; Organisateur non précisé · C'est toi ?). Twiga retiré à la main (prix et heure sans source, photo avec du vin)."
+  },
+  {
    "numero": "2.07.08",
    "date": "2026-12-09",
    "titre": "Plus lisible, plus juste",
