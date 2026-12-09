@@ -174,7 +174,8 @@ function cleMotif(brut) { const c = String(brut || '').trim().toLowerCase().repl
 // (aPreciser) : sans message, Teufy ne sait pas quoi corriger.
 function champManquant({ nom = '', message = '', motif = '', aPreciser = [] } = {}) {
   if (!String(nom).trim()) return ['nom', 'nom'];
-  if (!String(message).trim() && (!motif || aPreciser.includes(motif))) return [motif ? 'correction' : 'message', 'message'];
+  // Panel tour 27 : « Je suis l'organisateur » (orga) sans message : son propre message (dire ce qu'il veut faire).
+  if (!String(message).trim() && (!motif || aPreciser.includes(motif))) return [motif === 'orga' ? 'orga' : motif ? 'correction' : 'message', 'message'];
   return null;
 }
 // Panel tour 24 (concurrents : trous de 340 à 400 px sous La Spicy / Je-Dis-Techno et Shaï Hulud / Honey, accueil sur ordinateur) :
@@ -2032,12 +2033,12 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // le nom, la date et la billetterie de la soirée dans l'adresse : ils préremplissent le formulaire, qui arrive en haut de l'écran
   // (et y reste quand les images au-dessus finissent de charger).
   { const f = document.querySelector('#contact .form-contact'), q = new URLSearchParams(location.search);
-    if (f && (q.get('soiree') || q.get('date') || q.get('billetterie'))) {
+    if (f && (q.get('soiree') || q.get('date') || q.get('billetterie') || q.get('lieu'))) {
       const mettre = (k, v) => { const c = f.elements[k]; if (c && v && !c.value) c.value = v; };
       mettre('soiree', (q.get('soiree') || '').slice(0, 120));
       // 09/12/2026 (panel tour 10) : nom de l'organisateur, compte Instagram et ville connus de la fiche ; « Tu as l'affiche ? »
       // prépare aussi le message (l'affiche part en lien ou en pièce jointe dans la conversation Instagram ou l'e-mail).
-      mettre('nom', (q.get('orga') || '').slice(0, 120));
+      mettre('nom', (q.get('orga') || q.get('lieu') || '').slice(0, 120)); // panel tour 27 : « Corrige la fiche » d'une adresse (?lieu=)
       if (/^@?[A-Za-z0-9._]{1,30}$/.test(q.get('insta') || '')) mettre('insta', `@${q.get('insta').replace(/^@/, '')}`);
       mettre('ville', (q.get('ville') || '').replace(/[<>]/g, '').slice(0, 60));
       if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
@@ -2069,7 +2070,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const aPreciser = (f.dataset.aPreciser || '').split(' ').filter(Boolean), exemple0 = msg?.placeholder || '';
     const cleChoisie = () => (motif?.value ? motif.selectedOptions?.[0]?.dataset.cle || 'autre' : '');
     // Motif « Corriger… » : message obligatoire, avec un exemple de ce qu'il faut écrire (panel tour 26).
-    if (motif && msg) { const maj = () => { const c = cleChoisie(), p = aPreciser.includes(c); msg.required = !c || p; msg.placeholder = p && f.dataset.exemple ? f.dataset.exemple : exemple0; }; motif.addEventListener('change', maj); maj(); }
+    if (motif && msg) { const maj = () => { const c = cleChoisie(), p = aPreciser.includes(c); msg.required = !c || p; msg.placeholder = p && c === 'orga' && f.dataset.exempleOrga ? f.dataset.exempleOrga : p && f.dataset.exemple ? f.dataset.exemple : exemple0; }; motif.addEventListener('change', maj); maj(); }
     f.addEventListener('input', (e) => { e.target?.setCustomValidity?.(''); }); // message de champ invalide effacé dès qu'on corrige
     f.addEventListener('submit', (e) => { e.preventDefault(); f.querySelector('[data-envoi]')?.click(); });
     f.querySelectorAll('[data-envoi]').forEach((b) => b.addEventListener('click', (e) => {
@@ -2080,7 +2081,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       // Panel tour 23 (organisateurs) : un motif choisi (« Corriger la date ou l'heure »…) suffit, le message devient facultatif.
       // Panel tour 26 : le message d'erreur désigne le champ vide (jamais « Indique ton nom » quand le nom est rempli).
       const manque = champManquant({ nom: v(c1), message: v(c2), motif: cleChoisie(), aPreciser });
-      if (manque) { e.preventDefault(); dire({ nom: f.dataset.manqueNom, message: f.dataset.manqueMessage, correction: f.dataset.manqueCorrection }[manque[0]] || f.dataset.manque, false); f.elements[manque[1] === 'nom' ? c1 : c2]?.focus(); return; }
+      if (manque) { e.preventDefault(); dire({ nom: f.dataset.manqueNom, message: f.dataset.manqueMessage, correction: f.dataset.manqueCorrection, orga: f.dataset.manqueOrga }[manque[0]] || f.dataset.manque, false); f.elements[manque[1] === 'nom' ? c1 : c2]?.focus(); return; }
       // Contrôle terrain 09/12 (« Lien de billetterie : pas une url », « Date de la soirée : 1 janvier 2020 » acceptés : le clic sur le
       // lien contourne la validation du navigateur) : lien invalide ou date passée refusés, avec le message du navigateur.
       const invalide = champInvalide(f, new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), langueCourte());

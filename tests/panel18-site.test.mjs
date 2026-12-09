@@ -28,7 +28,7 @@ test('panel18 1 : /ce-soir/ sans soirée ce soir : en-tête « Prochaines soiré
   assert.match(hero, /<p class="hp-titre">Prochaines <em>soirées<\/em><\/p>/, 'légende visible');
   assert.doesNotMatch(hero, /class="collage/, 'plus d\'affiches d\'autres soirs sans légende');
   assert.equal((hero.match(/class="hp-soiree"/g) || []).length, 3);
-  assert.match(hero, /<small>[^<]*1[123][^<]*· Nice<\/small>/, 'chaque affiche porte sa date et sa ville');
+  assert.match(hero, /<small><bdi>[^<]*1[123][^<]*<\/bdi> <span class=\"hp-ville\">· <bdi>Nice<\/bdi><\/span><\/small>/, 'chaque affiche porte sa date et sa ville (panel tour 27 : isolées pour l\'arabe)');
   // Le titre reste visible sur téléphone.
   assert.match(css, /@media\(max-width:979px\)\{\.hero\.hero-soir-proch \.hero-prochaines \.hp-titre\{display:block/);
 });

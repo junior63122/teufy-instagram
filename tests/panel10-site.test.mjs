@@ -59,7 +59,7 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
   const l = lienOrganisateur({ t: TXT.fr, base: '../../', s });
   assert.match(l, /&amp;orga=Nightcore\+Music&amp;insta=%40nightcore_musicoff&amp;ville=Nice(?:&amp;motif=orga)?#contact"/); // panel tour 26 : « Je suis l'organisateur » présélectionné, en dernier
   assert.doesNotMatch(lienOrganisateur({ t: TXT.fr, s: S({ instagram: 'x"><script>' }) }), /insta=/);
-  assert.match(app, /mettre\('nom', \(q\.get\('orga'\) \|\| ''\)\.slice\(0, 120\)\);/);
+  assert.match(app, /mettre\('nom', \(q\.get\('orga'\) \|\| q\.get\('lieu'\) \|\| ''\)\.slice\(0, 120\)\);/); // panel tour 27 : aussi le nom d'une adresse (?lieu=)
   assert.match(app, /if \(\/\^@\?\[A-Za-z0-9\._\]\{1,30\}\$\/\.test\(q\.get\('insta'\) \|\| ''\)\) mettre\('insta'/);
   assert.match(app, /mettre\('ville', /);
   assert.match(css, /#contact\.contact-pro\{scroll-margin-top:calc\(var\(--barre\) \+ 12px\)\}/);
