@@ -1,5 +1,5 @@
 {
- "le": "2026-12-09T11:18:12.328Z",
+ "le": "2026-12-09T12:17:46.050Z",
  "total": 65,
  "sans_image": [
   {
@@ -21,6 +21,24 @@
    "url": "https://shotgun.live/fr/events/ben-carter"
   },
   {
+   "id": "take-control-2026-12-12",
+   "nom": "Take Control",
+   "jour": "2026-12-12",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/event/take-control/"
+  },
+  {
+   "id": "kompa-raboday-2026-12-12",
+   "nom": "Kompa Raboday",
+   "jour": "2026-12-12",
+   "lieu": "Boka Club",
+   "ville": "Toulon",
+   "instagram": "sowetolesprit",
+   "url": "https://www.instagram.com/reel/DgnpO6lzQ83/"
+  },
+  {
    "id": "le-mome-et-adame-2026-12-18",
    "nom": "LE MOME & ADAME",
    "jour": "2026-12-18",
@@ -28,6 +46,15 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/le-mome-et-adame-billet/idmanif/676342"
+  },
+  {
+   "id": "more-than-dream-2026-12-18",
+   "nom": "More Than Dream",
+   "jour": "2026-12-18",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/event/more-than-dream/"
   },
   {
    "id": "les-bonnes-franquettes-christmas-2026-12-19",
@@ -39,22 +66,13 @@
    "url": "https://shotgun.live/events/les-bonnes-franquettes-christmas"
   },
   {
-   "id": "mansory-muzik-2026-12-27",
-   "nom": "MANSORY MUZIK",
-   "jour": "2026-12-27",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://shotgun.fr/lantre"
-  },
-  {
-   "id": "nouvel-an-ininterrompu-2026-12-31",
-   "nom": "Nouvel An ininterrompu",
-   "jour": "2026-12-31",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": ""
+   "id": "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
+   "nom": "Santa's House Party — Sud'Spicious X Glass Club",
+   "jour": "2026-12-21",
+   "lieu": "Glass Club Cannes",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/santa-s-house-party"
   },
   {
    "id": "aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31",

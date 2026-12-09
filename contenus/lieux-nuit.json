@@ -443,7 +443,21 @@
      "https://maps.apple.com/place?place-id=I1F7CB79B343BF52A"
     ]
    },
-   "typeOsm": "bar"
+   "typeOsm": "bar",
+   "fusion": [
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
+    }
+   ],
+   "noms": [
+    "Poupoune",
+    "Poupoune Bandol"
+   ],
+   "alias": [
+    "poupoune-bandol-bandol"
+   ]
   },
   {
    "nom": "Le Nautic",
@@ -748,7 +762,7 @@
    "score": 0
   },
   {
-   "nom": "No Stress",
+   "nom": "No Stresss",
    "type": "club",
    "ville": "La Seyne-sur-Mer",
    "adresse": "715 avenue Charles de Gaulle, La Seyne-sur-Mer",
@@ -760,7 +774,7 @@
    "prochaines": [],
    "soirs": [],
    "insta": null,
-   "slug": "no-stress-la-seyne-sur-mer",
+   "slug": "no-stresss-la-seyne-sur-mer",
    "score": 0
   },
   {
