@@ -99,10 +99,11 @@ test("réveillons relus sur la publication officielle du lieu (Twiga, Bulldog Po
   assert.match(bull.start, /^2026-12-31T22:00/);
   // Fusion avec l'annonce de la recherche web (confiance 0,8, « 100 € » sans source) : la saisie de l'équipe l'emporte, prix vide gardé.
   const web = { source: 'web', name: 'Twiga Monte-Carlo – Étoile Dinner Show', start: '2026-12-31T19:00:00.000Z', venue: 'Twiga Monte-Carlo', city: 'Monaco', url: 'https://www.twigaworld.com', price: 100, confiance: 0.8 };
-  const m = { ...twiga, source: 'teufy', start: '2026-12-31T19:00:00.000Z', manuel: true };
+  const fixe = { name: "New Year's Eve : Étoile Dinner Show", venue: 'Twiga Monte-Carlo', city: 'Monaco', url: 'https://www.instagram.com/p/Dgft_sWBVwC/', price: null, heure_inconnue: true }; // fixture (entrée retirée des données au tour 18)
+  const m = { ...fixe, source: 'teufy', start: '2026-12-31T19:00:00.000Z', manuel: true };
   const [x, ...reste] = fusionnerMemeNuit([web, m]);
   assert.equal(reste.length, 0);
-  assert.equal(x.name, twiga.name);
+  assert.equal(x.name, fixe.name);
   assert.equal(x.source, 'teufy');
   assert.equal(x.price, null);
 });
