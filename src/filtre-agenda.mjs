@@ -1056,7 +1056,7 @@ export function billetterieOrganisateur(e, { comptes = (COMPTES_VERIFIES ??= lir
 // liens (Linktree…), un réseau social ni une page de billetterie (souvent une autre soirée) ; un seul site, sinon rien.
 const PAS_SITE_LIEU = /(?:^|\.)(?:linktr\.ee|linkin\.bio|beacons\.ai|lnk\.bio|bio\.link|campsite\.bio|taplink\.cc|linkfly\.to|allmylinks\.com|carrd\.co|instagram\.com|facebook\.com|fb\.me|tiktok\.com|wa\.me|whatsapp\.com|bit\.ly|t\.co|youtube\.com|spotify\.com|soundcloud\.com|google\.[a-z.]+|goo\.gl)$/i;
 const compact = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
-export function siteDuLieu(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/comptes-verifies.json', {})), lieux = lire('contenus/comptes-lieux.json', {}), confirmes = comptesConfirmes } = {}) {
+export function siteDuLieu(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/comptes-verifies.json', {})), lieux = lire('contenus/comptes-lieux.json', {}), confirmes = comptesConfirmes, fiches = undefined } = {}) {
   if (!e || e.site_lieu || e.billetterie_organisateur || !e.venue) return e;
   if (BILLETTERIES.test(e.url || '') || (e.offres || []).some((o) => BILLETTERIES.test(o?.url || ''))) return e;
   const v = compact(e.venue);
@@ -1071,7 +1071,28 @@ export function siteDuLieu(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/c
     if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u)) continue;
     sites.add(u.replace(/\/$/, ''));
   }
-  return sites.size === 1 ? { ...e, site_lieu: [...sites][0] } : e;
+  if (sites.size === 1) return { ...e, site_lieu: [...sites][0] };
+  if (sites.size) return e;
+  // Panel tour 25 (lot données, fiches avec Instagram comme seul bouton) : sans compte vérifié qui le donne, le site officiel du lieu
+  // relevé dans nos fiches de lieux (OpenStreetMap, relevé des lieux, saisie de l'équipe) quand le nom du lieu et la ville
+  // correspondent exactement ; jamais une page de liens, un réseau social ou une billetterie ; sinon rien (Instagram reste).
+  const u = siteDeNosLieux(e, fiches);
+  return u ? { ...e, site_lieu: u } : e;
+}
+let FICHES_LIEUX = null;
+const fichesLieux = () => (FICHES_LIEUX ??= ['contenus/lieux-nuit.json', 'contenus/lieux-osm.json', 'contenus/lieux-manuels.json'].flatMap((f) => (lire(f, {}).lieux || []).filter((l) => l && !l.retirer && l.site)));
+export function siteDeNosLieux(e = {}, fiches = fichesLieux()) {
+  const v = compact(String(e.venue || '').replace(/^(?:le|la|les|l['’])\s*/i, '')), ville = compact(e.city || e.ville || '').slice(0, 5);
+  if (v.length < 4) return '';
+  const sites = new Set();
+  for (const l of fiches || []) {
+    if (compact(String(l.nom || '').replace(/^(?:le|la|les|l['’])\s*/i, '')) !== v || (ville && l.ville && compact(l.ville).slice(0, 5) !== ville)) continue;
+    const u = String(l.site || '').trim().replace(/^http:/, 'https:');
+    let hote = ''; try { hote = new URL(u).hostname.replace(/^www\./, ''); } catch { continue; }
+    if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u)) continue;
+    sites.add(u.replace(/\/$/, ''));
+  }
+  return sites.size === 1 ? [...sites][0] : '';
 }
 
 // --- Tout ensemble ------------------------------------------------------------------------------------------------------
@@ -1302,6 +1323,45 @@ export function actuPassee(a, now = new Date()) {
 }
 /** Une actu dont l'événement est passé sort de la une : elle passe après les autres (ordre gardé de part et d'autre). */
 export const rangerActus = (actus = [], now = new Date()) => [...actus.filter((a) => !actuPassee(a, now)), ...actus.filter((a) => actuPassee(a, now))];
+// Panel tour 25 (lot données, actu Magnolia : « avec champagne » dans le chapô et le texte) : l'alcool n'est jamais mis en avant dans
+// le texte d'une actu. L'élément d'une énumération qui n'est qu'un alcool (« champagne », « du champagne », « cocktails ») est retiré
+// de la phrase, sans rien ajouter (« avec champagne, créations spéciales et ambiance festive » → « avec créations spéciales et
+// ambiance festive »). Une phrase dont l'alcool est le sujet ne se répare pas : elle part.
+const ALCOOL_SEUL = new RegExp(String.raw`^(?:(?:avec|incluant|dont|et|ou|plus|sans oublier)\s+)?(?:(?:du|de la|de l'|des|de|d'|le|la|les|l'|un|une|ses|leurs?|nos|vos)\s*)?(?:${ALCOOLS}|shots?|spritz|mojitos?|prosecco|ap[eé]ritifs?|ap[eé]ros?|drinks?|boissons? alcoolis[ée]es?)(?:\s+(?:signatures?|maison|offerts?|à volont[eé]|fruit[ée]s?|frais|premium|millésim[ée]s?|de qualit[eé]|sp[ée]cia(?:l|le|les|ux)|du moment|exclusifs?|exclusives?))*(?:\s+(?:nomm[ée]e?|appel[ée]e?|baptis[ée]e?)\s+.+)?$`, 'i');
+const PREPO = /^(avec|incluant|dont|plus|sans oublier)\s+/i;
+// « le cocktail Miami Vice » : un alcool suivi de son nom propre compte aussi.
+const alcoolSeul = (x) => ALCOOL_SEUL.test(x) || ALCOOL_SEUL.test(String(x).replace(/(?:\s+\p{Lu}[\p{L}'’-]*){1,3}$/u, ''));
+export function sansAlcoolTexte(s = '') {
+  return String(s || '').split(/(?<=[.!?])\s+/).map((ph) => {
+    if (!RE_ALCOOLS.test(ph) && !/\b(?:shots?|spritz|mojitos?|prosecco)\b/i.test(ph)) return ph;
+    const fin = (ph.match(/[.!?]+$/) || [''])[0], corps = ph.slice(0, ph.length - fin.length);
+    // Morceaux séparés par « , » « et » « & » (énumération), séparateurs gardés.
+    const parts = corps.split(/(,\s+|\s+et\s+)/);
+    const items = [], seps = [];
+    for (let i = 0; i < parts.length; i += 2) { items.push(parts[i]); if (i + 1 < parts.length) seps.push(parts[i + 1]); }
+    const garde = [];
+    let prepo = '', change = false, etPerdu = false;
+    items.forEach((it, i) => {
+      const t = it.trim(), sep = i ? seps[i - 1] : '';
+      if (alcoolSeul(t)) { change = true; if (/\bet\b/.test(sep) || /\bet\b/.test(seps[i] || '')) etPerdu = true; const p = (t.match(PREPO) || [])[1]; if (p && !prepo) prepo = p; return; }
+      // Fin de morceau « … élégante avec du champagne » : la fin alcoolisée part, la préposition passe au morceau suivant.
+      const m = t.match(new RegExp(String.raw`^(.*\S)\s+(avec|incluant|dont)\s+(.+)$`, 'i'));
+      if (m && alcoolSeul(m[3])) { change = true; garde.push({ t: m[1], sep, colle: m[2] }); return; }
+      garde.push({ t: prepo && !PREPO.test(t) ? `${prepo} ${t}` : t, sep }); prepo = '';
+    });
+    if (!garde.length || !garde.some((g) => /\p{L}{3,}/u.test(g.t))) return '';
+    if (!change) return ph;
+    // Recolle avec les séparateurs d'origine ; un « et » perdu avec l'alcool retiré revient sur la dernière liaison.
+    if (etPerdu && garde.length >= 2 && !garde.slice(1).some((g) => /\bet\b/.test(g.sep))) garde[garde.length - 1].sep = ' et ';
+    let out = '';
+    garde.forEach((g, i) => {
+      if (!i) { out = g.t; return; }
+      const prec = garde[i - 1];
+      out += prec.colle ? ` ${PREPO.test(g.t) ? g.t : `${prec.colle} ${g.t}`}` : `${g.sep || ', '}${g.t}`;
+    });
+    return `${out.replace(/\s{2,}/g, ' ').trim()}${fin}`;
+  }).filter(Boolean).join(' ');
+}
 export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
   // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).
@@ -1324,7 +1384,7 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     // Fausse rareté (« les places sont limitées ») et âge inventé : la phrase part, l'actu reste.
     // Panel tour 13 : phrases de remplissage retirées, villes déformées corrigées, dates relatives remplacées par la date.
     const net = (s) => sansDatesRelatives(corrigerVilles(s), a0.date);
-    const propre = (s) => net(sansRemplissage(phrases(sansUrgence(s)).filter((p) => !AGE_INVENTE.test(p)).join(' '))).trim();
+    const propre = (s) => net(sansRemplissage(phrases(sansAlcoolTexte(sansUrgence(s))).filter((p) => !AGE_INVENTE.test(p)).join(' '))).trim(); // panel tour 25 : jamais d'alcool mis en avant
     const a = { ...a0, titre: titreActuFactuel(net(titre)), ville: corrigerVilles(a0.ville || ''), chapo: sansSoldOut(propre(chapo)), paragraphes: paras.map(propre).map(sansSoldOut).filter(Boolean) };
     if (!a.paragraphes.length) { ecarte('texte vide une fois nettoyé'); continue; }
     // Doublons : même publication source, ou même titre (aux mots vides près) le même jour. On garde la plus complète.
