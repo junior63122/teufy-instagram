@@ -111,3 +111,26 @@ export function photoLieuValidee(fichier, { liste = photosValidees(), refusees =
   const x = liste.find((r) => ecartEmpreintes(r.empreinte, e) <= ECART_MAX);
   return x ? x.raison || 'validée' : '';
 }
+
+// Panel tour 21 (6e tour : /restaurants/ et /manger-tard/ sans aucune vraie photo) : photo d'une adresse tirée des publications de
+// SON compte Instagram vérifié (site/lieux/<compte>-couv.jpg, -couv2, -couv3, relevées par outils/images-lieux.mjs), montrée
+// seulement si elle a été VALIDÉE à l'œil (contenus/photos-lieux-refusees.json, « validees » : vraie photo du lieu ou de sa cuisine,
+// aucun alcool au premier plan). Jamais la photo d'un autre lieu, jamais une image générée ; sinon '' (l'adresse reste sans photo).
+export function photoValideeDuCompte(compte, { verifie = () => true, valide = (f) => photoLieuValidee(f), existe = (f) => existsSync(path.join(ROOT, f)) } = {}) {
+  const c = String(compte || '').trim().replace(/^@/, '').toLowerCase();
+  if (!/^[a-z0-9._]{2,30}$/.test(c) || !verifie(c)) return '';
+  for (const n of ['', '2', '3']) {
+    const f = `site/lieux/${c.replace(/[^a-z0-9._-]/g, '')}-couv${n}.jpg`;
+    if (existe(f) && valide(f)) return f;
+  }
+  return '';
+}
+/** Adresses (restaurants partenaires, manger tard) dont le compte Instagram est confirmé : { nom, ville, instagram } à relever. */
+export function adressesAPhotographier({ partenaires = {}, tardifs = [], verifie = () => false } = {}) {
+  const out = new Map();
+  const ajoute = (nom, ville, ig) => { const c = String(ig || '').trim().replace(/^.*instagram\.com\//, '').replace(/[/?#].*$/, '').replace(/^@/, '').toLowerCase();
+    if (/^[a-z0-9._]{2,30}$/.test(c) && verifie(c) && !out.has(c)) out.set(c, { nom: nom || c, ville: ville || '', instagram: c }); };
+  for (const [k, v] of Object.entries(partenaires || {})) { const f = v?.fiche || {}; if (f.categorie === 'restaurant') ajoute(f.nom || v?.nom, f.ville, f.instagram || (k.startsWith('ig:') ? k.slice(3) : '')); }
+  for (const t of tardifs || []) if (t && ['manger-tard', 'resto-soir', undefined].includes(t.type)) ajoute(t.nom, t.ville, t.instagram);
+  return [...out.values()];
+}

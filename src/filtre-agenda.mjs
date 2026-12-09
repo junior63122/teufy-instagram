@@ -367,10 +367,36 @@ const PAS_UNE_SOIREE = /\b(?:bar|pub)[ -]?crawls?\b|\bdarts?\b|fl[ée]chettes|to
 // de revendeur, pas une soirée à recommander (règle du directeur : aucun alcool mis en avant).
 // Un « shot offert » avec le billet d'un club (Mansory Muzik à L'Antre) n'en est pas une : seulement plusieurs shots, open bar…
 const OFFRE_ALCOOL = /\bfree shots?\b|\b(?:[2-9]|\d{2,})\s*(?:free\s+)?shots\b|\bshots (?:offerts|gratuits|inclus)|\bopen[ -]?bar\b|\bdrinks? deals?\b|\bdrinks? (?:included|inclus|offerts?)|\bboissons? (?:[àa] volont[ée]|illimit[ée]es)|\balcool [àa] volont[ée]|guaranteed (?:vip )?(?:club )?entry|entr[ée]e vip garantie/i;
-/** Pas une soirée au sens de Teufy : tournée des bars, Candlelight, stage ou cours de danse, offre d'alcool mise en avant. */
+// Panel tour 21 (09/12/2026) : « Soirée The Balvenie & The Whisky Shop Cannes » (dégustation d'une marque de whisky chez un
+// caviste, 18 h - 20 h) listée comme soirée. Un événement dont le SUJET est l'alcool (dégustation, masterclass ou tasting de
+// whisky, vin, rhum, champagne, spiritueux ; soirée d'une marque d'alcool ; caviste) n'est jamais dans l'agenda. Une vraie
+// soirée qui a lieu dans un bar, un bar à vins ou une cave à musique reste (DJ, club, concert dans le titre ou le texte).
+const ALCOOLS = String.raw`whisk(?:y|ies|ey|eys)|spiritueux|rhums?|rums?|cognacs?|armagnacs?|mezcal|tequilas?|vins?|wines?|champagnes?|bi[eè]res?|beers?|gins?|sak[eé]s?|calvados|liqueurs?|vodkas?|bourbons?|scotchs?|cocktails?|crus?|c[eé]pages?`;
+const RE_ALCOOLS = new RegExp(String.raw`\b(?:${ALCOOLS})\b`, 'i');
+const DEGUSTATION = new RegExp(String.raw`d[ée]gustations?|\btastings?\b|\bmasterclass|\bwine pairing|accords? mets|\b(?:d[ée]couvr\w*|go[uû]te[rz]?|taste|discover)\s+(?:(?:les?|la|des|nos|vos|ses|leurs|\d+|trois|six)\s+)?(?:[\wÀ-ÿ'’-]+\s+){0,2}(?:${ALCOOLS})\b`, 'i');
+const MARQUE_ALCOOL = /\b(?:balvenie|glenfiddich|glenlivet|macallan|jameson|jack daniel'?s|chivas|johnnie walker|hennessy|r[ée]my martin|picon|ricard|pastis 51|j[äa]germeister|absolut|grey goose|belvedere|ciroc|smirnoff|bacardi|havana club|captain morgan|malibu|aperol|campari|mo[ëe]t(?: (?:&|et) chandon)?|ruinart|veuve clicquot|dom p[ée]rignon|laurent[- ]perrier|taittinger|heineken|desperados|corona extra|don julio|patr[oó]n)\b/i;
+const LIEU_ALCOOL = /whisky shop|\bcavistes?\b|\bcave [àa] (?:vins?|whisky|rhums?|bi[eè]res?)\b|\bdistiller(?:ie|y)\b|\bvignobles?\b|\bdomaine viticole|\bwine shop\b/i;
+const MARQUE_FETE = /\bdjs?\b|dj set|clubbing|\bclub\b|party|techno|tekno|\bhouse\b|\brave\b|festival|concert|\blive\b|showcase|electro|shatta|afro|dancehall|reggaeton|hip.?hop|\brap\b|disco|\bafter\b|dancefloor|platines/i;
+/** L'alcool est le sujet de l'événement (dégustation, marque, caviste) : pas une soirée (le lieu seul ne suffit pas). */
+export function alcoolSujet(e) {
+  const titre = `${e.name || ''} ${e._titre_source || ''}`, debut = String(e.description || '').slice(0, 300);
+  const tout = `${titre} ${debut}`, fete = MARQUE_FETE.test(titre) || MARQUE_FETE.test(debut);
+  // Dégustation d'alcool annoncée (« Wine Tasting », « découvrir les whiskies The Balvenie ») : écartée même avec un DJ.
+  if (DEGUSTATION.test(tout) && RE_ALCOOLS.test(tout) && (DEGUSTATION.test(titre) || !fete)) {
+    const m = tout.match(DEGUSTATION)[0];
+    if (RE_ALCOOLS.test(m) || /d[ée]gustation|tasting|masterclass|pairing|accords? mets/i.test(m)) return true;
+  }
+  // Soirée d'une marque d'alcool (« Soirée Picon », « Soirée The Balvenie »).
+  if (MARQUE_ALCOOL.test(titre)) return true;
+  // Chez un caviste, une boutique de whisky ou une distillerie, sans rien d'une soirée qui danse.
+  if ((LIEU_ALCOOL.test(titre) || LIEU_ALCOOL.test(String(e.venue || ''))) && !fete) return true;
+  return false;
+}
+/** Pas une soirée au sens de Teufy : tournée des bars, Candlelight, stage ou cours de danse, offre d'alcool mise en avant,
+ *  événement dont l'alcool est le sujet. */
 export function pasUneSoireeTeufy(e) {
   const titre = `${e.name || ''} ${e._titre_source || ''}`, debut = String(e.description || '').slice(0, 300);
-  return PAS_UNE_SOIREE.test(titre) || PAS_UNE_SOIREE.test(debut) || OFFRE_ALCOOL.test(titre) || OFFRE_ALCOOL.test(debut);
+  return PAS_UNE_SOIREE.test(titre) || PAS_UNE_SOIREE.test(debut) || OFFRE_ALCOOL.test(titre) || OFFRE_ALCOOL.test(debut) || alcoolSujet(e);
 }
 // Tribute en salle (« Ce show hommage reprend les hymnes de Queen ») : décrit comme un hommage ou des reprises, sans DJ.
 const TRIBUTE_TXT = /\bshow hommage|\bhommage [àa] (?!la |l'|aux )[A-Z]|\btribute\b|reprend(?:re)? les (?:plus grands )?(?:tubes|hymnes|titres|chansons)|\bcover band\b/;
@@ -460,10 +486,20 @@ export function stylesVerifies(e) {
   // pour un feu d'artifice sur le port) : « hip-hop / rap » et « pop » seulement si le texte de la soirée les dit, et « club »
   // jamais pour une fête en plein air (port, quai, place, plage publique, feu d'artifice) qui n'a pas lieu dans un club.
   const pleinAir = /\bport\b|\bquais?\b|\bplace\b|esplanade|plein air|ciel ouvert|open ?air|feux? d.artifice|pyrotechni|\bplage publique/.test(sansAccent(`${e.name || ''} ${e.venue || ''} ${desc}`)) && !/\bclub\b/.test(sansAccent(`${e.name || ''} ${e.venue || ''}`));
-  const nonDit = (n) => (/hip.?hop|\brap\b/.test(n) && !/hip.?hop|\brap|urban|trap|drill|rnb|r&b/.test(txt)) || (/^\s*pop\s*$/.test(n) && !/pop|variet|hits?\b|tubes?|commercial|charts?|generaliste/.test(txt)) || (pleinAir && /\bclub\b/.test(n));
+  // Panel tour 21 (« rap nice » ramenait la soirée étudiante Fac de Médecine du High Club, étiquetée « French Urban Rap » par la
+  // recherche web : son texte dit seulement « bangers électro, urbains et hits radio », et l'accroche, écrite par la même recherche,
+  // répète l'étiquette) : « rap / hip-hop » seulement si le titre ou la description l'écrit (pas « urbain » seul, pas l'accroche).
+  const txtRap = sansAccent(`${e.name || ''} ${desc}`);
+  const nonDit = (n) => (/hip.?hop|\brap\b/.test(n) && !/hip.?hop|\brap|\btrap\b|drill|rnb|r&b|r'n'b/.test(txtRap)) || (/^\s*pop\s*$/.test(n) && !/pop|variet|hits?\b|tubes?|commercial|charts?|generaliste/.test(txt)) || (pleinAir && /\bclub\b/.test(n));
   const retirer2 = (tg) => retirer(tg) || nonDit(sansAccent(tg));
   const retires = tags.filter(retirer2);
   let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer2(t)), _tags_retires: retires } : e;
+  // L'accroche qui recopie une étiquette retirée (« … à High club – French Urban Rap, entrée 15€ ») la perd aussi.
+  if (retires.length && x.accroche) {
+    let a = String(x.accroche);
+    for (const t of retires) if (String(t).length >= 6) a = a.replace(new RegExp(`\\s*[–—-]\\s*${String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=\\s*(?:[,.;!]|$))`, 'i'), '');
+    if (a !== x.accroche) x = { ...x, accroche: a.trim() };
+  }
   if (soundSystem || rock) {
     const sans = (s) => phrases(s).filter((p) => !(rock ? /techno|tekno|house|\bdjs?\b|beats?\b/ : /techno|tekno/).test(sansAccent(p))).join(' ');
     const d = sans(x.description), a = sans(x.accroche);
