@@ -23,7 +23,7 @@ import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
-import { photoLieuRefusee, photoLieuValidee, photoValideeDuCompte, unePhotoParSoiree } from './photos-lieux.mjs';
+import { photoLieuRefusee, photoLieuValidee, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie } from './organisateur-texte.mjs';
@@ -244,8 +244,19 @@ export function imageDeLaSource(e = {}) {
 // Affiches refusées à la main (08/12/2026 : l'affiche de Noëlle Perna, 11/12 « COMPLET », lue « PONY PONY RUN RUN » et montrée pour
 // cette soirée du 10/12 au Stockfish). Clé = nom du fichier d'affiche (empreinte de l'adresse de l'image).
 const AFFICHES_REFUSEES = new Set(Object.keys(lire(path.join(ROOT, 'contenus', 'affiches-refusees.json'), {})).filter((k) => !k.startsWith('_')));
+// 09/12/2026 (panel concurrents, tour 23) : l'affiche Magnolia au champagne, refusée sous le nom 2abcfb2d5d8c, est revenue sous un autre
+// nom (le robot l'a retéléchargée depuis une autre adresse). Le refus suit aussi l'image elle-même : empreintes de
+// contenus/affiches-refusees.json (« _empreintes »), comparées comme pour les photos de lieux (src/photos-lieux.mjs).
+const EMPREINTES_AFFICHES_REFUSEES = (lire(path.join(ROOT, 'contenus', 'affiches-refusees.json'), {})._empreintes || []).filter((x) => /^[0-9a-f]{16}$/.test(x?.empreinte || ''));
+export function afficheRefusee(fichier, { liste = EMPREINTES_AFFICHES_REFUSEES } = {}) {
+  if (!fichier) return false;
+  if (AFFICHES_REFUSEES.has(path.basename(fichier, '.jpg'))) return true;
+  if (!liste.length) return false;
+  const e = empreintePhoto(path.isAbsolute(fichier) ? fichier : path.join(ROOT, fichier));
+  return !!e && liste.some((x) => ecartEmpreintes(x.empreinte, e) <= 6);
+}
 async function verifier(e, fichier, cache) {
-  if (AFFICHES_REFUSEES.has(path.basename(fichier, '.jpg'))) return false;
+  if (afficheRefusee(fichier)) return false;
   if (photoLieuRefusee(fichier, { source: e.image })) return false; // panel tour 15 : photo d'illustration refusée à la main (téléphérique, joueurs de cartes), reconnue par son empreinte
   const k = `v2|${h(`${e.image}|${e.name}`)}`, ancien = cache[h(`${e.image}|${e.name}`)];
   if (e.manuel) return true; // affiche fournie et vérifiée par l'équipe
@@ -1651,7 +1662,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     // Affiche déjà retrouvée et copiée par outils/images-lieux.mjs (publication du lieu qui annonce la date).
     const cleAI = `${normLieu(s.lieu)}|${s.jour}`, deja = AI[cleAI];
     // Panel tour 15 : légende ou affiche lue à une autre date, ou même image relevée pour une autre date du lieu : refusée.
-    if (!nonSpec && deja && existsSync(path.join(ROOT, deja.fichier)) && !dejaPrise(deja.fichier) && !afficheInstaDouteuse(cleAI, deja, AI, s.debut, datesDeLAffiche(path.join(ROOT, deja.fichier))) && !AFFICHES_REFUSEES.has(path.basename(deja.fichier, '.jpg'))) { prendre(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
+    if (!nonSpec && deja && existsSync(path.join(ROOT, deja.fichier)) && !dejaPrise(deja.fichier) && !afficheInstaDouteuse(cleAI, deja, AI, s.debut, datesDeLAffiche(path.join(ROOT, deja.fichier))) && !afficheRefusee(deja.fichier)) { prendre(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
     const L = (lieux || []).find((l) => l.instagram && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
     // Le compte du lieu, sinon celui lié à la soirée (organisateur / lieu relevé par la recherche).
     const compte = L?.instagram || s.instagram, I = compte && cacheL[compte]; if (!I) continue;
@@ -1667,7 +1678,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     for (const p of nonSpec ? [] : cand.slice(0, 2)) {
       if (!tempsOk()) break;
       const f = path.join(SITE, 'affiches', `${h(p.u.split('?')[0])}.jpg`);
-      if (prises.has(`site/affiches/${path.basename(f)}`) || (existsSync(f) && dejaPrise(`site/affiches/${path.basename(f)}`)) || AFFICHES_REFUSEES.has(path.basename(f, '.jpg'))) continue;
+      if (prises.has(`site/affiches/${path.basename(f)}`) || (existsSync(f) && dejaPrise(`site/affiches/${path.basename(f)}`)) || afficheRefusee(f)) continue;
       if (!existsSync(f) && !(await telecharger(p.u, f))) continue;
       if (afficheAutreDate(f, s.debut)) continue; // panel tour 15 : affiche lue à une autre date
       if (dejaPrise(`site/affiches/${path.basename(f)}`)) continue;

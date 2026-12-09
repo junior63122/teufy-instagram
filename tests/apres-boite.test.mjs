@@ -44,7 +44,9 @@ test('recherche : suggestions dès 2 lettres, raccourci « manger après la boî
 
 test('affiche refusée à la main : bloquée sur tous les chemins (vérification et Instagram du lieu)', () => {
   const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  assert.ok((src.match(/AFFICHES_REFUSEES\.has\(/g) || []).length >= 3);
+  // 09/12/2026 : les 3 chemins passent par afficheRefusee (nom du fichier OU empreinte de l'image), qui lit AFFICHES_REFUSEES.
+  assert.ok((src.match(/afficheRefusee\(/g) || []).length >= 4);
+  assert.match(src, /export function afficheRefusee\([^]*?AFFICHES_REFUSEES\.has\(path\.basename\(fichier, '\.jpg'\)\)/);
   const refus = JSON.parse(readFileSync(new URL('../contenus/affiches-refusees.json', import.meta.url), 'utf8'));
   assert.ok(refus['3abd221f1230']);
 });

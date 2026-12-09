@@ -68,3 +68,15 @@ test('09/12 : /clubs-bars/ sans ancre ne plante pas le script (la recherche en d
   assert.doesNotMatch(app, /const el = id && document\.getElementById\(id\)/);
   assert.match(app, /const el = id \? document\.getElementById\(id\) : null, d = el\?\.closest\('details\.villes-suite'\)/);
 });
+
+test('panel 23 : une affiche refusée reste refusée sous un autre nom de fichier (Magnolia au champagne)', async () => {
+  const { afficheRefusee } = await import('../src/site.mjs');
+  const { mkdtempSync, copyFileSync } = await import('node:fs');
+  const os = await import('node:os'); const path = await import('node:path');
+  const d = mkdtempSync(path.join(os.tmpdir(), 'aff-'));
+  const autreNom = path.join(d, 'nouveaunom123.jpg');
+  copyFileSync(new URL('../site/affiches/2abcfb2d5d8c.jpg', import.meta.url), autreNom);
+  assert.equal(afficheRefusee(autreNom), true);
+  assert.equal(afficheRefusee('site/affiches/2abcfb2d5d8c.jpg'), true);
+  assert.equal(afficheRefusee(''), false);
+});
