@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.05.01",
+   "date": "2026-12-09",
+   "titre": "Plus de soirées et d'affiches",
+   "public": [
+    "Plus de soirées et plus d'affiches officielles : Teufy lit désormais chaque soirée des clubs sur leur billetterie et retrouve l'affiche publiée par le club ou l'organisateur.",
+    "Au Nouvel An et dans l'agenda, les soirées où l'on peut réserver passent en premier, et les organisateurs peuvent nous écrire depuis chaque fiche avec un formulaire déjà rempli."
+   ],
+   "notes": "Directeur 09/12 « trouve des solutions pour augmenter le nombre » : Xceed lu fiche par fiche (+ pages High Club, Twiga, Lilly's, Saint-Tropez, Toulon), affiche = publication Instagram exacte de la soirée (reels via thumbnail_url) ou og:image de sa page officielle (jamais Shotgun/Ticketmaster), billetterie de l'organisateur en bouton secondaire, photos refusées durables. Panel tour 8 (simulation) : ordreDuJour, page retirée nommée, carte texte avec nom, formulaire prérempli, aside saison, CLS 0,001, Électro/zh/ar, age_min, minuit précisé, JSON-LD adresse, Mistral, ZOU nommé « cars régionaux »."
+  },
+  {
    "numero": "2.04.03",
    "date": "2026-12-08",
    "titre": "Recherche plus fiable",
