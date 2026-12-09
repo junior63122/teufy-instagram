@@ -936,6 +936,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // l'affiche de la soirée (carte texte à la place).
       url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       instagram: comptesConfirmes(e)[0] || '', organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
+      // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
+      disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
     };
   };
@@ -1932,7 +1934,10 @@ const RESEAU_SOCIAL = /instagram\.com|facebook\.com|tiktok\.com|google\./i;
 // 03/12/2026 (contrôle terrain) : « Billets » menait à des pages générales (agenda RA d'une ville, page d'un club sur RA,
 // page d'une salle sur Shotgun ou Infoconcert, liste des concerts d'un artiste) : ce ne sont pas les billets de la soirée.
 export const PAGE_GENERALE = /ra\.co\/(clubs|promoters|dj)\/|ra\.co\/events\/[a-z]{2}\/[a-z-]+\/?$|shotgun\.live\/(?:[a-z]{2}\/)?(venues|cities|organizers|organisateurs)\/|infoconcert\.com\/(salle|artiste|ville)\/|xceed\.me\/[a-z]{2}\/[a-z-]+\/(events|venue|club)\/?$/i;
-const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u);
+// 09/12/2026 (panel tour 10 : 17 boutons « Billets » vers allevents.in) : un agrégateur d'annonces n'est pas une billetterie ;
+// son lien reste un bouton « Infos ».
+const AGREGATEUR = /^https?:\/\/(?:[a-z0-9-]+\.)*allevents\.in\//i;
+const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u);
 // 08/12/2026 (panel, lecteurs d'écran : 41 liens « Billets » identiques sur l'accueil) : nom accessible distinct, qui commence
 // par le texte visible (« Billets : <nom de la soirée> »).
 const nomAcc = (texte, s) => ` aria-label="${esc(`${texte} : ${s.nom}`)}"`;
@@ -1972,7 +1977,7 @@ export const prepLieu = (lieu, ville = '') => { const l = String(lieu || '').tri
 // Disponibilité d'une offre : seulement celle relevée sur la billetterie (champ « disponibilite »), jamais supposée.
 export const DISPO_OFFRE = { en_vente: 'https://schema.org/InStock', complet: 'https://schema.org/SoldOut', bientot: 'https://schema.org/PreOrder' };
 function jsonEvent(s, lang, L = null) {
-  const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix }] : [];
+  const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix, ...(s.disponibilite ? { disponibilite: s.disponibilite } : {}) }] : [];
   const rue = s.adresse || (L?.adresse && !/^\s*$/.test(L.adresse) ? L.adresse : '') || adresseDuLieu(s);
   return {
     '@context': 'https://schema.org', '@type': 'Event', name: s.nom, startDate: s.heureInconnue ? s.jour : s.debut, eventStatus: 'https://schema.org/EventScheduled',
@@ -1990,6 +1995,8 @@ function jsonEvent(s, lang, L = null) {
     ...(s.artistes?.length ? { performer: s.artistes.map((a) => ({ '@type': a.type === 'groupe' ? 'MusicGroup' : 'Person', name: a.nom || a, ...(a.slug ? { url: `${URL_SITE}${pre(lang)}artistes/${a.slug}/` } : {}) })) } : {}),
   };
 }
+// Contact officiel du lieu relevé dans nos données (src/qualite-soirees.mjs contactDuLieu) : pseudo Instagram ou site https.
+export const contactLieuPropre = (c) => (c && /^[a-z0-9._]{2,30}$/.test(c.instagram || '') ? { instagram: c.instagram } : c && /^https:\/\/[^\s"<>]+$/.test(c.site || '') ? { site: c.site } : null);
 // Heure de fin publiée par la billetterie, après le début et moins de 36 h plus tard (sinon : donnée douteuse, rien).
 const finConnue = (s) => !!s.fin && Date.parse(s.fin) > Date.parse(s.debut) && Date.parse(s.fin) - Date.parse(s.debut) < 36 * 3600e3;
 const jsonld = (soirees, lang) => soirees.slice(0, 25).map((s) => jsonEvent(s, lang));
@@ -2643,8 +2650,10 @@ export function ligneAcces(s, { t, tr = (x) => x, base = '', lang = 'fr', L = nu
   const ext = ' target="_blank" rel="noopener"';
   const contact = L?.instagram ? `<a href="https://www.instagram.com/${esc(L.instagram)}/"${ext}>${esc(t.accesLieuInsta)} <bdi dir="ltr">@${esc(L.instagram)}</bdi></a>`
     : L?.site && /^https?:\/\//.test(L.site) ? `<a href="${esc(L.site)}"${ext}>${esc(t.accesLieuSite)}</a>`
-      : L?.slug ? `<a href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/">${esc(t.accesLieuPage)}</a>`
-        : s.instagram ? `<a href="https://www.instagram.com/${esc(s.instagram)}/"${ext}>${esc(t.accesOrga)} <bdi dir="ltr">@${esc(s.instagram)}</bdi></a>` : '';
+      : s.contactLieu?.instagram ? `<a href="https://www.instagram.com/${esc(s.contactLieu.instagram)}/"${ext}>${esc(t.accesLieuInsta)} <bdi dir="ltr">@${esc(s.contactLieu.instagram)}</bdi></a>`
+        : s.contactLieu?.site ? `<a href="${esc(s.contactLieu.site)}"${ext}>${esc(t.accesLieuSite)}</a>`
+          : L?.slug ? `<a href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/">${esc(t.accesLieuPage)}</a>`
+            : s.instagram ? `<a href="https://www.instagram.com/${esc(s.instagram)}/"${ext}>${esc(t.accesOrga)} <bdi dir="ltr">@${esc(s.instagram)}</bdi></a>` : '';
   const sep = { zh: '、', ar: '، ' }[lang] || ', ', point = lang === 'zh' ? '。' : '. ';
   // 09/12/2026 (panel tour 9 : âge, fin et accès fauteuil fondus dans une phrase grise de 13 px) : deux lignes distinctes, en 15 px.
   return `<p class="y-note infos-nc">${inconnus.length ? `<span class="nc-ligne"><b>${esc(t.ncTitre)}</b> : ${esc(inconnus.join(sep))}${point.trim()}</span>` : ''}<span class="nc-ligne"><b>${esc(t.accesFauteuil)}</b> : ${esc(t.accesNC)}${contact ? ` (${contact})` : ''}${point}<a href="${base}${pre(lang)}accessibilite/">${esc(t.accesPlus)}</a></span></p>`;
@@ -4043,4 +4052,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
 
-export const pourTests = { partageActif: (v) => { PARTAGE_ACTIF = v; }, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit };
+export const pourTests = { partageActif: (v) => { PARTAGE_ACTIF = v; }, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets };

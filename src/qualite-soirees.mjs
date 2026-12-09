@@ -46,6 +46,30 @@ export function corrigerNuit(e) {
   return e;
 }
 
+/** 1 bis. Fuseau faux à la source (09/12/2026, panel tour 10 : « AJ Dee » sur allevents à 4 h 30 le samedi 12, alors que la fiche
+ *  dit « 11 Dec 2026 / Friday, Show starts at 19h30 » : heure saisie dans un autre fuseau). Le début est ramené à l'heure écrite
+ *  seulement si tout concorde : début lu entre 0 h et 9 h, heure de début écrite le soir (17 h ou plus) avec les mêmes minutes,
+ *  écart de moins de 15 h, jour écrit = jour corrigé, aucun « after ». Sinon rien ne change (jamais deviné). */
+const MOIS_FUSEAU = [['janvier', 'january', 'jan', 'janv'], ['fevrier', 'february', 'feb', 'fev', 'fevr'], ['mars', 'march', 'mar'], ['avril', 'april', 'apr', 'avr'], ['mai', 'may'], ['juin', 'june', 'jun'], ['juillet', 'july', 'jul', 'juil'], ['aout', 'august', 'aug'], ['septembre', 'september', 'sep', 'sept'], ['octobre', 'october', 'oct'], ['novembre', 'november', 'nov'], ['decembre', 'december', 'dec']];
+const JOURS_EN = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+const HEURE_ECRITE = /(?:starts?\s+at|start\s+time|doors?\s+(?:open\s+)?at|show\s+at|ouverture(?:\s+des\s+portes)?\s+(?:a|des)|debut\s+(?:a|des)|des|a\s+partir\s+de|rendez-vous\s+a|rdv\s+a)\s*(\d{1,2})\s*(?:h|:)\s*(\d{2})?/;
+export function corrigerFuseau(e) {
+  const t = Date.parse(e.start); if (!t) return e;
+  const tx = sansAccent(`${e.description || ''} ${e.accroche || ''}`);
+  if (/\bafter\b|afterparty|after-party/.test(`${sansAccent(e.name)} ${tx}`)) return e;
+  const m = tx.match(HEURE_ECRITE); if (!m) return e;
+  const H = +m[1], M = +(m[2] || 0); if (H < 17 || H > 23 || M > 59) return e;
+  const p = partsParis(t), h = +p.hour, mn = minutesParis(t) % 60;
+  if (h >= 9 || mn !== M) return e;
+  const ecart = ((h * 60 + mn) - (H * 60 + M) + 1440) % 1440;
+  if (!ecart || ecart > 14 * 60) return e;
+  const nt = t - ecart * 60e3, q = partsParis(nt), d = +q.day, mois = MOIS_FUSEAU[+q.month - 1], jour = JOURS[JOUR_EN[q.weekday]], jourEn = JOURS_EN[JOUR_EN[q.weekday]];
+  const re = new RegExp(`\\b${d}(?:er|st|nd|rd|th)?\\s+(?:${mois.join('|')})\\b|\\b(?:${mois.join('|')})\\.?\\s+${d}\\b|\\b(?:${jour}|${jourEn})\\s+${d}\\b`);
+  if (!re.test(tx)) return e;
+  const dt = nt - t;
+  return { ...e, start: new Date(nt).toISOString(), ...(e.end && Date.parse(e.end) ? { end: new Date(Date.parse(e.end) + dt).toISOString() } : {}), _fuseau_corrige: e.start };
+}
+
 /** 2. « Tous les vendredis » : la date doit tomber un vendredi (on prend le prochain, même heure, dans les 7 jours). */
 export function corrigerRecurrence(e) {
   const t = Date.parse(e.start); if (!t) return e;
@@ -257,7 +281,7 @@ export function gratuitContredit(e) {
 
 /** Rubriques France et Occitanie (src/run.mjs), qui ne passent pas par nettoyerSoirees : mêmes contrôles des textes et des prix. */
 export function verifierFiche(e) {
-  const x = { ...e, name: sansSuperlatif(nettoyerTexte(e.name)), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
+  const x = { ...e, name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
   return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(x))))));
 }
 
@@ -437,10 +461,22 @@ export function sansAnglais(e) {
   return x;
 }
 
+// 09/12/2026 (panel tour 10 : « RACLETTE PARTY. », « Soirée ROCK. », « KIZ. GUEST ») : dans un titre, l'emoji est retiré sans
+// devenir un point (dans un texte, il sépare deux phrases).
+// 09/12/2026 (panel tour 10 : streetAddress « Frejus » dans les données structurées) : une « adresse » qui ne contient que la
+// ville, le code postal ou le pays n'est pas une adresse ; elle est retirée (la ville reste dans son champ).
+export function adresseUtile(a, ville = '') {
+  const x = String(a ?? '').trim(); if (!x) return a ?? '';
+  const v = sansAccent(ville).replace(/[^a-z0-9]+/g, ' ').trim();
+  let r = ` ${sansAccent(x).replace(/[^a-z0-9]+/g, ' ')} `.replace(/\b\d{5}\b|\bfrance\b|\bmonaco\b|\bcity\b|\bcedex\b/g, ' ');
+  if (v) r = r.split(` ${v} `).join(' ');
+  return r.trim() ? x : '';
+}
+export const titreSansEmoji = (t) => String(t ?? '').replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}️‍]+/gu, ' ').replace(/\s{2,}/g, ' ').trim();
 export function nettoyerSoirees(events, { log = () => {} } = {}) {
   let n = 0;
-  const corriges = corrigerVilles(events.map((e) => ({ ...e, ...(/shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`) ? { _cite_shotgun: true } : {}), name: sansSuperlatif(nettoyerTexte(e.name)), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
-    .map((e) => { const x = corrigerRecurrence(corrigerNuit(e)); if (x !== e || e._ville_corrigee) n++; return x; });
+  const corriges = corrigerVilles(events.map((e) => ({ ...e, ...(/shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`) ? { _cite_shotgun: true } : {}), name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(typeof e.address === 'string' ? { address: adresseUtile(e.address, e.city) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
+    .map((e) => { const x = corrigerRecurrence(corrigerNuit(corrigerFuseau(e))); if (x !== e || e._ville_corrigee) n++; return x; });
   // 24/11/2026 (directeur : « il peut y avoir des événements en journée, ils peuvent intéresser les gens aussi, mais on doit très
   // bien différencier la nuit de la journée ») : les événements de journée restent, marqués « journee » ; le site les signale
   // (pastille « En journée », menu « Moment ») et ne les met jamais sous « Ce soir ». Seul le « week-end » placé en semaine est retiré.

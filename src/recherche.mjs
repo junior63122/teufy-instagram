@@ -303,6 +303,26 @@ function compteDuLieuClub(venue) {
   }
   return clubsLus.get(cleLieu(venue)) || '';
 }
+// Contact officiel du lieu (09/12/2026, panel tour 10 : 42 fiches sans aucun moyen de demander l'accès fauteuil) : compte
+// Instagram vérifié du lieu (comptes-lieux.json, lieux-nuit.json), sinon son site https (lieux-nuit.json, lieux-osm.json, même
+// ville). Seulement un contact déjà relevé pour ce lieu : aucune information d'accès n'est déduite ni inventée.
+let sitesLus = null;
+export function contactDuLieu(e) {
+  const k = cleLieu(e?.venue || '');
+  if (!k || k.length < 3 || /^\d/.test(String(e?.venue || '').trim())) return null;
+  const insta = compteDuLieuClub(e.venue);
+  if (/^[a-z0-9._]{2,30}$/.test(insta)) return { instagram: insta };
+  if (!sitesLus) {
+    const lire = (f, d) => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', f), 'utf8')); } catch { return d; } };
+    sitesLus = new Map();
+    for (const l of [...(lire('lieux-nuit.json', {}).lieux || []), ...(lire('lieux-osm.json', {}).lieux || [])]) {
+      const c = cleLieu(l.nom || ''), v = sansAccents(l.ville || '').trim();
+      if (c && c.length >= 3 && /^https:\/\/[^\s"<>]+$/.test(l.site || '') && !sitesLus.has(`${v}|${c}`)) sitesLus.set(`${v}|${c}`, l.site);
+    }
+  }
+  const site = sitesLus.get(`${sansAccents(e.city || '').trim()}|${k}`);
+  return site ? { site } : null;
+}
 const estPostInsta = (e) => /instagram\.com\/(?:p|reel)\//i.test(String(e?.url || ''));
 export function billetterieDuClub(a, b, { memeNuit = nuitDe(a.start) === nuitDe(b.start) } = {}) {
   if (!memeNuit) return null;
@@ -322,8 +342,9 @@ export function billetterieDuClub(a, b, { memeNuit = nuitDe(a.start) === nuitDe(
 // Offres de billetterie (une par plateforme, prix le plus bas) : sert à comparer les prix sur le site.
 const plateforme = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 // Réseaux sociaux et agrégateurs de liens : pas des billetteries (on n'y achète pas de place, un prix lu dans un post
-// n'est pas un prix de billet). Exclus du comparateur.
-export const PAS_BILLETTERIE = /(^|\.)(vertexaisearch\.cloud\.google|google|googleusercontent|instagram|facebook|fb|tiktok|x|twitter|threads|youtube|linktr|linktree|beacons|lnk|snapchat|whatsapp|t)\.(com|me|ee|bio|net|co|ai|to)$/i;
+// n'est pas un prix de billet). Exclus du comparateur. 09/12/2026 (panel tour 10) : ni notre propre site (teufyparty.com, repris
+// par la recherche web), ni l'agrégateur allevents.in (on n'y achète pas de place).
+export const PAS_BILLETTERIE = /(^|\.)(vertexaisearch\.cloud\.google|teufyparty|google|googleusercontent|instagram|facebook|fb|tiktok|x|twitter|threads|youtube|linktr|linktree|beacons|lnk|snapchat|whatsapp|t)\.(com|me|ee|bio|net|co|ai|to)$|(^|\.)allevents\.in$/i;
 export function offresDe(l) {
   const m = new Map();
   for (const o of l) {
@@ -332,7 +353,9 @@ export function offresDe(l) {
     if (!lienPrecis(url) || !p || PAS_BILLETTERIE.test(p) || lienInvente(url, { name: o.nom || '' })) continue;
     const prix = typeof (o.prix ?? o.price) === 'number' ? (o.prix ?? o.price) : null;
     const prev = m.get(p);
-    if (!prev || (prix != null && (prev.prix == null || prix < prev.prix))) m.set(p, { plateforme: p, url, prix });
+    // Disponibilité seulement quand la billetterie l'a donnée (champ `disponibilite` de l'offre ou de la soirée lue).
+    const disponibilite = ['en_vente', 'complet', 'bientot'].includes(o.disponibilite) ? o.disponibilite : '';
+    if (!prev || (prix != null && (prev.prix == null || prix < prev.prix))) m.set(p, { plateforme: p, url, prix, ...(disponibilite ? { disponibilite } : {}) });
   }
   return [...m.values()];
 }

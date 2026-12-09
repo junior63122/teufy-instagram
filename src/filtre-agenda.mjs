@@ -516,6 +516,9 @@ export function liensPropres(e, morts = liensMorts()) {
     if (!(typeof e.price === 'number' && e.price > 0)) return false;
     const egal = (p) => typeof p === 'number' && Math.abs(p - e.price) < 0.01;
     if (offres.some((o) => egal(o.prix))) return false;
+    // 09/12/2026 (panel tour 10 : réveillon de La Chapa sans prix, 50 € sur sa page Eventbrite) : le prix lu sur la page de la
+    // billetterie elle-même (source autre que la recherche web, lien gardé) est sourcé, même si une offre au même prix est retirée.
+    if (url === e.url && e.source && e.source !== 'web' && !e.manuel && bon(e.url)) return false;
     const deRetire = (e.offres || []).some((o) => !offres.includes(o) && egal(o.prix)) || (url !== e.url && (!offres.length || (e.offres || []).some((o) => o.url === e.url && egal(o.prix))));
     if (!deRetire) return false;
     const ecrit = String(e.price).replace('.', '[.,]');
@@ -703,19 +706,39 @@ function lieuxConnus() {
 }
 // « switch Club » : premier mot en minuscules alors que les suivants ont une capitale → capitale au premier mot (rien d'autre).
 const premiereCapitale = (v) => (/^[a-zà-ÿ]/.test(v) && /\s[A-ZÀ-Ý]/.test(v) && !/^[a-z]+[A-Z]/.test(v) ? v[0].toUpperCase() + v.slice(1) : v);
+const BRUIT_LIEU = /^(?:france|page officielle|official page|site officiel|official)$/i;
+const PETITS_MOTS = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'sur', 'au', 'aux', 'à', 'et', 'en']);
+/** « 11 RUE LEOTARDI » → « 11 rue Leotardi » ; « Sur La Place De La Mairie De Frejus » → « Place de la Mairie de Frejus ». */
+export function casseLieu(v) {
+  let s = String(v || '').trim();
+  const mots = s.split(/\s+/);
+  const lettres = s.replace(/[^A-Za-zÀ-ÿ]/g, '');
+  if (lettres.length >= 6 && lettres === lettres.toUpperCase() && RE_ADRESSE.test(s)) {
+    s = mots.map((w, i) => { const l = w.toLowerCase(); return /^(?:rue|avenue|av\.?|boulevard|bd|chemin|route|place|quai|impasse|all[ée]e|cours|promenade|esplanade|traverse|corniche|plage)$/.test(l) || (i > 0 && PETITS_MOTS.has(l)) ? l : l.charAt(0).toUpperCase() + l.slice(1); }).join(' ');
+  } else if (mots.length >= 4 && mots.every((w) => /^[A-ZÀ-Ý0-9]/.test(w)) && mots.some((w) => PETITS_MOTS.has(w.toLowerCase()))) {
+    s = mots.map((w, i) => (i > 0 && PETITS_MOTS.has(w.toLowerCase()) ? w.toLowerCase() : w)).join(' ');
+  }
+  const sansSur = s.replace(/^sur\s+(?=(?:la|le|les|l['’])\s?)/i, '');
+  return sansSur !== s ? sansSur.replace(/^\p{Ll}/u, (c) => c.toUpperCase()) : s;
+}
 /** Nom de lieu sans adresse, ville ni « BEFORE - » ; l'adresse retirée est rendue à part. */
 export function lieuSansAdresse(e) {
   const v0 = String(e?.venue || '').replace(/\s+/g, ' ').trim();
   if (!v0) return { venue: v0, adresse: '' };
-  const v = v0.replace(/^(?:before|after|warm.?up)\s*[-–—:]\s*/i, '');
-  const morceaux = v.split(/\s+[–—-]\s+|\s*,\s+/);
+  const v = v0.replace(/^(?:before|after|warm.?up)\s*[-–—:]\s*/i, '').replace(/^(\d{1,4}(?:\s*(?:bis|ter))?)\s*,\s*/i, '$1 ');
+  // 09/12/2026 (panel tour 10 : « 8 plage du Mourillon – France », « Hippodrome de la côte d'azur – Page officielle ») : le pays
+  // et les mentions de la source ne sont pas des morceaux du nom du lieu.
+  const morceaux = v.split(/\s+[–—-]\s+|\s*,\s*/).map((x) => x.trim()).filter((x) => x && !BRUIT_LIEU.test(x));
   const adresse = morceaux.filter((x) => RE_ADRESSE.test(x)).join(', ');
   const garde = morceaux.filter((x) => !RE_ADRESSE.test(x) && !estVille(x, e.city));
-  if (garde.length) return { venue: garde.join(' – '), adresse };
+  if (garde.length) return { venue: casseLieu(garde.join(' – ')), adresse };
   // Adresse seule : le nom du club seulement s'il est écrit dans le texte de la soirée.
   const m = `${e.accroche || ''} ${e.description || ''}`.match(/\b(?:[Ll]e|[Dd]u|[Aa]u|[Dd]ans le) club ([A-Z0-9][\w’'-]{1,24}(?: [A-Z0-9][\w’'-]{1,24}){0,2})(?=[\s.,;:!?)]|$)/);
   if (m && !RE_ADRESSE.test(m[1]) && !estVille(m[1], e.city)) return { venue: m[1], adresse: adresse || v };
-  return { venue: v, adresse: '' };
+  // Adresse seule (« 11 RUE LEOTARDI, Nice ») : la rue, sans la ville ni le code postal, en casse normale ; rien n'est deviné.
+  const rue = morceaux.filter((x) => RE_ADRESSE.test(x) && !/^\s*\d{5}\b/.test(x));
+  if (rue.length && rue.join(', ') !== v) return { venue: casseLieu(rue.join(', ')), adresse: v };
+  return { venue: casseLieu(v), adresse: '' };
 }
 /** Un seul nom par lieu dans la liste (par ville). */
 export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
@@ -741,10 +764,12 @@ export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
   });
   // Même adresse qu'une soirée dont le texte nomme le club (IPN, 23 Cours Sextius) : même lieu.
   const parAdresse = new Map();
-  for (const e of etape1) if (e?._lieu_source && e.address && e.venue !== e._lieu_source && RE_ADRESSE.test(e._lieu_source) && !lieuSansAdresse({ ...e, venue: e._lieu_source, accroche: '', description: '' }).adresse) parAdresse.set(cleDuLieu(e._lieu_source), e.venue);
+  for (const e of etape1) if (e?._lieu_source && e.address && e.venue !== e._lieu_source && !RE_ADRESSE.test(e.venue) && RE_ADRESSE.test(e._lieu_source) && RE_ADRESSE.test(lieuSansAdresse({ ...e, venue: e._lieu_source, accroche: '', description: '' }).venue)) parAdresse.set(cleDuLieu(e._lieu_source), e.venue);
   for (let i = 0; i < etape1.length; i++) {
-    const e = etape1[i]; const nom = e?.venue && !e._lieu_source && parAdresse.get(cleDuLieu(e.venue));
-    if (nom) etape1[i] = { ...e, venue: nom, _lieu_source: e.venue, ...(!e.address ? { address: e.venue } : {}) };
+    // Lieu resté une adresse (éventuellement raccourcie à la rue, panel tour 10) : comparé par l'adresse d'origine.
+    const e = etape1[i]; const src = e?._lieu_source && RE_ADRESSE.test(e.venue || '') ? e._lieu_source : !e?._lieu_source ? e?.venue : '';
+    const nom = src && parAdresse.get(cleDuLieu(src));
+    if (nom) etape1[i] = { ...e, venue: nom, _lieu_source: src, ...(!e.address ? { address: src } : {}) };
   }
   // Écritures par ville et par clé (« L’Antre » / « L'Antre » / « L'ANTRE »).
   const ecritures = new Map();

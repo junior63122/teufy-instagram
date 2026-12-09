@@ -80,7 +80,8 @@ function toEvent(o, { source, baseUrl }) {
   const popularite = num(o.interestedCount ?? o.interested_count ?? o.attendeesCount ?? o.attendees_count ?? o.goingCount ?? o.going_count ??
     o.likesCount ?? o.likes_count ?? o.favouritesCount ?? o.favourites_count ?? o.followersCount ?? o.ticketsSold ?? o.tickets_sold ?? o.savesCount);
 
-  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite };
+  const disponibilite = disponibiliteOf(o);
+  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite, ...(disponibilite ? { disponibilite } : {}) };
 }
 
 // Styles musicaux / catégories (Shotgun : tags, genres ; DICE : genre_tags, tags…)
@@ -95,11 +96,27 @@ function tagsOf(o) {
   return [...out].slice(0, 15);
 }
 
+// Offres schema.org (09/12/2026, panel tour 10 : Xceed liste d'abord les tables à 300 €, le billet d'entrée à 40 € est plus loin) :
+// le prix est le plus bas des offres encore en vente (toutes si aucune ne dit sa disponibilité, ou si toutes sont épuisées) ;
+// un 0 € (invitation, liste) ne compte que s'il n'y a aucun prix payant.
+const offresLd = (o) => [].concat(o.offers || []).flatMap((x) => (x && typeof x === 'object' && x.offers ? [x, ...[].concat(x.offers)] : [x])).filter((x) => x && typeof x === 'object');
+const dispo = (x) => String(x?.availability || '').replace(/^https?:\/\/schema\.org\//i, '').toLowerCase();
+/** Disponibilité donnée par la billetterie (champ availability des offres), sinon '' (jamais supposée). */
+export function disponibiliteOf(o) {
+  const d = offresLd(o).map(dispo).filter(Boolean);
+  if (!d.length) return '';
+  if (d.some((x) => /^(instock|limitedavailability|onlineonly|instoreonly)$/.test(x))) return 'en_vente';
+  if (d.some((x) => /^(preorder|presale)$/.test(x))) return 'bientot';
+  return d.every((x) => x === 'soldout') ? 'complet' : '';
+}
 function priceOf(o) {
-  const offers = [].concat(o.offers || []);
-  for (const of of offers) {
-    const p = num(of?.lowPrice ?? of?.price);
-    if (p != null) return p;
+  const offers = offresLd(o);
+  const avecPrix = offers.map((x) => ({ p: num(x.lowPrice ?? x.price), d: dispo(x) })).filter((x) => x.p != null && x.p >= 0);
+  if (avecPrix.length) {
+    const enVente = avecPrix.filter((x) => x.d !== 'soldout');
+    const l = (enVente.length ? enVente : avecPrix).map((x) => x.p);
+    const payants = l.filter((x) => x > 0);
+    return payants.length ? Math.min(...payants) : 0;
   }
   const p = o.price;
   if (p && typeof p === 'object') {

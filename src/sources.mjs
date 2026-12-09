@@ -4,6 +4,7 @@ import path from 'node:path';
 import { extractEvents, dedupe, keyOf } from './extract.mjs';
 import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
+import { genresList } from './genres.mjs';
 
 // 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
 // pareil ; celles qui les refusent (Shotgun, Eventbrite depuis les serveurs de GitHub) ne sont pas contournées.
@@ -32,7 +33,9 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   const { PAS_SOIREE: PAS } = await import('./recherche.mjs');
   const soiree = (e) => !PAS.test(`${e.name || ''} ${e.description || ''}`);
   if (frais) {
-    const evs = (bil.evenements || []).filter((e) => Date.parse(e.start) > Date.now() - 6 * 3600e3);
+    // Règles d'allevents du jour appliquées aussi au relevé gardé 6 h (panel tour 10).
+    const motsAe = await import('./recherche.mjs');
+    const evs = (bil.evenements || []).filter((e) => Date.parse(e.start) > Date.now() - 6 * 3600e3 && (e.source !== 'allevents' || soireeAllevents(e, motsAe))).map(nettoyerAllevents);
     report.push({ source: 'billetteries', evenements: evs.length, url: `(relevé du ${bil.maj.slice(11, 16)} UTC)` });
     all.push(...evs.filter(soiree));
   } else {
@@ -106,7 +109,10 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   // API, agendas, recherche web, sites des clubs), pas seulement à l'affichage. Les soirées saisies par l'équipe restent.
   const garde = dansZoneCollecte(all, config.villes).filter((e) => e.source !== 'eventbrite' || !HORS_SOIREE_EB.test(`${e.name} ${e.description || ''}`));
   const { nettoyerSoirees } = await import('./qualite-soirees.mjs');
-  return { events: nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) }), report };
+  const { contactDuLieu } = await import('./recherche.mjs');
+  const events = nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) })
+    .map((e) => { if (e.contact_lieu) return e; const c = contactDuLieu(e); return c ? { ...e, contact_lieu: c } : e; });
+  return { events, report };
 }
 
 /** Soirées à venir du relevé précédent pour les sources dont au moins une page a échoué ce passage-ci. */
@@ -337,14 +343,61 @@ export function soireeFicheAllevents(html, url) {
 // n'y garde que ce qui se présente comme une soirée (mêmes mots que pour l'API Eventbrite) et commence le soir (17 h à 5 h,
 // heure de Paris).
 const HEURE_PARIS = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' });
-export function soireeAllevents(e, { EST_SOIREE, PAS_SOIREE }) {
+// 09/12/2026 (panel tour 10 : ballet Béjart, lecture de poésie, gala de musée, parade de Noël, raclette, dégustation de whisky
+// importés comme des soirées) : sur allevents, seules les vraies soirées restent, sans IA. Il faut un style de musique reconnu
+// (src/genres.mjs, plus rock, reggae, jazz, salsa…) ou un mot de soirée clair (DJ, party, after, Nouvel An, bal masqué…), et
+// rien qui annonce un spectacle, un gala, une exposition, une dégustation, un marché ou une sortie en famille.
+const HORS_AE_NOM = /ballet|\bdanse\b|th[ée][âa]tre|spectacle|com[ée]die musicale|\bmusical\b|op[ée]ra\b|cabaret|\bgala\b|exposition|\bexpo\b|vernissage|mus[ée]e|po[ée]sie|po[èe]mes?\b|lecture|whisk(?:e)?y|d[ée]gustation|tasting|\bvins?\b|\bwines?\b|bi[èe]res?\b|\bbeers?\b|brasserie|raclette|fondue|choucroute|march[ée]s?\b|parade|feux? d.artifice|\bcarols?\b|chorale|chantent|jogging|\bcourse\b|pilates|\byoga\b|cin[ée]\b|cin[ée]ma|\bclip\b|figurants?|conf[ée]rence|\bsalon\b|des jeux\b|motors?\b|classic week|top marques|enfants?\b|famille|p[èe]re no[ëe]l|jardin magique|rotary|workshop|atelier|\bquiz\b|darts|fl[ée]chettes|\bski\b|th[ée] dansant|apr[èe]s.midi dansant/i;
+const HORS_AE_TEXTE = /ballet|po[ée]sie|d[ée]gustation|tasting|vernissage|com[ée]die musicale|pi[èe]ce de th[ée][âa]tre/i;
+const STYLE_AE = /\b(?:rock|metal|punk|reggae|ska|soul|jazz|blues|dnb|dubstep|jungle|salsa|bachata|kizomba|zouk|kompa|latino|reggaeton|electro|techno)\b/i;
+const FETE_AE = /\bdjs?\b|party|clubbing|\brave\b|\bafter\b|nouvel an|new year|r[ée]veillon|saint.sylvestre|soir[ée]e dansante|bal masqu|open ?air|\bteuf\b|night ?club|\bclub\b/i;
+const STYLES_LARGES_AE = new Set(['Club', 'Pop', 'Indie', 'Progressive']);
+export function soireeAllevents(e, { PAS_SOIREE }) {
   const t = `${e.name || ''} ${e.description || ''}`;
-  if (!EST_SOIREE.test(t) || PAS_SOIREE.test(t) || HORS_SOIREE_EB.test(t)) return false;
+  if (PAS_SOIREE.test(t) || HORS_SOIREE_EB.test(t)) return false;
+  if (HORS_AE_NOM.test(sansAccentS(e.name || '')) || HORS_AE_NOM.test(e.name || '') || HORS_AE_TEXTE.test(e.description || '')) return false;
+  const style = genresList(e).some((g) => !STYLES_LARGES_AE.has(g)) || STYLE_AE.test(sansAccentS(t));
+  if (!style && !FETE_AE.test(sansAccentS(t))) return false;
   const d = new Date(e.start);
   if (isNaN(d)) return false;
   const h = parseInt(HEURE_PARIS.format(d), 10);
   return h >= 17 || h < 5;
 }
+// Fiche allevents rendue lisible (panel tour 10) : titre sans la date ni les « // » (« ROLLER DISCO // VEN.18 DÉCEMBRE 2026 //
+// 109 » → « ROLLER DISCO »), sans point final ; adresse sans la ville répétée (« …, 06300 Nice, France Nice »). Rien n'est ajouté.
+const MOIS_AE = 'janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre|january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|fev|f[ée]v|mar|apr|avr|jun|jul|juil|aug|sep|sept|oct|nov|dec|d[ée]c';
+const SEGMENT_DATE = new RegExp(`^(?:(?:lun|mar|mer|jeu|ven|sam|dim)[a-z]*\\.?\\s*)?\\d{1,2}(?:er)?[./ ]?\\s*(?:${MOIS_AE})\\.?(?:\\s+\\d{4})?$|^(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\\s+\\d{1,2}(?:er)?\\s+(?:${MOIS_AE})(?:\\s+\\d{4})?$|^\\d{1,2}[./]\\d{1,2}(?:[./]\\d{2,4})?$`, 'i');
+export function titreAllevents(nom, { venue = '', city = '' } = {}) {
+  const n0 = String(nom || '').replace(/\s+/g, ' ').trim();
+  const cle = (x) => sansAccentS(x).toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const parts = n0.split(/\s*\/\/\s*|\s+[-–—]\s+/).map((x) => x.trim()).filter(Boolean);
+  const gardes = parts.filter((x, i) => !SEGMENT_DATE.test(x.replace(/[\p{Extended_Pictographic}\uFE0F]+/gu, '').replace(/[.,!\s]+$/, '').trim()) && !(i > 0 && (x.length <= 4 || cle(x) === cle(city) || (cle(venue) && cle(venue).includes(cle(x))))));
+  const n = (gardes.length === parts.length ? n0 : gardes.length ? gardes.join(' – ') : n0).replace(/(?<!\.)\.\s*$/, '').trim();
+  return n.length >= 3 ? n : n0;
+}
+export function adresseAllevents(a, city = '') {
+  // « 1 Allee du Palais, 06000 Nice, France Nice » : allevents ajoute « France » et la ville de sa page après l'adresse.
+  let s = String(a || '').replace(/\s+,/g, ',').replace(/,(?=\S)/g, ', ').replace(/,\s*,/g, ',').replace(/\s{2,}/g, ' ').trim();
+  s = s.replace(/,?\s*\bFrance\b.*$/i, '').trim();
+  // « No. 52 Rue Jean Jaures Cannes, Cannes Cannes », « 1715 route de Nice, Antibes Antibes » : ville répétée à la fin.
+  const n = (x) => sansAccentS(x).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  for (let i = 0; i < 4; i++) {
+    const m = s.match(/^(.*\S)[,\s]+([^,\d]+)$/);
+    if (!m) break;
+    const fin = n(m[2]), avant = n(m[1]);
+    if (fin && avant.split(' ').slice(-fin.split(' ').length).join(' ') === fin) s = m[1].replace(/[,\s]+$/, ''); else break;
+  }
+  s = s.replace(/[,\s]+$/, '').trim();
+  // Ville seule (« Frejus », « Monaco City ») : ce n'est pas une adresse.
+  return /\d/.test(s) || /\b(?:rue|avenue|av\.|boulevard|bd|place|quai|chemin|route|promenade|corniche|plage|all[ée]e|square|esplanade|port)\b/i.test(s) ? s : '';
+}
+/** Commune écrite dans l'adresse (« …, 83000 Toulon ») : elle l'emporte sur la ville de la page allevents (« la-seyne-sur-mer »). */
+export function villeAllevents(a, city = '') {
+  const m = String(a || '').match(/\b(?:0[4-6]|83|98)\d{3}\s+([A-Za-zÀ-ÿ' -]+?)(?:\s*,|\s+France\b|$)/);
+  return m && m[1].trim().length >= 3 ? m[1].trim() : city;
+}
+export const nettoyerAllevents = (e) => { if (!e || e.source !== 'allevents') return e; const city = villeAllevents(e.address, e.city);
+  return { ...e, name: titreAllevents(e.name, e), city, ...(e.address ? { address: adresseAllevents(e.address, city) } : {}) }; };
 const fileAllevents = { p: Promise.resolve() };
 export async function soireesAllevents(html, url, vus = new Map(), nouvelles = { n: 0 }, { lire = fetchHtml, pause = 1500 } = {}) {
   const evs = extractEvents(html, { source: 'allevents', baseUrl: url }); // si la page de liste en redonne un jour
@@ -361,7 +414,7 @@ export async function soireesAllevents(html, url, vus = new Map(), nouvelles = {
     if (d) evs.push(d);
   }
   const mots = await import('./recherche.mjs');
-  return dedupe(evs).filter((e) => soireeAllevents(e, mots));
+  return dedupe(evs).filter((e) => soireeAllevents(e, mots)).map(nettoyerAllevents);
 }
 
 // Xceed (09/12/2026, directeur : « trouve des solutions pour augmenter le nombre ») : les pages de ville et de club ne
