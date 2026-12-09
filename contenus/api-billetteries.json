@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T08:20:48.925Z",
+ "maj": "2026-12-09T14:25:11.794Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -17,23 +17,6 @@
    "popularite": null,
    "pays": "FR",
    "organisateur": "Riviera Bar Crawl Paris"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Soirée Speak Easy & animation magicien à Lyon (40-50 ans)",
-   "start": "2026-12-11T18:00:00.000Z",
-   "end": "2026-12-11T22:30:00.000Z",
-   "venue": "Les Sept Marches - Bar Restaurant - Croix-Rousse",
-   "city": "Lyon",
-   "address": "75 Boulevard de la Croix-Rousse, 69004 Lyon",
-   "url": "https://www.eventbrite.com/e/billets-soiree-speak-easy-animation-magicien-a-lyon-40-50-ans-2005705931433",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190975648%2F1189724529443%2F1%2Foriginal.20260813-131029?auto=format%2Ccompress&q=75&sharp=10&s=ee892ade6a1aba3167f14127a5e07d70",
-   "price": 19,
-   "tags": [],
-   "description": "Envie de faire de vraies rencontres à  Lyon ? Participe à notre soirée le 11/12 dédiée aux rencontres entre hommes et femmes célibataires.",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Meetic"
   },
   {
    "source": "eventbrite",
@@ -362,7 +345,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 21
+   "evenements": 20
   },
   {
    "source": "ticketmaster-api",
