@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.01",
+   "date": "2026-12-09",
+   "titre": "Fiches plus claires",
+   "public": [
+    "Les soirées sans billetterie l'indiquent clairement, et les organisateurs peuvent envoyer leur affiche en un geste.",
+    "Moins d'événements hors sujet, des prix et des heures plus justes, et le contact du lieu pour l'accès en fauteuil.",
+    "Meilleures traductions, dont l'arabe, et l'anglais proposé aux autres langues."
+   ],
+   "notes": "Panel tour 10 : lot site (tri des jours de fête, Billets pas encore annoncés, formulaire prérempli, Envoie l'affiche, ligne d'accès sous Billets, filtres rapides, minuit, halos 8 s, neige en bascule, ce-soir compact) ; lot données (filtre allevents sans IA, allevents jamais billetterie, heure contrôlée par le texte, Roller Disco fusionné, prix La Chapa, offre la moins chère, contact du lieu) ; lot contenu (FAQ ce-soir par modèle, 77 traductions arabes standard, bandeau anglais de/nl/ru/pt, mosaïque à-propos en français seulement, Plus tard aujourd'hui) ; CI (en-tête collant, tests navigateur à jour, parkings dédoublonnés)."
+  },
+  {
    "numero": "2.06.01",
    "date": "2026-12-09",
    "titre": "Plus lisible, mieux traduit",
