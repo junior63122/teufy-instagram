@@ -50,7 +50,8 @@ test('panel15 2 : pages à thème et de ville : la 1re journée sans affiche s\'
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]]).length, 2, 'agenda général (accueil) : rien ne change');
   const h = P.agenda([a, b], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
   assert.match(h, /<section class="jour jours-ouverture" data-jour="2026-12-12" data-jours="2026-12-12 2026-12-13"><h2>Samedi 12 décembre et dimanche 13 décembre<\/h2>/);
-  assert.ok(h.indexOf('bandol-2026-12-12') < h.indexOf('parade-2026-12-13'), 'panel tour 16 : jeudi avant vendredi');
+  // Panel tour 19 : la 1re carte des deux journées est la carte avec visuel (elle porte sa date) ; les autres gardent l'ordre des jours.
+  assert.ok(h.indexOf('parade-2026-12-13') < h.indexOf('bandol-2026-12-12'), 'panel tour 19 : carte avec visuel en tête');
   assert.match(site, /agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)/, 'pages de ville');
   assert.match(site, /filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true/, 'pages de style');
   assert.match(site, /afficheDabord: !sel\.parHeure, ouvrirSurAffiche: !sel\.unJour/, 'sélections (/noel/, étudiantes…)');

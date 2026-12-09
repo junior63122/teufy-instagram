@@ -14,14 +14,14 @@ const S = (o = {}) => ({ id: 'essai-2026-12-31', nom: 'Essai', debut: '2026-12-3
 const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
 const F = new Function(`${tete}; return { raccourciSeul, raccourcisRecherche, TEXTES_DECOR, PROCHAINES_SOIREES };`)();
 
-test('panel9 : photo en paysage dans une carte : remplit le cadre (cover), affiche en hauteur entière', () => {
+test('panel9 : photo en paysage dans une carte : entière dans le cadre (contain depuis le tour 19)', () => {
   assert.equal(estPaysage(S({ affiche: 'site/affiches/x.jpg', dims: [1600, 900] })), true);
   assert.equal(estPaysage(S({ affiche: 'site/affiches/x.jpg', dims: [1080, 1350] })), false);
   assert.equal(estPaysage(S({ affiche: 'site/affiches/x.jpg', dims: [1080, 1080] })), false); // carrée : entière
   assert.equal(estPaysage(S({ affiche: '', dims: null })), false);
   const html = P.carte(S({ affiche: 'site/affiches/x.jpg', dims: [1600, 900] }), { t: TXT.fr, base: '', lang: 'fr' });
   assert.match(html, /class="affiche[^"]* paysage"/);
-  assert.match(css, /\.carte:not\(\.solo-large\)>\.affiche\.paysage\.paysage img\.principale\{object-fit:cover!important/);
+  assert.match(css, /\.carte:not\(\.solo-large\)>\.affiche\.paysage\.paysage img\.principale\{object-fit:contain!important/, 'panel tour 19 : jamais rognée');
 });
 
 test('panel9 : soirées d\'un même jour dans l\'ordre des heures (Billets d\'abord seulement à heure égale)', () => {
@@ -66,7 +66,7 @@ test('panel9 : page de soirée retirée : nom et lieu dans le titre et le h1, re
 });
 
 test('panel9 : /nouvel-an/ : les soirées du thème hors Côte d\'Azur sont listées à part, pas oubliées', () => {
-  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: ordreDuJour\(\[\.\.\.sf, \.\.\.so\]\.filter\(\(x\) => sel\.garde\(x, now\)\), \{ reservablesDabord: !!sel\.unJour, afficheDabord: !sel\.parHeure \}\), now \}\)/);
+  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: ordreParJours\(\[\.\.\.sf, \.\.\.so\]\.filter\(\(x\) => sel\.garde\(x, now\)\), \{ reservablesDabord: !!sel\.unJour, afficheDabord: !sel\.parHeure \}\), now \}\)/);
   const sel = P.SELECTIONS.find((x) => x.slug === 'nouvel-an');
   const html = P.pageSelection({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '', compte: '@teufy_official', T: {}, chemin: 'nouvel-an/', maj: '', sel, soirees: [S()], ailleurs: [S({ id: 'ipn-2026-12-31', nom: 'IPN', ville: 'Aix-en-Provence', zone: 'france' })] });
   assert.match(html, /selection-ailleurs"><h2>Ailleurs en France · 1 soirée à venir<\/h2>[\s\S]*IPN/);

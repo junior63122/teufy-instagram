@@ -1152,7 +1152,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       ajoute('after/', (c) => pageAfter({ ...c, soirees: sl }));
       ajoute('avantages/', (c) => pageAvantages({ ...c, now, soirees: sl }));
       for (const code of CODES) if (sl.some((x) => promoDe(x) === code)) ajoute(`avantages/${slug(code.code)}/`, (c) => pageCode({ ...c, code, soirees: sl.filter((x) => promoDe(x) === code) }));
-      for (const sel of SELECTIONS) ajoute(`${sel.slug}/`, (c) => pageSelection({ ...c, sel, soirees: sl.filter((x) => sel.garde(x, now)), ailleurs: ordreDuJour([...sf, ...so].filter((x) => sel.garde(x, now)), { reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure }), now }));
+      for (const sel of SELECTIONS) ajoute(`${sel.slug}/`, (c) => pageSelection({ ...c, sel, soirees: sl.filter((x) => sel.garde(x, now)), ailleurs: ordreParJours([...sf, ...so].filter((x) => sel.garde(x, now)), { reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure }), now }));
       for (const l of lieux || []) if (l.slug) ajoute(`clubs-bars/${l.slug}/`, (c) => pageLieu({ ...c, l, toutes: sl, soirees: [...sl, ...so].filter((x) => (l.soirees || []).includes(x.id)) }));
     }
     return pages;
@@ -1346,14 +1346,10 @@ function image(base, rel, { alt = '', sizes = '100vw', attrs = '' } = {}) {
   return `<img src="${base}${dispo.at(-1)[1]}" srcset="${dispo.map(([w, f]) => `${base}${f} ${w}w`).join(', ')}" sizes="${sizes}" alt="${esc(alt)}" ${attrs}>`;
 }
 const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw' };
-// 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage remplit le cadre
-// 4:5 de la carte (recadrage, estPaysage) ; elle y est donc agrandie de (largeur/hauteur) / 0,8. On demande au navigateur la
-// taille réellement affichée, sinon il prend la version 480 px pour un cadre de 387 x 483 px et l'image est floue.
-export const taillesCarte = (s) => {
-  if (!estPaysage(s)) return TAILLES.carte;
-  const m = Math.min(2.25, s.dims[0] / s.dims[1] / 0.8);
-  return `(min-width:980px) ${Math.round(400 * m)}px, (min-width:640px) ${Math.round(46 * m)}vw, ${Math.round(92 * m)}vw`;
-};
+// 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage était recadrée
+// (cover) dans le cadre 4:5 de la carte, donc agrandie. Depuis le panel tour 19, elle est montrée entière (contain) : elle fait la
+// largeur de la carte et la taille normale suffit (une taille agrandie ferait charger une image deux fois trop lourde).
+export const taillesCarte = () => TAILLES.carte;
 
 // Fichiers calendrier (.ics) : « Ajouter au calendrier » sur chaque page de soirée.
 // « 23 h 59 » des billetteries = minuit (le site l'écrit « minuit ») : dans l'agenda du visiteur, 00:00 (contrôle terrain 23/11/2026).
@@ -2113,7 +2109,8 @@ export function ficheBillet(s, { base = '', t = null, lang = 'fr' } = {}) {
   const ph = photoDuLieu(s) || PHOTOS_COMPTES.get(String(s.instagram || '').toLowerCase()) || '';
   const styles = s.genres ? genresCarte(genresLangue(s.genres, lang), 40) : styleAffiche(s, t, lang);
   const lieu = [s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · ');
-  const h = t && s.debut && !s.heureInconnue ? heureCollee(s, t) : '';
+  // Panel tour 19 (concurrents : pastille « · 21h00 » seule sous le mois) : l'heure seule, sans séparateur devant.
+  const h = t && s.debut && !s.heureInconnue ? heureDe(s, t) : '';
   return `<div class="affiche-fiche fiche-billet fb-${teinteCarteTexte(s)}" aria-hidden="true">`
     + (d ? `<span class="fb-date"><span class="fb-jour">${esc(f({ weekday: 'long' }))}</span><span class="fb-num">${esc(f({ day: 'numeric' }))}</span><span class="fb-mois">${esc(f({ month: 'long' }))}</span>${h ? `<span class="fb-h">${esc(h)}</span>` : ''}</span>` : '')
     + `<span class="fb-corps">${styles ? `<span class="fb-styles" dir="auto">${esc(styles)}</span>` : ''}<span class="fb-nom" dir="auto">${esc(nomVignette(s))}</span>${lieu ? `<span class="fb-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="32" height="32" decoding="async">` : ''}<span dir="auto">${esc(lieu)}</span></span>` : ''}</span></div>`;
@@ -2554,8 +2551,16 @@ export const aVisuel = (s) => avecAffiche(s) || !!photoVraieDuLieu(s);
 export const visuelEnTete = (l = []) => { if (!l.length || aVisuel(l[0])) return l; const k = l.findIndex(aVisuel); return k < 0 ? l : [l[k], ...l.slice(0, k), ...l.slice(k + 1)]; };
 // /after/ (panel tour 18 : deux grands billets « TECHNO » puis « HOUSE » en tête) : les soirées avec visuel d'abord, puis les autres,
 // chacune dans l'ordre des dates.
-export const ordreAfter = (l = []) => [...l.filter(aVisuel), ...l.filter((x) => !aVisuel(x))];
+// Panel tour 19 (jeunes, concurrents : 31/12 et 01/01 en tête, avant le 13/12) : l'ordre des dates d'abord ; le visuel d'abord
+// SEULEMENT à date égale (même nuit).
+export const ordreAfter = (l = []) => l.map((s, i) => [s, i]).sort((a, b) => String(a[0].jour || '').localeCompare(String(b[0].jour || '')) || Number(aVisuel(b[0])) - Number(aVisuel(a[0])) || (debutTri(a[0]) - debutTri(b[0]) || 0) || a[1] - b[1]).map(([s]) => s);
+// Panel tour 19 (jeunes, curieux : /ce-soir/ ouvrait sur le billet « PARTY » de Gare Croisette avant l'affiche de Pony Pony) : la règle
+// « 1re carte du jour avec visuel » appliquée à une liste de plusieurs jours, journée par journée (l'ordre des jours est gardé).
+export const visuelEnTeteParJour = (l = []) => { const jours = []; for (const s of l) { const d = jours.find((x) => x[0] === s.jour); if (d) d[1].push(s); else jours.push([s.jour, [s]]); } return jours.flatMap(([, x]) => visuelEnTete(x)); };
 export const ordreDuJour = (l, { reservablesDabord = false, afficheDabord = false } = {}) => l.map((s, i) => [s, i]).sort((a, b) => (reservablesDabord ? Number(reservableAvecAffiche(b[0])) - Number(reservableAvecAffiche(a[0])) : 0) || (afficheDabord ? Number(avecAffiche(b[0])) - Number(avecAffiche(a[0])) : 0) || (debutTri(a[0]) - debutTri(b[0]) || 0) || Number(aBilletterie(b[0])) - Number(aBilletterie(a[0])) || a[1] - b[1]).map(([s]) => s);
+// Panel tour 19 (autres : /noel/, « Ailleurs en France », le 18/12 avant le 12/12, l'heure inconnue passait en fin de liste) : une liste
+// de plusieurs jours est rangée par jour d'abord, puis par l'ordre du jour.
+export const ordreParJours = (l = [], o = {}) => { const j = {}; for (const s of l) (j[s.jour || ''] ||= []).push(s); return Object.keys(j).sort().flatMap((k) => ordreDuJour(j[k], o)); };
 // Panel tour 15 (jeunes, autres : 1re carte de /noel/, de Monaco, de /soirees-etudiantes/ = vignette sans affiche, alors qu'une
 // soirée avec sa vraie affiche suit 1 ou 2 jours plus tard) : sur les pages à thème et les pages de ville, quand la 1re journée
 // n'a aucune vraie affiche et que la suivante (2 jours au plus) en a une, les deux journées s'ouvrent ensemble, titrées
@@ -2575,7 +2580,7 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   for (const s of soirees) (parJour[s.jour] ||= []).push(s);
   for (const l of Object.values(parJour)) l.splice(0, l.length, ...espacerMemesAffiches(ordreDuJour(l, { reservablesDabord, afficheDabord })));
   const titreJours = (j, j2) => { const a = dateLongue(`${j}T12:00:00Z`, t); if (!j2) return a; const b = dateLongue(`${j2}T12:00:00Z`, t); return `${a}${ET_JOURS[lang] || ET_JOURS.fr}${/^(fr|it|es)$/.test(lang) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; };
-  const jours = joursDOuverture(Object.entries(parJour), { ouvrirSurAffiche }).map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${(j2 ? espacerMemesAffiches(l) : visuelEnTete(espacerMemesAffiches(l))).map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
+  const jours = joursDOuverture(Object.entries(parJour), { ouvrirSurAffiche }).map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${visuelEnTete(espacerMemesAffiches(l)) /* panel tour 19 : deux jours ouverts ensemble (« Jeudi 10 et vendredi 11 ») : la 1re carte est aussi une carte avec visuel ; les autres gardent l'ordre des jours, chaque carte porte sa date */.map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
   // Chaque filtre est un menu déroulant (une seule barre sur ordinateur) ; dans la feuille mobile, ils sont tous ouverts.
   const TITRES = { quand: t.quandL, moment: t.momentL, ville: t.ou, style: t.stylesL, prix: t.prixL, acces: t.accesL, tri: t.trierL };
   const groupe = (f, valeurs, libelles) => `<details class="filtre" data-bloc="${f}"><summary><span>${esc(TITRES[f])}</span><b class="choix">${esc(libelles[0])}</b></summary><div class="groupe" data-filtre="${f}">${valeurs.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libelles[i])}</button>`).join('')}</div></details>`;
@@ -2950,6 +2955,10 @@ export const ligneSource = (s, lang = 'fr') => { const so = s?.sourceOfficielle;
   if (!nom && !href) return '';
   const lib = nom || (() => { try { return new URL(href).hostname.replace(/^www\./, ''); } catch { return ''; } })();
   return `<p class="y-note source-officielle">${esc(MOT_SOURCE[lang] || MOT_SOURCE.fr)} : ${href ? `<a href="${esc(href)}" target="_blank" rel="noopener nofollow">${esc(lib)}</a>` : `<span dir="auto">${esc(lib)}</span>`}</p>`; };
+// Panel tour 19 (jeunes : « Y aller » à 3 313 px et « Pour rentrer » à 1 597 px sur la fiche, téléphone) : deux raccourcis près du
+// haut, vers les blocs de la fiche (ancres). Sur ordinateur, « Pour rentrer » est dans le bloc Y aller (sous l'affiche) : un seul lien.
+const RENTRER_COURT = { fr: 'Pour rentrer', en: 'Getting home', it: 'Per tornare', es: 'Para volver', zh: '回程', ar: 'العودة' };
+export const raccourcisFiche = (t, lang = 'fr') => `<p class="fiche-raccourcis"><a href="#y-aller">${ICO_INFO.lieu}<span>${esc(t.yAller || 'Y aller')}</span></a><a class="rc-rentrer" href="#rentrer"><span>${esc(RENTRER_COURT[lang] || RENTRER_COURT.fr)}</span></a></p>`;
 function enTeteFiche(s, { t, lieu, tr = (x) => x, lang = 'fr', L = null, sousBillets = '' }) {
   const ou = [s.lieu, s.ville && !sansAccent(s.lieu || '').includes(sansAccent(s.ville)) ? s.ville : ''].filter(Boolean).join(', ') || lieu;
   return `${STYLE_TETE_FICHE}<header class="fiche-tete">
@@ -2957,6 +2966,7 @@ function enTeteFiche(s, { t, lieu, tr = (x) => x, lang = 'fr', L = null, sousBil
     ${enJournee(s) ? `<p class="moment-jour haut-fiche" title="${esc(t.enJourneeInfo)}">${esc(t.enJournee)}</p>` : ''}${(() => { const { titre, sous } = titreFiche(s); return `<h1>${esc(titre)}</h1>${sous ? `<p class="sous-titre-fiche" dir="auto">${esc(sous)}</p>` : ''}`; })()}
     <p class="fiche-cle"><span class="fc-quand"><time datetime="${esc(s.heureInconnue ? s.jour : debutLd(s.debut)) /* panel tour 16 : « minuit » 23:59 = 00:00, comme le JSON-LD */}">${esc(dateLongue(s.debut, t))}${esc(heureFiche(s, t))}</time>${esc(finTexte(s, t))}</span>${ou ? `<span class="fc-ou">${esc(ou)}</span>` : ''}<span class="fc-prix">${esc(prixAffiche(s, t))}</span>${s.autres_dates?.length ? `<span class="fc-autres">${esc(autresDatesTexte(s, t, tr))}</span>` : ''}</p>
     <p class="fiche-cle-actions">${boutonBillets(s, t, { L })}${boutonOrga(s, lang)}</p>${ligneSource(s, lang)}${sousBillets}
+    ${raccourcisFiche(t, lang)}
   </header>`;
 }
 // Carte « Organisé par » (08/12/2026, panel tour 3 : absente de 42 % des fiches). L'organisateur quand on le connaît (compte
@@ -3131,7 +3141,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
       ${'' /* Panel tour 4 : « Pour rentrer » était la dernière ligne du bloc Y aller (6 écrans plus bas sur téléphone) : remonté
         avant le code promo et le comparateur, sous l'âge minimum (même texte, même station de taxis : rien d'inventé). Sur
         ordinateur, le bloc Y aller est sous l'affiche, en haut : la ligne y est en tête (une seule des deux visible, style.css). */}
-      <p class="y-note rentrer-haut">${esc(texteRentrer(s, t))}${lienRentrer(s, t)}</p>
+      <p class="y-note rentrer-haut" id="rentrer">${esc(texteRentrer(s, t))}${lienRentrer(s, t)}</p>
       <p class="fiche-actions">
         <a class="bouton contour sombre" href="${base}site/ics/${s.id}.ics" download>${esc(t.calendrier)}</a>
         <a class="bouton contour sombre" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu)}" target="_blank" rel="noopener">${esc(t.itineraire)}</a>
@@ -3175,7 +3185,7 @@ function yAller(s, t, lieu) {
   const trans = (p?.transports || []).map((x) => li(`<b class="ligne ${x.type}">${esc(t[x.type])}${x.lignes ? ` ${esc(x.lignes.split(';').slice(0, 3).join(' · '))}` : ''}</b> ${esc(x.nom)}`, esc(dist(x.m))));
   if (p?.velo) trans.push(li(`<b class="ligne velo">${esc(t.velo)}</b> ${esc(p.velo.nom)}`, esc(dist(p.velo.m))));
   if (p?.taxi) trans.push(li(`<b class="ligne taxi">${esc(t.taxi)}</b> ${esc(p.taxi.nom)}`, esc(dist(p.taxi.m))));
-  return `<div class="y-aller"><p class="pied-titre">${esc(t.yAller)}</p>
+  return `<div class="y-aller" id="y-aller"><p class="pied-titre">${esc(t.yAller)}</p>
     <p class="y-note rentrer-bas">${esc(texteRentrer(s, t))}${lienRentrer(s, t)}</p>
     ${parkings.length ? `<p class="y-titre">${esc(t.seGarer)}</p><ul>${parkings.join('')}</ul>` : ''}
     ${trans.length ? `<p class="y-titre">${esc(t.enTransports)}</p><ul>${trans.join('')}</ul>` : ''}
@@ -3508,7 +3518,7 @@ function carteLieu(l, { t, tr, base, lang }, i = 0, tendance = false) {
     ${(() => { /* Bandeau : la vraie photo du lieu (sa publication Instagram la plus aimée) ; sinon son logo flouté ;
       jamais un paysage de la ville. */ const couv = l.instagram ? `site/lieux/${l.instagram.replace(/[^a-z0-9._-]/g, '')}-couv-800.webp` : '';
       const aCouv = couv && existsSync(path.join(ROOT, couv)) && !ressembleAffiche(path.join(ROOT, couv.replace(/-800\.webp$/, '.jpg'))); // jamais une affiche en bandeau de lieu
-      return `<div class="fiche-banniere${aCouv ? ' banniere-photo' : l.photo ? '' : ` banniere-neutre type-${esc(l.type || 'bar')}`}"${aCouv ? ` style="--fond:url('${base}${esc(couv)}')"` : l.photo ? ` style="--fond:url('${base}${esc(l.photo)}')"` : ''}>`; })()}${tendance ? `<span class="rang">#${i + 1}</span>` : ''}${l.photo ? `<img src="${base}${esc(l.photo)}" alt="" width="88" height="88" loading="lazy">` : `<span class="lieu-icone"><svg viewBox="0 0 24 24" width="52" height="52" aria-hidden="true">${ICO_TARD[l.type === 'club' ? 'verre' : ['restaurant'].includes(l.type) ? 'couverts' : 'verre']}</svg></span>`}</div>
+      return `<div class="fiche-banniere${aCouv ? ' banniere-photo' : l.photo ? '' : ` banniere-neutre type-${esc(l.type || 'bar')}`}"${aCouv ? ` style="--fond:url('${base}${esc(couv)}')"` : l.photo ? ` style="--fond:url('${base}${esc(l.photo)}')"` : ''}>`; })()}${tendance ? `<span class="rang">#${i + 1}</span>` : ''}${l.photo ? `<img src="${base}${esc(l.photo)}" alt="" width="88" height="88" loading="lazy">` : `<span class="lieu-icone"><svg viewBox="0 0 24 24" width="52" height="52" aria-hidden="true">${ICO_TARD[['restaurant'].includes(l.type) ? 'couverts' : 'musique'] /* panel tour 19 (curieux : Jimmy'z avec un cocktail) : jamais d'icône d'alcool */}</svg></span>`}</div>
     <div class="fiche-corps">
     <p class="genre">${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(l.ville)}` : ''}${l.partenaire ? badgePartenaire(tr) : ''}</p>
     <h3><a href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/">${esc(l.nom)}</a></h3>
@@ -3682,10 +3692,11 @@ const ICO_TARD = {
   pizza: '<path d="M12 3c4.5 0 8 1.3 8 1.3L12 21 4 4.3S7.5 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="9" r="1.3" fill="currentColor"/><circle cx="14" cy="11" r="1.3" fill="currentColor"/><circle cx="12" cy="15" r="1.1" fill="currentColor"/>',
   croissant: '<path d="M3.5 15c2-6 6-9 8.5-9s6.5 3 8.5 9c-2 .5-3.5-.5-4.5-2-1 2.5-2.5 3.5-4 3.5S9 15.5 8 13c-1 1.5-2.5 2.5-4.5 2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7.5 10.5 12M15 7.5 13.5 12" stroke="currentColor" stroke-width="1.4"/>',
   tasse: '<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9Z M16 10h1.5a2.5 2.5 0 0 1 0 5H16" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 3.5c0 1.5 1.5 1.5 1.5 3M11.5 3.5c0 1.5 1.5 1.5 1.5 3" stroke="currentColor" stroke-width="1.4" fill="none"/>',
-  verre: '<path d="M6 4h12l-6 8v7m-3.5 1h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 7h7" stroke="currentColor" stroke-width="1.4"/>',
+  // Panel tour 19 : plus d'icône de verre (alcool mis en avant) pour les clubs, bars et afters : une note de musique.
+  musique: '<path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>',
   couverts: '<path d="M7 3v8m-2.5-8v5a2.5 2.5 0 0 0 5 0V3M7 11v10M16.5 3c-2 1.5-2.5 4-2.5 7h2.5V21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>',
 };
-const icoTard = (l) => { const c = String(l.categorie || ''); const k = /pizz/i.test(c) ? 'pizza' : /boulang/i.test(c) ? 'croissant' : /caf/i.test(c) ? 'tasse' : l.type === 'after' || /bar|club|pub/i.test(c) ? 'verre' : 'couverts'; return { k, svg: `<svg viewBox="0 0 24 24" width="56" height="56" aria-hidden="true">${ICO_TARD[k]}</svg>` }; };
+const icoTard = (l) => { const c = String(l.categorie || ''); const k = /pizz/i.test(c) ? 'pizza' : /boulang/i.test(c) ? 'croissant' : /caf/i.test(c) ? 'tasse' : l.type === 'after' || /bar|club|pub/i.test(c) ? 'musique' : 'couverts'; return { k, svg: `<svg viewBox="0 0 24 24" width="56" height="56" aria-hidden="true">${ICO_TARD[k]}</svg>` }; };
 // 08/12/2026 (panel tour 2) : horaires « lun–sam 5h–20h » écrits dans la langue de la page (jours et heures).
 const JOURS_COURTS = { en: ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], it: ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'], es: ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom'], zh: ['周一', '周二', '周三', '周四', '周五', '周六', '周日'], ar: ['الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'] };
 // 09/12/2026 (panel tour 9, curieux : « Open 24/7 » puis « mon–sun 00:00–00:00 », contradictoire) : un lieu ouvert tous les
@@ -3971,8 +3982,8 @@ function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux,
   const corps = `${heroCourt({ partage: t.partager, base, ...visuelSoir, alt: tr('Ce soir'), k: 7, etiquette: tr('Ce soir'), h1: tr('Où sortir <em>ce soir</em> ?'), p: esc(tr("Les soirées de ce soir et les boîtes et bars ouverts en ce moment sur la Côte d'Azur et dans le Var.")) })}
 ${hub}
 <section class="bloc-large ce-soir-page" id="soirees-ce-soir" data-rubrique="soirees"><h2>${tr('Les soirées de <em>ce soir</em>')}</h2>
-<div class="grille ce-soir-liste compacte">${soir.map((s, i) => carte(s, { t, base, lang, prioritaire: i === 0, compacte: true })).join('')}</div>
-<div id="sugg-source" hidden>${soirees.filter((s) => s.jour > auj && duSoir(s) && Date.parse(`${s.jour}T12:00:00Z`) - now < 8 * 864e5).slice(0, 12).map((s) => carte(s, { t, base, lang, compacte: true })).join('')}</div>
+<div class="grille ce-soir-liste compacte">${visuelEnTeteParJour(soir).map((s, i) => carte(s, { t, base, lang, prioritaire: i === 0, compacte: true })).join('')}</div>
+<div id="sugg-source" hidden>${visuelEnTeteParJour(soirees.filter((s) => s.jour > auj && duSoir(s) && Date.parse(`${s.jour}T12:00:00Z`) - now < 8 * 864e5).slice(0, 12)).map((s) => carte(s, { t, base, lang, compacte: true })).join('')}</div>
 <p class="vide" data-soir-ville-vide hidden data-sans-lieux="${esc(tr(' : pas encore de lieu de nuit recensé ici, choisis une ville voisine.'))}">${esc(tr('Ce soir, aucune soirée annoncée à'))} <b></b><span class="suite">${esc(tr(' : les boîtes et bars ouverts sont juste en dessous, ou choisis une ville voisine.'))}</span></p>
 <p class="vide" data-aucune-soiree hidden>${esc(tr("Pas de soirée annoncée ce soir pour l'instant : regarde les lieux ouverts juste en dessous, ou l'agenda des prochains jours."))} <a href="${base}${pre(lang)}#agenda">${esc(t.toutes)}</a></p></section>
 <section class="bloc-large" id="lieux-ouverts" data-rubrique="clubs bars"><h2>${tr('Boîtes de nuit et bars <em>ouverts ce soir</em>')} <span class="compte-ce-soir"><b data-compte-ouverts="lieux-ce-soir">·</b> <span data-accord-ouverts data-un="${esc(({ fr: 'ouvert sur', it: 'aperto su', es: 'abierto de' })[lang] || '')}">${esc(({ fr: 'ouverts sur', en: 'open of', it: 'aperti su', es: 'abiertos de', zh: '营业 / 共', ar: 'مفتوحة من' })[lang] || 'ouverts sur')}</span> <span data-compte-total="lieux-ce-soir">${Lc.length}</span> ${esc(t.horairesVerifies)}</span></h2>

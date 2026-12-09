@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.10",
+   "date": "2026-12-09",
+   "titre": "Après et fiches plus claires",
+   "public": [
+    "La page des afters est rangée par date, et chaque fiche donne tout de suite comment y aller et comment rentrer.",
+    "Les affiches en largeur s'affichent en entier, sans flou, et les horaires de nuit précisent « nuit du 31 au 1er »."
+   ],
+   "notes": "Panel tour 19 : lot données (Twiga : heure 0-5 h = nuit du 31 au 1er, fausse rareté et conditions de vente retirées, descriptions coupées en fin de phrase, organisateur depuis la billetterie ; ville créditée seulement si la source la nomme ; image de partage d'un reel jamais affiche ; estAfter : début après 2 h ou annoncé after ; kit presse daté par fichier ; Showcase #5 20 h gratuit d'après la MJC Picaud (à vérifier) ; Saint-Tropez 19 h 30 gratuit d'après l'Office de Tourisme) ; lot site (Plus de filtres sur sa ligne ; /after/ par dates ; 1re carte du jour avec visuel ; billet texte 16:10 sur ordinateur ; paysage en contain ; liens 31 px ; Y aller / Pour rentrer en haut de fiche ; logo à gauche sur Clubs et bars ; recherche wheelchair / museum ; /noel/ Ailleurs par dates). Contrôle qualité réparé (pages retirées ignorées, fil d'Ariane, taille d'image)."
+  },
+  {
    "numero": "2.07.09",
    "date": "2026-12-09",
    "titre": "Fiches plus fiables",

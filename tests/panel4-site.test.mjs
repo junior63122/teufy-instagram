@@ -75,9 +75,9 @@ test('panel4 : « Pour rentrer » avant le code promo et le comparateur, avec la
   const i = m.indexOf('rentrer-haut'), j = m.indexOf('class="offres"');
   assert.ok(i > 0 && j > 0 && i < j, 'avant le comparateur');
   assert.ok(i < m.indexOf('class="fiche-actions"') || i < j);
-  assert.match(m, /rentrer-haut">Pour rentrer.: la station de taxis la plus proche est Taxis Riquier/);
+  assert.match(m, /rentrer-haut" id="rentrer">Pour rentrer.: la station de taxis la plus proche est Taxis Riquier/);
   // Sans station connue : le conseil général, rien d'inventé.
-  assert.match(main(fiche(S)), new RegExp(`rentrer-haut">${TXT.fr.rentrer.replace(/'/g, '&#39;').slice(0, 10)}`));
+  assert.match(main(fiche(S)), new RegExp(`rentrer-haut" id="rentrer">${TXT.fr.rentrer.replace(/'/g, '&#39;').slice(0, 10)}`));
   assert.match(css, /@media\(min-width:860px\)\{\.fiche-infos \.rentrer-haut\{display:none\}\.y-aller \.rentrer-bas\{display:block\}\}/);
 });
 

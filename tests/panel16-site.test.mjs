@@ -90,8 +90,10 @@ test('panel16 6 : deux journées ouvertes ensemble : ordre des jours strict (jeu
   const vendredi = S({ id: 'jimmy-2026-12-18', jour: '2026-12-18', debut: '2026-12-18T22:00:00.000Z', affiche: VRAIE, dims: [844, 1126] });
   const r = joursDOuverture([['2026-12-17', [jeudi]], ['2026-12-18', [vendredi]]], { ouvrirSurAffiche: true });
   assert.deepEqual(r[0][1].map((x) => x.id), ['thursday-2026-12-17', 'jimmy-2026-12-18']);
-  const h = P.agenda([vendredi, jeudi], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
-  assert.ok(h.indexOf('thursday-2026-12-17') < h.indexOf('jimmy-2026-12-18'));
+  // Panel tour 19 : seule la 1re carte passe devant (carte avec visuel, datée) ; le reste garde l'ordre des jours (tests/panel19-site).
+  const jeudi2 = S({ id: 'jeudi-bis-2026-12-17', jour: '2026-12-17', debut: '2026-12-17T21:00:00.000Z' });
+  const h = P.agenda([vendredi, jeudi2, jeudi], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
+  assert.ok(h.indexOf('jimmy-2026-12-18') < h.indexOf('thursday-2026-12-17') && h.indexOf('thursday-2026-12-17') < h.indexOf('jeudi-bis-2026-12-17'));
 });
 
 test('panel16 7 : texte agrandi : plus de « … » sur les vignettes à la une, le sous-titre, les styles, les boutons', () => {
