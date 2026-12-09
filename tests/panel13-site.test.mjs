@@ -103,10 +103,12 @@ test('panel13 5 : « Ouverts ce soir » : vraie photo du lieu si on l\'a, sinon 
 });
 
 test('panel13 6 : fiche : « Accès fauteuil » en une ligne courte sous Billets ; titre court, line-up en sous-titre', () => {
-  const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' } });
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » n'est sur la fiche que si l'accès a été relevé (accesFauteuil) ; même place, même forme.
+  const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' }, accesFauteuil: 'pas de marche à l\'entrée' });
   const h0 = fiche(s), tete = h0.slice(h0.indexOf('<div class="fiche-infos">')); // panel tour 20 : en tête des infos, après l'affiche
   const ligne = tete.match(/<p class="y-note infos-nc acces-court">([^]*?)<\/p>/)[1];
-  assert.match(ligne, /^<span class="acces-etat" id="acces-etat">Accès fauteuil[\s ]: pas encore relevé par Teufy<\/span><span class="acces-sep" aria-hidden="true"> · <\/span><a href="https:\/\/www\.instagram\.com\/leclub\/"[^>]*>demander au lieu<\/a>$/); // panel tour 14
+  assert.match(ligne, /^<span class="acces-etat" id="acces-etat">Accès fauteuil[\s ]: pas de marche à l&#39;entrée<\/span><span class="acces-sep" aria-hidden="true"> · <\/span><a href="https:\/\/www\.instagram\.com\/leclub\/"[^>]*>demander au lieu<\/a>$/); // panel tour 14
+  assert.match(ligneAcces({ ...s, accesFauteuil: '' }, { t: TXT.fr }), /Accès fauteuil[\s\u00a0]: pas encore relevé par Teufy/, 'la ligne seule garde la phrase générale');
   assert.ok(h0.indexOf('acces-court') > h0.indexOf('fiche-cle-actions') && h0.indexOf('acces-court') > h0.indexOf('</header>'));
   for (const l of LANGUES) for (const k of Object.keys(ACCES_COURT)) { assert.ok(ACCES_COURT[k][l], `${k} ${l}`); assert.ok(ACCES_COURT[k][l].length <= 56, `${k} ${l} court`); }
   // Titre.

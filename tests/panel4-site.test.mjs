@@ -7,7 +7,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { pourTests as P, affichesTete, prochainesHero, empreinteAffiche, deuxPointsEtrangers, accrocheFormule, ACCROCHE_PREMIUM, TYPES_LIEU_TRAD } from '../src/site.mjs';
+import { pourTests as P, ligneAcces, affichesTete, prochainesHero, empreinteAffiche, deuxPointsEtrangers, accrocheFormule, ACCROCHE_PREMIUM, TYPES_LIEU_TRAD } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
@@ -84,7 +84,9 @@ test('panel4 : « Pour rentrer » avant le code promo et le comparateur, avec la
 test('panel4 : « Accès fauteuil : non précisé par le lieu » sur chaque fiche, 6 langues', () => {
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesFauteuil && TXT[l].accesNC, l);
-    const m = main(fiche(S, l));
+    // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
+    assert.doesNotMatch(main(fiche(S, l)), /acces-court/, l);
+    const m = ligneAcces(S, { t: TXT[l], lang: l });
     assert.match(m, new RegExp(`<span class="acces-etat" id="acces-etat">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：][\\s\\u00a0]?${TXT[l].accesNC}</span>`), l); // panel tour 14 : état visible et lu
   }
   assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy'); // revu au tour 6 : plus de « appelle le lieu » sans numéro

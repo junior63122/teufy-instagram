@@ -48,7 +48,11 @@ test('panel24 2 : organisateur crédité par un compte vérifié au nom illisibl
   assert.equal(nomDuPseudo('abc', 'Abc'), '', 'pseudo trop court');
   const verifie = (c) => (c === 'latinaddict' ? { compte: c, nom: 'L A T I N  A D D I C T  亗' } : null);
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'latinaddict' }, verifie, 'Zona De Perreo avec Latin Addict'), { organisateur: 'Latin Addict', instagram: 'latinaddict' });
-  assert.deepEqual(nomLisible({ organisateur: '', instagram: 'latinaddict' }, verifie, ''), { organisateur: '', instagram: 'latinaddict' }, 'sans texte : le @compte reste affiché');
+  // Adapté au panel tour 26 : « Latin Addict » est le nom tenu par Teufy pour ce compte suivi (contenus/partenaires-comptes.json) : repris
+  // même sans texte (rien d'inventé) ; un compte au nom illisible et absent de cette liste reste sans nom.
+  assert.deepEqual(nomLisible({ organisateur: '', instagram: 'latinaddict' }, verifie, ''), { organisateur: 'Latin Addict', instagram: 'latinaddict' }, 'nom des comptes suivis');
+  const verifie2 = (c) => (c === 'collectif_zz' ? { compte: c, nom: 'C O L L E C T I F' } : null);
+  assert.deepEqual(nomLisible({ organisateur: '', instagram: 'collectif_zz' }, verifie2, ''), { organisateur: '', instagram: 'collectif_zz' }, 'sans texte ni nom suivi : pas de nom');
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'inconnu_06' }, verifie, 'Inconnu 06'), { organisateur: '', instagram: 'inconnu_06' }, 'compte non vérifié : pas de nom');
   // Le repli d'avant reste en place quand rien n'est crédité (lieu en tête du titre).
   assert.match(site, /const l = lieuEnTeteDuTitre\(e, \{ agregateur: origineAgregateur\(e\) \}\) \|\| lieuSourceOfficielle\(e\); return l \? \{ organisateur: casseLisible\(l\), instagram: '' \} : c; \};/);

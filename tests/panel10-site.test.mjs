@@ -74,7 +74,9 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
 });
 
 test('panel10 4 : ligne âge / fin / accès fauteuil juste sous le bouton Billets (en-tête de la fiche)', () => {
-  const m = fiche(S({ url: 'https://shotgun.live/fr/events/x' }));
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » n'est sur la fiche que si l'accès a été relevé (accesFauteuil) ; même place, même forme.
+  assert.doesNotMatch(fiche(S({ url: 'https://shotgun.live/fr/events/x' })), /acces-court/, 'accès non relevé : pas de ligne vide');
+  const m = fiche(S({ url: 'https://shotgun.live/fr/events/x', accesFauteuil: 'entrée de plain-pied' }));
   const iBillets = m.indexOf('class="fiche-cle-actions"'), iNc = m.indexOf('class="y-note infos-nc acces-court"'), iFinTete = m.indexOf('</header>');
   // Panel tour 20 : la ligne est descendue juste après l'affiche (en tête des infos) : elle repoussait l'affiche sous le pli.
   assert.ok(iBillets > 0 && iNc > iFinTete && iNc > m.indexOf('class="fiche-affiche'), 'ligne après l\'affiche');

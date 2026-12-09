@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { pourTests as P, pageAncienneFiche, nomAncienneFiche, genresLangue, reouverture, cibleRedirection, ORGA_INCONNU } from '../src/site.mjs';
+import { pourTests as P, ligneAcces, pageAncienneFiche, nomAncienneFiche, genresLangue, reouverture, cibleRedirection, ORGA_INCONNU } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
@@ -21,26 +21,32 @@ const ldEvent = (html) => JSON.parse(html.match(/<script type="application\/ld\+
 const ETRANGERES = LANGUES.filter((l) => l !== 'fr');
 
 test('panel6 : âge, fin et accès inconnus sur une seule ligne discrète, plus trois cases « non précisé »', () => {
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
+  const SA = { ...S, accesFauteuil: 'accès de plain-pied' };
   for (const l of LANGUES) {
-    const m = main(fiche(S, l));
+    const m = main(fiche(SA, l));
     assert.equal((m.match(/class="y-note infos-nc acces-court"/g) || []).length, 1, l);
+    assert.equal((main(fiche(S, l)).match(/class="y-note infos-nc acces-court"/g) || []).length, 0, l);
     assert.doesNotMatch(m, /class="age-nc"/, l);
     for (const k of ['ageMin', 'finSoiree', 'accesFauteuil']) assert.ok(!m.includes(`<dt>${TXT[l][k]}</dt>`), `${l} ${k}`);
     for (const k of ['ncTitre', 'ncAge', 'ncFin', 'accesNC', 'accesPlus']) assert.ok(TXT[l][k], `${l} ${k}`);
   }
   // Heure de fin connue : elle reste en case, et sort de la ligne « non précisé ».
-  const m = main(fiche({ ...S, fin: '2026-12-13T05:00:00+01:00' }));
+  const m = main(fiche({ ...SA, fin: '2026-12-13T05:00:00+01:00' }));
   assert.match(m, /<dt>Fin<\/dt><dd>/);
   assert.doesNotMatch(m.match(/infos-nc acces-court">[^]*?<\/p>/)[0], /heure de fin/);
 });
 
 test('panel6 : accès fauteuil, jamais « appelle le lieu » sans numéro ; contact du lieu ou de l\'organisateur', () => {
   for (const l of LANGUES) assert.doesNotMatch(TXT[l].accesNC, /appelle|call|chiama|llama|致电|اتصل/i, l);
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
+  const S0 = S, SA = { ...S, accesFauteuil: 'accès de plain-pied' };
+  assert.doesNotMatch(main(fiche(S0, 'fr')), /acces-court/);
   const L = { nom: 'Le Club Test', slug: 'le-club-test', instagram: 'leclubtest', type: 'club', ville: 'Nice' };
-  assert.match(main(fiche(S, 'fr', [L])), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="@leclubtest" aria-describedby="acces-etat">demander au lieu<\/a>/);
-  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court">[^]*?<a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>demander au lieu/);
-  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>demander à l&#39;organisateur/);
-  assert.match(main(fiche(S, 'en')), /infos-nc acces-court"><span class="acces-etat" id="acces-etat">Wheelchair access: not checked by Teufy yet<\/span>[^]*?<a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>(?:ask us|learn more)</);
+  assert.match(main(fiche(SA, 'fr', [L])), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="@leclubtest" aria-describedby="acces-etat">demander au lieu<\/a>/);
+  assert.match(main(fiche(SA, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court">[^]*?<a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>demander au lieu/);
+  assert.match(main(fiche({ ...SA, instagram: 'orga_x' })), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>demander à l&#39;organisateur/);
+  assert.match(ligneAcces(S0, { t: TXT.en, lang: 'en', base: '../../' }), /infos-nc acces-court"><span class="acces-etat" id="acces-etat">Wheelchair access: not checked by Teufy yet<\/span>[^]*?<a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>(?:ask us|learn more)</);
 });
 
 test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le contact Partenaires, 6 langues', () => {
@@ -103,8 +109,9 @@ test('panel6 : traductions : styles (« Électro »), compteur d\'offres, recher
   assert.equal(TXT.en.pasDeSoireeMais, 'Nothing coming up, but listed on Teufy');
   assert.equal(TR[`zh|${h('offert par')}`], '提供方：');
   assert.doesNotMatch(TR['en|a5f2367e2b50'], /in a 109/);
-  const ar = main(fiche({ ...S, instagram: 'latinaddict' }, 'ar'));
-  assert.match(ar, /<b dir="ltr"><bdi dir="ltr">@latinaddict<\/bdi><\/b>/);
+  // Adapté au panel tour 26 : le pseudo n'est plus le nom affiché ; il reste isolé de gauche à droite sous le nom (arabe).
+  const ar = main(fiche({ ...S, instagram: 'latinaddict', organisateur: 'Latin Addict' }, 'ar'));
+  assert.match(ar, /<em dir="ltr">@latinaddict<\/em>/);
 });
 
 test('panel6 : « Avant : un verre à côté » jamais devant un club ou un bar', () => {

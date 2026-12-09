@@ -13,9 +13,14 @@ const fiche = (s = S, lang = 'fr', lieux = []) => P.pageSoiree({ lang, t: TXT[la
 const main = (html) => html.slice(html.indexOf('<main'), html.indexOf('</main>'));
 const ldEvent = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]).find((x) => x['@type'] === 'Event');
 
-test('fiche : « Organisé par » quand on connaît le compte de la soirée', () => {
-  const m = main(fiche({ ...S, instagram: 'orga_test' }));
-  assert.match(m, /<small>Organisé par<\/small><b dir="ltr"><bdi dir="ltr">@orga_<wbr>test<\/bdi><\/b>/); // panel tour 6 : pseudo isolé (arabe)
+// Adapté au panel tour 26 (« Organisé par @sowetolesprit ») : un @compte n'est jamais affiché comme nom d'organisateur ; avec son nom
+// lisible, « Organisé par <nom> » vers son Instagram ; sans nom lisible, la carte du lieu (jamais « organisé par » un pseudo).
+test('fiche : « Organisé par » quand on connaît le compte de la soirée (avec son nom lisible, jamais le @ seul)', () => {
+  const m = main(fiche({ ...S, instagram: 'orga_test', organisateur: 'Orga Test' }));
+  assert.match(m, /<a class="orga-carte" href="https:\/\/www\.instagram\.com\/orga_test\/"[^>]*>.*<small>Organisé par<\/small><b dir="auto">Orga Test<\/b>/s);
+  const sansNom = main(fiche({ ...S, instagram: 'orga_test' }));
+  assert.doesNotMatch(sansNom, /<small>Organisé par<\/small><b[^>]*><bdi dir="ltr">@/);
+  assert.match(sansNom, /<small>Lieu de la soirée<\/small>/);
 });
 
 test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté comme organisateur ; sans lieu : rien', () => {
@@ -31,7 +36,8 @@ test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté c
 test('fiche : âge minimum inconnu dit honnêtement, dans les 6 langues (ligne regroupée depuis le panel tour 6)', () => {
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
-    assert.match(m, /<p class="y-note infos-nc acces-court">/, l); // panel tour 13 : ligne courte
+    assert.match(m, /<p class="y-note nc-pratique">/, l); // panel tour 13 : ligne courte ; adapté au panel tour 26 : la ligne « Accès fauteuil » n'apparaît plus quand l'accès n'est pas relevé, l'âge inconnu reste dit sur sa ligne
+    assert.doesNotMatch(m, /infos-nc acces-court/, l);
     assert.ok(m.replace(/\u00a0/g, ' ').includes(NC_PRATIQUE[l].age), l); // panel tour 15 : « Âge minimum : non précisé »
     assert.doesNotMatch(m, new RegExp(`<dt>${TXT[l].ageMin}</dt>`), l);
   }

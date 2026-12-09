@@ -84,7 +84,8 @@ test('panel20 4 : ordinateur : le cadre d\'une image en paysage prend son format
 });
 
 test('panel20 5 : fiche : « Accès fauteuil » après l\'affiche (en tête des infos), plus dans l\'en-tête', () => {
-  const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' } });
+  const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' }, accesFauteuil: 'accès de plain-pied' });
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
   const m = P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { directeur: 'X', nbPartenaires: '200' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });
   const iTete = m.indexOf('</header>'), iAff = m.indexOf('class="fiche-affiche'), iInfos = m.indexOf('<div class="fiche-infos">'), iAcc = m.indexOf('class="y-note infos-nc acces-court"');
   assert.ok(iAcc > iTete && iAcc > iAff && iAcc > iInfos, 'après l\'en-tête et après l\'affiche');

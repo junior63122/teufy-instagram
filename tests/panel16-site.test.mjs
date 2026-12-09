@@ -147,7 +147,7 @@ test('panel16 10 : recherche « discoteca Monaco » : les clubs de Monaco ; un s
 
 test('panel16 11 : une photo du lieu en tête de fiche porte la légende « Photo du lieu : X » (6 langues)', async () => {
   const { LIB_PHOTO_LIEU, legendePhotoLieu } = await import('../src/site.mjs');
-  const s = S({ id: 'rfm-2027-01-07', nom: 'RFM Party 80', lieu: 'Zénith de Toulon', ville: 'Toulon', photoLieu: 'site/lieux/_boka_officiel_-couv.jpg' });
+  const s = S({ id: 'rfm-2027-01-07', nom: 'RFM Party 80', lieu: 'Zénith de Toulon', ville: 'Toulon', photoLieu: 'site/lieux/jimmyzmc-couv3.jpg' }); // adapté au panel tour 26 : la photo du Boka (verre à paille) est refusée ; une photo vérifiée à l'œil
   P.vignetteTexte(true);
   try {
     const m = P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { email: 'contact@exemple.fr' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });

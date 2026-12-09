@@ -97,8 +97,10 @@ test('panel9 : fiches hors zone (Lille, Rennes, Nantes) en noindex et hors du pl
 });
 
 test('panel9 : âge, fin et accès fauteuil sur deux lignes distinctes, libellés de 12 px au moins', () => {
-  const S = { id: 'x', nom: 'Hard Techno Night', debut: '2026-12-12T23:00:00+01:00', fin: '', jour: '2026-12-12', lieu: 'Le Club Test', ville: 'Nice', prix: 15, offres: [], styles: ['techno'], tags: [], genres: 'Techno', url: 'https://example.com/', artistes: [] };
+  const S = { id: 'x', nom: 'Hard Techno Night', debut: '2026-12-12T23:00:00+01:00', fin: '', jour: '2026-12-12', lieu: 'Le Club Test', ville: 'Nice', prix: 15, offres: [], styles: ['techno'], tags: [], genres: 'Techno', url: 'https://example.com/', artistes: [], accesFauteuil: 'accès de plain-pied' };
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
   const html = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: { directeur: 'X', nbPartenaires: '200' }, chemin: 'soiree/x/', s: S, soirees: [S], maj: '', lieux: [] });
+  assert.doesNotMatch(P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: { directeur: 'X', nbPartenaires: '200' }, chemin: 'soiree/x/', s: { ...S, accesFauteuil: '' }, soirees: [S], maj: '', lieux: [] }), /infos-nc acces-court/);
   // Panel tour 11 : accès fauteuil sous Billets, « non précisé » (âge, fin) descendu dans les infos pratiques : une ligne chacun.
   const nc = html.match(/<p class="y-note infos-nc acces-court">[^]*?<\/p>/)[0], ncP = html.match(/<p class="y-note nc-pratique">[^]*?<\/p>/)[0];
   assert.equal((nc.match(/<a /g) || []).length, 1); // panel tour 13 : une seule ligne courte, un lien

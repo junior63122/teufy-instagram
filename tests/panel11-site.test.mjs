@@ -90,9 +90,10 @@ test('panel11 4a : à même jour, affiches d\'abord dans les listes à thème et
 });
 
 test('panel11 4b : « non précisé » dans les infos pratiques, accès fauteuil sous Billets ; gratuit = « Infos » ; « Autres dates » en police des méta', () => {
-  const m = fiche(S({ url: 'https://shotgun.live/fr/events/x' }));
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » n'est sur la fiche que si l'accès a été relevé (accesFauteuil) ; même place, même forme.
+  const m = fiche(S({ url: 'https://shotgun.live/fr/events/x', accesFauteuil: 'entrée de plain-pied' }));
   const tete = m.slice(0, m.indexOf('</header>'));
-  assert.match(m.slice(m.indexOf('<div class="fiche-infos">')), /class="y-note infos-nc acces-court"><span class="acces-etat" id="acces-etat">Accès fauteuil[\s\u00a0]: pas encore relevé par Teufy<\/span>/); // panel tour 14 : état visible
+  assert.match(m.slice(m.indexOf('<div class="fiche-infos">')), /class="y-note infos-nc acces-court"><span class="acces-etat" id="acces-etat">Accès fauteuil[\s\u00a0]: entrée de plain-pied<\/span>/); // panel tour 14 : état visible
   assert.ok(!tete.includes(TXT.fr.ncTitre.replace(/'/g, '&#39;')), 'plus de « Non précisé » au premier écran');
   const iNc = m.indexOf('class="y-note nc-pratique"');
   assert.ok(iNc > m.indexOf('</header>'), 'mention « non précisé » plus bas, dans les infos pratiques');
@@ -182,7 +183,8 @@ test('panel11 9 : accès fauteuil sans aucun contact : e-mail prérempli « Acc�
   assert.match(h, new RegExp(TXT.fr.accesNC));
   // Contact connu : on le garde (pas d'e-mail Teufy à la place).
   assert.doesNotMatch(ligneAcces({ ...s, instagram: 'orga_x' }, { t: TXT.fr, email: 'contact@exemple.fr' }), /mailto:/);
-  for (const l of LANGUES) { assert.ok(ACCES_DEMANDE[l], l); assert.match(fiche(s, { lang: l }), /infos-nc acces-court"><span class="acces-etat"[^]*?<a href="mailto:contact@exemple\.fr\?subject=/, l); }
+  // Adapté au panel tour 26 : la ligne « Accès fauteuil » n'est sur la fiche que si l'accès a été relevé (accesFauteuil) ; même place, même forme.
+  for (const l of LANGUES) { assert.ok(ACCES_DEMANDE[l], l); assert.match(fiche({ ...s, accesFauteuil: 'plain-pied' }, { lang: l }), /infos-nc acces-court"><span class="acces-etat"[^]*?<a href="mailto:contact@exemple\.fr\?subject=/, l); assert.doesNotMatch(fiche(s, { lang: l }), /acces-court/, l); }
 });
 
 test('panel11 10 : /presse/ : kit logo téléchargeable et faits déjà publiés ; « The site also covers Occitanie. »', () => {

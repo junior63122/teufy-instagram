@@ -48,7 +48,8 @@ test('panel8 : carte texte avec le nom de la soirée ; compte de l\'organisateur
   assert.equal(compteCoupable('ledixhuit_nice'), 'ledixhuit_<wbr>nice');
   assert.equal(compteCoupable('a.b_c'), 'a.<wbr>b_<wbr>c');
   assert.match(css, /\.orga-txt b,\.orga-txt em\{white-space:normal;text-overflow:clip;overflow-wrap:break-word\}/);
-  const m = P.carteOrga(S({ instagram: 'ledixhuit_nice' }), { t: TXT.fr });
+  // Adapté au panel tour 26 : le compte coupé proprement apparaît avec le nom lisible de l'organisateur (jamais le @ seul comme nom).
+  const m = P.carteOrga(S({ instagram: 'ledixhuit_nice', organisateur: 'Le Dix-Huit' }), { t: TXT.fr });
   assert.match(m, /@ledixhuit_<wbr>nice/);
 });
 
@@ -154,8 +155,9 @@ test('panel8 : données structurées : adresse du lieu reprise quand on l\'a, di
 
 test('panel8 : lot données branché : photos de lieu refusées, une photo par soirée, billetterie de l\'organisateur, site des artistes', () => {
   assert.match(site, /import \{ photoLieuRefusee,(?: \w+,)* unePhotoParSoiree \} from '\.\/photos-lieux\.mjs'/);
-  assert.match(site, /!ressembleAffiche\(x\) && !photoLieuRefusee\(x\)/);
-  assert.match(site, /unePhotoParSoiree\(soirees, \{ autres:/);
+  // Adapté au panel tour 26 : la photo d'une soirée doit être non refusée ET vérifiée à l'œil (photoLieuPourSoiree), plus seulement relue.
+  assert.match(site, /!photoLieuRefusee\(x\) && photoLieuPourSoiree\(x\)/);
+  assert.match(site, /unePhotoParSoiree\(soirees, \{ refusee: \(f\) => !photoLieuPourSoiree\(f\), autres:/);
   assert.match(site, /\|\| photoLieuRefusee\(x\)\) return false;/); // panel tour 12 : contrôle regroupé dans photoRelue
   const s = S({ billetterieOrga: { url: 'https://shotgun.live/fr/venues/le-club', compte: 'leclub' } });
   for (const l of LANGUES) assert.match(boutonOrga(s, l), /class="lien-orga"/, l); // libellé honnête : voir panel9-site.test.mjs

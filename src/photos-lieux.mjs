@@ -112,6 +112,13 @@ export function photoLieuValidee(fichier, { liste = photosValidees(), refusees =
   return x ? x.raison || 'validée' : '';
 }
 
+// Panel tour 26 (verres de vin du High Club sur Les Copains d'Abord, verre à paille du Boka sur Kompa Raboday, vieille affiche
+// « SAT. 10 OCT. BILAL BARKA » du Glass Club légendée « Photo du lieu » sur Santa's House Party) : la lecture automatique (Tesseract)
+// ne voit ni l'alcool ni toujours le texte. Une photo de lieu ne sert sur une soirée (carte, fiche, image de partage) que si elle a
+// été VÉRIFIÉE à l'œil (« validees » : vraie photo, aucun alcool au premier plan, aucun texte daté) ; sinon la soirée garde son billet
+// typographique. Règle dans le code : une nouvelle photo relevée par le robot n'est jamais montrée avant d'être vérifiée.
+export const photoLieuPourSoiree = (fichier, opts = {}) => !!fichier && !!photoLieuValidee(fichier, opts);
+
 // Panel tour 21 (6e tour : /restaurants/ et /manger-tard/ sans aucune vraie photo) : photo d'une adresse tirée des publications de
 // SON compte Instagram vérifié (site/lieux/<compte>-couv.jpg, -couv2, -couv3, relevées par outils/images-lieux.mjs), montrée
 // seulement si elle a été VALIDÉE à l'œil (contenus/photos-lieux-refusees.json, « validees » : vraie photo du lieu ou de sa cuisine,

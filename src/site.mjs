@@ -23,7 +23,8 @@ import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
-import { photoLieuRefusee, photoLieuValidee, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
+import { fusionnerLieux, motsDuLieu } from './lieux-doublons.mjs';
+import { photoLieuRefusee, photoLieuValidee, photoLieuPourSoiree, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie } from './organisateur-texte.mjs';
@@ -60,7 +61,17 @@ export function nomDuPseudo(compte = '', textes = '') {
   }
   return '';
 }
-export const nomLisible = (c, verifie = compteVerifie, textes = '') => (c.organisateur || !c.instagram ? c : { ...c, organisateur: nomProfilAffichable(verifie(c.instagram)?.nom || '') || (verifie(c.instagram) ? nomDuPseudo(c.instagram, textes) : '') });
+// Panel tour 26 (« Organisé par @sowetolesprit », « @magnoliacafenice ») : le nom lisible d'un compte vient d'abord des comptes suivis
+// par Teufy (contenus/partenaires-comptes.json, « Soweto L'Esprit », « Magnolia ») ; le nom du profil seulement s'il ressemble au
+// pseudo (« Organisateur de soirées Afro-Chic » n'est pas un nom) ; sinon les textes de la soirée ; sinon rien (jamais le @ en nom).
+let NOMS_COMPTES_SUIVIS = null;
+export const nomCompteSuivi = (c) => { NOMS_COMPTES_SUIVIS ||= new Map((lire(path.join(ROOT, 'contenus', 'partenaires-comptes.json'), { comptes: [] }).comptes || []).filter((x) => x?.instagram && x?.nom).map((x) => [String(x.instagram).toLowerCase(), x.nom]));
+  return nomProfilAffichable(NOMS_COMPTES_SUIVIS.get(String(c || '').replace(/^@/, '').toLowerCase()) || ''); };
+export const nomRessemblePseudo = (nom, compte) => { const k = sansAccent(String(compte || '')).toLowerCase().replace(/[^a-z0-9]/g, '');
+  return !!nom && sansAccent(nom).toLowerCase().split(/[^a-z0-9]+/).some((m) => m.length >= 3 && !/^(les|the|des|club|bar|officiel|official)$/.test(m) && k.includes(m)); };
+export const nomLisible = (c, verifie = compteVerifie, textes = '') => { if (c.organisateur || !c.instagram) return c;
+  const prof = nomProfilAffichable(verifie(c.instagram)?.nom || '');
+  return { ...c, organisateur: nomCompteSuivi(c.instagram) || (nomRessemblePseudo(prof, c.instagram) ? prof : '') || (verifie(c.instagram) ? nomDuPseudo(c.instagram, textes) : '') }; };
 // Panel tour 25 (lot données, organisateurs : « HONEY », « WADO », « LES TOCARDS », « LE QUARTIER DU POULPE » sur la carte « Organisé
 // par ») : un nom écrit tout en capitales passe en casse lisible (« Les Tocards », « Le Quartier du Poulpe ») ; sigles de 3 lettres
 // ou moins gardés (MJC, BDE, RFM). Un nom qui a déjà des minuscules reste tel qu'écrit par la source.
@@ -90,8 +101,18 @@ export function lieuSourceOfficielle(e = {}) {
   if (!racine || /shotgun|seetickets|ticketmaster|fnac|dice|eventbrite|billetweb|weezevent|helloasso|bizouk|fest\.fr|allevents|instagram|facebook|xceed|resident|tourisme|infoconcert/.test(hote)) return '';
   return racine === k || (racine.startsWith(k) && racine.length - k.length <= 4) ? lieu : '';
 }
+// Panel tour 26 (« Honey » sur la carte, Honey Club partout ailleurs ; « Boka » pour Boka Club) : un organisateur dont le nom est une
+// partie du nom du lieu de la soirée EST ce lieu : son nom complet, tel qu'écrit par la source du lieu.
+export const organisateurLieuComplet = (orga = '', venue = '', ville = '') => {
+  const lieu = String(venue || '').split(/\s+[\/–—|]\s+|\s+-\s+|,|\(/)[0].trim(); if (!orga || !lieu) return orga;
+  const O = motsDuLieu(orga, ville), L = motsDuLieu(lieu, ville);
+  const n = (x) => String(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  return O.length && O.every((m) => L.includes(m)) && n(orga).length < n(lieu).length && n(lieu).includes(n(orga)) ? casseLisible(lieu) : orga; };
+// Panel tour 26 (autres : JSON-LD des soirées de Monaco en région « Provence-Alpes-Côte d'Azur ») : Monaco est un pays (MC), sans région
+// française. Reconnu par la ville (Monaco, Monte-Carlo, Fontvieille, La Condamine) ou le code postal 98000 de l'adresse.
+export const estMonaco = (x) => /\b(?:monaco|monte[- ]?carlo|fontvieille|la condamine)\b/i.test(String(x?.ville || '')) || /\b980\d\d\b/.test(String(x?.adresse || ''));
 export const creditSoiree = (e, affiche = '') => { const c = nomLisible(creditSoiree0(e, affiche), compteVerifie, [e.name, ...(Array.isArray(e.artistes) ? e.artistes : []), e.accroche, e.description, e.buzz_raison].filter(Boolean).join(' · '));
-  if (c.organisateur) c.organisateur = casseLisible(c.organisateur); if (c.organisateur || c.instagram) return c;
+  if (c.organisateur) c.organisateur = organisateurLieuComplet(casseLisible(c.organisateur), e.venue, e.city); if (c.organisateur || c.instagram) return c;
   const l = lieuEnTeteDuTitre(e, { agregateur: origineAgregateur(e) }) || lieuSourceOfficielle(e); return l ? { organisateur: casseLisible(l), instagram: '' } : c; };
 // Panel tour 21 (lot données) : bandeau photo d'une adresse (/restaurants/, /manger-tard/) : seulement une photo VALIDÉE de son
 // propre compte Instagram vérifié (src/photos-lieux.mjs, photoValideeDuCompte) ; sinon rien (l'adresse reste sans photo).
@@ -795,7 +816,9 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   for (const l of tous) { l.type = typeSelonNom(l); if (l.description) l.description = sansNoteInterne(l.description); } // panel tour 25 : type d'après le nom, aucune note interne
   for (const l of tous) { const p = PAYANTS().find((x) => (x.instagram && x.instagram === l.instagram) || (norm(x.etablissement) && norm(x.etablissement) === norm(l.nom))); if (p) Object.assign(l, { partenaire: true, formule: p.formule }); }
   for (const p of PAYANTS().filter((x) => x.ville && !tous.some((l) => (x.instagram && x.instagram === l.instagram) || norm(x.etablissement) === norm(l.nom)))) tous.push({ nom: p.etablissement, type: 'bar', ville: p.ville, adresse: '', instagram: p.instagram, site: '', description: '', partenaire: true, formule: p.formule });
-  for (const l of tous) { const ls = soirees.filter((s) => norm(s.lieu) && (norm(s.lieu) === norm(l.nom) || norm(s.lieu).startsWith(norm(l.nom)) || norm(l.nom).startsWith(norm(s.lieu))) && norm(l.nom).length >= 3); l.soirees = ls.map((s) => s.id); { const c = {}; for (const x of ls) for (const st of x.styles || []) c[st] = (c[st] || 0) + 1; l.stylesSoirees = Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k]) => k); } l.prochaines = ls.slice(0, 3).map((s) => ({ id: s.id, nom: s.nom })); l.soirs = ls.filter((s) => !s.heureInconnue).slice(0, 12).map((s) => [s.jour, heure(s.debut, TXT.fr).replace(/^(\d+)h(\d*)$/, (m, a, b) => `${a.padStart(2, '0')}:${b || '00'}`), s.id, s.nom]); }
+  // Panel tour 26 : une fiche fusionnée (noms) retrouve les soirées écrites sous chacun de ses noms.
+  const soireesDuLieu = (l) => { const ls = soirees.filter((s) => norm(s.lieu) && (l.noms?.length ? l.noms : [l.nom]).some((n) => norm(n).length >= 3 && (norm(s.lieu) === norm(n) || norm(s.lieu).startsWith(norm(n)) || norm(n).startsWith(norm(s.lieu))))); l.soirees = ls.map((s) => s.id); { const c = {}; for (const x of ls) for (const st of x.styles || []) c[st] = (c[st] || 0) + 1; l.stylesSoirees = Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k]) => k); } l.prochaines = ls.slice(0, 3).map((s) => ({ id: s.id, nom: s.nom })); l.soirs = ls.filter((s) => !s.heureInconnue).slice(0, 12).map((s) => [s.jour, heure(s.debut, TXT.fr).replace(/^(\d+)h(\d*)$/, (m, a, b) => `${a.padStart(2, '0')}:${b || '00'}`), s.id, s.nom]); };
+  for (const l of tous) soireesDuLieu(l);
   // Comptes des lieux : seulement des comptes confirmés (12/11/2026, « @le109nice » n'existait pas). Le pseudo proposé
   // non confirmé est gardé à part (instagram_non_verifie) pour la vérification de nuit (outils/verifier-comptes.mjs).
   { const { compteLieuConfirme } = await import('./comptes.mjs');
@@ -885,6 +908,10 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
     l.ville = villeLieu(l.ville); // après l'adresse de la page (slug) : les liens existants ne changent pas
     l.score = 0;
   }
+  // Panel tour 26 : une seule fiche par lieu (Jimmy’z x2, Boka Club x3, Poupoune x2, No Stress / No Stresss) : la plus complète est
+  // gardée, les autres adresses deviennent des alias (redirection sans index, hors plan du site et hors recherche).
+  { const f = fusionnerLieux(tous).lieux; tous.length = 0; tous.push(...f);
+    for (const l of tous) if (l.noms?.length > 1) { soireesDuLieu(l); l.alias = (l.fusion || []).map((o) => o.slug).filter((x) => x && x !== l.slug); } }
   const mesures = tous.filter((l) => l.insta && l.insta.posts21 >= 2 && l.insta.abonnes);
   if (mesures.length >= 12) {
     const brut = (l) => l.insta.likes + 4 * l.insta.commentaires;
@@ -1207,6 +1234,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   DETAILS_LIEUX = new Map(lieux.filter((l) => l.details).map((l) => [normLieu(l.nom), l.details]));
   ADRESSES_LIEUX = new Map([...adressesDesSoirees(soirees), ...adressesDesLieux(lieux)]); // panel tour 22 : la fiche du lieu prime
   PHOTOS_COMPTES = new Map([...(partenaires || []).filter((p) => p.fichier && p.instagram).map((p) => [p.instagram.toLowerCase(), p.fichier]), ...lieux.filter((l) => l.photo && l.instagram).map((l) => [l.instagram.toLowerCase(), l.photo])]);
+  { const causes = {}; for (const s of soirees) { const L = lieuDe(s, lieux); completerSiteLieu(s, L); const c = causeSeulInstagram(s, L); if (c) causes[c] = (causes[c] || 0) + 1; }
+    const n = Object.values(causes).reduce((a, b) => a + b, 0);
+    if (n) log(`Site : ${n} fiche(s) avec Instagram comme seul lien (${Object.entries(causes).map(([k, v]) => `${k} : ${v}`).join(' ; ')})`); }
   etape(9); await imagesManquantes({ soirees, lieux, log, now });
   ARTISTES = await artistesDesSoirees({ soirees, log });
   PHOTOS_LIEUX = new Map([...(partenaires || []).filter((p) => p.fichier && p.nom).map((p) => [normLieu(p.nom), p.fichier]), ...lieux.filter((l) => l.photo).map((l) => [normLieu(l.nom), l.photo])].filter(([k]) => k.length >= 3));
@@ -1357,7 +1387,10 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     // Fiches de lieux retirés de l'annuaire (introuvables, fermés, doublons, ville corrigée) : supprimées. Garde-fou : jamais
     // si l'annuaire est anormalement court (lecture ratée).
     const dl = path.join(ROOT, pre(l), 'clubs-bars');
-    if ((lieux || []).length > 50 && existsSync(dl)) for (const x of readdirSync(dl, { withFileTypes: true })) if (x.isDirectory() && !lieux.some((y) => y.slug === x.name)) rmSync(path.join(dl, x.name), { recursive: true, force: true });
+    if ((lieux || []).length > 50 && existsSync(dl)) for (const x of readdirSync(dl, { withFileTypes: true })) if (x.isDirectory() && !lieux.some((y) => y.slug === x.name || (y.alias || []).includes(x.name))) rmSync(path.join(dl, x.name), { recursive: true, force: true });
+    // Panel tour 26 : ancienne adresse d'une fiche fusionnée (doublon) : page de redirection vers la fiche gardée, sans index.
+    for (const y of lieux || []) for (const a of y.alias || []) { if (!/^[a-z0-9-]+$/.test(a) || a === y.slug) continue; mkdirSync(path.join(dl, a), { recursive: true });
+      writeFileSync(path.join(dl, a, 'index.html'), pageAliasLieu({ lang: l, rel: pre(l) ? '../../../' : '../../', cible: `clubs-bars/${y.slug}/`, nom: y.nom })); }
     const da = path.join(ROOT, pre(l), 'actus');
     if (existsSync(da)) for (const x of readdirSync(da, { withFileTypes: true })) if (x.isDirectory() && !actus.some((a) => a.id === x.name)) rmSync(path.join(da, x.name), { recursive: true, force: true });
   }
@@ -1817,7 +1850,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     const cleAI = `${normLieu(s.lieu)}|${s.jour}`, deja = AI[cleAI];
     // Panel tour 15 : légende ou affiche lue à une autre date, ou même image relevée pour une autre date du lieu : refusée.
     if (!nonSpec && deja && existsSync(path.join(ROOT, deja.fichier)) && !dejaPrise(deja.fichier) && !afficheInstaDouteuse(cleAI, deja, AI, s.debut, datesDeLAffiche(path.join(ROOT, deja.fichier))) && !afficheEcartee(deja.fichier, s.nom)) { prendre(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
-    const L = (lieux || []).find((l) => l.instagram && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
+    const L = (lieux || []).find((l) => l.instagram && (l.noms?.length ? l.noms : [l.nom]).some((n) => normLieu(n).length >= 3 && (normLieu(s.lieu) === normLieu(n) || normLieu(s.lieu).startsWith(normLieu(n)))));
     // Le compte du lieu, sinon celui lié à la soirée (organisateur / lieu relevé par la recherche).
     const compte = L?.instagram || s.instagram, I = compte && cacheL[compte]; if (!I) continue;
     const lendemain = cle(new Date(Date.parse(`${s.jour}T12:00:00Z`) + 864e5).toISOString());
@@ -1850,7 +1883,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
       const f0 = path.join(dossier, `${compte.replace(/[^a-z0-9._-]/g, '')}-couv.jpg`);
       if (!existsSync(f0) && tempsOk()) await telecharger(I.couv.u, f0);
       // Jusqu'à 3 vraies photos du lieu (jamais une affiche : texte, date), réparties entre ses soirées.
-      const choix = ['', '2', '3'].map((n) => f0.replace(/-couv\.jpg$/, `-couv${n}.jpg`)).filter((x) => existsSync(x) && !ressembleAffiche(x) && !photoLieuRefusee(x)); // photos refusées à la main (lot données, 09/12/2026)
+      const choix = ['', '2', '3'].map((n) => f0.replace(/-couv\.jpg$/, `-couv${n}.jpg`)).filter((x) => existsSync(x) && !photoLieuRefusee(x) && photoLieuPourSoiree(x)); // panel tour 26 : seulement une photo vérifiée à l'œil (ni alcool ni texte daté)
       if (!choix.length) continue;
       const f = choix[parseInt(h(s.id), 16) % choix.length];
       if (existsSync(f)) { webp(f, 480); webp(f, 800); s.photoLieu = path.relative(ROOT, f); s.photoLieuDe = `@${compte}`; photos++; }
@@ -1858,7 +1891,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
   }
   // Une photo de lieu = une soirée (09/12/2026 : la même photo du High Club sur Take Control et More Than Dream) : la soirée la plus
   // proche garde la photo, les suivantes prennent une autre photo libre du même lieu, sinon n'en ont pas.
-  unePhotoParSoiree(soirees, { autres: (x) => { const m = /^(site\/lieux\/[a-z0-9._-]+?)-couv\d?\.jpg$/.exec(x.photoLieu || ''); return m ? ['', '2', '3'].map((n) => `${m[1]}-couv${n}.jpg`).filter((f) => existsSync(path.join(ROOT, f)) && existsSync(path.join(ROOT, f.replace(/\.jpg$/, '-800.webp')))) : []; } });
+  unePhotoParSoiree(soirees, { refusee: (f) => !photoLieuPourSoiree(f), autres: (x) => { const m = /^(site\/lieux\/[a-z0-9._-]+?)-couv\d?\.jpg$/.exec(x.photoLieu || ''); return m ? ['', '2', '3'].map((n) => `${m[1]}-couv${n}.jpg`).filter((f) => existsSync(path.join(ROOT, f)) && existsSync(path.join(ROOT, f.replace(/\.jpg$/, '-800.webp')))) : []; } });
   if (affiches || photos) log(`Site : ${affiches} affiche(s) retrouvée(s) sur l'Instagram des lieux, ${pl(photos, 'soirée')} illustrée(s) par une photo de leur lieu`);
   // Contrôle (20/11/2026, directeur : « toutes les soirées doivent avoir leur photo si possible ») : liste des soirées
   // encore sans affiche ni photo du lieu, lue par la veille quotidienne qui cherche leur visuel officiel.
@@ -1872,6 +1905,7 @@ const PHOTOS_TEXTE = path.join(ROOT, 'contenus', 'photos-texte.json');
 let TEXTE_PHOTOS = null;
 function ressembleAffiche(f) {
   if (!existsSync(f)) return false;
+  if (photoLieuRefusee(f)) return true; // panel tour 26 : photo refusée à la main (alcool, vieille affiche) : jamais en bandeau de lieu
   if (photoLieuValidee(f)) return false; // vraie photo validée à l'œil (panel tour 12, lot données)
   TEXTE_PHOTOS ||= lire(PHOTOS_TEXTE, {});
   const k = `v2|${path.relative(ROOT, f)}|${statSync(f).size}`;
@@ -1952,7 +1986,11 @@ async function artistesDesSoirees({ soirees, log }) {
   const parNom = new Map();
   // 23/11/2026 (testeur fiches) : « DJ », « Le Live Toulon » (un lieu), « Psynaps-2 » (une soirée)… avaient une page artiste.
   const EXCLUS = new Set((lire(path.join(ROOT, 'contenus', 'artistes-exclus.json'), { noms: [] }).noms || []).map((x) => slugArtiste(x)));
-  const pasArtiste = (nom, s) => { const k = slugArtiste(nom); return EXCLUS.has(k) || /^(dj|mc|live|guest|guests|invite|invites|special guest)$/i.test(String(nom).trim()) || (s.lieu && k === slugArtiste(s.lieu)) || /[-#]\s?\d+$/.test(String(nom).trim()); };
+  // Panel tour 26 (Latin Addict, organisateur crédité, avait une page « DJ » qui dit qu'il « joue ») : le nom crédité comme organisateur
+  // de la soirée (ou son compte Instagram) n'est jamais un artiste de cette soirée.
+  const colleA = (x) => sansAccent(String(x || '')).replace(/[^a-z0-9]/g, '');
+  const estOrgaDe = (nom, s) => { const k = colleA(nom); return k.length >= 3 && (k === colleA(s.organisateur) || k === colleA(s.instagram)); };
+  const pasArtiste = (nom, s) => { const k = slugArtiste(nom); return estOrgaDe(nom, s) || EXCLUS.has(k) || /^(dj|mc|live|guest|guests|invite|invites|special guest)$/i.test(String(nom).trim()) || (s.lieu && k === slugArtiste(s.lieu)) || /[-#]\s?\d+$/.test(String(nom).trim()); };
   // 08/12/2026 (panel tour 3 : pages Cerrone, Brodinski et Mungo's Hi Fi passées en 404) : le cache est rangé par texte de la
   // soirée ; quand ce texte change (nettoyage des textes, nouvelle source), la soirée perdait ses artistes jusqu'à la
   // prochaine lecture par l'IA. Les noms déjà reconnus comme artistes (cache, comptes Instagram vérifiés) qui sont écrits
@@ -2172,10 +2210,10 @@ function vignetteIllustration(s, base = '', lang = 'fr') {
   // Jamais de paysage de ville à la place d'une soirée (retour du directeur, 11/11/2026) : vignette Teufy aux couleurs
   // de la soirée, avec le logo du lieu quand on le connaît.
   // Belle photo du lieu (sa publication Instagram la plus aimée) quand la soirée n'a aucune affiche.
-  const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? { fichier: s.photoLieu } : null;
+  const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) && photoLieuPourSoiree(s.photoLieu) ? { fichier: s.photoLieu } : null;
   const amb = !pl ? photoIllustration(s) : '';
   const pv = pl || (amb ? { fichier: amb, illustration: true } : null);
-  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))}` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}<small>${esc(genresLangue((s.genres || '').split(' · ').slice(0, 2).join(' · '), lang) || trad(lang, 'Soirée'))}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b><i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
+  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))}` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}${pv ? '' /* panel tour 26 : sur une vraie photo, ni style ni titre incrustés (déjà écrits juste sous l'image) : le titre une seule fois */ : `<small>${esc(genresLangue((s.genres || '').split(' · ').slice(0, 2).join(' · '), lang) || trad(lang, 'Soirée'))}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b>`}<i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
 }
 // 08/12/2026 (panel tour 5, cas Ben Carter au Dix-Huit) : la soirée n'a pas de photo du lieu à son nom (son compte Instagram
 // est celui de l'organisateur), mais le LIEU a la sienne (site/lieux/<compte du lieu>-couv.jpg, à côté de son logo) : c'est
@@ -2183,7 +2221,7 @@ function vignetteIllustration(s, base = '', lang = 'fr') {
 // Panel tour 12 (Ben Carter au Dix-Huit en carte « HOUSE ») : la lecture automatique prenait l'enseigne du club, derrière
 // l'équipe, pour le texte d'une affiche ; une photo validée à l'œil (lot données, photos-lieux.mjs) compte comme relue.
 const photoRelue = (x) => { const f = path.join(ROOT, x); if (!existsSync(f) || !existsSync(f.replace(/\.jpg$/, '-800.webp')) || photoLieuRefusee(x)) return false;
-  return TEXTE_PHOTOS[`v2|${x}|${statSync(f).size}`] === false || !!photoLieuValidee(x); };
+  return photoLieuPourSoiree(x); }; // panel tour 26 : la lecture « pas de texte » ne suffit plus (alcool, vieille affiche) : vérifiée à l'œil
 // Compte Instagram du lieu relevé (contenus/comptes-lieux.json : « dix huit » → ledixhuit_nice) quand le lieu n'a pas de logo.
 let COMPTES_LIEUX = null;
 const compteDuLieu = (s) => { COMPTES_LIEUX ||= lire(path.join(ROOT, 'contenus', 'comptes-lieux.json'), {}); const k = cleNomLieu(s.lieu || ''); const c = k && k.length >= 3 ? COMPTES_LIEUX[k] : '';
@@ -2213,7 +2251,7 @@ export const legendePhotoLieu = (s, lang = 'fr') => `<p class="legende-photo-lie
 // photo d'illustration ni une image faite par Teufy. {} si le lieu n'a pas de vraie photo.
 export const imageLdDuLieu = (s) => { const p = s ? photoVraieDuLieu(s) : ''; return p ? { image: [URL_SITE + p] } : {}; };
 const photoVraieDuLieu = (s) => {
-  const f = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? s.photoLieu : '';
+  const f = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) && photoLieuPourSoiree(s.photoLieu) ? s.photoLieu : '';
   if (f) return f;
   if (PHOTOS_VRAIES) return PHOTOS_VRAIES.get(s.id) || '';
   return photosCandidatesDuLieu(s)[0] || '';
@@ -2387,6 +2425,21 @@ export const libelleOrga = (url, lang = 'fr') => { const p = nomPlateforme(url);
   return ((/\/venues?\//i.test(url) ? LIB_PAGE_LIEU : LIB_PAGE_ORGA)[lang] || (/\/venues?\//i.test(url) ? LIB_PAGE_LIEU : LIB_PAGE_ORGA).fr)(p); };
 // Panel tour 20 (lot données) : sans billetterie, site officiel du lieu (src/filtre-agenda.mjs siteDuLieu) en simple lien.
 export const LIB_SITE_LIEU = { fr: 'Site du lieu', en: 'Venue website', it: 'Sito del locale', es: 'Web del local', zh: '场地官网', ar: 'موقع المكان' };
+// Panel tour 26 (concurrents : 17 fiches sur 73 avec Instagram comme seul bouton ; High Club et Fac de Médecine perdaient la page officielle
+// gardée sur la fiche du lieu, notamment quand elle était fusionnée avec son double) : sans billetterie, la fiche prend le site officiel
+// connu de la fiche de SON lieu (même lieu, fiche gardée après fusion des doublons). Jamais une page de liens, un réseau social ni une
+// billetterie (souvent une autre soirée) ; sinon rien (Instagram reste, et la cause est comptée au build).
+export const SITE_PAS_OFFICIEL = /(?:^|\.)(?:linktr\.ee|linkin\.bio|beacons\.ai|lnk\.bio|bio\.link|taplink\.cc|carrd\.co|instagram\.com|facebook\.com|fb\.me|tiktok\.com|wa\.me|whatsapp\.com|bit\.ly|youtube\.com|google\.[a-z.]+|goo\.gl|shotgun\.live|dice\.fm|eventbrite\.[a-z.]+|weezevent\.com|billetweb\.fr|ticketmaster\.fr|seetickets\.com|fnacspectacles\.com|xceed\.me|helloasso\.com|tripadvisor\.[a-z.]+|provence-alpes-cotedazur\.com)$/i;
+export const siteOfficielLieu = (L) => { const u = String(L?.site || '').trim().replace(/^http:/, 'https:'); let hote = '';
+  try { hote = new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; }
+  return /^https:\/\/[^\s"<>]+$/.test(u) && !SITE_PAS_OFFICIEL.test(hote) && !lienMortConnu(u) ? u : ''; };
+export function completerSiteLieu(s, L) { if (!s || s.siteLieu || s.billetterieOrga?.url || aBilletterie(s)) return s; const u = siteOfficielLieu(L); if (u) s.siteLieu = u; return s; }
+/** Cause pour laquelle une fiche n'a qu'Instagram comme lien : '' si elle a mieux (billetterie, site du lieu, autre lien). */
+export const causeSeulInstagram = (s, L) => { if (aBilletterie(s) || s.billetterieOrga?.url || s.siteLieu) return '';
+  const liens = [s.url, s.lienVerifie, ...(s.offres || []).map((o) => o?.url)].filter((u) => /^https?:\/\//.test(u || ''));
+  if (liens.some((u) => !estLienInstagram(u))) return '';
+  if (!liens.length && !s.instagram) return '';
+  return !L ? 'lieu absent de la base' : !L.site ? 'lieu sans site connu' : 'site du lieu refusé (page de liens, réseau social ou billetterie)'; };
 export const boutonOrga = (s, lang = 'fr') => { if (!s?.billetterieOrga?.url && s?.siteLieu && !aBilletterie(s)) { const lib = LIB_SITE_LIEU[lang] || LIB_SITE_LIEU.fr; return `<a class="lien-orga lien-site-lieu" href="${esc(s.siteLieu)}" target="_blank" rel="noopener"${nomAcc(lib, s)}>${esc(lib)}</a>`; }
   if (!s?.billetterieOrga?.url || aBilletterie(s)) return ''; const lib = libelleOrga(s.billetterieOrga.url, lang);
   return `<a class="lien-orga" href="${esc(s.billetterieOrga.url)}" target="_blank" rel="noopener"${nomAcc(lib, s)}>${esc(lib)}</a>`; };
@@ -2448,7 +2501,7 @@ function jsonEvent(s, lang, L = null) {
     '@context': 'https://schema.org', '@type': 'Event', name: s.nom, startDate: s.heureInconnue ? s.jour : debutLd(s.debut) /* panel tour 14 : « minuit » (23h59 des billetteries) = 00:00 du lendemain */, eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', url: `${URL_SITE}${pre(lang)}soiree/${s.id}/`,
     ...(s.accroche ? { description: s.accroche } : {}),
-    location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: /monaco|monte/i.test(s.ville) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },
+    location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' || estMonaco(s) ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: estMonaco(s) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },
     ...(s.affiche && !afficheEstProgramme(s) ? { image: [URL_SITE + s.affiche] } : imageLdDuLieu(s)), // panel tour 16 : jamais le programme du mois du lieu donné à Google ; tour 17 : sinon la vraie photo du lieu (la même que l'image de partage)
     ...(offres.length ? { offers: offres.filter((o) => o.prix != null).map((o) => ({ '@type': 'Offer', price: o.prix, priceCurrency: 'EUR', ...(DISPO_OFFRE[o.disponibilite] ? { availability: DISPO_OFFRE[o.disponibilite] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */, ...(o.url && lienBillet(o.url) ? { url: o.url } : {}) /* panel tour 6 : jamais un lien Instagram comme billetterie */ })) } : {}),
     // 08/12/2026 (panel tour 6) : organisateur nommé par son nom quand on le connaît, sinon par son compte sans « @ » (49
@@ -3290,7 +3343,7 @@ const ICO_ORGA = '<span class="orga-ico" aria-hidden="true"><svg viewBox="0 0 24
 // 09/12/2026 (panel tour 8) : compte Instagram coupé proprement (après « _ » ou « . ») quand il ne tient pas sur une ligne.
 export const compteCoupable = (x) => esc(x).replace(/([._])(?=[^._])/g, '$1<wbr>');
 function carteOrga(s, { t, tr = (x) => x, base = '', lang = 'fr', L = null, lieu = '' } = {}) {
-  if (s.instagram) return `<a class="orga-carte" href="https://www.instagram.com/${esc(s.instagram)}/" target="_blank" rel="noopener">${ICO_ORGA}<span class="orga-txt"><small>${esc(tr('Organisé par'))}</small><b dir="${s.organisateur ? 'auto' : 'ltr'}">${s.organisateur ? esc(s.organisateur) : `<bdi dir="ltr">@${compteCoupable(s.instagram)}</bdi>`}</b>${s.organisateur ? `<em dir="ltr">@${compteCoupable(s.instagram)}</em>` : ''}</span><span class="orga-cta">${esc(t.voirInsta || tr('Voir sur Instagram'))} →</span></a>`;
+  if (s.instagram && s.organisateur) return `<a class="orga-carte" href="https://www.instagram.com/${esc(s.instagram)}/" target="_blank" rel="noopener">${ICO_ORGA}<span class="orga-txt"><small>${esc(tr('Organisé par'))}</small><b dir="${s.organisateur ? 'auto' : 'ltr'}">${s.organisateur ? esc(s.organisateur) : `<bdi dir="ltr">@${compteCoupable(s.instagram)}</bdi>`}</b>${s.organisateur ? `<em dir="ltr">@${compteCoupable(s.instagram)}</em>` : ''}</span><span class="orga-cta">${esc(t.voirInsta || tr('Voir sur Instagram'))} →</span></a>`;
   if (s.organisateur) return `<div class="orga-carte">${ICO_ORGA}<span class="orga-txt"><small>${esc(tr('Organisé par'))}</small><b dir="auto">${esc(s.organisateur)}</b></span></div>`;
   const nom = String(s.lieu || '').trim(); if (!nom) return '';
   const ville = s.ville && !sansAccent(nom).includes(sansAccent(s.ville)) ? s.ville : '';
@@ -3346,6 +3399,11 @@ export const ACCES_COURT = {
 // seulement que la réponse du lieu sera ajoutée sur la fiche dès qu'on l'aura.
 export const ACCES_REPONSE = { fr: "La réponse du lieu sera ajoutée sur la fiche de la soirée dès que nous l'aurons.", en: "The venue's answer will be added to the event page as soon as we have it.", it: 'La risposta del locale sarà aggiunta alla scheda della serata appena la avremo.', es: 'La respuesta del local se añadirá a la ficha de la fiesta en cuanto la tengamos.', zh: '一旦收到场所的答复，我们会立即添加到活动页面。', ar: 'سنضيف رد المكان إلى صفحة السهرة فور حصولنا عليه.' };
 const QUESTION_ACCES = { fr: (n, l) => `Bonjour, la soirée « ${n} »${l ? ` (${l})` : ''} est-elle accessible en fauteuil roulant ?`, en: (n, l) => `Hello, is "${n}"${l ? ` (${l})` : ''} wheelchair accessible?`, it: (n, l) => `Buongiorno, la serata « ${n} »${l ? ` (${l})` : ''} è accessibile in sedia a rotelle?`, es: (n, l) => `Hola, ¿la fiesta « ${n} »${l ? ` (${l})` : ''} es accesible en silla de ruedas?`, zh: (n, l) => `您好，「${n}」${l ? `（${l}）` : ''}是否方便轮椅进入？`, ar: (n, l) => `مرحبًا، هل سهرة « ${n} »${l ? ` (${l})` : ''} متاحة للكراسي المتحركة؟` };
+// Panel tour 26 (concurrents : « Accès fauteuil : pas encore relevé » sur 73 fiches sur 73, une ligne vide d'information) : la fiche
+// ne montre la ligne que si l'accès a été relevé (champ de la soirée ou de la fiche du lieu, tel qu'écrit par la source) ; la phrase
+// générale (« pas encore relevé, demande au lieu ») reste sur la page Accessibilité. Rien d'inventé.
+export const accesConnu = (s, L = null) => { const v = [s?.accesFauteuil, s?.acces_fauteuil, L?.details?.acces_fauteuil, L?.acces_fauteuil].find((x) => typeof x === 'string' && x.trim());
+  return v ? v.replace(/\s+/g, ' ').trim().slice(0, 120) : ''; };
 export function ligneAcces(s, { t, base = '', lang = 'fr', L = null, email = '' } = {}) {
   const ext = ' target="_blank" rel="noopener"';
   const insta = (c) => ({ href: `https://www.instagram.com/${c}/`, ext, qui: 'lieu', titre: `@${c}` });
@@ -3360,7 +3418,8 @@ export function ligneAcces(s, { t, base = '', lang = 'fr', L = null, email = '' 
   // Panel tour 14 (autres, P0 : « pas encore relevé » n'était plus que dans l'attribut title, invisible au toucher et mal lu par
   // VoiceOver et NVDA) : l'état est écrit en clair (accesEtat, la phrase exacte que cite la page Accessibilité), puis le lien
   // dit à qui demander ; le lien est relié à l'état (aria-describedby) pour qu'un lecteur d'écran lise les deux.
-  return `<p class="y-note infos-nc acces-court"><span class="acces-etat" id="acces-etat">${esc(accesEtat(lang))}</span><span class="acces-sep" aria-hidden="true"> · </span><a href="${esc(cible.href)}"${cible.ext}${cible.titre ? ` title="${esc(cible.titre)}"` : ''} aria-describedby="acces-etat">${esc(ACCES_LIEN[cible.qui][lang] || ACCES_LIEN[cible.qui].fr)}</a></p>`;
+  const connu = accesConnu(s, L), T0 = TXT[lang] || TXT.fr;
+  return `<p class="y-note infos-nc acces-court"><span class="acces-etat" id="acces-etat">${esc(connu ? `${T0.accesFauteuil}${lang === 'zh' ? '：' : lang === 'fr' ? ' : ' : ': '}${connu}` : accesEtat(lang))}</span><span class="acces-sep" aria-hidden="true"> · </span><a href="${esc(cible.href)}"${cible.ext}${cible.titre ? ` title="${esc(cible.titre)}"` : ''} aria-describedby="acces-etat">${esc(ACCES_LIEN[cible.qui][lang] || ACCES_LIEN[cible.qui].fr)}</a></p>`;
 }
 // Phrase d'état de la ligne « Accès fauteuil » (fiches) : la page Accessibilité la cite mot pour mot (test panel14-site).
 export const accesEtat = (lang = 'fr') => { const T0 = TXT[lang] || TXT.fr; return `${T0.accesFauteuil}${lang === 'zh' ? '：' : lang === 'fr' ? ' : ' : ': '}${T0.accesNC}`; };
@@ -3391,7 +3450,11 @@ export const lienContactSoiree = (s, { base = '', lang = 'fr', affiche = false, 
 // compte Instagram), la fiche le dit en clair et propose à l'organisateur de se signaler (même formulaire prérempli).
 export const ORGA_INCONNU = { fr: ['Organisateur non précisé', "C'est toi ? Corrige la fiche"], en: ['Organiser not specified', 'Is it you? Correct the listing'], it: ['Organizzatore non indicato', 'Sei tu? Correggi la scheda'], es: ['Organizador no indicado', '¿Eres tú? Corrige la ficha'], zh: ['主办方未注明', '是你吗？修改这场派对的信息'], ar: ['المنظم غير محدد', 'هل أنت المنظم؟ صحّح المعلومات'] };
 export const sansOrganisateur = (s) => !!s && organisateurNonPrecise(s); // règle du lot données (organisateur, compte ou billetterie de l'organisateur)
-export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null }) => { const [nc, lien] = ORGA_INCONNU[lang] || ORGA_INCONNU.fr;
+// Panel tour 26 (Le Mome & Adame « Organisateur non précisé » au Dix-Huit, Ben Carter « Le Dix-Huit » au même lieu) : sans organisateur
+// connu, une soirée dans un lieu de la base est dite « Au programme de <lieu> » (fait sûr : elle a lieu là), jamais « organisé par ».
+export const AU_PROGRAMME = { fr: 'Au programme de', en: 'On the programme at', it: 'In programma a', es: 'En el programa de', zh: '场地：', ar: 'ضمن برنامج' };
+export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null, L = null }) => { const [nc0, lien] = ORGA_INCONNU[lang] || ORGA_INCONNU.fr;
+  const nc = L?.nom ? `${AU_PROGRAMME[lang] || AU_PROGRAMME.fr}${lang === 'zh' ? '' : ' '}${L.nom}` : nc0;
   return sansOrganisateur(s) ? `<p class="y-note orga-lien orga-inconnu"><b>${esc(nc)}</b> · <a href="${lienContactSoiree(s, { base, lang, motif: 'fiche' })}">${esc(lien)}</a></p>`
     : `<p class="y-note orga-lien">${esc(t.orgaQ)} <a href="${lienContactSoiree(s, { base, lang })}">${esc(t.orgaLien)}</a></p>`; };
 // Fiche sans affiche (carte texte) : lien discret pour l'envoyer (09/12/2026, panel tour 10, organisateurs). Pas de téléversement
@@ -3404,7 +3467,9 @@ export const programmeMini = (s, { base = '', lang = 'fr' } = {}) => { if (!s?.a
   return `<figure class="programme-mini"><a href="${base}${esc(s.affiche)}" target="_blank" rel="noopener"><img src="${base}${esc(v)}" alt="${esc(leg)}" width="120" height="${s.dims ? Math.round(120 * s.dims[1] / s.dims[0]) : 150}" loading="lazy" decoding="async"></a><figcaption class="legende-programme">${esc(leg)}</figcaption></figure>`; };
 export const lienEnvoieAffiche = (s, { base = '', lang = 'fr' } = {}) => { const [q, a] = ENVOIE_AFFICHE[lang] || ENVOIE_AFFICHE.fr;
   return `<p class="envoie-affiche">${esc(q)} <a href="${lienContactSoiree(s, { base, lang, affiche: true })}">${esc(a)}</a></p>`; };
-const lieuDe = (s, lieux) => (lieux || []).find((l) => l.slug && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
+// Panel tour 26 : une fiche fusionnée (lieux-doublons.mjs) garde tous ses noms (`noms`) : « Boka Club » retrouve « Club Le Magot (BOKA Club) ».
+const nomsLieu = (l) => (l.noms?.length ? l.noms : [l.nom]);
+const lieuDe = (s, lieux) => (lieux || []).find((l) => l.slug && nomsLieu(l).some((n) => normLieu(n).length >= 3 && (normLieu(s.lieu) === normLieu(n) || normLieu(s.lieu).startsWith(normLieu(n)))));
 // Panel tour 13 (autres : LCP de la fiche Ben Carter en 3G lente 2,0 → 5,3 s) : sans affiche, la photo du lieu est l'image
 // principale de la fiche : chargée tout de suite, en priorité, et annoncée dans l'en-tête (préchargement fait par gabarit).
 export const imagePrioritaire = (html) => String(html).replace(/(<img class="vignette-ville"[^>]*?) loading="lazy"([^>]*>)/, (m, a, b) => (/fetchpriority=/.test(m) ? m : `${a} fetchpriority="high"${b}`)).replace(/sizes="\(min-width:980px\) 50vw, 92vw"/, 'sizes="(min-width:860px) 460px, 92vw"');
@@ -3448,10 +3513,10 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
     <div class="fiche-affiche${prog ? ' avec-programme' : ''}${s.affiche && !prog && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' cadre' : ''}${s.affiche && !prog && s.dims && s.dims[0] / s.dims[1] > 1.2 ? ' large' : ''}">${s.affiche && !prog && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? `<img class="fond-flou" src="${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}" alt="" aria-hidden="true">` : ''}${img}</div>
     <div class="fiche-infos">
       ${'' /* Panel tour 20 (jeunes, concurrents : « Accès fauteuil : pas encore relevé » au 1er écran de 73 fiches sur 73, l'affiche passait
-        sous le pli) : la ligne reste visible, juste APRÈS l'affiche, en tête des infos (jamais avant l'affiche). */}${ligneAcces(s, { t, base, lang, L: lieuDe(s, lieux), email: emailContact(T) })}
+        sous le pli) : la ligne reste visible, juste APRÈS l'affiche, en tête des infos (jamais avant l'affiche). */}${accesConnu(s, lieuDe(s, lieux)) ? ligneAcces(s, { t, base, lang, L: lieuDe(s, lieux), email: emailContact(T) }) : ''}
       ${s.accroche ? `<p class="fiche-accroche"${attrFr(lang, s.accroche)}>${esc(s.accroche)}</p>` : ''}
       ${carteOrga(s, { t, tr, base, lang, L: lieuDe(s, lieux), lieu })}
-      ${lienOrganisateur({ t, base, lang, s })}
+      ${lienOrganisateur({ t, base, lang, s, L: lieuDe(s, lieux) })}
       ${s.description && s.description !== s.accroche ? `<p class="fiche-desc"${attrFr(lang, s.description)}>${esc(s.description)}</p>` : ''}
       ${lang === 'fr' && (s.description || '').length < 260 ? presentation(s, { t, L: lieuDe(s, lieux), lieu }) : ''}
       ${lineUp(s, { tr, base, lang })}
@@ -3862,11 +3927,25 @@ const avantageDe = (l) => AVANTAGES.find((a) => (a.instagram && a.instagram === 
 // l'équipe ou les guides, « ven–sam 0h–5h » veut dire les NUITS de vendredi et samedi, à partir de minuit. Sur
 // OpenStreetMap, « Sa 00:00-05:00 » est le samedi calendaire, donc la nuit de vendredi. Les deux sont ramenés à la même
 // forme : la nuit du jour J commence à « 24:00 ».
+const mmjjParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(d);
+const jourParisSaison = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+/** Saison publiée {de, a} (MM-JJ) et aujourd'hui hors saison, alors que le lieu a une soirée dans les 30 jours (l.soirs : [jour, heure]). */
+export function horsSaisonAvecSoiree(saison, l, now = new Date()) {
+  if (!saison || typeof saison !== 'object' || !/^\d{2}-\d{2}$/.test(saison.de || '') || !/^\d{2}-\d{2}$/.test(saison.a || '')) return false;
+  const m = mmjjParis(now), dans = saison.de <= saison.a ? m >= saison.de && m <= saison.a : m >= saison.de || m <= saison.a;
+  if (dans) return false;
+  const auj = jourParisSaison(new Date(now.getTime() - 5 * 3600e3)), fin = jourParisSaison(new Date(now.getTime() + 30 * 864e5));
+  return (l?.soirs || []).some((x) => String(x?.[0] || '') >= auj && String(x?.[0] || '') <= fin);
+}
 function horairesSoir(l) {
   // Saison vérifiée par l'équipe (lieux-manuels.json « saison », 23/11/2026) : prime sur ce que disent les horaires.
   const H0 = lireHoraires(l?.details?.horaires);
   const H = H0 ? { ...H0, ...(l?.saison ? { saison: l.saison } : {}) } : l?.saison ? { plages: [], saison: l.saison } : null; if (!H) return null;
   const osm = !!l.details?.osm;
+  // Panel tour 26 (Jimmy’z Monte-Carlo « Fermé hors saison » avec deux soirées en décembre) : un lieu hors de sa saison publiée qui a
+  // une soirée annoncée dans les 30 jours n'est jamais « Fermé hors saison » (fiche, cartes, index de recherche) : ni saison ni
+  // horaires de saison (qui ne valent pas en ce moment) ; ses soirées (data-soirs, « so ») disent quand il ouvre.
+  if (horsSaisonAvecSoiree(H.saison, l)) return null;
   return { ...H, plages: H.plages.map((p) => (p.de < '06:00' && p.a > p.de && p.a <= '12:00' ? { j: osm ? p.j.map((x) => (x === 1 ? 7 : x - 1)) : p.j, de: '24:00', a: p.a } : p)) };
 }
 // Panel tour 23 (autres : /ce-soir/ 594 Ko de HTML et 5 544 éléments) : sur /ce-soir/ (option `leger`), la carte d'un lieu ne
@@ -3980,10 +4059,10 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
   ${voisins.length ? `<section class="bloc-large"><h2>${tr('Ailleurs à')} <em>${esc(l.ville)}</em></h2><div class="fiches">${voisins.map((x, i) => carteLieu(x, { t, tr, base, lang }, i)).join('')}</div></section>` : ''}`;
   const ld = { '@context': 'https://schema.org', '@type': ['club', 'beach-club'].includes(l.type) ? 'NightClub' : 'BarOrPub', name: l.nom, url: `${URL_SITE}${pre(lang)}clubs-bars/${l.slug}/`,
     ...(l.description ? { description: l.description } : {}), ...(l.photo ? { image: URL_SITE + l.photo } : {}),
-    address: { '@type': 'PostalAddress', ...(l.adresse ? { streetAddress: l.adresse } : {}), addressLocality: l.ville, addressCountry: /monaco|monte/i.test(l.ville || '') ? 'MC' : 'FR' },
+    address: { '@type': 'PostalAddress', ...(l.adresse ? { streetAddress: l.adresse } : {}), addressLocality: l.ville, addressCountry: estMonaco(l) ? 'MC' : 'FR' },
     ...(H && !H.saison ? { openingHoursSpecification: H.plages.map((p) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: p.j.map((j) => JOURS_SCHEMA[j - 1]), opens: p.de, closes: p.a })) } : {}),
     sameAs: [l.instagram && `https://www.instagram.com/${l.instagram}/`, l.site].filter(Boolean),
-    ...(soirees.length ? { event: soirees.slice(0, 10).map((x) => ({ '@type': 'Event', name: x.nom, startDate: x.debut, url: `${URL_SITE}${pre(lang)}soiree/${x.id}/`, eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: l.nom, address: { '@type': 'PostalAddress', ...(l.adresse ? { streetAddress: l.adresse } : {}), addressLocality: l.ville, addressCountry: /monaco|monte/i.test(l.ville || '') ? 'MC' : 'FR' } } })) } : {}) };
+    ...(soirees.length ? { event: soirees.slice(0, 10).map((x) => ({ '@type': 'Event', name: x.nom, startDate: x.debut, url: `${URL_SITE}${pre(lang)}soiree/${x.id}/`, eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: l.nom, address: { '@type': 'PostalAddress', ...(l.adresse ? { streetAddress: l.adresse } : {}), addressLocality: l.ville, addressCountry: estMonaco(l) ? 'MC' : 'FR' } } })) } : {}) };
   return gabarit({ lang, t, titre: titreCourt([l.nom, `${tr(type)} ${PREP_A[lang] || 'à'} ${l.ville}`, tr('horaires et soirées')]), description: `${l.nom}${l.ville ? `, ${tr(type).toLowerCase()} ${PREP_A[lang] || 'à'} ${l.ville}` : ''} : ${tr('ouvert ce soir ?')} ${[(d.horaires || '').replace(/\b23h5[5-9]\b/g, 'minuit'), d.dress_code, d.entree].filter(Boolean).join(' · ') || tr('horaires, prochaines soirées et accès')}. ${soirees.length ? `${pl(soirees.length, 'soirée')} ${tr('à venir')}.` : ''}`.slice(0, 300), chemin, base, corps, compte, maj, rubriqueNav: 'clubs-bars/',
     ld: [...ldOrganisation(T, compte, t, lang), ld, fil(lang, [['Teufy', ''], [t.lieuxNav, 'clubs-bars/'], [l.nom, chemin]])] });
 }
@@ -4195,7 +4274,7 @@ function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, 
   const offres = actifs(T.avantages);
   const lieuDe = (insta, nom) => (lieux || []).find((l) => (insta && l.instagram === insta) || (normLieu(nom || '') && normLieu(l.nom) === normLieu(nom || '')));
   const img = (f) => (existsSync(path.join(ROOT, f)) ? f : '');
-  const couvDe = (insta) => insta ? img(`site/lieux/${insta}-couv-800.webp`) : '';
+  const couvDe = (insta) => insta && !photoLieuRefusee(`site/lieux/${insta}-couv.jpg`) ? img(`site/lieux/${insta}-couv-800.webp`) : ''; // panel tour 26 : jamais une photo refusée (alcool, vieille affiche)
   const quand = (x) => `${paris(nuit(x.debut), { weekday: 'short', day: 'numeric', month: 'short' }, t.locale)}${avecHeure(x, t)}`;
   const carteOffre = ({ cle, type, titre, description, conditions, jusqu, partenaire, insta, ville, code, remise, liste }) => {
     const L = lieuDe(insta, partenaire);
@@ -4661,32 +4740,32 @@ export const ACCESSIBILITE = {
   fr: { titre: 'Accessibilité du site · Teufy', desc: "Ce que le site Teufy fait pour l'accessibilité, ce qui n'est pas encore vérifié, et comment nous signaler un problème.", h1: 'Accessibilité',
     chapo: "Teufy veut que chacun puisse trouver sa soirée, y compris au clavier, avec un lecteur d'écran ou un fort grossissement. Voici où on en est, honnêtement.",
     fait: ['Ce que le site fait déjà', ["Un lien « Aller au contenu » en haut de chaque page.", "Des titres rangés dans l'ordre et des zones repérées : en-tête, menu, contenu, pied de page.", "Les boutons répétés portent le nom de la soirée ou du lieu (« Billets : nom de la soirée », « Itinéraire : nom du lieu »).", "Les animations s'arrêtent quand ton téléphone ou ton ordinateur demande de réduire les animations.", "Les numéros d'urgence de la page Bien sortir sont de vrais liens d'appel, et le 114 s'envoie par SMS.", "Le site existe en 6 langues ; l'arabe s'affiche de droite à gauche."]],
-    pasEncore: ["Ce qu'on ne sait pas encore", ["Le site n'a pas été audité par un organisme spécialisé, et aucune personne qui utilise un lecteur d'écran ne l'a encore testé avec nous : nous ne déclarons donc aucune conformité.", "L'accès des lieux (fauteuil roulant, toilettes adaptées) n'est pas encore relevé : chaque fiche le dit sur la ligne « Accès fauteuil : pas encore relevé par Teufy ». Elle donne à côté un moyen de contacter le lieu (Instagram, site ou page Teufy) ou l'organisateur, quand on l'a.", "Le texte des affiches est une image : il n'est pas toujours repris en entier sur la fiche.", "L'âge minimum est souvent non précisé par l'organisateur : la fiche le dit quand c'est le cas."]],
+    pasEncore: ["Ce qu'on ne sait pas encore", ["Le site n'a pas été audité par un organisme spécialisé, et aucune personne qui utilise un lecteur d'écran ne l'a encore testé avec nous : nous ne déclarons donc aucune conformité.", `« ${accesEtat('fr')} » : c'est le cas de la plupart des lieux (fauteuil roulant, toilettes adaptées). Demande au lieu avant d'y aller (son Instagram, son site ou sa page Teufy sont sur la fiche de la soirée). Une fiche ne montre la ligne « Accès fauteuil » que lorsque l'information a été relevée.`, "Le texte des affiches est une image : il n'est pas toujours repris en entier sur la fiche.", "L'âge minimum est souvent non précisé par l'organisateur : la fiche le dit quand c'est le cas."]],
     signaler: ['Signaler un problème', "Un bouton impossible à atteindre, un texte illisible, une image sans description ? Écris-nous par e-mail ou sur Instagram en indiquant la page, ton appareil et ce qui bloque : on corrige."], bouton: 'Nous écrire sur Instagram' },
   en: { titre: 'Website accessibility · Teufy', desc: 'What the Teufy website does for accessibility, what has not been checked yet, and how to report a problem.', h1: 'Accessibility',
     chapo: 'Teufy wants everyone to find their night out, including with a keyboard, a screen reader or strong zoom. Here is where we honestly stand.',
     fait: ['What the site already does', ['A "Skip to content" link at the top of every page.', 'Headings in order and marked areas: header, menu, content, footer.', 'Repeated buttons carry the name of the party or venue ("Tickets: party name", "Directions: venue name").', 'Animations stop when your phone or computer asks for reduced motion.', 'The emergency numbers on the Going out safely page are real call links, and 114 works by text message.', 'The site exists in 6 languages; Arabic reads right to left.']],
-    pasEncore: ['What we do not know yet', ['The site has not been audited by a specialist body, and no screen reader user has tested it with us yet: so we claim no compliance.', 'Venue access (wheelchair, adapted toilets) has not been checked yet: every listing says so on the line "Wheelchair access: not checked by Teufy yet". Next to it, the listing gives a way to contact the venue (Instagram, website or Teufy page) or the organiser, when we have one.', 'The text on posters is an image: it is not always repeated in full on the page.', 'The minimum age is often not stated by the organiser: the page says so when that is the case.']],
+    pasEncore: ['What we do not know yet', ['The site has not been audited by a specialist body, and no screen reader user has tested it with us yet: so we claim no compliance.', `"${accesEtat('en')}": this is the case for most venues (wheelchair, adapted toilets). Ask the venue before going (its Instagram, website or Teufy page are on the event page). A listing only shows the "Wheelchair access" line once the information has been checked.`, 'The text on posters is an image: it is not always repeated in full on the page.', 'The minimum age is often not stated by the organiser: the page says so when that is the case.']],
     signaler: ['Report a problem', 'A button you cannot reach, text you cannot read, an image without a description? Email us or message us on Instagram with the page, your device and what is blocking you: we will fix it.'], bouton: 'Message us on Instagram' },
   it: { titre: 'Accessibilità del sito · Teufy', desc: "Cosa fa il sito Teufy per l'accessibilità, cosa non è ancora verificato e come segnalarci un problema.", h1: 'Accessibilità',
     chapo: "Teufy vuole che tutti possano trovare la propria serata, anche da tastiera, con un lettore di schermo o con un forte ingrandimento. Ecco, onestamente, a che punto siamo.",
     fait: ['Cosa fa già il sito', ['Un link « Vai al contenuto » in cima a ogni pagina.', 'Titoli in ordine e zone riconoscibili: intestazione, menu, contenuto, piè di pagina.', 'I pulsanti ripetuti riportano il nome della serata o del locale (« Biglietti: nome della serata », « Indicazioni: nome del locale »).', 'Le animazioni si fermano quando il telefono o il computer chiede di ridurre il movimento.', 'I numeri di emergenza della pagina Uscire sicuri sono veri link di chiamata, e il 114 funziona via SMS.', "Il sito esiste in 6 lingue; l'arabo si legge da destra a sinistra."]],
-    pasEncore: ['Cosa non sappiamo ancora', ["Il sito non è stato verificato da un ente specializzato e nessuna persona che usa un lettore di schermo lo ha ancora testato con noi: quindi non dichiariamo alcuna conformità.", "L'accesso ai locali (sedia a rotelle, bagni adattati) non è ancora verificato: ogni scheda lo dice nella riga « Accesso in sedia a rotelle: non ancora verificato da Teufy ». Accanto trovi un modo per contattare il locale (Instagram, sito o pagina Teufy) o l'organizzatore, quando lo abbiamo.", 'Il testo delle locandine è un\'immagine: non sempre è ripreso per intero nella scheda.', "L'età minima spesso non è indicata dall'organizzatore: la scheda lo dice quando è così."]],
+    pasEncore: ['Cosa non sappiamo ancora', ["Il sito non è stato verificato da un ente specializzato e nessuna persona che usa un lettore di schermo lo ha ancora testato con noi: quindi non dichiariamo alcuna conformità.", `« ${accesEtat('it')} »: vale per la maggior parte dei locali (sedia a rotelle, bagni adattati). Chiedi al locale prima di andare (Instagram, sito o pagina Teufy sono nella scheda della serata). Una scheda mostra la riga « Accesso in sedia a rotelle » solo quando l'informazione è stata verificata.`, 'Il testo delle locandine è un\'immagine: non sempre è ripreso per intero nella scheda.', "L'età minima spesso non è indicata dall'organizzatore: la scheda lo dice quando è così."]],
     signaler: ['Segnalare un problema', 'Un pulsante irraggiungibile, un testo illeggibile, un\'immagine senza descrizione? Scrivici via e-mail o su Instagram indicando la pagina, il tuo dispositivo e cosa non funziona: lo correggiamo.'], bouton: 'Scrivici su Instagram' },
   es: { titre: 'Accesibilidad del sitio · Teufy', desc: 'Lo que hace el sitio de Teufy por la accesibilidad, lo que aún no está comprobado y cómo avisarnos de un problema.', h1: 'Accesibilidad',
     chapo: 'Teufy quiere que todo el mundo encuentre su fiesta, también con el teclado, un lector de pantalla o mucho zoom. Esto es, con honestidad, lo que hay.',
     fait: ['Lo que el sitio ya hace', ['Un enlace « Ir al contenido » arriba de cada página.', 'Títulos ordenados y zonas marcadas: cabecera, menú, contenido, pie de página.', 'Los botones repetidos llevan el nombre de la fiesta o del local (« Entradas: nombre de la fiesta », « Cómo llegar: nombre del local »).', 'Las animaciones se detienen cuando tu móvil u ordenador pide reducir el movimiento.', 'Los números de emergencia de la página Salir seguro son enlaces de llamada reales, y el 114 funciona por SMS.', 'El sitio existe en 6 idiomas; el árabe se lee de derecha a izquierda.']],
-    pasEncore: ['Lo que aún no sabemos', ['El sitio no ha sido auditado por un organismo especializado y ninguna persona que usa lector de pantalla lo ha probado aún con nosotros: por eso no declaramos ninguna conformidad.', 'El acceso a los locales (silla de ruedas, aseos adaptados) aún no está comprobado: cada ficha lo indica en la línea « Acceso en silla de ruedas: Teufy aún no lo ha comprobado ». Al lado encontrarás cómo contactar con el local (Instagram, web o página de Teufy) o con el organizador, cuando lo tenemos.', 'El texto de los carteles es una imagen: no siempre se repite completo en la ficha.', 'La edad mínima a menudo no la indica el organizador: la ficha lo dice cuando es así.']],
+    pasEncore: ['Lo que aún no sabemos', ['El sitio no ha sido auditado por un organismo especializado y ninguna persona que usa lector de pantalla lo ha probado aún con nosotros: por eso no declaramos ninguna conformidad.', `« ${accesEtat('es')} »: es el caso de la mayoría de los locales (silla de ruedas, aseos adaptados). Pregunta al local antes de ir (su Instagram, su web o su página de Teufy están en la ficha de la fiesta). Una ficha solo muestra la línea « Acceso en silla de ruedas » cuando la información se ha comprobado.`, 'El texto de los carteles es una imagen: no siempre se repite completo en la ficha.', 'La edad mínima a menudo no la indica el organizador: la ficha lo dice cuando es así.']],
     signaler: ['Avisar de un problema', '¿Un botón al que no llegas, un texto ilegible, una imagen sin descripción? Escríbenos por e-mail o por Instagram con la página, tu dispositivo y lo que falla: lo corregimos.'], bouton: 'Escríbenos por Instagram' },
   zh: { titre: '网站无障碍 · Teufy', desc: 'Teufy 网站在无障碍方面做了什么、还有什么未经验证，以及如何向我们反映问题。', h1: '无障碍',
     chapo: 'Teufy 希望每个人都能找到自己的派对，包括使用键盘、读屏软件或大幅放大页面的人。以下是我们目前的真实情况。',
     fait: ['网站已经做到的', ['每个页面顶部都有“跳到内容”链接。', '标题按顺序排列，页面区域清晰标注：页眉、菜单、内容、页脚。', '重复出现的按钮带有派对或场所的名称（“购票：派对名称”“路线：场所名称”）。', '当你的手机或电脑要求减少动态效果时，动画会停止。', '“安全出行”页面上的紧急电话都是可直接拨打的链接，114 可以发短信。', '网站提供 6 种语言；阿拉伯语从右向左显示。']],
-    pasEncore: ['我们还不确定的', ['网站尚未经过专业机构审核，也还没有读屏软件用户与我们一起测试过：因此我们不声明任何合规。', '场所的无障碍设施（轮椅通道、无障碍卫生间）尚未核实：每个页面都在“轮椅通道：Teufy 尚未核实”一行中说明。旁边会给出联系场所（Instagram、官网或 Teufy 页面）或主办方的方式（如有）。', '海报上的文字是图片：页面上不一定完整重复。', '主办方经常未说明最低年龄：遇到这种情况，页面会注明。']],
+    pasEncore: ['我们还不确定的', ['网站尚未经过专业机构审核，也还没有读屏软件用户与我们一起测试过：因此我们不声明任何合规。', `“${accesEtat('zh')}”：大多数场所都是如此（轮椅通道、无障碍卫生间）。出发前请先询问场所（其 Instagram、官网或 Teufy 页面在活动页面上）。只有在信息核实后，页面才会显示“轮椅通道”一行。`, '海报上的文字是图片：页面上不一定完整重复。', '主办方经常未说明最低年龄：遇到这种情况，页面会注明。']],
     signaler: ['反映问题', '有按钮无法点到、文字看不清、图片没有描述？请发邮件或在 Instagram 上私信我们，说明页面、你的设备和遇到的问题：我们会修正。'], bouton: '在 Instagram 上联系我们' },
   ar: { titre: 'إمكانية الوصول إلى الموقع · Teufy', desc: 'ما يفعله موقع Teufy لتسهيل الوصول، وما لم يُختبر بعد، وكيف تبلغنا عن مشكلة.', h1: 'إمكانية الوصول',
     chapo: 'يريد Teufy أن يجد الجميع حفلتهم، حتى باستخدام لوحة المفاتيح أو قارئ الشاشة أو التكبير الكبير. هذا وضعنا الحالي بصراحة.',
     fait: ['ما يقدمه الموقع حاليًا', ['رابط « انتقل إلى المحتوى » أعلى كل صفحة.', 'عناوين مرتبة ومناطق محددة: الترويسة والقائمة والمحتوى والتذييل.', 'الأزرار المتكررة تحمل اسم الحفلة أو المكان (« التذاكر: اسم الحفلة »، « الاتجاهات: اسم المكان »).', 'تتوقف الحركات عندما يطلب هاتفك أو حاسوبك تقليل الحركة.', 'أرقام الطوارئ في صفحة السهر بأمان روابط اتصال حقيقية، ويمكن مراسلة 114 برسالة نصية.', 'الموقع متوفر بست لغات، والعربية تُعرض من اليمين إلى اليسار.']],
-    pasEncore: ['ما لا نعرفه بعد', ['لم تُدقق الموقع جهة متخصصة، ولم يختبره معنا بعد أي شخص يستخدم قارئ الشاشة: لذلك لا نعلن أي مطابقة للمعايير.', 'لم نتحقق بعد من إمكانية وصول الأماكن (الكراسي المتحركة، دورات المياه المهيأة): كل صفحة تذكر ذلك في سطر « الوصول بالكرسي المتحرك: لم يتحقق منه Teufy بعد ». وبجانبه وسيلة للتواصل مع المكان (إنستغرام أو موقعه أو صفحته على Teufy) أو مع المنظم، إن توفرت.', 'نص الملصقات صورة: لا يُعاد دائمًا كاملًا في الصفحة.', 'كثيرًا ما لا يحدد المنظم الحد الأدنى للسن: وتذكر الصفحة ذلك عندئذ.']],
+    pasEncore: ['ما لا نعرفه بعد', ['لم تُدقق الموقع جهة متخصصة، ولم يختبره معنا بعد أي شخص يستخدم قارئ الشاشة: لذلك لا نعلن أي مطابقة للمعايير.', `« ${accesEtat('ar')} »: هذا حال معظم الأماكن (الكراسي المتحركة، دورات المياه المهيأة). اسأل المكان قبل الذهاب (إنستغرام المكان أو موقعه أو صفحته على Teufy موجودة في صفحة الحفلة). لا تُظهر الصفحة سطر « الوصول بالكرسي المتحرك » إلا بعد التحقق من المعلومة.`, 'نص الملصقات صورة: لا يُعاد دائمًا كاملًا في الصفحة.', 'كثيرًا ما لا يحدد المنظم الحد الأدنى للسن: وتذكر الصفحة ذلك عندئذ.']],
     signaler: ['الإبلاغ عن مشكلة', 'زر لا يمكن الوصول إليه، نص غير مقروء، صورة بلا وصف؟ راسلنا بالبريد الإلكتروني أو على إنستغرام واذكر الصفحة وجهازك وما يعيقك: وسنصلحه.'], bouton: 'راسلنا على إنستغرام' },
 };
 function pageAccessibilite({ lang, t, base, compte, T, chemin, maj }) {
@@ -4842,13 +4921,21 @@ export const offresPropres = (l = []) => (l.some((o) => o.prix > 0) ? l.map((o) 
 export const sansPseudo = (t, noms = {}) => String(t).replace(/(^|[^@\w.\/])([a-z0-9]+(?:[._][a-z0-9]+)*_[a-z0-9_]+)\b(?![.\/]\w)/g, (m, avant, ps) => `${avant}${noms[ps] || `@${ps}`}`);
 let NOMS_COMPTES;
 const nomsComptes = () => (NOMS_COMPTES ??= Object.fromEntries(Object.entries(lire(path.join(ROOT, 'contenus', 'comptes-verifies.json'), {})).filter(([, v]) => v?.ok && typeof v.nom === 'string' && v.nom.trim()).map(([k, v]) => [k, v.nom.trim().slice(0, 60)])));
+// Panel tour 26 (actu Magnolia : « réservations ouvertes via le numéro indiqué », numéro absent de l'actu) : une phrase qui renvoie à
+// une information que l'actu ne donne pas (numéro, lien en bio, ci-dessous, en story) est retirée ; une phrase de fausse rareté
+// (« places limitées », « réserver rapidement ») aussi (règle du directeur). Règle dans le code : le robot réécrit actus.json.
+const RE_RENVOI_ABSENT = /\b(?:(?:le|au|du|via le|sur le|par le) (?:num[ée]ro|t[ée]l[ée]phone|lien|contact|formulaire|code)(?: de r[ée]servation)? (?:indiqu[ée]|mentionn[ée]|ci-dessous|ci-dessus|fourni|en bio|dans la bio|en story)|lien en bio|dans (?:la|leur|sa) bio|ci-dessous|ci-dessus|en story|swipe)(?![a-z0-9à-ÿ])/i;
+const RE_TEL = /(?:\+33|\+377|\b0[1-9])(?:[\s.-]?\d{2}){4}\b|\+377\s?\d{2}(?:[\s.-]?\d{2}){3}/;
+const RE_RARETE_ACTU = /places?\s+limit[ée]es?|nombre\s+de\s+places\s+limit|r[ée]server\s+(?:vite|rapidement)|d[ée]p[êe]che[sz]?-(?:toi|vous)|derni[èe]res?\s+places|tr[èe]s\s+demand[ée]e?/i;
+export const phrasesSures = (texte = '', a = {}) => { const tel = RE_TEL.test([a.chapo, ...(a.paragraphes || [])].join(' '));
+  return String(texte || '').split(/(?<=[.!?…])\s+/).filter((p) => !RE_RARETE_ACTU.test(p) && (tel || !RE_RENVOI_ABSENT.test(p))).join(' ').trim(); };
 export function actuSure(a = {}, noms = {}) {
   const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : ''), lisible = (v, n) => sansPseudo(txt(v, n), noms);
   return {
     cle: txt(a.cle, 200), date: txt(a.date, 40), ajout: txt(a.ajout, 40), type: txt(a.type, 40),
     importance: Number.isFinite(a.importance) ? a.importance : 0, source: /^https?:\/\//.test(a.source || '') ? txt(a.source, 500) : '',
     image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: lisible(a.titre, 200), chapo: lisible(a.chapo, 600),
-    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => sansPseudo(x.slice(0, 1500), noms)) : [],
+    paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => phrasesSures(sansPseudo(x.slice(0, 1500), noms), a)).filter(Boolean) : [],
     ville: txt(a.ville, 60),
   };
 }
@@ -5054,6 +5141,12 @@ export const nomRetirePropre = (nom = '') => { let x = String(nom || '').replace
   x = majusculesVilles(x.charAt(0).toLowerCase() + x.slice(1)).replace(/\b([a-z]+) s (?=[a-z])/gi, "$1's ").replace(/\b(20\d\d) (20\d\d)\b/g, '$1-$2').replace(/\b(vip|dj|nye|bde)\b/gi, (m) => m.toUpperCase());
   if (/'s\b|\b(new year|eve|night|party|guaranteed|with|the)\b/i.test(x)) x = x.split(' ').map((w, i) => (i && PETITS_MOTS.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
   return x.charAt(0).toUpperCase() + x.slice(1); };
+// Panel tour 26 : adresse d'une fiche de lieu fusionnée avec son double. Jamais indexée, canonique vers la fiche gardée.
+export function pageAliasLieu({ lang = 'fr', rel = '../../', cible = '', nom = '' } = {}) {
+  const url = `${rel}${pre(lang)}${cible}`, csp = "default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+  return `<!doctype html><html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="lieu-fusionne"><meta http-equiv="refresh" content="0; url=${esc(url)}"><link rel="canonical" href="${URL_SITE}${pre(lang)}${esc(cible)}"><title>${esc(nom || 'Teufy')} · Teufy</title></head><body><p><a href="${esc(url)}">${esc(nom || cible)}</a></p></body></html>
+`;
+}
 export function pageAncienneFiche({ lang = 'fr', rel = '../../', cible = '#agenda', nom = '', ville = '', lieu = '', id = '', compte = '@teufy_official', soirees = [], now = new Date(), maj = '', styles = [] } = {}) {
   const t = TXT[lang] || TXT.fr, renommee = /^soiree\//.test(cible), url = `${rel}${pre(lang)}${cible}`;
   if (renommee) {

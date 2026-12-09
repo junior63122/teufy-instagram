@@ -7,7 +7,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { pourTests as P, styleAffiche, teinteCarteTexte, PAS_ANNONCEE, SCRIPT_LANGUE, peutRecevoirAffiche, gardeAffichePartagee, NC_PRATIQUE } from '../src/site.mjs';
+import { pourTests as P, ligneAcces, styleAffiche, teinteCarteTexte, PAS_ANNONCEE, SCRIPT_LANGUE, peutRecevoirAffiche, gardeAffichePartagee, NC_PRATIQUE } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
@@ -62,7 +62,8 @@ test('panel5 : une vraie photo du lieu passe avant la carte texte ; une photo no
     assert.equal(P.photoVraieDuLieu({ ...S, lieu: 'Lieu Inconnu Zzz' }), '');
     assert.match(P.vignette({ ...S, lieu: 'Lieu Inconnu Zzz' }, '', TXT.fr, 'fr'), /vtypo/);
   } finally { P.vignetteTexte(false); }
-  assert.match(site, /TEXTE_PHOTOS\[`v2\|\$\{x\}\|\$\{statSync\(f\)\.size\}`\] === false/, 'seulement une photo relue « pas une affiche »');
+  // Adapté au panel tour 26 : plus strict que « relue pas une affiche » : seulement une photo vérifiée à l'œil (ni alcool ni texte daté).
+  assert.match(site, /return photoLieuPourSoiree\(x\); \};/, 'seulement une photo vérifiée');
   assert.match(site, /if \(!VIGNETTE_TEXTE \|\| pv\) return vignetteIllustration/);
 });
 
@@ -105,7 +106,9 @@ test('panel5 : accès fauteuil dit honnêtement (pas encore relevé, appeler le 
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesNC && TXT[l].finSoiree && TXT[l].finNC, l);
     const m = main(fiche(S, l));
-    assert.match(m, new RegExp(`<span class="acces-etat" id="acces-etat">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：][\\s\\u00a0]?${TXT[l].accesNC}</span>`), l); // panel tour 14 : état visible et lu
+    // Adapté au panel tour 26 : la ligne « Accès fauteuil » ne s'affiche que si l'accès est relevé ; même vérification avec un accès connu, et ligne absente sinon.
+    assert.doesNotMatch(m, /acces-court/, l);
+    assert.match(ligneAcces(S, { t: TXT[l], lang: l }), new RegExp(`<span class="acces-etat" id="acces-etat">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：][\\s\\u00a0]?${TXT[l].accesNC}</span>`), l); // panel tour 14 : état visible et lu
     assert.ok(m.replace(/\u00a0/g, ' ').includes(esc(NC_PRATIQUE[l].fin)), l); // panel tour 15 : « Heure de fin : non précisée »
   }
 });

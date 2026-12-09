@@ -142,8 +142,10 @@ test("Aztek X Club Sonore X Playa Chica : le lieu associé dans le titre reste c
 test("plancher des images données à Google : une soirée sans affiche à elle (ou avec le programme du lieu) donne la vraie photo de son lieu", async () => {
   const { imageLdDuLieu } = await import('../src/site.mjs');
   const base = { id: 'aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31', nom: 'Aztek X Club Sonore X Playa Chica - New Year Eve 31.12', debut: '2026-12-31T18:00:00.000Z', jour: '2026-12-31', lieu: 'Playa Chica', ville: 'Mandelieu-la-Napoule', zone: 'cote', offres: [] };
-  const avecPhoto = { ...base, photoLieu: 'site/lieux/playachica_official-couv.jpg' };
-  assert.match(pourTests.jsonEvent(avecPhoto, 'fr').image?.[0] || '', /site\/lieux\/playachica_official-couv\.jpg$/);
+  // Adapté au panel tour 26 : seule une photo VÉRIFIÉE à l'œil sert (celle de Playa Chica n'est pas validée : gobelet, foule) ; même intention.
+  const avecPhoto = { ...base, photoLieu: 'site/lieux/skyfallinkingdom-couv.jpg' };
+  assert.match(pourTests.jsonEvent(avecPhoto, 'fr').image?.[0] || '', /site\/lieux\/skyfallinkingdom-couv\.jpg$/);
+  assert.equal(imageLdDuLieu({ ...base, photoLieu: 'site/lieux/playachica_official-couv3.jpg' }).image, undefined, 'photo non vérifiée : jamais donnée à Google');
   assert.deepEqual(imageLdDuLieu(avecPhoto).image, pourTests.jsonEvent(avecPhoto, 'fr').image);
   // Programme du lieu en affiche : jamais lui, la photo du lieu à la place.
   const prog = { ...avecPhoto, affiche: 'site/affiches/b7f9e0bbbdc3.jpg', afficheProgramme: true };
