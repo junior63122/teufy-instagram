@@ -913,7 +913,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   document.querySelectorAll('.fiches[data-max]').forEach(replier);
   // Panel tour 22 : /clubs-bars/ replie les villes au-delà des 24 premiers lieux dans <details class="villes-suite"> (contenu gardé
   // dans le HTML). Un lien vers une ville repliée (#v-ville : puces, liens d'autres pages) ou un filtre de type ouvre le bloc sur place.
-  const ouvrirVille = (id) => { const el = id && document.getElementById(id), d = el?.closest('details.villes-suite'); if (d && !d.open) { d.open = true; el.scrollIntoView(); } };
+  const ouvrirVille = (id) => { const el = id ? document.getElementById(id) : null, d = el?.closest('details.villes-suite'); if (d && !d.open) { d.open = true; el.scrollIntoView(); } };
   if (document.querySelector('details.villes-suite')) {
     ouvrirVille(decodeURIComponent(location.hash.slice(1)));
     addEventListener('hashchange', () => ouvrirVille(decodeURIComponent(location.hash.slice(1))));

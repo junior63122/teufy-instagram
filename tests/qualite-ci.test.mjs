@@ -62,3 +62,9 @@ test('panel 23 : nom de profil Instagram affiché sans emoji, symbole ni lettres
   assert.equal(nomLisible({ organisateur: '', instagram: 'honey' }, () => ({ nom: 'HONEY 🍯' })).organisateur, 'HONEY');
   assert.doesNotMatch(nomLisible({ organisateur: '', instagram: 'x' }, () => ({ nom: 'Club 🎉🎉' })).organisateur, /\p{Extended_Pictographic}/u);
 });
+
+test('09/12 : /clubs-bars/ sans ancre ne plante pas le script (la recherche en dépend)', () => {
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(app, /const el = id && document\.getElementById\(id\)/);
+  assert.match(app, /const el = id \? document\.getElementById\(id\) : null, d = el\?\.closest\('details\.villes-suite'\)/);
+});
