@@ -124,7 +124,9 @@ test('panel20 8 : recherche : « hard techno 31 », « sushi », « restaurant A
   for (const q of [' 10 euros ', ' 15 € ', ' 18 ans ', ' 2 places ', ' 45 ', ' 0 ']) assert.equal(A.jourDuMois(q, jPlus), null, q);
   assert.equal(A.SOUS_STYLES['hard techno'], 'hard');
   assert.match(app, /if \(f === 'style' && SOUS_STYLES\[k\] && !sousMots\.includes\(SOUS_STYLES\[k\]\)\) sousMots\.push\(SOUS_STYLES\[k\]\);/);
-  assert.match(app, /const jm = jourDuMois\(reste, jPlus, \[/); // panel tour 21 : avec les noms connus
+  // Panel tour 23 : la lecture de la phrase est partagée (comprendreRecherche) ; la page lui passe toujours les noms connus.
+  assert.match(app, /const jm = jourDuMois\(reste, ctx\.jPlus, ctx\.noms \|\| \[\]\)/); // panel tour 21 : avec les noms connus
+  assert.match(app, /comprendreRecherche\(etat\.q, \{ jPlus, dow, noms: \[\.\.\.cartes\.map\(\(k\) => k\.dataset\.q\), \.\.\.\(INDEX \|\| \[\]\)\.map\(\(x\) => x\.q\)\] \}\)/);
   // « sushi » : la page des restos (Entrée), la page « manger tard » aussi proposée.
   const R = A.raccourcisRecherche('fr');
   assert.equal(A.raccourciSeul('sushi', R), 'restaurants/');

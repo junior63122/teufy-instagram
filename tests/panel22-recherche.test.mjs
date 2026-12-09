@@ -122,7 +122,9 @@ test('panel22 5 : « soirée étudiante jeudi » garde le thème en élargissant
   const iTheme = f.indexOf("q: themes.join(' '), quand: quand === 'soir'"), iSansTheme = f.indexOf("[{ ...base, q: '', quand: quand === 'soir'");
   assert.ok(iTheme > 0 && iTheme < iSansTheme, 'le thème est gardé avant d\'être retiré');
   assert.match(app, /after: 'teufyafter', afters: 'teufyafter'/);
-  assert.match(app, /if \(pm\) \{ prixMaxTape = pm; lu\.push\(pm\.texte\);/);
+  // Panel tour 23 : prix lu dans comprendreRecherche (partagée couche / page), puis posé comme filtre de la page.
+  assert.match(app, /if \(pm\) \{ prixMax = pm; lu\.push\(pm\.texte\);/);
+  assert.match(app, /if \(c\.prixMax\) prixMaxTape = c\.prixMax;/);
   const S = [{ n: 'Karaoké', u: 'k', j: '2026-12-13', v: 'Nice', q: 'karaoke nice' }, { n: 'K-NET After', u: 'a', j: '2026-12-13', v: 'Nice', q: 'k net after nice teufyafter' },
     { n: 'Soirée BDE', u: 'e', j: '2026-12-17', v: 'Nice', p: 8, q: 'soiree bde nice teufyetudiant' }, { n: 'Gala', u: 'g', j: '2026-12-17', v: 'Cannes', p: 55, q: 'gala cannes' }];
   assert.deepEqual(A.soireesCouche(S, 'after ce dimanche', { auj: '2026-12-09' }).map((x) => x.u), ['a']);

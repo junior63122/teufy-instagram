@@ -44,7 +44,9 @@ test('panel21 3 : recherche : un nombre qui fait partie d\'un nom connu n\'est p
   assert.equal(A.jourDuMois(' 16 frigo ', jPlus, ['le 16 frigo bar']), null);
   assert.equal(A.jourDuMois(' techno 16 ', jPlus, noms).date, '2026-12-16', '« techno 16 » reste le 16');
   assert.equal(A.jourDuMois(' 31 ', jPlus, noms).date, '2026-12-31');
-  assert.match(app, /const jm = jourDuMois\(reste, jPlus, \[\.\.\.cartes\.map\(\(c\) => c\.dataset\.q\), \.\.\.\(INDEX \|\| \[\]\)\.map\(\(x\) => x\.q\)\]\)/);
+  // Panel tour 23 : lecture partagée (comprendreRecherche), les noms des cartes et de l'index lui sont toujours passés.
+  assert.match(app, /const jm = jourDuMois\(reste, ctx\.jPlus, ctx\.noms \|\| \[\]\)/);
+  assert.match(app, /comprendreRecherche\(etat\.q, \{ jPlus, dow, noms: \[\.\.\.cartes\.map\(\(k\) => k\.dataset\.q\), \.\.\.\(INDEX \|\| \[\]\)\.map\(\(x\) => x\.q\)\] \}\)/);
   // « le 109 » : le domaine de la billetterie (le109.nice.fr) entre dans le texte cherché, coupé en mots. Rien d'inventé.
   assert.equal(motsDomaines({ url: 'https://le109.nice.fr/programmation/brodinski', offres: [{ url: 'https://shotgun.live/fr/events/x' }] }), 'le 109');
   assert.equal(motsDomaines({ url: 'https://www.weezevent.com/x' }), '');
@@ -57,8 +59,8 @@ test('panel21 3 : recherche : un nombre qui fait partie d\'un nom connu n\'est p
   assert.equal(A.pisteRecherche('techno nice', 'fr'), null);
   assert.equal(A.pisteRecherche('frigo 16', 'fr'), null);
   assert.ok(A.RE_CUISINE_MOT.test('sushi') && !A.RE_CUISINE_MOT.test('nice'));
-  assert.match(app, /if \(mots\.some\(\(m\) => RE_CUISINE_MOT\.test\(m\)\)\) \{ sansFiltres\(\); return; \}/);
-  assert.match(app, /const r = etat\.qBrut \? pisteRecherche\(/);
+  assert.match(app, /cuisine: mots\.some\(\(m\) => RE_CUISINE_MOT\.test\(m\)\)/); assert.match(app, /if \(c\.cuisine\) \{ sansFiltres\(\); return; \}/); // panel tour 23 : lecture partagée
+  assert.match(app, /const r = qn \? pisteRecherche\(qn, langueCourte\(\)\) : null;/); // panel tour 23 : qn = etat.qBrut normalisé
 });
 
 test('panel21 4 : « Prochaine soirée » suit l\'ordre de la liste (même jour : l\'affiche d\'abord)', () => {

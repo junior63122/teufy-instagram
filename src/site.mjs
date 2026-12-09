@@ -1553,7 +1553,16 @@ export function indexSoirees(soirees = []) {
   return (soirees || []).filter((s) => s?.id && s.nom && s.jour).map((s) => {
     const texte = net(texteRechercheSoiree(s)), q0 = texte.slice(0, 420);
     const q = [q0, ...(texte.match(/teufy(etudiant|nouvelan|after)/g) || []).filter((m) => !q0.includes(m))].join(' ');
-    return { n: s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q };
+    // Panel tour 23 : de quoi appliquer EXACTEMENT les règles de l'agenda dans la couche (même moteur, mêmes résultats) : f ville du
+    // filtre, s styles (le premier = principal), d début (ms), m « jour » pour une journée, w texte affiché sur la carte (pertinence
+    // d'un seul mot), x affiche présente (ordre : affiches d'abord), a vignette 240 px de l'affiche quand elle existe déjà.
+    const s2 = sansProgramme(s), aff = s2.affiche ? s2.affiche.replace(/\.jpg$/, '-240.webp') : '';
+    const acc = (s2.accroche || (String(s2.description || '').match(/^[^.!?]{12,140}[.!?]/)?.[0] || '')).trim();
+    const w = net([s.genres, titreFiche(s, 'fr').titre, titreFiche(s, 'fr').sous, acc, s.lieu, s.ville].filter(Boolean).join(' ')).slice(0, 260);
+    const d = Date.parse(s.debut);
+    return { n: titreFiche(s, 'fr').titre || s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q,
+      ...(s.filtreVille ? { f: s.filtreVille } : {}), ...(Array.isArray(s.styles) && s.styles.length ? { s: s.styles } : {}), ...(Number.isFinite(d) ? { d } : {}), ...(s.debut && enJournee(s) ? { m: 'jour' } : {}),
+      w, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}) };
   });
 }
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
@@ -1744,11 +1753,20 @@ const RE_LGBT_LIEU = /\bgay\b|lgbt|queer|lesbi/i;
 export const estLgbt = (l) => RE_LGBT_LIEU.test(`${l?.description || ''} ${l?.details?.styles || ''}`);
 // Panel tour 20 (curieux : « restaurant Antibes » ne trouvait aucun restaurant, seulement une soirée) : l'index contient aussi les
 // restaurants partenaires (page /restaurants/) et les adresses de nuit publiées (manger tard, restos du soir, ancre de l'adresse).
+// Panel tour 23 (jeunes : « bar ouvert tard Cannes », « boite ce soir nice » sans heure) : horaires publiés du lieu (h, mêmes plages
+// que la fiche), saison (sa) et soirées prévues (so : [jour, heure]) pour dire dans la loupe s'il est ouvert ce soir. Jamais deviné.
+function horairesIndex(l) {
+  const H = horairesSoir(l); const o = {};
+  if (H?.plages?.length) o.h = H.plages.map((p) => ({ j: p.j, de: p.de, a: p.a }));
+  if (H?.saison) o.sa = H.saison === true ? 1 : H.saison;
+  if (l.soirs?.length) o.so = l.soirs.slice(0, 6).map((x) => [x[0], x[1]]);
+  return o;
+}
 export function indexRecherche({ lieux = [], artistes = [], soireesFrance = [], soireesOccitanie = [], festivals = [], restos = [], tardifs = [] } = {}) {
   const q = (x) => sansAccent(x).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const lgbt = estLgbt;
   return [
-    ...(lieux || []).filter((l) => l.slug).map((l) => ({ n: l.nom, d: `${TYPES_NOMS[l.type] || 'Lieu'}${l.ville ? ` · ${l.ville}` : ''}`, u: `clubs-bars/${l.slug}/`, q: q(`${l.nom} ${l.ville || ''}${lgbt(l) ? ' gay lgbt lgbtq queer' : ''}`), ...(estVraiAfter({ horaires: l.details?.horaires }) ? { a: 1 } : {}) })),
+    ...(lieux || []).filter((l) => l.slug).map((l) => ({ n: l.nom, d: `${TYPES_NOMS[l.type] || 'Lieu'}${l.ville ? ` · ${l.ville}` : ''}`, u: `clubs-bars/${l.slug}/`, q: q(`${l.nom} ${l.ville || ''}${lgbt(l) ? ' gay lgbt lgbtq queer' : ''}`), ...(estVraiAfter({ horaires: l.details?.horaires }) ? { a: 1 } : {}), ...horairesIndex(l) })),
     ...VILLES_SEO.map((v) => ({ n: `Soirées à ${TXT.fr.villes[v.cle]}`, d: 'Ville · agenda', u: `${v.slug}/`, q: q(`${TXT.fr.villes[v.cle]} ${v.cle}`) })),
     ...(festivals || []).filter((f) => f.nom).map((f) => ({ n: f.nom, d: `Festival${f.ville ? ` · ${f.ville}` : ''}`, u: 'festivals/', q: q(`${f.nom} ${f.ville || ''} ${f.styles || ''} festival`) })),
     ...(artistes || []).map((a) => ({ n: a.nom, d: 'Artiste', u: `artistes/${a.slug}/`, q: q(a.nom) })),
@@ -2349,11 +2367,13 @@ export const PAS_ANNONCEE = { fr: 'Pas de soirée annoncée', en: 'No party anno
 // (Safari iOS n'ouvre le clavier que si focus() est appelé pendant le toucher). Ce petit script est dans l'en-tête : il marche dès
 // le premier appui, avant que le gros script (app.js) soit chargé ; app.js affiche ensuite les résultats. Sans JavaScript, la
 // loupe reste un lien. Clic avec Ctrl / Cmd (nouvel onglet) : lien normal.
-export const SCRIPT_COUCHE = "(function(){var d=document;function fermer(){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;c.hidden=true;d.documentElement.classList.remove('rech-ouverte')}function ouvrir(){var c=d.getElementById('couche-rech'),i=d.getElementById('couche-q');if(!c||!i)return false;var m=d.getElementById('menu');if(m&&!m.hidden){m.hidden=true;d.documentElement.classList.remove('menu-ouvert')}c.hidden=false;d.documentElement.classList.add('rech-ouverte');i.focus();if(window.teufyCouche)window.teufyCouche();return true}d.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;if(t.closest('.couche-x')){e.preventDefault();fermer();return}var a=t.closest('[data-chercher],a.loupe');if(a&&ouvrir()){e.preventDefault();e.stopPropagation()}},true);window.teufyOuvrirRecherche=ouvrir;window.teufyFermerRecherche=fermer})()";
+// Panel tour 23 (autres : clavier et lecteur d'écran) : la page de derrière devient inerte pendant l'ouverture (inert + aria-hidden),
+// Tab et Maj+Tab restent dans la couche, Échap, × ou un clic sur le fond ferment et rendent le focus à la loupe qui l'a ouverte.
+export const SCRIPT_COUCHE = "(function(){var d=document,ouvreur=null,inertes=[];function fond(on){var k;if(!on){for(k=0;k<inertes.length;k++){inertes[k].inert=false;inertes[k].removeAttribute('aria-hidden')}inertes=[];return}var b=d.body,c=d.getElementById('couche-rech');if(!b||!c)return;for(k=0;k<b.children.length;k++){var e=b.children[k];if(e!==c&&!e.inert&&e.tagName!=='SCRIPT'){e.inert=true;e.setAttribute('aria-hidden','true');inertes.push(e)}}}function fermer(rendre){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;c.hidden=true;d.documentElement.classList.remove('rech-ouverte');fond(false);var o=ouvreur;ouvreur=null;if(rendre!==false&&o&&o.focus&&d.contains(o)){try{o.focus({preventScroll:true})}catch(x){o.focus()}}}function ouvrir(par){var c=d.getElementById('couche-rech'),i=d.getElementById('couche-q');if(!c||!i)return false;var m=d.getElementById('menu');if(m&&!m.hidden){m.hidden=true;d.documentElement.classList.remove('menu-ouvert')}if(c.hidden)ouvreur=par||d.activeElement||null;c.hidden=false;d.documentElement.classList.add('rech-ouverte');fond(true);i.focus();if(window.teufyCouche)window.teufyCouche();return true}function focusables(c){return [].filter.call(c.querySelectorAll('a[href],button:not([disabled]),input:not([type=hidden])'),function(e){return e.getClientRects().length>0})}d.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;if(t.closest('.couche-x')){e.preventDefault();fermer();return}if(t.id==='couche-rech'){fermer();return}var a=t.closest('[data-chercher],a.loupe');if(a&&ouvrir(a)){e.preventDefault();e.stopPropagation()}},true);d.addEventListener('keydown',function(e){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;if(e.key==='Escape'){e.preventDefault();fermer();return}if(e.key!=='Tab')return;var l=focusables(c);if(!l.length)return;var p=l[0],u=l[l.length-1],a=d.activeElement;if(e.shiftKey&&(a===p||!c.contains(a))){e.preventDefault();u.focus()}else if(!e.shiftKey&&(a===u||!c.contains(a))){e.preventDefault();p.focus()}});window.teufyOuvrirRecherche=ouvrir;window.teufyFermerRecherche=fermer})()";
 const HASH_COUCHE = createHash('sha256').update(SCRIPT_COUCHE).digest('base64');
 const FERMER_RECH = { fr: 'Fermer la recherche', en: 'Close search', it: 'Chiudi la ricerca', es: 'Cerrar la búsqueda', zh: '关闭搜索', ar: 'إغلاق البحث' };
 // HTML de la couche (cachée) : formulaire qui mène à l'accueil avec ?q= (sans JavaScript ou avant app.js, Entrée marche aussi).
-export const coucheRecherche = ({ t, lang = 'fr', accueil = '' }) => `<div class="couche-rech" id="couche-rech" role="dialog" aria-modal="true" aria-label="${esc(t.rechercher)}" hidden><form class="couche-tete" action="${esc(accueil || './')}" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="couche-q" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="couche-x" aria-label="${esc(FERMER_RECH[lang] || FERMER_RECH.fr)}">×</button></form><div class="couche-res" aria-live="polite"></div></div>`;
+export const coucheRecherche = ({ t, lang = 'fr', accueil = '' }) => `<div class="couche-rech" id="couche-rech" role="dialog" aria-modal="true" aria-label="${esc(t.rechercher)}" hidden><form class="couche-tete" action="${esc(accueil || './')}" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="couche-q" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="couche-x" aria-label="${esc(FERMER_RECH[lang] || FERMER_RECH.fr)}">×</button></form><div class="couche-res"></div><p class="couche-statut vh" role="status"></p></div>`;
 export const SCRIPT_PCS = "(function(){try{var p=document.getElementById('pcs-place');if(!p)return;var n=Date.now(),a=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date(n-216e5)),l=(p.getAttribute('data-soirs')||'').split(' '),i,x;for(i=0;i<l.length;i++){x=l[i].split('@');if(x[0]===a&&n<=+x[1]+216e5)return}p.className+=' pcs-reserve'}catch(e){}})()";
 const HASH_PCS = createHash('sha256').update(SCRIPT_PCS).digest('base64');
 // 09/12/2026 (panel tour 11 : sur téléphone, le bloc « Ouverts ce soir » repoussait les soirées d'un écran) : il est placé
