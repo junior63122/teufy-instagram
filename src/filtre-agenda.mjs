@@ -1158,7 +1158,28 @@ export function titreActuFactuel(t) {
  * Filtre des actus (src/site.mjs) : rend { actus, ecartees: [{ titre, raison }] }. Les actus pratiques (type « actu » :
  * trains, contrôles…) ne passent pas le filtre « pas une soirée ». `retirees` : [{ nom, jour, lieu, url, actuelles }].
  */
-export function filtrerActus(actus = [], { retirees = [] } = {}) {
+// Panel tour 16 (concurrents, 9 décembre : « Santa à la Playa le 5 décembre », « Latino Party… le 3 décembre » encore dans les dix
+// premières actus) : dates d'événement écrites dans le titre et le chapô (« le 5 décembre », « jeudi 3 décembre 2026 »), année
+// prise dans le texte ou, sinon, la première qui ne tombe pas plus d'un mois avant la publication. Sans IA.
+export function datesEvenementActu(a = {}) {
+  const t = sansAccent(`${a.titre || ''} ${a.chapo || ''}`).toLowerCase(), pub = Date.parse(a.date) || 0, an0 = pub ? new Date(pub).getUTCFullYear() : new Date().getUTCFullYear();
+  const out = [];
+  for (const m of t.matchAll(new RegExp(`\\b([0-3]?\\d)(?:er)?\\s+(${RE_MOIS})\\.?(?:\\s+(20\\d\\d))?\\b`, 'g'))) {
+    const j = +m[1], mo = MOIS[m[2]]; if (!j || j > 31 || !mo) continue;
+    const an = m[3] ? +m[3] : [an0, an0 + 1].find((y) => !pub || Date.UTC(y, mo - 1, j) >= pub - 31 * 864e5) || an0;
+    out.push(`${an}-${String(mo).padStart(2, '0')}-${String(j).padStart(2, '0')}`);
+  }
+  return [...new Set(out)].sort();
+}
+/** L'actu parle d'un événement déjà passé (toutes ses dates écrites sont avant aujourd'hui, heure de Paris). */
+export function actuPassee(a, now = new Date()) {
+  const d = datesEvenementActu(a); if (!d.length) return false;
+  const auj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
+  return d[d.length - 1] < auj;
+}
+/** Une actu dont l'événement est passé sort de la une : elle passe après les autres (ordre gardé de part et d'autre). */
+export const rangerActus = (actus = [], now = new Date()) => [...actus.filter((a) => !actuPassee(a, now)), ...actus.filter((a) => actuPassee(a, now))];
+export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
   // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).
   const freq = new Map(); for (const a of actus) for (const x of nomsTitre(a.titre)) freq.set(x, (freq.get(x) || 0) + 1);
@@ -1195,5 +1216,5 @@ export function filtrerActus(actus = [], { retirees = [] } = {}) {
     }
     gardees.push(a); if (k1) vues.set(`s|${k1}`, a); vues.set(`t|${k2}`, a);
   }
-  return { actus: gardees, ecartees };
+  return { actus: now ? rangerActus(gardees, now) : gardees, ecartees };
 }

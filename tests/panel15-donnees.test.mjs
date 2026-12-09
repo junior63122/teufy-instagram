@@ -108,7 +108,8 @@ test('billetteries : organisateur donné par Eventbrite et Ticketmaster, jamais 
   assert.equal(depuisTicketmaster({ name: 'RFM Party 80', promoter: { name: 'RFM' } }).organisateur, 'RFM');
   assert.equal(nomOrganisateurBilletterie('PROMOTER'), '');
   assert.equal(nomOrganisateurBilletterie('Ticketmaster'), '');
-  assert.match(lire('src/site.mjs'), /organisateur: e\.organisateur \|\| orgaEcrit\(e, zone === 'cote' \? affiche : ''\)/);
+  // Panel tour 16 : le crédit passe par creditSoiree (nom de l'équipe, puis nom écrit, puis billetterie ; compte du lieu après).
+  assert.match(lire('src/site.mjs'), /creditSoiree\(e, zone === 'cote' \? affiche : ''\)/);
 });
 
 test('suggestions 跨年 : titres des fêtes traduits (gabarit « Nouvel An : X » et titres à la main)', () => {

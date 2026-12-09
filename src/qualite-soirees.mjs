@@ -599,9 +599,13 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
 // par la collecte : { nom, url } pour la fiche (« Source : Ville de Fréjus / Estérel Côte d'Azur ») ; url vide si seul l'accueil
 // du site est connu (jamais un lien inventé). null si la source n'est pas un organisme officiel.
 const SOURCE_OFFICIELLE = /\bville de\b|\bmairie\b|office de tourisme|\btourisme\b|m[ée]tropole|\bd[ée]partement\b|\br[ée]gion\b|est[ée]rel c[ôo]te d.azur|\bcommune\b|\bmunicipal/i;
+const PAS_SOURCE_OFFICIELLE = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:ticketmaster|shotgun|fnacspectacles|seetickets|digitick|eventbrite|weezevent|billetweb|dice|xceed|allevents|infoconcert|festik|helloasso|billetreduc|tickeasy)\.[a-z.]+\//i;
 export function sourceOfficielle(e = {}) {
   const nom = String(e.source_site || '').trim();
   if (!nom || nom.length > 80 || !SOURCE_OFFICIELLE.test(nom)) return null;
-  const url = [e.url, e.lien_verifie].find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !/instagram\.com|facebook\.com/i.test(u)) || '';
+  // Panel tour 16 (RFM Party 80 : « Source : Provence-Alpes-Côte d'Azur Tourisme » menait à Ticketmaster) : le lien de la source est
+  // une page de cet organisme, jamais une billetterie ni un réseau social ; d'abord le lien vérifié et les pages sources citées.
+  const pages = [e.lien_verifie, ...(Array.isArray(e.sources_sites) ? e.sources_sites : []), e.url];
+  const url = pages.find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !/instagram\.com|facebook\.com/i.test(u) && !PAS_SOURCE_OFFICIELLE.test(u)) || '';
   return { nom, url };
 }
