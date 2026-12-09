@@ -44,8 +44,14 @@ export function selecteurTestable(sel) {
  * Feuille critique : les règles dont la clé est connue, dans l'ordre de la feuille complète (même cascade), avec leur
  * @media / @container. Toujours gardés : @font-face, @view-transition (petits) et les @keyframes nommés par une règle gardée.
  */
+// Panel tour 27 (CLS 0,11 pour les navigateurs non français) : la place du bandeau « Cette page existe en… » (html.pl .pl-place,
+// classe posée dans l'en-tête) n'est visible que dans une autre langue que le français ; l'outil, lancé en fr-FR, ne la voit
+// jamais. Ces règles sont donc TOUJOURS gardées dans chaque modèle (le bandeau prend sa place réservée dès le 1er affichage).
+export const TOUJOURS_CRITIQUE = /(?:^|[\s,>+~(])(?:html\.pl\b|\.pl-place\b|\.propose-langue\b)/;
+
 export function cssCritique(css, cles) {
   const noeuds = decouperCss(css), gardes = new Set(cles || []);
+  for (const n of noeuds) if (n.type === 'regle' && TOUJOURS_CRITIQUE.test(n.sel)) gardes.add(cleRegle(n));
   const regles = noeuds.filter((n) => n.type === 'regle' && gardes.has(cleRegle(n)));
   const anims = new Set(regles.flatMap((n) => [...n.texte.matchAll(/animation(?:-name)?:([^;}]+)/g)].flatMap((m) => m[1].split(/[\s,]+/))));
   const garder = (n) => (n.type === 'regle' ? gardes.has(cleRegle(n))

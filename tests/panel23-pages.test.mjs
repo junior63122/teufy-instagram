@@ -28,7 +28,7 @@ test('panel23 1 : /restaurants/ : une adresse hors saison sort de la liste regro
     assert.ok(autres.every((a) => h.indexOf(a.nom) < i));
     assert.doesNotMatch(h.slice(h.indexOf('data-grouper="1"'), i), /Plage Beau Rivage/, 'jamais dans la liste regroupée par ville (le script la remettait 4e)');
     assert.match(h.slice(i), /Fermé en ce moment, réouverture annoncée le/);
-    assert.match(h, /<h3 class="sorties-hors-saison">Fermé hors saison<\/h3>/);
+    assert.match(h, /<h3 class="sorties-hors-saison">Fermé maintenant<\/h3>/); // panel tour 27 : chaque adresse du bloc a sa date de réouverture
   } else assert.ok(groupee.includes('Plage Beau Rivage'));
   // La règle ne dépend pas d'un nom : toute adresse hors saison suit le même chemin.
   assert.match(site, /const fermesSaison = l\.filter\(\(p\) => p\.reouverture\);/);
