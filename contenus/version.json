@@ -2,6 +2,17 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.06.01",
+   "date": "2026-12-09",
+   "titre": "Plus lisible, plus de langues",
+   "public": [
+    "Les soirées d'une même journée sont de nouveau dans l'ordre des heures, et les liens partagés montrent la soirée.",
+    "Le site est mieux traduit en espagnol, chinois et arabe, et les bus de Nice et de Cannes sont indiqués.",
+    "Un bouton permet d'arrêter la neige de l'accueil."
+   ],
+   "notes": "Panel tour 9 : lot site (tri chronologique, images de partage générées sans IA, fiches retirées nommées, Ailleurs en France, lien Xceed honnête, LCP accueil, bouton Sans neige, Lignes d'Azur et Palm Bus, horaires OSM 0h-0h écartés, new years eve, ce-soir vide) ; lot contenu (218 traductions, alternance des langues, filtre Où, noindex France, « Avant : un verre » retiré, Brodinski sourcé) ; lot données (source Le 109, image JSON-LD, faux domaines)."
+  },
+  {
    "numero": "2.05.01",
    "date": "2026-12-09",
    "titre": "Plus de soirées, d'affiches",
