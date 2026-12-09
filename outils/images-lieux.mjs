@@ -11,6 +11,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { igConfig, businessDiscovery } from '../src/instagram.mjs';
 import { annonceLaDate } from '../src/site.mjs';
+import { codePost, pageEvenement, imageDePartage, nomSurLaPage } from '../src/affiches-sources.mjs';
+import { fetchHtml } from '../src/sources.mjs';
 import { photoLieuRefusee } from '../src/photos-lieux.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -36,6 +38,7 @@ const aVenir = (l) => soirees.filter((e) => normLieu(l.nom).length >= 3 && (norm
 // 1. Les comptes Instagram liés aux soirées SANS image (organisateur, lieu) : leur publication qui annonce la date est
 //    presque toujours l'affiche. 2. Les lieux qui ont des soirées à venir. 3. Les données les plus anciennes.
 const sansImage = soirees.filter((e) => !e.image);
+
 const comptesSoirees = new Map();
 // Seulement des comptes vérifiés qui correspondent à la soirée (jamais l'affiche d'un compte deviné, 12/11/2026).
 const { comptesConfirmes } = await import('../src/comptes.mjs');
@@ -53,7 +56,18 @@ for (const l of ordre) {
   try { bd = await businessDiscovery(l.instagram, ig); nLus++; }
   catch (err) { if (/rate|limit|\(#4\)|\(#32\)|\(#17\)/i.test(err.message)) { console.log(`Limite Instagram atteinte après ${nLus} lieu(x).`); break; } LN.insta[l.instagram] = { ...(LN.insta[l.instagram] || {}), le: new Date().toISOString(), absent: true }; continue; }
   const medias = (bd?.media?.data || []).filter((m) => m.media_url && m.media_type !== 'VIDEO');
-  const posts = medias.filter((m) => now - Date.parse(m.timestamp) < 60 * 864e5).map((m) => ({ u: m.media_url, c: String(m.caption || '').slice(0, 400), t: m.timestamp }));
+  // 09/12/2026 (directeur : « trouve des solutions pour augmenter le nombre ») : les reels comptent aussi, par leur image de
+  // couverture (thumbnail_url, souvent l'affiche) ; le lien de la publication est gardé pour retrouver une soirée annoncée par
+  // un post précis (soirée dont la source est ce post).
+  const visuels = (bd?.media?.data || []).map((m) => ({ ...m, img: m.media_type === 'VIDEO' ? m.thumbnail_url : m.media_url })).filter((m) => m.img);
+  const posts = visuels.filter((m) => now - Date.parse(m.timestamp) < 60 * 864e5).map((m) => ({ u: m.img, c: String(m.caption || '').slice(0, 400), t: m.timestamp, ...(m.permalink ? { p: m.permalink } : {}), ...(m.media_type === 'VIDEO' ? { v: 1 } : {}) }));
+  for (const e of sansImage.filter((x) => codePost(x.url))) {
+    const m = visuels.find((x) => codePost(x.permalink) === codePost(e.url));
+    const cle = `${normLieu(e.venue)}|${jourParis(e.start)}`;
+    if (!m || (AI[cle] && existsSync(path.join(ROOT, AI[cle].fichier)))) continue;
+    const f = path.join(ROOT, 'site', 'affiches', `${h(m.img.split('?')[0])}.jpg`);
+    if (existsSync(f) || await telecharger(m.img, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: `@${l.instagram}`, soiree: e.name, post: m.permalink, le: new Date().toISOString() }; nAffiches++; }
+  }
   // Photo du lieu : jamais une affiche de soirée (12/11/2026 : l'affiche « Stanislas, 22 mai 2027 » servait de photo du
   // Frigo 16 sur d'autres soirées). Les publications qui annoncent une date ou des billets sont écartées.
   const ANNONCE = /(\b\d{1,2}\s*[./]\s*\d{1,2}\b|\b\d{1,2}(er)?\s+(janv|f[eé]v|mars|avr|mai|juin|juil|ao[uû]t|sept|oct|nov|d[eé]c)|billet|ticket|pr[eé]vente|line.?up|shotgun|r[eé]serv|guest|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|ce soir|tonight|this (friday|saturday)|save the date|€)/i;
@@ -87,6 +101,21 @@ for (const l of ordre) {
     if (existsSync(f) || await telecharger(p.u, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: `@${l.instagram}`, soiree: e.name, le: new Date().toISOString() }; nAffiches++; }
   }
 }
+// 09/12/2026 : soirée toujours sans affiche, mais avec sa propre page officielle lisible (site du club, office de tourisme,
+// page de l'événement) : l'image de partage de cette page (og:image), si la page nomme bien la soirée. Les billetteries qui
+// refusent les robots (Shotgun, Ticketmaster) ne sont pas lues : on ne contourne jamais une protection.
+let nPages = 0;
+for (const e of sansImage.filter((x) => pageEvenement(x.url)).slice(0, Number(process.env.MAX_PAGES_AFFICHES || 15))) {
+  const cle = `${normLieu(e.venue)}|${jourParis(e.start)}`;
+  if (AI[cle] && existsSync(path.join(ROOT, AI[cle].fichier))) continue;
+  let html = '';
+  try { html = await fetchHtml(e.url, 1); } catch { continue; }
+  const img = nomSurLaPage(html, e.name) ? imageDePartage(html, e.url) : '';
+  if (!img) continue;
+  const f = path.join(ROOT, 'site', 'affiches', `${h(img.split('?')[0])}.jpg`);
+  if (existsSync(f) || await telecharger(img, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: new URL(e.url).hostname.replace(/^www\./, ''), soiree: e.name, page: e.url, le: new Date().toISOString() }; nAffiches++; nPages++; }
+}
+if (nPages) console.log(`Affiches tirées des pages officielles des soirées : ${nPages}.`);
 writeFileSync(path.join(ROOT, 'contenus', 'lieux-nuit.json'), JSON.stringify(LN, null, 1) + '\n');
 writeFileSync(path.join(ROOT, 'contenus', 'affiches-instagram.json'), JSON.stringify(AI, null, 1) + '\n');
 console.log(`Images des lieux : ${nLus} compte(s) lu(s), ${nPhotos} photo(s) de lieu, ${nAffiches} affiche(s) retrouvée(s).`);

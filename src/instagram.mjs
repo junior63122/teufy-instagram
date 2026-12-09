@@ -223,7 +223,7 @@ export async function followers(ig) {
 export async function businessDiscovery(handle, ig) {
   if (LIMITE_ATTEINTE || DECOUVERTES >= BUDGET_DECOUVERTE) throw new Error(`analyse de @${handle} reportée : quota Instagram gardé pour les publications`);
   DECOUVERTES++;
-  const fields = `business_discovery.username(${handle}){username,name,biography,website,profile_picture_url,followers_count,media_count,media.limit(25){caption,like_count,comments_count,media_type,media_product_type,media_url,timestamp,permalink}}`;
+  const fields = `business_discovery.username(${handle}){username,name,biography,website,profile_picture_url,followers_count,media_count,media.limit(25){caption,like_count,comments_count,media_type,media_product_type,media_url,thumbnail_url,timestamp,permalink}}`;
   const j = await call('GET', ig.user, { fields }, ig);
   return j.business_discovery;
 }
