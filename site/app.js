@@ -39,12 +39,27 @@ function creerFlocons(n, W, H, alea = Math.random) {
 // et pour les visites suivantes (préférence gardée dans ce navigateur, si le stockage est permis). « Réduire les animations » :
 // la neige est déjà posée, sans mouvement.
 const CLE_SANS_DECOR = 'teufy-sans-decor';
+// Message prérempli par le lien « Tu as l'affiche ? Envoie-la » d'une fiche sans affiche (panel tour 10).
+const MESSAGE_AFFICHE = { fr: "Voici l'affiche officielle de cette soirée (lien ci-dessus, ou en pièce jointe).", en: 'Here is the official poster for this party (link above, or attached).', it: 'Ecco la locandina ufficiale di questa serata (link qui sopra, o in allegato).', es: 'Aquí está el cartel oficial de esta fiesta (enlace arriba, o adjunto).', zh: '这是本场派对的官方海报（链接见上方，或作为附件）。', ar: 'هذا هو الملصق الرسمي لهذه الحفلة (الرابط أعلاه، أو مرفق).' };
 const TEXTES_DECOR = { flocon: { fr: 'Sans neige', en: 'No snow', it: 'Senza neve', es: 'Sin nieve', zh: '关闭雪花', ar: 'بدون ثلج' },
   autre: { fr: 'Sans décor', en: 'No decoration', it: 'Senza decorazioni', es: 'Sin decoración', zh: '关闭装饰', ar: 'بدون زينة' } };
-const sansDecor = () => { try { return localStorage.getItem(CLE_SANS_DECOR) === '1'; } catch { return false; } };
-function decorSaison(hero, saison, reduit) {
+// 09/12/2026 (panel tour 10 : « Sans neige » sans retour possible) : le bouton est une bascule. Neige coupée : il devient
+// « Remettre la neige » et la relance. Le libellé change avec l'état (donc pas d'aria-pressed, qui contredirait le libellé).
+const TEXTES_REMETTRE = { flocon: { fr: 'Remettre la neige', en: 'Show snow', it: 'Rimetti la neve', es: 'Volver a poner nieve', zh: '开启雪花', ar: 'إظهار الثلج' },
+  autre: { fr: 'Remettre le décor', en: 'Show decoration', it: 'Rimetti le decorazioni', es: 'Volver a poner decoración', zh: '开启装饰', ar: 'إظهار الزينة' } };
+let decorCoupe = null; // choix de cette visite, si le stockage du navigateur est refusé
+const sansDecor = () => { if (decorCoupe !== null) return decorCoupe; try { return localStorage.getItem(CLE_SANS_DECOR) === '1'; } catch { return false; } };
+const choisirDecor = (coupe) => { decorCoupe = coupe; try { if (coupe) localStorage.setItem(CLE_SANS_DECOR, '1'); else localStorage.removeItem(CLE_SANS_DECOR); } catch { /* stockage indisponible */ } };
+function decorSaison(hero, saison, reduit, focus = false) {
   const [motif, couleur, nOrdi, nTel] = MOTIFS_SAISON[saison];
-  if (sansDecor()) return;
+  const L0 = langueCourte(), k0 = motif === 'flocon' ? 'flocon' : 'autre';
+  const placer = (b) => { const z = document.querySelector('.bandeau-zone'); if (z) z.append(b); else { b.classList.add('dans-hero'); hero.append(b); } if (focus) b.focus(); };
+  if (sansDecor()) {
+    const remettre = document.createElement('button'); remettre.type = 'button'; remettre.className = 'arret-decor remettre';
+    remettre.textContent = TEXTES_REMETTRE[k0][L0] || TEXTES_REMETTRE[k0].fr;
+    remettre.addEventListener('click', () => { choisirDecor(false); remettre.remove(); decorSaison(hero, saison, reduit, true); });
+    placer(remettre); return;
+  }
   const toile = document.createElement('canvas'); toile.className = 'decor-hero'; toile.setAttribute('aria-hidden', 'true');
   (hero.querySelector('.hero-deco') || hero.firstElementChild)?.after(toile);
   if (!toile.isConnected) hero.prepend(toile);
@@ -52,9 +67,9 @@ function decorSaison(hero, saison, reduit) {
   const L = langueCourte(), arret = document.createElement('button'); arret.type = 'button'; arret.className = 'arret-decor';
   arret.textContent = (TEXTES_DECOR[motif === 'flocon' ? 'flocon' : 'autre'])[L] || TEXTES_DECOR.autre.fr;
   let arrete = false;
-  arret.addEventListener('click', () => { arrete = true; toile.remove(); arret.remove(); try { localStorage.setItem(CLE_SANS_DECOR, '1'); } catch { /* stockage indisponible */ } });
+  arret.addEventListener('click', () => { arrete = true; toile.remove(); arret.remove(); choisirDecor(true); try { localStorage.setItem(CLE_SANS_DECOR, '1'); } catch { /* stockage indisponible */ } decorSaison(hero, saison, reduit, true); });
   // Dans le bandeau de saison (hauteur fixe : rien ne bouge), sinon dans un coin de la grande image.
-  const zone = document.querySelector('.bandeau-zone'); if (zone) zone.append(arret); else { arret.classList.add('dans-hero'); hero.append(arret); }
+  placer(arret);
   let W = 0, H = 0, rects = [], flocons = [], debut = 0, images = 0;
   const dpr = Math.min(2, window.devicePixelRatio || 1);
   const mesurer = () => {
@@ -630,7 +645,7 @@ function cibleAppui(cible) {
       const suite = [...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < debut(c) + DUREE).sort((a, b) => debut(a) - debut(b)).slice(0, 4);
       if (suite.length) {
         const h = Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr });
-        const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste' });
+        const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste compacte' });
         for (const c of suite) { const k = c.cloneNode(true); k.hidden = false; g.append(k); }
         listeSoir.before(h, g); p.classList.add('apres-suite');
       }
@@ -916,6 +931,12 @@ function cibleAppui(cible) {
     if (f && (q.get('soiree') || q.get('date') || q.get('billetterie'))) {
       const mettre = (k, v) => { const c = f.elements[k]; if (c && v && !c.value) c.value = v; };
       mettre('soiree', (q.get('soiree') || '').slice(0, 120));
+      // 09/12/2026 (panel tour 10) : nom de l'organisateur, compte Instagram et ville connus de la fiche ; « Tu as l'affiche ? »
+      // prépare aussi le message (l'affiche part en lien ou en pièce jointe dans la conversation Instagram ou l'e-mail).
+      mettre('nom', (q.get('orga') || '').slice(0, 120));
+      if (/^@?[A-Za-z0-9._]{1,30}$/.test(q.get('insta') || '')) mettre('insta', `@${q.get('insta').replace(/^@/, '')}`);
+      mettre('ville', (q.get('ville') || '').replace(/[<>]/g, '').slice(0, 60));
+      if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
       if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) mettre('date', q.get('date'));
       if (/^https:\/\/[^\s<>"]+$/.test(q.get('billetterie') || '')) mettre('billetterie', q.get('billetterie'));
       const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); };
@@ -1270,7 +1291,17 @@ function cibleAppui(cible) {
       }
     } else { etat[f] = v; if (!feuille) b.closest('details')?.removeAttribute('open'); }
     appliquer();
+    // 09/12/2026 (panel tour 10 : après « Techno », le haut de l'écran gardait « À la une » non filtré, il fallait défiler pour
+    // voir une soirée techno) : une pastille rapide de style ou de ville amène la rangée des filtres en haut de l'écran ; les
+    // soirées filtrées suivent juste dessous, au premier écran.
+    if (b.closest('.rapides') && v !== 'tout') allerFiltres();
   });
+  function allerFiltres() {
+    requestAnimationFrame(() => {
+      const r = document.querySelector('.agenda .rapides'), c = cartes.find((x) => !x.hidden && x.offsetParent !== null);
+      if (r && c && c.getBoundingClientRect().top > innerHeight * 0.7) r.scrollIntoView({ behavior: 'auto', block: 'start' });
+    });
+  }
   // Menus déroulants des filtres : un seul ouvert à la fois, fermés par un clic ailleurs ou Échap.
   document.addEventListener('toggle', (e) => {
     const d = e.target;

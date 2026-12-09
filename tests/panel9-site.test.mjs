@@ -48,7 +48,7 @@ test('panel9 : page de soirée retirée : nom et lieu dans le titre et le h1, re
   const r = JSON.parse(lireF('contenus/fiches-retirees.json'));
   assert.ok(Object.keys(r).length >= 20 && Object.values(r).every((x) => x.nom));
   assert.equal(r['kevin-saura-group-en-concert-2026-12-11'].nom, 'Kevin Saura Group en concert');
-  assert.equal(nomDepuisId('afterwork-06-nice-2026-12-16'), 'Afterwork 06 nice');
+  assert.equal(nomDepuisId('afterwork-06-nice-2026-12-16'), 'Afterwork 06 Nice'); // panel tour 10 : majuscule aux villes
   assert.equal(nomDepuisId('grande-soiree-du-nouvel-an-2027-2026-12-31'), 'Grande soirée du nouvel an 2027');
   assert.equal(villeDepuisId('afterwork-06-nice-2026-12-16'), 'Nice');
   assert.equal(villeDepuisId('naughty-or-nice-gift-grab-2026-12-17'), ''); // « nice » au milieu : pas une ville
@@ -66,7 +66,7 @@ test('panel9 : page de soirée retirée : nom et lieu dans le titre et le h1, re
 });
 
 test('panel9 : /nouvel-an/ : les soirées du thème hors Côte d\'Azur sont listées à part, pas oubliées', () => {
-  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: ordreDuJour\(\[\.\.\.sf, \.\.\.so\]\.filter\(\(x\) => sel\.garde\(x, now\)\)\), now \}\)/);
+  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: ordreDuJour\(\[\.\.\.sf, \.\.\.so\]\.filter\(\(x\) => sel\.garde\(x, now\)\), \{ reservablesDabord: !!sel\.unJour \}\), now \}\)/);
   const sel = P.SELECTIONS.find((x) => x.slug === 'nouvel-an');
   const html = P.pageSelection({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '', compte: '@teufy_official', T: {}, chemin: 'nouvel-an/', maj: '', sel, soirees: [S()], ailleurs: [S({ id: 'ipn-2026-12-31', nom: 'IPN', ville: 'Aix-en-Provence', zone: 'france' })] });
   assert.match(html, /selection-ailleurs"><h2>Ailleurs en France · 1 soirée à venir<\/h2>[\s\S]*IPN/);
@@ -89,7 +89,7 @@ test('panel9 : accueil : vignettes « Prochaines soirées » prioritaires, en 24
 
 test('panel9 : neige : un bouton pour la masquer (6 langues), préférence gardée, posée sans mouvement si « réduire les animations »', () => {
   for (const l of LANGUES) assert.ok(F.TEXTES_DECOR.flocon[l] && F.TEXTES_DECOR.autre[l], l);
-  assert.match(app, /if \(sansDecor\(\)\) return;/);
+  assert.match(app, /if \(sansDecor\(\)\) \{/); // panel tour 10 : bouton « Remettre la neige » au lieu de rien
   assert.match(app, /localStorage\.setItem\(CLE_SANS_DECOR, '1'\)/);
   assert.match(app, /if \(arrete\) return;\n    image\(t\);/);
   assert.match(app, /if \(reduit\) \{ image\(DUREE_DECOR \+ 1\); return; \}/);
