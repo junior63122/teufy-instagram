@@ -491,12 +491,12 @@ const PLUS_MOMENT = {
 for (const l of LANGUES) Object.assign(TXT[l], PLUS_MOMENT[l]);
 // Compte à rebours (pastille « Très demandée » retirée le 08/12/2026 : fausse rareté).
 const PLUS6 = {
-  fr: { commenceDans: 'La soirée commence dans', js: { dans: 'Dans', u: ['j', 'h', 'min', 's'], cestParti: "C'est parti !" } },
-  en: { commenceDans: 'The party starts in', js: { dans: 'In', u: ['d', 'h', 'm', 's'], cestParti: "It's on!" } },
-  it: { commenceDans: 'La serata inizia tra', js: { dans: 'Tra', u: ['g', 'h', 'min', 's'], cestParti: 'Si parte!' } },
-  es: { commenceDans: 'La fiesta empieza en', js: { dans: 'En', u: ['d', 'h', 'min', 's'], cestParti: '¡Empieza!' } },
-  zh: { commenceDans: '距离派对开始', js: { dans: '还有', u: ['天', '时', '分', '秒'], cestParti: '开始啦！' } },
-  ar: { commenceDans: 'تبدأ الحفلة بعد', js: { dans: 'بعد', u: ['يوم', 'ساعة', 'دقيقة', 'ثانية'], cestParti: 'بدأت!' } },
+  fr: { commenceDans: 'La soirée commence dans', js: { dans: 'Dans', u: ['j', 'h', 'min', 's'], cestParti: "C'est parti !", terminee: 'Soirée terminée' } },
+  en: { commenceDans: 'The party starts in', js: { dans: 'In', u: ['d', 'h', 'm', 's'], cestParti: "It's on!", terminee: 'This party is over' } },
+  it: { commenceDans: 'La serata inizia tra', js: { dans: 'Tra', u: ['g', 'h', 'min', 's'], cestParti: 'Si parte!', terminee: 'Serata terminata' } },
+  es: { commenceDans: 'La fiesta empieza en', js: { dans: 'En', u: ['d', 'h', 'min', 's'], cestParti: '¡Empieza!', terminee: 'Fiesta terminada' } },
+  zh: { commenceDans: '距离派对开始', js: { dans: '还有', u: ['天', '时', '分', '秒'], cestParti: '开始啦！', terminee: '派对已结束' } },
+  ar: { commenceDans: 'تبدأ الحفلة بعد', js: { dans: 'بعد', u: ['يوم', 'ساعة', 'دقيقة', 'ثانية'], cestParti: 'بدأت!', terminee: 'انتهت الحفلة' } },
 };
 for (const l of LANGUES) { const { js, ...reste } = PLUS6[l]; Object.assign(TXT[l], reste); Object.assign(TXT[l].js, js); }
 const PLUS7 = {

@@ -103,7 +103,9 @@ test("boutons : jamais un agrégateur concurrent (allevents.in, infoconcert.com)
   assert.equal(estPlateforme('https://provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/'), false);
   assert.equal(estPlateforme('https://shotgun.live/fr/events/x'), true);
   const bandol = { nom: 'Soirées DJ du Village de Noël de Bandol', url: 'https://provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/', prix: 0, offres: [] };
-  assert.equal(lienBilletDe(bandol), bandol.url);
+  // Contrôle terrain du 09/12/2026 : une fiche d'office de tourisme n'est pas non plus une billetterie (« Billets » seulement vers une
+  // page de vente) : elle reste le lien « Infos » de la fiche (s.url).
+  assert.equal(lienBilletDe(bandol), '');
 });
 
 test('actus : une actu dont l\'événement est passé sort de la une (9 décembre : Santa à la Playa le 5, Latino Party le 3)', () => {

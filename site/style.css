@@ -1158,6 +1158,10 @@ html.arrive::before{animation:arrive .5s var(--doux) both}
 .fiche-affiche.cadre .fond-flou{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(28px) saturate(1.3) brightness(.7);transform:scale(1.15);z-index:-1}
 .fiche-affiche.cadre>img:not(.fond-flou){width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 20px 50px -18px #000}
 .fiche-affiche.cadre>img.petite{width:auto}
+/* Contrôle terrain du 09/12/2026 (téléphone : petite affiche de 92vw dans un cadre de 322 px, décalée et rognée jusqu'à 110 px en bas) :
+   la piste unique du cadre a la hauteur du cadre, l'affiche y tient en entier (largeur et hauteur bornées). */
+.fiche-affiche.cadre{grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.fiche-affiche.cadre>img.petite{max-width:100%;max-height:100%;min-width:0;min-height:0}
 /* Un seul alignement pour toutes les sections (même bord gauche que l'en-tête) ; les paragraphes restent à une longueur lisible. */
 .qui{max-width:1240px}
 .qui>p,.qui .grand-texte{max-width:72ch}
@@ -2406,6 +2410,8 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 }
 /* 09/12/2026 (panel tour 10) ------------------------------------------------------------------------------------------- */
 /* Pas de billetterie connue : étiquette en contour, pas un bouton (jamais de gros bouton corail sans vraie billetterie). */
+/* contrôle terrain 09/12 : fiche d'une soirée passée */
+.soiree-terminee{display:inline-block;margin:0 0 10px;padding:6px 12px;border:1px solid currentColor;border-radius:999px;font-weight:700;font-size:0.875rem;color:#e8e2d8}
 .pas-billets{display:inline-flex;align-items:center;min-height:24px;padding:0;color:#e8e2d8;font-weight:600;font-size:0.875rem;line-height:1.3;cursor:default}
 .carte .pas-billets{color:#5f5a53}
 /* Lien « Tu as l'affiche ? Envoie-la » sous la carte texte d'une fiche sans affiche. */

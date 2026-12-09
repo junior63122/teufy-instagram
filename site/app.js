@@ -1895,7 +1895,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       x.fillStyle = '#ff5a3c'; x.beginPath(); x.roundRect(90, 108, 250, 84, 18); x.fill();
       x.fillStyle = '#0b0b0f'; x.font = "800 46px Bricolage, InterTight, sans-serif"; x.fillText('TEUFY', 120, 170);
       // Bloc central dessiné à part puis centré entre l'étiquette et le bandeau du bas (pas de grand vide au milieu).
-      const cc = document.createElement('canvas'); cc.width = W; cc.height = 1500; const k = cc.getContext('2d');
+      const cc = document.createElement('canvas'); cc.width = W; cc.height = 2100; /* contrôle terrain 09/12 : place pour un titre de 3 lignes sous l'affiche */ const k = cc.getContext('2d');
       const lignesK = (txt, max, police) => { k.font = police; const mots = String(txt).split(/\s+/), out = []; let l = ''; for (const m of mots) { const t = l ? `${l} ${m}` : m; if (k.measureText(t).width > max && l) { out.push(l); l = m; } else l = t; } if (l) out.push(l); return out; };
       let y = 40;
       if (d.affiche) {
@@ -1914,8 +1914,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       k.fillStyle = '#ff5a3c'; k.font = "700 48px InterTight, sans-serif"; k.fillText(d.quand, 90, y); y += 68;
       k.fillStyle = '#f4ede1'; for (const l of lignesK(d.lieu, 900, "600 42px InterTight, sans-serif").slice(0, 2)) { k.fillText(l, 90, y); y += 56; }
       if (d.genres) { k.globalAlpha = 0.75; k.font = "700 32px InterTight, sans-serif"; k.fillText(d.genres.toUpperCase(), 90, y + 8); k.globalAlpha = 1; y += 50; }
-      const haut = 230, bas = H - 270, hb = Math.min(y, bas - haut);
-      x.drawImage(cc, 0, 0, W, hb, 0, haut + Math.max(0, (bas - haut - hb) / 2), W, hb);
+      // Contrôle terrain du 09/12/2026 (Brodinski, Roots Reggae Vibes : titre sur 2 ou 3 lignes, adresse et styles coupés en bas) :
+      // un bloc plus haut que la place est réduit en entier (jamais coupé).
+      const haut = 230, bas = H - 270, place = bas - haut, hb = Math.min(y, cc.height), ech = hb > place ? place / hb : 1;
+      x.drawImage(cc, 0, 0, W, hb, (W - W * ech) / 2, haut + Math.max(0, (place - hb * ech) / 2), W * ech, hb * ech);
       x.fillStyle = 'rgba(255,255,255,.12)'; x.beginPath(); x.roundRect(90, H - 230, W - 180, 120, 60); x.fill();
       x.fillStyle = '#f4ede1'; x.font = "700 40px InterTight, sans-serif"; x.textAlign = 'center'; x.fillText(`${d.compte} · ${d.site}`, W / 2, H - 156); x.textAlign = 'left';
       const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
@@ -2107,6 +2109,8 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // Favoris : nom et lien gardés à l'enregistrement (pour les montrer depuis n'importe quelle page) ; les soirées
   // passées (date à la fin de l'identifiant, ou carte terminée sur cette page) sont retirées automatiquement.
   let favInfo = {};
+  const IDS_EN_LIGNE = { charge: false, ids: null };
+  const PLUS_AU_PROGRAMME = { fr: "n'est plus au programme", en: 'no longer on the schedule', it: 'non è più in programma', es: 'ya no está en el programa', zh: '已不在节目中', ar: 'لم تعد ضمن البرنامج' };
   try { favInfo = JSON.parse(localStorage.getItem('teufy-favoris-info') || '{}') || {}; } catch { /* privé */ }
   const sauverFav = () => { try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch { /* privé */ } };
   { const avant = favoris.size; for (const id of [...favoris]) { const j = (id.match(/(\d{4}-\d{2}-\d{2})(?:-\d+)?$/) || [])[1]; if (j && j < auj) favoris.delete(id); } finies.forEach((c) => favoris.delete(c.dataset.id)); if (favoris.size !== avant) sauverFav(); }
@@ -2216,12 +2220,18 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     // Vue « Favoris » : un bouton pour envoyer sa liste à ses potes (un simple lien).
     let pl = document.querySelector('.partager-liste');
     let ailleurs = document.querySelector('.fav-ailleurs');
-    const horsPage = etat.quand === 'favoris' ? [...favoris].filter((id) => !cartes.some((c) => c.dataset.id === id)) : [];
-    if (horsPage.length && document.querySelector('.liste')) {
+    const horsPage0 = etat.quand === 'favoris' ? [...favoris].filter((id) => !cartes.some((c) => c.dataset.id === id)) : [];
+    // Contrôle terrain du 09/12/2026 (favori d'une soirée retirée compté et listé sans explication, « ♥ Benjamin biolay ») : les
+    // favoris des autres pages sont confrontés à l'index des soirées en ligne ; une soirée absente n'est plus comptée et la liste
+    // dit qu'elle n'est plus au programme.
+    if (horsPage0.length && !IDS_EN_LIGNE.charge) { IDS_EN_LIGNE.charge = true; fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { IDS_EN_LIGNE.ids = new Set((Array.isArray(x) ? x : []).map((o) => o?.id).filter(Boolean)); appliquer(); }).catch(() => {}); }
+    const horsProgramme = IDS_EN_LIGNE.ids ? horsPage0.filter((id) => !IDS_EN_LIGNE.ids.has(id)) : [];
+    const horsPage = horsPage0.filter((id) => !horsProgramme.includes(id));
+    if ((horsPage.length || horsProgramme.length) && document.querySelector('.liste')) {
       if (!ailleurs) { ailleurs = document.createElement('div'); ailleurs.className = 'fav-ailleurs'; document.querySelector('.liste').before(ailleurs); }
       const nomDe = (id) => favInfo[id]?.nom || id.replace(/-\d{4}-\d{2}-\d{2}(-\d+)?$/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
       const lienDe = (id) => favInfo[id]?.url || `${T.base}${T.langue && T.langue !== 'fr' ? T.langue + '/' : ''}soiree/${id}/`;
-      ailleurs.replaceChildren(Object.assign(document.createElement('p'), { textContent: T.favAilleurs || 'Tes autres favoris :' }), ...horsPage.map((id) => { const a = document.createElement('a'); a.href = lienDe(id); a.textContent = `♥ ${nomDe(id)}`; return a; }));
+      ailleurs.replaceChildren(Object.assign(document.createElement('p'), { textContent: T.favAilleurs || 'Tes autres favoris :' }), ...horsPage.map((id) => { const a = document.createElement('a'); a.href = lienDe(id); a.textContent = `♥ ${nomDe(id)}`; return a; }), ...horsProgramme.map((id) => { const a = document.createElement('a'); a.href = lienDe(id); a.className = 'fav-retiree'; a.textContent = `♥ ${nomDe(id)} (${PLUS_AU_PROGRAMME[langueCourte()] || PLUS_AU_PROGRAMME.fr})`; return a; }));
       ailleurs.hidden = false;
     } else if (ailleurs) ailleurs.hidden = true;
     if (etat.quand === 'favoris' && (visibles || horsPage.length) && document.querySelector('.liste')) {
@@ -2970,6 +2980,14 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     }
   };
   if (rebours.length) { majRebours(); setInterval(majRebours, 30000); }
+  // Contrôle terrain du 09/12/2026 : fiche d'une soirée passée (la page n'est reconstruite qu'une fois par jour) : « Soirée terminée »
+  // sous le titre, et plus de bouton Billets / Infos ni de barre Billets (data-fin : fin connue, sinon fin estimée par le site).
+  const ficheFin = document.querySelector('article.fiche[data-fin]');
+  const soireeTerminee = () => { const f = Date.parse(ficheFin?.dataset.fin || ''); if (!Number.isFinite(f) || Date.now() < f) return false;
+    if (!ficheFin.querySelector('.soiree-terminee')) { const p = document.createElement('p'); p.className = 'soiree-terminee'; p.setAttribute('role', 'status'); p.textContent = T.terminee || 'Soirée terminée'; const a = ficheFin.querySelector('.fiche-cle-actions'); if (a) a.before(p); else ficheFin.querySelector('h1')?.after(p); }
+    document.querySelectorAll('.fiche-cle-actions .bouton, .fiche-cle-actions .pas-billets, .barre-billets, .rebours-bloc').forEach((x) => x.remove());
+    return true; };
+  if (ficheFin && !soireeTerminee()) { const minuterie = setInterval(() => { if (soireeTerminee()) clearInterval(minuterie); }, 60000); }
 
   // --- Mini-carte du lieu (page d'une soirée) : chargée seulement quand elle arrive à l'écran ---------------------
   const mini = document.querySelector('.mini-carte');
