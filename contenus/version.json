@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.21",
+   "date": "2026-12-09",
+   "titre": "Pages de lieu et recherche",
+   "public": [
+    "La recherche garde la bonne réponse quand on appuie sur Entrée, et elle dit honnêtement quand les horaires d'un lieu ne sont pas confirmés.",
+    "Les pages de lieu sont mieux présentées et mieux traduites, et la page Partenaires explique quand arrive le bilan Premium."
+   ],
+   "notes": "Panel tour 28 (simulé). Recherche : même fonction pour la loupe et la liste après Entrée (dress code, festivals d'été, samedi Monaco, marché de Noël) ; sécurité la nuit vers Bien sortir ; enfants sans soirées ; horaires non confirmés ; kebab et snacks ; LGBT ; ce soir groupé par ville ; mots vides arabe et nocturne. Données : contraction « Au programme du / d' / des », adresses « à confirmer » masquées (affichage, JSON-LD, Maps), geo JSON-LD des lieux, slugs sans ville en double avec redirection, lieux voisins ouverts le soir seulement, promo Mungo's « Infos », double date des actus, DJ / B2B / ×, /after/ par date. Pages : bilan Premium (rythme, forme, canal), entrée offerte à la place de verre offert, zoom 200 %, en-tête des pages de lieu avec visuel, séparateur date · ville, type de cuisine, CSS morte retirée."
+  },
+  {
    "numero": "2.07.20",
    "date": "2026-12-09",
    "titre": "Recherche plus juste",
