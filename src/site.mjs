@@ -24,7 +24,7 @@ import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu } from './c
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
-import { sourceOfficielle, texteAfficheProgramme } from './qualite-soirees.mjs';
+import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
@@ -961,7 +961,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     }
     // Pas d'affiche valable : l'image de partage officielle (og:image) de la page de billetterie, vérifiée elle aussi.
     // Panel tour 18 : image retirée (couverture de reel, programme) : jamais reprise par l'image de partage de la même publication.
-    if (!affiche && /^https?:\/\//.test(e.url || '') && !(e.affiche_non_specifique && /instagram\.com/i.test(e.url)) && tempsOk()) {
+    if (!affiche && /^https?:\/\//.test(e.url || '') && !imagePartageInterdite(e) /* panel tour 19 : jamais la couverture d'un reel */ && tempsOk()) {
       const og = cache[`og|${e.url}`] ?? (cache[`og|${e.url}`] = await imageDePartage(e.url));
       if (og && og !== e.image) {
         const f = path.join(SITE, 'affiches', `${h(og)}.jpg`);
@@ -2923,7 +2923,8 @@ const STYLE_TETE_FICHE = '<style>.fiche-tete{margin:2px 0 20px;max-width:960px}.
 // commence à minuit précise la nuit (« minuit (nuit du 12 au 13) »), dans les 6 langues. La date affichée est déjà celle de la nuit.
 const NUIT_DU = { fr: (a, b) => `nuit du ${a} au ${b}`, en: (a, b) => `night of ${a} to ${b}`, it: (a, b) => `notte tra il ${a} e il ${b}`, es: (a, b) => `noche del ${a} al ${b}`, zh: (a, b) => `${a}日至${b}日夜间`, ar: (a, b) => `ليلة ${a} إلى ${b}` };
 export const precisionMinuit = (s, t) => { if (s?.heureInconnue || !s?.debut) return ''; const hm = paris(s.debut, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }, 'en-GB');
-  if (hm !== '23:59' && hm !== '00:00') return ''; const n = nuit(s.debut), l = String(t?.locale || 'fr').slice(0, 2), j = (d) => paris(d, { day: 'numeric' }, 'fr-FR');
+  // Panel tour 19 (Twiga « Jeudi 31 décembre · 01h00 ») : toute heure entre minuit et 5 h (rangée dans la nuit de la veille) le précise.
+  if (hm !== '23:59' && !(hm < '05:00')) return ''; const n = nuit(s.debut), l = String(t?.locale || 'fr').slice(0, 2), j = (d) => { const x = paris(d, { day: 'numeric' }, 'fr-FR'); return l === 'fr' && x === '1' ? '1er' : x; };
   return ` (${(NUIT_DU[l] || NUIT_DU.fr)(j(n), j(new Date(n.getTime() + 864e5)))})`; };
 // À minuit pile (00:00), le mot « minuit » est écrit sur la fiche comme pour 23h59 (avant : « 00h00 »).
 const heureFiche = (s, t) => { const x = heureCollee(s, t); return precisionMinuit(s, t) ? `${x.replace(/(\d{2})[h:](\d{2})$/, (m, a, b) => (a === '00' && b === '00' ? (t.minuit || MINUIT[String(t.locale).slice(0, 2)] || 'minuit') : m))}${precisionMinuit(s, t)}` : x; };
@@ -3152,7 +3153,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
     </div>
   </div>
 </article>
-${aBilletterie(s) ? `<div class="barre-billets" hidden><div><b>${esc(prixAffiche(s, t))}</b><small>${esc(dateCourte(s.debut, t))}${esc(avecHeure(s, t))}</small></div>${boutonBillets(s, t)}</div>` : '' /* panel tour 10 : pas de barre collante sans vraie billetterie */}
+${aBilletterie(s) ? `<div class="barre-billets" hidden><div><b>${esc(prixAffiche(s, t))}</b><small>${esc(dateCourte(s.debut, t))}${esc(avecHeure(s, t))}${esc(precisionMinuit(s, t)) /* panel tour 19 : nuit précisée aussi dans la barre */}</small></div>${boutonBillets(s, t)}</div>` : '' /* panel tour 10 : pas de barre collante sans vraie billetterie */}
 ${mini(meme, esc(t.memeSoir))}
 ${mini(style, esc(t.memeStyle))}
 <p class="retour"><a class="bouton" href="${base}${P}${s.zone === 'occitanie' ? 'occitanie/' : s.zone === 'france' ? 'france/' : '#agenda'}">${esc(s.zone === 'occitanie' ? tr("Toutes les soirées d'Occitanie") : t.toutes)}</a></p>`;
@@ -3771,7 +3772,7 @@ ${blocFaq(tr('Manger tard : <em>les questions</em>'), faq)}`;
 }
 // Afters : soirées qui commencent quand les boîtes ferment (à partir de 4 h) ou qui se disent « after », et lieux dont les
 // horaires publiés vont après 5 h (OpenStreetMap, fiches des clubs).
-const estAfter = (s) => { const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(s.debut)); return (h >= 4 && h < 11) || /\bafter\b|afterparty|after-party/i.test(s.nom); };
+const estAfter = (s) => estAfterSoiree(s.nom, s.debut); // panel tour 19 (lot données) : src/qualite-soirees.mjs
 function pageAfter({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux }) {
   const S = soirees.filter(estAfter);
   const finTard = (l) => { const H = lireHoraires(l.details?.horaires); return (H?.plages || []).some((p) => p.a >= '05:30' && p.a < '12:00'); };
@@ -4314,16 +4315,23 @@ export const ZIP_PRESSE = 'site/img/presse/teufy-kit-presse.zip';
 export const fichiersKitPresse = () => [['site/img/logo.png', 'teufy-logo.png'], ['site/img/presse/teufy-logo.svg', 'teufy-logo.svg'], ['site/img/presse/teufy-logo-creme.svg', 'teufy-logo-creme.svg'], ['site/img/presse/teufy-logo-creme.png', 'teufy-logo-creme.png'], ['site/img/icone-512.png', 'teufy-icone.png'], ['site/img/partage-teufy.jpg', 'teufy-visuel.jpg'], ...['capture-accueil', 'capture-fiche', 'capture-agenda', 'capture-ordinateur'].map((n) => [`site/img/presse/${n}.webp`, `captures/teufy-${n}.webp`])].filter(([f]) => existsSync(path.join(ROOT, f)));
 const TABLE_CRC = Array.from({ length: 256 }, (_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
 const crc32 = (b) => { let c = 0xffffffff; for (const x of b) c = TABLE_CRC[(c ^ x) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
-export function zipStocke(entrees) { // entrees : [[nom, Buffer]]
-  const locaux = [], centraux = []; let pos = 0; const DATE = 0x5b89, HEURE = 0x6000; // 9 décembre 2025, 12:00 (date fixe)
-  for (const [nom, data] of entrees) { const n = Buffer.from(nom, 'utf8'), crc = crc32(data);
+// Panel tour 19 (kit presse « daté du 09/12/2025 ») : chaque fichier du zip porte sa vraie date (dernière modification dans le
+// dépôt, heure de Paris), plus une date fixe inventée. Même fichier = même date = même zip.
+export const dateDos = (d) => { const x = new Date(d); if (Number.isNaN(x.getTime())) return null;
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).formatToParts(x).map((q) => [q.type, +q.value]));
+  return p.year < 1980 ? null : { date: ((p.year - 1980) << 9) | (p.month << 5) | p.day, heure: (p.hour << 11) | (p.minute << 5) | (p.second >> 1) }; };
+export const dateFichierDepot = (f) => { try { const r = spawnSync('git', ['log', '-1', '--format=%cI', '--', f], { cwd: ROOT, encoding: 'utf8' }); const d = String(r.stdout || '').trim(); if (d && !Number.isNaN(Date.parse(d))) return d; } catch { /* pas de git */ }
+  try { return statSync(path.join(ROOT, f)).mtime.toISOString(); } catch { return ''; } };
+export function zipStocke(entrees) { // entrees : [[nom, Buffer, date?]]
+  const locaux = [], centraux = []; let pos = 0;
+  for (const [nom, data, quand] of entrees) { const n = Buffer.from(nom, 'utf8'), crc = crc32(data); const midi = `${new Date().toISOString().slice(0, 10)}T11:00:00Z`, { date: DATE, heure: HEURE } = dateDos(quand || midi) || dateDos(midi);
     const l = Buffer.alloc(30); l.writeUInt32LE(0x04034b50, 0); l.writeUInt16LE(20, 4); l.writeUInt16LE(0x0800, 6); l.writeUInt16LE(0, 8); l.writeUInt16LE(HEURE, 10); l.writeUInt16LE(DATE, 12); l.writeUInt32LE(crc, 14); l.writeUInt32LE(data.length, 18); l.writeUInt32LE(data.length, 22); l.writeUInt16LE(n.length, 26); l.writeUInt16LE(0, 28);
     const c = Buffer.alloc(46); c.writeUInt32LE(0x02014b50, 0); c.writeUInt16LE(20, 4); c.writeUInt16LE(20, 6); c.writeUInt16LE(0x0800, 8); c.writeUInt16LE(0, 10); c.writeUInt16LE(HEURE, 12); c.writeUInt16LE(DATE, 14); c.writeUInt32LE(crc, 16); c.writeUInt32LE(data.length, 20); c.writeUInt32LE(data.length, 24); c.writeUInt16LE(n.length, 28); c.writeUInt32LE(pos, 42);
     locaux.push(l, n, data); centraux.push(c, n); pos += 30 + n.length + data.length; }
   const tailleC = centraux.reduce((a, b) => a + b.length, 0), fin = Buffer.alloc(22); fin.writeUInt32LE(0x06054b50, 0); fin.writeUInt16LE(entrees.length, 8); fin.writeUInt16LE(entrees.length, 10); fin.writeUInt32LE(tailleC, 12); fin.writeUInt32LE(pos, 16);
   return Buffer.concat([...locaux, ...centraux, fin]);
 }
-export function ecrireZipPresse() { const l = fichiersKitPresse(); if (!l.length) return false; const z = zipStocke(l.map(([f, nom]) => [nom, readFileSync(path.join(ROOT, f))]));
+export function ecrireZipPresse() { const l = fichiersKitPresse(); if (!l.length) return false; const z = zipStocke(l.map(([f, nom]) => [nom, readFileSync(path.join(ROOT, f)), dateFichierDepot(f)]));
   const f = path.join(ROOT, ZIP_PRESSE); let avant = null; try { avant = readFileSync(f); } catch { /* absent */ } if (!avant || !avant.equals(z)) writeFileSync(f, z); return true; }
 const ZIP_LIB = { fr: 'Tout télécharger (ZIP : logos et captures)', en: 'Download everything (ZIP: logos and screenshots)', it: 'Scarica tutto (ZIP: loghi e schermate)', es: 'Descargar todo (ZIP: logos y capturas)', zh: '全部下载（ZIP：标志和截图）', ar: 'تنزيل الكل (ZIP: الشعارات واللقطات)' };
 export function kitPresse({ lang = 'fr', base = '', T = {}, compte = '@teufy_official' } = {}) {

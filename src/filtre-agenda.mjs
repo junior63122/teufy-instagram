@@ -141,7 +141,9 @@ export function lieuAilleurs(e, lieux = lieuxAilleurs()) {
 // --- Phrases ------------------------------------------------------------------------------------------------------------
 const phrases = (s) => String(s || '').split(/(?<=[.!?…])\s+/).map((x) => x.trim()).filter(Boolean);
 // Urgence et fausse rareté (CLAUDE.md : « pas de fausse rareté »).
-export const URGENCE = /\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)/i;
+// Panel tour 19 (Twiga, recopié d'Xceed) : « disponibles en quantité limitée », « tarif susceptible d'augmenter » (et leurs
+// équivalents anglais) sont de la fausse rareté aussi.
+export const URGENCE = /quantit[ée]s? limit[ée]es?|stocks? limit[ée]s?|dans la limite des (?:places|stocks|billets)|susceptibles? d['’]augmenter|(?:prix|tarifs?) (?:va|vont|peu(?:t|vent)|risque(?:nt)?|pourr(?:a|ont)) (?:augmenter|grimper|monter)|(?:prix|tarifs?) (?:augmente(?:nt)?|grimpe(?:nt)?) (?:bient[ôo]t|vite|rapidement)|limited (?:quantity|quantities|availability|capacity|tickets|spots)|prices? (?:may|will|can|could) (?:increase|rise|go up)|while (?:stocks?|supplies|tickets) last|\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)/i;
 // Promesses qu'aucune source vérifiée ne porte (et alcool mis en avant) : jamais affichées.
 export const PROMESSE = /navettes?|consos? (?:incluse|comprise|offerte)s?|(?:avec|\+) (?:une|1|un) (?:conso|consommation|boisson|verre)\b|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit|champagne|prosecco|\bcoupe de\b|bouteilles?\b|\b(?:est|sont) offert(?:e|es|s)?\b|offerte? avec (?:le|ton|votre) billet|consommations? (?:incluse|comprise)s?|boissons? (?:incluse|comprise)s?|happy hour|beer.?pong|inclu\w* (?:une|la|1|un) (?:consommation|conso|boisson|coupe|verre)|\bbi[eè]res?\b|\bcocktails?\b|\bspritz\b|\bpicon\b|\bap[ée]ro offert/i;
 // Garanties qu'aucune source vérifiée ne donne (« ambiance garantie », « 100+ participants garantis ») : jamais affichées.
@@ -253,8 +255,26 @@ export function uneSeuleLangue(s) {
   return ps.filter((p, i) => l[i] !== 'en').join(' ');
 }
 
+// --- Panel tour 19 (Twiga, description d'Xceed recopiée) ------------------------------------------------------------------
+// Conditions de vente et règlement de la billetterie (« Politique d'admission stricte », « Les billets ne sont ni remboursables
+// ni modifiables », « l'accès pourra être refusé », « Notre équipe s'engage à ») : ce n'est pas la présentation de la soirée.
+// Le dress code et l'âge restent (infos pratiques). Les puces « - » de début de phrase partent aussi.
+export const CONDITIONS_VENTE = /politique d['’](?:admission|entr[ée]e)|\bni rembours|non[\s-]rembours|aucun remboursement|ne (?:sont|seront) (?:ni )?(?:pas )?rembours|ni [ée]chang|non[\s-][ée]changeable|ni modifiables?|non[\s-]modifiables?|conditions? (?:g[ée]n[ée]rales|de vente|d['’]acc[eè]s|mentionn[ée]es)|se r[ée]serve(?:nt)? le droit|(?:l['’]acc[eè]s|l['’]entr[ée]e) (?:pourra|peut|pourrait) [êe]tre refus|(?:l['’]acc[eè]s|l['’]entr[ée]e) est soumise? |toute somme vers[ée]e|\bnotre (?:[ée]quipe|[ée]tablissement|direction) (?:s['’]engage|se r[ée]serve|veille)|refund|non[\s-]refundable|right (?:of|to) (?:admission|refuse)/i;
+export const sansConditionsVente = (s) => phrases(s).map((p) => p.replace(/^[-–—•*·]+\s+/, '')).filter((p) => p && !CONDITIONS_VENTE.test(p)).join(' ');
+// Texte coupé par la billetterie (600 caractères) : la dernière phrase sans ponctuation finale, coupée sur un petit mot
+// (« Notre équipe s'engage à ») ou en bout de texte long, part. Une phrase complète n'est jamais touchée.
+const PETIT_MOT_FINAL = /(?:^|\s)(?:[àa]|de|du|des|la|le|les|l['’]|d['’]|un|une|et|ou|pour|par|avec|en|au|aux|sur|dans|que|qui|son|sa|ses|leur|leurs|nos|notre|vos|votre|ce|cette|est|sont|the|of|and|to|with|for|an?)$/i;
+export function sansFinCoupee(s) {
+  const t = String(s || '').trim(), ps = phrases(t);
+  if (ps.length < 2) return t;
+  const der = ps[ps.length - 1];
+  if (/\p{L}…$/u.test(der)) return ps.slice(0, -1).join(' '); // coupe de coupePropre (src/extract.mjs)
+  if (/[.!?…)»"”]$/.test(der)) return t;
+  return t.length >= 590 || PETIT_MOT_FINAL.test(der) ? ps.slice(0, -1).join(' ') : t;
+}
+
 /** Texte affiché d'une soirée (description ou accroche) : urgence, promesses, prix faux et fautes retirés. */
-export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(uneSeuleLangue(s)), e))).replace(/\s{2,}/g, ' ').trim(); }
+export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(sansConditionsVente(sansFinCoupee(uneSeuleLangue(s)))), e))).replace(/\s{2,}/g, ' ').trim(); }
 
 // --- Tour 5 du panel (08/12/2026) ---------------------------------------------------------------------------------------
 // Titres bruts des billetteries (« Urban Nation | Hip Hop Music - Stann 09.12 », « Nice | Char Bell | 11 December @ Casino De

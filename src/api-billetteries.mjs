@@ -11,6 +11,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { organisateursDuTexte } from './organisateur-texte.mjs';
+import { coupePropre } from './extract.mjs';
 
 const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
 const attendre = (ms) => new Promise((ok) => setTimeout(ok, ms));
@@ -40,7 +41,7 @@ export function depuisEventbrite(e) {
   const prix = e.is_free ? 0 : e.ticket_availability?.minimum_ticket_price?.major_value != null ? Number(e.ticket_availability.minimum_ticket_price.major_value) : null;
   return { source: 'eventbrite', name: e.name?.text || '', start: e.start?.utc ? new Date(e.start.utc).toISOString() : null, end: e.end?.utc ? new Date(e.end.utc).toISOString() : '',
     venue: v.name || '', city: a.city || '', address: a.localized_address_display || [a.address_1, a.postal_code, a.city].filter(Boolean).join(', '),
-    url: e.url || '', image: e.logo?.original?.url || e.logo?.url || '', price: prix, tags: [], description: (e.summary || '').slice(0, 400), popularite: null, pays: a.country || '',
+    url: e.url || '', image: e.logo?.original?.url || e.logo?.url || '', price: prix, tags: [], description: coupePropre(e.summary || '', 400) /* panel tour 19 : jamais coupé en plein mot */, popularite: null, pays: a.country || '',
     // Panel tour 15 (lot données) : l'organisateur donné par la billetterie (son nom de compte Eventbrite), jamais deviné.
     organisateur: nomOrganisateurBilletterie(e.organizer?.name) };
 }
