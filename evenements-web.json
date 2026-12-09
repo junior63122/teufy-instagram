@@ -7,6 +7,41 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Techno hard",
+      "start": "2026-12-26T20:00:00.000Z",
+      "venue": "L'Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Techno",
+        "Hard",
+        "techno"
+      ],
+      "description": "Le 26 décembre, L'antre à Nice ouvre ses portes pour une nuit techno de 21h à 02h30. Le line‑up est annoncé en story, avec des stands sur place pour se rafraîchir. La billetterie se trouve dans la bio du compte Instagram, alors réserve vite. Ambiance underground, son lourd et dancefloor plein, parfait pour les 18‑30 ans qui veulent finir l'année en mode électro. Dress code libre, entrée à partir de 0 €, vérifie la billetterie avant de venir.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée techno hard le 26/12 à L'Antre, stands sur place.",
+      "instagram": [
+        "nightcore_musicoff"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "buzz": 0.5,
+      "buzz_raison": "Techno set, lieu connu, weekend, risque de sold‑out modéré",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram sowetolesprit",
       "name": "Kompa Raboday",
       "start": "2026-12-11T23:00:00.000Z",
@@ -5367,33 +5402,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Techno hard",
-      "start": "2026-12-26T20:00:00.000Z",
-      "venue": "L'Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgsodC2R8oA/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Techno",
-        "Hard"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée techno hard le 26/12 à L'Antre, stands sur place.",
-      "instagram": [
-        "nightcore_musicoff"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DgsodC2R8oA/",
-      "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "La Sauvagerie de Noël",
       "start": "2026-12-25T21:00:00.000Z",
       "venue": "Honey Club, Antibes",
@@ -5488,6 +5496,6 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-09T18:17:22.112Z",
+  "maj_instagram": "2026-12-09T19:20:03.701Z",
   "echec_web": "2026-12-09T14:18:16.240Z"
 }
