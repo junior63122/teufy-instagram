@@ -1,5 +1,5 @@
 {
- "_note": "Photos de lieu refusées à la main : jamais téléchargées (outils/images-lieux.mjs) ni montrées sur une soirée (src/photos-lieux.mjs). Reconnues par l'empreinte de l'image (dHash 64 bits, écart de 8 bits au plus) ou par l'adresse d'origine (nom du fichier sur le CDN Instagram, ou lien de la publication) ; jamais par le nom ni la taille du fichier. Pour en ajouter une : node -e \"import('./src/photos-lieux.mjs').then(m=>console.log(m.empreintePhoto('site/lieux/X.jpg')))\".",
+ "_note": "Photos de lieu refusées à la main : jamais téléchargées (outils/images-lieux.mjs) ni montrées sur une soirée (src/photos-lieux.mjs). Reconnues par l'empreinte de l'image (dHash 64 bits, écart de 8 bits au plus) ou par l'adresse d'origine (nom du fichier sur le CDN Instagram, ou lien de la publication) ; jamais par le nom ni la taille du fichier. Pour en ajouter une : node -e \"import('./src/photos-lieux.mjs').then(m=>console.log(m.empreintePhoto('site/lieux/X.jpg')))\". Panel tour 26 : une photo de lieu ne sert sur une soirée (carte, fiche, image de partage) que si elle est dans « validees » (vérifiée à l'œil : vraie photo, aucun alcool au premier plan, aucun texte daté) ; sinon billet typographique.",
  "refusees": [
   {
    "compte": "highclubnice",
@@ -100,6 +100,66 @@
    "empreinte": "a576575677446feb",
    "raison": "Cocktail au premier plan (nouvelle publication) : aucun alcool mis en avant (panel tour 22, /restaurants/)",
    "le": "2026-12-09"
+  },
+  {
+   "compte": "_boka_officiel_",
+   "empreinte": "2b1244e4c7064d0c",
+   "raison": "Verre à paille tendu vers l'objectif : alcool au premier plan, montré sur Kompa Raboday (Boka Club) (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "highclubnice",
+   "empreinte": "772f3b3b5b359b9b",
+   "raison": "Deux filles verres de vin levés : alcool au premier plan, montré sur Les Copains d'Abord et en image de partage (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "glass_club_cannes",
+   "empreinte": "01415e3c9c1cf031",
+   "raison": "Ancienne affiche « SAT. 10 OCT. BILAL BARKA » prise pour une photo du lieu sur Santa's House Party (21/12) (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "chillino.5",
+   "empreinte": "78c8084303198d07",
+   "raison": "Bouteille tenue dans un gant doré : alcool au premier plan (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "playachica_official",
+   "empreinte": "40039786cff46c2e",
+   "raison": "Gobelet à paille au premier plan : boisson mise en avant (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "stockfishnice",
+   "empreinte": "1f3f9aaaa703171e",
+   "raison": "Visuel « 02.10 PROGRAMME NONO LA GRINTA » : affiche d'une ancienne date, pas une photo du lieu (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "zenithdetoulon",
+   "empreinte": "00bae800fcd49800",
+   "raison": "Visuel publicitaire « Sous le sapin, offrez des souvenirs inoubliables » (carte cadeau) : pas une photo de la salle (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "mamashelternice",
+   "empreinte": "0989a9a9b9b1b278",
+   "raison": "Portrait posé avec gâteau et boisson à la main dans une salle de bain : pas une photo du lieu de la soirée, boisson tenue (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "mamashelternice",
+   "empreinte": "684d4b498f476d8a",
+   "raison": "Visuel « Mama Claus, agenda de fin d'année » : affiche, pas une photo du lieu (panel tour 26)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "mamashelternice",
+   "empreinte": "4a5a72716973e30f",
+   "raison": "Femme en nuisette sur un lit de l'hôtel : photo suggestive, pas une photo du lieu de la soirée (panel tour 26)",
+   "le": "2026-12-09"
   }
  ],
  "validees": [
@@ -107,6 +167,138 @@
    "compte": "magnoliacafenice",
    "empreinte": "b1833d4cec3987ef",
    "raison": "Plat de pâtes du Magnolia Café (publication de son compte Instagram), vérifié à l'œil le 09/12/2026 : vraie photo du lieu pour /restaurants/ (panel tour 21)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "alban_dwz",
+   "empreinte": "0005e72c9f9d1595",
+   "raison": "DJ aux platines, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "alban_dwz",
+   "empreinte": "04081c0e0e32b911",
+   "raison": "Artiste assis sous lumière bleue, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "chillino.5",
+   "empreinte": "4140c0828161e7fd",
+   "raison": "Cuisinier au barbecue, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "djcutkiller",
+   "empreinte": "812516062727160b",
+   "raison": "Artistes en soirée, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "garecroisette",
+   "empreinte": "060f171317061433",
+   "raison": "Artiste sur scène devant le public, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "highclubnice",
+   "empreinte": "db93bb53c3cfad39",
+   "raison": "Deux filles sur la piste, sans verre ni texte : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "honeyclubjuanlespins",
+   "empreinte": "3e3e3fabab8e4a0a",
+   "raison": "Deux filles dans le club, sans verre ni texte : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "honeyclubjuanlespins",
+   "empreinte": "4493a30401030353",
+   "raison": "Deux filles qui dansent (cierge magique), sans verre ni texte : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "jimbaran.plage",
+   "empreinte": "949c282da4acdc5e",
+   "raison": "Percussionniste et public sur la plage, sans alcool au premier plan : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "jimmyzmc",
+   "empreinte": "91dddd965cc82829",
+   "raison": "Couloir du club, clients qui entrent, sans alcool au premier plan : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "jimmyzmc",
+   "empreinte": "0001024d763aa131",
+   "raison": "Enseigne lumineuse « Jimmy'z Monte-Carlo » : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "jimmyzmc",
+   "empreinte": "e81a1a1eaba3d078",
+   "raison": "DJ en cabine, sans texte daté ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "montecarlosbm",
+   "empreinte": "ff2e0e5e7ab83b9e",
+   "raison": "Place du Casino de Monte-Carlo au coucher du soleil : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "osullivans_mandelieu",
+   "empreinte": "2446a540c18080f0",
+   "raison": "Deux femmes qui dansent, sans verre ni texte : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "sasscafe",
+   "empreinte": "30239d1717373288",
+   "raison": "Clients au Sass Café, sans alcool au premier plan : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "skyfallinkingdom",
+   "empreinte": "97b2b8f061654d1c",
+   "raison": "Couple devant le décor du lieu, sans verre ni texte : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "skyfallinkingdom",
+   "empreinte": "045cf0f0d297c776",
+   "raison": "Clients sur les banquettes, sans alcool au premier plan : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "stockfishnice",
+   "empreinte": "0008061b070e0697",
+   "raison": "Chanteur sur scène, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "theatredenis",
+   "empreinte": "62e8cdcccc55ccec",
+   "raison": "Concert dans la salle (vitrail, violoniste), sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "twigamontecarlo",
+   "empreinte": "00022237b172b1f1",
+   "raison": "Rappeurs au micro en noir et blanc, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "twigamontecarlo",
+   "empreinte": "080e0f0dae9a9bb1",
+   "raison": "Chanteur sur scène, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "twigamontecarlo",
+   "empreinte": "b8704c34cdc9c969",
+   "raison": "DJ aux platines, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
    "le": "2026-12-09"
   }
  ]

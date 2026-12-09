@@ -3,7 +3,7 @@
 // Nico Pac, fiches hors zone indexées, libellés trop petits, page Brodinski d'une phrase.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { pourTests as P, ordreLots, traductionValable, unSeulNomDeLieu, styleAffiche, HORS_INDEX, faitsArtiste } from '../src/site.mjs';
 import { PARTENAIRE, BDE, FAQ, STYLES, PAGES_STYLES } from '../src/site-contenus.mjs';
@@ -78,7 +78,12 @@ test('panel9 : sur une page de style, la vignette affiche le style de la page (B
 });
 
 test('panel9 : aucune photo de boisson pour illustrer Nico Pac (Mama Shelter)', () => {
-  for (const n of ['', '2', '3']) assert.ok(photoLieuRefusee(`site/lieux/mamashelternice-couv${n}.jpg`), `couv${n}`);
+  // Adapté au panel tour 26 : le robot retélécharge les photos du Mama Shelter sous d'autres noms ; le test vise le CONTENU.
+  // 1. Le cocktail en gros plan (et les autres refus du compte) restent dans la liste, par empreinte d'image.
+  const liste = JSON.parse(readFileSync(new URL('../contenus/photos-lieux-refusees.json', import.meta.url), 'utf8')).refusees;
+  assert.ok(liste.some((r) => r.compte === 'mamashelternice' && /cocktail|boisson/i.test(r.raison) && /^[0-9a-f]{16}$/.test(r.empreinte)));
+  // 2. Chaque photo du compte présente aujourd'hui est refusée (boisson, affiche, photo suggestive), quel que soit son nom.
+  for (const n of ['', '2', '3']) { const f = `site/lieux/mamashelternice-couv${n}.jpg`; if (existsSync(new URL(`../${f}`, import.meta.url))) assert.ok(photoLieuRefusee(f), `couv${n}`); }
 });
 
 test('panel9 : fiches hors zone (Lille, Rennes, Nantes) en noindex et hors du plan du site ; la Côte reste indexée', () => {

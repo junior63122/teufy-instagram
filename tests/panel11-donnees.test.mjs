@@ -1,7 +1,7 @@
 // Panel tour 11 (09/12/2026), lot « données » : une correction = un test qui l'aurait détectée. Tout marche sans IA.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { soireeAllevents } from '../src/sources.mjs';
 import * as mots from '../src/recherche.mjs';
 import { horsSoiree, pasUneSoireeTeufy, sourceMorte, filtrerAgenda, dateLueCompatible, dansPeriodeLue, afficheNouvelAn, datesLuesCompatibles } from '../src/filtre-agenda.mjs';
@@ -99,14 +99,16 @@ test('panel11 4 : « l\'affiche montre une autre date » : date à l\'envers, an
 });
 
 test('panel11 5 : une photo de lieu ne sert qu\'à une soirée (High Club : photos refusées écartées, la seule photo libre une fois)', () => {
-  // Les deux photos refusées du High Club (visuel de jeu vidéo, danseuses) sont bien reconnues dans le dépôt.
-  assert.ok(photoLieuRefusee('site/lieux/highclubnice-couv.jpg'));
-  assert.ok(photoLieuRefusee('site/lieux/highclubnice-couv3.jpg'));
-  assert.equal(photoLieuRefusee('site/lieux/highclubnice-couv2.jpg'), '');
-  const s = ['2026-12-10', '2026-12-11', '2026-12-17'].map((j, i) => ({ id: `h${i}`, debut: `${j}T21:00:00.000Z`, photoLieu: 'site/lieux/highclubnice-couv.jpg' }));
-  const autres = () => ['site/lieux/highclubnice-couv.jpg', 'site/lieux/highclubnice-couv2.jpg', 'site/lieux/highclubnice-couv3.jpg'];
-  unePhotoParSoiree(s, { autres });
-  assert.deepEqual(s.map((x) => x.photoLieu || ''), ['site/lieux/highclubnice-couv2.jpg', '', '']);
+  // Adapté au panel tour 26 : le robot retélécharge les photos du High Club sous d'autres noms (couv, couv2, couv3 changent de contenu) ;
+  // on ne fige plus quel FICHIER est refusé. Même intention, en deux parties :
+  // 1. Les photos refusées du High Club (danseuses, visuel de jeu vidéo, verres de vin) sont dans la liste par leur empreinte d'image.
+  const liste = JSON.parse(readFileSync(new URL('../contenus/photos-lieux-refusees.json', import.meta.url), 'utf8')).refusees.filter((r) => r.compte === 'highclubnice');
+  assert.ok(liste.length >= 3 && liste.every((r) => /^[0-9a-f]{16}$/.test(r.empreinte)));
+  for (const n of ['', '2', '3']) { const f = `site/lieux/highclubnice-couv${n}.jpg`; if (existsSync(new URL(`../${f}`, import.meta.url)) && photoLieuRefusee(f)) assert.ok(liste.some((r) => photoLieuRefusee(f, { liste: [r] })), f); }
+  // 2. Cas fixe de la règle « une photo de lieu = une soirée » : photo refusée écartée, chaque photo libre une seule fois, la plus proche d'abord.
+  const s = ['2026-12-10', '2026-12-11', '2026-12-17'].map((j, i) => ({ id: `h${i}`, debut: `${j}T21:00:00.000Z`, photoLieu: 'lieu-a.jpg' }));
+  unePhotoParSoiree(s, { autres: () => ['lieu-a.jpg', 'lieu-b.jpg', 'lieu-c.jpg'], refusee: (f) => f === 'lieu-a.jpg' });
+  assert.deepEqual(s.map((x) => x.photoLieu || ''), ['lieu-b.jpg', 'lieu-c.jpg', '']);
 });
 
 test('panel11 6 : affiche d\'une publication Instagram exacte cherchée aussi par le lien vérifié et les doublons fusionnés', () => {

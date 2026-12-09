@@ -1,12 +1,14 @@
 // Panel simulé, tour 16 (09/12/2026), lot données : cas réels relevés par le panel. Aucun appel réseau, aucune IA.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import { organisateursDuTexte, organisateurDeLaSoiree, creditOrganisateur, casseNom } from '../src/organisateur-texte.mjs';
 import { organisateurDeLaDescription } from '../src/api-billetteries.mjs';
 import { sourceOfficielle } from '../src/qualite-soirees.mjs';
 import { datesEvenementActu, actuPassee, rangerActus, filtrerActus } from '../src/filtre-agenda.mjs';
-import { photoLieuRefusee } from '../src/photos-lieux.mjs';
+import { photoLieuRefusee, empreintePhoto } from '../src/photos-lieux.mjs';
 import { pourTests, imagePartage, debutLd, lienSansAgregateur, estPlateforme, lienBilletDe, imageDeSaPublication, marquerProgrammes } from '../src/site.mjs';
 
 const lire = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
@@ -31,9 +33,24 @@ test("programme du mois de L'Antre : jamais l'image donnée à Google (JSON-LD) 
   assert.equal(imagePartage(vraie), vraie.affiche);
 });
 
-test("RFM Party 80 : la photo du Zénith avec un autre artiste sur scène est refusée", () => {
-  assert.ok(photoLieuRefusee('site/lieux/zenithdetoulon-couv.jpg'));
-  assert.ok(photoLieuRefusee('site/lieux/zenithdetoulon-couv2.jpg'));
+// Adapté au panel tour 26 : le robot retélécharge les photos du Zénith sous d'autres noms (couv, couv2, couv3 changent de contenu) ;
+// le test ne vise plus un nom de fichier mais le CONTENU : les deux photos d'autres artistes sur scène restent refusées par leur
+// empreinte, quel que soit le nom du fichier, et aucune photo du Zénith présente dans le dépôt n'est utilisable sans refus relu.
+test("RFM Party 80 : la photo du Zénith avec un autre artiste sur scène est refusée (par son empreinte, quel que soit son nom)", () => {
+  const liste = JSON.parse(readFileSync(new URL('../contenus/photos-lieux-refusees.json', import.meta.url), 'utf8')).refusees;
+  const zen = liste.filter((r) => r.compte === 'zenithdetoulon' && /artiste/i.test(r.raison || ''));
+  assert.ok(zen.length >= 2 && zen.every((r) => /^[0-9a-f]{16}$/.test(r.empreinte)), 'les deux photos d\'autres artistes sont dans la liste, par empreinte');
+  // Même image sous un autre nom : refusée (copie d'une photo du dépôt, liste réduite à son empreinte).
+  const src = ['', '2', '3'].map((n) => `site/lieux/zenithdetoulon-couv${n}.jpg`).find((f) => existsSync(new URL(`../${f}`, import.meta.url)));
+  if (src) {
+    const dir = mkdtempSync(path.join(tmpdir(), 'zen-')), copie = path.join(dir, 'autre-nom.jpg');
+    copyFileSync(new URL(`../${src}`, import.meta.url), copie);
+    const e = empreintePhoto(copie);
+    assert.ok(photoLieuRefusee(copie, { liste: [{ empreinte: e, raison: 'autre artiste' }] }), 'reconnue par le contenu, pas par le nom');
+    rmSync(dir, { recursive: true, force: true });
+  }
+  // Toutes les photos du Zénith présentes aujourd'hui sont refusées (aucune n'est une vraie photo de la salle pour RFM Party 80).
+  for (const n of ['', '2', '3']) { const f = `site/lieux/zenithdetoulon-couv${n}.jpg`; if (existsSync(new URL(`../${f}`, import.meta.url))) assert.ok(photoLieuRefusee(f), f); }
 });
 
 test("RFM Party 80 : « Source : Provence-Alpes-Côte d'Azur Tourisme » mène à la page de l'office, jamais à Ticketmaster", () => {
