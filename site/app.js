@@ -282,6 +282,9 @@ const RACCOURCIS_BASE = [
   ['\\bnoel\\b|christmas|xmas|natale|navidad', ['Les soirées de Noël', 'Christmas parties', 'Serate di Natale', 'Fiestas de Navidad', '圣诞派对', 'حفلات عيد الميلاد'], 'noel/'],
   // Panel tour 4 (08/12/2026) : « bar ouvert » répondait « Aucune soirée » sans montrer les lieux ouverts ce soir.
   ['(bar|boite|club|lieu|pub)s? ouverts?|ouverts? (ce soir|maintenant|tard)|ouverts?|(bar|club)s? open|open (now|tonight)|still open|aperti?|abiertos?', ['Clubs et bars ouverts ce soir', 'Clubs and bars open tonight', 'Club e bar aperti stasera', 'Clubs y bares abiertos esta noche', '今晚营业的夜店和酒吧', 'النوادي والحانات المفتوحة الليلة'], 'ce-soir/#lieux-ouverts'],
+  // Panel tour 19 (curieux : « wheelchair » finissait sur « No party for … yet ») : l'accessibilité a sa page (ce que Teufy sait et ne
+  // sait pas encore des accès, honnêtement).
+  ['wheelchair|fauteuil( roulant)?|accessib[a-z]*|accesib[a-z]*|handicap[a-z]*|disabled|disabilit[a-z]*|\\bpmr\\b|sedia a rotelle|carrozzina|silla de ruedas|discapacidad|轮椅|无障碍|كرسي متحرك', ['Accessibilité : accès des lieux et du site', 'Accessibility: venue access and this site', 'Accessibilità: accesso ai locali e al sito', 'Accesibilidad: acceso a los locales y al sitio', '无障碍：场所与网站', 'إمكانية الوصول: الأماكن والموقع'], 'accessibilite/'],
   ['club|boite|bar|rooftop|discotheque|discoteca|discoth|nightclub', ['Tous les clubs et bars', 'All clubs and bars', 'Tutti i club e i bar', 'Todos los clubes y bares', '所有夜店和酒吧', 'كل النوادي والحانات'], 'clubs-bars/'],
 ];
 // Panel tour 16 (curieux : « discoteca Monaco » proposait « Tutti i club e i bar », sans Monaco) : un mot de boîte / club / bar
@@ -332,6 +335,8 @@ const TEXTES_SUGG = {
   vide: ["Rien de trouvé tout de suite : appuie sur Entrée pour chercher dans l'agenda.", 'Nothing yet: press Enter to search the agenda.', "Nessun risultato per ora: premi Invio per cercare nell'agenda.", 'Nada por ahora: pulsa Intro para buscar en la agenda.', '暂无结果：按回车键在活动日历中搜索。', 'لا نتائج الآن: اضغط Enter للبحث في الأجندة.'],
   // Marché de Noël : la page de Noël ne parle que des soirées ; on le dit au lieu de laisser croire qu'on recense les marchés.
   marche: ['Teufy recense les soirées, pas les marchés de Noël.', 'Teufy lists parties, not Christmas markets.', 'Teufy elenca le serate, non i mercatini di Natale.', 'Teufy recoge fiestas, no mercadillos de Navidad.', 'Teufy 只收录派对，不收录圣诞市集。', 'يعرض Teufy الحفلات، لا أسواق عيد الميلاد.'],
+  // Panel tour 19 (curieux : « museum » sans réponse) : Teufy ne recense pas les musées ni les expositions ; on le dit.
+  culture: ['Teufy recense les soirées et les sorties de nuit, pas les musées ni les expositions.', 'Teufy lists parties and nights out, not museums or exhibitions.', 'Teufy elenca le serate e le uscite notturne, non i musei né le mostre.', 'Teufy recoge fiestas y salidas nocturnas, no museos ni exposiciones.', 'Teufy 只收录派对和夜生活，不收录博物馆或展览。', 'يعرض Teufy الحفلات والسهرات، لا المتاحف ولا المعارض.'],
   // « gay », « LGBT » : seulement les lieux que leurs sources décrivent ainsi (index) ; sinon on le dit.
   lgbt: ["Aucun lieu LGBTQ+ identifié pour l'instant ici : Teufy ne l'indique que quand la source du lieu le dit.", 'No LGBTQ+ venue identified here for now: Teufy only shows it when the venue’s own source says so.', 'Nessun locale LGBTQ+ individuato qui per ora: Teufy lo indica solo quando la fonte del locale lo dice.', 'Ningún local LGBTQ+ identificado aquí por ahora: Teufy solo lo indica cuando la fuente del local lo dice.', '暂未在此找到 LGBTQ+ 场所：只有场所自己的来源注明时，Teufy 才会标出。', 'لم يُحدَّد هنا أي مكان LGBTQ+ حتى الآن: لا يذكر Teufy ذلك إلا عندما يقوله مصدر المكان نفسه.'],
 };
@@ -350,6 +355,7 @@ function descIndex(d, L) {
 const nomIndex = (n, L) => { const m = String(n || '').match(/^Soirées à (.+)$/); return m && L !== 'fr' ? texteSugg('soireesA', L).replace('{v}', m[1]) : n; };
 const RE_MARCHE_NOEL = /(marche|market|mercatin|mercado).*(noel|christmas|xmas|natale|navidad)|(noel|christmas|xmas|natale|navidad).*(marche|market|mercatin|mercado)/;
 const RE_LGBT = /\b(gay|lgbt\w*|queer|lesbi\w*)\b/;
+const RE_CULTURE = /\b(muse\w*|museo|musei|expos?|expositions?|exhibitions?|esposizion\w*|exposicion\w*|galerie|gallery|galleria|monuments?|monumento)\b|博物馆|متحف/;
 // Panel tour 13 (curieux : « gay bar » répondait « aucun lieu signalé LGBTQ+ » alors que 5 lieux le sont par leurs sources) :
 // avec un mot LGBTQ+, les mots généraux (bar, club, boîte, soirée…) ne filtrent plus ; ils servent seulement à classer.
 // Le mot LGBTQ+ lui-même doit être un mot entier du texte (jamais « Agay » ni une faute rapprochée) : l'étiquette vient
@@ -1320,7 +1326,7 @@ function cibleAppui(cible) {
       pl.hidden = false;
     } else if (pl) pl.hidden = true;
     const aucune = document.getElementById('aucune');
-    if (aucune) { aucune.hidden = visibles > 0 || !cartes.length; aucune.textContent = etat.q && !visibles ? (T.aucunRes || '').replace('{q}', etat.qBrut) : aucune.dataset.texte || aucune.textContent; }
+    if (aucune) { aucune.hidden = visibles > 0 || !cartes.length; aucune.textContent = etat.q && !visibles ? `${(T.aucunRes || '').replace('{q}', etat.qBrut)}${RE_CULTURE.test(etat.q) ? ` ${texteSugg('culture', langueCourte())}` : ''}` : aucune.dataset.texte || aucune.textContent; } // panel tour 19 : « museum »
     autresResultats(etat.qBrut || '', visibles);
     // 09/12/2026 (panel tour 8 : « No party for “xyzzy” yet. » puis rien) : sans aucun résultat, des pistes : Ce soir, toutes les
     // soirées (recherche effacée) et les styles les plus suivis.
@@ -1572,7 +1578,7 @@ function cibleAppui(cible) {
     const soirees = (soireesVues.length ? soireesVues : soireesToutes).slice(0, 3); // ce qui se lit sur la carte d'abord (« jazz »)
     for (const c of soirees) { const a = c.querySelector('h3 a'); if (a) lignes.push({ n: a.textContent, d: [c.querySelector('.quand-long')?.textContent, c.querySelector('.ville-tag')?.textContent || c.dataset.commune].filter(Boolean).join(' · ') || texteSugg('soiree', L), u: a.getAttribute('href') }); }
     // Panel tour 3 : « christmas market » et « gay » / « LGBT » sans réponse : une phrase honnête plutôt que « rien ».
-    const info = RE_MARCHE_NOEL.test(q) ? texteSugg('marche', L) : RE_LGBT.test(q) && !lieux.length && !soirees.length ? texteSugg('lgbt', L) : '';
+    const info = RE_MARCHE_NOEL.test(q) ? texteSugg('marche', L) : RE_CULTURE.test(q) && !lieux.length && !soirees.length ? texteSugg('culture', L) : RE_LGBT.test(q) && !lieux.length && !soirees.length ? texteSugg('lgbt', L) : '';
     if (!panneau) { panneau = document.createElement('div'); panneau.className = 'sugg'; panneau.setAttribute('role', 'listbox'); panneau.id = `sugg-${champ.id || 'q'}`; boite.append(panneau); champ.setAttribute('aria-controls', panneau.id); }
     panneau.innerHTML = (info ? `<p class="sugg-vide">${echapper(info)}</p>` : '') + (lignes.slice(0, 8).map((l) => `<div class="sugg-ligne${l.raccourci ? ' sugg-raccourci' : ''}" role="option"><a href="${echapper(l.u)}"><b>${echapper(l.n)}</b><small>${echapper(l.d)}</small></a>${l.apres ? `<a class="sugg-apres" href="${echapper(l.apres)}">${echapper(texteSugg('apres', L))}</a>` : ''}</div>`).join('')
       || (info ? '' : `<p class="sugg-vide">${echapper(texteSugg('vide', L))}</p>`));

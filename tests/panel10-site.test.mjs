@@ -140,7 +140,7 @@ test('panel10 10 : halos immobiles après un passage, barre non fixe en très pe
   assert.match(css, /\.orga-carte \.orga-txt em,\.orga-carte \.orga-txt b\{white-space:nowrap/);
   assert.match(css, /\.orga-carte\{flex-wrap:wrap\}/);
   // /ce-soir/ : liste compacte sur téléphone (vignette 104 px), image demandée à 120 px de large, 240 px faite au build.
-  assert.match(site, /<div class="grille ce-soir-liste compacte">\$\{soir\.map\(\(s, i\) => carte\(s, \{ t, base, lang, prioritaire: i === 0, compacte: true \}\)\)/);
+  assert.match(site, /<div class="grille ce-soir-liste compacte">\$\{visuelEnTeteParJour\(soir\)\.map\(\(s, i\) => carte\(s, \{ t, base, lang, prioritaire: i === 0, compacte: true \}\)\)/);
   assert.match(site, /carte\(s, \{ t, base, lang, compacte: true \}\)\)\.join\(''\)\}<\/div>/);
   assert.match(app, /className: 'grille pcs-suite-liste compacte'/);
   assert.match(css, /\.compacte \.carte\{display:grid;grid-template-columns:104px minmax\(0,1fr\)/);
