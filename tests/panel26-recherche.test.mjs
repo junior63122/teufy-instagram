@@ -33,7 +33,7 @@ test('panel26 1 : « Resto du soir », « Manger tard », « Restaurant » tradu
   for (const mots of [['restaurant'], ['sushi', 'restaurant', 'antibes'], ['resto', 'soir'], ['bar'], ['club']])
     assert.equal(A.motTrouveCache(mots, 'menthe et balico resto du soir antibes', menthe.q), '', mots.join(' '));
   // Un vrai mot caché reste montré (il explique le résultat), l'étiquette LGBTQ+ aussi.
-  assert.equal(A.motTrouveCache(['groove'], 'x club nice', 'x nice funk groove'), '« groove »');
+  assert.equal(A.motTrouveCache(['groove'], 'x club nice', 'x nice funk groove'), 'groove'); // panel tour 27 : sans guillemets
   assert.equal(A.motTrouveCache(['lgbt'], 'le swing bar nice', 'le swing nice gay lgbt lgbtq queer'), 'LGBTQ+');
 });
 
@@ -55,7 +55,7 @@ test('panel26 2 : « Pas de « X » annoncé » seulement si rien ne répond à 
   for (const q of ['dove mangiare dopo la discoteca a nizza', 'donde comer despues de la discoteca en niza', 'manger apres la boite nice', 'eat after the club nice', 'mangiare prima della serata'])
     assert.equal(A.texteSansMot(A.comprendreRecherche(q, CTX), 'mots', 'it'), '', q);
   // Câblage : couche (lieux affichés) et page (lieux de la phrase, recalculés quand l'index arrive).
-  assert.match(app, /sansMot = soirees\.length \? texteSansMot\(soirees\.c, soirees\.raison, L, lieux\) : ''/);
+  assert.match(app, /sansMot = soirees\.length(?: && !nommes\.length)? \? texteSansMot\(soirees\.c, soirees\.raison, L, lieux\) : ''/);
   assert.match(app, /texteSansMot\(compris\.c, compris\.raison, langueCourte\(\), enTete \? trouves : \[\]\)/);
 });
 
