@@ -93,8 +93,8 @@ test('recherche : « student party » / « soirée étudiante » trouvent les so
   const c = P.carte({ ...S, nom: 'Soirée BDE Skema', etudiant: true }, { t, base: '', lang: 'fr' });
   assert.match(c, /data-q="[^"]*teufyetudiant/);
   assert.doesNotMatch(P.carte({ ...S }, { t, base: '', lang: 'fr' }), /teufyetudiant/);
-  assert.match(app, /theme: \{ student: 'teufyetudiant'/);
-  assert.match(app, /else if \(f === 'theme' \|\| f === 'nouvelan'\)/); // panel tour 18 : thème Nouvel An
+  assert.match(app, /theme: synFam\('teufyetudiant:student\|/);
+  assert.match(app, /else if \(f === 'theme' \|\| f === 'nouvelan'/); // panel tour 18 : thème Nouvel An
   assert.equal(F.versLatin('尼斯'), 'nice');
   assert.equal(F.versLatin('餐厅'), 'restaurant');
   assert.equal(F.versLatin('مطعم'), 'restaurant');

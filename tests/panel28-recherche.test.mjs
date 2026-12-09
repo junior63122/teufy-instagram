@@ -62,7 +62,7 @@ test('panel28 1 : la liste complète après Entrée reprend la réponse de la co
   // Jamais « Aucune soirée pour … » ni la piste sous une réponse dédiée ; la tête est le premier bloc atteint par Entrée.
   assert.match(app, /for \(const id of \['aucune', 'rac-res', 'autres-res'\]\) \{ const e = document\.getElementById\(id\); if \(e\) e\.hidden = true; \}/);
   assert.match(app, /const vus = \['#reponse-res', /);
-  assert.match(app, /teteReponse\(\); \/\/ panel tour 28/);
+  assert.match(app, /\/\/ panel tour 28[^\n]*\n\s*teteReponse\(\);/);
   // « jimmyz dress code » : la fiche du Jimmy'z et la phrase « ce détail n'est pas sur Teufy ».
   const j = R.reponseRecherche('jimmyz dress code', 'en');
   assert.equal(j.infoDediee, R.DETAIL_LIEU.en); assert.deepEqual(j.lieux.map((x) => x.n), ['Jimmy’z Monte-Carlo']); assert.ok(R.teteActive(j));
@@ -95,7 +95,7 @@ test('panel28 2 : « is it safe to go out in Nice at night » : la page Bien sor
   assert.equal(R.etiquetteMots('it safe', ['brodinski nice techno']), '');
   assert.equal(R.etiquetteMots('pony pony run run', ['pony pony run run alastair lane nice']), 'pony pony run run');
   assert.equal(R.etiquetteMots('brodinski', []), 'brodinski');
-  assert.match(app, /etiquetteMots\(o\.q\.replace\(/);
+  assert.match(app, /const qM = o\.q\.replace\(/); assert.match(app, /etiquetteMots\(qM, /); // panel tour 31
 });
 
 test('panel28 3 : enfants : la phrase honnête et Activités, aucune soirée de club dessous', () => {

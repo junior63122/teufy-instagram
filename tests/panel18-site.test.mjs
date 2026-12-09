@@ -125,9 +125,9 @@ test('panel18 7 : recherche « nouvel an Monaco » : toutes les soirées du rév
   assert.match(P.carte(S({ nom: 'Étoile Dinner Show', jour: '2026-12-31', debut: '2026-12-31T21:00:00.000Z' }), { t, base: '', lang: 'fr' }), /data-q="[^"]*teufynouvelan/);
   assert.doesNotMatch(P.carte(S(), { t, base: '', lang: 'fr' }), /teufynouvelan/);
   assert.ok(P.SELECTIONS.find((x) => x.slug === 'nouvel-an').garde === undefined || /soireeNouvelAn/.test(String(P.SELECTIONS.find((x) => x.slug === 'nouvel-an').garde)), 'même règle que la page');
-  assert.match(app, /nouvelan: \{ 'nouvel an': 'teufynouvelan'/);
-  assert.match(app, /reveillon: 'teufynouvelan'/); assert.match(app, /nye: 'teufynouvelan'/);
-  assert.match(app, /else if \(f === 'theme' \|\| f === 'nouvelan'\)/);
+  assert.match(app, /nouvelan: synFam\("teufynouvelan:nouvel an\|/); // panel tour 31 : familles compactes
+  assert.match(app, /teufynouvelan:[^;)]*\|reveillon\|/); assert.match(app, /teufynouvelan:[^;)]*\|nye\|/);
+  assert.match(app, /else if \(f === 'theme' \|\| f === 'nouvelan'/);
   // Accord.
   assert.equal(A.accordResultats('{n} résultats pour « x »'.replace('{n}', 1), 1), '1 résultat pour « x »');
   assert.equal(A.accordResultats('2 résultats pour « x »', 2), '2 résultats pour « x »');

@@ -115,7 +115,7 @@ test('/ce-soir/ avec une ville sans boîte ni bar : chiffres de la ville, jamais
   assert.match(app, /function majVilleSansSoiree\(v, nomV\)/);
   assert.match(app, /majVilleSansSoiree\(v, nomV\);/, 'appelée à chaque changement de ville');
   assert.match(app, /htmlPasCeSoir\(L, \{ \.\.\.p\.__args, ouverts \}, echap\)/, 'encadré recalculé avec les lieux de la ville');
-  assert.match(app, /c\.hidden = !l\.length; \} \/\/ contrôle terrain 09\/12 : jamais « 0 ouvert sur 0 »/);
+  assert.match(app, /\/\/ contrôle terrain 09\/12 : jamais « 0 ouvert sur 0 »[^\n]*\n[^\n]*c\.hidden = !l\.length; \}/);
   assert.match(lireF('site/style.css'), /#lieux-ouverts\.sans-lieu-ville\{display:none\}/);
 });
 

@@ -159,9 +159,9 @@ test('panel25 6 : « jdt » = « je dis techno » ; « dernier bus nice » même
   const c = A.comprendreRecherche('dernier bus nice', CTX);
   assert.deepEqual(c.mots, []); assert.ok(c.acces.has('bus')); assert.ok(c.ville.has('nice'));
   for (const q of ['dernier bus nice', 'last bus nice', 'night bus', 'ultimo autobus nizza']) {
-    const h = A.pistesHonnetes(q, 'fr'); assert.ok(h && /horaires des bus/.test(h.info), q); assert.equal(h.pages[0][0], 'bien-sortir/');
+    const h = A.pistesHonnetes(q, 'fr'); assert.ok(h && /horaires des transports/.test(h.info), q); assert.equal(h.pages[0][0], 'bien-sortir/');
   }
-  assert.match(A.pistesHonnetes('last bus nice', 'en').info, /^Teufy does not have bus timetables/);
+  assert.match(A.pistesHonnetes('last bus nice', 'en').info, /^Teufy has no transport timetables/);
   // Couche et page : la même lecture et les mêmes étapes (comprendreRecherche + etapesRecherche) donnent les mêmes soirées.
   const items = [S('a', '2026-12-10'), S('b', '2026-12-11', { v: 'Cannes', f: 'cannes' }), S('dernier', '2026-12-27', { w: 'mansory muzik dernier nice' })];
   assert.deepEqual(ids(A.chercherSoireesRech(items, 'dernier bus nice', CTX).liste), ['a', 'dernier']);
