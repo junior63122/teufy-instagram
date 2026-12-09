@@ -21,7 +21,7 @@ test('panel12 1 : /actus/ passe par les filtres de l\'agenda (ballet, alcool, st
     actu('New Year Party 2027 au Bulldog Pompei Pub : soirée exceptionnelle du 31 décembre', 'Soirée du 31 décembre au Bulldog.', ['DJ toute la nuit.', 'Ouverture à 22h.'], { source: 'https://www.instagram.com/p/DgfrwN_oLsy/' }),
     actu('Magnolia Café prépare son réveillon du Nouvel An à Nice', 'Le Magnolia Café annonce son réveillon avec DJ.', ['Dîner puis DJ set jusqu\'à 2h.', 'Cette soirée cible les 17‑30 ans, avec un nombre de places limitées qui incite à réserver rapidement.']),
     // Deux actus pratiques dont la source est l'accueil du même site : jamais prises pour un doublon.
-    actu('Aucun train entre Nice, Monaco et l\'Italie pendant 48 heures', 'Travaux SNCF.', ['Bus de substitution.'], { type: 'actu', source: 'https://www.monacoinfo.com' }),
+    actu('Aucun train entre Nice, Monaco et l\'Italie pendant 48 heures', 'Travaux SNCF.', ['Bus de substitution, aucun train de nuit.'], { type: 'actu', source: 'https://www.monacoinfo.com' }),
     actu('Monaco annonce la création du Festival RESONANCE', 'Un nouveau festival électro.', ['Première édition en 2027.'], { source: 'https://www.monacoinfo.com' }),
   ];
   const r = filtrerActus(l);
@@ -96,7 +96,8 @@ test('panel12 2 bis : netteté 480 px pour les cartes ; vrais refus « ne corres
 test('panel12 3 : la vraie photo du Dix-Huit (enseigne en capitales) est validée à l\'œil, pas prise pour une affiche', () => {
   const f = 'site/lieux/ledixhuit_nice-couv.jpg';
   if (!empreintePhoto(f)) return; // ffmpeg ou fichier absent : rien à vérifier ici
-  assert.match(photoLieuValidee(f), /Dix-Huit/);
+  // Panel tour 13 : photo d'équipe posée, plus validée (elle ne montre pas la salle) ; une liste vide ne valide rien.
+  assert.equal(photoLieuValidee(f), '');
   assert.equal(photoLieuValidee('site/lieux/ledixhuit_nice-couv.jpg', { liste: [] }), '');
 });
 

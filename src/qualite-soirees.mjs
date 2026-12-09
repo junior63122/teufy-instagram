@@ -320,23 +320,33 @@ function lecturesAffiches() {
 const h12 = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
 const normNom = (s) => ` ${sansAccent(s).replace(/[^a-z0-9]+/g, ' ').trim()} `;
 const ARTISTE_VIDE = /^(?:dj|mc|b2b|live|after|before|party|techno|house|soiree|guest|guests|line up|lineup|special guest|tba|l antre(?: techno)?|antre(?: techno)?)$/;
-/** La lecture `lu` d'une affiche de programme nomme cette soirée (un artiste du programme dans son nom ou ses artistes) à sa date. */
+/** La lecture `lu` d'une affiche de programme nomme cette soirée (un artiste du programme dans son nom ou ses artistes) à sa date.
+ *  Panel tour 13 : une lecture humaine (contenus/programmes-lus.json) donne les artistes de chaque date (`lu.programme`) ; la
+ *  soirée doit alors être nommée à SA date (Mansory Muzik le 27/12), plus seulement quelque part dans le mois. */
 export function programmeNommeLaSoiree(e, lu) {
-  if (!lu || !Array.isArray(lu.dates) || !Array.isArray(lu.artistes)) return false;
+  if (!lu) return false;
   const jours = new Set([nuit(e), String(e.start || '').slice(0, 10), (() => { const t = Date.parse(e.start); return t ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)) : ''; })()].filter(Boolean));
-  if (!lu.dates.some((d) => jours.has(d))) return false;
   const nom = normNom(`${e.name || ''} ${(e.artistes || []).join(' ')}`), lieu = normNom(`${e.venue || ''}`).trim();
-  return lu.artistes.some((a) => {
+  const nomme = (artistes) => artistes.some((a) => {
     const x = normNom(a).trim().replace(/^(?:dj|mc)\s+/, '');
     return x.length >= 4 && !ARTISTE_VIDE.test(x) && x !== lieu && nom.includes(` ${x} `);
   });
+  if (Array.isArray(lu.programme) && lu.programme.length) return lu.programme.some((p) => jours.has(p.date) && nomme(p.artistes || []));
+  if (!Array.isArray(lu.dates) || !Array.isArray(lu.artistes)) return false;
+  if (!lu.dates.some((d) => jours.has(d))) return false;
+  return nomme(lu.artistes);
+}
+// Programmes relus à la main (lecture complète, sans IA) : contenus/programmes-lus.json, par nom de fichier d'image.
+let PROGRAMMES_LUS;
+export function programmesLus() {
+  return (PROGRAMMES_LUS ??= (() => { try { return JSON.parse(readFileSync(fileURLToPath(new URL('../contenus/programmes-lus.json', import.meta.url)), 'utf8')); } catch { return {}; } })());
 }
 /** Lecture d'affiche en cache pour cette soirée (même clé que le site : image + nom) ; null si l'affiche n'a jamais été lue. */
 export function lectureAffiche(e, cache = lecturesAffiches()) {
   const c = cache[`v2|${h12(`${e.image}|${e.name}`)}`];
   return c?.lu || null;
 }
-export function affichesNonSpecifiques(events, { posts = postsLieux(), lecture = (e) => lectureAffiche(e) } = {}) {
+export function affichesNonSpecifiques(events, { posts = postsLieux(), lecture = (e) => lectureAffiche(e), relus = programmesLus() } = {}) {
   const nuits = new Map();
   for (const e of events) { const k = cleImage(e.image); if (k && /^https?:/.test(e.image)) nuits.set(k, (nuits.get(k) || new Set()).add(nuit(e))); }
   // Lectures réunies par image (une image lue sous plusieurs noms : la lecture est tronquée à 6 artistes).
@@ -347,7 +357,13 @@ export function affichesNonSpecifiques(events, { posts = postsLieux(), lecture =
     for (const d of lu.dates || []) x.dates.add(d); for (const a of lu.artistes || []) x.artistes.add(a);
     lus.set(k, x);
   }
-  const luDe = (k) => { const x = lus.get(k); return x ? { dates: [...x.dates], artistes: [...x.artistes] } : null; };
+  // Programme relu à la main : il remplace la lecture automatique (tronquée) de la même image.
+  for (const e of events) {
+    const k = cleImage(e.image), r = k && /^https?:/.test(e.image) ? relus[k] : null; if (!r?.programme) continue;
+    const x = lus.get(k) || { image: e.image, lieu: e, dates: new Set(), artistes: new Set() };
+    x.programme = r.programme; lus.set(k, x);
+  }
+  const luDe = (k) => { const x = lus.get(k); return x ? (x.programme ? { programme: x.programme } : { dates: [...x.dates], artistes: [...x.artistes] }) : null; };
   return events.map((e) => {
     const k = cleImage(e.image), image = k && /^https?:/.test(e.image);
     const raison = !image ? '' : (nuits.get(k)?.size || 0) >= 2 ? 'même image que d\'autres soirées à d\'autres dates' : posts.has(k) && legendeProgramme(posts.get(k)) ? 'post de programme du lieu' : '';
@@ -545,4 +561,16 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   for (const e of fusion) if (e._description_retiree) log(`  Contrôle : texte de « ${e.name} » retiré (${e._description_retiree}).`);
   log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion0.length} doublon(s) fusionné(s).`);
   return fusion;
+}
+
+// Panel tour 13 (09/12/2026) : soirées gratuites « Entrée libre » d'une ville (Fréjus années 80, Électro Party, Saint-Sylvestre
+// sur le port de Saint-Tropez) sans aucune source affichée. Source officielle (ville, mairie, office de tourisme, métropole) donnée
+// par la collecte : { nom, url } pour la fiche (« Source : Ville de Fréjus / Estérel Côte d'Azur ») ; url vide si seul l'accueil
+// du site est connu (jamais un lien inventé). null si la source n'est pas un organisme officiel.
+const SOURCE_OFFICIELLE = /\bville de\b|\bmairie\b|office de tourisme|\btourisme\b|m[ée]tropole|\bd[ée]partement\b|\br[ée]gion\b|est[ée]rel c[ôo]te d.azur|\bcommune\b|\bmunicipal/i;
+export function sourceOfficielle(e = {}) {
+  const nom = String(e.source_site || '').trim();
+  if (!nom || nom.length > 80 || !SOURCE_OFFICIELLE.test(nom)) return null;
+  const url = [e.url, e.lien_verifie].find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !/instagram\.com|facebook\.com/i.test(u)) || '';
+  return { nom, url };
 }

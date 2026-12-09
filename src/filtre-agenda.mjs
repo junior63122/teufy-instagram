@@ -260,7 +260,10 @@ const DATE_SEULE = new RegExp(`^(?:(?:lun|mar|mer|jeu|ven|sam|dim)\\w*\\.?\\s+|(
 const VILLES_TITRE = /^(?:nice|cannes|antibes|juan.les.pins|monaco|monte.carlo|menton|toulon|hy[eè]res|fr[ée]jus|saint.rapha[eë]l|saint.tropez|cagnes(?:.sur.mer)?|grasse|mougins|beaulieu(?:.sur.mer)?|villefranche(?:.sur.mer)?|mandelieu(?:.la.napoule)?|valbonne|sophia.antipolis|bandol|sanary|la seyne(?:.sur.mer)?|draguignan|aix(?:.en.provence)?|marseille|paris|lyon|nantes|lille|bordeaux|toulouse|montpellier|c[ôo]te d.azur|french riviera|riviera|var)$/i;
 /** Titre sans les morceaux bruts des billetteries (« | » et « @ ») : lieu, ville et date retirés, le reste gardé dans l'ordre. */
 export function titrePropre(e) {
-  const n = String(e?.name || '').replace(/\s+/g, ' ').trim();
+  // Panel tour 13 (« PONY PONY RUN RUN / ALASTAIR LANE en concert » resté en français dans toutes les langues) : « en concert » à
+  // la fin du titre est retiré, le nom de l'artiste suffit (le type de soirée est affiché à part).
+  const n0 = String(e?.name || '').replace(/\s+/g, ' ').trim(), sansConcert = n0.replace(/\s+en concert\s*$/i, '').trim();
+  const n = sansConcert.length >= 3 ? sansConcert : n0;
   if (!/[|@]/.test(n)) return n;
   const motsDe = (x) => sansAccent(x).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !/^(les|the|club|bar|des|chez)$/.test(w));
   const lieu = new Set(motsDe(`${e.venue || ''} ${e.city || ''}`));
@@ -428,8 +431,14 @@ export function stylesVerifies(e) {
   // son texte ne dit pas : « shatta » et « dancehall » ne sont gardés que si le texte les écrit (un sound system ne suffit pas).
   const shattaNonDit = (n) => /shatta|dancehall/.test(n) && !/shatta|dancehall|ragga|bouyon/.test(txt);
   const retirer = (tg) => { const n = sansAccent(tg); return (TECHNO_TAG.test(n) && !/tech ?house/.test(n) && (soundSystem || rock || !TECHNO_TXT.test(txt))) || ((soundSystem || rock) && (/house|disco/.test(n) && !houseTitre)) || ((soundSystem || rock) && electroHorsTitre(n)) || (SHATTA_TAG.test(n) && !SHATTA_TXT.test(txt)) || shattaNonDit(n); };
-  const retires = tags.filter(retirer);
-  let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer(t)), _tags_retires: retires } : e;
+  // Panel tour 13 (Gare Croisette « HIP HOP · POP » pour une semaine afterwork / karaoké / créateurs ; Saint-Tropez « Pop · Club »
+  // pour un feu d'artifice sur le port) : « hip-hop / rap » et « pop » seulement si le texte de la soirée les dit, et « club »
+  // jamais pour une fête en plein air (port, quai, place, plage publique, feu d'artifice) qui n'a pas lieu dans un club.
+  const pleinAir = /\bport\b|\bquais?\b|\bplace\b|esplanade|plein air|ciel ouvert|open ?air|feux? d.artifice|pyrotechni|\bplage publique/.test(sansAccent(`${e.name || ''} ${e.venue || ''} ${desc}`)) && !/\bclub\b/.test(sansAccent(`${e.name || ''} ${e.venue || ''}`));
+  const nonDit = (n) => (/hip.?hop|\brap\b/.test(n) && !/hip.?hop|\brap|urban|trap|drill|rnb|r&b/.test(txt)) || (/^\s*pop\s*$/.test(n) && !/pop|variet|hits?\b|tubes?|commercial|charts?|generaliste/.test(txt)) || (pleinAir && /\bclub\b/.test(n));
+  const retirer2 = (tg) => retirer(tg) || nonDit(sansAccent(tg));
+  const retires = tags.filter(retirer2);
+  let x = retires.length ? { ...e, tags: tags.filter((t) => !retirer2(t)), _tags_retires: retires } : e;
   if (soundSystem || rock) {
     const sans = (s) => phrases(s).filter((p) => !(rock ? /techno|tekno|house|\bdjs?\b|beats?\b/ : /techno|tekno/).test(sansAccent(p))).join(' ');
     const d = sans(x.description), a = sans(x.accroche);
@@ -444,7 +453,11 @@ export const LIEN_GENERIQUE = /shotgun\.live\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:ci
 // Page d'agenda, de programme ou de billetterie d'un lieu (toutes ses soirées), rubrique d'un agenda (jds « electro-335_B »).
 const PAGE_LISTE = /^https?:\/\/[^/]+\/(?:[a-z-]{2,20}\/)?(?:agenda|evenements|events|billetterie|programmation|programme|soirees|tickets)\/?(?:[?#].*)?$|jds\.fr\/.*\/agenda\/[a-z-]+-\d+_[a-z]\/?$|teufyparty\.com|shotgun\.fr\/[a-z0-9-]+\/?$/i;
 const ACCUEIL = /^https?:\/\/[^/]+\/?(?:(?:fr|en)\/?)?(?:[?#].*)?$/i;
-export const lienGenerique = (u) => !!u && (LIEN_GENERIQUE.test(u) || PAGE_LISTE.test(u) || ACCUEIL.test(u));
+// Panel tour 13 (Nouvel An des Frenchy : « https://recherche.weezevent.com/ ») : page de recherche ou de résultats d'une
+// billetterie ou d'un agenda (sous-domaine « recherche », « ?q= », « /search », « /recherche »), page « tous les concerts »
+// d'Infoconcert : jamais la billetterie d'une soirée.
+const PAGE_RECHERCHE = /^https?:\/\/(?:recherche|search|find)\.|[?&](?:q|query|search|recherche|keywords?|s)=|\/(?:search|recherche|rechercher|resultats?|results?)(?:[\/?#.]|$)|infoconcert\.com\/(?:salle|artiste|ville|festival|agenda|concerts?-(?:region|departement|ville))\b|weezevent\.com\/?(?:fr\/?|en\/?)?(?:[?#].*)?$/i;
+export const lienGenerique = (u) => !!u && (LIEN_GENERIQUE.test(u) || PAGE_LISTE.test(u) || ACCUEIL.test(u) || PAGE_RECHERCHE.test(u));
 
 let MORTS;
 /** Liens confirmés morts (404 / 410 relevés par le contrôle des liens ou le panel) : contenus/liens-morts.json. */
@@ -1032,12 +1045,87 @@ export function actuSurSoireeRetiree(a, r) {
 }
 // Seulement une adresse précise (publication, article) : jamais l'accueil d'un site (« https://www.monacoinfo.com »).
 const cleSource = (u) => { const x = String(u || '').replace(/[?#].*$/, '').replace(/\/$/, '').toLowerCase(); return /^https?:\/\/[^/]+\/./.test(x) ? x : ''; };
+// --- Actus (panel tour 13, 09/12/2026) -----------------------------------------------------------------------------------
+// Restaient : le même concert en deux actus (Christophe Maé, VITAA & Slimane, Santa à la Playa), des phrases de remplissage
+// (« ni sur les mesures sanitaires », « aucune information supplémentaire »), « Mandelié », « ce soir / ce samedi » figés dans
+// des actus de la semaine passée, et des sujets hors nuit ou hors zone (SNCF, Festival de Nîmes, Cinema for Space).
+// Phrases de remplissage : la phrase part, l'actu reste.
+const REMPLISSAGE_ACTU = /sanitaire|\b(?:n['’]ont|n['’]a|n['’]est|ne sont|n['’]ont) pas encore (?:été )?(?:annonc|communiqu|pr[ée]cis|d[ée]voil|d[ée]taill)|aucune? (?:autre )?(?:information|d[ée]tail|pr[ée]cision)s? (?:suppl[ée]mentaire|compl[ée]mentaire)?s? ?(?:n['’]a|n['’]est|n['’]ont|disponible|communiqu|annonc|pour le moment|[àa] ce jour)|restent? [àa] confirmer/i;
+export const sansRemplissage = (s) => phrases(s).filter((p) => !REMPLISSAGE_ACTU.test(p)).join(' ');
+// Noms de villes déformés par la rédaction automatique (« Mandelié ») : liste des communes de la zone ; une seule lettre
+// d'écart (accents à part) et les cinq premières lettres identiques, sinon on ne touche à rien (« Antibois » reste).
+const COMMUNES = ['Mandelieu', 'Mandelieu-la-Napoule', 'Fréjus', 'Saint-Raphaël', 'Antibes', 'Villefranche-sur-Mer', 'Beausoleil', 'Roquebrune-Cap-Martin', 'Menton', 'Cagnes-sur-Mer', 'Vallauris', 'Grasse', 'Hyères', 'Toulon', 'Sanary-sur-Mer', 'Bandol', 'Ramatuelle', 'Saint-Tropez', 'Sainte-Maxime', 'Cannes', 'Monaco', 'Monte-Carlo', 'Valbonne', 'Mougins', 'Théoule-sur-Mer', 'Juan-les-Pins', 'Golfe-Juan', 'Saint-Laurent-du-Var', 'Villeneuve-Loubet', 'Beaulieu-sur-Mer', 'Èze', 'Cap-d\'Ail', 'La Seyne-sur-Mer', 'Six-Fours-les-Plages', 'Le Cannet', 'Draguignan', 'Saint-Paul-de-Vence', 'Vence', 'Biot', 'Carros', 'Puget-Théniers'];
+const ecart1 = (a, b) => { if (Math.abs(a.length - b.length) > 1) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i); };
+const VILLES_CONNUES = { mandelie: 'Mandelieu', mandelieux: 'Mandelieu', frejuss: 'Fréjus', nikaia: null };
+export function corrigerVilles(s) {
+  return String(s || '').replace(/\p{Lu}[\p{L}]{4,}/gu, (w) => {
+    const x = sansAccent(w);
+    if (VILLES_CONNUES[x]) return VILLES_CONNUES[x];
+    if (COMMUNES.some((c) => sansAccent(c).split('-')[0] === x)) return w;
+    const c = COMMUNES.find((v) => { const y = sansAccent(v).split('-')[0]; return y.length >= 6 && y.slice(0, 5) === x.slice(0, 5) && y !== x && ecart1(x, y); });
+    return c ? c.split('-')[0] : w;
+  });
+}
+// Dates relatives (« ce soir », « ce samedi », « demain » ; pas « aujourd'hui », qui veut souvent dire « de nos jours ») : remplacées par la vraie date, comptée depuis la date de l'actu
+// (heure de Paris). Une actu se lit des jours plus tard : « ce samedi » n'y veut plus rien dire.
+const JOURS_SEM = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+export function sansDatesRelatives(s, datePub) {
+  const t = Date.parse(datePub || ''); if (isNaN(t) || !s) return String(s || '');
+  const [y, m, d] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)).split('-').map(Number);
+  const base = Date.UTC(y, m - 1, d), jourDe = (n) => new Date(base + n * 864e5);
+  const fmt = (x, avecJour) => `${avecJour ? `${JOURS_SEM[x.getUTCDay()]} ` : ''}${x.getUTCDate() === 1 ? '1er' : x.getUTCDate()} ${MOIS_FR[x.getUTCMonth()]}`;
+  const maj = (orig, rep) => (/^\p{Lu}/u.test(orig) ? rep.charAt(0).toUpperCase() + rep.slice(1) : rep);
+  const MOIS_RE = MOIS_FR.map((x) => sansAccent(x)).join('|').replace('fevrier', 'f[ée]vrier').replace('aout', 'ao[ûu]t').replace('decembre', 'd[ée]cembre');
+  return String(s)
+    .replace(new RegExp(`\\b(ce|cet) (${JOURS_SEM.join('|')})( soir| matin| après-midi)?(?: (\\d{1,2}(?:er)? (?:${MOIS_RE})(?: \\d{4})?))?(?![-\\w])`, 'gi'), (all, ce, js, moment, explicite) => {
+      const n = JOURS_SEM.indexOf(js.toLowerCase()), dx = (n - jourDe(0).getUTCDay() + 7) % 7;
+      const quand = explicite ? `${js.toLowerCase()} ${explicite}` : fmt(jourDe(dx), true);
+      return maj(ce, `le ${quand}${moment ? (moment.trim() === 'soir' ? ' au soir' : ` ${moment.trim()}`) : ''}`);
+    })
+    .replace(/\b(ce) week-?end(?![-\w])/gi, (all, ce) => { const dx = (6 - jourDe(0).getUTCDay() + 7) % 7; return maj(ce, `le week-end du ${fmt(jourDe(dx === 6 ? -1 : dx), true)}`); })
+    .replace(/\b(demain)( soir)?(?![-\w])/gi, (all, w, soir) => maj(w, `le ${fmt(jourDe(1))}${soir ? ' au soir' : ''}`))
+    .replace(/\b(ce soir)(?![-\w])/gi, (all, w) => maj(w, `le ${fmt(jourDe(0))}`))
+    .replace(/\b(cette nuit)(?![-\w])/gi, (all, w) => maj(w, `dans la nuit du ${fmt(jourDe(0))}`));
+}
+// Hors zone : l'agenda couvre la Côte d'Azur et le Var (même liste que HORS_ZONE de src/site.mjs, plus Nîmes et les Alpes).
+const HORS_ZONE_ACTU = /toulouse|montpellier|marseille|aix.?en.?provence|n[iî]mes|\bvars\b|avignon|\barles\b|\bparis\b|\blyon\b|\bbordeaux\b|\blille\b|\bnantes\b/i;
+// Sorties qui ne sont pas la nuit (cinéma, conférence, exposition, ballet), quand le titre ne parle pas de soirée.
+const HORS_NUIT_ACTU = /\bcin[ée]ma\b|\bfilms?\b|conf[ée]rence|projection|exposition|\bexpo\b|\bballet\b|\bmus[ée]e\b/i;
+// Actus pratiques (type « actu ») : gardées seulement si elles touchent la nuit (trains coupés le soir, alcool, drogue…).
+const NUIT_PRATIQUE = /\bnuit|nocturne|\bsoir|f[êe]tards|noctambul|alcool|drogue|derniers? (?:trains?|bus|tram)|gr[èe]ve/i;
+const VIDES_SUJET = new Set('le la les un une des de du au aux et en ce cette ces sur pour par avec dans billetterie billets concert concerts soiree soirees nouvel an new year party festival dj live club nuit night tout que il faut savoir edition nice cannes monaco antibes toulon mandelieu frejus marseille cote azur janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre lundi mardi mercredi jeudi vendredi samedi dimanche'.split(' '));
+const nomsTitre = (t) => new Set((String(t).match(/\p{Lu}[\p{L}\d’']*/gu) || []).map((w) => sansAccent(w).replace(/['’].*$/, '')).filter((w) => w.length >= 3 && !VIDES_SUJET.has(w)));
+const texteNorm = (a) => ` ${sansAccent([a.titre, a.chapo, ...(a.paragraphes || [])].join(' ')).replace(/[^a-z0-9]+/g, ' ')} `;
+const datesTete = (a) => new Set([...sansAccent(`${a.titre} ${a.chapo}`).matchAll(new RegExp(`(?:^|[^0-9])(\\d{1,2})(?:er)?\\s+(${MOIS_NOM.join('|')})\\b`, 'g'))].map((m) => `${+m[1]} ${m[2]}`));
+/**
+ * Même sujet (artiste + lieu + date) sous deux titres différents. Les mots fréquents des titres (lieux, festivals récurrents :
+ * « Palais Nikaïa », « Bulldog Pompei », « Plages Électroniques ») ne comptent pas : il faut un nom propre commun (l'artiste),
+ * au moins la moitié des noms de chaque titre en commun, les noms de l'un tous présents dans le texte de l'autre, et pas
+ * deux dates différentes.
+ */
+export function memeSujet(a, b, frequents = new Set()) {
+  const na = [...nomsTitre(a.titre)].filter((x) => !frequents.has(x)), nb = [...nomsTitre(b.titre)].filter((x) => !frequents.has(x));
+  if (!na.length || !nb.length) return false;
+  const communs = na.filter((x) => nb.includes(x));
+  if (!communs.length || communs.length * 2 < Math.max(na.length, nb.length)) return false;
+  const ta = texteNorm(a), tb = texteNorm(b);
+  if (!na.every((x) => tb.includes(` ${x} `)) && !nb.every((x) => ta.includes(` ${x} `))) return false;
+  const da = datesTete(a), db = datesTete(b);
+  if (da.size && db.size && ![...da].some((x) => db.has(x))) return false;
+  const ja = Date.parse(a.date), jb = Date.parse(b.date);
+  return isNaN(ja) || isNaN(jb) || Math.abs(ja - jb) <= 60 * 864e5;
+}
 /**
  * Filtre des actus (src/site.mjs) : rend { actus, ecartees: [{ titre, raison }] }. Les actus pratiques (type « actu » :
  * trains, contrôles…) ne passent pas le filtre « pas une soirée ». `retirees` : [{ nom, jour, lieu, url, actuelles }].
  */
 export function filtrerActus(actus = [], { retirees = [] } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
+  // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).
+  const freq = new Map(); for (const a of actus) for (const x of nomsTitre(a.titre)) freq.set(x, (freq.get(x) || 0) + 1);
+  const frequents = new Set([...freq].filter(([, n]) => n >= 3).map(([x]) => x));
   for (const a0 of actus) {
     const titre = String(a0.titre || ''), chapo = String(a0.chapo || ''), paras = (a0.paragraphes || []).map(String);
     const tete = `${titre} ${chapo}`, tout = `${tete} ${paras.join(' ')}`;
@@ -1045,18 +1133,22 @@ export function filtrerActus(actus = [], { retirees = [] } = {}) {
     if (a0.type !== 'actu') {
       const e = { name: titre, description: `${chapo} ${paras[0] || ''}`, tags: [] };
       if ((horsSoiree(e) && !SOIREE.test(tete)) || TOUJOURS_HORS.test(tete) || HORS_ACTU.test(tete)) { ecarte('pas une soirée'); continue; }
-    }
+      if (HORS_NUIT_ACTU.test(titre) && !SOIREE.test(titre)) { ecarte('pas la nuit'); continue; }
+      if (/^france$/i.test(String(a0.ville || '').trim()) || HORS_ZONE_ACTU.test(`${a0.ville || ''} ${titre}`)) { ecarte('hors zone'); continue; }
+    } else if (!NUIT_PRATIQUE.test(tout)) { ecarte('pas la nuit'); continue; }
     if (ALCOOL_ACTU.test(tout) || OFFRE_ALCOOL.test(tout)) { ecarte('alcool mis en avant'); continue; }
     if (URGENCE.test(titre) || URGENCE.test(sansAccent(titre))) { ecarte('fausse rareté dans le titre'); continue; }
     const r = retirees.find((x) => actuSurSoireeRetiree(a0, x));
     if (r) { ecarte(`soirée retirée (${r.nom || r.url})`); continue; }
     // Fausse rareté (« les places sont limitées ») et âge inventé : la phrase part, l'actu reste.
-    const propre = (s) => phrases(sansUrgence(s)).filter((p) => !AGE_INVENTE.test(p)).join(' ').trim();
-    const a = { ...a0, chapo: propre(chapo), paragraphes: paras.map(propre).filter(Boolean) };
+    // Panel tour 13 : phrases de remplissage retirées, villes déformées corrigées, dates relatives remplacées par la date.
+    const net = (s) => sansDatesRelatives(corrigerVilles(s), a0.date);
+    const propre = (s) => net(sansRemplissage(phrases(sansUrgence(s)).filter((p) => !AGE_INVENTE.test(p)).join(' '))).trim();
+    const a = { ...a0, titre: net(titre), ville: corrigerVilles(a0.ville || ''), chapo: propre(chapo), paragraphes: paras.map(propre).filter(Boolean) };
     if (!a.paragraphes.length) { ecarte('texte vide une fois nettoyé'); continue; }
     // Doublons : même publication source, ou même titre (aux mots vides près) le même jour. On garde la plus complète.
     const k1 = cleSource(a.source), k2 = `${[...motsActu(titre)].filter((m) => m.length >= 4).slice(0, 6).join(' ')}|${String(a.date || '').slice(0, 10)}`;
-    const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`);
+    const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`) || gardees.find((g) => memeSujet(g, a, frequents));
     if (deja) {
       const long = (x) => [x.chapo, ...x.paragraphes].join(' ').length;
       if (long(a) > long(deja)) { gardees[gardees.indexOf(deja)] = a; ecartees.push({ titre: deja.titre, raison: 'doublon' }); } else ecarte('doublon');

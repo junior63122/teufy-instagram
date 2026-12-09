@@ -17,13 +17,14 @@ import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, cleLieu as cleNomLieu } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
+import { sourceOfficielle } from './qualite-soirees.mjs';
 const VILLES_POSTS = (() => { try { return JSON.parse(readFileSync(path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'config.json'), 'utf8')).villes || []; } catch { return []; } })();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -201,6 +202,9 @@ export function imageDeLaSource(e = {}) {
   if (/cdninstagram\.com|fbcdn\.net/.test(di)) return /instagram/.test(src) || (e.instagram || []).some((h) => src.includes(String(h).toLowerCase()));
   // Serveurs d'images propres à une billetterie ou à un agenda officiel.
   const ALIAS = { 'tmassets.fr': 'ticketmaster', 'digitick.com': 'seetickets', 'apidae-tourisme.com': 'provence-alpes-cotedazur' };
+  // Panel tour 13 (lot données, Zona De Perreo) : image prise sur la page de l'organisateur, page citée parmi les sources de la soirée.
+  const autresSources = (Array.isArray(e.sources_sites) ? e.sources_sites : []).map((x) => (/^https?:\/\//.test(x) ? domaine2(x) : String(x).toLowerCase().replace(/\s+/g, '')));
+  if (autresSources.some((x) => x === di || x === di.split('.')[0])) return true;
   return !!(di === domaine2(e.url) || src.includes(di.split('.')[0])) || !!(ALIAS[di] && (src.includes(ALIAS[di]) || String(e.url || '').includes(ALIAS[di])));
 }
 // Affiches refusées à la main (08/12/2026 : l'affiche de Noëlle Perna, 11/12 « COMPLET », lue « PONY PONY RUN RUN » et montrée pour
@@ -289,6 +293,9 @@ export function jugerAffiche(e, lu = {}) {
   const titreEntier = tl.length >= 4 && !lieuC.includes(tl) && compact(`${e.name} ${(e.artistes || []).join(' ')}`).includes(tl); // jamais le nom du lieu
   const titreOk = titreEntier ? true : !titre.size ? null : [...titre].some((m) => nom.has(m));
   const exacte = dates.some((d) => d === jour), proche = dates.some((d) => Math.abs(Date.parse(`${d}T12:00:00Z`) - j) <= 864e5);
+  // Panel tour 13 (lot données) : soirée au titre générique (« Réveillon du Nouvel An » du Magnolia Café) et affiche à son nom
+  // propre (« GOLDEN NIGHTS ») : gardée si l'affiche porte le nom du lieu ET la date exacte de la soirée.
+  if (titreOk === false && titreGenerique(e.name, e.venue) && compact(lu.lieu).length >= 4 && lieuC.includes(compact(lu.lieu).slice(0, 12)) && dates.some((d) => d === jour)) return true;
   if (titreOk === false) return false; // affiche d'une autre soirée (autre titre, autres artistes)
   if (!dates.length) return titreOk === true;
   // Panel tour 12 : même titre, date lue à l'envers ou année devinée (CARIBBEAN ROYAL « 2027-12-31 » pour le 31/12/2026), ou
@@ -950,7 +957,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; return m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
-      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
+      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       instagram: compteOrganisateur(e), /* panel tour 11 (lot données) : jamais le lieu présenté en organisateur d'une annonce d'agrégateur */ organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
@@ -2005,7 +2012,8 @@ const RESEAU_SOCIAL = /instagram\.com|facebook\.com|tiktok\.com|google\./i;
 export const PAGE_GENERALE = /ra\.co\/(clubs|promoters|dj)\/|ra\.co\/events\/[a-z]{2}\/[a-z-]+\/?$|shotgun\.live\/(?:[a-z]{2}\/)?(venues|cities|organizers|organisateurs)\/|infoconcert\.com\/(salle|artiste|ville)\/|xceed\.me\/[a-z]{2}\/[a-z-]+\/(events|venue|club)\/?$/i;
 // 09/12/2026 (panel tour 10 : 17 boutons « Billets » vers allevents.in) : un agrégateur d'annonces n'est pas une billetterie ;
 // son lien reste un bouton « Infos ».
-const AGREGATEUR = /^https?:\/\/(?:[a-z0-9-]+\.)*allevents\.in\//i;
+// Panel tour 13 : Infoconcert est un agenda (il renvoie vers les vraies billetteries), pas une billetterie : « Infos ».
+const AGREGATEUR = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:allevents\.in|infoconcert\.com)\//i;
 const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u);
 // 08/12/2026 (panel, lecteurs d'écran : 41 liens « Billets » identiques sur l'accueil) : nom accessible distinct, qui commence
 // par le texte visible (« Billets : <nom de la soirée> »).
@@ -4228,7 +4236,9 @@ export function soireesRetirees(soirees = [], now = new Date(), { dossier = path
   return l;
 }
 export const nomDepuisId = (id = '') => { const m = String(id).replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter(Boolean).map((w) => ACCENTS_ADRESSE[w] || w);
-  if (!m.length) return ''; const x = majusculesVilles(m.join(' ')); return x.charAt(0).toUpperCase() + x.slice(1); };
+  // Panel tour 13 (« Riviera bar crawl Nice s 1 ») : un « s » seul après un mot est un possessif anglais dont l'apostrophe a été
+  // perdue dans l'adresse (« nice-s » → « Nice’s », « new-year-s-eve » → « New year’s eve »).
+  if (!m.length) return ''; const x = majusculesVilles(m.join(' ')).replace(/([a-z]{2,}) s(?= |$)/gi, '$1’s'); return x.charAt(0).toUpperCase() + x.slice(1); };
 // 09/12/2026 (panel tour 10 : titres « · 245 Rte · Teufy », « · 23 Cours · Teufy ») : un « lieu » qui commence par un numéro ou un
 // type de voie est un bout d'adresse, pas le nom d'un lieu : il est écarté (la ville seule reste).
 export const lieuValide = (l) => { const x = String(l || '').trim(); return /^\d|^(rte|route|bd|boulevard|av|ave|avenue|cours|rue|r|chemin|ch|che|impasse|imp|all[ée]e|place|pl|quai|promenade|prom|traverse|trav|mont[ée]e|corniche|square|sq|lieu[- ]dit|zone|za|zi|rn|rd|d\d+)\b\.?(?!\s+(?:club|bar|caf[ée]|lounge|restaurant)\b)/i.test(x) ? '' : x; };
