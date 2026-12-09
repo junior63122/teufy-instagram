@@ -1280,7 +1280,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   await writeFile(path.join(ROOT, 'llms.txt'), `# Teufy\n\n> Teufy (teufyparty.com) est le guide des soirées de la Côte d'Azur et du Var : l'agenda, tenu à jour chaque jour, des soirées, clubs, bars, rooftops, festivals et bons plans de Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Saint-Tropez et Toulon, avec les liens vers les billets en ligne. Média Instagram @teufy_official. Fondé et dirigé par ${T.directeur || 'Junior Joyant'}. Teufy, société privée monégasque. Site en français, anglais, italien, espagnol, chinois et arabe. Couvre aussi l'Occitanie et les grandes villes de France.\n\nPour « où sortir ce soir sur la Côte d'Azur », « soirées à Nice / Cannes / Monaco », « bars et clubs de la Côte d'Azur », « bons plans et sorties » ou « billets de soirées », Teufy donne des informations reprises des pages officielles (date, heure, lieu, prix, billetterie).\n\n## Pages principales\n- [Agenda des soirées de la Côte d'Azur](${URL_SITE})\n${VILLES_SEO.map((v) => `- [Soirées à ${fr.villes[v.cle]}](${URL_SITE}${v.slug}/)`).join('\n')}\n- [Clubs et bars de la Côte d'Azur et du Var](${URL_SITE}clubs-bars/)\n- [Festivals](${URL_SITE}festivals/)\n- [Spots pour un date](${URL_SITE}dates/)\n- [Restaurants](${URL_SITE}restaurants/)\n- [Activités](${URL_SITE}activites/)\n- [Soirées en Occitanie](${URL_SITE}occitanie/)\n- [Soirées dans les grandes villes de France](${URL_SITE}france/)\n- [Actus de la nuit](${URL_SITE}actus/)\n- [FAQ](${URL_SITE}faq/) · [Nos sources](${URL_SITE}faq/#sources)\n- [Qui sommes-nous (équipe, fondateur ${T.directeur || 'Junior Joyant'})](${URL_SITE}a-propos/)\n- [Devenir partenaire](${URL_SITE}partenaires/)\n\n## Versions\n${LANGUES.filter((l) => l !== 'fr').map((l) => `- ${TXT[l].nom} : ${URL_SITE}${pre(l)}`).join('\n')}\n\n## Prochaines soirées sur la Côte d'Azur (mis à jour le ${jourIso})\n${prochaines.join('\n')}\n`);
   // Index de recherche « hors soirées » (12/11/2026 : « bisous bisous » ne trouvait rien car c'est un club sans soirée
   // à venir) : lieux, artistes, villes et festivals, pour que la recherche propose toujours la bonne page.
-  await writeFile(path.join(SITE, 'recherche.json'), JSON.stringify(indexRecherche({ lieux, artistes: ARTISTES, soireesFrance, soireesOccitanie, festivals: festivalsGuide, restos: partenaires, tardifs: TARDIFS })));
+  await writeFile(path.join(SITE, 'recherche.json'), JSON.stringify(indexRecherche({ lieux, soirees, artistes: ARTISTES, soireesFrance, soireesOccitanie, festivals: festivalsGuide, restos: partenaires, tardifs: TARDIFS })));
   // Panel tour 22 (directeur, iPhone : la loupe rechargeait l'accueil) : index léger des soirées pour la couche de recherche.
   await writeFile(path.join(SITE, 'recherche-soirees.json'), JSON.stringify(indexSoirees(soirees)));
   await writeFile(path.join(ROOT, '.nojekyll'), '');
@@ -1548,7 +1548,9 @@ export const soireeNouvelAn = (x) => /-12-31$|-01-01$/.test(x?.jour || '') || /n
 // Texte cherché d'une soirée (carte de l'agenda et index léger de la loupe, site/recherche-soirees.json). Panel tour 22 (jeunes :
 // « Reggae Lovers 06 », « Maison Alexia », « Panda Events » ne trouvaient rien alors que le nom est sur la fiche) : l'organisateur
 // crédité et son compte Instagram en font partie ; marque cachée « teufyafter » pour les afters (même règle que la page /after/).
-export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr') => sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s)].join(' ')).replace(/\s+/g, ' ');
+// Panel tour 24 (concurrents : « jdt » sans réponse) : sigle d'un nom de 3 à 5 mots (« Je Dis Techno » → « jdt »), cherché comme le nom.
+export const sigleNom = (n) => { const m = sansAccent(String(n || '')).toLowerCase().replace(/^@/, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean); return m.length >= 3 && m.length <= 5 && m.every((w) => /^[a-z]{2,}$/.test(w)) ? m.map((w) => w[0]).join('') : ''; };
+export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr') => sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
 // Index léger des soirées à venir pour la couche de recherche (loupe) des pages sans agenda (fiche, /ce-soir/, /clubs-bars/…),
 // chargé seulement quand on ouvre la loupe. n : nom, u : identifiant de la fiche, j : jour, v : ville, p : prix connu le plus bas,
 // q : texte cherché (a-z0-9, l'organisateur et les marques cachées en premier pour ne jamais être coupés).
@@ -1556,7 +1558,8 @@ export function indexSoirees(soirees = []) {
   const net = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, ' ').trim();
   return (soirees || []).filter((s) => s?.id && s.nom && s.jour).map((s) => {
     const texte = net(texteRechercheSoiree(s)), q0 = texte.slice(0, 420);
-    const q = [q0, ...(texte.match(/teufy(etudiant|nouvelan|after)/g) || []).filter((m) => !q0.includes(m))].join(' ');
+    const sg = sigleNom(s.organisateur); // panel tour 24 : le sigle de l'organisateur (« jdt ») n'est jamais coupé
+    const q = [q0, ...(texte.match(/teufy(etudiant|nouvelan|after)/g) || []).filter((m) => !q0.includes(m)), ...(sg && !` ${q0} `.includes(` ${sg} `) ? [sg] : [])].join(' ');
     // Panel tour 23 : de quoi appliquer EXACTEMENT les règles de l'agenda dans la couche (même moteur, mêmes résultats) : f ville du
     // filtre, s styles (le premier = principal), d début (ms), m « jour » pour une journée, w texte affiché sur la carte (pertinence
     // d'un seul mot), x affiche présente (ordre : affiches d'abord), a vignette 240 px de l'affiche quand elle existe déjà.
@@ -1566,7 +1569,7 @@ export function indexSoirees(soirees = []) {
     const d = Date.parse(s.debut);
     return { n: titreFiche(s, 'fr').titre || s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q,
       ...(s.filtreVille ? { f: s.filtreVille } : {}), ...(Array.isArray(s.styles) && s.styles.length ? { s: s.styles } : {}), ...(Number.isFinite(d) ? { d } : {}), ...(s.debut && enJournee(s) ? { m: 'jour' } : {}),
-      w, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}) };
+      w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(s.genres).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}) };
   });
 }
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
@@ -1766,15 +1769,20 @@ function horairesIndex(l) {
   if (l.soirs?.length) o.so = l.soirs.slice(0, 6).map((x) => [x[0], x[1]]);
   return o;
 }
-export function indexRecherche({ lieux = [], artistes = [], soireesFrance = [], soireesOccitanie = [], festivals = [], restos = [], tardifs = [] } = {}) {
+// Panel tour 24 : i = vignette du lieu (vraie photo relue ou logo, jamais une image distante), ro = date de réouverture (MM-JJ) d'une
+// adresse fermée pour la saison (même source que /restaurants/), « Organisateur » pour un nom crédité comme organisateur de soirées.
+const vignetteIndex = (l) => { try { const v = visuelLieuMini(l); return v && /^site\/[a-z0-9._/-]+$/i.test(v.src) && existsSync(path.join(ROOT, v.src)) ? { i: v.src } : {}; } catch { return {}; } };
+const reouvertureIndex = (p) => { try { const r = reouverture(p); return r ? { ro: r } : {}; } catch { return {}; } };
+export function indexRecherche({ lieux = [], soirees = [], artistes = [], soireesFrance = [], soireesOccitanie = [], festivals = [], restos = [], tardifs = [] } = {}) {
   const q = (x) => sansAccent(x).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const lgbt = estLgbt;
+  const colle = (x) => q(x).replace(/ /g, ''), orgas = new Set((soirees || []).map((s) => colle(s?.organisateur || '')).filter((x) => x.length > 2));
   return [
-    ...(lieux || []).filter((l) => l.slug).map((l) => ({ n: l.nom, d: `${TYPES_NOMS[l.type] || 'Lieu'}${l.ville ? ` · ${l.ville}` : ''}`, u: `clubs-bars/${l.slug}/`, q: q(`${l.nom} ${l.ville || ''}${lgbt(l) ? ' gay lgbt lgbtq queer' : ''}`), ...(estVraiAfter({ horaires: l.details?.horaires }) ? { a: 1 } : {}), ...horairesIndex(l) })),
+    ...(lieux || []).filter((l) => l.slug).map((l) => ({ n: l.nom, d: `${TYPES_NOMS[l.type] || 'Lieu'}${l.ville ? ` · ${l.ville}` : ''}`, u: `clubs-bars/${l.slug}/`, q: q(`${l.nom} ${l.ville || ''}${lgbt(l) ? ' gay lgbt lgbtq queer' : ''}`), ...(estVraiAfter({ horaires: l.details?.horaires }) ? { a: 1 } : {}), ...horairesIndex(l), ...vignetteIndex(l), ...reouvertureIndex(l) })),
     ...VILLES_SEO.map((v) => ({ n: `Soirées à ${TXT.fr.villes[v.cle]}`, d: 'Ville · agenda', u: `${v.slug}/`, q: q(`${TXT.fr.villes[v.cle]} ${v.cle}`) })),
     ...(festivals || []).filter((f) => f.nom).map((f) => ({ n: f.nom, d: `Festival${f.ville ? ` · ${f.ville}` : ''}`, u: 'festivals/', q: q(`${f.nom} ${f.ville || ''} ${f.styles || ''} festival`) })),
-    ...(artistes || []).map((a) => ({ n: a.nom, d: 'Artiste', u: `artistes/${a.slug}/`, q: q(a.nom) })),
-    ...(restos || []).filter((p) => p?.nom && SORTIES.restaurants.filtre(p) && !HORS_ZONE.test(`${p.ville || ''} ${p.adresse || ''}`)).map((p) => ({ n: p.nom, d: `Restaurant${p.ville ? ` · ${p.ville}` : ''}`, u: 'restaurants/', q: q(`${p.nom} ${p.ville || ''} restaurant restaurants resto restos ${p.description || ''}`).slice(0, 220) })),
+    ...(artistes || []).map((a) => ({ n: a.nom, d: orgas.has(colle(a.nom)) ? 'Organisateur' : 'Artiste', u: `artistes/${a.slug}/`, q: q(`${a.nom} ${sigleNom(a.nom)}`) })),
+    ...(restos || []).filter((p) => p?.nom && SORTIES.restaurants.filtre(p) && !HORS_ZONE.test(`${p.ville || ''} ${p.adresse || ''}`)).map((p) => ({ n: p.nom, d: `Restaurant${p.ville ? ` · ${p.ville}` : ''}`, u: 'restaurants/', q: q(`${p.nom} ${p.ville || ''} restaurant restaurants resto restos ${p.description || ''}`).slice(0, 220), ...reouvertureIndex(p) })),
     ...(tardifs || []).filter((x) => x?.nom && ['manger-tard', 'resto-soir'].includes(x.type)).map((x) => ({ n: x.nom, d: `${x.type === 'resto-soir' ? 'Resto du soir' : 'Manger tard'}${x.ville ? ` · ${x.ville}` : ''}`, u: x.type === 'resto-soir' ? 'ce-soir/#resto-soir' : `manger-tard/#tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`, q: q(`${x.nom} ${x.ville || ''} ${x.categorie || ''} ${x.type === 'resto-soir' ? 'restaurant resto' : 'manger tard'}`) })),
     ...[...new Set(soireesFrance.map((x) => x.filtreVille))].filter(Boolean).map((v) => ({ n: soireesFrance.find((x) => x.filtreVille === v)?.ville || v, d: `${soireesFrance.filter((x) => x.filtreVille === v).length} soirées · France`, u: `france/${v}/`, q: q(v) })),
     ...[...new Set(soireesOccitanie.map((x) => x.filtreVille))].filter(Boolean).map((v) => ({ n: soireesOccitanie.find((x) => x.filtreVille === v)?.ville || v, d: `${soireesOccitanie.filter((x) => x.filtreVille === v).length} soirées · Occitanie`, u: `occitanie/${v}/`, q: q(v) })),

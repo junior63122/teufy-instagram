@@ -53,8 +53,9 @@ test('panel23 1 : la couche et la page après Entrée passent par le MÊME moteu
 
 test('panel23 1 bis : un critère compris n\'est jamais perdu (gratuit, jour, style principal, faute de frappe)', () => {
   const r = (q) => A.chercherSoireesRech(ITEMS, q, CTX);
-  // « shatta » : le style principal d'abord (avant : 5 dans la couche, 2 après Entrée).
-  assert.deepEqual(ids(r('shatta').liste), ['caribbean', 'la-spicy']);
+  // « shatta » : panel tour 24, une soirée appartient à TOUS ses styles (avant : seulement le style principal, Honey et Zona perdus) ;
+  // le même ensemble dans la couche et après Entrée (test 1). Le style principal passe en tête par le tri (panel24-recherche).
+  assert.deepEqual(ids(r('shatta').liste), ['caribbean', 'honey', 'la-spicy', 'zona']);
   // « soirée gratuite » : toutes les soirées gratuites, pas le mot « gratuite » cherché comme texte (avant : 1 contre 13).
   assert.deepEqual(ids(r('soiree gratuite').liste), ['expo', 'gratos-cannes', 'roller']);
   // « soirée gratuite à Nice ce week-end » : rien de gratuit à Nice ce week-end → la date s'élargit, le gratuit reste (jamais payant).

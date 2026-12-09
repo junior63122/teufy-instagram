@@ -2853,6 +2853,11 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 .couche-ligne.avec-vignette b,.couche-ligne.avec-vignette small{grid-column:2}
 .couche-ligne.avec-vignette span{grid-column:3}
 .couche-ligne small bdi{unicode-bidi:isolate}
+/* Panel tour 24 : vignette du lieu (photo relue ou logo) dans les résultats après Entrée ; adresse fermée pour la saison en retrait. */
+.autres-res .autre.avec-vignette{grid-template-columns:40px 1fr auto}
+.autres-res .autre.avec-vignette b,.autres-res .autre.avec-vignette small{grid-column:2}
+.autres-res .autre.avec-vignette span{grid-column:3}
+.couche-ferme{opacity:.6}
 .couche-ligne:hover,.couche-ligne:focus-visible{background:#ffffff12;border-color:#ffffff24;outline:none}
 .couche-page b{color:var(--corail)}
 .couche-info{margin:12px 0 4px;opacity:.85;font-size:.92rem}
