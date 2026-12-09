@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-08T16:46:25.629Z",
+ "maj": "2026-12-09T07:13:02.477Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 6
+   "evenements": 7
   },
   {
    "source": "openagenda",
@@ -12,7 +12,7 @@
  ],
  "par_rubrique": {
   "occitanie": 2,
-  "france": 4
+  "france": 5
  },
  "evenements": [
   {
@@ -131,6 +131,27 @@
    "price": 100,
    "tags": [],
    "description": "Bistro WU a le plaisir d’accueillir Chef Zhao Yao, révélé par l’émission culinaire chinoise Chef of China (« 一饭封神 ») et ancien sous-chef du restaurant Maison Ariber, pour deux soirées gastronomiques exceptionnelles.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Element",
+   "start": "2027-02-06T18:00:00.000Z",
+   "end": "2027-02-07T04:00:00.000Z",
+   "venue": "Palais des Congrès",
+   "city": "Marseille",
+   "address": "2 bd Rabatau, 13008, Marseille",
+   "lat": 43.272882,
+   "lng": 5.391181,
+   "url": "http://www.cabaret-aleatoire.com/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/117/126/43875957.jpg",
+   "price": 35,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Element : 10 heures de musiques électroniques au Parc Chanot, avec Mosimann en tête d'affiche. Tapage Nocturne, Kahos et le Cabaret Aléatoire s'associent pour la première fois.",
    "popularite": null
   }
  ]

@@ -1,5 +1,5 @@
 {
- "le": "2026-12-08T16:45:50.458Z",
+ "le": "2026-12-09T07:12:15.644Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -144,31 +144,53 @@
   },
   "https://www.bizouk.com/": {
    "http": 200,
-   "soirees": 0
+   "soirees": 0,
+   "mesure": "fiches de soirées de la Côte"
   },
-  "https://allevents.in/nice/all": {
-   "http": 404,
-   "soirees": 0
-  },
-  "https://allevents.in/cannes/all": {
+  "https://www.bizouk.com/?region=provence-alpes-cote-d-azur": {
    "http": 200,
-   "soirees": 0
+   "soirees": 8,
+   "mesure": "fiches de soirées de la Côte"
   },
-  "https://allevents.in/antibes/all": {
+  "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 0
+   "soirees": 25,
+   "mesure": "fiches de soirées de la Côte"
   },
-  "https://allevents.in/toulon/all": {
-   "http": 404,
-   "soirees": 0
-  },
-  "https://allevents.in/saint-tropez/all": {
+  "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 0
+   "soirees": 18,
+   "mesure": "fiches de soirées de la Côte"
   },
-  "https://allevents.in/frejus/all": {
+  "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 0
+   "soirees": 16,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://allevents.in/monte-carlo/parties": {
+   "http": 200,
+   "soirees": 10,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://allevents.in/menton/parties": {
+   "http": 200,
+   "soirees": 14,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://allevents.in/frejus/parties": {
+   "http": 200,
+   "soirees": 19,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://allevents.in/saint-tropez/parties": {
+   "http": 200,
+   "soirees": 9,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://allevents.in/la-seyne-sur-mer/parties": {
+   "http": 200,
+   "soirees": 17,
+   "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
    "http": 200,
@@ -181,25 +203,50 @@
   "https://xceed.me/fr/monaco/events": {
    "http": 200,
    "soirees": 1
+  },
+  "https://xceed.me/fr/nice/venue/high-club": {
+   "http": 200,
+   "soirees": 2
+  },
+  "https://xceed.me/fr/monaco/venue/twiga-monte-carlo": {
+   "http": 200,
+   "soirees": 1
+  },
+  "https://xceed.me/fr/monaco/venue/lillys-club-monte-carlo": {
+   "http": 200,
+   "soirees": 0
+  },
+  "https://xceed.me/fr/saint-tropez/events": {
+   "http": 200,
+   "soirees": 0
+  },
+  "https://xceed.me/fr/toulon/events": {
+   "http": 200,
+   "soirees": 0
+  },
+  "https://le109.nice.fr/": {
+   "http": 200,
+   "soirees": 14,
+   "mesure": "fiches de soirées de la Côte"
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-08T09:18:05.105Z",
-  "lus": 3,
+  "maj": "2026-12-08T22:13:39.730Z",
+  "lus": 4,
   "avec_soirees": 0,
   "total": 16
  },
  "donnees": {
-  "semaine": 60,
-  "sans_heure": 13,
-  "sans_prix": 28,
-  "sans_affiche": 13,
-  "sans_billetterie": 6,
+  "semaine": 54,
+  "sans_heure": 12,
+  "sans_prix": 23,
+  "sans_affiche": 12,
+  "sans_billetterie": 5,
   "par_ville": {
-   "Toulon": 7,
-   "Nice": 30,
-   "Cannes": 6,
+   "Nice": 27,
+   "Toulon": 5,
    "Juan-les-Pins": 1,
+   "Cannes": 5,
    "La Garde": 2,
    "Mandelieu": 1,
    "Antibes": 3,
@@ -216,18 +263,18 @@
   }
  },
  "images": {
-  "total": 84,
-  "sans_image": 28,
-  "dans_7_jours": 8
+  "total": 65,
+  "sans_image": 13,
+  "dans_7_jours": 6
  },
  "alertes": [
   {
    "sujet": "Sources",
-   "detail": "21 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://www.bizouk.com/ (200) ; https://allevents.in/nice/all (404) ; https://allevents.in/cannes/all (20"
+   "detail": "18 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://www.bizouk.com/ (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venu"
   },
   {
    "sujet": "Images",
-   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : The Jeff Panacloc Company – Tour – Nice (Palais Nikaïa, 2026-12-10) ; BRODINSKI (+ Tobhi TM & Friends / Lariate Club) (Le 109 - Frigo 16, 2026-12-11) ; Soirées DJ du Village de Noël de Bandol (Quai Charles de Gaulle, 2026-12-12) ; Soirée Cannes‑Series (Cannes, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers (Hostel Villa Saint Exupery Beach, 2026-12-12) ; DJ RÉVOLTEK – Before Party (L'Antre – 22 bis rue Benoît Bunico – 06300 Vieux-Nice, 2026-12-12) ; Mungo’S Hi Fi (Le 109, 2026-12-12)"
+   "detail": "6 soirée(s) des 7 prochains jours sans affiche ni photo : Les Copains d'Abord (High Club, 2026-12-10) ; Soirées DJ du Village de Noël de Bandol (Quai Charles de Gaulle, 2026-12-12) ; Tiwayo et Betsy Rose (Théâtre Denis, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12) ; DJ K‑NET (after) – Berlin Techno (L'Antre, 2026-12-13)"
   }
  ]
 }
