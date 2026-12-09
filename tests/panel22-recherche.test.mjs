@@ -86,7 +86,7 @@ test('panel22 3 : « bar ouvert tard Cannes », « boite ce soir nice », « bar
   assert.match(app, /const enTete = !!\(parIntention\.lieux\.length && !it\.soiree\);/);
   assert.match(app, /if \(enTete\) \{ const liste = document\.querySelector\('\.liste'\); const ref = liste && \[\.\.\.liste\.parentElement\.children\]\.find\(\(e\) => e\.id === 'rac-res' \|\| e\.classList\.contains\('compris'\) \|\| e === liste\);/);
   // Panel tour 24 : on défile vers le PREMIER de ces blocs dans l'ordre de la page (les lieux en tête quand ils y sont).
-  assert.match(app, /const vus = \['#autres-res\.en-tete', '\.compris', '#rac-res', '#aucune', '\.liste'\]/);
+  assert.match(app, /const vus = \['#reponse-res', '#autres-res\.en-tete', '\.compris', '#rac-res', '#aucune', '\.liste'\]/);
   assert.match(app, /DOCUMENT_POSITION_FOLLOWING/);
   assert.match(css, /#autres-res\{scroll-margin-top:calc\(var\(--barre\) \+ 12px\)\}/);
 });

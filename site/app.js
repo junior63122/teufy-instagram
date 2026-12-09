@@ -701,6 +701,10 @@ const MOTS_LATINS = {
   '电子': 'techno', '浩室': 'house', '说唱': 'rap', '非洲': 'afro', '拉丁': 'latino', '新年': 'nouvel an', '跨年': 'nouvel an',
   'نيس': 'nice', 'كان': 'cannes', 'موناكو': 'monaco', 'مونتي كارلو': 'monte carlo', 'أنتيب': 'antibes', 'جوان لي بان': 'juan les pins', 'تولون': 'toulon', 'سان تروبيه': 'saint tropez', 'منتون': 'menton', 'مونتون': 'menton', 'فريجوس': 'frejus', 'الكوت دازور': 'cote azur',
   'مطعم': 'restaurant', 'مطاعم': 'restaurant', 'المطاعم': 'restaurant', 'عشاء': 'restaurant', 'أكل': 'manger', 'طعام': 'manger', 'نادي': 'club', 'نوادي': 'club', 'النوادي': 'club', 'ملهى': 'club', 'حانة': 'bar', 'حانات': 'bar', 'بار': 'bar', 'الليلة': 'ce soir', 'نهاية الأسبوع': 'week end', 'مجاني': 'gratuit', 'مجانية': 'gratuit', 'طلاب': 'etudiant', 'الطلاب': 'etudiant', 'طلابية': 'etudiant', 'مهرجان': 'festival', 'مهرجانات': 'festival', 'المهرجانات': 'festival', 'أنشطة': 'activite',
+  // Panel tour 28 (curieux : « نادي ليلي في كان » : « لا يوجد «ليلي» معلن » : « de nuit » pris pour un mot cherché) : mot vide ; sécurité et
+  // enfants ramenés au mot latin que comprend la recherche (« 安全 » → sécurité, « أطفال » → enfants).
+  'في': '', 'إلى': '', 'ليلي': 'nuit', 'ليلية': 'nuit', 'الليلي': 'nuit', 'الليلية': 'nuit', '安全': 'securite', 'آمن': 'securite', 'آمنة': 'securite', 'أمان': 'securite', 'خطير': 'dangereux',
+  '孩子': 'enfants', '儿童': 'enfants', '小孩': 'enfants', '家庭': 'famille', 'أطفال': 'enfants', 'الأطفال': 'enfants', 'عائلة': 'famille', 'عائلي': 'famille',
   '约会': 'date', 'موعد': 'date', 'مواعيد': 'date', '爵士': 'jazz', 'جاز': 'jazz', '圣诞节': 'noel', '圣诞': 'noel', 'عيد الميلاد': 'noel', '同志': 'gay', 'مثليين': 'gay',
   'تكنو': 'techno', 'هاوس': 'house', 'راب': 'rap', 'أفرو': 'afro', 'لاتيني': 'latino', 'رأس السنة': 'nouvel an',
   // Panel tour 25 : « 音乐 派对 », « حفلة موسيقى » (musique, soirée, concert) ne cassent plus la recherche par style.
@@ -757,6 +761,24 @@ function intentionLieu(q) {
   // Panel tour 25 : « boîte de nuit » nomme une boîte, pas une heure tardive.
   return { type, ville: k ? VILLES_CLUBS[k][0] : '', villeNom: k ? VILLES_CLUBS[k][1] : '', lgbt, tard: RE_TARD.test(m.replace(/ (boites?|clubs?|discotheques?) de nuit /g, ' $1 ')), cuisine, sport, soiree: type !== 'resto' && RE_SOIREE_MOT.test(m), ceSoir: RE_CE_SOIR.test(m) || /(^| )(tard|late|tardi|tarde)( |$)/.test(m), mangeNuit: !!destinationEntree(q) };
 }
+const RE_SNACK_MOT = /^(kebabs?|grecs?|snacks?)$/;
+// Panel tour 28 (curieux : « Got it: Nice « it safe » ») : une étiquette cite un mot tapé, ou plusieurs seulement s'ils forment un nom connu
+// (« pony pony run run ») ; jamais un bout de phrase. noms : textes cherchables des soirées et des lieux.
+const etiquetteMots = (rest, noms = []) => { const r = String(rest || '').trim(); if (!r) return ''; if (!r.includes(' ')) return r; const t = ` ${netRech(r)} `; return (noms || []).some((n) => ` ${netRech(n)} `.includes(t)) ? r : ''; };
+// Panel tour 28 : la liste complète reprend la réponse de la couche quand elle est dédiée (phrase qui répond à la question) ou qu'elle
+// donne les lieux ouverts le jour tapé ; r : résultat de reponseRecherche.
+// Panel tour 28 (jeunes : « soirée lgbt » : un restaurant italien, puis « Aucune soirée ») : les lieux LGBTQ+ du guide (marqués par leurs
+// sources), présentés pour ce qu'ils sont.
+const SANS_SOIREE_LGBT = { fr: 'Pas de soirée LGBTQ+ annoncée pour l’instant ; les lieux LGBTQ+ du guide (d’après leurs sources) :', en: 'No LGBTQ+ party listed for now; the LGBTQ+ places in our guide (according to their sources):', it: 'Nessuna serata LGBTQ+ annunciata per ora; i locali LGBTQ+ della guida (secondo le loro fonti):', es: 'Ninguna fiesta LGBTQ+ anunciada por ahora; los locales LGBTQ+ de la guía (según sus fuentes):', zh: '暂无 LGBTQ+ 派对；指南中的 LGBTQ+ 场所（依据其来源）：', ar: 'لا توجد حفلة LGBTQ+ معلنة حاليًا؛ أماكن LGBTQ+ في الدليل (حسب مصادرها):' };
+const teteActive = (r) => !!(r && (r.infoDediee || (r.oJ && r.oJ.length)));
+const villeDuLieu = (x) => String(x?.d || '').split(' · ')[1] || '';
+function grouperParVille(l) {
+  const ordre = [];
+  for (const x of l) { const v = villeDuLieu(x); if (!ordre.includes(v)) ordre.push(v); }
+  ordre.sort((a, b) => (+(netRech(a) !== 'nice')) - (+(netRech(b) !== 'nice')));
+  return ordre.flatMap((v) => l.filter((x) => villeDuLieu(x) === v));
+}
+const groupesVille = (l) => { const m = new Map(); for (const x of l || []) { const v = villeDuLieu(x); if (!m.has(v)) m.set(v, []); m.get(v).push(x); } return [...m]; };
 const TYPES_INTENTION = { club: /^Club\b/, bar: /^(Bar|Pub|Rooftop|Lounge|Beach club)\b/, nuit: /^(Club|Bar|Pub|Rooftop|Lounge|Beach club)\b/, resto: /^(Resto du soir|Restaurant|Manger tard)\b/ };
 // Contrôle terrain du 09/12/2026 (/zh/, /ar/ « soirée ce soir Nice » : « Gioia Restaurant » seul lieu proposé) : une recherche de soirée
 // sans mot de cuisine ne propose jamais un restaurant dans les lieux trouvés par les mots.
@@ -779,10 +801,15 @@ function lieuxPourIntention(index, it, q = '', max = 8, statutDe = null) {
   if (it.mangeNuit) { if (!villeN) return { lieux: [], repli: false, statuts: new Map() }; l = l.filter((x) => /^Manger tard/.test(x.d || '')); }
   const motsQ = netRech(q).split(' ').filter(Boolean);
   const ville = new Set(villeN.split(' '));
-  const restants = motsQ.filter((w) => w.length > 1 && !ville.has(w) && !MOTS_HORS_NOM.has(w) && !RE_T_CLUB.test(` ${w} `) && !RE_T_BAR.test(` ${w} `) && !RE_T_RESTO.test(` ${w} `) && !RE_TARD.test(` ${w} `) && !RE_LGBT.test(w) && !it.cuisine.includes(w) && !Object.keys(VILLES_CLUBS).some((v) => v.split(' ').includes(w)));
+  // Panel tour 28 (jeunes : « soirée lgbt » → Gioia Restaurant, dont la fiche contient « soirée ») : les mots vides (soirée, fête, sortir…)
+  // ne sont jamais pris pour un nom de lieu.
+  const restants = motsQ.filter((w) => w.length > 1 && !ville.has(w) && !MOTS_HORS_NOM.has(w) && !VIDES_RECHERCHE.has(w) && !RE_T_CLUB.test(` ${w} `) && !RE_T_BAR.test(` ${w} `) && !RE_T_RESTO.test(` ${w} `) && !RE_TARD.test(` ${w} `) && !RE_LGBT.test(w) && !it.cuisine.includes(w) && !Object.keys(VILLES_CLUBS).some((v) => v.split(' ').includes(w)));
   let repli = false;
   if (it.type === 'resto' && it.cuisine.length) {
-    const c = l.filter((x) => it.cuisine.some((w) => x.q.includes(w.replace(/s$/, ''))));
+    // Panel tour 28 (jeunes : « kebab ouvert » : 2 kebabs, sans Royal Food by Night, snack de nuit à Nice) : kebab, grec et snack se valent.
+    const exactC = (x) => +!it.cuisine.some((w) => x.q.includes(w.replace(/s$/, ''))), nuitC = (x) => +!/^Manger tard/.test(x.d || ''), niceC = (x) => +(!villeN && !` ${netRech(x.d)} `.includes(' nice '));
+    const c = l.filter((x) => it.cuisine.some((w) => (RE_SNACK_MOT.test(w) ? ['kebab', 'snack', 'grec'] : [w.replace(/s$/, '')]).some((v) => ` ${x.q} `.includes(v))))
+      .map((x, i) => [x, i]).sort((a, b) => exactC(a[0]) - exactC(b[0]) || nuitC(a[0]) - nuitC(b[0]) || niceC(a[0]) - niceC(b[0]) || a[1] - b[1]).map((x) => x[0]);
     if (c.length) l = c; else if (villeN) repli = true; else l = [];
   }
   // Panel tour 26 (concurrents : « glass club » ne trouvait pas le Glass Club, classé « Bar à cocktails » : le mot « club » écrasait le
@@ -812,7 +839,12 @@ function lieuxPourIntention(index, it, q = '', max = 8, statutDe = null) {
   // beach) passe avant le mot général (bar, club).
   const manque = (x, w) => !netRech(x.d).includes(w), general = (w) => w === 'bar' || w === 'club';
   const rang = (x) => (it.tard && !(x.a === 1 || /^Manger tard/.test(x.d || '')) ? 4 : 0) + precis.filter((w) => !general(w) && manque(x, w)).length * 6 + precis.filter((w) => general(w) && manque(x, w)).length * 2 + (it.type === 'club' && /^Club/.test(x.d) ? 0 : 1) + (it.sport && !/^Pub\b/.test(x.d || '') ? 1 : 0);
-  return { lieux: l.map((x, i) => [x, i]).sort((a, b) => (+!!a[0].ro) - (+!!b[0].ro) || rangSt(a[0]) - rangSt(b[0]) || finSt(a[0]) - finSt(b[0]) || nice(a[0]) - nice(b[0]) || rang(a[0]) - rang(b[0]) || a[1] - b[1]).map((x) => x[0]).slice(0, max), repli, statuts, fermes };
+  const tries = l.map((x, i) => [x, i]).sort((a, b) => (+!!a[0].ro) - (+!!b[0].ro) || rangSt(a[0]) - rangSt(b[0]) || finSt(a[0]) - finSt(b[0]) || nice(a[0]) - nice(b[0]) || rang(a[0]) - rang(b[0]) || a[1] - b[1]).map((x) => x[0]).slice(0, max);
+  // Panel tour 28 (jeunes : « on sort ce soir » sans ville : Nice, Monaco, Toulon mêlés) : sans ville, les lieux sont groupés par ville (Nice
+  // d'abord, puis les villes dans l'ordre où elles arrivent), l'ordre de chaque ville gardé.
+  // « tard » : l'heure de fermeture la plus tardive reste le premier critère.
+  const parVille = sansVilleSoir && !it.tard;
+  return { lieux: parVille ? grouperParVille(tries) : tries, repli, statuts, fermes, parVille };
 }
 // Panel tour 27 (curieux : « dress code jimmyz » : « No direct match », sans la fiche du Jimmy'z) : le nom d'un lieu tapé avec des mots que
 // Teufy n'a pas (dress code, entrée) : la fiche du lieu. Un mot de 4 lettres ou plus, entier dans le nom, ou début du nom collé (« jimmyz »
@@ -907,7 +939,9 @@ const VIDES_RECHERCHE = new Set(('i want looking look find party parties event e
   + ' fiesta fiestas festa feste serata serate evento eventi eventos una uno el los las il lo gli di del della per para con dove donde posso puedo ballare bailar voglio quiero cerco busco is are any some can i me my'
   // Panel tour 25 (curieux : « house music party » 1 résultat contre 27 pour « house », « techno music » 2 contre 15) : « musique » et
   // « nuit » des 6 langues (écrites en lettres latines) ne filtrent jamais le texte.
-  + ' music musics musique musiques musica musiche musicas musik nuit nuits notte notti')
+  + ' music musics musique musiques musica musiche musicas musik nuit nuits notte notti'
+  // Panel tour 28 (curieux : « ليلي » / « de nuit » pris pour une chose annoncée) : « nocturne » des 6 langues, jamais un mot cherché.
+  + ' nocturne nocturnes notturno notturna notturni nocturno nocturna nocturnos nightlife')
   .split(' '));
 // Panel tour 24 (jeunes : « shatta » perdait Honey Club X Shafro, Shafro #3 et Zona De Perreo ; « rap nice » perdait Brodinski et
 // mettait en tête une carte « ÉLECTRO · CLUB ») : une soirée appartient à TOUS ses styles, ceux de son classement (s) ET ceux écrits
@@ -1108,6 +1142,10 @@ const RE_PRIX_QUESTION = /(^| )(how much|combien|prix|tarifs?|price|prices|cost|
 const RE_SPECTACLE = /(^| )(spectacles?|cabarets?|theatre|theater|teatro|humou?r|comedy|stand up|one man show|opera|spettacol[oi]|espectaculos?)( |$)/;
 const RE_CONCERT = /(^| )(concerts?|jazz|gig|gigs|concierto|conciertos|concerto|concerti)( |$)/;
 const RE_TRANSPORT = /(^| )(derniers? (bus|tram|train|metro)|last (bus|tram|train)|night bus|bus de nuit|noctambus|ultimo (autobus|bus|treno|tren)|comment rentrer|rentrer chez moi|get home|how to get home|tornare a casa|volver a casa)( |$)/;
+// Panel tour 28 (curieux : « is it safe to go out in Nice at night » → une soirée de Nouvel An et l'étiquette « « it safe » ») : une question
+// de sécurité mène à la page Bien sortir (numéros d'urgence, conseils, rentrer), sans liste de soirées. Rien n'est noté sur les quartiers.
+const RE_SECURITE = /(^| )(safe|safety|unsafe|securite|secure|securise|securisee|danger|dangers|dangereux|dangereuse|dangerous|risque|risky|sicuro|sicura|sicurezza|pericoloso|pericolosa|seguro|segura|seguridad|peligroso|peligrosa)( |$)/;
+const PAGE_SECURITE = ['Bien sortir : sécurité et urgences', 'Going out safely: safety and emergencies', 'Uscire sicuri: sicurezza ed emergenze', 'Salir seguro: seguridad y emergencias', '安全出行：安全与紧急求助', 'الخروج بأمان: السلامة والطوارئ'];
 const PAGE_RENTRER = ['Bien sortir et rentrer', 'Going out and getting home safely', 'Uscire e rientrare sicuri', 'Salir y volver seguro', '安全出行与回家', 'الخروج والعودة بأمان'];
 const PAGES_CONFIANCE = { 'a-propos/': ['Qui est derrière Teufy', 'Who runs Teufy', 'Chi c’è dietro Teufy', 'Quién está detrás de Teufy', 'Teufy 是谁在运营', 'من يقف وراء Teufy'], 'bien-sortir/': ['Bien sortir : billets sans arnaque', 'Going out safely: tickets without scams', 'Uscire sicuri: biglietti senza truffe', 'Salir seguro: entradas sin estafas', '安全出行：避免票务诈骗', 'الخروج بأمان: تذاكر بلا احتيال'] };
 const TEXTES_PISTES = {
@@ -1115,6 +1153,7 @@ const TEXTES_PISTES = {
   sport: ['Teufy ne suit pas les matchs : voici les pubs et bars ouverts ce soir (la diffusion du match n’y est pas indiquée).', 'Teufy does not track matches: here are the pubs and bars open tonight (whether they show the game is not listed).', 'Teufy non segue le partite: ecco i pub e i bar aperti stasera (la trasmissione della partita non è indicata).', 'Teufy no sigue los partidos: aquí están los pubs y bares abiertos esta noche (no se indica si emiten el partido).', 'Teufy 不跟踪比赛：以下是今晚营业的酒吧（未注明是否转播比赛）。', 'لا يتابع Teufy المباريات: إليك الحانات المفتوحة الليلة (بث المباراة غير مذكور).'],
   prix: ['Le prix est écrit sur chaque soirée quand l’organisateur le publie ; les clubs ne publient pas toujours leur tarif d’entrée.', 'The price is shown on each party when the organiser publishes it; clubs do not always publish their entry fee.', 'Il prezzo è indicato su ogni serata quando l’organizzatore lo pubblica; i locali non pubblicano sempre il prezzo d’ingresso.', 'El precio aparece en cada fiesta cuando el organizador lo publica; los clubes no siempre publican su precio de entrada.', '主办方公布价格时，每场派对都会注明；夜店不一定公布入场价格。', 'يظهر السعر على كل حفلة عندما ينشره المنظم؛ لا تنشر النوادي دائمًا سعر الدخول.'],
   spectacle: ['Teufy recense les soirées et les sorties de nuit : les spectacles n’ont pas encore de rubrique à part.', 'Teufy lists parties and nights out: shows do not have their own section yet.', 'Teufy elenca le serate e le uscite notturne: gli spettacoli non hanno ancora una sezione.', 'Teufy recoge fiestas y salidas nocturnas: los espectáculos aún no tienen sección propia.', 'Teufy 收录派对和夜生活：演出暂无单独栏目。', 'يعرض Teufy الحفلات والسهرات: العروض ليس لها قسم خاص بعد.'],
+  securite: ['Teufy ne note pas la sécurité des quartiers : la page Bien sortir donne les numéros d’urgence, les conseils avant et pendant la soirée, et comment rentrer.', 'Teufy does not rate how safe neighbourhoods are: the Going out safely page gives emergency numbers, tips before and during the night, and how to get home.', 'Teufy non valuta la sicurezza dei quartieri: la pagina Uscire sicuri dà i numeri di emergenza, i consigli prima e durante la serata e come rientrare.', 'Teufy no evalúa la seguridad de los barrios: la página Salir seguro da los números de emergencia, consejos antes y durante la noche y cómo volver.', 'Teufy 不评估街区安全：“安全出行”页面提供紧急电话、出门前和派对中的建议，以及如何回家。', 'لا يقيّم Teufy أمان الأحياء: صفحة الخروج بأمان تعطي أرقام الطوارئ، ونصائح قبل السهرة وخلالها، وكيف تعود.'],
   transport: ['Teufy n’a pas les horaires des bus : chaque fiche de soirée dit comment y aller et rentrer, avec le lien du réseau officiel quand on le connaît.', 'Teufy does not have bus timetables: each party page says how to get there and back, with the official network link when we know it.', 'Teufy non ha gli orari degli autobus: ogni scheda serata dice come arrivare e tornare, con il link della rete ufficiale quando lo conosciamo.', 'Teufy no tiene los horarios de los autobuses: cada ficha de fiesta dice cómo llegar y volver, con el enlace de la red oficial cuando lo conocemos.', 'Teufy 没有公交时刻表：每个派对页面都会说明如何前往和返回，并在已知时附上官方交通网络链接。', 'لا يملك Teufy مواعيد الحافلات: كل صفحة حفلة توضح كيف تذهب وتعود، مع رابط الشبكة الرسمية عندما نعرفه.'],
   confiance: ['Qui est derrière Teufy, et comment acheter ses billets sans arnaque :', 'Who runs Teufy, and how to buy tickets without getting scammed:', 'Chi c’è dietro Teufy, e come comprare i biglietti senza truffe:', 'Quién está detrás de Teufy, y cómo comprar entradas sin estafas:', '谁在运营 Teufy，以及如何避免票务诈骗：', 'من يقف وراء Teufy، وكيف تشتري التذاكر بلا احتيال:'],
 };
@@ -1122,6 +1161,7 @@ function pistesHonnetes(q, L) {
   const m = ` ${String(q || '')} `, i = indiceLangue(L), r = raccourcisRecherche(L), page = (u) => [u, r.find((x) => x[2] === u)?.[1] || u];
   if (RE_ARNAQUE.test(m)) return { info: TEXTES_PISTES.confiance[i], pages: Object.entries(PAGES_CONFIANCE).map(([u, n]) => [u, n[i]]) };
   if (RE_ENFANTS.test(m)) return { info: TEXTES_PISTES.enfants[i], pages: [page('activites/')], seul: true }; // panel tour 27 : ni soirées de club ni afters
+  if (RE_SECURITE.test(m)) return { info: TEXTES_PISTES.securite[i], pages: [['bien-sortir/', PAGE_SECURITE[i]]], seul: true };
   if (RE_SPORT.test(m)) return { info: TEXTES_PISTES.sport[i], pages: [page('clubs-bars/')], sport: true };
   if (RE_SPECTACLE.test(m)) return { info: TEXTES_PISTES.spectacle[i], pages: [page('activites/'), page('festivals/')] };
   if (RE_TRANSPORT.test(m)) return { info: TEXTES_PISTES.transport[i], pages: [['bien-sortir/', PAGE_RENTRER[i]]] };
@@ -1272,6 +1312,8 @@ const TEXTES_COUCHE = {
   depart: ['Accès rapides', 'Quick links', 'Accesso rapido', 'Accesos rápidos', '快捷入口', 'روابط سريعة'],
   // Panel tour 23 : jamais d'horaire deviné ; une phrase courte annoncée au lecteur d'écran (pas toute la liste).
   sansHoraire: ['Horaires non confirmés', 'Hours not confirmed', 'Orari non confermati', 'Horario sin confirmar', '营业时间未确认', 'مواعيد غير مؤكدة'], // contrôle terrain 09/12 : même libellé que /ce-soir/ (TXT.js.nonConfirmes)
+  mixte: ['Aucun lieu ouvert ce soir d’après les horaires publiés ; pour les autres, horaires non confirmés : appelle avant.', 'No place is open tonight according to published hours; for the others, hours are not confirmed: call ahead.', 'Nessun locale aperto stasera secondo gli orari pubblicati; per gli altri, orari non confermati: chiama prima.', 'Ningún local abre esta noche según el horario publicado; para los demás, horario sin confirmar: llama antes.', '根据公布的营业时间，今晚没有场所营业；其他场所营业时间未确认：请先致电。', 'لا مكان مفتوح الليلة حسب المواعيد المنشورة؛ والبقية مواعيدها غير مؤكدة: اتصل قبل الذهاب.'],
+  inconnus: ['Horaires non confirmés : appelle avant d’y aller.', 'Hours not confirmed: call before you go.', 'Orari non confermati: chiama prima di andare.', 'Horario sin confirmar: llama antes de ir.', '营业时间未确认：出发前请先致电。', 'المواعيد غير مؤكدة: اتصل قبل الذهاب.'],
   aucunOuvert: ['Aucun de ces lieux n’est ouvert ce soir d’après ses horaires publiés.', 'None of these places is open tonight according to their published hours.', 'Nessuno di questi locali è aperto stasera secondo gli orari pubblicati.', 'Ninguno de estos locales abre esta noche según su horario publicado.', '根据公布的营业时间，这些场所今晚都不营业。', 'لا يفتح أي من هذه الأماكن الليلة حسب مواعيده المنشورة.'],
   nres: ['{n} résultats', '{n} results', '{n} risultati', '{n} resultados', '{n} 个结果', '{n} نتيجة'],
 };
@@ -1283,15 +1325,36 @@ const ANNONCE_PROCHES = { fr: 'Rien d’exact ; {n} pistes proches proposées', 
 // des lieux tous fermés ce soir ne comptent pas comme des résultats ; on le dit. Une recherche de nourriture (nourriture) n'ajoute
 // jamais de soirées « pistes proches » à l'annonce (« kebab 3h nice » : 4 morceaux, dont 34 soirées sans rapport).
 const ANNONCE_FERMES = { fr: ['Aucun lieu ouvert ce soir ; 1 lieu proposé', 'Aucun lieu ouvert ce soir ; {n} lieux proposés'], en: ['No place open tonight; 1 place suggested', 'No place open tonight; {n} places suggested'], it: ['Nessun locale aperto stasera; 1 locale proposto', 'Nessun locale aperto stasera; {n} locali proposti'], es: ['Ningún local abierto esta noche; 1 local propuesto', 'Ningún local abierto esta noche; {n} locales propuestos'], zh: ['今晚没有营业的场所；推荐 1 个场所', '今晚没有营业的场所；推荐 {n} 个场所'], ar: ['لا مكان مفتوح الليلة؛ مكان واحد مقترح', 'لا مكان مفتوح الليلة؛ مكانان مقترحان', 'لا مكان مفتوح الليلة؛ {n} أماكن مقترحة', 'لا مكان مفتوح الليلة؛ {n} مكانًا مقترحًا'] };
+// Panel tour 28 (autres : « Aucun lieu ouvert ce soir » annoncé pour des restos aux horaires inconnus) : horaires non publiés = inconnu,
+// jamais « fermé ».
+const ANNONCE_INCONNUS = { fr: ['1 lieu proposé, horaires non confirmés : appelle avant', '{n} lieux proposés, horaires non confirmés : appelle avant'], en: ['1 place suggested, hours not confirmed: call ahead', '{n} places suggested, hours not confirmed: call ahead'], it: ['1 locale proposto, orari non confermati: chiama prima', '{n} locali proposti, orari non confermati: chiama prima'], es: ['1 local propuesto, horario sin confirmar: llama antes', '{n} locales propuestos, horario sin confirmar: llama antes'], zh: ['推荐 1 个场所，营业时间未确认：请先致电', '推荐 {n} 个场所，营业时间未确认：请先致电'], ar: ['مكان واحد مقترح، المواعيد غير مؤكدة: اتصل قبل الذهاب', 'مكانان مقترحان، المواعيد غير مؤكدة: اتصل قبل الذهاب', '{n} أماكن مقترحة، المواعيد غير مؤكدة: اتصل قبل الذهاب', '{n} مكانًا مقترحًا، المواعيد غير مؤكدة: اتصل قبل الذهاب'] };
+// Trois états des lieux montrés avec « ce soir / ouvert » : un lieu ouvert, tous fermés d'après leurs horaires publiés (aucunOuvert), ou
+// au moins un lieu sans horaires publiés et aucun ouvert (inconnus). pi : résultat de lieuxPourIntention ; it : intention.
+function etatOuvertureLieux(lieux, pi, it) {
+  const l = Array.isArray(lieux) ? lieux : [], rien = { aucunOuvert: false, inconnus: false };
+  if (!it?.ceSoir || !pi || !(pi.statuts?.size > 0 || pi.fermes > 0)) return rien;
+  const cls = (x) => pi.statuts?.get?.(x)?.cls || '';
+  if (l.some((x) => ['ouvert', 'soiree', 'bientot'].includes(cls(x)))) return rien;
+  const sans = l.filter((x) => !cls(x)).length;
+  return { aucunOuvert: !sans && (l.length > 0 || pi.fermes > 0), inconnus: sans > 0, mixte: sans > 0 && (sans < l.length || pi.fermes > 0) };
+}
+// Phrase au-dessus des lieux : tous fermés, tous inconnus, ou les deux (« fermé ce soir » pour les uns, « appelle avant » pour les autres).
+function texteOuvertureLieux(e, L) {
+  if (!e) return '';
+  if (e.aucunOuvert) return texteCouche('aucunOuvert', L);
+  if (e.mixte) return texteCouche('mixte', L);
+  return e.inconnus ? texteCouche('inconnus', L) : '';
+}
 const ANNONCE_SUITE = { fr: ['1 soirée à venir', '{n} soirées à venir'], en: ['1 upcoming party', '{n} upcoming parties'], it: ['1 serata in arrivo', '{n} serate in arrivo'], es: ['1 fiesta próxima', '{n} fiestas próximas'], zh: ['1 场即将举行的派对', '{n} 场即将举行的派对'], ar: ['حفلة قادمة واحدة', 'حفلتان قادمتان', '{n} حفلات قادمة', '{n} حفلة قادمة'] };
 // r : { soirees, exactes (les soirées répondent sans élargir), lieux, repli, ville, artistes, pages, direct, aucunOuvert, nourriture,
 // sansSoirees (soirées non montrées : question d'enfants, de match) }.
 function texteAnnonceCouche(r, L) {
-  const nS = r.exactes && !r.sansSoirees ? r.soirees : 0, nL = (r.repli || r.aucunOuvert ? 0 : r.lieux - (r.horsSaison || 0)) + (r.ouvertsJour || 0), n = nS + nL + (r.artistes || 0);
+  const nS = r.exactes && !r.sansSoirees ? r.soirees : 0, nL = (r.repli || r.aucunOuvert || r.inconnus ? 0 : r.lieux - (r.horsSaison || 0)) + (r.ouvertsJour || 0), n = nS + nL + (r.artistes || 0);
   const parts = [];
   if (n) parts.push(accordResultats(texteCouche('nres', L).replace('{n}', n), n));
   if (r.repli && r.lieux) parts.push((ANNONCE_REPLI[L] || ANNONCE_REPLI.fr).replace('{n}', r.lieux).replace('{v}', r.ville || ''));
   else if (r.aucunOuvert && r.lieux) parts.push(formePluriel(ANNONCE_FERMES[L] || ANNONCE_FERMES.fr, L, r.lieux));
+  else if (r.inconnus && r.lieux) parts.push(formePluriel(ANNONCE_INCONNUS[L] || ANNONCE_INCONNUS.fr, L, r.lieux));
   if (!r.exactes && r.soirees && !n && !r.nourriture && !r.sansSoirees) parts.push(parts.length ? formePluriel(ANNONCE_SUITE[L] || ANNONCE_SUITE.fr, L, r.soirees) : (ANNONCE_PROCHES[L] || ANNONCE_PROCHES.fr).replace('{n}', r.soirees));
   return parts.length ? parts.join(L === 'zh' ? '；' : L === 'fr' ? ' ; ' : '; ') : texteRubriques(L, r.pages || PAGES_PISTES.length, (r.pages || 0) > 0);
 }
@@ -2297,7 +2360,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     // en tête (trier, rangStyle), au lieu de ne garder que le style principal (Honey Club X Shafro perdu pour « shatta »).
     for (const c of cartes) {
       const p = c.dataset.prix === '' ? null : +c.dataset.prix;
-      const ok = !finies.has(c) && dansQuand(c)
+      const ok = !(reponseSeule && etat.q) && !finies.has(c) && dansQuand(c)
         && texteOk(c)
         && (!etat.ville.size || etat.ville.has(c.dataset.ville))
         && styleOkRech(etat.style, (c.dataset.styles || '').split(' '), texteVisible(c))
@@ -2367,7 +2430,8 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
         const fl = document.documentElement.dir === 'rtl' ? '←' : '→';
         b.replaceChildren(...(h?.info ? [Object.assign(document.createElement('span'), { className: 'rac-info', textContent: h.info })] : []), ...liens.map(([u, n], i) => { const a = document.createElement('a'); a.className = i ? 'bouton contour' : 'bouton'; a.href = `${lienLang(u)}`; a.textContent = `${n} ${fl}`; return a; })); b.hidden = false;
       } else if (b) b.hidden = true;
-    } catch { /* facultatif */ }
+      teteReponse(); // panel tour 28 : même réponse que la couche, en tête
+    } catch { /* facultatif (index pas encore chargé) */ }
     // Vue Favoris : les favoris des autres pages comptent aussi (23/11 : « 0 soirées » affiché à côté de favoris listés plus bas).
     const nbVus = visibles + (typeof horsPage !== 'undefined' ? horsPage.length : 0);
     document.querySelectorAll('.nb-res').forEach((p) => { p.dataset.base = p.textContent = etat.q ? (!visibles ? '' : accordResultats((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles)) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
@@ -2545,7 +2609,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // l'écran) : le PREMIER bloc visible de la réponse dans l'ordre de la page (lieux en tête, « Compris », piste, message, liste), jamais un
   // bloc placé plus bas. Rappelé une fois quand les lieux arrivent (chargement de l'index), dans les 4 s qui suivent Entrée.
   function premierBlocReponse() {
-    const vus = ['#autres-res.en-tete', '.compris', '#rac-res', '#aucune', '.liste'].map((x) => document.querySelector(x)).filter((e) => e && !e.hidden && e.offsetParent !== null);
+    const vus = ['#reponse-res', '#autres-res.en-tete', '.compris', '#rac-res', '#aucune', '.liste'].map((x) => document.querySelector(x)).filter((e) => e && !e.hidden && e.offsetParent !== null);
     return vus.sort((a, b) => (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1))[0] || null;
   }
   function allerReponse() { premierBlocReponse()?.scrollIntoView({ behavior: 'auto', block: 'start' }); }
@@ -2624,7 +2688,13 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (visibles && liste && trouves.length && trouves.every((x) => festivalHorsSaison(x, auj))) { if (liste.nextElementSibling !== bloc) liste.after(bloc); }
       else if (aucune && bloc.previousElementSibling !== aucune) aucune.after(bloc); }
     const titreBloc = parIntention.repli ? texteCouche('restosA', langueCourte()).replace('{v}', it.villeNom) : enTete && !intentionLieu(q) ? (T.suggOuverts || texteCouche('lieux', langueCourte())) : enTete ? texteCouche('lieux', langueCourte()) : visibles ? (T.aussi || 'Aussi sur Teufy') : (T.pasDeSoireeMais || 'Pas de soirée à venir, mais sur Teufy');
-    bloc.innerHTML = trouves.length ? `<p class="pied-titre">${echap(titreBloc)}</p><div class="autres-liste">${trouves.map((x) => `<a class="autre${x.i ? ' avec-vignette' : ''}${x.ro ? ' couche-ferme' : ''}" href="${RACINE}${PRE}${x.u}">${x.i ? `<img class="couche-vignette" src="${RACINE}${x.i}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${nomIndex(x.n, langueCourte()).replace(/[<>&]/g, '')}</b><small>${[descIndex(x.d, langueCourte()), texteStatutIndex(parIntention, x, langueCourte()), texteSaisonFestival(x, auj, langueCourte(), T.locale), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · ').replace(/[<>&]/g, '')}</small><span aria-hidden="true">→</span></a>`).join('')}</div>` : '';
+    const lienAutre = (x) => `<a class="autre${x.i ? ' avec-vignette' : ''}${x.ro ? ' couche-ferme' : ''}" href="${RACINE}${PRE}${x.u}">${x.i ? `<img class="couche-vignette" src="${RACINE}${x.i}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${nomIndex(x.n, langueCourte()).replace(/[<>&]/g, '')}</b><small>${[descIndex(x.d, langueCourte()), texteStatutIndex(parIntention, x, langueCourte()), texteSaisonFestival(x, auj, langueCourte(), T.locale), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · ').replace(/[<>&]/g, '')}</small><span aria-hidden="true">→</span></a>`;
+    // Panel tour 28 : trois états (ouvert, fermé d'après les horaires publiés, inconnu) ; sans ville tapée, un groupe par ville.
+    const eo = parIntention.lieux.length ? etatOuvertureLieux(trouves, parIntention, it) : {}, phraseOuv = texteOuvertureLieux(eo, langueCourte());
+    const grpV = parIntention.parVille && trouves === parIntention.lieux ? groupesVille(trouves) : [];
+    bloc.innerHTML = !trouves.length ? '' : grpV.length > 1 ? grpV.map(([v, l], i) => `<p class="pied-titre"${i ? ' style="margin-top:14px"' : ''}>${echap(`${titreBloc} · ${v}`)}</p><div class="autres-liste">${l.map(lienAutre).join('')}</div>`).join('')
+      : `<p class="pied-titre">${echap(titreBloc)}</p>${phraseOuv ? `<p class="rac-info">${echap(phraseOuv)}</p>` : ''}<div class="autres-liste">${trouves.map(lienAutre).join('')}</div>`;
+    try { teteReponse(); } catch { /* facultatif */ }
     if (allerVersLieux && Date.now() - allerVersLieux < 4000) { allerVersLieux = 0; requestAnimationFrame(allerReponse); }
   }
   let allerVersLieux = 0, nbLieuxTete = 0;
@@ -2683,8 +2753,11 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   document.addEventListener('click', (e) => { if (!e.target.closest('.recherche')) document.querySelectorAll('.sugg').forEach((p) => { p.hidden = true; }); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape') document.querySelectorAll('.sugg').forEach((p) => { p.hidden = true; }); });
   function interpreter() {
-    restaurer(); compris = null; prixMaxTape = null;
+    restaurer(); compris = null; prixMaxTape = null; reponseSeule = false;
     if (!etat.q || !cartes.length) return; // sans ville, style, moment ni prix reconnus : recherche texte classique (plus bas)
+    // Panel tour 28 (curieux : « what to do with kids in Nice » : la phrase honnête, puis 35 soirées de club ; « is it safe… » : une soirée) :
+    // enfants, sécurité : la réponse dédiée seule (teteReponse), aucune soirée ni étiquette.
+    if (pistesHonnetes(netRech(etat.q), langueCourte())?.seul) { reponseSeule = true; return; }
     // Panel tour 23 : la phrase est lue par comprendreRecherche, LA MÊME lecture que la couche de la loupe (mêmes résultats).
     const c = comprendreRecherche(etat.q, { jPlus, dow, noms: [...cartes.map((k) => k.dataset.q), ...(INDEX || []).map((x) => x.q)] });
     const { lu } = c;
@@ -2716,7 +2789,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const etiquettes = [...new Set([o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand === 'jourSem' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(jPlus((o.jourSem - dow + 7) % 7) + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || o.quand : '',
       ...[...o.ville].map((v) => document.querySelector(`.filtres .groupe[data-filtre="ville"] button[data-v="${v}"]`)?.textContent.trim() || v),
       ...[...o.style].map((v) => document.querySelector(`.filtres .groupe[data-filtre="style"] button[data-v="${v}"]`)?.textContent.trim() || v),
-      o.prix ? btn('prix', o.prix) || '' : '', prixMaxTape ? pucePrix(langueCourte(), prixMaxTape) : '', o.q.includes('teufyafter') ? (RACCOURCIS.find((r) => r[2] === 'after/')?.[1] || 'After') : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.includes('teufynouvelan') ? (RACCOURCIS.find((r) => r[2] === 'nouvel-an/')?.[1] || 'Nouvel An') : '', o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim()} »` : ''].filter(Boolean))];
+      o.prix ? btn('prix', o.prix) || '' : '', prixMaxTape ? pucePrix(langueCourte(), prixMaxTape) : '', o.q.includes('teufyafter') ? (RACCOURCIS.find((r) => r[2] === 'after/')?.[1] || 'After') : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.includes('teufynouvelan') ? (RACCOURCIS.find((r) => r[2] === 'nouvel-an/')?.[1] || 'Nouvel An') : '', etiquetteMots(o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim(), [...cartes.map((k) => k.dataset.q), ...(INDEX || []).map((x) => x.q)]) ? `« ${o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim()} »` : ''].filter(Boolean))];
     compris = { etiquettes, proche: !!raison && raison !== 'mots', raison, c, honnete: textePasCeSoir(c, raison, langueCourte()) || texteSansMot(c, raison, langueCourte(), lieuxCompris(etat.q)) || texteVoisines(c, raison, langueCourte()), restos: /\s(restaurant|restaurants|resto|restos|manger|diner|bouffe|kebab|pizza)\s/.test(` ${etat.qBrut.toLowerCase()} `) };
   }
   // Panel tour 7 (jeunes) : une recherche tapée qui ne trouve rien à cause des filtres déjà posés (ville, style, date, prix,
@@ -2778,29 +2851,18 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // La loupe ouvre la couche par-dessus la page (script de l'en-tête, focus dans le geste) ; ici, les résultats instantanés : pistes
   // (rubriques), lieux, soirées (index léger site/recherche-soirees.json chargé à la première ouverture), artistes. Entrée : la
   // rubrique qui répond, sinon la recherche complète (sur place sur l'accueil, sinon l'accueil avec ?q=).
-  const couche = document.getElementById('couche-rech'), champC = document.getElementById('couche-q');
-  if (couche && champC) {
-    const resC = couche.querySelector('.couche-res'), formC = couche.querySelector('form');
-    let SOIREES_IDX = null, chargement = null, minuteurC = 0;
-    const charger = () => (chargement ||= Promise.all([
-      INDEX ? Promise.resolve(INDEX) : fetch(`${RACINE}site/recherche.json`).then((r) => r.json()).then((x) => { INDEX ||= indexSaison(x, auj); }).catch(() => { INDEX ||= []; }),
-      fetch(`${RACINE}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { SOIREES_IDX = Array.isArray(x) ? x : []; }).catch(() => { SOIREES_IDX = []; }),
-    ]));
-    const L = langueCourte(), RTL = document.documentElement.dir === 'rtl' || L === 'ar';
-    const fmtJour = (j) => { try { return new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${j}T12:00:00Z`)); } catch { return j; } };
-    // Panel tour 23 (concurrents, autres) : prix écrits comme sur les cartes (« 15,99 € », jamais « 15.99 € ») ; en arabe, chaque morceau
-    // isolé (<bdi>) pour que « 5 € · Nice » ne s'affiche pas « € Nice · 5 », et la flèche dans le sens de lecture.
-    const fmtPrix = (p) => { try { return `${new Intl.NumberFormat(localePrix(T.locale || 'fr-FR'), { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p)} €`; } catch { return `${p} €`; } };
-    const ligne = (u, n, d, cls = '', img = '') => `<a class="couche-ligne${cls}${img ? ' avec-vignette' : ''}" href="${echapper(u)}">${img ? `<img class="couche-vignette" src="${echapper(img)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${echapper(n)}</b>${d ? `<small>${(Array.isArray(d) ? d : [d]).filter(Boolean).map((x) => `<bdi>${echapper(x)}</bdi>`).join(' · ')}</small>` : ''}<span aria-hidden="true">${RTL ? '←' : '→'}</span></a>`;
-    const section = (titre, html) => (html ? `<section class="couche-bloc"><h2>${echapper(titre)}</h2>${html}</section>` : '');
-    const pagesHtml = () => pistesPages(L).map(([u, n]) => ligne(`${RACINE}${PRE}${u}`, n, MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')).join('');
-    const statutC = couche.querySelector('.couche-statut');
-    let minuteurStatut = 0;
-    const annoncer = (txt) => { clearTimeout(minuteurStatut); minuteurStatut = setTimeout(() => { if (statutC && statutC.textContent !== txt) statutC.textContent = txt; }, 400); };
-    const ctxSoirees = () => ({ auj, jPlus, dow, vendredi, dimanche, maintenant, duree: DUREE, trouveTexte, unSeulMot: (x) => motsUtiles(x).filter((m) => !court(m)).length === 1, trouveExact: (t, q) => trouveTexte(t, q, false), noms: [...(SOIREES_IDX || []).map((x) => x.q), ...(INDEX || []).map((x) => x.q)], nomsClubs: clubsConnus() });
-    function rendre() {
-      const brut = champC.value.trim(), q = aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim());
-      if (q.length < 2) { resC.innerHTML = section(texteCouche('depart', L), `${ligne(lienLang('ce-soir/'), (PISTES_RECHERCHE[L] || PISTES_RECHERCHE.fr)[0], MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')}${pagesHtml()}`); annoncer(''); return; }
+  // --- Réponse d'une recherche (panel tour 28, curieux et jeunes : « dress code jimmyz », « summer festival », « monaco samedi », « marché de
+  // Noël » : la loupe donnait la bonne réponse, la liste complète après Entrée disait « Aucune soirée pour … ») : UNE seule fonction lit la
+  // phrase et calcule la réponse (phrase dédiée, rubriques, lieux, lieux ouverts ce jour-là, festivals du guide, soirées) ; la couche de la
+  // loupe l'affiche, et la liste complète en reprend la tête (teteReponse) avant ses soirées.
+  let SOIREES_IDX = null, chargement = null;
+  const charger = () => (chargement ||= Promise.all([
+    INDEX ? Promise.resolve(INDEX) : fetch(`${RACINE}site/recherche.json`).then((r) => r.json()).then((x) => { INDEX ||= indexSaison(x, auj); }).catch(() => { INDEX ||= []; }),
+    fetch(`${RACINE}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { SOIREES_IDX = Array.isArray(x) ? x : []; }).catch(() => { SOIREES_IDX = []; }),
+  ]));
+  const ctxSoirees = () => ({ auj, jPlus, dow, vendredi, dimanche, maintenant, duree: DUREE, trouveTexte, unSeulMot: (x) => motsUtiles(x).filter((m) => !court(m)).length === 1, trouveExact: (t, q) => trouveTexte(t, q, false), noms: [...(SOIREES_IDX || []).map((x) => x.q), ...(INDEX || []).map((x) => x.q)], nomsClubs: clubsConnus() });
+  function reponseRecherche(brut, L) {
+      const q = aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim());
       const pages = [];
       const ajouterPage = (u, n) => { if (u && n && !pages.some((p) => p[0] === u)) pages.push([u, n]); };
       const cv = clubsDeLaVille(q); if (cv) ajouterPage(lienClubsVille(cv, q), nomClubsVille(cv, q, L));
@@ -2826,7 +2888,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const trouve = exactTrouve ? (x) => exact(x.q) : soireeExacte ? () => false : (x) => mots.length > 0 && mots.every((m) => contient(netRech(`${x.n} ${x.d}`), m));
       const lieux0 = honnete?.seul ? [] : pi.lieux.length ? pi.lieux : ordreFermes((INDEX || []).filter((x) => !/^artistes\//.test(x.u) && !lieuHorsSujet(x, q) && trouve(x)).sort((a, b) => rangNom(a.n, q) - rangNom(b.n, q)), auj).slice(0, 5);
       const nommes = !lieux0.length && !honnete?.seul && mots.length > 1 ? lieuxNommes(INDEX, mots).slice(0, 3) : [], lieux = [...(nommes.length ? nommes : lieux0)]; // panel tour 27
-      const artistes = (INDEX || []).filter((x) => /^artistes\//.test(x.u) && trouve(x)).slice(0, 2);
+      const artistes = honnete?.seul ? [] : (INDEX || []).filter((x) => /^artistes\//.test(x.u) && trouve(x)).slice(0, 2);
       // Panel tour 27 : festivals (voir festivalsDuGuide) ; « jazz » seul (seulement des festivals de juillet) : les concerts à venir aussi.
       let concertSeul = '';
       const motsFest = q.split(' ').filter((w) => !RE_FESTIVAL_MOT.test(` ${w} `));
@@ -2836,31 +2898,91 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       else if (festStyle.length) lieux.splice(0, lieux.length, ...lieux.filter((x) => !festStyle.includes(x)));
       if (!soirees.length && lieux.length && lieux.every((x) => festivalHorsSaison(x, auj)) && RE_CONCERT.test(` ${q} `) && !/(^| )concerts?( |$)/.test(` ${q} `)) {
         const s2 = soireesCouche(SOIREES_IDX || [], `concert ${norm(brut)}`, ctxSoirees()); if (s2.length) { soirees = s2; concertSeul = q; } }
-      const statutTxt = (x) => texteStatutIndex(pi, x, L);
       // Panel tour 24 (« club in Cannes tonight » : toutes les boîtes de Cannes fermées ce mercredi d'après leurs horaires) : on le dit.
-      const aucunOuvert = (pi.statuts.size > 0 || pi.fermes > 0) && it?.ceSoir && !lieux.some((x) => ['ouvert', 'soiree', 'bientot'].includes(pi.statuts.get(x)?.cls));
-      const blocLieux = section(pi.repli ? texteCouche('restosA', L).replace('{v}', it.villeNom) : it && !itMot && pi.lieux.length ? (T.suggOuverts || texteCouche('lieux', L)) : texteCouche('lieux', L), (aucunOuvert && (lieux.length || pi.fermes) ? `<p class="couche-info">${echapper(texteCouche('aucunOuvert', L))}</p>` : '') + lieux.map((x) => ligne(`${RACINE}${PRE}${x.u}`, nomIndex(x.n, L), [descIndex(x.d, L), statutTxt(x), texteSaisonFestival(x, auj, L, T.locale), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)], x.ro || festivalHorsSaison(x, auj) ? ' couche-ferme' : '', x.i ? `${RACINE}${x.i}` : '')).join('') + artistes.map((x) => ligne(`${RACINE}${PRE}${x.u}`, x.n, descIndex(x.d, L))).join('')
-        + (festStyle.length ? ligne(`${RACINE}${PRE}festivals/`, RACCOURCIS.find((r) => r[2] === 'festivals/')?.[1] || 'Festivals', MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page') : '')); // panel tour 27 : une ligne, en fin
+      // Panel tour 28 (jeunes, autres : « resto ouvert ce soir nice » : « Aucun de ces lieux n'est ouvert ce soir » au-dessus de 6 restos
+      // « Horaires non confirmés ») : trois états, ouvert, fermé (horaires publiés), inconnu ; « aucun ouvert » seulement si chaque lieu
+      // montré a des horaires publiés ; sinon « horaires non confirmés, appelle avant ».
+      const etatOuv = etatOuvertureLieux(lieux, pi, it), { aucunOuvert, inconnus } = etatOuv, ouverture = texteOuvertureLieux(etatOuv, L);
       // Panel tour 25 : « Pas de soirée hip hop ce soir ; les prochaines : », « Pas de « jazz » annoncé pour l'instant ; autres soirées proches : ».
       // Panel tour 26 : que des soirées d'un autre style : pas « les prochaines » du style, mais « Pas de soirée X annoncée. Autres idées : ».
       const styleSeul = soirees.length && !soirees.bons ? (soirees.c?.lu || []).find((k) => SYN_RECHERCHE.style[k]) : '';
       const honneteSoirees = concertSeul ? (PAS_DE_CONCERT[L] || PAS_DE_CONCERT.fr).replace('{m}', concertSeul) : styleSeul && !(soirees.c?.mots || []).length ? (SANS_STYLE[L] || SANS_STYLE.fr).replace('{s}', styleSeul) : soirees.length ? textePasCeSoir(soirees.c, soirees.raison, L) || texteVoisines(soirees.c, soirees.raison, L) : '', sansMot = soirees.length && !nommes.length ? texteSansMot(soirees.c, soirees.raison, L, lieux) : ''; // « jazz » : dit en premier
-      // Panel tour 27 (« bar de tapas en Niza » : les soirées de Nice sous Magnolia, sans rien dire) : des soirées élargies sans phrase sont
-      // annoncées « Autres soirées : ».
-      const proche = honneteSoirees ? `<p class="couche-info">${echapper(honneteSoirees)}</p>` : soirees.length && soirees.raison === 'mots' && !sansMot ? `<p class="couche-info">${echapper(AUTRES_SOIREES[L] || AUTRES_SOIREES.fr)}</p>` : soirees.length && soirees.raison && soirees.raison !== 'mots' ? `<p class="couche-info">${echapper(T['elargi_' + soirees.raison] ? `${String(T.proches || '').replace(/\s*[:：]\s*$/, '')} (${T['elargi_' + soirees.raison]})` : String(T.proches || '').replace(/\s*[:：]\s*$/, ''))}</p>` : '';
       // Panel tour 27 (« kebab 3h nice », « resto ouvert ce soir nice » : 6 soirées de club sous les restos) : une recherche de nourriture
       // ne montre des soirées que si elles répondent vraiment (jamais des « pistes proches » sans rapport).
       const nourriture = itMot?.type === 'resto' && !itMot.soiree, sansSoirees = !!honnete?.seul || ((nourriture || !!honnete?.sport || nommes.length > 0) && !!soirees.raison && soirees.raison !== 'ville-precise');
-      const blocSoirees = sansSoirees ? '' : section(texteCouche('soirees', L), proche + soirees.map((x, i) => (i && i === soirees.bons ? `<p class="couche-info">${echapper(AUTRES_IDEES[L] || AUTRES_IDEES.fr)}</p>` : '') + ligne(`${RACINE}${PRE}soiree/${x.u}/`, x.n, [jourCouche(x, { jPlus, auj }, L, fmtJour), x.v, x.p != null ? (x.p === 0 ? texteCouche('gratuit', L) : fmtPrix(x.p)) : '', texteOrganise(x, q, L), texteAutreStyle(soirees.o?.style, x.s, x.g, L, x.n, soirees.c?.lu)], '', x.a ? `${RACINE}${x.a}` : '')).join(''));
-      const blocPages = section(texteCouche('pages', L), pages.map(([u, n]) => ligne(`${RACINE}${PRE}${u}`, n, MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')).join(''));
       const lieuxDabord = it && !it.soiree && (itMot || pi.lieux.length);
       // Panel tour 27 : « samedi à Monaco » sans soirée ce jour-là : les lieux ouverts ce soir-là (horaires publiés).
       const cJ = soirees.c, kV = (cJ?.lu || []).find((k) => VILLES_CLUBS[k]), oJ = !itMot && cJ && cJ.quand === 'date' && cJ.jourSem != null && kV && !cJ.style.size && soirees.raison && soirees.raison !== 'ville-precise' && INDEX
         ? lieuxOuvertsLeJour(INDEX, VILLES_CLUBS[kV][1], cJ.jourSem || 7, String(cJ.date).slice(5)) : [];
       const nomJour = oJ.length ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(`${cJ.date}T12:00:00Z`)) : '';
-      const blocJour = oJ.length ? section((OUVERTS_JOUR[L] || OUVERTS_JOUR.fr).replace('{j}', nomJour).replace('{v}', VILLES_CLUBS[kV][1]), oJ.map((o) => ligne(`${RACINE}${PRE}${o.x.u}`, nomIndex(o.x.n, L), [descIndex(o.x.d, L), `${heureLangue(o.de === '24:00' ? '00:00' : o.de, L)} – ${heureLangue(o.a, L)}`], '', o.x.i ? `${RACINE}${o.x.i}` : '')).join('')) : '';
-      const info = guideFest.length ? FESTIVALS_GUIDE[L] || FESTIVALS_GUIDE.fr : RE_MARCHE_NOEL.test(q) ? texteSugg('marche', L) : RE_CULTURE.test(q) ? texteSugg('culture', L) : honnete?.info ? honnete.info : sansMot || (nommes.length ? DETAIL_LIEU[L] || DETAIL_LIEU.fr : RE_LGBT.test(q) && !lieux.length ? texteSugg('lgbt', L) : '');
+      const titreJour = oJ.length ? (OUVERTS_JOUR[L] || OUVERTS_JOUR.fr).replace('{j}', nomJour).replace('{v}', VILLES_CLUBS[kV][1]) : '';
+      // Réponse dédiée : une phrase qui répond à la question elle-même (pas « autres soirées »). La liste complète la reprend en tête.
+      const infoDediee = guideFest.length ? FESTIVALS_GUIDE[L] || FESTIVALS_GUIDE.fr : RE_MARCHE_NOEL.test(q) ? texteSugg('marche', L) : RE_CULTURE.test(q) ? texteSugg('culture', L) : honnete?.info ? honnete.info : nommes.length ? DETAIL_LIEU[L] || DETAIL_LIEU.fr : RE_LGBT.test(q) && !lieux.length ? texteSugg('lgbt', L)
+        : RE_LGBT.test(q) && it?.lgbt && pi.lieux.length && !(soirees.length && (!soirees.raison || soirees.raison === 'ville-precise')) ? SANS_SOIREE_LGBT[L] || SANS_SOIREE_LGBT.fr : '';
+      const info = guideFest.length || RE_MARCHE_NOEL.test(q) || RE_CULTURE.test(q) || honnete?.info ? infoDediee : sansMot || infoDediee;
+      const titreLieux = pi.repli ? texteCouche('restosA', L).replace('{v}', it.villeNom) : it && !itMot && pi.lieux.length ? (T.suggOuverts || texteCouche('lieux', L)) : texteCouche('lieux', L);
       const vide = !lieux.length && !soirees.length && !artistes.length && !(aucunOuvert && pi.fermes), pret = !!(SOIREES_IDX && INDEX);
+      return { q, pages, honnete, soirees, it, itMot, pi, mots, lieux, artistes, nommes, guideFest, festStyle, concertSeul, aucunOuvert, inconnus, ouverture, honneteSoirees, sansMot, nourriture, sansSoirees, lieuxDabord, oJ, titreJour, info, infoDediee, titreLieux, vide, pret };
+  }
+  // Tête de la liste complète (après Entrée ou avec ?q=) : la réponse dédiée de la couche (phrase, rubriques, lieux ouverts ce jour-là,
+  // festivals du guide, fiche du lieu nommé) avant les soirées, à la place de « Aucune soirée pour … », de la piste et des lieux du dessous.
+  let reponseSeule = false; // enfants, sécurité : la phrase et sa rubrique seulement, aucune soirée listée (interpreter)
+  function teteReponse() {
+    let b = document.getElementById('reponse-res');
+    const liste = document.querySelector('.liste'), brut = etat.qBrut || '';
+    const cacher = () => { if (b && !b.hidden) { b.hidden = true; nbLieuxTete = 0; majNbRes(); } };
+    if (!liste || aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim()).length < 2) { cacher(); return; }
+    if (!INDEX || !SOIREES_IDX) { charger().then(() => { if ((etat.qBrut || '') === brut) teteReponse(); }); return; }
+    const L = langueCourte(), r = reponseRecherche(brut, L);
+    if (!teteActive(r)) { cacher(); return; }
+    const fl = document.documentElement.dir === 'rtl' ? '←' : '→';
+    const lien = (x, d) => `<a class="autre${x.i ? ' avec-vignette' : ''}${x.ro || festivalHorsSaison(x, auj) ? ' couche-ferme' : ''}" href="${echapper(`${RACINE}${PRE}${x.u}`)}">${x.i ? `<img class="couche-vignette" src="${echapper(`${RACINE}${x.i}`)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${echapper(nomIndex(x.n, L))}</b><small>${echapper(d.filter(Boolean).join(' · '))}</small><span aria-hidden="true">${fl}</span></a>`;
+    const bloc = (titre, info, html) => (html ? `<div class="autres-res"><p class="pied-titre">${echapper(titre)}</p>${info ? `<p class="rac-info">${echapper(info)}</p>` : ''}<div class="autres-liste">${html}</div></div>` : '');
+    const jour = bloc(r.titreJour, '', r.oJ.map((o) => lien(o.x, [descIndex(o.x.d, L), `${heureLangue(o.de === '24:00' ? '00:00' : o.de, L)} – ${heureLangue(o.a, L)}`])).join(''));
+    const lieux = bloc(r.titreLieux, r.lieux.length ? r.ouverture : '', r.lieux.map((x) => lien(x, [descIndex(x.d, L), texteStatutIndex(r.pi, x, L), texteSaisonFestival(x, auj, L, T.locale), motTrouveCache(r.mots, norm(`${x.n} ${x.d}`), x.q)])).join(''));
+    const pages = r.pages.map(([u, n], i) => `<a class="${i ? 'bouton contour' : 'bouton'}" href="${echapper(lienLang(u))}">${echapper(`${n} ${fl}`)}</a>`).join('');
+    if (!b) { b = Object.assign(document.createElement('div'), { id: 'reponse-res', className: 'reponse-res' }); b.style.scrollMarginTop = 'calc(var(--barre, 56px) + 12px)'; }
+    const ref = [...liste.parentElement.children].find((e) => e === b || e.id === 'autres-res' || e.id === 'rac-res' || e.id === 'aucune' || e.classList.contains('compris') || e === liste);
+    if (ref !== b) ref.before(b);
+    b.innerHTML = `${r.infoDediee || pages ? `<p class="rac-res">${r.infoDediee ? `<span class="rac-info">${echapper(r.infoDediee)}</span>` : ''}${pages}</p>` : ''}${jour}${lieux}`;
+    b.hidden = false;
+    // Une seule réponse : plus de « Aucune soirée pour … », ni la piste, ni les lieux du dessous (déjà dans la tête).
+    for (const id of ['aucune', 'rac-res', 'autres-res']) { const e = document.getElementById(id); if (e) e.hidden = true; }
+    if (pages || r.lieux.length || r.oJ.length) { const e = document.getElementById('pistes-res'); if (e) e.hidden = true; }
+    if (reponseSeule) document.querySelector('.compris')?.setAttribute('hidden', '');
+    nbLieuxTete = r.lieux.length + r.oJ.length; majNbRes();
+  }
+  const couche = document.getElementById('couche-rech'), champC = document.getElementById('couche-q');
+  if (couche && champC) {
+    const resC = couche.querySelector('.couche-res'), formC = couche.querySelector('form');
+    let minuteurC = 0;
+    const L = langueCourte(), RTL = document.documentElement.dir === 'rtl' || L === 'ar';
+    const fmtJour = (j) => { try { return new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${j}T12:00:00Z`)); } catch { return j; } };
+    // Panel tour 23 (concurrents, autres) : prix écrits comme sur les cartes (« 15,99 € », jamais « 15.99 € ») ; en arabe, chaque morceau
+    // isolé (<bdi>) pour que « 5 € · Nice » ne s'affiche pas « € Nice · 5 », et la flèche dans le sens de lecture.
+    const fmtPrix = (p) => { try { return `${new Intl.NumberFormat(localePrix(T.locale || 'fr-FR'), { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p)} €`; } catch { return `${p} €`; } };
+    const ligne = (u, n, d, cls = '', img = '') => `<a class="couche-ligne${cls}${img ? ' avec-vignette' : ''}" href="${echapper(u)}">${img ? `<img class="couche-vignette" src="${echapper(img)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${echapper(n)}</b>${d ? `<small>${(Array.isArray(d) ? d : [d]).filter(Boolean).map((x) => `<bdi>${echapper(x)}</bdi>`).join(' · ')}</small>` : ''}<span aria-hidden="true">${RTL ? '←' : '→'}</span></a>`;
+    const section = (titre, html) => (html ? `<section class="couche-bloc"><h2>${echapper(titre)}</h2>${html}</section>` : '');
+    const pagesHtml = () => pistesPages(L).map(([u, n]) => ligne(`${RACINE}${PRE}${u}`, n, MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')).join('');
+    const statutC = couche.querySelector('.couche-statut');
+    let minuteurStatut = 0;
+    const annoncer = (txt) => { clearTimeout(minuteurStatut); minuteurStatut = setTimeout(() => { if (statutC && statutC.textContent !== txt) statutC.textContent = txt; }, 400); };
+    function rendre() {
+      const brut = champC.value.trim(), q = aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim());
+      if (q.length < 2) { resC.innerHTML = section(texteCouche('depart', L), `${ligne(lienLang('ce-soir/'), (PISTES_RECHERCHE[L] || PISTES_RECHERCHE.fr)[0], MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')}${pagesHtml()}`); annoncer(''); return; }
+      const { pages, honnete, soirees, it, pi, mots, lieux, artistes, festStyle, aucunOuvert, inconnus, ouverture, honneteSoirees, sansMot, nourriture, sansSoirees, lieuxDabord, oJ, titreJour, info, titreLieux, vide, pret } = reponseRecherche(brut, L);
+      const statutTxt = (x) => texteStatutIndex(pi, x, L);
+      const ligneLieu = (x) => ligne(`${RACINE}${PRE}${x.u}`, nomIndex(x.n, L), [descIndex(x.d, L), statutTxt(x), texteSaisonFestival(x, auj, L, T.locale), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)], x.ro || festivalHorsSaison(x, auj) ? ' couche-ferme' : '', x.i ? `${RACINE}${x.i}` : '');
+      // Panel tour 28 : sans ville tapée (« on sort ce soir »), une section par ville.
+      const villes = pi.parVille ? groupesVille(lieux) : [];
+      const blocLieux = villes.length > 1 ? villes.map(([v, l]) => section(`${titreLieux} · ${v}`, l.map(ligneLieu).join(''))).join('') : section(titreLieux, (ouverture && (lieux.length || pi.fermes) ? `<p class="couche-info">${echapper(ouverture)}</p>` : '') + lieux.map((x) => ligne(`${RACINE}${PRE}${x.u}`, nomIndex(x.n, L), [descIndex(x.d, L), statutTxt(x), texteSaisonFestival(x, auj, L, T.locale), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)], x.ro || festivalHorsSaison(x, auj) ? ' couche-ferme' : '', x.i ? `${RACINE}${x.i}` : '')).join('') + artistes.map((x) => ligne(`${RACINE}${PRE}${x.u}`, x.n, descIndex(x.d, L))).join('')
+        + (festStyle.length ? ligne(`${RACINE}${PRE}festivals/`, RACCOURCIS.find((r) => r[2] === 'festivals/')?.[1] || 'Festivals', MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page') : '')); // panel tour 27 : une ligne, en fin
+      // Panel tour 27 (« bar de tapas en Niza » : les soirées de Nice sous Magnolia, sans rien dire) : des soirées élargies sans phrase sont
+      // annoncées « Autres soirées : ».
+      const proche = honneteSoirees ? `<p class="couche-info">${echapper(honneteSoirees)}</p>` : soirees.length && soirees.raison === 'mots' && !sansMot ? `<p class="couche-info">${echapper(AUTRES_SOIREES[L] || AUTRES_SOIREES.fr)}</p>` : soirees.length && soirees.raison && soirees.raison !== 'mots' ? `<p class="couche-info">${echapper(T['elargi_' + soirees.raison] ? `${String(T.proches || '').replace(/\s*[:：]\s*$/, '')} (${T['elargi_' + soirees.raison]})` : String(T.proches || '').replace(/\s*[:：]\s*$/, ''))}</p>` : '';
+      const blocSoirees = sansSoirees ? '' : section(texteCouche('soirees', L), proche + soirees.map((x, i) => (i && i === soirees.bons ? `<p class="couche-info">${echapper(AUTRES_IDEES[L] || AUTRES_IDEES.fr)}</p>` : '') + ligne(`${RACINE}${PRE}soiree/${x.u}/`, x.n, [jourCouche(x, { jPlus, auj }, L, fmtJour), x.v, x.p != null ? (x.p === 0 ? texteCouche('gratuit', L) : fmtPrix(x.p)) : '', texteOrganise(x, q, L), texteAutreStyle(soirees.o?.style, x.s, x.g, L, x.n, soirees.c?.lu)], '', x.a ? `${RACINE}${x.a}` : '')).join(''));
+      const blocPages = section(texteCouche('pages', L), pages.map(([u, n]) => ligne(`${RACINE}${PRE}${u}`, n, MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')).join(''));
+      const blocJour = oJ.length ? section(titreJour, oJ.map((o) => ligne(`${RACINE}${PRE}${o.x.u}`, nomIndex(o.x.n, L), [descIndex(o.x.d, L), `${heureLangue(o.de === '24:00' ? '00:00' : o.de, L)} – ${heureLangue(o.a, L)}`], '', o.x.i ? `${RACINE}${o.x.i}` : '')).join('')) : '';
       // « Pas de réponse directe » seulement quand rien n'est proposé ; le bloc « Rubriques » n'apparaît jamais deux fois.
       const corps = `${info ? `<p class="couche-info">${echapper(info)}</p>` : ''}${blocPages}${lieuxDabord ? blocLieux + blocSoirees : blocJour + blocSoirees + blocLieux}`
         + (vide && !pages.length ? `${pret ? `<p class="couche-info">${echapper(texteCouche('rien', L))}</p>` : ''}${section(texteCouche('pages', L), pagesHtml())}` : '')
@@ -2868,7 +2990,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       resC.innerHTML = corps;
       if (!pret) return;
       // Panel tour 24 (autres : « soirée gratuite » annonçait 6 résultats, la page après Entrée en trouve 13) : le vrai total des soirées.
-      annoncer(texteAnnonceCouche({ soirees: soirees.total ?? soirees.length, exactes: !soirees.raison || soirees.raison === 'ville-precise', lieux: lieux.length, repli: pi.repli, ville: it?.villeNom, artistes: artistes.length, pages: pages.length, aucunOuvert, nourriture, sansSoirees, ouvertsJour: oJ.length, horsSaison: lieux.filter((x) => festivalHorsSaison(x, auj)).length }, L));
+      annoncer(texteAnnonceCouche({ soirees: soirees.total ?? soirees.length, exactes: !soirees.raison || soirees.raison === 'ville-precise', lieux: lieux.length, repli: pi.repli, ville: it?.villeNom, artistes: artistes.length, pages: pages.length, aucunOuvert, inconnus, nourriture, sansSoirees, ouvertsJour: oJ.length, horsSaison: lieux.filter((x) => festivalHorsSaison(x, auj)).length }, L));
     }
     formC.id = 'couche-form';
     // Fermeture : le script de l'en-tête rend la page de derrière active et remet le focus sur la loupe (panel tour 23, WCAG 2.4.3).

@@ -121,7 +121,7 @@ test('panel25 4 : « jazz concert » / « concert jazz » : « Pas de « jazz »
   assert.equal(A.texteSansMot(A.comprendreRecherche('techno', CTX), '', 'fr'), '', 'rien de retiré : rien à dire');
   assert.equal(A.texteSansMot(A.comprendreRecherche('nightclub in cannes', CTX), 'mots', 'en'), '', 'un mot de lieu n\'est pas « annoncé »');
   // Couche : la phrase vient en premier (avant la rubrique « Les festivals » et les soirées).
-  assert.match(app, /honnete\?\.info \? honnete\.info : sansMot \|\| /);
+  assert.match(app, /honnete\?\.info \? infoDediee : sansMot \|\| infoDediee/); // panel tour 28 : réponse dédiée calculée une fois (reponseRecherche)
 });
 
 test('panel25 5 : un lieu avec une soirée à venir n\'est jamais « fermé jusqu\'au … » (Honey Club)', () => {
