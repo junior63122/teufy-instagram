@@ -1871,6 +1871,14 @@ export function indexSoirees(soirees = []) {
       ...(accesDe(s).length ? { acc: accesDe(s) } : {}) /* panel tour 25 : « dernier bus nice » : même filtre d'accès que les cartes (data-acces) */ };
   });
 }
+// Panel tour 30 (curieux : « Nice », « Toulon » en lettres latines sous les affiches de /ar/ alors que les filtres disent « نيس ») :
+// en arabe et en chinois, le nom de la ville est celui des traductions du site (site-langues.mjs, villes) quand il y en a une ;
+// sinon le nom d'origine (jamais une traduction devinée).
+const VILLES_TRAD = { nice: 'nice', cannes: 'cannes', monaco: 'monaco', 'monte-carlo': 'monaco', antibes: 'antibesCourt', toulon: 'toulon', 'saint-tropez': 'sttropez' };
+export const villeLangue = (ville, t, lang) => { if (lang !== 'ar' && lang !== 'zh') return ville; const k = VILLES_TRAD[slug(String(ville || ''))]; return (k && t?.villes?.[k]) || ville; };
+// Même règle pour la ligne « lieu, ville » de la carte (panel tour 30) : en arabe et en chinois, le lieu garde son nom (isolé du
+// sens de lecture) et la ville est écrite dans la langue de la page quand le site a sa traduction.
+const ouCarte = (s, t, lang) => { if (lang !== 'ar' && lang !== 'zh') return esc(lieuEtVille(s)); const v = lieuEtVille(s) === (s.lieu || '') ? '' : s.ville; const l = s.lieu ? `<bdi>${esc(s.lieu)}</bdi>` : ''; return [l, v ? esc(villeLangue(v, t, lang)) : ''].filter(Boolean).join(lang === 'ar' ? '، ' : '，'); };
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
   const s = sansProgramme(s0);
   const prix = prixTexte(s.prix, t);
@@ -1888,7 +1896,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
   const acces = accesDe(s);
   const promo = promoDe(s);
   return `<article class="carte${vedette ? ' vedette' : ''}" data-acces="${acces.join(' ')}" data-id="${s.id}" data-jour="${s.jour}"${aVisuel(s) ? ' data-visuel="1"' : '' /* panel tour 20 : le navigateur garde « visuel d\'abord » quand il re-trie (app.js, ordreSuite) */} data-debut="${esc(s.debut)}" data-heure="${esc(heureDe(s, t))}" data-ville="${s.filtreVille}" data-commune="${esc(slug(s.ville || ''))}" data-styles="${s.styles.join(' ')}" data-prix="${s.prix ?? ''}" data-moment="${enJournee(s) ? 'jour' : 'nuit'}" data-buzz="${s.buzz ?? ''}" data-lat="${s.lat ?? ''}" data-lng="${s.lng ?? ''}"${s.approx ? ' data-approx="1"' : ''} data-q="${esc(q)}">
-  <a class="affiche${s.affiche ? '' : ' sans'}${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' entiere' : ''}${estPaysage(s) ? ' paysage' : ''}${s.affiche && !compacte && (s.programme || estProgramme(s.affiche)) ? ' programme' : ''}" href="${lien}" tabindex="-1" aria-hidden="true"${(() => { const st = [s.affiche && teinte(s.affiche) ? `--teinte:${teinte(s.affiche)}` : '', ratioPaysage(s) ? `--ar:${ratioPaysage(s)}` : ''].filter(Boolean).join(';'); return st ? ` style="${st}"` : ''; })()}>${imgP}<span class="date">${esc(dateCourte(s.debut, t))}</span>${enJournee(s) ? `<span class="moment-jour">${esc(t.enJournee)}</span>` : ''}${s.ville ? `<span class="ville-tag">${esc(s.ville)}</span>` : ''}</a>
+  <a class="affiche${s.affiche ? '' : ' sans'}${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' entiere' : ''}${estPaysage(s) ? ' paysage' : ''}${s.affiche && !compacte && (s.programme || estProgramme(s.affiche)) ? ' programme' : ''}" href="${lien}" tabindex="-1" aria-hidden="true"${(() => { const st = [s.affiche && teinte(s.affiche) ? `--teinte:${teinte(s.affiche)}` : '', ratioPaysage(s) ? `--ar:${ratioPaysage(s)}` : ''].filter(Boolean).join(';'); return st ? ` style="${st}"` : ''; })()}>${imgP}<span class="date">${esc(dateCourte(s.debut, t))}</span>${enJournee(s) ? `<span class="moment-jour">${esc(t.enJournee)}</span>` : ''}${s.ville ? `<span class="ville-tag">${esc(villeLangue(s.ville, t, lang))}</span>` : ''}</a>
   <button type="button" class="coeur"${nomAcc(t.ajouterFav, s)} aria-pressed="false"></button>
   <div class="infos">
     ${'' /* « Très demandée » retirée (directeur, 08/12/2026) : note de buzz estimée, pas des ventes (fausse rareté). */}
@@ -1901,7 +1909,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
     ${(() => { // Sans accroche : la première phrase de la présentation (20/11/2026 : les cartes sans texte laissaient un grand vide).
       const a = s.accroche || ((s.description || '').match(/^[^.!?]{12,140}[.!?]/)?.[0] || '').trim();
       return a ? `<p class="accroche"${attrFr(lang, a)}>${esc(a)}</p>` : ''; })()}
-    <p class="meta">${heureDe(s, t) ? `<span${enJournee(s) ? ` class="heure-jour" title="${esc(t.enJourneeInfo)}"` : ''}>${esc(heureDe(s, t))}</span>` : ''}<span>${esc(prix || prixAffiche(s, t))}</span>${s.offres.length ? `<span class="comparer">${esc(t.comparer)} · ${s.offres.length}</span>` : ''}${promo ? `<span class="promo" dir="ltr">${(() => { const e = economie(promo, s.prix); return e ? `${esc(t.locale.startsWith('fr') ? 'Économise' : '−')} ${esc(euros(e.eco, t))}` : esc(promo.remise); })()} · ${esc(promo.code)}</span>` : ''}<span class="distance"></span><span class="ou">${esc(lieuEtVille(s))}</span></p>
+    <p class="meta">${heureDe(s, t) ? `<span${enJournee(s) ? ` class="heure-jour" title="${esc(t.enJourneeInfo)}"` : ''}>${esc(heureDe(s, t))}</span>` : ''}<span>${esc(prix || prixAffiche(s, t))}</span>${s.offres.length ? `<span class="comparer">${esc(t.comparer)} · ${s.offres.length}</span>` : ''}${promo ? `<span class="promo" dir="ltr">${(() => { const e = economie(promo, s.prix); return e ? `${esc(t.locale.startsWith('fr') ? 'Économise' : '−')} ${esc(euros(e.eco, t))}` : esc(promo.remise); })()} · ${esc(promo.code)}</span>` : ''}<span class="distance"></span><span class="ou">${ouCarte(s, t, lang)}</span></p>
     <p class="actions">${boutonCarte(s, t, lien)}<a class="lien" href="${lien}"${nomAcc(t.voir, s)}>${esc(t.voir)}</a></p>
   </div>
 </article>`;
@@ -3330,7 +3338,7 @@ const srcsetHero = (rel, base) => { const v240 = rel.replace(/\.(jpe?g)$/i, '-24
 const blocProchainesHero = (soirees, { t, tr, base, lang, now }) => {
   const l = prochainesHero(soirees, now);
   if (l.length < 3) return '';
-  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(s.debut)}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville"><bdi>${esc(x)}</bdi></span>` : `<bdi class="hp-date">${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées ; tour 28 (« · Nice » seul à la ligne) : le point est dessiné par la feuille (::before) et disparaît quand la ville passe sous la date (téléphone) */}</small></span></a>`).join('')}</nav>`;
+  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(s.debut)}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville && villeLangue(s.ville, t, lang) /* panel tour 30 : ville dans la langue de la page (arabe, chinois) */].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville"><bdi>${esc(x)}</bdi></span>` : `<bdi class="hp-date">${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées ; tour 28 (« · Nice » seul à la ligne) : le point est dessiné par la feuille (::before) et disparaît quand la ville passe sous la date (téléphone) */}</small></span></a>`).join('')}</nav>`;
 };
 // 09/12/2026 (panel tour 10 : « soirées du réveillon dans les... » coupé sur /nouvel-an/) : phrase et nombre de soirées séparés ;
 // sur téléphone, seul le nombre reste visible (jamais de phrase coupée par « … »), la phrase complète reste dans la page.
@@ -3583,6 +3591,9 @@ function enTeteFiche(s, { t, lieu, tr = (x) => x, lang = 'fr', L = null, sousBil
 // Instagram vérifié de la soirée) ; sinon le lieu de la soirée, présenté comme tel (jamais « organisé par » le lieu, qu'on
 // ne sait pas), avec son Instagram vérifié ou sa page Teufy ; sinon rien.
 const ICO_ORGA = '<span class="orga-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></span>';
+// Panel tour 30 (organisateurs, fiche Char Bell : icône Instagram sur une carte qui mène à l'itinéraire) : carte « Lieu de la
+// soirée » sans compte Instagram = épingle de carte, comme le bouton « Itinéraire » des pages de lieu.
+const ICO_ORGA_CARTE = '<span class="orga-ico orga-ico-carte" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg></span>';
 // 09/12/2026 (panel tour 8) : compte Instagram coupé proprement (après « _ » ou « . ») quand il ne tient pas sur une ligne.
 export const compteCoupable = (x) => esc(x).replace(/([._])(?=[^._])/g, '$1<wbr>');
 function carteOrga(s, { t, tr = (x) => x, base = '', lang = 'fr', L = null, lieu = '' } = {}) {
@@ -3592,7 +3603,7 @@ function carteOrga(s, { t, tr = (x) => x, base = '', lang = 'fr', L = null, lieu
   const ville = s.ville && !sansAccent(nom).includes(sansAccent(s.ville)) ? s.ville : '';
   if (L?.instagram) return `<a class="orga-carte orga-lieu" href="https://www.instagram.com/${esc(L.instagram)}/" target="_blank" rel="noopener">${ICO_ORGA}<span class="orga-txt"><small>${esc(t.lieuSoiree)}</small><b dir="auto">${esc(L.nom || nom)}</b><em dir="ltr">@${compteCoupable(L.instagram)}</em></span><span class="orga-cta">${esc(t.voirInsta)} →</span></a>`;
   if (L?.slug) return ''; // la carte « Le lieu » (page Teufy du lieu, horaires) est déjà sur la fiche
-  return `<a class="orga-carte orga-lieu" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu || [nom, s.ville].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${ICO_ORGA}<span class="orga-txt"><small>${esc(t.lieuSoiree)}</small><b>${esc(nom)}</b>${ville ? `<em>${esc(ville)}</em>` : ''}</span><span class="orga-cta">${esc(t.itineraire)} →</span></a>`;
+  return `<a class="orga-carte orga-lieu" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(lieu || [nom, s.ville].filter(Boolean).join(', '))}" target="_blank" rel="noopener">${ICO_ORGA_CARTE}<span class="orga-txt"><small>${esc(t.lieuSoiree)}</small><b>${esc(nom)}</b>${ville ? `<em>${esc(ville)}</em>` : ''}</span><span class="orga-cta">${esc(t.itineraire)} →</span></a>`;
 }
 // Âge minimum relevé sur la soirée elle-même (lot données, 08/12/2026) : un nombre plausible seulement (16 à 25), sinon rien.
 // 09/12/2026 (panel tour 8 : Mansory Muzik « Dress code club, 18+ », Compil 90s-2000s « Soirée interdite aux mineurs » affichées
@@ -4722,7 +4733,10 @@ function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, 
   const peu = n > 0 && n < 3;
   const chapo = peu ? trv(tr, n > 1 ? AV_PEU_PLURIEL : AV_PEU_UN, { n }) : `${n ? trv(tr, n > 1 ? '{n} offres en ce moment : ' : '1 offre en ce moment : ', { n }) : ''}${tr("codes promo, entrées gratuites… Réservés aux lecteurs de Teufy chez nos partenaires de la Côte d'Azur et du Var. Il suffit de montrer Teufy sur place.")}`;
   const carteTonLieu = peu ? `<article class="fiche-lieu avantage-carte av-ton-lieu"><div class="fiche-corps"><p class="av-offre">${esc(tr('Ton lieu ici'))}</p><h3>${esc(tr('Propose ton avantage'))}</h3><p>${esc(tr("Bar, club, activité : propose une offre aux lecteurs de Teufy. C'est gratuit."))}</p><p class="fiche-liens"><a class="bouton petit" href="${base}${pre(lang)}partenaires/#avantage">${esc(tr('Proposer un avantage'))}</a></p></div></article>` : '';
-  const corps = `${heroCourt({ partage: t.partager, base, photo: null, alt: tr('Avantages'), etiquette: tr('Avantages Teufy'), h1: tr('Les <em>avantages</em> Teufy'), p: esc(chapo) })}
+  // Panel tour 30 (organisateurs : affiches du haut sans rapport avec l'offre) : en tête, seulement les affiches des soirées où un
+  // code de la page marche ; sinon aucune image (jamais les affiches d'autres soirées pour remplir).
+  const affichesOffres = (soirees || []).filter((x) => x.affiche && CODES.some((c) => promoDe(x) === c)).map((x) => x.affiche);
+  const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: affichesOffres, seules: true, alt: tr('Avantages'), etiquette: tr('Avantages Teufy'), h1: tr('Les <em>avantages</em> Teufy'), p: esc(chapo) })}
 <section class="bloc-large" id="liste-avantages"><h2 class="vh">${esc(tr('Avantages Teufy'))}</h2>${n ? `<ol class="av-mode"><li><b>1</b>${esc(tr('Choisis ton avantage'))}</li><li><b>2</b>${esc(tr('Montre cette page ou notre Instagram sur place (ou colle le code)'))}</li><li><b>3</b>${esc(tr('Profite, c\'est offert par le partenaire'))}</li></ol><div class="fiches avantages-grille">${cartes.join('')}${carteTonLieu}</div>` : `<p class="vide">${esc(tr('Les premiers avantages arrivent : les établissements partenaires sont en train de créer leurs offres. Reviens vite, ou suis @teufy_official pour être prévenu.'))}</p>`}</section>
 <section class="bloc-large"><h2>${tr('Tu as un bar, un club, une <em>activité</em> ?')}</h2><p class="grand-texte">${esc(tr("Propose un avantage aux lecteurs de Teufy : c'est gratuit, on le met en avant ici et dans nos stories."))}</p><p class="cta"><a class="bouton" href="${base}${pre(lang)}partenaires/#avantage">${esc(tr('Proposer un avantage'))}</a><a class="bouton contour" href="${base}${pre(lang)}partenaires/#tarifs">${esc(tr('Voir les formules'))}</a></p></section>`;
   return gabarit({ lang, t, titre: tr('Avantages Teufy : codes promo et offres des bars et clubs de la Côte d\'Azur'), description: tr("Codes promo et entrées gratuites réservés aux lecteurs de Teufy dans les bars, clubs et activités de la Côte d'Azur et du Var."), chemin, base, corps, compte, maj, ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [tr('Avantages'), chemin]])] });
@@ -5115,8 +5129,8 @@ function pagePartenaire({ lang, t, tr, base, compte, T, chemin, maj, partenaires
   const faq = faqPartenaire(T, tr, t);
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, logos: (partenaires || []).filter((x) => x.fichier).slice(0, 12).map((x) => x.fichier), alt: t.partenaires, etiquette: tr(C.etiquette), h1: tr(C.h1), p: esc(tr(C.chapo)), actions: `<a class="bouton" href="#tarifs">${esc(tr('Voir les tarifs'))}</a><a class="bouton contour" href="#contact">${esc(tr('Envoyer ma soirée (gratuit)'))}</a>` })}
 ${blocTarifs({ tr, T, base, lang, t })}
+${blocContact({ tr, handle, email: T.email, type: 'partenaire', lang }) /* panel tour 30 (organisateurs) : le formulaire « soirée » d'abord, celui de l'avantage ensuite */}
 ${blocAvantage({ tr, handle, email: T.email })}
-${blocContact({ tr, handle, email: T.email, type: 'partenaire', lang })}
 ${vitrine({ t, tr, base, partenaires, T })}
 <section class="bloc-large reveal"><h2>${tr(C.pourquoiH2)}</h2>${cartesTexte(C.pourquoi, tr)}</section>
 <section class="bloc-large reveal"><h2>${tr(C.offreH2)}</h2>${cartesTexte(C.offre, tr)}</section>

@@ -1578,7 +1578,10 @@
    "@media(max-width:299px) || .hero h1,.hero.court h1,:lang(ar) .hero h1,:lang(ar) .hero.court h1",
    "@media(max-width:299px) || .fiche-infos h1,.lieu-tete h1,.article h1",
    "@media(max-width:299px) || .propose-langue,.pl-place .propose-langue.dans-page",
-   "@media(max-width:299px) || .propose-langue span,.pl-place .propose-langue span"
+   "@media(max-width:299px) || .propose-langue span,.pl-place .propose-langue span",
+   "@media(min-width:980px) || .hero.court:has(+.bloc-large>.actus)",
+   "@media(min-width:980px) || .hero.court:has(+.bloc-large>.actus) .collage",
+   "@media(min-width:980px) || .hero.court+.bloc-large:has(>.actus)"
   ],
   "ce-soir": [
    " || :root",
@@ -2660,7 +2663,8 @@
    "@media(max-width:299px) || .hero h1,.hero.court h1,:lang(ar) .hero h1,:lang(ar) .hero.court h1",
    "@media(max-width:299px) || .fiche-infos h1,.lieu-tete h1,.article h1",
    "@media(max-width:299px) || .propose-langue,.pl-place .propose-langue.dans-page",
-   "@media(max-width:299px) || .propose-langue span,.pl-place .propose-langue span"
+   "@media(max-width:299px) || .propose-langue span,.pl-place .propose-langue span",
+   " || .orga-ico.orga-ico-carte"
   ],
   "lieux": [
    " || :root",
@@ -3253,7 +3257,9 @@
    "@media(min-width:980px) || .lieu-grille.seule>.lieu-bloc:first-child",
    "@media(min-width:900px) || .lieu-infos-tete .lieu-infos",
    " || .lieu-infos-tete .lieu-infos div",
-   " || .lieu-infos-tete .lieu-infos dt"
+   " || .lieu-infos-tete .lieu-infos dt",
+   " || .lieu-infos-tete .lieu-infos",
+   " || .lieu-infos-tete .lieu-infos dd"
   ]
  }
 }
