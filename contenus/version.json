@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.12",
+   "date": "2026-12-09",
+   "titre": "Recherche et loupe",
+   "public": [
+    "Sur téléphone, la loupe ouvre directement la recherche : tape un nom de soirée, de boîte, de bar ou une phrase.",
+    "Pages plus légères, cartes sans vide, et l'agenda ne montre plus de dégustations d'alcool."
+   ],
+   "notes": "Retour du directeur : loupe du téléphone menait à la feuille des filtres sans champ (accueil) → champ de la page ; affiche Twiga au champagne refusée. Panel tour 21 : lot site (cartes courtes plus étirées, jour non répété, frigo 16 / le 109 / le six, pistes honnêtes sushi, museum, christmas market ; Prochaine soirée selon la liste ; Ouverts après 5 h sans les lieux fermés ; after de 6 h ; /restaurants/ 1re adresse plus haut ; texte 200 % ; accueil 469 → 312 Ko, Nice 477 → 297 Ko en local ; neige après chargement) ; lot données (alcoolSujet : dégustations, masterclass, marques, cavistes écartés ; texte Eventbrite gardé jusqu'à la soirée (Reggae Lovers 06) ; club du titre crédité (Jimmy'z) ; billetterie Shotgun d'origine (L'Antre) ; rap seulement si écrit ; pages Côte d'Azur sans Ailleurs en France ; photo Magnolia validée)."
+  },
+  {
    "numero": "2.07.11",
    "date": "2026-12-09",
    "titre": "Pages plus nettes",
