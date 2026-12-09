@@ -65,7 +65,9 @@
         "Techno Berlinoise",
         "Rave",
         "Hard techno",
-        "hardgroove"
+        "hardgroove",
+        "Hard Industrial",
+        "Techno"
       ],
       "description": "Le Dieze Warehouse de Montpellier accueille la Hard Night le vendredi 11 décembre. Au line‑up : vido.fr, iamnoyse, Emoc Music et Tidjani Official, promettant des kicks percutants et des BPM survoltés. La soirée démarre à minuit et file jusqu'à 6 h du matin, idéale pour les fans de techno hardgroove et d’énergie rave. Les billets sont en vente sur Shotgun, alors prends vite ta place pour ne pas rater ce moment brut et intense.",
       "public_cible": 0.9,
@@ -82,6 +84,11 @@
         {
           "plateforme": "lantretechno.com",
           "url": "https://www.lantretechno.com/billetterie",
+          "prix": null
+        },
+        {
+          "plateforme": "shotgun.fm",
+          "url": "https://shotgun.fm/event/hard-indus-lantre",
           "prix": null
         }
       ],
@@ -5238,6 +5245,31 @@
       ],
       "styles_web": true,
       "lien_verifie": "https://www.instagram.com/reel/DgsX5J5KQ0s/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Hard INDUS – Kosma",
+      "start": "2026-12-10T23:00:00.000Z",
+      "venue": "Kosma – Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.fm/event/hard-indus-kosma",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/952361541_18079462247766120_4802805321834017014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DoG0E4l4AgEQ7kNvwGeOcZF&_nc_oc=AdokfH8qH87hp9y-Qr-n9Mq4incuRnXm-RPYVINF4lHhaFfpOMAR9xs56DYqW0Z0urk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Vgm8-oB6d1itHTHiZnVH3w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX3r_Vv0gUyU9NxM5ziBktANdEv_aSyF2yVM1fiu-x2JQ&oe=6B1EC418",
+      "price": null,
+      "tags": [
+        "Hard Industrial",
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Continuation de la folie industrielle à Kosma, 00 h‑05 h.",
+      "instagram": [
+        "je_dis_techno_nice"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-09T07:16:59.472Z",
