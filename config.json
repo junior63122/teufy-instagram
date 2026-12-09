@@ -97,6 +97,16 @@
   "le109": [
    "https://le109.nice.fr/"
   ],
+  "zenith-toulon": [
+   "https://zenith-toulon.com/"
+  ],
+  "tandem": [
+   "https://tandem83.com/programmation/"
+  ],
+  "telegraphe": [
+   "https://letelegraphe.org/"
+  ],
+  "_note_10_12": "Sources gratuites ajoutées le 10/12/2026 (directeur : « des sources de soirées supplémentaires gratuites, incorporées automatiquement » ; agenda trop mince hors de Nice). Sites officiels de salles du Var lus page par page, une à la fois (pause 1 s, 25 fiches au plus) : Zénith de Toulon et Le Live (robots.txt : seul /wp-admin/ interdit), Tandem, SMAC du Var (robots.txt sans interdiction ; Toulon, Hyères, La Garde, Draguignan…), Le Télégraphe à Toulon (robots.txt sans règle). Aucune vérification anti-robot, ni compte ni clé ; seulement les faits (date, heure, lieu, prix écrit, lien, affiche officielle). Écartés : JDS et Fréquence Sud (mentions légales : reproduction de leur base interdite), Infoconcert, Grimaldi Forum et Spectable (Cloudflare, HTTP 403), Songkick et Bandsintown (robots, données de tiers), offices de tourisme Woody/Apidae (liste en JavaScript, mêmes données que DATAtourisme), Monte-Carlo SBM (pas d'heure de début). Possible avec une clé gratuite : OpenAgenda (secret OPENAGENDA_KEY, code déjà prêt dans src/agendas.mjs).",
   "_note_09_12": "Panel tour 9 (09/12/2026) : Le 109 / Frigo 16 (site de la Ville de Nice) lu page par page (programmation) : affiche officielle en grand, date, heure, prix, lien Réserver. Le High Club refuse les robots (HTTP 403) et L'Antre n'a pas de site : non lus. Resident Advisor interdit les robots d'IA dans son robots.txt : non lu.",
   "_note_08_12": "Réparation du 08/12/2026 : allevents lu par ses pages « parties » (Nice = nice-fr ; Toulon et Saint-Raphaël n'ont plus de page, la Seyne couvre le Var ouest) puis la fiche de chaque soirée ; Bizouk aussi par sa page région PACA. Shotgun (vérification anti-robot Vercel) et Eventbrite (refus HTTP 405 des serveurs de GitHub) ne sont pas contournés : Eventbrite passe par son API officielle (src/api-billetteries.mjs).",
   "_note_20_11": "Billetteries ajoutées le 20/11/2026 (concerts, festivals, soirées). Chacune est testée chaque jour par outils/veille-technique.mjs : une source qui ne donne plus rien est réparée ou remplacée."

@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { extractEvents, dedupe, keyOf } from './extract.mjs';
-import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE } from './recherche.mjs';
+import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE, PAS_SOIREE, EST_SOIREE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
 import { genresList } from './genres.mjs';
 import { pasUneSoireeTeufy } from './filtre-agenda.mjs';
@@ -61,6 +61,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
           : source === 'allevents' && !fixturesDir ? await soireesAllevents(html, url, aeVus, aeNouvelles)
           : source === 'xceed' && !fixturesDir ? await soireesXceed(html, url)
           : source === 'le109' && !fixturesDir ? await soireesLe109(html, url)
+          : LECTEURS_GRATUITS[source] && !fixturesDir ? await LECTEURS_GRATUITS[source].soirees(html, url)
           : extractEvents(html, { source, baseUrl: url });
         if (source === 'eventbrite' && !fixturesDir) evs = await heuresEventbrite(evs, vus, nouvelles);
         report.push({ source, url, evenements: evs.length });
@@ -525,6 +526,176 @@ export async function soireesLe109(html, url, { lire = fetchHtml, pause = 1000, 
   return evs;
 }
 
+// --- Sources gratuites officielles du Var (10/12/2026) ---------------------------------------------------------------------
+// Directeur : « cherche des sources de soirées supplémentaires gratuites et incorpore-les automatiquement » (panel : agenda trop
+// mince hors de Nice). Seuls des sites officiels de salles, lus comme un visiteur : robots.txt sans interdiction, aucune
+// vérification anti-robot (un 403 / 429 / Cloudflare = abandon, jamais contourné), ni compte ni clé. Une page à la fois, pause
+// d'une seconde, 25 fiches au plus par passage. On ne reprend que les faits (nom, date, heure, lieu, prix écrit, lien officiel,
+// affiche officielle de la soirée) ; pas de texte de présentation recopié au-delà d'un court extrait servant au tri.
+// Écartés (vérifié le 10/12/2026) : JDS et Fréquence Sud (mentions légales : reproduction de leur base interdite), Infoconcert,
+// Grimaldi Forum, Spectable (vérification Cloudflare / HTTP 403), Songkick, Bandsintown (robots, données de tiers), offices de
+// tourisme Woody/Apidae (liste chargée en JavaScript, mêmes données que DATAtourisme), Monte-Carlo SBM (pas d'heure de début).
+const MOIS_FR = { janvier: 1, janv: 1, jan: 1, fevrier: 2, fevr: 2, fev: 2, mars: 3, mar: 3, avril: 4, avr: 4, mai: 5, juin: 6, juillet: 7, juil: 7, aout: 8, septembre: 9, sept: 9, sep: 9, octobre: 10, oct: 10, novembre: 11, nov: 11, decembre: 12, dec: 12 };
+const texteBrut = (h) => decode(String(h || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi, ' ').replace(/<br\s*\/?>|<\/p>|<\/div>|<\/li>|<\/h\d>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/&#8211;|&ndash;/g, '–').replace(/&#8230;/g, '…').replace(/&[a-z]+;/g, ' ').replace(/[ \t ]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
+/** « 24 octobre 2027 » + « 18h » / « 20h30 » → ISO (heure de Paris) ; null si l'heure manque (jamais inventée). */
+export function dateHeureFr(texte, heureTexte = texte) {
+  const t = sansAccentS(String(texte || '')).toLowerCase();
+  const d = t.match(/\b(\d{1,2})(?:er)?\s+([a-z]+)\.?\s+(\d{4})\b/);
+  const h = sansAccentS(String(heureTexte || '')).toLowerCase().match(/\b(\d{1,2})\s*h\s*(\d{2})?\b/);
+  if (!d || !h || !MOIS_FR[d[2]] || +h[1] > 23) return null;
+  return isoParis(+d[3], MOIS_FR[d[2]], +d[1], +h[1], +(h[2] || 0));
+}
+/** Plus petit prix écrit (« 15 à 19€ », « 46,00€ ») ; 0 si « gratuit » ; null si aucun. Tarifs réservés (adhérents, réduit…) ignorés. */
+export function prixMinEcrit(texte) {
+  const lignes = String(texte || '').split(/\n|<br\s*\/?>|\s\/\s|\s\|\s/i).filter((l) => !/adh[ée]rent|r[ée]duit|solidaire|abonn|enfant|ch[oô]meur|jeune|[ée]tudiant|moins de|-\s?\d+\s?ans|demandeur|rsa|pmr|groupe|parking/i.test(l));
+  const n = lignes.flatMap((l) => [...l.matchAll(/(\d{1,4}(?:[.,]\d{1,2})?)\s*(?:€|euros?)|(\d{1,4}(?:[.,]\d{1,2})?)\s+(?:[àa]|et)\s+\d{1,4}(?:[.,]\d{1,2})?\s*€/gi)].map((m) => Number((m[1] || m[2]).replace(',', '.')))).filter((x) => Number.isFinite(x) && x >= 0 && x < 1000);
+  if (n.length) return Math.min(...n);
+  return lignes.some((l) => /\bgratuit|entr[ée]e libre|free entry/i.test(l)) ? 0 : null;
+}
+// Ce que ces salles programment aussi et qui n'est pas une soirée : humour, théâtre, danse, classique, jeune public…
+const HORS_SALLE = /humou?r(?:iste)?|stand.?up|comedy|com[ée]die|th[ée][âa]tre (?!denis|l.escale|de l.esplanade)|op[ée]ra\b|ballet|cirque|magie|magicien|hypno|imitat|ventriloqu|on ice|sur glace|jeune public|enfants?\b|en famille|conf[ée]rence|\btalk\b|dialogue|symphoni|orchestre|philharmon|lyrique|spectacle musical|com[ée]die musicale|shen yun|salon\b|foire\b|\bmatch\b|catch\b|patinage/i;
+/** Concert ou soirée au sens de Teufy (sinon : spectacle, conférence, jeune public…). */
+export function soireeSalle(e) {
+  const nom = `${e.name || ''}`, debut = String(e.description || '').slice(0, 400), t = `${nom} ${debut}`;
+  if (PAS_SOIREE.test(nom) || HORS_SALLE.test(nom) || HORS_SALLE.test(debut) || pasUneSoireeTeufy(e)) return false;
+  return EST_SOIREE.test(t) || genresList(e).length > 0 || /\bconcerts?\b/i.test(String(e.url || ''));
+}
+/** File d'attente commune d'une source : une fiche à la fois, pause entre deux, plafond par passage. */
+const fileSource = () => ({ p: Promise.resolve(), n: 0 });
+function lireEnFile(file, u, { lire, pause, max, analyser }) {
+  if (file.n >= max) return Promise.resolve(null);
+  file.n++;
+  const tache = file.p.then(async () => { await attendre(pause); return analyser(await lire(u, 2), u); });
+  file.p = tache.catch(() => {});
+  return tache.catch(() => null); // page indisponible : relue au passage suivant
+}
+
+// Zénith de Toulon et Le Live (salle de 50 à 700 places du même bâtiment), site officiel zenith-toulon.com (WordPress, robots.txt
+// n'interdit que /wp-admin/). La page d'accueil liste toute la programmation : nom, date et heure, « À partir de … € », affiche
+// officielle (724x1024), salle (zenith, le-live, le-son-by-toulon ; palais-neptune = congrès, ignoré). La fiche de chaque date
+// donne l'adresse, le lien « Réservez vos places » et la présentation (tri : humour, opéra, ballet, cirque écartés).
+/** Cartes de la programmation du Zénith : { url, salle, name, date, prix, image }. */
+export function cartesZenith(html) {
+  const out = [];
+  for (const part of String(html || '').split(/class="block group relative"/).slice(1)) {
+    const url = part.match(/href="(https:\/\/zenith-toulon\.com\/programmation\/[a-z0-9-]+\/)"/)?.[1];
+    const salle = part.match(/data-categorie="([a-z-]+)"/)?.[1] || '';
+    const name = decode(part.match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1] || '').replace(/\s+/g, ' ').trim();
+    const date = (part.match(/<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/)?.[1] || '').replace(/\s+/g, ' ').trim();
+    if (!url || !name || !date || salle === 'palais-neptune') continue;
+    const img = part.match(/<img src="(https:\/\/zenith-toulon\.com\/wp-content\/uploads\/[^"]+)"/)?.[1] || '';
+    out.push({ url, salle, name, date, prix: prixMinEcrit(texteBrut(part.match(/[àa] partir de[^<]*/i)?.[0] || '')), image: img });
+  }
+  return out;
+}
+const SALLES_ZENITH = { zenith: 'Zénith de Toulon', 'le-live': 'Le Live', 'le-son-by-toulon': 'Le Son by Toulon' };
+/** Fiche d'une date du Zénith (+ sa carte) → soirée, ou null (pas une soirée, date ou heure illisible). */
+export function soireeZenith(html, carte) {
+  const h = String(html || '');
+  const start = dateHeureFr(carte.date, carte.date.split(/\s[-–]\s/).pop());
+  if (!start) return null;
+  const lieu = texteBrut(h.match(/<span class="font-semibold">([\s\S]*?)<\/p>/)?.[1] || '').split('\n').map((x) => x.trim()).filter(Boolean);
+  const cp = lieu.map((l) => l.match(/\b(83\d{3}|06\d{3}|98000)\s+(.+)$/)).find(Boolean);
+  // Présentation seule (sans l'encart parking « … pour la soirée », qui faisait passer un spectacle d'humour pour une soirée).
+  const infos = texteBrut(h.split(/>\s*Informations\s*<\/h2>/)[1]?.split(/Restons en contact|<footer|Gagnez du temps|R[ée]servez votre place de parking/)[0] || '');
+  const reserver = decode(h.match(/<a href="(https:\/\/[^"]+)"[^>]*>\s*R[ée]servez vos places/i)?.[1] || '');
+  const tarifs = prixMinEcrit(texteBrut(h.match(/<div class="mt-8 text-lg[^"]*prose[\s\S]*?<\/div>/)?.[0] || ''));
+  const prix = carte.prix ?? tarifs;
+  const e = {
+    source: 'zenith-toulon', name: carte.name, start,
+    venue: lieu[0] || SALLES_ZENITH[carte.salle] || 'Zénith de Toulon', city: cp ? cp[2].trim() : 'Toulon', address: lieu.slice(1).join(', '),
+    url: carte.url, image: /-(?:[5-9]\d\d|\d{4,})x\d{3,}\.(?:jpe?g|png|webp)$|\/[^/-]+\.(?:jpe?g|png|webp)$/i.test(carte.image) ? carte.image : '',
+    price: prix, tags: [], description: coupePropreLocal(infos, 200), affiche_du_lieu: true,
+    ...(reserver ? { offres: [{ plateforme: new URL(reserver).hostname.replace(/^www\./, ''), url: reserver, ...(prix != null ? { prix } : {}) }] } : {}),
+  };
+  return soireeSalle(e) ? e : null;
+}
+const coupePropreLocal = (t, max) => { const s = String(t || '').replace(/\s+/g, ' ').trim(); if (s.length <= max) return s; const c = s.slice(0, max); return `${c.slice(0, Math.max(c.lastIndexOf(' '), 1)).replace(/[,;:\s]+$/, '')}…`; };
+const fileZenith = fileSource();
+export async function soireesZenith(html, url, { lire = fetchHtml, pause = 1000, max = 25, now = Date.now() } = {}) {
+  // Les plus proches d'abord (les fiches lointaines seront lues aux passages suivants, quand elles approchent).
+  const cartes = cartesZenith(html).map((c) => ({ ...c, t: Date.parse(dateHeureFr(c.date, c.date.split(/\s[-–]\s/).pop()) || '') }))
+    .filter((c) => c.t > now - 6 * 3600e3).sort((a, b) => a.t - b.t);
+  const evs = [];
+  for (const c of cartes) { const e = await lireEnFile(fileZenith, c.url, { lire, pause, max, analyser: (h) => soireeZenith(h, c) }); if (e) evs.push(e); }
+  return evs;
+}
+
+// Tandem, scène de musiques actuelles (SMAC) du Var (tandem83.com, WordPress, robots.txt « Disallow: » vide) : près de 60
+// concerts par an dans tout le département (Le Live à Toulon, Théâtre Denis à Hyères, L'Escale à La Garde, Draguignan…).
+// La page « programmation » liste les fiches ; chaque fiche donne la date, la salle et la ville, l'heure (« Début des
+// concerts »), les tarifs, le lien de billetterie et le visuel officiel (1500x750). Le jeune public est écarté.
+export const liensTandem = (html) => [...new Set([...String(html || '').matchAll(/href="(https:\/\/tandem83\.com\/evenement\/[a-z0-9_-]+\/)"/g)].map((m) => m[1]))];
+export function soireeTandem(html, url) {
+  const h = String(html || '');
+  const bloc = (id) => texteBrut(h.match(new RegExp(`<div id="${id}">([\\s\\S]*?)<\\/div>`))?.[1] || '');
+  const date = bloc('datevt'), lieu = bloc('lieuevt').replace(/\s+/g, ' ');
+  const horaire = texteBrut(h.match(/<div class="horaire">([\s\S]*?)<\/div>/)?.[1] || '');
+  const start = dateHeureFr(date, horaire);
+  // Les artistes de l'affiche (« Nenia Ira + Virages »), sinon le titre de la page.
+  const artistes = [...(h.match(/<h1 class="titevt[\s\S]*?<\/h1>/)?.[0] || '').matchAll(/<span class="titarthome">([\s\S]*?)<\/span>/g)].map((m) => texteBrut(m[1])).filter(Boolean);
+  const titre = artistes.join(' + ') || decode(h.match(/<meta property="og:title" content="([^"]+)"/)?.[1] || '').replace(/\s*\|.*$/, '').trim();
+  if (!start || !titre) return null;
+  const [salle, ville] = lieu.split(/\s+[—–-]\s+/).map((x) => x.trim());
+  const tournee = bloc('nomsoireevt');
+  const tarifs = h.match(/<div id="titarif">TARIFS<\/div>([\s\S]*?)<div id="compinfotar">/)?.[1] || '';
+  const og = h.match(/<meta property="og:image" content="([^"]+)"/)?.[1] || '';
+  const largeur = +(h.match(/<meta property="og:image:width" content="(\d+)"/)?.[1] || 0);
+  const billet = decode(h.match(/<a href="(https:\/\/[^"]+)"[^>]*class="lkbill"/)?.[1] || '');
+  const presentation = texteBrut(h.split(/<div id="relatedpost" class="reldesk">/)[1]?.split(/<\/div>\s*<\/div>\s*<\/div>/).slice(1).join(' ').split(/Bientôt près de chez vous/)[0] || '');
+  const e = {
+    source: 'tandem', name: tournee && !titre.toLowerCase().includes(tournee.toLowerCase()) ? `${titre} – ${tournee}` : titre, start,
+    venue: salle || '', city: ville || '', address: '', url, image: /^https:\/\//.test(og) && largeur >= 600 ? og : '',
+    price: prixMinEcrit(texteBrut(tarifs)), tags: [], description: coupePropreLocal(presentation, 200), affiche_du_lieu: true,
+    ...(billet ? { offres: [{ plateforme: new URL(billet).hostname.replace(/^www\./, ''), url: billet }] } : {}),
+  };
+  return /jeune.public/i.test(`${url} ${titre}`) || !soireeSalle(e) ? null : e;
+}
+const fileTandem = fileSource();
+export async function soireesTandem(html, url, { lire = fetchHtml, pause = 1000, max = 25, now = Date.now() } = {}) {
+  const evs = [];
+  for (const u of liensTandem(html).filter((x) => !/jeune_public/.test(x))) {
+    const e = await lireEnFile(fileTandem, u, { lire, pause, max, analyser: soireeTandem });
+    if (e && Date.parse(e.start) > now - 6 * 3600e3) evs.push(e);
+  }
+  return evs;
+}
+
+// Le Télégraphe (tiers-lieu de Toulon, letelegraphe.org, robots.txt sans interdiction) : concerts, scène actuelle, DJ sets. La
+// page d'accueil liste les dates à venir ; la fiche donne le jour, le mois et l'heure, sans l'année : c'est la prochaine
+// occurrence de ce jour (dans les 11 mois qui viennent, sinon la soirée est écartée plutôt que datée au hasard).
+export const liensTelegraphe = (html) => [...new Set([...String(html || '').matchAll(/href="(?:https:\/\/(?:www\.)?letelegraphe\.org)?(\/fr\/agenda\/\d+\/[a-z0-9-]+)"/g)].map((m) => `https://letelegraphe.org${m[1]}`))];
+export function soireeTelegraphe(html, url, now = Date.now()) {
+  const h = String(html || '');
+  const bloc = h.split('data-event-date-block')[1] || '';
+  const morceaux = texteBrut(bloc.split(/data-event-time[^>]*>/)[0]).split('\n').map((x) => x.trim()).filter(Boolean);
+  const heure = texteBrut(bloc.match(/data-event-time[^>]*>([\s\S]*?)<\/div>/)?.[1] || '');
+  const jour = +morceaux.find((x) => /^\d{1,2}$/.test(x)), mois = MOIS_FR[sansAccentS(morceaux.find((x) => /^[a-zéû.]{3,9}$/i.test(x) && MOIS_FR[sansAccentS(x).toLowerCase().replace('.', '')]) || '').toLowerCase().replace('.', '')];
+  const hm = heure.match(/(\d{1,2})\s*h\s*(\d{2})?/);
+  const titre = decode(h.match(/<meta property="og:title" content="([^"]+)"/)?.[1] || '').replace(/\s*-\s*Le Telegraphe\s*$/i, '').trim();
+  if (!jour || !mois || !hm || !titre) return null;
+  const an0 = +new Date(now).toISOString().slice(0, 4);
+  const start = [an0, an0 + 1].map((a) => isoParis(a, mois, jour, +hm[1], +(hm[2] || 0))).find((s) => Date.parse(s) > now - 6 * 3600e3);
+  if (!start || Date.parse(start) > now + 335 * 864e5) return null;
+  const genre = texteBrut(h.match(/<p class="mt-0 text-\[50px\][^>]*>([\s\S]*?)<\/p>/)?.[1] || '');
+  const tarif = texteBrut(h.match(/>\s*(Tarif[^<]*)</)?.[1] || '');
+  const corps = texteBrut((h.split(/>\s*Partager\s*</)[1] || '').split(/>\s*[àa] venir\s*</)[0].replace(/^[^<]*>/, ''));
+  const e = { source: 'telegraphe', name: titre, start, venue: 'Le Télégraphe', city: 'Toulon', address: '',
+    url, image: '', price: prixMinEcrit(tarif), tags: [], description: coupePropreLocal(`${genre}. ${corps}`, 200) };
+  return /^concert|dj|soir[ée]e|sc[eè]ne/i.test(genre) && soireeSalle(e) ? e : null;
+}
+const fileTelegraphe = fileSource();
+export async function soireesTelegraphe(html, url, { lire = fetchHtml, pause = 1000, max = 15, now = Date.now() } = {}) {
+  const evs = [];
+  for (const u of liensTelegraphe(html)) {
+    const e = await lireEnFile(fileTelegraphe, u, { lire, pause, max, analyser: (x, v) => soireeTelegraphe(x, v, now) });
+    if (e) evs.push(e);
+  }
+  return evs;
+}
+/** Lecteur d'une source gratuite par son nom (config.json `sources`), ou null : collecte, essai réel et veille l'utilisent. */
+export const LECTEURS_GRATUITS = { 'zenith-toulon': { soirees: soireesZenith, liens: (h) => cartesZenith(h).length }, tandem: { soirees: soireesTandem, liens: (h) => liensTandem(h).length }, telegraphe: { soirees: soireesTelegraphe, liens: (h) => liensTelegraphe(h).length } };
+
 // Pages de billetterie d'une autre région (Occitanie : rubrique du site seulement, jamais sur Instagram).
 // Même lecture que pour la Côte d'Azur (JSON-LD, heure réelle lue sur la page Eventbrite), sans les soirées manuelles.
 export async function lirePagesSources(sources = {}, { log = console.log } = {}) {
@@ -533,7 +704,8 @@ export async function lirePagesSources(sources = {}, { log = console.log } = {})
     if (!Array.isArray(urls)) continue;
     for (const url of urls) {
       try {
-        let evs = extractEvents(await fetchHtml(url, 2), { source, baseUrl: url });
+        const html = await fetchHtml(url, 2);
+        let evs = LECTEURS_GRATUITS[source] ? await LECTEURS_GRATUITS[source].soirees(html, url) : extractEvents(html, { source, baseUrl: url });
         if (source === 'eventbrite') evs = await heuresEventbrite(evs, vus, nouvelles);
         all.push(...evs);
       } catch (err) { log(`  ${source} ${url} : ${err.message}`); }
