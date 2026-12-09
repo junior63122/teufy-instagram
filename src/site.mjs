@@ -1346,14 +1346,10 @@ function image(base, rel, { alt = '', sizes = '100vw', attrs = '' } = {}) {
   return `<img src="${base}${dispo.at(-1)[1]}" srcset="${dispo.map(([w, f]) => `${base}${f} ${w}w`).join(', ')}" sizes="${sizes}" alt="${esc(alt)}" ${attrs}>`;
 }
 const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw' };
-// 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage remplit le cadre
-// 4:5 de la carte (recadrage, estPaysage) ; elle y est donc agrandie de (largeur/hauteur) / 0,8. On demande au navigateur la
-// taille réellement affichée, sinon il prend la version 480 px pour un cadre de 387 x 483 px et l'image est floue.
-export const taillesCarte = (s) => {
-  if (!estPaysage(s)) return TAILLES.carte;
-  const m = Math.min(2.25, s.dims[0] / s.dims[1] / 0.8);
-  return `(min-width:980px) ${Math.round(400 * m)}px, (min-width:640px) ${Math.round(46 * m)}vw, ${Math.round(92 * m)}vw`;
-};
+// 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage était recadrée
+// (cover) dans le cadre 4:5 de la carte, donc agrandie. Depuis le panel tour 19, elle est montrée entière (contain) : elle fait la
+// largeur de la carte et la taille normale suffit (une taille agrandie ferait charger une image deux fois trop lourde).
+export const taillesCarte = () => TAILLES.carte;
 
 // Fichiers calendrier (.ics) : « Ajouter au calendrier » sur chaque page de soirée.
 // « 23 h 59 » des billetteries = minuit (le site l'écrit « minuit ») : dans l'agenda du visiteur, 00:00 (contrôle terrain 23/11/2026).
