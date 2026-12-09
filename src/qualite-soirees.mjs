@@ -394,13 +394,22 @@ const MINEURS = /interdit\w* aux mineurs|reserve\w* aux (?:majeurs|plus de 18)|(
 export function ageDuTexte(e) {
   const t = sansAccent(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`).replace(/[  ]/g, ' ');
   const m = t.match(/interdit\w* aux moins de (\d{2}) ans/);
-  if (m && +m[1] >= 16 && +m[1] <= 25) return `${m[1]} ans`;
-  return MINEURS.test(t) ? '18 ans' : '';
+  if (m && +m[1] >= 16 && +m[1] <= 25) return +m[1];
+  return MINEURS.test(t) ? 18 : null;
+}
+// 09/12/2026 (panel tour 8) : l'âge était la chaîne « 18 ans », que le site (`ageMinSoiree` : nombre entier 16 à 25) ignorait ;
+// Mansory Muzik (« 18+ ») et la Compil 90s-2000s (« interdite aux mineurs ») restaient « âge minimum non précisé ». Toujours un nombre.
+/** Âge déjà donné par la source (18, « 18 », « 18 ans », « 18+ ») ramené au nombre que lit le site ; null si illisible. */
+export function ageEnNombre(v) {
+  const m = String(v ?? '').match(/^\s*\+?\s*(\d{2})\s*(?:\+|ans?)?\s*$/i);
+  return m && +m[1] >= 16 && +m[1] <= 25 ? +m[1] : null;
 }
 export function finEtAgeDuTexte(e) {
   let x = e;
   if (!(e.end && Date.parse(e.end) > Date.parse(e.start))) { const f = finDuTexte(e); if (f) x = { ...x, end: f, _fin_du_texte: true }; }
-  if (!e.age_min) { const a = ageDuTexte(e); if (a) x = { ...x, age_min: a }; }
+  const donne = ageEnNombre(e.age_min);
+  if (donne != null) { if (donne !== e.age_min) x = { ...x, age_min: donne }; }
+  else { const a = ageDuTexte(e); if (a) x = { ...x, age_min: a }; }
   return x;
 }
 

@@ -1,0 +1,92 @@
+// Photos de lieu refusées à la main (09/12/2026, panel tour 8) : le calendrier « 22 » du Théâtre Denis, la photo racoleuse
+// du High Club, les raviolis sur la fiche de Nico Pac (Mama Shelter) revenaient à chaque relevé, parce que les fichiers
+// site/lieux/<compte>-couvN.jpg sont retéléchargés (même nom, autre ordre, autre taille). La liste
+// contenus/photos-lieux-refusees.json les reconnaît par leur EMPREINTE D'IMAGE (dHash 64 bits : la même photo, recompressée
+// ou redimensionnée, garde la même empreinte à quelques bits près) et par l'adresse d'origine de la publication Instagram
+// (nom du fichier sur le CDN, ou lien de la publication) ; jamais par le nom ni la taille du fichier.
+// Utilisé par outils/images-lieux.mjs (rien de refusé n'est téléchargé) et par src/site.mjs (choix de la photo d'une soirée).
+import { readFileSync, existsSync, statSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const FICHIER = path.join(ROOT, 'contenus', 'photos-lieux-refusees.json');
+const ECART_MAX = 8; // bits d'écart tolérés entre deux empreintes de la même photo
+
+let LISTE = null;
+export function photosRefusees({ fichier = FICHIER } = {}) {
+  if (LISTE && fichier === FICHIER) return LISTE;
+  let l = [];
+  try { l = (JSON.parse(readFileSync(fichier, 'utf8')).refusees || []).filter((x) => x && (x.empreinte || x.source)); } catch {}
+  if (fichier === FICHIER) LISTE = l;
+  return l;
+}
+
+/** Nom stable d'une image Instagram : le fichier sur le CDN sans paramètres (« 919716…_n.jpg »), ou le lien de la publication. */
+export function sourceStable(u) {
+  const s = String(u || '').trim();
+  if (!s) return '';
+  const post = s.match(/instagram\.com\/(?:p|reel)\/([\w-]+)/i);
+  if (post) return `ig:${post[1]}`;
+  const base = s.split(/[?#]/)[0].split('/').pop() || '';
+  return /\.(?:jpe?g|png|webp|heic)$/i.test(base) ? base.toLowerCase() : s.split(/[?#]/)[0].toLowerCase();
+}
+
+const CACHE = new Map();
+/** dHash 64 bits (16 caractères hexadécimaux) d'une image locale, par ffmpeg (gris 9 x 8) ; '' si illisible. */
+export function empreintePhoto(f) {
+  if (!f || !existsSync(f)) return '';
+  let cle;
+  try { const st = statSync(f); cle = `${f}|${st.size}|${st.mtimeMs}`; } catch { return ''; }
+  if (CACHE.has(cle)) return CACHE.get(cle);
+  const r = spawnSync('ffmpeg', ['-v', 'error', '-i', f, '-frames:v', '1', '-vf', 'scale=9:8:flags=area,format=gray', '-f', 'rawvideo', '-'], { maxBuffer: 1 << 16 });
+  let hex = '';
+  if (r.status === 0 && r.stdout && r.stdout.length >= 72) {
+    let bits = '';
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) bits += r.stdout[y * 9 + x] > r.stdout[y * 9 + x + 1] ? '1' : '0';
+    for (let i = 0; i < 64; i += 4) hex += parseInt(bits.slice(i, i + 4), 2).toString(16);
+  }
+  CACHE.set(cle, hex);
+  return hex;
+}
+export function ecartEmpreintes(a, b) {
+  if (!/^[0-9a-f]{16}$/.test(a) || !/^[0-9a-f]{16}$/.test(b)) return 64;
+  let n = 0;
+  for (let i = 0; i < 16; i++) { let x = parseInt(a[i], 16) ^ parseInt(b[i], 16); while (x) { n += x & 1; x >>= 1; } }
+  return n;
+}
+
+/**
+ * Photo de lieu refusée ? `fichier` : chemin (absolu ou relatif à la racine) d'une image locale ; `source` : adresse
+ * d'origine (CDN Instagram ou lien de la publication). Rend la raison du refus, ou '' si la photo peut servir.
+ */
+export function photoLieuRefusee(fichier, { source = '', liste = photosRefusees() } = {}) {
+  if (!liste.length) return '';
+  const src = sourceStable(source);
+  if (src) { const x = liste.find((r) => r.source && sourceStable(r.source) === src); if (x) return x.raison || 'refusée'; }
+  if (!fichier) return '';
+  const f = path.isAbsolute(fichier) ? fichier : path.join(ROOT, fichier);
+  const e = empreintePhoto(f);
+  if (!e) return '';
+  const x = liste.find((r) => r.empreinte && ecartEmpreintes(r.empreinte, e) <= ECART_MAX);
+  return x ? x.raison || 'refusée' : '';
+}
+
+/**
+ * Une photo de lieu = une soirée (09/12/2026 : la même photo du High Club illustrait Take Control et More Than Dream).
+ * `soirees` : objets avec `photoLieu` (chemin relatif) ; la plus proche dans le temps garde la photo, les suivantes la perdent
+ * (ou prennent une autre photo du même lieu encore libre, parmi `autres(s)` si fourni). Les photos refusées sont retirées.
+ * Modifie et rend la liste.
+ */
+export function unePhotoParSoiree(soirees, { autres = () => [], refusee = (f) => photoLieuRefusee(f) } = {}) {
+  const prises = new Set();
+  const date = (s) => Date.parse(s.debut || s.start || '') || 0;
+  for (const s of [...soirees].sort((a, b) => date(a) - date(b))) {
+    if (!s.photoLieu) continue;
+    const candidats = [s.photoLieu, ...autres(s).filter((x) => x !== s.photoLieu)];
+    const libre = candidats.find((f) => !prises.has(f) && !refusee(f));
+    if (libre) { prises.add(libre); s.photoLieu = libre; } else { delete s.photoLieu; delete s.photoLieuDe; }
+  }
+  return soirees;
+}

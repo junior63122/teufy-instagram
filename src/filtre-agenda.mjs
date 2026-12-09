@@ -536,19 +536,35 @@ function memeLieu(a, b) {
   if (!A.size || !B.size) return true;
   return [...A].some((w) => B.has(w));
 }
+/** Même lieu, NOMMÉ des deux côtés (mots du lieu en commun ; un lieu vide ne compte pas). */
+function memeLieuNomme(a, b) {
+  const mots = (x) => new Set(sansAccent(x).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !/^(les|club|bar|the|nice|cannes|monaco|toulon|antibes)$/.test(w)));
+  const A = mots(a.venue), B = mots(b.venue);
+  return A.size > 0 && B.size > 0 && [...A].some((w) => B.has(w));
+}
+const cleJourParis = (t) => (Number.isFinite(t) ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)) : '');
 /** Même soirée lue sans heure (0 h 00, post Instagram) et avec son heure (billetterie), même ville, 2 mots du nom en commun. */
 export function fusionnerSansHeure(events) {
   const out = [...events];
+  const avecHeure = (g) => Date.parse(g.start) && heureParis(Date.parse(g.start)) !== 0 && g.heure_inconnue !== true;
   for (const e of events) {
-    const t = Date.parse(e.start); if (!t || heureParis(t) !== 0) continue;
+    const t = Date.parse(e.start); if (!t || (heureParis(t) !== 0 && e.heure_inconnue !== true)) continue;
     // Panel tour 3 (08/12/2026) : deux mots propres à la soirée (jamais « nouvel », « réveillon », « grande »…) et le même lieu
     // (ou un lieu inconnu d'un côté), ou trois mots propres en commun (« Hard Industrial Techno – BEFORE - L'Antre » puis
     // « … – Kosma Full Night ») ; sinon deux réveillons de la même ville se mêlaient (heure, prix et lien de l'autre).
     const m = new Set([...motsSignif(e.name)].filter((w) => !MOTS_GENERIQUES.has(w)));
-    const autre = out.find((g) => g !== e && Date.parse(g.start) && heureParis(Date.parse(g.start)) !== 0 && Math.abs(Date.parse(g.start) - t) < 24 * 3600e3
+    let autre = out.find((g) => g !== e && avecHeure(g) && Math.abs(Date.parse(g.start) - t) < 24 * 3600e3
       && nomCle(g.city) === nomCle(e.city) && (n => n >= 3 || (n >= 2 && memeLieu(g, e)))([...motsSignif(g.name)].filter((w) => m.has(w)).length));
+    // 09/12/2026 (panel tour 8) : « Nouvel An 2027 » du High Club (post Instagram, sans heure ni lien) et sa billetterie Xceed
+    // (« NEW YEAR FAST PASS HIGH CLUB », 23 h, même nuit) restaient deux fiches, la première sans bouton Billets. Un titre fait
+    // seulement de mots génériques (« Nouvel An 2027 », « Réveillon ») sans heure = LA soirée de ce lieu cette nuit-là, s'il n'y
+    // en a qu'une, au même lieu nommé des deux côtés (jamais un lieu inconnu).
+    if (!autre && !m.size && e.venue && !e.url && !(e.offres || []).length) {
+      const memes = out.filter((g) => g !== e && avecHeure(g) && g.venue && nomCle(g.city) === nomCle(e.city) && cleJourParis(Date.parse(g.start) - 6 * 3600e3) === cleJourParis(t - 6 * 3600e3) && memeLieuNomme(g, e));
+      if (memes.length === 1) autre = memes[0];
+    }
     if (!autre || rangSource(autre) > rangSource(e)) continue;
-    for (const [k, v] of Object.entries(e)) if (v && (autre[k] == null || autre[k] === '')) autre[k] = v;
+    for (const [k, v] of Object.entries(e)) if (v && k !== 'heure_inconnue' && (autre[k] == null || autre[k] === '')) autre[k] = v;
     (autre.doublons ||= []).push(e.url || e.name);
     out.splice(out.indexOf(e), 1);
   }
@@ -669,16 +685,24 @@ const motsDuLieu = (x, ville = '') => {
 const cleDuLieu = (x, ville = '') => motsDuLieu(x, ville).join('');
 const estVille = (x, ville = '') => { const n = sansAccent(x).replace(/[\s‑-]+/g, ' ').trim(); return VILLES_TITRE.test(n) || /^vieux nice$/.test(n) || (ville && n === sansAccent(ville).replace(/[\s‑-]+/g, ' ').trim()); };
 const PLUSIEURS_LIEUX = /\s(?:&|et|x|\+)\s|\(|\//i;
+// 09/12/2026 (panel tour 8) : Juan-les-Pins est un quartier d'Antibes (« Honey Club » à Juan-les-Pins et « HONEY CLUB » à
+// Antibes) : même clé de ville pour le NOM du lieu seulement (la ville de la soirée ne change pas).
+const VILLES_MEMES = { 'juan les pins': 'antibes' };
+const villeDuLieu = (v) => { const n = sansAccent(v || '').replace(/[\s‑-]+/g, ' ').trim(); return VILLES_MEMES[n] || n; };
 let LIEUX_CONNUS;
+/** Annuaire : clé ville|lieu → nom ; `.dans` : clé ville|complexe → [clés des salles qu'il abrite] (« Frigo 16 », au sein du 109). */
 function lieuxConnus() {
   if (LIEUX_CONNUS) return LIEUX_CONNUS;
-  const m = new Map();
+  const m = new Map(); m.dans = new Map();
   for (const l of [...(lire('contenus/lieux-manuels.json', {}).lieux || []), ...(lire('contenus/lieux-osm.json', {}).lieux || [])]) {
-    const k = `${sansAccent(l.ville || '')}|${cleDuLieu(l.nom, l.ville)}`;
+    const k = `${villeDuLieu(l.ville)}|${cleDuLieu(l.nom, l.ville)}`;
     if (l.nom && cleDuLieu(l.nom, l.ville).length >= 3 && !m.has(k)) m.set(k, l.nom);
+    if (l.nom && l.dans) { const kd = `${villeDuLieu(l.ville)}|${cleDuLieu(l.dans, l.ville)}`; m.dans.set(kd, [...(m.dans.get(kd) || []), { cle: k, nom: l.nom }]); }
   }
   return (LIEUX_CONNUS = m);
 }
+// « switch Club » : premier mot en minuscules alors que les suivants ont une capitale → capitale au premier mot (rien d'autre).
+const premiereCapitale = (v) => (/^[a-zà-ÿ]/.test(v) && /\s[A-ZÀ-Ý]/.test(v) && !/^[a-z]+[A-Z]/.test(v) ? v[0].toUpperCase() + v.slice(1) : v);
 /** Nom de lieu sans adresse, ville ni « BEFORE - » ; l'adresse retirée est rendue à part. */
 export function lieuSansAdresse(e) {
   const v0 = String(e?.venue || '').replace(/\s+/g, ' ').trim();
@@ -695,9 +719,23 @@ export function lieuSansAdresse(e) {
 }
 /** Un seul nom par lieu dans la liste (par ville). */
 export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
+  const dans = connus.dans || new Map();
   const etape1 = events.map((e) => {
     if (!e || !e.venue) return e;
-    const { venue, adresse } = lieuSansAdresse(e);
+    const { venue: v1, adresse } = lieuSansAdresse(e);
+    let venue = premiereCapitale(v1);
+    // Complexe qui abrite une salle connue (« Le 109 » → « Frigo 16 ») : seulement si le texte de la soirée nomme la salle.
+    const salles = !PLUSIEURS_LIEUX.test(venue) && dans.get(`${villeDuLieu(e.city)}|${cleDuLieu(venue, e.city)}`);
+    if (salles) {
+      const texte = cleDuLieu(`${e.name || ''} ${e.accroche || ''} ${e.description || ''}`, '');
+      const nommees = salles.filter((x) => texte.includes(x.cle.split('|')[1]));
+      if (nommees.length === 1) {
+        // Écriture du texte (« Frigo 16 ») plutôt que les capitales de l'annuaire (« FRIGO 16 »).
+        const echappe = nommees[0].nom.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+        const vu = `${e.name || ''} ${e.accroche || ''} ${e.description || ''}`.match(new RegExp(echappe, 'i'))?.[0];
+        venue = vu && vu !== vu.toUpperCase() ? vu.replace(/\s+/g, ' ') : nommees[0].nom;
+      }
+    }
     if (venue === e.venue) return e;
     return { ...e, venue, _lieu_source: e.venue, ...(adresse && !e.address ? { address: adresse } : {}) };
   });
@@ -712,7 +750,7 @@ export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
   const ecritures = new Map();
   for (const e of etape1) {
     if (!e?.venue) continue;
-    const k = `${sansAccent(e.city || '')}|${cleDuLieu(e.venue, e.city)}`;
+    const k = `${villeDuLieu(e.city)}|${cleDuLieu(e.venue, e.city)}`;
     if (!ecritures.has(k)) ecritures.set(k, new Map());
     const n = ecritures.get(k); n.set(e.venue, (n.get(e.venue) || 0) + 1);
   }
@@ -725,13 +763,16 @@ export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
   const existe = (k) => ecritures.has(k) || connus.has(k);
   return etape1.map((e) => {
     if (!e?.venue) return e;
-    const ville = sansAccent(e.city || ''), mots = motsDuLieu(e.venue, e.city), k = `${ville}|${mots.join('')}`;
+    const ville = villeDuLieu(e.city), mots = motsDuLieu(e.venue, e.city), k = `${ville}|${mots.join('')}`;
     let cible = k;
     if (!PLUSIEURS_LIEUX.test(e.venue)) {
       const parts = e.venue.split(/\s+[–—-]\s+/);
+      // « Le 109 – Frigo 16 » : complexe puis salle qu'il abrite (annuaire, champ `dans`) → la salle.
+      const kc = `${ville}|${cleDuLieu(parts[0], e.city)}`, salle = parts.length === 2 && (dans.get(kc) || []).find((x) => x.cle === `${ville}|${cleDuLieu(parts[1], e.city)}`);
       // « Le Dix-Huit - Adresse d'Expériences », « KOSMA - Live Club » : le premier morceau est un lieu connu, le reste n'en est pas un.
       const k1 = `${ville}|${cleDuLieu(parts[0], e.city)}`;
-      if (parts.length > 1 && k1 !== k && cleDuLieu(parts[0], e.city).length >= 3 && existe(k1) && !parts.slice(1).some((x) => existe(`${ville}|${cleDuLieu(x, e.city)}`))) cible = k1;
+      if (salle) cible = salle.cle;
+      else if (parts.length > 1 && k1 !== k && cleDuLieu(parts[0], e.city).length >= 3 && existe(k1) && !parts.slice(1).some((x) => existe(`${ville}|${cleDuLieu(x, e.city)}`))) cible = k1;
       else {
         // « L'Antre Bar Electro Bar à Cocktails » : commence par un lieu connu de l'annuaire, ou plus souvent écrit ainsi.
         for (let i = mots.length - 1; i >= 1; i--) {
@@ -761,6 +802,29 @@ export function titreSansLieu(e) {
   if (parts.length >= 2 && estLieu(parts[parts.length - 1])) parts = parts.slice(0, -1);
   const t = parts.join(' – ').trim();
   return t.length >= 3 && t !== n.replace(/\s+[–—-]\s+/g, ' – ') && !titreGenerique(t, e.venue) ? t : n;
+}
+
+// --- Billetterie officielle de l'organisateur (09/12/2026, panel tour 8 : 12 réveillons sans bouton Billets) ---------------
+// Quand la soirée n'a aucun lien de billetterie, le lien en bio d'un de ses comptes Instagram CONFIRMÉS (contenus/
+// comptes-verifies.json, ok) qui mène à sa page de billetterie (Shotgun, Xceed, Eventbrite, Weezevent, Dice : page du lieu
+// ou de l'organisateur, pas une autre soirée) est gardé à part : `billetterie_organisateur` { url, compte }. Ce n'est pas le
+// lien de LA soirée : le site l'affiche comme « Billetterie de l'organisateur », jamais comme « Billets ». Un seul lien
+// possible, sinon rien (deux comptes, deux billetteries : on ne choisit pas).
+const PAGE_BILLETTERIE = /^https:\/\/(?:www\.)?(?:shotgun\.live\/(?:[a-z]{2}\/)?(?:venues|organizers)\/[\w-]+\/?$|xceed\.me\/(?:[a-z]{2}\/)?[\w-]+\/venue\/[\w-]+\/?$|eventbrite\.\w+(?:\.\w+)?\/o\/[\w-]+\/?$|dice\.fm\/venue\/[\w-]+\/?$|my\.weezevent\.com\/[\w-]+\/?$)/i;
+const BILLETTERIES = /shotgun\.(?:live|co)|xceed\.me|eventbrite\.|weezevent\.|dice\.fm|ticketmaster\.|fnacspectacles\.|seetickets\.|billetweb\.|helloasso\.|yurplan\.|digitick\.|festik\./i;
+let COMPTES_VERIFIES;
+export function billetterieOrganisateur(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/comptes-verifies.json', {})) } = {}) {
+  if (!e || e.billetterie_organisateur) return e;
+  if (BILLETTERIES.test(e.url || '') || (e.offres || []).some((o) => BILLETTERIES.test(o?.url || ''))) return e;
+  const liens = new Map();
+  for (const brut of Array.isArray(e.instagram) ? e.instagram : []) {
+    const h = String(brut || '').toLowerCase().replace(/^@/, '').trim(), x = comptes[h];
+    const u = String(x?.site || '').trim().replace(/^http:/, 'https:');
+    if (x?.ok === true && PAGE_BILLETTERIE.test(u) && !liens.has(u.replace(/\/$/, ''))) liens.set(u.replace(/\/$/, ''), h);
+  }
+  if (liens.size !== 1) return e;
+  const [[url, compte]] = [...liens];
+  return { ...e, billetterie_organisateur: { url, compte } };
 }
 
 // --- Tout ensemble ------------------------------------------------------------------------------------------------------
@@ -795,7 +859,7 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     }
     gardees.push(stylesVerifies(e));
   }
-  return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now), ecartees };
+  return { soirees: regrouperRepetitions(fusionnerSansHeure(gardees), now).map((e) => billetterieOrganisateur(e)), ecartees };
 }
 
 // --- Artistes (08/12/2026, panel tour 2 : /artistes/rihanna/ pour une soirée « La compil' Hits 90s 2000s », « Office de

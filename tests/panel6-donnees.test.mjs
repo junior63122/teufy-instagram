@@ -90,7 +90,8 @@ test('panel6 3 : un seul nom de lieu (L\'Antre écrit de 5 façons, Wado X L\'An
   assert.deepEqual([...new Set(antre.map((e) => e.venue))], ["L'Antre"]);
   assert.equal(out[2].address, '22 bis rue Benoît Bunico, 06300 Vieux‑Nice');
   assert.equal(out[8].venue, 'Le Dix-Huit');
-  assert.equal(out[9].venue, 'Le 109 – Frigo 16', 'deux lieux connus : rien n\'est fusionné');
+  // 09/12/2026 (panel tour 8) : le Frigo 16 est une salle DU 109 (annuaire, champ `dans`) : « Le 109 – Frigo 16 » = Frigo 16.
+  assert.equal(out[9].venue, 'Frigo 16');
   assert.equal(out[12].venue, 'Mama Nice');
   assert.equal(out[13].venue, 'Mama Shelter Nice');
   assert.equal(out[15].venue, 'Le 109');
