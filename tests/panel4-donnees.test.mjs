@@ -85,9 +85,10 @@ test('panel4 : superlatifs d\'organisateurs neutralisés sans rien inventer', ()
   assert.equal(sansSuperlatif("Le mythique Zelli's Club investit l'hôtel."), "Le Zelli's Club investit l'hôtel.");
   assert.equal(sansSuperlatif('#1 Social Club'), 'Social Club');
   assert.equal(sansSuperlatif('REF SESSION #19'), 'REF SESSION #19');
-  const [x] = nettoyerSoirees([{ source: 'web', name: 'Riviera Bar Crawl Nouvel An', start: '2026-12-31T20:00:00.000Z', venue: 'Vieux-Nice', city: 'Nice',
-    description: 'Tournée des bars avec DJ dans le Vieux-Nice pour fêter le Nouvel An entre amis, de bar en bar jusqu’au club.', accroche: 'La plus grande tournée des bars du réveillon du Nouvel An dans le Vieux-Nice.' }]);
-  assert.equal(x?.accroche, 'La tournée des bars du réveillon du Nouvel An dans le Vieux-Nice.');
+  // Panel tour 11 : une tournée des bars n'est plus dans l'agenda ; la règle des superlatifs vaut pour toute soirée.
+  const [x] = nettoyerSoirees([{ source: 'web', name: 'Réveillon du Vieux-Nice', start: '2026-12-31T20:00:00.000Z', venue: 'Vieux-Nice', city: 'Nice',
+    description: 'Soirée DJ dans le Vieux-Nice pour fêter le Nouvel An entre amis, house et hits jusqu’au bout de la nuit.', accroche: 'La plus grande soirée du réveillon du Nouvel An dans le Vieux-Nice.' }]);
+  assert.equal(x?.accroche, 'La soirée du réveillon du Nouvel An dans le Vieux-Nice.');
 });
 
 test('panel4 : aucun restaurant hors de la zone dans les fiches partenaires (Magnolia Café « Toulouse »)', () => {

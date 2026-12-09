@@ -120,7 +120,7 @@ export function fusionnerMemeNuit(events) {
 /** 6. Ville d'un lieu (24/11/2026, « Je Dis Techno » à L'Antre placée à Antibes) : si au moins 2 autres annonces du même lieu
  *  donnent toutes une même autre ville, c'est elle (une IA qui lit un post peut se tromper de ville, pas plusieurs billetteries). */
 // Communes mal orthographiées par les sources (28/11/2026 : « Tourette » pour Tourrettes, Var 83440, soirée Kontakt Road).
-const ORTHOGRAPHE_VILLES = { tourette: 'Tourrettes', mandelieu: 'Mandelieu-la-Napoule' }; // 02/12/2026 : « Mandelieu » et « Mandelieu-la-Napoule » ne se reconnaissaient pas, La Dinette (Playa Chica) restait à Cannes
+const ORTHOGRAPHE_VILLES = { tourette: 'Tourrettes', mandelieu: 'Mandelieu-la-Napoule', 'monaco city': 'Monaco' }; // panel tour 11 : « Monaco City » (allevents) et « Monaco » dans les données structurées // 02/12/2026 : « Mandelieu » et « Mandelieu-la-Napoule » ne se reconnaissaient pas, La Dinette (Playa Chica) restait à Cannes
 export function corrigerVilles(events) {
   const v = (e) => sansAccent(e.city || '').trim();
   events = events.map((e) => { const o = ORTHOGRAPHE_VILLES[v(e).toLowerCase()]; return o ? { ...e, city: o, _ville_corrigee: e.city } : e; });
@@ -451,8 +451,11 @@ export function phraseAnglaise(p) {
   const en = mots.filter((w) => MOTS_EN.has(w)).length - accA;
   return en >= 2 && en > fr && en >= Math.ceil(mots.length / 4);
 }
+// Panel tour 11 (09/12/2026) : formules d'agrégateur recopiées telles quelles (« Book early & save! », « Epic NYE 2027 in Nice! »,
+// « VIP entry to 3 bars & 1 club ») : retirées des textes, même courtes ou mêlées à du français.
+export const FORMULE_AGREGATEUR = /\bbook (?:early|now|your)\b|\b(?:and|&) save\b|\bdon'?t miss\b|\bselling fast\b|\b(?:grab|get|secure) your (?:tickets?|spot|place)\b|\blimited (?:spots|tickets|places)\b|\bepic (?:nye|night|party)\b|\bvip entry to\b|\bguaranteed\b|\bfree shots?\b|\bdrinks? deals?\b|\binternational crowd\b/i;
 export function sansAnglais(e) {
-  const garder = (s) => (s == null ? s : phrasesDe(s).filter((p) => !phraseAnglaise(p)).join(' '));
+  const garder = (s) => (s == null ? s : phrasesDe(s).filter((p) => !phraseAnglaise(p) && !FORMULE_AGREGATEUR.test(p)).join(' '));
   const d = garder(e.description), a = garder(e.accroche);
   if (d === e.description && a === e.accroche) return e;
   const x = { ...e, _anglais_retire: true };

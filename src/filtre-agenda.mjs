@@ -331,6 +331,18 @@ export const HORS_SOIREE = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|f
 // Une vraie marque de soirée (concert, DJ, club, festival) fait passer les cas limites (« vernissage + DJ set », « opéra » d'un club).
 const SOIREE = /\bdjs?\b|dj set|clubbing|\bclub\b|party|techno|tekno|\bhouse\b|\brave\b|festival|concert|\blive\b|showcase|open ?air|electro|shatta|afro|dancehall|reggaeton|hip.?hop|\brap\b|disco|after\b/i;
 const TOUJOURS_HORS = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|speed.?dating|networking|marketing club|holiday on ice|sur glace|patinoire|\btribute\b|\bone night of\b|\bcabaret\b|rakugo|talk show|\bcover band\b/i;
+// Panel tour 11 (09/12/2026) : tournées des bars (« New Year's Eve Bar Crawl », « Nice Orange Pub Crawl »), concerts Candlelight
+// (bougies, quatuor à cordes, assis) et stages ou cours de danse (« Stage Konpa-Gouyad ») ne sont pas des soirées, même avec un DJ.
+const PAS_UNE_SOIREE = /\b(?:bar|pub)[ -]?crawls?\b|\bdarts?\b|fl[ée]chettes|tourn[ée]e des bars|\bbar[ -]?hopping\b|candlelight|(?<!\b(?:main|open|big|mini|second|grande?|petite?|sur|on)\s)\bstages?\s+(?:de\s+|d['’]\s?|du\s+)?(?:danse|dance|konpa|kompa|gouyad|kizomba|salsa|bachata|zouk|tango|swing|rock|lindy|hip.?hop|afro|dancehall|reggaeton|ragga|semba|initiation|perfectionnement)|\bcours (?:de |d['’])?(?:danse|salsa|bachata|kizomba|tango|zouk|rock)|\binitiation (?:[àa] la |au |aux )?(?:danse|salsa|bachata|kizomba|tango|zouk)/i;
+// Offre d'alcool mise en avant (« 5 Free Shots », « open bar », « drink deals », « Guaranteed VIP Club Entry ») : une formule
+// de revendeur, pas une soirée à recommander (règle du directeur : aucun alcool mis en avant).
+// Un « shot offert » avec le billet d'un club (Mansory Muzik à L'Antre) n'en est pas une : seulement plusieurs shots, open bar…
+const OFFRE_ALCOOL = /\bfree shots?\b|\b(?:[2-9]|\d{2,})\s*(?:free\s+)?shots\b|\bshots (?:offerts|gratuits|inclus)|\bopen[ -]?bar\b|\bdrinks? deals?\b|\bdrinks? (?:included|inclus|offerts?)|\bboissons? (?:[àa] volont[ée]|illimit[ée]es)|\balcool [àa] volont[ée]|guaranteed (?:vip )?(?:club )?entry|entr[ée]e vip garantie/i;
+/** Pas une soirée au sens de Teufy : tournée des bars, Candlelight, stage ou cours de danse, offre d'alcool mise en avant. */
+export function pasUneSoireeTeufy(e) {
+  const titre = `${e.name || ''} ${e._titre_source || ''}`, debut = String(e.description || '').slice(0, 300);
+  return PAS_UNE_SOIREE.test(titre) || PAS_UNE_SOIREE.test(debut) || OFFRE_ALCOOL.test(titre) || OFFRE_ALCOOL.test(debut);
+}
 // Tribute en salle (« Ce show hommage reprend les hymnes de Queen ») : décrit comme un hommage ou des reprises, sans DJ.
 const TRIBUTE_TXT = /\bshow hommage|\bhommage [àa] (?!la |l'|aux )[A-Z]|\btribute\b|reprend(?:re)? les (?:plus grands )?(?:tubes|hymnes|titres|chansons)|\bcover band\b/;
 // Concert de jazz, blues, chanson ou classique : une sortie, pas une soirée (pas de DJ, pas de club).
@@ -375,6 +387,7 @@ export function sortieHorsSoiree(e) {
 export function horsSoiree(e) {
   const t = `${e.name || ''} ${e.description || ''} ${(e.tags || []).join(' ')}`;
   if (TOUJOURS_HORS.test(`${e.name || ''} ${(e.tags || []).join(' ')}`) || TOUJOURS_HORS.test(String(e.description || '').slice(0, 200))) return true;
+  if (pasUneSoireeTeufy(e)) return true;
   if (sortieHorsSoiree(e)) return true;
   if (TRIBUTE_TXT.test(`${e.description || ''} ${e.accroche || ''}`) && !/\bdjs?\b|dj set|clubbing|\bafter\b/i.test(`${e.name || ''} ${e.description || ''}`)) return true;
   if (concertHorsSoiree(e)) return true;
@@ -526,6 +539,52 @@ export function liensPropres(e, morts = liensMorts()) {
   })();
   return { ...e, url, ...(e.offres ? { offres } : {}), ...(e.lien_verifie !== undefined ? { lien_verifie } : {}), ...(prixRetire ? { price: null, _prix_sans_source: e.price } : {}), _lien_retire: (e.url !== url ? [e.url] : []).concat(retires ? ['offres'] : []) };
 }
+
+// Panel tour 11 (09/12/2026) : une soirée dont la seule source est morte ou fausse disparaît. Source morte = adresse ou domaine
+// de liens-morts.json (lien d'origine, lien vérifié, offre ou site cité comme source). La soirée reste si une autre source
+// vivante la donne : lien exact gardé, offre gardée, publication Instagram, ou autre site source (jamais teufyparty.com).
+const hoteSource = (x) => { const s = String(x || '').trim(); if (!s) return ''; return hote(/^https?:\/\//i.test(s) ? s : /^[a-z0-9-]+(?:\.[a-z0-9-]+)+(?:\/|$)/i.test(s) ? `https://${s}` : ''); };
+export function sourceMorte(e0, e = e0, morts = liensMorts()) {
+  const liens = [e0.url, e0.lien_verifie, ...(e0.offres || []).map((o) => o?.url)].filter((u) => /^https?:\/\//i.test(u || ''));
+  const sites = [e0.source_site, ...(Array.isArray(e0.sources_sites) ? e0.sources_sites : [])].map(hoteSource).filter(Boolean);
+  const mort = liens.some((u) => estMort(u, morts)) || sites.some((h) => morts.has(`domaine:${h}`));
+  if (!mort) return false;
+  if (e.url || (e.offres || []).length) return false;
+  if (liens.some((u) => /instagram\.com\/(?:[a-z0-9._]+\/)?(?:p|reel|reels|tv)\//i.test(u) && !estMort(u, morts))) return false;
+  // Autre source nommée (texte sans domaine : « Instagram », « Shotgun ») ou domaine vivant qui n'est pas Teufy.
+  const autres = [e0.source_site, ...(Array.isArray(e0.sources_sites) ? e0.sources_sites : [])].filter(Boolean).filter((x) => {
+    const h = hoteSource(x); if (h) return !morts.has(`domaine:${h}`) && !/teufyparty\.com$/.test(h);
+    return !/^(?:web|recherche)$/i.test(String(x).trim());
+  });
+  return !autres.length;
+}
+
+// Panel tour 11 (09/12/2026) : 4 soirées retirées « l'affiche montre une autre date » à tort. La lecture d'affiche (IA) écrit
+// parfois la date à l'envers (« 10.12 » rendu 2026-10-12 pour Je-Dis-Techno, un jeudi 10 décembre), devine l'année (« 2027 » du
+// titre CARIBBEAN ROYAL 2027 pour le 31/12/2026), rend une période (« Fréjus vive Noël », 5/12 au 2/1, qui contient l'Électro
+// Party du 19/12) ou une date illisible sur une affiche du Nouvel An (After NYE du 1/1). Aucun de ces cas ne contredit la soirée.
+const jourMs = (d) => Date.parse(`${d}T12:00:00Z`);
+/** La date lue sur l'affiche peut être celle de la soirée (± 1 jour), jour et mois inversés ou année devinée (2026 / 2027). */
+export function dateLueCompatible(jour, d) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(jour || '') || !/^\d{4}-\d{2}-\d{2}$/.test(d || '')) return false;
+  const proche = (x) => Math.abs(jourMs(x) - jourMs(jour)) <= 864e5;
+  const [a, m, j] = d.split('-'), annee = jour.slice(0, 4);
+  const variantes = [d, +j <= 12 ? `${a}-${j}-${m}` : ''];
+  // Année devinée par la lecture (consigne : « 2026 ou 2027 si elle n'est pas écrite ») ; jamais une autre année (affiche 2025).
+  if (/^202[67]$/.test(a) && a !== annee) variantes.push(`${annee}-${m}-${j}`, +j <= 12 ? `${annee}-${j}-${m}` : '');
+  return variantes.filter(Boolean).some((x) => !isNaN(jourMs(x)) && proche(x));
+}
+/** Deux dates lues = une période (début, fin de 62 jours au plus) qui contient la soirée. */
+export function dansPeriodeLue(jour, dates = []) {
+  const l = dates.filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+  if (l.length !== 2) return false;
+  const [a, b] = l.map(jourMs), x = jourMs(jour);
+  return b > a && b - a <= 62 * 864e5 && x >= a && x <= b;
+}
+/** Affiche du Nouvel An (titre lu) pour une soirée du 31/12 ou du 1/1 : sa date ne peut être que cette nuit-là. */
+export const afficheNouvelAn = (jour, lu = {}) => /-(?:12-31|01-01)$/.test(jour || '') && /nouvel\W*an|\bnye\b|new\W*year|r[ée]veillon|saint\W*sylvestre/i.test(sansAccent([lu.titre, ...(lu.artistes || [])].join(' ')));
+/** Rien dans les dates lues ne contredit la soirée (règle commune au site et aux contrôles). */
+export const datesLuesCompatibles = (jour, lu = {}) => { const dates = (lu.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)); return !dates.length || dates.some((d) => dateLueCompatible(jour, d)) || dansPeriodeLue(jour, dates) || afficheNouvelAn(jour, lu); };
 
 // --- Doublons -----------------------------------------------------------------------------------------------------------
 const heureParis = (t) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(t)).replace(':', '');
@@ -866,6 +925,9 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     let e = liensPropres(e0, morts);
     // Soirée qui ne tient qu'à un lien inventé (source Songkick, aucune autre adresse) : rien ne prouve qu'elle existe.
     if (e0.url && lienInvente(e0.url, e0) && !e.url && !(e.offres || []).length && !(e.sources_sites || []).some((x) => !/songkick|bandsintown/i.test(x) && x !== e0.source_site)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'source non vérifiable (lien inventé)' }); continue; }
+    // Panel tour 11 : soirée dont la seule source est un domaine mort ou faux (« Soirée Cannes-Series » de cotedazurdream.com,
+    // « Nouvel An ininterrompu » de lantre.com) : rien ne prouve qu'elle existe, elle n'est pas montrée.
+    if (sourceMorte(e0, e, morts)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'seule source morte ou fausse' }); continue; }
     const titre = titreSansLieu({ ...e, name: titrePropre({ ...e, name: titreVerifie(e.name) }) });
     if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
     const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description);

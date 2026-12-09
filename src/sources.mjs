@@ -5,6 +5,7 @@ import { extractEvents, dedupe, keyOf } from './extract.mjs';
 import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
 import { genresList } from './genres.mjs';
+import { pasUneSoireeTeufy } from './filtre-agenda.mjs';
 
 // 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
 // pareil ; celles qui les refusent (Shotgun, Eventbrite depuis les serveurs de GitHub) ne sont pas contournées.
@@ -355,6 +356,7 @@ const STYLES_LARGES_AE = new Set(['Club', 'Pop', 'Indie', 'Progressive']);
 export function soireeAllevents(e, { PAS_SOIREE }) {
   const t = `${e.name || ''} ${e.description || ''}`;
   if (PAS_SOIREE.test(t) || HORS_SOIREE_EB.test(t)) return false;
+  if (pasUneSoireeTeufy(e)) return false; // panel tour 11 : tournée des bars, Candlelight, stage de danse, offre d'alcool
   if (HORS_AE_NOM.test(sansAccentS(e.name || '')) || HORS_AE_NOM.test(e.name || '') || HORS_AE_TEXTE.test(e.description || '')) return false;
   const style = genresList(e).some((g) => !STYLES_LARGES_AE.has(g)) || STYLE_AE.test(sansAccentS(t));
   if (!style && !FETE_AE.test(sansAccentS(t))) return false;

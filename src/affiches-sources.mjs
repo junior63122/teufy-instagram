@@ -5,6 +5,9 @@
 
 /** Code d'une publication Instagram (/p/XXX/, /reel/XXX/), sinon ''. */
 export const codePost = (u) => String(u || '').match(/instagram\.com\/(?:[a-z0-9._]+\/)?(?:p|reel|reels|tv)\/([A-Za-z0-9_-]{5,})/)?.[1] || '';
+/** Codes des publications Instagram de la soirée (panel tour 11) : lien principal, lien vérifié, offres et liens des sources
+ *  fusionnées (un reel du lieu gardé seulement en « lien_verifie » après la fusion n'était jamais cherché). */
+export const codesPostsSoiree = (e = {}) => [...new Set([e.url, e.lien_verifie, ...(e.offres || []).map((o) => o?.url), ...(Array.isArray(e.doublons) ? e.doublons : [])].map(codePost).filter(Boolean))];
 
 const REFUSENT_ROBOTS = /(^|\.)(shotgun\.(live|fr)|ticketmaster\.(fr|com)|instagram\.com|facebook\.com|fb\.me|linktr\.ee|tiktok\.com|google\.[a-z.]+)$/i;
 

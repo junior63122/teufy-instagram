@@ -201,6 +201,25 @@ export function comptesConfirmes(e) {
   return [...new Set(out)];
 }
 
+// Panel tour 11 (09/12/2026) : « Organisé par @lachapanice » sur une annonce Allevents / Eventbrite (« 5 Free Shots ») vendue par
+// un autre organisateur, qui ne fait que donner rendez-vous à La Chapa. Sur un agrégateur ou une billetterie ouverte à tous
+// (Allevents, Eventbrite), le compte du LIEU ne prouve pas qui organise : il n'est pas présenté comme organisateur (la fiche le
+// montre comme « Lieu de la soirée »). Ailleurs (billetterie du club, publication du compte), règle inchangée.
+const AGREGATEUR_ORGA = /allevents|eventbrite/i;
+export function origineAgregateur(e = {}) {
+  const sources = [e.source, e.url, e.source_site, ...(Array.isArray(e.sources_sites) ? e.sources_sites : [])].map((x) => String(x || ''));
+  const autre = [e.url, ...(e.offres || []).map((o) => o?.url)].some((u) => /^https?:\/\//.test(u || '') && !AGREGATEUR_ORGA.test(u) && !/teufyparty\.com/.test(u));
+  return sources.some((x) => AGREGATEUR_ORGA.test(x)) && !autre;
+}
+export function compteOrganisateur(e = {}) {
+  const l = comptesConfirmes(e);
+  if (!origineAgregateur(e)) return l[0] || '';
+  const { cache, corr, lieux } = contexteComptes();
+  const k = mots(e.venue).join(' ');
+  const duLieu = (h) => (k && lieux[k] === h) || (e.venue && cache[h]?.ok && correspond(h, cache[h], [e.venue]) && !correspond(h, cache[h], [e.name, e.organisateur, ...(e.artistes || [])].filter(Boolean)));
+  return l.map((h) => propre(corr[propre(h)] || h)).find((h) => !duLieu(h)) || '';
+}
+
 // Clé d'un lieu (mots significatifs de son nom) : la même partout (vérification, site, publications).
 export const cleLieu = (x) => mots(x).join(' ');
 // Compte Instagram d'un lieu, seulement s'il est confirmé (compte suivi par Teufy, client, ou vérifié par l'API et qui

@@ -118,8 +118,9 @@ test('4. titres : la promesse d\'alcool ou de garantie est retirée du titre («
   assert.equal(titreVerifie('Nice Orange Pub Crawl – 5 Shots, Party Games & VIP Club Entry'), 'Nice Orange Pub Crawl');
   assert.equal(titreVerifie('BRODINSKI (+ Tobhi TM & Friends / Lariate Club)'), 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)');
   assert.equal(titreVerifie('Nouvel An : Je Dis Techno + After'), 'Nouvel An : Je Dis Techno + After');
+  // Panel tour 11 : une tournée des bars avec shots n'est plus une soirée du tout (tests/panel11-donnees.test.mjs).
   const { soirees } = filtrerAgenda([{ name: 'Nice Orange Pub Crawl – 5 Shots, Party Games & VIP Club Entry', start: '2027-03-19T21:00:00Z', venue: 'La Chapa', city: 'Nice', url: 'https://www.eventbrite.fr/e/nice-orange-pub-crawl-5-shots-party-games-vip-club-entry-tickets-2004294865898' }], { lieux: LIEUX, morts: SANS_MORTS });
-  assert.equal(soirees[0].name, 'Nice Orange Pub Crawl');
+  assert.equal(soirees.length, 0);
 });
 
 // --- 5. P1 : ce qui n'est pas une soirée ----------------------------------------------------------------------------------
@@ -131,6 +132,7 @@ test('5. tribute, cabaret, rakugo, concert de jazz : hors de l\'agenda ; les vra
     { name: 'Rakugo Up Date (Cyril Coppini x DJ Click)', tags: ['electro'] },
     { name: 'Kevin Saura Group en concert', tags: ['Jazz', 'Groove'], description: 'Le guitariste présente son nouvel album en quartet.' },
     { name: 'Nice Jazz Club – Yvan Cujious & Louis Winsberg', tags: ['Jazz', 'Chanson française', 'jazz', 'chanson française'] },
+    { name: 'Riviera Bar Crawl', tags: [] }, // panel tour 11 : une tournée des bars n'est pas une soirée
   ];
   for (const e of hors) assert.equal(horsSoiree(e), true, e.name);
   const soirees = [
@@ -138,7 +140,6 @@ test('5. tribute, cabaret, rakugo, concert de jazz : hors de l\'agenda ; les vra
     { name: 'NEW YEAR\'S EVE - La compil\' Hits 90s 2000s', tags: ['hits 90s'], description: 'Les DJs résidents de La compil revisitent les plus gros hymnes des années 90 et 2000.' },
     { name: 'La Jam Session', tags: ['live music', 'improvisation'] },
     { name: 'Daft Punk Night', tags: ['house'], description: 'Un DJ set hommage à Daft Punk toute la nuit.' },
-    { name: 'Riviera Bar Crawl', tags: [] },
     { name: 'Karaoké géant', tags: [] },
   ];
   for (const e of soirees) assert.equal(horsSoiree(e), false, e.name);

@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { igConfig, businessDiscovery } from '../src/instagram.mjs';
 import { annonceLaDate } from '../src/site.mjs';
-import { codePost, pageEvenement, imageDePartage, nomSurLaPage, imageEvenementJsonLd, aChercher } from '../src/affiches-sources.mjs';
+import { codePost, codesPostsSoiree, pageEvenement, imageDePartage, nomSurLaPage, imageEvenementJsonLd, aChercher } from '../src/affiches-sources.mjs';
 import { fetchHtml } from '../src/sources.mjs';
 import { photoLieuRefusee } from '../src/photos-lieux.mjs';
 
@@ -64,8 +64,8 @@ for (const l of ordre) {
   // un post précis (soirée dont la source est ce post).
   const visuels = (bd?.media?.data || []).map((m) => ({ ...m, img: m.media_type === 'VIDEO' ? m.thumbnail_url : m.media_url })).filter((m) => m.img);
   const posts = visuels.filter((m) => now - Date.parse(m.timestamp) < 60 * 864e5).map((m) => ({ u: m.img, c: String(m.caption || '').slice(0, 400), t: m.timestamp, ...(m.permalink ? { p: m.permalink } : {}), ...(m.media_type === 'VIDEO' ? { v: 1 } : {}) }));
-  for (const e of sansImage.filter((x) => codePost(x.url))) {
-    const m = visuels.find((x) => codePost(x.permalink) === codePost(e.url));
+  for (const e of sansImage.filter((x) => codesPostsSoiree(x).length)) {
+    const m = visuels.find((x) => codesPostsSoiree(e).includes(codePost(x.permalink)));
     const cle = `${normLieu(e.venue)}|${jourParis(e.start)}`;
     if (!m || (AI[cle] && existsSync(path.join(ROOT, AI[cle].fichier)))) continue;
     const f = path.join(ROOT, 'site', 'affiches', `${h(m.img.split('?')[0])}.jpg`);

@@ -32,7 +32,7 @@ test('les reels comptent (image de couverture) et l’API demande thumbnail_url'
   assert.match(readFileSync('src/instagram.mjs', 'utf8'), /media_url,thumbnail_url,timestamp,permalink/);
   const t = readFileSync('outils/images-lieux.mjs', 'utf8');
   assert.match(t, /thumbnail_url/);
-  assert.match(t, /codePost\(x\.permalink\) === codePost\(e\.url\)/);
+  assert.match(t, /codesPostsSoiree\(e\)\.includes\(codePost\(x\.permalink\)\)/); // panel tour 11 : url, lien vérifié, offres, doublons
 });
 
 test('Xceed : chaque fiche de soirée de la zone listée par une page de ville ou de club est lue', async () => {

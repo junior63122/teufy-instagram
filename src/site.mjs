@@ -17,10 +17,10 @@ import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
-import { comptesConfirmes } from './comptes.mjs';
+import { compteOrganisateur } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, unePhotoParSoiree } from './photos-lieux.mjs';
@@ -246,8 +246,8 @@ async function verifier(e, fichier, cache) {
  *  « Je Dis Techno » annoncée le 24/11 par la veille, l'affiche de l'organisateur dit 26-11). */
 export function dateContredite(e, lu = {}) {
   const dates = (lu.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)); if (!dates.length) return false;
-  const jour = cle(e.start), j = Date.parse(`${jour}T12:00:00Z`);
-  if (dates.some((d) => Math.abs(Date.parse(`${d}T12:00:00Z`) - j) <= 864e5)) return false;
+  const jour = cle(e.start);
+  if (datesLuesCompatibles(jour, lu)) return false; // panel tour 11 (lot données) : date à l'envers, année devinée, période, Nouvel An
   const nom = motsAffiche(`${e.name} ${(e.artistes || []).join(' ')}`), titre = motsAffiche([lu.titre, ...(lu.artistes || [])].join(' '));
   for (const m of motsAffiche(`${e.venue || ''} ${e.city || ''}`)) { nom.delete(m); titre.delete(m); }
   return [...titre].some((m) => nom.has(m));
@@ -937,7 +937,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
       url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
-      instagram: comptesConfirmes(e)[0] || '', organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
+      instagram: compteOrganisateur(e), /* panel tour 11 (lot données) : jamais le lieu présenté en organisateur d'une annonce d'agrégateur */ organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
@@ -1625,7 +1625,7 @@ async function artistesDesSoirees({ soirees, log }) {
     const liste = liste0.filter((a) => !pasArtiste(a.nom, s) && !pasUnArtiste(a.nom, s) && !pasUnArtiste(a.nom, s, { type: a.type }));
     s.artistes = [];
     for (const a of liste) {
-      const k = slugArtiste(a.nom); if (!k || k.length < 2) continue;
+      const k = slugArtiste(a.nom); if (!k || k.length < 2 || s.artistes.some((x) => x.slug === k)) continue; // panel tour 11 : jamais deux fois le même artiste
       const A = parNom.get(k) || { slug: k, nom: a.nom, type: a.type || 'artiste', soirees: [] };
       if (!A.soirees.includes(s.id)) A.soirees.push(s.id);
       parNom.set(k, A); s.artistes.push({ nom: A.nom, slug: k, type: A.type });
@@ -1994,7 +1994,7 @@ function jsonEvent(s, lang, L = null) {
     // 08/12/2026 (panel tour 3) : heure de fin seulement quand la billetterie la donne (jamais devinée), artistes seulement
     // ceux de la soirée (line-up relevé, page artiste quand il y en a une).
     ...(finConnue(s) ? { endDate: s.fin } : {}),
-    ...(s.artistes?.length ? { performer: s.artistes.map((a) => ({ '@type': a.type === 'groupe' ? 'MusicGroup' : 'Person', name: a.nom || a, ...(a.slug ? { url: `${URL_SITE}${pre(lang)}artistes/${a.slug}/` } : {}) })) } : {}),
+    ...(s.artistes?.length ? { performer: s.artistes.filter((a, i, l) => l.findIndex((b) => sansAccent(b.nom || b) === sansAccent(a.nom || a)) === i).map((a) => ({ '@type': a.type === 'groupe' ? 'MusicGroup' : 'Person', name: a.nom || a, ...(a.slug ? { url: `${URL_SITE}${pre(lang)}artistes/${a.slug}/` } : {}) })) } : {}),
   };
 }
 // Contact officiel du lieu relevé dans nos données (src/qualite-soirees.mjs contactDuLieu) : pseudo Instagram ou site https.
