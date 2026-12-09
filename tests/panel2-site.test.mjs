@@ -56,7 +56,12 @@ test('fiche soirée : en-tête + barre Billets, sans doublons (Quand / Où / Pri
   const m = fiche();
   assert.doesNotMatch(m, /<dt>Quand<\/dt>|<dt>Où<\/dt>|<dt>Prix<\/dt>/);
   assert.doesNotMatch(m, /c&#39;est samedi|c'est samedi/);
-  assert.equal((m.match(/Rechercher sur le web<\/a>/g) || []).length, 2, 'en-tête + barre collante seulement');
+  // Panel tour 10 : sans billetterie connue, plus de bouton « Rechercher sur le web » : une étiquette en contour dans l'en-tête
+  // seulement, et pas de barre collante.
+  assert.doesNotMatch(m, /Rechercher sur le web|google\.com\/search/);
+  assert.equal((m.match(/class="pas-billets bouton-infos">Billets pas encore annoncés<\/span>/g) || []).length, 1, 'en-tête seulement');
+  assert.doesNotMatch(m, /class="barre-billets"/);
+  assert.match(fiche({ ...S, url: 'https://shotgun.live/fr/events/x' }), /<div class="barre-billets" hidden>[^]*>Billets<\/a><\/div>/);
   assert.match(m, /<span class="fc-prix">Prix non communiqué<\/span>/);
   assert.doesNotMatch(m, /Prix sur la billetterie/);
   assert.match(fiche({ ...S, url: 'https://shotgun.live/fr/events/x' }), /Prix sur la billetterie/);
