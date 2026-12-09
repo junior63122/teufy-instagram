@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.23",
+   "date": "2026-12-09",
+   "titre": "Partenaires et recherche",
+   "public": [
+    "La vitrine des partenaires est plus propre, et la recherche comprend mieux les questions de billets, d'horaires et de prix.",
+    "Les pages de lieu sont mieux mises en page sur ordinateur."
+   ],
+   "notes": "Panel tour 29 (simulé). Recherche : décor de saison qui ne peut plus agrandir l'en-tête, réponse visible après Entrée (contrôle dans tester-site), billet/horaire/prix + nom, drag ≠ Draguignan, ليلي, samedi Monaco, pas cher ce soir, flèches RTL, tapas. Données : vitrine des partenaires rapprochée par nom ET ville (L'étoile Nice), doublons et « 89 » retirés, /avantages/ honnête, actus sans jugements inventés et reliées aux fiches, « Voir sur Instagram », traductions écrites des lieux partenaires, Rim'K, FAQ partenaires cohérente avec les prix affichés, BDE en tu. Pages : carte compacte hors colonne étroite des lieux, en-tête de lieu sans moitié vide, /ce-soir/ 13 000 px au lieu de 43 000, contrôle CLS et titre au premier écran (accueil, /noel/, fr en ar), JSON-LD de l'accueil réduit à 10 soirées."
+  },
+  {
    "numero": "2.07.22",
    "date": "2026-12-09",
    "titre": "Accueil réparé",
