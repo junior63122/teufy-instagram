@@ -1025,6 +1025,9 @@ const styleTape = (q, ctx) => comprendreRecherche(netRech(q), ctx).style.size > 
 const ordreFermes = (l) => l.map((x, i) => [x, i]).sort((a, b) => (+!!a[0]?.ro) - (+!!b[0]?.ro) || a[1] - b[1]).map((x) => x[0]);
 // Panel tour 24 (jeunes : Glass Club « Ouvre ce soir à 23h » sans l'heure de fermeture) : « 23h – 2h » quand la fin est publiée.
 const heureFin = (fin) => (fin == null ? '' : `${String(Math.floor((fin % 1440) / 60)).padStart(2, '0')}:${String(fin % 60).padStart(2, '0')}`);
+// Panel tour 25 (lot données, jeunes : « Ouvre ce soir à 23h » sur les cartes de l'accueil et de /clubs-bars/, alors que la couche
+// de recherche dit « 23h – 5h ») : même texte partout, avec l'heure de fermeture quand elle est publiée.
+const texteStatutAvecFin = (r, T, L) => { const t = texteStatutLieu(r, T, L); return t && r.cls === 'bientot' && r.fin != null && r.fin < 2880 ? `${t} – ${heureLangue(heureFin(r.fin), L)}` : t; };
 const TEXTES_COUCHE = {
   lieux: ['Lieux', 'Places', 'Locali', 'Lugares', '场所', 'الأماكن'], soirees: ['Soirées', 'Parties', 'Serate', 'Fiestas', '派对', 'الحفلات'],
   pages: ['Rubriques', 'Sections', 'Sezioni', 'Secciones', '栏目', 'الأقسام'], restosA: ['Restos à {v} (pas de cette cuisine précisée)', 'Restaurants in {v} (this cuisine not listed)', 'Ristoranti a {v} (questa cucina non indicata)', 'Restaurantes en {v} (esta cocina no indicada)', '{v}的餐厅（未注明该菜系）', 'مطاعم في {v} (هذا المطبخ غير مذكور)'],
@@ -1274,7 +1277,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       // annoncé hors de l'été (mai à septembre), jamais « ouvre ce soir » deviné.
       const saison = (() => { const v = el.dataset.saison; if (!v) return null; if (v === '1') return true; try { return JSON.parse(v); } catch { return true; } })();
       const r = statutLieu({ plages, saison, soir }, { jour, min, mmjj });
-      let cls = r.cls, txt = texteStatutLieu(r, T, LG);
+      let cls = r.cls, txt = texteStatutAvecFin(r, T, LG); // panel tour 25 : heure de fermeture comme dans la recherche
       const dansSaison = dansSaisonDe(saison, mmjj) !== false;
       if (!pastilleNuit(el.classList.contains('fiche-tard'), cls, min)) { txt = ''; cls = ''; }
       // Sans horaires vérifiés : aucune étiquette (jamais « horaires non confirmés », jamais deviné).

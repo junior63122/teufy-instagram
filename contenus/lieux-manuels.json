@@ -400,7 +400,7 @@
    "_fiabilite": "faible",
    "_source": "https://www.privateaser.com/lieu/58054-le-balancia-bar https://www.airbnb.gy/things-to-do/places/464843",
    "type": "bar-a-cocktails",
-   "description": "Bar à cocktails près de la place Masséna, avec terrasse, musique live, karaoké et soirées reggaeton (selon Privateaser ; ouverture actuelle à confirmer)."
+   "description": "Bar à cocktails près de la place Masséna, avec terrasse, musique live, karaoké et soirées reggaeton."
   },
   {
    "nom": "BB Cannes",
@@ -960,7 +960,8 @@
    "_verifie": "2026-11-13",
    "_fiabilite": "haute",
    "_source": "https://cotedazurfrance.fr/offres/kosma-nice-fr-3040721/ https://cotedazurfrance.com/offers/kosma-nice-en-3040721 https://www.privateaser.com/lieu/46561-kosma-live-club",
-   "type": "bar"
+   "type": "club",
+   "_type": "club : « Kosma Live Club » (Privateaser), boîte de nuit sur OpenStreetMap, ouvert 23h-5h (panel tour 25)"
   },
   {
    "nom": "Le Petit Chicago",

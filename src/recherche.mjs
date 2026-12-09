@@ -285,7 +285,10 @@ export function memeSoiree(a, b) {
   // adresse d'un côté) = la même soirée. Un post qui annonce le programme de la semaine couvre plusieurs nuits : jamais fusionnées.
   const post = (u) => String(u || '').match(/instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/)?.[1] || '';
   const memePost = post(a.url) && post(a.url) === post(b.url) && (lieu || (lieuInconnu && memeVille));
-  return nomSeul || memePost || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
+  // Panel tour 25 (lot données, Jimmy'z) : même lieu, même nuit, et l'un des titres n'a rien de propre à la soirée (« L'année 2027
+  // s'annonce festive au Jimmy'z Monte-Carlo ! ») : la même soirée annoncée deux fois.
+  const vague = (x) => titreGenerique(String(x.name || '').replace(/\b(?:annee|année|annonce|s'annonce|festive?s?|20\d\d|year|new|eve|nouvel|an|reveillon|réveillon|bonne|happy)\b/gi, ' '), `${x.venue || ''} ${x.city || ''}`);
+  return nomSeul || memePost || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
     || !!billetterieDuClub(a, b, { memeNuit: true });
 }
 // Panel tour 3 (08/12/2026) : Cerrone deux fois le 31/12 à Monaco. Le compte du Jimmy'z (jimmyzmc) avait annoncé la soirée
@@ -362,6 +365,16 @@ export function offresDe(l) {
 // Données venues de l'extérieur (billetteries, web, Instagram) : jamais de balise HTML ni de prix aberrant, quel que soit
 // l'endroit où elles finissent (site, légendes Instagram, e-mails). Défense en profondeur : le site échappe déjà tout.
 const sansBalises = (x) => (typeof x === 'string' ? x.replace(/<[^>]*>?/g, ' ').replace(/javascript:/gi, '').replace(/\s{2,}/g, ' ').trim() : x);
+/** Nom de lieu écrit en tête de l'adresse (avant le code postal ou la virgule, pas une rue) et cité dans le titre, quand le lieu
+ * donné n'est pas cité dans le titre : c'est le vrai lieu (sinon ''). */
+export function lieuNommeDansLeTexte(o = {}) {
+  const tete = String(o.address || '').split(/,|\s\d{4,5}\b/)[0].trim();
+  if (tete.length < 4 || /^\d|^(?:rue|avenue|av\.|boulevard|bd|quai|place|chemin|route|allee|allée|impasse|promenade|port)\b/i.test(tete)) return '';
+  const c = (x) => sansAccents(x).replace(/[^a-z0-9]+/g, '');
+  const nom = c(o.name), t = c(tete), v = c(o.venue);
+  if (t.length < 4 || !nom.includes(t) || !v || v === t || nom.includes(v) || t.includes(v)) return '';
+  return tete;
+}
 export function assainir(e) {
   const o = { ...e };
   for (const k of ['name', 'venue', 'city', 'address', 'accroche', 'description', 'organisateur']) if (typeof o[k] === 'string') o[k] = sansBalises(o[k]);
@@ -388,6 +401,10 @@ export function assainir(e) {
     return avant.replace('@', '') + h.split(/[._]+/).map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
   });
   for (const k of ['url', 'image']) if (o[k] && !/^https?:\/\//i.test(o[k]) && !(k === 'image' && /^(site|contenus)\//.test(o[k]) && !/(^|[\\/])\.\.([\\/]|$)/.test(o[k]))) o[k] = ''; // 30/11/2026 : jamais de « .. » (sortie du dépôt)
+  // Panel tour 25 (lot données, Jimmy'z) : lieu deviné « Casino de Monte-Carlo » alors que le titre et l'adresse nomment le Jimmy'z
+  // Monte-Carlo (« Y aller » menait au mauvais endroit). Un lieu nommé dans le texte (en tête de l'adresse et dans le titre) prime.
+  const nomTexte = lieuNommeDansLeTexte(o);
+  if (nomTexte) o.venue = nomTexte;
   if (o.price != null && (typeof o.price !== 'number' || !isFinite(o.price) || o.price < 0 || o.price > 2000)) o.price = null;
   // Panel tour 18 (Xmas Electro « vendredi 11 · 01h00 ») : une soirée de la recherche web enregistrée avec minuit UTC pile (date
   // sans heure, 1 h du matin à Paris) n'a pas d'heure dans sa source : date seule (23h59 à Paris), aucune heure affichée.
@@ -419,7 +436,7 @@ export function fusionner(liste) {
     if (garde.heure_inconnue === true && !garde.manuel && autre.heure_inconnue !== true && Date.parse(autre.start) && !heureFloue(autre.start) && jourDe(autre.start) === jourDe(garde.start)) {
       garde.start = autre.start; delete garde.heure_inconnue; if (autre.end) garde.end = autre.end;
     }
-    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null && !champSansSource(k, garde, autre)) garde[k] = autre[k];
+    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null && !champSansSource(k, garde, autre) && !(k === 'end' && !(Date.parse(autre.end) - Date.parse(garde.start) < 36 * 3600e3))) garde[k] = autre[k]; // panel tour 25 : jamais la fin d'une saison (31/12/2027) sur une soirée
     garde.instagram = [...new Set([...(garde.instagram || []), ...(autre.instagram || [])])].slice(0, 3);
     // Styles : seuls ceux de la source la plus fiable (équipe > billetterie / organisateur > recherche web), jamais mélangés.
     garde.tags = rg > ra ? tagsG : ra > rg ? [...tagsA] : [...new Set([...(tagsG || []), ...(tagsA || [])])];

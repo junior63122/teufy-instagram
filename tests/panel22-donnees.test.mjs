@@ -36,7 +36,7 @@ test('2. horaires : une ouverture le matin n’est pas « ce soir » (« Ouvre �
   assert.equal(r.cle, 'ouvreAJour');
   assert.equal(texteStatutLieu(r, TXT.fr.js, 'fr'), 'Ouvre à 11h');
   assert.equal(texteStatutLieu(r, TXT.en.js, 'en'), 'Opens at 11 am');
-  assert.match(app, /let cls = r\.cls, txt = texteStatutLieu\(r, T, LG\);/);
+  assert.match(app, /let cls = r\.cls, txt = texteStatutAvecFin\(r, T, LG\);/); // panel tour 25 : même texte, avec l'heure de fermeture
   for (const l of LANGUES) {
     assert.ok(TXT[l].js.ouvreAJour?.includes('{h}'), l);
     assert.doesNotMatch(TXT[l].js.ouvreAJour, /soir|tonight|stasera|noche|今晚|الليلة/, `${l} : pas de « ce soir »`);

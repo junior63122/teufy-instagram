@@ -33,11 +33,11 @@ test('panel24 1 : une affiche refusée (titre et artistes d\'une autre soirée) 
   // Publication Instagram du lieu qui annonce le lendemain : elle doit citer la soirée, jamais seulement le nom du lieu.
   assert.deepEqual(motsCitesSoiree({ nom: 'Honey Club X Shafro - France Tour', lieu: 'Honey Club', ville: 'Juan-les-Pins' }).includes('honey'), false);
   assert.ok(motsCitesSoiree({ nom: 'Honey Club X Shafro - France Tour', lieu: 'Honey Club', ville: 'Juan-les-Pins' }).includes('shafro'));
-  assert.match(site, /const mots = motsCitesSoiree\(s\);/);
+  assert.match(site, /const mots = horsCompte\(motsCitesSoiree\(s\), compte\);/);
   // Titre coupé à « X » = nom du lieu seul : ne prouve rien ; un vrai titre reste une preuve.
   assert.equal(titreCiteSoiree({ nom: 'Honey Club X Shafro - France Tour', lieu: 'Honey Club', ville: 'Juan-les-Pins' }), '');
   assert.equal(titreCiteSoiree({ nom: 'PP1 Red Mill Night', lieu: 'High Club', ville: 'Nice' }), 'pp1 red mill night');
-  assert.match(site, /titre = titreCiteSoiree\(s\);/);
+  assert.match(site, /titre = titreHorsCompte\(titreCiteSoiree\(s\), compte\);/);
 });
 
 test('panel24 2 : organisateur crédité par un compte vérifié au nom illisible : le nom écrit dans la soirée (« Latin Addict »), jamais inventé', () => {
@@ -51,7 +51,7 @@ test('panel24 2 : organisateur crédité par un compte vérifié au nom illisibl
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'latinaddict' }, verifie, ''), { organisateur: '', instagram: 'latinaddict' }, 'sans texte : le @compte reste affiché');
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'inconnu_06' }, verifie, 'Inconnu 06'), { organisateur: '', instagram: 'inconnu_06' }, 'compte non vérifié : pas de nom');
   // Le repli d'avant reste en place quand rien n'est crédité (lieu en tête du titre).
-  assert.match(site, /const l = lieuEnTeteDuTitre\(e, \{ agregateur: origineAgregateur\(e\) \}\); return l \? \{ organisateur: l, instagram: '' \} : c; \};/);
+  assert.match(site, /const l = lieuEnTeteDuTitre\(e, \{ agregateur: origineAgregateur\(e\) \}\) \|\| lieuSourceOfficielle\(e\); return l \? \{ organisateur: casseLisible\(l\), instagram: '' \} : c; \};/);
 });
 
 test('panel24 3 : une source « fiabilité faible » ne remplace jamais le type donné par OpenStreetMap', () => {
