@@ -989,7 +989,9 @@ async function imagesFestivals(liste, log = () => {}) {
 export function imageFestival(f, base = '') {
   const w = fichierFestival(f).replace(/\.jpg$/, '-480.webp');
   if (!f?.image || !slug(f?.nom || '') || !existsSync(path.join(ROOT, w))) return '';
-  return `<img class="festival-img" src="${base}${esc(w)}" alt="${esc(f.nom)}" loading="lazy" decoding="async" width="480" height="270">`;
+  // Image complète en plus de la vignette (srcset) : jamais de vignette de 480 px étirée sur un grand écran.
+  const g = fichierFestival(f), grand = existsSync(path.join(ROOT, g)) ? `, ${base}${esc(g)} 1080w` : '';
+  return `<img class="festival-img" src="${base}${esc(w)}"${grand ? ` srcset="${base}${esc(w)} 480w${grand}" sizes="(max-width:759px) 85vw, 400px"` : ''} alt="${esc(f.nom)}" loading="lazy" decoding="async" width="480" height="270">`;
 }
 
 // --- Traductions : tout le texte français (accroches, descriptions, pages éditoriales, actus) est traduit par l'IA

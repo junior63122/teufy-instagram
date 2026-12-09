@@ -106,3 +106,17 @@ test('panel27 : les nouvelles règles du 1er écran sont dans la feuille critiqu
   assert.ok(G.lieux.includes(' || .note-partenaire') && G.autres.includes(' || .cartes-texte.festivals-suite'));
   assert.match(cssCritique(css, G.accueil), /\.hp-soiree \.hp-ville\{display:inline;white-space:nowrap\}/);
 });
+
+test('panel27 festivals : rangée d\'une seule carte jamais étirée, vignette avec image complète en srcset', async () => {
+  const css = readFileSync(new URL('../site/style.css', import.meta.url), 'utf8');
+  assert.match(css, /\.cartes-texte:has\(>\.carte-texte\.festival\)\{grid-template-columns:repeat\(auto-fill/);
+  const { imageFestival, fichierFestival } = await import('../src/site.mjs');
+  const { readdirSync } = await import('node:fs');
+  const jpg = readdirSync(new URL('../site/festivals/', import.meta.url)).find((x) => /\.jpg$/.test(x) && readdirSync(new URL('../site/festivals/', import.meta.url)).includes(x.replace(/\.jpg$/, '-480.webp')));
+  if (!jpg) return;
+  const f = { nom: 'x', image: 'x' }; // nom réel retrouvé ci-dessous
+  const nom = jpg.replace(/\.jpg$/, '').replace(/-/g, ' ');
+  const html = imageFestival({ ...f, nom }, '/');
+  if (!html || fichierFestival({ nom }) !== `site/festivals/${jpg}`) return;
+  assert.match(html, /srcset="[^"]*480w, [^"]*\.jpg 1080w"/);
+});

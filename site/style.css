@@ -2958,3 +2958,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    avec image ; la numérotation continue d'une rangée à l'autre. */
 .cartes-texte.festivals-suite{margin-top:16px;counter-reset:none}
 .hp-soiree .hp-ville{display:inline;white-space:nowrap}
+/* Contrôle qualité local du 09/12/2026 (tester-site : image de festival floue, 480 px affichée à 242 %) : depuis le tour 27, les
+   festivals avec image sont dans leur propre rangée, souvent d'une seule carte ; avec auto-fit cette carte prenait toute la largeur.
+   Rangées de festivals en auto-fill : chaque carte garde la largeur d'une colonne. */
+@media(min-width:760px){.cartes-texte:has(>.carte-texte.festival){grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}}
