@@ -20,10 +20,17 @@ export function parisToUtc(y, m, d, h = 0, min = 0) {
 // (en UTC sur GitHub : une soirée annoncée « 2026-11-21T23:00:00 » passait à minuit, une à 0 h 30 changeait de nuit).
 // dateSeule 'minuit' : une date sans heure devient 23h59 à Paris (convention des billetteries, affichée « minuit ») au
 // lieu de 1 h du matin le lendemain (minuit UTC), qui la rangeait dans la nuit de la veille.
+/** Date donnée sans heure par la source : « 2026-12-12 », ou minuit UTC pile (« 2026-12-12T00:00:00Z », bouche-trou de la
+ *  recherche web : 1 h du matin à Paris, jamais une vraie heure d'ouverture). */
+export const heureAbsente = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}(?:[T ]00:00(?::00(?:\.0+)?)?(?:Z|[+-]00:?00))?$/i.test(v.trim());
+
 export function dateParis(v, { dateSeule = null } = {}) {
   if (v == null || v === '') return new Date(NaN);
   if (typeof v !== 'string') return new Date(v);
   const t = v.trim();
+  // Panel tour 18 (Xmas Electro « 01h00 ») : la recherche web écrit parfois une date sans heure « 2026-12-12T00:00:00Z » ;
+  // avec dateSeule, c'est une date seule (23h59 à Paris), jamais 1 h du matin.
+  if (dateSeule === 'minuit' && heureAbsente(t)) { const d = t.match(/^(\d{4})-(\d{2})-(\d{2})/); return parisToUtc(+d[1], +d[2], +d[3], 23, 59); }
   if (/(Z|[+-]\d{2}:?\d{2})$/i.test(t)) return new Date(t);
   let m = t.match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::\d{2}(?:\.\d+)?)?$/);
   if (m) return parisToUtc(+m[1], +m[2], +m[3], +m[4], +m[5]);

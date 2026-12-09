@@ -143,7 +143,7 @@ const phrases = (s) => String(s || '').split(/(?<=[.!?…])\s+/).map((x) => x.tr
 // Urgence et fausse rareté (CLAUDE.md : « pas de fausse rareté »).
 export const URGENCE = /\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)/i;
 // Promesses qu'aucune source vérifiée ne porte (et alcool mis en avant) : jamais affichées.
-export const PROMESSE = /navettes?|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit|champagne|prosecco|\bcoupe de\b|bouteilles?\b|\b(?:est|sont) offert(?:e|es|s)?\b|offerte? avec (?:le|ton|votre) billet|consommations? (?:incluse|comprise)s?|boissons? (?:incluse|comprise)s?|happy hour|beer.?pong|inclu\w* (?:une|la|1|un) (?:consommation|conso|boisson|coupe|verre)|\bbi[eè]res?\b|\bcocktails?\b|\bspritz\b|\bpicon\b|\bap[ée]ro offert/i;
+export const PROMESSE = /navettes?|consos? (?:incluse|comprise|offerte)s?|(?:avec|\+) (?:une|1|un) (?:conso|consommation|boisson|verre)\b|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit|champagne|prosecco|\bcoupe de\b|bouteilles?\b|\b(?:est|sont) offert(?:e|es|s)?\b|offerte? avec (?:le|ton|votre) billet|consommations? (?:incluse|comprise)s?|boissons? (?:incluse|comprise)s?|happy hour|beer.?pong|inclu\w* (?:une|la|1|un) (?:consommation|conso|boisson|coupe|verre)|\bbi[eè]res?\b|\bcocktails?\b|\bspritz\b|\bpicon\b|\bap[ée]ro offert/i;
 // Garanties qu'aucune source vérifiée ne donne (« ambiance garantie », « 100+ participants garantis ») : jamais affichées.
 export const GARANTIE = /\bgarant(?:i|ie|ies|is|issant|issent|it)\b|\bguarantee[ds]?\b/i;
 // Public visé inventé (« soirée réservée aux 17-30 ans », « idéal pour les 17‑30 ») : seul un âge donné par la billetterie compte.
@@ -197,6 +197,10 @@ export function sansPrixNiPromesseFausse(s, e) {
     return p;
   }).filter(Boolean).join(' ');
 }
+
+/** Panel tour 18 (/noel/ « Ailleurs en France » : « 10 € avec une conso incluse ») : promesses et alcool retirés de tout texte
+ *  de fiche, y compris les rubriques France et Occitanie (sans prix connu à comparer). */
+export const sansPromesse = (s) => (s ? sansPrixNiPromesseFausse(s, {}) : s);
 
 // Fautes repérées dans les textes générés (accents manquants, genre).
 const FAUTES = [
@@ -647,6 +651,15 @@ function memeLieuNomme(a, b) {
   return A.size > 0 && B.size > 0 && [...A].some((w) => B.has(w));
 }
 const cleJourParis = (t) => (Number.isFinite(t) ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)) : '');
+/** Panel tour 18 (lot données) : champ que la fusion ne recopie jamais d'une autre source. Une saisie de l'équipe sans prix ni
+ *  heure (« pas encore annoncés ») n'en reçoit pas d'une autre annonce, et une soirée sans heure de début ne reçoit jamais
+ *  d'heure de fin (« – 05h00 » seul). Règle commune à toutes les fusions (src/qualite-soirees.mjs, src/filtre-agenda.mjs). */
+export function champSansSource(k, garde, autre = {}) {
+  if (k === 'heure_inconnue') return true;
+  if (/^(end|fin)$/.test(k) && (garde.heure_inconnue === true || autre.heure_inconnue === true)) return true;
+  if (/^(price|prix|prix_groupe)$/.test(k) && garde.manuel && !autre.manuel) return true;
+  return false;
+}
 /** Même soirée lue sans heure (0 h 00, post Instagram) et avec son heure (billetterie), même ville, 2 mots du nom en commun. */
 export function fusionnerSansHeure(events) {
   const out = [...events];
@@ -668,7 +681,7 @@ export function fusionnerSansHeure(events) {
       if (memes.length === 1) autre = memes[0];
     }
     if (!autre || rangSource(autre) > rangSource(e)) continue;
-    for (const [k, v] of Object.entries(e)) if (v && k !== 'heure_inconnue' && (autre[k] == null || autre[k] === '')) autre[k] = v;
+    for (const [k, v] of Object.entries(e)) if (v && !champSansSource(k, autre, e) && (autre[k] == null || autre[k] === '')) autre[k] = v;
     (autre.doublons ||= []).push(e.url || e.name);
     out.splice(out.indexOf(e), 1);
   }
@@ -960,7 +973,8 @@ export function billetterieOrganisateur(e, { comptes = (COMPTES_VERIFIES ??= lir
  */
 export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(), morts = liensMorts() } = {}) {
   const ecartees = [], gardees = [];
-  for (const e0 of lieuxNormalises(events)) {
+  const liste = lieuxNormalises(events);
+  for (const e0 of liste) {
     if (horsSoiree(e0)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'pas une soirée' }); continue; }
     const ailleurs = lieuAilleurs(e0, lieux);
     if (ailleurs) { ecartees.push({ name: e0.name, start: e0.start, raison: `lieu connu à ${ailleurs}` }); continue; }
@@ -972,8 +986,9 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     if (sourceMorte(e0, e, morts)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'seule source morte ou fausse' }); continue; }
     const titre = titreSansLieu({ ...e, name: titrePropre({ ...e, name: titreVerifie(e.name) }) });
     if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
-    const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description);
-    const a = dateContredite(e, e.accroche) || lieuContredit(e, e.accroche, lieux);
+    // Panel tour 18 : texte d'une autre soirée du même lieu (Révoltek avec l'after d'OKILEBO) retiré aussi.
+    const d = dateContredite(e, e.description) || lieuContredit(e, e.description, lieux) || autreLieuNomme(e, e.description) || texteAutreSoiree(e, e.description, liste);
+    const a = dateContredite(e, e.accroche) || lieuContredit(e, e.accroche, lieux) || texteAutreSoiree(e, e.accroche, liste);
     if (dateContredite(e, e.description) && dateContredite(e, e.accroche)) { ecartees.push({ name: e.name, start: e.start, raison: `date douteuse (texte et accroche : ${dateContredite(e, e.description)})` }); continue; }
     if (d) e = { ...e, description: '', _description_retiree: d };
     if (a) e = { ...e, accroche: '', _accroche_retiree: a };
@@ -1217,4 +1232,52 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     gardees.push(a); if (k1) vues.set(`s|${k1}`, a); vues.set(`t|${k2}`, a);
   }
   return { actus: now ? rangerActus(gardees, now) : gardees, ecartees };
+}
+
+// --- Panel tour 18 (lot données) : actu reliée à SA soirée ---------------------------------------------------------------
+// L'actu du Twiga (réveillon, 31/12) envoyait « Voir la soirée » vers le Friday Night du Jimmy'z (18/12) : deux mots en commun
+// (« Monte », « Carlo ») suffisaient. L'actu du Bulldog Pompei n'avait aucun lien (sa soirée n'avait pas d'affiche). Règle, sans
+// IA : la soirée liée a le même lieu (un mot propre du lieu, jamais la ville) ET une date écrite dans l'actu (« 31 décembre »,
+// « réveillon », « Nouvel An » = 31/12) ; une seule soirée correspond, sinon aucun lien.
+const MOTS_LIEU_VIDES = new Set(['monte', 'carlo', 'montecarlo', 'monaco', 'nice', 'cannes', 'antibes', 'toulon', 'juan', 'pins', 'saint', 'tropez', 'club', 'pub', 'bar', 'beach', 'plage', 'restaurant', 'rooftop', 'lounge', 'the', 'les', 'des', 'chez', 'casino', 'hotel', 'palais', 'salle', 'vieux', 'port', 'rue', 'avenue', 'boulevard', 'bis', 'nightclub', 'disco', 'discotheque', 'techno', 'house']);
+const motsPropresLieu = (v) => new Set(sansAccent(String(v || '').split(/[,–—]| - /)[0]).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !MOTS_LIEU_VIDES.has(w) && !/^\d+$/.test(w)));
+/** Dates de l'événement écrites dans l'actu (titre, chapô, paragraphes) ; « réveillon », « Nouvel An », « NYE » = 31/12. */
+export function datesActuSoiree(a = {}) {
+  const tout = { ...a, chapo: `${a.chapo || ''} ${(a.paragraphes || []).join(' ')}` };
+  const d = datesEvenementActu(tout);
+  const t = sansAccent(`${a.titre || ''} ${tout.chapo}`).toLowerCase();
+  if (/r[ée]veillon|nouvel\W*an|new\W*year|\bnye\b|saint\W*sylvestre/.test(t)) {
+    const pub = Date.parse(a.date) || Date.now(), an = new Date(pub).getUTCMonth() === 0 && new Date(pub).getUTCDate() <= 2 ? new Date(pub).getUTCFullYear() - 1 : new Date(pub).getUTCFullYear();
+    d.push(`${an}-12-31`);
+  }
+  return [...new Set(d)].sort();
+}
+/** Soirée du site (objets { id, nom, lieu, jour, debut }) dont parle l'actu : même lieu et même date ; null sinon. */
+export function soireeDeLActu(a = {}, soirees = []) {
+  const texte = ` ${sansAccent(`${a.titre || ''} ${a.chapo || ''} ${(a.paragraphes || []).join(' ')}`).replace(/[^a-z0-9]+/g, ' ')} `;
+  const dates = new Set(datesActuSoiree(a)); if (!dates.size) return null;
+  const jours = (s) => { const t = Date.parse(s.debut); const l = [s.jour]; if (t) { l.push(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)), new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t - 6 * 3600e3))); } return l.filter(Boolean); };
+  const ok = (soirees || []).filter((s) => s && s.id && [...motsPropresLieu(s.lieu)].some((w) => texte.includes(` ${w} `)) && jours(s).some((j) => dates.has(j)));
+  return ok.length === 1 ? ok[0] : null;
+}
+
+// --- Panel tour 18 (lot données) : texte d'une autre soirée du même lieu ------------------------------------------------
+// Fiche « DJ RÉVOLTEK – Before Party » (21 h) avec la description de l'after du lendemain matin (« after de 05 h à 09 h avec
+// OKILEBO ») : la recherche avait recopié le texte d'une autre soirée du même lieu. Le texte nomme une autre soirée du même lieu
+// (à 3 jours au plus) par un mot propre de son nom, et aucun mot propre du nom de la fiche : il est retiré (jamais réécrit).
+const MOTS_SOIREE_VIDES = new Set([...MOTS_GENERIQUES, 'before', 'after', 'dj', 'djs', 'techno', 'tekno', 'house', 'hard', 'rave', 'trance', 'progressive', 'psytrance', 'full', 'set', 'open', 'air', 'berlin', 'party', 'night', 'club', 'live', 'antre', 'vibes', 'music', 'musique', 'edition', 'session', 'invite', 'presente', 'presents', 'with', 'avec']);
+const motsPropresSoiree = (e) => new Set([...motsSignif(`${e.name || ''} ${(Array.isArray(e.artistes) ? e.artistes : []).map((x) => (typeof x === 'string' ? x : x?.nom || '')).join(' ')}`)].filter((w) => w.length >= 4 && !MOTS_SOIREE_VIDES.has(w) && !motsSignif(`${e.venue || ''} ${e.address || ''}`).has(w)));
+export function texteAutreSoiree(e, texte, autres = []) {
+  if (!texte || !e?.venue) return '';
+  const t = ` ${sansAccent(texte).replace(/[^a-z0-9]+/g, ' ')} `, a = Date.parse(e.start);
+  const propres = motsPropresSoiree(e);
+  if (!propres.size || [...propres].some((w) => t.includes(` ${w} `))) return '';
+  for (const g of autres) {
+    if (g === e || !g?.venue || !memeLieuNomme(g, e) || nomCle(g.name) === nomCle(e.name)) continue;
+    const ecart = Math.abs(Date.parse(g.start) - a);
+    if (!(ecart <= 3 * 864e5) || ecart < 3600e3) continue; // même heure : la même soirée annoncée deux fois (la fusion s'en charge)
+    const w = [...motsPropresSoiree(g)].find((x) => !propres.has(x) && t.includes(` ${x} `));
+    if (w) return `décrit une autre soirée du lieu (${g.name})`;
+  }
+  return '';
 }

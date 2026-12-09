@@ -17,7 +17,7 @@ import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu } from './comptes.mjs';
@@ -934,6 +934,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
 
   const pris = new Set();
   const preparer = async (e, zone) => {
+    // Panel tour 18 : promesses et alcool retirés de tous les textes, rubriques France et Occitanie comprises (« avec une conso incluse »).
+    e = { ...e, ...(e.accroche ? { accroche: sansPromesse(e.accroche) } : {}), ...(e.description ? { description: sansPromesse(e.description) } : {}) };
     let affiche = '', dims = null;
     if (e.image) {
       const f = path.join(SITE, 'affiches', `${h(e.image)}.jpg`);
@@ -958,7 +960,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       }
     }
     // Pas d'affiche valable : l'image de partage officielle (og:image) de la page de billetterie, vérifiée elle aussi.
-    if (!affiche && /^https?:\/\//.test(e.url || '') && tempsOk()) {
+    // Panel tour 18 : image retirée (couverture de reel, programme) : jamais reprise par l'image de partage de la même publication.
+    if (!affiche && /^https?:\/\//.test(e.url || '') && !(e.affiche_non_specifique && /instagram\.com/i.test(e.url)) && tempsOk()) {
       const og = cache[`og|${e.url}`] ?? (cache[`og|${e.url}`] = await imageDePartage(e.url));
       if (og && og !== e.image) {
         const f = path.join(SITE, 'affiches', `${h(og)}.jpg`);
@@ -1001,7 +1004,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; return m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
-      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
+      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), /* panel tour 18 : aussi « Ailleurs en France » (pas d'alcool mis en avant) */ fin: e.end && e.heure_inconnue !== true /* panel tour 18 : jamais « – 05h00 » sans heure de début */ && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       .../* panel tour 11 : jamais le lieu en organisateur d'une annonce d'agrégateur ; tour 16 : l'organisateur écrit passe devant le compte du lieu */ creditSoiree(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
@@ -3312,13 +3315,10 @@ function grilleInsta(posts0, { t, base, compte, lang = 'fr' }) {
 }
 
 // --- Images des actus -------------------------------------------------------------------------------------------
-const MOTS_VIDES = new Set('les des une pour avec dans sur par aux ses son est sont qui que nice cannes monaco antibes soirée soirees soirée festival club cette edition édition premier première nouveau nouvelle annonce annoncé confirmé janvier fevrier mars avril juin juillet aout septembre octobre novembre decembre lundi mardi mercredi jeudi vendredi samedi dimanche veille jour ferie ferié soir nuit electro techno house party night collectif events event edition programme programmation invite invités artiste artistes producteur attendu convie prochain prochaine retour'.split(' '));
 async function imagesActus(actus, { soirees, hist }) {
   const dossier = path.join(SITE, 'img', 'actus');
   await mkdir(dossier, { recursive: true });
   const pub = lire(path.join(ROOT, 'media', 'veille', 'publication.json'), null);
-  const GENERIQUES = /^(\d+|palais|festival|festivals|salle|club|soiree|soirees|nuit|plage|plages|theatre|arena|centre|scene|live|tour|edition|concert|novembre|decembre|janvier|fevrier)$/;
-  const mots = (x) => new Set(sansAccent(String(x || '')).toLowerCase().split(/[^a-z0-9]+/).filter((m) => m.length > 3 && !MOTS_VIDES.has(m) && !GENERIQUES.test(m)));
   const illustrees = new Set();
   for (const a of actus) {
     const f = path.join(dossier, `${h(a.source || a.cle)}.jpg`);
@@ -3329,13 +3329,10 @@ async function imagesActus(actus, { soirees, hist }) {
       if (pub.images?.[0] && existsSync(v)) spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', v, '-vf', "scale='min(1080,iw)':-2", '-q:v', '3', f]);
     }
     if (existsSync(f)) { a.image_site = path.relative(ROOT, f); a.visuel = true; a.dims = [1080, 1350]; }
-    // 2. L'affiche d'une soirée à venir dont l'actu parle (artiste, lieu ou nom en commun).
-    if (!a.image_site) {
-      const m = mots(`${a.titre} ${a.chapo}`);
-      const s = soirees.filter((x) => x.affiche).map((x) => ({ x, n: [...mots(`${x.nom} ${x.lieu}`)].filter((w) => m.has(w)).length })).sort((p, q) => q.n - p.n)[0];
-      // Au moins 2 mots distinctifs en commun : un seul (« Palais », « Festival ») collait une affiche sans rapport.
-      if (s?.n >= 2) { a.image_site = s.x.affiche; a.soiree = s.x.id; a.dims = s.x.dims; }
-    }
+    // 2. La soirée dont l'actu parle : même lieu ET même date (panel tour 18, lot données : l'actu du Twiga menait au Jimmy'z par
+    // « Monte » et « Carlo », celle du Bulldog n'avait pas de lien faute d'affiche). Lien même sans affiche ; son affiche sinon.
+    const liee = soireeDeLActu(a, soirees);
+    if (liee) { a.soiree = liee.id; if (!a.image_site && liee.affiche) { a.image_site = liee.affiche; a.dims = liee.dims; } }
     // 3. L'image de la source (téléchargée une fois : les liens Instagram expirent).
     if (!a.image_site && /^https?:/.test(a.image || '')) {
       const g = path.join(dossier, `${h(a.image)}-src.jpg`);

@@ -9,7 +9,7 @@ const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 's
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { filtrerAgenda, horsSoiree, prixConnus } from './filtre-agenda.mjs';
+import { filtrerAgenda, horsSoiree, prixConnus, champSansSource } from './filtre-agenda.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -115,7 +115,8 @@ export function fusionnerMemeNuit(events) {
     const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2));
     if (!double) { gardes.push(e); continue; }
     // Panel tour 17 : le prix laissé vide par l'équipe n'est jamais complété par la recherche web (« 100 € » sans source pour le Twiga).
-    for (const [k, v] of Object.entries(e)) if (v && !double[k] && !(double.manuel && e.source === 'web' && !e.manuel && /^(price|prix)$/.test(k))) double[k] = v;
+    // Panel tour 18 : règle généralisée (toute source, pas seulement la recherche web ; heure de fin jamais sans heure de début).
+    for (const [k, v] of Object.entries(e)) if (v && !double[k] && !champSansSource(k, double, e)) double[k] = v;
     (double.doublons ||= []).push(e.url || e.name);
   }
   return gardes;
@@ -411,6 +412,22 @@ function affichesNonSpecifiques0(events, { posts = postsLieux(), lecture = (e) =
   });
 }
 
+// Panel tour 18 (jeunes, concurrents : la vignette de « DJ RÉVOLTEK – Before Party » est la couverture d'un reel de L'Antre,
+// « /DÉCEMBRE » avec un bouton lecture, en tête de /soirees-techno/) : une couverture de reel (image Instagram d'une soirée
+// dont le lien est un reel) n'est l'affiche de la soirée que si sa lecture (cache, sans IA) en donne le nom dans le titre
+// (« LA TOCARDISE »). Sinon (titre de série « /DÉCEMBRE », pas de lecture) : pas d'affiche ; un programme reconnu reste un programme.
+const REEL = /instagram\.com\/(?:[A-Za-z0-9._]+\/)?(?:reels?|tv)\/[A-Za-z0-9_-]+/i;
+const MOTS_TITRE_VIDES = /^(?:soiree|party|night|before|after|techno|house|edition|special|presente|presents|club|live|nouvel|reveillon|decembre|janvier|novembre|programme|prog|week|semaine)$/;
+export function couvertureDeReel(e, { lecture = (x) => lectureAffiche(x) } = {}) {
+  if (!e?.image || e.manuel || e.affiche_programme === true || !/cdninstagram|fbcdn/i.test(e.image)) return e;
+  if (![e.url, e.lien_verifie].some((u) => REEL.test(String(u || '')))) return e;
+  const titre = normNom(lecture(e)?.titre || '');
+  const mots = sansAccent(`${e.name || ''} ${(e.artistes || []).map((a) => (typeof a === 'string' ? a : a?.nom || '')).join(' ')}`).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !MOTS_TITRE_VIDES.test(w));
+  if (mots.some((w) => titre.includes(` ${w} `))) return e;
+  return { ...e, image: '', affiche_non_specifique: e.image, _affiche_retiree: 'couverture de reel (vidéo), pas une affiche de la soirée' };
+}
+export const couverturesDeReel = (events, opts) => events.map((e) => couvertureDeReel(e, opts));
+
 // Billetterie citée par le texte (tour 5, L'Antre : « à prendre sur Shotgun ou sur place », bouton vers Instagram) : le bouton
 // mène à la page Shotgun de la soirée si une offre la donne, sinon à la page Shotgun du lieu déjà relevée dans les données
 // (offres et liens des autres soirées du même lieu). Jamais une adresse fabriquée.
@@ -587,7 +604,7 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   // 08/12/2026 (panel tour 4) : prix de la source contredit par le texte, puis phrases qui contredisent la fiche (jour, heure, prix).
   // Tour 5 : prix « sur place » plus bas, « gratuit » contredit ; puis affiches de programme et billetterie citée (liste entière).
   // Tour 7 : phrases en anglais retirées, heure de fin et âge lus dans le texte quand il les écrit sans ambiguïté.
-  const fusion = billetterieCitee(affichesNonSpecifiques(filtrees.map((e) => finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(e)))))))), events);
+  const fusion = billetterieCitee(couverturesDeReel(affichesNonSpecifiques(filtrees.map((e) => finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(e))))))))), events);
   for (const e of fusion) if (e._affiche_retiree) log(`  Contrôle : affiche de « ${e.name} » mise de côté (${e._affiche_retiree}).`);
   for (const e of fusion) if (e._prix_contredit) log(`  Contrôle : prix de « ${e.name} » retiré (${e._prix_contredit.source} € contredit par le texte : ${e._prix_contredit.texte.join(', ')} €).`);
   for (const e of fusion) if (e._texte_contredit) log(`  Contrôle : phrase(s) de « ${e.name} » retirée(s) (${e._texte_contredit.join(' ; ')}).`);

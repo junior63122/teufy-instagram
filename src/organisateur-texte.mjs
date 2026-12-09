@@ -122,3 +122,9 @@ export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes
   if (c && duLieu(c) && !associe(c) && l.length && premier !== c && !duLieu(premier) && !artiste(premier)) return v0 ? { organisateur: v0.nom, instagram: v0.compte } : { organisateur: '', instagram: '' };
   return { organisateur: '', instagram: c };
 }
+
+/** Panel tour 18 (lot données, pour le lot site) : fiche préparée (src/site.mjs) dont aucun organisateur n'est connu (ni nom écrit
+ *  dans la source ou sur l'affiche, ni compte Instagram, ni billetterie de l'organisateur) : le site affiche « Organisateur non
+ *  précisé · c'est toi ? » avec le lien du formulaire de correction (Roots Reggae Vibes : « Reggae Lovers 06 » n'est écrit que dans
+ *  la description complète d'Eventbrite, lue seulement par le robot avec sa clé). Jamais un nom deviné. */
+export const organisateurNonPrecise = (s = {}) => !String(s.organisateur || '').trim() && !String(s.instagram || '').trim() && !s.billetterieOrga?.url;
