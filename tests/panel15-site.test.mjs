@@ -45,12 +45,12 @@ test('panel15 2 : pages à thème et de ville : la 1re journée sans affiche s\'
   const a = S({ id: 'bandol-2026-12-12', jour: '2026-12-12', debut: '2026-12-12T19:00:00.000Z' });
   const b = S({ id: 'parade-2026-12-13', jour: '2026-12-13', debut: '2026-12-13T19:00:00.000Z', affiche: VRAIE, dims: [844, 1126] });
   const r = joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]], { ouvrirSurAffiche: true });
-  assert.equal(r.length, 1); assert.equal(r[0][2], '2026-12-13'); assert.deepEqual(r[0][1].map((x) => x.id), ['parade-2026-12-13', 'bandol-2026-12-12']);
+  assert.equal(r.length, 1); assert.equal(r[0][2], '2026-12-13'); assert.deepEqual(r[0][1].map((x) => x.id), ['bandol-2026-12-12', 'parade-2026-12-13'], 'panel tour 16 : ordre des jours strict');
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-16', [b]]], { ouvrirSurAffiche: true }).length, 2, 'au-delà de 2 jours : rien ne change');
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]]).length, 2, 'agenda général (accueil) : rien ne change');
   const h = P.agenda([a, b], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
   assert.match(h, /<section class="jour jours-ouverture" data-jour="2026-12-12" data-jours="2026-12-12 2026-12-13"><h2>Samedi 12 décembre et dimanche 13 décembre<\/h2>/);
-  assert.ok(h.indexOf('parade-2026-12-13') < h.indexOf('bandol-2026-12-12'));
+  assert.ok(h.indexOf('bandol-2026-12-12') < h.indexOf('parade-2026-12-13'), 'panel tour 16 : jeudi avant vendredi');
   assert.match(site, /agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)/, 'pages de ville');
   assert.match(site, /filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true/, 'pages de style');
   assert.match(site, /afficheDabord: !sel\.parHeure, ouvrirSurAffiche: !sel\.unJour/, 'sélections (/noel/, étudiantes…)');
@@ -114,9 +114,10 @@ test('panel15 6 : manger tard : les adresses ouvertes d\'abord dans chaque ville
 test('panel15 7 : même libellé sur la carte et la fiche pour une publication Instagram', () => {
   const s = S({ url: 'https://www.instagram.com/p/ABC123/', prix: null });
   const c = boutonCarte(s, t, '/soiree/essai/');
-  assert.match(c, new RegExp(`>${VOIR_ANNONCE.fr.replace(/'/g, '&#39;')}</a>`));
+  assert.match(c, /<\/svg>Infos<\/a>/); // panel tour 16 : « Infos » partout (logo Instagram), plus « Voir l'annonce »
+  assert.ok(VOIR_ANNONCE.fr);
   assert.match(c, /href="https:\/\/www\.instagram\.com\/p\/ABC123\/"/);
-  assert.match(P.boutonBillets(s, t), new RegExp(`>${VOIR_ANNONCE.fr.replace(/'/g, '&#39;')}</a>`));
+  assert.match(P.boutonBillets(s, t), /<\/svg>Infos<\/a>/);
   assert.match(boutonCarte(S({ url: '' }), t, '/soiree/essai/'), />Infos<\/a>/, 'sans lien : « Infos » vers la fiche');
 });
 

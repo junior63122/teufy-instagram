@@ -2635,3 +2635,27 @@ main#contenu:focus{outline:none}
 input[type=search]:focus-visible{outline:3px solid var(--corail);outline-offset:2px}
 /* Deux journées ouvertes ensemble (pages à thème et de ville) : chaque carte redit sa date. */
 .liste .jour.jours-ouverture .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
+/* Panel tour 16, lot site (09/12/2026). */
+/* /clubs-bars/ sur téléphone : villes et types sur une rangée qui défile (26 villes empilées repoussaient le 1er lieu à 1 700 px). */
+@media(max-width:759px){.villes-lieux,.filtre-types{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 8px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}.villes-lieux::-webkit-scrollbar,.filtre-types::-webkit-scrollbar{display:none}.villes-lieux .puce,.filtre-types .puce{flex:none}.filtre-types+.villes-lieux{margin-top:2px}}
+/* Festivals sans image : carte à la hauteur de son texte (plus de 200 px vides), texte entier. */
+.cartes-texte>.carte-texte.festival.sans-image{align-self:flex-start}
+.carte-texte.festival.sans-image>p:not(.genre):not(.petit):not(.lieu-liens){display:block;-webkit-line-clamp:unset;overflow:visible}
+/* Texte agrandi (200 %) : jamais de « … » sur les vignettes « Prochaines soirées », le sous-titre du héros et les styles. */
+.hp-soiree b,.hp-soiree small{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;text-overflow:clip;overflow-wrap:anywhere}
+.hero:not(.court) .hero-texte>p:not(.etiquette):not(.populaires):not([class]),.hero.court:has(~.agenda) .hero-texte>p:not([class]),.hero.court.hero-affiches:has(~.agenda) .hero-texte>p:not([class]){display:block;-webkit-line-clamp:unset;overflow:visible}
+.carte .genre,.liste .carte .genre,.compacte .carte .genre,.mise-compacte .liste .carte .genre{white-space:normal;display:block;-webkit-line-clamp:unset;overflow:visible;text-overflow:clip}
+.bouton,.carte .actions .bouton,.carte .actions .lien{white-space:normal;overflow-wrap:break-word}
+/* Petite vignette texte (décorative, aria-hidden, 104 px) : tailles relatives à la vignette, la boîte ne déborde pas. */
+@container vt (max-width:170px){.vtypo .vt-style{font-size:min(calc(var(--k) * 1.05cqw),calc(var(--k) * .9cqh));overflow-wrap:anywhere}.vtypo .vt-court,.vtypo .vt-lieu{font-size:11.5cqw}}
+/* Recherche : un seul anneau de focus (le bloc), plus de second contour sur le champ. */
+.recherche input[type=search]:focus-visible,.recherche input:focus-visible{outline:none}
+.recherche:has(input:focus-visible){box-shadow:none}
+/* Liens du pied de page : cibles de 32 px de haut. */
+footer p a{min-height:32px;line-height:32px}
+/* « Pas de soirée ce soir » : une seule phrase, juste sous le titre des prochaines soirées. */
+.pas-ce-soir.pcs-sous-titre{margin:0 0 14px}
+/* Bouton « Infos » vers Instagram : petit logo devant le mot (même libellé partout). */
+.bouton-infos.vers-instagram svg{width:16px;height:16px;vertical-align:-3px;margin-inline-end:6px}
+/* Prochaines soirées (pas de soirée ce soir) : chaque carte dit son jour, puisque ce n'est pas ce soir. */
+.pcs-suite-liste .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}

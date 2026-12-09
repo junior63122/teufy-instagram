@@ -39,7 +39,7 @@ test('panel10 2 : jamais de gros bouton corail sans billetterie : « Billets pas
   assert.doesNotMatch(sans, /class="barre-billets"/);
   // Publication Instagram connue : « Infos » en contour (plus en corail), pas de barre collante.
   const infos = fiche(S({ url: 'https://www.instagram.com/p/abc/' }));
-  assert.match(infos, /<a class="bouton contour bouton-infos" href="https:\/\/www\.instagram\.com\/p\/abc\/"/);
+  assert.match(infos, /<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/abc\/"/);
   assert.doesNotMatch(infos, /class="barre-billets"/);
   // Vraie billetterie : bouton corail + barre collante.
   assert.match(fiche(S({ url: 'https://shotgun.live/fr/events/x' })), /<div class="barre-billets" hidden>[^]*<a class="bouton" href="https:\/\/shotgun\.live/);

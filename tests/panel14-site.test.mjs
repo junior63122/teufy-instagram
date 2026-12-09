@@ -104,7 +104,7 @@ test('panel14 8 : recherche « boîte ce soir » : les boîtes ouvertes ce soir'
   // En suggestions, la rubrique « Boîtes de nuit ouvertes ce soir » vient avant « Les soirées de ce soir ».
   const ordre = R.filter(([re]) => re.test('boite ce soir')).map((x) => x[2]);
   assert.equal(ordre[0], 'ce-soir/?type=club#lieux-ouverts');
-  assert.match(app, /get\('type'\); if \(\/\^\(club\|bar\)\$\/\.test\(ty \|\| ''\)\) document\.querySelector\(`\.filtre-types \[data-type-lieu="\$\{ty\}"\]`\)\?\.click\(\)/);
+  assert.match(app, /get\('type'\); if \(\/\^\(club\|bar\|lgbt\)\$\/\.test\(ty \|\| ''\)\) document\.querySelector\(`\.filtre-types \[data-type-lieu="\$\{ty\}"\]`\)\?\.click\(\)/);
 });
 
 test('panel14 9 : accessibilité : lien « source » lisible, titres de cartes entiers, lien d\'évitement vers les soirées', () => {
@@ -158,16 +158,16 @@ test('panel14 (coordination) : affiche-programme : texte alternatif et légende 
   assert.doesNotMatch(P.carte(s, { t, base: '../', lang: 'fr' }), /0214d976558b/); // panel tour 15 : jamais dans une carte
 });
 
-test('panel14 (coordination) : bouton vers une publication Instagram : « Voir l\'annonce », jamais « Billets »', () => {
+test('panel14 (coordination, revu au tour 16) : bouton vers une publication Instagram : « Infos » avec le logo Instagram, jamais « Billets »', () => {
   for (const l of LANGUES) assert.ok(VOIR_ANNONCE[l], l);
   assert.ok(PUBLICATION_INSTA.test('https://www.instagram.com/p/DAbc123/'));
   assert.ok(PUBLICATION_INSTA.test('https://www.instagram.com/reel/DAbc123/'));
   assert.ok(!PUBLICATION_INSTA.test('https://www.instagram.com/kosma.club/'));
   const s = S({ url: 'https://www.instagram.com/p/DAbc123/' });
   const m = fiche(s);
-  assert.match(m, /<a class="bouton contour bouton-infos" href="https:\/\/www\.instagram\.com\/p\/DAbc123\/"[^>]*>Voir l&#39;annonce<\/a>/);
+  assert.match(m, /<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/DAbc123\/"[^>]*><svg[^]*?<\/svg>Infos<\/a>/ /* panel tour 16 : un seul libellé, « Infos », logo Instagram */);
   assert.doesNotMatch(m, />Billets<\/a>/);
-  assert.match(fiche(S({ url: 'https://www.instagram.com/reel/X1/' }), { lang: 'en', t: TXT.en }), />See the post<\/a>/);
+  assert.match(fiche(S({ url: 'https://www.instagram.com/reel/X1/' }), { lang: 'en', t: TXT.en }), /<\/svg>Info<\/a>/);
   // Profil Instagram (pas une publication) : « Infos ».
   assert.match(fiche(S({ url: '', instagram: 'kosma.club' })), />Infos<\/a>/);
   assert.ok(typeof boutonCarte === 'function');
