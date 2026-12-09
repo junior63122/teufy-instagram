@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  pourTests as P, marquerProgrammes, prochainesHero, joursDOuverture, estLgbt, INFOS_INSTAGRAM, estLienInstagram, ratioActu,
+  pourTests as P, marquerProgrammes, prochainesHero, joursDOuverture, estLgbt, INFOS_INSTAGRAM, VOIR_INSTAGRAM, estLienInstagram, ratioActu,
   mutualiserSvg, jsonAttr,
 } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
@@ -62,14 +62,14 @@ test('panel16 3 : festivals sans image : carte à la hauteur de son texte, texte
 
 test('panel16 4 : un seul vocabulaire de bouton : Billets, Réserver (gratuit), Infos (logo Instagram vers Instagram)', () => {
   const post = P.boutonBillets(S({ url: 'https://www.instagram.com/p/ABC123/', prix: null }), t);
-  assert.match(post, /^<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/ABC123\/"[^>]*aria-label="Infos sur Instagram : Essai"><svg[^]*<\/svg>Infos<\/a>$/);
+  assert.match(post, /^<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/ABC123\/"[^>]*aria-label="Voir sur Instagram : Essai"><svg[^]*<\/svg>Voir sur Instagram<\/a>$/); // panel tour 29
   const profil = P.boutonBillets(S({ url: '', instagram: 'kosma.club', prix: null }), t);
-  assert.match(profil, /vers-instagram[^>]*>[^]*<\/svg>Infos<\/a>$/);
+  assert.match(profil, /vers-instagram[^>]*>[^]*<\/svg>Voir sur Instagram<\/a>$/);
   const mairie = P.boutonBillets(S({ url: 'https://www.ville-frejus.fr/agenda/x', prix: 0 }), t);
   assert.match(mairie, /class="bouton contour bouton-infos" [^>]*aria-label="Infos : Essai">Infos<\/a>$/);
   assert.match(P.boutonBillets(S({ url: 'https://shotgun.live/fr/events/x', prix: 15 }), t), />Billets<\/a>/);
   assert.doesNotMatch(post + profil + mairie, /Voir l&#39;annonce/);
-  for (const l of LANGUES) { assert.ok(INFOS_INSTAGRAM[l], l); assert.match(P.boutonBillets(S({ url: 'https://www.instagram.com/reel/X1/' }), TXT[l]), new RegExp(`</svg>${TXT[l].infos}</a>`), l); }
+  for (const l of LANGUES) { assert.ok(INFOS_INSTAGRAM[l], l); assert.match(P.boutonBillets(S({ url: 'https://www.instagram.com/reel/X1/' }), TXT[l]), new RegExp(`</svg>${VOIR_INSTAGRAM[l]}</a>`), l); }
   assert.ok(estLienInstagram('https://instagram.com/x/') && !estLienInstagram('https://shotgun.live/x'));
 });
 

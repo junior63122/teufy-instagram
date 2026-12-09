@@ -166,10 +166,10 @@ test('panel14 (coordination, revu au tour 16) : bouton vers une publication Inst
   assert.ok(!PUBLICATION_INSTA.test('https://www.instagram.com/kosma.club/'));
   const s = S({ url: 'https://www.instagram.com/p/DAbc123/' });
   const m = fiche(s);
-  assert.match(m, /<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/DAbc123\/"[^>]*><svg[^]*?<\/svg>Infos<\/a>/ /* panel tour 16 : un seul libellé, « Infos », logo Instagram */);
+  assert.match(m, /<a class="bouton contour bouton-infos vers-instagram" href="https:\/\/www\.instagram\.com\/p\/DAbc123\/"[^>]*><svg[^]*?<\/svg>Voir sur Instagram<\/a>/ /* panel tour 29 : vers Instagram, le bouton le dit */);
   assert.doesNotMatch(m, />Billets<\/a>/);
-  assert.match(fiche(S({ url: 'https://www.instagram.com/reel/X1/' }), { lang: 'en', t: TXT.en }), /<\/svg>Info<\/a>/);
-  // Profil Instagram (pas une publication) : « Infos ».
-  assert.match(fiche(S({ url: '', instagram: 'kosma.club' })), />Infos<\/a>/);
+  assert.match(fiche(S({ url: 'https://www.instagram.com/reel/X1/' }), { lang: 'en', t: TXT.en }), /<\/svg>See on Instagram<\/a>/);
+  // Profil Instagram (pas une publication) : « Voir sur Instagram » (panel tour 29).
+  assert.match(fiche(S({ url: '', instagram: 'kosma.club' })), />Voir sur Instagram<\/a>/);
   assert.ok(typeof boutonCarte === 'function');
 });

@@ -119,10 +119,10 @@ test('panel15 6 : manger tard : les adresses ouvertes d\'abord dans chaque ville
 test('panel15 7 : même libellé sur la carte et la fiche pour une publication Instagram', () => {
   const s = S({ url: 'https://www.instagram.com/p/ABC123/', prix: null });
   const c = boutonCarte(s, t, '/soiree/essai/');
-  assert.match(c, /<\/svg>Infos<\/a>/); // panel tour 16 : « Infos » partout (logo Instagram), plus « Voir l'annonce »
+  assert.match(c, /<\/svg>Voir sur Instagram<\/a>/); // panel tour 29 : vers Instagram, « Voir sur Instagram » (logo Instagram)
   assert.ok(VOIR_ANNONCE.fr);
   assert.match(c, /href="https:\/\/www\.instagram\.com\/p\/ABC123\/"/);
-  assert.match(P.boutonBillets(s, t), /<\/svg>Infos<\/a>/);
+  assert.match(P.boutonBillets(s, t), /<\/svg>Voir sur Instagram<\/a>/);
   assert.match(boutonCarte(S({ url: '' }), t, '/soiree/essai/'), />Infos<\/a>/, 'sans lien : « Infos » vers la fiche');
 });
 
