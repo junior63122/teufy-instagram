@@ -10626,5 +10626,62 @@
    "m": 46
   },
   "taxi": null
+ },
+ "43.69649,7.26642": {
+  "le": "2026-12-09T06:41:00.146Z",
+  "parkings": [
+   {
+    "nom": "Ruhl Méridien",
+    "type": "underground",
+    "payant": true,
+    "m": 71
+   },
+   {
+    "nom": "Espace Grimaldi",
+    "type": "",
+    "payant": null,
+    "m": 241
+   },
+   {
+    "nom": "Palais de la Mediterranee",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 278
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Jardin d'Arménie",
+    "type": "bus",
+    "m": 86,
+    "lignes": "8+;12+;630"
+   },
+   {
+    "nom": "Grimaldi",
+    "type": "bus",
+    "m": 218,
+    "lignes": "99"
+   },
+   {
+    "nom": "Masséna",
+    "type": "tram",
+    "m": 318,
+    "lignes": ""
+   },
+   {
+    "nom": "Jean Médecin",
+    "type": "tram",
+    "m": 400,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "MobilBoard",
+   "m": 126
+  },
+  "taxi": {
+   "nom": "",
+   "m": 111
+  }
  }
 }

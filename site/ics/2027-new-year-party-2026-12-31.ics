@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-new-year-party-2026-12-31@teufy
+DTSTAMP:20261209T064329Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:2027 New Year Party
+LOCATION:Bull-Dog Pub Pompei\, 16 rue de l'Abbaye\, 06300 Nice\, Nice
+DESCRIPTION:Le Bulldog Pompei ouvre exceptionnellement de 22 h à 6 h pour 
+ passer à 2027\, avec un live set DJ.\nBillets : https://www.instagram.com
+ /p/DgfrwN_oLsy/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DgfrwN_oLsy/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : 2027 New Year Party
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : 2027 New Year Party
+END:VALARM
+END:VEVENT
+END:VCALENDAR
