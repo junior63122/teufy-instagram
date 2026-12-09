@@ -20,7 +20,7 @@ test('panel8 (revu au tour 9) : dans un même jour, ordre des heures ; à heure 
   const l = [S({ id: 'a', debut: '2026-12-31T17:00:00Z' }), S({ id: 'b', url: 'https://shotgun.live/fr/events/x' }), S({ id: 'c', url: 'https://www.instagram.com/p/x/' }), S({ id: 'd', url: 'https://dice.fm/event/y' })];
   assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['a', 'b', 'd', 'c']);
   assert.equal(aBilletterie(l[2]), false);
-  assert.match(site, /for \(const l of Object\.values\(parJour\)\) l\.splice\(0, l\.length, \.\.\.ordreDuJour\(l, \{ reservablesDabord \}\)\)/);
+  assert.match(site, /for \(const l of Object\.values\(parJour\)\) l\.splice\(0, l\.length, \.\.\.ordreDuJour\(l, \{ reservablesDabord, afficheDabord \}\)\)/);
   // Ordinateur : haut des pages d'agenda compacté (au moins une soirée au premier écran en 1440x900).
   assert.match(css, /@media\(min-width:980px\)\{\s*\.hero\.court:has\(~\.agenda\)\{padding-top:22px/);
 });
