@@ -6,7 +6,7 @@ mises à jour, sources de soirées réparées ou ajoutées, décisions prises. T
 
 ## 09/12/2026 : veille quotidienne
 - **Relevé technique** : celui de 5 h 17 UTC n'est pas encore parti (GitHub retarde ses horaires : les 06, 07 et 08/12, il
-  est parti entre 14 h 26 et 17 h 02 UTC). Ce n'est pas une panne : le robot Instagram le relance de lui-même s'il manque.
+  est parti entre 14 h 26 et 17 h 02 UTC). Ce n'est pas une panne : relancé automatiquement à 7 h 11 UTC par la veille réactive (garde-fou prévu).
   Dernier relevé enregistré : 08/12 à 16 h 45 UTC, réussi. Relevé refait ici sans clé (rien enregistré) :
   - API Instagram en v26.0 (Meta est en v27.0 ; la v21.0 de secours reste valable jusqu'au 21/01/2027).
   - Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : tous ouverts au relevé du 08/12.
@@ -31,7 +31,7 @@ mises à jour, sources de soirées réparées ou ajoutées, décisions prises. T
   poussé entre-temps et le script s'arrêtait au lieu de réessayer). Déjà réparé à 00 h 35 UTC (commit 568164a41c9) ; à
   confirmer sur les passages de la journée.
 - **Déclencheur externe** : il tourne de 7 h 11 à 22 h 41 UTC (veille réactive toutes les 30 min, Instagram de 15 h 07 à
-  22 h 07). Rien la nuit, c'est normal ; dernier passage 08/12 à 22 h 41.
+  22 h 07). Rien la nuit, c'est normal : reparti à l'heure le 09/12 à 7 h 11 UTC.
 - **Soirées des 7 prochains jours** (relevé local de 6 h 48 UTC) : 54 (Nice 27, Toulon 5, Cannes 5, Antibes 3, La Garde 2…).
   Manquent : 12 heures, 23 prix, 12 affiches, 5 billetteries. Week-end vérifié : Brodinski (11/12) et Mungo's Hi Fi (12/12)
   au 109, Take Control au High Club, Honey Club, Switch Club, L'Antre : présents avec billetterie. Site du High Club derrière
