@@ -80,3 +80,12 @@ test('panel 23 : une affiche refusée reste refusée sous un autre nom de fichie
   assert.equal(afficheRefusee('site/affiches/2abcfb2d5d8c.jpg'), true);
   assert.equal(afficheRefusee(''), false);
 });
+
+test('panel 24 : une image refusée ne sert jamais une actu (Magnolia au champagne sur son actu)', async () => {
+  const { afficheRefusee } = await import('../src/site.mjs');
+  assert.equal(afficheRefusee('site/img/actus/2abcfb2d5d8c-src.jpg'), true);
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  const corps = src.slice(src.indexOf('async function imagesActus('), src.indexOf('function imageActu('));
+  assert.match(corps, /if \(a\.image_site && \(afficheRefusee\(a\.image_site\) \|\| photoLieuRefusee\(a\.image_site\)\)\) \{ a\.image_site = '';/);
+  assert.ok(corps.indexOf('afficheRefusee(a.image_site)') < corps.indexOf('// 5. Toujours une image'), 'le refus passe avant l\'illustration de secours');
+});

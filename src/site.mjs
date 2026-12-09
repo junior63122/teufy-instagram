@@ -3544,6 +3544,9 @@ async function imagesActus(actus, { soirees, hist }) {
       const u = existsSync(g) ? '' : await imageDePartage(a.source);
       if (existsSync(g) || (u && await telecharger(u, g))) { a.image_site = path.relative(ROOT, g); a.dims = tailleJpeg(g) || undefined; }
     }
+    // 09/12/2026 (panel concurrents, tour 24) : l'affiche Magnolia au champagne, refusée sur la fiche, restait en grand sur son actu,
+    // en vignette de /actus/ et en image de partage. Une image refusée (affiche ou photo, par nom ou empreinte) ne sert jamais une actu.
+    if (a.image_site && (afficheRefusee(a.image_site) || photoLieuRefusee(a.image_site))) { a.image_site = ''; a.dims = undefined; a.visuel = false; }
     // 5. Toujours une image : photo d'illustration de la ville de l'actu (Nice pour la Côte d'Azur ou la France),
     //    signalée « Photo d'illustration » sur la page de l'actu.
     if (!a.image_site) {
