@@ -132,8 +132,8 @@ test('panel24 5 : compteurs justes et pluriels (6 langues)', () => {
   const c = A.soireesCouche(ITEMS, 'shatta', { ...CTX, max: 2 });
   assert.equal(c.length, 2); assert.equal(c.total, A.chercherSoireesRech(ITEMS, 'shatta', CTX).liste.length);
   // Panel tour 26 : même total, calculé par texteAnnonceCouche (soirées exactes + lieux + artistes ; sinon les rubriques).
-  assert.match(app, /annoncer\(texteAnnonceCouche\(\{ soirees: soirees\.total \?\? soirees\.length, exactes: !soirees\.raison \|\| soirees\.raison === 'ville-precise', lieux: lieux\.length, repli: pi\.repli, ville: it\?\.villeNom, artistes: artistes\.length, pages: pages\.length \}, L\)\);/);
-  assert.match(app, /const nS = r\.exactes \? r\.soirees : 0, nL = r\.repli \? 0 : r\.lieux, n = nS \+ nL \+ \(r\.artistes \|\| 0\);/);
+  assert.match(app, /annoncer\(texteAnnonceCouche\(\{ soirees: soirees\.total \?\? soirees\.length, exactes: !soirees\.raison \|\| soirees\.raison === 'ville-precise', lieux: lieux\.length, repli: pi\.repli, ville: it\?\.villeNom, artistes: artistes\.length, pages: pages\.length(, [^}]*)? \}, L\)\);/); // panel tour 27 : + aucunOuvert, nourriture
+  assert.match(app, /const nS = r\.exactes && !r\.sansSoirees \? r\.soirees : 0, nL = \(r\.repli \|\| r\.aucunOuvert \? 0 : r\.lieux - \(r\.horsSaison \|\| 0\)\) \+ \(r\.ouvertsJour \|\| 0\), n = nS \+ nL \+ \(r\.artistes \|\| 0\);/ /* panel tour 27 */);
   assert.match(app, /texteRubriques\(L, r\.pages \|\| PAGES_PISTES\.length, \(r\.pages \|\| 0\) > 0\)/);
   assert.match(app, /b\.textContent = texteAutresLieux\(langueCourte\(\), reste\);/);
   assert.doesNotMatch(app, /'Pas de réponse directe, \{n\} rubriques proposées'/, 'plus de « 1 rubriques »');
