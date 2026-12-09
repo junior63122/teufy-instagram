@@ -41,7 +41,9 @@ test('panel14 2 : fiche sans affiche ni photo : « billet » compact (date, heur
     const m = fiche(s);
     assert.match(m, /<div class="affiche-fiche fiche-billet fb-corail" aria-hidden="true">/);
     assert.match(m, /<span class="fb-jour">samedi<\/span><span class="fb-num">12<\/span><span class="fb-mois">décembre<\/span><span class="fb-h">[^<]*20h30<\/span>/);
-    assert.match(m, /<span class="fb-styles" dir="auto">House · Électro<\/span><span class="fb-nom" dir="auto">Ben Carter<\/span><span class="fb-lieu"><span dir="auto">Le Dix-Huit · Nice<\/span>/);
+    // Panel tour 32 : sur la fiche, le billet ne répète plus le nom ni les styles écrits juste au-dessus (en-tête) ; ailleurs, inchangé.
+    assert.match(m, /<span class="fb-corps"><span class="fb-lieu"><span dir="auto">Le Dix-Huit · Nice<\/span>/);
+    assert.match(ficheBillet(s, { t }), /<span class="fb-styles" dir="auto">House · Électro<\/span><span class="fb-nom" dir="auto">Ben Carter<\/span><span class="fb-lieu"><span dir="auto">Le Dix-Huit · Nice<\/span>/);
     assert.doesNotMatch(m.slice(m.indexOf('fiche-grille')), /class="vignette vignette-typo/, 'plus le bloc typographique sur la fiche');
     assert.match(m, /class="envoie-affiche"/, '« Tu as l\'affiche ? Envoie-la » reste');
     assert.doesNotMatch(ficheBillet(s, { t }), /<img/, 'aucune image inventée');
@@ -154,7 +156,7 @@ test('panel14 (coordination) : affiche-programme : texte alternatif et légende 
   assert.equal(altProgramme("L'Antre", 'fr'), txt);
   assert.match(m, /alt="Programme de L&#39;Antre"/);
   assert.doesNotMatch(m, /alt="Affiche : X-Mas Party/);
-  assert.match(m, /<figcaption class="legende-programme">Programme de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
+  assert.match(m, /<figcaption class="legende-programme">Programme de L&#39;Antre<br><a class="lien" [^>]*>Voir le programme en grand<\/a><\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
   for (const l of LANGUES) assert.ok(altProgramme("L'Antre", l).includes("L'Antre"), l);
   assert.doesNotMatch(P.carte(s, { t, base: '../', lang: 'fr' }), /0214d976558b/); // panel tour 15 : jamais dans une carte
 });
