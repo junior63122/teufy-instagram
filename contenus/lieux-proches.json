@@ -10760,5 +10760,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.73715,7.42393": {
+  "le": "2026-12-09T15:03:36.317Z",
+  "parkings": [
+   {
+    "nom": "d'Ostende",
+    "type": "underground",
+    "payant": true,
+    "m": 36
+   },
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": null,
+    "m": 201
+   },
+   {
+    "nom": "Parking Roqueville",
+    "type": "underground",
+    "payant": true,
+    "m": 235
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Kennedy",
+    "type": "bus",
+    "m": 14,
+    "lignes": ""
+   },
+   {
+    "nom": "Ostende",
+    "type": "bus",
+    "m": 22,
+    "lignes": ""
+   },
+   {
+    "nom": "Monaco - Monte Carlo",
+    "type": "train",
+    "m": 377,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Monabike",
+   "m": 183
+  },
+  "taxi": {
+   "nom": "",
+   "m": 330
+  }
  }
 }

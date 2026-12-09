@@ -430,11 +430,13 @@
       "city": "Toulon",
       "address": "",
       "url": "https://www.instagram.com/reel/DgnpO6lzQ83/",
-      "image": "",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946668060_17986108140134913_2298054306490394047_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=qn_hCFOmgfMQ7kNvwE6O2ww&_nc_oc=AdqKxwKcrNbFAtkCoTEP9dFpQIV7hW9ul83uAQCxNcWzM9swNlhlkapEEccCzLDoi1E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iwNqVckOk84vNooL23PlzA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUY5YTQ9alMWei0Ajze6zxx7hcO-yfGDL_-8ZDSmsm_VQ&oe=6B1F4FBB",
       "price": 10,
       "tags": [
         "kompa",
-        "afro"
+        "afro",
+        "Kompa",
+        "Haïtien"
       ],
       "description": "Le 12 décembre, le Boka Club de Toulon accueille la soirée Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font voyager entre rythmes haïtiens et good vibes. L'entrée à 10 € inclut une consommation, alors prépare tes meilleurs pas de danse et viens faire vibrer la piste jusqu'au petit matin. Lieu : 3261 avenue de la Résistance, 83000 Toulon. Ouvert à partir de minuit, ambiance caliente garantie pour les 17‑30 ans.",
       "public_cible": 1,
@@ -449,9 +451,11 @@
       "offres": [],
       "sources_sites": [
         "Instagram sowetolesprit",
-        "Instagram"
+        "Instagram",
+        "instagram.com"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true
     },
     {
       "source": "web",
@@ -5373,6 +5377,78 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DgsodC2R8oA/",
       "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "La Sauvagerie de Noël",
+      "start": "2026-12-25T21:00:00.000Z",
+      "venue": "Honey Club, Antibes",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgsrESEBRTd/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/945692137_17986109475134913_6050838648865687556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=rkx9DB03ZDIQ7kNvwHMYqml&_nc_oc=AdrSmcXwk0ZoDNqDoIFxcgkTOJ9MWHyvgiCoZCYC_oAb9Mx4e9guvmLdpEIipyKJPLQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iwNqVckOk84vNooL23PlzA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVKgTB5SRIbVa088cq9IjOR2su7O7KhAcmb87Ift5oczg&oe=6B1F3E45",
+      "price": 12,
+      "tags": [
+        "Festif"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée La Sauvagerie de Noël à Antibes, 25 déc., 12€ entrée",
+      "instagram": [
+        "sowetolesprit"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Nouvel An",
+      "start": "2026-12-30T23:00:00.000Z",
+      "venue": "15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Fête"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Nouvel An au Naya Club, 31 déc. – 1 janv., minuit à 5h",
+      "instagram": [
+        "nayaclubcannes"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Alonzo",
+      "start": "2026-12-10T23:00:00.000Z",
+      "venue": "15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Hip-Hop"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Alonzo au Naya Club, 11 déc., minuit à 5h",
+      "instagram": [
+        "nayaclubcannes"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-09T14:18:16.240Z",
