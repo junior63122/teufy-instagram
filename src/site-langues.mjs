@@ -369,7 +369,7 @@ const PLUS = {
   fr: {
     toutCote: 'Toute la Côte d\'Azur et le Var',
     aussi: 'Aussi sur Teufy', pasDeSoireeMais: 'Pas de soirée à venir, mais sur Teufy',
-    rechercher: 'Rechercher', placeholder: 'Ex. : techno ce soir à Cannes, artiste, lieu…', resultats: '{n} résultats pour « {q} »', aucunRes: 'Aucune soirée pour « {q} » pour l\'instant.', effacer: 'Effacer', populaires: 'Populaire :',
+    rechercher: 'Rechercher', placeholder: 'Ex. : techno ce soir à Cannes, artiste, lieu…', placeholderCourt: 'Soirée, artiste, lieu…', resultats: '{n} résultats pour « {q} »', aucunRes: 'Aucune soirée pour « {q} » pour l\'instant.', effacer: 'Effacer', populaires: 'Populaire :',
     favoris: '♥ Favoris', ajouterFav: 'Ajouter aux favoris', partager: 'Partager', lienCopie: 'Lien copié !', calendrier: 'Ajouter au calendrier', itineraire: 'Itinéraire', comparer: 'Comparer les prix', voir: 'Voir la soirée', memeSoir: 'Le même soir', memeStyle: 'Dans le même style', toutes: "Toutes les soirées", ou: 'Où', quandL: 'Quand', prixL: 'Prix', meilleurPrix: 'le moins cher',
     festivals: 'Festivals', actus: 'Actus', partenaires: 'Partenaires', ambassadeurs: 'Ambassadeurs', bde: 'BDE · Assos', legal: 'Mentions légales', stylesL: 'Styles', villesL: 'Villes', teufyL: 'Teufy', haut: 'Haut de page', contenu: 'Aller au contenu', majLe: 'Agenda mis à jour le {d}',
     styleTitre: (s) => `Soirées ${s} sur la Côte d'Azur : Nice, Cannes, Monaco · Teufy`, styleH1: (s) => `Soirées <em>${s}</em> sur la Côte d'Azur`, styleDesc: (s, n) => `Toutes les soirées ${s} de la Côte d'Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…) : ${n} soirées à venir, avec horaires, prix et billetterie. Mis à jour chaque jour.`, styleEtiquette: 'Style',
@@ -382,7 +382,7 @@ const PLUS = {
   en: {
     toutCote: 'All of the Riviera and the Var',
     aussi: 'Also on Teufy', pasDeSoireeMais: 'Nothing coming up, but listed on Teufy',
-    rechercher: 'Search', placeholder: 'e.g. techno tonight Cannes, artist, venue…', resultats: '{n} results for “{q}”', aucunRes: 'No party for “{q}” yet.', effacer: 'Clear', populaires: 'Popular:',
+    rechercher: 'Search', placeholder: 'e.g. techno tonight Cannes, artist, venue…', placeholderCourt: 'Party, artist, venue…', resultats: '{n} results for “{q}”', aucunRes: 'No party for “{q}” yet.', effacer: 'Clear', populaires: 'Popular:',
     favoris: '♥ Saved', ajouterFav: 'Save', partager: 'Share', lienCopie: 'Link copied!', calendrier: 'Add to calendar', itineraire: 'Directions', comparer: 'Compare prices', voir: 'See the party', memeSoir: 'Same night', memeStyle: 'Same style', toutes: 'All parties', ou: 'Where', quandL: 'When', prixL: 'Price', meilleurPrix: 'cheapest',
     festivals: 'Festivals', actus: 'News', partenaires: 'Partners', ambassadeurs: 'Ambassadors', bde: 'Student unions', legal: 'Legal notice', stylesL: 'Styles', villesL: 'Cities', teufyL: 'Teufy', haut: 'Back to top', contenu: 'Skip to content', majLe: 'Updated on {d}',
     styleTitre: (s) => `${s} parties on the French Riviera: Nice, Cannes, Monaco · Teufy`, styleH1: (s) => `<em>${s}</em> parties on the French Riviera`, styleDesc: (s, n) => `Every ${s} party on the French Riviera and in the Var (Nice, Cannes, Monaco, Antibes, Toulon…): ${n} upcoming parties with times, prices and tickets. Updated daily.`, styleEtiquette: 'Style',
@@ -395,7 +395,7 @@ const PLUS = {
   it: {
     toutCote: 'Tutta la Costa Azzurra e il Var',
     aussi: 'Anche su Teufy', pasDeSoireeMais: 'Nessuna serata in programma, ma su Teufy',
-    rechercher: 'Cerca', placeholder: 'Serata, artista, locale, stile (shatta, techno…)', resultats: '{n} risultati per «{q}»', aucunRes: 'Ancora nessuna serata per «{q}».', effacer: 'Cancella', populaires: 'Popolari:',
+    rechercher: 'Cerca', placeholder: 'Serata, artista, locale, stile (shatta, techno…)', placeholderCourt: 'Serata, artista, locale…', resultats: '{n} risultati per «{q}»', aucunRes: 'Ancora nessuna serata per «{q}».', effacer: 'Cancella', populaires: 'Popolari:',
     favoris: '♥ Preferiti', ajouterFav: 'Aggiungi ai preferiti', partager: 'Condividi', lienCopie: 'Link copiato!', calendrier: 'Aggiungi al calendario', itineraire: 'Indicazioni', comparer: 'Confronta i prezzi', voir: 'Vedi la serata', memeSoir: 'La stessa sera', memeStyle: 'Stesso stile', toutes: 'Tutte le serate', ou: 'Dove', quandL: 'Quando', prixL: 'Prezzo', meilleurPrix: 'il più economico',
     festivals: 'Festival', actus: 'Notizie', partenaires: 'Partner', ambassadeurs: 'Ambasciatori', bde: 'Associazioni studentesche', legal: 'Note legali', stylesL: 'Stili', villesL: 'Città', teufyL: 'Teufy', haut: 'Torna su', contenu: 'Vai al contenuto', majLe: 'Aggiornato il {d}',
     styleTitre: (s) => `Serate ${s} in Costa Azzurra: Nizza, Cannes, Monaco · Teufy`, styleH1: (s) => `Serate <em>${s}</em> in Costa Azzurra`, styleDesc: (s, n) => `Tutte le serate ${s} della Costa Azzurra e del Var (Nizza, Cannes, Monaco, Antibes, Tolone…): ${n} serate in arrivo con orari, prezzi e biglietti. Aggiornato ogni giorno.`, styleEtiquette: 'Stile',
@@ -408,7 +408,7 @@ const PLUS = {
   es: {
     toutCote: 'Toda la Costa Azul y el Var',
     aussi: 'También en Teufy', pasDeSoireeMais: 'Ninguna fiesta próxima, pero en Teufy',
-    rechercher: 'Buscar', placeholder: 'Fiesta, artista, lugar, estilo (shatta, techno…)', resultats: '{n} resultados para «{q}»', aucunRes: 'Aún no hay fiestas para «{q}».', effacer: 'Borrar', populaires: 'Populares:',
+    rechercher: 'Buscar', placeholder: 'Fiesta, artista, lugar, estilo (shatta, techno…)', placeholderCourt: 'Fiesta, artista, lugar…', resultats: '{n} resultados para «{q}»', aucunRes: 'Aún no hay fiestas para «{q}».', effacer: 'Borrar', populaires: 'Populares:',
     favoris: '♥ Favoritos', ajouterFav: 'Añadir a favoritos', partager: 'Compartir', lienCopie: '¡Enlace copiado!', calendrier: 'Añadir al calendario', itineraire: 'Cómo llegar', comparer: 'Comparar precios', voir: 'Ver la fiesta', memeSoir: 'La misma noche', memeStyle: 'Mismo estilo', toutes: 'Todas las fiestas', ou: 'Dónde', quandL: 'Cuándo', prixL: 'Precio', meilleurPrix: 'el más barato',
     festivals: 'Festivales', actus: 'Noticias', partenaires: 'Socios', ambassadeurs: 'Embajadores', bde: 'Asociaciones de estudiantes', legal: 'Aviso legal', stylesL: 'Estilos', villesL: 'Ciudades', teufyL: 'Teufy', haut: 'Volver arriba', contenu: 'Ir al contenido', majLe: 'Actualizado el {d}',
     styleTitre: (s) => `Fiestas ${s} en la Costa Azul: Niza, Cannes, Mónaco · Teufy`, styleH1: (s) => `Fiestas <em>${s}</em> en la Costa Azul`, styleDesc: (s, n) => `Todas las fiestas ${s} de la Costa Azul y el Var (Niza, Cannes, Mónaco, Antibes, Tolón…): ${n} fiestas próximas con horarios, precios y entradas. Actualizado cada día.`, styleEtiquette: 'Estilo',
@@ -421,7 +421,7 @@ const PLUS = {
   zh: {
     toutCote: '蔚蓝海岸和瓦尔省全部',
     aussi: 'Teufy 上还有', pasDeSoireeMais: '暂无即将举行的派对，但 Teufy 上有',
-    rechercher: '搜索', placeholder: '派对、艺人、场地、风格（shatta、techno……）', resultats: '“{q}”的结果：{n} 个', aucunRes: '暂时没有“{q}”相关的派对。', effacer: '清除', populaires: '热门：',
+    rechercher: '搜索', placeholder: '派对、艺人、场地、风格（shatta、techno……）', placeholderCourt: '派对、艺人、场地……', resultats: '“{q}”的结果：{n} 个', aucunRes: '暂时没有“{q}”相关的派对。', effacer: '清除', populaires: '热门：',
     favoris: '♥ 收藏', ajouterFav: '收藏', partager: '分享', lienCopie: '链接已复制！', calendrier: '添加到日历', itineraire: '路线', comparer: '比较价格', voir: '查看派对', memeSoir: '同一晚', memeStyle: '同类风格', toutes: '全部派对', ou: '地点', quandL: '时间', prixL: '价格', meilleurPrix: '最便宜',
     festivals: '音乐节', actus: '资讯', partenaires: '合作伙伴', ambassadeurs: '大使', bde: '学生会', legal: '法律声明', stylesL: '风格', villesL: '城市', teufyL: 'Teufy', haut: '返回顶部', contenu: '跳到内容', majLe: '更新于 {d}',
     styleTitre: (s) => `蔚蓝海岸 ${s} 派对：尼斯、戛纳、摩纳哥 · Teufy`, styleH1: (s) => `蔚蓝海岸的 <em>${s}</em> 派对`, styleDesc: (s, n) => `蔚蓝海岸和瓦尔省（尼斯、戛纳、摩纳哥、昂蒂布、土伦等）的所有 ${s} 派对：即将举行 ${n} 场，附时间、价格和购票链接。每天更新。`, styleEtiquette: '风格',
@@ -434,7 +434,7 @@ const PLUS = {
   ar: {
     toutCote: 'كل الكوت دازور والفار',
     aussi: 'أيضًا على Teufy', pasDeSoireeMais: 'لا توجد سهرة قادمة، لكن على Teufy',
-    rechercher: 'بحث', placeholder: 'حفلة، فنان، مكان، نوع (شاتا، تكنو…)', resultats: '{n} نتيجة لـ «{q}»', aucunRes: 'لا توجد حفلة لـ «{q}» حاليًا.', effacer: 'مسح', populaires: 'الأكثر بحثًا:',
+    rechercher: 'بحث', placeholder: 'حفلة، فنان، مكان، نوع (شاتا، تكنو…)', placeholderCourt: 'حفلة، فنان، مكان…', resultats: '{n} نتيجة لـ «{q}»', aucunRes: 'لا توجد حفلة لـ «{q}» حاليًا.', effacer: 'مسح', populaires: 'الأكثر بحثًا:',
     favoris: '♥ المفضلة', ajouterFav: 'أضف إلى المفضلة', partager: 'مشاركة', lienCopie: 'تم نسخ الرابط!', calendrier: 'أضف إلى التقويم', itineraire: 'الاتجاهات', comparer: 'قارن الأسعار', voir: 'عرض الحفلة', memeSoir: 'في الليلة نفسها', memeStyle: 'من النوع نفسه', toutes: 'كل الحفلات', ou: 'أين', quandL: 'متى', prixL: 'السعر', meilleurPrix: 'الأرخص',
     festivals: 'المهرجانات', actus: 'الأخبار', partenaires: 'الشركاء', ambassadeurs: 'السفراء', bde: 'الجمعيات الطلابية', legal: 'إشعار قانوني', stylesL: 'الأنواع', villesL: 'المدن', teufyL: 'Teufy', haut: 'إلى الأعلى', contenu: 'انتقل إلى المحتوى', majLe: 'آخر تحديث {d}',
     styleTitre: (s) => `حفلات ${s} على الكوت دازور: نيس، كان، موناكو · Teufy`, styleH1: (s) => `حفلات <em>${s}</em> على الكوت دازور`, styleDesc: (s, n) => `كل حفلات ${s} على الكوت دازور وفي الفار (نيس وكان وموناكو وأنتيب وتولون…): ${n} حفلة قادمة مع المواعيد والأسعار والتذاكر. تُحدَّث يوميًا.`, styleEtiquette: 'النوع',

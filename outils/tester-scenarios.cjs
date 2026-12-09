@@ -80,6 +80,37 @@ const B = process.env.BASE || 'http://localhost:8765/';
     await x.goto(B, { waitUntil: 'networkidle' });
     const emo = await x.evaluate(() => /\p{Extended_Pictographic}/u.test([...document.querySelectorAll('nav, .menu-complet, .bandeau-saison, footer')].map((n) => n.textContent).join(' ')));
     ok('Menu, bandeau et pied de page sans emoji', !emo, String(emo)); await x.close(); }
+  // 09/12/2026 (contrôle terrain, navigation et visuel).
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' });
+    const ids = await x.evaluate(() => [...new Set([...document.querySelectorAll('.liste .carte[data-id]')].map((k) => k.dataset.id))].slice(0, 3));
+    // Liste partagée ouverte dans un onglet où l'accueil a déjà été vu (filtres mémorisés) : seules les soirées de la liste.
+    await x.goto(`${B}?liste=${ids.join(',')}`, { waitUntil: 'networkidle' }); await x.waitForTimeout(400);
+    const vis = await x.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((k) => k.offsetParent).map((k) => k.dataset.id));
+    ok('Liste partagée après l\'accueil dans le même onglet : seulement ses soirées', vis.length === ids.length && vis.every((v) => ids.includes(v)), `${vis.length} cartes pour ${ids.length}`);
+    await x.click('.liste-partagee button'); await x.waitForTimeout(300);
+    const nb = await x.evaluate(() => [...document.querySelectorAll('.nb-fav:not(.nb-soir):not(.nb-actus)')].map((e) => [e.hidden, e.textContent]));
+    ok('« Tout ajouter à mes favoris » met à jour le compteur de l\'en-tête', nb.length > 0 && nb.every(([h, t]) => !h && +t === ids.length), JSON.stringify(nb));
+    // Exemple du champ de recherche entier sur téléphone.
+    await x.goto(B, { waitUntil: 'networkidle' });
+    const coupe = await x.evaluate(() => [...document.querySelectorAll('.recherche input')].filter((i) => i.offsetParent).map((i) => { const s = getComputedStyle(i), cv = document.createElement('canvas').getContext('2d'); cv.font = `${s.fontWeight} ${s.fontSize} ${s.fontFamily}`; return cv.measureText(i.placeholder).width - (i.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight)); }).filter((d) => d > 0));
+    ok('Exemple du champ de recherche entier sur téléphone', coupe.length === 0, coupe.map((d) => `${Math.round(d)} px de trop`).join(', '));
+    await c.close(); }
+  { const x = await b.newPage(); await x.goto(B + '?q=techno', { waitUntil: 'networkidle' });
+    await x.evaluate(() => { const d = document.querySelector('details.langues'); if (d) d.open = true; }); await x.click('details.langues a[hreflang="it"]'); await x.waitForLoadState('networkidle');
+    ok('Changer de langue garde la recherche (?q=)', /\/it\/\?q=techno/.test(x.url()), x.url());
+    for (const l of ['en', 'zh', 'ar']) { await x.goto(`${B}${l}/page-qui-nexiste-pas/`, { waitUntil: 'networkidle' });
+      const t = await x.title(); ok(`404 en ${l} : titre de l'onglet traduit`, !/introuvable/i.test(t), t); }
+    await x.goto(B + 'zh/', { waitUntil: 'networkidle' });
+    ok('Menu zh : aria-label traduit', await x.evaluate(() => document.querySelector('nav.nav')?.getAttribute('aria-label') !== 'Menu'));
+    await x.goto(B + 'ar/', { waitUntil: 'networkidle' });
+    ok('Menu ar : « Occitanie » transcrit', await x.evaluate(() => ![...document.querySelectorAll('nav a[href$="occitanie/"]')].some((a) => /Occitanie/.test(a.textContent))));
+    // Page Noël : le même nombre de soirées dans toutes les langues.
+    const n = {}; for (const l of ['', 'en/', 'it/', 'es/', 'zh/', 'ar/']) { const r = await x.goto(`${B}${l}noel/`, { waitUntil: 'domcontentloaded' }); n[l || 'fr'] = r.status() === 200 ? await x.evaluate(() => document.querySelectorAll('.carte[data-id]').length) : -1; }
+    ok('Page Noël : même nombre de soirées dans les 6 langues', new Set(Object.values(n)).size === 1, JSON.stringify(n));
+    await x.close(); }
+  { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(500);
+    const r = await x.evaluate(() => { const bt = document.querySelector('.bandeau-zone>.arret-decor'); if (!bt) return null; const ref = (document.querySelector('main .liste') || document.querySelector('header')).getBoundingClientRect(); return { b: Math.round(bt.getBoundingClientRect().right), c: Math.round(ref.right) }; });
+    ok('Bouton du décor de saison dans la colonne de contenu (ordinateur)', !r || r.b <= r.c + 2, r ? `bouton ${r.b} px, colonne ${r.c} px` : 'pas de bouton'); await c.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

@@ -1436,6 +1436,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     document.addEventListener('click', (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
   });
+  // 09/12/2026 (contrôle terrain) : changer de langue gardait la page mais perdait la recherche (?q=) : au clic, le lien de
+  // la langue reprend les paramètres et l'ancre de l'adresse, comme le bandeau « page dans ta langue ».
+  const garderParams = (e) => { const a = e.target.closest?.('details.langues a[hreflang], .langues-pied a[hreflang]'); if (!a || (!location.search && !location.hash)) return; try { const u = new URL(a.href, location.href); u.search = location.search; u.hash = location.hash === '#carte' ? '#agenda' : location.hash; a.href = u.href; } catch { /* adresse illisible : lien laissé tel quel */ } };
+  document.addEventListener('click', garderParams, true); document.addEventListener('auxclick', garderParams, true);
 
   // Lieux : ouvert / fermé ce soir, à l'heure de Paris (la nuit continue jusqu'à 6 h). Une soirée prévue au lieu ce soir
   // prime : le lieu est forcément ouvert. Sans horaires vérifiés : « Horaires non confirmés » (jamais deviné).
@@ -2122,7 +2126,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const bandeau = document.createElement('div'); bandeau.className = 'liste-partagee';
     const titre = document.createElement('p'); titre.textContent = (T.listePartagee || '{n}').replace('{n}', nb(n));
     const ajouter = document.createElement('button'); ajouter.type = 'button'; ajouter.className = 'bouton petit'; ajouter.textContent = T.toutAjouter;
-    ajouter.addEventListener('click', () => { listePartagee.forEach((id) => favoris.add(id)); try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); } catch { /* privé */ } majCoeurs?.(); toast(T.ajoute); });
+    ajouter.addEventListener('click', () => { listePartagee.forEach((id) => favoris.add(id)); try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); } catch { /* privé */ } majCoeurs?.(); majNbFav(); toast(T.ajoute); });
     const tout = document.createElement('a'); tout.className = 'bouton contour petit'; tout.href = location.pathname; tout.textContent = T.voirAgenda;
     bandeau.append(titre, ajouter, tout);
     document.querySelector('.liste').before(bandeau);
@@ -2167,7 +2171,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // Panel tour 7 (jeunes) : les filtres qu'une recherche tapée a posés (« techno toulon » → Var + Techno) ne sont plus gardés :
   // revenus à l'accueil, ils faisaient répondre « Aucune soirée » à « brodinski ». On garde ceux d'avant la recherche.
   const garderFiltres = () => { const f = avantAuto.fait ? avantAuto : etat; try { sessionStorage.setItem(CLE_FILTRES, JSON.stringify({ quand: f.quand, date: f.date, tri: etat.tri, prix: f.prix, moment: f.moment, ville: [...f.ville], style: [...f.style], acces: [...f.acces].filter((a) => a !== 'pres') })); } catch { /* stockage indisponible */ } };
-  const reprendreFiltres = () => { try { const f = JSON.parse(sessionStorage.getItem(CLE_FILTRES) || 'null'); if (!f) return false; if (f.quand === 'date' && (!f.date || f.date < auj)) { f.quand = 'tout'; f.date = ''; } /* 28/11/2026 : date passée gardée = agenda vide */ Object.assign(etat, { quand: f.quand || 'tout', date: f.date || '', tri: f.tri || 'date', prix: f.prix || 'tout', moment: f.moment || 'tout', ville: new Set(f.ville || []), style: new Set(f.style || []), acces: new Set(f.acces || []) }); return true; } catch { return false; } };
+  const reprendreFiltres = () => { try { const f = JSON.parse(sessionStorage.getItem(CLE_FILTRES) || 'null'); if (!f) return false; if (f.quand === 'date' && (!f.date || f.date < auj)) { f.quand = 'tout'; f.date = ''; } if (f.quand === 'liste' && !listePartagee.size) f.quand = 'tout'; /* 28/11/2026 : date passée gardée = agenda vide */ Object.assign(etat, { quand: f.quand || 'tout', date: f.date || '', tri: f.tri || 'date', prix: f.prix || 'tout', moment: f.moment || 'tout', ville: new Set(f.ville || []), style: new Set(f.style || []), acces: new Set(f.acces || []) }); return true; } catch { return false; } };
   // Bouton « Tout effacer » (23/11/2026, testeur agenda : il fallait remettre les 6 menus à zéro un par un).
   const filtresActifs = () => etat.quand !== 'tout' || etat.prix !== 'tout' || etat.moment !== 'tout' || etat.tri !== 'date' || etat.ville.size || etat.style.size || etat.acces.size || !!etat.q;
   document.addEventListener('click', (e) => {
@@ -2400,6 +2404,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
 
   // --- Recherche -------------------------------------------------------------------------------------------
   const champs = [...document.querySelectorAll('.recherche input')];
+  // 09/12/2026 (contrôle terrain) : sur téléphone l'exemple du champ était coupé au milieu d'un mot (« …artiste, lie ») :
+  // exemple court (data-ph-court) sous 480 px, l'exemple complet au-delà.
+  const mqCourt = matchMedia('(max-width:480px)'), exempleCourt = () => champs.forEach((c) => { if (!c.dataset.phCourt) return; c.dataset.phLong ??= c.placeholder; c.placeholder = mqCourt.matches ? c.dataset.phCourt : c.dataset.phLong; });
+  exempleCourt(); mqCourt.addEventListener?.('change', exempleCourt);
   const aucuneP = document.getElementById('aucune'); if (aucuneP) aucuneP.dataset.texte = aucuneP.textContent;
   let minuteur = 0;
   const chercher = (v, source) => {
@@ -3021,7 +3029,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // --- Démarrage -----------------------------------------------------------------------------------------------
   const q0 = new URLSearchParams(location.search).get('q');
   if (q0 && champs.length) { champs.forEach((c) => { c.value = q0; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = false; }); etat.qBrut = q0; etat.q = aliasRech(norm(q0)); if (agenda) setTimeout(() => { if (cartes.length) allerReponse(); else agenda.scrollIntoView(); }, 60); } // panel tour 24 : la réponse en haut
-  if (!q0 && cartes.length && document.querySelector('.filtres')) reprendreFiltres();
+  if (!q0 && !listePartagee.size && cartes.length && document.querySelector('.filtres')) reprendreFiltres(); // 09/12/2026 : un lien ?liste= l'emporte sur les filtres mémorisés de l'onglet
   if (q0 && cartes.length) { interpreter(); allerVersLieux = Date.now(); }
   if (cartes.length || document.querySelector('.filtres')) appliquer(); else animerCartes();
   // Fiche soirée (ordinateur) : les blocs secondaires (le lieu, ta nuit complète) passent sous l'affiche tant que la
