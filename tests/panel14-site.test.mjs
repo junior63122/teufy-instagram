@@ -122,7 +122,7 @@ test('panel14 10 : kit presse : capture ordinateur, date de création (source de
   assert.ok(existsSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)));
   assert.ok(readFileSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)).length < 150_000);
   const k = kitPresse({ lang: 'fr', base: '../', T: { fondation: '2022-02', email: 'contact@exemple.fr' } });
-  assert.match(k, /<li class="kit-large"><a href="\.\.\/site\/img\/presse\/capture-ordinateur\.webp" download="teufy-capture-ordinateur\.webp"><img [^>]*width="1440" height="900"/);
+  assert.match(k, /<li class="kit-large"><figure><a href="\.\.\/site\/img\/presse\/capture-ordinateur\.webp" download="teufy-capture-ordinateur\.webp"><img [^>]*width="1440" height="900"/);
   assert.match(k, /<li>Créé en février 2022\.<\/li>/);
   assert.match(k, /Contact presse : <a class="lien" href="mailto:contact@exemple\.fr\?subject=[^"]*"><bdi>contact@exemple\.fr<\/bdi><\/a>/);
   assert.doesNotMatch(kitPresse({ lang: 'fr', T: {} }), /Créé en/, 'sans date dans la source : rien');
@@ -153,9 +153,9 @@ test('panel14 (coordination) : affiche-programme : texte alternatif et légende 
   assert.equal(altProgramme("L'Antre", 'fr'), txt);
   assert.match(m, /alt="Programme du mois de L&#39;Antre"/);
   assert.doesNotMatch(m, /alt="Affiche : X-Mas Party/);
-  assert.match(m, /<p class="legende-programme">Programme du mois de L&#39;Antre<\/p><p class="envoie-affiche">/);
+  assert.match(m, /<figcaption class="legende-programme">Programme du mois de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
   for (const l of LANGUES) assert.ok(altProgramme("L'Antre", l).includes("L'Antre"), l);
-  assert.match(P.carte(s, { t, base: '../', lang: 'fr' }), /alt="Programme du mois de L&#39;Antre"/);
+  assert.doesNotMatch(P.carte(s, { t, base: '../', lang: 'fr' }), /0214d976558b/); // panel tour 15 : jamais dans une carte
 });
 
 test('panel14 (coordination) : bouton vers une publication Instagram : « Voir l\'annonce », jamais « Billets »', () => {

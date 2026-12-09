@@ -2596,3 +2596,42 @@ html.pl .pl-place{display:flow-root}
 .barre-billets .bouton{padding-inline:1.1em}
 /* Kit presse : la capture ordinateur sur toute la largeur. */
 .kit-captures .kit-large{grid-column:1/-1}
+
+/* --- Panel tour 15 (09/12/2026), lot site ---------------------------------------------------------------------------- */
+/* Fiche : le programme du mois du lieu en petit sous le billet, avec sa légende (jamais la grande image de tête). */
+.fiche-affiche.avec-programme{display:flex;flex-direction:column;gap:12px;background:none;aspect-ratio:auto}
+.programme-mini{display:flex;align-items:center;gap:14px;margin:0;padding:10px;border:1px solid #ffffff1f;border-radius:14px;background:#ffffff08}
+.programme-mini img{width:96px;height:auto;max-height:128px;object-fit:cover;object-position:top;border-radius:8px;display:block}
+.programme-mini figcaption.legende-programme{margin:0;flex:1;text-align:start;font-size:0.875rem;font-weight:700;color:#d6d0c6;line-height:1.35}
+/* Vignette sans affiche : la ville seule, sur deux lignes si besoin (jamais coupée par « … »). */
+.vtypo .vt-lieu span{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+/* Ordinateur : une carte seule sur sa rangée garde une hauteur normale (plus de carte de 515 px pour 4 lignes de texte). */
+@media(min-width:980px){.carte.solo-large{grid-template-columns:minmax(0,300px) minmax(0,1fr)!important}
+  .carte.solo-large .affiche{max-height:340px;padding:18px}
+  .carte.solo-large .affiche .principale{max-height:300px!important}
+  .carte.solo-large .infos{padding:22px 30px}
+  .carte.solo-large h3{font-size:clamp(1.5rem,2vw,2rem)}}
+/* Texte agrandi à 200 % et loupe (WCAG 1.4.4 / 1.4.10) : styles de la carte et petites lignes des « Prochaines soirées »
+   passent à la ligne au lieu d'être coupés par « … ». */
+.carte .genre{white-space:normal;overflow:visible;text-overflow:clip}
+.hp-soiree b{-webkit-line-clamp:3}
+.hp-soiree small{white-space:normal;overflow:visible;text-overflow:clip}
+/* Lien « source » des horaires de nuit : encre crème sur un fond nuit qui lui est propre (contraste 15:1 quel que soit le fond). */
+.tard-horaires a{color:var(--creme);background:var(--nuit);border-radius:6px;padding-inline:6px;text-decoration:underline;text-underline-offset:2px}
+/* Accueil : « Pas de soirée ce soir » en tête de liste ; sur téléphone, les lieux ouverts en une rangée qui défile. */
+@media(max-width:759px){.pas-ce-soir.pcs-accueil .pcs-lieux{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:10px;margin-inline:-16px;padding-inline:16px}
+  .pas-ce-soir.pcs-accueil .pcs-lieux .fiche-lieu.lieu-mini{flex:0 0 44%;scroll-snap-align:start}
+  .pcs-place.pcs-reserve{min-height:330px}}
+/* Ce soir : une rubrique vide (« Boîtes de nuit » un mercredi) passe après celles qui ont quelque chose d'ouvert. */
+.je-cherche .jc-rubriques{display:flex}
+.je-cherche .jc-rubriques .puce.zero{order:1;opacity:.85}
+.je-cherche .jc-rubriques .jc-n.jc-rouvre{font-weight:600}
+/* Kit presse : légende sous chaque capture, bouton zip. */
+.kit-captures figure{margin:0 0 10px;display:flex;flex-direction:column;gap:6px}
+.kit-captures figcaption{font-size:0.875rem;color:#d6d0c6}
+.kit-zip{margin:6px 0 16px}
+/* « Aller au contenu » : la zone reçoit le focus sans contour parasite ; le champ de recherche a un contour net au clavier. */
+main#contenu:focus{outline:none}
+input[type=search]:focus-visible{outline:3px solid var(--corail);outline-offset:2px}
+/* Deux journées ouvertes ensemble (pages à thème et de ville) : chaque carte redit sa date. */
+.liste .jour.jours-ouverture .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}

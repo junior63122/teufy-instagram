@@ -1248,6 +1248,7 @@ async function assets() {
   // CSS minifiée (sans commentaires ni espaces inutiles) + version pour le cache.
   const css = readFileSync(path.join(SITE, 'style.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{}:;,>])\s*/g, '$1').replace(/;}/g, '}').trim();
   await writeFile(path.join(SITE, 'style.min.css'), css);
+  try { ecrireZipPresse(); } catch (e) { console.log(`Site : zip du kit presse non écrit (${e.message})`); } // panel tour 15
   const js = readFileSync(path.join(SITE, 'app.js'), 'utf8').split('\n').filter((l) => !/^\s*\/\//.test(l)).map((l) => l.trim()).filter(Boolean).join('\n');
   await writeFile(path.join(SITE, 'app.min.js'), js);
   // Service worker (à la racine pour couvrir tout le site) : GitHub Pages ne garde les fichiers que 10 min en cache ;
@@ -1463,7 +1464,11 @@ export const genresCarte = (g, max = 30) => { const l = String(g || '').split(' 
   for (const x of l) { if (r.length && [...r, x].join(' · ').length > max) break; r.push(x); } return r.join(' · '); };
 // Vignette compacte (/ce-soir/, panel tour 10 : page à 1,1 Mo) : sur téléphone l'image fait 104 px de large (liste compacte).
 const TAILLE_COMPACTE = '(min-width:980px) 360px, (min-width:760px) 46vw, 120px';
-function carte(s, { t, base, lang, vedette = false, prioritaire = false, compacte = false }) {
+// Panel tour 15 : sur une carte de liste, une affiche-programme n'est jamais l'image (billet date / style / lieu, ou vraie photo du
+// lieu, à la place) ; la fiche la montre en petit, avec sa légende (pageSoiree).
+export const sansProgramme = (s) => (s?.affiche && (s.programme || estProgramme(s.affiche)) ? { ...s, affiche: '', dims: null, programmeRetire: true } : s);
+function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false }) {
+  const s = sansProgramme(s0);
   const prix = prixTexte(s.prix, t);
   const lien = `${base}${pre(lang)}soiree/${s.id}/`;
   const q = sansAccent([s.nom, s.lieu, s.ville, s.genres, s.tags.join(' '), s.styles.map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${s.tags.join(' ')}`) ? 'teufyetudiant' : ''].join(' ')).replace(/\s+/g, ' ');
@@ -1843,7 +1848,11 @@ export const casseTitre = (nom = '') => { const x = String(nom || ''); const let
     return w; }); };
 export const nomCourtCarte = (s) => { const brut = casseTitre(s.nom); const seps = [...brut.matchAll(/\s+[–—-]\s+|\s*[@|]\s*/g)]; const der = seps[seps.length - 1];
   const n = (der ? `${brut.slice(0, der.index)} · ${brut.slice(der.index + der[0].length)}` : brut).replace(/^\s*·\s*|\s*·\s*$/g, '').trim(); const l = String(s.lieu || '');
-  const sansLieu = l && n.toLowerCase().endsWith(l.toLowerCase()) && n.length > l.length + 3 ? n.slice(0, -l.length).replace(/[\s@·|/–—-]+$/, '') : n; return sansLieu || n; };
+  const sansLieu = l && n.toLowerCase().endsWith(l.toLowerCase()) && n.length > l.length + 3 ? n.slice(0, -l.length).replace(/[\s@·|/–—-]+$/, '') : n;
+  // Panel tour 15 (concurrents, organisateurs : « La Grande Nuit de la Saint-Sylvestre sur le » sur la carte et la fiche) : le lieu
+  // n'est retiré de la fin du nom que si la phrase reste entière (jamais un nom qui finit sur « sur le », « au », « de la », « at »…).
+  return sansLieu && !FIN_COUPEE.test(sansLieu) ? sansLieu : n; };
+const FIN_COUPEE = /(?:^|\s)(?:sur|sous|au|aux|à|a|en|de|du|des|d'|d’|le|la|les|l'|l’|chez|dans|par|pour|avec|vers|et|at|on|in|the|of|to|by|@)\s*$/i;
 // 09/12/2026 (panel tour 11 : vignette « …au Zelli's Club / » coupée sur la barre) : sur la carte typographique, un nom long
 // en deux parties séparées par « / » garde la première ; la fiche et la carte gardent le nom entier.
 // Panel tour 12 : le lieu (« AREV Saint-Tropez ») était retiré de la fin du nom, mais la barre restait (« …au Zelli's Club / ») :
@@ -2007,6 +2016,9 @@ export const teinteCarteTexte = (s) => {
   if (st[0] === 'house' || st[0] === 'afro' || (!st.length && /house|disco|afro|[ée]lectro/i.test(g))) return 'corail';
   return 'creme';
 };
+// Panel tour 15 : un nom de lieu long ne tient pas dans la petite vignette (« Espace Indigo – Grimaldi… ») : la ville seule,
+// le lieu complet est déjà écrit sous le titre de la carte. Jamais de nom coupé.
+export const vtLieu = (s) => (String(s?.lieu || '').trim().length > 20 && s?.ville ? String(s.ville).replace(/\s+/g, ' ').trim() : [s?.lieu, s?.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s?.ville || '').toLowerCase()) ? '' : s?.ville].filter(Boolean).join(' · ').replace(/\s+/g, ' ').trim());
 function vignette(s, base = '', t = null, lang = 'fr') {
   // Une vraie photo du lieu passe toujours devant une carte texte ou une photo d'ambiance.
   const pv = photoVraieDuLieu(s);
@@ -2021,7 +2033,9 @@ function vignette(s, base = '', t = null, lang = 'fr') {
   const jour = t && s.debut ? paris(nuit(s.debut), { day: 'numeric' }, 'fr-FR') : '';
   // Date courte (« 31 déc. ») pour la petite vignette des listes (104 px), où la date longue ne tient pas.
   const court = t && s.debut ? paris(nuit(s.debut), { day: 'numeric', month: 'short' }, t.locale || 'fr-FR') : '';
-  const lieu = [s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · ');
+  // Panel tour 15 (autres, jeunes : « Espace Indigo – Grimaldi Foru… », « Quai Charles de Gaulle ·… » coupés dans la vignette 105 px) :
+  // la vignette ne porte que la ville (le lieu entier est écrit juste à côté, sur la carte) ; le lieu seulement sans ville connue.
+  const lieu = vtLieu(s);
   return `<span class="vignette vignette-typo vtypo vt-${teinteCarteTexte(s)} vt-${compo}" style="--a:rgb(255,90,60);--k:${Math.min(34, Math.round(170 / mot))}" aria-hidden="true">`
     + `<span class="vt-haut">${quand ? `${compo === 'c2' && jour ? `<span class="vt-num">${esc(jour)}</span>` : ''}<span class="vt-date">${esc(quand)}${t ? `<span class="vt-h">${esc(heureCollee(s, t))}</span>` : ''}</span>${court ? `<span class="vt-court">${esc(court)}</span>` : ''}` : ''}</span>`
     // 08/12/2026 (panel tour 6 : « 60 % de vide », « ressemble à une image non chargée ») : le mot du style répété en
@@ -2104,7 +2118,10 @@ const boutonBillets = (s, t, { L = null } = {}) => { const b = lienBilletDe(s); 
   return `<span class="pas-billets${s.prix === 0 ? ' entree-libre' : ''}">${esc(texte)}</span>${suivre}`; };
 // Bouton des cartes (listes) : un seul vocabulaire (panel tour 12 : « Billets » corail, « Infos » corail plein et « Voir la soirée »
 // souligné se suivaient). Billetterie : « Billets » ou « Réserver (gratuit) » ; sinon « Infos » en contour, vers la fiche.
+// Panel tour 15 (concurrents : la même soirée disait « Infos » sur la carte et « Voir l'annonce » sur la fiche) : vers une publication
+// Instagram, la carte reprend le bouton de la fiche (même libellé, même lien).
 export const boutonCarte = (s, t, lien) => { if (lienBilletDe(s) && (s.prix !== 0 || estPlateforme(lienBilletDe(s)))) return boutonBillets(s, t);
+  if (!lienBilletDe(s) && PUBLICATION_INSTA.test(s.url || '')) return boutonBillets(s, t);
   const infos = t.infos || 'Infos'; return `<a class="bouton contour bouton-infos" href="${lien}"${nomAcc(infos, s)}>${esc(infos)}</a>`; };
 
 // 08/12/2026 (panel tour 2) : « Prix sur la billetterie » seulement s'il y a une billetterie ; sinon « Prix non communiqué ».
@@ -2208,6 +2225,10 @@ export function apresCartes(html, bloc, n = 6) {
   if (suivante > 0) return `${html.slice(0, suivante)}${bloc}\n${html.slice(suivante)}`;
   const k = html.indexOf('<p class="vide" id="aucune"'); return k > 0 ? `${html.slice(0, k)}${bloc}\n  ${html.slice(k)}` : `${html}${bloc}`;
 }
+// Panel tour 15 (jeunes : le bloc « Pas de soirée annoncée ce soir » arrivait APRÈS les soirées de jeudi, comme si jeudi était
+// « ce soir ») : il est placé avant la première journée de la liste (compact sur téléphone : une rangée de lieux qui défile).
+export function avantJours(html, bloc) { const k = html.indexOf('<section class="jour"'); if (k > 0) return `${html.slice(0, k)}${bloc}\n${html.slice(k)}`;
+  const v = html.indexOf('<p class="vide" id="aucune"'); return v > 0 ? `${html.slice(0, v)}${bloc}\n  ${html.slice(v)}` : `${html}${bloc}`; }
 export const placePasCeSoir = (soirees = [], now = new Date()) => { const fin = now.getTime() + 9 * 864e5;
   const l = soirees.filter((s) => duSoir(s) && /^\d{4}-\d{2}-\d{2}$/.test(s.jour || '') && Number.isFinite(Date.parse(s.debut)) && Date.parse(s.debut) < fin).map((s) => `${s.jour}@${Date.parse(s.debut)}`);
   return `<div id="pcs-place" class="pcs-place" data-soirs="${[...new Set(l)].join(' ')}"></div><script>${SCRIPT_PCS}</script>`; };
@@ -2354,7 +2375,7 @@ ${ld.length ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/
 ${(() => { // 09/12/2026 (panel tour 8, axe « region ») : bandeau dans un repère (aside nommé), sur toutes les pages.
   const b = [!SA && majRecente(7) && chemin !== 'mises-a-jour/' ? `<a class="bandeau-saison bandeau-nouveau" href="${accueil}mises-a-jour/"><b class="bn-etiquette">${esc(LIB_NEUF[lang] || LIB_NEUF.fr)}</b><span class="bn-texte">${esc(lang === 'fr' ? VERSIONS[0].titre || '' : trad(lang, VERSIONS[0].titre || ''))}</span><span class="bn-fleche" aria-hidden="true">→</span></a>` : '',
     SA ? `<a class="bandeau-saison" href="${accueil}${SA.slug}/"><b>${esc(SA.nom[lang] || SA.nom.fr)}</b> · ${esc(t.toutes)} <span aria-hidden="true">→</span></a>` : ''].filter(Boolean).join('');
-  return b ? `<aside class="bandeau-zone" aria-label="${esc(LIB_BANDEAU[lang] || LIB_BANDEAU.fr)}">${b}</aside>\n` : ''; })()}${lang === 'fr' ? '<div class="pl-place"></div>\n' : ''}<main id="contenu">
+  return b ? `<aside class="bandeau-zone" aria-label="${esc(LIB_BANDEAU[lang] || LIB_BANDEAU.fr)}">${b}</aside>\n` : ''; })()}${lang === 'fr' ? '<div class="pl-place"></div>\n' : ''}<main id="contenu" tabindex="-1">
 ${typo(corps, lang)}
 </main>
 <footer>
@@ -2452,18 +2473,33 @@ const debutTri = (s) => (s?.heureInconnue ? Infinity : (Date.parse(s?.debut) || 
 // 09/12/2026 (panel tour 10, régression 2.06.01) : sur une page d'un seul jour (/nouvel-an/, Noël, Saint-Valentin…), on vient
 // choisir SON réveillon : les soirées réservables avec une vraie affiche passent d'abord, puis l'ordre des heures. Les journées
 // de l'agenda général gardent l'ordre des heures (option `reservablesDabord` absente).
-export const reservableAvecAffiche = (s) => !!(s?.affiche && aBilletterie(s));
+export const reservableAvecAffiche = (s) => !!(avecAffiche(s) && aBilletterie(s));
 // 09/12/2026 (panel tour 11 : « un tiers des cartes sans affiche, ça fait amateur ») : règle claire, testée
 // (tests/panel11-site.test.mjs) : l'agenda général (accueil, Ce soir, villes) garde l'ordre des heures ; les listes à thème
 // (styles, sélections, « Le même soir », « Même style ») mettent à même jour les cartes avec une vraie affiche d'abord
 // (option `afficheDabord`), puis l'ordre des heures.
-export const avecAffiche = (s) => !!s?.affiche;
+// Panel tour 15 (organisateurs, jeunes : le programme du mois de L'Antre en 1re carte de /soirees-techno/ et en tête de /after/) :
+// une affiche-programme (plusieurs dates sur une image) ne compte pas comme une vraie affiche : jamais devant une soirée qui a la sienne.
+export const avecAffiche = (s) => !!s?.affiche && !s.programme && !estProgramme(s.affiche);
 export const ordreDuJour = (l, { reservablesDabord = false, afficheDabord = false } = {}) => l.map((s, i) => [s, i]).sort((a, b) => (reservablesDabord ? Number(reservableAvecAffiche(b[0])) - Number(reservableAvecAffiche(a[0])) : 0) || (afficheDabord ? Number(avecAffiche(b[0])) - Number(avecAffiche(a[0])) : 0) || (debutTri(a[0]) - debutTri(b[0]) || 0) || Number(aBilletterie(b[0])) - Number(aBilletterie(a[0])) || a[1] - b[1]).map(([s]) => s);
-function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = true, rechercheIci = true, stylesRapides = true, reservablesDabord = false, afficheDabord = false }) {
+// Panel tour 15 (jeunes, autres : 1re carte de /noel/, de Monaco, de /soirees-etudiantes/ = vignette sans affiche, alors qu'une
+// soirée avec sa vraie affiche suit 1 ou 2 jours plus tard) : sur les pages à thème et les pages de ville, quand la 1re journée
+// n'a aucune vraie affiche et que la suivante (2 jours au plus) en a une, les deux journées s'ouvrent ensemble, titrées
+// « Jeudi 17 et vendredi 18 décembre », les soirées avec affiche d'abord (chaque carte garde sa date). Rien n'est retiré.
+const ET_JOURS = { fr: ' et ', en: ' and ', it: ' e ', es: ' y ', zh: '和', ar: ' و' };
+export function joursDOuverture(entrees, { ouvrirSurAffiche = false } = {}) {
+  const e = [...entrees].sort((a, b) => a[0].localeCompare(b[0]));
+  if (!ouvrirSurAffiche || e.length < 2) return e.map(([j, l]) => [j, l, null]);
+  const [[j1, l1], [j2, l2]] = e, ecart = (Date.parse(`${j2}T12:00:00Z`) - Date.parse(`${j1}T12:00:00Z`)) / 864e5;
+  if (l1.some(avecAffiche) || !l2.some(avecAffiche) || ecart > 2) return e.map(([j, l]) => [j, l, null]);
+  return [[j1, ordreDuJour([...l1, ...l2], { afficheDabord: true }), j2], ...e.slice(2).map(([j, l]) => [j, l, null])];
+}
+function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = true, rechercheIci = true, stylesRapides = true, reservablesDabord = false, afficheDabord = false, ouvrirSurAffiche = false }) {
   const parJour = {};
   for (const s of soirees) (parJour[s.jour] ||= []).push(s);
   for (const l of Object.values(parJour)) l.splice(0, l.length, ...espacerMemesAffiches(ordreDuJour(l, { reservablesDabord, afficheDabord })));
-  const jours = Object.entries(parJour).map(([jour, l]) => `<section class="jour" data-jour="${jour}"><h2>${esc(dateLongue(`${jour}T12:00:00Z`, t))}</h2><div class="grille">${l.map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
+  const titreJours = (j, j2) => { const a = dateLongue(`${j}T12:00:00Z`, t); if (!j2) return a; const b = dateLongue(`${j2}T12:00:00Z`, t); return `${a}${ET_JOURS[lang] || ET_JOURS.fr}${/^(fr|it|es)$/.test(lang) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; };
+  const jours = joursDOuverture(Object.entries(parJour), { ouvrirSurAffiche }).map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${espacerMemesAffiches(l).map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
   // Chaque filtre est un menu déroulant (une seule barre sur ordinateur) ; dans la feuille mobile, ils sont tous ouverts.
   const TITRES = { quand: t.quandL, moment: t.momentL, ville: t.ou, style: t.stylesL, prix: t.prixL, acces: t.accesL, tri: t.trierL };
   const groupe = (f, valeurs, libelles) => `<details class="filtre" data-bloc="${f}"><summary><span>${esc(TITRES[f])}</span><b class="choix">${esc(libelles[0])}</b></summary><div class="groupe" data-filtre="${f}">${valeurs.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libelles[i])}</button>`).join('')}</div></details>`;
@@ -2706,7 +2742,7 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
   </div>
 </section>
 ${lieuxSoirAccueil(lieux, { tr, base, lang })}
-${apresCartes(agenda(soirees, { t, base, lang, rechercheIci: false }), placePasCeSoir(soirees, now), 6) /* panel tour 11 : « Ouverts ce soir » après les 6 premières soirées */}
+${avantJours(agenda(soirees, { t, base, lang, rechercheIci: false }), placePasCeSoir(soirees, now)) /* panel tour 15 : « Pas de soirée ce soir » en tête, avant les journées suivantes */}
 ${CODES.length ? `<section class="bloc-large reveal"><h2>${t.bonsPlansH2}</h2><div class="cartes-texte" tabindex="0">${CODES.map((c) => `<article class="carte-texte">${blocPromo(c, t, (x) => trad(lang, x))}</article>`).join('')}</div></section>` : ''}
 ${grilleInsta(posts, { t, base, compte, lang })}
 ${blocFaq(t.faqH, faq)}`;
@@ -2736,7 +2772,7 @@ function pageVille({ lang, t, tr, base, compte, T, chemin, v, soirees, now, maj 
   const corps = `${heroCourt({ partage: t.partager, base, /* Panel tour 14 (jeunes : photo d'hommes sur un quai en tête de Monaco, seule ville avec photo) : plus de photo d'ambiance en tête
   des villes ; leurs propres affiches seulement (aucune si elles manquent), comme les autres villes. */ photo: null, images: affichesTete(soirees, now), k: 8, alt: ville, etiquette: t.villeEtiquette(ville), h1: t.villeH1(esc(ville)), p: introAgenda(esc(t.intro[v.cle]), esc(t.villeN(soirees.length))), live: true })}
 ${ceSoir(t, soirees, base, lang)}
-${agenda(soirees, { t, base, lang, filtresVille: false })}
+${agenda(soirees, { t, base, lang, filtresVille: false, ouvrirSurAffiche: true })}
 ${blocFaq(esc(t.faqH2(ville)), faq)}
 ${blocOrga({ t, tr, base, handle: compte.replace(/^@/, ''), lang })}`;
   return gabarit({ lang, t, titre: t.villeTitre(ville), description: t.villeDesc(ville, soirees.length), chemin, base, corps, compte, maj, agendaIci: true,
@@ -2749,7 +2785,7 @@ function pageStyle({ lang, t, tr, base, compte, T, chemin, cleStyle, soirees, ma
   soirees = soirees.map((x) => ({ ...x, stylePage: cleStyle })); // vignette au mot du style de la page (panel tour 9)
   const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees).length >= 3 ? { photo: null, images: affichesTete(soirees) } : { photo: PHOTO_STYLE[cleStyle] }), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: introAgenda(esc(tr(st.intro)), esc(t.villeN(soirees.length))), live: true })}
 ${ceSoir(t, soirees, base, lang)}
-${agenda(soirees, { t, base, lang, filtreStyle: false, afficheDabord: true })}
+${agenda(soirees, { t, base, lang, filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true })}
 ${blocAbonnement({ tr, base, nom: `agenda-${cleStyle}`, libelle: nom })}
 <section class="qui reveal"><p class="liens-styles">${PAGES_STYLES.filter((k) => k !== cleStyle).map((k) => `<a class="puce" href="${base}${pre(lang)}soirees-${k}/">${esc(nomStyle(k, t, lang))}</a>`).join('')}</p></section>
 ${blocOrga({ t, tr, base, handle: compte.replace(/^@/, ''), lang })}`;
@@ -2873,10 +2909,19 @@ const ageDeSoiree = (s, d, tr) => (ageMinSoiree(s.age_min) ? `${ageMinSoiree(s.a
 function infosPratiques(s, { t, tr = (x) => x, lang = 'fr' } = {}) {
   const d = detailsDuLieu(s), fin = finConnue(s), age = ageDeSoiree(s, d, tr);
   const cases = [[tr('Dress code'), d?.dress_code && tr(d.dress_code)], [t.ageMin, age], [tr('Verres'), d?.prix_verre && tr(d.prix_verre)], [t.finSoiree, fin ? heure(s.fin, t) : '']].filter((x) => x[1]);
-  const inconnus = [!age ? t.ncAge : '', !fin ? t.ncFin : ''].filter(Boolean);
-  const sep = { zh: '、', ar: '، ' }[lang] || ', ', point = lang === 'zh' ? '。' : '.';
-  return `${cases.length ? `<dl>${cases.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}${inconnus.length && t.ncTitre ? `<p class="y-note nc-pratique"><span class="nc-ligne"><b>${esc(t.ncTitre)}</b> : ${esc(inconnus.join(sep))}${point}</span></p>` : ''}`;
+  // Panel tour 15 (jeunes : « Non précisé par l'organisateur : âge minimum. », tournure administrative) : une ligne naturelle par
+  // info manquante, « Âge minimum : non précisé · Heure de fin : non précisée ».
+  const N = NC_PRATIQUE[lang] || NC_PRATIQUE.fr, inconnus = [!age ? N.age : '', !fin ? N.fin : ''].filter(Boolean);
+  return `${cases.length ? `<dl>${cases.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}${inconnus.length ? `<p class="y-note nc-pratique"><span class="nc-ligne">${inconnus.map(esc).join(' · ')}</span></p>` : ''}`;
 }
+export const NC_PRATIQUE = {
+  fr: { age: 'Âge minimum : non précisé', fin: 'Heure de fin : non précisée' },
+  en: { age: 'Minimum age: not given', fin: 'End time: not given' },
+  it: { age: 'Età minima: non indicata', fin: 'Orario di fine: non indicato' },
+  es: { age: 'Edad mínima: no indicada', fin: 'Hora de fin: no indicada' },
+  zh: { age: '最低年龄：未说明', fin: '结束时间：未说明' },
+  ar: { age: 'الحد الأدنى للسن: غير محدد', fin: 'وقت الانتهاء: غير محدد' },
+};
 // Accès fauteuil sans aucun contact connu (ni lieu, ni organisateur) : un e-mail prérempli vers l'adresse de contact de Teufy
 // (panel tour 11, autres : « 24 fiches sans aucun moyen de demander »). Aucune information d'accès n'est inventée.
 export const ACCES_DEMANDE = { fr: 'pose-nous la question par e-mail', en: 'ask us by email', it: 'chiedicelo via e-mail', es: 'pregúntanos por e-mail', zh: '发邮件问我们', ar: 'اسألنا بالبريد الإلكتروني' };
@@ -2937,6 +2982,10 @@ export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null }) => `<p
 // (le site n'a pas de serveur) : le formulaire prérempli prépare le message, l'affiche part en lien ou en pièce jointe dans la
 // conversation Instagram ou l'e-mail, comme le dit le formulaire.
 export const ENVOIE_AFFICHE = { fr: ["Tu as l'affiche ?", 'Envoie-la'], en: ['Got the poster?', 'Send it'], it: ['Hai la locandina?', 'Inviala'], es: ['¿Tienes el cartel?', 'Envíalo'], zh: ['有海报吗？', '发给我们'], ar: ['لديك الملصق؟', 'أرسله'] };
+// Programme du mois du lieu, en petit sous le billet de la fiche (panel tour 15) : vignette 120 px, légende visible, lien vers l'image entière.
+export const programmeMini = (s, { base = '', lang = 'fr' } = {}) => { if (!s?.affiche) return ''; const leg = altProgramme(s.lieu, lang);
+  const v = [480, 400, 800].map((l) => s.affiche.replace(/\.jpg$/, `-${l}.webp`)).find((f) => f !== s.affiche && existsSync(path.join(ROOT, f))) || s.affiche;
+  return `<figure class="programme-mini"><a href="${base}${esc(s.affiche)}" target="_blank" rel="noopener"><img src="${base}${esc(v)}" alt="${esc(leg)}" width="120" height="${s.dims ? Math.round(120 * s.dims[1] / s.dims[0]) : 150}" loading="lazy" decoding="async"></a><figcaption class="legende-programme">${esc(leg)}</figcaption></figure>`; };
 export const lienEnvoieAffiche = (s, { base = '', lang = 'fr' } = {}) => { const [q, a] = ENVOIE_AFFICHE[lang] || ENVOIE_AFFICHE.fr;
   return `<p class="envoie-affiche">${esc(q)} <a href="${lienContactSoiree(s, { base, lang, affiche: true })}">${esc(a)}</a></p>`; };
 const lieuDe = (s, lieux) => (lieux || []).find((l) => l.slug && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
@@ -2967,13 +3016,18 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   const mini = (l, titre) => (l.length ? `<section class="similaires reveal"><h2>${titre}</h2><div class="grille">${espacerMemesAffiches(l).map((x) => carte(x, { t, base, lang, compacte: true })).join('')}</div></section>` : '');
   const offres = s.offres.length ? `<div class="offres"><p class="pied-titre">${esc(t.comparer)}</p>${s.offres.map((o, i) => `<a href="${esc(o.url)}" target="_blank" rel="noopener"><span>${esc(nomPlateforme(o.url))}</span><b>${esc(o.prix == null ? t.prixBillet : prixTexte(o.prix, t))}</b>${i === 0 && o.prix != null && s.offres.slice(1).some((x) => x.prix != null) && s.offres.slice(1).every((x) => x.prix == null || x.prix > o.prix) ? `<i>${esc(t.meilleurPrix)}</i>` : ''}</a>`).join('')}</div>` : '';
   const prog = s.affiche && (s.programme || estProgramme(s.affiche)); // panel tour 14 : affiche-programme du lieu
-  const img = s.affiche ? image(base, s.affiche, { alt: prog ? altProgramme(s.lieu, lang) : t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:${s.dims[0]}px"` : ''}` }) + (prog ? `<p class="legende-programme">${esc(altProgramme(s.lieu, lang))}</p>${lienEnvoieAffiche(s, { base, lang })}` : '')
-    : `${VIGNETTE_TEXTE && !photoVraieDuLieu(s) ? ficheBillet(s, { base, t, lang }) : `<div class="affiche-fiche">${imagePrioritaire(vignette(s, base, t, lang))}</div>`}${lienEnvoieAffiche(s, { base, lang })}`;
+  // Panel tour 15 (organisateurs, P1 : la grille de décembre de L'Antre restait l'image principale de 5 fiches) : une affiche-programme
+  // n'est jamais la grande image de tête. En tête, le billet date / style / lieu (ou la vraie photo du lieu) ; dessous, le programme
+  // en petit, avec sa légende, qui ouvre l'image entière.
+  const sansAff = `${VIGNETTE_TEXTE && !photoVraieDuLieu(s) ? ficheBillet(s, { base, t, lang }) : `<div class="affiche-fiche">${imagePrioritaire(vignette(s, base, t, lang))}</div>`}`;
+  const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:${s.dims[0]}px"` : ''}` })
+    : prog ? `${sansAff}${programmeMini(s, { base, lang })}${lienEnvoieAffiche(s, { base, lang })}`
+      : `${sansAff}${lienEnvoieAffiche(s, { base, lang })}`;
   const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(s.debut)}">
   <nav class="ariane"><a href="${base}${P}">Teufy</a> › ${s.zone === 'occitanie' ? `<a href="${base}${P}occitanie/">Occitanie</a>` : s.zone === 'france' ? `<a href="${base}${P}france/">${esc(t.franceNav)}</a>` : `<a href="${base}${P}#agenda">${esc(t.agenda)}</a>`} › <span>${esc(titreFiche(s).titre)}</span></nav>
   ${enTeteFiche(s, { t, lieu, tr, lang, L: lieuDe(s, lieux), sousBillets: ligneAcces(s, { t, base, lang, L: lieuDe(s, lieux), email: emailContact(T) }) })}
   <div class="fiche-grille">
-    <div class="fiche-affiche${s.affiche && (s.programme || estProgramme(s.affiche)) ? ' programme' : ''}${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' cadre' : ''}${s.affiche && s.dims && s.dims[0] / s.dims[1] > 1.2 ? ' large' : ''}">${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? `<img class="fond-flou" src="${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}" alt="" aria-hidden="true">` : ''}${img}</div>
+    <div class="fiche-affiche${prog ? ' avec-programme' : ''}${s.affiche && !prog && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' cadre' : ''}${s.affiche && !prog && s.dims && s.dims[0] / s.dims[1] > 1.2 ? ' large' : ''}">${s.affiche && !prog && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? `<img class="fond-flou" src="${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}" alt="" aria-hidden="true">` : ''}${img}</div>
     <div class="fiche-infos">
       ${s.accroche ? `<p class="fiche-accroche"${attrFr(lang, s.accroche)}>${esc(s.accroche)}</p>` : ''}
       ${carteOrga(s, { t, tr, base, lang, L: lieuDe(s, lieux), lieu })}
@@ -3521,7 +3575,7 @@ const SELECTIONS = [
 function pageSelection({ lang, t, tr, base, compte, T, chemin, maj, sel, soirees, ailleurs = [] }) {
   const blocAilleurs = ailleurs.length ? `<section class="bloc-large selection-ailleurs"><h2>${esc(t.franceNav || 'Ailleurs en France')} · ${esc(t.villeN(ailleurs.length).replace(/\.$/, ''))}</h2><div class="grille">${ailleurs.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : '';
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: soirees.filter((x) => x.affiche).map((x) => x.affiche), k: 9, alt: tr(sel.etiquette), etiquette: tr(sel.etiquette), h1: tr(sel.h1), p: introAgenda(esc(tr(sel.intro)), esc(t.villeN(soirees.length))) })}
-${soirees.length ? agenda(soirees, { t, base, lang, reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure, stylesRapides: false /* panel tour 6 : sur téléphone, la rangée de styles repoussait la 1re soirée sous l'écran (/nouvel-an/) ; les styles restent dans « Plus de filtres » */ }) : `<section class="bloc-large"><p class="vide">${esc(tr("Aucune soirée annoncée pour l'instant : cette page se remplit automatiquement dès qu'une soirée est publiée."))} <a href="${base}${pre(lang)}">${esc(t.toutes)}</a></p></section>`}${blocAilleurs}`;
+${soirees.length ? agenda(soirees, { t, base, lang, reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure, ouvrirSurAffiche: !sel.unJour, stylesRapides: false /* panel tour 6 : sur téléphone, la rangée de styles repoussait la 1re soirée sous l'écran (/nouvel-an/) ; les styles restent dans « Plus de filtres » */ }) : `<section class="bloc-large"><p class="vide">${esc(tr("Aucune soirée annoncée pour l'instant : cette page se remplit automatiquement dès qu'une soirée est publiée."))} <a href="${base}${pre(lang)}">${esc(t.toutes)}</a></p></section>`}${blocAilleurs}`;
   return gabarit({ lang, t, titre: tr(sel.titre), description: `${tr(sel.intro)} ${t.villeN(soirees.length)}`.slice(0, 300), chemin, base, corps, compte, maj, rubriqueNav: '', agendaIci: soirees.length > 0,
     ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang), fil(lang, [['Teufy', ''], [tr(sel.etiquette), chemin]])] });
 }
@@ -3798,7 +3852,10 @@ function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux,
   const jsemH = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(now - 6 * 3600e3))];
   const affSoir = soir.filter((x) => x.jour === auj && x.affiche).map((x) => x.affiche);
   const logosSoir = L.filter((l) => l.photo && (horairesSoir(l)?.plages || []).some((p) => p.j.includes(jsemH))).map((l) => l.photo);
-  const visuelSoir = affSoir.length >= 3 ? { photo: null, images: affSoir, seules: true } : logosSoir.length >= 3 ? { photo: null, logos: logosSoir } : { photo: 'danse' };
+  // Panel tour 15 (jeunes : /ce-soir/ s'ouvrait sur une rangée de logos ronds de bars) : sans 3 affiches ce soir, les affiches des
+  // prochaines soirées (comme /after/) ; les logos seulement s'il n'y a pas 3 vraies affiches à venir.
+  const affProchaines = affichesTete(soirees.filter((x) => Date.parse(x.debut) + 6 * 3600e3 > now), new Date(now));
+  const visuelSoir = affSoir.length >= 3 ? { photo: null, images: affSoir, seules: true } : affProchaines.length >= 3 ? { photo: null, images: affProchaines, seules: true } : logosSoir.length >= 3 ? { photo: null, logos: logosSoir } : { photo: 'danse' };
   const corps = `${heroCourt({ partage: t.partager, base, ...visuelSoir, alt: tr('Ce soir'), k: 7, etiquette: tr('Ce soir'), h1: tr('Où sortir <em>ce soir</em> ?'), p: esc(tr("Les soirées de ce soir et les boîtes et bars ouverts en ce moment sur la Côte d'Azur et dans le Var.")) })}
 ${hub}
 <section class="bloc-large ce-soir-page" id="soirees-ce-soir" data-rubrique="soirees"><h2>${tr('Les soirées de <em>ce soir</em>')}</h2>
@@ -4140,6 +4197,24 @@ export const PRESSE_KIT = {
   ar: { capOrdi: 'الصفحة الرئيسية (حاسوب)', cree: (d) => `تأسس في ${d}.`, contactPresse: 'التواصل الصحفي', svg: 'الشعار المتجه (SVG)', creme: 'الشعار على خلفية كريمية (SVG)', cremePng: 'الشعار على خلفية كريمية (PNG، 697 × 592)', captures: 'لقطات من الموقع', capAccueil: 'الصفحة الرئيسية (هاتف)', capFiche: 'صفحة سهرة (هاتف)', capAgenda: 'أجندة نهاية الأسبوع (هاتف)', kit: 'الملف الصحفي', logos: 'شعارات للتنزيل', faits: 'باختصار', logo: 'الشعار (PNG بخلفية شفافة، 577 × 472)', icone: 'أيقونة مربعة (PNG، 512 × 512)', banniere: 'صورة المشاركة (JPG، 1200 × 630)',
     f: (p) => ['أجندة سهرات الكوت دازور والفار، مع أوكسيتانيا على الموقع.', 'موقع مجاني بـ 6 لغات: الفرنسية والإنجليزية والإيطالية والإسبانية والصينية والعربية.', ...(p ? [`أكثر من ${p} شريك: نوادٍ وبارات ومنظمون وفنانون.`] : [])] },
 };
+// Panel tour 15 (autres : « pas de zip tout télécharger ») : un zip du kit (logos + captures du site, rien d'autre : aucune donnée
+// personnelle) écrit au build dans site/img/presse/. Zip « stocké » (images déjà compressées) à date fixe : même contenu = même fichier.
+export const ZIP_PRESSE = 'site/img/presse/teufy-kit-presse.zip';
+export const fichiersKitPresse = () => [['site/img/logo.png', 'teufy-logo.png'], ['site/img/presse/teufy-logo.svg', 'teufy-logo.svg'], ['site/img/presse/teufy-logo-creme.svg', 'teufy-logo-creme.svg'], ['site/img/presse/teufy-logo-creme.png', 'teufy-logo-creme.png'], ['site/img/icone-512.png', 'teufy-icone.png'], ['site/img/partage-teufy.jpg', 'teufy-visuel.jpg'], ...['capture-accueil', 'capture-fiche', 'capture-agenda', 'capture-ordinateur'].map((n) => [`site/img/presse/${n}.webp`, `captures/teufy-${n}.webp`])].filter(([f]) => existsSync(path.join(ROOT, f)));
+const TABLE_CRC = Array.from({ length: 256 }, (_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
+const crc32 = (b) => { let c = 0xffffffff; for (const x of b) c = TABLE_CRC[(c ^ x) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+export function zipStocke(entrees) { // entrees : [[nom, Buffer]]
+  const locaux = [], centraux = []; let pos = 0; const DATE = 0x5b89, HEURE = 0x6000; // 9 décembre 2025, 12:00 (date fixe)
+  for (const [nom, data] of entrees) { const n = Buffer.from(nom, 'utf8'), crc = crc32(data);
+    const l = Buffer.alloc(30); l.writeUInt32LE(0x04034b50, 0); l.writeUInt16LE(20, 4); l.writeUInt16LE(0x0800, 6); l.writeUInt16LE(0, 8); l.writeUInt16LE(HEURE, 10); l.writeUInt16LE(DATE, 12); l.writeUInt32LE(crc, 14); l.writeUInt32LE(data.length, 18); l.writeUInt32LE(data.length, 22); l.writeUInt16LE(n.length, 26); l.writeUInt16LE(0, 28);
+    const c = Buffer.alloc(46); c.writeUInt32LE(0x02014b50, 0); c.writeUInt16LE(20, 4); c.writeUInt16LE(20, 6); c.writeUInt16LE(0x0800, 8); c.writeUInt16LE(0, 10); c.writeUInt16LE(HEURE, 12); c.writeUInt16LE(DATE, 14); c.writeUInt32LE(crc, 16); c.writeUInt32LE(data.length, 20); c.writeUInt32LE(data.length, 24); c.writeUInt16LE(n.length, 28); c.writeUInt32LE(pos, 42);
+    locaux.push(l, n, data); centraux.push(c, n); pos += 30 + n.length + data.length; }
+  const tailleC = centraux.reduce((a, b) => a + b.length, 0), fin = Buffer.alloc(22); fin.writeUInt32LE(0x06054b50, 0); fin.writeUInt16LE(entrees.length, 8); fin.writeUInt16LE(entrees.length, 10); fin.writeUInt32LE(tailleC, 12); fin.writeUInt32LE(pos, 16);
+  return Buffer.concat([...locaux, ...centraux, fin]);
+}
+export function ecrireZipPresse() { const l = fichiersKitPresse(); if (!l.length) return false; const z = zipStocke(l.map(([f, nom]) => [nom, readFileSync(path.join(ROOT, f))]));
+  const f = path.join(ROOT, ZIP_PRESSE); let avant = null; try { avant = readFileSync(f); } catch { /* absent */ } if (!avant || !avant.equals(z)) writeFileSync(f, z); return true; }
+const ZIP_LIB = { fr: 'Tout télécharger (ZIP : logos et captures)', en: 'Download everything (ZIP: logos and screenshots)', it: 'Scarica tutto (ZIP: loghi e schermate)', es: 'Descargar todo (ZIP: logos y capturas)', zh: '全部下载（ZIP：标志和截图）', ar: 'تنزيل الكل (ZIP: الشعارات واللقطات)' };
 export function kitPresse({ lang = 'fr', base = '', T = {}, compte = '@teufy_official' } = {}) {
   const K = PRESSE_KIT[lang] || PRESSE_KIT.fr;
   // Panel tour 13 (autres : « pas de logo crème ni SVG, pas de capture ») : logo vectoriel tracé depuis le logo existant (mêmes
@@ -4150,8 +4225,9 @@ export function kitPresse({ lang = 'fr', base = '', T = {}, compte = '@teufy_off
   const captures = [['capture-accueil', K.capAccueil], ['capture-fiche', K.capFiche], ['capture-agenda', K.capAgenda], ['capture-ordinateur', K.capOrdi]].map(([n, nom]) => [`site/img/presse/${n}.webp`, nom, `teufy-${n}.webp`]).filter(([f]) => existsSync(path.join(ROOT, f)));
   const cree = /^\d{4}-\d{2}$/.test(T?.fondation || '') ? K.cree(new Intl.DateTimeFormat(TXT[lang]?.locale || 'fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${T.fondation}-15T12:00:00Z`))) : '';
   return `<section class="kit-presse"><h2>${esc(K.kit)}</h2>
+  ${existsSync(path.join(ROOT, ZIP_PRESSE)) ? `<p class="kit-zip"><a class="bouton" href="${base}${ZIP_PRESSE}" download="teufy-kit-presse.zip">${esc(ZIP_LIB[lang] || ZIP_LIB.fr)}</a></p>` : ''}
   ${fichiers.length ? `<h3>${esc(K.logos)}</h3><ul class="kit-logos">${fichiers.map(([f, nom, dl]) => `<li><a href="${base}${f}" download="${dl}"><img src="${base}${f}" alt="" width="96" height="96" loading="lazy" decoding="async"><span>${esc(nom)}</span></a></li>`).join('')}</ul>` : ''}
-  ${captures.length ? `<h3>${esc(K.captures)}</h3><ul class="kit-captures">${captures.map(([f, nom, dl]) => `<li${/ordinateur/.test(f) ? ' class="kit-large"' : ''}><a href="${base}${f}" download="${dl}"><img src="${base}${f}" alt="${esc(nom)}" ${/ordinateur/.test(f) ? 'width="1440" height="900"' : 'width="390" height="844"'} loading="lazy" decoding="async"><span>${esc(nom)}</span></a></li>`).join('')}</ul>` : ''}
+  ${captures.length ? `<h3>${esc(K.captures)}</h3><ul class="kit-captures">${captures.map(([f, nom, dl]) => `<li${/ordinateur/.test(f) ? ' class="kit-large"' : ''}><figure><a href="${base}${f}" download="${dl}"><img src="${base}${f}" alt="${esc(nom)}" ${/ordinateur/.test(f) ? 'width="1440" height="900"' : 'width="390" height="844"'} loading="lazy" decoding="async"></a><figcaption>${esc(nom)}</figcaption></figure></li>`).join('')}</ul>` : ''}
   <h3>${esc(K.faits)}</h3><ul class="kit-faits">${cree ? `<li>${esc(cree)}</li>` : ''}${K.f(T?.nbPartenaires || '').map((x) => `<li>${esc(x)}</li>`).join('')}<li>${esc(K.contactPresse)} : <a class="lien" href="mailto:${esc(emailContact(T))}?subject=${encodeURIComponent(PRESSE_CONTACT[lang]?.lienPresse || 'Presse')}"><bdi>${esc(emailContact(T))}</bdi></a></li><li>Instagram : <a class="lien" href="https://www.instagram.com/${esc(compte.replace(/^@/, ''))}/" target="_blank" rel="noopener"><bdi dir="ltr">${esc(compte)}</bdi></a></li></ul>
 </section>`;
 }

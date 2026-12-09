@@ -198,6 +198,23 @@ function lieuxOuvertsSource(doc, n = 6, villes = null) {
 }
 const MIN_OUVERTS = 2;
 const assezDeLieux = (l) => (l.length >= MIN_OUVERTS ? l : []);
+// Panel tour 15 (jeunes : « Prochaine soirée : Gare Croisette » répétait la 1re carte juste en dessous) : la ligne n'est gardée que
+// si la soirée annoncée n'est pas déjà la 1re carte visible de la liste.
+const prochaineUtile = (prochaine, premiereUrl) => (prochaine && prochaine.url !== premiereUrl ? prochaine : null);
+// Panel tour 15 (jeunes : /ce-soir/ affichait « Boîtes de nuit · 0 » un mercredi) : le prochain jour où au moins une boîte ouvre,
+// d'après les horaires déjà relevés (j : 1 = lundi … 7 = dimanche) ou une soirée datée du lieu. Écart en jours (1 à 7), sinon null.
+function prochainJourOuverture(lieux, jour, auj = '') {
+  let best = null;
+  for (const { plages = [], soirs = [] } of lieux) {
+    for (let k = 1; k <= 7; k++) { const j = ((jour - 1 + k) % 7) + 1; if (plages.some((p) => (p.j || []).includes(j))) { if (best === null || k < best) best = k; break; } }
+    for (const s of soirs) { const d = String(s?.[0] || ''); if (auj && d > auj) { const k = Math.round((Date.parse(`${d}T12:00:00Z`) - Date.parse(`${auj}T12:00:00Z`)) / 864e5); if (k >= 1 && k <= 7 && (best === null || k < best)) best = k; } }
+  }
+  return best;
+}
+const ROUVRENT = { fr: (j) => `rouvrent ${j}`, en: (j) => `reopen ${j}`, it: (j) => `riaprono ${j}`, es: (j) => `reabren el ${j}`, zh: (j) => `${j}重新营业`, ar: (j) => `تفتح ${j}` };
+// Panel tour 15 (recherche « rap nice », listes à thème : vignettes sans affiche en tête) : pendant une recherche, dans chaque
+// journée, les soirées avec une vraie affiche d'abord, puis l'ordre d'origine (heures) ; sans recherche, l'ordre d'origine.
+const ordreRecherche = (cartes, recherche) => cartes.map((c, i) => [c, i]).sort((a, b) => (recherche ? Number(!!a[0].sans) - Number(!!b[0].sans) : 0) || (a[0].rang ?? a[1]) - (b[0].rang ?? b[1])).map(([c]) => c);
 // Accueil (toutes langues) : d'après l'adresse canonique de la page.
 function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
 // Panel tour 13 (jeunes : « neige et bouton Couper la neige sur toutes les pages, fait site de mairie ») : le décor de saison
@@ -498,6 +515,7 @@ function cibleAppui(cible) {
     j.classList.remove('jour-court'); h.style.gridColumn = ''; j.querySelectorAll('.solo-large').forEach((c) => { c.classList.remove('solo-large'); c.style.gridColumn = ''; });
     if (h.dataset.titre && h.querySelector('.jc-num')) { h.textContent = h.dataset.titre; h.removeAttribute('aria-label'); } // titre d'origine si la journée redevient pleine
     if (j.hidden || g.querySelector('.carte-suggestion')) return; // la rangée est déjà complétée par le panneau « week-end »
+    if (j.dataset.jours) return; // panel tour 15 : deux journées ouvertes ensemble, le titre garde les deux dates
     // Panel tour 12 : mise compacte (si activée) : la date reste en colonne étroite (ordinateur) ou en bandeau, plus de grande tuile.
     if (j.closest('.mise-compacte .liste')) return;
     const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
@@ -696,11 +714,12 @@ function cibleAppui(cible) {
       const vide = document.querySelector('[data-aucune-soiree]');
       const ouverts = [...document.querySelectorAll('#lieux-ce-soir .fiche-lieu')].filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
       const p = document.createElement('div'); p.className = 'pas-ce-soir'; p.setAttribute('role', 'status');
-      p.innerHTML = htmlPasCeSoir(langueCourte(), { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]) }, echap);
-      if (vide) vide.replaceWith(p); else listeSoir.after(p);
       // Panel tour 9 (09/12/2026) : un soir sans soirée, la page commençait par « No party listed tonight ». Les prochaines
       // soirées annoncées (demain, ce week-end) viennent tout de suite en tête de la rubrique, le message honnête ensuite.
       const suite = [...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < debut(c) + DUREE).sort((a, b) => debut(a) - debut(b)).slice(0, 4);
+      // Panel tour 15 : « Prochaine soirée » n'est plus répétée sous la liste des prochaines soirées qui l'affiche déjà.
+      p.innerHTML = htmlPasCeSoir(langueCourte(), { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineUtile(prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]), suite[0]?.querySelector('h3 a')?.getAttribute('href') || '') }, echap);
+      if (vide) vide.replaceWith(p); else listeSoir.after(p);
       if (suite.length) {
         const h = Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: titreSuite(langueCourte(), maintenant, suite[0].dataset.jour) });
         const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste compacte' });
@@ -724,7 +743,9 @@ function cibleAppui(cible) {
     const ordre = Object.keys(nb).sort((a, b) => ((PRIO.indexOf(a) + 1 || 99) - (PRIO.indexOf(b) + 1 || 99)) || (ouv[b] || 0) - (ouv[a] || 0) || nb[b] - nb[a]);
     const pos = (x) => { const k = ordre.indexOf(x.dataset.villeNom || ''); return k < 0 ? 999 : k; };
     const tardG = g.classList.contains('lieux-tard');
-    items.sort((a, b) => pos(a) - pos(b) || (tardG ? fermeTard(b) - fermeTard(a) : 0) || (RANG[a.dataset.statut] ?? 2) - (RANG[b.dataset.statut] ?? 2));
+    // Panel tour 15 (curieux : à 5 h, « Fermé » passait avant les adresses ouvertes) : dans chaque ville, les ouverts d'abord,
+    // puis, à statut égal, ceux qui ferment le plus tard.
+    items.sort((a, b) => pos(a) - pos(b) || (RANG[a.dataset.statut] ?? 2) - (RANG[b.dataset.statut] ?? 2) || (tardG ? fermeTard(b) - fermeTard(a) : 0));
     let cur = null;
     for (const x of items) {
       const v = x.dataset.villeNom || '';
@@ -822,10 +843,20 @@ function cibleAppui(cible) {
       return [...document.querySelectorAll(`section#${r} .fiche-lieu`)].map((l) => l.dataset.ville || '');
     };
     const RUBS = [...jc.querySelectorAll('.jc-rubriques [data-rubrique]')].map((b) => b.dataset.rubrique).filter(Boolean);
+    const reouvertureClubs = (v) => { const gl = document.getElementById('lieux-ce-soir'); if (!gl) return '';
+      const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
+      const clubs = [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs') }));
+      const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
+      const k = prochainJourOuverture(clubs, jsem, auj); if (!k) return '';
+      const L = langueCourte(), nom = new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
+      return (ROUVRENT[L] || ROUVRENT.fr)(k === 1 ? (({ fr: 'demain', en: 'tomorrow', it: 'domani', es: 'mañana', zh: '明天', ar: 'غدًا' })[L] || nom) : nom); };
     const compte = (r, v) => (r ? elementsDe(r) : RUBS.flatMap(elementsDe)).filter((x) => !v || x === v).length;
     function majComptesJc(r, v) {
       const gl = document.getElementById('lieux-ce-soir'); if (gl && window.__majCompte) window.__majCompte(gl);
-      jc.querySelectorAll('.jc-rubriques [data-rubrique]').forEach((b) => { const k = b.dataset.rubrique; if (!k) return; const n = compte(k, v); const e = b.querySelector('.jc-n'); if (e) e.textContent = n; b.classList.toggle('zero', !n); });
+      jc.querySelectorAll('.jc-rubriques [data-rubrique]').forEach((b) => { const k = b.dataset.rubrique; if (!k) return; const n = compte(k, v); const e = b.querySelector('.jc-n');
+        // Panel tour 15 : « Boîtes de nuit · 0 » dit quand elles rouvrent (horaires relevés), sinon la rubrique se cache.
+        const rouvre = !n && k === 'clubs' ? reouvertureClubs(v) : '';
+        if (e) { e.textContent = rouvre || n; e.classList.toggle('jc-rouvre', !!rouvre); } b.classList.toggle('zero', !n); b.hidden = !n && !rouvre && !b.classList.contains('actif'); });
       jc.querySelectorAll('.jc-villes [data-jc-ville]').forEach((b) => { const k = b.dataset.jcVille; if (!k) return; const n = compte(r, k); const e = b.querySelector('small'); if (e) e.textContent = n; b.classList.toggle('zero', !n); });
       const vis = [...document.querySelectorAll('.ce-soir-liste .carte')].filter((c) => !c.hidden && !c.classList.contains('hors-ville')).length;
       const nomV = v && jc.querySelector(`.jc-villes [data-jc-ville="${v}"]`)?.firstChild?.textContent.trim();
@@ -1061,7 +1092,8 @@ function cibleAppui(cible) {
       // à partir de 2 lieux ouverts avec un visuel (MIN_OUVERTS) ; sinon une ligne courte avec le lien vers tous les lieux.
       const ouv = assezDeLieux(lieuxOuvertsSource(document));
       if (ouv.length) p.classList.add('pcs-avec-lieux');
-      p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineSoiree(cartes), lieux: ouv }, echap);
+      const premiere = cartes.find((c) => !finies.has(c) && !c.hidden)?.querySelector('h3 a')?.getAttribute('href') || '';
+      p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineUtile(prochaineSoiree(cartes), premiere), lieux: ouv }, echap);
       // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
       if (ouv.length) p.villes = (villes) => { const o = assezDeLieux(lieuxOuvertsSource(document, 6, villes)); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
       { const place = document.getElementById('pcs-place'); if (place) place.replaceWith(p); else l.before(p); } // place réservée avant l'affichage (CLS)
@@ -1303,6 +1335,10 @@ function cibleAppui(cible) {
   function trier() {
     const liste = document.querySelector('.liste'); if (!liste) return;
     if (etat.tri === 'date') {
+      liste.querySelectorAll('.jour .grille').forEach((g) => { const cs = [...g.children].filter((c) => c.classList.contains('carte')); if (cs.length < 2) return;
+        cs.forEach((c, i) => { if (c.dataset.rang === undefined) c.dataset.rang = i; });
+        const ordre = ordreRecherche(cs.map((c) => ({ c, sans: !!c.querySelector('.affiche.sans'), rang: +c.dataset.rang })), !!etat.q).map((x) => x.c);
+        if (ordre.some((c, i) => c !== cs[i])) { let ref = cs[0].previousElementSibling; for (const c of ordre) { if (ref) ref.after(c); else g.prepend(c); ref = c; } } });
       if (!grilleTri) return;
       for (const [c, marque] of places) marque.replaceWith(c);
       places.clear(); grilleTri.remove(); grilleTri = null;

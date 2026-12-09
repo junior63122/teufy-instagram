@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pourTests as P, artistesConnus, artistesDuTitre, rangVille, parVille, ACCESSIBILITE } from '../src/site.mjs';
+import { pourTests as P, artistesConnus, artistesDuTitre, rangVille, parVille, ACCESSIBILITE, NC_PRATIQUE } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const t = TXT.fr, tr = (x) => x;
@@ -32,7 +32,7 @@ test('fiche : âge minimum inconnu dit honnêtement, dans les 6 langues (ligne r
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
     assert.match(m, /<p class="y-note infos-nc acces-court">/, l); // panel tour 13 : ligne courte
-    assert.ok(m.includes(TXT[l].ncAge.replace(/'/g, '&#39;')), l);
+    assert.ok(m.replace(/\u00a0/g, ' ').includes(NC_PRATIQUE[l].age), l); // panel tour 15 : « Âge minimum : non précisé »
     assert.doesNotMatch(m, new RegExp(`<dt>${TXT[l].ageMin}</dt>`), l);
   }
   assert.equal(TXT.fr.ageNC, "non précisé par l'organisateur");

@@ -80,7 +80,8 @@ test('panel13 4 : affiche de programme : jamais en tête de page, jamais deux fo
     assert.deepEqual(ordre, ['p1', 'a', 'p2']);
     assert.deepEqual(espacerMemesAffiches([p1, p2]).map((x) => x.id), ['p1', 'p2'], 'rien à intercaler : l\'ordre ne change pas');
     // Petite vignette dans les cartes (pas dans les listes compactes, déjà petites).
-    assert.match(P.carte(p1, { t, base: '', lang: 'fr' }), /class="affiche[^"]* programme"/);
+    // Panel tour 15 : plus du tout d'affiche de programme dans les cartes (carte texte à la place).
+    assert.doesNotMatch(P.carte(p1, { t, base: '', lang: 'fr' }), /0214d976558b|class="affiche[^"]* programme"/);
     assert.doesNotMatch(P.carte(p1, { t, base: '', lang: 'fr', compacte: true }), / programme"/);
     assert.match(css, /\.carte \.affiche\.programme \.principale\{[^}]*max-height:220px!important/);
   } finally { marquerProgrammes([]); }

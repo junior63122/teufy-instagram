@@ -7,7 +7,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { pourTests as P, styleAffiche, teinteCarteTexte, PAS_ANNONCEE, SCRIPT_LANGUE, peutRecevoirAffiche, gardeAffichePartagee } from '../src/site.mjs';
+import { pourTests as P, styleAffiche, teinteCarteTexte, PAS_ANNONCEE, SCRIPT_LANGUE, peutRecevoirAffiche, gardeAffichePartagee, NC_PRATIQUE } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
@@ -106,7 +106,7 @@ test('panel5 : accès fauteuil dit honnêtement (pas encore relevé, appeler le 
     assert.ok(TXT[l].accesNC && TXT[l].finSoiree && TXT[l].finNC, l);
     const m = main(fiche(S, l));
     assert.match(m, new RegExp(`<span class="acces-etat" id="acces-etat">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：][\\s\\u00a0]?${TXT[l].accesNC}</span>`), l); // panel tour 14 : état visible et lu
-    assert.ok(m.includes(esc(TXT[l].ncFin)), l);
+    assert.ok(m.replace(/\u00a0/g, ' ').includes(esc(NC_PRATIQUE[l].fin)), l); // panel tour 15 : « Heure de fin : non précisée »
   }
 });
 

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   pourTests as P, ordreDuJour, trv, traductionValable, mutualiserSvg, apresCartes, titrePage, titreRetiree, nomVignette,
-  ligneAcces, ACCES_DEMANDE, PRESSE_KIT, kitPresse,
+  ligneAcces, ACCES_DEMANDE, PRESSE_KIT, kitPresse, avantJours,
 } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
@@ -81,7 +81,7 @@ test('panel11 4a : à même jour, affiches d\'abord dans les listes à thème et
   assert.deepEqual(ids(sel('soirees-gratuites')).slice(0, 2), ['milieu-affiche', 'tard-affiche']);
   assert.equal(P.SELECTIONS.find((x) => x.slug === 'ce-week-end').parHeure, true);
   // Agenda général (accueil, villes) : ordre des heures.
-  assert.match(site, /\$\{agenda\(soirees, \{ t, base, lang, filtresVille: false \}\)\}/);
+  assert.match(site, /\$\{agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)\}/); // panel tour 15 : jour d'ouverture sans affiche fusionné avec le suivant
   // « Le même soir » : affiches d'abord.
   const moi = S({ id: 'moi', debut: '2026-12-31T22:00:00Z' });
   const m = fiche(moi, { soirees: [moi, ...l] });
@@ -96,7 +96,7 @@ test('panel11 4b : « non précisé » dans les infos pratiques, accès fauteuil
   assert.ok(!tete.includes(TXT.fr.ncTitre.replace(/'/g, '&#39;')), 'plus de « Non précisé » au premier écran');
   const iNc = m.indexOf('class="y-note nc-pratique"');
   assert.ok(iNc > m.indexOf('</header>'), 'mention « non précisé » plus bas, dans les infos pratiques');
-  assert.match(m, /nc-pratique"><span class="nc-ligne"><b>Non précisé par l&#39;organisateur<\/b>[\s\u00a0]: âge minimum, heure de fin\.<\/span>/);
+  assert.match(m, /nc-pratique"><span class="nc-ligne">Âge minimum[\s\u00a0]: non précisé · Heure de fin[\s\u00a0]: non précisée<\/span>/); // panel tour 15 : formulation naturelle
   for (const l of LANGUES) assert.ok(fiche(S(), { lang: l }).includes('class="y-note nc-pratique"'), l);
   assert.match(css, /\.y-note\.nc-pratique\{font-size:0\.9375rem/);
   // Gratuit sur une billetterie : panel tour 12, « Réserver (gratuit) » à la place de « Billets », sur la fiche et sur la carte.
@@ -121,7 +121,9 @@ test('panel11 5 : accueil 375 px : « Plus de filtres » dans le flux ; « Ouver
   // Peu de soirées : le bloc va après elles.
   const r3 = apresCartes(html.replace(/<article[^]*<\/article>/, '<article class="carte" data-id="seule"></article>'), '<div id="pcs-place"></div>', 6);
   assert.ok(r3.indexOf('id="pcs-place"') > r3.indexOf('data-id="seule"'));
-  assert.match(site, /\$\{apresCartes\(agenda\(soirees, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\), 6\)/);
+  // Panel tour 15 : le bloc « Pas de soirée ce soir » va en haut, avant les jours suivants.
+  assert.match(site, /\$\{avantJours\(agenda\(soirees, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\)\)/);
+  assert.ok(avantJours(html, '<div id="pcs-place"></div>').indexOf('id="pcs-place"') < avantJours(html, '<div id="pcs-place"></div>').indexOf('<section class="jour"'));
   assert.match(css, /\.grille>\.pcs-place,\.grille>\.pas-ce-soir\{grid-column:1\/-1\}/);
   // Icônes répétées : un seul symbole + <use>, rendu identique, page plus légère.
   const ico = '<svg class="ico-info" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
