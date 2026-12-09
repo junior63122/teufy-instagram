@@ -92,7 +92,7 @@ test('proposition de langue : navigateur en/it/es/zh/ar sur une page française,
   assert.equal(F.langueProposee('fr', ['fr-FR', 'en']), null);
   assert.equal(F.langueProposee('fr', ['en-GB', 'fr']), 'en');
   assert.equal(F.langueProposee('en', ['en-US']), null, 'déjà dans sa langue');
-  assert.equal(F.langueProposee('fr', ['de-DE']), null);
+  assert.equal(F.langueProposee('fr', ['de-DE']), 'en'); // panel tour 10 : langue absente du site : anglais proposé
   for (const l of ['en', 'it', 'es', 'zh', 'ar']) assert.equal(F.TEXTES_LANGUE[l].length, 3);
   assert.match(app, /localStorage\.getItem\('teufy-langue-refus'\)/);
   assert.match(app, /link\[rel="alternate"\]\[hreflang="\$\{l\}"\]/);

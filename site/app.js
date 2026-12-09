@@ -148,6 +148,16 @@ const TEXTES_PAS_CE_SOIR = {
   ar: { titre: 'لا توجد حفلة معلنة الليلة.', ouverts: (n) => `${n} من النوادي والحانات مفتوحة أو تفتح الليلة.`, lien: 'شاهد النوادي والحانات المفتوحة الليلة', prochaine: 'الحفلة القادمة:', ouvertsTitre: 'مفتوحة الليلة', tous: 'كل الأماكن المفتوحة الليلة' },
 };
 const PROCHAINES_SOIREES = { fr: 'Pas de soirée ce soir : les prochaines', en: 'No party tonight: the next ones', it: 'Nessuna serata stasera: le prossime', es: 'Ninguna fiesta esta noche: las próximas', zh: '今晚没有派对：接下来的派对', ar: 'لا حفلة الليلة: الحفلات القادمة' };
+// 09/12/2026 (panel tour 10 : à 2 h 19 le mercredi, la soirée du mercredi soir était annoncée sous « No party tonight: the
+// next ones » avec la date du jour) : entre minuit et 6 h, la nuit en cours compte comme « ce soir » ; une soirée du jour
+// même (au calendrier) est donc « plus tard aujourd'hui », pas « la prochaine après ce soir ».
+const PLUS_TARD_AUJ = { fr: "Plus tard aujourd'hui : les prochaines soirées", en: 'Later today: the next parties', it: 'Più tardi oggi: le prossime serate', es: 'Más tarde hoy: las próximas fiestas', zh: '今天稍晚：接下来的派对', ar: 'لاحقًا اليوم: الحفلات القادمة' };
+function titreSuite(L, maintenant, premierJour) {
+  const jour = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+  const nuit = jour(new Date(maintenant - 6 * 3600e3)) !== jour(new Date(maintenant)); // entre minuit et 6 h (heure de Paris)
+  const T = nuit && premierJour === jour(new Date(maintenant)) ? PLUS_TARD_AUJ : PROCHAINES_SOIREES;
+  return T[L] || T.fr;
+}
 // Panel tour 3 (08/12/2026) : un soir sans soirée, le titre de l'accueil promettait encore « ce soir » (« Where to party
 // tonight »). Il dit « cette semaine » s'il y a une soirée dans les 7 jours, sinon une question sans moment.
 const H1_SANS_SOIR = {
@@ -184,10 +194,13 @@ function lieuxOuvertsSource(doc, n = 6, villes = null) {
 function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
 // Proposition de langue : navigateur en en/it/es/zh/ar (et pas en français) sur une page française qui existe dans cette langue.
 const TEXTES_LANGUE = { en: ['This page exists in English', 'View', 'Close'], it: ['Questa pagina esiste in italiano', 'Apri', 'Chiudi'], es: ['Esta página existe en español', 'Ver', 'Cerrar'], zh: ['本页面有中文版', '查看', '关闭'], ar: ['هذه الصفحة متوفرة بالعربية', 'عرض', 'إغلاق'] };
+// 09/12/2026 (panel tour 10 : rien pour un navigateur en allemand, néerlandais, russe ou portugais, l'Erasmus allemand restait
+// sur le français) : navigateur ni en français ni dans une langue du site : on propose l'anglais.
 function langueProposee(langPage, langues) {
   if (!String(langPage || '').startsWith('fr')) return null;
-  for (const l of langues || []) { const c = String(l).toLowerCase().slice(0, 2); if (c === 'fr') return null; if (TEXTES_LANGUE[c]) return c; }
-  return null;
+  const l = (langues || []).filter(Boolean);
+  for (const x of l) { const c = String(x).toLowerCase().slice(0, 2); if (c === 'fr') return null; if (TEXTES_LANGUE[c]) return c; }
+  return l.length ? 'en' : null;
 }
 // Pastilles « nouveautés » : comptées depuis la visite précédente ; rien à la toute première visite (08/12/2026).
 function depuisVisite(stockLocal, stockSession, maintenant) {
@@ -644,7 +657,7 @@ function cibleAppui(cible) {
       // soirées annoncées (demain, ce week-end) viennent tout de suite en tête de la rubrique, le message honnête ensuite.
       const suite = [...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < debut(c) + DUREE).sort((a, b) => debut(a) - debut(b)).slice(0, 4);
       if (suite.length) {
-        const h = Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr });
+        const h = Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: titreSuite(langueCourte(), maintenant, suite[0].dataset.jour) });
         const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste compacte' });
         for (const c of suite) { const k = c.cloneNode(true); k.hidden = false; g.append(k); }
         listeSoir.before(h, g); p.classList.add('apres-suite');
