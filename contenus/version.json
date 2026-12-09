@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.25",
+   "date": "2026-12-10",
+   "titre": "Dates et Noël compris",
+   "public": [
+    "La recherche comprend les dates écrites (« 19 décembre », « 26/12 »), le week-end et toutes les façons de chercher Noël.",
+    "Les pages se lisent mieux avec un texte agrandi et en contraste élevé."
+   ],
+   "notes": "Panel tour 31 (simulé). Recherche : dates écrites (fr, en, zh, ar), âge ≠ date, ce we / on sort où, bars ouverts, Noël unifié, correspondance en début de mot, dnb, lieu gardé après Entrée, pages pros (pub, promoter), questions pratiques (taxi, parking, remboursement, carte), focus et role=status après Entrée, message facultatif pré-rempli ; app.js plus léger (test de poids). Données : affiche DÏDJØK (ø), pas d'appel à envoyer l'affiche sur une fiche partenaire, /noel/ avec X-Mas et Santa, Toulon jamais Toulouse, villes écrites en zh/ar, actus coupées au mot avec renvois, remplissage retiré, booking fee du Jimmy'z retiré, vitrine sans double, /en/partners/ renvoyé. Pages : texte 200 % sans débordement, bilan Premium après les offres (aucun exemple : décision du directeur), vitrine lisible, prix inconnu en gris, menu Agenda sur les fiches, un seul Voir sur Instagram, contraste forcé."
+  },
+  {
    "numero": "2.07.24",
    "date": "2026-12-09",
    "titre": "Réponses plus justes",
