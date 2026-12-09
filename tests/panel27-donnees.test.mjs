@@ -39,7 +39,7 @@ test('panel27 2 : une phrase qui contredit le prix ou l\'heure de la tête de fi
 test('panel27 3 : sans organisateur, la fiche dit « Au programme de <lieu> » même hors de la base des lieux', () => {
   const s = { nom: "Rim'K", lieu: 'El Mediator', ville: 'Perpignan', jour: '2026-12-18' };
   const html = lienOrganisateur({ t: TXT.fr, s, L: null });
-  assert.match(html, /Au programme de El Mediator/);
+  assert.match(html, /Au programme d&#39;El Mediator/); // panel tour 28 : élision devant voyelle
   assert.doesNotMatch(html, /non précisé/);
   assert.equal(lieuProgramme({ lieu: 'Nice', ville: 'Nice' }), '');
   assert.equal(lieuProgramme({ lieu: '12 rue de France', ville: 'Nice' }), '');
@@ -57,7 +57,7 @@ test('panel27 3 : un organisateur s\'écrit d\'une seule façon ; plus de « por
 test('panel27 5 : casse propre des titres sans changer les mots', () => {
   assert.equal(casseTitre("NEW Year's EVE La compil' Hits 90s 2000s"), "New Year's Eve La compil' Hits 90s 2000s");
   assert.equal(casseTitre('Nye See You In 2027 : Ambre Ballester B2B Ugo Puccinelli'), 'NYE See You In 2027 : Ambre Ballester B2B Ugo Puccinelli');
-  assert.equal(casseTitre("Cerrone X Jimmy'Z MC - New Year's Eve"), "Cerrone X Jimmy'z MC - New Year's Eve");
+  assert.equal(casseTitre("Cerrone X Jimmy'Z MC - New Year's Eve"), "Cerrone × Jimmy'z MC - New Year's Eve"); // panel tour 28 : « X » seul entre deux noms → « × »
   assert.equal(casseTitre('Kompa Raboday'), 'Kompa Raboday');
   assert.equal(casseTitre('RFM Party 80'), 'RFM Party 80');
 });

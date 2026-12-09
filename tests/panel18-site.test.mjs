@@ -69,7 +69,8 @@ test('panel18 3 : /after/ : cartes compactes, les soirées avec affiche d\'abord
     assert.ok(liste.length > 100, 'grille compacte');
     // Panel tour 22 (consigne du fil principal) : jamais un billet texte en 1re carte de /after/ quand une soirée a son visuel ; ordreAfter
     // garde l'ordre des dates (ci-dessus), seule la 1re carte avec visuel passe en tête (tests/panel22-donnees).
-    assert.ok(liste.indexOf('okilebo-2026-12-19') < liste.indexOf('didjok-2026-12-13'), '1re carte avec visuel');
+    // Panel tour 28 (jeunes) : l'ordre des dates l'emporte ; le visuel d'abord seulement à date égale (ordreAfter).
+    assert.ok(liste.indexOf('didjok-2026-12-13') < liste.indexOf('okilebo-2026-12-19'), 'ordre des dates');
   } finally { P.vignetteTexte(false); }
 });
 

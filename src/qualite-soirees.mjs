@@ -119,6 +119,9 @@ export function fusionnerMemeNuit(events) {
     // Panel tour 17 : le prix laissé vide par l'équipe n'est jamais complété par la recherche web (« 100 € » sans source pour le Twiga).
     // Panel tour 18 : règle généralisée (toute source, pas seulement la recherche web ; heure de fin jamais sans heure de début).
     for (const [k, v] of Object.entries(e)) if (v && !double[k] && !champSansSource(k, double, e)) double[k] = v;
+    // Panel tour 28 (/after/ : Okilebo en billet texte alors que l'annonce fusionnée avait sa propre affiche) : l'image de l'annonce
+    // fusionnée est gardée en secours ; le site l'essaie (mêmes contrôles) si l'image gardée est refusée. Jamais une image inventée.
+    for (const im of [e.image, ...(e.images_autres || [])]) if (/^https?:\/\//.test(im || '') && im !== double.image && !(double.images_autres || []).includes(im)) (double.images_autres ||= []).push(im);
     (double.doublons ||= []).push(e.url || e.name);
   }
   return gardes;

@@ -76,7 +76,7 @@ test('panel26 5 : organisateurs lisibles, nom complet du lieu, jamais présenté
   assert.equal(organisateurLieuComplet('Wado', 'Honey Club', 'Nice'), 'Wado', 'un autre organisateur reste tel quel');
   // Organisateur inconnu mais lieu connu : « Au programme de <lieu> », rien d'inventé (Le Dix-Huit).
   const h = lienOrganisateur({ t, s: { nom: 'X', lieu: 'Le Dix-Huit', ville: 'Nice', organisateur: '', instagram: '' }, L: { nom: 'Le Dix-Huit' } });
-  assert.match(h, /Au programme de Le Dix-Huit/);
+  assert.match(h, /Au programme du Dix-Huit/); // panel tour 28 : « de + Le » → « du »
   // Un organisateur crédité (ou son compte) ne devient jamais une page DJ.
   assert.match(site, /estOrgaDe/);
   assert.ok(nomCompteSuivi('latinaddict') === '' || !/^@/.test(nomCompteSuivi('latinaddict')));
