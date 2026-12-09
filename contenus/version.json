@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.18",
+   "date": "2026-12-09",
+   "titre": "Infos plus justes",
+   "public": [
+    "Les prix, les heures, les villes et les liens de billetterie sont mieux vérifiés : sans preuve, on n'affiche rien plutôt qu'une information fausse.",
+    "La recherche comprend mieux les fautes de frappe, les soirées à minuit s'affichent bien dans toutes les langues et les pages des villes sans boîte disent clairement où sortir à côté."
+   ],
+   "notes": "Contrôle terrain du 09/12 (6 testeurs simulés, défauts reproduits deux fois). Bouton Voir plus réaffiché, minuit 00:00 dans l'index. Recherche : Damerau, styles mal tapés, même liste loupe/page, rap samedi Toulon, este/finde, L'Antre sans restaurants, Ce soir avec l'after avant 6 h, pluriels Intl. Fiches : Gratuit seulement avec preuve, billetteries connues seulement, Billets/Infos (fiche et .ics), soirée terminée, rebours minuit, prix sans source retiré, heure douteuse masquée, story ajustée, favoris retirés, Okilebo, même soir par distance, artistes fusionnés. Lieux : avantages sans alcool (Barathym masqué), fiche pratique sans source Teufy ni prix hors euros, 305 Vice ouvre à minuit, statut dans la loupe, hors saison, villes sans boîte, Beau Rivage, formulaire reportValidity, libellé unique. Vérité : lieu publié seulement avec preuve (lieux-verite.mjs, ~30 lieux sans source retirés), ville par code postal/position, affirmations de tournée non sourcées retirées, soirees-verifiees.json (Dakeez, Piche), texte neutre des fiches retirées, saisons, liens morts vérifiés chaque matin. Navigation/visuel : liste partagée, sélections sur le nom d'origine (Noël 5 soirées dans 6 langues), 404 traduite, ?q= gardé au changement de langue, aria traduits, soulignement, arc, 中文, placeholder court, bouton neige."
+  },
+  {
    "numero": "2.07.17",
    "date": "2026-12-09",
    "titre": "Pages plus légères",
