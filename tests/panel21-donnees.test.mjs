@@ -92,7 +92,7 @@ test('4. « rap » seulement si le titre ou le texte de la soirée l’écrit (F
 });
 
 test('5. pages « sur la Côte d’Azur » : plus de bloc « Ailleurs en France » (Nantes, Rennes, IPN Aix)', () => {
-  assert.match(site, /for \(const sel of SELECTIONS\) ajoute\(`\$\{sel\.slug\}\/`, \(c\) => pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: \[\]/);
+  assert.match(site, /for \(const sel of SELECTIONS\) ajoute\(`\$\{sel\.slug\}\/`, \(c\) => pageSelection\(\{ \.\.\.c, sel, soirees: soireesSelection\(sel, soirees, sl, now\), ailleurs: \[\]/);
 });
 
 test('6. /restaurants/ et /manger-tard/ : photo validée du compte vérifié de l’adresse, jamais une autre', () => {
