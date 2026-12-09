@@ -5335,6 +5335,31 @@
         "osullivans_mandelieu"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Techno hard",
+      "start": "2026-12-26T20:00:00.000Z",
+      "venue": "L'Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Techno",
+        "Hard"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée techno hard le 26/12 à L'Antre, stands sur place.",
+      "instagram": [
+        "nightcore_musicoff"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-09T13:16:54.145Z",
