@@ -89,7 +89,8 @@ jobs:
         env:
           TEUFY_IA_MANUEL: '1'
           SITE_MINUTES: '8'
-        run: timeout 18m node src/run.mjs site --force || echo "::warning::Pages non reconstruites : tests sur les pages déjà en ligne"
+        run: |
+          timeout 18m node src/run.mjs site --force || echo "::warning::Pages non reconstruites, tests sur les pages déjà en ligne"
       - name: Servir le site comme GitHub Pages
         run: |
           node outils/serveur-local.cjs &
