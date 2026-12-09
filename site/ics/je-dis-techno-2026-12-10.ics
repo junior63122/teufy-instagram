@@ -4,10 +4,10 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:je-dis-techno-2026-12-10@teufy
-DTSTAMP:20261209T192757Z
+DTSTAMP:20261209T195615Z
 DTSTART:20261210T200000Z
 DTEND:20261211T010000Z
-SUMMARY:Je-Dis-Techno
+SUMMARY:Je Dis Techno
 LOCATION:L'Antre\, 22 bis rue Benoît Bunico\, Nice
 DESCRIPTION:Hard techno et rave avec Je‑Dis‑Techno\, le before dès 21
   h.\nInfos : https://www.instagram.com/p/Dgpp4ZqCKPk/\nVia Teufy @teufy_
@@ -16,12 +16,12 @@ URL:https://www.instagram.com/p/Dgpp4ZqCKPk/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Je-Dis-Techno
+DESCRIPTION:Demain : Je Dis Techno
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Je-Dis-Techno
+DESCRIPTION:Dans 2 h : Je Dis Techno
 END:VALARM
 END:VEVENT
 END:VCALENDAR
