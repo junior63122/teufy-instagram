@@ -1,8 +1,5 @@
 /* Site Teufy : DA « Flash nuit » (mêmes couleurs, polices et photos que le compte Instagram). */
-/* 09/12/2026 (panel tour 11 : CLS 0,2 à 0,3 sur les fiches en 4G lente, cache vide) : polices de secours ajustées à la largeur
-   des polices du site (mesuré dans Chromium : Inter Tight = 95 % d'Arial, 84 % de DejaVu Sans ; Bricolage 80 % gras = 72 % d'Arial
-   gras, 60 % de DejaVu Sans gras). Le texte occupe la même place avant et après l'arrivée de la police : les lignes ne
-   se recoupent plus et rien ne saute. Latin seulement (l'arabe et le chinois gardent leurs polices). */
+/* 09/12/2026 (panel tour 11 : CLS 0,2 à 0,3 sur les fiches en 4G lente, cache vide) : polices de secours ajustées à la largeur des polices du site (mesu… (détail : historique git) */
 @font-face{font-family:'TexteSecours';src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans');font-weight:100 500;size-adjust:95%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
 @font-face{font-family:'TexteSecoursD';src:local('DejaVu Sans'),local('DejaVuSans');font-weight:100 500;size-adjust:84%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
 @font-face{font-family:'TexteSecours';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold');font-weight:600 900;size-adjust:95%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
@@ -1051,16 +1048,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-pratique .lieu-infos{margin:0 8px 8px;border:0;background:transparent;padding:4px 6px}
 .lieu-pratique .lieu-maj{margin:0 14px 10px}
 .lieu-soirees a{overflow:hidden;text-overflow:ellipsis}
-/* === Fluidité (08/12/2026, directeur : « quand on appuie quelque part, qu'il y ait un suivi », « des changements de page
-   plus fluides, qu'on ressente bien la continuité ») ===
-   1. Changement de page : la page glisse légèrement (vers la gauche en avançant, vers la droite au retour, à l'inverse en
-      arabe) en fondu ; l'en-tête, le menu et la barre du bas restent en place ; l'affiche de la soirée touchée vole de sa
-      carte jusqu'à sa fiche (et revient au retour). Un seul élément porte le nom « affiche-soiree » à la fois (app.js le
-      pose au moment du départ), sinon le navigateur abandonne la transition.
-   2. Toucher : chaque bouton, pastille et carte s'enfonce tout de suite sous le doigt (app.js ajoute .appui dès le
-      contact, :active sert de repli) et revient en douceur (animation lancée par app.js au relâchement).
-   3. Chargement : fine barre corail en haut pendant qu'une page charge, terminée à l'arrivée (html.arrive).
-   Mouvements réduits : aucune transition de page, aucun enfoncement (léger changement d'opacité seulement). */
+/* === Fluidité (08/12/2026, directeur : « quand on appuie quelque part, qu'il y ait un suivi », « des changements de page plus fluides, qu'on ressente b… (détail : historique git) */
 @view-transition{navigation:auto}
 :root{--vt-dx:22px}
 html[dir=rtl],html.vt-retour{--vt-dx:-22px}
@@ -1679,8 +1667,8 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .artiste-carte b{font-size:1.125rem;overflow-wrap:anywhere}
 .artiste-carte small{opacity:.75;font-size:0.8125rem}
 /* Bouton retour bien visible (12/11/2026 : « pas de flèche pour revenir à la liste des DJ ») */
-.retour{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;margin-bottom:14px;border-radius:999px;background:#0b0b0fb3;border:1px solid #ffffff2e;color:var(--creme);font-weight:700;font-size:0.875rem;text-decoration:none;backdrop-filter:blur(6px)}
-.retour:hover{border-color:var(--corail)}
+a.retour{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;margin-bottom:14px;border-radius:999px;background:#0b0b0fb3;border:1px solid #ffffff2e;color:var(--creme);font-weight:700;font-size:0.875rem;text-decoration:none;backdrop-filter:blur(6px)}
+a.retour:hover{border-color:var(--corail)}
 .artiste-intro{font-weight:600}
 .artiste-bio{font-size:0.9375rem;opacity:.85}
 /* 12/11/2026 : toute la carte (soirée, lieu) ouvre sa page, pas seulement le titre. Les boutons internes restent au-dessus. */
@@ -1848,7 +1836,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 /* Avantages (13/11, directeur : « trop long, ne prend pas la largeur ») : une offre = un billet horizontal pleine largeur,
    l'offre en gros d'abord, puis le partenaire, le code, l'adresse et les soirées en puces. */
 .avantages-grille{display:grid;grid-template-columns:1fr;gap:22px}
-.avantage-carte{display:grid;grid-template-columns:minmax(260px,42%) 1fr;align-items:stretch;overflow:hidden}
+.avantage-carte{display:grid;grid-template-columns:minmax(260px,42%) minmax(0,1fr);align-items:stretch;overflow:hidden}
 .avantage-carte .av-bandeau{aspect-ratio:auto;min-height:300px;height:100%;overflow:hidden}
 .avantage-carte .av-bandeau>img:first-child{border-radius:0}
 .avantage-carte .av-logo{left:auto;right:16px;bottom:16px;top:auto}
@@ -1863,7 +1851,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .avantage-carte .av-conditions{opacity:.7;margin:2px 0}
 .avantage-carte .fiche-liens{margin-top:auto;padding-top:6px}
 @media (max-width:760px){
-  .avantage-carte{grid-template-columns:1fr}
+  .avantage-carte{grid-template-columns:minmax(0,1fr)}
   .avantage-carte .av-bandeau{min-height:0;aspect-ratio:16/9}
   .avantage-carte .fiche-corps{padding:20px 18px}
   .avantage-carte .av-soirees a{white-space:normal}
@@ -1890,14 +1878,14 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .rangee .carte .meta>.ou{white-space:normal;overflow:visible;line-height:1.25}
 .fiche-liens{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 /* Avantages plus compacts */
-.avantage-carte{grid-template-columns:minmax(220px,30%) 1fr}
+.avantage-carte{grid-template-columns:minmax(220px,30%) minmax(0,1fr)}
 .avantage-carte .av-bandeau{min-height:220px;max-height:330px}
 .avantage-carte .fiche-corps{padding:20px 24px;gap:6px}
 .avantage-carte .av-offre{font-size:clamp(1.375rem,2.3vw,1.875rem)}
 .avantage-carte h3{font-size:1.1875rem}
 .avantage-carte .av-logo{width:60px;height:60px}
 /* Contrôle terrain 09/12 : sur téléphone, une seule colonne (la règle ci-dessus écrasait celle du bloc @media plus haut). */
-@media (max-width:760px){.avantage-carte{grid-template-columns:1fr}.avantage-carte .av-bandeau{max-height:none}}
+@media (max-width:760px){.avantage-carte{grid-template-columns:minmax(0,1fr)}.avantage-carte .av-bandeau{max-height:none}}
 /* Affiche de remplacement : place réservée en bas pour la pastille ville (ne cache plus le titre) */
 .affiche.sans .vignette{padding-bottom:56px}
 .je-cherche .puce.zero{opacity:.62}
@@ -2209,12 +2197,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 /* Fiche : l'affiche texte garde ses proportions, sans dépasser la taille d'une affiche. */
 .affiche-fiche:has(>.vtypo){max-width:460px;margin-inline:auto;width:100%}
 
-/* 08/12/2026 (panel tour 6, lot visuel) : carte texte v3.
-   1. Le vide du haut est rempli par le mot du style répété en contour (rythme d'affiche de club), le style plein en dessous.
-   2. Crème : le mot du style sur un bloc corail et un cadre nuit franc (sur une carte crème, l'ancienne version passait pour
-      une image non chargée).
-   3. Petite vignette des listes (104 px) : date courte, style en gros, lieu ; lisible et contrastée.
-   4. Fiche : bandeau compact (16:10 sur téléphone, 4:3 à côté des infos) au lieu d'un carré plein écran à moitié vide. */
+/* 08/12/2026 (panel tour 6, lot visuel) : carte texte v3. 1. Le vide du haut est rempli par le mot du style répété en contour (rythme d'affiche de club)… (détail : historique git) */
 .vtypo .vt-court{display:none}
 .vtypo .vt-echo{display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end;flex:1 1 0;min-height:0;overflow:hidden;margin-top:2cqmin;font-family:var(--titre);font-weight:800;font-stretch:80%;text-transform:uppercase;font-size:min(calc(var(--k) * 1cqw),calc(var(--k) * .8cqh));line-height:.86;letter-spacing:-.025em;color:transparent;-webkit-text-stroke:1.5px var(--vt-trait);white-space:nowrap;pointer-events:none}
 .vtypo .vt-echo>span{display:block;width:100%;overflow:hidden;padding-block:.14em .04em} /* une ligne qui ne tient pas entière passe dans une colonne masquée : jamais de mot coupé en hauteur */
@@ -2264,9 +2247,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
   .agenda .filtres{padding-top:6px}
   .liste .jour:first-child h2{margin-top:6px}
   .hero.court~.agenda{padding-top:12px}
-  /* 08/12/2026 (panel tour 6 : /nouvel-an/ en 375x667, aucune soirée au premier écran) : environ 200 px gagnés sans retirer la
-     recherche ni les pastilles : l'étiquette (qui répète le titre) est masquée, titre plus compact, introduction sur une ligne,
-     « Plus de filtres » à côté des styles quand il y a deux rangées de pastilles, moins d'espace avant la première date. */
+  /* 08/12/2026 (panel tour 6 : /nouvel-an/ en 375x667, aucune soirée au premier écran) : environ 200 px gagnés sans retirer la recherche ni les pastilles… (détail : historique git) */
   .hero.court:has(~.agenda) .hero-texte>.etiquette{display:none}
   .hero.court:has(~.agenda){padding-top:10px;padding-bottom:8px}
   .hero.court:has(~.agenda) h1{font-size:clamp(1.75rem,8vw,2.375rem);line-height:1;margin:0 0 6px;padding-inline-end:52px}
@@ -2464,11 +2445,7 @@ html.pl .pl-place{display:flow-root}
    soirée » ne reste que dans les suggestions compactes de la fiche, où le bouton est masqué. Étiquettes sans lien = texte simple. */
 .carte .actions .lien{display:none}
 @media(max-width:759px){.similaires .carte .actions .lien{display:inline}}
-/* Panel tour 12 (ordinateur : une grande tuile de date à gauche d'une seule carte, 1,5 soirée par écran) : dans les listes
-   d'agenda, cartes horizontales compactes (affiche, styles, nom, heure, prix, lieu, bouton) en grille, la date en bandeau
-   (tablette) ou en colonne étroite qui reste visible pendant la journée (ordinateur). 
-   En attente de la validation du directeur : actif seulement avec la classe « mise-compacte » sur <html>
-   (constante MISE_COMPACTE_ORDI de src/site.mjs, désactivée par défaut). */
+/* Panel tour 12 (ordinateur : une grande tuile de date à gauche d'une seule carte, 1,5 soirée par écran) : dans les listes d'agenda, cartes horizontales… (détail : historique git) */
 @media(min-width:760px){
   .mise-compacte .liste .jour{contain-intrinsic-size:auto 420px}
   .mise-compacte .liste .jour h2{font-size:1.75rem;margin:26px 0 12px}
@@ -2873,9 +2850,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 }
 #autres-res{scroll-margin-top:calc(var(--barre) + 12px)}
 
-/* Panel tour 24 (concurrents : trous de 340 à 400 px dans la grille de l'accueil sur ordinateur) : la grille tassée (site/app.js,
-   planGrille) peut agrandir la zone d'affiche d'une carte (hauteur posée par le script) pour égaliser le bas des colonnes d'un jour :
-   l'affiche reste entière, centrée sur sa teinte ; le billet typographique s'allonge. Jamais une carte crème étirée. */
+/* Panel tour 24 (concurrents : trous de 340 à 400 px dans la grille de l'accueil sur ordinateur) : la grille tassée (site/app.js, planGrille) peut agran… (détail : historique git) */
 .grille .carte>.affiche.grandie{background:var(--teinte,#111)}
 .grille .carte>.affiche.sans.grandie>.vignette{height:100%}
 /* Panel tour 24 (curieux : /manger-tard/ de 23 900 px sur téléphone) : cartes d'adresse plus serrées (sans grand vide), boutons
@@ -2903,12 +2878,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 .villes-suite{max-width:1240px;margin:56px auto 0;padding:0 16px}
 .villes-suite>.bloc-large{padding-inline:0}
 .fiches:not(.fiches-tendance)>.fiche-lieu{align-self:start}
-/* Panel tour 26 (jeunes : « billets texte au milieu des affiches », L'Antre sur /after/, « HARD TECHNO » sur l'accueil ordinateur,
-   « grand aplat noir ») : sur ordinateur, une soirée sans affiche dans une rangée d'affiches devient une carte compacte alignée en
-   haut, comme la liste du téléphone : petite vignette (date et style) à gauche, nom, lieu et bouton à droite. Plus de bandeau noir
-   sur toute la largeur de la carte.
-   Panel tour 29 (concurrents : « Je-/Dis-/Tech/no » sur 4 lignes dans la colonne de 251 px des pages de lieu) : jamais dans la
-   colonne étroite des soirées d'un lieu (.lieu-etroit), où la carte garde sa vignette en haut comme sur téléphone. */
+/* Panel tour 26 (jeunes : « billets texte au milieu des affiches », L'Antre sur /after/, « HARD TECHNO » sur l'accueil ordinateur, « grand aplat noir »)… (détail : historique git) */
 @media(min-width:760px){
   *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid;grid-template-columns:132px minmax(0,1fr);align-items:start;align-self:start}
   *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){grid-column:1;grid-row:1;width:116px;height:auto!important;aspect-ratio:4/5!important;max-height:none!important;min-height:0!important;margin:16px 0;margin-inline-start:16px;border-radius:12px;background:var(--nuit)}
@@ -2944,10 +2914,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    Rangées de festivals en auto-fill : chaque carte garde la largeur d'une colonne. */
 @media(min-width:760px){.cartes-texte:has(>.carte-texte.festival){grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}}
 
-/* Panel tour 28 (jeunes : zoom 200 % sur téléphone = 195 px de large : logo et menu sortis de l'en-tête, « semain/e » coupé, bandeau
-   « This page exists in English » lettre par lettre) : sous 300 px, l'en-tête passe à la ligne (logo et « Ce soir » en haut,
-   recherche, favoris et menu dessous), le grand titre est plus petit et coupé avec un trait d'union, le bandeau de langue met son
-   bouton sous le texte. */
+/* Panel tour 28 (jeunes : zoom 200 % sur téléphone = 195 px de large : logo et menu sortis de l'en-tête, « semain/e » coupé, bandeau « This page exists… (détail : historique git) */
 @media(max-width:299px){
   .barre:has(.tete-btn){flex-wrap:wrap;justify-content:flex-start;row-gap:2px}
   .barre:has(.tete-btn) .barre-droite{display:contents}
@@ -3009,3 +2976,33 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
   .hero.court:has(+.bloc-large>.actus) .collage{height:250px}
   .hero.court+.bloc-large:has(>.actus){margin-top:24px}
 }
+
+/* Panel tour 32 (lot pages). 1. Texte 200 % : carte avantage sans débordement ; cartes de lieux : liste étroite en em (texte
+   agrandi) = logo au-dessus, titres et description entiers. */
+.avantage-carte .fiche-corps,.avantage-carte .av-bandeau{min-width:0}
+.avantage-carte .av-bandeau{width:100%}
+.avantage-carte .code,.avantage-carte .av-offre{overflow-wrap:break-word;max-width:100%}
+.fiches{container:fiches/inline-size}
+@container fiches (max-width:15em){
+  .fiche-lieu .lieu-soirees a{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+  .fiche-lieu .fiche-desc{display:block;-webkit-line-clamp:unset;overflow:visible}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard):has(>.fiche-banniere:not(.banniere-photo)){display:flex;flex-direction:column}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard):has(>.fiche-banniere:not(.banniere-photo))>.fiche-corps{padding:12px 16px 16px}
+}
+/* 2. « Toutes les soirées » : paragraphe centré, sans la pilule de a.retour. */
+p.retour{display:block;text-align:center;background:none;border:0;padding-inline:16px;min-height:0;backdrop-filter:none}
+/* 3. Badge Partenaire corail, lisible. */
+.orga-txt small{opacity:1;color:#f4efe6a6}
+.fiche-prix.badge-partenaire{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border:1.5px solid var(--corail);background:#ff5a3c1f;color:var(--corail);font-size:0.8125rem;font-weight:800;letter-spacing:.02em;line-height:1.3}
+.fiche-prix.badge-partenaire::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.orga-txt small .badge-partenaire{text-transform:none}
+/* 4. Bilan Premium : tableau modèle replié. */
+.bilan-modele>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #ffffff40;font-weight:800;cursor:pointer;list-style:none}
+.bilan-modele>summary::-webkit-details-marker{display:none}
+.bilan-modele>summary::after{content:"+";color:var(--corail);font-size:1.25rem;line-height:1}
+.bilan-modele[open]>summary::after{content:"−"}
+.bilan-modele[open]>summary{margin-bottom:12px}
+/* 5. Contraste forcé : « SAMEDI » plus mangé par le « 12 ». Après Entrée (téléphone) : réponse à barre + 4 px (70 + marge),
+   rien à moitié sous l'en-tête ; !important contre la marge en ligne de #reponse-res (app.js). */
+@media(forced-colors:active){.fiche-billet .fb-date{gap:6px}.fiche-billet .fb-num{line-height:1.05}}
+@media(max-width:759px){#rac-res,.compris,#aucune,.liste,#reponse-res,#autres-res{scroll-margin-top:calc(var(--barre) - 66px)}#reponse-res{scroll-margin-top:calc(var(--barre) - 66px)!important}}

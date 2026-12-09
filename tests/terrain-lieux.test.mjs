@@ -20,7 +20,7 @@ test('avantages sur téléphone : une seule colonne (la règle « compacte » ne
   const derniere = regles[regles.length - 1].index;
   // … doit être suivie d'un @media (max-width:760px) qui la remet sur une colonne.
   const apres = css.slice(derniere);
-  assert.match(apres, /@media \(max-width:760px\)\{[^@]*\.avantage-carte\{grid-template-columns:1fr\}/);
+  assert.match(apres, /@media \(max-width:760px\)\{[^@]*\.avantage-carte\{grid-template-columns:(1fr|minmax\(0,1fr\))\}/);
 });
 
 test('avantages : aucune offre d’alcool affichée (« 1 shooter offert »), sans inventer d’autre offre', () => {
