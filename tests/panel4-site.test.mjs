@@ -85,7 +85,7 @@ test('panel4 : « Accès fauteuil : non précisé par le lieu » sur chaque fich
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesFauteuil && TXT[l].accesNC, l);
     const m = main(fiche(S, l));
-    assert.match(m, new RegExp(`title="${TXT[l].accesNC}[^"]*">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：]`), l); // panel tour 13 : une ligne courte, le détail dans le nom du lien
+    assert.match(m, new RegExp(`<span class="acces-etat" id="acces-etat">${TXT[l].accesFauteuil}[\\s\\u00a0]?[:：][\\s\\u00a0]?${TXT[l].accesNC}</span>`), l); // panel tour 14 : état visible et lu
   }
   assert.equal(TXT.fr.accesNC, 'pas encore relevé par Teufy'); // revu au tour 6 : plus de « appelle le lieu » sans numéro
 });

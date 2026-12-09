@@ -196,6 +196,8 @@ function lieuxOuvertsSource(doc, n = 6, villes = null) {
     .filter((x) => x.dataset.statut in RANG && (!villes || !villes.size || villes.has(x.dataset.ville)))
     .sort((a, b) => RANG[a.dataset.statut] - RANG[b.dataset.statut] || tete(a) - tete(b)).slice(0, n).map((x) => x.outerHTML);
 }
+const MIN_OUVERTS = 2;
+const assezDeLieux = (l) => (l.length >= MIN_OUVERTS ? l : []);
 // Accueil (toutes langues) : d'après l'adresse canonique de la page.
 function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
 // Panel tour 13 (jeunes : « neige et bouton Couper la neige sur toutes les pages, fait site de mairie ») : le décor de saison
@@ -241,6 +243,10 @@ const RACCOURCIS_BASE = [
   ['mang|faim|bouf|kebab|pizz|snack|burger|grec|tacos|food|eat|hungry|apres (la )?boite|apres le club|after the club|mangiare|comer', ['Où manger après la boîte (ouvert de 2 h à 5 h)', 'Late-night food (open 2am–5am)', 'Mangiare dopo la discoteca (aperto dalle 2 alle 5)', 'Comer después de la discoteca (abierto de 2 a 5 h)', '散场后吃宵夜（凌晨2点至5点营业）', 'أين تأكل بعد السهرة (من 2 إلى 5 صباحًا)'], 'manger-tard/'],
   ['resto|restaurant|ristorant|diner|dinner|cena|avant de sortir', ['Restos du soir avant de sortir', 'Dinner before going out', 'Cena prima di uscire', 'Cenar antes de salir', '出门前吃晚餐', 'عشاء قبل السهرة'], 'restaurants/'],
   ['after|finir la nuit|au matin|6 ?h|lever du soleil', ['Les afters : finir la nuit', 'After-parties', 'Gli after', 'Los afters', '续摊派对', 'حفلات ما بعد السهرة'], 'after/'],
+  // Panel tour 14 (jeunes : « boîte ce soir » proposait des soirées sur 7 jours) : une boîte ou un bar « ce soir », ce sont les
+  // lieux ouverts ce soir (les boîtes d'abord), avant les soirées de ce soir.
+  ['(boite|club|discotheque|discoteca|nightclub)s? (de nuit )?(ouvertes? )?(ce soir|tonight|maintenant|now|stasera|esta noche)|(club|nightclub)s? (open )?tonight', ['Boîtes de nuit ouvertes ce soir', 'Nightclubs open tonight', 'Discoteche aperte stasera', 'Discotecas abiertas esta noche', '今晚营业的夜店', 'النوادي الليلية المفتوحة الليلة'], 'ce-soir/?type=club#lieux-ouverts'],
+  ['(bar|pub)s? (ouverts? )?(ce soir|tonight|maintenant|now|stasera|esta noche)|(bar|pub)s? (open )?tonight', ['Bars ouverts ce soir', 'Bars open tonight', 'Bar aperti stasera', 'Bares abiertos esta noche', '今晚营业的酒吧', 'الحانات المفتوحة الليلة'], 'ce-soir/?type=bar#lieux-ouverts'],
   ['ce soir|tonight|maintenant|now|stasera|esta noche', ['Les soirées de ce soir', 'Tonight', 'Stasera', 'Esta noche', '今晚', 'الليلة'], 'ce-soir/'],
   ['week|samedi|vendredi|dimanche|saturday|friday|sabato|venerdi|sabado|viernes', ['Les soirées du week-end', 'This weekend', 'Questo fine settimana', 'Este fin de semana', '本周末', 'نهاية هذا الأسبوع'], 'ce-week-end/'],
   // Panel tour 9 (09/12/2026) : « new years eve » + Entrée restait sur l'accueil (seul « new year » menait à la page).
@@ -293,6 +299,11 @@ const TEXTES_SUGG = {
   // « gay », « LGBT » : seulement les lieux que leurs sources décrivent ainsi (index) ; sinon on le dit.
   lgbt: ["Aucun lieu LGBTQ+ identifié pour l'instant ici : Teufy ne l'indique que quand la source du lieu le dit.", 'No LGBTQ+ venue identified here for now: Teufy only shows it when the venue’s own source says so.', 'Nessun locale LGBTQ+ individuato qui per ora: Teufy lo indica solo quando la fonte del locale lo dice.', 'Ningún local LGBTQ+ identificado aquí por ahora: Teufy solo lo indica cuando la fuente del local lo dice.', '暂未在此找到 LGBTQ+ 场所：只有场所自己的来源注明时，Teufy 才会标出。', 'لم يُحدَّد هنا أي مكان LGBTQ+ حتى الآن: لا يذكر Teufy ذلك إلا عندما يقوله مصدر المكان نفسه.'],
 };
+// Panel tour 14 (curieux : « gay bar » donnait « Grab a bite after » à côté de chaque bar) : le raccourci « Manger en sortant »
+// seulement quand la recherche parle de manger ou d'after, ou quand le lieu ferme vraiment au petit matin (estVraiAfter côté
+// serveur : champ « a » de l'index), et toujours pour un club ou un bar.
+const RE_MANGER_RECH = /mang|faim|bouf|kebab|pizz|snack|burger|tacos|food|eat|hungry|apres|after|mangiare|comer|cena|dinner/;
+const apresUtile = (q, x) => /^(club|bar|rooftop|discoth|beach club|pub|lounge)/i.test(x?.d || '') && (RE_MANGER_RECH.test(q || '') || x?.a === 1);
 const indiceLangue = (L) => Math.max(0, ['fr', 'en', 'it', 'es', 'zh', 'ar'].indexOf(L));
 const texteSugg = (k, L) => TEXTES_SUGG[k][indiceLangue(L)];
 // Description d'une entrée de l'index (« Bar à cocktails · Nice », « Ville · agenda », « 12 soirées · France ») dans la langue.
@@ -528,7 +539,9 @@ function cibleAppui(cible) {
     const autres = [...g.children].filter((c) => !c.classList.contains('carte') && !c.hidden && getComputedStyle(c).display !== 'none').length;
     if (cols < 3 || !vis.length || autres) return;
     const reste = vis.length % cols; if (!reste) return;
-    const der = vis[vis.length - 1]; der.classList.add('rangee-fin', 'solo-large'); der.classList.toggle('solo-3', cols - reste + 1 >= 3); der.style.gridColumn = `span ${cols - reste + 1}`;
+    // Panel tour 14 (jeunes, ordinateur : une carte portrait à côté d'une grande carte horizontale laissait 2/3 de la largeur vides
+    // sous celle-ci) : chaque carte de la dernière rangée incomplète passe en grand format horizontal sur toute la largeur.
+    for (const der of vis.slice(-reste)) { der.classList.add('rangee-fin', 'solo-large', 'solo-3'); der.style.gridColumn = `span ${cols}`; }
   });
   addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, { passive: true });
   const toast = (m) => { const t = document.querySelector('.toast'); if (!t || !m) return; t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); };
@@ -873,6 +886,9 @@ function cibleAppui(cible) {
       a.dataset.nom ||= a.textContent.replace(/\s*·\s*\d+$/, ''); a.textContent = `${a.dataset.nom} · ${n}`; a.hidden = !n; });
     document.querySelectorAll('[data-grouper]').forEach((x) => window.__regrouper?.(x));
   }));
+  // Panel tour 14 (jeunes : « boîte ce soir » donnait des soirées sur 7 jours) : la recherche mène à /ce-soir/?type=club#lieux-ouverts,
+  // le filtre « Boîtes de nuit » s'applique tout seul (les ouvertes d'abord, comme toujours).
+  { const ty = new URLSearchParams(location.search).get('type'); if (/^(club|bar)$/.test(ty || '')) document.querySelector(`.filtre-types [data-type-lieu="${ty}"]`)?.click(); }
   document.querySelectorAll('.filtre-villes').forEach((f) => f.addEventListener('click', (e) => {
     const b = e.target.closest('[data-ville]'); if (!b) return;
     f.querySelectorAll('.puce').forEach((x) => x.classList.toggle('actif', x === b));
@@ -1041,11 +1057,13 @@ function cibleAppui(cible) {
     if (!avecBloc) document.getElementById('pcs-place')?.remove();
     if (avecBloc) {
       const p = document.createElement('div'); p.className = 'pas-ce-soir pcs-accueil'; p.setAttribute('role', 'status');
-      const ouv = lieuxOuvertsSource(document);
+      // Panel tour 14 (jeunes, ordinateur : bloc « Ouverts ce soir » avec un seul pub sur 1 200 px) : les cartes de lieux seulement
+      // à partir de 2 lieux ouverts avec un visuel (MIN_OUVERTS) ; sinon une ligne courte avec le lien vers tous les lieux.
+      const ouv = assezDeLieux(lieuxOuvertsSource(document));
       if (ouv.length) p.classList.add('pcs-avec-lieux');
       p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineSoiree(cartes), lieux: ouv }, echap);
       // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
-      if (ouv.length) p.villes = (villes) => { const o = lieuxOuvertsSource(document, 6, villes); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
+      if (ouv.length) p.villes = (villes) => { const o = assezDeLieux(lieuxOuvertsSource(document, 6, villes)); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
       { const place = document.getElementById('pcs-place'); if (place) place.replaceWith(p); else l.before(p); } // place réservée avant l'affichage (CLS)
       // Le titre ne promet plus « ce soir » (panel tour 3).
       const h1 = document.querySelector('main .hero h1');
@@ -1474,7 +1492,7 @@ function cibleAppui(cible) {
     for (const [re, txt, u] of RACCOURCIS) if (re.test(q)) lignes.push({ n: txt, d: MOT_RACCOURCI[langueCourte()] || MOT_RACCOURCI.en, u: `${RACINE}${PRE}${u}`, raccourci: true });
     const lieux = INDEX.filter((x) => !/^artistes\//.test(x.u) && trouve(x.q)).sort((a, b) => horsType(a) - horsType(b)).slice(0, 4);
     const L = langueCourte();
-    for (const x of lieux) lignes.push({ n: nomIndex(x.n, L), d: [descIndex(x.d, L), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · '), u: `${RACINE}${PRE}${x.u}`, apres: /^(club|bar|rooftop|discoth|beach club|pub|lounge)/i.test(x.d) ? `${RACINE}${PRE}${x.u}#manger` : '' });
+    for (const x of lieux) lignes.push({ n: nomIndex(x.n, L), d: [descIndex(x.d, L), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · '), u: `${RACINE}${PRE}${x.u}`, apres: apresUtile(q, x) ? `${RACINE}${PRE}${x.u}#manger` : '' });
     const artistes = INDEX.filter((x) => /^artistes\//.test(x.u) && trouve(x.q)).slice(0, 2);
     for (const x of artistes) lignes.push({ n: x.n, d: descIndex(x.d, L), u: `${RACINE}${PRE}${x.u}` });
     const soireesToutes = cartes.filter((c) => !finies.has(c) && trouve(c.dataset.q));

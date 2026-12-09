@@ -37,10 +37,10 @@ test('panel6 : âge, fin et accès inconnus sur une seule ligne discrète, plus 
 test('panel6 : accès fauteuil, jamais « appelle le lieu » sans numéro ; contact du lieu ou de l\'organisateur', () => {
   for (const l of LANGUES) assert.doesNotMatch(TXT[l].accesNC, /appelle|call|chiama|llama|致电|اتصل/i, l);
   const L = { nom: 'Le Club Test', slug: 'le-club-test', instagram: 'leclubtest', type: 'club', ville: 'Nice' };
-  assert.match(main(fiche(S, 'fr', [L])), /infos-nc acces-court"><a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="[^"]*@leclubtest">Accès fauteuil[\s\u00a0]: demander au lieu<\/a>/);
-  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court"><a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>Accès fauteuil[\s\u00a0]: demander au lieu/);
-  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc acces-court"><a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>Accès fauteuil[\s\u00a0]: demander à l&#39;organisateur/);
-  assert.match(main(fiche(S, 'en')), /infos-nc acces-court"><a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>Wheelchair access: /);
+  assert.match(main(fiche(S, 'fr', [L])), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="@leclubtest" aria-describedby="acces-etat">demander au lieu<\/a>/);
+  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court">[^]*?<a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>demander au lieu/);
+  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc acces-court">[^]*?<a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>demander à l&#39;organisateur/);
+  assert.match(main(fiche(S, 'en')), /infos-nc acces-court"><span class="acces-etat" id="acces-etat">Wheelchair access: not checked by Teufy yet<\/span>[^]*?<a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>(?:ask us|learn more)</);
 });
 
 test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le contact Partenaires, 6 langues', () => {

@@ -105,7 +105,7 @@ test('panel13 6 : fiche : « Accès fauteuil » en une ligne courte sous Billets
   const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' } });
   const h0 = fiche(s), tete = h0.slice(h0.indexOf('<header class="fiche-tete">'), h0.indexOf('</header>', h0.indexOf('<header class="fiche-tete">')));
   const ligne = tete.match(/<p class="y-note infos-nc acces-court">([^]*?)<\/p>/)[1];
-  assert.match(ligne, /^<a href="https:\/\/www\.instagram\.com\/leclub\/"[^>]*>Accès fauteuil[\s ]: demander au lieu<\/a>$/);
+  assert.match(ligne, /^<span class="acces-etat" id="acces-etat">Accès fauteuil[\s ]: pas encore relevé par Teufy<\/span><span class="acces-sep" aria-hidden="true"> · <\/span><a href="https:\/\/www\.instagram\.com\/leclub\/"[^>]*>demander au lieu<\/a>$/); // panel tour 14
   assert.ok(tete.indexOf('acces-court') > tete.indexOf('fiche-cle-actions'));
   for (const l of LANGUES) for (const k of Object.keys(ACCES_COURT)) { assert.ok(ACCES_COURT[k][l], `${k} ${l}`); assert.ok(ACCES_COURT[k][l].length <= 56, `${k} ${l} court`); }
   // Titre.

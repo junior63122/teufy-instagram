@@ -142,7 +142,8 @@ test('panel12 12 : titres en capitales : casse propre à l\'affichage, sigles ga
   assert.equal(casseTitre("Nouvel An au ZELLI'S Club"), "Nouvel An au Zelli's Club");
   assert.equal(casseTitre('Je-Dis-Techno · DJ K-NET'), 'Je-Dis-Techno · DJ K-NET');
   const s = S({ nom: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)' });
-  assert.match(P.carte(s, { t, base: '../', lang: 'fr' }), /<h3><a [^>]*>Brodinski \(\+ Tobhi TM &amp; Friends/);
+  // Panel tour 14 : sur la carte aussi, titre court et line-up dessous (titreFiche).
+  assert.match(P.carte(s, { t, base: '../', lang: 'fr' }), /<h3><a [^>]*>Brodinski<\/a><\/h3><p class="sous-titre-carte">\+ Tobhi TM &amp; Friends/);
   assert.equal(s.nom, 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)');
 });
 

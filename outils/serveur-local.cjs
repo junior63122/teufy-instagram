@@ -3,7 +3,7 @@
 // par morceaux (en-tête Range, indispensable à Safari). Une erreur de fichier ne fait jamais tomber le serveur.
 const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib');
 const R = path.resolve(__dirname, '..');
-const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.webm': 'video/webm', '.webmanifest': 'application/manifest+json', '.ics': 'text/calendar', '.xml': 'application/xml', '.txt': 'text/plain' };
+const T = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.webm': 'video/webm', '.webmanifest': 'application/manifest+json', '.ics': 'text/calendar', '.xml': 'application/xml', '.txt': 'text/plain', '.svg': 'image/svg+xml', '.avif': 'image/avif', '.ico': 'image/x-icon' };
 const page404 = (r) => { r.writeHead(404, { 'content-type': 'text/html; charset=utf-8' }); try { r.end(fs.readFileSync(path.join(R, '404.html'))); } catch { r.end('404'); } };
 
 http.createServer((q, r) => {
@@ -30,9 +30,9 @@ http.createServer((q, r) => {
       return fs.createReadStream(f, { start: debut, end: fin }).pipe(r);
     }
     const d = fs.readFileSync(f);
-    if (/html|css|javascript|json|manifest|calendar|xml|plain/.test(h['content-type']) && /gzip/.test(q.headers['accept-encoding'] || '')) { h['content-encoding'] = 'gzip'; r.writeHead(200, h); return r.end(zlib.gzipSync(d)); }
+    if (/html|css|javascript|json|manifest|calendar|xml|plain|svg/.test(h['content-type']) && /gzip/.test(q.headers['accept-encoding'] || '')) { h['content-encoding'] = 'gzip'; r.writeHead(200, h); return r.end(zlib.gzipSync(d)); }
     r.writeHead(200, { ...h, 'content-length': d.length }); r.end(d);
   } catch (err) {
     if (!r.headersSent) { r.writeHead(500, { 'content-type': 'text/plain' }); r.end('erreur'); }
   }
-}).listen(8765);
+}).listen(Number(process.env.PORT) || 8765);

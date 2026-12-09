@@ -2547,3 +2547,52 @@ html.pl .pl-place{display:flow-root}
 .fiche-affiche.programme>img:not(.fond-flou){max-height:440px;width:auto;max-width:100%;margin-inline:auto;display:block}
 /* Panel tour 13 : image officielle du festival dans sa carte (logos entiers, jamais recadrés). */
 .carte-texte.festival .festival-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0b0b0f;border-radius:12px;margin:0 0 12px}
+/* ===== Panel tour 14 (09/12/2026) ===== */
+/* Accès fauteuil : l'état écrit en clair, puis le lien (zone tactile d'au moins 24 px). */
+.fiche-tete .acces-court .acces-etat{opacity:.92}
+.fiche-tete .acces-court a{min-height:24px;line-height:24px;padding-block:2px}
+/* Titre court sur les cartes, line-up dessous. */
+.carte .sous-titre-carte{margin:2px 0 4px;font-size:.875rem;font-weight:700;line-height:1.25;opacity:.8;overflow-wrap:anywhere}
+/* Titres des cartes jamais coupés (texte agrandi à 200 % : le titre entier reste lisible). */
+.carte h3,.liste .carte h3,.compacte .carte h3{display:block;-webkit-line-clamp:unset;overflow:visible;overflow-wrap:anywhere}
+/* Fiche sans affiche : « billet » compact (date sur la souche corail, styles, nom, lieu). */
+.affiche-fiche.fiche-billet{aspect-ratio:auto;max-width:none;display:grid;grid-template-columns:minmax(96px,32%) minmax(0,1fr);min-height:176px;background:var(--nuit2);color:var(--creme);font-family:var(--texte)}
+.fiche-billet .fb-date{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:18px 10px;background:var(--corail);color:var(--nuit);text-align:center}
+.fiche-billet .fb-date::after{content:"";position:absolute;inset-block:14px;inset-inline-end:-1px;border-inline-end:2px dashed #0b0b0f59}
+.fiche-billet .fb-jour,.fiche-billet .fb-mois{font-weight:800;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.1}
+.fiche-billet .fb-num{font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:clamp(3.25rem,15vw,4.75rem);line-height:.85;letter-spacing:-.03em}
+.fiche-billet .fb-h{margin-top:8px;padding:4px 10px;border-radius:999px;background:var(--nuit);color:var(--creme);font-weight:800;font-size:.875rem}
+.fiche-billet .fb-corps{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px 20px;min-width:0}
+.fiche-billet .fb-styles{font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--corail)}
+.fiche-billet .fb-nom{font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:clamp(1.625rem,7vw,2.375rem);line-height:1;overflow-wrap:anywhere}
+.fiche-billet .fb-lieu{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.9375rem;color:#f4efe6d9}
+.fiche-billet .fb-lieu img{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px #ff5a3c80}
+.fiche-billet.fb-creme .fb-corps{background:var(--creme);color:var(--nuit)}
+.fiche-billet.fb-creme .fb-styles{color:#b8321b}
+.fiche-billet.fb-creme .fb-lieu{color:#0b0b0fcc}
+/* Affiche-programme sur la fiche : légende visible, image entière. */
+.fiche-affiche.programme.cadre{aspect-ratio:auto;display:block;padding:18px 18px 0}
+.fiche-affiche .legende-programme{margin:0;padding:12px 18px 4px;font-size:.875rem;font-weight:700;color:#f4efe6d9;text-align:center}
+/* Cartes de la grille (ordinateur) : l'affiche-programme garde le cadre des autres cartes, entière (jamais un bandeau rogné). */
+@media(min-width:760px){.grille .carte:not(.solo-large) .affiche.programme{aspect-ratio:4/5;height:auto;background:radial-gradient(120% 90% at 50% 40%,#23232c 0%,#111116 70%)}
+  .grille .carte:not(.solo-large) .affiche.programme .principale{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-height:none!important;margin:0!important;padding:14px;object-fit:contain!important;border-radius:0}}
+/* Manger tard : liste compacte, sans bandeau ni icône géante. */
+.fiche-tard .fiche-corps{padding:14px 16px 16px}
+.fiche-tard .tard-genre{display:flex;align-items:center;gap:8px}
+.fiche-tard .tard-ico svg{width:22px;height:22px;color:var(--corail);flex:none;display:block}
+.tard-horaires a{color:var(--creme)}
+/* Restaurants, activités, dates : carte compacte, logo en pastille à côté du nom. */
+.sortie-compacte .sortie-tete{display:flex;align-items:center;gap:12px}
+.sortie-compacte .sortie-logo{width:48px;height:48px;border-radius:12px;object-fit:cover;flex:none;background:var(--creme)}
+.sortie-compacte .sortie-tete h3{margin:0}
+/* Festivals sans image officielle : carte compacte (texte sur 3 lignes). */
+.carte-texte.festival.sans-image>p:not(.genre):not(.petit):not(.lieu-liens){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+/* Second lien d'évitement (aller aux soirées). */
+.saut-soirees:focus{top:56px}
+#liste-soirees:focus{outline:none}
+/* Liens texte : au moins 24 px de haut (fiche : correction, organisateur, source). */
+.orga-lien a,.envoie-affiche a,.fiche-tete .source-officielle a{display:inline-block;min-height:24px;line-height:24px}
+/* Barre « Billets » de la fiche : marge intérieure en em (texte agrandi). */
+.barre-billets .bouton{padding-inline:1.1em}
+/* Kit presse : la capture ordinateur sur toute la largeur. */
+.kit-captures .kit-large{grid-column:1/-1}

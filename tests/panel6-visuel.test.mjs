@@ -48,7 +48,7 @@ test('panel6 : sur la fiche, la carte texte est un bandeau compact (le titre, la
   try {
     const html = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T, chemin: 'soiree/essai/', s: S, soirees: [S], maj: '', lieux: [] });
     const m = html.slice(html.indexOf('<main'));
-    assert.ok(m.indexOf('<h1') < m.indexOf('class="affiche-fiche"'), 'le titre passe avant la carte texte');
+    assert.ok(m.indexOf('<h1') < m.indexOf('class="affiche-fiche'), 'le titre passe avant la carte texte');
   } finally { P.vignetteTexte(false); }
 });
 
@@ -61,11 +61,13 @@ test('panel6 : page artiste sans photo, pas de grand vide au-dessus du nom ; par
 });
 
 test('panel6 : /manger-tard/ : bandeaux dans la DA (nuit ou crème, pictogramme corail), plus de vert, jaune ou violet', () => {
+  // Panel tour 14 : plus de bandeau (liste compacte) ; les règles qui restent gardent la DA.
   for (const sel of ['.tard-bandeau', '.fiche-tard .tard-bandeau', '.fiche-tard.cat-pizza .tard-bandeau', '.fiche-tard.cat-couverts .tard-bandeau', '.fiche-tard.cat-croissant .tard-bandeau', '.fiche-tard.cat-verre .tard-bandeau', '.fiche-tard.cat-tasse .tard-bandeau'])
     for (const d of regles(sel)) assert.doesNotMatch(d, /#3dff8a|#14966e|#ffc83c|#ff9a3c|#8250ff|#28aaff|#a0643c/i, sel);
-  assert.ok(regles('.fiche-tard .tard-bandeau').some((d) => /var\(--nuit\)/.test(d) && /color:var\(--corail\)/.test(d)));
+  assert.ok(regles('.fiche-tard .tard-ico svg').some((d) => /color:var\(--corail\)/.test(d)), 'pictogramme corail, petit, dans la ligne du type');
   const c = P.carteTardive({ nom: 'Snack Test', type: 'manger-tard', categorie: 'Snack', ville: 'Nice', horaires: 'lun-dim 18h-5h', source: 'https://www.openstreetmap.org/', adresse: '1 rue Test' }, (x) => x, 0, 'fr');
-  assert.match(c, /class="tard-bandeau"><svg/);
+  assert.doesNotMatch(c, /class="tard-bandeau"/);
+  assert.match(c, /<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true"><svg[^]*?<\/svg><\/span>Snack · Nice<\/p><h3>Snack Test<\/h3>/);
 });
 
 test('panel6 : styles traduits sur la carte texte, la vignette photo et la page artiste (plus de « Électro » en anglais)', () => {
