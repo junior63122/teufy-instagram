@@ -75,10 +75,12 @@ export const PARTENAIRE = {
     ['Ta soirée est en ligne', "Elle apparaît sur le site et sur Instagram. Envoie-nous tes nouvelles dates au fil de l'eau."],
   ],
   faq: [
-    ["Est-ce que c'est payant ?", "L'ajout de ta soirée dans l'agenda est gratuit. Pour les contenus dédiés (reel, post sponsorisé, campagne), on te fait une proposition adaptée."],
+    // Panel tour 29 (organisateurs : « proposition adaptée » alors que la page affiche les prix ; « sous 24 h » et « dans la journée ») :
+    // les prix affichés plus haut sont repris (lus dans config.json, {post} et {story}), un seul délai partout (24 h).
+    ["Est-ce que c'est payant ?", "L'ajout de ta soirée dans l'agenda est gratuit. Post dédié : {post} HT, story dédiée : {story} HT, formules mensuelles Visibilité et Premium ci-dessus ; reel ou campagne sur devis."],
     ['Comment ajouter ma soirée ?', "Envoie l'affiche, la date, l'heure, le lieu et le lien de billetterie en message à @teufy_official. On l'ajoute à l'agenda."],
     ['Ma soirée est déjà sur Shotgun ou DICE, est-ce utile ?', "Oui : Teufy la montre à des gens qui ne te suivent pas encore, sur Instagram, sur Google et dans six langues, et renvoie directement vers ta billetterie."],
-    ['Une information est fausse ou mon affiche a changé', "Écris-nous : on corrige dans la journée."],
+    ['Une information est fausse ou mon affiche a changé', "Écris-nous : on corrige sous 24 h."],
   ],
   cta: 'Devenir partenaire',
 };
@@ -109,24 +111,26 @@ export const AMBASSADEUR = {
   cta: 'Postuler sur Instagram',
 };
 
+// Panel tour 29 (organisateurs : page BDE en « vous », formulaire en « tu ») : « tu » partout, comme le reste du site (traductions
+// reprises de celles des anciennes phrases, même sens, dans contenus/traductions.json).
 export const BDE = {
   titre: 'BDE et associations étudiantes · Partenariat Teufy',
-  desc: "BDE, BDS, associations étudiantes de Nice, Sophia Antipolis, Cannes et Monaco : faites connaître vos soirées gratuitement sur Teufy et organisez vos événements avec nos partenaires.",
-  etiquette: 'BDE · Associations', h1: 'Vos soirées étudiantes, <em>en grand</em>',
-  chapo: "BDE, BDS, BDA, associations d'Université Côte d'Azur, de Sophia Antipolis, des écoles de Nice, Cannes et Monaco : Teufy vous aide à faire connaître vos soirées et à les organiser.",
-  offreH2: 'Ce que Teufy vous <em>propose</em>',
+  desc: "BDE, BDS, associations étudiantes de Nice, Sophia Antipolis, Cannes et Monaco : fais connaître tes soirées gratuitement sur Teufy et organise tes événements avec nos partenaires.",
+  etiquette: 'BDE · Associations', h1: 'Tes soirées étudiantes, <em>en grand</em>',
+  chapo: "BDE, BDS, BDA, associations d'Université Côte d'Azur, de Sophia Antipolis, des écoles de Nice, Cannes et Monaco : Teufy t'aide à faire connaître tes soirées et à les organiser.",
+  offreH2: 'Ce que Teufy te <em>propose</em>',
   offre: [
-    ['Vos soirées dans l\'agenda, gratuitement', "Votre soirée apparaît sur le site, dans la page de votre ville et sur Google, avec le lien vers votre billetterie (HelloAsso, Shotgun, Weezevent…)."],
+    ['Tes soirées dans l\'agenda, gratuitement', "Ta soirée apparaît sur le site, dans la page de ta ville et sur Google, avec le lien vers ta billetterie (HelloAsso, Shotgun, Weezevent…)."],
     ['Une mise en avant sur Instagram', "Les soirées étudiantes qui se démarquent entrent dans les sélections Teufy, publiées sur le compte Teufy."],
-    ['Le bon lieu pour votre soirée', "Teufy travaille avec de nombreux clubs, bars, beach clubs et salles de la Côte : on vous met en relation avec ceux qui accueillent des soirées étudiantes."],
-    ["Des conditions négociées", "Quand c'est possible, on vous aide à obtenir de meilleures conditions auprès de nos partenaires pour vos événements (privatisation, tarifs de groupe)."],
-    ['Un ambassadeur dans votre école', "Un membre du bureau peut devenir ambassadeur Teufy et relayer vos événements en priorité."],
+    ['Le bon lieu pour ta soirée', "Teufy travaille avec de nombreux clubs, bars, beach clubs et salles de la Côte : on te met en relation avec ceux qui accueillent des soirées étudiantes."],
+    ["Des conditions négociées", "Quand c'est possible, on t'aide à obtenir de meilleures conditions auprès de nos partenaires pour tes événements (privatisation, tarifs de groupe)."],
+    ['Un ambassadeur dans ton école', "Un membre du bureau peut devenir ambassadeur Teufy et relayer tes événements en priorité."],
   ],
   etapesH2: 'Comment ça <em>marche</em>',
   etapes: [
-    ['Écrivez-nous', "Nom de l'association, école, compte Instagram et vos prochaines dates."],
-    ['On construit ensemble', "Agenda, mise en avant, recherche de lieu : on voit ce dont vous avez besoin."],
-    ['Vos soirées sont en ligne', "Envoyez-nous chaque nouvelle date : on l'ajoute et on la relaie."],
+    ['Écris-nous', "Nom de l'association, école, compte Instagram et tes prochaines dates."],
+    ['On construit ensemble', "Agenda, mise en avant, recherche de lieu : on voit ce dont tu as besoin."],
+    ['Tes soirées sont en ligne', "Envoie-nous chaque nouvelle date : on l'ajoute et on la relaie."],
   ],
   soireesH2: 'Les soirées <em>étudiantes</em> à venir',
   cta: 'Écrire à Teufy',

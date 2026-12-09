@@ -18,7 +18,7 @@ import { lireHoraires } from './horaires.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu, datesActuSoiree } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
@@ -116,7 +116,7 @@ export const organisateurLieuComplet = (orga = '', venue = '', ville = '') => {
 export const estMonaco = (x) => /\b(?:monaco|monte[- ]?carlo|fontvieille|la condamine)\b/i.test(String(x?.ville || '')) || /\b980\d\d\b/.test(String(x?.adresse || ''));
 // Panel tour 27 (concurrents : Up Town Bar « réputé pour sa large sélection de gins, ses cocktails créatifs et ses déclinaisons de
 // Spritz ») : aucune phrase de description de lieu qui met l'alcool en avant (règle du directeur) ; la phrase part, le reste reste.
-const ALC = "gins?|spritz|cocktails?|mixolog\\p{L}*|vins?|bi[èe]res?|champagnes?|whisk(?:y|ies|eys?)|rhums?|vodkas?|tequilas?|mojitos?|shots?|shooters?|pintes?|ap[ée]ritifs?|ap[ée]ros?|happy[ -]hours?|open bar|bouteilles?|spiritueux|liqueurs?|alcools?";
+const ALC = "gins?|spritz|cocktails?|mixolog\\p{L}*|vins?|bi[èe]res?|champagnes?|whisk(?:y|ies|eys?)|rhums?|vodkas?|tequilas?|mojitos?|shots?|shooters?|pintes?|ap[ée]ritifs?|ap[ée]ros?|happy[ -]hours?|open bar|bouteilles?|spiritueux|liqueurs?|alcools?|planteurs?|ti.?punchs?|sangrias?";
 export const RE_ALCOOL_LIEU = new RegExp(`(?<![\\p{L}])(?:${ALC})(?![\\p{L}])`, 'iu');
 // Un élément d'énumération (« proposant cocktails, karaoké… », « …, bières artisanales et planches ») part seul ; la phrase qui reste
 // centrée sur l'alcool (« réputé pour sa large sélection de gins », « rhums arrangés et happy hours ») part entière.
@@ -126,7 +126,9 @@ const RE_ITEM_DEBUT = new RegExp(`(?<=\\s)${ITEM_ALC}\\s*(?:,\\s*|\\s+et\\s+)`, 
 export const sansAlcoolLieu = (texte = '') => { const p = String(texte || '').split(/(?<=[.!?…])\s+/);
   const g = p.map((x0) => { const x = x0.replace(/\bbars? à cocktails?\b/giu, '\u0000'); if (!RE_ALCOOL_LIEU.test(x)) return x0;
     const y = x.replace(RE_ITEM_FIN, '').replace(RE_ITEM_DEBUT, '').replace(/\s{2,}/g, ' ').replace(/\s+([,.;])/g, '$1');
-    return RE_ALCOOL_LIEU.test(y) || /\b(?:proposant|servant|avec|et)\s*[.,]?$/iu.test(y.replace(/[.!?…]+$/, '')) ? '' : y.replace(/\u0000/g, (m, o) => (y.slice(Math.max(0, o - 1), o) === '' ? 'Bar à cocktails' : 'bar à cocktails')); }).filter(Boolean);
+    // Panel tour 29 (La Cale Sèche : « dont le concept tourne autour avec terrasse ») : une préposition laissée sans son
+    // complément rend la phrase bancale : elle part entière.
+    return RE_ALCOOL_LIEU.test(y) || /\b(?:proposant|servant|avec|et)\s*[.,]?$/iu.test(y.replace(/[.!?…]+$/, '')) || /\b(?:autour|de|du|des|aux?|sur|pour)\s*(?:[,.;!?]|$|(?:avec|et)\b)/iu.test(y) ? '' : y.replace(/\u0000/g, (m, o) => (y.slice(Math.max(0, o - 1), o) === '' ? 'Bar à cocktails' : 'bar à cocktails')); }).filter(Boolean);
   return g.join(' ').trim(); };
 // Panel tour 27 (organisateurs : « Soweto L'Esprit » / « Soweto L'esprit & Privilux », « High Club » / « High Club Nice », « Gare
 // Croisette Pop up ») : un même organisateur s'écrit d'une seule façon sur toutes les fiches (co-organisateurs gardés).
@@ -718,16 +720,56 @@ async function identifierPartenaires(log, { ig = null, api = {} } = {}) {
   const logos = (P.liste || []).map((x) => { const i = infos[x.fichier] || {}; const f = i.fiche && !i.fiche.inconnu ? i.fiche : null; return { ...x, nom: x.nom || i.nom || '', ...(f || {}), instagram: x.instagram || f?.instagram || '' }; });
   const comptes = C.map((c) => {
     const i = infos[`ig:${c.instagram}`] || {}; const pr = i.profil || {}; const f = i.fiche && !i.fiche.inconnu ? i.fiche : null;
-    return { fichier: pr.fichier || '', nom: c.nom || pr.nom || c.instagram, instagram: c.instagram, ...(f || {}), site: f?.site || pr.site || '' };
+    return { fichier: pr.fichier || '', nom: c.nom || pr.nom || c.instagram, instagram: c.instagram, ...(f || {}), site: f?.site || pr.site || '', suivi: true };
   });
-  // Un même partenaire peut avoir un logo ET un compte suivi : on fusionne (logo gardé, infos complétées).
-  for (const c of comptes) {
-    const l = logos.find((x) => (x.instagram && x.instagram === c.instagram) || (x.nom && norm(x.nom) === norm(c.nom)));
-    if (l) { for (const [a, b] of Object.entries(c)) if (!l[a] && b) l[a] = b; c.fusionne = true; }
-  }
   // Partenaires payants en tête de la vitrine (mise en avant achetée), marqués comme tels.
   const payant = (x) => PAYANTS().find((p) => (p.instagram && p.instagram === x.instagram) || norm(p.etablissement) === norm(x.nom || ''));
-  return [...logos, ...comptes.filter((c) => !c.fusionne)].filter((x) => x.categorie !== 'personne').map((x) => (payant(x) ? { ...x, payant: payant(x).formule } : x)).sort((a, b) => !!b.payant - !!a.payant);
+  return fusionnerPartenaires(logos, comptes).filter((x) => x.categorie !== 'personne').map((x) => (payant(x) ? { ...x, payant: payant(x).formule } : x)).sort((a, b) => !!b.payant - !!a.payant);
+}
+
+// Panel tour 29 (organisateurs, /partenaires/) : le logo « L'étoile » (club de Nice) était fusionné par son seul nom avec le
+// compte @letoilecannes (un bar de Cannes) : un gérant qui cliquait tombait chez un autre commerce. Un logo et un compte suivi
+// ne sont fusionnés que s'ils ont le même compte Instagram, ou le même nom ET la même ville connue. Un même partenaire présent
+// deux fois (logo et compte, « Makao » / « Makao Klub », « Barrel Pub » / « Barrel Pub Cannes ») ne s'affiche qu'une fois :
+// même nom de base (sans « club », « café », « pub », la ville…) et même ville ; une fiche sans ville ni type (logo non
+// identifié) qui porte le nom de base d'une fiche connue est retirée, sans lui prêter la ville de l'autre. Le compte Instagram
+// gardé est celui que Teufy suit (vérifié), pas celui deviné sur le web. Un nom lu sur un logo sans au moins 3 lettres (« 89 »)
+// n'est jamais affiché.
+const MOTS_PARTENAIRE = /\b(?:le|la|les|l|du|de|des|d|the|club|klub|nightclub|cafe|restaurant|resto|bar|pub|beach|party|room|lounge|rooftop|nice|cannes|antibes|monaco|toulon|juan|les|pins|cote|azur)\b/g;
+export const nomDeBase = (nom = '') => sansAccent(nom).replace(/[’']/g, ' ').replace(/[^a-z0-9]+/g, ' ').replace(MOTS_PARTENAIRE, ' ').replace(/\s+/g, '');
+const villeNorm = (v = '') => sansAccent(v).replace(/[^a-z]/g, '');
+export const nomPartenaireLisible = (nom = '') => (String(nom).match(/\p{L}/gu) || []).length >= 3;
+export function fusionnerPartenaires(logos = [], comptes = []) {
+  const norm = (x) => sansAccent(x).replace(/[^a-z0-9]/g, '');
+  const K = comptes.map((x) => ({ ...x })), suivis = new Set(K.filter((c) => c.suivi).map((c) => c.instagram));
+  const L = logos.map((x) => ({ ...x, igSuivi: !!(x.instagram && suivis.has(x.instagram)) }));
+  const memeVille = (a, b) => !!(a.ville && b.ville && villeNorm(a.ville) === villeNorm(b.ville));
+  const memePartenaire = (a, b) => {
+    const na = nomDeBase(a.nom), nb = nomDeBase(b.nom);
+    if (!na || !nb || !memeVille(a, b) || (a.categorie && b.categorie && a.categorie !== b.categorie)) return false; // « Naya Cannes » (service VIP) n'est pas le club
+    return na === nb || (Math.min(na.length, nb.length) >= 5 && (na.includes(nb) || nb.includes(na)));
+  };
+  const completer = (l, c) => {
+    for (const [a, b] of Object.entries(c)) if (!l[a] && b) l[a] = b;
+    if (c.suivi && c.instagram && !l.igSuivi) { l.instagram = c.instagram; l.igSuivi = true; } // compte suivi par Teufy : prime sur un identifiant trouvé sur le web
+    c.fusionne = true;
+  };
+  for (const c of K) {
+    const l = L.find((x) => (x.instagram && x.instagram === c.instagram) || (x.nom && norm(x.nom) === norm(c.nom) && memeVille(x, c)))
+      || L.find((x) => memePartenaire(x, c));
+    if (l) completer(l, c);
+  }
+  const connu = (x) => !!(x.ville || x.categorie);
+  const tous = [...L, ...K.filter((c) => !c.fusionne)].filter((x) => nomPartenaireLisible(x.nom));
+  // Doublons restants : deux fiches connues de même nom de base et même ville → une seule ; puis une fiche sans ville ni type
+  // au nom d'une fiche gardée → fondue dans celle-ci (son logo complète la fiche s'il lui manque une image).
+  const memeNom = (a, b) => (nomDeBase(a.nom) && nomDeBase(a.nom) === nomDeBase(b.nom)) || norm(a.nom) === norm(b.nom);
+  const garde = [];
+  for (const x of [...tous.filter(connu), ...tous.filter((y) => !connu(y))]) {
+    const autre = garde.find((g) => memePartenaire(g, x)) || (!connu(x) && garde.find((g) => memeNom(g, x)));
+    if (autre) completer(autre, x); else garde.push(x);
+  }
+  return garde.map(({ fusionne, suivi, igSuivi, ...x }) => x);
 }
 
 // --- Clubs et bars de la Côte d'Azur et du Var : annuaire (recherche web, partenaires, lieux de l'agenda) et tendance
@@ -1028,6 +1070,7 @@ const trad = (lang, x) => {
   let v = TR.cache[`${lang}|${h(x)}`];
   // Traduction rendue avec des entités (« R&amp;B ») d'un texte qui n'en avait pas : décodée (sinon « R&amp;amp;B » à l'écran).
   if (v && !/&(amp|lt|gt|quot);/.test(x)) v = v.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+  if (v && lang === 'ar') v = nettoyerTradAr(v); // panel tour 29 : aussi sur les traductions déjà en cache
   if (v) return sansNoteInterne(v); // panel tour 25 : jamais une note interne traduite (« secondo Privateaser »)
   (TR.manque[lang] ||= new Set()).add(x);
   (TR.restesFr[lang] ||= new Set()).add(x);
@@ -1043,7 +1086,9 @@ const attrFr = (lang, x) => (lang !== 'fr' && x && TR.restesFr[lang]?.has(x) ? '
 // arabe, n'entre jamais dans le cache (sinon le robot y réécrit du français, qui ne serait plus jamais retraduit).
 // Panel tour 26 (contrôle qualité : « Côte d'Azur » restait en lettres latines dans une traduction arabe du robot) : le nom de la
 // région est toujours écrit en arabe, à l'entrée dans le cache et à sa lecture (le robot réécrit le fichier au passage suivant).
-export const nettoyerTradAr = (v) => String(v).replace(/(?:ساحل\s+)?(?:la\s+)?C[ôo]te\s+d[’'`]\s?Azur/gi, 'الكوت دازور');
+// Panel tour 29 (autres, /ar/ Amazónico : « (smart‑élégant) » laissé en français, « جائزة الجائزة الكبرى » = « prix du Grand Prix ») :
+// la tenue entre parenthèses en lettres latines est retirée (la phrase arabe la dit déjà) et le Grand Prix s'écrit « الجائزة الكبرى ».
+export const nettoyerTradAr = (v) => String(v).replace(/\s*[(（]\s*[«"“]?\s*smart[^()（）]*[)）]/gi, '').replace(/جائزة\s+الجائزة\s+الكبرى/g, 'الجائزة الكبرى').replace(/(?:ساحل\s+)?(?:la\s+)?C[ôo]te\s+d[’'`]\s?Azur/gi, 'الكوت دازور');
 export function nettoyerCacheTrad(cache) { for (const k of Object.keys(cache)) if (k.startsWith('ar|') && typeof cache[k] === 'string') cache[k] = nettoyerTradAr(cache[k]); return cache; }
 export function traductionValable(lang, fr, trad) {
   if (typeof trad !== 'string' || !trad.trim()) return false;
@@ -1317,7 +1362,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // (démentie, ou fiche encore en ligne mais plus au programme). La page d'une actu écartée est supprimée plus bas.
   const actusLues = lire(path.join(ROOT, 'contenus', 'actus.json'), []).map((a) => actuSure(a, nomsComptes()))
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
-    .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` }));
+    .map((a) => ({ ...a, id: `${slug(a.titreOrigine || a.titre)}-${String(a.date).slice(0, 10)}` })); // adresse stable même si le titre perd un adjectif creux
   const triActus = filtrerActus(actusLues, { retirees: soireesRetirees(soirees, now), now }); // panel tour 16 : actus d'événements passés après les autres
   for (const x of triActus.ecartees) log(`Site : actu « ${x.titre} » écartée (${x.raison})`);
   const actus = await imagesActus(triActus.actus, { soirees, hist });
@@ -1887,7 +1932,7 @@ export const ETAPE_INFOS = { fr: 'Clique sur « {b} », puis prends ta place sur
 export const ETAPE_SANS_LIEN = { fr: 'Prends ta place sur la billetterie de la soirée', en: 'Get your ticket from the event’s ticket office', it: 'Prendi il biglietto sulla biglietteria della serata', es: 'Compra tu entrada en la taquilla de la fiesta', zh: '在活动的售票页面购票', ar: 'احجز تذكرتك من شباك تذاكر الحفلة' };
 export const etapeBillet = (s, t, tr = (x) => x) => { const lang = langDe(t);
   if (!s || (lienBilletDe(s) && s.prix !== 0)) return tr('Clique sur « Billets »');
-  if (lienBilletDe(s) || s.url || s.instagram) return (ETAPE_INFOS[lang] || ETAPE_INFOS.fr).replace('{b}', t.infos || 'Infos');
+  if (lienBilletDe(s) || s.url || s.instagram) return (ETAPE_INFOS[lang] || ETAPE_INFOS.fr).replace('{b}', libelleInfos(s, t));
   return ETAPE_SANS_LIEN[lang] || ETAPE_SANS_LIEN.fr; };
 const blocPromo = (c, t, tr, s) => `<div class="code-promo">
   <p class="pied-titre">${esc(t.codePromo)}${c.partenaire ? ` · ${esc(tr('offert par'))} <a href="https://www.instagram.com/${esc(c.partenaire)}/" target="_blank" rel="noopener">${esc(c.partenaire_nom || `@${c.partenaire}`)}</a>` : ''}</p>
@@ -2280,7 +2325,11 @@ const casseMots = (x) => { const lettres = x.replace(/[^\p{L}]/gu, ''); const mi
     // seul entre deux noms devient le signe « × » (collaboration). Les mots ne changent pas.
     .replace(/(?<![\p{L}\p{N}])Dj(s?)(?![\p{L}\p{N}])/gu, 'DJ$1').replace(/(?<![\p{L}\p{N}])[Bb]2[Bb](?![\p{L}\p{N}])/gu, 'B2B')
     .replace(/(?<=[\p{L}\p{N}'’)]) X (?=[\p{Lu}\p{N}])/gu, ' × '); };
-export const casseTitre = (nom = '') => { const x = casseMots(String(nom || '')); const lettres = x.replace(/[^\p{L}]/gu, '');
+// Panel tour 29 (concurrents, organisateurs : « Rim'k » dans le titre, « Rim'K » dans le texte) : le nom officiel d'un artiste dont
+// la lettre après l'apostrophe est une capitale garde sa casse, quelle que soit la règle générale.
+const NOMS_OFFICIELS = [[/(?<![\p{L}])Rim(['’])k(?![\p{L}])/giu, "Rim$1K"]];
+export const casseTitre = (nom = '') => NOMS_OFFICIELS.reduce((x, [re, r]) => x.replace(re, r), casseTitre0(nom));
+const casseTitre0 = (nom = '') => { const x = casseMots(String(nom || '')); const lettres = x.replace(/[^\p{L}]/gu, '');
   if (!/\p{Lu}{4}/u.test(x)) return x;
   const toutCap = lettres.length >= 3 && lettres === lettres.toUpperCase();
   const propre = (w) => w.split(/([-'’.])/).map((p) => (/^\p{Lu}+$/u.test(p) ? p.charAt(0) + p.slice(1).toLowerCase() : p)).join('').replace(/(['’])S\b/g, '$1s');
@@ -2592,6 +2641,11 @@ export const RESERVER_GRATUIT = { fr: 'Réserver (gratuit)', en: 'Book (free)', 
 export const VOIR_ANNONCE = { fr: "Voir l'annonce", en: 'See the post', it: "Vedi l'annuncio", es: 'Ver el anuncio', zh: '查看公告', ar: 'عرض الإعلان' };
 export const INFOS_INSTAGRAM = { fr: 'Infos sur Instagram', en: 'Info on Instagram', it: 'Info su Instagram', es: 'Info en Instagram', zh: 'Instagram 上的信息', ar: 'معلومات على Instagram' };
 export const estLienInstagram = (u) => /^https?:\/\/(www\.)?instagram\.com\//i.test(String(u || ''));
+// Panel tour 29 (organisateurs : 21 fiches dont le bouton « Infos » ouvrait Instagram sans le dire) : vers Instagram, le bouton
+// dit où il mène : « Voir sur Instagram » (logo Instagram en plus).
+export const VOIR_INSTAGRAM = { fr: 'Voir sur Instagram', en: 'See on Instagram', it: 'Vedi su Instagram', es: 'Ver en Instagram', zh: '在 Instagram 上查看', ar: 'شاهد على Instagram' };
+export const lienInfosDe = (s) => lienBilletDe(s) || s.url || (s.instagram ? `https://www.instagram.com/${s.instagram}/` : '');
+export const libelleInfos = (s, t) => (estLienInstagram(lienInfosDe(s)) ? (VOIR_INSTAGRAM[langDe(t)] || VOIR_INSTAGRAM.fr) : (t.infos || 'Infos'));
 export const PUBLICATION_INSTA = /^https?:\/\/(www\.)?instagram\.com\/(?:[A-Za-z0-9._]+\/)?(p|reel|reels|tv)\/[A-Za-z0-9_-]+/i;
 export const ENTREE_LIBRE = { fr: 'Entrée libre', en: 'Free entry', it: 'Ingresso libero', es: 'Entrada libre', zh: '免费入场', ar: 'دخول حر' };
 // Panel tour 16 (Bandol : « Réserver (gratuit) » vers une fiche d'office de tourisme où l'on ne réserve rien) : un agenda ou un site
@@ -2606,8 +2660,8 @@ const boutonBillets = (s, t, { L = null } = {}) => { const b = lienBilletDe(s); 
   // Panel tour 16 (jeunes : « Infos » et « Voir l'annonce » mélangés dans la même liste) : une seule règle, trois libellés :
   // « Billets » (billetterie payante), « Réserver (gratuit) » (billetterie gratuite), « Infos » pour tout autre lien. Vers Instagram
   // (publication ou profil), le même « Infos » porte le logo Instagram et le dit au lecteur d'écran (on sait où l'on va).
-  if (b || s.url || s.instagram) { const u = b || s.url || `https://www.instagram.com/${s.instagram}/`, ig = estLienInstagram(u);
-    return `<a class="bouton contour bouton-infos${ig ? ' vers-instagram' : ''}" href="${esc(u)}" target="_blank" rel="noopener"${nomAcc(ig ? (INFOS_INSTAGRAM[lang] || INFOS_INSTAGRAM.fr) : infos, s)}>${ig ? ICO_IG : ''}${esc(infos)}</a>`; }
+  if (b || s.url || s.instagram) { const u = b || s.url || `https://www.instagram.com/${s.instagram}/`, ig = estLienInstagram(u), lib = libelleInfos(s, t);
+    return `<a class="bouton contour bouton-infos${ig ? ' vers-instagram' : ''}" href="${esc(u)}" target="_blank" rel="noopener"${nomAcc(lib, s)}>${ig ? ICO_IG : ''}${esc(lib)}</a>`; }
   const suivre = L?.instagram && /^[A-Za-z0-9._]{1,30}$/.test(L.instagram) ? `<a class="lien-orga" href="https://www.instagram.com/${esc(L.instagram)}/" target="_blank" rel="noopener">${esc((SUIVRE_ANNONCE[lang] || SUIVRE_ANNONCE.fr)(L.instagram))}</a>` : '';
   const texte = s.prix === 0 ? (ENTREE_LIBRE[lang] || ENTREE_LIBRE.fr) : (PAS_BILLETS[lang] || PAS_BILLETS.fr);
   return `<span class="pas-billets${s.prix === 0 ? ' entree-libre' : ''}">${esc(texte)}</span>${suivre}`; };
@@ -4069,8 +4123,25 @@ function pageActus({ lang, t, tr, base, compte, T, chemin, actus, maj }) {
 <section class="bloc-large reveal"><h2 class="vh">${esc(t.actus)}</h2>${actus.length ? `<div class="actus">${actus.map((a, i) => `<a class="actu${i === 0 ? ' une' : ''}" href="${base}${pre(lang)}actus/${a.id}/" style="--i:${i % 6}"><span class="actu-img${a.visuel ? ' visuel' : ''}"${ratioActu(a)}>${imageActu(a, { base, sizes: i === 0 ? '(min-width:980px) 560px, 92vw' : undefined, ...(i === 0 ? { attrs: 'decoding="async" fetchpriority="high"' } : {}) })}</span><p class="genre">${esc(dateActu(a, t))}${a.ville ? ` · ${esc(tr(a.ville))}` : ''}</p><h3>${esc(tr(a.titre))}</h3><p>${esc(tr(a.chapo))}</p><b>${esc(t.lire)} →</b></a>`).join('')}</div>` : `<p class="vide">${esc(t.actusVide)}</p>`}</section>`;
   return gabarit({ lang, t, titre: t.actusTitre, description: t.actusDesc, chemin, base, corps, compte, maj, image: actus.find((a) => a.image_site)?.image_site, ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [t.actus, chemin]])] });
 }
-function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj }) {
+// Panel tour 29 (concurrents : l'actu « retour d'Alonzo au Naya Club le 11/12 » n'avait ni lien vers le lieu partenaire ni vers une
+// fiche, et la soirée n'est pas dans l'agenda) : une actu renvoie à la page du lieu qu'elle nomme (nom propre du lieu dans le titre
+// ou le chapô, même ville, un seul lieu possible) ; si elle annonce une date à venir sans fiche dans l'agenda, elle le dit.
+const MOTS_LIEU_ACTU = new Set(['club', 'nightclub', 'klub', 'bar', 'pub', 'beach', 'plage', 'restaurant', 'rooftop', 'lounge', 'cafe', 'the', 'les', 'des', 'chez', 'nice', 'cannes', 'antibes', 'monaco', 'monte', 'carlo', 'toulon', 'juan', 'pins', 'saint', 'palais', 'salle', 'casino', 'hotel', 'vieux', 'port']);
+export function lieuDeLActu(a = {}, lieux = []) {
+  const texte = ` ${sansAccent(`${a.titre || ''} ${a.chapo || ''}`).replace(/[^a-z0-9]+/g, ' ')} `;
+  const ok = (lieux || []).filter((l) => {
+    if (!l?.slug || !l.nom) return false;
+    const mots = sansAccent(l.nom).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !MOTS_LIEU_ACTU.has(w) && !/^\d+$/.test(w));
+    if (!mots.length || !mots.every((w) => texte.includes(` ${w} `))) return false;
+    return !a.ville || !l.ville || sansAccent(a.ville).replace(/[^a-z]/g, '') === sansAccent(l.ville).replace(/[^a-z]/g, '');
+  });
+  return ok.length === 1 ? ok[0] : null;
+}
+export const datesAVenirSansFiche = (a = {}, now = new Date()) => (a.soiree ? [] : datesActuSoiree(a).filter((d) => d >= new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now)));
+export const PAS_ENCORE_AGENDA = "Cette date n'est pas encore dans l'agenda Teufy : vérifie auprès du lieu avant d'y aller.";
+function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj, lieux, now = new Date() }) {
   const autres = actus.filter((x) => x.id !== a.id).slice(0, 3);
+  const L = lieuDeLActu(a, lieux), sansFiche = datesAVenirSansFiche(a, now).length > 0;
   const corps = `<article class="article">
   <nav class="ariane"><a href="${base}${pre(lang)}">Teufy</a> › <a href="${base}${pre(lang)}actus/">${esc(t.actus)}</a> › <span>${esc(tr(a.titre))}</span></nav>
   <p class="genre">${esc(t.publie.replace('{d}', dateActu(a, t)))}${a.ville ? ` · ${esc(tr(a.ville))}` : ''}</p>
@@ -4079,7 +4150,8 @@ function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj }) {
   <p class="actu-partage">${boutonPartage(t.partager)}<span>${esc(t.partager)}</span></p>
   ${a.image_site ? `<figure class="actu-figure${a.visuel ? ' visuel' : ''}">${imageActu(a, { base, cadre: false, sizes: '(min-width:760px) 680px, 92vw', attrs: 'decoding="async"' })}${a.illustration ? `<figcaption>${esc(tr("Photo d'illustration"))}</figcaption>` : ''}</figure>` : ''}
   ${a.paragraphes.map((p) => `<p>${esc(tr(p))}</p>`).join('\n  ')}
-  ${a.soiree ? `<p><a class="bouton" href="${base}${pre(lang)}soiree/${encodeURIComponent(a.soiree)}/">${esc(t.voir)}</a></p>` : ''}
+  ${sansFiche ? `<p class="actu-agenda petit">${esc(tr(PAS_ENCORE_AGENDA))}</p>` : ''}
+  ${a.soiree || L ? `<p class="actu-liens">${a.soiree ? `<a class="bouton" href="${base}${pre(lang)}soiree/${encodeURIComponent(a.soiree)}/">${esc(t.voir)}</a>` : ''}${L ? `<a class="bouton${a.soiree ? ' contour' : ''}" href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/">${esc(`${t.voirLieu || tr('Voir le lieu')} : ${L.nom}`)}</a>` : ''}</p>` : ''}
   ${/^https:\/\/(www\.)?instagram\.com\//.test(a.insta || '') ? `<p><a class="bouton" href="${esc(a.insta)}" target="_blank" rel="noopener">${esc(t.voirInsta)}</a></p>` : ''}
   <p class="source">${esc(t.source)} : ${(() => { const dom = (() => { try { return new URL(a.source).hostname.replace(/^www\./, ''); } catch { return a.source; } })(); /* 28/11/2026 : un lien vers une image ou la page d'accueil d'un site n'est pas une source : nom du site sans lien */ const vrai = /^https?:\/\//.test(a.source || '') && !/\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(a.source) && !/^https?:\/\/[^/]+\/?(\?.*)?$/.test(a.source); return vrai ? `<a href="${esc(a.source)}" target="_blank" rel="noopener nofollow">${esc(dom)}</a>` : esc(dom); })()}</p>
 </article>
@@ -4592,6 +4664,8 @@ function pageCode({ lang, t, tr, base, compte, T, chemin, maj, code, soirees }) 
   return gabarit({ lang, t, titre: tr(`Code promo ${code.code} : ${code.remise} sur les soirées ${nom} · Teufy`), description: trv(tr, `${code.remise} avec le code ${code.code} sur {n} soirées ${nom}. ${code.description || ''}`, { n: soirees.length }), chemin, base, corps, compte, maj, ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [tr('Avantages'), 'avantages/'], [code.code, chemin]])] });
 }
 
+export const AV_PEU_UN = "1 offre en ce moment, réservée aux lecteurs de Teufy : il suffit de montrer Teufy sur place. Proposer un avantage est un choix libre de chaque partenaire, la liste s'allonge au fil de leurs offres.";
+export const AV_PEU_PLURIEL = "{n} offres en ce moment, réservées aux lecteurs de Teufy : il suffit de montrer Teufy sur place. Proposer un avantage est un choix libre de chaque partenaire, la liste s'allonge au fil de leurs offres.";
 function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, soirees }) {
   // Refonte 13/11/2026 (directeur : « la page ne donne pas envie, mets les logos, l'adresse, mets en avant les partenaires
   // et leurs soirées ») : une carte par partenaire, photo et logo, adresse, ouvert ce soir, prochaines soirées.
@@ -4632,8 +4706,14 @@ function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, 
       liste: (soirees || []).filter((x) => promoDe(x) === c) })),
   ];
   const n = cartes.length;
-  const corps = `${heroCourt({ partage: t.partager, base, photo: null, alt: tr('Avantages'), etiquette: tr('Avantages Teufy'), h1: tr('Les <em>avantages</em> Teufy'), p: esc(`${n ? trv(tr, n > 1 ? '{n} offres en ce moment : ' : '1 offre en ce moment : ', { n }) : ''}${tr("codes promo, entrées gratuites… Réservés aux lecteurs de Teufy chez nos partenaires de la Côte d'Azur et du Var. Il suffit de montrer Teufy sur place.")}`) })}
-<section class="bloc-large" id="liste-avantages"><h2 class="vh">${esc(tr('Avantages Teufy'))}</h2>${n ? `<ol class="av-mode"><li><b>1</b>${esc(tr('Choisis ton avantage'))}</li><li><b>2</b>${esc(tr('Montre cette page ou notre Instagram sur place (ou colle le code)'))}</li><li><b>3</b>${esc(tr('Profite, c\'est offert par le partenaire'))}</li></ol><div class="fiches avantages-grille">${cartes.join('')}</div>` : `<p class="vide">${esc(tr('Les premiers avantages arrivent : les établissements partenaires sont en train de créer leurs offres. Reviens vite, ou suis @teufy_official pour être prévenu.'))}</p>`}</section>
+  // Panel tour 29 (organisateurs : « 1 offre en ce moment » sous « 200+ partenaires », la page paraît vide) : avec peu d'offres,
+  // on dit honnêtement que proposer un avantage est un choix libre de chaque partenaire, et une carte « Ton lieu ici » invite à
+  // proposer le sien. Aucune offre inventée.
+  const peu = n > 0 && n < 3;
+  const chapo = peu ? trv(tr, n > 1 ? AV_PEU_PLURIEL : AV_PEU_UN, { n }) : `${n ? trv(tr, n > 1 ? '{n} offres en ce moment : ' : '1 offre en ce moment : ', { n }) : ''}${tr("codes promo, entrées gratuites… Réservés aux lecteurs de Teufy chez nos partenaires de la Côte d'Azur et du Var. Il suffit de montrer Teufy sur place.")}`;
+  const carteTonLieu = peu ? `<article class="fiche-lieu avantage-carte av-ton-lieu"><div class="fiche-corps"><p class="av-offre">${esc(tr('Ton lieu ici'))}</p><h3>${esc(tr('Propose ton avantage'))}</h3><p>${esc(tr("Bar, club, activité : propose une offre aux lecteurs de Teufy. C'est gratuit."))}</p><p class="fiche-liens"><a class="bouton petit" href="${base}${pre(lang)}partenaires/#avantage">${esc(tr('Proposer un avantage'))}</a></p></div></article>` : '';
+  const corps = `${heroCourt({ partage: t.partager, base, photo: null, alt: tr('Avantages'), etiquette: tr('Avantages Teufy'), h1: tr('Les <em>avantages</em> Teufy'), p: esc(chapo) })}
+<section class="bloc-large" id="liste-avantages"><h2 class="vh">${esc(tr('Avantages Teufy'))}</h2>${n ? `<ol class="av-mode"><li><b>1</b>${esc(tr('Choisis ton avantage'))}</li><li><b>2</b>${esc(tr('Montre cette page ou notre Instagram sur place (ou colle le code)'))}</li><li><b>3</b>${esc(tr('Profite, c\'est offert par le partenaire'))}</li></ol><div class="fiches avantages-grille">${cartes.join('')}${carteTonLieu}</div>` : `<p class="vide">${esc(tr('Les premiers avantages arrivent : les établissements partenaires sont en train de créer leurs offres. Reviens vite, ou suis @teufy_official pour être prévenu.'))}</p>`}</section>
 <section class="bloc-large"><h2>${tr('Tu as un bar, un club, une <em>activité</em> ?')}</h2><p class="grand-texte">${esc(tr("Propose un avantage aux lecteurs de Teufy : c'est gratuit, on le met en avant ici et dans nos stories."))}</p><p class="cta"><a class="bouton" href="${base}${pre(lang)}partenaires/#avantage">${esc(tr('Proposer un avantage'))}</a><a class="bouton contour" href="${base}${pre(lang)}partenaires/#tarifs">${esc(tr('Voir les formules'))}</a></p></section>`;
   return gabarit({ lang, t, titre: tr('Avantages Teufy : codes promo et offres des bars et clubs de la Côte d\'Azur'), description: tr("Codes promo et entrées gratuites réservés aux lecteurs de Teufy dans les bars, clubs et activités de la Côte d'Azur et du Var."), chemin, base, corps, compte, maj, ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [tr('Avantages'), chemin]])] });
 }
@@ -4875,7 +4955,7 @@ const etapes = (l, tr) => `<ol class="etapes">${l.map(([a, b], i) => `<li style=
 const CONTACTS = {
   partenaire: ['Envoie ta soirée ou ton lieu', "Remplis ces quelques lignes : on prépare ton message, tu n'as plus qu'à l'envoyer. Réponse en général sous 24 h.", 'Ton lieu ou ta soirée, tes prochaines dates, ton lien de billetterie…', 'Demande de partenariat'],
   ambassadeur: ['Postule maintenant', "Deux minutes suffisent : on prépare ta candidature, tu n'as plus qu'à l'envoyer.", 'Ton âge, ton école ou ton travail, et en deux phrases pourquoi tu veux représenter Teufy…', 'Candidature ambassadeur'],
-  bde: ['Parlez-nous de votre soirée', "Quelques lignes suffisent : on prépare votre message, vous n'avez plus qu'à l'envoyer.", 'Votre école ou association, la date, le type de soirée, le nombre de participants…', 'Soirée BDE / association'],
+  bde: ['Parle-nous de ta soirée', "Quelques lignes suffisent : on prépare ton message, tu n'as plus qu'à l'envoyer.", 'Ton école ou association, la date, le type de soirée, le nombre de participants…', 'Soirée BDE / association'], // panel tour 29 : « tu » partout
 };
 // 08/12/2026 (panel tour 4, organisateurs) : le brouillon d'envoi de soirée n'avait que 4 champs (ni date, ni billetterie, ni
 // affiche) : il demande maintenant la date, le lien de billetterie et l'affiche, repris ligne par ligne dans le message préparé
@@ -4924,7 +5004,7 @@ export const champMotif = (lang = 'fr') => { const [lab, vide, l] = MOTIFS_CONTA
 const blocContact = ({ tr, handle, email, type, lang = 'fr' }) => { const [h, p, ph, objet] = CONTACTS[type]; const ig = `https://ig.me/m/${esc(handle)}`; return `<section class="bloc-large contact-pro" id="contact">
   <h2>${esc(tr(h))}</h2><p class="intro">${esc(tr(p))}</p>
   <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-manque-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[0])}" data-exemple-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[1])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : ''} novalidate>
-    <label class="large"><span>${esc(tr(type === 'ambassadeur' ? 'Ton prénom et ton nom' : type === 'bde' ? 'Votre école ou association' : 'Ton nom ou celui de ton lieu'))}</span><input name="nom" autocomplete="name" required></label>
+    <label class="large"><span>${esc(tr(type === 'ambassadeur' ? 'Ton prénom et ton nom' : type === 'bde' ? 'Ton école ou association' : 'Ton nom ou celui de ton lieu'))}</span><input name="nom" autocomplete="name" required></label>
     <label><span>${esc(tr('Ton compte Instagram'))}</span><input name="insta" dir="ltr" placeholder="@" autocomplete="off" autocapitalize="off"></label>
     <label><span>${esc(tr('Ville'))}</span><input name="ville" autocomplete="address-level2"></label>
     ${type === 'partenaire' ? `${champMotif(lang)}
@@ -5010,9 +5090,19 @@ const blocTarifs = ({ tr, T, base, lang, t }) => {
 const ctaForm = (tr, handle) => `<p class="cta"><a class="bouton" href="#contact">${esc(tr('Remplir le formulaire'))} ↑</a><a class="bouton contour" href="https://ig.me/m/${esc(handle)}" target="_blank" rel="noopener">${ICO_IG}<span>${esc(tr('Écrire sur Instagram'))}</span></a></p>`;
 const ctaIg = (handle, texte, email) => `<p class="cta"><a class="bouton" href="https://ig.me/m/${esc(handle)}" target="_blank" rel="noopener">${esc(texte)}</a>${email ? `<a class="bouton contour" href="mailto:${esc(email)}">${esc(email)}</a>` : ''}</p>`;
 
+// FAQ de la page Partenaires : les prix du post et de la story viennent des formules affichées (config.json), jamais d'un texte figé.
+export const faqPartenaire = (T = {}, tr = (x) => x, t = {}) => {
+  const F = (k) => (T.tarifs?.formules || []).find((f) => f.cle === k && Number(f.prix) > 0);
+  const eur = (n) => `${new Intl.NumberFormat(t.locale || 'fr-FR', { maximumFractionDigits: 2 }).format(n)} €`;
+  return PARTENAIRE.faq.map(([q, r]) => {
+    if (/\{post\}/.test(r)) return [tr(q), F('post') && F('story') ? trv(tr, r, { post: eur(F('post').prix), story: eur(F('story').prix) }) : tr(FAQ_PAYANT_SANS_PRIX)];
+    return [tr(q), tr(r)];
+  });
+};
+export const FAQ_PAYANT_SANS_PRIX = "L'ajout de ta soirée dans l'agenda est gratuit. Les formules payantes sont présentées plus haut ; reel ou campagne sur devis.";
 function pagePartenaire({ lang, t, tr, base, compte, T, chemin, maj, partenaires }) {
   const C = PARTENAIRE, handle = compte.replace(/^@/, '');
-  const faq = C.faq.map(([q, r]) => [tr(q), tr(r)]);
+  const faq = faqPartenaire(T, tr, t);
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, logos: (partenaires || []).filter((x) => x.fichier).slice(0, 12).map((x) => x.fichier), alt: t.partenaires, etiquette: tr(C.etiquette), h1: tr(C.h1), p: esc(tr(C.chapo)), actions: `<a class="bouton" href="#tarifs">${esc(tr('Voir les tarifs'))}</a><a class="bouton contour" href="#contact">${esc(tr('Envoyer ma soirée (gratuit)'))}</a>` })}
 ${blocTarifs({ tr, T, base, lang, t })}
 ${blocAvantage({ tr, handle, email: T.email })}
@@ -5020,9 +5110,8 @@ ${blocContact({ tr, handle, email: T.email, type: 'partenaire', lang })}
 ${vitrine({ t, tr, base, partenaires, T })}
 <section class="bloc-large reveal"><h2>${tr(C.pourquoiH2)}</h2>${cartesTexte(C.pourquoi, tr)}</section>
 <section class="bloc-large reveal"><h2>${tr(C.offreH2)}</h2>${cartesTexte(C.offre, tr)}</section>
-<section class="bloc-large reveal"><h2>${tr(C.pourQuiH2)}</h2><p class="liens-styles">${C.pourQui.map((x) => `<span class="puce">${esc(tr(x))}</span>`).join('')}</p></section>
-<section class="bloc-large reveal"><h2>${tr(C.etapesH2)}</h2>${etapes(C.etapes, tr)}${ctaForm(tr, handle)}</section>
-${blocFaq(t.faqH, faq)}`;
+<section class="bloc-large reveal"><h2>${tr(C.pourQuiH2)}</h2><p class="liens-styles">${C.pourQui.map((x) => `<span class="puce">${esc(tr(x))}</span>`).join('')}</p>${ctaForm(tr, handle)}</section>
+${blocFaq(t.faqH, faq)}`; // panel tour 29 : un seul « Comment ça marche » (les étapes des formules, plus haut)
   return gabarit({ lang, t, titre: tr(C.titre), description: tr(C.desc), chemin, base, corps, compte, maj, image: 'site/img/lasers.jpg', ld: [...ldOrganisation(T, compte, t, lang), ldFaq(faq), fil(lang, [['Teufy', ''], [t.partenaires, chemin]])] });
 }
 function pageAmbassadeur({ lang, t, tr, base, compte, T, chemin, maj, posts }) {
@@ -5327,15 +5416,33 @@ const nomsComptes = () => (NOMS_COMPTES ??= Object.fromEntries(Object.entries(li
 // (« places limitées », « réserver rapidement ») aussi (règle du directeur). Règle dans le code : le robot réécrit actus.json.
 const RE_RENVOI_ABSENT = /\b(?:(?:le|au|du|via le|sur le|par le) (?:num[ée]ro|t[ée]l[ée]phone|lien|contact|formulaire|code)(?: de r[ée]servation)? (?:indiqu[ée]|mentionn[ée]|ci-dessous|ci-dessus|fourni|en bio|dans la bio|en story)|lien en bio|dans (?:la|leur|sa) bio|ci-dessous|ci-dessus|en story|swipe)(?![a-z0-9à-ÿ])/i;
 const RE_TEL = /(?:\+33|\+377|\b0[1-9])(?:[\s.-]?\d{2}){4}\b|\+377\s?\d{2}(?:[\s.-]?\d{2}){3}/;
-const RE_RARETE_ACTU = /places?\s+limit[ée]es?|nombre\s+de\s+places\s+limit|r[ée]server\s+(?:vite|rapidement)|d[ée]p[êe]che[sz]?-(?:toi|vous)|derni[èe]res?\s+places|tr[èe]s\s+demand[ée]e?/i;
+const RE_RARETE_ACTU = /places?\s+(?:sont\s+)?limit[ée]es?|nombre\s+de\s+places\s+limit|r[ée]server\s+(?:vite|rapidement)|d[ée]p[êe]che[sz]?-(?:toi|vous)|derni[èe]res?\s+places|tr[èe]s\s+demand[ée]e?/i;
+// Panel tour 29 (concurrents, /actus/ : « renforce la position du Naya Club comme lieu de référence », « festival techno XXL »,
+// « repère incontournable », « promet une ambiance immersive ») : le jugement inventé par le rédacteur automatique est retiré par
+// une règle du code (sans IA). Une phrase qui n'est qu'un jugement est supprimée ; un adjectif creux est retiré de la phrase,
+// les faits (date, lieu, artistes, horaires) restent.
+const RE_PHRASE_JUGEMENT = new RegExp([
+  String.raw`\brenfor(?:ce|cent|cer|[cç]ant)\s+(?:sa|la|leur|son|l['’])\s*(?:position|attractivit[ée]|r[ée]putation|statut|place|image|rayonnement)`,
+  String.raw`\bconfirme(?:nt|r)?\s+(?:la\s+place|sa\s+place|son\s+r[ôo]le|le\s+statut|son\s+statut|l['’][ée]mergence)`,
+  String.raw`\bfait\s+figure\s+de\s+r[ée]f[ée]rence\b`,
+  String.raw`\breste\s+une?\s+(?:salle|adresse|lieu|valeur|r[ée]f[ée]rence)\s+(?:incontournable|s[ûu]re|phare|majeure?)`,
+  String.raw`\bconsid[ée]r[ée]e?s?\s+comme\s+(?:l['’]une?|le|la|un|une)\s+(?:des\s+)?(?:plus|meilleur|principa|grand|r[ée]f)`,
+  String.raw`\b(?:lieu|label|salle|club|adresse|rendez-vous|r[ée]f[ée]rence)\s+(?:de|d['’])\s*r[ée]f[ée]rence\b`,
+  String.raw`\best\s+(?:reconnue?s?|r[ée]put[ée]e?s?)\s+pour\b`,
+  String.raw`\bpromet(?:tent)?\s+(?:de\s+|d['’])?(?:une?\s+|des\s+|d['’])?(?:\S+\s+){0,2}?(?:soir[ée]es?|ambiances?|[ée]nergie|exp[ée]rience|parcours|techno|moments?|nuits?|attirer|renforcer|vibrer|faire)`,
+  String.raw`\bpromet(?:tent)?\s+(?:une?\s+)?(?:soir[ée]e|nuit)\b`,
+].join('|'), 'i');
+const RE_ADJ_CREUX = /\s*(?:\ben format XXL\b|\bXXL\b|\bexceptionnel(?:le)?s?\b|\bincontournables?\b|\bimmanquables?\b|\bl[ée]gendaires?\b|\bmythiques?\b|\bembl[ée]matiques?\b|\bimmersi(?:f|ve|fs|ves)\b)/gi;
+export const sansAdjectifCreux = (x = '') => String(x || '').replace(/\bla plus grande (soir[ée]e|f[êe]te|nuit)\b/gi, 'la $1').replace(/\b(lieux?|dates?|destinations?|rendez-vous|soir[ée]es?|adresses?|salles?) phares?\b/g, '$1').replace(/\s*\btr[èe]s attendue?s?\b/gi, '').replace(RE_ADJ_CREUX, '').replace(/,\s*promettant\b[^.!?…]*/gi, '').replace(/\s+([,.!?…:;])/g, (m, c) => (c === ':' || c === ';' ? ` ${c}` : c)).replace(/\s{2,}/g, ' ').trim();
+export const sansRemplissage = (texte = '') => String(texte || '').split(/(?<=[.!?…])\s+/).filter((p) => !RE_PHRASE_JUGEMENT.test(p)).map(sansAdjectifCreux).filter(Boolean).join(' ').trim();
 export const phrasesSures = (texte = '', a = {}) => { const tel = RE_TEL.test([a.chapo, ...(a.paragraphes || [])].join(' '));
-  return String(texte || '').split(/(?<=[.!?…])\s+/).filter((p) => !RE_RARETE_ACTU.test(p) && (tel || !RE_RENVOI_ABSENT.test(p))).join(' ').trim(); };
+  return sansRemplissage(String(texte || '').split(/(?<=[.!?…])\s+/).filter((p) => !RE_RARETE_ACTU.test(p) && (tel || !RE_RENVOI_ABSENT.test(p))).join(' ').trim()); };
 export function actuSure(a = {}, noms = {}) {
   const txt = (v, n = 400) => (typeof v === 'string' ? v.slice(0, n) : ''), lisible = (v, n) => sansPseudo(txt(v, n), noms);
   return {
     cle: txt(a.cle, 200), date: txt(a.date, 40), ajout: txt(a.ajout, 40), type: txt(a.type, 40),
     importance: Number.isFinite(a.importance) ? a.importance : 0, source: /^https?:\/\//.test(a.source || '') ? txt(a.source, 500) : '',
-    image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: lisible(a.titre, 200), chapo: lisible(a.chapo, 600),
+    image: /^https:\/\//.test(a.image || '') ? txt(a.image, 1000) : '', titre: sansAdjectifCreux(lisible(a.titre, 200)), titreOrigine: lisible(a.titre, 200), chapo: sansRemplissage(lisible(a.chapo, 600)),
     paragraphes: Array.isArray(a.paragraphes) ? a.paragraphes.filter((x) => typeof x === 'string').slice(0, 6).map((x) => phrasesSures(sansPseudo(x.slice(0, 1500), noms), a)).filter(Boolean) : [],
     ville: txt(a.ville, 60),
   };
@@ -5611,4 +5718,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy')
   .replace(/\b(verre|shooter|shot|cocktail|coupe)s? offert?s?/gi, 'entrée offerte');
 
-export const pourTests = { pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };
+export const pourTests = { pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde };

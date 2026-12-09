@@ -213,6 +213,12 @@ const FAUTES = [
   [/\bdes (\d)/g, 'dès $1'], [/\bDes (\d)/g, 'Dès $1'],
   [/\ba partir de\b/g, 'à partir de'], [/\bA partir de\b/g, 'À partir de'],
   [/\bjusqu'a\b/g, "jusqu'à"],
+  // Panel tour 29 (organisateurs, Mungo's HI FI : « un collectif local très attendu dans la scène Nice ») : tournure corrigée,
+  // « très attendu » (promesse non sourcée) retiré.
+  [/\s*\btr[èe]s attendue?s?\s+(?=dans la sc[èe]ne\b)/gi, ' '],
+  [/\bdans la sc[èe]ne (?:de )?(Nice|Cannes|Toulon|Monaco|Antibes|Marseille)\b/g, (m, v) => `de la scène ${{ Nice: 'niçoise', Cannes: 'cannoise', Toulon: 'toulonnaise', Monaco: 'monégasque', Antibes: 'antiboise', Marseille: 'marseillaise' }[v]}`],
+  [/\bdans la sc[èe]ne\b/g, 'de la scène'],
+  [/(\p{Ll})(['’])S(?![\p{L}])/gu, '$1$2s'], // « Mungo’S Hi Fi » → « Mungo’s Hi Fi » (« Rim'K » garde sa capitale)
 ];
 const ACCENTS = { soiree: 'soirée', soirees: 'soirées', entree: 'entrée', entrees: 'entrées', deja: 'déjà', acces: 'accès', debut: 'début', fete: 'fête', fetes: 'fêtes', annee: 'année', reveillon: 'réveillon', special: 'spécial', speciale: 'spéciale', ambiance_: 'ambiance', decembre: 'décembre', fevrier: 'février', aout: 'août', reserve: 'réservé', reservee: 'réservée', reservation: 'réservation', electronique: 'électronique', evenement: 'événement', evenements: 'événements', ecran: 'écran', etudiant: 'étudiant', etudiants: 'étudiants', etudiante: 'étudiante', etudiantes: 'étudiantes', theme: 'thème', premiere: 'première', derniere: 'dernière', tres: 'très', apres: 'après', bientot: 'bientôt', gratuite_: 'gratuite' };
 /** Corrige les fautes connues sans toucher au reste. */
@@ -330,7 +336,7 @@ export function titrePropre(e) {
 // Phrases creuses (« le before qui met le feu », « du tech-house qui fait vibrer la piste », « Deux DJs techno (non nommés) ») :
 // la tournure est retirée ; une phrase qui n'existe que pour elle part.
 const PROPOSITION_CREUSE = /\s*,?\s*(?:qui|pour)\s+(?:met|mettent|mettra|mettront|va mettre|vont mettre|fait|font|fera|feront|va faire|vont faire)\s+(?:le feu|vibrer)(?:\s+(?:[àa]|au|aux|sur)?\s*(?:la|le|les|l['’]|ton|ta|tes)?\s*(?:piste|dancefloor|club|salle|foule|nuit|soir[ée]e|sc[eè]ne|murs|public|c[oœ]urs?)\b)?/gi;
-const CREUX = /\benflamm|\b(?:met(?:tent|tra|tront)?|mettre)\s+le feu\b|\b(?:fait|font|fera|feront|faire)\s+vibrer\b|\bnon[\s-]nomm[ée]s?\b|\bnon identifi[ée]s?\b/i;
+const CREUX = /\benflamm|\b(?:met(?:tent|tra|tront)?|mettre)\s+le feu\b|\b(?:fait|font|fera|feront|faire)\s+vibrer\b|\bnon[\s-]nomm[ée]s?\b|\bnon identifi[ée]s?\b|\bpromet(?:tent)?\s+(?:une?|des)\s+(?:vibrations?|ambiances?|soir[ée]es?|nuits?|[ée]nergies?|exp[ée]riences?)\b|\bl['’]endroit id[ée]al\b/i; // panel tour 29 : promesses et jugements du rédacteur automatique
 // Tour 6 (08/12/2026) : « DJ SEVEN & DJ BL4KOS enflamment le Boka Club » (11 pages), « viennent enflammer le club », « rave
 // enflammées » : verbe neutre (« jouent au Boka Club »), adjectif retiré ; une autre tournure en « enflamm- » fait partir la phrase.
 const ART_LIEU = { le: 'au ', la: 'à la ', "l'": "à l'", 'l’': 'à l’', les: 'aux ' };
