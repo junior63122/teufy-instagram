@@ -62,7 +62,7 @@ test('fiche soirée : en-tête + barre Billets, sans doublons (Quand / Où / Pri
   assert.equal((m.match(/class="pas-billets">Billets pas encore annoncés<\/span>/g) || []).length, 1, 'en-tête seulement');
   assert.doesNotMatch(m, /class="barre-billets"/);
   assert.match(fiche({ ...S, url: 'https://shotgun.live/fr/events/x' }), /<div class="barre-billets" hidden>[^]*>Billets<\/a><\/div>/);
-  assert.match(m, /<span class="fc-prix">Prix non communiqué<\/span>/);
+  assert.match(m, /<span class="fc-prix fc-nc">Prix non communiqué<\/span>/); // panel tour 31 : en gris (absence d'info)
   assert.doesNotMatch(m, /Prix sur la billetterie/);
   assert.match(fiche({ ...S, url: 'https://shotgun.live/fr/events/x' }), /Prix sur la billetterie/);
   assert.match(css, /\.affiche-fiche \.vignette>b/);

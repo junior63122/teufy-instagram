@@ -31,7 +31,8 @@ test('panel28 1 : bilan dans la grille des formules (après Premium sur téléph
   const h = P.blocTarifs({ tr: (x) => x, T, base: '../', lang: 'fr', t: TXT.fr });
   const abos = h.slice(h.indexOf('<div class="abos">'), h.indexOf('<h3 class="tarifs-sous">'));
   assert.match(abos, /class="bilan-premium"/, 'le bilan est dans .abos');
-  assert.match(css, /\.abos>\.bilan-premium\{order:-1;margin-top:0\}/);
+  // Panel tour 31 (organisateurs) : sur téléphone, le bilan passe après les deux formules (Visibilité n'est plus 3 écrans plus bas).
+  assert.match(css, /\.abos>\.bilan-premium\{order:1;margin-top:0\}/);
   assert.match(css, /\.abo\.vedette\{order:-1/, 'Premium reste premier sur téléphone');
   assert.match(css, /@media\(min-width:860px\)\{\.abos>\.bilan-premium\{order:2;grid-column:1\/-1\}\}/);
   assert.doesNotMatch(css, /\.bilan-premium th,\.bilan-premium td\{[^}]*hyphens:auto/);
