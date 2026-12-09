@@ -40,6 +40,21 @@
       "url": "https://lomegaclub.business.site/",
       "le": "2026-12-09",
       "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
+    },
+    {
+      "url": "https://www.nikkibeach.com/sttropez/",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : HTTP 404/410"
+    },
+    {
+      "url": "https://le-truc-de-nice.business.site/",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : HTTP 404/410"
+    },
+    {
+      "url": "https://cave-les-vendanges.business.site/",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : HTTP 404/410"
     }
   ],
   "domaines": [
@@ -102,6 +117,31 @@
       "domaine": "bar-des-amis.fr",
       "le": "2026-12-09",
       "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "shapkobar.fr",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS"
+    },
+    {
+      "domaine": "lattraitmousse.com",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS"
+    },
+    {
+      "domaine": "brooklyn83.fr",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS"
+    },
+    {
+      "domaine": "vikings-bar.com",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS"
+    },
+    {
+      "domaine": "bedonuts-antibes.com",
+      "le": "2026-12-09",
+      "source": "veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS"
     }
   ]
 }

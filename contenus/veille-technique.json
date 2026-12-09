@@ -1,5 +1,5 @@
 {
- "le": "2026-12-09T07:12:15.644Z",
+ "le": "2026-12-09T18:59:34.516Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -164,12 +164,12 @@
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -231,22 +231,23 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-08T22:13:39.730Z",
-  "lus": 4,
-  "avec_soirees": 0,
+  "maj": "2026-12-09T10:18:29.459Z",
+  "lus": 6,
+  "avec_soirees": 1,
   "total": 16
  },
  "donnees": {
-  "semaine": 54,
-  "sans_heure": 12,
-  "sans_prix": 23,
-  "sans_affiche": 12,
+  "semaine": 61,
+  "sans_heure": 14,
+  "sans_prix": 28,
+  "sans_affiche": 15,
   "sans_billetterie": 5,
   "par_ville": {
-   "Nice": 27,
    "Toulon": 5,
+   "La Farlède": 1,
+   "Nice": 30,
    "Juan-les-Pins": 1,
-   "Cannes": 5,
+   "Cannes": 7,
    "La Garde": 2,
    "Mandelieu": 1,
    "Antibes": 3,
@@ -259,13 +260,19 @@
    "Valbonne": 1,
    "Vitrolles": 1,
    "Vars": 1,
-   "Côte d'Azur": 1
+   "Côte d'Azur": 1,
+   "Mandelieu-La Napoule": 1
   }
  },
  "images": {
-  "total": 65,
-  "sans_image": 13,
-  "dans_7_jours": 6
+  "total": 66,
+  "sans_image": 10,
+  "dans_7_jours": 3
+ },
+ "sites_lieux": {
+  "verifies": 95,
+  "morts": 11,
+  "ajoutes": 8
  },
  "alertes": [
   {
@@ -274,7 +281,11 @@
   },
   {
    "sujet": "Images",
-   "detail": "6 soirée(s) des 7 prochains jours sans affiche ni photo : Les Copains d'Abord (High Club, 2026-12-10) ; Soirées DJ du Village de Noël de Bandol (Quai Charles de Gaulle, 2026-12-12) ; Tiwayo et Betsy Rose (Théâtre Denis, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12) ; DJ K‑NET (after) – Berlin Techno (L'Antre, 2026-12-13)"
+   "detail": "3 soirée(s) des 7 prochains jours sans affiche ni photo : Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12)"
+  },
+  {
+   "sujet": "Lieux",
+   "detail": "8 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
   }
  ]
 }
