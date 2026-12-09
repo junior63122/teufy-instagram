@@ -150,8 +150,85 @@ function texteRebours(r, [uj, uh, um] = ['j', 'h', 'min']) {
   return j ? `${j} ${uj} ${deux(h)} ${uh}` : `${deux(h)} ${uh} ${deux(m)} ${um}`;
 }
 // Envoi de soirée (panel tour 4) : date, billetterie et affiche, une ligne par champ rempli (« Date de la soirée : … »).
-function lignesExtra(f) {
-  return [...f.querySelectorAll('label.extra')].map((l) => { const c = l.querySelector('input, select, textarea'), x = (c?.value || '').trim(); return x ? `${l.querySelector('span').textContent} : ${x}` : ''; }).filter(Boolean);
+// Panel tour 24 (organisateurs : « 2026-12-11 » dans le message copié) : une date est écrite en clair, dans la langue de la page
+// (« vendredi 11 décembre 2026 ») ; le motif déjà repris en tête du message n'est pas répété.
+function dateClaire(x, L = 'fr') {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(x)) return x;
+  const loc = { fr: 'fr-FR', en: 'en-GB', it: 'it-IT', es: 'es-ES', zh: 'zh-CN', ar: 'ar' }[L] || 'fr-FR';
+  try { return new Intl.DateTimeFormat(loc, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${x}T12:00:00Z`)); } catch { return x; }
+}
+function lignesExtra(f, motifEnTete = '') {
+  const L = (f.ownerDocument?.documentElement?.lang || 'fr').slice(0, 2);
+  return [...f.querySelectorAll('label.extra')].map((l) => { const c = l.querySelector('input, select, textarea'); let x = (c?.value || '').trim();
+    if (c?.name === 'motif' && x && x === motifEnTete) return '';
+    if (c?.type === 'date' || c?.name === 'date') x = dateClaire(x, L);
+    return x ? `${l.querySelector('span').textContent} : ${x}` : ''; }).filter(Boolean);
+}
+// Objet du message : le motif choisi (« Corriger une fiche ») plutôt que l'objet général du formulaire (« Demande de partenariat »).
+function objetForm(f) { const m = f.elements?.motif; return (m && m.value && m.selectedOptions?.[0]?.textContent.trim()) || f.dataset.objet; }
+// Panel tour 24 (concurrents : trous de 340 à 400 px sous La Spicy / Je-Dis-Techno et Shaï Hulud / Honey, accueil sur ordinateur) :
+// la grille tassée en colonnes posait chaque carte sous la colonne la plus courte, dans l'ordre, et laissait le bas des colonnes
+// très inégal. planGrille choisit la répartition des cartes d'un jour (et, au besoin, une carte en grand format sur toute la largeur
+// en bas) qui égalise le bas des colonnes ; le petit écart restant est comblé en agrandissant la zone d'affiche des dernières cartes
+// (fond flou de l'affiche ou billet typographique, jamais une carte crème étirée), au plus `cap` px par carte. Rien n'est inventé ni
+// retiré ; l'ordre du document (clavier, lecteur d'écran) ne change pas. Pure : testée sans navigateur (tests/panel24-pages).
+// cartes : [{ h, hLarge, cap }] (hauteur naturelle, hauteur en grand format, agrandissement possible) ; rend la position de chacune.
+function planGrille(cartes, cols, ecart = 24) {
+  const n = cartes.length;
+  const hL = (c, k) => (c.hLarge && typeof c.hLarge === 'object' ? c.hLarge[k] || 0 : k === cols ? c.hLarge || 0 : 0);
+  // large = [indice, 1re colonne, nombre de colonnes] : la carte en grand format, en bas des colonnes qu'elle couvre.
+  const evaluer = (col, L) => {
+    const [li, la, lk] = L || [-1, 0, 0];
+    const bas = Array(cols).fill(0), nb = Array(cols).fill(0), cap = Array(cols).fill(0), der = Array(cols).fill(-1);
+    for (let i = 0; i < n; i++) { if (i === li) continue; const c = col[i]; bas[c] += (nb[c] ? ecart : 0) + cartes[i].h; nb[c]++; cap[c] += cartes[i].cap || 0; der[c] = i; }
+    const couvre = (c) => li >= 0 && c >= la && c < la + lk;
+    const besoin = Array(cols).fill(0);
+    let fin = bas.slice(), reste = 0;
+    if (li >= 0) { const T = Math.max(...bas.slice(la, la + lk)); for (let c = la; c < la + lk; c++) { besoin[c] = T - bas[c]; fin[c] = T + ecart + hL(cartes[li], lk); } }
+    const M = Math.max(...fin);
+    for (let c = 0; c < cols; c++) { if (!nb[c] && !couvre(c) && n < cols) continue; if (couvre(c)) besoin[c] += M - fin[c]; else besoin[c] = M - fin[c]; } // au-dessus du grand format, les colonnes couvertes grandissent ensemble
+    const grandir = Array(n).fill(0); let somme = 0;
+    for (let c = 0; c < cols; c++) { const d = besoin[c]; if (!d) continue; const pris = Math.min(d, cap[c]); reste = Math.max(reste, d - pris); somme += pris;
+      // l'agrandissement est réparti sur les cartes de la colonne, selon ce que chacune peut prendre
+      if (pris > 0) { let r = pris; for (let i = 0; i < n; i++) if (i !== li && col[i] === c && cartes[i].cap > 0) { const p = Math.min(cartes[i].cap, Math.floor(pris * cartes[i].cap / cap[c])); grandir[i] = p; r -= p; }
+        for (let i = 0; i < n && r > 0; i++) if (i !== li && col[i] === c) { const p = Math.min(r, cartes[i].cap - grandir[i]); grandir[i] += p; r -= p; } }
+    }
+    // positions avec les cartes agrandies
+    const top = Array(n).fill(0), b2 = Array(cols).fill(0), nb2 = Array(cols).fill(0);
+    for (let i = 0; i < n; i++) { if (i === li) continue; const c = col[i]; top[i] = b2[c] + (nb2[c] ? ecart : 0); b2[c] = top[i] + cartes[i].h + grandir[i]; nb2[c]++; }
+    if (li >= 0) top[li] = Math.max(...b2.slice(la, la + lk)) + ecart;
+    // ordre de lecture (haut puis gauche) le plus proche possible de l'ordre des dates
+    const colDe = (i) => (i === li ? la : col[i]);
+    const lecture = [...Array(n).keys()].sort((a, b) => (top[a] - top[b]) || (colDe(a) - colDe(b)));
+    let inv = 0; for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) if (lecture[a] > lecture[b]) inv++;
+    return { col: col.map((c, i) => (i === li ? la : c)), top, large: li, largeDe: la, largeSur: lk, grandir, trou: reste, cout: reste * 1e4 + somme + inv * 40 };
+  };
+  const glouton = (L) => { const li = L ? L[0] : -1, bas = Array(cols).fill(0), col = Array(n).fill(0); for (let i = 0; i < n; i++) { if (i === li) continue; const c = bas.indexOf(Math.min(...bas)); col[i] = c; bas[c] += cartes[i].h + ecart; } return evaluer(col, L); };
+  let best = glouton(null);
+  if (n < 2 || cols < 2) return best;
+  const essayer = (p) => { if (p.cout < best.cout) best = p; };
+  // Grand format possible pour une carte qui n'est pas de la 1re rangée (les premières soirées restent en tête), sur 2 colonnes ou plus.
+  const choix = [null];
+  for (let i = cols; i < n; i++) for (let k = 2; k <= cols; k++) if (hL(cartes[i], k) > 0) for (let a = 0; a + k <= cols; a++) choix.push([i, a, k]);
+  for (const L of choix) {
+    const li = L ? L[0] : -1, reste = [...Array(n).keys()].filter((i) => i !== li);
+    if (L) essayer(glouton(L));
+    if (reste.length > 8) { // au-delà, recherche locale depuis la répartition gloutonne (déplacer ou échanger deux cartes)
+      if (L && L[2] !== cols) continue;
+      let cur = glouton(L);
+      for (let tour = 0; tour < 40; tour++) { let mieux = null;
+        for (const i of reste) for (let c = 0; c < cols; c++) if (c !== cur.col[i]) { const col = cur.col.slice(); col[i] = c; const p = evaluer(col, L); if (p.cout < (mieux || cur).cout) mieux = p; }
+        for (const i of reste) for (const j of reste) if (i < j && cur.col[i] !== cur.col[j]) { const col = cur.col.slice(); [col[i], col[j]] = [col[j], col[i]]; const p = evaluer(col, L); if (p.cout < (mieux || cur).cout) mieux = p; }
+        if (!mieux) break; cur = mieux; }
+      essayer(cur); continue;
+    }
+    const col = Array(n).fill(0), k = reste.length;
+    for (let m = 0; m < cols ** k; m++) { let x = m; for (const i of reste) { col[i] = x % cols; x = Math.floor(x / cols); }
+      if (col[reste[0]] !== 0) continue; // symétrie : la 1re carte toujours dans la 1re colonne
+      essayer(evaluer(col, L));
+    }
+  }
+  return best;
 }
 // Encadré « pas de soirée annoncée ce soir » (accueil et Ce soir seulement) : une vraie réponse, jamais un chiffre inventé.
 const TEXTES_PAS_CE_SOIR = {
@@ -1048,16 +1125,46 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   const tasser = (g) => {
     const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
     const items = [...g.children];
+    const remettre = () => items.forEach((c) => { c.style.gridRowEnd = ''; c.style.gridRow = ''; if (c.dataset.plan) { c.style.gridColumn = ''; c.classList.remove('rangee-fin', 'solo-large', 'solo-3', 'plan-large'); delete c.dataset.plan; } const a = c.querySelector(':scope > .affiche'); if (a?.dataset.grandi) { a.style.removeProperty('min-height'); a.classList.remove('grandie'); delete a.dataset.grandi; } });
     if (cols < 2 || g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion')) {
-      if (g.dataset.tasse) { g.style.gridAutoRows = ''; g.style.rowGap = ''; items.forEach((c) => { c.style.gridRowEnd = ''; }); delete g.dataset.tasse; }
+      if (g.dataset.tasse) { g.style.gridAutoRows = ''; g.style.rowGap = ''; remettre(); delete g.dataset.tasse; }
       return;
     }
     if (!g.__ro && window.ResizeObserver) { let f = 0; g.__ro = new ResizeObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(() => tasser(g)); }); items.forEach((c) => g.__ro.observe(c)); }
     if (g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true })) return; // pas encore affichée : tassée quand ses cartes prennent leur taille
     if (!g.dataset.tasse) g.dataset.ecart = parseFloat(cs.rowGap) || 0;
     const ecart = +g.dataset.ecart || 0;
+    // Remise à plat puis nouveau plan, dans la même image (la taille finale ne bouge pas si rien n'a changé : pas de boucle).
+    remettre();
     g.dataset.tasse = '1'; g.style.gridAutoRows = '1px'; g.style.rowGap = '0px';
-    for (const c of items) { if (c.hidden || !c.offsetParent) { c.style.gridRowEnd = ''; continue; } c.style.alignSelf = 'start'; c.style.gridRowEnd = `span ${Math.max(1, Math.ceil(c.offsetHeight + ecart))}`; }
+    items.forEach((c) => { c.classList.remove('rangee-fin', 'solo-large', 'solo-3'); if (c.classList.contains('carte')) c.style.gridColumn = ''; c.style.alignSelf = 'start'; });
+    const vis = items.filter((c) => !c.hidden && c.offsetParent);
+    // Panel tour 24 : hauteurs naturelles, hauteur en grand format (une seule carte, toute la largeur, en bas) et agrandissement
+    // possible de la zone d'affiche (35 % au plus, 220 px au plus) ; puis planGrille choisit la répartition sans trou.
+    // L'agrandissement réellement possible est mesuré (certaines affiches, paysage ou billet, ont une hauteur imposée).
+    const mes = vis.map((c) => { const a = c.querySelector(':scope > .affiche'), h = c.offsetHeight; if (!a) return { h, hLarge: 0, cap: 0 };
+      // Affiche portrait : 35 % (220 px au plus) ; affiche paysage, centrée sur sa teinte : 100 % (260 px) ; billet typographique : 100 % (200 px).
+      const sans = a.classList.contains('sans'), pays = a.classList.contains('paysage'), ha = a.offsetHeight;
+      const voulu = Math.min(sans ? 200 : pays ? 260 : 220, Math.round(ha * (sans || pays ? 1 : 0.35)));
+      a.style.setProperty('min-height', `${ha + voulu}px`, 'important'); const cap = Math.max(0, Math.min(voulu, c.offsetHeight - h)); a.style.removeProperty('min-height');
+      return { h, hLarge: 0, cap }; });
+    const larges = vis.length > cols;
+    if (larges && cols >= 2 && vis.length <= 9) vis.forEach((c, i) => { if (i < cols || !c.classList.contains('carte')) return; mes[i].hLarge = {};
+      for (let k = 2; k <= cols; k++) { c.classList.add('rangee-fin', 'solo-large'); c.classList.toggle('solo-3', k >= 3); c.style.gridColumn = `span ${k}`; mes[i].hLarge[k] = c.offsetHeight; }
+      c.classList.remove('rangee-fin', 'solo-large', 'solo-3'); c.style.gridColumn = ''; });
+    const plan = planGrille(mes, cols, ecart);
+    vis.forEach((c, i) => {
+      const large = i === plan.large;
+      c.dataset.plan = '1';
+      if (large) { c.classList.add('rangee-fin', 'solo-large', 'plan-large'); c.classList.toggle('solo-3', plan.largeSur >= 3); c.style.gridColumn = `${plan.largeDe + 1} / span ${plan.largeSur}`; } else c.style.gridColumn = String(plan.col[i] + 1);
+      const a = c.querySelector(':scope > .affiche'); if (plan.grandir[i] > 0 && a) { a.style.setProperty('min-height', `${a.offsetHeight + plan.grandir[i]}px`, 'important'); a.classList.add('grandie'); a.dataset.grandi = '1'; }
+    });
+    // Positions finales d'après les hauteurs réelles (après agrandissement), colonne par colonne, dans l'ordre du plan.
+    const bas = Array(cols).fill(0), nb = Array(cols).fill(0);
+    const ordre = vis.map((c, i) => i).filter((i) => i !== plan.large).sort((a, b) => plan.top[a] - plan.top[b]);
+    for (const i of ordre) { const c = vis[i], k = plan.col[i], t = bas[k] + (nb[k] ? ecart : 0), h = Math.max(1, Math.ceil(c.offsetHeight)); c.style.gridRow = `${t + 1} / span ${h}`; bas[k] = t + h; nb[k]++; }
+    if (plan.large >= 0) { const c = vis[plan.large], t = Math.max(...bas.slice(plan.largeDe, plan.largeDe + plan.largeSur)) + ecart; c.style.gridRow = `${t + 1} / span ${Math.max(1, Math.ceil(c.offsetHeight))}`; }
+    g.dataset.trou = String(Math.round(plan.trou));
   };
   const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
   document.querySelectorAll('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
@@ -1249,6 +1356,42 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       }
       g.append(x);
     }
+    replierVilles(g, items, vu);
+  }
+  // Panel tour 24 (curieux : /manger-tard/ fait 23 900 px sur téléphone, 39 adresses à la suite) : dans une liste regroupée par ville
+  // (data-par-ville), chaque ville montre ses premières adresses (ouvertes d'abord), puis « Voir les N autres adresses · Ville » ;
+  // au-delà des premières villes (data-villes), un seul bouton « Voir les N autres villes (M adresses) », comme /clubs-bars/.
+  // Rien n'est retiré : un appui déplie ; choisir une ville ou « Près de moi » montre tout.
+  const VOIR_VILLE = { fr: (n, v) => `Voir ${n > 1 ? `les ${n} autres adresses` : "l'autre adresse"} · ${v}`, en: (n, v) => `See ${n > 1 ? `the ${n} other places` : 'the other place'} · ${v}`, it: (n, v) => `Vedi ${n > 1 ? `gli altri ${n} indirizzi` : "l'altro indirizzo"} · ${v}`, es: (n, v) => `Ver ${n > 1 ? `las otras ${n} direcciones` : 'la otra dirección'} · ${v}`, zh: (n, v) => `查看${v}的其他 ${n} 个地址`, ar: (n, v) => `عرض ${n} عناوين أخرى · ${v}` };
+  const VOIR_VILLES = { fr: (v, n) => `Voir les ${v} autres villes (${n} adresses)`, en: (v, n) => `See the ${v} other towns (${n} places)`, it: (v, n) => `Vedi le altre ${v} città (${n} indirizzi)`, es: (v, n) => `Ver las otras ${v} ciudades (${n} direcciones)`, zh: (v, n) => `查看其他 ${v} 个城市（${n} 个地址）`, ar: (v, n) => `عرض المدن الـ${v} الأخرى (${n} عنوانًا)` };
+  function replierVilles(g, items, vu) {
+    const max = +g.dataset.parVille || 0; if (!max) return;
+    g.querySelectorAll(':scope > .voir-ville').forEach((b) => b.remove());
+    const montrer = (x) => { if (x.dataset.trop) { x.style.display = ''; delete x.dataset.trop; } };
+    items.forEach(montrer); g.querySelectorAll(':scope > .groupe-ville').forEach((h) => { h.style.display = ''; });
+    const villeChoisie = document.querySelector('.filtre-villes .puce.actif')?.dataset.ville;
+    if (villeChoisie || g.dataset.pres) return;
+    const ouvertes = (g.__villesOuvertes ||= new Set()), L = langueCourte(), parV = new Map();
+    for (const x of items) if (vu(x)) { const v = x.dataset.villeNom || ''; if (!parV.has(v)) parV.set(v, []); parV.get(v).push(x); }
+    const cacher = (x) => { x.dataset.trop = '1'; x.style.display = 'none'; };
+    const nbV = +g.dataset.villes || 0, villes = [...parV.keys()], suite = nbV && !g.__toutesVilles && villes.length > nbV + 1 ? villes.slice(nbV) : [];
+    for (const [v, l] of parV) {
+      if (suite.includes(v)) continue;
+      if (l.length <= max + 1 || ouvertes.has(v)) continue; // jamais un bouton pour une seule adresse cachée
+      const trop = l.slice(max); trop.forEach(cacher);
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bouton contour voir-ville';
+      b.textContent = (VOIR_VILLE[L] || VOIR_VILLE.fr)(trop.length, v || '');
+      b.addEventListener('click', () => { ouvertes.add(v); trop.forEach(montrer); b.remove(); const h3 = trop[0]?.querySelector('h3'); if (h3) { h3.setAttribute('tabindex', '-1'); h3.focus({ preventScroll: true }); } });
+      l[max - 1].after(b);
+    }
+    if (suite.length) {
+      const caches = suite.flatMap((v) => parV.get(v)); caches.forEach(cacher);
+      const titres = [...g.querySelectorAll(':scope > .groupe-ville')].filter((h) => caches.includes(h.nextElementSibling)); titres.forEach((h) => { h.style.display = 'none'; });
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bouton contour voir-ville voir-villes';
+      b.textContent = (VOIR_VILLES[L] || VOIR_VILLES.fr)(suite.length, caches.length);
+      b.addEventListener('click', () => { g.__toutesVilles = true; window.__regrouper?.(g); });
+      (titres[0] || caches[0]).before(b);
+    }
   }
   window.__regrouper = regrouper;
   // Localisation (08/12/2026, directeur sur iPhone : « ça ne me demande même pas l'autorisation ») : quand le téléphone a déjà
@@ -1436,7 +1579,9 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const TARD = { fr: ["Ce soir jusqu'à {h}", 'Ouvre dès {h}', 'Fermé tard ce soir', 'toute la nuit'], en: ['Tonight until {h}', 'Opens at {h}', 'Not open late tonight', 'all night'],
       it: ['Stasera fino alle {h}', 'Apre alle {h}', 'Chiuso stanotte', 'tutta la notte'], es: ['Esta noche hasta las {h}', 'Abre a las {h}', 'Cerrado esta noche', 'toda la noche'],
       zh: ['今晚营业至 {h}', '{h} 开门', '今晚不营业到深夜', '通宵'], ar: ['الليلة حتى {h}', 'يفتح الساعة {h}', 'مغلق في وقت متأخر الليلة', 'طوال الليل'] }[LG] || null;
-    const fmt = (m) => (m >= 1440 ? (TARD || [])[3] || '24/7' : LG === 'fr' ? `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}` : `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`);
+    // Panel tour 24 (curieux : « Opens at 04:00 » à côté de « Opens tonight at 6 pm ») : en anglais, « 4 am » partout (heureLangue).
+    const hhmm = (m) => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+    const fmt = (m) => (m >= 1440 ? (TARD || [])[3] || '24/7' : LG === 'fr' ? `${Math.floor(m / 60)} h${m % 60 ? String(m % 60).padStart(2, '0') : ''}` : LG === 'en' ? heureLangue(hhmm(m), 'en') : hhmm(m));
     tard.forEach((el) => {
       let f = 0, o = 0; try { f = JSON.parse(el.dataset.ferme)[jour] || 0; o = JSON.parse(el.dataset.ouvre || '{}')[jour] || 0; } catch { /* données illisibles */ }
       // 23/11/2026 (testeur pratique) : une boulangerie qui ouvre à 5 h n'est pas « ouverte ce soir jusqu'à 5 h » : elle reste dans
@@ -1525,7 +1670,11 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (/^@?[A-Za-z0-9._]{1,30}$/.test(q.get('insta') || '')) mettre('insta', `@${q.get('insta').replace(/^@/, '')}`);
       mettre('ville', (q.get('ville') || '').replace(/[<>]/g, '').slice(0, 60));
       if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
-      if (q.get('affiche') === '1' && f.elements.motif && !f.elements.motif.value && f.elements.motif.options[4]) f.elements.motif.selectedIndex = 4; // « Envoyer ou changer l'affiche »
+      // Panel tour 24 (organisateurs) : le motif vient du lien (« Corrige la fiche » → motif=fiche, « Envoie-la » → affiche), choisi
+      // par sa clé (data-cle), jamais par sa position dans la liste.
+      { const cle = q.get('affiche') === '1' ? 'affiche' : (q.get('motif') || ''), m = f.elements.motif;
+        const o = m && /^[a-z]{3,10}$/.test(cle) ? [...m.options].find((x) => x.dataset.cle === cle) : null;
+        if (o && !m.value) { m.value = o.value; m.dispatchEvent(new Event('change')); } }
       // 09/12/2026 (panel tour 11 : venant de « Envoie-la », le champ de l'affiche était le 7e, sous le pli) : il passe en premier
       // et reçoit le curseur.
       const champAffiche = q.get('affiche') === '1' ? f.elements.affiche : null;
@@ -1553,9 +1702,9 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (!v(c1) || (!v(c2) && !v('motif'))) { e.preventDefault(); dire(f.dataset.manque, false); (v(c1) ? f.elements[c2] : f.elements[c1]).focus(); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
-        : [`Bonjour Teufy ! ${f.dataset.objet}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f), '', v('message')].join('\n');
+        : [`Bonjour Teufy ! ${objetForm(f)}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f, v('motif')), '', v('message')].join('\n');
       if (b.dataset.envoi === 'mail') {
-        b.href = `${b.href.split('?')[0]}?subject=${encodeURIComponent(`Teufy · ${f.dataset.objet}${avantage ? ` · ${v('etab')}` : ''}`)}&body=${encodeURIComponent(texte)}`;
+        b.href = `${b.href.split('?')[0]}?subject=${encodeURIComponent(`Teufy · ${objetForm(f)}${avantage ? ` · ${v('etab')}` : ''}`)}&body=${encodeURIComponent(texte)}`;
         dire(f.dataset.okMail, true);
       } else {
         try { navigator.clipboard?.writeText(texte).catch(() => {}); } catch { /* presse-papiers refusé */ }

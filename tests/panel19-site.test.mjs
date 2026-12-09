@@ -101,7 +101,10 @@ test('panel19 6 : fiche : raccourcis « Y aller » et « Pour rentrer » près d
 test('panel19 7 : /clubs-bars/ : cartes compactes sur téléphone, plus jamais d\'icône de cocktail', () => {
   const l = { nom: "Jimmy'z", slug: 'jimmy-z', type: 'club', ville: 'Monaco' };
   const c = P.carteLieu(l, { t, tr, base: '', lang: 'fr' }, 0);
-  assert.match(c, /<span class="lieu-icone"><svg[^>]*><path d="M9 18V5l11-2v13"/, 'note de musique');
+  // Panel tour 24 (lot pages) : sans photo ni logo, plus d'icône sur un grand dégradé (faux visuel) : carte compacte sans bandeau.
+  assert.match(c, /class="fiche-lieu lieu-sans-visuel"/, 'carte compacte');
+  assert.doesNotMatch(c, /fiche-banniere|lieu-icone/, 'aucun faux visuel');
+  assert.match(site, /musique: '<path d="M9 18V5l11-2v13"/, 'note de musique pour les icônes de type');
   assert.doesNotMatch(c, /M6 4h12l-6 8v7/, 'plus de verre à cocktail');
   assert.doesNotMatch(site, /\bverre: '<path d="M6 4h12l-6 8v7/);
   assert.ok(regles('.fiches>.fiche-lieu:not(.tendance):not(.fiche-tard):has(>.fiche-banniere:not(.banniere-photo))').some((d) => /grid-template-columns:72px minmax\(0,1fr\)/.test(d)));

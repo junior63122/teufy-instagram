@@ -86,7 +86,8 @@ test('4. organisateur donné par son pseudo : nom lisible du compte VÉRIFIÉ, s
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'ledixhuit_nice' }, verifie), { organisateur: 'Le Dix-Huit', instagram: 'ledixhuit_nice' });
   assert.deepEqual(nomLisible({ organisateur: '', instagram: 'glofadproduction' }, verifie), { organisateur: '', instagram: 'glofadproduction' });
   assert.deepEqual(nomLisible({ organisateur: 'Panda Events', instagram: 'pandaevents06' }, verifie), { organisateur: 'Panda Events', instagram: 'pandaevents06' });
-  assert.match(site, /export const creditSoiree = \(e, affiche = ''\) => \{ const c = nomLisible\(creditSoiree0\(e, affiche\)\);/);
+  // Panel tour 24 (lot pages) : nomLisible reçoit en plus les textes de la soirée (nom lisible tiré du pseudo) ; le compte vérifié reste exigé.
+  assert.match(site, /export const creditSoiree = \(e, affiche = ''\) => \{ const c = nomLisible\(creditSoiree0\(e, affiche\)[,)]/);
   const ld = P.jsonEvent(S({ instagram: 'ledixhuit_nice', organisateur: 'Le Dix-Huit' }), 'fr');
   assert.equal(ld.organizer.name, 'Le Dix-Huit');
 });

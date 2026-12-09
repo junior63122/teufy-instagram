@@ -48,8 +48,20 @@ export function nomProfilAffichable(nom = '') {
   if (!/\p{L}/u.test(n) || /^(?:\p{L}\s){2,}\p{L}$/u.test(n) || !/^[\p{Script=Latin}\p{N}\s'’&.\-]+$/u.test(n)) return '';
   return n.slice(0, 40);
 }
-export const nomLisible = (c, verifie = compteVerifie) => (c.organisateur || !c.instagram ? c : { ...c, organisateur: nomProfilAffichable(verifie(c.instagram)?.nom || '') });
-export const creditSoiree = (e, affiche = '') => { const c = nomLisible(creditSoiree0(e, affiche)); if (c.organisateur || c.instagram) return c;
+// Panel tour 24 (organisateurs : Zona de Perreo créditée « @latinaddict » seul, nom de profil « L A T I N A D D I C T 亗 » illisible,
+// alors que la soirée écrit « Latin Addict ») : quand le profil vérifié n'a pas de nom propre, le nom est pris dans les textes de la
+// soirée s'ils écrivent EXACTEMENT le pseudo en mots séparés (« Latin Addict » = latinaddict) ; sinon rien (le @compte reste affiché).
+export function nomDuPseudo(compte = '', textes = '') {
+  const k = sansAccent(String(compte || '')).toLowerCase().replace(/[^a-z0-9]/g, ''); if (k.length < 4) return '';
+  const mots = String(textes || '').split(/[^\p{L}\p{N}'’&]+/u).filter(Boolean);
+  for (let n = 1; n <= 4; n++) for (let i = 0; i + n <= mots.length; i++) {
+    const g = mots.slice(i, i + n); if (sansAccent(g.join('')).toLowerCase().replace(/[^a-z0-9]/g, '') !== k) continue;
+    const x = nomProfilAffichable(g.join(' ')); if (x && /\p{Lu}/u.test(x) && (n > 1 || x !== x.toLowerCase())) return x;
+  }
+  return '';
+}
+export const nomLisible = (c, verifie = compteVerifie, textes = '') => (c.organisateur || !c.instagram ? c : { ...c, organisateur: nomProfilAffichable(verifie(c.instagram)?.nom || '') || (verifie(c.instagram) ? nomDuPseudo(c.instagram, textes) : '') });
+export const creditSoiree = (e, affiche = '') => { const c = nomLisible(creditSoiree0(e, affiche), compteVerifie, [e.name, ...(Array.isArray(e.artistes) ? e.artistes : []), e.accroche, e.description, e.buzz_raison].filter(Boolean).join(' · ')); if (c.organisateur || c.instagram) return c;
   const l = lieuEnTeteDuTitre(e, { agregateur: origineAgregateur(e) }); return l ? { organisateur: l, instagram: '' } : c; };
 // Panel tour 21 (lot données) : bandeau photo d'une adresse (/restaurants/, /manger-tard/) : seulement une photo VALIDÉE de son
 // propre compte Instagram vérifié (src/photos-lieux.mjs, photoValideeDuCompte) ; sinon rien (l'adresse reste sans photo).
@@ -276,7 +288,10 @@ async function verifier(e, fichier, cache) {
   // Panel tour 16 (lot données, « PP1 Red Mill Night » pour la soirée Fac de Médecine du High Club) : l'image de la publication même
   // d'où la soirée a été lue (lien = cette publication Instagram) est son annonce : gardée quand sa lecture ne montre aucune date
   // (titre de soirée différent du nom donné par la source). Une date lue reste jugée comme avant ; un programme est traité à part.
-  const juger = (lu) => jugerAffiche(e, lu) || (sansLecture() && (dateDeLaSoiree(e, lu) || (imageDeSaPublication(e) && !(lu?.dates || []).length)));
+  // Panel tour 24 (concurrents : « HONEY SATURDAY, DJ Shaylan, DJ Gianni » sur la carte « Honey Club X Shafro », lecture notée ok:false
+  // puis reprise parce que sa date était la veille) : une affiche dont le titre et les artistes lus ne nomment rien de la soirée
+  // (affiche d'une autre soirée, même lieu) n'est jamais reprise par la seule date (refusAffiche).
+  const juger = (lu) => jugerAffiche(e, lu) || (sansLecture() && ((!refusAffiche(e, lu) && dateDeLaSoiree(e, lu)) || (imageDeSaPublication(e) && !(lu?.dates || []).length)));
   if (cache[k]?.lu && lueVide(cache[k].lu) && (Date.now() - Date.parse(cache[k].le || 0) < 2 * 864e5 || !tempsOk() || !((process.env.GEMINI_API_KEY || '').trim() || (process.env.GROQ_API_KEY || '').trim()))) return sansLecture();
   if (cache[k] && !(cache[k].lu && lueVide(cache[k].lu))) return cache[k].lu ? juger(cache[k].lu) : cache[k].ok;
   // Sans IA disponible (ou plus de temps) : ancien verdict s'il existe ; sinon on ne montre une affiche non vérifiée que
@@ -330,6 +345,19 @@ export function nuitDeLAffiche(e, lu = {}) {
   return [...titre].some((m) => nom.has(m));
 }
 const decaler = (e) => { e.start = new Date(Date.parse(e.start) + 864e5).toISOString(); if (e.end && Date.parse(e.end)) e.end = new Date(Date.parse(e.end) + 864e5).toISOString(); e._nuit_affiche = true; };
+/** Panel tour 24 : la lecture de l'affiche nomme une AUTRE soirée : son titre et ses artistes (hors nom du lieu et de la ville) ne
+ *  partagent aucun mot avec le nom, les artistes, l'accroche ou la description de la soirée. Un tel refus n'est jamais annulé par la
+ *  date seule. Une lecture sans titre ni artiste n'est pas un refus. */
+export function refusAffiche(e, lu = {}) { return titreAfficheOk(e, lu) === false; }
+function titreAfficheOk(e, lu = {}) {
+  const nom = motsAffiche(`${e.name} ${(e.artistes || []).join(' ')} ${e.accroche || ''} ${e.description || ''}`);
+  const titre = motsAffiche([lu.titre, ...(lu.artistes || [])].join(' '));
+  for (const m of motsAffiche(`${e.venue || ''} ${e.city || ''}`)) { nom.delete(m); titre.delete(m); }
+  const compact = (x) => sansAccent(String(x || '')).toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const tl = compact(lu.titre), lieuC = compact(`${e.venue || ''} ${e.city || ''}`);
+  if (tl.length >= 4 && !lieuC.includes(tl) && compact(`${e.name} ${(e.artistes || []).join(' ')}`).includes(tl)) return true;
+  return !titre.size ? null : [...titre].some((m) => nom.has(m));
+}
 export function jugerAffiche(e, lu = {}) {
   const jour = cle(e.start), j = Date.parse(`${jour}T12:00:00Z`);
   const dates = (lu.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
@@ -593,6 +621,10 @@ async function identifierPartenaires(log, { ig = null, api = {} } = {}) {
 // --- Clubs et bars de la Côte d'Azur et du Var : annuaire (recherche web, partenaires, lieux de l'agenda) et tendance
 // du moment (engagement Instagram récent, surtout les commentaires, et nombre de soirées à venir). Cache : contenus/lieux-nuit.json.
 const LIEUX = path.join(ROOT, 'contenus', 'lieux-nuit.json');
+// Panel tour 24 (Honey Club affiché « Salle de concert » d'après une fiche Songkick notée « _fiabilite: faible » alors qu'OpenStreetMap
+// le classe boîte de nuit) : le type d'une source faible ne remplace jamais celui d'une source plus fiable (la carte OpenStreetMap).
+// Une correction de l'équipe sans mention de fiabilité garde le dernier mot, comme avant.
+export const typeManuelRetenu = (l = {}, m = {}) => !m.type || String(m._fiabilite || '').toLowerCase() !== 'faible' || !l.typeOsm;
 const TYPES_LIEUX = ['club', 'bar', 'rooftop', 'beach-club', 'bar-a-cocktails', 'pub', 'lounge', 'salle'];
 const ZONES_LIEUX = ['Nice, Villefranche-sur-Mer, Saint-Laurent-du-Var, Cagnes-sur-Mer', 'Cannes, Le Cannet, Mandelieu, Antibes, Juan-les-Pins, Golfe-Juan', 'Monaco, Monte-Carlo, Beausoleil, Menton', 'Toulon, La Seyne-sur-Mer, Hyères, Six-Fours, Sanary, Bandol', 'Fréjus, Saint-Raphaël, Sainte-Maxime, Saint-Tropez, Ramatuelle'];
 // Après la soirée : où manger tard (ouvert après 2 h) et les afters (ouverts à partir de 5 h ou soirées after).
@@ -660,12 +692,13 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
     const l = trouver(o.nom, o.ville);
     if (l) {
       if (o.osm === 'nightclub') l.type = 'club'; else if (l.type === 'club') l.type = 'bar';
+      l.typeOsm = o.osm || ''; // type donné par la carte (source fiable) : une source faible ne le remplace pas (typeManuelRetenu)
       if (!l.adresse && o.adresse) l.adresse = o.adresse;
       if (!l.site && o.site) l.site = o.site;
       if (o.horaires && !l.details?.horaires) l.horairesOsm = { horaires: o.horaires, source: o.source };
       if (!l.lat && o.lat) { l.lat = o.lat; l.lng = o.lng; }
     } else if (o.osm === 'nightclub' || BARS_OSM.has(sansAccent(o.ville || ''))) {
-      tous.push({ nom: o.nom, type: o.osm === 'nightclub' ? 'club' : o.osm === 'pub' ? 'pub' : 'bar', ville: o.ville, adresse: o.adresse || '', instagram: o.instagram || '', site: o.site || '', description: '', source_carte: o.source, lat: o.lat, lng: o.lng, ...(o.horaires ? { horairesOsm: { horaires: o.horaires, source: o.source } } : {}) });
+      tous.push({ nom: o.nom, type: o.osm === 'nightclub' ? 'club' : o.osm === 'pub' ? 'pub' : 'bar', typeOsm: o.osm || '', ville: o.ville, adresse: o.adresse || '', instagram: o.instagram || '', site: o.site || '', description: '', source_carte: o.source, lat: o.lat, lng: o.lng, ...(o.horaires ? { horairesOsm: { horaires: o.horaires, source: o.source } } : {}) });
     }
   }
   // Lieux ajoutés par l'équipe (contenus/lieux-manuels.json) : jamais effacés par la mise à jour hebdomadaire.
@@ -674,6 +707,7 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
     // « retirer » : lieu introuvable, fermé ou qui n'est pas un lieu de nuit (vérifié par l'équipe) : il quitte l'annuaire.
     if (m.retirer) { for (let i = tous.length - 1; i >= 0; i--) if (tous[i] === l || (norm(tous[i].nom) === norm(m.nom) && sansAccent(tous[i].ville || '').slice(0, 4) === sansAccent(m.ville || '').slice(0, 4))) tous.splice(i, 1); continue; }
     // Une correction (saison, nouvelle ville) qui ne trouve pas son lieu ne crée jamais un lieu fantôme (23/11/2026 : « Nice Partenaires »).
+    if (l && !typeManuelRetenu(l, m)) delete propre.type;
     if (l) Object.assign(l, propre); else if (m.type || m.adresse) tous.push({ instagram: '', site: '', description: '', ...propre }); else { console.error(`Lieu manuel sans correspondance : ${m.nom} (${m.ville})`); continue; }
     if (m.nouvelle_ville) (l || tous.at(-1)).ville = m.nouvelle_ville; // ville corrigée (la carte se trompait de commune)
   }
@@ -1656,6 +1690,11 @@ export const peutRecevoirAffiche = (s) => s.afficheNonSpecifique !== true;
 // Image partagée par plusieurs soirées : gardée pour la soirée retenue, ou pour une soirée du programme lu du lieu, jamais
 // pour une soirée marquée affiche_non_specifique.
 export const gardeAffichePartagee = (x, garde, auProgramme) => x.afficheNonSpecifique !== true && (x === garde || auProgramme(x));
+/** Mots du nom de la soirée qui peuvent prouver qu'une publication en parle : sans les mots du lieu ni de la ville (panel tour 24). */
+export const motsCitesSoiree = (s = {}) => { const lieu = motsAffiche(`${s.lieu || ''} ${s.ville || ''}`); return [...motsAffiche(s.nom || '')].filter((m) => !lieu.has(m)); };
+/** Titre de la soirée qui prouve, cité en entier, qu'une publication en parle : vide quand il ne contient que le nom du lieu ou de la ville
+ * (panel tour 24 : « Honey Club X Shafro » coupé à « X » donnait « honey club », cité par toutes les publications du club). */
+export const titreCiteSoiree = (s = {}) => { const t = titreAffiche(s.nom), lieu = new Set(sansAccent(`${s.lieu || ''} ${s.ville || ''}`).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)); return t.split(' ').every((m) => lieu.has(m)) ? '' : t; };
 // Panel tour 17 (lot données) : registre des images déjà prises par une soirée, comparées par leur contenu (empreinte du fichier).
 export function affichesPrises(soirees = []) {
   const prises = new Set(soirees.map((x) => x.affiche).filter(Boolean)), contenus = new Set([...prises].map(empreinteAffiche));
@@ -1683,11 +1722,13 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     // Le compte du lieu, sinon celui lié à la soirée (organisateur / lieu relevé par la recherche).
     const compte = L?.instagram || s.instagram, I = compte && cacheL[compte]; if (!I) continue;
     const lendemain = cle(new Date(Date.parse(`${s.jour}T12:00:00Z`) + 864e5).toISOString());
-    const mots = [...motsAffiche(s.nom)];
+    // Panel tour 24 (concurrents : la publication « HONEY SATURDAY » du 12 donnée à « Honey Club X Shafro » du 11, parce qu'elle annonce
+    // le lendemain et cite « Honey ») : le nom du lieu et de la ville ne prouve rien (autre soirée du même club) : retirés des mots cités.
+    const mots = motsCitesSoiree(s);
     // 1. L'affiche : une publication des 45 jours avant la soirée qui annonce sa date (et, si possible, son nom).
     // 08/12/2026 : l'affiche de Noëlle Perna (11/12) était donnée à PONY PONY RUN RUN (10/12) au Stockfish : une publication
     // qui n'annonce que le lendemain doit citer la soirée ; une publication qui cite le titre en entier compte même sans date.
-    const cite = (c) => mots.some((m) => sansAccent(c || '').toLowerCase().includes(m)), titre = titreAffiche(s.nom);
+    const cite = (c) => mots.some((m) => sansAccent(c || '').toLowerCase().includes(m)), titre = titreCiteSoiree(s);
     const entier = (c) => titre.length >= 6 && sansAccent(c || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').includes(titre);
     const cand = (I.posts || []).filter((p) => Date.parse(p.t) <= Date.parse(s.debut) && Date.parse(s.debut) - Date.parse(p.t) < 45 * 864e5 && (annonceLaDate(p.c, s.jour) || (annonceLaDate(p.c, lendemain) && cite(p.c)) || entier(p.c)))
       .sort((a, b) => (entier(b.c) - entier(a.c)) || (mots.filter((m) => sansAccent(b.c).toLowerCase().includes(m)).length - mots.filter((m) => sansAccent(a.c).toLowerCase().includes(m)).length) || Date.parse(b.t) - Date.parse(a.t));
@@ -3226,20 +3267,23 @@ export const ACCES_LIEN = {
 // billetterie de la soirée ; site/app.js préremplit le formulaire et l'amène en haut de l'écran.
 // 09/12/2026 (panel tour 10 : « nom, Instagram et ville vides alors que la fiche affiche Nightcore Music, @nightcore_musicoff,
 // Nice ») : l'organisateur, son compte Instagram et la ville connus de la fiche passent aussi (jamais le lieu pris pour l'organisateur).
-export const lienContactSoiree = (s, { base = '', lang = 'fr', affiche = false } = {}) => { const q = new URLSearchParams();
+// Panel tour 24 (organisateurs : « Corrige la fiche » arrivait sur « Choisir (facultatif) » et le message copié commençait par
+// « Demande de partenariat ») : le lien dit pourquoi on vient (motif=fiche, orga, affiche), le formulaire présélectionne ce motif.
+export const lienContactSoiree = (s, { base = '', lang = 'fr', affiche = false, motif = '' } = {}) => { const q = new URLSearchParams();
   if (s?.nom) q.set('soiree', String(s.nom).slice(0, 120)); if (/^\d{4}-\d{2}-\d{2}$/.test(s?.jour || '')) q.set('date', s.jour);
   { const b = s ? (lienBillet(s.url) ? s.url : (s.offres || []).map((o) => o.url).find(lienBillet)) : ''; if (/^https:\/\//.test(b || '') && b.length < 400) q.set('billetterie', b); }
   if (s?.organisateur) q.set('orga', String(s.organisateur).slice(0, 120));
   if (/^[A-Za-z0-9._]{1,30}$/.test(s?.instagram || '')) q.set('insta', `@${s.instagram}`);
   if (s?.ville) q.set('ville', String(s.ville).slice(0, 60));
   if (affiche) q.set('affiche', '1');
+  if (/^(?:fiche|orga|affiche)$/.test(motif)) q.set('motif', motif); // panel tour 24 : motif présélectionné (en dernier : l'ordre des autres champs ne change pas)
   const qs = q.toString(); return `${base}${pre(lang)}partenaires/${qs ? `?${esc(qs)}` : ''}#contact`; };
 // Panel tour 18 (organisateurs : 19 fiches sur 73 sans organisateur crédité, rien ne le disait) : sans organisateur connu (ni nom, ni
 // compte Instagram), la fiche le dit en clair et propose à l'organisateur de se signaler (même formulaire prérempli).
 export const ORGA_INCONNU = { fr: ['Organisateur non précisé', "C'est toi ? Corrige la fiche"], en: ['Organiser not specified', 'Is it you? Correct the listing'], it: ['Organizzatore non indicato', 'Sei tu? Correggi la scheda'], es: ['Organizador no indicado', '¿Eres tú? Corrige la ficha'], zh: ['主办方未注明', '是你吗？修改这场派对的信息'], ar: ['المنظم غير محدد', 'هل أنت المنظم؟ صحّح المعلومات'] };
 export const sansOrganisateur = (s) => !!s && organisateurNonPrecise(s); // règle du lot données (organisateur, compte ou billetterie de l'organisateur)
 export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null }) => { const [nc, lien] = ORGA_INCONNU[lang] || ORGA_INCONNU.fr;
-  return sansOrganisateur(s) ? `<p class="y-note orga-lien orga-inconnu"><b>${esc(nc)}</b> · <a href="${lienContactSoiree(s, { base, lang })}">${esc(lien)}</a></p>`
+  return sansOrganisateur(s) ? `<p class="y-note orga-lien orga-inconnu"><b>${esc(nc)}</b> · <a href="${lienContactSoiree(s, { base, lang, motif: 'fiche' })}">${esc(lien)}</a></p>`
     : `<p class="y-note orga-lien">${esc(t.orgaQ)} <a href="${lienContactSoiree(s, { base, lang })}">${esc(t.orgaLien)}</a></p>`; };
 // Fiche sans affiche (carte texte) : lien discret pour l'envoyer (09/12/2026, panel tour 10, organisateurs). Pas de téléversement
 // (le site n'a pas de serveur) : le formulaire prérempli prépare le message, l'affiche part en lien ou en pièce jointe dans la
@@ -3690,11 +3734,15 @@ function carteLieu(l, { t, tr, base, lang, leger = false }, i = 0, tendance = fa
   const prochaines = l.prochaines || [];
   const raison = l.insta && l.insta.posts21 ? `${tr('Sur ses publications des 3 dernières semaines')} : ${l.insta.likes} ${tr('likes')} · ${l.insta.commentaires} ${tr('commentaires en moyenne')} · ${l.insta.posts21} ${tr('posts')}` : '';
   const H = horairesSoir(l);
-  return `<article class="fiche-lieu${tendance ? ' tendance' : ''}" id="${esc(l.slug)}" style="--i:${i % 8}" data-type="${esc(l.type)}" data-ville="${esc(slug(l.ville || ''))}" data-ville-nom="${esc(l.ville || '')}"${estLgbt(l) ? ' data-lgbt="1"' : ''}${(() => { const c = coordDe(l); return c ? ` data-lat="${c[0]}" data-lng="${c[1]}"` : ''; })()}${H ? ` data-horaires='${jsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : jsonAttr(H.saison)}'` : ''}` : ''}${l.soirs?.length ? ` data-soirs='${jsonAttr(l.soirs)}'` : ''}>
-    ${(() => { /* Bandeau : la vraie photo du lieu (sa publication Instagram la plus aimée) ; sinon son logo flouté ;
+  // Panel tour 24 (concurrents : 71 cartes sur 101 de /clubs-bars/ = une icône sur un grand dégradé, « ça fait gabarit ») : sans photo
+  // validée ni logo, la carte est compacte (type, ville, nom, statut), sans faux visuel ; rien n'est inventé à la place.
+  const couv0 = l.instagram ? `site/lieux/${l.instagram.replace(/[^a-z0-9._-]/g, '')}-couv-800.webp` : '';
+  const sansVisuel = !l.photo && !(couv0 && existsSync(path.join(ROOT, couv0)) && !ressembleAffiche(path.join(ROOT, couv0.replace(/-800\.webp$/, '.jpg'))));
+  return `<article class="fiche-lieu${tendance ? ' tendance' : ''}${sansVisuel ? ' lieu-sans-visuel' : ''}" id="${esc(l.slug)}" style="--i:${i % 8}" data-type="${esc(l.type)}" data-ville="${esc(slug(l.ville || ''))}" data-ville-nom="${esc(l.ville || '')}"${estLgbt(l) ? ' data-lgbt="1"' : ''}${(() => { const c = coordDe(l); return c ? ` data-lat="${c[0]}" data-lng="${c[1]}"` : ''; })()}${H ? ` data-horaires='${jsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : jsonAttr(H.saison)}'` : ''}` : ''}${l.soirs?.length ? ` data-soirs='${jsonAttr(l.soirs)}'` : ''}>
+    ${sansVisuel ? (tendance ? `<span class="rang">#${i + 1}</span>` : '') : (() => { /* Bandeau : la vraie photo du lieu (sa publication Instagram la plus aimée) ; sinon son logo flouté ;
       jamais un paysage de la ville. */ const couv = l.instagram ? `site/lieux/${l.instagram.replace(/[^a-z0-9._-]/g, '')}-couv-800.webp` : '';
       const aCouv = couv && existsSync(path.join(ROOT, couv)) && !ressembleAffiche(path.join(ROOT, couv.replace(/-800\.webp$/, '.jpg'))); // jamais une affiche en bandeau de lieu
-      return `<div class="fiche-banniere${aCouv ? ' banniere-photo' : l.photo ? '' : ` banniere-neutre type-${esc(l.type || 'bar')}`}"${aCouv ? ` style="--fond:url('${base}${esc(couv)}')"` : l.photo ? ` style="--fond:url('${base}${esc(l.photo)}')"` : ''}>`; })()}${tendance ? `<span class="rang">#${i + 1}</span>` : ''}${l.photo ? `<img src="${base}${esc(l.photo)}" alt="" width="88" height="88" loading="lazy">` : `<span class="lieu-icone"><svg viewBox="0 0 24 24" width="52" height="52" aria-hidden="true">${ICO_TARD[['restaurant'].includes(l.type) ? 'couverts' : 'musique'] /* panel tour 19 (curieux : Jimmy'z avec un cocktail) : jamais d'icône d'alcool */}</svg></span>`}</div>
+      return `<div class="fiche-banniere${aCouv ? ' banniere-photo' : l.photo ? '' : ` banniere-neutre type-${esc(l.type || 'bar')}`}"${aCouv ? ` style="--fond:url('${base}${esc(couv)}')"` : l.photo ? ` style="--fond:url('${base}${esc(l.photo)}')"` : ''}>${tendance ? `<span class="rang">#${i + 1}</span>` : ''}${l.photo ? `<img src="${base}${esc(l.photo)}" alt="" width="88" height="88" loading="lazy">` : `<span class="lieu-icone"><svg viewBox="0 0 24 24" width="52" height="52" aria-hidden="true">${ICO_TARD[['restaurant'].includes(l.type) ? 'couverts' : 'musique'] /* panel tour 19 (curieux : Jimmy'z avec un cocktail) : jamais d'icône d'alcool */}</svg></span>`}</div>`; })()}
     <div class="fiche-corps">
     <p class="genre">${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(l.ville)}` : ''}${l.partenaire ? badgePartenaire(tr) : ''}</p>
     <h3><a href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/">${esc(l.nom)}</a></h3>
@@ -3943,7 +3991,7 @@ function pageMangerTard({ lang, t, tr, base, compte, T, chemin, maj }) {
 <p class="liens-styles filtre-tard" role="group" aria-label="${esc(tr('Ouvert ce soir jusqu\'à'))}"><span class="filtre-titre">${esc(tr('Ouvert ce soir jusqu\'à'))}</span>${[[0, tr('Toutes')], [120, heureNuit(2, lang)], [180, heureNuit(3, lang)], [240, heureNuit(4, lang)], [300, heureNuit(5, lang, true)]].map(([h, x], i) => `<button type="button" class="puce${i ? '' : ' actif'}" data-jusqua="${h}">${esc(x)}</button>`).join('')}</p>
 <p class="liens-styles filtre-villes"><button type="button" class="puce actif" data-ville="">${esc(tr('Partout'))}</button><button type="button" class="puce pres-moi" data-pres>${ICO_INFO.lieu}${esc(tr('Près de moi'))}</button>${villes.map((v) => `<button type="button" class="puce" data-ville="${esc(slug(v))}">${esc(v)} · ${nb(v)}</button>`).join('')}</p>
 <p class="avert">${esc(tr("Horaires publiés (OpenStreetMap et fiches publiques), relevés chaque jour. Les horaires de nuit changent souvent (jours fériés, saison) : vérifie avant d'y aller."))}</p>
-${L.length ? `<div class="fiches lieux-tard" data-grouper="1">${L.map((x, i) => carteTardive(x, tr, i, lang, `tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`, base)).join('')}</div><p class="vide" data-aucun-tard hidden>${esc(tr('Aucune adresse ne correspond ce soir : élargis l\'heure ou la ville.'))}</p>` : `<p class="vide">${esc(tr('La liste se remplit : Teufy relève chaque jour les horaires de nuit publiés sur OpenStreetMap.'))}</p>`}
+${L.length ? `<div class="fiches lieux-tard" data-grouper="1" data-par-ville="3" data-villes="4">${L.map((x, i) => carteTardive(x, tr, i, lang, `tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`, base)).join('')}</div><p class="vide" data-aucun-tard hidden>${esc(tr('Aucune adresse ne correspond ce soir : élargis l\'heure ou la ville.'))}</p>` : `<p class="vide">${esc(tr('La liste se remplit : Teufy relève chaque jour les horaires de nuit publiés sur OpenStreetMap.'))}</p>`}
 <div class="signaler-adresse" id="signaler"><div><h3>${esc(tr('Un spot de nuit manque ?'))}</h3><p>${esc(tr('Kebab, snack, pizzeria, boulangerie qui ouvre en pleine nuit… Dis-nous où : on l\'ajoute quand ses horaires sont publiés par une source publique.'))}</p></div>
 <form class="form-contact form-avantage" data-objet="${esc(tr('Adresse ouverte la nuit à ajouter'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr('Indique au moins le nom du lieu et ses horaires.'))}" novalidate>
   <label><span>${esc(tr('Nom du lieu'))}</span><input name="etab" required placeholder="${esc(tr('Ex. : Le Snack du Port'))}"></label>
@@ -4291,15 +4339,17 @@ const soireeAEnvoyer = (tr) => `<label class="extra"><span>${esc(tr('Nom de la s
 // dès qu'un motif est choisi, le message devient facultatif (site/app.js). Toujours sans serveur ni dépôt de fichier : l'affiche
 // part en lien ou en pièce jointe dans la conversation Instagram ou l'e-mail (pas de stockage de fichiers sans serveur).
 export const MOTIFS_CONTACT = {
-  fr: ['Ta demande', 'Choisir (facultatif)', ['Ajouter ma soirée ou mon lieu', "Corriger la date ou l'heure", 'Corriger le prix ou la billetterie', "Envoyer ou changer l'affiche", "Je suis l'organisateur", 'Soirée annulée ou reportée'], 'Indique ton nom, puis ta demande ou ton message.'],
-  en: ['Your request', 'Choose (optional)', ['Add my party or venue', 'Fix the date or time', 'Fix the price or ticket link', 'Send or change the poster', "I'm the organiser", 'Party cancelled or postponed'], 'Enter your name, then your request or your message.'],
-  it: ['La tua richiesta', 'Scegli (facoltativo)', ['Aggiungere la mia serata o il mio locale', "Correggere la data o l'ora", 'Correggere il prezzo o il link dei biglietti', 'Inviare o cambiare la locandina', "Sono l'organizzatore", 'Serata annullata o rinviata'], 'Indica il tuo nome, poi la tua richiesta o il tuo messaggio.'],
-  es: ['Tu solicitud', 'Elegir (opcional)', ['Añadir mi fiesta o mi local', 'Corregir la fecha o la hora', 'Corregir el precio o el enlace de entradas', 'Enviar o cambiar el cartel', 'Soy el organizador', 'Fiesta cancelada o aplazada'], 'Indica tu nombre y luego tu solicitud o tu mensaje.'],
-  zh: ['你的请求', '选择（可选）', ['添加我的派对或场所', '更正日期或时间', '更正价格或购票链接', '发送或更换海报', '我是主办方', '派对取消或延期'], '请填写你的名字，再选择请求或填写留言。'],
-  ar: ['طلبك', 'اختر (اختياري)', ['إضافة حفلتي أو مكاني', 'تصحيح التاريخ أو الوقت', 'تصحيح السعر أو رابط التذاكر', 'إرسال الملصق أو تغييره', 'أنا المنظم', 'حفلة ملغاة أو مؤجلة'], 'اكتب اسمك، ثم طلبك أو رسالتك.'],
+  fr: ['Ta demande', 'Choisir (facultatif)', ['Ajouter ma soirée ou mon lieu', 'Corriger une fiche', "Corriger la date ou l'heure", 'Corriger le prix ou la billetterie', "Envoyer ou changer l'affiche", "Je suis l'organisateur", 'Soirée annulée ou reportée'], 'Indique ton nom, puis ta demande ou ton message.'],
+  en: ['Your request', 'Choose (optional)', ['Add my party or venue', 'Correct a listing', 'Fix the date or time', 'Fix the price or ticket link', 'Send or change the poster', "I'm the organiser", 'Party cancelled or postponed'], 'Enter your name, then your request or your message.'],
+  it: ['La tua richiesta', 'Scegli (facoltativo)', ['Aggiungere la mia serata o il mio locale', 'Correggere una scheda', "Correggere la data o l'ora", 'Correggere il prezzo o il link dei biglietti', 'Inviare o cambiare la locandina', "Sono l'organizzatore", 'Serata annullata o rinviata'], 'Indica il tuo nome, poi la tua richiesta o il tuo messaggio.'],
+  es: ['Tu solicitud', 'Elegir (opcional)', ['Añadir mi fiesta o mi local', 'Corregir una ficha', 'Corregir la fecha o la hora', 'Corregir el precio o el enlace de entradas', 'Enviar o cambiar el cartel', 'Soy el organizador', 'Fiesta cancelada o aplazada'], 'Indica tu nombre y luego tu solicitud o tu mensaje.'],
+  zh: ['你的请求', '选择（可选）', ['添加我的派对或场所', '修改一场派对的信息', '更正日期或时间', '更正价格或购票链接', '发送或更换海报', '我是主办方', '派对取消或延期'], '请填写你的名字，再选择请求或填写留言。'],
+  ar: ['طلبك', 'اختر (اختياري)', ['إضافة حفلتي أو مكاني', 'تصحيح بطاقة', 'تصحيح التاريخ أو الوقت', 'تصحيح السعر أو رابط التذاكر', 'إرسال الملصق أو تغييره', 'أنا المنظم', 'حفلة ملغاة أو مؤجلة'], 'اكتب اسمك، ثم طلبك أو رسالتك.'],
 };
+// Clé de chaque motif (même ordre que les libellés) : le lien d'une fiche présélectionne le motif par sa clé (?motif=fiche).
+export const CLES_MOTIFS = ['ajout', 'fiche', 'date', 'prix', 'affiche', 'orga', 'annule'];
 export const champMotif = (lang = 'fr') => { const [lab, vide, l] = MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr;
-  return `<label class="large extra motif"><span>${esc(lab)}</span><select name="motif"><option value="">${esc(vide)}</option>${l.map((x) => `<option>${esc(x)}</option>`).join('')}</select></label>`; };
+  return `<label class="large extra motif"><span>${esc(lab)}</span><select name="motif"><option value="">${esc(vide)}</option>${l.map((x, i) => `<option data-cle="${CLES_MOTIFS[i]}">${esc(x)}</option>`).join('')}</select></label>`; };
 const blocContact = ({ tr, handle, email, type, lang = 'fr' }) => { const [h, p, ph, objet] = CONTACTS[type]; const ig = `https://ig.me/m/${esc(handle)}`; return `<section class="bloc-large contact-pro" id="contact">
   <h2>${esc(tr(h))}</h2><p class="intro">${esc(tr(p))}</p>
   <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}" novalidate>

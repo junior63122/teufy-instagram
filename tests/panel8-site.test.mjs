@@ -54,7 +54,7 @@ test('panel8 : carte texte avec le nom de la soirée ; compte de l\'organisateur
 
 test('panel8 : « Tu organises cette soirée ? » préremplit le formulaire Partenaires (nom, date, billetterie) et y amène', () => {
   const l = lienOrganisateur({ t: TXT.fr, base: '../../', s: S({ nom: 'Ben & Co', jour: '2026-12-12', url: 'https://shotgun.live/fr/events/ben' }) });
-  assert.match(l, /href="\.\.\/\.\.\/partenaires\/\?soiree=Ben\+%26\+Co&amp;date=2026-12-12&amp;billetterie=https%3A%2F%2Fshotgun\.live%2Ffr%2Fevents%2Fben&amp;ville=Nice#contact"/);
+  assert.match(l, /href="\.\.\/\.\.\/partenaires\/\?soiree=Ben\+%26\+Co&amp;date=2026-12-12&amp;billetterie=https%3A%2F%2Fshotgun\.live%2Ffr%2Fevents%2Fben&amp;ville=Nice(?:&amp;motif=fiche)?#contact"/); // panel tour 24 : « Corrige la fiche » ajoute le motif présélectionné, en dernier
   assert.doesNotMatch(lienOrganisateur({ t: TXT.fr, s: S({ url: 'https://www.instagram.com/p/x/' }) }), /billetterie=/);
   assert.match(app, /mettre\('soiree', \(q\.get\('soiree'\) \|\| ''\)\.slice\(0, 120\)\)/);
   assert.match(app, /\/\^\\d\{4\}-\\d\{2\}-\\d\{2\}\$\/\.test\(q\.get\('date'\)/);

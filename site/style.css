@@ -2870,3 +2870,25 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
   .couche-res{flex:0 1 auto;max-height:70vh;background:#121218;border:1px solid #ffffff26;border-top:0;border-radius:0 0 18px 18px}
 }
 #autres-res{scroll-margin-top:calc(var(--barre) + 12px)}
+
+/* Panel tour 24 (concurrents : trous de 340 à 400 px dans la grille de l'accueil sur ordinateur) : la grille tassée (site/app.js,
+   planGrille) peut agrandir la zone d'affiche d'une carte (hauteur posée par le script) pour égaliser le bas des colonnes d'un jour :
+   l'affiche reste entière, centrée sur sa teinte ; le billet typographique s'allonge. Jamais une carte crème étirée. */
+.grille .carte>.affiche.grandie{background:var(--teinte,#111)}
+.grille .carte>.affiche.sans.grandie>.vignette{height:100%}
+/* Panel tour 24 (curieux : /manger-tard/ de 23 900 px sur téléphone) : cartes d'adresse plus serrées (sans grand vide), boutons
+   toujours d'au moins 44 px ; chaque ville est repliée après ses 4 premières adresses (site/app.js, replierVilles). */
+.lieux-tard>.voir-ville{grid-column:1/-1;justify-self:start;min-height:44px;margin:2px 0 10px}
+@media (max-width:759px){
+  .lieux-tard .fiche-tard .fiche-corps{padding:12px 14px 14px}
+  .lieux-tard .fiche-tard h3{margin:2px 0 6px;line-height:1.1}
+  .lieux-tard .fiche-tard .lieu-statut{margin:0 0 6px}
+  .lieux-tard .fiche-tard .tard-adresse,.lieux-tard .fiche-tard .tard-horaires{margin:2px 0;font-size:.9375rem}
+  .lieux-tard .fiche-tard .fiche-liens{margin-top:8px}
+  .lieux-tard.fiches{gap:12px}
+}
+/* Panel tour 24 (concurrents : 71 cartes sur 101 de /clubs-bars/ en icône sur dégradé) : un lieu sans photo validée ni logo a une
+   carte compacte (type, ville, nom, statut), sans faux visuel. */
+.fiche-lieu.lieu-sans-visuel{border-top:3px solid var(--corail)}
+.fiche-lieu.lieu-sans-visuel>.fiche-corps{padding-top:18px}
+.fiche-lieu.lieu-sans-visuel>.rang{display:inline-block;margin:14px 0 0 18px;background:var(--corail);color:var(--nuit);font-weight:800;font-size:0.8125rem;padding:4px 10px;border-radius:999px}
