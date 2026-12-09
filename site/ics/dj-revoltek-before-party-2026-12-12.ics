@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dj-revoltek-before-party-2026-12-12@teufy
-DTSTAMP:20261209T081519Z
+DTSTAMP:20261209T082614Z
 DTSTART:20261212T200000Z
 DTEND:20261213T010000Z
 SUMMARY:DJ RÉVOLTEK – Before Party
 LOCATION:L'Antre\, 22 Rue Benoit Bunico\, 06300 Nice\, Nice
 DESCRIPTION:Before party à L’Antre avec DJ RÉVOLTEK : techno directe et
-  groove.\nBillets : https://www.instagram.com/reel/DgXoZdgKq5F/\nVia Teufy
-  @teufy_official
-URL:https://www.instagram.com/reel/DgXoZdgKq5F/
+  groove.\nBillets : https://shotgun.live/event/antre-revoltek\nVia Teufy @
+ teufy_official
+URL:https://shotgun.live/event/antre-revoltek
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dj-k-net-after-2026-12-20@teufy
-DTSTAMP:20261209T081519Z
+DTSTAMP:20261209T082614Z
 DTSTART:20261220T040000Z
 DTEND:20261220T090000Z
 SUMMARY:DJ K‑NET (after)
 LOCATION:L'Antre\, Nice
 DESCRIPTION:After du résident K‑NET\, techno old‑school vinyle pour cl
- ôturer le week‑end.\nBillets : https://www.instagram.com/reel/DgYOCWCxl
- Ch/\nVia Teufy @teufy_official
-URL:https://www.instagram.com/reel/DgYOCWCxlCh/
+ ôturer le week‑end.\nBillets : https://shotgun.fr/lantre\nVia Teufy @te
+ ufy_official
+URL:https://shotgun.fr/lantre
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

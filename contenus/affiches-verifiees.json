@@ -11245,5 +11245,51 @@
   "commun": [
    "year"
   ]
+ },
+ "v2|c6a8d9c16afb": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-09T08:22:54.378Z",
+  "nom": "Soirées DJ du Village de Noël de Bandol",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|3716a8f7b045": {
+  "ok": true,
+  "le": "2026-12-09T08:23:01.473Z",
+  "nom": "Zona De Perreo • Frigo 16 Nice",
+  "lu": {
+   "titre": "ZONA DE PERREO",
+   "dates": [
+    "2026-12-19"
+   ],
+   "artistes": [],
+   "lieu": "FRIGO 16"
+  },
+  "commun": [
+   "zona",
+   "perreo"
+  ]
+ },
+ "v2|7a89fcaf7022": {
+  "ok": true,
+  "le": "2026-12-09T08:23:20.408Z",
+  "nom": "NEW YEAR'S EVE La compil’ Hits 90s 2000s",
+  "lu": {
+   "titre": "la compil",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "PALAIS DE LA MÉDITERRANÉE"
+  },
+  "commun": [
+   "compil"
+  ]
  }
 }
