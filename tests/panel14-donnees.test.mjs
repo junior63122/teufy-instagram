@@ -34,7 +34,7 @@ test("affiche-programme : une seule soirée par nuit, jamais 3 cartes en 2 jours
   // Jamais 3 cartes en 2 jours, quelle que soit la journée.
   const nuits = r.filter((e) => e.affiche_programme).map((e) => Math.floor((Date.parse(e.start) - 6 * 3600e3) / 864e5));
   for (const n of nuits) assert.ok(nuits.filter((x) => x >= n && x <= n + 2).length <= 2);
-  assert.equal(texteAfficheProgramme('L’Antre'), "Programme du mois de L'Antre");
+  assert.equal(texteAfficheProgramme('L’Antre'), "Programme de L'Antre");
 });
 
 test('Frenchy, La Compil, RFM Party 80 : source officielle et billetterie ; Zelli\'s sans source retiré', () => {

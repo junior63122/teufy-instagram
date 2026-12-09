@@ -34,9 +34,9 @@ test('panel15 1 (P1) : une affiche-programme n\'est jamais l\'image d\'une carte
     const m = fiche(l[0], l);
     const zone = m.slice(m.indexOf('<div class="fiche-affiche'), m.indexOf('<div class="fiche-infos">'));
     assert.match(zone, /^<div class="fiche-affiche avec-programme"><div class="affiche-fiche fiche-billet/, 'le billet date / style / lieu en tête');
-    assert.match(zone, /<figure class="programme-mini"><a href="[^"]*985fa1d8f565\.jpg"[^>]*><img [^>]*width="120"[^>]*><\/a><figcaption class="legende-programme">Programme du mois de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/);
+    assert.match(zone, /<figure class="programme-mini"><a href="[^"]*985fa1d8f565\.jpg"[^>]*><img [^>]*width="120"[^>]*><\/a><figcaption class="legende-programme">Programme de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/);
     assert.doesNotMatch(zone, /fetchpriority="high"[^>]*985fa1d8f565|985fa1d8f565[^"]*"[^>]*fetchpriority="high"/, 'plus de grande image prioritaire du programme');
-    assert.match(programmeMini(l[0], { lang: 'en' }), /This month&#39;s programme at L&#39;Antre/);
+    assert.match(programmeMini(l[0], { lang: 'en' }), /Programme at L&#39;Antre/);
   } finally { P.vignetteTexte(false); }
   assert.match(css, /\.programme-mini img\{width:96px/);
 });

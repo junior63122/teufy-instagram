@@ -375,8 +375,8 @@ export function unProgrammeParNuit(events) {
     return { ...x, image: '', affiche_non_specifique: e.image, _affiche_retiree: 'programme du lieu déjà montré pour une soirée proche (une seule soirée par nuit, jamais 3 en 2 jours)' };
   });
 }
-/** Légende et texte alternatif d'une affiche-programme : « Programme du mois de L'Antre » (jamais « Affiche : <soirée> »). */
-export const texteAfficheProgramme = (lieu = '') => { const l = String(lieu || '').replace(/\s+/g, ' ').trim().replace(/’/g, "'"); return l ? `Programme du mois de ${l}` : 'Programme du mois du lieu'; };
+/** Légende et texte alternatif d'une affiche-programme : « Programme de L'Antre » (mois ou semaine : on ne précise pas) (jamais « Affiche : <soirée> »). */
+export const texteAfficheProgramme = (lieu = '') => { const l = String(lieu || '').replace(/\s+/g, ' ').trim().replace(/’/g, "'"); return l ? `Programme de ${l}` : 'Programme du lieu'; };
 export function affichesNonSpecifiques(events, opts = {}) {
   return unProgrammeParNuit(affichesNonSpecifiques0(events, opts));
 }

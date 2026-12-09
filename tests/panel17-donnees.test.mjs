@@ -154,3 +154,9 @@ test("plancher des images données à Google : une soirée sans affiche à elle 
   marquerProgrammes([vraie]);
   assert.match(pourTests.jsonEvent(vraie, 'fr').image[0], /site\/affiches\/3990def1fe5a\.jpg$/);
 });
+
+test('panel17 (coordination) : légende d\'un programme sans « du mois » (un programme peut couvrir une semaine, Gare Croisette)', async () => {
+  const { texteAfficheProgramme } = await import('../src/qualite-soirees.mjs');
+  assert.equal(texteAfficheProgramme('Gare Croisette'), 'Programme de Gare Croisette');
+  assert.doesNotMatch(texteAfficheProgramme("L'Antre"), /du mois/);
+});

@@ -145,15 +145,15 @@ test('panel14 11 : titre court sur les cartes (Brodinski), fil d\'Ariane propre 
   assert.equal(D.pageDecor(doc('https://teufyparty.com/ce-soir/', '/noel/')), false);
 });
 
-test('panel14 (coordination) : affiche-programme : texte alternatif et légende « Programme du mois de <lieu> », lien « Envoie-la » gardé', () => {
+test('panel14 (coordination) : affiche-programme : texte alternatif et légende « Programme de <lieu> », lien « Envoie-la » gardé', () => {
   const s = S({ lieu: "L'Antre", affiche: 'site/affiches/0214d976558b.jpg', dims: [1080, 1350], programme: true, nom: 'X-Mas Party by Nightcore' });
   const m = fiche(s);
   const txt = texteAfficheProgramme("L'Antre");
-  assert.equal(txt, "Programme du mois de L'Antre");
+  assert.equal(txt, "Programme de L'Antre");
   assert.equal(altProgramme("L'Antre", 'fr'), txt);
-  assert.match(m, /alt="Programme du mois de L&#39;Antre"/);
+  assert.match(m, /alt="Programme de L&#39;Antre"/);
   assert.doesNotMatch(m, /alt="Affiche : X-Mas Party/);
-  assert.match(m, /<figcaption class="legende-programme">Programme du mois de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
+  assert.match(m, /<figcaption class="legende-programme">Programme de L&#39;Antre<\/figcaption><\/figure><p class="envoie-affiche">/); // panel tour 15 : petit programme sous le billet);
   for (const l of LANGUES) assert.ok(altProgramme("L'Antre", l).includes("L'Antre"), l);
   assert.doesNotMatch(P.carte(s, { t, base: '../', lang: 'fr' }), /0214d976558b/); // panel tour 15 : jamais dans une carte
 });

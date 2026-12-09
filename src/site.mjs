@@ -2091,8 +2091,8 @@ function vignette(s, base = '', t = null, lang = 'fr') {
 // souche corail, styles, nom et lieu (avec son logo quand on l'a) à côté. Aucune image inventée ; décoratif (tout est déjà écrit
 // dans l'en-tête de la fiche), donc masqué aux lecteurs d'écran.
 // Panel tour 14 (organisateurs : le programme du mois de L'Antre présenté comme « Affiche : X-Mas Party by Nightcore ») : texte
-// alternatif et légende visible « Programme du mois de <lieu> » (texteAfficheProgramme, lot données), traduits à la main.
-const PROGRAMME_DU_MOIS = { en: (l) => (l ? `This month's programme at ${l}` : "The venue's programme for the month"), it: (l) => (l ? `Programma del mese di ${l}` : 'Programma del mese del locale'), es: (l) => (l ? `Programa del mes de ${l}` : 'Programa del mes del local'), zh: (l) => (l ? `${l} 本月节目单` : '场所本月节目单'), ar: (l) => (l ? `برنامج الشهر في ${l}` : 'برنامج الشهر في المكان') };
+// alternatif et légende visible « Programme de <lieu> » (tour 17 : un programme peut être celui d'une semaine) (texteAfficheProgramme, lot données), traduits à la main.
+const PROGRAMME_DU_MOIS = { en: (l) => (l ? `Programme at ${l}` : "The venue's programme"), it: (l) => (l ? `Programma di ${l}` : 'Programma del locale'), es: (l) => (l ? `Programación de ${l}` : 'Programación del local'), zh: (l) => (l ? `${l} 节目单` : '场所节目单'), ar: (l) => (l ? `برنامج ${l}` : 'برنامج المكان') };
 export const altProgramme = (lieu, lang = 'fr') => (PROGRAMME_DU_MOIS[lang] ? PROGRAMME_DU_MOIS[lang](String(lieu || '').replace(/\s+/g, ' ').trim()) : texteAfficheProgramme(lieu));
 export function ficheBillet(s, { base = '', t = null, lang = 'fr' } = {}) {
   const loc = t?.locale || 'fr-FR', d = s.debut ? nuit(s.debut) : null;
