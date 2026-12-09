@@ -83,7 +83,9 @@ test('accessibilité : favoris nommés avec la soirée, petits liens « source �
   assert.match(c, /class="coeur" aria-label="Ajouter aux favoris : Soirée X"/);
   assert.match(fiche(), /class="coeur grand" aria-label="Ajouter aux favoris : Hard Techno Night"/);
   assert.match(css, /\.tard-horaires a,\.source-fiche a[^{]*\{[^}]*min-height:24px/);
-  assert.doesNotMatch(css, /font-size:[^;}]*\d+px/);
+  // Seule exception (panel tour 17) : la petite vignette décorative (aria-hidden) suit la taille de la vignette, avec un plancher
+  // de 12 px ; en rem, elle débordait au texte 200 % (date coupée, style écrasé). Le texte de la carte, lui, suit la page.
+  assert.doesNotMatch(css.replace('.vtypo .vt-court,.vtypo .vt-lieu{font-size:max(12px,11.5cqw)}', ''), /font-size:[^;}]*\d+px/);
   assert.doesNotMatch(css, /font:\d{3} \d+px/);
 });
 

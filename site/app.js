@@ -1932,6 +1932,28 @@ function cibleAppui(cible) {
     obs.observe(actions); if (titre) obs.observe(titre);
   }
 
+  // --- Panel tour 17 (09/12/2026) : au texte agrandi (200 %), l'en-tête et la barre « Billets » (ou « Je cherche ») prenaient
+  // 31 % de l'écran. Au-delà d’environ 20 % de la hauteur (22 %, pour qu’un téléphone de 640 px garde sa barre au texte normal), ces barres ne collent plus (classe « collants-lourds », style.css).
+  const collants = ['.barre', '.je-cherche', '.barre-billets'].map((s) => document.querySelector(s)).filter(Boolean);
+  if (collants.length) {
+    const hauteur = (el) => {
+      if (getComputedStyle(el).display === 'none' && !el.hidden) return 0;
+      const cache = el.hidden; if (cache) { el.style.visibility = 'hidden'; el.hidden = false; }
+      const h = el.getBoundingClientRect().height;
+      if (cache) { el.hidden = true; el.style.visibility = ''; }
+      return h;
+    };
+    const mesurer = () => {
+      const html = document.documentElement, ecran = innerHeight || 1;
+      const [tete, ...autres] = collants[0].matches('.barre') ? collants : [null, ...collants];
+      const hTete = tete ? hauteur(tete) : 0, total = hTete + autres.reduce((n, el) => n + hauteur(el), 0);
+      html.classList.toggle('collants-lourds', total > ecran * 0.22);
+      html.classList.toggle('barre-lourde', hTete > ecran * 0.22);
+    };
+    mesurer(); addEventListener('resize', mesurer);
+    if ('ResizeObserver' in window) { let att = 0; const ro = new ResizeObserver(() => { cancelAnimationFrame(att); att = requestAnimationFrame(mesurer); }); [...collants, document.body].forEach((el) => ro.observe(el)); }
+  }
+
   // --- Démarrage -----------------------------------------------------------------------------------------------
   const q0 = new URLSearchParams(location.search).get('q');
   if (q0 && champs.length) { champs.forEach((c) => { c.value = q0; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = false; }); etat.qBrut = q0; etat.q = norm(q0); if (agenda) setTimeout(() => agenda.scrollIntoView(), 60); }

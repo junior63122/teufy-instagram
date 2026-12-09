@@ -100,7 +100,7 @@ test('panel16 7 : texte agrandi : plus de « … » sur les vignettes à la une,
   assert.match(css, /\.carte \.genre,\.liste \.carte \.genre,\.compacte \.carte \.genre,\.mise-compacte \.liste \.carte \.genre\{white-space:normal;display:block;-webkit-line-clamp:unset/);
   assert.match(css, /\.bouton,\.carte \.actions \.bouton,\.carte \.actions \.lien\{white-space:normal/);
   // Petite vignette texte décorative (aria-hidden) : tailles relatives à la vignette (pas à la taille du texte de la page).
-  assert.match(css, /@container vt \(max-width:170px\)\{\.vtypo \.vt-style\{font-size:min\(calc\(var\(--k\) \* 1\.05cqw\),calc\(var\(--k\) \* \.9cqh\)\);overflow-wrap:anywhere\}\.vtypo \.vt-court,\.vtypo \.vt-lieu\{font-size:11\.5cqw\}\}/);
+  assert.match(css, /@container vt \(max-width:170px\)\{\.vtypo \.vt-style\{font-size:min\(calc\(var\(--k\) \* 1\.05cqw\),calc\(var\(--k\) \* \.9cqh\)\);overflow-wrap:anywhere\}\.vtypo \.vt-court,\.vtypo \.vt-lieu\{font-size:max\(12px,11\.5cqw\)\}\}/); // panel tour 17 : jamais sous 12 px
   // Les règles du tour 16 viennent après celles qu'elles remplacent.
   assert.ok(css.lastIndexOf('.hp-soiree b,.hp-soiree small{') > css.lastIndexOf('.hp-soiree b{-webkit-line-clamp:3}'));
 });
