@@ -162,7 +162,9 @@ test('panel23 5 : couche accessible (focus piégé, fond inerte, focus rendu à 
   const h = coucheRecherche({ t: TXT.fr, lang: 'fr' });
   assert.match(h, /<div class="couche-res"><\/div><p class="couche-statut vh" role="status"><\/p>/);
   assert.doesNotMatch(h, /couche-res" aria-live/);
-  assert.match(app, /annoncer\(n \? accordResultats\(texteCouche\('nres', L\)/);
+  // Panel tour 26 : la phrase courte vient de texteAnnonceCouche (nombre de résultats qui correspondent, ou phrase honnête).
+  assert.match(app, /annoncer\(texteAnnonceCouche\(\{ soirees: soirees\.total \?\? soirees\.length, /);
+  assert.match(app, /if \(n\) parts\.push\(accordResultats\(texteCouche\('nres', L\)\.replace\('\{n\}', n\), n\)\);/);
   // « Pas de réponse directe » seulement quand aucune rubrique n'est proposée ; jamais deux blocs « Rubriques ».
   assert.match(app, /\+ \(vide && !pages\.length \? /);
 });
