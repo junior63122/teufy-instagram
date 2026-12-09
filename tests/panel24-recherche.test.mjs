@@ -113,7 +113,7 @@ test('panel24 4 : lieux ouverts ce soir sans ville, heure de fermeture, boîtes 
   assert.equal(l[0].u, 'jimmyz-soir', JSON.stringify(l.map((x) => x.u)));
   assert.ok(l.some((x) => x.u === 'bandol'), 'les autres soirées du samedi restent');
   // Vignette du lieu dans l'index (photo relue ou logo du site), jamais une image distante.
-  assert.match(app, /x\.ro \? ' couche-ferme' : '', x\.i \? `\$\{RACINE\}\$\{x\.i\}` : ''/);
+  assert.match(app, /x\.ro \|\| festivalHorsSaison\(x, auj\) \? ' couche-ferme' : '', x\.i \? `\$\{RACINE\}\$\{x\.i\}` : ''/); // panel tour 26 : festivals hors saison aussi
 });
 
 test('panel24 5 : compteurs justes et pluriels (6 langues)', () => {
@@ -131,8 +131,10 @@ test('panel24 5 : compteurs justes et pluriels (6 langues)', () => {
   // Le nombre annoncé par la couche = le vrai total (celui de la page après Entrée), pas les 6 lignes affichées.
   const c = A.soireesCouche(ITEMS, 'shatta', { ...CTX, max: 2 });
   assert.equal(c.length, 2); assert.equal(c.total, A.chercherSoireesRech(ITEMS, 'shatta', CTX).liste.length);
-  assert.match(app, /const n = \(soirees\.total \?\? soirees\.length\) \+ lieux\.length \+ artistes\.length;/);
-  assert.match(app, /texteRubriques\(L, pages\.length \|\| PAGES_PISTES\.length, pages\.length > 0\)/);
+  // Panel tour 26 : même total, calculé par texteAnnonceCouche (soirées exactes + lieux + artistes ; sinon les rubriques).
+  assert.match(app, /annoncer\(texteAnnonceCouche\(\{ soirees: soirees\.total \?\? soirees\.length, exactes: !soirees\.raison \|\| soirees\.raison === 'ville-precise', lieux: lieux\.length, repli: pi\.repli, ville: it\?\.villeNom, artistes: artistes\.length, pages: pages\.length \}, L\)\);/);
+  assert.match(app, /const nS = r\.exactes \? r\.soirees : 0, nL = r\.repli \? 0 : r\.lieux, n = nS \+ nL \+ \(r\.artistes \|\| 0\);/);
+  assert.match(app, /texteRubriques\(L, r\.pages \|\| PAGES_PISTES\.length, \(r\.pages \|\| 0\) > 0\)/);
   assert.match(app, /b\.textContent = texteAutresLieux\(langueCourte\(\), reste\);/);
   assert.doesNotMatch(app, /'Pas de réponse directe, \{n\} rubriques proposées'/, 'plus de « 1 rubriques »');
 });
