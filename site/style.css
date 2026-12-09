@@ -2894,3 +2894,22 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 .fiche-lieu.lieu-sans-visuel{border-top:3px solid var(--corail)}
 .fiche-lieu.lieu-sans-visuel>.fiche-corps{padding-top:18px}
 .fiche-lieu.lieu-sans-visuel>.rang{display:inline-block;margin:14px 0 0 18px;background:var(--corail);color:var(--nuit);font-weight:800;font-size:0.8125rem;padding:4px 10px;border-radius:999px}
+/* Panel tour 26 (concurrents : /clubs-bars/, bouton « Voir les 21 autres villes » collé au bord gauche, x = 0, sur téléphone
+   et ordinateur ; 11 cartes de lieu avec plus de 120 px de vide, jusqu'à 348 px, entre le texte et « Itinéraire ») :
+   le bouton suit la colonne des blocs (même marge que les titres) ; chaque carte de lieu prend la hauteur de son contenu. */
+.villes-suite{max-width:1240px;margin:56px auto 0;padding:0 16px}
+.villes-suite>.bloc-large{padding-inline:0}
+.fiches:not(.fiches-tendance)>.fiche-lieu{align-self:start}
+/* Panel tour 26 (jeunes : « billets texte au milieu des affiches », L'Antre sur /after/, « HARD TECHNO » sur l'accueil ordinateur,
+   « grand aplat noir ») : sur ordinateur, une soirée sans affiche dans une rangée d'affiches devient une carte compacte alignée en
+   haut, comme la liste du téléphone : petite vignette (date et style) à gauche, nom, lieu et bouton à droite. Plus de bandeau noir
+   sur toute la largeur de la carte. */
+@media(min-width:760px){
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid;grid-template-columns:132px minmax(0,1fr);align-items:start;align-self:start}
+  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){grid-column:1;grid-row:1;width:116px;height:auto!important;aspect-ratio:4/5!important;max-height:none!important;min-height:0!important;margin:16px 0;margin-inline-start:16px;border-radius:12px;background:var(--nuit)}
+  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo{position:absolute;inset:0;min-height:0}
+  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)>:is(.date,.ville-tag,.moment-jour,.fond-flou){display:none!important}
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos{grid-column:2;grid-row:1;min-width:0;padding:14px 16px 16px}
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
+  /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */
+}
