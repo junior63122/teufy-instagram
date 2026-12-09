@@ -66,8 +66,8 @@ img.hero-photo{animation:zoom 22s ease-in-out infinite alternate}
 @keyframes zoom{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
 .hero::after,.orga::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,15,.4) 0%,rgba(11,11,15,0) 30%,rgba(11,11,15,.94) 88%)}
 .hero-texte{position:relative;padding:32px 16px 40px;max-width:780px}
-.hero-texte>*{animation:apparait .9s var(--doux) both}
-.hero-texte>:nth-child(2){animation-delay:.12s}.hero-texte>:nth-child(3){animation-delay:.24s}.hero-texte>:nth-child(4){animation-delay:.36s}
+/* Panel tour 30 (concurrents, organisateurs : titre de /partenaires/, /actus/, /bde/ invisible 0,8 à 1,5 s) : le texte de l'en-tête
+   (étiquette, titre, phrase) est visible dès le premier affichage, sans fondu ; seules les images décoratives s'animent. */
 @keyframes apparait{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .hero h1{font-size:clamp(3.125rem,12.5vw,7.5rem);margin-bottom:16px}
 .orga h2{font-size:clamp(2.625rem,9vw,5.25rem);margin-bottom:14px}
@@ -2975,6 +2975,11 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    s'applique pas ; même présentation que le bloc « Infos pratiques » habituel. */
 .lieu-infos-tete .lieu-infos div{grid-template-columns:110px 1fr;gap:10px;background:none;border:0;border-radius:0;padding:0}
 .lieu-infos-tete .lieu-infos dt{letter-spacing:.06em;opacity:1;padding-top:0}
+/* Panel tour 30 (autres : infos pratiques de Bâoli, Amazónico, La Rascasse, Marea coupées au bord droit à 320-360 px) : la règle
+   téléphone des fiches soirée (.fiche dl en deux colonnes) ne s'applique pas aux infos de l'en-tête d'un lieu : une info par ligne. */
+.lieu-infos-tete .lieu-infos{grid-template-columns:minmax(0,1fr)}
+.lieu-infos-tete .lieu-infos div{grid-column:auto;min-width:0}
+.lieu-infos-tete .lieu-infos dd{min-width:0;overflow-wrap:break-word}
 @media(min-width:900px){
   .lieu-tete.avec-infos{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,440px);grid-template-areas:"logo infos" "texte infos";grid-template-rows:auto 1fr;column-gap:48px;row-gap:14px;align-items:start}
   .lieu-tete.avec-infos>.lieu-logo{grid-area:logo}
@@ -2996,3 +3001,13 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    si le script tarde, elle apparaît d'elle-même après 1,5 s. */
 @keyframes lieu-montre{to{visibility:visible}}
 @media(min-width:980px) and (scripting:enabled){.lieu-grille.seule .grille:not([data-tasse]){visibility:hidden;animation:lieu-montre 0s 1.5s forwards}}
+/* Panel tour 30 (organisateurs, fiche Char Bell) : carte « Lieu de la soirée » qui mène à l'itinéraire : icône de lieu (épingle), plus
+   l'icône Instagram, qui promettait un compte Instagram. */
+.orga-ico.orga-ico-carte{background:var(--corail);color:var(--nuit)}
+/* Panel tour 30 (concurrents : /actus/ sur ordinateur, première actu à 755 px, rien à lire au premier écran) : en-tête plus court
+   (affiches en vignettes moins hautes, marges réduites) pour que la première actu et son titre arrivent au premier écran. */
+@media(min-width:980px){
+  .hero.court:has(+.bloc-large>.actus){padding-top:28px;padding-bottom:20px}
+  .hero.court:has(+.bloc-large>.actus) .collage{height:250px}
+  .hero.court+.bloc-large:has(>.actus){margin-top:24px}
+}
