@@ -81,7 +81,8 @@ test('panel7 : les filtres posés par une recherche tapée ne sont pas gardés ;
 
 test('panel7 : Entrée défile jusqu\'au message de la recherche une fois la liste mise à jour', () => {
   assert.match(app, /function allerResultats\(\) \{\s*if \(minuteur\) lancerRecherche\(\);\s*requestAnimationFrame/);
-  assert.match(app, /\['#rac-res', '\.compris', '#aucune', '\.liste'\]/);
+  // Panel tour 24 : le premier de ces blocs dans l'ordre de la page (« Compris », piste, message, liste ; lieux en tête quand ils y sont).
+  assert.match(app, /\['#autres-res\.en-tete', '\.compris', '#rac-res', '#aucune', '\.liste'\]/);
   assert.match(app, /else if \(vue === 'liste'\) allerResultats\(\);/);
   assert.doesNotMatch(app, /document\.querySelector\('\.liste'\)\?\.scrollIntoView\(\{ behavior: reduit \? 'auto' : 'smooth' \}\);\n/);
   assert.match(css, /#rac-res,\.compris,#aucune,\.liste\{scroll-margin-top:calc\(var\(--barre\) \+ 12px\)\}/);

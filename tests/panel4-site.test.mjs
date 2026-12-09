@@ -172,7 +172,10 @@ test('panel4 : « after » et « bar ouvert » : la rubrique qui répond, en tê
 test('panel4 : « monaco samedi » : plus de bloc « Ouverts ce soir » avant la réponse ; « rap nice » : style principal d\'abord', () => {
   assert.match(app, /if \(etat\.qBrut\) document\.querySelectorAll\('\.pcs-accueil'\)\.forEach\(\(p\) => \{ p\.hidden = true; \}\)/);
   assert.match(app, /const seuleVille = etat\.ville\.size && !etat\.q && !etat\.qBrut/);
-  assert.match(app, /&& \(!stylePrem \|\| etat\.style\.has\(premier\(c\)\)\)/);
+  // Panel tour 24 : le style principal (ou le genre affiché) passe en tête par le tri (rangStyle), sans perdre les autres soirées du style ;
+  // les mots-clés cachés (Roller Disco, « rap » seulement dans ses tags) ne comptent toujours pas : seul le texte de la carte compte.
+  assert.match(app, /&& styleOkRech\(etat\.style, \(c\.dataset\.styles \|\| ''\)\.split\(' '\), texteVisible\(c\)\)/);
+  assert.match(app, /st: rangStyle\(etat\.style,/);
 });
 
 // --- 12. Types de lieux traduits ---------------------------------------------------------------------------------------------
