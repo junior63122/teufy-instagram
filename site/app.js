@@ -612,6 +612,17 @@ const accordArabe = (txt, n) => (/نتيجة/.test(txt) ? (n === 2 ? txt.replace
 // 6 langues (« résultat(s) », « result(s) », « resultado(s) », « risultato/i » ; l'arabe garde son accord).
 // Panel tour 18 (concurrents : « 1 résultats pour « nouvel an Monaco » ») : les textes au pluriel passent au singulier pour 1.
 const SINGULIERS = [[/\brésultats\b/, 'résultat'], [/\bresults\b/, 'result'], [/\brisultati\b/, 'risultato'], [/\bresultados\b/, 'resultado']];
+// Contrôle terrain du 09/12/2026 (« 0 soirées », arabe « 5 حفلة ») : nombre de soirées accordé selon les règles de chaque langue
+// (Intl.PluralRules) : « 0 soirée » en français, « حفلتان » (2) et « 5 حفلات » (3 à 10) en arabe. un : « 1 soirée », plusieurs : « {n} soirées ».
+function accordSoirees(n, un, plusieurs, L = 'fr') {
+  if (n === 1) return un;
+  let r = 'other'; try { r = new Intl.PluralRules(L).select(n); } catch { /* navigateur ancien : règle simple */ }
+  if (r === 'one' && /1/.test(un || '')) return String(un).replace('1', String(n));
+  const t = String(plusieurs || '{n}').replace('{n}', n);
+  if (L === 'ar' && r === 'two') return t.replace(/2\s*حفلة/, 'حفلتان');
+  if (L === 'ar' && r === 'few') return t.replace('حفلة', 'حفلات');
+  return t;
+}
 const accordResultats = (txt, n) => accordArabe(SINGULIERS.reduce((x, [re, un]) => (n === 1 ? x.replace(re, un) : x), String(txt || '').replace(/(\p{L}+)\(s\)/gu, (x, m) => (n === 1 ? m : `${m}s`)).replace(/risultato\/i/g, n === 1 ? 'risultato' : 'risultati')), n);
 // Bouton sous la liste (panel tour 7 : « Show more parties · 1 left », « quedan 1 » se lisaient comme « 1 place restante ») :
 // on dit combien de soirées de plus la liste va montrer, sans ambiguïté, au singulier ou au pluriel.
@@ -710,6 +721,9 @@ function intentionLieu(q) {
   return { type, ville: k ? VILLES_CLUBS[k][0] : '', villeNom: k ? VILLES_CLUBS[k][1] : '', lgbt, tard: RE_TARD.test(m.replace(/ (boites?|clubs?|discotheques?) de nuit /g, ' $1 ')), cuisine, soiree: type !== 'resto' && RE_SOIREE_MOT.test(m), ceSoir: RE_CE_SOIR.test(m) || /(^| )(tard|late|tardi|tarde)( |$)/.test(m), mangeNuit: !!destinationEntree(q) };
 }
 const TYPES_INTENTION = { club: /^Club\b/, bar: /^(Bar|Pub|Rooftop|Lounge|Beach club)\b/, nuit: /^(Club|Bar|Pub|Rooftop|Lounge|Beach club)\b/, resto: /^(Resto du soir|Restaurant|Manger tard)\b/ };
+// Contrôle terrain du 09/12/2026 (/zh/, /ar/ « soirée ce soir Nice » : « Gioia Restaurant » seul lieu proposé) : une recherche de soirée
+// sans mot de cuisine ne propose jamais un restaurant dans les lieux trouvés par les mots.
+const lieuHorsSujet = (x, q) => { const m = ` ${netRech(q)} `; return RE_SOIREE_MOT.test(m) && !RE_T_RESTO.test(m) && TYPES_INTENTION.resto.test(x?.d || ''); };
 const MOTS_HORS_NOM = new Set('ouvert ouverts ouverte ouvertes open ce cet cette soir tonight now maintenant ou where de nuit night tard late a au aux the in at le la les l un une des du d en pour avec et je veux cherche trouver un bon good best meilleur meilleurs pas cher cheap is there any some quel quels quelle bien sympa near me pres moi apres after matin manger eat food faim'.split(' '));
 // Lieux de l'index (site/recherche.json) qui répondent à l'intention : type + ville, les lieux LGBTQ+ seulement s'ils sont marqués
 // par leurs sources, « ouvert tard » : ceux qui ferment au petit matin d'abord (champ a). Cuisine (« sushi ») : les adresses qui la
@@ -799,7 +813,7 @@ const JOURS_LANGUES = [['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 
 const SYN_RECHERCHE = {
   ville: { nice: 'nice', nizza: 'nice', niza: 'nice', cannes: 'cannes', 'le cannet': 'cannes', mandelieu: 'cannes', monaco: 'monaco', 'monte carlo': 'monaco', 'monte-carlo': 'monaco', menton: 'monaco', mentone: 'monaco', beausoleil: 'monaco', antibes: 'antibes', juan: 'antibes', 'juan les pins': 'antibes', 'juan-les-pins': 'antibes', 'golfe juan': 'antibes', var: 'var', toulon: 'var', tolone: 'var', hyeres: 'var', 'la seyne': 'var', frejus: 'var', 'saint raphael': 'var', 'saint-raphael': 'var', 'saint tropez': 'var', 'saint-tropez': 'var', sanary: 'var', bandol: 'var', 'six fours': 'var' },
   style: { techno: 'techno', 'hard techno': 'techno', tekno: 'techno', trance: 'techno', psytrance: 'techno', 'hard trance': 'techno', electro: 'techno', house: 'house', 'deep house': 'house', 'tech house': 'house', afro: 'afro', afrobeat: 'afro', afrobeats: 'afro', amapiano: 'afro', shatta: 'shatta', dancehall: 'shatta', latino: 'latino', latina: 'latino', reggaeton: 'latino', salsa: 'latino', bachata: 'latino', rap: 'rap', rnb: 'rap', 'r&b': 'rap', 'hip hop': 'rap', 'hip-hop': 'rap', commercial: 'commercial', generaliste: 'commercial', annees: 'commercial', live: 'live', concert: 'live', concerts: 'live' },
-  quand: { 'ce soir': 'soir', soir: 'soir', tonight: 'soir', today: 'soir', 'this weekend': 'weekend', 'this week': 'semaine', 'stasera': 'soir', stanotte: 'soir', oggi: 'soir', 'esta noche': 'soir', hoy: 'soir', 'fin de semana': 'weekend', 'fine settimana': 'weekend', "aujourd'hui": 'soir', aujourdhui: 'soir', 'aujourd hui': 'soir', 'ce week end': 'weekend', 'ce week-end': 'weekend', 'week end': 'weekend', 'week-end': 'weekend', weekend: 'weekend', 'cette semaine': 'semaine', semaine: 'semaine', 'questa settimana': 'semaine', 'esta semana': 'semaine' },
+  quand: { 'ce soir': 'soir', soir: 'soir', tonight: 'soir', today: 'soir', 'this weekend': 'weekend', 'this week': 'semaine', 'stasera': 'soir', stanotte: 'soir', oggi: 'soir', 'esta noche': 'soir', hoy: 'soir', 'fin de semana': 'weekend', 'este fin de semana': 'weekend', 'este finde': 'weekend', finde: 'weekend', 'fine settimana': 'weekend', 'questo fine settimana': 'weekend', 'questo weekend': 'weekend', 'este weekend': 'weekend', "aujourd'hui": 'soir', aujourdhui: 'soir', 'aujourd hui': 'soir', 'ce week end': 'weekend', 'ce week-end': 'weekend', 'week end': 'weekend', 'week-end': 'weekend', weekend: 'weekend', 'cette semaine': 'semaine', semaine: 'semaine', 'questa settimana': 'semaine', 'esta semana': 'semaine' },
   prix: { gratuit: 'gratuit', gratuite: 'gratuit', gratuites: 'gratuit', gratuits: 'gratuit', free: 'gratuit', gratis: 'gratuit', gratuito: 'gratuit', gratuita: 'gratuit', gratuiti: 'gratuit', gratuitos: 'gratuit', gratuitas: 'gratuit', 'entree libre': 'gratuit', 'entrada libre': 'gratuit', 'ingresso libero': 'gratuit', 'free entry': 'gratuit', cheap: '10', 'low cost': '10', economico: '10', barato: '10', barata: '10', 'pas cher': '10', 'pas chere': '10', 'petit prix': '10', 'moins de 10': '10' },
   // 08/12/2026 (panel tour 2) : « student party », « soirée étudiante » trouvent les soirées étudiantes (marque cachée
   // « teufyetudiant » dans les mots-clés des cartes, jamais visible : la pertinence ne la filtre pas).
@@ -832,7 +846,8 @@ const styleEcrit = (fam, texte) => { const t = ` ${netRech(texte)} `; return [..
 function styleOkRech(style, styles, texte) { return !style || !style.size || (styles || []).some((x) => style.has(x)) || [...style].some((f) => styleEcrit(f, texte)); }
 function rangStyle(style, styles, genres) { if (!style || !style.size) return 0; return [...style].some((f) => styleEcrit(f, genres)) ? 0 : style.has((styles || [])[0]) ? 1 : 2; }
 const distanceRech = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); } // terrain 09/12 : « tehcno » (deux lettres inversées = 1 faute)
   return d[a.length][b.length]; };
 // 02/12/2026 (contrôle terrain) : une ville mal tapée (« nisse », « canes », « monacco ») est reconnue comme la ville la plus proche
 // (même première lettre, 1 faute, 2 à partir de 5 lettres) ; l'étiquette « Nice » affichée dit ce qui a été compris.
@@ -848,11 +863,18 @@ const MOTS_COURANTS = new Set(('noche noches nuit nuits night nights notte notti
   + 'nino ninos nina ninas nombre nuevo nueva nunca noche cena cenar comer menu mesa caro cara casa cosa calle cine centro '
   + 'nocturne nocturnes noel noir noire noirs neige note notes nord nouveau nouvelle nouvel mondial monde mode menu mere mois main moins '
   + 'cancun canal canard cane canne canon cantine cantina cannabis nicer niche nickel nico mona monica mention antique anti tolerance toile toilette hyper hier'
+  + ' hour hours horse hose mouse tranche trace traces tracer shatter salle salles sale sales aero'
   + ' fiesta fiestas festa feste fete fetes party night teuf club clubs boite boites disco discoteca bar bars'
   ).split(' '));
 const motCourant = (m) => MOTS_COURANTS.has(m) || VIDES_RECHERCHE.has(m) || Object.values(SYN_RECHERCHE).some((d) => Object.keys(d).some((k) => k.includes(' ') && k.split(' ').includes(m)));
 const villeProcheRech = (m) => { if (motCourant(m)) return null; let mieux = null, dm = 9; for (const k of Object.keys(SYN_RECHERCHE.ville)) { if (k.includes(' ') || k[0] !== m[0] || k.length < 4) continue; const d = distanceRech(m, k); if (d < dm) { dm = d; mieux = k; } }
   return mieux && dm <= (m.length >= 5 ? 2 : 1) ? mieux : null; };
+// Contrôle terrain du 09/12/2026 (« afro hous » : « hous » affiché comme mot non compris ; « techo », « tehcno ») : un style mal tapé est
+// reconnu comme le style le plus proche (même première lettre, 1 faute, 2 à partir de 8 lettres ; inversion de deux lettres = 1 faute).
+// Seulement les styles de musique (jamais « live », « concert », « commercial ») ; un mot courant n'est jamais un style mal tapé.
+const styleProcheRech = (m) => { if (motCourant(m) || m.length < 4) return null; let mieux = null, dm = 9;
+  for (const [k, v] of Object.entries(SYN_RECHERCHE.style)) { if (!/^[a-z]{4,}$/.test(k) || k[0] !== m[0] || v === 'live' || v === 'commercial') continue; const d = distanceRech(m, k); if (d < dm) { dm = d; mieux = k; } }
+  return mieux && dm <= (m.length >= 8 ? 2 : 1) ? mieux : null; };
 // Dates d'un jour donné : jPlus(n) = AAAA-MM-JJ dans n jours, dow = jour de la semaine d'aujourd'hui (0 = dimanche).
 function ctxRecherche(ctx = {}) {
   const auj = ctx.auj || '';
@@ -865,7 +887,7 @@ function ctxRecherche(ctx = {}) {
 function comprendreRecherche(q, ctx0 = {}) {
   const ctx = ctxRecherche(ctx0), SYN = SYN_RECHERCHE;
   let reste = ` ${String(q || '').replace(/[,.;!?]/g, ' ').replace(/\s+/g, ' ').trim()} `;
-  reste = ` ${reste.trim().split(' ').map((m) => (m.length >= 4 && !SYN.ville[m] && !Object.values(SYN).some((d) => d[m]) ? villeProcheRech(m) || m : m)).join(' ')} `;
+  reste = ` ${reste.trim().split(' ').map((m) => (m.length >= 4 && !SYN.ville[m] && !Object.values(SYN).some((d) => d[m]) ? villeProcheRech(m) || styleProcheRech(m) || m : m)).join(' ')} `;
   const ville = new Set(), style = new Set(), acces = new Set(), lu = [], themes = [], sousMots = [], texteVille = [];
   let quand = null, date = '', prix = null, jourSem = null, prixMax = null;
   // Panel tour 22 (concurrents, curieux : « nouvel an moins de 30 euros » montrait des soirées à 55 et 100 €) : prix maximum lu ;
@@ -901,6 +923,9 @@ function etapesRecherche(c) {
   const etapes = [
     [base, ''],
     [{ ...base, q: [...texteVille, ...themes].join(' ') }, 'mots'],
+    // Contrôle terrain du 09/12/2026 (« rap samedi toulon » : une soirée RnB à Hyères au lieu de la soirée rap à Toulon du samedi
+    // suivant) : la ville tapée (Toulon) est gardée sur les prochains mêmes jours de la semaine avant d'élargir au Var.
+    ...(texteVille.length ? memeJour({ ...base, q: [...texteVille, ...themes].join(' ') }) : []),
     [{ ...base, q: themes.join(' ') }, 'ville-precise'],
     // Panel tour 22 (jeunes : « soirée étudiante jeudi » donnait 25 soirées sans rapport) : le thème (étudiante, Nouvel An, after)
     // est gardé quand on élargit la date ; il n'est retiré qu'en dernier.
@@ -918,9 +943,13 @@ function etapesRecherche(c) {
   return etapes;
 }
 // Le moment d'une soirée (même règle que les cartes de l'agenda) : it = { j: jour, m: 'jour' pour une journée, d: début (ms) }.
+// Contrôle terrain du 09/12/2026 (dimanche 2 h, « Ce soir » sans l'after de 5 h de la même nuit) : la nuit court jusqu'à 6 h ; une soirée
+// du lendemain qui commence avant 6 h (heure de Paris) fait partie de « ce soir ».
+const heureParisMs = (ms) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(ms);
+const finDeNuit = (it, ctx) => !!ctx.jPlus && it.j === ctx.jPlus(1) && Number.isFinite(it.d) && heureParisMs(it.d) < 6;
 function quandOk(it, o, ctx) {
   const j = it.j, q = o.quand || 'tout';
-  return q === 'tout' || (q === 'date' && j === o.date) || (q === 'soir' && j === ctx.auj && it.m !== 'jour' && !(ctx.maintenant >= (it.d ?? Infinity) + ctx.duree))
+  return q === 'tout' || (q === 'date' && j === o.date) || (q === 'soir' && (j === ctx.auj || finDeNuit(it, ctx)) && it.m !== 'jour' && !(ctx.maintenant >= (it.d ?? Infinity) + ctx.duree))
     || (q === 'semaine' && j >= ctx.auj && j <= ctx.jPlus(6)) || (q === 'weekend' && j >= (ctx.dow >= 5 || ctx.dow === 0 ? ctx.auj : ctx.vendredi) && j <= ctx.dimanche)
     || (q === 'jourSem' && j >= ctx.auj && j <= ctx.jPlus(27) && new Date(`${j}T12:00:00Z`).getUTCDay() === o.jourSem);
 }
@@ -928,7 +957,9 @@ const prixOk = (p, prix) => !prix || prix === 'tout' || (prix === 'gratuit' ? p 
 // Soirées qui répondent à des critères (o) : mêmes règles que l'agenda (appliquer, texteOk) : texte tolérant aux fautes, et pour un
 // seul mot, seulement les soirées qui l'affichent si certaines l'affichent ; style tapé : le style principal d'abord.
 function soireesRecherche(items, o, ctx0, prixMax = null) {
-  const ctx = ctxRecherche(ctx0), tt = ctx.trouveTexte, style = o.style || new Set(), ville = o.ville || new Set(), acces = o.acces || new Set();
+  const ctx = ctxRecherche(ctx0), style = o.style || new Set(), ville = o.ville || new Set(), acces = o.acces || new Set();
+  // Contrôle terrain du 09/12/2026 (« antre ») : mot exact trouvé dans des soirées : pas de tolérance aux fautes (même règle que texteOk).
+  const tt = o.q && ctx.trouveExact && items.some((k) => ctx.trouveExact(k.q, o.q)) ? ctx.trouveExact : ctx.trouveTexte;
   const fVille = (it) => it.f ?? (SYN_RECHERCHE.ville[netRech(it.v)] || netRech(it.v));
   const qv = (it) => quandOk(it, o, ctx) && (!ville.size || ville.has(fVille(it)));
   const fort = !!(o.q && ctx.unSeulMot(o.q)) && items.some((k) => tt(k.q, o.q) && tt(k.w ?? k.q, o.q));
@@ -946,7 +977,7 @@ function chercherSoireesRech(items, q0, ctx0 = {}) {
   // trouve que des soirées d'un autre style est gardée en réserve ; l'étape suivante qui trouve le style tapé passe devant.
   let reserve = null;
   for (const [o, raison] of etapesRecherche(c)) { const l = soireesRecherche(items, o, ctx, c.prixMax); if (!l.length) continue;
-    if (raison === 'date' && o.style?.size && !separerAutreStyle(l, o.style).bons) { reserve ||= { liste: l, raison, o, c }; continue; }
+    if (raison === 'date' && o.style?.size && !separerAutreStyle(l, o.style, c.lu).bons) { reserve ||= { liste: l, raison, o, c }; continue; }
     return reserve && raison !== 'date' ? reserve : { liste: l, raison, o, c }; }
   if (reserve) return reserve;
   return { liste: texte(), raison: '', c };
@@ -958,7 +989,7 @@ function soireesCouche(liste, q, ctx = {}) {
   const r = chercherSoireesRech(avenir, String(q || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(), c);
   const st = (x) => rangStyle(r.o?.style, x.s, x.g ?? '') + rangClub(q, x.w ?? x.q, ctx.nomsClubs);
   const triees = r.liste.map((x, i) => [x, i]).sort((a, b) => String(a[0].j).localeCompare(String(b[0].j)) || st(a[0]) - st(b[0]) || (+!!(b[0].a || b[0].x)) - (+!!(a[0].a || a[0].x)) || (a[0].d ?? 0) - (b[0].d ?? 0) || a[1] - b[1]).map((x) => x[0]);
-  const sep = separerAutreStyle(triees, r.o?.style);
+  const sep = separerAutreStyle(triees, r.o?.style, r.c?.lu);
   const out = sep.liste.slice(0, ctx.max ?? 6);
   return Object.assign(out, { raison: r.raison, total: r.liste.length, bons: sep.bons, quand: r.c?.quand || null, c: r.c || null, o: r.o || null });
 }
@@ -1034,18 +1065,24 @@ const AUTRE_STYLE = { fr: 'Autre style annoncé ({g})', en: 'Different style lis
 // prochain concert) : une soirée classée « live » dont le titre dit DJ et dont le genre affiché ne dit ni live ni concert est un autre style.
 const RE_DJ_TITRE = /(^| )(dj|djs|deejay|dj set)( |$)/;
 const liveDj = (style, genres, nom) => !!style?.has?.('live') && !styleEcrit('live', genres) && RE_DJ_TITRE.test(` ${netRech(nom)} `);
-function texteAutreStyle(style, styles, genres, L, nom = '') {
+// Contrôle terrain du 09/12/2026 (pastille Techno : « Shaï Hulud », Trance · Progressive · Électro, sans explication) : un style voisin
+// rattaché à la famille (la trance à la techno) le dit, sauf si la soirée est classée dans la famille ou si ce style voisin a été tapé (lu).
+const STYLES_VOISINS = { techno: new Set(['trance', 'psytrance', 'hard trance']) };
+const styleEcritPropre = (fam, texte) => { const t = ` ${netRech(texte)} `; return [...(FAMILLES_STYLE[fam] || [])].some((m) => !STYLES_VOISINS[fam]?.has(m) && t.includes(` ${m} `)); };
+const styleVoisinSeul = (fam, styles, genres, lu) => [...fam].some((f) => STYLES_VOISINS[f]) && [...fam].every((f) => !(styles || []).includes(f) && !styleEcritPropre(f, genres))
+  && !(lu || []).some((k) => [...fam].some((f) => STYLES_VOISINS[f]?.has(k)));
+function texteAutreStyle(style, styles, genres, L, nom = '', lu = null) {
   const fam = new Set([...(style || [])].filter((f) => f !== 'live' && f !== 'commercial'));
   const g = String(genres || '').trim();
-  if (fam.size && g && rangStyle(fam, styles, genres) > 0) return (AUTRE_STYLE[L] || AUTRE_STYLE.fr).replace('{g}', g.toLowerCase());
+  if (fam.size && g && (rangStyle(fam, styles, genres) > 0 || styleVoisinSeul(fam, styles, genres, lu))) return (AUTRE_STYLE[L] || AUTRE_STYLE.fr).replace('{g}', g.toLowerCase());
   return liveDj(style, genres, nom) ? (AUTRE_STYLE[L] || AUTRE_STYLE.fr).replace('{g}', g ? `DJ · ${g.toLowerCase()}` : 'DJ') : '';
 }
 // Panel tour 26 (curieux : « hip hop tonight » rangeait une soirée électro parmi « les prochaines » soirées hip hop) : les soirées d'un
 // autre style viennent après celles du style, sous « Autres idées », jamais mêlées. Pur : liste de soirées de l'index de la loupe.
 const AUTRES_IDEES = { fr: 'Autres idées :', en: 'Other ideas:', it: 'Altre idee:', es: 'Otras ideas:', zh: '其他选择：', ar: 'اقتراحات أخرى:' };
 const SANS_STYLE = { fr: 'Pas de soirée {s} annoncée pour l’instant. Autres idées :', en: 'No {s} party listed for now. Other ideas:', it: 'Nessuna serata {s} annunciata per ora. Altre idee:', es: 'Ninguna fiesta de {s} anunciada por ahora. Otras ideas:', zh: '暂无{s}派对。其他选择：', ar: 'لا توجد حفلة {s} معلنة حاليًا. اقتراحات أخرى:' };
-function separerAutreStyle(liste, style) {
-  const autre = (x) => !!texteAutreStyle(style, x.s, x.g, 'fr', x.n);
+function separerAutreStyle(liste, style, lu = null) {
+  const autre = (x) => !!texteAutreStyle(style, x.s, x.g, 'fr', x.n, lu);
   const bons = liste.filter((x) => !autre(x)), autres = liste.filter(autre);
   return { liste: [...bons, ...autres], bons: bons.length, autres: autres.length };
 }
@@ -1162,39 +1199,49 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // « Ce soir » = ce qui commence entre 17 h et 6 h (heure de Paris). Les événements de journée restent dans l'agenda.
   const heureParis = (c) => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(debut(c));
   const duSoir = (c) => { const h = heureParis(c); return h >= 17 || h < 6; };
-  const nb = (n) => (n === 1 ? T.soiree : (T.soirees || '{n}').replace('{n}', n));
+  const nb = (n) => accordSoirees(n, T.soiree, T.soirees, langueCourte());
   const norm = (x) => versLatin(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
   // Recherche tolérante aux fautes de frappe (20/11/2026, tests utilisateurs : « Paul Sul », « Café Tulonnais »,
   // « AubergeTAO », « Pony Pny Run » ne trouvaient rien) : un mot de 4 lettres ou plus peut avoir une lettre en trop,
   // en moins ou changée (deux à partir de 8 lettres), et les espaces et la ponctuation ne comptent pas.
-  const proche = (a, b, max) => { if (Math.abs(a.length - b.length) > max) return false; let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
-    for (let i = 1; i <= a.length; i++) { const cur = [i]; let mini = i; for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); mini = Math.min(mini, cur[j]); } if (mini > max) return false; prev = cur; } return prev[b.length] <= max; };
+  // Contrôle terrain du 09/12/2026 (« tehcno » : aucune soirée) : deux lettres voisines inversées comptent pour une seule faute (Damerau).
+  const proche = (a, b, max) => { if (Math.abs(a.length - b.length) > max) return false; let pp = null, prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) { const cur = [i]; let mini = i; for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (pp && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], pp[j - 2] + 1); mini = Math.min(mini, cur[j]); } if (mini > max) return false; pp = prev; prev = cur; } return prev[b.length] <= max; };
   // Mots utiles d'une recherche (lettres ou chiffres) ; une recherche faite seulement de symboles ne trouve rien.
   const motsUtiles = (q) => String(q || '').split(/\s+/).filter((m) => /[\p{L}\p{N}]/u.test(m));
   // 08/12/2026 (clients simulés : « Ls Copains d'Abord », « Wado X L'Ante » ne trouvaient rien) : un mot de 1 ou 2 lettres
   // mal tapé ne bloque plus la recherche quand elle contient aussi un vrai mot.
   const court = (x) => norm(x).replace(/[^a-z0-9]+/g, '').length < 3;
-  const trouveTexte = (texte, q) => { const m = motsRecherche(motsUtiles(q)), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x)); };
-  const contient = (texte, m) => { if (m && RE_LGBT.test(m)) return motLgbtEntier(texte, m); if (!m || texte.includes(m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
+  // fautes = false : sans tolérance aux fautes (contrôle terrain du 09/12/2026 : quand des soirées contiennent le mot exact, on ne
+  // garde qu'elles ; « antre » donnait « Les Copains d'Abord », « danser entre potes »).
+  const trouveTexte = (texte, q, fautes = true) => { const m = motsRecherche(motsUtiles(q)), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x, fautes)); };
+  const contient = (texte, m, fautes = true) => { if (m && RE_LGBT.test(m)) return motLgbtEntier(texte, m); if (!m || texte.includes(m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
     // 23/11/2026 : « % », « ( », « 中文 » ne correspondent plus à tout (mot sans lettre ni chiffre = aucune correspondance).
-    if (!mc) return false; if (t.includes(mc)) return true; if (mc.length < 3) return false; const max = mc.length >= 8 ? 2 : 1;
+    if (!mc) return false;
+    // Début de chaque mot dans le texte sans séparateurs. Contrôle terrain du 09/12/2026 (« antre » trouvait « restaur-ANT RE-staurants ») :
+    // un mot collé (« frigo16 », « lantre ») ne correspond qu'à partir d'un début de mot du texte.
+    const debuts = new Set(); { let k = 0, sep = true; for (const ch of texte) { const l = /[a-z0-9]/.test(ch); if (l) { if (sep) debuts.add(k); k++; } sep = !l; } }
+    for (let i = t.indexOf(mc); i >= 0; i = t.indexOf(mc, i + 1)) if (debuts.has(i)) return true;
+    if (!fautes || mc.length < 3) return false; const max = mc.length >= 8 ? 2 : 1;
     if (texte.split(/[^a-z0-9]+/).some((w) => w.length >= Math.max(3, mc.length - max) && (mc.length > 3 || w.length === 4) && proche(w, mc, max))) return true;
     // Faute dans un nom coupé par un tiret, une apostrophe ou une lettre spéciale (« Dix-uit », « L'Ante », « DDJØK ») :
     // on compare aussi aux suites de lettres du texte sans séparateurs (08/12/2026).
     // Panel tour 7 : seulement à partir d'un début de mot (« lgbt » trouvait « c-lub t-oulon » dans « club toulon »).
-    if (mc.length < 4) return false; const debuts = new Set(); { let k = 0, sep = true; for (const ch of texte) { const l = /[a-z0-9]/.test(ch); if (l) { if (sep) debuts.add(k); k++; } sep = !l; } }
+    if (mc.length < 4) return false;
     for (let i = 0; i + mc.length - max <= t.length; i++) if (debuts.has(i)) for (let n = mc.length - max; n <= mc.length + max; n++) if (i + n <= t.length && t[i] === mc[0] && proche(t.slice(i, i + n), mc, max)) return true; return false; };
   // Pertinence (08/12/2026, panel critique : « jazz » sortait « Roller Disco », dont un mot-clé caché de la billetterie
   // contenait « acid jazz ») : pour une recherche d'un seul mot, si des soirées l'affichent sur leur carte (titre, style,
   // description, lieu), on ne garde que celles-là ; sinon on cherche aussi dans les mots-clés cachés, comme avant.
   const texteVisible = (c) => (c.__qv ??= norm(c.querySelector('.infos')?.textContent || c.textContent || '').replace(/\s+/g, ' '));
-  let pertinence = { q: null, fort: false };
+  let pertinence = { q: null, fort: false, fautes: true };
+  // Contrôle terrain du 09/12/2026 : même règle que la couche (soireesRecherche) : si des soirées contiennent les mots exacts, la
+  // tolérance aux fautes n'est pas appliquée (« antre » : les soirées de L'Antre, pas « danser entre potes »).
   const texteOk = (c) => {
     if (!etat.q) return true;
-    if (!trouveTexte(c.dataset.q, etat.q)) return false;
-    if (motsUtiles(etat.q).filter((x) => !court(x)).length !== 1) return true;
-    if (pertinence.q !== etat.q) pertinence = { q: etat.q, fort: cartes.some((k) => !finies.has(k) && trouveTexte(k.dataset.q, etat.q) && trouveTexte(texteVisible(k), etat.q)) };
-    return !pertinence.fort || trouveTexte(texteVisible(c), etat.q);
+    if (pertinence.q !== etat.q) { const fautes = !cartes.some((k) => !finies.has(k) && trouveTexte(k.dataset.q, etat.q, false)), tt = (x) => trouveTexte(x, etat.q, fautes);
+      pertinence = { q: etat.q, fautes, fort: motsUtiles(etat.q).filter((x) => !court(x)).length === 1 && cartes.some((k) => !finies.has(k) && tt(k.dataset.q) && tt(texteVisible(k))) }; }
+    if (!trouveTexte(c.dataset.q, etat.q, pertinence.fautes)) return false;
+    return !pertinence.fort || trouveTexte(texteVisible(c), etat.q, pertinence.fautes);
   };
   // Peu de soirées ce soir (ordinateur) : tuiles de suggestion à côté des cartes au lieu d'un grand vide.
   const lienLang = (chemin) => `${T.base || '/'}${T.langue && T.langue !== 'fr' ? T.langue + '/' : ''}${chemin}`;
@@ -2170,7 +2217,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // autre style le dit sur sa carte, comme dans la couche (texteAutreStyle). Le texte cherché de la carte est lu avant (jamais ce marqueur).
   function marquerAutreStyle() {
     for (const c of cartes) { const g = c.querySelector('.genre:not(.autre-style)'); if (!g) continue; let m = c.querySelector('.autre-style');
-      const t = c.hidden ? '' : texteAutreStyle(etat.style, (c.dataset.styles || '').split(' '), g.textContent, langueCourte(), c.querySelector('h3')?.textContent || '');
+      const t = c.hidden ? '' : texteAutreStyle(etat.style, (c.dataset.styles || '').split(' '), g.textContent, langueCourte(), c.querySelector('h3')?.textContent || '', compris?.c?.lu);
       if (!t) { m?.remove(); continue; }
       texteVisible(c); if (!m) { m = Object.assign(document.createElement('p'), { className: 'genre autre-style' }); g.after(m); } m.textContent = t; }
   }
@@ -2378,7 +2425,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const c0 = comprendreRecherche(q, { jPlus, dow }), it = intentionLieu(q) || intentionSoir(q, c0.quand, compris?.raison, visibles && !(compris && compris.raison === 'date') ? visibles : 0);
     const parIntention = it ? lieuxPourIntention(INDEX, it, intentionLieu(q) ? q : '', 8, statutIndex) : { lieux: [], repli: false, statuts: new Map() };
     const enTete = !!(parIntention.lieux.length && !it.soiree);
-    const trouves = parIntention.lieux.length ? parIntention.lieux : ordreFermes((exacts.length ? exacts : INDEX.filter((x) => mots.every((m) => contient(x.q, m)))).sort((x, y) => rangNom(x.n, q) - rangNom(y.n, q) || horsType(x) - horsType(y)), auj).slice(0, 6);
+    const trouves = parIntention.lieux.length ? parIntention.lieux : ordreFermes((exacts.length ? exacts : INDEX.filter((x) => mots.every((m) => contient(netRech(`${x.n} ${x.d}`), m)))).filter((x) => !lieuHorsSujet(x, q)).sort((x, y) => rangNom(x.n, q) - rangNom(y.n, q) || horsType(x) - horsType(y)), auj).slice(0, 6);
     nbLieuxTete = enTete ? trouves.length : 0; majNbRes();
     // Index chargé après la lecture de la phrase (arrivée avec ?q=) : la phrase honnête tient compte des lieux montrés.
     if (compris?.c && compris.raison === 'mots' && !compris.sansFiltres) { const h = textePasCeSoir(compris.c, compris.raison, langueCourte()) || texteSansMot(compris.c, compris.raison, langueCourte(), enTete ? trouves : []); if (h !== compris.honnete) { compris.honnete = h; majCompris(); } }
@@ -2461,7 +2508,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     let choisi = null;
     // Panel tour 26 : même règle que la couche (chercherSoireesRech) : une date élargie qui ne montre que des soirées d'un autre style
     // reste en réserve si une étape suivante (date encore élargie) montre le style tapé.
-    const bonsPage = () => cartes.filter((k) => !k.hidden && !texteAutreStyle(etat.style, (k.dataset.styles || '').split(' '), k.querySelector('.genre:not(.autre-style)')?.textContent || '', 'fr', k.querySelector('h3')?.textContent || '')).length;
+    const bonsPage = () => cartes.filter((k) => !k.hidden && !texteAutreStyle(etat.style, (k.dataset.styles || '').split(' '), k.querySelector('.genre:not(.autre-style)')?.textContent || '', 'fr', k.querySelector('h3')?.textContent || '', lu)).length;
     let reserve = null;
     for (const [o, raison] of etapes) if (tenter(o) > 0) {
       if (raison === 'date' && o.style.size && !bonsPage()) { reserve ||= [o, raison]; continue; }
@@ -2471,10 +2518,11 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     if (!choisi) { restaurer(); sansFiltres(); return; }
     const [o, raison] = choisi; tenter(o);
     const btn = (f, v) => document.querySelector(`.filtres .groupe[data-filtre="${f}"] button[data-v="${v}"]`)?.textContent.trim();
-    const etiquettes = [o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand === 'jourSem' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(jPlus((o.jourSem - dow + 7) % 7) + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || o.quand : '',
+    // Contrôle terrain du 09/12/2026 (/en/ « cheap parties under 10 euros » : « Under €10 Under €10 ») : jamais deux fois la même étiquette.
+    const etiquettes = [...new Set([o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand === 'jourSem' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', timeZone: 'UTC' }).format(new Date(jPlus((o.jourSem - dow + 7) % 7) + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || o.quand : '',
       ...[...o.ville].map((v) => document.querySelector(`.filtres .groupe[data-filtre="ville"] button[data-v="${v}"]`)?.textContent.trim() || v),
       ...[...o.style].map((v) => document.querySelector(`.filtres .groupe[data-filtre="style"] button[data-v="${v}"]`)?.textContent.trim() || v),
-      o.prix ? btn('prix', o.prix) || '' : '', prixMaxTape ? pucePrix(langueCourte(), prixMaxTape) : '', o.q.includes('teufyafter') ? (RACCOURCIS.find((r) => r[2] === 'after/')?.[1] || 'After') : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.includes('teufynouvelan') ? (RACCOURCIS.find((r) => r[2] === 'nouvel-an/')?.[1] || 'Nouvel An') : '', o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim()} »` : ''].filter(Boolean);
+      o.prix ? btn('prix', o.prix) || '' : '', prixMaxTape ? pucePrix(langueCourte(), prixMaxTape) : '', o.q.includes('teufyafter') ? (RACCOURCIS.find((r) => r[2] === 'after/')?.[1] || 'After') : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.includes('teufynouvelan') ? (RACCOURCIS.find((r) => r[2] === 'nouvel-an/')?.[1] || 'Nouvel An') : '', o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufy(etudiant|nouvelan|after)\s*/g, ' ').trim()} »` : ''].filter(Boolean))];
     compris = { etiquettes, proche: !!raison && raison !== 'mots', raison, c, honnete: textePasCeSoir(c, raison, langueCourte()) || texteSansMot(c, raison, langueCourte(), lieuxCompris(etat.q)), restos: /\s(restaurant|restaurants|resto|restos|manger|diner|bouffe|kebab|pizza)\s/.test(` ${etat.qBrut.toLowerCase()} `) };
   }
   // Panel tour 7 (jeunes) : une recherche tapée qui ne trouve rien à cause des filtres déjà posés (ville, style, date, prix,
@@ -2555,7 +2603,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const statutC = couche.querySelector('.couche-statut');
     let minuteurStatut = 0;
     const annoncer = (txt) => { clearTimeout(minuteurStatut); minuteurStatut = setTimeout(() => { if (statutC && statutC.textContent !== txt) statutC.textContent = txt; }, 400); };
-    const ctxSoirees = () => ({ auj, jPlus, dow, vendredi, dimanche, maintenant, duree: DUREE, trouveTexte, unSeulMot: (x) => motsUtiles(x).filter((m) => !court(m)).length === 1, noms: [...(SOIREES_IDX || []).map((x) => x.q), ...(INDEX || []).map((x) => x.q)], nomsClubs: clubsConnus() });
+    const ctxSoirees = () => ({ auj, jPlus, dow, vendredi, dimanche, maintenant, duree: DUREE, trouveTexte, unSeulMot: (x) => motsUtiles(x).filter((m) => !court(m)).length === 1, trouveExact: (t, q) => trouveTexte(t, q, false), noms: [...(SOIREES_IDX || []).map((x) => x.q), ...(INDEX || []).map((x) => x.q)], nomsClubs: clubsConnus() });
     function rendre() {
       const brut = champC.value.trim(), q = aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim());
       if (q.length < 2) { resC.innerHTML = section(texteCouche('depart', L), `${ligne(lienLang('ce-soir/'), (PISTES_RECHERCHE[L] || PISTES_RECHERCHE.fr)[0], MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')}${pagesHtml()}`); annoncer(''); return; }
@@ -2573,9 +2621,11 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const mots = motsRecherche(q.split(' ')).filter((m) => !VIDES_RECHERCHE.has(m));
       const exact = (texte) => mots.length > 0 && mots.every((m) => (RE_LGBT.test(m) ? motLgbtEntier(texte, m) : (texte || '').includes(m)));
       // Panel tour 23 (« brodinsky ») : comme la page après Entrée, la tolérance aux fautes quand rien n'est exact.
-      const exactTrouve = (INDEX || []).some((x) => exact(x.q)), trouve = exactTrouve ? exact : (texte) => mots.length > 0 && mots.every((m) => contient(texte || '', m));
-      const lieux = pi.lieux.length ? pi.lieux : ordreFermes((INDEX || []).filter((x) => !/^artistes\//.test(x.u) && trouve(x.q)).sort((a, b) => rangNom(a.n, q) - rangNom(b.n, q)), auj).slice(0, 5);
-      const artistes = (INDEX || []).filter((x) => /^artistes\//.test(x.u) && trouve(x.q)).slice(0, 2);
+      // Contrôle terrain du 09/12/2026 (« antre » : 5 restaurants dont la description contient « entre ») : la tolérance aux fautes porte sur
+      // le nom et le type du lieu, jamais sur sa description.
+      const exactTrouve = (INDEX || []).some((x) => exact(x.q)), trouve = exactTrouve ? (x) => exact(x.q) : (x) => mots.length > 0 && mots.every((m) => contient(netRech(`${x.n} ${x.d}`), m));
+      const lieux = pi.lieux.length ? pi.lieux : ordreFermes((INDEX || []).filter((x) => !/^artistes\//.test(x.u) && !lieuHorsSujet(x, q) && trouve(x)).sort((a, b) => rangNom(a.n, q) - rangNom(b.n, q)), auj).slice(0, 5);
+      const artistes = (INDEX || []).filter((x) => /^artistes\//.test(x.u) && trouve(x)).slice(0, 2);
       const statutTxt = (x) => texteStatutIndex(pi, x, L);
       // Panel tour 24 (« club in Cannes tonight » : toutes les boîtes de Cannes fermées ce mercredi d'après leurs horaires) : on le dit.
       const aucunOuvert = (pi.statuts.size > 0 || pi.fermes > 0) && it?.ceSoir && !lieux.some((x) => ['ouvert', 'soiree', 'bientot'].includes(pi.statuts.get(x)?.cls));
@@ -2585,7 +2635,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const styleSeul = soirees.length && !soirees.bons ? (soirees.c?.lu || []).find((k) => SYN_RECHERCHE.style[k]) : '';
       const honneteSoirees = styleSeul && !(soirees.c?.mots || []).length ? (SANS_STYLE[L] || SANS_STYLE.fr).replace('{s}', styleSeul) : soirees.length ? textePasCeSoir(soirees.c, soirees.raison, L) : '', sansMot = soirees.length ? texteSansMot(soirees.c, soirees.raison, L, lieux) : ''; // « jazz » : dit en premier
       const proche = honneteSoirees ? `<p class="couche-info">${echapper(honneteSoirees)}</p>` : soirees.length && soirees.raison && soirees.raison !== 'mots' ? `<p class="couche-info">${echapper(T['elargi_' + soirees.raison] ? `${String(T.proches || '').replace(/\s*[:：]\s*$/, '')} (${T['elargi_' + soirees.raison]})` : String(T.proches || '').replace(/\s*[:：]\s*$/, ''))}</p>` : '';
-      const blocSoirees = section(texteCouche('soirees', L), proche + soirees.map((x, i) => (i && i === soirees.bons ? `<p class="couche-info">${echapper(AUTRES_IDEES[L] || AUTRES_IDEES.fr)}</p>` : '') + ligne(`${RACINE}${PRE}soiree/${x.u}/`, x.n, [fmtJour(x.j), x.v, x.p != null ? (x.p === 0 ? texteCouche('gratuit', L) : fmtPrix(x.p)) : '', texteOrganise(x, q, L), texteAutreStyle(soirees.o?.style, x.s, x.g, L, x.n)], '', x.a ? `${RACINE}${x.a}` : '')).join(''));
+      const blocSoirees = section(texteCouche('soirees', L), proche + soirees.map((x, i) => (i && i === soirees.bons ? `<p class="couche-info">${echapper(AUTRES_IDEES[L] || AUTRES_IDEES.fr)}</p>` : '') + ligne(`${RACINE}${PRE}soiree/${x.u}/`, x.n, [fmtJour(x.j), x.v, x.p != null ? (x.p === 0 ? texteCouche('gratuit', L) : fmtPrix(x.p)) : '', texteOrganise(x, q, L), texteAutreStyle(soirees.o?.style, x.s, x.g, L, x.n, soirees.c?.lu)], '', x.a ? `${RACINE}${x.a}` : '')).join(''));
       const blocPages = section(texteCouche('pages', L), pages.map(([u, n]) => ligne(`${RACINE}${PRE}${u}`, n, MOT_RACCOURCI[L] || MOT_RACCOURCI.en, ' couche-page')).join(''));
       const lieuxDabord = it && !it.soiree && (itMot || pi.lieux.length);
       const info = RE_MARCHE_NOEL.test(q) ? texteSugg('marche', L) : RE_CULTURE.test(q) ? texteSugg('culture', L) : honnete?.info ? honnete.info : sansMot || (RE_LGBT.test(q) && !lieux.length ? texteSugg('lgbt', L) : '');

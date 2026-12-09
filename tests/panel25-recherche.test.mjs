@@ -48,7 +48,7 @@ test('panel25 1 : style + ce soir : jamais des bars au hasard ; « Pas de soiré
   assert.equal(A.texteAutreStyle(style, ['rap', 'commercial'], 'ÉLECTRO · CLUB', 'fr'), 'Autre style annoncé (électro · club)');
   assert.equal(A.texteAutreStyle(style, ['techno', 'rap'], 'TECHNO · HIP HOP · RAP', 'fr'), '');
   assert.equal(A.texteAutreStyle(new Set(['live']), ['live'], 'house electro', 'fr'), '', '« concert » n\'est pas un genre écrit');
-  assert.match(app, /texteOrganise\(x, q, L\), texteAutreStyle\(soirees\.o\?\.style, x\.s, x\.g, L, x\.n\)\]/); // panel tour 26 : + titre (soirée DJ)
+  assert.match(app, /texteOrganise\(x, q, L\), texteAutreStyle\(soirees\.o\?\.style, x\.s, x\.g, L, x\.n, soirees\.c\?\.lu\)\]/); // panel tour 26 : + titre (soirée DJ)
   assert.match(app, /trier\(\);\n    marquerAutreStyle\(\);/);
   // Même phrase sur la page après Entrée (bandeau « Compris »).
   assert.match(app, /honnete: textePasCeSoir\(c, raison, langueCourte\(\)\) \|\| texteSansMot\(c, raison, langueCourte\(\), lieuxCompris\(etat\.q\)\)/); // panel tour 26 : + lieux montrés

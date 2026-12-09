@@ -1735,11 +1735,13 @@ export function indexSoirees(soirees = []) {
     // d'un seul mot), x affiche présente (ordre : affiches d'abord), a vignette 240 px de l'affiche quand elle existe déjà.
     const s2 = sansProgramme(s), aff = s2.affiche ? s2.affiche.replace(/\.jpg$/, '-240.webp') : '';
     const acc = (s2.accroche || (String(s2.description || '').match(/^[^.!?]{12,140}[.!?]/)?.[0] || '')).trim();
-    const w = net([s.genres, titreFiche(s, 'fr').titre, titreFiche(s, 'fr').sous, acc, s.lieu, s.ville].filter(Boolean).join(' ')).slice(0, 260);
+    // Contrôle terrain du 09/12/2026 (« techo » : 23 soirées dans la loupe, 21 après Entrée ; Char Bell gardée pour « tech house », genre
+    // coupé sur la carte) : les genres de w et g sont ceux AFFICHÉS sur la carte (genresCarte), comme le texte lu par la page.
+    const w = net([genresCarte(s.genres), titreFiche(s, 'fr').titre, titreFiche(s, 'fr').sous, acc, s.lieu, s.ville].filter(Boolean).join(' ')).slice(0, 260);
     const d = Date.parse(s.debut);
     return { n: titreFiche(s, 'fr').titre || s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q,
       ...(s.filtreVille ? { f: s.filtreVille } : {}), ...(Array.isArray(s.styles) && s.styles.length ? { s: s.styles } : {}), ...(Number.isFinite(d) ? { d } : {}), ...(s.debut && enJournee(s) ? { m: 'jour' } : {}),
-      w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(s.genres).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}),
+      w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(genresCarte(s.genres)).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}),
       ...(accesDe(s).length ? { acc: accesDe(s) } : {}) /* panel tour 25 : « dernier bus nice » : même filtre d'accès que les cartes (data-acces) */ };
   });
 }

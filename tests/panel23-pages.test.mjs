@@ -82,7 +82,7 @@ test('panel23 4 : pages en anglais : une seule écriture des heures (« 4 am »,
   assert.match(c, /<span>8 pm<\/span>/); assert.doesNotMatch(c, /<span>20:00<\/span>/);
   // Pastilles du script (« Opens at … ») : 12 h en anglais, minuit écrit en toutes lettres.
   assert.match(app, /return LG === 'en' \? `\$\{H % 12 \|\| 12\}/);
-  assert.match(app, /function heureLangue\(h, LG\) \{ if \(\/\^\(00:00\|23:5\[5-9\]\|24:00\)\$\/\.test\(h\)\)/); // fusion tours 23 : format partagé (heureLangue)
+  assert.match(app, /function heureLangue\(h, LG\) \{ if \(\/\^\(00:00\|23:5\[5-9\]\|24:00\|minuit\|midnight\)\$\/i\.test\(String\(h\)\.trim\(\)\)\)/); // contrôle terrain 09/12 : « minuit » de l'index des lieux aussi // fusion tours 23 : format partagé (heureLangue)
 });
 
 test('panel23 5 : ordinateur : grille de soirées tassée en colonnes (plus de trou sous une carte courte), sans étirer de carte', () => {

@@ -96,7 +96,7 @@ test('panel26 3 : ouverts maintenant d\'abord ; le type précis d\'abord ; une s
   assert.match(app, /\(i && i === soirees\.bons \? `<p class="couche-info">\$\{echapper\(AUTRES_IDEES\[L\] \|\| AUTRES_IDEES\.fr\)\}<\/p>` : ''\)/);
   // Page après Entrée : mêmes soirées marquées rangées en fin de liste, sous « Autres idées ».
   assert.match(app, /trier\(\);\n    marquerAutreStyle\(\);\n    rangerAutres\(\);\n    paginer\(\);/);
-  assert.match(app, /c\.querySelector\('h3'\)\?\.textContent \|\| ''\);/);
+  assert.match(app, /c\.querySelector\('h3'\)\?\.textContent \|\| '', compris\?\.c\?\.lu\);/);
 });
 
 test('panel26 4 : « summer festival » propose la page Festivals ; festivals hors saison : leur période, après le reste', () => {
