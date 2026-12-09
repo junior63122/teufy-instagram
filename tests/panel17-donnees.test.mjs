@@ -89,12 +89,11 @@ test("détection du programme par le texte : vraies affiches de soirée jamais p
 
 test("réveillons relus sur la publication officielle du lieu (Twiga, Bulldog Pompei) : dans l'agenda, sans prix ni heure inventés", () => {
   const man = JSON.parse(lire('evenements-manuels.json'));
+  // Tour 18 : Twiga retiré (dîner-spectacle illustré par des verres de vin, et la fusion reprenait un prix et une heure
+  // sans source). Il ne doit plus revenir par la saisie manuelle.
   const twiga = man.find((e) => /twiga/i.test(e.venue)), bull = man.find((e) => /bulldog/i.test(e.venue));
-  assert.ok(twiga && bull);
-  assert.equal(twiga.url, 'https://www.instagram.com/p/Dgft_sWBVwC/');
-  assert.equal(twiga.heure_inconnue, true);
-  assert.equal(twiga.price, null);
-  assert.match(twiga.start, /^2026-12-31T/);
+  assert.equal(twiga, undefined);
+  assert.ok(bull);
   assert.equal(bull.url, 'https://www.instagram.com/p/DgfrwN_oLsy/');
   assert.equal(bull.price, null);
   assert.match(bull.start, /^2026-12-31T22:00/);
