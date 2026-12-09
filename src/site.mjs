@@ -403,7 +403,10 @@ export async function aProximite(soirees, log) {
     echecs = 0;
     const m = (la, lo) => Math.round(Math.hypot((la - s.lat) * 111320, (lo - s.lng) * 111320 * Math.cos(s.lat * Math.PI / 180)));
     const el = (d.elements || []).map((e) => ({ t: e.tags || {}, la: e.lat ?? e.center?.lat, lo: e.lon ?? e.center?.lon })).filter((e) => e.la).map((e) => ({ ...e, m: m(e.la, e.lo) })).sort((x, y) => x.m - y.m);
-    const parkings = el.filter((e) => e.t.amenity === 'parking' && (e.t.name || ['underground', 'multi-storey'].includes(e.t.parking))).slice(0, 3)
+    // 09/12/2026 : un même parking nommé (plusieurs entrées ou niveaux dans OpenStreetMap) n'est listé qu'une fois.
+    const vusP = new Set();
+    const parkings = el.filter((e) => e.t.amenity === 'parking' && (e.t.name || ['underground', 'multi-storey'].includes(e.t.parking)))
+      .filter((e) => { const n = (e.t.name || '').trim().toLowerCase(); if (!n) return true; if (vusP.has(n)) return false; vusP.add(n); return true; }).slice(0, 3)
       .map((e) => ({ nom: e.t.name || '', type: e.t.parking || '', payant: e.t.fee === 'no' ? false : e.t.fee ? true : null, m: e.m }));
     const transports = [];
     for (const e of el.filter((x) => x.t.railway || x.t.highway === 'bus_stop')) {
