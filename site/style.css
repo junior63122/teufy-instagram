@@ -2168,7 +2168,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
   .hp-soiree b{font-size:1rem;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
   .hp-soiree small{font-size:0.8125rem;opacity:.8;text-transform:capitalize}
 }
-.rac-res{margin:8px 0 14px} /* panel tour 4 : rubrique qui répond à la recherche (after, bar ouvert) */
+.rac-res{margin:8px 0 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rac-info{flex-basis:100%} /* panel tour 23 : phrase honnête + pages ; panel tour 4 : rubrique qui répond à la recherche (after, bar ouvert) */
 
 /* ---------------------------------------------------------------------------------------------------------------
    08/12/2026 (panel tour 5, lot « site5 ») : carte texte v2. Une soirée sans affiche ni photo de son lieu devient une
@@ -2847,6 +2847,12 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 .couche-ligne b{font-size:1rem;font-weight:600;overflow-wrap:break-word}
 .couche-ligne small{grid-column:1;opacity:.72;font-size:.84rem}
 .couche-ligne span{grid-row:1/3;grid-column:2;color:var(--corail);font-weight:700}
+/* Panel tour 23 : petite affiche de la soirée (vignette 240 px déjà produite) quand elle existe, sinon rien. */
+.couche-ligne.avec-vignette{grid-template-columns:40px 1fr auto}
+.couche-vignette{grid-row:1/3;grid-column:1;width:40px;height:50px;object-fit:cover;border-radius:6px;background:#ffffff12}
+.couche-ligne.avec-vignette b,.couche-ligne.avec-vignette small{grid-column:2}
+.couche-ligne.avec-vignette span{grid-column:3}
+.couche-ligne small bdi{unicode-bidi:isolate}
 .couche-ligne:hover,.couche-ligne:focus-visible{background:#ffffff12;border-color:#ffffff24;outline:none}
 .couche-page b{color:var(--corail)}
 .couche-info{margin:12px 0 4px;opacity:.85;font-size:.92rem}
