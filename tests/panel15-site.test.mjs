@@ -103,7 +103,8 @@ test('panel15 5 : /ce-soir/ : affiches des prochaines soirées en tête (plus de
   const lieux = [];
   const h = P.pageCeSoir({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: { directeur: 'X' }, chemin: 'ce-soir/', maj: '', soirees, lieux, now: new Date('2026-12-09T20:30:00Z') });
   const hero = h.slice(h.indexOf('<section class="hero'), h.indexOf('</section>', h.indexOf('<section class="hero')));
-  assert.match(hero, /<div class="collage collage-3"/, 'affiches des prochaines soirées');
+  // Panel tour 18 : les affiches des prochaines soirées restent en tête, mais légendées (« Prochaines soirées », nom, date).
+  assert.match(hero, /<nav class="hero-prochaines"[\s\S]*class="hp-soiree"[\s\S]*class="hp-soiree"[\s\S]*class="hp-soiree"/, 'affiches des prochaines soirées');
   assert.doesNotMatch(hero, /logos-collage/);
 });
 

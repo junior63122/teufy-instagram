@@ -83,7 +83,8 @@ test('panel14 6 : ordinateur : dernière rangée sans grand vide, « Ouverts ce 
   assert.equal(A.MIN_OUVERTS, 2);
   assert.deepEqual(A.assezDeLieux(['a']), []);
   assert.deepEqual(A.assezDeLieux(['a', 'b']), ['a', 'b']);
-  assert.match(app, /for \(const der of vis\.slice\(-reste\)\) \{ der\.classList\.add\('rangee-fin', 'solo-large', 'solo-3'\); der\.style\.gridColumn = `span \$\{cols\}`; \}/);
+  // Panel tour 18 : une carte isolée seulement, sur 2 colonnes au plus (plus de carte pleine largeur).
+  assert.match(app, /if \(reste === 1\) for \(const der of vis\.slice\(-reste\)\) \{ der\.classList\.add\('rangee-fin', 'solo-large', 'solo-3'\); der\.style\.gridColumn = `span \$\{Math\.min\(2, cols\)\}`; \}/);
   assert.match(css, /\.grille \.carte:not\(\.solo-large\) \.affiche\.programme\{aspect-ratio:4\/5/);
   assert.match(css, /\.grille \.carte:not\(\.solo-large\) \.affiche\.programme \.principale\{[^}]*object-fit:contain!important/);
 });

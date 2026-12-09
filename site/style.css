@@ -2673,3 +2673,43 @@ html.collants-lourds .je-cherche{position:static}
 html.collants-lourds.barre-lourde .barre{position:relative}
 /* Festivals : liens « Site officiel » et Instagram en cibles de 32 px de haut (16 px auparavant). */
 .lieu-liens a.lien{display:inline-flex;align-items:center;min-height:32px;box-sizing:border-box;border-bottom:0;text-decoration:underline;text-underline-offset:3px}
+/* Panel tour 18 (09/12/2026). 1. Accueil, un soir sans soirée : la réponse titre le bloc (plus une petite ligne grise en pied). */
+.pas-ce-soir .pcs-alerte{margin:0 0 6px;font-family:var(--titre,inherit);font-size:1.375rem;font-weight:800;line-height:1.15;color:var(--creme)}
+.pas-ce-soir .pcs-alerte+.pcs-h{font-size:1rem;font-family:inherit;font-weight:700;color:#d6d0c6;margin-bottom:10px}
+/* 1. /ce-soir/ sans 3 affiches ce soir : « Prochaines soirées » légendé et daté, titre visible aussi sur téléphone. */
+@media(max-width:979px){.hero.hero-soir-proch .hero-prochaines .hp-titre{display:block;grid-column:1/-1;margin:0;font-family:var(--titre);font-weight:800;font-size:1.125rem;line-height:1.2;color:var(--creme)}
+  .hero.hero-soir-proch .hero-prochaines .hp-titre em{font-style:normal;color:var(--corail)}
+  .hero.hero-soir-proch{padding-top:20px}}
+/* 2. Bandeau de saison : une seule ligne, bouton « Couper la neige » à côté (plus par-dessus) ; bandeau étroit ou texte agrandi :
+   « Toutes les soirées » n'est plus affiché (il reste lu), jamais 3 lignes collées au bouton. */
+.bandeau-zone{container:bandeau/inline-size}
+.bandeau-saison.bandeau-sa{white-space:nowrap;line-height:1.5}
+.bandeau-sa .bs-suite{display:inline-flex;align-items:center;gap:6px}
+.bandeau-zone:has(>.arret-decor){display:flex;align-items:center;gap:8px;padding-inline-end:8px;background:#0b0b0f}
+html[data-saison=noel] .bandeau-zone:has(>.arret-decor),.bandeau-zone:has(>.arret-decor):has(>.bandeau-saison[href$="noel/"]){background:#7d1426}
+html[data-saison=halloween] .bandeau-zone:has(>.arret-decor){background:#6b2fb3}
+html[data-saison=nouvel-an] .bandeau-zone:has(>.arret-decor){background:#f6e27a}
+html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff8fab}
+.bandeau-zone:has(>.arret-decor)>.bandeau-saison{flex:1 1 auto;min-width:0;padding-inline:12px}
+.bandeau-zone>.arret-decor{position:static;inset:auto;transform:none;flex:none;min-height:32px;padding-block:0;white-space:nowrap}
+@container bandeau (max-width:21em){.bandeau-sa .bs-suite{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+/* 4. Ordinateur : un billet sans affiche ne répète plus son style en grands contours (« SOIRÉE SOIRÉE SOIRÉE ») ; le style, la
+   date, le nom et le lieu restent, posés en bas comme une affiche. */
+@media(min-width:980px){.grille .carte .vtypo .vt-echo{display:none}
+  .grille .carte .vtypo .vt-style{margin-block:auto}}
+/* 5. Fiche sur ordinateur : l'affiche (ou le billet) monte à côté du titre ; plus de grand vide à droite de l'en-tête. */
+@media(min-width:980px){.fiche.carte-donnees:has(>.fiche-grille){display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);grid-template-areas:"ariane ariane" "affiche tete" "affiche infos" "aside infos";grid-template-rows:auto auto auto 1fr;column-gap:28px;align-items:start}
+  .fiche.carte-donnees:has(>.fiche-grille)>.ariane{grid-area:ariane}
+  .fiche.carte-donnees:has(>.fiche-grille)>.fiche-tete{grid-area:tete;min-width:0}
+  .fiche.carte-donnees>.fiche-grille{display:contents}
+  .fiche.carte-donnees:has(>.fiche-grille) .fiche-aside{margin-top:28px}}
+/* 6. /manger-tard/ sur ordinateur : les 3 adresses qui ferment le plus tard à droite du titre ; sur téléphone, la liste suffit. */
+@media(max-width:979px){.hero-prochaines.hero-tard{display:none}}
+@media(min-width:980px){.hero.avec-tard{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+  .hero-tard .tard-hp-ico{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:12px;background:#ffffff10;color:var(--corail)}
+  .hero-tard .tard-hp-ico svg{width:30px;height:30px}
+  .hero-tard .tard-hp-h{color:var(--corail);opacity:1;font-weight:700}}
+/* 9. Fiche sans organisateur connu : la mention est lisible, le lien est une vraie cible. */
+.orga-inconnu b{font-weight:700}
+.orga-inconnu a{display:inline-block;min-height:24px;line-height:24px}
+.hero-tard .hp-soiree small{text-transform:none}

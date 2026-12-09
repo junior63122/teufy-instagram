@@ -186,7 +186,9 @@ function htmlPasCeSoir(L, { ouverts = null, lienLieux, prochaine = null, lieux =
   const phrase = ouverts > 0 ? ` ${t.ouverts(ouverts)}` : '';
   if (dejaDit && !lieux.length) return `${phrase ? `<span class="pcs-titre">${phrase.trim()}</span>` : ''}<span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.lien}</a>${prochaine ? `<a class="pcs-prochaine" href="${echap(prochaine.url)}"><b>${t.prochaine}</b><bdi>${echap(prochaine.nom)}</bdi>${prochaine.quand ? ` · <bdi>${echap(prochaine.quand)}</bdi>` : ''}</a>` : ''}</span>`;
   const proch = prochaine ? `<a class="pcs-prochaine" href="${echap(prochaine.url)}"><b>${t.prochaine}</b><bdi>${echap(prochaine.nom)}</bdi>${prochaine.quand ? ` · <bdi>${echap(prochaine.quand)}</bdi>` : ''}</a>` : '';
-  if (lieux.length) return `<p class="pcs-h">${t.ouvertsTitre}</p><div class="pcs-lieux">${lieux.join('')}</div><span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.tous}</a>${proch}</span><small class="pcs-note">${t.titre}</small>`;
+  // Panel tour 18 (jeunes : « Pas de soirée annoncée ce soir » relégué en petite ligne grise de 13 px sous les bars, 1 s de plus pour
+  // comprendre) : la réponse redevient le titre du bloc, lisible tout de suite ; les lieux ouverts viennent juste dessous.
+  if (lieux.length) return `<p class="pcs-alerte">${t.titre}</p><p class="pcs-h">${t.ouvertsTitre}</p><div class="pcs-lieux">${lieux.join('')}</div><span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.tous}</a>${proch}</span>`;
   return `<span class="pcs-titre">${t.titre}${phrase}</span><span class="pcs-actions"><a class="bouton petit" href="${echap(lienLieux)}">${t.lien}</a>${proch}</span>`;
 }
 // Lieux de la source cachée de l'accueil, ouverts ou qui ouvrent ce soir (statut calculé par le script), les ouverts d'abord.
@@ -376,7 +378,9 @@ function texteCompteSoir(L, { vis, tot, ville = '' }, nb) {
 const accordArabe = (txt, n) => (/نتيجة/.test(txt) ? (n === 2 ? txt.replace(/2\s*نتيجة/, 'نتيجتان') : n % 100 >= 3 && n % 100 <= 10 ? txt.replace('نتيجة', 'نتائج') : txt) : txt);
 // Panel tour 7 (08/12/2026, curieux : « 5 result(s) for “lgbt” » fait robot) : singulier ou pluriel selon le nombre, dans les
 // 6 langues (« résultat(s) », « result(s) », « resultado(s) », « risultato/i » ; l'arabe garde son accord).
-const accordResultats = (txt, n) => accordArabe(String(txt || '').replace(/(\p{L}+)\(s\)/gu, (x, m) => (n === 1 ? m : `${m}s`)).replace(/risultato\/i/g, n === 1 ? 'risultato' : 'risultati'), n);
+// Panel tour 18 (concurrents : « 1 résultats pour « nouvel an Monaco » ») : les textes au pluriel passent au singulier pour 1.
+const SINGULIERS = [[/\brésultats\b/, 'résultat'], [/\bresults\b/, 'result'], [/\brisultati\b/, 'risultato'], [/\bresultados\b/, 'resultado']];
+const accordResultats = (txt, n) => accordArabe(SINGULIERS.reduce((x, [re, un]) => (n === 1 ? x.replace(re, un) : x), String(txt || '').replace(/(\p{L}+)\(s\)/gu, (x, m) => (n === 1 ? m : `${m}s`)).replace(/risultato\/i/g, n === 1 ? 'risultato' : 'risultati')), n);
 // Bouton sous la liste (panel tour 7 : « Show more parties · 1 left », « quedan 1 » se lisaient comme « 1 place restante ») :
 // on dit combien de soirées de plus la liste va montrer, sans ambiguïté, au singulier ou au pluriel.
 const VOIR_PLUS = {
@@ -578,7 +582,9 @@ function cibleAppui(cible) {
     const reste = vis.length % cols; if (!reste) return;
     // Panel tour 14 (jeunes, ordinateur : une carte portrait à côté d'une grande carte horizontale laissait 2/3 de la largeur vides
     // sous celle-ci) : chaque carte de la dernière rangée incomplète passe en grand format horizontal sur toute la largeur.
-    for (const der of vis.slice(-reste)) { der.classList.add('rangee-fin', 'solo-large', 'solo-3'); der.style.gridColumn = `span ${cols}`; }
+    // Panel tour 18 (concurrents : « une carte pleine largeur par soirée, cartes géantes ») : seule une carte isolée passe en format
+    // horizontal, sur 2 colonnes au plus ; deux cartes sur la dernière rangée gardent leur taille normale.
+    if (reste === 1) for (const der of vis.slice(-reste)) { der.classList.add('rangee-fin', 'solo-large', 'solo-3'); der.style.gridColumn = `span ${Math.min(2, cols)}`; }
   });
   addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, { passive: true });
   const toast = (m) => { const t = document.querySelector('.toast'); if (!t || !m) return; t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); };
@@ -876,7 +882,9 @@ function cibleAppui(cible) {
         // Panel tour 15 : « Boîtes de nuit · 0 » dit quand elles rouvrent (horaires relevés), sinon la rubrique se cache.
         const rouvre = !n && k === 'clubs' ? reouvertureClubs(v) : '';
         if (e) { e.textContent = rouvre || n; e.classList.toggle('jc-rouvre', !!rouvre); } b.classList.toggle('zero', !n); b.hidden = !n && !rouvre && !b.classList.contains('actif'); });
-      jc.querySelectorAll('.jc-villes [data-jc-ville]').forEach((b) => { const k = b.dataset.jcVille; if (!k) return; const n = compte(r, k); const e = b.querySelector('small'); if (e) e.textContent = n; b.classList.toggle('zero', !n); });
+      // Panel tour 18 (curieux, concurrents : « Juan-les-Pins 0 », « Mougins 0 » proposés comme filtres) : une ville sans rien ce soir
+      // pour la rubrique choisie n'est plus proposée (sauf si elle est déjà choisie).
+      jc.querySelectorAll('.jc-villes [data-jc-ville]').forEach((b) => { const k = b.dataset.jcVille; if (!k) return; const n = compte(r, k); const e = b.querySelector('small'); if (e) e.textContent = n; b.classList.toggle('zero', !n); b.hidden = !n && !b.classList.contains('actif'); });
       const vis = [...document.querySelectorAll('.ce-soir-liste .carte')].filter((c) => !c.hidden && !c.classList.contains('hors-ville')).length;
       const nomV = v && jc.querySelector(`.jc-villes [data-jc-ville="${v}"]`)?.firstChild?.textContent.trim();
       // Ville choisie : le titre le dit, avec le total de la Côte (jamais un « 1 soirée » qui contredit l'accueil).
@@ -1486,6 +1494,9 @@ function cibleAppui(cible) {
     // 08/12/2026 (panel tour 2) : « student party », « soirée étudiante » trouvent les soirées étudiantes (marque cachée
     // « teufyetudiant » dans les mots-clés des cartes, jamais visible : la pertinence ne la filtre pas).
     theme: { student: 'teufyetudiant', students: 'teufyetudiant', etudiant: 'teufyetudiant', etudiante: 'teufyetudiant', etudiants: 'teufyetudiant', etudiantes: 'teufyetudiant', studenti: 'teufyetudiant', studentesca: 'teufyetudiant', universitaria: 'teufyetudiant', universitarie: 'teufyetudiant', estudiante: 'teufyetudiant', estudiantes: 'teufyetudiant', universitaire: 'teufyetudiant', universitaires: 'teufyetudiant', bde: 'teufyetudiant', erasmus: 'teufyetudiant', campus: 'teufyetudiant', 'university party': 'teufyetudiant', 'uni party': 'teufyetudiant' },
+    // Panel tour 18 (concurrents : « nouvel an Monaco » ne gardait que les soirées dont le texte contient « nouvel ») : les mots du
+    // réveillon trouvent les soirées de la page Nouvel An (marque cachée « teufynouvelan » posée par le site, même règle que la page).
+    nouvelan: { 'nouvel an': 'teufynouvelan', 'nouvel-an': 'teufynouvelan', reveillon: 'teufynouvelan', 'reveillon du nouvel an': 'teufynouvelan', 'saint sylvestre': 'teufynouvelan', 'saint-sylvestre': 'teufynouvelan', 'new year': 'teufynouvelan', 'new years': 'teufynouvelan', "new year's": 'teufynouvelan', 'new years eve': 'teufynouvelan', "new year's eve": 'teufynouvelan', nye: 'teufynouvelan', '31 decembre': 'teufynouvelan', '31 december': 'teufynouvelan', capodanno: 'teufynouvelan', nochevieja: 'teufynouvelan', 'fin de ano': 'teufynouvelan' },
     acces: { 'pres de moi': 'pres', 'autour de moi': 'pres', 'near me': 'pres', 'nearby': 'pres', 'vicino a me': 'pres', 'cerca de mi': 'pres', tram: 'tram', train: 'train', bus: 'bus', parking: 'parking' },
   };
   const distance = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
@@ -1514,10 +1525,14 @@ function cibleAppui(cible) {
     if (!q || q.length < 3) { if (bloc) bloc.hidden = true; return; }
     try { INDEX ||= await (await fetch(`${RACINE}site/recherche.json`)).json(); } catch { return; }
     if (q !== dernierQ) return;
-    const mots = q.split(' ');
+    // Panel tour 18 (concurrents : « gay bar » validé répondait « Aucune soirée » sans les 5 lieux LGBTQ+ sourcés, que les suggestions
+    // sous le champ trouvaient) : même lecture que les suggestions (« bar » général retiré à côté de « gay », mot LGBTQ+ entier).
+    const tous = q.split(' '), mots = motsRecherche(tous), generaux = tous.filter((m) => !mots.includes(m));
+    const horsType = (x) => +generaux.some((g) => !norm(x.d || '').includes(g.replace(/s$/, '')));
+    const a = (x, m) => (RE_LGBT.test(m) ? motLgbtEntier(x.q, m) : x.q.includes(m));
     // Les correspondances exactes d'abord (23/11/2026 : « Cannes » proposait d'abord des lieux de Cagnes-sur-Mer).
-    const exacts = INDEX.filter((x) => mots.every((m) => x.q.includes(m)));
-    const trouves = (exacts.length ? exacts : INDEX.filter((x) => mots.every((m) => contient(x.q, m)))).slice(0, 6);
+    const exacts = INDEX.filter((x) => mots.every((m) => a(x, m)));
+    const trouves = (exacts.length ? exacts : INDEX.filter((x) => mots.every((m) => contient(x.q, m)))).sort((x, y) => horsType(x) - horsType(y)).slice(0, 6);
     if (!bloc) { bloc = document.createElement('div'); bloc.id = 'autres-res'; bloc.className = 'autres-res'; // 08/12/2026 (panel tour 5) : un seul message « aucune soirée », puis ce que Teufy propose à la place (dessous).
       const aucune = document.getElementById('aucune'); if (aucune) aucune.after(bloc); else document.querySelector('.liste')?.before(bloc); }
     if (!bloc) return;
@@ -1579,7 +1594,7 @@ function cibleAppui(cible) {
       if (!re.test(reste)) continue;
       reste = reste.replace(re, ' ');
       const v = dico[k];
-      if (f === 'quand') quand = v; else if (f === 'prix') prix = v; else if (f === 'theme') { if (!themes.includes(v)) themes.push(v); } else trouve[f].add(v);
+      if (f === 'quand') quand = v; else if (f === 'prix') prix = v; else if (f === 'theme' || f === 'nouvelan') { if (!themes.includes(v)) themes.push(v); } else trouve[f].add(v);
       if (f === 'ville' && v === 'var' && k !== 'var') texteVille.push(k); // « Toulon » : le Var, en gardant Toulon en priorité
       lu.push(k);
     }
@@ -1616,7 +1631,7 @@ function cibleAppui(cible) {
     const etiquettes = [o.quand === 'date' ? new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(o.date + 'T12:00:00Z')) : o.quand && o.quand !== 'tout' ? btn('quand', o.quand) || o.quand : '',
       ...[...o.ville].map((v) => document.querySelector(`.filtres .groupe[data-filtre="ville"] button[data-v="${v}"]`)?.textContent.trim() || v),
       ...[...o.style].map((v) => document.querySelector(`.filtres .groupe[data-filtre="style"] button[data-v="${v}"]`)?.textContent.trim() || v),
-      o.prix ? btn('prix', o.prix) || '' : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.replace(/\s*teufyetudiant\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufyetudiant\s*/g, ' ').trim()} »` : ''].filter(Boolean);
+      o.prix ? btn('prix', o.prix) || '' : '', o.q.includes('teufyetudiant') ? (RACCOURCIS.find((r) => r[2] === 'soirees-etudiantes/')?.[1] || 'Soirées étudiantes') : '', o.q.includes('teufynouvelan') ? (RACCOURCIS.find((r) => r[2] === 'nouvel-an/')?.[1] || 'Nouvel An') : '', o.q.replace(/\s*teufy(etudiant|nouvelan)\s*/g, ' ').trim() ? `« ${o.q.replace(/\s*teufy(etudiant|nouvelan)\s*/g, ' ').trim()} »` : ''].filter(Boolean);
     compris = { etiquettes, proche: !!raison && raison !== 'mots', raison, restos: /\s(restaurant|restaurants|resto|restos|manger|diner|bouffe|kebab|pizza)\s/.test(` ${etat.qBrut.toLowerCase()} `) };
   }
   // Panel tour 7 (jeunes) : une recherche tapée qui ne trouve rien à cause des filtres déjà posés (ville, style, date, prix,

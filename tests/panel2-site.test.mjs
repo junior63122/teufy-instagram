@@ -119,8 +119,9 @@ test('accueil un soir sans soirée : d\'abord les clubs et bars ouverts (vraies 
   assert.match(src, /data-horaires="/);
   assert.doesNotMatch(src, /Sans Horaires/, 'jamais un lieu sans horaires publiés');
   const html = F.htmlPasCeSoir('fr', { lienLieux: 'ce-soir/#lieux-ouverts', prochaine: { nom: 'X', url: 'soiree/x/', quand: 'jeudi' }, lieux: ['<a class="fiche-lieu lieu-mini">Le Club</a>'] }, echap);
-  assert.ok(html.indexOf('Ouverts ce soir') < html.indexOf('Le Club') && html.indexOf('Le Club') < html.indexOf('Pas de soirée annoncée'));
-  assert.match(html, /<small class="pcs-note">Pas de soirée annoncée ce soir\.<\/small>/);
+  // Panel tour 18 : le message n'est plus une petite ligne grise en pied ; il titre le bloc, avant les lieux ouverts.
+  assert.ok(html.indexOf('Pas de soirée annoncée') < html.indexOf('Ouverts ce soir') && html.indexOf('Ouverts ce soir') < html.indexOf('Le Club'));
+  assert.match(html, /<p class="pcs-alerte">Pas de soirée annoncée ce soir\.<\/p>/);
   assert.match(html, /<bdi>X<\/bdi>/);
   assert.match(app, /n\.textContent = restantes\.length \? /, 'jamais « · 0 soirées »');
 });
