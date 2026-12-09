@@ -1005,6 +1005,10 @@ export const trv = (tr, x, v = {}) => Object.entries(v).reduce((acc, [k, val]) =
 const attrFr = (lang, x) => (lang !== 'fr' && x && TR.restesFr[lang]?.has(x) ? ' lang="fr"' : '');
 // 08/12/2026 (lot traductions) : une « traduction » qui recopie le français, ou qui reste en lettres latines en chinois ou en
 // arabe, n'entre jamais dans le cache (sinon le robot y réécrit du français, qui ne serait plus jamais retraduit).
+// Panel tour 26 (contrôle qualité : « Côte d'Azur » restait en lettres latines dans une traduction arabe du robot) : le nom de la
+// région est toujours écrit en arabe, à l'entrée dans le cache et à sa lecture (le robot réécrit le fichier au passage suivant).
+export const nettoyerTradAr = (v) => String(v).replace(/(?:ساحل\s+)?(?:la\s+)?C[ôo]te\s+d[’'`]\s?Azur/gi, 'الكوت دازور');
+export function nettoyerCacheTrad(cache) { for (const k of Object.keys(cache)) if (k.startsWith('ar|') && typeof cache[k] === 'string') cache[k] = nettoyerTradAr(cache[k]); return cache; }
 export function traductionValable(lang, fr, trad) {
   if (typeof trad !== 'string' || !trad.trim()) return false;
   // Panel tour 11 : les nombres variables sont des repères {n}, {villes}… : une traduction qui en perd un est refusée.
@@ -1051,7 +1055,7 @@ async function traduireManquants(log) {
       }
       if (!Array.isArray(t) || t.length !== lot.length) { log(`Site : traduction ${l} interrompue (réponse invalide)`); arretes.add(l); continue; }
       const r2 = t;
-      lot.forEach((x, j) => { if (traductionValable(l, x, r2[j])) { TR.cache[`${l}|${h(x)}`] = r2[j].trim(); n++; } });
+      lot.forEach((x, j) => { if (traductionValable(l, x, r2[j])) { TR.cache[`${l}|${h(x)}`] = l === 'ar' ? nettoyerTradAr(r2[j].trim()) : r2[j].trim(); n++; } });
   }
   TR.manque = {};
   if (n) log(`Site : ${n} texte(s) traduit(s)`);
@@ -1246,7 +1250,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   LIMITE = Math.min(Date.now(), PLAFOND); // traductions : LIMITE + 10 min
   marquerProgrammes(soirees);
   AFFICHES_COLLAGE = soirees.filter((x) => x.affiche && !x.programme && x.dims && x.dims[0] >= 600 && x.dims[1] >= x.dims[0] * 1.1 && existsSync(path.join(ROOT, x.affiche.replace(/\.jpg$/, '-800.webp')))).sort((a, b) => (b.buzz || 0) - (a.buzz || 0)).map((x) => x.affiche).filter((x, i, l) => l.indexOf(x) === i);
-  TR.cache = lire(TRAD, {});
+  TR.cache = nettoyerCacheTrad(lire(TRAD, {}));
 
   // Derniers posts Instagram du compte : lus sur l'API (vignettes copiées dans site/img/insta), sinon l'historique local.
   const posts = (await fluxInstagram({ hist, ig, api, log })).filter(postSansPression);

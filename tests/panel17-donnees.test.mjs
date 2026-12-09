@@ -85,7 +85,7 @@ test("détection du programme par le texte : vraies affiches de soirée jamais p
   const lues = JSON.parse(lire('contenus/affiches-dates-lues.json'));
   // Les couvertures de la série « prog / DJS / BEFORE & AFTER » de L'Antre (une par date, même en-tête de programme mensuel, comme
   // a0aa55533fed ci-dessus) sont des programmes voulus : le robot en ajoute à chaque nouvelle date (57a270f68d38 le 09/12/2026).
-  const serieAntre = (v) => /prog/i.test(v) && /before\s*&\s*after/i.test(v);
+  const serieAntre = (v) => /DJS\s*\/\s*BEFORE\s*&\s*AFTER/i.test(v); // « prog » est parfois mal lu (« )26 »)
   const progs = Object.entries(lues).filter(([, v]) => typeof v === 'string' && texteDeProgramme(v) && !serieAntre(v)).map(([k]) => k.split('|')[0]);
   for (const f of progs) assert.ok(['e58f9f3b571c.jpg', '985fa1d8f565.jpg', 'a0aa55533fed.jpg', 'b7f9e0bbbdc3.jpg'].includes(f), `programme inattendu : ${f}`);
   assert.equal(serieAntre('Roots Reggae Vibes\nau programme : Marcus Davidson'), false); // une vraie affiche ne passe pas pour la série
