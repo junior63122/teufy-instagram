@@ -20,20 +20,29 @@ import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETT
 import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
-import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu } from './comptes.mjs';
+import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
-import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
+import { photoLieuRefusee, photoLieuValidee, photoValideeDuCompte, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
-import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise } from './organisateur-texte.mjs';
+import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
 export const orgaEcrit = (e, affiche = '') => { const n = organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : ''); const c = compteOrganisateur(e); return n && (!c || compteDuNom(c, n)) ? n : ''; };
 // Panel tour 16 (lot données) : { instagram, organisateur } de la fiche. Nom fourni par l'équipe d'abord, puis le nom écrit dans la
 // source ou sur l'affiche (« Panda Events… présentent », « présentée par Reggae Lovers 06 »), puis celui de la billetterie.
-export const creditSoiree = (e, affiche = '') => creditOrganisateur({ nom: (e.manuel && e.organisateur) || organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : '') || e.organisateur || '',
+const creditSoiree0 = (e, affiche = '') => creditOrganisateur({ nom: (e.manuel && e.organisateur) || organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : '') || e.organisateur || '',
   compte: compteOrganisateur(e), comptes: comptesConfirmes(e), nommes: e.instagram, compteLieu: compteDuLieu({ lieu: e.venue }), lieu: e.venue, soiree: [e.name, ...(Array.isArray(e.artistes) ? e.artistes : [])].join(' ') });
+// Panel tour 21 (lot données) : sans organisateur ni compte, la soirée dont le titre commence par le nom de son lieu (« Jimmy'z
+// Monte-Carlo – Friday Night DJ Set ») est créditée à ce lieu (src/organisateur-texte.mjs, lieuEnTeteDuTitre).
+export const creditSoiree = (e, affiche = '') => { const c = creditSoiree0(e, affiche); if (c.organisateur || c.instagram) return c;
+  const l = lieuEnTeteDuTitre(e, { agregateur: origineAgregateur(e) }); return l ? { organisateur: l, instagram: '' } : c; };
+// Panel tour 21 (lot données) : bandeau photo d'une adresse (/restaurants/, /manger-tard/) : seulement une photo VALIDÉE de son
+// propre compte Instagram vérifié (src/photos-lieux.mjs, photoValideeDuCompte) ; sinon rien (l'adresse reste sans photo).
+export const bandeauPhotoAdresse = (x, base = '', lang = 'fr') => { const f = photoValideeDuCompte(x?.instagram, { verifie: (c) => !!compteVerifie(c) }); if (!f) return '';
+  const w = f.replace(/\.jpg$/, '-800.webp'), src = existsSync(path.join(ROOT, w)) ? w : f;
+  return `<div class="fiche-banniere banniere-photo" role="img" aria-label="${esc(`${lang === 'fr' ? 'Photo' : 'Photo'} : ${x.nom || ''} (Instagram @${x.instagram})`)}" style="--fond:url('${base}${esc(src)}')"></div>`; };
 const VILLES_POSTS = (() => { try { return JSON.parse(readFileSync(path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'config.json'), 'utf8')).villes || []; } catch { return []; } })();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -1152,7 +1161,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       ajoute('after/', (c) => pageAfter({ ...c, soirees: sl }));
       ajoute('avantages/', (c) => pageAvantages({ ...c, now, soirees: sl }));
       for (const code of CODES) if (sl.some((x) => promoDe(x) === code)) ajoute(`avantages/${slug(code.code)}/`, (c) => pageCode({ ...c, code, soirees: sl.filter((x) => promoDe(x) === code) }));
-      for (const sel of SELECTIONS) ajoute(`${sel.slug}/`, (c) => pageSelection({ ...c, sel, soirees: sl.filter((x) => sel.garde(x, now)), ailleurs: ordreParJours([...sf, ...so].filter((x) => sel.garde(x, now)), { reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure }), now }));
+      for (const sel of SELECTIONS) ajoute(`${sel.slug}/`, (c) => pageSelection({ ...c, sel, soirees: sl.filter((x) => sel.garde(x, now)), ailleurs: [] /* panel tour 21 (lot données) : les pages « … sur la Côte d'Azur » ne montrent que la zone (plus de Nantes, Rennes ni IPN Aix) ; Occitanie et France gardent leurs pages */, now }));
       for (const l of lieux || []) if (l.slug) ajoute(`clubs-bars/${l.slug}/`, (c) => pageLieu({ ...c, l, toutes: sl, soirees: [...sl, ...so].filter((x) => (l.soirees || []).includes(x.id)) }));
     }
     return pages;
@@ -3290,7 +3299,7 @@ function pageSorties({ lang, t, tr, base, compte, T, chemin, maj, partenaires, c
     map: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg>' };
   // Panel tour 14 (curieux : « logo rond sur fond flou » en tête de chaque restaurant, aucune vraie photo) : plus de bannière ;
   // une carte compacte, le logo en petite pastille à côté du nom (quand on l'a), type, ville et prix d'abord.
-  const carteP = (p, i) => `<article class="fiche-lieu sortie-compacte" style="--i:${i % 8}" data-ville-nom="${esc(p.ville || '')}">
+  const carteP = (p, i) => `<article class="fiche-lieu sortie-compacte" style="--i:${i % 8}" data-ville-nom="${esc(p.ville || '')}">${bandeauPhotoAdresse(p, base, lang) /* panel tour 21 */}
     <div class="fiche-corps">
     <div class="sortie-tete">${p.fichier ? `<img class="sortie-logo" src="${base}${esc(p.fichier)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : ''}<div>
     <p class="genre">${esc(tr(SORTIES.categories[p.categorie] || ''))}${p.ville ? ` · ${esc(p.ville)}` : ''}${p.prix ? ` <span class="fiche-prix">${esc(p.prix.replace(/\s+/g, ''))}</span>` : ''}</p>
@@ -3757,9 +3766,9 @@ export function horairesLangue(txt, lang = 'fr') {
 // Liens répétés d'une liste de lieux (« Itinéraire », « source », « Site ») : nom accessible avec le nom du lieu (08/12/2026,
 // panel tour 3 : 136 « Itinéraire » identiques sur /ce-soir/, liste des liens d'un lecteur d'écran inutilisable).
 const ariaNom = (f, nom) => (typeof f === 'function' && nom ? ` aria-label="${esc(f(nom))}"` : '');
-const carteTardive = (l, tr, i, lang = 'fr', id = '') => { const H = lireHoraires(l.horaires); const carte = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent([l.nom, l.adresse, l.ville].filter(Boolean).join(', '))}`;
+const carteTardive = (l, tr, i, lang = 'fr', id = '', base = null) => { const H = lireHoraires(l.horaires); const carte = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent([l.nom, l.adresse, l.ville].filter(Boolean).join(', '))}`;
   const ic = icoTard(l);
-  return `<article class="fiche-lieu fiche-tard cat-${ic.k}"${id ? ` id="${esc(id)}"` : ''} style="--i:${i % 8}" data-type="${esc(l.type)}" data-ville="${esc(slug(l.ville || ''))}" data-ville-nom="${esc(l.ville || '')}"${(() => { const c = coordDe(l); return c ? ` data-lat="${c[0]}" data-lng="${c[1]}"` : ''; })()}${H ? ` data-horaires='${jsonAttr(H.plages)}'` : ''}${l.fermetures ? ` data-ferme='${jsonAttr(l.fermetures)}'` : ''}${l.ouvertures ? ` data-ouvre='${jsonAttr(l.ouvertures)}'` : ''}>
+  return `<article class="fiche-lieu fiche-tard cat-${ic.k}"${id ? ` id="${esc(id)}"` : ''} style="--i:${i % 8}" data-type="${esc(l.type)}" data-ville="${esc(slug(l.ville || ''))}" data-ville-nom="${esc(l.ville || '')}"${(() => { const c = coordDe(l); return c ? ` data-lat="${c[0]}" data-lng="${c[1]}"` : ''; })()}${H ? ` data-horaires='${jsonAttr(H.plages)}'` : ''}${l.fermetures ? ` data-ferme='${jsonAttr(l.fermetures)}'` : ''}${l.ouvertures ? ` data-ouvre='${jsonAttr(l.ouvertures)}'` : ''}>${base != null ? bandeauPhotoAdresse(l, base, lang) : '' /* panel tour 21 : photo validée, page /manger-tard/ */}
   <div class="fiche-corps">
   ${'' /* Panel tour 14 (curieux : 39 adresses, 0 photo, une grande bande avec une icône vide) : liste compacte, sans bandeau ; type de
      cuisine et ville en tête, l'heure de fermeture et l'adresse dessous. */}<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true">${ic.svg}</span>${esc(tr(l.categorie || (l.type === 'after' ? 'After' : 'Manger tard')))}${l.ville ? ` · ${esc(l.ville)}` : ''}</p><h3>${esc(l.nom)}</h3>
@@ -3806,7 +3815,7 @@ function pageMangerTard({ lang, t, tr, base, compte, T, chemin, maj }) {
 <p class="liens-styles filtre-tard" role="group" aria-label="${esc(tr('Ouvert ce soir jusqu\'à'))}"><span class="filtre-titre">${esc(tr('Ouvert ce soir jusqu\'à'))}</span>${[[0, tr('Toutes')], [120, heureNuit(2, lang)], [180, heureNuit(3, lang)], [240, heureNuit(4, lang)], [300, heureNuit(5, lang, true)]].map(([h, x], i) => `<button type="button" class="puce${i ? '' : ' actif'}" data-jusqua="${h}">${esc(x)}</button>`).join('')}</p>
 <p class="liens-styles filtre-villes"><button type="button" class="puce actif" data-ville="">${esc(tr('Partout'))}</button><button type="button" class="puce pres-moi" data-pres>${ICO_INFO.lieu}${esc(tr('Près de moi'))}</button>${villes.map((v) => `<button type="button" class="puce" data-ville="${esc(slug(v))}">${esc(v)} · ${nb(v)}</button>`).join('')}</p>
 <p class="avert">${esc(tr("Horaires publiés (OpenStreetMap et fiches publiques), relevés chaque jour. Les horaires de nuit changent souvent (jours fériés, saison) : vérifie avant d'y aller."))}</p>
-${L.length ? `<div class="fiches lieux-tard" data-grouper="1">${L.map((x, i) => carteTardive(x, tr, i, lang, `tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`)).join('')}</div><p class="vide" data-aucun-tard hidden>${esc(tr('Aucune adresse ne correspond ce soir : élargis l\'heure ou la ville.'))}</p>` : `<p class="vide">${esc(tr('La liste se remplit : Teufy relève chaque jour les horaires de nuit publiés sur OpenStreetMap.'))}</p>`}
+${L.length ? `<div class="fiches lieux-tard" data-grouper="1">${L.map((x, i) => carteTardive(x, tr, i, lang, `tard-${x.slug || slug(`${x.nom}-${x.ville || ''}`)}`, base)).join('')}</div><p class="vide" data-aucun-tard hidden>${esc(tr('Aucune adresse ne correspond ce soir : élargis l\'heure ou la ville.'))}</p>` : `<p class="vide">${esc(tr('La liste se remplit : Teufy relève chaque jour les horaires de nuit publiés sur OpenStreetMap.'))}</p>`}
 <div class="signaler-adresse" id="signaler"><div><h3>${esc(tr('Un spot de nuit manque ?'))}</h3><p>${esc(tr('Kebab, snack, pizzeria, boulangerie qui ouvre en pleine nuit… Dis-nous où : on l\'ajoute quand ses horaires sont publiés par une source publique.'))}</p></div>
 <form class="form-contact form-avantage" data-objet="${esc(tr('Adresse ouverte la nuit à ajouter'))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(tr('Indique au moins le nom du lieu et ses horaires.'))}" novalidate>
   <label><span>${esc(tr('Nom du lieu'))}</span><input name="etab" required placeholder="${esc(tr('Ex. : Le Snack du Port'))}"></label>

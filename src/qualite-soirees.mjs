@@ -440,12 +440,20 @@ const SHOTGUN_LIEU = /^https?:\/\/(?:www\.)?shotgun\.(?:fr\/[a-z0-9-]+|live\/(?:
 export function billetterieCitee(events, toutes = events) {
   const pagesLieu = [];
   for (const e of toutes) for (const u of [e.url, ...(e.offres || []).map((o) => o.url)]) if (SHOTGUN_LIEU.test(u || '') && lieuCle(e)) pagesLieu.push([lieuCle(e), u]);
+  const brutes = new Map();
+  for (const e of toutes) if (e?.name && e.start) brutes.set(`${e.name}|${e.start}`, [...(brutes.get(`${e.name}|${e.start}`) || []), ...(e.offres || [])]);
   return events.map((e) => {
     // Le texte d'origine compte (« Tickets 10 € avec un shot offert, à prendre sur Shotgun » est retiré pour le shot offert).
-    if (!(e._cite_shotgun || /shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`)) || (e.url && !/instagram\.com\//i.test(e.url))) return e;
-    const soiree = (e.offres || []).map((o) => o.url).find((u) => SHOTGUN_SOIREE.test(u || ''));
+    // Panel tour 21 (3 afters de L'Antre, DJ K-NET et Dïdjøk, en « Infos » Instagram seul alors que leur propre offre donne la page
+    // Shotgun du lieu, shotgun.fr/lantre, déjà utilisée pour Mansory Muzik) : une offre Shotgun de la soirée elle-même compte
+    // comme une billetterie citée (page publique de billetterie, lue telle quelle, sans rien contourner).
+    // Les offres d'origine comptent (le filtre des liens retire la page du lieu des offres affichées avant cette étape).
+    const offresOrig = [...(e.offres || []), ...(brutes.get(`${e.name}|${e.start}`) || [])].map((o) => o?.url || '');
+    const offreShotgun = offresOrig.some((u) => SHOTGUN_SOIREE.test(u) || SHOTGUN_LIEU.test(u));
+    if (!(e._cite_shotgun || offreShotgun || /shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`)) || (e.url && !/instagram\.com\//i.test(e.url))) return e;
+    const soiree = offresOrig.find((u) => SHOTGUN_SOIREE.test(u || ''));
     const k = lieuCle(e);
-    const lieu = !soiree && k ? pagesLieu.find(([l]) => l === k || l.startsWith(k) || k.startsWith(l))?.[1] : '';
+    const lieu = !soiree && k ? (pagesLieu.find(([l]) => l === k || l.startsWith(k) || k.startsWith(l))?.[1] || offresOrig.find((u) => SHOTGUN_LIEU.test(u))) : '';
     const u = soiree || lieu;
     return u ? { ...e, url: u, ...(lieu ? { billetterie_du_lieu: true } : {}), _lien_shotgun: e.url || '' } : e;
   });

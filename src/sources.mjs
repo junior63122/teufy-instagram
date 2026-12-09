@@ -38,7 +38,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
     const motsAe = await import('./recherche.mjs');
     const evs = (bil.evenements || []).filter((e) => Date.parse(e.start) > Date.now() - 6 * 3600e3 && (e.source !== 'allevents' || soireeAllevents(e, motsAe))).map(nettoyerAllevents);
     report.push({ source: 'billetteries', evenements: evs.length, url: `(relevé du ${bil.maj.slice(11, 16)} UTC)` });
-    all.push(...evs.filter(soiree));
+    all.push(...reporterTexteComplet(evs, ebCache).filter(soiree));
   } else {
     const taches = Object.entries(config.sources).filter(([, urls]) => Array.isArray(urls)).flatMap(([source, urls]) => urls.map((url) => ({ source, url })));
     const trouves = [];
@@ -73,11 +73,12 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
     const repris = fixturesDir ? [] : reprendreEnPanne(report, bil.evenements || [], Date.now());
     if (repris.length) report.push({ source: 'billetteries', evenements: repris.length, url: '(relevé précédent des billetteries en panne)' });
     trouves.push(...repris);
+    reporterTexteComplet(trouves, ebCache);
     all.push(...trouves.filter(soiree));
     if (!fixturesDir && trouves.length) await writeFile(FICHIER_BIL, JSON.stringify({ maj: new Date().toISOString(), evenements: trouves, en_panne: [...new Set(report.filter((r) => r.erreur).map((r) => r.url))] }, null, 1) + '\n').catch(() => {});
   }
   if (!fixturesDir && aeNouvelles.n) await writeFile(FICHIER_AE, JSON.stringify(Object.fromEntries([...aeVus].map(([k, d]) => [k, { le: aeCache[k]?.le || new Date().toISOString(), d }])), null, 1) + '\n').catch(() => {});
-  if (!fixturesDir && nouvelles.n) await writeFile(FICHIER_EB, JSON.stringify(Object.fromEntries([...vus].map(([k, d]) => [k, { le: ebCache[k]?.le || new Date().toISOString(), d }])), null, 1) + '\n').catch(() => {});
+  if (!fixturesDir && nouvelles.n) await writeFile(FICHIER_EB, JSON.stringify(cacheEventbriteAGarder(ebCache, vus), null, 1) + '\n').catch(() => {});
   // API officielles (Eventbrite, Ticketmaster), 22/11/2026 : remplacent la lecture des pages bloquées. Sans clé : sautées.
   if (!fixturesDir && root) {
     try { const { lireApiBilletteries } = await import('./api-billetteries.mjs'); const r = await lireApiBilletteries({ root, villes: (e) => !!rubriqueDe(e) });
@@ -255,6 +256,26 @@ export async function enrich(events, { max = 25, debugDir } = {}) {
 // Eventbrite : les listes ne donnent que la date (sans heure). On lit la page de chaque soirée (40 au plus par
 // passage, requêtes espacées) pour l'heure exacte, le prix et la grande image. Sans heure fiable, la soirée est
 // écartée plutôt qu'affichée avec une heure inventée (elle sera retentée au passage suivant).
+// Panel tour 21 (09/12/2026) : « Reggae Lovers 06 vous donne rendez-vous… » (texte complet de la page Eventbrite de Roots Reggae
+// Vibes) avait été recopié à la main dans contenus/billetteries.json au tour 20 ; le robot réécrit ce relevé à chaque passage avec
+// les seules cartes de la liste (sans texte complet) et le cache des pages ne gardait que 7 jours : « Organisateur non précisé »
+// revenait. Désormais, à chaque relevé : le texte complet déjà lu d'une page est reporté sur la soirée de la liste (même lien), et
+// une page lue n'est retirée du cache que lorsque sa soirée est passée (elle n'est pas relue pour autant : seulement 7 jours).
+/** Recopie `texte_complet` (et rien d'autre) depuis le cache des pages Eventbrite lues, sur les soirées de même lien. */
+export function reporterTexteComplet(evs = [], ebCache = {}) {
+  for (const e of evs) {
+    const t = e && !e.texte_complet && e.url ? ebCache[e.url]?.d?.texte_complet : '';
+    if (t) e.texte_complet = t;
+  }
+  return evs;
+}
+/** Cache des pages Eventbrite à écrire : pages lues ces 7 jours (`vus`), plus les plus anciennes dont la soirée n'est pas passée. */
+export function cacheEventbriteAGarder(ebCache = {}, vus = new Map(), maintenant = Date.now()) {
+  const out = {};
+  for (const [k, v] of Object.entries(ebCache)) if (v?.d && Date.parse(v.d.end || v.d.start) > maintenant - 864e5) out[k] = v;
+  for (const [k, d] of vus) out[k] = { le: ebCache[k]?.le || new Date(maintenant).toISOString(), d };
+  return out;
+}
 async function heuresEventbrite(evs, vus, nouvelles = { n: 0 }) {
   const sortie = [];
   for (const e of evs) {
@@ -271,7 +292,7 @@ async function heuresEventbrite(evs, vus, nouvelles = { n: 0 }) {
       } catch { d = null; }
       vus.set(e.url, d);
     }
-    if (d) sortie.push({ ...e, start: d.start, end: d.end || e.end, price: d.price ?? e.price, image: d.image || e.image, venue: e.venue || d.venue, city: e.city || d.city, address: e.address || d.address });
+    if (d) sortie.push({ ...e, start: d.start, end: d.end || e.end, price: d.price ?? e.price, image: d.image || e.image, venue: e.venue || d.venue, city: e.city || d.city, address: e.address || d.address, ...(d.texte_complet ? { texte_complet: d.texte_complet } : {}) });
   }
   return sortie;
 }

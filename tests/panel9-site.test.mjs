@@ -66,7 +66,7 @@ test('panel9 : page de soirée retirée : nom et lieu dans le titre et le h1, re
 });
 
 test('panel9 : /nouvel-an/ : les soirées du thème hors Côte d\'Azur sont listées à part, pas oubliées', () => {
-  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: ordreParJours\(\[\.\.\.sf, \.\.\.so\]\.filter\(\(x\) => sel\.garde\(x, now\)\), \{ reservablesDabord: !!sel\.unJour, afficheDabord: !sel\.parHeure \}\), now \}\)/);
+  assert.match(site, /pageSelection\(\{ \.\.\.c, sel, soirees: sl\.filter\(\(x\) => sel\.garde\(x, now\)\), ailleurs: \[\]/); // panel tour 21 : zone seulement
   const sel = P.SELECTIONS.find((x) => x.slug === 'nouvel-an');
   const html = P.pageSelection({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '', compte: '@teufy_official', T: {}, chemin: 'nouvel-an/', maj: '', sel, soirees: [S()], ailleurs: [S({ id: 'ipn-2026-12-31', nom: 'IPN', ville: 'Aix-en-Provence', zone: 'france' })] });
   assert.match(html, /selection-ailleurs"><h2>Ailleurs en France · 1 soirée à venir<\/h2>[\s\S]*IPN/);

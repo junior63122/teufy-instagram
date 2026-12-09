@@ -29,3 +29,18 @@ test('vérification des liens morts : la page officielle déjà relevée est gar
   assert.equal(e.url_verifiee, e.url);
   assert.equal(f.lien_verifie, f.url);
 });
+
+// 09/12/2026 (directeur : « Enlève ») : l'affiche Twiga du Nouvel An (coupes de champagne) n'est jamais montrée.
+test('affiche Twiga au champagne refusée', () => {
+  const r = JSON.parse(readFileSync(new URL('../contenus/affiches-refusees.json', import.meta.url), 'utf8'));
+  assert.ok(r['363a39f57a10']);
+});
+
+// 09/12/2026 (directeur : « on ne peut même pas chercher un événement, un bar ou une boîte en tapant dans la loupe ») : sur
+// téléphone, la loupe de l'en-tête ouvrait la feuille des filtres, qui n'a pas de champ de recherche sur l'accueil.
+test('loupe de l\'en-tête : mène toujours à un champ de recherche', () => {
+  const js = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  const f = js.slice(js.indexOf('const ouvrirRecherche'), js.indexOf("document.querySelectorAll('[data-chercher]')"));
+  assert.match(f, /feuille\?\.querySelector\('input\[type="search"\]'\)/);
+  assert.match(f, /champ\.focus\(/, 'sans champ dans la feuille, la loupe doit donner le focus au champ de la page');
+});
