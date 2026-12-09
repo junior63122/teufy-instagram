@@ -108,7 +108,7 @@ test('panel24 4 : lieux ouverts ce soir sans ville, heure de fermeture, boîtes 
   // avec leur statut « fermé ce soir » (avant : aucune boîte nommée, « aucun lieu ouvert » seul).
   const ferme = A.lieuxPourIntention([{ n: 'Skyfall', d: 'Club · Cannes', u: 's/', q: 'skyfall cannes', h: [{ j: [5], de: '23:00', a: '05:00' }] }], A.intentionLieu('club in cannes tonight'), 'club in cannes tonight', 6, () => ({ cls: 'ferme' }));
   assert.deepEqual(ferme.lieux.map((x) => x.n), ['Skyfall']); assert.equal(ferme.statuts.get(ferme.lieux[0]).cls, 'ferme'); assert.equal(ferme.fermes, 1);
-  assert.match(app, /\(aucunOuvert && \(lieux\.length \|\| pi\.fermes\)/);
+  assert.match(app, /\(ouverture && \(lieux\.length \|\| pi\.fermes\)/);
   const l = A.soireesCouche(ITEMS, 'boite samedi soir', { ...CTX, max: 50, nomsClubs: noms });
   assert.equal(l[0].u, 'jimmyz-soir', JSON.stringify(l.map((x) => x.u)));
   assert.ok(l.some((x) => x.u === 'bandol'), 'les autres soirées du samedi restent');
@@ -133,7 +133,7 @@ test('panel24 5 : compteurs justes et pluriels (6 langues)', () => {
   assert.equal(c.length, 2); assert.equal(c.total, A.chercherSoireesRech(ITEMS, 'shatta', CTX).liste.length);
   // Panel tour 26 : même total, calculé par texteAnnonceCouche (soirées exactes + lieux + artistes ; sinon les rubriques).
   assert.match(app, /annoncer\(texteAnnonceCouche\(\{ soirees: soirees\.total \?\? soirees\.length, exactes: !soirees\.raison \|\| soirees\.raison === 'ville-precise', lieux: lieux\.length, repli: pi\.repli, ville: it\?\.villeNom, artistes: artistes\.length, pages: pages\.length(, [^}]*)? \}, L\)\);/); // panel tour 27 : + aucunOuvert, nourriture
-  assert.match(app, /const nS = r\.exactes && !r\.sansSoirees \? r\.soirees : 0, nL = \(r\.repli \|\| r\.aucunOuvert \? 0 : r\.lieux - \(r\.horsSaison \|\| 0\)\) \+ \(r\.ouvertsJour \|\| 0\), n = nS \+ nL \+ \(r\.artistes \|\| 0\);/ /* panel tour 27 */);
+  assert.match(app, /const nS = r\.exactes && !r\.sansSoirees \? r\.soirees : 0, nL = \(r\.repli \|\| r\.aucunOuvert \|\| r\.inconnus \? 0 : r\.lieux - \(r\.horsSaison \|\| 0\)\) \+ \(r\.ouvertsJour \|\| 0\), n = nS \+ nL \+ \(r\.artistes \|\| 0\);/ /* panel tour 27 */);
   assert.match(app, /texteRubriques\(L, r\.pages \|\| PAGES_PISTES\.length, \(r\.pages \|\| 0\) > 0\)/);
   assert.match(app, /b\.textContent = texteAutresLieux\(langueCourte\(\), reste\);/);
   assert.doesNotMatch(app, /'Pas de réponse directe, \{n\} rubriques proposées'/, 'plus de « 1 rubriques »');
