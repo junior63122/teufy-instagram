@@ -21,7 +21,12 @@ for (const f of pages) {
   if (!/http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'/.test(h) && !/404\.html$/.test(f)) ko(`${f} : pas de politique de sécurité (CSP) stricte`);
   if (/unsafe-eval/.test(h)) ko(`${f} : CSP autorise eval`);
   for (const s of h.match(/<script[^>]*>/g) || []) if (!SCRIPTS_OK.test(s)) ko(`${f} : script non autorisé ${s.slice(0, 60)}`);
-  const inline = (h.match(/<script>([^<]*)<\/script>/g) || []).filter((s) => s !== "<script>document.documentElement.classList.add('js')</script>"); if (inline.length) ko(`${f} : script en ligne inattendu ${inline[0].slice(0, 60)}`);
+  // 09/12/2026 (panel tour 26, CSS chargé sans bloquer) : un script en ligne n'est accepté que si son empreinte exacte (sha256) est
+  // dans la CSP de la page, comme le navigateur l'exige ; un script injecté n'y serait pas et resterait signalé.
+  const csp = (h.match(/http-equiv="Content-Security-Policy" content="([^"]*)"/) || [])[1] || '';
+  const hache = (c) => `'sha256-${require('crypto').createHash('sha256').update(c, 'utf8').digest('base64')}'`;
+  const inline = (h.match(/<script>([^<]*)<\/script>/g) || []).filter((s) => s !== "<script>document.documentElement.classList.add('js')</script>")
+    .filter((s) => !csp.includes(hache(s.slice('<script>'.length, -'</script>'.length)))); if (inline.length) ko(`${f} : script en ligne inattendu ${inline[0].slice(0, 60)}`);
   if (/\son[a-z]+="/i.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) ko(`${f} : attribut d'événement (on…=) dans le HTML`);
   if (/javascript:/i.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) ko(`${f} : lien javascript:`);
   for (const a of h.match(/<a [^>]*target="_blank"[^>]*>/g) || []) if (!/rel="[^"]*noopener/.test(a)) ko(`${f} : lien externe sans noopener ${a.slice(0, 80)}`);
