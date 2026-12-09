@@ -31,7 +31,7 @@ test('panel6 : petite vignette des listes = date courte + style + lieu (6 langue
   const petit = sansCommentaires.slice(sansCommentaires.lastIndexOf('@container vt (max-width:170px){\n'));
   assert.match(petit, /\.vtypo \.vt-haut,\.vtypo \.vt-bas\{display:flex\}/);
   assert.match(petit, /\.vtypo \.vt-court\{display:block/);
-  assert.match(petit, /\.vtypo \.vt-lieu\{font-size:\.6875rem/, 'lieu lisible (11 px)');
+  assert.match(petit, /\.vtypo \.vt-lieu\{font-size:\.75rem/, 'lieu lisible (12 px, panel tour 9)');
 });
 
 test('panel6 : carte crème contrastée (bloc corail et cadre nuit), jamais crème sur crème', () => {

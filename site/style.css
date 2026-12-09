@@ -423,6 +423,11 @@ html{overflow-x:clip}
 .ligne{display:inline-block;font-size:0.75rem;font-weight:800;border-radius:6px;padding:2px 7px;margin-inline-end:6px;background:#ffffff1f}
 .ligne.tram{background:#1f5be0;color:#fff}.ligne.train{background:var(--creme);color:var(--nuit)}.ligne.bus{background:#127a3c;color:#fff}.ligne.velo{background:#ffc93c;color:var(--nuit)}.ligne.taxi{background:#ffd600;color:var(--nuit)}
 .y-note{font-size:0.8125rem;opacity:.75}
+/* 09/12/2026 (panel tour 9) : infos non précisées et accès fauteuil sur deux lignes distinctes, lisibles (15 px). */
+.y-note.infos-nc{font-size:0.9375rem;opacity:.9;line-height:1.5}
+.infos-nc .nc-ligne{display:block}
+.infos-nc .nc-ligne+.nc-ligne{margin-top:6px}
+.infos-nc b{font-weight:700}
 .fiche-infos .rentrer-haut{margin:-4px 0 4px;padding:10px 14px;border-radius:12px;background:#ffffff0d;opacity:.9} /* panel tour 4 : « Pour rentrer » remonté */
 .y-aller .rentrer-bas{display:none}
 @media(min-width:860px){.fiche-infos .rentrer-haut{display:none}.y-aller .rentrer-bas{display:block}}
@@ -2132,7 +2137,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 .pas-ce-soir .pcs-lieux .fiche-lieu.lieu-mini:hover{background:#ffffff0f}
 .pas-ce-soir .pcs-lieux .lieu-mini img{width:72px;height:72px;border-radius:16px;object-fit:cover;background:#ffffff14;box-shadow:0 10px 22px -10px #000,0 0 0 1px #ffffff1f}
 .pas-ce-soir .pcs-lieux .lieu-mini>span{width:100%;gap:3px}
-.pas-ce-soir .pcs-lieux .lieu-mini small{font-size:0.6875rem;letter-spacing:.05em;line-height:1.3}
+.pas-ce-soir .pcs-lieux .lieu-mini small{font-size:0.75rem;letter-spacing:.05em;line-height:1.3}
 .pas-ce-soir .pcs-lieux .lieu-mini b{font-size:1.0625rem;line-height:1.2}
 .pas-ce-soir .pcs-lieux .lieu-statut{margin-top:4px;padding:0;background:none;border-radius:0;gap:6px;font-size:0.8125rem;line-height:1.3;max-width:100%;align-items:flex-start}
 .pas-ce-soir .pcs-lieux .lieu-statut::before{margin-top:.32em;flex:none}
@@ -2172,7 +2177,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 .vtypo .vt-style{display:block;font-family:var(--titre);font-weight:800;font-stretch:80%;text-transform:uppercase;font-size:min(calc(var(--k) * 1cqw),calc(var(--k) * .8cqh));line-height:.86;letter-spacing:-.025em;overflow-wrap:break-word;hyphens:manual;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding-block:.14em .04em;margin:auto 0 3cqmin}
 .vtypo .vt-bas{display:flex;flex-direction:column;gap:1.6cqmin;padding-top:3cqmin;border-top:2px solid var(--vt-accent)}
 .vtypo .vt-nom{font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:max(.8125rem,min(6.2cqw,10cqh));line-height:1.02;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
-.vtypo .vt-lieu{display:flex;align-items:center;gap:2cqw;font-weight:700;font-size:max(.6875rem,min(3.9cqw,7cqh));color:var(--vt-doux)}
+.vtypo .vt-lieu{display:flex;align-items:center;gap:2cqw;font-weight:700;font-size:max(.75rem,min(3.9cqw,7cqh));color:var(--vt-doux)}
 .vtypo .vt-lieu span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .vtypo .vt-lieu img{width:max(20px,7cqw);height:max(20px,7cqw);border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px var(--vt-trait)}
 .affiche.sans .vignette.vtypo,.affiche-fiche .vignette.vtypo{padding:clamp(12px,7%,30px)}
@@ -2217,10 +2222,10 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
   .vtypo .vt-haut,.vtypo .vt-bas{display:flex}
   .vtypo .vt-haut{padding:0;min-height:0}
   .vtypo .vt-num,.vtypo .vt-date,.vtypo .vt-nom,.vtypo .vt-echo,.vtypo .vt-lieu img{display:none}
-  .vtypo .vt-court{display:block;font-weight:800;font-size:.6875rem;line-height:1.1;letter-spacing:.06em;text-transform:uppercase;color:var(--vt-accent)}
+  .vtypo .vt-court{display:block;font-weight:800;font-size:.75rem;line-height:1.1;letter-spacing:.06em;text-transform:uppercase;color:var(--vt-accent)}
   .vtypo .vt-style{font-size:min(calc(var(--k) * 1.05cqw),calc(var(--k) * .9cqh),2rem);text-align:start;margin:0}
   .vtypo .vt-bas{gap:0;padding-top:5px;border-top-width:1.5px}
-  .vtypo .vt-lieu{font-size:.6875rem;line-height:1.15;color:var(--vt-texte)}
+  .vtypo .vt-lieu{font-size:.75rem;line-height:1.15;color:var(--vt-texte)}
   .vtypo .vt-lieu span{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 }
 /* Arabe : le cœur des favoris est posé sur le coin haut droit de la vignette ; la date courte passe à gauche. */

@@ -105,7 +105,7 @@ test('panel5 : accès fauteuil dit honnêtement (pas encore relevé, appeler le 
   for (const l of LANGUES) {
     assert.ok(TXT[l].accesNC && TXT[l].finSoiree && TXT[l].finNC, l);
     const m = main(fiche(S, l));
-    assert.match(m, new RegExp(`${TXT[l].accesFauteuil}\\s?:\\s?${TXT[l].accesNC}`), l);
+    assert.match(m, new RegExp(`${TXT[l].accesFauteuil}(?:<\\/b>)?\\s?:\\s?${TXT[l].accesNC}`), l);
     assert.ok(m.includes(esc(TXT[l].ncFin)), l);
   }
 });
