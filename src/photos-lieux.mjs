@@ -117,7 +117,14 @@ export function photoLieuValidee(fichier, { liste = photosValidees(), refusees =
 // ne voit ni l'alcool ni toujours le texte. Une photo de lieu ne sert sur une soirée (carte, fiche, image de partage) que si elle a
 // été VÉRIFIÉE à l'œil (« validees » : vraie photo, aucun alcool au premier plan, aucun texte daté) ; sinon la soirée garde son billet
 // typographique. Règle dans le code : une nouvelle photo relevée par le robot n'est jamais montrée avant d'être vérifiée.
-export const photoLieuPourSoiree = (fichier, opts = {}) => !!fichier && !!photoLieuValidee(fichier, opts);
+// Lot vérité (09/12/2026 : une assiette de pâtes, validée pour /restaurants/, seul visuel du réveillon du Magnolia Café) : une photo
+// validée avec « soiree »: false (plat, menu, vitrine) sert pour l'adresse, jamais comme visuel d'une soirée.
+export const photoLieuPourSoiree = (fichier, opts = {}) => {
+  if (!fichier || !photoLieuValidee(fichier, opts)) return false;
+  const e = empreintePhoto(path.isAbsolute(fichier) ? fichier : path.join(ROOT, fichier));
+  const x = (opts.liste || photosValidees()).find((r) => ecartEmpreintes(r.empreinte, e) <= ECART_MAX);
+  return !x || x.soiree !== false;
+};
 
 // Panel tour 21 (6e tour : /restaurants/ et /manger-tard/ sans aucune vraie photo) : photo d'une adresse tirée des publications de
 // SON compte Instagram vérifié (site/lieux/<compte>-couv.jpg, -couv2, -couv3, relevées par outils/images-lieux.mjs), montrée
