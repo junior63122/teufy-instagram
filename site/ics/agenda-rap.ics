@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:gare-croisette-week-of-parties-2026-12-10@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261210T170000Z
 DTEND:20261210T220000Z
 SUMMARY:Gare Croisette – Week of Parties
 LOCATION:Gare Maritime de Cannes\, Cannes
-DESCRIPTION:Une semaine de folie à la Gare Maritime : afterwork\, karaoké
- \, drag‑DJ set et festival créateurs\, tout gratuit à Cannes !\nFich
- e et billets : https://teufyparty.com/soiree/gare-croisette-week-of-partie
- s-2026-12-10/\nVia Teufy @teufy_official
+DESCRIPTION:Une semaine à la Gare Maritime : afterwork\, karaoké\, drag
+ ‑DJ set et festival créateurs\, tout gratuit à Cannes.\nFiche et bille
+ ts : https://teufyparty.com/soiree/gare-croisette-week-of-parties-2026-12-
+ 10/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/gare-croisette-week-of-parties-2026-12-10
  /
 BEGIN:VALARM
@@ -28,11 +28,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261211T190000Z
 DTEND:20261212T000000Z
 SUMMARY:BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-LOCATION:Le 109 – Frigo 16\, Nice
+LOCATION:Frigo 16\, Nice
 DESCRIPTION:Brodinski et le Lariate Club fusionnent techno sombre et trap a
  u Frigo 16.\nFiche et billets : https://teufyparty.com/soiree/brodinski-to
  bhi-tm-et-friends-lariate-club-2026-12-11/\nVia Teufy @teufy_official
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soiree-etudiante-fac-de-medecine-2026-12-11@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261211T220000Z
 DTEND:20261212T030000Z
 SUMMARY:Soirée étudiante Fac de Médecine
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:le-mome-et-adame-2026-12-18@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
 SUMMARY:LE MOME & ADAME
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:more-than-dream-2026-12-18@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261218T230000Z
 DTEND:20261219T040000Z
 SUMMARY:More Than Dream
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:damn-peach-x-cafe-toulonnais-2026-12-19@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261219T180000Z
 DTEND:20261219T230000Z
 SUMMARY:Damn Peach X Café Toulonnais
@@ -113,8 +113,24 @@ DESCRIPTION:Ce soir : Damn Peach X Café Toulonnais
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nice-new-year-s-eve-2026-2027-2026-12-31@teufy
+DTSTAMP:20261209T013118Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Nice New Year's Eve 2026-2027
+LOCATION:La Chapa\, Nice
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/nice-new-year-
+ s-eve-2026-2027-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : Nice New Year's Eve 2026-2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:new-year-s-eve-bar-crawl-party-nice-2026-12-31@teufy
-DTSTAMP:20261208T235447Z
+DTSTAMP:20261209T013118Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:New Year’s Eve Bar Crawl Party Nice
@@ -128,22 +144,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : New Year’s Eve Bar Crawl Party Nice
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nice-new-year-s-eve-2026-2027-2026-12-31@teufy
-DTSTAMP:20261208T235447Z
-DTSTART:20261231T200000Z
-DTEND:20270101T010000Z
-SUMMARY:Nice New Year's Eve 2026-2027
-LOCATION:La Chapa\, Nice
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/nice-new-year-
- s-eve-2026-2027-2026-12-31/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-2026-12-31/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Nice New Year's Eve 2026-2027
 END:VALARM
 END:VEVENT
 END:VCALENDAR
