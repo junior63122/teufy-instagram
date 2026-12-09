@@ -39,7 +39,7 @@ test('panel27 2 : une phrase qui contredit le prix ou l\'heure de la tête de fi
 test('panel27 3 : sans organisateur, la fiche dit « Au programme de <lieu> » même hors de la base des lieux', () => {
   const s = { nom: "Rim'K", lieu: 'El Mediator', ville: 'Perpignan', jour: '2026-12-18' };
   const html = lienOrganisateur({ t: TXT.fr, s, L: null });
-  assert.match(html, /Au programme d&#39;El Mediator/); // panel tour 28 : élision devant voyelle
+  assert.match(html, /Tu organises cette soirée \?/); // panel tour 31 : le lieu est déjà sur la carte, pas d'étiquette « Au programme de » vide
   assert.doesNotMatch(html, /non précisé/);
   assert.equal(lieuProgramme({ lieu: 'Nice', ville: 'Nice' }), '');
   assert.equal(lieuProgramme({ lieu: '12 rue de France', ville: 'Nice' }), '');

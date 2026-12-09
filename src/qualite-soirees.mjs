@@ -815,3 +815,11 @@ export function memeAffichePresDeDates(soirees = []) {
   }
   return out;
 }
+
+// Panel tour 31 (concurrents : Jimmy'z « avec un booking fee de 150 € » dans le texte, « Prix non communiqué » en tête) : un montant
+// qui n'est pas le prix d'entrée (frais de réservation de table, minimum de consommation) n'est jamais écrit dans la présentation :
+// la proposition part (la phrase reste), ou la phrase entière si elle n'est que ce montant. Le prix « dès X € » ne vient jamais de là.
+const FRAIS_ANNEXES = String.raw`(?:booking\s+fees?|frais\s+de\s+(?:r[ée]servation|dossier)|minimum\s+de\s+consommation|minimum\s+spend|r[ée]servation\s+de\s+table|table\s+(?:minimum|vip))`;
+const RE_CLAUSE_FRAIS = new RegExp(String.raw`\s*,?\s*(?:avec|et|plus)\s+(?:un|une|des|le|la|les)?\s*${FRAIS_ANNEXES}\s+(?:de|d['’]|à|:)?\s*\d[\d\s.,]*\s?(?:€|euros?)`, 'gi');
+const RE_FRAIS = new RegExp(`${FRAIS_ANNEXES}[^.!?]*\\d[^.!?]*(?:€|euros?)|\\d[^.!?]*(?:€|euros?)[^.!?]*${FRAIS_ANNEXES}`, 'i');
+export const sansFraisAnnexes = (texte = '') => String(texte || '').replace(RE_CLAUSE_FRAIS, '').split(/(?<=[.!?])\s+/).filter((p) => !RE_FRAIS.test(p)).join(' ').trim();

@@ -1415,13 +1415,29 @@ export function sansAlcoolTexte(s = '') {
 }
 const NOUVEL_AN_ACTU = /nouvel[- ]an|r[ée]veillon|new year|\bnye\b|saint[- ]sylvestre/i;
 const WEEKEND_REPETE = /\bchaque\s+(?:vendredi|samedi|week-?end)|\bles\s+vendredis\s+et\s+samedis\b|\btous\s+les\s+(?:vendredis|samedis|week-?ends)\b/i;
+const MOIS_ACTU = 'janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre';
+const RE_DATE_ACTU = new RegExp(String.raw`\b(\d{1,2})(?:er)?\s+(${MOIS_ACTU})\b`, 'gi');
+const SOIREES_NOUVEL_AN = /(?:\b(?:des|les|ses|sa|une|la)\s+)?soir[ée]es?\s+(?:nocturnes?\s+)?(?:du|de)\s+(?:nouvel[- ]an|r[ée]veillon|new year'?s? eve)\s*,?\s+et\s+/gi;
+/** Panel tour 31 : actu qui écrit une date précise (« le 11 décembre ») sans jamais le 31/12, le 1/1 ni la Saint-Sylvestre, mais
+ *  parle d'un Nouvel An : le Nouvel An n'est pas daté, il est retiré (titre, chapô, paragraphes). Renvoie false (rien à faire),
+ *  le texte corrigé, ou null si le titre ne parle que du Nouvel An (actu écartée). */
+export function nouvelAnSansDate({ titre = '', chapo = '', paragraphes = [] } = {}) {
+  const tout = [titre, chapo, ...paragraphes].join(' ');
+  if (!NOUVEL_AN_ACTU.test(tout) || /saint[- ]sylvestre/i.test(tout)) return false;
+  const dates = [...tout.matchAll(RE_DATE_ACTU)].map((m) => [+m[1], sansAccent(m[2]).slice(0, 3)]);
+  if (!dates.length || dates.some(([j, m]) => (j === 31 && m === 'dec') || (j === 1 && m === 'jan'))) return false;
+  const net = (x) => String(x).replace(SOIREES_NOUVEL_AN, '').replace(/\s{2,}/g, ' ').trim();
+  const t = net(titre), c = net(chapo);
+  if (NOUVEL_AN_ACTU.test(t)) return null;
+  return { titre: t, chapo: NOUVEL_AN_ACTU.test(c) ? '' : c, paragraphes: paragraphes.filter((p) => !NOUVEL_AN_ACTU.test(p)) };
+}
 export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
   // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).
   const freq = new Map(); for (const a of actus) for (const x of nomsTitre(a.titre)) freq.set(x, (freq.get(x) || 0) + 1);
   const frequents = new Set([...freq].filter(([, n]) => n >= 3).map(([x]) => x));
   for (const a0 of actus) {
-    const titre = String(a0.titre || ''), chapo = String(a0.chapo || ''), paras = (a0.paragraphes || []).map(String);
+    let titre = String(a0.titre || ''), chapo = String(a0.chapo || ''), paras = (a0.paragraphes || []).map(String);
     const tete = `${titre} ${chapo}`, tout = `${tete} ${paras.join(' ')}`;
     const ecarte = (raison) => ecartees.push({ titre, id: a0.id, raison });
     if (a0.type !== 'actu') {
@@ -1437,6 +1453,11 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     if (NOUVEL_AN_ACTU.test(tout) && WEEKEND_REPETE.test(tout) && !/\b31\b|saint[- ]sylvestre/i.test(tout)) { ecarte('Nouvel An annoncé chaque week-end (contradiction)'); continue; }
     const r = retirees.find((x) => actuSurSoireeRetiree(a0, x));
     if (r) { ecarte(`soirée retirée (${r.nom || r.url})`); continue; }
+    // Panel tour 31 (concurrents : actu Naya « soirées du Nouvel An » alors que l'affiche annonce un showcase d'Alonzo le 11/12) :
+    // une actu qui écrit une date précise, autre que le 31/12 ou le 1/1, ne parle pas d'un Nouvel An sans date (nouvelAnSansDate).
+    const nd = nouvelAnSansDate({ titre, chapo, paragraphes: paras });
+    if (nd === null) { ecarte('Nouvel An sans date, autre date annoncée'); continue; }
+    if (nd) { titre = nd.titre; chapo = nd.chapo; paras = nd.paragraphes; }
     // Fausse rareté (« les places sont limitées ») et âge inventé : la phrase part, l'actu reste.
     // Panel tour 13 : phrases de remplissage retirées, villes déformées corrigées, dates relatives remplacées par la date.
     const net = (s) => sansDatesRelatives(corrigerVilles(s), a0.date);
