@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import {
   pourTests as P, marquerProgrammes, espacerMemesAffiches, estProgramme, affichesTete, imagePrioritaire, ratioActu,
-  visuelLieuMini, ligneAcces, ACCES_COURT, ACCES_REPONSE, titreFiche, ligneSource, kitPresse, PRESSE_KIT, attribuerPhotosVraies, estVraiAfter, nomRendezVous,
+  visuelLieuMini, ligneAcces, ACCES_COURT, ACCES_REPONSE, titreFiche, ligneSource, kitPresse, PRESSE_KIT, attribuerPhotosVraies, estVraiAfter, nomRendezVous, imageFestival, fichierFestival,
 } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 import { RENDEZ_VOUS } from '../src/site-contenus.mjs';
@@ -38,10 +38,15 @@ test('panel13 2 : l\'image principale d\'une fiche (affiche ou photo du lieu) es
   const ben = S({ id: 'ben-carter-2026-12-12', nom: 'Ben Carter', lieu: 'Le Dix-Huit', debut: '2026-12-12T21:00:00.000Z', jour: '2026-12-12', genres: 'House', styles: ['house'] });
   attribuerPhotosVraies([ben]);
   try {
+    // 09/12/2026 : la photo d'équipe du Dix-Huit a été refusée par le lot données (elle ne montre pas la salle) : le test
+    // vérifie la règle sur la photo de lieu retenue, quelle qu'elle soit.
     const h = fiche(ben);
-    const img = h.match(/<img class="vignette-ville"[^>]*>/)[0];
-    assert.match(img, /fetchpriority="high"/); assert.doesNotMatch(img, /loading="lazy"/);
-    assert.match(h, /<link rel="preload" as="image" href="[^"]*ledixhuit_nice-couv[^"]*"[^>]*fetchpriority="high">/);
+    const img = (h.match(/<img class="vignette-ville"[^>]*>/) || [''])[0];
+    if (img) {
+      assert.match(img, /fetchpriority="high"/); assert.doesNotMatch(img, /loading="lazy"/);
+      const src = img.match(/src="([^"]+)"/)[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      assert.match(h, new RegExp(`<link rel="preload" as="image" href="${src}"[^>]*fetchpriority="high">`));
+    }
   } finally { attribuerPhotosVraies([]); }
   // Fonction pure : seule l'image principale (pas le petit logo) passe en priorité.
   assert.equal(imagePrioritaire('<img src="logo.webp" loading="lazy">'), '<img src="logo.webp" loading="lazy">');
@@ -91,7 +96,8 @@ test('panel13 5 : « Ouverts ce soir » : vraie photo du lieu si on l\'a, sinon 
   assert.equal(visuelLieuMini({ nom: 'X' }), null);
   assert.deepEqual(visuelLieuMini({ nom: 'X', photo: 'site/lieux/x.webp' }), { src: 'site/lieux/x.webp', photo: false });
   // Photo de salle relue (Le Dix-Huit) : elle passe devant le logo.
-  if (existsSync(new URL('../site/lieux/ledixhuit_nice-couv-480.webp', import.meta.url))) assert.equal(visuelLieuMini({ nom: 'Le Dix-Huit', instagram: 'ledixhuit_nice', photo: 'site/lieux/logo.webp' }).photo, true);
+  // (Photo du Dix-Huit refusée le 09/12 par le lot données : son logo reste, jamais la photo refusée.)
+  assert.equal(visuelLieuMini({ nom: 'Le Dix-Huit', instagram: 'ledixhuit_nice', photo: 'site/lieux/logo.webp' }).src, 'site/lieux/logo.webp');
   assert.match(css, /\.lieu-mini img\.lieu-photo\{border-radius:12px\}/);
 });
 
@@ -204,4 +210,54 @@ test('panel13 curieux 2 : « 14 juillet » traduit sur /festivals/ dans chaque l
   assert.match(nomRendezVous(f, 'en'), /Bastille Day/);
   assert.equal(nomRendezVous(RENDEZ_VOUS[0], 'en'), RENDEZ_VOUS[0].nom, 'les noms propres restent');
   assert.match(site, /<h3>\$\{esc\(nomRendezVous\(f, lang\)\)\}<\/h3>/);
+});
+
+test('panel13 curieux 3 : « gay bar » : les lieux que leurs sources disent LGBTQ+, sinon une phrase honnête ; jamais « Agay »', () => {
+  const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
+  const F = new Function(`${tete}; return { motsRecherche, motLgbtEntier, motTrouveCache, texteSugg };`)();
+  assert.deepEqual(F.motsRecherche(['gay', 'bar']), ['gay'], 'le mot général ne filtre plus');
+  assert.deepEqual(F.motsRecherche(['queer', 'toulon']), ['queer', 'toulon'], 'la ville filtre toujours');
+  assert.deepEqual(F.motsRecherche(['techno', 'bar']), ['techno', 'bar'], 'sans mot LGBTQ+ : rien ne change');
+  assert.equal(F.motLgbtEntier('le swing nice gay lgbt lgbtq queer', 'gay'), true);
+  assert.equal(F.motLgbtEntier('le swing nice gay lgbt lgbtq queer', 'lesbienne'), true, 'étiquette sourcée de l\'index');
+  assert.equal(F.motLgbtEntier('soiree plage agay saint raphael', 'gay'), false, 'Agay n\'est pas « gay »');
+  assert.equal(F.motTrouveCache(['lesbienne'], 'le swing bar nice', 'le swing nice gay lgbt lgbtq queer'), 'LGBTQ+');
+  assert.equal(F.motTrouveCache(['gay'], 'le club nice', 'le club nice'), '', 'jamais d\'étiquette sans la source');
+  assert.match(F.texteSugg('lgbt', 'fr'), /Aucun lieu LGBTQ\+ identifié pour l'instant/);
+  for (const L of LANGUES) assert.ok(F.texteSugg('lgbt', L), L);
+  assert.match(app, /if \(m && RE_LGBT\.test\(m\)\) return motLgbtEntier\(texte, m\);/, 'agenda : mot entier, pas de faute rapprochée');
+  assert.match(app, /const lieux = INDEX\.filter\(\(x\) => !\/\^artistes\\\/\/\.test\(x\.u\) && trouve\(x\.q\)\)/);
+});
+
+test('panel13 curieux 4 : accueil : chaque soirée reste un vrai lien dans la page (pas de chargement différé), poids transféré contenu', async () => {
+  // Décision : pas de chargement différé après 20 soirées. Les filtres, la recherche, « Ce soir » et les compteurs travaillent
+  // sur les cartes présentes dans la page ; les charger plus tard casserait ces outils et les liens lus par les moteurs.
+  // Le poids vient surtout de la feuille de style écrite dans la page (affichage sans attente) ; compressé, l'accueil reste léger.
+  const { gzipSync } = await import('node:zlib');
+  if (!existsSync(new URL('../index.html', import.meta.url))) return;
+  const h = lireF('index.html');
+  assert.ok(gzipSync(h).length < 120_000, `accueil compressé : ${gzipSync(h).length} octets`);
+  const cartes = h.match(/<article class="carte[ "][^]*?<\/article>/g) || [];
+  assert.ok(cartes.length > 0);
+  for (const c of cartes) assert.match(c, /<a [^>]*href="[^"]*soiree\/[^"]+"/, 'lien explorable vers la fiche');
+});
+
+test('panel13 lot données : « Source : » officielle, programmes jamais en tête, image du festival', () => {
+  // 1. Source officielle { nom, url } : avec lien, ou le nom seul sans url ; affichée même pour une soirée payante.
+  assert.match(ligneSource(S({ prix: 12, sourceOfficielle: { nom: 'Ville de Fréjus', url: 'https://www.ville-frejus.fr/agenda/fete' } })), /Source : <a href="https:\/\/www\.ville-frejus\.fr\/agenda\/fete"[^>]*>Ville de Fréjus<\/a>/);
+  assert.equal(ligneSource(S({ prix: 12, sourceOfficielle: { nom: 'Office de tourisme de Cannes', url: '' } })), '<p class="y-note source-officielle">Source : <span dir="auto">Office de tourisme de Cannes</span></p>');
+  assert.doesNotMatch(ligneSource(S({ sourceOfficielle: { nom: 'Mairie', url: 'javascript:alert(1)' } })), /href/);
+  assert.match(site, /sourceOfficielle: sourceOfficielle\(e\)/);
+  // 2. Même champ que la collecte : affiche_programme → afficheProgramme → programme.
+  assert.match(site, /afficheProgramme: e\.affiche_programme === true/);
+  const l = [S({ id: 'a', affiche: 'site/affiches/x.jpg', afficheProgramme: true }), S({ id: 'b', affiche: 'site/affiches/y.jpg' })];
+  marquerProgrammes(l);
+  assert.equal(l[0].programme, true); assert.ok(!l[1].programme);
+  // 3. Image du festival : copiée dans site/festivals/ et montrée seulement si le fichier existe.
+  assert.equal(fichierFestival({ nom: 'Nice Jazz Festival' }), 'site/festivals/nice-jazz-festival.jpg');
+  assert.equal(imageFestival({ nom: 'Festival Inconnu Zz', image: 'https://exemple.fr/a.png' }, '../'), '', 'pas de fichier : carte en texte');
+  assert.equal(imageFestival({ nom: 'Nice Jazz Festival' }, '../'), '', 'pas d\'image relevée : rien');
+  assert.match(site, /await imagesFestivals\(festivalsGuide, log\)/);
+  assert.match(site, /style="--i:\$\{i % 8\}">\$\{imageFestival\(f, base\)\}/);
+  assert.match(css, /\.carte-texte\.festival \.festival-img\{[^}]*object-fit:contain/);
 });

@@ -60,9 +60,8 @@ test('panel12 4 : sans affiche, la vraie photo du lieu (Le Dix-Huit) avant la ca
   const ben = S({ id: 'ben-carter-2026-12-12', nom: 'Ben Carter', lieu: 'Le Dix-Huit', debut: '2026-12-12T21:00:00.000Z', jour: '2026-12-12', genres: 'House', styles: ['house'] });
   const autre = S({ id: 'autre-dix-huit-2026-12-19', nom: 'Autre', lieu: 'Le Dix-Huit', debut: '2026-12-19T21:00:00.000Z', jour: '2026-12-19', genres: 'House', styles: ['house'] });
   attribuerPhotosVraies([autre, ben]);
-  assert.equal(imagePartage(ben), 'site/lieux/ledixhuit_nice-couv.jpg');
-  assert.match(P.vignette(ben, '../', t, 'fr'), /ledixhuit_nice-couv-800\.webp/);
-  // La même photo (couv2 = même image) ne revient pas sur une autre soirée.
+  // Panel tour 13 (lot données) : cette photo est une photo d'équipe posée, pas la salle : refusée, elle ne revient sur aucune soirée.
+  assert.doesNotMatch(P.vignette(ben, '../', t, 'fr'), /ledixhuit_nice-couv/);
   assert.doesNotMatch(P.vignette(autre, '../', t, 'fr'), /ledixhuit_nice-couv/);
   attribuerPhotosVraies([]);
 });

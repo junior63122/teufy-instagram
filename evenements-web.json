@@ -1910,7 +1910,7 @@
       "city": "Nice",
       "address": "",
       "url": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/FRIGO16-SAISON_sept-dec_2026-cover-3000x1000_qi4spw",
+      "image": "https://www.panda-events.com/wp-content/uploads/2026/10/069E1914-4837-4E75-81EB-9BE345ACF21B.png",
       "price": 12,
       "tags": [
         "reggaeton",
@@ -1958,12 +1958,14 @@
         "panda-events.com",
         "Shotgun Live",
         "Shotgun",
-        "Shotgun live (Facebook post)"
+        "Shotgun live (Facebook post)",
+        "https://www.panda-events.com/evenement/zona-de-perreo-2/"
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
-      "styles_web": true
+      "styles_web": true,
+      "_note": "Affiche officielle reprise le 09/12/2026 (panel tour 13) de la page de l'organisateur Panda Events (https://www.panda-events.com/evenement/zona-de-perreo-2/, balise og:image, robots.txt respecté) : samedi 19 décembre, 20h00-2h00, Frigo 16 ; l'ancienne image était la bannière de saison du Frigo 16."
     },
     {
       "source": "web",
@@ -3114,12 +3116,12 @@
       "source": "web",
       "source_site": "Estérel Côte d'Azur",
       "name": "Électro Party DJ de Noël",
-      "start": "2026-12-19T17:00:00.000Z",
+      "start": "2026-12-19T18:00:00.000Z",
       "venue": "Place Jean Camille Formigé",
       "city": "Fréjus",
       "address": "",
-      "url": "",
-      "image": "https://www.ville-frejus.fr/wp-content/uploads/2026/11/noel-aff.webp",
+      "url": "https://www.esterel-cotedazur.com/fiches/electro-party-de-noel/",
+      "image": "https://www.esterel-cotedazur.com/wp-content/uploads/external/1813f0aa3d258bcfc814a30c84ca4c6e-43879904-710x1000.png",
       "price": 0,
       "tags": [
         "Électro",
@@ -3128,7 +3130,7 @@
         "EDM",
         "Club House"
       ],
-      "description": "Fréjus installe une ambiance clubbing en plein air avec l'Électro Party DJ sur la place Formigé. Plusieurs DJs invités prennent le contrôle des platines pour envoyer du gros son club house et dance de 18h00 à minuit. Des animations lumineuses accompagnent la fête au milieu du village d'hiver. C'est l'occasion parfaite de te chauffer gratuitement un samedi soir entre potes.",
+      "description": "Fréjus installe une ambiance clubbing en plein air avec l'Électro Party DJ sur la place Formigé. Plusieurs DJs invités prennent le contrôle des platines pour envoyer du gros son club house et dance de 19h00 à minuit. Des animations lumineuses accompagnent la fête au milieu du village d'hiver. C'est l'occasion parfaite de te chauffer gratuitement un samedi soir entre potes.",
       "public_cible": 0.8,
       "confiance": 0.9,
       "buzz": 0.6,
@@ -3145,7 +3147,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "styles_web": true
+      "styles_web": true,
+      "end": "2026-12-19T23:00:00.000Z",
+      "lien_verifie": "https://www.esterel-cotedazur.com/fiches/electro-party-de-noel/",
+      "_note": "Corrigée le 09/12/2026 (panel tour 13) : 19h00 à minuit d'après l'affiche officielle de la Ville de Fréjus et l'horaire d'ouverture de la fiche Estérel Côte d'Azur ; affiche officielle de la soirée (l'ancienne image était celle de tout « Fréjus vive Noël »)."
     },
     {
       "source": "web",
@@ -3382,12 +3387,12 @@
       "source": "web",
       "source_site": "Ville de Fréjus / Estérel Côte d'Azur",
       "name": "Soirée Années 80 : Fréjus remonte le temps !",
-      "start": "2026-12-12T17:00:00.000Z",
+      "start": "2026-12-12T18:00:00.000Z",
       "venue": "Place Jean Camille Formigé",
       "city": "Fréjus",
       "address": "",
-      "url": "",
-      "image": "https://www.esterel-cotedazur.com/wp-content/uploads/external/64057245c95e223bff6c52deff8d4c9c-43642254-1600x741.png",
+      "url": "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
+      "image": "https://www.esterel-cotedazur.com/wp-content/uploads/external/64057245c95e223bff6c52deff8d4c9c-43642254-710x1000.png",
       "price": 0,
       "tags": [
         "Années 80",
@@ -3399,7 +3404,7 @@
         "disco",
         "retro"
       ],
-      "description": "La place Formigé devient un grand dancefloor à ciel ouvert le temps d'une soirée consacrée aux tubes cultes des années 80. Au programme, des DJ sets enchaînant pop-rock, synthpop et disco de 18h00 à minuit. Le look rétro est vivement recommandé pour profiter de l'ambiance et des chalets gourmands aux alentours. L'entrée est totalement gratuite et ouverte à tous.",
+      "description": "La place Formigé devient un grand dancefloor à ciel ouvert le temps d'une soirée consacrée aux tubes cultes des années 80. Au programme, des DJ sets enchaînant pop-rock, synthpop et disco de 19h00 à minuit. Le look rétro est vivement recommandé pour profiter de l'ambiance et des chalets gourmands aux alentours. L'entrée est totalement gratuite et ouverte à tous.",
       "public_cible": 0.6,
       "confiance": 0.95,
       "buzz": 0.55,
@@ -3416,7 +3421,10 @@
         "Ville de Fréjus / Estérel Côte d'Azur",
         "provence-alpes-cotedazur.com"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "end": "2026-12-12T23:00:00.000Z",
+      "lien_verifie": "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
+      "_note": "Corrigée le 09/12/2026 (panel tour 13) : 19h00 à minuit d'après l'affiche officielle et l'horaire d'ouverture de la fiche de l'office de tourisme Estérel Côte d'Azur (le texte de la même fiche dit 18h, contredit par les deux) ; affiche entière (710x1000) au lieu du bandeau rogné."
     },
     {
       "source": "web",

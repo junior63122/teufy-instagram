@@ -9,9 +9,10 @@ import { readFileSync } from 'node:fs';
 const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
 const css = readFileSync(new URL('../site/style.css', import.meta.url), 'utf8');
 const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
+const AIDES_LGBT = app.slice(app.indexOf('const RE_LGBT ='), app.indexOf('// (fin des aides de recherche LGBTQ+)'));
 const F = new Function(`${tete}; return { accordResultats, texteVoirPlus, texteSansFiltres, motTrouveCache, styleDeborde };`)();
 const norm = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
-const { contient, trouveTexte } = new Function('norm', `${app.slice(app.indexOf('  const proche = '), app.indexOf('  // Pertinence (08/12'))};return { contient, trouveTexte };`)(norm);
+const { contient, trouveTexte } = new Function('norm', `${AIDES_LGBT}\n${app.slice(app.indexOf('  const proche = '), app.indexOf('  // Pertinence (08/12'))};return { contient, trouveTexte };`)(norm);
 const LANGUES = ['fr', 'en', 'it', 'es', 'zh', 'ar'];
 
 test('panel7 : « résultat(s) » accordé au nombre, dans les 6 langues', () => {

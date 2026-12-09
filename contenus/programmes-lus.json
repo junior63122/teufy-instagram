@@ -1,0 +1,109 @@
+{
+ "_note": "Programmes de lieux relus à la main (lecture humaine de l'image, sans IA) quand la lecture automatique est tronquée (6 artistes au plus). Clé = nom du fichier de l'image (src/qualite-soirees.mjs, cleImage). « programme » : chaque date (nuit du programme) avec les artistes annoncés ce jour-là. Panel tour 13, 09/12/2026.",
+ "938665658_17941288554407529_6915036546820684335_n.jpg": {
+  "lieu": "L'Antre",
+  "titre": "prog /DÉCEMBRE 2026",
+  "relu_le": "2026-12-09",
+  "programme": [
+   {
+    "date": "2026-12-03",
+    "artistes": [
+     "JE-DIS-TECHNO"
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "artistes": [
+     "DUB COAST",
+     "MAGAM",
+     "LYFF"
+    ]
+   },
+   {
+    "date": "2026-12-05",
+    "artistes": [
+     "MOUSSAYON BALTAZ'ART",
+     "OHM RÉSONANCE"
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "artistes": [
+     "DJ K-NET"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "artistes": [
+     "JE-DIS-TECHNO"
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "artistes": [
+     "SHAÏ HULUD"
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "artistes": [
+     "OKILEBO",
+     "DJ RÉVOLTEK"
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "artistes": [
+     "DJ K-NET"
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "artistes": [
+     "JE-DIS-TECHNO"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "artistes": [
+     "CORE BACK",
+     "SPEEDYQ'S",
+     "ARMAGUET NAD"
+    ]
+   },
+   {
+    "date": "2026-12-19",
+    "artistes": [
+     "DÏDJØK",
+     "WADO"
+    ]
+   },
+   {
+    "date": "2026-12-20",
+    "artistes": [
+     "DJ K-NET"
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "artistes": [
+     "NIGHTCORE"
+    ]
+   },
+   {
+    "date": "2026-12-27",
+    "artistes": [
+     "MANSORY MUZIK"
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "artistes": [
+     "SKENO",
+     "K-NET",
+     "TRAKKASS"
+    ]
+   }
+  ]
+ }
+}

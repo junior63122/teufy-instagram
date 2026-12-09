@@ -144,18 +144,20 @@ test('panel5 7 : le programme du mois de L\'Antre n\'est pas l\'affiche de la X-
   const nightcore = { source: 'teufy', manuel: true, name: 'X-Mas Party by Nightcore', start: '2026-12-26T20:00:00.000Z', venue: 'L’Antre', city: 'Nice', image: IMG_PROGRAMME };
   const knet = { source: 'web', name: 'DJ K‑NET (after)', start: '2026-12-20T04:00:00.000Z', venue: 'L’Antre', city: 'Nice', image: IMG_PROGRAMME.replace('scontent-atl3-2', 'scontent-sjc3-1') };
   const seule = { source: 'shotgun', name: 'Autre soirée', start: '2026-12-19T20:00:00.000Z', venue: 'Frigo 16', city: 'Nice', image: 'https://assets.shotgun.live/image/upload/affiche.jpg' };
-  const [n, k, s] = affichesNonSpecifiques([nightcore, knet, seule], { posts: new Map() });
+  // Sans lecture du programme (relus: {}) : le programme n'est l'affiche d'aucune soirée.
+  const [n, k, s] = affichesNonSpecifiques([nightcore, knet, seule], { posts: new Map(), lecture: () => null, relus: {} });
   assert.equal(n.image, ''); assert.equal(n.affiche_non_specifique, IMG_PROGRAMME);
   assert.equal(k.image, '');
   assert.equal(s.image, seule.image);
   // Seule à utiliser l'image, mais l'image est un post « Décembre à L'Antre » du lieu : pas son affiche non plus.
   const legende = 'Décembre à L’Antre : \n\nUn mois de nuits entre techno, hard rave, psytrance, dub, house et tribe. Le club rouvre le samedi 26 pour une Xmas Party by Nightcore.';
-  const [n2] = affichesNonSpecifiques([nightcore], { posts: new Map([['938665658_17941288554407529_6915036546820684335_n.jpg', legende]]) });
+  const [n2] = affichesNonSpecifiques([nightcore], { posts: new Map([['938665658_17941288554407529_6915036546820684335_n.jpg', legende]]), lecture: () => null, relus: {} });
   assert.equal(n2.image, '');
   assert.ok(legendeProgramme('🗓️ NOVEMBER / WEEK 4\n\nDernière semaine du mois'));
   assert.ok(legendeProgramme('Jeudi 10 : before. Vendredi 11 : Kosma. Samedi 12 : Okilebo.'));
   assert.ok(!legendeProgramme('Samedi 26 décembre : X-Mas Party by Nightcore, hard techno et hard groove.'));
-  // Dans la chaîne complète (nettoyerSoirees), la fiche retombe sur la vignette.
-  const fin = nettoyerSoirees([nightcore, knet, seule]);
-  assert.equal(fin.find((e) => /Nightcore/.test(e.name)).image, '');
+  // Panel tour 13 : dans la chaîne complète (nettoyerSoirees), le programme relu à la main (contenus/programmes-lus.json) nomme
+  // « Xmas Party By NIGHTCORE » le samedi 26 : il illustre la soirée, marqué affiche_programme (jamais en grande image de tête).
+  const fin = nettoyerSoirees([nightcore, knet, seule]).find((e) => /Nightcore/.test(e.name));
+  assert.equal(fin.image, IMG_PROGRAMME); assert.equal(fin.affiche_programme, true);
 });

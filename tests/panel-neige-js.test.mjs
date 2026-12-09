@@ -9,6 +9,7 @@ const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
 const css = readFileSync(new URL('../site/style.css', import.meta.url), 'utf8');
 // Fonctions pures placées avant le corps du script (aucun accès à la page au chargement).
 const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
+const AIDES_LGBT = app.slice(app.indexOf('const RE_LGBT ='), app.indexOf('// (fin des aides de recherche LGBTQ+)'));
 const F = new Function(`${tete}; return { saisonDu, MOTIFS_SAISON, pageAgenda, distanceTexte, DUREE_DECOR, etatFlocon, creerFlocons, langueCourte, motVille, TEXTES_PAS_CE_SOIR, htmlPasCeSoir, langueProposee, TEXTES_LANGUE, depuisVisite, raccourcisRecherche, raccourciSeul, estAccueil };`)();
 const echap = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -130,11 +131,11 @@ test('recherche : « jazz » ne renvoie plus une soirée qui ne l\'affiche nulle
   const kevin = carte('kevin saura group le dix-huit nice jazz groove concert jazz fusion', 'Kevin Saura Group en concert Concert jazz fusion au Dix-Huit à Nice.');
   const roller = carte('roller disco frigo 16 nice acid tech house disco funk acid jazz hip-hop roller', 'Acid · Tech House · Disco House Roller Disco - Gratuit @ Frigo 16 Patins, boules à facettes et son disco.');
   const etat = { q: 'jazz' };
-  const { texteOk } = new Function('norm', 'cartes', 'finies', 'etat', `${app.slice(debut, fin)};return { texteOk };`)(norm, [kevin, roller], new Set(), etat);
+  const { texteOk } = new Function('norm', 'cartes', 'finies', 'etat', `${AIDES_LGBT}\n${app.slice(debut, fin)};return { texteOk };`)(norm, [kevin, roller], new Set(), etat);
   assert.equal(texteOk(kevin), true);
   assert.equal(texteOk(roller), false);
   // Sans carte qui l'affiche, le mot-clé caché suffit encore (on ne perd pas de résultat).
-  const seul = new Function('norm', 'cartes', 'finies', 'etat', `${app.slice(debut, fin)};return { texteOk };`)(norm, [roller], new Set(), { q: 'jazz' }).texteOk;
+  const seul = new Function('norm', 'cartes', 'finies', 'etat', `${AIDES_LGBT}\n${app.slice(debut, fin)};return { texteOk };`)(norm, [roller], new Set(), { q: 'jazz' }).texteOk;
   assert.equal(seul(roller), true);
   assert.match(app, /&& texteOk\(c\)\n/);
 });

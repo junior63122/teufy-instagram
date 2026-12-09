@@ -291,7 +291,7 @@ const TEXTES_SUGG = {
   // Marché de Noël : la page de Noël ne parle que des soirées ; on le dit au lieu de laisser croire qu'on recense les marchés.
   marche: ['Teufy recense les soirées, pas les marchés de Noël.', 'Teufy lists parties, not Christmas markets.', 'Teufy elenca le serate, non i mercatini di Natale.', 'Teufy recoge fiestas, no mercadillos de Navidad.', 'Teufy 只收录派对，不收录圣诞市集。', 'يعرض Teufy الحفلات، لا أسواق عيد الميلاد.'],
   // « gay », « LGBT » : seulement les lieux que leurs sources décrivent ainsi (index) ; sinon on le dit.
-  lgbt: ["Aucun lieu ni aucune soirée n'est encore signalé LGBTQ+ sur Teufy.", 'No venue or party is marked LGBTQ+ on Teufy yet.', 'Nessun locale o serata è ancora segnalato LGBTQ+ su Teufy.', 'Aún no hay ningún local ni fiesta marcado LGBTQ+ en Teufy.', 'Teufy 上暂无标注为 LGBTQ+ 的场所或派对。', 'لا يوجد بعد على Teufy مكان أو حفلة مصنّفة LGBTQ+.'],
+  lgbt: ["Aucun lieu LGBTQ+ identifié pour l'instant ici : Teufy ne l'indique que quand la source du lieu le dit.", 'No LGBTQ+ venue identified here for now: Teufy only shows it when the venue’s own source says so.', 'Nessun locale LGBTQ+ individuato qui per ora: Teufy lo indica solo quando la fonte del locale lo dice.', 'Ningún local LGBTQ+ identificado aquí por ahora: Teufy solo lo indica cuando la fuente del local lo dice.', '暂未在此找到 LGBTQ+ 场所：只有场所自己的来源注明时，Teufy 才会标出。', 'لم يُحدَّد هنا أي مكان LGBTQ+ حتى الآن: لا يذكر Teufy ذلك إلا عندما يقوله مصدر المكان نفسه.'],
 };
 const indiceLangue = (L) => Math.max(0, ['fr', 'en', 'it', 'es', 'zh', 'ar'].indexOf(L));
 const texteSugg = (k, L) => TEXTES_SUGG[k][indiceLangue(L)];
@@ -303,6 +303,14 @@ function descIndex(d, L) {
 const nomIndex = (n, L) => { const m = String(n || '').match(/^Soirées à (.+)$/); return m && L !== 'fr' ? texteSugg('soireesA', L).replace('{v}', m[1]) : n; };
 const RE_MARCHE_NOEL = /(marche|market|mercatin|mercado).*(noel|christmas|xmas|natale|navidad)|(noel|christmas|xmas|natale|navidad).*(marche|market|mercatin|mercado)/;
 const RE_LGBT = /\b(gay|lgbt\w*|queer|lesbi\w*)\b/;
+// Panel tour 13 (curieux : « gay bar » répondait « aucun lieu signalé LGBTQ+ » alors que 5 lieux le sont par leurs sources) :
+// avec un mot LGBTQ+, les mots généraux (bar, club, boîte, soirée…) ne filtrent plus ; ils servent seulement à classer.
+// Le mot LGBTQ+ lui-même doit être un mot entier du texte (jamais « Agay » ni une faute rapprochée) : l'étiquette vient
+// seulement des lieux que leurs sources décrivent ainsi (index), sinon la phrase honnête.
+const RE_MOT_GENERAL = /^(bars?|clubs?|boites?|discotheques?|soirees?|lieux?|party|parties|night|nightclubs?|friendly|pubs?)$/;
+function motsRecherche(mots) { const l = mots.filter(Boolean); return l.some((m) => RE_LGBT.test(m)) ? l.filter((m) => !RE_MOT_GENERAL.test(m)) : l; }
+const motLgbtEntier = (texte, m) => [m.replace(/[^a-z0-9]/g, ''), 'lgbtq'].some((x) => new RegExp(`(^|[^a-z0-9])${x}([^a-z0-9]|$)`).test(texte || '')); // « lgbtq » : étiquette des lieux sourcés
+// (fin des aides de recherche LGBTQ+)
 
 // Titre « Les soirées de ce soir · N » (page Ce soir), avec ou sans ville choisie. Panel tour 3 (08/12/2026) : jamais « · 0 soirées »
 // (le filtre par ville l'écrivait encore) : sans soirée nulle part, rien (l'encadré « pas de soirée » le dit) ; sans soirée dans la
@@ -345,6 +353,7 @@ const texteSansFiltres = (L, retires) => `${SANS_FILTRES[L] || SANS_FILTRES.fr}$
 // Résultat de l'index trouvé seulement par un mot caché (« lgbt » → Le Swing) : on montre ce mot, pour que le résultat
 // s'explique. Les tags gay / lgbt / queer de l'index s'affichent « LGBTQ+ ».
 function motTrouveCache(mots, visible, cache) {
+  if (mots.some((m) => RE_LGBT.test(m)) && motLgbtEntier(cache, 'lgbtq')) return 'LGBTQ+'; // seulement l'étiquette sourcée de l'index
   const caches = mots.filter((m) => m.length >= 3 && !visible.includes(m) && cache.includes(m));
   if (!caches.length) return '';
   return caches.some((m) => RE_LGBT.test(m)) ? 'LGBTQ+' : `« ${caches.join(' ')} »`;
@@ -419,8 +428,8 @@ function cibleAppui(cible) {
   // 08/12/2026 (clients simulés : « Ls Copains d'Abord », « Wado X L'Ante » ne trouvaient rien) : un mot de 1 ou 2 lettres
   // mal tapé ne bloque plus la recherche quand elle contient aussi un vrai mot.
   const court = (x) => norm(x).replace(/[^a-z0-9]+/g, '').length < 3;
-  const trouveTexte = (texte, q) => { const m = motsUtiles(q), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x)); };
-  const contient = (texte, m) => { if (!m || texte.includes(m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
+  const trouveTexte = (texte, q) => { const m = motsRecherche(motsUtiles(q)), longs = m.filter((x) => !court(x)); return m.length > 0 && (longs.length ? longs : m).every((x) => contient(texte || '', x)); };
+  const contient = (texte, m) => { if (m && RE_LGBT.test(m)) return motLgbtEntier(texte, m); if (!m || texte.includes(m)) return true; const t = texte.replace(/[^a-z0-9]+/g, ''), mc = m.replace(/[^a-z0-9]+/g, '');
     // 23/11/2026 : « % », « ( », « 中文 » ne correspondent plus à tout (mot sans lettre ni chiffre = aucune correspondance).
     if (!mc) return false; if (t.includes(mc)) return true; if (mc.length < 3) return false; const max = mc.length >= 8 ? 2 : 1;
     if (texte.split(/[^a-z0-9]+/).some((w) => w.length >= Math.max(3, mc.length - max) && (mc.length > 3 || w.length === 4) && proche(w, mc, max))) return true;
@@ -1458,16 +1467,18 @@ function cibleAppui(cible) {
     const jeton = ++jetonSugg;
     try { INDEX ||= await (await fetch(`${RACINE}site/recherche.json`)).json(); } catch { INDEX ||= []; }
     if (jeton !== jetonSugg) return;
-    const mots = q.split(' ');
+    const mots = motsRecherche(q.split(' ')), generaux = q.split(' ').filter((m) => !mots.includes(m));
+    const horsType = (x) => +generaux.some((g) => !norm(x.d).includes(g.replace(/s$/, ''))); // « gay bar » : les bars d'abord
+    const trouve = (texte) => mots.length > 0 && mots.every((m) => (RE_LGBT.test(m) ? motLgbtEntier(texte, m) : (texte || '').includes(m)));
     const lignes = [];
     for (const [re, txt, u] of RACCOURCIS) if (re.test(q)) lignes.push({ n: txt, d: MOT_RACCOURCI[langueCourte()] || MOT_RACCOURCI.en, u: `${RACINE}${PRE}${u}`, raccourci: true });
-    const lieux = INDEX.filter((x) => !/^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 4);
+    const lieux = INDEX.filter((x) => !/^artistes\//.test(x.u) && trouve(x.q)).sort((a, b) => horsType(a) - horsType(b)).slice(0, 4);
     const L = langueCourte();
     for (const x of lieux) lignes.push({ n: nomIndex(x.n, L), d: [descIndex(x.d, L), motTrouveCache(mots, norm(`${x.n} ${x.d}`), x.q)].filter(Boolean).join(' · '), u: `${RACINE}${PRE}${x.u}`, apres: /^(club|bar|rooftop|discoth|beach club|pub|lounge)/i.test(x.d) ? `${RACINE}${PRE}${x.u}#manger` : '' });
-    const artistes = INDEX.filter((x) => /^artistes\//.test(x.u) && mots.every((m) => x.q.includes(m))).slice(0, 2);
+    const artistes = INDEX.filter((x) => /^artistes\//.test(x.u) && trouve(x.q)).slice(0, 2);
     for (const x of artistes) lignes.push({ n: x.n, d: descIndex(x.d, L), u: `${RACINE}${PRE}${x.u}` });
-    const soireesToutes = cartes.filter((c) => !finies.has(c) && mots.every((m) => (c.dataset.q || '').includes(m)));
-    const soireesVues = soireesToutes.filter((c) => mots.every((m) => texteVisible(c).includes(m)));
+    const soireesToutes = cartes.filter((c) => !finies.has(c) && trouve(c.dataset.q));
+    const soireesVues = soireesToutes.filter((c) => trouve(texteVisible(c)));
     const soirees = (soireesVues.length ? soireesVues : soireesToutes).slice(0, 3); // ce qui se lit sur la carte d'abord (« jazz »)
     for (const c of soirees) { const a = c.querySelector('h3 a'); if (a) lignes.push({ n: a.textContent, d: [c.querySelector('.quand-long')?.textContent, c.querySelector('.ville-tag')?.textContent || c.dataset.commune].filter(Boolean).join(' · ') || texteSugg('soiree', L), u: a.getAttribute('href') }); }
     // Panel tour 3 : « christmas market » et « gay » / « LGBT » sans réponse : une phrase honnête plutôt que « rien ».

@@ -2545,3 +2545,5 @@ html.pl .pl-place{display:flow-root}
 .kit-captures a{display:flex;flex-direction:column;gap:6px;color:inherit;text-decoration:none}
 .kit-captures img{width:100%;height:auto;border-radius:12px;border:1px solid #ffffff1a;background:var(--nuit2)}
 .fiche-affiche.programme>img:not(.fond-flou){max-height:440px;width:auto;max-width:100%;margin-inline:auto;display:block}
+/* Panel tour 13 : image officielle du festival dans sa carte (logos entiers, jamais recadrés). */
+.carte-texte.festival .festival-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0b0b0f;border-radius:12px;margin:0 0 12px}
