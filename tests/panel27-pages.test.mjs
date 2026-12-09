@@ -82,7 +82,8 @@ test('panel27 5 : restos et snacks : lien « Corrige la fiche » ; « Fermé mai
 });
 
 test('panel27 6 : arabe : date et ville des vignettes de l\'accueil isolées (<bdi>), le point reste collé à la ville', () => {
-  assert.match(site, /\(k \? ` <span class="hp-ville">· <bdi>\$\{esc\(x\)\}<\/bdi><\/span>` : `<bdi>\$\{esc\(x\)\}<\/bdi>`\)/);
+  // Tour 28 : le point « · » est dessiné par la feuille (::before), plus dans le texte (voir panel28-pages).
+  assert.match(site, /\(k \? ` <span class="hp-ville"><bdi>\$\{esc\(x\)\}<\/bdi><\/span>` : `<bdi class="hp-date">\$\{esc\(x\)\}<\/bdi>`\)/);
   assert.match(css, /\.hp-soiree \.hp-ville\{display:inline;white-space:nowrap\}/);
 });
 
