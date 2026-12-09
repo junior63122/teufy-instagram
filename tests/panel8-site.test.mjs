@@ -153,7 +153,7 @@ test('panel8 : données structurées : adresse du lieu reprise quand on l\'a, di
 });
 
 test('panel8 : lot données branché : photos de lieu refusées, une photo par soirée, billetterie de l\'organisateur, site des artistes', () => {
-  assert.match(site, /import \{ photoLieuRefusee, unePhotoParSoiree \} from '\.\/photos-lieux\.mjs'/);
+  assert.match(site, /import \{ photoLieuRefusee,(?: \w+,)* unePhotoParSoiree \} from '\.\/photos-lieux\.mjs'/);
   assert.match(site, /!ressembleAffiche\(x\) && !photoLieuRefusee\(x\)/);
   assert.match(site, /unePhotoParSoiree\(soirees, \{ autres:/);
   assert.match(site, /=== false && !photoLieuRefusee\(x\); \}\) \|\| ''/);

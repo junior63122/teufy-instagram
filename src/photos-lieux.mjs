@@ -90,3 +90,24 @@ export function unePhotoParSoiree(soirees, { autres = () => [], refusee = (f) =>
   }
   return soirees;
 }
+
+// Panel tour 12 (09/12/2026) : vraies photos du lieu VALIDÉES à l'œil, que la lecture automatique (Tesseract) prenait pour
+// une affiche parce que le nom du lieu y est écrit en capitales (enseigne « LE DIX HUIT » derrière l'équipe). Même liste
+// (contenus/photos-lieux-refusees.json, clé « validees »), reconnues par l'empreinte d'image, jamais par le nom du fichier.
+let VALIDEES = null;
+export function photosValidees({ fichier = FICHIER } = {}) {
+  if (VALIDEES && fichier === FICHIER) return VALIDEES;
+  let l = [];
+  try { l = (JSON.parse(readFileSync(fichier, 'utf8')).validees || []).filter((x) => x && /^[0-9a-f]{16}$/.test(x.empreinte || '')); } catch {}
+  if (fichier === FICHIER) VALIDEES = l;
+  return l;
+}
+/** Photo de lieu validée à la main (vraie photo, pas une affiche) : rend la raison, ou ''. Une photo refusée ne l'est jamais. */
+export function photoLieuValidee(fichier, { liste = photosValidees(), refusees = photosRefusees() } = {}) {
+  if (!liste.length || !fichier) return '';
+  const f = path.isAbsolute(fichier) ? fichier : path.join(ROOT, fichier);
+  const e = empreintePhoto(f);
+  if (!e || photoLieuRefusee(f, { liste: refusees })) return '';
+  const x = liste.find((r) => ecartEmpreintes(r.empreinte, e) <= ECART_MAX);
+  return x ? x.raison || 'validée' : '';
+}

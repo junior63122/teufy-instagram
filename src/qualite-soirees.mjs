@@ -7,6 +7,7 @@
 //     billetterie, même club, même nuit) : fusionnées, la billetterie l'emporte (heure, lien).
 const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { filtrerAgenda, horsSoiree, prixConnus } from './filtre-agenda.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
@@ -308,12 +309,54 @@ let POSTS_LIEUX;
 function postsLieux() {
   return (POSTS_LIEUX ??= (() => { try { const d = JSON.parse(readFileSync(fileURLToPath(new URL('../contenus/lieux-nuit.json', import.meta.url)), 'utf8')); return new Map(Object.values(d.insta || {}).flatMap((x) => (x?.posts || []).map((p) => [cleImage(p.u), p.c || '']))); } catch { return new Map(); } })());
 }
-export function affichesNonSpecifiques(events, { posts = postsLieux() } = {}) {
+// Panel tour 12 (09/12/2026) : l'affiche de la semaine de L'Antre nomme « DJ RÉVOLTEK » et « DJ K-NET » avec leurs dates, mais
+// leurs cartes restaient sans affiche. Un programme dont la lecture (déjà en cache, contenus/affiches-verifiees.json : aucune
+// IA ici) donne l'artiste de la soirée ET sa date l'illustre ; un programme qui ne la nomme pas (X-Mas Party by Nightcore)
+// reste refusé.
+let LECTURES;
+function lecturesAffiches() {
+  return (LECTURES ??= (() => { try { return JSON.parse(readFileSync(fileURLToPath(new URL('../contenus/affiches-verifiees.json', import.meta.url)), 'utf8')); } catch { return {}; } })());
+}
+const h12 = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
+const normNom = (s) => ` ${sansAccent(s).replace(/[^a-z0-9]+/g, ' ').trim()} `;
+const ARTISTE_VIDE = /^(?:dj|mc|b2b|live|after|before|party|techno|house|soiree|guest|guests|line up|lineup|special guest|tba|l antre(?: techno)?|antre(?: techno)?)$/;
+/** La lecture `lu` d'une affiche de programme nomme cette soirée (un artiste du programme dans son nom ou ses artistes) à sa date. */
+export function programmeNommeLaSoiree(e, lu) {
+  if (!lu || !Array.isArray(lu.dates) || !Array.isArray(lu.artistes)) return false;
+  const jours = new Set([nuit(e), String(e.start || '').slice(0, 10), (() => { const t = Date.parse(e.start); return t ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)) : ''; })()].filter(Boolean));
+  if (!lu.dates.some((d) => jours.has(d))) return false;
+  const nom = normNom(`${e.name || ''} ${(e.artistes || []).join(' ')}`), lieu = normNom(`${e.venue || ''}`).trim();
+  return lu.artistes.some((a) => {
+    const x = normNom(a).trim().replace(/^(?:dj|mc)\s+/, '');
+    return x.length >= 4 && !ARTISTE_VIDE.test(x) && x !== lieu && nom.includes(` ${x} `);
+  });
+}
+/** Lecture d'affiche en cache pour cette soirée (même clé que le site : image + nom) ; null si l'affiche n'a jamais été lue. */
+export function lectureAffiche(e, cache = lecturesAffiches()) {
+  const c = cache[`v2|${h12(`${e.image}|${e.name}`)}`];
+  return c?.lu || null;
+}
+export function affichesNonSpecifiques(events, { posts = postsLieux(), lecture = (e) => lectureAffiche(e) } = {}) {
   const nuits = new Map();
   for (const e of events) { const k = cleImage(e.image); if (k && /^https?:/.test(e.image)) nuits.set(k, (nuits.get(k) || new Set()).add(nuit(e))); }
+  // Lectures réunies par image (une image lue sous plusieurs noms : la lecture est tronquée à 6 artistes).
+  const lus = new Map();
+  for (const e of events) {
+    const k = cleImage(e.image), lu = k && /^https?:/.test(e.image) ? lecture(e) : null; if (!lu) continue;
+    const x = lus.get(k) || { image: e.image, lieu: e, dates: new Set(), artistes: new Set() };
+    for (const d of lu.dates || []) x.dates.add(d); for (const a of lu.artistes || []) x.artistes.add(a);
+    lus.set(k, x);
+  }
+  const luDe = (k) => { const x = lus.get(k); return x ? { dates: [...x.dates], artistes: [...x.artistes] } : null; };
   return events.map((e) => {
-    const k = cleImage(e.image); if (!k || !/^https?:/.test(e.image)) return e;
-    const raison = (nuits.get(k)?.size || 0) >= 2 ? 'même image que d\'autres soirées à d\'autres dates' : posts.has(k) && legendeProgramme(posts.get(k)) ? 'post de programme du lieu' : '';
+    const k = cleImage(e.image), image = k && /^https?:/.test(e.image);
+    const raison = !image ? '' : (nuits.get(k)?.size || 0) >= 2 ? 'même image que d\'autres soirées à d\'autres dates' : posts.has(k) && legendeProgramme(posts.get(k)) ? 'post de programme du lieu' : '';
+    if (image && !raison) return e;
+    // Le programme lui-même nomme la soirée à sa date : il l'illustre.
+    if (raison && programmeNommeLaSoiree(e, luDe(k))) return { ...e, affiche_programme: true };
+    // Sinon, un autre programme du même lieu qui la nomme à sa date (affiche de la semaine).
+    const autre = [...lus.entries()].find(([k2, x]) => k2 !== k && memeLieu(x.lieu, e) && programmeNommeLaSoiree(e, luDe(k2)));
+    if (autre) return { ...e, image: autre[1].image, affiche_programme: true, ...(raison ? { _affiche_remplacee: e.image } : {}) };
     return raison ? { ...e, image: '', affiche_non_specifique: e.image, _affiche_retiree: raison } : e;
   });
 }
