@@ -51,3 +51,14 @@ test('une actu sans chapô a quand même une meta description (contrôle qualit�
   assert.equal(descriptionActu({ chapo: '  ', paragraphes: [], titre: 'Mimosa 2027' }), 'Mimosa 2027');
   assert.ok(descriptionActu({ chapo: 'x'.repeat(300) }).length <= 160);
 });
+
+test('panel 23 : nom de profil Instagram affiché sans emoji, symbole ni lettres espacées', async () => {
+  const { nomProfilAffichable, nomLisible } = await import('../src/site.mjs');
+  assert.equal(nomProfilAffichable('HONEY 🍯'), 'HONEY');
+  assert.equal(nomProfilAffichable('WADO 🌀'), 'WADO');
+  assert.equal(nomProfilAffichable('Gare Croisette 🪩 Pop up - Bar - Restau -'), 'Gare Croisette Pop up');
+  assert.equal(nomProfilAffichable('L A T I N A D D I C T 亗'), '');
+  assert.equal(nomProfilAffichable('Le Dix-Huit'), 'Le Dix-Huit');
+  assert.equal(nomLisible({ organisateur: '', instagram: 'honey' }, () => ({ nom: 'HONEY 🍯' })).organisateur, 'HONEY');
+  assert.doesNotMatch(nomLisible({ organisateur: '', instagram: 'x' }, () => ({ nom: 'Club 🎉🎉' })).organisateur, /\p{Extended_Pictographic}/u);
+});

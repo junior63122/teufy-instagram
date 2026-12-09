@@ -99,12 +99,14 @@ test('6. /restaurants/ et /manger-tard/ : photo validée du compte vérifié de 
   // Magnolia Café : 3 photos de son compte ; cocktail et verre de vin refusés (aucun alcool mis en avant), plat de pâtes validé.
   // 09/12/2026 : le robot relit les 3 dernières publications du compte, donc les noms de fichiers changent d'un jour à l'autre ;
   // le refus et la validation suivent l'image elle-même (empreinte), jamais le nom. Aucune photo à la fois validée et refusée,
-  // la photo affichée est validée, et le cocktail relevé ce jour (couv2) est refusé.
+  // la photo affichée est validée.
   const fichiers = ['', '2', '3'].map((i) => `site/lieux/magnoliacafenice-couv${i}.jpg`);
   assert.ok(fichiers.every((f) => !(photoLieuValidee(f) && photoLieuRefusee(f))));
   const montree = photoValideeDuCompte('magnoliacafenice');
   assert.ok(montree && photoLieuValidee(montree) && !photoLieuRefusee(montree));
-  assert.ok(photoLieuRefusee('site/lieux/magnoliacafenice-couv2.jpg'));
+  // Les photos d'alcool relevées (cocktails, verre de vin) restent refusées par leur empreinte, quel que soit le nom du fichier du jour.
+  const refus = JSON.parse(readFileSync(new URL('../contenus/photos-lieux-refusees.json', import.meta.url), 'utf8')).refusees.filter((r) => r.compte === 'magnoliacafenice');
+  assert.ok(refus.length >= 3 && refus.every((r) => /alcool/.test(r.raison)));
   assert.equal(photoValideeDuCompte('magnoliacafenice', { verifie: () => false }), '');
   assert.equal(photoValideeDuCompte('compte-inconnu'), '');
   const b = bandeauPhotoAdresse({ nom: 'Magnolia Café', instagram: 'magnoliacafenice' }, '../');

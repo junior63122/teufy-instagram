@@ -38,7 +38,17 @@ const creditSoiree0 = (e, affiche = '') => creditOrganisateur({ nom: (e.manuel &
 // Monte-Carlo – Friday Night DJ Set ») est créditée à ce lieu (src/organisateur-texte.mjs, lieuEnTeteDuTitre).
 // Panel tour 22 (autres : organizer « ledixhuit_nice » dans les données Google de Ben Carter) : un compte crédité sans nom prend le nom
 // lisible de son compte VÉRIFIÉ (contenus/comptes-verifies.json, nom compatible avec le pseudo : « Le Dix-Huit ») ; sinon tel quel.
-export const nomLisible = (c, verifie = compteVerifie) => (c.organisateur || !c.instagram ? c : { ...c, organisateur: verifie(c.instagram)?.nom || '' });
+// Panel tour 23 (organisateurs) : le nom brut du profil (« HONEY 🍯 », « Gare Croisette 🪩 Pop up - Bar - Restau - »,
+// « L A T I N A D D I C T 亗 ») passait tel quel : emoji, symboles et lettres espacées sont refusés (règle « pas d'emoji »).
+// Le nom est nettoyé (emoji, symboles, slogan après « - » ou « | ») ; s'il reste illisible (lettres espacées, rien), pas de nom.
+export function nomProfilAffichable(nom = '') {
+  let n = String(nom || '').normalize('NFC').replace(/[\p{Extended_Pictographic}\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F\u200D]/gu, ' ');
+  n = n.split(/\s[-–—|•·]\s|\s\|/)[0];
+  n = n.replace(/[^\p{L}\p{N}\s'’&.\-]/gu, ' ').replace(/\s+/g, ' ').trim().replace(/[\s\-.]+$/, '');
+  if (!/\p{L}/u.test(n) || /^(?:\p{L}\s){2,}\p{L}$/u.test(n) || !/^[\p{Script=Latin}\p{N}\s'’&.\-]+$/u.test(n)) return '';
+  return n.slice(0, 40);
+}
+export const nomLisible = (c, verifie = compteVerifie) => (c.organisateur || !c.instagram ? c : { ...c, organisateur: nomProfilAffichable(verifie(c.instagram)?.nom || '') });
 export const creditSoiree = (e, affiche = '') => { const c = nomLisible(creditSoiree0(e, affiche)); if (c.organisateur || c.instagram) return c;
   const l = lieuEnTeteDuTitre(e, { agregateur: origineAgregateur(e) }); return l ? { organisateur: l, instagram: '' } : c; };
 // Panel tour 21 (lot données) : bandeau photo d'une adresse (/restaurants/, /manger-tard/) : seulement une photo VALIDÉE de son
