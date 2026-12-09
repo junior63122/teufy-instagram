@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:blakeys-birthday-w-so-juice-2027-01-23@teufy
+DTSTAMP:20261209T211240Z
+DTSTART:20270123T210000Z
+DTEND:20270124T020000Z
+SUMMARY:Blakeys Birthday w/ SO JUICE
+LOCATION:Switch.place\, Nice
+DESCRIPTION:Anniversaire de Blakeys avec guest SO JUICE\, soirée techno.\n
+ Billets : https://shotgun.live/events/blakeys-invits-so-juice-prost-zep\nV
+ ia Teufy @teufy_official
+URL:https://shotgun.live/events/blakeys-invits-so-juice-prost-zep
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Blakeys Birthday w/ SO JUICE
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Blakeys Birthday w/ SO JUICE
+END:VALARM
+END:VEVENT
+END:VCALENDAR
