@@ -1,22 +1,6 @@
 {
- "maj": "2026-12-08T18:18:31.425Z",
+ "maj": "2026-12-09T01:20:42.241Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-08T19:30:00.000Z",
-   "end": "2026-12-09T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500401032879",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR"
-  },
   {
    "source": "eventbrite",
    "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
@@ -94,6 +78,22 @@
    "price": 11.85,
    "tags": [],
    "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "pays": "FR"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-12T19:30:00.000Z",
+   "end": "2026-12-13T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500491453329",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
    "popularite": null,
    "pays": "FR"
   },

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:xmasroc-house-tech-house-au-castelroc-2026-12-19@teufy
+DTSTAMP:20261209T013118Z
+DTSTART:20261219T183000Z
+DTEND:20261219T233000Z
+SUMMARY:XMASROC – House × Tech House au Castelroc
+LOCATION:Castelroc\, Place du Palais 98000 Monaco City\, Monaco City
+DESCRIPTION:Billets : https://allevents.in/monaco-city/xmasroc-house-×-tec
+ h-house-au-castelroc/100002005969601076\nVia Teufy @teufy_official
+URL:https://allevents.in/monaco-city/xmasroc-house-×-tech-house-au-castelr
+ oc/100002005969601076
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : XMASROC – House × Tech House au Castelroc
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : XMASROC – House × Tech House au Castelroc
+END:VALARM
+END:VEVENT
+END:VCALENDAR
