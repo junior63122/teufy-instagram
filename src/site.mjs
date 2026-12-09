@@ -818,7 +818,7 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   for (const l of tous) { const p = PAYANTS().find((x) => (x.instagram && x.instagram === l.instagram) || (norm(x.etablissement) && norm(x.etablissement) === norm(l.nom))); if (p) Object.assign(l, { partenaire: true, formule: p.formule }); }
   for (const p of PAYANTS().filter((x) => x.ville && !tous.some((l) => (x.instagram && x.instagram === l.instagram) || norm(x.etablissement) === norm(l.nom)))) tous.push({ nom: p.etablissement, type: 'bar', ville: p.ville, adresse: '', instagram: p.instagram, site: '', description: '', partenaire: true, formule: p.formule });
   // Panel tour 26 : une fiche fusionnée (noms) retrouve les soirées écrites sous chacun de ses noms.
-  const soireesDuLieu = (l) => { const ls = soirees.filter((s) => norm(s.lieu) && (l.noms?.length ? l.noms : [l.nom]).some((n) => norm(n).length >= 3 && (norm(s.lieu) === norm(n) || norm(s.lieu).startsWith(norm(n)) || norm(n).startsWith(norm(s.lieu))))); l.soirees = ls.map((s) => s.id); { const c = {}; for (const x of ls) for (const st of x.styles || []) c[st] = (c[st] || 0) + 1; l.stylesSoirees = Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k]) => k); } l.prochaines = ls.slice(0, 3).map((s) => ({ id: s.id, nom: s.nom })); l.soirs = ls.filter((s) => !s.heureInconnue).slice(0, 12).map((s) => [s.jour, heure(s.debut, TXT.fr).replace(/^(\d+)h(\d*)$/, (m, a, b) => `${a.padStart(2, '0')}:${b || '00'}`), s.id, s.nom]); };
+  const soireesDuLieu = (l) => { const ls = soirees.filter((s) => norm(s.lieu) && (l.noms?.length ? l.noms : [l.nom]).some((n) => norm(n).length >= 3 && (norm(s.lieu) === norm(n) || norm(s.lieu).startsWith(norm(n)) || norm(n).startsWith(norm(s.lieu))))); l.soirees = ls.map((s) => s.id); { const c = {}; for (const x of ls) for (const st of x.styles || []) c[st] = (c[st] || 0) + 1; l.stylesSoirees = Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k]) => k); } l.prochaines = ls.slice(0, 3).map((s) => ({ id: s.id, nom: s.nom })); l.soirs = ls.filter((s) => !s.heureInconnue).slice(0, 12).map((s) => [s.jour, heureIndex(heure(s.debut, TXT.fr)), s.id, s.nom]); };
   for (const l of tous) soireesDuLieu(l);
   // Comptes des lieux : seulement des comptes confirmés (12/11/2026, « @le109nice » n'existait pas). Le pseudo proposé
   // non confirmé est gardé à part (instagram_non_verifie) pour la vérification de nuit (outils/verifier-comptes.mjs).
@@ -1631,6 +1631,8 @@ const prixTexte = (p, t) => (p == null ? '' : p === 0 ? t.gratuit : t.des(nombre
 // 27/11/2026 (audit SEO) : hors français, « 00:00 » faisait croire à la nuit d'avant ; le mot « minuit » est traduit.
 // « à Nice » dans les titres des pages lieux (27/11/2026 : « 夜店 à Nice » en chinois).
 const PREP_A = { fr: 'à', en: 'in', it: 'a', es: 'en', zh: '·', ar: 'في' };
+// contrôle terrain 09/12 : l'index des lieux gardait « minuit » (affiché « NaN:undefined » en it/es/zh/ar) : toujours HH:MM
+export const heureIndex = (h) => (/^minuit$/i.test(String(h).trim()) ? '00:00' : String(h).replace(/^(\d+)h(\d*)$/, (m, a, b) => `${a.padStart(2, '0')}:${b || '00'}`));
 const MINUIT = { fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' };
 // 23h59 = « minuit » saisi par les billetteries pour rester sur la bonne date : affiché « minuit », jamais 23h59.
 // 09/12/2026 (panel tour 10 : « Les Copains d'Abord · minuit » puis « LA SPICY · 00h00 » le même soir) : 00h00 aussi, un seul format.

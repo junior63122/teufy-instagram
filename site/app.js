@@ -367,9 +367,9 @@ function instantParis(ms) {
   const mmjj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(new Date(ms)).replace('/', '-');
   return { jour, min, mmjj };
 }
-const enMinutes = (h) => { const [a, b] = String(h).split(':').map(Number); return a * 60 + b; };
+const enMinutes = (h) => { if (/^(minuit|midnight)$/i.test(String(h).trim())) return 0; /* contrôle terrain 09/12 : ancien index */ const [a, b] = String(h).replace('h', ':').split(':').map(Number); return a * 60 + (b || 0); };
 // Heure d'un horaire (« 02:00 ») dans le format de la langue : « 2h » en français, « 2 am » en anglais, « 02:00 » ailleurs, « minuit ».
-function heureLangue(h, LG) { if (/^(00:00|23:5[5-9]|24:00)$/.test(h)) /* panel tour 23 : minuit, un seul mot */ return ({ fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' })[LG] || 'minuit';
+function heureLangue(h, LG) { if (/^(00:00|23:5[5-9]|24:00|minuit|midnight)$/i.test(String(h).trim())) /* panel tour 23 : minuit, un seul mot */ return ({ fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' })[LG] || 'minuit';
   if (LG === 'fr') return h.replace(/^0/, '').replace(':00', 'h').replace(':', 'h');
   const [H, M] = h.split(':').map(Number);
   return LG === 'en' ? `${H % 12 || 12}${M ? `:${String(M).padStart(2, '0')}` : ''} ${H < 12 ? 'am' : 'pm'}` : `${String(H).padStart(2, '0')}:${String(M).padStart(2, '0')}`; }
@@ -2049,7 +2049,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const reste = vis.length - limite;
     if (reste > 0) {
       if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAS; paginer(); animerCartes(); ajusterStyles(); }); liste.after(b); }
-      b.textContent = texteVoirPlus(langueCourte(), reste); // panel tour 7 : plus de « 1 left » (lu comme une place restante) b.hidden = false;
+      b.textContent = texteVoirPlus(langueCourte(), reste); b.hidden = false; // panel tour 7 : plus de « 1 left » (lu comme une place restante) ; contrôle terrain 09/12 : b.hidden = false était tombé dans ce commentaire, le bouton ne revenait plus
     } else if (b) b.hidden = true;
   };
   // Filtres gardés pour la session (23/11/2026, testeur agenda : Nice + Techno perdus après « retour » depuis une fiche).
