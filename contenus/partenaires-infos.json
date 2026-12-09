@@ -53,10 +53,11 @@
    "adresse": "8 Rue Sacha Guitry, 06000 Nice",
    "instagram": "kosma.liveclub",
    "site": "https://www.kosmaclub.com",
-   "description": "Club musical et discothèque organisant des sessions piano-bar, des concerts pop-rock en direct et des soirées dansantes avec DJ. L'établissement est ouvert jusqu'à 5h du matin.",
+   "description": "Club près de la place Masséna, ouvert du mercredi au samedi de 23 h à 5 h : musique live et DJ le mercredi, techno le jeudi (Je Dis Techno), DJ années 80 le vendredi.",
    "date": false,
    "date_raison": "",
-   "prix": ""
+   "prix": "",
+   "_source_description": "bio Instagram de @kosma.liveclub (panel tour 27 : l'ancienne description « piano-bar, pop-rock » ne disait rien de ses soirées techno)"
   }
  },
  "site/partenaires/004.png": {
@@ -147,9 +148,9 @@
    "adresse": "25 Rue Benoît Bunico, 06300 Nice",
    "instagram": "uptown.nice",
    "site": "",
-   "description": "Ce bar d'ambiance au rez-de-chaussée est réputé pour sa large sélection de gins, ses cocktails créatifs et ses déclinaisons de Spritz. Il propose une atmosphère décontractée pour prendre un verre avant de prolonger la soirée.",
+   "description": "Bar d'ambiance au rez-de-chaussée du Town, dans le Vieux-Nice, à l'atmosphère décontractée, avant de prolonger la soirée au sous-sol (Down Town).",
    "date": true,
-   "date_raison": "La carte variée de gins et de cocktails personnalisables offre un cadre convivial pour échanger autour d'un verre.",
+   "date_raison": "Cadre décontracté et convivial pour échanger.",
    "prix": "€€"
   }
  },
