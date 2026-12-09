@@ -11319,5 +11319,57 @@
   },
   "commun": []
  },
- "og|https://shotgun.live/event/antre-okilebo": ""
+ "og|https://shotgun.live/event/antre-okilebo": "",
+ "v2|0c91c07a56c9": {
+  "ok": true,
+  "le": "2026-12-09T18:17:54.995Z",
+  "nom": "DJ RÉVOLTEK – Before Party",
+  "lu": {
+   "titre": "DJ RÉVOLTEK",
+   "dates": [
+    "2026-12-12"
+   ],
+   "artistes": [
+    "DJ RÉVOLTEK"
+   ],
+   "lieu": "ANTRE_TECHNO"
+  },
+  "commun": [
+   "revoltek"
+  ]
+ },
+ "v2|1fe3f6394ed3": {
+  "ok": true,
+  "le": "2026-12-09T18:17:58.100Z",
+  "nom": "Kompa Raboday",
+  "lu": {
+   "titre": "KOMPA RABODAY",
+   "dates": [
+    "2026-12-12"
+   ],
+   "artistes": [
+    "DJ BADBERONE",
+    "KWAN"
+   ],
+   "lieu": "BOKA CLUB"
+  },
+  "commun": [
+   "kompa",
+   "raboday"
+  ]
+ },
+ "v2|6415b5dc11ce": {
+  "ok": false,
+  "le": "2026-12-09T18:18:09.528Z",
+  "nom": "More Than Dream",
+  "lu": {
+   "titre": "high SOIRÉE Blanche",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [],
+   "lieu": "INTER CAMPUS"
+  },
+  "commun": []
+ }
 }
