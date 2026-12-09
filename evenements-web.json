@@ -19,20 +19,28 @@
       "tags": [
         "rap",
         "hip-hop",
-        "urban"
+        "urban",
+        "electro",
+        "house"
       ],
       "description": "Le 19 décembre, le Café Toulonnais accueille Damn Peach pour une soirée urbaine qui mêle classiques urbains et hits actuels. Le DJ Zedeu assurera le set, tandis que les tables seront réservées sur place. La soirée commence à 19h et se termine à minuit, avec un programme de musique rap, hip‑hop et urban. Les participants devront respecter une tenue correcte et la réservation de tables est fortement conseillée. L’événement se déroule dans les Halles de Toulon, 83000 Toulon.",
       "public_cible": 0.8,
       "confiance": 0.95,
       "buzz": 0.6,
       "buzz_raison": "Retour d’un artiste urbain reconnu, lieu populaire, soirée prévue en semaine.",
-      "accroche": "",
+      "accroche": "Damn Peach et le Café Toulon vous invitent le 19 décembre pour une soirée DJ + restauration.",
       "instagram": [
         "damnpeach__",
         "zedeu"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgsgN62iC7P/",
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
     },
     {
       "source": "web",
@@ -4729,7 +4737,7 @@
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Twiga Monte-Carlo – Étoile Dinner Show",
-      "start": "2026-12-31T00:00:00.000Z",
+      "start": "2026-12-31T22:59:00.000Z",
       "venue": "Twiga Monte-Carlo",
       "city": "Monaco",
       "address": "",
@@ -4748,7 +4756,8 @@
         "twigamontecarlo"
       ],
       "lien_verifie": "https://www.twigaworld.com",
-      "styles_web": true
+      "styles_web": true,
+      "heure_inconnue": true
     },
     {
       "source": "web",
@@ -5236,6 +5245,31 @@
       "instagram": [
         "prizmeconcept",
         "23hz_official"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Alonzo au Naya",
+      "start": "2026-12-11T21:00:00.000Z",
+      "venue": "Naya Club, 15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgsX5J5KQ0s/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Alonzo fait son grand retour au Naya pour une soirée house le 11 décembre.",
+      "instagram": [
+        "cdr_cannes"
       ],
       "styles_web": true
     }
