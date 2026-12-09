@@ -8,8 +8,8 @@
 // Chaque soirée reçoit une note de pertinence pour les 17-30 ans ; le reste est écarté.
 // Résultat mis en cache dans evenements-web.json (rafraîchi tous les N jours).
 import * as LLM from './llm.mjs';
-import { dateParis } from './dates.mjs';
-import { lienInvente, titreGenerique } from './filtre-agenda.mjs';
+import { dateParis, heureAbsente, parisToUtc } from './dates.mjs';
+import { lienInvente, titreGenerique, champSansSource } from './filtre-agenda.mjs';
 import { cleLieu } from './comptes.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
@@ -213,7 +213,7 @@ export async function rechercherSoirees({ config, now = new Date(), ig = null, a
   const evenements = (d.evenements || [])
     .filter((e) => e.name && !isNaN(dateParis(e.start, { dateSeule: 'minuit' })) && e.venue && e.confiance >= 0.6 && e.public_17_30 >= min)
     .map((e) => ({
-      source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), venue: e.venue, city: e.city,
+      source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), ...(heureAbsente(e.start) ? { heure_inconnue: true } : {}), venue: e.venue, city: e.city,
       address: '', url: /^https?:\/\//.test(e.url) ? e.url : '', image: /^https?:\/\//.test(e.image) ? e.image : '',
       price: typeof e.price === 'number' ? e.price : null, tags: e.styles || [], description: typeof e.description === 'string' && e.description.length <= 900 ? e.description.replace(/\s*—\s*/g, ', ').trim() : '', public_cible: e.public_17_30, confiance: e.confiance,
       buzz: typeof e.buzz === 'number' ? Math.max(0, Math.min(1, e.buzz)) : undefined, buzz_raison: e.buzz_raison || undefined,
@@ -389,6 +389,12 @@ export function assainir(e) {
   });
   for (const k of ['url', 'image']) if (o[k] && !/^https?:\/\//i.test(o[k]) && !(k === 'image' && /^(site|contenus)\//.test(o[k]) && !/(^|[\\/])\.\.([\\/]|$)/.test(o[k]))) o[k] = ''; // 30/11/2026 : jamais de « .. » (sortie du dépôt)
   if (o.price != null && (typeof o.price !== 'number' || !isFinite(o.price) || o.price < 0 || o.price > 2000)) o.price = null;
+  // Panel tour 18 (Xmas Electro « vendredi 11 · 01h00 ») : une soirée de la recherche web enregistrée avec minuit UTC pile (date
+  // sans heure, 1 h du matin à Paris) n'a pas d'heure dans sa source : date seule (23h59 à Paris), aucune heure affichée.
+  if (o.source === 'web' && !o.manuel && o.heure_inconnue !== true && typeof o.start === 'string' && heureAbsente(o.start)) {
+    const d = o.start.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    o.start = parisToUtc(+d[1], +d[2], +d[3], 23, 59).toISOString(); o.heure_inconnue = true;
+  }
   return o;
 }
 // Fiabilité des styles (08/12/2026, panel tour 5 : Nightcore, « hard techno, hard groove, hard bounce » sur Shotgun et chez
@@ -408,14 +414,21 @@ export function fusionner(liste) {
     const rang = (x) => (x.manuel ? 2 : 0) + (x.confiance ?? 0);
     const [garde, autre] = rang(e) > rang(prev) ? [{ ...e }, prev] : [prev, e];
     const rangDe = (x) => (x === prev ? (prev._rang_styles ?? rangStyles(prev)) : rangStyles(x)), rg = rangDe(garde), ra = rangDe(autre), tagsG = garde.tags, tagsA = autre.tags;
-    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null) garde[k] = autre[k];
+    // Panel tour 18 (Twiga : « dès 100 € » et « – 05h00 » sur une saisie de l'équipe sans prix ni heure) : l'heure d'une autre
+    // source ne remplace une date seule que si cette source la donne vraiment (billetterie) et jamais pour une saisie de l'équipe.
+    if (garde.heure_inconnue === true && !garde.manuel && autre.heure_inconnue !== true && Date.parse(autre.start) && !heureFloue(autre.start) && jourDe(autre.start) === jourDe(garde.start)) {
+      garde.start = autre.start; delete garde.heure_inconnue; if (autre.end) garde.end = autre.end;
+    }
+    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null && !champSansSource(k, garde, autre)) garde[k] = autre[k];
     garde.instagram = [...new Set([...(garde.instagram || []), ...(autre.instagram || [])])].slice(0, 3);
     // Styles : seuls ceux de la source la plus fiable (équipe > billetterie / organisateur > recherche web), jamais mélangés.
     garde.tags = rg > ra ? tagsG : ra > rg ? [...tagsA] : [...new Set([...(tagsG || []), ...(tagsA || [])])];
     garde._rang_styles = Math.max(rg, ra);
     if (!garde.manuel && (autre.description || '').length > (garde.description || '').length) garde.description = autre.description; // la présentation la plus complète
     garde.buzz = Math.max(garde.buzz ?? 0, autre.buzz ?? 0) || garde.buzz;
-    garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...(autre.offres || []), ...offresDe([autre])]);
+    // Prix laissé vide par l'équipe : les billetteries de l'autre source restent en lien, sans leur prix (jamais « dès X € »).
+    const offresAutre = [...(autre.offres || []), ...offresDe([autre])].map((o) => (champSansSource('price', garde, autre) ? { ...o, prix: null, price: null } : o));
+    garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...offresAutre]);
     if (garde.source_site !== autre.source_site) garde.sources_sites = [...new Set([...(garde.sources_sites || [garde.source_site]), autre.source_site])];
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le
     // site) : son nom et son affiche l'emportent, le reste (heure, prix, billetterie) est complété par l'autre source.
@@ -523,7 +536,7 @@ export async function rechercherFrance({ config, now = new Date(), ia = LLM, log
         prompt: `Aujourd'hui : ${jour}. Garde les soirées entre ${jour} et ${fin}.\n\n${web}` });
       for (const e of r.evenements || []) {
         if (!e.name || isNaN(dateParis(e.start, { dateSeule: 'minuit' })) || !e.venue || !e.city || e.confiance < 0.75) continue;
-        evenements.push({ source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), venue: e.venue, city: e.city, address: '',
+        evenements.push({ source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), ...(heureAbsente(e.start) ? { heure_inconnue: true } : {}), venue: e.venue, city: e.city, address: '',
           url: /^https?:\/\//.test(e.url) ? e.url : '', image: /^https?:\/\//.test(e.image) ? e.image : '', price: typeof e.price === 'number' ? e.price : null, tags: e.styles || [],
           description: typeof e.description === 'string' && e.description.length <= 900 ? e.description.replace(/\s*—\s*/g, ', ').trim() : '', public_cible: e.public_17_30, confiance: e.confiance, verifie: e.confiance >= 0.85, buzz: e.buzz,
           accroche: typeof e.accroche === 'string' && e.accroche.length <= 120 && !/—/.test(e.accroche) ? e.accroche.trim() : '', instagram: [] });
@@ -606,7 +619,7 @@ export async function rechercherOccitanie({ config, now = new Date(), ia = LLM, 
           prompt: `Aujourd'hui : ${jour}. Garde les soirées entre ${jour} et ${fin}.\n\n${web}` });
         for (const e of r.evenements || []) {
           if (!e.name || isNaN(dateParis(e.start, { dateSeule: 'minuit' })) || !e.venue || !e.city || e.confiance < 0.75 || !villeOccitanie(e) || PAS_SOIREE.test(e.name)) continue;
-          evenements.push({ source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), venue: e.venue, city: e.city, address: '',
+          evenements.push({ source: 'web', source_site: e.source_site, name: e.name.trim(), start: dateParis(e.start, { dateSeule: 'minuit' }).toISOString(), ...(heureAbsente(e.start) ? { heure_inconnue: true } : {}), venue: e.venue, city: e.city, address: '',
             url: /^https?:\/\//.test(e.url) ? e.url : '', image: /^https?:\/\//.test(e.image) ? e.image : '', price: typeof e.price === 'number' ? e.price : null, tags: e.styles || [],
             description: typeof e.description === 'string' && e.description.length <= 900 ? e.description.replace(/\s*—\s*/g, ', ').trim() : '', public_cible: e.public_17_30, confiance: e.confiance, verifie: e.confiance >= 0.85, buzz: e.buzz,
             accroche: typeof e.accroche === 'string' && e.accroche.length <= 120 && !/—/.test(e.accroche) ? e.accroche.trim() : '', instagram: [] });
