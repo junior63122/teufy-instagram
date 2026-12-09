@@ -2731,7 +2731,7 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
    s'étire à la hauteur de sa rangée (plus de trou). */
 @media(min-width:760px){
   .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){aspect-ratio:auto!important;height:136px!important;max-height:none!important;min-height:0!important}
-  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){align-self:stretch}
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){align-self:start} /* panel tour 21 : plus d'étirement vide */
   .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-bas,.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-echo{display:none!important}
   .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-style{margin-block:auto 0}
 }
@@ -2782,7 +2782,7 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
    soit sa hauteur ; titre jamais coupé au bord ; mini-fiche du lieu et étiquettes de style des billets jamais rognées. */
 .saut:not(:focus){top:0;transform:translateY(calc(-100% - 24px))}
 .hero h1{overflow-wrap:break-word}
-.lieu-mini>span,.lieu-mini>span *{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.lieu-mini>span,.lieu-mini>span *{min-width:0;max-width:100%;overflow-wrap:break-word}
 .vtypo .vt-style{padding-bottom:.2em}
 .vtypo.vt-creme .vt-style{padding-bottom:.14em}
 /* Kit presse : formats de chaque capture (JPG et WebP), liens assez grands. */
@@ -2797,3 +2797,37 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
   .carte.solo-large>.affiche.sans:has(>.vtypo){aspect-ratio:4/5!important;height:auto!important;min-height:0!important;max-height:300px!important;padding:0!important;align-self:start}
   .hero.court.sans-photo .collage.collage-2 img,.hero.court.sans-photo .collage.collage-2 img:nth-child(2){width:170px}
 }
+
+/* ===== Panel tour 21 (09/12/2026), lot site ===== */
+/* 1. Cartes courtes (billet texte, photo paysage) sur ordinateur : elles ne s'étirent plus à la hauteur de l'affiche voisine (400 à
+   870 px de crème vide sur /after/, /noel/, l'accueil). Chaque carte garde la hauteur de son contenu, alignée en haut de sa rangée. */
+.grille,.jour.jour-court{align-items:start}
+/* 2. Bandeau du billet texte : le jour n'est plus écrit deux fois (« 27 » puis « Dimanche 27 décembre ») ; la date tient sur sa ligne. */
+@media(min-width:760px){
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-num{display:none!important}
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-date{max-width:none}
+}
+/* /noel/ ordinateur : une journée avec une seule soirée n'a plus une tuile de date d'un tiers de rangée (390 px à moitié vide) : une
+   colonne étroite, la soirée prend le reste. */
+@media(min-width:980px){
+  .jour.jour-court:has(>.grille>.carte.solo-large){grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1fr)}
+  .jour.jour-court:has(>.grille>.carte.solo-large)>h2{min-height:0;padding:22px 24px}
+  .jour.jour-court:has(>.grille>.carte.solo-large) .jc-num{font-size:clamp(5rem,7vw,7rem)}
+  .jour.jour-court:has(>.grille>.carte.solo-large) .jc-mois{font-size:clamp(1.375rem,2vw,1.75rem)}
+}
+/* 8. Texte agrandi à 200 % : un mot n'est plus coupé au milieu (« Kosm a », « COCKTA ILS », « Minot aure ») ; les petites fiches des
+   lieux s'élargissent avec le texte, un mot ne passe à la ligne que s'il ne tient vraiment pas. */
+.pas-ce-soir .pcs-lieux .lieu-mini b,.lieu-mini>span,.lieu-mini>span *,.vtypo .vt-nom,.fiche-billet .fb-nom{overflow-wrap:break-word;word-break:normal}
+@media(max-width:759px){
+  .pas-ce-soir.pcs-accueil .pcs-lieux .fiche-lieu.lieu-mini{flex:0 0 max(44%,9rem)}
+}
+/* 6. /restaurants/ sur téléphone : la photo d'ambiance prenait tout le premier écran, puis 110 px de vide ; aucune adresse visible.
+   Photo plus basse, titre de rubrique plus serré : la première adresse arrive dans le premier écran. */
+@media(max-width:759px){
+  .hero.court:has(+.bloc-large .sortie-compacte) .hero-media{height:180px!important;max-height:180px!important}
+  .hero.court:has(+.bloc-large .sortie-compacte)>.hero-texte{padding-bottom:8px}
+  .hero.court+.bloc-large:has(.sortie-compacte){margin-top:16px}
+  .hero.court+.bloc-large:has(.sortie-compacte)>h2{font-size:1.625rem;margin-bottom:12px}
+}
+/* 8 (suite). Petite vignette des listes : la ville seule (« Béziers »), jamais « Théâtre Minotaure ·… » coupé ; le lieu est écrit à côté. */
+@container vt (max-width:170px){.vtypo .vt-lieu span[data-ville]{font-size:0!important}.vtypo .vt-lieu span[data-ville]::before{content:attr(data-ville);font-size:.75rem}}

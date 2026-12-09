@@ -37,7 +37,7 @@ test('panel5 : carte texte = affiche typographique (style en grand, date, nom, l
       assert.match(v, /class="vignette vignette-typo vtypo vt-nuit vt-c[12]"/, l);
       assert.match(v, /<span class="vt-style" dir="auto">Techno<\/span>/, l);
       assert.match(v, /<span class="vt-nom" dir="auto">Hard Techno Night<\/span>/, l);
-      assert.match(v, /class="vt-lieu"><span dir="auto">Le Club Test/, l);
+      assert.match(v, /class="vt-lieu"><span dir="auto"(?: data-ville="[^"]*")?>Le Club Test/, l); // panel tour 21 : ville à part pour la petite vignette
       assert.match(v, /class="vt-date">[^<]*12/, l);
       assert.doesNotMatch(v, /Illustration|decors\//, l);
     }

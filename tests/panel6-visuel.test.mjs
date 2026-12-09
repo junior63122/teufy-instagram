@@ -21,7 +21,7 @@ test('panel6 : petite vignette des listes = date courte + style + lieu (6 langue
     for (const l of LANGUES) {
       const v = P.vignette(S, '', TXT[l], l);
       assert.match(v, /<span class="vt-court">[^<]*31[^<]*<\/span>/, `${l} : date courte`);
-      assert.match(v, /class="vt-lieu"><span dir="auto">Magnolia Café · Nice/, `${l} : lieu`);
+      assert.match(v, /class="vt-lieu"><span dir="auto"(?: data-ville="[^"]*")?>Magnolia Café · Nice/, `${l} : lieu`); // panel tour 21
       assert.match(v, /<span class="vt-echo">(<span>[^<]+<\/span>){3}<\/span><span class="vt-style"/, `${l} : le style répété remplit le haut`);
       assert.doesNotMatch(v, /[\p{Extended_Pictographic}]/u, `${l} : pas d'emoji`);
     }

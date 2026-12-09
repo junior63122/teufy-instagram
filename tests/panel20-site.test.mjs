@@ -62,8 +62,8 @@ test('panel20 3 : billet texte compact sur ordinateur (bandeau de 136 px, rangé
   assert.deepEqual(visuelEnTete([gare, pony, lantre, high]).map((x) => x.id), ['pony', 'high', 'gare', 'lantre']);
   assert.deepEqual(visuelEnTeteParJour([gare, pony, S({ id: 'demain', jour: '2026-12-11' })]).map((x) => x.id), ['pony', 'gare', 'demain']);
   assert.ok(regles('.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)').some((d) => /height:136px!important/.test(d) && /aspect-ratio:auto!important/.test(d)));
-  assert.ok(regles('.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)').some((d) => /align-self:stretch/.test(d)));
-  assert.ok(!regles('.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)').some((d) => /align-self:start/.test(d)), 'plus de trou sous un billet');
+  assert.ok(regles('.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)').some((d) => /align-self:start/.test(d))); // panel tour 21 : plus d'étirement (crème vide)
+  // Panel tour 21 : la carte n'est plus étirée à la hauteur de sa voisine (crème vide) ; voir tests/panel21-site.test.mjs.
   assert.ok(regles('.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-bas').some((d) => /display:none!important/.test(d)), 'pas de nom répété dans le bandeau');
 });
 
@@ -105,7 +105,7 @@ test('panel20 6 : /ce-soir/ : 8 lieux ouverts, puis « Voir les N autres lieux �
 test('panel20 7 : texte agrandi : évitement caché sans focus, titre bilingue réduit à la langue de la page', () => {
   assert.ok(regles('.saut:not(:focus)').some((d) => /transform:translateY\(calc\(-100% - 24px\)\)/.test(d)));
   assert.ok(regles('.hero h1').some((d) => /overflow-wrap:break-word/.test(d)));
-  assert.ok(regles('.lieu-mini>span *').some((d) => /overflow-wrap:anywhere/.test(d)));
+  assert.ok(regles('.lieu-mini>span *').some((d) => /overflow-wrap:break-word/.test(d))); // panel tour 21 : plus de mot coupé au milieu
   assert.ok(regles('.vtypo .vt-style').some((d) => /padding-bottom:\.2em/.test(d)));
   const n = 'The Glow presents a Christmas night/ La Lueur présente une soirée de Noël';
   assert.equal(titreLangue(n, 'fr'), 'La Lueur présente une soirée de Noël');
@@ -124,7 +124,7 @@ test('panel20 8 : recherche : « hard techno 31 », « sushi », « restaurant A
   for (const q of [' 10 euros ', ' 15 € ', ' 18 ans ', ' 2 places ', ' 45 ', ' 0 ']) assert.equal(A.jourDuMois(q, jPlus), null, q);
   assert.equal(A.SOUS_STYLES['hard techno'], 'hard');
   assert.match(app, /if \(f === 'style' && SOUS_STYLES\[k\] && !sousMots\.includes\(SOUS_STYLES\[k\]\)\) sousMots\.push\(SOUS_STYLES\[k\]\);/);
-  assert.match(app, /const jm = jourDuMois\(reste, jPlus\);/);
+  assert.match(app, /const jm = jourDuMois\(reste, jPlus, \[/); // panel tour 21 : avec les noms connus
   // « sushi » : la page des restos (Entrée), la page « manger tard » aussi proposée.
   const R = A.raccourcisRecherche('fr');
   assert.equal(A.raccourciSeul('sushi', R), 'restaurants/');
