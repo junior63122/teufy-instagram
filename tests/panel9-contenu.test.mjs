@@ -95,8 +95,8 @@ test('panel9 : âge, fin et accès fauteuil sur deux lignes distinctes, libellé
   const S = { id: 'x', nom: 'Hard Techno Night', debut: '2026-12-12T23:00:00+01:00', fin: '', jour: '2026-12-12', lieu: 'Le Club Test', ville: 'Nice', prix: 15, offres: [], styles: ['techno'], tags: [], genres: 'Techno', url: 'https://example.com/', artistes: [] };
   const html = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: { directeur: 'X', nbPartenaires: '200' }, chemin: 'soiree/x/', s: S, soirees: [S], maj: '', lieux: [] });
   // Panel tour 11 : accès fauteuil sous Billets, « non précisé » (âge, fin) descendu dans les infos pratiques : une ligne chacun.
-  const nc = html.match(/<p class="y-note infos-nc">[^]*?<\/p>/)[0], ncP = html.match(/<p class="y-note nc-pratique">[^]*?<\/p>/)[0];
-  assert.equal((nc.match(/class="nc-ligne"/g) || []).length, 1);
+  const nc = html.match(/<p class="y-note infos-nc acces-court">[^]*?<\/p>/)[0], ncP = html.match(/<p class="y-note nc-pratique">[^]*?<\/p>/)[0];
+  assert.equal((nc.match(/<a /g) || []).length, 1); // panel tour 13 : une seule ligne courte, un lien
   assert.equal((ncP.match(/class="nc-ligne"/g) || []).length, 1);
   const css = readFileSync(new URL('../site/style.css', import.meta.url), 'utf8');
   assert.match(css, /\.y-note\.infos-nc\{font-size:0\.9375rem/);

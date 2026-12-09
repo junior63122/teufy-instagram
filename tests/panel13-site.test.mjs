@@ -1,0 +1,170 @@
+// Panel tour 13 (09/12/2026), lot « site » : une correction = un test qui l'aurait détectée. Aucun appel réseau, aucune IA.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import {
+  pourTests as P, marquerProgrammes, espacerMemesAffiches, estProgramme, affichesTete, imagePrioritaire, ratioActu,
+  visuelLieuMini, ligneAcces, ACCES_COURT, ACCES_REPONSE, titreFiche, ligneSource, kitPresse, PRESSE_KIT, attribuerPhotosVraies,
+} from '../src/site.mjs';
+import { TXT, LANGUES } from '../src/site-langues.mjs';
+
+const lireF = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
+const site = lireF('src/site.mjs'), app = lireF('site/app.js'), css = lireF('site/style.css');
+const tr = (x) => x;
+const t = TXT.fr;
+const S = (o = {}) => ({ id: 'essai-2026-12-31', nom: 'Essai', debut: '2026-12-31T22:00:00.000Z', jour: '2026-12-31', lieu: 'Le Club', ville: 'Nice', prix: 10, offres: [], styles: ['techno'], tags: [], genres: 'Techno', accroche: '', filtreVille: 'nice', url: '', artistes: [], autres_dates: [], fin: '', ...o });
+const AFF = 'site/affiches/0214d976558b.jpg';
+const fiche = (s, o = {}) => P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { email: 'contact@exemple.fr' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [], ...o });
+
+test('panel13 1 : sur un écran bas (loupe, téléphone couché, zoom 200 %), aucune barre collante ; « Je cherche » plus compact', () => {
+  const bloc = css.match(/@media\(max-height:500px\)\{\n  ([^{]+)\{position:static!important\}/);
+  assert.ok(bloc, 'règle max-height:500px');
+  const statiques = bloc[1].split(',').map((x) => x.trim());
+  for (const sel of ['.barre', '.je-cherche', '.faq-sommaire', '.fiche-affiche']) assert.ok(statiques.includes(sel), sel);
+  // Toutes les barres collantes du site sont dans la règle (la feuille de filtres reste fixe : c'est une fenêtre).
+  const collants = [...css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{[^{}]*position:sticky/g)].flatMap((m) => m[1].split(',')).map((x) => x.replace(/^.*\)\{/, '').trim()).filter(Boolean);
+  assert.ok(collants.length >= 6);
+  for (const c of collants) assert.ok(statiques.some((x) => c === x || c.replace(':first-child', '') === x || `${c}:not(.feuille)` === x), `barre collante non couverte : ${c}`);
+  assert.ok(statiques.includes('.filtres:not(.feuille)'));
+  assert.match(css, /@media\(max-width:759px\)\{\n  \.je-cherche\{margin-top:10px;padding:6px 16px/);
+});
+
+test('panel13 2 : l\'image principale d\'une fiche (affiche ou photo du lieu) est prioritaire et préchargée', () => {
+  // Affiche.
+  const a = fiche(S({ affiche: AFF, dims: [1080, 1350] }));
+  assert.match(a, /<link rel="preload" as="image" href="[^"]*0214d976558b[^"]*"[^>]*fetchpriority="high">/);
+  // Photo du lieu (cas Ben Carter au Dix-Huit) : plus en « lazy ».
+  const ben = S({ id: 'ben-carter-2026-12-12', nom: 'Ben Carter', lieu: 'Le Dix-Huit', debut: '2026-12-12T21:00:00.000Z', jour: '2026-12-12', genres: 'House', styles: ['house'] });
+  attribuerPhotosVraies([ben]);
+  try {
+    const h = fiche(ben);
+    const img = h.match(/<img class="vignette-ville"[^>]*>/)[0];
+    assert.match(img, /fetchpriority="high"/); assert.doesNotMatch(img, /loading="lazy"/);
+    assert.match(h, /<link rel="preload" as="image" href="[^"]*ledixhuit_nice-couv[^"]*"[^>]*fetchpriority="high">/);
+  } finally { attribuerPhotosVraies([]); }
+  // Fonction pure : seule l'image principale (pas le petit logo) passe en priorité.
+  assert.equal(imagePrioritaire('<img src="logo.webp" loading="lazy">'), '<img src="logo.webp" loading="lazy">');
+  assert.match(imagePrioritaire('<img class="vignette-ville" src="x" loading="lazy" decoding="async">'), /fetchpriority="high" decoding/);
+});
+
+test('panel13 3 : /actus/ : le cadre de l\'image suit son format (16:9 pour un paysage), fond dégradé, plus de noir plat', () => {
+  assert.equal(ratioActu({ image_site: 'x.jpg', dims: [1920, 1080] }), ' style="--ratio:1.778"');
+  assert.equal(ratioActu({ image_site: 'x.jpg', dims: [3000, 1000] }), ' style="--ratio:1.778"', 'jamais plus large que 16:9');
+  assert.equal(ratioActu({ image_site: 'x.jpg', dims: [1080, 1350] }), '', 'affiche en hauteur : cadre 4:5 d\'origine');
+  assert.equal(ratioActu({ image_site: 'x.jpg' }), '');
+  assert.match(site, /<span class="actu-img\$\{a\.visuel \? ' visuel' : ''\}"\$\{ratioActu\(a\)\}>/);
+  assert.match(css, /\.actu-img\[style\*="--ratio"\]\{aspect-ratio:var\(--ratio\)\}/);
+  assert.match(css, /\.actu-img\{background:radial-gradient\(/);
+});
+
+test('panel13 4 : affiche de programme : jamais en tête de page, jamais deux fois côte à côte, petite vignette dans les cartes', () => {
+  const p1 = S({ id: 'p1', nom: 'Je-Dis-Techno', affiche: AFF, jour: '2026-12-10', debut: '2026-12-10T20:00:00.000Z', buzz: 0.9 });
+  const p2 = S({ id: 'p2', nom: 'Shaï Hulud', affiche: AFF, jour: '2026-12-10', debut: '2026-12-10T21:00:00.000Z', buzz: 0.9 });
+  const autre = S({ id: 'a', nom: 'Autre', affiche: 'site/affiches/autre-xyz.jpg', jour: '2026-12-10', debut: '2026-12-10T22:00:00.000Z' });
+  const marque = S({ id: 'm', nom: 'Marquée', affiche: 'site/affiches/marquee-xyz.jpg', afficheProgramme: true });
+  marquerProgrammes([p1, p2, autre, marque]);
+  try {
+    assert.ok(p1.programme && p2.programme && marque.programme && !autre.programme);
+    assert.ok(estProgramme(AFF));
+    // Tête de page.
+    assert.deepEqual(affichesTete([p1, p2, autre], new Date('2026-12-09T12:00:00Z')), ['site/affiches/autre-xyz.jpg']);
+    assert.doesNotMatch(P.collage('', 0, null, [AFF, 'site/affiches/autre-xyz.jpg']), /0214d976558b/);
+    // Jamais deux fois de suite.
+    const ordre = espacerMemesAffiches([p1, p2, autre]).map((x) => x.id);
+    assert.deepEqual(ordre, ['p1', 'a', 'p2']);
+    assert.deepEqual(espacerMemesAffiches([p1, p2]).map((x) => x.id), ['p1', 'p2'], 'rien à intercaler : l\'ordre ne change pas');
+    // Petite vignette dans les cartes (pas dans les listes compactes, déjà petites).
+    assert.match(P.carte(p1, { t, base: '', lang: 'fr' }), /class="affiche[^"]* programme"/);
+    assert.doesNotMatch(P.carte(p1, { t, base: '', lang: 'fr', compacte: true }), / programme"/);
+    assert.match(css, /\.carte \.affiche\.programme \.principale\{[^}]*max-height:220px!important/);
+  } finally { marquerProgrammes([]); }
+  assert.match(site, /const vedette = \[\.\.\.semaine\]\.filter\(\(s\) => s\.affiche && !s\.programme/);
+  assert.match(site, /<div class="rangee">\$\{espacerMemesAffiches\(l\)\.map/);
+});
+
+test('panel13 5 : « Ouverts ce soir » : vraie photo du lieu si on l\'a, sinon son logo, sinon le lieu sort du bloc', () => {
+  const lieu = (nom, extra = {}) => ({ nom, ville: 'Nice', type: 'club', slug: nom.toLowerCase().replace(/[^a-z0-9]+/g, '-'), details: { horaires: 'Lun–Dim 18h–5h', le: '2026-12-01T00:00:00Z', sources: ['https://exemple.fr/'] }, ...extra });
+  const h = P.lieuxSoirAccueil([lieu('Le Six'), lieu('Opera'), lieu('Avec Logo', { photo: 'site/lieux/logo.webp' })], { tr });
+  assert.doesNotMatch(h, /Le Six|Opera/);
+  assert.match(h, /Avec Logo/);
+  assert.equal(visuelLieuMini({ nom: 'X' }), null);
+  assert.deepEqual(visuelLieuMini({ nom: 'X', photo: 'site/lieux/x.webp' }), { src: 'site/lieux/x.webp', photo: false });
+  // Photo de salle relue (Le Dix-Huit) : elle passe devant le logo.
+  if (existsSync(new URL('../site/lieux/ledixhuit_nice-couv-480.webp', import.meta.url))) assert.equal(visuelLieuMini({ nom: 'Le Dix-Huit', instagram: 'ledixhuit_nice', photo: 'site/lieux/logo.webp' }).photo, true);
+  assert.match(css, /\.lieu-mini img\.lieu-photo\{border-radius:12px\}/);
+});
+
+test('panel13 6 : fiche : « Accès fauteuil » en une ligne courte sous Billets ; titre court, line-up en sous-titre', () => {
+  const s = S({ url: 'https://shotgun.live/fr/events/x', contactLieu: { instagram: 'leclub' } });
+  const h0 = fiche(s), tete = h0.slice(h0.indexOf('<header class="fiche-tete">'), h0.indexOf('</header>', h0.indexOf('<header class="fiche-tete">')));
+  const ligne = tete.match(/<p class="y-note infos-nc acces-court">([^]*?)<\/p>/)[1];
+  assert.match(ligne, /^<a href="https:\/\/www\.instagram\.com\/leclub\/"[^>]*>Accès fauteuil[\s ]: demander au lieu<\/a>$/);
+  assert.ok(tete.indexOf('acces-court') > tete.indexOf('fiche-cle-actions'));
+  for (const l of LANGUES) for (const k of Object.keys(ACCES_COURT)) { assert.ok(ACCES_COURT[k][l], `${k} ${l}`); assert.ok(ACCES_COURT[k][l].length <= 56, `${k} ${l} court`); }
+  // Titre.
+  assert.deepEqual(titreFiche({ nom: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)', lieu: 'Le 109 - Frigo 16' }), { titre: 'Brodinski', sous: '+ Tobhi TM & Friends / Lariate Club' });
+  assert.deepEqual(titreFiche({ nom: "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez", lieu: 'AREV Saint-Tropez' }), { titre: "Nouvel An Saint-Sylvestre au Zelli's Club", sous: '' });
+  assert.deepEqual(titreFiche({ nom: 'Showcase #5 : Luzula / Venin Carmin / Code 150', lieu: 'MJC Picaud' }).sous, '');
+  assert.equal(titreFiche({ nom: 'Showcase #5 : Luzula / Venin Carmin / Code 150', lieu: 'MJC Picaud' }).titre, 'Showcase #5 : Luzula / Venin Carmin / Code 150');
+  const b = fiche(S({ nom: 'BRODINSKI (+ Tobhi TM & Friends / Lariate Club)' }));
+  assert.match(b, /<h1>Brodinski<\/h1><p class="sous-titre-fiche" dir="auto">\+ Tobhi TM &amp; Friends \/ Lariate Club<\/p>/);
+});
+
+test('panel13 7 : neige et bouton seulement sur l\'accueil et la page de la saison', () => {
+  const tete = app.slice(app.indexOf('// --- Décor de saison (08/12/2026)'), app.indexOf('(() => {\n  const T = JSON.parse'));
+  const { pageDecor } = new Function(`${tete}; return { pageDecor };`)();
+  const doc = (page, bandeau = 'noel/') => ({ location: { href: `https://teufyparty.com/${page}` }, querySelector: (q) => (q.startsWith('link') ? { href: `https://teufyparty.com/${page}` } : q.startsWith('.bandeau-saison') && bandeau ? { getAttribute: () => `/${bandeau}`, href: `https://teufyparty.com/${bandeau}` } : null) });
+  assert.equal(pageDecor(doc('')), true, 'accueil');
+  assert.equal(pageDecor(doc('en/')), true, 'accueil anglais');
+  assert.equal(pageDecor(doc('noel/')), true, 'page de Noël');
+  assert.equal(pageDecor(doc('soirees-techno/')), false);
+  assert.equal(pageDecor(doc('ce-soir/')), false);
+  assert.equal(pageDecor(doc('nice/', '')), false, 'sans saison : rien');
+  assert.match(app, /pageAgenda\(document\) && pageDecor\(document\)\) decorSaison\(/);
+});
+
+test('panel13 8 : ordinateur : la grande carte ne s\'étire plus (plus de grand vide crème au-dessus du texte)', () => {
+  assert.match(css, /@media\(min-width:980px\)\{\.carte\.solo-large\{align-self:start\}/);
+});
+
+test('panel13 9 : entrée libre : la source officielle, avec son lien quand on l\'a, jamais inventé', () => {
+  const frejus = S({ prix: 0, url: '', sourceSite: "Ville de Fréjus / Estérel Côte d'Azur" });
+  assert.equal(ligneSource(frejus), '<p class="y-note source-officielle">Source : <span dir="auto">Ville de Fréjus / Estérel Côte d&#39;Azur</span></p>');
+  assert.match(ligneSource(S({ prix: 0, sourceSite: 'provence-alpes-cotedazur.com', lienVerifie: 'https://provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/' })), /href="https:\/\/provence-alpes-cotedazur\.com\/fiche\/soirees-dj-8041695\/"[^>]*>provence-alpes-cotedazur\.com</);
+  assert.match(ligneSource(S({ prix: 0, sourceSite: 'cannes.com' })), /href="https:\/\/cannes\.com\/"/);
+  assert.equal(ligneSource(S({ prix: 0, sourceSite: 'Instagram' })), '', 'un réseau social n\'est pas une source officielle');
+  assert.equal(ligneSource(S({ prix: 15, sourceSite: 'cannes.com' })), '', 'seulement pour les soirées gratuites');
+  assert.equal(ligneSource(S({ prix: 0, sourceSite: 'shotgun.live', url: 'https://shotgun.live/fr/events/roller' })), '', 'gratuite avec réservation : le bouton suffit');
+  assert.match(fiche(frejus), /fiche-cle-actions[^]*<p class="y-note source-officielle">Source/);
+  assert.match(site, /sourceSite: String\(e\.source_site \|\| ''\)/);
+});
+
+test('panel13 10 : /presse/ : logo SVG, logo sur fond crème, 3 captures légères du site', () => {
+  for (const f of ['teufy-logo.svg', 'teufy-logo-creme.svg', 'teufy-logo-creme.png', 'capture-accueil.webp', 'capture-fiche.webp', 'capture-agenda.webp']) assert.ok(existsSync(new URL(`../site/img/presse/${f}`, import.meta.url)), f);
+  for (const f of ['teufy-logo.svg', 'teufy-logo-creme.svg']) {
+    const svg = lireF(`site/img/presse/${f}`);
+    assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="[-\d ]+"/);
+    assert.doesNotMatch(svg, /<image|base64/, 'vrai tracé vectoriel, pas une image collée');
+    // Mêmes proportions que le logo d'origine (577 x 472), sans déformation.
+    const vb = svg.match(/viewBox="([-\d ]+)"/)[1].split(' ').map(Number);
+    if (f === 'teufy-logo.svg') assert.deepEqual(vb, [0, 0, 577, 472]);
+  }
+  assert.match(lireF('site/img/presse/teufy-logo-creme.svg'), /fill="#F4EFE6"/);
+  for (const n of ['accueil', 'fiche', 'agenda']) assert.ok(readFileSync(new URL(`../site/img/presse/capture-${n}.webp`, import.meta.url)).length < 150_000, n);
+  const k = kitPresse({ lang: 'fr', base: '../' });
+  assert.match(k, /href="\.\.\/site\/img\/presse\/teufy-logo\.svg" download="teufy-logo\.svg"/);
+  assert.match(k, /href="\.\.\/site\/img\/presse\/teufy-logo-creme\.svg"/);
+  assert.equal((k.match(/<ul class="kit-captures">[^]*?<\/ul>/)[0].match(/<li>/g) || []).length, 3);
+  for (const l of LANGUES) for (const c of ['svg', 'creme', 'cremePng', 'captures', 'capAccueil', 'capFiche', 'capAgenda']) assert.ok(PRESSE_KIT[l][c], `${l} ${c}`);
+});
+
+test('panel13 11 : e-mail « Accès fauteuil » : aucun délai promis, la réponse du lieu ajoutée sur la fiche dès qu\'on l\'a', () => {
+  const h = ligneAcces(S({ nom: 'Soirée X', instagram: '', contactLieu: null }), { t, email: 'contact@exemple.fr' });
+  const corps = decodeURIComponent(h.match(/&amp;body=([^"]+)"/)[1].replace(/&#39;/g, "'"));
+  assert.match(corps, /« Soirée X » \(Le Club, Nice\) est-elle accessible en fauteuil roulant/);
+  assert.match(corps, /La réponse du lieu sera ajoutée sur la fiche de la soirée dès que nous l'aurons\./);
+  for (const l of LANGUES) {
+    assert.ok(ACCES_REPONSE[l], l);
+    assert.doesNotMatch(ACCES_REPONSE[l], /\d|heures?|jours?|hours?|days?|semaine|week|ore|giorni|horas|días|小时|天|ساعة|يوم/i, `${l} : aucun délai`);
+  }
+});

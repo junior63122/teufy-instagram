@@ -20,7 +20,7 @@ test('panel8 (revu au tour 9) : dans un même jour, ordre des heures ; à heure 
   const l = [S({ id: 'a', debut: '2026-12-31T17:00:00Z' }), S({ id: 'b', url: 'https://shotgun.live/fr/events/x' }), S({ id: 'c', url: 'https://www.instagram.com/p/x/' }), S({ id: 'd', url: 'https://dice.fm/event/y' })];
   assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['a', 'b', 'd', 'c']);
   assert.equal(aBilletterie(l[2]), false);
-  assert.match(site, /for \(const l of Object\.values\(parJour\)\) l\.splice\(0, l\.length, \.\.\.ordreDuJour\(l, \{ reservablesDabord, afficheDabord \}\)\)/);
+  assert.match(site, /for \(const l of Object\.values\(parJour\)\) l\.splice\(0, l\.length, \.\.\.espacerMemesAffiches\(ordreDuJour\(l, \{ reservablesDabord, afficheDabord \}\)\)\)/); // panel tour 13 : jamais deux fois la même image de suite
   // Ordinateur : haut des pages d'agenda compacté (au moins une soirée au premier écran en 1440x900).
   assert.match(css, /@media\(min-width:980px\)\{\s*\.hero\.court:has\(~\.agenda\)\{padding-top:22px/);
 });
@@ -160,7 +160,7 @@ test('panel8 : lot données branché : photos de lieu refusées, une photo par s
   const s = S({ billetterieOrga: { url: 'https://shotgun.live/fr/venues/le-club', compte: 'leclub' } });
   for (const l of LANGUES) assert.match(boutonOrga(s, l), /class="lien-orga"/, l); // libellé honnête : voir panel9-site.test.mjs
   assert.equal(boutonOrga({ ...s, url: 'https://dice.fm/event/x' }, 'fr'), ''); // jamais à côté de vrais billets
-  assert.match(site, /<p class="fiche-cle-actions">\$\{boutonBillets\(s, t, \{ L \}\)\}\$\{boutonOrga\(s, lang\)\}<\/p>\$\{sousBillets\}/);
+  assert.match(site, /<p class="fiche-cle-actions">\$\{boutonBillets\(s, t, \{ L \}\)\}\$\{boutonOrga\(s, lang\)\}<\/p>\$\{ligneSource\(s, lang\)\}\$\{sousBillets\}/);
   assert.match(site, /billetterieOrga: \/\^https/);
   assert.equal(siteArtiste('https://linktr.ee/UgoPuccinelli'), 'https://linktr.ee/UgoPuccinelli');
   assert.equal(siteArtiste('http://x.com'), ''); assert.equal(siteArtiste('javascript:alert(1)'), '');

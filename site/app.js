@@ -198,6 +198,15 @@ function lieuxOuvertsSource(doc, n = 6, villes = null) {
 }
 // Accueil (toutes langues) : d'après l'adresse canonique de la page.
 function estAccueil(doc) { let u = ''; try { u = new URL(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href).pathname; } catch { u = ''; } return /^\/((en|it|es|zh|ar)\/?)?(index\.html)?$/.test(u); }
+// Panel tour 13 (jeunes : « neige et bouton Couper la neige sur toutes les pages, fait site de mairie ») : le décor de saison
+// (et donc son bouton) seulement sur l'accueil et sur la page de la saison (celle du bandeau « Noël · Toutes les soirées »).
+function pageDecor(doc) {
+  if (estAccueil(doc)) return true;
+  const a = doc.querySelector('.bandeau-saison:not(.bandeau-nouveau)'); if (!a) return false;
+  const chemin = (h) => { try { return new URL(h, doc.location.href).pathname.replace(/index\.html$/, '').replace(/\/?$/, '/'); } catch { return ''; } };
+  const ici = chemin(doc.querySelector('link[rel="canonical"]')?.href || doc.location.href), saison = chemin(a.getAttribute('href') || '');
+  return !!ici && ici === saison;
+}
 // Proposition de langue : navigateur en en/it/es/zh/ar (et pas en français) sur une page française qui existe dans cette langue.
 const TEXTES_LANGUE = { en: ['This page exists in English', 'View', 'Close'], it: ['Questa pagina esiste in italiano', 'Apri', 'Chiudi'], es: ['Esta página existe en español', 'Ver', 'Cerrar'], zh: ['本页面有中文版', '查看', '关闭'], ar: ['هذه الصفحة متوفرة بالعربية', 'عرض', 'إغلاق'] };
 // 09/12/2026 (panel tour 10 : rien pour un navigateur en allemand, néerlandais, russe ou portugais, l'Erasmus allemand restait
@@ -1004,7 +1013,7 @@ function cibleAppui(cible) {
   const saison = saisonDu(mmjjSaison, new URLSearchParams(location.search).get('saison'));
   if (saison) document.documentElement.dataset.saison = saison;
   const heroDecor = document.querySelector('main .hero');
-  if (saison && MOTIFS_SAISON[saison] && heroDecor && pageAgenda(document)) decorSaison(heroDecor, saison, reduit);
+  if (saison && MOTIFS_SAISON[saison] && heroDecor && pageAgenda(document) && pageDecor(document)) decorSaison(heroDecor, saison, reduit);
   const cartes = [...document.querySelectorAll('.liste .carte')];
   // Soirées terminées : elles disparaissent d'elles-mêmes (la page n'est régénérée qu'une fois par jour).
   const finies = new Set(cartes.filter((c) => c.dataset.jour < auj || maintenant > debut(c) + DUREE));

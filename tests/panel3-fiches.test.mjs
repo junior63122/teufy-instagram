@@ -31,7 +31,7 @@ test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté c
 test('fiche : âge minimum inconnu dit honnêtement, dans les 6 langues (ligne regroupée depuis le panel tour 6)', () => {
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
-    assert.match(m, /<p class="y-note infos-nc">/, l);
+    assert.match(m, /<p class="y-note infos-nc acces-court">/, l); // panel tour 13 : ligne courte
     assert.ok(m.includes(TXT[l].ncAge.replace(/'/g, '&#39;')), l);
     assert.doesNotMatch(m, new RegExp(`<dt>${TXT[l].ageMin}</dt>`), l);
   }
@@ -61,7 +61,7 @@ test('artistes : un nom connu écrit dans le titre est repris (« Mungo’S Hi F
 const lieu = (nom, ville, type = 'bar', horaires = 'Lun–Dim 18h–2h', extra = {}) => ({ nom, ville, type, slug: nom.toLowerCase().replace(/[^a-z0-9]+/g, '-'), details: horaires ? { horaires, le: '2026-12-01T00:00:00Z', sources: ['https://exemple.fr/'] } : null, ...extra });
 
 test('accueil, bloc « Ouverts ce soir » : Nice d\'abord, puis les autres villes', () => {
-  const lieux = [lieu('Bar Monaco A', 'Monaco', 'bar', 'Lun–Dim 18h–2h', { photo: 'x.jpg', score: 9 }), lieu('Bar Monaco B', 'Monaco', 'bar', 'Lun–Dim 18h–2h', { photo: 'y.jpg', score: 8 }), lieu('Bar Nice', 'Nice'), lieu('Bar Toulon', 'Toulon')];
+  const lieux = [lieu('Bar Monaco A', 'Monaco', 'bar', 'Lun–Dim 18h–2h', { photo: 'x.jpg', score: 9 }), lieu('Bar Monaco B', 'Monaco', 'bar', 'Lun–Dim 18h–2h', { photo: 'y.jpg', score: 8 }), lieu('Bar Nice', 'Nice', 'bar', 'Lun–Dim 18h–2h', { photo: 'n.jpg' }), lieu('Bar Toulon', 'Toulon', 'bar', 'Lun–Dim 18h–2h', { photo: 't.jpg' })]; // panel tour 13 : un lieu sans visuel n'entre plus dans le bloc
   const h = P.lieuxSoirAccueil(lieux, { tr });
   const ordre = [...h.matchAll(/<b>([^<]+)<\/b>/g)].map((x) => x[1]);
   assert.equal(ordre[0], 'Bar Nice');

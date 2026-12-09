@@ -74,11 +74,11 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
 
 test('panel10 4 : ligne âge / fin / accès fauteuil juste sous le bouton Billets (en-tête de la fiche)', () => {
   const m = fiche(S({ url: 'https://shotgun.live/fr/events/x' }));
-  const iBillets = m.indexOf('class="fiche-cle-actions"'), iNc = m.indexOf('class="y-note infos-nc"'), iFinTete = m.indexOf('</header>');
+  const iBillets = m.indexOf('class="fiche-cle-actions"'), iNc = m.indexOf('class="y-note infos-nc acces-court"'), iFinTete = m.indexOf('</header>');
   assert.ok(iBillets > 0 && iNc > iBillets && iNc < iFinTete, 'ligne dans l\'en-tête, sous les boutons');
-  assert.equal((m.match(/class="y-note infos-nc"/g) || []).length, 1);
+  assert.equal((m.match(/class="y-note infos-nc acces-court"/g) || []).length, 1);
   assert.match(ligneAcces(S(), { t: TXT.fr }), /Accès fauteuil/);
-  assert.match(css, /\.fiche-tete \.infos-nc\{margin:12px 0 0/);
+  assert.match(css, /\.fiche-tete \.acces-court\{margin:10px 0 0;font-size:0\.875rem\}/); // panel tour 13
 });
 
 test('panel10 5 : filtre rapide → soirées au premier écran ; « Plus de filtres » sur fond plein ; styles jamais coupés au milieu', () => {

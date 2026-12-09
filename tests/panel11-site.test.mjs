@@ -92,7 +92,7 @@ test('panel11 4a : à même jour, affiches d\'abord dans les listes à thème et
 test('panel11 4b : « non précisé » dans les infos pratiques, accès fauteuil sous Billets ; gratuit = « Infos » ; « Autres dates » en police des méta', () => {
   const m = fiche(S({ url: 'https://shotgun.live/fr/events/x' }));
   const tete = m.slice(0, m.indexOf('</header>'));
-  assert.match(tete, /class="y-note infos-nc"><span class="nc-ligne"><b>Accès fauteuil<\/b>/);
+  assert.match(tete, /class="y-note infos-nc acces-court"><a [^>]*>Accès fauteuil[\s\u00a0]: /); // panel tour 13 : une ligne courte
   assert.ok(!tete.includes(TXT.fr.ncTitre.replace(/'/g, '&#39;')), 'plus de « Non précisé » au premier écran');
   const iNc = m.indexOf('class="y-note nc-pratique"');
   assert.ok(iNc > m.indexOf('</header>'), 'mention « non précisé » plus bas, dans les infos pratiques');
@@ -175,11 +175,12 @@ test('panel11 8 : « Envoie-la » : champ affiche en premier avec le curseur ; c
 test('panel11 9 : accès fauteuil sans aucun contact : e-mail prérempli « Accès fauteuil » vers Teufy, rien d\'inventé', () => {
   const s = S({ nom: 'Soirée Cannes-Series', instagram: '', contactLieu: null });
   const h = ligneAcces(s, { t: TXT.fr, email: 'contact@exemple.fr' });
-  assert.match(h, /<a href="mailto:contact@exemple\.fr\?subject=Acc%C3%A8s%20fauteuil%20%3A%20Soir%C3%A9e%20Cannes-Series">pose-nous la question par e-mail<\/a>/);
+  // Panel tour 13 : une ligne courte ; le message prérempli dit que la réponse du lieu sera ajoutée sur la fiche (aucun délai promis).
+  assert.match(h, /<a href="mailto:contact@exemple\.fr\?subject=Acc%C3%A8s%20fauteuil%20%3A%20Soir%C3%A9e%20Cannes-Series&amp;body=[^"]+"[^>]*>Accès fauteuil : nous demander<\/a>/);
   assert.match(h, new RegExp(TXT.fr.accesNC));
   // Contact connu : on le garde (pas d'e-mail Teufy à la place).
   assert.doesNotMatch(ligneAcces({ ...s, instagram: 'orga_x' }, { t: TXT.fr, email: 'contact@exemple.fr' }), /mailto:/);
-  for (const l of LANGUES) { assert.ok(ACCES_DEMANDE[l], l); assert.match(fiche(s, { lang: l }), /infos-nc">[^]*?href="mailto:contact@exemple\.fr\?subject=/, l); }
+  for (const l of LANGUES) { assert.ok(ACCES_DEMANDE[l], l); assert.match(fiche(s, { lang: l }), /infos-nc acces-court"><a href="mailto:contact@exemple\.fr\?subject=/, l); }
 });
 
 test('panel11 10 : /presse/ : kit logo téléchargeable et faits déjà publiés ; « The site also covers Occitanie. »', () => {

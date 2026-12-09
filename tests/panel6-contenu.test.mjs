@@ -23,7 +23,7 @@ const ETRANGERES = LANGUES.filter((l) => l !== 'fr');
 test('panel6 : âge, fin et accès inconnus sur une seule ligne discrète, plus trois cases « non précisé »', () => {
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
-    assert.equal((m.match(/class="y-note infos-nc"/g) || []).length, 1, l);
+    assert.equal((m.match(/class="y-note infos-nc acces-court"/g) || []).length, 1, l);
     assert.doesNotMatch(m, /class="age-nc"/, l);
     for (const k of ['ageMin', 'finSoiree', 'accesFauteuil']) assert.ok(!m.includes(`<dt>${TXT[l][k]}</dt>`), `${l} ${k}`);
     for (const k of ['ncTitre', 'ncAge', 'ncFin', 'accesNC', 'accesPlus']) assert.ok(TXT[l][k], `${l} ${k}`);
@@ -31,16 +31,16 @@ test('panel6 : âge, fin et accès inconnus sur une seule ligne discrète, plus 
   // Heure de fin connue : elle reste en case, et sort de la ligne « non précisé ».
   const m = main(fiche({ ...S, fin: '2026-12-13T05:00:00+01:00' }));
   assert.match(m, /<dt>Fin<\/dt><dd>/);
-  assert.doesNotMatch(m.match(/infos-nc">[^]*?<\/p>/)[0], /heure de fin/);
+  assert.doesNotMatch(m.match(/infos-nc acces-court">[^]*?<\/p>/)[0], /heure de fin/);
 });
 
 test('panel6 : accès fauteuil, jamais « appelle le lieu » sans numéro ; contact du lieu ou de l\'organisateur', () => {
   for (const l of LANGUES) assert.doesNotMatch(TXT[l].accesNC, /appelle|call|chiama|llama|致电|اتصل/i, l);
   const L = { nom: 'Le Club Test', slug: 'le-club-test', instagram: 'leclubtest', type: 'club', ville: 'Nice' };
-  assert.match(main(fiche(S, 'fr', [L])), /infos-nc">[^]*href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*>écris au lieu sur Instagram <bdi dir="ltr">@leclubtest<\/bdi>/);
-  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc">[^]*href="\.\.\/\.\.\/clubs-bars\/le-club-test\/">contacts sur la page du lieu/);
-  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc">[^]*écris à l&#39;organisateur sur Instagram <bdi dir="ltr">@orga_x/);
-  assert.match(main(fiche(S, 'en')), /infos-nc">[^]*href="\.\.\/\.\.\/en\/accessibilite\/"/);
+  assert.match(main(fiche(S, 'fr', [L])), /infos-nc acces-court"><a href="https:\/\/www\.instagram\.com\/leclubtest\/"[^>]*title="[^"]*@leclubtest">Accès fauteuil[\s\u00a0]: demander au lieu<\/a>/);
+  assert.match(main(fiche(S, 'fr', [{ ...L, instagram: '' }])), /infos-nc acces-court"><a href="\.\.\/\.\.\/clubs-bars\/le-club-test\/"[^>]*>Accès fauteuil[\s\u00a0]: demander au lieu/);
+  assert.match(main(fiche({ ...S, instagram: 'orga_x' })), /infos-nc acces-court"><a href="https:\/\/www\.instagram\.com\/orga_x\/"[^>]*>Accès fauteuil[\s\u00a0]: demander à l&#39;organisateur/);
+  assert.match(main(fiche(S, 'en')), /infos-nc acces-court"><a href="(?:mailto:[^"]+|\.\.\/\.\.\/en\/accessibilite\/)"[^>]*>Wheelchair access: /);
 });
 
 test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le contact Partenaires, 6 langues', () => {

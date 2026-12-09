@@ -26,7 +26,7 @@ test('neige : seulement sur les pages d\'agenda (accueil, villes, styles, Ce soi
   assert.equal(F.pageAgenda(doc(['agenda'])), true);
   assert.equal(F.pageAgenda(doc(['lieux-ouverts'])), true);
   assert.equal(F.pageAgenda(doc([])), false);
-  assert.match(app, /if \(saison && MOTIFS_SAISON\[saison\] && heroDecor && pageAgenda\(document\)\) decorSaison\(/);
+  assert.match(app, /if \(saison && MOTIFS_SAISON\[saison\] && heroDecor && pageAgenda\(document\) && pageDecor\(document\)\) decorSaison\(/);
   // Plus aucun calque plein écran ni animation sans fin.
   assert.doesNotMatch(app, /decor-saison/);
   assert.doesNotMatch(css, /\.decor-saison|body::(after|before)\{content:"";position:fixed|@keyframes (neige|flocon|tombe)\b/);
