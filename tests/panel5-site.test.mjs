@@ -97,7 +97,7 @@ test('panel5 : « Ce soir » : jamais de titre de groupe vide, « Pas de soirée
 test('panel5 : arabe : codes promo, réductions et comptes isolés de gauche à droite', () => {
   assert.match(site, /<p class="code-ligne"><b dir="ltr">/);
   assert.match(site, /<span class="promo" dir="ltr">/);
-  assert.match(site, /<em dir="ltr">@\$\{esc\(s\.instagram\)\}<\/em>/);
+  assert.match(site, /<em dir="ltr">@\$\{compteCoupable\(s\.instagram\)\}<\/em>/); // panel tour 8 : coupé proprement après « _ »
 });
 
 test('panel5 : accès fauteuil dit honnêtement (pas encore relevé, appeler le lieu) ; heure de fin « non précisée »', () => {

@@ -47,7 +47,7 @@ test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le cont
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
     assert.ok(TXT[l].orgaQ && TXT[l].orgaLien, l);
-    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/#contact">${TXT[l].orgaLien}</a>`), l);
+    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/?soiree=`) && m.includes(`#contact">${TXT[l].orgaLien}</a>`), l); // panel tour 8 : formulaire prérempli
   }
 });
 
@@ -56,7 +56,7 @@ test('panel6 : ancienne fiche retirée = vraie page (titre, message, bouton), 6 
     const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', cible: '#agenda', nom: 'Soirée Test', ville: 'Nice', id: 'soiree-test-2026-12-12' });
     assert.doesNotMatch(r, /<title>Teufy<\/title>/, l);
     assert.match(r, /<title>[^<]{12,} · Teufy<\/title>/, l);
-    assert.ok(r.includes(`<h1>${TXT[l].retireeTitre.replace(/'/g, '&#39;')}</h1>`), l);
+    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${TXT[l].retireeNom('Soirée Test').replace(/'/g, '&#39;')}</h1>`), l); // panel tour 8 : la soirée est nommée
     assert.ok(r.includes(TXT[l].retireeAgenda), l);
     assert.match(r, /<meta name="robots" content="noindex">/);
     assert.doesNotMatch(r, /http-equiv="refresh"/); // panel tour 7 : plus de renvoi automatique (axe meta-refresh)

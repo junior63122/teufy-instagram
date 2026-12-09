@@ -15,7 +15,7 @@ const ldEvent = (html) => JSON.parse(html.match(/<script type="application\/ld\+
 
 test('fiche : « Organisé par » quand on connaît le compte de la soirée', () => {
   const m = main(fiche({ ...S, instagram: 'orga_test' }));
-  assert.match(m, /<small>Organisé par<\/small><b dir="ltr"><bdi dir="ltr">@orga_test<\/bdi><\/b>/); // panel tour 6 : pseudo isolé (arabe)
+  assert.match(m, /<small>Organisé par<\/small><b dir="ltr"><bdi dir="ltr">@orga_<wbr>test<\/bdi><\/b>/); // panel tour 6 : pseudo isolé (arabe)
 });
 
 test('fiche sans organisateur connu : le lieu de la soirée, jamais présenté comme organisateur ; sans lieu : rien', () => {

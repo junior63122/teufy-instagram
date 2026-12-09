@@ -2228,7 +2228,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 /* Fiche : bandeau compact ; le nom est déjà écrit juste au-dessus, on garde date, style et lieu. */
 .affiche-fiche:has(>.vtypo){aspect-ratio:16/10;max-width:none}
 @media(min-width:860px){.affiche-fiche:has(>.vtypo){aspect-ratio:4/3}}
-.affiche-fiche .vtypo .vt-nom{display:none}
+/* 09/12/2026 (panel tour 8, Ben Carter : carte « HOUSE » sans le nom de la soirée) : le nom court reste sur la carte texte de la fiche (2 lignes au plus). */
 .affiche-fiche .vtypo .vt-bas{padding-top:2.4cqmin}
 /* Paysage (bandeau de la fiche sur téléphone) : pas la place d'une ligne entière d'écho, le style reste en bas. */
 @container vt (orientation:landscape){.vtypo .vt-echo{display:none}.vtypo .vt-style{margin-top:auto}}
@@ -2303,3 +2303,41 @@ footer p a{display:inline-block;min-height:24px;min-width:24px;line-height:24px;
 .carte h3 a,.actions a.lien,.y-liens a.lien{padding-block:2px}
 .y-note a{padding-block:4px}
 .pied-titre a{padding-block:5px}
+
+/* 09/12/2026 (panel tour 8) : /nouvel-an/ sur ordinateur 1440x900 : aucune soirée au premier écran (première carte à 960 px).
+   Sur les pages d'agenda (titre + liste), le haut de page est compacté : moins de marge, titre plus petit, collage plus bas,
+   moins d'espace avant la première date. */
+@media(min-width:980px){
+  .hero.court:has(~.agenda){padding-top:22px;padding-bottom:18px;align-items:center}
+  .hero.court:has(~.agenda) h1{font-size:clamp(2.5rem,3.4vw,3.5rem);margin-bottom:10px}
+  .hero.court:has(~.agenda) .etiquette{margin-bottom:10px}
+  .hero.court:has(~.agenda) .collage{height:220px}
+  .hero.court~.agenda{padding-top:16px}
+  .hero.court~.agenda .liste .jour:first-child h2{margin-top:8px;margin-bottom:12px;font-size:2rem}
+}
+
+/* 09/12/2026 (panel tour 8) : compte de l'organisateur tronqué en « @ledixhuit_… » : il passe à la ligne au lieu d'être coupé. */
+.orga-txt{flex:1 1 auto}
+.orga-txt b,.orga-txt em{white-space:normal;text-overflow:clip;overflow-wrap:break-word}
+
+/* 09/12/2026 (panel tour 8, WCAG 2.2.2) : même sans « réduire les animations », plus rien ne bouge sans fin : les formes floues
+   du haut de page, les pastilles des pages pros, le zoom des photos, le défilé des logos, la guirlande et le titre doré
+   s'arrêtent après quelques cycles (les points « en direct » s'arrêtent déjà après 3 battements). */
+.hero-deco span{animation-iteration-count:2}
+.orga-puce{animation-iteration-count:4}
+img.hero-photo{animation-iteration-count:2}
+.piste{animation-iteration-count:2}
+.guirlande::before,.guirlande::after{animation-iteration-count:4}
+html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
+/* 09/12/2026 (panel tour 8) : liens de 22 px de haut sur /presse/ et /contact/ (adresse e-mail seule sur sa ligne) : 24 px au moins. */
+.page-presse a.lien,.page-contact a.lien{display:inline-block;padding-block:2px;min-height:24px;box-sizing:border-box}
+/* 09/12/2026 (panel tour 8) : accroche de l'accueil coupée à 375 px (« …et dans le… ») : deux lignes possibles, jamais coupée. */
+@media(max-width:759px){.hero.court.hero-affiches:has(~.agenda) .hero-texte>p:not(.etiquette){-webkit-line-clamp:2}}
+/* 09/12/2026 (panel tour 8, CLS de l'accueil) : place réservée au bloc « Pas de soirée ce soir » (hauteur qui dépasse le bas de l'écran :
+   l'écart avec la hauteur finale ne déplace rien de visible). */
+.pcs-place{display:none}
+.pcs-place.pcs-reserve{display:block;min-height:700px}
+@media(min-width:760px){.pcs-place.pcs-reserve{min-height:340px}}
+/* 09/12/2026 (panel tour 8 : « Nice 3 open » collé sous la phrase des sources) : 24 px avant le premier titre de ville. */
+.tard-page .avert{margin-bottom:24px}
+.pistes-res{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px} /* 09/12/2026 (panel tour 8) : pistes quand la recherche ne trouve rien */

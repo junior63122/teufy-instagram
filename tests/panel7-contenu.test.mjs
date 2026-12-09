@@ -10,6 +10,7 @@ import {
 } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 import { captionBonPlan } from '../src/captions.mjs';
+const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
 const TR = JSON.parse(readFileSync(new URL('../contenus/traductions.json', import.meta.url), 'utf8'));
 const outil = (f) => readFileSync(new URL(`../outils/${f}`, import.meta.url), 'utf8');
@@ -24,7 +25,7 @@ test('panel7 : soirée retirée = page du site (menu, pied de page), nom, date, 
     S({ id: 'd-2026-12-11', nom: 'D Nice house', ville: 'Nice', debut: '2026-12-11T22:00:00.000Z', styles: ['house'] }),
     S({ id: 'passee-2026-12-01', nom: 'Passée', ville: 'Nice', debut: '2026-12-01T22:00:00.000Z' }),
   ];
-  assert.deepEqual(soireesProches({ soirees, id: 'x', ville: 'Nice', styles: ['techno'], now }).map((x) => x.id), ['b-2026-12-14', 'd-2026-12-11', 'c-2026-12-13']);
+  assert.deepEqual(soireesProches({ soirees, id: 'x', ville: 'Nice', styles: ['techno'], now }).map((x) => x.id), ['b-2026-12-14', 'd-2026-12-11']); // panel tour 8 : jamais Cannes pour Nice
   for (const l of LANGUES) {
     const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', id: 'vieille-techno-2026-12-19', nom: 'Vieille Soirée', ville: 'Nice', lieu: 'Le Club', soirees, now });
     assert.doesNotMatch(r, /http-equiv="refresh"/, l);
@@ -33,9 +34,9 @@ test('panel7 : soirée retirée = page du site (menu, pied de page), nom, date, 
     assert.match(r, /<meta name="teufy-ancienne-fiche" content="retiree">/, l);
     assert.match(r, /<header class="barre">/, l);
     assert.match(r, /<footer>/, l);
-    assert.match(r, /<p class="retiree-nom"><b dir="auto">Vieille Soirée<\/b><\/p>/, l);
+    assert.ok(r.replace(/\u00a0/g, ' ').includes(`<h1>${esc(TXT[l].retireeNom('Vieille Soirée'))}</h1>`), l); // panel tour 8 : nom dans le titre
     assert.match(r, /class="retiree-infos">[^<]*19[^<]*Le Club, Nice</, l);
-    assert.equal((r.match(/<article class="carte/g) || []).length, 3, l);
+    assert.equal((r.match(/<article class="carte/g) || []).length, 2, l);
     assert.ok(r.includes(`soiree/b-2026-12-14/`), l);
     assert.ok(!r.includes('soiree/passee-2026-12-01/'), l);
     const info = infosAncienneFiche(r); // repères relus au passage suivant

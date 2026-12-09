@@ -64,7 +64,7 @@ test('« pas de soirée ce soir » : accueil seulement (pas les pages de style n
   assert.equal(F.estAccueil(lieu('https://teufyparty.com/en/')), true);
   assert.equal(F.estAccueil(lieu('https://teufyparty.com/soirees-techno/')), false);
   assert.equal(F.estAccueil(lieu('https://teufyparty.com/it/ce-week-end/')), false);
-  assert.match(app, /if \(l && estAccueil\(document\) && cartes\.length/);
+  assert.match(app, /const avecBloc = l && estAccueil\(document\) && cartes\.length/);
   assert.match(app, /\.pcs-accueil'\)\.forEach\(\(p\) => \{ p\.hidden = !!\(etat\.q \|\| filtresActifs\(\)\); \}\)/);
   for (const L of ['fr', 'en', 'it', 'es', 'zh', 'ar']) {
     const h = F.htmlPasCeSoir(L, { ouverts: 34, lienLieux: '#lieux-ouverts', prochaine: { nom: 'A <b>', url: '/x/', quand: 'Mercredi' } }, echap);
