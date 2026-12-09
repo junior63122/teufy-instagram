@@ -43,7 +43,7 @@ test('panel16 2 : /clubs-bars/ : villes sur une rangée qui défile (téléphone
   ];
   assert.deepEqual(lieux.map(estLgbt), [true, false, true, false], 'jamais « Agay » ni deviné');
   const h = P.pageLieux({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: {}, chemin: 'clubs-bars/', maj: '', lieux });
-  assert.match(h, /<button type="button" class="puce" data-type-lieu="lgbt">LGBTQ\+ · 2<\/button><\/p>/);
+  assert.match(h, /<button type="button" class="puce" aria-pressed="false" data-type-lieu="lgbt">LGBTQ\+ · 2<\/button><\/p>/);
   assert.match(h, /<p class="liens-styles villes-lieux"><a class="puce" href="#v-nice">Nice · 2<\/a>/);
   assert.equal((h.match(/data-lgbt="1"/g) || []).length, 2);
   // Sans lieu sourcé LGBTQ+ : pas de puce.

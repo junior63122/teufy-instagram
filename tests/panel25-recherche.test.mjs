@@ -113,8 +113,9 @@ test('panel25 4 : « jazz concert » / « concert jazz » : « Pas de « jazz »
   for (const q of ['jazz concert', 'concert jazz']) {
     const r = A.chercherSoireesRech(ITEMS, q, CTX);
     assert.equal(r.raison, 'mots', q);
-    assert.equal(A.texteSansMot(r.c, r.raison, 'fr'), 'Pas de « jazz » annoncé pour l’instant. Autres pistes :', q);
-    assert.equal(A.texteSansMot(r.c, r.raison, 'en'), 'No “jazz” listed for now. Other ideas:');
+    // panel tour 32 (autres : metal et reggae sous « Autres pistes ») : les autres concerts, présentés comme tels.
+    assert.equal(A.texteSansMot(r.c, r.raison, 'fr'), 'Pas de concert jazz annoncé pour l’instant ; autres concerts à venir :', q);
+    assert.equal(A.texteSansMot(r.c, r.raison, 'en'), 'No jazz concert listed for now; other upcoming concerts:');
     const c = A.soireesCouche(ITEMS, q, { ...CTX, max: 50 });
     assert.deepEqual(ids(c), ids(r.liste)); assert.equal(c.raison, 'mots');
   }

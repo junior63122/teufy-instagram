@@ -50,7 +50,7 @@ test('panel26 2 : « Pas de « X » annoncé » seulement si rien ne répond à 
   assert.deepEqual(r.lieux.map((x) => x.n), ['Le Swing', 'Le Glam']);
   assert.doesNotMatch(A.texteSansMot(c, 'mots', 'fr', r.lieux), /« lgbt »/);
   // « jazz » : aucun lieu ne le porte : la phrase reste.
-  assert.match(A.texteSansMot(A.comprendreRecherche('concert jazz', CTX), 'mots', 'fr', lgbt), /^Pas de « jazz » annoncé/);
+  assert.match(A.texteSansMot(A.comprendreRecherche('concert jazz', CTX), 'mots', 'fr', lgbt), /^Pas de concert jazz annoncé/); // panel tour 32
   // Mots de liaison des 6 langues.
   for (const q of ['dove mangiare dopo la discoteca a nizza', 'donde comer despues de la discoteca en niza', 'manger apres la boite nice', 'eat after the club nice', 'mangiare prima della serata'])
     assert.equal(A.texteSansMot(A.comprendreRecherche(q, CTX), 'mots', 'it'), '', q);
