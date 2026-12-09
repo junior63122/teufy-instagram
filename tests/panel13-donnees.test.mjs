@@ -94,7 +94,10 @@ test('billetterie : une page de recherche ou de liste n\'est jamais la billetter
     assert.equal(lienGenerique(u), false, u);
   const frenchy = WEB.find((x) => /nouvel an des Frenchy/i.test(x.name));
   const p = liensPropres(frenchy, new Set());
-  assert.equal(p.url, '', 'Frenchy : la page de recherche Weezevent est retirée (aucun lien de la soirée vérifié)');
+  // Panel tour 14 : la page Weezevent de la soirée a été relevée sur la fiche de l'office de tourisme : elle remplace la
+  // page de recherche (qui reste refusée).
+  assert.match(p.url, /^https:\/\/my\.weezevent\.com\/le-nouvel-an-des-frenchy/, 'Frenchy : page de la soirée, jamais la recherche Weezevent');
+  assert.equal(liensPropres({ ...frenchy, url: 'https://recherche.weezevent.com/', lien_verifie: '' }, new Set()).url, '');
 });
 
 test('billetterie : Infoconcert est un agenda, le bouton dit « Infos » (pas « Billets »)', () => {
@@ -109,7 +112,9 @@ test('affiches : le programme de décembre de L\'Antre, relu à la main, illustr
   const ev = (name, start) => ({ name, start, venue: 'L’Antre', city: 'Nice', image: img });
   const l = [ev('X-Mas Party by Nightcore', '2026-12-26T20:00:00.000Z'), ev('MANSORY MUZIK', '2026-12-27T04:00:00.000Z'), ev('DÏDJØK', '2026-12-19T04:00:00.000Z'), ev('Soirée inconnue', '2026-12-26T20:00:00.000Z')];
   const r = affichesNonSpecifiques(l, { posts: new Map(), lecture: () => null });
-  assert.deepEqual(r.map((e) => !!e.affiche_programme), [true, true, true, false]);
+  // Panel tour 14 : une affiche-programme par nuit : Mansory Muzik (nuit du 26, comme Nightcore) repasse sans affiche.
+  assert.deepEqual(r.map((e) => !!e.affiche_programme), [true, false, true, false]);
+  assert.equal(r[1].image, '');
   assert.equal(r[3].image, '', 'une soirée que le programme ne nomme pas reste sans affiche');
   // Nommée, mais pas à cette date : refusée.
   assert.equal(programmeNommeLaSoiree(ev('MANSORY MUZIK', '2026-12-19T04:00:00.000Z'), { programme: [{ date: '2026-12-27', artistes: ['MANSORY MUZIK'] }] }), false);

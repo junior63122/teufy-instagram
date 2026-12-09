@@ -85,3 +85,13 @@ export function texteHorairesSoir(plagesParJour) {
   }
   return groupes.map((g) => `${NOMS[g.a]}${g.b !== g.a ? `–${NOMS[g.b]}` : ''} ${g.h}`).join(' · ');
 }
+
+// Panel tour 14 (09/12/2026 : « 17 Rue du Maréchal Foch, 06400 cannes » sur /manger-tard/) : ville saisie en minuscules sur
+// OpenStreetMap remise en casse normale (« cannes » → « Cannes », « saint-raphaël » → « Saint-Raphaël », « la seyne-sur-mer » →
+// « La Seyne-sur-Mer »). Une ville déjà écrite avec des majuscules reste telle quelle.
+const PETITS_MOTS = new Set(['sur', 'de', 'du', 'des', 'en', 'les', 'la', 'le', 'et', 'aux', 'au', 'lès', 'lez']);
+export function casseVille(v) {
+  const x = String(v ?? '').trim();
+  if (!x || x !== x.toLowerCase()) return x;
+  return x.split(/([\s-]+)/).map((m, i) => (/^[\s-]+$/.test(m) || (i > 0 && PETITS_MOTS.has(m)) ? m : m.charAt(0).toUpperCase() + m.slice(1))).join('');
+}

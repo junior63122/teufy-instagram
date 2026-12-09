@@ -8,7 +8,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { lireOSM, fermeturesDeNuit, texteHorairesSoir, ouverturesMatinales } from '../src/horaires-osm.mjs';
+import { lireOSM, fermeturesDeNuit, texteHorairesSoir, ouverturesMatinales, casseVille } from '../src/horaires-osm.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const F = path.join(ROOT, 'contenus', 'nuit-tardive.json');
@@ -47,7 +47,7 @@ const TYPE = (t) => {
   if (t.amenity === 'cafe') return 'Café';
   return 'Restaurant';
 };
-const adresse = (t) => [[t['addr:housenumber'], t['addr:street']].filter(Boolean).join(' '), [t['addr:postcode'], t['addr:city']].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+const adresse = (t) => [[t['addr:housenumber'], t['addr:street']].filter(Boolean).join(' '), [t['addr:postcode'], casseVille(t['addr:city'])].filter(Boolean).join(' ')].filter(Boolean).join(', ');
 const slug = (x) => String(x).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const insta = (t) => { const v = String(t['contact:instagram'] || t.instagram || '').split(';')[0].trim(); const m = v.match(/instagram\.com\/([A-Za-z0-9._]{2,30})/) || v.match(/^@?([A-Za-z0-9._]{2,30})$/); return m ? m[1].toLowerCase() : ''; };
 const site = (t) => { const s = String(t.website || t['contact:website'] || '').split(';')[0].trim(); return /^https?:\/\//.test(s) ? s : ''; };

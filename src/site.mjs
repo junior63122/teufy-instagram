@@ -12,12 +12,12 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { genresList, isTechno } from './genres.mjs';
+import { genresList, isTechno, spectacleSansStyle } from './genres.mjs';
 import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, cleLieu as cleNomLieu } from './comptes.mjs';
@@ -55,6 +55,7 @@ const zoneCote = (txt) => { const x = String(txt || '');
 // 08/12/2026 (panel tour 5, cas Nightcore) : « platines » contenait « latin » et la description entière décidait du style.
 // D'abord les étiquettes et le nom ; la description seulement si rien n'est trouvé.
 const styleDe = (e) => {
+  if (spectacleSansStyle(e)) return []; // panel tour 14 : feu d'artifice public, pas « Commercial »
   const cherche = (t) => STYLES_MUSIQUE.filter(({ re }) => re.test(t)).map(({ cle }) => cle).slice(0, 3);
   // 08/12/2026 (lot donnees5) : étiquettes venues seulement de la recherche web (styles_web: true) : le nom et le texte de la
   // source passent d'abord ; les étiquettes web ne servent que s'ils ne disent rien.
@@ -1089,9 +1090,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const t = TXT[lang];
       const P = pre(lang);
       const tr = (x) => trad(lang, x);
-      const sl = soirees.map((s) => ({ ...s, accroche: tr(s.accroche), description: tr(s.description) }));
-      const sf = soireesFrance.map((s) => ({ ...s, accroche: tr(s.accroche) }));
-      const so = soireesOccitanie.map((s) => ({ ...s, accroche: tr(s.accroche), description: tr(s.description) }));
+      const sl = soirees.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: tr(s.accroche), description: tr(s.description) })); // panel tour 14 : titres génériques traduits à la main
+      const sf = soireesFrance.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: tr(s.accroche) }));
+      const so = soireesOccitanie.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: tr(s.accroche), description: tr(s.description) }));
       const ctx = (chemin) => ({ lang, t, tr, chemin, base: '../'.repeat((lang === 'fr' ? 0 : 1) + chemin.split('/').filter(Boolean).length), compte, T, maj: majTexte(t), actus, partenaires, lieux, festivalsGuide, posts });
       const ajoute = (chemin, f) => pages.push([`${P}${chemin}`, f(ctx(chemin))]);
       ajoute('', (c) => page({ ...c, soirees: sl, posts, now }));
@@ -1323,6 +1324,8 @@ const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw'
 // Fichiers calendrier (.ics) : « Ajouter au calendrier » sur chaque page de soirée.
 // « 23 h 59 » des billetteries = minuit (le site l'écrit « minuit ») : dans l'agenda du visiteur, 00:00 (contrôle terrain 23/11/2026).
 export const debutIcs = (iso) => { const t = Date.parse(iso); return new Date(t).toISOString().slice(14, 16) === '59' && /23:59/.test(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(t))) ? t + 60e3 : t; };
+// Panel tour 14 (lot données : startDate 22:59Z sur 33 pages pour les soirées « minuit ») : même règle dans les données pour Google.
+export const debutLd = (iso) => { const t = debutIcs(iso); return Number.isFinite(t) && t !== Date.parse(iso) ? new Date(t).toISOString() : iso; };
 // Lignes de plus de 75 octets repliées (norme iCalendar), sinon certains agendas coupent ou refusent le fichier.
 export const plierIcs = (l) => { const o = []; let cur = '', n = 0; for (const c of Array.from(l)) { const b = Buffer.byteLength(c); if (n + b > (o.length ? 74 : 75)) { o.push(cur); cur = ''; n = 0; } cur += c; n += b; } o.push(cur); return o.map((x, i) => (i ? ` ${x}` : x)).join('\r\n'); };
 async function ics(soirees, compte) {
@@ -2093,7 +2096,7 @@ function jsonEvent(s, lang, L = null) {
   const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix, ...(s.disponibilite ? { disponibilite: s.disponibilite } : {}) }] : [];
   const rue = s.adresse || (L?.adresse && !/^\s*$/.test(L.adresse) ? L.adresse : '') || adresseDuLieu(s);
   return {
-    '@context': 'https://schema.org', '@type': 'Event', name: s.nom, startDate: s.heureInconnue ? s.jour : s.debut, eventStatus: 'https://schema.org/EventScheduled',
+    '@context': 'https://schema.org', '@type': 'Event', name: s.nom, startDate: s.heureInconnue ? s.jour : debutLd(s.debut) /* panel tour 14 : « minuit » (23h59 des billetteries) = 00:00 du lendemain */, eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', url: `${URL_SITE}${pre(lang)}soiree/${s.id}/`,
     ...(s.accroche ? { description: s.accroche } : {}),
     location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: /monaco|monte/i.test(s.ville) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },

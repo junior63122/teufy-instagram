@@ -506,6 +506,20 @@ const MOTS_VIDES = new Set(['billet', 'billets', 'tickets', 'ticket', 'event', '
 // Mots d'un titre générique (« Nouvel An 2027 », « Réveillon », « Grande soirée du Nouvel An ») : ils ne désignent pas une soirée
 // précise, donc ils ne suffisent jamais à dire que deux annonces (ou une annonce et une offre) parlent de la même soirée.
 export const MOTS_GENERIQUES = new Set(['nouvel', 'an', 'nouvelan', 'reveillon', 'saint', 'sylvestre', 'nye', 'new', 'year', 'years', 'eve', 'fete', 'grande', 'grand', 'nuit', 'soiree', 'soirees', 'party', 'night', 'noel', 'christmas', 'xmas', 'halloween', 'celebration', 'special', 'speciale', 'edition', 'gala', 'diner', 'decembre', 'janvier', 'fevrier', 'happy', 'bonne', 'annee', 'the', 'and', 'des', 'les', 'une', 'evening', 'dinner', 'menu', 'concert', 'ou', 'sortir', 'reveillons']);
+// Panel tour 14 (09/12/2026 : /zh/nouvel-an/ affichait « Réveillon du Nouvel An » 10 fois et « Le nouvel an des Frenchy ») : les
+// noms de soirée restent tels quels, sauf les titres génériques en français, traduits ici à la main (jamais par l'IA). Clé :
+// titre sans accent ni ponctuation. Mêmes traductions que contenus/traductions.json pour les titres déjà relus au tour 13.
+const TITRES_TRADUITS = {
+  'reveillon du nouvel an': { en: "New Year's Eve party", it: 'Veglione di Capodanno', es: 'Fiesta de Nochevieja', zh: '跨年夜派对', ar: 'سهرة رأس السنة' },
+  'soiree du nouvel an': { en: "New Year's Eve party", it: 'Festa di Capodanno', es: 'Fiesta de Año Nuevo', zh: '新年派对', ar: 'حفلة رأس السنة' },
+  'nouvel an 2027': { en: 'New Year 2027', it: 'Capodanno 2027', es: 'Año Nuevo 2027', zh: '2027 新年', ar: 'رأس السنة 2027' },
+  'reveillon de la saint sylvestre': { en: "New Year's Eve celebration", it: 'Veglione di San Silvestro', es: 'Nochevieja', zh: '跨年夜庆祝', ar: 'سهرة ليلة رأس السنة' },
+  'grande soiree du nouvel an 2027': { en: "Big New Year's Eve party 2027", it: 'Grande festa di Capodanno 2027', es: 'Gran fiesta de Año Nuevo 2027', zh: '2027 跨年盛大派对', ar: 'حفلة رأس السنة الكبرى 2027' },
+  'le nouvel an des frenchy': { en: "Frenchy New Year's Eve", it: 'Il Capodanno dei Frenchy', es: 'La Nochevieja de los Frenchy', zh: 'Frenchy 跨年夜', ar: 'سهرة رأس السنة مع Frenchy' },
+};
+const cleTitre = (t) => sansAccent(String(t ?? '')).replace(/[^a-z0-9]+/g, ' ').trim();
+/** Nom affiché d'une soirée dans une langue : traduction à la main d'un titre générique français, sinon le nom tel quel. */
+export const titreTraduit = (nom, lang = 'fr') => (lang === 'fr' ? nom : TITRES_TRADUITS[cleTitre(nom)]?.[lang] || nom);
 /** Titre générique : aucun mot propre à la soirée une fois les mots de fête, de date et de lieu retirés. */
 export function titreGenerique(nom, lieu = '') {
   const l = new Set(sansAccent(lieu).split(/[^a-z0-9]+/));
@@ -1117,6 +1131,19 @@ export function memeSujet(a, b, frequents = new Set()) {
   const ja = Date.parse(a.date), jb = Date.parse(b.date);
   return isNaN(ja) || isNaN(jb) || Math.abs(ja - jb) <= 60 * 864e5;
 }
+// Panel tour 14 (09/12/2026 : « Acid Pauli à la REF SESSION #18 : ce que vous devez savoir », « … : tout ce qu'il faut savoir »,
+// « Christophe Maé sold out ») : titres gabarits de SEO, vouvoiement sur un site qui tutoie, anglais. Réécrits sans IA : la fin
+// gabarit part (le titre garde son sujet), « sold out » devient « complet », les verbes au vouvoiement passent au tutoiement.
+const FIN_GABARIT = /\s*[:–—-]\s*(?:(?:tout )?ce qu.(?:il|on) (?:faut|doit) savoir|ce que (?:vous devez|tu dois|l.on|on) (?:savoir|sait)|ce qu.il faut retenir|(?:toutes )?les infos(?: pratiques)?|infos pratiques|le guide complet)\s*[.!]?\s*$/i;
+const VOUS_TU = [[/\bRéservez\b/g, 'Réserve'], [/\bréservez\b/g, 'réserve'], [/\bDécouvrez\b/g, 'Découvre'], [/\bdécouvrez\b/g, 'découvre'], [/\bVenez\b/g, 'Viens'], [/\bvenez\b/g, 'viens'],
+  [/\bProfitez\b/g, 'Profite'], [/\bprofitez\b/g, 'profite'], [/\bPréparez-vous\b/g, 'Prépare-toi'], [/\bpréparez-vous\b/g, 'prépare-toi'], [/\bNe manquez pas\b/g, 'Ne rate pas'], [/\bne manquez pas\b/g, 'ne rate pas'],
+  [/\bvos\b/g, 'tes'], [/\bVos\b/g, 'Tes']];
+export const sansSoldOut = (s) => String(s ?? '').replace(/\bsold[ -]?out\b/gi, (m) => (m[0] === 'S' ? 'Complet' : 'complet'));
+export function titreActuFactuel(t) {
+  let x = sansSoldOut(String(t ?? '').trim().replace(/(\S)\s+sold[ -]?out\b/i, '$1 : complet').replace(/(^|\s)à (Palais|Théâtre|Zénith|Stade) /g, '$1au $2 ')).replace(FIN_GABARIT, '');
+  for (const [re, v] of VOUS_TU) x = x.replace(re, v);
+  return x.trim();
+}
 /**
  * Filtre des actus (src/site.mjs) : rend { actus, ecartees: [{ titre, raison }] }. Les actus pratiques (type « actu » :
  * trains, contrôles…) ne passent pas le filtre « pas une soirée ». `retirees` : [{ nom, jour, lieu, url, actuelles }].
@@ -1144,7 +1171,7 @@ export function filtrerActus(actus = [], { retirees = [] } = {}) {
     // Panel tour 13 : phrases de remplissage retirées, villes déformées corrigées, dates relatives remplacées par la date.
     const net = (s) => sansDatesRelatives(corrigerVilles(s), a0.date);
     const propre = (s) => net(sansRemplissage(phrases(sansUrgence(s)).filter((p) => !AGE_INVENTE.test(p)).join(' '))).trim();
-    const a = { ...a0, titre: net(titre), ville: corrigerVilles(a0.ville || ''), chapo: propre(chapo), paragraphes: paras.map(propre).filter(Boolean) };
+    const a = { ...a0, titre: titreActuFactuel(net(titre)), ville: corrigerVilles(a0.ville || ''), chapo: sansSoldOut(propre(chapo)), paragraphes: paras.map(propre).map(sansSoldOut).filter(Boolean) };
     if (!a.paragraphes.length) { ecarte('texte vide une fois nettoyé'); continue; }
     // Doublons : même publication source, ou même titre (aux mots vides près) le même jour. On garde la plus complète.
     const k1 = cleSource(a.source), k2 = `${[...motsActu(titre)].filter((m) => m.length >= 4).slice(0, 6).join(' ')}|${String(a.date || '').slice(0, 10)}`;

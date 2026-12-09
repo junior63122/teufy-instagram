@@ -2848,7 +2848,7 @@
       "venue": "Hyatt Regency Palais de la Méditerranée",
       "city": "Nice",
       "address": "",
-      "url": "https://recherche.weezevent.com/",
+      "url": "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice",
       "image": "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg",
       "price": null,
       "tags": [
@@ -2864,14 +2864,19 @@
       "buzz_raison": "Réveillon du Nouvel An dans un palace emblématique avec dress code mascarade.",
       "accroche": "Réveillon masqué et rétro au cœur d'un palace de la Promenade des Anglais.",
       "instagram": [
-        "lacompilevents",
-        "hyattregencynice"
+        "frenchy_prod"
       ],
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://recherche.weezevent.com/",
-      "styles_web": true
+      "lien_verifie": "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice",
+      "styles_web": true,
+      "organisateur": "Frenchy Prod",
+      "sources_sites": [
+        "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice",
+        "https://www.explorenicecotedazur.com/evenement/la-compil-new-years-eve-mascarade/"
+      ],
+      "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/la-compil-new-years-eve-mascarade/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 20h à 2h, Palais de la Méditerranée. Prix non repris (paliers, palier en cours non vérifié)."
     },
     {
       "source": "web",
@@ -2881,7 +2886,7 @@
       "venue": "Salons VIP Est – Stade Allianz Riviera",
       "city": "Nice",
       "address": "",
-      "url": "https://recherche.weezevent.com/",
+      "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
       "image": "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
       "price": null,
       "tags": [
@@ -2897,13 +2902,19 @@
       "accroche": "Célèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.",
       "instagram": [
         "aperodesfrenchy",
-        "allianzriviera"
+        "frenchy_prod"
       ],
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://recherche.weezevent.com/",
-      "styles_web": true
+      "lien_verifie": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+      "styles_web": true,
+      "organisateur": "Frenchy Prod",
+      "sources_sites": [
+        "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
+        "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/"
+      ],
+      "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié)."
     },
     {
       "source": "web",
@@ -3492,13 +3503,13 @@
     },
     {
       "source": "web",
-      "source_site": "InfoConcert",
+      "source_site": "Provence-Alpes-Côte d'Azur Tourisme",
       "name": "RFM PARTY 80 - LES 20 ANS !",
       "start": "2027-01-07T19:00:00.000Z",
       "venue": "Zénith de Toulon",
       "city": "Toulon",
       "address": "",
-      "url": "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145",
       "image": "",
       "price": 35,
       "tags": [
@@ -3525,8 +3536,12 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html",
-      "styles_web": true
+      "lien_verifie": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/concert-20-ans-rfm-party-80-toulon-fr-6331912/",
+      "styles_web": true,
+      "sources_sites": [
+        "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/concert-20-ans-rfm-party-80-toulon-fr-6331912/"
+      ],
+      "_note": "Panel tour 14 (09/12/2026) : lien de réservation (Ticketmaster) donné par la fiche officielle du Comité régional du tourisme (lue le 09/12 : jeudi 7 janvier 2027, 20h, Zénith Toulon, de 35 à 70 €). Page Ticketmaster non lue (protection anti-robot respectée). InfoConcert refuse les robots."
     },
     {
       "source": "web",

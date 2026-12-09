@@ -70,9 +70,11 @@ test('panel12 2 : un programme du lieu qui nomme l\'artiste à sa date illustre 
   const lecture = (e) => (e.image === sem ? luSem : { titre: "L'ANTRE_TECHNO", dates: ['2026-12-12', '2026-12-13', '2026-12-26'], artistes: ['JE-DIS-TECHNO', 'DUB COAST', 'MAGAM'] });
   const r = affichesNonSpecifiques(ev, { posts: new Map(), lecture });
   const de = (n) => r.find((e) => e.name.startsWith(n));
-  assert.equal(de('DJ RÉVOLTEK').affiche_programme, true);
-  assert.equal(de('DJ RÉVOLTEK').image, sem, 'l\'affiche de la semaine qui le nomme');
-  assert.equal(de('DJ K‑NET').image, sem);
+  // Panel tour 14 : l'affiche de la semaine les nomme, mais Je-Dis-Techno (10) et Shaï Hulud (11) l'ont déjà : jamais 3 cartes
+  // en 2 jours avec la même affiche-programme. Révoltek et K-NET (nuit du 12) repassent en carte sans affiche (« Envoie-la »).
+  assert.equal(de('L’Antre – Hard').affiche_programme, true); assert.equal(de('L’Antre – Progressive').image, sem);
+  assert.equal(de('DJ RÉVOLTEK').image, ''); assert.equal(de('DJ RÉVOLTEK').affiche_non_specifique, sem);
+  assert.equal(de('DJ K‑NET').image, '');
   assert.equal(de('X-Mas').image, '', 'le programme ne nomme pas Nightcore');
   assert.equal(de('X-Mas').affiche_non_specifique, mois);
   // Artiste nommé mais autre date, ou seulement le lieu nommé : non.

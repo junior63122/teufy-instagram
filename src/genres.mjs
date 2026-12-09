@@ -63,7 +63,13 @@ const ALIAS = { 'hip-hop': 'hip hop', 'r&b': 'rnb', 'r n b': 'rnb', electro: 'é
 // « ÉLECTRO · POP » (étiquettes « Musiques de films remixées », « Électro-Pop » de la ville) : un spectacle de drones, un feu
 // d'artifice ou un son et lumière n'est pas une soirée électro. Sans DJ, club ni concert dans le titre : aucun style musical.
 const SPECTACLE_CIEL = /\bdrones?\b|feux? d.artifice|fireworks?|pyrotechni|son (?:et|&) lumi[eè]re|spectacle (?:de )?lumi[eè]res?|\bmapping\b/i;
-export const spectacleSansStyle = (e = {}) => SPECTACLE_CIEL.test(e.name || '') && !/\bdjs?\b|dj set|clubbing|\bclub\b|concert|\blive\b|party|\brave\b|techno|house/i.test(e.name || '');
+const NOM_SOIREE_CLUB = /\bdjs?\b|dj set|clubbing|\bclub\b|concert|\blive\b|party|\brave\b|techno|house/i;
+// Panel tour 14 (09/12/2026 : « La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez », rassemblement gratuit de la
+// ville autour du feu d'artifice, classé « Commercial » à cause de « musique open format ») : une fête publique gratuite en plein
+// air (port, place, quai, plage…) dont l'accroche annonce un feu d'artifice n'a pas de style musical non plus.
+const LIEU_PUBLIC = /\b(?:port|place|quais?|plages?|promenade|baie|esplanade|parc|vieux.port|front de mer|croisette)\b/i;
+export const spectacleSansStyle = (e = {}) => !NOM_SOIREE_CLUB.test(e.name || '') && (SPECTACLE_CIEL.test(e.name || '')
+  || (Number(e.price) === 0 && LIEU_PUBLIC.test(`${e.venue || ''} ${e.name || ''}`) && SPECTACLE_CIEL.test(`${e.accroche || ''}`)));
 export function genresList(e, max = 6) {
   if (spectacleSansStyle(e)) return [];
   let txt = ' ' + norm([...(e.tags || []), e.name, e.description].join(' | ')).replace(/[^a-z0-9&|]+/g, ' ') + ' ';

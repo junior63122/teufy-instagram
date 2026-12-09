@@ -150,6 +150,11 @@ export function nettoyerTexte(t) {
     .replace(/\*{2}([^*\n]{1,60})\*{2}/g, '$1')
     // 08/12/2026 (panel tour 4) : « Mungo'S Hi Fi » (majuscule de titre après l'apostrophe) → « Mungo's Hi Fi » ; « MUNGO'S » reste.
     .replace(/(\p{Ll})(['’])S\b/gu, '$1$2s')
+    // Panel tour 14 (fiche RFM Party 80 : « l événement », « l ambiance », « d une teuf ») : apostrophe perdue devant une
+    // voyelle remise (l’, d’, j’, n’, qu’ ; s’ devant il/ils ; c’ devant est). Jamais au milieu d'un mot.
+    // Majuscule seulement en début de phrase (« Vitamin D in the mix » reste tel quel).
+    .replace(/(^|[\s(«"])([ldjn]|qu) (?=[aeiouyhâàäéèêëîïôöûùü])/gu, '$1$2’').replace(/(^|[.!?]\s+)([LDJN]|Qu) (?=[aeiouyhâàäéèêëîïôöûùü])/gu, '$1$2’')
+    .replace(/(^|[\s(«"])s (?=ils?\b)/gu, '$1s’').replace(/(^|[\s(«"])c (?=est\b|était\b)/gu, '$1c’').replace(/(^|[.!?]\s+)C (?=est\b)/gu, '$1C’')
     // Pas d'emoji (règle du directeur) : « Opening at 11pm ❌ => Entrée 30€ » → « Opening at 11pm. Entrée 30€ ».
     .replace(/\s*(?:[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]\uFE0F?\s*)+(?:=>|->|→)?\s*/gu, '. ').replace(/\s*(?:=>|→)\s*/g, ' : ')
     // Tour 7 : émoticône collée au titre (« Soirée après-ski:) ») retirée.
@@ -346,7 +351,33 @@ export function lectureAffiche(e, cache = lecturesAffiches()) {
   const c = cache[`v2|${h12(`${e.image}|${e.name}`)}`];
   return c?.lu || null;
 }
-export function affichesNonSpecifiques(events, { posts = postsLieux(), lecture = (e) => lectureAffiche(e), relus = programmesLus() } = {}) {
+// Panel tour 14 (09/12/2026 : le programme de décembre de L'Antre en visuel de 8 soirées, 3 cartes en 2 jours sur
+// /soirees-techno/ : « on croit à un doublon ») : une même affiche-programme ne sert de visuel qu'à UNE soirée par nuit, et
+// jamais à 3 soirées en 2 nuits (au plus 2 sur 3 nuits de suite). Les premières dates la gardent ; les autres repassent en
+// carte sans affiche (lien « Tu as l'affiche ? Envoie-la »), sans jamais la recevoir de nouveau. Sans IA.
+const jourDe = (j) => Date.parse(`${j}T12:00:00Z`) / 864e5;
+export function unProgrammeParNuit(events) {
+  const gardees = new Map(); // image du programme → nuits (en jours) déjà illustrées
+  const ordre = events.map((e, i) => [e, i]).filter(([e]) => e.affiche_programme === true && cleImage(e.image)).sort(([a], [b]) => (Date.parse(a.start) || 0) - (Date.parse(b.start) || 0));
+  const refusees = new Set();
+  for (const [e, i] of ordre) {
+    const k = cleImage(e.image), n = jourDe(nuit(e)), l = gardees.get(k) || [];
+    // Même nuit déjà illustrée, ou deux autres dans une fenêtre de 3 nuits qui contient celle-ci.
+    const trop = l.includes(n) || [n - 2, n - 1, n].some((d) => l.filter((x) => x >= d && x <= d + 2).length >= 2);
+    if (trop) refusees.add(i); else gardees.set(k, [...l, n]);
+  }
+  return events.map((e, i) => {
+    if (!refusees.has(i)) return e;
+    const { affiche_programme, ...x } = e; // eslint-disable-line no-unused-vars
+    return { ...x, image: '', affiche_non_specifique: e.image, _affiche_retiree: 'programme du lieu déjà montré pour une soirée proche (une seule soirée par nuit, jamais 3 en 2 jours)' };
+  });
+}
+/** Légende et texte alternatif d'une affiche-programme : « Programme du mois de L'Antre » (jamais « Affiche : <soirée> »). */
+export const texteAfficheProgramme = (lieu = '') => { const l = String(lieu || '').replace(/\s+/g, ' ').trim().replace(/’/g, "'"); return l ? `Programme du mois de ${l}` : 'Programme du mois du lieu'; };
+export function affichesNonSpecifiques(events, opts = {}) {
+  return unProgrammeParNuit(affichesNonSpecifiques0(events, opts));
+}
+function affichesNonSpecifiques0(events, { posts = postsLieux(), lecture = (e) => lectureAffiche(e), relus = programmesLus() } = {}) {
   const nuits = new Map();
   for (const e of events) { const k = cleImage(e.image); if (k && /^https?:/.test(e.image)) nuits.set(k, (nuits.get(k) || new Set()).add(nuit(e))); }
   // Lectures réunies par image (une image lue sous plusieurs noms : la lecture est tronquée à 6 artistes).
