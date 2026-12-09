@@ -199,3 +199,24 @@ export function lieuEnTeteDuTitre(e = {}, { agregateur = false } = {}) {
   if (tete === k || tete === k2) return lieu;
   return (tete.startsWith(`${k} `) || (k2.length >= 4 && tete.startsWith(`${k2} `))) && m[1].trim().split(/\s+/).length <= 4 ? m[1].trim() : '';
 }
+
+// --- Panel tour 30 (lot données, organisateurs) -------------------------------------------------------------------------------
+// « Je-Dis-Techno » (jeudi 10/12, before du collectif à L'Antre) était « Organisé par L'Antre @lantretechno » alors que le collectif
+// Je Dis Techno (@je_dis_techno_nice, compte vérifié, partenaire de la vitrine, bio : « Before: @lantretechno 21h-2h ») est nommé
+// dans le titre. Quand le titre écrit EXACTEMENT le nom d'un partenaire suivi par Teufy (contenus/partenaires-comptes.json) dont le
+// compte est vérifié, et que la soirée n'est créditée à personne ou seulement au lieu, ce partenaire est crédité. Deux partenaires
+// différents nommés : rien (jamais deviné). Le nom doit faire au moins deux mots ou 6 lettres (« Bliss » seul ne suffit pas).
+const motsNom = (x) => ` ${sansAccent(x).replace(/['’]/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim()} `;
+export function partenaireDuTitre(titre = '', partenaires = [], { verifie = compteVerifie, lieu = '' } = {}) {
+  const t = motsNom(titre), l = motsNom(lieu).trim();
+  const ok = (partenaires || []).filter((p) => { const n = motsNom(p?.nom).trim(); if (!p?.instagram || !n || (n.split(' ').length < 2 && n.length < 6)) return false;
+    return t.includes(` ${n} `) && n !== l && !!verifie(p.instagram); });
+  const comptes = [...new Set(ok.map((p) => String(p.instagram).toLowerCase()))];
+  if (comptes.length !== 1) return null;
+  const p = ok.sort((a, b) => b.nom.length - a.nom.length)[0];
+  return { organisateur: String(p.nom).trim(), instagram: comptes[0] };
+}
+/** Titre écrit avec des tirets à la place des espaces du nom officiel du partenaire (« Je-Dis-Techno ») : nom officiel (« Je Dis Techno »). */
+export const titreNomOfficiel = (titre = '', nom = '') => { const n = String(nom || '').trim(); if (!n.includes(' ')) return titre;
+  const re = new RegExp(`(^|[^\\p{L}\\p{N}])${n.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[-‐‑]')}(?=$|[^\\p{L}\\p{N}])`, 'giu');
+  return String(titre).replace(re, (m, a) => `${a}${n}`); };

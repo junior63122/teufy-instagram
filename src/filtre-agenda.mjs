@@ -1413,6 +1413,8 @@ export function sansAlcoolTexte(s = '') {
     return `${out.replace(/\s{2,}/g, ' ').trim()}${fin}`;
   }).filter(Boolean).join(' ');
 }
+const NOUVEL_AN_ACTU = /nouvel[- ]an|r[ée]veillon|new year|\bnye\b|saint[- ]sylvestre/i;
+const WEEKEND_REPETE = /\bchaque\s+(?:vendredi|samedi|week-?end)|\bles\s+vendredis\s+et\s+samedis\b|\btous\s+les\s+(?:vendredis|samedis|week-?ends)\b/i;
 export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
   // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).
@@ -1421,7 +1423,7 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   for (const a0 of actus) {
     const titre = String(a0.titre || ''), chapo = String(a0.chapo || ''), paras = (a0.paragraphes || []).map(String);
     const tete = `${titre} ${chapo}`, tout = `${tete} ${paras.join(' ')}`;
-    const ecarte = (raison) => ecartees.push({ titre, raison });
+    const ecarte = (raison) => ecartees.push({ titre, id: a0.id, raison });
     if (a0.type !== 'actu') {
       const e = { name: titre, description: `${chapo} ${paras[0] || ''}`, tags: [] };
       if ((horsSoiree(e) && !SOIREE.test(tete)) || TOUJOURS_HORS.test(tete) || HORS_ACTU.test(tete)) { ecarte('pas une soirée'); continue; }
@@ -1430,6 +1432,9 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     } else if (!NUIT_PRATIQUE.test(tout)) { ecarte('pas la nuit'); continue; }
     if (ALCOOL_ACTU.test(tout) || OFFRE_ALCOOL.test(tout)) { ecarte('alcool mis en avant'); continue; }
     if (URGENCE.test(titre) || URGENCE.test(sansAccent(titre))) { ecarte('fausse rareté dans le titre'); continue; }
+    // Panel tour 30 (concurrents : « une soirée New Year's Eve chaque vendredi et samedi, de minuit à 5 h ») : une actu de Nouvel An
+    // (réveillon, NYE, New Year) qui le place « chaque vendredi / samedi » sans jamais dire le 31 se contredit : écartée.
+    if (NOUVEL_AN_ACTU.test(tout) && WEEKEND_REPETE.test(tout) && !/\b31\b|saint[- ]sylvestre/i.test(tout)) { ecarte('Nouvel An annoncé chaque week-end (contradiction)'); continue; }
     const r = retirees.find((x) => actuSurSoireeRetiree(a0, x));
     if (r) { ecarte(`soirée retirée (${r.nom || r.url})`); continue; }
     // Fausse rareté (« les places sont limitées ») et âge inventé : la phrase part, l'actu reste.
@@ -1443,7 +1448,9 @@ export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
     const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`) || gardees.find((g) => memeSujet(g, a, frequents));
     if (deja) {
       const long = (x) => [x.chapo, ...x.paragraphes].join(' ').length;
-      if (long(a) > long(deja)) { gardees[gardees.indexOf(deja)] = a; ecartees.push({ titre: deja.titre, raison: 'doublon' }); } else ecarte('doublon');
+      // Panel tour 30 : l'actu écartée garde son adresse, qui renvoie vers celle gardée (vers : id de l'actu gardée).
+      if (long(a) > long(deja)) { gardees[gardees.indexOf(deja)] = a; ecartees.push({ titre: deja.titre, id: deja.id, raison: 'doublon', vers: a.id }); } else ecartees.push({ titre, id: a0.id, raison: 'doublon', vers: deja.id });
+      for (const x of ecartees) if (x.vers === deja.id && long(a) > long(deja)) x.vers = a.id;
       const garde = long(a) > long(deja) ? a : deja;
       if (k1) vues.set(`s|${k1}`, garde); vues.set(`t|${k2}`, garde);
       continue;

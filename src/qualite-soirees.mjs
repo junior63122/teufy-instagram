@@ -313,7 +313,7 @@ export function gratuitSansPreuve(e = {}) {
   const billetGratuit = offres.some((o) => o.prix === 0 && BILLETTERIE_CONNUE.test(o.url || '') && !PAGE_DE_LISTE.test(o.url || ''));
   return !(billetGratuit || DIT_GRATUIT.test(`${e.name || ''} ${t}`));
 }
-const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu)\w*|aucun (?:tarif|prix) (?:n['’]est )?(?:encore )?(?:publi|annonc|communiqu|indiqu)\w*/i; // tour 7 : « Aucun tarif publié »
+const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu|annonc)\w*|aucun (?:tarif|prix) (?:n['’]est )?(?:encore )?(?:publi|annonc|communiqu|indiqu)\w*/i; // tour 7 : « Aucun tarif publié »
 export function gratuitContredit(e) {
   if (gratuitSansPreuve(e)) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === 0 ? { ...o, prix: null } : o)), _gratuit_sans_preuve: true };
   if (e.price !== 0) return e;
@@ -324,11 +324,39 @@ export function gratuitContredit(e) {
   return { ...e, price: null, offres: (e.offres || []).map((o) => (o.prix === 0 ? { ...o, prix: null } : o)), description: sans(e.description), ...(e.accroche != null ? { accroche: sans(e.accroche) } : {}), _gratuit_contredit: true };
 }
 
+// Panel tour 30 (lot données, concurrents et curieux : « Blackout Party » au Boka Club, texte « Entrée libre » mais en-tête « Prix non
+// communiqué », absente de /soirees-gratuites/) : quand AUCUN prix n'est connu (ni la source, ni une billetterie, ni un montant écrit)
+// et que le texte de la source dit la gratuité sans réserve (« entrée gratuite », « entrée libre », « open air gratuit »), le prix
+// devient 0 (« Gratuit »). Jamais quand le texte dit aussi que le prix n'est pas annoncé, parle de prévente / P.A.F., ou met une
+// condition (« généralement », « avant minuit ») ; jamais quand un prix payant a été écarté (« Nouvel An ininterrompu » : 15 € sans
+// source, et l'actu de L'Antre dit « gratuit jusqu'à 2 h 30, puis 10 € ») : la phrase « Entrée gratuite » sort alors du texte
+// (sansGratuitContredit), pour que la fiche ne se contredise plus. Rien n'est deviné.
+const GRATUIT_AFFIRME = /entr[ée]e\s+(?:gratuite|libre)|acc[eè]s\s+(?:libre|gratuit)|\bgratuit(?:e|s|es)?\b|free\s+entry|\bfree\s+admission|entrance\s+is\s+free/i;
+const PAYANT_ECRIT = /pr[ée]-?ventes?\b|\bp\.\s?a\.\s?f\b|\bpaf\b|payant|billets?\s+(?:sont\s+|est\s+)?(?:en\s+vente|requis|obligatoires?)|\d\s*(?:€|euros?\b)/i;
+export function gratuitDuTexte(e) {
+  if (e.price != null || e.manuel || e._prix_sans_source != null || e._prix_contredit || e.prix_groupe || e._gratuit_sans_preuve || e._gratuit_contredit || e._prix_agregateur_retire != null) return e;
+  if ((e.offres || []).some((o) => o && o.prix != null) || (e._prix_cites || []).length) return e;
+  const ph = phrasesDe(`${e.description || ''} ${e.accroche || ''}`);
+  if (!ph.some((p) => GRATUIT_AFFIRME.test(p))) return e;
+  if (ph.some((p) => (GRATUIT_AFFIRME.test(p) && GRATUIT_SOUS_CONDITION.test(p)) || PRIX_NON_DIT.test(p) || PAYANT_ECRIT.test(p))) return e;
+  return { ...e, price: 0, _gratuit_du_texte: true };
+}
+/** Phrases qui disent « gratuit » sans réserve alors que la fiche n'est pas gratuite (prix inconnu ou payant) : retirées. Une gratuité
+ *  sous condition (« gratuit avant minuit ») reste : elle ne contredit pas un prix. */
+export function sansGratuitContredit(texte, prix) {
+  if (!texte || prix === 0) return texte;
+  const m = phrasesDe(texte), garde = m.filter((p) => !(GRATUIT_AFFIRME.test(p) && !GRATUIT_SOUS_CONDITION.test(p) && !/(?:gratuit\w*|libre)[^.!?]{0,40}?\b(?:avant|jusqu['’]?\s?[àa]|puis|ensuite|apr[eè]s)\s+(?:\d|minuit|l['’]ouverture)/i.test(p)));
+  return garde.length === m.length ? texte : garde.join(' ').trim();
+}
+/** Clause « entrée gratuite » de la description d'un LIEU (« Pub du Vieux-Nice…, ambiance pop-rock, entrée gratuite ») sous une soirée
+ *  qui n'est pas gratuite (« 2027 New Year Party » : « Le prix n'est pas annoncé ») : la clause part, le reste du texte reste. */
+export const lieuSansGratuit = (texte, prix) => (!texte || prix === 0 ? texte : String(texte).replace(/,?\s*(?:l['’]\s*)?entr[ée]e\s+(?:gratuite|libre)(?=\s*[.,;!]|\s*$)/gi, '').replace(/\s+([.,;!])/g, '$1').trim());
+
 /** Rubriques France et Occitanie (src/run.mjs), qui ne passent pas par nettoyerSoirees : mêmes contrôles des textes et des prix. */
 export function verifierFiche(e0) {
   const e = avecPrixCites(e0);
   const x = { ...e, name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
-  return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(heureDouteuse(prixDeGroupe(x))))))));
+  return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitDuTexte(gratuitContredit(prixSurPlace(prixContreditParTexte(heureDouteuse(prixDeGroupe(x)))))))));
 }
 
 /** Rubriques France et Occitanie (tour 5 : 7 fiches d'un même club d'Aix tirées de sa page lieu Shotgun, textes inventés
@@ -540,6 +568,14 @@ export function heureDouteuse(e) {
   const debuts = [...String(e.description || '').matchAll(DEBUT_ECRIT)].map((m) => +m[1]).filter((h) => h >= 0 && h <= 24);
   if (!debuts.length || debuts.includes(18)) return e;
   const { end, ...reste } = e; void end;
+  // Panel tour 30 (lot données : « Nouvel An ininterrompu », texte « de 21 h jusqu'au lever du jour », en-tête sans heure) : quand le
+  // texte de la source n'écrit qu'UNE heure de début, du soir ou de la nuit (19 h à 2 h), c'est l'heure de la fiche (le même soir) ;
+  // plusieurs heures différentes ou une heure de journée : toujours « heure non précisée », rien n'est deviné.
+  const uniques = [...new Set(debuts.map((h) => h % 24))];
+  if (uniques.length === 1 && (uniques[0] >= 19 || uniques[0] <= 2)) {
+    const decalage = (uniques[0] - 18 + 24) % 24;
+    return { ...reste, start: new Date(Date.parse(e.start) + decalage * 3600e3).toISOString(), _heure_du_texte: { source: '18:00', texte: uniques[0] } };
+  }
   return { ...reste, heure_inconnue: true, _heure_douteuse: { source: '18:00', texte: debuts } };
 }
 
@@ -685,7 +721,7 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   // 08/12/2026 (panel tour 4) : prix de la source contredit par le texte, puis phrases qui contredisent la fiche (jour, heure, prix).
   // Tour 5 : prix « sur place » plus bas, « gratuit » contredit ; puis affiches de programme et billetterie citée (liste entière).
   // Tour 7 : phrases en anglais retirées, heure de fin et âge lus dans le texte quand il les écrit sans ambiguïté.
-  const fusion = billetterieCitee(couverturesDeReel(affichesNonSpecifiques(filtrees.map((e) => finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(e))))))))), events);
+  const fusion = billetterieCitee(couverturesDeReel(affichesNonSpecifiques(filtrees.map((e) => finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitDuTexte(gratuitContredit(prixSurPlace(prixContreditParTexte(e)))))))))), events);
   for (const e of fusion) if (e._affiche_retiree) log(`  Contrôle : affiche de « ${e.name} » mise de côté (${e._affiche_retiree}).`);
   for (const e of fusion) if (e._prix_contredit) log(`  Contrôle : prix de « ${e.name} » retiré (${e._prix_contredit.source} € contredit par le texte : ${e._prix_contredit.texte.join(', ')} €).`);
   for (const e of fusion) if (e._texte_contredit) log(`  Contrôle : phrase(s) de « ${e.name} » retirée(s) (${e._texte_contredit.join(' ; ')}).`);

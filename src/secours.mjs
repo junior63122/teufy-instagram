@@ -29,3 +29,6 @@ export function secoursPossibles(slot, deja = new Set()) {
     .filter((sl) => !(sl.type === 'incontournables' && slot.type === 'incontournables')) // même moteur que ce qui vient d'échouer
     .filter((sl) => !deja.has(sl.type)); // jamais deux fois le même genre le même jour
 }
+/** Nom lisible d'un format de secours pour le journal (contrôle du 09/12/2026 : « secours guide undefined » quand le format n'a pas
+ *  de variante, comme le guide d'adresses). */
+export const libelleSecours = (sl = {}) => [sl?.type, sl?.variante].filter((x) => typeof x === 'string' && x.trim()).join(' ') || 'format de secours';
