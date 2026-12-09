@@ -2708,7 +2708,7 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
 .bandeau-zone>.arret-decor{position:static;inset:auto;transform:none;flex:none;min-height:32px;padding-block:0;white-space:nowrap}
 /* 09/12/2026 (contrôle terrain) : sur ordinateur, le bouton « Couper la neige » collait au bord de la fenêtre (x 1324 à 1432 à
    1440 px) : il s'aligne sur le bord droit de la colonne de contenu (1240 px, marge de 16 px). */
-.bandeau-zone:has(>.arret-decor){padding-inline-end:max(8px,calc((100% - 1240px) / 2 + 16px))}
+.bandeau-zone:has(>.arret-decor){padding-inline:max(0px,calc((100% - 1240px) / 2 + 16px)) max(8px,calc((100% - 1240px) / 2 + 16px))}
 @container bandeau (max-width:21em){.bandeau-sa .bs-suite{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 /* 4. Ordinateur : un billet sans affiche ne répète plus son style en grands contours (« SOIRÉE SOIRÉE SOIRÉE ») ; le style, la
    date, le nom et le lieu restent, posés en bas comme une affiche. */

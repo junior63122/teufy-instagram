@@ -67,4 +67,6 @@ test('CSS : survol des titres de carte réservé aux souris, sans barrer la 2e l
   assert.match(css, /@media\(hover:hover\)\{\.carte h3 a:hover\{text-decoration:underline[^}]*text-underline-offset:2px\}\}/);
   assert.match(css, /\.fiche-lieu\.lieu-entete\.lieu-sans-visuel\{border-top:0;border-radius:0\}/);
   assert.match(css, /\.langues-pied a\{[^}]*white-space:nowrap/);
+  // Bouton « Couper la neige » : le bandeau s'aligne sur la colonne de contenu (1240 px, marge 16 px) sur ordinateur.
+  assert.match(css, /\.bandeau-zone:has\(>\.arret-decor\)\{padding-inline:max\(0px,calc\(\(100% - 1240px\) \/ 2 \+ 16px\)\) max\(8px,calc\(\(100% - 1240px\) \/ 2 \+ 16px\)\)\}/);
 });
