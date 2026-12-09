@@ -88,7 +88,7 @@ test('panel7 : « Pour rentrer » renvoie au site officiel vérifié du réseau 
 });
 
 test('panel7 : la date ne laisse jamais un point qui pend (heure collée, rien sans heure)', () => {
-  assert.equal(heureCollee(S(), TXT.en), ' · 23:00');
+  assert.equal(heureCollee(S(), TXT.en), ' · 11 pm'); // panel tour 23 : heures anglaises en « 11 pm »
   assert.equal(heureCollee(S({ heureInconnue: true }), TXT.en), '');
   P.vignetteTexte(true);
   const v = P.vignette(S({ heureInconnue: true }), '', TXT.en, 'en');

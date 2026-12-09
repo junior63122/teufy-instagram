@@ -95,9 +95,10 @@ test('6. /partenaires/ : le chiffre d’abonnés porte le mois de son relevé ; 
   assert.equal(moisDuReleve('2026-12-09'), 'décembre 2026');
   assert.equal(moisDuReleve('2026-12-09', 'en-GB'), 'December 2026');
   assert.equal(moisDuReleve(''), '');
-  assert.match(site, /abonnes && moisAbonnes && \[abonnesCompact\(abonnes, loc\), `\$\{tr\('abonnés sur Instagram'\)\}, \$\{moisAbonnes\}`\]/);
+  // Panel tour 23 : la date exacte du relevé (comme /presse/), plus seulement le mois (tests/panel23-pages).
+  assert.match(site, /abonnes && moisAbonnes && \[abonnesCompact\(abonnes, loc\), `\$\{tr\('abonnés sur Instagram'\)\} \(\$\{moisAbonnes\}\)`\]/);
   const h = P.blocTarifs({ tr, T: { tarifs: { tva: 20, formules: [{ cle: 'premium', nom: 'Premium', prix: 50, periode: 'mois', points: ['x'] }] } }, base: '../', lang: 'fr', t });
-  assert.match(h, /<li><b>\d+\s?k<\/b><span>abonnés sur Instagram, [a-zéû]+ \d{4}<\/span><\/li>/, 'chiffre daté');
+  assert.match(h, /<li><b>\d+\s?k<\/b><span>abonnés sur Instagram \(relevé du \d{1,2} [a-zéû]+ \d{4}\)<\/span><\/li>/, 'chiffre daté');
   assert.doesNotMatch(h, /téléchargement/i);
 });
 

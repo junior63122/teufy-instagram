@@ -54,7 +54,7 @@ test('panel19 3 : 1re carte de chaque jour avec visuel : /ce-soir/, deux jours o
   const brod = AFF({ id: 'brodinski-2026-12-11', jour: '2026-12-11', debut: '2026-12-11T19:00:00.000Z' });
   const ag = P.agenda([techno, brod], { t, base: '', lang: 'fr', filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true });
   assert.doesNotMatch(ag, /class="jour jours-ouverture"/, 'panel tour 20 : plus de fusion de deux jours');
-  assert.ok(ag.indexOf('je-dis-techno-2026-12-10') < ag.indexOf('brodinski-2026-12-11'));
+  assert.ok(ag.indexOf('brodinski-2026-12-11') < ag.indexOf('je-dis-techno-2026-12-10'), 'panel tour 23 : la 1re carte de la page a une affiche (bloc « À l\'affiche »)');
   // Ordinateur : le billet texte n'est plus un aplat 4:5 de 480 px.
   // Panel tour 20 : bandeau compact de 136 px, carte étirée à sa rangée (tests/panel20-site).
   assert.ok(regles('.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)').some((d) => /height:136px!important/.test(d)));

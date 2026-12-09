@@ -112,7 +112,7 @@ test('panel9 (curieux) : manger tard : « 0h–0h » douteux écarté, 24 h/24 �
   assert.equal(horaireDouteux('lun–sam 10h–0h'), false);
   assert.equal(horairesLangue('lun–dim 0h–24h', 'en'), 'Every day, 24 hours');
   assert.equal(horairesLangue('lun–dim 0h–24h', 'fr'), 'Tous les jours, 24 h/24');
-  assert.equal(horairesLangue('ven 20h–24h', 'en'), 'fri 20:00–24:00');
+  assert.equal(horairesLangue('ven 20h–24h', 'en'), 'fri 8 pm–midnight'); // panel tour 23 : heures anglaises en « 8 pm », minuit en toutes lettres
   assert.match(site, /!horsSaison\(x\) && !horaireDouteux\(x\.horaires\)/);
 });
 

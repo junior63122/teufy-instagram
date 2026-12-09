@@ -273,7 +273,7 @@ function instantParis(ms) {
 }
 const enMinutes = (h) => { const [a, b] = String(h).split(':').map(Number); return a * 60 + b; };
 // Heure d'un horaire (« 02:00 ») dans le format de la langue : « 2h » en français, « 2 am » en anglais, « 02:00 » ailleurs, « minuit ».
-function heureLangue(h, LG) { if (/^(23:5[5-9]|24:00)$/.test(h)) return ({ fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' })[LG] || 'minuit';
+function heureLangue(h, LG) { if (/^(00:00|23:5[5-9]|24:00)$/.test(h)) /* panel tour 23 : minuit, un seul mot */ return ({ fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' })[LG] || 'minuit';
   if (LG === 'fr') return h.replace(/^0/, '').replace(':00', 'h').replace(':', 'h');
   const [H, M] = h.split(':').map(Number);
   return LG === 'en' ? `${H % 12 || 12}${M ? `:${String(M).padStart(2, '0')}` : ''} ${H < 12 ? 'am' : 'pm'}` : `${String(H).padStart(2, '0')}:${String(M).padStart(2, '0')}`; }
@@ -964,7 +964,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     g.querySelectorAll(':scope > .rangee-fin').forEach((c) => { if (c !== cible) { c.classList.remove('rangee-fin'); c.style.gridColumn = ''; } });
     if (cible && (!cible.classList.contains('rangee-fin') || cible.style.gridColumn !== span)) { cible.classList.add('rangee-fin'); cible.style.gridColumn = span; }
   });
-  const completerRangees = () => document.querySelectorAll('main .grille').forEach((g) => {
+  const completerRangees0 = () => document.querySelectorAll('main .grille').forEach((g) => {
     g.querySelectorAll('.carte.rangee-fin').forEach((c) => { c.classList.remove('rangee-fin', 'solo-large', 'solo-3'); c.style.gridColumn = ''; });
     if (g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion') || !matchMedia('(min-width: 980px)').matches) return;
     const vis = [...g.children].filter((c) => c.classList.contains('carte') && !c.hidden && !c.classList.contains('plus-loin') && getComputedStyle(c).display !== 'none');
@@ -978,6 +978,26 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     // horizontal, sur 2 colonnes au plus ; deux cartes sur la dernière rangée gardent leur taille normale.
     if (reste === 1) for (const der of vis.slice(-reste)) { der.classList.add('rangee-fin', 'solo-large', 'solo-3'); der.style.gridColumn = `span ${Math.min(2, cols)}`; }
   });
+  // Panel tour 23 (concurrents, autres : « trous noirs » de 100 à 470 px sous les cartes courtes, à côté des affiches, sur ordinateur) :
+  // grille tassée en colonnes (« maçonnerie ») : rangées de 1 px, chaque carte couvre sa hauteur réelle + l'écart, et se place sous la
+  // carte de sa colonne qui finit le plus tôt. L'ordre du document (lecteur d'écran, clavier) ne change pas ; aucune carte n'est
+  // étirée (pas de crème vide). Une journée encore hors de l'écran (content-visibility) est tassée quand elle s'affiche.
+  const tasser = (g) => {
+    const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
+    const items = [...g.children];
+    if (cols < 2 || g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion')) {
+      if (g.dataset.tasse) { g.style.gridAutoRows = ''; g.style.rowGap = ''; items.forEach((c) => { c.style.gridRowEnd = ''; }); delete g.dataset.tasse; }
+      return;
+    }
+    if (!g.__ro && window.ResizeObserver) { let f = 0; g.__ro = new ResizeObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(() => tasser(g)); }); items.forEach((c) => g.__ro.observe(c)); }
+    if (g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true })) return; // pas encore affichée : tassée quand ses cartes prennent leur taille
+    if (!g.dataset.tasse) g.dataset.ecart = parseFloat(cs.rowGap) || 0;
+    const ecart = +g.dataset.ecart || 0;
+    g.dataset.tasse = '1'; g.style.gridAutoRows = '1px'; g.style.rowGap = '0px';
+    for (const c of items) { if (c.hidden || !c.offsetParent) { c.style.gridRowEnd = ''; continue; } c.style.alignSelf = 'start'; c.style.gridRowEnd = `span ${Math.max(1, Math.ceil(c.offsetHeight + ecart))}`; }
+  };
+  const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
+  document.querySelectorAll('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
   addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, { passive: true });
   const toast = (m) => { const t = document.querySelector('.toast'); if (!t || !m) return; t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); };
 
@@ -1442,6 +1462,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (/^@?[A-Za-z0-9._]{1,30}$/.test(q.get('insta') || '')) mettre('insta', `@${q.get('insta').replace(/^@/, '')}`);
       mettre('ville', (q.get('ville') || '').replace(/[<>]/g, '').slice(0, 60));
       if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
+      if (q.get('affiche') === '1' && f.elements.motif && !f.elements.motif.value && f.elements.motif.options[4]) f.elements.motif.selectedIndex = 4; // « Envoyer ou changer l'affiche »
       // 09/12/2026 (panel tour 11 : venant de « Envoie-la », le champ de l'affiche était le 7e, sous le pli) : il passe en premier
       // et reçoit le curseur.
       const champAffiche = q.get('affiche') === '1' ? f.elements.affiche : null;
@@ -1457,13 +1478,16 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   document.querySelectorAll('.form-contact').forEach((f) => {
     const retour = f.querySelector('.retour-form');
     const dire = (m, ok) => { retour.textContent = m; retour.hidden = false; retour.classList.toggle('ok', ok); };
+    const motif = f.elements.motif, msg = f.elements.message;
+    if (motif && msg) { const maj = () => { msg.required = !motif.value; }; motif.addEventListener('change', maj); maj(); }
     f.addEventListener('submit', (e) => { e.preventDefault(); f.querySelector('[data-envoi]')?.click(); });
     f.querySelectorAll('[data-envoi]').forEach((b) => b.addEventListener('click', (e) => {
       const v = (k) => (f.elements[k]?.value || '').trim();
       // Formulaire « avantage » : toutes les réponses, avec leur libellé (un tableau prêt à recopier).
       const avantage = f.classList.contains('form-avantage');
       const [c1, c2] = avantage ? ['etab', 'detail'] : ['nom', 'message'];
-      if (!v(c1) || !v(c2)) { e.preventDefault(); dire(f.dataset.manque, false); (v(c1) ? f.elements[c2] : f.elements[c1]).focus(); return; }
+      // Panel tour 23 (organisateurs) : un motif choisi (« Corriger la date ou l'heure »…) suffit, le message devient facultatif.
+      if (!v(c1) || (!v(c2) && !v('motif'))) { e.preventDefault(); dire(f.dataset.manque, false); (v(c1) ? f.elements[c2] : f.elements[c1]).focus(); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
         : [`Bonjour Teufy ! ${f.dataset.objet}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f), '', v('message')].join('\n');
