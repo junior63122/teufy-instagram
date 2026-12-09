@@ -1899,7 +1899,8 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .avantage-carte .av-offre{font-size:clamp(1.375rem,2.3vw,1.875rem)}
 .avantage-carte h3{font-size:1.1875rem}
 .avantage-carte .av-logo{width:60px;height:60px}
-@media (max-width:760px){.avantage-carte .av-bandeau{max-height:none}}
+/* Contrôle terrain 09/12 : sur téléphone, une seule colonne (la règle ci-dessus écrasait celle du bloc @media plus haut). */
+@media (max-width:760px){.avantage-carte{grid-template-columns:1fr}.avantage-carte .av-bandeau{max-height:none}}
 /* Affiche de remplacement : place réservée en bas pour la pastille ville (ne cache plus le titre) */
 .affiche.sans .vignette{padding-bottom:56px}
 .je-cherche .puce.zero{opacity:.62}
@@ -2913,3 +2914,6 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
   .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
   /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */
 }
+
+/* Contrôle terrain 09/12 : /ce-soir/ avec une ville sans aucune boîte ni bar recensé : la section vide des lieux est cachée. */
+#lieux-ouverts.sans-lieu-ville{display:none}

@@ -19,7 +19,7 @@ test('soirées de ce soir avec affiche vérifiée, sinon demain', () => {
   assert.equal(soireesDuSoir(evts.slice(1), +ven20h).quand, 'Demain');
 });
 test('offre : seulement si encore valable, une différente à chaque fois', () => {
-  const config = { site: { avantages: [{ partenaire_nom: 'Bar', titre: 'Shooter offert', jusqu_au: '2027-01-01' }, { partenaire_nom: 'Vieux', titre: 'Fini', jusqu_au: '2026-01-01' }] }, codes_promo: [{ code: 'TEUFY20', remise: '-20 %', jusqu_au: '2027-01-01' }] };
+  const config = { site: { avantages: [{ partenaire_nom: 'Bar', titre: 'Entrée offerte avant minuit', jusqu_au: '2027-01-01' }, { partenaire_nom: 'Vieux', titre: 'Fini', jusqu_au: '2026-01-01' }] }, codes_promo: [{ code: 'TEUFY20', remise: '-20 %', jusqu_au: '2027-01-01' }] };
   const o1 = offreDuJour(config, +ven20h, []);
   const o2 = offreDuJour(config, +ven20h, [{ type: 'offre', cles: [o1.cle], le: ven20h.toISOString() }]);
   assert.notEqual(o1.cle, o2.cle);

@@ -156,6 +156,15 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
   if (avenir >= 5 && existsSync(path.join(ROOT, rub)) && !readdirSync(path.join(ROOT, rub), { withFileTypes: true }).some((x) => x.isDirectory())) err(`${rub}/`, `aucune page de ville dans ${rub}/`);
 }
 
+// Contrôle terrain du 09/12/2026 (lot lieux) : fiches pratiques des lieux (source sur teufyparty.com ou invalide, prix hors euros) et
+// avantages qui mettent de l'alcool en avant (« 1 shooter offert »). Le site les retire déjà à la construction (src/lieux-regles.mjs) :
+// ce sont des alertes, pour corriger la donnée à la source.
+{
+  const R = await import('../src/lieux-regles.mjs');
+  for (const [k, d] of Object.entries(lire('contenus/lieux-details.json', {}))) for (const m of R.defautsDetailsLieu(k, d)) alerte('clubs-bars/', `fiche pratique ${m}`);
+  for (const a of lire('config.json', {}).site?.avantages || []) if (R.avantageAlcool(a)) alerte('avantages/', `avantage « ${a.titre} » (${a.partenaire_nom}) refusé : alcool mis en avant`);
+}
+
 // --- 3. Corriger (24/11/2026, directeur : « le contrôle doit contrôler et corriger, c'est logique ») ----------------------
 // Chaque erreur qui touche une fiche soirée (titre et date qui ne collent pas, texte abîmé, doublon, lien de recherche, compte
 // non vérifié…) inscrit la soirée dans contenus/corrections-auto.json : la construction suivante du site (dans l'heure) et les

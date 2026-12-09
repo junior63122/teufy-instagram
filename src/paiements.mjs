@@ -42,7 +42,7 @@ const propre = (ig) => String(ig || '').replace(/^.*instagram\.com\//, '').repla
 
 export function bienvenue(p) {
   const etapes = {
-    visibilite: `1. Réponds à ce mail avec ton avantage pour les lecteurs de Teufy (verre offert, code promo, entrée offerte…) : il sera en vedette sur teufyparty.com/avantages et dans notre story à la une.\n2. Envoie-nous tes prochaines dates et tes affiches : on cale tes 2 stories du mois avec ton lien de billetterie.\n3. Ton badge « Partenaire » et ton logo apparaissent sur le site automatiquement dans l'heure.`,
+    visibilite: `1. Réponds à ce mail avec ton avantage pour les lecteurs de Teufy (code promo, entrée offerte, réduction… ; jamais d'alcool offert) : il sera en vedette sur teufyparty.com/avantages et dans notre story à la une.\n2. Envoie-nous tes prochaines dates et tes affiches : on cale tes 2 stories du mois avec ton lien de billetterie.\n3. Ton badge « Partenaire » et ton logo apparaissent sur le site automatiquement dans l'heure.`,
     premium: `1. Réponds à ce mail avec ton avantage pour nos lecteurs : il sera en vedette sur teufyparty.com/avantages et en story à la une.\n2. Envoie-nous tes dates et tes affiches : on prépare ton post ou reel du mois en collaboration (tu recevras une invitation de collaboration sur Instagram, il suffira d'accepter) et tes 4 stories.\n3. Ton badge « Partenaire » et ton logo apparaissent sur le site automatiquement dans l'heure. Ton bilan chiffré arrive à la fin du mois.`,
     post: `Envoie-nous en réponse à ce mail l'affiche, la date de la soirée et le jour où tu veux que le post sorte : on te confirme le créneau sous 24 h.`,
     story: `Envoie-nous en réponse à ce mail l'affiche ou le visuel, ton lien de billetterie et le jour voulu : on te confirme sous 24 h.`,
