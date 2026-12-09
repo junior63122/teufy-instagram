@@ -10740,5 +10740,25 @@
    "nom": "",
    "m": 281
   }
+ },
+ "43.63376,6.95008": {
+  "le": "2026-12-09T09:50:02.121Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "Route de Cannes",
+    "type": "bus",
+    "m": 162,
+    "lignes": ""
+   },
+   {
+    "nom": "Bois Fleuri",
+    "type": "bus",
+    "m": 168,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
