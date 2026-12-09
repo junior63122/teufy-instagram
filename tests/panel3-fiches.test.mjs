@@ -101,8 +101,9 @@ test('« Ta nuit complète » : pas de « verre ailleurs » sur la fiche d\'une 
   // Panel tour 6 : plus de « verre ailleurs » devant un club non plus ; seulement devant une salle (concert, expo) le soir.
   const club = P.nuitComplete({ ...S, lieu: 'Club Nice', debut: '2026-12-12T23:30:00+01:00' }, { lieux: [lieu('Club Nice', 'Nice', 'club', 'Ven–Sam 23h–5h'), autre], tr, base: '', lang: 'fr' });
   assert.doesNotMatch(club, /Bar Voisin/);
+  // Panel tour 9 : plus aucun « verre à côté », même devant une salle (aucun alcool mis en avant).
   const salle = P.nuitComplete({ ...S, lieu: 'Salle Nice', debut: '2026-12-12T23:30:00+01:00' }, { lieux: [lieu('Salle Nice', 'Nice', 'salle', 'Ven–Sam 23h–5h'), autre], tr, base: '', lang: 'fr' });
-  assert.match(salle, /Bar Voisin/);
+  assert.doesNotMatch(salle, /Bar Voisin|un verre/);
 });
 
 test('« Pour rentrer » : la station de taxis la plus proche quand on la connaît, sinon le conseil général', () => {

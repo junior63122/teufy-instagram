@@ -74,7 +74,7 @@ test('panel8 : accueil : accroche jamais coupée, place réservée au bloc « Pa
   assert.equal(sansRacolage('Une semaine de folie à la Gare Maritime : tout gratuit à Cannes !'), 'Une semaine à la Gare Maritime : tout gratuit à Cannes.');
   assert.equal(sansRacolage('Soirée de rêve, de folie.'), 'Soirée.');
   assert.equal(sansRacolage('Gratuit, sans réservation.'), 'Gratuit, sans réservation.');
-  assert.match(site, /accroche: sansRacolage\(propreTexte\(e\.accroche\)\)/);
+  assert.match(site, /accroche: unSeulNomDeLieu\(sansRacolage\(propreTexte\(e\.accroche\)\), e\.venue\)/);
   // Place réservée : script en ligne autorisé par son empreinte, mêmes règles que site/app.js.
   const hash = createHash('sha256').update(SCRIPT_PCS).digest('base64');
   assert.match(site, /'sha256-\$\{HASH_PCS\}'/); assert.ok(hash.length > 20);
