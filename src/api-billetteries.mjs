@@ -39,7 +39,16 @@ export function depuisEventbrite(e) {
   const prix = e.is_free ? 0 : e.ticket_availability?.minimum_ticket_price?.major_value != null ? Number(e.ticket_availability.minimum_ticket_price.major_value) : null;
   return { source: 'eventbrite', name: e.name?.text || '', start: e.start?.utc ? new Date(e.start.utc).toISOString() : null, end: e.end?.utc ? new Date(e.end.utc).toISOString() : '',
     venue: v.name || '', city: a.city || '', address: a.localized_address_display || [a.address_1, a.postal_code, a.city].filter(Boolean).join(', '),
-    url: e.url || '', image: e.logo?.original?.url || e.logo?.url || '', price: prix, tags: [], description: (e.summary || '').slice(0, 400), popularite: null, pays: a.country || '' };
+    url: e.url || '', image: e.logo?.original?.url || e.logo?.url || '', price: prix, tags: [], description: (e.summary || '').slice(0, 400), popularite: null, pays: a.country || '',
+    // Panel tour 15 (lot données) : l'organisateur donné par la billetterie (son nom de compte Eventbrite), jamais deviné.
+    organisateur: nomOrganisateurBilletterie(e.organizer?.name) };
+}
+/** Nom d'organisateur donné par une billetterie, gardé s'il est propre (pas un intitulé générique de la billetterie). */
+export function nomOrganisateurBilletterie(n) {
+  const x = String(n || '').replace(/\s+/g, ' ').trim();
+  if (x.length < 2 || x.length > 60) return '';
+  if (/^(?:promoter|promoteur|organizer|organisateur|organiser|unknown|inconnu|n\/a|ticketmaster|eventbrite|live nation|-+)$/i.test(x)) return '';
+  return x;
 }
 
 /** Événement Ticketmaster Discovery v2 → format commun. */
@@ -50,7 +59,8 @@ export function depuisTicketmaster(e) {
   const start = e.dates?.start?.dateTime || (e.dates?.start?.localDate && e.dates?.start?.localTime ? `${e.dates.start.localDate}T${e.dates.start.localTime}+01:00` : null);
   return { source: 'ticketmaster', name: e.name || '', start: start ? new Date(start).toISOString() : null, end: '', venue: v.name || '', city: v.city?.name || '',
     address: [v.address?.line1, v.postalCode, v.city?.name].filter(Boolean).join(', '), url: e.url || '', image: img?.url || '',
-    price: e.priceRanges?.[0]?.min ?? null, tags: [...new Set(g)].slice(0, 4), description: '', popularite: null, pays: v.country?.countryCode || '' };
+    price: e.priceRanges?.[0]?.min ?? null, tags: [...new Set(g)].slice(0, 4), description: '', popularite: null, pays: v.country?.countryCode || '',
+    organisateur: nomOrganisateurBilletterie(e.promoter?.name || e.promoters?.[0]?.name) }; // producteur donné par Ticketmaster (panel tour 15)
 }
 
 async function eventbrite({ root, token, log, villes }) {
@@ -85,9 +95,11 @@ async function eventbrite({ root, token, log, villes }) {
     try {
       // 22/11/2026 : « HTTP 400 » pour tous les organisateurs avec la requête complète → repli sur la requête la plus simple.
       const base = `https://www.eventbriteapi.com/v3/organizers/${org}/events/`;
+      // Nom de l'organisateur (panel tour 15) : lu une fois sur son compte Eventbrite, gardé dans contenus/eventbrite-organisateurs.json.
+      if (!etat.organisateurs[org].nom) { try { const o = await json(`https://www.eventbriteapi.com/v3/organizers/${org}/`, H); if (o?.name) etat.organisateurs[org].nom = String(o.name).slice(0, 80); } catch { /* sans nom : rien d'inventé */ } }
       const r = await json(`${base}?status=live&expand=venue,ticket_availability`, H).catch((err) => (/HTTP 400/.test(err.message) ? json(`${base}?expand=venue`, H) : Promise.reject(err)))
         .catch((err) => (/HTTP 400/.test(err.message) ? json(base, H) : Promise.reject(err)));
-      for (const e of r.events || []) { recues++; const x = depuisEventbrite(e); if (x.start && Date.parse(x.start) > Date.now() - 6 * 3600e3 && ['FR', 'MC'].includes(x.pays) && villes(x) && soiree(`${x.name} ${x.description}`)) sortie.push(x); else ecartees.push(`${x.name.slice(0, 40)} (${x.city || x.venue || 'lieu inconnu'})`); }
+      for (const e of r.events || []) { recues++; const x = depuisEventbrite(e); x.organisateur ||= nomOrganisateurBilletterie(etat.organisateurs[org].nom); if (x.start && Date.parse(x.start) > Date.now() - 6 * 3600e3 && ['FR', 'MC'].includes(x.pays) && villes(x) && soiree(`${x.name} ${x.description}`)) sortie.push(x); else ecartees.push(`${x.name.slice(0, 40)} (${x.city || x.venue || 'lieu inconnu'})`); }
     } catch (err) { if (/HTTP 40[13]/.test(err.message)) throw new Error(`Eventbrite : jeton refusé (${err.message})`); erreurs++; if (erreurs <= 3) log(`  Eventbrite (API) : organisateur ${org} illisible (${err.message})`); }
     await attendre(250);
   }
