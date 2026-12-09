@@ -38,7 +38,29 @@ export function extractEvents(html, { source, baseUrl }) {
     for (const v of Object.values(node)) walk(v, depth + 1);
   };
   for (const b of blobs) walk(b, 0);
-  return dedupe(found);
+  const out = dedupe(found);
+  // Panel tour 20 (lot données) : la description complète d'une page Eventbrite (modules de texte publics de la page, sans clé)
+  // n'était lue que par l'API ; « Une soirée présentée par Reggae Lovers 06 » n'y figurait que là. Gardée à part (texte_complet),
+  // pour créditer l'organisateur écrit (src/organisateur-texte.mjs), jamais affichée telle quelle. Page d'une seule soirée seulement.
+  if (out.length === 1 && !out[0].texte_complet) { const t = texteCompletPage(blobs); if (t) out[0].texte_complet = t; }
+  return out;
+}
+
+/** Texte complet d'une page d'événement (Eventbrite : structuredContent.modules de type « text »), balises retirées ; '' sinon. */
+export function texteCompletPage(blobs = []) {
+  const morceaux = [];
+  const vus = new WeakSet();
+  const cherche = (n, d) => {
+    if (!n || typeof n !== 'object' || d > 40 || vus.has(n)) return;
+    vus.add(n);
+    if (Array.isArray(n)) { for (const x of n) cherche(x, d + 1); return; }
+    const mods = n.structuredContent?.modules;
+    if (Array.isArray(mods)) for (const m of mods) if (m?.type === 'text' && typeof m.text === 'string') morceaux.push(m.text);
+    for (const v of Object.values(n)) cherche(v, d + 1);
+  };
+  for (const b of blobs) cherche(b, 0);
+  const t = [...new Set(morceaux)].join('\n').replace(/<\/(?:p|div|li|h\d)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' ');
+  return decodeEntities(t).split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n').slice(0, 3000);
 }
 
 function toEvent(o, { source, baseUrl }) {

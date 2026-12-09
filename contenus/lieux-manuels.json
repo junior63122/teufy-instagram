@@ -566,7 +566,9 @@
     "a": "09-13"
    },
    "_saison_preuve": "Rooftop du Fairmont rouvert le 2 avril 2026 (Panorama) et fermeture annoncée le 13 septembre (communiqué Nikki Beach, mars 2026).",
-   "_saison_source": "https://www.panorama.it/tempo-libero/viaggi/monte-carlo-riaccende-lestate-riapre-nikki-beach-sul-rooftop-piu-iconico-del-principato https://www.journaldespalaces.com/communique-77715-saison-estivale-sur-la-riviera-nikki-beach-monte-carlo-et-saint-tropez-annoncent-leur-reouverture.html"
+   "_saison_source": "https://www.panorama.it/tempo-libero/viaggi/monte-carlo-riaccende-lestate-riapre-nikki-beach-sul-rooftop-piu-iconico-del-principato https://www.journaldespalaces.com/communique-77715-saison-estivale-sur-la-riviera-nikki-beach-monte-carlo-et-saint-tropez-annoncent-leur-reouverture.html",
+   "site": "https://nikkibeach.com/monte-carlo/",
+   "_site_note": "Panel tour 20 (09/12/2026) : nikkibeach.com/monaco répond 404 ; page officielle nikkibeach.com/monte-carlo/ (citée dans _source), image de partage = vraie photo de la piscine du rooftop."
   },
   {
    "nom": "O'Sullivans By The Beach",
@@ -699,7 +701,9 @@
     "a": "09-30"
    },
    "_saison_preuve": "Réouverture le 20 mars 2026, vendredis et samedis de mars à juin et en septembre, mercredi-samedi en juillet-août ; fermé l'hiver sauf soirée du Nouvel An le 31/12/2026.",
-   "_saison_source": "https://www.montecarlosbm.com/fr/agenda/programmation-saison-jimmyz-monte-carlo https://www.montecarlosbm.com/fr/agenda/nouvel-an-jimmyz-monte-carlo"
+   "_saison_source": "https://www.montecarlosbm.com/fr/agenda/programmation-saison-jimmyz-monte-carlo https://www.montecarlosbm.com/fr/agenda/nouvel-an-jimmyz-monte-carlo",
+   "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
+   "_site_note": "Panel tour 20 (09/12/2026) : jimmyz.com est un domaine parqué (redirection « /lander »), pas le site du club ; page officielle du club chez la SBM (son exploitant), dont l'image de partage est une vraie photo de la salle."
   },
   {
    "nom": "L'Eden Bar",
@@ -1637,6 +1641,13 @@
    "_raison": "introuvable à Saint-Tropez depuis le 23/11 (le Petit Bain de Hyères, lui, existe et reste)",
    "_verifie": "2026-12-02",
    "_source": "Contrôle terrain du 02/12/2026 (audits/terrain-2026-12-02.md)"
+  },
+  {
+   "nom": "Jimmy’z",
+   "ville": "Monaco",
+   "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
+   "_verifie": "2026-12-09",
+   "_site_note": "Panel tour 20 : correction du lieu relevé automatiquement « Jimmy’z » (site jimmyz.com = domaine parqué, redirection « /lander ») : page officielle du club chez la SBM, son exploitant."
   }
  ]
 }
