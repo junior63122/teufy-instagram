@@ -449,6 +449,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -456,6 +461,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol"
    ]
   },
@@ -765,17 +771,34 @@
    "nom": "No Stresss",
    "type": "club",
    "ville": "La Seyne-sur-Mer",
-   "adresse": "715 avenue Charles de Gaulle, La Seyne-sur-Mer",
+   "adresse": "715 avenue Charles de Gaulle (Les Sablettes), 83500 La Seyne-sur-Mer",
    "instagram": "",
    "site": "",
-   "description": "Discothèque populaire auprès des 20‑30 ans, musique électro/house, porte jusqu’à 2 h du matin.",
+   "description": "Discothèque du quartier des Sablettes à La Seyne-sur-Mer, aux styles musicaux variés.",
    "soirees": [],
    "stylesSoirees": [],
    "prochaines": [],
    "soirs": [],
    "insta": null,
    "slug": "no-stresss-la-seyne-sur-mer",
-   "score": 0
+   "score": 0,
+   "typeOsm": "nightclub",
+   "lat": 43.079059,
+   "lng": 5.8941566,
+   "details": {
+    "le": "2026-11-13T17:38:33.455Z",
+    "styles": "Électro · Hip-hop · Afro · R&B · Amapiano (DJ résident) · Soirées à thème (années 80, tropicale, fluo, déguisée)",
+    "dress_code": "",
+    "horaires": "mer–dim 0h–5h (juillet–août) · ven–dim hors saison (heures non précisées)",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/no-stresss-la-seyne-sur-mer-fr-4728556/",
+     "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/no-stresss-la-seyne-sur-mer-en-4728556"
+    ],
+    "relu": "verification 2026-11-13"
+   }
   },
   {
    "nom": "La Chrysalide",
