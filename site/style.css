@@ -1832,7 +1832,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .je-cherche .jc-villes .puce.actif{background:var(--creme);color:var(--nuit)}
 @media(max-width:759px){.je-cherche .jc-villes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.je-cherche .jc-villes .puce,.je-cherche .jc-ou{flex:none}}
 .je-cherche:not(.jc-tout) .jc-plus{display:none}
-@media(max-width:759px){.je-cherche .jc-plus{display:inline-flex!important}.je-cherche .jc-voir-plus{display:none}}
+@media(max-width:759px){.je-cherche .jc-plus:not([hidden]){display:inline-flex!important}.je-cherche .jc-voir-plus{display:none}} /* panel tour 19 : « Mougins 0 » restait visible (le [hidden] du script était écrasé) */
 .groupe-ville small.gris{color:#ffffff80}
 .banniere-neutre .lieu-icone{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:#0b0b0f99;color:#fff;position:relative;z-index:1}
 .banniere-neutre.type-club{background:linear-gradient(135deg,#8250ff,#ff2e6e)}
@@ -2258,9 +2258,11 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
   .hero.court:has(~.agenda){padding-top:14px;padding-bottom:12px}
   .hero.court:has(~.agenda) .hero-texte>p:not(.etiquette){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-bottom:0}
   .hero.court:has(~.agenda) .etiquette{margin-bottom:8px}
-  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)){flex-direction:row;align-items:center}
-  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)) .groupe.rapide{flex:1;margin-inline-end:0;padding-inline-end:4px}
-  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)) .plus-filtres{align-self:center;flex:none;padding:8px 12px}
+  /* Panel tour 19 (jeunes : sur /soirees-techno/ et /noel/, « Plus de filtres » posé à côté de la rangée coupait la puce « Cannes ») :
+     « Plus de filtres » a sa propre ligne sous la rangée des villes, comme avec deux rangées ; il ne recouvre plus rien. */
+  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)){flex-direction:column;align-items:stretch}
+  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)) .groupe.rapide{margin-inline-end:0}
+  .agenda .rapides:not(:has(.groupe.rapide~.groupe.rapide)) .plus-filtres{align-self:flex-start;flex:none;padding:8px 12px;position:static;z-index:auto}
   .agenda .filtres{padding-top:6px}
   .liste .jour:first-child h2{margin-top:6px}
   .hero.court~.agenda{padding-top:12px}
@@ -2296,7 +2298,7 @@ main .fiche-tete h1{font-size:clamp(1.875rem,1rem + 4vw,4rem)}
 .pl-place{display:none}
 html.pl .pl-place{display:block;min-height:74px}
 .pl-place .propose-langue.dans-page{margin-block:8px;min-height:58px;box-sizing:border-box}
-.pl-place .propose-langue span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-place .propose-langue span{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.25} /* panel tour 19 : « This page e… » au texte 200 % : jamais coupé */
 /* Panel tour 5 : liens du bas de page (CGU 29x17 sur /ce-soir/ et /clubs-bars/) : zone tactile d'au moins 24 px partout. */
 footer p a{display:inline-block;min-height:24px;min-width:24px;line-height:24px;padding-inline:2px;text-align:center}
 /* Panel tour 7 (jeunes, « monaco samedi ») : après Entrée, le message « Rien d'exact… » ou le premier résultat arrive sous la
@@ -2361,7 +2363,9 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 
 /* 09/12/2026 (panel tour 9) : image en paysage dans une carte (cadre 4:5) : elle remplit le cadre (recadrage centré, jamais
    déformée), plus de bandes noires dessous. La grande carte (solo-large) et la fiche gardent l'image entière. */
-.carte:not(.solo-large)>.affiche.paysage.paysage img.principale{object-fit:cover!important;object-position:50% 50%;max-width:none!important;width:100%!important;height:100%!important;margin:0!important}
+.carte:not(.solo-large)>.affiche.paysage.paysage img.principale{object-fit:contain!important;object-position:50% 50%;max-width:none!important;width:100%!important;height:100%!important;margin:0!important}
+/* Panel tour 19 (concurrents : « Le nou… » de Frenchy, « …ompil' » coupés sur ordinateur) : une affiche n'est JAMAIS rognée. L'image en
+   paysage reste entière (contain) dans le cadre 4:5, sur le fond teinté de sa couleur (pas de copie floutée : décision du 12/11/2026). */
 .fiche-cle-actions .lien-orga{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;color:inherit;font-weight:600;font-size:0.9375rem;text-decoration:underline;text-underline-offset:3px;opacity:.85}
 .bandeau-zone{position:relative}
 .arret-decor{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);z-index:3;display:flex;align-items:center;min-height:28px;padding:2px 10px;border-radius:999px;border:1px solid #ffffff66;background:#0b0b0f99;color:#fff;font:inherit;font-size:0.75rem;font-weight:700;cursor:pointer}
@@ -2713,3 +2717,38 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
 .orga-inconnu b{font-weight:700}
 .orga-inconnu a{display:inline-block;min-height:24px;line-height:24px}
 .hero-tard .hp-soiree small{text-transform:none}
+
+/* ===== Panel tour 19 (09/12/2026), lot site ===== */
+/* /after/ : la date sur chaque carte (liste rangée par dates, panel tour 19 : « 23h00 » et « 06h00 » sans savoir quel jour). */
+.after-liste .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
+/* Ordinateur : un billet texte (soirée sans affiche ni photo) n'est plus un aplat géant de 480 px : cadre bas (16:10), le reste de la
+   carte garde sa taille normale. */
+@media(min-width:760px){
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){aspect-ratio:16/10!important;max-height:none;height:auto}
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){align-self:start}
+}
+/* Fiche : raccourcis « Y aller » et « Pour rentrer » près du haut (ancres). Sur ordinateur, le retour est dans le bloc Y aller. */
+.fiche-raccourcis{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.fiche-raccourcis a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #ffffff38;color:var(--creme);font-weight:700;font-size:0.9375rem;text-decoration:none}
+.fiche-raccourcis a:hover,.fiche-raccourcis a:focus-visible{border-color:var(--corail)}
+.fiche-raccourcis svg{width:16px;height:16px;flex:none}
+@media(min-width:860px){.fiche-raccourcis .rc-rentrer{display:none}}
+#y-aller,#rentrer{scroll-margin-top:calc(var(--barre,64px) + 16px)}
+/* Liens de texte trop petits (panel tour 19 : 25 à 28 px) : zone tactile d'au moins 32 px, sans changer la mise en page. */
+.carte h3 a,.fiche-lieu h3 a,.fiche-tete .y-note a,.fiche-infos p a,.fiche-lieu .fiche-corps p a:not(.av-bandeau-lieu){padding-block:6px}
+.code-promo .pied-titre a{padding-block:8px}
+.y-liens .lien{display:inline-flex;align-items:center;min-height:32px}
+.carte .actions .lien{padding-block:7px} /* seulement là où le lien est affiché (« Le même soir » de la fiche, téléphone) : jamais de display ici */
+/* /clubs-bars/ et lieux ouverts sur téléphone (panel tour 19, curieux : un lieu par écran) : sans vraie photo, le logo passe à gauche
+   du nom (comme /restaurants/), présentation sur 2 lignes. */
+@media(max-width:759px){
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard):has(>.fiche-banniere:not(.banniere-photo)){display:grid;grid-template-columns:72px minmax(0,1fr);align-items:start}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere:not(.banniere-photo){grid-column:1;grid-row:1;height:auto;background:none;overflow:visible;padding:18px 0 0 16px;justify-content:flex-start}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere:not(.banniere-photo)::before{display:none}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere:not(.banniere-photo) img,.fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere:not(.banniere-photo) .lieu-icone{width:56px;height:56px;box-shadow:0 0 0 2px #ffffff26}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere:not(.banniere-photo) .lieu-icone svg{width:30px;height:30px}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard):has(>.fiche-banniere:not(.banniere-photo))>.fiche-corps{grid-column:2;grid-row:1;padding:16px 16px 16px 12px;min-width:0}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard) .fiche-desc{-webkit-line-clamp:2}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere.banniere-photo{height:112px}
+  .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard) h3{font-size:1.375rem}
+}

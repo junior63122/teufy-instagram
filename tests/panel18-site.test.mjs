@@ -61,11 +61,13 @@ test('panel18 3 : /after/ : cartes compactes, les soirées avec affiche d\'abord
     const sans = S({ id: 'didjok-2026-12-13', nom: 'Didjok', debut: '2026-12-13T04:00:00.000Z', jour: '2026-12-13' });
     const avec = S({ id: 'okilebo-2026-12-19', nom: 'Okilebo', debut: '2026-12-19T04:00:00.000Z', jour: '2026-12-19', affiche: VRAIE, dims: [844, 1126] });
     assert.equal(aVisuel(sans), false); assert.equal(aVisuel(avec), true);
-    assert.deepEqual(ordreAfter([sans, avec]).map((x) => x.id), ['okilebo-2026-12-19', 'didjok-2026-12-13']);
+    // Panel tour 19 : l'ordre des dates d'abord ; le visuel d'abord seulement à date égale (tests/panel19-site).
+    const memeNuit = S({ id: 'okilebo-2026-12-13', nom: 'Okilebo bis', debut: '2026-12-13T05:00:00.000Z', jour: '2026-12-13', affiche: VRAIE, dims: [844, 1126] });
+    assert.deepEqual(ordreAfter([sans, avec, memeNuit]).map((x) => x.id), ['okilebo-2026-12-13', 'didjok-2026-12-13', 'okilebo-2026-12-19']);
     const h = P.pageAfter({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: {}, chemin: 'after/', maj: '', lieux: [], soirees: [sans, avec] });
     const liste = h.slice(h.indexOf('<div class="grille compacte after-liste">'));
     assert.ok(liste.length > 100, 'grille compacte');
-    assert.ok(liste.indexOf('okilebo-2026-12-19') < liste.indexOf('didjok-2026-12-13'), 'affiche d\'abord');
+    assert.ok(liste.indexOf('didjok-2026-12-13') < liste.indexOf('okilebo-2026-12-19'), 'dates dans l\'ordre');
   } finally { P.vignetteTexte(false); }
 });
 
