@@ -64,10 +64,13 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
   assert.match(app, /mettre\('ville', /);
   assert.match(css, /#contact\.contact-pro\{scroll-margin-top:calc\(var\(--barre\) \+ 12px\)\}/);
   // Carte texte (fiche sans affiche) : lien discret vers le formulaire prérempli, jamais sur une fiche avec affiche.
-  const sansAff = fiche(s);
+  // Panel tour 31 : jamais sur la fiche d'un organisateur partenaire (Nightcore) ; le lien reste pour une soirée sans partenaire.
+  assert.doesNotMatch(fiche(s), /envoie-affiche/);
+  const s2 = { ...s, organisateur: 'Collectif Test', instagram: 'collectif_test_31' };
+  const sansAff = fiche(s2);
   assert.match(sansAff, /<p class="envoie-affiche">Tu as l&#39;affiche[\s\u00a0]\? <a href="\.\.\/\.\.\/partenaires\/\?soiree=X-Mas\+Party[^"]*&amp;affiche=1#contact">Envoie-la<\/a><\/p>/);
   assert.doesNotMatch(fiche({ ...s, affiche: 'site/affiches/x.jpg', dims: [1080, 1350] }), /envoie-affiche/);
-  for (const lg of LANGUES) { assert.equal(ENVOIE_AFFICHE[lg].length, 2, lg); assert.ok(F.MESSAGE_AFFICHE[lg], lg); assert.match(lienEnvoieAffiche(s, { lang: lg }), /affiche=1#contact/); }
+  for (const lg of LANGUES) { assert.equal(ENVOIE_AFFICHE[lg].length, 2, lg); assert.ok(F.MESSAGE_AFFICHE[lg], lg); assert.match(lienEnvoieAffiche(s2, { lang: lg }), /affiche=1#contact/); assert.equal(lienEnvoieAffiche(s, { lang: lg }), ''); }
   assert.match(app, /if \(q\.get\('affiche'\) === '1'\) mettre\('message'/);
   // Le formulaire dit déjà comment joindre l'affiche (lien ou pièce jointe dans la conversation) : rien à téléverser.
   assert.match(site, /Pas de lien \? Joins l'affiche dans la conversation Instagram ou l'e-mail\./);

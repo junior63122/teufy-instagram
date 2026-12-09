@@ -50,7 +50,7 @@ test('panel28 2 : « Au programme du Dix-Huit / d\'El Mediator / du Casino de Be
   assert.equal(deLieu('Le Dix-Huit', 'en'), 'Le Dix-Huit');
   assert.equal(auProgramme('Le Dix-Huit', 'en'), 'On the programme at Le Dix-Huit');
   const html = lienOrganisateur({ t: TXT.fr, s: { nom: "Rim'K", lieu: 'El Mediator', ville: 'Perpignan', jour: '2026-12-18' } });
-  assert.match(html, /Au programme d&#39;El Mediator|Au programme d'El Mediator/);
+  assert.match(html, /Tu organises cette soirée \?/); // panel tour 31 : plus d'étiquette « Au programme de » sous la carte du lieu
   assert.doesNotMatch(html, /de Le |de El /);
 });
 

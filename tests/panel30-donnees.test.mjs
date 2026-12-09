@@ -170,7 +170,7 @@ test('panel30 5 : texte resté en français marqué lang="fr" (et de gauche à d
   assert.equal(attrFr('en', 'Phrase test panel trente jamais traduite.'), ' lang="fr"');
   assert.equal(attrFr('fr', 'Phrase test panel trente jamais traduite.'), '');
   const site = readFileSync(path.join(ROOT, 'src', 'site.mjs'), 'utf8');
-  assert.match(site, /class="accroche"\$\{attrFr\(lang, s\.accroche \|\| s\.description\)\}/);
+  assert.match(site, /class="accroche"\$\{attrFr\(lang, s\.accroche \|\| ph\) \|\| attrFr\(lang, s\.accroche \|\| s\.description\)\}/); // panel tour 31 : phrase de la description traduite à part
   // Six lieux du Var (cinq phrases) traduits en chinois ; description du Nouvel An ininterrompu dans les 5 langues.
   const C = lireJ('contenus/traductions.json');
   for (const fr of ['Bar de plage proposant soirées DJ, ambiance détendue au bord de l’eau.', 'Bar à l’atmosphère « boho » et musique électro‑pop.', 'Beach club animé, musique électro‑dance en soirée.', 'Beach club avec vue mer, playlist reggae‑chill.', 'Rooftop avec ambiance chic, ouvert en soirée d’été.'])

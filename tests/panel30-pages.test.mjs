@@ -91,7 +91,8 @@ test('panel30 5 : arabe et chinois : la ville sous l\'affiche dans la langue de 
   assert.equal(villeLangue('Saint-Tropez', TXT.zh, 'zh'), '圣特罗佩');
   assert.equal(villeLangue('Monaco', TXT.zh, 'zh'), '摩纳哥');
   // Pas de traduction dans les données : nom d'origine, jamais une traduction devinée.
-  assert.equal(villeLangue('Beaulieu-sur-Mer', TXT.ar, 'ar'), 'Beaulieu-sur-Mer');
+  assert.equal(villeLangue('Grimaud', TXT.ar, 'ar'), 'Grimaud');
+  assert.equal(villeLangue('Beaulieu-sur-Mer', TXT.ar, 'ar'), 'بوليو سور مير'); // panel tour 31 : table des villes de la zone (VILLES_LOCALES)
   // Autres langues : inchangé.
   assert.equal(villeLangue('Nice', TXT.fr, 'fr'), 'Nice');
   assert.equal(villeLangue('Nice', TXT.it, 'it'), 'Nice');
@@ -115,7 +116,7 @@ test('panel30 5b : arabe et chinois : la ligne « lieu, ville » de la carte éc
   assert.match(P.carte(s, { t: TXT.fr, base: '', lang: 'fr' }), /<span class="ou">Stockfish, Nice<\/span>/);
   // Ville déjà dans le nom du lieu : pas de répétition ; ville sans traduction : nom d'origine.
   assert.match(P.carte({ ...s, lieu: 'Gare Maritime de Nice' }, { t: TXT.ar, base: '', lang: 'ar' }), /<span class="ou"><bdi>Gare Maritime de Nice<\/bdi><\/span>/);
-  assert.match(P.carte({ ...s, ville: 'Beaulieu-sur-Mer', lieu: 'Casino' }, { t: TXT.ar, base: '', lang: 'ar' }), /<span class="ou"><bdi>Casino<\/bdi>، Beaulieu-sur-Mer<\/span>/);
+  assert.match(P.carte({ ...s, ville: 'Beaulieu-sur-Mer', lieu: 'Casino' }, { t: TXT.ar, base: '', lang: 'ar' }), /<span class="ou"><bdi>Casino<\/bdi>، بوليو سور مير<\/span>/);
 });
 
 test('panel30 5c : « Prochaines soirées » sous les affiches de l\'accueil : ville en arabe et en chinois', () => {
