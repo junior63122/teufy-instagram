@@ -4,9 +4,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import {
-  pourTests as P, CSS_SECOURS, lienFeuille, MOTIFS_CONTACT, CLES_MOTIFS, MOTIFS_A_PRECISER, MANQUE_CONTACT, champMotif,
+  pourTests as P, CSS_SECOURS, lienFeuille, teteStyle, SCRIPT_FEUILLE, MOTIFS_CONTACT, CLES_MOTIFS, MOTIFS_A_PRECISER, MANQUE_CONTACT, champMotif,
   lienContactSoiree, lienOrganisateur,
 } from '../src/site.mjs';
+import { decouperCss, cleRegle, cssCritique, selecteurTestable, groupeCritique } from '../src/css-critique.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const lireF = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
@@ -17,36 +18,66 @@ const F = new Function(`${tete}; return { cleMotif, champManquant, lieuxOuvertsS
 const t = TXT.fr, tr = (x) => x;
 const page = (o = {}) => P.gabarit({ lang: 'fr', t, titre: 'Essai · Teufy', description: 'Essai', chemin: 'x/', base: '../', corps: '<p>c</p>', compte: '@teufy_official', maj: '', ...o });
 
-test('panel26 1 : la feuille de style n\'est plus recopiée dans chaque page : fichier versionné, bloquant, jamais de page sans style', () => {
-  const h = page(), head = h.slice(0, h.indexOf('</head>'));
-  // Lien bloquant dans <head> (pas de chargement différé : aucun affichage sans style), version dans l'adresse (cache rechargé).
-  assert.match(head, /<link rel="stylesheet" href="\.\.\/site\/style\.min\.css\?v=[^"]+">/);
+test('panel26 1 : feuille critique du 1er écran dans la page, feuille complète versionnée chargée sans bloquer, jamais sans style', () => {
+  // Avec une feuille critique pour le modèle : <style> critique, preload de la feuille complète, script qui l'applique, <noscript>.
+  const crit = { fiche: '.barre{display:flex}@font-face{font-family:X;src:url(__BASE__site/fonts/x.woff2)}' };
+  const t1 = teteStyle('../../', 'soiree/x/', crit, 'ab12cd34');
+  assert.equal(t1, '<style>.barre{display:flex}@font-face{font-family:X;src:url(../../site/fonts/x.woff2)}</style><link rel="preload" as="style" href="../../site/style.min.css?v=ab12cd34">'
+    + `<script>${SCRIPT_FEUILLE}</script><noscript><link rel="stylesheet" href="../../site/style.min.css?v=ab12cd34"></noscript>`);
+  assert.match(SCRIPT_FEUILLE, /createElement\('link'\);l\.rel='stylesheet';l\.href=p\.href;document\.head\.appendChild\(l\)/);
+  // Sans feuille critique pour ce modèle : lien bloquant (jamais de page sans style).
+  assert.equal(teteStyle('../', 'faq/', crit, 'ab12cd34'), `<style>${CSS_SECOURS}</style><link rel="stylesheet" href="../site/style.min.css?v=ab12cd34">`);
   assert.equal(lienFeuille('../', 'ab12cd34'), '<link rel="stylesheet" href="../site/style.min.css?v=ab12cd34">');
-  assert.doesNotMatch(head, /<link[^>]*style\.min\.css[^>]*(?:media="print"|onload|rel="preload")/, 'feuille jamais chargée après l\'affichage');
-  // Seul un petit style de secours reste dans la page (fond et couleur du texte), avant la feuille.
-  const enLigne = [...head.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('');
-  assert.ok(enLigne.length < 2000, `CSS en ligne : ${enLigne.length} octets`);
-  assert.ok(head.indexOf(`<style>${CSS_SECOURS}</style>`) < head.indexOf('style.min.css'));
-  assert.match(CSS_SECOURS, /background:#0B0B0F/); assert.match(CSS_SECOURS, /color:#F4EFE6/);
-  // Le code ne recopie plus le CSS complet dans la page ; la version suit le CSS et le JS (même empreinte que le service worker).
+  // Modèles : même découpage pour l'outil et la construction (langues comprises).
+  assert.deepEqual(['', 'en/', 'soiree/x/', 'ar/soiree/x/', 'clubs-bars/', 'clubs-bars/le-six/', 'ce-soir/', 'soirees-nice/', 'noel/', 'faq/', 'partenaires/'].map(groupeCritique),
+    ['accueil', 'accueil', 'fiche', 'fiche', 'lieux', 'lieux', 'ce-soir', 'agenda', 'agenda', 'autres', 'autres']);
+  // Le script est autorisé par la politique de sécurité ; la page appelle teteStyle en tête de <head>.
+  assert.match(site, /'sha256-\$\{HASH_COUCHE\}' 'sha256-\$\{HASH_FEUILLE\}'/);
+  assert.match(site, /<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n\$\{teteStyle\(base, chemin\)\}/);
   assert.doesNotMatch(site, /CSS_EN_LIGNE/);
-  assert.match(site, /<style>\$\{CSS_SECOURS\}<\/style>\$\{lienFeuille\(base\)\}/);
   assert.match(site, /VERSION = h\(css \+ js\)\.slice\(0, 8\);/);
   // Le service worker garde les fichiers .min.css versionnés (servis depuis le cache aux pages suivantes).
   assert.match(lireF('site/sw-source.js'), /\\\/site\\\/\[\^\/\]\+\\\.min\\\.\(js\|css\)\$/);
-  // Polices : chemins relatifs au fichier CSS (site/fonts/), qui marchent depuis toutes les pages.
   assert.match(css, /src:url\(fonts\/bricolage-titre\.woff2\)/);
 });
 
-test('panel26 1 : poids : une page construite ne porte plus 216 Ko de CSS (accueil, Ce soir, fiche, clubs et bars)', () => {
-  // Pages construites avec ce code (lien versionné) : budget HTML. Les pages d'avant la reconstruction du robot sont ignorées.
-  const budgets = { 'index.html': 330_000, 'ce-soir/index.html': 400_000, 'clubs-bars/index.html': 420_000 };
+test('panel26 1 : feuille critique : découpage fidèle, règles retrouvées dans la feuille actuelle, quelques dizaines de Ko par modèle', () => {
+  // Découpage : toutes les règles reprises = la feuille (au regroupement près des @media voisins identiques).
+  const mini = 'a{color:red}@media(min-width:760px){.b{x:1}.c::before{content:"{"}}@media(min-width:760px){.d{y:2}}@keyframes k{0%{o:0}}.e{animation:k 1s}@font-face{font-family:F}';
+  const n = decouperCss(mini);
+  assert.deepEqual(n.map((x) => x.type === 'regle' ? cleRegle(x) : x.prelude), [' || a', '@media(min-width:760px) || .b', '@media(min-width:760px) || .c::before', '@media(min-width:760px) || .d', '@keyframes k', ' || .e', '@font-face']);
+  assert.equal(cssCritique(mini, [' || a', '@media(min-width:760px) || .d']), 'a{color:red}@media(min-width:760px){.d{y:2}}@font-face{font-family:F}');
+  assert.equal(cssCritique(mini, [' || .e']), '@keyframes k{0%{o:0}}.e{animation:k 1s}@font-face{font-family:F}', 'animation nommée gardée');
+  assert.equal(selecteurTestable('.a:hover>.b::before,.c:focus-visible'), '.a>.b,.c');
+  // Le fichier des clés : par modèle, presque toutes retrouvées dans la feuille actuelle (sinon relancer outils/css-critique.cjs).
+  const J = JSON.parse(lireF('site/css-critique.json')), feuille = decouperCss(css).filter((x) => x.type === 'regle').map(cleRegle), connues = new Set(feuille);
+  for (const g of ['accueil', 'ce-soir', 'agenda', 'fiche', 'lieux']) {
+    const cles = J.groupes[g]; assert.ok(cles?.length > 100, g);
+    const absentes = cles.filter((c) => !connues.has(c));
+    assert.ok(absentes.length <= cles.length * 0.03, `${g} : ${absentes.length} règles disparues (${absentes.slice(0, 3).join(' ; ')})`);
+    const c = cssCritique(css, cles);
+    assert.ok(c.length < 80_000, `${g} : ${c.length} octets`);
+    for (const x of [' || body', ' || .barre', ' || :root']) assert.ok(cles.some((k) => k.startsWith(x) || k === x), `${g} : ${x}`);
+  }
+  // Grilles tassées par app.js d'après la hauteur de TOUTES leurs cartes : sans les règles des cartes plus bas, le plan changeait à
+  // l'arrivée de la feuille complète et les affiches du haut grandissaient (saut vu sur /ce-week-end/ à l'ordinateur).
+  for (const g of ['ce-soir', 'agenda']) assert.ok(J.groupes[g].some((k) => k.includes('.affiche.grandie')), `${g} : affiche agrandie`);
+  // Blocs présents sur une partie des fiches seulement (« Ta nuit complète ») : l'outil prend la fiche où chaque classe arrive le plus haut.
+  assert.ok(J.groupes.fiche.some((k) => k.endsWith('|| .nuit-complete')), 'fiche : Ta nuit complète');
+  const outil = lireF('outils/css-critique.cjs');
+  assert.match(outil, /closest\('main \.grille'\)/, 'les cartes d’une grille du 1er écran comptent toutes');
+  assert.match(outil, /couvrir\('soiree', fiches\)/, 'couverture des classes des fiches');
+});
+
+test('panel26 1 : poids : une page construite ne porte plus 216 Ko de CSS (accueil, Ce soir, clubs et bars)', () => {
+  // Pages construites avec ce code (feuille versionnée) : budget HTML. Les pages d'avant la reconstruction du robot sont ignorées.
+  const budgets = { 'index.html': 330_000, 'ce-soir/index.html': 420_000, 'clubs-bars/index.html': 420_000 };
   for (const [f, max] of Object.entries(budgets)) {
     if (!existsSync(new URL(`../${f}`, import.meta.url))) continue;
     const h = lireF(f); if (!/site\/style\.min\.css\?v=/.test(h)) continue;
     assert.ok(h.length < max, `${f} : ${h.length} octets (budget ${max})`);
     const styles = [...h.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1].length);
-    assert.ok(Math.max(0, ...styles) < 4000, `${f} : bloc <style> de ${Math.max(...styles)} octets`);
+    assert.ok(Math.max(0, ...styles) < 80_000, `${f} : bloc <style> de ${Math.max(...styles)} octets`);
   }
 });
 

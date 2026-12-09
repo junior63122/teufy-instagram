@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { genresList, isTechno, spectacleSansStyle } from './genres.mjs';
 import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
+import { cssCritique, groupeCritique } from './css-critique.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
 import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu } from './filtre-agenda.mjs';
@@ -1432,6 +1433,9 @@ async function assets() {
   // les images, polices et scripts sont gardés dans le navigateur, les pages restent toujours à jour (réseau d'abord).
   await writeFile(path.join(ROOT, 'sw.js'), readFileSync(path.join(SITE, 'sw-source.js'), 'utf8').replace('__VERSION__', h(css + js).slice(0, 8)));
   VERSION = h(css + js).slice(0, 8);
+  // Panel tour 26 : feuille critique par modèle de page (site/css-critique.json, outils/css-critique.cjs), texte actuel des règles.
+  { const g = lire(path.join(SITE, 'css-critique.json'), {}).groupes || {};
+    CSS_CRITIQUE = Object.fromEntries(Object.entries(g).map(([k, cles]) => [k, cssCritique(css, cles).replace(/url\(fonts\//g, 'url(__BASE__site/fonts/')]).filter(([, v]) => v)); }
   // Images en WebP, en plusieurs largeurs (le téléphone charge la petite).
   for (const f of readdirSync(path.join(SITE, 'img'))) if (/\.jpg$/.test(f)) {
     for (const l of [400, 800, 1200]) webp(path.join(SITE, 'img', f), l);
@@ -2500,6 +2504,20 @@ let MISE_COMPACTE_ORDI = false;
 // Le lien est le premier de <head> : la feuille est demandée avant les polices et l'image principale.
 export const CSS_SECOURS = 'html{background:#0B0B0F;color:#F4EFE6}';
 export const lienFeuille = (base, version = VERSION) => `<link rel="stylesheet" href="${base}site/style.min.css?v=${version}">`;
+// Panel tour 26 (fil principal : la 1re visite, depuis Instagram, ne doit pas s'afficher plus tard qu'avant) : la page porte les
+// règles du 1er écran de son modèle (CSS_CRITIQUE, quelques dizaines de Ko) ; la feuille complète est demandée tout de suite
+// (preload) et appliquée sans bloquer l'affichage par un petit script (autorisé par son empreinte dans la politique de sécurité),
+// avec <noscript> de secours. Sans feuille critique (fichier absent) : lien bloquant, jamais de page sans style.
+let CSS_CRITIQUE = {};
+export const SCRIPT_FEUILLE = "(function(){var p=document.querySelector('link[rel=preload][as=style]');if(!p)return;var l=document.createElement('link');l.rel='stylesheet';l.href=p.href;document.head.appendChild(l)})()";
+const HASH_FEUILLE = createHash('sha256').update(SCRIPT_FEUILLE).digest('base64');
+export function teteStyle(base, chemin, critique = CSS_CRITIQUE, version = VERSION) {
+  const c = critique[groupeCritique(chemin)];
+  if (!c) return `<style>${CSS_SECOURS}</style>${lienFeuille(base, version)}`;
+  const href = `${base}site/style.min.css?v=${version}`;
+  return `<style>${c.replace(/__BASE__/g, base)}</style><link rel="preload" as="style" href="${href}"><script>${SCRIPT_FEUILLE}</script><noscript>${lienFeuille(base, version)}</noscript>`;
+}
+export const feuillesCritiques = (v) => { if (v) CSS_CRITIQUE = v; return CSS_CRITIQUE; };
 let VERSION = '1'; // change quand le CSS ou le JS change (le navigateur recharge la bonne version)
 let GOOGLE = ''; let BING = ''; // codes de vérification Search Console et Bing Webmaster (config.site) // code de vérification Google Search Console (config.site.google_verification)
 // Titres et descriptions à la bonne longueur pour Google (titre ≤ 65 caractères, description ≤ 160), coupés sur un mot.
@@ -2637,7 +2655,7 @@ function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], i
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>${CSS_SECOURS}</style>${lienFeuille(base)}
+${teteStyle(base, chemin)}
 <title>${esc(titrePage(titre))}</title>
 <meta name="description" content="${esc(couper(description, 160))}">
 <link rel="canonical" href="${URL_SITE}${P}${chemin}">
@@ -2662,7 +2680,7 @@ ${(() => { // Image principale de la page (fetchpriority="high") annoncée dès 
   const m = corps.match(/<img\b[^>]*fetchpriority="high"[^>]*>/); if (!m) return '';
   const src = m[0].match(/\ssrc="([^"]+)"/)?.[1], srcset = m[0].match(/\ssrcset="([^"]+)"/)?.[1], sizes = m[0].match(/\ssizes="([^"]+)"/)?.[1];
   return src ? `<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}"` : ''}${sizes ? ` imagesizes="${sizes}"` : ''} fetchpriority="high">` : ''; })()}
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_COUCHE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_COUCHE}' 'sha256-${HASH_FEUILLE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="tdm-reservation" content="1"><meta name="tdm-policy" content="${URL_SITE}cgu/"><meta name="robots" content="${indexer ? 'max-image-preview:large' : 'noindex'}, noai, noimageai">
 <script>document.documentElement.classList.add('js')</script>
