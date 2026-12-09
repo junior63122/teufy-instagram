@@ -1,11 +1,21 @@
 /* Site Teufy : DA « Flash nuit » (mêmes couleurs, polices et photos que le compte Instagram). */
+/* 09/12/2026 (panel tour 11 : CLS 0,2 à 0,3 sur les fiches en 4G lente, cache vide) : polices de secours ajustées à la largeur
+   des polices du site (mesuré dans Chromium : Inter Tight = 95 % d'Arial, 84 % de DejaVu Sans ; Bricolage 80 % gras = 72 % d'Arial
+   gras, 60 % de DejaVu Sans gras). Le texte occupe la même place avant et après l'arrivée de la police : les lignes ne
+   se recoupent plus et rien ne saute. Latin seulement (l'arabe et le chinois gardent leurs polices). */
+@font-face{font-family:'TexteSecours';src:local('Arial'),local('ArialMT'),local('Helvetica'),local('Liberation Sans');font-weight:100 500;size-adjust:95%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
+@font-face{font-family:'TexteSecoursD';src:local('DejaVu Sans'),local('DejaVuSans');font-weight:100 500;size-adjust:84%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
+@font-face{font-family:'TexteSecours';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold');font-weight:600 900;size-adjust:95%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
+@font-face{font-family:'TexteSecoursD';src:local('DejaVu Sans Bold'),local('DejaVuSans-Bold');font-weight:600 900;size-adjust:80%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
+@font-face{font-family:'TitreSecours';src:local('Arial Bold'),local('Arial-BoldMT'),local('Helvetica Bold'),local('Liberation Sans Bold');font-weight:800;size-adjust:72%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
+@font-face{font-family:'TitreSecoursD';src:local('DejaVu Sans Bold'),local('DejaVuSans-Bold');font-weight:800;size-adjust:60%;unicode-range:U+0000-024F,U+2000-206F,U+20AC}
 @font-face{font-family:'Bricolage';src:url(fonts/bricolage-titre.woff2) format('woff2');font-weight:800;font-stretch:80%;font-display:swap}
 @font-face{font-family:'Bricolage';src:url(fonts/bricolage-titre-ext.woff2) format('woff2');font-weight:800;font-stretch:80%;unicode-range:U+0100-017F,U+2010-2027,U+2030-203A;font-display:swap}
 @font-face{font-family:'InterTight';src:url(fonts/inter-tight.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'InterTight';src:url(fonts/inter-tight-ext.woff2) format('woff2');font-weight:100 900;unicode-range:U+0100-017F,U+2010-2027,U+2030-203A;font-display:swap}
 :root{--nuit:#0B0B0F;--nuit2:#16161C;--creme:#F4EFE6;--papier:#EDE6DA;--corail:#FF5A3C;--gris:#8C877F;--live:#3DFF8A;
-  --titre:'Bricolage','Noto Sans Arabic','Geeza Pro','PingFang SC','Noto Sans SC','Microsoft YaHei',system-ui,sans-serif;
-  --texte:'InterTight','Noto Sans Arabic','Geeza Pro','PingFang SC','Noto Sans SC','Microsoft YaHei',system-ui,sans-serif;
+  --titre:'Bricolage','TitreSecours','TitreSecoursD','Noto Sans Arabic','Geeza Pro','PingFang SC','Noto Sans SC','Microsoft YaHei',system-ui,sans-serif;
+  --texte:'InterTight','TexteSecours','TexteSecoursD','Noto Sans Arabic','Geeza Pro','PingFang SC','Noto Sans SC','Microsoft YaHei',system-ui,sans-serif;
   --barre:57px;--doux:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0}
 /* 08/12/2026 (panel tour 2) : tailles de texte en rem (1rem = 16 px par défaut) : le réglage « grand texte » du navigateur s'applique. */
@@ -2415,3 +2425,34 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
   .hero.court:has(~.agenda) .hero-texte>p>.intro-phrase{display:none}
 }
 .carte .bouton.contour.bouton-infos{color:var(--nuit);box-shadow:inset 0 0 0 2px var(--nuit);background:transparent}
+/* Panel tour 11 (09/12/2026) : infos inconnues (âge, fin) dans les infos pratiques, plus au premier écran de la fiche. */
+.y-note.nc-pratique{font-size:0.9375rem;opacity:.85;line-height:1.5;margin:10px 0 0}
+.nc-pratique b{font-weight:700}
+/* Panel tour 11 : « Autres dates » de la carte dans la police et la taille des méta (heure, prix), plus en grand texte fin. */
+.carte p.autres-dates{font-family:var(--texte);font-size:0.8125rem;font-weight:600;line-height:1.35;opacity:.8;margin:2px 0 4px;letter-spacing:0}
+/* Panel tour 11 (accueil 375 px : « Plus de filtres » posé sur la pastille « Techno ») : sur téléphone, avec deux rangées de
+   pastilles, le bouton a sa propre ligne, dans le flux, sous les pastilles : il ne recouvre plus rien. */
+@media(max-width:759px){
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide)>.groupe.rapide{grid-column:1/-1}
+  .agenda .rapides:has(.groupe.rapide~.groupe.rapide)>.plus-filtres{grid-column:1/-1;justify-self:start;position:static;z-index:auto}
+}
+/* Bloc « Ouverts ce soir » de l'accueil placé après les 6 premières soirées, dans la grille : toute la largeur. */
+.grille>.pcs-place,.grille>.pas-ce-soir{grid-column:1/-1}
+/* Page Presse (panel tour 11) : kit logo à télécharger et faits déjà publiés. */
+.kit-presse{margin-top:32px;border-top:1px solid #ffffff1f;padding-top:24px}
+.kit-presse h2{font-size:clamp(1.5rem,4vw,2rem);margin:0 0 14px}
+.kit-presse h3{font-size:1.125rem;margin:18px 0 10px}
+.kit-logos{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.kit-logos a{display:flex;flex-direction:column;gap:8px;align-items:flex-start;padding:12px;border:1px solid #ffffff2e;border-radius:14px;color:var(--creme);text-decoration:none;font-size:0.875rem;font-weight:600;min-height:44px}
+.kit-logos a:hover,.kit-logos a:focus-visible{border-color:var(--corail)}
+.kit-logos img{width:96px;height:96px;object-fit:contain;background:#ffffff0f;border-radius:10px}
+.kit-faits{padding-inline-start:1.2em;display:grid;gap:6px}
+/* Panel tour 11 : fil d'Ariane toujours sur une ligne (le nom long finit par « … ») : il ne passe plus de 2 lignes à 1 quand la
+   police arrive. */
+.ariane{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;min-width:0}
+.ariane>a{flex:none}
+.ariane>span{flex:1 1 auto;min-width:0;max-width:none}
+/* Panel tour 11 : la marge du bandeau « Cette page existe en… » sortait de sa place réservée (8 px de saut) : flow-root. */
+html.pl .pl-place{display:flow-root}
+/* Panel tour 11 : libellé « Couper la neige » plus long que « Sans neige » : plus de place réservée dans le bandeau. */
+.bandeau-zone:has(>.arret-decor)>.bandeau-saison{padding-inline:12px 136px}

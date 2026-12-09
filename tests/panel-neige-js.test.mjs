@@ -54,7 +54,7 @@ test('neige : effacée devant et autour de chaque texte (jamais entre les lignes
   const r = [{ l: 10, r: 200, t: 100, b: 180 }];
   assert.equal(F.distanceTexte(50, 140, r), 0, 'entre deux lignes d\'un même bloc : dedans');
   assert.equal(F.distanceTexte(210, 140, r), 10);
-  assert.match(app, /alpha = f\.a \* Math\.min\(1, distanceTexte\(e\.x, e\.y, rects\) \/ 18\)/);
+  assert.match(app, /alpha = f\.a \* Math\.min\(1, distanceTexte\(e\.x, e\.y, rects\) \/ MARGE_DECOR\)/); // panel tour 11 : marge 28 px + rectangle commun des textes
   assert.match(app, /querySelectorAll\('h1,h2,h3,p,li,a,button,label,\.recherche,\.etiquette,\.collage img/);
 });
 

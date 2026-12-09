@@ -19,6 +19,10 @@ const MOTIFS_SAISON = { noel: ['flocon', '#ffffff', 160, 100], hiver: ['flocon',
 // Pages d'agenda seulement (accueil, villes, styles, week-end, Ce soir) : jamais une fiche soirée, un lieu ou une page d'info.
 function pageAgenda(doc) { return !!(doc.getElementById('agenda') || doc.getElementById('lieux-ouverts')); }
 // Distance d'un point au plus proche bloc de texte (0 dedans) : le décor s'efface en approchant d'un texte.
+// 09/12/2026 (panel tour 11 : flocons sur le titre et les boutons) : le décor reste hors du rectangle qui englobe TOUS les
+// textes du haut de page (titre, phrase, recherche, boutons), entre les lignes comprises : il ne tombe que sur les bords.
+function zoneTexte(rects) { if (!rects.length) return null; return { l: Math.min(...rects.map((r) => r.l)), r: Math.max(...rects.map((r) => r.r)), t: Math.min(...rects.map((r) => r.t)), b: Math.max(...rects.map((r) => r.b)) }; }
+const MARGE_DECOR = 28; // distance (px) sur laquelle un motif s'efface en approchant d'un texte
 function distanceTexte(x, y, rects) { let m = Infinity; for (const r of rects) { const dx = Math.max(r.l - x, 0, x - r.r), dy = Math.max(r.t - y, 0, y - r.b); m = Math.min(m, Math.hypot(dx, dy)); if (!m) return 0; } return m; }
 // Position d'un motif au temps t (secondes) : il tombe en se balançant, puis se pose au sol (neige) ou disparaît.
 // Tout est fini à DUREE_DECOR secondes au plus (WCAG 2.2.2 : pas de mouvement automatique de plus de 5 s).
@@ -41,12 +45,13 @@ function creerFlocons(n, W, H, alea = Math.random) {
 const CLE_SANS_DECOR = 'teufy-sans-decor';
 // Message prérempli par le lien « Tu as l'affiche ? Envoie-la » d'une fiche sans affiche (panel tour 10).
 const MESSAGE_AFFICHE = { fr: "Voici l'affiche officielle de cette soirée (lien ci-dessus, ou en pièce jointe).", en: 'Here is the official poster for this party (link above, or attached).', it: 'Ecco la locandina ufficiale di questa serata (link qui sopra, o in allegato).', es: 'Aquí está el cartel oficial de esta fiesta (enlace arriba, o adjunto).', zh: '这是本场派对的官方海报（链接见上方，或作为附件）。', ar: 'هذا هو الملصق الرسمي لهذه الحفلة (الرابط أعلاه، أو مرفق).' };
-const TEXTES_DECOR = { flocon: { fr: 'Sans neige', en: 'No snow', it: 'Senza neve', es: 'Sin nieve', zh: '关闭雪花', ar: 'بدون ثلج' },
-  autre: { fr: 'Sans décor', en: 'No decoration', it: 'Senza decorazioni', es: 'Sin decoración', zh: '关闭装饰', ar: 'بدون زينة' } };
+// 09/12/2026 (panel tour 11 : « No snow » se lisait comme la météo) : verbe d'action, « Couper la neige » / « Remettre la neige ».
+const TEXTES_DECOR = { flocon: { fr: 'Couper la neige', en: 'Turn off snow', it: 'Togli la neve', es: 'Quitar la nieve', zh: '关闭飘雪动画', ar: 'إيقاف تساقط الثلج' },
+  autre: { fr: 'Couper le décor', en: 'Turn off decoration', it: 'Togli le decorazioni', es: 'Quitar la decoración', zh: '关闭装饰动画', ar: 'إيقاف الزينة' } };
 // 09/12/2026 (panel tour 10 : « Sans neige » sans retour possible) : le bouton est une bascule. Neige coupée : il devient
 // « Remettre la neige » et la relance. Le libellé change avec l'état (donc pas d'aria-pressed, qui contredirait le libellé).
-const TEXTES_REMETTRE = { flocon: { fr: 'Remettre la neige', en: 'Show snow', it: 'Rimetti la neve', es: 'Volver a poner nieve', zh: '开启雪花', ar: 'إظهار الثلج' },
-  autre: { fr: 'Remettre le décor', en: 'Show decoration', it: 'Rimetti le decorazioni', es: 'Volver a poner decoración', zh: '开启装饰', ar: 'إظهار الزينة' } };
+const TEXTES_REMETTRE = { flocon: { fr: 'Remettre la neige', en: 'Turn snow back on', it: 'Rimetti la neve', es: 'Volver a poner la nieve', zh: '重新开启飘雪', ar: 'إعادة تساقط الثلج' },
+  autre: { fr: 'Remettre le décor', en: 'Turn decoration back on', it: 'Rimetti le decorazioni', es: 'Volver a poner la decoración', zh: '重新开启装饰', ar: 'إعادة الزينة' } };
 let decorCoupe = null; // choix de cette visite, si le stockage du navigateur est refusé
 const sansDecor = () => { if (decorCoupe !== null) return decorCoupe; try { return localStorage.getItem(CLE_SANS_DECOR) === '1'; } catch { return false; } };
 const choisirDecor = (coupe) => { decorCoupe = coupe; try { if (coupe) localStorage.setItem(CLE_SANS_DECOR, '1'); else localStorage.removeItem(CLE_SANS_DECOR); } catch { /* stockage indisponible */ } };
@@ -78,6 +83,7 @@ function decorSaison(hero, saison, reduit, focus = false) {
     // Tout ce qui porte du texte ou une image (titres, phrases, recherche, boutons, affiches), avec une marge.
     rects = [...hero.querySelectorAll('h1,h2,h3,p,li,a,button,label,.recherche,.etiquette,.collage img,img:not(.hero-photo)')].map((el) => el.getBoundingClientRect())
       .filter((r) => r.width && r.height).map((r) => ({ l: r.left - b.left - 12, r: r.right - b.left + 12, t: r.top - b.top - 10, b: r.bottom - b.top + 10 }));
+    const z = zoneTexte(rects); if (z) rects.push(z);
   };
   const dessiner = (f, x, y, ang, alpha) => {
     ctx.save(); ctx.globalAlpha = alpha; ctx.translate(x, y); ctx.rotate(ang); ctx.fillStyle = ctx.strokeStyle = couleur;
@@ -95,7 +101,7 @@ function decorSaison(hero, saison, reduit, focus = false) {
     ctx.clearRect(0, 0, W, H);
     for (const f of flocons) {
       const e = etatFlocon(f, t); if (t < f.delai) continue;
-      let alpha = f.a * Math.min(1, distanceTexte(e.x, e.y, rects) / 18);
+      let alpha = f.a * Math.min(1, distanceTexte(e.x, e.y, rects) / MARGE_DECOR);
       if (motif !== 'flocon') alpha *= 1 - Math.max(0, (t - f.delai) / f.chute - 0.75) * 4;
       if (alpha > 0.02 && e.y > -10) dessiner(f, e.x, e.y, e.angle, Math.min(1, alpha));
     }
@@ -950,9 +956,13 @@ function cibleAppui(cible) {
       if (/^@?[A-Za-z0-9._]{1,30}$/.test(q.get('insta') || '')) mettre('insta', `@${q.get('insta').replace(/^@/, '')}`);
       mettre('ville', (q.get('ville') || '').replace(/[<>]/g, '').slice(0, 60));
       if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
+      // 09/12/2026 (panel tour 11 : venant de « Envoie-la », le champ de l'affiche était le 7e, sous le pli) : il passe en premier
+      // et reçoit le curseur.
+      const champAffiche = q.get('affiche') === '1' ? f.elements.affiche : null;
+      if (champAffiche) { const lab = champAffiche.closest('label'); if (lab) { lab.classList.add('affiche-dabord'); f.prepend(lab); } }
       if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) mettre('date', q.get('date'));
       if (/^https:\/\/[^\s<>"]+$/.test(q.get('billetterie') || '')) mettre('billetterie', q.get('billetterie'));
-      const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); };
+      const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); if (champAffiche && document.activeElement !== champAffiche) try { champAffiche.focus({ preventScroll: true }); } catch { /* ancien navigateur */ } };
       requestAnimationFrame(viser); addEventListener('load', () => setTimeout(viser, 60), { once: true });
     } }
   // Retour de Stripe après un paiement réussi : message de remerciement visible.
