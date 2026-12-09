@@ -10683,5 +10683,62 @@
    "nom": "",
    "m": 111
   }
+ },
+ "43.69538,7.26297": {
+  "le": "2026-12-09T08:14:42.262Z",
+  "parkings": [
+   {
+    "nom": "Palais de la Mediterranee",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 30
+   },
+   {
+    "nom": "Meyerbeer",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 191
+   },
+   {
+    "nom": "Ruhl Méridien",
+    "type": "underground",
+    "payant": true,
+    "m": 243
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Congrès / Promenade",
+    "type": "bus",
+    "m": 75,
+    "lignes": "12;23;32;Exp3;N100"
+   },
+   {
+    "nom": "Grimaldi",
+    "type": "bus",
+    "m": 258,
+    "lignes": "99"
+   },
+   {
+    "nom": "Alsace Lorraine",
+    "type": "tram",
+    "m": 546,
+    "lignes": ""
+   },
+   {
+    "nom": "Jean Médecin",
+    "type": "tram",
+    "m": 604,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "MobilBoard",
+   "m": 199
+  },
+  "taxi": {
+   "nom": "",
+   "m": 281
+  }
  }
 }
