@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.11",
+   "date": "2026-12-09",
+   "titre": "Pages plus nettes",
+   "public": [
+    "Les soirées avec affiche passent en premier, les cartes sans image sont plus compactes et la page Ce soir est beaucoup plus courte.",
+    "Chaque fiche dit d'où viennent ses infos, et la recherche trouve aussi les restaurants et les adresses de nuit."
+   ],
+   "notes": "Panel tour 20 : lot site (tri des Prochaines soirées dans app.js : jour, affiche, heure ; /after/ affiche au-dessus du titre ; jours jamais fusionnés ; billets texte compacts 136 px sur ordinateur ; cadre au format de l'image 4:5 à 16:9 ; accès fauteuil après l'affiche ; /ce-soir/ 8 lieux puis Voir les N ; texte 200 % ; recherche hard techno 31, restaurant antibes, sushi ; kit presse en JPG) ; lot données (organisateurs écrits : Reggae Lovers 06, Twiga Monte Carlo, Maison Alexia x Hobi, Club Sonore, Les Tocards ; Infos relevées sur… sur toutes les fiches ; Site du lieu depuis la bio vérifiée ; Jimmy'z et Nikki Beach site officiel ; Bandol office de tourisme, prix gratuit retiré ; 14 k abonnés sur /presse/). Robot : page officielle (lien_verifie) plus écrasée par la billetterie ; noms exclus retirés du cache des artistes."
+  },
+  {
    "numero": "2.07.10",
    "date": "2026-12-09",
    "titre": "Après et fiches plus claires",
