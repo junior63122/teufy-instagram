@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { pourTests as P, pageAncienneFiche, nomAncienneFiche, genresLangue, reouverture, cibleRedirection } from '../src/site.mjs';
+import { pourTests as P, pageAncienneFiche, nomAncienneFiche, genresLangue, reouverture, cibleRedirection, ORGA_INCONNU } from '../src/site.mjs';
 import { TXT, LANGUES } from '../src/site-langues.mjs';
 
 const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
@@ -47,7 +47,7 @@ test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le cont
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
     assert.ok(TXT[l].orgaQ && TXT[l].orgaLien, l);
-    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/?soiree=`) && m.includes(`#contact">${TXT[l].orgaLien}</a>`), l); // panel tour 8 : formulaire prérempli
+    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/?soiree=`) && (m.includes(`#contact">${TXT[l].orgaLien}</a>`) || (m.includes('<p class="y-note orga-lien orga-inconnu">') && m.includes(ORGA_INCONNU[l][0]))), l); // panel tour 8 : formulaire prérempli ; tour 18 : « Organisateur non précisé · C'est toi ? »
   }
 });
 

@@ -77,7 +77,7 @@ test('panel11 4a : à même jour, affiches d\'abord dans les listes à thème et
   const style = P.pageStyle({ lang: 'fr', t: TXT.fr, tr, base: '', compte: '@teufy_official', T: {}, chemin: 'soirees-techno/', cleStyle: 'techno', soirees: l, maj: '' });
   assert.deepEqual(ids(style.slice(style.indexOf('id="agenda"'))).slice(0, 2), ['milieu-affiche', 'tard-affiche']);
   const sel = (slug) => P.pageSelection({ lang: 'fr', t: TXT.fr, tr, base: '', compte: '@teufy_official', T: {}, chemin: `${slug}/`, maj: '', sel: P.SELECTIONS.find((x) => x.slug === slug), soirees: l });
-  assert.deepEqual(ids(sel('ce-week-end')).slice(0, 2), ['tot-sans', 'milieu-sans']);
+  assert.deepEqual(ids(sel('ce-week-end')).slice(0, 3), ['milieu-affiche', 'tot-sans', 'milieu-sans']); // panel tour 18 : 1re carte avec visuel, puis les heures
   assert.deepEqual(ids(sel('soirees-gratuites')).slice(0, 2), ['milieu-affiche', 'tard-affiche']);
   assert.equal(P.SELECTIONS.find((x) => x.slug === 'ce-week-end').parHeure, true);
   // Agenda général (accueil, villes) : ordre des heures.

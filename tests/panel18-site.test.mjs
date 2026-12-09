@@ -153,7 +153,17 @@ test('panel18 9 : fiche sans organisateur : « Organisateur non précisé · C\'
   const avec = lienOrganisateur({ t, base: '../../', lang: 'fr', s: S({ organisateur: 'Reggae Lovers 06' }) });
   assert.doesNotMatch(avec, /non précisé/); assert.match(avec, /Tu organises cette soirée \?/);
   assert.equal(sansOrganisateur(S({ instagram: 'reggaelovers06' })), false);
+  assert.equal(sansOrganisateur(S({ billetterieOrga: { url: 'https://exemple.fr/billets' } })), false, 'règle organisateurNonPrecise du lot données');
   // Sur la fiche.
   const f = P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { email: 'contact@exemple.fr' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });
   assert.match(f, /Organisateur non précisé<\/b> · <a href="[^"]*partenaires\/\?soiree=Roots/);
+});
+
+test('panel18 3 bis : /noel/ « Ailleurs en France » : cartes compactes (plus de grand billet pleine largeur au titre répété)', () => {
+  const sel = P.SELECTIONS.find((x) => x.slug === 'noel') || P.SELECTIONS[0];
+  const loin = S({ id: 'xmas-electro-2026-12-11', nom: 'Xmas Electro', ville: 'Béziers', zone: 'occitanie', jour: '2026-12-11', debut: '2026-12-11T20:00:00.000Z' });
+  const h = P.pageSelection({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: {}, chemin: `${sel.slug}/`, maj: '', sel, soirees: [], ailleurs: [loin] });
+  const bloc = h.slice(h.indexOf('<section class="bloc-large selection-ailleurs">'));
+  assert.match(bloc, /<div class="grille compacte">/);
+  assert.ok(bloc.indexOf('xmas-electro-2026-12-11') > 0);
 });

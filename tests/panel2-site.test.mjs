@@ -94,7 +94,7 @@ test('recherche : « student party » / « soirée étudiante » trouvent les so
   assert.match(c, /data-q="[^"]*teufyetudiant/);
   assert.doesNotMatch(P.carte({ ...S }, { t, base: '', lang: 'fr' }), /teufyetudiant/);
   assert.match(app, /theme: \{ student: 'teufyetudiant'/);
-  assert.match(app, /else if \(f === 'theme'\)/);
+  assert.match(app, /else if \(f === 'theme' \|\| f === 'nouvelan'\)/); // panel tour 18 : thème Nouvel An
   assert.equal(F.versLatin('尼斯'), 'nice');
   assert.equal(F.versLatin('餐厅'), 'restaurant');
   assert.equal(F.versLatin('مطعم'), 'restaurant');

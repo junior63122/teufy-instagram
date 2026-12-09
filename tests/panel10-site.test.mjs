@@ -27,7 +27,8 @@ test('panel10 1 : /nouvel-an/ (page d\'un seul jour) : réservables avec vraie a
   assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['tot-sans', 'billets-sans-affiche', 'affiche-sans-billets', 'tot-reservable', 'tard-reservable']);
   const page = (slug) => P.pageSelection({ lang: 'fr', t: TXT.fr, tr, base: '', compte: '@teufy_official', T: {}, chemin: `${slug}/`, maj: '', sel: P.SELECTIONS.find((x) => x.slug === slug), soirees: l });
   assert.deepEqual(ids(page('nouvel-an')).slice(0, 2), ['tot-reservable', 'tard-reservable']);
-  assert.deepEqual(ids(page('ce-week-end')).slice(0, 2), ['tot-sans', 'billets-sans-affiche']); // pas une page d'un seul jour
+  // Pas une page d'un seul jour : ordre des heures, sauf la 1re carte, qui a un visuel quand la journée en a un (panel tour 18).
+  assert.deepEqual(ids(page('ce-week-end')).slice(0, 3), ['affiche-sans-billets', 'tot-sans', 'billets-sans-affiche']);
   for (const slug of ['nouvel-an', 'noel', 'saint-valentin', 'halloween', 'fete-de-la-musique']) assert.equal(P.SELECTIONS.find((x) => x.slug === slug).unJour, true, slug);
   for (const slug of ['ce-week-end', 'soirees-gratuites', 'soirees-etudiantes']) assert.ok(!P.SELECTIONS.find((x) => x.slug === slug).unJour, slug);
 });

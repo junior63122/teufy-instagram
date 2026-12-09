@@ -26,7 +26,7 @@ import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
-import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur } from './organisateur-texte.mjs';
+import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
 export const orgaEcrit = (e, affiche = '') => { const n = organisateurDeLaSoiree(e, affiche ? texteDeLAffiche(path.join(ROOT, affiche)) : ''); const c = compteOrganisateur(e); return n && (!c || compteDuNom(c, n)) ? n : ''; };
@@ -2567,7 +2567,7 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   for (const s of soirees) (parJour[s.jour] ||= []).push(s);
   for (const l of Object.values(parJour)) l.splice(0, l.length, ...espacerMemesAffiches(ordreDuJour(l, { reservablesDabord, afficheDabord })));
   const titreJours = (j, j2) => { const a = dateLongue(`${j}T12:00:00Z`, t); if (!j2) return a; const b = dateLongue(`${j2}T12:00:00Z`, t); return `${a}${ET_JOURS[lang] || ET_JOURS.fr}${/^(fr|it|es)$/.test(lang) ? b.charAt(0).toLowerCase() + b.slice(1) : b}`; };
-  const jours = joursDOuverture(Object.entries(parJour), { ouvrirSurAffiche }).map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${visuelEnTete(espacerMemesAffiches(l)).map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
+  const jours = joursDOuverture(Object.entries(parJour), { ouvrirSurAffiche }).map(([jour, l, j2]) => `<section class="jour${j2 ? ' jours-ouverture' : ''}" data-jour="${jour}"${j2 ? ` data-jours="${jour} ${j2}"` : ''}><h2>${esc(titreJours(jour, j2))}</h2><div class="grille">${(j2 ? espacerMemesAffiches(l) : visuelEnTete(espacerMemesAffiches(l))).map((s) => carte(s, { t, base, lang })).join('\n')}</div></section>`).join('\n');
   // Chaque filtre est un menu déroulant (une seule barre sur ordinateur) ; dans la feuille mobile, ils sont tous ouverts.
   const TITRES = { quand: t.quandL, moment: t.momentL, ville: t.ou, style: t.stylesL, prix: t.prixL, acces: t.accesL, tri: t.trierL };
   const groupe = (f, valeurs, libelles) => `<details class="filtre" data-bloc="${f}"><summary><span>${esc(TITRES[f])}</span><b class="choix">${esc(libelles[0])}</b></summary><div class="groupe" data-filtre="${f}">${valeurs.map((v, i) => `<button type="button"${i ? '' : ' class="actif"'} data-v="${v}">${esc(libelles[i])}</button>`).join('')}</div></details>`;
@@ -3054,7 +3054,7 @@ export const lienContactSoiree = (s, { base = '', lang = 'fr', affiche = false }
 // Panel tour 18 (organisateurs : 19 fiches sur 73 sans organisateur crédité, rien ne le disait) : sans organisateur connu (ni nom, ni
 // compte Instagram), la fiche le dit en clair et propose à l'organisateur de se signaler (même formulaire prérempli).
 export const ORGA_INCONNU = { fr: ['Organisateur non précisé', "C'est toi ? Corrige la fiche"], en: ['Organiser not specified', 'Is it you? Correct the listing'], it: ['Organizzatore non indicato', 'Sei tu? Correggi la scheda'], es: ['Organizador no indicado', '¿Eres tú? Corrige la ficha'], zh: ['主办方未注明', '是你吗？修改这场派对的信息'], ar: ['المنظم غير محدد', 'هل أنت المنظم؟ صحّح المعلومات'] };
-export const sansOrganisateur = (s) => !!s && !String(s.organisateur || '').trim() && !String(s.instagram || '').trim();
+export const sansOrganisateur = (s) => !!s && organisateurNonPrecise(s); // règle du lot données (organisateur, compte ou billetterie de l'organisateur)
 export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null }) => { const [nc, lien] = ORGA_INCONNU[lang] || ORGA_INCONNU.fr;
   return sansOrganisateur(s) ? `<p class="y-note orga-lien orga-inconnu"><b>${esc(nc)}</b> · <a href="${lienContactSoiree(s, { base, lang })}">${esc(lien)}</a></p>`
     : `<p class="y-note orga-lien">${esc(t.orgaQ)} <a href="${lienContactSoiree(s, { base, lang })}">${esc(t.orgaLien)}</a></p>`; };
@@ -3657,7 +3657,7 @@ const SELECTIONS = [
 // 09/12/2026 (panel tour 9 : « /nouvel-an/ annonce 16 soirées alors que 17 fiches du 31/12 existent ») : les soirées du thème
 // hors Côte d'Azur (IPN à Aix…) ne sont plus invisibles : bloc « Ailleurs en France » sous l'agenda, compté à part.
 function pageSelection({ lang, t, tr, base, compte, T, chemin, maj, sel, soirees, ailleurs = [] }) {
-  const blocAilleurs = ailleurs.length ? `<section class="bloc-large selection-ailleurs"><h2>${esc(t.franceNav || 'Ailleurs en France')} · ${esc(t.villeN(ailleurs.length).replace(/\.$/, ''))}</h2><div class="grille">${ailleurs.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : '';
+  const blocAilleurs = ailleurs.length ? `<section class="bloc-large selection-ailleurs"><h2>${esc(t.franceNav || 'Ailleurs en France')} · ${esc(t.villeN(ailleurs.length).replace(/\.$/, ''))}</h2><div class="grille compacte">${ailleurs.map((x) => carte(x, { t, base, lang, compacte: true })).join('')}</div></section>` : ''; // panel tour 18 (autres : grand billet pleine largeur, titre répété dessous) : cartes compactes
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: soirees.filter((x) => x.affiche).map((x) => x.affiche), k: 9, alt: tr(sel.etiquette), etiquette: tr(sel.etiquette), h1: tr(sel.h1), p: introAgenda(esc(tr(sel.intro)), esc(t.villeN(soirees.length))) })}
 ${soirees.length ? agenda(soirees, { t, base, lang, reservablesDabord: !!sel.unJour, afficheDabord: !sel.parHeure, ouvrirSurAffiche: !sel.unJour, stylesRapides: false /* panel tour 6 : sur téléphone, la rangée de styles repoussait la 1re soirée sous l'écran (/nouvel-an/) ; les styles restent dans « Plus de filtres » */ }) : `<section class="bloc-large"><p class="vide">${esc(tr("Aucune soirée annoncée pour l'instant : cette page se remplit automatiquement dès qu'une soirée est publiée."))} <a href="${base}${pre(lang)}">${esc(t.toutes)}</a></p></section>`}${blocAilleurs}`;
   return gabarit({ lang, t, titre: tr(sel.titre), description: `${tr(sel.intro)} ${t.villeN(soirees.length)}`.slice(0, 300), chemin, base, corps, compte, maj, rubriqueNav: '', agendaIci: soirees.length > 0,
