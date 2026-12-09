@@ -133,7 +133,7 @@ test('panel30 3b : badge « Partenaire » sur la carte « Organisé par » d\'un
   for (const lang of ['fr', 'en', 'ar']) {
     const tr = (x) => P.trad(lang, x);
     const html = P.carteOrga({ organisateur: 'Je Dis Techno', instagram: 'je_dis_techno_nice', lieu: "L'Antre" }, { t: TXT[lang], tr, lang });
-    assert.match(html, /class="fiche-prix"/, lang);
+    assert.match(html, /class="fiche-prix[ "]/, lang); // panel tour 32 : + badge-partenaire
     if (lang === 'fr') assert.match(html, /Organisateur partenaire de Teufy/);
     const sans = P.carteOrga({ organisateur: 'Inconnu', instagram: 'compte_inconnu_x', lieu: 'Ailleurs' }, { t: TXT[lang], tr, lang });
     assert.doesNotMatch(sans, /fiche-prix/, lang);

@@ -178,7 +178,20 @@ async function controlerStabilite(b) {
   } catch (e) { echecs.push(`ordi : contrôle des pages de lieu / ce soir interrompu (${e.message.split('\n')[0]})`); }
   await o.close();
 }
-(async () => {
+// Panel tour 32 (autres : « app.min.js 313 Ko, HTML d'accueil 294 Ko brut, rien ne l'empêche de grossir ») : budget de poids. Valeurs
+// relevées le 09/12/2026 (accueil 289 987 o, app.min.js 313 467 o, style.css 281 563 o) + 2 % : le test échoue au-delà. Pour
+// relever un budget, il faut d'abord alléger ailleurs (ou une décision écrite) ; jamais le relever pour faire passer le test.
+const BUDGET_POIDS = { 'index.html': 295786, 'site/app.min.js': 319736, 'site/style.css': 287194 };
+function controlerPoids() {
+  for (const [f, max] of Object.entries(BUDGET_POIDS)) {
+    let n = 0; try { n = fs.statSync(path.join(ROOT, f)).size; } catch { echecs.push(`poids : ${f} introuvable`); continue; }
+    ok(n <= max, `poids : ${f} pèse ${n} octets, au-delà du budget de ${max} octets (valeur du 09/12/2026 + 2 %)`);
+  }
+}
+if (require.main === module && process.argv[2] === '--poids') { controlerPoids(); console.log(echecs.length ? `✗ ${echecs.join('\n')}` : '✓ Poids dans le budget.'); process.exit(echecs.length ? 1 : 0); }
+module.exports = { BUDGET_POIDS };
+if (require.main === module && process.argv[2] !== '--poids') (async () => {
+  controlerPoids();
   const exe = null;
   const b = await chromium.launch(exe ? { executablePath: exe } : {});
   await controlerStabilite(b);
