@@ -2062,7 +2062,7 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
   .tete-soir .point{width:7px;height:7px;border-radius:50%;background:var(--corail);box-shadow:0 0 0 3px #ff6b4a33}
   .tete-soir[aria-current]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
   html:has(.tete-btn) .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
-  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}}}
+  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}}
 
 /* === Panel critique du 08/12/2026 (lot neige-js) ============================================================================
    1. Décor de saison : seulement dans la grande image du haut des pages d'agenda, dessiné par app.js (decorSaison) derrière
@@ -2916,7 +2916,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
   .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)>:is(.date,.ville-tag,.moment-jour,.fond-flou){display:none!important}
   .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos{grid-column:2;grid-row:1;min-width:0;padding:14px 16px 16px}
   .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
-  /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */}}
+  /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */}
 
 /* Contrôle terrain 09/12 : /ce-soir/ avec une ville sans aucune boîte ni bar recensé : la section vide des lieux est cachée. */
 #lieux-ouverts.sans-lieu-ville{display:none}
@@ -2964,4 +2964,4 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 .cuisine-type{margin:2px 0 0;font-size:0.875rem;font-weight:700;color:var(--corail);line-height:1.3}
 /* Panel tour 28 (curieux : encore environ 150 px de noir entre deux rangées de festivals sur téléphone) : la section qui suit une
    rangée défilante de festivals remonte, et la rangée garde juste la place de son ombre. */
-@media(max-width:759px){.cartes-texte:has(>.carte-texte.festival){padding-bottom:8px}.bloc-large:has(>.cartes-texte:last-child>.carte-texte.festival)+.bloc-large{margin-top:40px}}}
+@media(max-width:759px){.cartes-texte:has(>.carte-texte.festival){padding-bottom:8px}.bloc-large:has(>.cartes-texte:last-child>.carte-texte.festival)+.bloc-large{margin-top:40px}}
