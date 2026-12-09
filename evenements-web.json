@@ -7,31 +7,39 @@
   "evenements": [
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "BOBHARD 2",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Bobhard 2",
       "start": "2026-12-11T20:00:00.000Z",
-      "venue": "Le Factory",
+      "venue": "Factory – La Farlède",
       "city": "La Farlède",
       "address": "",
       "url": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944738202_18121544312004295_1450352873355419922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ouwBbkb8_L8Q7kNvwGDcuyz&_nc_oc=Adr895GMg3RmxeHnEk1prKmjUtc9_vH0LHdlfzE8YIXaT-r2mQ7OqQL0xSVA3G3bLS4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=n-ssJBzI8-Q4Vh7X6Wd-uw&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944738202_18121544312004295_1450352873355419922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ouwBbkb8_L8Q7kNvwGkAEjB&_nc_oc=AdoNhHCCch8xfiAtHwRSCXKvqMhe8VfrWjKFUqhwuS-24lCVzl9kC0UgeAttAsyyXWY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=O-eE2UED5nTOCMr17bJbPw&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
       "price": 0,
       "tags": [
+        "Techno",
+        "Hard‑style",
         "techno",
         "house"
       ],
       "description": "Le Factory à La Farlède s’enflamme le vendredi 11 décembre dès 21 h avec BOBHARD 2. Au programme : PSYKAZE, FRACTURE, ZERKO et KRXCH, des DJs locaux qui font vibrer la scène techno/house. L’entrée est gratuite, alors viens danser jusqu’à 1 h 30, prépare ton crew et profite d’une ambiance underground au cœur du Var. Dress‑code libre, ambiance festive garantie.",
-      "public_cible": 1,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "Première édition BOBHARD, line‑up local, entrée gratuite, vendredi soir, forte interaction Instagram.",
-      "accroche": "BOBHARD 2 débarque au Factory avec PSYKAZE, FRACTURE, ZERKO et KRXCH pour une nuit gratuite de techno et house.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée techno gratuite avec PSYKAZE, FRACTURE, ZERKO et KRXCH.",
       "instagram": [
         "la_techno_toulonnaise"
       ],
+      "buzz": 0.5,
+      "buzz_raison": "Première édition BOBHARD, line‑up local, entrée gratuite, vendredi soir, forte interaction Instagram.",
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-      "lien_verifie": "https://www.instagram.com/p/Dgsak0Lxu9D/"
+      "lien_verifie": "https://www.instagram.com/p/Dgsak0Lxu9D/",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
     },
     {
       "source": "web",
