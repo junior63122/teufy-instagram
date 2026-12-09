@@ -2346,3 +2346,15 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 /* 09/12/2026 (panel tour 8 : « Nice 3 open » collé sous la phrase des sources) : 24 px avant le premier titre de ville. */
 .tard-page .avert{margin-bottom:24px}
 .pistes-res{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px} /* 09/12/2026 (panel tour 8) : pistes quand la recherche ne trouve rien */
+
+/* 09/12/2026 (panel tour 9) : image en paysage dans une carte (cadre 4:5) : elle remplit le cadre (recadrage centré, jamais
+   déformée), plus de bandes noires dessous. La grande carte (solo-large) et la fiche gardent l'image entière. */
+.carte:not(.solo-large)>.affiche.paysage.paysage img.principale{object-fit:cover!important;object-position:50% 50%;max-width:none!important;width:100%!important;height:100%!important;margin:0!important}
+.fiche-cle-actions .lien-orga{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;color:inherit;font-weight:600;font-size:0.9375rem;text-decoration:underline;text-underline-offset:3px;opacity:.85}
+.bandeau-zone{position:relative}
+.arret-decor{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);z-index:3;display:flex;align-items:center;min-height:28px;padding:2px 10px;border-radius:999px;border:1px solid #ffffff66;background:#0b0b0f99;color:#fff;font:inherit;font-size:0.75rem;font-weight:700;cursor:pointer}
+.arret-decor.dans-hero{top:auto;bottom:8px;transform:none}
+.arret-decor:hover,.arret-decor:focus-visible{border-color:#fff;background:#0b0b0fcc}
+.bandeau-zone:has(>.arret-decor)>.bandeau-saison{padding-inline:12px 100px}
+.pcs-suite{margin:6px 0 12px;font-size:1.25rem}
+.pcs-suite-liste{margin-bottom:16px}

@@ -35,12 +35,26 @@ function creerFlocons(n, W, H, alea = Math.random) {
     return { x: alea() * W, y0: -20 + alea() * H * 0.55 - H * 0.15, bas, sol: H - bas, delai, chute, phase: alea() * 6.28, tours: 2 + alea() * 3, ampl: 6 + alea() * 16, r: 1.6 + alea() * alea() * 5.4, rot: (alea() - 0.5) * 4, a: 0.55 + alea() * 0.45 };
   });
 }
+// 09/12/2026 (panel tour 9 : « neige sans bouton pause ») : un bouton discret « Masquer la neige » retire le décor tout de suite
+// et pour les visites suivantes (préférence gardée dans ce navigateur, si le stockage est permis). « Réduire les animations » :
+// la neige est déjà posée, sans mouvement.
+const CLE_SANS_DECOR = 'teufy-sans-decor';
+const TEXTES_DECOR = { flocon: { fr: 'Sans neige', en: 'No snow', it: 'Senza neve', es: 'Sin nieve', zh: '关闭雪花', ar: 'بدون ثلج' },
+  autre: { fr: 'Sans décor', en: 'No decoration', it: 'Senza decorazioni', es: 'Sin decoración', zh: '关闭装饰', ar: 'بدون زينة' } };
+const sansDecor = () => { try { return localStorage.getItem(CLE_SANS_DECOR) === '1'; } catch { return false; } };
 function decorSaison(hero, saison, reduit) {
   const [motif, couleur, nOrdi, nTel] = MOTIFS_SAISON[saison];
+  if (sansDecor()) return;
   const toile = document.createElement('canvas'); toile.className = 'decor-hero'; toile.setAttribute('aria-hidden', 'true');
   (hero.querySelector('.hero-deco') || hero.firstElementChild)?.after(toile);
   if (!toile.isConnected) hero.prepend(toile);
   const ctx = toile.getContext && toile.getContext('2d'); if (!ctx) return;
+  const L = langueCourte(), arret = document.createElement('button'); arret.type = 'button'; arret.className = 'arret-decor';
+  arret.textContent = (TEXTES_DECOR[motif === 'flocon' ? 'flocon' : 'autre'])[L] || TEXTES_DECOR.autre.fr;
+  let arrete = false;
+  arret.addEventListener('click', () => { arrete = true; toile.remove(); arret.remove(); try { localStorage.setItem(CLE_SANS_DECOR, '1'); } catch { /* stockage indisponible */ } });
+  // Dans le bandeau de saison (hauteur fixe : rien ne bouge), sinon dans un coin de la grande image.
+  const zone = document.querySelector('.bandeau-zone'); if (zone) zone.append(arret); else { arret.classList.add('dans-hero'); hero.append(arret); }
   let W = 0, H = 0, rects = [], flocons = [], debut = 0, images = 0;
   const dpr = Math.min(2, window.devicePixelRatio || 1);
   const mesurer = () => {
@@ -81,6 +95,7 @@ function decorSaison(hero, saison, reduit) {
     if (!debut) debut = ts;
     const t = (ts - debut) / 1000;
     if (++images % 12 === 0) { const w = W, h = H; mesurer(); if (w !== W || h !== H) flocons.forEach((f) => { f.sol = H - f.bas; }); }
+    if (arrete) return;
     image(t);
     if (t < DUREE_DECOR + 0.2) requestAnimationFrame(pas);
   };
@@ -117,6 +132,7 @@ const TEXTES_PAS_CE_SOIR = {
   zh: { titre: '今晚暂无已公布的派对。', ouverts: (n) => `今晚有 ${n} 家夜店和酒吧营业或即将开门。`, lien: '查看今晚营业的夜店和酒吧', prochaine: '下一场派对：', ouvertsTitre: '今晚营业', tous: '今晚营业的全部场所' },
   ar: { titre: 'لا توجد حفلة معلنة الليلة.', ouverts: (n) => `${n} من النوادي والحانات مفتوحة أو تفتح الليلة.`, lien: 'شاهد النوادي والحانات المفتوحة الليلة', prochaine: 'الحفلة القادمة:', ouvertsTitre: 'مفتوحة الليلة', tous: 'كل الأماكن المفتوحة الليلة' },
 };
+const PROCHAINES_SOIREES = { fr: 'Pas de soirée ce soir : les prochaines', en: 'No party tonight: the next ones', it: 'Nessuna serata stasera: le prossime', es: 'Ninguna fiesta esta noche: las próximas', zh: '今晚没有派对：接下来的派对', ar: 'لا حفلة الليلة: الحفلات القادمة' };
 // Panel tour 3 (08/12/2026) : un soir sans soirée, le titre de l'accueil promettait encore « ce soir » (« Where to party
 // tonight »). Il dit « cette semaine » s'il y a une soirée dans les 7 jours, sinon une question sans moment.
 const H1_SANS_SOIR = {
@@ -179,7 +195,8 @@ const RACCOURCIS_BASE = [
   ['after|finir la nuit|au matin|6 ?h|lever du soleil', ['Les afters : finir la nuit', 'After-parties', 'Gli after', 'Los afters', '续摊派对', 'حفلات ما بعد السهرة'], 'after/'],
   ['ce soir|tonight|maintenant|now|stasera|esta noche', ['Les soirées de ce soir', 'Tonight', 'Stasera', 'Esta noche', '今晚', 'الليلة'], 'ce-soir/'],
   ['week|samedi|vendredi|dimanche|saturday|friday|sabato|venerdi|sabado|viernes', ['Les soirées du week-end', 'This weekend', 'Questo fine settimana', 'Este fin de semana', '本周末', 'نهاية هذا الأسبوع'], 'ce-week-end/'],
-  ['nouvel an|reveillon|new year|nye|31 dec|capodanno|nochevieja', ['Le Nouvel An sur la Côte', 'New Year\'s Eve', 'Capodanno', 'Nochevieja', '跨年夜', 'ليلة رأس السنة'], 'nouvel-an/'],
+  // Panel tour 9 (09/12/2026) : « new years eve » + Entrée restait sur l'accueil (seul « new year » menait à la page).
+  ['nouvel an|reveillon(?: du nouvel an| de la saint sylvestre)?|saint sylvestre|new years?(?: s)?(?: eve)?(?: party| parties)?|nye(?: party)?|31 dec(?:embre|ember)?|capodanno|nochevieja|fin de ano', ['Le Nouvel An sur la Côte', 'New Year\'s Eve', 'Capodanno', 'Nochevieja', '跨年夜', 'ليلة رأس السنة'], 'nouvel-an/'],
   ['gratuit|free|gratis', ['Soirées gratuites', 'Free parties', 'Serate gratuite', 'Fiestas gratis', '免费派对', 'حفلات مجانية'], 'soirees-gratuites/'],
   ['etudiant|student|bde|studenti|estudiant', ['Soirées étudiantes', 'Student parties', 'Serate universitarie', 'Fiestas universitarias', '学生派对', 'حفلات الطلاب'], 'soirees-etudiantes/'],
   ['activite|activit|que faire|things to do', ['Activités', 'Activities', 'Attività', 'Actividades', '活动', 'أنشطة'], 'activites/'],
@@ -608,6 +625,15 @@ function cibleAppui(cible) {
       const p = document.createElement('div'); p.className = 'pas-ce-soir'; p.setAttribute('role', 'status');
       p.innerHTML = htmlPasCeSoir(langueCourte(), { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]) }, echap);
       if (vide) vide.replaceWith(p); else listeSoir.after(p);
+      // Panel tour 9 (09/12/2026) : un soir sans soirée, la page commençait par « No party listed tonight ». Les prochaines
+      // soirées annoncées (demain, ce week-end) viennent tout de suite en tête de la rubrique, le message honnête ensuite.
+      const suite = [...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < debut(c) + DUREE).sort((a, b) => debut(a) - debut(b)).slice(0, 4);
+      if (suite.length) {
+        const h = Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr });
+        const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste' });
+        for (const c of suite) { const k = c.cloneNode(true); k.hidden = false; g.append(k); }
+        listeSoir.before(h, g); p.classList.add('apres-suite');
+      }
     }
     else suggerer(listeSoir, restantes.length); // peu de soirées ce soir : panneau « week-end » à côté
   }
