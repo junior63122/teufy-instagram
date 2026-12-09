@@ -1868,7 +1868,8 @@ export function indexSoirees(soirees = []) {
     return { n: titreFiche(s, 'fr').titre || s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q,
       ...(s.filtreVille ? { f: s.filtreVille } : {}), ...(Array.isArray(s.styles) && s.styles.length ? { s: s.styles } : {}), ...(Number.isFinite(d) ? { d } : {}), ...(s.debut && enJournee(s) ? { m: 'jour' } : {}),
       w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(genresCarte(s.genres)).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}),
-      ...(accesDe(s).length ? { acc: accesDe(s) } : {}) /* panel tour 25 : « dernier bus nice » : même filtre d'accès que les cartes (data-acces) */ };
+      ...(accesDe(s).length ? { acc: accesDe(s) } : {}) /* panel tour 25 : « dernier bus nice » : même filtre d'accès que les cartes (data-acces) */,
+      ...billetIndex(s) /* panel tour 30 : b = 1 billetterie, 'g' réservation gratuite, 'i' Instagram seulement (même règle que le bouton de la fiche) */ };
   });
 }
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
@@ -2653,6 +2654,9 @@ export const ENTREE_LIBRE = { fr: 'Entrée libre', en: 'Free entry', it: 'Ingres
 export const SITE_INFO_SEULE = /(?:^|\.)(?:provence-alpes-cotedazur\.com|openagenda\.com|allevents\.in|infoconcert\.com|songkick\.com|bandsintown\.com)$/i;
 export const estPlateforme = (u) => { const p = nomPlateforme(u); return !!p && Object.values(PLATEFORMES).includes(p) && !SITE_INFO_SEULE.test(nomDomaine(u)); };
 export const lienBilletDe = (s) => (lienBillet(s.url) ? s.url : (s.offres || []).map((o) => o.url).find(lienBillet)) || '';
+// Panel tour 30 (jeunes : « billets la spicy » → « le lien de la billetterie officielle est sur la fiche » alors que la fiche n'a
+// qu'Instagram) : l'index de la loupe dit ce que montre le bouton de la fiche (boutonBillets), rien de plus.
+export const billetIndex = (s) => { const b = lienBilletDe(s); if (b && s.prix !== 0) return { b: 1 }; if (b) return estPlateforme(b) ? { b: 'g' } : {}; return estLienInstagram(lienInfosDe(s)) ? { b: 'i' } : {}; };
 const boutonBillets = (s, t, { L = null } = {}) => { const b = lienBilletDe(s); const lang = langDe(t); const infos = t.infos || 'Infos';
   if (b && s.prix === 0 && estPlateforme(b)) { const lib = RESERVER_GRATUIT[lang] || RESERVER_GRATUIT.fr; return `<a class="bouton" href="${esc(b)}" target="_blank" rel="noopener"${nomAcc(lib, s)}>${esc(lib)}</a>`; }
   // Panel tour 11 : soirée gratuite avec un lien qui n'est pas une billetterie (mairie, office de tourisme) : « Infos » en contour.

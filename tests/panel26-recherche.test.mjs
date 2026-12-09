@@ -55,8 +55,8 @@ test('panel26 2 : « Pas de « X » annoncé » seulement si rien ne répond à 
   for (const q of ['dove mangiare dopo la discoteca a nizza', 'donde comer despues de la discoteca en niza', 'manger apres la boite nice', 'eat after the club nice', 'mangiare prima della serata'])
     assert.equal(A.texteSansMot(A.comprendreRecherche(q, CTX), 'mots', 'it'), '', q);
   // Câblage : couche (lieux affichés) et page (lieux de la phrase, recalculés quand l'index arrive).
-  assert.match(app, /sansMot = soirees\.length(?: && !nommes\.length)? \? texteSansMot\(soirees\.c, soirees\.raison, L, lieux\) : ''/);
-  assert.match(app, /texteSansMot\(compris\.c, compris\.raison, langueCourte\(\), enTete \? trouves : \[\]\)/);
+  assert.match(app, /sansMot = soirees\.length(?: && !nommes\.length)? \? texteSansMot\(soirees\.c, soirees\.raison, L, lieux(?:, brut)?\) : ''/);
+  assert.match(app, /texteSansMot\(compris\.c, compris\.raison, langueCourte\(\), enTete \? trouves : \[\](?:, etat\.qBrut)?\)/);
 });
 
 test('panel26 3 : ouverts maintenant d\'abord ; le type précis d\'abord ; une soirée DJ n\'est ni un concert ni « les prochaines » d\'un autre style', () => {
