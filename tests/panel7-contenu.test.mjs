@@ -77,7 +77,7 @@ test('panel7 : « Pour rentrer » renvoie au site officiel vérifié du réseau 
   assert.equal(reseauOfficiel(S({ ville: 'Monaco' })).url, 'https://www.cam.mc/');
   assert.equal(reseauOfficiel(S({ ville: 'Juan-les-Pins' })).url, 'https://www.envibus.fr/');
   assert.equal(reseauOfficiel(S({ ville: 'Menton' })).url, 'https://www.zestbus.fr/');
-  assert.equal(reseauOfficiel(S({ ville: 'Nice' })), RESEAU_REGIONAL); // Lignes d'Azur non vérifiable ce jour : lien régional
+  assert.equal(reseauOfficiel(S({ ville: 'Nice' })).url, 'https://www.lignesdazur.com/'); // confirmé le 09/12/2026 (nice.fr)
   assert.equal(reseauOfficiel(S({ ville: 'Montpellier', zone: 'occitanie' })), null);
   for (const r of [...RESEAUX_OFFICIELS, RESEAU_REGIONAL]) { assert.match(r.url, /^https:\/\//); assert.match(r.verifie, /^\d{4}-\d{2}-\d{2}$/); }
   for (const l of LANGUES) {
@@ -138,6 +138,6 @@ test('panel7 : âge minimum de la soirée (lot données) affiché avant celui du
 // Panel tour 8 : le lien régional ne se fait plus passer pour le réseau de la ville ; Toulon a le Réseau Mistral.
 test('pour rentrer : réseau régional nommé comme tel, Mistral à Toulon', async () => {
   const { lienRentrer } = await import('../src/site.mjs');
-  assert.match(lienRentrer({ ville: 'Nice' }, { locale: 'fr' }), /Cars régionaux : ZOU/);
+  assert.match(lienRentrer({ ville: 'Grasse' }, { locale: 'fr' }), /Cars régionaux : ZOU/); // Nice : Lignes d'Azur depuis le 09/12 (panel9-site)
   assert.match(lienRentrer({ ville: 'Toulon' }, { locale: 'fr' }), /reseaumistral\.com/);
 });

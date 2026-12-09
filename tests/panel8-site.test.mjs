@@ -16,9 +16,9 @@ const TR = JSON.parse(lireF('contenus/traductions.json'));
 const h = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
 const S = (o = {}) => ({ id: 'essai-2026-12-31', nom: 'Essai', debut: '2026-12-31T22:00:00.000Z', jour: '2026-12-31', lieu: 'Le Club', ville: 'Nice', prix: 10, offres: [], styles: ['techno'], tags: [], genres: 'Techno', accroche: '', filtreVille: 'nice', url: '', ...o });
 
-test('panel8 : dans un même jour, les soirées avec un vrai bouton Billets passent d\'abord (ordre gardé sinon)', () => {
+test('panel8 (revu au tour 9) : dans un même jour, ordre des heures ; à heure égale, les soirées avec Billets d\'abord', () => {
   const l = [S({ id: 'a', debut: '2026-12-31T17:00:00Z' }), S({ id: 'b', url: 'https://shotgun.live/fr/events/x' }), S({ id: 'c', url: 'https://www.instagram.com/p/x/' }), S({ id: 'd', url: 'https://dice.fm/event/y' })];
-  assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['b', 'd', 'a', 'c']);
+  assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['a', 'b', 'd', 'c']);
   assert.equal(aBilletterie(l[2]), false);
   assert.match(site, /for \(const l of Object\.values\(parJour\)\) l\.splice\(0, l\.length, \.\.\.ordreDuJour\(l\)\)/);
   // Ordinateur : haut des pages d'agenda compacté (au moins une soirée au premier écran en 1440x900).
@@ -34,7 +34,7 @@ test('panel8 : page de soirée retirée : nom dans le titre et le h1, même vill
     const r = pageAncienneFiche({ lang: l, rel: '../../', id: 'afterwork-06-nice-2026-12-16', nom: 'Afterwork 06', ville: 'Nice', soirees, now }).replace(/\u00a0/g, ' ');
     const t = TXT[l].retireeNom('Afterwork 06').replace(/'/g, '&#39;');
     assert.ok(r.includes(`<h1>${t}</h1>`), l);
-    assert.ok(r.includes(`<title>${t} · Teufy</title>`), `${l} titre`);
+    assert.ok(r.includes(`<title>${t} · Nice · Teufy</title>`), `${l} titre`); // tour 9 : le lieu aussi
     assert.doesNotMatch(r, /soiree\/cannes\//, l);
   }
   // Nom perdu d'une reconstruction à l'autre : relu dans les soirées brutes des sources (même identifiant).
@@ -158,7 +158,7 @@ test('panel8 : lot données branché : photos de lieu refusées, une photo par s
   assert.match(site, /unePhotoParSoiree\(soirees, \{ autres:/);
   assert.match(site, /=== false && !photoLieuRefusee\(x\); \}\) \|\| ''/);
   const s = S({ billetterieOrga: { url: 'https://shotgun.live/fr/venues/le-club', compte: 'leclub' } });
-  for (const l of LANGUES) assert.match(boutonOrga(s, l), new RegExp(`class="bouton contour bouton-orga"[^>]*>${LIB_BILLETTERIE_ORGA[l].replace(/'/g, '&#39;')}</a>`), l);
+  for (const l of LANGUES) assert.match(boutonOrga(s, l), /class="lien-orga"/, l); // libellé honnête : voir panel9-site.test.mjs
   assert.equal(boutonOrga({ ...s, url: 'https://dice.fm/event/x' }, 'fr'), ''); // jamais à côté de vrais billets
   assert.match(site, /<p class="fiche-cle-actions">\$\{boutonBillets\(s, t\)\}\$\{boutonOrga\(s, lang\)\}<\/p>/);
   assert.match(site, /billetterieOrga: \/\^https/);
