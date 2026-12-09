@@ -4,13 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:xmas-electro-2026-12-12@teufy
-DTSTAMP:20261209T142756Z
+DTSTAMP:20261209T150506Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:XMAS ELECTRO
 LOCATION:Théâtre Minotaure\, Béziers
-DESCRIPTION:Soirée électro de Noël au Minotaure\, 10 €.\nBillets : htt
- ps://www.fest.fr/xmas-electro-2728783.html\nVia Teufy @teufy_official
+DESCRIPTION:Soirée électro de Noël au Minotaure\, 10 €.\nInfos : https
+ ://www.fest.fr/xmas-electro-2728783.html\nVia Teufy @teufy_official
 URL:https://www.fest.fr/xmas-electro-2728783.html
 BEGIN:VALARM
 ACTION:DISPLAY

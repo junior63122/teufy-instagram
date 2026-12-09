@@ -4,13 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:mungo-s-hi-fi-2026-12-12@teufy
-DTSTAMP:20261209T142756Z
+DTSTAMP:20261209T150506Z
 DTSTART:20261212T190000Z
 DTEND:20261213T000000Z
 SUMMARY:Mungo’s HI FI
 LOCATION:Frigo 16\, Nice
-DESCRIPTION:Billets : https://le109.nice.fr/programmation/mungo-s-hi-fi\nVi
- a Teufy @teufy_official
+DESCRIPTION:Infos : https://le109.nice.fr/programmation/mungo-s-hi-fi\nVia 
+ Teufy @teufy_official
 URL:https://le109.nice.fr/programmation/mungo-s-hi-fi
 BEGIN:VALARM
 ACTION:DISPLAY

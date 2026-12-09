@@ -503,7 +503,7 @@
  "la cale seche|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-25T14:55:34.091Z"
+  "le": "2026-12-09T15:02:56.993Z"
  },
  "le swing|nice": {
   "lat": 43.70209,
@@ -2046,7 +2046,7 @@
  "playa chica, mandelieu|mandelieu": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-25T14:55:29.758Z"
+  "le": "2026-12-09T15:02:51.065Z"
  },
  "limone rooftop|marseille": {
   "introuvable": true,
@@ -2544,5 +2544,10 @@
   "lat": 43.70093,
   "lng": 7.28302,
   "le": "2026-12-09T11:20:22.374Z"
+ },
+ "la mome monte‑carlo|monaco": {
+  "lat": 43.73715,
+  "lng": 7.42393,
+  "le": "2026-12-09T15:02:59.954Z"
  }
 }
