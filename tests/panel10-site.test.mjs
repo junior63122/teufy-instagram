@@ -27,8 +27,8 @@ test('panel10 1 : /nouvel-an/ (page d\'un seul jour) : réservables avec vraie a
   assert.deepEqual(ordreDuJour(l).map((x) => x.id), ['tot-sans', 'billets-sans-affiche', 'affiche-sans-billets', 'tot-reservable', 'tard-reservable']);
   const page = (slug) => P.pageSelection({ lang: 'fr', t: TXT.fr, tr, base: '', compte: '@teufy_official', T: {}, chemin: `${slug}/`, maj: '', sel: P.SELECTIONS.find((x) => x.slug === slug), soirees: l });
   assert.deepEqual(ids(page('nouvel-an')).slice(0, 2), ['tot-reservable', 'tard-reservable']);
-  // Pas une page d'un seul jour : ordre des heures, sauf la 1re carte, qui a un visuel quand la journée en a un (panel tour 18).
-  assert.deepEqual(ids(page('ce-week-end')).slice(0, 3), ['affiche-sans-billets', 'tot-sans', 'billets-sans-affiche']);
+  // Pas une page d'un seul jour : ordre des heures, mais toutes les cartes avec visuel d'abord dans la journée (panel tour 20).
+  assert.deepEqual(ids(page('ce-week-end')).slice(0, 5), ['affiche-sans-billets', 'tot-reservable', 'tard-reservable', 'tot-sans', 'billets-sans-affiche']);
   for (const slug of ['nouvel-an', 'noel', 'saint-valentin', 'halloween', 'fete-de-la-musique']) assert.equal(P.SELECTIONS.find((x) => x.slug === slug).unJour, true, slug);
   for (const slug of ['ce-week-end', 'soirees-gratuites', 'soirees-etudiantes']) assert.ok(!P.SELECTIONS.find((x) => x.slug === slug).unJour, slug);
 });
@@ -76,7 +76,8 @@ test('panel10 3 : « Tu organises » prérempli (organisateur, Instagram, ville)
 test('panel10 4 : ligne âge / fin / accès fauteuil juste sous le bouton Billets (en-tête de la fiche)', () => {
   const m = fiche(S({ url: 'https://shotgun.live/fr/events/x' }));
   const iBillets = m.indexOf('class="fiche-cle-actions"'), iNc = m.indexOf('class="y-note infos-nc acces-court"'), iFinTete = m.indexOf('</header>');
-  assert.ok(iBillets > 0 && iNc > iBillets && iNc < iFinTete, 'ligne dans l\'en-tête, sous les boutons');
+  // Panel tour 20 : la ligne est descendue juste après l'affiche (en tête des infos) : elle repoussait l'affiche sous le pli.
+  assert.ok(iBillets > 0 && iNc > iFinTete && iNc > m.indexOf('class="fiche-affiche'), 'ligne après l\'affiche');
   assert.equal((m.match(/class="y-note infos-nc acces-court"/g) || []).length, 1);
   assert.match(ligneAcces(S(), { t: TXT.fr }), /Accès fauteuil/);
   assert.match(css, /\.fiche-tete \.acces-court\{margin:10px 0 0;font-size:0\.875rem\}/); // panel tour 13

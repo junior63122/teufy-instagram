@@ -44,14 +44,14 @@ test('panel15 1 (P1) : une affiche-programme n\'est jamais l\'image d\'une carte
 test('panel15 2 : pages à thème et de ville : la 1re journée sans affiche s\'ouvre avec la suivante (2 jours au plus), affiches d\'abord', () => {
   const a = S({ id: 'bandol-2026-12-12', jour: '2026-12-12', debut: '2026-12-12T19:00:00.000Z' });
   const b = S({ id: 'parade-2026-12-13', jour: '2026-12-13', debut: '2026-12-13T19:00:00.000Z', affiche: VRAIE, dims: [844, 1126] });
+  // Panel tour 20 (jeunes : « Jeudi 10 et vendredi 11 » fusionnés, le 11 avant le 10) : deux jours ne sont plus jamais fusionnés.
   const r = joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]], { ouvrirSurAffiche: true });
-  assert.equal(r.length, 1); assert.equal(r[0][2], '2026-12-13'); assert.deepEqual(r[0][1].map((x) => x.id), ['bandol-2026-12-12', 'parade-2026-12-13'], 'panel tour 16 : ordre des jours strict');
+  assert.equal(r.length, 2); assert.equal(r[0][2], null);
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-16', [b]]], { ouvrirSurAffiche: true }).length, 2, 'au-delà de 2 jours : rien ne change');
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]]).length, 2, 'agenda général (accueil) : rien ne change');
   const h = P.agenda([a, b], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
-  assert.match(h, /<section class="jour jours-ouverture" data-jour="2026-12-12" data-jours="2026-12-12 2026-12-13"><h2>Samedi 12 décembre et dimanche 13 décembre<\/h2>/);
-  // Panel tour 19 : la 1re carte des deux journées est la carte avec visuel (elle porte sa date) ; les autres gardent l'ordre des jours.
-  assert.ok(h.indexOf('parade-2026-12-13') < h.indexOf('bandol-2026-12-12'), 'panel tour 19 : carte avec visuel en tête');
+  assert.match(h, /<section class="jour" data-jour="2026-12-12"><h2>Samedi 12 décembre<\/h2>/);
+  assert.ok(h.indexOf('bandol-2026-12-12') < h.indexOf('parade-2026-12-13'), 'panel tour 20 : ordre des jours strict');
   assert.match(site, /agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)/, 'pages de ville');
   assert.match(site, /filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true/, 'pages de style');
   assert.match(site, /afficheDabord: !sel\.parHeure, ouvrirSurAffiche: !sel\.unJour/, 'sélections (/noel/, étudiantes…)');

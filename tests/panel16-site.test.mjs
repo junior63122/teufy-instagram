@@ -89,11 +89,11 @@ test('panel16 6 : deux journées ouvertes ensemble : ordre des jours strict (jeu
   const jeudi = S({ id: 'thursday-2026-12-17', jour: '2026-12-17', debut: '2026-12-17T20:00:00.000Z' });
   const vendredi = S({ id: 'jimmy-2026-12-18', jour: '2026-12-18', debut: '2026-12-18T22:00:00.000Z', affiche: VRAIE, dims: [844, 1126] });
   const r = joursDOuverture([['2026-12-17', [jeudi]], ['2026-12-18', [vendredi]]], { ouvrirSurAffiche: true });
-  assert.deepEqual(r[0][1].map((x) => x.id), ['thursday-2026-12-17', 'jimmy-2026-12-18']);
+  assert.deepEqual(r.map((x) => x[1].map((y) => y.id)), [['thursday-2026-12-17'], ['jimmy-2026-12-18']]); // panel tour 20 : plus de fusion
   // Panel tour 19 : seule la 1re carte passe devant (carte avec visuel, datée) ; le reste garde l'ordre des jours (tests/panel19-site).
   const jeudi2 = S({ id: 'jeudi-bis-2026-12-17', jour: '2026-12-17', debut: '2026-12-17T21:00:00.000Z' });
   const h = P.agenda([vendredi, jeudi2, jeudi], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
-  assert.ok(h.indexOf('jimmy-2026-12-18') < h.indexOf('thursday-2026-12-17') && h.indexOf('thursday-2026-12-17') < h.indexOf('jeudi-bis-2026-12-17'));
+  assert.ok(h.indexOf('thursday-2026-12-17') < h.indexOf('jeudi-bis-2026-12-17') && h.indexOf('jeudi-bis-2026-12-17') < h.indexOf('jimmy-2026-12-18')); // panel tour 20 : jeudi puis vendredi
 });
 
 test('panel16 7 : texte agrandi : plus de « … » sur les vignettes à la une, le sous-titre, les styles, les boutons', () => {
@@ -135,7 +135,7 @@ test('panel16 10 : recherche « discoteca Monaco » : les clubs de Monaco ; un s
   assert.equal(A.clubsDeLaVille('techno club nice'), null, 'un style reste une recherche dans l\'agenda');
   assert.equal(A.clubsDeLaVille('monaco'), null);
   assert.equal(A.clubsDeLaVille('discoteca'), null);
-  assert.match(app, /if \(re\.test\(q\) && !\(cv && u === 'clubs-bars\/'\)\)/, 'plus de « Tous les clubs » générique à la place');
+  assert.match(app, /if \(re\.test\(q\) && !\(cv && u === 'clubs-bars\/'\)[^\n]*\) lignes\.push\(/, 'plus de « Tous les clubs » générique à la place');
   assert.equal((app.match(/const cv = clubsDeLaVille\(norm\([^\n]*\); if \(cv\) \{ location\.href = `\$\{RACINE\}\$\{PRE\}clubs-bars\/#v-\$\{cv\.slug\}`/g) || []).length, 2, 'Entrée y mène');
   assert.match(css, /\.recherche input\[type=search\]:focus-visible,\.recherche input:focus-visible\{outline:none\}\n\.recherche:has\(input:focus-visible\)\{box-shadow:none\}/);
   assert.match(css, /footer p a\{min-height:32px;line-height:32px\}/);
