@@ -1860,9 +1860,10 @@ function cibleAppui(cible) {
     const alt = l && document.querySelector(`link[rel="alternate"][hreflang="${l}"]`);
     let refus = false; try { refus = !!localStorage.getItem('teufy-langue-refus'); } catch { /* stockage refusé */ }
     if (alt && !refus) {
+      // L'ancien lien « #carte » (carte générale retirée) n'est pas recopié vers l'autre langue : il mène à l'agenda.
       const u = new URL(alt.href, location.href), [txt, voir, fermerTxt] = TEXTES_LANGUE[l];
       const b = document.createElement('div'); b.className = 'propose-langue'; b.lang = l; b.dir = l === 'ar' ? 'rtl' : 'ltr'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', txt);
-      b.innerHTML = `<span>${echap(txt)}</span><a href="${echap(u.pathname + location.search + location.hash)}" hreflang="${l}">${echap(voir)}</a><button type="button" aria-label="${echap(fermerTxt)}">×</button>`;
+      b.innerHTML = `<span>${echap(txt)}</span><a href="${echap(u.pathname + location.search + (location.hash === '#carte' ? '#agenda' : location.hash))}" hreflang="${l}">${echap(voir)}</a><button type="button" aria-label="${echap(fermerTxt)}">×</button>`;
       b.querySelector('button').addEventListener('click', () => { b.remove(); try { localStorage.setItem('teufy-langue-refus', l); } catch { /* stockage refusé */ } });
       // Panel tour 4 (08/12/2026) : fixé en bas, le bandeau recouvrait les filtres de style et « Organisé par ». Il est
       // maintenant posé dans la page, sous l'en-tête, avant le contenu : il ne recouvre plus rien (et rien ne le recouvre).
