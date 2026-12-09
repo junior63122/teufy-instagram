@@ -739,7 +739,9 @@ const TR = { cache: {}, manque: {}, restesFr: {} };
 // 08/12/2026 (panel tour 7 : /ar/a-propos/ en dialecte égyptien, « إزاي بنختار », « عشان يختارلك ») : l'arabe du site est
 // l'arabe standard moderne (lu du Maroc au Golfe). Consigne donnée à l'IA, et toute réponse en dialecte refusée (retraduite).
 const CONSIGNE_LANGUE = { ar: ' Use Modern Standard Arabic (fusha) only, never a dialect (no Egyptian, Levantine or Gulf words such as عشان, إزاي, اللي, وين, كده).' };
-export const RE_DIALECTE_AR = /(?<![\u0600-\u06ff])(إزاي|ازاي|عشان|علشان|دلوقتي|عايز|عاوز|كده|هيك|منيح|هلق|وين|اللي|بتاع|بتاعة|مش|هتكون|هيكون|يختارلك|بنختار|بيلف|شوف|لمين|ليش|احنا|فيش|هتفضل|بنعدّلها|بيموّل|بتتباع|بياخد|ابعت|بتنضم|بتختار|بيشتغل|بيخرج)(?![\u0600-\u06ff])/;
+// 09/12/2026 (panel tour 10 : « هل الموضوع بفلوس؟ », « في فايدة », « كلوبات » sur /ar/partenaires/ et l'a-propos) : tournures
+// égyptiennes et levantines repérées ajoutées ; bornes sur les lettres arabes seulement (« فايدة؟ » est reconnu malgré le « ؟ »).
+export const RE_DIALECTE_AR = /(?<![\u0621-\u065f\u066e-\u06d3])(إزاي|ازاي|عشان|علشان|دلوقتي|عايز|عاوز|كده|هيك|منيح|هلق|وين|اللي|بتاع|بتاعة|مش|هتكون|هيكون|يختارلك|بنختار|بيلف|شوف|لمين|ليش|احنا|فيش|هتفضل|بنعدّلها|بيموّل|بتتباع|بياخد|ابعت|بتنضم|بتختار|بيشتغل|بيخرج|فلوس|بفلوس|فايدة|اتغيّر|اتغير|ببلاش|كلوبات|الكلوبات|للكلوبات|بالكلوبات|وكلوبات|كلوبس|لينكات|ولينكات|بنشيك|خلّينا|خلينا|نحكي|الجاية|التيم|للتيم|شغالين|للصبح|مكملين|ومكملين|تبعك|عم يدور|عم يفتح|هالوقت|لسه|هتنزل|تانية|ابعتلنا|بنتأكد|بتظهر|بتاعتك|بيقدر|أكتر|وقت ما تحب|تقدر توقف|لما ما)(?![\u0621-\u065f\u066e-\u06d3])/;
 // 08/12/2026 (panel tour 4) : « Bar à cocktails », « Salle de concert »… restaient en français sur les fiches traduites (bloc
 // « Avant : un verre à côté », lieux ouverts) quand le cache n'avait pas la traduction. Les types de lieux sont traduits à la
 // main (mêmes mots que les suggestions de recherche de site/app.js), sans attendre l'IA.
@@ -2050,8 +2052,9 @@ export const placePasCeSoir = (soirees = [], now = new Date()) => { const fin = 
 const HASH_SPECULATION = createHash('sha256').update(SPECULATION).digest('base64');
 // 08/12/2026 (panel tour 5, CLS 0,1 pour les navigateurs en anglais) : la place du bandeau « Cette page existe en anglais » est
 // réservée AVANT le premier affichage (classe « pl » posée dans l'en-tête), puis app.js le remplit : plus rien ne bouge.
-// Même règle que langueProposee (app.js) : page française, navigateur dans une autre langue du site, pas de refus enregistré.
-export const SCRIPT_LANGUE = "(function(){try{var d=document.documentElement;if(!/^fr/.test(d.lang)||localStorage.getItem('teufy-langue-refus'))return;var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().slice(0,2);if(c==='fr')return;if(/^(en|it|es|zh|ar)$/.test(c)){if(document.querySelector('link[rel=alternate][hreflang='+c+']'))d.classList.add('pl');return}}}catch(e){}})()";
+// Même règle que langueProposee (app.js) : page française, navigateur dans une autre langue du site (ou dans une langue que
+// le site n'a pas : anglais, panel tour 10), pas de refus enregistré.
+export const SCRIPT_LANGUE = "(function(){try{var d=document.documentElement;if(!/^fr/.test(d.lang)||localStorage.getItem('teufy-langue-refus'))return;var L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().slice(0,2);if(c==='fr')return;if(/^(en|it|es|zh|ar)$/.test(c))break;c=''}if(!c&&L.length&&L[0])c='en';if(c&&document.querySelector('link[rel=alternate][hreflang='+c+']'))d.classList.add('pl')}catch(e){}})()";
 const HASH_LANGUE = createHash('sha256').update(SCRIPT_LANGUE).digest('base64');
 // Navigation : une seule source pour le menu ordinateur (listes déroulantes), le menu plein écran du mobile et le pied
 // de page. Rubriques groupées par intention (Sortir, Villes, Lieux, Styles, Pros, Teufy) : on trouve en un geste.
@@ -3408,6 +3411,73 @@ export function parVille(liste, max) {
   const n = {};
   return [...liste].sort((a, b) => fermeTard(b) - fermeTard(a)).filter((x) => { const v = x.ville || ''; n[v] = (n[v] || 0) + 1; return n[v] <= max; });
 }
+// 09/12/2026 (panel tour 10 : « D'après leurs horaires publiés… » et « Ouverts après 2 h… » restaient en français sur les 5
+// langues, jusque dans le JSON-LD, quand la phrase du jour n'était pas encore traduite en cache) : les questions et réponses
+// de la FAQ de /ce-soir/ sont construites depuis un modèle de phrase fixe par langue (aucune IA, jamais de français ailleurs).
+const plusN = (n) => (n > 5 ? '…' : '');
+export const FAQ_SOIR = {
+  fr: {
+    q1: (v) => `On fait quoi ce soir à ${v} ?`,
+    a1: (v, n, l) => `Ce soir à ${v}, Teufy recense ${pl(n, 'soirée')} : ${l}${plusN(n)}. Horaires, prix et billets sur la page Ce soir, avec les boîtes et bars ouverts.`,
+    a1v: (v) => `Ce soir, pas de soirée annoncée à ${v} sur les billetteries : les boîtes et bars ouverts ce soir sont listés sur la page Ce soir, et l'agenda montre les prochaines dates.`,
+    q2: (v) => `Quelle boîte de nuit est ouverte ce soir à ${v} ?`,
+    a2: (v, l) => `D'après leurs horaires publiés, ouvertes ce soir à ${v} : ${l}. Vérifie sur leur Instagram avant d'y aller.`,
+    a2v: (v, l) => `Les boîtes de nuit de ${v} (${l}) n'ont pas d'horaires publiés pour ce soir : leurs soirées sont annoncées sur leur Instagram et dans l'agenda Teufy.`,
+    q3: (v) => `On mange où après la boîte à ${v} ?`,
+    a3: (v, l) => `Ouverts après 2 h du matin à ${v}, d'après leurs horaires publiés : ${l}. Toutes les adresses de nuit sont sur la page « Manger tard ».`,
+  },
+  en: {
+    q1: (v) => `What's on tonight in ${v}?`,
+    a1: (v, n, l) => `Tonight in ${v}, Teufy lists ${n > 1 ? `${n} parties` : '1 party'}: ${l}${plusN(n)}. Times, prices and tickets are on the Tonight page, with the clubs and bars that are open.`,
+    a1v: (v) => `No party announced on the ticketing sites in ${v} tonight: the clubs and bars open tonight are listed on the Tonight page, and the calendar shows the next dates.`,
+    q2: (v) => `Which nightclub is open tonight in ${v}?`,
+    a2: (v, l) => `According to their posted hours, open tonight in ${v}: ${l}. Check their Instagram before you go.`,
+    a2v: (v, l) => `The nightclubs in ${v} (${l}) have no posted hours for tonight: their parties are announced on their Instagram and in the Teufy calendar.`,
+    q3: (v) => `Where to eat after the club in ${v}?`,
+    a3: (v, l) => `Open after 2 am in ${v}, according to their posted hours: ${l}. All the late-night spots are on the "Late-night food" page.`,
+  },
+  it: {
+    q1: (v) => `Cosa si fa stasera a ${v}?`,
+    a1: (v, n, l) => `Stasera a ${v}, Teufy elenca ${n > 1 ? `${n} serate` : '1 serata'}: ${l}${plusN(n)}. Orari, prezzi e biglietti nella pagina Stasera, con i locali e i bar aperti.`,
+    a1v: (v) => `Stasera nessuna serata annunciata a ${v} sulle biglietterie: i locali e i bar aperti stasera sono nella pagina Stasera, e l'agenda mostra le prossime date.`,
+    q2: (v) => `Quale discoteca è aperta stasera a ${v}?`,
+    a2: (v, l) => `Secondo gli orari pubblicati, aperte stasera a ${v}: ${l}. Controlla il loro Instagram prima di andarci.`,
+    a2v: (v, l) => `Le discoteche di ${v} (${l}) non hanno orari pubblicati per stasera: le loro serate sono annunciate sul loro Instagram e nell'agenda di Teufy.`,
+    q3: (v) => `Dove mangiare dopo la discoteca a ${v}?`,
+    a3: (v, l) => `Aperti dopo le 2 di notte a ${v}, secondo gli orari pubblicati: ${l}. Tutti gli indirizzi notturni sono nella pagina « Mangiare di notte ».`,
+  },
+  es: {
+    q1: (v) => `¿Qué hacer esta noche en ${v}?`,
+    a1: (v, n, l) => `Esta noche en ${v}, Teufy recoge ${n > 1 ? `${n} fiestas` : '1 fiesta'}: ${l}${plusN(n)}. Horarios, precios y entradas en la página Esta noche, con las discotecas y bares abiertos.`,
+    a1v: (v) => `Esta noche no hay fiesta anunciada en ${v} en las ticketeras: las discotecas y bares abiertos esta noche están en la página Esta noche, y la agenda muestra las próximas fechas.`,
+    q2: (v) => `¿Qué discoteca abre esta noche en ${v}?`,
+    a2: (v, l) => `Según sus horarios publicados, abiertas esta noche en ${v}: ${l}. Comprueba su Instagram antes de ir.`,
+    a2v: (v, l) => `Las discotecas de ${v} (${l}) no tienen horario publicado para esta noche: sus fiestas se anuncian en su Instagram y en la agenda de Teufy.`,
+    q3: (v) => `¿Dónde comer después de la discoteca en ${v}?`,
+    a3: (v, l) => `Abiertos después de las 2 de la madrugada en ${v}, según sus horarios publicados: ${l}. Todas las direcciones nocturnas están en la página « Comer de madrugada ».`,
+  },
+  zh: {
+    q1: (v) => `今晚在${v}做什么？`,
+    a1: (v, n, l) => `今晚在${v}，Teufy 收录了 ${n} 场派对：${l}${plusN(n)}。时间、价格和购票信息见“今晚”页面，还有正在营业的夜店和酒吧。`,
+    a1v: (v) => `今晚${v}的票务网站上没有公布派对：今晚营业的夜店和酒吧列在“今晚”页面，活动日历显示接下来的日期。`,
+    q2: (v) => `今晚${v}哪家夜店营业？`,
+    a2: (v, l) => `根据其公布的营业时间，今晚${v}营业的有：${l}。出发前请先看看他们的 Instagram。`,
+    a2v: (v, l) => `${v}的夜店（${l}）没有公布今晚的营业时间：他们的派对会在其 Instagram 和 Teufy 活动日历上公布。`,
+    q3: (v) => `在${v}，夜店散场后去哪吃？`,
+    a3: (v, l) => `根据公布的营业时间，${v}凌晨 2 点后仍营业的有：${l}。所有深夜餐饮地址见“深夜美食”页面。`,
+  },
+  ar: {
+    q1: (v) => `ماذا نفعل الليلة في ${v}؟`,
+    a1: (v, n, l) => `الليلة في ${v}، يُدرج Teufy ${n > 1 ? `${n} حفلات` : 'حفلة واحدة'}: ${l}${plusN(n)}. المواعيد والأسعار والتذاكر في صفحة «الليلة»، مع النوادي والبارات المفتوحة.`,
+    a1v: (v) => `لا توجد حفلة معلنة الليلة في ${v} على مواقع التذاكر: النوادي والبارات المفتوحة الليلة مدرجة في صفحة «الليلة»، ويعرض جدول الحفلات المواعيد القادمة.`,
+    q2: (v) => `أي ملهى ليلي مفتوح الليلة في ${v}؟`,
+    a2: (v, l) => `حسب مواعيدها المنشورة، المفتوحة الليلة في ${v}: ${l}. تحقّق من حسابها على Instagram قبل الذهاب.`,
+    a2v: (v, l) => `الملاهي الليلية في ${v} (${l}) لم تنشر مواعيدها لهذه الليلة: تُعلَن حفلاتها على حسابها في Instagram وفي جدول Teufy.`,
+    q3: (v) => `أين نأكل بعد السهرة في ${v}؟`,
+    a3: (v, l) => `مفتوحة بعد الساعة 2 فجرًا في ${v}، حسب مواعيدها المنشورة: ${l}. كل عناوين الأكل الليلي في صفحة «أكل في آخر الليل».`,
+  },
+};
+
 function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux, now }) {
   const jour = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
   const auj = jour(new Date(now - 6 * 3600e3)), demain = jour(new Date(now + 18 * 3600e3));
@@ -3456,12 +3526,13 @@ ${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien comme
   const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(now - 6 * 3600e3))];
   const ouvertCeSoir = (l) => (horairesSoir(l)?.plages || []).some((p) => p.j.includes(jsem));
   const liste = (a) => a.slice(0, 5).join(', ');
+  const F = FAQ_SOIR[lang] || FAQ_SOIR.fr;
   const faqSoir = PRIO.slice(0, 6).flatMap((v) => {
     const sv = soir.filter((x) => x.jour === auj && (x.ville || '') === v).map((x) => x.nom), cv = L.filter((l) => l.ville === v && EST_CLUB(l)), ov = cv.filter(ouvertCeSoir).map((l) => l.nom), mv = TARDIFS.filter((x) => x.type === 'manger-tard' && x.ville === v).map((x) => x.nom);
     return [
-      [tr(`On fait quoi ce soir à ${v} ?`), sv.length ? tr(`Ce soir à ${v}, Teufy recense ${pl(sv.length, 'soirée')} : ${liste(sv)}${sv.length > 5 ? '…' : ''}. Horaires, prix et billets sur la page Ce soir, avec les boîtes et bars ouverts.`) : tr(`Ce soir, pas de soirée annoncée à ${v} sur les billetteries : les boîtes et bars ouverts ce soir sont listés sur la page Ce soir, et l'agenda montre les prochaines dates.`)],
-      ...(cv.length ? [[tr(`Quelle boîte de nuit est ouverte ce soir à ${v} ?`), ov.length ? tr(`D'après leurs horaires publiés, ouvertes ce soir à ${v} : ${liste(ov)}. Vérifie sur leur Instagram avant d'y aller.`) : tr(`Les boîtes de nuit de ${v} (${liste(cv.map((l) => l.nom))}) n'ont pas d'horaires publiés pour ce soir : leurs soirées sont annoncées sur leur Instagram et dans l'agenda Teufy.`)]] : []),
-      ...(mv.length ? [[tr(`On mange où après la boîte à ${v} ?`), tr(`Ouverts après 2 h du matin à ${v}, d'après leurs horaires publiés : ${liste(mv)}. Toutes les adresses de nuit sont sur la page « Manger tard ».`)]] : []),
+      [F.q1(v), sv.length ? F.a1(v, sv.length, liste(sv)) : F.a1v(v)],
+      ...(cv.length ? [[F.q2(v), ov.length ? F.a2(v, liste(ov)) : F.a2v(v, liste(cv.map((l) => l.nom)))]] : []),
+      ...(mv.length ? [[F.q3(v), F.a3(v, liste(mv))]] : []),
     ];
   });
   const corpsFaq = `${corps}\n${blocFaq(tr('Ce soir : <em>vos questions</em>'), faqSoir)}`;
@@ -3903,7 +3974,10 @@ function aPropos({ lang, t, tr, base, compte, T, chemin, nb, maj, partenaires, p
     ['On trie', "Doublons retirés, soirées sans source écartées : chaque fiche indique où ses infos ont été relevées."],
   ];
   const h1 = tr('On sort. On trie. <em>Tu profites.</em>'), chapo = esc(tr("Teufy, c'est une équipe qui écume chaque semaine les soirées de la Côte d'Azur, notre terrain de jeu, pour ne te garder que les meilleures. Et sur le site, l'Occitanie aussi."));
-  const mosaique = (posts || []).filter((p) => p.image && existsSync(path.join(ROOT, p.image.replace(/\.jpg$/, '-480.webp')))).slice(0, 6);
+  // 09/12/2026 (panel tour 10 : en tête de l'a-propos de toutes les langues, une mosaïque de vignettes Instagram écrites en
+  // français, « Les afters à Nice », « 4 soirées à ne pas rater ») : la mosaïque n'est montrée qu'en français ; les autres
+  // langues ont le haut de page habituel, sans texte incrusté.
+  const mosaique = lang === 'fr' ? (posts || []).filter((p) => p.image && existsSync(path.join(ROOT, p.image.replace(/\.jpg$/, '-480.webp')))).slice(0, 6) : [];
   const hero = mosaique.length >= 6 ? `<section class="hero court ap-hero">
   <div class="ap-mosaique" aria-hidden="true">${mosaique.map((p, i) => `<img src="${base}${p.image.replace(/\.jpg$/, '-480.webp')}" alt="" width="480" height="600" ${i < 3 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="--i:${i}">`).join('')}</div>
   <div class="hero-texte"><p class="etiquette">${esc(t.apEtiquette)}</p><h1>${h1}</h1><p>${chapo}</p></div>
@@ -4043,4 +4117,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
 
-export const pourTests = { partageActif: (v) => { PARTAGE_ACTIF = v; }, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit };
+export const pourTests = { partageActif: (v) => { PARTAGE_ACTIF = v; }, pagePartenaire, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit };
