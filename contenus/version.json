@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.08",
+   "date": "2026-12-09",
+   "titre": "Plus lisible, plus juste",
+   "public": [
+    "Les billets des soirées sans affiche sont plus lisibles, même avec un texte agrandi.",
+    "Deux réveillons ajoutés et des affiches mieux attribuées."
+   ],
+   "notes": "Panel tour 17 : lot site (corail foncé #b02e17 sur crème 5,6:1, plancher 12 px, axe 0 erreur grave, barre collante retirée au-delà de 22 % de l'écran, liens des festivals 32 px) ; lot données (soirée à source agrégateur seule retirée, sans prix d'agrégateur, photo validée du lieu donnée à Google, organisateur vérifié seulement, images comparées par contenu (PP1 Red Mill Night = Fac de Médecine), programmes reconnus par le texte lu (DJ K-NET, Gare Croisette), Twiga et Bulldog Pompei ajoutés d'après leurs publications officielles, année seule insuffisante pour rediriger) ; légende Programme de <lieu>."
+  },
+  {
    "numero": "2.07.07",
    "date": "2026-12-09",
    "titre": "Clubs et bars plus rapides",
