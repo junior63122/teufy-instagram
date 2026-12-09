@@ -1100,6 +1100,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       for (const x of l) if (!gardeAffichePartagee(x, garde, auProgramme)) { x.affiche = ''; x.dims = null; }
     }
   }
+  fixerSiglesOrgas(soirees); // panel tour 25 : « jdt » trouve toutes les soirées qui nomment Je Dis Techno
   { const b = soirees.map((x) => x.buzz || 0).sort((x, y) => y - x); SEUIL_DEMANDE = Math.max(0.85, b[Math.floor(b.length / 8)] ?? 1); }
   // Grandes villes de France : rubrique à part (jamais mélangée à l'agenda de la Côte d'Azur et du Var).
   const soireesFrance = [];
@@ -1501,7 +1502,9 @@ const PHOTOS = ['danse', 'foule', 'selfie', 'rire', 'dj', 'lasers', 'rooftop', '
 // Photos d'ambiance du hero d'accueil (diaporama) : pas de visage de l'équipe (seul le portrait du directeur est montré, page « Qui sommes-nous »).
 const GALERIE = [];
 const DIAPORAMA = ['danse', 'rooftop', 'selfie'];
-const nombre = (p, t) => new Intl.NumberFormat(t.locale, { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p); // 03/12/2026 : « 10,90 € », plus « 10,9 € »
+// Panel tour 25 (« 7.99 € » en arabe) : prix en chiffres latins avec la virgule décimale (ar-MA), comme la couche de recherche (site/app.js).
+export const localePrix = (l) => (/^ar\b/.test(String(l || '')) ? 'ar-MA-u-nu-latn' : l);
+const nombre = (p, t) => new Intl.NumberFormat(localePrix(t.locale), { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }).format(p); // 03/12/2026 : « 10,90 € », plus « 10,9 € »
 const prixTexte = (p, t) => (p == null ? '' : p === 0 ? t.gratuit : t.des(nombre(Math.round(p * 100) / 100, t)));
 // 27/11/2026 (audit SEO) : hors français, « 00:00 » faisait croire à la nuit d'avant ; le mot « minuit » est traduit.
 // « à Nice » dans les titres des pages lieux (27/11/2026 : « 夜店 à Nice » en chinois).
@@ -1584,14 +1587,23 @@ export const soireeNouvelAn = (x) => /-12-31$|-01-01$/.test(x?.jour || '') || /n
 // crédité et son compte Instagram en font partie ; marque cachée « teufyafter » pour les afters (même règle que la page /after/).
 // Panel tour 24 (concurrents : « jdt » sans réponse) : sigle d'un nom de 3 à 5 mots (« Je Dis Techno » → « jdt »), cherché comme le nom.
 export const sigleNom = (n) => { const m = sansAccent(String(n || '')).toLowerCase().replace(/^@/, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean); return m.length >= 3 && m.length <= 5 && m.every((w) => /^[a-z]{2,}$/.test(w)) ? m.map((w) => w[0]).join('') : ''; };
-export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr') => sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
+// Panel tour 25 (concurrents : « jdt » ne donnait que l'after du 1er janvier, « je dis techno » 3 soirées) : le sigle d'un organisateur
+// connu (3 à 5 mots, sigleNom) est aussi posé, en tête, sur les soirées qui le nomment dans leur texte (« hard techno avec Je Dis Techno »
+// chez L'Antre). Même texte pour les cartes de l'agenda et l'index de la loupe : mêmes résultats avant et après Entrée.
+let SIGLES_ORGAS = new Map();
+export const siglesConnus = (soirees = []) => new Map((soirees || []).map((x) => [sigleNom(x?.organisateur), sansAccent(x?.organisateur).replace(/^@/, '').replace(/[^a-z0-9]+/g, ' ').trim()]).filter(([sg, n]) => sg && n.includes(' ')));
+export const fixerSiglesOrgas = (soirees) => { SIGLES_ORGAS = siglesConnus(soirees); };
+export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr', sigles = SIGLES_ORGAS) => { const x = sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
+  const n = ` ${x.replace(/[^a-z0-9]+/g, ' ')} `, plus = [...(sigles || [])].filter(([sg, nom]) => n.includes(` ${nom} `) && !n.includes(` ${sg} `)).map(([sg]) => sg);
+  return plus.length ? `${plus.join(' ')} ${x}` : x; };
 // Index léger des soirées à venir pour la couche de recherche (loupe) des pages sans agenda (fiche, /ce-soir/, /clubs-bars/…),
 // chargé seulement quand on ouvre la loupe. n : nom, u : identifiant de la fiche, j : jour, v : ville, p : prix connu le plus bas,
 // q : texte cherché (a-z0-9, l'organisateur et les marques cachées en premier pour ne jamais être coupés).
 export function indexSoirees(soirees = []) {
+  const sigles = SIGLES_ORGAS.size ? SIGLES_ORGAS : siglesConnus(soirees); // panel tour 25 (tests : sans construction du site)
   const net = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, ' ').trim();
   return (soirees || []).filter((s) => s?.id && s.nom && s.jour).map((s) => {
-    const texte = net(texteRechercheSoiree(s)), q0 = texte.slice(0, 420);
+    const texte = net(texteRechercheSoiree(s, TXT.fr, 'fr', sigles)), q0 = texte.slice(0, 420);
     const sg = sigleNom(s.organisateur); // panel tour 24 : le sigle de l'organisateur (« jdt ») n'est jamais coupé
     const q = [q0, ...(texte.match(/teufy(etudiant|nouvelan|after)/g) || []).filter((m) => !q0.includes(m)), ...(sg && !` ${q0} `.includes(` ${sg} `) ? [sg] : [])].join(' ');
     // Panel tour 23 : de quoi appliquer EXACTEMENT les règles de l'agenda dans la couche (même moteur, mêmes résultats) : f ville du
@@ -1603,7 +1615,8 @@ export function indexSoirees(soirees = []) {
     const d = Date.parse(s.debut);
     return { n: titreFiche(s, 'fr').titre || s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q,
       ...(s.filtreVille ? { f: s.filtreVille } : {}), ...(Array.isArray(s.styles) && s.styles.length ? { s: s.styles } : {}), ...(Number.isFinite(d) ? { d } : {}), ...(s.debut && enJournee(s) ? { m: 'jour' } : {}),
-      w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(s.genres).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}) };
+      w, ...(s.organisateur ? { o: String(s.organisateur).slice(0, 60) } : {}), ...(s.genres ? { g: net(s.genres).slice(0, 80) } : {}) /* panel tour 24 : genres affichés (style en tête, rangStyle) */, ...(s2.affiche ? { x: 1 } : {}), ...(aff && existsSync(path.join(ROOT, aff)) ? { a: aff } : {}),
+      ...(accesDe(s).length ? { acc: accesDe(s) } : {}) /* panel tour 25 : « dernier bus nice » : même filtre d'accès que les cartes (data-acces) */ };
   });
 }
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {

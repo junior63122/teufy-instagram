@@ -84,7 +84,8 @@ test('panel23 3 : « entre 10 et 20 euros » est une fourchette de prix, pas le 
   assert.equal(A.prixDansMax(5, A.prixMaxDe('entre 10 et 20 euros')), false);
   assert.equal(A.pucePrix('fr', A.prixMaxDe('entre 10 et 20 euros')), 'De 10 à 20 €');
   // Couche : prix à la française (Intl, comme les cartes), morceaux isolés pour l'arabe, flèche dans le sens de lecture.
-  assert.match(app, /new Intl\.NumberFormat\(T\.locale \|\| 'fr-FR', \{ maximumFractionDigits: 2, minimumFractionDigits: Number\.isInteger\(p\) \? 0 : 2 \}\)/);
+  // Panel tour 25 : même format, chiffres latins et virgule décimale en arabe (localePrix, comme les cartes).
+  assert.match(app, /new Intl\.NumberFormat\(localePrix\(T\.locale \|\| 'fr-FR'\), \{ maximumFractionDigits: 2, minimumFractionDigits: Number\.isInteger\(p\) \? 0 : 2 \}\)/);
   assert.doesNotMatch(app, /: `\$\{x\.p\} €`/, 'plus de « 15.99 € »');
   assert.match(app, /<bdi>\$\{echapper\(x\)\}<\/bdi>/);
   assert.match(app, /\$\{RTL \? '←' : '→'\}/);

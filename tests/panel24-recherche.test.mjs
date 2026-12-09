@@ -104,9 +104,10 @@ test('panel24 4 : lieux ouverts ce soir sans ville, heure de fermeture, boîtes 
   const noms = A.nomsClubsIndex([{ n: 'Jimmy’z', d: 'Club · Monaco' }, { n: 'Le Six', d: 'Club · Nice' }, { n: 'Bar X', d: 'Bar · Nice' }]);
   assert.deepEqual(noms, ['jimmy z']);
   assert.deepEqual(A.nomsClubsIndex([{ n: 'Village', d: 'Club · Nice' }]), [], 'un nom commun (« Village ») ne range pas la fête du village de Noël en boîte');
-  // Toutes les boîtes de la ville fermées ce soir d'après leurs horaires : aucune n'est nommée, et on le dit (fermes > 0).
+  // Toutes les boîtes de la ville fermées ce soir d'après leurs horaires : on le dit (fermes > 0). Panel tour 25 : et elles sont nommées,
+  // avec leur statut « fermé ce soir » (avant : aucune boîte nommée, « aucun lieu ouvert » seul).
   const ferme = A.lieuxPourIntention([{ n: 'Skyfall', d: 'Club · Cannes', u: 's/', q: 'skyfall cannes', h: [{ j: [5], de: '23:00', a: '05:00' }] }], A.intentionLieu('club in cannes tonight'), 'club in cannes tonight', 6, () => ({ cls: 'ferme' }));
-  assert.equal(ferme.lieux.length, 0); assert.equal(ferme.fermes, 1);
+  assert.deepEqual(ferme.lieux.map((x) => x.n), ['Skyfall']); assert.equal(ferme.statuts.get(ferme.lieux[0]).cls, 'ferme'); assert.equal(ferme.fermes, 1);
   assert.match(app, /\(aucunOuvert && \(lieux\.length \|\| pi\.fermes\)/);
   const l = A.soireesCouche(ITEMS, 'boite samedi soir', { ...CTX, max: 50, nomsClubs: noms });
   assert.equal(l[0].u, 'jimmyz-soir', JSON.stringify(l.map((x) => x.u)));
