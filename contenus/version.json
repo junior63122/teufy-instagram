@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.16",
+   "date": "2026-12-09",
+   "titre": "Boîtes et styles ce soir",
+   "public": [
+    "Chercher un style pour ce soir dit clairement s'il n'y a rien et montre les prochaines dates ; les boîtes d'une ville sont toujours nommées.",
+    "Les lieux qui ont une soirée à venir ne sont plus marqués fermés, et les cartes de lieux donnent l'heure de fermeture."
+   ],
+   "notes": "Panel tour 25 (simulé). Lot recherche : style + ce soir honnête, mots vides (music, musique, nuit…) dans 6 langues, boîtes de la ville nommées avec statut (lienClubsVille ?type=club), jazz absent dit, Honey Club non fermé (soirée à venir), jdt, dernier bus, prix arabes 7,99 €. Lot données-pages : menu e05decddbc68 refusé (nom + empreinte), menus / cartes de bar jamais affiches, image refusée jamais reprise en secours ; doublon Jimmy'z Nouvel An fusionné, lieu nommé dans le texte prioritaire ; saison par lieu saisonnier connu (plus par ville) ; organisateur = lieu seulement si source officielle, casse lisible ; types Le Kosma / Down Town Club / Up Town Bar ; note Privateaser retirée ; heure de fermeture sur les cartes, lieux de nuit avant lounges ; alcool retiré du texte des actus ; festivals d'été hors saison en fin ; site officiel du lieu montré s'il est connu."
+  },
+  {
    "numero": "2.07.15",
    "date": "2026-12-09",
    "titre": "Recherche par style",
