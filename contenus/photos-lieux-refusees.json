@@ -1,0 +1,49 @@
+{
+ "_note": "Photos de lieu refusées à la main : jamais téléchargées (outils/images-lieux.mjs) ni montrées sur une soirée (src/photos-lieux.mjs). Reconnues par l'empreinte de l'image (dHash 64 bits, écart de 8 bits au plus) ou par l'adresse d'origine (nom du fichier sur le CDN Instagram, ou lien de la publication) ; jamais par le nom ni la taille du fichier. Pour en ajouter une : node -e \"import('./src/photos-lieux.mjs').then(m=>console.log(m.empreintePhoto('site/lieux/X.jpg')))\".",
+ "refusees": [
+  {
+   "compte": "highclubnice",
+   "empreinte": "347553530e5d4f74",
+   "raison": "Photo racoleuse (danseuses en lingerie sur le bar) : pas une photo du lieu à montrer sur une soirée (panel tour 8)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "highclubnice",
+   "empreinte": "33560d0f8fcf1fa7",
+   "source": "919716103_18115775693607553_8374624061775199776_n.jpg",
+   "raison": "Visuel promotionnel d'une ancienne soirée (personnages de jeu vidéo collés sur la foule) : pas une photo du lieu",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "theatredenis",
+   "empreinte": "89591e6a6b694b6a",
+   "raison": "Case « 22 » d'un calendrier de l'Avent : montrée comme photo du lieu sur Tiwayo et Betsy Rose (panel tour 8)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "theatredenis",
+   "empreinte": "3030705616703270",
+   "source": "470945218_17888597937157025_7550241831587901513_n.jpg",
+   "raison": "Case « 24 » d'un calendrier de l'Avent : pas une photo du lieu",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "theatredenis",
+   "empreinte": "7098b034e8517a0c",
+   "raison": "Carte de vœux « Bonne année 2025 » : pas une photo du lieu",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "mamashelternice",
+   "empreinte": "164e1a491141d118",
+   "raison": "Plat de raviolis (carte du restaurant) montré sur la fiche « Dj Set - Nico Pac » (panel tour 8)",
+   "le": "2026-12-09"
+  },
+  {
+   "compte": "mamashelternice",
+   "empreinte": "06061317172b0f08",
+   "raison": "Visuel d'annonce « What's next at Mama, du 1er au 13 décembre » : pas une photo du lieu",
+   "le": "2026-12-09"
+  }
+ ]
+}

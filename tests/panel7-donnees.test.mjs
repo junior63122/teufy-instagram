@@ -20,7 +20,7 @@ test('panel7 1 : l\'heure de fin écrite dans le texte est reprise (Kosma, Char 
   const compil = { name: "NEW YEAR'S EVE - La compil' Hits 90s 2000s", start: '2026-12-31T19:00:00.000Z', description: "Une consommation est offerte avec le billet d'entrée. Soirée interdite aux mineurs, de 20h à 2h du matin avec masques recommandés." };
   const x = finEtAgeDuTexte(compil);
   assert.equal(heure(x.end), '02:00');
-  assert.equal(x.age_min, '18 ans');
+  assert.equal(x.age_min, 18);
   // Pas une fin de soirée : heure d'entrée, petit matin, plusieurs heures différentes, plage d'une autre nuit.
   assert.equal(finDuTexte({ start: '2026-12-12T22:00:00.000Z', description: 'Entrée gratuite jusqu\'à minuit, puis 10 €.' }), null);
   assert.equal(finDuTexte({ start: '2026-12-12T22:00:00.000Z', description: 'Danse jusqu\'au petit matin.' }), null);
@@ -34,9 +34,9 @@ test('panel7 1 : l\'heure de fin écrite dans le texte est reprise (Kosma, Char 
 });
 
 test('panel7 1 : âge minimum seulement quand le texte le dit', () => {
-  assert.equal(ageDuTexte({ description: 'Dress code club, 18+. Le dernier after de 2026.' }), '18 ans');
-  assert.equal(ageDuTexte({ description: 'Idéal pour les 18‑30 ans qui veulent danser.' }), '');
-  assert.equal(ageDuTexte({ description: 'La soirée est réservée aux adultes à 20 € (tapas & conso).' }), '');
+  assert.equal(ageDuTexte({ description: 'Dress code club, 18+. Le dernier after de 2026.' }), 18);
+  assert.equal(ageDuTexte({ description: 'Idéal pour les 18‑30 ans qui veulent danser.' }), null);
+  assert.equal(ageDuTexte({ description: 'La soirée est réservée aux adultes à 20 € (tapas & conso).' }), null);
 });
 
 test('panel7 1 : sur les données réelles, au moins 15 soirées de la Côte retrouvent leur heure de fin', () => {
