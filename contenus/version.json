@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.14",
+   "date": "2026-12-09",
+   "titre": "Recherche plus juste",
+   "public": [
+    "La recherche donne les mêmes résultats pendant la frappe et après Entrée, comprend « gratuit », les prix, l'italien et l'espagnol, et ne montre que les bars vraiment ouverts.",
+    "Les pages s'ouvrent sur une vraie affiche, les restos fermés l'hiver passent en fin de liste, et la grille de l'accueil n'a plus de trous."
+   ],
+   "notes": "Panel tour 23 (simulé). Correctifs immédiats : /clubs-bars/ (script arrêté sans ancre), noms de profil sans emoji, affiche Magnolia refusée par empreinte. Lot recherche : comprendreRecherche partagée couche / page, lieux ouverts d'après horaires publiés, fourchette de prix, formats de prix par langue, it/es, accessibilité (focus piégé, inert, retour du focus, annonce courte), vignettes 240 px, pistes honnêtes. Lot pages : hors saison en fin (/restaurants/), « À l'affiche » en tête des pages d'agenda, relevé daté sur /partenaires/, heures anglaises « 4 am », grille en colonnes sur l'accueil (ordinateur), /ce-soir/ 609 → 540 Ko, formulaire avec motif."
+  },
+  {
    "numero": "2.07.13",
    "date": "2026-12-09",
    "titre": "Recherche par phrase",
