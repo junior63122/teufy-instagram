@@ -612,6 +612,14 @@ export const TRAD_FIXES = {
     zh: '优惠码、免费入场……Teufy 读者在蔚蓝海岸和瓦尔省的合作场所专享。到场出示 Teufy 即可。',
     ar: 'رموز ترويجية، دخول مجاني… لقرّاء Teufy لدى شركائنا في الكوت دازور والفار. يكفي أن تُظهر Teufy عند وصولك.',
   },
+  // Panel tour 28 (organisateurs : « verre offert » / « free drink » encore dans la carte Visibilité de /partenaires/) : aucun alcool.
+  'Ton avantage (entrée offerte, code promo…) en vedette sur la page Avantages et dans la story à la une « Avantages »': {
+    en: 'Your perk (free entry, promo code…) featured on the Perks page and in the highlighted story “Perks”',
+    it: 'Il tuo vantaggio (ingresso gratuito, codice promo…) in evidenza nella pagina Vantaggi e nella storia in evidenza « Vantaggi »',
+    es: 'Tu ventaja (entrada gratis, código promocional…) destacada en la página de Ventajas y en la historia destacada «Ventajas»',
+    zh: '你的优惠（免费入场、优惠码……）会在“优惠”页面和精选快拍“优惠”中重点展示',
+    ar: 'عرضك (دخول مجاني، رمز ترويجي…) بارز في صفحة المزايا وفي القصة المثبّتة «المزايا»',
+  },
   'Boisson sans alcool offerte': { en: 'Free soft drink', it: 'Analcolico offerto', es: 'Bebida sin alcohol gratis', zh: '赠送无酒精饮品', ar: 'مشروب غير كحولي مجاني' },
   'Ex. : entrée offerte avant minuit sur présentation de Teufy': { en: 'E.g.: free entry before midnight when you show Teufy', it: 'Es.: ingresso gratuito prima di mezzanotte mostrando Teufy', es: 'Ej.: entrada gratis antes de medianoche enseñando Teufy', zh: '例如：出示 Teufy，午夜前免费入场', ar: 'مثال: دخول مجاني قبل منتصف الليل عند إظهار Teufy' },
   "Codes promo et entrées gratuites réservés aux lecteurs de Teufy dans les bars, clubs et activités de la Côte d'Azur et du Var.": {

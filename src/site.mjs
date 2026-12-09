@@ -3273,7 +3273,7 @@ const srcsetHero = (rel, base) => { const v240 = rel.replace(/\.(jpe?g)$/i, '-24
 const blocProchainesHero = (soirees, { t, tr, base, lang, now }) => {
   const l = prochainesHero(soirees, now);
   if (l.length < 3) return '';
-  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(s.debut)}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville">· <bdi>${esc(x)}</bdi></span>` : `<bdi>${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées, le point reste collé à la ville */}</small></span></a>`).join('')}</nav>`;
+  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(s.debut)}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville"><bdi>${esc(x)}</bdi></span>` : `<bdi class="hp-date">${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées ; tour 28 (« · Nice » seul à la ligne) : le point est dessiné par la feuille (::before) et disparaît quand la ville passe sous la date (téléphone) */}</small></span></a>`).join('')}</nav>`;
 };
 // 09/12/2026 (panel tour 10 : « soirées du réveillon dans les... » coupé sur /nouvel-an/) : phrase et nombre de soirées séparés ;
 // sur téléphone, seul le nombre reste visible (jamais de phrase coupée par « … »), la phrase complète reste dans la page.
@@ -3872,7 +3872,7 @@ function pageSorties({ lang, t, tr, base, compte, T, chemin, maj, partenaires, c
     <div class="fiche-corps">
     <div class="sortie-tete">${p.fichier ? `<img class="sortie-logo" src="${base}${esc(p.fichier)}" alt="" width="48" height="48" loading="lazy" decoding="async">` : ''}<div>
     <p class="genre">${esc(tr(SORTIES.categories[p.categorie] || ''))}${p.ville ? ` · ${esc(p.ville)}` : ''}${p.prix ? ` <span class="fiche-prix">${esc(p.prix.replace(/\s+/g, ''))}</span>` : ''}</p>
-    <h3>${esc(p.nom)}</h3></div></div>
+    <h3>${esc(p.nom)}</h3>${p.categorie === 'restaurant' ? ligneCuisine(cuisineDe(p.description), lang) : ''}</div></div>
     ${p.reouverture ? `<p class="petit hors-saison">${esc(t.horsSaison(new Intl.DateTimeFormat(t.locale || 'fr-FR', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`2024-${p.reouverture}T12:00:00Z`))))}</p>` : ''}
     ${p.description ? `<p class="fiche-desc">${esc(tr(p.description))}</p>` : ''}
     ${cleS === 'dates' && p.date_raison ? `<p class="petit">♥ ${esc(tr(p.date_raison))}</p>` : ''}
@@ -4289,6 +4289,19 @@ export function voisinDuSoir(x, now = new Date()) {
   if (P.length && !P.some((p) => p.a <= p.de || p.a > '23:00' || p.a <= '12:00')) return false;
   return true;
 }
+// Panel tour 28 (concurrents : en-tête des pages de lieu sur ordinateur = logo rond qui flotte à gauche, titre décalé de 80 px,
+// moitié droite vide) : le logo passe au-dessus du titre (aligné sur le fil d'Ariane) et la colonne de droite montre la vraie
+// photo du lieu (relue à l'œil, visuelLieuMini), sinon l'affiche officielle de sa prochaine soirée (lien vers la fiche) ; sans
+// l'une ni l'autre, une seule colonne (rien d'inventé).
+const PROCHAINE_ICI = { fr: 'Prochaine soirée ici', en: 'Next party here', it: 'Prossima serata qui', es: 'Próxima fiesta aquí', zh: '这里的下一场派对', ar: 'الحفلة القادمة هنا' };
+export function visuelTeteLieu(l, soirees = [], { t = TXT.fr, base = '', lang = 'fr' } = {}) {
+  const v = visuelLieuMini(l);
+  if (v?.photo) { const src = v.src.replace(/-480\.webp$/, '-800.webp'), ok = existsSync(path.join(ROOT, src));
+    return `<figure class="lieu-visuel"><img src="${base}${esc(ok ? src : v.src)}" alt="${esc(`${LIB_PHOTO_LIEU[lang] || LIB_PHOTO_LIEU.fr} : ${l.nom}`)}" width="800" height="800" loading="lazy" decoding="async"></figure>`; }
+  const s = (soirees || []).find(avecAffiche);
+  if (!s) return '';
+  return `<a class="lieu-visuel lieu-visuel-affiche" href="${base}${pre(lang)}soiree/${esc(s.id)}/">${image(base, s.affiche, { alt: `${t.affiche || ''}${s.nom}`, sizes: '(min-width:900px) 360px, 1px', attrs: `loading="lazy" decoding="async"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}` })}<span>${esc(PROCHAINE_ICI[lang] || PROCHAINE_ICI.fr)} · ${esc(dateCourte(s.debut, t))}</span></a>`;
+}
 function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux, toutes = [] }) {
   const d = l.details || {};
   const H = horairesSoir(l);
@@ -4303,16 +4316,17 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
   const apres = blocApres({ nom: l.nom, coord: coordDe(l), ville: l.ville, tr, base, lang, ctx: { t, tr, base, lang }, sauf: l.nom, horaires: d.horaires || '' });
   const carteL = carteLieu(l, { t, tr, base, lang }, 0);
   const statut = carteL.match(/^\s*<article [^>]*>/)[0].replace('class="fiche-lieu', 'class="fiche-lieu lieu-entete');
+  const visuelTete = visuelTeteLieu(l, soirees, { t, tr, base, lang });
   const corps = `<div class="fiche lieu-page">
   <nav class="ariane"><a href="${base}${pre(lang)}">Teufy</a> › <a href="${base}${pre(lang)}clubs-bars/">${esc(t.lieuxNav)}</a> › <span>${esc(l.nom)}</span></nav>
   ${statut}
-    <div class="lieu-tete">${l.photo ? `<img class="lieu-logo" src="${base}${esc(l.photo)}" alt="${esc(l.nom)}" width="120" height="120">` : ''}<div>
+    <div class="lieu-tete${visuelTete ? ' avec-visuel' : ''}">${l.photo ? `<img class="lieu-logo" src="${base}${esc(l.photo)}" alt="${esc(l.nom)}" width="120" height="120">` : ''}<div class="lieu-tete-texte">
       <p class="genre">${esc(tr(type))}${l.ville ? ` · ${esc(l.ville)}` : ''}${l.partenaire ? badgePartenaire(tr) : ''}</p>
       <h1>${esc(l.nom)}</h1>
       <p class="lieu-statut attente"${H ? '' : ' hidden'}></p>
       ${(() => { const a = avantageDe(l); return a ? `<a class="av-bandeau-lieu av-grand" href="${base}${pre(lang)}avantages/#${esc(slug(`av-${a.partenaire_nom}`))}"><b>${esc(tr('Avantage Teufy'))}</b> ${esc(tr(a.titre))}${a.conditions ? ` <small>· ${esc(tr(a.conditions))}</small>` : ''}</a>` : ''; })()}
       ${desc ? `<p class="chapo"${attrFr(lang, desc)}>${esc(desc)}</p>` : ''}
-      ${(() => { const r = [apres.includes('id="manger"') && ['#manger', tr('Manger en sortant')], apres.includes('id="afters"') && ['#afters', tr('Les afters')], soirees.length && ['#soirees-lieu', tr('Ses soirées')]].filter(Boolean); return r.length ? `<p class="raccourcis-lieu">${r.map(([h, x]) => `<a class="bouton contour" href="${h}">${esc(x)}</a>`).join('')}</p>` : ''; })()}</div></div>
+      ${(() => { const r = [apres.includes('id="manger"') && ['#manger', tr('Manger en sortant')], apres.includes('id="afters"') && ['#afters', tr('Les afters')], soirees.length && ['#soirees-lieu', tr('Ses soirées')]].filter(Boolean); return r.length ? `<p class="raccourcis-lieu">${r.map(([h, x]) => `<a class="bouton contour" href="${h}">${esc(x)}</a>`).join('')}</p>` : ''; })()}</div>${visuelTete}</div>
   </article>
   </div>
   <div class="lieu-grille">
@@ -4444,12 +4458,41 @@ const CORRIGE_LIEU = { fr: "C'est ton adresse ? Corrige la fiche", en: 'Your pla
 export const lienCorrigeLieu = (l, base, lang = 'fr') => { if (base == null || !l?.nom) return ''; const q = new URLSearchParams({ lieu: String(l.nom).slice(0, 120) });
   if (l.ville) q.set('ville', String(l.ville).slice(0, 60)); q.set('motif', 'fiche');
   return `<p class="corrige-lieu"><a href="${base}${pre(lang)}partenaires/?${esc(q.toString())}#contact">${esc(CORRIGE_LIEU[lang] || CORRIGE_LIEU.fr)}</a></p>`; };
+// Panel tour 28 (curieux : fiches « Restaurant · Nice » ou « Dinner spot » sans dire ce qu'on y mange) : type de cuisine lu dans
+// les données qu'on a déjà (description de la fiche, nom ou catégorie de l'adresse), jamais deviné ailleurs ; rien si aucun mot
+// connu. Vocabulaire fermé, traduit à la main.
+export const CUISINES = [
+  [/m[ée]diterran/i, 'Méditerranéen', { en: 'Mediterranean', it: 'Mediterraneo', es: 'Mediterráneo', zh: '地中海菜', ar: 'متوسطي' }],
+  [/\bitali/i, 'Italien', { en: 'Italian', it: 'Italiano', es: 'Italiano', zh: '意大利菜', ar: 'إيطالي' }],
+  [/\bpizz|\bpinsa/i, 'Pizza', { en: 'Pizza', it: 'Pizza', es: 'Pizza', zh: '披萨', ar: 'بيتزا' }],
+  [/asiati/i, 'Asiatique', { en: 'Asian', it: 'Asiatico', es: 'Asiático', zh: '亚洲菜', ar: 'آسيوي' }],
+  [/japon|\bsushi|\bramen/i, 'Japonais', { en: 'Japanese', it: 'Giapponese', es: 'Japonés', zh: '日本料理', ar: 'ياباني' }],
+  [/(?:^|[^a-zà-ÿ])tha[iï](?![a-zà-ÿ])|tha[iï]lan/i, 'Thaï', { en: 'Thai', it: 'Thailandese', es: 'Tailandés', zh: '泰国菜', ar: 'تايلاندي' }],
+  [/vietnam/i, 'Vietnamien', { en: 'Vietnamese', it: 'Vietnamita', es: 'Vietnamita', zh: '越南菜', ar: 'فيتنامي' }],
+  [/\bchinois/i, 'Chinois', { en: 'Chinese', it: 'Cinese', es: 'Chino', zh: '中餐', ar: 'صيني' }],
+  [/\bindien/i, 'Indien', { en: 'Indian', it: 'Indiano', es: 'Indio', zh: '印度菜', ar: 'هندي' }],
+  [/libanais/i, 'Libanais', { en: 'Lebanese', it: 'Libanese', es: 'Libanés', zh: '黎巴嫩菜', ar: 'لبناني' }],
+  [/mexica/i, 'Mexicain', { en: 'Mexican', it: 'Messicano', es: 'Mexicano', zh: '墨西哥菜', ar: 'مكسيكي' }],
+  [/\btapas/i, 'Tapas', { en: 'Tapas', it: 'Tapas', es: 'Tapas', zh: '西班牙小吃', ar: 'تاباس' }],
+  [/\bburger/i, 'Burgers', { en: 'Burgers', it: 'Hamburger', es: 'Hamburguesas', zh: '汉堡', ar: 'برغر' }],
+  [/\bkebab/i, 'Kebab', { en: 'Kebab', it: 'Kebab', es: 'Kebab', zh: '烤肉卷', ar: 'كباب' }],
+  [/ni[çc]ois|proven[çc]al/i, 'Niçois et provençal', { en: 'Niçoise and Provençal', it: 'Nizzardo e provenzale', es: 'Nizardo y provenzal', zh: '尼斯及普罗旺斯菜', ar: 'نيسي وبروفنسالي' }],
+  [/poissons?\b|fruits de mer|crustac/i, 'Poisson et fruits de mer', { en: 'Fish and seafood', it: 'Pesce e frutti di mare', es: 'Pescado y marisco', zh: '鱼和海鲜', ar: 'سمك ومأكولات بحرية' }],
+  [/v[ée]g[ée]tari|\bvegan|v[ée]g[ée]talien/i, 'Végétarien', { en: 'Vegetarian', it: 'Vegetariano', es: 'Vegetariano', zh: '素食', ar: 'نباتي' }],
+  [/cr[êe]pe/i, 'Crêpes', { en: 'Crêpes', it: 'Crêpes', es: 'Crepes', zh: '可丽饼', ar: 'كريب' }],
+];
+export const cuisineDe = (...textes) => { const t = textes.filter(Boolean).join(' '); return CUISINES.filter(([re]) => re.test(t)).map(([, fr]) => fr).slice(0, 2); };
+export const cuisineTexte = (liste, lang = 'fr') => liste.map((fr) => (lang === 'fr' ? fr : CUISINES.find((c) => c[1] === fr)?.[2]?.[lang] || fr)).join(' · ');
+const ligneCuisine = (liste, lang) => (liste.length ? `<p class="cuisine-type">${esc(cuisineTexte(liste, lang))}</p>` : '');
+// Adresse de nuit (manger tard, resto du soir) : la catégorie dit déjà « Pizzeria », « Snack »… ; le nom complète une catégorie vague
+// (« Restaurant » : « Crousty Thaï » → Thaï). Jamais la même chose deux fois.
+export const cuisineTardive = (l) => (/^(restaurant|)$/i.test(l?.categorie || '') ? cuisineDe(l?.nom) : cuisineDe(l?.nom).filter((c) => !sansAccent(l.categorie).toLowerCase().includes(sansAccent(c).toLowerCase().slice(0, 4))));
 const carteTardive = (l, tr, i, lang = 'fr', id = '', base = null) => { const H = lireHoraires(l.horaires); const carte = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent([l.nom, l.adresse, l.ville].filter(Boolean).join(', '))}`;
   const ic = icoTard(l);
   return `<article class="fiche-lieu fiche-tard cat-${ic.k}"${id ? ` id="${esc(id)}"` : ''} style="--i:${i % 8}" data-type="${esc(l.type)}" data-ville="${esc(slug(l.ville || ''))}" data-ville-nom="${esc(l.ville || '')}"${(() => { const c = coordDe(l); return c ? ` data-lat="${c[0]}" data-lng="${c[1]}"` : ''; })()}${H ? ` data-horaires='${jsonAttr(H.plages)}'` : ''}${l.fermetures ? ` data-ferme='${jsonAttr(l.fermetures)}'` : ''}${l.ouvertures ? ` data-ouvre='${jsonAttr(l.ouvertures)}'` : ''}>${base != null ? bandeauPhotoAdresse(l, base, lang) : '' /* panel tour 21 : photo validée, page /manger-tard/ */}
   <div class="fiche-corps">
   ${'' /* Panel tour 14 (curieux : 39 adresses, 0 photo, une grande bande avec une icône vide) : liste compacte, sans bandeau ; type de
-     cuisine et ville en tête, l'heure de fermeture et l'adresse dessous. */}<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true">${ic.svg}</span>${esc(tr(l.categorie || (l.type === 'after' ? 'After' : 'Manger tard')))}${l.ville ? ` · ${esc(l.ville)}` : ''}</p><h3>${esc(l.nom)}</h3>
+     cuisine et ville en tête, l'heure de fermeture et l'adresse dessous. */}<p class="genre tard-genre"><span class="tard-ico" aria-hidden="true">${ic.svg}</span>${esc(tr(l.categorie || (l.type === 'after' ? 'After' : 'Manger tard')))}${l.ville ? ` · ${esc(l.ville)}` : ''}</p><h3>${esc(l.nom)}</h3>${ligneCuisine(cuisineTardive(l), lang)}
   <p class="lieu-statut" hidden></p>
   ${l.adresse ? `<p class="tard-adresse">${esc(l.adresse)}</p>` : ''}
   <p class="tard-horaires">${ICO_INFO.horaires}${esc(horairesLangue(l.horaires, lang))} · <a href="${esc(l.source)}" target="_blank" rel="noopener"${ariaNom(TXT[lang]?.ariaSource, l.nom)}>${esc(tr('source'))}</a></p>
@@ -4907,19 +4950,25 @@ export const releveDu = (date, lang = 'fr', loc = 'fr-FR') => (/^\d{4}-\d{2}-\d{
 // Premium est suivie de la forme du bilan, sans aucun chiffre (ni promis ni d'exemple) : les trois mesures de la formule
 // (config.json, source de vérité : portée, likes, enregistrements), pour chaque contenu publié pour le partenaire, chaque mois,
 // tirées des statistiques Instagram du compte Teufy. Tableau modèle aux cases vides (« — »).
+// Panel tour 28 (organisateurs : « ni quand, ni comment ») : le bilan dit QUAND il arrive (une fois par mois, pour les contenus du
+// mois), sous quelle FORME (ce tableau, chiffres d'Instagram sans retouche) et par quel CANAL (e-mail ou message Instagram, les deux
+// moyens de contact de Teufy). Aucune date fixe ni aucun chiffre promis. Sur téléphone il suit la carte Premium (avant Visibilité) ;
+// le tableau se lit en fiches à 360 px (plus de « POR-TÉE » coupé : aucune césure dans les titres de colonnes).
 export const BILAN_PREMIUM = {
-  fr: { h: 'Ton bilan Premium, concrètement', p: "Chaque mois, pour chaque contenu publié pour toi sur le compte Teufy, les statistiques relevées sur Instagram, sans retouche :", cols: ['Contenu', 'Date', 'Portée', 'Likes', 'Enregistrements'], lignes: ['Post ou reel dédié', 'Stories dédiées'], note: 'Modèle de présentation, cases vides : aucun chiffre n\'est promis à l\'avance.' },
-  en: { h: 'Your Premium report, in practice', p: 'Every month, for each piece of content published for you on the Teufy account, the statistics taken from Instagram, untouched:', cols: ['Content', 'Date', 'Reach', 'Likes', 'Saves'], lignes: ['Dedicated post or reel', 'Dedicated stories'], note: 'Layout template with empty cells: no figure is promised in advance.' },
-  it: { h: 'Il tuo resoconto Premium, in concreto', p: 'Ogni mese, per ogni contenuto pubblicato per te sull\'account Teufy, le statistiche rilevate su Instagram, senza ritocchi:', cols: ['Contenuto', 'Data', 'Copertura', 'Mi piace', 'Salvataggi'], lignes: ['Post o reel dedicato', 'Storie dedicate'], note: 'Modello di presentazione, caselle vuote: nessuna cifra è promessa in anticipo.' },
-  es: { h: 'Tu informe Premium, en concreto', p: 'Cada mes, para cada contenido publicado para ti en la cuenta de Teufy, las estadísticas tomadas de Instagram, sin retoques:', cols: ['Contenido', 'Fecha', 'Alcance', 'Me gusta', 'Guardados'], lignes: ['Post o reel dedicado', 'Historias dedicadas'], note: 'Modelo de presentación con casillas vacías: no se promete ninguna cifra de antemano.' },
-  zh: { h: 'Premium 月度报告的具体内容', p: '每个月，针对在 Teufy 账号上为你发布的每条内容，提供 Instagram 上的原始统计数据，不做任何修改：', cols: ['内容', '日期', '覆盖人数', '点赞', '收藏'], lignes: ['专属帖子或 Reel', '专属快拍'], note: '展示模板，格子为空：不预先承诺任何数字。' },
-  ar: { h: 'تقرير Premium بشكل ملموس', p: 'كل شهر، لكل محتوى يُنشر لك على حساب Teufy، الإحصاءات المأخوذة من إنستغرام كما هي دون تعديل:', cols: ['المحتوى', 'التاريخ', 'الوصول', 'الإعجابات', 'الحفظ'], lignes: ['منشور أو ريل مخصص', 'قصص مخصصة'], note: 'نموذج عرض بخانات فارغة: لا نعد بأي رقم مسبقًا.' },
+  fr: { h: 'Ton bilan Premium, concrètement', p: 'Pour chaque contenu publié pour toi sur le compte Teufy, les statistiques relevées sur Instagram, sans retouche :', quand: [['Quand', 'Chaque mois, pour les contenus publiés dans le mois.'], ['Sous quelle forme', 'Ce tableau, rempli avec les chiffres d\'Instagram.'], ['Par où', 'Par e-mail ou en message Instagram, au choix.']], cols: ['Contenu', 'Date', 'Portée', 'Likes', 'Enregistrements'], lignes: ['Post ou reel dédié', 'Stories dédiées'], note: 'Modèle de présentation, cases vides : aucun chiffre n\'est promis à l\'avance.' },
+  en: { h: 'Your Premium report, in practice', p: 'For each piece of content published for you on the Teufy account, the statistics taken from Instagram, untouched:', quand: [['When', 'Once a month, for the content published that month.'], ['What it looks like', 'This table, filled in with the Instagram figures.'], ['How you get it', 'By email or Instagram message, your choice.']], cols: ['Content', 'Date', 'Reach', 'Likes', 'Saves'], lignes: ['Dedicated post or reel', 'Dedicated stories'], note: 'Layout template with empty cells: no figure is promised in advance.' },
+  it: { h: 'Il tuo resoconto Premium, in concreto', p: 'Per ogni contenuto pubblicato per te sull\'account Teufy, le statistiche rilevate su Instagram, senza ritocchi:', quand: [['Quando', 'Una volta al mese, per i contenuti pubblicati nel mese.'], ['In che forma', 'Questa tabella, compilata con i dati di Instagram.'], ['Come lo ricevi', 'Via e-mail o messaggio Instagram, a tua scelta.']], cols: ['Contenuto', 'Data', 'Copertura', 'Mi piace', 'Salvataggi'], lignes: ['Post o reel dedicato', 'Storie dedicate'], note: 'Modello di presentazione, caselle vuote: nessuna cifra è promessa in anticipo.' },
+  es: { h: 'Tu informe Premium, en concreto', p: 'Para cada contenido publicado para ti en la cuenta de Teufy, las estadísticas tomadas de Instagram, sin retoques:', quand: [['Cuándo', 'Una vez al mes, para los contenidos publicados ese mes.'], ['En qué forma', 'Esta tabla, rellenada con las cifras de Instagram.'], ['Cómo lo recibes', 'Por correo electrónico o mensaje de Instagram, como prefieras.']], cols: ['Contenido', 'Fecha', 'Alcance', 'Me gusta', 'Guardados'], lignes: ['Post o reel dedicado', 'Historias dedicadas'], note: 'Modelo de presentación con casillas vacías: no se promete ninguna cifra de antemano.' },
+  zh: { h: 'Premium 月度报告的具体内容', p: '针对在 Teufy 账号上为你发布的每条内容，提供 Instagram 上的原始统计数据，不做任何修改：', quand: [['什么时候', '每月一次，涵盖当月发布的内容。'], ['什么形式', '就是这张表，填入 Instagram 的数据。'], ['怎么收到', '通过电子邮件或 Instagram 私信，由你选择。']], cols: ['内容', '日期', '覆盖人数', '点赞', '收藏'], lignes: ['专属帖子或 Reel', '专属快拍'], note: '展示模板，格子为空：不预先承诺任何数字。' },
+  ar: { h: 'تقرير Premium بشكل ملموس', p: 'لكل محتوى يُنشر لك على حساب Teufy، الإحصاءات المأخوذة من إنستغرام كما هي دون تعديل:', quand: [['متى', 'مرة في الشهر، عن المحتوى المنشور خلال الشهر.'], ['بأي شكل', 'هذا الجدول، مملوءًا بأرقام إنستغرام.'], ['كيف يصلك', 'عبر البريد الإلكتروني أو رسالة على إنستغرام، حسب اختيارك.']], cols: ['المحتوى', 'التاريخ', 'الوصول', 'الإعجابات', 'الحفظ'], lignes: ['منشور أو ريل مخصص', 'قصص مخصصة'], note: 'نموذج عرض بخانات فارغة: لا نعد بأي رقم مسبقًا.' },
 };
 export const blocBilanPremium = (f, lang = 'fr') => {
   if (!f || !(f.points || []).some((x) => /bilan/i.test(x))) return '';
   const B = BILAN_PREMIUM[lang] || BILAN_PREMIUM.fr;
-  return `<div class="bilan-premium"><h3>${esc(B.h)}</h3><p>${esc(B.p)}</p>
-    <div class="bilan-table"><table><thead><tr>${B.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${B.lignes.map((l) => `<tr><th scope="row">${esc(l)}</th>${B.cols.slice(1).map(() => '<td>—</td>').join('')}</tr>`).join('')}</tbody></table></div>
+  return `<div class="bilan-premium" id="bilan"><h3>${esc(B.h)}</h3>
+    <dl class="bilan-quand">${B.quand.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+    <p>${esc(B.p)}</p>
+    <div class="bilan-table"><table><thead><tr>${B.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${B.lignes.map((l) => `<tr><th scope="row">${esc(l)}</th>${B.cols.slice(1).map((c) => `<td data-label="${esc(c)}">—</td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <p class="bilan-note">${esc(B.note)}</p></div>`;
 };
 const blocTarifs = ({ tr, T, base, lang, t }) => {
@@ -4949,8 +4998,7 @@ const blocTarifs = ({ tr, T, base, lang, t }) => {
   return `<section class="bloc-large tarifs" id="tarifs">
   <h2>${tr('Nos <em>formules</em> et tarifs')}</h2>
   ${preuves.length ? `<ul class="tarifs-preuves" style="--n:${preuves.length === 4 ? 2 : Math.min(3, preuves.length)}">${preuves.map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('')}</ul>` : ''}
-  <div class="abos">${abos.map(abo).join('')}</div>
-  ${blocBilanPremium(F('premium'), lang)}
+  <div class="abos">${abos.map(abo).join('')}${blocBilanPremium(F('premium'), lang) /* panel tour 28 : dans la grille, juste après Premium sur téléphone */}</div>
   ${unites.length ? `<h3 class="tarifs-sous">${esc(tr('Sans abonnement'))}</h3><div class="unites">${unites.map(unite).join('')}</div>` : ''}
   ${F('gratuit') ? `<p class="offre-gratuite">${esc(tr("Pas de budget ? L'ajout de ta soirée dans l'agenda du site reste gratuit."))} <a href="#contact">${esc(tr('Envoyer ma soirée'))} →</a></p>` : ''}
   ${C.etapes?.length ? `<ol class="tarifs-etapes">${C.etapes.map((e, k) => `<li><b>${k + 1}</b><span>${esc(tr(e))}</span></li>`).join('')}</ol>` : ''}
@@ -5559,6 +5607,8 @@ export const ACCROCHE_PREMIUM = 'Pour être vu plus souvent, avec un bilan chiff
 export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); return /remplir (ta|votre|la) salle|salle (pleine|comble)|complet|pack your/i.test(a) ? ACCROCHE_PREMIUM : a; };
 // 08/12/2026 (directeur : plus aucune invitation en collaboration Instagram) : un point de formule qui promet une publication
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
-export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
+// Panel tour 28 (organisateurs : « verre offert » dans la carte Visibilité) : jamais d'alcool offert dans un point de formule.
+export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy')
+  .replace(/\b(verre|shooter|shot|cocktail|coupe)s? offert?s?/gi, 'entrée offerte');
 
 export const pourTests = { pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };

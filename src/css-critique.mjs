@@ -49,9 +49,15 @@ export function selecteurTestable(sel) {
 // jamais. Ces règles sont donc TOUJOURS gardées dans chaque modèle (le bandeau prend sa place réservée dès le 1er affichage).
 export const TOUJOURS_CRITIQUE = /(?:^|[\s,>+~(])(?:html\.pl\b|\.pl-place\b|\.propose-langue\b)/;
 
+// Panel tour 28 (curieux : accueil 458 Ko, feuille critique 53 Ko dans chaque page) : une règle qui ne sert qu'au survol, à l'appui
+// ou au focus clavier (:hover, :active, :focus-visible, .appui sur CHAQUE sélecteur de la liste) ne change rien au 1er affichage :
+// elle reste dans la feuille complète (chargée tout de suite), plus dans la page.
+export const seulementInteraction = (sel) => splitSelecteurs(sel).every((x) => /:(?:hover|active|focus-visible)\b|\.appui\b/.test(x));
+const splitSelecteurs = (sel) => { const out = []; let d = 0, cur = ''; for (const c of String(sel)) { if (c === '(' || c === '[') d++; else if (c === ')' || c === ']') d--; if (c === ',' && !d) { out.push(cur); cur = ''; } else cur += c; } out.push(cur); return out; };
 export function cssCritique(css, cles) {
   const noeuds = decouperCss(css), gardes = new Set(cles || []);
   for (const n of noeuds) if (n.type === 'regle' && TOUJOURS_CRITIQUE.test(n.sel)) gardes.add(cleRegle(n));
+  for (const n of noeuds) if (n.type === 'regle' && seulementInteraction(n.sel) && !TOUJOURS_CRITIQUE.test(n.sel)) gardes.delete(cleRegle(n));
   const regles = noeuds.filter((n) => n.type === 'regle' && gardes.has(cleRegle(n)));
   const anims = new Set(regles.flatMap((n) => [...n.texte.matchAll(/animation(?:-name)?:([^;}]+)/g)].flatMap((m) => m[1].split(/[\s,]+/))));
   const garder = (n) => (n.type === 'regle' ? gardes.has(cleRegle(n))

@@ -132,8 +132,6 @@ img.hero-photo{animation:zoom 22s ease-in-out infinite alternate}
 @keyframes feuille{from{transform:translateY(100%)}to{transform:none}}
 
 /* carte interactive */
-.carte-soirees{margin-top:18px;position:relative}
-.carte-vide{position:absolute;inset:auto 16px 16px;background:var(--nuit2);padding:12px 16px;border-radius:12px;z-index:500}
 .repere{width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--corail);border:3px solid var(--creme);box-shadow:0 6px 16px #000a;display:flex;align-items:center;justify-content:center}
 .repere b{transform:rotate(45deg);color:var(--nuit);font:800 .8125rem var(--texte)}
 .repere.approx{opacity:.75;border-style:dashed}
@@ -261,7 +259,6 @@ footer a{color:inherit}
 .saut:focus{top:8px}
 .loupe{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1.5px solid #ffffff33;transition:background .2s}
 .loupe:hover{background:#ffffff14}
-
 
 /* recherche */
 .recherche{position:relative;display:flex;align-items:center;gap:10px;background:var(--nuit2);border:1.5px solid #ffffff2a;border-radius:999px;padding:0 8px 0 16px;transition:border-color .2s,box-shadow .2s}
@@ -496,7 +493,6 @@ a.vitrine-item:hover{transform:translateY(-3px);border-color:var(--corail)}
 .vitrine-item span{display:flex;flex-direction:column;min-width:0}
 .vitrine-item strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vitrine-item small{opacity:.7}
-.lieu-initiale{width:56px;height:56px;border-radius:50%;flex:none;background:var(--corail);color:var(--nuit);display:flex;align-items:center;justify-content:center;font-family:var(--titre);font-size:1.625rem}
 .carte-texte.tendance{border-color:#ff5a3c66}
 .puce.actif{background:var(--creme);color:var(--nuit)}
 .diaporama img[data-src]:not([src]){visibility:hidden}
@@ -597,7 +593,6 @@ details.filtre>.groupe{position:absolute;top:calc(100% + 8px);inset-inline-start
 .affiche-fiche{position:relative;aspect-ratio:4/5}
 .pro.sans-photo{min-height:220px;background:radial-gradient(90% 90% at 100% 0%,#ff5a3c55,transparent 60%),var(--nuit2);border:1px solid #ffffff1a}
 .pro.sans-photo::after{display:none}
-.pro-icone{position:absolute;top:20px;inset-inline-start:20px;font-style:normal;font-size:2.75rem;line-height:1}
 /* Écrans tactiles : pas d'effets de survol (la carte ne bouge pas sous le doigt, le cœur reste sous le pouce). */
 @media(hover:none){
   .carte:hover,.carte-texte:hover,.actu:hover,a.vitrine-item:hover,.logos a:hover,.bouton:hover,.portrait:hover,.hero-media:hover{transform:none}
@@ -667,7 +662,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .fiche-banniere{position:relative;isolation:isolate;height:132px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(90% 120% at 100% 0%,#ff5a3c55,transparent 60%),radial-gradient(90% 120% at 0% 100%,#6b3cff40,transparent 60%),#16161c}
 .fiche-banniere::before{content:"";position:absolute;inset:-30px;z-index:-1;background:var(--fond) center/cover;filter:blur(28px) saturate(1.4);opacity:.55}
 .fiche-banniere img{width:88px;height:88px;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 0 3px var(--nuit2),0 0 0 5px #ffffff30,0 12px 30px #0008}
-.fiche-banniere .lieu-initiale{width:88px;height:88px;font-size:2.5rem}
 .fiche-corps{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;flex:1}
 .fiche-lieu h3{font-size:1.6875rem}
 .fiche-prix{display:inline-block;white-space:nowrap;margin-inline-start:6px;padding:1px 8px;border-radius:999px;background:#ffffff14;color:var(--creme);letter-spacing:0}
@@ -727,17 +721,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .teufy-pop.maplibregl-popup-anchor-right .maplibregl-popup-tip{border-left-color:var(--nuit2)}
 .teufy-pop .maplibregl-popup-close-button{color:var(--creme);font-size:1.375rem;width:34px;height:34px;right:4px;top:4px;border-radius:50%}
 .teufy-pop .maplibregl-popup-close-button:hover{background:#ffffff14}
-.pop .pop-lieu{font:700 .75rem var(--texte);letter-spacing:.14em;text-transform:uppercase;color:var(--corail);margin:0 30px 6px 0}
-.pop .pop-soiree{padding:10px 0;border-top:1px solid #ffffff14}
-.pop .pop-soiree:first-of-type{border-top:0;padding-top:2px}
-.pop .pop-titre{display:block;font-family:var(--titre);font-weight:800;font-stretch:80%;font-size:1.3125rem;line-height:1.05;color:var(--creme);text-decoration:none}
-.pop .pop-titre:hover{color:var(--corail)}
-.pop .pop-quand{font-size:0.8125rem;opacity:.7;margin:4px 0 8px}
-.pop .pop-actions{display:flex;gap:8px;flex-wrap:wrap}
-.pop .pop-billets{background:var(--corail);color:var(--nuit);font-weight:800;font-size:0.8125rem;padding:7px 14px;border-radius:999px;text-decoration:none}
-.pop .pop-voir{color:var(--creme);font-weight:700;font-size:0.8125rem;padding:7px 12px;border-radius:999px;border:1px solid #ffffff2e;text-decoration:none}
-.pop .pop-voir:hover,.pop .pop-billets:hover{filter:brightness(1.1)}
-.pop .pop-approx{font-size:0.75rem;opacity:.6;margin-top:8px}
 .mini-carte{height:240px;margin:14px 0 8px;border-radius:18px;overflow:hidden;border:1px solid #ffffff1a;background:#17151d;isolation:isolate}
 .repere.seul{background:var(--corail)}
 .liens-legaux{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding-top:20px;border-top:1px solid #ffffff1a}
@@ -746,9 +729,8 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .lieu-soirees a{display:block;padding:8px 12px;border-radius:12px;background:#ff5a3c1a;border:1px solid #ff5a3c40;color:var(--creme);font-weight:700;font-size:0.875rem;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lieu-soirees a::before{content:"♪ ";color:var(--corail)}
 .lieu-soirees a:hover{background:var(--corail);color:var(--nuit)}
-.leaflet-zone{position:relative;height:min(72vh,640px);border-radius:20px;overflow:hidden;background:#0b0b0f;border:1px solid #ffffff1a}
-.leaflet-zone.maplibregl-map,.mini-carte.maplibregl-map{background:#0b0b0f}
-.leaflet-zone::after,.mini-carte::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;background:radial-gradient(60% 70% at 100% 0%,#ff5a3c26,transparent 65%),radial-gradient(60% 70% at 0% 100%,#6b3cff2e,transparent 65%)}
+.mini-carte.maplibregl-map{background:#0b0b0f}
+.mini-carte::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;background:radial-gradient(60% 70% at 100% 0%,#ff5a3c26,transparent 65%),radial-gradient(60% 70% at 0% 100%,#6b3cff2e,transparent 65%)}
 .lieu-infos{display:grid;gap:6px;margin:4px 0;padding:12px 14px;border-radius:14px;background:#ffffff08;border:1px solid #ffffff12}
 .lieu-infos div{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:baseline}
 .lieu-infos dt{font-size:0.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#b8b2a8;white-space:nowrap}
@@ -788,10 +770,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 }
 
 /* Page d'une soirée sur téléphone : infos en blocs compacts, barre « Billets » toujours à portée, conditions repliées */
-.promo-conditions summary{cursor:pointer;font-size:0.8125rem;font-weight:700;opacity:.75;list-style:none;margin-top:6px}
-.promo-conditions summary::before{content:"＋ "}
-.promo-conditions[open] summary::before{content:"− "}
-.promo-conditions p{margin-top:6px}
 .barre-billets{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:31;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#16161ce6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 18px 40px #000b;animation:monteBas .3s var(--doux)}
 .barre-billets[hidden]{display:none}
 .barre-billets div{display:flex;flex-direction:column;line-height:1.15}
@@ -813,7 +791,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
   .y-aller li{font-size:0.9062rem;padding:8px 0}
   .y-aller li:nth-child(n+4){display:none}
   .y-aller.tout li{display:flex}
-  .page-soiree-fin{height:84px}
   /* « Le même soir », « Dans le même style » : liste compacte, petite affiche à gauche */
   .similaires .grille{gap:10px}
   .similaires .carte{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:stretch;border-radius:16px}
@@ -859,8 +836,6 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .icone-rond{width:48px;height:48px;border-radius:50%;border:1.5px solid #ffffff33;background:var(--nuit2);color:var(--creme);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;touch-action:manipulation;transition:transform .2s var(--doux),border-color .2s;flex:none}
 .icone-rond:hover{border-color:var(--creme)}.icone-rond:active{transform:scale(.92)}
 .icone-rond:focus-visible{outline:2px solid var(--corail);outline-offset:3px}
-.chiffres-entreprise{grid-template-columns:repeat(2,1fr)}
-.chiffres-entreprise strong{font-size:clamp(1.875rem,6vw,3.125rem)}
 .modele{list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:10px}
 @media(min-width:760px){.modele{grid-template-columns:repeat(3,1fr)}}
 .modele li{background:var(--nuit2);border:1px solid #ffffff1a;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
@@ -976,17 +951,10 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .code-economie small b{color:var(--creme)}
 /* Soirée sans affiche : vraie image du lieu (logo / photo officielle) au centre de la vignette */
 .vignette.avec-lieu{justify-content:flex-end}
-.vignette-lieu{position:absolute;top:22%;left:50%;transform:translate(-50%,-30%);width:42%;max-width:150px;aspect-ratio:1;height:auto;object-fit:cover;border-radius:50%;border:3px solid #ffffffd9;box-shadow:0 18px 40px #000a}
-.affiche-fiche .vignette-lieu{top:30%;max-width:200px}
 /* Dernier recours : vraie photo (libre) de la ville, assombrie, sous le texte de la vignette */
 .vignette-ville{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.55);z-index:0}
 .vignette.avec-ville::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,transparent 30%,#0b0b0fd9 85%),radial-gradient(120% 90% at 100% 0%,var(--a),transparent 55%);opacity:.85;mix-blend-mode:normal}
-.vignette.avec-ville .vignette-lieu{z-index:1}
-.credit-photo{font-size:0.75rem;color:#bdb6aa;margin:6px 0 0}
-.credit-photo a{color:inherit}
 /* Lieu sans logo : vraie photo (libre) de sa ville en bannière, nette et assombrie, avec l'initiale du lieu */
-.fiche-banniere.banniere-ville::before{inset:0;filter:brightness(.62) saturate(1.05);opacity:1}
-.vignette-lieu,.affiche-fiche .vignette-lieu{max-width:110px}
 /* 5 chiffres : 2 colonnes sur mobile (le dernier prend toute la largeur), 5 sur grand écran */
 @media(max-width:759px){.chiffres-teufy li:last-child:nth-child(odd){grid-column:1/-1}}
 .chiffres-teufy strong{white-space:nowrap;overflow-wrap:normal;font-size:clamp(1.625rem,3.6vw,2.625rem)}
@@ -1044,7 +1012,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 @media(max-width:640px){.form-contact{padding:16px;gap:12px;grid-template-columns:1fr}}
 .cta .bouton svg{vertical-align:-3px;margin-inline-end:8px}
 .bloc-large>.grille{content-visibility:auto;contain-intrinsic-size:auto 1200px}
-.faq,.faq-groupe,#sources,.contact-pro{content-visibility:visible}
+.faq,#sources,.contact-pro{content-visibility:visible}
 /* Carrousels : pas de barre de défilement grise ; flèches rondes sur ordinateur, fondu à droite s'il reste des cartes. */
 .rangee,.photos{scrollbar-width:none}
 .rangee::-webkit-scrollbar,.photos::-webkit-scrollbar{display:none}
@@ -1172,7 +1140,6 @@ html.arrive::before{animation:arrive .5s var(--doux) both}
 .nav-villes{display:none}
 @media(min-width:1100px){
   .nav{overflow:visible}
-  .nav .nav-ville{display:none}
   .nav-villes{display:block;position:relative;flex:none}
   .nav-villes summary{list-style:none;cursor:pointer;font-weight:700;font-size:0.875rem;padding:6px 12px;border-radius:999px;opacity:.85;display:flex;align-items:center;gap:6px;transition:background .2s,opacity .2s}
   .nav-villes summary::-webkit-details-marker{display:none}
@@ -1212,6 +1179,22 @@ html.arrive::before{animation:arrive .5s var(--doux) both}
 .lieu-bloc .grille{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .lieu-adresse{opacity:.85;margin-top:10px}
 @media(max-width:600px){.lieu-tete{flex-direction:column;align-items:flex-start}.lieu-logo{width:92px;height:92px}}
+/* Panel tour 28 (concurrents : logo qui flotte au milieu à gauche, titre décalé de 80 px, moitié droite vide) : le logo est au-dessus
+   du titre, tout est aligné sur le fil d'Ariane ; à droite, la vraie photo du lieu ou l'affiche de sa prochaine soirée (ordinateur
+   seulement : sur téléphone, les soirées suivent juste en dessous). */
+.lieu-tete{flex-direction:column;align-items:flex-start;gap:14px}
+.lieu-tete-texte{min-width:0;width:100%}
+.lieu-visuel{display:none}
+@media(min-width:900px){
+  .lieu-tete.avec-visuel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);grid-template-areas:"logo visuel" "texte visuel";grid-template-rows:auto 1fr;column-gap:48px;row-gap:14px;align-items:start}
+  .lieu-tete.avec-visuel>.lieu-logo{grid-area:logo}
+  .lieu-tete.avec-visuel>.lieu-tete-texte{grid-area:texte}
+  .lieu-tete.avec-visuel>.lieu-visuel{grid-area:visuel;display:block;margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #ffffff1f,0 30px 60px -30px #000}
+  .lieu-tete .lieu-visuel img{display:block;width:100%;height:auto;max-height:440px;aspect-ratio:4/5;object-fit:cover;border-radius:0;background:#ffffff0d}
+  .lieu-tete .lieu-visuel-affiche img{object-fit:contain;background:#0b0b0f}
+  .lieu-visuel-affiche span{position:absolute;inset-inline:10px;bottom:10px;padding:6px 10px;border-radius:999px;background:#0b0b0fd9;color:var(--creme);font-size:0.8125rem;font-weight:700;text-align:center}
+  .lieu-visuel-affiche{color:inherit;text-decoration:none}
+  .lieu-visuel-affiche:hover span,.lieu-visuel-affiche:focus-visible span{background:var(--corail);color:var(--nuit)}}
 /* Temps forts : bandeau sous le menu */
 .bandeau-saison{display:flex;justify-content:center;align-items:center;gap:8px;padding:7px 16px;background:linear-gradient(90deg,#ff5a3c,#ff8a3c);color:var(--nuit);font-weight:700;font-size:0.8125rem;line-height:19.5px;text-decoration:none;text-align:center}
 .bandeau-saison:hover{filter:brightness(1.08)}
@@ -1225,19 +1208,13 @@ html[data-saison=noel] .bandeau-saison{background:linear-gradient(90deg,#c8102e,
 html[data-saison=halloween] .bandeau-saison{background:linear-gradient(90deg,#ff7a00,#6b2fb3);color:#fff}
 html[data-saison=nouvel-an] .bandeau-saison{background:linear-gradient(90deg,#d4af37,#f6e27a);color:var(--nuit)}
 html[data-saison=saint-valentin] .bandeau-saison{background:linear-gradient(90deg,#ff3c6e,#ff8fab);color:#fff}
-/* Noël (08/12/2026) : guirlande d'ampoules qui scintillent (deux séries en alternance), flocons dessinés, neige sur la photo. */
-.guirlande{position:absolute;left:0;right:0;bottom:-15px;height:20px;pointer-events:none;z-index:1;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='128' height='20'><path d='M0 3Q16 11 32 3T64 3T96 3T128 3' fill='none' stroke='%23556b55' stroke-width='1.2'/></svg>") repeat-x 0 0/128px 20px}
-.guirlande::before,.guirlande::after{content:"";position:absolute;inset:0;background:repeat-x 0 0/128px 20px;animation:scintille 1.8s ease-in-out infinite alternate}
-.guirlande::before{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='128' height='20'><circle cx='16' cy='13.5' r='7' fill='%23ff3b3b' opacity='.22'/><rect x='14.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='16' cy='13.5' rx='2.6' ry='3.8' fill='%23ff3b3b'/><circle cx='80' cy='13.5' r='7' fill='%2333d17a' opacity='.22'/><rect x='78.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='80' cy='13.5' rx='2.6' ry='3.8' fill='%2333d17a'/></svg>")}
-.guirlande::after{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='128' height='20'><circle cx='48' cy='13.5' r='7' fill='%23ffd34d' opacity='.22'/><rect x='46.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='48' cy='13.5' rx='2.6' ry='3.8' fill='%23ffd34d'/><circle cx='112' cy='13.5' r='7' fill='%234db8ff' opacity='.22'/><rect x='110.5' y='7' width='3' height='2.5' rx='.5' fill='%23777'/><ellipse cx='112' cy='13.5' rx='2.6' ry='3.8' fill='%234db8ff'/></svg>");animation-delay:-.9s}
-@keyframes scintille{from{opacity:.35}to{opacity:1}}
+/* Noël (08/12/2026) : flocons dessinés, neige sur la photo (guirlande d'ampoules retirée, voir plus bas). */
 html[data-saison=noel] .hero-media::before{content:"";position:absolute;left:0;right:0;top:-1px;height:28px;z-index:3;pointer-events:none;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='28' viewBox='0 0 160 28'><path d='M0 0H160V12C150 12 148 20 140 20S128 13 118 14 104 24 94 23 82 13 70 14 58 22 46 21 36 12 26 13 12 22 0 16Z' fill='%23f7f9ff'/><circle cx='94' cy='25.5' r='2' fill='%23f7f9ff'/><circle cx='46' cy='24' r='1.6' fill='%23f7f9ff'/></svg>") repeat-x 0 0/160px 28px}
-@keyframes guirlande{50%{filter:brightness(1.6)}}
 html[data-saison=halloween] .hero{box-shadow:inset 0 -120px 160px -80px #ff7a0040,inset 0 120px 160px -100px #6b2fb340}
 html[data-saison=ete] .hero{box-shadow:inset 0 160px 200px -120px #ffb34730}
 html[data-saison=nouvel-an] .hero h1 em{background:linear-gradient(90deg,#d4af37,#fff3b0,#d4af37);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:or 4s linear infinite}
 @keyframes or{to{background-position:200% 0}}
-@media(prefers-reduced-motion:reduce){.guirlande::before,.guirlande::after{animation:none;opacity:1}html[data-saison=noel] .barre,html[data-saison=nouvel-an] .hero h1 em{animation:none}}
+@media(prefers-reduced-motion:reduce){html[data-saison=noel] .barre,html[data-saison=nouvel-an] .hero h1 em{animation:none}}
 /* Fiche soirée : lien vers la page du lieu */
 .fiche-lieu.lieu-mini{display:flex;flex-direction:row;align-items:center;gap:14px;padding:14px 16px;margin:14px 0;border-radius:18px;text-decoration:none;color:var(--creme);background:#ffffff08;border:1px solid #ffffff17;transform:none}
 .lieu-mini img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
@@ -1256,13 +1233,9 @@ html[data-saison=nouvel-an] .hero h1 em{background:linear-gradient(90deg,#d4af37
 /* Statistiques Instagram d'un lieu : libellé visible (le survol n'existe pas sur téléphone). */
 .lieu-stats .lieu-stats-titre{flex-basis:100%;padding:0;background:none;border:0;font-size:0.75rem;font-weight:700;letter-spacing:.04em;color:#b8b2a8}
 /* Tarifs partenaires */
-.grille-tarifs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));align-items:stretch;margin-top:18px}
 .tarif{position:relative;display:flex;flex-direction:column;gap:12px;padding:24px 20px;border-radius:22px;background:var(--nuit2);border:1px solid #ffffff1a}
 .tarif.vedette{border:2px solid var(--corail);background:linear-gradient(180deg,#ff5a3c1a,var(--nuit2) 60%)}
-.tarif-badge{position:absolute;top:-13px;left:20px;background:var(--corail);color:var(--nuit);font-size:0.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .tarif h3{font-size:1.625rem}
-.tarif-prix b{font-family:var(--titre);font-size:2.75rem;line-height:1}
-.tarif-prix span{color:#b8b2a8;font-weight:700}
 .tarif ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;flex:1}
 .tarif li{padding-left:24px;position:relative;line-height:1.35}
 .tarif li::before{content:"✓";position:absolute;left:0;color:var(--corail);font-weight:900}
@@ -1272,8 +1245,6 @@ html[data-saison=nouvel-an] .hero h1 em{background:linear-gradient(90deg,#d4af37
 /* Logo du lieu dans une vignette sans affiche : toujours un cercle (la règle .affiche.sans img{height:100%} l'étirait
    en ovale dans le carrousel « Ce soir ») et jamais déplacé par l'effet de survol des affiches (resté actif après
    un toucher sur téléphone). */
-.affiche .vignette img.vignette-lieu{height:auto;aspect-ratio:1;bottom:auto;right:auto}
-.carte:hover .affiche img.vignette-lieu,.affiche img.vignette-lieu{transform:translate(-50%,-30%)}
 /* Carrousels : fondu fixe à droite (jamais modifié pendant le défilement : sur iPhone, changer le masque d'une zone qui
    défile interrompait le geste et ramenait à la première carte) + marge de fin pour que la dernière carte reste nette. */
 .a-fleches>.rangee,.a-fleches>.photos{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);padding-inline-end:48px}
@@ -1334,7 +1305,6 @@ html.menu-ouvert,html.menu-ouvert body{overflow:hidden}
 .defile-bas .haut{transform:none;opacity:1;pointer-events:auto}
 @media(max-width:759px){.haut{bottom:calc(84px + env(safe-area-inset-bottom))}.toast{bottom:calc(90px + env(safe-area-inset-bottom))!important}}
 @media(max-width:759px){.barre-billets{bottom:calc(82px + env(safe-area-inset-bottom))}}
-.tarif-prix small{display:block;margin-top:6px;font-size:0.875rem;font-weight:600;color:#b8b2a8}
 .menu-x{display:grid;place-items:center;text-decoration:none}
 .toast{width:max-content;max-width:calc(100vw - 32px);text-align:center;border-radius:18px;line-height:1.35}
 /* Affichage progressif (agenda, annuaires de lieux) */
@@ -1374,10 +1344,27 @@ footer{max-width:1240px}
 .bilan-premium>p{margin:0 0 12px;color:#cfc9bf}
 .bilan-table{overflow-x:auto}
 .bilan-premium table{width:100%;border-collapse:collapse;font-size:0.9375rem}
-.bilan-premium th,.bilan-premium td{padding:8px 6px;hyphens:auto;-webkit-hyphens:auto;border-bottom:1px solid #ffffff1f;text-align:start}
+.bilan-premium th,.bilan-premium td{padding:8px 6px;hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;border-bottom:1px solid #ffffff1f;text-align:start}
 .bilan-premium thead th{font-size:0.75rem;text-transform:uppercase;letter-spacing:.02em;color:var(--corail)}
 .bilan-premium td{color:#8f8a82;text-align:center}
 .bilan-premium p.bilan-note{margin:10px 0 0;font-size:0.875rem;color:#cfc9bf}
+/* Panel tour 28 (organisateurs : « ni quand, ni comment » ; bloc après la carte Visibilité sur téléphone ; « POR-TÉE » coupé à
+   360 px) : quand / forme / canal en tête ; le bloc est dans la grille des formules, juste après Premium sur téléphone et sur
+   toute la largeur sur ordinateur ; sous 560 px le tableau se lit en fiches (titre de colonne devant chaque case). */
+.bilan-quand{display:grid;gap:8px;margin:0 0 14px;padding:0}
+.bilan-quand>div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 12px;align-items:baseline}
+.bilan-quand dt{font-size:0.8125rem;font-weight:800;color:var(--corail)}
+.bilan-quand dd{margin:0;color:var(--creme)}
+.abos>.bilan-premium{order:-1;margin-top:0}
+@media(min-width:860px){.abos>.bilan-premium{order:2;grid-column:1/-1}}
+@media(max-width:560px){
+  .bilan-quand>div{grid-template-columns:1fr}
+  .bilan-premium thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+  .bilan-premium table,.bilan-premium tbody,.bilan-premium tr,.bilan-premium tbody th{display:block}
+  .bilan-premium tr{padding:10px 0;border-bottom:1px solid #ffffff1f}
+  .bilan-premium tbody th{border:0;padding:0 0 6px;font-weight:800}
+  .bilan-premium td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:end}
+  .bilan-premium td::before{content:attr(data-label);color:#cfc9bf;font-size:0.875rem;text-align:start}}
 @media(min-width:640px){.unites{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .unite{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 14px;padding:16px 18px;border-radius:18px;background:var(--nuit2);border:1px solid #ffffff1a}
 .unite h4{margin:0;font-size:1.125rem}
@@ -1433,7 +1420,6 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .fiche-tard .fiche-liens{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
 /* Avantages */
 .avantage h3{font-size:1.5rem;margin:2px 0}
-.avantage-titre{font-weight:800;font-size:1.125rem;color:var(--corail);margin:0}
 .form-avantage select,.form-contact select{font:inherit;width:100%;min-height:48px;padding:10px 14px;border-radius:14px;background:var(--nuit2);color:var(--creme);border:1px solid #ffffff2a}
 .tarifs-portail{margin:18px 0 0;font-weight:700}.tarifs-portail a{color:var(--corail)}
 .merci-paiement{margin:16px 0 0;padding:14px 18px;border-radius:16px;background:#3ce08a1f;border:1px solid #3ce08a66;color:#c9f7dc;font-weight:700}
@@ -1578,9 +1564,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 /* Line-up (fiche soirée) et liste des artistes */
 .line-up{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
 .line-up .pied-titre{width:100%;margin:0}
-.line-up .puce,.artistes-liste .puce{text-decoration:none}
-.artistes-liste{display:flex;flex-wrap:wrap;gap:10px}
-.artistes-liste .puce small{margin-inline-start:8px;padding:0 7px;border-radius:9px;background:#ffffff14;color:#c8c8d0;font-weight:700}
+.line-up .puce{text-decoration:none}
 /* Montage d'une seule ou deux affiches (fiche artiste) : centré, sans rotation forcée. */
 .collage.collage-1 img,.collage.collage-1:hover img{transform:translate(-50%,-50%)!important;width:min(340px,90%)!important;aspect-ratio:auto!important;object-fit:contain}
 .bloc-large>.petit{margin-top:14px;color:#b8b2a8;font-size:0.8125rem}
@@ -1722,7 +1706,6 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .vignette .v-lieu img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #ffffffcc;flex:none}
 .vignette .v-lieu span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .vignette.avec-lieu{justify-content:flex-end}
-.vignette .vignette-lieu{display:none}
 .ico-info{vertical-align:-3px;margin-inline-end:6px;opacity:.8}
 /* Vignette dans une image étroite (cartes compactes sur mobile) : nom seul, plus petit, jamais coupé. */
 .carte .affiche{container-type:inline-size}
@@ -1785,7 +1768,6 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .je-cherche .jc-rubriques{margin:0;flex:1 1 auto}
 .je-cherche .puce{font:inherit;font-weight:700;cursor:pointer;border:0;color:var(--creme)}
 .je-cherche .puce.actif{background:var(--corail);color:var(--nuit)}
-.je-cherche .jc-ville{display:flex;align-items:center;gap:8px;font-weight:700}
 .je-cherche select{font:inherit;background:var(--nuit2);color:var(--creme);border:1px solid #ffffff2e;border-radius:999px;padding:8px 14px;min-height:40px}
 .ce-soir-liste .carte.hors-ville{display:none}
 /* Sur la page Ce soir, les anciens filtres de section sont pilotés par « Je cherche » */
@@ -1966,7 +1948,6 @@ button.bouton{font-family:var(--texte)}
 .moment-jour{display:inline-flex;align-items:center;gap:6px;background:#FFD56B;color:#0B0B0F;font-weight:800;font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:6px}
 .moment-jour::before{content:"";width:9px;height:9px;border-radius:50%;background:#0B0B0F;box-shadow:0 0 0 2px #0B0B0F inset,0 0 0 3px #FFD56B}
 .affiche .moment-jour{position:absolute;inset-inline-start:12px;top:50px;z-index:2}
-.moment-jour.en-ligne{margin-inline-start:8px;vertical-align:middle;font-size:0.75rem;padding:3px 7px}
 .txt-jour{font-weight:800;color:inherit}
 .similaires .affiche .moment-jour{top:32px;left:6px;font-size:0.75rem;padding:2px 6px}
 .moment-jour.haut-fiche{margin:0 0 12px;width:max-content}
@@ -2051,7 +2032,6 @@ button.bouton{font-family:var(--texte)}
    1. Noël sobre : plus de guirlande d'ampoules ni de vague de neige « clipart » ; bandeau uni, discret.
    2. Raccourcis en pastilles sur une ligne qui défile (au lieu de 4 grosses boîtes vides).
    3. Accueil avec les affiches de la semaine en tête (classe hero-affiches). */
-.guirlande{display:none!important}
 html[data-saison=noel] .hero-media::before{content:none!important}
 html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background:#7d1426;color:#fff;letter-spacing:.01em}
 .gestes{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;max-width:none;margin:4px -16px 0;padding:2px 16px 6px;scrollbar-width:none}
@@ -2082,8 +2062,7 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
   .tete-soir .point{width:7px;height:7px;border-radius:50%;background:var(--corail);box-shadow:0 0 0 3px #ff6b4a33}
   .tete-soir[aria-current]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
   html:has(.tete-btn) .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
-  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}
-}
+  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}}}
 
 /* === Panel critique du 08/12/2026 (lot neige-js) ============================================================================
    1. Décor de saison : seulement dans la grande image du haut des pages d'agenda, dessiné par app.js (decorSaison) derrière
@@ -2108,7 +2087,7 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
 .propose-langue a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--corail);color:var(--nuit);font-weight:800;text-decoration:none}
 .propose-langue button{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:var(--creme);font-size:1.375rem;line-height:1;cursor:pointer}
 /* 08/12/2026 (panel tour 2, accessibilité) : petits liens « source » (15 px de haut) : zone tactile d'au moins 24 px. */
-.tard-horaires a,.source-fiche a,.article .source a,.carte-lieu .source a{display:inline-block;min-height:24px;line-height:24px;padding-block:2px;min-width:24px}
+.tard-horaires a,.source-fiche a,.article .source a{display:inline-block;min-height:24px;line-height:24px;padding-block:2px;min-width:24px}
 /* 08/12/2026 (panel tour 2) : sur la fiche, le nom, le style et le lieu sont déjà dans l'en-tête : plus répétés sur la photo. */
 .affiche-fiche .vignette>small,.affiche-fiche .vignette>b,.affiche-fiche .vignette>.v-lieu,.affiche-fiche .vignette>.v-quand{display:none}
 /* 08/12/2026 (panel tour 2, P0) : un soir sans soirée, l'accueil montre d'abord les clubs et bars ouverts ce soir. */
@@ -2118,7 +2097,6 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
 .pas-ce-soir .pcs-lieux .lieu-mini img{width:48px;height:48px}
 .pas-ce-soir .pcs-lieux .lieu-mini b{font-size:1rem;overflow-wrap:anywhere}
 .pas-ce-soir .pcs-lieux .lieu-statut{margin:0;font-size:0.8125rem}
-.pas-ce-soir .pcs-note{display:block;margin-top:6px;font-size:0.8125rem;font-weight:600;color:#b8b2a8}
 /* 08/12/2026 (panel tour 2) : en arabe, l'étiquette « Illustration » chevauchait le nom du lieu (aligné à droite) : elle passe à gauche. */
 [dir=rtl] .vignette .illustration{right:auto;left:10px}
 @media(max-width:759px){[dir=rtl] .liste .carte .vignette .illustration{right:auto;left:4px}}
@@ -2368,7 +2346,6 @@ footer p a{display:inline-block;min-height:24px;min-width:24px;line-height:24px;
 .orga-puce{animation-iteration-count:4}
 img.hero-photo{animation-iteration-count:2}
 .piste{animation-iteration-count:2}
-.guirlande::before,.guirlande::after{animation-iteration-count:4}
 html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 /* 09/12/2026 (panel tour 8) : liens de 22 px de haut sur /presse/ et /contact/ (adresse e-mail seule sur sa ligne) : 24 px au moins. */
 .page-presse a.lien,.page-contact a.lien{display:inline-block;padding-block:2px;min-height:24px;box-sizing:border-box}
@@ -2939,8 +2916,7 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
   .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)>:is(.date,.ville-tag,.moment-jour,.fond-flou){display:none!important}
   .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos{grid-column:2;grid-row:1;min-width:0;padding:14px 16px 16px}
   .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
-  /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */
-}
+  /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */}}
 
 /* Contrôle terrain 09/12 : /ce-soir/ avec une ville sans aucune boîte ni bar recensé : la section vide des lieux est cachée. */
 #lieux-ouverts.sans-lieu-ville{display:none}
@@ -2958,7 +2934,34 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    avec image ; la numérotation continue d'une rangée à l'autre. */
 .cartes-texte.festivals-suite{margin-top:16px;counter-reset:none}
 .hp-soiree .hp-ville{display:inline;white-space:nowrap}
+/* Panel tour 28 (arabe : « · Nice » seul à la ligne sous les vignettes de l'accueil) : le séparateur n'est plus dans le texte ; sur
+   ordinateur (une ligne), un point le dessine ; sur téléphone (3 colonnes étroites), la date puis la ville sur sa propre ligne,
+   sans point orphelin, dans toutes les langues. */
+.hp-soiree .hp-ville::before{content:"· "}
+@media(max-width:979px){.hero-prochaines .hp-soiree .hp-ville{display:block}.hero-prochaines .hp-soiree .hp-ville::before{content:none}}
 /* Contrôle qualité local du 09/12/2026 (tester-site : image de festival floue, 480 px affichée à 242 %) : depuis le tour 27, les
    festivals avec image sont dans leur propre rangée, souvent d'une seule carte ; avec auto-fit cette carte prenait toute la largeur.
    Rangées de festivals en auto-fill : chaque carte garde la largeur d'une colonne. */
 @media(min-width:760px){.cartes-texte:has(>.carte-texte.festival){grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}}
+
+/* Panel tour 28 (jeunes : zoom 200 % sur téléphone = 195 px de large : logo et menu sortis de l'en-tête, « semain/e » coupé, bandeau
+   « This page exists in English » lettre par lettre) : sous 300 px, l'en-tête passe à la ligne (logo et « Ce soir » en haut,
+   recherche, favoris et menu dessous), le grand titre est plus petit et coupé avec un trait d'union, le bandeau de langue met son
+   bouton sous le texte. */
+@media(max-width:299px){
+  .barre:has(.tete-btn){flex-wrap:wrap;justify-content:flex-start;row-gap:2px}
+  .barre:has(.tete-btn) .barre-droite{display:contents}
+  .barre:has(.tete-btn) .marque{flex:none;margin-inline-end:auto}
+  .barre:has(.tete-btn) .tete-soir{margin-inline-end:0}
+  .barre:has(.tete-btn)::after{content:"";flex-basis:100%;order:1}
+  .barre:has(.tete-btn) .tete-btn{order:2}
+  .barre:has(.tete-btn) .tete-soir+.tete-btn{margin-inline-start:auto}
+  .hero h1,.hero.court h1,:lang(ar) .hero h1,:lang(ar) .hero.court h1{font-size:2.25rem;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:normal}
+  .fiche-infos h1,.lieu-tete h1,.article h1{font-size:2rem;hyphens:auto;-webkit-hyphens:auto}
+  .propose-langue,.pl-place .propose-langue.dans-page{flex-wrap:wrap;border-radius:16px}
+  .propose-langue span,.pl-place .propose-langue span{flex:1 1 100%;overflow-wrap:normal}}
+/* Panel tour 28 (curieux : « Restaurant · Nice » sans dire ce qu'on y mange) : type de cuisine sous le nom, quand les données le disent. */
+.cuisine-type{margin:2px 0 0;font-size:0.875rem;font-weight:700;color:var(--corail);line-height:1.3}
+/* Panel tour 28 (curieux : encore environ 150 px de noir entre deux rangées de festivals sur téléphone) : la section qui suit une
+   rangée défilante de festivals remonte, et la rangée garde juste la place de son ombre. */
+@media(max-width:759px){.cartes-texte:has(>.carte-texte.festival){padding-bottom:8px}.bloc-large:has(>.cartes-texte:last-child>.carte-texte.festival)+.bloc-large{margin-top:40px}}}
