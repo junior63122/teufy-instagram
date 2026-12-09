@@ -2908,14 +2908,16 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 /* Panel tour 26 (jeunes : « billets texte au milieu des affiches », L'Antre sur /after/, « HARD TECHNO » sur l'accueil ordinateur,
    « grand aplat noir ») : sur ordinateur, une soirée sans affiche dans une rangée d'affiches devient une carte compacte alignée en
    haut, comme la liste du téléphone : petite vignette (date et style) à gauche, nom, lieu et bouton à droite. Plus de bandeau noir
-   sur toute la largeur de la carte. */
+   sur toute la largeur de la carte.
+   Panel tour 29 (concurrents : « Je-/Dis-/Tech/no » sur 4 lignes dans la colonne de 251 px des pages de lieu) : jamais dans la
+   colonne étroite des soirées d'un lieu (.lieu-etroit), où la carte garde sa vignette en haut comme sur téléphone. */
 @media(min-width:760px){
-  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid;grid-template-columns:132px minmax(0,1fr);align-items:start;align-self:start}
-  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){grid-column:1;grid-row:1;width:116px;height:auto!important;aspect-ratio:4/5!important;max-height:none!important;min-height:0!important;margin:16px 0;margin-inline-start:16px;border-radius:12px;background:var(--nuit)}
-  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo{position:absolute;inset:0;min-height:0}
-  .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)>:is(.date,.ville-tag,.moment-jour,.fond-flou){display:none!important}
-  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos{grid-column:2;grid-row:1;min-width:0;padding:14px 16px 16px}
-  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid;grid-template-columns:132px minmax(0,1fr);align-items:start;align-self:start}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){grid-column:1;grid-row:1;width:116px;height:auto!important;aspect-ratio:4/5!important;max-height:none!important;min-height:0!important;margin:16px 0;margin-inline-start:16px;border-radius:12px;background:var(--nuit)}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo{position:absolute;inset:0;min-height:0}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)>:is(.date,.ville-tag,.moment-jour,.fond-flou){display:none!important}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos{grid-column:2;grid-row:1;min-width:0;padding:14px 16px 16px}
+  *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)>.infos>:is(.genre,h3){padding-inline-end:44px}
   /* (pas d'espace devant « :is » : la minification du build colle les deux-points au sélecteur précédent) */}
 
 /* Contrôle terrain 09/12 : /ce-soir/ avec une ville sans aucune boîte ni bar recensé : la section vide des lieux est cachée. */
@@ -2965,3 +2967,32 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
 /* Panel tour 28 (curieux : encore environ 150 px de noir entre deux rangées de festivals sur téléphone) : la section qui suit une
    rangée défilante de festivals remonte, et la rangée garde juste la place de son ombre. */
 @media(max-width:759px){.cartes-texte:has(>.carte-texte.festival){padding-bottom:8px}.bloc-large:has(>.cartes-texte:last-child>.carte-texte.festival)+.bloc-large{margin-top:40px}}
+/* Panel tour 29 (concurrents : en-tête des pages de lieu sans photo ni affiche = moitié droite vide sur ordinateur, 109 lieux) :
+   les infos pratiques passent à droite du titre et les soirées prennent toute la largeur en dessous (src/site.mjs pageLieu). */
+.lieu-infos-tete{width:100%;margin-top:10px}
+.lieu-infos-tete h2{font-size:clamp(1.5rem,3.4vw,2rem);margin-bottom:12px}
+/* Dans l'en-tête (dans .fiche) : la règle des fiches soirée (.fiche dl div, une case encadrée par ligne, libellé de 90 px) ne
+   s'applique pas ; même présentation que le bloc « Infos pratiques » habituel. */
+.lieu-infos-tete .lieu-infos div{grid-template-columns:110px 1fr;gap:10px;background:none;border:0;border-radius:0;padding:0}
+.lieu-infos-tete .lieu-infos dt{letter-spacing:.06em;opacity:1;padding-top:0}
+@media(min-width:900px){
+  .lieu-tete.avec-infos{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,440px);grid-template-areas:"logo infos" "texte infos";grid-template-rows:auto 1fr;column-gap:48px;row-gap:14px;align-items:start}
+  .lieu-tete.avec-infos>.lieu-logo{grid-area:logo}
+  .lieu-tete.avec-infos>.lieu-tete-texte{grid-area:texte}
+  .lieu-tete.avec-infos>.lieu-infos-tete{grid-area:infos;margin-top:0;padding:20px;border-radius:20px;background:var(--nuit2);border:1px solid #ffffff1a}
+  .lieu-infos-tete .lieu-infos{padding:0;border:0;background:none;margin:0 0 6px}
+}
+@media(min-width:980px){
+  .lieu-grille.seule{grid-template-columns:minmax(0,1fr)}
+  .lieu-grille.seule>.lieu-bloc:first-child{position:static}
+  .lieu-grille.seule .grille{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))} /* 3 colonnes : texte des cartes compactes lisible */
+}
+/* Panel tour 29 (autres : /ce-soir/ mesurait 43 000 px au chargement pour 11 000 px de contenu) : la section des lieux ouverts
+   gardait en content-visibility la taille « souvenir » d'avant le tri du script (57 fiches masquées sur 67). Elle est mise en
+   page normalement ; ses fiches au-delà de la 6e restent en content-visibility (taille de chacune). */
+#lieux-ouverts{content-visibility:visible}
+/* Panel tour 29 : sur ordinateur, la grille des soirées d'un lieu (pleine largeur, au premier écran) est rangée par le script
+   (colonnes tassées, sans trou) ; elle n'apparaît qu'une fois rangée, pour ne pas voir les cartes sauter (CLS). Sans script, ou
+   si le script tarde, elle apparaît d'elle-même après 1,5 s. */
+@keyframes lieu-montre{to{visibility:visible}}
+@media(min-width:980px) and (scripting:enabled){.lieu-grille.seule .grille:not([data-tasse]){visibility:hidden;animation:lieu-montre 0s 1.5s forwards}}

@@ -126,8 +126,9 @@ test('panel26 3 : formulaire : chaque lien présélectionne son motif, l\'erreur
 });
 
 test('panel26 4 : ordinateur : une soirée sans affiche dans une rangée d\'affiches devient une carte compacte (plus de bandeau noir)', () => {
-  const sel = '.grille>.carte:not(.solo-large):not(.vedette)';
-  const m = css.slice(css.lastIndexOf('@media(min-width:760px){.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid'));
+  // Panel tour 29 : jamais dans la colonne étroite des soirées d'une page de lieu (.lieu-etroit, 251 px).
+  const sel = '*:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette)';
+  const m = css.slice(css.lastIndexOf(`@media(min-width:760px){${sel}:has(>.affiche.sans>.vtypo){display:grid`));
   assert.ok(m.length > 100, 'règle de la carte compacte');
   assert.match(m, /grid-template-columns:132px minmax\(0,1fr\);align-items:start;align-self:start/);
   assert.ok(m.includes(`${sel}>.affiche.sans:has(>.vtypo){grid-column:1;grid-row:1;width:116px;height:auto!important;aspect-ratio:4/5!important`), 'petite vignette, plus une bande sur toute la largeur');
