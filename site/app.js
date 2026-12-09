@@ -166,6 +166,17 @@ function lignesExtra(f, motifEnTete = '') {
 }
 // Objet du message : le motif choisi (« Corriger une fiche ») plutôt que l'objet général du formulaire (« Demande de partenariat »).
 function objetForm(f) { const m = f.elements?.motif; return (m && m.value && m.selectedOptions?.[0]?.textContent.trim()) || f.dataset.objet; }
+// Panel tour 26 (organisateurs) : ?motif=avant / premium / partenaire ne présélectionnaient rien : noms courants acceptés.
+const ALIAS_MOTIFS = { premium: 'avant', partenaire: 'avant', partenariat: 'avant', promo: 'avant', pub: 'avant', mise_en_avant: 'avant', corriger: 'fiche', correction: 'fiche', organisateur: 'orga', ajouter: 'ajout', annulee: 'annule' };
+function cleMotif(brut) { const c = String(brut || '').trim().toLowerCase().replace(/-/g, '_'); return /^[a-z_]{3,14}$/.test(c) ? (ALIAS_MOTIFS[c] || c) : ''; }
+// Panel tour 26 (organisateurs : « Indique ton nom » alors que le nom était rempli ; « Corriger une fiche » avec un message vide
+// accepté) : le premier champ qui manque, [message à dire, champ à viser], ou null. Un motif suffit, sauf les motifs « Corriger… »
+// (aPreciser) : sans message, Teufy ne sait pas quoi corriger.
+function champManquant({ nom = '', message = '', motif = '', aPreciser = [] } = {}) {
+  if (!String(nom).trim()) return ['nom', 'nom'];
+  if (!String(message).trim() && (!motif || aPreciser.includes(motif))) return [motif ? 'correction' : 'message', 'message'];
+  return null;
+}
 // Panel tour 24 (concurrents : trous de 340 à 400 px sous La Spicy / Je-Dis-Techno et Shaï Hulud / Honey, accueil sur ordinateur) :
 // la grille tassée en colonnes posait chaque carte sous la colonne la plus courte, dans l'ordre, et laissait le bas des colonnes
 // très inégal. planGrille choisit la répartition des cartes d'un jour (et, au besoin, une carte en grand format sur toute la largeur
@@ -280,13 +291,20 @@ function htmlPasCeSoir(L, { ouverts = null, lienLieux, prochaine = null, lieux =
 // Lieux de la source cachée de l'accueil, ouverts ou qui ouvrent ce soir (statut calculé par le script), les ouverts d'abord.
 // 08/12/2026 (panel tour 3) : à statut égal, Nice d'abord (Monaco et Toulon passaient avant, dans l'ordre de la source) ;
 // avec une ville choisie dans les filtres, seulement les lieux de cette ville (le bloc ne disparaît plus).
-function lieuxOuvertsSource(doc, n = 6, villes = null) {
+// Panel tour 26 (jeunes : à 11 h 30, Les Incompris, lounge de Menton « ouvert maintenant », 2e avant Le Kosma) : en journée
+// (heure de Paris de 6 h à 18 h, quand on prépare sa soirée), les lieux de nuit (data-nuit : « club », ou « 1 » pour un bar qui
+// ferme à 2 h ou plus tard) d'abord, puis Nice, puis les clubs, puis le statut ; le soir, les lieux ouverts d'abord, comme avant. `heure` : heure de Paris (0 à 23).
+const enJournee = (heure) => heure >= 6 && heure < 18;
+function lieuxOuvertsSource(doc, n = 6, villes = null, heure = 21) {
   const RANG = { soiree: 0, ouvert: 0, bientot: 1 };
-  const tete = (x) => (x.dataset.ville === 'nice' ? 0 : 1);
+  const tete = (x) => (x.dataset.ville === 'nice' ? 0 : 1), nuit = (x) => (x.dataset.nuit ? 0 : 1), club = (x) => (x.dataset.nuit === 'club' ? 0 : 1);
+  const ordre = enJournee(heure) ? (a, b) => nuit(a) - nuit(b) || tete(a) - tete(b) || club(a) - club(b) || RANG[a.dataset.statut] - RANG[b.dataset.statut]
+    : (a, b) => RANG[a.dataset.statut] - RANG[b.dataset.statut] || tete(a) - tete(b);
   return [...doc.querySelectorAll('#soir-lieux-source .fiche-lieu')]
     .filter((x) => x.dataset.statut in RANG && (!villes || !villes.size || villes.has(x.dataset.ville)))
-    .sort((a, b) => RANG[a.dataset.statut] - RANG[b.dataset.statut] || tete(a) - tete(b)).slice(0, n).map((x) => x.outerHTML);
+    .sort(ordre).slice(0, n).map((x) => x.outerHTML);
 }
+const heureParisMaintenant = () => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
 const MIN_OUVERTS = 2;
 const assezDeLieux = (l) => (l.length >= MIN_OUVERTS ? l : []);
 // Panel tour 15 (jeunes : « Prochaine soirée : Gare Croisette » répétait la 1re carte juste en dessous) : la ligne n'est gardée que
@@ -1725,6 +1743,9 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   document.querySelectorAll('[data-formule]').forEach((b) => b.addEventListener('click', () => {
     const m = document.querySelector('.form-contact textarea[name="message"]');
     if (m && !m.value.includes(b.dataset.formule)) m.value = `Formule choisie : ${b.dataset.formule}\n${m.value}`.trim() + '\n';
+    // Panel tour 26 : la formule choisie présélectionne « Mettre en avant ma soirée ou mon lieu ».
+    const mo = m?.form?.elements.motif, o = mo && [...mo.options].find((x) => x.dataset.cle === 'avant');
+    if (o && !mo.value) { mo.value = o.value; mo.dispatchEvent(new Event('change')); }
   }));
   // 09/12/2026 (panel tour 8, organisateurs) : « Tu organises cette soirée ? » ouvrait un formulaire vide, mal cadré. La fiche passe
   // le nom, la date et la billetterie de la soirée dans l'adresse : ils préremplissent le formulaire, qui arrive en haut de l'écran
@@ -1741,9 +1762,6 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (q.get('affiche') === '1') mettre('message', MESSAGE_AFFICHE[langueCourte()] || MESSAGE_AFFICHE.fr);
       // Panel tour 24 (organisateurs) : le motif vient du lien (« Corrige la fiche » → motif=fiche, « Envoie-la » → affiche), choisi
       // par sa clé (data-cle), jamais par sa position dans la liste.
-      { const cle = q.get('affiche') === '1' ? 'affiche' : (q.get('motif') || ''), m = f.elements.motif;
-        const o = m && /^[a-z]{3,10}$/.test(cle) ? [...m.options].find((x) => x.dataset.cle === cle) : null;
-        if (o && !m.value) { m.value = o.value; m.dispatchEvent(new Event('change')); } }
       // 09/12/2026 (panel tour 11 : venant de « Envoie-la », le champ de l'affiche était le 7e, sous le pli) : il passe en premier
       // et reçoit le curseur.
       const champAffiche = q.get('affiche') === '1' ? f.elements.affiche : null;
@@ -1753,6 +1771,13 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); if (champAffiche && document.activeElement !== champAffiche) try { champAffiche.focus({ preventScroll: true }); } catch { /* ancien navigateur */ } };
       requestAnimationFrame(viser); addEventListener('load', () => setTimeout(viser, 60), { once: true });
     } }
+  // Panel tour 24 (organisateurs) : le motif vient du lien (« Corrige la fiche » → motif=fiche, « Envoie-la » → affiche), choisi
+  // par sa clé (data-cle), jamais par sa position dans la liste. Panel tour 26 : aussi sans soirée dans l'adresse (?motif=avant seul),
+  // et sous ses noms courants (premium, partenaire → « Mettre en avant »).
+  { const f = document.querySelector('#contact .form-contact'), q = new URLSearchParams(location.search), m = f?.elements.motif;
+    const cle = q.get('affiche') === '1' ? 'affiche' : cleMotif(q.get('motif'));
+    const o = m && cle ? [...m.options].find((x) => x.dataset.cle === cle) : null;
+    if (o && !m.value) { m.value = o.value; m.dispatchEvent(new Event('change')); } }
   // Retour de Stripe après un paiement réussi : message de remerciement visible.
   if (new URLSearchParams(location.search).get('paiement') === 'merci') document.querySelectorAll('.merci-paiement').forEach((m) => { m.hidden = false; });
   // Formulaire des pages pros : prépare le message puis ouvre Instagram (message copié) ou l'e-mail (pré-rempli).
@@ -1760,7 +1785,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const retour = f.querySelector('.retour-form');
     const dire = (m, ok) => { retour.textContent = m; retour.hidden = false; retour.classList.toggle('ok', ok); };
     const motif = f.elements.motif, msg = f.elements.message;
-    if (motif && msg) { const maj = () => { msg.required = !motif.value; }; motif.addEventListener('change', maj); maj(); }
+    const aPreciser = (f.dataset.aPreciser || '').split(' ').filter(Boolean), exemple0 = msg?.placeholder || '';
+    const cleChoisie = () => (motif?.value ? motif.selectedOptions?.[0]?.dataset.cle || 'autre' : '');
+    // Motif « Corriger… » : message obligatoire, avec un exemple de ce qu'il faut écrire (panel tour 26).
+    if (motif && msg) { const maj = () => { const c = cleChoisie(), p = aPreciser.includes(c); msg.required = !c || p; msg.placeholder = p && f.dataset.exemple ? f.dataset.exemple : exemple0; }; motif.addEventListener('change', maj); maj(); }
     f.addEventListener('submit', (e) => { e.preventDefault(); f.querySelector('[data-envoi]')?.click(); });
     f.querySelectorAll('[data-envoi]').forEach((b) => b.addEventListener('click', (e) => {
       const v = (k) => (f.elements[k]?.value || '').trim();
@@ -1768,7 +1796,9 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const avantage = f.classList.contains('form-avantage');
       const [c1, c2] = avantage ? ['etab', 'detail'] : ['nom', 'message'];
       // Panel tour 23 (organisateurs) : un motif choisi (« Corriger la date ou l'heure »…) suffit, le message devient facultatif.
-      if (!v(c1) || (!v(c2) && !v('motif'))) { e.preventDefault(); dire(f.dataset.manque, false); (v(c1) ? f.elements[c2] : f.elements[c1]).focus(); return; }
+      // Panel tour 26 : le message d'erreur désigne le champ vide (jamais « Indique ton nom » quand le nom est rempli).
+      const manque = champManquant({ nom: v(c1), message: v(c2), motif: cleChoisie(), aPreciser });
+      if (manque) { e.preventDefault(); dire({ nom: f.dataset.manqueNom, message: f.dataset.manqueMessage, correction: f.dataset.manqueCorrection }[manque[0]] || f.dataset.manque, false); f.elements[manque[1] === 'nom' ? c1 : c2]?.focus(); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
         : [`Bonjour Teufy ! ${objetForm(f)}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f, v('motif')), '', v('message')].join('\n');
@@ -1807,12 +1837,12 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const p = document.createElement('div'); p.className = 'pas-ce-soir pcs-accueil'; p.setAttribute('role', 'status');
       // Panel tour 14 (jeunes, ordinateur : bloc « Ouverts ce soir » avec un seul pub sur 1 200 px) : les cartes de lieux seulement
       // à partir de 2 lieux ouverts avec un visuel (MIN_OUVERTS) ; sinon une ligne courte avec le lien vers tous les lieux.
-      const ouv = assezDeLieux(lieuxOuvertsSource(document));
+      const ouv = assezDeLieux(lieuxOuvertsSource(document, 6, null, heureParisMaintenant()));
       if (ouv.length) p.classList.add('pcs-avec-lieux');
       const premiere = cartes.find((c) => !finies.has(c) && !c.hidden)?.querySelector('h3 a')?.getAttribute('href') || '';
       p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineUtile(prochaineSoiree(cartes), premiere), lieux: ouv }, echap);
       // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
-      if (ouv.length) p.villes = (villes) => { const o = assezDeLieux(lieuxOuvertsSource(document, 6, villes)); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
+      if (ouv.length) p.villes = (villes) => { const o = assezDeLieux(lieuxOuvertsSource(document, 6, villes, heureParisMaintenant())); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
       { const place = document.getElementById('pcs-place'); if (place) place.replaceWith(p); else l.before(p); } // place réservée avant l'affichage (CLS)
       // Le titre ne promet plus « ce soir » (panel tour 3).
       const h1 = document.querySelector('main .hero h1');

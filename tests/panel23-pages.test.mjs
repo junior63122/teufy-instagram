@@ -103,13 +103,14 @@ test('panel23 6 : /ce-soir/ plus légère : les cartes de lieu n\'y répètent p
 });
 
 test('panel23 7 : « Corrige la fiche » : un motif au choix rend le message facultatif ; aucun dépôt de fichier sans serveur', () => {
-  for (const l of Object.values(MOTIFS_CONTACT)) { assert.equal(l[2].length, 7); assert.ok(l[3]); } // panel tour 24 : + « Corriger une fiche »
+  for (const l of Object.values(MOTIFS_CONTACT)) { assert.equal(l[2].length, 8); assert.ok(l[3]); } // panel tour 24 : + « Corriger une fiche » ; tour 26 : + « Mettre en avant »
   const f = champMotif('fr');
   assert.match(f, /<label class="large extra motif"><span>Ta demande<\/span><select name="motif"><option value="">Choisir \(facultatif\)<\/option>/);
   assert.match(f, /<option data-cle="date">Corriger la date ou l&#39;heure<\/option>/);
   const h = P.pagePartenaire({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: { email: 'x@y.z' }, chemin: 'partenaires/', maj: '', partenaires: [] });
   assert.match(h, /<select name="motif">/);
   assert.doesNotMatch(h, /type="file"/, 'pas de dépôt de fichier : le site n\'a pas de serveur');
-  assert.match(app, /if \(!v\(c1\) \|\| \(!v\(c2\) && !v\('motif'\)\)\)/);
-  assert.match(app, /const maj = \(\) => \{ msg\.required = !motif\.value; \};/);
+  // Panel tour 26 : même intention (un motif rend le message facultatif), sauf les motifs « Corriger… » (tests/panel26-pages.test.mjs).
+  assert.match(app, /if \(!String\(message\)\.trim\(\) && \(!motif \|\| aPreciser\.includes\(motif\)\)\) return/);
+  assert.match(app, /msg\.required = !c \|\| p;/);
 });

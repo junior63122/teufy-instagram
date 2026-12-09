@@ -1432,7 +1432,6 @@ async function assets() {
   // les images, polices et scripts sont gardés dans le navigateur, les pages restent toujours à jour (réseau d'abord).
   await writeFile(path.join(ROOT, 'sw.js'), readFileSync(path.join(SITE, 'sw-source.js'), 'utf8').replace('__VERSION__', h(css + js).slice(0, 8)));
   VERSION = h(css + js).slice(0, 8);
-  CSS_EN_LIGNE = css.replace(/url\(fonts\//g, 'url(__BASE__site/fonts/');
   // Images en WebP, en plusieurs largeurs (le téléphone charge la petite).
   for (const f of readdirSync(path.join(SITE, 'img'))) if (/\.jpg$/.test(f)) {
     for (const l of [400, 800, 1200]) webp(path.join(SITE, 'img', f), l);
@@ -2494,7 +2493,13 @@ const PHOTO_STYLE = { techno: 'foule', house: 'baskets', afro: 'rire', shatta: '
 // Panel tour 12 : agenda en cartes compactes à côté d'une date étroite sur ordinateur (accueil compris). Grosse modification
 // visuelle : désactivée tant que le directeur n'a pas validé les captures avant / après (classe « mise-compacte » sur <html>).
 let MISE_COMPACTE_ORDI = false;
-let CSS_EN_LIGNE = ''; // CSS écrite dans chaque page : affichage plus rapide (une requête de moins)
+// Panel tour 26 (autres : « 216 Ko de CSS recopiés dans chaque page, jamais mis en cache », 4e tour de hausse du poids) :
+// la feuille complète part dans site/style.min.css?v=VERSION (gardée par le navigateur et le service worker, rechargée quand
+// elle change) et reste bloquante dans <head> : jamais d'affichage sans style. Seul un petit style de secours reste dans la
+// page (fond nuit, texte crème, rien d'autre pour ne rien changer au rendu) : si la feuille ne charge pas, la page reste lisible.
+// Le lien est le premier de <head> : la feuille est demandée avant les polices et l'image principale.
+export const CSS_SECOURS = 'html{background:#0B0B0F;color:#F4EFE6}';
+export const lienFeuille = (base, version = VERSION) => `<link rel="stylesheet" href="${base}site/style.min.css?v=${version}">`;
 let VERSION = '1'; // change quand le CSS ou le JS change (le navigateur recharge la bonne version)
 let GOOGLE = ''; let BING = ''; // codes de vérification Search Console et Bing Webmaster (config.site) // code de vérification Google Search Console (config.site.google_verification)
 // Titres et descriptions à la bonne longueur pour Google (titre ≤ 65 caractères, description ≤ 160), coupés sur un mot.
@@ -2632,6 +2637,7 @@ function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], i
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>${CSS_SECOURS}</style>${lienFeuille(base)}
 <title>${esc(titrePage(titre))}</title>
 <meta name="description" content="${esc(couper(description, 160))}">
 <link rel="canonical" href="${URL_SITE}${P}${chemin}">
@@ -2656,7 +2662,6 @@ ${(() => { // Image principale de la page (fetchpriority="high") annoncée dès 
   const m = corps.match(/<img\b[^>]*fetchpriority="high"[^>]*>/); if (!m) return '';
   const src = m[0].match(/\ssrc="([^"]+)"/)?.[1], srcset = m[0].match(/\ssrcset="([^"]+)"/)?.[1], sizes = m[0].match(/\ssizes="([^"]+)"/)?.[1];
   return src ? `<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}"` : ''}${sizes ? ` imagesizes="${sizes}"` : ''} fetchpriority="high">` : ''; })()}
-<style>${CSS_EN_LIGNE.replace(/__BASE__/g, base)}</style>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_COUCHE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="tdm-reservation" content="1"><meta name="tdm-policy" content="${URL_SITE}cgu/"><meta name="robots" content="${indexer ? 'max-image-preview:large' : 'noindex'}, noai, noimageai">
@@ -3112,7 +3117,7 @@ export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr',
   // plus tard) passent avant les lounges et bars qui ferment tôt ; puis l'ordre des villes.
   const L = [...nice, ...tous.filter((x) => rangVille(x.l.ville))].slice(0, max).sort((a, b) => rangNuitLieu(a.l, a.H) - rangNuitLieu(b.l, b.H) || rangVille(a.l.ville) - rangVille(b.l.ville));
   if (!L.length) return '';
-  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}" data-horaires="${esc(JSON.stringify(H.plages))}"${H.saison ? ` data-saison="${H.saison === true ? '1' : esc(JSON.stringify(H.saison))}"` : ''}${l.soirs?.length ? ` data-soirs="${esc(JSON.stringify(l.soirs))}"` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(l.ville)}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
+  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires="${esc(JSON.stringify(H.plages))}"${H.saison ? ` data-saison="${H.saison === true ? '1' : esc(JSON.stringify(H.saison))}"` : ''}${l.soirs?.length ? ` data-soirs="${esc(JSON.stringify(l.soirs))}"` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(l.ville)}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
 }
 function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenaires, lieux }) {
   const handle = compte.replace(/^@/, '');
@@ -3385,7 +3390,7 @@ export const lienContactSoiree = (s, { base = '', lang = 'fr', affiche = false, 
   if (/^[A-Za-z0-9._]{1,30}$/.test(s?.instagram || '')) q.set('insta', `@${s.instagram}`);
   if (s?.ville) q.set('ville', String(s.ville).slice(0, 60));
   if (affiche) q.set('affiche', '1');
-  if (/^(?:fiche|orga|affiche)$/.test(motif)) q.set('motif', motif); // panel tour 24 : motif présélectionné (en dernier : l'ordre des autres champs ne change pas)
+  if (/^(?:fiche|orga|affiche|avant)$/.test(motif)) q.set('motif', motif); // panel tour 24 : motif présélectionné (en dernier : l'ordre des autres champs ne change pas)
   const qs = q.toString(); return `${base}${pre(lang)}partenaires/${qs ? `?${esc(qs)}` : ''}#contact`; };
 // Panel tour 18 (organisateurs : 19 fiches sur 73 sans organisateur crédité, rien ne le disait) : sans organisateur connu (ni nom, ni
 // compte Instagram), la fiche le dit en clair et propose à l'organisateur de se signaler (même formulaire prérempli).
@@ -3393,7 +3398,7 @@ export const ORGA_INCONNU = { fr: ['Organisateur non précisé', "C'est toi ? Co
 export const sansOrganisateur = (s) => !!s && organisateurNonPrecise(s); // règle du lot données (organisateur, compte ou billetterie de l'organisateur)
 export const lienOrganisateur = ({ t, base = '', lang = 'fr', s = null }) => { const [nc, lien] = ORGA_INCONNU[lang] || ORGA_INCONNU.fr;
   return sansOrganisateur(s) ? `<p class="y-note orga-lien orga-inconnu"><b>${esc(nc)}</b> · <a href="${lienContactSoiree(s, { base, lang, motif: 'fiche' })}">${esc(lien)}</a></p>`
-    : `<p class="y-note orga-lien">${esc(t.orgaQ)} <a href="${lienContactSoiree(s, { base, lang })}">${esc(t.orgaLien)}</a></p>`; };
+    : `<p class="y-note orga-lien">${esc(t.orgaQ)} <a href="${lienContactSoiree(s, { base, lang, motif: 'orga' })}">${esc(t.orgaLien)}</a></p>`; }; // panel tour 26 : « Je suis l'organisateur » présélectionné
 // Fiche sans affiche (carte texte) : lien discret pour l'envoyer (09/12/2026, panel tour 10, organisateurs). Pas de téléversement
 // (le site n'a pas de serveur) : le formulaire prérempli prépare le message, l'affiche part en lien ou en pièce jointe dans la
 // conversation Instagram ou l'e-mail, comme le dit le formulaire.
@@ -4481,20 +4486,32 @@ const soireeAEnvoyer = (tr) => `<label class="extra"><span>${esc(tr('Nom de la s
 // dès qu'un motif est choisi, le message devient facultatif (site/app.js). Toujours sans serveur ni dépôt de fichier : l'affiche
 // part en lien ou en pièce jointe dans la conversation Instagram ou l'e-mail (pas de stockage de fichiers sans serveur).
 export const MOTIFS_CONTACT = {
-  fr: ['Ta demande', 'Choisir (facultatif)', ['Ajouter ma soirée ou mon lieu', 'Corriger une fiche', "Corriger la date ou l'heure", 'Corriger le prix ou la billetterie', "Envoyer ou changer l'affiche", "Je suis l'organisateur", 'Soirée annulée ou reportée'], 'Indique ton nom, puis ta demande ou ton message.'],
-  en: ['Your request', 'Choose (optional)', ['Add my party or venue', 'Correct a listing', 'Fix the date or time', 'Fix the price or ticket link', 'Send or change the poster', "I'm the organiser", 'Party cancelled or postponed'], 'Enter your name, then your request or your message.'],
-  it: ['La tua richiesta', 'Scegli (facoltativo)', ['Aggiungere la mia serata o il mio locale', 'Correggere una scheda', "Correggere la data o l'ora", 'Correggere il prezzo o il link dei biglietti', 'Inviare o cambiare la locandina', "Sono l'organizzatore", 'Serata annullata o rinviata'], 'Indica il tuo nome, poi la tua richiesta o il tuo messaggio.'],
-  es: ['Tu solicitud', 'Elegir (opcional)', ['Añadir mi fiesta o mi local', 'Corregir una ficha', 'Corregir la fecha o la hora', 'Corregir el precio o el enlace de entradas', 'Enviar o cambiar el cartel', 'Soy el organizador', 'Fiesta cancelada o aplazada'], 'Indica tu nombre y luego tu solicitud o tu mensaje.'],
-  zh: ['你的请求', '选择（可选）', ['添加我的派对或场所', '修改一场派对的信息', '更正日期或时间', '更正价格或购票链接', '发送或更换海报', '我是主办方', '派对取消或延期'], '请填写你的名字，再选择请求或填写留言。'],
-  ar: ['طلبك', 'اختر (اختياري)', ['إضافة حفلتي أو مكاني', 'تصحيح بطاقة', 'تصحيح التاريخ أو الوقت', 'تصحيح السعر أو رابط التذاكر', 'إرسال الملصق أو تغييره', 'أنا المنظم', 'حفلة ملغاة أو مؤجلة'], 'اكتب اسمك، ثم طلبك أو رسالتك.'],
+  fr: ['Ta demande', 'Choisir (facultatif)', ['Ajouter ma soirée ou mon lieu', 'Corriger une fiche', "Corriger la date ou l'heure", 'Corriger le prix ou la billetterie', "Envoyer ou changer l'affiche", "Je suis l'organisateur", 'Soirée annulée ou reportée', 'Mettre en avant ma soirée ou mon lieu'], 'Indique ton nom, puis ta demande ou ton message.'],
+  en: ['Your request', 'Choose (optional)', ['Add my party or venue', 'Correct a listing', 'Fix the date or time', 'Fix the price or ticket link', 'Send or change the poster', "I'm the organiser", 'Party cancelled or postponed', 'Promote my party or venue'], 'Enter your name, then your request or your message.'],
+  it: ['La tua richiesta', 'Scegli (facoltativo)', ['Aggiungere la mia serata o il mio locale', 'Correggere una scheda', "Correggere la data o l'ora", 'Correggere il prezzo o il link dei biglietti', 'Inviare o cambiare la locandina', "Sono l'organizzatore", 'Serata annullata o rinviata', 'Mettere in evidenza la mia serata o il mio locale'], 'Indica il tuo nome, poi la tua richiesta o il tuo messaggio.'],
+  es: ['Tu solicitud', 'Elegir (opcional)', ['Añadir mi fiesta o mi local', 'Corregir una ficha', 'Corregir la fecha o la hora', 'Corregir el precio o el enlace de entradas', 'Enviar o cambiar el cartel', 'Soy el organizador', 'Fiesta cancelada o aplazada', 'Destacar mi fiesta o mi local'], 'Indica tu nombre y luego tu solicitud o tu mensaje.'],
+  zh: ['你的请求', '选择（可选）', ['添加我的派对或场所', '修改一场派对的信息', '更正日期或时间', '更正价格或购票链接', '发送或更换海报', '我是主办方', '派对取消或延期', '推广我的派对或场所'], '请填写你的名字，再选择请求或填写留言。'],
+  ar: ['طلبك', 'اختر (اختياري)', ['إضافة حفلتي أو مكاني', 'تصحيح بطاقة', 'تصحيح التاريخ أو الوقت', 'تصحيح السعر أو رابط التذاكر', 'إرسال الملصق أو تغييره', 'أنا المنظم', 'حفلة ملغاة أو مؤجلة', 'الترويج لحفلتي أو مكاني'], 'اكتب اسمك، ثم طلبك أو رسالتك.'],
 };
 // Clé de chaque motif (même ordre que les libellés) : le lien d'une fiche présélectionne le motif par sa clé (?motif=fiche).
-export const CLES_MOTIFS = ['ajout', 'fiche', 'date', 'prix', 'affiche', 'orga', 'annule'];
+export const CLES_MOTIFS = ['ajout', 'fiche', 'date', 'prix', 'affiche', 'orga', 'annule', 'avant'];
+// Panel tour 26 (organisateurs : « Corrige-la ou mets-la en avant » et ?motif=avant / premium / partenaire ne présélectionnaient
+// rien ; « Indique ton nom » alors que le nom était rempli ; « Corriger une fiche » acceptait un message vide) : chaque erreur
+// désigne le champ vide ; les motifs « Corriger… » demandent de dire quoi corriger (site/app.js : champManquant).
+export const MOTIFS_A_PRECISER = ['fiche', 'date', 'prix'];
+export const MANQUE_CONTACT = {
+  fr: ['Indique ton nom ou celui de ton lieu.', 'Écris ton message ou choisis ta demande dans la liste.', "Dis-nous ce qu'il faut corriger : écris-le dans le message.", "Ex. : c'est 23h, pas 22h"],
+  en: ['Enter your name or your venue\'s name.', 'Write your message or choose your request from the list.', 'Tell us what to correct: write it in the message.', 'E.g. it starts at 11 pm, not 10 pm'],
+  it: ['Indica il tuo nome o quello del tuo locale.', 'Scrivi il messaggio o scegli la richiesta dalla lista.', 'Dicci cosa correggere: scrivilo nel messaggio.', 'Es.: inizia alle 23, non alle 22'],
+  es: ['Indica tu nombre o el de tu local.', 'Escribe tu mensaje o elige tu solicitud en la lista.', 'Dinos qué hay que corregir: escríbelo en el mensaje.', 'Ej.: empieza a las 23 h, no a las 22 h'],
+  zh: ['请填写你的名字或场所名称。', '请填写留言，或在列表中选择你的请求。', '请告诉我们需要更正什么：写在留言里。', '例如：是 23 点开始，不是 22 点'],
+  ar: ['اكتب اسمك أو اسم مكانك.', 'اكتب رسالتك أو اختر طلبك من القائمة.', 'أخبرنا بما يجب تصحيحه: اكتبه في الرسالة.', 'مثال: تبدأ الساعة 23، وليس 22'],
+};
 export const champMotif = (lang = 'fr') => { const [lab, vide, l] = MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr;
   return `<label class="large extra motif"><span>${esc(lab)}</span><select name="motif"><option value="">${esc(vide)}</option>${l.map((x, i) => `<option data-cle="${CLES_MOTIFS[i]}">${esc(x)}</option>`).join('')}</select></label>`; };
 const blocContact = ({ tr, handle, email, type, lang = 'fr' }) => { const [h, p, ph, objet] = CONTACTS[type]; const ig = `https://ig.me/m/${esc(handle)}`; return `<section class="bloc-large contact-pro" id="contact">
   <h2>${esc(tr(h))}</h2><p class="intro">${esc(tr(p))}</p>
-  <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}" novalidate>
+  <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : ''} novalidate>
     <label class="large"><span>${esc(tr(type === 'ambassadeur' ? 'Ton prénom et ton nom' : type === 'bde' ? 'Votre école ou association' : 'Ton nom ou celui de ton lieu'))}</span><input name="nom" autocomplete="name" required></label>
     <label><span>${esc(tr('Ton compte Instagram'))}</span><input name="insta" dir="ltr" placeholder="@" autocomplete="off" autocapitalize="off"></label>
     <label><span>${esc(tr('Ville'))}</span><input name="ville" autocomplete="address-level2"></label>
