@@ -76,11 +76,25 @@ test('panel12 5 : image de partage avec style, heure et prix quand ils sont conn
   assert.match(site, /infos \? txt\(ecrire\('infos', infos\)/);
 });
 
-test('panel12 6 : ordinateur : cartes compactes en grille à côté d\'une date étroite, plus de grande tuile de date', () => {
-  assert.match(css, /@media\(min-width:980px\)\{\n  \.liste \.jour\{display:grid;grid-template-columns:150px minmax\(0,1fr\)/);
-  assert.match(css, /@media\(min-width:1240px\)\{\.liste \.grille\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)\}\}/);
-  assert.match(app, /if \(j\.closest\('\.liste'\)\) return;/);
-  assert.match(app, /g\.closest\('\.liste'\) \|\| g\.querySelector\('\.carte-suggestion'\)/);
+test('panel12 6 : ordinateur : mise compacte (cartes en grille à côté d\'une date étroite) en attente de validation, dans les deux états', () => {
+  const page = () => P.gabarit({ lang: 'fr', t, titre: 'Essai · Teufy', description: 'Essai', chemin: '', base: '', corps: '<div class="liste"></div>', compte: '@teufy_official', maj: '' });
+  // Désactivée par défaut (validation du directeur avant mise en ligne) : rien ne change sur la page.
+  assert.match(site, /let MISE_COMPACTE_ORDI = false;/);
+  assert.doesNotMatch(page(), /<html[^>]*mise-compacte/);
+  P.miseCompacte(true);
+  try { assert.match(page(), /<html lang="fr" dir="ltr" class="mise-compacte">/); } finally { P.miseCompacte(false); }
+  assert.doesNotMatch(page(), /mise-compacte/);
+  // Tout le CSS de la mise compacte est sous la classe : sans elle, aucune règle ne s'applique.
+  const bloc = css.slice(css.indexOf('/* Panel tour 12 (ordinateur : une grande tuile'), css.indexOf('/* Panel tour 12 (téléphone couché'));
+  const regles = bloc.replace(/\/\*[\s\S]*?\*\//g, '').match(/(?:^|[{}])\s*([^{}@]+)\{/g).map((x) => x.replace(/^[{}\s]+|\{$/g, '')).filter((x) => !/^@/.test(x));
+  assert.ok(regles.length > 15);
+  for (const r of regles) for (const sel of r.split(',')) assert.match(sel.trim(), /^\.mise-compacte \.liste/, sel);
+  assert.match(css, /@media\(min-width:980px\)\{\n  \.mise-compacte \.liste \.jour\{display:grid;grid-template-columns:150px minmax\(0,1fr\)/);
+  // Tuile de date et carte élargie : désactivées seulement en mise compacte.
+  assert.match(app, /if \(j\.closest\('\.mise-compacte \.liste'\)\) return;/);
+  assert.match(app, /g\.closest\('\.mise-compacte \.liste'\) \|\| g\.querySelector\('\.carte-suggestion'\)/);
+  // Marge de la vignette (active dans tous les cas) : la colonne compte la vignette ET sa marge.
+  assert.match(css, /@media\(max-width:759px\)\{\.liste \.carte,\.compacte \.carte\{grid-template-columns:114px minmax\(0,1fr\)\}\}/);
 });
 
 test('panel12 7 : « Ouverts ce soir » entre deux journées, jamais au milieu d\'une journée', () => {

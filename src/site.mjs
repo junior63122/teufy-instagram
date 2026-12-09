@@ -2109,6 +2109,9 @@ const VILLES_SEO = [
 ];
 const PHOTO_STYLE = { techno: 'foule', house: 'baskets', afro: 'rire', shatta: 'dj', latino: 'taxi', rap: 'file' };
 
+// Panel tour 12 : agenda en cartes compactes à côté d'une date étroite sur ordinateur (accueil compris). Grosse modification
+// visuelle : désactivée tant que le directeur n'a pas validé les captures avant / après (classe « mise-compacte » sur <html>).
+let MISE_COMPACTE_ORDI = false;
 let CSS_EN_LIGNE = ''; // CSS écrite dans chaque page : affichage plus rapide (une requête de moins)
 let VERSION = '1'; // change quand le CSS ou le JS change (le navigateur recharge la bonne version)
 let GOOGLE = ''; let BING = ''; // codes de vérification Search Console et Bing Webmaster (config.site) // code de vérification Google Search Console (config.site.google_verification)
@@ -2224,7 +2227,7 @@ function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], i
   const nav = [['', t.agenda], ['ce-soir/', t.js.ceSoir], ...(SA ? [[`${SA.slug}/`, (SA.nom[lang] || SA.nom.fr)]] : []), ...VILLES_SEO.map((v) => [`${v.slug}/`, t.villes[v.cle === 'antibes' ? 'antibesCourt' : v.cle]]), ['festivals/', t.festivals], ['clubs-bars/', t.lieuxNav], ['dates/', t.dates], ['restaurants/', t.restos], ['activites/', t.activites], ['occitanie/', 'Occitanie'], ['actus/', t.actus], ['partenaires/', t.partenaires], ['a-propos/', t.qui]];
   const jsT = { ...t.js, base, langue: lang, locale: t.locale, resultats: t.resultats, aucunRes: t.aucunRes, aussi: t.aussi, pasDeSoireeMais: t.pasDeSoireeMais, pasAnnoncee: PAS_ANNONCEE[lang] || PAS_ANNONCEE.fr, lienCopie: t.lienCopie, ajouterFav: t.ajouterFav, voir: t.voir };
   return `<!doctype html>
-<html lang="${lang}" dir="${t.dir}">
+<html lang="${lang}" dir="${t.dir}"${MISE_COMPACTE_ORDI ? ' class="mise-compacte"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -4308,4 +4311,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 // « en collaboration avec ton compte » dit ce qui est vraiment fait : la publication sur le compte Teufy.
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy');
 
-export const pourTests = { collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };
+export const pourTests = { miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire };

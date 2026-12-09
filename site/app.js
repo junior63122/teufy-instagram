@@ -464,8 +464,8 @@ function cibleAppui(cible) {
     j.classList.remove('jour-court'); h.style.gridColumn = ''; j.querySelectorAll('.solo-large').forEach((c) => { c.classList.remove('solo-large'); c.style.gridColumn = ''; });
     if (h.dataset.titre && h.querySelector('.jc-num')) { h.textContent = h.dataset.titre; h.removeAttribute('aria-label'); } // titre d'origine si la journée redevient pleine
     if (j.hidden || g.querySelector('.carte-suggestion')) return; // la rangée est déjà complétée par le panneau « week-end »
-    // Panel tour 12 : dans les listes d'agenda, la date reste en colonne étroite (ordinateur) ou en bandeau : plus de grande tuile.
-    if (j.closest('.liste')) return;
+    // Panel tour 12 : mise compacte (si activée) : la date reste en colonne étroite (ordinateur) ou en bandeau, plus de grande tuile.
+    if (j.closest('.mise-compacte .liste')) return;
     const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
     const n = [...g.children].filter((c) => !c.hidden && !c.classList.contains('plus-loin') && getComputedStyle(c).display !== 'none').length;
     if (cols < 2 || !n || n >= cols) return;
@@ -499,7 +499,7 @@ function cibleAppui(cible) {
   });
   const completerRangees = () => document.querySelectorAll('main .grille').forEach((g) => {
     g.querySelectorAll('.carte.rangee-fin').forEach((c) => { c.classList.remove('rangee-fin', 'solo-large', 'solo-3'); c.style.gridColumn = ''; });
-    if (g.closest('.jour-court') || g.closest('.liste') || g.querySelector('.carte-suggestion') || !matchMedia('(min-width: 980px)').matches) return;
+    if (g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion') || !matchMedia('(min-width: 980px)').matches) return;
     const vis = [...g.children].filter((c) => c.classList.contains('carte') && !c.hidden && !c.classList.contains('plus-loin') && getComputedStyle(c).display !== 'none');
     const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
     const autres = [...g.children].filter((c) => !c.classList.contains('carte') && !c.hidden && getComputedStyle(c).display !== 'none').length;
