@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.04",
+   "date": "2026-12-09",
+   "titre": "Actus plus nettes",
+   "public": [
+    "Des actus sans doublons ni hors-sujet, et de vraies dates à la place de « ce soir ».",
+    "Plus d'affiches officielles, des images pour les festivals et une recherche des lieux LGBTQ+."
+   ],
+   "notes": "Panel tour 13 : lot données (actus dédoublonnées par artiste+lieu+date, phrases sanitaires retirées, Mandelieu, dates réelles, hors nuit/hors zone écartés ; Fréjus 19 h ; pages de recherche jamais billetterie, Infoconcert = Infos ; programme de décembre de L'Antre relu à la main ; affiche Zona De Perreo de Panda Events ; photo d'équipe du Dix-Huit refusée ; sourceOfficielle ; « en concert » retiré ; 7 titres génériques traduits ; og:image officielle de 5 festivals) ; lot site (barre de Ce soir sur écran bas, fetchpriority, actus sur fond flou, affiches de programme jamais en tête, ligne fauteuil raccourcie, Brodinski, neige sur accueil et page de saison seulement, kit presse SVG/crème/captures, Source : nom, manger tard ouvert 22 h-6 h et vrais afters, 14 juillet traduit, recherche LGBTQ+ sourcée, plafond 120 Ko compressé pour l'accueil)."
+  },
+  {
    "numero": "2.07.03",
    "date": "2026-12-09",
    "titre": "Boutons plus clairs",
