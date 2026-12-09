@@ -138,3 +138,17 @@ test('panel16 10 : recherche « discoteca Monaco » : les clubs de Monaco ; un s
   assert.match(css, /\.recherche input\[type=search\]:focus-visible,\.recherche input:focus-visible\{outline:none\}\n\.recherche:has\(input:focus-visible\)\{box-shadow:none\}/);
   assert.match(css, /footer p a\{min-height:32px;line-height:32px\}/);
 });
+
+test('panel16 11 : une photo du lieu en tête de fiche porte la légende « Photo du lieu : X » (6 langues)', async () => {
+  const { LIB_PHOTO_LIEU, legendePhotoLieu } = await import('../src/site.mjs');
+  const s = S({ id: 'rfm-2027-01-07', nom: 'RFM Party 80', lieu: 'Zénith de Toulon', ville: 'Toulon', photoLieu: 'site/lieux/_boka_officiel_-couv.jpg' });
+  P.vignetteTexte(true);
+  try {
+    const m = P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: { email: 'contact@exemple.fr' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });
+    assert.match(m, /<\/div><p class="legende-photo-lieu">Photo du lieu : <bdi>Zénith de Toulon<\/bdi><\/p>/);
+    const sans = S({ id: 'x-2027-01-07', lieu: 'Lieu inconnu sans photo' });
+    assert.doesNotMatch(P.pageSoiree({ lang: 'fr', t, tr, base: '../../', compte: '@teufy_official', T: {}, chemin: `soiree/${sans.id}/`, s: sans, soirees: [sans], maj: '', lieux: [] }), /legende-photo-lieu/, 'billet texte : pas de légende');
+  } finally { P.vignetteTexte(false); }
+  for (const l of LANGUES) assert.ok(LIB_PHOTO_LIEU[l], l);
+  assert.equal(legendePhotoLieu({ lieu: 'Zénith' }, 'en'), '<p class="legende-photo-lieu">Photo of the venue: <bdi>Zénith</bdi></p>');
+});

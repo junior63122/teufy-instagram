@@ -1948,6 +1948,8 @@ export function attribuerPhotosVraies(soirees) {
   }
   return PHOTOS_VRAIES;
 }
+export const LIB_PHOTO_LIEU = { fr: 'Photo du lieu', en: 'Photo of the venue', it: 'Foto del locale', es: 'Foto del local', zh: '场地照片', ar: 'صورة المكان' };
+export const legendePhotoLieu = (s, lang = 'fr') => `<p class="legende-photo-lieu">${esc(LIB_PHOTO_LIEU[lang] || LIB_PHOTO_LIEU.fr)}${s?.lieu ? `${lang === 'fr' ? '\u00a0:' : ':'} <bdi>${esc(s.lieu)}</bdi>` : ''}</p>`;
 const photoVraieDuLieu = (s) => {
   const f = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? s.photoLieu : '';
   if (f) return f;
@@ -3060,7 +3062,9 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // Panel tour 15 (organisateurs, P1 : la grille de décembre de L'Antre restait l'image principale de 5 fiches) : une affiche-programme
   // n'est jamais la grande image de tête. En tête, le billet date / style / lieu (ou la vraie photo du lieu) ; dessous, le programme
   // en petit, avec sa légende, qui ouvre l'image entière.
-  const sansAff = `${VIGNETTE_TEXTE && !photoVraieDuLieu(s) ? ficheBillet(s, { base, t, lang }) : `<div class="affiche-fiche">${imagePrioritaire(vignette(s, base, t, lang))}</div>`}`;
+  // Panel tour 16 (organisateurs, RFM Party 80 : photo du Zénith sans légende, on croyait voir l'artiste) : une photo du lieu en tête
+  // de fiche est toujours légendée « Photo du lieu : X ».
+  const sansAff = `${VIGNETTE_TEXTE && !photoVraieDuLieu(s) ? ficheBillet(s, { base, t, lang }) : `<div class="affiche-fiche">${imagePrioritaire(vignette(s, base, t, lang))}</div>${photoVraieDuLieu(s) ? legendePhotoLieu(s, lang) : ''}`}`;
   const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:${s.dims[0]}px"` : ''}` })
     : prog ? `${sansAff}${programmeMini(s, { base, lang })}${lienEnvoieAffiche(s, { base, lang })}`
       : `${sansAff}${lienEnvoieAffiche(s, { base, lang })}`;

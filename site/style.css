@@ -2659,3 +2659,5 @@ footer p a{min-height:32px;line-height:32px}
 .bouton-infos.vers-instagram svg{width:16px;height:16px;vertical-align:-3px;margin-inline-end:6px}
 /* Prochaines soirées (pas de soirée ce soir) : chaque carte dit son jour, puisque ce n'est pas ce soir. */
 .pcs-suite-liste .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
+/* Photo du lieu en tête de fiche (pas d'affiche) : toujours légendée, pour ne pas la prendre pour l'artiste de la soirée. */
+.legende-photo-lieu{margin:6px 0 0;font-size:0.8125rem;color:#c8c2b8;text-align:center}
