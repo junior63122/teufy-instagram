@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:la-spicy-100-shatta-2026-12-10@teufy
-DTSTAMP:20261209T013118Z
+DTSTAMP:20261209T064329Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:LA SPICY — 100% SHATTA
@@ -26,11 +26,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shafro-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261209T013118Z
+DTSTAMP:20261209T064329Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Shafro #3 - Afro\, Shatta\, Bouyon
-LOCATION:Le Factory La Farlède\, La Farlède
+LOCATION:Le Factory la Farlède\, La Farlède
 DESCRIPTION:Dernière teuf shatta et bouyon avant Noël avec le crew SHAFRO
   au Factory.\nFiche et billets : https://teufyparty.com/soiree/shafro-3-af
  ro-shatta-bouyon-2026-12-20/\nVia Teufy @teufy_official
@@ -39,6 +39,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : Shafro #3 - Afro\, Shatta\, Bouyon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:caribbean-royal-2027-2026-12-31@teufy
+DTSTAMP:20261209T064329Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:CARIBBEAN ROYAL 2027
+LOCATION:Boka Club\, Toulon
+DESCRIPTION:Réveillon 2026‑2027 au Boka Club avec line‑up complet et d
+ ress code rouge & noir\nFiche et billets : https://teufyparty.com/soiree/c
+ aribbean-royal-2027-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/caribbean-royal-2027-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : CARIBBEAN ROYAL 2027
 END:VALARM
 END:VEVENT
 END:VCALENDAR
