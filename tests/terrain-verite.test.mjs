@@ -38,7 +38,7 @@ test('lieux inventés par la recherche web : sans preuve, jamais publiés', () =
   assert.ok(!ecartes.some((l) => /Môme Monte/.test(l.nom)), 'La Môme Monte-Carlo existe (Visit Monaco, fiche de l’équipe)');
   // Le contrôle des données le relève sur les pages publiées.
   const c = readFileSync(new URL('../outils/controle-donnees.mjs', import.meta.url), 'utf8');
-  assert.match(c, /lieu sans source vérifiée publié/);
+  assert.match(c, /lieu démenti publié/);
   assert.match(c, /lien « Site » mort connu/);
   // La construction applique la règle et ne garde aucun site mort connu, quelle que soit la source du lieu.
   const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
@@ -93,8 +93,8 @@ test('heure et prix relus sur la source officielle (Dakeez, Piche) : ils remplac
   assert.equal(dak.price, 26.9);
   assert.match(dak._champs_verifies, /jds\.fr/);
   const pi = champsVerifies({ name: 'Piche', url: 'https://www.seetickets.com/fr/d/event/piche/el-mediator/10786524', start: '2026-12-12T19:30:00.000Z', price: 22, offres: [{ url: 'https://www.seetickets.com/fr/d/event/piche/el-mediator/10786524', prix: 22 }] });
-  assert.equal(pi.price, 24.3);
-  assert.equal(pi.offres[0].prix, 24.3);
+  assert.equal(pi.price, 27);
+  assert.equal(pi.offres[0].prix, 27);
   for (const v of lire('contenus/soirees-verifiees.json').soirees) assert.ok(/^https?:\/\//.test(v.source.split(' ')[0]), 'chaque champ relu cite sa source');
   const F = lire('evenements-france.json').evenements, e = F.find((x) => /^Dakeez/.test(x.name));
   if (e) { const s = filtrerAgenda([e]).soirees[0]; assert.equal(s.price, 26.9); assert.equal(s.description, ''); }
@@ -154,4 +154,19 @@ test('photo d’un plat : jamais seul visuel d’une soirée (réveillon du Magn
   assert.equal(v.soiree, false);
   assert.equal(photoLieuPourSoiree('', { liste }), false);
   assert.match(readFileSync(new URL('../src/photos-lieux.mjs', import.meta.url), 'utf8'), /x\.soiree !== false/);
+});
+
+test('directeur 09/12 : un lieu sans source reste publié, seuls les lieux démentis sont retirés', async () => {
+  const { lieuDementi, sourcesLieux } = await import('../src/lieux-verite.mjs');
+  const s = sourcesLieux();
+  // Lieu sans aucune source (ni carte, ni équipe, ni site) : publié.
+  assert.equal(lieuDementi({ nom: 'Tahiti Beach Test', ville: 'Ramatuelle' }, s), '');
+  // Lieux inventés du contrôle terrain : démentis même si le robot les réécrit sans site.
+  for (const [nom, ville] of [['Nikki Beach Menton', 'Menton'], ['Le Club 55', 'Menton'], ['Bar Le 8', 'Menton'], ['Le Sunset', 'Beausoleil'], ['Le Bar des Amis', 'Beausoleil']])
+    assert.ok(lieuDementi({ nom, ville, site: '' }, s), nom);
+  // Site mort connu sans autre preuve : démenti.
+  assert.ok(lieuDementi({ nom: 'Bar Inconnu', ville: 'Nice', site: 'https://www.barle8.com' }, s));
+  // Au moins 40 lieux de la recherche web restent publiés (règle stricte refusée par le directeur).
+  const { lieux } = (await import('../src/lieux-verite.mjs')).lieuxSources(lire('contenus/lieux-nuit.json').lieux);
+  assert.ok(lieux.length >= 40, `${lieux.length} lieux publiés`);
 });

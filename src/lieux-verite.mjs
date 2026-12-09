@@ -106,12 +106,27 @@ export function sourcesLieux() {
   if (SOURCES) return SOURCES;
   let verifs = [];
   try { for (const f of readdirSync(path.join(ROOT, 'audits', 'verif-lieux')).filter((x) => /\.json$/.test(x))) verifs.push(...(lire(`audits/verif-lieux/${f}`, []) || [])); } catch {}
-  return (SOURCES = { osm: lire('contenus/lieux-osm.json', {}).lieux || [], manuels: lire('contenus/lieux-manuels.json', {}).lieux || [], verifs });
+  return (SOURCES = { dementis: lire('contenus/lieux-dementis.json', {}).lieux || [], osm: lire('contenus/lieux-osm.json', {}).lieux || [], manuels: lire('contenus/lieux-manuels.json', {}).lieux || [], verifs });
 }
-/** Lieux qui ont une preuve ; `ecartes` : ceux de la liste de la recherche web qui n'en ont aucune (jamais publiés). */
+/**
+ * Lieu démenti (sinon '') : sans aucune preuve ET avec une preuve du contraire. Directeur, 09/12/2026 (« non » à la règle stricte
+ * qui retirait ~25 lieux simplement faute de source) : un lieu sans source reste publié ; on ne retire que les lieux inventés,
+ * c'est-à-dire dont le seul site connu est mort (domaine inexistant, 404 : les faux « Nikki Beach Menton », « Le Sunset »…) ou
+ * qui sont la copie d'un lieu prouvé dans une autre commune (« Ô Petit Monde » à La Seyne, alors qu'il est à Sanary).
+ */
+export function lieuDementi(l = {}, sources = {}) {
+  const cle = (x) => `${sansAccent(x?.nom || '').replace(/[^a-z0-9]/g, '')}|${sansAccent(x?.ville || '').replace(/[^a-z0-9]/g, '')}`;
+  if ((sources.dementis || []).some((d) => cle(d) === cle(l))) return 'lieu démenti (contenus/lieux-dementis.json)';
+  if (preuveLieu(l, sources)) return '';
+  if (l.site && lienMortConnu(l.site, sources.morts)) return 'site inexistant';
+  const n = sansAccent(l.nom || '').replace(/[^a-z0-9]/g, '');
+  if (n.length >= 4 && [...(sources.manuels || []), ...(sources.osm || [])].some((x) => x && !x.retirer && x.nom && sansAccent(x.nom).replace(/[^a-z0-9]/g, '') === n && x.ville && !memeCommune(l.ville, x.ville))) return 'lieu prouvé dans une autre commune';
+  return '';
+}
+/** Lieux publiables ; `ecartes` : lieux démentis (inventés), jamais publiés. Un lieu simplement sans source reste publié. */
 export function lieuxSources(lieux = [], sources = sourcesLieux()) {
   const gardes = [], ecartes = [];
-  for (const l of lieux) (preuveLieu(l, sources) ? gardes : ecartes).push(l);
+  for (const l of lieux) (lieuDementi(l, sources) ? ecartes : gardes).push(l);
   return { lieux: gardes, ecartes };
 }
 

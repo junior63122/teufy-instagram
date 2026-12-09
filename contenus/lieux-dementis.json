@@ -1,0 +1,10 @@
+{
+ "_note": "Lieux démentis (inventés par la recherche web) : jamais publiés, même si le robot les réécrit. Contrôle terrain du 09/12/2026 : leur seul site était un domaine inexistant (vérifié deux fois par DNS) ou une page 404, et aucune carte, fiche de l'équipe, soirée ni compte ne les confirme. Un lieu simplement sans source n'a rien à faire ici (directeur, 09/12/2026 : non à la règle stricte).",
+ "lieux": [
+  { "nom": "Nikki Beach Menton", "ville": "Menton", "preuve": "site nikkibeach.com/menton en 404, aucun Nikki Beach à Menton sur le site officiel" },
+  { "nom": "Le Club 55", "ville": "Menton", "preuve": "domaine club55-menton.com inexistant ; le Club 55 est à Ramatuelle" },
+  { "nom": "Bar Le 8", "ville": "Menton", "preuve": "domaine barle8.com inexistant" },
+  { "nom": "Le Sunset", "ville": "Beausoleil", "preuve": "domaine sunset-beausoleil.com inexistant" },
+  { "nom": "Le Bar des Amis", "ville": "Beausoleil", "preuve": "domaine bar-des-amis.fr inexistant" }
+ ]
+}

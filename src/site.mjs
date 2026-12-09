@@ -833,7 +833,7 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   // par la recherche web, avec un faux site) : aucun site mort connu, quelle que soit la source ; un lieu sans aucune preuve (carte,
   // équipe, partenaire, soirée, compte confirmé, vérification, site qui porte son nom) n'est pas publié (src/lieux-verite.mjs).
   for (const l of tous) if (lienMortConnu(l.site)) l.site = '';
-  { const { lieux: prouves, ecartes } = lieuxSources(tous); if (ecartes.length) log(`Site : ${ecartes.length} lieu(x) sans source vérifiée écarté(s) : ${ecartes.map((l) => `${l.nom} (${l.ville})`).join(', ').slice(0, 600)}`); tous.length = 0; tous.push(...prouves); }
+  { const { lieux: prouves, ecartes } = lieuxSources(tous); if (ecartes.length) log(`Site : ${ecartes.length} lieu(x) démenti(s) écarté(s) : ${ecartes.map((l) => `${l.nom} (${l.ville})`).join(', ').slice(0, 600)}`); tous.length = 0; tous.push(...prouves); }
   // 3. Engagement Instagram récent (40 comptes par passage, gardé 3 jours).
   if (ig && api.businessDiscovery) {
     // D'abord les lieux encore sans logo (jamais mesurés depuis l'ajout des logos), puis les mesures les plus anciennes.

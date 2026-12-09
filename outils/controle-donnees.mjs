@@ -169,7 +169,7 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
 //    sans aucune preuve (src/lieux-verite.mjs preuveLieu) ; b) lien « Site » d'un lieu connu mort (domaine inexistant, 404) ;
 // c) ville du lieu qui contredit le code postal de son adresse (« 83350 » affiché à Saint-Tropez) ;
 // d) même tête d'affiche au même lieu à deux dates proches sans série (Ben Carter le 12 et le 17 au Dix-Huit) : à vérifier.
-{ const { preuveLieu, sourcesLieux, communeDeLAdresse, memeCommune } = await import('../src/lieux-verite.mjs');
+{ const { lieuDementi, sourcesLieux, communeDeLAdresse, memeCommune } = await import('../src/lieux-verite.mjs');
   const { lienMortConnu } = await import('../src/filtre-agenda.mjs');
   const { memeAffichePresDeDates } = await import('../src/qualite-soirees.mjs');
   const src = sourcesLieux(), parSlug = new Map((lire('contenus/lieux-nuit.json', {}).lieux || []).filter((l) => l?.slug).map((l) => [l.slug, l]));
@@ -178,7 +178,7 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
     const f = path.join(dl, x, 'index.html'); if (!existsSync(f)) continue;
     const html = readFileSync(f, 'utf8'); if (/http-equiv="refresh"/i.test(html)) continue;
     const l = parSlug.get(x);
-    if (l && !preuveLieu(l, src)) err(`clubs-bars/${x}/`, `lieu sans source vérifiée publié (« ${l.nom} », ${l.ville} : ni carte, ni équipe, ni soirée, ni compte confirmé, ni site qui le nomme)`);
+    if (l && lieuDementi(l, src)) err(`clubs-bars/${x}/`, `lieu démenti publié (« ${l.nom} », ${l.ville} : ${lieuDementi(l, src)} ; ni carte, ni équipe, ni soirée, ni compte confirmé, ni site qui le nomme)`);
     for (const m of (html.match(/<p class="lieu-actions">[\s\S]*?<\/p>/) || [''])[0].matchAll(/href="(https?:\/\/[^"]+)"/g)) if (lienMortConnu(m[1].replace(/&amp;/g, '&'))) err(`clubs-bars/${x}/`, `lien « Site » mort connu (${m[1]})`);
     const ld = (html.match(/"@type":"(?:NightClub|BarOrPub)"[\s\S]*?"address":(\{[^}]*\})/) || [])[1];
     if (ld) { try { const a = JSON.parse(ld), c = communeDeLAdresse(a.streetAddress); if (c && a.addressLocality && !memeCommune(c, a.addressLocality)) err(`clubs-bars/${x}/`, `ville « ${a.addressLocality} » contredite par le code postal de l'adresse (${c})`); } catch {} }

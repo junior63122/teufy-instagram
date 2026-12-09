@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.19",
+   "date": "2026-12-09",
+   "titre": "Lieux rétablis",
+   "public": [
+    "Les clubs et bars retirés faute de source sont de retour ; seuls les lieux qui n'existent pas restent retirés."
+   ],
+   "notes": "Décisions du directeur du 09/12 : non à la règle stricte (lieuDementi : un lieu n'est retiré que s'il est démenti, contenus/lieux-dementis.json pour les 5 lieux inventés, site mort connu ou copie d'un lieu prouvé dans une autre commune ; 46 lieux de la recherche web publiés au lieu de 18) ; Piche au plein tarif 27 € ; offre Barathym masquée (alcool) ; bouton haut de page laissé masqué sur téléphone."
+  },
+  {
    "numero": "2.07.18",
    "date": "2026-12-09",
    "titre": "Infos plus justes",
