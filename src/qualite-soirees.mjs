@@ -269,7 +269,9 @@ export function prixContreditParTexte(e) {
  *  remplacé par le prix sur place écrit par l'organisateur. */
 export function prixSurPlace(e) {
   if (!e.source || e.source === 'web' || !(e.price == null || e.price > 0)) return e;
-  const l = phrasesDe(String(e.description || '').replace(/\s+\/\s+/g, '. ')).filter((p) => /sur place|on site|[àa] l['’]entr[ée]e|at the door|\bdoor\b/i.test(p) && !/fast ?pass|pr[ée]vente|en ligne|online/i.test(p.split(/sur place|on site|at the door|\bdoor\b/i)[0].slice(-40)))
+  // Contrôle terrain du 09/12/2026 (Roots Reggae Vibes « dès 11,85 € » en ligne, « Entrée : 10 € sur place » dans la description
+  // complète de la page Eventbrite, texte_complet) : le texte complet de l'organisateur est lu aussi, ligne par ligne.
+  const l = phrasesDe(`${e.description || ''}\n${e.texte_complet || ''}`.replace(/\s+\/\s+/g, '. ').replace(/\s*\n+\s*/g, '. ')).filter((p) => /sur place|on site|[àa] l['’]entr[ée]e|at the door|\bdoor\b/i.test(p) && !/fast ?pass|pr[ée]vente|en ligne|online/i.test(p.split(/sur place|on site|at the door|\bdoor\b/i)[0].slice(-40)))
     .flatMap(prixDuTexte).filter((x) => x > 0 && x < 500);
   if (!l.length) return e;
   const p = Math.min(...l);
@@ -280,8 +282,27 @@ export function prixSurPlace(e) {
 /** « Gratuit » qui n'en est pas un (tour 5, IPN New Year's Eve : prix 0 donné par la recherche web, bouton « Billets » et texte
  *  « Les billets sont requis, même si le prix exact n'est pas indiqué ») : le prix devient inconnu, jamais « Gratuit » ; la phrase
  *  creuse sur le prix non indiqué part. Un texte qui dit gratuit / entrée libre garde le 0. */
+// Contrôle terrain du 09/12/2026 (ancien défaut 8 : La Tocardise « Gratuit » alors que la billetterie la vend 9 € et que le texte
+// parle de prévente ; Les Copains d'Abord « entrée gratuite généralement proposée en début de nuit » ; Showcase #5 à 0 € sans un mot
+// sur le prix) : un 0 venu de la recherche web n'est « Gratuit » qu'avec une preuve : le texte le dit sans réserve, ou une
+// billetterie connue donne la place de CETTE soirée à 0 €. Une offre payante, une prévente, une P.A.F. ou une gratuité sous
+// condition (« généralement », « avant 1h ») le contredisent : prix inconnu (« Prix non communiqué »), jamais deviné.
+export const BILLETTERIE_CONNUE = /^https:\/\/(?:[a-z0-9-]+\.)*(?:shotgun\.live|dice\.fm|ra\.co|residentadvisor\.net|weezevent\.com|billetweb\.fr|eventbrite\.(?:fr|com|co\.uk)|helloasso\.com|feverup\.com|fnacspectacles\.com|ticketmaster\.(?:fr|com)|seetickets\.(?:com|fr)|yurplan\.com|xceed\.me|bizouk\.com|billetreduc\.com|digitick\.com|tickeasy\.com|festik\.net|ticketswap\.(?:fr|com))\//i;
+const PAGE_DE_LISTE = /\/(?:venues?|cities|organizers|organisateurs|clubs|promoters)\//i;
+const DIT_GRATUIT = /gratuit|\bfree\b|entr[ée]e libre|acc[eè]s libre|sans billet/i;
+const GRATUIT_SOUS_CONDITION = /g[ée]n[ée]ralement|souvent|parfois|selon|sous condition|en d[ée]but de (?:nuit|soir[ée]e)|sur (?:liste|invitation)|guest ?list|gratuit\w*\s+(?:[^\s.]+\s+){0,3}(?:avant|jusqu['’]?\s?[àa])\s+(?:\d|minuit)/i;
+export function gratuitSansPreuve(e = {}) {
+  const offres = (e.offres || []).filter(Boolean);
+  if (e.source !== 'web' || !(e.price === 0 || (e.price == null && offres.some((o) => o.prix === 0)))) return false;
+  const t = `${e.description || ''} ${e.accroche || ''}`;
+  if (offres.some((o) => o.prix > 0) || /pr[ée]-?ventes?\b|\bp\.\s?a\.\s?f\b|\bpaf\b/i.test(t)) return true;
+  if (phrasesDe(t).some((p) => DIT_GRATUIT.test(p) && GRATUIT_SOUS_CONDITION.test(p))) return true;
+  const billetGratuit = offres.some((o) => o.prix === 0 && BILLETTERIE_CONNUE.test(o.url || '') && !PAGE_DE_LISTE.test(o.url || ''));
+  return !(billetGratuit || DIT_GRATUIT.test(`${e.name || ''} ${t}`));
+}
 const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu)\w*|aucun (?:tarif|prix) (?:n['’]est )?(?:encore )?(?:publi|annonc|communiqu|indiqu)\w*/i; // tour 7 : « Aucun tarif publié »
 export function gratuitContredit(e) {
+  if (gratuitSansPreuve(e)) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === 0 ? { ...o, prix: null } : o)), _gratuit_sans_preuve: true };
   if (e.price !== 0) return e;
   const t = `${e.description || ''} ${e.accroche || ''}`;
   if (/gratuit|\bfree\b|entr[ée]e libre|acc[eè]s libre|sans billet/i.test(`${e.name || ''} ${t}`)) return e;
@@ -291,9 +312,10 @@ export function gratuitContredit(e) {
 }
 
 /** Rubriques France et Occitanie (src/run.mjs), qui ne passent pas par nettoyerSoirees : mêmes contrôles des textes et des prix. */
-export function verifierFiche(e) {
+export function verifierFiche(e0) {
+  const e = avecPrixCites(e0);
   const x = { ...e, name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), ...(e.description != null ? { description: sansSuperlatif(nettoyerTexte(e.description)) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) };
-  return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(x))))));
+  return finEtAgeDuTexte(sansAnglais(texteFicheVerifie(gratuitContredit(prixSurPlace(prixContreditParTexte(heureDouteuse(prixDeGroupe(x))))))));
 }
 
 /** Rubriques France et Occitanie (tour 5 : 7 fiches d'un même club d'Aix tirées de sa page lieu Shotgun, textes inventés
@@ -437,9 +459,16 @@ export const imagePartageInterdite = (e = {}) => REEL.test(String(e.url || '')) 
 // (offres et liens des autres soirées du même lieu). Jamais une adresse fabriquée.
 const SHOTGUN_SOIREE = /^https?:\/\/(?:www\.)?shotgun\.live\/(?:[a-z]{2}\/)?events?\/[a-z0-9-]+\/?$/i;
 const SHOTGUN_LIEU = /^https?:\/\/(?:www\.)?shotgun\.(?:fr\/[a-z0-9-]+|live\/(?:[a-z]{2}\/)?venues\/[a-z0-9-]+)\/?$/i;
-export function billetterieCitee(events, toutes = events) {
+// Contrôle terrain du 09/12/2026 (L'Antre : page du lieu sur l'ancien domaine shotgun.fr, injoignable) : la page Shotgun du lieu
+// sur shotgun.live passe devant, qu'elle vienne des données ou du lien en bio du compte confirmé du lieu (comptes-verifies.json).
+const FICHIER_COMPTES = fileURLToPath(new URL('../contenus/comptes-verifies.json', import.meta.url));
+let SITES_COMPTES;
+const sitesComptes = () => (SITES_COMPTES ??= (() => { try { return Object.fromEntries(Object.entries(JSON.parse(readFileSync(FICHIER_COMPTES, 'utf8'))).filter(([, v]) => v?.ok && SHOTGUN_LIEU.test(v.site || '')).map(([k, v]) => [k, v.site])); } catch { return {}; } })());
+const prefereShotgunLive = (l) => [...l].sort((a, b) => (/shotgun\.live/i.test(b[1]) ? 1 : 0) - (/shotgun\.live/i.test(a[1]) ? 1 : 0));
+export function billetterieCitee(events, toutes = events, { comptes = sitesComptes() } = {}) {
   const pagesLieu = [];
   for (const e of toutes) for (const u of [e.url, ...(e.offres || []).map((o) => o.url)]) if (SHOTGUN_LIEU.test(u || '') && lieuCle(e)) pagesLieu.push([lieuCle(e), u]);
+  for (const e of toutes) for (const c of e.instagram || []) if (comptes[c] && lieuCle(e)) pagesLieu.push([lieuCle(e), comptes[c]]);
   const brutes = new Map();
   for (const e of toutes) if (e?.name && e.start) brutes.set(`${e.name}|${e.start}`, [...(brutes.get(`${e.name}|${e.start}`) || []), ...(e.offres || [])]);
   return events.map((e) => {
@@ -453,7 +482,7 @@ export function billetterieCitee(events, toutes = events) {
     if (!(e._cite_shotgun || offreShotgun || /shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`)) || (e.url && !/instagram\.com\//i.test(e.url))) return e;
     const soiree = offresOrig.find((u) => SHOTGUN_SOIREE.test(u || ''));
     const k = lieuCle(e);
-    const lieu = !soiree && k ? (pagesLieu.find(([l]) => l === k || l.startsWith(k) || k.startsWith(l))?.[1] || offresOrig.find((u) => SHOTGUN_LIEU.test(u))) : '';
+    const lieu = !soiree && k ? (prefereShotgunLive(pagesLieu.filter(([l]) => l === k || l.startsWith(k) || k.startsWith(l)))[0]?.[1] || offresOrig.find((u) => SHOTGUN_LIEU.test(u))) : '';
     const u = soiree || lieu;
     return u ? { ...e, url: u, ...(lieu ? { billetterie_du_lieu: true } : {}), _lien_shotgun: e.url || '' } : e;
   });
@@ -487,6 +516,20 @@ export function titreDateIncoherente(e) {
 /** Commence entre 6 h et 17 h (heure de Paris) : événement de journée. */
 export function estDeJour(e) { const t = Date.parse(e.start); if (!t) return false; const h = +partsParis(t).hour; return h >= 6 && h < 17; }
 
+// Contrôle terrain du 09/12/2026 (« Nouvel An ininterrompu » à L'Antre affiché 18h00 : 17:00Z, l'heure bouche-trou d'une date
+// sans heure, alors que le texte dit « de 21 h jusqu'au lever du jour ») : une heure de 18h00 venue de la recherche web, contredite
+// par l'heure de début écrite dans le texte, n'est pas affichée (« heure non précisée ») ; l'heure du texte n'est pas reprise
+// (texte rédigé par la recherche, jamais une source) ni aucune autre heure devinée.
+const DEBUT_ECRIT = /(?:\bde|\bd[èe]s|[àa] partir de|d[ée]marre(?:ra)? [àa]|commence(?:ra)? [àa]|d[ée]but(?:e|era)? [àa]|portes? (?:ouvertes? )?[àa]|ouvre(?:ra)? (?:ses portes )?[àa])\s+(\d{1,2})\s?h/gi;
+export function heureDouteuse(e) {
+  if (e.source !== 'web' || e.heure_inconnue === true || e.manuel || !Date.parse(e.start)) return e;
+  const p = partsParis(Date.parse(e.start)); if (+p.hour !== 18 || new Date(e.start).getUTCMinutes() !== 0) return e;
+  const debuts = [...String(e.description || '').matchAll(DEBUT_ECRIT)].map((m) => +m[1]).filter((h) => h >= 0 && h <= 24);
+  if (!debuts.length || debuts.includes(18)) return e;
+  const { end, ...reste } = e; void end;
+  return { ...reste, heure_inconnue: true, _heure_douteuse: { source: '18:00', texte: debuts } };
+}
+
 /** Les règles, dans l'ordre. */
 /** Billet vendu pour un groupe (« 10 People Group », « groupe de 6 », « table pour 8 ») : le prix de la source n'est pas
  * le prix d'une entrée (02/12/2026, contrôle terrain : Karao-Quiz annoncé « dès 154,69 € », prix d'un groupe de 10).
@@ -495,6 +538,9 @@ export function estDeJour(e) { const t = Date.parse(e.start); if (!t) return fal
 export function prixDeGroupe(e) {
   const t = `${e.name || ''} ${e.description || ''}`;
   const m = t.match(/\b(\d{1,2})\s*(?:people|persons|personnes|pers\.?)\s*(?:group|groupe)\b/i) || t.match(/\b(?:groupe|group|table)\s*(?:de|of|pour|for)\s*(\d{1,2})\b/i);
+  // Contrôle terrain du 09/12/2026 (Jimmy'z « dès 150 € » : « booking fee de 150 € », prix d'une réservation de table) : un prix
+  // écrit comme frais de réservation, de table ou minimum de consommation n'est pas le prix d'une entrée : retiré.
+  if (e.price > 0 && phrasesDe(`${e.description || ''} ${e.accroche || ''}`).some((p) => /booking fee|frais de r[ée]servation|r[ée]servation (?:de|d['’]une) table|minimum (?:spend|de consommation)|\btables? (?:vip|bouteilles?)\b/i.test(p) && prixDuTexte(p).includes(e.price))) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === e.price ? { ...o, prix: null } : o)), _prix_table: e.price };
   if (!m || !(+m[1] >= 2) || !(e.price > 0)) return e;
   return { ...e, price: null, prix_groupe: { personnes: +m[1], prix: e.price } };
 }
@@ -598,9 +644,19 @@ export function adresseUtile(a, ville = '') {
   return r.trim() ? x : '';
 }
 export const titreSansEmoji = (t) => String(t ?? '').replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}️‍]+/gu, ' ').replace(/\s{2,}/g, ' ').trim();
+// Contrôle terrain du 09/12/2026 : montants écrits avec « € » dans le texte d'origine (« L'entrée coûte 10 € avec une conso »,
+// « 25‑35 € »), relevés avant que le nettoyage retire la phrase (alcool, contradiction) : ils servent de preuve du prix.
+const ESP = '[\\s\\u00a0\\u202f]*';
+export const prixCitesDuTexte = (t) => {
+  const r = [], re = new RegExp(`(?:^|[^0-9,.])(\\d{1,4}(?:[.,]\\d{1,2})?)(?:${ESP}[-‐‑–]${ESP}(\\d{1,4}(?:[.,]\\d{1,2})?))?${ESP}(?:€|eur)`, 'gi');
+  for (const m of String(t || '').matchAll(re)) for (const v of [m[1], m[2]]) if (v) r.push(Number(v.replace(',', '.')));
+  return [...new Set(r)];
+};
+const avecPrixCites = (e) => { const p = prixCitesDuTexte(`${e.description || ''}\n${e.accroche || ''}\n${e.texte_complet || ''}`); return p.length ? { ...e, _prix_cites: [...new Set([...(e._prix_cites || []), ...p])] } : e; };
+
 export function nettoyerSoirees(events, { log = () => {} } = {}) {
   let n = 0;
-  const corriges = corrigerVilles(events.map((e) => ({ ...e, ...(/shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`) ? { _cite_shotgun: true } : {}), name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(typeof e.address === 'string' ? { address: adresseUtile(e.address, e.city) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
+  const corriges = corrigerVilles(events.map(avecPrixCites).map((e) => ({ ...e, ...(/shotgun/i.test(`${e.description || ''} ${e.accroche || ''}`) ? { _cite_shotgun: true } : {}), name: sansSuperlatif(nettoyerTexte(titreSansEmoji(e.name))), description: sansSuperlatif(nettoyerTexte(e.description)), venue: nettoyerTexte(e.venue), ...(typeof e.address === 'string' ? { address: adresseUtile(e.address, e.city) } : {}), ...(e.accroche != null ? { accroche: sansSuperlatif(nettoyerTexte(e.accroche)) } : {}) })))
     .map((e) => { const x = corrigerRecurrence(corrigerNuit(corrigerFuseau(e))); if (x !== e || e._ville_corrigee) n++; return x; });
   // 24/11/2026 (directeur : « il peut y avoir des événements en journée, ils peuvent intéresser les gens aussi, mais on doit très
   // bien différencier la nuit de la journée ») : les événements de journée restent, marqués « journee » ; le site les signale
@@ -609,7 +665,7 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   const exclu = (e) => weekEndIncoherent(e) || !pourJeunes(e) || titreDateIncoherente(e) || estCorrigee(e) || /\*{2,}/.test(e.name);
   const faux = corriges.filter(exclu);
   for (const e of faux.filter((e) => titreDateIncoherente(e) || estCorrigee(e))) log(`  Contrôle : « ${e.name} » écartée (${estCorrigee(e) ? 'signalée par le contrôle des données' : 'le titre annonce une autre date'}).`);
-  const fusion0 = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe);
+  const fusion0 = fusionnerMemeNuit(corriges.filter((e) => !exclu(e))).map((e) => (estDeJour(e) ? { ...e, journee: true } : e)).map(prixDeGroupe).map(heureDouteuse);
   // 08/12/2026 (panel) : texte d'une autre soirée, prix ou promesse faux, urgence, styles non confirmés, liens génériques ou
   // morts, doublons sans heure et annonces répétées (src/filtre-agenda.mjs).
   const { soirees: filtrees, ecartees } = filtrerAgenda(fusion0);

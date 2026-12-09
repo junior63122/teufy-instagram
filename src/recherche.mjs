@@ -358,7 +358,7 @@ export function offresDe(l) {
     const prev = m.get(p);
     // Disponibilité seulement quand la billetterie l'a donnée (champ `disponibilite` de l'offre ou de la soirée lue).
     const disponibilite = ['en_vente', 'complet', 'bientot'].includes(o.disponibilite) ? o.disponibilite : '';
-    if (!prev || (prix != null && (prev.prix == null || prix < prev.prix))) m.set(p, { plateforme: p, url, prix, ...(disponibilite ? { disponibilite } : {}) });
+    if (!prev || (prix != null && (prev.prix == null || prix < prev.prix))) m.set(p, { plateforme: p, url, prix, ...(disponibilite ? { disponibilite } : {}), ...(o.officielle === true || prev?.officielle ? { officielle: true } : {}) });
   }
   return [...m.values()];
 }
@@ -470,7 +470,7 @@ export async function lienMort(url, { fetchFn = fetch } = {}) {
   try {
     const r = await fetchFn(url, { redirect: 'follow', signal: AbortSignal.timeout(12000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; TeufyBot/1.0; +https://teufyparty.com)' } });
     return r.status === 404 || r.status === 410;
-  } catch { return false; }
+  } catch (err) { return /ENOTFOUND|EAI_NONAME/.test(String(err?.cause?.code || err?.code || '')); } // contrôle terrain 09/12 : domaine inexistant (shotgun.fm) = lien mort
 }
 export async function retirerLiensMorts(liste, { log = console.log, fetchFn = fetch, max = 120 } = {}) {
   // 09/12/2026 : l'adresse vérifiée est notée à part (url_verifiee) ; « lien_verifie » peut être la page officielle de la soirée

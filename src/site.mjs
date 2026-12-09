@@ -26,7 +26,7 @@ import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { fusionnerLieux, motsDuLieu } from './lieux-doublons.mjs';
 import { photoLieuRefusee, photoLieuValidee, photoLieuPourSoiree, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
-import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
+import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree, BILLETTERIE_CONNUE, prixCitesDuTexte } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
@@ -1109,7 +1109,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Mêmes règles de fiabilité que les posts : pas de soirée douteuse, web vérifié ou très fiable.
   const fiables = fusionner(events)
     .filter((e) => dansZoneSite(e, VILLES_POSTS))
-    .filter((e) => e.source !== 'web' || (!e.douteux && (e.verifie || (e.confiance ?? 0) >= 0.85)))
+    .filter((e) => e.source !== 'web' || (!e.douteux && (e.verifie || (e.confiance ?? 0) >= 0.85 || ((e.confiance ?? 0) >= 0.7 && billetterieDeLaSoiree(e)))))
     .filter((e) => { const t = Date.parse(e.start); return t >= debut && t <= fin; })
     .sort((a, b) => a.start.localeCompare(b.start));
 
@@ -1173,19 +1173,24 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     for (let k = 2; pris.has(id); k++) id = `${slug(e.name)}-${cle(e.start)}-${k}`;
     pris.add(id);
     // Jamais un lien interne de recherche (redirection Google « vertexaisearch ») à la place de la vraie billetterie.
+    // Contrôle terrain du 09/12/2026 (L'Antre : « Billets » vers la page générale du lieu sur Shotgun) : la page du lieu reprise
+    // par billetterieCitee est montrée pour ce qu'elle est (« Page du lieu sur Shotgun », lien secondaire), le bouton principal reste
+    // le lien de l'annonce (« Infos »).
+    const pageDuLieu = e.billetterie_du_lieu === true && /^https:\/\/[^\s"<>]+$/.test(e.url || '') && /^https?:\/\//.test(e._lien_shotgun || '') ? e.url : '';
+    if (pageDuLieu) e = { ...e, url: e._lien_shotgun };
     const url0 = /^https?:\/\//.test(e.url || '') && !/^https?:\/\/[^/]+\/?$/.test(e.url) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(e.url) ? e.url : '';
     // Panel tour 16 (concurrents : « Infos » vers allevents.in et infoconcert.com) : jamais un agrégateur concurrent comme lien de la
     // soirée ; le lien vérifié (publication de l'organisateur, page du lieu) ou une vraie billetterie à la place, sinon rien.
     const url = lienSansAgregateur(url0, [e.lien_verifie, ...(e.offres || []).map((o) => o?.url)]);
-    const offres = offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && !PAGE_GENERALE.test(o.url) && !AGREGATEUR.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9)); // jamais un réseau social
+    const offres = uneOffreParBilletterie(offresPropres((e.offres || []).filter((o) => /^https:\/\//i.test(o.url || '') && !PAS_BILLETTERIE.test(nomDomaine(o.url)) && offreDeConfiance(o, e) && !PAGE_GENERALE.test(o.url) && !AGREGATEUR.test(o.url)) /* https seulement (revue de sécurité du 27/11/2026) */).sort((a, b) => (a.prix ?? 1e9) - (b.prix ?? 1e9))); // jamais un réseau social
     return {
       // Adresse sans « France » collé par la fusion de deux sources (« …, 06000 Nice, France Nice », 23/11/2026).
       id, zone, nom: e.name, debut: e.start, jour: cle(e.start), lieu: e.venue || '', adresse: typeof e.address === 'string' && RE_VOIE.test(e.address) ? e.address.trim().slice(0, 160) : '', ville: e.city || '', adresse: String(e.address || '').replace(/,?\s*France\b/gi, '').replace(/\s{2,}/g, ' ').trim(), filtreVille: ville,
       // « dès X € » = le moins cher de tous les prix connus (23/11/2026 : 22,49 € affiché alors qu'une billetterie le vendait 15 €).
-      prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; return m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
+      prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; /* contrôle terrain 09/12 (Damn Peach) : « Entrée gratuite » lu sur l'affiche officielle, sans condition */ return m == null && !prixTexte && !(e.offres || []).some((o) => o?.prix > 0) && !e._gratuit_sans_preuve && affiche && gratuitSurAffiche(texteDeLAffiche(path.join(ROOT, affiche))) ? 0 : prixSansSource(m, e, url, offres) ? null : m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
-      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, sourcePage: /^https:\/\/[^\s"<>]+$/.test(e.source_page || '') ? e.source_page : '', siteLieu: /^https:\/\/[^\s"<>]+$/.test(e.site_lieu || '') ? e.site_lieu : '' /* panel tour 20, lot données : site officiel du lieu (bio de son compte confirmé) */ /* panel tour 20, lot données : page où les infos ont été lues quand le lien de la soirée était une page générale */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), /* panel tour 18 : aussi « Ailleurs en France » (pas d'alcool mis en avant) */ fin: e.end && e.heure_inconnue !== true /* panel tour 18 : jamais « – 05h00 » sans heure de début */ && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
+      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, sourcePage: /^https:\/\/[^\s"<>]+$/.test(e.source_page || '') ? e.source_page : '', siteLieu: /^https:\/\/[^\s"<>]+$/.test(e.site_lieu || '') ? e.site_lieu : '' /* panel tour 20, lot données : site officiel du lieu (bio de son compte confirmé) */ /* panel tour 20, lot données : page où les infos ont été lues quand le lien de la soirée était une page générale */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), /* panel tour 18 : aussi « Ailleurs en France » (pas d'alcool mis en avant) */ fin: e.end && e.heure_inconnue !== true /* panel tour 18 : jamais « – 05h00 » sans heure de début */ && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : pageDuLieu ? { url: pageDuLieu, compte: '' } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       .../* panel tour 11 : jamais le lieu en organisateur d'une annonce d'agrégateur ; tour 16 : l'organisateur écrit passe devant le compte du lieu */ creditSoiree(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
@@ -1553,6 +1558,10 @@ export const taillesCarte = () => TAILLES.carte;
 export const debutIcs = (iso) => { const t = Date.parse(iso); return new Date(t).toISOString().slice(14, 16) === '59' && /23:59/.test(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(t))) ? t + 60e3 : t; };
 // Panel tour 14 (lot données : startDate 22:59Z sur 33 pages pour les soirées « minuit ») : même règle dans les données pour Google.
 export const debutLd = (iso) => { const t = debutIcs(iso); return Number.isFinite(t) && t !== Date.parse(iso) ? new Date(t).toISOString() : iso; };
+// Contrôle terrain du 09/12/2026 : compte à rebours des soirées « minuit » (23h59 des billetteries) réglé sur 00h00 (debutLd), et
+// fin de la soirée pour la fiche (app.js : « Soirée terminée », plus de bouton Billets) : fin connue, sinon début + 8 h (heure
+// connue) ou le lendemain 10 h environ (date seule). Jamais affichée : sert seulement à savoir que la soirée est passée.
+export const finFiche = (s) => { const f = Date.parse(s?.fin || ''), d = Date.parse(debutLd(s?.debut || '')); if (Number.isFinite(f) && (!Number.isFinite(d) || f > d)) return new Date(f).toISOString(); return Number.isFinite(d) ? new Date(d + (s?.heureInconnue ? 17 : 8) * 3600e3).toISOString() : ''; };
 // Lignes de plus de 75 octets repliées (norme iCalendar), sinon certains agendas coupent ou refusent le fichier.
 export const plierIcs = (l) => { const o = []; let cur = '', n = 0; for (const c of Array.from(l)) { const b = Buffer.byteLength(c); if (n + b > (o.length ? 74 : 75)) { o.push(cur); cur = ''; n = 0; } cur += c; n += b; } o.push(cur); return o.map((x, i) => (i ? ` ${x}` : x)).join('\r\n'); };
 async function ics(soirees, compte) {
@@ -1567,7 +1576,7 @@ async function ics(soirees, compte) {
     const t = debutIcs(s.debut);
     await writeFile(path.join(d, `${s.id}.ics`), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Teufy//Agenda//FR', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
       `UID:${s.id}@teufy`, `DTSTAMP:${f(Date.now())}`, ...datesIcs(s, t, f), `SUMMARY:${e(s.nom)}`,
-      `LOCATION:${e([s.lieu, s.adresse, s.ville].filter(Boolean).join(', '))}`, `DESCRIPTION:${e(`${s.accroche ? `${s.accroche}\n` : ''}${s.url ? `Billets : ${s.url}\n` : ''}Via Teufy ${compte}`)}`,
+      `LOCATION:${e([s.lieu, s.adresse, s.ville].filter(Boolean).join(', '))}`, `DESCRIPTION:${e(`${s.accroche ? `${s.accroche}\n` : ''}${s.url ? `${lienBillet(s.url) ? 'Billets' : 'Infos'} : ${s.url}\n` : ''}Via Teufy ${compte}`)}`,
       ...(s.url ? [`URL:${s.url}`] : []),
       // Rappels (12/11/2026) : la veille au soir (pense à prendre ta place) et 2 h avant (on y va).
       'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-P1D', `DESCRIPTION:${e(`Demain : ${s.nom}`)}`, 'END:VALARM',
@@ -2009,6 +2018,12 @@ async function artistesDesSoirees({ soirees, log }) {
   // Les comptes vérifiés valent toujours ; les noms du cache seulement quand la soirée n'a plus d'entrée à son texte.
   const INSTA0 = lire(path.join(ROOT, 'contenus', 'artistes-insta.json'), {});
   const connusCache = artistesConnus(cache, {}), connusInsta = artistesConnus({}, INSTA0);
+  // Contrôle terrain du 09/12/2026 (« DJ K-NET » et « K-NET » : deux pages pour le même résident de L'Antre ; Pony Pony Run Run et
+  // Mungo's Hi Fi typés Person) : un artiste est rangé sous son nom sans « DJ » (une seule page, à l'adresse « dj-… » quand il est
+  // annoncé ainsi) ; le type « groupe » déjà relevé dans le cache vaut pour toutes ses soirées (MusicGroup dans le JSON-LD).
+  const cleA = (k) => k.replace(/^dj-/, '');
+  const typesConnus = new Map();
+  for (const l of Object.values(cache)) for (const a of Array.isArray(l) ? l : []) if (a?.nom && a.type === 'groupe') typesConnus.set(cleA(slugArtiste(a.nom)), 'groupe');
   for (const s of soirees) {
     const lus = s.artistes.length ? s.artistes.map((nom) => ({ nom, type: 'artiste' })) : (cache[cleS(s)] || []);
     const duTitre = artistesDuTitre(s.nom, [...connusInsta, ...(s.artistes.length || cache[cleS(s)] !== undefined ? [] : connusCache)]);
@@ -2018,23 +2033,27 @@ async function artistesDesSoirees({ soirees, log }) {
     s.artistes = [];
     for (const a of liste) {
       const k = slugArtiste(a.nom); if (!k || k.length < 2 || s.artistes.some((x) => x.slug === k)) continue; // panel tour 11 : jamais deux fois le même artiste
-      const A = parNom.get(k) || { slug: k, nom: a.nom, type: a.type || 'artiste', soirees: [] };
+      const kc = cleA(k); if (s.artistes.some((x) => x.slug === kc)) continue; // contrôle terrain 09/12 : « DJ K-NET » et « K-NET », un seul artiste
+      const A = parNom.get(kc) || { slug: k, nom: a.nom, type: typesConnus.get(kc) || a.type || 'artiste', soirees: [] };
+      if (k !== A.slug && /^dj-/.test(k)) Object.assign(A, { slug: k, nom: a.nom }); // « DJ K-NET » l'emporte sur « K-NET »
       if (!A.soirees.includes(s.id)) A.soirees.push(s.id);
-      parNom.set(k, A); s.artistes.push({ nom: A.nom, slug: k, type: A.type });
+      parNom.set(kc, A); s.artistes.push({ nom: A.nom, slug: kc, type: A.type });
     }
   }
   // Comptes Instagram vérifiés des artistes (outils/artistes-insta.mjs, sans IA) : photo, bio, abonnés, et les
   // soirées où leur nom figure au titre.
+  for (const s of soirees) for (const a of s.artistes) { const A = parNom.get(a.slug); if (A) Object.assign(a, { slug: A.slug, nom: A.nom, type: A.type }); }
   const INSTA = lire(path.join(ROOT, 'contenus', 'artistes-insta.json'), {});
   for (const [k, x] of Object.entries(INSTA)) {
     if (pasUnArtiste(x.nom, {}, { bio: x.bio })) continue; // compte d'un lieu, d'une ville ou d'un promoteur (Office de tourisme…)
-    const leurs = soirees.filter((s) => (x.soirees || []).includes(`${s.nom}|${new Date(s.debut).toISOString()}`) || s.artistes.some((a) => a.slug === k));
+    const kc = cleA(k);
+    const leurs = soirees.filter((s) => (x.soirees || []).includes(`${s.nom}|${new Date(s.debut).toISOString()}`) || s.artistes.some((a) => cleA(a.slug) === kc));
     if (!leurs.length) continue;
-    const A = parNom.get(k) || { slug: k, nom: x.nom, type: 'artiste', soirees: [] };
+    const A = parNom.get(kc) || { slug: k, nom: x.nom, type: typesConnus.get(kc) || 'artiste', soirees: [] };
     Object.assign(A, { insta: x.compte, bio: x.bio || '', abonnes: x.abonnes ?? null, site: siteArtiste(x.site), avatar: x.avatar && existsSync(path.join(ROOT, x.avatar)) ? x.avatar : '', photo: x.photo && existsSync(path.join(ROOT, x.photo)) ? x.photo : '' });
     if (/\bdj\b/i.test(`${x.compte} ${x.bio}`)) A.type = 'dj';
-    for (const s of leurs) { if (!A.soirees.includes(s.id)) A.soirees.push(s.id); if (!s.artistes.some((a) => a.slug === k)) s.artistes.push({ nom: A.nom, slug: k }); }
-    parNom.set(k, A);
+    for (const s of leurs) { if (!A.soirees.includes(s.id)) A.soirees.push(s.id); if (!s.artistes.some((a) => cleA(a.slug) === kc)) s.artistes.push({ nom: A.nom, slug: A.slug }); }
+    parNom.set(kc, A);
   }
   for (const A of parNom.values()) A.styles = [...new Set(soirees.filter((s) => A.soirees.includes(s.id)).flatMap((s) => String(s.genres || '').split(' · ')).filter(Boolean))].slice(0, 4);
   const tous = [...parNom.values()].sort((a, b) => (b.photo ? 1 : 0) - (a.photo ? 1 : 0) || (b.abonnes || 0) - (a.abonnes || 0) || b.soirees.length - a.soirees.length || a.nom.localeCompare(b.nom));
@@ -2420,7 +2439,15 @@ const AGREGATEUR = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:allevents\.in|infoconcert\.c
 // Panel tour 16 : lien principal d'une soirée sans agrégateur (Allevents, Infoconcert) : sinon le premier lien https de la liste qui
 // n'en est pas un ni une page générale, sinon ''.
 export const lienSansAgregateur = (url, autres = []) => (!url || !AGREGATEUR.test(url) ? url : (autres || []).find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !AGREGATEUR.test(u) && !PAGE_GENERALE.test(u)) || '');
-const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u);
+// Contrôle terrain du 09/12/2026 (Bandol : « Billets » vers l'agenda de l'office de tourisme ; Jimmy'z : vers la page de
+// présentation du club ; « shotgun.fm », domaine inexistant) : « Billets » seulement vers une billetterie connue, ou vers une page
+// de vente d'un site (chemin /billetterie, /tickets, /reservation, /event…). Un domaine qui imite une billetterie (shotgun.fm,
+// shotgun.co, ancien shotgun.fr) n'en est jamais une. Sinon le lien reste, libellé « Infos ».
+const MARQUE_BILLETTERIE = /(?:^|\.)(?:shotgun|dice|eventbrite|ticketmaster|weezevent|billetweb|xceed|seetickets|helloasso|feverup|yurplan|bizouk)\.[a-z.]+$/i;
+const PAGE_DE_VENTE = /^\/(?:[^?#]*\/)?(?:billets?|billetterie|tickets?|ticketing|reservations?|reserver|booking|event|events)(?:[/?#-]|$)/i;
+export const billetterieImitee = (u) => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return MARQUE_BILLETTERIE.test(h) && !BILLETTERIE_CONNUE.test(`https://${h}/`); } catch { return false; } };
+export const pageDeVente = (u) => { try { const x = new URL(u); return BILLETTERIE_CONNUE.test(u) || (PAGE_DE_VENTE.test(x.pathname) && !SITE_INFO_SEULE.test(x.hostname.replace(/^www\./, ''))); } catch { return false; } };
+export const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u) && !billetterieImitee(u) && pageDeVente(u);
 // 08/12/2026 (panel, lecteurs d'écran : 41 liens « Billets » identiques sur l'accueil) : nom accessible distinct, qui commence
 // par le texte visible (« Billets : <nom de la soirée> »).
 const nomAcc = (texte, s) => ` aria-label="${esc(`${texte} : ${s.nom}`)}"`;
@@ -2432,8 +2459,9 @@ export const LIB_BILLETTERIE_ORGA = { fr: "Billetterie de l'organisateur", en: "
 // principal : jamais présenté comme les billets de la soirée.
 export const LIB_PAGE_LIEU = { fr: (p) => `Page du lieu sur ${p}`, en: (p) => `Venue page on ${p}`, it: (p) => `Pagina del locale su ${p}`, es: (p) => `Página del local en ${p}`, zh: (p) => `${p} 上的场地页面`, ar: (p) => `صفحة المكان على ${p}` };
 export const LIB_PAGE_ORGA = { fr: (p) => `Page de l'organisateur sur ${p}`, en: (p) => `Organiser page on ${p}`, it: (p) => `Pagina dell'organizzatore su ${p}`, es: (p) => `Página del organizador en ${p}`, zh: (p) => `${p} 上的主办方页面`, ar: (p) => `صفحة المنظِّم على ${p}` };
-export const libelleOrga = (url, lang = 'fr') => { const p = nomPlateforme(url); if (!p) return LIB_BILLETTERIE_ORGA[lang] || LIB_BILLETTERIE_ORGA.fr;
-  return ((/\/venues?\//i.test(url) ? LIB_PAGE_LIEU : LIB_PAGE_ORGA)[lang] || (/\/venues?\//i.test(url) ? LIB_PAGE_LIEU : LIB_PAGE_ORGA).fr)(p); };
+export const libelleOrga = (url, lang = 'fr') => { const p = /^https?:\/\/(?:www\.)?shotgun\.fr\//i.test(url) ? 'Shotgun' : nomPlateforme(url); if (!p) return LIB_BILLETTERIE_ORGA[lang] || LIB_BILLETTERIE_ORGA.fr;
+  const lieu = /\/venues?\/|^https?:\/\/(?:www\.)?shotgun\.fr\/[a-z0-9-]+\/?$/i.test(url); /* contrôle terrain 09/12 : shotgun.fr/lantre = page du lieu */
+  return ((lieu ? LIB_PAGE_LIEU : LIB_PAGE_ORGA)[lang] || (lieu ? LIB_PAGE_LIEU : LIB_PAGE_ORGA).fr)(p); };
 // Panel tour 20 (lot données) : sans billetterie, site officiel du lieu (src/filtre-agenda.mjs siteDuLieu) en simple lien.
 export const LIB_SITE_LIEU = { fr: 'Site du lieu', en: 'Venue website', it: 'Sito del locale', es: 'Web del local', zh: '场地官网', ar: 'موقع المكان' };
 // Panel tour 26 (concurrents : 17 fiches sur 73 avec Instagram comme seul bouton ; High Club et Fac de Médecine perdaient la page officielle
@@ -3519,9 +3547,14 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   const proche = (x) => (s.zone === 'cote' || !s.zone ? (x.zone || 'cote') === 'cote' : x.zone === s.zone && x.filtreVille === s.filtreVille);
   // 02/12/2026 (contrôle terrain) : « Le même soir » proposait jusqu'à 132 km (Nice → Saint-Tropez). Quand les deux soirées ont
   // des coordonnées : 50 km au plus, les plus proches d'abord ; sinon, la ville d'abord comme avant.
-  const kmDe = (x) => (Number.isFinite(s.lat) && Number.isFinite(x.lat) ? Math.hypot((x.lat - s.lat) * 111, (x.lng - s.lng) * 80) : null);
-  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && !(kmDe(x) > 50)))
-    .sort((a, b) => (kmDe(a) ?? 25) - (kmDe(b) ?? 25)); // panel tour 11 : les 6 plus proches, puis affiches d'abord et ordre des heures
+  // Contrôle terrain du 09/12/2026 (Saint-Tropez : 3 soirées de Cannes à 70 km, Caribbean Royal à Toulon absent) : une soirée sans
+  // coordonnées prend le centre connu de sa ville (CENTRES) pour la distance, jamais une distance par défaut.
+  const posDe = (x) => (Number.isFinite(x.lat) && Number.isFinite(x.lng) ? [x.lat, x.lng] : (CENTRES.find(([re]) => re.test(x.ville || '')) || []).slice(1));
+  const kmDe = (x) => { const [a, b] = posDe(s), [c, d] = posDe(x); return Number.isFinite(a) && Number.isFinite(c) ? Math.hypot((c - a) * 111, (d - b) * 80) : null; };
+  // Même secteur (Var, Cannes, Nice…) d'abord, jusqu'à 80 km dans le secteur (le Var est grand), puis les plus proches.
+  const memeSecteur = (x) => x.filtreVille === s.filtreVille;
+  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && !(kmDe(x) > (memeSecteur(x) ? 80 : 50))))
+    .sort((a, b) => Number(memeSecteur(b)) - Number(memeSecteur(a)) || (kmDe(a) ?? 25) - (kmDe(b) ?? 25)); // panel tour 11 : les 6 plus proches, puis affiches d'abord et ordre des heures
   meme.splice(0, meme.length, ...ordreDuJour(meme.slice(0, 6), { afficheDabord: true }));
   // Panel tour 12 (fiche Ben : 2,3 Mo une fois défilée) : 6 suggestions au plus en tout, en petites vignettes (480 px, srcset).
   const style = villeDabord(soirees.filter((x) => x.id !== s.id && x.jour !== s.jour && proche(x) && x.styles.some((k) => s.styles.includes(k)))).slice(0, Math.max(0, 6 - meme.length)).map((x, i) => [x, i]).sort((a, b) => Number(avecAffiche(b[0])) - Number(avecAffiche(a[0])) || a[1] - b[1]).map(([x]) => x);
@@ -3534,10 +3567,10 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // Panel tour 16 (organisateurs, RFM Party 80 : photo du Zénith sans légende, on croyait voir l'artiste) : une photo du lieu en tête
   // de fiche est toujours légendée « Photo du lieu : X ».
   const sansAff = `${VIGNETTE_TEXTE && !photoVraieDuLieu(s) ? ficheBillet(s, { base, t, lang }) : `<div class="affiche-fiche">${imagePrioritaire(vignette(s, base, t, lang))}</div>${photoVraieDuLieu(s) ? legendePhotoLieu(s, lang) : ''}`}`;
-  const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:${s.dims[0]}px"` : ''}` })
+  const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:min(100%,${s.dims[0]}px)"` : ''}` })
     : prog ? `${sansAff}${programmeMini(s, { base, lang })}${lienEnvoieAffiche(s, { base, lang })}`
       : `${sansAff}${lienEnvoieAffiche(s, { base, lang })}`;
-  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(s.debut)}">
+  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(s.debut)}" data-fin="${esc(finFiche(s))}">
   <nav class="ariane"><a href="${base}${P}">Teufy</a> › ${s.zone === 'occitanie' ? `<a href="${base}${P}occitanie/">Occitanie</a>` : s.zone === 'france' ? `<a href="${base}${P}france/">${esc(t.franceNav)}</a>` : `<a href="${base}${P}#agenda">${esc(t.agenda)}</a>`} › <span>${esc(titreFiche(s, lang).titre)}</span></nav>
   ${enTeteFiche(s, { t, lieu, tr, lang, L: lieuDe(s, lieux) }) /* panel tour 20 : la ligne « Accès fauteuil » n'est plus dans l'en-tête (elle repoussait l'affiche sous le pli) */}
   <div class="fiche-grille">
@@ -3551,7 +3584,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
       ${s.description && s.description !== s.accroche ? `<p class="fiche-desc"${attrFr(lang, s.description)}>${esc(s.description)}</p>` : ''}
       ${lang === 'fr' && (s.description || '').length < 260 ? presentation(s, { t, L: lieuDe(s, lieux), lieu }) : ''}
       ${lineUp(s, { tr, base, lang })}
-      ${s.heureInconnue ? '' : `<div class="rebours-bloc" data-debut="${esc(s.debut)}"><p class="pied-titre">${esc(t.commenceDans)}</p><p class="rebours-grand rebours" data-debut="${esc(s.debut)}" data-long="1"></p></div>`}
+      ${s.heureInconnue ? '' : `<div class="rebours-bloc" data-debut="${esc(debutLd(s.debut))}"><p class="pied-titre">${esc(t.commenceDans)}</p><p class="rebours-grand rebours" data-debut="${esc(debutLd(s.debut))}" data-long="1"></p></div>`}
       ${infosPratiques(s, { t, tr, base, lang, L: lieuDe(s, lieux) })}
       ${'' /* Panel tour 4 : « Pour rentrer » était la dernière ligne du bloc Y aller (6 écrans plus bas sur téléphone) : remonté
         avant le code promo et le comparateur, sous l'âge minimum (même texte, même station de taxis : rien d'inventé). Sur
@@ -4957,6 +4990,32 @@ const VERSIONS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, '
 // peuvent plus venir du fichier : une clé en trop glissée par une page piégée n'atteint jamais le HTML.
 // 02/12/2026 (contrôle terrain) : une offre à 0 € à côté d'offres payantes est un prix mal lu (Shotgun bloque les robots :
 // Mamacita « 0 € » dans les données pour Google, « dès 10 € » sur la page). Son prix devient inconnu (le lien reste).
+// Contrôle terrain du 09/12/2026 (Je-Dis-Techno : « shotgun.fm », domaine inexistant, vers une autre soirée, et « En vente sur
+// 2 billetteries » pour deux liens Shotgun) : une offre du comparateur est une billetterie connue, le lien de la soirée elle-même
+// (source, lien vérifié) ou la page « Réserver » relevée sur le site officiel du lieu ; jamais un domaine qui imite une billetterie.
+// Une seule ligne par billetterie (la moins chère), pour que « N billetteries » compte des billetteries différentes.
+// Contrôle terrain du 09/12/2026 (Damn Peach : « Prix non communiqué » alors que l'affiche officielle dit « Entrée gratuite ») : la
+// mention lue sur l'affiche vérifiée de la soirée (texte déjà lu, en cache) donne « Gratuit », seulement sans condition ni prix
+// (« gratuite pour les filles avant 00h30 », « prévente 10 € » : rien).
+export const gratuitSurAffiche = (t = '') => { const x = String(t || '').replace(/\s+/g, ' ');
+  return /entr[ée]e\s*(?:libre|gratuite)|free\s+entry/i.test(x) && !/(?:gratuit\w*|libre)\s+(?:\S+\s+){0,3}?(?:pour|avant|jusqu|sauf|before|until|for)\b|filles|ladies|girls|\d+\s?(?:€|eur)|pr[ée]-?vente|\bpaf\b/i.test(x); };
+// Contrôle terrain du 09/12/2026 (Nouvel An 2027 au High Club « dès 40 € » : prix d'un « fast pass » d'une autre annonce fusionnée,
+// dont le lien n'est plus sur la fiche, et seulement des liens Instagram) : un prix payant n'est affiché que s'il a sa source sur la
+// fiche : un lien qui n'est pas un réseau social (billetterie, page de la soirée), ou le prix écrit dans le texte de la soirée.
+export const prixSansSource = (m, e = {}, url = '', offres = []) => { if (!(m > 0) || e.manuel || (e.source && e.source !== 'web')) return false;
+  const liens = [url, e.lien_verifie, e.source_page, ...offres.map((o) => o?.url)].filter((u) => /^https:\/\//.test(u || ''));
+  if (liens.some((u) => !RESEAU_SOCIAL.test(u))) return false;
+  const n = String(Math.round(m * 100) / 100), t = `${e.description || ''} ${e.accroche || ''} ${e.name || ''}`;
+  return !prixCitesDuTexte(t).includes(Number(n)) && !(e._prix_cites || []).includes(Number(n)); };
+// Contrôle terrain du 09/12/2026 (Okilebo, after du samedi 12/12 au programme officiel de L'Antre, absent : confiance 0,8 de la
+// recherche) : une soirée dont le lien est la page de CETTE soirée sur une billetterie connue, lien relu (pas un 404) et dont
+// l'adresse reprend un mot propre au titre (« antre-okilebo »), est assez sûre pour l'agenda.
+const MOTS_TITRE_COMMUNS = /^(after|before|party|soiree|night|techno|house|edition|special|club|live|session|nouvel|annee|presente|presents)$/;
+export const billetterieDeLaSoiree = (e = {}) => { const u = String(e.url || ''); if (!BILLETTERIE_CONNUE.test(u) || PAGE_GENERALE.test(u) || ![e.lien_verifie, e.url_verifiee].includes(u)) return false;
+  let chemin = ''; try { chemin = sansAccent(decodeURIComponent(new URL(u).pathname)).toLowerCase(); } catch { return false; }
+  return sansAccent(e.name || '').toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 5 && !MOTS_TITRE_COMMUNS.test(w)).some((w) => chemin.includes(w)); };
+export const offreDeConfiance = (o, e = {}) => !!o?.url && !billetterieImitee(o.url) && (BILLETTERIE_CONNUE.test(o.url) || o.officielle === true || (!!e.source && e.source !== 'web' && !e.manuel && e.affiche_du_lieu === true) || [e.url, e.lien_verifie, e.source_page].includes(o.url));
+export const uneOffreParBilletterie = (l = []) => { const vus = new Set(); return l.filter((o) => { const k = nomPlateforme(o.url); if (vus.has(k)) return false; vus.add(k); return true; }); };
 export const offresPropres = (l = []) => (l.some((o) => o.prix > 0) ? l.map((o) => (o.prix === 0 ? { ...o, prix: null } : o)) : l);
 
 // Pseudo Instagram écrit nu dans un titre d'actu (« avec unica_culture », relevé des clients simulés du 08/12/2026) :
