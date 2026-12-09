@@ -123,7 +123,7 @@ test('panel14 10 : kit presse : capture ordinateur, date de création (source de
   assert.ok(existsSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)));
   assert.ok(readFileSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)).length < 150_000);
   const k = kitPresse({ lang: 'fr', base: '../', T: { fondation: '2022-02', email: 'contact@exemple.fr' } });
-  assert.match(k, /<li class="kit-large"><figure><a href="\.\.\/site\/img\/presse\/capture-ordinateur\.webp" download="teufy-capture-ordinateur\.webp"><img [^>]*width="1440" height="900"/);
+  assert.match(k, /<li class="kit-large"><figure><a href="\.\.\/site\/img\/presse\/capture-ordinateur\.jpg" download="teufy-capture-ordinateur\.jpg"><img [^>]*width="1440" height="900"/);
   assert.match(k, /<li>Créé en février 2022\.<\/li>/);
   assert.match(k, /Contact presse : <a class="lien" href="mailto:contact@exemple\.fr\?subject=[^"]*"><bdi>contact@exemple\.fr<\/bdi><\/a>/);
   assert.doesNotMatch(kitPresse({ lang: 'fr', T: {} }), /Créé en/, 'sans date dans la source : rien');

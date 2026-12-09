@@ -52,11 +52,11 @@ test('panel19 3 : 1re carte de chaque jour avec visuel : /ce-soir/, deux jours o
   const techno = S({ id: 'je-dis-techno-2026-12-10', jour: '2026-12-10', debut: '2026-12-10T20:00:00.000Z' });
   const brod = AFF({ id: 'brodinski-2026-12-11', jour: '2026-12-11', debut: '2026-12-11T19:00:00.000Z' });
   const ag = P.agenda([techno, brod], { t, base: '', lang: 'fr', filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true });
-  assert.match(ag, /class="jour jours-ouverture"/);
-  assert.ok(ag.indexOf('brodinski-2026-12-11') < ag.indexOf('je-dis-techno-2026-12-10'));
+  assert.doesNotMatch(ag, /class="jour jours-ouverture"/, 'panel tour 20 : plus de fusion de deux jours');
+  assert.ok(ag.indexOf('je-dis-techno-2026-12-10') < ag.indexOf('brodinski-2026-12-11'));
   // Ordinateur : le billet texte n'est plus un aplat 4:5 de 480 px.
-  assert.ok(regles('.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)').some((d) => /aspect-ratio:16\/10!important/.test(d)));
-  assert.ok(regles('.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)').some((d) => /align-self:start/.test(d)));
+  // Panel tour 20 : bandeau compact de 136 px, carte étirée à sa rangée (tests/panel20-site).
+  assert.ok(regles('.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)').some((d) => /height:136px!important/.test(d)));
 });
 
 test('panel19 4 : une affiche n\'est jamais rognée (paysage : entière, sur fond teinté)', () => {

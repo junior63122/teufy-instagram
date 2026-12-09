@@ -2726,9 +2726,14 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
 .after-liste .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
 /* Ordinateur : un billet texte (soirée sans affiche ni photo) n'est plus un aplat géant de 480 px : cadre bas (16:10), le reste de la
    carte garde sa taille normale. */
+/* Panel tour 20 (jeunes, concurrents : encore des aplats « SOIRÉE », « HARD TECHNO » de 240 à 300 px et des trous dans la grille) : le
+   billet devient un bandeau compact de 136 px (date et style seulement : le nom et le lieu sont écrits juste dessous), et la carte
+   s'étire à la hauteur de sa rangée (plus de trou). */
 @media(min-width:760px){
-  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){aspect-ratio:16/10!important;max-height:none;height:auto}
-  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){align-self:start}
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo){aspect-ratio:auto!important;height:136px!important;max-height:none!important;min-height:0!important}
+  .grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){align-self:stretch}
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-bas,.grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-echo{display:none!important}
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo .vt-style{margin-block:auto 0}
 }
 /* Fiche : raccourcis « Y aller » et « Pour rentrer » près du haut (ancres). Sur ordinateur, le retour est dans le bloc Y aller. */
 .fiche-raccourcis{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
@@ -2754,4 +2759,41 @@ html[data-saison=saint-valentin] .bandeau-zone:has(>.arret-decor){background:#ff
   .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard) .fiche-desc{-webkit-line-clamp:2}
   .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard)>.fiche-banniere.banniere-photo{height:112px}
   .fiches>.fiche-lieu:not(.tendance):not(.fiche-tard) h3{font-size:1.375rem}
+}
+
+/* ===== Panel tour 20 (09/12/2026), lot site ===== */
+/* Fiche : « Accès fauteuil » sous l'affiche, en tête des infos (plus dans l'en-tête, où il repoussait l'affiche sous le pli). */
+.fiche-infos>.acces-court{margin:0 0 14px;font-size:0.875rem}
+.fiche-infos>.acces-court .acces-etat{opacity:.92}
+.fiche-infos>.acces-court a{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px;display:inline-block;min-height:24px;line-height:24px;padding-block:2px}
+/* /after/ sur téléphone : une seule affiche dans l'en-tête tenait toute la largeur (340 px) dans un cadre de 180 px et passait sous le
+   titre et sous la barre du site. Elle tient maintenant dans son cadre, au-dessus du titre, jamais derrière. */
+@media(max-width:979px){
+  .hero.sans-photo .collage.collage-1 img,.hero.sans-photo .collage.collage-1:hover img{width:auto!important;height:100%!important;max-width:min(340px,90%)!important;object-fit:contain;top:50%}
+  .hero.sans-photo .collage.collage-1{overflow:visible;margin-bottom:10px}
+}
+/* Ordinateur : une image en paysage n'est plus posée dans un cadre 4:5 avec de grandes bandes vides ; le cadre prend le format de
+   l'image (entre 4:5 et 16:9, --ar posé par src/site.mjs), l'image reste entière. */
+@media(min-width:760px){
+  .grille .carte:not(.solo-large):not(.vedette)>.affiche.paysage[style*="--ar"]{aspect-ratio:var(--ar)!important;height:auto!important;max-height:none!important;min-height:0!important}
+}
+
+/* Texte agrandi à 200 % (panel tour 20, autres et curieux) : lien d'évitement toujours caché tant qu'il n'a pas le focus, quelle que
+   soit sa hauteur ; titre jamais coupé au bord ; mini-fiche du lieu et étiquettes de style des billets jamais rognées. */
+.saut:not(:focus){top:0;transform:translateY(calc(-100% - 24px))}
+.hero h1{overflow-wrap:break-word}
+.lieu-mini>span,.lieu-mini>span *{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.vtypo .vt-style{padding-bottom:.2em}
+.vtypo.vt-creme .vt-style{padding-bottom:.14em}
+/* Kit presse : formats de chaque capture (JPG et WebP), liens assez grands. */
+.kit-formats{margin:6px 0 0;font-size:0.875rem}
+.kit-formats a{display:inline-block;min-height:32px;line-height:32px;padding-inline:4px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* /noel/ et pages courtes sur ordinateur (panel tour 20, organisateurs : grande tuile de date à moitié vide, billet « HOUSE » géant à
+   côté, affiche de l'en-tête rognée en haut) : la tuile garde sa hauteur, le billet seul reste une vignette, l'en-tête tient entier. */
+@media(min-width:980px){
+  .jour.jour-court{align-items:start}
+  .jour.jour-court>h2{min-height:200px}
+  .carte.solo-large:has(>.affiche.sans>.vtypo){grid-template-columns:minmax(0,240px) minmax(0,1fr)!important}
+  .carte.solo-large>.affiche.sans:has(>.vtypo){aspect-ratio:4/5!important;height:auto!important;min-height:0!important;max-height:300px!important;padding:0!important;align-self:start}
+  .hero.court.sans-photo .collage.collage-2 img,.hero.court.sans-photo .collage.collage-2 img:nth-child(2){width:170px}
 }
