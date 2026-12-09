@@ -90,3 +90,11 @@ test('panel 24 : une image refusée ne sert jamais une actu (Magnolia au champag
   assert.match(corps, /if \(a\.image_site && \(afficheRefusee\(a\.image_site\) \|\| photoLieuRefusee\(a\.image_site\)\)\) \{ a\.image_site = '';/);
   assert.ok(corps.indexOf('afficheRefusee(a.image_site)') < corps.indexOf('// 5. Toujours une image'), 'le refus passe avant l\'illustration de secours');
 });
+
+test("traductions arabes : « Côte d'Azur » toujours écrit en arabe, à l'entrée et à la lecture du cache (traduction du robot du 09/12)", async () => {
+  const { nettoyerTradAr, nettoyerCacheTrad } = await import('../src/site.mjs');
+  assert.equal(nettoyerTradAr("ليشمل عدة مدن على طول ساحل Côte d'Azur."), 'ليشمل عدة مدن على طول الكوت دازور.');
+  assert.equal(nettoyerTradAr('في Cote d’Azur'), 'في الكوت دازور');
+  const c = nettoyerCacheTrad({ 'ar|x': "sur la Côte d'Azur", 'en|y': "on the Côte d'Azur" });
+  assert.equal(c['ar|x'], 'sur الكوت دازور'); assert.equal(c['en|y'], "on the Côte d'Azur"); // les autres langues ne changent pas
+});

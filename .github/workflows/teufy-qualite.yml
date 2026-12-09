@@ -80,6 +80,16 @@ jobs:
             echo "Essai $i échoué, nouvel essai…"; sudo pkill -9 -f apt-get || true; sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock; sudo dpkg --configure -a || true; sleep 15
           done
           exit 1
+      # 09/12/2026 (directeur : « arrête de m'envoyer des mails pour les runs failed ») : les tests navigateur lisaient les pages
+      # construites par le robot avec l'ANCIEN code, donc chaque changement de comportement échouait jusqu'à la reconstruction
+      # suivante. Les pages sont reconstruites ici avec le code envoyé, sans aucune IA (TEUFY_IA_MANUEL=1, aucune clé), rien n'est
+      # committé ; en cas de souci, les pages déjà en ligne servent (avertissement dans le journal).
+      - name: Reconstruire les pages avec le code envoyé (sans IA)
+        timeout-minutes: 20
+        env:
+          TEUFY_IA_MANUEL: '1'
+          SITE_MINUTES: '8'
+        run: timeout 18m node src/run.mjs site --force || echo "::warning::Pages non reconstruites : tests sur les pages déjà en ligne"
       - name: Servir le site comme GitHub Pages
         run: |
           node outils/serveur-local.cjs &

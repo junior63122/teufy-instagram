@@ -1280,7 +1280,9 @@ html[data-saison=nouvel-an] .hero h1 em{background:linear-gradient(90deg,#d4af37
 @media(max-width:759px){
   .nav{display:none}
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
-  .flottant{display:none!important}
+  /* 09/12/2026 : bouton flottant « Filtres » rendu au téléphone. Il était caché quand la barre d'onglets du bas avait « Chercher »
+     (qui ouvrait la feuille) ; la barre est retirée (08/12) et « Chercher » ouvre la recherche (2.07.13) : sans lui, plus aucun
+     moyen d'ouvrir les filtres au milieu de la liste. */
 }
 @media(min-width:760px){
   .onglets{display:none!important}

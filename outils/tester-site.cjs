@@ -36,6 +36,25 @@ const toucherEnTete = async (p, sel, contexte) => {
   return p.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2);
 };
 const defiler = (p, dy) => p.mouse.wheel(0, dy).catch(() => p.evaluate((d) => window.scrollBy(0, d), dy));
+// Couche de recherche (version 2.07.13 : la loupe / « Chercher » ouvre une couche par-dessus la page au lieu d'aller vers les
+// filtres). Elle doit : s'ouvrir, mettre le curseur dans son champ, bloquer la page derrière (ni défilement ni clic), donner des
+// résultats quand on tape, se fermer (Échap) en gardant la position de lecture et en rendant le focus au bouton qui l'a ouverte.
+const controlerCouche = async (p, contexte, ouvrir) => {
+  const y0 = await p.evaluate(() => scrollY);
+  await ouvrir(); await p.waitForTimeout(400);
+  if (!ok(await p.locator('#couche-rech').isVisible(), `${contexte} : la loupe n'ouvre pas la recherche`)) return;
+  ok(await p.evaluate(() => document.activeElement?.id === 'couche-q'), `${contexte} : la loupe ne place pas le curseur dans la recherche`);
+  await defiler(p, 600); await p.waitForTimeout(200);
+  ok(Math.abs((await p.evaluate(() => scrollY)) - y0) < 5 && await p.evaluate(() => document.documentElement.classList.contains('rech-ouverte') && !!document.querySelector('main')?.closest('[inert]')),
+    `${contexte} : la page derrière la recherche n'est pas bloquée`);
+  await p.locator('#couche-q').fill('techno');
+  for (let i = 0; i < 20 && !(await p.locator('#couche-rech .couche-res a').count()); i++) await p.waitForTimeout(200);
+  ok(await p.locator('#couche-rech .couche-res a').count() > 0, `${contexte} : taper « techno » dans la recherche ne propose rien`);
+  await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+  ok(!(await p.locator('#couche-rech').isVisible()) && !(await p.evaluate(() => document.documentElement.classList.contains('rech-ouverte'))), `${contexte} : Échap ne ferme pas la recherche`);
+  ok(Math.abs((await p.evaluate(() => scrollY)) - y0) < 5, `${contexte} : la position de lecture est perdue en fermant la recherche`);
+  ok(await p.evaluate(() => !!document.activeElement?.closest('[data-chercher], a.loupe')), `${contexte} : le focus ne revient pas sur la loupe après la recherche`);
+};
 async function controlerPage(p, nom, u) {
   const r = await p.goto(B + u, { waitUntil: 'load' });
   await p.waitForTimeout(250);
@@ -198,10 +217,15 @@ async function controlerPage(p, nom, u) {
           const ev = (type, y) => { let e; try { const t = new Touch({ identifier: 1, target: el, clientX: 195, clientY: y }); e = new TouchEvent(type, { bubbles: true, cancelable: true, touches: type === 'touchend' ? [] : [t], changedTouches: [t] }); } catch { e = new Event(type, { bubbles: true, cancelable: true }); e.touches = type === 'touchend' ? [] : [{ clientX: 195, clientY: y }]; e.changedTouches = [{ clientX: 195, clientY: y }]; } el.dispatchEvent(e); };
           ev('touchstart', 300); ev('touchmove', 500); ev('touchend', 500);
         }); } };
+      // 2.07.13 : « Chercher » ouvre la couche de recherche (contrôlée ici, au milieu de la liste) ; la feuille de filtres s'ouvre
+      // par le bouton flottant « Filtres », qui apparaît en remontant un peu dans la liste.
+      await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
+      await controlerCouche(p, 'mobile (liste)', () => toucherEnTete(p, '.barre [data-chercher]', 'mobile (liste)'));
       for (const [mode, fermer] of Object.entries(fermetures)) {
         await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
         const y0 = await p.evaluate(() => scrollY);
-        await toucherEnTete(p, '.barre [data-chercher]', `mobile (${mode})`); await p.waitForTimeout(400);
+        ok(await p.locator('.flottant .ouvrir-filtres').isVisible(), `mobile : le bouton « Filtres » n'apparaît pas au milieu de la liste (${mode})`);
+        await toucherEnTete(p, '.flottant .ouvrir-filtres', `mobile (${mode})`); await p.waitForTimeout(400);
         ok(await p.locator('.feuille-filtres').count() === 1, `mobile : la feuille de filtres ne s'ouvre pas (${mode})`);
         await defiler(p, 600); await p.waitForTimeout(150);
         ok(await p.evaluate(() => document.documentElement.classList.contains('bloque')), `mobile : la page derrière la feuille n'est pas bloquée (${mode})`);
@@ -235,10 +259,9 @@ async function controlerPage(p, nom, u) {
     else { await p.locator('.barre [data-menu]').click(); await p.waitForTimeout(250); await p.locator('#menu .menu-langue a[hreflang="en"]').click(); }
     await p.waitForLoadState('load');
     ok(/\/en\/a-propos\/$/.test(p.url()), `${nom} : le changement de langue ne garde pas la page (${p.url()})`);
-    // Mobile : la loupe de l'en-tête est cachée (onglet « Chercher » contrôlé plus bas).
-    if (await p.locator('a.loupe:visible').count()) { await p.locator('a.loupe:visible').first().click(); await p.waitForLoadState('load'); await p.waitForTimeout(500);
-    ok(await p.evaluate(() => ['recherche', 'recherche-hero'].includes(document.activeElement?.id)), `${nom} : la loupe ne place pas le curseur dans la recherche`); }
-    if (await p.locator('.feuille-filtres').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(400); } // mobile : la loupe ouvre la feuille de recherche
+    // Mobile : la loupe de l'en-tête est cachée (« Chercher » de l'en-tête contrôlé plus bas). 2.07.13 : la loupe ouvre la couche de
+    // recherche sur la page (plus de départ vers l'agenda) ; contrôle complet : curseur, page bloquée, résultats, fermeture, focus.
+    if (await p.locator('a.loupe:visible').count()) await controlerCouche(p, `${nom} (loupe)`, () => p.locator('a.loupe:visible').first().click());
     await p.evaluate(() => scrollTo(0, 4000)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, -150)); await p.waitForTimeout(500);
     for (let i = 0; i < 6 && !(await p.locator('.haut').isVisible()); i++) { await p.evaluate(() => scrollBy(0, -120)); await p.waitForTimeout(400); } // WebKit mobile en CI : défilement plus lent
     const telephone = (p.viewportSize()?.width || 1000) < 760; // bouton masqué exprès sur téléphone (barre d'onglets en bas)
@@ -328,9 +351,9 @@ async function controlerPage(p, nom, u) {
       ok(!(await p.locator('#menu').isVisible()), `${nom} : Échap ne ferme pas le menu`);
       await toucherEnTete(p, '.barre [data-menu]', nom); await p.waitForTimeout(200); await p.locator('#menu .menu-x').click(); await p.waitForTimeout(200);
       ok(!(await p.locator('#menu').isVisible()), `${nom} : la croix ne ferme pas le menu`);
-      await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350); await toucherEnTete(p, '.barre [data-chercher]', nom); await p.waitForTimeout(400);
-      ok(await p.locator('.feuille-filtres').isVisible() && await p.evaluate(() => document.activeElement?.type === 'search'), `${nom} : « Chercher » n'ouvre pas la recherche et les filtres`);
-      await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+      // 2.07.13 : « Chercher » ouvre la couche de recherche (curseur dans le champ, page bloquée), plus la feuille des filtres.
+      await p.evaluate(() => scrollBy(0, -80)); await p.waitForTimeout(350);
+      await controlerCouche(p, `${nom} (« Chercher »)`, () => toucherEnTete(p, '.barre [data-chercher]', nom));
       await p.goto(B + 'partenaires/#tarifs', { waitUntil: 'load' }); await p.waitForTimeout(500);
     } else {
       ok(await p.locator('.nav').isVisible() && await p.locator('.nav-groupe').count() >= 5, `${nom} : menu ordinateur incomplet`);
@@ -369,29 +392,55 @@ async function controlerPage(p, nom, u) {
       const f = await p.evaluate(() => { const sec = document.querySelector('.lieux-fermes'); if (!sec) return null; const v = [...sec.querySelectorAll('.fiche-lieu')].filter((x) => x.offsetParent); const r = sec.getBoundingClientRect(); return { n: v.length, autres: v.filter((x) => !['ferme', 'inconnu'].includes(x.dataset.statut)).length /* 23/11 : « Horaires non confirmés » est replié avec les fermés */, enVue: r.top < innerHeight && r.bottom > 0 }; });
       ok(f && f.n > 0 && f.autres === 0 && f.enVue, `${nom} : « Voir les lieux fermés » n'affiche pas les lieux fermés à l'écran (${JSON.stringify(f)})`);
     }
-    // « Voir les N autres lieux » : affiche exactement N lieux de plus.
+    // « Voir les N autres lieux » : affiche exactement N lieux de plus. On compte les fiches de lieu seulement : la liste est
+    // regroupée par ville (titres « Nice · 6 ouverts » ajoutés en dépliant), les titres ne sont pas des lieux.
     await p.goto(B + 'ce-soir/', { waitUntil: 'load' }); await p.waitForTimeout(600);
     const va = p.locator('.voir-autres:visible').first();
-    if (await va.count()) { const n = +(await va.innerText()).match(/\d+/)[0]; const g = await va.evaluate((b) => b.previousElementSibling.id); const avant = await p.evaluate((id) => [...document.getElementById(id).children].filter((x) => x.offsetParent).length, g); await va.click(); await p.waitForTimeout(400); const apres = await p.evaluate((id) => [...document.getElementById(id).children].filter((x) => x.offsetParent).length, g); ok(apres - avant === n, `${nom} : « Voir les ${n} autres lieux » en affiche ${apres - avant}`); }
+    if (await va.count()) { const n = +(await va.innerText()).match(/\d+/)[0]; const g = await va.evaluate((b) => b.previousElementSibling.id); const lieuxVus = (id) => p.evaluate((id) => [...document.getElementById(id).children].filter((x) => x.offsetParent && x.classList.contains('fiche-lieu')).length, id); const avant = await lieuxVus(g); await va.click(); await p.waitForTimeout(400); const apres = await lieuxVus(g); ok(apres - avant === n, `${nom} : « Voir les ${n} autres lieux » en affiche ${apres - avant}`); }
     await p.goto(B, { waitUntil: 'load' });
     // Agenda : aucune rangée trouée (journée courte = tuile de date) ; fiche : bouton WhatsApp avec lien de la soirée.
-    if ((p.viewportSize()?.width || 0) >= 980) { await p.goto(B + 'soirees-nice/', { waitUntil: 'load' }); await p.waitForTimeout(400);
-      const trous = await p.evaluate(() => [...document.querySelectorAll('main .grille')].filter((g) => { if (!g.offsetParent) return false; const cs = getComputedStyle(g); if (cs.display === 'contents') return false; const cols = cs.gridTemplateColumns.split(' ').length; let cells = 0; [...g.children].forEach((c) => { if (c.hidden || getComputedStyle(c).display === 'none') return; const m = (c.style.gridColumn || '').match(/span (\d+)/); cells += m ? +m[1] : 1; }); return cols >= 3 && cells % cols; }).length);
-      ok(trous === 0, `${nom} : ${trous} grille(s) de soirées avec une rangée trouée`);
-      await p.goto(B, { waitUntil: 'load' }); }
+    // 2.07.13 : les grilles de soirées sont placées par planGrille (colonnes tassées, gridRow explicites en lignes de 1 px) : compter les
+    // cases par rangée ne veut plus rien dire. On mesure les vrais trous avec les positions affichées : dans chaque colonne, ni case
+    // vide, ni bas de colonne qui s'arrête bien avant les autres, ni grand vide entre deux cartes (seuil : la moitié de la plus
+    // petite carte, la place où une carte aurait dû être). Agenda d'une ville et accueil.
+    if ((p.viewportSize()?.width || 0) >= 980) for (const pg of ['soirees-nice/', '']) { await p.goto(B + pg, { waitUntil: 'load' }); await p.waitForTimeout(400);
+      for (let y = 0; y < 12; y++) { await defiler(p, 900); await p.waitForTimeout(80); } await p.waitForTimeout(400);
+      const trous = await p.evaluate(() => [...document.querySelectorAll('main .grille')].filter((g) => { if (!g.offsetParent) return false; const cs = getComputedStyle(g); if (cs.display !== 'grid') return false;
+        const largeurs = cs.gridTemplateColumns.split(' ').map(parseFloat), cols = largeurs.length; if (cols < 3) return false;
+        const cartes = [...g.children].filter((c) => !c.hidden && getComputedStyle(c).display !== 'none').map((c) => c.getBoundingClientRect()).filter((r) => r.height > 0);
+        if (cartes.length < 2) return false;
+        const gap = parseFloat(cs.columnGap) || 0, ecart = Number(g.dataset.ecart) || parseFloat(cs.rowGap) || 0, R = g.getBoundingClientRect(), seuil = Math.min(...cartes.map((r) => r.height)) / 2;
+        const fond = Math.max(...cartes.map((r) => r.bottom));
+        let x = R.left + (parseFloat(cs.paddingLeft) || 0), trou = false;
+        for (const l of largeurs) { const m = x + l / 2; x += l + gap;
+          const dans = cartes.filter((r) => r.left <= m && r.right >= m).sort((a, b) => a.top - b.top);
+          if (!dans.length) { if (cartes.length >= cols) trou = true; continue; }
+          if (fond - dans[dans.length - 1].bottom > seuil) trou = true;
+          for (let k = 1; k < dans.length; k++) if (dans[k].top - dans[k - 1].bottom > ecart + seuil) trou = true; }
+        return trou; }).length);
+      ok(trous === 0, `${nom} : ${trous} grille(s) de soirées avec un trou visible (${pg || 'accueil'})`); }
+    await p.goto(B, { waitUntil: 'load' });
     const wa = await p.evaluate(async (B) => { const r = await fetch(B + 'soiree/la-tocardise-2026-11-14/'); if (!r.ok) return 'absente'; const t = await r.text(); return /wa\.me\/\?text=[^"]*soiree%2Fla-tocardise/.test(t) ? 'ok' : 'manquant'; }, B);
     ok(wa !== 'manquant', `${nom} : bouton « Proposer à mes potes » (WhatsApp) absent ou sans lien de la soirée`);
     ok(await p.locator('.menu-complet .menu-villes .nb-nav').count() > 0 && await p.locator('.nav .g-villes .nb-nav').count() > 0, `${nom} : nombre de soirées absent à côté des villes dans les menus`);
     const orga = await p.evaluate(async () => { const a = document.querySelector('.liste .carte h3 a'); return a ? a.href : ''; });
     if (orga) { await p.goto(B + 'soiree/la-tocardise-2026-11-14/', { waitUntil: 'load' }).catch(() => {}); if (await p.locator('h1').count()) ok(await p.locator('.orga-carte[href*="instagram.com/_lestocards_"]').isVisible().catch(() => false) || !/Tocardise/.test(await p.locator('h1').innerText()), `${nom} : le compte Instagram de l'organisateur n'est pas mis en avant`); }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
-    // --- Vidéo de Monaco : elle tourne en boucle, pas seulement 2 secondes ---
+    // --- Vidéo d'en-tête : quand une page en a une, elle tourne en entier et en boucle, pas seulement 2 secondes ---
+    // Panel tour 14 (09/12/2026) : plus de vidéo ni de photo d'ambiance en tête de Monaco, ses propres affiches seulement (comme les
+    // autres villes). Le contrôle de lecture vise donc la première page qui a encore une vidéo d'en-tête ; sans vidéo, on vérifie
+    // que Monaco n'a pas de nouveau une ambiance générique en tête.
     try {
-    await p.goto(B + 'soirees-monaco/', { waitUntil: 'load' }); await c.clock.runFor(0).catch(() => {});
+    const pageVideo = PAGES.find((u) => { try { return /<video[\s>]/.test(fs.readFileSync(path.join(ROOT, u, 'index.html'), 'utf8')); } catch { return false; } });
+    if (!pageVideo) { await p.goto(B + 'soirees-monaco/', { waitUntil: 'load' });
+      ok(await p.locator('.hero video, .hero .hero-media').count() === 0, `${nom} : photo ou vidéo d'ambiance en tête de Monaco (ses affiches seulement, panel tour 14)`); }
+    else {
+    await p.goto(B + pageVideo, { waitUntil: 'load' }); await c.clock.runFor(0).catch(() => {});
     const t = await p.evaluate(() => new Promise((ok) => { const v = document.querySelector('video'); if (!v) return ok(-1); let max = 0, boucles = 0, prec = 0; v.addEventListener('timeupdate', () => { if (v.currentTime < prec) boucles++; prec = v.currentTime; max = Math.max(max, v.currentTime); }); setTimeout(() => ok({ max, boucles, paused: v.paused, duree: v.duration }), 20000); }));
     // WebKit Linux (Playwright) n'a pas H.264 et lit le WebM par GStreamer, saccadé sur les serveurs CI : on y vérifie
     // qu'elle tourne et avance ; la lecture complète + boucle est exigée sur Chromium et Firefox (Safari iOS lit le MP4).
-    ok(t !== -1 && t.duree > 15 && !t.paused && (NAV === 'webkit' ? t.max > 8 : t.max > t.duree - 2 && t.boucles >= 1), `${nom} : la vidéo de Monaco ne tourne pas en entier / en boucle (${JSON.stringify(t)})`);
+    ok(t !== -1 && t.duree > 15 && !t.paused && (NAV === 'webkit' ? t.max > 8 : t.max > t.duree - 2 && t.boucles >= 1), `${nom} : la vidéo de ${pageVideo} ne tourne pas en entier / en boucle (${JSON.stringify(t)})`);
+    }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
     await c.close().catch(() => {});
   }
