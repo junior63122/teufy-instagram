@@ -59,7 +59,13 @@ const GENRES = [
 const LARGES = new Set(['Club', 'Électro', 'Pop', 'Indie', 'Progressive', 'Variété Française']);
 const ALIAS = { 'hip-hop': 'hip hop', 'r&b': 'rnb', 'r n b': 'rnb', electro: 'électro', 'variete francaise': 'variété française', 'annees 2000': 'années 2000', '2000s': 'années 2000', 'annees 80': 'années 80', 'dnb': 'drum & bass', 'drum and bass': 'drum & bass', 'hard groove': 'hardgroove', hardbounce: 'hard bounce', hardtechno: 'hard techno' };
 
+// Panel tour 12 (09/12/2026) : « Fête de la Saint-Sylvestre : Drone Show & Nuit du Nouvel An sur la Croisette » affichée
+// « ÉLECTRO · POP » (étiquettes « Musiques de films remixées », « Électro-Pop » de la ville) : un spectacle de drones, un feu
+// d'artifice ou un son et lumière n'est pas une soirée électro. Sans DJ, club ni concert dans le titre : aucun style musical.
+const SPECTACLE_CIEL = /\bdrones?\b|feux? d.artifice|fireworks?|pyrotechni|son (?:et|&) lumi[eè]re|spectacle (?:de )?lumi[eè]res?|\bmapping\b/i;
+export const spectacleSansStyle = (e = {}) => SPECTACLE_CIEL.test(e.name || '') && !/\bdjs?\b|dj set|clubbing|\bclub\b|concert|\blive\b|party|\brave\b|techno|house/i.test(e.name || '');
 export function genresList(e, max = 6) {
+  if (spectacleSansStyle(e)) return [];
   let txt = ' ' + norm([...(e.tags || []), e.name, e.description].join(' | ')).replace(/[^a-z0-9&|]+/g, ' ') + ' ';
   for (const [a, b] of Object.entries(ALIAS)) txt = txt.split(` ${norm(a).replace(/[^a-z0-9&]+/g, ' ')} `).join(` ${norm(b)} `);
   // 08/12/2026 (panel tour 7 : « DJ RÉVOLTEK » étiqueté Trance alors que ses étiquettes disent d'abord techno, Coachellito

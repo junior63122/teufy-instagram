@@ -17,13 +17,13 @@ import { LANGUES, TXT } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, cleLieu as cleNomLieu } from './comptes.mjs';
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
-import { photoLieuRefusee, unePhotoParSoiree } from './photos-lieux.mjs';
+import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
 const VILLES_POSTS = (() => { try { return JSON.parse(readFileSync(path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'config.json'), 'utf8')).villes || []; } catch { return []; } })();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -210,6 +210,9 @@ async function verifier(e, fichier, cache) {
   if (AFFICHES_REFUSEES.has(path.basename(fichier, '.jpg'))) return false;
   const k = `v2|${h(`${e.image}|${e.name}`)}`, ancien = cache[h(`${e.image}|${e.name}`)];
   if (e.manuel) return true; // affiche fournie et vérifiée par l'équipe
+  // Panel tour 12 (lot données) : programme du lieu dont la lecture déjà faite nomme la soirée à sa date (qualite-soirees.mjs,
+  // programmeNommeLaSoiree) : jugé sans IA.
+  if (e.affiche_programme === true) return true;
   if (cache[k]?.lu && nuitDeLAffiche(e, cache[k].lu)) decaler(e);
   if (cache[k]?.lu && dateContredite(e, cache[k].lu)) DATES_CONTREDITES.add(`${e.name}|${e.start}`);
   // 28/11/2026 (contrôle terrain) : une lecture VIDE de l'affiche (ni titre, ni artiste, ni date : image illisible pour l'IA,
@@ -280,11 +283,17 @@ export function jugerAffiche(e, lu = {}) {
   const nom = motsAffiche(`${e.name} ${(e.artistes || []).join(' ')} ${e.accroche || ''} ${e.description || ''}`);
   const titre = motsAffiche([lu.titre, ...(lu.artistes || [])].join(' '));
   for (const m of motsAffiche(`${e.venue || ''} ${e.city || ''}`)) { nom.delete(m); titre.delete(m); } // le nom du lieu ne prouve rien (autre soirée, même club)
-  const titreOk = !titre.size ? null : [...titre].some((m) => nom.has(m));
+  // Panel tour 12 (lot données) : titre court (« RIM'K ») que les mots de 4 lettres ne voient pas : comparé en entier.
+  const compact = (x) => sansAccent(String(x || '')).toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const tl = compact(lu.titre), lieuC = compact(`${e.venue || ''} ${e.city || ''}`);
+  const titreEntier = tl.length >= 4 && !lieuC.includes(tl) && compact(`${e.name} ${(e.artistes || []).join(' ')}`).includes(tl); // jamais le nom du lieu
+  const titreOk = titreEntier ? true : !titre.size ? null : [...titre].some((m) => nom.has(m));
   const exacte = dates.some((d) => d === jour), proche = dates.some((d) => Math.abs(Date.parse(`${d}T12:00:00Z`) - j) <= 864e5);
   if (titreOk === false) return false; // affiche d'une autre soirée (autre titre, autres artistes)
   if (!dates.length) return titreOk === true;
-  return exacte || (titreOk === true && proche);
+  // Panel tour 12 : même titre, date lue à l'envers ou année devinée (CARIBBEAN ROYAL « 2027-12-31 » pour le 31/12/2026), ou
+  // affiche du Nouvel An pour la nuit du 31/12 au 1/1 (After NYE du Kosma) : c'est bien l'affiche (jamais une période).
+  return exacte || (titreOk === true && (proche || dates.some((d) => dateLueCompatible(jour, d)) || afficheNouvelAn(jour, lu)));
 }
 
 // Verdict d'une affiche pour les publications Instagram, sans aucun appel d'IA : affiche saisie par l'équipe, ou lue et
@@ -924,7 +933,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     // côté) ou trop compressée (vignette de billetterie) n'est pas montrée ; vignette Teufy à la place, jamais du flou.
     if (affiche && !e.manuel) {
       const fa = path.join(ROOT, affiche), [lw, lh] = dims || tailleJpeg(fa) || [0, 0];
-      if (Math.max(lw, lh) < 700) { log(`Site : affiche floue écartée pour « ${e.name} » (${lw}×${lh} px)`); affiche = ''; dims = null; }
+      if (Math.max(lw, lh) < NETTETE_MIN) { /* panel tour 12 (lot données) : 480 px suffisent pour la carte ; la fiche montre une petite affiche sans l'agrandir (classe « petite ») */ log(`Site : affiche floue écartée pour « ${e.name} » (${lw}×${lh} px)`); affiche = ''; dims = null; }
     }
     const ville = zone === 'occitanie' ? slug(villeOccitanie(e) || e.city) : zone === 'france' ? slug(VILLES_FRANCE.find((v) => sansAccent(e.city).includes(sansAccent(v).split('-')[0])) || e.city)
       : (zoneCote(e.city) !== 'autres' ? zoneCote(e.city) : zoneCote(`${e.venue} ${e.address || ''}`)); // la ville d'abord (« route d'Antibes, Cannes » = Cannes)
@@ -941,7 +950,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       prix: (() => { const ok = (x) => typeof x === 'number' && isFinite(x) && x >= 0 && x <= 2000; const l = [e.price, ...offres.map((o) => o.prix)].filter(ok); const payants = l.filter((x) => x > 0); /* 28/11/2026 : un « 0 » d'une billetterie (prévente épuisée, place invitée) ne fait plus « Gratuit » quand un autre prix est connu ou écrit dans le texte */ const prixTexte = /\d+(?:[.,]\d{1,2})?\s?€/.test(`${e.description || ''} ${e.accroche || ''}`) && !/gratuit|free entry|entr[ée]e libre/i.test(`${e.description || ''} ${e.accroche || ''}`); const m = payants.length ? Math.min(...payants) : l.length && !prixTexte ? 0 : null; return m; })(), /* prix aberrant = inconnu */ styles: styleDe(e), genres: genresList(e, 3).join(' · '), techno: isTechno(e), tags: e.tags || [],
       // 08/12/2026 (lot donnees5) : image = programme du lieu ou partagée entre plusieurs dates : jamais présentée comme
       // l'affiche de la soirée (carte texte à la place).
-      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
+      url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), fin: e.end && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       instagram: compteOrganisateur(e), /* panel tour 11 (lot données) : jamais le lieu présenté en organisateur d'une annonce d'agrégateur */ organisateur: e.organisateur || '', artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
@@ -966,7 +975,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const titreCorrespond = (x) => { const t = lu(x)?.titre; return t && [...motsAffiche(t)].some((m) => motsAffiche(x.nom).has(m)); };
       const garde = l.find(titreCorrespond) || [...l].sort((a, b) => a.debut.localeCompare(b.debut))[0];
       // Sauf le programme du mois d'un lieu (08/12/2026, L'Antre) : l'affiche lue montre plusieurs dates dont celle de la soirée.
-      const auProgramme = (x) => { const d = lu(x)?.dates || []; return d.length >= 2 && d.includes(x.jour); };
+      const auProgramme = (x) => { if (x.afficheProgramme) return true; /* panel tour 12 : programme qui nomme la soirée à sa date (qualite-soirees.mjs) */ const d = lu(x)?.dates || []; return d.length >= 2 && d.includes(x.jour); };
       for (const x of l) if (!gardeAffichePartagee(x, garde, auProgramme)) { x.affiche = ''; x.dims = null; }
     }
   }
@@ -1009,9 +1018,14 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
 
   // Actus (rubrique alimentée par la veille, src/veille.mjs), chacune avec une image : le visuel d'alerte publié
   // sur Instagram, sinon l'affiche de la soirée dont elle parle, sinon l'image de la source.
-  const actus = await imagesActus(lire(path.join(ROOT, 'contenus', 'actus.json'), []).map((a) => actuSure(a, nomsComptes()))
+  // Panel tour 12 (lot données) : mêmes filtres que l'agenda (hors sujet, alcool, fausse rareté), doublons, soirée retirée
+  // (démentie, ou fiche encore en ligne mais plus au programme). La page d'une actu écartée est supprimée plus bas.
+  const actusLues = lire(path.join(ROOT, 'contenus', 'actus.json'), []).map((a) => actuSure(a, nomsComptes()))
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
-    .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` })), { soirees, hist });
+    .map((a) => ({ ...a, id: `${slug(a.titre)}-${String(a.date).slice(0, 10)}` }));
+  const triActus = filtrerActus(actusLues, { retirees: soireesRetirees(soirees, now) });
+  for (const x of triActus.ecartees) log(`Site : actu « ${x.titre} » écartée (${x.raison})`);
+  const actus = await imagesActus(triActus.actus, { soirees, hist });
 
   await assets(soirees);
   attribuerPhotosVraies(soirees); // panel tour 12 : une photo de lieu par soirée sans affiche
@@ -1559,6 +1573,7 @@ const PHOTOS_TEXTE = path.join(ROOT, 'contenus', 'photos-texte.json');
 let TEXTE_PHOTOS = null;
 function ressembleAffiche(f) {
   if (!existsSync(f)) return false;
+  if (photoLieuValidee(f)) return false; // vraie photo validée à l'œil (panel tour 12, lot données)
   TEXTE_PHOTOS ||= lire(PHOTOS_TEXTE, {});
   const k = `v2|${path.relative(ROOT, f)}|${statSync(f).size}`;
   if (k in TEXTE_PHOTOS) return TEXTE_PHOTOS[k];
@@ -4196,6 +4211,20 @@ const VILLES_ADRESSE = [['saint tropez', 'Saint-Tropez'], ['saint raphael', 'Sai
   ['hyeres', 'Hyères'], ['marseille', 'Marseille'], ['valbonne', 'Valbonne'], ['mandelieu', 'Mandelieu'], ['vallauris', 'Vallauris'], ['beausoleil', 'Beausoleil'],
   ['villefranche', 'Villefranche'], ['sanary', 'Sanary'], ['bandol', 'Bandol'], ['auron', 'Auron'], ['isola', 'Isola'], ['montpellier', 'Montpellier'], ['toulouse', 'Toulouse'], ['perpignan', 'Perpignan']];
 const majusculesVilles = (x) => VILLES_ADRESSE.reduce((a, [k, v]) => a.replace(new RegExp(`(^|\\s)${k}(?=\\s|$)`, 'g'), `$1${v}`), x);
+// Soirées retirées, pour les actus (panel tour 12) : démenties (contenus/soirees-retirees.json) et fiches encore en ligne
+// mais plus au programme (dossier soiree/<id>/ d'une soirée à venir qui n'est plus dans l'agenda). Jamais une soirée
+// toujours présente (même jour, même nom).
+export function soireesRetirees(soirees = [], now = new Date(), { dossier = path.join(ROOT, 'soiree'), dementies = lire(path.join(ROOT, 'contenus', 'soirees-retirees.json'), {}).soirees || [] } = {}) {
+  const ids = new Set(soirees.map((s) => s.id)), jour = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
+  const l = dementies.filter((x) => x && (x.nom || x.url)).map((x) => ({ nom: x.nom || '', jour: String(x.date || '').slice(0, 10), lieu: x.lieu || '', url: x.url || '' }));
+  let dirs = []; try { dirs = readdirSync(dossier); } catch {}
+  for (const x of dirs) {
+    const j = x.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1];
+    if (!j || j < jour || ids.has(x)) continue;
+    l.push({ nom: nomDepuisId(x), jour: j, lieu: '', url: '', actuelles: soirees.filter((s) => s.jour === j).map((s) => s.nom) });
+  }
+  return l;
+}
 export const nomDepuisId = (id = '') => { const m = String(id).replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter(Boolean).map((w) => ACCENTS_ADRESSE[w] || w);
   if (!m.length) return ''; const x = majusculesVilles(m.join(' ')); return x.charAt(0).toUpperCase() + x.slice(1); };
 // 09/12/2026 (panel tour 10 : titres « · 245 Rte · Teufy », « · 23 Cours · Teufy ») : un « lieu » qui commence par un numéro ou un

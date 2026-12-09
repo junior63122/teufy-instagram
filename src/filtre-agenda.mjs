@@ -40,6 +40,7 @@
 //     seulement avec le même lieu ou trois mots propres en commun.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { spectacleSansStyle } from './genres.mjs';
 
 const sansAccent = (s) => String(s || '').replace(/[øØ]/g, 'o').replace(/[æÆ]/g, 'ae').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const lire = (rel, def) => { try { return JSON.parse(readFileSync(fileURLToPath(new URL(`../${rel}`, import.meta.url)), 'utf8')); } catch { return def; } };
@@ -403,7 +404,11 @@ const ROCK_TXT = /\brock\b|blues|\bmetal\b|\bpunk\b|grunge|stoner/;
 const SHATTA_TXT = /shatta|dancehall|reggae|\bdub\b|sound ?system|bouyon|kompa|zouk|soca|afro|amapiano|baile|cara[iï]b|caribb|antill|tropical/;
 
 /** Étiquettes de style que le texte de la soirée ne confirme pas : retirées (seulement quand il y a un vrai texte). */
+// Panel tour 12 (09/12/2026) : « Fête de la Saint-Sylvestre : Drone Show & Nuit du Nouvel An sur la Croisette » affichée
+// « ÉLECTRO · POP » (étiquettes « Musiques de films remixées », « Électro-Pop » de la ville) : un spectacle de drones, un feu
+// d'artifice ou un son et lumière n'est pas une soirée électro. Sans DJ, club ni concert dans le titre : aucun style musical.
 export function stylesVerifies(e) {
+  if (spectacleSansStyle(e) && (e.tags || []).length) return { ...e, tags: [], _styles_retires: e.tags };
   const tags = Array.isArray(e.tags) ? e.tags : [];
   const desc = `${e.description || ''}`;
   if (!tags.length || (desc.length < 150 && !/sound ?system|\bdub\b|\bhi.?fi\b/i.test(`${e.name || ''}`))) return e;
@@ -988,4 +993,78 @@ export function pasUnArtiste(nom, s = {}, { type = '', bio = '' } = {}) {
   // Nom d'une soirée ou d'une marque dans le titre (« SOIRÉE PICON ») : la soirée porte ce nom, personne ne le joue.
   if (new RegExp(`\\bsoir[ée]e\\s+${cle.replace(/ /g, '\\s+')}\\b`, 'i').test(sansAccent(titre))) return true;
   return false;
+}
+
+// --- Netteté des affiches (panel tour 12) --------------------------------------------------------------------------------
+// Une affiche de 480 px de côté (et plus) suffit pour la petite image des cartes (affichée en 480 px au plus) ; la fiche la
+// montre sans l'agrandir (classe « petite » de src/site.mjs). En dessous, c'est flou : vignette Teufy ou photo du lieu.
+export const NETTETE_MIN = 480;
+
+// --- Actus (panel tour 12, 09/12/2026) -----------------------------------------------------------------------------------
+// /actus/ gardait un ballet (« Cassenoisette »), une promo d'alcool (« Barracuda double ses consommations »), la même actu
+// deux fois (New Year Party du Bulldog Pompei), « les places sont limitées » et une nuit du Nouvel An de L'Antre dont la fiche
+// dit « n'est plus au programme ». Les actus passent maintenant par les mêmes règles que l'agenda, sans IA.
+// Promotions d'alcool (happy hour, « 1 acheté = 1 offert », consommations doublées) : jamais mises en avant.
+const ALCOOL_ACTU = /happy.?hours?|\b1\s*achet[ée]e?s?\s*=\s*1\s*offert|\bdouble(?:nt)? (?:ses|les|vos|leurs) (?:consommations|consos|verres|boissons)|consommations? doubl[ée]es?|\b2 pour 1\b|\btwo for one\b|\bdeux verres? pour (?:le prix d|un)/i;
+// Spectacles et sorties qui ne sont pas des soirées (en plus de horsSoiree) : humour, stand-up.
+const HORS_ACTU = /\bstand.?up\b|\bhumoriste|\bone.?(?:wo)?man.?show\b|spectacle d'humour|\bcom[ée]die club\b/i;
+const MOTS_VIDES_ACTU = new Set(['nouvel', 'year', 'years', 'party', 'soiree', 'night', 'nuit', 'reveillon', 'saint', 'sylvestre', 'edition', 'special', 'speciale', 'club', 'live', 'with', 'avec', 'after', 'before', 'techno', 'house', 'nice', 'cannes', 'monaco', 'antibes', 'toulon']);
+const racine = (m) => m.replace(/(?:es|e|s)$/, '');
+const motsActu = (s) => new Set(sansAccent(s).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(Boolean).map(racine));
+const MOIS_NOM = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+/** Le texte parle-t-il de ce jour (« 31 décembre », « 31/12 », « Nouvel An » pour le 31/12) ? */
+function parleDuJour(texte, jour) {
+  const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(jour || ''); if (!m) return false;
+  const t = sansAccent(texte), j = +m[2], mo = +m[1];
+  if (new RegExp(`(?:^|[^0-9])0?${j}(?:er)?\\s+${MOIS_NOM[mo - 1]}\\b|(?:^|[^0-9])0?${j}[./]0?${mo}(?:[^0-9]|$)`).test(t)) return true;
+  return mo === 12 && j === 31 && /nouvel an|reveillon|saint.sylvestre|new year/.test(t);
+}
+/** L'actu parle de cette soirée retirée : tous ses mots distinctifs (au moins un) sont dans le titre ou le chapô, le jour aussi. */
+export function actuSurSoireeRetiree(a, r) {
+  const texte = `${a.titre || ''} ${a.chapo || ''}`, mots = motsActu(texte);
+  if (r.url && a.source && String(r.url).replace(/[?#].*$/, '').replace(/\/$/, '') === String(a.source).replace(/[?#].*$/, '').replace(/\/$/, '')) return true;
+  const distinctifs = [...motsActu(r.nom)].filter((m) => m.length >= 4 && !MOTS_VIDES_ACTU.has(m) && !/^\d+$/.test(m));
+  if (!distinctifs.length || !distinctifs.every((m) => mots.has(m))) return false;
+  // Une soirée toujours à l'agenda ce jour-là sous un nom qui a les mêmes mots : ce n'est pas elle qui est retirée.
+  if ((r.actuelles || []).some((n) => { const x = motsActu(n); return distinctifs.every((m) => x.has(m)); })) return false;
+  if (r.lieu) { const l = [...motsActu(r.lieu)].filter((m) => m.length >= 4 && !MOTS_VIDES_ACTU.has(m)); if (l.length && !l.some((m) => mots.has(m))) return false; }
+  return !r.jour || parleDuJour(`${texte} ${(a.paragraphes || []).join(' ')}`, r.jour);
+}
+// Seulement une adresse précise (publication, article) : jamais l'accueil d'un site (« https://www.monacoinfo.com »).
+const cleSource = (u) => { const x = String(u || '').replace(/[?#].*$/, '').replace(/\/$/, '').toLowerCase(); return /^https?:\/\/[^/]+\/./.test(x) ? x : ''; };
+/**
+ * Filtre des actus (src/site.mjs) : rend { actus, ecartees: [{ titre, raison }] }. Les actus pratiques (type « actu » :
+ * trains, contrôles…) ne passent pas le filtre « pas une soirée ». `retirees` : [{ nom, jour, lieu, url, actuelles }].
+ */
+export function filtrerActus(actus = [], { retirees = [] } = {}) {
+  const ecartees = [], gardees = [], vues = new Map();
+  for (const a0 of actus) {
+    const titre = String(a0.titre || ''), chapo = String(a0.chapo || ''), paras = (a0.paragraphes || []).map(String);
+    const tete = `${titre} ${chapo}`, tout = `${tete} ${paras.join(' ')}`;
+    const ecarte = (raison) => ecartees.push({ titre, raison });
+    if (a0.type !== 'actu') {
+      const e = { name: titre, description: `${chapo} ${paras[0] || ''}`, tags: [] };
+      if ((horsSoiree(e) && !SOIREE.test(tete)) || TOUJOURS_HORS.test(tete) || HORS_ACTU.test(tete)) { ecarte('pas une soirée'); continue; }
+    }
+    if (ALCOOL_ACTU.test(tout) || OFFRE_ALCOOL.test(tout)) { ecarte('alcool mis en avant'); continue; }
+    if (URGENCE.test(titre) || URGENCE.test(sansAccent(titre))) { ecarte('fausse rareté dans le titre'); continue; }
+    const r = retirees.find((x) => actuSurSoireeRetiree(a0, x));
+    if (r) { ecarte(`soirée retirée (${r.nom || r.url})`); continue; }
+    // Fausse rareté (« les places sont limitées ») et âge inventé : la phrase part, l'actu reste.
+    const propre = (s) => phrases(sansUrgence(s)).filter((p) => !AGE_INVENTE.test(p)).join(' ').trim();
+    const a = { ...a0, chapo: propre(chapo), paragraphes: paras.map(propre).filter(Boolean) };
+    if (!a.paragraphes.length) { ecarte('texte vide une fois nettoyé'); continue; }
+    // Doublons : même publication source, ou même titre (aux mots vides près) le même jour. On garde la plus complète.
+    const k1 = cleSource(a.source), k2 = `${[...motsActu(titre)].filter((m) => m.length >= 4).slice(0, 6).join(' ')}|${String(a.date || '').slice(0, 10)}`;
+    const deja = (k1 && vues.get(`s|${k1}`)) || vues.get(`t|${k2}`);
+    if (deja) {
+      const long = (x) => [x.chapo, ...x.paragraphes].join(' ').length;
+      if (long(a) > long(deja)) { gardees[gardees.indexOf(deja)] = a; ecartees.push({ titre: deja.titre, raison: 'doublon' }); } else ecarte('doublon');
+      const garde = long(a) > long(deja) ? a : deja;
+      if (k1) vues.set(`s|${k1}`, garde); vues.set(`t|${k2}`, garde);
+      continue;
+    }
+    gardees.push(a); if (k1) vues.set(`s|${k1}`, a); vues.set(`t|${k2}`, a);
+  }
+  return { actus: gardees, ecartees };
 }
