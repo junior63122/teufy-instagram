@@ -7,7 +7,7 @@ import { fusionner, PAS_BILLETTERIE, offresDe, contactDuLieu } from '../src/rech
 import { lieuSansAdresse, casseLieu, liensPropres } from '../src/filtre-agenda.mjs';
 import { corrigerFuseau, adresseUtile, titreSansEmoji, nettoyerSoirees } from '../src/qualite-soirees.mjs';
 import { extractEvents } from '../src/extract.mjs';
-import { pourTests as P, aBilletterie, contactLieuPropre } from '../src/site.mjs';
+import { pourTests as P, aBilletterie, contactLieuPropre, ligneAcces } from '../src/site.mjs';
 import { TXT } from '../src/site-langues.mjs';
 
 const ae = (name, description = '', start = '2026-12-11T21:00:00.000Z') => ({ source: 'allevents', name, description, start });
@@ -147,8 +147,8 @@ test('panel10 7 : accès fauteuil : contact officiel du lieu déjà connu (Insta
   assert.equal(contactLieuPropre({ site: 'http://exemple.fr' }), null, 'https seulement');
   const t = TXT.fr;
   const s = { nom: 'Essai', debut: '2026-12-31T22:00:00.000Z', fin: '', lieu: 'High Club', ville: 'Nice', instagram: '', contactLieu: { instagram: 'highclubnice' } };
-  const h = P.infosPratiques(s, { t });
+  const h = ligneAcces(s, { t }); // la ligne d'accès est sous le bouton Billets depuis le lot site du tour 10
   assert.match(h, /instagram\.com\/highclubnice\//);
   assert.match(h, new RegExp(t.accesNC));
-  assert.doesNotMatch(P.infosPratiques({ ...s, contactLieu: null }, { t }), /instagram\.com/, 'pas de contact connu : rien');
+  assert.doesNotMatch(ligneAcces({ ...s, contactLieu: null }, { t }), /instagram\.com/, 'pas de contact connu : rien');
 });
