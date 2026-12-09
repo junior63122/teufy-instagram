@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.13",
+   "date": "2026-12-09",
+   "titre": "Recherche par phrase",
+   "public": [
+    "La loupe ouvre la recherche sur place, sur toutes les pages : tape une soirée, un bar, une boîte ou une phrase, les résultats arrivent pendant la frappe.",
+    "« bar ouvert tard Cannes », « kebab à 3h » ou « moins de 30 euros » sont compris, et les horaires d'ouverture sont plus justes."
+   ],
+   "notes": "Panel tour 22 (simulé). Lot recherche : couche de recherche sur place, focus dans le geste (iOS), index léger site/recherche-soirees.json chargé à la 1re ouverture ; intention lieu (bar, boîte, restaurant, manger tard) en tête ; prix maximum ; organisateurs dans l'index ; pistes sans résultat. Lot données : affiche Magnolia au champagne refusée ; « Ouvre à 11h » ; /after/ honnête ; organisateurs lisibles (Castelroc, Le Dix-Huit) ; rue des fiches ; Montpellier noindex ; /clubs-bars/ 28 777 → 8 424 px. Contrôle qualité : description des actus sans chapô ; tests solides face aux données du robot."
+  },
+  {
    "numero": "2.07.12",
    "date": "2026-12-09",
    "titre": "Recherche et loupe",
