@@ -2663,7 +2663,10 @@ function jsonEvent(s, lang, L = null) {
 export const contactLieuPropre = (c) => (c && /^[a-z0-9._]{2,30}$/.test(c.instagram || '') ? { instagram: c.instagram } : c && /^https:\/\/[^\s"<>]+$/.test(c.site || '') ? { site: c.site } : null);
 // Heure de fin publiée par la billetterie, après le début et moins de 36 h plus tard (sinon : donnée douteuse, rien).
 const finConnue = (s) => !!s.fin && Date.parse(s.fin) > Date.parse(s.debut) && Date.parse(s.fin) - Date.parse(s.debut) < 36 * 3600e3;
-const jsonld = (soirees, lang) => soirees.slice(0, 25).map((s) => jsonEvent(s, lang, lieuDe(s, LIEUX_TOUS)));
+// Panel tour 29 (autres : JSON-LD de 29,5 Ko pour 25 soirées sur l'accueil) : l'accueil ne décrit que les 10 prochaines soirées
+// (celles du premier écran de l'agenda) ; les pages de ville, de style et de sélection gardent 25.
+export const LD_ACCUEIL = 10;
+const jsonld = (soirees, lang, n = 25) => soirees.slice(0, n).map((s) => jsonEvent(s, lang, lieuDe(s, LIEUX_TOUS)));
 const fil = (lang, liste) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: liste.map(([nom, c], i) => ({ '@type': 'ListItem', position: i + 1, name: nom, item: `${URL_SITE}${pre(lang)}${c}` })) });
 
 // Périmètre du nombre de soirées affiché (accueil et « Qui sommes-nous ») : un seul calcul (soirées de la Côte d'Azur et du
@@ -3357,7 +3360,7 @@ ${avantJours(agenda(soirees, { t, base, lang, rechercheIci: false }), placePasCe
 ${CODES.length ? `<section class="bloc-large reveal"><h2>${t.bonsPlansH2}</h2><div class="cartes-texte" tabindex="0">${CODES.map((c) => `<article class="carte-texte">${blocPromo(c, t, (x) => trad(lang, x))}</article>`).join('')}</div></section>` : ''}
 ${grilleInsta(posts, { t, base, compte, lang })}
 ${blocFaq(t.faqH, faq)}`;
-  return gabarit({ lang, t, titre: t.homeTitre, description: t.homeDesc(soirees.length), chemin: '', base, corps, ld: [...ldOrganisation(T, compte, t, lang), ldFaq(faq), ...jsonld(soirees, lang)], compte, maj, agendaIci: true });
+  return gabarit({ lang, t, titre: t.homeTitre, description: t.homeDesc(soirees.length), chemin: '', base, corps, ld: [...ldOrganisation(T, compte, t, lang), ldFaq(faq), ...jsonld(soirees, lang, LD_ACCUEIL)], compte, maj, agendaIci: true });
 }
 
 // Organisateurs : une carte claire (affiches réelles en éventail, 3 étapes, 2 boutons) au lieu d'un grand aplat de texte.
@@ -4317,25 +4320,32 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
   const carteL = carteLieu(l, { t, tr, base, lang }, 0);
   const statut = carteL.match(/^\s*<article [^>]*>/)[0].replace('class="fiche-lieu', 'class="fiche-lieu lieu-entete');
   const visuelTete = visuelTeteLieu(l, soirees, { t, tr, base, lang });
+  // Panel tour 29 (concurrents : en-tête des lieux sans visuel = moitié droite vide sur ordinateur ; cartes de soirée
+  // écrasées dans la colonne de 251 px) : sans photo ni affiche, les infos pratiques passent à droite du titre et les soirées
+  // prennent toute la largeur. Avec un visuel, la colonne des soirées reste étroite (lieu-etroit : pas de carte compacte).
+  const blocInfos = `<section class="lieu-bloc${visuelTete ? '' : ' lieu-infos-tete'}"><h2>${tr('Infos <em>pratiques</em>')}</h2>${infos.length ? `<dl class="lieu-infos">${infos.map(([i, k, v, deja]) => `<div><dt><span aria-hidden="true">${i}</span> ${esc(k)}</dt><dd>${esc(deja ? v : tr(v))}</dd></div>`).join('')}</dl>${d.sources?.[0] ? `<p class="lieu-maj">${esc(tr('Infos relevées le'))} ${esc(paris(d.le, { day: 'numeric', month: 'long' }, t.locale))} · <a href="${esc(d.sources[0])}" target="_blank" rel="noopener nofollow">${esc(tr('source'))}</a></p>` : ''}` : `<dl class="lieu-infos">${[[ICO_INFO.entree, tr('Type'), tr(type || 'Lieu de sortie')], [ICO_INFO.horaires, tr('Adresse'), l.adresse || l.ville || ''], [ICO_INFO.musique, tr('Programme'), l.instagram ? `${tr('Soirées et horaires annoncés chaque semaine sur')} @${l.instagram}` : soirees?.length ? tr('Voir ses prochaines soirées ci-dessous') : '']].filter((x) => x[2]).map(([i, k, v]) => `<div><dt><span aria-hidden="true">${i}</span> ${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`}
+      <p class="lieu-actions">${l.instagram ? `<a href="https://www.instagram.com/${esc(l.instagram)}/" target="_blank" rel="noopener">${ICO_LIEU.ig}<span>Instagram</span></a>` : ''}${l.site ? `<a href="${esc(l.site)}" target="_blank" rel="noopener">${ICO_LIEU.site}<span>${esc(t.siteWeb)}</span></a>` : ''}<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([l.nom, l.adresse || l.ville].filter(Boolean).join(' '))}" target="_blank" rel="noopener">${ICO_LIEU.map}<span>${esc(tr('Itinéraire'))}</span></a></p>
+      ${l.adresse ? `<p class="lieu-adresse">${ICO_INFO.lieu}${esc(l.adresse)}</p>` : ''}
+    </section>`;
+  const grilleSoirees = soirees.length ? `<section class="lieu-bloc${visuelTete ? ' lieu-etroit' : ''}" id="soirees-lieu"><h2>${tr('Prochaines <em>soirées</em>')}</h2><div class="grille">${soirees.slice(0, 12).map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : (() => { const pres = toutes.filter((x) => l.ville && x.ville === l.ville).slice(0, 6); return pres.length ? `<section class="lieu-bloc${visuelTete ? ' lieu-etroit' : ''}"><h2>${tr('Les prochaines soirées à')} <em>${esc(l.ville)}</em></h2><div class="grille">${pres.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : ''; })();
   const corps = `<div class="fiche lieu-page">
   <nav class="ariane"><a href="${base}${pre(lang)}">Teufy</a> › <a href="${base}${pre(lang)}clubs-bars/">${esc(t.lieuxNav)}</a> › <span>${esc(l.nom)}</span></nav>
   ${statut}
-    <div class="lieu-tete${visuelTete ? ' avec-visuel' : ''}">${l.photo ? `<img class="lieu-logo" src="${base}${esc(l.photo)}" alt="${esc(l.nom)}" width="120" height="120">` : ''}<div class="lieu-tete-texte">
+    <div class="lieu-tete${visuelTete ? ' avec-visuel' : ' avec-infos'}">${l.photo ? `<img class="lieu-logo" src="${base}${esc(l.photo)}" alt="${esc(l.nom)}" width="120" height="120">` : ''}<div class="lieu-tete-texte">
       <p class="genre">${esc(tr(type))}${l.ville ? ` · ${esc(l.ville)}` : ''}${l.partenaire ? badgePartenaire(tr) : ''}</p>
       <h1>${esc(l.nom)}</h1>
       <p class="lieu-statut attente"${H ? '' : ' hidden'}></p>
       ${(() => { const a = avantageDe(l); return a ? `<a class="av-bandeau-lieu av-grand" href="${base}${pre(lang)}avantages/#${esc(slug(`av-${a.partenaire_nom}`))}"><b>${esc(tr('Avantage Teufy'))}</b> ${esc(tr(a.titre))}${a.conditions ? ` <small>· ${esc(tr(a.conditions))}</small>` : ''}</a>` : ''; })()}
       ${desc ? `<p class="chapo"${attrFr(lang, desc)}>${esc(desc)}</p>` : ''}
-      ${(() => { const r = [apres.includes('id="manger"') && ['#manger', tr('Manger en sortant')], apres.includes('id="afters"') && ['#afters', tr('Les afters')], soirees.length && ['#soirees-lieu', tr('Ses soirées')]].filter(Boolean); return r.length ? `<p class="raccourcis-lieu">${r.map(([h, x]) => `<a class="bouton contour" href="${h}">${esc(x)}</a>`).join('')}</p>` : ''; })()}</div>${visuelTete}</div>
+      ${(() => { const r = [apres.includes('id="manger"') && ['#manger', tr('Manger en sortant')], apres.includes('id="afters"') && ['#afters', tr('Les afters')], soirees.length && ['#soirees-lieu', tr('Ses soirées')]].filter(Boolean); return r.length ? `<p class="raccourcis-lieu">${r.map(([h, x]) => `<a class="bouton contour" href="${h}">${esc(x)}</a>`).join('')}</p>` : ''; })()}</div>${visuelTete || blocInfos}</div>
   </article>
   </div>
-  <div class="lieu-grille">
-    <section class="lieu-bloc"><h2>${tr('Infos <em>pratiques</em>')}</h2>${infos.length ? `<dl class="lieu-infos">${infos.map(([i, k, v, deja]) => `<div><dt><span aria-hidden="true">${i}</span> ${esc(k)}</dt><dd>${esc(deja ? v : tr(v))}</dd></div>`).join('')}</dl>${d.sources?.[0] ? `<p class="lieu-maj">${esc(tr('Infos relevées le'))} ${esc(paris(d.le, { day: 'numeric', month: 'long' }, t.locale))} · <a href="${esc(d.sources[0])}" target="_blank" rel="noopener nofollow">${esc(tr('source'))}</a></p>` : ''}` : `<dl class="lieu-infos">${[[ICO_INFO.entree, tr('Type'), tr(type || 'Lieu de sortie')], [ICO_INFO.horaires, tr('Adresse'), l.adresse || l.ville || ''], [ICO_INFO.musique, tr('Programme'), l.instagram ? `${tr('Soirées et horaires annoncés chaque semaine sur')} @${l.instagram}` : soirees?.length ? tr('Voir ses prochaines soirées ci-dessous') : '']].filter((x) => x[2]).map(([i, k, v]) => `<div><dt><span aria-hidden="true">${i}</span> ${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`}
-      <p class="lieu-actions">${l.instagram ? `<a href="https://www.instagram.com/${esc(l.instagram)}/" target="_blank" rel="noopener">${ICO_LIEU.ig}<span>Instagram</span></a>` : ''}${l.site ? `<a href="${esc(l.site)}" target="_blank" rel="noopener">${ICO_LIEU.site}<span>${esc(t.siteWeb)}</span></a>` : ''}<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([l.nom, l.adresse || l.ville].filter(Boolean).join(' '))}" target="_blank" rel="noopener">${ICO_LIEU.map}<span>${esc(tr('Itinéraire'))}</span></a></p>
-      ${l.adresse ? `<p class="lieu-adresse">${ICO_INFO.lieu}${esc(l.adresse)}</p>` : ''}
-    </section>
-    ${soirees.length ? `<section class="lieu-bloc" id="soirees-lieu"><h2>${tr('Prochaines <em>soirées</em>')}</h2><div class="grille">${soirees.slice(0, 12).map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : (() => { const pres = toutes.filter((x) => l.ville && x.ville === l.ville).slice(0, 6); return pres.length ? `<section class="lieu-bloc"><h2>${tr('Les prochaines soirées à')} <em>${esc(l.ville)}</em></h2><div class="grille">${pres.map((x) => carte(x, { t, base, lang })).join('')}</div></section>` : ''; })()}
-  </div>
+  ${visuelTete ? `<div class="lieu-grille">
+    ${blocInfos}
+    ${grilleSoirees}
+  </div>` : grilleSoirees ? `<div class="lieu-grille seule">
+    ${grilleSoirees}
+  </div>` : ''}
   ${apres}
   ${voisins.length ? `<section class="bloc-large"><h2>${tr('Ailleurs à')} <em>${esc(l.ville)}</em></h2><div class="fiches">${voisins.map((x, i) => carteLieu(x, { t, tr, base, lang }, i)).join('')}</div></section>` : ''}`;
   const ld = { '@context': 'https://schema.org', '@type': ['club', 'beach-club'].includes(l.type) ? 'NightClub' : 'BarOrPub', name: l.nom, url: `${URL_SITE}${pre(lang)}clubs-bars/${l.slug}/`,

@@ -121,9 +121,67 @@ async function controlerPage(p, nom, u) {
   }
 }
 
+// Panel tour 29 (curieux : le P0 du tour 28, trois accolades en trop dans site/style.css, avait poussé le titre de l'accueil à
+// 4 000 px sous le décor de neige, CLS 0,72 à 0,88, sans qu'aucun test ne le voie) : sur téléphone, accueil et /noel/ (fr, en,
+// ar), le titre h1 est au premier écran 1 s puis 5,5 s après l'ouverture (fin de l'animation du décor) et le CLS reste < 0,1.
+// Pages de lieu sur ordinateur : jamais de carte de soirée au texte écrasé (moins de 180 px de large) ; sans visuel, pas de
+// moitié droite vide dans l'en-tête (infos pratiques à droite). /ce-soir/ : la page ne mesure pas plusieurs fois sa vraie
+// hauteur au chargement (sections en content-visibility qui gardent la taille d'avant le tri par le script).
+const PAGES_STABLES = ['', 'en/', 'ar/', 'noel/', 'en/noel/', 'ar/noel/'];
+async function controlerStabilite(b) {
+  if (NAV !== 'chromium') return; // l'API layout-shift n'existe que dans Chromium
+  const c = await b.newContext(devices['iPhone 13']);
+  for (const u of PAGES_STABLES) {
+    if (!fs.existsSync(path.join(ROOT, u, 'index.html'))) continue;
+    const p = await c.newPage();
+    try {
+      await p.addInitScript(() => { window.__cls = 0; try { new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch {} });
+      await p.goto(B + u, { waitUntil: 'load' });
+      const h1 = () => p.evaluate(() => { const h = document.querySelector('h1'); if (!h) return null; const r = h.getBoundingClientRect(); return { haut: Math.round(r.top), bas: Math.round(r.bottom), ecran: innerHeight }; });
+      await p.waitForTimeout(1000); const a = await h1();
+      await p.waitForTimeout(4500); const z = await h1();
+      for (const [m, quand] of [[a, '1 s'], [z, '5,5 s']]) ok(m && m.haut >= 0 && m.bas <= m.ecran, `mobile : titre h1 hors du premier écran de /${u} à ${quand} (${JSON.stringify(m)})`);
+      const cls = await p.evaluate(() => window.__cls);
+      ok(cls < 0.1, `mobile : CLS ${cls.toFixed(3)} sur /${u} (doit rester < 0,1)`);
+    } catch (e) { echecs.push(`mobile : stabilité de /${u} non mesurée (${e.message.split('\n')[0]})`); }
+    await p.close();
+  }
+  await c.close();
+  const o = await b.newContext({ viewport: { width: 1440, height: 900 } });
+  const p = await o.newPage();
+  try {
+    const lieux = fs.readdirSync(path.join(ROOT, 'clubs-bars')).filter((d) => fs.existsSync(path.join(ROOT, 'clubs-bars', d, 'index.html'))).slice(0, 40);
+    let vus = 0;
+    for (const d of lieux) {
+      const html = fs.readFileSync(path.join(ROOT, 'clubs-bars', d, 'index.html'), 'utf8');
+      if (!/class="lieu-tete/.test(html)) continue;
+      await p.goto(B + `clubs-bars/${d}/`, { waitUntil: 'load' }); vus++;
+      const m = await p.evaluate(() => {
+        const etroites = [...document.querySelectorAll('.lieu-grille .grille>.carte')].map((c) => c.querySelector('.infos')).filter((i) => i && i.offsetParent && i.getBoundingClientRect().width < 180).length;
+        const t = document.querySelector('.lieu-tete'), r = t.getBoundingClientRect();
+        const droite = [...t.children].filter((e) => e.getBoundingClientRect().left > r.left + r.width / 2 && e.getBoundingClientRect().height > 40).length;
+        return { etroites, droite };
+      });
+      ok(m.etroites === 0, `ordi : /clubs-bars/${d}/ a ${m.etroites} carte(s) de soirée au texte écrasé (< 180 px)`);
+      ok(m.droite > 0, `ordi : /clubs-bars/${d}/ en-tête sans rien à droite (moitié vide)`);
+    }
+    ok(vus > 0, 'ordi : aucune page de lieu contrôlée');
+    for (const [w, h] of [[375, 812], [1440, 900]]) {
+      await p.setViewportSize({ width: w, height: h });
+      await p.goto(B + 'ce-soir/', { waitUntil: 'load' }); await p.waitForTimeout(1500);
+      const h0 = await p.evaluate(() => document.documentElement.scrollHeight);
+      for (let y = 0; y < h0; y += 700) { await p.evaluate((v) => scrollTo(0, v), y); await p.waitForTimeout(25); }
+      await p.waitForTimeout(400);
+      const h1 = await p.evaluate(() => document.documentElement.scrollHeight);
+      ok(h0 < h1 * 1.5, `${w} px : /ce-soir/ mesure ${h0} px au chargement pour ${h1} px de contenu (barre de défilement trompeuse)`);
+    }
+  } catch (e) { echecs.push(`ordi : contrôle des pages de lieu / ce soir interrompu (${e.message.split('\n')[0]})`); }
+  await o.close();
+}
 (async () => {
   const exe = null;
   const b = await chromium.launch(exe ? { executablePath: exe } : {});
+  await controlerStabilite(b);
   for (const [nom, opt] of Object.entries(APPAREILS)) {
     const c = await b.newContext({ ...opt, permissions: NAV === 'chromium' ? ['geolocation', 'clipboard-read', 'clipboard-write'] : ['geolocation'], geolocation: { latitude: 43.6961, longitude: 7.2718 } });
     // Le samedi soir qui vient, 23 h 30 à Paris (20/11/2026 : la date figée au 14/11 ne correspondait plus à aucune soirée

@@ -65,7 +65,8 @@ test('panel28 3 : zoom 200 % (moins de 300 px) : en-tête sur deux lignes avec l
 });
 
 test('panel28 4 : page de lieu : logo au-dessus du titre, visuel à droite (photo relue ou affiche officielle), sinon une colonne', () => {
-  assert.match(site, /<div class="lieu-tete\$\{visuelTete \? ' avec-visuel' : ''\}">/);
+  // Panel tour 29 : sans visuel, l'en-tête porte les infos pratiques à droite (classe avec-infos) au lieu d'une seule colonne.
+  assert.match(site, /<div class="lieu-tete\$\{visuelTete \? ' avec-visuel' : ' avec-infos'\}">/);
   assert.match(css, /\.lieu-tete\{flex-direction:column;align-items:flex-start;gap:14px\}/);
   assert.match(css, /@media\(min-width:900px\)\{\.lieu-tete\.avec-visuel\{display:grid/);
   const s = { id: 'x-2026-12-31', nom: 'Soirée test', debut: '2026-12-31T23:00:00+01:00', affiche: 'site/affiches/inexistante.jpg' };
