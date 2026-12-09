@@ -14,6 +14,7 @@ import { annonceLaDate } from '../src/site.mjs';
 import { codePost, codesPostsSoiree, pageEvenement, imageDePartage, nomSurLaPage, imageEvenementJsonLd, aChercher } from '../src/affiches-sources.mjs';
 import { fetchHtml } from '../src/sources.mjs';
 import { photoLieuRefusee } from '../src/photos-lieux.mjs';
+import { datesDansTexte, datesLuesContredisent, citeLaSoiree } from '../src/affiches-dates.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (f, d) => { try { return JSON.parse(readFileSync(path.join(ROOT, f), 'utf8')); } catch { return d; } };
@@ -98,10 +99,12 @@ for (const l of ordre) {
     const cle = `${normLieu(e.venue)}|${jourParis(e.start)}`;
     if (AI[cle] && existsSync(path.join(ROOT, AI[cle].fichier))) continue;
     const jour = jourParis(e.start), lendemain = new Intl.DateTimeFormat('en-CA', { timeZone: 'UTC' }).format(new Date(Date.parse(`${jour}T12:00:00Z`) + 864e5));
-    const p = posts.filter((x) => Date.parse(x.t) <= Date.parse(e.start) && (annonceLaDate(x.c, jour) || annonceLaDate(x.c, lendemain))).sort((a, b) => Date.parse(b.t) - Date.parse(a.t))[0];
+    // Panel tour 15 (lot données) : une publication qui n'annonce que le LENDEMAIN doit nommer la soirée (la case « One Night of
+    // Queen, 8 janvier » du calendrier de l'Avent du Zénith était prise pour RFM Party 80, le 7) ; jamais une autre date annoncée seule.
+    const p = posts.filter((x) => Date.parse(x.t) <= Date.parse(e.start) && (annonceLaDate(x.c, jour) || (annonceLaDate(x.c, lendemain) && citeLaSoiree(x.c, e))) && !datesLuesContredisent(datesDansTexte(x.c), e.start)).sort((a, b) => Date.parse(b.t) - Date.parse(a.t))[0];
     if (!p) continue;
     const f = path.join(ROOT, 'site', 'affiches', `${h(p.u.split('?')[0])}.jpg`);
-    if (existsSync(f) || await telecharger(p.u, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: `@${l.instagram}`, soiree: e.name, le: new Date().toISOString() }; nAffiches++; }
+    if (existsSync(f) || await telecharger(p.u, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: `@${l.instagram}`, soiree: e.name, legende: p.c.slice(0, 300), le: new Date().toISOString() }; nAffiches++; }
   }
 }
 // 09/12/2026 : soirée toujours sans affiche, mais avec sa propre page officielle lisible (site du club, office de tourisme,

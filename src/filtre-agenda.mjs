@@ -515,11 +515,21 @@ const TITRES_TRADUITS = {
   'nouvel an 2027': { en: 'New Year 2027', it: 'Capodanno 2027', es: 'Año Nuevo 2027', zh: '2027 新年', ar: 'رأس السنة 2027' },
   'reveillon de la saint sylvestre': { en: "New Year's Eve celebration", it: 'Veglione di San Silvestro', es: 'Nochevieja', zh: '跨年夜庆祝', ar: 'سهرة ليلة رأس السنة' },
   'grande soiree du nouvel an 2027': { en: "Big New Year's Eve party 2027", it: 'Grande festa di Capodanno 2027', es: 'Gran fiesta de Año Nuevo 2027', zh: '2027 跨年盛大派对', ar: 'حفلة رأس السنة الكبرى 2027' },
-  'le nouvel an des frenchy': { en: "Frenchy New Year's Eve", it: 'Il Capodanno dei Frenchy', es: 'La Nochevieja de los Frenchy', zh: 'Frenchy 跨年夜', ar: 'سهرة رأس السنة مع Frenchy' },
+  'le nouvel an des frenchy': { en: "Frenchy New Year's Eve", it: 'Il Capodanno dei Frenchy', es: 'La Nochevieja de los Frenchy', zh: 'Frenchy 跨年夜', ar: 'سهرة رأس السنة مع Frenchy' },  // Panel tour 15 (lot données) : titres des fêtes de fin d'année encore en français dans les suggestions de recherche (跨年).
+  'nouvel an je dis techno after': { en: "New Year's Eve: Je Dis Techno + After", it: 'Capodanno: Je Dis Techno + After', es: 'Nochevieja: Je Dis Techno + After', zh: '跨年夜：Je Dis Techno + After', ar: 'رأس السنة: Je Dis Techno + After' },
+  'fete de la saint sylvestre drone show nuit du nouvel an sur la croisette': { en: "New Year's Eve: drone show and New Year's night on the Croisette", it: 'San Silvestro: spettacolo di droni e notte di Capodanno sulla Croisette', es: 'Nochevieja: espectáculo de drones y noche de Año Nuevo en la Croisette', zh: '跨年夜：无人机表演与克鲁瓦塞特大道跨年之夜', ar: 'ليلة رأس السنة: عرض طائرات مسيّرة وسهرة على الكروازيت' },
+  'fete de la saint sylvestre drone show nuit du nouvel an': { en: "New Year's Eve: drone show and New Year's night", it: 'San Silvestro: spettacolo di droni e notte di Capodanno', es: 'Nochevieja: espectáculo de drones y noche de Año Nuevo', zh: '跨年夜：无人机表演与跨年之夜', ar: 'ليلة رأس السنة: عرض طائرات مسيّرة وسهرة رأس السنة' },
+  'la grande nuit de la saint sylvestre sur le port de saint tropez': { en: "The big New Year's Eve night on the port of Saint-Tropez", it: 'La grande notte di San Silvestro al porto di Saint-Tropez', es: 'La gran noche de Nochevieja en el puerto de Saint-Tropez', zh: '圣特罗佩港跨年之夜', ar: 'ليلة رأس السنة الكبرى في ميناء سان تروبيه' },
+  'nouvel an ininterrompu': { en: "Non-stop New Year's Eve", it: 'Capodanno senza sosta', es: 'Nochevieja sin parar', zh: '不间断跨年夜', ar: 'رأس السنة بلا توقف' },
+  'kids party de noel': { en: 'Christmas kids party', it: 'Festa di Natale per bambini', es: 'Fiesta de Navidad para niños', zh: '儿童圣诞派对', ar: 'حفلة عيد الميلاد للأطفال' },
+  'electro party dj de noel': { en: 'Christmas DJ electro party', it: 'Electro party di Natale con DJ', es: 'Fiesta electro de Navidad con DJ', zh: '圣诞 DJ 电子派对', ar: 'حفلة إلكترو مع دي جي بمناسبة عيد الميلاد' },
 };
+// Gabarit (panel tour 15) : « Nouvel An : X », « Réveillon : X » → préfixe traduit, la suite (nom propre) telle quelle.
+const PREFIXES_FETE = [[/^(?:nouvel an|reveillon(?: du nouvel an)?|saint[- ]sylvestre)\s*[:–—-]\s*/i, { en: "New Year's Eve: ", it: 'Capodanno: ', es: 'Nochevieja: ', zh: '跨年夜：', ar: 'رأس السنة: ' }]];
+const gabaritFete = (nom, lang) => { const n = String(nom ?? ''); const b = sansAccent(n); for (const [re, t] of PREFIXES_FETE) { const m = b.match(re); if (m && t[lang] && n.length > m[0].length) return t[lang] + n.slice(m[0].length).trim(); } return ''; };
 const cleTitre = (t) => sansAccent(String(t ?? '')).replace(/[^a-z0-9]+/g, ' ').trim();
 /** Nom affiché d'une soirée dans une langue : traduction à la main d'un titre générique français, sinon le nom tel quel. */
-export const titreTraduit = (nom, lang = 'fr') => (lang === 'fr' ? nom : TITRES_TRADUITS[cleTitre(nom)]?.[lang] || nom);
+export const titreTraduit = (nom, lang = 'fr') => (lang === 'fr' ? nom : TITRES_TRADUITS[cleTitre(nom)]?.[lang] || gabaritFete(nom, lang) || nom);
 /** Titre générique : aucun mot propre à la soirée une fois les mots de fête, de date et de lieu retirés. */
 export function titreGenerique(nom, lieu = '') {
   const l = new Set(sansAccent(lieu).split(/[^a-z0-9]+/));
