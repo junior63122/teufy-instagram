@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.03",
+   "date": "2026-12-09",
+   "titre": "Boutons plus clairs",
+   "public": [
+    "Chaque soirée dit clairement s'il faut réserver, si c'est gratuit ou si l'entrée est libre.",
+    "Plus de vraies affiches et de photos des lieux, et des actus sans hors-sujet."
+   ],
+   "notes": "Panel tour 12 : lot données (filtrerActus, affiches de programme nommant la soirée, netteté 480 px, 3 faux refus corrigés, photo du Dix-Huit validée, drones sans style) ; lot site (affiches propres aux pages, Réserver (gratuit) / Entrée libre / Infos, Zelli's, photo du lieu en vignette, partage avec style, heure et prix, Ouverts ce soir entre deux jours, suggestions légères, barre Billets sur écran bas, noms des pages retirées, partenaires en grille, casse des titres, étape 2 organisateurs traduite, Trier à côté du compteur). Mise compacte sur ordinateur prête mais désactivée (MISE_COMPACTE_ORDI) en attente de l'accord du directeur."
+  },
+  {
    "numero": "2.07.02",
    "date": "2026-12-09",
    "titre": "Agenda plus net",
