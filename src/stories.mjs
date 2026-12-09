@@ -2,6 +2,7 @@
 // soirées de ce soir, offres des partenaires, questions et débats, repost de nos reels qui ont marché et qui sont encore
 // utiles, coup de cœur d'un organisateur. Construites SANS IA, mêmes contrôles que les posts (affiches vérifiées, textes).
 // L'API d'Instagram ne permet ni sondage, ni lien, ni mention cliquable en story : les questions se font « en message ».
+import { avantageAlcool } from './lieux-regles.mjs'; // contrôle terrain 09/12 : jamais d'offre d'alcool en story
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -86,7 +87,7 @@ export function soireesDuSoir(evts, now, { potentiel = () => 0.5, afficheOk = (e
 export function offreDuJour(config, now, histo = []) {
   const valide = (x) => !x.jusqu_au || Date.parse(`${x.jusqu_au}T23:59:59Z`) > now;
   const l = [
-    ...(config.site?.avantages || []).filter(valide).map((a) => ({ cle: `av-${a.partenaire_nom}-${a.titre}`, titre: a.titre, partenaire: a.partenaire_nom, ville: a.ville, conditions: a.conditions, code: '', instagram: a.instagram })),
+    ...(config.site?.avantages || []).filter((a) => valide(a) && !avantageAlcool(a)).map((a) => ({ cle: `av-${a.partenaire_nom}-${a.titre}`, titre: a.titre, partenaire: a.partenaire_nom, ville: a.ville, conditions: a.conditions, code: '', instagram: a.instagram })),
     ...(config.codes_promo || []).filter(valide).map((c) => ({ cle: `code-${c.code}`, titre: `${c.remise} avec le code ${c.code}`, partenaire: c.partenaire_nom || c.partenaire, ville: '', conditions: c.description, code: c.code, instagram: c.partenaire })),
   ];
   if (!l.length) return null;

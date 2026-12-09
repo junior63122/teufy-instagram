@@ -49,7 +49,7 @@ export const FAMILLE = (cat) => (/club|bar|rooftop|beach|lounge|pub|salle|organi
     : /boutique|deguis|deco|beaute|maquillage|parfum/.test(cat || '') ? 'boutique'
       : /restaurant|fast|snack|pizza|burger|kebab|manger/.test(cat || '') ? 'manger' : 'nuit');
 const IDEES = {
-  nuit: 'un verre offert pour un acheté, l\'entrée offerte avant minuit, ou un code promo sur la billetterie',
+  nuit: 'l\'entrée offerte avant minuit ou un code promo sur la billetterie (jamais d\'alcool offert)',
   activite: 'une partie offerte pour un groupe de 6, ou -15 % sur la session du jeudi soir',
   boutique: '-10 % sur un déguisement ou un look de soirée sur présentation de Teufy',
   manger: 'une boisson offerte après 23 h, ou -10 % sur la commande de fin de soirée',

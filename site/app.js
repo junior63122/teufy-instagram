@@ -250,6 +250,21 @@ const TEXTES_PAS_CE_SOIR = {
   zh: { titre: '今晚暂无已公布的派对。', ouverts: (n) => `今晚有 ${n} 家夜店和酒吧营业或即将开门。`, lien: '查看今晚营业的夜店和酒吧', prochaine: '下一场派对：', ouvertsTitre: '今晚营业', tous: '今晚营业的全部场所' },
   ar: { titre: 'لا توجد حفلة معلنة الليلة.', ouverts: (n) => `${n} من النوادي والحانات مفتوحة أو تفتح الليلة.`, lien: 'شاهد النوادي والحانات المفتوحة الليلة', prochaine: 'الحفلة القادمة:', ouvertsTitre: 'مفتوحة الليلة', tous: 'كل الأماكن المفتوحة الليلة' },
 };
+// Contrôle terrain 09/12 : ville choisie sans soirée à venir : les soirées montrées sont ailleurs, et le titre le dit.
+const AILLEURS_COTE = { fr: 'Pas de soirée annoncée à {v} : les prochaines ailleurs sur la Côte', en: 'No party listed in {v}: the next ones elsewhere on the Riviera', it: 'Nessuna serata annunciata a {v}: le prossime altrove in Costa Azzurra', es: 'No hay fiesta anunciada en {v}: las próximas en otros lugares de la Costa Azul', zh: '{v}暂无已公布的派对：蔚蓝海岸其他地方接下来的派对', ar: 'لا توجد حفلة معلنة في {v}: الحفلات القادمة في أماكن أخرى من الكوت دازور' };
+const texteAilleurs = (L, v) => (AILLEURS_COTE[L] || AILLEURS_COTE.fr).replace('{v}', v);
+// Contrôle terrain 09/12 : premier champ lien (type url) ou date (type date) rempli mais invalide, ou date passée. auj : AAAA-MM-JJ.
+const DATE_PASSEE = { fr: 'Cette date est déjà passée.', en: 'This date has already passed.', it: 'Questa data è già passata.', es: 'Esta fecha ya ha pasado.', zh: '该日期已过。', ar: 'هذا التاريخ قد مضى.' };
+const LIEN_INVALIDE = { fr: 'Colle un lien complet qui commence par https://', en: 'Paste a full link starting with https://', it: 'Incolla un link completo che inizia con https://', es: 'Pega un enlace completo que empiece por https://', zh: '请粘贴以 https:// 开头的完整链接', ar: 'الصق رابطًا كاملًا يبدأ بـ https://' };
+function champInvalide(f, auj, L = 'fr') {
+  for (const c of f.querySelectorAll('input[type="url"], input[type="date"]')) {
+    const val = String(c.value || '').trim(); c.setCustomValidity?.('');
+    if (!val) continue;
+    if (c.type === 'url' && !/^https?:\/\/[^\s/$.?#][^\s]*\.[^\s]{2,}/i.test(val)) { c.setCustomValidity?.(LIEN_INVALIDE[L] || LIEN_INVALIDE.fr); return c; }
+    if (c.type === 'date' && (!/^\d{4}-\d{2}-\d{2}$/.test(val) || val < auj)) { c.setCustomValidity?.(DATE_PASSEE[L] || DATE_PASSEE.fr); return c; }
+  }
+  return null;
+}
 const PROCHAINES_SOIREES = { fr: 'Pas de soirée ce soir : les prochaines', en: 'No party tonight: the next ones', it: 'Nessuna serata stasera: le prossime', es: 'Ninguna fiesta esta noche: las próximas', zh: '今晚没有派对：接下来的派对', ar: 'لا حفلة الليلة: الحفلات القادمة' };
 // 09/12/2026 (panel tour 10 : à 2 h 19 le mercredi, la soirée du mercredi soir était annoncée sous « No party tonight: the
 // next ones » avec la date du jour) : entre minuit et 6 h, la nuit en cours compte comme « ce soir » ; une soirée du jour
@@ -326,9 +341,12 @@ function masquerFermes(doc) {
 const prochaineUtile = (prochaine, premiereUrl) => (prochaine && prochaine.url !== premiereUrl ? prochaine : null);
 // Panel tour 15 (jeunes : /ce-soir/ affichait « Boîtes de nuit · 0 » un mercredi) : le prochain jour où au moins une boîte ouvre,
 // d'après les horaires déjà relevés (j : 1 = lundi … 7 = dimanche) ou une soirée datée du lieu. Écart en jours (1 à 7), sinon null.
-function prochainJourOuverture(lieux, jour, auj = '') {
+// Contrôle terrain 09/12 (La Seyne : « Boîtes de nuit · rouvrent demain » alors que No Stresss est fermé hors saison) : un lieu hors
+// saison (saison publiée, mmjj = jour du calendrier « MM-JJ ») ne compte pas.
+function prochainJourOuverture(lieux, jour, auj = '', mmjj = '') {
   let best = null;
-  for (const { plages = [], soirs = [] } of lieux) {
+  for (const { plages: pl0 = [], soirs = [], saison = null } of lieux) {
+    const plages = saison && mmjj && dansSaisonDe(saison, mmjj) === false ? [] : pl0; // une soirée datée du lieu compte toujours
     for (let k = 1; k <= 7; k++) { const j = ((jour - 1 + k) % 7) + 1; if (plages.some((p) => (p.j || []).includes(j))) { if (best === null || k < best) best = k; break; } }
     for (const s of soirs) { const d = String(s?.[0] || ''); if (auj && d > auj) { const k = Math.round((Date.parse(`${d}T12:00:00Z`) - Date.parse(`${auj}T12:00:00Z`)) / 864e5); if (k >= 1 && k <= 7 && (best === null || k < best)) best = k; } }
   }
@@ -383,7 +401,11 @@ function texteStatutLieu(r, T, LG) {
 }
 // true : en saison (ou pas de saison) ; null : saisonnier sans dates, en été ; false : hors saison.
 const dansSaisonDe = (saison, mmjj) => (!saison ? true : saison === true ? (+mmjj.slice(0, 2) >= 5 && +mmjj.slice(0, 2) <= 9 ? null : false) : (saison.de <= saison.a ? mmjj >= saison.de && mmjj <= saison.a : mmjj >= saison.de || mmjj <= saison.a));
+// Contrôle terrain 09/12 (305 Vice Club, OSM « We-Su 00:00-07:00 » : « Fermé maintenant » à 15 h et 23 h 30, puis ouvert à minuit) :
+// une plage qui commence à 00:00 (hors 24 h/24) est la nuit de la VEILLE : elle devient « 24:00 » la veille (comme Bisous Bisous).
+const plagesMinuit = (plages) => plages && plages.map((x) => (x.de === '00:00' && x.a !== '24:00' && x.a !== '00:00' ? { ...x, j: (x.j || []).map((k) => (k === 1 ? 7 : k - 1)), de: '24:00' } : x));
 function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, min, mmjj }) {
+  plages = plagesMinuit(plages);
   let r = { cls: '', cle: '', h: '', fin: null };
   const dansSaison = dansSaisonDe(saison, mmjj);
   // 02/12/2026 (contrôle terrain) : plusieurs plages le même jour (midi et soir) : celle en cours, sinon la prochaine, sinon la dernière.
@@ -404,6 +426,11 @@ function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, 
   if (plages && dansSaison !== false && r.cls !== 'ouvert' && min >= 1440) {
     const vrai = jour === 7 ? 1 : jour + 1, m2 = min - 1440, p2 = plages.find((x) => x.j.includes(vrai));
     if (p2) { const [de2, a2] = bornes(p2); if (m2 >= de2 && m2 < a2) r = { cls: 'ouvert', cle: 'ouvertJusqua', h: p2.a, fin: a2 + 1440 }; }
+  }
+  // Entre 6 h et la fin d'une nuit qui a commencé la veille (after jusqu'à 7 h) : encore ouvert.
+  if (plages && dansSaison !== false && r.cls !== 'ouvert' && min < 1440) {
+    const veille = jour === 1 ? 7 : jour - 1, p0 = plages.find((x) => x.j.includes(veille) && bornes(x)[1] > 1440 + min && bornes(x)[0] <= 1440 + min);
+    if (p0) r = { cls: 'ouvert', cle: 'ouvertJusqua', h: p0.a, fin: bornes(p0)[1] - 1440 };
   }
   if (soir && r.cls !== 'ouvert') r = { cls: 'soiree', cle: 'soireeA', h: soir[1], fin: r.fin };
   return r;
@@ -1125,6 +1152,8 @@ function indexSaison(index, auj) { for (const x of Array.isArray(index) ? index 
 const PROCHAINE_LIEU = { fr: 'Prochaine soirée : {d}', en: 'Next party: {d}', it: 'Prossima serata: {d}', es: 'Próxima fiesta: {d}', zh: '下一场派对：{d}', ar: 'الحفلة القادمة: {d}' };
 function texteProchaineLieu(x, auj, L, locale) {
   const y = soireesLieu(x, auj)[0]; if (!y) return '';
+  // Contrôle terrain 09/12 (High Club, samedi 23 h 30 : « Prochaine soirée : sam. 12 déc. » le soir même) : « ce soir ».
+  if (y[0] === auj) return (PROCHAINE_LIEU[L] || PROCHAINE_LIEU.fr).replace('{d}', ({ fr: 'ce soir', en: 'tonight', it: 'stasera', es: 'esta noche', zh: '今晚', ar: 'الليلة' })[L] || 'ce soir');
   let d = y[0]; try { d = new Intl.DateTimeFormat(locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${y[0]}T12:00:00Z`)); } catch { /* date brute */ }
   return (PROCHAINE_LIEU[L] || PROCHAINE_LIEU.fr).replace('{d}', d);
 }
@@ -1157,7 +1186,7 @@ const TEXTES_COUCHE = {
   gratuit: ['Gratuit', 'Free', 'Gratis', 'Gratis', '免费', 'مجاني'],
   depart: ['Accès rapides', 'Quick links', 'Accesso rapido', 'Accesos rápidos', '快捷入口', 'روابط سريعة'],
   // Panel tour 23 : jamais d'horaire deviné ; une phrase courte annoncée au lecteur d'écran (pas toute la liste).
-  sansHoraire: ['Horaires non publiés', 'Opening hours not published', 'Orari non pubblicati', 'Horario no publicado', '营业时间未公布', 'لم تُنشر المواعيد'],
+  sansHoraire: ['Horaires non confirmés', 'Hours not confirmed', 'Orari non confermati', 'Horario sin confirmar', '营业时间未确认', 'مواعيد غير مؤكدة'], // contrôle terrain 09/12 : même libellé que /ce-soir/ (TXT.js.nonConfirmes)
   aucunOuvert: ['Aucun de ces lieux n’est ouvert ce soir d’après ses horaires publiés.', 'None of these places is open tonight according to their published hours.', 'Nessuno di questi locali è aperto stasera secondo gli orari pubblicati.', 'Ninguno de estos locales abre esta noche según su horario publicado.', '根据公布的营业时间，这些场所今晚都不营业。', 'لا يفتح أي من هذه الأماكن الليلة حسب مواعيده المنشورة.'],
   nres: ['{n} résultats', '{n} results', '{n} risultati', '{n} resultados', '{n} 个结果', '{n} نتيجة'],
 };
@@ -1438,6 +1467,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       if (o) o.textContent = String(l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length);
       { const n = l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length, sp = o?.parentElement?.querySelector('[data-accord-ouverts]'); if (sp) { sp.dataset.plur ||= sp.textContent; sp.textContent = n <= 1 && sp.dataset.un ? sp.dataset.un : sp.dataset.plur; } } // « 1 ouvert sur 10 »
       if (tt) tt.textContent = String(l.length);
+      { const c = (o || tt)?.closest('.compte-ce-soir'); if (c) c.hidden = !l.length; } // contrôle terrain 09/12 : jamais « 0 ouvert sur 0 »
       // Bouton « Voir les lieux fermés » : le nombre suit la ville et le type choisis ; caché s'il n'y en a aucun.
       const bt = g.parentElement?.querySelector('.voir-fermes');
       if (bt && g.__fermesTous && !g.__fermes) { const n = g.__fermesTous.filter((x) => !x.classList.contains('hors-ville') && !x.classList.contains('hors-type')).length; const sp = bt.querySelector('span'); if (sp) sp.textContent = n; bt.hidden = !n; }
@@ -1523,12 +1553,13 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       const suite = ordreSuite([...document.querySelectorAll('#sugg-source .carte')].filter((c) => c.dataset.jour > auj && maintenant < debut(c) + DUREE), debut).slice(0, 4);
       // Panel tour 15 : « Prochaine soirée » n'est plus répétée sous la liste des prochaines soirées qui l'affiche déjà.
       const h = suite.length ? Object.assign(document.createElement('h3'), { className: 'pcs-suite', textContent: titreSuite(langueCourte(), maintenant, suite[0].dataset.jour) }) : null;
-      p.innerHTML = htmlPasCeSoir(langueCourte(), { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineUtile(prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]), suite[0]?.querySelector('h3 a')?.getAttribute('href') || ''), dejaDit: h?.textContent === (PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr) }, echap);
+      p.__args = { ouverts, lienLieux: '#lieux-ouverts', prochaine: prochaineUtile(prochaineSoiree([...document.querySelectorAll('#sugg-source .carte')]), suite[0]?.querySelector('h3 a')?.getAttribute('href') || ''), dejaDit: h?.textContent === (PROCHAINES_SOIREES[langueCourte()] || PROCHAINES_SOIREES.fr) };
+      p.innerHTML = htmlPasCeSoir(langueCourte(), p.__args, echap);
       if (h) {
         const g = Object.assign(document.createElement('div'), { className: 'grille pcs-suite-liste compacte' });
         for (const c of suite) { const k = c.cloneNode(true); k.hidden = false; g.append(k); }
         // Panel tour 16 : un seul message, en haut : le titre, puis les lieux ouverts, puis les prochaines soirées.
-        vide?.remove(); listeSoir.before(h, g); g.before(p); p.classList.add('pcs-sous-titre');
+        vide?.remove(); listeSoir.before(h, g); g.before(p); p.classList.add('pcs-sous-titre'); h.dataset.titre = h.textContent;
       } else if (vide) vide.replaceWith(p); else listeSoir.after(p);
     }
     else suggerer(listeSoir, restantes.length); // peu de soirées ce soir : panneau « week-end » à côté
@@ -1691,9 +1722,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const RUBS = [...jc.querySelectorAll('.jc-rubriques [data-rubrique]')].map((b) => b.dataset.rubrique).filter(Boolean);
     const reouvertureClubs = (v) => { const gl = document.getElementById('lieux-ce-soir'); if (!gl) return '';
       const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
-      const clubs = [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs') }));
+      const saisonDe = (x) => { const s = x.dataset.saison; if (!s) return null; if (s === '1') return true; try { return JSON.parse(s); } catch { return true; } };
+      const clubs = [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs'), saison: saisonDe(l) }));
       const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
-      const k = prochainJourOuverture(clubs, jsem, auj); if (!k) return '';
+      const k = prochainJourOuverture(clubs, jsem, auj, instantParis(maintenant).mmjj); if (!k) return '';
       const L = langueCourte(), nom = new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
       return (ROUVRENT[L] || ROUVRENT.fr)(k === 1 ? (({ fr: 'demain', en: 'tomorrow', it: 'domani', es: 'mañana', zh: '明天', ar: 'غدًا' })[L] || nom) : nom); };
     const compte = (r, v) => (r ? elementsDe(r) : RUBS.flatMap(elementsDe)).filter((x) => !v || x === v).length;
@@ -1711,10 +1743,33 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       // Ville choisie : le titre le dit, avec le total de la Côte (jamais un « 1 soirée » qui contredit l'accueil).
       const tot = [...document.querySelectorAll('.ce-soir-liste .carte')].filter((c) => !c.hidden).length;
       const ns = document.querySelector('[data-compte-soir]'); if (ns) ns.textContent = texteCompteSoir(langueCourte(), { vis, tot, ville: v ? nomV : '' }, nb);
+      majVilleSansSoiree(v, nomV);
       const vide = document.querySelector('[data-soir-ville-vide]');
       if (vide) { vide.hidden = !(v && !vis && document.querySelector('.ce-soir-liste .carte:not([hidden])')); vide.querySelector('b').textContent = nomV || '';
         // Ville sans aucun lieu recensé (Draguignan…) : jamais « les lieux sont juste en dessous » (contrôle terrain du 23/11).
         const suite = vide.querySelector('.suite'); if (suite) { suite.dataset.avec ??= suite.textContent; suite.textContent = v && !compte('', v) && vide.dataset.sansLieux ? vide.dataset.sansLieux : suite.dataset.avec; } }
+    }
+    // Contrôle terrain 09/12 (Le Cannet, Hyères : « 31 boîtes et bars sont ouverts » pour toute la Côte, puis « 0 ouvert sur 0 », et des
+    // soirées de Cannes ou Nice sans le dire) : avec une ville choisie, l'encadré compte les lieux de CETTE ville, la section des lieux
+    // se cache si la ville n'en a aucun, et les prochaines soirées sont celles de la ville, sinon annoncées « ailleurs sur la Côte ».
+    function majVilleSansSoiree(v, nomV) {
+      const L = langueCourte(), gl = document.getElementById('lieux-ce-soir');
+      const tous = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
+      const deV = tous.filter((x) => !v || x.dataset.ville === v);
+      const sec = document.getElementById('lieux-ouverts'); if (sec) sec.classList.toggle('sans-lieu-ville', !!v && !deV.length);
+      const p = document.querySelector('.pas-ce-soir');
+      if (p && p.__args) {
+        const ouverts = deV.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
+        p.innerHTML = htmlPasCeSoir(L, { ...p.__args, ouverts }, echap);
+        if (v && !ouverts) p.querySelector('.pcs-actions > .bouton')?.remove(); // aucun lieu ouvert dans la ville : pas de lien vers une liste vide
+        p.hidden = !p.textContent.trim(); // plus rien à dire dans la ville : pas d'encadré vide
+      }
+      const h = document.querySelector('h3.pcs-suite'), g = document.querySelector('.pcs-suite-liste');
+      if (h && g) {
+        const cartes = [...g.querySelectorAll('.carte')], ici = cartes.filter((c) => (c.dataset.commune || '') === v);
+        cartes.forEach((c) => { c.hidden = !!v && ici.length > 0 && !ici.includes(c); });
+        h.textContent = v && !ici.length && nomV ? texteAilleurs(L, nomV) : (h.dataset.titre || h.textContent);
+      }
     }
     const appliquer = () => {
       const r = jc.querySelector('.jc-rubriques .actif')?.dataset.rubrique || '';
@@ -1915,6 +1970,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     const cleChoisie = () => (motif?.value ? motif.selectedOptions?.[0]?.dataset.cle || 'autre' : '');
     // Motif « Corriger… » : message obligatoire, avec un exemple de ce qu'il faut écrire (panel tour 26).
     if (motif && msg) { const maj = () => { const c = cleChoisie(), p = aPreciser.includes(c); msg.required = !c || p; msg.placeholder = p && f.dataset.exemple ? f.dataset.exemple : exemple0; }; motif.addEventListener('change', maj); maj(); }
+    f.addEventListener('input', (e) => { e.target?.setCustomValidity?.(''); }); // message de champ invalide effacé dès qu'on corrige
     f.addEventListener('submit', (e) => { e.preventDefault(); f.querySelector('[data-envoi]')?.click(); });
     f.querySelectorAll('[data-envoi]').forEach((b) => b.addEventListener('click', (e) => {
       const v = (k) => (f.elements[k]?.value || '').trim();
@@ -1925,6 +1981,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
       // Panel tour 26 : le message d'erreur désigne le champ vide (jamais « Indique ton nom » quand le nom est rempli).
       const manque = champManquant({ nom: v(c1), message: v(c2), motif: cleChoisie(), aPreciser });
       if (manque) { e.preventDefault(); dire({ nom: f.dataset.manqueNom, message: f.dataset.manqueMessage, correction: f.dataset.manqueCorrection }[manque[0]] || f.dataset.manque, false); f.elements[manque[1] === 'nom' ? c1 : c2]?.focus(); return; }
+      // Contrôle terrain 09/12 (« Lien de billetterie : pas une url », « Date de la soirée : 1 janvier 2020 » acceptés : le clic sur le
+      // lien contourne la validation du navigateur) : lien invalide ou date passée refusés, avec le message du navigateur.
+      const invalide = champInvalide(f, new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()), langueCourte());
+      if (invalide) { e.preventDefault(); invalide.reportValidity?.(); invalide.focus?.(); dire(invalide.validationMessage || f.dataset.manque, false); return; }
       const texte = avantage
         ? [`Bonjour Teufy ! ${f.dataset.objet}`, '', ...[...f.querySelectorAll('label')].map((l) => { const c = l.querySelector('input, select, textarea'); return c?.value.trim() ? `${l.querySelector('span').textContent} : ${c.value.trim()}` : ''; }).filter(Boolean)].join('\n')
         : [`Bonjour Teufy ! ${objetForm(f)}`, `${v('nom')}${v('insta') ? ` (${v('insta')})` : ''}${v('ville') ? ` · ${v('ville')}` : ''}`, ...lignesExtra(f, v('motif')), '', v('message')].join('\n');
@@ -2392,7 +2452,12 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // Panel tour 23 : statut d'un lieu de l'index ce soir (horaires publiés h, saison sa, soirées so) : même calcul que les fiches.
   const instantLieux = instantParis(maintenant);
   const statutIndex = (x) => (x && (x.h || x.sa || x.so) ? statutLieu({ plages: x.h && x.h.length ? x.h : null, saison: x.sa === 1 ? true : x.sa || null, soir: (x.so || []).find((y) => y[0] === auj) || null }, instantLieux) : { cls: '' });
-  const texteStatutIndex = (pi, x, L) => { if (x?.ro) return texteReouvre(x.ro, L, T.locale); const pr = texteProchaineLieu(x, auj, L, T.locale); if (!pi.statuts?.size) return pr; const st = pi.statuts.get(x);
+  const texteStatutIndex = (pi, x, L) => { if (x?.ro) return texteReouvre(x.ro, L, T.locale); const pr = texteProchaineLieu(x, auj, L, T.locale);
+    // Contrôle terrain 09/12 (loupe « Kosma », « High Club » : type et ville seulement, sans ouvert / fermé) : recherche par nom, le
+    // statut est calculé comme sur la fiche (lieu avec horaires, saison ou soirées) ; sans aucune de ces données, rien n'est deviné.
+    if (!pi.statuts?.size) { const s0 = x && (x.h || x.sa || x.so) ? statutIndex(x) : null; if (!s0 || !s0.cls) return pr; const t0 = texteStatutLieu(s0, T, L);
+      const t1 = s0.cls === 'bientot' && s0.fin != null && s0.fin < 2880 ? `${t0} – ${heureLangue(heureFin(s0.fin), L)}` : t0; return s0.cls === 'soiree' || !pr ? t1 : `${t1} · ${pr}`; }
+    const st = pi.statuts.get(x) || (x && (x.h || x.sa || x.so) ? statutIndex(x) : null);
     if (!st || !st.cls) return [texteCouche('sansHoraire', L), pr].filter(Boolean).join(' · ');
     const t = texteStatutLieu(st, T, L); // panel tour 24 : « Ouvre ce soir à 23h – 2h » quand l'heure de fermeture est publiée
     const t2 = st.cls === 'bientot' && st.fin != null && st.fin < 2880 ? `${t} – ${heureLangue(heureFin(st.fin), L)}` : t;

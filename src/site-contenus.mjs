@@ -299,7 +299,7 @@ export const FAQ = {
       ['Le prix affiché est-il le bon ?', "C'est le prix le plus bas constaté sur la billetterie officielle, d'où le « dès … ». Les prix changent souvent (tarifs early, paliers, prix sur place) : le prix final est toujours celui de la billetterie au moment où tu paies."],
       ['C’est quoi « Comparer les prix » ?', "Quand une même soirée est vendue sur plusieurs billetteries, on affiche chacune avec son prix, la moins chère en premier. Tu choisis où acheter."],
       ['Comment marche un code promo ?', "Sur la page de la soirée : copie le code d'un geste, clique sur « Billets », puis colle-le au moment du paiement sur la billetterie. Le bloc indique qui offre le code, la remise, jusqu'à quand il est valable et ses conditions."],
-      ['C’est quoi la page Avantages ?', "Les bons plans offerts par nos partenaires aux lecteurs de Teufy : verre offert, entrée offerte, réduction, code promo… Chaque avantage indique le lieu, les conditions et la date de fin. Il suffit en général de montrer la page ou de donner le code sur place."],
+      ['C’est quoi la page Avantages ?', "Les bons plans offerts par nos partenaires aux lecteurs de Teufy : entrée offerte, réduction, code promo… (jamais d'alcool offert). Chaque avantage indique le lieu, les conditions et la date de fin. Il suffit en général de montrer la page ou de donner le code sur place."],
       ['Il y a des soirées gratuites ?', "Oui, beaucoup. Écris « gratuit » dans la recherche ou choisis le filtre « Gratuit », ou ouvre la page Soirées gratuites. Pour les petits budgets, le filtre « Moins de 10 € » est aussi là."],
     ]],
     ['Pratique', [
@@ -314,7 +314,7 @@ export const FAQ = {
     ['Organisateurs et pros', [
       ['Comment ajouter ma soirée ?', "Gratuitement : envoie l'affiche, la date et le lien de billetterie par message Instagram (@teufy_official) ou via le formulaire de la page Partenaires. On l'ajoute à l'agenda."],
       ['Quelles sont les formules pour les établissements ?', "Il existe une offre gratuite (ta soirée dans l'agenda) et des formules payantes sans engagement, présentées sur la page Partenaires : Visibilité à 20 € HT par mois, Premium à 50 € HT par mois (la plus complète : post ou reel sur le compte Teufy, stories et bilan chiffré), un post dédié à 40 € HT ou une story dédiée à 15 € HT. Le paiement se fait en ligne et ta mise en avant (badge, logo) s'active automatiquement."],
-      ['Comment proposer un avantage à vos lecteurs ?', "Avec le formulaire « Propose ton avantage » de la page Partenaires (une minute) : verre offert, entrée offerte, code promo… C'est gratuit, et ton avantage est mis en avant sur la page Avantages et dans nos stories."],
+      ['Comment proposer un avantage à vos lecteurs ?', "Avec le formulaire « Propose ton avantage » de la page Partenaires (une minute) : entrée offerte, code promo, réduction… (jamais d'alcool offert). C'est gratuit, et ton avantage est mis en avant sur la page Avantages et dans nos stories."],
       ['Comment résilier ou retrouver mes factures ?', "Depuis l'espace client accessible sur la page Partenaires (lien « Gérer mon abonnement ») : résiliation en un clic à la fin de la période en cours, carte bancaire et historique des factures."],
       ['Comment devenir ambassadeur ou BDE partenaire ?', "Tout est expliqué sur les pages Ambassadeurs et BDE · Associations, avec le formulaire pour candidater."],
       ['Comment vous contacter ?', "Par message Instagram (@teufy_official), le plus rapide, ou par e-mail à teufy.app@gmail.com."],
