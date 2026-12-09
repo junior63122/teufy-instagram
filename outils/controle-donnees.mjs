@@ -74,7 +74,11 @@ const vus = new Map();
 for (const [id, html] of parId) {
   const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)?.map((x) => { try { return JSON.parse(x.replace(/<\/?script[^>]*>/g, '')); } catch { return null; } }).flat().find((x) => x && /Event/.test(x['@type'] || ''));
   const nom = (html.match(/<h1>([^<]*)<\/h1>/) || [])[1] || id;
-  const debut = (html.match(/data-debut="([^"]+)"/) || [])[1];
+  // 09/12/2026 (contrôle qualité en échec à chaque envoi) : une page de soirée retirée ou fusionnée (redirection, « retiree »)
+  // n'a plus de fiche ; on ne lisait alors que la date d'une AUTRE carte de la page (« doublon » faux) ou rien du tout
+  // (« date de début introuvable » faux). On ne contrôle que la fiche de la page elle-même.
+  if (/http-equiv="refresh"/i.test(html) || (!/class="fiche carte-donnees"/.test(html) && /class="[^"]*page-retiree/.test(html))) continue;
+  const debut = (html.match(/class="fiche carte-donnees"[^>]*data-debut="([^"]+)"/) || [])[1];
   if (!debut) { err(`soiree/${id}/`, 'date de début introuvable'); continue; }
   const d = Date.parse(debut);
   if (d < now - 30 * 3600e3) alerte(`soiree/${id}/`, `soirée passée (${debut.slice(0, 10)}) toujours publiée`);

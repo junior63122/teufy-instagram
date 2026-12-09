@@ -1346,6 +1346,14 @@ function image(base, rel, { alt = '', sizes = '100vw', attrs = '' } = {}) {
   return `<img src="${base}${dispo.at(-1)[1]}" srcset="${dispo.map(([w, f]) => `${base}${f} ${w}w`).join(', ')}" sizes="${sizes}" alt="${esc(alt)}" ${attrs}>`;
 }
 const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw' };
+// 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage remplit le cadre
+// 4:5 de la carte (recadrage, estPaysage) ; elle y est donc agrandie de (largeur/hauteur) / 0,8. On demande au navigateur la
+// taille réellement affichée, sinon il prend la version 480 px pour un cadre de 387 x 483 px et l'image est floue.
+export const taillesCarte = (s) => {
+  if (!estPaysage(s)) return TAILLES.carte;
+  const m = Math.min(2.25, s.dims[0] / s.dims[1] / 0.8);
+  return `(min-width:980px) ${Math.round(400 * m)}px, (min-width:640px) ${Math.round(46 * m)}vw, ${Math.round(92 * m)}vw`;
+};
 
 // Fichiers calendrier (.ics) : « Ajouter au calendrier » sur chaque page de soirée.
 // « 23 h 59 » des billetteries = minuit (le site l'écrit « minuit ») : dans l'agenda du visiteur, 00:00 (contrôle terrain 23/11/2026).
@@ -1504,7 +1512,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
   const petite = s.affiche ? `${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}` : '';
   if (compacte && s.affiche && PARTAGE_ACTIF && !existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-240.webp'))) && existsSync(path.join(ROOT, s.affiche))) webp(path.join(ROOT, s.affiche), 240); // jamais pendant les tests
   const img = s.affiche
-    ? `${existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-480.webp'))) ? `<img class="fond-flou" src="${petite}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}${image(base, s.affiche, { alt: (s.programme || estProgramme(s.affiche)) ? altProgramme(s.lieu, lang) : t.affiche + s.nom, sizes: compacte ? TAILLE_COMPACTE : TAILLES.carte, attrs: `class="principale${s.dims && s.dims[0] < 560 ? ' petite' : ''}"${s.dims && s.dims[0] < 560 ? ` style="max-width:${s.dims[0]}px"` : ''} loading="lazy" decoding="async"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}` })}`
+    ? `${existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-480.webp'))) ? `<img class="fond-flou" src="${petite}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}${image(base, s.affiche, { alt: (s.programme || estProgramme(s.affiche)) ? altProgramme(s.lieu, lang) : t.affiche + s.nom, sizes: compacte ? TAILLE_COMPACTE : taillesCarte(s), attrs: `class="principale${s.dims && s.dims[0] < 560 ? ' petite' : ''}"${s.dims && s.dims[0] < 560 ? ` style="max-width:${s.dims[0]}px"` : ''} loading="lazy" decoding="async"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}` })}`
     : vignette(s, base, t, lang);
   // Première carte visible dès l'arrivée (page « Ce soir ») : images chargées tout de suite (meilleur LCP mobile).
   const imgP = prioritaire ? img.replace(/loading="lazy"/g, 'loading="eager" fetchpriority="high"') : img;
