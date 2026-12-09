@@ -375,6 +375,23 @@ async function controlerPage(p, nom, u) {
     await p.locator('.haut').click(); for (let i = 0; i < 15 && (await p.evaluate(() => scrollY)) >= 50; i++) await p.waitForTimeout(200);
     ok(await p.evaluate(() => scrollY) < 50, `${nom} : « retour en haut » ne remonte pas`); }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
+    // --- Panel tour 29 (P0 du tour 28) : sur l'accueil téléphone, la toile de neige ne fait jamais grandir l'en-tête, le titre est au
+    // premier écran, et après Entrée la réponse est à l'écran (avant : la page s'arrêtait au milieu de la toile vide, 2 000 px au-dessus).
+    if (nom === 'mobile') try {
+      await p.goto(B, { waitUntil: 'load' }); await p.waitForTimeout(5500); // fin de l'animation du décor (4,8 s)
+      const d = await p.evaluate(() => { const h = document.querySelector('main .hero'), t = document.querySelector('canvas.decor-hero'), t1 = document.querySelector('main h1')?.getBoundingClientRect();
+        return { hero: h ? Math.round(h.getBoundingClientRect().height) : 0, toile: t ? Math.round(t.getBoundingClientRect().height) : null, pos: t ? getComputedStyle(t).position : '', h1: t1 ? Math.round(t1.top + scrollY) : -1, ecran: innerHeight }; });
+      ok(d.toile === null || (d.pos === 'absolute' && Math.abs(d.toile - d.hero) <= 1), `${nom} : canvas.decor-hero dans le flux ou plus grand que l'en-tête (${JSON.stringify(d)})`);
+      ok(d.h1 >= 0 && d.h1 < d.ecran, `${nom} : titre de l'accueil hors du premier écran (${JSON.stringify(d)})`);
+      for (const q of ['monaco samedi', 'techno']) {
+        await p.goto(B, { waitUntil: 'load' }); await p.waitForTimeout(300);
+        await p.locator('#recherche-hero').fill(q); await p.locator('#recherche-hero').press('Enter'); await p.waitForTimeout(5000);
+        const v = await p.evaluate(() => { const vus = ['#reponse-res', '#autres-res.en-tete', '.compris', '#rac-res', '#aucune', '.liste'].map((x) => document.querySelector(x)).filter((e) => e && !e.hidden && e.offsetParent !== null);
+          const e = vus.sort((a, b) => (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1))[0]; if (!e) return null; const r = e.getBoundingClientRect();
+          return { id: e.id || e.className, haut: Math.round(r.top), bas: Math.round(r.bottom), ecran: innerHeight, sous: document.elementFromPoint(innerWidth / 2, Math.min(innerHeight - 5, Math.max(5, r.top + 20)))?.tagName || '' }; });
+        ok(v && v.haut < v.ecran && v.bas > 0 && v.sous !== 'CANVAS', `${nom} : réponse invisible après Entrée pour « ${q} » (${JSON.stringify(v)})`);
+      }
+    } catch (e) { echecs.push(`${nom} : contrôle « réponse après Entrée » interrompu (${e.message.split('\n')[0]})`); }
     // --- Recherche en phrase, pastilles du menu, organisateur mis en avant (11/11/2026) ---
     try {
     await p.goto(B + '?q=' + encodeURIComponent('soirée techno ce week-end à Nice'), { waitUntil: 'load' }); await p.waitForTimeout(600);
