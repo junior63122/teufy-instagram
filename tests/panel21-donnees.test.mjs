@@ -97,15 +97,19 @@ test('5. pages « sur la Côte d’Azur » : plus de bloc « Ailleurs en France 
 
 test('6. /restaurants/ et /manger-tard/ : photo validée du compte vérifié de l’adresse, jamais une autre', () => {
   // Magnolia Café : 3 photos de son compte ; cocktail et verre de vin refusés (aucun alcool mis en avant), plat de pâtes validé.
-  assert.ok(photoLieuRefusee('site/lieux/magnoliacafenice-couv.jpg'));
+  // 09/12/2026 : le robot relit les 3 dernières publications du compte, donc les noms de fichiers changent d'un jour à l'autre ;
+  // le refus et la validation suivent l'image elle-même (empreinte), jamais le nom. Aucune photo à la fois validée et refusée,
+  // la photo affichée est validée, et le cocktail relevé ce jour (couv2) est refusé.
+  const fichiers = ['', '2', '3'].map((i) => `site/lieux/magnoliacafenice-couv${i}.jpg`);
+  assert.ok(fichiers.every((f) => !(photoLieuValidee(f) && photoLieuRefusee(f))));
+  const montree = photoValideeDuCompte('magnoliacafenice');
+  assert.ok(montree && photoLieuValidee(montree) && !photoLieuRefusee(montree));
   assert.ok(photoLieuRefusee('site/lieux/magnoliacafenice-couv2.jpg'));
-  assert.ok(photoLieuValidee('site/lieux/magnoliacafenice-couv3.jpg'));
-  assert.equal(photoValideeDuCompte('magnoliacafenice'), 'site/lieux/magnoliacafenice-couv3.jpg');
   assert.equal(photoValideeDuCompte('magnoliacafenice', { verifie: () => false }), '');
   assert.equal(photoValideeDuCompte('compte-inconnu'), '');
   const b = bandeauPhotoAdresse({ nom: 'Magnolia Café', instagram: 'magnoliacafenice' }, '../');
   assert.match(b, /banniere-photo/);
-  assert.match(b, /magnoliacafenice-couv3/);
+  assert.ok(b.includes(montree.replace(/\.jpg$/, '')));
   assert.equal(bandeauPhotoAdresse({ nom: 'Kebab', instagram: '' }, '../'), '');
   // Le relevé des photos (outils/images-lieux.mjs) inclut les restaurants partenaires et les adresses de nuit au compte confirmé.
   const l = adressesAPhotographier({ partenaires: { 'ig:gioianice': { fiche: { categorie: 'restaurant', nom: 'Gioia', ville: 'Nice', instagram: 'gioianice' } }, 'ig:club': { fiche: { categorie: 'club', instagram: 'club' } } },

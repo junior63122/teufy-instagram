@@ -267,6 +267,11 @@ export function reporterTexteComplet(evs = [], ebCache = {}) {
     const t = e && !e.texte_complet && e.url ? ebCache[e.url]?.d?.texte_complet : '';
     if (t) e.texte_complet = t;
   }
+  // 09/12/2026 : une même soirée Xceed (Twiga, Nouvel An) revenait deux fois dans le relevé, dont une sans organisateur :
+  // l'organisateur donné par la billetterie sur l'une est reporté sur les autres cartes du même lien (jamais inventé).
+  const orga = new Map();
+  for (const e of evs) if (e?.url && e.organisateur && !orga.has(e.url)) orga.set(e.url, e.organisateur);
+  for (const e of evs) if (e?.url && !e.organisateur && orga.has(e.url)) e.organisateur = orga.get(e.url);
   return evs;
 }
 /** Cache des pages Eventbrite à écrire : pages lues ces 7 jours (`vus`), plus les plus anciennes dont la soirée n'est pas passée. */

@@ -48,8 +48,8 @@ test('panel4 : un texte juste reste entier (plages de jours, prix connus, prix �
 });
 
 test('panel4 P0 : High Club Nouvel An « dès 300 € » contredit par l\'organisateur (30 € sur place, 40 € fast pass) : prix non affiché, sans emoji ni « !!! »', () => {
-  const brut = JSON.parse(readFileSync(new URL('../contenus/billetteries.json', import.meta.url), 'utf8')).evenements.find((e) => e.name === 'NEW YEAR FAST PASS HIGH CLUB')
-    || { source: 'xceed', name: 'NEW YEAR FAST PASS HIGH CLUB', start: '2026-12-31T22:00:00.000Z', venue: 'High Club', city: 'Nice', price: 300, url: 'https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036',
+  // 09/12/2026 : le relevé réel de Xceed donne maintenant 40 € (plus de 300 €) : le cas contredit est gardé tel qu'il a été relevé.
+  const brut = { source: 'xceed', name: 'NEW YEAR FAST PASS HIGH CLUB', start: '2026-12-31T22:00:00.000Z', venue: 'High Club', city: 'Nice', price: 300, url: 'https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036',
       description: 'La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online' };
   const x = verifierFiche(brut);
   assert.equal(x.price, 30); // tour 5 : le 300 € contredit part, puis le prix « sur place » écrit par l'organisateur (30 €) est affiché

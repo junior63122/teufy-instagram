@@ -1358,6 +1358,11 @@ const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw'
 // 09/12/2026 (contrôle qualité du site en échec : « image floue 480px affichée à 239 % ») : une image en paysage était recadrée
 // (cover) dans le cadre 4:5 de la carte, donc agrandie. Depuis le panel tour 19, elle est montrée entière (contain) : elle fait la
 // largeur de la carte et la taille normale suffit (une taille agrandie ferait charger une image deux fois trop lourde).
+// Meta description d'une actu : chapô, sinon premier paragraphe, sinon titre (jamais vide).
+export function descriptionActu(a, tr = (x) => x) {
+  for (const x of [a?.chapo, ...(a?.paragraphes || []), a?.titre]) { const v = String(x || '').trim(); if (v) { const d = String(tr(v)).trim(); return d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, '')}…` : d; } }
+  return '';
+}
 export const taillesCarte = () => TAILLES.carte;
 
 // Fichiers calendrier (.ics) : « Ajouter au calendrier » sur chaque page de soirée.
@@ -3477,7 +3482,7 @@ function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj }) {
   <nav class="ariane"><a href="${base}${pre(lang)}">Teufy</a> › <a href="${base}${pre(lang)}actus/">${esc(t.actus)}</a> › <span>${esc(tr(a.titre))}</span></nav>
   <p class="genre">${esc(t.publie.replace('{d}', dateActu(a, t)))}${a.ville ? ` · ${esc(tr(a.ville))}` : ''}</p>
   <h1>${esc(tr(a.titre))}</h1>
-  <p class="chapo">${esc(tr(a.chapo))}</p>
+  ${(a.chapo || '').trim() ? `<p class="chapo">${esc(tr(a.chapo))}</p>` : ''}
   <p class="actu-partage">${boutonPartage(t.partager)}<span>${esc(t.partager)}</span></p>
   ${a.image_site ? `<figure class="actu-figure${a.visuel ? ' visuel' : ''}">${imageActu(a, { base, cadre: false, sizes: '(min-width:760px) 680px, 92vw', attrs: 'decoding="async"' })}${a.illustration ? `<figcaption>${esc(tr("Photo d'illustration"))}</figcaption>` : ''}</figure>` : ''}
   ${a.paragraphes.map((p) => `<p>${esc(tr(p))}</p>`).join('\n  ')}
@@ -3486,8 +3491,9 @@ function pageActu({ lang, t, tr, base, compte, chemin, a, actus, maj }) {
   <p class="source">${esc(t.source)} : ${(() => { const dom = (() => { try { return new URL(a.source).hostname.replace(/^www\./, ''); } catch { return a.source; } })(); /* 28/11/2026 : un lien vers une image ou la page d'accueil d'un site n'est pas une source : nom du site sans lien */ const vrai = /^https?:\/\//.test(a.source || '') && !/\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(a.source) && !/^https?:\/\/[^/]+\/?(\?.*)?$/.test(a.source); return vrai ? `<a href="${esc(a.source)}" target="_blank" rel="noopener nofollow">${esc(dom)}</a>` : esc(dom); })()}</p>
 </article>
 ${autres.length ? `<section class="bloc-large reveal"><h2>${esc(t.autresActus)}</h2><div class="actus">${autres.map((x) => `<a class="actu" href="${base}${pre(lang)}actus/${x.id}/"><span class="actu-img${x.visuel ? ' visuel' : ''}"${ratioActu(x)}>${imageActu(x, { base })}</span><p class="genre">${esc(dateActu(x, t))}</p><h3>${esc(tr(x.titre))}</h3><b>${esc(t.lire)} →</b></a>`).join('')}</div></section>` : ''}`;
-  return gabarit({ lang, t, titre: `${tr(a.titre)} · Teufy`, description: tr(a.chapo), chemin, base, corps, compte, maj, image: a.image_site ? `${URL_SITE}${a.image_site}` : undefined,
-    ld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: tr(a.titre).slice(0, 110), datePublished: a.date, dateModified: a.ajout || a.date, inLanguage: lang, description: tr(a.chapo), isBasedOn: a.source, ...(a.image_site ? { image: [`${URL_SITE}${a.image_site}`] } : {}), publisher: { '@type': 'Organization', name: 'Teufy', logo: { '@type': 'ImageObject', url: `${URL_SITE}site/img/logo.png` } }, author: { '@type': 'Organization', name: 'Teufy', url: URL_SITE } }, fil(lang, [['Teufy', ''], [t.actus, 'actus/'], [tr(a.titre), chemin]])] });
+  /* 09/12/2026 : une actu sans chapô (Mimosa de Mandelieu) avait une meta description vide (contrôle qualité en échec) */
+  return gabarit({ lang, t, titre: `${tr(a.titre)} · Teufy`, description: descriptionActu(a, tr), chemin, base, corps, compte, maj, image: a.image_site ? `${URL_SITE}${a.image_site}` : undefined,
+    ld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: tr(a.titre).slice(0, 110), datePublished: a.date, dateModified: a.ajout || a.date, inLanguage: lang, description: descriptionActu(a, tr), isBasedOn: a.source, ...(a.image_site ? { image: [`${URL_SITE}${a.image_site}`] } : {}), publisher: { '@type': 'Organization', name: 'Teufy', logo: { '@type': 'ImageObject', url: `${URL_SITE}site/img/logo.png` } }, author: { '@type': 'Organization', name: 'Teufy', url: URL_SITE } }, fil(lang, [['Teufy', ''], [t.actus, 'actus/'], [tr(a.titre), chemin]])] });
 }
 
 // Vitrine : les partenaires déjà identifiés (photo, nom, type, ville), triés pour montrer d'abord les lieux.

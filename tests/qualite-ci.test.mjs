@@ -44,3 +44,10 @@ test('loupe de l\'en-tête : mène toujours à un champ de recherche', () => {
   assert.match(f, /feuille\?\.querySelector\('input\[type="search"\]'\)/);
   assert.match(f, /champ\.focus\(/, 'sans champ dans la feuille, la loupe doit donner le focus au champ de la page');
 });
+
+test('une actu sans chapô a quand même une meta description (contrôle qualité du 09/12)', async () => {
+  const { descriptionActu } = await import('../src/site.mjs');
+  assert.equal(descriptionActu({ chapo: '', paragraphes: ['Les chars fleuris défilent à Mandelieu.'], titre: 'Mimosa' }), 'Les chars fleuris défilent à Mandelieu.');
+  assert.equal(descriptionActu({ chapo: '  ', paragraphes: [], titre: 'Mimosa 2027' }), 'Mimosa 2027');
+  assert.ok(descriptionActu({ chapo: 'x'.repeat(300) }).length <= 160);
+});
