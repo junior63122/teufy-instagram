@@ -2448,6 +2448,9 @@ html[data-saison=nouvel-an] .hero h1 em{animation-iteration-count:2}
 /* Panel tour 11 : fil d'Ariane toujours sur une ligne (le nom long finit par « … ») : il ne passe plus de 2 lignes à 1 quand la
    police arrive. */
 .ariane{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;min-width:0}
+/* 09/12/2026 (tester-robustesse : « texte rogné par son cadre (a. « Teufy ») ») : la marge négative de la zone tactile des liens
+   (-4 px) sortait du cadre rogné ; le fil garde 4 px de marge intérieure, compensés, le texte ne bouge pas. */
+.ariane{padding-inline:4px;margin-inline:-4px}
 .ariane>a{flex:none}
 .ariane>span{flex:1 1 auto;min-width:0;max-width:none}
 /* Panel tour 11 : la marge du bandeau « Cette page existe en… » sortait de sa place réservée (8 px de saut) : flow-root. */
