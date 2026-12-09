@@ -257,6 +257,9 @@ function pageDecor(doc) {
 // Panel tour 13 (curieux, page « Manger tard » : « Open now · until 7 pm » sur Multari à 15 h) : sur une adresse de nuit,
 // la pastille « Ouvert » ne s'affiche qu'entre 22 h et 6 h (min = minutes depuis minuit, 1440 et plus entre minuit et 6 h).
 function pastilleNuit(estTard, cls, min) { return !estTard || cls !== 'ouvert' || min >= 1320; }
+// Panel tour 22 (curieux, 9 h 26 : « Opens tonight at 11 am », « Ouvre ce soir à 11h ») : une ouverture avant 17 h n'est pas
+// « ce soir » : « Ouvre à 11h » (clé ouvreAJour) ; « ce soir » seulement à partir de 17 h (de = minutes depuis minuit).
+function cleOuverture(de) { return de < 17 * 60 ? 'ouvreAJour' : 'ouvreA'; }
 // Adresses de nuit triées : celles qui ferment à 2 h ou plus tard d'abord (data-ferme : minutes après minuit par jour).
 function fermeTard(el) { try { return Math.max(0, ...Object.values(JSON.parse(el.dataset.ferme || '{}')).map(Number)) >= 120; } catch { return false; } }
 // Proposition de langue : navigateur en en/it/es/zh/ar (et pas en français) sur une page française qui existe dans cette langue.
@@ -717,7 +720,7 @@ function cibleAppui(cible) {
       else if (pl) {
         const de = enMin(pl.de); let a = enMin(pl.a); if (a <= de) a += 1440;
         if (pl.de === '00:00' && pl.a === '24:00') { txt = ({ fr: 'Ouvert 24 h/24', en: 'Open 24/7', it: 'Aperto 24 ore su 24', es: 'Abierto 24 horas', zh: '24小时营业', ar: 'مفتوح 24 ساعة' })[(document.documentElement.lang || 'fr').slice(0, 2)] || 'Ouvert 24 h/24'; cls = 'ouvert'; }
-        else if (min < de) { txt = (T.ouvreA || '{h}').replace('{h}', fmt(pl.de)); cls = 'bientot'; }
+        else if (min < de) { txt = (T[cleOuverture(de)] || T.ouvreA || '{h}').replace('{h}', fmt(pl.de)); cls = 'bientot'; }
         else if (min < a) { txt = (T.ouvertJusqua || '{h}').replace('{h}', fmt(pl.a)); cls = 'ouvert'; }
         else { txt = T.fermeMaint; cls = 'ferme'; }
       } else if (plages && dansSaison !== false) { txt = T.fermeCeSoir; cls = 'ferme'; }
@@ -796,6 +799,15 @@ function cibleAppui(cible) {
     boutonAutres(g, vis.length - max);
   };
   document.querySelectorAll('.fiches[data-max]').forEach(replier);
+  // Panel tour 22 : /clubs-bars/ replie les villes au-delà des 24 premiers lieux dans <details class="villes-suite"> (contenu gardé
+  // dans le HTML). Un lien vers une ville repliée (#v-ville : puces, liens d'autres pages) ou un filtre de type ouvre le bloc sur place.
+  const ouvrirVille = (id) => { const el = id && document.getElementById(id), d = el?.closest('details.villes-suite'); if (d && !d.open) { d.open = true; el.scrollIntoView(); } };
+  if (document.querySelector('details.villes-suite')) {
+    ouvrirVille(decodeURIComponent(location.hash.slice(1)));
+    addEventListener('hashchange', () => ouvrirVille(decodeURIComponent(location.hash.slice(1))));
+    document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#v-"]'); if (a) ouvrirVille(decodeURIComponent(a.getAttribute('href').slice(1))); });
+    document.querySelectorAll('.filtre-types').forEach((f) => f.addEventListener('click', (e) => { if (e.target.closest('[data-type-lieu]')?.dataset.typeLieu) document.querySelectorAll('details.villes-suite').forEach((d) => { d.open = true; }); }));
+  }
 
   // Pages des lieux et suggestions : une soirée déjà passée disparaît (la page n'est régénérée qu'une fois par jour).
   document.querySelectorAll('.lieu-bloc .carte, .similaires .carte').forEach((c) => { if (c.dataset.jour && (c.dataset.jour < auj || maintenant > debut(c) + DUREE)) c.hidden = true; });
