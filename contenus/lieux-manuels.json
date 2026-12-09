@@ -1578,7 +1578,13 @@
    "nom": "Plage de Rock",
    "ville": "Saint-Tropez",
    "nouvelle_ville": "Grimaud",
-   "_verifie": "2026-11-23"
+   "_verifie": "2026-11-23",
+   "saison": {
+    "de": "03-28",
+    "a": "10-11"
+   },
+   "_saison_preuve": "Bar de plage du camping Les Prairies de la Mer (« Plage de Rocks »), complexe ouvert du 28 mars au 11 octobre 2026 (audits/verif-lieux/2026-11-23.json, contrôle terrain du 09/12/2026).",
+   "_saison_source": "https://evendo.com/locations/france/french-riviera/bar/plage-de-rocks https://www.golfe-saint-tropez-information.com/fr/hebergement/camping/grimaud/les-prairies-de-la-mer-826846"
   },
   {
    "nom": "Bar Cercle du Littoral",
@@ -1649,6 +1655,16 @@
    "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
    "_verifie": "2026-12-09",
    "_site_note": "Panel tour 20 : correction du lieu relevé automatiquement « Jimmy’z » (site jimmyz.com = domaine parqué, redirection « /lander ») : page officielle du club chez la SBM, son exploitant."
+  },
+  {
+   "nom": "La Môme Monte‑Carlo",
+   "ville": "Monaco",
+   "_verifie": "2026-12-09",
+   "_fiabilite": "moyenne",
+   "_source": "https://www.visitmonaco.com/en/enjoy/restaurants/restaurants/la-mome-monte-carlo",
+   "adresse": "Toit de l'hôtel Port Palace, face au Port Hercule",
+   "description": "Restaurant festif sur le toit de l'hôtel Port Palace, avec vue sur le Port Hercule et le Palais princier.",
+   "_note": "Contrôle terrain du 09/12/2026 : l'adresse « 3 rue du Port » et le site lamomme.com (domaine inexistant) venaient de la recherche web ; seul ce que dit Visit Monaco est gardé."
   }
  ]
 }

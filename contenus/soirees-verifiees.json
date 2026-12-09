@@ -1,0 +1,21 @@
+{
+  "_note": "Champs d'une soirée relus à la main sur sa source officielle (billetterie, office de tourisme, agenda de la salle) : ils remplacent ce que la recherche web a écrit (src/filtre-agenda.mjs champsVerifies), à chaque construction, même si le robot réécrit la donnée. Une ligne par soirée : url (ou nom + date AAAA-MM-JJ), champs (start en UTC, price = prix le plus bas), source, le. Jamais un champ sans source.",
+  "soirees": [
+    {
+      "url": "https://shotgun.live/events/dakeez-rennes",
+      "nom": "Dakeez - Première Tournée Solo",
+      "date": "2026-12-12",
+      "champs": { "start": "2026-12-12T19:30:00.000Z", "price": 26.9 },
+      "source": "https://www.jds.fr/rennes/concerts/reggae/dakeez-1502846_A : « Samedi 12 Décembre 2026 à 20h30 », « A partir de 26,90 € »",
+      "le": "2026-12-09"
+    },
+    {
+      "url": "https://www.seetickets.com/fr/d/event/piche/el-mediator/10786524",
+      "nom": "Piche",
+      "date": "2026-12-12",
+      "champs": { "price": 24.3 },
+      "source": "https://www.tourisme-pyreneesorientales.com/agenda/piche-perpignan-fr-6681300/ : « Plein tarif 27,00 € Tarif réduit 24,30 € », samedi 12 décembre à 20:30",
+      "le": "2026-12-09"
+    }
+  ]
+}

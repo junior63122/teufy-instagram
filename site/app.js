@@ -391,7 +391,9 @@ function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, 
   const pl = dansSaison !== false && plages && (() => { const l = plages.filter((x) => x.j.includes(jour)); if (l.length < 2) return l[0];
     return l.find((x) => { const [d, f] = bornes(x); return min >= d && min < f; }) || l.filter((x) => min < bornes(x)[0]).sort((x, y) => bornes(x)[0] - bornes(y)[0])[0] || l[l.length - 1]; })();
   if (dansSaison === false && saison !== true) r = { cls: 'ferme', cle: 'horsSaison', h: '', fin: null };
-  else if (dansSaison === false) { /* saisonnier sans dates, hors été : statut inconnu */ }
+  // Lot vérité (09/12/2026, Amazónico Monte-Carlo fermé pour l'hiver sans rien l'indiquer) : saisonnier sans dates publiées, hors
+  // été : on ne dit ni ouvert ni fermé, on prévient que l'ouverture n'est pas garantie (aucune date inventée).
+  else if (dansSaison === false) r = { cls: 'ferme', cle: 'horsSaisonFlou', h: '', fin: null };
   else if (pl) {
     const [de, a] = bornes(pl);
     if (pl.de === '00:00' && pl.a === '24:00') r = { cls: 'ouvert', cle: 'h24', h: '', fin: 2880 };

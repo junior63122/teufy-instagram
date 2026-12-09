@@ -134,6 +134,22 @@ await essai('images', async () => {
   if (pseudos.length) alerte('Lieux', `${pseudos.length} soirée(s) avec un pseudo Instagram comme lieu : ${pseudos.slice(0, 8).map((e) => e.venue).join(', ')}`);
 });
 
+// 8. Sites des lieux (lot vérité, 09/12/2026) : domaine inexistant ou page 404/410 → contenus/liens-morts.json (le site n'affiche
+//    plus jamais ce lien ; un lieu de la recherche web qui ne tenait qu'à ce site n'est plus publié).
+await essai('sites_lieux', async () => {
+  const { constatSite, ajouterLiensMorts } = await import('../src/lieux-verite.mjs');
+  const { lookup } = await import('node:dns/promises');
+  const lireJ = (f) => { try { return JSON.parse(readFileSync(path.join(ROOT, f), 'utf8')); } catch { return {}; } };
+  const sites = [...new Set(['contenus/lieux-nuit.json', 'contenus/lieux-manuels.json', 'contenus/lieux-osm.json'].flatMap((f) => (lireJ(f).lieux || []).map((l) => String(l?.site || '').trim())).filter((u) => /^https?:\/\//.test(u)))];
+  const constats = [];
+  for (const url of sites) { const c = await constatSite(url, { resoudre: (h) => lookup(h), ouvrir: (u) => get(u, { redirect: 'follow' }) }); if (c) constats.push({ url, constat: c }); }
+  const F = path.join(ROOT, 'contenus', 'liens-morts.json'), d = lireJ('contenus/liens-morts.json');
+  const n = ajouterLiensMorts(d, constats);
+  if (n) writeFileSync(F, `${JSON.stringify(d, null, 2)}\n`);
+  R.sites_lieux = { verifies: sites.length, morts: constats.length, ajoutes: n };
+  if (n) alerte('Lieux', `${n} site(s) de lieu mort(s) ajouté(s) à liens-morts.json : ${constats.map((c) => c.url).join(', ').slice(0, 600)}`);
+});
+
 R.alertes = alertes;
 writeFileSync(path.join(ROOT, 'contenus', 'veille-technique.json'), `${JSON.stringify(R, null, 1)}\n`);
 console.log(`Veille technique : ${alertes.length} alerte(s).`);

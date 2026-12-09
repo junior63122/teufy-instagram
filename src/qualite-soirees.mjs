@@ -11,6 +11,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { filtrerAgenda, horsSoiree, prixConnus, champSansSource } from './filtre-agenda.mjs';
 import { organisateurPublic } from './organisateur-texte.mjs';
+import { communeDeLAdresse, communeDuQuartier } from './lieux-verite.mjs';
 // Soirées signalées par le contrôle des données du site après une construction (outils/controle-donnees.mjs →
 // contenus/corrections-auto.json) : écartées à la construction suivante (24/11/2026, directeur : « le contrôle doit contrôler et corriger »).
 const FICHIER_CORRECTIONS = fileURLToPath(new URL('../contenus/corrections-auto.json', import.meta.url));
@@ -136,6 +137,15 @@ export function corrigerVilles(events) {
     if (autres.some((x) => v(x) === v(e))) return e;
     const villes = [...new Set(autres.map(v))];
     return villes.length === 1 && autres.length >= 2 ? { ...e, city: autres[0].city, _ville_corrigee: e.city } : e;
+  }).map((e, _, tous) => {
+    // Lot vérité (09/12/2026) : la ville vient du code postal de l'adresse quand il n'en désigne qu'une (src/lieux-verite.mjs) ;
+    // un quartier (« Juan-les-Pins ») prend le nom de sa commune quand une autre annonce du même lieu l'écrit ainsi (Honey Club :
+    // « Juan-les-Pins » sur une fiche, « Antibes » sur l'autre).
+    const cp = communeDeLAdresse(e.address);
+    if (cp && sansAccent(cp) !== v(e)) return { ...e, city: cp, _ville_corrigee: e.city };
+    const c = communeDuQuartier(e.city);
+    if (c && lieuCle(e) && tous.some((x) => x !== e && memeLieu(x, e) && sansAccent(x.city || '').trim() === sansAccent(c))) return { ...e, city: c, _ville_corrigee: e.city };
+    return e;
   });
 }
 
@@ -690,4 +700,23 @@ export function estAfterSoiree(nom, debut) {
   const n = String(nom || '');
   if (/after\s*-?\s*works?\b/i.test(n) || /(?:\+|&|\bet\b|\bavec\b|\band\b|\bpuis\b)\s*(?:l['’]\s*|un\s+|the\s+)?after\b/i.test(n)) return false;
   return /\bafter\b|afterparty|after-party/i.test(n);
+}
+
+// Lot vérité (contrôle terrain du 09/12/2026 : « Ben Carter » au Dix-Huit le 12 et, recopié par la recherche web, le 17) : même tête
+// d'affiche, même lieu, deux nuits à moins de 7 jours d'écart, sans série déclarée (« autres dates ») : une des deux dates est
+// probablement fausse. Relevé par outils/controle-donnees.mjs ; la date démentie va dans contenus/soirees-retirees.json.
+const teteAffiche = (s) => sansAccent(String((s.artistes || [])[0] || s.nom || s.name || '').split(/\s+(?:@|\||[-–—]|x|feat\.?|ft\.?)\s+|\s*\(/i)[0]).replace(/\b(?:live|dj|set|concert|en|showcase)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+const lieuDe = (s) => sansAccent(s.lieu || s.venue || '').replace(/\b(?:le|la|les|l|club|bar)\b/g, ' ').replace(/[^a-z0-9]+/g, '').slice(0, 12);
+export function memeAffichePresDeDates(soirees = []) {
+  const out = [];
+  for (let i = 0; i < soirees.length; i++) for (let j = i + 1; j < soirees.length; j++) {
+    const a = soirees[i], b = soirees[j], ta = teteAffiche(a), tb = teteAffiche(b);
+    if (!ta || ta.length < 4 || ta !== tb || !lieuDe(a) || lieuDe(a) !== lieuDe(b)) continue;
+    const ja = String(a.jour || a.debut || a.start || '').slice(0, 10), jb = String(b.jour || b.debut || b.start || '').slice(0, 10);
+    const ecart = Math.abs(Date.parse(ja) - Date.parse(jb)) / 864e5;
+    if (!(ecart >= 1 && ecart < 7)) continue;
+    const serie = [...(a.autres_dates || a.autresDates || []), ...(b.autres_dates || b.autresDates || [])].some((d) => [ja, jb].includes(String(d).slice(0, 10)));
+    if (!serie) out.push([a, b]);
+  }
+  return out;
 }

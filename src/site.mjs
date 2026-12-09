@@ -25,6 +25,7 @@ import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgr
 import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { fusionnerLieux, motsDuLieu } from './lieux-doublons.mjs';
+import { lieuxSources, communeDeLAdresse, communeDuPoint } from './lieux-verite.mjs';
 import { photoLieuRefusee, photoLieuValidee, photoLieuPourSoiree, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
@@ -527,6 +528,9 @@ export async function geocoder(soirees, log) {
       if ((centre && km > 40) || (!centre && s.zone && s.zone !== 'cote' && dansCote)) g = null;
     }
     if (g && !g.introuvable) Object.assign(s, { lat: g.lat, lng: g.lng, approx: false });
+    // Lot vérité (09/12/2026, « La Séguinière, Valbonne » placée à La Gaude, à 15 km) : une position de la carte qui contredit la ville
+    // annoncée (à plus de 8 km) et tombe dans une autre commune (à moins de 3 km de son centre) donne la ville du lieu.
+    if (g && !g.introuvable && !g.ia) { const c = communeDuPoint(g.lat, g.lng, s.ville); if (c) Object.assign(s, { ville: c, _ville_annoncee: s.ville }); }
     else {
       const [, lat, lng] = CENTRES.find(([re]) => re.test(`${s.ville} ${s.lieu}`)) || [null, null, null];
       // Ville inconnue : aucune position (jamais Nice par défaut : « près de moi » la mettait à quelques mètres).
@@ -824,6 +828,11 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   // non confirmé est gardé à part (instagram_non_verifie) pour la vérification de nuit (outils/verifier-comptes.mjs).
   { const { compteLieuConfirme } = await import('./comptes.mjs');
     for (const l of tous) { const h = compteLieuConfirme(l); if (h !== (l.instagram || '')) { if (l.instagram && !h) l.instagram_non_verifie = l.instagram; l.instagram = h; } } }
+  // Contrôle terrain du 09/12/2026 (lot vérité : « Nikki Beach Menton », « Le Club 55 » à Menton, « Le Sunset » à Beausoleil… inventés
+  // par la recherche web, avec un faux site) : aucun site mort connu, quelle que soit la source ; un lieu sans aucune preuve (carte,
+  // équipe, partenaire, soirée, compte confirmé, vérification, site qui porte son nom) n'est pas publié (src/lieux-verite.mjs).
+  for (const l of tous) if (lienMortConnu(l.site)) l.site = '';
+  { const { lieux: prouves, ecartes } = lieuxSources(tous); if (ecartes.length) log(`Site : ${ecartes.length} lieu(x) sans source vérifiée écarté(s) : ${ecartes.map((l) => `${l.nom} (${l.ville})`).join(', ').slice(0, 600)}`); tous.length = 0; tous.push(...prouves); }
   // 3. Engagement Instagram récent (40 comptes par passage, gardé 3 jours).
   if (ig && api.businessDiscovery) {
     // D'abord les lieux encore sans logo (jamais mesurés depuis l'ajout des logos), puis les mesures les plus anciennes.
@@ -907,6 +916,7 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
     l.insta = !i.absent && i.le ? { abonnes: i.abonnes, likes: i.likes, commentaires: i.commentaires, posts21: i.posts21 } : null;
     l.slug = slug(`${l.nom}-${l.ville}`);
     l.ville = villeLieu(l.ville); // après l'adresse de la page (slug) : les liens existants ne changent pas
+    { const c = communeDeLAdresse(l.adresse); if (c) l.ville = c; } // lot vérité : la ville est celle du code postal (« 83350 » : Ramatuelle)
     l.score = 0;
   }
   // Panel tour 26 : une seule fiche par lieu (Jimmy’z x2, Boka Club x3, Poupoune x2, No Stress / No Stresss) : la plus complète est
@@ -1085,10 +1095,14 @@ const nomPlateforme = (u) => { try { const d = new URL(u).hostname.replace(/^www
 // sinon, pour le 31/12, la page Nouvel an ; sinon l'agenda. Ville inconnue : seulement une fiche de la même nuit qui partage
 // au moins deux mots distinctifs du nom (jamais « nouvel », « an », « party »…).
 const MOTS_GENERIQUES = new Set(['nouvel', 'reveillon', 'saint', 'sylvestre', 'year', 'years', 'party', 'soiree', 'night', 'celebration', 'edition', 'special', 'speciale', 'club', 'live', 'with', 'avec']);
-export function cibleRedirection(x, { faites = [], villeDe = new Map(), ville = '' } = {}) {
+export function cibleRedirection(x, { faites = [], villeDe = new Map(), ville = '', series = new Map() } = {}) {
   const jour = x.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] || '';
   const motsDe = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter((m) => m.length >= 4 && !MOTS_GENERIQUES.has(m) && !/^20\d\d$/.test(m)); // panel tour 17 : une année (« 2027 ») n'est pas un mot du nom
   const mots = new Set(motsDe(x)), v = sansAccent(ville).trim();
+  // Lot vérité (09/12/2026 : Bandol du 19/12 « n'est plus au programme · elle a pu être annulée » alors que la fiche du 12/12 la liste
+  // dans ses « autres dates ») : une date regroupée dans la fiche d'une série (même nom, même ville) renvoie vers cette fiche.
+  const serie = [...series].find(([y, jours]) => y !== x && jours.includes(jour) && motsDe(y).join('-') === motsDe(x).join('-') && motsDe(x).length && (!v || sansAccent(villeDe.get(y) || '').trim() === v));
+  if (serie) return `soiree/${serie[0]}/`;
   const memeNuit = faites.filter((y) => jour && (y.endsWith(jour) || new RegExp(`-${jour}-\\d+$`).test(y)) && y !== x).map((y) => [y, motsDe(y).filter((m) => mots.has(m)).length]);
   // 08/12/2026 (panel tour 4 : « Dolce Farniente » renvoyait vers « DJ K-Net after », sans rapport) : même nuit ET même ville
   // ET au moins un mot distinctif du nom en commun ; sinon l'agenda (ou la page du Nouvel An), jamais une autre soirée.
@@ -1378,7 +1392,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const jour = x.match(/-(\d{4}-\d{2}-\d{2})$/)?.[1];
       if (!jour || jour < new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now)) continue;
       const rel = pre(l) ? '../../../' : '../../';
-      const c0 = cibleRedirection(x, { faites: [...faites], villeDe, ville: ancienne });
+      const c0 = cibleRedirection(x, { faites: [...faites], villeDe, ville: ancienne, series: new Map(soirees.filter((y) => y.autres_dates?.length).map((y) => [y.id, y.autres_dates.map((d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(d) - 5 * 3600e3)))])) });
       mkdirSync(path.join(d, x), { recursive: true });
       const slL = (slParLangue[l] ||= soirees.map((y) => ({ ...y, accroche: trad(l, y.accroche) })));
       const html = pageAncienneFiche({ lang: l, rel, cible: c0, nom: info.nom, ville: ancienne, lieu: info.lieu, styles: info.styles, id: x, compte, soirees: slL, now, maj: majTexte(TXT[l]) });

@@ -15,6 +15,31 @@
       "url": "https://hermitagehotel.com/gustave",
       "le": "2026-12-08",
       "source": "panel concurrents, tour 1"
+    },
+    {
+      "url": "https://buddhabar.com/monaco",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
+    },
+    {
+      "url": "https://nikkibeach.com/sttropez/",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
+    },
+    {
+      "url": "https://www.nikkibeach.com/menton",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
+    },
+    {
+      "url": "https://linktr.ee/equivoque_mc",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
+    },
+    {
+      "url": "https://lomegaclub.business.site/",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : HTTP 404, site d'un lieu"
     }
   ],
   "domaines": [
@@ -32,6 +57,51 @@
       "domaine": "lantre.com",
       "le": "2026-12-09",
       "source": "panel tour 9 (lot données) ; vérifié : redirige vers lantre.pl, revendeur Apple en Pologne, sans rapport avec L'Antre de Nice (qui n'a pas de site, seulement Instagram et Shotgun)"
+    },
+    {
+      "domaine": "le109nice.fr",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "bluegin.mc",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "lepetitchicagotoulon.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "monaco.trinitybar.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "lamomme.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "barle8.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "club55-menton.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "sunset-beausoleil.com",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
+    },
+    {
+      "domaine": "bar-des-amis.fr",
+      "le": "2026-12-09",
+      "source": "contrôle terrain du 09/12/2026 (lot vérité) ; revérifié : réponse DNS NXDOMAIN (dns.google), site d'un lieu"
     }
   ]
 }

@@ -33,6 +33,22 @@
       "raison": "Aucune source vérifiable (ni page du lieu, ni billetterie, ni organisateur) après recherche le 09/12/2026 : règle « soirée sans source vivante = retirée ». À remettre si l'AREV ou le Zelli's publie la soirée.",
       "signale_par": "panel tour 14 (lot données)",
       "le": "2026-12-09"
+    },
+    {
+      "nom": "Ben Carter @ Le Dix-Huit (Neon Experience)",
+      "date": "2026-12-17",
+      "lieu": "Le Dix-Huit",
+      "raison": "Date fausse : Ben Carter joue au Dix-Huit le samedi 12 décembre 2026 à 20 h 30 (18 €), seule date de l'office de tourisme Côte d'Azur France (offre 6884443) ; rien au Dix-Huit le 17. La recherche web a recopié la soirée au 17 (page Shotgun ben-carter-nice).",
+      "signale_par": "contrôle terrain (lot vérité), source relue le 09/12/2026 : https://cotedazurfrance.fr/offres/ben-carter-nice-fr-6884443/",
+      "le": "2026-12-09"
+    },
+    {
+      "nom": "Ben Carter Live",
+      "date": "2026-12-17",
+      "lieu": "Le Dix-Huit",
+      "raison": "Date fausse : Ben Carter joue au Dix-Huit le samedi 12 décembre 2026 à 20 h 30 (18 €), seule date de l'office de tourisme Côte d'Azur France (offre 6884443) ; rien au Dix-Huit le 17. La recherche web a recopié la soirée au 17 (page Shotgun ben-carter-nice).",
+      "signale_par": "contrôle terrain (lot vérité), source relue le 09/12/2026 : https://cotedazurfrance.fr/offres/ben-carter-nice-fr-6884443/",
+      "le": "2026-12-09"
     }
   ]
 }

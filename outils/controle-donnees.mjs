@@ -156,6 +156,31 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
   if (avenir >= 5 && existsSync(path.join(ROOT, rub)) && !readdirSync(path.join(ROOT, rub), { withFileTypes: true }).some((x) => x.isDirectory())) err(`${rub}/`, `aucune page de ville dans ${rub}/`);
 }
 
+// Lot vérité (contrôle terrain du 09/12/2026) ---------------------------------------------------------------------------------
+// a) Lieux inventés publiés (« Nikki Beach Menton », « Le Club 55 » à Menton…) : une fiche de lieu de la liste de la recherche web
+//    sans aucune preuve (src/lieux-verite.mjs preuveLieu) ; b) lien « Site » d'un lieu connu mort (domaine inexistant, 404) ;
+// c) ville du lieu qui contredit le code postal de son adresse (« 83350 » affiché à Saint-Tropez) ;
+// d) même tête d'affiche au même lieu à deux dates proches sans série (Ben Carter le 12 et le 17 au Dix-Huit) : à vérifier.
+{ const { preuveLieu, sourcesLieux, communeDeLAdresse, memeCommune } = await import('../src/lieux-verite.mjs');
+  const { lienMortConnu } = await import('../src/filtre-agenda.mjs');
+  const { memeAffichePresDeDates } = await import('../src/qualite-soirees.mjs');
+  const src = sourcesLieux(), parSlug = new Map((lire('contenus/lieux-nuit.json', {}).lieux || []).filter((l) => l?.slug).map((l) => [l.slug, l]));
+  const dl = path.join(ROOT, 'clubs-bars');
+  for (const x of existsSync(dl) ? readdirSync(dl) : []) {
+    const f = path.join(dl, x, 'index.html'); if (!existsSync(f)) continue;
+    const html = readFileSync(f, 'utf8'); if (/http-equiv="refresh"/i.test(html)) continue;
+    const l = parSlug.get(x);
+    if (l && !preuveLieu(l, src)) err(`clubs-bars/${x}/`, `lieu sans source vérifiée publié (« ${l.nom} », ${l.ville} : ni carte, ni équipe, ni soirée, ni compte confirmé, ni site qui le nomme)`);
+    for (const m of (html.match(/<p class="lieu-actions">[\s\S]*?<\/p>/) || [''])[0].matchAll(/href="(https?:\/\/[^"]+)"/g)) if (lienMortConnu(m[1].replace(/&amp;/g, '&'))) err(`clubs-bars/${x}/`, `lien « Site » mort connu (${m[1]})`);
+    const ld = (html.match(/"@type":"(?:NightClub|BarOrPub)"[\s\S]*?"address":(\{[^}]*\})/) || [])[1];
+    if (ld) { try { const a = JSON.parse(ld), c = communeDeLAdresse(a.streetAddress); if (c && a.addressLocality && !memeCommune(c, a.addressLocality)) err(`clubs-bars/${x}/`, `ville « ${a.addressLocality} » contredite par le code postal de l'adresse (${c})`); } catch {} }
+  }
+  const fiches = [...parId].filter(([, h]) => /class="fiche carte-donnees"/.test(h)).map(([id, h]) => ({ id, nom: (h.match(/<h1>([^<]*)<\/h1>/) || [])[1] || '', debut: (h.match(/class="fiche carte-donnees"[^>]*data-debut="([^"]+)"/) || [])[1] || '',
+    lieu: (h.match(/"location":\{"@type":"Place","name":"([^"]+)"/) || [])[1] || '', autresDates: [...(h.match(/class="autres-dates"[\s\S]*?<\/p>/) || [''])[0].matchAll(/data-jour="(\d{4}-\d{2}-\d{2})"/g)].map((m) => m[1]) }));
+  for (const [a, b] of memeAffichePresDeDates(fiches.map((x) => ({ ...x, jour: x.debut ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(x.debut) - 5 * 3600e3)) : '' }))))
+    alerte(`soiree/${b.id}/`, `même tête d'affiche au même lieu que soiree/${a.id}/ à quelques jours d'écart, sans série : une des deux dates est peut-être fausse (vérifier la source officielle, démentir dans contenus/soirees-retirees.json)`);
+}
+
 // --- 3. Corriger (24/11/2026, directeur : « le contrôle doit contrôler et corriger, c'est logique ») ----------------------
 // Chaque erreur qui touche une fiche soirée (titre et date qui ne collent pas, texte abîmé, doublon, lien de recherche, compte
 // non vérifié…) inscrit la soirée dans contenus/corrections-auto.json : la construction suivante du site (dans l'heure) et les

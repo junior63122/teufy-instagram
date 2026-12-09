@@ -274,6 +274,26 @@ export function sansFinCoupee(s) {
   return t.length >= 590 || PETIT_MOT_FINAL.test(der) ? ps.slice(0, -1).join(' ') : t;
 }
 
+// --- Lot vérité (contrôle terrain du 09/12/2026) ---------------------------------------------------------------------------
+// « Disiz en grand format au Zénith de Lille pour clore sa tournée des Zéniths » : la tournée continuait jusqu'au 7 janvier. Une
+// accroche écrite par la recherche ne peut pas affirmer la place d'une date dans une tournée (dernière, première, seule, clôture,
+// adieux…) si le texte de la source ne le dit pas : la phrase est retirée (jamais réécrite).
+export const AFFIRMATION_TOURNEE = /\b(?:clore|cl[oô]tur\w*|conclu\w*|termin\w*|achev\w*|boucl\w*|lanc\w*|ouvr\w*|coup d.envoi d\w*)\s+(?:de\s+)?(?:sa|leur|la|cette)\s+(?:\w+\s+)?tourn[ée]e|\b(?:derni[eè]re|premi[eè]re|seule|unique|ultime)\s+(?:date|escale|[ée]tape)\b|\bdate\s+(?:finale|de\s+cl[oô]ture|unique)\b|\b(?:premi[eè]re|derni[eè]re|seule)\s+fois\s+en\s+france\b|\bconcert\s+de\s+cl[oô]ture\b|\btourn[ée]e\s+d.adieu|\bses\s+adieux\b|\b(?:last|final|only)\s+(?:date|show|stop)\b|\bclos(?:e|ing)\s+(?:his|her|their|the)\s+tour\b/i;
+const affirmations = (t) => [...String(t || '').matchAll(new RegExp(AFFIRMATION_TOURNEE.source, 'gi'))].map((m) => sansAccent(m[0]).replace(/[^a-z]+/g, ' ').trim());
+/** Accroche sans affirmation de tournée absente de la source (description de la billetterie ou de l'organisateur). */
+export function sansAffirmationNonSourcee(acc, e = {}) {
+  const source = sansAccent(`${e.description || ''} ${e._titre_source || ''} ${e.name || ''}`);
+  return phrases(acc).filter((p) => affirmations(p).every((a) => source.includes(a))).join(' ');
+}
+// « Dakeez s'arrete a l'Etage pour sa premiere tournee solo… cloture a l'Olympia… scenique » : texte français dont les accents ont
+// été perdus (copie d'une source sans accents). On ne les devine pas : le texte n'est pas montré.
+const SANS_ACCENT_FR = /\b(?:premiere|deuxieme|troisieme|derniere|tournee|soiree|annee|entree|scene|scenique|cloture|fete|theatre|apres|tres|deja|evenement|reveillon|choregraphies?|celebre|general|phenomene|arrete|ete|frere|numero|electronique|scenes|soirees|entrees|tournees)\b/g;
+export function accentsPerdus(t, min = 2) {
+  const x = String(t || '');
+  if (/[àâäéèêëîïôöùûüçœÀÂÉÈÊÎÔÙÛÇ]/.test(x)) return false;
+  return new Set(x.toLowerCase().match(SANS_ACCENT_FR) || []).size >= min;
+}
+
 /** Texte affiché d'une soirée (description ou accroche) : urgence, promesses, prix faux et fautes retirés. */
 export function texteVerifie(s, e) { return corrigerFautes(sansPhrasesCreuses(sansPrixNiPromesseFausse(sansUrgence(sansConditionsVente(sansFinCoupee(uneSeuleLangue(s)))), e))).replace(/\s{2,}/g, ' ').trim(); }
 
@@ -1100,9 +1120,19 @@ export function siteDeNosLieux(e = {}, fiches = fichesLieux()) {
  * Applique les règles 1 à 6 à une liste de soirées (déjà nettoyées par qualite-soirees : dates corrigées).
  * Rend { soirees, ecartees: [{ name, start, raison }] }.
  */
+// Lot vérité (09/12/2026, Dakeez à Rennes affiché 20 h et « dès 20 € » au lieu de 20 h 30 et 26,90 € ; Piche « dès 22 € » au lieu de
+// 24,30 €) : un champ relu à la main sur la source officielle (contenus/soirees-verifiees.json) remplace celui de la recherche web.
+let VERIFIEES;
+export function champsVerifies(e, liste = (VERIFIEES ??= lire('contenus/soirees-verifiees.json', {}).soirees || [])) {
+  const u = normUrl(e?.url), jour = String(e?.start || '').slice(0, 10), nom = sansAccent(e?.name).replace(/[^a-z0-9]+/g, '');
+  const v = liste.find((x) => x?.champs && x.source && ((x.url && normUrl(x.url) === u) || (x.nom && x.date && sansAccent(x.nom).replace(/[^a-z0-9]+/g, '') === nom && x.date === jour)));
+  if (!v) return e;
+  const champs = Object.fromEntries(Object.entries(v.champs).filter(([k]) => ['start', 'price', 'venue', 'city', 'address'].includes(k)));
+  return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)) } : {}), _champs_verifies: v.source };
+}
 export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(), morts = liensMorts() } = {}) {
   const ecartees = [], gardees = [];
-  const liste = lieuxNormalises(events);
+  const liste = lieuxNormalises(events.map((x) => champsVerifies(x)));
   for (const e0 of liste) {
     if (horsSoiree(e0)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'pas une soirée' }); continue; }
     const ailleurs = lieuAilleurs(e0, lieux);
@@ -1121,7 +1151,12 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     if (dateContredite(e, e.description) && dateContredite(e, e.accroche)) { ecartees.push({ name: e.name, start: e.start, raison: `date douteuse (texte et accroche : ${dateContredite(e, e.description)})` }); continue; }
     if (d) e = { ...e, description: '', _description_retiree: d };
     if (a) e = { ...e, accroche: '', _accroche_retiree: a };
-    const desc = texteVerifie(e.description, e), acc = texteVerifie(e.accroche, e);
+    // Lot vérité : texte français sans ses accents (jamais deviné) retiré ; affirmation de tournée absente de la source retirée.
+    if (accentsPerdus(e.description) || accentsPerdus(e.accroche)) { // même source : l'autre texte sans accents l'a perdus aussi
+      if (accentsPerdus(e.description, 1)) e = { ...e, description: '', _description_retiree: 'accents perdus' };
+      if (accentsPerdus(e.accroche, 1)) e = { ...e, accroche: '', _accroche_retiree: 'accents perdus' };
+    }
+    const desc = texteVerifie(e.description, e), acc = sansAffirmationNonSourcee(texteVerifie(e.accroche, e), e);
     if (desc !== (e.description || '') || acc !== (e.accroche || '')) e = { ...e, ...(e.description != null ? { description: desc } : {}), ...(e.accroche != null ? { accroche: acc } : {}) };
     // Artistes du titre (sans IA) quand la source n'en donne pas : leur page artiste revient (panel tour 3).
     if (!(Array.isArray(e.artistes) && e.artistes.length)) { const a = artistesDuTitre(e); if (a.length) e = { ...e, artistes: a, _artistes_du_titre: true }; }
