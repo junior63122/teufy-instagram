@@ -43,7 +43,7 @@ test('panel6 : sur la fiche, la carte texte est un bandeau compact (le titre, la
   const r = regles('.affiche-fiche:has(>.vtypo)');
   assert.ok(r.some((d) => /aspect-ratio:16\/10/.test(d)), 'téléphone : 16:10');
   assert.match(sansCommentaires, /@media\(min-width:860px\)\{\.affiche-fiche:has\(>\.vtypo\)\{aspect-ratio:4\/3\}\}/, 'ordinateur : 4:3');
-  assert.ok(regles('.affiche-fiche .vtypo .vt-nom').some((d) => /display:none/.test(d)), 'nom déjà écrit au-dessus');
+  assert.ok(!regles('.affiche-fiche .vtypo .vt-nom').some((d) => /display:none/.test(d)), 'panel tour 8 : le nom de la soirée reste sur la carte texte');
   P.vignetteTexte(true);
   try {
     const html = P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T, chemin: 'soiree/essai/', s: S, soirees: [S], maj: '', lieux: [] });

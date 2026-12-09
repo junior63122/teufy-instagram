@@ -127,6 +127,8 @@ const H1_SANS_SOIR = {
   zh: ['本周在<em>蔚蓝海岸</em>去哪里玩？', '在<em>蔚蓝海岸</em>去哪里玩？'],
   ar: ['أين تسهر هذا الأسبوع على <em>الكوت دازور</em>؟', 'أين تسهر على <em>الكوت دازور</em>؟'],
 };
+// Pistes quand une recherche ne trouve aucune soirée (panel tour 8) : Ce soir, Toutes les soirées, puis deux styles.
+const PISTES_RECHERCHE = { fr: ['Ce soir', 'Toutes les soirées', 'Rap', 'Latino'], en: ['Tonight', 'All parties', 'Rap', 'Latin'], it: ['Stasera', 'Tutte le serate', 'Rap', 'Latino'], es: ['Esta noche', 'Todas las fiestas', 'Rap', 'Latino'], zh: ['今晚', '全部派对', '说唱', '拉丁'], ar: ['الليلة', 'كل السهرات', 'راب', 'لاتيني'] };
 const h1SansSoir = (L, cetteSemaine) => (H1_SANS_SOIR[L] || H1_SANS_SOIR.fr)[cetteSemaine ? 0 : 1];
 // 08/12/2026 (panel tour 2, P0) : avec des lieux ouverts ce soir (`lieux` = HTML de cartes déjà calculées à l'heure de Paris),
 // la réponse vient d'abord (« Ouverts ce soir » + photos, noms, villes, horaires), le message honnête en petit à la fin.
@@ -881,6 +883,18 @@ function cibleAppui(cible) {
     const m = document.querySelector('.form-contact textarea[name="message"]');
     if (m && !m.value.includes(b.dataset.formule)) m.value = `Formule choisie : ${b.dataset.formule}\n${m.value}`.trim() + '\n';
   }));
+  // 09/12/2026 (panel tour 8, organisateurs) : « Tu organises cette soirée ? » ouvrait un formulaire vide, mal cadré. La fiche passe
+  // le nom, la date et la billetterie de la soirée dans l'adresse : ils préremplissent le formulaire, qui arrive en haut de l'écran
+  // (et y reste quand les images au-dessus finissent de charger).
+  { const f = document.querySelector('#contact .form-contact'), q = new URLSearchParams(location.search);
+    if (f && (q.get('soiree') || q.get('date') || q.get('billetterie'))) {
+      const mettre = (k, v) => { const c = f.elements[k]; if (c && v && !c.value) c.value = v; };
+      mettre('soiree', (q.get('soiree') || '').slice(0, 120));
+      if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '')) mettre('date', q.get('date'));
+      if (/^https:\/\/[^\s<>"]+$/.test(q.get('billetterie') || '')) mettre('billetterie', q.get('billetterie'));
+      const viser = () => { if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView({ block: 'start' }); };
+      requestAnimationFrame(viser); addEventListener('load', () => setTimeout(viser, 60), { once: true });
+    } }
   // Retour de Stripe après un paiement réussi : message de remerciement visible.
   if (new URLSearchParams(location.search).get('paiement') === 'merci') document.querySelectorAll('.merci-paiement').forEach((m) => { m.hidden = false; });
   // Formulaire des pages pros : prépare le message puis ouvre Instagram (message copié) ou l'e-mail (pré-rempli).
@@ -926,14 +940,16 @@ function cibleAppui(cible) {
   // Panel critique du 08/12/2026 : seulement sur l'accueil (plus sur les pages de style, de week-end ni dans la recherche),
   // avec une vraie réponse : les clubs et bars ouverts ce soir (page Ce soir) et la prochaine soirée.
   { const l = document.querySelector('#agenda .liste');
-    if (l && estAccueil(document) && cartes.length && !cartes.some((c) => !finies.has(c) && c.dataset.jour === auj && duSoir(c))) {
+    const avecBloc = l && estAccueil(document) && cartes.length && !cartes.some((c) => !finies.has(c) && c.dataset.jour === auj && duSoir(c));
+    if (!avecBloc) document.getElementById('pcs-place')?.remove();
+    if (avecBloc) {
       const p = document.createElement('div'); p.className = 'pas-ce-soir pcs-accueil'; p.setAttribute('role', 'status');
       const ouv = lieuxOuvertsSource(document);
       if (ouv.length) p.classList.add('pcs-avec-lieux');
       p.innerHTML = htmlPasCeSoir(langueCourte(), { lienLieux: lienLang('ce-soir/#lieux-ouverts'), prochaine: prochaineSoiree(cartes), lieux: ouv }, echap);
       // Ville choisie dans les filtres : on montre les lieux ouverts de cette ville (rien d'ouvert : le bloc se cache).
       if (ouv.length) p.villes = (villes) => { const o = lieuxOuvertsSource(document, 6, villes); const g = p.querySelector('.pcs-lieux'); if (g && o.length) g.innerHTML = o.join(''); return o.length > 0; };
-      l.before(p);
+      { const place = document.getElementById('pcs-place'); if (place) place.replaceWith(p); else l.before(p); } // place réservée avant l'affichage (CLS)
       // Le titre ne promet plus « ce soir » (panel tour 3).
       const h1 = document.querySelector('main .hero h1');
       if (h1) h1.innerHTML = h1SansSoir(langueCourte(), cartes.some((c) => !finies.has(c) && c.dataset.jour >= auj && c.dataset.jour <= jPlus(7)));
@@ -1132,6 +1148,16 @@ function cibleAppui(cible) {
     const aucune = document.getElementById('aucune');
     if (aucune) { aucune.hidden = visibles > 0 || !cartes.length; aucune.textContent = etat.q && !visibles ? (T.aucunRes || '').replace('{q}', etat.qBrut) : aucune.dataset.texte || aucune.textContent; }
     autresResultats(etat.qBrut || '', visibles);
+    // 09/12/2026 (panel tour 8 : « No party for “xyzzy” yet. » puis rien) : sans aucun résultat, des pistes : Ce soir, toutes les
+    // soirées (recherche effacée) et les styles les plus suivis.
+    { let pi = document.getElementById('pistes-res'); const vide = !!(etat.q && !visibles && cartes.length && aucune);
+      if (vide) {
+        if (!pi) { pi = document.createElement('p'); pi.id = 'pistes-res'; pi.className = 'liens-styles pistes-res'; aucune.after(pi); }
+        const L = langueCourte(), P = PISTES_RECHERCHE[L] || PISTES_RECHERCHE.fr;
+        pi.innerHTML = `<a class="bouton" href="${echap(lienLang('ce-soir/'))}">${echap(P[0])}</a><a class="bouton contour" href="${echap(lienLang(''))}#agenda" data-toutes>${echap(P[1])}</a>${[['soirees-techno/', 'Techno'], ['soirees-house/', 'House'], ['soirees-rap/', P[2]], ['soirees-latino/', P[3]]].map(([u, n]) => `<a class="puce" href="${echap(lienLang(u))}">${echap(n)}</a>`).join('')}`;
+        pi.querySelector('[data-toutes]')?.addEventListener('click', (e) => { if (!document.querySelector('.reinit-filtres')) return; e.preventDefault(); document.querySelector('.reinit-filtres').click(); document.getElementById('agenda')?.scrollIntoView(); });
+        pi.hidden = false;
+      } else if (pi) pi.hidden = true; }
     try { // rubrique qui répond (« after », « bar ouvert ») : en tête, avant les soirées
       const r = etat.qBrut ? reponseRaccourci(norm(etat.qBrut).replace(/[^a-z0-9]+/g, ' ').trim(), langueCourte()) : null;
       let b = document.getElementById('rac-res'); const liste = document.querySelector('.liste');
