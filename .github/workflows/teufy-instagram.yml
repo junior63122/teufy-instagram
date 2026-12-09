@@ -121,7 +121,7 @@ jobs:
           git add -A -- $(for d in */; do [ -f "${d}index.html" ] && echo "${d%/}"; done) 2>/dev/null || true # 20/11/2026 : toute page du site (une page oubliée dans la liste, comme /mises-a-jour/, renvoyait une erreur 404)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : statistiques du $(date -u +%F)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           sleep 90; node outils/indexnow.mjs || true # pages signalées aux moteurs (Bing → ChatGPT) une fois le site publié
 
       - name: Planning réactif (engouement → suite dès le lendemain)
@@ -135,7 +135,7 @@ jobs:
           git add -A -- contenus/planning-auto.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : planning réactif [skip ci]"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Quelle publication ?
         id: choix
@@ -192,7 +192,7 @@ jobs:
           git add -A -- $(ls -d studio/scripts/concepts studio/scripts/decors studio/public 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : soirées et reels préparés le $(date -u +%F)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Garder l'aperçu dans le dépôt (pour le relire avant publication)
         if: steps.choix.outputs.publier != 'true' && steps.choix.outputs.rien != 'true' && steps.choix.outputs.quoi != 'mois'
@@ -203,7 +203,7 @@ jobs:
           git add -A -- $(ls -d apercus 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : aperçu ${{ steps.choix.outputs.quoi }} du $(date -u +%F)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Aperçu téléchargeable (visuels, vidéos, légendes, pages récupérées)
         if: always() && steps.choix.outputs.rien != 'true'
@@ -223,7 +223,7 @@ jobs:
           git add -A -- $(ls -d media evenements-web.json contenus/organisateurs.json 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : médias ${{ steps.choix.outputs.quoi }} du $(date -u +%F)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           gh workflow run teufy-pages.yml --ref main || true # le push du robot ne relance pas la mise en ligne : on la demande
 
       - name: Publier sur Instagram
@@ -259,7 +259,7 @@ jobs:
           git add -A -- media/stories
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : stories du $(date -u +%F)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           gh workflow run teufy-pages.yml --ref main || true # mise en ligne des images avant la publication
 
       - name: Stories du jour (publier)
@@ -272,7 +272,7 @@ jobs:
           git add -A -- contenus/stories.json
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : stories publiées [skip ci]"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       # Auto-contrôle (19/11/2026, directeur : « tout ce qui doit être publié doit l'être, et tu dois contrôler que ça l'a
       # été ; un ok ne suffit pas ») : ce qui était prévu aujourd'hui est relu sur Instagram (en ligne, bon format, bon
@@ -287,7 +287,7 @@ jobs:
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
           git add -A -- contenus/controle-publication.json
-          git diff --cached --quiet || { git commit -m "Teufy : auto-contrôle des publications [skip ci]"; git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done; }
+          git diff --cached --quiet || { git commit -m "Teufy : auto-contrôle des publications [skip ci]"; git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done; }
           exit $CODE
 
       - name: Alerte - tests en échec (signalé après les publications)

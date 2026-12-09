@@ -103,7 +103,7 @@ jobs:
           git add -A -- $(ls -d contenus/veille-vus.json contenus/idees.json contenus/actus.json contenus/commentaires.json contenus/suggestions-nuit.json contenus/budget-ia.json evenements-web.json veille 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : veille du $(date -u +'%F %Hh')"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Mettre à jour le site (nouvelle actu ou nouveau jour)
         if: always()
@@ -122,7 +122,7 @@ jobs:
           git add -A -- $(for d in */; do [ -f "${d}index.html" ] && echo "${d%/}"; done) 2>/dev/null || true # 20/11/2026 : toute page du site (une page oubliée dans la liste, comme /mises-a-jour/, renvoyait une erreur 404)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : site mis à jour (veille)"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Aperçu
         if: steps.veille.outputs.rien != 'true'
@@ -139,8 +139,8 @@ jobs:
           [ -f media/veille/publication.json ] || exit 0
           git add media/veille
           git commit -m "Teufy : post de veille du $(date -u +'%F %Hh')"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           node src/run.mjs veille publier
           git add -A -- $(ls -d historique.json contenus/veille-vus.json contenus/comptes-verifies.json contenus/budget-ia.json 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet || git commit -m "Teufy : post de veille publié"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done

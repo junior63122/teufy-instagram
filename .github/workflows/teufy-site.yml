@@ -101,4 +101,4 @@ jobs:
           git add -A . ':!contenus/budget-ia.json' # tout ce qui a changé (un fichier absent ne bloque plus l'enregistrement)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : images des lieux, affiches Instagram, carte et transports [skip ci]"
-          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done

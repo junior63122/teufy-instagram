@@ -16,7 +16,7 @@ for (const p of pages) {
   for (let r of refs) {
     // Abonnement calendrier (webcal://<domaine>/site/ics/…) : le fichier doit exister dans le dépôt.
     const wc = r.match(/^webcal:\/\/[^/]+\/(.+)$/); if (wc) { n++; if (!existsSync(path.join(ROOT, wc[1]))) casses.set(r + '  ←  ' + path.relative(ROOT, p), true); continue; }
-    if (/^(https?:|mailto:|tel:|data:|#|javascript:)/.test(r) || !r) continue;
+    if (/^(https?:|mailto:|tel:|sms:|data:|#|javascript:)/.test(r) || !r) continue;
     r = r.replace(/&amp;/g, '&').split('#')[0].split('?')[0];
     if (!r) continue;
     n++;
