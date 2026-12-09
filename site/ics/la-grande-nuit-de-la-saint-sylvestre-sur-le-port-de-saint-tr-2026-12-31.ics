@@ -5,13 +5,16 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:la-grande-nuit-de-la-saint-sylvestre-sur-le-port-de-saint-tr-2026-12-31
  @teufy
-DTSTAMP:20261209T064329Z
-DTSTART:20261231T173000Z
-DTEND:20261231T223000Z
+DTSTAMP:20261209T072439Z
+DTSTART:20261231T183000Z
+DTEND:20261231T233000Z
 SUMMARY:La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez
 LOCATION:Port de Saint-Tropez\, Saint-Tropez
-DESCRIPTION:Feu d'artifice à minuit et ambiance DJ sur les quais du port d
- e Saint-Tropez.\nVia Teufy @teufy_official
+DESCRIPTION:Feu d'artifice de la Saint-Sylvestre sur le port de Saint-Trope
+ z\, gratuit\, dès 19h30.\nBillets : https://www.sainttropeztourisme.com/f
+ r/fiche/feu-d-artifice-du-31-decembre-7137640\nVia Teufy @teufy_official
+URL:https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decem
+ bre-7137640
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
