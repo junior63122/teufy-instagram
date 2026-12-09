@@ -95,7 +95,10 @@ test('panel30 2b : adresses d\'actus sans jugement (xxl, plus grande, exceptionn
   for (const a of r.actus) assert.doesNotMatch(a.id, /(?:^|-)(?:xxl|plus-grande|exceptionne\w*|incontournable|mythique|legendaire)(?:-|$)/, a.id);
   const alias = aliasActus(lues, r);
   const x = [...alias].find(([k]) => /festival-techno-xxl/.test(k));
-  assert.ok(x && /festival-techno-a-venir/.test(x[1]), 'ancienne adresse « xxl » → nouvelle adresse');
+  assert.ok(x && r.actus.some((a) => a.id === x[1]) && !/xxl/.test(x[1]), 'ancienne adresse « xxl » → une actu gardée, sans « xxl »');
+  // 09/12 : « passe en XXL » et « avec un format XXL, trois scènes » ne laissent pas de phrase cassée.
+  assert.equal(sansRemplissage('Multi Prizme II passe en XXL le 13 février 2027'), 'Multi Prizme II : le 13 février 2027');
+  assert.equal(sansRemplissage('Le festival revient le 13 février 2027 avec un format XXL, trois scènes et un line-up inédit.'), 'Le festival revient le 13 février 2027 avec trois scènes et un line-up inédit.');
   assert.deepEqual(idsActu({ titre: 'Rien à juger', titreOrigine: 'Rien à juger', date: '2026-12-01' }), { id: 'rien-a-juger-2026-12-01' });
   const site = readFileSync(path.join(ROOT, 'src', 'site.mjs'), 'utf8');
   assert.match(site, /ALIAS_ACTUS = aliasActus\(actusLues, triActus\)/);
