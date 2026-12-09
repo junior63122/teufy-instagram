@@ -58,7 +58,7 @@ test('3. /after/ : « Ouverts après 5 h » seulement avec une fermeture publié
   assert.match(site, /clubs\.map\(\(l, i\) => avecFermeture\(carteLieu\(l, ctx, i\), fermetureApres5h\(l\), lang\)\)/);
 });
 
-test('3. /after/ : jamais un billet texte en 1re carte quand une soirée a son visuel ; le reste garde l’ordre des dates', () => {
+test('3. /after/ : visuelEnPremier (outil) ; la page garde l’ordre des dates (panel tour 28)', () => {
   const a = S({ id: 'k-net-2026-12-13', nom: 'DJ K-NET', jour: '2026-12-13', debut: '2026-12-13T04:00:00.000Z' });
   const b = S({ id: 'didjok-2026-12-19', nom: 'Didjok', jour: '2026-12-19', debut: '2026-12-19T04:00:00.000Z' });
   const c = S({ id: 'kosma-2027-01-01', nom: 'After NYE Kosma', jour: '2027-01-01', debut: '2027-01-01T05:00:00.000Z', affiche: VRAIE, dims: [844, 1126] });
@@ -67,7 +67,7 @@ test('3. /after/ : jamais un billet texte en 1re carte quand une soirée a son v
   assert.deepEqual(visuelEnPremier([a, b]).map((x) => x.id), ['k-net-2026-12-13', 'didjok-2026-12-19'], 'aucun visuel : rien ne bouge');
   const h = P.pageAfter({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: {}, chemin: 'after/', maj: '', lieux: [], soirees: [a, b, c] });
   const liste = h.slice(h.indexOf('<div class="grille compacte after-liste">'));
-  assert.ok(liste.indexOf('kosma-2027-01-01') < liste.indexOf('k-net-2026-12-13'));
+  assert.ok(liste.indexOf('k-net-2026-12-13') < liste.indexOf('kosma-2027-01-01'), 'panel tour 28 : /after/ dans l\'ordre des dates, même si une soirée plus lointaine a une affiche');
 });
 
 test('4. organisateur : « Organisateurs : Le Castelroc & Munegu Infinity Events » (XMASROC, page Eventbrite) est crédité', () => {

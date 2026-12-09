@@ -457,6 +457,8 @@ export function fusionner(liste) {
     // jamais le lieu deviné à partir du post (panel tour 3, Cerrone au « Monte Carlo Bay » au lieu du Jimmy'z).
     const t = garde.manuel ? null : billetterieDuClub(garde, autre);
     if (t) { garde.venue = t.venue; if (t.address) garde.address = t.address; if (/instagram\.com\//i.test(garde.url || '')) garde.url = t.url; }
+    // Panel tour 28 : l'image de l'autre annonce reste en secours (essayée par le site si l'image gardée est refusée).
+    for (const im of [autre.image, ...(autre.images_autres || [])]) if (/^https?:\/\//.test(im || '') && im !== garde.image && !(garde.images_autres || []).includes(im)) (garde.images_autres ||= []).push(im);
     out[out.indexOf(prev)] = garde;
   }
   return out.map(marquer);

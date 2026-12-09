@@ -1290,7 +1290,17 @@ export function sansDatesRelatives(s, datePub) {
     .replace(/\b(ce) week-?end(?![-\w])/gi, (all, ce) => { const dx = (6 - jourDe(0).getUTCDay() + 7) % 7; return maj(ce, `le week-end du ${fmt(jourDe(dx === 6 ? -1 : dx), true)}`); })
     .replace(/\b(demain)( soir)?(?![-\w])/gi, (all, w, soir) => maj(w, `le ${fmt(jourDe(1))}${soir ? ' au soir' : ''}`))
     .replace(/\b(ce soir)(?![-\w])/gi, (all, w) => maj(w, `le ${fmt(jourDe(0))}`))
-    .replace(/\b(cette nuit)(?![-\w])/gi, (all, w) => maj(w, `dans la nuit du ${fmt(jourDe(0))}`));
+    .replace(/\b(cette nuit)(?![-\w])/gi, (all, w) => maj(w, `dans la nuit du ${fmt(jourDe(0))}`))
+    .replace(/[^.!?]+/g, sansDoubleDate);
+}
+// Panel tour 28 (concurrents : « a annoncé le 5 décembre 2026 que la soirée Santa à la Playa se déroulera le 5 décembre ») : dans une
+// même phrase, la date de l'annonce qui répète celle de la soirée est retirée (« a annoncé que la soirée … se déroulera le 5 décembre »).
+export function sansDoubleDate(phrase) {
+  const re = /\b((?:a|ont|avait|vient d['’]|viennent d['’])\s*(?:annoncé|dévoilé|confirmé|publié|indiqué|précisé|annoncer|dévoiler|confirmer)) le (\d{1,2})(?:er)? ([a-zéû]+)(?: (\d{4}))?(?=[ ,])/i;
+  const m = String(phrase).match(re); if (!m) return phrase;
+  const reste = phrase.slice(m.index + m[0].length);
+  const meme = new RegExp(`\\b${m[2]}(?:er)? ${m[3]}\\b`, 'i').test(reste);
+  return meme ? phrase.slice(0, m.index) + m[1] + phrase.slice(m.index + m[0].length) : phrase;
 }
 // Hors zone : l'agenda couvre la Côte d'Azur et le Var (même liste que HORS_ZONE de src/site.mjs, plus Nîmes et les Alpes).
 const HORS_ZONE_ACTU = /toulouse|montpellier|marseille|aix.?en.?provence|n[iî]mes|\bvars\b|avignon|\barles\b|\bparis\b|\blyon\b|\bbordeaux\b|\blille\b|\bnantes\b/i;

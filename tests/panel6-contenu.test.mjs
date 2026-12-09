@@ -53,7 +53,7 @@ test('panel6 : « Tu organises cette soirée ? » sur chaque fiche, vers le cont
   for (const l of LANGUES) {
     const m = main(fiche(S, l));
     assert.ok(TXT[l].orgaQ && TXT[l].orgaLien, l);
-    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/?soiree=`) && (m.includes(`#contact">${TXT[l].orgaLien}</a>`) || (m.includes('<p class="y-note orga-lien orga-inconnu">') && (m.includes(ORGA_INCONNU[l][0]) || m.includes(AU_PROGRAMME[l])))), l); // panel tour 27 : « Au programme de <lieu> » // panel tour 8 : formulaire prérempli ; tour 18 : « Organisateur non précisé · C'est toi ? »
+    assert.ok(m.includes(`<a href="../../${l === 'fr' ? '' : `${l}/`}partenaires/?soiree=`) && (m.includes(`#contact">${TXT[l].orgaLien}</a>`) || (m.includes('<p class="y-note orga-lien orga-inconnu">') && (m.includes(ORGA_INCONNU[l][0]) || m.includes(AU_PROGRAMME[l]) || m.includes(AU_PROGRAMME[l].replace(/ de$/, ' '))))), l); // panel tour 28 : « Au programme du / d' … » // panel tour 27 : « Au programme de <lieu> » // panel tour 8 : formulaire prérempli ; tour 18 : « Organisateur non précisé · C'est toi ? »
   }
 });
 

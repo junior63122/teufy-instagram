@@ -35,11 +35,28 @@ export const sourceLieuValable = (u) => typeof u === 'string' && /^https?:\/\/[^
 const RE_AUTRE_DEVISE = /\$|\bUS ?D\b|\bdollars?\b|£|\bGBP\b|\blivres? sterling\b|\bCHF\b|\bfrancs? suisses?\b|¥|\byens?\b/i;
 const PRIX = ['prix_verre', 'entree'];
 /** Fiche pratique nettoyée : sources de Teufy ou invalides retirées, prix hors euros vidés. Plus aucune source : fiche vide. */
+// Panel tour 28 (concurrents : Opera « Rue de la Préfecture (Vieux-Nice), 06300 Nice — numéro à confirmer (2 ou 7) », L'Omega
+// « (code postal à confirmer) », Au Bureau « (à confirmer) », jusque dans le JSON-LD et la recherche Google Maps) : une note de
+// vérification n'est jamais affichée. L'adresse garde ce qui est sûr (rue et ville) ; la partie incertaine part.
+const RE_A_CONFIRMER = /[àa] confirmer|to be confirmed|incertain|non v[ée]rifi[ée]/i;
+export function adresseSure(a) {
+  if (typeof a !== 'string' || !RE_A_CONFIRMER.test(a)) return a;
+  let x = a.replace(/\s*\([^()]*\)/g, (m) => (RE_A_CONFIRMER.test(m) ? '' : m));
+  x = x.replace(/\s+[—–-]\s+[^—–]*$/, (m) => (RE_A_CONFIRMER.test(m) ? '' : m)); // « … — numéro à confirmer (2 ou 7) »
+  x = x.split(/,\s*/).filter((p) => !RE_A_CONFIRMER.test(p)).join(', ').replace(/\s{2,}/g, ' ').replace(/[\s,—–-]+$/, '').trim();
+  return RE_A_CONFIRMER.test(x) ? '' : x;
+}
+// Jeanne Cocktail Club « 18h–0h (jours à confirmer : fermé le dimanche) » : ce qui est sûr reste, l'incertitude est dite simplement.
+export function horairesSurs(h) {
+  if (typeof h !== 'string' || !RE_A_CONFIRMER.test(h)) return h;
+  return h.replace(/\(\s*jours? [àa] confirmer\s*:\s*([^)]+)\)/i, '($1, autres jours non précisés)')
+    .replace(/\s*\([^()]*\)/g, (m) => (RE_A_CONFIRMER.test(m) ? '' : m)).replace(/\s{2,}/g, ' ').trim();
+}
 export function nettoyerDetailsLieu(d) {
   if (!d || typeof d !== 'object' || d.vide) return d;
   const sources = (Array.isArray(d.sources) ? d.sources : []).filter(sourceLieuValable);
   if (!sources.length && !d.osm) return { le: d.le, vide: true };
-  const out = { ...d, sources };
+  const out = { ...d, sources, ...(typeof d.horaires === 'string' ? { horaires: horairesSurs(d.horaires) } : {}) };
   for (const k of PRIX) if (typeof out[k] === 'string' && RE_AUTRE_DEVISE.test(out[k])) out[k] = '';
   return out;
 }
