@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.17",
+   "date": "2026-12-09",
+   "titre": "Pages plus légères",
+   "public": [
+    "Les pages s'affichent plus vite, chaque lieu n'a plus qu'une seule fiche, et les photos montrant de l'alcool sont retirées.",
+    "La recherche est traduite dans toutes les langues et ne se contredit plus ; le formulaire choisit tout seul le bon motif."
+   ],
+   "notes": "Panel tour 26 (simulé). Données : photo de lieu seulement si validée à l'œil, 10 refusées par empreinte, fiches lieu en double fusionnées (src/lieux-doublons.mjs, renvois sans index), saison levée si soirée dans les 30 jours, organisateurs lisibles (plus de @), Monaco pays MC, accès fauteuil seulement si relevé. Recherche : libellés traduits, phrases « pas de X » seulement sans résultat, ouverts maintenant d'abord, festivals hors saison datés, nombre annoncé exact, noms composés. Pages : CSS critique en ligne par modèle + feuille complète chargée sans bloquer (1er affichage 0,67 → 0,5 s, pages suivantes 0,48 → 0,35 s), /clubs-bars/ bouton et vides, formulaire (motifs, validation, message vide refusé), cartes compactes sans affiche, « Ouverts ce soir » en journée. Contrôle qualité : pages reconstruites avec le code envoyé avant les tests navigateur ; test de sécurité accepte un script en ligne seulement si son sha256 est dans la CSP."
+  },
+  {
    "numero": "2.07.16",
    "date": "2026-12-09",
    "titre": "Boîtes et styles ce soir",
