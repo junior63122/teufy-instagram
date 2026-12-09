@@ -123,3 +123,26 @@ export function texteDeLAffiche(f) {
   const k = `${path.basename(f)}|${statSync(f).size}`;
   return typeof CACHE?.[k] === 'string' ? CACHE[k] : '';
 }
+
+// Panel tour 17 (lot données) : couverture de reel « /DÉCEMBRE prog, DJS/ BEFORE & AFTER » (L'Antre) en image principale de la fiche
+// DJ K-NET du 13/12, en 1re carte de /after/ et donnée à Google ; visuel « 10 → 13 décembre, PROGRAMMATION » de Gare Croisette en
+// 1re vignette de l'accueil. Le texte lu sur l'image (Tesseract, gratuit, déjà en cache) dit que c'est un programme, pas l'affiche
+// d'une soirée : mot « prog » / « programmation » / « programme » (pas « au programme »), « before & after », ou au moins 4 jours
+// de la semaine datés (« jeu.03 », « sam.19 »). Sans IA.
+const MOT_PROGRAMME = /(?:^|[^a-z])(?:prog|programmation|line\s?-?up du mois)(?![a-z])|(?<!\bau )\bprogramme\b|\bbefore\s*(?:&|et|and)\s*after\b/i;
+export function texteDeProgramme(t = '') {
+  const x = String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  if (!x.trim()) return false;
+  if (MOT_PROGRAMME.test(x)) return true;
+  const jours = new Set([...x.matchAll(/\b(lun|mar|mer|jeu|ven|sam|dim)[a-z]*\.?\s*\/?\s*([0-3]?\d)\b/g)].map((m) => +m[2]).filter((j) => j >= 1 && j <= 31));
+  return jours.size >= 4;
+}
+/** Texte déjà lu sur l'image (cache seulement : aucune nouvelle lecture, le build garde son temps) ; '' si jamais lue. */
+export function texteLuEnCache(f) {
+  if (!f || !existsSync(f)) return '';
+  CACHE ||= (() => { try { return JSON.parse(readFileSync(CACHE_F, 'utf8')); } catch { return {}; } })();
+  const t = CACHE[`${path.basename(f)}|${statSync(f).size}`];
+  return typeof t === 'string' ? t : '';
+}
+/** L'image locale (site/affiches/…) est un programme d'après son texte déjà lu (cache de lecture gratuite) ; false si jamais lue. */
+export const afficheLueProgramme = (f) => texteDeProgramme(texteLuEnCache(f));

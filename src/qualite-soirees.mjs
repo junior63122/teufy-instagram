@@ -102,7 +102,9 @@ const mots = (s) => new Set(sansAccent(s).split(/[^a-z0-9]+/).filter((w) => w.le
 const lieuCle = (e) => sansAccent(e.venue || e.lieu || '').replace(/[^a-z0-9]+/g, ' ').trim();
 const memeLieu = (a, b) => { const x = lieuCle(a), y = lieuCle(b); return !!x && !!y && (x === y || x.startsWith(y) || y.startsWith(x)); };
 const nuit = (e) => { const t = Date.parse(e.start); return t ? new Date(t - 6 * 3600e3).toISOString().slice(0, 10) : ''; };
-const rang = (e) => (/instagram\.com/.test(e.url || '') || e.source === 'web' ? 1 : 0); // billetterie d'abord
+// Panel tour 17 : une soirée saisie par l'équipe (evenements-manuels.json, source relue) passe toujours devant, comme dans fusionner
+// (src/recherche.mjs) : le réveillon du Twiga relu sur sa publication perdait son nom et sa date face à la recherche web (confiance 0,8).
+const rang = (e) => (e.manuel ? -1 : /instagram\.com/.test(e.url || '') || e.source === 'web' ? 1 : 0); // équipe, puis billetterie
 
 /** 4. Même lieu, même nuit, mêmes mots du titre (2 au moins) ou même lien : une seule soirée. */
 export function fusionnerMemeNuit(events) {
@@ -112,7 +114,8 @@ export function fusionnerMemeNuit(events) {
     const m = mots(e.name);
     const double = gardes.find((g) => nuit(g) === nuit(e) && memeLieu(g, e) && ((e.url && (e.url === g.url || e.url === g.billet || e.billet === g.url)) || [...mots(g.name)].filter((w) => m.has(w)).length >= 2));
     if (!double) { gardes.push(e); continue; }
-    for (const [k, v] of Object.entries(e)) if (v && !double[k]) double[k] = v;
+    // Panel tour 17 : le prix laissé vide par l'équipe n'est jamais complété par la recherche web (« 100 € » sans source pour le Twiga).
+    for (const [k, v] of Object.entries(e)) if (v && !double[k] && !(double.manuel && e.source === 'web' && !e.manuel && /^(price|prix)$/.test(k))) double[k] = v;
     (double.doublons ||= []).push(e.url || e.name);
   }
   return gardes;
@@ -591,7 +594,11 @@ export function nettoyerSoirees(events, { log = () => {} } = {}) {
   for (const x of ecartees.filter((x) => x.raison !== 'pas une soirée')) log(`  Contrôle : « ${x.name} » écartée (${x.raison}).`);
   for (const e of fusion) if (e._description_retiree) log(`  Contrôle : texte de « ${e.name} » retiré (${e._description_retiree}).`);
   log(`  Qualité des soirées : ${n} date(s) corrigée(s), ${fusion.filter((e) => e.journee).length} événement(s) de journée gardé(s), ${faux.length} retiré(s) (date impossible ou pas pour les jeunes), ${corriges.length - faux.length - fusion0.length} doublon(s) fusionné(s).`);
-  return fusion;
+  // Panel tour 17 : une soirée connue seulement par un agrégateur sort ; avec une source nommée, elle reste sans le prix de l'agrégateur.
+  const vivantes = sourcesVivantes(fusion);
+  for (const x of vivantes.retirees) log(`  Contrôle : « ${x.name} » écartée (${x.raison}).`);
+  for (const e of vivantes.soirees) if (e._prix_agregateur_retire != null) log(`  Contrôle : prix de « ${e.name} » retiré (relevé sur un agrégateur, source : ${sourceOfficielle(e)?.nom}).`);
+  return vivantes.soirees;
 }
 
 // Panel tour 13 (09/12/2026) : soirées gratuites « Entrée libre » d'une ville (Fréjus années 80, Électro Party, Saint-Sylvestre
@@ -602,10 +609,43 @@ const SOURCE_OFFICIELLE = /\bville de\b|\bmairie\b|office de tourisme|\btourisme
 const PAS_SOURCE_OFFICIELLE = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:ticketmaster|shotgun|fnacspectacles|seetickets|digitick|eventbrite|weezevent|billetweb|dice|xceed|allevents|infoconcert|festik|helloasso|billetreduc|tickeasy)\.[a-z.]+\//i;
 export function sourceOfficielle(e = {}) {
   const nom = String(e.source_site || '').trim();
-  if (!nom || nom.length > 80 || !SOURCE_OFFICIELLE.test(nom)) return null;
+  // Panel tour 17 : soirée connue seulement par un agrégateur, dont la collecte nomme le site source comme un domaine (Showcase #5 :
+  // « cannes.com ») : ce site est donné comme source, sans lien (seul son nom est connu).
+  if (!nom || nom.length > 80 || !SOURCE_OFFICIELLE.test(nom)) { const d = domaineSource(e); return d && agregateurSeul(e) ? { nom: d, url: '' } : null; }
   // Panel tour 16 (RFM Party 80 : « Source : Provence-Alpes-Côte d'Azur Tourisme » menait à Ticketmaster) : le lien de la source est
   // une page de cet organisme, jamais une billetterie ni un réseau social ; d'abord le lien vérifié et les pages sources citées.
   const pages = [e.lien_verifie, ...(Array.isArray(e.sources_sites) ? e.sources_sites : []), e.url];
   const url = pages.find((u) => /^https:\/\/[^\s"<>]+\/[^\s"<>]+$/.test(u || '') && !/instagram\.com|facebook\.com/i.test(u) && !PAS_SOURCE_OFFICIELLE.test(u)) || '';
   return { nom, url };
+}
+
+// --- Panel tour 17 (lot données) : soirées dont la seule source est un agrégateur ---------------------------------------------
+// Depuis le retrait des liens Allevents / Infoconcert (tour 16), 5 fiches n'avaient plus ni bouton ni source, dont 2 avec un prix
+// relevé sur l'agrégateur (« XMASROC… dès 17,18 € », « Showcase #5… dès 10 € ») ET « Billets pas encore annoncés ». Règles, sans IA :
+//  - lien précis (page, publication, billetterie) qui n'est pas un agrégateur : la soirée garde sa source, rien ne change ;
+//  - sinon, source nommée par la collecte (organisme officiel, ou site écrit comme un domaine : « cannes.com ») : la soirée reste,
+//    avec « Source : cannes.com » (sans lien inventé), mais le prix de l'agrégateur est retiré (jamais un prix sans source affichée) ;
+//  - sinon (seulement un agrégateur) : la soirée sort de l'agenda.
+const AGREGATEUR_SEUL = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:allevents\.in|infoconcert\.com)\//i;
+const SOURCE_AGREGATEUR = /^(?:allevents|infoconcert)/i;
+const PAS_DOMAINE_SOURCE = /(?:^|\.)(?:instagram|facebook|tiktok|allevents|infoconcert|google|bing)\.[a-z.]+$/i;
+const lienPrecis = (u) => /^https?:\/\/[^\s"<>/]+\/[^\s"<>]+$/.test(String(u || '')) && !/vertexaisearch|googleusercontent|google\.[a-z.]+\/(url|search)/i.test(u);
+const liensDe = (e = {}) => [e.url, e.lien_verifie, ...(Array.isArray(e.offres) ? e.offres.map((o) => o?.url) : []), e.billetterie_organisateur?.url].filter(Boolean);
+/** Site source écrit comme un domaine (« cannes.com », « www.highclub.fr »), hors réseaux sociaux et agrégateurs ; '' sinon. */
+export const domaineSource = (e = {}) => { const n = String(e.source_site || '').trim().toLowerCase().replace(/^www\./, ''); return /^[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(n) && !PAS_DOMAINE_SOURCE.test(n) ? n : ''; };
+/** La soirée n'est connue que par un agrégateur (lien Allevents / Infoconcert, ou relevé Allevents) : aucun autre lien précis. */
+export const agregateurSeul = (e = {}) => !e.manuel && (SOURCE_AGREGATEUR.test(String(e.source || '')) || liensDe(e).some((u) => AGREGATEUR_SEUL.test(u)))
+  && !liensDe(e).some((u) => lienPrecis(u) && !AGREGATEUR_SEUL.test(u));
+/** Source à afficher pour une soirée connue seulement par un agrégateur : { nom, url: '' } (organisme officiel ou domaine), sinon null. */
+export const sourceSansAgregateur = (e = {}) => (agregateurSeul(e) ? sourceOfficielle(e) : null);
+/** Soirées de l'agenda : celles qui n'ont qu'un agrégateur pour source sortent ; celles qui gardent une source nommée perdent le prix
+ *  de l'agrégateur. Rend { soirees, retirees: [{ name, raison }] }. */
+export function sourcesVivantes(events = []) {
+  const soirees = [], retirees = [];
+  for (const e of events) {
+    if (!agregateurSeul(e)) { soirees.push(e); continue; }
+    if (!sourceSansAgregateur(e)) { retirees.push({ name: e.name, raison: 'seule source : un agrégateur' }); continue; }
+    soirees.push({ ...e, price: null, prix: null, offres: (e.offres || []).map((o) => ({ ...o, prix: null })), _prix_agregateur_retire: e.price ?? null });
+  }
+  return { soirees, retirees };
 }

@@ -98,7 +98,7 @@ test('panel15 5 : /ce-soir/ : affiches des prochaines soirées en tête (plus de
   for (const l of LANGUES) assert.ok(A.ROUVRENT[l], l);
   assert.match(app, /const rouvre = !n && k === 'clubs' \? reouvertureClubs\(v\) : '';/);
   assert.match(css, /\.je-cherche \.jc-rubriques \.puce\.zero\{order:1/, 'ce qui est ouvert d\'abord');
-  const soirees = ['a', 'b', 'c'].map((k, i) => S({ id: `${k}-2026-12-1${i + 1}`, nom: k, lieu: `Lieu ${k}`, jour: `2026-12-1${i + 1}`, debut: `2026-12-1${i + 1}T21:00:00.000Z`, affiche: [VRAIE, 'site/affiches/fecf45aea512.jpg', 'site/affiches/985fa1d8f565.jpg'][i], dims: [844, 1126] }));
+  const soirees = ['a', 'b', 'c'].map((k, i) => S({ id: `${k}-2026-12-1${i + 1}`, nom: k, lieu: `Lieu ${k}`, jour: `2026-12-1${i + 1}`, debut: `2026-12-1${i + 1}T21:00:00.000Z`, affiche: [VRAIE, 'site/affiches/fecf45aea512.jpg', 'site/affiches/3990def1fe5a.jpg' /* panel tour 17 : 985fa1d8f565 est le programme de la semaine de L'Antre (texte lu), plus une affiche */][i], dims: [844, 1126] }));
   marquerProgrammes(soirees);
   const lieux = [];
   const h = P.pageCeSoir({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: { directeur: 'X' }, chemin: 'ce-soir/', maj: '', soirees, lieux, now: new Date('2026-12-09T20:30:00Z') });

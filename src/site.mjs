@@ -25,7 +25,7 @@ import { dansZoneSite } from './sources.mjs';
 import { horsSaison } from './guide.mjs';
 import { photoLieuRefusee, photoLieuValidee, unePhotoParSoiree } from './photos-lieux.mjs';
 import { sourceOfficielle, texteAfficheProgramme } from './qualite-soirees.mjs';
-import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche } from './affiches-dates.mjs';
+import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
 // affiche (texte lu sans IA). Jamais à côté d'un compte Instagram qui ne lui correspond pas.
@@ -906,7 +906,7 @@ const nomPlateforme = (u) => { try { const d = new URL(u).hostname.replace(/^www
 const MOTS_GENERIQUES = new Set(['nouvel', 'reveillon', 'saint', 'sylvestre', 'year', 'years', 'party', 'soiree', 'night', 'celebration', 'edition', 'special', 'speciale', 'club', 'live', 'with', 'avec']);
 export function cibleRedirection(x, { faites = [], villeDe = new Map(), ville = '' } = {}) {
   const jour = x.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] || '';
-  const motsDe = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter((m) => m.length >= 4 && !MOTS_GENERIQUES.has(m));
+  const motsDe = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter((m) => m.length >= 4 && !MOTS_GENERIQUES.has(m) && !/^20\d\d$/.test(m)); // panel tour 17 : une année (« 2027 ») n'est pas un mot du nom
   const mots = new Set(motsDe(x)), v = sansAccent(ville).trim();
   const memeNuit = faites.filter((y) => jour && (y.endsWith(jour) || new RegExp(`-${jour}-\\d+$`).test(y)) && y !== x).map((y) => [y, motsDe(y).filter((m) => mots.has(m)).length]);
   // 08/12/2026 (panel tour 4 : « Dolce Farniente » renvoyait vers « DJ K-Net after », sans rapport) : même nuit ET même ville
@@ -1573,12 +1573,21 @@ export const peutRecevoirAffiche = (s) => s.afficheNonSpecifique !== true;
 // Image partagée par plusieurs soirées : gardée pour la soirée retenue, ou pour une soirée du programme lu du lieu, jamais
 // pour une soirée marquée affiche_non_specifique.
 export const gardeAffichePartagee = (x, garde, auProgramme) => x.afficheNonSpecifique !== true && (x === garde || auProgramme(x));
+// Panel tour 17 (lot données) : registre des images déjà prises par une soirée, comparées par leur contenu (empreinte du fichier).
+export function affichesPrises(soirees = []) {
+  const prises = new Set(soirees.map((x) => x.affiche).filter(Boolean)), contenus = new Set([...prises].map(empreinteAffiche));
+  const dejaPrise = (rel) => !!rel && (prises.has(rel) || contenus.has(empreinteAffiche(rel)));
+  const prendre = (rel) => { prises.add(rel); contenus.add(empreinteAffiche(rel)); };
+  return { prises, dejaPrise, prendre };
+}
 async function imagesManquantes({ soirees, lieux, log, now }) {
   const cacheL = lire(LIEUX, {}).insta || {}, dossier = path.join(SITE, 'lieux'), AI = lire(path.join(ROOT, 'contenus', 'affiches-instagram.json'), {});
   let affiches = 0, photos = 0;
   // Une affiche = une soirée, ici aussi (13/11/2026 : le programme de la semaine d'un bar, qui annonce deux matchs,
   // était donné aux deux soirées).
-  const prises = new Set(soirees.map((x) => x.affiche).filter(Boolean));
+  // Panel tour 17 (lot données, « PP1 Red Mill Night » du 11/12 aussi donnée aux Copains d'Abord du 10/12, puis prise pour le programme
+  // du mois du High Club) : une image déjà prise compte par son contenu, pas par son nom de fichier (même affiche copiée sous deux noms).
+  const { prises, dejaPrise, prendre } = affichesPrises(soirees);
   for (const s of soirees) {
     if (s.affiche) continue;
     // Programme du lieu ou image de plusieurs dates (affiche_non_specifique) : on ne la remet pas ; seulement la photo du lieu.
@@ -1586,7 +1595,7 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     // Affiche déjà retrouvée et copiée par outils/images-lieux.mjs (publication du lieu qui annonce la date).
     const cleAI = `${normLieu(s.lieu)}|${s.jour}`, deja = AI[cleAI];
     // Panel tour 15 : légende ou affiche lue à une autre date, ou même image relevée pour une autre date du lieu : refusée.
-    if (!nonSpec && deja && existsSync(path.join(ROOT, deja.fichier)) && !prises.has(deja.fichier) && !afficheInstaDouteuse(cleAI, deja, AI, s.debut, datesDeLAffiche(path.join(ROOT, deja.fichier))) && !AFFICHES_REFUSEES.has(path.basename(deja.fichier, '.jpg'))) { prises.add(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
+    if (!nonSpec && deja && existsSync(path.join(ROOT, deja.fichier)) && !dejaPrise(deja.fichier) && !afficheInstaDouteuse(cleAI, deja, AI, s.debut, datesDeLAffiche(path.join(ROOT, deja.fichier))) && !AFFICHES_REFUSEES.has(path.basename(deja.fichier, '.jpg'))) { prendre(deja.fichier); const f = path.join(ROOT, deja.fichier); s.affiche = deja.fichier; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = deja.source; affiches++; continue; }
     const L = (lieux || []).find((l) => l.instagram && normLieu(l.nom).length >= 3 && (normLieu(s.lieu) === normLieu(l.nom) || normLieu(s.lieu).startsWith(normLieu(l.nom))));
     // Le compte du lieu, sinon celui lié à la soirée (organisateur / lieu relevé par la recherche).
     const compte = L?.instagram || s.instagram, I = compte && cacheL[compte]; if (!I) continue;
@@ -1602,10 +1611,11 @@ async function imagesManquantes({ soirees, lieux, log, now }) {
     for (const p of nonSpec ? [] : cand.slice(0, 2)) {
       if (!tempsOk()) break;
       const f = path.join(SITE, 'affiches', `${h(p.u.split('?')[0])}.jpg`);
-      if (prises.has(`site/affiches/${path.basename(f)}`) || AFFICHES_REFUSEES.has(path.basename(f, '.jpg'))) continue;
+      if (prises.has(`site/affiches/${path.basename(f)}`) || (existsSync(f) && dejaPrise(`site/affiches/${path.basename(f)}`)) || AFFICHES_REFUSEES.has(path.basename(f, '.jpg'))) continue;
       if (!existsSync(f) && !(await telecharger(p.u, f))) continue;
       if (afficheAutreDate(f, s.debut)) continue; // panel tour 15 : affiche lue à une autre date
-      prises.add(`site/affiches/${path.basename(f)}`);
+      if (dejaPrise(`site/affiches/${path.basename(f)}`)) continue;
+      prendre(`site/affiches/${path.basename(f)}`);
       s.affiche = `site/affiches/${path.basename(f)}`; s.dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); s.afficheSource = `@${compte}`; affiches++; break;
     }
     if (s.affiche) continue;
@@ -1950,6 +1960,10 @@ export function attribuerPhotosVraies(soirees) {
 }
 export const LIB_PHOTO_LIEU = { fr: 'Photo du lieu', en: 'Photo of the venue', it: 'Foto del locale', es: 'Foto del local', zh: '场地照片', ar: 'صورة المكان' };
 export const legendePhotoLieu = (s, lang = 'fr') => `<p class="legende-photo-lieu">${esc(LIB_PHOTO_LIEU[lang] || LIB_PHOTO_LIEU.fr)}${s?.lieu ? `${lang === 'fr' ? '\u00a0:' : ':'} <bdi>${esc(s.lieu)}</bdi>` : ''}</p>`;
+// Panel tour 17 (lot données, images données à Google 54 → 48 au tour 16) : une soirée sans affiche à elle (ou dont l'affiche est le
+// programme du lieu) donne à Google la vraie photo validée de son lieu, déjà montrée sur la fiche et en image de partage ; jamais une
+// photo d'illustration ni une image faite par Teufy. {} si le lieu n'a pas de vraie photo.
+export const imageLdDuLieu = (s) => { const p = s ? photoVraieDuLieu(s) : ''; return p ? { image: [URL_SITE + p] } : {}; };
 const photoVraieDuLieu = (s) => {
   const f = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) ? s.photoLieu : '';
   if (f) return f;
@@ -2179,7 +2193,7 @@ function jsonEvent(s, lang, L = null) {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', url: `${URL_SITE}${pre(lang)}soiree/${s.id}/`,
     ...(s.accroche ? { description: s.accroche } : {}),
     location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: /monaco|monte/i.test(s.ville) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },
-    ...(s.affiche && !afficheEstProgramme(s) ? { image: [URL_SITE + s.affiche] } : {}), // panel tour 16 : jamais le programme du mois du lieu donné à Google
+    ...(s.affiche && !afficheEstProgramme(s) ? { image: [URL_SITE + s.affiche] } : imageLdDuLieu(s)), // panel tour 16 : jamais le programme du mois du lieu donné à Google ; tour 17 : sinon la vraie photo du lieu (la même que l'image de partage)
     ...(offres.length ? { offers: offres.filter((o) => o.prix != null).map((o) => ({ '@type': 'Offer', price: o.prix, priceCurrency: 'EUR', ...(DISPO_OFFRE[o.disponibilite] ? { availability: DISPO_OFFRE[o.disponibilite] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */, ...(o.url && lienBillet(o.url) ? { url: o.url } : {}) /* panel tour 6 : jamais un lien Instagram comme billetterie */ })) } : {}),
     // 08/12/2026 (panel tour 6) : organisateur nommé par son nom quand on le connaît, sinon par son compte sans « @ » (49
     // fiches sur 81 avaient « @pseudo » comme nom) ; adresse du lieu reprise de sa fiche Teufy quand la soirée n'en a pas.
@@ -2658,7 +2672,7 @@ export function marquerProgrammes(soirees = []) {
   const n = new Map();
   for (const x of soirees) if (x.affiche) { const e = empreinteAffiche(x.affiche); n.set(e, (n.get(e) || 0) + 1); }
   PROGRAMMES = new Set();
-  for (const x of soirees) if (x.affiche) { const e = empreinteAffiche(x.affiche); x.programme = x.afficheProgramme === true || n.get(e) >= 2; if (x.programme) PROGRAMMES.add(e); }
+  for (const x of soirees) if (x.affiche) { const e = empreinteAffiche(x.affiche); x.programme = x.afficheProgramme === true || n.get(e) >= 2 || afficheLueProgramme(path.join(ROOT, x.affiche)) /* panel tour 17 : texte lu « prog », « PROGRAMMATION », « before & after » */; if (x.programme) PROGRAMMES.add(e); }
   return soirees;
 }
 export const estProgramme = (rel) => !!rel && PROGRAMMES.has(empreinteAffiche(rel));

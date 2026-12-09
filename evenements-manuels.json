@@ -60,5 +60,43 @@
   ],
   "confiance": 1,
   "_note": "Corrigée le 08/12/2026 après le message de Nightcore Music au directeur : ils font hard techno, hard groove et hard bounce (pas techno, house ni trance) et le prix affiché (5 €) était faux. Infos : page Shotgun x-mas-party-by-nightcore (styles Hard Bounce, Hard Groove, Hard Techno), Oazis et Nightpass (dès 11 €, 21h-2h30, line-up). L'ancien texte de la veille web inventait des détails (psytrance, dub, house, after jusqu'à 9 h)."
+ },
+ {
+  "name": "New Year's Eve : Étoile Dinner Show",
+  "start": "2026-12-31T20:00:00+01:00",
+  "heure_inconnue": true,
+  "venue": "Twiga Monte-Carlo",
+  "city": "Monaco",
+  "address": "",
+  "url": "https://www.instagram.com/p/Dgft_sWBVwC/",
+  "lien_verifie": "https://www.instagram.com/p/Dgft_sWBVwC/",
+  "source_site": "Instagram",
+  "price": null,
+  "instagram": [
+   "twigamontecarlo"
+  ],
+  "tags": [],
+  "accroche": "Le Twiga Monte-Carlo fête le dernier soir de l'année avec son dîner-spectacle Étoile.",
+  "description": "Réveillon du 31 décembre au Twiga Monte-Carlo : dîner-spectacle Étoile. L'heure et le prix ne sont pas encore annoncés.",
+  "_note": "Panel tour 17 (lot données) : annoncé par @twigamontecarlo le 3 décembre 2026 (publication Dgft_sWBVwC : « New Year's Eve | Twiga Monte-Carlo | Étoile Dinner Show, December 31st »). Rien d'autre n'est repris."
+ },
+ {
+  "name": "2027 New Year Party",
+  "start": "2026-12-31T22:00:00+01:00",
+  "end": "2027-01-01T06:00:00+01:00",
+  "venue": "Bulldog Pompei",
+  "city": "Nice",
+  "address": "16 rue de l'Abbaye, 06300 Nice",
+  "url": "https://www.instagram.com/p/DgfrwN_oLsy/",
+  "lien_verifie": "https://www.instagram.com/p/DgfrwN_oLsy/",
+  "source_site": "Instagram",
+  "price": null,
+  "instagram": [
+   "bulldogpompeipub"
+  ],
+  "tags": [],
+  "accroche": "Le Bulldog Pompei ouvre exceptionnellement de 22 h à 6 h pour passer à 2027, avec un live set DJ.",
+  "description": "Soirée du Nouvel An au Bulldog Pompei, dans le Vieux-Nice : ouverture exceptionnelle de 22 h à 6 h, live set DJ. Le prix n'est pas annoncé.",
+  "_note": "Panel tour 17 (lot données) : annoncée par @bulldogpompeipub le 3 décembre 2026 (publication DgfrwN_oLsy : « Jeudi 31 Décembre, ouverts de 22h à 6h, live set »). Adresse : contenus/lieux-manuels.json."
  }
 ]

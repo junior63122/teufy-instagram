@@ -2,6 +2,7 @@
 // alors que l'affiche ou la source le nomme, « Reggae Lovers 06 présente »). Sans IA : « X présente », « X presents »,
 // « organisé par X », « by X » dans le titre, la description ou le texte lu sur l'affiche (Tesseract, contenus/affiches-dates-lues.json).
 // Jamais deviné : un nom qui n'est pas écrit tel quel n'est pas repris ; dans le doute, rien.
+import { contexteComptes } from './comptes.mjs';
 const sansAccent = (x) => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const VIDES = /^(?:on|nous|il|elle|ils|elles|qui|que|ce|cette|ceci|cela|ca|voici|la ville|la mairie|teufy|l'equipe|le club|le bar|le lieu|la soiree|la nuit|this|we|he|she|they|it|who|and|et|ou|the|le|la|les|un|une|des|du|de|a|en|avec|pour|par|sur|chez|tout|toute|tous|all|new|nouvelle|nouveau|edition|soiree|party|night|event|evenement)$/;
 // Mots trop courants pour confirmer un nom lu sur une affiche (styles, fêtes, mots de soirée).
@@ -97,7 +98,17 @@ export function compteDuNom(compte, nom) {
  *  - Sans nom écrit, le compte du lieu n'est pas crédité quand la source nomme d'abord un autre compte (RFM Party 80 : « rfmfrance »
  *    puis « zenithdetoulon » ; la salle n'est pas le producteur de la tournée).
  */
-export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes = [], compteLieu = '', lieu = '', soiree = '' } = {}) {
+// Panel tour 17 (régression du tour 16 : 6 organisateurs de moins pour Google) : quand le lieu n'est plus crédité parce que la source
+// nomme d'abord un autre compte, ce premier compte (corrigé par contenus/comptes-corrections.json) est crédité s'il est VÉRIFIÉ
+// (contenus/comptes-verifies.json, ok) ou suivi : « pandaevents » → @pandaevents06, Panda Events, pour Mungo's Hi-Fi au 109.
+// Un compte non vérifié n'est jamais affiché (règle du directeur : on ne tague que des comptes vérifiés) : rien, comme avant.
+export function compteVerifie(h) {
+  const x0 = String(h || '').trim().replace(/^@/, '').toLowerCase(); if (!x0) return null;
+  const { cache, corr, surs } = contexteComptes();
+  const x = String(corr[x0] || x0).toLowerCase(), v = cache[x];
+  return v?.ok || surs.has(x) ? { compte: x, nom: v?.ok && v.nom && compteDuNom(x, v.nom) ? String(v.nom).trim() : '' } : null;
+}
+export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes = [], compteLieu = '', lieu = '', soiree = '', verifie = compteVerifie } = {}) {
   const net = (c) => String(c || '').trim().replace(/^@/, '').toLowerCase();
   const n = String(nom || '').trim();
   if (n) return { organisateur: n, instagram: [compte, ...comptes].map(net).find((c) => c && compteDuNom(c, n)) || '' };
@@ -105,6 +116,9 @@ export function creditOrganisateur({ nom = '', compte = '', comptes = [], nommes
   const duLieu = (x) => !!x && (x === net(compteLieu) || (String(lieu || '').trim().length >= 3 && compteDuNom(x, lieu)));
   // Le premier compte nommé est celui d'un artiste de la soirée (« bencartermusic » pour Ben Carter) : il ne remplace pas le lieu.
   const artiste = (x) => String(soiree || '').trim().length >= 3 && compteDuNom(x, soiree);
-  if (c && duLieu(c) && l.length && l[0] !== c && !duLieu(l[0]) && !artiste(l[0])) return { organisateur: '', instagram: '' };
+  const v0 = l.length ? verifie(l[0]) : null, premier = v0?.compte || l[0];
+  // Lieu associé dans le titre (« Aztek X Club Sonore X Playa Chica ») : partenaire nommé de la soirée, il reste crédité.
+  const associe = (x) => String(soiree || '').split(/\s+[x×]\s+/i).length > 1 && String(soiree).split(/\s+[x×]\s+/i).some((p) => compteDuNom(x, p));
+  if (c && duLieu(c) && !associe(c) && l.length && premier !== c && !duLieu(premier) && !artiste(premier)) return v0 ? { organisateur: v0.nom, instagram: v0.compte } : { organisateur: '', instagram: '' };
   return { organisateur: '', instagram: c };
 }
