@@ -4633,7 +4633,10 @@
       "price": null,
       "tags": [
         "Créatif",
-        "Ludique"
+        "Ludique",
+        "artistique",
+        "créatif",
+        "convivial"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -4643,7 +4646,8 @@
         "lesaperosartistiques"
       ],
       "lien_verifie": "https://www.instagram.com/reel/DgfgoGgt55i/",
-      "styles_web": true
+      "styles_web": true,
+      "offres": []
     },
     {
       "source": "web",
