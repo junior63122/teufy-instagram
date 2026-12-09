@@ -3145,6 +3145,7 @@
    "@media (max-width:759px) || .lieux-tard.fiches",
    " || .fiche-lieu.lieu-sans-visuel",
    " || .fiche-lieu.lieu-sans-visuel>.fiche-corps",
+   " || .fiche-lieu.lieu-entete.lieu-sans-visuel",
    " || .fiches:not(.fiches-tendance)>.fiche-lieu",
    "@media(min-width:760px) || .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans:has(>.vtypo)",
    "@media(min-width:760px) || .grille>.carte:not(.solo-large):not(.vedette)>.affiche.sans>.vtypo",
