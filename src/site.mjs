@@ -1854,11 +1854,10 @@ function vignetteIllustration(s, base = '', lang = 'fr') {
 // 08/12/2026 (panel tour 5, cas Ben Carter au Dix-Huit) : la soirée n'a pas de photo du lieu à son nom (son compte Instagram
 // est celui de l'organisateur), mais le LIEU a la sienne (site/lieux/<compte du lieu>-couv.jpg, à côté de son logo) : c'est
 // une vraie photo du sujet, elle passe devant toute image générique.
-// Panel tour 12 (Ben Carter au Dix-Huit en carte « HOUSE ») : la lecture automatique prenait le logo du club, accroché au mur
-// derrière l'équipe, pour le texte d'une affiche. Photos du lieu relues à l'œil (09/12/2026), reconnues par fichier et taille.
-export const PHOTOS_LIEU_VUES = new Set(['site/lieux/ledixhuit_nice-couv.jpg|214055', 'site/lieux/ledixhuit_nice-couv2.jpg|214055']);
+// Panel tour 12 (Ben Carter au Dix-Huit en carte « HOUSE ») : la lecture automatique prenait l'enseigne du club, derrière
+// l'équipe, pour le texte d'une affiche ; une photo validée à l'œil (lot données, photos-lieux.mjs) compte comme relue.
 const photoRelue = (x) => { const f = path.join(ROOT, x); if (!existsSync(f) || !existsSync(f.replace(/\.jpg$/, '-800.webp')) || photoLieuRefusee(x)) return false;
-  return TEXTE_PHOTOS[`v2|${x}|${statSync(f).size}`] === false || PHOTOS_LIEU_VUES.has(`${x}|${statSync(f).size}`); };
+  return TEXTE_PHOTOS[`v2|${x}|${statSync(f).size}`] === false || !!photoLieuValidee(x); };
 // Compte Instagram du lieu relevé (contenus/comptes-lieux.json : « dix huit » → ledixhuit_nice) quand le lieu n'a pas de logo.
 let COMPTES_LIEUX = null;
 const compteDuLieu = (s) => { COMPTES_LIEUX ||= lire(path.join(ROOT, 'contenus', 'comptes-lieux.json'), {}); const k = cleNomLieu(s.lieu || ''); const c = k && k.length >= 3 ? COMPTES_LIEUX[k] : '';
