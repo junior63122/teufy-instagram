@@ -56,6 +56,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
         let evs = source === 'bizouk' && !fixturesDir ? await soireesBizouk(html, url)
           : source === 'allevents' && !fixturesDir ? await soireesAllevents(html, url, aeVus, aeNouvelles)
           : source === 'xceed' && !fixturesDir ? await soireesXceed(html, url)
+          : source === 'le109' && !fixturesDir ? await soireesLe109(html, url)
           : extractEvents(html, { source, baseUrl: url });
         if (source === 'eventbrite' && !fixturesDir) evs = await heuresEventbrite(evs, vus, nouvelles);
         report.push({ source, url, evenements: evs.length });
@@ -382,6 +383,65 @@ export async function soireesXceed(html, url, { lire = fetchHtml, pause = 1000, 
     try { for (const e of await tache) if (Date.parse(e.start) > now - 6 * 3600e3) evs.push({ ...e, url: e.url || u }); } catch { /* fiche indisponible : relue au passage suivant */ }
   }
   return dedupe(evs);
+}
+
+// Le 109 (pôle de cultures contemporaines de la Ville de Nice, qui abrite le Frigo 16), 09/12/2026, panel tour 9 : Brodinski et
+// Mungo's Hi Fi n'avaient qu'une vignette de Ticketmaster d'une autre soirée (150 px, « Bébé à tout prix ! »). La page
+// « programmation » de chaque soirée sur le site officiel donne son affiche en grand (/files/…), sa date, son heure, son prix et
+// son lien « Réserver ». Site public sans robots.txt restrictif ; une page à la fois. Expositions et journées (sans heure de
+// soirée) écartées, comme tout ce qui n'a pas lieu au Frigo 16 (spectacles, résidences).
+const MOIS_LE109 = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+const sansAccentS = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '');
+const decode = (s) => String(s || '').replace(/&amp;/g, '&').replace(/&#0?39;|&rsquo;|&#8217;/g, '’').replace(/&quot;/g, '"').replace(/&ocirc;/g, 'ô').replace(/&eacute;/g, 'é').replace(/&nbsp;/g, ' ');
+/** Heure de Paris → ISO avec le bon décalage (hiver +01:00, été +02:00). */
+export function isoParis(a, m, j, h, mi = 0) {
+  const t = Date.UTC(a, m - 1, j, h, mi);
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(t)).map((x) => [x.type, x.value]));
+  const dec = (Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute) - t) / 60e3;
+  return new Date(t - dec * 60e3).toISOString();
+}
+export const liensLe109 = (html) => [...new Set([...String(html || '').matchAll(/href=["'](?:https:\/\/le109\.nice\.fr)?(\/programmation\/[a-z0-9-]+)["']/g)].map((m) => `https://le109.nice.fr${m[1]}`))];
+/** Une page « programmation » du 109 → soirée (ou null : exposition, journée, page sans date ni heure). */
+export function soireeLe109(html, url) {
+  const h = String(html || '');
+  const titre = decode(h.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i)?.[1] || '');
+  const texte = decode(h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, '\n')).replace(/[ \t]+/g, ' ');
+  const d = sansAccentS(texte).toLowerCase().match(/(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\s+(\d{1,2})(?:er)?\s+([a-z]+)\s+(\d{4})\s+a\s+(\d{1,2})h(\d{2})?/);
+  if (!titre || !d) return null;
+  const mois = MOIS_LE109.indexOf(d[2]) + 1, heure = +d[4];
+  if (!mois || (heure < 19 && heure >= 6)) return null; // concert de l'après-midi, atelier, visite : pas une soirée
+  const name = titre.replace(/\s*\|.*$/, '').replace(/\s+-\s+(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b.*$/i, '').trim();
+  // Seulement les nuits du Frigo 16 (le club du 109) : pas les spectacles, sorties de résidence ni ouvertures d'atelier du pôle.
+  if (!name || !/frigo\s*16/i.test(`${name}\n${texte}`)) return null;
+  const start = isoParis(+d[3], mois, +d[1], heure, +(d[5] || 0));
+  // Heure de fin écrite dans le texte (« De 20h à 04h ») : le lendemain si elle est avant l'heure de début.
+  const f = sansAccentS(texte).toLowerCase().match(/\bde\s+(\d{1,2})h(?:\d{2})?\s+a\s+(\d{1,2})h(\d{2})?/);
+  let end = '';
+  if (f && +f[1] === heure) { const fin = Date.parse(isoParis(+d[3], mois, +d[1], +f[2], +(f[3] || 0))); end = new Date(fin <= Date.parse(start) ? fin + 864e5 : fin).toISOString(); }
+  const prix = texte.match(/[àa] partir de\s*(\d+(?:[.,]\d{1,2})?)\s*€/i)?.[1];
+  const og = h.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] || '';
+  const fichier = og.split('/').slice(-2).join('/');
+  // L'affiche entière (/files/…), pas la vignette recadrée 600x315 de l'aperçu de partage.
+  const grande = fichier && h.match(new RegExp(`https://le109\\.nice\\.fr/files/${fichier.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`))?.[0];
+  const reserver = decode(h.match(/<a[^>]+href=["'](https:\/\/[^"']+)["'][^>]*>\s*R[ée]server\s*</i)?.[1] || '');
+  return {
+    source: 'le109', name, start, ...(end ? { end } : {}),
+    venue: 'Le 109 – Frigo 16', city: 'Nice',
+    url, image: grande || (/^https:\/\//.test(og) ? og : ''), price: prix ? Number(prix.replace(',', '.')) : null, tags: [], description: '',
+    affiche_du_lieu: true, ...(reserver ? { offres: [{ plateforme: new URL(reserver).hostname.replace(/^www\./, ''), url: reserver, ...(prix ? { prix: Number(prix.replace(',', '.')) } : {}) }] } : {}),
+  };
+}
+const file109 = { p: Promise.resolve(), n: 0 };
+export async function soireesLe109(html, url, { lire = fetchHtml, pause = 1000, max = 25, now = Date.now() } = {}) {
+  const evs = [];
+  for (const u of liensLe109(html)) {
+    if (file109.n >= max) break;
+    file109.n++;
+    const tache = file109.p.then(async () => { await attendre(pause); return soireeLe109(await lire(u, 2), u); });
+    file109.p = tache.catch(() => {});
+    try { const e = await tache; if (e && Date.parse(e.start) > now - 6 * 3600e3) evs.push(e); } catch { /* page indisponible : relue au passage suivant */ }
+  }
+  return evs;
 }
 
 // Pages de billetterie d'une autre région (Occitanie : rubrique du site seulement, jamais sur Instagram).

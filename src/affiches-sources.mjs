@@ -35,3 +35,26 @@ export function imageDePartage(html, base) {
   if (!/^https?:/.test(u) || /logo|favicon|default|placeholder|share-default|opengraph-default/i.test(u)) return '';
   return u;
 }
+
+/** Image d'un événement schema.org (JSON-LD) de la page dont le nom est celui de la soirée (09/12/2026, panel tour 9 : la page
+ *  du Grimaldi Forum pour Dirty Deep n'a pas d'og:image mais donne l'image officielle dans ses données Event). */
+export function imageEvenementJsonLd(html, nom, base) {
+  for (const m of String(html || '').matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let d; try { d = JSON.parse(m[1].trim()); } catch { continue; }
+    const liste = [d].flat().flatMap((x) => (x && x['@graph'] ? x['@graph'] : [x]));
+    for (const x of liste) {
+      if (!x || !/Event$/.test([x['@type']].flat().join(' ')) || !nomSurLaPage(x.name, nom)) continue;
+      const img = [x.image].flat()[0], src = typeof img === 'string' ? img : img?.url;
+      let u; try { u = new URL(String(src || ''), base).href; } catch { continue; }
+      if (/^https?:/.test(u) && !/logo|favicon|default|placeholder/i.test(u)) return u;
+    }
+  }
+  return '';
+}
+
+/** Soirée à (re)chercher : sans image, ou listée par la dernière construction comme encore sans affiche ni photo (son image
+ *  avait été écartée : vignette floue, affiche d'une autre soirée). */
+export function aChercher(e, sansImageSite = [], jour = (x) => String(x.start || '').slice(0, 10)) {
+  if (!e.image) return true;
+  return sansImageSite.some((x) => x && x.nom === e.name && x.jour === jour(e));
+}

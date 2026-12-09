@@ -397,6 +397,9 @@ export function fusionner(liste) {
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le
     // site) : son nom et son affiche l'emportent, le reste (heure, prix, billetterie) est complété par l'autre source.
     if (autre.par_le_lieu && !garde.manuel) { garde.name = autre.name; if (autre.image) garde.image = autre.image; garde.par_le_lieu = true; }
+    // Affiche en grand de la page officielle du lieu (Le 109, panel tour 9) : elle remplace l'image d'une billetterie ou de la
+    // recherche (vignette 150 px d'une autre soirée pour Brodinski) ; le nom, l'heure et la billetterie restent ceux de la fiche.
+    if (autre.affiche_du_lieu && autre.image && !garde.manuel) { garde.image = autre.image; garde.affiche_du_lieu = true; }
     // Post Instagram d'un club fusionné avec la billetterie de ce club : le lieu (et son adresse) est celui de la billetterie,
     // jamais le lieu deviné à partir du post (panel tour 3, Cerrone au « Monte Carlo Bay » au lieu du Jimmy'z).
     const t = garde.manuel ? null : billetterieDuClub(garde, autre);

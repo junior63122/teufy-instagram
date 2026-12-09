@@ -94,6 +94,10 @@
    "https://xceed.me/fr/saint-tropez/events",
    "https://xceed.me/fr/toulon/events"
   ],
+  "le109": [
+   "https://le109.nice.fr/"
+  ],
+  "_note_09_12": "Panel tour 9 (09/12/2026) : Le 109 / Frigo 16 (site de la Ville de Nice) lu page par page (programmation) : affiche officielle en grand, date, heure, prix, lien Réserver. Le High Club refuse les robots (HTTP 403) et L'Antre n'a pas de site : non lus. Resident Advisor interdit les robots d'IA dans son robots.txt : non lu.",
   "_note_08_12": "Réparation du 08/12/2026 : allevents lu par ses pages « parties » (Nice = nice-fr ; Toulon et Saint-Raphaël n'ont plus de page, la Seyne couvre le Var ouest) puis la fiche de chaque soirée ; Bizouk aussi par sa page région PACA. Shotgun (vérification anti-robot Vercel) et Eventbrite (refus HTTP 405 des serveurs de GitHub) ne sont pas contournés : Eventbrite passe par son API officielle (src/api-billetteries.mjs).",
   "_note_20_11": "Billetteries ajoutées le 20/11/2026 (concerts, festivals, soirées). Chacune est testée chaque jour par outils/veille-technique.mjs : une source qui ne donne plus rien est réparée ou remplacée."
  },

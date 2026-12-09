@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { igConfig, businessDiscovery } from '../src/instagram.mjs';
 import { annonceLaDate } from '../src/site.mjs';
-import { codePost, pageEvenement, imageDePartage, nomSurLaPage } from '../src/affiches-sources.mjs';
+import { codePost, pageEvenement, imageDePartage, nomSurLaPage, imageEvenementJsonLd, aChercher } from '../src/affiches-sources.mjs';
 import { fetchHtml } from '../src/sources.mjs';
 import { photoLieuRefusee } from '../src/photos-lieux.mjs';
 
@@ -37,7 +37,10 @@ const AI = lire('contenus/affiches-instagram.json', {});
 const aVenir = (l) => soirees.filter((e) => normLieu(l.nom).length >= 3 && (normLieu(e.venue) === normLieu(l.nom) || normLieu(e.venue).startsWith(normLieu(l.nom))));
 // 1. Les comptes Instagram liés aux soirées SANS image (organisateur, lieu) : leur publication qui annonce la date est
 //    presque toujours l'affiche. 2. Les lieux qui ont des soirées à venir. 3. Les données les plus anciennes.
-const sansImage = soirees.filter((e) => !e.image);
+// 09/12/2026 (panel tour 9) : aussi les soirées dont l'image a été écartée à la dernière construction (contenus/soirees-sans-image.json :
+// vignette Ticketmaster d'une autre soirée, image floue) ; avant, elles n'étaient jamais recherchées car elles avaient une « image ».
+const SANS_SITE = lire('contenus/soirees-sans-image.json', {}).sans_image || [];
+const sansImage = soirees.filter((e) => aChercher(e, SANS_SITE, (x) => jourParis(x.start)));
 
 const comptesSoirees = new Map();
 // Seulement des comptes vérifiés qui correspondent à la soirée (jamais l'affiche d'un compte deviné, 12/11/2026).
@@ -110,7 +113,7 @@ for (const e of sansImage.filter((x) => pageEvenement(x.url)).slice(0, Number(pr
   if (AI[cle] && existsSync(path.join(ROOT, AI[cle].fichier))) continue;
   let html = '';
   try { html = await fetchHtml(e.url, 1); } catch { continue; }
-  const img = nomSurLaPage(html, e.name) ? imageDePartage(html, e.url) : '';
+  const img = nomSurLaPage(html, e.name) ? imageDePartage(html, e.url) || imageEvenementJsonLd(html, e.name, e.url) : '';
   if (!img) continue;
   const f = path.join(ROOT, 'site', 'affiches', `${h(img.split('?')[0])}.jpg`);
   if (existsSync(f) || await telecharger(img, f)) { for (const w of [480, 800, 1080]) webp(f, w); AI[cle] = { fichier: path.relative(ROOT, f), source: new URL(e.url).hostname.replace(/^www\./, ''), soiree: e.name, page: e.url, le: new Date().toISOString() }; nAffiches++; nPages++; }

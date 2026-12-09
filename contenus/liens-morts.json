@@ -22,6 +22,16 @@
       "domaine": "highclubnice.com",
       "le": "2026-12-08",
       "source": "panel concurrents, tour 3 ; vérifié : réponse DNS NXDOMAIN (dns.google et Cloudflare), alors que highclub.fr existe"
+    },
+    {
+      "domaine": "cotedazurdream.com",
+      "le": "2026-12-09",
+      "source": "panel tour 9 (lot données) ; vérifié : réponse DNS NXDOMAIN (dns.google) ; source de la « Soirée Cannes-Series »"
+    },
+    {
+      "domaine": "lantre.com",
+      "le": "2026-12-09",
+      "source": "panel tour 9 (lot données) ; vérifié : redirige vers lantre.pl, revendeur Apple en Pologne, sans rapport avec L'Antre de Nice (qui n'a pas de site, seulement Instagram et Shotgun)"
     }
   ]
 }
