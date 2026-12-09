@@ -107,7 +107,7 @@ test('panel14 8 : recherche « boîte ce soir » : les boîtes ouvertes ce soir'
   // En suggestions, la rubrique « Boîtes de nuit ouvertes ce soir » vient avant « Les soirées de ce soir ».
   const ordre = R.filter(([re]) => re.test('boite ce soir')).map((x) => x[2]);
   assert.equal(ordre[0], 'ce-soir/?type=club#lieux-ouverts');
-  assert.match(app, /get\('type'\); if \(\/\^\(club\|bar\|lgbt\)\$\/\.test\(ty \|\| ''\)\) document\.querySelector\(`\.filtre-types \[data-type-lieu="\$\{ty\}"\]`\)\?\.click\(\)/);
+  assert.match(app, /get\('type'\); if \(\/\^\(club\|bar\|lgbt\)\$\/\.test\(ty \|\| ''\)\) \(qs\(`\.jc-rubriques \[data-rubrique="\$\{ty\}s"\]`\) \|\| qs\(`\.filtre-types \[data-type-lieu="\$\{ty\}"\]`\)\)\?\.click\(\)/); // panel tour 32 : par la barre « Je cherche » quand elle existe
 });
 
 test('panel14 9 : accessibilité : lien « source » lisible, titres de cartes entiers, lien d\'évitement vers les soirées', () => {
