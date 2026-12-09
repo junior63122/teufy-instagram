@@ -34,6 +34,10 @@ export function nomOrganisateurPlausible(n) {
 const RE_PRESENTE = /(?:^|[\n|•·:.!?]\s*|\s[-–—]\s)([A-Z0-9À-Ý@][^\n|•·:.!?]{1,40}?)\s+(?:pr[ée]sentent|pr[ée]sente|presents|present|PR[ÉE]SENTENT|PR[ÉE]SENTE|PRESENTS?)\b/gu;
 // Panel tour 16 : « Une soirée présentée par Reggae Lovers 06 » (Eventbrite) compte comme « organisé par ».
 const RE_ORGANISE = /\b(?:organis[ée]e?s?|pr[ée]sent[ée]e?s?)\s+par\s+([A-Z0-9À-Ý@][^\n,;.!?()]{1,40})/giu;
+// Panel tour 22 (XMASROC au Castelroc : « Organisateurs : Le Castelroc & Munegu Infinity Events » en fin de page Eventbrite,
+// fiche « Organisateur non précisé ») : la ligne « Organisateur(s) : X », « Organizer: X », « Organisé par : X » nomme l'organisateur
+// (le premier nommé d'une liste, comme pour « présentent »).
+const RE_ORGANISATEURS = /(?:^|\n|[.!?]\s)\s*(?:organisateurs?|organisatrices?|organizers?|organisers?|organis[ée]e? par)\s*:\s*([\p{Lu}\p{N}@][^\n]{1,60})/giu;
 // « by X » seulement après un mot de soirée (« X-Mas Party by Nightcore ») : « Coldplay Tribute by Coldshivers » nomme le groupe.
 const RE_BY = /\b(?:party|soir[ée]e|night|rave|session|sessions|edition|showcase|club|takeover|nite)\s+(?:by|par)\s+([A-Z0-9À-Ý@][\w'’&.\- ]{1,30}?)(?=\s*(?:$|[\n,;:!?()|•\-–—]|\s(?:au|at|à|a|@|le|la|les|du|de|pour|for)\b))/giu;
 
@@ -76,6 +80,7 @@ export function organisateursDuTexte(texte, { titre = false } = {}) {
   // Panel tour 16 (Brodinski : « PANDA EVENTS, LE 109 ET LA VILLE DE NICE PRÉSENTENT ») : une liste de co-organisateurs donne le
   // premier nommé ; un nom écrit tout en capitales sur l'affiche est remis en casse normale (« Panda Events »).
   const ajoute = (n) => { for (const brut of [n, String(n || '').split(/\s*,\s*|\s+(?:et|and|&)\s+/i)[0]]) { const x = casseNom(propre(brut)); if (nomOrganisateurPlausible(x)) { if (!out.some((y) => sansAccent(y) === sansAccent(x))) out.push(x); return; } } };
+  for (const m of t.matchAll(RE_ORGANISATEURS)) ajoute(m[1]);
   for (const m of t.matchAll(RE_ORGANISE)) ajoute(m[1]);
   for (const m of t.matchAll(RE_PRESENTE)) ajoute(m[1]);
   for (const m of t.matchAll(RE_COLLECTIF)) ajoute(m[1]);

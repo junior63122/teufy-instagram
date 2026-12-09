@@ -35,7 +35,8 @@ test('panel19 2 : /after/ dans l\'ordre des dates, visuel d\'abord seulement à 
   const knetAff = AFF({ id: 'autre-2026-12-13', jour: '2026-12-13', debut: '2026-12-13T05:00:00.000Z' });
   assert.deepEqual(ordreAfter([nye, ap, knet, knetAff]).map((x) => x.id), ['autre-2026-12-13', 'knet-2026-12-13', 'nye-2026-12-31', 'after-nye-2027-01-01']);
   assert.ok(regles('.after-liste .carte .quand-long').some((d) => /display:block!important/.test(d)), 'la date est visible sur toutes les cartes de /after/');
-  assert.match(site, /<div class="grille compacte after-liste">\$\{ordreAfter\(S\)/);
+  // Panel tour 22 : l'ordre des dates (ordreAfter) est gardé ; seule la 1re carte avec visuel passe en tête (visuelEnPremier).
+  assert.match(site, /<div class="grille compacte after-liste">\$\{visuelEnPremier\(ordreAfter\(S\)\)/);
 });
 
 test('panel19 3 : 1re carte de chaque jour avec visuel : /ce-soir/, deux jours ouverts ensemble ; billet texte compact sur ordinateur', () => {
