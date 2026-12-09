@@ -32,7 +32,12 @@ async function telecharger(url, f) {
 const webp = (f, l) => spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', f, '-vf', `scale='min(${l},iw)':-2`, '-c:v', 'libwebp', '-quality', '80', f.replace(/\.jpg$/, `-${l}.webp`)]);
 
 const LN = lire('contenus/lieux-nuit.json', { lieux: [], insta: {} }); LN.insta ||= {};
-const lieux = [...(LN.lieux || []), ...(lire('contenus/lieux-manuels.json', { lieux: [] }).lieux || [])].filter((l) => l.instagram);
+// Panel tour 21 : aussi les restaurants partenaires (/restaurants/) et les adresses pour manger tard (/manger-tard/) qui ont un
+// compte Instagram confirmé (jamais un compte deviné) : leurs photos sont relevées, puis montrées seulement une fois validées à l'œil.
+const { adressesAPhotographier } = await import('../src/photos-lieux.mjs');
+const { compteVerifie } = await import('../src/organisateur-texte.mjs');
+const lieux = [...(LN.lieux || []), ...(lire('contenus/lieux-manuels.json', { lieux: [] }).lieux || []),
+  ...adressesAPhotographier({ partenaires: lire('contenus/partenaires-infos.json', {}), tardifs: [...(lire('contenus/nuit-tardive.json', { lieux: [] }).lieux || []), ...(lire('contenus/nuit-tardive-manuels.json', { lieux: [] }).lieux || [])], verifie: (c) => !!compteVerifie(c) })].filter((l) => l.instagram);
 const soirees = [...(lire('evenements-web.json', {}).evenements || []), ...lire('evenements-manuels.json', [])].filter((e) => e.start && Date.parse(e.start) > now - 6 * 3600e3 && Date.parse(e.start) < now + 45 * 864e5);
 const AI = lire('contenus/affiches-instagram.json', {});
 const aVenir = (l) => soirees.filter((e) => normLieu(l.nom).length >= 3 && (normLieu(e.venue) === normLieu(l.nom) || normLieu(e.venue).startsWith(normLieu(l.nom))));

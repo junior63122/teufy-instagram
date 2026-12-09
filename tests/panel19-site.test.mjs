@@ -129,5 +129,5 @@ test('panel19 9 : bandeau de langue jamais coupé au texte 200 % ; « Ailleurs e
   const glow = S({ id: 'glow-2026-12-18', jour: '2026-12-18', debut: '2026-12-18T20:00:00.000Z', ville: 'Montpellier', zone: 'occitanie' });
   const xmas = S({ id: 'xmas-2026-12-12', jour: '2026-12-12', debut: '2026-12-12T20:00:00.000Z', heureInconnue: true, ville: 'Béziers', zone: 'occitanie' });
   assert.deepEqual(ordreParJours([glow, xmas], { afficheDabord: true }).map((x) => x.id), ['xmas-2026-12-12', 'glow-2026-12-18']);
-  assert.match(site, /ailleurs: ordreParJours\(\[\.\.\.sf, \.\.\.so\]/);
+  assert.match(site, /ailleurs: \[\] \/\* panel tour 21/); // panel tour 21 : plus de bloc hors zone sur les pages Côte d'Azur
 });

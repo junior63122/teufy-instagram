@@ -174,3 +174,23 @@ export function organisateurPublic(e = {}) {
   if (src === `ville de ${v}` || src === `mairie de ${v}`) return e.price === 0 && ESPACE_PUBLIC.test(`${e.venue || ''}`) ? nomVille : '';
   return '';
 }
+
+// --- Panel tour 21 (lot données) : le club en tête du titre ---------------------------------------------------------------
+// « Jimmy'z Monte-Carlo – Friday Night DJ Set (DJ Karl Hannaberg) » (site officiel du lieu, Monte-Carlo SBM) restait
+// « Organisateur non précisé » : quand le titre COMMENCE par le nom du lieu de la soirée (suivi d'un tiret, d'un deux-points ou
+// d'une barre), c'est la soirée du lieu, écrite comme telle par la source : le lieu est crédité (nom tel qu'écrit dans la source).
+// Jamais pour un titre qui cite le lieu ailleurs (« X au Quartier du Poulpe », « XMASROC … au Castelroc » : la salle n'est pas
+// forcément l'organisatrice), ni pour une annonce d'agrégateur (Allevents, Eventbrite : panel tour 11).
+const cleLieuTitre = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, ' ').trim();
+export function lieuEnTeteDuTitre(e = {}, { agregateur = false } = {}) {
+  if (agregateur) return '';
+  const lieu = String(e.venue || '').split(/\s+[–—|]\s+|\s+-\s+|,/)[0].trim();
+  const k = cleLieuTitre(lieu); if (k.replace(/ /g, '').length < 4) return '';
+  const brut = String(e.name || e.nom || '');
+  const m = brut.match(/^(.+?)\s*(?:[–—|:]|\s-\s)/u); if (!m) return '';
+  // Le lieu peut être écrit plus court par la fiche du lieu (« Jimmy’z ») que par le titre (« Jimmy'z Monte-Carlo ») : la tête du
+  // titre commence par le nom du lieu (mot entier) ; le nom crédité est alors celui du titre, tel qu'écrit par la source.
+  const tete = cleLieuTitre(m[1]), k2 = k.replace(/^(?:le|la|les|l) /, '');
+  if (tete === k || tete === k2) return lieu;
+  return (tete.startsWith(`${k} `) || (k2.length >= 4 && tete.startsWith(`${k2} `))) && m[1].trim().split(/\s+/).length <= 4 ? m[1].trim() : '';
+}
