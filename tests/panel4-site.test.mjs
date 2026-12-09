@@ -150,7 +150,7 @@ test('panel4 : le brouillon d\'envoi de soirée demande la date, le lien de bill
   assert.match(site, /name="date" type="date"/);
   assert.match(site, /name="billetterie" type="url"/);
   assert.match(site, /name="affiche" type="url"/);
-  assert.match(app, /\.\.\.lignesExtra\(f\)/);
+  assert.match(app, /\.\.\.lignesExtra\(f[,)]/); // panel tour 24 : + motif déjà en tête du message
   // Le message préparé reprend chaque champ rempli, avec son libellé.
   const champ = (lib, v) => ({ querySelector: (q) => (q === 'span' ? { textContent: lib } : { value: v }) });
   const f = { querySelectorAll: () => [champ('Date de la soirée', '2026-12-20'), champ('Lien de billetterie', 'https://shotgun.live/x'), champ("Lien de l'affiche (Instagram, Drive…)", '')] };

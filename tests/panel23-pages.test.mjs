@@ -88,7 +88,8 @@ test('panel23 4 : pages en anglais : une seule écriture des heures (« 4 am »,
 test('panel23 5 : ordinateur : grille de soirées tassée en colonnes (plus de trou sous une carte courte), sans étirer de carte', () => {
   assert.match(app, /const tasser = \(g\) => \{/);
   assert.match(app, /g\.style\.gridAutoRows = '1px'; g\.style\.rowGap = '0px';/);
-  assert.match(app, /c\.style\.gridRowEnd = `span \$\{Math\.max\(1, Math\.ceil\(c\.offsetHeight \+ ecart\)\)\}`/);
+  // Panel tour 24 : chaque carte couvre sa hauteur réelle, placée sous la précédente de sa colonne (écart compris) par planGrille.
+  assert.match(app, /c\.style\.gridRow = `\$\{t \+ 1\} \/ span \$\{h\}`; bas\[k\] = t \+ h;/);
   assert.match(app, /const completerRangees = \(\) => \{ completerRangees0\(\); document\.querySelectorAll\('main \.grille'\)\.forEach\(tasser\); \};/);
   assert.match(app, /contentvisibilityautostatechange/, 'une journée hors écran est tassée quand elle s\'affiche');
   assert.doesNotMatch(app.slice(app.indexOf('const tasser'), app.indexOf('const completerRangees = ')), /alignSelf = 'stretch'/);
@@ -102,10 +103,10 @@ test('panel23 6 : /ce-soir/ plus légère : les cartes de lieu n\'y répètent p
 });
 
 test('panel23 7 : « Corrige la fiche » : un motif au choix rend le message facultatif ; aucun dépôt de fichier sans serveur', () => {
-  for (const l of Object.values(MOTIFS_CONTACT)) { assert.equal(l[2].length, 6); assert.ok(l[3]); }
+  for (const l of Object.values(MOTIFS_CONTACT)) { assert.equal(l[2].length, 7); assert.ok(l[3]); } // panel tour 24 : + « Corriger une fiche »
   const f = champMotif('fr');
   assert.match(f, /<label class="large extra motif"><span>Ta demande<\/span><select name="motif"><option value="">Choisir \(facultatif\)<\/option>/);
-  assert.match(f, /<option>Corriger la date ou l&#39;heure<\/option>/);
+  assert.match(f, /<option data-cle="date">Corriger la date ou l&#39;heure<\/option>/);
   const h = P.pagePartenaire({ lang: 'fr', t, tr, base: '../', compte: '@teufy_official', T: { email: 'x@y.z' }, chemin: 'partenaires/', maj: '', partenaires: [] });
   assert.match(h, /<select name="motif">/);
   assert.doesNotMatch(h, /type="file"/, 'pas de dépôt de fichier : le site n\'a pas de serveur');
