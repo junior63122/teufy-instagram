@@ -139,7 +139,7 @@ test('panel16 10 : recherche « discoteca Monaco » : les clubs de Monaco ; un s
   assert.equal(A.clubsDeLaVille('discoteca'), null);
   assert.match(app, /if \(re\.test\(q\) && !\(cv && u === 'clubs-bars\/'\)[^\n]*\) lignes\.push\(/, 'plus de « Tous les clubs » générique à la place');
   // Panel tour 25 : la même page, filtrée sur les boîtes quand seul un mot de boîte est tapé (lienClubsVille : clubs-bars/?type=club#v-…).
-  assert.equal((app.match(/cv = clubsDeLaVille\(qv\); if \(cv\) \{ location\.href = `\$\{RACINE\}\$\{PRE\}\$\{lienClubsVille\(cv, qv\)\}`/g) || []).length, 2, 'Entrée y mène');
+  assert.match(app, /cv = clubsDeLaVille\(q\), u = cv \? lienClubsVille\(cv, q\)/, 'Entrée y mène'); assert.equal((app.match(/if \(allerRubrique\(/g) || []).length, 3); // panel tour 31 : allerRubrique
   assert.match(app, /const lienClubsVille = \(cv, q\) => `clubs-bars\/\$\{seulementClubs\(q\) \? '\?type=club' : ''\}#v-\$\{cv\.slug\}`;/);
   assert.match(css, /\.recherche input\[type=search\]:focus-visible,\.recherche input:focus-visible\{outline:none\}\n\.recherche:has\(input:focus-visible\)\{box-shadow:none\}/);
   assert.match(css, /footer p a\{min-height:32px;line-height:32px\}/);

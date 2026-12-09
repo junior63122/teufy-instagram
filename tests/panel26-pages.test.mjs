@@ -118,7 +118,7 @@ test('panel26 3 : formulaire : chaque lien présélectionne son motif, l\'erreur
   assert.deepEqual(F.champManquant({ nom: 'Zona', message: '', motif: 'date', aPreciser: P0 }), ['correction', 'message']);
   assert.equal(F.champManquant({ nom: 'Zona', message: '', motif: 'affiche', aPreciser: P0 }), null, 'un motif sans correction suffit (panel tour 23)');
   assert.equal(F.champManquant({ nom: 'Zona', message: "C'est 23h, pas 22h", motif: 'fiche', aPreciser: P0 }), null);
-  assert.match(app, /const manque = champManquant\(\{ nom: v\(c1\), message: v\(c2\), motif: cleChoisie\(\), aPreciser \}\);/);
+  assert.match(app, /const manque = champManquant\(\{ nom: v\(c1\), message: v\(c2\), motif: cleChoisie\(\), aPreciser(, soiree: [^}]*)? \}\);/);
   // Les phrases du formulaire partenaire disent quel champ manque, avec un exemple pour une correction.
   assert.match(site, /data-manque-nom="\$\{esc\(M\[0\]\)\}" data-manque-message="\$\{esc\(M\[1\]\)\}" data-manque-correction="\$\{esc\(M\[2\]\)\}" data-exemple="\$\{esc\(M\[3\]\)\}"/);
   assert.equal(MANQUE_CONTACT.fr[2], "Dis-nous ce qu'il faut corriger : écris-le dans le message.");

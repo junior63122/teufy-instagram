@@ -117,7 +117,7 @@ test('panel29 4 : « discoteca Monaco sabato » : les lieux ouverts samedi, jama
   const m = R.reponseRecherche('discoteca Monaco sabato', 'it');
   assert.deepEqual(m.oJ.map((o) => o.x.n).sort(), ['Sass Café', 'Twiga Monte-Carlo']); assert.ok(R.teteActive(m));
   assert.equal(m.pi.jour, '2026-12-12'); assert.ok(!m.lieux.some((x) => m.oJ.some((o) => o.x === x)), 'pas deux fois le même lieu');
-  assert.match(app, /if \(pi\?\.jour\) return pr; \/\/ panel tour 29/);
+  assert.match(app, /\/\/ panel tour 29[^\n]*\n\s*if \(pi\?\.jour\) return pr;/);
   assert.match(app, /\$\{lieuxDabord \? blocJour \+ blocLieux \+ blocSoirees/);
   // Ce soir (même jour) : les statuts de ce soir restent.
   assert.equal(R.reponseRecherche('club monaco', 'fr').pi.jour, undefined);

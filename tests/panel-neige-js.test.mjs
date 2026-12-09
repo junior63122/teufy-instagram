@@ -121,7 +121,7 @@ test('recherche : une rubrique tapée est proposée en premier et Entrée y mèn
   for (const [q, u] of [['restaurant', 'restaurants/'], ['restaurants', 'restaurants/'], ['festival', 'festivals/'], ['les festivals', 'festivals/'], ['manger', 'manger-tard/'], ['club', 'clubs-bars/'], ['les clubs', 'clubs-bars/'], ['bars', 'clubs-bars/'], ['discotheque', 'clubs-bars/'], ['ristorante', 'restaurants/']]) assert.equal(F.raccourciSeul(q, R), u, q);
   for (const q of ['techno club', 'festival jazz', 'barcelona', 'afterwork', 'jazz', '']) assert.equal(F.raccourciSeul(q, R), null, q);
   assert.equal(F.raccourcisRecherche('it').find(([re]) => re.test('festival'))[1], 'Festival');
-  assert.match(app, /raccourciSeul\(norm\(c\.value\)/);
+  assert.match(app, /if \(allerRubrique\(c\.value\)\) return;/); assert.match(app, /raccourciSeul\(q, RACCOURCIS\)/); // panel tour 31 : une seule fonction pour Entrée
 });
 
 test('recherche : « jazz » ne renvoie plus une soirée qui ne l\'affiche nulle part (mot-clé caché)', () => {
