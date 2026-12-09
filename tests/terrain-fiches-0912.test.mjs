@@ -112,10 +112,14 @@ test('7. Prix sans source : « dès 40 € » sans lien ni texte qui le donne n�
   assert.deepEqual(prixCitesDuTexte('prévente 120 € ou 25‑35 € ; 5 h du matin'), [120, 25, 35]);
 });
 
-test('8. Heure bouche-trou 18h00 contredite par le texte (Nouvel An ininterrompu, « de 21 h ») : heure non précisée, rien d’inventé', () => {
+test('8. Heure bouche-trou 18h00 contredite par le texte (Nouvel An ininterrompu, « de 21 h ») : l’heure écrite (une seule) ; sinon non précisée', () => {
   const nye = { source: 'web', name: 'Nouvel An ininterrompu', start: '2026-12-31T17:00:00.000Z', end: '2027-01-01T08:00:00.000Z', description: 'Le club fait vibrer la piste de 21 h jusqu’au lever du jour.' };
+  // Panel tour 30 (lot données) : une seule heure de début écrite par la source, le soir : c'est l'heure de la fiche.
   const r = heureDouteuse(nye);
-  assert.equal(r.heure_inconnue, true); assert.equal(r.start, nye.start); assert.equal(r.end, undefined);
+  assert.equal(r.heure_inconnue, undefined); assert.equal(r.start, '2026-12-31T20:00:00.000Z'); assert.equal(r.end, undefined);
+  // Deux heures différentes : rien n'est choisi, heure non précisée.
+  const deux = heureDouteuse({ ...nye, description: 'Before de 21 h, puis after dès 5 h.' });
+  assert.equal(deux.heure_inconnue, true); assert.equal(deux.start, nye.start); assert.equal(deux.end, undefined);
   assert.equal(heureDouteuse({ ...nye, description: 'Soirées DJ de 18 h à 23 h.' }).heure_inconnue, undefined);
   assert.equal(heureDouteuse({ ...nye, start: '2026-12-31T20:00:00.000Z' }).heure_inconnue, undefined);
   assert.equal(heureDouteuse({ ...nye, source: 'eventbrite' }).heure_inconnue, undefined);

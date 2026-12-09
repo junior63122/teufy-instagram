@@ -455,12 +455,12 @@ async function prepareSecours(j, id, erreur) {
   // 27/11/2026 : le carrousel du vendredi n'a pas trouvé 3 affiches officielles et le secours a publié un « Tague ton pote »,
   // format arrêté le jour même. Plus aucun format arrêté en secours : d'autres carrousels de soirées, puis le guide d'adresses.
   // 30/11/2026 : liste et ordre dans src/secours.mjs ; un genre déjà publié aujourd'hui par un autre créneau est sauté.
-  const { secoursPossibles, genresDuJour } = await import('./secours.mjs');
+  const { secoursPossibles, genresDuJour, libelleSecours } = await import('./secours.mjs');
   const deja = genresDuJour(path.join(ROOT, 'media'), jourParisDe(j.now), id);
   let derniere = erreur;
   for (const sl of secoursPossibles(j.slot, deja)) {
-    try { await prepare(sl, j.now, id); console.error(`::warning::[${id}] publié en secours : ${[sl.type, sl.variante].filter(Boolean).join(' ')}.`); return; }
-    catch (err) { console.error(`[${id}] secours ${sl.type} ${sl.variante} impossible : ${err.message}`); derniere = err; }
+    try { await prepare(sl, j.now, id); console.error(`::warning::[${id}] publié en secours : ${libelleSecours(sl)}.`); return; }
+    catch (err) { console.error(`[${id}] secours ${libelleSecours(sl)} impossible : ${err.message}`); derniere = err; } // contrôle du 09/12/2026 : « secours guide undefined »
   }
   throw derniere;
 }

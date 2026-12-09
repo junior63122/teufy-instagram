@@ -601,6 +601,9 @@ for (const l of LANGUES) Object.assign(TXT[l], PLUS_P6[l]);
 // Contrôle terrain du 09/12/2026 (/en/avantages/ : « Montre Teufy, c'est tout » traduit par « Teufy is all about it. », contresens ;
 // titre « Teufy perks » mais en-tête « Teufy Benefits ») : traductions écrites à la main, prioritaires sur le cache du robot.
 export const TRAD_FIXES = {
+  Service: { en: 'Service', it: 'Servizio', es: 'Servicio', zh: '服务', ar: 'خدمة' }, // panel tour 30 : catégorie de la vitrine des partenaires
+  // Panel tour 30 (lot données) : badge « Partenaire » d'un organisateur sur la fiche de sa soirée (même tournure que celui des lieux).
+  'Organisateur partenaire de Teufy : ça ne change ni le classement ni les informations affichées.': { en: 'Teufy partner organizer: this changes neither the ranking nor the information shown.', it: 'Organizzatore partner di Teufy: non cambia né la classifica né le informazioni mostrate.', es: 'Organizador socio de Teufy: no cambia ni la clasificación ni la información mostrada.', zh: 'Teufy 合作组织者：不影响排名，也不影响显示的信息。', ar: 'منظم شريك لتيوفي: لا يغيّر ذلك الترتيب ولا المعلومات المعروضة.' },
   'Avantages Teufy': { en: 'Teufy perks', it: 'Vantaggi Teufy', es: 'Ventajas Teufy', zh: 'Teufy 优惠', ar: 'مزايا Teufy' },
   'Les <em>avantages</em> Teufy': { en: 'Teufy <em>perks</em>', it: 'I <em>vantaggi</em> Teufy', es: 'Las <em>ventajas</em> Teufy', zh: 'Teufy <em>优惠</em>', ar: '<em>مزايا</em> Teufy' },
   '{n} offres en ce moment : ': { en: '{n} offers right now: ', it: '{n} offerte in questo momento: ', es: '{n} ofertas ahora mismo: ', zh: '目前有 {n} 个优惠：', ar: '{n} عروض حاليًا: ' },

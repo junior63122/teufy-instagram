@@ -30,7 +30,8 @@ for (const [i, s] of E.soirees.entries()) {
   if (/^https?:/.test(image)) {
     const f = path.join(dir, `${i}-${(s.id || 'soiree').replace(/[^a-z0-9-]/gi, '').slice(0, 40)}.jpg`);
     const res = await fetch(image, {signal: AbortSignal.timeout(20000)}).catch(() => null); // 03/12/2026 : sans délai, un serveur muet bloquait le passage
-    if (!res?.ok) continue; // pas d'affiche officielle : on n'invente pas d'image
+    // Contrôle du 09/12/2026 (affiche Eventbrite refusée en 403, soirée écartée sans un mot dans le journal) : la raison est écrite.
+    if (!res?.ok) { console.log(`Affiche « ${s.nom || s.id || 'soirée'} » non téléchargeable (${res ? `HTTP ${res.status}` : 'pas de réponse'}${(() => { try { return ` sur ${new URL(image).hostname}`; } catch { return ''; } })()}) : soirée retirée du carrousel.`); continue; } // pas d'affiche officielle : on n'invente pas d'image
     await writeFile(f, Buffer.from(await res.arrayBuffer()));
     image = path.relative(path.join(STUDIO, 'public'), f);
   }
