@@ -34,3 +34,13 @@ test('les reels comptent (image de couverture) et l’API demande thumbnail_url'
   assert.match(t, /thumbnail_url/);
   assert.match(t, /codePost\(x\.permalink\) === codePost\(e\.url\)/);
 });
+
+test('Xceed : chaque fiche de soirée de la zone listée par une page de ville ou de club est lue', async () => {
+  const { soireesXceed, liensXceed } = await import('../src/sources.mjs');
+  const liste = '<a href="/fr/nice/event/high-soiree-blanche/255680">x</a><a href="/fr/roma/event/autre/1">y</a>';
+  assert.deepEqual(liensXceed(liste), ['https://xceed.me/fr/nice/event/high-soiree-blanche/255680']);
+  const fiche = '<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicEvent","name":"HIGH SOIRÉE BLANCHE","startDate":"2099-12-18T23:59:00+01:00","location":{"@type":"Place","name":"High Club","address":{"addressLocality":"Nice"}},"image":"https://x/a.jpg","offers":{"price":"20"}}</script>';
+  const evs = await soireesXceed(liste, 'https://xceed.me/fr/nice/events', { lire: async () => fiche, pause: 0 });
+  assert.equal(evs.length, 1);
+  assert.equal(evs[0].name, 'HIGH SOIRÉE BLANCHE');
+});

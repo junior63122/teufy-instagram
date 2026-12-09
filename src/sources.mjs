@@ -55,6 +55,7 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
         }
         let evs = source === 'bizouk' && !fixturesDir ? await soireesBizouk(html, url)
           : source === 'allevents' && !fixturesDir ? await soireesAllevents(html, url, aeVus, aeNouvelles)
+          : source === 'xceed' && !fixturesDir ? await soireesXceed(html, url)
           : extractEvents(html, { source, baseUrl: url });
         if (source === 'eventbrite' && !fixturesDir) evs = await heuresEventbrite(evs, vus, nouvelles);
         report.push({ source, url, evenements: evs.length });
@@ -360,6 +361,27 @@ export async function soireesAllevents(html, url, vus = new Map(), nouvelles = {
   }
   const mots = await import('./recherche.mjs');
   return dedupe(evs).filter((e) => soireeAllevents(e, mots));
+}
+
+// Xceed (09/12/2026, directeur : « trouve des solutions pour augmenter le nombre ») : les pages de ville et de club ne
+// donnent dans leurs données que 1 à 3 soirées, mais listent les liens de toutes leurs soirées ; chaque fiche de soirée
+// (données JSON-LD complètes : date, lieu, prix, affiche) est lue, une à la fois, pour les villes de la zone seulement.
+// Xceed accepte la lecture par les robots (robots.txt), les fiches passées sont écartées par la date.
+const VILLES_XCEED = /^(nice|cannes|monaco|antibes|juan-les-pins|menton|saint-tropez|toulon|frejus|saint-raphael|hyeres)$/;
+export const liensXceed = (html) => [...new Set([...String(html || '').matchAll(/\/(?:fr|en)\/([a-z-]+)\/event\/([a-z0-9-]+)\/(\d+)/g)]
+  .filter((m) => VILLES_XCEED.test(m[1])).map((m) => `https://xceed.me/fr/${m[1]}/event/${m[2]}/${m[3]}`))];
+const fileXceed = { p: Promise.resolve(), n: 0 };
+export async function soireesXceed(html, url, { lire = fetchHtml, pause = 1000, max = 25, now = Date.now() } = {}) {
+  const evs = extractEvents(html, { source: 'xceed', baseUrl: url });
+  const connus = new Set(evs.map((e) => e.url));
+  for (const u of liensXceed(html).filter((x) => !connus.has(x))) {
+    if (fileXceed.n >= max) break;
+    fileXceed.n++;
+    const tache = fileXceed.p.then(async () => { await attendre(pause); return extractEvents(await lire(u, 2), { source: 'xceed', baseUrl: u }); });
+    fileXceed.p = tache.catch(() => {});
+    try { for (const e of await tache) if (Date.parse(e.start) > now - 6 * 3600e3) evs.push({ ...e, url: e.url || u }); } catch { /* fiche indisponible : relue au passage suivant */ }
+  }
+  return dedupe(evs);
 }
 
 // Pages de billetterie d'une autre région (Occitanie : rubrique du site seulement, jamais sur Instagram).
