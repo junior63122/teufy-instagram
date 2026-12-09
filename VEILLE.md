@@ -4,6 +4,42 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 09/12/2026 : veille quotidienne
+- **Relevé technique** : celui de 5 h 17 UTC n'est pas encore parti (GitHub retarde ses horaires : les 06, 07 et 08/12, il
+  est parti entre 14 h 26 et 17 h 02 UTC). Ce n'est pas une panne : le robot Instagram le relance de lui-même s'il manque.
+  Dernier relevé enregistré : 08/12 à 16 h 45 UTC, réussi. Relevé refait ici sans clé (rien enregistré) :
+  - API Instagram en v26.0 (Meta est en v27.0 ; la v21.0 de secours reste valable jusqu'au 21/01/2027).
+  - Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : tous ouverts au relevé du 08/12.
+  - Actions GitHub et Node : rien en fin de vie. npm : 0 faille, à la racine comme dans le studio.
+  - Eventbrite répond de nouveau 200 (12 pages, 8 à 20 soirées chacune) ; Allevents, Bizouk (page région) et Le 109 lus.
+    Restent muets : Shotgun (429, protection anti-robots, non contournée) et Xceed Cannes, Saint-Tropez, Toulon et Lilly's
+    Club (pages lues, aucune soirée publiée en ce moment : basse saison, pas une panne).
+- **Annonces officielles** :
+  - **Meta, 02/12/2026 (important)** : sur Instagram et Facebook, une image, une vidéo ou un son réaliste fait par IA et publié
+    **sans l'étiquette IA** n'est plus proposé en recommandation (Explorer, Réels suggérés) ; un compte qui le fait souvent
+    peut perdre la recommandation pour tout son profil. Le dessin animé et les petites retouches ne sont pas concernés ;
+    l'étiquette elle-même ne réduit pas la portée, selon Meta. Or l'étiquette a été retirée le 08/12 sur demande du directeur,
+    et nos photos de décor (`studio/public/decors/**`) sont des images réalistes faites par Gemini. **Décision au directeur**
+    (code non modifié, sa consigne du 08/12 prime) : remettre l'étiquette (`ETIQUETTE_IA = true` dans `src/instagram.mjs`)
+    quand une photo de décor faite par IA est utilisée, ou passer aux vraies photos (test en cours, bilan le 22/12).
+  - Changelog Instagram (développeurs) : rien de nouveau depuis le 30/07. Groq : aucune dépréciation depuis le 21/09, nos
+    modèles ne sont pas concernés. Gemini (08/12) : Nano Banana 3 disponible, `lyria-realtime-exp` arrêté le 15/12 (non
+    utilisé) ; rien sur gemini-3.8-flash. GitHub Actions : rien qui nous touche (Node 20 déjà retiré, nous sommes sur des
+    actions récentes). ElevenLabs : anciens modèles GPT retirés de ses agents (non utilisés par nous). TikTok : rien de
+    nouveau depuis les règles du 24/09.
+- **Robot de veille réactive** : 8 passages en échec le 08/12 (« envoi refusé » au moment d'enregistrer : un autre robot avait
+  poussé entre-temps et le script s'arrêtait au lieu de réessayer). Déjà réparé à 00 h 35 UTC (commit 568164a41c9) ; à
+  confirmer sur les passages de la journée.
+- **Déclencheur externe** : il tourne de 7 h 11 à 22 h 41 UTC (veille réactive toutes les 30 min, Instagram de 15 h 07 à
+  22 h 07). Rien la nuit, c'est normal ; dernier passage 08/12 à 22 h 41.
+- **Soirées des 7 prochains jours** (relevé local de 6 h 48 UTC) : 54 (Nice 27, Toulon 5, Cannes 5, Antibes 3, La Garde 2…).
+  Manquent : 12 heures, 23 prix, 12 affiches, 5 billetteries. Week-end vérifié : Brodinski (11/12) et Mungo's Hi Fi (12/12)
+  au 109, Take Control au High Club, Honey Club, Switch Club, L'Antre : présents avec billetterie. Site du High Club derrière
+  Cloudflare (non contourné, lu par Xceed). Monaco : rien ce week-end (Jimmy'z le 18/12, Nouvel An au Twiga relevé).
+  Les fausses fiches de cotedazurdream.com (« Fête du Citron » au 13/12, « Cannes-Series ») sont dans le fichier brut mais
+  écartées du site (`sourceMorte`). Rien ajouté : aucune soirée officielle manquante trouvée, rien inventé.
+- **Drive** : 81 vidéos dans le dossier, aucune nouvelle depuis le 21/11 ; la sauvegarde est à jour, aucune copie à faire.
+
 ## 04/12/2026 : veille quotidienne
 - **Relevé technique** du 04/12 à 5 h 58 UTC, réussi.
   - API Instagram en v26.0 (Meta est en v27.0, la v21.0 de secours reste valable jusqu'au 21/01/2027).
