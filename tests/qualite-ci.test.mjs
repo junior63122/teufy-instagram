@@ -78,6 +78,7 @@ test('panel 23 : une affiche refusée reste refusée sous un autre nom de fichie
   copyFileSync(new URL('../site/affiches/2abcfb2d5d8c.jpg', import.meta.url), autreNom);
   assert.equal(afficheRefusee(autreNom), true);
   assert.equal(afficheRefusee('site/affiches/2abcfb2d5d8c.jpg'), true);
+  assert.equal(afficheRefusee('site/affiches/ad2beb17286f.jpg'), true); // visuel Gare Croisette rogné à la source (09/12/2026)
   assert.equal(afficheRefusee(''), false);
 });
 

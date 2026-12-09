@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.15",
+   "date": "2026-12-09",
+   "titre": "Recherche par style",
+   "public": [
+    "Une soirée apparaît pour chacun de ses styles de musique, et la recherche comprend « esta noche » et « le 109 ».",
+    "L'accueil n'a plus de trous sur ordinateur, la page « Manger tard » est plus courte, et les organisateurs sont mieux nommés."
+   ],
+   "notes": "Panel tour 24 (simulé). Lot recherche : styleOkRech / rangStyle (tous les styles d'une soirée), esta noche, défilement vers le premier bloc après Entrée, heures de fermeture, pluriels, lieux fermés marqués, « le 109 » → Frigo 16, organisateurs étiquetés. Lot pages : refusAffiche (plus de reprise par la seule date), motsCitesSoiree / titreCiteSoiree (Honey Club X Shafro), nomDuPseudo (Latin Addict), typeManuelRetenu (type OSM gardé), formulaire motif=fiche + date en lettres, planGrille (trous 24 px au plus), /manger-tard/ compact (3 par ville, 4 villes), lieu-sans-visuel. Visuel Gare Croisette ad2beb17286f refusé (rogné à la source) par nom et empreinte."
+  },
+  {
    "numero": "2.07.14",
    "date": "2026-12-09",
    "titre": "Recherche plus juste",
