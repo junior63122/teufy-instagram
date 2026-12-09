@@ -1257,6 +1257,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Index de recherche « hors soirées » (12/11/2026 : « bisous bisous » ne trouvait rien car c'est un club sans soirée
   // à venir) : lieux, artistes, villes et festivals, pour que la recherche propose toujours la bonne page.
   await writeFile(path.join(SITE, 'recherche.json'), JSON.stringify(indexRecherche({ lieux, artistes: ARTISTES, soireesFrance, soireesOccitanie, festivals: festivalsGuide, restos: partenaires, tardifs: TARDIFS })));
+  // Panel tour 22 (directeur, iPhone : la loupe rechargeait l'accueil) : index léger des soirées pour la couche de recherche.
+  await writeFile(path.join(SITE, 'recherche-soirees.json'), JSON.stringify(indexSoirees(soirees)));
   await writeFile(path.join(ROOT, '.nojekyll'), '');
   // IndexNow (Bing, Yandex, Seznam… et donc la recherche de ChatGPT) : fichier de clé publique ; l'envoi des pages se fait après publication (outils/indexnow.mjs).
   if (/^[a-f0-9]{16,128}$/.test(T.indexnow_cle || '')) await writeFile(path.join(ROOT, `${T.indexnow_cle}.txt`), T.indexnow_cle);
@@ -1510,11 +1512,26 @@ const TAILLE_COMPACTE = '(min-width:980px) 360px, (min-width:760px) 46vw, 120px'
 export const sansProgramme = (s) => (s?.affiche && (s.programme || estProgramme(s.affiche)) ? { ...s, affiche: '', dims: null, programmeRetire: true } : s);
 // Soirées de la page Nouvel An (même règle pour la page et pour la recherche « nouvel an », marque cachée « teufynouvelan »).
 export const soireeNouvelAn = (x) => /-12-31$|-01-01$/.test(x?.jour || '') || /nouvel an|new year|réveillon|reveillon|nye\b/i.test(x?.nom || '');
+// Texte cherché d'une soirée (carte de l'agenda et index léger de la loupe, site/recherche-soirees.json). Panel tour 22 (jeunes :
+// « Reggae Lovers 06 », « Maison Alexia », « Panda Events » ne trouvaient rien alors que le nom est sur la fiche) : l'organisateur
+// crédité et son compte Instagram en font partie ; marque cachée « teufyafter » pour les afters (même règle que la page /after/).
+export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr') => sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s)].join(' ')).replace(/\s+/g, ' ');
+// Index léger des soirées à venir pour la couche de recherche (loupe) des pages sans agenda (fiche, /ce-soir/, /clubs-bars/…),
+// chargé seulement quand on ouvre la loupe. n : nom, u : identifiant de la fiche, j : jour, v : ville, p : prix connu le plus bas,
+// q : texte cherché (a-z0-9, l'organisateur et les marques cachées en premier pour ne jamais être coupés).
+export function indexSoirees(soirees = []) {
+  const net = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, ' ').trim();
+  return (soirees || []).filter((s) => s?.id && s.nom && s.jour).map((s) => {
+    const texte = net(texteRechercheSoiree(s)), q0 = texte.slice(0, 420);
+    const q = [q0, ...(texte.match(/teufy(etudiant|nouvelan|after)/g) || []).filter((m) => !q0.includes(m))].join(' ');
+    return { n: s.nom, u: s.id, j: s.jour, v: s.ville || '', ...(s.prix != null && s.prix !== '' ? { p: +s.prix } : {}), q };
+  });
+}
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
   const s = sansProgramme(s0);
   const prix = prixTexte(s.prix, t);
   const lien = `${base}${pre(lang)}soiree/${s.id}/`;
-  const q = sansAccent([s.nom, s.lieu, s.ville, s.genres, s.tags.join(' '), s.styles.map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${s.tags.join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', motsDomaines(s)].join(' ')).replace(/\s+/g, ' ');
+  const q = texteRechercheSoiree(s, t, lang);
   // 08/12/2026 (panel tour 2) : « teufyetudiant » = marque cachée des soirées étudiantes (« student party », « soirée étudiante »).
   // Format unique 4:5 pour des rangées nettes : l'affiche entière (jamais rognée) sur un fond flouté d'elle-même.
   const petite = s.affiche ? `${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}` : '';
@@ -2298,6 +2315,16 @@ export const PAS_ANNONCEE = { fr: 'Pas de soirée annoncée', en: 'No party anno
 // était inséré après l'affichage et poussait la liste. Une place lui est réservée avant l'affichage : un petit script en ligne
 // (sans donnée externe) lit les heures des soirées du soir et réserve la hauteur s'il n'y en a aucune ce soir (même règle que
 // site/app.js : jour de la nuit, fin supposée 6 h après le début).
+// Couche de recherche (panel tour 22, directeur sur iPhone : « on ne peut pas rechercher un événement, un bar ou une boîte en le
+// tapant dans la loupe ») : la loupe ouvre un champ PAR-DESSUS la page, sans la quitter, et lui donne le focus DANS le geste
+// (Safari iOS n'ouvre le clavier que si focus() est appelé pendant le toucher). Ce petit script est dans l'en-tête : il marche dès
+// le premier appui, avant que le gros script (app.js) soit chargé ; app.js affiche ensuite les résultats. Sans JavaScript, la
+// loupe reste un lien. Clic avec Ctrl / Cmd (nouvel onglet) : lien normal.
+export const SCRIPT_COUCHE = "(function(){var d=document;function fermer(){var c=d.getElementById('couche-rech');if(!c||c.hidden)return;c.hidden=true;d.documentElement.classList.remove('rech-ouverte')}function ouvrir(){var c=d.getElementById('couche-rech'),i=d.getElementById('couche-q');if(!c||!i)return false;var m=d.getElementById('menu');if(m&&!m.hidden){m.hidden=true;d.documentElement.classList.remove('menu-ouvert')}c.hidden=false;d.documentElement.classList.add('rech-ouverte');i.focus();if(window.teufyCouche)window.teufyCouche();return true}d.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;if(t.closest('.couche-x')){e.preventDefault();fermer();return}var a=t.closest('[data-chercher],a.loupe');if(a&&ouvrir()){e.preventDefault();e.stopPropagation()}},true);window.teufyOuvrirRecherche=ouvrir;window.teufyFermerRecherche=fermer})()";
+const HASH_COUCHE = createHash('sha256').update(SCRIPT_COUCHE).digest('base64');
+const FERMER_RECH = { fr: 'Fermer la recherche', en: 'Close search', it: 'Chiudi la ricerca', es: 'Cerrar la búsqueda', zh: '关闭搜索', ar: 'إغلاق البحث' };
+// HTML de la couche (cachée) : formulaire qui mène à l'accueil avec ?q= (sans JavaScript ou avant app.js, Entrée marche aussi).
+export const coucheRecherche = ({ t, lang = 'fr', accueil = '' }) => `<div class="couche-rech" id="couche-rech" role="dialog" aria-modal="true" aria-label="${esc(t.rechercher)}" hidden><form class="couche-tete" action="${esc(accueil || './')}" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="couche-q" type="search" name="q" placeholder="${esc(t.placeholder)}" aria-label="${esc(t.rechercher)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="couche-x" aria-label="${esc(FERMER_RECH[lang] || FERMER_RECH.fr)}">×</button></form><div class="couche-res" aria-live="polite"></div></div>`;
 export const SCRIPT_PCS = "(function(){try{var p=document.getElementById('pcs-place');if(!p)return;var n=Date.now(),a=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date(n-216e5)),l=(p.getAttribute('data-soirs')||'').split(' '),i,x;for(i=0;i<l.length;i++){x=l[i].split('@');if(x[0]===a&&n<=+x[1]+216e5)return}p.className+=' pcs-reserve'}catch(e){}})()";
 const HASH_PCS = createHash('sha256').update(SCRIPT_PCS).digest('base64');
 // 09/12/2026 (panel tour 11 : sur téléphone, le bloc « Ouverts ce soir » repoussait les soirées d'un écran) : il est placé
@@ -2426,14 +2453,16 @@ ${(() => { // Image principale de la page (fetchpriority="high") annoncée dès 
   const src = m[0].match(/\ssrc="([^"]+)"/)?.[1], srcset = m[0].match(/\ssrcset="([^"]+)"/)?.[1], sizes = m[0].match(/\ssizes="([^"]+)"/)?.[1];
   return src ? `<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}"` : ''}${sizes ? ` imagesizes="${sizes}"` : ''} fetchpriority="high">` : ''; })()}
 <style>${CSS_EN_LIGNE.replace(/__BASE__/g, base)}</style>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_COUCHE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="tdm-reservation" content="1"><meta name="tdm-policy" content="${URL_SITE}cgu/"><meta name="robots" content="${indexer ? 'max-image-preview:large' : 'noindex'}, noai, noimageai">
 <script>document.documentElement.classList.add('js')</script>
+<script>${SCRIPT_COUCHE}</script>
 ${lang === 'fr' ? `<script>${SCRIPT_LANGUE}</script>\n` : ''}<script type="speculationrules">${SPECULATION}</script>
 ${ld.length ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
+${coucheRecherche({ t, lang, accueil })}
 <a class="saut" href="#contenu">${esc(t.contenu)}</a>${corps.includes('id="liste-soirees"') ? `<a class="saut saut-soirees" href="#liste-soirees">${esc(SAUT_SOIREES[lang] || SAUT_SOIREES.fr)}</a>` : ''}
 <header class="barre">
   <a class="marque" href="${accueil || './'}" aria-label="Teufy"><img src="${base}site/img/logo-96.webp" alt="Teufy" width="39" height="32"></a>
