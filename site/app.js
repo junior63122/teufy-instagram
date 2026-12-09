@@ -2072,7 +2072,16 @@ function cibleAppui(cible) {
   const ouvrirRecherche = (doux) => {
     if (!filtres) return false;
     fermerMenu();
-    if (mobile.matches) { ouvrir(); setTimeout(() => feuille?.querySelector('input[type="search"]')?.focus({ preventScroll: true }), 80); return true; }
+    // 09/12/2026 (directeur : « la loupe ne permet même pas de chercher un événement, un bar ou une boîte ») : sur l'accueil le
+    // champ de recherche est en haut de page, pas dans la feuille des filtres ; la loupe ouvrait la feuille sans champ. Elle
+    // amène maintenant au champ de recherche de la page et ouvre le clavier ; la feuille ne s'ouvre que si elle a son champ.
+    if (mobile.matches) {
+      const dansFeuille = feuille?.querySelector('input[type="search"]');
+      if (dansFeuille) { ouvrir(); setTimeout(() => dansFeuille.focus({ preventScroll: true }), 80); return true; }
+      const champ = document.querySelector('form.recherche input[type="search"], input[type="search"]');
+      if (champ) { champ.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); champ.focus({ preventScroll: true }); return true; }
+      ouvrir(); return true;
+    }
     return allerRecherche(doux);
   };
   document.querySelectorAll('[data-chercher]').forEach((a) => a.addEventListener('click', (e) => { if (ouvrirRecherche(true)) e.preventDefault(); }));
