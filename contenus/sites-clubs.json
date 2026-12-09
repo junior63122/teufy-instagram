@@ -1,10 +1,30 @@
 {
- "maj": "2026-12-08T22:13:39.730Z",
- "evenements": [],
+ "maj": "2026-12-09T10:18:29.459Z",
+ "evenements": [
+  {
+   "source": "site-club",
+   "name": "L'année 2027 s'annonce festive au Jimmy'z Monte-Carlo !",
+   "start": "2027-01-01T00:00:00.000Z",
+   "end": "2027-12-31T00:00:00.000Z",
+   "venue": "Casino de Monte-Carlo",
+   "city": "Monaco",
+   "address": "Jimmy'z Monte-Carlo 98000 Monaco",
+   "url": "https://www.montecarlosbm.com/fr/agenda/programmation-saison-jimmyz-monte-carlo",
+   "image": "https://asset.montecarlosbm.com/styles/seo_square_screen_webp/s3/media/image/8_2.jpg.webp?VersionId=jk0a8gi1M.qoxJ6cISXEjWGbyzytwhjE&itok=D8B4xyPd",
+   "price": null,
+   "tags": [],
+   "description": "Préparez-vous à vivre une nouvelle année, entre surprises inédites et ambiance légendaire. L’expérience commence maintenant… soyez de la fête !",
+   "popularite": null,
+   "source_site": "montecarlosbm.com",
+   "instagram": [],
+   "confiance": 0.9
+  }
+ ],
  "sites": {
-  "https://www.jimmyz.com": {
-   "lieu": "Jimmy’z",
-   "erreur": "fetch failed"
+  "https://nikkibeach.com/monte-carlo/": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "pages": 1,
+   "soirees": 0
   },
   "https://www.lamomme.com": {
    "lieu": "La Môme Monte‑Carlo",
@@ -18,12 +38,12 @@
    "lieu": "Le Bar des Amis",
    "erreur": "fetch failed"
   },
-  "https://www.sunset-beausoleil.com": {
-   "lieu": "Le Sunset",
-   "erreur": "fetch failed"
-  },
   "https://www.club55-menton.com": {
    "lieu": "Le Club 55",
+   "erreur": "fetch failed"
+  },
+  "https://www.sunset-beausoleil.com": {
+   "lieu": "Le Sunset",
    "erreur": "fetch failed"
   },
   "https://www.barle8.com": {
@@ -35,17 +55,14 @@
    "pages": 2,
    "soirees": 0
   },
+  "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
+   "lieu": "Jimmy’z",
+   "pages": 4,
+   "soirees": 1
+  },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
-  },
-  "https://www.nikkibeach.com/monaco": {
-   "lieu": "Nikki Beach Monte-Carlo",
-   "erreur": "HTTP 404"
-  },
-  "https://www.nikkibeach.com/menton": {
-   "lieu": "Nikki Beach Menton",
-   "erreur": "HTTP 404"
   },
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
    "lieu": "La Vague",
@@ -61,6 +78,10 @@
    "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
+  },
+  "https://www.nikkibeach.com/menton": {
+   "lieu": "Nikki Beach Menton",
+   "erreur": "HTTP 404"
   },
   "https://www.buddhabar.com/monaco": {
    "lieu": "Buddha‑Bar Monte‑Carlo",
