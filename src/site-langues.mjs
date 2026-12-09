@@ -543,14 +543,15 @@ const PLUS_P3 = {
 };
 for (const l of LANGUES) Object.assign(TXT[l], PLUS_P3[l]);
 // 08/12/2026 (panel critique simulé, tour 4) : accès en fauteuil dit honnêtement, signalement par e-mail en plus
-// d'Instagram. Écrit à la main dans les 6 langues.
+// d'Instagram. Écrit à la main dans les 6 langues. 09/12/2026 (panel tour 9) : « ou » (conjonction) renommé ouBien : il
+// écrasait t.ou (« Où », titre du filtre de lieu), qui affichait « or Everywhere ».
 const PLUS_P4 = {
-  fr: { accesFauteuil: 'Accès fauteuil', accesNC: 'pas encore relevé par Teufy, appelle le lieu avant', surInstagram: 'sur Instagram', ou: 'ou', parEmail: 'par e-mail', ecrireEmail: 'Nous écrire par e-mail', finSoiree: 'Fin', finNC: "non précisée par l'organisateur" },
-  en: { accesFauteuil: 'Wheelchair access', accesNC: 'not checked by Teufy yet, call the venue before going', surInstagram: 'on Instagram', ou: 'or', parEmail: 'by email', ecrireEmail: 'Email us', finSoiree: 'Ends', finNC: 'not stated by the organiser' },
-  it: { accesFauteuil: 'Accesso in sedia a rotelle', accesNC: 'non ancora verificato da Teufy, chiama il locale prima', surInstagram: 'su Instagram', ou: 'o', parEmail: 'via e-mail', ecrireEmail: 'Scrivici via e-mail', finSoiree: 'Fine', finNC: "non indicata dall'organizzatore" },
-  es: { accesFauteuil: 'Acceso en silla de ruedas', accesNC: 'Teufy aún no lo ha comprobado, llama al local antes', surInstagram: 'en Instagram', ou: 'o', parEmail: 'por e-mail', ecrireEmail: 'Escríbenos por e-mail', finSoiree: 'Fin', finNC: 'no indicado por el organizador' },
-  zh: { accesFauteuil: '轮椅通道', accesNC: 'Teufy 尚未核实，出发前请致电场所', surInstagram: '在 Instagram 上', ou: '或', parEmail: '发邮件', ecrireEmail: '给我们发邮件', finSoiree: '结束时间', finNC: '主办方未说明' },
-  ar: { accesFauteuil: 'الوصول بالكرسي المتحرك', accesNC: 'لم يتحقق منه Teufy بعد، اتصل بالمكان قبل الذهاب', surInstagram: 'على إنستغرام', ou: 'أو', parEmail: 'بالبريد الإلكتروني', ecrireEmail: 'راسلنا بالبريد الإلكتروني', finSoiree: 'النهاية', finNC: 'لم يحدده المنظم' },
+  fr: { accesFauteuil: 'Accès fauteuil', accesNC: 'pas encore relevé par Teufy, appelle le lieu avant', surInstagram: 'sur Instagram', ouBien: 'ou', parEmail: 'par e-mail', ecrireEmail: 'Nous écrire par e-mail', finSoiree: 'Fin', finNC: "non précisée par l'organisateur" },
+  en: { accesFauteuil: 'Wheelchair access', accesNC: 'not checked by Teufy yet, call the venue before going', surInstagram: 'on Instagram', ouBien: 'or', parEmail: 'by email', ecrireEmail: 'Email us', finSoiree: 'Ends', finNC: 'not stated by the organiser' },
+  it: { accesFauteuil: 'Accesso in sedia a rotelle', accesNC: 'non ancora verificato da Teufy, chiama il locale prima', surInstagram: 'su Instagram', ouBien: 'o', parEmail: 'via e-mail', ecrireEmail: 'Scrivici via e-mail', finSoiree: 'Fine', finNC: "non indicata dall'organizzatore" },
+  es: { accesFauteuil: 'Acceso en silla de ruedas', accesNC: 'Teufy aún no lo ha comprobado, llama al local antes', surInstagram: 'en Instagram', ouBien: 'o', parEmail: 'por e-mail', ecrireEmail: 'Escríbenos por e-mail', finSoiree: 'Fin', finNC: 'no indicado por el organizador' },
+  zh: { accesFauteuil: '轮椅通道', accesNC: 'Teufy 尚未核实，出发前请致电场所', surInstagram: '在 Instagram 上', ouBien: '或', parEmail: '发邮件', ecrireEmail: '给我们发邮件', finSoiree: '结束时间', finNC: '主办方未说明' },
+  ar: { accesFauteuil: 'الوصول بالكرسي المتحرك', accesNC: 'لم يتحقق منه Teufy بعد، اتصل بالمكان قبل الذهاب', surInstagram: 'على إنستغرام', ouBien: 'أو', parEmail: 'بالبريد الإلكتروني', ecrireEmail: 'راسلنا بالبريد الإلكتروني', finSoiree: 'النهاية', finNC: 'لم يحدده المنظم' },
 };
 for (const l of LANGUES) Object.assign(TXT[l], PLUS_P4[l]);
 // 08/12/2026 (panel critique simulé, tour 6) : les infos inconnues de la fiche (âge, heure de fin, accès fauteuil) regroupées

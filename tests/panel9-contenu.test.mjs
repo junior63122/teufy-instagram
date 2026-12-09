@@ -112,3 +112,27 @@ test('panel9 : page Brodinski enrichie de faits sourcés (lien de la source), tr
   assert.match(html, /class="artiste-faits">[^<]*Bromance[^<]*<a href="https:\/\/fr\.wikipedia\.org\/wiki\/Brodinski"/);
   assert.equal(faitsArtiste('inconnu'), null);
 });
+
+test('panel9 (curieux) : filtre de lieu « Où / Where / Dove » (plus « or Everywhere ») ; aucune clé de dictionnaire écrasée par erreur', () => {
+  const OU = { fr: 'Où', en: 'Where', it: 'Dove', es: 'Dónde', zh: '地点', ar: 'أين' };
+  for (const [l, v] of Object.entries(OU)) { assert.equal(TXT[l].ou, v, l); assert.ok(TXT[l].ouBien && TXT[l].ouBien !== v, l); }
+  // Clés de premier niveau redéfinies d'un dictionnaire de site-langues.mjs à l'autre (bloc fr) : seulement les remplacements voulus.
+  const VOULUS = new Set(['js', 'accesNC']); // js : fusionné ; accesNC : phrase raccourcie au tour 6
+  const src = readFileSync(new URL('../src/site-langues.mjs', import.meta.url), 'utf8');
+  const vus = new Set(), doubles = [];
+  for (const b of src.split(/^\s*fr: \{/m).slice(1).map((x) => x.split(/^\s*en: \{/m)[0])) {
+    const nu = b.replace(/'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"|`(?:\\.|[^`\\])*`/g, '""');
+    let prof = 0; const ks = new Set();
+    for (const m of nu.matchAll(/[{}]|(?:^|[{,(]\s*|\n\s*)(\w+):(?!\/)/g)) { if (m[0] === '{') prof++; else if (m[0] === '}') prof--; else if (prof === 0 && m[1]) ks.add(m[1]); }
+    for (const k of ks) { if (vus.has(k) && !VOULUS.has(k)) doubles.push(k); vus.add(k); }
+  }
+  assert.deepEqual(doubles, []);
+});
+
+test('panel9 (curieux) : CGU section 3, bloc BDE de « Travaille avec Teufy » et « Rejoins la team » traduits', async () => {
+  const { CGU } = await import('../src/site-contenus.mjs');
+  const s3 = CGU({}, '@teufy_official').blocs.find(([t]) => /^3\./.test(t))[1];
+  for (const x of [...s3, "On t'aide à faire connaître et à organiser vos soirées, avec notre réseau de clubs partenaires.", 'Rejoins la team']) assert.deepEqual(resteFr(x), [], x);
+  assert.match(readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8'), /On t'aide à faire connaître et à organiser vos soirées, avec notre réseau de clubs partenaires\./);
+  assert.doesNotMatch(TR[`zh|${h('Rejoins la team')}`], /[A-Za-z]/);
+});
