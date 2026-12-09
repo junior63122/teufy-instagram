@@ -29,12 +29,22 @@ concurrency:
 jobs:
   statique:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22 # 22/11/2026 : Node 20 en fin de vie (veille technique)
+      # 09/12/2026 : comme pour les navigateurs, les contrôles lisent les pages reconstruites avec le code envoyé (sans IA, rien
+      # n'est committé). Sinon une nouvelle règle de données échoue sur les pages construites par l'ancien code (échec du 09/12).
+      - name: Reconstruire les pages avec le code envoyé (sans IA)
+        timeout-minutes: 25
+        env:
+          TEUFY_IA_MANUEL: '1'
+          SITE_MINUTES: '8'
+        run: |
+          npm install --no-audit --no-fund
+          timeout 18m node src/run.mjs site --force || echo "::warning::Pages non reconstruites, contrôles sur les pages déjà en ligne"
       - name: Liens internes
         run: node outils/verifier-liens.mjs
       - name: SEO, partage, images, sécurité
