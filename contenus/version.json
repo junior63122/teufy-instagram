@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.07.06",
+   "date": "2026-12-09",
+   "titre": "Bonnes affiches d'abord",
+   "public": [
+    "Chaque affiche est vérifiée : elle doit annoncer la bonne date.",
+    "Les soirées avec affiche passent en premier, et les noms ne sont plus coupés."
+   ],
+   "notes": "Panel tour 15 : lot données (date lue sur l'affiche sans IA avec Tesseract, affiche à une autre date refusée, RFM Party 80 corrigée, publication Instagram du lendemain refusée si elle ne nomme pas la soirée, photos d'illustration Eventbrite refusées (Soirée après-ski, The Glow), organisateur écrit crédité sans IA, titres des fêtes traduits, italien Nightcore, capture presse refaite) ; lot site (programme de L'Antre jamais en tête ni en carte, soirées avec affiche d'abord dans les pages à thème et la recherche, noms jamais coupés, Pas de soirée ce soir en haut, /ce-soir/ dit quand les boîtes rouvrent, manger tard ouverts d'abord, Voir l'annonce partout, Âge minimum : non précisé, cartes seules moins hautes, titres à 200 %, contraste du lien source, kit presse en ZIP au build)."
+  },
+  {
    "numero": "2.07.05",
    "date": "2026-12-09",
    "titre": "Fiches plus claires",
