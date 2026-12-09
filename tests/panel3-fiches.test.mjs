@@ -79,7 +79,10 @@ test('Ce soir : plus de « · 0 soirées », seulement les lieux aux horaires pu
   assert.match(m, /href="\.\.\/clubs-bars\/">Tous les clubs et bars \(3\), même sans horaires publiés →/);
   // Liens répétés nommés avec le lieu.
   assert.match(m, /aria-label="Itinéraire : Club Nice"/); assert.match(m, /aria-label="Itinéraire : Bar Cannes"/);
-  assert.match(m, /aria-label="Site de Bar Cannes"/); assert.match(m, /aria-label="Source des infos de Bar Cannes"/);
+  assert.match(m, /aria-label="Site de Bar Cannes"/);
+  // Panel tour 23 : « Infos pratiques » (et son lien « source ») n'est plus répété sur /ce-soir/ ; il reste sur la page du lieu, nommé.
+  assert.doesNotMatch(m, />source<\/a>/);
+  assert.match(P.carteLieu(lieux[2], { t, tr, base: '../', lang: 'fr' }), /aria-label="Source des infos de Bar Cannes"/);
 });
 
 test('Ce soir : restos et adresses de nuit limités par ville, ceux qui ferment le plus tard d\'abord', () => {

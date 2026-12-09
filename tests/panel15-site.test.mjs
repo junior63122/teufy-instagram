@@ -51,7 +51,10 @@ test('panel15 2 : pages à thème et de ville : la 1re journée sans affiche s\'
   assert.equal(joursDOuverture([['2026-12-12', [a]], ['2026-12-13', [b]]]).length, 2, 'agenda général (accueil) : rien ne change');
   const h = P.agenda([a, b], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
   assert.match(h, /<section class="jour" data-jour="2026-12-12"><h2>Samedi 12 décembre<\/h2>/);
-  assert.ok(h.indexOf('bandol-2026-12-12') < h.indexOf('parade-2026-12-13'), 'panel tour 20 : ordre des jours strict');
+  // Panel tour 23 : la 1re affiche de la page passe en tête dans son propre bloc daté (« À l'affiche · Dimanche 13 décembre »),
+  // jamais sous le titre d'un autre jour ; les journées restent ensuite dans l'ordre (tests/panel23-pages).
+  assert.ok(h.indexOf('class="jour jour-une" data-jour="2026-12-13"') < h.indexOf('data-jour="2026-12-12"><h2>Samedi 12 décembre'), 'affiche en tête');
+  assert.doesNotMatch(h, /jours-ouverture/, 'panel tour 20 : jamais deux jours sous un même titre');
   assert.match(site, /agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)/, 'pages de ville');
   assert.match(site, /filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true/, 'pages de style');
   assert.match(site, /afficheDabord: !sel\.parHeure, ouvrirSurAffiche: !sel\.unJour/, 'sélections (/noel/, étudiantes…)');

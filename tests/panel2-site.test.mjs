@@ -128,7 +128,7 @@ test('accueil un soir sans soirée : d\'abord les clubs et bars ouverts (vraies 
 
 test('Manger tard : un seul état par carte, horaires dans la langue de la page', () => {
   assert.match(app, /if \(!f && o && !\['ouvert', 'bientot', 'soiree'\]\.includes\(el\.dataset\.statut\)\)/);
-  assert.equal(horairesLangue('lun–sam 5h–20h', 'en'), 'mon–sat 05:00–20:00');
+  assert.equal(horairesLangue('lun–sam 5h–20h', 'en'), 'mon–sat 5 am–8 pm'); // panel tour 23 : heures anglaises en « 5 am », « 8 pm »
   assert.equal(horairesLangue('lun–sam 5h–20h', 'fr'), 'lun–sam 5h–20h');
   assert.doesNotMatch(horairesLangue('lun–dim 18h–5h', 'zh'), /lun|dim|h/);
 });

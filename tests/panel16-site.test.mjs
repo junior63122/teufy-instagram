@@ -93,7 +93,9 @@ test('panel16 6 : deux journées ouvertes ensemble : ordre des jours strict (jeu
   // Panel tour 19 : seule la 1re carte passe devant (carte avec visuel, datée) ; le reste garde l'ordre des jours (tests/panel19-site).
   const jeudi2 = S({ id: 'jeudi-bis-2026-12-17', jour: '2026-12-17', debut: '2026-12-17T21:00:00.000Z' });
   const h = P.agenda([vendredi, jeudi2, jeudi], { t, base: '', lang: 'fr', ouvrirSurAffiche: true });
-  assert.ok(h.indexOf('thursday-2026-12-17') < h.indexOf('jeudi-bis-2026-12-17') && h.indexOf('jeudi-bis-2026-12-17') < h.indexOf('jimmy-2026-12-18')); // panel tour 20 : jeudi puis vendredi
+  // Panel tour 23 : la seule affiche (vendredi) ouvre la page dans son bloc daté ; les jours suivent dans l'ordre (jeudi : 20 h puis 21 h).
+  assert.ok(h.indexOf('jimmy-2026-12-18') < h.indexOf('thursday-2026-12-17') && h.indexOf('thursday-2026-12-17') < h.indexOf('jeudi-bis-2026-12-17'));
+  assert.match(h, /<section class="jour jour-une" data-jour="2026-12-18">/); assert.doesNotMatch(h, /jours-ouverture/);
 });
 
 test('panel16 7 : texte agrandi : plus de « … » sur les vignettes à la une, le sous-titre, les styles, les boutons', () => {

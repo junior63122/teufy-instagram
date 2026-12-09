@@ -1418,7 +1418,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 /* Avantages */
 .avantage h3{font-size:1.5rem;margin:2px 0}
 .avantage-titre{font-weight:800;font-size:1.125rem;color:var(--corail);margin:0}
-.form-avantage select{font:inherit;width:100%;min-height:48px;padding:10px 14px;border-radius:14px;background:var(--nuit2);color:var(--creme);border:1px solid #ffffff2a}
+.form-avantage select,.form-contact select{font:inherit;width:100%;min-height:48px;padding:10px 14px;border-radius:14px;background:var(--nuit2);color:var(--creme);border:1px solid #ffffff2a}
 .tarifs-portail{margin:18px 0 0;font-weight:700}.tarifs-portail a{color:var(--corail)}
 .merci-paiement{margin:16px 0 0;padding:14px 18px;border-radius:16px;background:#3ce08a1f;border:1px solid #3ce08a66;color:#c9f7dc;font-weight:700}
 .vitrine-item.payant{border-color:var(--corail);box-shadow:0 0 0 1px var(--corail) inset}
@@ -2640,7 +2640,7 @@ html.pl .pl-place{display:flow-root}
 main#contenu:focus{outline:none}
 input[type=search]:focus-visible{outline:3px solid var(--corail);outline-offset:2px}
 /* Deux journées ouvertes ensemble (pages à thème et de ville) : chaque carte redit sa date. */
-.liste .jour.jours-ouverture .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
+.liste .jour.jour-une .carte .quand-long,.liste .jour.jours-ouverture .carte .quand-long{display:block!important;margin:2px 0 4px;font-weight:800;font-size:0.875rem;color:#b8321b}
 /* Panel tour 16, lot site (09/12/2026). */
 /* /clubs-bars/ sur téléphone : villes et types sur une rangée qui défile (26 villes empilées repoussaient le 1er lieu à 1 700 px). */
 @media(max-width:759px){.villes-lieux,.filtre-types{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 8px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}.villes-lieux::-webkit-scrollbar,.filtre-types::-webkit-scrollbar{display:none}.villes-lieux .puce,.filtre-types .puce{flex:none}.filtre-types+.villes-lieux{margin-top:2px}}

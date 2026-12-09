@@ -47,7 +47,9 @@ test('panel20 2 : jamais deux jours sous un même titre ; /after/ téléphone : 
   const ag = P.agenda([brod, techno], { t, base: '', lang: 'fr', filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true });
   assert.doesNotMatch(ag, /jours-ouverture|et vendredi/);
   assert.match(ag, /<section class="jour" data-jour="2026-12-10"><h2>Jeudi 10 décembre<\/h2>/);
-  assert.ok(ag.indexOf('je-dis-techno-2026-12-10') < ag.indexOf('brodinski-2026-12-11'), 'le 10 avant le 11');
+  // Panel tour 23 : Brodinski (affiche) passe en tête dans son bloc « À l'affiche · Vendredi 11 décembre » ; le jeudi garde son titre.
+  assert.match(ag, /<section class="jour jour-une" data-jour="2026-12-11"><h2>À l&#39;affiche · Vendredi 11 décembre<\/h2>/);
+  assert.ok(ag.indexOf('brodinski-2026-12-11') < ag.indexOf('je-dis-techno-2026-12-10'), 'la 1re carte a une affiche');
   // /after/ : une seule affiche dans l'en-tête (collage-1) tient dans son cadre sur téléphone (hauteur, pas la largeur de l'écran).
   const r = regles('.hero.sans-photo .collage.collage-1 img');
   assert.ok(r.some((d) => /height:100%!important/.test(d) && /width:auto!important/.test(d)));
