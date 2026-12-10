@@ -1,5 +1,18 @@
 # Journal des revues de croissance
 
+## Veille des concurrents du 10/12/2026 (directeur : « as-tu vraiment regardé la concurrence ? »)
+- **Constat honnête** : le relevé automatique ne lisait pas 16 comptes, dont les concurrents les plus directs (Le Bonbon, Shotgun,
+  Resident Advisor…) : la plupart des noms saisis étaient faux. La refonte du 08/12 reposait surtout sur nos chiffres et des comptes éloignés.
+- **Liste corrigée** (`contenus/tendances.json`) : noms exacts trouvés par le lien Instagram des sites officiels ; comptes morts ou
+  introuvables retirés (monaco.nightlife : rien depuis 2019) ; ajout des comptes techno et organisateurs de la Côte (la_techno_toulonnaise,
+  je_dis_techno_nice, lantretechno, prizmeconcept, pandaevents06, frigo.16, le109_officiel…). Effet dès le relevé de demain matin.
+- **Ce qu'on a vu** (sources publiques ; Instagram ne s'ouvre pas sans connexion, donc pas de lecture directe des profils) :
+  La Bringue, micro-trottoir en réel 14 330 likes contre 621 en moyenne pour ses carrousels (relevé API du 10/12) ; Le Bonbon Nice
+  (site) : un seul événement par titre (« X débarque à Y », date, « gratuit » ou « XXL »). Shotgun et collectifs : non vérifié.
+- **Tests décidés** : jeudi, liste techno de Nice à Toulon en taguant les collectifs vérifiés (`src/comptes.mjs`, jamais de
+  collaboration) ; vendredi hors Nouvel An, une couverture centrée sur un seul gros événement ; micro-trottoir : impossible sans
+  tournage, gardé en idée. Rapport complet : relevé de demain et revue de mardi 15/12.
+
 ## Revue du 08/12/2026, 11 h (mardi, tâche programmée)
 - Chiffres et décisions : voir la « Refonte du 08/12/2026 » juste en dessous (faite le même matin à la demande du directeur).
 - Concurrents : 16 comptes sur 31 sont illisibles par l'API (« Invalid user id » : comptes personnels ou à âge restreint,
