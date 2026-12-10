@@ -1170,7 +1170,9 @@
       "price": 22,
       "tags": [
         "cabaret",
-        "spectacle"
+        "spectacle",
+        "humour",
+        "stand‑up"
       ],
       "description": "",
       "public_cible": 0.5,
@@ -1182,7 +1184,16 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://palaisnikaia.com/",
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "palaisnikaia.com",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/946854890_18454516432131431_1932000918032722636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8n35qI-khMkQ7kNvwEcFntf&_nc_oc=AdrNady5Uhl4F8URltOSSPGgTA4gqFBZYmBdMzGsgU8dj8BzZBVRVGKc94j59qRebT4&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=UjPRjLGpnQrLaHAgAZ6o-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWMtfNGnCwVh6ANOvc2DELZw9hgdxsEnbRTAf1GpLN4mA&oe=6B207AAC"
+      ]
     },
     {
       "source": "web",
