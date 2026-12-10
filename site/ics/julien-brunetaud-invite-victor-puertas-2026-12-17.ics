@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:julien-brunetaud-invite-victor-puertas-2026-12-17@teufy
+DTSTAMP:20261210T054501Z
+DTSTART:20261217T200000Z
+DTEND:20261218T010000Z
+SUMMARY:Julien Brunetaud invite Victor Puertas
+LOCATION:Le Télégraphe\, Toulon
+DESCRIPTION:Infos : https://letelegraphe.org/fr/agenda/1148/jb-victor\nVia 
+ Teufy @teufy_official
+URL:https://letelegraphe.org/fr/agenda/1148/jb-victor
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Julien Brunetaud invite Victor Puertas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Julien Brunetaud invite Victor Puertas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

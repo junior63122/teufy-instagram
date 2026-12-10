@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nenia-ira-virages-2026-12-11@teufy
+DTSTAMP:20261210T054501Z
+DTSTART:20261211T193000Z
+DTEND:20261212T003000Z
+SUMMARY:Nenia Ira + Virages
+LOCATION:Le Télégraphe\, Toulon
+DESCRIPTION:Infos : https://letelegraphe.org/fr/agenda/1153/neniaira-virage
+ s\nVia Teufy @teufy_official
+URL:https://letelegraphe.org/fr/agenda/1153/neniaira-virages
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Nenia Ira + Virages
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Nenia Ira + Virages
+END:VALARM
+END:VEVENT
+END:VCALENDAR

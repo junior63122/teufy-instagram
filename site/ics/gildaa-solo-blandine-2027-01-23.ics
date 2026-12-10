@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gildaa-solo-blandine-2027-01-23@teufy
+DTSTAMP:20261210T054501Z
+DTSTART:20270123T193000Z
+DTEND:20270124T003000Z
+SUMMARY:Gildaa (Solo) + Blandine
+LOCATION:Théâtre Denis\, Hyères
+DESCRIPTION:Infos : https://tandem83.com/evenement/gildaa-blandine-theatre_
+ denis-hyeres-concerts-2027/\nVia Teufy @teufy_official
+URL:https://tandem83.com/evenement/gildaa-blandine-theatre_denis-hyeres-con
+ certs-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Gildaa (Solo) + Blandine
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Gildaa (Solo) + Blandine
+END:VALARM
+END:VEVENT
+END:VCALENDAR
