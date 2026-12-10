@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-twiga-monte-carlo-2026-12-31@teufy
+DTSTAMP:20261210T142035Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve · Twiga Monte-Carlo
+LOCATION:Twiga\, 10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor\, 980
+ 00\, Monaco Monaco\, Monaco
+DESCRIPTION:Fête le Nouvel An sur la dancefloor de Twiga.\nInfos : https:/
+ /www.instagram.com/reel/DgvO6EQIusl/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/reel/DgvO6EQIusl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : New Year’s Eve · Twiga Monte-Carlo
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : New Year’s Eve · Twiga Monte-Carlo
+END:VALARM
+END:VEVENT
+END:VCALENDAR
