@@ -53,11 +53,11 @@
     {
       "url": "https://www.jds.fr/provence-alpes-cote-d-azur/agenda/electro-335_B",
       "nom": "Mungo’S Hi Fi",
-      "date": "2026-12-12",
       "lieu": "Le 109",
-      "raison": "Fiche d'un agrégateur (jds.fr) avec la mauvaise heure (22 h) : le site officiel du 109 annonce 20 h (le109.nice.fr/programmation/mungo-s-hi-fi, relu le 10/12/2026). Remplacée par la fiche de evenements-manuels.json.",
+      "raison": "Fiche d'un agrégateur (jds.fr) avec la mauvaise heure (22 h) : le site officiel du 109 annonce 20 h (le109.nice.fr/programmation/mungo-s-hi-fi, relu le 10/12/2026). Remplacée par la fiche de evenements-manuels.json. Retrait par le lien seulement (sans « date ») pour ne pas écarter aussi la fiche officielle du même nom.",
       "signale": "Claude (contrôle du réel du samedi)",
-      "le": "2026-12-10"
+      "le": "2026-12-10",
+      "jour": "2026-12-12"
     }
   ]
 }
