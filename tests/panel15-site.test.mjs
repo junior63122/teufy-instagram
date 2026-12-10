@@ -58,7 +58,7 @@ test('panel15 2 : pages à thème et de ville : la 1re journée sans affiche s\'
   assert.match(site, /agenda\(soirees, \{ t, base, lang, filtresVille: false, ouvrirSurAffiche: true \}\)/, 'pages de ville');
   assert.match(site, /filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true/, 'pages de style');
   assert.match(site, /afficheDabord: !sel\.parHeure, ouvrirSurAffiche: !sel\.unJour/, 'sélections (/noel/, étudiantes…)');
-  assert.match(app, /if \(j\.dataset\.jours\) return;/, 'pas de tuile d\'une seule date sur deux journées');
+  assert.match(app, /!j\.dataset\.jours && !j\.closest\('\.mise-compacte \.liste'\)\)/, 'pas de tuile d\'une seule date sur deux journées');
   assert.match(css, /\.liste \.jour\.jours-ouverture \.carte \.quand-long\{display:block!important/, 'chaque carte redit sa date');
   // Recherche : dans chaque journée, affiches d'abord seulement pendant une recherche.
   const cs = [{ id: 'x', sans: true, rang: 0 }, { id: 'y', sans: false, rang: 1 }];
