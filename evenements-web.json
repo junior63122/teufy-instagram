@@ -4692,9 +4692,11 @@
       "city": "Nice",
       "address": "",
       "url": "https://www.nikaia.fr",
-      "image": "",
+      "image": "https://scontent-sin6-1.cdninstagram.com/v/t51.82787-15/950164931_18454515502131431_4489290596695888525_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnX3VybGdlbiI6IkJBUklTIl0=&_nc_ohc=Pn5dfBXd0VYQ7kNvwH7dETr&_nc_oc=AdqYDIGfzEfzh67--AMcDsfNgFIQVVFrLpr02sDOwWbQcTZPpaG4-3n7Af1cQIRRtgc&_nc_zt=23&_nc_ht=scontent-sin6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lVmIdRnPPDs3qTwyv2IwUQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUKwV9ObQ4Xc0_G9LR0mw9_D6gdTOUqGl7Ng1QX3azKqw&oe=6B20C869",
       "price": null,
-      "tags": [],
+      "tags": [
+        "Rock"
+      ],
       "description": "",
       "public_cible": 0.6,
       "confiance": 0.8,
@@ -4703,9 +4705,16 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://www.nikaia.fr",
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "palaisnikaia.fr",
+          "url": "https://www.palaisnikaia.fr/billetterie",
+          "prix": null
+        }
+      ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "styles_web": true
     },
     {
       "source": "web",
