@@ -1756,7 +1756,9 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     // de grid-template-columns compte aussi les colonnes implicites créées par un ancien plan ; une carte placée hors des colonnes
     // prévues se reproduisait donc à chaque passage. On compte les colonnes après avoir retiré les placements du plan précédent.
     // Les lignes aussi : des cartes gardant leur ligne sans colonne sont rangées par le navigateur dans des colonnes en plus.
-    if (g.dataset.tasse) items.forEach((c) => { c.style.gridRow = ''; c.style.gridRowEnd = ''; if (c.dataset.plan) c.style.gridColumn = ''; });
+    // Grille hors de l'écran : on n'y touche pas (elle garde son plan jusqu'au prochain passage, sinon cartes en vrac).
+    const cachee = g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true });
+    if (g.dataset.tasse && !cachee) items.forEach((c) => { c.style.gridRow = ''; c.style.gridRowEnd = ''; if (c.dataset.plan) c.style.gridColumn = ''; });
     const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
     const remettre = () => items.forEach((c) => { c.style.gridRowEnd = ''; c.style.gridRow = ''; if (c.dataset.plan) { c.style.gridColumn = ''; c.classList.remove('rangee-fin', 'solo-large', 'solo-3', 'plan-large'); delete c.dataset.plan; } const a = c.querySelector(':scope > .affiche'); if (a?.dataset.grandi) { a.style.removeProperty('min-height'); a.classList.remove('grandie'); delete a.dataset.grandi; } });
     if (cols < 2 || g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion')) {
@@ -1765,7 +1767,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     }
     if (!g.__ro && window.ResizeObserver) { let f = 0; g.__ro = new ResizeObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(() => tasser(g)); }); items.forEach((c) => g.__ro.observe(c)); }
     // pas encore affichée : tassée quand ses cartes prennent leur taille
-    if (g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true })) return;
+    if (cachee) return;
     if (!g.dataset.tasse) g.dataset.ecart = parseFloat(cs.rowGap) || 0;
     const ecart = +g.dataset.ecart || 0;
     // Remise à plat puis nouveau plan, dans la même image (la taille finale ne bouge pas si rien n'a changé : pas de boucle).

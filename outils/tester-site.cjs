@@ -172,12 +172,14 @@ async function controlerStabilite(b) {
       if (!/class="lieu-tete/.test(html)) continue;
       await p.goto(B + `clubs-bars/${d}/`, { waitUntil: 'load' }); vus++;
       const m = await p.evaluate(() => {
-        const etroites = [...document.querySelectorAll('.lieu-grille .grille>.carte')].map((c) => c.querySelector('.infos')).filter((i) => i && i.offsetParent && i.getBoundingClientRect().width < 180).length;
+        const ei = [...document.querySelectorAll('.lieu-grille .grille>.carte')].map((c) => c.querySelector('.infos')).filter((i) => i && i.offsetParent && i.getBoundingClientRect().width < 180), etroites = ei.length;
+        // 10/12/2026 : échec vu seulement sur GitHub : détail de la première carte en cause
+        const detail = ei.slice(0, 1).map((i) => { const c = i.closest('.carte'), g = c.parentElement; return `carte class="${c.className}" ${Math.round(c.getBoundingClientRect().width)} px, infos ${Math.round(i.getBoundingClientRect().width)} px, style="${c.getAttribute('style') || ''}" | grille ${getComputedStyle(g).gridTemplateColumns} tasse=${g.dataset.tasse || ''} | ${Math.round(performance.now())} ms`; }).join('');
         const t = document.querySelector('.lieu-tete'), r = t.getBoundingClientRect();
         const droite = [...t.children].filter((e) => e.getBoundingClientRect().left > r.left + r.width / 2 && e.getBoundingClientRect().height > 40).length;
-        return { etroites, droite };
+        return { etroites, droite, detail };
       });
-      ok(m.etroites === 0, `ordi : /clubs-bars/${d}/ a ${m.etroites} carte(s) de soirée au texte écrasé (< 180 px)`);
+      ok(m.etroites === 0, `ordi : /clubs-bars/${d}/ a ${m.etroites} carte(s) de soirée au texte écrasé (< 180 px)${m.detail ? ` [${m.detail}]` : ''}`);
       ok(m.droite > 0, `ordi : /clubs-bars/${d}/ en-tête sans rien à droite (moitié vide)`);
     }
     ok(vus > 0, 'ordi : aucune page de lieu contrôlée');

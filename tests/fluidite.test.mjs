@@ -44,4 +44,5 @@ test('grille tassée : colonnes comptées sans les placements du plan précéden
   const compte = t.indexOf('gridTemplateColumns.split');
   assert.ok(t.indexOf("if (c.dataset.plan) c.style.gridColumn = ''") < compte, 'les colonnes du plan sont retirées avant de compter les colonnes');
   assert.ok(t.indexOf("c.style.gridRow = ''") < compte, 'les lignes du plan aussi (sinon colonnes implicites)');
+  assert.match(t, /if \(g\.dataset\.tasse && !cachee\) items\.forEach/, 'une grille hors écran garde son plan (pas de cartes en vrac)');
 });
