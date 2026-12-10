@@ -13,11 +13,7 @@
     "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
    ],
-   "stylesSoirees": [
-    "house",
-    "afro",
-    "live"
-   ],
+   "stylesSoirees": [],
    "prochaines": [
     {
      "id": "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
@@ -603,6 +599,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -610,6 +611,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",

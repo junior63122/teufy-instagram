@@ -8,62 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261211T190000Z
-DTEND:20261212T000000Z
-SUMMARY:BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-LOCATION:Frigo 16\, Nice
-DESCRIPTION:Brodinski et le Lariate Club fusionnent techno sombre et trap a
- u Frigo 16.\nFiche et billets : https://teufyparty.com/soiree/brodinski-to
- bhi-tm-et-friends-lariate-club-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/brodinski-tobhi-tm-et-friends-lariate-clu
- b-2026-12-11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:soiree-etudiante-fac-de-medecine-2026-12-11@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261211T220000Z
-DTEND:20261212T030000Z
-SUMMARY:Soirée étudiante Fac de Médecine
-LOCATION:High Club\, Nice
-DESCRIPTION:Soirée étudiante Fac de Médecine à High club\, entrée 15
- €\nFiche et billets : https://teufyparty.com/soiree/soiree-etudiante-fac
- -de-medecine-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/soiree-etudiante-fac-de-medecine-2026-12-
- 11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Soirée étudiante Fac de Médecine
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:la-california-love-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261212T210000Z
-DTEND:20261213T020000Z
-SUMMARY:LA CALIFORNIA LOVE
-LOCATION:garecroisette\, Nice
-DESCRIPTION:Un samedi soir 90s à la garecroisette : hip‑hop\, RnB\, ragg
- a et vibes nouvelles\, entrée libre et gratuite.\nFiche et billets : http
- s://teufyparty.com/soiree/la-california-love-2026-12-12/\nVia Teufy @teufy
- _official
-URL:https://teufyparty.com/soiree/la-california-love-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : LA CALIFORNIA LOVE
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:le-dix-huit-rap-et-pop-rock-night-2026-12-18@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
 SUMMARY:Le Dix‑Huit – Rap & Pop‑Rock Night
@@ -77,57 +23,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : Le Dix‑Huit – Rap & Pop‑Rock Night
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:more-than-dream-2026-12-18@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261218T230000Z
-DTEND:20261219T040000Z
-SUMMARY:More Than Dream
-LOCATION:High Club\, Nice
-DESCRIPTION:Célèbre le lancement des vacances de fin d'année sur le gran
- d dancefloor du front de mer.\nFiche et billets : https://teufyparty.com/s
- oiree/more-than-dream-2026-12-18/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/more-than-dream-2026-12-18/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : More Than Dream
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:damn-peach-x-cafe-toulonnais-2026-12-19@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261219T180000Z
-DTEND:20261219T230000Z
-SUMMARY:Damn Peach X Café Toulonnais
-LOCATION:Les Halles de Toulon\, Toulon
-DESCRIPTION:Damn Peach et le Café Toulon vous invitent le 19 décembre p
- our une soirée DJ + restauration.\nFiche et billets : https://teufyparty.
- com/soiree/damn-peach-x-cafe-toulonnais-2026-12-19/\nVia Teufy @teufy_offi
- cial
-URL:https://teufyparty.com/soiree/damn-peach-x-cafe-toulonnais-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Damn Peach X Café Toulonnais
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nouvel-an-2027-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261231T220000Z
-DTEND:20270101T030000Z
-SUMMARY:Nouvel An 2027
-LOCATION:High Club\, Nice
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/nouvel-an-2027
- -2026-12-31/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/nouvel-an-2027-2026-12-31/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Nouvel An 2027
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -8,25 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:char-bell-2026-12-11@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261211T200000Z
-DTEND:20261212T010000Z
-SUMMARY:Char Bell
-LOCATION:Casino de Beaulieu\, Beaulieu-sur-Mer
-DESCRIPTION:L'Arabic House Night avec Char Bell dans le cadre magique du Ca
- sino de Beaulieu.\nFiche et billets : https://teufyparty.com/soiree/char-b
- ell-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/char-bell-2026-12-11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Char Bell
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:honey-club-x-shafro-france-tour-2026-12-11@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:Honey Club X Shafro - France Tour
@@ -44,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kompa-raboday-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Kompa Raboday
@@ -59,64 +42,8 @@ DESCRIPTION:Ce soir : Kompa Raboday
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ben-carter-neon-experience-2026-12-17@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261217T193000Z
-DTEND:20261218T003000Z
-SUMMARY:Ben Carter (Neon Experience)
-LOCATION:Le Dix-Huit\, Nice
-DESCRIPTION:Neon Experience invite Ben Carter au Dix-Huit pour un set afro 
- house et tech house percutant.\nFiche et billets : https://teufyparty.com/
- soiree/ben-carter-neon-experience-2026-12-17/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/ben-carter-neon-experience-2026-12-17/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Ben Carter (Neon Experience)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nor-nights-oriental-rhythms-edition-2-2026-12-18@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261218T183000Z
-DTEND:20261218T233000Z
-SUMMARY:NŌR - Nights Oriental Rhythms · Édition #2
-LOCATION:So Blue Hôtel Restaurant\, Antibes
-DESCRIPTION:Percussions live\, tapas et clubbing afro-oriental pour la 2e 
- édition de NŌR à Antibes.\nFiche et billets : https://teufyparty.com/so
- iree/nor-nights-oriental-rhythms-edition-2-2026-12-18/\nVia Teufy @teufy_o
- fficial
-URL:https://teufyparty.com/soiree/nor-nights-oriental-rhythms-edition-2-202
- 6-12-18/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : NŌR - Nights Oriental Rhythms · Édition #2
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:coachellito-et-le-blanchon-auron-1600-opening-edition-2026-12-19@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261219T133000Z
-DTEND:20261219T183000Z
-SUMMARY:Coachellito & Le Blanchon Auron 1600 - Opening Edition
-LOCATION:Le Blanchon – Auron 1600\, Auron
-DESCRIPTION:Day party d'opening sur les pistes à Auron avec le crew Coache
- llito.\nFiche et billets : https://teufyparty.com/soiree/coachellito-et-le
- -blanchon-auron-1600-opening-edition-2026-12-19/\nVia Teufy @teufy_officia
- l
-URL:https://teufyparty.com/soiree/coachellito-et-le-blanchon-auron-1600-ope
- ning-edition-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Coachellito & Le Blanchon Auron 1600 - Opening Editio
- n
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:shafro-3-afro-shatta-bouyon-2026-12-20@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Shafro #3 - Afro\, Shatta\, Bouyon
@@ -129,45 +56,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : Shafro #3 - Afro\, Shatta\, Bouyon
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261231T180000Z
-DTEND:20261231T230000Z
-SUMMARY:Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
-LOCATION:Playa Chica\, Mandelieu-la-Napoule
-DESCRIPTION:Le réveillon électro du 31 décembre signé Aztek et Club Son
- ore en bord de mer.\nFiche et billets : https://teufyparty.com/soiree/azte
- k-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31/\nVia Teufy @t
- eufy_official
-URL:https://teufyparty.com/soiree/aztek-x-club-sonore-x-playa-chica-new-yea
- r-eve-31-12-2026-12-31/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Aztek X Club Sonore X Playa Chica - New Year Eve 31.1
- 2
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261231T210000Z
-DTEND:20270101T020000Z
-SUMMARY:Cerrone X Jimmy'Z MC - New Year's Eve
-LOCATION:Jimmy’z\, Monaco
-DESCRIPTION:Passe ton réveillon du Nouvel An au Jimmy'z avec la légende d
- isco Cerrone et le crew TANTRÜM.\nFiche et billets : https://teufyparty.c
- om/soiree/cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31/\nVia Teufy @teuf
- y_official
-URL:https://teufyparty.com/soiree/cerrone-x-jimmy-z-mc-new-year-s-eve-2026-
- 12-31/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Cerrone X Jimmy'Z MC - New Year's Eve
 END:VALARM
 END:VEVENT
 END:VCALENDAR
