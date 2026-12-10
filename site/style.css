@@ -39,7 +39,7 @@ em{font-style:normal;color:var(--corail)}
 @keyframes pouls{0%{box-shadow:0 0 0 0 #3dff8aaa}70%{box-shadow:0 0 0 10px #3dff8a00}100%{box-shadow:0 0 0 0 #3dff8a00}}
 
 /* barre : logo seul, langues, Instagram */
-.barre{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:rgba(11,11,15,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+.barre{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:rgba(11,11,15,.95);border-bottom:1px solid #ffffff14}
 .marque{display:flex;align-items:center;text-decoration:none}
 .marque img{height:32px;transition:transform .3s var(--doux)}
 .marque:hover img{transform:rotate(-6deg) scale(1.08)}
@@ -266,11 +266,11 @@ footer a{color:inherit}
 .recherche input::-webkit-search-cancel-button{display:none}
 .effacer{flex:none;width:30px;height:30px;border-radius:50%;border:0;background:#ffffff1a;color:var(--creme);font-size:1.25rem;line-height:1;cursor:pointer}
 .hero-recherche{display:flex;gap:8px;max-width:620px;margin-bottom:12px}
-.hero-recherche .recherche{flex:1;background:#0b0b0fcc;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-recherche .recherche{flex:1;background:#0b0b0fe6}
 .hero-recherche .bouton{flex:none}
 @media(max-width:520px){.hero-recherche .bouton{display:none}}
 .hero-texte .populaires{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:0.875rem!important;margin-bottom:20px!important;opacity:1!important}
-.populaires a{text-decoration:none;font-weight:700;background:#ffffff1f;border:1px solid #ffffff2e;padding:5px 11px;border-radius:999px;backdrop-filter:blur(6px);transition:background .2s}
+.populaires a{text-decoration:none;font-weight:700;background:#0b0b0f99;border:1px solid #ffffff2e;padding:5px 11px;border-radius:999px;transition:background .2s}
 .populaires a:hover{background:var(--corail);color:var(--nuit)}
 .nb-res{font-size:0.875rem;font-weight:700;opacity:.8;min-height:0}
 .nb-res:empty{display:none}
@@ -278,7 +278,7 @@ mark{background:#ff5a3c40;color:inherit;border-radius:3px;padding:0 1px}
 
 /* favoris */
 .carte{position:relative}
-.coeur{position:absolute;inset-inline-end:12px;top:12px;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:#0b0b0fb3;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s var(--doux)}
+.coeur{position:absolute;inset-inline-end:12px;top:12px;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:#0b0b0fd1;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s var(--doux)}
 .coeur::before{content:"";width:22px;height:22px;background:var(--creme);-webkit-mask:var(--coeur-vide) center/contain no-repeat;mask:var(--coeur-vide) center/contain no-repeat}
 .coeur[aria-pressed=true]::before{background:var(--corail);-webkit-mask-image:var(--coeur-plein);mask-image:var(--coeur-plein)}
 :root{--coeur-vide:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.3-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.7-8 11-8 11z' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E");--coeur-plein:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.3-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.7-8 11-8 11z'/%3E%3C/svg%3E")}
@@ -768,7 +768,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 }
 
 /* Page d'une soirée sur téléphone : infos en blocs compacts, barre « Billets » toujours à portée, conditions repliées */
-.barre-billets{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:31;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#16161ce6;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 18px 40px #000b;animation:monteBas .3s var(--doux)}
+.barre-billets{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:31;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#16161cf7;border:1px solid #ffffff22;border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 18px 40px #000b;animation:monteBas .3s var(--doux)}
 .barre-billets[hidden]{display:none}
 .barre-billets div{display:flex;flex-direction:column;line-height:1.15}
 .barre-billets b{font-size:1rem}
@@ -908,7 +908,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 @media(prefers-reduced-motion:reduce){.ap-mosaique img{animation:none}}
 /* Partage dans les en-têtes, les actus ; source sur la fiche soirée */
 .hero-texte{position:relative}
-.hero-partage{position:absolute;top:0;inset-inline-end:0;width:44px;height:44px;background:#0b0b0f99;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero-partage{position:absolute;top:0;inset-inline-end:0;width:44px;height:44px;background:#0b0b0fcc}
 .hero-texte .etiquette+.hero-partage+h1{margin-top:10px}
 .actu-partage{display:flex;align-items:center;gap:12px;margin:14px 0 18px;font-weight:700}
 .source-fiche{font-size:0.875rem;color:#cfc8bd;margin-top:16px;line-height:1.6}
@@ -1016,7 +1016,7 @@ details[data-bloc="tri"]>.groupe{inset-inline-start:auto;inset-inline-end:0}
 .rangee,.photos{scrollbar-width:none}
 .rangee::-webkit-scrollbar,.photos::-webkit-scrollbar{display:none}
 .a-fleches{position:relative}
-.fleche{position:absolute;top:calc(50% + 10px);transform:translateY(-50%);z-index:3;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff2e;background:#0b0b10d9;color:var(--creme);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 30px #000a;backdrop-filter:blur(8px);transition:transform .2s var(--doux),background .2s,opacity .2s}
+.fleche{position:absolute;top:calc(50% + 10px);transform:translateY(-50%);z-index:3;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff2e;background:#0b0b10d9;color:var(--creme);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 30px #000a;transition:transform .2s var(--doux),background .2s,opacity .2s}
 .fleche:hover{background:var(--corail);color:var(--nuit);transform:translateY(-50%) scale(1.08)}
 .fleche:focus-visible{outline:2px solid var(--corail);outline-offset:3px}
 .fleche.prec{inset-inline-start:-14px}.fleche.suiv{inset-inline-end:-14px}
@@ -1271,7 +1271,7 @@ html[data-saison=nouvel-an] .hero h1 em{background:linear-gradient(90deg,#d4af37
   .g-pros summary:hover,.g-pros[open] summary{background:#ff7a5f}
 }
 /* Barre d'onglets (mobile) : toujours visible, gros boutons, libellés courts. */
-.onglets{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(11,11,15,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid #ffffff1a}
+.onglets{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(11,11,15,.94);border-top:1px solid #ffffff1a}
 .onglets a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;padding:4px 2px;border-radius:14px;text-decoration:none;font-size:0.75rem;font-weight:700;color:#d6d0c6;-webkit-tap-highlight-color:transparent}
 .onglets a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .onglets a[aria-current]{color:var(--corail)}
@@ -1667,7 +1667,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
 .artiste-carte b{font-size:1.125rem;overflow-wrap:anywhere}
 .artiste-carte small{opacity:.75;font-size:0.8125rem}
 /* Bouton retour bien visible (12/11/2026 : « pas de flèche pour revenir à la liste des DJ ») */
-a.retour{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;margin-bottom:14px;border-radius:999px;background:#0b0b0fb3;border:1px solid #ffffff2e;color:var(--creme);font-weight:700;font-size:0.875rem;text-decoration:none;backdrop-filter:blur(6px)}
+a.retour{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;margin-bottom:14px;border-radius:999px;background:#0b0b0fd9;border:1px solid #ffffff2e;color:var(--creme);font-weight:700;font-size:0.875rem;text-decoration:none}
 a.retour:hover{border-color:var(--corail)}
 .artiste-intro{font-weight:600}
 .artiste-bio{font-size:0.9375rem;opacity:.85}
@@ -1747,7 +1747,7 @@ a.retour:hover{border-color:var(--corail)}
 .filtre-types .puce{font:inherit;font-weight:700;cursor:pointer;border:0;color:var(--creme)}
 .filtre-types .puce.actif{background:var(--creme);color:var(--nuit)}
 /* « Je cherche » (page Ce soir, 13/11/2026) */
-.je-cherche{position:sticky;top:var(--haut-barre,56px);z-index:20;max-width:1240px;margin:18px auto 0;padding:12px 16px;background:#0b0b0fe6;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.je-cherche{position:sticky;top:var(--haut-barre,56px);z-index:20;max-width:1240px;margin:18px auto 0;padding:12px 16px;background:#0b0b0ff7;border-bottom:1px solid #ffffff14;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 .je-cherche .jc-titre{margin:0;font-weight:800;font-family:var(--titre);font-size:1.25rem}
 .je-cherche .jc-rubriques{margin:0;flex:1 1 auto}
 .je-cherche .puce{font:inherit;font-weight:700;cursor:pointer;border:0;color:var(--creme)}
@@ -1792,7 +1792,7 @@ a.retour:hover{border-color:var(--corail)}
 .fiche-lieu[data-statut="ferme"] img{opacity:.5;filter:grayscale(.7)}
 .fiche-lieu[data-statut="ferme"]:hover img{opacity:.85;filter:none}
 .lieux-fermes h3{opacity:.8}
-.affiche .ville-tag{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 11px 5px 9px;border-radius:999px;background:#0b0b0fd9;color:var(--creme);font-weight:800;font-size:0.8125rem;letter-spacing:.02em;backdrop-filter:blur(6px)}
+.affiche .ville-tag{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 11px 5px 9px;border-radius:999px;background:#0b0b0fd9;color:var(--creme);font-weight:800;font-size:0.8125rem;letter-spacing:.02em}
 .affiche .ville-tag::before{content:"";width:12px;height:12px;background:var(--corail);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z'/%3E%3C/svg%3E") center/contain no-repeat}
 .similaires .affiche .ville-tag{display:none}
 .fiche-tard{overflow:hidden;padding:0}
@@ -1968,7 +1968,7 @@ button.bouton{font-family:var(--texte)}
 :is(form,div,section,header):has(> .recherche .sugg:not([hidden])),.hero:has(.sugg:not([hidden])),.hero-texte:has(.sugg:not([hidden])){position:relative;z-index:35}
 /* Accueil « 3 gestes » et liste compacte (08/12/2026, directeur : « le site est vraiment très compliqué à utiliser »). */
 .gestes{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:620px;margin-top:6px}
-.gestes a{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 14px;border-radius:16px;background:#0b0b0fcc;border:1.5px solid #ffffff2a;color:var(--creme);text-decoration:none;font-weight:800;font-size:0.9688rem;line-height:1.15;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.gestes a{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 14px;border-radius:16px;background:#0b0b0fcc;border:1.5px solid #ffffff2a;color:var(--creme);text-decoration:none;font-weight:800;font-size:0.9688rem;line-height:1.15}
 .gestes a svg{flex:none;color:var(--corail)}
 .gestes a:hover,.gestes a:focus-visible{border-color:var(--corail)}
 .rapides{display:none}

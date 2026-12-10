@@ -147,6 +147,21 @@ async function controlerStabilite(b) {
     await p.close();
   }
   await c.close();
+  // 10/12/2026 (directeur : « le site est ultra lent et pas fluide ») : sur ordinateur, /soirees-nice/ sautait de 0,44 à
+  // l'arrivée de la feuille complète (règles de « Ce soir » absentes de la feuille critique) sans qu'aucun test ne le voie.
+  const oc = await b.newContext({ viewport: { width: 1440, height: 900 } });
+  for (const u of ['', 'soirees-nice/', 'ce-soir/', 'soirees-techno/', 'clubs-bars/', 'en/', 'ce-week-end/']) {
+    if (!fs.existsSync(path.join(ROOT, u, 'index.html'))) continue;
+    const p = await oc.newPage();
+    try {
+      await p.addInitScript(() => { window.__cls = 0; try { new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch {} });
+      await p.goto(B + u, { waitUntil: 'load' }); await p.waitForTimeout(3000);
+      const cls = await p.evaluate(() => window.__cls);
+      ok(cls < 0.1, `ordi : CLS ${cls.toFixed(3)} sur /${u} (doit rester < 0,1 : la page saute au chargement)`);
+    } catch (e) { echecs.push(`ordi : stabilité de /${u} non mesurée (${e.message.split('\n')[0]})`); }
+    await p.close();
+  }
+  await oc.close();
   const o = await b.newContext({ viewport: { width: 1440, height: 900 } });
   const p = await o.newPage();
   try {
