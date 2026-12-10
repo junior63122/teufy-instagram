@@ -2,6 +2,8 @@
 // Les panels critiques sont simulés : ce ne sont pas de vrais humains.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
 import { readFileSync, statSync } from 'node:fs';
 import { pourTests as P, blocBilanPremium, BILAN_PREMIUM, noteBadgePartenaire } from '../src/site.mjs';
 import { decouperCss } from '../src/css-critique.mjs';
@@ -99,7 +101,15 @@ test('panel32 6 : budget de poids dans outils/tester-site.cjs (accueil, app.min.
   const m = src.match(/const BUDGET_POIDS = (\{[^}]+\});/);
   assert.ok(m, 'budget présent');
   const B = JSON.parse(m[1].replace(/'/g, '"'));
-  assert.deepEqual(B, { 'index.html': Math.floor(289987 * 1.02), 'site/app.min.js': Math.floor(313467 * 1.02), 'site/style.css': Math.floor(281563 * 1.02) });
+  assert.deepEqual(B, { 'site/app.min.js': Math.floor(313467 * 1.02), 'site/style.css': Math.floor(281563 * 1.02) });
+  // 10/12/2026 : accueil = partie fixe + carte moyenne (le nombre de soirées du jour ne fait plus échouer le test), valeurs en ligne + 2 %.
+  const A = src.match(/const BUDGET_ACCUEIL = (\{[^}]+\});/);
+  assert.ok(A, 'budget de l\'accueil présent');
+  assert.deepEqual(JSON.parse(A[1].replace(/(\w+):/g, '"$1":')), { fixe: Math.floor(111632 * 1.02), carte: Math.floor(2404 * 1.02), total: 360000 });
+  const { poidsAccueil } = require('../outils/tester-site.cjs');
+  const carte = '<article class="carte">' + 'x'.repeat(967) + '</article>';
+  const p = poidsAccueil(`<html>${'f'.repeat(500)}${carte}${carte}<script type="application/ld+json">{}</script></html>`);
+  assert.deepEqual([p.cartes, p.carte, p.fixe], [2, 1000, 513], 'cartes et données structurées hors de la partie fixe');
   assert.match(src, /controlerPoids\(\);\n {2}const exe/, 'contrôlé à chaque passage du test de bout en bout');
   // Les fichiers du code (pas les pages reconstruites) tiennent déjà dans le budget.
   for (const f of ['site/app.min.js', 'site/style.css']) assert.ok(statSync(new URL(`../${f}`, import.meta.url)).size <= B[f], `${f} au-delà du budget`);

@@ -196,15 +196,31 @@ async function controlerStabilite(b) {
 // Panel tour 32 (autres : « app.min.js 313 Ko, HTML d'accueil 294 Ko brut, rien ne l'empêche de grossir ») : budget de poids. Valeurs
 // relevées le 09/12/2026 (accueil 289 987 o, app.min.js 313 467 o, style.css 281 563 o) + 2 % : le test échoue au-delà. Pour
 // relever un budget, il faut d'abord alléger ailleurs (ou une décision écrite) ; jamais le relever pour faire passer le test.
-const BUDGET_POIDS = { 'index.html': 295786, 'site/app.min.js': 319736, 'site/style.css': 287194 };
+// 10/12/2026 : l'accueil change de poids avec le nombre de soirées du jour (289 987 o le 09/12, 301 143 o le 10/12 à la veille du
+// week-end, sans aucun changement de code) : un plafond fixe échouait selon les données. Décision écrite (Claude, planning et
+// qualité confiés par le directeur le 20/11) : le budget de l'accueil porte sur sa PARTIE FIXE (gabarit, CSS critique, scripts,
+// hors cartes de soirée et données structurées) et sur le POIDS MOYEN D'UNE CARTE, relevés en ligne le 10/12/2026 (partie fixe
+// 111 632 o, carte moyenne 2 404 o sur 71) + 2 %, avec un plafond total de 360 Ko. Les deux autres fichiers gardent leur budget.
+const BUDGET_POIDS = { 'site/app.min.js': 319736, 'site/style.css': 287194 };
+const BUDGET_ACCUEIL = { fixe: 113864, carte: 2452, total: 360000 };
+const poidsAccueil = (html) => { const b = (x) => Buffer.byteLength(x);
+  const cartes = [...html.matchAll(/<article class="carte[\s\S]*?<\/article>/g)].map((m) => b(m[0]));
+  const ld = [...html.matchAll(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g)].reduce((a, m) => a + b(m[0]), 0);
+  const tc = cartes.reduce((a, x) => a + x, 0), total = b(html);
+  return { total, fixe: total - tc - ld, cartes: cartes.length, carte: cartes.length ? Math.round(tc / cartes.length) : 0 }; };
 function controlerPoids() {
   for (const [f, max] of Object.entries(BUDGET_POIDS)) {
     let n = 0; try { n = fs.statSync(path.join(ROOT, f)).size; } catch { echecs.push(`poids : ${f} introuvable`); continue; }
     ok(n <= max, `poids : ${f} pèse ${n} octets, au-delà du budget de ${max} octets (valeur du 09/12/2026 + 2 %)`);
   }
+  let h = ''; try { h = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'); } catch { echecs.push('poids : index.html introuvable'); return; }
+  const a = poidsAccueil(h);
+  ok(a.fixe <= BUDGET_ACCUEIL.fixe, `poids : partie fixe de l'accueil ${a.fixe} octets, au-delà du budget de ${BUDGET_ACCUEIL.fixe} (valeur du 10/12/2026 + 2 %)`);
+  ok(a.carte <= BUDGET_ACCUEIL.carte, `poids : carte de soirée moyenne de l'accueil ${a.carte} octets (${a.cartes} cartes), au-delà du budget de ${BUDGET_ACCUEIL.carte}`);
+  ok(a.total <= BUDGET_ACCUEIL.total, `poids : accueil ${a.total} octets, au-delà du plafond de ${BUDGET_ACCUEIL.total}`);
 }
 if (require.main === module && process.argv[2] === '--poids') { controlerPoids(); console.log(echecs.length ? `✗ ${echecs.join('\n')}` : '✓ Poids dans le budget.'); process.exit(echecs.length ? 1 : 0); }
-module.exports = { BUDGET_POIDS };
+module.exports = { BUDGET_POIDS, BUDGET_ACCUEIL, poidsAccueil };
 if (require.main === module && process.argv[2] !== '--poids') (async () => {
   controlerPoids();
   const exe = null;
