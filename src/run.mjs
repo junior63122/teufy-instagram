@@ -29,6 +29,7 @@ import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
 import { BANQUE, BANQUE_VRAIES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
+import { adresseVersionnee, servieIdentique, LOCAUX } from './medias-en-ligne.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -1052,7 +1053,9 @@ async function publishPrepared(id) {
   await writeFile(f, JSON.stringify(p, null, 2));
 
   let base = MEDIA_BASE;
-  const url = (name) => `${base}/${id}/${name}`;
+  // Adresse unique liée au contenu (10/12/2026) : les fichiers gardent le même nom d'une semaine à l'autre, et le cache du site
+  // servait l'ancienne image à Instagram (carrousel Nouvel An du 09/12 publié avec des slides du 02/12).
+  const url = (name) => adresseVersionnee(`${base}/${id}/${name}`, path.join(dir, name));
   const urls = () => (p.video ? [url(p.video), url(p.couverture), ...(p.video_instagram ? [url(p.video_instagram)] : [])] : [...p.images.map(url), ...(p.story ? [url(p.story)] : []), ...(p.story_debat ? [url(p.story_debat)] : [])]);
   if (!(await waitOnline(urls(), 12 * 60e3))) {
     const fb = process.env.MEDIA_FALLBACK_URL;
@@ -1140,9 +1143,8 @@ async function waitOnline(urls, timeoutMs) {
   const t0 = Date.now();
   for (const u of urls) {
     for (;;) {
-      const ok = await fetch(u, { method: 'HEAD', cache: 'no-store' }).then((r) => r.ok).catch(() => false);
-      if (ok) break;
-      if (Date.now() - t0 > timeoutMs) return false;
+      if (await servieIdentique(u, LOCAUX.get(u))) break;
+      if (Date.now() - t0 > timeoutMs) { console.error(`::warning::Pas en ligne (ou ancienne version servie) : ${u}`); return false; }
       await new Promise((r) => setTimeout(r, 15000));
     }
   }
@@ -1522,7 +1524,7 @@ async function storiesPublier(S) {
   const fh = path.join(ROOT, S.FICHIER_HISTO);
   const histo = existsSync(fh) ? JSON.parse(readFileSync(fh, 'utf8')) : [];
   let base = MEDIA_BASE;
-  const url = (n) => `${base}/stories/${n}`;
+  const url = (n) => adresseVersionnee(`${base}/stories/${n}`, path.join(MEDIA_DIR, 'stories', n));
   const images = S.fichiersEnLigne(plan).map(url); // images et vidéos copiées (repost)
   if (images.length && !DRY && ig && !(await waitOnline(images, 4 * 60e3))) { // sinon l'adresse de secours GitHub, en ligne dès l'envoi
     const fb = process.env.MEDIA_FALLBACK_URL;
