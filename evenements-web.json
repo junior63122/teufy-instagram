@@ -8,6 +8,28 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "Facteur Party – Soirée des célibataires",
+      "start": "2026-12-17T19:00:00.000Z",
+      "venue": "Calypso",
+      "city": "Fréjus-Plage",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgwkTsasues/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/934771856_122148958941067888_3318146504149917346_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RT-h8Y98WYwQ7kNvwFkZe76&_nc_oc=AdpThQpt9aIyUJ_m2gDxOu_nWfUdCMwjMnW4o5UZRqRosm0x7PyDo3CKiqJfvk_iYrU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=9EdoEN6vinfRvhb-S2QI_A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyLIx7-KItP728nyaa_UmXeYhoxg5jz_EqxEEtqE4pFQ&oe=6B2096CB",
+      "price": null,
+      "tags": [],
+      "description": "Le jeudi 17 décembre, le Calypso de Fréjus‑Plage lance la Facteur Party, une soirée dédiée aux célibataires. Le concept : chaque membre du staff (serveuses, serveurs, DJ) reçoit un numéro et les participants échangent des messages pour créer des rencontres inattendues. Ambiance festive, musique variée et surprises tout au long de la nuit, le tout dans le cadre cosy du club en bord de mer. Pas de dress code imposé, l’entrée est libre mais prépare‑toi à être actif et à oser le premier pas. Une occasion idéale de mixer fun et nouvelles rencontres sous les lumières de la Côte d’Azur.",
+      "public_cible": 0.9,
+      "confiance": 0.7,
+      "buzz": 0.45,
+      "buzz_raison": "Première soirée à thème célibataire du Calypso, promotion active sur Instagram, date en semaine mais concept original.",
+      "accroche": "Une soirée célibataire décalée où le staff du Calypso devient le jeu !",
+      "instagram": [
+        "le_calypso_frejus"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "New Year’s Eve | Twiga Monte-Carlo",
       "start": "2026-12-31T22:59:00.000Z",
       "venue": "Twiga Monte-Carlo",
@@ -5562,6 +5584,6 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-10T16:09:02.803Z",
+  "maj_instagram": "2026-12-10T16:20:22.274Z",
   "echec_web": "2026-12-10T12:15:49.377Z"
 }
