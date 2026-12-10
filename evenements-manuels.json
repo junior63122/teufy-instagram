@@ -79,5 +79,22 @@
   "accroche": "Le Bulldog Pompei ouvre exceptionnellement de 22 h à 6 h pour passer à 2027, avec un live set DJ.",
   "description": "Soirée du Nouvel An au Bulldog Pompei, dans le Vieux-Nice : ouverture exceptionnelle de 22 h à 6 h, live set DJ. Le prix n'est pas annoncé.",
   "_note": "Panel tour 17 (lot données) : annoncée par @bulldogpompeipub le 3 décembre 2026 (publication DgfrwN_oLsy : « Jeudi 31 Décembre, ouverts de 22h à 6h, live set »). Adresse : contenus/lieux-manuels.json."
+ },
+ {
+  "name": "Mungo’s Hi Fi",
+  "start": "2026-12-12T20:00:00+01:00",
+  "venue": "Le 109",
+  "city": "Nice",
+  "address": "",
+  "url": "https://le109.nice.fr/programmation/mungo-s-hi-fi",
+  "image": "",
+  "price": 15,
+  "tags": [
+   "sound system"
+  ],
+  "accroche": "Mungo’s Hi Fi au 109 à Nice, samedi 12 décembre à 20 h.",
+  "description": "Annoncé par Le 109 : samedi 12 décembre 2026 à 20 h, à partir de 15 €. Le collectif présente sa culture « sound system, de ses racines jamaïcaines aux raves ».",
+  "confiance": 1,
+  "_note": "Ajoutée le 10/12/2026 : heure et prix relus sur le site officiel du 109 (l'agrégateur jds.fr donnait 22 h, fiche retirée dans contenus/soirees-retirees.json)."
  }
 ]
