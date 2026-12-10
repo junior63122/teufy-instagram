@@ -135,7 +135,7 @@ test("/noel/ « Ailleurs en France » : jamais « avec une conso incluse » (pas
   assert.equal(sansPromesse('Soirée électro de Noël au Minotaure, 10 € avec une conso incluse.'), 'Soirée électro de Noël au Minotaure, 10 €.');
   assert.equal(sansPromesse('Entrée 8 € + 1 boisson.'), '');
   assert.equal(sansPromesse("Rim'K en concert au Mediator, un vendredi rap avant les fêtes"), "Rim'K en concert au Mediator, un vendredi rap avant les fêtes");
-  assert.match(lire('src/site.mjs'), /accroche: sansFraisAnnexes\(sansPromesse\(e\.accroche\)\)/); // panel tour 31 : frais de table retirés aussi
+  assert.match(lire('src/site.mjs'), /accroche: sansStyleNonVerifie\(sansFraisAnnexes\(sansPromesse\(e\.accroche\)\), e\)/); // panel tour 31 : frais de table retirés aussi
 });
 
 test("organisateur non précisé : donnée fournie au site (« c'est toi ? »), jamais un nom deviné", () => {

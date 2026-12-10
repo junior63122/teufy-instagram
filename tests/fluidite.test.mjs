@@ -42,7 +42,16 @@ test('grille tassée : colonnes comptées sans les placements du plan précéden
   const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
   const t = app.slice(app.indexOf('const tasser = (g) => {'), app.indexOf('const completerRangees = '));
   const compte = t.indexOf('gridTemplateColumns.split');
-  assert.ok(t.indexOf("if (c.dataset.plan) c.style.gridColumn = ''") < compte, 'les colonnes du plan sont retirées avant de compter les colonnes');
-  assert.ok(t.indexOf("c.style.gridRow = ''") < compte, 'les lignes du plan aussi (sinon colonnes implicites)');
-  assert.match(t, /if \(g\.dataset\.tasse && !cachee\) items\.forEach/, 'une grille hors écran garde son plan (pas de cartes en vrac)');
+  const remettre = t.slice(t.indexOf('const remettre = '), t.indexOf('\n', t.indexOf('const remettre = ')));
+  assert.match(remettre, /if \(c\.dataset\.plan\) \{ c\.style\.gridColumn = ''/, 'les colonnes du plan sont retirées');
+  assert.match(remettre, /c\.style\.gridRow = ''/, 'les lignes du plan aussi (sinon colonnes implicites)');
+  assert.ok(t.indexOf('if (g.dataset.tasse && !cachee) remettre();') > 0 && t.indexOf('if (g.dataset.tasse && !cachee) remettre();') < compte, 'remis à plat avant de compter les colonnes');
+  assert.match(t, /if \(g\.dataset\.tasse && !cachee\) remettre\(\)/, 'une grille hors écran garde son plan (pas de cartes en vrac)');
+});
+
+test('grille tassée : une colonne plus courte n’a pas de trou en bas (contrôle du soir du 10/12 : soirée sans affiche à côté de deux affiches)', () => {
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  const t = app.slice(app.indexOf('const tasser = (g) => {'), app.indexOf('const completerRangees = '));
+  assert.match(t, /if \(plan\.large < 0\) \{ const f = Math\.max\(\.\.\.bas\); der\.forEach/);
+  assert.match(t, /alignSelf: 'stretch'/);
 });
