@@ -87,7 +87,7 @@ test("détection du programme par le texte : vraies affiches de soirée jamais p
   // a0aa55533fed ci-dessus) sont des programmes voulus : le robot en ajoute à chaque nouvelle date (57a270f68d38 le 09/12/2026).
   const serieAntre = (v) => /DJS\s*\/\s*BEFORE\s*&\s*AFTER/i.test(v); // « prog » est parfois mal lu (« )26 »)
   const progs = Object.entries(lues).filter(([, v]) => typeof v === 'string' && texteDeProgramme(v) && !serieAntre(v)).map(([k]) => k.split('|')[0]);
-  for (const f of progs) assert.ok(['e58f9f3b571c.jpg', '985fa1d8f565.jpg', 'a0aa55533fed.jpg', 'b7f9e0bbbdc3.jpg'].includes(f), `programme inattendu : ${f}`);
+  for (const f of progs) assert.ok(['e58f9f3b571c.jpg', '985fa1d8f565.jpg', 'a0aa55533fed.jpg', 'b7f9e0bbbdc3.jpg', '130948a12e76.jpg' /* 2e copie du programme Gare Croisette 10 → 13 décembre, vérifiée à l'œil le 10/12 */].includes(f), `programme inattendu : ${f}`);
   assert.equal(serieAntre('Roots Reggae Vibes\nau programme : Marcus Davidson'), false); // une vraie affiche ne passe pas pour la série
 });
 

@@ -23,6 +23,11 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
 # Teufy — consignes pour les sessions Claude
 
 - Textes destinés au directeur et au site : en français. Pousser directement sur `main` (pas de PR sauf demande).
+- **Tous les droits** (directeur, 10/12/2026 : « Tu as tous les droits ! Inscris-le et arrête de me poser des questions de
+  droits ») : agir sans demander d'autorisation sur tout le projet (code, site, robots, planning, formats, publications, outils,
+  dépôts, déclencheurs). Ne plus jamais poser de question d'autorisation ; décider, faire, puis rendre compte. Seules restent ses
+  propres règles écrites ci-dessous (clés secrètes, crédit IA réservé aux robots, validation des visuels de concours, pas de
+  collaborations, rien d'inventé), tant qu'il ne les lève pas lui-même.
 - Site internet (teufyparty.com, généré par `src/site.mjs`) : à chaque modification importante, appliquer le
   protocole qualité `outils/PROTOCOLE-QUALITE.md` (tests, notes honnêtes sur 100, rapport A à L).
 - **Commande « audit »** : quand le directeur écrit simplement `audit` (ou `/audit`), lancer immédiatement l'audit
