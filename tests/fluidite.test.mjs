@@ -38,12 +38,10 @@ test('fluidité : indentation entre balises réduite au retour à la ligne (le b
   assert.equal(compacterBlancs('<textarea name="m"></textarea>'), '<textarea name="m"></textarea>');
 });
 
-test('grille tassée : colonnes comptées sans les placements du plan précédent, et filet contre les cartes écrasées (CI 10/12)', () => {
+test('grille tassée : colonnes comptées sans les placements du plan précédent (CI 10/12 : carte écrasée dans une colonne en trop)', () => {
   const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
   const t = app.slice(app.indexOf('const tasser = (g) => {'), app.indexOf('const completerRangees = '));
   const compte = t.indexOf('gridTemplateColumns.split');
   assert.ok(t.indexOf("if (c.dataset.plan) c.style.gridColumn = ''") < compte, 'les colonnes du plan sont retirées avant de compter les colonnes');
   assert.ok(t.indexOf("c.style.gridRow = ''") < compte, 'les lignes du plan aussi (sinon colonnes implicites)');
-  assert.match(t, /c\.offsetWidth < Math\.min\(140, largeurCol \/ 2\)/);
-  assert.match(t, /g\.dataset\.sansTasse === String\(innerWidth\)/);
 });

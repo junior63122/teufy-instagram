@@ -1766,8 +1766,6 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     if (!g.__ro && window.ResizeObserver) { let f = 0; g.__ro = new ResizeObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(() => tasser(g)); }); items.forEach((c) => g.__ro.observe(c)); }
     // pas encore affichée : tassée quand ses cartes prennent leur taille
     if (g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true })) return;
-    // plan annulé par le filet de sécurité pour cette largeur d'écran : pas de nouvel essai (pas de boucle avec l'observateur)
-    if (g.dataset.sansTasse === String(innerWidth)) return;
     if (!g.dataset.tasse) g.dataset.ecart = parseFloat(cs.rowGap) || 0;
     const ecart = +g.dataset.ecart || 0;
     // Remise à plat puis nouveau plan, dans la même image (la taille finale ne bouge pas si rien n'a changé : pas de boucle).
@@ -1801,10 +1799,6 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     for (const i of ordre) { const c = vis[i], k = plan.col[i], t = bas[k] + (nb[k] ? ecart : 0), h = Math.max(1, Math.ceil(c.offsetHeight)); c.style.gridRow = `${t + 1} / span ${h}`; bas[k] = t + h; nb[k]++; }
     if (plan.large >= 0) { const c = vis[plan.large], t = Math.max(...bas.slice(plan.largeDe, plan.largeDe + plan.largeSur)) + ecart; c.style.gridRow = `${t + 1} / span ${Math.max(1, Math.ceil(c.offsetHeight))}`; }
     g.dataset.trou = String(Math.round(plan.trou));
-    // Filet de sécurité (même incident) : si une carte se retrouve plus étroite que la moitié d'une colonne normale, le plan est
-    // annulé et la grille reprend sa disposition simple (jamais de carte écrasée, quelle que soit la cause).
-    const largeurCol = (g.clientWidth - (parseFloat(cs.columnGap) || 0) * (cols - 1)) / cols;
-    if (vis.some((c) => c.offsetWidth < Math.min(140, largeurCol / 2))) { g.style.gridAutoRows = ''; g.style.rowGap = ''; remettre(); items.forEach((c) => { c.style.alignSelf = ''; }); delete g.dataset.tasse; g.dataset.trou = ''; g.dataset.sansTasse = String(innerWidth); }
   };
   const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
   qsa('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
