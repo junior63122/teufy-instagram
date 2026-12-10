@@ -4,6 +4,33 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 10/12/2026 : veille quotidienne
+- **Relevé technique** : celui du matin n'est pas encore parti (horaire retardé par GitHub, comme les jours précédents). Le dernier
+  relevé date du 09/12 à 18 h 59 UTC et a réussi. API Instagram en v26.0 (Meta est en v27.0 depuis le 04/11 ; rien d'obligatoire
+  pour nous, la v26.0 reste valable). Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : ouverts.
+  Actions GitHub et Node : rien en fin de vie. npm : 0 faille, à la racine comme dans le studio.
+- **Sources de soirées** : les trois nouvelles sources gratuites du Var branchées le 09/12 (Tandem, Zénith de Toulon et Le Live,
+  Le Télégraphe) fonctionnent en production : leurs concerts sont sur /soirees-toulon/ et sur les pages de lieu de Toulon.
+  Restent muets : Shotgun (429, protection anti-robots, non contournée) et Eventbrite (405 au relevé du soir ; il répondait
+  200 le 09/12 au matin : refus selon l'heure, à revoir au prochain relevé).
+- **Annonces officielles** :
+  - Meta : Graph API v27.0 (04/11) : modifier l'étiquette IA d'un post déjà publié devient possible ; les changements cassants
+    touchent les catalogues et les audiences publicitaires, que nous n'utilisons pas. Rien de nouveau au changelog Instagram.
+  - **Groq** : un blog de développeur parle d'un mail de Groq annonçant des limites plus basses pour l'offre gratuite à
+    partir du 14/12 (10 requêtes par minute et 100 par jour et par modèle). Ce n'est **pas confirmé** dans la documentation
+    officielle. Pas de changement de code pour l'instant : la reconstruction du site passe déjà d'un modèle à l'autre et
+    finit sur Gemini en secours. À surveiller le 14/12 dans le relevé et les passages du robot.
+  - Gemini : aucun arrêt annoncé pour gemini-3.8-flash. GitHub Actions, ElevenLabs, TikTok : rien qui nous touche.
+- **Robots** : depuis le 09/12 à 6 h UTC, 89 passages réussis et 2 en échec : une mise en ligne (raté passager de GitHub Pages,
+  les suivantes ont réussi) et un contrôle qualité sur la version 2.08.01 (actu « XXL » et carte serrée sur une page de lieu
+  de Toulon, réparés le soir même, contrôle vert ensuite). La réparation de la veille réactive du 09/12 tient : aucun « envoi
+  refusé » depuis.
+- **Soirées des 7 prochains jours** (relevé du 09/12 au soir) : 61 (Nice 30, Cannes 7, Toulon 5, Antibes 3, La Garde 2…).
+  Manquent : 14 heures, 28 prix, 15 affiches, 5 billetteries. Trois soirées du 12/12 sans affiche : Take Control (High Club,
+  site derrière Cloudflare, non contourné), Ben Carter (Le Dix-Huit), Showcase #5 (MJC Picaud). Rien ajouté à la main, rien
+  inventé.
+- **Vidéos du Drive** : aucune nouvelle vidéo depuis le 06/12, la sauvegarde est à jour. Rien supprimé, déplacé ni partagé.
+
 ## 09/12/2026 : veille quotidienne
 - **Relevé technique** : celui de 5 h 17 UTC n'est pas encore parti (GitHub retarde ses horaires : les 06, 07 et 08/12, il
   est parti entre 14 h 26 et 17 h 02 UTC). Ce n'est pas une panne : relancé automatiquement à 7 h 11 UTC par la veille réactive (garde-fou prévu).
