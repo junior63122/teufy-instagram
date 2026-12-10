@@ -1751,8 +1751,12 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   // carte de sa colonne qui finit le plus tôt. L'ordre du document (lecteur d'écran, clavier) ne change pas ; aucune carte n'est
   // étirée (pas de crème vide). Une journée encore hors de l'écran (content-visibility) est tassée quand elle s'affiche.
   const tasser = (g) => {
-    const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
     const items = [...g.children];
+    // 10/12/2026 (contrôle GitHub, 1920 px : carte « Brodinski » écrasée à 2 px dans une grille « à 5 colonnes ») : la valeur calculée
+    // de grid-template-columns compte aussi les colonnes implicites créées par un ancien plan ; une carte placée hors des colonnes
+    // prévues se reproduisait donc à chaque passage. On compte les colonnes après avoir retiré les placements du plan précédent.
+    if (g.dataset.tasse) items.forEach((c) => { if (c.dataset.plan) c.style.gridColumn = ''; });
+    const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
     const remettre = () => items.forEach((c) => { c.style.gridRowEnd = ''; c.style.gridRow = ''; if (c.dataset.plan) { c.style.gridColumn = ''; c.classList.remove('rangee-fin', 'solo-large', 'solo-3', 'plan-large'); delete c.dataset.plan; } const a = c.querySelector(':scope > .affiche'); if (a?.dataset.grandi) { a.style.removeProperty('min-height'); a.classList.remove('grandie'); delete a.dataset.grandi; } });
     if (cols < 2 || g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion')) {
       if (g.dataset.tasse) { g.style.gridAutoRows = ''; g.style.rowGap = ''; remettre(); delete g.dataset.tasse; }
@@ -1761,6 +1765,8 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     if (!g.__ro && window.ResizeObserver) { let f = 0; g.__ro = new ResizeObserver(() => { cancelAnimationFrame(f); f = requestAnimationFrame(() => tasser(g)); }); items.forEach((c) => g.__ro.observe(c)); }
     // pas encore affichée : tassée quand ses cartes prennent leur taille
     if (g.checkVisibility && !g.checkVisibility({ contentVisibilityAuto: true })) return;
+    // plan annulé par le filet de sécurité pour cette largeur d'écran : pas de nouvel essai (pas de boucle avec l'observateur)
+    if (g.dataset.sansTasse === String(innerWidth)) return;
     if (!g.dataset.tasse) g.dataset.ecart = parseFloat(cs.rowGap) || 0;
     const ecart = +g.dataset.ecart || 0;
     // Remise à plat puis nouveau plan, dans la même image (la taille finale ne bouge pas si rien n'a changé : pas de boucle).
@@ -1794,6 +1800,10 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     for (const i of ordre) { const c = vis[i], k = plan.col[i], t = bas[k] + (nb[k] ? ecart : 0), h = Math.max(1, Math.ceil(c.offsetHeight)); c.style.gridRow = `${t + 1} / span ${h}`; bas[k] = t + h; nb[k]++; }
     if (plan.large >= 0) { const c = vis[plan.large], t = Math.max(...bas.slice(plan.largeDe, plan.largeDe + plan.largeSur)) + ecart; c.style.gridRow = `${t + 1} / span ${Math.max(1, Math.ceil(c.offsetHeight))}`; }
     g.dataset.trou = String(Math.round(plan.trou));
+    // Filet de sécurité (même incident) : si une carte se retrouve plus étroite que la moitié d'une colonne normale, le plan est
+    // annulé et la grille reprend sa disposition simple (jamais de carte écrasée, quelle que soit la cause).
+    const largeurCol = (g.clientWidth - (parseFloat(cs.columnGap) || 0) * (cols - 1)) / cols;
+    if (vis.some((c) => c.offsetWidth < Math.min(140, largeurCol / 2))) { g.style.gridAutoRows = ''; g.style.rowGap = ''; remettre(); items.forEach((c) => { c.style.alignSelf = ''; }); delete g.dataset.tasse; g.dataset.trou = ''; g.dataset.sansTasse = String(innerWidth); }
   };
   const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
   qsa('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
