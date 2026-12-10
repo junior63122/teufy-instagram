@@ -1689,36 +1689,33 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   };
   // Journées avec moins de soirées que de colonnes (ordinateur, tablette) : le titre devient une tuile de date qui
   // complète la rangée (plus de trou à droite).
-  // 10/12/2026 (directeur : « le site est ultra lent et pas fluide ») : trois temps au lieu d'un aller-retour par journée
-  // (écrire puis mesurer, 1 recalcul de page forcé par journée) : on remet tout à zéro, on mesure tout, puis on écrit.
-  const jourCourts = () => {
-    const jours = [...qsa('.jour')].map((j) => ({ j, g: j.querySelector('.grille'), h: j.querySelector('h2') })).filter((x) => x.g && x.h);
-    for (const { j, h } of jours) {
-      j.classList.remove('jour-court'); h.style.gridColumn = ''; j.querySelectorAll('.solo-large').forEach((c) => { c.classList.remove('solo-large'); c.style.gridColumn = ''; });
-      // titre d'origine si la journée redevient pleine
-      if (h.dataset.titre && h.querySelector('.jc-num')) { h.textContent = h.dataset.titre; h.removeAttribute('aria-label'); }
+  const jourCourts = () => qsa('.jour').forEach((j) => {
+    const g = j.querySelector('.grille'), h = j.querySelector('h2'); if (!g || !h) return;
+    j.classList.remove('jour-court'); h.style.gridColumn = ''; j.querySelectorAll('.solo-large').forEach((c) => { c.classList.remove('solo-large'); c.style.gridColumn = ''; });
+    // titre d'origine si la journée redevient pleine
+    if (h.dataset.titre && h.querySelector('.jc-num')) { h.textContent = h.dataset.titre; h.removeAttribute('aria-label'); }
+    // la rangée est déjà complétée par le panneau « week-end »
+    if (j.hidden || g.querySelector('.carte-suggestion')) return;
+    // panel tour 15 : deux journées ouvertes ensemble, le titre garde les deux dates
+    if (j.dataset.jours) return;
+    // Panel tour 12 : mise compacte (si activée) : la date reste en colonne étroite (ordinateur) ou en bandeau, plus de grande tuile.
+    if (j.closest('.mise-compacte .liste')) return;
+    const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+    const n = [...g.children].filter((c) => !c.hidden && !c.classList.contains('plus-loin') && getComputedStyle(c).display !== 'none').length;
+    if (cols < 2 || !n || n >= cols) return;
+    const nCartes = g.querySelectorAll('.carte:not([hidden]):not(.plus-loin)').length;
+    j.classList.add('jour-court');
+    // Une seule soirée sur 3 colonnes : tuile de date (1 colonne) + la soirée en grand format horizontal (2 colonnes).
+    const seule = n === 1 && cols >= 3 && g.querySelector('.carte:not([hidden]):not(.plus-loin)');
+    if (seule) { seule.classList.add('solo-large'); seule.style.gridColumn = `span ${cols - 1}`; } else h.style.gridColumn = `span ${cols - n}`;
+    // tuile façon calendrier : jour, grand chiffre, mois
+    if (!h.querySelector('.jc-num') && j.dataset.jour) {
+      const d = new Date(`${j.dataset.jour}T12:00:00Z`), f = (o) => new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'UTC', ...o }).format(d);
+      h.dataset.titre = h.textContent.trim(); h.setAttribute('aria-label', h.dataset.titre);
+      h.replaceChildren(...[['jc-jour', f({ weekday: 'long' })], ['jc-num', f({ day: 'numeric' })], ['jc-mois', f({ month: 'long' })]].map(([c, x]) => Object.assign(document.createElement('span'), { className: c, textContent: x })));
     }
-    // la rangée est déjà complétée par le panneau « week-end » ; panel tour 15 : deux journées ouvertes ensemble, le titre garde
-    // les deux dates ; panel tour 12 : mise compacte (si activée) : la date reste en colonne étroite (ordinateur) ou en bandeau.
-    const mesures = jours.filter(({ j, g }) => !j.hidden && !g.querySelector('.carte-suggestion') && !j.dataset.jours && !j.closest('.mise-compacte .liste'))
-      .map((x) => ({ ...x, cols: getComputedStyle(x.g).gridTemplateColumns.split(' ').length,
-        n: [...x.g.children].filter((c) => !c.hidden && !c.classList.contains('plus-loin') && getComputedStyle(c).display !== 'none').length }));
-    for (const { j, g, h, cols, n } of mesures) {
-      if (cols < 2 || !n || n >= cols) continue;
-      const nCartes = g.querySelectorAll('.carte:not([hidden]):not(.plus-loin)').length;
-      j.classList.add('jour-court');
-      // Une seule soirée sur 3 colonnes : tuile de date (1 colonne) + la soirée en grand format horizontal (2 colonnes).
-      const seule = n === 1 && cols >= 3 && g.querySelector('.carte:not([hidden]):not(.plus-loin)');
-      if (seule) { seule.classList.add('solo-large'); seule.style.gridColumn = `span ${cols - 1}`; } else h.style.gridColumn = `span ${cols - n}`;
-      // tuile façon calendrier : jour, grand chiffre, mois
-      if (!h.querySelector('.jc-num') && j.dataset.jour) {
-        const d = new Date(`${j.dataset.jour}T12:00:00Z`), f = (o) => new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'UTC', ...o }).format(d);
-        h.dataset.titre = h.textContent.trim(); h.setAttribute('aria-label', h.dataset.titre);
-        h.replaceChildren(...[['jc-jour', f({ weekday: 'long' })], ['jc-num', f({ day: 'numeric' })], ['jc-mois', f({ month: 'long' })]].map(([c, x]) => Object.assign(document.createElement('span'), { className: c, textContent: x })));
-      }
-      h.dataset.n = nCartes === 1 ? (T.soiree || '1') : (T.soirees || '{n}').replace('{n}', nCartes);
-    }
-  };
+    h.dataset.n = nCartes === 1 ? (T.soiree || '1') : (T.soirees || '{n}').replace('{n}', nCartes);
+  });
   // Dernière rangée incomplète d'une grille de soirées (ordinateur) : la ou les dernières cartes s'élargissent en format
   // horizontal pour remplir la rangée (1 restante → toute la largeur ; 2 restantes → la dernière sur 2 colonnes).
   // Lieux et blocs de texte : la dernière carte seule sur sa rangée s'étire en format horizontal (ordinateur).

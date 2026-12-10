@@ -222,7 +222,13 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
           }
           return false;
         }).map((e) => `${e.tagName.toLowerCase()}.${e.className || ''} « ${e.textContent.trim().slice(0, 25)} »`));
-        ok(!coupes.length, `coupé ${o.viewport?.width || 'mobile'} ${u || 'accueil'} : texte rogné par son cadre (${coupes.slice(0, 4).join(' | ')})`);
+        // 10/12/2026 : échec vu seulement sur GitHub (jamais reproduit ailleurs) : on écrit le détail de la carte en cause.
+        const detail = coupes.length ? await p.evaluate(() => { const r = (x) => { const b = x.getBoundingClientRect(); return `${Math.round(b.left)},${Math.round(b.top)} ${Math.round(b.width)}x${Math.round(b.height)}`; };
+          const c = [...document.querySelectorAll('main .carte')].find((x) => x.offsetParent && x.scrollHeight > x.clientHeight + 1 || x.scrollWidth > x.clientWidth + 1);
+          if (!c) return 'aucune carte débordante';
+          const g = c.parentElement, j = c.closest('.jour, section'), cs = getComputedStyle(g);
+          return `carte « ${(c.querySelector('h3')?.textContent || '').trim().slice(0, 40)} » class="${c.className}" ${r(c)} défile ${c.scrollWidth}x${c.scrollHeight} style="${c.getAttribute('style') || ''}" | grille ${cs.gridTemplateColumns.split(' ').length} col. tasse=${g.dataset.tasse || ''} | journée class="${j?.className || ''}" | polices ${document.fonts?.status} | ${Math.round(performance.now())} ms`; }) : '';
+        ok(!coupes.length, `coupé ${o.viewport?.width || 'mobile'} ${u || 'accueil'} : texte rogné par son cadre (${coupes.slice(0, 4).join(' | ')})${detail ? ` [${detail}]` : ''}`);
       }
       await c.close();
     }

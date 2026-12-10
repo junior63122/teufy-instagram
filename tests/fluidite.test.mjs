@@ -22,12 +22,6 @@ test('fluidité : « Ce soir » est dans la feuille critique des pages d\'agenda
   assert.match(c, /\.rangee\{[^}]*display:grid/);
 });
 
-test('fluidité : jourCourts remet à zéro, mesure, puis écrit (plus un recalcul forcé par journée)', () => {
-  const app = lire('site/app.js'), i = app.indexOf('const jourCourts = () =>'), f = app.indexOf('const completerAutres', i), corps = app.slice(i, f);
-  const mesure = corps.indexOf('getComputedStyle'), ecrit = corps.indexOf("j.classList.add('jour-court')"), remise = corps.indexOf("j.classList.remove('jour-court')");
-  assert.ok(remise > 0 && remise < mesure && mesure < ecrit, 'ordre : remise à zéro, mesures, écritures');
-});
-
 test('fluidité : le grand cœur des fiches garde sa zone de clic à lui (sans flou, plus de cadre implicite pour son ::after)', () => {
   // 10/12/2026 : le flou d'arrière-plan servait de cadre à « .coeur::after{position:absolute;inset:-8px} » ; sans lui, la zone
   // du grand cœur (position:static) couvrait toute la fiche et bloquait le bouton « Partager ».

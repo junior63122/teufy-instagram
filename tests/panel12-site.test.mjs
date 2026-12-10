@@ -90,7 +90,7 @@ test('panel12 6 : ordinateur : mise compacte (cartes en grille à côté d\'une 
   for (const r of regles) for (const sel of r.split(',')) assert.match(sel.trim(), /^\.mise-compacte \.liste/, sel);
   assert.match(css, /@media\(min-width:980px\)\{\n  \.mise-compacte \.liste \.jour\{display:grid;grid-template-columns:150px minmax\(0,1fr\)/);
   // Tuile de date et carte élargie : désactivées seulement en mise compacte.
-  assert.match(app, /!j\.dataset\.jours && !j\.closest\('\.mise-compacte \.liste'\)\)/);
+  assert.match(app, /if \(j\.closest\('\.mise-compacte \.liste'\)\) return;/);
   assert.match(app, /g\.closest\('\.mise-compacte \.liste'\) \|\| g\.querySelector\('\.carte-suggestion'\)/);
   // Marge de la vignette (active dans tous les cas) : la colonne compte la vignette ET sa marge.
   assert.match(css, /@media\(max-width:759px\)\{\.liste \.carte,\.compacte \.carte\{grid-template-columns:114px minmax\(0,1fr\)\}\}/);
