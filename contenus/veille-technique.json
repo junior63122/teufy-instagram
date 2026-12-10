@@ -1,5 +1,5 @@
 {
- "le": "2026-12-09T18:59:34.516Z",
+ "le": "2026-12-10T07:12:15.008Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,12 +154,12 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 25,
+   "soirees": 27,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
@@ -169,7 +169,7 @@
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -184,12 +184,12 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -226,26 +226,41 @@
   },
   "https://le109.nice.fr/": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 13,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://zenith-toulon.com/": {
+   "http": 200,
+   "soirees": 60,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://tandem83.com/programmation/": {
+   "http": 200,
+   "soirees": 12,
+   "mesure": "fiches de soirées de la Côte"
+  },
+  "https://letelegraphe.org/": {
+   "http": 200,
+   "soirees": 5,
    "mesure": "fiches de soirées de la Côte"
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-09T10:18:29.459Z",
+  "maj": "2026-12-09T22:22:43.331Z",
   "lus": 6,
-  "avec_soirees": 1,
-  "total": 16
+  "avec_soirees": 0,
+  "total": 8
  },
  "donnees": {
-  "semaine": 61,
-  "sans_heure": 14,
-  "sans_prix": 28,
+  "semaine": 58,
+  "sans_heure": 11,
+  "sans_prix": 25,
   "sans_affiche": 15,
-  "sans_billetterie": 5,
+  "sans_billetterie": 6,
   "par_ville": {
-   "Toulon": 5,
+   "Toulon": 4,
    "La Farlède": 1,
-   "Nice": 30,
+   "Nice": 28,
    "Juan-les-Pins": 1,
    "Cannes": 7,
    "La Garde": 2,
@@ -265,14 +280,14 @@
   }
  },
  "images": {
-  "total": 66,
-  "sans_image": 10,
+  "total": 70,
+  "sans_image": 12,
   "dans_7_jours": 3
  },
  "sites_lieux": {
   "verifies": 95,
   "morts": 11,
-  "ajoutes": 8
+  "ajoutes": 0
  },
  "alertes": [
   {
@@ -282,10 +297,6 @@
   {
    "sujet": "Images",
    "detail": "3 soirée(s) des 7 prochains jours sans affiche ni photo : Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12)"
-  },
-  {
-   "sujet": "Lieux",
-   "detail": "8 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
   }
  ]
 }
