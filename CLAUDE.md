@@ -28,6 +28,20 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   dépôts, déclencheurs). Ne plus jamais poser de question d'autorisation ; décider, faire, puis rendre compte. Seules restent ses
   propres règles écrites ci-dessous (clés secrètes, crédit IA réservé aux robots, validation des visuels de concours, pas de
   collaborations, rien d'inventé), tant qu'il ne les lève pas lui-même.
+- **Équipe marketing et validation obligatoire** (directeur, 10/12/2026 : « chaque post doit être critiqué par une équipe complète de
+  marketing avant chaque publication, pareil pour la programmation ; tout doit être contrôlé ; chaque chose devra être validée par mes
+  responsables ; tu as le droit d'embaucher, de licencier ou de suspendre ; crée des récompenses et des pénalités ; tu as carte
+  blanche ») : équipe de 176 personnages (`equipe/`, charte `equipe/CHARTE.md`, effectif `equipe/effectif.json`), joués par l'IA
+  gratuite du robot (`src/equipe.mjs`, `src/equipe-robot.mjs`). Avant chaque post : avis individuels, vérification des faits par un
+  journaliste, regard de la DA sur les vrais visuels, débat, validation par la rédaction en chef puis la direction marketing ; refus,
+  fait non vérifié ou comité impossible à réunir = **rien n'est publié** (format de secours, qui repasse devant le comité). Chaque lundi :
+  bilan des avis d'après les résultats, salle de rédaction (propositions, critiques), revue du planning, veille, décisions RH
+  (avertissement, suspension, licenciement et remplacement, primes, promotions). Claude dirige l'équipe : il lit `equipe/journal.md`
+  et `equipe/reunions/` au contrôle quotidien et aux tâches du mardi et du vendredi, reprend les propositions retenues dans le
+  planning, et peut embaucher, suspendre ou licencier lui-même (en l'écrivant dans l'historique du membre). Toujours dire que ce sont
+  des avis simulés, pas de vraies personnes. Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
+  affiché seulement s'il est sur la fiche de la soirée (`stylesSurFiche`, `src/genres.mjs`) ; chaque image en ligne comparée à celle
+  préparée après publication (`ecartImage`, `src/instagram.mjs`).
 - Site internet (teufyparty.com, généré par `src/site.mjs`) : à chaque modification importante, appliquer le
   protocole qualité `outils/PROTOCOLE-QUALITE.md` (tests, notes honnêtes sur 100, rapport A à L).
 - **Commande « audit »** : quand le directeur écrit simplement `audit` (ou `/audit`), lancer immédiatement l'audit
@@ -46,7 +60,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   secondaire étalée sur la journée (15 % du budget à 8 h, 75 % à 22 h), le reste gardé pour les publications (24/11/2026).
   Rôles (directeur, 24/11/2026) : Gemini = marketing (images, scénarios et légendes des réels, option `marketing` de `json`) ;
   Claude = analyse et stratégie ; Groq = le quotidien. Commentaires Instagram : le directeur répond lui-même pour le moment.
-- **Les publications passent toujours** : le plafond IA du jour ne doit jamais empêcher de créer ou de poster
+- **Les publications passent toujours** (sauf refus du comité marketing, règle du 10/12/2026 ci-dessus) : le plafond IA du jour ne doit jamais empêcher de créer ou de poster
   (TEUFY_PUBLICATION=1 : dépassement du plafond du jour en exception ; sans IA du tout, carrousel des soirées de secours).
 - **Série animée Le Grand Débat** (« Et toi, t'aurais fait quoi ? » abandonnée le 16/11/2026) : produire les épisodes avec le moteur de `riviera-studio` et
   les voix ElevenLabs (crédits de l'abonnement Riviera) est autorisé **sans redemander** (directeur, 14/11/2026). Livrer dans

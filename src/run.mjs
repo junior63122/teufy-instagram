@@ -269,6 +269,19 @@ async function ecrirePlanningInstagram(jours = 14) {
   await writeFile(path.join(ROOT, 'contenus', 'planning-instagram.json'), JSON.stringify({ le: new Date().toISOString(), jours: sortie }, null, 1) + '\n');
   return sortie;
 }
+// Réunion de l'équipe marketing (src/equipe-robot.mjs). --si-lundi : seulement le lundi (heure de Paris), une fois.
+if (cible === 'equipe') {
+  const jourP = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(NOW);
+  const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
+  if (process.argv.includes('--si-lundi') && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) { console.log('Réunion de l’équipe : pas aujourd’hui.'); process.exit(0); }
+  const web = (() => { try { const x = JSON.parse(readFileSync(path.join(ROOT, 'evenements-web.json'), 'utf8')); return Array.isArray(x) ? x : x.evenements || []; } catch { return []; } })();
+  const { stylesSurFiche } = await import('./genres.mjs');
+  const agenda = web.filter((e) => e.name && Date.parse(e.start) > NOW.getTime() && Date.parse(e.start) < NOW.getTime() + 21 * 864e5)
+    .map((e) => ({ nom: e.name, debut: e.start, lieu: [e.venue, e.city].filter(Boolean).join(', '), prix: e.price ?? null, styles_sur_la_fiche: stylesSurFiche(e) ? (e.tags || []).slice(0, 4) : [], source: e.url }));
+  const { reunionHebdo } = await import('./equipe-robot.mjs');
+  console.log(await reunionHebdo({ config, now: NOW, agenda }));
+  process.exit(0);
+}
 if (cible === 'planning') { const p = await ecrirePlanningInstagram(); for (const j of p) console.log(j.date, j.publications.map((x) => `${x.heure} ${x.id}`).join(' | ')); process.exit(0); }
 
 // Échéance de la préparation (03/12/2026) : les passages de 15 h 07 et 16 h 07 ont tourné 110 min (coupés par GitHub,
@@ -1006,6 +1019,15 @@ async function prepare(slot, now, id) {
   { const { controlerPublication } = await import('./controle-texte.mjs'); controlerPublication(out, pub.textes_visuels || []); }
   // Dès la préparation (l'aperçu montre la vraie légende) ; refait juste avant de publier.
   { const igv = igConfig(); await nettoyerComptes(out, { ig: igv, businessDiscovery }); }
+  // Comité marketing (directeur, 10/12/2026 : « chaque post doit être critiqué par une équipe complète de marketing avant chaque
+  // publication ; chaque chose devra être validée par mes responsables ») : avis, vérification des faits, débat, décision
+  // (src/equipe.mjs, equipe/CHARTE.md). Refusé ou comité impossible à réunir : rien n'est écrit, le format de secours est essayé.
+  if (!DRY) {
+    const { comiteAvantPublication } = await import('./equipe-robot.mjs');
+    const d = await comiteAvantPublication({ ...out, id }, dir, { config });
+    out.comite = { decision: d.decision, motif: d.motif, votes: d.votes, le: d.le };
+    if (d.decision !== 'valide') throw new Error(`Comité marketing : post ${d.decision === 'absent' ? 'non examiné' : 'refusé'} (${String(d.motif || '').replace(/valid/gi, 'approuv').replace(/\s+/g, ' ').slice(0, 300)})`);
+  } else out.comite = { decision: 'apercu', motif: 'aperçu local : comité non réuni, publication impossible en l’état' };
   await writeFile(path.join(dir, 'publication.json'), JSON.stringify(out, null, 2));
   await writeFile(path.join(dir, 'legende.txt'), out.legende + '\n');
   console.log(`\n[${id}] prêt dans media/${id}/\n${out.legende.split('\n').map((l) => '   ' + l).join('\n')}`);
@@ -1049,6 +1071,8 @@ async function publishPrepared(id) {
     console.log(`[${id}] Déjà publié le ${p.date}. (FORCE=1 pour republier)`);
     return;
   }
+  // Aucun post ne part sans la validation du comité marketing (10/12/2026), même avec FORCE.
+  if (p.comite?.decision !== 'valide') throw new Error(`Comité marketing : pas de validation pour ce post (${p.comite?.decision || 'jamais examiné'}), rien n'est publié.`);
 
   // Comptes tagués, invités et mentionnés : uniquement ceux dont l'existence est confirmée (jamais d'identifiant inventé).
   await nettoyerComptes(p, { ig, businessDiscovery });

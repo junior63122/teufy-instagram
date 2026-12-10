@@ -2,6 +2,22 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.08.03",
+   "date": "2026-12-10",
+   "titre": "Infos des soirées vérifiées",
+   "public": [
+    "Chaque soirée n'affiche plus que les styles de musique écrits sur sa fiche officielle.",
+    "L'agenda ne laisse plus de vide sous les soirées sans affiche."
+   ],
+   "notes": [
+    "Styles affichés seulement s'ils viennent de la fiche (billetterie lue, fiche saisie à la main, étiquettes confirmées) ; soirée de la recherche web : style écrit dans son nom, sinon aucun (genres.mjs stylesSurFiche). Phrases de la recherche web annonçant un style absent du nom retirées (sansStyleNonVerifie), site et légendes.",
+    "Instagram : adresses de médias versionnées et vérifiées octet par octet avant envoi (carrousel du 09/12 parti avec des slides du 02/12) ; relecture image par image après publication (ecartImage).",
+    "Une soirée ne repasse pas dans un post avant 10 jours (repetition.mjs).",
+    "Équipe marketing (equipe/) : comité obligatoire avant chaque post, réunion du lundi, primes et sanctions.",
+    "Grille de l'agenda : la dernière carte d'une colonne courte descend jusqu'au bas de la rangée (trou du soir du 10/12, aussi sur la version en ligne)."
+   ]
+  },
+  {
    "numero": "2.08.02",
    "date": "2026-12-10",
    "titre": "Site plus fluide",

@@ -1,0 +1,209 @@
+// Équipe marketing de Teufy (directeur, 10/12/2026) : « chaque post doit être critiqué par une équipe complète de marketing
+// avant chaque publication, pareil pour la programmation des posts ; tout doit être contrôlé et critiqué ; chaque chose devra
+// être validée par mes responsables ; tu as le droit d'embaucher, de licencier ou de suspendre ; crée des récompenses et des
+// pénalités ». Règles complètes : equipe/CHARTE.md. Effectif : equipe/effectif.json (outils/creer-effectif.mjs).
+//
+// Comité avant chaque post (comiteAvantPublication) :
+//   1. avis individuels (chaque membre joue son personnage : personnalité, goûts, parti pris, défaut) ;
+//   2. vérification des faits par un journaliste (chaque fait doit venir de la fiche de la soirée) ;
+//   3. regard de la direction artistique sur les vrais visuels (lecture d'image) ;
+//   4. débat : chacun répond aux arguments des autres et peut changer son vote ;
+//   5. décision de la rédaction en chef (faits) puis de la direction marketing (publier ou non).
+// Refus, erreur de fait ou comité impossible à réunir : le post ne part pas (le robot passe à son format de secours, qui
+// repasse devant le comité). Tout est écrit dans equipe/comites/ (lisible par le directeur).
+//
+// Les avis sont joués par l'IA gratuite du robot (Groq d'abord) : des personnages, pas de vraies personnes. Ils ne remplacent
+// pas un test avec de vrais jeunes (toujours le dire).
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const DOSSIER = path.join(ROOT, 'equipe');
+const F_EFFECTIF = path.join(DOSSIER, 'effectif.json');
+const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
+
+export const lireEffectif = (f = F_EFFECTIF) => lire(f, { membres: [] });
+export const ecrireEffectif = (e, f = F_EFFECTIF) => { mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, JSON.stringify(e, null, 1) + '\n'); };
+export const disponibles = (e) => (e.membres || []).filter((m) => m.statut === 'actif' || m.statut === 'avertissement');
+const responsable = (e, poste) => disponibles(e).find((m) => m.pole === 'direction' && m.poste === poste);
+
+// Post important (directeur : « et pareil pour chaque post important ») : comité élargi.
+export const estImportant = (p = {}) => /concours|pret|reel|fete|nouvel|noel|halloween/i.test(`${p.type || ''} ${p.variante || ''} ${p.titre || ''}`) || !!p.video;
+
+// Composition : les responsables toujours ; un journaliste, un membre de la DA ; puis un panel par pôle. On tire d'abord ceux
+// qui ont le moins siégé récemment, à score égal le meilleur score (tirage reproductible : même post = même comité).
+const PANEL = { digital: 2, marketing: 1, evenementiel: 1, communication: 1, polemique: 1 };
+const PANEL_IMPORTANT = { digital: 3, marketing: 2, evenementiel: 2, communication: 2, polemique: 2, site: 1, app: 1, presse: 1, redaction: 1, data: 1 };
+const hash = (s) => { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+export function composerComite(e, p = {}, graine = '') {
+  const pris = new Set();
+  const tirer = (pole, n) => disponibles(e).filter((m) => m.pole === pole && !pris.has(m.id))
+    .sort((a, b) => (a.dernier_comite || '').localeCompare(b.dernier_comite || '') || (b.score - a.score) || (hash(graine + a.id) - hash(graine + b.id)))
+    .slice(0, n).map((m) => { pris.add(m.id); return m; });
+  const decideur = responsable(e, 'Direction marketing'), redac = responsable(e, 'Rédaction en chef'), da = responsable(e, 'Direction artistique');
+  [decideur, redac, da].forEach((m) => m && pris.add(m.id));
+  const verificateur = tirer('verification', 1)[0];
+  const graphiste = tirer('da', 1)[0];
+  const panel = Object.entries(estImportant(p) ? PANEL_IMPORTANT : PANEL).flatMap(([pole, n]) => tirer(pole, n));
+  return { decideur, redac, da, verificateur, graphiste, panel, important: estImportant(p) };
+}
+
+const fiche = (m) => `${m.nom}, ${m.poste} (${m.niveau}). Personnalité : ${m.personnalite}. Goûts : ${(m.gouts?.musique || []).join(', ')} ; formats préférés : ${(m.gouts?.formats || []).join(', ')}. Parti pris : ${m.parti_pris}. Défaut connu : ${m.defaut}. Veille : ${(m.veille || []).join(', ')}.${m.role ? ` Rôle : ${m.role}.` : ''}`;
+
+export const REGLES = `Règles de Teufy (non négociables, écrites par le directeur) :
+- Aucune information inventée : date, heure, lieu, prix, artistes, style de musique viennent de la fiche de la soirée (champ « source »). Un style absent de la fiche ne doit pas apparaître.
+- Test des 15 000 personnes : si 15 000 jeunes de 17 à 30 ans de la Côte d'Azur tombent dessus, est-ce que ça donne envie, est-ce que c'est pertinent, est-ce que ça fait pro (comme Shotgun ou Dice) ? Sinon on ne publie pas.
+- Montrer le sujet en vrai (affiche officielle, vraie photo), jamais un nom seul sur une photo d'ambiance.
+- Pas d'emoji dans les visuels, pas d'alcool mis en avant, pas de fausse rareté (« plus que X places »), pas de collaboration demandée, seulement des comptes vérifiés tagués.
+- Une même soirée ne repasse pas dans un post avant 10 jours. Les posts doivent tenir la promesse de leur titre (période, genre, prix).
+- La DA du flux est respectée (couvertures de la grille, mises en page qui tournent, crème de temps en temps).`;
+
+const SCHEMA_AVIS = { type: 'object', additionalProperties: false, required: ['note', 'verdict', 'arguments', 'risque', 'amelioration'], properties: {
+  note: { type: 'number' }, verdict: { type: 'string', enum: ['publier', 'corriger', 'refuser'] },
+  arguments: { type: 'array', items: { type: 'string' } }, risque: { type: 'string' }, amelioration: { type: 'string' } } };
+const SCHEMA_FAITS = { type: 'object', additionalProperties: false, required: ['faits_ok', 'erreurs'], properties: {
+  faits_ok: { type: 'boolean' }, erreurs: { type: 'array', items: { type: 'string' } } } };
+const SCHEMA_DEBAT = { type: 'object', additionalProperties: false, required: ['repliques'], properties: { repliques: { type: 'array', items: {
+  type: 'object', additionalProperties: false, required: ['id', 'repond_a', 'argument', 'vote_final'], properties: {
+    id: { type: 'string' }, repond_a: { type: 'string' }, argument: { type: 'string' }, vote_final: { type: 'string', enum: ['publier', 'corriger', 'refuser'] } } } } } };
+const SCHEMA_DECISION = { type: 'object', additionalProperties: false, required: ['decision', 'motif', 'corrections'], properties: {
+  decision: { type: 'string', enum: ['valide', 'refuse'] }, motif: { type: 'string' }, corrections: { type: 'array', items: { type: 'string' } } } };
+
+// Ce que le comité voit : le post tel qu'il partira, et pour chaque soirée la fiche d'où viennent les faits.
+export function dossierPost(p = {}, { resultats = [] } = {}) {
+  const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
+  const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: heure(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
+    styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true }));
+  return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
+    resultats_recents: resultats.slice(-8) };
+}
+
+// Comité complet. `ia(nom, {system, prompt, schema, images})` renvoie le JSON ou lève une erreur (injectable pour les tests).
+export async function deliberer(p, { effectif, ia, now = new Date(), resultats = [], images = [] }) {
+  const c = composerComite(effectif, p, `${p.id || ''}|${p.date || ''}`);
+  if (!c.decideur || !c.redac || !c.verificateur) return { decision: 'absent', motif: 'comité incomplet (responsable ou journaliste manquant)', comite: c };
+  const dossier = JSON.stringify(dossierPost(p, { resultats }), null, 1);
+  const sys = (m) => `Tu joues ${fiche(m)} Tu travailles dans l'équipe marketing de Teufy (agenda des soirées de la Côte d'Azur, compte Instagram @teufy_official, site teufyparty.com). Ton objectif : la vitalité de Teufy (portée, partages, enregistrements, abonnés, réservations). Tu connais le marché de l'événementiel et des soirées, tu fais ta veille. Tu as le droit d'être sévère, de contredire et de polémiquer, mais avec des arguments précis. Réponds en français, sans emoji.\n${REGLES}`;
+  const avis = [];
+  const demander = async (m, prompt, schema, imgs) => { try { return await ia(m.id, { system: sys(m), prompt, schema, images: imgs }); } catch (err) { return { erreur: String(err.message || err).slice(0, 160) }; } };
+  // 1. Avis individuels (en parallèle par petits groupes : quota de l'IA gratuite).
+  const membres = [...c.panel, ...(c.graphiste ? [c.graphiste] : []), ...(c.da ? [c.da] : [])];
+  for (let i = 0; i < membres.length; i += 4) {
+    const lot = membres.slice(i, i + 4);
+    const r = await Promise.all(lot.map((m) => demander(m, `Voici le post que le robot veut publier sur Instagram :\n${dossier}\n\nDonne ton avis personnel, dans ton personnage : note sur 10, verdict (publier, corriger ou refuser), tes arguments (3 au plus, concrets), le principal risque, et une amélioration concrète.${m.pole === 'da' || m.poste === 'Direction artistique' ? ' Juge aussi les visuels joints (lisibilité, DA, envie, rendu pro).' : ''}`,
+      SCHEMA_AVIS, (m.pole === 'da' || m.poste === 'Direction artistique') ? images : [])));
+    lot.forEach((m, k) => avis.push({ id: m.id, nom: m.nom, pole: m.pole, poste: m.poste, ...r[k] }));
+  }
+  // 2. Vérification des faits (journaliste) : rien qui ne soit sur la fiche.
+  const faits = await demander(c.verificateur, `Vérifie le post suivant comme un journaliste :\n${dossier}\n\nPour chaque soirée, chaque fait de la légende (date, heure, lieu, prix, artistes, style de musique, ambiance annoncée) doit correspondre à sa fiche (champs nom, quand, lieu, prix, styles_sur_la_fiche). Un style ou une promesse absent de la fiche est une erreur. Liste chaque erreur précisément (soirée, fait faux ou non sourcé). faits_ok = true seulement s'il n'y a aucune erreur.`, SCHEMA_FAITS);
+  // 3. Débat : chacun répond à l'argument d'un autre et donne son vote final.
+  const valides = avis.filter((a) => !a.erreur);
+  const debat = valides.length >= 2 ? await demander(c.decideur, `Anime le débat de l'équipe sur ce post :\n${dossier}\n\nAvis de chacun :\n${JSON.stringify(valides.map(({ id, nom, poste, note, verdict, arguments: a, risque }) => ({ id, nom, poste, note, verdict, arguments: a, risque })), null, 1)}\n\nPour CHAQUE membre (même id), écris sa réplique : il répond à l'argument le plus fort d'un autre membre (repond_a = id de cet autre), dans son personnage, et donne son vote final (il peut changer d'avis s'il est convaincu).`, SCHEMA_DEBAT) : { repliques: [] };
+  const votes = new Map(valides.map((a) => [a.id, a.verdict]));
+  for (const r of debat.repliques || []) if (votes.has(r.id)) votes.set(r.id, r.vote_final);
+  const compte = { publier: 0, corriger: 0, refuser: 0 }; for (const v of votes.values()) compte[v] = (compte[v] || 0) + 1;
+  // 4. Rédaction en chef (faits) puis direction marketing (décision).
+  const resume = `Post :\n${dossier}\n\nVérification des faits : ${JSON.stringify(faits)}\nVotes après débat : ${JSON.stringify(compte)}\nAvis : ${JSON.stringify(valides.map(({ nom, poste, note, verdict, arguments: a }) => ({ nom, poste, note, verdict, arguments: a })))}\nRépliques : ${JSON.stringify(debat.repliques || [])}`;
+  const redac = await demander(c.redac, `${resume}\n\nTu es responsable de l'exactitude : refuse si un seul fait n'est pas sur la fiche. Sinon valide. Donne le motif et les corrections exigées.`, SCHEMA_DECISION);
+  const finale = await demander(c.decideur, `${resume}\n\nDécision de la rédaction en chef : ${JSON.stringify(redac)}\n\nTu décides si le post est publié. Refuse s'il ne passe pas le test des 15 000 personnes, si la majorité le refuse avec de bons arguments, ou si la rédaction en chef refuse. Donne le motif et les corrections.`, SCHEMA_DECISION);
+  const manque = [faits, redac, finale].some((x) => x.erreur) || valides.length < Math.ceil(membres.length / 2);
+  let decision = 'valide', motif = finale.motif || '';
+  if (manque) { decision = 'absent'; motif = 'comité impossible à réunir (IA indisponible ou réponses invalides)'; }
+  else if (faits.faits_ok !== true || (faits.erreurs || []).length) { decision = 'refuse'; motif = `faits non vérifiés : ${(faits.erreurs || []).join(' ; ') || 'vérification négative'}`; }
+  else if (redac.decision !== 'valide') { decision = 'refuse'; motif = `rédaction en chef : ${redac.motif}`; }
+  else if (finale.decision !== 'valide') { decision = 'refuse'; motif = `direction marketing : ${finale.motif}`; }
+  else if (compte.refuser > compte.publier + compte.corriger) { decision = 'refuse'; motif = `majorité de l'équipe contre (${compte.refuser} refus)`; }
+  return { decision, motif, le: now.toISOString(), important: c.important, votes: compte, faits, redaction: redac, direction: finale, avis, debat: debat.repliques || [],
+    comite: { decideur: c.decideur.id, redac: c.redac.id, da: c.da?.id, verificateur: c.verificateur.id, graphiste: c.graphiste?.id, panel: c.panel.map((m) => m.id) } };
+}
+
+// Journal du comité (une fiche par post) + passage noté sur chaque membre.
+export function archiverComite(p, d, { effectif, dossier = DOSSIER, ecrire = true } = {}) {
+  const jour = String(p.date || d.le || '').slice(0, 10);
+  const f = path.join(dossier, 'comites', `${jour}-${String(p.id || 'post').replace(/[^a-z0-9-]/gi, '')}.json`);
+  if (ecrire) { mkdirSync(path.dirname(f), { recursive: true }); const anciens = lire(f, []); writeFileSync(f, JSON.stringify([...(Array.isArray(anciens) ? anciens : []), { post: { id: p.id, titre: p.titre, type: p.type, variante: p.variante, legende: p.legende }, ...d }], null, 1) + '\n'); }
+  const ids = new Set(Object.values(d.comite || {}).flat().filter(Boolean));
+  for (const m of effectif.membres || []) if (ids.has(m.id)) { m.dernier_comite = d.le; m.comites = (m.comites || 0) + 1; }
+  return f;
+}
+
+// --- Bilan des résultats, primes et sanctions -------------------------------------------------------------------------
+// Après publication (48 h), chaque avis est comparé au résultat : post au-dessus de la médiane des 10 derniers = réussite.
+// Bon pronostic +3, mauvais -2 ; refus d'un post qui a marché -2 ; faits manqués par le journaliste (post corrigé ensuite) -5.
+export function noterAvis(comite, { portee, mediane }) {
+  if (!(portee >= 0) || !(mediane > 0)) return [];
+  const reussi = portee >= mediane;
+  return (comite.avis || []).filter((a) => !a.erreur).map((a) => {
+    const pour = a.verdict === 'publier';
+    const points = pour === reussi ? 3 : -2;
+    return { id: a.id, points, motif: `${pour ? 'pour' : 'contre'} le post « ${comite.post?.titre || ''} » (${portee} comptes, médiane ${mediane}) : ${points > 0 ? 'bon pronostic' : 'mauvais pronostic'}` };
+  });
+}
+
+// Décisions RH de la semaine (directeur : « embaucher, licencier ou suspendre des salariés s'ils n'atteignent pas d'objectif ;
+// crée des récompenses et des pénalités »). Objectif : score >= 40. Sous 40 : avertissement ; encore sous 40 la semaine suivante :
+// suspension 2 semaines (ne siège plus) ; sous 25, ou sous 40 au retour de suspension : licenciement et recrutement d'un remplaçant.
+// Les 3 meilleurs : prime « salarié de la semaine » (+5) ; 80 et plus deux semaines de suite : promotion d'un niveau.
+const NIVEAUX = ['junior', 'confirmé', 'senior', 'expert', 'lead'];
+export function decisionsRH(e, { now = new Date(), recruter = (m) => null } = {}) {
+  const jour = now.toISOString().slice(0, 10), journal = [];
+  const note = (m, type, texte, points = 0) => { m.score = Math.max(0, Math.min(100, (m.score ?? 50) + points)); m.historique = [...(m.historique || []), { le: jour, type, texte, points }].slice(-40); journal.push({ id: m.id, nom: m.nom, poste: m.poste, type, texte }); };
+  for (const m of e.membres || []) {
+    if (m.pole === 'direction' || m.statut === 'licencie') continue;
+    if (m.statut === 'suspendu') {
+      if (m.suspendu_jusqu_au && jour < m.suspendu_jusqu_au) continue;
+      if ((m.score ?? 50) < 40) { m.statut = 'licencie'; m.depart = jour; note(m, 'licenciement', 'objectif toujours manqué au retour de suspension'); const r = recruter(m); if (r) { e.membres.push(r); journal.push({ id: r.id, nom: r.nom, poste: r.poste, type: 'embauche', texte: `remplace ${m.nom}` }); } }
+      else { m.statut = 'actif'; delete m.suspendu_jusqu_au; note(m, 'retour', 'retour de suspension, objectif atteint'); }
+      continue;
+    }
+    if (!m.comites) continue; // jamais siégé : pas jugé
+    const s = m.score ?? 50;
+    if (s < 25) { m.statut = 'licencie'; m.depart = jour; note(m, 'licenciement', `score ${s} sous 25`); const r = recruter(m); if (r) { e.membres.push(r); journal.push({ id: r.id, nom: r.nom, poste: r.poste, type: 'embauche', texte: `remplace ${m.nom}` }); } }
+    else if (s < 40 && m.statut === 'avertissement') { m.statut = 'suspendu'; m.suspendu_jusqu_au = new Date(now.getTime() + 14 * 864e5).toISOString().slice(0, 10); note(m, 'suspension', `score ${s} sous l'objectif deux semaines de suite : suspendu 2 semaines`); }
+    else if (s < 40) { m.statut = 'avertissement'; note(m, 'avertissement', `score ${s} sous l'objectif de 40`); }
+    else if (m.statut === 'avertissement') { m.statut = 'actif'; note(m, 'levee', 'avertissement levé'); }
+    if (s >= 80) { m.semaines_80 = (m.semaines_80 || 0) + 1; if (m.semaines_80 >= 2 && NIVEAUX.indexOf(m.niveau) < NIVEAUX.length - 1) { m.niveau = NIVEAUX[NIVEAUX.indexOf(m.niveau) + 1] || m.niveau; m.semaines_80 = 0; note(m, 'promotion', `promu ${m.niveau}`); } } else m.semaines_80 = 0;
+  }
+  const classes = (e.membres || []).filter((m) => m.statut === 'actif' && m.pole !== 'direction' && m.comites).sort((a, b) => b.score - a.score).slice(0, 3);
+  for (const m of classes) note(m, 'prime', 'salarié de la semaine', 5);
+  return journal;
+}
+
+// Remplaçant : même pôle et même poste, autre personnalité (le profil précédent n'a pas marché).
+export function nouveauMembre(ancien, { now = new Date(), existants = [] } = {}) {
+  const P = ['Lina', 'Rayan', 'Jade', 'Nassim', 'Zoé', 'Ilyes', 'Maya', 'Samy', 'Nour', 'Axel', 'Kenza', 'Marius', 'Aya', 'Elias', 'Louna', 'Wassim'];
+  const N = ['Delmas', 'Achour', 'Morin', 'Benoit', 'Gomez', 'Rahmani', 'Petit', 'Lucas', 'Bensaid', 'Marin', 'Tissot', 'Ziani', 'Colin', 'Valette'];
+  const pris = new Set(existants.map((m) => m.nom));
+  let h = hash(ancien.id + now.toISOString()), nom;
+  do { nom = `${P[h % P.length]} ${N[(h >>> 7) % N.length]}`; h = Math.imul(h ^ 0x5bd1e995, 2654435761) >>> 0; } while (pris.has(nom));
+  const id = nom.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-');
+  return { id, nom, pole: ancien.pole, poste: ancien.poste, niveau: 'confirmé', personnalite: ancien.personnalite.includes('prudent') ? 'audacieux, prend des risques mesurés ; analytique, ne croit que les chiffres' : 'prudent, voit d’abord les risques ; empathique, se met à la place du public',
+    gouts: ancien.gouts, parti_pris: 'apprend des erreurs de son prédécesseur : ' + (ancien.parti_pris || ''), defaut: 'nouveau, encore en rodage', veille: ancien.veille,
+    statut: 'actif', score: 50, embauche: now.toISOString().slice(0, 10), remplace: ancien.id, historique: [] };
+}
+
+// --- Salle de rédaction (propositions de posts) et revue du planning --------------------------------------------------
+const SCHEMA_PROPOSITION = { type: 'object', additionalProperties: false, required: ['format', 'titre', 'accroche', 'pourquoi', 'soirees'], properties: {
+  format: { type: 'string' }, titre: { type: 'string' }, accroche: { type: 'string' }, pourquoi: { type: 'string' }, soirees: { type: 'array', items: { type: 'string' } } } };
+const SCHEMA_VOTE = { type: 'object', additionalProperties: false, required: ['classement', 'critiques'], properties: {
+  classement: { type: 'array', items: { type: 'string' } }, critiques: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['id', 'critique'], properties: { id: { type: 'string' }, critique: { type: 'string' } } } } } };
+export async function salleDeRedaction({ effectif, ia, agenda = [], resultats = [], planning = {}, now = new Date(), n = 8 }) {
+  const auteurs = composerComite(effectif, { type: 'redaction' }, now.toISOString().slice(0, 10)).panel.concat(composerComite(effectif, { type: 'concours' }, now.toISOString()).panel).filter((m, i, l) => l.findIndex((x) => x.id === m.id) === i).slice(0, n);
+  const contexte = `Soirées à venir (fiches) : ${JSON.stringify(agenda.slice(0, 40))}\nRésultats récents : ${JSON.stringify(resultats.slice(-10))}\nPlanning actuel : ${JSON.stringify(planning)}`;
+  const props = [];
+  for (const m of auteurs) {
+    try { const r = await ia(m.id, { system: `Tu joues ${fiche(m)} Équipe marketing de Teufy. Objectif : la vitalité de Teufy. Réponds en français, sans emoji.\n${REGLES}`, prompt: `${contexte}\n\nPropose UN post Instagram pour la semaine (format, titre, accroche, pourquoi il marchera d'après les résultats et ta veille, soirées concrètes de la liste). Rien d'inventé.`, schema: SCHEMA_PROPOSITION }); props.push({ id: `${m.id}-${now.toISOString().slice(0, 10)}`, auteur: m.id, nom: m.nom, poste: m.poste, ...r }); }
+    catch { /* membre absent cette semaine */ }
+  }
+  const dec = responsable(effectif, 'Direction marketing');
+  let vote = { classement: [], critiques: [] };
+  if (props.length >= 2 && dec) { try { vote = await ia(dec.id, { system: `Tu joues ${fiche(dec)}\n${REGLES}`, prompt: `Propositions de l'équipe :\n${JSON.stringify(props, null, 1)}\n\nClasse les propositions de la meilleure à la moins bonne (ids), et donne à CHAQUE auteur une critique franche : pourquoi elle est retenue ou pourquoi elle ne l'est pas (ce qu'il doit changer pour être accepté).`, schema: SCHEMA_VOTE }); } catch { /* vote impossible */ } }
+  const retenues = vote.classement.slice(0, 3);
+  return { le: now.toISOString(), propositions: props.map((p) => ({ ...p, statut: retenues.includes(p.id) ? 'retenue' : 'refusee', critique: vote.critiques.find((c) => c.id === p.id)?.critique || '' })), classement: vote.classement };
+}
+
+export async function revuePlanning({ effectif, ia, planning = {}, resultats = [], now = new Date() }) {
+  const p = { id: 'planning', type: 'planning', titre: 'Planning de la semaine', legende: JSON.stringify(planning) };
+  return deliberer(p, { effectif, ia, now, resultats });
+}

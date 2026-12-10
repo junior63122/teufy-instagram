@@ -188,7 +188,7 @@ jobs:
         run: |
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
-          git add -A -- $(ls -d evenements-web.json contenus/organisateurs.json contenus/budget-ia.json contenus/da-enrichie.txt 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
+          git add -A -- $(ls -d evenements-web.json contenus/organisateurs.json contenus/budget-ia.json contenus/da-enrichie.txt equipe 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git add -A -- $(ls -d studio/scripts/concepts studio/scripts/decors studio/public 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : soirées et reels préparés le $(date -u +%F)"
@@ -220,7 +220,7 @@ jobs:
         run: |
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
-          git add -A -- $(ls -d media evenements-web.json contenus/organisateurs.json 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
+          git add -A -- $(ls -d media evenements-web.json contenus/organisateurs.json equipe 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : médias ${{ steps.choix.outputs.quoi }} du $(date -u +%F)"
           git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
@@ -235,7 +235,7 @@ jobs:
         run: |
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
-          git add -A -- $(ls -d historique.json contenus/comptes-verifies.json contenus/budget-ia.json 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
+          git add -A -- $(ls -d historique.json contenus/comptes-verifies.json contenus/budget-ia.json equipe 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : publié (${{ steps.choix.outputs.quoi }})"
           bash outils/pousser-historique.sh # fusion en cas de conflit ; échec visible sinon (doublon du 25/11/2026)
@@ -289,6 +289,20 @@ jobs:
           git add -A -- contenus/controle-publication.json
           git diff --cached --quiet || { git commit -m "Teufy : auto-contrôle des publications [skip ci]"; git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done; }
           exit $CODE
+
+      # Équipe marketing (directeur, 10/12/2026) : réunion du lundi (bilan des avis d'après les résultats, primes et sanctions,
+      # salle de rédaction, revue du planning, veille). Passage programmé seulement (IA réservée aux robots).
+      - name: Réunion de l'équipe marketing (lundi)
+        if: always() && (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire'))
+        continue-on-error: true
+        run: |
+          node src/run.mjs equipe --si-lundi || exit 0
+          git config user.name "teufy-bot"
+          git config user.email "teufy-bot@users.noreply.github.com"
+          git add -A -- equipe
+          git diff --cached --quiet && exit 0
+          git commit -m "Teufy : réunion de l'équipe marketing [skip ci]"
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Alerte - tests en échec (signalé après les publications)
         if: always() && steps.tests.outcome == 'failure'

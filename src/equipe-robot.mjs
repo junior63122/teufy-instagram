@@ -1,0 +1,95 @@
+// Branchement de l'équipe marketing (src/equipe.mjs) dans le robot : IA réelle (Groq gratuit d'abord), comité avant chaque
+// post, et réunion hebdomadaire (bilan des résultats, primes et sanctions, salle de rédaction, revue du planning, veille).
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, appendFileSync } from 'node:fs';
+import path from 'node:path';
+import { DOSSIER, lireEffectif, ecrireEffectif, deliberer, archiverComite, noterAvis, decisionsRH, nouveauMembre, salleDeRedaction, revuePlanning, disponibles } from './equipe.mjs';
+
+const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
+const ROOT = path.resolve(DOSSIER, '..');
+
+// IA des personnages : JSON vérifié par le schéma ; la direction artistique reçoit les vrais visuels (lecture d'image).
+export function iaEquipe(config) {
+  return async (_id, { system, prompt, schema, images = [] }) => {
+    const llm = await import('./llm.mjs');
+    if (images.length) {
+      const parts = [{ text: `${system}\n\n${prompt}\n\nRéponds uniquement en JSON valide selon ce schéma :\n${JSON.stringify(schema)}` },
+        ...images.slice(0, 3).filter((f) => existsSync(f)).map((f) => ({ inline_data: { mime_type: 'image/jpeg', data: readFileSync(f).toString('base64') } }))];
+      const r = await llm.groqParties(parts, { config, secondaire: false });
+      if (r && typeof r === 'object' && llm.ecartsSchema(schema, r).length === 0) return r;
+    }
+    return llm.json({ config, system, prompt, schema, nom: 'equipe', gratuit: true });
+  };
+}
+
+// Résultats récents pour le comité (portée des 10 derniers posts mesurés).
+export function resultatsRecents() {
+  const a = lire(path.join(ROOT, 'apprentissage.json'), { posts: [] });
+  return (a.posts || []).filter((p) => p.metrics?.reach >= 0).slice(-10).map((p) => ({ date: p.date, format: p.type, variante: p.variante, titre: p.titre, portee: p.metrics.reach, enregistrements: p.metrics.saved, partages: p.metrics.shares }));
+}
+
+// Comité avant publication. Renvoie la décision ; écrit le journal et met à jour l'effectif.
+export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(config), now = new Date() } = {}) {
+  const effectif = lireEffectif();
+  if (!disponibles(effectif).length) return { decision: 'absent', motif: 'aucun effectif (equipe/effectif.json)' };
+  const images = (p.images || []).slice(0, 3).map((n) => path.join(dir, n));
+  if (p.couverture) images.unshift(path.join(dir, p.couverture));
+  const d = await deliberer(p, { effectif, ia, now, resultats: resultatsRecents(), images });
+  const f = archiverComite(p, d, { effectif });
+  ecrireEffectif(effectif);
+  appendFileSync(path.join(DOSSIER, 'journal.md'), `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · ${p.id} « ${p.titre || ''} » : **${d.decision}**${d.votes ? ` (pour ${d.votes.publier}, à corriger ${d.votes.corriger}, contre ${d.votes.refuser})` : ''} · ${String(d.motif || '').replace(/\s+/g, ' ').slice(0, 300)} · ${path.relative(ROOT, f)}\n`);
+  return d;
+}
+
+// --- Réunion hebdomadaire (chaque lundi, passage programmé) ------------------------------------------------------------
+export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Date(), agenda = [] } = {}) {
+  const effectif = lireEffectif();
+  const jour = now.toISOString().slice(0, 10), rapport = [`# Réunion de l'équipe marketing du ${jour}`, '', 'Personnages joués par l’IA gratuite du robot : des avis simulés, pas de vraies personnes.', ''];
+  // 1. Bilan : chaque avis donné en comité est noté d'après le résultat réel du post (48 h après publication).
+  const posts = lire(path.join(ROOT, 'apprentissage.json'), { posts: [] }).posts || [];
+  const mesures = posts.filter((p) => p.metrics?.reach >= 0);
+  const med = (() => { const r = mesures.slice(-10).map((p) => p.metrics.reach).sort((a, b) => a - b); return r.length ? r[Math.floor(r.length / 2)] : 0; })();
+  const notes = [];
+  const dc = path.join(DOSSIER, 'comites');
+  for (const f of existsSync(dc) ? readdirSync(dc).filter((x) => x.endsWith('.json')) : []) {
+    const l = lire(path.join(dc, f), []); let change = false;
+    for (const c of l) {
+      if (c.note_le || c.decision !== 'valide') continue;
+      const p = mesures.find((x) => x.id === c.post?.id && x.date === f.slice(0, 10));
+      if (!p) continue;
+      for (const n of noterAvis(c, { portee: p.metrics.reach, mediane: med })) { const m = effectif.membres.find((x) => x.id === n.id); if (m) { m.score = Math.max(0, Math.min(100, (m.score ?? 50) + n.points)); m.historique = [...(m.historique || []), { le: jour, type: n.points > 0 ? 'bon-pronostic' : 'mauvais-pronostic', texte: n.motif, points: n.points }].slice(-40); notes.push(n); } }
+      c.note_le = jour; c.resultat = { portee: p.metrics.reach, mediane: med }; change = true;
+    }
+    if (change) writeFileSync(path.join(dc, f), JSON.stringify(l, null, 1) + '\n');
+  }
+  rapport.push('## Bilan des pronostics', '', notes.length ? `${notes.length} avis notés (médiane de portée : ${med} comptes).` : 'Aucun post mesuré depuis la dernière réunion.', '');
+  // 2. Salle de rédaction : propositions, vote, critiques (pourquoi une proposition n'est pas retenue).
+  let salle = null;
+  try { salle = await salleDeRedaction({ effectif, ia, agenda, resultats: resultatsRecents(), planning: config.calendrier || config.planning || {}, now }); } catch (err) { rapport.push(`Salle de rédaction impossible : ${err.message}`, ''); }
+  if (salle) {
+    for (const p of salle.propositions) { const m = effectif.membres.find((x) => x.id === p.auteur); if (!m) continue; const pts = p.statut === 'retenue' ? 5 : 0; m.score = Math.min(100, (m.score ?? 50) + pts); m.propositions = (m.propositions || 0) + 1; m.retenues = (m.retenues || 0) + (pts ? 1 : 0); m.historique = [...(m.historique || []), { le: jour, type: `proposition-${p.statut}`, texte: `${p.titre} : ${p.critique}`, points: pts }].slice(-40); }
+    const fp = path.join(DOSSIER, 'propositions.json'); const anc = lire(fp, []);
+    writeFileSync(fp, JSON.stringify([...anc, ...salle.propositions].slice(-200), null, 1) + '\n');
+    rapport.push('## Salle de rédaction', '', ...salle.propositions.map((p) => `- **${p.statut === 'retenue' ? 'Retenue' : 'Refusée'}** · ${p.nom} (${p.poste}) : « ${p.titre} » (${p.format}). ${p.critique}`), '');
+  }
+  // 3. Revue du planning de la semaine (même comité que pour un post).
+  try { const r = await revuePlanning({ effectif, ia, planning: config.calendrier || config.planning || {}, resultats: resultatsRecents(), now }); archiverComite({ id: 'planning', date: jour, titre: 'Planning de la semaine' }, r, { effectif }); rapport.push('## Revue du planning', '', `Décision : **${r.decision}**. ${r.motif}`, ...(r.direction?.corrections || []).map((c) => `- ${c}`), ''); }
+  catch (err) { rapport.push(`Revue du planning impossible : ${err.message}`, ''); }
+  // 4. Ressources humaines : avertissements, suspensions, licenciements, remplacements, primes, promotions.
+  for (const m of effectif.membres) if (m.statut === 'actif' && m.pole !== 'direction' && (m.propositions || 0) >= 3 && !(m.retenues || 0) && !m.alerte_propositions) { m.alerte_propositions = jour; m.score = Math.max(0, (m.score ?? 50) - 3); m.historique.push({ le: jour, type: 'pénalité', texte: 'trois propositions refusées de suite : doit revoir sa copie (voir les critiques reçues)', points: -3 }); }
+  const rh = decisionsRH(effectif, { now, recruter: (m) => nouveauMembre(m, { now, existants: effectif.membres }) });
+  rapport.push('## Ressources humaines', '', ...(rh.length ? rh.map((x) => `- ${x.type} · ${x.nom} (${x.poste}) : ${x.texte}`) : ['- Rien à signaler.']), '');
+  const actifs = effectif.membres.filter((m) => m.statut !== 'licencie');
+  rapport.push('## Effectif', '', `${actifs.length} personnes (${effectif.membres.filter((m) => m.statut === 'suspendu').length} suspendues, ${effectif.membres.filter((m) => m.statut === 'avertissement').length} sous avertissement, ${effectif.membres.filter((m) => m.statut === 'licencie').length} départs depuis la création).`, '');
+  // 5. Veille : trois chefs de pôle par semaine, à tour de rôle.
+  try {
+    const { rechercher } = await import('./llm.mjs');
+    const chefs = effectif.membres.filter((m) => /^Chef de pôle/.test(m.poste) && m.statut !== 'licencie').sort((a, b) => (a.derniere_veille || '').localeCompare(b.derniere_veille || '')).slice(0, 3);
+    const v = [];
+    for (const c of chefs) { const t = await rechercher({ config, gratuit: true, system: `Tu es ${c.nom}, ${c.poste} chez Teufy (soirées de la Côte d'Azur). Réponds en français, faits sourcés avec liens, sans emoji.`, prompt: `Ta veille de la semaine (${(c.veille || []).join(', ')}) : ce qui a changé ou marche en ce moment dans ton domaine, pour un média de soirées de la Côte d'Azur visant les 17-30 ans. 5 points au plus, chacun avec sa source et ce que Teufy doit en faire. Dis s'il n'y a rien de nouveau.` }).catch(() => null); if (t) { c.derniere_veille = jour; v.push(`### ${c.nom} (${c.poste})`, '', String(t).trim(), ''); } }
+    if (v.length) { mkdirSync(path.join(DOSSIER, 'veille'), { recursive: true }); writeFileSync(path.join(DOSSIER, 'veille', `${jour}.md`), `# Veille de l'équipe du ${jour}\n\n${v.join('\n')}`); rapport.push('## Veille', '', `equipe/veille/${jour}.md`, ''); }
+  } catch (err) { rapport.push(`Veille impossible : ${err.message}`, ''); }
+  ecrireEffectif(effectif);
+  mkdirSync(path.join(DOSSIER, 'reunions'), { recursive: true });
+  writeFileSync(path.join(DOSSIER, 'reunions', `${jour}.md`), rapport.join('\n') + '\n');
+  return rapport.join('\n');
+}
