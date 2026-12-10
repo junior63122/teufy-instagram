@@ -2250,5 +2250,72 @@
       "titre": "Les soirées du Nouvel An sur la Côte",
       "theme": "nouvel-an"
     }
+  },
+  {
+    "id": "incontournables-techno",
+    "date": "2026-12-10",
+    "media": "18096751613657429",
+    "lien": "https://www.instagram.com/p/DgxqfahDb3d/",
+    "titre": "Sortir à moins de 10 €",
+    "photo": "vraies/foule-1",
+    "mise": "cadre",
+    "verifie": true,
+    "soirees": [
+      "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
+      "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
+      "https://www.esterel-cotedazur.com/fiches/electro-party-de-noel/"
+    ],
+    "le": "2026-12-10T17:13:32.360Z",
+    "publication": {
+      "id": "incontournables-techno",
+      "type": "bonplan",
+      "variante": "petits-prix",
+      "date": "2026-12-10",
+      "choix": {
+        "creneau": "17",
+        "seuil-qualite": 0.65,
+        "titre-bonplan": "q38zm4",
+        "suivre": "tgkzd2",
+        "intro-petits-prix": "vffasy",
+        "fin-petits-prix": "16w4epw",
+        "site": "v0kxs6",
+        "hashtags-local": [
+          "#oldtownnice",
+          "#cotedazur"
+        ],
+        "hashtags-general": [
+          "#clubbing",
+          "#clubs"
+        ]
+      },
+      "features": [
+        "genre:commercial",
+        "source:web",
+        "style:disco",
+        "lieu:place-jean-camille-formige",
+        "ville:frejus",
+        "prix:gratuit",
+        "horaire:jour",
+        "genre:commercial",
+        "source:web",
+        "style:tech-house",
+        "style:rap",
+        "lieu:frigo-16",
+        "ville:nice",
+        "prix:gratuit",
+        "horaire:jour",
+        "genre:commercial",
+        "source:web",
+        "style:house",
+        "style:electro",
+        "lieu:place-jean-camille-formige",
+        "ville:frejus",
+        "prix:gratuit",
+        "horaire:jour"
+      ],
+      "nb_images": 5,
+      "legende": "Fin de mois difficile ? Voilà les soirées gratuites ou à petit prix des prochains jours.\n\n→ Sam 12 · Soirée Années 80 : Fréjus remonte le temps ! (Disco) · Place Jean Camille Formigé, Fréjus · 19h00 · gratuit\nOpen air rétro gratuit au cœur du centre historique avec DJ sets 100 % années 80. @villedefrejus\n→ Ven 18 · Roller Disco - Gratuit (Tech house · Rap) · Frigo 16, Nice · 18h00 · gratuit\nPatins, boules à facettes et son disco gratuit au Frigo 16. @frigo.16 @pandaevents06\n→ Sam 19 · Électro Party DJ de Noël (House · Électro) · Place Jean Camille Formigé, Fréjus · 19h00 · gratuit\nOpen air électro festif et gratuit en plein cœur de Fréjus. @villedefrejus\n\nVous connaissez d'autres bons plans ? Partagez en commentaire.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #oldtownnice #cotedazur #clubbing #clubs",
+      "titre": "Sortir à moins de 10 €"
+    }
   }
 ]
