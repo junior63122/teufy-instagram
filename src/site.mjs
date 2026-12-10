@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { genresList, isTechno, spectacleSansStyle } from './genres.mjs';
+import { genresList, isTechno, spectacleSansStyle, stylesSurFiche } from './genres.mjs';
 import { LANGUES, TXT, TRAD_FIXES } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
@@ -193,7 +193,9 @@ const styleDe = (e) => {
   const cherche = (t) => STYLES_MUSIQUE.filter(({ re }) => re.test(t)).map(({ cle }) => cle).slice(0, 3);
   // 08/12/2026 (lot donnees5) : étiquettes venues seulement de la recherche web (styles_web: true) : le nom et le texte de la
   // source passent d'abord ; les étiquettes web ne servent que s'ils ne disent rien.
-  if (e.styles_web === true) { const a = cherche(e.name || ''); if (a.length) return a; const b = cherche(e.description || ''); return b.length ? b : cherche((e.tags || []).join(' ')); }
+  // 10/12/2026 (directeur : « si tu mets un style, c'est que tu l'as vu sur la fiche de l'événement, sinon tu ne le mets pas ») :
+  // étiquettes et texte de la recherche web écrits par l'IA : seul un style écrit dans le nom compte, sinon aucun.
+  if (!stylesSurFiche(e)) return cherche(e.name || '');
   const st = cherche([...(e.tags || []), e.name].join(' '));
   return st.length ? st : cherche(e.description || '');
 };

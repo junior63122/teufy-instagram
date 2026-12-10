@@ -32,7 +32,7 @@ export function genreOf(e) {
 export const isTechno = (e) => genreOf(e) === 'techno';
 
 // Petit libellé de style à afficher sur les visuels (« Afro · Shatta »).
-export function styleLabel(e) {
+export function styleLabelBrut(e) {
   const txt = norm([e.name, ...(e.tags || []), e.description].join(' '));
   const map = [
     ['hard techno', 'Hard techno'], ['hardgroove', 'Hardgroove'], ['acid', 'Acid'], ['techno', 'Techno'], ['trance', 'Trance'],
@@ -70,7 +70,7 @@ const NOM_SOIREE_CLUB = /\bdjs?\b|dj set|clubbing|\bclub\b|concert|\blive\b|part
 const LIEU_PUBLIC = /\b(?:port|place|quais?|plages?|promenade|baie|esplanade|parc|vieux.port|front de mer|croisette)\b/i;
 export const spectacleSansStyle = (e = {}) => !NOM_SOIREE_CLUB.test(e.name || '') && (SPECTACLE_CIEL.test(e.name || '')
   || (Number(e.price) === 0 && LIEU_PUBLIC.test(`${e.venue || ''} ${e.name || ''}`) && SPECTACLE_CIEL.test(`${e.accroche || ''}`)));
-export function genresList(e, max = 6) {
+export function genresListBrut(e, max = 6) {
   if (spectacleSansStyle(e)) return [];
   let txt = ' ' + norm([...(e.tags || []), e.name, e.description].join(' | ')).replace(/[^a-z0-9&|]+/g, ' ') + ' ';
   for (const [a, b] of Object.entries(ALIAS)) txt = txt.split(` ${norm(a).replace(/[^a-z0-9&]+/g, ' ')} `).join(` ${norm(b)} `);
@@ -105,3 +105,13 @@ export function isUnderground(e) {
   const h = HOUSE.filter((w) => tags.includes(w)).length;
   return u > 0 && u > h;
 }
+
+// Directeur, 10/12/2026 : « N'invente jamais de données ! Si tu mets un style de musique, c'est que tu l'as vu sur la fiche de
+// l'événement en question précisément, sinon tu ne le mets pas » (Xmas Party by Nightcore affichée « Techno & House » alors que le
+// programme de L'Antre dit « Hardgroove / Hardbounce »). Styles AFFICHÉS : seulement ceux de la fiche de la soirée (billetterie
+// lue directement, soirée saisie à la main, ou étiquettes confirmées par la billetterie : styles_web === false). Soirée trouvée
+// par la recherche web (étiquettes et texte écrits par l'IA de recherche) : seulement un style écrit dans son nom, sinon aucun.
+export const stylesSurFiche = (e = {}) => !!e.manuel || (!!e.source && e.source !== 'web') || e.styles_web === false;
+export const vueStyles = (e = {}) => (stylesSurFiche(e) ? e : { ...e, tags: [], description: '', accroche: '' });
+export const genresList = (e, max = 6) => genresListBrut(vueStyles(e), max);
+export const styleLabel = (e) => styleLabelBrut(vueStyles(e));

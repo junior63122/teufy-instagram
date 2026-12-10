@@ -4,7 +4,7 @@ import path from 'node:path';
 import { extractEvents, dedupe, keyOf } from './extract.mjs';
 import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE, PAS_SOIREE, EST_SOIREE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
-import { genresList } from './genres.mjs';
+import { genresListBrut as genresList } from './genres.mjs'; // tri des soirées (pas l'affichage)
 import { pasUneSoireeTeufy } from './filtre-agenda.mjs';
 
 // 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
