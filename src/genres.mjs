@@ -111,7 +111,7 @@ export function isUnderground(e) {
 // programme de L'Antre dit « Hardgroove / Hardbounce »). Styles AFFICHÉS : seulement ceux de la fiche de la soirée (billetterie
 // lue directement, soirée saisie à la main, ou étiquettes confirmées par la billetterie : styles_web === false). Soirée trouvée
 // par la recherche web (étiquettes et texte écrits par l'IA de recherche) : seulement un style écrit dans son nom, sinon aucun.
-export const stylesSurFiche = (e = {}) => !!e.manuel || (!!e.source && e.source !== 'web') || e.styles_web === false;
+export const stylesSurFiche = (e = {}) => !!e.manuel || e.styles_web === false || !(e.source === 'web' || e.styles_web === true);
 export const vueStyles = (e = {}) => (stylesSurFiche(e) ? e : { ...e, tags: [], description: '', accroche: '' });
 export const genresList = (e, max = 6) => genresListBrut(vueStyles(e), max);
 export const styleLabel = (e) => styleLabelBrut(vueStyles(e));

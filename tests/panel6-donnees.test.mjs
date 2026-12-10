@@ -26,7 +26,8 @@ test('panel6 1 : psytrance, RnB soul / funk, afro-latin, kompa et rock ne vont p
   const tiwayo = { name: 'Tiwayo et Betsy Rose', styles_web: true, tags: ['soul', 'rnb', 'pop', 'blues'], description: "La Ville d'Hyères et Tandem invitent le chanteur soul Tiwayo. Il partage la scène avec l'artiste Betsy Rose pour une soirée aux accents rhythm and blues et pop urbaine. Concert prévu au Théâtre Denis dès 20h30." };
   assert.ok(!styles(tiwayo).includes('rap'));
   const nico = { name: 'Dj Set - Nico Pac', styles_web: true, tags: ['soul', 'funk', 'rnb', 'house'], description: "Le DJ niçois partagera ses meilleures sélections mêlant soul, funk, RnB old school et touches de house entraînantes. Profite du cadre du bar restaurant pour boire un verre et danser de 20h30 à 00h30." };
-  assert.deepEqual(styles(nico), ['house']);
+  // Directeur, 10/12/2026 : texte écrit par la recherche web, pas la fiche : aucun style (avant : « house » tiré de la description).
+  assert.deepEqual(styles(nico), []);
   const ben = { name: 'Ben Carter (Neon Experience)', styles_web: true, tags: ['afro house', 'indie dance', 'tech house', 'Latin Tech', 'Afro-Tech'], description: 'Le DJ Ben Carter débarque aux platines du Dix‑Huit pour une soirée afro‑house et indie dance. Le line‑up promet des percussions puissantes, des rythmes afro‑latins et des sons électroniques.' };
   assert.ok(!styles(ben).includes('latino'), styles(ben).join());
   const kompa = { name: 'Kompa Raboday', styles_web: true, tags: ['kompa', 'afro'], description: 'Le 12 décembre, le Boka Club de Toulon accueille la soirée Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font voyager entre rythmes haïtiens et good vibes. Ouvert à partir de minuit.' };

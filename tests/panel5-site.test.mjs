@@ -171,7 +171,8 @@ test('panel5 : pages artistes : présentation tirée des données, jamais la phr
 test('panel5 : styles : « platines » n\'est pas latino ; styles venus seulement du web passent après le nom et le texte', () => {
   assert.ok(!P.styleDe({ name: 'Nightcore X-Mas', tags: [], description: 'Aux platines toute la nuit' }).includes('latino'));
   assert.deepEqual(P.styleDe({ name: 'Techno Night', tags: ['Latino'], styles_web: true, description: '' }), ['techno']);
-  assert.ok(P.styleDe({ name: 'Soirée X', tags: ['Reggaeton'], styles_web: true, description: '' }).length >= 1, 'web en dernier recours');
+  // Directeur, 10/12/2026 : plus de « dernier recours » aux étiquettes de la recherche web : style vu sur la fiche, sinon aucun.
+  assert.deepEqual(P.styleDe({ name: 'Soirée X', tags: ['Reggaeton'], styles_web: true, description: '' }), []);
 });
 
 test('panel5 : programme du lieu ou image partagée (affiche_non_specifique) : jamais remis comme affiche', () => {
