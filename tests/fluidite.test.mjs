@@ -27,3 +27,19 @@ test('fluidité : jourCourts remet à zéro, mesure, puis écrit (plus un recalc
   const mesure = corps.indexOf('getComputedStyle'), ecrit = corps.indexOf("j.classList.add('jour-court')"), remise = corps.indexOf("j.classList.remove('jour-court')");
   assert.ok(remise > 0 && remise < mesure && mesure < ecrit, 'ordre : remise à zéro, mesures, écritures');
 });
+
+test('fluidité : le grand cœur des fiches garde sa zone de clic à lui (sans flou, plus de cadre implicite pour son ::after)', () => {
+  // 10/12/2026 : le flou d'arrière-plan servait de cadre à « .coeur::after{position:absolute;inset:-8px} » ; sans lui, la zone
+  // du grand cœur (position:static) couvrait toute la fiche et bloquait le bouton « Partager ».
+  const st = lire('site/style.css');
+  assert.match(st, /\.coeur::after\{content:"";position:absolute;inset:-8px\}/);
+  assert.match(st, /\.coeur\.grand\{position:relative;/);
+  assert.doesNotMatch(st, /\.coeur\.grand\{position:static/);
+});
+
+test('fluidité : indentation entre balises réduite au retour à la ligne (le blanc entre deux éléments en ligne reste)', async () => {
+  const { compacterBlancs } = await import('../src/site.mjs');
+  assert.equal(compacterBlancs('<p>\n    <b>a</b>\n    <i>b</i>\n  </p>'), '<p>\n<b>a</b>\n<i>b</i>\n</p>');
+  assert.equal(compacterBlancs('<b>a</b> <i>b</i>'), '<b>a</b> <i>b</i>', 'une espace simple ne bouge pas');
+  assert.equal(compacterBlancs('<textarea name="m"></textarea>'), '<textarea name="m"></textarea>');
+});

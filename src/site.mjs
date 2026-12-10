@@ -3006,7 +3006,10 @@ export const horsZoneIndex = (s) => s?.zone === 'france';
 // Panel tour 14 (autres : 81 tabulations sur l'accueil sans atteindre une soirée) : second lien d'évitement, droit à la liste des
 // soirées (avant les filtres), sur les pages qui en ont une.
 export const SAUT_SOIREES = { fr: 'Aller aux soirées', en: 'Skip to the parties', it: 'Vai alle serate', es: 'Ir a las fiestas', zh: '跳到派对列表', ar: 'انتقل إلى السهرات' };
-function gabarit(o) { return mutualiserSvg(deuxPointsEtrangers(gabarit0(o), o.lang)); }
+// 10/12/2026 (fluidité, budget de poids de l'accueil) : l'indentation entre deux balises est réduite au seul retour à la ligne
+// (≈ 4 Ko sur l'accueil). Le retour à la ligne reste : l'espace entre deux éléments en ligne ne change pas.
+export const compacterBlancs = (h) => String(h).replace(/>\n[ \t]+</g, '>\n<');
+function gabarit(o) { return mutualiserSvg(deuxPointsEtrangers(compacterBlancs(gabarit0(o)), o.lang)); }
 // 09/12/2026 (panel tour 11 : /ce-soir/ trop lourde, 414 icônes identiques recopiées) : une icône SVG répétée au moins 3 fois
 // est écrite une seule fois (symbole en tête de page) puis appelée par <use>. Rendu identique, page bien plus légère.
 export function mutualiserSvg(html, { min = 3 } = {}) {
