@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:platurne-new-year-techno-blast-2026-12-31@teufy
+DTSTAMP:20261210T122316Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Platurne – New Year Techno Blast
+LOCATION:Gare Maritime de Cannes\, Cannes
+DESCRIPTION:Platurne prend les commandes du Nouvel An à la Gare Maritime d
+ e Cannes : techno\, trance et hard bounce jusqu’à 4 h.\nInfos : htt
+ ps://www.instagram.com/p/DgxBiv6kd8g/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DgxBiv6kd8g/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Platurne – New Year Techno Blast
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Platurne – New Year Techno Blast
+END:VALARM
+END:VEVENT
+END:VCALENDAR
