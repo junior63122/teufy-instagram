@@ -4,14 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:les-copains-d-abord-2026-12-10@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261210T230000Z
 DTEND:20261211T040000Z
 SUMMARY:Les Copains d'Abord
 LOCATION:High Club\, Nice
-DESCRIPTION:Nuit décomplexée au High Club pour danser entre potes sur tou
- s les classiques festifs.\nInfos : https://www.highclub.fr/agenda/les-copa
- ins-dabord/\nVia Teufy @teufy_official
+DESCRIPTION:Infos : https://www.highclub.fr/agenda/les-copains-dabord/\nVia
+  Teufy @teufy_official
 URL:https://www.highclub.fr/agenda/les-copains-dabord/
 BEGIN:VALARM
 ACTION:DISPLAY

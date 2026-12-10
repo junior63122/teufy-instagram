@@ -9,14 +9,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:je-dis-techno-2026-12-10@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261210T200000Z
 DTEND:20261211T010000Z
 SUMMARY:Je Dis Techno
 LOCATION:L'Antre\, Nice
-DESCRIPTION:Hard techno et rave avec Je‑Dis‑Techno\, le before dès 21
-  h.\nFiche et billets : https://teufyparty.com/soiree/je-dis-techno-2026
- -12-10/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/je-dis-techno-
+ 2026-12-10/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/je-dis-techno-2026-12-10/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,102 +24,14 @@ DESCRIPTION:Ce soir : Je Dis Techno
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:brodinski-tobhi-tm-et-friends-lariate-club-2026-12-11@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261211T190000Z
-DTEND:20261212T000000Z
-SUMMARY:BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-LOCATION:Frigo 16\, Nice
-DESCRIPTION:Brodinski et le Lariate Club fusionnent techno sombre et trap a
- u Frigo 16.\nFiche et billets : https://teufyparty.com/soiree/brodinski-to
- bhi-tm-et-friends-lariate-club-2026-12-11/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/brodinski-tobhi-tm-et-friends-lariate-clu
- b-2026-12-11/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : BRODINSKI (+ Tobhi TM & Friends / Lariate Club)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:okilebo-after-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261212T040000Z
-DTEND:20261212T090000Z
-SUMMARY:Okilebo – AFTER
-LOCATION:L'Antre\, Nice
-DESCRIPTION:Okilebo prolonge la vibe avec un after planant de 05h à 09h.\n
- Fiche et billets : https://teufyparty.com/soiree/okilebo-after-2026-12-12/
- \nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/okilebo-after-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Okilebo – AFTER
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-revoltek-before-party-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261212T200000Z
-DTEND:20261213T010000Z
-SUMMARY:DJ RÉVOLTEK – Before Party
-LOCATION:L'Antre\, Nice
-DESCRIPTION:Before party à L’Antre avec DJ RÉVOLTEK : techno directe et
-  groove.\nFiche et billets : https://teufyparty.com/soiree/dj-revoltek-bef
- ore-party-2026-12-12/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/dj-revoltek-before-party-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : DJ RÉVOLTEK – Before Party
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:la-tocardise-edition-hard-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261212T220000Z
-DTEND:20261213T030000Z
-SUMMARY:La Tocardise – édition Hard
-LOCATION:Green Musik\, Antibes
-DESCRIPTION:Hard‑techno et DnB en mode maximal à Green Musik : prépar
- e‑toi à vibrer toute la nuit.\nFiche et billets : https://teufyparty.co
- m/soiree/la-tocardise-edition-hard-2026-12-12/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/la-tocardise-edition-hard-2026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : La Tocardise – édition Hard
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:switch-to-vido-odyze-b2b-nz-furious-tao-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261212T223000Z
-DTEND:20261213T033000Z
-SUMMARY:Switch To Vido - Odyze B2b Nzø - Furious - Tao
-LOCATION:Switch Club\, Roquebrune-sur-Argens
-DESCRIPTION:Le phénomène hard techno VIDO débarque au switch Club en for
- mat 360°.\nFiche et billets : https://teufyparty.com/soiree/switch-to-vid
- o-odyze-b2b-nz-furious-tao-2026-12-12/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/switch-to-vido-odyze-b2b-nz-furious-tao-2
- 026-12-12/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Switch To Vido - Odyze B2b Nzø - Furious - Tao
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:dj-k-net-after-berlin-techno-2026-12-13@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261213T040000Z
 DTEND:20261213T090000Z
 SUMMARY:DJ K‑NET (after) – Berlin Techno
 LOCATION:L'Antre\, Nice
-DESCRIPTION:After techno berlinoise de DJ K‑NET\, pur\, brut et 100 % v
- inyle.\nFiche et billets : https://teufyparty.com/soiree/dj-k-net-after-be
- rlin-techno-2026-12-13/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/dj-k-net-after
+ -berlin-techno-2026-12-13/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/dj-k-net-after-berlin-techno-2026-12-13/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -129,79 +40,8 @@ DESCRIPTION:Ce soir : DJ K‑NET (after) – Berlin Techno
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:didj-k-2026-12-19@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261219T040000Z
-DTEND:20261219T090000Z
-SUMMARY:DÏDJØK
-LOCATION:L'Antre\, Nice
-DESCRIPTION:After de DÏDJØK\, un voyage house‑tech‑house qui glisse v
- ers la techno groovy.\nFiche et billets : https://teufyparty.com/soiree/di
- dj-k-2026-12-19/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/didj-k-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : DÏDJØK
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:coachellito-et-le-blanchon-auron-1600-opening-edition-2026-12-19@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261219T133000Z
-DTEND:20261219T183000Z
-SUMMARY:Coachellito & Le Blanchon Auron 1600 - Opening Edition
-LOCATION:Le Blanchon – Auron 1600\, Auron
-DESCRIPTION:Day party d'opening sur les pistes à Auron avec le crew Coache
- llito.\nFiche et billets : https://teufyparty.com/soiree/coachellito-et-le
- -blanchon-auron-1600-opening-edition-2026-12-19/\nVia Teufy @teufy_officia
- l
-URL:https://teufyparty.com/soiree/coachellito-et-le-blanchon-auron-1600-ope
- ning-edition-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Coachellito & Le Blanchon Auron 1600 - Opening Editio
- n
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wado-x-l-antre-2-2026-12-19@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261219T210000Z
-DTEND:20261220T020000Z
-SUMMARY:Wado X L'Antre 2
-LOCATION:L'Antre\, Nice
-DESCRIPTION:Live acidcore et tekno nouvelle génération avec le producteur
-  Wado à L'Antre.\nFiche et billets : https://teufyparty.com/soiree/wado-x
- -l-antre-2-2026-12-19/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/wado-x-l-antre-2-2026-12-19/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Wado X L'Antre 2
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-k-net-after-2026-12-20@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261220T040000Z
-DTEND:20261220T090000Z
-SUMMARY:DJ K‑NET (after)
-LOCATION:L'Antre\, Nice
-DESCRIPTION:After du résident K‑NET\, techno old‑school vinyle pour cl
- ôturer le week‑end.\nFiche et billets : https://teufyparty.com/soiree/d
- j-k-net-after-2026-12-20/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/dj-k-net-after-2026-12-20/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : DJ K‑NET (after)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:x-mas-party-by-nightcore-2026-12-26@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261226T200000Z
 DTEND:20261227T010000Z
 SUMMARY:X-Mas Party by Nightcore
@@ -217,33 +57,14 @@ DESCRIPTION:Ce soir : X-Mas Party by Nightcore
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mansory-muzik-2026-12-27@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261227T040000Z
-DTEND:20261227T090000Z
-SUMMARY:MANSORY MUZIK
-LOCATION:L'Antre\, Nice
-DESCRIPTION:Le dernier after de 2026 à L’Antre\, un set tech‑house/tec
- hno qui groove jusqu’au petit matin.\nFiche et billets : https://teufypa
- rty.com/soiree/mansory-muzik-2026-12-27/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/mansory-muzik-2026-12-27/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : MANSORY MUZIK
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:platurne-new-year-techno-blast-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
 SUMMARY:Platurne – New Year Techno Blast
 LOCATION:Gare Maritime de Cannes\, Cannes
-DESCRIPTION:Platurne prend les commandes du Nouvel An à la Gare Maritime d
- e Cannes : techno\, trance et hard bounce jusqu’à 4 h.\nFiche et bi
- llets : https://teufyparty.com/soiree/platurne-new-year-techno-blast-2026-
- 12-31/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/platurne-new-y
+ ear-techno-blast-2026-12-31/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/platurne-new-year-techno-blast-2026-12-31
  /
 BEGIN:VALARM
@@ -253,31 +74,14 @@ DESCRIPTION:Ce soir : Platurne – New Year Techno Blast
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nouvel-an-ininterrompu-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20261231T200000Z
-DTEND:20270101T010000Z
-SUMMARY:Nouvel An ininterrompu
-LOCATION:L'Antre\, Nice
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/nouvel-an-inin
- terrompu-2026-12-31/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/nouvel-an-ininterrompu-2026-12-31/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Nouvel An ininterrompu
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nouvel-an-je-dis-techno-after-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Nouvel An : Je Dis Techno + After
 LOCATION:Le Kosma\, Nice
-DESCRIPTION:Réveillon et after hard techno avec Je Dis Techno au KOSMA.\nF
- iche et billets : https://teufyparty.com/soiree/nouvel-an-je-dis-techno-af
- ter-2026-12-31/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/nouvel-an-je-d
+ is-techno-after-2026-12-31/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/nouvel-an-je-dis-techno-after-2026-12-31/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -287,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:after-nye-2027-hard-techno-at-kosma-club-2027-01-01@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20270101T050000Z
 DTEND:20270101T100000Z
 SUMMARY:AFTER NYE 2027 – Hard Techno at Kosma Club
@@ -301,41 +105,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : AFTER NYE 2027 – Hard Techno at Kosma Club
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ref-session-19-x-outcast-torino-2027-01-22@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20270122T190000Z
-DTEND:20270123T000000Z
-SUMMARY:REF SESSION #19 x OUTCAST TORINO
-LOCATION:Frigo 16\, Nice
-DESCRIPTION:REF Session 19 : Outcast Torino + 5 artistes house à Frigo 16\
- , Nice.\nFiche et billets : https://teufyparty.com/soiree/ref-session-19-x
- -outcast-torino-2027-01-22/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/ref-session-19-x-outcast-torino-2027-01-2
- 2/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : REF SESSION #19 x OUTCAST TORINO
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:blakeys-birthday-w-so-juice-2027-01-23@teufy
-DTSTAMP:20261210T212506Z
-DTSTART:20270123T210000Z
-DTEND:20270124T020000Z
-SUMMARY:Blakeys Birthday w/ SO JUICE
-LOCATION:Switch.place\, Nice
-DESCRIPTION:Anniversaire de Blakeys avec guest SO JUICE\, soirée techno.\n
- Fiche et billets : https://teufyparty.com/soiree/blakeys-birthday-w-so-jui
- ce-2027-01-23/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/blakeys-birthday-w-so-juice-2027-01-23/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Blakeys Birthday w/ SO JUICE
 END:VALARM
 END:VEVENT
 END:VCALENDAR

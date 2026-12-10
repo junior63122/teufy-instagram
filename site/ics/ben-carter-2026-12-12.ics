@@ -4,14 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ben-carter-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261212T193000Z
 DTEND:20261213T003000Z
 SUMMARY:Ben Carter
 LOCATION:Le Dix-Huit\, Nice
-DESCRIPTION:Set indie dance et house soigné par Ben Carter au Dix-Huit.\nB
- illets : https://shotgun.live/fr/events/ben-carter\nVia Teufy @teufy_offic
- ial
+DESCRIPTION:Billets : https://shotgun.live/fr/events/ben-carter\nVia Teufy 
+ @teufy_official
 URL:https://shotgun.live/fr/events/ben-carter
 BEGIN:VALARM
 ACTION:DISPLAY

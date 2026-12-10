@@ -4,13 +4,12 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nouvel-an-je-dis-techno-after-2026-12-31@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Nouvel An : Je Dis Techno + After
 LOCATION:Le Kosma\, Nice
-DESCRIPTION:Réveillon et after hard techno avec Je Dis Techno au KOSMA.\nV
- ia Teufy @teufy_official
+DESCRIPTION:Via Teufy @teufy_official
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

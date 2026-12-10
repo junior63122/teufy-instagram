@@ -4,14 +4,13 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:take-control-2026-12-12@teufy
-DTSTAMP:20261210T212506Z
+DTSTAMP:20261210T222433Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Take Control
 LOCATION:High Club\, Nice
-DESCRIPTION:Show lasers\, performers et kicks tech house percutants pour vo
- tre samedi soir.\nBillets : https://www.highclub.fr/event/take-control/\nV
- ia Teufy @teufy_official
+DESCRIPTION:Billets : https://www.highclub.fr/event/take-control/\nVia Teuf
+ y @teufy_official
 URL:https://www.highclub.fr/event/take-control/
 BEGIN:VALARM
 ACTION:DISPLAY
