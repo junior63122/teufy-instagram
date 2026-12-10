@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.08.02",
+   "date": "2026-12-10",
+   "titre": "Site plus fluide",
+   "public": [
+    "Le site défile plus en douceur sur téléphone et les pages ne sautent plus au chargement sur ordinateur."
+   ],
+   "notes": "Directeur, 10/12 : « le site est ultra lent et pas fluide ». Mesures (navigateur de test, téléphone simulé à processeur ralenti) : 19 règles de flou d'arrière-plan retirées (20 à 65 éléments floutés par page, recalculés au défilement par le téléphone ; fonds rendus plus opaques à la place) ; /soirees-nice/ sur ordinateur : décalage 0,44 -> 0,02 (règles de « Ce soir » ajoutées à la feuille critique des pages d'agenda) ; jourCourts en trois temps (remise à zéro, mesures, écritures) au lieu d'un recalcul forcé par journée. Contrôles ajoutés : CLS < 0,1 sur ordinateur (tester-site), tests/fluidite.test.mjs."
+  },
+  {
    "numero": "2.08.01",
    "date": "2026-12-09",
    "titre": "Plus de soirées dans le Var",
