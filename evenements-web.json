@@ -7,6 +7,36 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram _lestocards_",
+      "name": "TOCARDISE 12/12",
+      "start": "2026-12-12T22:00:00.000Z",
+      "venue": "Green Room",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgx1prTCKeU/",
+      "image": "https://scontent-sin11-1.cdninstagram.com/v/t51.82787-15/958103480_17960207871300142_7925448939260240963_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hc2md3v95XIQ7kNvwFsWCUb&_nc_oc=AdoORcy-wxG0Y6dagc9Ov7lOqBMgCpBsWdzSXtyi9SoN482qKSZ34kRq9CUpZ2bH6bM&_nc_zt=23&_nc_ht=scontent-sin11-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-VzoGLPHcGBosAUczQiu8w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXhvqZKzusJo1iyBA8iGIU9qtizIHTVCfna1ksMac-7gQ&oe=6B20ED09",
+      "price": null,
+      "tags": [
+        "techno",
+        "hard techno",
+        "hardbounce",
+        "hardtrance",
+        "hardtechno",
+        "dnb"
+      ],
+      "description": "Le 12 décembre, le Green Room d’Antibes s’enflamme avec la TOCARDISE. Dès 23h, Galingas ouvre le bal avec du techno lourd, suivi de Slackreb en hardbounce, puis Tao en hardtrance. À 2h30, Marshall en B2B avec Sorry apporte du hard‑techno et du schranz, avant que Ziax clôture avec du hard‑techno et du DnB jusqu’à 5h. L’entrée se fait en porte‑à‑porte, pas de billetterie en ligne, alors prépare‑toi à danser jusqu’au petit matin.",
+      "public_cible": 1,
+      "confiance": 0.8,
+      "buzz": 0.6,
+      "buzz_raison": "Première édition d’un concept underground, line‑up de producteurs techno locaux, date week‑end, risque de sold‑out rapide.",
+      "accroche": "Une nuit hardcore à Antibes : techno, hardbounce et DnB jusqu’à l’aube au Green Room.",
+      "instagram": [
+        "_lestocards_"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "instagram",
       "name": "LA CALIFORNIA LOVE",
       "start": "2026-12-12T21:00:00.000Z",
@@ -4692,9 +4722,11 @@
       "city": "Nice",
       "address": "",
       "url": "https://www.nikaia.fr",
-      "image": "",
+      "image": "https://scontent-sin6-1.cdninstagram.com/v/t51.82787-15/950164931_18454515502131431_4489290596695888525_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnX3VybGdlbiI6IkJBUklTIl0=&_nc_ohc=Pn5dfBXd0VYQ7kNvwH7dETr&_nc_oc=AdqYDIGfzEfzh67--AMcDsfNgFIQVVFrLpr02sDOwWbQcTZPpaG4-3n7Af1cQIRRtgc&_nc_zt=23&_nc_ht=scontent-sin6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lVmIdRnPPDs3qTwyv2IwUQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUKwV9ObQ4Xc0_G9LR0mw9_D6gdTOUqGl7Ng1QX3azKqw&oe=6B20C869",
       "price": null,
-      "tags": [],
+      "tags": [
+        "Rock"
+      ],
       "description": "",
       "public_cible": 0.6,
       "confiance": 0.8,
@@ -4703,9 +4735,16 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://www.nikaia.fr",
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "palaisnikaia.fr",
+          "url": "https://www.palaisnikaia.fr/billetterie",
+          "prix": null
+        }
+      ],
       "billetterie_cherchee": true,
-      "offres_cherchees": true
+      "offres_cherchees": true,
+      "styles_web": true
     },
     {
       "source": "web",
@@ -5676,6 +5715,6 @@
       "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/"
     }
   ],
-  "maj_instagram": "2026-12-10T19:18:00.917Z",
+  "maj_instagram": "2026-12-10T20:19:51.396Z",
   "echec_web": "2026-12-10T18:16:03.551Z"
 }
