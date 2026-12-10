@@ -1518,12 +1518,17 @@ export function texteAutreSoiree(e, texte, autres = []) {
   if (!texte || !e?.venue) return '';
   const t = ` ${sansAccent(texte).replace(/[^a-z0-9]+/g, ' ')} `, a = Date.parse(e.start);
   const propres = motsPropresSoiree(e);
+  const lieuE = motsSignif(`${e.venue || ''} ${e.address || ''}`);
   if (!propres.size || [...propres].some((w) => t.includes(` ${w} `))) return '';
+  // 10/12/2026 (« Gare Croisette – Week of Parties ») : le programme de plusieurs jours (« du jeudi 10 au dimanche 13 ») cite les
+  // soirées qu'il contient ; ce n'est pas le texte recopié d'une autre soirée.
+  if (/ du (?:lundi |mardi |mercredi |jeudi |vendredi |samedi |dimanche )?\d{1,2} (?:[a-z]+ ){0,2}au (?:lundi |mardi |mercredi |jeudi |vendredi |samedi |dimanche )?\d{1,2} /.test(t)) return '';
   for (const g of autres) {
     if (g === e || !g?.venue || !memeLieuNomme(g, e) || nomCle(g.name) === nomCle(e.name)) continue;
     const ecart = Math.abs(Date.parse(g.start) - a);
     if (!(ecart <= 3 * 864e5) || ecart < 3600e3) continue; // même heure : la même soirée annoncée deux fois (la fusion s'en charge)
-    const w = [...motsPropresSoiree(g)].find((x) => !propres.has(x) && t.includes(` ${x} `));
+    // un mot du lieu de la fiche (« Gare Croisette ») n'est pas le nom de l'autre soirée
+    const w = [...motsPropresSoiree(g)].find((x) => !propres.has(x) && !lieuE.has(x) && t.includes(` ${x} `));
     if (w) return `décrit une autre soirée du lieu (${g.name})`;
   }
   return '';

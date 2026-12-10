@@ -144,3 +144,15 @@ test("organisateur non précisé : donnée fournie au site (« c'est toi ? »), 
   assert.equal(organisateurNonPrecise({ organisateur: '', instagram: 'lantretechno' }), false);
   assert.equal(organisateurNonPrecise({ billetterieOrga: { url: 'https://shotgun.live/fr/venues/x' } }), false);
 });
+
+test("Programme de plusieurs jours (Gare Croisette – Week of Parties, 10/12) : il cite ses soirées sans être retiré", () => {
+  const sem = { name: 'Gare Croisette – Week of Parties', venue: 'Gare Maritime de Cannes', start: '2026-12-10T17:00:00.000Z' };
+  const cl = { name: 'California Love', venue: 'Gare Maritime de Cannes', start: '2026-12-12T21:00:00.000Z' };
+  const txt = 'Du jeudi 10 au dimanche 13 décembre, la Gare Maritime de Cannes se transforme. Samedi, set « California Love » de 22 h à 4 h.';
+  assert.equal(texteAutreSoiree(sem, txt, [sem, cl]), '');
+  // la règle d'origine reste active sur un texte d'une seule soirée
+  assert.match(texteAutreSoiree(sem, 'Samedi, set California Love de 22 h à 4 h.', [sem, cl]), /autre soirée du lieu/);
+  // l'accroche de California Love nomme son propre lieu (« Gare Croisette »), pas la soirée « Gare Croisette – Week of Parties »
+  const cl2 = { ...cl, venue: 'Gare Croisette' }, sem2 = { ...sem };
+  assert.equal(texteAutreSoiree(cl2, 'Soirée gratuite dédiée aux hits urbains des années 90/2000 à la Gare Croisette.', [cl2, sem2]), '');
+});
