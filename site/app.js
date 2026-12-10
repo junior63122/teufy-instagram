@@ -1755,7 +1755,8 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
     // 10/12/2026 (contrôle GitHub, 1920 px : carte « Brodinski » écrasée à 2 px dans une grille « à 5 colonnes ») : la valeur calculée
     // de grid-template-columns compte aussi les colonnes implicites créées par un ancien plan ; une carte placée hors des colonnes
     // prévues se reproduisait donc à chaque passage. On compte les colonnes après avoir retiré les placements du plan précédent.
-    if (g.dataset.tasse) items.forEach((c) => { if (c.dataset.plan) c.style.gridColumn = ''; });
+    // Les lignes aussi : des cartes gardant leur ligne sans colonne sont rangées par le navigateur dans des colonnes en plus.
+    if (g.dataset.tasse) items.forEach((c) => { c.style.gridRow = ''; c.style.gridRowEnd = ''; if (c.dataset.plan) c.style.gridColumn = ''; });
     const cs = getComputedStyle(g), cols = cs.display === 'grid' ? cs.gridTemplateColumns.split(' ').length : 0;
     const remettre = () => items.forEach((c) => { c.style.gridRowEnd = ''; c.style.gridRow = ''; if (c.dataset.plan) { c.style.gridColumn = ''; c.classList.remove('rangee-fin', 'solo-large', 'solo-3', 'plan-large'); delete c.dataset.plan; } const a = c.querySelector(':scope > .affiche'); if (a?.dataset.grandi) { a.style.removeProperty('min-height'); a.classList.remove('grandie'); delete a.dataset.grandi; } });
     if (cols < 2 || g.closest('.jour-court') || g.closest('.mise-compacte .liste') || g.querySelector('.carte-suggestion')) {
