@@ -115,3 +115,16 @@ export const stylesSurFiche = (e = {}) => !!e.manuel || e.styles_web === false |
 export const vueStyles = (e = {}) => (stylesSurFiche(e) ? e : { ...e, tags: [], description: '', accroche: '' });
 export const genresList = (e, max = 6) => genresListBrut(vueStyles(e), max);
 export const styleLabel = (e) => styleLabelBrut(vueStyles(e));
+
+// Phrases du texte (accroche, description) écrites par la recherche web : une phrase qui annonce un style absent du nom de la
+// soirée est retirée (directeur, 10/12/2026 : « techno directe et groove » sur DJ Révoltek, « techno sombre et trap » sur Brodinski).
+const MOTS_STYLE = [...new Set([...GENRES, 'psytrance', 'psy', 'tekno', 'acid', 'acidcore', 'rave', 'hardgroove', 'hard groove', 'hard bounce', 'hardbounce',
+  'schranz', 'tribe', 'trap', 'groove', 'dnb', 'drum and bass', 'dub', 'dubstep', 'reggae', 'soul', 'rnb', 'r&b', 'jazz', 'rock', 'metal', 'electro', 'electronique',
+  'berlinoise', 'hardtek', 'hardcore', 'gabber', 'trance', 'minimal', 'deep', 'afro', 'latino', 'latin', 'shatta', 'kompa', 'zouk', 'rap', 'hip hop', 'funk', 'disco', 'pop',
+  'industrial', 'industrielle', 'mentalcore', 'breakbeat', 'garage', 'ambient', 'downtempo', 'eurodance', 'variete'].map(norm))];
+const motsStyleDe = (t) => { const x = ` ${norm(t).replace(/[^a-z0-9&]+/g, ' ')} `; return MOTS_STYLE.filter((m) => x.includes(` ${m} `)); };
+export function sansStyleNonVerifie(texte, e = {}) {
+  if (!texte || stylesSurFiche(e)) return texte;
+  const permis = new Set(motsStyleDe(e.name || ''));
+  return String(texte).split(/(?<=[.!?…])\s+/).filter((ph) => motsStyleDe(ph).every((m) => permis.has(m))).join(' ').trim();
+}

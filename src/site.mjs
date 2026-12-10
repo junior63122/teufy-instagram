@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { genresList, isTechno, spectacleSansStyle, stylesSurFiche } from './genres.mjs';
+import { genresList, isTechno, spectacleSansStyle, stylesSurFiche, sansStyleNonVerifie } from './genres.mjs';
 import { LANGUES, TXT, TRAD_FIXES } from './site-langues.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
@@ -1273,7 +1273,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   const pris = new Set();
   const preparer = async (e, zone) => {
     // Panel tour 18 : promesses et alcool retirés de tous les textes, rubriques France et Occitanie comprises (« avec une conso incluse »).
-    e = { ...e, ...(e.accroche ? { accroche: sansFraisAnnexes(sansPromesse(e.accroche)) } : {}), ...(e.description ? { description: sansFraisAnnexes(sansPromesse(e.description)) } : {}) }; // panel tour 31 : jamais un « booking fee » pris pour un prix
+    e = { ...e, ...(e.accroche ? { accroche: sansStyleNonVerifie(sansFraisAnnexes(sansPromesse(e.accroche)), e) } : {}), ...(e.description ? { description: sansStyleNonVerifie(sansFraisAnnexes(sansPromesse(e.description)), e) } : {}) }; // 10/12/2026 : aucun style écrit par la recherche web // panel tour 31 : jamais un « booking fee » pris pour un prix
     let affiche = '', dims = null;
     if (e.image) {
       const f = path.join(SITE, 'affiches', `${h(e.image)}.jpg`);

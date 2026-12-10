@@ -5,7 +5,7 @@
 // L'app Teufy n'est pas encore sortie : on pousse à s'abonner au compte, pas à télécharger.
 import { comptesConfirmes } from './comptes.mjs';
 import { jourCourt, jourNum, moisCourt, heure, plage } from './dates.mjs';
-import { styleLabel, stylesSurFiche } from './genres.mjs';
+import { styleLabel, sansStyleNonVerifie } from './genres.mjs';
 
 // Tirage déterministe : même date → même texte (aperçu = publication réelle).
 export function rng(seedStr) {
@@ -48,7 +48,7 @@ const ligne = (e, avecMois = false) => {
   // Accroche qui donne envie + comptes de l'organisateur et du lieu (tagués, ils sont prévenus).
   const tags = comptesConfirmes(e).slice(0, 2).map((h) => `@${h}`).join(' '); // comptes vérifiés seulement, jamais deux fois le même
   // 10/12/2026 (directeur : « n'invente jamais de données ») : l'accroche écrite par la recherche web n'est reprise que si la fiche a été lue.
-  const plus = [stylesSurFiche(e) ? String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit') : '', tags].filter(Boolean).join(' ');
+  const plus = [sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e), tags].filter(Boolean).join(' ');
   return `→ ${jourCourt(e.start)} ${jourNum(e.start)}${avecMois ? ` ${moisCourt(e.start)}` : ''} · ${e.name}${style ? ` (${style})` : ''}${lieu ? ` · ${lieu}` : ''} · ${heure(e.start)}${p}${plus ? `\n   ${plus}` : ''}`;
 };
 // Le mois n'est ajouté que si les dates s'étalent sur plus de 9 jours.
@@ -115,7 +115,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   const villes = [...new Set(events.map((e) => e.city).filter(Boolean))].slice(0, 4);
   const motsCles = villes.length ? `📍 Soirées ${tekno ? 'techno underground ' : techno ? 'techno ' : ''}à ${villes.join(', ').replace(/, ([^,]*)$/, ' et $1')} ${Lc}` : '';
   const star = [...events].filter((e) => typeof e.buzz === 'number' && e.buzz >= 0.7).sort((a, b) => b.buzz - a.buzz)[0];
-  const coeur = star ? `🔥 La plus attendue : ${star.name}${star.buzz_raison && stylesSurFiche(star) ? `, ${star.buzz_raison.replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, (c) => c.toLowerCase())}` : ''}.` : '';
+  const coeur = star ? `🔥 La plus attendue : ${star.name}${sansStyleNonVerifie(star.buzz_raison, star) ? `, ${sansStyleNonVerifie(star.buzz_raison, star).replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, (c) => c.toLowerCase())}` : ''}.` : '';
   return clip(`${intro}\n${motsCles}\n\n${coeur ? `${coeur}\n\n` : ''}${liste(events)}\n\n${question} Enregistre le post pour ne pas oublier. ${suivre}\n\n${ch.pick('site', SITE)}\n\n${hashtags(ch, tekno ? 'techno' : variante, { events })}`);
 }
 

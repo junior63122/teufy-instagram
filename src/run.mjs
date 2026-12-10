@@ -1118,7 +1118,8 @@ async function publishPrepared(id) {
   entreeHist.lien = link;
   // Auto-contrôle : on relit la publication sur Instagram (un « ok » de l'API ne suffit pas, directeur 19/11/2026).
   const { verifierMedia } = await import('./instagram.mjs');
-  const attendu = { type: p.video ? 'reel' : p.images.length === 1 ? 'image' : 'carrousel', images: p.video ? undefined : p.images.length, legende: p.legende, ia };
+  const attendu = { type: p.video ? 'reel' : p.images.length === 1 ? 'image' : 'carrousel', images: p.video ? undefined : p.images.length, legende: p.legende, ia,
+    fichiers: p.video ? undefined : p.images.map((n) => path.join(dir, n)) }; // chaque image en ligne comparée à celle préparée (10/12/2026)
   let verif = await verifierMedia(res.id, ig, attendu);
   if (!verif.ok) { await new Promise((ok) => setTimeout(ok, 30e3)); verif = await verifierMedia(res.id, ig, attendu); } // le temps qu'Instagram termine
   if (p.couverture_secours) verif.problemes.push('couverture du reel tombée en secours (image de la vidéo au lieu de la couverture DA)');
@@ -1126,7 +1127,9 @@ async function publishPrepared(id) {
   else console.log(`[${id}] ✅ vérifié sur Instagram : ${attendu.type}${attendu.images ? ` de ${attendu.images} image(s)` : ''}, légende et lien en ligne${p.video ? ', couverture DA' : ''}.`);
   console.log(`[${id}] ✅ publié : ${link || res.id}`);
   // Relais en story (une erreur ici ne remet pas en cause la publication).
-  if ((p.story || p.story_video) && config.stories?.actif !== false) {
+  const imagesFausses = verif.problemes.some((x) => /différente de celle préparée|contrôle impossible/.test(x));
+  if (imagesFausses) console.error(`::error::[${id}] IMAGES EN LIGNE NON CONFORMES : post à supprimer sur Instagram, pas de relais en story.`);
+  if ((p.story || p.story_video) && config.stories?.actif !== false && !imagesFausses) {
     try {
       const st = await publishStory(url(p.story || p.story_video), ig, { video: !p.story });
       console.log(`[${id}] ✅ story publiée (${st.id})`);

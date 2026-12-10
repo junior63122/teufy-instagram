@@ -2,6 +2,7 @@
 // Fonctionne avec graph.facebook.com (compte Instagram relié à une Page Facebook)
 // ou graph.instagram.com (« Instagram API with Instagram Login »).
 // Les médias doivent être accessibles par une URL publique (ici GitHub Pages).
+import { existsSync, readFileSync } from 'node:fs';
 
 // 24/11/2026 : v21.0 retirée le 21/01/2027 ; v26.0 = dernière version (29/07/2026). Aucune métrique supprimée depuis v22
 // (impressions, plays, clips_replays_count, ig_reels_aggregated_all_plays_count) n'est demandée ici. Réglable par IG_API_VERSION.
@@ -282,7 +283,7 @@ export async function etatJeton(ig) {
 export async function verifierMedia(mediaId, ig, attendu = {}) {
   const problemes = [];
   let m;
-  try { m = await call('GET', mediaId, { fields: 'id,media_type,media_product_type,permalink,caption,thumbnail_url,media_url,timestamp,children{id}' }, ig); }
+  try { m = await call('GET', mediaId, { fields: `id,media_type,media_product_type,permalink,caption,thumbnail_url,media_url,timestamp,children{id${attendu.fichiers ? ',media_url' : ''}}` }, ig); }
   catch (err) { return { ok: false, problemes: [`introuvable sur Instagram (${err.message.slice(0, 120)})`], media: null }; }
   const type = attendu.type;
   if (type === 'reel' && m.media_product_type !== 'REELS') problemes.push(`attendu un reel, Instagram dit ${m.media_product_type || m.media_type}`);
@@ -299,6 +300,16 @@ export async function verifierMedia(mediaId, ig, attendu = {}) {
     if (attendu.legende && net(m.caption) !== net(attendu.legende)) problemes.push('légende en ligne différente de celle prévue (ou absente)');
   }
   if (type === 'reel' && !m.thumbnail_url) problemes.push('pas de couverture visible');
+  // Directeur, 10/12/2026 (« tu dois obligatoirement contrôler ») : chaque image en ligne est comparée à celle préparée. Le
+  // carrousel Nouvel An du 09/12 était « conforme » (type, nombre, légende) avec deux slides d'un autre post.
+  if (attendu.fichiers?.length && type !== 'reel' && type !== 'story') {
+    const enLigne = type === 'carrousel' ? (m.children?.data || []).map((c) => c.media_url) : [m.media_url];
+    for (const [i, f] of attendu.fichiers.entries()) {
+      const d = await ecartImage(f, enLigne[i], attendu.telecharger);
+      if (d == null) problemes.push(`image ${i + 1} : contrôle impossible (image en ligne illisible)`);
+      else if (d > SEUIL_ECART) problemes.push(`image ${i + 1} en ligne différente de celle préparée (écart ${d.toFixed(1)})`);
+    }
+  }
   // Étiquette IA demandée : relue à part (champ récent ; une erreur de lecture ne fait pas échouer le contrôle).
   if (ETIQUETTE_IA && attendu.ia) {
     try { const x = await call('GET', mediaId, { fields: 'is_ai_generated' }, ig); if (x.is_ai_generated === false) problemes.push('étiquette « IA info » absente'); m.is_ai_generated = x.is_ai_generated; }
@@ -327,4 +338,19 @@ export function publicationInconnue(medias = [], hist = [], { genre, jour } = {}
   const connus = new Set(hist.map((h) => String(h.media || '')).filter(Boolean));
   const jp = (t) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t));
   return medias.find((m) => m.media_type === genre && m.media_product_type !== 'STORY' && !connus.has(String(m.id)) && m.timestamp && jp(m.timestamp) === jour) || null;
+}
+
+// Écart visuel entre l'image préparée et l'image en ligne (moyenne des écarts de gris sur une vignette 32 x 40, 0 à 255).
+// Relevé du 10/12/2026 : même image recompressée 0,1 ; slide d'un autre post au moins 19,9. Au-delà de 6 : pas la même image.
+export const SEUIL_ECART = 6;
+export async function ecartImage(local, distante, telecharger = async (u) => Buffer.from(await (await fetch(u)).arrayBuffer())) {
+  try {
+    if (!distante || !existsSync(local)) return null;
+    const { spawnSync } = await import('node:child_process');
+    const px = (entree) => { const r = spawnSync('ffmpeg', ['-v', 'error', '-i', 'pipe:0', '-vf', 'scale=32:40,format=gray', '-f', 'rawvideo', '-'], { input: entree, maxBuffer: 1e6 }); return r.status === 0 && r.stdout?.length === 1280 ? r.stdout : null; };
+    const a = px(readFileSync(local)), b = px(await telecharger(distante));
+    if (!a || !b) return null;
+    let s = 0; for (let i = 0; i < a.length; i++) s += Math.abs(a[i] - b[i]);
+    return s / a.length;
+  } catch { return null; }
 }

@@ -35,3 +35,19 @@ test('la publication et les stories passent par l’adresse versionnée et la v�
   assert.match(run, /servieIdentique\(u, LOCAUX\.get\(u\)\)/);
   assert.doesNotMatch(run, /method: 'HEAD'/);
 });
+
+// Relecture après publication (10/12/2026) : chaque image en ligne est comparée à celle préparée.
+test('relecture : une slide d’un autre post (Wado du 02/12) est repérée, une recompression Instagram passe', async (t) => {
+  const { spawnSync } = await import('node:child_process');
+  if (spawnSync('ffmpeg', ['-version']).status !== 0) return t.skip('ffmpeg absent');
+  const { ecartImage, SEUIL_ECART, verifierMedia } = await import('../src/instagram.mjs');
+  const F = (n) => new URL(`./fixtures/medias-controle/${n}`, import.meta.url).pathname;
+  const lire = async (u) => readFileSync(F(u));
+  assert.ok((await ecartImage(F('preparee.jpg'), 'en-ligne-recompressee.jpg', lire)) < SEUIL_ECART);
+  assert.ok((await ecartImage(F('preparee.jpg'), 'en-ligne-ancienne-wado.jpg', lire)) > SEUIL_ECART);
+  assert.equal(await ecartImage(F('preparee.jpg'), '', lire), null);
+  assert.equal(typeof verifierMedia, 'function');
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /fichiers: p\.video \? undefined : p\.images\.map/);
+  assert.match(run, /!imagesFausses\) \{/);
+});

@@ -30,8 +30,8 @@ test('légende : ni style ni accroche inventés pour une soirée de la recherche
   const { captionIncontournables } = await import('../src/captions.mjs');
   assert.equal(typeof captionIncontournables, 'function');
   const src = (await import('node:fs')).readFileSync(new URL('../src/captions.mjs', import.meta.url), 'utf8');
-  assert.match(src, /stylesSurFiche\(e\) \? String\(e\.accroche/);
-  assert.match(src, /star\.buzz_raison && stylesSurFiche\(star\)/);
+  assert.match(src, /sansStyleNonVerifie\(String\(e\.accroche/);
+  assert.match(src, /sansStyleNonVerifie\(star\.buzz_raison, star\) \?/);
 });
 
 test('une soirée déjà montrée dans un post des 10 derniers jours ne repasse pas (même avec un autre lien)', () => {
@@ -46,4 +46,14 @@ test('une soirée déjà montrée dans un post des 10 derniers jours ne repasse 
 test('tous les posts de soirées passent par la règle anti-répétition', async () => {
   const { readFileSync } = await import('node:fs');
   assert.match(readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8'), /\.filter\(\(e\) => !dejaMontree\(e, hist, now\)\)/);
+});
+
+test('texte de la recherche web : les phrases qui annoncent un style absent du nom sont retirées, le reste est gardé', async () => {
+  const { sansStyleNonVerifie } = await import('../src/genres.mjs');
+  const rev = { source: 'web', styles_web: true, name: 'DJ Révoltek – Before Party' };
+  assert.equal(sansStyleNonVerifie('Before party à L’Antre avec DJ RÉVOLTEK : techno directe et groove.', rev), '');
+  assert.equal(sansStyleNonVerifie('Rendez-vous à L’Antre dès 21 h. Une nuit techno et trap.', rev), 'Rendez-vous à L’Antre dès 21 h.');
+  const shai = { source: 'web', styles_web: true, name: 'L’Antre – Progressive Psytrance – SHAÏ HULUD' };
+  assert.equal(sansStyleNonVerifie('Voyage psytrance progressive ce vendredi.', shai), 'Voyage psytrance progressive ce vendredi.');
+  assert.equal(sansStyleNonVerifie('Une nuit techno.', { source: 'shotgun', name: 'X' }), 'Une nuit techno.');
 });
