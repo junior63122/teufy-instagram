@@ -1,14 +1,22 @@
 {
-  "jour": "2026-12-09",
+  "jour": "2026-12-10",
   "plan": [
     {
-      "type": "question",
+      "type": "soirees",
       "cles": [
-        "d-ia-2026-12-03-ytq04e"
+        "PONY PONY RUN RUN / ALASTAIR LANE en concert",
+        "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
+        "BLACKOUT PARTY"
       ],
       "frames": [
         {
-          "image": "2026-12-09-question.jpg"
+          "image": "2026-12-10-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-10-soirees-1.jpg"
+        },
+        {
+          "image": "2026-12-10-soirees-2.jpg"
         }
       ]
     }
