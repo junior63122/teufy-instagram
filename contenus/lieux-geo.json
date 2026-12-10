@@ -518,7 +518,7 @@
  "barrio chicago|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-26T14:25:00.893Z"
+  "le": "2026-12-10T15:14:35.387Z"
  },
  "opera de nice|nice": {
   "lat": 43.69542,
@@ -2081,7 +2081,7 @@
  "lieu a confirmer (probable antibes)|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-26T14:24:57.501Z"
+  "le": "2026-12-10T15:14:29.033Z"
  },
  "lou castelet|theoule-sur-mer": {
   "lat": 43.77069,
@@ -2584,5 +2584,10 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-12-10T12:35:00.267Z"
+ },
+ "gare croisette|nice": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-10T15:14:31.962Z"
  }
 }
