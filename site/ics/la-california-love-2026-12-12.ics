@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-california-love-2026-12-12@teufy
+DTSTAMP:20261210T182521Z
+DTSTART:20261212T210000Z
+DTEND:20261213T020000Z
+SUMMARY:LA CALIFORNIA LOVE
+LOCATION:garecroisette\, Nice
+DESCRIPTION:Un samedi soir 90s à la garecroisette : hip‑hop\, RnB\, ragg
+ a et vibes nouvelles\, entrée libre et gratuite.\nInfos : https://www.ins
+ tagram.com/p/DgvmF1AiIf0/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DgvmF1AiIf0/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : LA CALIFORNIA LOVE
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : LA CALIFORNIA LOVE
+END:VALARM
+END:VEVENT
+END:VCALENDAR
