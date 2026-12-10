@@ -5582,6 +5582,60 @@
         "tweltyprod"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Afrochella Ski Festival",
+      "start": "2027-03-04T19:00:00.000Z",
+      "venue": "Isola 2000",
+      "city": "Isola 2000",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+      "image": "",
+      "price": 90,
+      "tags": [
+        "Afro",
+        "Amapiano",
+        "Shatta",
+        "Zouk"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Ski Festival du 4 au 6 mars : 24 h d’électro sur les pistes.",
+      "instagram": [
+        "sowetolesprit"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Afrochella Whine & Snow",
+      "start": "2027-03-11T19:00:00.000Z",
+      "venue": "Isola 2000",
+      "city": "Isola 2000",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+      "image": "",
+      "price": 150,
+      "tags": [
+        "Dancehall",
+        "Zouk",
+        "Afro",
+        "Amapiano"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Whine & Snow du 11 au 14 mars : 4 jours de fête alpine.",
+      "instagram": [
+        "sowetolesprit"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-10T17:17:07.787Z",
