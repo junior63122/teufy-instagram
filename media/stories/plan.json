@@ -2,13 +2,13 @@
   "jour": "2026-12-11",
   "plan": [
     {
-      "type": "question",
+      "type": "pret-vadrouille-annonce",
       "cles": [
-        "q-faim-toulon"
+        "pret-vadrouille-annonce"
       ],
       "frames": [
         {
-          "image": "2026-12-11-question.jpg"
+          "image": "2026-12-11-pret-vadrouille-annonce-1.jpg"
         }
       ]
     }
