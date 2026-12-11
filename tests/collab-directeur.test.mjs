@@ -28,3 +28,9 @@ test('run.mjs : collaboration seulement si actif ou post prêt avec accord du di
   assert.match(src, /collabs: config\.collaborations\?\.actif \|\| \(p\.type === 'pret' && p\.collabs_directeur\) \? p\.collabs : \[\]/);
   assert.match(src, /meta\.collabs_directeur \? \{ collabs: meta\.collabs\.slice\(0, 3\)/);
 });
+
+test('extra « premier » sans remplacement : passe en tête à son heure, le post du jour reste (11/12/2026)', () => {
+  const src = readFileSync(path.join(ROOT, 'src/run.mjs'), 'utf8');
+  assert.match(src, /x\.premier \? \{ type: x\.type, variante: x\.variante \|\| undefined, premier: true, \.\.\.\(x\.heure_utc != null/);
+  assert.match(src, /const tete = extras\.filter\(\(x\) => x\.premier\);\n  if \(tete\.length\) \{ for \(const c of base\) c\.second = true; return \[\.\.\.tete, \.\.\.base/);
+});

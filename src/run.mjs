@@ -130,13 +130,17 @@ const slotsFor = (d) => {
     // « premier »: true : cette publication passe en premier dans la journée, les autres deviennent secondes.
     if (aLaPlace.premier) { const k = base.findIndex((c) => c.type === nouveau.type && c.variante === nouveau.variante); if (k > 0) { const [x] = base.splice(k, 1); delete x.second; base.unshift(x); for (const c of base.slice(1)) c.second = true; } else if (k === 0) delete base[0].second; }
   }
-  const extras = extrasDu(PLAN, s.date).filter(pretValide).filter((x) => x !== aLaPlace).map((x) => ({ type: x.type, variante: x.variante || undefined, suite: true, second: true, troisieme: base.length > 1 }))
+  const extras = extrasDu(PLAN, s.date).filter(pretValide).filter((x) => x !== aLaPlace).map((x) => (x.premier ? { type: x.type, variante: x.variante || undefined, premier: true, ...(x.heure_utc != null ? { heure_utc: Number(x.heure_utc) } : {}) } : { type: x.type, variante: x.variante || undefined, suite: true, second: true, troisieme: base.length > 1 }))
     .filter((x) => !SERIES.includes(x.variante) || episodeGrandDebat(x.variante));
   // 23/11/2026 (directeur : « la dernière publication date d'il y a deux jours, c'est absolument pas normal ») : jamais un jour
   // sans publication dans le fil ; un jour sans rien de prévu reçoit un post libre.
   // 08/12/2026 : levée par le directeur (« à toi de voir ce qui est le mieux ») : config.reglages.chaque_jour = false, les jours
   // sans format fort n'ont que des stories (3 posts forts par semaine touchaient plus de monde que 7 à 10 faibles).
   if (!base.length && !extras.length && config.reglages?.chaque_jour !== false) base.push({ type: 'libre' });
+  // Extra « premier » sans remplacement (11/12/2026, directeur : « le post d'Ornella, poste-le vers 18 h ») : il passe en tête à son
+  // heure (heure_utc), le post prévu du jour reste et devient second.
+  const tete = extras.filter((x) => x.premier);
+  if (tete.length) { for (const c of base) c.second = true; return [...tete, ...base, ...extras.filter((x) => !x.premier)]; }
   return [...base, ...extras];
 };
 const optionsLibre = (now) => choixLibre({ now, historique: hist, slots: slotsFor, jourDe: (d) => slotOfDay(d).date });
