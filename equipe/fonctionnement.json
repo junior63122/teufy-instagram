@@ -1,0 +1,50 @@
+[
+ {
+  "id": "fonct-adam-ricci-2026-12-11",
+  "auteur": "adam-ricci",
+  "nom": "Adam Ricci",
+  "poste": "Chef de pôle experts événementiel",
+  "constat": "Le robot tourne toutes les heures de 9h à 22h, mais le comité n'a que 6 heures d'avance et 35 minutes max de préparation. Or, le retard moyen est de 51 minutes, avec des pics à 145 min (3 déc.) et 90 min (7 déc.). Cela signifie que le comité ne valide pas dans la fenêtre des 35 minutes, provoquant des publications en retard ou des trous dans la raquette.",
+  "priorite": "haute",
+  "proposition": "Décaler le passage du robot à 8h30 et 21h30 pour aligner les fenêtres de validation, et imposer un blocage de 45 minutes pour le comité avant chaque passage critique (17h, 19h, 20h). Si le comité n'a pas approuvé à T-15 min, le post est automatiquement reporté au créneau suivant pour éviter les publications tardives qui cassent l'engagement.",
+  "sujet": "Désynchronisation entre la fréquence du robot et la capacité de validation du comité",
+  "statut": "refuse",
+  "critique": "Refusé. Ta proposition de décaler le robot à 8h30 et 21h30 est incohérente avec les heures de pic d'audience et de publication. Imposer un blocage de 45 min au comité est irréaliste et va créer des frictions. Tu proposes de complexifier le système au lieu de le simplifier. On veut du pragmatisme, pas de la bureaucratie. Reviens avec une solution plus simple."
+ },
+ {
+  "id": "fonct-camille-lemoine-2026-12-11",
+  "auteur": "camille-lemoine",
+  "nom": "Camille Lemoine",
+  "poste": "Chef de pôle analyse des résultats",
+  "constat": "Le comité d'approbation se réunit 6 heures avant l'heure de publication prévue, ce qui laisse une marge de manœuvre de 35 minutes pour la préparation. Or, le retard moyen constaté est de 51 minutes, et 4 publications sur 18 ont pris plus d'une heure de retard (jusqu'à 145 minutes). Cette configuration structurelle rend l'approbation en temps réel impossible : le comité valide trop tôt par rapport au temps réel de production, ou bien la production déborde systématiquement le créneau alloué, provoquant des publications en retard ou des blocages.",
+  "priorite": "haute",
+  "proposition": "Décaler le comité d'approbation à H-2h au lieu de H-6h pour les créneaux de 17h à 21h, et instaurer une règle de 'verrouillage créatif' à H-3h. Cela permettrait d'aligner la validation humaine sur la réalité des délais de production, en évitant que les posts ne soient approuvés avant même d'être finalisés ou de subir des retards de dernière minute qui font exploser le délai de 35 minutes.",
+  "sujet": "Alignement des délais de validation du comité sur les temps réels de production",
+  "statut": "retenu",
+  "critique": "Retenu en complément. Le verrouillage créatif à H-3h est pertinent pour sécuriser le contenu, mais ta proposition de décaler le comité à H-2h est trop juste si on garde le rythme actuel. Avec la réduction du cron de Lucas, H-2h devient viable. Ton analyse des délais est solide, mais ta solution seule ne suffit pas. On garde le verrouillage, on ajuste le timing selon le nouveau cron."
+ },
+ {
+  "id": "fonct-lucas-arnaud-2026-12-11",
+  "auteur": "lucas-arnaud",
+  "nom": "Lucas Arnaud",
+  "poste": "Chef de pôle rédaction",
+  "constat": "Le comité avance est bloqué par le robot qui tourne 7 fois par jour (9h à 22h). Résultat : 51 minutes de retard moyen, avec des pics à 145 minutes (12/03) et 82 minutes (11/29). On publie en retard alors que le créneau est validé, ce qui casse l'engagement et la propreté du flux.",
+  "priorite": "haute",
+  "proposition": "Régler le cron du robot pour qu'il ne passe que 2 fois par jour (10h et 16h), aligné sur les créneaux de publication. Ça laisse 6h de marge au comité avant le premier slot et 2h avant le second. On arrête de courir après le robot, on le met au service du planning.",
+  "sujet": "Cadence du robot vs délais du comité",
+  "statut": "retenu",
+  "critique": "Retenu. C'est la seule proposition qui traite la cause racine : la surcharge du cron. Passer de 7 passages à 2 alignés sur les slots de pub, c'est du concret, c'est rapide à implémenter et ça arrête l'hémorragie de retards. Les autres proposent de courir plus vite, toi tu proposes de courir moins. Validé."
+ },
+ {
+  "id": "fonct-clara-delorme-2026-12-11",
+  "auteur": "clara-delorme",
+  "nom": "Clara Delorme",
+  "poste": "Chef de pôle ingénieurs sources",
+  "constat": "Le comité d'approbation se réunit à T-6h, mais la préparation des posts prend jusqu'à 35 minutes. Or, le retard moyen constaté est de 51 minutes, avec des pics à 145 minutes (post du 03/12). Cela signifie que le comité valide souvent des posts dont les données (horaires, prix) ne sont pas encore figées ou que la validation arrive trop tard pour respecter l'heure de publication prévue, entraînant des publications en retard ou des erreurs de contenu.",
+  "priorite": "haute",
+  "proposition": "Décaler le comité d'approbation à T-2h au lieu de T-6h. Cela laisse le temps au robot de finaliser les données (vérification des sources, mise en forme) avant la validation humaine. Le comité ne verra que des posts 'prêts à publier', réduisant le risque de retard dû à des corrections de dernière minute et alignant le processus avec la durée max de préparation de 35 minutes.",
+  "sujet": "Calendrier de validation du comité",
+  "statut": "refuse",
+  "critique": "Partiellement retenu. Ton constat sur la finalisation des données est juste, mais ta proposition de décaler le comité à T-2h sans toucher au robot est du bricolage. Si le robot tourne toutes les heures, T-2h ne résoudra pas les pics de 145 min. On garde ton principe de 'posts prêts à publier', mais on l'applique dans le cadre de la nouvelle cadence de Lucas. Pas de solution miracle isolée."
+ }
+]
