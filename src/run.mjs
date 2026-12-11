@@ -304,6 +304,7 @@ if (cible === 'auto') {
   const s = slotDuMoment();
   if (flag('quoi')) {
     let rep = s ? slotId(s) : 'rien';
+    let enAvance = false;
     // Pause : la nouvelle direction artistique doit être validée avant toute publication automatique.
     if (R.pause_publication) { console.error(`Publications automatiques en pause : ${R.pause_publication}`); rep = 'rien'; }
     if (s?.type === 'reel' && config.studio?.reels_en_pause) { console.error(`Reels en pause : ${config.studio.reels_en_pause}`); rep = 'rien'; }
@@ -312,6 +313,10 @@ if (cible === 'auto') {
       const premier = +creneauDuJour(NOW), dernier = Math.max(...CRENEAUX.map(Number));
       // Heure imposée par le planning (extra « heure_utc », 27/11/2026 : réel du samedi avancé à 18 h à Paris).
       const choisi = s?.heure_utc != null ? s.heure_utc : s?.second ? Math.min(premier + Number(R.ecart_reel_h ?? 2) * (s.troisieme ? 2 : 1), dernier) : premier;
+      // Comité réuni en avance (directeur, 11/12/2026 : « le comité doit se réunir bien avant l'heure de post, sinon il ne pourra
+      // jamais poster à l'heure ») : « --avance » répond le post à préparer dans l'heure qui précède (comite_avance_h).
+      const avance = Number(config.instagram?.comite_avance_h ?? 1);
+      enAvance = rep !== 'rien' && NOW.getUTCHours() < choisi && NOW.getUTCHours() >= choisi - avance && !dejaPrepare(rep, NOW);
       if (NOW.getUTCHours() < choisi) { console.error(`Publication prévue vers ${choisi}h UTC.`); rep = 'rien'; }
       // Jamais de post tard le soir (le 11/11, un rattrapage est parti à 22h58) : au-delà de 21h30 à Paris, le post du
       // jour n'est plus publié par les passages de rattrapage (config.instagram.heure_max_paris pour changer).
@@ -322,6 +327,7 @@ if (cible === 'auto') {
       const [nh, nm] = String(config.instagram?.heure_min_paris || '12:00').split(':').map(Number);
       if (rep !== 'rien' && (hp[0] * 60 + hp[1] > mh * 60 + (mm || 0) || hp[0] * 60 + hp[1] < nh * 60 + (nm || 0))) { console.error(`Trop tard pour publier (${hp[0]}h${String(hp[1]).padStart(2, '0')} à Paris, limite ${mh}h${String(mm || 0).padStart(2, '0')}).`); rep = 'rien'; }
     }
+    if (flag('avance')) rep = enAvance && s ? slotId(s) : 'rien';
     await output('slot', rep === 'rien' ? '' : rep);
     console.log(rep);
     process.exit(0);
@@ -443,7 +449,10 @@ if (cible === 'auto' && (etape === 'preparer' || etape === 'tout') && jobs.lengt
 for (const j of jobs) {
   const id = cible === 'mois' ? `${isoLocal(j.now)}-${slotId(j.slot)}` : slotId(j.slot);
   try {
-    if (etape === 'preparer' || etape === 'tout') {
+    // Post déjà préparé et approuvé par le comité aujourd'hui (passage en avance) : on publie celui-là, sans tout refaire.
+    const dejaPret = cible === 'auto' && (etape === 'preparer' || etape === 'tout') && dejaPrepare(id, j.now);
+    if (dejaPret) console.log(`[${id}] déjà préparé et approuvé par le comité (${dejaPret}) : publié tel quel à l'heure prévue.`);
+    if ((etape === 'preparer' || etape === 'tout') && !dejaPret) {
       // 11/12/2026 (directeur : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir ») :
       // en passage automatique, le post prévu et d'autres formats sont préparés sans comité, puis le comité les examine tous et choisit.
       const avecChoix = cible === 'auto' && !DRY && (config.equipe?.candidats ?? 3) > 1;
@@ -482,6 +491,17 @@ if (echecs.length) die(`Échec : ${echecs.join(', ')}`);
 
 // --- Préparation ------------------------------------------------------------
 
+// Post de media/<id>/ préparé le même jour (heure de Paris) et approuvé par le comité : renvoie l'heure de préparation, sinon ''.
+function dejaPrepare(id, now) {
+  try {
+    const p = JSON.parse(readFileSync(path.join(MEDIA_DIR, String(id).replace(/[^a-z0-9-]/gi, ''), 'publication.json'), 'utf8'));
+    if (p.comite?.decision !== 'valide' || !p.prepare_le) return '';
+    const le = new Date(p.prepare_le);
+    if (Number.isNaN(+le) || jourParisDe(le) !== jourParisDe(now) || le > new Date(+now + 60e3)) return '';
+    return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(le);
+  } catch { return ''; }
+}
+
 // Identifiant du créneau sans le suffixe des candidats (« incontournables-techno--choix2 » → « incontournables-techno »).
 function baseId(id) { return String(id).replace(/--choix\d+$/, ''); }
 
@@ -518,7 +538,7 @@ async function choisirParComite(j, id) {
     if (!res.gagnant) throw new Error(`Comité marketing : aucun des ${candidats.length} posts approuvé (${res.candidats.map((c) => `${c.id} ${c.decision}`).join(', ')})`);
     const g = candidats.find((c) => c.id === res.gagnant.id);
     if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }
-    const pub = { ...g.pub, id, comite: { decision: 'valide', motif: res.gagnant.motif, votes: res.gagnant.votes, le: res.gagnant.le, choix: res.candidats.map((c) => ({ id: baseId(c.id) === c.id ? c.id : c.id.replace(/^.*--/, ''), titre: c.titre, decision: c.decision, voix: c.voix })) } };
+    const pub = { ...g.pub, id, prepare_le: new Date().toISOString(), comite: { decision: 'valide', motif: res.gagnant.motif, votes: res.gagnant.votes, le: res.gagnant.le, choix: res.candidats.map((c) => ({ id: baseId(c.id) === c.id ? c.id : c.id.replace(/^.*--/, ''), titre: c.titre, decision: c.decision, voix: c.voix })) } };
     await writeFile(path.join(MEDIA_DIR, id, 'publication.json'), JSON.stringify(pub, null, 2));
     console.log(`[${id}] le comité a choisi « ${pub.titre || pub.type} » parmi ${candidats.length} posts.`);
   } finally {
@@ -1096,6 +1116,7 @@ async function prepare(slot, now, id) {
     const { comiteAvantPublication } = await import('./equipe-robot.mjs');
     const d = await comiteAvantPublication({ ...out, id }, dir, { config });
     out.comite = { decision: d.decision, motif: d.motif, votes: d.votes, le: d.le };
+    out.prepare_le = new Date().toISOString();
     if (d.decision !== 'valide') throw new Error(`Comité marketing : post ${d.decision === 'absent' ? 'non examiné' : 'refusé'} (${String(d.motif || '').replace(/valid/gi, 'approuv').replace(/\s+/g, ' ').slice(0, 300)})`);
   } else out.comite = { decision: 'apercu', motif: 'aperçu local : comité non réuni, publication impossible en l’état' };
   await writeFile(path.join(dir, 'publication.json'), JSON.stringify(out, null, 2));

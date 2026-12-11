@@ -147,11 +147,20 @@ jobs:
           if [ "$QUOI" = "horaire" ]; then QUOI=auto; HORAIRE=1; fi # déclencheur externe (cron-job.org) = passage programmé
           if [ "$QUOI" = "auto" ]; then
             if [ "${{ github.event_name }}" = "schedule" ] || [ -n "$HORAIRE" ]; then SLOT=$(node src/run.mjs auto --quoi --horaire); else SLOT=$(node src/run.mjs auto --quoi); fi
-            [ "$SLOT" = "rien" ] && echo "Rien à publier maintenant." && echo "rien=true" >> "$GITHUB_OUTPUT"
+            if [ "$SLOT" = "rien" ]; then
+              # Comité réuni en avance (directeur, 11/12/2026 : « le comité doit se réunir bien avant l'heure de post, sinon il ne
+              # pourra jamais poster à l'heure ») : dans l'heure qui précède, le post est préparé et jugé, puis gardé dans le dépôt ;
+              # le passage de l'heure prévue le publie tel quel.
+              AV=rien
+              if [ "${{ github.event_name }}" = "schedule" ] || [ -n "$HORAIRE" ]; then AV=$(node src/run.mjs auto --quoi --horaire --avance); fi
+              if [ "$AV" != "rien" ]; then echo "Préparation en avance de $AV : le comité se réunit avant l'heure de publication."; echo "anticipe=true" >> "$GITHUB_OUTPUT"; ANTICIPE=1
+              else echo "Rien à publier maintenant."; echo "rien=true" >> "$GITHUB_OUTPUT"; fi
+            fi
           fi
           PUBLIER=false
           if [ "${{ github.event_name }}" = "schedule" ] || [ -n "$HORAIRE" ] || [ "${{ inputs.publier }}" = "true" ]; then PUBLIER=true; fi
           [ "$QUOI" = "mois" ] && PUBLIER=false
+          [ -n "$ANTICIPE" ] && PUBLIER=false
           if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$IG_USER_ID" ]; then
             echo "::warning::Secrets IG_ACCESS_TOKEN / IG_USER_ID absents : aperçu seulement, rien n'est publié."
             PUBLIER=false
@@ -179,6 +188,8 @@ jobs:
 
       - name: Récupérer les soirées et générer les visuels
         if: steps.choix.outputs.rien != 'true'
+        # En avance, un refus du comité n'est pas une panne : le passage de l'heure prévue refait la préparation.
+        continue-on-error: ${{ steps.choix.outputs.anticipe == 'true' }}
         env:
           TEUFY_PUBLICATION: '1' # le plafond IA du jour ne bloque jamais la création du post (exception)
         run: node src/run.mjs ${{ steps.choix.outputs.quoi }} preparer
@@ -194,8 +205,19 @@ jobs:
           git commit -m "Teufy : soirées et reels préparés le $(date -u +%F)"
           git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
+      - name: Garder le post préparé en avance (publié tel quel au passage de l'heure prévue)
+        if: steps.choix.outputs.anticipe == 'true'
+        run: |
+          git config user.name "teufy-bot"
+          git config user.email "teufy-bot@users.noreply.github.com"
+          git add -A -- $(ls -d media equipe evenements-web.json contenus/organisateurs.json contenus/comptes-verifies.json contenus/budget-ia.json 2>/dev/null) || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Teufy Instagram : post préparé en avance et jugé par le comité ($(date -u +%F))"
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+          gh workflow run teufy-pages.yml --ref main || true # images en ligne avant l'heure (le passage suivant n'aura rien de neuf à pousser)
+
       - name: Garder l'aperçu dans le dépôt (pour le relire avant publication)
-        if: steps.choix.outputs.publier != 'true' && steps.choix.outputs.rien != 'true' && steps.choix.outputs.quoi != 'mois'
+        if: steps.choix.outputs.publier != 'true' && steps.choix.outputs.rien != 'true' && steps.choix.outputs.quoi != 'mois' && steps.choix.outputs.anticipe != 'true'
         run: |
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
