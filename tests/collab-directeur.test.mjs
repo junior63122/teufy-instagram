@@ -46,3 +46,9 @@ test('post prêt : la fiche de la soirée (publication.json « soirees ») va au
   assert.match(d.soirees[0].description_de_la_fiche, /kefta marocaine/);
   assert.ok(d.soirees[0].fin);
 });
+
+test('post prêt : les collaborations demandées par le directeur ne sont pas écrasées par celles des soirées (11/12/2026)', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const run = await readFile(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /pub\.images\?\.length > 1 && !pub\.collabs_directeur\) \{ pub\.collabs = comptesCollab/);
+});

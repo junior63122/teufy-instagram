@@ -1069,7 +1069,7 @@ async function prepare(slot, now, id) {
       : [[], ...pub.soirees.slice(0, 8).map((e) => comptesConfirmes(e))];
   }
   // Collaboration : les organisateurs des 3 soirées vedettes (celles affichées sur la couverture).
-  if (pub.soirees?.length && pub.images?.length > 1) { pub.collabs = comptesCollab(pub.soirees); console.error(`Collaborations proposées (du plus suivi au moins suivi) : ${pub.collabs.map((h) => `@${h} (${abonnesDe(h) || '?'})`).join(', ')}`); }
+  if (pub.soirees?.length && pub.images?.length > 1 && !pub.collabs_directeur) { pub.collabs = comptesCollab(pub.soirees); console.error(`Collaborations proposées (du plus suivi au moins suivi) : ${pub.collabs.map((h) => `@${h} (${abonnesDe(h) || '?'})`).join(', ')}`); }
   // Dernière vérification avant publication : la moindre incohérence restante bloque le post.
   if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
   if (pub.coherence) delete pub.coherence;

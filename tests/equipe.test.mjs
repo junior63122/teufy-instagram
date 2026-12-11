@@ -122,7 +122,7 @@ test('choix : le comité examine chaque candidat et garde le meilleur approuvé'
 
 test('robot : plusieurs posts préparés à chaque passage automatique, choisis par le comité', () => {
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
-  assert.match(run, /const avecChoix = cible === 'auto' && !DRY && \(config\.equipe\?\.candidats \?\? 3\) > 1;/);
+  assert.match(run, /const avecChoix = cible === 'auto' && !DRY && !ordonne && \(config\.equipe\?\.candidats \?\? 3\) > 1;/); // sauf post dont le directeur a ordonné la publication
   assert.match(run, /if \(avecChoix\) await choisirParComite\(j, id\);/);
   assert.match(run, /if \(COMITE_DIFFERE\) out\.comite = \{ decision: 'en_attente'/);
   assert.match(run, /if \(!res\.gagnant\) throw new Error\(`Comité marketing : aucun des/);
