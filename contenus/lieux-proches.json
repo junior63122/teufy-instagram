@@ -10889,5 +10889,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.55369,7.02496": {
+  "le": "2026-12-11T11:21:02.923Z",
+  "parkings": [
+   {
+    "nom": "Marché Gambetta",
+    "type": "surface",
+    "payant": true,
+    "m": 171
+   },
+   {
+    "nom": "Gare SNCF",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 268
+   },
+   {
+    "nom": "Palais Stéphanie",
+    "type": "underground",
+    "payant": true,
+    "m": 359
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Haddad Simon",
+    "type": "bus",
+    "m": 108,
+    "lignes": ""
+   },
+   {
+    "nom": "Commandant Maria",
+    "type": "bus",
+    "m": 267,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 407,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 463
+  },
+  "taxi": {
+   "nom": "Taxi Cannes VTC Driver | RYSE Cab",
+   "m": 293
+  }
  }
 }
