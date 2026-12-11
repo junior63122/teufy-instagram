@@ -5401,6 +5401,31 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgzVuDDlSPm/",
       "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Le Choc Techno × Rap",
+      "start": "2026-12-11T19:00:00.000Z",
+      "venue": "Frigo 16, 89 route de Turin, 06300 Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgw_moxtU4e/",
+      "image": "",
+      "price": 5,
+      "tags": [
+        "Techno",
+        "Rap"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Louisbrodinski & LariateClub au Frigo 16, 11 déc, 20h‑02h.",
+      "instagram": [
+        "frigo.16"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-11T16:19:00.856Z",
