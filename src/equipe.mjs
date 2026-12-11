@@ -195,9 +195,9 @@ const SCHEMA_PROPOSITION = { type: 'object', additionalProperties: false, requir
   format: { type: 'string' }, titre: { type: 'string' }, accroche: { type: 'string' }, pourquoi: { type: 'string' }, soirees: { type: 'array', items: { type: 'string' } } } };
 const SCHEMA_VOTE = { type: 'object', additionalProperties: false, required: ['classement', 'critiques'], properties: {
   classement: { type: 'array', items: { type: 'string' } }, critiques: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['id', 'critique'], properties: { id: { type: 'string' }, critique: { type: 'string' } } } } } };
-export async function salleDeRedaction({ effectif, ia, agenda = [], resultats = [], planning = {}, now = new Date(), n = 8 }) {
+export async function salleDeRedaction({ effectif, ia, agenda = [], resultats = [], planning = {}, concurrence = null, now = new Date(), n = 8 }) {
   const auteurs = composerComite(effectif, { type: 'redaction' }, now.toISOString().slice(0, 10)).panel.concat(composerComite(effectif, { type: 'concours' }, now.toISOString()).panel).filter((m, i, l) => l.findIndex((x) => x.id === m.id) === i).slice(0, n);
-  const contexte = `Soirées à venir (fiches) : ${JSON.stringify(agenda.slice(0, 40))}\nRésultats récents : ${JSON.stringify(resultats.slice(-10))}\nPlanning actuel : ${JSON.stringify(planning)}`;
+  const contexte = `Soirées à venir (fiches) : ${JSON.stringify(agenda.slice(0, 40))}\nRésultats récents : ${JSON.stringify(resultats.slice(-10))}\nPlanning actuel : ${JSON.stringify(planning)}${concurrence ? `\nConcurrence et comptes comparables (ce qui marche chez eux) : ${JSON.stringify(concurrence).slice(0, 6000)}` : ''}`;
   const props = [];
   for (const m of auteurs) {
     try { const r = await ia(m.id, { system: `Tu joues ${fiche(m)} Équipe marketing de Teufy. Objectif : la vitalité de Teufy. Réponds en français, sans emoji.\n${REGLES}`, prompt: `${contexte}\n\nPropose UN post Instagram pour la semaine (format, titre, accroche, pourquoi il marchera d'après les résultats et ta veille, soirées concrètes de la liste). Rien d'inventé.`, schema: SCHEMA_PROPOSITION }); props.push({ id: `${m.id}-${now.toISOString().slice(0, 10)}`, auteur: m.id, nom: m.nom, poste: m.poste, ...r }); }

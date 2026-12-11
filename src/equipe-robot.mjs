@@ -144,7 +144,7 @@ export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Da
   rapport.push('## Bilan des pronostics', '', notes.length ? `${notes.length} avis notés (médiane de portée : ${med} comptes).` : 'Aucun post mesuré depuis la dernière réunion.', '');
   // 2. Salle de rédaction : propositions, vote, critiques (pourquoi une proposition n'est pas retenue).
   let salle = null;
-  try { salle = await salleDeRedaction({ effectif, ia, agenda, resultats: resultatsRecents(), planning: config.calendrier || config.planning || {}, now }); } catch (err) { rapport.push(`Salle de rédaction impossible : ${err.message}`, ''); }
+  try { salle = await salleDeRedaction({ effectif, ia, agenda, resultats: resultatsRecents(), planning: config.calendrier || config.planning || {}, concurrence: resumeConcurrence(), now }); } catch (err) { rapport.push(`Salle de rédaction impossible : ${err.message}`, ''); }
   if (salle) {
     for (const p of salle.propositions) { const m = effectif.membres.find((x) => x.id === p.auteur); if (!m) continue; const pts = p.statut === 'retenue' ? 5 : 0; m.score = Math.min(100, (m.score ?? 50) + pts); m.propositions = (m.propositions || 0) + 1; m.retenues = (m.retenues || 0) + (pts ? 1 : 0); m.historique = [...(m.historique || []), { le: jour, type: `proposition-${p.statut}`, texte: `${p.titre} : ${p.critique}`, points: pts }].slice(-40); }
     const fp = path.join(DOSSIER, 'propositions.json'); const anc = lire(fp, []);
@@ -239,4 +239,16 @@ export function convoquer({ motif, ordre_du_jour = [], convoque_par = 'Direction
   const c = { id: `reunion-${(le || new Date(now.getTime() + 864e5).toISOString()).slice(0, 10)}`, le: le || new Date(now.getTime() + 864e5).toISOString(), cree_le: now.toISOString(), convoque_par, motif, ordre_du_jour };
   writeFileSync(F_CONVOCATIONS, JSON.stringify([...l, c].slice(-100), null, 1) + '\n');
   return c;
+}
+
+// Résumé de la veille concurrentielle pour la salle de rédaction (directeur, 11/12/2026 : « tu es censé voir avec le comité de
+// meilleures idées, celles qui fonctionnent le mieux, la concurrence ») : formats, meilleures accroches, repères des comptes comparables.
+export function resumeConcurrence({ racine = ROOT } = {}) {
+  const t = lire(path.join(racine, 'tendances-auto.json'), null);
+  if (!t) return null;
+  return {
+    maj: t.maj, formats: t.formats,
+    meilleures_accroches: (t.accroches || []).slice(0, 12).map((a) => ({ compte: a.compte, format: a.format, accroche: String(a.accroche || '').slice(0, 160) })),
+    comptes: Object.fromEntries(Object.entries(t.reperes || {}).slice(0, 15).map(([k, v]) => [k, { abonnes: v.abonnes, posts_par_semaine: v.posts_par_semaine, taux_pour_cent: v.taux_pour_cent, part_reels: v.part_reels, meilleur: (v.meilleurs || [])[0]?.accroche?.slice(0, 140) }])),
+  };
 }

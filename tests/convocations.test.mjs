@@ -20,3 +20,11 @@ test('le comité se convoque lui-même sur un point urgent ; pas de seconde éva
   assert.match(src, /if \(urgents\.length\) convoquer\(/);
   assert.match(src, /const rh = convocation \? \[\] : decisionsRH\(/);
 });
+
+test('la salle de rédaction reçoit la concurrence (formats, accroches, comptes comparables)', async () => {
+  const { resumeConcurrence } = await import('../src/equipe-robot.mjs');
+  const r = resumeConcurrence();
+  if (r) { assert.ok(r.formats); assert.ok(Array.isArray(r.meilleures_accroches)); }
+  const src = readFileSync(path.join(ROOT, 'src/equipe-robot.mjs'), 'utf8');
+  assert.match(src, /concurrence: resumeConcurrence\(\)/);
+});
