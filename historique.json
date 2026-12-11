@@ -2327,5 +2327,38 @@
       "par": "directeur",
       "motif": "infos fausses sur des soirées de Nightcore (images en cache, style non vérifié) ; confirmé par le directeur le 11/12/2026"
     }
+  },
+  {
+    "id": "pret-2026-12-11-grande-vadrouille",
+    "date": "2026-12-11",
+    "media": "17922640602498996",
+    "lien": "https://www.instagram.com/p/Dg0dJfQjvKy/",
+    "titre": "La Grande Vadrouille au Marché Forville (19/12)",
+    "photo": null,
+    "verifie": true,
+    "soirees": [
+      "https://my.weezevent.com/la-grande-vadrouille"
+    ],
+    "le": "2026-12-11T19:14:47.885Z",
+    "publication": {
+      "id": "pret-2026-12-11-grande-vadrouille",
+      "type": "pret",
+      "variante": "2026-12-11-grande-vadrouille",
+      "date": "2026-12-11",
+      "choix": {
+        "creneau": "18"
+      },
+      "features": [
+        "genre:commercial",
+        "source:undefined",
+        "lieu:marche-forville",
+        "ville:cannes",
+        "prix:gratuit",
+        "horaire:jour"
+      ],
+      "nb_images": 4,
+      "legende": "Samedi 19 décembre, le Marché Forville part en vadrouille.\n\nUn père et sa fille cuisinent sous tes yeux (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines.\n\nSamedi 19/12 · 17 h 30 – 22 h 30\nMarché Forville, Cannes\nEntrée libre\n\nMenu, DJs et réservation : sur le compte de La Grande Vadrouille @lagrandevadrouille.cannes\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #marcheforville #cotedazur #soireecannes",
+      "titre": "La Grande Vadrouille au Marché Forville (19/12)"
+    }
   }
 ]
