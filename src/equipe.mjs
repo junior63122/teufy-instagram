@@ -266,6 +266,31 @@ export async function trancherQuestion(q, { effectif, ia, now = new Date(), resu
 const SCHEMA_POINT_SITE = { type: 'object', additionalProperties: false, required: ['page', 'constat', 'action', 'proposition', 'priorite'], properties: {
   page: { type: 'string' }, constat: { type: 'string' }, action: { type: 'string', enum: ['ameliorer', 'changer', 'supprimer'] },
   proposition: { type: 'string' }, priorite: { type: 'string', enum: ['haute', 'moyenne', 'basse'] } } };
+// Revue du fonctionnement (directeur, 11/12/2026 : « le comité aurait dû voir de lui-même que ce n'était pas possible de se réunir
+// à 18 h pour un post qui doit sortir à 18 h ; il n'a pas fait son job ») : l'équipe examine sa propre organisation (horaires du robot,
+// moment où le comité se réunit, retards constatés entre l'heure prévue et l'heure réelle, échecs) et dit ce qui empêche de bien
+// publier à l'heure. Les points retenus sont mis en œuvre par Claude (equipe/fonctionnement.json).
+const SCHEMA_POINT_FONCTIONNEMENT = { type: 'object', additionalProperties: false, required: ['sujet', 'constat', 'proposition', 'priorite'], properties: {
+  sujet: { type: 'string' }, constat: { type: 'string' }, proposition: { type: 'string' }, priorite: { type: 'string', enum: ['haute', 'moyenne', 'basse'] } } };
+export async function revueFonctionnement({ effectif, ia, fonctionnement = {}, now = new Date(), n = 4 }) {
+  const jour = now.toISOString().slice(0, 10);
+  const pris = new Set();
+  const tirer = (pole, k) => disponibles(effectif).filter((m) => m.pole === pole && !pris.has(m.id)).sort((a, b) => (a.derniere_revue_fonctionnement || '').localeCompare(b.derniere_revue_fonctionnement || '') || (b.score - a.score)).slice(0, k).map((m) => (pris.add(m.id), m));
+  const auteurs = [...tirer('evenementiel', 1), ...tirer('data', 1), ...tirer('redaction', 1), ...tirer('ingenierie', 1)].slice(0, n);
+  const contexte = `Comment Teufy fonctionne aujourd'hui (horaires du robot, comité, publications récentes avec heure prévue et heure réelle, échecs) :\n${JSON.stringify(fonctionnement).slice(0, 12000)}`;
+  const points = [];
+  for (const m of auteurs) {
+    try { const r = await ia(m.id, { system: `Tu joues ${fiche(m)} Équipe de Teufy, rôle global : tu contrôles aussi l'organisation de l'équipe et du robot. Réponds en français, sans emoji.\n${REGLES}`, prompt: `${contexte}\n\nDonne UN point concret de fonctionnement qui empêche de publier à l'heure ou de bien publier (délais, horaires, ordre des étapes, moment où le comité se réunit, échecs répétés) : le sujet, ce que tu constates (chiffres ci-dessus), ta proposition précise et sa priorité. Rien d'inventé.`, schema: SCHEMA_POINT_FONCTIONNEMENT });
+      m.derniere_revue_fonctionnement = jour; points.push({ id: `fonct-${m.id}-${jour}`, auteur: m.id, nom: m.nom, poste: m.poste, ...r }); }
+    catch { /* membre absent */ }
+  }
+  const dec = responsable(effectif, 'Direction marketing');
+  let vote = { classement: [], critiques: [] };
+  if (points.length >= 2 && dec) { try { vote = await ia(dec.id, { system: `Tu joues ${fiche(dec)}\n${REGLES}`, prompt: `Points de l'équipe sur le fonctionnement :\n${JSON.stringify(points, null, 1)}\n\nClasse-les du plus utile au moins utile (ids) et donne à CHAQUE auteur une critique franche : retenu ou non, et pourquoi.`, schema: SCHEMA_VOTE }); } catch { /* vote impossible */ } }
+  const retenus = vote.classement.slice(0, 2);
+  return { le: now.toISOString(), points: points.map((p) => ({ ...p, statut: retenus.includes(p.id) ? 'retenu' : 'refuse', critique: vote.critiques.find((c) => c.id === p.id)?.critique || '' })) };
+}
+
 export async function revueSite({ effectif, ia, site = {}, now = new Date(), n = 6 }) {
   const jour = now.toISOString().slice(0, 10);
   const pris = new Set();

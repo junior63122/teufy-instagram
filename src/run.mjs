@@ -282,7 +282,9 @@ if (cible === 'equipe') {
   const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
   if (process.argv.includes('--si-lundi') && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) {
     // Hors réunion : les questions en attente sont tranchées par le comité à n'importe quel passage (directeur, 11/12/2026).
-    const { questionsOuvertes, trancherQuestionsEnAttente } = await import('./equipe-robot.mjs');
+    const { questionsOuvertes, trancherQuestionsEnAttente, retardRecent, revueFonctionnementDuJour } = await import('./equipe-robot.mjs');
+    // Retard de publication constaté : l'équipe revoit son fonctionnement sans attendre lundi (directeur, 11/12/2026).
+    if (retardRecent({ now: NOW })) { try { const r = await revueFonctionnementDuJour({ config, now: NOW }); if (r) console.log(r.join('\n')); } catch (err) { console.error(`Revue du fonctionnement : ${err.message}`); } }
     if (questionsOuvertes().length) { console.log((await trancherQuestionsEnAttente({ config, now: NOW })).join('\n')); process.exit(0); }
     console.log('Réunion de l’équipe : pas aujourd’hui.'); process.exit(0);
   }
