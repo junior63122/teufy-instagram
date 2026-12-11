@@ -113,10 +113,10 @@ test('choix : le comité examine chaque candidat et garde le meilleur approuvé'
   const { comiteChoisir } = await import('../src/equipe-robot.mjs');
   const vus = [];
   const examiner = async (p) => { vus.push(p.id); return p.id === 'x--choix1' ? { decision: 'valide', votes: { publier: 5, corriger: 0, refuser: 0 } } : p.id === 'x' ? { decision: 'refuse', motif: 'fait non vérifié' } : { decision: 'absent' }; };
-  const r = await comiteChoisir([{ id: 'x', prevu: true, pub: { id: 'x' } }, { id: 'x--choix1', pub: { id: 'x--choix1', titre: 'Petits prix' } }, { id: 'x--choix2', pub: { id: 'x--choix2' } }], { examiner, ia: async () => ({}) });
+  const r = await comiteChoisir([{ id: 'x', prevu: true, pub: { id: 'x' } }, { id: 'x--choix1', pub: { id: 'x--choix1', titre: 'Petits prix' } }, { id: 'x--choix2', pub: { id: 'x--choix2' } }], { examiner, ia: async () => ({}), journal: null });
   assert.deepEqual(vus, ['x', 'x--choix1', 'x--choix2'], 'tous les posts sont examinés');
   assert.equal(r.gagnant.id, 'x--choix1');
-  const r2 = await comiteChoisir([{ id: 'x', pub: { id: 'x' } }], { examiner: async () => ({ decision: 'refuse' }), ia: async () => ({}) });
+  const r2 = await comiteChoisir([{ id: 'x', pub: { id: 'x' } }], { examiner: async () => ({ decision: 'refuse' }), ia: async () => ({}), journal: null });
   assert.equal(r2.gagnant, null, 'aucun approuvé : rien n’est publié');
 });
 

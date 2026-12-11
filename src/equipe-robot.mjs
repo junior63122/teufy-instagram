@@ -42,7 +42,7 @@ export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(con
 
 // Plusieurs posts préparés : le comité examine chacun (dans l'ordre, l'IA gratuite a un quota par minute), puis garde le meilleur
 // approuvé (choisirCandidat). Chaque examen est archivé comme un comité ordinaire (equipe/comites/, journal.md).
-export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), now = new Date(), examiner = comiteAvantPublication } = {}) {
+export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), now = new Date(), examiner = comiteAvantPublication, journal = path.join(DOSSIER, 'journal.md') } = {}) {
   const res = [];
   for (const c of candidats) {
     let d;
@@ -51,7 +51,7 @@ export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), 
   }
   const g = choisirCandidat(res);
   const resume = res.map((c) => ({ id: c.id, titre: c.pub?.titre || c.pub?.type || '', decision: c.decision_comite.decision, voix: voixDe(c.decision_comite), motif: c.decision_comite.motif }));
-  try { appendFileSync(path.join(DOSSIER, 'journal.md'), `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · choix entre ${res.length} posts : ${g ? `**${g.id}** « ${g.pub?.titre || ''} » retenu` : '**aucun approuvé, rien n’est publié**'} (${resume.map((r) => `${r.id} ${r.decision} ${r.voix}`).join(' ; ')})\n`); } catch { /* journal facultatif */ }
+  try { if (journal) appendFileSync(journal, `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · choix entre ${res.length} posts : ${g ? `**${g.id}** « ${g.pub?.titre || ''} » retenu` : '**aucun approuvé, rien n’est publié**'} (${resume.map((r) => `${r.id} ${r.decision} ${r.voix}`).join(' ; ')})\n`); } catch { /* journal facultatif */ }
   return { gagnant: g ? { id: g.id, ...g.decision_comite } : null, candidats: resume };
 }
 
