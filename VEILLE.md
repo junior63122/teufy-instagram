@@ -4,6 +4,41 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 11/12/2026 : veille quotidienne
+- **Relevé technique** : celui du matin n'est pas encore parti à 6 h 50 UTC (horaire retardé par GitHub, comme les jours
+  précédents). Dernier relevé : 10/12 à 20 h 55 UTC, réussi. API Instagram en v26.0 (Meta en v27.0, rien d'obligatoire).
+  Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : ouverts. Actions GitHub et Node : rien en fin
+  de vie. npm : 0 faille, à la racine comme dans le studio. Rien à changer dans `src/llm.mjs`.
+- **Réparé** : le test « relecture d'une slide d'un autre post » (ajouté le 10/12 au soir) lisait des images de
+  `tests/fixtures/`, dossier ignoré par git : elles n'avaient jamais été envoyées et le test échouait partout ailleurs. Il
+  fabrique maintenant ses images lui-même avec ffmpeg (même image recompressée : écart 0,05 ; autre image : 59,8 ; seuil 6).
+  `npm test` : 1 167 sur 1 167.
+- **Post disparu (à voir avec le directeur)** : le carrousel « incontournables techno » du 10/12 (17 h 07,
+  instagram.com/p/DgxqfahDb3d) était en ligne et conforme au contrôle de 21 h 07, puis introuvable à 22 h 07 et 23 h 07
+  (« Object does not exist »). Il a donc été supprimé entre 21 h 07 et 22 h 07 : par le directeur ou par Instagram, **non
+  vérifiable** sans la clé. Rien republié (aucune publication pendant la veille). Les deux passages Instagram de 22 h 07 et
+  23 h 07 sont en échec pour cette seule raison.
+- **Sources de soirées** : Eventbrite répond toujours 405 aux pages web (12 pages) au relevé du soir ; Shotgun 429
+  (anti-robots, non contourné). Les autres sources répondent (Allevents, Bizouk région, Xceed, Le 109, Zénith de Toulon,
+  Tandem, Le Télégraphe). Xceed Cannes, Saint-Tropez et Toulon : pages lues, aucune soirée publiée (basse saison).
+- **Annonces officielles** :
+  - Meta / Instagram : rien de nouveau au changelog Instagram (dernier ajout le 30/07) ni à la Graph API depuis la v27.0.
+  - Groq : aucune dépréciation depuis le 21/09 ; la baisse des limites gratuites au 14/12 n'est toujours annoncée que par un
+    blog tiers, rien dans la documentation officielle. À surveiller le 14/12.
+  - Gemini : depuis le 01/12, `gemini-2.5-pro` et `gemini-2.5-flash` sont redirigés vers des modèles récents (non utilisés
+    par nous) ; `lyria-realtime-exp` arrêté le 15/12 (non utilisé) ; rien sur gemini-3.8-flash.
+  - GitHub Actions : rien de nouveau qui nous touche. ElevenLabs : nouveaux SDK (07/12) et retrait de modèles GPT dans ses
+    agents (non utilisés). TikTok : rien depuis les règles du 24/09 (et TikTok est en pause).
+  - Aucune règle de publication changée : ni code, ni gabarit, ni CLAUDE.md modifiés.
+- **Soirées des 7 prochains jours** (relevé du 10/12 au soir) : 70 (Nice 33, Cannes 8, Toulon 5, Antibes 4, Monaco 3, La
+  Garde 2…). Manquent : 12 heures, 30 prix, 16 affiches, 7 billetteries. Sans affiche ce week-end : Showcase #5 (MJC Picaud),
+  Ben Carter (Le Dix-Huit), Take Control (High Club, site derrière Cloudflare, non contourné). Week-end vérifié : Brodinski
+  (11/12) et Mungo's Hi Fi (12/12) au 109, Take Control au High Club, Honey Club, Switch Club, L'Antre, Boka Club : présents.
+  Monaco : aucune soirée annoncée au Jimmy'z ce week-end (Nouvel An le 31/12). Saint-Tropez : rien (basse saison). Toulon :
+  Dire Straits Experience au Zénith (source branchée). Rien ajouté à la main, rien inventé.
+- **Vidéos du Drive** : 81 vidéos dans le dossier, aucune nouvelle depuis le 21/11 ; 73 copies dans la sauvegarde (81 moins
+  les 8 doublons notés). Sauvegarde à jour, aucune copie faite. Rien supprimé, déplacé ni partagé.
+
 ## 10/12/2026 : veille quotidienne
 - **Relevé technique** : celui du matin n'est pas encore parti (horaire retardé par GitHub, comme les jours précédents). Le dernier
   relevé date du 09/12 à 18 h 59 UTC et a réussi. API Instagram en v26.0 (Meta est en v27.0 depuis le 04/11 ; rien d'obligatoire

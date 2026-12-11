@@ -41,7 +41,14 @@ test('relecture : une slide d’un autre post (Wado du 02/12) est repérée, une
   const { spawnSync } = await import('node:child_process');
   if (spawnSync('ffmpeg', ['-version']).status !== 0) return t.skip('ffmpeg absent');
   const { ecartImage, SEUIL_ECART, verifierMedia } = await import('../src/instagram.mjs');
-  const F = (n) => new URL(`./fixtures/medias-controle/${n}`, import.meta.url).pathname;
+  // 11/12/2026 : images fabriquées ici (tests/fixtures/ est ignoré par git : les images du 10/12 n'avaient jamais été
+  // envoyées, le test échouait partout ailleurs que sur la machine qui l'avait écrit).
+  const fx = mkdtempSync(path.join(tmpdir(), 'controle-'));
+  const F = (n) => path.join(fx, n);
+  const ff = (...a) => assert.equal(spawnSync('ffmpeg', ['-v', 'error', '-y', ...a]).status, 0);
+  ff('-f', 'lavfi', '-i', 'testsrc2=size=1080x1350', '-frames:v', '1', '-q:v', '2', F('preparee.jpg'));
+  ff('-i', F('preparee.jpg'), '-vf', 'scale=1080:1350', '-q:v', '20', F('en-ligne-recompressee.jpg'));
+  ff('-f', 'lavfi', '-i', 'mandelbrot=size=1080x1350', '-frames:v', '1', '-q:v', '2', F('en-ligne-ancienne-wado.jpg'));
   const lire = async (u) => readFileSync(F(u));
   assert.ok((await ecartImage(F('preparee.jpg'), 'en-ligne-recompressee.jpg', lire)) < SEUIL_ECART);
   assert.ok((await ecartImage(F('preparee.jpg'), 'en-ligne-ancienne-wado.jpg', lire)) > SEUIL_ECART);
