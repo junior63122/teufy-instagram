@@ -280,9 +280,13 @@ async function ecrirePlanningInstagram(jours = 14) {
 if (cible === 'equipe') {
   const jourP = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(NOW);
   const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
-  if (process.argv.includes('--si-lundi') && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) {
+  const { convocationDue, marquerConvocationTenue } = await import('./equipe-robot.mjs');
+  const convocation = convocationDue(NOW); // réunion extraordinaire convoquée (directeur ou comité lui-même), tenue à n'importe quel jour
+  if (process.argv.includes('--si-lundi') && !convocation && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) {
     // Hors réunion : les questions en attente sont tranchées par le comité à n'importe quel passage (directeur, 11/12/2026).
-    const { questionsOuvertes, trancherQuestionsEnAttente } = await import('./equipe-robot.mjs');
+    const { questionsOuvertes, trancherQuestionsEnAttente, retardRecent, revueFonctionnementDuJour } = await import('./equipe-robot.mjs');
+    // Retard de publication constaté : l'équipe revoit son fonctionnement sans attendre lundi (directeur, 11/12/2026).
+    if (retardRecent({ now: NOW })) { try { const r = await revueFonctionnementDuJour({ config, now: NOW }); if (r) console.log(r.join('\n')); } catch (err) { console.error(`Revue du fonctionnement : ${err.message}`); } }
     if (questionsOuvertes().length) { console.log((await trancherQuestionsEnAttente({ config, now: NOW })).join('\n')); process.exit(0); }
     console.log('Réunion de l’équipe : pas aujourd’hui.'); process.exit(0);
   }
@@ -291,7 +295,8 @@ if (cible === 'equipe') {
   const agenda = web.filter((e) => e.name && Date.parse(e.start) > NOW.getTime() && Date.parse(e.start) < NOW.getTime() + 21 * 864e5)
     .map((e) => ({ nom: e.name, debut: e.start, lieu: [e.venue, e.city].filter(Boolean).join(', '), prix: e.price ?? null, styles_sur_la_fiche: stylesSurFiche(e) ? (e.tags || []).slice(0, 4) : [], source: e.url }));
   const { reunionHebdo } = await import('./equipe-robot.mjs');
-  console.log(await reunionHebdo({ config, now: NOW, agenda }));
+  console.log(await reunionHebdo({ config, now: NOW, agenda, convocation }));
+  if (convocation) marquerConvocationTenue(convocation.id, NOW);
   process.exit(0);
 }
 if (cible === 'planning') { const p = await ecrirePlanningInstagram(); for (const j of p) console.log(j.date, j.publications.map((x) => `${x.heure} ${x.id}`).join(' | ')); process.exit(0); }

@@ -44,10 +44,17 @@
     "Meta for Creators",
     "Stratégies"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 35,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "avertissement",
+     "texte": "Avertissement décidé par Claude : valide chaque post et chaque planning : n’a pas relevé que le comité se réunissait à l’heure même de la publication (posts en retard de 30 à 40 min). Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était pas possible de se réunir à 18 h pour un post qui doit sortir à 18 h ; il n’a pas fait son job ».",
+     "points": -15
+    }
+   ],
    "supervise": [
     "digital",
     "marketing",
@@ -2208,10 +2215,17 @@
     "programmations des clubs de Nice, Cannes et Monaco",
     "Resident Advisor"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 35,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "avertissement",
+     "texte": "Avertissement décidé par Claude : programmateur : n’a pas signalé que l’heure de publication était intenable avec un comité réuni au dernier moment. Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était pas possible de se réunir à 18 h pour un post qui doit sortir à 18 h ; il n’a pas fait son job ».",
+     "points": -15
+    }
+   ]
   },
   {
    "id": "emma-bouzid",
