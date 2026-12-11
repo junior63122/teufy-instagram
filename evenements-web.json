@@ -7,6 +7,28 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Réveillon du Nouvel An 2027 – Calypso",
+      "start": "2026-12-30T23:00:00.000Z",
+      "venue": "Calypso",
+      "city": "Fréjus",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgzJGRTp7yu/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/933413850_122148960795067888_4464388984603488200_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dPpKGA8rlVcQ7kNvwHWBYkc&_nc_oc=Adorfe3GlQODOn2ZdprM7pIpcp_48sZyyaHibr_JlIkrfz2SZ0aaNxY554e1bfJtAfE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZIyyfs0NRyGdBBdjiVEHVQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVrbqokJ80ayWrj17V_-B7e_CAERjl2UZd9YsTOYNBI4g&oe=6B218BF9",
+      "price": null,
+      "tags": [],
+      "description": "Le 31 décembre, le Calypso de Fréjus-Plage t’invite à fêter le passage à 2027 avec strass, paillettes et une ambiance de folie. Au programme, VISION & MYKI SCOTT aux platines pour te faire danser jusqu’au petit matin. L’entrée est gratuite, viens en tenue de soirée et prépare-toi à accueillir la nouvelle année sur la côte d’Azur. Le lieu est facilement accessible, idéal pour une soirée entre potes ou en couple.",
+      "public_cible": 0.9,
+      "confiance": 0.8,
+      "buzz": 0.8,
+      "buzz_raison": "Nouvel an, deux DJs connus localement, forte affluence attendue",
+      "accroche": "Le 31 décembre, deux DJs aux platines pour danser jusqu’au bout de la nuit au Calypso !",
+      "instagram": [
+        "le_calypso_frejus"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "shotgun.live",
       "name": "Honey Club X Shafro - France Tour",
       "start": "2026-12-11T22:59:00.000Z",
@@ -5255,6 +5277,6 @@
       "lien_verifie": "https://directoprod.com"
     }
   ],
-  "maj_instagram": "2026-12-11T09:19:07.581Z",
+  "maj_instagram": "2026-12-11T10:17:41.219Z",
   "echec_web": "2026-12-11T07:17:52.391Z"
 }
