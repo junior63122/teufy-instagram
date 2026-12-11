@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-spectacle-le-mini-arte-show-2026-12-15@teufy
+DTSTAMP:20261211T151728Z
+DTSTART:20261215T193000Z
+DTEND:20261216T003000Z
+SUMMARY:Soirée Spectacle "Le Mini Arte Show"
+LOCATION:Salle Le CAP\, 75 Cours Rosalind Franklin 31400 Toulouse\, Toulous
+ e
+DESCRIPTION:Billets : https://www.eventbrite.fr/e/soiree-spectacle-le-mini-
+ arte-show-tickets-2006117550597\nVia Teufy @teufy_official
+URL:https://www.eventbrite.fr/e/soiree-spectacle-le-mini-arte-show-tickets-
+ 2006117550597
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée Spectacle "Le Mini Arte Show"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée Spectacle "Le Mini Arte Show"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

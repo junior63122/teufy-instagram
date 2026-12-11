@@ -10991,5 +10991,119 @@
    "nom": "Palais",
    "m": 369
   }
+ },
+ "43.69934,7.27924": {
+  "le": "2026-12-11T15:16:03.573Z",
+  "parkings": [
+   {
+    "nom": "Promenade des Arts",
+    "type": "underground",
+    "payant": true,
+    "m": 201
+   },
+   {
+    "nom": "Marshall",
+    "type": "underground",
+    "payant": true,
+    "m": 442
+   },
+   {
+    "nom": "Parking Marshall",
+    "type": "underground",
+    "payant": true,
+    "m": 456
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Garibaldi",
+    "type": "bus",
+    "m": 139,
+    "lignes": "8+;12+;38;P"
+   },
+   {
+    "nom": "Garibaldi / Le Château",
+    "type": "bus",
+    "m": 140,
+    "lignes": "98"
+   },
+   {
+    "nom": "Garibaldi - Le Château",
+    "type": "tram",
+    "m": 146,
+    "lignes": ""
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "tram",
+    "m": 240,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 226
+  },
+  "taxi": {
+   "nom": "",
+   "m": 544
+  }
+ },
+ "43.69833,7.27172": {
+  "le": "2026-12-11T15:16:39.571Z",
+  "parkings": [
+   {
+    "nom": "Massena",
+    "type": "underground",
+    "payant": true,
+    "m": 166
+   },
+   {
+    "nom": "Parking Corvésy",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 180
+   },
+   {
+    "nom": "Palais de Justice",
+    "type": "underground",
+    "payant": true,
+    "m": 281
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Masséna",
+    "type": "bus",
+    "m": 70,
+    "lignes": "8+;12+"
+   },
+   {
+    "nom": "Alberti",
+    "type": "bus",
+    "m": 75,
+    "lignes": "57"
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 152,
+    "lignes": ""
+   },
+   {
+    "nom": "Masséna",
+    "type": "tram",
+    "m": 184,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 175
+  },
+  "taxi": {
+   "nom": "",
+   "m": 377
+  }
  }
 }

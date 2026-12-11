@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:karaoke-aux-folies-d-edmonde-2026-12-13@teufy
+DTSTAMP:20261211T151728Z
+DTSTART:20261213T193000Z
+DTEND:20261214T003000Z
+SUMMARY:Karaoké aux Folies d'Edmonde
+LOCATION:Les Folies d'Edmonde\, 16 Rue Benoît Bunico 06300 Nice\, Nice
+DESCRIPTION:Billets : https://www.eventbrite.com/e/billets-karaoke-aux-foli
+ es-dedmonde-2005713708695\nVia Teufy @teufy_official
+URL:https://www.eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-200571
+ 3708695
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Karaoké aux Folies d'Edmonde
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Karaoké aux Folies d'Edmonde
+END:VALARM
+END:VEVENT
+END:VCALENDAR

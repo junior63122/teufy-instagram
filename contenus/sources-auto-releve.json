@@ -1,0 +1,289 @@
+{
+ "maj": "2026-12-11T15:14:20.348Z",
+ "evenements": [
+  {
+   "source": "source-auto",
+   "name": "JASON BROKERSS",
+   "start": "2026-12-11T19:00:00.000Z",
+   "end": "2026-12-11T19:00:00.000Z",
+   "venue": "Théâtre Lino Ventura",
+   "city": "Nice",
+   "address": "168 Bd de l'Ariane 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/jason-brokerss/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "« La Serpent Verte »",
+   "start": "2026-12-11T19:00:00.000Z",
+   "end": "2026-12-11T19:00:00.000Z",
+   "venue": "Centre Culturel la Providence",
+   "city": "Nice",
+   "address": "8 Rue Saint-augustin 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/la-serpent-verte/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "BRODINSKI",
+   "start": "2026-12-11T19:00:00.000Z",
+   "end": "2026-12-11T19:00:00.000Z",
+   "venue": "FRIGO 16",
+   "city": "Nice",
+   "address": "89 Route de Turin 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/brodinski/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85,
+   "_lieu_source": "Frigo 16 – Le 109",
+   "site_lieu": "https://www.panda-events.com/evenement/halloween-inter-campus"
+  },
+  {
+   "source": "source-auto",
+   "name": "KEVIN SAURA GROUP",
+   "start": "2026-12-11T19:00:00.000Z",
+   "end": "2026-12-11T19:00:00.000Z",
+   "venue": "Le Dix-Huit",
+   "city": "Nice",
+   "address": "18 boulevard Carabacel 06000 Nice",
+   "url": "https://nouvelle-vague.com/evenement/kevin-saura-group/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85,
+   "site_lieu": "https://urls.fr/-pz-_D"
+  },
+  {
+   "source": "source-auto",
+   "name": "VIRAGES / NENIA IRA",
+   "start": "2026-12-11T19:30:00.000Z",
+   "end": "2026-12-11T19:30:00.000Z",
+   "venue": "Montrieux le Hameau",
+   "city": "Méounes-lès-Montrieux",
+   "address": "",
+   "url": "https://nouvelle-vague.com/evenement/virages-nenia-ira/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "AMAURY FILLIARD TRIO",
+   "start": "2026-12-11T20:00:00.000Z",
+   "end": "2026-12-11T20:00:00.000Z",
+   "venue": "MJC Picaud",
+   "city": "Cannes",
+   "address": "23 Av. du Dr Raymond Picaud 06400 Cannes",
+   "url": "https://nouvelle-vague.com/evenement/amaury-filliard-trio/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "THE DIRE STRAITS EXPERIENCE",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T19:00:00.000Z",
+   "venue": "Zénith de Toulon",
+   "city": "Toulon",
+   "address": "Boulevard Commandant Nicolas 83000 Toulon",
+   "url": "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85,
+   "site_lieu": "https://www.zenith-toulon.com"
+  },
+  {
+   "source": "source-auto",
+   "name": "LUZULA / CODE 150 / VENIN CARMIN / HARFAANG",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T19:00:00.000Z",
+   "venue": "MJC Picaud",
+   "city": "Cannes",
+   "address": "23 Av. du Dr Raymond Picaud 06400 Cannes",
+   "url": "https://nouvelle-vague.com/evenement/luzula-code-150-venin-carmin-harfaang/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "MUNGO’S HI FI",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T19:00:00.000Z",
+   "venue": "FRIGO 16",
+   "city": "Nice",
+   "address": "89 Route de Turin 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/mungos-hi-fi/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85,
+   "_lieu_source": "Frigo 16 – Le 109",
+   "site_lieu": "https://www.panda-events.com/evenement/halloween-inter-campus"
+  },
+  {
+   "source": "source-auto",
+   "name": "DIES GOA UNIT",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T19:00:00.000Z",
+   "venue": "Galerie Depardieu",
+   "city": "Nice",
+   "address": "6 rue du docteur Guidoni 06000 Nice",
+   "url": "https://nouvelle-vague.com/evenement/dies-goa-unit-3/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "SHARON EYAL",
+   "start": "2026-12-12T19:30:00.000Z",
+   "end": "2026-12-12T19:30:00.000Z",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "address": "107 Route du Plan de la Tour 83120 Sainte-Maxime",
+   "url": "https://nouvelle-vague.com/evenement/sharon-eyal/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "TIWAYO / BETSY ROSE",
+   "start": "2026-12-12T19:30:00.000Z",
+   "end": "2026-12-12T19:30:00.000Z",
+   "venue": "Théâtre Denis",
+   "city": "Hyères",
+   "address": "12 Cours Strasbourg 83400 Hyères",
+   "url": "https://nouvelle-vague.com/evenement/tiwayo-betsy-rose/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "WONDERFULL PROJECT",
+   "start": "2026-12-12T19:30:00.000Z",
+   "end": "2026-12-12T19:30:00.000Z",
+   "venue": "Salle Polyvalente d’Opio",
+   "city": "Opio",
+   "address": "",
+   "url": "https://nouvelle-vague.com/evenement/wonderfull-project/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  }
+ ],
+ "sources": {
+  "https://nouvelle-vague.com/": {
+   "soirees": 13
+  }
+ }
+}

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-dire-straits-experience-2026-12-12@teufy
+DTSTAMP:20261211T151728Z
+DTSTART:20261212T190000Z
+DTEND:20261213T000000Z
+SUMMARY:THE DIRE STRAITS EXPERIENCE
+LOCATION:Zénith de Toulon\, Boulevard Commandant Nicolas 83000 Toulon\, To
+ ulon
+DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/the-dire-straits-e
+ xperience-3/\nVia Teufy @teufy_official
+URL:https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : THE DIRE STRAITS EXPERIENCE
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : THE DIRE STRAITS EXPERIENCE
+END:VALARM
+END:VEVENT
+END:VCALENDAR

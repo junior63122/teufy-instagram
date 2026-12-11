@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-grande-vadrouille-le-marche-forville-part-en-vadrouille-2026-12-19@t
+ eufy
+DTSTAMP:20261211T151728Z
+DTSTART:20261219T163000Z
+DTEND:20261219T213000Z
+SUMMARY:La Grande Vadrouille : le marché Forville part en vadrouille
+LOCATION:Marché Forville\, Marché Forville\, 06400 Cannes\, Cannes
+DESCRIPTION:Cuisine faite sous tes yeux et DJs aux platines au Marché Forv
+ ille\, samedi 19 décembre de 17 h 30 à 22 h 30\, entrée libre.\nBillets
+  : https://my.weezevent.com/la-grande-vadrouille\nVia Teufy @teufy_officia
+ l
+URL:https://my.weezevent.com/la-grande-vadrouille
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : La Grande Vadrouille : le marché Forville part en vad
+ rouille
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : La Grande Vadrouille : le marché Forville part en v
+ adrouille
+END:VALARM
+END:VEVENT
+END:VCALENDAR
