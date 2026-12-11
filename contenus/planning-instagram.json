@@ -1,25 +1,25 @@
 {
- "le": "2026-12-11T15:14:20.258Z",
+ "le": "2026-12-11T16:19:00.902Z",
  "jours": [
   {
    "date": "2026-12-11",
    "pause": null,
    "publications": [
     {
-     "id": "incontournables-commercial",
-     "type": "incontournables",
-     "variante": "commercial",
+     "id": "pret-2026-12-11-grande-vadrouille",
+     "type": "pret",
+     "variante": "2026-12-11-grande-vadrouille",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
      "lien": null
     },
     {
-     "id": "pret-2026-12-11-grande-vadrouille-suite",
-     "type": "pret",
-     "variante": "2026-12-11-grande-vadrouille",
+     "id": "incontournables-commercial",
+     "type": "incontournables",
+     "variante": "commercial",
      "heure": "19 h 07",
-     "suite": true,
+     "suite": false,
      "fait": false,
      "lien": null
     }

@@ -25,7 +25,9 @@
       "accroche": "Le 31 décembre, deux DJs aux platines pour danser jusqu’au bout de la nuit au Calypso !",
       "instagram": [
         "le_calypso_frejus"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DgzJGRTp7yu/",
+      "lien_verifie": "https://www.instagram.com/p/DgzJGRTp7yu/"
     },
     {
       "source": "web",
@@ -114,7 +116,9 @@
       ],
       "images_autres": [
         "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944889845_18653510503063907_1089644160736117296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eahCUzwrM28Q7kNvwEwzTd2&_nc_oc=Adr6t9GRyPASJB38tDHCPnfLaz1m_G7GvHiREkvS18a8NQ_LD5IGDSQlZHIrEXZBDMg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XnQcm2r80ayJmMnz1X02lg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXX1YRZdxLlBGsLO00TjrzrO0evvIDpq2yqQo6ESCsBqA&oe=6B21703B"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DgxdWVSAKts/",
+      "lien_verifie": "https://www.instagram.com/p/DgxdWVSAKts/"
     },
     {
       "source": "web",
@@ -124,7 +128,7 @@
       "venue": "Swing Nice",
       "city": "Nice",
       "address": "",
-      "url": "https://www.swingnice.com/billetterie",
+      "url": "",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946721626_18121760972321373_5598285675164727347_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fobmpNkDIIYQ7kNvwHCtazA&_nc_oc=Adq28emxrEWjeaCWJhXsEzc_hsg0BcQpqt7JNXzuR2TquEvw1MI9RwCDtdXISkFdnN4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=3S6T9VTqbaiTAPm4v5v-Dg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGlm9KoDu0gvVtM_cmacAeHoE8ncMfn034TyFbgZh2Hg&oe=6B21952A",
       "price": 30,
       "tags": [
@@ -142,13 +146,7 @@
         "le.swingnice"
       ],
       "via_veille": true,
-      "offres": [
-        {
-          "plateforme": "swingnice.com",
-          "url": "https://www.swingnice.com/billetterie",
-          "prix": 30
-        }
-      ],
+      "offres": [],
       "sources_sites": [
         "Instagram",
         "instagram.com"
@@ -181,7 +179,9 @@
       "instagram": [
         "trafalbarnice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dgx0_moj3Tt/",
+      "lien_verifie": "https://www.instagram.com/p/Dgx0_moj3Tt/"
     },
     {
       "source": "web",
@@ -5305,7 +5305,7 @@
       "venue": "Swing Nice",
       "city": "Nice",
       "address": "",
-      "url": "https://www.swingnice.com/billetterie",
+      "url": "",
       "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946875571_18121765670321373_4200399598539884395_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PvsxaifReKIQ7kNvwHqxRBv&_nc_oc=Adpzx_HE6LrbNoAX-oFOm560K5tImTkXq6bXKK9079i-Gn0BvPE1SmARdVhZ3frvQF4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=fnu-rukg2uyFiZD3lYamQQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWo_iKujnv6gbLNsmqicCD3yRXug1gcRfRvMoPJrqS6iw&oe=6B21C840",
       "price": 25,
       "tags": [
@@ -5319,7 +5319,8 @@
       "instagram": [
         "le.swingnice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "offres": []
     },
     {
       "source": "web",
@@ -5330,7 +5331,7 @@
       "venue": "Swing Nice",
       "city": "Nice",
       "address": "",
-      "url": "https://www.swingnice.com/billetterie",
+      "url": "",
       "image": "",
       "price": null,
       "tags": [
@@ -5344,7 +5345,8 @@
       "instagram": [
         "le.swingnice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "offres": []
     },
     {
       "source": "web",
@@ -5369,7 +5371,9 @@
       "instagram": [
         "bringue_party"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dgx2v7qIG3a/",
+      "lien_verifie": "https://www.instagram.com/p/Dgx2v7qIG3a/"
     },
     {
       "source": "web",
@@ -5394,9 +5398,11 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DgzVuDDlSPm/",
+      "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
     }
   ],
-  "maj_instagram": "2026-12-11T10:17:41.219Z",
-  "echec_web": "2026-12-11T07:17:52.391Z"
+  "maj_instagram": "2026-12-11T16:19:00.856Z",
+  "echec_web": "2026-12-11T16:19:00.856Z"
 }
