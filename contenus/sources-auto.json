@@ -1243,9 +1243,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:31:13.454Z",
-   "soirees": 18,
-   "raison": "18 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-11T22:01:08.210Z",
+   "soirees": 14,
+   "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1254,32 +1254,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "JASON BROKERSS",
-     "debut": "2026-12-11T19:00:00.000Z",
-     "lieu": "Théâtre Lino Ventura, Nice"
+     "nom": "THE DIRE STRAITS EXPERIENCE",
+     "debut": "2026-12-12T19:00:00.000Z",
+     "lieu": "Zénith de Toulon, Toulon"
     },
     {
-     "nom": "« La Serpent Verte »",
-     "debut": "2026-12-11T19:00:00.000Z",
-     "lieu": "Centre Culturel la Providence, Nice"
+     "nom": "LUZULA / CODE 150 / VENIN CARMIN / HARFAANG",
+     "debut": "2026-12-12T19:00:00.000Z",
+     "lieu": "MJC Picaud, Cannes"
     },
     {
-     "nom": "BRODINSKI",
-     "debut": "2026-12-11T19:00:00.000Z",
+     "nom": "MUNGO’S HI FI",
+     "debut": "2026-12-12T19:00:00.000Z",
      "lieu": "FRIGO 16, Nice"
     },
     {
-     "nom": "KEVIN SAURA GROUP",
-     "debut": "2026-12-11T19:00:00.000Z",
-     "lieu": "Le Dix-Huit, Nice"
+     "nom": "DIES GOA UNIT",
+     "debut": "2026-12-12T19:00:00.000Z",
+     "lieu": "Galerie Depardieu, Nice"
     },
     {
-     "nom": "COEUR DE PIRATE",
-     "debut": "2026-12-11T19:30:00.000Z",
-     "lieu": "6MIC, Aix-en-Provence"
+     "nom": "SHARON EYAL",
+     "debut": "2026-12-12T19:30:00.000Z",
+     "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
     }
    ],
-   "soirees_publiees": 4,
+   "soirees_publiees": 8,
    "activee_le": "2026-12-11"
   },
   {
@@ -2850,11 +2850,20 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 18
+  },
+  {
+   "le": "2026-12-11T22:01:08.210Z",
+   "testes": 1,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 14
   }
  ],
  "tour": 128,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-11T13:31:13.454Z",
+ "maj": "2026-12-11T22:01:08.210Z",
  "resume": {
   "actives": 1,
   "rejetees": 122,

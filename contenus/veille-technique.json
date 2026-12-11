@@ -1,5 +1,5 @@
 {
- "le": "2026-12-11T07:12:29.550Z",
+ "le": "2026-12-11T21:59:20.592Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,7 +154,7 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 25,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
@@ -164,22 +164,22 @@
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 7,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
@@ -189,7 +189,7 @@
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,33 +246,34 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-10T12:19:56.614Z",
-  "lus": 6,
+  "maj": "2026-12-11T20:24:04.839Z",
+  "lus": 7,
   "avec_soirees": 0,
-  "total": 8
+  "total": 10
  },
  "donnees": {
-  "semaine": 54,
+  "semaine": 65,
   "sans_heure": 6,
-  "sans_prix": 21,
-  "sans_affiche": 13,
-  "sans_billetterie": 5,
+  "sans_prix": 25,
+  "sans_affiche": 19,
+  "sans_billetterie": 8,
   "par_ville": {
-   "Antibes": 4,
-   "Nice": 24,
+   "Nice": 32,
+   "Juan-les-Pins": 1,
+   "Antibes": 5,
    "Fréjus-Plage": 1,
    "Toulon": 3,
    "La Farlède": 1,
-   "Juan-les-Pins": 1,
    "La Garde": 1,
    "Mandelieu": 1,
    "Cannes": 5,
    "Menton": 1,
-   "Monaco": 3,
+   "Monaco": 4,
    "Beaulieu-sur-Mer": 1,
    "Roquebrune-sur-Argens": 1,
    "Hyères": 1,
    "Bandol": 1,
+   "La Valette-du-Var": 1,
    "Fréjus": 1,
    "Valbonne": 1,
    "Vitrolles": 1,
@@ -281,12 +282,12 @@
   }
  },
  "images": {
-  "total": 72,
-  "sans_image": 18,
-  "dans_7_jours": 7
+  "total": 78,
+  "sans_image": 20,
+  "dans_7_jours": 10
  },
  "sites_lieux": {
-  "verifies": 95,
+  "verifies": 97,
   "morts": 11,
   "ajoutes": 0
  },
@@ -297,7 +298,443 @@
   },
   {
    "sujet": "Images",
-   "detail": "7 soirée(s) des 7 prochains jours sans affiche ni photo : Les Copains d'Abord (High Club, 2026-12-10) ; Honey Club X Shafro - France Tour (Honey Club, 2026-12-11) ; Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; Tiwayo et Betsy Rose (Théâtre Denis, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17)"
+   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : JASON BROKERSS (Théâtre Lino Ventura, 2026-12-11) ; « La Serpent Verte » (Centre Culturel la Providence, 2026-12-11) ; AMAURY FILLIARD TRIO (MJC Picaud, 2026-12-11) ; THE DIRE STRAITS EXPERIENCE (Zénith de Toulon, 2026-12-12) ; DIES GOA UNIT (Galerie Depardieu, 2026-12-12) ; Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; SHARON EYAL (Le Carré Sainte-Maxime, 2026-12-12) ; WONDERFULL PROJECT (Salle Polyvalente d’Opio, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17)"
+  },
+  {
+   "sujet": "Relecture",
+   "detail": "1 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19)"
   }
- ]
+ ],
+ "nouvelles_sources": {
+  "maj": "2026-12-11T22:01:08.210Z",
+  "actives": [
+   {
+    "url": "https://nouvelle-vague.com/",
+    "nom": "nouvelle-vague.com",
+    "type": "billetterie-citee",
+    "soirees": 14,
+    "soirees_publiees": 8,
+    "trouvee_par": "Bilal Haddouche"
+   }
+  ],
+  "rejetees": 122,
+  "a_retester": 5,
+  "candidats_restants": 0,
+  "ingenieurs": [
+   "Clara Delorme",
+   "Hugo Mercadier",
+   "Sarah Benali",
+   "Kylian Brémond",
+   "Léna Garnier",
+   "Bilal Haddouche"
+  ],
+  "dernier_passage": {
+   "le": "2026-12-11T22:01:08.210Z",
+   "testes": 1,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 14
+  }
+ },
+ "relecture": {
+  "maj": "2026-12-11T22:01:14.624Z",
+  "soirees_a_venir": 81,
+  "relues_ce_passage": 12,
+  "soirees": {
+   "source_illisible": 55,
+   "confirmee": 22,
+   "non_confirmee": 1,
+   "corrigee": 1
+  },
+  "actus": {
+   "confirmee": 2,
+   "source_illisible": 49,
+   "non_confirmee": 3
+  },
+  "manquants": {
+   "prix": 34,
+   "affiche": 30,
+   "billetterie": 31,
+   "heure": 8
+  },
+  "relecteurs": [
+   "Inès Carpentier",
+   "Théo Vasseur",
+   "Mélissa Ferrand",
+   "Yanis Boudjema"
+  ],
+  "contradictions": [
+   {
+    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
+    "jour": "2026-12-19",
+    "statut": "corrigee",
+    "details": {
+     "styles_absents": [
+      "DJ set"
+     ]
+    },
+    "par": "Théo Vasseur (Relecteur)"
+   }
+  ],
+  "infos_manquantes": [
+   {
+    "nom": "JASON BROKERSS",
+    "jour": "2026-12-11",
+    "lieu": "Théâtre Lino Ventura, Nice",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "« La Serpent Verte »",
+    "jour": "2026-12-11",
+    "lieu": "Centre Culturel la Providence, Nice",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Toulon Raclette Winter Festival – Soirée 1",
+    "jour": "2026-12-11",
+    "lieu": "Place de l’Équerre, Toulon",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Le Choc Techno × Rap",
+    "jour": "2026-12-11",
+    "lieu": "Frigo 16, Nice",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "AMAURY FILLIARD TRIO",
+    "jour": "2026-12-11",
+    "lieu": "MJC Picaud, Cannes",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Bobhard 2",
+    "jour": "2026-12-11",
+    "lieu": "Factory, La Farlède",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Mama Shelter DJ Set",
+    "jour": "2026-12-11",
+    "lieu": "Mama Shelter Nice, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Alonzo au Naya",
+    "jour": "2026-12-11",
+    "lieu": "Naya Club Cannes, Cannes",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "BAD BITCH",
+    "jour": "2026-12-11",
+    "lieu": "116 Av. de Digne, La Garde",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Honey Club X Shafro - France Tour",
+    "jour": "2026-12-11",
+    "lieu": "Honey Club, Antibes",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "OKILEBO",
+    "jour": "2026-12-11",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Okilebo – AFTER",
+    "jour": "2026-12-11",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "jour": "2026-12-12",
+    "lieu": "Quai Charles de Gaulle, Bandol",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Golden Vibes & Birthday Party",
+    "jour": "2026-12-12",
+    "lieu": "Playa Chica, Mandelieu-la-Napoule",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "THE DIRE STRAITS EXPERIENCE",
+    "jour": "2026-12-12",
+    "lieu": "Zénith de Toulon, Toulon",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "DIES GOA UNIT",
+    "jour": "2026-12-12",
+    "lieu": "Galerie Depardieu, Nice",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
+    "jour": "2026-12-12",
+    "lieu": "MJC Picaud / Studio 13, Cannes",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Soirée techno à Frigo 16",
+    "jour": "2026-12-12",
+    "lieu": "89 route de Turin, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Concert de Noël Vanina & Friends",
+    "jour": "2026-12-12",
+    "lieu": "Espace Miramar, Cannes",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "SHARON EYAL",
+    "jour": "2026-12-12",
+    "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "WONDERFULL PROJECT",
+    "jour": "2026-12-12",
+    "lieu": "Salle Polyvalente d’Opio, Opio",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Ben Carter",
+    "jour": "2026-12-12",
+    "lieu": "Le Dix-Huit, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "LA CALIFORNIA LOVE",
+    "jour": "2026-12-12",
+    "lieu": "garecroisette, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Slackreb Live Set",
+    "jour": "2026-12-12",
+    "lieu": "Green Musik, Antibes",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "LA FEVER – ÉDITION SINNERS",
+    "jour": "2026-12-12",
+    "lieu": "Le Swing, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "TOCARDISE 12/12",
+    "jour": "2026-12-12",
+    "lieu": "Green Room, Antibes",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "La Tocardise – édition Hard",
+    "jour": "2026-12-12",
+    "lieu": "Green Musik, Antibes",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Take Control",
+    "jour": "2026-12-12",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "Kompa Raboday",
+    "jour": "2026-12-12",
+    "lieu": "Boka Club, Toulon",
+    "manque": [
+     "heure",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Tocardise 12/12 – Galingas",
+    "jour": "2026-12-12",
+    "lieu": "Lieu à confirmer (probable Antibes), Antibes",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "DJ K‑NET",
+    "jour": "2026-12-12",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "DJ K‑NET (after) – Berlin Techno",
+    "jour": "2026-12-12",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Ladies Night",
+    "jour": "2026-12-13",
+    "lieu": "Bull-Dog Pub Pompei, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Plages Comedy Club – édition 2",
+    "jour": "2026-12-16",
+    "lieu": "Le Dix-Huit, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Redouane BougheraB",
+    "jour": "2026-12-16",
+    "lieu": "Palais Nikaïa, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Facteur Party – Soirée des célibataires",
+    "jour": "2026-12-17",
+    "lieu": "Calypso, Fréjus-Plage",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Ben Carter Live",
+    "jour": "2026-12-17",
+    "lieu": "Nice (salle partenaire Shotgun), Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Julien Brunetaud invite Victor Puertas",
+    "jour": "2026-12-17",
+    "lieu": "Le Télégraphe, Toulon",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "HIGH WINTER STUDENTS",
+    "jour": "2026-12-17",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "Réouverture Plage Beau Rivage",
+    "jour": "2026-12-17",
+    "lieu": "107 Quai des États-Unis, Nice",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
+    ]
+   }
+  ]
+ }
 }

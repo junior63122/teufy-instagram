@@ -1061,7 +1061,9 @@
    "relu_le": "2026-12-11T13:27:39.584Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [],
+   "manquants": [
+    "prix"
+   ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -1455,6 +1457,270 @@
    },
    "details": {},
    "fiche_trouvee": false
+  },
+  "https://nouvelle-vague.com/evenement/jason-brokerss#2026-12-11": {
+   "nom": "JASON BROKERSS",
+   "jour": "2026-12-11",
+   "url": "https://nouvelle-vague.com/evenement/jason-brokerss/",
+   "lieu": "Théâtre Lino Ventura, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/la-serpent-verte#2026-12-11": {
+   "nom": "« La Serpent Verte »",
+   "jour": "2026-12-11",
+   "url": "https://nouvelle-vague.com/evenement/la-serpent-verte/",
+   "lieu": "Centre Culturel la Providence, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/reel/dgw_moxtu4e#2026-12-11": {
+   "nom": "Le Choc Techno × Rap",
+   "jour": "2026-12-11",
+   "url": "https://www.instagram.com/reel/Dgw_moxtU4e/",
+   "lieu": "Frigo 16, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://nouvelle-vague.com/evenement/amaury-filliard-trio#2026-12-11": {
+   "nom": "AMAURY FILLIARD TRIO",
+   "jour": "2026-12-11",
+   "url": "https://nouvelle-vague.com/evenement/amaury-filliard-trio/",
+   "lieu": "MJC Picaud, Cannes",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406565117#2026-12-12": {
+   "nom": "Language Exchange Rooftop by Event Nice - Free Entry",
+   "jour": "2026-12-12",
+   "url": "https://www.eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406565117",
+   "lieu": "Hôtel Mercure Nice Centre Notre Dame, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3#2026-12-12": {
+   "nom": "THE DIRE STRAITS EXPERIENCE",
+   "jour": "2026-12-12",
+   "url": "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/",
+   "lieu": "Zénith de Toulon, Toulon",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/dies-goa-unit-3#2026-12-12": {
+   "nom": "DIES GOA UNIT",
+   "jour": "2026-12-12",
+   "url": "https://nouvelle-vague.com/evenement/dies-goa-unit-3/",
+   "lieu": "Galerie Depardieu, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/sharon-eyal#2026-12-12": {
+   "nom": "SHARON EYAL",
+   "jour": "2026-12-12",
+   "url": "https://nouvelle-vague.com/evenement/sharon-eyal/",
+   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/wonderfull-project#2026-12-12": {
+   "nom": "WONDERFULL PROJECT",
+   "jour": "2026-12-12",
+   "url": "https://nouvelle-vague.com/evenement/wonderfull-project/",
+   "lieu": "Salle Polyvalente d’Opio, Opio",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-2005713708695#2026-12-13": {
+   "nom": "Karaoké aux Folies d'Edmonde",
+   "jour": "2026-12-13",
+   "url": "https://www.eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-2005713708695",
+   "lieu": "Les Folies d'Edmonde, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://my.weezevent.com/la-grande-vadrouille#2026-12-19": {
+   "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
+   "jour": "2026-12-19",
+   "url": "https://my.weezevent.com/la-grande-vadrouille",
+   "lieu": "Marché Forville, Cannes",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "corrigee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "absent_de_la_source",
+    "styles": "contredit"
+   },
+   "details": {
+    "styles_absents": [
+     "DJ set"
+    ]
+   },
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dgiaoucdvkp#2026-12-19": {
+   "nom": "Technoël 2026",
+   "jour": "2026-12-19",
+   "url": "https://www.instagram.com/p/DgiaoucDVKp/",
+   "lieu": "Dieze Warehouse, Nice",
+   "relu_le": "2026-12-11T22:01:14.624Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2287,16 +2553,17 @@
    }
   }
  },
- "tour": 123,
+ "tour": 135,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-11T13:29:27.156Z",
+ "maj": "2026-12-11T22:01:14.624Z",
  "resume": {
-  "soirees_a_venir": 72,
-  "relues_ce_passage": 2,
+  "soirees_a_venir": 81,
+  "relues_ce_passage": 12,
   "soirees": {
-   "source_illisible": 53,
-   "confirmee": 13,
-   "non_confirmee": 1
+   "source_illisible": 55,
+   "confirmee": 22,
+   "non_confirmee": 1,
+   "corrigee": 1
   },
   "actus": {
    "confirmee": 2,
@@ -2304,9 +2571,9 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 28,
+   "prix": 34,
+   "affiche": 30,
    "billetterie": 31,
-   "affiche": 21,
    "heure": 8
   },
   "relecteurs": [
@@ -2318,12 +2585,48 @@
  },
  "a_completer": [
   {
+   "nom": "JASON BROKERSS",
+   "jour": "2026-12-11",
+   "lieu": "Théâtre Lino Ventura, Nice",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
+   "nom": "« La Serpent Verte »",
+   "jour": "2026-12-11",
+   "lieu": "Centre Culturel la Providence, Nice",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
    "nom": "Toulon Raclette Winter Festival – Soirée 1",
    "jour": "2026-12-11",
    "lieu": "Place de l’Équerre, Toulon",
    "manque": [
     "prix",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "Le Choc Techno × Rap",
+   "jour": "2026-12-11",
+   "lieu": "Frigo 16, Nice",
+   "manque": [
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "AMAURY FILLIARD TRIO",
+   "jour": "2026-12-11",
+   "lieu": "MJC Picaud, Cannes",
+   "manque": [
+    "prix",
+    "affiche"
    ]
   },
   {
@@ -2407,6 +2710,24 @@
    ]
   },
   {
+   "nom": "THE DIRE STRAITS EXPERIENCE",
+   "jour": "2026-12-12",
+   "lieu": "Zénith de Toulon, Toulon",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
+   "nom": "DIES GOA UNIT",
+   "jour": "2026-12-12",
+   "lieu": "Galerie Depardieu, Nice",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
    "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
    "jour": "2026-12-12",
    "lieu": "MJC Picaud / Studio 13, Cannes",
@@ -2432,6 +2753,24 @@
     "prix",
     "affiche",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "SHARON EYAL",
+   "jour": "2026-12-12",
+   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
+   "nom": "WONDERFULL PROJECT",
+   "jour": "2026-12-12",
+   "lieu": "Salle Polyvalente d’Opio, Opio",
+   "manque": [
+    "prix",
+    "affiche"
    ]
   },
   {
@@ -2463,7 +2802,6 @@
    "jour": "2026-12-12",
    "lieu": "Le Swing, Nice",
    "manque": [
-    "prix",
     "billetterie"
    ]
   },
@@ -2535,15 +2873,6 @@
    "nom": "Ladies Night",
    "jour": "2026-12-13",
    "lieu": "Bull-Dog Pub Pompei, Nice",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "JAM JAM JAZZ au 3C",
-   "jour": "2026-12-16",
-   "lieu": "Le 3C – Café Culturel Citoyen, Aix-en-Provence",
    "manque": [
     "prix",
     "billetterie"
@@ -2631,6 +2960,14 @@
    ]
   },
   {
+   "nom": "Le Dix‑Huit – Rap & Pop‑Rock Night",
+   "jour": "2026-12-18",
+   "lieu": "Le Dix-Huit, Nice",
+   "manque": [
+    "prix"
+   ]
+  },
+  {
    "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
    "jour": "2026-12-18",
    "lieu": "Jimmy’z, Monaco",
@@ -2668,12 +3005,11 @@
    ]
   },
   {
-   "nom": "Événement Exceptionnel de Noël Chez Bistro Wu",
+   "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
    "jour": "2026-12-19",
-   "lieu": "Bistro Wu, Aix-en-Provence",
+   "lieu": "Marché Forville, Cannes",
    "manque": [
-    "prix",
-    "billetterie"
+    "affiche"
    ]
   },
   {
@@ -2700,6 +3036,15 @@
    "lieu": "La Séguinière, Valbonne",
    "manque": [
     "affiche"
+   ]
+  },
+  {
+   "nom": "Technoël 2026",
+   "jour": "2026-12-19",
+   "lieu": "Dieze Warehouse, Nice",
+   "manque": [
+    "prix",
+    "billetterie"
    ]
   },
   {
