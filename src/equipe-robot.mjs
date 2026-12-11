@@ -17,9 +17,18 @@ export function iaEquipe(config) {
       const r = await llm.groqParties(parts, { config, secondaire: false });
       if (r && typeof r === 'object' && llm.ecartsSchema(schema, r).length === 0) return r;
     }
-    return llm.json({ config, system, prompt, schema, nom: 'equipe', gratuit: true });
+    // 11/12/2026 : le comité de 19 h 07 a eu ses avis et la vérification des faits, puis plus d'IA pour la rédaction en chef et la
+    // direction (limite par minute de l'IA gratuite) : le post a été jugé « absent » et rien n'est parti. On réessaie après une
+    // pause (la limite se libère en une minute), deux fois au plus.
+    let derniere;
+    for (const pause of [0, ...PAUSES_IA]) {
+      if (pause) await new Promise((r) => setTimeout(r, pause));
+      try { return await llm.json({ config, system, prompt, schema, nom: 'equipe', gratuit: true }); } catch (err) { derniere = err; }
+    }
+    throw derniere;
   };
 }
+export const PAUSES_IA = process.env.NODE_TEST_CONTEXT ? [0, 0] : [30e3, 65e3];
 
 // Résultats récents pour le comité (portée des 10 derniers posts mesurés).
 export function resultatsRecents() {

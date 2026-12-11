@@ -57,3 +57,10 @@ test('avertissements du 11/12/2026 écrits dans l\'historique', () => {
     assert.ok(m.historique.some((h) => h.le === '2026-12-11' && h.type === 'avertissement' && /il n’a pas fait son job/.test(h.texte)));
   }
 });
+
+test('comité : un appel d\'IA refusé (limite par minute) est réessayé après une pause, deux fois (11/12/2026)', async () => {
+  const { PAUSES_IA } = await import('../src/equipe-robot.mjs');
+  assert.equal(PAUSES_IA.length, 2);
+  const src = (await import('node:fs')).readFileSync(new URL('../src/equipe-robot.mjs', import.meta.url), 'utf8');
+  assert.match(src, /for \(const pause of \[0, \.\.\.PAUSES_IA\]\)/);
+});
