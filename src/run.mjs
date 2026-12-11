@@ -463,7 +463,10 @@ for (const j of jobs) {
     if ((etape === 'preparer' || etape === 'tout') && !dejaPret) {
       // 11/12/2026 (directeur : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir ») :
       // en passage automatique, le post prévu et d'autres formats sont préparés sans comité, puis le comité les examine tous et choisit.
-      const avecChoix = cible === 'auto' && !DRY && (config.equipe?.candidats ?? 3) > 1;
+      // Post prêt dont le directeur a ordonné la publication par écrit (« publication_ordonnee », 11/12/2026 : « allez, poste-la ! ») :
+      // publié tel quel, sans autre candidat ni comité (le directeur passe avant le comité).
+      const ordonne = j.slot.type === 'pret' && ordreDuDirecteur(j.slot.variante);
+      const avecChoix = cible === 'auto' && !DRY && !ordonne && (config.equipe?.candidats ?? 3) > 1;
       COMITE_DIFFERE = avecChoix;
       try {
       try { await prepare(j.slot, j.now, id); }
@@ -498,6 +501,11 @@ for (const j of jobs) {
 if (echecs.length) die(`Échec : ${echecs.join(', ')}`);
 
 // --- Préparation ------------------------------------------------------------
+
+// Ordre écrit du directeur de publier un post prêt (publication.json « publication_ordonnee ») : renvoie sa phrase, sinon ''.
+function ordreDuDirecteur(variante) {
+  try { const m = JSON.parse(readFileSync(path.join(ROOT, 'media', 'posts-prets', String(variante || '').replace(/[^a-z0-9-]/gi, ''), 'publication.json'), 'utf8')); return m.valide === true && typeof m.publication_ordonnee === 'string' && m.publication_ordonnee.length > 10 ? m.publication_ordonnee : ''; } catch { return ''; }
+}
 
 // Post de media/<id>/ préparé le même jour (heure de Paris) et approuvé par le comité : renvoie l'heure de préparation, sinon ''.
 function dejaPrepare(id, now) {
@@ -1122,7 +1130,9 @@ async function prepare(slot, now, id) {
   // Comité marketing (directeur, 10/12/2026 : « chaque post doit être critiqué par une équipe complète de marketing avant chaque
   // publication ; chaque chose devra être validée par mes responsables ») : avis, vérification des faits, débat, décision
   // (src/equipe.mjs, equipe/CHARTE.md). Refusé ou comité impossible à réunir : rien n'est écrit, le format de secours est essayé.
-  if (COMITE_DIFFERE) out.comite = { decision: 'en_attente', motif: 'candidat : le comité examine tous les posts préparés puis choisit' };
+  const ordre = slot.type === 'pret' ? ordreDuDirecteur(slot.variante) : '';
+  if (ordre) { out.comite = { decision: 'valide', motif: `publication ordonnée par le directeur : ${ordre}`, le: new Date().toISOString() }; out.prepare_le = new Date().toISOString(); console.log(`[${id}] publication ordonnée par le directeur : pas de comité.`); }
+  else if (COMITE_DIFFERE) out.comite = { decision: 'en_attente', motif: 'candidat : le comité examine tous les posts préparés puis choisit' };
   else if (!DRY) {
     const { comiteAvantPublication } = await import('./equipe-robot.mjs');
     const d = await comiteAvantPublication({ ...out, id }, dir, { config });
