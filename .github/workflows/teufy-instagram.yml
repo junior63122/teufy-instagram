@@ -317,6 +317,8 @@ jobs:
       - name: Réunion de l'équipe marketing (lundi) et questions tranchées par le comité
         if: always() && (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire'))
         continue-on-error: true
+        # 11/12/2026 : une réunion de 30 min et plus a bloqué la file du robot (post d'Ornella en retard). Plafond : la suite au passage suivant.
+        timeout-minutes: 12
         run: |
           node src/run.mjs equipe --si-lundi || exit 0
           git config user.name "teufy-bot"
