@@ -1,6 +1,70 @@
 {
-  "maj": "2026-12-04T15:12:57.068Z",
+  "maj": "2026-12-11T13:33:33.150Z",
   "evenements": [
+    {
+      "source": "eventbrite",
+      "name": "Travel Party",
+      "start": "2026-12-17T18:00:00.000Z",
+      "end": "2026-12-17T19:00:00.000Z",
+      "venue": "Restaurant L'Atmosphère Montpellier",
+      "city": "Montpellier",
+      "address": "90 Rue de Galata 34000 Montpellier",
+      "url": "https://www.eventbrite.com/e/billets-travel-party-2006404468777",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199563950%2F3023417696230%2F1%2Foriginal.20261210-171901?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=98071124076ff0a0adf7e348060ad196",
+      "price": 0,
+      "tags": [],
+      "description": "Envie de voyager moins cher ? Travel Party jeudi 17 décembre à 19h à l’Atmosphère à Montpellier. Entrée gratuite, réserve ta place !",
+      "popularite": null,
+      "texte_complet": "Et si ton prochain voyage te coûtait moins cher que prévu ?\nDécouvre une nouvelle façon de voyager lors de notre Travel Party !\nJeudi 17 décembre à 19h\nL'Atmosphère, Montpellier\nEntrée 100 % gratuite !\nUne soirée qui pourrait changer ta façon de voyager !\nInfos et réservations via Eventbrite.",
+      "confiance": 0.9,
+      "verifie": true,
+      "instagram": []
+    },
+    {
+      "source": "eventbrite",
+      "name": "Soirée après-ski:)",
+      "start": "2026-12-16T18:00:00.000Z",
+      "end": "2026-12-16T22:00:00.000Z",
+      "venue": "Condé Toulouse",
+      "city": "Toulouse",
+      "address": "18 Avenue Raymond Badiou 31300 Toulouse",
+      "url": "https://www.eventbrite.fr/e/soiree-apres-ski-tickets-2005267477004",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198524676%2F2698702644301%2F1%2Foriginal.20261123-112613?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ecfbf60e7e87d13edb65b7b3292011b",
+      "price": 0,
+      "tags": [],
+      "description": "Rendez-vous le 16 décembre pour la soirée après-ski de Condé, histoire de faire la fête avant les vacances. Venez nombreux",
+      "popularite": null,
+      "texte_complet": "🎿❄️ L'APRÈS-SKI débarque chez Condé\nAvant de chausser les skis (ou de profiter des vacances), on vous donne rendez-vous le mercredi 16 décembre, de 19h à 23h !\nSortez vos meilleures tenues d'après-ski etvenez nombreux fêter l'arrivée des vacances à Condé ! Au programme : karaoké, musique, danse et bonne humeur :)\nL'occasion parfaite de se retrouver, de décompresser après cette période de cours et de fêter ensemble l'arrivée de l'hiver.\nAlors, prêts à faire chauffer la piste ? On compte sur vous :)\n📅 16 décembre | 🕖 19h – 23h | 📍 Campus Condé",
+      "confiance": 0.9,
+      "verifie": true,
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "eventbrite.fr",
+          "url": "https://www.eventbrite.fr/e/soiree-apres-ski-tickets-2005267477004",
+          "prix": 0
+        }
+      ]
+    },
+    {
+      "source": "eventbrite",
+      "name": "Soirée Spectacle \"Le Mini Arte Show\"",
+      "start": "2026-12-15T19:30:00.000Z",
+      "end": "2026-12-15T21:30:00.000Z",
+      "venue": "Salle Le CAP",
+      "city": "Toulouse",
+      "address": "75 Cours Rosalind Franklin 31400 Toulouse",
+      "url": "https://www.eventbrite.fr/e/soiree-spectacle-le-mini-arte-show-tickets-2006117550597",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199402305%2F485475726133%2F1%2Foriginal.20261208-115734?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7c5d95c64794010322278868915128eb",
+      "price": 0,
+      "tags": [],
+      "description": "Une soirée en guise de clôture de ce premier semestre d’ateliers de pratiques artistiques.",
+      "popularite": null,
+      "texte_complet": "Bientôt la fin du semestre : période idéale pour un concentré culturel à la salle Le CAP !\nAu programme : de la musique, de l'impro et des morceaux revisités par la chorale rock !\nSur la scène, une violoniste étudiante artiste lance la soirée. Pauline Mangin-Rodriguez, étudiante en Sciences de la Vie, poursuit sa formation artistique au Conservatoire de Toulouse. Et pour cette saison 26/27, elle a réussi le concours d'entrée à l'Orchestre Français des Jeunes.\nL’atelier «Face au public» et la Chorale Rock se partagent ensuite le programme de cette soirée.\nCertains sauront nous prouver que oui, ils et elles savent maintenant s'exprimer et improviser devant vous, cher public !\nD'autres donneront une interprétation toute particulière de deux (ou trois !) incontournables du répertoire rock et 100% féminin !\nEt \"les plus pro\" donneront un aperçu de la maîtrise de leur art !\nNos étudiantes et étudiants ont du talent. Qui en doute encore ?",
+      "confiance": 0.9,
+      "verifie": true,
+      "instagram": []
+    },
     {
       "source": "eventbrite",
       "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
@@ -27,73 +91,6 @@
       ]
     },
     {
-      "source": "eventbrite",
-      "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
-      "start": "2026-12-04T18:00:00.000Z",
-      "end": "2026-12-04T20:30:00.000Z",
-      "venue": "Kyriad Montpellier Centre-Antigone",
-      "city": "Montpellier",
-      "address": "890 Avenue Jean Mermoz 34000 Montpellier",
-      "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197858500%2F3012762233479%2F1%2Foriginal.20261112-170359?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=638c4c6cb8b40c32353a2c890c34081d",
-      "price": 0,
-      "tags": [],
-      "description": "A Christmas night in person for students and beginners.",
-      "popularite": null,
-      "confiance": 0.9,
-      "verifie": true,
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "eventbrite.com",
-          "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-          "prix": 0
-        }
-      ]
-    },
-    {
-      "source": "eventbrite",
-      "name": "Soirée après-ski:)",
-      "start": "2026-12-16T18:00:00.000Z",
-      "end": "2026-12-16T22:00:00.000Z",
-      "venue": "Condé Toulouse",
-      "city": "Toulouse",
-      "address": "18 Avenue Raymond Badiou 31300 Toulouse",
-      "url": "https://www.eventbrite.fr/e/soiree-apres-ski-tickets-2005267477004",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198524676%2F2698702644301%2F1%2Foriginal.20261123-112613?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ecfbf60e7e87d13edb65b7b3292011b",
-      "price": 0,
-      "tags": [],
-      "description": "Rendez-vous le 16 décembre pour la soirée après-ski de Condé, histoire de faire la fête avant les vacances. Venez nombreux",
-      "popularite": null,
-      "confiance": 0.9,
-      "verifie": true,
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Hortense De Beauharnais All Night Long",
-      "start": "2026-12-05T22:59:00.000Z",
-      "venue": "DIEZE WAREHOUSE",
-      "city": "Montpellier",
-      "address": "",
-      "url": "https://shotgun.live/events/hortense-de-beauharnais-all-night-long-dieze-warehouse",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Hortense_ANL_Dieze_05-12-26_BILLETTERIE_1920x1080_hfbdfs.png",
-      "price": 10.99,
-      "tags": [
-        "Techno",
-        "Hard Bounce",
-        "Hard Trance"
-      ],
-      "description": "",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.8,
-      "accroche": "Marathon sonore en all night long par Hortense De Beauharnais au Dieze Warehouse.",
-      "instagram": []
-    },
-    {
       "source": "web",
       "source_site": "Shotgun",
       "name": "Marta + Baby Berserk + Dab Rozer ... Bazr Festival",
@@ -116,7 +113,8 @@
       "verifie": true,
       "buzz": 0.75,
       "accroche": "Le festival BAZR s'installe au Dancing avec un line-up hybride rock et techno.",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -142,31 +140,8 @@
       "verifie": true,
       "buzz": 0.75,
       "accroche": "Deuxième soirée du BAZR avec Fulu Miziki, Il Est Vilaine et Sarra Wild.",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "InfoConcert",
-      "name": "47Ter",
-      "start": "2026-12-05T19:30:00.000Z",
-      "venue": "El Mediator",
-      "city": "Perpignan",
-      "address": "",
-      "url": "https://www.infoconcert.com/salle/el-mediator---theatre-de-l-archipel---le-grenat---le-carre-a-perpignan-1327/concerts.html",
-      "image": "",
-      "price": 30.2,
-      "tags": [
-        "rap",
-        "hip-hop",
-        "pop"
-      ],
-      "description": "",
-      "public_cible": 0.9,
-      "confiance": 0.75,
-      "verifie": false,
-      "buzz": 0.75,
-      "accroche": "47Ter en concert au Mediator un samedi soir, de quoi chanter tous les refrains",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -189,7 +164,8 @@
       "verifie": false,
       "buzz": 0.5,
       "accroche": "Les tubes de Coldplay et Imagine Dragons revisités à la bougie",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -213,7 +189,8 @@
       "verifie": true,
       "buzz": 0.7,
       "accroche": "Piche débarque au Mediator pour un samedi rap et drag pop",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -236,13 +213,14 @@
       "verifie": true,
       "buzz": 0.75,
       "accroche": "Rim'K en concert au Mediator, un vendredi rap avant les fêtes",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
       "source_site": "fest.fr",
       "name": "XMAS ELECTRO",
-      "start": "2026-12-12T00:00:00.000Z",
+      "start": "2026-12-12T22:59:00.000Z",
       "venue": "Théâtre Minotaure",
       "city": "Béziers",
       "address": "",
@@ -259,7 +237,9 @@
       "verifie": false,
       "buzz": 0.6,
       "accroche": "Soirée électro de Noël au Minotaure, 10 € avec une conso incluse.",
-      "instagram": []
+      "instagram": [],
+      "heure_inconnue": true,
+      "styles_web": true
     },
     {
       "source": "web",
@@ -281,7 +261,8 @@
       "verifie": false,
       "buzz": 0.55,
       "accroche": "Benjamin Biolay en tournée, escale au Zinga Zanga.",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -304,7 +285,8 @@
       "verifie": true,
       "buzz": 0.55,
       "accroche": "Konpa Nwèl au Baia Club, stage konpa-gouyad avant Noël",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -327,29 +309,8 @@
       "verifie": true,
       "buzz": 0.55,
       "accroche": "Kompassion et Solution Gouyad réunis à l'Urban Lab",
-      "instagram": []
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Jwles",
-      "start": "2026-12-04T18:30:00.000Z",
-      "venue": "Le Rex de Toulouse",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://shotgun.live/en/venues/le-rex-de-toulouse",
-      "image": "",
-      "price": 20,
-      "tags": [
-        "rap"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.75,
-      "verifie": false,
-      "buzz": 0.65,
-      "accroche": "Jwles en concert au Rex de Toulouse",
-      "instagram": []
+      "instagram": [],
+      "styles_web": true
     }
   ]
 }

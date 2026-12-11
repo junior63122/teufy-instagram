@@ -10940,5 +10940,56 @@
    "nom": "Taxi Cannes VTC Driver | RYSE Cab",
    "m": 293
   }
+ },
+ "43.55219,7.01228": {
+  "le": "2026-12-11T13:38:34.867Z",
+  "parkings": [
+   {
+    "nom": "Parking Pantiero",
+    "type": "underground",
+    "payant": true,
+    "m": 196
+   },
+   {
+    "nom": "Suquet-Forville",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 214
+   },
+   {
+    "nom": "Place des Orangers",
+    "type": "",
+    "payant": null,
+    "m": 355
+   }
+  ],
+  "transports": [
+   {
+    "nom": "La Ferrage",
+    "type": "bus",
+    "m": 106,
+    "lignes": ""
+   },
+   {
+    "nom": "Hôtel de Ville",
+    "type": "bus",
+    "m": 111,
+    "lignes": "21"
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 657,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Mistral",
+   "m": 197
+  },
+  "taxi": {
+   "nom": "Palais",
+   "m": 369
+  }
  }
 }

@@ -1,5 +1,5 @@
 {
- "le": "2026-12-11T13:17:23.062Z",
+ "le": "2026-12-11T13:37:16.939Z",
  "jours": [
   {
    "date": "2026-12-11",
@@ -13,9 +13,23 @@
      "suite": false,
      "fait": false,
      "lien": null
+    },
+    {
+     "id": "pret-2026-12-11-grande-vadrouille-suite",
+     "type": "pret",
+     "variante": "2026-12-11-grande-vadrouille",
+     "heure": "19 h 07",
+     "suite": true,
+     "fait": false,
+     "lien": null
     }
    ],
    "stories": [
+    {
+     "heure": "21 h",
+     "type": "pret-vadrouille-annonce",
+     "cle": null
+    },
     {
      "heure": "16 h",
      "type": "soirees",
@@ -162,6 +176,11 @@
    ],
    "stories": [
     {
+     "heure": "19 h",
+     "type": "pret-vadrouille-rappel",
+     "cle": null
+    },
+    {
      "heure": "16 h",
      "type": "soirees",
      "cle": null
@@ -262,6 +281,11 @@
    "pause": null,
    "publications": [],
    "stories": [
+    {
+     "heure": "16 h",
+     "type": "pret-vadrouille-jour-j",
+     "cle": null
+    },
     {
      "heure": "16 h",
      "type": "soirees",
