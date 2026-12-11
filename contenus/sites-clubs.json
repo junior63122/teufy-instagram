@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T07:21:45.505Z",
+ "maj": "2026-12-11T20:24:04.839Z",
  "evenements": [],
  "sites": {
   "https://nikkibeach.com/monte-carlo/": {
@@ -7,9 +7,23 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
+   "lieu": "Club Le Magot (BOKA Club)",
+   "erreur": "fetch failed"
+  },
   "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
    "lieu": "Gustave",
    "pages": 2,
+   "soirees": 0
+  },
+  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
+   "lieu": "Doppio Malto",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.lescavesduroy.com": {
+   "lieu": "Les Caves du Roy",
+   "pages": 1,
    "soirees": 0
   },
   "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
@@ -17,22 +31,17 @@
    "pages": 4,
    "soirees": 0
   },
-  "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
-   "lieu": "Club Le Magot (BOKA Club)",
-   "erreur": "fetch failed"
+  "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
+   "lieu": "Club Discothèque",
+   "erreur": "HTTP 403"
   },
-  "https://www.lescavesduroy.com": {
-   "lieu": "Les Caves du Roy",
+  "https://www.club55.fr": {
+   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
    "lieu": "La Vague",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.club55.fr": {
-   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
