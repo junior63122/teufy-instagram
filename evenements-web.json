@@ -7,6 +7,144 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram",
+      "name": "Honey Club – SHAFRO Friday",
+      "start": "2026-12-10T23:00:00.000Z",
+      "venue": "Honey Club – 5 avenue Georges Gallice, Juan-les-Pins",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dgxvgpeov6R/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/951279960_18114093779255127_2480291942990550476_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qZqgC5U0WBEQ7kNvwE63PBM&_nc_oc=AdrhsMHph-laOlWRBeYOSy6Z5CkZ5eGygF632bgZ7-EUl9waFPEjXiVHcHxPldjyVnE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hKyJ0koopDBT0O5-_z0IjA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbhiZ-txGJ3Kzyb2a9LoTQBeWbeMa50h1Tuen8YYUIfA&oe=6B2176F8",
+      "price": 0,
+      "tags": [
+        "Afro",
+        "Shatta",
+        "Urbain"
+      ],
+      "description": "Venez vibrer sur les beats de Shafro et DJ Abi. La soirée commence à minuit et se poursuit jusqu’à 6 h du matin. Entrée gratuite pour les filles avant 00h30. Le club se trouve sur la promenade de Juan‑les‑Pins, à l’adresse 5 avenue Georges Gallice. Le thème est Afro‑Shatta‑Urbain, idéal pour les 17‑30 ans qui cherchent une ambiance électrisante.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Line‑up confirmé, club réputé, entrée gratuite pour filles.",
+      "accroche": "Shafro débarque à Juan‑les‑Pins avec DJ Abi pour une nuit 100 % Afro, Shatta & Urbain.",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Honey Club X Shafro - France Tour",
+      "start": "2026-12-11T22:59:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944710131_18113854847255127_5035287038178449710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MuVJVCts8MUQ7kNvwF6sBJG&_nc_oc=AdqfwIuc7_B_kUSsy60OA9KNNVy4A32tZN1rj37GTzZW7fbYnju13kkQcL640Dlzr10&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZEH-bwPo5iRshUI1H5UkpA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVnPznxqedJbBcqRyEktS759R3Z9fwDiUVal1zPb3aFqA&oe=6B1CF1D0",
+      "price": 10,
+      "tags": [
+        "afro",
+        "afrobeat",
+        "shatta",
+        "dancehall",
+        "Afro",
+        "Afrobeat",
+        "Shatta",
+        "House",
+        "Urbain"
+      ],
+      "description": "Le phénomène national Shafro fait escale au Honey Club pour une nuit explosive mêlant shatta caribéen, dancehall et afrobeats. Les DJs officiels de la tournée viennent enflammer le club pour faire danser les foules jusqu'à 05h00 du matin. Coup d'envoi dès 23h59 à Juan-les-Pins. Entrée club accessible à 10 euros avec contrôle de majorité.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.77,
+      "buzz_raison": "Tournée nationale Shafro très populaire chez les 18-25 ans.",
+      "accroche": "L'étape officielle du Shafro France Tour pose ses valises à Juan-les-Pins.",
+      "instagram": [
+        "honeyclub_juanlespins",
+        "honeyclubnice",
+        "honeyclubjuanlespins"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Shotgun",
+        "instagram"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
+      "styles_web": true,
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/951279960_18114093779255127_2480291942990550476_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qZqgC5U0WBEQ7kNvwE63PBM&_nc_oc=AdrhsMHph-laOlWRBeYOSy6Z5CkZ5eGygF632bgZ7-EUl9waFPEjXiVHcHxPldjyVnE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hKyJ0koopDBT0O5-_z0IjA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbhiZ-txGJ3Kzyb2a9LoTQBeWbeMa50h1Tuen8YYUIfA&oe=6B2176F8"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram",
+      "name": "Skyfall – Casino Royal New Year’s Eve 2027",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Skyfall – 21 boulevard de la République, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgxdWVSAKts/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944889845_18653510503063907_1089644160736117296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=eahCUzwrM28Q7kNvwEwzTd2&_nc_oc=Adr6t9GRyPASJB38tDHCPnfLaz1m_G7GvHiREkvS18a8NQ_LD5IGDSQlZHIrEXZBDMg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WIdk2w5R5izhdxNL7QL9JQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVShnfjP8ya8n-CdzBAMT7cEbsvHZC-zrqPlNQgG_FBEQ&oe=6B21703B",
+      "price": null,
+      "tags": [
+        "Hip‑Hop",
+        "House",
+        "Hip-Hop"
+      ],
+      "description": "Le jeudi 31 Décembre, Skyfall Cannes organise le Casino Royal New Year’s Eve 2027. La soirée commence à 23 h et se termine à 5 h. Hosted by Enicay X Kikache, le set mêle Hip‑Hop et House. Dress code chic, strict door policy. Le club se trouve au 21 boulevard de la République, Cannes. L’événement promet une ambiance de luxe et de fête, idéale pour les 17‑30 ans à la recherche d’une soirée inoubliable.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Nouvelle édition, DJ réputé, thème luxe, date de fin d’année.",
+      "accroche": "Skyfall Cannes vous plonge dans un univers glamour et luxe pour célébrer le passage à 2027.",
+      "instagram": [
+        "skyfallinkingdom"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "offres": [],
+      "sources_sites": [
+        "instagram",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944889845_18653510503063907_1089644160736117296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eahCUzwrM28Q7kNvwEwzTd2&_nc_oc=Adr6t9GRyPASJB38tDHCPnfLaz1m_G7GvHiREkvS18a8NQ_LD5IGDSQlZHIrEXZBDMg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XnQcm2r80ayJmMnz1X02lg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXX1YRZdxLlBGsLO00TjrzrO0evvIDpq2yqQo6ESCsBqA&oe=6B21703B"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Crazy Circus – Le Réveillon de Tous les Excès",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Le Swing",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgxpuSfjeh3/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946721626_18121760972321373_5598285675164727347_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fobmpNkDIIYQ7kNvwHCtazA&_nc_oc=Adq28emxrEWjeaCWJhXsEzc_hsg0BcQpqt7JNXzuR2TquEvw1MI9RwCDtdXISkFdnN4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=3S6T9VTqbaiTAPm4v5v-Dg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGlm9KoDu0gvVtM_cmacAeHoE8ncMfn034TyFbgZh2Hg&oe=6B21952A",
+      "price": null,
+      "tags": [],
+      "description": "Le 31 décembre, Le Swing se transforme en chapiteau extraordinaire pour un réveillon de la Saint‑Sylvestre mêlant cabaret, cirque et paillettes. Deux artistes flamboyantes, La Dame Oclès et Darcy, animent la soirée, tandis qu’un dîner en cinq actes propose amuse‑bouche, canard confit, saumon à l’oseille et desserts aux trois chocolats. Ambiance glamour, décor féérique et musique électro‑pop promettent une nuit inoubliable pour les 18‑30 ans, avec un dress‑code chic et l’accès réservé aux adultes uniquement.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Nouvelle édition du réveillon au Swing, artistes exclusifs, date du 31 déc, forte visibilité Instagram.",
+      "accroche": "Crazy Circus – le réveillon de la Saint‑Sylvestre au Swing, glamour et cirque sous les projecteurs.",
+      "instagram": [
+        "le.swingnice"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Trafalbar Techno Session – Vieux Nice",
       "start": "2026-12-18T19:00:00.000Z",
@@ -588,55 +726,6 @@
       "offres_verifiees": [
         "https://www.highclub.fr/agenda/soiree-etudiante/"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Honey Club X Shafro - France Tour",
-      "start": "2026-12-11T22:59:00.000Z",
-      "venue": "Honey Club",
-      "city": "Juan-les-Pins",
-      "address": "",
-      "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944710131_18113854847255127_5035287038178449710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MuVJVCts8MUQ7kNvwF6sBJG&_nc_oc=AdqfwIuc7_B_kUSsy60OA9KNNVy4A32tZN1rj37GTzZW7fbYnju13kkQcL640Dlzr10&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZEH-bwPo5iRshUI1H5UkpA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVnPznxqedJbBcqRyEktS759R3Z9fwDiUVal1zPb3aFqA&oe=6B1CF1D0",
-      "price": 10,
-      "tags": [
-        "afro",
-        "afrobeat",
-        "shatta",
-        "dancehall",
-        "Afro",
-        "Afrobeat",
-        "Shatta",
-        "House"
-      ],
-      "description": "Le phénomène national Shafro fait escale au Honey Club pour une nuit explosive mêlant shatta caribéen, dancehall et afrobeats. Les DJs officiels de la tournée viennent enflammer le club pour faire danser les foules jusqu'à 05h00 du matin. Coup d'envoi dès 23h59 à Juan-les-Pins. Entrée club accessible à 10 euros avec contrôle de majorité.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.77,
-      "buzz_raison": "Tournée nationale Shafro très populaire chez les 18-25 ans.",
-      "accroche": "L'étape officielle du Shafro France Tour pose ses valises à Juan-les-Pins.",
-      "instagram": [
-        "honeyclub_juanlespins",
-        "honeyclubnice",
-        "honeyclubjuanlespins"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun",
-        "instagram"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
       "styles_web": true
     },
     {
@@ -5192,6 +5281,6 @@
       "lien_verifie": "https://directoprod.com"
     }
   ],
-  "maj_instagram": "2026-12-11T07:39:46.684Z",
+  "maj_instagram": "2026-12-11T08:18:19.291Z",
   "echec_web": "2026-12-11T07:17:52.391Z"
 }

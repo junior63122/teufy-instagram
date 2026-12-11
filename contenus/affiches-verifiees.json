@@ -11524,5 +11524,45 @@
   "commun": [
    "platurne"
   ]
+ },
+ "v2|03b1d8baf68e": {
+  "ok": false,
+  "le": "2026-12-11T08:19:41.100Z",
+  "nom": "Honey Club X Shafro - France Tour",
+  "lu": {
+   "titre": "HONEY Club",
+   "dates": [
+    "2026-11-12",
+    "2026-12-12"
+   ],
+   "artistes": [
+    "DJ ABI",
+    "DJ SHAYLAN",
+    "DJ GIANNI"
+   ],
+   "lieu": "HONEY Club"
+  },
+  "commun": [
+   "honey"
+  ]
+ },
+ "v2|537d442c9742": {
+  "ok": true,
+  "le": "2026-12-11T08:19:48.826Z",
+  "nom": "Skyfall – Casino Royal New Year’s Eve 2027",
+  "lu": {
+   "titre": "CASINO ROYAL",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "ENICAY X KIKACHE"
+   ],
+   "lieu": "21 BOULEVARD DE LA RÉPUBLIQUE"
+  },
+  "commun": [
+   "casino",
+   "royal"
+  ]
  }
 }
