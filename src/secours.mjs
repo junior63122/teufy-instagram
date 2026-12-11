@@ -17,7 +17,7 @@ export function genresDuJour(dossierMedia, jour, saufId) {
   const g = new Set();
   if (!existsSync(dossierMedia)) return g;
   for (const d of readdirSync(dossierMedia)) {
-    if (d === saufId) continue;
+    if (d === saufId || /--choix\d+$/.test(d)) continue; // candidats du comité (11/12/2026) : pas encore choisis
     try { const p = JSON.parse(readFileSync(path.join(dossierMedia, d, 'publication.json'), 'utf8')); if (p.date === jour && p.type) g.add(p.type); } catch { /* pas de publication dans ce dossier */ }
   }
   return g;

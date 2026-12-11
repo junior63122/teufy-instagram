@@ -207,3 +207,17 @@ export async function revuePlanning({ effectif, ia, planning = {}, resultats = [
   const p = { id: 'planning', type: 'planning', titre: 'Planning de la semaine', legende: JSON.stringify(planning) };
   return deliberer(p, { effectif, ia, now, resultats });
 }
+
+// Choix entre plusieurs posts préparés (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve
+// jamais sans rien à choisir »). Seuls les posts approuvés (« valide ») peuvent gagner. Classement : un post prêt validé par le
+// directeur (type « pret ») passe devant ; puis le plus de voix (publier = 1, corriger = 0,5, refuser = -1, rapporté au nombre de
+// votants) ; à égalité, le post prévu au planning, puis l'ordre de préparation.
+export function voixDe(d = {}) {
+  const v = d.votes || {}; const n = (v.publier || 0) + (v.corriger || 0) + (v.refuser || 0);
+  return n ? +(((v.publier || 0) + 0.5 * (v.corriger || 0) - (v.refuser || 0)) / n).toFixed(3) : 0;
+}
+export function choisirCandidat(candidats = []) {
+  const ok = candidats.map((c, rang) => ({ ...c, rang, voix: voixDe(c.decision_comite) })).filter((c) => c.decision_comite?.decision === 'valide');
+  ok.sort((a, b) => (b.pub?.type === 'pret') - (a.pub?.type === 'pret') || b.voix - a.voix || (b.prevu === true) - (a.prevu === true) || a.rang - b.rang);
+  return ok[0] || null;
+}

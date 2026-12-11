@@ -2,7 +2,8 @@
 
 Version 1, 10/12/2026. Rédigée par le comité de direction simulé (skill `entreprise-teufy`), d'après la source de vérité
 (`source-de-verite/projets/teufy/`), `CLAUDE.md` et les chiffres réels du compte (`ANALYSE-ENGAGEMENT.md`).
-Statut : **proposée au CEO**. Tout ce qui est marqué « hypothèse » reste à valider ; rien ici n'est publiable tel quel
+Statut : **validée par le CEO le 11/12/2026** (promesse, ennemi, chiffre roi ; Teufy est un guide, la source de vérité a raison).
+Les personas marqués « hypothèse » restent à vérifier ; rien ici n'est publiable tel quel
 sans passer par les règles de la source de vérité (chiffres `publiable: true`, affirmations `prouvee`).
 
 ## 0. Ce qu'est Teufy aujourd'hui (et ce qu'elle n'est pas)
@@ -132,9 +133,13 @@ réellement achetés (la vente a lieu chez la billetterie).
   « Billets » est mesuré, lié à l'action, et parle aux organisateurs. Retenu : clics « Billets ».
 - **Hélène (app)** : pas de pilier « télécharge l'appli » avant la refonte de 2027 ; d'accord à l'unanimité.
 
-## 9. Décisions demandées au CEO
+## 9. Décisions du CEO (11/12/2026)
 
-1. Valider la promesse, l'ennemi (« l'info fausse ») et le chiffre roi (clics « Billets » par mois).
-2. Donner la valeur de départ des clics « Billets » (tableau de bord GoatCounter) et un objectif.
-3. Fournir le logo officiel (SVG).
-4. Confirmer que Teufy reste un guide avec liens vers les billetteries (et non une billetterie) jusqu'à la refonte de 2027.
+1. Teufy est un guide des soirées avec liens vers les billetteries : « c'est la source de vérité qui a raison ».
+2. Promesse, ennemi (« l'info fausse ») et chiffre roi (clics « Billets » par mois) : validés.
+3. Valeur de départ des clics « Billets » : le CEO ne l'a pas. À relever par Claude dès qu'un accès en lecture au tableau de bord
+   GoatCounter existe (jeton d'API en lecture, à créer dans GoatCounter) ; d'ici là, pas d'objectif chiffré.
+4. Logo officiel : le CEO ne l'a pas. On garde le logotype texte « Teufy » du site (Bricolage Grotesque) ; à vectoriser en SVG
+   par la direction artistique, puis à soumettre au CEO.
+5. Publication : « tu peux publier, mais le comité contrôle de toute façon » ; et « prépare toujours plusieurs posts afin que le
+   comité ne se retrouve jamais sans rien à choisir » : 3 posts préparés à chaque passage, le comité choisit parmi les approuvés.

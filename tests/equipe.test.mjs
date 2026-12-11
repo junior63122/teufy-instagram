@@ -92,3 +92,50 @@ test('RH : avertissement, suspension, licenciement avec remplaçant, primes', ()
   assert.equal(b.statut, 'licencie');
   assert.ok(j2.some((x) => x.type === 'embauche'));
 });
+
+// Directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir ».
+test('choix : seul un post approuvé gagne ; le plus de voix, le post prévu à égalité, un post prêt du directeur devant', async () => {
+  const { choisirCandidat, voixDe } = await import('../src/equipe.mjs');
+  const d = (decision, publier, corriger, refuser) => ({ decision, votes: { publier, corriger, refuser } });
+  assert.equal(voixDe(d('valide', 4, 0, 0)), 1);
+  assert.equal(voixDe(d('valide', 2, 2, 0)), 0.75);
+  const c = [{ id: 'prevu', prevu: true, pub: { type: 'incontournables' }, decision_comite: d('valide', 3, 1, 0) },
+    { id: 'a--choix1', pub: { type: 'bonplan' }, decision_comite: d('valide', 4, 0, 0) },
+    { id: 'a--choix2', pub: { type: 'guide' }, decision_comite: d('refuse', 6, 0, 0) }];
+  assert.equal(choisirCandidat(c).id, 'a--choix1', 'le plus de voix gagne');
+  c[1].decision_comite = d('valide', 3, 1, 0);
+  assert.equal(choisirCandidat(c).id, 'prevu', 'à égalité, le post prévu');
+  assert.equal(choisirCandidat([c[2]]), null, 'un post refusé ne gagne jamais, même avec des voix');
+  assert.equal(choisirCandidat([{ ...c[0], pub: { type: 'pret' }, decision_comite: d('valide', 1, 3, 1) }, c[1]]).pub.type, 'pret');
+});
+
+test('choix : le comité examine chaque candidat et garde le meilleur approuvé', async () => {
+  const { comiteChoisir } = await import('../src/equipe-robot.mjs');
+  const vus = [];
+  const examiner = async (p) => { vus.push(p.id); return p.id === 'x--choix1' ? { decision: 'valide', votes: { publier: 5, corriger: 0, refuser: 0 } } : p.id === 'x' ? { decision: 'refuse', motif: 'fait non vérifié' } : { decision: 'absent' }; };
+  const r = await comiteChoisir([{ id: 'x', prevu: true, pub: { id: 'x' } }, { id: 'x--choix1', pub: { id: 'x--choix1', titre: 'Petits prix' } }, { id: 'x--choix2', pub: { id: 'x--choix2' } }], { examiner, ia: async () => ({}) });
+  assert.deepEqual(vus, ['x', 'x--choix1', 'x--choix2'], 'tous les posts sont examinés');
+  assert.equal(r.gagnant.id, 'x--choix1');
+  const r2 = await comiteChoisir([{ id: 'x', pub: { id: 'x' } }], { examiner: async () => ({ decision: 'refuse' }), ia: async () => ({}) });
+  assert.equal(r2.gagnant, null, 'aucun approuvé : rien n’est publié');
+});
+
+test('robot : plusieurs posts préparés à chaque passage automatique, choisis par le comité', () => {
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /const avecChoix = cible === 'auto' && !DRY && \(config\.equipe\?\.candidats \?\? 3\) > 1;/);
+  assert.match(run, /if \(avecChoix\) await choisirParComite\(j, id\);/);
+  assert.match(run, /if \(COMITE_DIFFERE\) out\.comite = \{ decision: 'en_attente'/);
+  assert.match(run, /if \(!res\.gagnant\) throw new Error\(`Comité marketing : aucun des/);
+  // Le post prévu passe par les mêmes secours qu'avant, sans sauter l'étape du choix (plus de « continue » dans ce bloc).
+  const bloc = run.slice(run.indexOf('const avecChoix'), run.indexOf('if (avecChoix) await choisirParComite'));
+  assert.doesNotMatch(bloc, /continue;/);
+});
+
+test('choix : les dossiers des candidats ne comptent pas comme genres déjà publiés', async () => {
+  const { genresDuJour } = await import('../src/secours.mjs');
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
+  const os = await import('node:os'); const path = await import('node:path');
+  const m = mkdtempSync(path.join(os.tmpdir(), 'choix-'));
+  for (const [d, type] of [['bonplan-x--choix1', 'bonplan'], ['guide-y', 'guide']]) { mkdirSync(path.join(m, d)); writeFileSync(path.join(m, d, 'publication.json'), JSON.stringify({ date: '2026-12-11', type })); }
+  assert.deepEqual([...genresDuJour(m, '2026-12-11', 'z')], ['guide']);
+});

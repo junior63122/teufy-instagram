@@ -34,12 +34,14 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   blanche ») : équipe de 176 personnages (`equipe/`, charte `equipe/CHARTE.md`, effectif `equipe/effectif.json`), joués par l'IA
   gratuite du robot (`src/equipe.mjs`, `src/equipe-robot.mjs`). Avant chaque post : avis individuels, vérification des faits par un
   journaliste, regard de la DA sur les vrais visuels, débat, validation par la rédaction en chef puis la direction marketing ; refus,
-  fait non vérifié ou comité impossible à réunir = **rien n'est publié** (format de secours, qui repasse devant le comité). Chaque lundi :
+  fait non vérifié ou comité impossible à réunir = **rien n'est publié** (le comité prend un autre des posts préparés, s'il en a approuvé un). Chaque lundi :
   bilan des avis d'après les résultats, salle de rédaction (propositions, critiques), revue du planning, veille, décisions RH
   (avertissement, suspension, licenciement et remplacement, primes, promotions). Claude dirige l'équipe : il lit `equipe/journal.md`
   et `equipe/reunions/` au contrôle quotidien et aux tâches du mardi et du vendredi, reprend les propositions retenues dans le
   planning, et peut embaucher, suspendre ou licencier lui-même (en l'écrivant dans l'historique du membre). Toujours dire que ce sont
-  des avis simulés, pas de vraies personnes. Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
+  des avis simulés, pas de vraies personnes. Toujours plusieurs posts préparés (3 par passage : le prévu et deux autres formats qui marchent), le comité choisit parmi
+  les approuvés (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir » ;
+  « tu peux publier mais le comité contrôle de toute façon »). Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
   affiché seulement s'il est sur la fiche de la soirée (`stylesSurFiche`, `src/genres.mjs`) ; chaque image en ligne comparée à celle
   préparée après publication (`ecartImage`, `src/instagram.mjs`).
 - Site internet (teufyparty.com, généré par `src/site.mjs`) : à chaque modification importante, appliquer le

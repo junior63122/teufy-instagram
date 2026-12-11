@@ -41,8 +41,15 @@ pris, un défaut connu et ses sources de veille (`effectif.json`). Ils sont fait
 4. **Validation** : la rédaction en chef (exactitude), puis la direction marketing (test des 15 000 personnes).
 
 **Le post ne part pas** si : un fait n'est pas vérifié, la rédaction en chef ou la direction marketing refuse, la majorité
-vote contre après le débat, ou le comité ne peut pas se réunir (IA indisponible). Le robot essaie alors le format de secours,
-qui repasse devant le comité. Rien n'est publié sans validation, même en relançant à la main.
+vote contre après le débat, ou le comité ne peut pas se réunir (IA indisponible). Rien n'est publié sans validation, même en
+relançant à la main.
+
+**Toujours plusieurs posts à choisir** (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se
+retrouve jamais sans rien à choisir ») : à chaque passage automatique, le robot prépare le post prévu et jusqu'à deux autres
+formats qui marchent (petits prix, techno, liste des soirées ; `src/secours.mjs`), soit 3 posts (`config.equipe.candidats`).
+Le comité examine chacun, puis garde, parmi les posts approuvés, celui qui a le plus de voix (le post prévu à égalité ; un
+post prêt validé par le directeur passe devant s'il est approuvé). Aucun approuvé : rien n'est publié. Le choix est écrit
+dans `journal.md` et dans `publication.json` (`comite.choix`).
 
 Tout est écrit : `comites/AAAA-MM-JJ-<post>.json` (avis, débat, décision) et `journal.md` (une ligne par comité).
 

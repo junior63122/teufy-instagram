@@ -2,7 +2,7 @@
 // post, et réunion hebdomadaire (bilan des résultats, primes et sanctions, salle de rédaction, revue du planning, veille).
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, appendFileSync } from 'node:fs';
 import path from 'node:path';
-import { DOSSIER, lireEffectif, ecrireEffectif, deliberer, archiverComite, noterAvis, decisionsRH, nouveauMembre, salleDeRedaction, revuePlanning, disponibles } from './equipe.mjs';
+import { DOSSIER, lireEffectif, ecrireEffectif, deliberer, archiverComite, noterAvis, decisionsRH, nouveauMembre, salleDeRedaction, revuePlanning, disponibles, choisirCandidat, voixDe } from './equipe.mjs';
 
 const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
 const ROOT = path.resolve(DOSSIER, '..');
@@ -38,6 +38,21 @@ export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(con
   ecrireEffectif(effectif);
   appendFileSync(path.join(DOSSIER, 'journal.md'), `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · ${p.id} « ${p.titre || ''} » : **${d.decision}**${d.votes ? ` (pour ${d.votes.publier}, à corriger ${d.votes.corriger}, contre ${d.votes.refuser})` : ''} · ${String(d.motif || '').replace(/\s+/g, ' ').slice(0, 300)} · ${path.relative(ROOT, f)}\n`);
   return d;
+}
+
+// Plusieurs posts préparés : le comité examine chacun (dans l'ordre, l'IA gratuite a un quota par minute), puis garde le meilleur
+// approuvé (choisirCandidat). Chaque examen est archivé comme un comité ordinaire (equipe/comites/, journal.md).
+export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), now = new Date(), examiner = comiteAvantPublication } = {}) {
+  const res = [];
+  for (const c of candidats) {
+    let d;
+    try { d = await examiner(c.pub, c.dir, { config, ia, now }); } catch (err) { d = { decision: 'absent', motif: String(err.message || err).slice(0, 200) }; }
+    res.push({ ...c, decision_comite: d });
+  }
+  const g = choisirCandidat(res);
+  const resume = res.map((c) => ({ id: c.id, titre: c.pub?.titre || c.pub?.type || '', decision: c.decision_comite.decision, voix: voixDe(c.decision_comite), motif: c.decision_comite.motif }));
+  try { appendFileSync(path.join(DOSSIER, 'journal.md'), `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · choix entre ${res.length} posts : ${g ? `**${g.id}** « ${g.pub?.titre || ''} » retenu` : '**aucun approuvé, rien n’est publié**'} (${resume.map((r) => `${r.id} ${r.decision} ${r.voix}`).join(' ; ')})\n`); } catch { /* journal facultatif */ }
+  return { gagnant: g ? { id: g.id, ...g.decision_comite } : null, candidats: resume };
 }
 
 // --- Réunion hebdomadaire (chaque lundi, passage programmé) ------------------------------------------------------------

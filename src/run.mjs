@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto';
 //                debat, reel:weekend, reel:techno, reel:petits-prix
 // Options : --dry-run  --now=2026-11-09T12:00:00Z  --fixtures=tests/fixtures
 //           --quoi (affiche seulement la publication du jour)  --horaire (avec --quoi : attend l'heure apprise)
-import { readFile, writeFile, rm, mkdir, appendFile, readdir, copyFile } from 'node:fs/promises';
+import { readFile, writeFile, rm, mkdir, appendFile, readdir, copyFile, rename } from 'node:fs/promises';
 import { existsSync, copyFileSync, readFileSync, readdirSync, rmSync, mkdirSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
@@ -55,6 +55,7 @@ let VRAIE_COUV = false; // 08/12/2026 : couverture en vraie photo (pas d'étique
 let COUV_SECOURS = false; // couverture de reel tombée en secours (image de la vidéo) : signalée par l'auto-contrôle
 let MISE_COUV; // mise en page de la couverture de la publication en cours (null = à choisir ; undefined = hors publication)
 let ID_COUV = null; // créneau de la publication en cours : sa mise précédente est évitée (03/12/2026)
+let COMITE_DIFFERE = false; // 11/12/2026 : plusieurs posts préparés, le comité les examine ensemble puis choisit (choisirParComite)
 const AMORCE_PHOTOS = (() => { try { return JSON.parse(readFileSync(path.join(ROOT, 'contenus', 'photos-grille.json'), 'utf8')).amorce || []; } catch { return []; } })();
 const usedHere = new Set(); // débats / bons plans déjà pris dans ce lancement (aperçu du mois)
 const MODEL = buildModel();
@@ -432,25 +433,33 @@ for (const j of jobs) {
   const id = cible === 'mois' ? `${isoLocal(j.now)}-${slotId(j.slot)}` : slotId(j.slot);
   try {
     if (etape === 'preparer' || etape === 'tout') {
+      // 11/12/2026 (directeur : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir ») :
+      // en passage automatique, le post prévu et d'autres formats sont préparés sans comité, puis le comité les examine tous et choisit.
+      const avecChoix = cible === 'auto' && !DRY && (config.equipe?.candidats ?? 3) > 1;
+      COMITE_DIFFERE = avecChoix;
+      try {
       try { await prepare(j.slot, j.now, id); }
       catch (err) {
         // Jour sans IA disponible (crédit épuisé, panne) : plutôt que de ne rien publier, le carrousel des soirées
         // à venir, construit sans IA, part à la place du reel (même créneau, même identifiant pour l'historique).
         // Texte refusé par le contrôle : le carrousel des soirées (déjà contrôlé) part à la place.
-        if (cible === 'auto' && /Texte refusé|Post incohérent/.test(err.message) && j.slot.type !== 'incontournables') { console.error(`[${id}] ✗ ${err.message} → carrousel des soirées à la place.`); await prepareSecours(j, id, err); continue; }
+        if (cible === 'auto' && /Texte refusé|Post incohérent/.test(err.message) && j.slot.type !== 'incontournables') { console.error(`[${id}] ✗ ${err.message} → carrousel des soirées à la place.`); await prepareSecours(j, id, err); }
         // Carrousel Guide sans 3 adresses vérifiées : reel Flash à la place (le post sort toujours).
-        if (cible === 'auto' && ['guide', 'libre'].includes(j.slot.type) && /Guide/.test(err.message)) { console.error(`[${id}] ✗ ${err.message} → reel Flash à la place.`); await prepare({ type: 'reel', variante: 'flash' }, j.now, id); continue; }
-        if (cible === 'auto' && j.slot.type === 'reel' && /IA|Scénariste|reel écrit/i.test(err.message)) {
+        else if (cible === 'auto' && ['guide', 'libre'].includes(j.slot.type) && /Guide/.test(err.message)) { console.error(`[${id}] ✗ ${err.message} → reel Flash à la place.`); await prepare({ type: 'reel', variante: 'flash' }, j.now, id); }
+        else if (cible === 'auto' && j.slot.type === 'reel' && /IA|Scénariste|reel écrit/i.test(err.message)) {
           console.error(`[${id}] ✗ ${err.message} → format de secours sans IA (30/11/2026 : jamais deux fois le même genre le même jour).`);
           await prepareSecours(j, id, err);
-          continue;
-        }
+        } else {
         // Toute autre panne (bug, fichier abîmé…) : la publication du jour sort quand même (règle « les publications
         // passent toujours ») avec le premier format de secours qui se prépare, et l'erreur est signalée.
         if (cible !== 'auto' || /valid/i.test(err.message)) throw err;
         console.error(`::error::[${id}] préparation impossible : ${err.message}`);
         await prepareSecours(j, id, err);
+        }
       }
+      } catch (err) { if (!avecChoix) throw err; console.error(`[${id}] post prévu impossible (${err.message}) : le comité choisira parmi les autres.`); }
+      finally { COMITE_DIFFERE = false; }
+      if (avecChoix) await choisirParComite(j, id);
     }
     if (etape === 'publier' || etape === 'tout') await publishPrepared(id);
   } catch (err) {
@@ -461,6 +470,51 @@ for (const j of jobs) {
 if (echecs.length) die(`Échec : ${echecs.join(', ')}`);
 
 // --- Préparation ------------------------------------------------------------
+
+// Identifiant du créneau sans le suffixe des candidats (« incontournables-techno--choix2 » → « incontournables-techno »).
+function baseId(id) { return String(id).replace(/--choix\d+$/, ''); }
+
+// Choix par le comité (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien
+// à choisir ») : le post prévu est déjà dans media/<id>/ (ou absent s'il n'a pas pu se préparer) ; d'autres formats qui marchent
+// (src/secours.mjs) sont préparés dans media/<id>--choixN/, sans comité. Le comité examine chaque candidat (faits, avis, débat,
+// décision) ; parmi les posts approuvés, il garde celui qui a le plus de voix (le post prévu à égalité, et toujours un post prêt
+// validé par le directeur s'il est approuvé). Le gagnant prend la place de media/<id>/, les autres sont effacés. Aucun approuvé :
+// rien n'est publié.
+async function choisirParComite(j, id) {
+  const { secoursPossibles, genresDuJour, libelleSecours } = await import('./secours.mjs');
+  const { comiteChoisir } = await import('./equipe-robot.mjs');
+  const N = Math.max(2, config.equipe?.candidats ?? 3);
+  const lirePub = (d) => { try { return JSON.parse(readFileSync(path.join(MEDIA_DIR, d, 'publication.json'), 'utf8')); } catch { return null; } };
+  const candidats = [];
+  const prevu = lirePub(id);
+  if (prevu) candidats.push({ id, dossier: id, pub: prevu, prevu: true });
+  const deja = genresDuJour(MEDIA_DIR, jourParisDe(j.now), id);
+  if (prevu?.type) deja.add(prevu.type);
+  const autres = secoursPossibles(prevu ? { type: prevu.type, variante: prevu.variante } : j.slot, deja);
+  COMITE_DIFFERE = true;
+  try {
+    for (const sl of autres) {
+      if (candidats.length >= N) break;
+      const cid = `${id}--choix${candidats.length + 1}`;
+      try { await prepare(sl, j.now, cid); const pub = lirePub(cid); if (pub) candidats.push({ id: cid, dossier: cid, pub, format: libelleSecours(sl) }); }
+      catch (err) { console.error(`[${id}] candidat ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
+    }
+  } finally { COMITE_DIFFERE = false; }
+  console.log(`[${id}] ${candidats.length} post(s) préparé(s) pour le comité : ${candidats.map((c) => `« ${c.pub.titre || c.pub.type} »`).join(', ') || 'aucun'}`);
+  try {
+    if (!candidats.length) throw new Error('Comité marketing : aucun post à examiner (tous les formats ont échoué)');
+    const res = await comiteChoisir(candidats.map((c) => ({ ...c, pub: { ...c.pub, id: c.id }, dir: path.join(MEDIA_DIR, c.dossier) })), { config });
+    if (!res.gagnant) throw new Error(`Comité marketing : aucun des ${candidats.length} posts approuvé (${res.candidats.map((c) => `${c.id} ${c.decision}`).join(', ')})`);
+    const g = candidats.find((c) => c.id === res.gagnant.id);
+    if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }
+    const pub = { ...g.pub, id, comite: { decision: 'valide', motif: res.gagnant.motif, votes: res.gagnant.votes, le: res.gagnant.le, choix: res.candidats.map((c) => ({ id: baseId(c.id) === c.id ? c.id : c.id.replace(/^.*--/, ''), titre: c.titre, decision: c.decision, voix: c.voix })) } };
+    await writeFile(path.join(MEDIA_DIR, id, 'publication.json'), JSON.stringify(pub, null, 2));
+    console.log(`[${id}] le comité a choisi « ${pub.titre || pub.type} » parmi ${candidats.length} posts.`);
+  } finally {
+    for (const c of candidats) if (c.dossier !== id) await rm(path.join(MEDIA_DIR, c.dossier), { recursive: true, force: true });
+  }
+}
+
 
 // Formats de secours, dans l'ordre, sans IA : carrousel des soirées, puis vidéos déjà prêtes (spots, « Tague ton pote »).
 async function prepareSecours(j, id, erreur) {
@@ -481,7 +535,7 @@ async function prepareSecours(j, id, erreur) {
 }
 
 async function prepare(slot, now, id) {
-  PHOTO_COUV = null; VRAIE_COUV = false; MISE_COUV = null; COUV_SECOURS = false; ID_COUV = id;
+  PHOTO_COUV = null; VRAIE_COUV = false; MISE_COUV = null; COUV_SECOURS = false; ID_COUV = baseId(id);
   const { renderPages, carouselPages, reelPages, debatPage, bonPlanManuelPage, afficheProgramme } = await import('./render.mjs');
   const { photoSource } = await import('./photos.mjs');
   const dir = path.join(MEDIA_DIR, id);
@@ -693,7 +747,7 @@ async function prepare(slot, now, id) {
       const chosen = chrono(lesBonnes(list));
       const reserve = variante === 'a-reserver';
       // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
-      const dernierTitre = [...hist].reverse().find((h) => h.id === id && h.titre)?.titre;
+      const dernierTitre = [...hist].reverse().find((h) => h.id === baseId(id) && h.titre)?.titre;
       const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir à moins de [${prixMax} €]`];
       const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
@@ -1022,7 +1076,8 @@ async function prepare(slot, now, id) {
   // Comité marketing (directeur, 10/12/2026 : « chaque post doit être critiqué par une équipe complète de marketing avant chaque
   // publication ; chaque chose devra être validée par mes responsables ») : avis, vérification des faits, débat, décision
   // (src/equipe.mjs, equipe/CHARTE.md). Refusé ou comité impossible à réunir : rien n'est écrit, le format de secours est essayé.
-  if (!DRY) {
+  if (COMITE_DIFFERE) out.comite = { decision: 'en_attente', motif: 'candidat : le comité examine tous les posts préparés puis choisit' };
+  else if (!DRY) {
     const { comiteAvantPublication } = await import('./equipe-robot.mjs');
     const d = await comiteAvantPublication({ ...out, id }, dir, { config });
     out.comite = { decision: d.decision, motif: d.motif, votes: d.votes, le: d.le };
