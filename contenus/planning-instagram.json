@@ -1,48 +1,6 @@
 {
- "le": "2026-12-11T22:19:32.297Z",
+ "le": "2026-12-11T23:22:41.541Z",
  "jours": [
-  {
-   "date": "2026-12-11",
-   "pause": null,
-   "publications": [
-    {
-     "id": "pret-2026-12-11-grande-vadrouille",
-     "type": "pret",
-     "variante": "2026-12-11-grande-vadrouille",
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": true,
-     "lien": "https://www.instagram.com/p/Dg0dJfQjvKy/"
-    }
-   ],
-   "stories": [
-    {
-     "heure": "21 h",
-     "type": "pret-vadrouille-annonce",
-     "cle": null
-    },
-    {
-     "heure": "16 h",
-     "type": "soirees",
-     "cle": null
-    },
-    {
-     "heure": "18 h",
-     "type": "offre",
-     "cle": null
-    },
-    {
-     "heure": "20 h",
-     "type": "question",
-     "cle": null
-    },
-    {
-     "heure": "22 h",
-     "type": "coeur",
-     "cle": null
-    }
-   ]
-  },
   {
    "date": "2026-12-12",
    "pause": null,
@@ -440,6 +398,43 @@
     {
      "heure": "18 h",
      "type": "repost",
+     "cle": null
+    },
+    {
+     "heure": "20 h",
+     "type": "question",
+     "cle": null
+    },
+    {
+     "heure": "22 h",
+     "type": "coeur",
+     "cle": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "pause": null,
+   "publications": [
+    {
+     "id": "incontournables-commercial",
+     "type": "incontournables",
+     "variante": "commercial",
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
+   "stories": [
+    {
+     "heure": "16 h",
+     "type": "soirees",
+     "cle": null
+    },
+    {
+     "heure": "18 h",
+     "type": "offre",
      "cle": null
     },
     {

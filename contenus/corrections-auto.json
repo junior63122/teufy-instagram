@@ -2,14 +2,6 @@
  "_note": "Soirées écartées automatiquement par le contrôle des données (outils/controle-donnees.mjs) : jamais affichées ni publiées tant que l'erreur n'est pas corrigée à la source. Retirer une ligne pour remettre la soirée.",
  "soirees": [
   {
-   "nom": "« Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers » n'est plus au programme",
-   "nom_cle": "rivierabarcrawlnices1socialclubforglobaltravelerspartyloversnestplusauprogramme",
-   "nuit": "2026-12-11",
-   "page": "soiree/riviera-bar-crawl-nice-s-1-social-club-for-global-travelers-2026-12-18/",
-   "raison": "doublon de soiree/riviera-bar-crawl-nice-s-1-social-club-for-global-travelers-2026-12-12/",
-   "le": "2026-12-09T01:31:25.611Z"
-  },
-  {
    "nom": "« Soirées DJ du Village de Noël de Bandol » n'est plus au programme",
    "nom_cle": "soireesdjduvillagedenoeldebandolnestplusauprogramme",
    "nuit": "2026-12-12",

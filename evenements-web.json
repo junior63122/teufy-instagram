@@ -1,9 +1,9 @@
 {
-  "maj": "2026-12-06T15:16:15.180Z",
-  "du": "2026-12-06",
-  "au": "2027-01-20",
-  "nb_bruts": 42,
-  "recherches_abouties": "24/24",
+  "maj": "2026-12-11T23:22:41.498Z",
+  "du": "2026-12-11",
+  "au": "2027-01-25",
+  "nb_bruts": 0,
+  "recherches_abouties": "2/24",
   "evenements": [
     {
       "source": "web",
@@ -5428,9 +5428,9 @@
       "instagram": [
         "frigo.16"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dgw_moxtU4e/",
+      "lien_verifie": "https://www.instagram.com/reel/Dgw_moxtU4e/"
     }
-  ],
-  "maj_instagram": "2026-12-11T20:20:04.954Z",
-  "echec_web": "2026-12-11T16:19:00.856Z"
+  ]
 }

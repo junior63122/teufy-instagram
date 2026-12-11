@@ -11203,5 +11203,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.55169,7.02139": {
+  "le": "2026-12-11T23:30:42.223Z",
+  "parkings": [
+   {
+    "nom": "Parking du Gray D'albion",
+    "type": "underground",
+    "payant": true,
+    "m": 80
+   },
+   {
+    "nom": "Marché Gambetta",
+    "type": "surface",
+    "payant": true,
+    "m": 220
+   },
+   {
+    "nom": "Gare SNCF",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 235
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Rue des Serbes - BHNS",
+    "type": "bus",
+    "m": 58,
+    "lignes": ""
+   },
+   {
+    "nom": "Gray d'Albion",
+    "type": "bus",
+    "m": 106,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 298,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 271
+  },
+  "taxi": {
+   "nom": "",
+   "m": 227
+  }
  }
 }
