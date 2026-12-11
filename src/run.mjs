@@ -668,6 +668,9 @@ async function prepare(slot, now, id) {
     if (!images.length || images.length > 10) throw new Error(`Post prêt ${slot.variante} : ${images.length} image(s) (1 à 10)`);
     pub = { images, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null,
       ...(Array.isArray(meta.tags) ? { tags: meta.tags.slice(0, images.length) } : {}), // identifications par image (vérifiées avant publication)
+      // Fiche de la soirée (11/12/2026 : le comité a refusé La Grande Vadrouille faute de fiche pour vérifier les faits) : le post
+      // prêt porte la fiche officielle dans publication.json « soirees », que le journaliste du comité compare à la légende.
+      ...(Array.isArray(meta.soirees) && meta.soirees.length ? { soirees: meta.soirees } : {}),
       // Invitation en collaboration demandée par le directeur pour CE post (11/12/2026, La Grande Vadrouille : « tu peux les demander
       // en collaboration ») : seulement les comptes de publication.json « collabs », vérifiés comme les autres, même si
       // config.collaborations.actif est à false (règle générale du 08/12 inchangée).

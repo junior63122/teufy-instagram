@@ -6,12 +6,40 @@
   "story": "stories/annonce.jpg",
   "valide": true,
   "_valide": "Demandé par le directeur le 11/12/2026 : « Post a poster aujourd'hui » (pas un concours).",
-  "collabs": ["lagrandevadrouille.cannes"],
+  "collabs": [
+    "lagrandevadrouille.cannes"
+  ],
   "collabs_directeur": "11/12/2026 : « T'y peux les demander en collaboration » (exception à la règle du 08/12, pour ce post seulement)",
   "tags": [
-    ["lagrandevadrouille.cannes"],
-    ["lagrandevadrouille.cannes"],
+    [
+      "lagrandevadrouille.cannes"
+    ],
+    [
+      "lagrandevadrouille.cannes"
+    ],
     [],
-    ["lagrandevadrouille.cannes"]
+    [
+      "lagrandevadrouille.cannes"
+    ]
+  ],
+  "soirees": [
+    {
+      "name": "La Grande Vadrouille : le marché Forville part en vadrouille",
+      "start": "2026-12-19T17:30:00+01:00",
+      "end": "2026-12-19T22:30:00+01:00",
+      "venue": "Marché Forville",
+      "city": "Cannes",
+      "address": "Marché Forville, 06400 Cannes",
+      "url": "https://my.weezevent.com/la-grande-vadrouille",
+      "price": 0,
+      "tags": [
+        "DJ set"
+      ],
+      "description": "Annoncé par @lagrandevadrouille.cannes : un père et sa fille cuisinent au Marché Forville (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines. Entrée libre ; places assises sur réservation. Affiche officielle (image 2) : « L'Écho de Forville », menu : kefta marocaine (en assiette ou en sandwich, salade composée), figatelli corse (dans un pain à l'oignon), pain brioché au foie gras (et sa confiture de figue), bœuf effiloché (en hamburger). Légende officielle de l'organisatrice : « Samedi 19 décembre, un père et sa fille mettent le feu au marché : cuisine faite sous vos yeux et DJs aux platines. Marché Forville, Cannes · 17h30 – 22h30 · Entrée libre. »",
+      "sources_officielles": [
+        "https://www.instagram.com/p/DgdCnqfjW96/ (post officiel de @lagrandevadrouille.cannes : affiche, menu, horaires, entrée libre)",
+        "https://my.weezevent.com/la-grande-vadrouille (date, heure et lieu dans ses données structurées)"
+      ]
+    }
   ]
 }

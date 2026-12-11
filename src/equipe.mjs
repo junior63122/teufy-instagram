@@ -78,7 +78,8 @@ const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s
 export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture() } = {}) {
   const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
   const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: heure(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
-    styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true, relecture: vueRelecture(s, relecture) }));
+    styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true, relecture: vueRelecture(s, relecture),
+    ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
     resultats_recents: resultats.slice(-8) };
 }

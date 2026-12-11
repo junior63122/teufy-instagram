@@ -34,3 +34,15 @@ test('extra « premier » sans remplacement : passe en tête à son heure, le po
   assert.match(src, /x\.premier \? \{ type: x\.type, variante: x\.variante \|\| undefined, premier: true, \.\.\.\(x\.heure_utc != null/);
   assert.match(src, /const tete = extras\.filter\(\(x\) => x\.premier\);\n  if \(tete\.length\) \{ for \(const c of base\) c\.second = true; return \[\.\.\.tete, \.\.\.base/);
 });
+
+test('post prêt : la fiche de la soirée (publication.json « soirees ») va au comité avec sa description (11/12/2026)', async () => {
+  const src = readFileSync(path.join(ROOT, 'src/run.mjs'), 'utf8');
+  assert.match(src, /Array\.isArray\(meta\.soirees\) && meta\.soirees\.length \? \{ soirees: meta\.soirees \}/);
+  const { dossierPost } = await import('../src/equipe.mjs');
+  const p = JSON.parse(readFileSync(path.join(ROOT, 'media/posts-prets/2026-12-11-grande-vadrouille/publication.json'), 'utf8'));
+  const d = dossierPost({ type: 'pret', soirees: p.soirees, legende: 'x' }, { relecture: {} });
+  assert.equal(d.soirees.length, 1);
+  assert.match(d.soirees[0].lieu, /Marché Forville, Cannes/);
+  assert.match(d.soirees[0].description_de_la_fiche, /kefta marocaine/);
+  assert.ok(d.soirees[0].fin);
+});
