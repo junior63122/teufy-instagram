@@ -614,6 +614,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -621,6 +626,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -1239,10 +1245,24 @@
    "instagram": "",
    "site": "",
    "description": "Rooftop bar mentionné dans la liste des établissements de Saint‑Tropez.",
-   "soirees": [],
+   "soirees": [
+    "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31"
+   ],
    "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "prochaines": [
+    {
+     "id": "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31",
+     "nom": "Skyfall – Casino Royal New Year’s Eve 2027"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-31",
+     "23:00",
+     "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31",
+     "Skyfall – Casino Royal New Year’s Eve 2027"
+    ]
+   ],
    "insta": null,
    "slug": "sky-bar-saint-tropez",
    "score": 0
@@ -1307,7 +1327,8 @@
    "soirs": [],
    "instagram_non_verifie": "popular",
    "slug": "le-crystal-antibes",
-   "score": 0
+   "score": 0,
+   "insta": null
   },
   {
    "nom": "Doppio Malto",
@@ -1319,7 +1340,8 @@
    "prochaines": [],
    "soirs": [],
    "slug": "doppio-malto-nice",
-   "score": 0
+   "score": 0,
+   "insta": null
   },
   {
    "nom": "Club Discothèque",
@@ -1332,7 +1354,8 @@
    "prochaines": [],
    "soirs": [],
    "slug": "club-discotheque-juan-les-pins",
-   "score": 0
+   "score": 0,
+   "insta": null
   }
  ],
  "insta": {
