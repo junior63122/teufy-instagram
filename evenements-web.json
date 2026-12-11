@@ -7,6 +7,34 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Oldies Party",
+      "start": "2026-12-10T23:00:00.000Z",
+      "venue": "Kosma Liveclub",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dgv5cLrB_Kw/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "oldies",
+        "house"
+      ],
+      "description": "Le Kosma Liveclub te propose une Oldies Party le vendredi 11 décembre, de minuit à 5h. DJ S.K remixera les tubes qui ont marqué les générations, pour une ambiance rétro‑dance qui te fera danser jusqu'au petit matin. L'entrée est libre, alors viens profiter d'une nuit où les classiques ne meurent jamais, dans une ambiance cosy du Vieux Cannes. Dress code décontracté, âge minimum 18 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.8,
+      "buzz": 0.4,
+      "buzz_raison": "Soirée locale avec DJ connu du club, pas d'artiste majeur, mais bonne visibilité locale.",
+      "accroche": "Une soirée oldies qui fait revivre les classiques, DJ S.K en live du vendredi 11 déc. jusqu'à l'aube.",
+      "instagram": [
+        "kosma.liveclub"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dgv5cLrB_Kw/",
+      "lien_verifie": "https://www.instagram.com/reel/Dgv5cLrB_Kw/"
+    },
+    {
+      "source": "web",
       "source_site": "Instagram _lestocards_",
       "name": "TOCARDISE 12/12",
       "start": "2026-12-12T22:00:00.000Z",
@@ -33,7 +61,9 @@
       "instagram": [
         "_lestocards_"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dgx1prTCKeU/",
+      "lien_verifie": "https://www.instagram.com/p/Dgx1prTCKeU/"
     },
     {
       "source": "web",
@@ -281,34 +311,6 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "Naya Club Cannes Friday Night",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "Naya Club Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgvE2d7DdwS/",
-      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/945872535_18022835051975157_3403415152607041516_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yH5yLrrEyAcQ7kNvwF81TH6&_nc_oc=AdrEzG6gaQDTW6bOB9zVu2wpVxvueBkRdTRw4H1NGQ57oLh3TICY2jcsE7xfAer5_YQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bKm03wOvQrit2xl5tp_0UQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
-      "price": null,
-      "tags": [
-        "house",
-        "electro"
-      ],
-      "description": "Le Naya Club t’invite à une nuit électro‑house du vendredi au samedi, de minuit à 5 h du matin, au 15 rue des Frères Pradignac à Cannes. Réserve ta table via le lien en bio et prépare‑toi à danser sur des sons house et électro dans une ambiance lounge. Pas de prix indiqué, donc pense à vérifier la billetterie ou le dress‑code en ligne. Idéal pour les 17‑30 ans qui veulent prolonger le week‑end sur la Côte d’Azur.",
-      "public_cible": 0.9,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "Soirée récurrente le week‑end, bonne visibilité sur Instagram, lieu connu.",
-      "accroche": "Fridays & Saturdays à 00h – 05h au Naya Club Cannes, ambiance électro‑house non stop.",
-      "instagram": [
-        "nayaclubcannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DgvE2d7DdwS/",
-      "lien_verifie": "https://www.instagram.com/p/DgvE2d7DdwS/"
-    },
-    {
-      "source": "web",
       "source_site": "Instagram – garecroisette",
       "name": "Platurne – New Year Techno Blast",
       "start": "2026-12-31T20:00:00.000Z",
@@ -398,35 +400,6 @@
       ],
       "styles_web": true,
       "par_le_lieu": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram – je_dis_techno_nice",
-      "name": "JE DIS TECHNO – HARD INDUS EDITION",
-      "start": "2026-12-10T21:00:00.000Z",
-      "venue": "Nice (venue non précisé)",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgxICs7gIGo/",
-      "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/945584946_18079731038766120_2580262525788771342_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fQXtaV_WRLsQ7kNvwFLZW2D&_nc_oc=AdoNUbOeDExg4jvvSerj2_kmbcNvnV02mQHm4Fe8vfxzBtZj9JRlEuz-sgD3zyidWs4&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_IH1rp_apbq4rX7Cck_T8g&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWa9qHTxsTpZfuKVNda_Pov0Hjrp_F98Q_gbJdRSm2lDQ&oe=6B205E68",
-      "price": null,
-      "tags": [
-        "hard techno",
-        "industrial"
-      ],
-      "description": "Ce soir, ZIAX prend les platines pour une édition HARD INDUS à Nice. Attends‑toi à des kicks violents, des sons sombres et une énergie brute de 160‑170 BPM. Billetterie Shotgun, porte ouverte à 22 h, ambiance underground pour les fans de techno industrielle.",
-      "public_cible": 0.8,
-      "confiance": 0.6,
-      "buzz": 0.4,
-      "buzz_raison": "Artiste underground, promotion limitée, mais forte pertinence pour les amateurs de hard techno.",
-      "accroche": "Hard indus à fond : ZIAX en live ce soir à Nice !",
-      "instagram": [
-        "je_dis_techno_nice"
-      ],
-      "par_le_lieu": true,
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DgxICs7gIGo/",
-      "lien_verifie": "https://www.instagram.com/p/DgxICs7gIGo/"
     },
     {
       "source": "web",
@@ -575,104 +548,6 @@
         "Instagram",
         "instagram.com"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "L’Antre – Hard Techno / Rave – Je-Dis-Techno",
-      "start": "2026-12-10T20:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5uwgKoYRP50Q7kNvwFDf3pw&_nc_oc=AdpIaRJEsEpFItktAiw7T4dKG_SDVkEvzWVRgd70edp8pSwrJUv_Yh6b9R6jFOfRBME&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BW7wud6BaN3SNeMIzJvHIw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVfYlVu38bJLTLlJAWLlIE3O8mDiTX3Ig82aswDh1e12A&oe=6B1CCE0C",
-      "price": 5,
-      "tags": [
-        "hard techno",
-        "rave",
-        "techno",
-        "hardtek",
-        "acid",
-        "Hard Techno",
-        "Psytrance Progressive",
-        "New Rave",
-        "Techno Berlinoise",
-        "Rave",
-        "Hard techno",
-        "hardgroove",
-        "Hard Industrial",
-        "Techno"
-      ],
-      "description": "Le Dieze Warehouse de Montpellier accueille la Hard Night le vendredi 11 décembre. Au line‑up : vido.fr, iamnoyse, Emoc Music et Tidjani Official, promettant des kicks percutants et des BPM survoltés. La soirée démarre à minuit et file jusqu'à 6 h du matin, idéale pour les fans de techno hardgroove et d’énergie rave. Les billets sont en vente sur Shotgun, alors prends vite ta place pour ne pas rater ce moment brut et intense.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Before de milieu de semaine avec un DJ local connu, prix abordable, post Instagram avec 3 likes.",
-      "accroche": "Hard techno et rave enflammées avec Je‑Dis‑Techno, le before qui met le feu dès 21 h !",
-      "instagram": [
-        "lantretechno",
-        "diezewarehouse",
-        "emoc_music"
-      ],
-      "offres": [
-        {
-          "plateforme": "lantretechno.com",
-          "url": "https://www.lantretechno.com/billetterie",
-          "prix": null
-        },
-        {
-          "plateforme": "shotgun.fm",
-          "url": "https://shotgun.fm/event/hard-indus-lantre",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "via_veille": true,
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "offres_verifiees": [
-        "https://www.lantretechno.com/billetterie",
-        "https://shotgun.fm/event/hard-indus-lantre"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com/_boka_officiel_",
-      "name": "BLACKOUT PARTY",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "Boka Club",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgqMcxdpXNn/",
-      "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/948798338_18153186823552654_5034808932700329913_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=doueoPTa4lIQ7kNvwE2zrM8&_nc_oc=AdoiH83i_Rg3c-msUJbMlSe2JarIy6e_uDnSBCOl-4UULPmLChxxbx-voMuKZGSin6A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=FGw1ADUIR6B9ocGxSnOMbg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUTAz0REkFtdO1Nd1PKG8kd6boBhj4ig7loKVnHxNEllA&oe=6B1D810F",
-      "price": null,
-      "tags": [
-        "electro",
-        "Techno",
-        "House"
-      ],
-      "description": "Le vendredi 11 décembre, le Boka Club s’illumine avec DJ SEVEN et DJ BL4KOS aux platines. La soirée démarre à minuit et se prolonge jusqu’à 5 h du matin, idéale pour lâcher prise jusqu’au petit matin. Dress to impress, danse jusqu’à l’aube. Réservation obligatoire au 04 94 27 08 55. Entrée libre, mais prépare ton énergie pour une nuit électrisante.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Têtes d’affiche locales, soirée vendredi, risque de sold‑out.",
-      "accroche": "Blackout Party : DJ SEVEN & DJ BL4KOS enflamment le Boka Club jusqu’à l’aube.",
-      "instagram": [
-        "_boka_officiel_"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "instagram.com/_boka_officiel_",
-        "instagram.com"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgqMcxdpXNn/",
-      "styles_web": true
     },
     {
       "source": "web",
@@ -934,62 +809,6 @@
         "Instagram sowetolesprit"
       ],
       "lien_verifie": "https://www.instagram.com/reel/DgnpDO5z1M0/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Gare Croisette – Week of Parties",
-      "start": "2026-12-10T17:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgnmaeMEv4I/",
-      "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/945687163_18037837316854803_3079567518409259028_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q4xcm-AUaHoQ7kNvwG39Yqj&_nc_oc=AdoWa3kZtzT28NYbG3DpqnAoCGkQ9jFUgOzlW8bqM2YC6DChJy3YM2V55U2lNmJym8w&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=aZolN0sSGOlVAJgnYa2gYg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVm7zfG5EfbZJ30bu6lZ_BoVVH1ba-1YlcXwUjCz1Khgw&oe=6B1C73FF",
-      "price": 0,
-      "tags": [
-        "hip‑hop",
-        "pop",
-        "drag‑DJ set",
-        "karaoké"
-      ],
-      "description": "Du jeudi 10 au dimanche 13 décembre, la Gare Maritime de Cannes se transforme en un véritable parc d’attractions nocturne. Après‑work Picon dès 18 h le jeudi, un tournoi de beer‑pong, puis karaoké à 22 h. Vendredi, soirée spéciale Madonna avec drag‑DJ set jusqu’à 2 h du matin. Samedi, le Festival des Créateurs débute à 11 h, suivi d’un set \"California Love\" de tweltyprod de 22 h à 4 h. Dimanche, le programme créateurs se poursuit jusqu’à 20 h. Entrée libre, aucune réservation nécessaire, dress‑code libre, et l’ambiance est résolument jeune et festive.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.4,
-      "buzz_raison": "Programme varié sur plusieurs jours, gratuit, visibilité locale forte sur Instagram.",
-      "accroche": "Une semaine de folie à la Gare Maritime : afterwork, karaoké, drag‑DJ set et festival créateurs, tout gratuit à Cannes !",
-      "instagram": [
-        "garecroisette"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgnmaeMEv4I/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "https://www.instagram.com/p/DgnZXH4ipqK/",
-      "name": "ICON",
-      "start": "2026-12-10T22:00:00.000Z",
-      "venue": "116 Av. de Digne",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgnZXH4ipqK/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/943763198_18130093951917771_5129147774168350206_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q3JwDkrjTN8Q7kNvwFKzjd7&_nc_oc=AdriairbKWdGO5IIAp9G_uOt4qxRgCd_9qghijg9jkByrKI5hktUtEOV0CqJUaxqzik&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4VVrYhpsBZERLAKKxZKvWA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW8jV_9n5X_qYKQg6EwferhZzI3Qf_pPv2DyAscNC1C9g&oe=6B1C3CAC",
-      "price": null,
-      "tags": [
-        "rap",
-        "hip hop"
-      ],
-      "description": "La soirée ICON, organisée par Naho Club, met en scène Ozenn et Delviinleak, deux artistes qui font vibrer les scènes rap françaises et américaines. La vibe est électrique, la musique est purement rap, et le lieu, 116 Av. de Digne à La Garde, promet une ambiance conviviale. L'événement se déroule le jeudi 10 décembre, à partir de 23 h, et l'entrée est libre. Préparez votre énergie pour une nuit de beats et de rimes.",
-      "public_cible": 1,
-      "confiance": 0.6,
-      "buzz": 0.8,
-      "buzz_raison": "Line‑up de deux artistes reconnus, lieu réputé, soirée dédiée au rap.",
-      "accroche": "ICON réunit le meilleur du rap français et américain pour une nuit 100 % rap.",
-      "instagram": [
-        "naho_club"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgnZXH4ipqK/",
       "styles_web": true
     },
     {
@@ -1556,44 +1375,6 @@
     },
     {
       "source": "web",
-      "source_site": "palaisnikaia.com",
-      "name": "The Jeff Panacloc Company – Tour – Nice",
-      "start": "2026-12-10T19:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://palaisnikaia.com/",
-      "image": "https://palaisnikaia.com/event/jeff-panacloc-10-dec",
-      "price": 22,
-      "tags": [
-        "cabaret",
-        "spectacle",
-        "humour",
-        "stand‑up"
-      ],
-      "description": "",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "spectacle interactif",
-      "accroche": "Cabaret interactif, Jeff Panacloc en tournée.",
-      "instagram": [
-        "palaisnikaia"
-      ],
-      "lien_verifie": "https://palaisnikaia.com/",
-      "styles_web": true,
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "palaisnikaia.com",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/946854890_18454516432131431_1932000918032722636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8n35qI-khMkQ7kNvwEcFntf&_nc_oc=AdrNady5Uhl4F8URltOSSPGgTA4gqFBZYmBdMzGsgU8dj8BzZBVRVGKc94j59qRebT4&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=UjPRjLGpnQrLaHAgAZ6o-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWMtfNGnCwVh6ANOvc2DELZw9hgdxsEnbRTAf1GpLN4mA&oe=6B207AAC"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "cotedazurdream.com",
       "name": "Soirée Cannes‑Series",
       "start": "2026-12-12T19:00:00.000Z",
@@ -1753,69 +1534,6 @@
         "_boka_officiel_"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgauNm-DPei/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "InfoConcert",
-      "name": "PONY PONY RUN RUN / ALASTAIR LANE en concert",
-      "start": "2026-12-10T19:00:00.000Z",
-      "venue": "Le Stockfish",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.infoconcert.com/artiste/pony-pony-run-run-41399/concerts.html",
-      "image": "https://optimg.infoconcert.com/insecure/rs:fit:640:0/q:80/f:webp/aHR0cHM6Ly9zdGF0aWNzLWluZm9jb25jZXJ0LmRpZ2l0aWNrLmNvbS9tZWRpYS9hcnRpc3RlL2FydGlzdGVfc3VpdGUvcG9ueS1wb255LXJ1bi1ydW5fY29uY2VydHMtdG91cm5lZS0yMDI2LTIwMjcuanBn",
-      "price": 5,
-      "tags": [
-        "Électro-pop",
-        "Nu-disco",
-        "House",
-        "Indie Dance",
-        "Electro Pop",
-        "Synthpop",
-        "pop",
-        "dance",
-        "pop‑rock",
-        "indie",
-        "electro pop"
-      ],
-      "description": "Gros plan festif au Stockfish avec un plateau taillé pour la fête étudiante. Les cultes Pony Pony Run Run viennent chanter leurs hymnes électro-pop comme Hey You, suivis par le producteur Alastair Lane et sa sélection nu-disco et house entraînante. La salle niçoise ouvre à 20h00 avec une entrée imbattable à seulement 5 euros. Une opportunité parfaite pour danser sans exploser son budget.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Tarif à 5 euros et line-up ultra festif dans la salle jeune de Nice.",
-      "accroche": "Soirée pop-électro et DJ set nu-disco pour 5 euros tout rond au Stockfish.",
-      "instagram": [
-        "ponyponyrunrun",
-        "alastairlanemusic",
-        "stockfishnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/pony-pony-run-run-41399/concerts.html",
-          "prix": 5
-        },
-        {
-          "plateforme": "etudiants.nice.fr",
-          "url": "https://etudiants.nice.fr/evenement/pony-pony-run-run",
-          "prix": 5
-        }
-      ],
-      "sources_sites": [
-        "InfoConcert",
-        "Portail Étudiants Ville de Nice (etudiants.nice.fr / nice.fr)",
-        "pandaevents06",
-        "instagram.com",
-        "Instagram – pandaevents06"
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.infoconcert.com/artiste/pony-pony-run-run-41399/concerts.html",
-      "offres_verifiees": [
-        "https://etudiants.nice.fr/evenement/pony-pony-run-run"
-      ],
       "styles_web": true
     },
     {
@@ -2347,44 +2065,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/en/events/ref-session-nickcurly-frigo16",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Welcome To DEMAYÄ",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "La Nonchalance",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgNlL1fo0av/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/927983263_18657898396041727_8087104827051796431_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zaYdgUJam8MQ7kNvwGNIdVi&_nc_oc=AdoNGYNQgmRSrm0rRcwIcmrIcuR_LkHQ8LQVgAK2kFKzw_AaBsHay3L47vfkW8EBMWk&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=E7WaOOhzIiV26JeuJGnpDw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUvcZ23d9Lrcf14A0G6en-W0PEiabP1kQ3oEZ-D6hMJcw&oe=6B0F259C",
-      "price": 15,
-      "tags": [
-        "techno",
-        "house",
-        "Techno",
-        "Melodic",
-        "electro"
-      ],
-      "description": "Le 11 décembre, La Nonchalance à Nice accueille DEMAYÄ, l'artiste qui a séduit les dancefloors du monde avec son track « YOU ARE ». En soutien, Black Coffee et d'autres DJs feront vibrer la piste. Ambiance haut de gamme, son techno/house puissant, et une soirée qui promet d'aller au-delà de l'ordinaire. L'entrée est libre, mais prépare-toi à danser jusqu'au petit matin. Dress code libre, l'âge minimum est de 18 ans.",
-      "public_cible": 0.9,
-      "confiance": 0.8,
-      "buzz": 0.6,
-      "buzz_raison": "Tête d'affiche DEMAYÄ reconnue, soutien de Black Coffee, soirée dans un club réputé de Nice.",
-      "accroche": "DEMAYÄ débarque à La Nonchalance pour une nuit au son signature, soutenu par Black Coffee et plus.",
-      "instagram": [
-        "lanonchalance"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgNlL1fo0av/",
       "styles_web": true
     },
     {
@@ -3219,43 +2899,6 @@
         "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/"
       ],
       "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié)."
-    },
-    {
-      "source": "web",
-      "source_site": "highclub.fr",
-      "name": "Les Copains d'Abord",
-      "start": "2026-12-10T22:59:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.highclub.fr/agenda/les-copains-dabord/",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "Généraliste",
-        "Pop",
-        "Dance"
-      ],
-      "description": "Envie de couper la semaine avec tes potes ? Le High Club propose sa soirée du jeudi Les Copains d'Abord, pensée pour chanter et s'ambiancer sans prise de tête. Au programme : sélection ultra festive des résidents avec hymnes pop, dance et tubes intemporels. L'ambiance démarre à 23h59 avec entrée gratuite généralement proposée en début de nuit.",
-      "public_cible": 0.85,
-      "confiance": 0.85,
-      "buzz": 0.5,
-      "buzz_raison": "Rendez-vous clubbing du jeudi prisé pour son entrée souvent gratuite.",
-      "accroche": "Nuit décomplexée au High Club pour danser entre potes sur tous les classiques festifs.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/agenda/les-copains-dabord/",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.highclub.fr/agenda/les-copains-dabord/",
-      "styles_web": true
     },
     {
       "source": "web",
@@ -4744,7 +4387,10 @@
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "styles_web": true
+      "styles_web": true,
+      "offres_verifiees": [
+        "https://www.palaisnikaia.fr/billetterie"
+      ]
     },
     {
       "source": "web",
@@ -4837,32 +4483,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Brodinski + Tobhi + Friends",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "Frigo 16, 89 route de Turin, 06300 Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgZ3v-VgNYj/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/937030242_18645569719014521_7962887001977844864_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWlYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7s6pvFOBloIQ7kNvwE8X69k&_nc_oc=AdrpY6oyoS_hW2GIZmKSi9g3udmDDKGnFRHpG7IIeMx7zriUfavg4oV_IpidlVUEUDo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jbGD2lYyEs3sodFTovz6XA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXrjkTpWzTlKppRDcssG_MTyR7lUfEH_29-gwWKGZLWOA&oe=6B161F78",
-      "price": null,
-      "tags": [
-        "techno",
-        "electro"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Brodinski, Tobhi & Friends le 11 décembre 2026 au Frigo 16",
-      "instagram": [
-        "pandaevents06"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgZ3v-VgNYj/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "TOCARDISE B2B",
       "start": "2026-12-12T19:00:00.000Z",
       "venue": "À confirmer",
@@ -4883,35 +4503,6 @@
         "_lestocards_"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgdAW-MiIeb/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Nice Jazz Club – Yvan Cujious & Louis Winsberg",
-      "start": "2026-12-10T19:00:00.000Z",
-      "venue": "Le Dix‑Huit, 18 boulevard Carabacel, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://directoprod.com",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/932087721_122130567585335208_5756706559976464805_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3hoafQt6oYQ7kNvwHlnPlI&_nc_oc=Adrr3Zdbz7Hbn324wg401WluE8qjS3HDmk3bHIkfJ8HjVSHFWHHI5PMoLlz4oH-GrHQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=9p8lwihEYyxAENjOuBJ_Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVrjTkmX2vx-HnDT3CnhVSDiGszXE09_fqLR1GY27xw6A&oe=6B18229B",
-      "price": null,
-      "tags": [
-        "Jazz",
-        "Chanson française",
-        "jazz",
-        "chanson française"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Duo jazz‑chanson autour de Claude Nougaro au Dix‑Huit",
-      "instagram": [
-        "ledixhuit_nice"
-      ],
-      "lien_verifie": "https://directoprod.com",
-      "offres": [],
       "styles_web": true
     },
     {
@@ -5172,28 +4763,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Beerpong League – Tournoi officiel",
-      "start": "2026-12-10T16:00:00.000Z",
-      "venue": "Barathym – 32 boulevard du Docteur Cunéo, Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgoDGJSMfzJ/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/947563848_18436781395151135_9139329320869183494_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OvS0iX1TNJAQ7kNvwHvrxGS&_nc_oc=AdqOcT0KliEWvK04WI4_V9nAsCKZKfycPrkQRgwa-kebpllxI1CEHdNU6C978VTM-MY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PYazIz2nxDkLaFt1DzW2yw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVxYLm2Fr6pU0BN1BjWXD_y15l_eDn6e2Owq5Bwfvu3Pw&oe=6B1CA76F",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Tournoi officiel en duo, inscriptions gratuites.",
-      "instagram": [
-        "lebarathymtoulon"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgoDGJSMfzJ/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Blakeys Birthday w/ SO JUICE",
       "start": "2027-01-23T21:00:00.000Z",
       "venue": "Switch.place, Nice",
@@ -5306,31 +4875,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Hard Industrial Techno – BEFORE - L’Antre",
-      "start": "2026-12-10T21:00:00.000Z",
-      "venue": "BEFORE - L’Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgr_DrqOq4G/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/952361541_18079462247766120_4802805321834017014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DoG0E4l4AgEQ7kNvwEh0Lz-&_nc_oc=AdqFp1vt6-FljsALYQ3Lkmrtr7rC0qw-dRjyhdL2VzQ9bU1A98Ddox1z3aQuXNaYg6Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4VT7Hj-oOVDlUsXniKpSMA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQURhS7HqqflhY4URPGWilU-v3JvPLLqhrVJr953PB60Iw&oe=6B1DE318",
-      "price": null,
-      "tags": [
-        "Hard Industrial Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Before set de 22h à 2h, kicks percutants et basses saturées.",
-      "instagram": [
-        "je_dis_techno_nice"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/Dgr_DrqOq4G/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Rooftop New Year",
       "start": "2027-01-01T19:00:00.000Z",
       "venue": "Victoria Maison Albar, Nice",
@@ -5412,43 +4956,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Hard INDUS – Kosma",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "Kosma – Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.fm/event/hard-indus-kosma",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/952361541_18079462247766120_4802805321834017014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DoG0E4l4AgEQ7kNvwGeOcZF&_nc_oc=AdokfH8qH87hp9y-Qr-n9Mq4incuRnXm-RPYVINF4lHhaFfpOMAR9xs56DYqW0Z0urk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Vgm8-oB6d1itHTHiZnVH3w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX3r_Vv0gUyU9NxM5ziBktANdEv_aSyF2yVM1fiu-x2JQ&oe=6B1EC418",
-      "price": null,
-      "tags": [
-        "Hard Industrial",
-        "Techno",
-        "Oldies",
-        "Dance"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Continuation de la folie industrielle à Kosma, 00 h‑05 h.",
-      "instagram": [
-        "je_dis_techno_nice",
-        "kosma.liveclub"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.fm/event/hard-indus-kosma",
-      "lien_verifie": "https://shotgun.fm/event/hard-indus-kosma",
-      "offres": [
-        {
-          "plateforme": "shotgun.fm",
-          "url": "https://shotgun.fm/event/hard-indus-kosma",
-          "prix": null
-        }
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Noche de Reggaeton – Jetlagang",
       "start": "2027-01-22T21:00:00.000Z",
       "venue": "Espace Club",
@@ -5499,34 +5006,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Soirée Karaoké & Ambiance Pub",
-      "start": "2026-12-10T20:00:00.000Z",
-      "venue": "O’Sullivans Mandelieu, Mandelieu-La Napoule",
-      "city": "Mandelieu-La Napoule",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dgse2Zch30O/",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "karaoké",
-        "pub"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Karaoké gratuit, 21h-01h, Guinness à volonté",
-      "instagram": [
-        "osullivans_mandelieu"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/Dgse2Zch30O/",
-      "lien_verifie": "https://www.instagram.com/reel/Dgse2Zch30O/",
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "La Sauvagerie de Noël",
       "start": "2026-12-25T21:00:00.000Z",
       "venue": "Honey Club, Antibes",
@@ -5568,32 +5047,6 @@
       "public_cible": 0.6,
       "confiance": 0.8,
       "accroche": "Soirée Nouvel An au Naya Club, 31 déc. – 1 janv., minuit à 5h",
-      "instagram": [
-        "nayaclubcannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "lien_verifie": "https://www.instagram.com/reel/Dguv5MPhoSL/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Alonzo",
-      "start": "2026-12-10T23:00:00.000Z",
-      "venue": "15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Hip-Hop"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée Alonzo au Naya Club, 11 déc., minuit à 5h",
       "instagram": [
         "nayaclubcannes"
       ],
@@ -5737,9 +5190,11 @@
       "instagram": [
         "ledixhuit_nice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://directoprod.com",
+      "lien_verifie": "https://directoprod.com"
     }
   ],
-  "maj_instagram": "2026-12-10T20:19:51.396Z",
-  "echec_web": "2026-12-10T18:16:03.551Z"
+  "maj_instagram": "2026-12-11T07:17:52.391Z",
+  "echec_web": "2026-12-11T07:17:52.391Z"
 }

@@ -1,25 +1,7 @@
 {
- "le": "2026-12-10T22:16:30.036Z",
- "total": 72,
+ "le": "2026-12-11T07:17:52.391Z",
+ "total": 68,
  "sans_image": [
-  {
-   "id": "les-copains-d-abord-2026-12-10",
-   "nom": "Les Copains d'Abord",
-   "jour": "2026-12-10",
-   "lieu": "High Club",
-   "ville": "Nice",
-   "instagram": "highclubnice",
-   "url": "https://www.highclub.fr/agenda/les-copains-dabord/"
-  },
-  {
-   "id": "honey-club-x-shafro-france-tour-2026-12-11",
-   "nom": "Honey Club X Shafro - France Tour",
-   "jour": "2026-12-11",
-   "lieu": "Honey Club",
-   "ville": "Antibes",
-   "instagram": "honeyclubjuanlespins",
-   "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour"
-  },
   {
    "id": "showcase-5-luzula-venin-carmin-code-150-harfaang-2026-12-12",
    "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
@@ -30,15 +12,6 @@
    "url": "https://mjcpicaud.fr/concert/"
   },
   {
-   "id": "tiwayo-et-betsy-rose-2026-12-12",
-   "nom": "Tiwayo et Betsy Rose",
-   "jour": "2026-12-12",
-   "lieu": "Théâtre Denis",
-   "ville": "Hyères",
-   "instagram": "theatredenis",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/tiwayo-betsy-rose-billet/idmanif/670861/idtier/43209120"
-  },
-  {
    "id": "ben-carter-2026-12-12",
    "nom": "Ben Carter",
    "jour": "2026-12-12",
@@ -46,15 +19,6 @@
    "ville": "Nice",
    "instagram": "ledixhuit_nice",
    "url": "https://shotgun.live/fr/events/ben-carter"
-  },
-  {
-   "id": "take-control-2026-12-12",
-   "nom": "Take Control",
-   "jour": "2026-12-12",
-   "lieu": "High Club",
-   "ville": "Nice",
-   "instagram": "highclubnice",
-   "url": "https://www.highclub.fr/event/take-control/"
   },
   {
    "id": "julien-brunetaud-invite-victor-puertas-2026-12-17",
@@ -102,13 +66,13 @@
    "url": "https://shotgun.live/fr/events/santa-s-house-party"
   },
   {
-   "id": "la-sauvagerie-de-noel-2026-12-25",
-   "nom": "La Sauvagerie de Noël",
-   "jour": "2026-12-25",
-   "lieu": "Honey Club",
-   "ville": "Antibes",
-   "instagram": "sowetolesprit",
-   "url": "https://www.instagram.com/reel/DgnpDO5z1M0/"
+   "id": "reveillon-du-nouvel-an-2026-12-31",
+   "nom": "Réveillon du Nouvel An",
+   "jour": "2026-12-31",
+   "lieu": "Magnolia Café",
+   "ville": "Nice",
+   "instagram": "magnoliacafenice",
+   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
   },
   {
    "id": "aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31",
@@ -118,24 +82,6 @@
    "ville": "Mandelieu-la-Napoule",
    "instagram": "",
    "url": ""
-  },
-  {
-   "id": "platurne-new-year-techno-blast-2026-12-31",
-   "nom": "Platurne – New Year Techno Blast",
-   "jour": "2026-12-31",
-   "lieu": "Gare Maritime de Cannes",
-   "ville": "Cannes",
-   "instagram": "garecroisette",
-   "url": "https://www.instagram.com/p/DgxBiv6kd8g/"
-  },
-  {
-   "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-   "nom": "Cerrone X Jimmy'Z MC - New Year's Eve",
-   "jour": "2026-12-31",
-   "lieu": "Jimmy’z",
-   "ville": "Monaco",
-   "instagram": "jimmyzmc",
-   "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve"
   },
   {
    "id": "new-year-s-eve-twiga-monte-carlo-2026-12-31",
