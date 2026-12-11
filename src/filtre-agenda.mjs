@@ -1512,7 +1512,10 @@ export function soireeDeLActu(a = {}, soirees = []) {
 // Fiche « DJ RÉVOLTEK – Before Party » (21 h) avec la description de l'after du lendemain matin (« after de 05 h à 09 h avec
 // OKILEBO ») : la recherche avait recopié le texte d'une autre soirée du même lieu. Le texte nomme une autre soirée du même lieu
 // (à 3 jours au plus) par un mot propre de son nom, et aucun mot propre du nom de la fiche : il est retiré (jamais réécrit).
-const MOTS_SOIREE_VIDES = new Set([...MOTS_GENERIQUES, 'before', 'after', 'dj', 'djs', 'techno', 'tekno', 'house', 'hard', 'rave', 'trance', 'progressive', 'psytrance', 'full', 'set', 'open', 'air', 'berlin', 'party', 'night', 'club', 'live', 'antre', 'vibes', 'music', 'musique', 'edition', 'session', 'invite', 'presente', 'presents', 'with', 'avec']);
+const MOTS_SOIREE_VIDES = new Set([...MOTS_GENERIQUES, 'before', 'after', 'dj', 'djs', 'techno', 'tekno', 'house', 'hard', 'rave', 'trance', 'progressive', 'psytrance', 'full', 'set', 'open', 'air', 'berlin', 'party', 'night', 'club', 'live', 'antre', 'vibes', 'music', 'musique', 'edition', 'session', 'invite', 'presente', 'presents', 'with', 'avec',
+  // 11/12/2026 : « LA FEVER – ÉDITION SINNERS » (accroche « Show drag… ») retirée parce que « DRAG’S LEGACY » joue au même lieu :
+  // un genre de spectacle n'est pas le nom d'une autre soirée.
+  'drag', 'drags', 'cabaret', 'show', 'shows', 'karaoke', 'quiz', 'blind', 'test', 'concert', 'spectacle', 'humour', 'comedy', 'stand']);
 const motsPropresSoiree = (e) => new Set([...motsSignif(`${e.name || ''} ${(Array.isArray(e.artistes) ? e.artistes : []).map((x) => (typeof x === 'string' ? x : x?.nom || '')).join(' ')}`)].filter((w) => w.length >= 4 && !MOTS_SOIREE_VIDES.has(w) && !motsSignif(`${e.venue || ''} ${e.address || ''}`).has(w)));
 export function texteAutreSoiree(e, texte, autres = []) {
   if (!texte || !e?.venue) return '';

@@ -156,3 +156,9 @@ test("Programme de plusieurs jours (Gare Croisette – Week of Parties, 10/12) :
   const cl2 = { ...cl, venue: 'Gare Croisette' }, sem2 = { ...sem };
   assert.equal(texteAutreSoiree(cl2, 'Soirée gratuite dédiée aux hits urbains des années 90/2000 à la Gare Croisette.', [cl2, sem2]), '');
 });
+
+test("11/12/2026 : un genre de spectacle (« drag », « cabaret ») commun à deux soirées du même lieu n'efface pas l'accroche", () => {
+  const fever = { name: 'LA FEVER – ÉDITION SINNERS', venue: 'Swing Nice', city: 'Nice', start: '2026-12-12T21:30:00.000Z', accroche: 'Show drag inspiré des 7 péchés capitaux et 10 commandements' };
+  const legacy = { name: 'DRAG’S LEGACY – Maison CABARET', venue: 'Swing Nice', city: 'Nice', start: '2026-12-11T19:00:00.000Z', accroche: 'Show drag sans élimination, vote public' };
+  assert.equal(texteAutreSoiree(fever, fever.accroche, [fever, legacy]), '');
+});
