@@ -1,0 +1,61 @@
+{
+  "id": "pret-2026-12-11-grande-vadrouille",
+  "type": "pret",
+  "variante": "2026-12-11-grande-vadrouille",
+  "date": "2026-12-11",
+  "images": [
+    "pret-01.jpg",
+    "pret-02.jpg",
+    "pret-03.jpg",
+    "pret-04.jpg"
+  ],
+  "legende": "Samedi 19 décembre, le Marché Forville part en vadrouille.\n\nUn père et sa fille cuisinent sous tes yeux (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines.\n\nSamedi 19/12 · 17 h 30 – 22 h 30\nMarché Forville, Cannes\nEntrée libre\n\nMenu, DJs et réservation : sur le compte de La Grande Vadrouille @lagrandevadrouille.cannes\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #marcheforville #cotedazur #soireecannes",
+  "titre": "La Grande Vadrouille au Marché Forville (19/12)",
+  "photo": null,
+  "tags": [
+    [],
+    []
+  ],
+  "soirees": [
+    {
+      "name": "La Grande Vadrouille : le marché Forville part en vadrouille",
+      "start": "2026-12-19T17:30:00+01:00",
+      "end": "2026-12-19T22:30:00+01:00",
+      "venue": "Marché Forville",
+      "city": "Cannes",
+      "address": "Marché Forville, 06400 Cannes",
+      "url": "https://my.weezevent.com/la-grande-vadrouille",
+      "price": 0,
+      "tags": [
+        "DJ set"
+      ],
+      "description": "Annoncé par @lagrandevadrouille.cannes : un père et sa fille cuisinent au Marché Forville (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines. Entrée libre ; places assises sur réservation. Affiche officielle (image 2) : « L'Écho de Forville », menu : kefta marocaine (en assiette ou en sandwich, salade composée), figatelli corse (dans un pain à l'oignon), pain brioché au foie gras (et sa confiture de figue), bœuf effiloché (en hamburger). Légende officielle de l'organisatrice : « Samedi 19 décembre, un père et sa fille mettent le feu au marché : cuisine faite sous vos yeux et DJs aux platines. Marché Forville, Cannes · 17h30 – 22h30 · Entrée libre. »",
+      "sources_officielles": [
+        "https://www.instagram.com/p/DgdCnqfjW96/ (post officiel de @lagrandevadrouille.cannes : affiche, menu, horaires, entrée libre)",
+        "https://my.weezevent.com/la-grande-vadrouille (date, heure et lieu dans ses données structurées)"
+      ]
+    }
+  ],
+  "collabs": [],
+  "collabs_directeur": "11/12/2026 : « T'y peux les demander en collaboration » (exception à la règle du 08/12, pour ce post seulement)",
+  "choix": {
+    "creneau": "18"
+  },
+  "features": [
+    "genre:commercial",
+    "source:undefined",
+    "lieu:marche-forville",
+    "ville:cannes",
+    "prix:gratuit",
+    "horaire:jour"
+  ],
+  "nb_images": 4,
+  "story": "story-pret.jpg",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "publication ordonnée par le directeur : Directeur, 11/12/2026 vers 20 h : « Allez, poste-la !! » ; « le post aurait dû être posté il y a 2 h » (comité refusé à 18 h 14 faute de fiche, puis comité sans IA à 19 h 10).",
+    "le": "2026-12-11T19:05:32.959Z"
+  },
+  "prepare_le": "2026-12-11T19:05:32.959Z"
+}
