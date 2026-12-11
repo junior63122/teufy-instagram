@@ -276,7 +276,12 @@ async function ecrirePlanningInstagram(jours = 14) {
 if (cible === 'equipe') {
   const jourP = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(NOW);
   const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
-  if (process.argv.includes('--si-lundi') && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) { console.log('Réunion de l’équipe : pas aujourd’hui.'); process.exit(0); }
+  if (process.argv.includes('--si-lundi') && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) {
+    // Hors réunion : les questions en attente sont tranchées par le comité à n'importe quel passage (directeur, 11/12/2026).
+    const { questionsOuvertes, trancherQuestionsEnAttente } = await import('./equipe-robot.mjs');
+    if (questionsOuvertes().length) { console.log((await trancherQuestionsEnAttente({ config, now: NOW })).join('\n')); process.exit(0); }
+    console.log('Réunion de l’équipe : pas aujourd’hui.'); process.exit(0);
+  }
   const web = (() => { try { const x = JSON.parse(readFileSync(path.join(ROOT, 'evenements-web.json'), 'utf8')); return Array.isArray(x) ? x : x.evenements || []; } catch { return []; } })();
   const { stylesSurFiche } = await import('./genres.mjs');
   const agenda = web.filter((e) => e.name && Date.parse(e.start) > NOW.getTime() && Date.parse(e.start) < NOW.getTime() + 21 * 864e5)

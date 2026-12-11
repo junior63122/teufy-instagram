@@ -1,0 +1,40 @@
+{
+ "_regle": "Directeur, 11/12/2026 : « laisse le comité répondre à ces questions ». Toute question de stratégie, de contenu, de planning ou de site va ici ; le comité (personnages simulés) la tranche au passage suivant du robot, puis Claude applique la décision et le note. Restent au directeur seulement ses règles écrites (clés secrètes, crédit IA, validation des visuels de concours, collaborations, rien d'inventé).",
+ "questions": [
+  {
+   "id": "affiches-expirees",
+   "posee_le": "2026-12-11",
+   "par": "Claude (revue de croissance du 11/12)",
+   "question": "Quand l'image d'une affiche de soirée a expiré sur Instagram (lien refusé, erreur 403), le robot peut-il utiliser la copie de la même affiche gardée par le site (site/affiches/) ?",
+   "contexte": "Le jeudi 10/12, la liste techno n'est pas sortie : 2 affiches Instagram sur 4 avaient expiré, il en restait 2 pour un minimum de 3, et le format petits prix est parti à la place. Le post du 09/12 supprimé par le directeur avait des infos fausses, avec des « images en cache » dans le motif. La copie du site est l'affiche officielle téléchargée depuis la fiche de la soirée.",
+   "options": [
+    "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+    "Non : sans affiche Instagram encore valide, la soirée sort du post"
+   ]
+  },
+  {
+   "id": "rythme-concours",
+   "posee_le": "2026-12-11",
+   "par": "Claude (revue de croissance du 11/12)",
+   "question": "À quel rythme faire des concours de places ?",
+   "contexte": "Le concours est le seul format qui fait gagner des abonnés : 1 500 à 2 260 comptes touchés, 18 à 30 commentaires, 6 à 13 abonnés gagnés (ANALYSE-ENGAGEMENT.md). Il faut des places offertes par un organisateur. Le directeur valide lui-même les visuels avant chaque publication (sa règle, inchangée).",
+   "options": [
+    "Un concours toutes les deux semaines",
+    "Un concours par mois",
+    "Seulement quand un organisateur offre des places, sans rythme fixe"
+   ]
+  },
+  {
+   "id": "cartes-fetes",
+   "posee_le": "2026-12-11",
+   "par": "Claude (revue de croissance du 11/12)",
+   "question": "Que faire des posts de fête prévus le 25/12 et le 31/12 (config.json, fetes) ?",
+   "contexte": "Ce sont des cartes génériques (« Joyeux Noël », « Bonne année ») sur une photo de décor générée, sans étiquette IA depuis le 08/12, qui ne montrent aucune soirée. Test des 15 000 personnes : toujours montrer le sujet en vrai.",
+   "options": [
+    "Les garder telles quelles",
+    "Les retirer",
+    "Les remplacer par la liste des vraies soirées de ce soir-là"
+   ]
+  }
+ ]
+}

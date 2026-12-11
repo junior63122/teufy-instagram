@@ -41,7 +41,13 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   planning, et peut embaucher, suspendre ou licencier lui-même (en l'écrivant dans l'historique du membre). Toujours dire que ce sont
   des avis simulés, pas de vraies personnes. Toujours plusieurs posts préparés (3 par passage : le prévu et deux autres formats qui marchent), le comité choisit parmi
   les approuvés (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir » ;
-  « tu peux publier mais le comité contrôle de toute façon »). Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
+  « tu peux publier mais le comité contrôle de toute façon »). **Le comité tranche les questions et son rôle est global** (directeur, 11/12/2026 :
+  « laisse le comité répondre à ces questions ! Il gère aussi le site web ! Son rôle est global, donc il doit aussi voir s'il y a des choses
+  à améliorer, changer ou supprimer sur le site ou autre ») : ne plus poser au directeur les questions de stratégie, de contenu, de planning
+  ou de site ; les écrire dans `equipe/questions.json` (question, contexte chiffré, options) : le comité les tranche au passage suivant du
+  robot, Claude applique la décision et le dit au directeur. Restent au directeur seulement ses règles écrites (clés, crédit IA, visuels
+  de concours, collaborations, rien d'inventé). Chaque lundi, revue du site par l'équipe (`revueSite`, `equipe/site.json` : améliorer,
+  changer, supprimer) ; Claude met en œuvre les points retenus qui passent le test des 15 000 personnes (tests, puis rapport). Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
   affiché seulement s'il est sur la fiche de la soirée (`stylesSurFiche`, `src/genres.mjs`) ; chaque image en ligne comparée à celle
   préparée après publication (`ecartImage`, `src/instagram.mjs`).
 - Site internet (teufyparty.com, généré par `src/site.mjs`) : à chaque modification importante, appliquer le

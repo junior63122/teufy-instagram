@@ -221,3 +221,59 @@ export function choisirCandidat(candidats = []) {
   ok.sort((a, b) => (b.pub?.type === 'pret') - (a.pub?.type === 'pret') || b.voix - a.voix || (b.prevu === true) - (a.prevu === true) || a.rang - b.rang);
   return ok[0] || null;
 }
+
+// --- Questions tranchées par le comité (directeur, 11/12/2026 : « laisse le comité répondre à ces questions ! ») -------------
+// Une question de stratégie, de contenu, de planning ou de site n'est plus posée au directeur : elle va dans
+// equipe/questions.json et le comité la tranche (avis individuels, puis décision de la direction marketing parmi les options).
+// Restent au directeur seulement ses règles écrites : clés secrètes, crédit IA, validation des visuels de concours,
+// collaborations, et tout ce qui demanderait d'inventer une information.
+export const RESERVE_DIRECTEUR = /cl[ée]s? secr[eè]te|cr[ée]dit (de l')?ia|visuels? (d[eu]s? )?concours|collaboration|inventer/i;
+export const reserveeAuDirecteur = (q = {}) => RESERVE_DIRECTEUR.test(`${q.question || ''} ${(q.options || []).join(' ')}`);
+const schemaAvisQuestion = (options) => ({ type: 'object', additionalProperties: false, required: ['choix', 'argument'], properties: {
+  choix: { type: 'string', enum: options }, argument: { type: 'string' } } });
+const schemaDecisionQuestion = (options) => ({ type: 'object', additionalProperties: false, required: ['choix', 'motif', 'conditions'], properties: {
+  choix: { type: 'string', enum: options }, motif: { type: 'string' }, conditions: { type: 'array', items: { type: 'string' } } } });
+export async function trancherQuestion(q, { effectif, ia, now = new Date(), resultats = [] }) {
+  const options = (q.options || []).filter(Boolean);
+  if (options.length < 2) throw new Error(`question ${q.id} : au moins deux options`);
+  if (reserveeAuDirecteur(q)) return { ...q, reserve_directeur: true };
+  const c = composerComite(effectif, { type: 'question', titre: q.question }, q.id);
+  const membres = [c.redac, c.da, ...c.panel].filter(Boolean);
+  const avis = [];
+  const contexte = `Question : ${q.question}\nContexte : ${q.contexte || '(aucun)'}\nOptions : ${options.map((o, i) => `${i + 1}. ${o}`).join(' ; ')}\nRésultats récents : ${JSON.stringify(resultats.slice(-10))}`;
+  for (const m of membres) {
+    try { const r = await ia(m.id, { system: `Tu joues ${fiche(m)} Équipe marketing de Teufy. Réponds en français, sans emoji.\n${REGLES}`, prompt: `${contexte}\n\nChoisis UNE option (texte exact) et donne ton argument en une ou deux phrases, d'après les résultats et ton métier.`, schema: schemaAvisQuestion(options) });
+      if (options.includes(r?.choix)) avis.push({ id: m.id, nom: m.nom, poste: m.poste, choix: r.choix, argument: r.argument }); }
+    catch { /* membre absent */ }
+  }
+  if (avis.length < 3 || !c.decideur) throw new Error(`question ${q.id} : comité impossible à réunir (${avis.length} avis)`);
+  const d = await ia(c.decideur.id, { system: `Tu joues ${fiche(c.decideur)}\n${REGLES}`, prompt: `${contexte}\n\nAvis de l'équipe :\n${JSON.stringify(avis, null, 1)}\n\nTranche : choisis UNE option (texte exact), donne le motif et les conditions à respecter pour l'appliquer (règles de Teufy comprises).`, schema: schemaDecisionQuestion(options) });
+  if (!options.includes(d?.choix)) throw new Error(`question ${q.id} : décision hors des options`);
+  const votes = Object.fromEntries(options.map((o) => [o, avis.filter((a) => a.choix === o).length]));
+  return { ...q, reponse: { choix: d.choix, motif: d.motif, conditions: d.conditions || [], votes, avis, par: `${c.decideur.nom} (${c.decideur.poste})`, le: now.toISOString().slice(0, 10) } };
+}
+
+// --- Revue du site par le comité (directeur, 11/12/2026 : « il gère aussi le site web ! son rôle est global ; il doit voir
+// s'il y a des choses à améliorer, changer ou supprimer sur le site ou autre ») : pôles site, application, DA et communication
+// proposent chacun un point concret ; la direction marketing et la DA retiennent ou refusent, avec une critique.
+const SCHEMA_POINT_SITE = { type: 'object', additionalProperties: false, required: ['page', 'constat', 'action', 'proposition', 'priorite'], properties: {
+  page: { type: 'string' }, constat: { type: 'string' }, action: { type: 'string', enum: ['ameliorer', 'changer', 'supprimer'] },
+  proposition: { type: 'string' }, priorite: { type: 'string', enum: ['haute', 'moyenne', 'basse'] } } };
+export async function revueSite({ effectif, ia, site = {}, now = new Date(), n = 6 }) {
+  const jour = now.toISOString().slice(0, 10);
+  const pris = new Set();
+  const tirer = (pole, k) => disponibles(effectif).filter((m) => m.pole === pole && !pris.has(m.id)).sort((a, b) => (a.derniere_revue_site || '').localeCompare(b.derniere_revue_site || '') || (b.score - a.score)).slice(0, k).map((m) => { pris.add(m.id); return m; });
+  const auteurs = [...tirer('site', 2), ...tirer('app', 1), ...tirer('da', 1), ...tirer('communication', 1), ...tirer('data', 1)].slice(0, n);
+  const contexte = `Le site teufyparty.com tel qu'il est en ligne (texte des pages principales, constats des contrôles) :\n${JSON.stringify(site).slice(0, 12000)}`;
+  const points = [];
+  for (const m of auteurs) {
+    try { const r = await ia(m.id, { system: `Tu joues ${fiche(m)} Équipe de Teufy, rôle global : Instagram ET site. Réponds en français, sans emoji.\n${REGLES}`, prompt: `${contexte}\n\nDonne UN point concret à améliorer, changer ou supprimer sur le site, vu par ton métier : la page, ce que tu constates (cité du texte ci-dessus), l'action, ta proposition précise et sa priorité. Rien d'inventé : seulement ce que tu vois dans le texte.`, schema: SCHEMA_POINT_SITE });
+      m.derniere_revue_site = jour; points.push({ id: `site-${m.id}-${jour}`, auteur: m.id, nom: m.nom, poste: m.poste, ...r }); }
+    catch { /* membre absent */ }
+  }
+  const dec = responsable(effectif, 'Direction marketing');
+  let vote = { classement: [], critiques: [] };
+  if (points.length >= 2 && dec) { try { vote = await ia(dec.id, { system: `Tu joues ${fiche(dec)}\n${REGLES}`, prompt: `Points de l'équipe sur le site :\n${JSON.stringify(points, null, 1)}\n\nClasse-les du plus utile au moins utile (ids) et donne à CHAQUE auteur une critique franche : retenu ou non, et pourquoi.`, schema: SCHEMA_VOTE }); } catch { /* vote impossible */ } }
+  const retenus = vote.classement.slice(0, 3);
+  return { le: now.toISOString(), points: points.map((p) => ({ ...p, statut: retenus.includes(p.id) ? 'retenu' : 'refuse', critique: vote.critiques.find((c) => c.id === p.id)?.critique || '' })) };
+}

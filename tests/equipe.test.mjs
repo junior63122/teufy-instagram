@@ -147,3 +147,49 @@ test('auto-contrôle : un post supprimé par le directeur n’est ni une panne n
   const l = (Array.isArray(h) ? h : h.posts).filter((x) => x.supprime?.par === 'directeur').map((x) => x.media);
   assert.ok(l.includes('18096751613657429') && l.includes('17867837244695503'));
 });
+
+test('questions : le comité tranche (avis puis direction), dans les options ; les règles du directeur lui restent', async () => {
+  const { trancherQuestion, reserveeAuDirecteur } = await import('../src/equipe.mjs');
+  const q = { id: 'q', question: 'Rythme des concours ?', options: ['Toutes les deux semaines', 'Par mois'] };
+  const ia = async (id, { schema }) => (schema.required.includes('motif') ? { choix: 'Par mois', motif: 'assez de lots', conditions: ['visuels validés par le directeur'] } : { choix: 'Toutes les deux semaines', argument: 'abonnés' });
+  const r = await trancherQuestion(q, { effectif: effectif(), ia, now: new Date('2026-12-11T12:00:00Z') });
+  assert.equal(r.reponse.choix, 'Par mois');
+  assert.ok(r.reponse.avis.length >= 3 && r.reponse.votes['Toutes les deux semaines'] === r.reponse.avis.length);
+  assert.match(r.reponse.par, /Direction marketing/);
+  await assert.rejects(() => trancherQuestion(q, { effectif: effectif(), ia: async () => ({ choix: 'Autre chose', argument: 'x', motif: 'x', conditions: [] }) }), /comité impossible|hors des options/);
+  await assert.rejects(() => trancherQuestion(q, { effectif: effectif(), ia: async () => { throw new Error('panne'); } }), /comité impossible/);
+  for (const t of ['Faut-il une clé secrète ?', 'Relancer les collaborations ?', 'Dépenser du crédit IA à la main ?', 'Qui valide les visuels du concours ?']) assert.equal(reserveeAuDirecteur({ question: t, options: ['a', 'b'] }), true, t);
+  assert.equal((await trancherQuestion({ id: 'c', question: 'Relancer les collaborations ?', options: ['oui', 'non'] }, { effectif: effectif(), ia })).reserve_directeur, true);
+  // Les trois questions du 11/12 sont dans la file du comité, pas réservées au directeur.
+  const Q = JSON.parse(readFileSync(new URL('../equipe/questions.json', import.meta.url), 'utf8')).questions;
+  for (const id of ['affiches-expirees', 'rythme-concours', 'cartes-fetes']) { const x = Q.find((y) => y.id === id); assert.ok(x && x.options.length >= 2 && !reserveeAuDirecteur(x), id); }
+});
+
+test('questions : file traitée par le robot à n’importe quel passage, décision écrite', async () => {
+  const { trancherQuestionsEnAttente } = await import('../src/equipe-robot.mjs');
+  const { mkdtempSync, writeFileSync: w } = await import('node:fs'); const os = await import('node:os'); const p = await import('node:path');
+  const f = p.join(mkdtempSync(p.join(os.tmpdir(), 'q-')), 'questions.json');
+  w(f, JSON.stringify({ questions: [{ id: 'a', question: 'x ?', options: ['o1', 'o2'] }, { id: 'b', question: 'y ?', options: ['o1', 'o2'], reponse: { choix: 'o1' } }] }));
+  let vus = [];
+  const lignes = await trancherQuestionsEnAttente({ fichier: f, journal: null, ia: null, trancher: async (q) => { vus.push(q.id); return { ...q, reponse: { choix: 'o2', motif: 'm', conditions: [], par: 'D (Direction marketing)' } }; } });
+  assert.deepEqual(vus, ['a'], 'une question déjà tranchée ne repasse pas');
+  assert.equal(JSON.parse(readFileSync(f, 'utf8')).questions[0].reponse.choix, 'o2');
+  assert.match(lignes[0], /o2/);
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /questionsOuvertes\(\)\.length\) \{ console\.log\(\(await trancherQuestionsEnAttente/);
+});
+
+test('site : le comité revoit le site chaque lundi (améliorer, changer, supprimer), à partir des vraies pages', async () => {
+  const { revueSite } = await import('../src/equipe.mjs');
+  const { contexteSite } = await import('../src/equipe-robot.mjs');
+  const c = contexteSite({ now: new Date('2026-12-14T08:00:00Z') });
+  assert.ok(c.pages.some((x) => x.page === '/') && c.pages.length >= 5, 'pages lues dans le site construit');
+  assert.ok(c.pages.every((x) => x.titre && !/<[a-z]/i.test(x.debut)), 'texte sans balises');
+  let n = 0;
+  const ia = async (id, { schema }) => (schema.required.includes('classement') ? { classement: [`site-${id}-x`], critiques: [] } : { page: '/', constat: `constat ${++n}`, action: 'ameliorer', proposition: 'p', priorite: 'haute' });
+  const r = await revueSite({ effectif: effectif(), ia, site: c, now: new Date('2026-12-14T08:00:00Z') });
+  assert.ok(r.points.length >= 4, 'pôles site, application, DA, communication');
+  assert.ok(r.points.every((p) => ['retenu', 'refuse'].includes(p.statut)));
+  const rob = readFileSync(new URL('../src/equipe-robot.mjs', import.meta.url), 'utf8');
+  assert.match(rob, /revueSite\(\{ effectif, ia, site: contexteSite/);
+});

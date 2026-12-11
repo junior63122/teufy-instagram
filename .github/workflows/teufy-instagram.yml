@@ -292,7 +292,7 @@ jobs:
 
       # Équipe marketing (directeur, 10/12/2026) : réunion du lundi (bilan des avis d'après les résultats, primes et sanctions,
       # salle de rédaction, revue du planning, veille). Passage programmé seulement (IA réservée aux robots).
-      - name: Réunion de l'équipe marketing (lundi)
+      - name: Réunion de l'équipe marketing (lundi) et questions tranchées par le comité
         if: always() && (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire'))
         continue-on-error: true
         run: |

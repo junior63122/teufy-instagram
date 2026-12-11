@@ -51,6 +51,21 @@ Le comité examine chacun, puis garde, parmi les posts approuvés, celui qui a l
 post prêt validé par le directeur passe devant s'il est approuvé). Aucun approuvé : rien n'est publié. Le choix est écrit
 dans `journal.md` et dans `publication.json` (`comite.choix`).
 
+**Le comité tranche les questions** (directeur, 11/12/2026 : « laisse le comité répondre à ces questions ! ») : toute question de
+stratégie, de contenu, de planning ou de site est écrite dans `questions.json` (question, contexte chiffré, deux options ou plus).
+Au passage suivant du robot, la rédaction en chef, la DA et un panel donnent chacun leur choix et leur argument ; la direction
+marketing tranche parmi les options, avec motif et conditions (`trancherQuestion`). Comité impossible à réunir : la question
+attend le passage suivant. Restent au directeur seulement ses règles écrites (clés secrètes, crédit IA, validation des visuels de
+concours, collaborations, rien d'inventé) : une telle question est marquée `reserve_directeur` et n'est pas tranchée ici.
+
+**Rôle global : le site aussi** (directeur, 11/12/2026 : « il gère aussi le site web ! Son rôle est global, il doit aussi voir s'il
+y a des choses à améliorer, changer ou supprimer sur le site ou autre ») : chaque lundi, deux membres du pôle site, un de
+l'application, un de la DA, un de la communication et un de la data lisent les pages principales du site telles qu'elles sont en
+ligne (plus trois pages qui changent chaque semaine) et les constats encore ouverts des audits, puis proposent chacun un point
+concret (page, constat cité, améliorer, changer ou supprimer, priorité). La direction marketing en retient trois, avec une
+critique pour chacun (`revueSite`, `site.json`). Point retenu : +3 au score de l'auteur. Claude met en œuvre les points retenus
+qui passent le test des 15 000 personnes, avec les tests du site.
+
 Tout est écrit : `comites/AAAA-MM-JJ-<post>.json` (avis, débat, décision) et `journal.md` (une ligne par comité).
 
 ## Chaque lundi : la réunion

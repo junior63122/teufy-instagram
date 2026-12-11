@@ -2,7 +2,7 @@
 // post, et réunion hebdomadaire (bilan des résultats, primes et sanctions, salle de rédaction, revue du planning, veille).
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, appendFileSync } from 'node:fs';
 import path from 'node:path';
-import { DOSSIER, lireEffectif, ecrireEffectif, deliberer, archiverComite, noterAvis, decisionsRH, nouveauMembre, salleDeRedaction, revuePlanning, disponibles, choisirCandidat, voixDe } from './equipe.mjs';
+import { DOSSIER, lireEffectif, ecrireEffectif, deliberer, archiverComite, noterAvis, decisionsRH, nouveauMembre, salleDeRedaction, revuePlanning, disponibles, choisirCandidat, voixDe, trancherQuestion, revueSite } from './equipe.mjs';
 
 const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
 const ROOT = path.resolve(DOSSIER, '..');
@@ -55,6 +55,45 @@ export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), 
   return { gagnant: g ? { id: g.id, ...g.decision_comite } : null, candidats: resume };
 }
 
+// --- Questions en attente (equipe/questions.json) : tranchées par le comité, à n'importe quel passage ----------------------
+export const F_QUESTIONS = path.join(DOSSIER, 'questions.json');
+export const questionsOuvertes = (f = F_QUESTIONS) => (lire(f, { questions: [] }).questions || []).filter((q) => !q.reponse && !q.reserve_directeur);
+export async function trancherQuestionsEnAttente({ config, ia = iaEquipe(config), now = new Date(), fichier = F_QUESTIONS, journal = path.join(DOSSIER, 'journal.md'), trancher = trancherQuestion } = {}) {
+  const doc = lire(fichier, { questions: [] }); const effectif = lireEffectif(); const lignes = [];
+  for (const [i, q] of (doc.questions || []).entries()) {
+    if (q.reponse || q.reserve_directeur) continue;
+    try {
+      const r = await trancher(q, { effectif, ia, now, resultats: resultatsRecents() }); doc.questions[i] = r;
+      lignes.push(r.reserve_directeur ? `- ${q.id} : réservée au directeur (une de ses règles écrites), pas tranchée par le comité.` : `- ${q.id} : **${r.reponse.choix}** (${r.reponse.par}). ${r.reponse.motif}${r.reponse.conditions.length ? ` Conditions : ${r.reponse.conditions.join(' ; ')}.` : ''}`);
+    } catch (err) { lignes.push(`- ${q.id} : pas tranchée ce passage (${err.message}), reprise au suivant.`); }
+  }
+  writeFileSync(fichier, JSON.stringify(doc, null, 1) + '\n');
+  ecrireEffectif(effectif);
+  if (journal && lignes.length) appendFileSync(journal, `\n## Questions tranchées par le comité, ${now.toISOString().slice(0, 16).replace('T', ' ')} (avis simulés)\n\n${lignes.join('\n')}\n`);
+  return lignes;
+}
+
+// Ce que le comité voit du site : texte des pages principales tel qu'il est en ligne (+ quelques pages qui tournent chaque
+// semaine) et constats encore ouverts des audits. Lu dans les pages construites du dépôt, sans IA.
+const PAGES_FIXES = ['', 'ce-soir', 'ce-week-end', 'soirees-nice', 'soirees-techno', 'clubs-bars', 'avantages'];
+const PAGES_TOURNANTES = ['nouvel-an', 'partenaires', 'a-propos', 'faq', 'soirees-cannes', 'soirees-toulon', 'soirees-monaco', 'soirees-gratuites', 'soirees-etudiantes', 'festivals', 'restaurants', 'after', 'manger-tard', 'actus', 'ambassadeurs', 'bde', 'presse', 'soirees-house', 'soirees-rap', 'soirees-afro'];
+const texteDe = (h) => h.replace(/<(script|style|svg|noscript)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/\s+/g, ' ').trim();
+export function contexteSite({ racine = ROOT, now = new Date() } = {}) {
+  const semaine = Math.floor(now.getTime() / (7 * 864e5));
+  const tour = [0, 1, 2].map((k) => PAGES_TOURNANTES[(semaine * 3 + k) % PAGES_TOURNANTES.length]);
+  const pages = [];
+  for (const d of [...PAGES_FIXES, ...tour]) {
+    const f = path.join(racine, d, 'index.html'); if (!existsSync(f)) continue;
+    const h = readFileSync(f, 'utf8');
+    const t = (re) => texteDe((h.match(re) || [])[1] || '');
+    pages.push({ page: `/${d ? `${d}/` : ''}`, titre: t(/<title[^>]*>([\s\S]*?)<\/title>/i), description: texteDe((h.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || ''),
+      h1: t(/<h1[^>]*>([\s\S]*?)<\/h1>/i), h2: [...h.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((m) => texteDe(m[1])).filter(Boolean).slice(0, 10),
+      debut: texteDe((h.match(/<main[\s\S]*?<\/main>/i) || [h])[0]).slice(0, 600) });
+  }
+  const reg = existsSync(path.join(racine, 'audits', 'REGISTRE.md')) ? readFileSync(path.join(racine, 'audits', 'REGISTRE.md'), 'utf8').split('\n').filter((l) => /FAILED|PARTIAL|PENDING|BLOCKED|UNKNOWN/.test(l)).slice(0, 25).map((l) => l.slice(0, 220)) : [];
+  return { pages, constats_ouverts_des_audits: reg };
+}
+
 // --- Réunion hebdomadaire (chaque lundi, passage programmé) ------------------------------------------------------------
 export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Date(), agenda = [] } = {}) {
   const effectif = lireEffectif();
@@ -89,6 +128,15 @@ export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Da
   // 3. Revue du planning de la semaine (même comité que pour un post).
   try { const r = await revuePlanning({ effectif, ia, planning: config.calendrier || config.planning || {}, resultats: resultatsRecents(), now }); archiverComite({ id: 'planning', date: jour, titre: 'Planning de la semaine' }, r, { effectif }); rapport.push('## Revue du planning', '', `Décision : **${r.decision}**. ${r.motif}`, ...(r.direction?.corrections || []).map((c) => `- ${c}`), ''); }
   catch (err) { rapport.push(`Revue du planning impossible : ${err.message}`, ''); }
+  // 3 bis. Revue du site par l'équipe (rôle global, directeur 11/12/2026) : points à améliorer, changer ou supprimer.
+  try {
+    const rs = await revueSite({ effectif, ia, site: contexteSite({ now }), now });
+    for (const p of rs.points) { const m = effectif.membres.find((x) => x.id === p.auteur); if (!m) continue; const pts = p.statut === 'retenu' ? 3 : 0; m.score = Math.min(100, (m.score ?? 50) + pts); m.historique = [...(m.historique || []), { le: jour, type: `site-${p.statut}`, texte: `${p.page} : ${p.proposition} ${p.critique}`.trim(), points: pts }].slice(-40); }
+    const fs = path.join(DOSSIER, 'site.json'); writeFileSync(fs, JSON.stringify([...lire(fs, []), ...rs.points].slice(-200), null, 1) + '\n');
+    rapport.push('## Revue du site', '', ...(rs.points.length ? rs.points.map((p) => `- **${p.statut === 'retenu' ? 'Retenu' : 'Refusé'}** · ${p.nom} (${p.poste}) · ${p.page} · ${p.action} (${p.priorite}) : ${p.proposition} Constat : ${p.constat} ${p.critique}`.trim()) : ['- Aucun point (équipe du site absente).']), '');
+  } catch (err) { rapport.push(`Revue du site impossible : ${err.message}`, ''); }
+  // 3 ter. Questions en attente : tranchées par le comité.
+  try { const q = await trancherQuestionsEnAttente({ config, ia, now }); if (q.length) rapport.push('## Questions tranchées', '', ...q, ''); } catch (err) { rapport.push(`Questions impossibles : ${err.message}`, ''); }
   // 4. Ressources humaines : avertissements, suspensions, licenciements, remplacements, primes, promotions.
   for (const m of effectif.membres) if (m.statut === 'actif' && m.pole !== 'direction' && (m.propositions || 0) >= 3 && !(m.retenues || 0) && !m.alerte_propositions) { m.alerte_propositions = jour; m.score = Math.max(0, (m.score ?? 50) - 3); m.historique.push({ le: jour, type: 'pénalité', texte: 'trois propositions refusées de suite : doit revoir sa copie (voir les critiques reçues)', points: -3 }); }
   const rh = decisionsRH(effectif, { now, recruter: (m) => nouveauMembre(m, { now, existants: effectif.membres }) });
