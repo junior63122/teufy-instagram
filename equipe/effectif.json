@@ -54,7 +54,9 @@
     "evenementiel",
     "polemique"
    ],
-   "role": "valide ou refuse chaque post et chaque planning ; tranche les débats"
+   "role": "valide ou refuse chaque post et chaque planning ; tranche les débats",
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "amira-moreau",
@@ -124,7 +126,9 @@
     "redaction",
     "verification"
    ],
-   "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée"
+   "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "margaux-mendy",
@@ -157,7 +161,9 @@
    "supervise": [
     "da"
    ],
-   "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille"
+   "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "florian-benali",
@@ -252,7 +258,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "arthur-amrani",
@@ -774,7 +782,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "noah-sow",
@@ -1383,7 +1393,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "raphael-amrani",
@@ -1499,7 +1511,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "solene-fabre",
@@ -1963,7 +1977,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "adam-ricci",
@@ -2282,7 +2298,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "louna-pereira",
@@ -2311,7 +2329,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "valentin-renard",
@@ -2630,7 +2650,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "moussa-ba",
@@ -2920,7 +2942,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "maya-leroy",
@@ -3355,7 +3379,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "antoine-ndiaye",
@@ -3587,7 +3613,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "valentin-esposito",
@@ -3616,7 +3644,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "zoe-fontaine",
@@ -4138,7 +4168,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "laura-pereira",
@@ -4196,7 +4228,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "lilou-mercier",
@@ -4428,7 +4462,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "kevin-romano",
@@ -4602,7 +4638,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "inaya-santos",
@@ -4921,7 +4959,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "camille-lemoine",
@@ -5008,7 +5048,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-11T17:14:53.026Z",
+   "comites": 1
   },
   {
    "id": "ali-cohen",

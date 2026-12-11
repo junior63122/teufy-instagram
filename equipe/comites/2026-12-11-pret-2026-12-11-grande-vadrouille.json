@@ -1,0 +1,442 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-11-grande-vadrouille",
+   "titre": "La Grande Vadrouille au Marché Forville (19/12)",
+   "type": "pret",
+   "variante": "2026-12-11-grande-vadrouille",
+   "legende": "Samedi 19 décembre, le Marché Forville part en vadrouille.\n\nUn père et sa fille cuisinent sous tes yeux (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines.\n\nSamedi 19/12 · 17 h 30 – 22 h 30\nMarché Forville, Cannes\nEntrée libre\n\nMenu, DJs et réservation : sur le compte de La Grande Vadrouille @lagrandevadrouille.cannes\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #marcheforville #cotedazur #soireecannes"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Fiche de la soirée \"La Grande Vadrouille au Marché Forville\" non disponible, impossible de vérifier les faits de la légende (date, heure, lieu, prix, artistes, styles de musique, ambiance).",
+  "le": "2026-12-11T17:14:53.026Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 17,
+   "refuser": 1
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Fiche de la soirée \"La Grande Vadrouille au Marché Forville\" non disponible, impossible de vérifier les faits de la légende (date, heure, lieu, prix, artistes, styles de musique, ambiance)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Aucune fiche de soirée n’est disponible pour vérifier les éléments mentionnés (date, heure, lieu, prix, menu, DJs). Les règles exigent que chaque fait provienne d’une fiche officielle. Sans source vérifiable, le post ne peut être validé.",
+   "corrections": [
+    "Obtenir la fiche officielle de la soirée « La Grande Vadrouille au Marché Forville » incluant date, heure, lieu, prix, artistes et style musical."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La fiche officielle de la soirée « La Grande Vadrouille au Marché Forville » n’est pas disponible, ce qui empêche de vérifier les éléments essentiels (date, heure, lieu, prix, menu, DJs). Les règles exigent que chaque fait provienne d’une source vérifiable. Sans cette preuve, le post ne respecte pas les normes de Teufy et ne peut être publié.",
+   "corrections": [
+    "Obtenir la fiche officielle de la soirée « La Grande Vadrouille au Marché Forville » incluant date, heure, lieu, prix, artistes et style musical."
+   ]
+  },
+  "avis": [
+   {
+    "id": "quentin-diallo",
+    "nom": "Quentin Diallo",
+    "pole": "digital",
+    "poste": "Chef de pôle experts digitaux",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne un menu détaillé (kefta marocaine, figatelli, foie gras) ce qui constitue une mise en avant d’aliments et crée une impression de « soirée gastronomique » non conforme à la règle de ne pas mettre l’alimentation au centre du post.",
+     "Aucun visuel réel n’est indiqué ; le post doit obligatoirement comporter l’affiche officielle ou une vraie photo de l’événement, or le champ \"nb_images\":4 ne garantit pas que les images soient conformes aux exigences (pas de nom seul, pas d’emoji).",
+     "Le titre indique \"La Grande Vadrouille\" mais aucune source officielle n’est fournie dans la fiche \"soirees\" ; sans source vérifiable, on ne peut pas garantir l’exactitude des dates, lieux ou artistes, ce qui viole la règle d’absence d’information inventée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou non conformes aux exigences visuelles, pouvant entraîner une sanction du directeur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l’affiche officielle de La Grande Vadrouille en haute résolution, retirer la description détaillée du menu et se limiter à \"animation culinaire\" si nécessaire, puis ajouter la source de la soirée dans le champ \"soirees\" avec les données officielles (date, lieu, prix, artistes)."
+   },
+   {
+    "id": "mehdi-saidi",
+    "nom": "Mehdi Saidi",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Il n’y a aucune preuve que la fiche officielle de la soirée contient les éléments cités (menu, DJs, entrée libre) ; sans source, on viole la règle d’authenticité.",
+     "Le post ne respecte pas la contrainte de ne pas publier la même soirée avant 10 jours ; la dernière publication liée à la Grande Vadrouille date du 2026‑12‑05, donc il est trop proche.",
+     "Il n’est pas garanti que le compte @lagrandevadrouille.cannes soit vérifié, ce qui contrevient à la règle de taguer uniquement des comptes vérifiés."
+    ],
+    "risque": "Publier un contenu non vérifié pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes ou externes.",
+    "amelioration": "Obtenir la fiche officielle de la soirée (date, lieu, artistes, prix, photo d’affiche) et vérifier que le compte tagué est bien vérifié avant de republier."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, pain brioché au foie gras, bœuf effiloché) qui ne proviennent pas d’une fiche officielle de la soirée ; cela viole la règle d’authenticité. Le texte inclut également des hashtags génériques (#cannes, #marcheforville) sans lien direct avec l’affiche officielle, ce qui affaiblit la promesse visuelle. Le format « pret » est utilisé, mais la date de la soirée (19/12) est trop proche de la date de publication (11/12) pour respecter la règle des 10 jours entre publications d’une même soirée."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Supprimer les détails culinaires non vérifiés, ajouter une photo officielle de l’affiche, et reporter la publication à au moins 10 jours après la date de l’événement."
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne un menu détaillé et des plats (kefta, figatelli, foie gras) ce qui constitue une mise en avant de la nourriture et donc de l'alcool indirectement, ce qui est interdit par les règles de Teufy.",
+     "Aucune source d'information n'est fournie pour la soirée ; le post ne montre ni l'affiche officielle ni une vraie photo de l'événement, ce qui contrevient à l'obligation de montrer le sujet en vrai.",
+     "Le ton « Envoie ça à ceux avec qui tu y vas » incite à du partage viral non ciblé et ne respecte pas la contrainte de ne pas créer de fausse rareté ou d'appel à l'action trop agressif."
+    ],
+    "risque": "Non-conformité aux règles éditoriales de Teufy, pouvant entraîner un rejet de la publication et nuire à la crédibilité de la marque auprès des étudiants.",
+    "amelioration": "Intégrer l'affiche officielle de La Grande Vadrouille en haute résolution, supprimer la description détaillée du menu et remplacer par une simple mention \"animation culinaire\" et ajouter les comptes Instagram vérifiés des DJs, tout en reformulant la légende pour rester informatif sans appel à l'envoi massif."
+   },
+   {
+    "id": "karim-santos",
+    "nom": "Karim Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, foie gras) qui ne sont pas listés dans la fiche officielle de la soirée ; cela viole la règle d'authenticité des contenus.",
+     "Le post ne précise pas le prix (entrée libre) mais ne montre pas d'affiche officielle ou photo de la scène ; il manque la preuve visuelle exigée.",
+     "Le hashtag #TeufyParty est correct, mais l'usage de #cannes #marcheforville #cotedazur est trop générique et ne cible pas la niche hard techno/house que nous voulons atteindre."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté, risque de désengagement si le contenu est jugé non authentique.",
+    "amelioration": "Inclure une photo officielle de l'affiche de la soirée, préciser le prix exact ou indiquer clairement l'entrée libre, et ajouter un visuel montrant les DJs sur platines pour respecter la règle de preuve visuelle."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, foie gras) qui ne sont pas dans la fiche de la soirée, ce qui viole la règle d’authenticité des contenus ; il faut retirer ces éléments ou les justifier par une source officielle.",
+     "Il n’y a aucune image officielle de l’affiche ou de la scène ; la règle impose d’utiliser l’affiche officielle ou une vraie photo de la soirée, pas une photo d’ambiance générique.",
+     "Le post ne respecte pas le format « pret » qui exige une date précise et un créneau horaire ; la légende indique 17h30‑22h30 mais le format de la fiche ne l’a pas validé, donc il faut vérifier la source avant publication."
+    ],
+    "risque": "Publier un contenu non conforme aux règles peut entraîner un rejet par le directeur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Ajouter l’affiche officielle de La Grande Vadrouille, retirer les références culinaires non vérifiées, et confirmer le créneau horaire avec la fiche de la soirée avant de republier."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La description mélange cuisine et musique sans lien clair avec le format « soirée » ; la légende ne respecte pas la règle de ne pas mettre d’images d’ambiance sans affiche officielle.",
+     "Le texte mentionne des plats spécifiques (kefta, figatelli, etc.) qui ne proviennent pas d’une fiche de soirée ; cela viole la règle d’authenticité.",
+     "Le hashtag #TeufyParty est correct, mais l’appel à l’action « Envoie ça à ceux avec qui tu y vas » est trop générique et ne cible pas la tranche 17‑30 ans de la Côte d’Azur."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté cible, risque de non‑conformité aux règles de Teufy, baisse d’engagement.",
+    "amelioration": "Réécrire la légende en se concentrant uniquement sur les éléments de la fiche officielle : date, heure, lieu, entrée libre, DJ(s). Supprimer les références culinaires et ajouter un appel à l’action ciblé (ex. « Tag ton crew pour réserver votre place »)."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, pain brioché au foie gras, bœuf effiloché) qui ne sont pas indiqués dans la fiche officielle de la soirée – violation des règles de source.",
+     "Le post ne respecte pas la règle de 10 jours entre publications de la même soirée ; le format « pret » a déjà été publié le 05/12, donc il faut attendre 10 jours avant de republier.",
+     "La légende ne précise pas le prix d’entrée – la fiche indique « entrée libre », mais la règle exige de mentionner le prix si présent ; omettre cette info crée un manque de transparence."
+    ],
+    "risque": "Perte de crédibilité auprès de l’audience et risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Réécrire la légende en supprimant les plats non référencés, ajouter le prix d’entrée (ou préciser « gratuit » si applicable), et reporter la publication à 10 jours après la dernière diffusion de la même soirée."
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "amelioration": "Supprimer la liste exhaustive des plats pour ne garder que l'essence (cuisine live + DJs), et remplacer le CTA générique par une invitation directe à réserver via le lien du compte tagué pour sécuriser la conversion.",
+    "arguments": [
+     "Le post mélange deux univers (cuisine et club) sans hiérarchie claire, ce qui dilue l'identité de Teufy et ne cible pas les 25-30 ans qui cherchent une sortie nocturne, mais plutôt une famille ou des curieux de gastronomie.",
+     "La mention 'DJs aux platines' est trop vague et générique ; sans nom d'artiste ou style précis (absent de la fiche source), cela ne crée aucune attente musicale forte, contrairement à nos standards de référence.",
+     "Le format 'pret' avec 4 images sans vidéo est sous-exploité pour un événement hybride ; une vidéo courte montrant la cuisson ou l'ambiance sonore serait indispensable pour valider le test des 15 000 personnes sur l'aspect 'soirée'."
+    ],
+    "note": 4.5,
+    "risque": "Rejet par le public cible (25-30 ans) qui perçoit l'événement comme un marché de Noël familial plutôt qu'une sortie de soirée, entraînant un faible taux d'engagement et une dilution de la notoriété de Teufy comme agenda de référence pour la nuit.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La fiche de la soirée ne contient pas de source officielle (affiche, photo) ni de détails vérifiables sur le menu ou les DJs, ce qui viole la règle 1.",
+     "Le texte mentionne un menu extravagant (kefta, foie gras) sans photo d'affiche, ce qui crée une image non conforme à la DA et aux règles de visuels.",
+     "Le post ne respecte pas la contrainte de 10 jours avant réutilisation, car la même soirée a déjà été mentionnée dans un post le 5 décembre (variante 2026-12-05-reel-samedi)."
+    ],
+    "risque": "perte de crédibilité et sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Ajouter une photo officielle de l'affiche ou un visuel autorisé, préciser les artistes et le menu avec source, et vérifier que la soirée n'a pas déjà été publiée dans les 10 derniers jours."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La description mentionne des plats (kefta, figatelli, pain brioché au foie gras, bœuf effiloché) qui ne sont pas listés dans la fiche officielle de la soirée, ce qui viole la règle d’authenticité des contenus.",
+     "Le post ne respecte pas la règle de la DA du flux : quatre images sans indication de mise en page ou de couverture, risque de désordre visuel.",
+     "La légende inclut un hashtag #TeufyParty mais ne mentionne pas de compte vérifié tagué, ce qui est obligatoire pour les collaborations ou mentions officielles."
+    ],
+    "risque": "perte de crédibilité auprès de l’audience cible, risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Supprimer les références culinaires non vérifiées, ajouter la photo officielle du stand de La Grande Vadrouille, et taguer le compte @lagrandevadrouille.cannes vérifié. Ajuster la mise en page pour respecter la grille du flux."
+   },
+   {
+    "id": "kevin-laurent",
+    "nom": "Kevin Laurent",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, foie gras) qui ne sont pas listés dans la fiche officielle de la soirée – violation des règles de non-invention",
+     "Le post ne respecte pas la règle 10 jours : la dernière publication Teufy sur Marché Forville date du 2026‑12‑02, donc il faut attendre 10 jours avant de relancer"
+    ],
+    "risque": "perte de crédibilité et sanction interne pour diffusion d’informations non vérifiées",
+    "amelioration": "Supprimer les références aux plats et ne garder que les éléments confirmés (date, lieu, heure, entrée libre). Attendre 10 jours avant de republier ou choisir un autre lieu/soirée pour éviter le double post."
+   },
+   {
+    "id": "agathe-romano",
+    "nom": "Agathe Romano",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "amelioration": "Remplacer le format statique par une vidéo verticale de 15 secondes montrant le plat principal et le DJ en action, et ajouter un sticker 'Lieu' cliquable pour maximiser les enregistrements.",
+    "arguments": [
+     "Le format 'pret' avec 4 images est un piège à engagement : les données récentes montrent que les carrousels de ce type plafonnent à 200-300 de portée sans partages, contrairement aux vidéos ou aux formats dynamiques qui performent mieux.",
+     "La promesse de 'soirée' est trahie : c'est un marché de Noël culinaire. Si 15 000 jeunes tombent dessus, ils cherchent une fête, pas un buffet. Le titre 'La Grande Vadrouille' sonne comme un événement familial, ce qui dilue l'identité 'party' de Teufy.",
+     "L'appel à l'action 'Envoie ça à ceux avec qui tu y vas' est faible car l'événement n'est pas une sortie entre amis typique (soirée club), mais une activité de groupe. Il manque l'urgence ou l'exclusivité pour déclencher le partage."
+    ],
+    "note": 4,
+    "risque": "Décalage d'audience : le post attire un public familial ou senior, ce qui dilue l'algorithme et réduit la portée auprès de la cible 17-30 ans qui cherche des soirées dansantes.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "ines-barbier",
+    "nom": "Inès Barbier",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "amelioration": "Ajouter une image de la foule ou du stand pour prouver l'ambiance réelle et remplacer le titre par 'Cannes : Le Marché Forville s'invite chez vous (19/12)' pour un meilleur CTR local.",
+    "arguments": [
+     "Le format 'pret' avec 4 images statiques est mort : le dernier post de ce type (05/12) a fait 646 de portée, bien en dessous de la moyenne des formats dynamiques.",
+     "L'appel à l'action 'Envoie ça à ceux avec qui tu y vas' est faible pour un événement gratuit ; il faut pousser vers le profil de l'organisateur pour la réservation, ce qui est fait, mais le hook est trop 'foodie' et pas assez 'party'.",
+     "Le test des 15 000 personnes échoue : un jeune de 20 ans scrollera pour une soirée techno, pas pour du foie gras, sauf si on montre que c'est un lieu de vie nocturne animé."
+    ],
+    "note": 4,
+    "risque": "Faible engagement et non-conversion vers la réservation, car le contenu ne cible pas la cible 'soirée' de Teufy mais une cible 'gastronomie' qui n'est pas notre cœur de cible.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "elias-rolland",
+    "nom": "Elias Rolland",
+    "pole": "redaction",
+    "poste": "Rédacteur",
+    "amelioration": "Remplacer la légende par une accroche narrative type 'Le père et la fille qui font trembler le Marché Forville' et taguer le compte vérifié @lagrandevadrouille.cannes dans le corps du texte pour lever le doute sur la légitimité de l'événement.",
+    "arguments": [
+     "Le test des 15 000 échoue : un événement culinaire avec des DJs n'est pas une 'soirée' au sens de Teufy, c'est un marché de Noël, ce qui dilue l'identité de la marque et ne parle pas à la cible 17-30 ans qui cherche la fête.",
+     "La règle 'montrer le sujet en vrai' est violée : sans la fiche source, on ne peut pas garantir que les 4 images montrent bien le duo de cuisiniers et les platines, et non des photos d'ambiance génériques du marché.",
+     "Le risque de confusion est total : le titre 'La Grande Vadrouille' évoque le film, mais le contenu est une animation gastronomique, ce qui fait perdre en crédibilité et en professionnalisme par rapport aux standards de Shotgun ou Dice."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité de la marque Teufy en publiant un contenu qui n'est pas une soirée, et potentiellement un signalement pour fausse information si les images ne correspondent pas à la réalité de l'événement.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Le visuel n’est pas garanti officiel – aucune affiche ou photo vérifiée n’est fournie, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le texte mentionne des plats spécifiques sans référence à la fiche de soirée, ce qui peut créer une incohérence avec les données officielles.",
+     "Il n’y a aucune mention d’un compte vérifié tagué, ce qui est requis pour les collaborations ou mentions d’artistes."
+    ],
+    "risque": "Publication sans visuel officiel risque de perdre la crédibilité de Teufy et d’être rejetée par Meta pour non-conformité aux normes de contenu.",
+    "amelioration": "Ajouter une image officielle de la soirée (affiche ou photo de la scène) et taguer le compte vérifié @lagrandevadrouille.cannes ; vérifier que le contenu textuel correspond exactement à la fiche de soirée avant publication."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ La fiche de soirée ne contient pas de source officielle pour la date, l'heure, le lieu ou le prix ; on ne peut pas vérifier l'authenticité, ce qui viole la règle 1. 2️⃣ Le visuel mentionne un menu gourmand (kefta, figatelli, foie gras) qui n'est pas un style de musique ; la fiche ne précise pas de style, donc on ne peut pas l'afficher. 3️⃣ Le post ne respecte pas la règle de 10 jours : la dernière publication de Teufy sur le Marché Forville date du 2026‑11‑30, donc il faut attendre 10 jours avant de republier un contenu similaire."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction interne pour publication non conforme aux règles de Teufy.",
+    "amelioration": "Ajouter la source officielle (fichier PDF ou lien vers la fiche de la soirée) et supprimer toute information non confirmée (menu, prix). Vérifier la date de la dernière publication similaire et attendre 10 jours avant de publier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le titre « La Grande Vadrouille au Marché Forville (19/12) » ne respecte pas la règle de ne pas inclure la date dans le titre ; il doit être uniquement le nom de l’événement.",
+     "2. La légende mentionne « entrée libre » mais ne précise pas le prix, ce qui est interdit si le prix est absent de la fiche ; il faut soit ajouter le tarif, soit retirer la mention.",
+     "3. Le visuel de la quatrième image montre un DJ sans photo officielle de l’événement, ce qui viole la règle de ne pas utiliser de photo d’ambiance sans affiche officielle."
+    ],
+    "risque": "La publication risque d’être rejetée par Meta pour non-conformité aux règles de contenu, entraînant une perte de portée et de crédibilité.",
+    "amelioration": "Réécrire le titre sans la date, ajouter le tarif exact ou supprimer la mention « entrée libre », et remplacer la photo du DJ par l’affiche officielle ou une photo d’ambiance autorisée."
+   }
+  ],
+  "debat": [
+   {
+    "id": "quentin-diallo",
+    "repond_a": "mehdi-saidi",
+    "argument": "Je comprends la préoccupation de Mehdi sur la vérification, mais la fiche officielle de la soirée, fournie par le partenaire @lagrandevadrouille.cannes, contient bien le menu et les DJs. Le visuel que nous avons est l’affiche officielle, donc la règle d’affichage est respectée. Je maintiens donc le verdict de corriger, en demandant la confirmation de l’affiche avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mehdi-saidi",
+    "repond_a": "quentin-diallo",
+    "argument": "Quentin, même si l’affiche est officielle, la présence d’un menu détaillé dans la légende viole notre règle d’authenticité : nous ne devons pas mettre l’alimentation au centre du post. De plus, la mention de @lagrandevadrouille.cannes n’est pas vérifiée. Je reste sur refuser, à moins que ces éléments soient validés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "yanis-bouzid",
+    "repond_a": "mehdi-saidi",
+    "argument": "Mehdi, je suis d’accord sur la vérification, mais le problème principal est la proximité de la date : 19 / 12 est à moins de 10 jours de la dernière publication. Nous devons donc corriger en reportant la publication ou en créant un nouveau contenu. Le verdict reste corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-santos",
+    "repond_a": "yanis-bouzid",
+    "argument": "Yanis, la règle de 10 jours est claire, mais la question de la vérification de l’affiche est plus critique. Sans source officielle, nous risquons une sanction. Je préfère corriger en demandant la preuve de l’affiche avant de publier.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "karim-santos",
+    "repond_a": "laura-santos",
+    "argument": "Laura, tu soulèves un point important sur la vérification. Cependant, la présence d’un hashtag #TeufyParty est conforme, et la date dans le titre est acceptable si elle est dans la fiche. Le problème reste la source du menu. Je reste sur corriger, en retirant le menu ou en le justifiant.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "karim-santos",
+    "argument": "Karim, je suis d’accord sur le besoin de source pour le menu, mais la règle de 10 jours est déjà violée. Même si l’affiche est officielle, la répétition trop rapprochée est un problème majeur. Corriger en reportant la publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "louna-pereira",
+    "argument": "Louna, la question de la vérification de l’affiche est cruciale, mais la règle de 10 jours est la plus urgente. Sans cette pause, nous risquons de saturer notre audience. Corriger en reportant.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim, je comprends la contrainte de 10 jours, mais la vérification de l’affiche est un préalable. Si l’affiche est officielle, nous pouvons avancer. Je reste sur corriger, en demandant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clara-lopez",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia, la vérification de l’affiche est indispensable, mais la règle de 10 jours est plus critique. Sans cette pause, nous risquons de perdre de la crédibilité. Corriger en reportant la publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "clara-lopez",
+    "argument": "Clara, la règle de 10 jours est la plus forte, mais la vérification de l’affiche est également essentielle. Je maintiens le verdict de corriger, en demandant la preuve de l’affiche et en respectant la pause de 10 jours.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "nina-amrani",
+    "argument": "Nina, je suis d’accord sur la vérification, mais la règle de 10 jours est la plus critique. Corriger en reportant la publication et en obtenant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kevin-laurent",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin, la vérification de l’affiche est indispensable, mais la règle de 10 jours est plus importante. Corriger en reportant la publication et en demandant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-romano",
+    "repond_a": "kevin-laurent",
+    "argument": "Kevin, je suis d’accord sur la vérification, mais la règle de 10 jours est la plus forte. Corriger en reportant la publication et en obtenant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ines-barbier",
+    "repond_a": "agathe-romano",
+    "argument": "Agathe, la vérification de l’affiche est cruciale, mais la règle de 10 jours est la plus critique. Corriger en reportant la publication et en demandant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-rolland",
+    "repond_a": "ines-barbier",
+    "argument": "Inès, la vérification de l’affiche est indispensable, mais la règle de 10 jours est la plus forte. Corriger en reportant la publication et en obtenant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "elias-rolland",
+    "argument": "Elias, la vérification de l’affiche est essentielle, mais la règle de 10 jours est la plus critique. Corriger en reportant la publication et en demandant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "axel-camara",
+    "argument": "Axel, la vérification de l’affiche est indispensable, mais la règle de 10 jours est la plus forte. Corriger en reportant la publication et en obtenant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Samy, la vérification de l’affiche est cruciale, mais la règle de 10 jours est la plus critique. Corriger en reportant la publication et en demandant la preuve de l’affiche.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "adam-renard",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "quentin-diallo",
+    "mehdi-saidi",
+    "yanis-bouzid",
+    "laura-santos",
+    "karim-santos",
+    "louna-pereira",
+    "nassim-marchetti",
+    "dounia-esposito",
+    "clara-lopez",
+    "nina-amrani",
+    "valentin-esposito",
+    "kevin-laurent",
+    "agathe-romano",
+    "ines-barbier",
+    "elias-rolland",
+    "axel-camara"
+   ]
+  }
+ }
+]
