@@ -7438,7 +7438,7 @@
  "v2|d8887d90c52a": {
   "ok": false,
   "vide": true,
-  "le": "2026-11-28T14:13:00.157Z",
+  "le": "2026-12-11T17:16:00.611Z",
   "nom": "Karaoké aux Folies d'Edmonde",
   "lu": {
    "titre": "",
@@ -11682,5 +11682,53 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|f2cbfb0f6500": {
+  "ok": true,
+  "le": "2026-12-11T17:16:03.410Z",
+  "nom": "XMASROC – House × Tech House au Castelroc",
+  "lu": {
+   "titre": "XMASROC",
+   "dates": [
+    "2026-12-19"
+   ],
+   "artistes": [
+    "DIEGO(CO)",
+    "ARKITEK",
+    "NICO FAROW"
+   ],
+   "lieu": "CASTELROC"
+  },
+  "commun": [
+   "xmasroc"
+  ]
+ },
+ "v2|251c69eaa961": {
+  "ok": false,
+  "le": "2026-12-11T17:16:23.917Z",
+  "nom": "Soirée Spectacle \"Le Mini Arte Show\"",
+  "lu": {
+   "titre": "OUF!",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|29786f006be3": {
+  "ok": true,
+  "le": "2026-12-11T17:16:44.120Z",
+  "nom": "Travel Party",
+  "lu": {
+   "titre": "TRAVEL Party",
+   "dates": [
+    "2026-12-17"
+   ],
+   "artistes": [],
+   "lieu": "L'Atmosphère"
+  },
+  "commun": [
+   "travel"
+  ]
  }
 }
