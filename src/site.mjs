@@ -811,6 +811,13 @@ export function fusionnerPartenaires(logos = [], comptes = []) {
 // --- Clubs et bars de la Côte d'Azur et du Var : annuaire (recherche web, partenaires, lieux de l'agenda) et tendance
 // du moment (engagement Instagram récent, surtout les commentaires, et nombre de soirées à venir). Cache : contenus/lieux-nuit.json.
 const LIEUX = path.join(ROOT, 'contenus', 'lieux-nuit.json');
+const cleFusion = (l) => `${l?.nom || ''}|${l?.ville || ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9|]+/g, '');
+/** Lieux de la recherche web ajoutés aux lieux connus, sans jamais réduire la liste (une recherche ratée ne vide pas l'annuaire). */
+export function ajouterLieuxWeb(anciens = [], nouveaux = []) {
+  const par = new Map((anciens || []).filter((l) => l?.nom).map((l) => [cleFusion(l), l]));
+  for (const l of nouveaux || []) if (l?.nom) { const k = cleFusion(l); const a = par.get(k) || {}; par.set(k, { ...a, ...Object.fromEntries(Object.entries(l).filter(([, v]) => v !== '' && v != null)) }); }
+  return [...par.values()];
+}
 // Panel tour 24 (Honey Club affiché « Salle de concert » d'après une fiche Songkick notée « _fiabilite: faible » alors qu'OpenStreetMap
 // le classe boîte de nuit) : le type d'une source faible ne remplace jamais celui d'une source plus fiable (la carte OpenStreetMap).
 // Une correction de l'équipe sans mention de fiabilité garde le dernier mot, comme avant.
@@ -879,7 +886,9 @@ async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
       const r = await gemini([{ text: `Lieux :\n${web}\n\nRéponds en JSON {"lieux":[{"nom":string,"type":"${TYPES_LIEUX.join('|')}","ville":string,"adresse":string,"instagram":string,"site":string,"description":string}]}. N'invente rien : chaîne vide si inconnu. description : une phrase factuelle en français. Exclus les lieux fermés définitivement.` }]);
       for (const l of r?.lieux || []) if (l.nom && TYPES_LIEUX.includes(l.type)) trouves.push({ ...l, instagram: String(l.instagram || '').replace(/^.*instagram\.com\//, '').replace(/[/@?].*$/, '').replace(/^@/, '').toLowerCase(), site: /^https?:\/\//.test(l.site || '') ? l.site : '' });
     }
-    if (trouves.length) { cache.lieux = trouves; cache.maj = now.toISOString(); log(`Site : ${trouves.length} clubs et bars recensés`); }
+    // 11/12/2026 : une recherche pauvre (3 lieux trouvés) avait remplacé les 52 lieux connus et vidé l'annuaire. On fusionne :
+    // un lieu retrouvé est mis à jour, un lieu non retrouvé est gardé (seuls les lieux démentis sont retirés, lieux-verite.mjs).
+    if (trouves.length) { cache.lieux = ajouterLieuxWeb(cache.lieux, trouves); cache.maj = now.toISOString(); log(`Site : ${trouves.length} clubs et bars trouvés, ${cache.lieux.length} au total`); }
   }
   // 2. On complète avec les partenaires (clubs, bars, rooftops, plages) et les lieux qui ont des soirées à venir.
   const norm = (x) => sansAccent(x).replace(/\b(le|la|les|l|club|bar|nice|cannes|monaco)\b/g, '').replace(/[^a-z0-9]/g, '');

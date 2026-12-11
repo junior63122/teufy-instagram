@@ -201,6 +201,8 @@ if (cible === 'controle') {
     const prevu = (sl.second ? Math.min(+creneauDuJour(NOW) + Number(R.ecart_reel_h ?? 2) * (sl.troisieme ? 2 : 1), Math.max(...CRENEAUX.map(Number))) : +creneauDuJour(NOW)) * 60 + 7;
     const hUtc = NOW.getUTCHours() * 60 + NOW.getUTCMinutes();
     if (!h) { (passe ? problemes : lignes).push(`${sid} : ${passe ? 'PAS PUBLIÉ aujourd\'hui' : hUtc > prevu + 60 ? `EN RETARD (prévu à ${new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), NOW.getUTCDate(), 0, prevu))).replace(':', ' h ')}, repris au prochain passage)` : 'pas encore publié (repris au prochain passage)'}`); continue; }
+    // 11/12/2026 : post retiré d'Instagram par le directeur (infos fausses) : ni panne, ni republication.
+    if (h.supprime) { lignes.push(`${sid} : supprimé par le ${h.supprime.par || 'directeur'} le ${h.supprime.le || '?'}, pas republié`); continue; }
     if (!ig || !h.media) { lignes.push(`${sid} : noté publié (${h.lien || 'sans lien'}), non relu (pas d'accès Instagram)`); continue; }
     const p = h.publication || {};
     const v = await verifierMedia(h.media, ig, { /* le format réellement publié (un carrousel peut remplacer un reel en secours, 23/11/2026) */ type: p.type ? (p.type === 'reel' || (p.type === 'pret' && !(p.nb_images > 0)) /* réel prêt (vidéo, 28/11/2026) */ ? 'reel' : p.nb_images > 1 ? 'carrousel' : 'image') : h.duree || /reel/.test(sid) ? 'reel' : p.nb_images > 1 ? 'carrousel' : 'image', images: p.nb_images > 1 ? p.nb_images : undefined, legende: p.legende });

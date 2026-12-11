@@ -170,3 +170,16 @@ test('directeur 09/12 : un lieu sans source reste publié, seuls les lieux déme
   const { lieux } = (await import('../src/lieux-verite.mjs')).lieuxSources(lire('contenus/lieux-nuit.json').lieux);
   assert.ok(lieux.length >= 40, `${lieux.length} lieux publiés`);
 });
+
+test('11/12/2026 : une recherche web pauvre ne vide plus l\'annuaire des lieux (fusion, jamais remplacement)', async () => {
+  const { ajouterLieuxWeb } = await import('../src/site.mjs');
+  const anciens = [{ nom: 'High Club', ville: 'Nice', site: 'https://highclub.fr', description: 'Club' }, { nom: 'Le Ghost', ville: 'Nice' }];
+  const r = ajouterLieuxWeb(anciens, [{ nom: 'High  Club', ville: 'Nice', site: '', description: 'Club du port' }, { nom: 'Le Crystal', ville: 'Antibes' }]);
+  assert.equal(r.length, 3, 'les lieux non retrouvés sont gardés, les nouveaux ajoutés');
+  const hc = r.find((l) => /High/.test(l.nom));
+  assert.equal(hc.site, 'https://highclub.fr', 'un champ vide de la recherche n\'efface pas le champ connu');
+  assert.equal(hc.description, 'Club du port');
+  assert.equal(ajouterLieuxWeb(anciens, []).length, 2);
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.ok(!/cache\.lieux = trouves/.test(src), 'la recherche ne remplace plus la liste');
+});

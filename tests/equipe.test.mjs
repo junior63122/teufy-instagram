@@ -139,3 +139,11 @@ test('choix : les dossiers des candidats ne comptent pas comme genres déjà pub
   for (const [d, type] of [['bonplan-x--choix1', 'bonplan'], ['guide-y', 'guide']]) { mkdirSync(path.join(m, d)); writeFileSync(path.join(m, d, 'publication.json'), JSON.stringify({ date: '2026-12-11', type })); }
   assert.deepEqual([...genresDuJour(m, '2026-12-11', 'z')], ['guide']);
 });
+
+test('auto-contrôle : un post supprimé par le directeur n’est ni une panne ni republié', () => {
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /if \(h\.supprime\) \{ lignes\.push\(/);
+  const h = JSON.parse(readFileSync(new URL('../historique.json', import.meta.url), 'utf8'));
+  const l = (Array.isArray(h) ? h : h.posts).filter((x) => x.supprime?.par === 'directeur').map((x) => x.media);
+  assert.ok(l.includes('18096751613657429') && l.includes('17867837244695503'));
+});

@@ -150,9 +150,14 @@ test('source officielle des soirées gratuites (ville, office de tourisme) prép
 });
 
 test('styles : pas de « Club » pour un feu d\'artifice sur le port, pas de hip-hop ni de pop que le texte ne dit pas', () => {
-  const st = stylesVerifies(WEB.find((x) => /Grande Nuit de la Saint-Sylvestre/.test(x.name)));
+  const st = stylesVerifies({ name: 'La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez', tags: ['Open format', 'Pop', 'Club hits'],
+    description: "Pour le passage à la nouvelle année, rendez-vous sur le port de Saint-Tropez, au môle Jean-Réveille : feu d'artifice au-dessus de la mer, à partir de 19h30. L'accès est libre et gratuit.",
+    accroche: "Feu d'artifice de la Saint-Sylvestre sur le port de Saint-Tropez, gratuit, dès 19h30." });
   assert.ok(!genresList(st).includes('Club') && !genresList(st).includes('Pop'), genresList(st).join(','));
-  const gare = stylesVerifies(WEB.find((x) => /Gare Croisette/.test(x.name)));
+  // Copie figée de la fiche (11/12/2026 : la soirée est sortie de l'agenda, le test ne dépend plus des données du jour).
+  const gare = stylesVerifies({ name: 'Gare Croisette – Week of Parties', tags: ['hip‑hop', 'pop', 'drag‑DJ set', 'karaoké'],
+    description: 'Du jeudi 10 au dimanche 13 décembre, la Gare Maritime de Cannes se transforme en un véritable parc d’attractions nocturne. Après‑work Picon dès 18 h le jeudi, un tournoi de beer‑pong, puis karaoké à 22 h. Vendredi, soirée spéciale Madonna avec drag‑DJ set jusqu’à 2 h du matin. Samedi, le Festival des Créateurs débute à 11 h, suivi d’un set "California Love" de tweltyprod de 22 h à 4 h. Dimanche, le programme créateurs se poursuit jusqu’à 20 h. Entrée libre, aucune réservation nécessaire, dress‑code libre, et l’ambiance est résolument jeune et festive.',
+    accroche: 'Une semaine de folie à la Gare Maritime : afterwork, karaoké, drag‑DJ set et festival créateurs, tout gratuit à Cannes !' });
   assert.ok(!genresList(gare).some((g) => /Hip Hop|Pop|Rap/.test(g)), genresList(gare).join(','));
   // Styles écrits dans le texte : gardés.
   const ok = stylesVerifies({ name: 'Urban Night', tags: ['hip-hop', 'pop'], description: 'Une soirée hip-hop et pop au club, avec les tubes rap du moment et les hits pop des années 2010, de 23 h à 5 h, au cœur de Nice, avec deux DJ résidents aux platines toute la nuit.' });
