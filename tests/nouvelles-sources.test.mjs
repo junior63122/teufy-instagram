@@ -97,6 +97,16 @@ test('une source active est lue par la collecte (mêmes filtres), relevé gardé
   assert.match(readFileSync(new URL('../src/sources.mjs', import.meta.url), 'utf8'), /const \{ lireSourcesAuto \} = await import\('\.\/nouvelles-sources\.mjs'\); const ev = await lireSourcesAuto\(\{ root \}\)/);
 });
 
+test('noms et lieux : entités HTML décodées, Aix-en-Provence jamais prise pour Vence', async () => {
+  const { decoderEntites } = await import('../src/nouvelles-sources.mjs');
+  assert.equal(decoderEntites('LAURA PERRUDIN &amp;#038; LOUIS WINSBERG · Mungo&rsquo;s · l&#039;Ariane'), 'LAURA PERRUDIN & LOUIS WINSBERG · Mungo’s · l\'Ariane');
+  const { dansZoneSite } = await import('../src/sources.mjs');
+  assert.equal(dansZoneSite({ city: 'Aix-en-Provence', address: '1 Rue Emile Tavan 13100 Aix-en-Provence' }, ['vence']), false);
+  assert.equal(dansZoneSite({ city: 'Saint-Paul-de-Vence', address: '' }, ['vence']), true);
+  const aix = await testerCandidat({ url: 'https://aix.example/' }, { lireHtml: async () => ld([{ ...fete, location: { name: 'Le Petit Duc', address: { addressLocality: 'Aix-en-Provence', streetAddress: '1 Rue Emile Tavan' } } }]), robots, now: NOW, villes: ['nice', 'vence'] });
+  assert.equal(aix.statut, 'rejetee');
+});
+
 test('candidats : sites d’organisateurs et de lieux, billetteries inconnues citées ; jamais les domaines déjà lus ni les réseaux sociaux', async () => {
   const d = tmp({
     'contenus/organisateurs.json': { comptes: ['orga1', 'orga2'], valides: ['orga3'] },

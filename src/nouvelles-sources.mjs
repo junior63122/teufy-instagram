@@ -33,6 +33,13 @@ const PAS_SOURCE = /(?:^|\.)(?:instagram\.com|facebook\.com|fb\.me|tiktok\.com|x
 export const pasUneSource = (u) => !/^https?:\/\//.test(u || '') || PAS_SOURCE.test(hote(u));
 // Sorties qui ne sont pas des soirées, vues sur les premiers sites testés le 11/12/2026 (course de 10 km, comédie musicale).
 const HORS_SOURCE_AUTO = /\bmusical\b|com[ée]die musicale|marathon|\b\d+\s?km\b|course [àa] pied|\btrail\b|\brunning\b|\bjogging\b|randonn[ée]e/i;
+// Entités HTML laissées dans les données des sites WordPress (« Laura Perrudin &#038; Louis Winsberg », « Mungo&rsquo;s ») : décodées.
+const ENTITES = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»', eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê', ocirc: 'ô', euro: '€' };
+export function decoderEntites(t = '') {
+  let s = String(t);
+  for (let i = 0; i < 3 && /&(?:#\d+|#x[0-9a-f]+|[a-z]+);/i.test(s); i++) s = s.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, c) => (c[0] === '#' ? String.fromCodePoint(c[1].toLowerCase() === 'x' ? parseInt(c.slice(2), 16) : Number(c.slice(1))) : ENTITES[c.toLowerCase()] ?? m));
+  return s;
+}
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
 // Billetteries déjà lues (pages ou API), quel que soit leur pays (eventbrite.it, eventbrite.co.uk…) : jamais une « nouvelle source ».
@@ -95,7 +102,8 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
   const t0 = now.getTime();
   const bruts = c.lieu ? soireesDuLieu(pages, c.lieu, now) : pages.flatMap((p) => extractEvents(p.html, { source: 'source-auto', baseUrl: p.url }).map((e) => ({ ...e, url: e.url || p.url })));
   const vus = new Set(), evenements = [];
-  for (const e of bruts) {
+  for (const e0 of bruts) {
+    const e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
     const t = Date.parse(e.start);
     if (!(t > t0 && t < t0 + 90 * 864e5) || uneSaison(e)) continue;
     if (!(e.city || e.address) || !dansZoneSite(e, villes)) continue; // lieu écrit et dans notre zone : rien de deviné

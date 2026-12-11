@@ -219,7 +219,9 @@ export function isCoteAzur(e, villes) {
   if (EN_LIGNE.test(`${e.name || ''} ${e.venue || ''}`)) return false;
   if (!lieu.replace(/-/g, '')) return e.source !== 'eventbrite';
   if (/\b0?6\d{3}\b|\b83\d{3}\b|98000/.test(lieu)) return true; // codes postaux 06, 83, Monaco
-  return villes.some((v) => lieu.includes(norm(v)));
+  // 11/12/2026 (nouvelles sources : salles d'Aix-en-Provence et de Saint-Rémy-de-Provence prises pour Vence) : une ville se
+  // reconnaît par un mot entier (« vence » n'est pas dans « provence »).
+  return villes.some((v) => { const x = norm(v); return !!x && new RegExp(`(?:^|[^a-z0-9])${x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:$|[^a-z0-9])`).test(lieu); });
 }
 
 export function filterEvents(events, { from, to, villes }) {
