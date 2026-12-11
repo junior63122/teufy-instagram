@@ -24,6 +24,9 @@ test('run.mjs : « --avance » répond le post de l\'heure suivante, et un post 
 
 test('workflow : préparation en avance gardée dans le dépôt, sans publication, images mises en ligne', () => {
   assert.match(wf, /AV=\$\(node src\/run\.mjs auto --quoi --horaire --avance\)/);
+  // 6 h avant (directeur, 11/12/2026) : passages horaires dès 9 h UTC, pour que le comité puisse refaire plusieurs essais.
+  assert.match(wf, /cron: "7 9-22 \* \* \*"/);
+  assert.match(run, /const avance = Number\(config\.instagram\?\.comite_avance_h \?\? 6\);/);
   assert.match(wf, /\[ -n "\$ANTICIPE" \] && PUBLIER=false/);
   assert.match(wf, /continue-on-error: \$\{\{ steps\.choix\.outputs\.anticipe == 'true' \}\}/);
   const etape = wf.slice(wf.indexOf('Garder le post préparé en avance'), wf.indexOf("Garder l'aperçu dans le dépôt"));

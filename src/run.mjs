@@ -314,8 +314,11 @@ if (cible === 'auto') {
       // Heure imposée par le planning (extra « heure_utc », 27/11/2026 : réel du samedi avancé à 18 h à Paris).
       const choisi = s?.heure_utc != null ? s.heure_utc : s?.second ? Math.min(premier + Number(R.ecart_reel_h ?? 2) * (s.troisieme ? 2 : 1), dernier) : premier;
       // Comité réuni en avance (directeur, 11/12/2026 : « le comité doit se réunir bien avant l'heure de post, sinon il ne pourra
-      // jamais poster à l'heure ») : « --avance » répond le post à préparer dans l'heure qui précède (comite_avance_h).
-      const avance = Number(config.instagram?.comite_avance_h ?? 1);
+      // jamais poster à l'heure ») : « --avance » répond le post à préparer dans les heures qui précèdent (comite_avance_h).
+      // 6 h (directeur, 11/12/2026 : « il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire
+      // plusieurs passages de création et de réunion ») : chaque passage horaire de cette fenêtre refait création et comité tant
+      // qu'aucun post n'est approuvé ; dès qu'il y en a un, les passages suivants n'y touchent plus.
+      const avance = Number(config.instagram?.comite_avance_h ?? 6);
       enAvance = rep !== 'rien' && NOW.getUTCHours() < choisi && NOW.getUTCHours() >= choisi - avance && !dejaPrepare(rep, NOW);
       if (NOW.getUTCHours() < choisi) { console.error(`Publication prévue vers ${choisi}h UTC.`); rep = 'rien'; }
       // Jamais de post tard le soir (le 11/11, un rattrapage est parti à 22h58) : au-delà de 21h30 à Paris, le post du

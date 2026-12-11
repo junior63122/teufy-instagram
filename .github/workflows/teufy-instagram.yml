@@ -10,7 +10,7 @@ name: Teufy - Instagram automatique
 # Par mois : 2 incontournables (commercial, techno), 2 bons plans, 2 débats + 3 reels « plan continu illustré » par semaine (mardi, jeudi, samedi).
 on:
   schedule:
-    - cron: "7 15-22 * * *" # 15h-19h UTC : créneaux possibles ; 20h-22h : rattrapage si GitHub a sauté un passage
+    - cron: "7 9-22 * * *" # 9h-14h UTC : comité réuni jusqu'à 6 h avant (11/12/2026) ; 15h-19h : créneaux possibles ; 20h-22h : rattrapage
   workflow_dispatch:
     inputs:
       quoi:
