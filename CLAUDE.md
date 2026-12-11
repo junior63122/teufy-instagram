@@ -31,7 +31,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
 - **Équipe marketing et validation obligatoire** (directeur, 10/12/2026 : « chaque post doit être critiqué par une équipe complète de
   marketing avant chaque publication, pareil pour la programmation ; tout doit être contrôlé ; chaque chose devra être validée par mes
   responsables ; tu as le droit d'embaucher, de licencier ou de suspendre ; crée des récompenses et des pénalités ; tu as carte
-  blanche ») : équipe de 176 personnages (`equipe/`, charte `equipe/CHARTE.md`, effectif `equipe/effectif.json`), joués par l'IA
+  blanche ») : équipe de 186 personnages (176 à la création) (`equipe/`, charte `equipe/CHARTE.md`, effectif `equipe/effectif.json`), joués par l'IA
   gratuite du robot (`src/equipe.mjs`, `src/equipe-robot.mjs`). Avant chaque post : avis individuels, vérification des faits par un
   journaliste, regard de la DA sur les vrais visuels, débat, validation par la rédaction en chef puis la direction marketing ; refus,
   fait non vérifié ou comité impossible à réunir = **rien n'est publié** (le comité prend un autre des posts préparés, s'il en a approuvé un). Chaque lundi :
@@ -49,7 +49,15 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   de concours, collaborations, rien d'inventé). Chaque lundi, revue du site par l'équipe (`revueSite`, `equipe/site.json` : améliorer,
   changer, supprimer) ; Claude met en œuvre les points retenus qui passent le test des 15 000 personnes (tests, puis rapport). Plus aucune soirée dans deux posts à moins de 10 jours (`src/repetition.mjs`) ; style
   affiché seulement s'il est sur la fiche de la soirée (`stylesSurFiche`, `src/genres.mjs`) ; chaque image en ligne comparée à celle
-  préparée après publication (`ecartImage`, `src/instagram.mjs`).
+  préparée après publication (`ecartImage`, `src/instagram.mjs`). **Relecteurs et ingénieurs sources** (directeur, 11/12/2026 : « Il faut que tu embauches 4 relecteurs qui relisent chaque article
+  ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des
+  ingénieurs qui ont pour but de toujours trouver de nouvelles façons d'obtenir de nouvelles sources de soirées en plus, sans que j'aie
+  besoin d'intervenir ! ») : 4 relecteurs (pôle `relecture`) et 6 ingénieurs (pôle `ingenierie`), soit 186 personnages. Chaque matin,
+  dans le robot « Veille technique » (sans IA) : `src/relecture.mjs` relit chaque soirée des 14 jours et chaque actu contre sa source
+  (tous les 3 jours au plus, `contenus/relecture.json` ; source illisible jamais contournée ni confirmée) ; date ou lieu contredit =
+  soirée retirée de l'agenda et des posts, prix, heure ou style contredit = champ retiré, actu contredite masquée, manquants dans
+  `veille-technique.json` ; `src/nouvelles-sources.mjs` trouve et teste de nouvelles sources (robots.txt respecté, `src/robots.mjs`,
+  `contenus/sources-auto.json`), lues ensuite par la collecte ; prime +3 le lundi à l'ingénieur dont la source apporte des soirées publiées.
 - Site internet (teufyparty.com, généré par `src/site.mjs`) : à chaque modification importante, appliquer le
   protocole qualité `outils/PROTOCOLE-QUALITE.md` (tests, notes honnêtes sur 100, rapport A à L).
 - **Commande « audit »** : quand le directeur écrit simplement `audit` (ou `/audit`), lancer immédiatement l'audit

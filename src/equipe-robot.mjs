@@ -137,6 +137,14 @@ export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Da
   } catch (err) { rapport.push(`Revue du site impossible : ${err.message}`, ''); }
   // 3 ter. Questions en attente : tranchées par le comité.
   try { const q = await trancherQuestionsEnAttente({ config, ia, now }); if (q.length) rapport.push('## Questions tranchées', '', ...q, ''); } catch (err) { rapport.push(`Questions impossibles : ${err.message}`, ''); }
+  // 3 quater. Relecture et nouvelles sources (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ou événement » ;
+  // « des développeurs et des ingénieurs qui trouvent de nouvelles sources de soirées, sans que j'aie besoin d'intervenir »).
+  try {
+    const rel = lire(path.join(ROOT, 'contenus', 'relecture.json'), null);
+    if (rel?.resume) rapport.push('## Relecture', '', `Relecteurs : ${(rel.resume.relecteurs || []).join(', ') || 'aucun'}. Soirées : ${JSON.stringify(rel.resume.soirees || {})} ; actus : ${JSON.stringify(rel.resume.actus || {})} ; infos manquantes : ${JSON.stringify(rel.resume.manquants || {})} (relevé du ${String(rel.maj).slice(0, 10)}).`, '');
+    const { bilanSourcesSemaine } = await import('./nouvelles-sources.mjs');
+    rapport.push('## Nouvelles sources', '', ...bilanSourcesSemaine(effectif, { root: ROOT, now }), '');
+  } catch (err) { rapport.push(`Nouvelles sources impossibles : ${err.message}`, ''); }
   // 4. Ressources humaines : avertissements, suspensions, licenciements, remplacements, primes, promotions.
   for (const m of effectif.membres) if (m.statut === 'actif' && m.pole !== 'direction' && (m.propositions || 0) >= 3 && !(m.retenues || 0) && !m.alerte_propositions) { m.alerte_propositions = jour; m.score = Math.max(0, (m.score ?? 50) - 3); m.historique.push({ le: jour, type: 'pénalité', texte: 'trois propositions refusées de suite : doit revoir sa copie (voir les critiques reçues)', points: -3 }); }
   const rh = decisionsRH(effectif, { now, recruter: (m) => nouveauMembre(m, { now, existants: effectif.membres }) });

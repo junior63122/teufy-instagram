@@ -1,0 +1,2872 @@
+{
+ "sources": [
+  {
+   "url": "https://www.nayaclubcannes.com",
+   "nom": "NAYA CLUB CANNES",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.nayaclubcannes.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://ma-nolans.com",
+   "nom": "Ma Nolan's",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Ma Nolan's",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://ma-nolans.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.billetweb.fr/",
+   "nom": "billetweb.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Nenia Ira + Virages",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.billetweb.fr/",
+    "https://www.billetweb.fr/fr-fr/billetterie"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.waynesbar-restaurant.com/",
+   "nom": "Wayne's Bar",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.waynesbar-restaurant.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.hotel-leroyal-nice.com/restauration-bar/",
+   "nom": "Le Royal",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Royal",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.hotel-leroyal-nice.com/restauration-bar/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://ville-lagarde.notre-billetterie.fr/",
+   "nom": "ville-lagarde.notre-billetterie.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Tété",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://ville-lagarde.notre-billetterie.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://ai.panorama.group/chat?restaurant=bocca-nissa",
+   "nom": "BOCCA Nissa",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://ai.panorama.group/chat?restaurant=bocca-nissa"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.highclub.fr",
+   "nom": "High Club",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "High Club",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://billetterie-theatresendracenie.mapado.com/",
+   "nom": "billetterie-theatresendracenie.mapado.com",
+   "type": "billetterie-citee",
+   "vu_dans": "OTTiLiE [B]",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://billetterie-theatresendracenie.mapado.com/",
+    "https://billetterie-theatresendracenie.mapado.com/event/752644-stories-tout-public",
+    "https://billetterie-theatresendracenie.mapado.com/event/757292-fugaces-tout-public"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.plagenicebeaurivage.com/",
+   "nom": "Plage Beau Rivage",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "http://www.plagenicebeaurivage.com/",
+    "http://plagenicebeaurivage.com/evenements"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://why-not-by-zyw.eatbu.com",
+   "nom": "Why not",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Why not",
+    "ville": "Draguignan",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://why-not-by-zyw.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.panda-events.com/",
+   "nom": "panda-events.com",
+   "type": "billetterie-citee",
+   "vu_dans": "BRODINSKI",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.panda-events.com/",
+    "https://www.panda-events.com/agenda/",
+    "https://www.panda-events.com/evenement/lesram/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://sasscafe.com",
+   "nom": "Sass’ Café",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://sasscafe.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.foamnice.com/",
+   "nom": "FOAM",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "FOAM",
+    "ville": "Nice",
+    "instagram": "foam.nice"
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.foamnice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://zenith-toulon.trium.fr/",
+   "nom": "zenith-toulon.trium.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "GUINGUETTE HOT CLUB",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester"
+  },
+  {
+   "url": "https://app.tableo.com/widget/basta-pinsa",
+   "nom": "Basta Pinsa | Rooftop & Bar",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://app.tableo.com/widget/basta-pinsa"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.cave-riviera.com/",
+   "nom": "Cave Riviera",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Cave Riviera",
+    "ville": "Cannes",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.cave-riviera.com/",
+    "https://cave-riviera.com/evenement/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.gdp.fr/",
+   "nom": "gdp.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "THE AUSTRALIAN PINK FLOYD SHOW",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (fetch failed)",
+   "statut": "a_retester"
+  },
+  {
+   "url": "http://www.lesincompris.com/",
+   "nom": "Les Incompris",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "http://www.lesincompris.com/",
+    "http://www.lesincompris.com/events/",
+    "http://www.lesincompris.com/wp-json/tribe/events/v1/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://comptoircentralelectrique.fr/fr",
+   "nom": "Comptoir Central Électrique",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Comptoir Central Électrique",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://comptoircentralelectrique.fr/fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.swingnice.com/",
+   "nom": "swingnice.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Crazy Circus – Le Réveillon de Tous les Excès",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester"
+  },
+  {
+   "url": "https://fr.mamashelter.com/nice/restaurants/",
+   "nom": "Mama Shelter Nice",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://fr.mamashelter.com/nice/restaurants/",
+    "https://fr.mamashelter.com/nice/agenda/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://akathorpub.eatbu.com",
+   "nom": "Akathor",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Akathor",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://akathorpub.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.twigaworld.com/",
+   "nom": "twigaworld.com",
+   "type": "billetterie-citee",
+   "vu_dans": "New Year’s Eve | Twiga Monte-Carlo",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.twigaworld.com/",
+    "https://twigaworld.com/milano/calendar/",
+    "https://twigaworld.com/montecarlo/calendar/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://urls.fr/-pz-_D",
+   "nom": "Le Dix-Huit",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://urls.fr/-pz-_D"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.la-part-des-anges.com/",
+   "nom": "La part des Anges",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "La part des Anges",
+    "ville": "Toulon",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.la-part-des-anges.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://provence-alpes-cotedazur.com/",
+   "nom": "provence-alpes-cotedazur.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Mungo’S Hi Fi",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://provence-alpes-cotedazur.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://playa-chica.com/",
+   "nom": "playachica_official",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://playa-chica.com/",
+    "https://playa-chica.com/events/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lahavanenice.fr/",
+   "nom": "Havana",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Havana",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lahavanenice.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://nicepremium.fr/",
+   "nom": "nicepremium.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Marché de Noël à Nice 2026",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://nicepremium.fr/",
+    "https://www.nicepremium.fr/culture-loisirs/evenements/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.villahostels.com/",
+   "nom": "Villa Hostels",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.villahostels.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.twigamontecarlo.com/",
+   "nom": "Twiga",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Twiga",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.grimaldiforum.com/",
+   "nom": "grimaldiforum.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Thursday Live Sessions - DIRTY DEEP",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.grimaldiforum.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://catalagoglamnice.my.canva.site/cat-lago-glam",
+   "nom": "GLAM",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://catalagoglamnice.my.canva.site/cat-lago-glam"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://le-truc-de-nice.business.site/",
+   "nom": "Le Truc",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Truc",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.bandoltourisme.fr/",
+   "nom": "bandoltourisme.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Soirées DJ du Village de Noël de Bandol",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.bandoltourisme.fr/",
+    "https://www.bandoltourisme.fr/agenda/ireen-zielonka/",
+    "https://www.bandoltourisme.fr/agenda/village-de-noel-2/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.la-seyne.fr/accueil/actualitesgenerales/4808-decouvrez-le-nouveau-tisot.html",
+   "nom": "Centre culturel Tisot",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://kings-nice.com/",
+   "nom": "King's Pub",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "King's Pub",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://kings-nice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://my.weezevent.com/",
+   "nom": "my.weezevent.com",
+   "type": "billetterie-citee",
+   "vu_dans": "NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.palaisdesfestivals.com/",
+   "nom": "Palais des Festivals, Cannes",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.palaisdesfestivals.com/",
+    "https://www.palaisdesfestivals.com/agenda/",
+    "https://www.palaisdesfestivals.com/evenements/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.explorers-pub.com/",
+   "nom": "Explorers Pub",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Explorers Pub",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.explorers-pub.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.explorenicecotedazur.com/",
+   "nom": "explorenicecotedazur.com",
+   "type": "billetterie-citee",
+   "vu_dans": "NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:31:13.454Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (la seule fiche lue était une course de 10 km, écartée le 11/12/2026)",
+   "pages": [
+    "https://www.explorenicecotedazur.com/",
+    "https://www.explorenicecotedazur.com/evenements/",
+    "https://www.explorenicecotedazur.com/evenement/noel-a-nice/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-11"
+  },
+  {
+   "url": "https://www.panda-events.com/evenement/halloween-inter-campus/",
+   "nom": "FRIGO 16",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.larascassemontecarlo.com/",
+   "nom": "La Rascasse",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "La Rascasse",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.cannes.com/",
+   "nom": "cannes.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Fête de la Saint-Sylvestre : Drone Show & Nuit du Nouvel An sur la Croisette",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.cannes.com/",
+    "https://www.cannes.com/fr/agenda/application-cannes-agenda.html",
+    "https://www.cannes.com/_plugins/web/www/fr/filter/events/rss.xml"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.kosmaclub.com/",
+   "nom": "Kosma Live Club",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (The operation was aborted due to timeout)",
+   "statut": "a_retester"
+  },
+  {
+   "url": "https://elisabethbar06.eatbu.com",
+   "nom": "Elisabeth",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Elisabeth",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://elisabethbar06.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.esterel-cotedazur.com/",
+   "nom": "esterel-cotedazur.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Électro Party DJ de Noël",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.esterel-cotedazur.com/",
+    "https://www.esterel-cotedazur.com/blog/evenement/azura-festival-a-frejus-tout-ce-quil-faut-savoir/",
+    "https://www.esterel-cotedazur.com/blog/evenement/octobre-rose-en-esterel-cote-dazur-les-evenements-a-ne-pas-manquer/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.bulldogpompei.com/",
+   "nom": "Bulldog Pompei",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.bulldogpompei.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.movida.today",
+   "nom": "Movida",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Movida",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.movida.today"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.sainttropeztourisme.com/",
+   "nom": "sainttropeztourisme.com",
+   "type": "billetterie-citee",
+   "vu_dans": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.sainttropeztourisme.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://sudist.fr/products/t-shirt-in-raclette-we-trust",
+   "nom": "PLACE DE L’ÉQUERRE • Toulon",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://sudist.fr/products/t-shirt-in-raclette-we-trust"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.lenegresco.com/restaurants/le-1913",
+   "nom": "Le 1913",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le 1913",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 429) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://mjcpicaud.fr/",
+   "nom": "mjcpicaud.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://mjcpicaud.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.billetweb.fr/christmas-party19",
+   "nom": "Naï B’ Event",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.billetweb.fr/christmas-party19"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://waka-bar.com/",
+   "nom": "Waka",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Waka",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://waka-bar.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://yp.events/",
+   "nom": "yp.events",
+   "type": "billetterie-citee",
+   "vu_dans": "Rakugo Up Date (Cyril Coppini x DJ Click)",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://yp.events/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.vanina.com/",
+   "nom": "Vanina_Aronica_Pro",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.vanina.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.bieredelarade.com",
+   "nom": "Bière de la rade",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Bière de la rade",
+    "ville": "Toulon",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.bieredelarade.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://nouvelle-vague.com/",
+   "nom": "nouvelle-vague.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Festival Vitrolles Dub Station 2026",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:31:13.454Z",
+   "soirees": 18,
+   "raison": "18 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://nouvelle-vague.com/evenements",
+    "https://nouvelle-vague.com/evenements/",
+    "https://nouvelle-vague.com/wp-json/tribe/events/v1/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "JASON BROKERSS",
+     "debut": "2026-12-11T19:00:00.000Z",
+     "lieu": "Théâtre Lino Ventura, Nice"
+    },
+    {
+     "nom": "« La Serpent Verte »",
+     "debut": "2026-12-11T19:00:00.000Z",
+     "lieu": "Centre Culturel la Providence, Nice"
+    },
+    {
+     "nom": "BRODINSKI",
+     "debut": "2026-12-11T19:00:00.000Z",
+     "lieu": "FRIGO 16, Nice"
+    },
+    {
+     "nom": "KEVIN SAURA GROUP",
+     "debut": "2026-12-11T19:00:00.000Z",
+     "lieu": "Le Dix-Huit, Nice"
+    },
+    {
+     "nom": "COEUR DE PIRATE",
+     "debut": "2026-12-11T19:30:00.000Z",
+     "lieu": "6MIC, Aix-en-Provence"
+    }
+   ],
+   "soirees_publiees": 4,
+   "activee_le": "2026-12-11"
+  },
+  {
+   "url": "https://www.panda-events.com/evenement/tropical-nice-fest-part-2/",
+   "nom": "Panda Events",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://bar-shounga-nice.fr/",
+   "nom": "La Shounga",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "La Shounga",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://bar-shounga-nice.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.lacocardise.com/",
+   "nom": "lacocardise.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Slackreb Live Set",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester"
+  },
+  {
+   "url": "http://www.bokaclub.fr/",
+   "nom": "Boka",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.bokaclub.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.marriott.com/en-us/hotels/mcmmd-le-meridien-beach-plaza/dining",
+   "nom": "Alang bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Alang bar",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.marriott.com/en-us/hotels/mcmmd-le-meridien-beach-plaza/dining",
+    "https://www.marriott.com/en-us/hotels/mcmmd-le-meridien-beach-plaza/events/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.nikaia.fr/",
+   "nom": "nikaia.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Ballet Les Quatre Saisons",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.nikaia.fr/",
+    "https://www.nikaia.fr/programmation",
+    "https://www.nikaia.fr/programmation/mosimann-2027"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://sun7riviera.com",
+   "nom": "Sun7Riviera",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://sun7riviera.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://pacificlounge.fr/fr",
+   "nom": "Pacific",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Pacific",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.palaisnikaia.fr/",
+   "nom": "palaisnikaia.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "SDM – IN INFINITUM Tour",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://panenkamusic.lnk.to/Grandgarcon",
+   "nom": "PLK 🇵🇱",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://panenkamusic.lnk.to/Grandgarcon"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.olympie-antibes.fr/boutiques/chez-louise/",
+   "nom": "Chez Louise",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Chez Louise",
+    "ville": "Vallauris",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.olympie-antibes.fr/boutiques/chez-louise/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://directoprod.com/",
+   "nom": "directoprod.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Plages Comedy Club – édition 2",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.lou-castelet.com/",
+   "nom": "Lou Castelet",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.lou-castelet.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.le-g-chineurs.com/en/restaurant",
+   "nom": "Le café des Chineurs",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le café des Chineurs",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.le-g-chineurs.com/en/restaurant"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.prizmeconcept.com/",
+   "nom": "prizmeconcept.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Multi Prizme II",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt interdit cette page à notre robot",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://klubcannes.com/",
+   "nom": "KLUB CANNES",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://klubcannes.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://le-zebrano.eatbu.com/?lang=fr",
+   "nom": "Le Zebrano",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Zebrano",
+    "ville": "Hyères",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://le-zebrano.eatbu.com/?lang=fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.lekalinka.com/",
+   "nom": "lekalinka.com",
+   "type": "billetterie-citee",
+   "vu_dans": "LE KALINKA FÊTE 2027",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.lekalinka.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lentre-nous-nice.fr",
+   "nom": "L'Entre Nous",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "L'Entre Nous",
+    "ville": "Villefranche-sur-Mer",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lentre-nous-nice.fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lebikini.com/",
+   "nom": "lebikini.com",
+   "type": "billetterie-citee",
+   "vu_dans": "RÉVEILLON DU NOUVEL AN AU BIKINI",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://lebikini.com/",
+    "https://lebikini.com/programmation",
+    "https://lebikini.com/section/le-petit-bikini/programmation"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lacivettedumarche.fr",
+   "nom": "La Civette du Marche",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "La Civette du Marche",
+    "ville": "Antibes",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lacivettedumarche.fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.lacaravelle-marseille.com/",
+   "nom": "lacaravelle-marseille.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Brahim Samba",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lunatiki-bar.com/",
+   "nom": "Luna Tiki",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Luna Tiki",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lunatiki-bar.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.cabaret-aleatoire.com/",
+   "nom": "cabaret-aleatoire.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Club Infiné invite Nathan Fake Live et invités",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "http://www.cabaret-aleatoire.com/",
+    "https://cabaret-aleatoire.com/programmation/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://cave-les-vendanges.business.site/",
+   "nom": "Cave les Vendanges",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Cave les Vendanges",
+    "ville": "Vallauris",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://cafeculturelcitoyen.org/",
+   "nom": "cafeculturelcitoyen.org",
+   "type": "billetterie-citee",
+   "vu_dans": "JAM JAM JAZZ au 3C",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "http://cafeculturelcitoyen.org/",
+    "https://cafeculturelcitoyen.org/evenements/",
+    "https://cafeculturelcitoyen.org/evenements/exposition-ail/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.columbushotels.com/restaurant-monaco/#bar",
+   "nom": "The Bar @ Columbus",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "The Bar @ Columbus",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.columbushotels.com/restaurant-monaco/#bar"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://www.bistrowu.com/",
+   "nom": "bistrowu.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Événement Exceptionnel de Noël Chez Bistro Wu",
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.bistrowu.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.slammers-bar.com/",
+   "nom": "Slammers",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Slammers",
+    "ville": "Monaco",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.slammers-bar.com/",
+    "https://www.slammers-bar.com/events/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://ti-bistro-chez-doudou.eatbu.com/?lang=fr",
+   "nom": "Tibistro Chez Doudou",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Tibistro Chez Doudou",
+    "ville": "Draguignan",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://ti-bistro-chez-doudou.eatbu.com/?lang=fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.brasseriedaqui.com/le-bda-bar",
+   "nom": "Le BDA Bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le BDA Bar",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.brasseriedaqui.com/le-bda-bar"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.lelapsuce.fr/",
+   "nom": "Le Lapsuce",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Lapsuce",
+    "ville": "Mandelieu-la-Napoule",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.lelapsuce.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.vandb.fr/v-and-b-nice-vauban.html",
+   "nom": "V & B",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "V & B",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.vandb.fr/v-and-b-nice-vauban.html"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.long-bar.com/",
+   "nom": "Long Bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Long Bar",
+    "ville": "Saint-Tropez",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.long-bar.com/",
+    "https://www.long-bar.com/fr/Evenements"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://brasserie-la-dominante.eatbu.com",
+   "nom": "Brasserie La Dominante",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Brasserie La Dominante",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://brasserie-la-dominante.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://westminster-nice.com/fr/page/bar-w-ambiance-nice.21437.html",
+   "nom": "Le Bar W",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Bar W",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://westminster-nice.com/fr/page/bar-w-ambiance-nice.21437.html"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://van-diemens.fr/",
+   "nom": "Van Diemen's",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Van Diemen's",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lebarrique.fr",
+   "nom": "Barrique",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Barrique",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lebarrique.fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.thesailorspub.fr/",
+   "nom": "The Sailor's Pub",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "The Sailor's Pub",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.thesailorspub.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.roger-bar-restaurant-toulon.fr/",
+   "nom": "Roger Bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Roger Bar",
+    "ville": "Toulon",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.roger-bar-restaurant-toulon.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.saint-nice.com/",
+   "nom": "Saint",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Saint",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.saint-nice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://tipsynicebar.com/",
+   "nom": "Tipsy",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Tipsy",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://tipsynicebar.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.privateaser.com/lieu/44960-le-croque-bedaine",
+   "nom": "Le Croque Bedaine Nice",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Croque Bedaine Nice",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.privateaser.com/lieu/44960-le-croque-bedaine"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lomegaclub.business.site/",
+   "nom": "L'Omega",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "L'Omega",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://hotel-aston.com/restaurant-sur-le-toit/",
+   "nom": "Le Moon Bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Moon Bar",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://hotel-aston.com/restaurant-sur-le-toit/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "http://sausalitobarnice.com/",
+   "nom": "Sausalito",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Sausalito",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://sausalitobarnice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://bistroapero.eatbu.com",
+   "nom": "Bistro Apéro",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Bistro Apéro",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://bistroapero.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.berco-nice.com/",
+   "nom": "Berco",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Berco",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.berco-nice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.bobarcomedyclub.fr",
+   "nom": "Bobar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Bobar",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.bobarcomedyclub.fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://le-saint-claude-nice.eatbu.com",
+   "nom": "Le St Claude",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le St Claude",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://le-saint-claude-nice.eatbu.com"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lecouloir-nice.fr/",
+   "nom": "Le Couloir",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Couloir",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lecouloir-nice.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.fourseasons.com/capferrat/dining/lounges/le_bar/",
+   "nom": "Le Bar",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Bar",
+    "ville": "Villefranche-sur-Mer",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.mybeers.fr/etablissements/grasse/",
+   "nom": "My Beers",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "My Beers",
+    "ville": "Grasse",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.mybeers.fr/etablissements/grasse/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.splendid-nice.com/en/restaurant/",
+   "nom": "Bonobo",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Bonobo",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.splendid-nice.com/en/restaurant/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.lounge-cr.fr/",
+   "nom": "CR Lounge",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "CR Lounge",
+    "ville": "Vallauris",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.lounge-cr.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.aucoeurdesterroirs.com/",
+   "nom": "Au Coeur des Terroirs",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Au Coeur des Terroirs",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.aucoeurdesterroirs.com/",
+    "https://www.aucoeurdesterroirs.com/evenements"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.pablonice.fr",
+   "nom": "Pablo",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Pablo",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.pablonice.fr"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.barlatitude.fr",
+   "nom": "Le Latitude",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Latitude",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.kaismonkeybusiness.com/",
+   "nom": "Kai's Monkey Business",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Kai's Monkey Business",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.kaismonkeybusiness.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://babyclub-nice.com/",
+   "nom": "Baby",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Baby",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://babyclub-nice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lillysclub.com/",
+   "nom": "Lilly's Club Monte Carlo",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Lilly's Club Monte Carlo",
+    "ville": "Monaco",
+    "instagram": "lillysclub"
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://lillysclub.com/",
+    "https://lillysclub.com/event"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.chezlebrasseur.com/brasseries/cannes",
+   "nom": "Chez le Brasseur",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Chez le Brasseur",
+    "ville": "Mandelieu-la-Napoule",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.chezlebrasseur.com/brasseries/cannes"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.clubvertigo.fr/",
+   "nom": "Club Vertigo",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Club Vertigo",
+    "ville": "Hyères",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.clubvertigo.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://lebistrotdufromager.fr/",
+   "nom": "Le Bistrot du Fromager",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Le Bistrot du Fromager",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://lebistrotdufromager.fr/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.restaurant-canopy.com/",
+   "nom": "Canopy",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Canopy",
+    "ville": "Saint-Tropez",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.restaurant-canopy.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.tangerineplage.fr/en",
+   "nom": "Tangerine",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Tangerine",
+    "ville": "Saint-Tropez",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.tangerineplage.fr/en"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.cocoonbeachnice.com/",
+   "nom": "Cocoon Beach",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Cocoon Beach",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.cocoonbeachnice.com/"
+   ],
+   "statut": "rejetee"
+  },
+  {
+   "url": "https://www.garesetconnexions.sncf/fr/gares-services/nice/services-commerces/agora",
+   "nom": "Agora",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Agora",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-11",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-11T13:25:30.622Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee"
+  }
+ ],
+ "passages": [
+  {
+   "le": "2026-12-11T13:25:30.622Z",
+   "testes": 128,
+   "nouvelles": 128,
+   "activees": 2,
+   "rejetees": 121,
+   "a_retester": 5,
+   "soirees_en_plus": 22
+  },
+  {
+   "le": "2026-12-11T13:30:35.672Z",
+   "testes": 2,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 22
+  },
+  {
+   "le": "2026-12-11T13:30:52.644Z",
+   "testes": 2,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 20
+  },
+  {
+   "le": "2026-12-11T13:31:13.454Z",
+   "testes": 2,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 18
+  }
+ ],
+ "tour": 128,
+ "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
+ "maj": "2026-12-11T13:31:13.454Z",
+ "resume": {
+  "actives": 1,
+  "rejetees": 122,
+  "a_retester": 5,
+  "candidats_restants": 0,
+  "ingenieurs": [
+   "Clara Delorme",
+   "Hugo Mercadier",
+   "Sarah Benali",
+   "Kylian Brémond",
+   "Léna Garnier",
+   "Bilal Haddouche"
+  ]
+ }
+}

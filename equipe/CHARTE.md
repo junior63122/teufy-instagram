@@ -8,7 +8,7 @@ d'embaucher, de licencier ou de suspendre ; crée des récompenses et des pénal
 avis sont simulés : ils ne remplacent ni un test avec de vrais jeunes de 18 à 25 ans, ni l'avis d'un vrai designer. Ils servent
 de garde-fou systématique et de contradicteurs. Ils ne sont jamais présentés comme de vraies personnes en dehors de cette équipe.
 
-## Organisation (176 personnes à la création)
+## Organisation (176 personnes à la création, 186 depuis le 11/12/2026)
 
 | Pôle | Effectif | Rôle |
 |---|---|---|
@@ -26,6 +26,8 @@ de garde-fou systématique et de contradicteurs. Ils ne sont jamais présentés 
 | Direction artistique | 6 | Graphisme, motion, photo de nuit |
 | Analyse des résultats | 5 | Mesure des posts et des pronostics |
 | Ressources humaines | 3 | Suivi des objectifs, recrutements |
+| Relecteurs (11/12/2026) | 4 | Relisent chaque soirée et chaque actu contre sa source |
+| Ingénieurs sources (11/12/2026) | 6 | Trouvent et testent de nouvelles sources de soirées |
 
 Chaque membre a un nom (fictif), un poste, un niveau, une personnalité, des goûts musicaux, des formats préférés, un parti
 pris, un défaut connu et ses sources de veille (`effectif.json`). Ils sont faits pour ne pas être d'accord.
@@ -67,6 +69,40 @@ critique pour chacun (`revueSite`, `site.json`). Point retenu : +3 au score de l
 qui passent le test des 15 000 personnes, avec les tests du site.
 
 Tout est écrit : `comites/AAAA-MM-JJ-<post>.json` (avis, débat, décision) et `journal.md` (une ligne par comité).
+
+## Relecteurs
+
+Embauchés le 11/12/2026 à la demande du directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou
+événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! ».
+
+- **Qui** : 4 relecteurs (pôle `relecture`), dont une cheffe de la relecture. Personnages simulés, comme le reste de l'équipe.
+- **Quoi** : chaque soirée des 14 prochains jours et chaque actu de `contenus/actus.json`, relue contre sa source au plus une
+  fois tous les 3 jours, à tour de rôle (le nom du relecteur est écrit). Sans IA : la page source est lue par un robot honnête
+  (TeufyBot), robots.txt respecté ; les données structurées de la page (schema.org), sinon son texte.
+- **Verdict par champ** (date, heure, lieu, prix, styles affichés, artistes) : `confirme`, `contredit`, `absent_de_la_source`.
+  Source refusée ou illisible (Shotgun et Eventbrite refusent souvent les robots depuis GitHub, Instagram exige un compte) :
+  `source_illisible`, jamais contournée et jamais comptée comme confirmée. Infos manquantes sur notre fiche : heure, prix,
+  affiche, billetterie.
+- **Effets** : date ou lieu contredit = soirée retirée de l'agenda publié et des posts (le comité refuse tout post qui en
+  contient une) ; prix, heure ou style contredit = ce champ retiré de la fiche (jamais remplacé par une valeur devinée) ; actu
+  contredite = pas affichée ; manquants = relevé de la veille technique. Le comité voit le verdict de chaque soirée.
+- **Fichiers** : `contenus/relecture.json`, code `src/relecture.mjs`, robot « Veille technique » chaque matin.
+
+## Ingénieurs sources
+
+Embauchés le 11/12/2026 à la demande du directeur : « Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but
+de toujours trouver de nouvelles façons d'obtenir de nouvelles sources de soirées en plus, sans que j'aie besoin d'intervenir ! ».
+
+- **Qui** : 6 personnes (pôle `ingenierie`) : une cheffe de pôle, un ingénieur données, quatre développeurs.
+- **Quoi** : chaque matin, sans IA et sans le directeur, ils cherchent des candidats (sites des organisateurs suivis, sites des
+  lieux pas encore lus, billetteries citées dans nos fiches et inconnues de la collecte, pages « agenda » trouvées par le moteur de
+  recherche gratuit si sa clé est là) et les testent : robots.txt respecté, page lisible, soirées extraites, au moins une soirée
+  future dans notre zone qui est bien une soirée Teufy. 4 minutes et 25 candidats au plus par passage.
+- **Résultat** : `contenus/sources-auto.json` (active, rejetee, a_retester ; ingénieur qui l'a trouvée). Une source active est
+  lue par la collecte, avec les mêmes filtres que les autres ; trois passages de suite sans soirée : elle repasse à retester.
+- **Réunion du lundi** : section « Nouvelles sources » (trouvées, activées, rejetées, soirées en plus) ; **prime +3** à
+  l'ingénieur dont la source apporte des soirées publiées sur le site (une fois par semaine et par source).
+- Code : `src/nouvelles-sources.mjs`, `src/robots.mjs`.
 
 ## Chaque lundi : la réunion
 

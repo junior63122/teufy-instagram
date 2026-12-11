@@ -18,7 +18,7 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -37,6 +37,23 @@ jobs:
           npm ci --no-audit --no-fund >/dev/null 2>&1 || npm install --no-audit --no-fund >/dev/null 2>&1 || true
           (cd studio && npm ci --no-audit --no-fund --ignore-scripts >/dev/null 2>&1) || true
           node outils/veille-technique.mjs
+      # Ingénieurs sources (directeur, 11/12/2026 : « des développeurs et des ingénieurs qui ont pour but de toujours trouver de
+      # nouvelles façons d'obtenir de nouvelles sources de soirées en plus, sans que j'aie besoin d'intervenir ») : candidats
+      # (sites des organisateurs et des lieux, billetteries citées dans les fiches, recherche web gratuite Tavily si sa clé est là),
+      # testés sans IA (robots.txt respecté), 4 minutes au plus ; résultat dans contenus/sources-auto.json.
+      - name: Nouvelles sources de soirées (ingénieurs)
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY || '' }} # moteur de recherche web gratuit (1 000 recherches par mois)
+        run: node src/nouvelles-sources.mjs
+      # Relecteurs (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos
+      # sont justes et pas inventées ou manquantes ») : chaque soirée des 14 prochains jours et chaque actu relue contre sa source,
+      # au plus tous les 3 jours, sans IA ; source refusée ou illisible jamais contournée. Résultat : contenus/relecture.json.
+      - name: Relecture des soirées et des actus
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node src/relecture.mjs
       # Dossiers Drive du directeur (22/11/2026) : nouvelles vidéos repérées chaque jour (fiche qualité : luminosité, netteté,
       # couleurs, doublons) et tempo des nouvelles musiques, pour les montages TikTok. Sans IA.
       - name: Dossiers Drive (vidéos et musiques)
@@ -65,7 +82,7 @@ jobs:
         run: |
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
-          git add -A -- $(ls -d contenus/veille-technique.json contenus/liens-morts.json contenus/drive.json contenus/visites.json contenus/agendas.json 2>/dev/null) # seulement les fichiers existants (23/11 : un fichier absent faisait tout échouer)
+          git add -A -- $(ls -d contenus/veille-technique.json contenus/liens-morts.json contenus/drive.json contenus/visites.json contenus/agendas.json contenus/relecture.json contenus/sources-auto.json contenus/sources-auto-releve.json 2>/dev/null) # seulement les fichiers existants (23/11 : un fichier absent faisait tout échouer)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy : veille technique du jour [skip ci]"
           git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done

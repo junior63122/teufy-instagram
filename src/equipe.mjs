@@ -17,6 +17,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { verdictSoiree, soireesContredites, lireRelecture } from './relecture.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DOSSIER = path.join(ROOT, 'equipe');
@@ -71,19 +72,25 @@ const SCHEMA_DECISION = { type: 'object', additionalProperties: false, required:
   decision: { type: 'string', enum: ['valide', 'refuse'] }, motif: { type: 'string' }, corrections: { type: 'array', items: { type: 'string' } } } };
 
 // Ce que le comité voit : le post tel qu'il partira, et pour chaque soirée la fiche d'où viennent les faits.
-export function dossierPost(p = {}, { resultats = [] } = {}) {
+// Relecture (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ou événement ») : le comité voit, pour chaque
+// soirée, le verdict des relecteurs contre la source (confirmée, contredite, corrigée, source illisible, pas encore relue).
+const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture); return r ? { statut: r.statut, verdicts: r.verdicts, par: r.relecteur, le: String(r.relu_le || '').slice(0, 10) } : { statut: 'pas_encore_relue' }; };
+export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture() } = {}) {
   const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
   const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: heure(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
-    styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true }));
+    styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true, relecture: vueRelecture(s, relecture) }));
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
     resultats_recents: resultats.slice(-8) };
 }
 
 // Comité complet. `ia(nom, {system, prompt, schema, images})` renvoie le JSON ou lève une erreur (injectable pour les tests).
-export async function deliberer(p, { effectif, ia, now = new Date(), resultats = [], images = [] }) {
+export async function deliberer(p, { effectif, ia, now = new Date(), resultats = [], images = [], relecture = lireRelecture() }) {
   const c = composerComite(effectif, p, `${p.id || ''}|${p.date || ''}`);
+  // Aucune soirée contredite par sa source (date ou lieu, relecture du 11/12/2026) dans un post : refus sans débat.
+  const contredites = soireesContredites(p.soirees || [], relecture);
+  if (contredites.length) return { decision: 'refuse', motif: `relecture : ${contredites.map((s) => `« ${s.name || s.nom} » contredite par sa source (date ou lieu)`).join(' ; ')}`, le: now.toISOString(), votes: { publier: 0, corriger: 0, refuser: 0 }, avis: [], debat: [], comite: {}, relecture_refus: true };
   if (!c.decideur || !c.redac || !c.verificateur) return { decision: 'absent', motif: 'comité incomplet (responsable ou journaliste manquant)', comite: c };
-  const dossier = JSON.stringify(dossierPost(p, { resultats }), null, 1);
+  const dossier = JSON.stringify(dossierPost(p, { resultats, relecture }), null, 1);
   const sys = (m) => `Tu joues ${fiche(m)} Tu travailles dans l'équipe marketing de Teufy (agenda des soirées de la Côte d'Azur, compte Instagram @teufy_official, site teufyparty.com). Ton objectif : la vitalité de Teufy (portée, partages, enregistrements, abonnés, réservations). Tu connais le marché de l'événementiel et des soirées, tu fais ta veille. Tu as le droit d'être sévère, de contredire et de polémiquer, mais avec des arguments précis. Réponds en français, sans emoji.\n${REGLES}`;
   const avis = [];
   const demander = async (m, prompt, schema, imgs) => { try { return await ia(m.id, { system: sys(m), prompt, schema, images: imgs }); } catch (err) { return { erreur: String(err.message || err).slice(0, 160) }; } };

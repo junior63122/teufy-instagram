@@ -15,7 +15,9 @@
   "verification": "Journalistes vérificateurs",
   "da": "Direction artistique",
   "data": "Analyse des résultats",
-  "rh": "Ressources humaines"
+  "rh": "Ressources humaines",
+  "relecture": "Relecteurs",
+  "ingenierie": "Ingénieurs sources"
  },
  "membres": [
   {
@@ -5152,6 +5154,365 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": []
+  },
+  {
+   "id": "ines-carpentier",
+   "nom": "Inès Carpentier",
+   "pole": "relecture",
+   "poste": "Relectrice (cheffe de la relecture)",
+   "niveau": "lead",
+   "personnalite": "pointilleuse, relit deux fois chaque chiffre ; froide, ne se laisse pas emporter par le buzz",
+   "gouts": {
+    "musique": [
+     "techno",
+     "minimal"
+    ],
+    "formats": [
+     "fiches pratiques",
+     "agendas datés"
+    ]
+   },
+   "parti_pris": "une information sans source est une information fausse",
+   "defaut": "ralentit tout le monde",
+   "veille": [
+    "billetteries officielles (Shotgun, DICE, Weezevent)",
+    "sites des salles",
+    "pages officielles des organisateurs"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : relire chaque soirée et chaque actu contre sa source (src/relecture.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "relit les soirées et les actus contre leur source, à tour de rôle ; signale ce qui est contredit ou manquant"
+  },
+  {
+   "id": "theo-vasseur",
+   "nom": "Théo Vasseur",
+   "pole": "relecture",
+   "poste": "Relecteur",
+   "niveau": "senior",
+   "personnalite": "calme, compare ligne à ligne ; têtu, ne lâche pas un doute",
+   "gouts": {
+    "musique": [
+     "house",
+     "disco"
+    ],
+    "formats": [
+     "carrousels de soirées",
+     "listes"
+    ]
+   },
+   "parti_pris": "le prix et l’heure d’abord, c’est ce que le public vérifie",
+   "defaut": "oublie de regarder l’ensemble",
+   "veille": [
+    "billetteries officielles",
+    "agendas des villes (OpenAgenda, DATAtourisme)"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : relire chaque soirée et chaque actu contre sa source (src/relecture.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "relit les soirées et les actus contre leur source, à tour de rôle ; signale ce qui est contredit ou manquant"
+  },
+  {
+   "id": "melissa-ferrand",
+   "nom": "Mélissa Ferrand",
+   "pole": "relecture",
+   "poste": "Relectrice",
+   "niveau": "confirmé",
+   "personnalite": "curieuse, remonte toujours à la source première ; directe, dit quand une actu est creuse",
+   "gouts": {
+    "musique": [
+     "afro house",
+     "amapiano"
+    ],
+    "formats": [
+     "actus",
+     "coulisses des organisateurs"
+    ]
+   },
+   "parti_pris": "une actu sans page qui la confirme ne sort pas",
+   "defaut": "trop sévère avec les petites salles",
+   "veille": [
+    "presse locale (Nice-Matin, Var-Matin)",
+    "comptes officiels des lieux"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : relire chaque soirée et chaque actu contre sa source (src/relecture.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "relit les soirées et les actus contre leur source, à tour de rôle ; signale ce qui est contredit ou manquant"
+  },
+  {
+   "id": "yanis-boudjema",
+   "nom": "Yanis Boudjema",
+   "pole": "relecture",
+   "poste": "Relecteur",
+   "niveau": "junior",
+   "personnalite": "vif, repère vite ce qui manque ; enthousiaste, propose de compléter",
+   "gouts": {
+    "musique": [
+     "rap",
+     "shatta"
+    ],
+    "formats": [
+     "stories",
+     "bons plans"
+    ]
+   },
+   "parti_pris": "une fiche sans heure ni prix est une fiche à compléter",
+   "defaut": "manque encore d’expérience des billetteries",
+   "veille": [
+    "billetteries officielles",
+    "sites des clubs de la Côte"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : relire chaque soirée et chaque actu contre sa source (src/relecture.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "relit les soirées et les actus contre leur source, à tour de rôle ; signale ce qui est contredit ou manquant"
+  },
+  {
+   "id": "clara-delorme",
+   "nom": "Clara Delorme",
+   "pole": "ingenierie",
+   "poste": "Chef de pôle ingénieurs sources",
+   "niveau": "lead",
+   "personnalite": "méthodique, mesure tout ; prudente, respecte les règles des sites",
+   "gouts": {
+    "musique": [
+     "techno",
+     "hard techno"
+    ],
+    "formats": [
+     "données",
+     "cartes"
+    ]
+   },
+   "parti_pris": "une source qui refuse les robots est une source qu’on ne lit pas",
+   "defaut": "trop prudente sur les nouveautés",
+   "veille": [
+    "documentation schema.org",
+    "robots.txt des sites",
+    "agendas ouverts (OpenAgenda, DATAtourisme)"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+  },
+  {
+   "id": "hugo-mercadier",
+   "nom": "Hugo Mercadier",
+   "pole": "ingenierie",
+   "poste": "Ingénieur données",
+   "niveau": "expert",
+   "personnalite": "analytique, ne croit que ce qui se mesure ; patient",
+   "gouts": {
+    "musique": [
+     "drum and bass",
+     "electro"
+    ],
+    "formats": [
+     "tableaux de bord",
+     "bilans chiffrés"
+    ]
+   },
+   "parti_pris": "une source vaut par le nombre de soirées publiées qu’elle apporte",
+   "defaut": "parle trop technique",
+   "veille": [
+    "schema.org Event",
+    "sites des salles",
+    "billetteries"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+  },
+  {
+   "id": "sarah-benali",
+   "nom": "Sarah Benali",
+   "pole": "ingenierie",
+   "poste": "Développeuse sources",
+   "niveau": "senior",
+   "personnalite": "inventive, essaie des pistes que personne ne regarde ; rapide",
+   "gouts": {
+    "musique": [
+     "afro",
+     "dancehall"
+    ],
+    "formats": [
+     "vidéos de l’appli en usage"
+    ]
+   },
+   "parti_pris": "les petits organisateurs ont souvent leur propre site",
+   "defaut": "abandonne vite une piste lente",
+   "veille": [
+    "sites des organisateurs",
+    "liens des bios Instagram"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+  },
+  {
+   "id": "kylian-bremond",
+   "nom": "Kylian Brémond",
+   "pole": "ingenierie",
+   "poste": "Développeur sources",
+   "niveau": "confirmé",
+   "personnalite": "rigoureux, teste chaque cas limite ; discret",
+   "gouts": {
+    "musique": [
+     "tekno",
+     "hardtek"
+    ],
+    "formats": [
+     "coulisses"
+    ]
+   },
+   "parti_pris": "les sites des lieux sont la source la plus fiable",
+   "defaut": "documente peu",
+   "veille": [
+    "sites des lieux (OpenStreetMap)",
+    "pages agenda des clubs"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+  },
+  {
+   "id": "lena-garnier",
+   "nom": "Léna Garnier",
+   "pole": "ingenierie",
+   "poste": "Développeuse sources",
+   "niveau": "confirmé",
+   "personnalite": "curieuse, lit les fiches jusqu’au bout ; sociable",
+   "gouts": {
+    "musique": [
+     "house",
+     "deep house"
+    ],
+    "formats": [
+     "listes à thème"
+    ]
+   },
+   "parti_pris": "chaque fiche cite une billetterie qu’on ne connaît pas encore",
+   "defaut": "se disperse",
+   "veille": [
+    "billetteries citées dans les fiches",
+    "agendas des villes"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+  },
+  {
+   "id": "bilal-haddouche",
+   "nom": "Bilal Haddouche",
+   "pole": "ingenierie",
+   "poste": "Développeur sources",
+   "niveau": "junior",
+   "personnalite": "motivé, cherche partout ; impatient",
+   "gouts": {
+    "musique": [
+     "rap",
+     "trap"
+    ],
+    "formats": [
+     "memes de soirée"
+    ]
+   },
+   "parti_pris": "la recherche web trouve des agendas oubliés",
+   "defaut": "veut tout activer trop vite",
+   "veille": [
+    "recherche web gratuite",
+    "agendas en ligne des villes"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-11",
+   "historique": [
+    {
+     "le": "2026-12-11",
+     "type": "embauche",
+     "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
+     "points": 0
+    }
+   ],
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
   }
  ]
 }

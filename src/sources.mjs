@@ -101,6 +101,13 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
     try { const { lireSitesClubs } = await import('./sites-clubs.mjs'); const ev = await lireSitesClubs({ root }); report.push({ source: 'clubs', evenements: ev.length }); all.push(...ev); }
     catch (err) { report.push({ source: 'clubs', erreur: String(err.message || err) }); }
   }
+  // Nouvelles sources trouvées et testées par les ingénieurs (directeur, 11/12/2026 : « toujours trouver de nouvelles façons
+  // d'obtenir de nouvelles sources de soirées, sans que j'aie besoin d'intervenir ») : sources « actives » de
+  // contenus/sources-auto.json, lues sans IA (robots.txt respecté, 2 minutes et 20 sources au plus, relevé gardé 12 h).
+  if (!fixturesDir && root) {
+    try { const { lireSourcesAuto } = await import('./nouvelles-sources.mjs'); const ev = await lireSourcesAuto({ root }); report.push({ source: 'sources-auto', evenements: ev.length }); all.push(...ev); }
+    catch (err) { report.push({ source: 'sources-auto', erreur: String(err.message || err) }); }
+  }
   const manual = await readManual(root);
   report.push({ source: 'manuel', evenements: manual.length });
   all.push(...manual);
@@ -115,6 +122,15 @@ export async function collectEvents(config, { root, debugDir, fixturesDir, webEv
   const { contactDuLieu } = await import('./recherche.mjs');
   const events = nettoyerSoirees(fusionner(dedupe(garde)), { log: (m) => report.push({ source: 'qualite', evenements: 0, url: m.trim() }) })
     .map((e) => { if (e.contact_lieu) return e; const c = contactDuLieu(e); return c ? { ...e, contact_lieu: c } : e; });
+  // Relecture contre la source (directeur, 11/12/2026, src/relecture.mjs) : date ou lieu contredit = soirée retirée de l'agenda
+  // et des posts ; prix, heure ou style contredit = ce champ retiré (jamais remplacé par une valeur devinée).
+  if (root) {
+    try { const { appliquerRelecture, lireRelecture } = await import('./relecture.mjs');
+      const r = appliquerRelecture(events, lireRelecture(path.join(root, 'contenus', 'relecture.json')));
+      for (const x of r.retirees) report.push({ source: 'relecture', evenements: 0, url: `« ${x.name} » écartée (${x.raison})` });
+      return { events: r.soirees, report }; }
+    catch (err) { report.push({ source: 'relecture', erreur: String(err.message || err) }); }
+  }
   return { events, report };
 }
 

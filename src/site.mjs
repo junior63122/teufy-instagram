@@ -1445,6 +1445,11 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     .filter((a) => a.titre && a.paragraphes?.length).sort((a, b) => String(b.date).localeCompare(String(a.date)))
     .map((a) => ({ ...a, ...idsActu(a) })); // panel tour 30 : adresse sans jugement (« xxl », « plus-grande »), l'ancienne renvoie vers elle
   const triActus = filtrerActus(actusLues, { retirees: soireesRetirees(soirees, now), now }); // panel tour 16 : actus d'événements passés après les autres
+  // Relecture (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ») : une actu contredite par sa source n'est pas
+  // affichée (son adresse renvoie vers la liste des actus).
+  { const { actuContredite, lireRelecture } = await import('./relecture.mjs'); const rel = lireRelecture(path.join(ROOT, 'contenus', 'relecture.json'));
+    const contredites = triActus.actus.filter((a) => actuContredite(a, rel));
+    if (contredites.length) { triActus.actus = triActus.actus.filter((a) => !contredites.includes(a)); triActus.ecartees.push(...contredites.map((a) => ({ titre: a.titre, id: a.id, raison: 'contredite par sa source (relecture)' }))); } }
   for (const x of triActus.ecartees) log(`Site : actu « ${x.titre} » écartée (${x.raison})`);
   const ALIAS_ACTUS = aliasActus(actusLues, triActus); // panel tour 30 : une adresse d'actu publiée ne tombe jamais en 404
   const actus = await imagesActus(triActus.actus, { soirees, hist });
