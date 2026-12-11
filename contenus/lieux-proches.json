@@ -10862,5 +10862,32 @@
    "nom": "",
    "m": 84
   }
+ },
+ "44.18927,7.15347": {
+  "le": "2026-12-11T07:36:58.678Z",
+  "parkings": [
+   {
+    "nom": "P1",
+    "type": "surface",
+    "payant": false,
+    "m": 372
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Isola 2000 - École",
+    "type": "bus",
+    "m": 168,
+    "lignes": "92"
+   },
+   {
+    "nom": "P1 bis",
+    "type": "bus",
+    "m": 295,
+    "lignes": "Isola navette"
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
