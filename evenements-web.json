@@ -5713,6 +5713,31 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DgvJMgsIGS9/",
       "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Adamé live",
+      "start": "2026-12-18T18:30:00.000Z",
+      "venue": "Le Dix‑Huit — 18 boulevard Carabacel, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://directoprod.com",
+      "image": "",
+      "price": null,
+      "tags": [
+        "pop‑rock",
+        "rap"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Adamé en live au Dix‑Huit le 18 déc., portes ouvertes à 19h30.",
+      "instagram": [
+        "ledixhuit_nice"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-10T20:19:51.396Z",
