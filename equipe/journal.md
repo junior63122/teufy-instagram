@@ -10,3 +10,5 @@
 ### 2026-12-11 · Avertissements (décision de Claude, à la demande du directeur)
 
 Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était pas possible de se réunir à 18 h pour un post qui doit sortir à 18 h ; il n’a pas fait son job ». Adam Renard (direction marketing) et Emma Diallo (programmateur) : avertissement et -15 points. Le comité se réunit désormais jusqu’à 6 h avant l’heure prévue, et l’équipe revoit son propre fonctionnement (horaires, retards, échecs) chaque lundi, et dès qu’un retard de plus de 20 min est constaté (equipe/fonctionnement.json). Personnages simulés, pas de vraies personnes.
+- 2026-12-11 18:10 UTC · pret-2026-12-11-grande-vadrouille « La Grande Vadrouille au Marché Forville (19/12) » : **absent** (pour 2, à corriger 11, contre 5) · comité impossible à réunir (IA indisponible ou réponses invalides) · equipe/comites/2026-12-11-pret-2026-12-11-grande-vadrouille.json
+- 2026-12-11 18:10 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (pret-2026-12-11-grande-vadrouille absent 0.139)

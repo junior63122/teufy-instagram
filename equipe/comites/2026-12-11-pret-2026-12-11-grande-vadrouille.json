@@ -438,5 +438,541 @@
     "axel-camara"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-11-grande-vadrouille",
+   "titre": "La Grande Vadrouille au Marché Forville (19/12)",
+   "type": "pret",
+   "variante": "2026-12-11-grande-vadrouille",
+   "legende": "Samedi 19 décembre, le Marché Forville part en vadrouille.\n\nUn père et sa fille cuisinent sous tes yeux (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines.\n\nSamedi 19/12 · 17 h 30 – 22 h 30\nMarché Forville, Cannes\nEntrée libre\n\nMenu, DJs et réservation : sur le compte de La Grande Vadrouille @lagrandevadrouille.cannes\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #marcheforville #cotedazur #soireecannes"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-11T18:10:00.501Z",
+  "important": true,
+  "votes": {
+   "publier": 2,
+   "corriger": 11,
+   "refuser": 5
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne plusieurs plats détaillés alors que la fiche officielle ne les liste pas explicitement ; on risque de créer une fausse attente.",
+     "L'absence d'une vraie photo d'affiche officielle ou d'une image du marché avec les DJs contrevient à la règle « montrer le sujet en vrai ».",
+     "Le post ne tague que le compte organisateur ; il faut également taguer les comptes vérifiés des DJs (s’ils existent) pour respecter la consigne de tag uniquement de comptes vérifiés."
+    ],
+    "risque": "Non‑conformité aux règles de Teufy (fausse rareté et manque de visuel réel) pouvant entraîner un rejet de la publication et nuire à la crédibilité de la marque.",
+    "amelioration": "Remplacer la description détaillée des plats par le libellé exact de l'affiche officielle, ajouter une vraie photo de l'affiche ou du marché avec les DJs, et taguer les comptes Instagram vérifiés des DJs présents."
+   },
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte mentionne plusieurs plats détaillés alors que la fiche officielle ne les liste pas explicitement ; risque de non‑conformité aux règles de non‑invention d’informations.",
+     "L'absence d'une vraie photo d'affiche officielle ou d'une image de la foule viole la règle « Montrer le sujet en vrai », le carrousel doit contenir l'affiche officielle (image 2) et une photo d'ambiance du marché.",
+     "Le ton « Envoie ça à ceux avec qui tu y vas » ressemble à du partage viral mais ne garantit pas la pertinence pour les 15 000 jeunes ciblés ; il faut un appel à l'action plus ciblé et mesurable."
+    ],
+    "risque": "Non‑respect des exigences de source vérifiable et de visuel authentique, ce qui pourrait entraîner le rejet du post par le directeur et nuire à la crédibilité de Teufy.",
+    "amelioration": "Reformuler la légende en ne citant que les éléments présents sur l'affiche officielle (date, heure, lieu, entrée libre) et ajouter un carrousel de 4 images : 1) affiche officielle, 2) photo du marché en pleine activité, 3) plan du menu simplifié tel qu'indiqué, 4) QR code vers la page de réservation. Supprimer les détails culinaires non confirmés et remplacer l'appel à l'action par « Réserve ta place via le lien en bio »."
+   },
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des plats (kefta, figatelli, etc.) qui ne figurent pas dans les styles sur la fiche ; cela viole la règle d’authenticité des contenus",
+     "Le post ne respecte pas la règle de 10 jours avant de republier une même soirée ; la dernière publication sur cette soirée est le 2026-12-05, donc il faut attendre jusqu’au 2026-12-15",
+     "La légende contient des hashtags génériques (#cannes #marcheforville) mais pas de tag officiel de l’organisateur ; il faut taguer @lagrandevadrouille.cannes pour respecter la règle de collaboration"
+    ],
+    "risque": "perte de crédibilité auprès de l’audience et risque de sanction interne pour non-conformité aux règles de Teufy",
+    "amelioration": "Réécrire la légende en supprimant les références aux plats, en ajoutant le tag officiel de l’organisateur, et reporter la publication à une date >10 jours après la dernière mention de la soirée"
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 7,
+    "verdict": "publier",
+    "arguments": [
+     "La fiche officielle indique clairement un style DJ set, donc le post respecte la règle de non-invention de style.",
+     "Le contenu met en avant la cuisine et les DJs, ce qui crée un angle original et attire la cible 17‑30 ans, cohérent avec la stratégie de visibilité locale.",
+     "Le post respecte la DA du flux en présentant 4 images et une légende détaillée sans emojis ni fausse rareté."
+    ],
+    "risque": "Le post ne mentionne pas explicitement la présence d’une photo officielle de la scène ou du DJ, ce qui pourrait violer la règle de montrer le sujet en vrai. Si l’affiche n’est pas incluse, il faut la rajouter ou le retirer.",
+    "amelioration": "Ajouter une image de l’affiche officielle ou du DJ en action pour garantir la conformité aux règles de visuel réel."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "amelioration": "Ajouter une image de la cuisine en action ou du plat fini pour montrer le sujet en vrai, car l'affiche seule est trop statique pour un format 'pret' qui doit donner envie immédiatement.",
+    "arguments": [
+     "Le format 'pret' avec 4 images sans vidéo est faible : les reels bruts filmés au téléphone performent mieux pour ce type de contenu culinaire et festif.",
+     "Le titre 'La Grande Vadrouille' est confus : c'est le nom de l'organisateur, pas le nom de l'événement, ce qui nuit à la clarté et à la pertinence pour le jeune public.",
+     "L'appel à l'action 'Envoie ça à ceux avec qui tu y vas' est générique et peu engageant par rapport à une invitation directe à réserver une table via le lien Weezevent."
+    ],
+    "note": 5,
+    "risque": "Faible portée car le contenu ne montre pas l'ambiance réelle ni l'aspect festif, seulement une affiche et des plats, ce qui ne passe pas le test des 15 000 personnes pour un événement de soirée.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 5,
+    "verdict": "refuser",
+    "arguments": [
+     "La fiche ne mentionne que le style musical « DJ set » ; la description ajoute un menu et une cuisine live, ce qui introduit un contenu non présent dans la fiche officielle, violant la règle d’authenticité.",
+     "Le post met en avant des éléments culinaires (kefta, figatelli, etc.) qui ne sont pas des styles musicaux, ce qui crée une confusion entre la programmation musicale et le contenu de l’événement, contrevenant aux directives de Teufy.",
+     "Le texte fait référence à des éléments visuels (affiche officielle) sans garantir que les images publiées correspondent exactement à ces visuels, risquant de publier des photos non autorisées."
+    ],
+    "risque": "Publication d’informations non conformes à la fiche officielle, ce qui peut entraîner un manque de confiance et une perte de crédibilité auprès de la communauté.",
+    "amelioration": "Réécrire la légende en ne mentionnant que le style musical « DJ set », en supprimant toute référence à la cuisine ou au menu, et en s’assurant que les images utilisées proviennent exclusivement de l’affiche officielle fournie par l’organisateur."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche ne mentionne pas de photo de foule, donc on ne peut pas montrer le sujet en vrai ; on doit ajouter une image officielle de la soirée avec les participants.",
+     "Le style indiqué est « DJ set » mais la légende parle de cuisine, ce n’est pas un style musical ; il faut préciser le style musical réel (ex. « house ») ou supprimer la mention si absent.",
+     "La légende contient un lien vers un compte non vérifié (@lagrandevadrouille.cannes) ; il faut taguer uniquement des comptes vérifiés ou retirer le lien pour respecter la règle."
+    ],
+    "risque": "Publication non conforme aux règles de Teufy, risque de sanction interne et perte de crédibilité auprès de la communauté.",
+    "amelioration": "Ajouter une photo officielle montrant la foule, préciser le style musical exact de la soirée, et remplacer le lien par un tag vers un compte vérifié ou le supprimer."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche ne mentionne pas de menu complet ni de détails sur les plats (kefta, figatelli, etc.) ; le post les inclut, ce qui viole la règle d’authenticité des contenus.",
+     "Le post ne montre pas d’affiche officielle ni de photo de l’événement, seulement un texte ; cela ne respecte pas la règle de visuel vérifiable.",
+     "Le texte mentionne « entrée libre » mais ne précise pas le prix de réservation des places assises, ce qui crée une ambiguïté sur le tarif."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant entraîner une perte de confiance et un signal d’inexactitude de la part des abonnés.",
+    "amelioration": "Ajouter la photo officielle de l’affiche (image 2) et préciser que la réservation est obligatoire pour les places assises, tout en retirant les détails culinaires non confirmés par la fiche."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche ne mentionne pas de DJ set comme style principal, seulement « DJs aux platines » ; il faut préciser le style exact (house, trance) pour respecter la règle des styles sur la fiche.",
+     "L’affiche officielle n’est pas incluse dans le post, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le post ne respecte pas la contrainte de 10 jours avant une même soirée, mais c’est le premier post, donc OK, mais la légende contient des éléments non vérifiables (menu détaillé) qui ne proviennent pas de la fiche.",
+     ""
+    ],
+    "risque": "Le post risque d’être rejeté par la modération interne pour non-conformité aux règles de vérifiabilité et de style, ce qui pourrait nuire à la crédibilité de Teufy.",
+    "amelioration": "Inclure l’image officielle de l’affiche, préciser le style musical exact (ex. « DJ set house »), et supprimer les détails du menu non confirmés par la fiche officielle. Ensuite, republier."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Remplacer le titre par 'Cuisine live + DJs au Marché Forville' pour coller à la réalité et supprimer la mention 'soirée' implicite si le ton est trop festif pour un marché.",
+    "arguments": [
+     "Le titre 'La Grande Vadrouille' est un nom propre qui ne décrit pas l'offre (cuisine live), ce qui viole la règle de la promesse claire et risque de faire fuir le public cible de Teufy (17-30 ans) qui cherche de la musique, pas un repas.",
+     "Le format 'pret' avec 4 images statiques est inadapté pour montrer la dynamique d'un 'cuisine sous tes yeux' ; un Reel ou une image unique percutante avec l'affiche officielle serait plus efficace que ce carrousel potentiellement ennuyeux.",
+     "Le tag @lagrandevadrouille.cannes est correct, mais la légende est trop descriptive et manque de punch pour générer des partages, contrairement aux posts 'techno' qui ont performé récemment."
+    ],
+    "note": 4,
+    "risque": "Baisse d'engagement car le contenu ne correspond pas à l'attente d'un agenda de soirées (cuisine vs musique) et le titre est trompeur pour le public jeune.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Supprimer toute référence à la cuisine et aux plats, ne mentionner que le DJ set et l’entrée libre, et ajouter une photo officielle de l’affiche avec le DJ visible.",
+    "arguments": [
+     "La fiche ne contient qu’un style « DJ set » ; mentionner la cuisine viole la règle de ne pas inventer des éléments.",
+     "Le post contient des emojis dans la légende (#TeufyParty etc.) ce qui n’est pas autorisé.",
+     "Le post ne respecte pas la contrainte de ne pas publier la même soirée avant 10 jours, mais c’est un point secondaire par rapport à la règle principale."
+    ],
+    "note": 3,
+    "risque": "Publier un contenu non conforme aux règles de Teufy, entraînant une perte de crédibilité et possible sanction interne.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "eva-moreau",
+    "nom": "Eva Moreau",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "note": 7,
+    "verdict": "publier",
+    "arguments": [
+     "La fiche contient l'affiche officielle et le menu, donc respecte la règle d'affichage réel. Le format « pret » est adapté à la date proche, et l'entrée libre attire un public large. Le post inclut un appel à l'action clair (« Envoie ça à ceux avec qui tu y vas ») qui favorise le partage."
+    ],
+    "risque": "Le contenu mélange cuisine et DJ set sans préciser le style musical principal ; si le public attend une soirée musicale, l'absence de style clair pourrait réduire l'engagement.",
+    "amelioration": "Ajouter une mention explicite du style musical (ex. « DJ set house & techno ») pour clarifier l'expérience et aligner le post avec les attentes du public cible."
+   },
+   {
+    "id": "victor-fontaine",
+    "nom": "Victor Fontaine",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "amelioration": "Supprimer la mention 'DJ set' dans le corps du texte pour ne garder que 'DJs aux platines' comme sur la fiche, et remplacer l'invitation générique par un appel à l'action précis sur la réservation des places assises via Weezevent, car l'entrée libre ne couvre pas la restauration.",
+    "arguments": [
+     "Le format 'pret' avec 4 images est inadapté pour un événement culinaire de marché ; la portée moyenne des derniers posts 'pret' (646) est faible comparée aux formats 'incontournables' (1157), et ce contenu ne génère pas l'urgence nécessaire pour un événement à 8 jours.",
+     "La mention 'DJ set' dans les styles est un risque de non-conformité si la fiche ne précise pas le genre musical ; le public de Teufy attend de la musique, pas un marché de Noël, il faut clarifier que c'est un événement hybride ou le retirer de la grille des soirées.",
+     "Le test des 15 000 personnes échoue : un jeune de 20 ans ne va pas au Marché Forville pour de la kefta à 17h30, sauf si c'est présenté comme un spot 'instagrammable' ou un after-market, ce qui n'est pas le cas ici."
+    ],
+    "note": 4,
+    "risque": "Décalage d'audience : le contenu est trop 'famille/marché' pour le cœur de cible de Teufy (17-30 ans cherchant des soirées), ce qui risque de diluer la pertinence du compte et de réduire l'engagement organique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "alice-aubert",
+    "nom": "Alice Aubert",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "amelioration": "Supprimer l'emoji du titre, remplacer le CTA par une instruction de sauvegarde pour booster les enregistrements, et vérifier la cohérence du format 'pret' avec une image statique.",
+    "arguments": [
+     "Le test des 15 000 échoue : un marché de Noël avec cuisine est pertinent pour 35 ans, pas pour la cible 17-30 ans qui cherche la fête, sauf si l'angle 'DJ set' est mis en avant visuellement.",
+     "Le format 'pret' avec 4 images statiques est inadapté à un événement culinaire ; un carrousel ou une vidéo courte montrant l'ambiance et les plats serait plus engageant.",
+     "Le CTA 'Envoie ça à ceux avec qui tu y vas' est faible pour la vitalité de Teufy (partages) ; il faut pousser vers l'enregistrement (sauvegarde) qui est le levier principal de l'algorithme Instagram actuellement."
+    ],
+    "note": 4,
+    "risque": "Faible portée et zéro engagement car le contenu ne correspond pas aux attentes de la cible jeune et le format est statique.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "leila-romano",
+    "nom": "Leïla Romano",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "amelioration": "Remplacer le format 'prêt' statique par un micro-trottoir vidéo (15s) : filmer la kefta qui croustille et le DJ qui mixe, avec le son ambiant. Le texte doit devenir : 'Cuisine sous les yeux + DJs. 0€. Qui vient ?' pour forcer l'interaction.",
+    "arguments": [
+     "Le format 'prêt' est mort : 0 partage sur les 3 derniers posts de ce type, la portée plafonne à 246 alors que la techno a fait 1157. C'est de l'air mort.",
+     "Le titre 'La Grande Vadrouille' est confus : on ne sait pas si c'est un groupe, un restaurant ou une blague. Le test des 15 000 échoue : un jeune de 18 ans ne clique pas sur ça.",
+     "Le CTA 'Envoie ça à ceux avec qui tu y vas' est générique et faible. Il faut un hook plus agressif lié à l'aspect 'cuisine + techno' qui est le vrai point d'accroche."
+    ],
+    "note": 4,
+    "risque": "Le post est invisible. Il ne génère aucun signal d'engagement, ce qui pénalise l'algorithme de Teufy sur la suite de la semaine.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "ali-cohen",
+    "nom": "Ali Cohen",
+    "pole": "data",
+    "poste": "Data analyst",
+    "amelioration": "Ajouter une image de la foule ou de l'ambiance du marché pour ancrer l'événement dans le réel, et remplacer le CTA générique par un lien direct vers Weezevent si possible, ou préciser que la réservation est uniquement pour les places assises pour éviter les malentendus.",
+    "arguments": [
+     "Le format 'pret' avec 4 images est risqué sans vidéo, surtout que les performances récentes montrent que les formats dynamiques (comme la techno du 04/12) performent bien mieux que les posts statiques.",
+     "La mention 'DJs aux platines' est correcte car présente dans la fiche, mais le ton général manque de l'énergie propre à Teufy ; c'est trop descriptif et pas assez 'vitalité'.",
+     "Le test des 15 000 personnes est mitigé : c'est pertinent pour Cannes, mais l'absence de mise en avant visuelle forte (affiche seule ou ambiance) risque de ne pas faire 'pro' par rapport à des concurrents comme Dice."
+    ],
+    "note": 6,
+    "risque": "Faible engagement et portée limitée car le contenu est trop statique et descriptif, ne suscitant pas l'envie de partage immédiat.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Remplacer la légende par un appel à l'action direct vers Weezevent : 'Réserve ta table assise sur Weezevent, le lien est en bio.' Et change le titre pour 'Cuisine sous tes yeux + DJs au Marché Forville (19/12)' pour être plus percutant.",
+    "arguments": [
+     "Le format 'pret' est mort ici : tes derniers 'pret' (646 portées) sont nuls comparés à ta techno (1157 portées, 22 partages). C'est un contenu de niche culinaire, pas un événement de nuit, tu ne vas pas faire exploser les métriques.",
+     "Le test des 15 000 échoue : un jeune de 17-30 ans qui cherche une soirée ne va pas s'arrêter sur du foie gras et du figatelli. C'est pertinent pour un public familial ou gourmet, pas pour la cible 'soirée' de Teufy.",
+     "La légende est trop longue et descriptive. Tu listes le menu comme dans un livre de cuisine. Sur Instagram, on scrolle en 2 secondes. Il faut aller à l'essentiel : l'ambiance, le lieu, l'action."
+    ],
+    "note": 4.5,
+    "risque": "Dilution de la marque Teufy. Si tu publies trop de contenu 'lifestyle/cuisine', tu perds ton positionnement d'agenda des soirées. Les gens s'abonnent pour trouver où danser, pas où dîner. Tu risques de perdre des abonnés qui trouvent le contenu hors-sujet.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Ajouter une 5e image : un carrousel 'Save the date' avec la date en très gros, le lieu et un QR code ou le lien Weezevent bien visible pour maximiser les enregistrements.",
+    "arguments": [
+     "Le format 'pret' a déjà montré ses limites (646 de portée, 0 enregistrements le 05/12) ; ce post ne fait que répéter l'erreur avec un sujet de niche culinaire qui ne cible pas le cœur de cible 'soirées' de Teufy.",
+     "Le test des 15 000 personnes échoue : un jeune de 20 ans cherchant une fête ne s'arrêtera pas sur un post de cuisine au marché, même avec des DJs, car le visuel principal (la cuisine) ne communique pas l'aspect 'soirée/club'.",
+     "L'absence de visuel de foule ou d'ambiance nocturne tue l'envie d'aller danser ; on vend de la nourriture, pas de l'expérience de soirée, ce qui dilue l'identité de la marque."
+    ],
+    "note": 4,
+    "risque": "Décrochage de l'audience ciblée (17-30 ans) et baisse de l'engagement global du flux car le contenu est perçu comme hors-sujet par rapport à la promesse 'agenda des soirées'.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "argument": "Le format 'pret' est mort ici : tes derniers 'pret' (646 portées) sont nuls comparés à ta techno (1157 portées, 22 partages). C'est un contenu de niche culinaire, pas un événement de nuit, tu ne vas pas faire exploser les métriques.",
+    "id": "nassim-giraud",
+    "repond_a": "nassim-giraud",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le test des 15 000 échoue : un jeune de 17-30 ans qui cherche une soirée ne va pas s'arrêter sur du foie gras et du figatelli. C'est pertinent pour un public familial ou gourmet, pas pour la cible 'soirée' de Teufy.",
+    "id": "nassim-giraud",
+    "repond_a": "nassim-giraud",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le format 'pret' a déjà montré ses limites (646 de portée, 0 enregistrements le 05/12) ; ce post ne fait que répéter l'erreur avec un sujet de niche culinaire qui ne cible pas le cœur de cible 'soirées' de Teufy.",
+    "id": "margaux-mendy",
+    "repond_a": "margaux-mendy",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le test des 15 000 personnes échoue : un jeune de 20 ans cherchant une fête ne s'arrêtera pas sur un post de cuisine au marché, même avec des DJs, car le visuel principal (la cuisine) ne communique pas l'aspect 'soirée/club'.",
+    "id": "margaux-mendy",
+    "repond_a": "margaux-mendy",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le titre 'La Grande Vadrouille' est confus : on ne sait pas si c'est un groupe, un restaurant ou une blague. Le test des 15 000 échoue : un jeune de 18 ans ne clique pas sur ça.",
+    "id": "leila-romano",
+    "repond_a": "leila-romano",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le format 'prêt' est mort : 0 partage sur les 3 derniers posts de ce type, la portée plafonne à 246 alors que la techno a fait 1157. C'est de l'air mort.",
+    "id": "leila-romano",
+    "repond_a": "leila-romano",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le test des 15 000 échoue : un marché de Noël avec cuisine est pertinent pour 35 ans, pas pour la cible 17-30 ans qui cherche la fête, sauf si l'angle 'DJ set' est mis en avant visuellement.",
+    "id": "alice-aubert",
+    "repond_a": "alice-aubert",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le CTA 'Envoie ça à ceux avec qui tu y vas' est faible pour la vitalité de Teufy (partages) ; il faut pousser vers l'enregistrement (sauvegarde) qui est le levier principal de l'algorithme Instagram actuellement.",
+    "id": "alice-aubert",
+    "repond_a": "alice-aubert",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le test des 15 000 personnes est mitigé : c'est pertinent pour Cannes, mais l'absence de mise en avant visuelle forte (affiche seule ou ambiance) risque de ne pas faire 'pro' par rapport à des concurrents comme Dice.",
+    "id": "ali-cohen",
+    "repond_a": "ali-cohen",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La mention 'DJs aux platines' est correcte car présente dans la fiche, mais le ton général manque de l'énergie propre à Teufy ; c'est trop descriptif et pas assez 'vitalité'.",
+    "id": "ali-cohen",
+    "repond_a": "ali-cohen",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le format 'pret' avec 4 images est inadapté pour un événement culinaire de marché ; la portée moyenne des derniers posts 'pret' (646) est faible comparée aux formats 'incontournables' (1157), et ce contenu ne génère pas l'urgence nécessaire pour un événement à 8 jours.",
+    "id": "victor-fontaine",
+    "repond_a": "victor-fontaine",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le test des 15 000 personnes échoue : un jeune de 20 ans ne va pas au Marché Forville pour de la kefta à 17h30, sauf si c'est présenté comme un spot 'instagrammable' ou un after-market, ce qui n'est pas le cas ici.",
+    "id": "victor-fontaine",
+    "repond_a": "victor-fontaine",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le titre 'La Grande Vadrouille' est un nom propre qui ne décrit pas l'offre (cuisine live), ce qui viole la règle de la promesse claire et risque de faire fuir le public cible de Teufy (17-30 ans) qui cherche de la musique, pas un repas.",
+    "id": "quentin-rolland",
+    "repond_a": "quentin-rolland",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le format 'pret' avec 4 images statiques est inadapté pour montrer la dynamique d'un 'cuisine sous tes yeux' ; un Reel ou une image unique percutante avec l'affiche officielle serait plus efficace que ce carrousel potentiellement ennuyeux.",
+    "id": "quentin-rolland",
+    "repond_a": "quentin-rolland",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La fiche ne contient qu’un style « DJ set » ; mentionner la cuisine viole la règle de ne pas inventer des éléments.",
+    "id": "dylan-barbier",
+    "repond_a": "dylan-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le post contient des emojis dans la légende (#TeufyParty etc.) ce qui n’est pas autorisé.",
+    "id": "dylan-barbier",
+    "repond_a": "dylan-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La fiche ne mentionne pas de menu complet ni de détails sur les plats (kefta, figatelli, etc.) ; le post les inclut, ce qui viole la règle d’authenticité des contenus.",
+    "id": "camille-ferrari",
+    "repond_a": "camille-ferrari",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le post ne montre pas d’affiche officielle ni de photo de l’événement, seulement un texte ; cela ne respecte pas la règle de visuel vérifiable.",
+    "id": "camille-ferrari",
+    "repond_a": "camille-ferrari",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La fiche ne mentionne pas de DJ set comme style principal, seulement « DJs aux platines » ; il faut préciser le style exact (house, trance) pour respecter la règle des styles sur la fiche.",
+    "id": "lilou-mercier",
+    "repond_a": "lilou-mercier",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "L'absence d'une vraie photo d'affiche officielle ou d'une image du marché avec les DJs contrevient à la règle « montrer le sujet en vrai ».",
+    "id": "ilyes-sow",
+    "repond_a": "ilyes-sow",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le texte mentionne plusieurs plats détaillés alors que la fiche officielle ne les liste pas explicitement ; on risque de créer une fausse attente.",
+    "id": "ilyes-sow",
+    "repond_a": "ilyes-sow",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le format 'pret' avec 4 images sans vidéo est faible : les reels bruts filmés au téléphone performent mieux pour ce type de contenu culinaire et festif.",
+    "id": "malik-benali",
+    "repond_a": "malik-benali",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le titre 'La Grande Vadrouille' est confus : c'est le nom de l'organisateur, pas le nom de l'événement, ce qui nuit à la clarté et à la pertinence pour le jeune public.",
+    "id": "malik-benali",
+    "repond_a": "malik-benali",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La fiche ne mentionne que le style musical « DJ set » ; la description ajoute un menu et une cuisine live, ce qui introduit un contenu non présent dans la fiche officielle, violant la règle d’authenticité.",
+    "id": "arthur-dupuis",
+    "repond_a": "arthur-dupuis",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le post met en avant des éléments culinaires (kefta, figatelli, etc.) qui ne sont pas des styles musicaux, ce qui crée une confusion entre la programmation musicale et le contenu de l’événement, contrevenant aux directives de Teufy.",
+    "id": "arthur-dupuis",
+    "repond_a": "arthur-dupuis",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La fiche ne mentionne pas de photo de foule, donc on ne peut pas montrer le sujet en vrai ; on doit ajouter une image officielle de la soirée avec les participants.",
+    "id": "samy-camara",
+    "repond_a": "samy-camara",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le style indiqué est « DJ set » mais la légende parle de cuisine, ce n’est pas un style musical ; il faut préciser le style musical réel (ex. « house ») ou supprimer la mention si absent.",
+    "id": "samy-camara",
+    "repond_a": "samy-camara",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "La fiche contient l'affiche officielle et le menu, donc respecte la règle d'affichage réel. Le format « pret » est adapté à la date proche, et l'entrée libre attire un public large.",
+    "id": "eva-moreau",
+    "repond_a": "eva-moreau",
+    "vote_final": "publier"
+   },
+   {
+    "argument": "Le contenu mélange cuisine et DJ set sans préciser le style musical principal ; si le public attend une soirée musicale, l'absence de style clair pourrait réduire l'engagement.",
+    "id": "eva-moreau",
+    "repond_a": "eva-moreau",
+    "vote_final": "publier"
+   },
+   {
+    "argument": "La fiche officielle indique clairement un style DJ set, donc le post respecte la règle de non-invention de style.",
+    "id": "amira-ricci",
+    "repond_a": "amira-ricci",
+    "vote_final": "publier"
+   },
+   {
+    "argument": "Le contenu met en avant la cuisine et les DJs, ce qui crée un angle original et attire la cible 17‑30 ans, cohérent avec la stratégie de visibilité locale.",
+    "id": "amira-ricci",
+    "repond_a": "amira-ricci",
+    "vote_final": "publier"
+   },
+   {
+    "argument": "La légende mentionne des plats (kefta, figatelli, etc.) qui ne figurent pas dans les styles sur la fiche ; cela viole la règle d’authenticité des contenus",
+    "id": "sabrina-giraud",
+    "repond_a": "sabrina-giraud",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le post ne respecte pas la règle de 10 jours avant de republier une même soirée ; la dernière publication sur cette soirée est le 2026-12-05, donc il faut attendre jusqu’au 2026-12-15",
+    "id": "sabrina-giraud",
+    "repond_a": "sabrina-giraud",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "Le texte mentionne plusieurs plats détaillés alors que la fiche officielle ne les liste pas explicitement ; risque de non‑conformité aux règles de non‑invention d’informations.",
+    "id": "lea-laurent",
+    "repond_a": "lea-laurent",
+    "vote_final": "corriger"
+   },
+   {
+    "argument": "L'absence d'une vraie photo d'affiche officielle ou d'une image de la foule viole la règle « Montrer le sujet en vrai », le carrousel doit contenir l'affiche officielle (image 2) et une photo d'ambiance du marché.",
+    "id": "lea-laurent",
+    "repond_a": "lea-laurent",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "adam-renard",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "ilyes-sow",
+    "lea-laurent",
+    "sabrina-giraud",
+    "amira-ricci",
+    "malik-benali",
+    "arthur-dupuis",
+    "samy-camara",
+    "camille-ferrari",
+    "lilou-mercier",
+    "quentin-rolland",
+    "dylan-barbier",
+    "eva-moreau",
+    "victor-fontaine",
+    "alice-aubert",
+    "leila-romano",
+    "ali-cohen"
+   ]
+  }
  }
 ]
