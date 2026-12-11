@@ -10,7 +10,83 @@
    "options": [
     "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
     "Non : sans affiche Instagram encore valide, la soirée sort du post"
-   ]
+   ],
+   "reponse": {
+    "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+    "motif": "Utiliser la copie officielle du site respecte la règle de source unique, évite les images expirées et garantit la conformité visuelle et légale, tout en maximisant l'engagement et la crédibilité auprès de la cible.",
+    "conditions": [
+     "La copie doit provenir directement de la fiche officielle de la soirée, vérifiée par le journaliste",
+     "L'image ne doit pas être un cache ou une version modifiée, elle doit correspondre exactement à l'affiche officielle",
+     "L'image ne doit pas être accompagnée d'emoji, d'alcool, de fausse rareté ou de collaborations non vérifiées",
+     "La publication doit respecter la DA du flux et ne pas répéter la même soirée avant 10 jours",
+     "Le post doit tenir la promesse du titre (période, genre, prix)",
+     "La source doit être clairement indiquée dans le texte ou le visuel"
+    ],
+    "votes": {
+     "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)": 8,
+     "Non : sans affiche Instagram encore valide, la soirée sort du post": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "La copie du site provient directement de la fiche officielle, ce qui respecte la règle de source unique et évite l'usage d'images expirées ou en cache."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "La copie du site provient directement de la fiche officielle, ce qui respecte la règle de ne jamais inventer d'information et garantit la conformité visuelle du post."
+     },
+     {
+      "id": "elias-keita",
+      "nom": "Elias Keita",
+      "poste": "Expert algorithmes",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "Les résultats montrent que les posts avec affiches officielles génèrent plus d’engagement; la copie du site étant la version officielle, elle respecte la règle de source et permet de maintenir la cohérence visuelle."
+     },
+     {
+      "id": "lou-ndiaye",
+      "nom": "Lou Ndiaye",
+      "poste": "Growth hacker",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "Les résultats montrent que les posts avec affiches officielles génèrent une portée moyenne de 300+ et un bon engagement ; donc utiliser la copie officielle du site est conforme aux règles et maximise la crédibilité."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "La copie du site provient directement de la fiche officielle, donc elle respecte la règle de source unique et garantit la conformité visuelle, évitant ainsi le risque de publier une image non vérifiée."
+     },
+     {
+      "id": "arthur-dupuis",
+      "nom": "Arthur Dupuis",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "La fiche de la soirée fournit une copie officielle de l'affiche, ce qui respecte la règle d’authenticité et évite de publier des images expirées ou non vérifiées, garantissant ainsi la conformité aux normes de Teufy."
+     },
+     {
+      "id": "melissa-mercier",
+      "nom": "Mélissa Mercier",
+      "poste": "Expert ton de marque",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "Les résultats montrent que les posts avec affiches officielles restent pertinents et respectent les règles de Teufy, donc l'utilisation de la copie officielle est conforme."
+     },
+     {
+      "id": "clement-diallo",
+      "nom": "Clément Diallo",
+      "poste": "Chef de pôle experts polémique",
+      "choix": "Oui, si la copie est l'affiche officielle de cette même soirée (même source que la fiche, vérifiée par le journaliste)",
+      "argument": "La fiche de la soirée fournit la source officielle, et la copie du site est identique à l'affiche originale, respectant ainsi la règle de non-invention et la vérification journalistique."
+     }
+    ],
+    "par": "Adam Renard (Direction marketing)",
+    "le": "2026-12-11"
+   }
   },
   {
    "id": "rythme-concours",
@@ -22,7 +98,153 @@
     "Un concours toutes les deux semaines",
     "Un concours par mois",
     "Seulement quand un organisateur offre des places, sans rythme fixe"
-   ]
+   ],
+   "reponse": {
+    "choix": "Un concours toutes les deux semaines",
+    "motif": "Un rythme bi‑hebdomadaire permet de maintenir un flux constant d’engagement sans saturer la communauté, tout en respectant la règle de 10 jours entre posts et la disponibilité limitée de places offertes par les organisateurs.",
+    "conditions": [
+     "Les concours ne seront publiés que lorsqu’un organisateur offre réellement des places, conformément à la règle de Teufy.",
+     "Chaque visuel doit être validé par le directeur avant publication, sans emoji, sans alcool mis en avant, sans fausse rareté, et avec un compte vérifié tagué.",
+     "La date, l’heure, le lieu, le prix, les artistes et le style de musique doivent provenir exclusivement de la fiche de la soirée (champ « source »).",
+     "Le post doit respecter la promesse du titre (période, genre, prix).",
+     "Une même soirée ne doit pas être repostée avant 10 jours."
+    ],
+    "votes": {
+     "Un concours toutes les deux semaines": 13,
+     "Un concours par mois": 2,
+     "Seulement quand un organisateur offre des places, sans rythme fixe": 3
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Seulement quand un organisateur offre des places, sans rythme fixe",
+      "argument": "Les concours génèrent le plus d’engagement lorsqu’ils sont associés à des places réellement offertes ; imposer un rythme fixe risque de diluer l’impact et de créer une attente artificielle, alors que la disponibilité des places reste la variable clé."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours génèrent 1 500 à 2 260 comptes touchés et 6 à 13 abonnés gagnés, alors qu’un rythme bi‑hebdomadaire assure une présence régulière sans saturer la grille, maximisant ainsi l’engagement mensuel."
+     },
+     {
+      "id": "ilyes-sow",
+      "nom": "Ilyes Sow",
+      "poste": "Community manager",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les concours génèrent un pic d’engagement et de nouveaux abonnés, mais trop fréquents risquent de saturer l’audience. Un rythme bi‑hebdomadaire équilibre visibilité et exclusivité, tout en respectant la disponibilité limitée de places offertes."
+     },
+     {
+      "id": "amira-martin",
+      "nom": "Amira Martin",
+      "poste": "Expert stories",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bihebdomadaires maintiennent un flux constant d’engagement tout en respectant la disponibilité limitée de places offertes, ce qui optimise la portée et les gains d’abonnés sans saturer le public."
+     },
+     {
+      "id": "elias-camara",
+      "nom": "Elias Camara",
+      "poste": "Expert contenus courts",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les concours génèrent 1 500 à 2 260 comptes touchés et 6 à 13 abonnés gagnés, mais la portée varie; un rythme bihebdomadaire maximise l’engagement sans saturer le public, tout en respectant la règle de 10 jours entre posts."
+     },
+     {
+      "id": "raphael-amrani",
+      "nom": "Raphaël Amrani",
+      "poste": "Chef de pôle experts marketing",
+      "choix": "Seulement quand un organisateur offre des places, sans rythme fixe",
+      "argument": "Les concours génèrent le plus d’engagement quand ils sont liés à une offre réelle ; sans rythme fixe, on évite la saturation et on conserve la valeur perçue, comme le montrent les pics d’engagement lors des événements validés par les organisateurs."
+     },
+     {
+      "id": "inaya-esposito",
+      "nom": "Inaya Esposito",
+      "poste": "Brand manager",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les concours génèrent un pic d’engagement et de nouveaux abonnés, mais la fréquence bi‑hebdomadaire permet de maintenir un flux constant sans saturer la communauté, tout en respectant la règle de disponibilité des places offertes."
+     },
+     {
+      "id": "nour-caron",
+      "nom": "Nour Caron",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Un concours par mois",
+      "argument": "Les résultats montrent que les concours mensuels génèrent une portée élevée (ex. 1157 sur 12/04) tout en évitant la saturation du public ; cela permet de maintenir l’intérêt sans diluer l’impact de chaque offre."
+     },
+     {
+      "id": "adam-ricci",
+      "nom": "Adam Ricci",
+      "poste": "Chef de pôle experts événementiel",
+      "choix": "Un concours par mois",
+      "argument": "Les données montrent que les concours génèrent 1 500 à 2 260 comptes touchés et 6 à 13 abonnés gagnés, mais la fréquence mensuelle permet de maintenir l’engagement sans saturer la communauté, tout en respectant la disponibilité limitée des places offertes par les organisateurs."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les publications régulières génèrent plus d’interactions ; un concours bi‑hebdomadaire permet de maintenir l’engagement sans saturer la frise, tout en respectant la règle du directeur de valider chaque visuel."
+     },
+     {
+      "id": "karim-torres",
+      "nom": "Karim Torres",
+      "poste": "Chef de pôle experts communication",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les concours génèrent 1 500 à 2 260 comptes touchés et 6 à 13 abonnés gagnés, mais la fréquence trop élevée dilue l’impact et risque de saturer l’audience ; un rythme bi‑hebdomadaire permet de maintenir l’engagement sans perdre de crédibilité."
+     },
+     {
+      "id": "quentin-rolland",
+      "nom": "Quentin Rolland",
+      "poste": "Expert buzz",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bihebdomadaires maintiennent un flux constant d’engagement, comme les résultats montrent une portée moyenne de 300-400, tout en évitant la saturation et en respectant le besoin d’offres régulières des organisateurs."
+     },
+     {
+      "id": "zoe-fontaine",
+      "nom": "Zoé Fontaine",
+      "poste": "Expert réactions et commentaires",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les données montrent que les concours génèrent 1 500 à 2 260 comptes touchés et 6 à 13 abonnés gagnés, mais la portée moyenne des posts réguliers reste faible ; un rythme bihebdomadaire maximise la fréquence tout en évitant la saturation et conserve l'impact de chaque concours."
+     },
+     {
+      "id": "arthur-lambert",
+      "nom": "Arthur Lambert",
+      "poste": "Expert contenus du site",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bi‑hebdomadaires maintiennent un engagement constant sans saturer l’audience, et les données récentes montrent que les formats incontournables génèrent plus de partages et de portée lorsqu’ils sont espacés de 10 à 14 jours."
+     },
+     {
+      "id": "lina-chaouch",
+      "nom": "Lina Chaouch",
+      "poste": "Expert notifications",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bihebdomadaires maintiennent un engagement constant sans saturer l’audience, et les données récentes montrent que les formats concours génèrent entre 1 500 et 2 260 comptes touchés, ce qui est optimal pour la croissance de la communauté."
+     },
+     {
+      "id": "antoine-ndiaye",
+      "nom": "Antoine Ndiaye",
+      "poste": "Attaché de presse",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bihebdomadaires maintiennent un flux régulier d’engagement sans saturer l’audience, et les résultats récents montrent que la participation reste stable lorsqu’on ne publie pas trop fréquemment."
+     },
+     {
+      "id": "quentin-bonnet",
+      "nom": "Quentin Bonnet",
+      "poste": "Rédacteur",
+      "choix": "Un concours toutes les deux semaines",
+      "argument": "Les concours bihebdomadaires maintiennent un flux constant d'engagement sans saturer la communauté, et les données récentes montrent que les formats incontournables génèrent plus de portée et de partages, ce qui maximise la visibilité des places offertes."
+     },
+     {
+      "id": "axel-camara",
+      "nom": "Axel Camara",
+      "poste": "Analyste performance",
+      "choix": "Seulement quand un organisateur offre des places, sans rythme fixe",
+      "argument": "Les performances récentes montrent des portées variables et un engagement limité ; imposer un rythme fixe risquerait de diluer l’impact et de publier des concours sans véritable valeur ajoutée."
+     }
+    ],
+    "par": "Adam Renard (Direction marketing)",
+    "le": "2026-12-11"
+   }
   },
   {
    "id": "cartes-fetes",
@@ -34,7 +256,153 @@
     "Les garder telles quelles",
     "Les retirer",
     "Les remplacer par la liste des vraies soirées de ce soir-là"
-   ]
+   ],
+   "reponse": {
+    "choix": "Les retirer",
+    "motif": "Les posts ne respectent pas la règle de montrer le sujet en vrai, ne correspondent pas aux soirées réelles et ne passent pas le test des 15 000 personnes. Ils ne créent pas l’engagement attendu et nuisent à la crédibilité de la marque.",
+    "conditions": [
+     "Supprimer les cartes génériques « Joyeux Noël » et « Bonne année » du planning.",
+     "Vérifier que les posts retirés ne sont pas réutilisés dans les 10 prochains jours.",
+     "Assurer que la suppression est communiquée aux équipes de création pour éviter la duplication future.",
+     "Conserver les données de performance des posts retirés pour analyse de conformité.",
+     "Mettre à jour le calendrier éditorial en remplaçant ces posts par des contenus réels (affiches officielles, photos de soirées réelles) qui respectent les règles de Teufy."
+    ],
+    "votes": {
+     "Les garder telles quelles": 0,
+     "Les retirer": 17,
+     "Les remplacer par la liste des vraies soirées de ce soir-là": 1
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet réel et ne correspondent pas aux soirées réelles, donc ils ne doivent pas être publiés."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne présentent aucune soirée réelle, ce qui viole les critères de pertinence et de professionnalisme pour les 15 000 cibles."
+     },
+     {
+      "id": "samuel-chaouch",
+      "nom": "Samuel Chaouch",
+      "poste": "Expert contenus courts",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet réel, ils ne correspondent pas aux soirées réelles et ne génèrent pas l’engagement attendu sur 15 000 jeunes."
+     },
+     {
+      "id": "hugo-camara",
+      "nom": "Hugo Camara",
+      "poste": "Social media manager",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas les règles de Teufy : aucune soirée réelle n’est montrée, ils ne passent pas le test des 15 000 jeunes et ne correspondent pas aux formats performants observés dans les résultats récents."
+     },
+     {
+      "id": "solene-aubert",
+      "nom": "Solène Aubert",
+      "poste": "Community manager",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet en vrai, donc ils ne passent pas le test des 15 000 et ne sont pas pertinents pour notre audience."
+     },
+     {
+      "id": "laura-kaci",
+      "nom": "Laura Kaci",
+      "poste": "Brand manager",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas à une soirée réelle, donc elles ne peuvent pas être publiées."
+     },
+     {
+      "id": "inaya-esposito",
+      "nom": "Inaya Esposito",
+      "poste": "Brand manager",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, donc ils ne créent pas l’envie ni la pertinence attendues pour 15 000 jeunes."
+     },
+     {
+      "id": "justine-bertrand",
+      "nom": "Justine Bertrand",
+      "poste": "Expert scène techno",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, ce qui ne crée pas l'engagement attendu auprès des 15 000 cibles."
+     },
+     {
+      "id": "anais-vidal",
+      "nom": "Anaïs Vidal",
+      "poste": "Ancien organisateur de soirées",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, ce qui viole les critères de pertinence et de professionnalisme."
+     },
+     {
+      "id": "karim-torres",
+      "nom": "Karim Torres",
+      "poste": "Chef de pôle experts communication",
+      "choix": "Les remplacer par la liste des vraies soirées de ce soir-là",
+      "argument": "Les cartes génériques ne montrent aucun sujet réel, ce qui contrevient au test des 15 000 personnes ; remplacer par les vraies soirées assure authenticité, pertinence et conformité aux exigences de Teufy."
+     },
+     {
+      "id": "melissa-mercier",
+      "nom": "Mélissa Mercier",
+      "poste": "Expert ton de marque",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, ce qui nuit à la crédibilité et à l’engagement attendu."
+     },
+     {
+      "id": "mia-hamdi",
+      "nom": "Mia Hamdi",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas le test des 15 000 personnes : ils ne montrent aucune soirée réelle, ce qui viole la règle de montrer le sujet en vrai et rend le contenu non pertinent pour notre audience cible."
+     },
+     {
+      "id": "nina-amrani",
+      "nom": "Nina Amrani",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, donc il faut les retirer."
+     },
+     {
+      "id": "agathe-vidal",
+      "nom": "Agathe Vidal",
+      "poste": "Expert pages locales",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas aux soirées réelles, donc elles ne peuvent pas être publiées."
+     },
+     {
+      "id": "quentin-lemoine",
+      "nom": "Quentin Lemoine",
+      "poste": "Expert lancement d’appli",
+      "choix": "Les retirer",
+      "argument": "Les posts génériques ne montrent aucune soirée réelle, ne respectent pas le test des 15 000 personnes et ne créent pas l’engagement attendu, donc ils doivent être supprimés."
+     },
+     {
+      "id": "antoine-ndiaye",
+      "nom": "Antoine Ndiaye",
+      "poste": "Attaché de presse",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas à une soirée réelle, ce qui viole les directives de Teufy et risque de nuire à la crédibilité auprès des étudiants."
+     },
+     {
+      "id": "quentin-bonnet",
+      "nom": "Quentin Bonnet",
+      "poste": "Rédacteur",
+      "choix": "Les retirer",
+      "argument": "Les posts ne respectent pas la règle de montrer le sujet en vrai et ne correspondent pas à une vraie soirée, donc ils ne créent pas l’envie ni la pertinence attendue par le test des 15 000 personnes."
+     },
+     {
+      "id": "axel-camara",
+      "nom": "Axel Camara",
+      "poste": "Analyste performance",
+      "choix": "Les retirer",
+      "argument": "Les cartes génériques ne respectent pas la règle du test des 15 000 personnes et ne montrent pas de soirée réelle ; elles ne créent pas d’engagement pertinent pour notre audience cible."
+     }
+    ],
+    "par": "Adam Renard (Direction marketing)",
+    "le": "2026-12-11"
+   }
   }
  ]
 }
