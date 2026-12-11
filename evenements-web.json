@@ -121,13 +121,17 @@
       "source_site": "Instagram",
       "name": "Crazy Circus – Le Réveillon de Tous les Excès",
       "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Le Swing",
+      "venue": "Swing Nice",
       "city": "Nice",
       "address": "",
-      "url": "https://www.instagram.com/p/DgxpuSfjeh3/",
+      "url": "https://www.swingnice.com/billetterie",
       "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946721626_18121760972321373_5598285675164727347_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fobmpNkDIIYQ7kNvwHCtazA&_nc_oc=Adq28emxrEWjeaCWJhXsEzc_hsg0BcQpqt7JNXzuR2TquEvw1MI9RwCDtdXISkFdnN4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=3S6T9VTqbaiTAPm4v5v-Dg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGlm9KoDu0gvVtM_cmacAeHoE8ncMfn034TyFbgZh2Hg&oe=6B21952A",
-      "price": null,
-      "tags": [],
+      "price": 30,
+      "tags": [
+        "cabaret",
+        "cirque",
+        "réveillon"
+      ],
       "description": "Le 31 décembre, Le Swing se transforme en chapiteau extraordinaire pour un réveillon de la Saint‑Sylvestre mêlant cabaret, cirque et paillettes. Deux artistes flamboyantes, La Dame Oclès et Darcy, animent la soirée, tandis qu’un dîner en cinq actes propose amuse‑bouche, canard confit, saumon à l’oseille et desserts aux trois chocolats. Ambiance glamour, décor féérique et musique électro‑pop promettent une nuit inoubliable pour les 18‑30 ans, avec un dress‑code chic et l’accès réservé aux adultes uniquement.",
       "public_cible": 1,
       "confiance": 0.9,
@@ -136,7 +140,23 @@
       "accroche": "Crazy Circus – le réveillon de la Saint‑Sylvestre au Swing, glamour et cirque sous les projecteurs.",
       "instagram": [
         "le.swingnice"
-      ]
+      ],
+      "via_veille": true,
+      "offres": [
+        {
+          "plateforme": "swingnice.com",
+          "url": "https://www.swingnice.com/billetterie",
+          "prix": 30
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/946721626_18121760972321373_5598285675164727347_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=fobmpNkDIIYQ7kNvwHHRoFS&_nc_oc=Adq8yv-G_rmy5Lw2VF8l7fSDnuRDw5MB1X6P1jlHa_2qRXiCAnISZ3pExrjiEFTH9LY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=fnu-rukg2uyFiZD3lYamQQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUtE00iwTml-vIonVxLI4mFIMGaQCsff7YvaBUMRjl07w&oe=6B21952A"
+      ],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -5275,6 +5295,56 @@
       "styles_web": true,
       "url_verifiee": "https://directoprod.com",
       "lien_verifie": "https://directoprod.com"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "LA FEVER – ÉDITION SINNERS",
+      "start": "2026-12-12T21:30:00.000Z",
+      "venue": "Swing Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.swingnice.com/billetterie",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946875571_18121765670321373_4200399598539884395_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PvsxaifReKIQ7kNvwHqxRBv&_nc_oc=Adpzx_HE6LrbNoAX-oFOm560K5tImTkXq6bXKK9079i-Gn0BvPE1SmARdVhZ3frvQF4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=fnu-rukg2uyFiZD3lYamQQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWo_iKujnv6gbLNsmqicCD3yRXug1gcRfRvMoPJrqS6iw&oe=6B21C840",
+      "price": 25,
+      "tags": [
+        "drag",
+        "spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Show drag inspiré des 7 péchés capitaux et 10 commandements",
+      "instagram": [
+        "le.swingnice"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DRAG’S LEGACY – Maison CABARET",
+      "start": "2026-12-11T19:00:00.000Z",
+      "venue": "Swing Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.swingnice.com/billetterie",
+      "image": "",
+      "price": null,
+      "tags": [
+        "drag",
+        "spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Show drag sans élimination, vote public",
+      "instagram": [
+        "le.swingnice"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-11T10:17:41.219Z",
