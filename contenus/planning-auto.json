@@ -9,6 +9,14 @@
       "cree_le": "2026-12-01T11:00:00Z",
       "premier": true,
       "heure_utc": 17
+    },
+    {
+      "date": "2026-12-11",
+      "type": "pret",
+      "variante": "2026-12-11-grande-vadrouille",
+      "heure_utc": 17,
+      "raison": "Demande du directeur le 11/12/2026 : poster aujourd'hui La Grande Vadrouille (Marché Forville, 19/12), en collaboration avec @lagrandevadrouille.cannes, après passage devant le comité.",
+      "cree_le": "2026-12-11T13:32:14.423Z"
     }
   ],
   "jours": {

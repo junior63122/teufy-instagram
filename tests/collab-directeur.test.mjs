@@ -1,0 +1,30 @@
+// Collaboration demandée par le directeur sur un post prêt (11/12/2026, La Grande Vadrouille) : exception à la règle du 08/12
+// (« plus aucune invitation en collaboration »). Elle ne part que si le post prêt porte la phrase du directeur
+// (`collabs_directeur`) et seulement vers des comptes vérifiés.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const verifies = JSON.parse(readFileSync(path.join(ROOT, 'contenus/comptes-verifies.json'), 'utf8'));
+const okCompte = (c) => { const v = verifies[c] ?? verifies.comptes?.[c]; return v && v.ok === true; };
+
+test('posts prêts : une collaboration exige la phrase du directeur et un compte vérifié', () => {
+  const dir = path.join(ROOT, 'media/posts-prets');
+  for (const d of readdirSync(dir)) {
+    const f = path.join(dir, d, 'publication.json');
+    if (!existsSync(f)) continue;
+    const p = JSON.parse(readFileSync(f, 'utf8'));
+    if (!Array.isArray(p.collabs) || !p.collabs.length) continue;
+    assert.ok(String(p.collabs_directeur || '').length > 10, `${d} : collaboration sans accord écrit du directeur`);
+    assert.ok(p.collabs.length <= 3, `${d} : 3 collaborateurs au plus`);
+    for (const c of p.collabs) assert.ok(okCompte(c), `${d} : compte non vérifié ${c}`);
+  }
+});
+
+test('run.mjs : collaboration seulement si actif ou post prêt avec accord du directeur', () => {
+  const src = readFileSync(path.join(ROOT, 'src/run.mjs'), 'utf8');
+  assert.match(src, /collabs: config\.collaborations\?\.actif \|\| \(p\.type === 'pret' && p\.collabs_directeur\) \? p\.collabs : \[\]/);
+  assert.match(src, /meta\.collabs_directeur \? \{ collabs: meta\.collabs\.slice\(0, 3\)/);
+});
