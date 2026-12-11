@@ -216,6 +216,15 @@ export function nettoyerTexteIA(texte) {
   return String(texte || '').replace(/\s*\[[^\]\n]{0,12}\]\s*/g, ' ').replace(/\u2011(?=\d)/g, ' ').replace(/\u2011/g, '-').replace(/[ \t]{2,}/g, ' ').trim();
 }
 
+// Revue du 11/12/2026 : le nom d'une soirée (« Ref Session #18 », « #AfterParty ») ajoutait des hashtags dans le texte. Les
+// légendes des 26/11 et 02/12 en avaient 7 pour 5 permis par Instagram. Seul le paragraphe de hashtags garde ses « # ».
+// Dans le texte, « #18 » devient « n°18 » et « #AfterParty » devient « AfterParty » : le nom reste le même.
+export function sansHashtagsDansLeTexte(texte) {
+  const seulementHashtags = (p) => /^\s*(?:#[\p{L}\p{N}_]+\s*)+$/u.test(p);
+  return String(texte || '').split('\n\n').map((p) => seulementHashtags(p) ? p
+    : p.replace(/(^|[\s(«"'’])#(\d+)(?![\p{L}\p{N}_])/gmu, '$1n°$2').replace(/(^|[\s(«"'’])#(?=[\p{L}_])/gmu, '$1')).join('\n\n');
+}
+
 export function nettoyerLegende(texte, k = 0) {
   const E = EMOJI.source;
   let t = nettoyerTexteIA(texte).replace(/ ?\n ?/g, '\n')
@@ -223,6 +232,7 @@ export function nettoyerLegende(texte, k = 0) {
     .replace(new RegExp(`([\\p{L}\\p{N}])[ \\t]*(?:${E})+[ \\t]+(?=\\p{Lu})`, 'gu'), '$1. ') // emoji entre deux phrases → point
     .replace(EMOJI, '');
   t = t.replace(/[ \t]{2,}/g, ' ').replace(/^[ \t]+|[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim();
+  t = sansHashtagsDansLeTexte(t);
   if (!/envoie|tague|partage|identifie|concours|règlement/i.test(t)) {
     // avant les hashtags de fin s'il y en a
     const m = t.match(/\n\n((?:#[\p{L}\p{N}_]+\s*)+)$/u);

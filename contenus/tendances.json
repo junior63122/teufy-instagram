@@ -749,10 +749,12 @@
       "le109_officiel",
       "reffestival",
       "les.bonnesfranquettes",
-      "nice_party_life",
+      "kosma.liveclub",
+      "green_musikclub",
       "hello_monaco"
     ],
-    "_maj_10_12_2026": "Liste corrigée le 10/12/2026 (veille : identifiants vérifiés par le lien Instagram des sites officiels). Retirés : lebonbonnice (Facebook), sortiranice (17 abonnés), nightlyfr, nice.nightlife, nicenightlife, cotedazurnightlife, cannes.nightlife (introuvables), monaco.nightlife (aucun post depuis 2019), trax_magazine (magazine fermé). Noms corrigés : le_bonbon, le_bonbon_nice, le_bonbon_marseille, shotgunexperience, tsugimag. Ajoutés : comptes techno et organisateurs de la Côte déjà lisibles par l'API, plus nice_party_life et hello_monaco (statut inconnu)."
+    "_maj_10_12_2026": "Liste corrigée le 10/12/2026 (veille : identifiants vérifiés par le lien Instagram des sites officiels). Retirés : lebonbonnice (Facebook), sortiranice (17 abonnés), nightlyfr, nice.nightlife, nicenightlife, cotedazurnightlife, cannes.nightlife (introuvables), monaco.nightlife (aucun post depuis 2019), trax_magazine (magazine fermé). Noms corrigés : le_bonbon, le_bonbon_nice, le_bonbon_marseille, shotgunexperience, tsugimag. Ajoutés : comptes techno et organisateurs de la Côte déjà lisibles par l'API, plus nice_party_life et hello_monaco (statut inconnu).",
+    "_maj_11_12_2026": "Revue du 11/12/2026 : nice_party_life retiré (illisible par l API le 11/12, « Invalid user id »). Remplacé par kosma.liveclub et green_musikclub : comptes professionnels de clubs techno de la Côte, lus par l API (contenus/comptes-verifies.json, 24/11 et 12/11/2026), tagués dans le post « La techno en décembre » du 04/12 (le plus partagé depuis le 01/11)."
   },
   "formats_a_tester": [
     {

@@ -1,5 +1,88 @@
 # Journal des revues de croissance
 
+## Revue du 11/12/2026 (vendredi, tâche programmée)
+Sources : apprentissage.json (mesures du 11/12 à 07 h 35), historique.json, contenus/controle-publication.json, journaux des
+passages GitHub du 10/12, tendances-auto.json (relevé du 11/12 à 07 h 34). Plan de la compétence `marketing:performance-report`.
+
+**En bref** : le meilleur post depuis le 01/11 est un post du robot : la liste « La techno en décembre » du 04/12. Les abonnés
+baissent moins vite. Mais cette semaine, aucun des trois posts forts prévus n'a pu être mesuré : deux ont été supprimés (infos
+fausses) et la liste techno du jeudi n'a pas pu se faire.
+
+| Indicateur | Cette revue | Revue du 04/12 | Lecture |
+|---|---|---|---|
+| Meilleur post de la période | techno du 04/12 : 1 157 comptes, 22 partages, 8 enregistrements, 54 interactions, 2 abonnés | réel du 28/11 : 1 133 comptes, 0 partage | 1er en partages, enregistrements et interactions sur 47 posts depuis le 01/11 (les 2e : 8, 4 et 21) |
+| Abonnés | 14 392 (04/12) → 14 389 (11/12), −3 en 7 jours | −11 en 3 jours, −82 sur 30 jours | la baisse ralentit (environ 3 par jour avant, 0,4 par jour cette semaine) |
+| Réel en vraies vidéos | 05/12 : 646 comptes, 0 partage ; 28/11 : 1 242 | 1 133 | le 2e touche moitié moins |
+| « À réserver » (06/12, avant son arrêt) | 228 | 170 | format bien arrêté le 08/12 |
+
+- **Posts supprimés par le directeur** (09/12 « Les soirées du Nouvel An sur la Côte », 10/12 « Sortir à moins de 10 € ») : infos fausses.
+  Ils ne sont comptés ni comme des échecs de format ni comme des résultats, et ne seront pas republiés.
+- **Points ouverts de la revue du 08/12, tranchés ou non** :
+  1. premier carrousel du Nouvel An en vraies photos : **non mesurable** (supprimé) ;
+  2. effet des jours sans post : **pas tranché**, seulement deux posts depuis le 08/12 et tous les deux supprimés. On regarde le 15/12 ;
+  3. abonnés de la semaine : −3, mieux qu'avant la refonte. C'est un indice, pas une preuve.
+- **Liste techno du jeudi 10/12 : tombée en secours** (journal du passage de 17 h UTC). Une liste techno était sortie le 07/12,
+  donc la période était réduite à 9 jours (« ce week-end »). Il y avait 4 soirées, mais 2 affiches Instagram ne se
+  téléchargeaient plus (HTTP 403 : les liens Instagram expirent). Il restait 2 affiches pour un minimum de 3, et le secours
+  « petits prix » est parti à sa place. C'est ce post de secours qui a été supprimé.
+
+**Pourquoi le 04/12 a marché, et pas le 02/12** (même titre, presque les mêmes soirées : 1 157 comptes contre 290). Ce qui diffère :
+1. le jour : vendredi 17 h contre mercredi 17 h ;
+2. la couverture : photo « taxi » en mise `centre`, contre « selfie » en mise `haut` ;
+3. l'accroche : « Pas juste des soirées. Des nuits entières. » contre « Les incontournables techno en décembre. » ;
+4. **les hashtags : 5 contre 7**. Dans le texte, « Ref Session #18 » créait un hashtag « #18 », qui apparaissait deux fois.
+   Instagram limite à 5 hashtags depuis décembre 2025, et la règle est écrite dans `captions.mjs`. Les mêmes hashtags en trop
+   (« #18 », « #2 », « #AfterParty ») étaient dans 6 posts de novembre et décembre : 750, 261, 255, 290, 221 et 228 comptes.
+   C'est une corrélation, pas une preuve, mais c'est une faute contre une règle d'Instagram.
+
+Ce qui rend la liste partageable, d'après son contenu : un seul univers (hard techno, acid, trance), 6 vraies soirées sur tout le
+mois, la date, le style, la ville et le prix sur chaque ligne (dont une gratuite et deux à moins de 6 €), « la plus attendue » (le
+Nouvel An techno), les collectifs et les clubs tagués (comptes vérifiés), et deux appels clairs (« Enregistre », « Envoie-le »). Le
+02/12 avait presque tout cela : le contenu seul n'explique donc pas l'écart.
+
+**Concurrents** (relevé API du 11/12 ; 42 comptes lus, contre 15 avant la correction du 10/12) :
+- les concours des organisateurs techno de la Côte font les commentaires : prizmeconcept, « Full line up reveal & jeu concours XXL »,
+  329 likes et 512 commentaires, alors que le compte fait 143 likes en moyenne ; Shotgun, « Concours : le calendrier de l'event »,
+  524 likes ;
+- Le Bonbon : « On a tous ce pote qui… », 2 725 likes et 4 108 commentaires (on s'y reconnaît, on tague) ;
+- Resident Advisor : liste de fin d'année « Our favourite tracks of 2026 », 8 192 likes ;
+- Le Bonbon Nice (57 424 abonnés) : 4,8 posts par semaine, 669 likes en moyenne.
+- `nice_party_life` est illisible par l'API (« Invalid user id », 11/12). Il est remplacé par `kosma.liveclub` et `green_musikclub` :
+  ce sont des clubs techno de la Côte, comptes professionnels déjà lus par l'API (`comptes-verifies.json`), et ils étaient tagués
+  dans le post du 04/12.
+
+**Mesures prises** :
+1. `src/captions.mjs` (`sansHashtagsDansLeTexte`, appelée par `nettoyerLegende`, donc pour toutes les légendes) : un « # » dans le
+   nom d'une soirée ne crée plus de hashtag. « #18 » devient « n°18 » et « #AfterParty » devient « AfterParty » ; le paragraphe de
+   hashtags ne change pas. Test dans `tests/captions.test.mjs`. Rejoué sur les 6 légendes concernées : 6 ou 7 hashtags avant, 5 après.
+2. Planning de la refonte gardé : mercredi petits prix, jeudi techno, vendredi Nouvel An, samedi réel validé. Le jeudi 17/12, il
+   n'y aura pas eu de liste techno depuis 10 jours : le robot fera une liste sur un mois, avec seulement des dates nouvelles (règle
+   des 10 jours). C'est le test pour voir si le 04/12 peut se reproduire. Le comité choisit parmi les 3 posts préparés.
+   (Note `config.json` `_planning_11_12_2026`.)
+3. Comptes comparables : `contenus/tendances.json` mis à jour (voir plus haut).
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) : l'équipe est créée depuis le 10/12 au soir. Aucun comité ne s'est
+encore réuni : le premier est celui du passage de ce soir. Il n'y a donc pas encore de `journal.md`, de `comites/`, de
+`reunions/`, de `propositions.json` ni de `veille/`. Personne n'a siégé, donc aucun avis à comparer aux chiffres : **aucune
+décision RH** (ni prime, ni avertissement, ni suspension, ni licenciement, ni embauche). Le post du 04/12 a été publié avant la
+création de l'équipe et n'est attribué à personne. Premier bilan des avis : réunion du lundi 14/12, puis revue du mardi 15/12.
+
+**À trancher par le directeur** :
+1. Affiches Instagram expirées : 2 affiches sur 4 perdues le 10/12. Les copies du site (`site/affiches/`) existent, mais le
+   motif de suppression du 09/12 cite des « images en cache ». Je ne les réutilise donc pas dans les carrousels sans son accord.
+2. Un concours toutes les deux semaines : c'est le seul format qui fait gagner des abonnés, et c'est confirmé chez les
+   organisateurs de la Côte. Il valide les visuels.
+3. Posts de fête du 25/12 et du 31/12 (`config.json` `fetes`) : une carte générique sur une photo générée par Gemini, sans
+   étiquette IA depuis le 08/12. Le comité les examine, mais ils ne montrent aucune soirée : faut-il les garder ?
+
+**Prochaine revue (mardi 15/12)** :
+1. le comité choisit-il bien ? (journal, refus et motifs) ;
+2. les posts du 11 au 13/12 : comptes touchés, partages, et le nombre de hashtags en ligne (5 au plus) ;
+3. la courbe des abonnés ;
+4. la liste techno du 07/12 (pas encore mesurée).
+Revue du vendredi 18/12 : la liste techno du mois du jeudi 17/12. Elle doit toucher plus de 1 000 comptes et faire plus de 10
+partages pour dire que le 04/12 se reproduit.
+
 ## Veille des concurrents du 10/12/2026 (directeur : « as-tu vraiment regardé la concurrence ? »)
 - **Constat honnête** : le relevé automatique ne lisait pas 16 comptes, dont les concurrents les plus directs (Le Bonbon, Shotgun,
   Resident Advisor…) : la plupart des noms saisis étaient faux. La refonte du 08/12 reposait surtout sur nos chiffres et des comptes éloignés.
