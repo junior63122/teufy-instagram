@@ -122,7 +122,7 @@ export function contexteSite({ racine = ROOT, now = new Date() } = {}) {
 // --- Réunion hebdomadaire (chaque lundi, passage programmé) ------------------------------------------------------------
 export async function reunionHebdo({ config, ia = iaEquipe(config), now = new Date(), agenda = [], convocation = null } = {}) {
   const effectif = lireEffectif();
-  const jour = now.toISOString().slice(0, 10), rapport = [`# ${convocation ? 'Réunion extraordinaire' : 'Réunion'} de l'équipe marketing du ${jour}`, '', 'Personnages joués par l’IA gratuite du robot : des avis simulés, pas de vraies personnes.', '',
+  const jour = now.toISOString().slice(0, 10), rapport = [`# ${convocation ? (convocation.id === 'amelioration' ? 'Réunion d’amélioration' : 'Réunion extraordinaire') : 'Réunion'} de l'équipe marketing du ${jour}`, '', 'Personnages joués par l’IA gratuite du robot : des avis simulés, pas de vraies personnes.', '',
     ...(convocation ? [`Convoquée par : ${convocation.convoque_par}. Motif : ${convocation.motif}`, '', 'Ordre du jour :', ...(convocation.ordre_du_jour || []).map((x, i) => `${i + 1}. ${x}`), ''] : [])];
   // 1. Bilan : chaque avis donné en comité est noté d'après le résultat réel du post (48 h après publication).
   const posts = lire(path.join(ROOT, 'apprentissage.json'), { posts: [] }).posts || [];
@@ -226,7 +226,21 @@ export async function revueFonctionnementDuJour({ config, ia = iaEquipe(config),
 // equipe/convocations.json. Une convocation due est tenue au passage suivant du robot (réunion complète : propositions, planning,
 // site, fonctionnement, questions, sources, ressources humaines). Le comité se convoque aussi lui-même (convoquer).
 const F_CONVOCATIONS = path.join(DOSSIER, 'convocations.json');
-export const convocationDue = (now = new Date()) => lire(F_CONVOCATIONS, []).find((c) => !c.tenue_le && Date.parse(c.le) <= now.getTime()) || null;
+// Réunion d'amélioration régulière, tenue par le comité de lui-même (directeur, 11/12/2026 : « la réunion extraordinaire, c'est au
+// comité de la faire régulièrement pour tout améliorer ») : chaque jeudi (le lundi a déjà la réunion de la semaine), une fois.
+export const ORDRE_DU_JOUR_AMELIORATION = [
+  'Fonctionnement : horaires du robot, moment du comité, retards et échecs ; ce qu\'il faut mettre en place, modifier ou supprimer',
+  'Formats et planning : ce qui marche le mieux d\'après les résultats réels, idées meilleures, ce que fait la concurrence',
+  'Site : ce qu\'il faut améliorer, changer ou supprimer',
+  'Questions en attente, relecture des soirées et nouvelles sources',
+];
+export function reunionReguliereDue(now = new Date(), dossier = DOSSIER) {
+  const jour = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
+  const jeudi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(now) === 'Thu';
+  if (!jeudi || existsSync(path.join(dossier, 'reunions', `${jour}-amelioration.md`))) return null;
+  return { id: 'amelioration', le: now.toISOString(), convoque_par: 'le comité (réunion d\'amélioration régulière, chaque jeudi)', motif: 'tout ce qu\'il faut mettre en place, modifier et améliorer', ordre_du_jour: ORDRE_DU_JOUR_AMELIORATION };
+}
+export const convocationDue = (now = new Date()) => lire(F_CONVOCATIONS, []).find((c) => !c.tenue_le && Date.parse(c.le) <= now.getTime()) || reunionReguliereDue(now);
 export function marquerConvocationTenue(id, now = new Date()) {
   const l = lire(F_CONVOCATIONS, []); const c = l.find((x) => x.id === id); if (!c) return;
   c.tenue_le = now.toISOString(); writeFileSync(F_CONVOCATIONS, JSON.stringify(l, null, 1) + '\n');

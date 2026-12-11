@@ -28,3 +28,16 @@ test('la salle de rédaction reçoit la concurrence (formats, accroches, comptes
   const src = readFileSync(path.join(ROOT, 'src/equipe-robot.mjs'), 'utf8');
   assert.match(src, /concurrence: resumeConcurrence\(\)/);
 });
+
+test('réunion d\'amélioration tenue par le comité de lui-même chaque jeudi, une fois', async () => {
+  const { reunionReguliereDue } = await import('../src/equipe-robot.mjs');
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const d = mkdtempSync(path.join(tmpdir(), 'reu-'));
+  assert.equal(reunionReguliereDue(new Date('2026-12-16T10:00:00Z'), d), null, 'mercredi : rien');
+  const r = reunionReguliereDue(new Date('2026-12-17T10:00:00Z'), d);
+  assert.equal(r?.id, 'amelioration');
+  assert.ok(r.ordre_du_jour.length >= 3);
+  mkdirSync(path.join(d, 'reunions')); writeFileSync(path.join(d, 'reunions', '2026-12-17-amelioration.md'), 'x');
+  assert.equal(reunionReguliereDue(new Date('2026-12-17T15:00:00Z'), d), null, 'déjà tenue ce jeudi');
+});
