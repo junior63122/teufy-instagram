@@ -15,9 +15,10 @@
       "type": "pret",
       "variante": "2026-12-11-grande-vadrouille",
       "heure_utc": 17,
-      "raison": "Demande du directeur le 11/12/2026 : poster aujourd'hui La Grande Vadrouille (Marché Forville, 19/12), en collaboration avec @lagrandevadrouille.cannes, après passage devant le comité. Directeur, 11/12 : « poste-le vers 18 h » : en tête à 17 h UTC (18 h à Paris), la liste du vendredi passe après.",
+      "raison": "Demande du directeur le 11/12/2026 : poster aujourd'hui La Grande Vadrouille (Marché Forville, 19/12), en collaboration avec @lagrandevadrouille.cannes, après passage devant le comité. Directeur, 11/12 : « poste-le vers 18 h » : en tête à 17 h UTC (18 h à Paris), la liste du vendredi passe après. Directeur, 11/12 : « pas de liste du vendredi pour ce soir » : à la place du post du vendredi.",
       "cree_le": "2026-12-11T13:32:14.423Z",
-      "premier": true
+      "premier": true,
+      "remplace": "post"
     }
   ],
   "jours": {
