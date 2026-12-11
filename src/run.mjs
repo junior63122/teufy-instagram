@@ -635,7 +635,11 @@ async function prepare(slot, now, id) {
     for (const f of readdirSync(src).filter((x) => /^\d+[^/]*\.jpe?g$/i.test(x)).sort()) { const d = path.join(dir, `pret-${f}`); await copyFile(path.join(src, f), d); images.push(d); }
     if (!images.length || images.length > 10) throw new Error(`Post prêt ${slot.variante} : ${images.length} image(s) (1 à 10)`);
     pub = { images, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null,
-      ...(Array.isArray(meta.tags) ? { tags: meta.tags.slice(0, images.length) } : {}) }; // identifications par image (vérifiées avant publication)
+      ...(Array.isArray(meta.tags) ? { tags: meta.tags.slice(0, images.length) } : {}), // identifications par image (vérifiées avant publication)
+      // Invitation en collaboration demandée par le directeur pour CE post (11/12/2026, La Grande Vadrouille : « tu peux les demander
+      // en collaboration ») : seulement les comptes de publication.json « collabs », vérifiés comme les autres, même si
+      // config.collaborations.actif est à false (règle générale du 08/12 inchangée).
+      ...(Array.isArray(meta.collabs) && meta.collabs.length && meta.collabs_directeur ? { collabs: meta.collabs.slice(0, 3), collabs_directeur: String(meta.collabs_directeur) } : {}) };
     if (meta.story && existsSync(path.join(src, meta.story))) { await copyFile(path.join(src, meta.story), path.join(dir, 'story-pret.jpg')); pub.storyPrete = 'story-pret.jpg'; }
     console.log(`[${id}] post prêt « ${pub.titre} » (${images.length} images)`);
     }
@@ -1161,7 +1165,7 @@ async function publishPrepared(id) {
       { essai: !!TENDANCES.reels_essai?.actif, audio: p.son?.audio_id ? { audio_id: p.son.audio_id } : null, videoSecours: url(p.video), grille: !p.hors_grille, ia })
     : p.images.length === 1
       ? await publishSingle(url(p.images[0]), p.legende, ig, { tags: p.tags, ia, legende: (ok) => legendeFinale(p.legende, p.a_tester, ok) })
-      : await publishCarousel(p.images.map(url), p.legende, ig, { tags: p.tags, ia, collabs: config.collaborations?.actif ? p.collabs : [], legende: (ok) => legendeFinale(p.legende, p.a_tester, ok) }));
+      : await publishCarousel(p.images.map(url), p.legende, ig, { tags: p.tags, ia, collabs: config.collaborations?.actif || (p.type === 'pret' && p.collabs_directeur) ? p.collabs : [], legende: (ok) => legendeFinale(p.legende, p.a_tester, ok) }));
   // 25/11/2026 : le carrousel « petits prix » est parti deux fois (17 h 23 puis 19 h 10) : le premier passage avait publié, mais
   // l'enregistrement de l'historique n'était pas arrivé sur GitHub (conflit), et le passage suivant a republié (légende récrite
   // par l'IA, donc différente). Avant tout envoi, on relit le profil : une publication du même genre (carrousel, image ou réel),

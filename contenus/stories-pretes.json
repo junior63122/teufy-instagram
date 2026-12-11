@@ -28,5 +28,35 @@
     ],
     "_note": "Dernier jour : tirage ce soir à 18 h (2e rappel). NON PARTIE (prévue à 11 h, hors des passages du robot) ; désactivée le 25/11 à 18 h 10 : le tirage est passé.",
     "valide": false
+  },
+  {
+    "jour": "2026-12-11",
+    "h": 21,
+    "cle": "vadrouille-annonce",
+    "fichiers": [
+      "media/posts-prets/2026-12-11-grande-vadrouille/stories/annonce.jpg"
+    ],
+    "_note": "Annonce. La Grande Vadrouille (Marché Forville, 19/12), demandée par le directeur le 11/12/2026 : « mise en story 2-3 fois d'ici le 19 ».",
+    "valide": true
+  },
+  {
+    "jour": "2026-12-16",
+    "h": 19,
+    "cle": "vadrouille-rappel",
+    "fichiers": [
+      "media/posts-prets/2026-12-11-grande-vadrouille/stories/rappel.jpg"
+    ],
+    "_note": "Rappel « Samedi ». La Grande Vadrouille (Marché Forville, 19/12), demandée par le directeur le 11/12/2026 : « mise en story 2-3 fois d'ici le 19 ».",
+    "valide": true
+  },
+  {
+    "jour": "2026-12-19",
+    "h": 16,
+    "cle": "vadrouille-jour-j",
+    "fichiers": [
+      "media/posts-prets/2026-12-11-grande-vadrouille/stories/jour-j.jpg"
+    ],
+    "_note": "Jour J « Ce soir, dès 17 h 30 ». La Grande Vadrouille (Marché Forville, 19/12), demandée par le directeur le 11/12/2026 : « mise en story 2-3 fois d'ici le 19 ».",
+    "valide": true
   }
 ]

@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- La Grande Vadrouille (samedi 19/12/2026, Marché Forville, Cannes), post demandé par le directeur le 11/12/2026.
+     Faits repris UNIQUEMENT du post officiel de @lagrandevadrouille.cannes (https://www.instagram.com/p/DgdCnqfjW96/, lu le 11/12)
+     et de sa page Weezevent (menu, adresse, heure 17:30) : samedi 19 décembre, 17 h 30 - 22 h 30, Marché Forville, Cannes,
+     entrée libre, cuisine faite sous vos yeux, DJs aux platines, un père et sa fille. Affiche et photo : visuels officiels de
+     l'organisateur. Aucun prix de formule affiché (réservations suspendues sur Weezevent le 11/12 à 14 h 30, prix en cours de
+     changement), aucun nom de DJ (non publié), aucune boisson alcoolisée mise en avant. Rendu : node rendre.cjs -->
+<style>
+@font-face{font-family:Bric;src:url(../../../../studio/generateur-gsap/promo-teufy/fonts/bricolage-titre.woff2) format('woff2');font-weight:800;font-stretch:80%}
+@font-face{font-family:IT;src:url(../../../../studio/generateur-gsap/promo-teufy/fonts/inter-tight.woff2) format('woff2');font-weight:100 900}
+:root{--nuit:#0B0B0F;--creme:#F4EFE6;--corail:#FF5A3C;--live:#3DFF8A}
+*{box-sizing:border-box;margin:0}
+body{background:#000;font-family:IT,sans-serif;color:var(--creme)}
+.v{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--nuit);display:none}
+.v.story{height:1920px}
+.v.on{display:block}
+.sign{position:absolute;left:56px;top:52px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:30px}
+.sign img{width:58px}
+.etq{display:inline-block;background:var(--corail);color:var(--nuit);font-weight:900;font-size:30px;letter-spacing:.06em;padding:8px 20px;border-radius:8px;text-transform:uppercase}
+.titre{font-family:Bric;font-weight:800;font-stretch:80%;letter-spacing:-.02em;line-height:.95}
+.titre em{font-style:normal;color:var(--corail)}
+.affiche{display:block;border-radius:20px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.fond{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.38) saturate(1.2)}
+.ligne{display:flex;gap:26px;align-items:baseline;padding:26px 0;border-bottom:2px solid rgba(244,239,230,.16)}
+.ligne b{flex:none;width:230px;font-size:28px;font-weight:900;letter-spacing:.08em;color:var(--corail);text-transform:uppercase}
+.ligne div{font-size:42px;font-weight:700;line-height:1.2}
+.plat{display:flex;gap:28px;align-items:flex-start;margin-bottom:40px}
+.plat i{font-style:normal;flex:none;width:84px;height:84px;border-radius:50%;background:var(--corail);color:var(--nuit);font-family:Bric;font-weight:800;font-size:56px;display:flex;align-items:center;justify-content:center}
+.plat div{font-size:44px;font-weight:800;line-height:1.15;padding-top:6px}
+.plat span{display:block;font-size:30px;font-weight:600;opacity:.82;margin-top:6px}
+</style></head><body>
+
+<!-- 1 · couverture (papier crème, mise « cadre ») : le sujet en vrai (affiche officielle), date, lieu, ce qui fait envie -->
+<div class="v" id="s1" style="background:var(--creme);color:var(--nuit)">
+ <div class="sign" style="color:var(--nuit)"><img src="logo.png">@teufy_official</div>
+ <div style="position:absolute;right:56px;top:58px"><span class="etq">Sam. 19/12 · Cannes</span></div>
+ <img class="affiche" src="affiche.jpg" style="position:absolute;left:250px;top:150px;width:580px;height:726px;object-fit:cover;border:3px solid var(--nuit)">
+ <div style="position:absolute;left:56px;right:56px;top:912px">
+  <div class="titre" style="font-size:92px;text-align:center">Le marché Forville<br>part en <em>vadrouille</em></div>
+  <div style="font-size:36px;font-weight:700;text-align:center;margin-top:22px;line-height:1.3">Cuisine faite sous tes yeux + DJs aux platines<br><span style="color:var(--corail)">17 h 30 – 22 h 30 · Entrée libre</span></div>
+ </div>
+</div>
+
+<!-- 2 · l'affiche officielle en entier -->
+<div class="v" id="s2" style="background:var(--creme)">
+ <img src="affiche.jpg" style="position:absolute;left:0;top:-1px;width:1080px;height:1352px">
+</div>
+
+<!-- 3 · au menu (page Weezevent de l'organisateur) -->
+<div class="v" id="s3"><img class="fond" src="photo.jpg">
+ <div class="sign"><img src="logo.png">@teufy_official</div>
+ <div style="position:absolute;left:56px;right:56px;top:160px">
+  <span class="etq">Au menu</span>
+  <div class="titre" style="font-size:88px;margin:24px 0 50px">Fait <em>sous tes yeux</em>,<br>avec des spécialités de Corse</div>
+  <div class="plat"><i>1</i><div>Kefta marocaine<span>en assiette ou en sandwich, salade composée</span></div></div>
+  <div class="plat"><i>2</i><div>Figatelli corse<span>dans un pain à l'oignon</span></div></div>
+  <div class="plat"><i>3</i><div>Pain brioché au foie gras<span>et sa confiture de figue</span></div></div>
+  <div class="plat"><i>4</i><div>Bœuf effiloché<span>en hamburger</span></div></div>
+ </div>
+</div>
+
+<!-- 4 · infos pratiques -->
+<div class="v" id="s4" style="background:var(--nuit)">
+ <div class="sign"><img src="logo.png">@teufy_official</div>
+ <div style="position:absolute;left:56px;right:56px;top:170px">
+  <span class="etq">Les infos</span>
+  <div class="titre" style="font-size:96px;margin:24px 0 40px">La Grande <em>Vadrouille</em></div>
+  <div class="ligne"><b>Quand</b><div>Samedi 19 décembre<br>17 h 30 – 22 h 30</div></div>
+  <div class="ligne"><b>Où</b><div>Marché Forville<br>Cannes</div></div>
+  <div class="ligne"><b>Entrée</b><div>Libre</div></div>
+  <div class="ligne"><b>Au programme</b><div>Cuisine faite sous tes yeux par un père et sa fille, DJs aux platines</div></div>
+  <div style="font-size:34px;font-weight:700;margin-top:44px;line-height:1.35">Menu, DJs et réservation des places assises :<br><span style="color:var(--corail)">@lagrandevadrouille.cannes</span></div>
+ </div>
+</div>
+
+<!-- Stories 1080×1920 : annonce, rappel, jour J -->
+<div class="v story" id="st1"><img class="fond" src="affiche.jpg">
+ <div class="sign" style="top:260px"><img src="logo.png">@teufy_official</div>
+ <img class="affiche" src="affiche.jpg" style="position:absolute;left:140px;top:380px;width:800px;height:1001px;object-fit:cover">
+ <div style="position:absolute;left:80px;right:80px;top:1430px;text-align:center">
+  <div class="titre" style="font-size:84px">Samedi 19/12 au<br><em>Marché Forville</em></div>
+  <div style="font-size:38px;font-weight:700;margin-top:18px">Cuisine + DJs · 17 h 30 – 22 h 30 · Entrée libre</div></div>
+</div>
+<div class="v story" id="st2"><img class="fond" src="affiche.jpg">
+ <div class="sign" style="top:260px"><img src="logo.png">@teufy_official</div>
+ <div style="position:absolute;left:80px;right:80px;top:400px"><span class="etq" style="font-size:40px">Samedi</span>
+  <div class="titre" style="font-size:120px;margin-top:30px">Le marché Forville part en <em>vadrouille</em></div></div>
+ <img class="affiche" src="affiche.jpg" style="position:absolute;left:240px;top:880px;width:600px;height:751px;object-fit:cover">
+ <div style="position:absolute;left:80px;right:80px;top:1680px;text-align:center;font-size:40px;font-weight:700">17 h 30 – 22 h 30 · Cannes · Entrée libre</div>
+</div>
+<div class="v story" id="st3"><img class="fond" src="affiche.jpg">
+ <div class="sign" style="top:260px"><img src="logo.png">@teufy_official</div>
+ <div style="position:absolute;left:80px;right:80px;top:400px"><span class="etq" style="font-size:40px">Ce soir</span>
+  <div class="titre" style="font-size:130px;margin-top:30px">Dès <em>17 h 30</em><br>au Marché Forville</div></div>
+ <img class="affiche" src="affiche.jpg" style="position:absolute;left:240px;top:900px;width:600px;height:751px;object-fit:cover">
+ <div style="position:absolute;left:80px;right:80px;top:1700px;text-align:center;font-size:40px;font-weight:700">Cuisine + DJs jusqu'à 22 h 30 · Entrée libre</div>
+</div>
+</body></html>

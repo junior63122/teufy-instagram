@@ -1,100 +1,118 @@
 [
- {
-  "name": "La Tocardise",
-  "start": "2026-11-14T23:00:00+01:00",
-  "end": "2026-11-15T05:00:00+01:00",
-  "venue": "Green Musik",
-  "city": "Antibes",
-  "address": "11 bis avenue du 11 Novembre, 06600 Antibes",
-  "url": "https://shotgun.live/events/la-tocardise-14-11-2026",
-  "image": "https://teufyparty.com/contenus/affiches-manuelles/la-tocardise-14-11-2026.jpg",
-  "price": 12,
-  "instagram": [
-   "_lestocards_"
-  ],
-  "organisateur": "Les Tocards",
-  "tags": [
-   "techno",
-   "psytrance",
-   "hard trance"
-  ],
-  "accroche": "Les Tocards reviennent au Green Musik pour une nuit techno, psytrance et hard trance.",
-  "description": "Aux platines : Hug'ette, Krad, Néodyme, Minimel et Art Winder, de 23h à 5h du matin. Billets sur Shotgun à 12 € (le tarif early à 9 € est déjà parti).",
-  "confiance": 1,
-  "_note": "Corrigée le 11/11/2026 d'après la page Shotgun et l'affiche officielle envoyées par le directeur (la recherche web avait associé l'affiche d'une autre soirée).",
-  "artistes": [
-   "Hug'ette",
-   "Krad",
-   "Néodyme",
-   "Minimel",
-   "Art Winder"
-  ]
- },
- {
-  "name": "X-Mas Party by Nightcore",
-  "start": "2026-12-26T21:00:00+01:00",
-  "end": "2026-12-27T02:30:00+01:00",
-  "venue": "L’Antre",
-  "city": "Nice",
-  "address": "",
-  "url": "https://shotgun.live/fr/events/x-mas-party-by-nightcore",
-  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwHDknld&_nc_oc=AdpqJowTjT_d22eaijU_D7bnR6oAevK36if015fNBJZw6yajuh-dMMJx-AXCQHquGTA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yIwXg0hyAcmhusH4seoYRA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVCESjcCjYMU4CyxwLI-S2f6l9m4MGXl-aWf1EeT8gSAg&oe=6B147DAE",
-  "price": 11,
-  "instagram": [
-   "nightcore_musicoff",
-   "lantretechno"
-  ],
-  "organisateur": "Nightcore Music",
-  "tags": [
-   "hard techno",
-   "hardgroove",
-   "hard bounce"
-  ],
-  "accroche": "Nightcore Music fête Noël à L’Antre : hard techno, hard groove et hard bounce.",
-  "description": "Aux platines : Reckless, Bo/Ron, Joshy B2B Monpetit et Aloha, de 21h à 2h30. Billets sur Shotgun, à partir de 11 €.",
-  "artistes": [
-   "Reckless",
-   "Bo/Ron",
-   "Joshy B2B Monpetit",
-   "Aloha"
-  ],
-  "confiance": 1,
-  "_note": "Corrigée le 08/12/2026 après le message de Nightcore Music au directeur : ils font hard techno, hard groove et hard bounce (pas techno, house ni trance) et le prix affiché (5 €) était faux. Infos : page Shotgun x-mas-party-by-nightcore (styles Hard Bounce, Hard Groove, Hard Techno), Oazis et Nightpass (dès 11 €, 21h-2h30, line-up). L'ancien texte de la veille web inventait des détails (psytrance, dub, house, after jusqu'à 9 h)."
- },
- {
-  "name": "2027 New Year Party",
-  "start": "2026-12-31T22:00:00+01:00",
-  "end": "2027-01-01T06:00:00+01:00",
-  "venue": "Bulldog Pompei",
-  "city": "Nice",
-  "address": "16 rue de l'Abbaye, 06300 Nice",
-  "url": "https://www.instagram.com/p/DgfrwN_oLsy/",
-  "lien_verifie": "https://www.instagram.com/p/DgfrwN_oLsy/",
-  "source_site": "Instagram",
-  "price": null,
-  "instagram": [
-   "bulldogpompeipub"
-  ],
-  "tags": [],
-  "accroche": "Le Bulldog Pompei ouvre exceptionnellement de 22 h à 6 h pour passer à 2027, avec un live set DJ.",
-  "description": "Soirée du Nouvel An au Bulldog Pompei, dans le Vieux-Nice : ouverture exceptionnelle de 22 h à 6 h, live set DJ. Le prix n'est pas annoncé.",
-  "_note": "Panel tour 17 (lot données) : annoncée par @bulldogpompeipub le 3 décembre 2026 (publication DgfrwN_oLsy : « Jeudi 31 Décembre, ouverts de 22h à 6h, live set »). Adresse : contenus/lieux-manuels.json."
- },
- {
-  "name": "Mungo’s Hi Fi",
-  "start": "2026-12-12T20:00:00+01:00",
-  "venue": "Le 109",
-  "city": "Nice",
-  "address": "",
-  "url": "https://le109.nice.fr/programmation/mungo-s-hi-fi",
-  "image": "",
-  "price": 15,
-  "tags": [
-   "sound system"
-  ],
-  "accroche": "Mungo’s Hi Fi au 109 à Nice, samedi 12 décembre à 20 h.",
-  "description": "Annoncé par Le 109 : samedi 12 décembre 2026 à 20 h, à partir de 15 €. Le collectif présente sa culture « sound system, de ses racines jamaïcaines aux raves ».",
-  "confiance": 1,
-  "_note": "Ajoutée le 10/12/2026 : heure et prix relus sur le site officiel du 109 (l'agrégateur jds.fr donnait 22 h, fiche retirée dans contenus/soirees-retirees.json)."
- }
+  {
+    "name": "La Tocardise",
+    "start": "2026-11-14T23:00:00+01:00",
+    "end": "2026-11-15T05:00:00+01:00",
+    "venue": "Green Musik",
+    "city": "Antibes",
+    "address": "11 bis avenue du 11 Novembre, 06600 Antibes",
+    "url": "https://shotgun.live/events/la-tocardise-14-11-2026",
+    "image": "https://teufyparty.com/contenus/affiches-manuelles/la-tocardise-14-11-2026.jpg",
+    "price": 12,
+    "instagram": [
+      "_lestocards_"
+    ],
+    "organisateur": "Les Tocards",
+    "tags": [
+      "techno",
+      "psytrance",
+      "hard trance"
+    ],
+    "accroche": "Les Tocards reviennent au Green Musik pour une nuit techno, psytrance et hard trance.",
+    "description": "Aux platines : Hug'ette, Krad, Néodyme, Minimel et Art Winder, de 23h à 5h du matin. Billets sur Shotgun à 12 € (le tarif early à 9 € est déjà parti).",
+    "confiance": 1,
+    "_note": "Corrigée le 11/11/2026 d'après la page Shotgun et l'affiche officielle envoyées par le directeur (la recherche web avait associé l'affiche d'une autre soirée).",
+    "artistes": [
+      "Hug'ette",
+      "Krad",
+      "Néodyme",
+      "Minimel",
+      "Art Winder"
+    ]
+  },
+  {
+    "name": "X-Mas Party by Nightcore",
+    "start": "2026-12-26T21:00:00+01:00",
+    "end": "2026-12-27T02:30:00+01:00",
+    "venue": "L’Antre",
+    "city": "Nice",
+    "address": "",
+    "url": "https://shotgun.live/fr/events/x-mas-party-by-nightcore",
+    "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwHDknld&_nc_oc=AdpqJowTjT_d22eaijU_D7bnR6oAevK36if015fNBJZw6yajuh-dMMJx-AXCQHquGTA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yIwXg0hyAcmhusH4seoYRA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVCESjcCjYMU4CyxwLI-S2f6l9m4MGXl-aWf1EeT8gSAg&oe=6B147DAE",
+    "price": 11,
+    "instagram": [
+      "nightcore_musicoff",
+      "lantretechno"
+    ],
+    "organisateur": "Nightcore Music",
+    "tags": [
+      "hard techno",
+      "hardgroove",
+      "hard bounce"
+    ],
+    "accroche": "Nightcore Music fête Noël à L’Antre : hard techno, hard groove et hard bounce.",
+    "description": "Aux platines : Reckless, Bo/Ron, Joshy B2B Monpetit et Aloha, de 21h à 2h30. Billets sur Shotgun, à partir de 11 €.",
+    "artistes": [
+      "Reckless",
+      "Bo/Ron",
+      "Joshy B2B Monpetit",
+      "Aloha"
+    ],
+    "confiance": 1,
+    "_note": "Corrigée le 08/12/2026 après le message de Nightcore Music au directeur : ils font hard techno, hard groove et hard bounce (pas techno, house ni trance) et le prix affiché (5 €) était faux. Infos : page Shotgun x-mas-party-by-nightcore (styles Hard Bounce, Hard Groove, Hard Techno), Oazis et Nightpass (dès 11 €, 21h-2h30, line-up). L'ancien texte de la veille web inventait des détails (psytrance, dub, house, after jusqu'à 9 h)."
+  },
+  {
+    "name": "2027 New Year Party",
+    "start": "2026-12-31T22:00:00+01:00",
+    "end": "2027-01-01T06:00:00+01:00",
+    "venue": "Bulldog Pompei",
+    "city": "Nice",
+    "address": "16 rue de l'Abbaye, 06300 Nice",
+    "url": "https://www.instagram.com/p/DgfrwN_oLsy/",
+    "lien_verifie": "https://www.instagram.com/p/DgfrwN_oLsy/",
+    "source_site": "Instagram",
+    "price": null,
+    "instagram": [
+      "bulldogpompeipub"
+    ],
+    "tags": [],
+    "accroche": "Le Bulldog Pompei ouvre exceptionnellement de 22 h à 6 h pour passer à 2027, avec un live set DJ.",
+    "description": "Soirée du Nouvel An au Bulldog Pompei, dans le Vieux-Nice : ouverture exceptionnelle de 22 h à 6 h, live set DJ. Le prix n'est pas annoncé.",
+    "_note": "Panel tour 17 (lot données) : annoncée par @bulldogpompeipub le 3 décembre 2026 (publication DgfrwN_oLsy : « Jeudi 31 Décembre, ouverts de 22h à 6h, live set »). Adresse : contenus/lieux-manuels.json."
+  },
+  {
+    "name": "Mungo’s Hi Fi",
+    "start": "2026-12-12T20:00:00+01:00",
+    "venue": "Le 109",
+    "city": "Nice",
+    "address": "",
+    "url": "https://le109.nice.fr/programmation/mungo-s-hi-fi",
+    "image": "",
+    "price": 15,
+    "tags": [
+      "sound system"
+    ],
+    "accroche": "Mungo’s Hi Fi au 109 à Nice, samedi 12 décembre à 20 h.",
+    "description": "Annoncé par Le 109 : samedi 12 décembre 2026 à 20 h, à partir de 15 €. Le collectif présente sa culture « sound system, de ses racines jamaïcaines aux raves ».",
+    "confiance": 1,
+    "_note": "Ajoutée le 10/12/2026 : heure et prix relus sur le site officiel du 109 (l'agrégateur jds.fr donnait 22 h, fiche retirée dans contenus/soirees-retirees.json)."
+  },
+  {
+    "name": "La Grande Vadrouille : le marché Forville part en vadrouille",
+    "start": "2026-12-19T17:30:00+01:00",
+    "end": "2026-12-19T22:30:00+01:00",
+    "venue": "Marché Forville",
+    "city": "Cannes",
+    "address": "Marché Forville, 06400 Cannes",
+    "url": "https://my.weezevent.com/la-grande-vadrouille",
+    "image": "",
+    "price": 0,
+    "tags": [
+      "DJ set"
+    ],
+    "accroche": "Cuisine faite sous tes yeux et DJs aux platines au Marché Forville, samedi 19 décembre de 17 h 30 à 22 h 30, entrée libre.",
+    "description": "Annoncé par @lagrandevadrouille.cannes : un père et sa fille cuisinent au Marché Forville (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines. Entrée libre ; places assises sur réservation.",
+    "confiance": 1,
+    "_note": "Ajoutée le 11/12/2026 à la demande du directeur : horaires, lieu, menu et entrée libre relus sur le post officiel de l'organisatrice et la page Weezevent (réservations suspendues au 11/12, prix non affichés)."
+  }
 ]
