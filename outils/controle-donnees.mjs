@@ -189,6 +189,35 @@ for (const [f, rub] of [['evenements-france.json', 'france'], ['evenements-occit
     alerte(`soiree/${b.id}/`, `même tête d'affiche au même lieu que soiree/${a.id}/ à quelques jours d'écart, sans série : une des deux dates est peut-être fausse (vérifier la source officielle, démentir dans contenus/soirees-retirees.json)`);
 }
 
+// --- 2 bis. Contrôle terrain du 12/12/2026 ------------------------------------------------------------------------
+// (libellés hors du motif « soiree/<id>/ : » : un défaut de construction n'écarte jamais la soirée elle-même)
+{
+  const icsF = (t) => { const m = /^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/.exec(t || ''); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +m[6]) : NaN; };
+  for (const [id, html] of parId) {
+    if (!/class="fiche carte-donnees"/.test(html)) continue;
+    // 1. Fichier .ics : la fin est celle affichée sur la fiche (endDate du JSON-LD) quand elle est connue.
+    const fin = (html.match(/"endDate":"([^"]+)"/) || [])[1], fIcs = path.join(ROOT, 'site', 'ics', `${id}.ics`);
+    if (fin && existsSync(fIcs)) { const d = icsF((readFileSync(fIcs, 'utf8').match(/^DTEND:(\S+)/m) || [])[1]); if (Number.isFinite(d) && d !== Date.parse(fin)) err(`site/ics/${id}.ics`, `fin du fichier agenda (${new Date(d).toISOString()}) ≠ fin affichée sur la fiche (${fin})`); }
+    // 2. Une seule heure de début : fiche (compte à rebours, data-debut) = JSON-LD (« minuit » des billetteries = 00h00).
+    const dFiche = (html.match(/class="fiche carte-donnees"[^>]*data-debut="([^"]+)"/) || [])[1], dLd = (html.match(/"startDate":"([^"]+)"/) || [])[1];
+    const dReb = (html.match(/class="rebours-bloc" data-debut="([^"]+)"/) || [])[1];
+    if (dFiche && dLd && /T/.test(dLd) && Date.parse(dFiche) !== Date.parse(dLd)) err(`fiche soiree ${id}`, `début de la fiche (${dFiche}) ≠ début des données (${dLd})`);
+    if (dFiche && dReb && Date.parse(dFiche) !== Date.parse(dReb)) err(`fiche soiree ${id}`, `début du compte à rebours (${dReb}) ≠ début de la fiche (${dFiche})`);
+    // 3. Suggestions (« Le même soir », « Dans le même style ») : 40 km au plus (KM_SUGGESTION de src/site.mjs, marge de 5 km).
+    const geo = /"geo":\{"@type":"GeoCoordinates","latitude":([\d.-]+),"longitude":([\d.-]+)\}/.exec(html);
+    if (geo) for (const bloc of html.match(/<section class="similaires[\s\S]*?<\/section>/g) || []) for (const m of bloc.matchAll(/data-id="([^"]+)"[^>]*data-lat="([\d.-]+)" data-lng="([\d.-]+)"/g)) {
+      const km = Math.hypot((+m[2] - +geo[1]) * 111, (+m[3] - +geo[2]) * 80);
+      if (km > 45) err(`suggestions de la fiche soiree ${id}`, `${m[1]} proposée à ${Math.round(km)} km`);
+    }
+  }
+  // 4. Actus : une source est un lien précis (page de l'article), jamais un nom de site sans lien.
+  const dActus = path.join(ROOT, 'actus');
+  if (existsSync(dActus)) for (const x of readdirSync(dActus)) { const f = path.join(dActus, x, 'index.html'); if (!existsSync(f)) continue;
+    const h = readFileSync(f, 'utf8'); if (/http-equiv="refresh"/i.test(h)) continue;
+    const src = (h.match(/<p class="source">([\s\S]*?)<\/p>/) || [])[1];
+    if (src != null && !/<a href="https?:\/\/[^"]+\/[^"]+"/.test(src)) err(`actus/${x}/`, `source sans lien précis (${src.replace(/<[^>]+>/g, '').trim().slice(0, 60)})`); }
+}
+
 // --- 3. Corriger (24/11/2026, directeur : « le contrôle doit contrôler et corriger, c'est logique ») ----------------------
 // Chaque erreur qui touche une fiche soirée (titre et date qui ne collent pas, texte abîmé, doublon, lien de recherche, compte
 // non vérifié…) inscrit la soirée dans contenus/corrections-auto.json : la construction suivante du site (dans l'heure) et les

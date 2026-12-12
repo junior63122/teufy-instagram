@@ -3544,20 +3544,21 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
   const rebours = [...qsa('.rebours[data-debut]')];
   const deux = (n) => String(n).padStart(2, '0');
   const majRebours = () => {
-    const t0 = Date.now(), [uj, uh, um, us] = T.u || ['j', 'h', 'min', 's'];
+    const t0 = Date.now(), [uj, uh, um] = T.u || ['j', 'h', 'min'];
     for (const e of rebours) {
-      const r = Date.parse(e.dataset.debut) - t0;
+      // Contrôle terrain du 12/12/2026 (« 08 h 59 min » à 15 h pour une soirée à minuit) : le reste est arrondi à la minute
+      // supérieure, comme la différence des deux heures affichées (23 h 00 − 15 h 00 = 09 h 00 pendant toute la minute 15 h 00).
+      const r = Math.ceil((Date.parse(e.dataset.debut) - t0) / 6e4) * 6e4;
       const bloc = e.closest('.rebours-bloc, .demande');
       // 03/12/2026 (contrôle terrain) : « LA SOIRÉE COMMENCE DANS C'est parti ! » : une fois commencée, le titre « commence dans » se cache.
       if (r <= 0) { e.textContent = t0 - Date.parse(e.dataset.debut) < 6 * 3600e3 ? (T.cestParti || '') : ''; if (bloc && !e.textContent) bloc.hidden = true; const titre = bloc?.querySelector('.pied-titre'); if (titre) titre.hidden = true; continue; }
       if (!e.dataset.long && r > 7 * 864e5) { if (bloc?.classList.contains('demande')) e.textContent = ''; continue; }
-      const j = Math.floor(r / 864e5), h = Math.floor(r / 3600e3) % 24, m = Math.floor(r / 60e3) % 60, sec = Math.floor(r / 1000) % 60;
+      const j = Math.floor(r / 864e5), h = Math.floor(r / 3600e3) % 24, m = Math.floor(r / 60e3) % 60;
       // Panel tour 4 (08/12/2026) : le compte à rebours de la fiche défilait à la seconde en très gros : il dit maintenant
       // discrètement « 3 j 04 h » (ou « 04 h 12 min » le jour même), mis à jour toutes les 30 s, sans secondes.
       e.textContent = e.dataset.long
         ? texteRebours(r, [uj, uh, um])
         : `${T.dans || ''} ${j ? `${j} ${uj} ` : ''}${deux(h)} ${uh} ${deux(m)} ${um}`;
-      void sec; void us;
     }
   };
   if (rebours.length) { majRebours(); setInterval(majRebours, 30000); }

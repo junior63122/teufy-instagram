@@ -16,6 +16,37 @@
       "champs": { "price": 27 },
       "source": "https://www.tourisme-pyreneesorientales.com/agenda/piche-perpignan-fr-6681300/ : « Plein tarif 27,00 € Tarif réduit 24,30 € », samedi 12 décembre à 20:30 ; plein tarif affiché (directeur, 09/12/2026 : le tarif réduit a des conditions)",
       "le": "2026-12-09"
+    },
+    {
+      "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
+      "nom": "Klt & Alice Chahbazian",
+      "date": "2026-12-18",
+      "champs": { "price": 10 },
+      "source": "https://www.nice.fr/agenda/klt-alice-chahbazian/20261218-2000/ : « Ven. 18 décembre 2026 20h00 », Salle Lou Mesclun, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché",
+      "le": "2026-12-12"
+    },
+    {
+      "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
+      "nom": "Stella Peel, Tessina & Old Ships",
+      "date": "2026-12-19",
+      "champs": { "price": 10 },
+      "source": "https://www.nice.fr/agenda/stella-peel-tessina-old-ships/20261219-2030/ : « Sam. 19 décembre 2026 20h30 », Salle Blackbox, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché",
+      "le": "2026-12-12"
+    },
+    {
+      "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
+      "date": "2026-12-12",
+      "champs": { "price": 0 },
+      "source": "https://mjcpicaud.fr/concert/ : « Showcase #5 : LUZULA / CODE 150 / VENIN CARMIN / HARFAANG 12/12/2026 à 20h00 », « Showcase #5 : Luzula ( entrée libre ) » (aucune P.A.F., contrairement aux autres concerts de la page) ; rapprochée par nom et date car la page source est la liste générale des concerts",
+      "le": "2026-12-12"
+    },
+    {
+      "url": "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/",
+      "nom": "The Dire Straits Experience",
+      "date": "2026-12-12",
+      "champs": { "price": 41 },
+      "source": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2/ : « Sam. 12 décembre 2026 - 20h », « À partir de 41,00€ » (confirmé par l'agenda régional provence-alpes-cotedazur.com : « De 41,00 € à 74,00 € »)",
+      "le": "2026-12-12"
     }
   ]
 }

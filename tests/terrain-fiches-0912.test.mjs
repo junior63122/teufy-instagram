@@ -88,7 +88,7 @@ test('5. Fiche d’une soirée passée : « Soirée terminée », plus de bouton
   assert.equal(finFiche({ debut: '2026-12-11T22:00:00.000Z', fin: '2026-12-12T04:00:00.000Z' }), '2026-12-12T04:00:00.000Z');
   assert.equal(finFiche({ debut: '2026-12-11T22:00:00.000Z' }), '2026-12-12T06:00:00.000Z');
   assert.equal(finFiche({ debut: '2026-12-10T22:59:00.000Z' }), '2026-12-11T07:00:00.000Z', 'minuit : compté depuis 00h00');
-  assert.match(site, /<article class="fiche carte-donnees" data-id="\$\{s\.id\}" data-debut="\$\{esc\(s\.debut\)\}" data-fin="\$\{esc\(finFiche\(s\)\)\}">/);
+  assert.match(site, /<article class="fiche carte-donnees" data-id="\$\{s\.id\}" data-debut="\$\{esc\(debutLd\(s\.debut\)\)\}" data-fin="\$\{esc\(finFiche\(s\)\)\}">/);
   assert.match(app, /article\.fiche\[data-fin\]/);
   assert.match(app, /\.fiche-cle-actions \.bouton, \.fiche-cle-actions \.pas-billets, \.barre-billets, \.rebours-bloc'\)\.forEach\(\(x\) => x\.remove\(\)\)/);
   // Le bloc s'exécute avant la barre « Billets » (sinon elle se réaffiche au défilement).

@@ -1134,7 +1134,7 @@ export function champsVerifies(e, liste = (VERIFIEES ??= lire('contenus/soirees-
   const v = liste.find((x) => x?.champs && x.source && ((x.url && normUrl(x.url) === u) || (x.nom && x.date && sansAccent(x.nom).replace(/[^a-z0-9]+/g, '') === nom && x.date === jour)));
   if (!v) return e;
   const champs = Object.fromEntries(Object.entries(v.champs).filter(([k]) => ['start', 'price', 'venue', 'city', 'address'].includes(k)));
-  return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)) } : {}), _champs_verifies: v.source };
+  return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)), _prix_verifie: true } : {}), _champs_verifies: v.source };
 }
 // Contrôle terrain du 12/12/2026 : lieu donné par son pseudo Instagram (« garecroisette ») et ville prise sur le compte qui
 // publie (Nice) alors que le lieu est à Cannes. Le pseudo d'un lieu de contenus/lieux-manuels.json (champ « instagram », fiche
@@ -1460,6 +1460,14 @@ export function nouvelAnSansDate({ titre = '', chapo = '', paragraphes = [] } = 
   if (NOUVEL_AN_ACTU.test(t)) return null;
   return { titre: t, chapo: NOUVEL_AN_ACTU.test(c) ? '' : c, paragraphes: paragraphes.filter((p) => !NOUVEL_AN_ACTU.test(p)) };
 }
+// Contrôle terrain du 12/12/2026 (5 actus avec pour seule source « monacoinfo.com », « panda-events.com », « legifrance.gouv.fr »,
+// ou une image d'events.europa.tips) : une source est un lien précis (la page de l'article ou de la publication), jamais la page
+// d'accueil d'un site, une page de langue (« /fr/ ») ni un fichier image. Sinon l'actu n'est pas publiée (règle « 0 fake news »).
+export const sourceActuPrecise = (u) => { let x; try { x = new URL(String(u || '')); } catch { return false; }
+  if (!/^https?:$/.test(x.protocol)) return false;
+  const chemin = x.pathname.replace(/\/+$/, '');
+  if (!chemin || /^\/(?:[a-z]{2}(?:-[a-z]{2})?|index\.(?:html?|php))$/i.test(chemin)) return false;
+  return !/\.(?:jpe?g|png|webp|gif|avif|svg|bmp|heic)$/i.test(chemin); };
 export function filtrerActus(actus = [], { retirees = [], now = null } = {}) {
   const ecartees = [], gardees = [], vues = new Map();
   // Noms propres présents dans 3 titres ou plus : des lieux ou des marques, pas un sujet (panel tour 13).

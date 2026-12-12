@@ -18,7 +18,7 @@ import { lireHoraires } from './horaires.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu, datesActuSoiree } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, sourceActuPrecise, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu, datesActuSoiree } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
@@ -1467,6 +1467,10 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   { const { actuContredite, lireRelecture } = await import('./relecture.mjs'); const rel = lireRelecture(path.join(ROOT, 'contenus', 'relecture.json'));
     const contredites = triActus.actus.filter((a) => actuContredite(a, rel));
     if (contredites.length) { triActus.actus = triActus.actus.filter((a) => !contredites.includes(a)); triActus.ecartees.push(...contredites.map((a) => ({ titre: a.titre, id: a.id, raison: 'contredite par sa source (relecture)' }))); } }
+  // Contrôle terrain du 12/12/2026 (« Source : monacoinfo.com » sans lien) : une actu sans lien précis vers sa source (page de
+  // l'article) n'est pas publiée (règle « 0 fake news ») ; son adresse renvoie vers la liste des actus.
+  { const sansSource = triActus.actus.filter((a) => !sourceActuPrecise(a.source));
+    if (sansSource.length) { triActus.actus = triActus.actus.filter((a) => !sansSource.includes(a)); triActus.ecartees.push(...sansSource.map((a) => ({ titre: a.titre, id: a.id, raison: "source sans lien précis (page d'accueil, image ou rien)" }))); } }
   for (const x of triActus.ecartees) log(`Site : actu « ${x.titre} » écartée (${x.raison})`);
   const ALIAS_ACTUS = aliasActus(actusLues, triActus); // panel tour 30 : une adresse d'actu publiée ne tombe jamais en 404
   const actus = await imagesActus(triActus.actus, { soirees, hist });
@@ -1797,7 +1801,13 @@ async function ics(soirees, compte) {
 // Agendas à suivre (12/11/2026) : un calendrier « abonnement » (Côte d'Azur, et un par style) que le téléphone met à
 // jour tout seul : les nouvelles soirées apparaissent dans l'agenda du visiteur, avec rappels. Gratuit, sans compte.
 // Heure inconnue : événement « journée entière » dans l'agenda du visiteur (jamais une heure inventée).
-export const datesIcs = (s, t, f) => (s.heureInconnue && /^\d{4}-\d{2}-\d{2}$/.test(s.jour || '') ? [`DTSTART;VALUE=DATE:${s.jour.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${new Date(Date.parse(`${s.jour}T12:00:00Z`) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}`] : [`DTSTART:${f(t)}`, `DTEND:${f(t + 5 * 3600e3)}`]);
+export const datesIcs = (s, t, f) => (s.heureInconnue && /^\d{4}-\d{2}-\d{2}$/.test(s.jour || '') ? [`DTSTART;VALUE=DATE:${s.jour.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${new Date(Date.parse(`${s.jour}T12:00:00Z`) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}`] : [`DTSTART:${f(t)}`, `DTEND:${f(finIcs(s, t))}`]);
+// Contrôle terrain du 12/12/2026 (14 fiches sur 42) : la fin du fichier agenda est la fin affichée sur la fiche quand elle est
+// connue (finConnue, même valeur que « 18h00 – 02h30 »), sinon début + 5 h comme avant.
+// Suggestions d'une fiche (« Le même soir », « Dans le même style ») : 40 km au plus ; distance inconnue : même commune seulement.
+export const KM_SUGGESTION = 40;
+export const suggestionAssezProche = (km, x, s) => (km != null && Number.isFinite(km) ? km <= KM_SUGGESTION : !!x?.ville && sansAccent(String(x.ville)) === sansAccent(String(s?.ville || '')));
+export const finIcs = (s, t) => { const f = Date.parse(s?.fin || ''); return finConnue(s) && f > t ? f : t + 5 * 3600e3; };
 async function fluxIcs(soirees, compte) {
   const d = path.join(SITE, 'ics');
   await mkdir(d, { recursive: true });
@@ -2019,7 +2029,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
   const imgP = prioritaire ? img.replace(/loading="lazy"/g, 'loading="eager" fetchpriority="high"') : img;
   const acces = accesDe(s);
   const promo = promoDe(s);
-  return `<article class="carte${vedette ? ' vedette' : ''}" data-acces="${acces.join(' ')}" data-id="${s.id}" data-jour="${s.jour}"${aVisuel(s) ? ' data-visuel="1"' : '' /* panel tour 20 : le navigateur garde « visuel d\'abord » quand il re-trie (app.js, ordreSuite) */} data-debut="${esc(s.debut)}" data-heure="${esc(heureDe(s, t))}" data-ville="${s.filtreVille}" data-commune="${esc(slug(s.ville || ''))}" data-styles="${s.styles.join(' ')}" data-prix="${s.prix ?? ''}" data-moment="${enJournee(s) ? 'jour' : 'nuit'}" data-buzz="${s.buzz ?? ''}" data-lat="${s.lat ?? ''}" data-lng="${s.lng ?? ''}"${s.approx ? ' data-approx="1"' : ''} data-q="${esc(q)}">
+  return `<article class="carte${vedette ? ' vedette' : ''}" data-acces="${acces.join(' ')}" data-id="${s.id}" data-jour="${s.jour}"${aVisuel(s) ? ' data-visuel="1"' : '' /* panel tour 20 : le navigateur garde « visuel d\'abord » quand il re-trie (app.js, ordreSuite) */} data-debut="${esc(debutLd(s.debut)) /* contrôle terrain 12/12 : « minuit » (23h59 des billetteries) = 00h00 partout, comme le JSON-LD et le .ics */}" data-heure="${esc(heureDe(s, t))}" data-ville="${s.filtreVille}" data-commune="${esc(slug(s.ville || ''))}" data-styles="${s.styles.join(' ')}" data-prix="${s.prix ?? ''}" data-moment="${enJournee(s) ? 'jour' : 'nuit'}" data-buzz="${s.buzz ?? ''}" data-lat="${s.lat ?? ''}" data-lng="${s.lng ?? ''}"${s.approx ? ' data-approx="1"' : ''} data-q="${esc(q)}">
   <a class="affiche${s.affiche ? '' : ' sans'}${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' entiere' : ''}${estPaysage(s) ? ' paysage' : ''}${s.affiche && !compacte && (s.programme || estProgramme(s.affiche)) ? ' programme' : ''}" href="${lien}" tabindex="-1" aria-hidden="true"${(() => { const st = [s.affiche && teinte(s.affiche) ? `--teinte:${teinte(s.affiche)}` : '', ratioPaysage(s) ? `--ar:${ratioPaysage(s)}` : ''].filter(Boolean).join(';'); return st ? ` style="${st}"` : ''; })()}>${imgP}<span class="date">${esc(dateCourte(s.debut, t))}</span>${enJournee(s) ? `<span class="moment-jour">${esc(t.enJournee)}</span>` : ''}${s.ville ? `<span class="ville-tag">${esc(villeLangue(s.ville, t, lang))}</span>` : ''}</a>
   <button type="button" class="coeur"${nomAcc(t.ajouterFav, s)} aria-pressed="false"></button>
   <div class="infos">
@@ -3492,7 +3502,7 @@ const srcsetHero = (rel, base) => { const v240 = rel.replace(/\.(jpe?g)$/i, '-24
 const blocProchainesHero = (soirees, { t, tr, base, lang, now }) => {
   const l = prochainesHero(soirees, now);
   if (l.length < 3) return '';
-  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(s.debut)}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville && villeLangue(s.ville, t, lang) /* panel tour 30 : ville dans la langue de la page (arabe, chinois) */].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville"><bdi>${esc(x)}</bdi></span>` : `<bdi class="hp-date">${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées ; tour 28 (« · Nice » seul à la ligne) : le point est dessiné par la feuille (::before) et disparaît quand la ville passe sous la date (téléphone) */}</small></span></a>`).join('')}</nav>`;
+  return `<nav class="hero-prochaines" aria-label="${esc(tr('Prochaines <em>soirées</em>').replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${tr('Prochaines <em>soirées</em>')}</p>${l.map((s) => `<a class="hp-soiree" href="${base}${pre(lang)}soiree/${esc(s.id)}/" data-debut="${esc(debutLd(s.debut))}"><img src="${base}${esc(vignetteHero(s.affiche))}"${srcsetHero(s.affiche, base)} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async"><span><b>${esc(nomCourtCarte(s))}</b><small>${[dateCourte(s.debut, t), s.ville && villeLangue(s.ville, t, lang) /* panel tour 30 : ville dans la langue de la page (arabe, chinois) */].filter(Boolean).map((x, k) => (k ? ` <span class="hp-ville"><bdi>${esc(x)}</bdi></span>` : `<bdi class="hp-date">${esc(x)}</bdi>`)).join('') /* panel tour 27 (arabe : « · » au bout de la ligne, ville seule à la ligne suivante) : date et ville isolées ; tour 28 (« · Nice » seul à la ligne) : le point est dessiné par la feuille (::before) et disparaît quand la ville passe sous la date (téléphone) */}</small></span></a>`).join('')}</nav>`;
 };
 // 09/12/2026 (panel tour 10 : « soirées du réveillon dans les... » coupé sur /nouvel-an/) : phrase et nombre de soirées séparés ;
 // sur téléphone, seul le nombre reste visible (jamais de phrase coupée par « … »), la phrase complète reste dans la page.
@@ -3964,13 +3974,18 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   // coordonnées prend le centre connu de sa ville (CENTRES) pour la distance, jamais une distance par défaut.
   const posDe = (x) => (Number.isFinite(x.lat) && Number.isFinite(x.lng) ? [x.lat, x.lng] : (CENTRES.find(([re]) => re.test(x.ville || '')) || []).slice(1));
   const kmDe = (x) => { const [a, b] = posDe(s), [c, d] = posDe(x); return Number.isFinite(a) && Number.isFinite(c) ? Math.hypot((c - a) * 111, (d - b) * 80) : null; };
-  // Même secteur (Var, Cannes, Nice…) d'abord, jusqu'à 80 km dans le secteur (le Var est grand), puis les plus proches.
+  // Même secteur (Var, Cannes, Nice…) d'abord, puis les plus proches.
+  // Contrôle terrain du 12/12/2026 (Bandol → Roquebrune-sur-Argens 79 km et Sainte-Maxime 73 km ; Toulon → Nice et Cannes à
+  // 100-126 km dans « Même style ») : une suggestion est à 40 km au plus (KM_SUGGESTION : Toulon-Bandol 18 km, Nice-Cannes 27 km,
+  // Fréjus-Saint-Tropez 30 km, Nice-Monaco 14 km, soit 40 à 50 min de route au plus le soir) ; distance inconnue : même commune
+  // seulement. Rien d'assez proche : le bloc n'est pas affiché (mini), plutôt que de proposer loin.
   const memeSecteur = (x) => x.filtreVille === s.filtreVille;
-  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && !(kmDe(x) > (memeSecteur(x) ? 80 : 50))))
+  const assezPres = (x) => suggestionAssezProche(kmDe(x), x, s);
+  const meme = villeDabord(soirees.filter((x) => x.jour === s.jour && x.id !== s.id && proche(x) && assezPres(x)))
     .sort((a, b) => Number(memeSecteur(b)) - Number(memeSecteur(a)) || (kmDe(a) ?? 25) - (kmDe(b) ?? 25)); // panel tour 11 : les 6 plus proches, puis affiches d'abord et ordre des heures
   meme.splice(0, meme.length, ...ordreDuJour(meme.slice(0, 6), { afficheDabord: true }));
   // Panel tour 12 (fiche Ben : 2,3 Mo une fois défilée) : 6 suggestions au plus en tout, en petites vignettes (480 px, srcset).
-  const style = villeDabord(soirees.filter((x) => x.id !== s.id && x.jour !== s.jour && proche(x) && x.styles.some((k) => s.styles.includes(k)))).slice(0, Math.max(0, 6 - meme.length)).map((x, i) => [x, i]).sort((a, b) => Number(avecAffiche(b[0])) - Number(avecAffiche(a[0])) || a[1] - b[1]).map(([x]) => x);
+  const style = villeDabord(soirees.filter((x) => x.id !== s.id && x.jour !== s.jour && proche(x) && assezPres(x) && x.styles.some((k) => s.styles.includes(k)))).slice(0, Math.max(0, 6 - meme.length)).map((x, i) => [x, i]).sort((a, b) => Number(avecAffiche(b[0])) - Number(avecAffiche(a[0])) || a[1] - b[1]).map(([x]) => x);
   const mini = (l, titre) => (l.length ? `<section class="similaires reveal"><h2>${titre}</h2><div class="grille">${espacerMemesAffiches(l).map((x) => carte(x, { t, base, lang, compacte: true })).join('')}</div></section>` : '');
   const offres = s.offres.length ? `<div class="offres"><p class="pied-titre">${esc(t.comparer)}</p>${s.offres.map((o, i) => `<a href="${esc(o.url)}" target="_blank" rel="noopener"><span>${esc(nomPlateforme(o.url))}</span><b>${esc(o.prix == null ? t.prixBillet : prixTexte(o.prix, t))}</b>${i === 0 && o.prix != null && s.offres.slice(1).some((x) => x.prix != null) && s.offres.slice(1).every((x) => x.prix == null || x.prix > o.prix) ? `<i>${esc(t.meilleurPrix)}</i>` : ''}</a>`).join('')}</div>` : '';
   const prog = s.affiche && (s.programme || estProgramme(s.affiche)); // panel tour 14 : affiche-programme du lieu
@@ -3983,7 +3998,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
   const img = s.affiche && !prog ? image(base, s.affiche, { alt: t.affiche + s.nom, sizes: '(min-width:860px) 460px, 92vw', attrs: `fetchpriority="high"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}${s.dims && s.dims[0] < 560 ? ` class="petite" style="max-width:min(100%,${s.dims[0]}px)"` : ''}` })
     : prog ? `${sansAff}${programmeMini(s, { base, lang })}${lienEnvoieAffiche(s, { base, lang, L: lieuDe(s, lieux) })}`
       : `${sansAff}${lienEnvoieAffiche(s, { base, lang, L: lieuDe(s, lieux) })}`;
-  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(s.debut)}" data-fin="${esc(finFiche(s))}">
+  const corps = `<article class="fiche carte-donnees" data-id="${s.id}" data-debut="${esc(debutLd(s.debut))}" data-fin="${esc(finFiche(s))}">
   <nav class="ariane"><a href="${base}${P}">Teufy</a> › ${s.zone === 'occitanie' ? `<a href="${base}${P}occitanie/">${esc((LIB_NAV[lang] || LIB_NAV.fr).occitanie)}</a>` : s.zone === 'france' ? `<a href="${base}${P}france/">${esc(t.franceNav)}</a>` : `<a href="${base}${P}#agenda">${esc(t.agenda)}</a>`} › <span>${esc(titreFiche(s, lang).titre)}</span></nav>
   ${enTeteFiche(s, { t, lieu, tr, lang, L: lieuDe(s, lieux) }) /* panel tour 20 : la ligne « Accès fauteuil » n'est plus dans l'en-tête (elle repoussait l'affiche sous le pli) */}
   <div class="fiche-grille">
@@ -5245,11 +5260,21 @@ export const MANQUE_CONTACT = {
   zh: ['请填写你的名字或场所名称。', '请填写留言，或在列表中选择你的请求。', '请告诉我们需要更正什么：写在留言里。', '例如：是 23 点开始，不是 22 点'],
   ar: ['اكتب اسمك أو اسم مكانك.', 'اكتب رسالتك أو اختر طلبك من القائمة.', 'أخبرنا بما يجب تصحيحه: اكتبه في الرسالة.', 'مثال: تبدأ الساعة 23، وليس 22'],
 };
+// Contrôle terrain du 12/12/2026 (Ambassadeurs et BDE : « Indique au moins ton nom et ton message » avec le nom rempli) : le
+// message désigne le champ vide, comme sur le formulaire Partenaires (nom de la personne, école ou association, message).
+export const MANQUE_FORM = {
+  fr: ['Indique ton prénom et ton nom.', 'Indique ton école ou ton association.', 'Écris ton message.'],
+  en: ['Enter your first and last name.', 'Enter your school or association.', 'Write your message.'],
+  it: ['Indica il tuo nome e cognome.', 'Indica la tua scuola o associazione.', 'Scrivi il tuo messaggio.'],
+  es: ['Indica tu nombre y apellido.', 'Indica tu escuela o asociación.', 'Escribe tu mensaje.'],
+  zh: ['请填写你的姓名。', '请填写你的学校或社团。', '请填写留言。'],
+  ar: ['اكتب اسمك الأول واسم عائلتك.', 'اكتب اسم مدرستك أو جمعيتك.', 'اكتب رسالتك.'],
+};
 export const champMotif = (lang = 'fr') => { const [lab, vide, l] = MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr;
   return `<label class="large extra motif"><span>${esc(lab)}</span><select name="motif"><option value="">${esc(vide)}</option>${l.map((x, i) => `<option data-cle="${CLES_MOTIFS[i]}">${esc(x)}</option>`).join('')}</select></label>`; };
 const blocContact = ({ tr, handle, email, type, lang = 'fr' }) => { const [h, p, ph, objet] = CONTACTS[type]; const ig = `https://ig.me/m/${esc(handle)}`; return `<section class="bloc-large contact-pro" id="contact">
   <h2>${esc(tr(h))}</h2><p class="intro">${esc(tr(p))}</p>
-  <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-manque-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[0])}" data-exemple-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[1])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : ''} novalidate>
+  <form class="form-contact" data-objet="${esc(tr(objet))}" data-ok-ig="${esc(tr('✓ Message copié. Colle-le dans la conversation Instagram qui vient de s\'ouvrir.'))}" data-ok-mail="${esc(tr('✓ Ton application e-mail s\'ouvre avec le message prêt à envoyer.'))}" data-manque="${esc(type === 'partenaire' ? (MOTIFS_CONTACT[lang] || MOTIFS_CONTACT.fr)[3] : tr('Indique au moins ton nom et ton message.'))}"${type === 'partenaire' ? (() => { const M = MANQUE_CONTACT[lang] || MANQUE_CONTACT.fr; return ` data-manque-nom="${esc(M[0])}" data-manque-message="${esc(M[1])}" data-manque-correction="${esc(M[2])}" data-exemple="${esc(M[3])}" data-manque-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[0])}" data-exemple-orga="${esc((MANQUE_ORGA[lang] || MANQUE_ORGA.fr)[1])}" data-a-preciser="${MOTIFS_A_PRECISER.join(' ')}"`; })() : (() => { const M = MANQUE_FORM[lang] || MANQUE_FORM.fr; return ` data-manque-nom="${esc(type === 'bde' ? M[1] : M[0])}" data-manque-message="${esc(M[2])}"`; })()} novalidate>
     <label class="large"><span>${esc(tr(type === 'ambassadeur' ? 'Ton prénom et ton nom' : type === 'bde' ? 'Ton école ou association' : 'Ton nom ou celui de ton lieu'))}</span><input name="nom" autocomplete="name" required></label>
     <label><span>${esc(tr('Ton compte Instagram'))}</span><input name="insta" dir="ltr" placeholder="@" autocomplete="off" autocapitalize="off"></label>
     <label><span>${esc(tr('Ville'))}</span><input name="ville" autocomplete="address-level2"></label>
@@ -5366,7 +5391,7 @@ ${blocFaq(t.faqH, faq)}`; // panel tour 29 : un seul « Comment ça marche » (l
 function pageAmbassadeur({ lang, t, tr, base, compte, T, chemin, maj, posts }) {
   const C = AMBASSADEUR, handle = compte.replace(/^@/, '');
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: (posts || []).map((x) => x.image), alt: t.ambassadeurs, k: 5, etiquette: tr(C.etiquette), h1: tr(C.h1), p: esc(tr(C.chapo)) })}
-${blocContact({ tr, handle, email: T.email, type: 'ambassadeur' })}
+${blocContact({ tr, handle, email: T.email, type: 'ambassadeur', lang })}
 <section class="bloc-large reveal"><h2>${tr(C.roleH2)}</h2>${cartesTexte(C.role, tr)}</section>
 <section class="bloc-large reveal"><h2>${tr(C.avantagesH2)}</h2>${cartesTexte(C.avantages, tr)}</section>
 <section class="bloc-large reveal"><h2>${tr(C.profilH2)}</h2><ul class="coches">${C.profil.map((x) => `<li>${esc(tr(x))}</li>`).join('')}</ul></section>
@@ -5377,7 +5402,7 @@ ${blocContact({ tr, handle, email: T.email, type: 'ambassadeur' })}
 function pageBde({ lang, t, tr, base, compte, T, chemin, soirees, maj, partenaires }) {
   const C = BDE, handle = compte.replace(/^@/, '');
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: soirees.filter((x) => x.affiche).map((x) => x.affiche), alt: t.bde, k: 6, etiquette: tr(C.etiquette), h1: tr(C.h1), p: esc(tr(C.chapo)) })}
-${blocContact({ tr, handle, email: T.email, type: 'bde' })}
+${blocContact({ tr, handle, email: T.email, type: 'bde', lang })}
 <section class="bloc-large reveal"><h2>${tr(C.offreH2)}</h2>${cartesTexte(C.offre, tr)}</section>
 <section class="bloc-large reveal"><h2>${tr(C.etapesH2)}</h2>${etapes(C.etapes, tr)}${ctaForm(tr, handle)}</section>
 ${soirees.length ? `<section class="bloc-large reveal"><h2>${tr(C.soireesH2)}</h2><div class="grille">${soirees.map((s) => carte(s, { t, base, lang })).join('')}</div></section>` : ''}`;

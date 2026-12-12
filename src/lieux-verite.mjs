@@ -55,7 +55,7 @@ export const COMMUNES = [
 ];
 const km = (a, b) => Math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 80.5);
 // « Juan-les-Pins », « Golfe-Juan », « Monte-Carlo », « Saint-Aygulf » : quartiers d'une commune.
-const QUARTIERS = { 'juan les pins': 'antibes', 'golfe juan': 'vallauris', 'monte carlo': 'monaco', 'saint aygulf': 'frejus', 'sophia antipolis': 'valbonne' };
+const QUARTIERS = { 'juan les pins': 'antibes', 'golfe juan': 'vallauris', 'monte carlo': 'monaco', 'saint aygulf': 'frejus', 'frejus plage': 'frejus', 'sophia antipolis': 'valbonne' };
 const communeCle = (v) => { const k = cleVille(v); return QUARTIERS[k] || k; };
 /**
  * Commune d'une position OpenStreetMap quand elle contredit la ville annoncée : à plus de 8 km du centre de la ville annoncée
