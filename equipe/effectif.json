@@ -2084,7 +2084,13 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-12",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
+   "derniere_revue_fonctionnement": "2026-12-12"
   },
   {
    "id": "nour-caron",
@@ -4459,7 +4465,13 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-12",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
+   "derniere_revue_fonctionnement": "2026-12-12"
   },
   {
    "id": "leila-romano",
@@ -5119,7 +5131,13 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-12",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
+   "derniere_revue_fonctionnement": "2026-12-12"
   },
   {
    "id": "axel-camara",
@@ -5665,12 +5683,17 @@
      "type": "prime-source",
      "texte": "source https://nouvelle-vague.com/ : 8 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-12",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
     "https://nouvelle-vague.com/": "2026-12-12"
-   }
+   },
+   "derniere_revue_fonctionnement": "2026-12-12"
   }
  ]
 }

@@ -48,5 +48,53 @@
   "sujet": "Calendrier de validation du comité",
   "statut": "refuse",
   "critique": "Partiellement retenu. Ton constat sur la finalisation des données est juste, mais ta proposition de décaler le comité à T-2h sans toucher au robot est du bricolage. Si le robot tourne toutes les heures, T-2h ne résoudra pas les pics de 145 min. On garde ton principe de 'posts prêts à publier', mais on l'applique dans le cadre de la nouvelle cadence de Lucas. Pas de solution miracle isolée."
+ },
+ {
+  "id": "fonct-lucas-mansouri-2026-12-12",
+  "auteur": "lucas-mansouri",
+  "nom": "Lucas Mansouri",
+  "poste": "Expert clubbing Côte d’Azur",
+  "sujet": "Retard de validation du comité",
+  "constat": "Sur 17 publications récentes, 12 sont publiées en retard (82,17,81,14,22,70,145,53,19,90,75 minutes). Le comité se réunit 6h avant l'heure prévue, mais la durée maximale de préparation est de 35min, insuffisante pour valider tous les posts.",
+  "proposition": "Allouer 45min de marge supplémentaire pour la validation et mettre en place un rappel automatique 15min avant l'heure prévue afin de garantir la publication à temps.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
+ },
+ {
+  "id": "fonct-raphael-benali-2026-12-12",
+  "auteur": "raphael-benali",
+  "nom": "Raphaël Benali",
+  "poste": "Data analyst",
+  "sujet": "Retard du comité d’approbation",
+  "constat": "Le comité se réunit 6h avant l’heure prévue, mais 54 min de retard moyen sur les publications indique que les validations arrivent trop tard ou manquent, entraînant des posts publiés en retard ou pas du tout.",
+  "proposition": "Déplacer la réunion du comité à 3h avant l’heure prévue et introduire un système de rappel automatique 30 min avant l’horaire de publication pour garantir l’approbation à temps.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
+ },
+ {
+  "id": "fonct-quentin-bonnet-2026-12-12",
+  "auteur": "quentin-bonnet",
+  "nom": "Quentin Bonnet",
+  "poste": "Rédacteur",
+  "sujet": "Retard de publication dû à l'intervalle de réunion du comité",
+  "constat": "Le comité se réunit 6h avant l'heure prévue de publication, mais plusieurs posts sont publiés en retard (ex : 82 min, 81 min, 145 min).",
+  "proposition": "Réduire l'intervalle de réunion à 2h avant la publication et instaurer un rappel automatisé 30min avant l'heure prévue pour vérifier l'approbation.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
+ },
+ {
+  "id": "fonct-bilal-haddouche-2026-12-12",
+  "auteur": "bilal-haddouche",
+  "nom": "Bilal Haddouche",
+  "poste": "Développeur sources",
+  "sujet": "Retard du comité d'approbation",
+  "constat": "Le comité se réunit 6h avant l'heure prévue, mais la règle impose qu'un post soit approuvé avant l'heure prévue ; plusieurs publications montrent des retards allant jusqu’à 145 min (ex. 2026-12-03 \"Les dates à bloquer\"), ce qui indique que le comité n’est pas disponible ou ne valide pas assez rapidement.",
+  "proposition": "Déplacer la réunion du comité à 4h avant l'heure prévue et mettre en place un système de notification instantanée (push/email) pour les posts en attente, afin de garantir l’approbation dans les 30 min. En parallèle, automatiser une vérification de disponibilité du comité via un calendrier partagé afin d’éviter les conflits de planning.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
  }
 ]
