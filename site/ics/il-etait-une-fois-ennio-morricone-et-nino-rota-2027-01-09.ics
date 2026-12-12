@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:il-etait-une-fois-ennio-morricone-et-nino-rota-2027-01-09@teufy
+DTSTAMP:20261212T200717Z
+DTSTART:20270109T190000Z
+DTEND:20270110T000000Z
+SUMMARY:« Il Était Une Fois… Ennio Morricone & Nino Rota »
+LOCATION:Zénith de Toulon\, Boulevard Commandant Nicolas 83000 Toulon\, To
+ ulon
+DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/il-etait-une-fois-
+ ennio-morricone-nino-rota-3/\nVia Teufy @teufy_official
+URL:https://nouvelle-vague.com/evenement/il-etait-une-fois-ennio-morricone-
+ nino-rota-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : « Il Était Une Fois… Ennio Morricone & Nino Rota 
+ »
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : « Il Était Une Fois… Ennio Morricone & Nino Rota
+  »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

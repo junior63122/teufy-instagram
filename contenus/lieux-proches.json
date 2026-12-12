@@ -11457,5 +11457,104 @@
    "nom": "Palais",
    "m": 66
   }
+ },
+ "43.55063,7.01811": {
+  "le": "2026-12-12T20:05:59.805Z",
+  "parkings": [
+   {
+    "nom": "Parking Palais",
+    "type": "underground",
+    "payant": true,
+    "m": 42
+   },
+   {
+    "nom": "Parking du Gray D'albion",
+    "type": "underground",
+    "payant": true,
+    "m": 287
+   },
+   {
+    "nom": "Parking Pantiero",
+    "type": "underground",
+    "payant": true,
+    "m": 318
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Square Mérimée",
+    "type": "bus",
+    "m": 103,
+    "lignes": ""
+   },
+   {
+    "nom": "Palais des Congrès",
+    "type": "bus",
+    "m": 113,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 420,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 338
+  },
+  "taxi": {
+   "nom": "Palais",
+   "m": 153
+  }
+ },
+ "43.55028,7.02818": {
+  "le": "2026-12-12T20:06:43.564Z",
+  "parkings": [
+   {
+    "nom": "Palais Stéphanie",
+    "type": "underground",
+    "payant": true,
+    "m": 222
+   },
+   {
+    "nom": "Parc Montfleury",
+    "type": "surface",
+    "payant": true,
+    "m": 521
+   },
+   {
+    "nom": "Marché Gambetta",
+    "type": "surface",
+    "payant": true,
+    "m": 545
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Pont des Gabres",
+    "type": "bus",
+    "m": 198,
+    "lignes": ""
+   },
+   {
+    "nom": "Palais Croisette",
+    "type": "bus",
+    "m": 224,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 792,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": {
+   "nom": "Taxi Cannes VTC Driver | RYSE Cab",
+   "m": 289
+  }
  }
 }

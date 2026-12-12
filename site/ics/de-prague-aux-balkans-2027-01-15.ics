@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:de-prague-aux-balkans-2027-01-15@teufy
+DTSTAMP:20261212T200717Z
+DTSTART:20270115T190000Z
+DTEND:20270116T000000Z
+SUMMARY:« De Prague aux Balkans »
+LOCATION:Centre Culturel la Providence\, 8 Rue Saint-augustin 06300 Nice\, 
+ Nice
+DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/de-prague-aux-balk
+ ans/\nVia Teufy @teufy_official
+URL:https://nouvelle-vague.com/evenement/de-prague-aux-balkans/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : « De Prague aux Balkans »
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : « De Prague aux Balkans »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:carmen-2027-01-23@teufy
+DTSTAMP:20261212T200717Z
+DTSTART:20270123T183000Z
+DTEND:20270123T235900Z
+SUMMARY:Carmen
+LOCATION:Église Holy Trinity\, 2 avenue Branly 06400 Cannes\, Cannes
+DESCRIPTION:Infos : https://www.sortir06.fr/agenda/par-mois/samedi-23-janvi
+ er-2027-carmen-2/\nVia Teufy @teufy_official
+URL:https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Carmen
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Carmen
+END:VALARM
+END:VEVENT
+END:VCALENDAR
