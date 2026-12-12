@@ -11406,5 +11406,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.55127,7.01612": {
+  "le": "2026-12-12T18:21:40.907Z",
+  "parkings": [
+   {
+    "nom": "Parking Palais",
+    "type": "underground",
+    "payant": true,
+    "m": 151
+   },
+   {
+    "nom": "Parking Pantiero",
+    "type": "underground",
+    "payant": true,
+    "m": 153
+   },
+   {
+    "nom": "Parking Vauban",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 387
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Gare Maritime - BHNS",
+    "type": "bus",
+    "m": 32,
+    "lignes": ""
+   },
+   {
+    "nom": "Les Allées",
+    "type": "bus",
+    "m": 91,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 446,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 358
+  },
+  "taxi": {
+   "nom": "Palais",
+   "m": 66
+  }
  }
 }
