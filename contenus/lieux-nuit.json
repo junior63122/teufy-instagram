@@ -10,27 +10,16 @@
    "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
    "description": "Club ouvert depuis 50 ans, DJ internationaux et soirées à thème, ambiance luxueuse et sélecte avec vue sur la mer.",
    "soirees": [
-    "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
-    {
-     "id": "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
-     "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)"
-    },
     {
      "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
      "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
     }
    ],
    "soirs": [
-    [
-     "2026-12-18",
-     "22:00",
-     "jimmy-z-monte-carlo-friday-night-dj-set-dj-karl-hannaberg-2026-12-18",
-     "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)"
-    ],
     [
      "2026-12-31",
      "22:00",
@@ -719,6 +708,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -726,6 +720,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
