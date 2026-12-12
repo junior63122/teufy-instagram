@@ -1,0 +1,124 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-12T20:12:25.681Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 3
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Supprimer la légende JSON brute, générer les 3 carrousels (Bon Plan, Tekno, Commercial) avec les vraies affiches des soirées sélectionnées, et ajouter un CTA 'Enregistre pour ne pas rater' dans la dernière image.",
+    "arguments": [
+     "La légende est du code JSON illisible pour l'utilisateur, ce qui viole le test des 15 000 personnes et fait fuir l'audience.",
+     "Avec 0 image et 0 vidéo, le post est invisible dans le feed, ce qui est inacceptable pour un compte qui vit de la portée.",
+     "Le format 'planning' sans visuels ne génère aucun engagement, contrairement aux formats 'incontournables' qui ont déjà prouvé leur efficacité (1182 portées)."
+    ],
+    "note": 2,
+    "risque": "Perte totale de crédibilité et chute brutale de l'engagement car le contenu est illisible et non visuel.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "moussa-chaouch",
+    "nom": "Moussa Chaouch",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Ajouter un CTA clair en légende type 'Lien en bio pour réserver' pour convertir les 1182 vues du post techno récent, et remplacer le titre générique par 'Le planning des 3 jours qui vont faire mal' pour créer de l'urgence.",
+    "arguments": [
+     "Le format planning sans images (nb_images: 0) est incohérent avec la règle 'Montrer le sujet en vrai' et le test des 15 000 personnes : un post texte seul ou une grille vide ne fait pas pro et ne donne pas envie, c'est de la pub gratuite pour les clubs sans valeur ajoutée visuelle.",
+     "La légende est un dump de données JSON brut, ce qui est techniquement inutile pour l'utilisateur final et viole la règle de lisibilité ; il faut une vraie légende éditoriale qui guide la lecture de la grille.",
+     "Le post du 04/12 sur la techno a généré 1182 portées et 22 partages, preuve que le contenu thématique performe mieux que le planning générique ; ce planning risque de diluer cette dynamique avec un contenu standard et sans accroche forte."
+    ],
+    "note": 4,
+    "risque": "Décrochage de l'audience et baisse de la portée organique due à un contenu perçu comme rébarbatif et non visuel, contrairement aux standards de Shotgun ou Dice.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Supprimer la variante 'commercial' du vendredi et la remplacer par une sélection basée sur les styles réellement présents dans les fiches (afro house ou 2000s), car le terme 'commercial' est un déclencheur de rejet pour la cible 17-30 ans qui cherche de l'authenticité, et ce format a déjà montré des résultats médiocres (194 portées) par rapport aux succès récents.",
+    "arguments": [
+     "Le titre 'Planning de la semaine' est générique et ne respecte pas le test des 15 000 personnes : il ne donne aucune envie spécifique et ne fait pas pro, contrairement aux posts ciblés qui ont généré 1182 portées.",
+     "La légende est un bloc de données JSON illisible et non conforme aux règles de publication : on ne publie pas du code brut, on publie du contenu visuel et textuel clair.",
+     "Le format 'planning' avec 0 image et 0 vidéo viole la règle de montrer le sujet en vrai (affiche officielle ou photo) et risque de ne pas passer le filtre de pertinence de l'algorithme Instagram."
+    ],
+    "note": 2,
+    "risque": "Rejet immédiat par l'algorithme et désabonnement des abonnés fidèles qui attendent du contenu visuel et pertinent, pas des listes brutes.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "adam-renard",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "tom-bertrand",
+    "dylan-traore",
+    "moussa-chaouch",
+    "anais-vidal",
+    "justine-caron",
+    "clement-diallo"
+   ]
+  }
+ }
+]
