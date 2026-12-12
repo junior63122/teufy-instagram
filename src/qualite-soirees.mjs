@@ -130,7 +130,9 @@ export function fusionnerMemeNuit(events) {
 /** 6. Ville d'un lieu (24/11/2026, « Je Dis Techno » à L'Antre placée à Antibes) : si au moins 2 autres annonces du même lieu
  *  donnent toutes une même autre ville, c'est elle (une IA qui lit un post peut se tromper de ville, pas plusieurs billetteries). */
 // Communes mal orthographiées par les sources (28/11/2026 : « Tourette » pour Tourrettes, Var 83440, soirée Kontakt Road).
-const ORTHOGRAPHE_VILLES = { tourette: 'Tourrettes', mandelieu: 'Mandelieu-la-Napoule', 'monaco city': 'Monaco' }; // panel tour 11 : « Monaco City » (allevents) et « Monaco » dans les données structurées // 02/12/2026 : « Mandelieu » et « Mandelieu-la-Napoule » ne se reconnaissaient pas, La Dinette (Playa Chica) restait à Cannes
+const ORTHOGRAPHE_VILLES = { tourette: 'Tourrettes', mandelieu: 'Mandelieu-la-Napoule', 'monaco city': 'Monaco', 'frejus-plage': 'Fréjus', 'frejus plage': 'Fréjus' }; // panel tour 11 : « Monaco City » (allevents) et « Monaco » dans les données structurées // 02/12/2026 : « Mandelieu » et « Mandelieu-la-Napoule » ne se reconnaissaient pas, La Dinette (Playa Chica) restait à Cannes
+// Contrôle terrain du 12/12/2026 (Calypso : ville « Fréjus-Plage ») : Fréjus-Plage est un quartier de Fréjus (83600) ; la ville
+// affichée est la commune.
 export function corrigerVilles(events) {
   const v = (e) => sansAccent(e.city || '').trim();
   events = events.map((e) => { const o = ORTHOGRAPHE_VILLES[v(e).toLowerCase()]; return o ? { ...e, city: o, _ville_corrigee: e.city } : e; });
@@ -315,6 +317,9 @@ export function gratuitSansPreuve(e = {}) {
 }
 const PRIX_NON_DIT = /prix (?:exact |des billets |d['’]entr[ée]e )?(?:n['’]est pas|non|pas encore) (?:indiqu|communiqu|pr[ée]cis|connu|annonc)\w*|aucun (?:tarif|prix) (?:n['’]est )?(?:encore )?(?:publi|annonc|communiqu|indiqu)\w*/i; // tour 7 : « Aucun tarif publié »
 export function gratuitContredit(e) {
+  // Contrôle terrain du 12/12/2026 (Showcase #5 : « entrée libre » relu sur la page de la MJC Picaud, affiché « non communiqué ») :
+  // un prix relu à la main sur la source officielle (contenus/soirees-verifiees.json) n'est jamais retiré.
+  if (e?._prix_verifie) return e;
   if (gratuitSansPreuve(e)) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === 0 ? { ...o, prix: null } : o)), _gratuit_sans_preuve: true };
   if (e.price !== 0) return e;
   const t = `${e.description || ''} ${e.accroche || ''}`;

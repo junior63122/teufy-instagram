@@ -111,6 +111,31 @@ const B = process.env.BASE || 'http://localhost:8765/';
   { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(500);
     const r = await x.evaluate(() => { const bt = document.querySelector('.bandeau-zone>.arret-decor'); if (!bt) return null; const ref = (document.querySelector('main .liste') || document.querySelector('header')).getBoundingClientRect(); return { b: Math.round(bt.getBoundingClientRect().right), c: Math.round(ref.right) }; });
     ok('Bouton du décor de saison dans la colonne de contenu (ordinateur)', !r || r.b <= r.c + 2, r ? `bouton ${r.b} px, colonne ${r.c} px` : 'pas de bouton'); await c.close(); }
+  // Contrôle terrain du 12/12/2026 (lot B) : formulaires Ambassadeurs et BDE (nom rempli, message vide : le message parle du
+  // message, pas du nom ; aucun envoi réel : tout appel vers l'extérieur est bloqué) ; compte à rebours d'une fiche à l'heure pile.
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 }, locale: 'fr-FR', timezoneId: 'Europe/Paris' });
+    await c.route('**/*', (r) => (r.request().url().startsWith(B) ? r.continue() : r.abort()));
+    for (const [chemin, nomEn] of [['ambassadeurs/', ''], ['bde/', ''], ['en/ambassadeurs/', 'en']]) {
+      const x = await c.newPage(); await x.goto(B + chemin, { waitUntil: 'domcontentloaded' });
+      const f = x.locator('form.form-contact').first();
+      if (!(await f.count())) { ok(`Formulaire ${chemin} présent`, false); await x.close(); continue; }
+      await f.locator('input[name="nom"]').fill('Camille Test');
+      await f.locator('[data-envoi="mail"], [data-envoi="ig"]').first().evaluate((a) => a.addEventListener('click', (e) => e.preventDefault(), { once: true }));
+      await f.locator('[data-envoi="mail"], [data-envoi="ig"]').first().click();
+      const r = await x.evaluate(() => [document.querySelector('.retour-form')?.textContent || '', document.activeElement?.name || '']);
+      ok(`Formulaire ${chemin} : nom rempli, l'erreur désigne le message${nomEn ? ` (${nomEn})` : ''}`, r[1] === 'message' && !/\b(nom|name)\b/i.test(r[0]) && r[0].length > 0 && (!nomEn || !/[ÉéÈè]|\bton\b/.test(r[0])), `« ${r[0]} », focus ${r[1]}`);
+      await x.close(); }
+    const x = await c.newPage(); await x.goto(B, { waitUntil: 'domcontentloaded' });
+    const fiche = await x.evaluate(() => [...document.querySelectorAll('.carte[data-id]')].map((k) => k.querySelector('a[href*="soiree/"]')?.getAttribute('href')).find(Boolean));
+    if (fiche) { await x.goto(new URL(fiche, B).href, { waitUntil: 'domcontentloaded' });
+      const d = await x.evaluate(() => [document.querySelector('.rebours[data-debut]')?.dataset.debut, document.querySelector('article.fiche')?.dataset.debut, JSON.parse([...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => s.textContent).find((t) => /startDate/.test(t)) || '{}')]);
+      const ld = [].concat(d[2]).find((o) => o && o.startDate)?.startDate;
+      ok('Fiche : même heure de début pour le compte à rebours, la fiche et les données', !d[0] || (Date.parse(d[0]) === Date.parse(d[1]) && (!ld || Date.parse(ld) === Date.parse(d[1]))), `${d[0]} / ${d[1]} / ${ld}`);
+      if (d[0] && Date.parse(d[0]) - 9 * 3600e3 > Date.now() - 864e5) { const y = await c.newPage(); await y.clock.install({ time: new Date(Date.parse(d[0]) - 9 * 3600e3 + 500) });
+        await y.goto(x.url(), { waitUntil: 'domcontentloaded' }); await y.waitForTimeout(300);
+        const t = await y.evaluate(() => document.querySelector('.rebours')?.textContent || '');
+        ok('Compte à rebours à 9 h pile du début : « 09 h 00 min »', /09\s*h\s*00\s*min/.test(t), t); await y.close(); } }
+    await x.close(); await c.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);
