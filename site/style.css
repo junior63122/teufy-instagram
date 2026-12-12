@@ -1753,7 +1753,7 @@ a.retour:hover{border-color:var(--corail)}
 .je-cherche .puce{font:inherit;font-weight:700;cursor:pointer;border:0;color:var(--creme)}
 .je-cherche .puce.actif{background:var(--corail);color:var(--nuit)}
 .je-cherche select{font:inherit;background:var(--nuit2);color:var(--creme);border:1px solid #ffffff2e;border-radius:999px;padding:8px 14px;min-height:40px}
-.ce-soir-liste .carte.hors-ville{display:none}
+.ce-soir-liste .carte.hors-ville{display:none!important} /* 12/12/2026 (contrôle terrain) : à partir de 760 px, la règle des cartes sans affiche (:has(.vtypo), display:grid) réaffichait les soirées d'autres villes */
 /* Sur la page Ce soir, les anciens filtres de section sont pilotés par « Je cherche » */
 .je-cherche ~ section .filtre-villes,.je-cherche ~ section .filtre-types{display:none}
 @media(max-width:759px){.je-cherche .jc-rubriques{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.je-cherche .jc-rubriques .puce{flex:none}}
