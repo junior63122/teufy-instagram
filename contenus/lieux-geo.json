@@ -74,7 +74,8 @@
  "so blue hotel restaurant|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-08T08:19:40.733Z"
+  "le": "2026-12-08T08:19:40.733Z",
+  "ia": true
  },
  "le calypso - frejus plage|frejus": {
   "lat": 43.38772,
@@ -1852,7 +1853,8 @@
  "le factory la farlede|la farlede": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-08T08:19:45.089Z"
+  "le": "2026-12-08T08:19:45.089Z",
+  "ia": true
  },
  "jardin albert 1er|nice": {
   "lat": 43.69649,
@@ -1924,9 +1926,10 @@
   "le": "2026-11-24T07:23:41.656Z"
  },
  "salons vip est – stade allianz riviera|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-08T08:19:49.277Z"
+  "lat": 43.704,
+  "lng": 7.255,
+  "le": "2026-12-12T22:06:47.521Z",
+  "ia": true
  },
  "hyatt regency palais de la mediterranee|nice": {
   "introuvable": true,
@@ -1949,9 +1952,10 @@
   "le": "2026-11-24T07:44:26.889Z"
  },
  "baie de cannes & plages de la croisette|cannes": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-08T08:20:03.355Z"
+  "lat": 43.551,
+  "lng": 7.012,
+  "le": "2026-12-12T22:06:47.521Z",
+  "ia": true
  },
  "zenith de toulon|toulon": {
   "lat": 43.12856,
@@ -2566,9 +2570,10 @@
   "le": "2026-12-09T16:28:08.422Z"
  },
  "switch.place|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-09T21:24:32.387Z"
+  "lat": 43.698,
+  "lng": 7.267,
+  "le": "2026-12-12T22:06:47.521Z",
+  "ia": true
  },
  "nice (lieu exact a confirmer)|nice": {
   "introuvable": true,
@@ -2686,9 +2691,10 @@
   "le": "2026-12-11T21:09:30.652Z"
  },
  "lou mesclun|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-12T07:23:21.378Z"
+  "lat": 43.695,
+  "lng": 7.265,
+  "le": "2026-12-12T22:06:47.520Z",
+  "ia": true
  },
  "black box|nice": {
   "lat": 43.72306,
