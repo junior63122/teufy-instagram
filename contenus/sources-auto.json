@@ -1243,9 +1243,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-12T07:14:44.562Z",
-   "soirees": 14,
-   "raison": "14 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-12T20:48:09.903Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1254,32 +1254,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "THE DIRE STRAITS EXPERIENCE",
-     "debut": "2026-12-12T19:00:00.000Z",
-     "lieu": "Zénith de Toulon, Toulon"
+     "nom": "Thursday Live Sessions : DIRTY DEEP",
+     "debut": "2026-12-17T17:30:00.000Z",
+     "lieu": "Grimaldi Forum, Monaco"
     },
     {
-     "nom": "LUZULA / CODE 150 / VENIN CARMIN / HARFAANG",
-     "debut": "2026-12-12T19:00:00.000Z",
-     "lieu": "MJC Picaud, Cannes"
+     "nom": "« Echoes From Morocco »",
+     "debut": "2026-12-17T19:00:00.000Z",
+     "lieu": "Théâtre de Grasse, Grasse"
     },
     {
-     "nom": "MUNGO’S HI FI",
-     "debut": "2026-12-12T19:00:00.000Z",
-     "lieu": "FRIGO 16, Nice"
+     "nom": "KLT & ALICE CHAHBAZIAN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Lou Mesclun, Nice"
     },
     {
-     "nom": "DIES GOA UNIT",
-     "debut": "2026-12-12T19:00:00.000Z",
-     "lieu": "Galerie Depardieu, Nice"
+     "nom": "DAVID SUN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Stockfish, Nice"
     },
     {
-     "nom": "SHARON EYAL",
-     "debut": "2026-12-12T19:30:00.000Z",
+     "nom": "FELIX RADU",
+     "debut": "2026-12-18T19:30:00.000Z",
      "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
     }
    ],
-   "soirees_publiees": 8,
+   "soirees_publiees": 11,
    "activee_le": "2026-12-11"
   },
   {
@@ -2849,12 +2849,13 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-12T07:14:44.562Z",
+   "teste_le": "2026-12-12T20:48:09.903Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
+    "https://www.sortir06.fr/agenda/par-mois/du-18-decembre-au-10-janvier-2027-reves-de-cirque-museum/"
    ],
    "statut": "active",
    "exemples": [
@@ -2864,7 +2865,7 @@
      "lieu": "Église Holy Trinity, Cannes"
     }
    ],
-   "soirees_publiees": 0,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-12"
   },
   {
@@ -2902,7 +2903,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-12T07:14:44.562Z",
+   "teste_le": "2026-12-12T20:48:09.903Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2918,7 +2919,7 @@
      "lieu": "Église Holy Trinity, Cannes"
     }
    ],
-   "soirees_publiees": 0,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-12"
   },
   {
@@ -2987,6 +2988,31 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://my.weezevent.com/the-riviera-skate-balade",
+   "nom": "Panda Events",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T20:48:09.903Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "The Riviera Skate Balade - Gratuit",
+     "debut": "2026-12-18T18:00:00.000Z",
+     "lieu": "Gare du Sud"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-12"
   }
  ],
  "passages": [
@@ -3043,13 +3069,22 @@
    "rejetees": 5,
    "a_retester": 0,
    "soirees_en_plus": 16
+  },
+  {
+   "le": "2026-12-12T20:48:09.903Z",
+   "testes": 4,
+   "nouvelles": 1,
+   "activees": 1,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 15
   }
  ],
- "tour": 135,
+ "tour": 136,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-12T07:14:44.562Z",
+ "maj": "2026-12-12T20:48:09.903Z",
  "resume": {
-  "actives": 3,
+  "actives": 4,
   "rejetees": 127,
   "a_retester": 5,
   "candidats_restants": 0,

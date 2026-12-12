@@ -390,9 +390,7 @@
    "relu_le": "2026-12-11T13:27:39.584Z",
    "relecteur": "Mélissa Ferrand (Relectrice)",
    "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix"
-   ],
+   "manquants": [],
    "statut": "confirmee",
    "verdicts": {
     "date": "confirme",
@@ -1769,6 +1767,221 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/p/dg2lealil-_#2026-12-12": {
+   "nom": "Saturday Night Fever",
+   "jour": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg2LeAlIL-_/",
+   "lieu": "Bull-Dog Pub Pompei, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg1t_qxdcxy#2026-12-13": {
+   "nom": "Réouverture du Calypso",
+   "jour": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg1t_QxDcXY/",
+   "lieu": "Calypso, Fréjus",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://nouvelle-vague.com/evenement/echoes-from-morocco#2026-12-17": {
+   "nom": "« Echoes From Morocco »",
+   "jour": "2026-12-17",
+   "url": "https://nouvelle-vague.com/evenement/echoes-from-morocco/",
+   "lieu": "Théâtre de Grasse, Grasse",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/klt-alice-chahbazian#2026-12-18": {
+   "nom": "KLT & ALICE CHAHBAZIAN",
+   "jour": "2026-12-18",
+   "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
+   "lieu": "Lou Mesclun, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "absent_de_la_source"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/david-sun#2026-12-18": {
+   "nom": "DAVID SUN",
+   "jour": "2026-12-18",
+   "url": "https://nouvelle-vague.com/evenement/david-sun/",
+   "lieu": "Stockfish, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/felix-radu-2#2026-12-18": {
+   "nom": "FELIX RADU",
+   "jour": "2026-12-18",
+   "url": "https://nouvelle-vague.com/evenement/felix-radu-2/",
+   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships#2026-12-19": {
+   "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
+   "jour": "2026-12-19",
+   "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
+   "lieu": "Black Box, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "absent_de_la_source"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/reel/dg0hmb2xgx8#2026-12-25": {
+   "nom": "Brunch festif Mama Shelter Nice",
+   "jour": "2026-12-25",
+   "url": "https://www.instagram.com/reel/Dg0HMB2xgX8/",
+   "lieu": "Mama Shelter Nice, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/dj-set-nico-pac#2026-12-26": {
+   "nom": "Dj Set - Nico Pac",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/events/dj-set-nico-pac",
+   "lieu": "Mama Shelter Nice, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/x-mas-party-by-nightcore#2026-12-26": {
+   "nom": "X-Mas Party by Nightcore",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/fr/events/x-mas-party-by-nightcore",
+   "lieu": "L'Antre, Nice",
+   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2601,15 +2814,15 @@
    }
   }
  },
- "tour": 137,
+ "tour": 147,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-12T07:15:19.975Z",
+ "maj": "2026-12-12T20:48:27.635Z",
  "resume": {
-  "soirees_a_venir": 67,
-  "relues_ce_passage": 2,
+  "soirees_a_venir": 70,
+  "relues_ce_passage": 10,
   "soirees": {
-   "source_illisible": 57,
-   "confirmee": 22,
+   "source_illisible": 62,
+   "confirmee": 27,
    "non_confirmee": 1,
    "corrigee": 1
   },
@@ -2619,10 +2832,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "affiche": 25,
-   "prix": 27,
-   "billetterie": 26,
-   "heure": 8
+   "prix": 25,
+   "billetterie": 27,
+   "affiche": 26,
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -2632,14 +2845,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "Okilebo – AFTER",
-   "jour": "2026-12-11",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
   {
    "nom": "Soirées DJ du Village de Noël de Bandol",
    "jour": "2026-12-12",
@@ -2655,32 +2860,6 @@
    "manque": [
     "prix",
     "billetterie"
-   ]
-  },
-  {
-   "nom": "THE DIRE STRAITS EXPERIENCE",
-   "jour": "2026-12-12",
-   "lieu": "Zénith de Toulon, Toulon",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "DIES GOA UNIT",
-   "jour": "2026-12-12",
-   "lieu": "Galerie Depardieu, Nice",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
-   "jour": "2026-12-12",
-   "lieu": "MJC Picaud / Studio 13, Cannes",
-   "manque": [
-    "prix"
    ]
   },
   {
@@ -2704,24 +2883,6 @@
    ]
   },
   {
-   "nom": "SHARON EYAL",
-   "jour": "2026-12-12",
-   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "WONDERFULL PROJECT",
-   "jour": "2026-12-12",
-   "lieu": "Salle Polyvalente d’Opio, Opio",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
    "nom": "Ben Carter",
    "jour": "2026-12-12",
    "lieu": "Le Dix-Huit, Nice",
@@ -2732,7 +2893,7 @@
   {
    "nom": "LA CALIFORNIA LOVE",
    "jour": "2026-12-12",
-   "lieu": "garecroisette, Nice",
+   "lieu": "Gare Croisette, Cannes",
    "manque": [
     "billetterie"
    ]
@@ -2742,6 +2903,15 @@
    "jour": "2026-12-12",
    "lieu": "Green Musik, Antibes",
    "manque": [
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Saturday Night Fever",
+   "jour": "2026-12-12",
+   "lieu": "Bull-Dog Pub Pompei, Nice",
+   "manque": [
+    "prix",
     "billetterie"
    ]
   },
@@ -2780,26 +2950,6 @@
    ]
   },
   {
-   "nom": "Kompa Raboday",
-   "jour": "2026-12-12",
-   "lieu": "Boka Club, Toulon",
-   "manque": [
-    "heure",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Tocardise 12/12 – Galingas",
-   "jour": "2026-12-12",
-   "lieu": "Lieu à confirmer (probable Antibes), Antibes",
-   "manque": [
-    "heure",
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
    "nom": "DJ K‑NET",
    "jour": "2026-12-12",
    "lieu": "L'Antre, Nice",
@@ -2815,6 +2965,14 @@
    "lieu": "L'Antre, Nice",
    "manque": [
     "affiche"
+   ]
+  },
+  {
+   "nom": "Réouverture du Calypso",
+   "jour": "2026-12-13",
+   "lieu": "Calypso, Fréjus",
+   "manque": [
+    "billetterie"
    ]
   },
   {
@@ -2846,9 +3004,18 @@
    ]
   },
   {
+   "nom": "« Echoes From Morocco »",
+   "jour": "2026-12-17",
+   "lieu": "Théâtre de Grasse, Grasse",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
    "nom": "Facteur Party – Soirée des célibataires",
    "jour": "2026-12-17",
-   "lieu": "Calypso, Fréjus-Plage",
+   "lieu": "Calypso, Fréjus",
    "manque": [
     "prix",
     "billetterie"
@@ -2899,12 +3066,38 @@
    ]
   },
   {
+   "nom": "KLT & ALICE CHAHBAZIAN",
+   "jour": "2026-12-18",
+   "lieu": "Lou Mesclun, Nice",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
+   "nom": "DAVID SUN",
+   "jour": "2026-12-18",
+   "lieu": "Stockfish, Nice",
+   "manque": [
+    "prix",
+    "affiche"
+   ]
+  },
+  {
    "nom": "Trafalbar Techno Session – Vieux Nice",
    "jour": "2026-12-18",
    "lieu": "3 Rue Barillerie, Nice",
    "manque": [
     "prix",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "FELIX RADU",
+   "jour": "2026-12-18",
+   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+   "manque": [
+    "prix",
+    "affiche"
    ]
   },
   {
@@ -2989,6 +3182,14 @@
    ]
   },
   {
+   "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
+   "jour": "2026-12-19",
+   "lieu": "Black Box, Nice",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
    "nom": "Les Bonnes Franquettes - Christmas",
    "jour": "2026-12-19",
    "lieu": "La Séguinière, Valbonne",
@@ -3024,6 +3225,15 @@
    ]
   },
   {
+   "nom": "Brunch festif Mama Shelter Nice",
+   "jour": "2026-12-25",
+   "lieu": "Mama Shelter Nice, Nice",
+   "manque": [
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "La Sauvagerie de Noël",
    "jour": "2026-12-25",
    "lieu": "Honey Club, Antibes",
@@ -3031,6 +3241,14 @@
     "heure",
     "affiche",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "Dj Set - Nico Pac",
+   "jour": "2026-12-26",
+   "lieu": "Mama Shelter Nice, Nice",
+   "manque": [
+    "affiche"
    ]
   }
  ]

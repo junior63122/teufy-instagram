@@ -1,5 +1,5 @@
 {
- "le": "2026-12-12T07:12:29.740Z",
+ "le": "2026-12-12T20:45:55.358Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,22 +154,22 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 23,
+   "soirees": 24,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 7,
+   "soirees": 6,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -179,12 +179,12 @@
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 21,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
@@ -246,45 +246,48 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-11T20:24:04.839Z",
+  "maj": "2026-12-12T09:18:12.773Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 51,
+  "semaine": 61,
   "sans_heure": 5,
-  "sans_prix": 17,
-  "sans_affiche": 14,
+  "sans_prix": 21,
+  "sans_affiche": 17,
   "sans_billetterie": 6,
   "par_ville": {
-   "Nice": 27,
+   "Fréjus-Plage": 2,
+   "Nice": 30,
    "Antibes": 4,
-   "Fréjus-Plage": 1,
+   "Toulon": 2,
    "Mandelieu": 1,
    "Cannes": 4,
    "Menton": 1,
    "Monaco": 4,
+   "Théoule-sur-Mer": 1,
    "Roquebrune-sur-Argens": 1,
+   "Valbonne": 1,
    "Hyères": 1,
-   "Bandol": 1,
+   "Bandol": 2,
+   "Fréjus": 2,
    "La Valette-du-Var": 1,
-   "Fréjus": 1,
-   "Toulon": 1,
+   "Auron": 1,
    "Vitrolles": 1,
    "Vars": 1,
    "Côte d'Azur": 1
   }
  },
  "images": {
-  "total": 75,
-  "sans_image": 18,
-  "dans_7_jours": 10
+  "total": 74,
+  "sans_image": 23,
+  "dans_7_jours": 8
  },
  "sites_lieux": {
   "verifies": 97,
-  "morts": 12,
-  "ajoutes": 1
+  "morts": 11,
+  "ajoutes": 0
  },
  "alertes": [
   {
@@ -293,11 +296,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : AMAURY FILLIARD TRIO (MJC Picaud, 2026-12-11) ; THE DIRE STRAITS EXPERIENCE (Zénith de Toulon, 2026-12-12) ; DIES GOA UNIT (Galerie Depardieu, 2026-12-12) ; Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; SHARON EYAL (Le Carré Sainte-Maxime, 2026-12-12) ; WONDERFULL PROJECT (Salle Polyvalente d’Opio, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18)"
-  },
-  {
-   "sujet": "Lieux",
-   "detail": "1 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, http://www.olympie-antibes.fr/boutiques/chez-louise/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
+   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18)"
   },
   {
    "sujet": "Relecture",
@@ -305,14 +304,14 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-12T07:14:44.562Z",
+  "maj": "2026-12-12T20:48:09.903Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 14,
-    "soirees_publiees": 8,
+    "soirees": 12,
+    "soirees_publiees": 11,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -320,7 +319,7 @@
     "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
     "type": "recherche-web",
     "soirees": 1,
-    "soirees_publiees": 0,
+    "soirees_publiees": 1,
     "trouvee_par": "Kylian Brémond"
    },
    {
@@ -328,8 +327,16 @@
     "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
     "type": "recherche-web",
     "soirees": 1,
-    "soirees_publiees": 0,
+    "soirees_publiees": 1,
     "trouvee_par": "Bilal Haddouche"
+   },
+   {
+    "url": "https://my.weezevent.com/the-riviera-skate-balade",
+    "nom": "Panda Events",
+    "type": "site-organisateur",
+    "soirees": 1,
+    "soirees_publiees": 0,
+    "trouvee_par": "Kylian Brémond"
    }
   ],
   "rejetees": 127,
@@ -344,22 +351,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-12T07:14:44.562Z",
-   "testes": 8,
-   "nouvelles": 7,
-   "activees": 2,
-   "rejetees": 5,
+   "le": "2026-12-12T20:48:09.903Z",
+   "testes": 4,
+   "nouvelles": 1,
+   "activees": 1,
+   "rejetees": 0,
    "a_retester": 0,
-   "soirees_en_plus": 16
+   "soirees_en_plus": 15
   }
  },
  "relecture": {
-  "maj": "2026-12-12T07:15:19.975Z",
-  "soirees_a_venir": 67,
-  "relues_ce_passage": 2,
+  "maj": "2026-12-12T20:48:27.635Z",
+  "soirees_a_venir": 70,
+  "relues_ce_passage": 10,
   "soirees": {
-   "source_illisible": 57,
-   "confirmee": 22,
+   "source_illisible": 62,
+   "confirmee": 27,
    "non_confirmee": 1,
    "corrigee": 1
   },
@@ -369,10 +376,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "affiche": 25,
-   "prix": 27,
-   "billetterie": 26,
-   "heure": 8
+   "prix": 25,
+   "billetterie": 27,
+   "affiche": 26,
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -395,14 +402,6 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "Okilebo – AFTER",
-    "jour": "2026-12-11",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
     "nom": "Soirées DJ du Village de Noël de Bandol",
     "jour": "2026-12-12",
     "lieu": "Quai Charles de Gaulle, Bandol",
@@ -417,32 +416,6 @@
     "manque": [
      "prix",
      "billetterie"
-    ]
-   },
-   {
-    "nom": "THE DIRE STRAITS EXPERIENCE",
-    "jour": "2026-12-12",
-    "lieu": "Zénith de Toulon, Toulon",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "DIES GOA UNIT",
-    "jour": "2026-12-12",
-    "lieu": "Galerie Depardieu, Nice",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
-    "jour": "2026-12-12",
-    "lieu": "MJC Picaud / Studio 13, Cannes",
-    "manque": [
-     "prix"
     ]
    },
    {
@@ -466,24 +439,6 @@
     ]
    },
    {
-    "nom": "SHARON EYAL",
-    "jour": "2026-12-12",
-    "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "WONDERFULL PROJECT",
-    "jour": "2026-12-12",
-    "lieu": "Salle Polyvalente d’Opio, Opio",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
     "nom": "Ben Carter",
     "jour": "2026-12-12",
     "lieu": "Le Dix-Huit, Nice",
@@ -494,7 +449,7 @@
    {
     "nom": "LA CALIFORNIA LOVE",
     "jour": "2026-12-12",
-    "lieu": "garecroisette, Nice",
+    "lieu": "Gare Croisette, Cannes",
     "manque": [
      "billetterie"
     ]
@@ -504,6 +459,15 @@
     "jour": "2026-12-12",
     "lieu": "Green Musik, Antibes",
     "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Saturday Night Fever",
+    "jour": "2026-12-12",
+    "lieu": "Bull-Dog Pub Pompei, Nice",
+    "manque": [
+     "prix",
      "billetterie"
     ]
    },
@@ -542,26 +506,6 @@
     ]
    },
    {
-    "nom": "Kompa Raboday",
-    "jour": "2026-12-12",
-    "lieu": "Boka Club, Toulon",
-    "manque": [
-     "heure",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Tocardise 12/12 – Galingas",
-    "jour": "2026-12-12",
-    "lieu": "Lieu à confirmer (probable Antibes), Antibes",
-    "manque": [
-     "heure",
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
     "nom": "DJ K‑NET",
     "jour": "2026-12-12",
     "lieu": "L'Antre, Nice",
@@ -577,6 +521,14 @@
     "lieu": "L'Antre, Nice",
     "manque": [
      "affiche"
+    ]
+   },
+   {
+    "nom": "Réouverture du Calypso",
+    "jour": "2026-12-13",
+    "lieu": "Calypso, Fréjus",
+    "manque": [
+     "billetterie"
     ]
    },
    {
@@ -608,9 +560,18 @@
     ]
    },
    {
+    "nom": "« Echoes From Morocco »",
+    "jour": "2026-12-17",
+    "lieu": "Théâtre de Grasse, Grasse",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
     "nom": "Facteur Party – Soirée des célibataires",
     "jour": "2026-12-17",
-    "lieu": "Calypso, Fréjus-Plage",
+    "lieu": "Calypso, Fréjus",
     "manque": [
      "prix",
      "billetterie"
@@ -661,12 +622,38 @@
     ]
    },
    {
+    "nom": "KLT & ALICE CHAHBAZIAN",
+    "jour": "2026-12-18",
+    "lieu": "Lou Mesclun, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "DAVID SUN",
+    "jour": "2026-12-18",
+    "lieu": "Stockfish, Nice",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
     "nom": "Trafalbar Techno Session – Vieux Nice",
     "jour": "2026-12-18",
     "lieu": "3 Rue Barillerie, Nice",
     "manque": [
      "prix",
      "billetterie"
+    ]
+   },
+   {
+    "nom": "FELIX RADU",
+    "jour": "2026-12-18",
+    "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
+    "manque": [
+     "prix",
+     "affiche"
     ]
    },
    {
@@ -748,6 +735,22 @@
     "manque": [
      "affiche",
      "billetterie"
+    ]
+   },
+   {
+    "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
+    "jour": "2026-12-19",
+    "lieu": "Black Box, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Les Bonnes Franquettes - Christmas",
+    "jour": "2026-12-19",
+    "lieu": "La Séguinière, Valbonne",
+    "manque": [
+     "affiche"
     ]
    }
   ]
