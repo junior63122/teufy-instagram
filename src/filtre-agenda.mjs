@@ -1136,11 +1136,40 @@ export function champsVerifies(e, liste = (VERIFIEES ??= lire('contenus/soirees-
   const champs = Object.fromEntries(Object.entries(v.champs).filter(([k]) => ['start', 'price', 'venue', 'city', 'address'].includes(k)));
   return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)) } : {}), _champs_verifies: v.source };
 }
+// Contrôle terrain du 12/12/2026 : lieu donné par son pseudo Instagram (« garecroisette ») et ville prise sur le compte qui
+// publie (Nice) alors que le lieu est à Cannes. Le pseudo d'un lieu de contenus/lieux-manuels.json (champ « instagram », fiche
+// sourcée) donne son nom, sa ville et son adresse.
+let LIEUX_COMPTES;
+export function lieuDuCompte(e, fiches = (LIEUX_COMPTES ??= (lire('contenus/lieux-manuels.json', {}).lieux || []).filter((l) => l?.instagram && l.ville && !l.retirer))) {
+  const v = String(e?.venue || '').trim().replace(/^@/, '').toLowerCase();
+  if (!v || /\s/.test(v)) return e;
+  const l = fiches.find((x) => String(x.instagram).toLowerCase() === v);
+  return l ? { ...e, venue: l.nom, city: l.ville, address: e.address || l.adresse || '' } : e;
+}
+// Contrôle terrain du 12/12/2026 : la recherche web (IA) a annoncé un « Friday Night DJ Set » au Jimmy'z le 18/12 d'après la page
+// générale du club, fermé d'octobre à février (sauf Nouvel An). Une soirée trouvée par la recherche web dans un lieu fermé à
+// cette saison (horaires de contenus/lieux-details.json : « fermé oct.–fév. ») n'est pas montrée ; la nuit du Nouvel An reste.
+const MOIS_COURTS = [['jan', 1], ['fev', 2], ['mar', 3], ['avr', 4], ['mai', 5], ['juin', 6], ['juil', 7], ['aou', 8], ['sep', 9], ['oct', 10], ['nov', 11], ['dec', 12]];
+const moisCourt = (m) => MOIS_COURTS.find(([k]) => sansAccent(m).startsWith(k))?.[1] || 0;
+const slugLieu = (x) => sansAccent(x).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+let DETAILS_LIEUX;
+export function fermeASaison(e, details = (DETAILS_LIEUX ??= lire('contenus/lieux-details.json', {}))) {
+  if (e?.source !== 'web' || !e.start) return false;
+  const jour = String(e.start).slice(5, 10);
+  if (jour === '12-31' || jour === '01-01') return false;
+  const d = details[`${slugLieu(e.venue)}-${slugLieu(e.city)}`] || details[slugLieu(e.venue)];
+  const m = String(d?.horaires || '').match(/ferm[ée]e?s?\s+([a-zéû]+)\.?\s*[–-]\s*([a-zéû]+)/i);
+  if (!m) return false;
+  const de = moisCourt(m[1]), a = moisCourt(m[2]), mois = Number(String(e.start).slice(5, 7));
+  if (!de || !a) return false;
+  return de <= a ? mois >= de && mois <= a : mois >= de || mois <= a;
+}
 export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(), morts = liensMorts() } = {}) {
   const ecartees = [], gardees = [];
-  const liste = lieuxNormalises(events.map((x) => champsVerifies(x)));
+  const liste = lieuxNormalises(events.map((x) => lieuDuCompte(champsVerifies(x))));
   for (const e0 of liste) {
     if (horsSoiree(e0)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'pas une soirée' }); continue; }
+    if (fermeASaison(e0)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'lieu fermé à cette saison (recherche web)' }); continue; }
     const ailleurs = lieuAilleurs(e0, lieux);
     if (ailleurs) { ecartees.push({ name: e0.name, start: e0.start, raison: `lieu connu à ${ailleurs}` }); continue; }
     let e = liensPropres(e0, morts);

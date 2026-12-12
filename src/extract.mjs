@@ -128,6 +128,7 @@ export function nomOrganisateurSource(v) {
   const n = clean(typeof v === 'string' ? v : str(v?.name) || str(v?.title) || str(v?.displayName));
   return n.length >= 2 && n.length <= 60 && !PAS_ORGANISATEUR.test(n) && /\p{L}/u.test(n) ? n : '';
 }
+const TYPES_SCHEMA = /^(?:thing|organi[sz]ation|person|musicgroup|performinggroup|dancegroup|theatergroup|place|event|localbusiness)$/i;
 const TYPES_ARTISTE = /^(?:person|musicgroup|performinggroup|dancegroup|theatergroup)$/i;
 /** Artistes donnés par la billetterie (performer schema.org) : personnes ou groupes nommés, au plus 10 ; jamais le titre de la soirée. */
 export function artistesSource(v, titre = '') {
@@ -137,6 +138,8 @@ export function artistesSource(v, titre = '') {
     const type = typeof p === 'object' && p ? [].concat(p['@type'] || []).join(' ') : '';
     if (type && !type.split(/\s+/).some((x) => TYPES_ARTISTE.test(x))) continue;
     const n = clean(typeof p === 'string' ? p : str(p?.name));
+    // Contrôle terrain du 12/12/2026 : nouvelle-vague.com écrit « performer »: "Organization" (un nom de type schema.org, pas un artiste).
+    if (TYPES_SCHEMA.test(n)) continue;
     if (n.length < 2 || n.length > 60 || cle(n) === cle(titre) || out.some((x) => cle(x) === cle(n))) continue;
     out.push(n);
   }
