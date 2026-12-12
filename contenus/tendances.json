@@ -40,7 +40,8 @@
       "#technonice",
       "#nicebynight",
       "#nouvelannice",
-      "#sortirmonaco"
+      "#sortirmonaco",
+      "#cotedazurnightlife"
     ],
     "commercial": [
       "#clubbing",
@@ -55,7 +56,9 @@
       "#teuf",
       "#nightlife06",
       "#plageselectroniques",
-      "#toulonbynight"
+      "#toulonbynight",
+      "#nouvelan2027",
+      "#tekno"
     ],
     "techno": [
       "#techno",
@@ -310,6 +313,16 @@
         "titre": "Samedi avant Noël : tout le monde est rentré, personne a choisi",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-11"
+      },
+      {
+        "titre": "25 décembre, 22 h : le groupe se réveille",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-12"
+      },
+      {
+        "titre": "Tonton au repas : « et les soirées, ça va ? »",
+        "sous": "Tague le cousin qui sort",
+        "ajout": "2026-12-12"
       }
     ],
     "techno": [
@@ -473,6 +486,11 @@
         "titre": "Septembre : « c'est du boum boum ». Décembre : 150 BPM.",
         "sous": "Tague le converti",
         "ajout": "2026-12-11"
+      },
+      {
+        "titre": "Le 25 à minuit : la bûche ou le kick ?",
+        "sous": "Réponds en com",
+        "ajout": "2026-12-12"
       }
     ],
     "petits-prix": [
@@ -612,6 +630,11 @@
         "titre": "Il reste 20 jours avant le 31. Et ton budget ?",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-11"
+      },
+      {
+        "titre": "Le 20 du mois, 12 € et un samedi à remplir",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-12"
       }
     ]
   },
@@ -676,7 +699,9 @@
       "Une soirée à Nice, une à Cannes, une à Monaco. Le groupe ne tranche pas ? Ta ville en com, la majorité gagne. Tague celui qui vote toujours pour le canap'.",
       "Tout le monde rentre pour les fêtes, tout le monde veut sortir samedi. Les soirées du week-end de Cannes à Monaco. Envoie-le à celui qui débarque vendredi soir.",
       "Samedi avant Noël : ceux de Paris sont rentrés, ceux de Sophia sont descendus. Une soirée à Nice, une à Cannes, une à Monaco. Écris ta ville en com et tague celui qui débarque juste pour les fêtes.",
-      "Le groupe parle du 31 depuis un mois et oublie ce samedi. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a renommé le groupe."
+      "Le groupe parle du 31 depuis un mois et oublie ce samedi. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a renommé le groupe.",
+      "Dernier week-end avant Noël. Les cadeaux attendront dimanche. Une soirée à Nice, une à Cannes, une à Monaco : écris ta ville en com et envoie-le à celui qui finit ses achats le 24.",
+      "Les pulls de Noël sont sortis, le groupe aussi. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui garde son pull en boîte."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -725,11 +750,13 @@
       "Pas de compte à rebours. Juste un kick qui tombe. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Les nuits durent plus de 15 h en ce moment. On compte bien les utiliser. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau.",
       "Il disait « c'est que du boum boum ». Aujourd'hui, il connaît le line-up par cœur. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
-      "Le 21, la nuit dure plus de 15 h. Assez pour un set entier et le lever du jour. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau."
+      "Le 21, la nuit dure plus de 15 h. Assez pour un set entier et le lever du jour. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau.",
+      "Le 24 en famille, le 25 au calme. Ce week-end, on prend de l'avance sur les kicks. Les dates qui tapent de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
+      "La famille, c'est pour Noël. La famille techno, c'est pour ce samedi. Les soirées du week-end sur la Côte. Enregistre, et tague celui qui est toujours au premier rang."
     ]
   },
   "objectif_semaine": 38,
-  "derniere_analyse": "2026-12-11T07:34:38.021Z",
+  "derniere_analyse": "2026-12-12T09:28:28.461Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -758,28 +785,28 @@
   },
   "formats_a_tester": [
     {
-      "format": "Reel personnage « on a tous ce pote qui… », 15 à 20 s, chute à la fin",
-      "pourquoi": "Le personnage reconnaissable se tague. C'est ce qui manque aux reels du samedi (0 partage malgré 1 242 de portée).",
-      "source": "https://www.instagram.com/p/Dgt_hrfmSiY/ (le_bonbon)",
-      "ajout": "2026-12-11"
+      "format": "Carrousel techno de 6 à 8 dates, titre 1r3r9v3, couverture en bas, appel final « écris juste le nom de ta date »",
+      "pourquoi": "C'est notre seul format qui atteint 100/100 de façon répétée, avec 22 partages.",
+      "source": "Chiffres du compte, posts du 04/12 et du 12/11",
+      "ajout": "2026-12-12"
     },
     {
-      "format": "Reel devinette avec la réponse au dernier plan (fierté locale par ville)",
-      "pourquoi": "Le spectateur reste jusqu'à la réponse, ce qui allonge le temps de visionnage, puis défie un pote en privé.",
-      "source": "https://blog.hootsuite.com/instagram-algorithm + cible Teufy (défi ou devinette)",
-      "ajout": "2026-12-11"
+      "format": "Concours Nouvel An : 2 places à gagner, tague le pote avec qui tu passes minuit",
+      "pourquoi": "Les concours font 80 à 100/100 et ramènent 4 à 8 abonnés par post. Le tag passe naturellement le test du partage.",
+      "source": "Chiffres du compte, concours de l'équipe (mars à août 2026)",
+      "ajout": "2026-12-12"
     },
     {
-      "format": "Image seule « annonce exclusive » (premier nom de line-up 2027) postée dans les 24 h",
-      "pourquoi": "Les autres comptes donnent un score de 92 aux images contre 7 aux reels. Notre post HUGEL a fait 100 avec 8 partages.",
-      "source": "tendances_autres_comptes.formats + post du 09/11",
-      "ajout": "2026-12-11"
+      "format": "Récap de fin d'année façon « afterparty 2026 » : remise de prix au groupe d'amis",
+      "pourquoi": "Le meilleur post des inspirations cette semaine, et il pousse à taguer un pote par prix.",
+      "source": "https://www.instagram.com/p/DgszmxpHF_8/ (partiful)",
+      "ajout": "2026-12-12"
     },
     {
-      "format": "Concours de fin d'année avec partenaire (2 places pour une date de décembre ou du 31)",
-      "pourquoi": "Les concours de l'équipe font 80 à 100, avec plus de 20 commentaires et jusqu'à 8 abonnés gagnés.",
-      "source": "Chiffres du compte : concours du 25/03, du 28/04 et du 10/08 ; https://www.instagram.com/p/Dga--J5nAXC/ (partiful)",
-      "ajout": "2026-12-11"
+      "format": "Deux versions d'accroche testées sur les non-abonnés (Trial Reels) avant publication",
+      "pourquoi": "Nos reels ont de la portée mais 0 partage. Valider l'accroche avant de publier coûte peu.",
+      "source": "Veille, https://www.instagram.com/popular/reels-app-updates-2026 (non officiel, à vérifier dans l'app)",
+      "ajout": "2026-12-12"
     }
   ],
   "inspirations_internationales": {
