@@ -4778,6 +4778,31 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgzVuDDlSPm/",
       "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Saturday Night Fever",
+      "start": "2026-12-12T21:00:00.000Z",
+      "venue": "Bulldog Pompei Pub, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg2LeAlIL-_/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952264334_18219914326369532_1126584673619464079_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7Xg5ib9loLwQ7kNvwH_LZ73&_nc_oc=Adr36Kdhgbm0lFSMUJwGniCtt_j-g3fmBc2mS2ZCin4LFycgpwoVleMVqK7fDexryBE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dpLsINqyojqXUMqbLHkd0Q&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXdAgJv4Ry8AVhg8CAde8ANFNgSpLxOE57n7biXv9F1fQ&oe=6B233C66",
+      "price": null,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée chaque samedi avec DJ Kenzo au Bulldog Pompei Pub.",
+      "instagram": [
+        "bulldogpompeipub"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-12T10:20:11.682Z"
