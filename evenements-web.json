@@ -728,31 +728,39 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "Mama Shelter DJ Set",
-      "start": "2026-12-25T21:00:00.000Z",
-      "venue": "Mama Shelter Nice",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Brunch festif Mama Shelter Nice",
+      "start": "2026-12-25T11:00:00.000Z",
+      "venue": "Mama Shelter Nice, 5 avenue de la Méditerranée",
       "city": "Nice",
       "address": "",
-      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+      "url": "https://www.instagram.com/reel/Dg0HMB2xgX8/",
       "image": "",
-      "price": null,
+      "price": 59,
       "tags": [
+        "brunch",
+        "live music",
+        "family friendly",
         "techno",
         "house"
       ],
       "description": "Tous les vendredis soir, Mama Shelter Nice te propose des DJ Sets qui font vibrer la piste. L'ambiance club, le son électro et house, et le cadre stylé du boutique‑hotel créent la soirée idéale pour les 18‑30 ans. Pas de dress code imposé, l'entrée est libre mais prépare‑toi à danser jusqu'à tard. Vérifie les réseaux pour les éventuels invités spéciaux.",
-      "public_cible": 0.9,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "Événement récurrent, bonne visibilité locale, pas de tête d'affiche majeure.",
-      "accroche": "Des DJ Sets chaque vendredi pour danser jusqu'au bout de la nuit au cœur de Nice.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Buffet à volonté, live music et nannies du 25 déc au 3 jan.",
       "instagram": [
         "mamashelternice"
       ],
+      "buzz": 0.5,
+      "buzz_raison": "Événement récurrent, bonne visibilité locale, pas de tête d'affiche majeure.",
       "offres": [],
       "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "styles_web": true
+      "styles_web": true,
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
     },
     {
       "source": "web",
