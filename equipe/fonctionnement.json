@@ -21,7 +21,8 @@
   "proposition": "Décaler le comité d'approbation à H-2h au lieu de H-6h pour les créneaux de 17h à 21h, et instaurer une règle de 'verrouillage créatif' à H-3h. Cela permettrait d'aligner la validation humaine sur la réalité des délais de production, en évitant que les posts ne soient approuvés avant même d'être finalisés ou de subir des retards de dernière minute qui font exploser le délai de 35 minutes.",
   "sujet": "Alignement des délais de validation du comité sur les temps réels de production",
   "statut": "retenu",
-  "critique": "Retenu en complément. Le verrouillage créatif à H-3h est pertinent pour sécuriser le contenu, mais ta proposition de décaler le comité à H-2h est trop juste si on garde le rythme actuel. Avec la réduction du cron de Lucas, H-2h devient viable. Ton analyse des délais est solide, mais ta solution seule ne suffit pas. On garde le verrouillage, on ajuste le timing selon le nouveau cron."
+  "critique": "Retenu en complément. Le verrouillage créatif à H-3h est pertinent pour sécuriser le contenu, mais ta proposition de décaler le comité à H-2h est trop juste si on garde le rythme actuel. Avec la réduction du cron de Lucas, H-2h devient viable. Ton analyse des délais est solide, mais ta solution seule ne suffit pas. On garde le verrouillage, on ajuste le timing selon le nouveau cron.",
+  "suite": "Non appliqué (Claude, 12/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le retard venait du comité réuni à l'heure même ; depuis le 11/12, le post approuvé en avance est publié tel quel à l'heure (dejaPrepare)."
  },
  {
   "id": "fonct-lucas-arnaud-2026-12-11",
@@ -33,7 +34,8 @@
   "proposition": "Régler le cron du robot pour qu'il ne passe que 2 fois par jour (10h et 16h), aligné sur les créneaux de publication. Ça laisse 6h de marge au comité avant le premier slot et 2h avant le second. On arrête de courir après le robot, on le met au service du planning.",
   "sujet": "Cadence du robot vs délais du comité",
   "statut": "retenu",
-  "critique": "Retenu. C'est la seule proposition qui traite la cause racine : la surcharge du cron. Passer de 7 passages à 2 alignés sur les slots de pub, c'est du concret, c'est rapide à implémenter et ça arrête l'hémorragie de retards. Les autres proposent de courir plus vite, toi tu proposes de courir moins. Validé."
+  "critique": "Retenu. C'est la seule proposition qui traite la cause racine : la surcharge du cron. Passer de 7 passages à 2 alignés sur les slots de pub, c'est du concret, c'est rapide à implémenter et ça arrête l'hémorragie de retards. Les autres proposent de courir plus vite, toi tu proposes de courir moins. Validé.",
+  "suite": "Non appliqué (Claude, 12/12/2026) : 2 passages par jour supprimeraient l'auto-contrôle horaire exigé par le directeur (19/11), les stories horaires, les rattrapages et les 6 h de passages du comité (règle du directeur du 11/12). Cause réelle traitée autrement : publication à l'heure du post préparé en avance, réunion plafonnée (12/12)."
  },
  {
   "id": "fonct-clara-delorme-2026-12-11",
