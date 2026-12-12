@@ -345,6 +345,7 @@ let ECHEANCE = Infinity, PLAFOND_GLOBAL = Infinity;
 // Heure limite globale d'un passage (22/11/2026) : aucune échéance posée ensuite ne peut la dépasser.
 export const plafondGlobalIA = (t = Infinity) => { PLAFOND_GLOBAL = t; ECHEANCE = Math.min(ECHEANCE, t); };
 export const echeanceIA = (t = Infinity) => { ECHEANCE = Math.min(t, PLAFOND_GLOBAL); };
+export const tempsIARestant = () => ECHEANCE - Date.now(); // 12/12/2026 : pas de pause ni de nouvel essai après l'échéance
 const resteIA = () => { const r = ECHEANCE - Date.now(); if (r < 5000) { const e = new Error('IA : temps du passage écoulé'); e.status = 408; throw e; } return r; };
 async function groqAppel(body, essai = 0, { tronqueOk = false } = {}) {
   const reste = resteIA();

@@ -15,3 +15,13 @@ test('réunion de l\'équipe : plafond IA posé avant la réunion, sous la limit
   const limite = Number(etape.match(/timeout-minutes: (\d+)/)[1]);
   assert.ok(9 + 2 <= limite, `plafond de 9 min + 2 min d'écriture et d'envoi > limite de l'étape (${limite} min)`);
 });
+
+test('équipe : après l\'échéance IA, aucune pause ni nouvel essai (réponse immédiate)', async () => {
+  const llm = await import('../src/llm.mjs');
+  const { iaEquipe } = await import('../src/equipe-robot.mjs');
+  llm.plafondGlobalIA(Date.now() - 1000);
+  const t = Date.now();
+  await assert.rejects(iaEquipe({})('x', { system: 's', prompt: 'p', schema: { type: 'object' } }), /temps du passage écoulé/);
+  assert.ok(Date.now() - t < 1000, 'attente après l\'échéance');
+  llm.plafondGlobalIA(Infinity);
+});

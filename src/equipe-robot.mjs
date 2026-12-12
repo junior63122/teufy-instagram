@@ -22,6 +22,8 @@ export function iaEquipe(config) {
     // pause (la limite se libère en une minute), deux fois au plus.
     let derniere;
     for (const pause of [0, ...PAUSES_IA]) {
+      // 12/12/2026 : après l'échéance du passage, les pauses de 30 et 65 s continuaient pour chaque personnage (réunion coupée à 12 min).
+      if (llm.tempsIARestant() < pause + 5000) { derniere ||= Object.assign(new Error('IA : temps du passage écoulé'), { status: 408 }); break; }
       if (pause) await new Promise((r) => setTimeout(r, pause));
       try { return await llm.json({ config, system, prompt, schema, nom: 'equipe', gratuit: true }); } catch (err) { derniere = err; }
     }
