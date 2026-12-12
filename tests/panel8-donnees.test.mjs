@@ -34,7 +34,9 @@ test('panel8 1 : « 18+ » et « interdite aux mineurs » donnent un âge que le
 });
 
 test('panel8 2 : Frigo 16 sous un seul nom ; Honey Club et Switch Club aussi', () => {
-  const ev = web().filter((e) => /frigo|^le.109/i.test((e.venue || '').replace(/\s/g, ' ')) && e.city === 'Nice');
+  // Données réelles du moment + 6 exemples fixes (les soirées passées sortent des données : le test ne dépend plus de la date).
+  const fixes = ['Frigo 16', 'Le Frigo 16', 'FRIGO 16, Nice', 'Le 109 - Frigo 16', 'Frigo16', 'Frigo 16 Nice'].map((venue, i) => ({ name: `Soirée ${i}`, venue, city: 'Nice', description: 'Au Frigo 16.' }));
+  const ev = [...web().filter((e) => /frigo|^le.109/i.test((e.venue || '').replace(/\s/g, ' ')) && e.city === 'Nice'), ...fixes];
   const out = lieuxNormalises(ev);
   const avecFrigo = out.filter((e, i) => /frigo/i.test(`${ev[i].venue} ${ev[i].name} ${ev[i].description} ${ev[i].accroche}`));
   assert.ok(avecFrigo.length >= 6);

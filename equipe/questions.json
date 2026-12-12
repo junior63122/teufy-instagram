@@ -86,7 +86,9 @@
     ],
     "par": "Adam Renard (Direction marketing)",
     "le": "2026-12-11"
-   }
+   },
+   "applique_le": "2026-12-11",
+   "application": "Index des copies vérifiées par soirée (site/affiches/index.json, copieAffiche) ; le carrousel reprend la copie quand le lien Instagram a changé ou expiré."
   },
   {
    "id": "rythme-concours",
@@ -244,7 +246,9 @@
     ],
     "par": "Adam Renard (Direction marketing)",
     "le": "2026-12-11"
-   }
+   },
+   "applique_le": "2026-12-11",
+   "application": "Noté dans config.json (_concours_rythme) ; aucun concours sans places offertes ni sans validation des visuels par le directeur."
   },
   {
    "id": "cartes-fetes",
@@ -402,7 +406,9 @@
     ],
     "par": "Adam Renard (Direction marketing)",
     "le": "2026-12-11"
-   }
+   },
+   "applique_le": "2026-12-11",
+   "application": "Cartes Noël, réveillon et Nouvel An désactivées (config.json fetes, actif: false)."
   }
  ]
 }

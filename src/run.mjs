@@ -1383,8 +1383,11 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
       const { createHash } = await import('node:crypto');
       const autoDir = path.join(ROOT, 'studio', 'public', 'evenements', 'auto');
       await mkdir(autoDir, { recursive: true });
-      const locale = (e) => { const f = path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`);
-        if (!existsSync(f)) return ''; const dst = path.join(autoDir, path.basename(f)); copyFileSync(f, dst); return `evenements/auto/${path.basename(f)}`; };
+      const { copieAffiche } = await import('./site.mjs');
+      // Lien Instagram changé ou expiré (403) : copie vérifiée de l'affiche officielle de CETTE soirée (décision du comité, 11/12/2026).
+      const locale = (e) => { let f = path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`);
+        if (!existsSync(f)) f = copieAffiche(e);
+        if (!f) return ''; const dst = path.join(autoDir, path.basename(f)); copyFileSync(f, dst); return `evenements/auto/${path.basename(f)}`; };
       const avecImage = chosen.filter((e) => e.image && !refus.includes(e)).map((e) => ({ ...e, image: locale(e) || hd(e.image) })).slice(0, 8);
       const villes = [...new Set(avecImage.map((e) => e.city).filter(Boolean))];
       // Titres calculés sur les dates RÉELLES des soirées gardées (jamais « cette semaine » pour des dates du mois).
@@ -1518,7 +1521,7 @@ function comptesCollab(soirees) {
 function feteDue(now) {
   const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit', hour: 'numeric', hourCycle: 'h23', year: 'numeric' }).formatToParts(now).map((x) => [x.type, x.value]));
   const jour = `${parts.month}-${parts.day}`;
-  const f = (config.fetes?.liste || []).find((x) => x.date === jour);
+  const f = (config.fetes?.liste || []).find((x) => x.date === jour && x.actif !== false); // carte retirée par le comité (11/12/2026)
   if (!f || config.fetes?.actif === false) return null;
   if (+parts.hour < (f.heure ?? 12) || +parts.hour > 22) return null;
   if (hist.some((h) => h.fete === `${f.id}-${parts.year}`)) return null; // déjà fait cette année

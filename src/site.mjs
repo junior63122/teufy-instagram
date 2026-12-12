@@ -526,6 +526,23 @@ export function jugerAffiche(e, lu = {}) {
 
 // Verdict d'une affiche pour les publications Instagram, sans aucun appel d'IA : affiche saisie par l'équipe, ou lue et
 // jugée conforme (cache du site), ou fournie par la billetterie / l'organisateur (jamais associée par la recherche web).
+// Index des copies d'affiches (décision du comité du 11/12/2026, question « affiches-expirees » : « Oui, si la copie est l'affiche
+// officielle de cette même soirée ») : les liens Instagram changent et expirent ; la copie vérifiée par le site est retrouvée par la
+// soirée (lien de la fiche et date, ou nom et date), pas seulement par l'adresse exacte de l'image.
+export const F_INDEX_AFFICHES = path.join(SITE, 'affiches', 'index.json');
+const nomCle = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+export const clesAffiche = (e = {}) => { const j = String(e.start || '').slice(0, 10); return [e.url ? `u|${e.url}|${j}` : '', e.name ? `n|${nomCle(e.name)}|${j}` : ''].filter(Boolean); };
+let INDEX_AFFICHES = null;
+function noterAffiche(e, fichier) {
+  if (!INDEX_AFFICHES) INDEX_AFFICHES = lire(F_INDEX_AFFICHES, {});
+  for (const k of clesAffiche(e)) INDEX_AFFICHES[k] = path.basename(fichier);
+  try { writeFileSync(F_INDEX_AFFICHES, JSON.stringify(INDEX_AFFICHES) + '\n'); } catch { /* index facultatif */ }
+}
+export function copieAffiche(e, { index = lire(F_INDEX_AFFICHES, {}), dossier = path.join(SITE, 'affiches') } = {}) {
+  for (const k of clesAffiche(e)) { const b = index[k]; if (b && /^[0-9a-f]{12}\.jpg$/.test(b) && existsSync(path.join(dossier, b))) return path.join(dossier, b); }
+  return '';
+}
+
 export function afficheFiable(e) {
   if (e.manuel) return true;
   const cache = lire(VERIF, {});
@@ -1294,7 +1311,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // Affiches Shotgun : version haute définition (l'adresse trouvée pointe souvent sur une vignette 384 px floue).
       const flou = existsSync(f) && /assets\.shotgun\.live/.test(e.image) && (Math.max(...(tailleJpeg(f) || [0])) < 900 || /q_[1-4]?\d[,/]/.test(e.image));
       if ((existsSync(f) && !flou) || (!locale && /^https?:\/\//.test(e.image) && await telecharger(hdShotgun(e.image), f)) || existsSync(f)) {
-        if (await verifier(e, f, cache)) { affiche = `site/affiches/${path.basename(f)}`; dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); }
+        if (await verifier(e, f, cache)) { affiche = `site/affiches/${path.basename(f)}`; noterAffiche(e, f); dims = tailleJpeg(f); webp(f, 480); webp(f, 800); webp(f, 1080); }
         else log(`Site : affiche écartée (ne correspond pas) pour « ${e.name} »`);
       }
     }

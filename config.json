@@ -359,7 +359,9 @@
     "titre": "Joyeux [Noël] 🎄",
     "sous": "Merci d'avoir fait la fête avec nous toute l'année.",
     "photo": "Magical Christmas party night on the French Riviera: snow gently falling, young friends laughing in Santa hats and ugly Christmas sweaters, a big decorated Christmas tree with warm lights, wrapped presents, red and white decorations, string lights on palm trees, festive and cosy, candid direct flash.",
-    "legende": "Joyeux Noël 🎄\n\nMerci d'avoir fait la fête avec nous toute l'année. Profitez bien, mangez trop, et gardez des forces : le Nouvel An arrive vite.\n\nTu fêtes ça où cette année ? 👇\n\n#TeufyParty #noel #joyeuxnoel #nice #cotedazur"
+    "legende": "Joyeux Noël 🎄\n\nMerci d'avoir fait la fête avec nous toute l'année. Profitez bien, mangez trop, et gardez des forces : le Nouvel An arrive vite.\n\nTu fêtes ça où cette année ? 👇\n\n#TeufyParty #noel #joyeuxnoel #nice #cotedazur",
+    "actif": false,
+    "_retire": "Décision du comité marketing (personnages simulés) du 11/12/2026, question « cartes-fetes » : « Les retirer » (cartes génériques sans soirée, test des 15 000 personnes)."
    },
    {
     "id": "reveillon",
@@ -369,7 +371,9 @@
     "titre": "Dernière nuit de l'[année] 🥂",
     "sous": "Ce soir, on finit {annee} en beauté. Sois prudent, rentre en sécurité.",
     "photo": "New Year's Eve party on the French Riviera: young friends in glamorous gold and black outfits counting down with sparklers, gold confetti raining, gold and silver balloons, glitter everywhere, fireworks exploding over the sea behind, candid direct flash.",
-    "legende": "Dernière nuit de {annee} 🥂\n\nCe soir, on termine l'année en beauté. Un conseil : prévois ton retour (navette, VTC, chauffeur désigné) et rentre en sécurité.\n\nTu passes le réveillon où ? 👇\n\n#TeufyParty #nouvelan #reveillon #nice #cotedazur"
+    "legende": "Dernière nuit de {annee} 🥂\n\nCe soir, on termine l'année en beauté. Un conseil : prévois ton retour (navette, VTC, chauffeur désigné) et rentre en sécurité.\n\nTu passes le réveillon où ? 👇\n\n#TeufyParty #nouvelan #reveillon #nice #cotedazur",
+    "actif": false,
+    "_retire": "Décision du comité marketing (personnages simulés) du 11/12/2026, question « cartes-fetes » : « Les retirer » (cartes génériques sans soirée, test des 15 000 personnes)."
    },
    {
     "id": "nouvelan",
@@ -379,7 +383,9 @@
     "titre": "Bonne année [{annee}] ✨",
     "sous": "Nouvelle année, nouvelles soirées. On a hâte de te retrouver.",
     "photo": "New Year's party on the French Riviera at midnight: friends hugging and cheering under a shower of gold confetti and streamers, party hats and gold balloons, fireworks in the sky, glitter, euphoric faces, candid direct flash.",
-    "legende": "Bonne année {annee} ✨\n\nNouvelle année, nouvelles soirées. Merci pour cette année incroyable à vos côtés.\n\nTa bonne résolution de soirée pour {annee} ? 👇\n\n#TeufyParty #bonneannee #nouvelan #nice #cotedazur"
+    "legende": "Bonne année {annee} ✨\n\nNouvelle année, nouvelles soirées. Merci pour cette année incroyable à vos côtés.\n\nTa bonne résolution de soirée pour {annee} ? 👇\n\n#TeufyParty #bonneannee #nouvelan #nice #cotedazur",
+    "actif": false,
+    "_retire": "Décision du comité marketing (personnages simulés) du 11/12/2026, question « cartes-fetes » : « Les retirer » (cartes génériques sans soirée, test des 15 000 personnes)."
    },
    {
     "id": "saintvalentin",
@@ -624,5 +630,6 @@
  "_planning_01_12_2026": "01/12/2026 (revue de croissance) : vendredi « commercial » → « techno » (commercial : 132 à 295 comptes touchés du 23 au 29/11, le plus faible ; le directeur : « les soirées tekno fonctionnent ») ; secours réordonnés par comptes touchés (src/secours.mjs) ; réel du samedi en vraies vidéos de soirée (28/11 : 1 058 comptes touchés, 2 à 4 fois les autres).",
  "_calendrier_refonte": "08/12/2026, refonte complète (directeur : « re imagine tout le système de publication » puis « à toi de voir ce qui est le mieux, re analyse tout ») : moins de posts, tous forts. Mesures : en 2025 l'équipe publiait 3 posts par semaine et touchait 4 000 à 7 000 comptes par semaine (1 450 par post) ; le robot en a publié 7 à 10 par semaine pour 3 100 à 5 500 comptes au total (340 par post) : publier plus ne donne pas plus de vues, chaque post se partage le public. Planning : mercredi petits prix, jeudi Tekno (1er et 3e) ou techno, vendredi liste à thème daté (Nouvel An en décembre), samedi réel en vraies vidéos s'il est prêt et validé, dimanche guide. Lundi et mardi : stories seulement. Reels de remplissage (tendance, viral) retirés : 158 à 314 comptes depuis le 23/11.",
  "_calendrier_reels_refonte": "08/12/2026 : reels de remplissage retirés (tendance 879 le 13/11 puis 314, 174 ; viral 158). Les réels sont de vrais montages préparés (media/posts-prets, validés), le samedi.",
- "_guide_retire": "08/12/2026 (directeur, guide « Où manger à 4 h » : « c'est nul, il n'y a aucun visuel des lieux, ça n'a aucun sens de juste mettre le nom sans le style de nourriture ; avant de poster, demande-toi si 15 000 personnes tombent dessus, est-ce que ça donne envie, est-ce que c'est pertinent ») : guide retiré du dimanche. 3 posts forts par semaine (mercredi, jeudi, vendredi) + réel du samedi s'il est validé, comme en 2025 (1 450 comptes par post). Le guide ne revient que si chaque adresse a une vraie photo du lieu et son type de cuisine (verrou dans src/run.mjs)."
+ "_guide_retire": "08/12/2026 (directeur, guide « Où manger à 4 h » : « c'est nul, il n'y a aucun visuel des lieux, ça n'a aucun sens de juste mettre le nom sans le style de nourriture ; avant de poster, demande-toi si 15 000 personnes tombent dessus, est-ce que ça donne envie, est-ce que c'est pertinent ») : guide retiré du dimanche. 3 posts forts par semaine (mercredi, jeudi, vendredi) + réel du samedi s'il est validé, comme en 2025 (1 450 comptes par post). Le guide ne revient que si chaque adresse a une vraie photo du lieu et son type de cuisine (verrou dans src/run.mjs).",
+ "_concours_rythme": "Décision du comité marketing (personnages simulés) du 11/12/2026, question « rythme-concours » : un concours toutes les deux semaines, seulement quand un organisateur offre de vraies places ; visuels toujours validés par le directeur avant publication."
 }
