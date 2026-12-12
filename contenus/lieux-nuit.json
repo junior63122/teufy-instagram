@@ -713,6 +713,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -720,6 +725,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -1360,24 +1366,10 @@
    "instagram": "",
    "site": "",
    "description": "Rooftop bar mentionné dans la liste des établissements de Saint‑Tropez.",
-   "soirees": [
-    "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31"
-   ],
+   "soirees": [],
    "stylesSoirees": [],
-   "prochaines": [
-    {
-     "id": "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31",
-     "nom": "Skyfall – Casino Royal New Year’s Eve 2027"
-    }
-   ],
-   "soirs": [
-    [
-     "2026-12-31",
-     "23:00",
-     "skyfall-casino-royal-new-year-s-eve-2027-2026-12-31",
-     "Skyfall – Casino Royal New Year’s Eve 2027"
-    ]
-   ],
+   "prochaines": [],
+   "soirs": [],
    "insta": null,
    "slug": "sky-bar-saint-tropez",
    "score": 0
