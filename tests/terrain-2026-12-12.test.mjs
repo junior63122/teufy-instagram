@@ -29,3 +29,15 @@ test('terrain 12/12 : soirée de la recherche web dans un lieu fermé à cette s
 test('terrain 12/12 : « Echoes From Morocco » (17/11 au Théâtre de Grasse, annoncé au 17/12 par nouvelle-vague.com) est retiré', () => {
   assert.ok(soireesRetirees().some((x) => /echoes-from-morocco/.test(x.url || '')));
 });
+
+test('terrain 12/12 : navigation (menu traduit, compteur accordé, Retour ferme le menu)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  assert.match(site, /\['faq\/', \{ zh: '常见问题', ar: 'الأسئلة الشائعة' \}\[lang\]/);
+  assert.match(site, /\['after\/', \{ zh: '派对后活动', ar: 'حفلات الأفتر' \}\[lang\]/);
+  assert.doesNotMatch(site, /aria-label="\$\{COMPTES_NAV\[d\]\} /, 'compteur du menu : « 1 soirées »');
+  assert.match(site, /COMPTES_NAV\[d\] === 1 \? t\.js\.soiree : lang === 'ar' \? soireesAr/);
+  assert.match(app, /history\.pushState\(\{ menu: 1 \}/);
+  assert.match(app, /addEventListener\('popstate', \(\) => history\.state\?\.menu \|\| fermerMenu\(\)\)/);
+});

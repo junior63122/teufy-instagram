@@ -3694,8 +3694,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // --- Navigation mobile : menu plein écran + barre d'onglets (Agenda, Ce soir, Chercher, Favoris, Menu) ---------
   const menu = document.getElementById('menu');
   let avantMenu = null;
-  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; document.documentElement.classList.remove('menu-ouvert'); if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus({ preventScroll: true }); };
-  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; document.documentElement.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus({ preventScroll: true }); };
+  // terrain 12/12 : le bouton Retour du téléphone ferme le menu plein écran au lieu de quitter la page
+  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; document.documentElement.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus({ preventScroll: true }); };
+  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; document.documentElement.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus({ preventScroll: true }); history.state?.menu || history.pushState({ menu: 1 }, ''); };
+  addEventListener('popstate', () => history.state?.menu || fermerMenu());
   qsa('[data-menu]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); if (menu.hidden) ouvrirMenu(); else fermerMenu(); }));
   menu?.querySelector('.menu-x').addEventListener('click', (e) => { e.preventDefault(); fermerMenu(); });
   menu?.addEventListener('click', (e) => { const a = e.target.closest('a'); if (a && a.hash && a.pathname === location.pathname && !a.hasAttribute('data-chercher')) fermerMenu(); });
