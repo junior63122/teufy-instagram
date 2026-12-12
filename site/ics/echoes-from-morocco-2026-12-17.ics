@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:echoes-from-morocco-2026-12-17@teufy
+DTSTAMP:20261212T072541Z
+DTSTART:20261217T190000Z
+DTEND:20261218T000000Z
+SUMMARY:« Echoes From Morocco »
+LOCATION:Théâtre de Grasse\, 2 Avenue Maximin Isnard 06130 Grasse\, Grass
+ e
+DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/echoes-from-morocc
+ o/\nVia Teufy @teufy_official
+URL:https://nouvelle-vague.com/evenement/echoes-from-morocco/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : « Echoes From Morocco »
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : « Echoes From Morocco »
+END:VALARM
+END:VEVENT
+END:VCALENDAR

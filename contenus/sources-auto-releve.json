@@ -1,135 +1,6 @@
 {
- "maj": "2026-12-11T15:14:20.348Z",
+ "maj": "2026-12-12T07:20:56.969Z",
  "evenements": [
-  {
-   "source": "source-auto",
-   "name": "JASON BROKERSS",
-   "start": "2026-12-11T19:00:00.000Z",
-   "end": "2026-12-11T19:00:00.000Z",
-   "venue": "Théâtre Lino Ventura",
-   "city": "Nice",
-   "address": "168 Bd de l'Ariane 06300 Nice",
-   "url": "https://nouvelle-vague.com/evenement/jason-brokerss/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "« La Serpent Verte »",
-   "start": "2026-12-11T19:00:00.000Z",
-   "end": "2026-12-11T19:00:00.000Z",
-   "venue": "Centre Culturel la Providence",
-   "city": "Nice",
-   "address": "8 Rue Saint-augustin 06300 Nice",
-   "url": "https://nouvelle-vague.com/evenement/la-serpent-verte/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "BRODINSKI",
-   "start": "2026-12-11T19:00:00.000Z",
-   "end": "2026-12-11T19:00:00.000Z",
-   "venue": "FRIGO 16",
-   "city": "Nice",
-   "address": "89 Route de Turin 06300 Nice",
-   "url": "https://nouvelle-vague.com/evenement/brodinski/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85,
-   "_lieu_source": "Frigo 16 – Le 109",
-   "site_lieu": "https://www.panda-events.com/evenement/halloween-inter-campus"
-  },
-  {
-   "source": "source-auto",
-   "name": "KEVIN SAURA GROUP",
-   "start": "2026-12-11T19:00:00.000Z",
-   "end": "2026-12-11T19:00:00.000Z",
-   "venue": "Le Dix-Huit",
-   "city": "Nice",
-   "address": "18 boulevard Carabacel 06000 Nice",
-   "url": "https://nouvelle-vague.com/evenement/kevin-saura-group/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85,
-   "site_lieu": "https://urls.fr/-pz-_D"
-  },
-  {
-   "source": "source-auto",
-   "name": "VIRAGES / NENIA IRA",
-   "start": "2026-12-11T19:30:00.000Z",
-   "end": "2026-12-11T19:30:00.000Z",
-   "venue": "Montrieux le Hameau",
-   "city": "Méounes-lès-Montrieux",
-   "address": "",
-   "url": "https://nouvelle-vague.com/evenement/virages-nenia-ira/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "AMAURY FILLIARD TRIO",
-   "start": "2026-12-11T20:00:00.000Z",
-   "end": "2026-12-11T20:00:00.000Z",
-   "venue": "MJC Picaud",
-   "city": "Cannes",
-   "address": "23 Av. du Dr Raymond Picaud 06400 Cannes",
-   "url": "https://nouvelle-vague.com/evenement/amaury-filliard-trio/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "artistes": [
-    "Organization"
-   ],
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
   {
    "source": "source-auto",
    "name": "THE DIRE STRAITS EXPERIENCE",
@@ -279,11 +150,161 @@
    "source_site": "nouvelle-vague.com",
    "source_auto": "https://nouvelle-vague.com/",
    "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Thursday Live Sessions : DIRTY DEEP",
+   "start": "2026-12-17T17:30:00.000Z",
+   "end": "2026-12-17T17:30:00.000Z",
+   "venue": "Grimaldi Forum",
+   "city": "Monaco",
+   "address": "10 Avenue Princesse Grace 98000 Monaco",
+   "url": "https://nouvelle-vague.com/evenement/thursday-live-sessions-dirty-deep/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "« Echoes From Morocco »",
+   "start": "2026-12-17T19:00:00.000Z",
+   "end": "2026-12-17T19:00:00.000Z",
+   "venue": "Théâtre de Grasse",
+   "city": "Grasse",
+   "address": "2 Avenue Maximin Isnard 06130 Grasse",
+   "url": "https://nouvelle-vague.com/evenement/echoes-from-morocco/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "KLT & ALICE CHAHBAZIAN",
+   "start": "2026-12-18T19:00:00.000Z",
+   "end": "2026-12-18T19:00:00.000Z",
+   "venue": "Lou Mesclun",
+   "city": "Nice",
+   "address": "",
+   "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "DAVID SUN",
+   "start": "2026-12-18T19:00:00.000Z",
+   "end": "2026-12-18T19:00:00.000Z",
+   "venue": "Stockfish",
+   "city": "Nice",
+   "address": "5 Avenue François Mitterrand 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/david-sun/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "FELIX RADU",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": "2026-12-18T19:30:00.000Z",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "address": "107 Route du Plan de la Tour 83120 Sainte-Maxime",
+   "url": "https://nouvelle-vague.com/evenement/felix-radu-2/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "STELLA PEEL, TESSINA & OLD SHIPS",
+   "start": "2026-12-19T19:30:00.000Z",
+   "end": "2026-12-19T19:30:00.000Z",
+   "venue": "Black Box",
+   "city": "Nice",
+   "address": "2 Pont René Coty 06300 Nice",
+   "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "ÉTIENNE DAHO",
+   "start": "2027-01-05T19:00:00.000Z",
+   "end": "2027-01-05T19:00:00.000Z",
+   "venue": "Anthéa",
+   "city": "Antibes",
+   "address": "260 avenue Jules Grec 06600 Antibes",
+   "url": "https://nouvelle-vague.com/evenement/etienne-daho/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Organization"
+   ],
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85,
+   "autres_dates": [
+    "2027-01-06T19:30:00.000Z"
+   ]
   }
  ],
  "sources": {
   "https://nouvelle-vague.com/": {
-   "soirees": 13
+   "soirees": 14
   }
  }
 }

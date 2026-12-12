@@ -7,6 +7,30 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (naho_club)",
+      "name": "Naho Club New Year’s Eve Party",
+      "start": "2026-12-31T21:30:00.000Z",
+      "venue": "116 Av. de Digne",
+      "city": "La Garde",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg0RqXBhEgS/",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "Le Naho Club t’invite à fêter la dernière nuit de 2026 à La Garde. Ouverture dès 22h30, le line‑up propose ___ozenn___ et Dezze Recital, deux artistes reconnus sur la scène électro locale. L’ambiance sera résolument club‑style, avec une piste qui promet de danser jusqu’au petit matin. Réserve ta place au 06 61 42 26 51 et prépare ta tenue la plus stylée pour accueillir 2027 en beauté.",
+      "public_cible": 1,
+      "confiance": 0.8,
+      "buzz": 0.7,
+      "buzz_raison": "NYE, line‑up local, forte interaction (268 likes, 3 commentaires) et date clé du week‑end.",
+      "accroche": "Clôture 2026 en mode festif avec ___ozenn___ & Dezze Recital au Naho Club !",
+      "instagram": [
+        "naho_club",
+        "dezze_recital"
+      ],
+      "par_le_lieu": true
+    },
+    {
+      "source": "web",
       "source_site": "ticketmaster.fr",
       "name": "Le Dix‑Huit – Rap & Pop‑Rock Night",
       "start": "2026-12-18T19:30:00.000Z",
@@ -91,59 +115,6 @@
       ],
       "url_verifiee": "https://www.instagram.com/p/DgzJGRTp7yu/",
       "lien_verifie": "https://www.instagram.com/p/DgzJGRTp7yu/"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Honey Club X Shafro - France Tour",
-      "start": "2026-12-11T22:59:00.000Z",
-      "venue": "Honey Club",
-      "city": "Juan-les-Pins",
-      "address": "",
-      "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/944710131_18113854847255127_5035287038178449710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MuVJVCts8MUQ7kNvwF6sBJG&_nc_oc=AdqfwIuc7_B_kUSsy60OA9KNNVy4A32tZN1rj37GTzZW7fbYnju13kkQcL640Dlzr10&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZEH-bwPo5iRshUI1H5UkpA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVnPznxqedJbBcqRyEktS759R3Z9fwDiUVal1zPb3aFqA&oe=6B1CF1D0",
-      "price": 10,
-      "tags": [
-        "afro",
-        "afrobeat",
-        "shatta",
-        "dancehall",
-        "Afro",
-        "Afrobeat",
-        "Shatta",
-        "House",
-        "Urbain"
-      ],
-      "description": "Le phénomène national Shafro fait escale au Honey Club pour une nuit explosive mêlant shatta caribéen, dancehall et afrobeats. Les DJs officiels de la tournée viennent enflammer le club pour faire danser les foules jusqu'à 05h00 du matin. Coup d'envoi dès 23h59 à Juan-les-Pins. Entrée club accessible à 10 euros avec contrôle de majorité.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.77,
-      "buzz_raison": "Tournée nationale Shafro très populaire chez les 18-25 ans.",
-      "accroche": "L'étape officielle du Shafro France Tour pose ses valises à Juan-les-Pins.",
-      "instagram": [
-        "honeyclub_juanlespins",
-        "honeyclubnice",
-        "honeyclubjuanlespins"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun",
-        "instagram"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-      "styles_web": true,
-      "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/951279960_18114093779255127_2480291942990550476_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qZqgC5U0WBEQ7kNvwE63PBM&_nc_oc=AdrhsMHph-laOlWRBeYOSy6Z5CkZ5eGygF632bgZ7-EUl9waFPEjXiVHcHxPldjyVnE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hKyJ0koopDBT0O5-_z0IjA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbhiZ-txGJ3Kzyb2a9LoTQBeWbeMa50h1Tuen8YYUIfA&oe=6B2176F8"
-      ]
     },
     {
       "source": "web",
@@ -427,104 +398,6 @@
     },
     {
       "source": "web",
-      "source_site": "ticketmaster.fr",
-      "name": "BRODINSKI (+ Tobhi TM & Friends / Lariate Club)",
-      "start": "2026-12-11T19:00:00.000Z",
-      "venue": "Le 109 - Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085",
-      "image": "https://assets.tmassets.fr/image/upload/v1785414458/mediaflows/event%20image%20final/a_669387.jpg",
-      "price": 15,
-      "tags": [
-        "électro",
-        "techno",
-        "dark techno",
-        "trap club",
-        "trap",
-        "Dark Techno",
-        "Trap",
-        "Hip-Hop",
-        "Électro",
-        "Techno",
-        "Electro",
-        "Rap US",
-        "Dark Club",
-        "Bass Music",
-        "dub",
-        "sound system",
-        "reggae",
-        "bass music",
-        "electro",
-        "club",
-        "Trap US",
-        "Electro Industrielle",
-        "hip-hop hybride",
-        "Dark Clubbing",
-        "Wave Atlanta",
-        "Electro Club",
-        "Dub",
-        "Reggae",
-        "Sound System Culture",
-        "Dancehall",
-        "trap wave",
-        "rap us",
-        "hip-hop",
-        "Rap américain",
-        "rap"
-      ],
-      "description": "Le Frigo 16 accueille Brodinski pour une soirée clubbing pointue autour de la release de l'album collectif Mono City. Le cofondateur du label Bromance partagera les platines avec Martynikefly, Tobhi.tm et les DJs du Lariate Club. Attends-toi à une rave hybride percutante mêlant techno sombre et trap club de 20h00 à 02h00. Les billets démarrent à 15 euros en tarif early bird avec bar et food sur place. Des navettes gratuites sont mises en place depuis le centre de Nice.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Pionnier de la fusion techno et rap en date club underground",
-      "accroche": "Brodinski et le Lariate Club fusionnent techno sombre et trap au Frigo 16.",
-      "instagram": [
-        "pandaevents",
-        "le109nice",
-        "miss_you_club"
-      ],
-      "offres": [
-        {
-          "plateforme": "ticketmaster.fr",
-          "url": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085",
-          "prix": 15
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/mungo-s-hifi-frigo-16",
-          "prix": 12.49
-        },
-        {
-          "plateforme": "infoconcert.com",
-          "url": "https://www.infoconcert.com/artiste/brodinski-40919/concerts.html",
-          "prix": 23.5
-        }
-      ],
-      "sources_sites": [
-        "ticketmaster.fr",
-        "provence-alpes-cotedazur.com",
-        "shotgun.live",
-        "le109.nice.fr",
-        "Panda Events",
-        "Shotgun Live",
-        "InfoConcert",
-        "instagram.com",
-        "Instagram – pandaevents06",
-        "Instagram"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true,
-      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085",
-      "offres_verifiees": [
-        "https://shotgun.live/events/mungo-s-hifi-frigo-16",
-        "https://www.infoconcert.com/artiste/brodinski-40919/concerts.html"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "Instagram – garecroisette",
       "name": "Platurne – New Year Techno Blast",
       "start": "2026-12-31T20:00:00.000Z",
@@ -592,82 +465,6 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram sowetolesprit",
-      "name": "Kompa Raboday",
-      "start": "2026-12-11T23:00:00.000Z",
-      "venue": "BOKA CLUB",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgnpO6lzQ83/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946668060_17986108140134913_2298054306490394047_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=qn_hCFOmgfMQ7kNvwE6O2ww&_nc_oc=AdqKxwKcrNbFAtkCoTEP9dFpQIV7hW9ul83uAQCxNcWzM9swNlhlkapEEccCzLDoi1E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iwNqVckOk84vNooL23PlzA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUY5YTQ9alMWei0Ajze6zxx7hcO-yfGDL_-8ZDSmsm_VQ&oe=6B1F4FBB",
-      "price": 10,
-      "tags": [
-        "kompa",
-        "afro",
-        "Kompa",
-        "Haïtien",
-        "dance"
-      ],
-      "description": "Le 12 décembre, le Boka Club de Toulon accueille la soirée Kompa Raboday. Aux platines, DJ BADBERONE et DJ KWAN te font voyager entre rythmes haïtiens et good vibes. L'entrée à 10 € inclut une consommation, alors prépare tes meilleurs pas de danse et viens faire vibrer la piste jusqu'au petit matin. Lieu : 3261 avenue de la Résistance, 83000 Toulon. Ouvert à partir de minuit, ambiance caliente garantie pour les 17‑30 ans.",
-      "public_cible": 1,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Première édition locale, DJ connus sur la scène haïtienne, date week‑end, post avec 7 commentaires.",
-      "accroche": "Kompa Raboday – la soirée caliente à ne pas manquer le 12 décembre à Toulon !",
-      "instagram": [
-        "sowetolesprit"
-      ],
-      "lien_verifie": "https://www.instagram.com/reel/DgnpO6lzQ83/",
-      "offres": [],
-      "sources_sites": [
-        "Instagram sowetolesprit",
-        "Instagram",
-        "instagram.com"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "images_autres": [
-        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/946668060_17986108140134913_2298054306490394047_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qn_hCFOmgfMQ7kNvwFQyB1B&_nc_oc=AdrNCKJpp-dwQV7Gy2hOk8Lb1CQljGv-QG-YGEYnWp8MTZb8RA-RkgjTRFJVJf1eJoU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BEWFu0f2fWzGvOaGGjPl3A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX2UtJeuT7aBoTQ1wiY4z94fvCNU4YpLO_qrO23u7TU2g&oe=6B1F87FB"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Bobhard 2",
-      "start": "2026-12-11T20:00:00.000Z",
-      "venue": "Factory – La Farlède",
-      "city": "La Farlède",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944738202_18121544312004295_1450352873355419922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ouwBbkb8_L8Q7kNvwGkAEjB&_nc_oc=AdoNhHCCch8xfiAtHwRSCXKvqMhe8VfrWjKFUqhwuS-24lCVzl9kC0UgeAttAsyyXWY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=O-eE2UED5nTOCMr17bJbPw&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
-      "price": 0,
-      "tags": [
-        "Techno",
-        "Hard‑style",
-        "techno",
-        "house"
-      ],
-      "description": "Le Factory à La Farlède s’enflamme le vendredi 11 décembre dès 21 h avec BOBHARD 2. Au programme : PSYKAZE, FRACTURE, ZERKO et KRXCH, des DJs locaux qui font vibrer la scène techno/house. L’entrée est gratuite, alors viens danser jusqu’à 1 h 30, prépare ton crew et profite d’une ambiance underground au cœur du Var. Dress‑code libre, ambiance festive garantie.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée techno gratuite avec PSYKAZE, FRACTURE, ZERKO et KRXCH.",
-      "instagram": [
-        "la_techno_toulonnaise"
-      ],
-      "buzz": 0.5,
-      "buzz_raison": "Première édition BOBHARD, line‑up local, entrée gratuite, vendredi soir, forte interaction Instagram.",
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-      "lien_verifie": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-      "offres": [],
-      "sources_sites": [
-        "instagram.com",
-        "Instagram"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "Instagram",
       "name": "Damn Peach X Café Toulonnais",
       "start": "2026-12-19T18:00:00.000Z",
@@ -702,84 +499,6 @@
         "Instagram",
         "instagram.com"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "Soirée étudiante Fac de Médecine – High club",
-      "start": "2026-12-11T22:00:00.000Z",
-      "venue": "High club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgpN1idMezd/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944730037_18117577187607553_3931861981922594563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=38L8lEbf_kYQ7kNvwH7EAsL&_nc_oc=AdoW3MJqeKx6latRxuvupTS1S52ntwzVuqxVULVS8Bn-LO1Z6RVfKxi6k4jg9W_ban0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZQUz9cJ7s4376F7q96MWug&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUCCynOxy2gHzhjNzJ3aZe0frOc3-CWZd5xbC6SF917Dg&oe=6B1D0290",
-      "price": 15,
-      "tags": [
-        "French Urban Rap",
-        "Hip-Hop",
-        "Électro"
-      ],
-      "description": "Fin de partiels oblige, les étudiants de Nice et des environs se rassemblent au High Club pour relâcher la pression avant les vacances. Les résidents mixeront les plus gros bangers électro, urbains et hits radio dans les différentes salles du club de la Promenade des Anglais. Début de la soirée à 23h59 pour faire la fête jusqu'à 05h00 du matin.",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.65,
-      "buzz_raison": "événement étudiant, lieu connu, entrée modérée",
-      "accroche": "Soirée étudiante Fac de Médecine à High club – French Urban Rap, entrée 15€",
-      "instagram": [
-        "highclubnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/agenda/soiree-etudiante/",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgpN1idMezd/",
-      "sources_sites": [
-        "instagram",
-        "highclub.fr"
-      ],
-      "offres_verifiees": [
-        "https://www.highclub.fr/agenda/soiree-etudiante/"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "L’Antre – Progressive Psytrance – SHAÏ HULUD",
-      "start": "2026-12-11T20:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dgpm07_ohMl/",
-      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=JpuV93xD5QQQ7kNvwELdB2u&_nc_oc=AdpXL-_j_oOArGGpSp05ywh3uRquVAynYlvPrrGiMHCzyn5cNo2SsOlQm4bL2gBOaKg&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4CubWdSNFt1hTXsYiSIArw&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQW5Znxlf58CfkFGNtf3z2DPjzIUL2e9OByMx5M9cVFUrw&oe=6B1E1F8C",
-      "price": 5,
-      "tags": [
-        "progressive psytrance",
-        "Progressive Psytrance",
-        "Progressive psytrance"
-      ],
-      "description": "Le vendredi 11 décembre, le before de L’Antre accueille SHAÏ HULUD, DJ de la scène électro niçoise, pour un set progressive psytrance hypnotique. Le club offre climatisation, lumière pro et son Martin Audio, garantissant une immersion totale. Les entrées sont à 5 € (Shotgun ou sur place). Pas de dress code imposé, ambiance intime et voyageuse, parfaite pour les fans de trance et les curieux de la scène locale.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.55,
-      "buzz_raison": "DJ local avec une petite communauté, post Instagram avec 10 likes, prix bas.",
-      "accroche": "SHAÏ HULUD t’emmène en voyage psytrance progressive ce vendredi 11 décembre.",
-      "instagram": [
-        "lantretechno"
-      ],
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/Dgpm07_ohMl/",
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "styles_web": true
     },
     {
       "source": "web",
@@ -918,33 +637,6 @@
     },
     {
       "source": "web",
-      "source_site": "https://www.instagram.com/p/DgnSczciNpA/",
-      "name": "BAD BITCH",
-      "start": "2026-12-11T22:00:00.000Z",
-      "venue": "116 Av. de Digne",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgnSczciNpA/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/949855233_18130090024917771_8269831283881970905_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Dc-_e52fcRUQ7kNvwEKxpo6&_nc_oc=AdqXMY-pfuZoT9QB9Fjs3n3lSA8Y2Ce965_AUgQ2T_s52WB1kaUJxcNa8UJ6Ty1Km88&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4VVrYhpsBZERLAKKxZKvWA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVSnyDTZcN4o2GZYDl3kXlyqO1I4FYzLHbXMmkyjBDQXQ&oe=6B1C53A9",
-      "price": null,
-      "tags": [
-        "rap",
-        "hip hop"
-      ],
-      "description": "Le vendredi 11 décembre, Naho Club lance une nouvelle édition de BAD BITCH. Ozenn et Dezze_recital animent le club avec un mix de rap et de beats entraînants. La soirée se tient à 116 Av. de Digne, La Garde, à partir de 23 h. L'ambiance est festive, la musique est urbaine, et l'entrée est libre. Préparez votre look et votre énergie pour une nuit de danse et de raps.",
-      "public_cible": 1,
-      "confiance": 0.6,
-      "buzz": 0.8,
-      "buzz_raison": "Line‑up d'artistes populaires, club bien connu, soirée urbaine.",
-      "accroche": "BAD BITCH, la soirée qui fait vibrer les rues de La Garde avec Ozenn et Dezze_recital.",
-      "instagram": [
-        "naho_club"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DgnSczciNpA/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Golden Vibes & Birthday Party",
@@ -977,72 +669,6 @@
         "instagram.com",
         "https://www.instagram.com/reel/DgnYGGOR548/"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Toulon Raclette Winter Festival – Soirée 1",
-      "start": "2026-12-11T19:00:00.000Z",
-      "venue": "Place de l’Équerre, Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgnik_NNP65/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/945605799_17973260292186470_5896285925463373325_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dwnQ83bcdCAQ7kNvwHr_fSX&_nc_oc=AdqtAuia-8d1NUt5A6fAFKcD4-HsBd7jxjBPTV_-tM2tQeeMzSv9zkAmUyxexqqoD5Y&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WC7RwN3D2rZFBNvOu_TgIw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVtt0KKhWDi0Qc8Aisxc3nK1DSHuvtB2LVemJqIcsBwAg&oe=6B1C4364",
-      "price": null,
-      "tags": [
-        "Gourmand",
-        "DJ Set",
-        "Thématique ski",
-        "After",
-        "Late Night",
-        "house",
-        "electro"
-      ],
-      "description": "Le 11 et 12 décembre, la Place de l’Équerre accueille le Toulon Raclette Winter Festival. Deux soirées gourmandes et festives, de 19 h à minuit, avec raclette, fromage fondant, DJ set de YANN‑S et DJ STIFF. L'ambiance est après‑ski, le dress code est ski‑style. L'entrée est libre, et l'événement est idéal pour les jeunes qui aiment la musique, la bonne bouffe et les soirées conviviales.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Raclette, fromage fondu et DJ set pour une soirée ski‑style en plein centre de Toulon.",
-      "instagram": [
-        "placedelequerreevents83"
-      ],
-      "offres": [],
-      "buzz": 0.7,
-      "buzz_raison": "Concept original, lieu central, musique house/électro, double soirée.",
-      "sources_sites": [
-        "instagram.com",
-        "https://www.instagram.com/p/Dgnik_NNP65/"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/Dgnik_NNP65/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Mama Shelter DJ Set",
-      "start": "2026-12-11T21:00:00.000Z",
-      "venue": "Mama Shelter Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "techno",
-        "house"
-      ],
-      "description": "Tous les vendredis soir, Mama Shelter Nice te propose des DJ Sets qui font vibrer la piste. L'ambiance club, le son électro et house, et le cadre stylé du boutique‑hotel créent la soirée idéale pour les 18‑30 ans. Pas de dress code imposé, l'entrée est libre mais prépare‑toi à danser jusqu'à tard. Vérifie les réseaux pour les éventuels invités spéciaux.",
-      "public_cible": 0.9,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "Événement récurrent, bonne visibilité locale, pas de tête d'affiche majeure.",
-      "accroche": "Des DJ Sets chaque vendredi pour danser jusqu'au bout de la nuit au cœur de Nice.",
-      "instagram": [
-        "mamashelternice"
-      ],
-      "offres": [],
-      "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
       "styles_web": true
     },
     {
@@ -1377,56 +1003,6 @@
         "https://provence-alpes-cotedazur.com/fiche/mungos-hi-fi-8016115/",
         "https://shotgun.live/events/mungo-s-hifi-frigo-16",
         "https://www.infoconcert.com/artiste/mungos-hifi-46132/concerts.html"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Tocardise 12/12 – Galingas",
-      "start": "2026-12-11T23:00:00.000Z",
-      "venue": "Lieu à confirmer (probable Antibes)",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgLCI7PiKMJ/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/923586602_17958071313300142_848146455055202650_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yOkImtKw0xIQ7kNvwHXHF74&_nc_oc=AdrPeLZ2nzN57knQqcAUwrudwth5h70YW_taRLU_CZhwqbZkoYUaMKDre38QJrqX810&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XteD1BvewWIk3FDHiuZXhQ&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQTi-DI1ZbKPv8tbXw7c7m0yoRsSERgPCIqmZT0Oz04GBQ&oe=6B0E13E9",
-      "price": null,
-      "tags": [
-        "techno",
-        "psy",
-        "hardtrance",
-        "techno progressive",
-        "trance",
-        "new‑rave"
-      ],
-      "description": "La Tocardise est la première soirée du nouveau concept lancé par Shotgun Live. Le club Le 109 accueillera une programmation progressive et trance, avec des DJs de la scène locale. La soirée débutera à minuit et promet une ambiance intense, idéale pour les amateurs de techno avancée. Le tarif n’est pas encore confirmé, mais le club est réputé pour ses soirées de qualité. La date est fixée au 12 décembre 2026.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Explosion énergétique de techno, psy et hardtrance le 12 déc.",
-      "instagram": [
-        "_lestocards_",
-        "shotgun_live",
-        "le109_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/cities/cote-d-azur/techno",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgLCI7PiKMJ/",
-      "buzz": 0.5,
-      "buzz_raison": "Nouveauté du format et réputation de Shotgun Live.",
-      "sources_sites": [
-        "instagram.com",
-        "Shotgun"
-      ],
-      "offres_verifiees": [
-        "https://shotgun.live/fr/cities/cote-d-azur/techno"
       ],
       "styles_web": true
     },
@@ -2377,55 +1953,6 @@
       "offres_verifiees": [
         "https://shotgun.live/en/events/modern-rave-2-yers-birthday-shlomo"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Nice | Char Bell | 11 December @ Casino De Beaulieu",
-      "start": "2026-12-11T20:00:00.000Z",
-      "venue": "Casino de Beaulieu",
-      "city": "Beaulieu-sur-Mer",
-      "address": "",
-      "url": "https://shotgun.live/events/nice-char-bell-11-december-casino-de-beaulieu",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/2E8F6B14-2AC5-4CEE-A057-D9CC90A082EF_vjhd8p.png",
-      "price": 19.99,
-      "tags": [
-        "arabic house",
-        "arabic pop",
-        "afro house",
-        "tech house",
-        "house",
-        "Arabic House",
-        "Afro House",
-        "Deep House"
-      ],
-      "description": "Le concept international Arabic House Night pose ses valises dans la somptueuse salle du Casino de Beaulieu. Le DJ et producteur Char Bell prend les commandes pour fusionner percussions orientales traditionnelles, afro house et beats électroniques contemporains. La jauge est limitée à 600 personnes de 21h à 02h. Billets dès 19,99 euros avec tenue soignée exigée.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Concept viral très demandé et cadre prestigieux du Casino de Beaulieu.",
-      "accroche": "L'Arabic House Night avec Char Bell dans le cadre magique du Casino de Beaulieu.",
-      "instagram": [
-        "glofadproduction",
-        "charbellmusic",
-        "casinodebeaulieu"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/nice-char-bell-11-december-casino-de-beaulieu",
-          "prix": 15
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun Live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/nice-char-bell-11-december-casino-de-beaulieu",
       "styles_web": true
     },
     {
@@ -3938,38 +3465,6 @@
     },
     {
       "source": "web",
-      "source_site": "eventbrite.fr",
-      "name": "Chilli No. 5 - 80s Après-Ski Christmas Party",
-      "start": "2026-12-11T18:00:00.000Z",
-      "venue": "Espaces 245 Sophia Antipolis",
-      "city": "Valbonne",
-      "address": "",
-      "url": "",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "années 80",
-        "pop-rock",
-        "rétro",
-        "dj set"
-      ],
-      "description": "",
-      "public_cible": 0.65,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Soirée à thème déjantée après-ski rétro gratuite avec DJ set.",
-      "accroche": "Thème festif 80s Après-Ski avec DJ set et cocktails pour fêter Noël en avance.",
-      "instagram": [
-        "chillino.5",
-        "espaces245"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "The First Talk Show — Cabaret Icônes 3",
       "start": "2026-12-12T18:30:00.000Z",
@@ -4261,39 +3756,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://nouvelle-vague.com/live/festival-vars-en-scene-2026/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "nouvelle-vague.com",
-      "via_veille": true,
-      "name": "Kevin Saura Group en concert",
-      "start": "2026-12-11T19:30:00.000Z",
-      "venue": "Le Dix-Huit",
-      "city": "Nice",
-      "address": "",
-      "url": "https://nouvelle-vague.com/live/kevin-saura-group-en-concert-a-nice/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Jazz",
-        "Groove"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.9,
-      "accroche": "Concert jazz fusion du quintette Kevin Saura Group au Dix-Huit à Nice.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "nouvelle-vague.com",
-          "url": "https://nouvelle-vague.com/live/kevin-saura-group-en-concert-a-nice/",
-          "prix": null
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://nouvelle-vague.com/live/kevin-saura-group-en-concert-a-nice/",
       "styles_web": true
     },
     {
@@ -4923,37 +4385,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "OKILEBO",
-      "start": "2026-12-12T01:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946193321_17942127312407529_2520883762766260106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JpuV93xD5QQQ7kNvwEDiCV9&_nc_oc=Adp4BVJMFLkYcNVirrfMyKCPTY2-Shdcz1WMFbWDdk05ZXWHaMgytUKAQIqvPQXSKT4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=h8tAH4Kww_56RRuuHbnCuQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUiI-WIxMEuKbJT7nUKyDGtXs8qCWeAhgXAM-qLtqCxCw&oe=6B1DAF0C",
-      "price": null,
-      "tags": [
-        "Techno Progressive",
-        "New Rave",
-        "Trance Progressive",
-        "Techno progressive",
-        "New rave",
-        "Trance progressive"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After techno progressive du 12 déc.",
-      "instagram": [
-        "lantretechno"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-      "offres": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "DJ K‑NET",
       "start": "2026-12-13T01:00:00.000Z",
       "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
@@ -5030,32 +4461,6 @@
       ],
       "styles_web": true,
       "lien_verifie": "https://www.prizmeconcept.com/billetterie"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Alonzo au Naya",
-      "start": "2026-12-11T21:00:00.000Z",
-      "venue": "Naya Club, 15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgsX5J5KQ0s/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "house",
-        "techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Alonzo fait son grand retour au Naya pour une soirée house le 11 décembre.",
-      "instagram": [
-        "cdr_cannes"
-      ],
-      "styles_web": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgsX5J5KQ0s/"
     },
     {
       "source": "web",
@@ -5329,32 +4734,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DRAG’S LEGACY – Maison CABARET",
-      "start": "2026-12-11T19:00:00.000Z",
-      "venue": "Swing Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "",
-      "image": "",
-      "price": null,
-      "tags": [
-        "drag",
-        "spectacle"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Show drag sans élimination, vote public",
-      "instagram": [
-        "le.swingnice"
-      ],
-      "styles_web": true,
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Girls Night Bringue",
       "start": "2027-01-01T23:00:00.000Z",
       "venue": "Bringue, Nice",
@@ -5404,33 +4783,7 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgzVuDDlSPm/",
       "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Le Choc Techno × Rap",
-      "start": "2026-12-11T19:00:00.000Z",
-      "venue": "Frigo 16, 89 route de Turin, 06300 Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dgw_moxtU4e/",
-      "image": "",
-      "price": 5,
-      "tags": [
-        "Techno",
-        "Rap"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Louisbrodinski & LariateClub au Frigo 16, 11 déc, 20h‑02h.",
-      "instagram": [
-        "frigo.16"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/Dgw_moxtU4e/",
-      "lien_verifie": "https://www.instagram.com/reel/Dgw_moxtU4e/"
     }
-  ]
+  ],
+  "maj_instagram": "2026-12-12T07:18:07.482Z"
 }

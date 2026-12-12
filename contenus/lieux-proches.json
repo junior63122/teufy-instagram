@@ -11254,5 +11254,56 @@
    "nom": "",
    "m": 227
   }
+ },
+ "43.72306,7.28957": {
+  "le": "2026-12-12T07:24:07.071Z",
+  "parkings": [
+   {
+    "nom": "Parking AnimaNice",
+    "type": "",
+    "payant": null,
+    "m": 15
+   },
+   {
+    "nom": "Accès parking",
+    "type": "",
+    "payant": null,
+    "m": 51
+   },
+   {
+    "nom": "Parcazur Pont-Michel",
+    "type": "surface",
+    "payant": true,
+    "m": 128
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Ancien Octroi",
+    "type": "bus",
+    "m": 2,
+    "lignes": ""
+   },
+   {
+    "nom": "Pont Michel",
+    "type": "bus",
+    "m": 57,
+    "lignes": ""
+   },
+   {
+    "nom": "Pont Michel",
+    "type": "tram",
+    "m": 103,
+    "lignes": ""
+   },
+   {
+    "nom": "Nice Pont Michel",
+    "type": "train",
+    "m": 173,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

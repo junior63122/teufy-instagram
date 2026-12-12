@@ -1,16 +1,7 @@
 {
- "le": "2026-12-11T23:22:41.498Z",
- "total": 75,
+ "le": "2026-12-12T07:18:07.482Z",
+ "total": 74,
  "sans_image": [
-  {
-   "id": "amaury-filliard-trio-2026-12-11",
-   "nom": "AMAURY FILLIARD TRIO",
-   "jour": "2026-12-11",
-   "lieu": "MJC Picaud",
-   "ville": "Cannes",
-   "instagram": "",
-   "url": "https://nouvelle-vague.com/evenement/amaury-filliard-trio/"
-  },
   {
    "id": "the-dire-straits-experience-2026-12-12",
    "nom": "THE DIRE STRAITS EXPERIENCE",
@@ -66,6 +57,15 @@
    "url": "https://shotgun.live/fr/events/ben-carter"
   },
   {
+   "id": "echoes-from-morocco-2026-12-17",
+   "nom": "« Echoes From Morocco »",
+   "jour": "2026-12-17",
+   "lieu": "Théâtre de Grasse",
+   "ville": "Grasse",
+   "instagram": "theatredegrasse",
+   "url": "https://nouvelle-vague.com/evenement/echoes-from-morocco/"
+  },
+  {
    "id": "julien-brunetaud-invite-victor-puertas-2026-12-17",
    "nom": "Julien Brunetaud invite Victor Puertas",
    "jour": "2026-12-17",
@@ -73,6 +73,24 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://letelegraphe.org/fr/agenda/1148/jb-victor"
+  },
+  {
+   "id": "klt-et-alice-chahbazian-2026-12-18",
+   "nom": "KLT & ALICE CHAHBAZIAN",
+   "jour": "2026-12-18",
+   "lieu": "Lou Mesclun",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/"
+  },
+  {
+   "id": "felix-radu-2026-12-18",
+   "nom": "FELIX RADU",
+   "jour": "2026-12-18",
+   "lieu": "Le Carré Sainte-Maxime",
+   "ville": "Sainte-Maxime",
+   "instagram": "",
+   "url": "https://nouvelle-vague.com/evenement/felix-radu-2/"
   },
   {
    "id": "le-dix-huit-rap-et-pop-rock-night-2026-12-18",
@@ -102,6 +120,15 @@
    "url": "https://my.weezevent.com/la-grande-vadrouille"
   },
   {
+   "id": "stella-peel-tessina-et-old-ships-2026-12-19",
+   "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
+   "jour": "2026-12-19",
+   "lieu": "Black Box",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/"
+  },
+  {
    "id": "les-bonnes-franquettes-christmas-2026-12-19",
    "nom": "Les Bonnes Franquettes - Christmas",
    "jour": "2026-12-19",
@@ -120,15 +147,6 @@
    "url": "https://shotgun.live/fr/events/santa-s-house-party"
   },
   {
-   "id": "reveillon-du-nouvel-an-2026-12-31",
-   "nom": "Réveillon du Nouvel An",
-   "jour": "2026-12-31",
-   "lieu": "Magnolia Café",
-   "ville": "Nice",
-   "instagram": "magnoliacafenice",
-   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
-  },
-  {
    "id": "aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31",
    "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
    "jour": "2026-12-31",
@@ -138,6 +156,15 @@
    "url": ""
   },
   {
+   "id": "reveillon-du-nouvel-an-2026-12-31",
+   "nom": "Reveillon du nouvel an",
+   "jour": "2026-12-31",
+   "lieu": "Le Brulat",
+   "ville": "Le Castellet",
+   "instagram": "magnoliacafenice",
+   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
+  },
+  {
    "id": "new-year-s-eve-twiga-monte-carlo-2026-12-31",
    "nom": "New Year’s Eve · Twiga Monte-Carlo",
    "jour": "2026-12-31",
@@ -145,6 +172,15 @@
    "ville": "Monaco",
    "instagram": "twigamontecarlo",
    "url": "https://www.instagram.com/reel/DgvO6EQIusl/"
+  },
+  {
+   "id": "etienne-daho-2027-01-05",
+   "nom": "ÉTIENNE DAHO",
+   "jour": "2027-01-05",
+   "lieu": "Anthéa",
+   "ville": "Antibes",
+   "instagram": "",
+   "url": "https://nouvelle-vague.com/evenement/etienne-daho/"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
