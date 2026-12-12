@@ -15,8 +15,14 @@ const B = process.env.BASE || 'http://localhost:8765/';
   await p.goto(B, { waitUntil: 'networkidle' });
   await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('%'); await p.waitForTimeout(800);
   ok('Recherche « % » ne montre plus tout', (await visibles()) === 0, String(await visibles()));
-  await p.goto(B + 'en/', { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('this weekend techno'); await p.waitForTimeout(900);
-  ok('EN « this weekend techno » comprend', (await visibles()) > 1, `${await visibles()} résultats`);
+  // 12/12/2026 : indépendant des soirées du moment : « this weekend techno » = les soirées de « this weekend » qui sont aussi dans
+  // « techno » (ni plus ni moins), et autant qu'en français (« ce week-end techno »).
+  { const ids = async (url, q) => { await p.goto(B + url, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill(q); await p.waitForTimeout(900);
+      return p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).map((c) => c.dataset.id)); };
+    const we = await ids('en/', 'this weekend'), te = await ids('en/', 'techno'), both = await ids('en/', 'this weekend techno'), fr = await ids('', 'ce week-end techno');
+    const attendu = we.filter((x) => te.includes(x));
+    ok('EN « this weekend techno » comprend (week-end ET techno, comme en français)', we.length > 0 && both.length === attendu.length && both.every((x) => attendu.includes(x)) && fr.length === both.length,
+      `${both.length} résultat(s), attendu ${attendu.length} (week-end ${we.length}, techno ${te.length}, français ${fr.length})`); }
   // 02/12/2026 (contrôle terrain) : « nisse » (2 fautes) donnait 0 résultat ; la ville la plus proche est maintenant comprise.
   await p.goto(B, { waitUntil: 'networkidle' }); await p.locator('.filtres .recherche input, .hero-recherche input').first().fill('nisse'); await p.waitForTimeout(900);
   { const n = await visibles(); const nice = await p.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).every((c) => /nice/i.test(c.dataset.ville || c.dataset.villeNom || c.dataset.q || '')));
@@ -52,11 +58,13 @@ const B = process.env.BASE || 'http://localhost:8765/';
   ok('Aucun bouton « Billets » vers Google ou Instagram (accueil)', mauvais === 0, String(mauvais));
   // 26/11/2026 (directeur) : l'accueil disait 10 soirées ce soir, la page Ce soir 1 (ville gardée d'une visite précédente).
   { const c = await b.newContext({ viewport: { width: 1280, height: 800 } }); await c.addInitScript(() => { try { localStorage.setItem('teufy-jc', JSON.stringify({ r: '', v: 'cannes' })); } catch {} });
-    const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' });
-    const nAcc = await x.evaluate(() => [...document.querySelectorAll('#ce-soir .carte')].filter((k) => !k.hidden).length);
+    // 12/12/2026 : le bloc « Ce soir » de l'accueil n'existe plus (refonte, commit 7137b04f447) : c'est la pastille « Ce soir » du menu
+    // de l'accueil qui annonce le nombre ; elle doit être celui de la page Ce soir.
+    const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(300);
+    const nAcc = await x.evaluate(() => +(document.querySelector('.nav a[href$="ce-soir/"] .nb-notif')?.textContent || 0));
     await x.goto(B + 'ce-soir/', { waitUntil: 'networkidle' }); await x.waitForTimeout(300);
     const nPage = await x.evaluate(() => [...document.querySelectorAll('.ce-soir-liste .carte')].filter((k) => !k.hidden && !k.classList.contains('hors-ville')).length);
-    ok('Ce soir : même nombre de soirées sur l\'accueil et sur la page Ce soir (ancienne ville choisie ignorée)', nAcc === nPage, `${nAcc} / ${nPage}`); await c.close(); }
+    ok('Ce soir : même nombre de soirées sur l\'accueil (pastille du menu) et sur la page Ce soir (ancienne ville choisie ignorée)', nAcc === nPage, `${nAcc} / ${nPage}`); await c.close(); }
   // 27/11/2026 (audit d'accessibilité) : la feuille des filtres sur téléphone a un nom, garde le focus et se ferme avec Échap.
   { const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' });
     await x.evaluate(() => { const f = document.querySelector('.flottant'); if (f) { f.hidden = false; f.querySelector('button').click(); } }); await x.waitForTimeout(400);
@@ -111,6 +119,65 @@ const B = process.env.BASE || 'http://localhost:8765/';
   { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(500);
     const r = await x.evaluate(() => { const bt = document.querySelector('.bandeau-zone>.arret-decor'); if (!bt) return null; const ref = (document.querySelector('main .liste') || document.querySelector('header')).getBoundingClientRect(); return { b: Math.round(bt.getBoundingClientRect().right), c: Math.round(ref.right) }; });
     ok('Bouton du décor de saison dans la colonne de contenu (ordinateur)', !r || r.b <= r.c + 2, r ? `bouton ${r.b} px, colonne ${r.c} px` : 'pas de bouton'); await c.close(); }
+  // 12/12/2026 (contrôle terrain, lot A) : un scénario par défaut confirmé.
+  { const nuit = new Date(); nuit.setUTCHours(1, 0, 0, 0); if (nuit < new Date()) nuit.setUTCDate(nuit.getUTCDate() + 1); // 2 h à Paris
+    const soir = new Date(nuit.getTime() - 2.5 * 3600e3); // 23 h 30 à Paris
+    const ouvrir = async (url, { geo, w = 390, heure, init } = {}) => { const c = await b.newContext({ viewport: { width: w, height: 900 }, timezoneId: 'Europe/Paris', ...(geo ? { geolocation: { latitude: geo[0], longitude: geo[1] }, permissions: ['geolocation'] } : {}) });
+      const x = await c.newPage(); if (init) await x.addInitScript(init); if (heure) await x.clock.install({ time: heure }); await x.goto(B + url, { waitUntil: 'networkidle' }); await x.waitForTimeout(400); return [c, x]; };
+    // 1. « Près de moi » depuis Cannes : les fiches visibles sont les plus proches (aucune cachée plus proche qu'une visible).
+    for (const [nom, geo, w] of [['Cannes', [43.5513, 7.0128], 390], ['Monaco', [43.7396, 7.427], 1440]]) {
+      const [c, x] = await ouvrir('ce-soir/', { geo, w, heure: soir });
+      await x.evaluate(() => document.querySelector('[data-pres]')?.click()); await x.waitForTimeout(1500);
+      const r = await x.evaluate(() => { const l = [...document.querySelectorAll('#lieux-ce-soir > .fiche-lieu')].filter((y) => !y.hidden && y.dataset.dist != null);
+        const vis = l.filter((y) => !y.classList.contains('en-trop')).map((y) => +y.dataset.dist), cach = l.filter((y) => y.classList.contains('en-trop')).map((y) => +y.dataset.dist);
+        return { n: vis.length, max: Math.max(0, ...vis), min: cach.length ? Math.min(...cach) : Infinity }; });
+      ok(`Ce soir, « Près de moi » depuis ${nom} : les lieux visibles sont les plus proches`, r.n > 0 && r.max <= r.min, `${r.n} visibles jusqu'à ${r.max} m, premier caché à ${r.min} m`); await c.close(); }
+    // 2. Filtre ville en grand écran : aucune soirée d'une autre ville affichée.
+    { const [c, x] = await ouvrir('ce-soir/', { w: 1440, heure: soir });
+      const n = await x.evaluate(async () => { const v = [...document.querySelectorAll('.jc-villes [data-jc-ville]')].find((y) => y.dataset.jcVille === 'monaco') || [...document.querySelectorAll('.jc-villes [data-jc-ville]')].find((y) => y.dataset.jcVille); v?.click(); await new Promise((r) => setTimeout(r, 500));
+        return [...document.querySelectorAll('.ce-soir-liste .carte.hors-ville')].filter((k) => getComputedStyle(k).display !== 'none').length; });
+      ok('Ce soir, ville choisie (1440 px) : aucune soirée d\'une autre ville affichée', n === 0, `${n} carte(s) d'autres villes visibles`);
+      // 5. « les boîtes et bars ouverts sont juste en dessous » seulement s'il y en a d'ouverts dans la ville.
+      const faux = await x.evaluate(async () => { const r = []; for (const bt of [...document.querySelectorAll('.jc-villes [data-jc-ville]')].filter((y) => y.dataset.jcVille)) { bt.click(); await new Promise((z) => setTimeout(z, 60));
+          const p = document.querySelector('[data-soir-ville-vide]'); if (!p || p.hidden || !/juste en dessous/.test(p.textContent)) continue;
+          const v = bt.dataset.jcVille, ouv = [...document.querySelectorAll('#lieux-ce-soir .fiche-lieu')].filter((l) => l.dataset.ville === v && ['ouvert', 'soiree', 'bientot'].includes(l.dataset.statut)).length; if (!ouv) r.push(v); } return r; });
+      ok('Ce soir : « boîtes et bars ouverts juste en dessous » jamais dans une ville sans boîte ni bar ouvert', !faux.length, faux.join(', '));
+      // 10. « Ouverture non garantie » jamais sous « Fermés ce soir ».
+      const mal = await x.evaluate(async () => { document.querySelector('.jc-villes [data-jc-ville=""]')?.click(); document.querySelector('.voir-fermes')?.click(); await new Promise((r) => setTimeout(r, 500));
+        const h = [...document.querySelectorAll('.lieux-fermes > h3')].find((y) => /Fermés ce soir/.test(y.textContent)); const g = h?.nextElementSibling;
+        return g ? [...g.querySelectorAll('.fiche-lieu')].filter((l) => /non garantie/.test(l.querySelector('.lieu-statut')?.textContent || '')).map((l) => l.querySelector('h3')?.textContent.trim()) : []; });
+      ok('Ce soir : « ouverture non garantie » jamais rangé sous « Fermés ce soir »', !mal.length, mal.join(', '));
+      // 11. Puces des rubriques : seulement les adresses ouvertes ce soir.
+      const puce = await x.evaluate(() => { const b0 = document.querySelector('.jc-rubriques [data-rubrique="manger-tard"] .jc-n'); const n = +(b0?.textContent || 0);
+        const ouv = [...document.querySelectorAll('section#manger-tard .fiche-lieu')].filter((l) => ['ouvert', 'soiree', 'bientot'].includes(l.dataset.statut)).length; return { n, ouv, present: !!b0 }; });
+      ok('Ce soir : puce « Manger après » = adresses ouvertes ce soir', !puce.present || puce.n === puce.ouv, `${puce.n} / ${puce.ouv} ouvertes`); await c.close(); }
+    // 3. Favori d'une soirée en ligne venue d'une autre page : jamais « n'est plus au programme ».
+    { const [c, x] = await ouvrir('soirees-nice/', { w: 1440 });
+      const id = await x.evaluate(async () => { const ici = new Set([...document.querySelectorAll('.carte[data-id]')].map((k) => k.dataset.id)); const idx = await (await fetch('../site/recherche-soirees.json')).json(); return idx.map((o) => o.u).find((u) => u && !ici.has(u)); });
+      if (id) { await x.evaluate((i) => localStorage.setItem('teufy-favoris', JSON.stringify([i])), id); await x.reload({ waitUntil: 'networkidle' });
+        const t = await x.evaluate(async () => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); document.querySelector('button[data-v="favoris"]')?.click(); await new Promise((r) => setTimeout(r, 1500)); return document.querySelector('.fav-ailleurs')?.textContent || ''; });
+        ok('Favori en ligne venu d\'une autre page : listé, jamais « n\'est plus au programme »', t && !/plus au programme/.test(t), t.slice(0, 120)); }
+      await c.close(); }
+    // 4. et 14. Distances : rien de précis sur une position approximative ; format de la langue en anglais.
+    { const [c, x] = await ouvrir('en/ce-soir/', { geo: [43.6965, 7.271], heure: soir });
+      const r = await x.evaluate(async () => { document.querySelector('[data-pres]')?.click(); await new Promise((z) => setTimeout(z, 1500));
+        return { approx: [...document.querySelectorAll('[data-approx] .dist-moi')].filter((s) => /\d/.test(s.textContent)).map((s) => s.textContent), virgule: [...document.querySelectorAll('.dist-moi')].filter((s) => /\d,\d/.test(s.textContent)).map((s) => s.textContent) }; });
+      ok('Près de moi : aucune distance chiffrée sur une position approximative', !r.approx.length, r.approx.slice(0, 4).join(', '));
+      ok('Près de moi en anglais : distances au point décimal', !r.virgule.length, r.virgule.slice(0, 4).join(', ')); await c.close(); }
+    // 12. et 15. À 2 h : plus de soirée finie dans Ce soir ; les compteurs de l'accueil suivent l'agenda.
+    { const [c, x] = await ouvrir('ce-soir/', { w: 1440, heure: nuit });
+      const finies = await x.evaluate(() => [...document.querySelectorAll('.ce-soir-liste .carte')].filter((k) => !k.hidden && k.dataset.fin && Date.parse(k.dataset.fin) <= Date.now()).map((k) => k.querySelector('h3')?.textContent.trim()));
+      ok('Ce soir à 2 h : aucune soirée dont la fin est passée', !finies.length, finies.join(', '));
+      await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(400);
+      const r = await x.evaluate(() => ({ hero: +((document.querySelector('[data-nb-avenir]')?.textContent || '').match(/\d+/)?.[0] || -1), nav: +(document.querySelector('a[href="#agenda"] .nb-nav, a[href$="#agenda"] .nb-nav')?.textContent || -1),
+        agenda: +((document.querySelector('.nb-res')?.dataset.base || document.querySelector('.nb-res')?.textContent || '').match(/\d+/)?.[0] || -2) }));
+      ok('Accueil à 2 h : « N soirées à venir » et le menu = le compteur de l\'agenda', r.hero === r.agenda && r.nav === r.agenda, JSON.stringify(r)); await c.close(); }
+    // 13. Recherche : « drum and bass » trouve les mêmes soirées que « drum & bass ».
+    { const [c, x] = await ouvrir('', { w: 1440 });
+      const res = async (q) => { await x.locator('.filtres .recherche input, .hero-recherche input').first().fill(q); await x.waitForTimeout(900); return x.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((k) => k.offsetParent).map((k) => k.dataset.id).sort().join(',')); };
+      const a1 = await res('drum & bass'), a2 = await res('drum and bass');
+      ok('Recherche « drum and bass » = « drum & bass »', a1 === a2, `${a1.split(',').filter(Boolean).length} / ${a2.split(',').filter(Boolean).length}`); await c.close(); }
+  }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

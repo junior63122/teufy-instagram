@@ -17,6 +17,11 @@ function jours(txt) {
   return set;
 }
 
+// Contrôle terrain du 12/12/2026 (My Sweet Alep, Hyères : « Mo-Sa 11:30-15:00,21:00-18:30 », affiché « ouvert jusqu'à 18h30 » à 2 h) :
+// un créneau qui finit avant de commencer et dont la fin n'est pas dans la nuit (7 h ou après) est une coquille quand il durerait
+// plus de 20 h (« 21:00-18:30 » = 21 h 30 d'affilée) ; « 23:00-07:00 » (after) et « 19:00-12:00 » (ouvert 19 h-midi) restent valables.
+export const FIN_DE_NUIT = 7 * 60;
+export const plageIncoherente = (de, a) => a < de && a >= FIN_DE_NUIT && a + 1440 - de > 20 * 60;
 /** Plages par jour (1 = lundi) en minutes depuis minuit du jour d'ouverture ({ de, a }, a > 1440 si après minuit). */
 export function lireOSM(oh) {
   const s = String(oh || '').trim();
@@ -39,6 +44,7 @@ export function lireOSM(oh) {
       if (!t) return null; // jours fériés, mois, semaines, textes libres : on ne devine pas
       let de = min(t[1], t[2]), a = min(t[3], t[4]);
       if (a === 1439) a = 1440; // « 23:59 » = minuit (jamais affiché 23h59)
+      if (plageIncoherente(de, a)) return null; // coquille (« 21:00-18:30 ») : on ne devine pas, aucun horaire
       if (a <= de) a += 1440;
       plages.push({ de, a });
     }

@@ -43,7 +43,8 @@ test('panel23 1 : la couche et la page après Entrée passent par le MÊME moteu
   assert.doesNotMatch(interp, /for \(const \[f, dico\] of Object\.entries\(SYN\)\)/, 'plus de seconde lecture dans la page');
   assert.match(app, /(?:const|let) soirees = soireesCouche\(SOIREES_IDX \|\| \[\], norm\(brut\), ctxSoirees\(\)\);/);
   assert.match(app, /trouveTexte, unSeulMot: \(x\) => motsUtiles\(x\)\.filter\(\(m\) => !court\(m\)\)\.length === 1/, 'même texte tolérant aux fautes que les cartes');
-  assert.match(app, /return quandOk\(\{ j: c\.dataset\.jour, m: c\.dataset\.moment, d: debut\(c\) \}, etat, ctxQuand\);/, 'même règle de moment');
+  // terrain 12/12/2026 : + la fin connue (e : spectacle, fin publiée), même champ que l'index de la couche
+  assert.match(app, /return quandOk\(\{ j: c\.dataset\.jour, m: c\.dataset\.moment, d: debut\(c\)(?:, \.\.\.\(c\.dataset\.fin \? \{ e: finC\(c\) \} : \{\}\))? \}, etat, ctxQuand\);/, 'même règle de moment');
   // Les 2 chemins sur une liste de phrases : la couche montre les premières soirées de l'ensemble que la page affiche.
   for (const q of ['shatta', 'soiree gratuite', 'soiree gratuite a nice ce week-end', 'soiree etudiante jeudi', 'brodinsky', 'entre 10 et 20 euros', 'techno sabato', 'fiesta gratis', 'rap nice']) {
     const page = A.chercherSoireesRech(ITEMS, q, CTX).liste, couche = A.soireesCouche(ITEMS, q, { ...CTX, max: 50 });

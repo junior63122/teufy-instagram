@@ -603,6 +603,8 @@ for (const l of LANGUES) Object.assign(TXT[l], PLUS_P6[l]);
 // Contrôle terrain du 09/12/2026 (/en/avantages/ : « Montre Teufy, c'est tout » traduit par « Teufy is all about it. », contresens ;
 // titre « Teufy perks » mais en-tête « Teufy Benefits ») : traductions écrites à la main, prioritaires sur le cache du robot.
 export const TRAD_FIXES = {
+  // Contrôle terrain du 12/12/2026 : ville où des boîtes ou bars sont recensés mais aucun n'est ouvert ce soir (page Ce soir).
+  ' : aucune boîte ni aucun bar ouvert ici ce soir, choisis une ville voisine.': { en: ': no club or bar open here tonight, pick a nearby town.', it: ': nessun locale o bar aperto qui stasera, scegli una città vicina.', es: ': ningún club ni bar abierto aquí esta noche, elige una ciudad cercana.', zh: '：今晚这里没有营业的夜店或酒吧，请选择附近的城市。', ar: ': لا يوجد ملهى أو بار مفتوح هنا الليلة، اختر مدينة قريبة.' },
   Service: { en: 'Service', it: 'Servizio', es: 'Servicio', zh: '服务', ar: 'خدمة' }, // panel tour 30 : catégorie de la vitrine des partenaires
   // Panel tour 30 (lot données) : badge « Partenaire » d'un organisateur sur la fiche de sa soirée (même tournure que celui des lieux).
   'Organisateur partenaire de Teufy : ça ne change ni le classement ni les informations affichées.': { en: 'Teufy partner organizer: this changes neither the ranking nor the information shown.', it: 'Organizzatore partner di Teufy: non cambia né la classifica né le informazioni mostrate.', es: 'Organizador socio de Teufy: no cambia ni la clasificación ni la información mostrada.', zh: 'Teufy 合作组织者：不影响排名，也不影响显示的信息。', ar: 'منظم شريك لتيوفي: لا يغيّر ذلك الترتيب ولا المعلومات المعروضة.' },
