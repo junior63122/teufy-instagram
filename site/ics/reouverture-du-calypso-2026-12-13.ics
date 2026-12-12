@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reouverture-du-calypso-2026-12-13@teufy
+DTSTAMP:20261212T082009Z
+DTSTART:20261213T190000Z
+DTEND:20261214T000000Z
+SUMMARY:Réouverture du Calypso
+LOCATION:Calypso\, Fréjus-Plage
+DESCRIPTION:Le Calypso rouvre ses portes le 13 décembre\, ouvert 7 j/7
+  pour danser jusqu’au bout de la nuit.\nInfos : https://www.instagram.co
+ m/p/Dg1t_QxDcXY/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/Dg1t_QxDcXY/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Réouverture du Calypso
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Réouverture du Calypso
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Réouverture du Calypso",
+      "start": "2026-12-13T19:00:00.000Z",
+      "venue": "Calypso",
+      "city": "Fréjus-Plage",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg1t_QxDcXY/",
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945621391_18662957692044385_40198276233302381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JVaHE93FjOUQ7kNvwE4vU7w&_nc_oc=AdrVw_wyv69QMntmtysefc6L-EMOYsymntLHd0ewJnq_ZqzIeFkDa28EPKBX46jwyEI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TNx6xn78jFXS-4f0Wf3HHA&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
+      "price": 0,
+      "tags": [
+        "house",
+        "techno",
+        "electro"
+      ],
+      "description": "Le Calypso de Fréjus-Plage réouvre ses portes le dimanche 13 décembre et, pour la première fois, il sera ouvert tous les soirs de l’année. Attends‑toi à des soirées à thème, des DJ sets électro, house et techno, et à une ambiance festive qui dure jusqu’au petit matin. L’entrée est gratuite, alors viens seul ou entre potes, prépare ton meilleur look et profite d’un dancefloor qui ne dort jamais. Le lieu se situe au 320 rue Louis Pasteur, à deux pas de la plage, idéal pour prolonger la soirée en bord de mer.",
+      "public_cible": 0.9,
+      "confiance": 0.85,
+      "buzz": 0.6,
+      "buzz_raison": "Réouverture officielle, ouverture 7 j/7, forte communauté locale",
+      "accroche": "Le Calypso rouvre ses portes le 13 décembre, ouvert 7 j/7 pour danser jusqu’au bout de la nuit !",
+      "instagram": [
+        "le_calypso_frejus"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram (naho_club)",
       "name": "Naho Club New Year’s Eve Party",
       "start": "2026-12-31T21:30:00.000Z",
@@ -4785,5 +4812,5 @@
       "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
     }
   ],
-  "maj_instagram": "2026-12-12T07:18:07.482Z"
+  "maj_instagram": "2026-12-12T08:17:11.877Z"
 }
