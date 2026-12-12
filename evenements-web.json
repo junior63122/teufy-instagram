@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram – le_calypso_frejus",
+      "name": "Réveillon du Nouvel An 2027 – Calypso Frejus",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Calypso – 320 rue Louis Pasteur, Fréjus-Plage",
+      "city": "Fréjus",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg3A7jbMrFu/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938936930_122149202349067888_2409316859658072547_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SOJVSNORRo0Q7kNvwG5Bfwq&_nc_oc=Adomz6cVo_-M8iF7qa3t-upKeKgFYzbyVYKgAq-IIK7ELRP2BCsGSFO9Jh2ElLusuUg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TV-piphPZdkAP9OMWbX8KQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVYtGdMQMqzhPzeU5x8tdN9CZfxA7s_70rH7l36DjhCKw&oe=6B23A4B6",
+      "price": 0,
+      "tags": [
+        "house",
+        "electro"
+      ],
+      "description": "C’est le dernier soir de 2026 à célébrer à Fréjus‑Plage. Le club Calypso vous invite à une soirée de folie, avec deux DJ sets – Vision & Myki Scott – qui vous feront vibrer jusqu’au petit matin. L’ambiance est garantie : strass, paillettes, lumière et une foule prête à faire la fête. La soirée démarre à 22h, sans dress‑code, et tout le monde est invité à venir en tenue de soirée. C’est l’occasion idéale de passer le cap de la nouvelle année dans un cadre club typique de la Côte d’Azur.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Nouvel an, club réputé, deux DJs connus, soirée unique.",
+      "accroche": "Réveillon 2027 : strass, paillettes et deux DJs pour danser jusqu’au bout de la nuit.",
+      "instagram": [
+        "le_calypso_frejus"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Réouverture du Calypso",
       "start": "2026-12-13T19:00:00.000Z",
@@ -4838,5 +4865,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-12T22:00:07.880Z"
+  "maj_instagram": "2026-12-12T22:21:08.435Z"
 }
