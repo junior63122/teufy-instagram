@@ -4,6 +4,34 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 12/12/2026 : veille quotidienne
+- **Relevé technique** : celui de 5 h 17 UTC n'est pas encore parti à 6 h 50 (horaire retardé par GitHub, comme chaque jour ;
+  le robot de veille le relance vers 7 h 10). Dernier relevé : 11/12 à 21 h 59 UTC, réussi. API Instagram en v26.0 (Meta en
+  v27.0, rien d'obligatoire). Groq (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) et Gemini (gemini-3.8-flash) : ouverts. Actions
+  GitHub et Node : rien en fin de vie. npm : 0 faille (racine et studio). Rien à changer dans `src/llm.mjs`.
+- **Réparé le 11/12 au soir** (post de La Grande Vadrouille) : comité refusé faute de fiche (fiche officielle maintenant
+  transmise), appels d'IA du comité réessayés après la limite par minute, publication ordonnée par le directeur sans nouveau
+  comité, réunion de l'équipe plafonnée à 12 min (elle avait bloqué la file du robot 30 min et plus), invitations en
+  collaboration demandées par le directeur gardées (elles étaient remplacées par celles des soirées : l'invitation à
+  @lagrandevadrouille.cannes n'est pas partie, à ajouter dans l'appli). Post en ligne à 20 h 14 (Paris) : instagram.com/p/Dg0dJfQjvKy.
+  `npm test` : 1 213 sur 1 213 en local. Sur GitHub, le test « recherche web sans Gemini » (Groq + Tavily) a échoué une fois
+  au passage manuel de 19 h 58 UTC alors qu'il passe en local : à surveiller.
+- **Relecture** : La Grande Vadrouille relue contre Weezevent : date, heure et lieu confirmés ; le style « DJ set » retiré (la
+  page Weezevent ne cite pas de DJ, le post officiel si) ; affiche absente de la fiche. Rien d'autre contredit.
+- **Sources de soirées** : Eventbrite toujours en 405 (12 pages), Shotgun en 429 (anti-robots, non contourné). Nouvelle source
+  nouvelle-vague.com : 14 soirées lues, 8 publiées. 122 candidates rejetées, 5 à retester.
+- **Annonces officielles** :
+  - Meta / Instagram : rien de nouveau au changelog Instagram depuis le 05/10, ni à la Graph API depuis la v27.0.
+  - Groq : toujours aucune annonce officielle de la baisse des limites gratuites du 14/12 (un seul blog tiers). À vérifier le 14/12.
+  - Gemini : gemini-3.8-flash sans date d'arrêt annoncée ; `gemini-2.5-flash` (dernier secours de la liste) redirigé par Google
+    vers un modèle récent, il répond toujours.
+  - GitHub Actions, ElevenLabs, TikTok (en pause) : rien qui nous touche. Aucune règle de publication changée.
+- **Soirées des 7 prochains jours** (relevé du 11/12 au soir) : 65 (Nice 32, Cannes 5, Antibes 5, Monaco 4, Toulon 3…).
+  Manquent : 6 heures, 25 prix, 19 affiches, 8 billetteries. Week-end : 20 soirées le 12-13/12 (Take Control au High Club,
+  Mungo's Hi Fi au 109, Okilebo, La California Love, Switch To Vido, Kompa Raboday à Toulon…). Monaco : rien de neuf au Jimmy'z
+  avant le Nouvel An ; la page « Electro Winter Party » du Grimaldi Forum répond 404 (rien ajouté). Rien inventé.
+- **Vidéos du Drive** : aucune vidéo ajoutée depuis le 21/11 ; sauvegarde à jour, aucune copie faite. Rien supprimé, déplacé ni partagé.
+
 ## 11/12/2026 : veille quotidienne
 - **Relevé technique** : celui du matin n'est pas encore parti à 6 h 50 UTC (horaire retardé par GitHub, comme les jours
   précédents). Dernier relevé : 10/12 à 20 h 55 UTC, réussi. API Instagram en v26.0 (Meta en v27.0, rien d'obligatoire).
