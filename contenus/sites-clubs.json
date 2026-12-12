@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T20:24:04.839Z",
+ "maj": "2026-12-12T09:18:12.773Z",
  "evenements": [],
  "sites": {
   "https://nikkibeach.com/monte-carlo/": {
@@ -21,6 +21,10 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
+   "lieu": "Club Discothèque",
+   "erreur": "HTTP 403"
+  },
   "https://www.lescavesduroy.com": {
    "lieu": "Les Caves du Roy",
    "pages": 1,
@@ -31,17 +35,13 @@
    "pages": 4,
    "soirees": 0
   },
-  "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
-   "lieu": "Club Discothèque",
-   "erreur": "HTTP 403"
-  },
-  "https://www.club55.fr": {
-   "lieu": "Club 55",
+  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
+   "lieu": "La Vague",
    "pages": 1,
    "soirees": 0
   },
-  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
-   "lieu": "La Vague",
+  "https://www.club55.fr": {
+   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
