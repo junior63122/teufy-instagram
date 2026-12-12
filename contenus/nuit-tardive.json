@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T22:52:20.155Z",
+ "maj": "2026-12-12T09:33:08.137Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -70,6 +70,29 @@
    "site": "http://www.leduplex-fabregas.com/",
    "source": "https://www.openstreetmap.org/node/297615000",
    "slug": "le-duplex-la-seyne-sur-mer"
+  },
+  {
+   "nom": "La Voglia",
+   "type": "resto-soir",
+   "categorie": "Restaurant",
+   "ville": "Nice",
+   "adresse": "",
+   "horaires": "lun–sam 19h–23h",
+   "fermetures": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "lat": 43.6956094,
+   "lng": 7.2733957,
+   "instagram": "",
+   "site": "https://www.lavoglia.com/",
+   "source": "https://www.openstreetmap.org/node/313186331",
+   "slug": "la-voglia-nice"
   },
   {
    "nom": "Le Cessole",
@@ -932,29 +955,6 @@
    "slug": "beef-house-cannes"
   },
   {
-   "nom": "Castel",
-   "type": "manger-tard",
-   "categorie": "Restaurant",
-   "ville": "Nice",
-   "adresse": "8 Quai des États-Unis, Nice",
-   "horaires": "lun–dim 12h–4h",
-   "fermetures": {
-    "1": 240,
-    "2": 240,
-    "3": 240,
-    "4": 240,
-    "5": 240,
-    "6": 240,
-    "7": 240
-   },
-   "lat": 43.6944015,
-   "lng": 7.2783606,
-   "instagram": "",
-   "site": "https://www.castelplage.com",
-   "source": "https://www.openstreetmap.org/node/3039344236",
-   "slug": "castel-nice"
-  },
-  {
    "nom": "Buddha-Bar",
    "type": "resto-soir",
    "categorie": "Restaurant",
@@ -1150,7 +1150,7 @@
    "type": "resto-soir",
    "categorie": "Restaurant",
    "ville": "Nice",
-   "adresse": "85 Quai des Etats-Unis",
+   "adresse": "",
    "horaires": "lun–dim 19h–23h",
    "fermetures": {
     "1": 0,
@@ -2133,6 +2133,29 @@
    "site": "https://www.lavenue-83.com/restaurants/durant-la-joie",
    "source": "https://www.openstreetmap.org/node/6617525157",
    "slug": "durant-la-joie-toulon"
+  },
+  {
+   "nom": "La Plancha",
+   "type": "resto-soir",
+   "categorie": "Restaurant",
+   "ville": "Saint-Raphaël",
+   "adresse": "",
+   "horaires": "lun 10h–23h · jeu–sam 10h–23h",
+   "fermetures": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "lat": 43.4243533,
+   "lng": 6.7656167,
+   "instagram": "laplancha_straphael",
+   "site": "http://www.laplancha-portsaintraphael.com",
+   "source": "https://www.openstreetmap.org/node/6652846799",
+   "slug": "la-plancha-saint-raphael"
   },
   {
    "nom": "Le Petit Bain",
@@ -3895,11 +3918,11 @@
    "slug": "zouzou-nice"
   },
   {
-   "nom": "Zeste Restaurant & Bar",
+   "nom": "Zeste",
    "type": "resto-soir",
    "categorie": "Restaurant",
    "ville": "Nice",
-   "adresse": "18 Rue Biscarra",
+   "adresse": "",
    "horaires": "lun–sam 12h–0h",
    "fermetures": {
     "1": 0,
@@ -3915,7 +3938,7 @@
    "instagram": "",
    "site": "https://www.zeste-restaurant.com/",
    "source": "https://www.openstreetmap.org/node/10688291779",
-   "slug": "zeste-restaurant-bar-nice"
+   "slug": "zeste-nice"
   },
   {
    "nom": "Le Felix Faure",

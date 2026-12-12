@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T22:52:31.459Z",
+ "maj": "2026-12-12T09:33:19.626Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -1587,18 +1587,6 @@
    "source": "https://www.openstreetmap.org/node/3405282079"
   },
   {
-   "nom": "Café des Bains",
-   "osm": "bar",
-   "ville": "Saint-Raphaël",
-   "adresse": "",
-   "site": "",
-   "instagram": "",
-   "horaires": "",
-   "lat": 43.4218037,
-   "lng": 6.7686438,
-   "source": "https://www.openstreetmap.org/node/3405313948"
-  },
-  {
    "nom": "Le Cap Horn",
    "osm": "bar",
    "ville": "Six-Fours-les-Plages",
@@ -2026,8 +2014,8 @@
    "site": "",
    "instagram": "",
    "horaires": "",
-   "lat": 43.4220104,
-   "lng": 6.7673379,
+   "lat": 43.4220162,
+   "lng": 6.7672735,
    "source": "https://www.openstreetmap.org/node/4390475492"
   },
   {
@@ -5382,7 +5370,7 @@
    "nom": "Bella Ciela",
    "osm": "bar",
    "ville": "Nice",
-   "adresse": "28 Avenue Notre-Dame",
+   "adresse": "",
    "site": "",
    "instagram": "",
    "horaires": "",
