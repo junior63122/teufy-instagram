@@ -282,6 +282,10 @@ if (cible === 'equipe') {
   const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
   const { convocationDue, marquerConvocationTenue } = await import('./equipe-robot.mjs');
   const convocation = convocationDue(NOW); // réunion extraordinaire convoquée (directeur ou comité lui-même), tenue à n'importe quel jour
+  // 12/12/2026 : la réunion extraordinaire, coupée à 12 min par le robot, n'était jamais finie ni marquée tenue et recommençait
+  // à chaque passage horaire. Plafond IA sous la limite de l'étape : la réunion finit (parties restantes notées « impossibles »),
+  // le compte rendu est écrit et la convocation marquée tenue.
+  (await import('./llm.mjs')).plafondGlobalIA(Date.now() + (Number(process.env.REUNION_BUDGET_MIN) || 9) * 60e3);
   if (process.argv.includes('--si-lundi') && !convocation && (!lundi || existsSync(path.join(ROOT, 'equipe', 'reunions', `${jourP}.md`)))) {
     // Hors réunion : les questions en attente sont tranchées par le comité à n'importe quel passage (directeur, 11/12/2026).
     const { questionsOuvertes, trancherQuestionsEnAttente, retardRecent, revueFonctionnementDuJour } = await import('./equipe-robot.mjs');
