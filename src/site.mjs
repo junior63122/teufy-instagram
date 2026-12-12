@@ -1740,6 +1740,20 @@ function largeurWebp(f) {
   LARGEURS.set(f, l);
   return l;
 }
+// Hauteur / largeur d'un WebP (12/12/2026, contrôle terrain lot C : une affiche en paysage recadrée dans un cadre 4:5 était
+// choisie trop petite par le navigateur, qui ne connaît que la largeur affichée : image agrandie et floue).
+export function proportionWebp(f) {
+  try {
+    const b = readFileSync(f), type = b.toString('ascii', 12, 16);
+    if (type === 'VP8 ') return (b.readUInt16LE(28) & 0x3fff) / (b.readUInt16LE(26) & 0x3fff);
+    if (type === 'VP8L') { const w = 1 + (((b[22] & 0x3f) << 8) | b[21]), hh = 1 + (((b[24] & 0x0f) << 10) | (b[23] << 2) | ((b[22] & 0xc0) >> 6)); return hh / w; }
+    if (type === 'VP8X') return (1 + (b[27] | (b[28] << 8) | (b[29] << 16))) / (1 + (b[24] | (b[25] << 8) | (b[26] << 16)));
+  } catch { /* illisible */ }
+  return 0;
+}
+// Facteur de taille pour une image recadrée (object-fit: cover) dans un cadre de proportion `cadre` (hauteur / largeur) :
+// une image plus large que le cadre est agrandie de cadre / proportion. Arrondi au dixième, au plus 2.
+export const facteurRecadrage = (proportion, cadre = 1.25) => (proportion > 0 && proportion < cadre ? Math.min(2, Math.ceil((cadre / proportion) * 10) / 10) : 1);
 function image(base, rel, { alt = '', sizes = '100vw', attrs = '' } = {}) {
   const largeurs = /affiches/.test(rel) ? [240, 480, 800, 1080] : [400, 600, 800, 1200]; // 240 : vignettes compactes (faites au build)
   const dispo = [];
@@ -1941,6 +1955,9 @@ export const genresCarte = (g, max = 30) => { const l = String(g || '').split(' 
   for (const x of l) { if (r.length && [...r, x].join(' · ').length > max) break; r.push(x); } return r.join(' · '); };
 // Vignette compacte (/ce-soir/, panel tour 10 : page à 1,1 Mo) : sur téléphone l'image fait 104 px de large (liste compacte).
 const TAILLE_COMPACTE = '(min-width:980px) 360px, (min-width:760px) 46vw, 120px';
+// 12/12/2026 (contrôle terrain, lot C : affiches de « Ce soir » agrandies x1,27 sur téléphone) : une soirée de ce soir est aussi
+// copiée par app.js dans le carrousel « Ce soir » (carte de 78 % de l'écran) : sa taille déclarée est celle du carrousel.
+const TAILLE_CE_SOIR = '(min-width:980px) 360px, (min-width:760px) 46vw, 78vw';
 // Panel tour 15 : sur une carte de liste, une affiche-programme n'est jamais l'image (billet date / style / lieu, ou vraie photo du
 // lieu, à la place) ; la fiche la montre en petit, avec sa légende (pageSoiree).
 export const sansProgramme = (s) => (s?.affiche && (s.programme || estProgramme(s.affiche)) ? { ...s, affiche: '', dims: null, programmeRetire: true } : s);
@@ -2013,7 +2030,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
   const petite = s.affiche ? `${base}${s.affiche.replace(/\.jpg$/, '-480.webp')}` : '';
   if (compacte && s.affiche && PARTAGE_ACTIF && !existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-240.webp'))) && existsSync(path.join(ROOT, s.affiche))) webp(path.join(ROOT, s.affiche), 240); // jamais pendant les tests
   const img = s.affiche
-    ? `${existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-480.webp'))) ? `<img class="fond-flou" src="${petite}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}${image(base, s.affiche, { alt: (s.programme || estProgramme(s.affiche)) ? altProgramme(s.lieu, lang) : t.affiche + s.nom, sizes: compacte || enListe ? TAILLE_COMPACTE : taillesCarte(s), /* panel tour 21 : vignette de 104 px dans la liste du téléphone, plus d'image de 480 px */ attrs: `class="principale${s.dims && s.dims[0] < 560 ? ' petite' : ''}"${s.dims && s.dims[0] < 560 ? ` style="max-width:${s.dims[0]}px"` : ''} loading="lazy" decoding="async"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}` })}`
+    ? `${existsSync(path.join(ROOT, s.affiche.replace(/\.jpg$/, '-480.webp'))) ? `<img class="fond-flou" src="${petite}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}${image(base, s.affiche, { alt: (s.programme || estProgramme(s.affiche)) ? altProgramme(s.lieu, lang) : t.affiche + s.nom, sizes: compacte || enListe ? (soireesCeSoir([s]).length ? TAILLE_CE_SOIR : TAILLE_COMPACTE) : taillesCarte(s), /* panel tour 21 : vignette de 104 px dans la liste du téléphone, plus d'image de 480 px */ attrs: `class="principale${s.dims && s.dims[0] < 560 ? ' petite' : ''}"${s.dims && s.dims[0] < 560 ? ` style="max-width:${s.dims[0]}px"` : ''} loading="lazy" decoding="async"${s.dims ? ` width="${s.dims[0]}" height="${s.dims[1]}"` : ''}` })}`
     : vignette(s, base, t, lang);
   // Première carte visible dès l'arrivée (page « Ce soir ») : images chargées tout de suite (meilleur LCP mobile).
   const imgP = prioritaire ? img.replace(/loading="lazy"/g, 'loading="eager" fetchpriority="high"') : img;
@@ -2523,7 +2540,7 @@ function vignetteIllustration(s, base = '', lang = 'fr') {
   const pl = s.photoLieu && existsSync(path.join(ROOT, s.photoLieu.replace(/\.jpg$/, '-800.webp'))) && photoLieuPourSoiree(s.photoLieu) ? { fichier: s.photoLieu } : null;
   const amb = !pl ? photoIllustration(s) : '';
   const pv = pl || (amb ? { fichier: amb, illustration: true } : null);
-  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))}` : ''}" sizes="(min-width:980px) 50vw, 92vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}${pv ? '' /* panel tour 26 : sur une vraie photo, ni style ni titre incrustés (déjà écrits juste sous l'image) : le titre une seule fois */ : `<small>${esc(genresLangue((s.genres || '').split(' · ').slice(0, 2).join(' · '), lang) || trad(lang, 'Soirée'))}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b>`}<i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
+  return `<span class="vignette${ph && !pv ? ' avec-lieu' : ''}${pv ? ' avec-ville avec-photo-lieu' : ''}" style="--a:rgb(${a.join(',')});--b:rgb(${b.join(',')})" aria-hidden="true">${pv ? `<img class="vignette-ville" src="${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))}" srcset="${base}${esc(pv.fichier.replace(/\.jpg$/, '-480.webp'))} 480w, ${base}${esc(pv.fichier.replace(/\.jpg$/, '-800.webp'))} 800w${grandeVille(pv.fichier) ? `, ${base}${esc(grandeVille(pv.fichier))}` : ''}" sizes="(min-width:980px) 50vw, ${Math.round(92 * facteurRecadrage(proportionWebp(path.join(ROOT, pv.fichier.replace(/\.jpg$/, '-800.webp')))))}vw" alt="" width="800" height="533" loading="lazy" decoding="async">${pv.illustration ? `<em class="illustration">${esc(MOT_ILLUSTRATION[lang] || MOT_ILLUSTRATION.fr)}</em>` : ''}` : ''}${pv ? '' /* panel tour 26 : sur une vraie photo, ni style ni titre incrustés (déjà écrits juste sous l'image) : le titre une seule fois */ : `<small>${esc(genresLangue((s.genres || '').split(' · ').slice(0, 2).join(' · '), lang) || trad(lang, 'Soirée'))}</small><b${nomCourtCarte(s).length > 38 ? ' class="long"' : ''}>${esc(nomCourtCarte(s))}</b>`}<i class="v-lieu">${ph ? `<img src="${base}${esc(ph)}" alt="" width="34" height="34" loading="lazy" decoding="async">` : ''}<span>${esc([s.lieu, s.lieu && sansAccent(s.lieu).toLowerCase().includes(sansAccent(s.ville || '').toLowerCase()) ? '' : s.ville].filter(Boolean).join(' · '))}</span></i></span>`;
 }
 // 08/12/2026 (panel tour 5, cas Ben Carter au Dix-Huit) : la soirée n'a pas de photo du lieu à son nom (son compte Instagram
 // est celui de l'organisateur), mais le LIEU a la sienne (site/lieux/<compte du lieu>-couv.jpg, à côté de son logo) : c'est
@@ -3216,9 +3233,21 @@ export const motsDomaines = (s) => [...new Set([s?.url, ...(s?.offres || []).map
 export const duSoir = (s) => { const h = heureParis(s.debut); return Number.isNaN(h) || h >= 17 || h < 6 || (h < 8 && /\bafter\b|afterparty|after-party/i.test(`${s.nom || ''} ${(s.tags || []).join(' ')}`)); };
 // Événement de journée (commence entre 6 h et 17 h) : gardé, avec une pastille et un menu « Moment » pour le distinguer de la nuit.
 export const enJournee = (s) => !s.heureInconnue && !duSoir(s);
+export const soireesCeSoir = (soirees = []) => {
+  // 12/12/2026 (contrôle terrain, lot C : CLS 0,27 sur /soirees-techno/ ordinateur) : même nuit que le navigateur (app.js,
+  // soireeDeCeSoir : date de Paris 6 h avant). Un after de 5 h du matin est de la nuit d'hier : la section n'apparaît plus
+  // après coup au-dessus de l'agenda.
+  const nuitDe = (ms) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(ms - 6 * 3600e3));
+  const auj = nuitDe(GENERE), DUREE = 6 * 3600e3, d = (s) => Date.parse(s.debut);
+  return soirees.filter((s) => nuitDe(d(s)) === auj && d(s) + DUREE > GENERE && duSoir(s)).sort((a, b) => (d(b) <= GENERE) - (d(a) <= GENERE) || d(a) - d(b)); // en cours d'abord, puis par heure
+};
+// Pastille « Ce soir · N soirées » du bandeau, écrite dès la page (comme app.js) : elle n'apparaît plus après coup (CLS).
+const texteCeSoir = (t, soirees, lang) => { const soir = soireesCeSoir(soirees); if (!soir.length) return ''; const live = soir.filter((s) => Date.parse(s.debut) <= GENERE).length;
+  const nb = (n) => (n === 1 ? t.js.soiree : lang === 'ar' ? soireesAr(n) : t.js.soirees.replace('{n}', n));
+  return live ? `${t.js.live} · ${nb(live)}` : `${t.js.ceSoir} · ${nb(soir.length)}`; };
 const ceSoir = (t, soirees = [], base = '', lang = 'fr') => {
-  const auj = cle(new Date(GENERE).toISOString()), DUREE = 6 * 3600e3, d = (s) => Date.parse(s.debut);
-  const soir = soirees.filter((s) => s.jour === auj && d(s) + DUREE > GENERE && duSoir(s)).sort((a, b) => (d(b) <= GENERE) - (d(a) <= GENERE) || d(a) - d(b)); // en cours d'abord, puis par heure
+  const d = (s) => Date.parse(s.debut);
+  const soir = soireesCeSoir(soirees);
   const live = soir.filter((s) => d(s) <= GENERE), tard = soir.filter((s) => d(s) > GENERE);
   const nb = (n) => (n === 1 ? t.js.soiree : lang === 'ar' ? soireesAr(n) : t.js.soirees.replace('{n}', n)); // panel tour 32 : « 6 حفلات »
   // 08/12/2026 (panel tour 5) : jamais de titre vide (lu « vide » par les lecteurs d'écran) : « Pas de soirée annoncée ».
@@ -3488,7 +3517,9 @@ const vignetteHero = (rel) => [480, 400, 600, 800].map((l) => rel.replace(/\.(jp
 const srcsetHero = (rel, base) => { const v240 = rel.replace(/\.(jpe?g)$/i, '-240.webp'), v480 = rel.replace(/\.(jpe?g)$/i, '-480.webp');
   if (v240 === rel || !existsSync(path.join(ROOT, v480))) return '';
   if (!existsSync(path.join(ROOT, v240)) && PARTAGE_ACTIF && existsSync(path.join(ROOT, rel))) webp(path.join(ROOT, rel), 240);
-  return existsSync(path.join(ROOT, v240)) ? ` srcset="${base}${esc(v240)} 240w, ${base}${esc(v480)} 480w" sizes="(min-width:980px) 64px, 31vw"` : ''; };
+  // Cadre 4:5 recadré (cover) : une affiche en paysage demande une version plus large (12/12/2026, tablette : 240 px agrandis x1,67).
+  const k = facteurRecadrage(proportionWebp(path.join(ROOT, v480)));
+  return existsSync(path.join(ROOT, v240)) ? ` srcset="${base}${esc(v240)} 240w, ${base}${esc(v480)} 480w" sizes="(min-width:980px) ${Math.round(64 * k)}px, ${Math.round(31 * k)}vw"` : ''; };
 const blocProchainesHero = (soirees, { t, tr, base, lang, now }) => {
   const l = prochainesHero(soirees, now);
   if (l.length < 3) return '';
@@ -3505,7 +3536,7 @@ const heroCourt = ({ base, photo, video, alt, etiquette, h1, p, live = false, k 
     <p class="etiquette">${esc(etiquette)}</p>${partage ? boutonPartage(partage, 'hero-partage') : ''}
     <h1>${h1}</h1>
     ${p ? `<p>${p}</p>` : ''}
-    ${live ? '<div class="hero-actions"><a class="pastille-live" href="#ce-soir" hidden><i class="point"></i><span></span></a></div>' : ''}${actions ? `<div class="hero-actions">${actions}</div>` : ''}
+    ${live ? `<div class="hero-actions"><a class="pastille-live" href="#ce-soir"${typeof live === 'string' ? '' : ' hidden'}><i class="point"></i><span>${typeof live === 'string' ? esc(live) : ''}</span></a></div>` : ''}${actions ? `<div class="hero-actions">${actions}</div>` : ''}
   </div>
 </section>`;
 
@@ -3600,7 +3631,7 @@ function pageVille({ lang, t, tr, base, compte, T, chemin, v, soirees, now, maj 
   const n = soirees.filter((s) => s.jour === cle(now.toISOString())).length;
   const faq = t.faq(ville, n);
   const corps = `${heroCourt({ partage: t.partager, base, /* Panel tour 14 (jeunes : photo d'hommes sur un quai en tête de Monaco, seule ville avec photo) : plus de photo d'ambiance en tête
-  des villes ; leurs propres affiches seulement (aucune si elles manquent), comme les autres villes. */ photo: null, images: affichesTete(soirees, now), k: 8, alt: ville, etiquette: t.villeEtiquette(ville), h1: t.villeH1(esc(ville)), p: introAgenda(esc(t.intro[v.cle]), esc(t.villeN(soirees.length))), live: true })}
+  des villes ; leurs propres affiches seulement (aucune si elles manquent), comme les autres villes. */ photo: null, images: affichesTete(soirees, now), k: 8, alt: ville, etiquette: t.villeEtiquette(ville), h1: t.villeH1(esc(ville)), p: introAgenda(esc(t.intro[v.cle]), esc(t.villeN(soirees.length))), live: texteCeSoir(t, soirees, lang) || true })}
 ${ceSoir(t, soirees, base, lang)}
 ${agenda(soirees, { t, base, lang, filtresVille: false, ouvrirSurAffiche: true })}
 ${blocFaq(esc(t.faqH2(ville)), faq)}
@@ -3613,7 +3644,7 @@ function pageStyle({ lang, t, tr, base, compte, T, chemin, cleStyle, soirees, ma
   const st = STYLES_MUSIQUE.find((x) => x.cle === cleStyle);
   const nom = nomStyle(cleStyle, t, lang);
   soirees = soirees.map((x) => ({ ...x, stylePage: cleStyle })); // vignette au mot du style de la page (panel tour 9)
-  const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees).length >= 3 ? { photo: null, images: affichesTete(soirees) } : { photo: PHOTO_STYLE[cleStyle] }), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: introAgenda(esc(tr(st.intro)), esc(t.villeN(soirees.length))), live: true })}
+  const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees).length >= 3 ? { photo: null, images: affichesTete(soirees) } : { photo: PHOTO_STYLE[cleStyle] }), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: introAgenda(esc(tr(st.intro)), esc(t.villeN(soirees.length))), live: texteCeSoir(t, soirees, lang) || true })}
 ${ceSoir(t, soirees, base, lang)}
 ${agenda(soirees, { t, base, lang, filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true })}
 ${blocAbonnement({ tr, base, nom: `agenda-${cleStyle}`, libelle: nom })}
@@ -3944,7 +3975,7 @@ const nomsLieu = (l) => (l.noms?.length ? l.noms : [l.nom]);
 const lieuDe = (s, lieux) => (lieux || []).find((l) => l.slug && nomsLieu(l).some((n) => normLieu(n).length >= 3 && (normLieu(s.lieu) === normLieu(n) || normLieu(s.lieu).startsWith(normLieu(n)))));
 // Panel tour 13 (autres : LCP de la fiche Ben Carter en 3G lente 2,0 → 5,3 s) : sans affiche, la photo du lieu est l'image
 // principale de la fiche : chargée tout de suite, en priorité, et annoncée dans l'en-tête (préchargement fait par gabarit).
-export const imagePrioritaire = (html) => String(html).replace(/(<img class="vignette-ville"[^>]*?) loading="lazy"([^>]*>)/, (m, a, b) => (/fetchpriority=/.test(m) ? m : `${a} fetchpriority="high"${b}`)).replace(/sizes="\(min-width:980px\) 50vw, 92vw"/, 'sizes="(min-width:860px) 460px, 92vw"');
+export const imagePrioritaire = (html) => String(html).replace(/(<img class="vignette-ville"[^>]*?) loading="lazy"([^>]*>)/, (m, a, b) => (/fetchpriority=/.test(m) ? m : `${a} fetchpriority="high"${b}`)).replace(/sizes="\(min-width:980px\) 50vw, (\d+)vw"/, (m, v) => `sizes="(min-width:860px) ${Math.round((460 * v) / 92)}px, ${v}vw"`);
 function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lieux }) {
   const P = pre(lang);
   const sa = (x) => sansAccent(String(x || '')).toLowerCase(); // pas de « Antibes, Antibes » quand l'adresse contient déjà la ville

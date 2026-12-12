@@ -111,6 +111,70 @@ const B = process.env.BASE || 'http://localhost:8765/';
   { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(500);
     const r = await x.evaluate(() => { const bt = document.querySelector('.bandeau-zone>.arret-decor'); if (!bt) return null; const ref = (document.querySelector('main .liste') || document.querySelector('header')).getBoundingClientRect(); return { b: Math.round(bt.getBoundingClientRect().right), c: Math.round(ref.right) }; });
     ok('Bouton du décor de saison dans la colonne de contenu (ordinateur)', !r || r.b <= r.c + 2, r ? `bouton ${r.b} px, colonne ${r.c} px` : 'pas de bouton'); await c.close(); }
+  // 12/12/2026 (contrôle terrain, lot C visuel) ----------------------------------------------------------------------------------
+  // 1. Carte texte du carrousel « Ce soir » : la pastille « Commence à 20h00 » ne recouvre plus la date (fr, ar ; 100 et 200 %).
+  // 7. Liste ordinateur : le cœur ne touche plus l'accroche.
+  { const recouvre = ({ a, sel1, sel2 }) => { const out = []; for (const c of document.querySelectorAll(a)) {
+      const x = c.querySelector(sel1); if (!x || !x.getClientRects().length) continue; const r = x.getBoundingClientRect();
+      for (const t of c.querySelectorAll(sel2)) { const g = document.createRange(); g.selectNodeContents(t);
+        for (const q of g.getClientRects()) { const ix = Math.min(r.right, q.right) - Math.max(r.left, q.left), iy = Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top); if (ix > 1 && iy > 1) out.push(`${(c.querySelector('.vt-nom,h3') || {}).textContent?.trim().slice(0, 24)} ${Math.round(ix)}x${Math.round(iy)}`); } } } return out; };
+    for (const [l, w, z] of [['', 390, 0], ['ar/', 390, 0], ['', 1440, 0], ['ar/', 390, 1], ['', 768, 0]]) {
+      const c = await b.newContext({ viewport: { width: w, height: 900 } }); const x = await c.newPage();
+      if (z) { const s = await c.newCDPSession(x); await s.send('Page.setFontSizes', { fontSizes: { standard: 32, fixed: 26 } }); }
+      await x.goto(`${B}${l}soirees-nice/`, { waitUntil: 'networkidle' }); await x.waitForTimeout(300);
+      const r = await x.evaluate(recouvre, { a: '.affiche:has(>.vtypo)', sel1: '.statut', sel2: '.vt-date,.vt-h,.vt-num' });
+      ok(`Carte texte « Ce soir » : pastille hors de la date (${l || 'fr/'}soirees-nice, ${w} px${z ? ', texte 200 %' : ''})`, !r.length, r.slice(0, 3).join(' | '));
+      if (w === 1440) for (const l2 of ['', 'ar/', 'en/']) { await x.goto(`${B}${l2}soirees-nice/`, { waitUntil: 'networkidle' });
+        const r2 = await x.evaluate(recouvre, { a: '.grille>.carte', sel1: '.coeur', sel2: '.accroche' });
+        ok(`Cœur favori hors de l'accroche (${l2 || 'fr/'}soirees-nice, ordinateur)`, !r2.length, r2.slice(0, 3).join(' | ')); }
+      await c.close(); } }
+  // 2. Mot en corail des grands titres sur le bandeau : contraste mesuré sur les vrais pixels du fond (grand texte : 3:1).
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' }); const x = await c.newPage(); const bas = [];
+    for (const u of ['', 'ar/', 'ce-week-end/', 'soirees-nice/', 'ar/clubs-bars/', 'en/ce-week-end/']) {
+      await x.goto(B + u, { waitUntil: 'networkidle' });
+      const fg = await x.evaluate(() => { const e = document.querySelector('.hero h1 em'); if (!e) return null; e.scrollIntoView({ block: 'center' }); const m = getComputedStyle(e).color.match(/\d+/g).map(Number); e.style.setProperty('color', 'transparent', 'important'); return m.slice(0, 3); });
+      if (!fg) continue; const png = (await (await x.$('.hero h1 em')).screenshot()).toString('base64');
+      const med = await x.evaluate(async ({ png, fg }) => { const i = new Image(); i.src = `data:image/png;base64,${png}`; await i.decode(); const cv = document.createElement('canvas'); cv.width = i.width; cv.height = i.height; const g = cv.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, i.width, i.height).data;
+        const L = (r, gg, bb) => [r, gg, bb].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((s, v, k) => s + v * [0.2126, 0.7152, 0.0722][k], 0);
+        const lf = L(...fg), rs = []; for (let k = 0; k < d.length; k += 16) { const lb = L(d[k], d[k + 1], d[k + 2]); rs.push((Math.max(lf, lb) + 0.05) / (Math.min(lf, lb) + 0.05)); } rs.sort((a, z) => a - z); return rs[rs.length >> 1]; }, { png, fg });
+      if (med < 3) bas.push(`/${u} ${med.toFixed(2)}:1`); }
+    ok('Titres : mot en corail lisible sur le bandeau (contraste ≥ 3:1, téléphone)', !bas.length, bas.join(', ')); await c.close(); }
+  // 3. Règle du directeur : zones tactiles de 44 px au moins sur téléphone pour les éléments principaux (en-tête, cœurs, boutons des
+  // cartes, questions de la FAQ, pied de page, puces de filtres). Mesure au doigt : le point touché à ±21 px du centre doit
+  // encore tomber sur l'élément (la zone agrandie par la feuille compte, pas seulement la boîte visible).
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }); const x = await c.newPage(); const petits = [];
+    for (const u of ['', 'ar/', 'soirees-nice/', 'faq/', 'clubs-bars/', 'ar/clubs-bars/']) {
+      await x.goto(B + u, { waitUntil: 'networkidle' });
+      petits.push(...(await x.evaluate((u) => { const SEL = '.barre .marque,.tete-btn,.tete-soir,.carte .coeur,.carte .actions .bouton,.faq summary,.pied-colonnes a,.rapides .groupe.rapide button,.liens-styles .puce'; const res = [];
+        for (const e of document.querySelectorAll(SEL)) { const s = getComputedStyle(e); if (s.display === 'none' || s.visibility === 'hidden' || e.closest('[hidden],[aria-hidden="true"]')) continue;
+          e.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }); const r = e.getBoundingClientRect(); if (r.width < 4 || r.top < 60 || r.bottom > innerHeight - 70 || r.left < 0 || r.right > innerWidth) continue;
+          const cx = r.left + r.width / 2, cy = r.top + r.height / 2, sur = (px, py) => { const t = document.elementFromPoint(px, py); return !!t && (t === e || e.contains(t)); };
+          if (!sur(cx, cy)) continue; // caché par un autre élément à cet instant (barre flottante) : pas mesurable ici
+          if (!(sur(cx, cy - 21) && sur(cx, cy + 21) && sur(cx - 21, cy) && sur(cx + 21, cy))) res.push(`/${u} ${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]} « ${(e.getAttribute('aria-label') || e.textContent).trim().slice(0, 18)} » ${Math.round(r.width)}x${Math.round(r.height)}`); }
+        return res; }, u))); }
+    ok('Zones tactiles ≥ 44 px (téléphone, éléments principaux)', !petits.length, `${petits.length} : ${petits.slice(0, 5).join(' | ')}`); await c.close(); }
+  // 4. Avantages, texte à 200 % : chiffre des étapes entier dans sa pastille.
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); const x = await c.newPage(); const s = await c.newCDPSession(x); await s.send('Page.setFontSizes', { fontSizes: { standard: 32, fixed: 26 } });
+    await x.goto(B + 'avantages/', { waitUntil: 'networkidle' });
+    const r = await x.evaluate(() => [...document.querySelectorAll('.av-mode b')].map((e) => { const r = e.getBoundingClientRect(), g = document.createRange(); g.selectNodeContents(e); const t = g.getBoundingClientRect(); return t.width > r.width + 0.5 || t.height > r.height + 0.5 || r.width < r.height - 1 ? `${e.textContent} ${Math.round(t.width)}x${Math.round(t.height)} dans ${Math.round(r.width)}x${Math.round(r.height)}` : ''; }).filter(Boolean));
+    ok('Avantages (texte 200 %) : chiffres des étapes dans leur pastille', !r.length, r.join(' | ')); await c.close(); }
+  // 5. Images jamais agrandies au-delà de leurs pixels quand une version plus grande existe (recadrage 4:5 compris).
+  { const flous = [];
+    for (const [w, u, sel] of [[768, '', '.hero-prochaines img'], [390, 'soirees-nice/', '#ce-soir .affiche img.principale']]) {
+      const c = await b.newContext({ viewport: { width: w, height: 1000 }, deviceScaleFactor: 1 }); const x = await c.newPage(); await x.goto(B + u, { waitUntil: 'networkidle' });
+      flous.push(...(await x.evaluate(async (sel) => { const res = []; for (const i of [...document.querySelectorAll(sel)].slice(0, 4)) { i.scrollIntoView({ block: 'center' }); i.loading = 'eager'; try { await i.decode(); } catch { continue; }
+        const r = i.getBoundingClientRect(); if (!r.width || !i.naturalWidth) continue; const fit = getComputedStyle(i).objectFit;
+        const k = fit === 'cover' ? Math.max(r.width / i.naturalWidth, r.height / i.naturalHeight) : Math.min(r.width / i.naturalWidth, r.height / i.naturalHeight);
+        const plus = (i.srcset || '').split(',').map((x) => parseInt(x.trim().split(/\s+/)[1], 10)).filter((n) => n > i.naturalWidth);
+        if (k > 1.15 && plus.length) res.push(`${sel.split(' ')[0]} x${k.toFixed(2)} (${i.currentSrc.split('/').pop()})`); } return res; }, sel)));
+      await c.close(); }
+    ok('Images : pas d\'agrandissement flou quand une version plus grande existe', !flous.length, flous.slice(0, 4).join(' | ')); }
+  // 6. Clavier en arabe : la rangée de puces qui défile montre la puce qui a le focus.
+  { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); const x = await c.newPage(); await x.goto(B + 'ar/clubs-bars/', { waitUntil: 'networkidle' });
+    const r = await x.evaluate(async () => { const row = [...document.querySelectorAll('.filtre-types, .liens-styles')].find((p) => p.scrollWidth > p.clientWidth + 1); if (!row) return null;
+      const last = [...row.querySelectorAll('a,button')].pop(); last.focus(); await new Promise((f) => setTimeout(f, 400));
+      const a = last.getBoundingClientRect(), z = row.getBoundingClientRect(); return Math.round(Math.max(0, Math.min(a.right, z.right) - Math.max(a.left, z.left)) / a.width * 100); });
+    ok('Clavier (arabe) : la puce qui a le focus est visible dans sa rangée', r === null || r >= 95, `${r} % visible`); await c.close(); }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

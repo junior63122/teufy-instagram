@@ -98,7 +98,8 @@ test('panel21 6 : /restaurants/ téléphone : la première adresse arrive au pre
 });
 
 test('panel21 7 : poids : la vignette de 104 px de la liste du téléphone ne charge plus l\'image de 480 px', () => {
-  const s = S({ affiche: 'site/affiches/4dfe2612ef89.jpg', dims: [844, 1126] });
+  // Soirée qui n'est pas de ce soir (12/12/2026 : une soirée de ce soir déclare la taille du carrousel « Ce soir », lot C).
+  const s = S({ affiche: 'site/affiches/4dfe2612ef89.jpg', dims: [844, 1126], debut: '2030-01-10T19:30:00.000Z', jour: '2030-01-10', id: 'essai-2030-01-10' });
   assert.match(P.carte(s, { t, base: '', lang: 'fr', enListe: true }), /sizes="\(min-width:980px\) 360px, \(min-width:760px\) 46vw, 120px"/);
   assert.match(P.carte(s, { t, base: '', lang: 'fr' }), /sizes="\(min-width:980px\) 360px, \(min-width:640px\) 46vw, 92vw"/, 'les autres grilles gardent leur taille');
   assert.match(site, /carte\(s, \{ t, base, lang, enListe: true \}\)/);
