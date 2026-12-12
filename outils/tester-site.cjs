@@ -296,7 +296,10 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
     // Près de moi (position simulée : Nice).
     await clic('acces', 'pres'); const nPres = await n();
     ok(nPres > 0 && nPres < total, `${nom} : « Près de moi » incorrect (${nPres}/${total})`);
-    ok(/km|m$/.test((await p.locator('.liste .carte:not([hidden]) .distance').first().textContent()) || ''), `${nom} : distance non affichée`);
+    // Contrôle terrain du 12/12/2026 : une position approximative (centre de la ville) n'affiche jamais de distance ; les autres oui.
+    { const dist = await p.$$eval('.liste .carte:not([hidden])', (l) => l.map((c) => ({ approx: !!c.dataset.approx, t: (c.querySelector('.distance')?.textContent || '').trim() })));
+      ok(dist.some((x) => !x.approx && /\d\s?(km|m)$/.test(x.t)), `${nom} : distance non affichée`);
+      ok(!dist.some((x) => x.approx && x.t), `${nom} : distance précise affichée sur une position approximative`); }
     await clic('acces', 'tout');
     // Favoris (on repart d'une liste vide : les clics sur tous les boutons ont pu en ajouter).
     await p.evaluate(() => localStorage.removeItem('teufy-favoris')); await p.reload({ waitUntil: 'load' });
