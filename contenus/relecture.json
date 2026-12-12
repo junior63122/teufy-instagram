@@ -1721,6 +1721,54 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/reel/dgme7oidxmk#2026-12-18": {
+   "nom": "Mama Shelter DJ Set",
+   "jour": "2026-12-18",
+   "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
+   "lieu": "Mama Shelter Nice, Nice",
+   "relu_le": "2026-12-12T07:15:19.975Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dgnpdo5z1m0#2026-12-25": {
+   "nom": "La Sauvagerie de Noël",
+   "jour": "2026-12-25",
+   "url": "https://www.instagram.com/reel/DgnpDO5z1M0/",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-12T07:15:19.975Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2553,14 +2601,14 @@
    }
   }
  },
- "tour": 135,
+ "tour": 137,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-11T22:01:14.624Z",
+ "maj": "2026-12-12T07:15:19.975Z",
  "resume": {
-  "soirees_a_venir": 81,
-  "relues_ce_passage": 12,
+  "soirees_a_venir": 67,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 55,
+   "source_illisible": 57,
    "confirmee": 22,
    "non_confirmee": 1,
    "corrigee": 1
@@ -2571,9 +2619,9 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 34,
-   "affiche": 30,
-   "billetterie": 31,
+   "affiche": 25,
+   "prix": 27,
+   "billetterie": 26,
    "heure": 8
   },
   "relecteurs": [
@@ -2584,106 +2632,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "JASON BROKERSS",
-   "jour": "2026-12-11",
-   "lieu": "Théâtre Lino Ventura, Nice",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "« La Serpent Verte »",
-   "jour": "2026-12-11",
-   "lieu": "Centre Culturel la Providence, Nice",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Toulon Raclette Winter Festival – Soirée 1",
-   "jour": "2026-12-11",
-   "lieu": "Place de l’Équerre, Toulon",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Le Choc Techno × Rap",
-   "jour": "2026-12-11",
-   "lieu": "Frigo 16, Nice",
-   "manque": [
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "AMAURY FILLIARD TRIO",
-   "jour": "2026-12-11",
-   "lieu": "MJC Picaud, Cannes",
-   "manque": [
-    "prix",
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Bobhard 2",
-   "jour": "2026-12-11",
-   "lieu": "Factory, La Farlède",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Mama Shelter DJ Set",
-   "jour": "2026-12-11",
-   "lieu": "Mama Shelter Nice, Nice",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Alonzo au Naya",
-   "jour": "2026-12-11",
-   "lieu": "Naya Club Cannes, Cannes",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "BAD BITCH",
-   "jour": "2026-12-11",
-   "lieu": "116 Av. de Digne, La Garde",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Honey Club X Shafro - France Tour",
-   "jour": "2026-12-11",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "heure"
-   ]
-  },
-  {
-   "nom": "OKILEBO",
-   "jour": "2026-12-11",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
   {
    "nom": "Okilebo – AFTER",
    "jour": "2026-12-11",
@@ -2968,6 +2916,16 @@
    ]
   },
   {
+   "nom": "Mama Shelter DJ Set",
+   "jour": "2026-12-18",
+   "lieu": "Mama Shelter Nice, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
    "jour": "2026-12-18",
    "lieu": "Jimmy’z, Monaco",
@@ -3061,6 +3019,16 @@
    "lieu": "Mama Claus, Nice",
    "manque": [
     "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "La Sauvagerie de Noël",
+   "jour": "2026-12-25",
+   "lieu": "Honey Club, Antibes",
+   "manque": [
+    "heure",
     "affiche",
     "billetterie"
    ]

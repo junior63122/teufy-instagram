@@ -1,5 +1,5 @@
 {
- "le": "2026-12-11T21:59:20.592Z",
+ "le": "2026-12-12T07:12:29.740Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -149,47 +149,47 @@
   },
   "https://www.bizouk.com/?region=provence-alpes-cote-d-azur": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 26,
+   "soirees": 23,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 19,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 21,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -226,7 +226,7 @@
   },
   "https://le109.nice.fr/": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 11,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://zenith-toulon.com/": {
@@ -236,12 +236,12 @@
   },
   "https://tandem83.com/programmation/": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 11,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://letelegraphe.org/": {
    "http": 200,
-   "soirees": 4,
+   "soirees": 3,
    "mesure": "fiches de soirées de la Côte"
   }
  },
@@ -252,44 +252,39 @@
   "total": 10
  },
  "donnees": {
-  "semaine": 65,
-  "sans_heure": 6,
-  "sans_prix": 25,
-  "sans_affiche": 19,
-  "sans_billetterie": 8,
+  "semaine": 51,
+  "sans_heure": 5,
+  "sans_prix": 17,
+  "sans_affiche": 14,
+  "sans_billetterie": 6,
   "par_ville": {
-   "Nice": 32,
-   "Juan-les-Pins": 1,
-   "Antibes": 5,
+   "Nice": 27,
+   "Antibes": 4,
    "Fréjus-Plage": 1,
-   "Toulon": 3,
-   "La Farlède": 1,
-   "La Garde": 1,
    "Mandelieu": 1,
-   "Cannes": 5,
+   "Cannes": 4,
    "Menton": 1,
    "Monaco": 4,
-   "Beaulieu-sur-Mer": 1,
    "Roquebrune-sur-Argens": 1,
    "Hyères": 1,
    "Bandol": 1,
    "La Valette-du-Var": 1,
    "Fréjus": 1,
-   "Valbonne": 1,
+   "Toulon": 1,
    "Vitrolles": 1,
    "Vars": 1,
    "Côte d'Azur": 1
   }
  },
  "images": {
-  "total": 78,
-  "sans_image": 20,
+  "total": 75,
+  "sans_image": 18,
   "dans_7_jours": 10
  },
  "sites_lieux": {
   "verifies": 97,
-  "morts": 11,
-  "ajoutes": 0
+  "morts": 12,
+  "ajoutes": 1
  },
  "alertes": [
   {
@@ -298,7 +293,11 @@
   },
   {
    "sujet": "Images",
-   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : JASON BROKERSS (Théâtre Lino Ventura, 2026-12-11) ; « La Serpent Verte » (Centre Culturel la Providence, 2026-12-11) ; AMAURY FILLIARD TRIO (MJC Picaud, 2026-12-11) ; THE DIRE STRAITS EXPERIENCE (Zénith de Toulon, 2026-12-12) ; DIES GOA UNIT (Galerie Depardieu, 2026-12-12) ; Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; SHARON EYAL (Le Carré Sainte-Maxime, 2026-12-12) ; WONDERFULL PROJECT (Salle Polyvalente d’Opio, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17)"
+   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : AMAURY FILLIARD TRIO (MJC Picaud, 2026-12-11) ; THE DIRE STRAITS EXPERIENCE (Zénith de Toulon, 2026-12-12) ; DIES GOA UNIT (Galerie Depardieu, 2026-12-12) ; Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; SHARON EYAL (Le Carré Sainte-Maxime, 2026-12-12) ; WONDERFULL PROJECT (Salle Polyvalente d’Opio, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18)"
+  },
+  {
+   "sujet": "Lieux",
+   "detail": "1 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, http://www.olympie-antibes.fr/boutiques/chez-louise/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
   },
   {
    "sujet": "Relecture",
@@ -306,7 +305,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-11T22:01:08.210Z",
+  "maj": "2026-12-12T07:14:44.562Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -315,9 +314,25 @@
     "soirees": 14,
     "soirees_publiees": 8,
     "trouvee_par": "Bilal Haddouche"
+   },
+   {
+    "url": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
+    "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
+    "type": "recherche-web",
+    "soirees": 1,
+    "soirees_publiees": 0,
+    "trouvee_par": "Kylian Brémond"
+   },
+   {
+    "url": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
+    "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
+    "type": "recherche-web",
+    "soirees": 1,
+    "soirees_publiees": 0,
+    "trouvee_par": "Bilal Haddouche"
    }
   ],
-  "rejetees": 122,
+  "rejetees": 127,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -329,21 +344,21 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-11T22:01:08.210Z",
-   "testes": 1,
-   "nouvelles": 0,
-   "activees": 0,
-   "rejetees": 0,
+   "le": "2026-12-12T07:14:44.562Z",
+   "testes": 8,
+   "nouvelles": 7,
+   "activees": 2,
+   "rejetees": 5,
    "a_retester": 0,
-   "soirees_en_plus": 14
+   "soirees_en_plus": 16
   }
  },
  "relecture": {
-  "maj": "2026-12-11T22:01:14.624Z",
-  "soirees_a_venir": 81,
-  "relues_ce_passage": 12,
+  "maj": "2026-12-12T07:15:19.975Z",
+  "soirees_a_venir": 67,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 55,
+   "source_illisible": 57,
    "confirmee": 22,
    "non_confirmee": 1,
    "corrigee": 1
@@ -354,9 +369,9 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 34,
-   "affiche": 30,
-   "billetterie": 31,
+   "affiche": 25,
+   "prix": 27,
+   "billetterie": 26,
    "heure": 8
   },
   "relecteurs": [
@@ -379,106 +394,6 @@
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "JASON BROKERSS",
-    "jour": "2026-12-11",
-    "lieu": "Théâtre Lino Ventura, Nice",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "« La Serpent Verte »",
-    "jour": "2026-12-11",
-    "lieu": "Centre Culturel la Providence, Nice",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Toulon Raclette Winter Festival – Soirée 1",
-    "jour": "2026-12-11",
-    "lieu": "Place de l’Équerre, Toulon",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Le Choc Techno × Rap",
-    "jour": "2026-12-11",
-    "lieu": "Frigo 16, Nice",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "AMAURY FILLIARD TRIO",
-    "jour": "2026-12-11",
-    "lieu": "MJC Picaud, Cannes",
-    "manque": [
-     "prix",
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Bobhard 2",
-    "jour": "2026-12-11",
-    "lieu": "Factory, La Farlède",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Mama Shelter DJ Set",
-    "jour": "2026-12-11",
-    "lieu": "Mama Shelter Nice, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Alonzo au Naya",
-    "jour": "2026-12-11",
-    "lieu": "Naya Club Cannes, Cannes",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "BAD BITCH",
-    "jour": "2026-12-11",
-    "lieu": "116 Av. de Digne, La Garde",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Honey Club X Shafro - France Tour",
-    "jour": "2026-12-11",
-    "lieu": "Honey Club, Antibes",
-    "manque": [
-     "heure"
-    ]
-   },
-   {
-    "nom": "OKILEBO",
-    "jour": "2026-12-11",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
    {
     "nom": "Okilebo – AFTER",
     "jour": "2026-12-11",
@@ -732,6 +647,106 @@
     "manque": [
      "heure",
      "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Adamé live",
+    "jour": "2026-12-18",
+    "lieu": "Le Dix-Huit, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Trafalbar Techno Session – Vieux Nice",
+    "jour": "2026-12-18",
+    "lieu": "3 Rue Barillerie, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Le Dix‑Huit – Rap & Pop‑Rock Night",
+    "jour": "2026-12-18",
+    "lieu": "Le Dix-Huit, Nice",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Mama Shelter DJ Set",
+    "jour": "2026-12-18",
+    "lieu": "Mama Shelter Nice, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Jimmy'z Monte‑Carlo – Friday Night DJ Set (DJ Karl Hannaberg)",
+    "jour": "2026-12-18",
+    "lieu": "Jimmy’z, Monaco",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "More Than Dream",
+    "jour": "2026-12-18",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
+    "nom": "Kids Party de Noël",
+    "jour": "2026-12-18",
+    "lieu": "Mama Nice, Nice",
+    "manque": [
+     "heure",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Kids Party",
+    "jour": "2026-12-19",
+    "lieu": "Mama Claus, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
+    "jour": "2026-12-19",
+    "lieu": "Marché Forville, Cannes",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Damn Peach X Café Toulonnais",
+    "jour": "2026-12-19",
+    "lieu": "Les Halles de Toulon, Toulon",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirée Noël Lou Castelet",
+    "jour": "2026-12-19",
+    "lieu": "Lou Castelet, Théoule-sur-Mer",
+    "manque": [
+     "affiche",
      "billetterie"
     ]
    }

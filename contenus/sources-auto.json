@@ -1243,7 +1243,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T22:01:08.210Z",
+   "teste_le": "2026-12-12T07:14:44.562Z",
    "soirees": 14,
    "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2812,6 +2812,181 @@
    "soirees": 0,
    "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "statut": "rejetee"
+  },
+  {
+   "url": "https://www.paysdegrassetourisme.fr/agenda",
+   "nom": "Agenda - Pays de Grasse Tourisme",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.paysdegrassetourisme.fr/agenda",
+    "https://www.paysdegrassetourisme.fr/en/agenda/",
+    "https://www.paysdegrassetourisme.fr/it/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
+   "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Carmen",
+     "debut": "2027-01-23T18:30:00.000Z",
+     "lieu": "Église Holy Trinity, Cannes"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-12"
+  },
+  {
+   "url": "https://www.ville-grasse.fr/actualites/noel-a-grasse",
+   "nom": "Noël à Grasse - Ville de Grasse (06)",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.ville-grasse.fr/actualites/noel-a-grasse",
+    "https://www.ville-grasse.fr/systeme/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
+   "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
+    "https://www.sortir06.fr/agenda/par-mois/samedi-12-decembre-2026-noel-des-artisans/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Carmen",
+     "debut": "2027-01-23T18:30:00.000Z",
+     "lieu": "Église Holy Trinity, Cannes"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-12"
+  },
+  {
+   "url": "https://www.tradingview.com/news/afp:bfc78c4974053:0?mobileapp_new=true",
+   "nom": "Agenda hebdomadaire économique France du samedi 5 décembre 2026 au samedi 12 déc",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.tradingview.com/news/afp:bfc78c4974053:0?mobileapp_new=true"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.tradingview.com/news/afp:bb4221ff271db:0",
+   "nom": "Agenda hebdomadaire économique France du jeudi 3 décembre 2026 au jeudi 10 décem",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.tradingview.com/news/afp:bb4221ff271db:0"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.ville-grasse.fr?p=24579",
+   "nom": "Le Kiosque | Décembre 2026 - Ville de Grasse (06)",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-12",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-12T07:14:44.562Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.ville-grasse.fr?p=24579",
+    "https://www.ville-grasse.fr/systeme/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -2859,14 +3034,23 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 14
+  },
+  {
+   "le": "2026-12-12T07:14:44.562Z",
+   "testes": 8,
+   "nouvelles": 7,
+   "activees": 2,
+   "rejetees": 5,
+   "a_retester": 0,
+   "soirees_en_plus": 16
   }
  ],
- "tour": 128,
+ "tour": 135,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-11T22:01:08.210Z",
+ "maj": "2026-12-12T07:14:44.562Z",
  "resume": {
-  "actives": 1,
-  "rejetees": 122,
+  "actives": 3,
+  "rejetees": 127,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
