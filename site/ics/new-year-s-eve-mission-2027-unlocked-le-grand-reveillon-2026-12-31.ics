@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-mission-2027-unlocked-le-grand-reveillon-2026-12-31@teuf
+ y
+DTSTAMP:20261213T121913Z
+DTSTART:20261231T183000Z
+DTEND:20261231T213000Z
+SUMMARY:NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON
+LOCATION:O'Sullivans Mandelieu\, Mandelieu‑la‑Napoule
+DESCRIPTION:Le Grand Réveillon 2027 à O’Sullivans Mandelieu : live\, DJ
+  set et menu spécial pour accueillir la nouvelle année.\nInfos : https:/
+ /www.instagram.com/p/Dg5ojQNDdyB/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/Dg5ojQNDdyB/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND R
+ ÉVEILLON
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND
+  RÉVEILLON
+END:VALARM
+END:VEVENT
+END:VCALENDAR
