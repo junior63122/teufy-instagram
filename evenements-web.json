@@ -900,33 +900,6 @@
     },
     {
       "source": "web",
-      "source_site": "cotedazurdream.com",
-      "name": "Fête du Citron de Menton",
-      "start": "2026-12-13T09:00:00.000Z",
-      "venue": "Menton",
-      "city": "Menton",
-      "address": "",
-      "url": "https://cotedazurdream.com/",
-      "image": "https://cotedazurdream.com/soiree/fete-du-citron-13-dec",
-      "price": 30,
-      "tags": [
-        "festive",
-        "jazz"
-      ],
-      "description": "",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "tradition locale",
-      "accroche": "Tradition locale, jazz, 10h.",
-      "instagram": [
-        "cotedazurdream"
-      ],
-      "lien_verifie": "https://cotedazurdream.com/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "nicepremium.fr",
       "name": "Marché de Noël à Nice 2026",
       "start": "2026-12-24T09:00:00.000Z",
@@ -3991,6 +3964,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-13T12:17:06.861Z",
+  "maj_instagram": "2026-12-13T15:17:49.779Z",
   "echec_web": "2026-12-13T09:17:50.452Z"
 }
