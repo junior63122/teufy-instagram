@@ -119,7 +119,8 @@
   "proposition": "Déplacer la réunion du comité à 7h30, soit 1h30 avant l’heure de publication, et instaurer un rappel automatisé 15 min avant la publication pour vérifier l’approbation. Si le comité n’a pas validé, le robot doit suspendre la publication jusqu’à la prochaine fenêtre de 30 min.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Partiellement retenu. L'idée de suspendre la pub si pas validé est bonne (règle stricte), mais déplacer la réunion à 7h30 est arbitraire et ne résout pas le décalage horaire pour les pubs de fin de journée. C'est mieux que rien, mais Hugo a déjà couvert le fond."
+  "critique": "Partiellement retenu. L'idée de suspendre la pub si pas validé est bonne (règle stricte), mais déplacer la réunion à 7h30 est arbitraire et ne résout pas le décalage horaire pour les pubs de fin de journée. C'est mieux que rien, mais Hugo a déjà couvert le fond.",
+  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même."
  },
  {
   "id": "fonct-leila-romano-2026-12-13",
@@ -143,6 +144,7 @@
   "proposition": "Ajuster dynamiquement l'heure de réunion du comité en fonction de l'heure de publication cible. Pour une publication à 19h00, le comité doit se réunir à 18h00 (1h avant) et non 6h avant. Il faut modifier le paramètre comite_avance_h pour qu'il soit calculé comme suit : heure_pub - 1h, avec un minimum de 35 minutes pour la préparation. Cela garantit que la validation a lieu juste avant la publication, réduisant le risque de retard et d'obsolescence du contenu.",
   "sujet": "Alignement horaire robot-comité",
   "statut": "retenu",
-  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème technique (le paramètre `comite_avance_h` figé à 6h). Le reste c'est du band-aid. On modifie le code, on aligne l'horloge, on publie à l'heure. Concret, rapide, efficace. Pas besoin de réunion de 3h pour ça."
+  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème technique (le paramètre `comite_avance_h` figé à 6h). Le reste c'est du band-aid. On modifie le code, on aligne l'horloge, on publie à l'heure. Concret, rapide, efficace. Pas besoin de réunion de 3h pour ça.",
+  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même."
  }
 ]
