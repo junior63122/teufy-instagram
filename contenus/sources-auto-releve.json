@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T20:03:44.897Z",
+ "maj": "2026-12-13T09:21:11.599Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -265,6 +265,25 @@
    "source_site": "sortir06.fr",
    "source_auto": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
    "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "The Riviera Skate Balade - Gratuit",
+   "start": "2026-12-18T18:00:00.000Z",
+   "end": "2026-12-18T19:30:00.000Z",
+   "venue": "Gare du Sud",
+   "city": "",
+   "address": "",
+   "url": "https://my.weezevent.com/the-riviera-skate-balade",
+   "image": "",
+   "price": 0,
+   "tags": [],
+   "description": "The Riviera Skate Ballade - GRATUIT ET SI ON ARRIVAIT À LA ROLLER DISCO… SUR ROULETTES ? Pour lancer la soirée Roller Disco comme il se doit, on s’associe à notre partenaire The Riviera Skates pour vous proposer une grande balade en rollers 100 % gratuite dans les rues de Nice ! Le vendredi 18 décembre, rendez-vous à la Gare du Sud dès 19h00 pour glisser tous ensemble jusqu’au 109 (arrivée prévue vers 20h30). Le meilleur moyen de se chauffer les jambes dans la bonne humeur avant de filer directement sur la piste de la Grande Halle et du Frigo 16 !",
+   "popularite": null,
+   "source_site": "my.weezevent.com",
+   "source_auto": "https://my.weezevent.com/the-riviera-skate-balade",
+   "confiance": 0.85,
+   "_gratuit_du_texte": true
   }
  ],
  "sources": {
@@ -275,6 +294,9 @@
    "soirees": 1
   },
   "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": {
+   "soirees": 1
+  },
+  "https://my.weezevent.com/the-riviera-skate-balade": {
    "soirees": 1
   }
  }

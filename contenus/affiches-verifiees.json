@@ -11218,7 +11218,7 @@
  "v2|4c3348ce6bcd": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-11T07:22:12.401Z",
+  "le": "2026-12-13T09:22:01.905Z",
   "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
   "lu": {
    "titre": "",
@@ -11249,7 +11249,7 @@
  "v2|c6a8d9c16afb": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-11T09:21:32.899Z",
+  "le": "2026-12-13T09:21:46.527Z",
   "nom": "Soirées DJ du Village de Noël de Bandol",
   "lu": {
    "titre": "",
@@ -11378,7 +11378,7 @@
  "og|https://www.billetweb.fr/pro/tandem-scene-de-musiques-actuelles-du-var?event_name=tiwayo": "https://www.billetweb.fr/files/multi/20920.jpg?v=1795709693",
  "og|https://tandem83.com/evenement/tiwayo-betsy_rose-theatre_denis-hyeres-concerts-2026/": "https://tandem83.com/wp-content/uploads/2026/05/tiwayo-tandem-theatre-denis-hyeres-concerts-2026-1500x750-1.jpg",
  "og|https://letelegraphe.org/fr/agenda/1148/jb-victor": "",
- "og-le|https://letelegraphe.org/fr/agenda/1148/jb-victor": "2026-12-10T05:43:01.318Z",
+ "og-le|https://letelegraphe.org/fr/agenda/1148/jb-victor": "2026-12-13T09:21:40.185Z",
  "v2|83bb7c61f8cc": {
   "ok": false,
   "vide": true,
@@ -11892,5 +11892,84 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "og|https://my.weezevent.com/the-riviera-skate-balade": "https://static.weezevent.com/ticket/images/O24919/be69a3df-9fe7-4482-a653-27d817d6f6ef.jpeg",
+ "v2|f50bc33180ef": {
+  "ok": true,
+  "le": "2026-12-13T09:21:43.115Z",
+  "nom": "The Riviera Skate Balade - Gratuit",
+  "lu": {
+   "titre": "ROLLER DISCO BALADE EN ROLLERS",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [
+    "the Riviera skates"
+   ],
+   "lieu": "GARE DU SUD"
+  },
+  "commun": [
+   "balade",
+   "riviera"
+  ]
+ },
+ "v2|1c5c1880d7d1": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-13T09:22:21.148Z",
+  "nom": "FLAVIA COELHO",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|d6144bf9c1b2": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-13T09:22:40.536Z",
+  "nom": "Thursday Live Sessions : THE SPITTERS",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|7751eb6fbbcd": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-13T09:22:59.929Z",
+  "nom": "« De Prague aux Balkans »",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|03eca96c280c": {
+  "ok": true,
+  "le": "2026-12-13T09:23:19.733Z",
+  "nom": "Carmen",
+  "lu": {
+   "titre": "CARMEN",
+   "dates": [
+    "2027-01-23"
+   ],
+   "artistes": [
+    "Alexia Ercolani",
+    "Frédéric Diquéro",
+    "La Troupe Opér'Azur"
+   ],
+   "lieu": "Holy Trinity Church"
+  },
+  "commun": [
+   "carmen"
+  ]
  }
 }

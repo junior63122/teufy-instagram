@@ -1,57 +1,6 @@
 {
- "maj": "2026-12-12T21:18:00.411Z",
+ "maj": "2026-12-13T09:19:19.384Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
-   "start": "2026-12-12T19:00:00.000Z",
-   "end": "2026-12-12T23:30:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 boulevard Auguste Raynaud, 06100 Nice",
-   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?auto=format%2Ccompress&q=75&sharp=10&s=239671fd7f86b2e3fd9226fb70fb758f",
-   "price": 11.85,
-   "tags": [],
-   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Reggae Lovers 06"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-12T19:30:00.000Z",
-   "end": "2026-12-13T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500491453329",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl Paris"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-12T20:00:00.000Z",
-   "end": "2026-12-13T01:00:00.000Z",
-   "venue": "Hostel Villa Saint Exupery Beach",
-   "city": "Nice",
-   "address": "6 Rue Sacha Guitry, 06000 Nice",
-   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313180349",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
-   "price": 27.84,
-   "tags": [],
-   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl & Tours"
-  },
   {
    "source": "eventbrite",
    "name": "Soirée Live Music avec Dolce Farniente",
@@ -241,6 +190,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": "2026-12-19T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500409498199",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Riviera Bar Crawl Paris"
+  },
+  {
+   "source": "eventbrite",
    "name": "FAT CAT LIVE – Le retour du groove au Quartier du Poulpe",
    "start": "2026-12-18T19:30:00.000Z",
    "end": "2026-12-18T23:30:00.000Z",
@@ -343,6 +309,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-25T20:00:00.000Z",
+   "end": "2026-12-26T01:00:00.000Z",
+   "venue": "Hostel Villa Saint Exupery Beach",
+   "city": "Nice",
+   "address": "6 Rue Sacha Guitry, 06000 Nice",
+   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313210439",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
+   "price": 27.84,
+   "tags": [],
+   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Riviera Bar Crawl & Tours"
+  },
+  {
+   "source": "eventbrite",
    "name": "Concert du nouvel an à Lyon : Musicâme France",
    "start": "2026-12-29T19:00:00.000Z",
    "end": "2026-12-29T20:15:00.000Z",
@@ -413,7 +396,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 24
+   "evenements": 23
   },
   {
    "source": "ticketmaster-api",
