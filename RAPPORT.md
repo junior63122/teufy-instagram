@@ -2,20 +2,20 @@
 
 Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habituelle du compte pour ce format, 100 = deux fois mieux. Elle combine likes, commentaires (×2), enregistrements (×3), partages (×4), abonnés gagnés (×10), visites du profil, portée et, pour les reels, la part de la vidéo regardée.
 
-**Abonnés** : 14386 (-81 sur 30 jours) · **Posts notés** : 96 · **Moyenne bot** : 32 · **Moyenne posts de l'équipe** : 70
+**Abonnés** : 14386 (-79 sur 30 jours) · **Posts notés** : 97 · **Moyenne bot** : 32 · **Moyenne posts de l'équipe** : 71
 
-## Objectif du prochain post : 31/100
+## Objectif du prochain post : 32/100
 
+- 2026-12-11 pret-2026-12-11-grande-vadrouille : 30/100 ❌
 - 2026-12-06 libre : 9/100 ❌
 - 2026-12-05 pret-2026-12-05-reel-samedi : 14/100 ❌
 - 2026-12-04 incontournables-techno : 100/100 ✅
 - 2026-12-03 incontournables-tekno : 28/100 ❌
-- 2026-12-02 bonplan-petits-prix : 25/100 ❌
+- 2026-12-02 bonplan-petits-prix : 26/100 ❌
 - 2026-12-02 veille : 32/100 ✅
 - 2026-12-01 bonplan-a-reserver : 12/100 ❌
-- 2026-11-30 reel-tendance : 26/100 ❌
+- 2026-11-30 reel-tendance : 27/100 ❌
 - 2026-11-30 libre : 16/100 ❌
-- 2026-11-29 libre : 36/100 ✅
 
 ## Meilleurs posts
 
@@ -27,16 +27,16 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 | 2026-01-02 | équipe | 🔥 Les premières soirées techno de l’ann | **100** | 3821 | 123 | 9 | 26 | 80 | 10 |
 | 2025-12-24 | équipe | Les soirées du Nouvel An arrivent. | **100** | 3900 | 81 | 1 | 18 | 58 | 3 |
 | 2025-12-18 | équipe | 🎆 NOUVEL AN 2025 🎆 | **100** | 806 | 9 | 10 | 1 | 1 | 0 |
+| 2025-11-17 | équipe | La vérité, c’est qu’on a tous déjà eu ce | **100** | 1615 | 67 | 8 | 3 | 14 | 1 |
 | 2025-11-07 | équipe | LES ÉVÉNEMENTS TECHNO DE LA CÔTE D’AZUR  | **100** | 1749 | 43 | 1 | 10 | 33 | 9 |
 | 2025-10-30 | équipe | Teufy x Panda Events  | **100** | 1444 | 30 | 3 | 0 | 35 | 3 |
 | 2025-10-20 | équipe | 🎃 CONCOURS HALLOWEEN TEUFY 🎃 ( FINIE ) | **100** | 2261 | 30 | 30 | 3 | 8 | 13 |
-| 2025-10-15 | équipe | 👻 Les soirées les plus flippantes arriv | **100** | 5442 | 105 | 13 | 46 | 174 | 11 |
 
 ## Moins bons
 
 | Date | Par | Post | Note /100 | Portée | Likes | Comm. | Enreg. | Partages | Abonnés gagnés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-26 | bot | reel-viral | **6** | 158 | 1 | 0 | 0 | 0 | 0 |
+| 2026-11-26 | bot | reel-viral | **7** | 158 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-08 | bot | incontournables-commercial | **7** | 355 | 1 | 0 | 0 | 0 | 0 |
 | 2026-11-14 | bot | reel-grand-debat | **8** | 439 | 0 | 0 | 0 | 0 | - |
 | 2026-12-06 | bot | libre | **9** | 241 | 2 | 0 | 0 | 0 | 0 |
@@ -46,9 +46,9 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 
 Écart de note moyen quand le post a ce trait (heure, jour, format, type, style, lieu, ville, source, prix, hashtags, forme de la légende…), sur 2 posts minimum.
 
-**Ce qui fait monter** : hashtag:#hardtechno (+44, 4 posts) · hashtag:#acidtechno (+44, 2 posts) · hashtag:#technoparty (+44, 2 posts) · hashtag:#soiréetechno (+44, 2 posts) · lieu:green-musik (+44, 2 posts) · heure:22h (+35, 2 posts) · hashtag:#danse (+35, 3 posts) · hashtag:#evenement (+30, 2 posts) · hashtag:#france (+30, 2 posts) · hashtag:#sudest (+30, 2 posts) · hashtag:#fun (+30, 2 posts) · hashtag:#goodvibes (+30, 2 posts)
+**Ce qui fait monter** : hashtag:#hardtechno (+44, 4 posts) · hashtag:#acidtechno (+44, 2 posts) · hashtag:#technoparty (+44, 2 posts) · hashtag:#soiréetechno (+44, 2 posts) · lieu:green-musik (+44, 2 posts) · heure:22h (+36, 2 posts) · hashtag:#danse (+35, 3 posts) · hashtag:#clubfrance (+31, 2 posts) · hashtag:#realite (+31, 2 posts) · hashtag:#verite (+31, 2 posts) · hashtag:#sortircannes (+30, 3 posts) · hashtag:#evenement (+30, 2 posts)
 
-**Ce qui fait baisser** : style:annees-2000 (-48, 2 posts) · lieu:playa-chica-glass-club-cannes (-47, 2 posts) · style:latino (-47, 2 posts) · style:amapiano (-47, 2 posts) · style:tech-house (-42, 6 posts) · jour:sam (-41, 5 posts) · style:house (-41, 4 posts) · style:afro (-40, 7 posts) · type:bonplan-a-reserver (-39, 4 posts) · prix:inconnu (-39, 3 posts)
+**Ce qui fait baisser** : style:annees-2000 (-48, 2 posts) · lieu:playa-chica-glass-club-cannes (-46, 2 posts) · style:latino (-46, 2 posts) · style:amapiano (-46, 2 posts) · style:tech-house (-42, 6 posts) · jour:sam (-41, 5 posts) · style:house (-41, 4 posts) · style:afro (-40, 7 posts) · type:bonplan-a-reserver (-39, 4 posts) · prix:inconnu (-39, 3 posts)
 
 ## Analyse de la semaine du 2026-12-12
 
