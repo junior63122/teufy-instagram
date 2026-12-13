@@ -1,5 +1,5 @@
 {
- "le": "2026-12-12T20:45:55.358Z",
+ "le": "2026-12-13T07:12:30.936Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -95,52 +95,52 @@
    "soirees": 2
   },
   "https://www.eventbrite.fr/d/france--nice/nightlife/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 18
   },
   "https://www.eventbrite.fr/d/france--nice/parties/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--cannes/parties/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--antibes/nightlife/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--toulon/nightlife/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 20
   },
   "https://www.eventbrite.fr/d/france--nice/music--events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 8
   },
   "https://www.eventbrite.fr/d/france--cannes/music--events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 8
   },
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 8
   },
   "https://www.eventbrite.fr/d/france--saint-tropez/events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 16
   },
   "https://www.eventbrite.fr/d/france--frejus/events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 16
   },
   "https://www.eventbrite.fr/d/france--toulon/music--events/": {
-   "http": 405,
-   "soirees": 0
+   "http": 200,
+   "soirees": 8
   },
   "https://www.bizouk.com/": {
    "http": 200,
@@ -149,32 +149,32 @@
   },
   "https://www.bizouk.com/?region=provence-alpes-cote-d-azur": {
    "http": 200,
-   "soirees": 7,
+   "soirees": 5,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 23,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 6,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
@@ -189,7 +189,7 @@
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -226,17 +226,17 @@
   },
   "https://le109.nice.fr/": {
    "http": 200,
-   "soirees": 11,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://zenith-toulon.com/": {
    "http": 200,
-   "soirees": 60,
+   "soirees": 59,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://tandem83.com/programmation/": {
    "http": 200,
-   "soirees": 11,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://letelegraphe.org/": {
@@ -246,43 +246,37 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-12T09:18:12.773Z",
+  "maj": "2026-12-12T21:19:46.178Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 61,
-  "sans_heure": 5,
-  "sans_prix": 21,
-  "sans_affiche": 17,
-  "sans_billetterie": 6,
+  "semaine": 40,
+  "sans_heure": 4,
+  "sans_prix": 12,
+  "sans_affiche": 11,
+  "sans_billetterie": 4,
   "par_ville": {
    "Fréjus-Plage": 2,
-   "Nice": 30,
-   "Antibes": 4,
+   "Nice": 23,
    "Toulon": 2,
-   "Mandelieu": 1,
-   "Cannes": 4,
    "Menton": 1,
    "Monaco": 4,
    "Théoule-sur-Mer": 1,
-   "Roquebrune-sur-Argens": 1,
+   "Antibes": 1,
    "Valbonne": 1,
-   "Hyères": 1,
-   "Bandol": 2,
-   "Fréjus": 2,
+   "Bandol": 1,
+   "Fréjus": 1,
    "La Valette-du-Var": 1,
-   "Auron": 1,
-   "Vitrolles": 1,
-   "Vars": 1,
-   "Côte d'Azur": 1
+   "Cannes": 1,
+   "Auron": 1
   }
  },
  "images": {
-  "total": 74,
-  "sans_image": 23,
-  "dans_7_jours": 8
+  "total": 67,
+  "sans_image": 21,
+  "dans_7_jours": 9
  },
  "sites_lieux": {
   "verifies": 97,
@@ -292,11 +286,11 @@
  "alertes": [
   {
    "sujet": "Sources",
-   "detail": "18 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://www.bizouk.com/ (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venu"
+   "detail": "6 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.bizouk.com/ (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venue/lillys-club-monte-carlo (200) ; https://xceed.me/fr/saint-tropez/events (200) ; https://xceed.me/fr/toulon/events (200)"
   },
   {
    "sujet": "Images",
-   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang (MJC Picaud / Studio 13, 2026-12-12) ; Ben Carter (Le Dix-Huit, 2026-12-12) ; Take Control (High Club, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18)"
+   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Take Control (High Club, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
   },
   {
    "sujet": "Relecture",
@@ -304,30 +298,30 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-12T20:48:09.903Z",
+  "maj": "2026-12-13T07:14:21.654Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 12,
-    "soirees_publiees": 11,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
     "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
     "type": "recherche-web",
-    "soirees": 1,
-    "soirees_publiees": 1,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
     "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
     "type": "recherche-web",
-    "soirees": 1,
-    "soirees_publiees": 1,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -351,23 +345,23 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-12T20:48:09.903Z",
+   "le": "2026-12-13T07:14:21.654Z",
    "testes": 4,
-   "nouvelles": 1,
-   "activees": 1,
+   "nouvelles": 0,
+   "activees": 0,
    "rejetees": 0,
    "a_retester": 0,
-   "soirees_en_plus": 15
+   "soirees_en_plus": 1
   }
  },
  "relecture": {
-  "maj": "2026-12-12T20:48:27.635Z",
-  "soirees_a_venir": 70,
-  "relues_ce_passage": 10,
+  "maj": "2026-12-13T07:14:23.282Z",
+  "soirees_a_venir": 51,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 62,
+   "source_illisible": 63,
    "confirmee": 27,
-   "non_confirmee": 1,
+   "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
@@ -376,10 +370,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 25,
-   "billetterie": 27,
-   "affiche": 26,
-   "heure": 6
+   "affiche": 23,
+   "billetterie": 17,
+   "prix": 18,
+   "heure": 5
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -401,120 +395,6 @@
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "Soirées DJ du Village de Noël de Bandol",
-    "jour": "2026-12-12",
-    "lieu": "Quai Charles de Gaulle, Bandol",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Golden Vibes & Birthday Party",
-    "jour": "2026-12-12",
-    "lieu": "Playa Chica, Mandelieu-la-Napoule",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée techno à Frigo 16",
-    "jour": "2026-12-12",
-    "lieu": "89 route de Turin, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Concert de Noël Vanina & Friends",
-    "jour": "2026-12-12",
-    "lieu": "Espace Miramar, Cannes",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Ben Carter",
-    "jour": "2026-12-12",
-    "lieu": "Le Dix-Huit, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "LA CALIFORNIA LOVE",
-    "jour": "2026-12-12",
-    "lieu": "Gare Croisette, Cannes",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Slackreb Live Set",
-    "jour": "2026-12-12",
-    "lieu": "Green Musik, Antibes",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Saturday Night Fever",
-    "jour": "2026-12-12",
-    "lieu": "Bull-Dog Pub Pompei, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "LA FEVER – ÉDITION SINNERS",
-    "jour": "2026-12-12",
-    "lieu": "Le Swing, Nice",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "TOCARDISE 12/12",
-    "jour": "2026-12-12",
-    "lieu": "Green Room, Antibes",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "La Tocardise – édition Hard",
-    "jour": "2026-12-12",
-    "lieu": "Green Musik, Antibes",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Take Control",
-    "jour": "2026-12-12",
-    "lieu": "High Club, Nice",
-    "manque": [
-     "heure"
-    ]
-   },
-   {
-    "nom": "DJ K‑NET",
-    "jour": "2026-12-12",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
    {
     "nom": "DJ K‑NET (after) – Berlin Techno",
     "jour": "2026-12-12",
@@ -702,6 +582,14 @@
     ]
    },
    {
+    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "jour": "2026-12-19",
+    "lieu": "Quai Charles de Gaulle, Bandol",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
     "nom": "Kids Party",
     "jour": "2026-12-19",
     "lieu": "Mama Claus, Nice",
@@ -749,6 +637,68 @@
     "nom": "Les Bonnes Franquettes - Christmas",
     "jour": "2026-12-19",
     "lieu": "La Séguinière, Valbonne",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Technoël 2026",
+    "jour": "2026-12-19",
+    "lieu": "Dieze Warehouse, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
+    "jour": "2026-12-21",
+    "lieu": "Glass Club Cannes, Cannes",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Brunch festif",
+    "jour": "2026-12-25",
+    "lieu": "Mama Claus, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Brunch festif Mama Shelter Nice",
+    "jour": "2026-12-25",
+    "lieu": "Mama Shelter Nice, Nice",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "La Sauvagerie de Noël",
+    "jour": "2026-12-25",
+    "lieu": "Honey Club, Antibes",
+    "manque": [
+     "heure",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Dj Set - Nico Pac",
+    "jour": "2026-12-26",
+    "lieu": "Mama Shelter Nice, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "MANSORY MUZIK",
+    "jour": "2026-12-26",
+    "lieu": "L'Antre, Nice",
     "manque": [
      "affiche"
     ]

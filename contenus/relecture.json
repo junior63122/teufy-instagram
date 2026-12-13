@@ -1982,6 +1982,48 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://bandoltourisme.fr/agenda/soirees-dj#2026-12-19": {
+   "nom": "Soirées DJ du Village de Noël de Bandol",
+   "jour": "2026-12-19",
+   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "lieu": "Quai Charles de Gaulle, Bandol",
+   "relu_le": "2026-12-13T07:14:23.282Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "non_confirmee",
+   "verdicts": {
+    "date": "absent_de_la_source",
+    "heure": "confirme",
+    "lieu": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": false
+  },
+  "https://shotgun.live/fr/venues/l-antre#2026-12-26": {
+   "nom": "MANSORY MUZIK",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/fr/venues/l-antre",
+   "lieu": "L'Antre, Nice",
+   "relu_le": "2026-12-13T07:14:23.282Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2814,16 +2856,16 @@
    }
   }
  },
- "tour": 147,
+ "tour": 149,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-12T20:48:27.635Z",
+ "maj": "2026-12-13T07:14:23.282Z",
  "resume": {
-  "soirees_a_venir": 70,
-  "relues_ce_passage": 10,
+  "soirees_a_venir": 51,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 62,
+   "source_illisible": 63,
    "confirmee": 27,
-   "non_confirmee": 1,
+   "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
@@ -2832,10 +2874,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 25,
-   "billetterie": 27,
-   "affiche": 26,
-   "heure": 6
+   "affiche": 23,
+   "billetterie": 17,
+   "prix": 18,
+   "heure": 5
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -2845,120 +2887,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "Soirées DJ du Village de Noël de Bandol",
-   "jour": "2026-12-12",
-   "lieu": "Quai Charles de Gaulle, Bandol",
-   "manque": [
-    "prix"
-   ]
-  },
-  {
-   "nom": "Golden Vibes & Birthday Party",
-   "jour": "2026-12-12",
-   "lieu": "Playa Chica, Mandelieu-la-Napoule",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Soirée techno à Frigo 16",
-   "jour": "2026-12-12",
-   "lieu": "89 route de Turin, Nice",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Concert de Noël Vanina & Friends",
-   "jour": "2026-12-12",
-   "lieu": "Espace Miramar, Cannes",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Ben Carter",
-   "jour": "2026-12-12",
-   "lieu": "Le Dix-Huit, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "LA CALIFORNIA LOVE",
-   "jour": "2026-12-12",
-   "lieu": "Gare Croisette, Cannes",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Slackreb Live Set",
-   "jour": "2026-12-12",
-   "lieu": "Green Musik, Antibes",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Saturday Night Fever",
-   "jour": "2026-12-12",
-   "lieu": "Bull-Dog Pub Pompei, Nice",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "LA FEVER – ÉDITION SINNERS",
-   "jour": "2026-12-12",
-   "lieu": "Le Swing, Nice",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "TOCARDISE 12/12",
-   "jour": "2026-12-12",
-   "lieu": "Green Room, Antibes",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "La Tocardise – édition Hard",
-   "jour": "2026-12-12",
-   "lieu": "Green Musik, Antibes",
-   "manque": [
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Take Control",
-   "jour": "2026-12-12",
-   "lieu": "High Club, Nice",
-   "manque": [
-    "heure"
-   ]
-  },
-  {
-   "nom": "DJ K‑NET",
-   "jour": "2026-12-12",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
   {
    "nom": "DJ K‑NET (after) – Berlin Techno",
    "jour": "2026-12-12",
@@ -3146,6 +3074,14 @@
    ]
   },
   {
+   "nom": "Soirées DJ du Village de Noël de Bandol",
+   "jour": "2026-12-19",
+   "lieu": "Quai Charles de Gaulle, Bandol",
+   "manque": [
+    "prix"
+   ]
+  },
+  {
    "nom": "Kids Party",
    "jour": "2026-12-19",
    "lieu": "Mama Claus, Nice",
@@ -3247,6 +3183,14 @@
    "nom": "Dj Set - Nico Pac",
    "jour": "2026-12-26",
    "lieu": "Mama Shelter Nice, Nice",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
+   "nom": "MANSORY MUZIK",
+   "jour": "2026-12-26",
+   "lieu": "L'Antre, Nice",
    "manque": [
     "affiche"
    ]
