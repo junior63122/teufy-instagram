@@ -4,6 +4,19 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 13/12/2026 : veille quotidienne
+
+- **Relevé du robot** : dernier relevé le 12/12 à 20 h 45 UTC. L'horaire GitHub de 5 h 17 part avec jusqu'à 15 h de retard ; le déclencheur externe de 7 h 11 fait le relevé du matin. Rien de cassé.
+- **Instagram** : v26.0 utilisée, Meta annonce v27.0 (en-tête). Aucune entrée nouvelle au changelog de la plateforme depuis octobre. Rien à changer.
+- **Gemini** : crédits prépayés épuisés (HTTP 402) constatés le 12/12 au soir par le robot. Le relevé ne le voit pas (il ne lit que la liste des modèles, sans dépense). Le robot passe à Groq, puis au carrousel de secours sans IA : les publications ne sont pas bloquées. À recharger par le directeur dans AI Studio. Aucun retrait de modèle annoncé (gemini-3.8-flash en service).
+- **Groq** : aucun retrait de modèle annoncé. Un article signale, sans confirmation officielle, un courriel de Groq annonçant des limites gratuites plus basses à partir du 14/12 (10 requêtes par minute, 100 par jour et par modèle). Si c'est confirmé, le comité marketing (186 personnages simulés) dépassera ces limites : à surveiller dans les passages du 14/12 (429 en série).
+- **GitHub, Node, npm** : actions à jour ; Node 22 utilisé, LTS 26 ; 0 faille (racine et studio).
+- **Sources** : Shotgun 429 et Eventbrite 405 toujours bloqués aux robots, non contournés. Nouvelles sources actives : nouvelle-vague.com (12 soirées, 11 publiées).
+- **Soirées (7 jours)** : 61 soirées (Nice 30) ; sans heure 5, sans prix 21, sans affiche 17, sans billetterie 6. 8 soirées proches sans affiche ni photo.
+- **Relecture** : La Grande Vadrouille (19/12) : le style « DJ set » est retiré de la fiche du site (absent de la page source relue). Le post publié reste juste : l'affiche officielle annonce « Menu, DJs, horaires, réservation ».
+- **Réparé hier soir (contrôle des publications)** : la réunion extraordinaire de l'équipe était coupée à 12 min à chaque passage horaire. Elle a maintenant un plafond IA de 9 min, sans pause après l'échéance. Tenue le 12/12 à 21 h 12 (heure de Paris), partielle faute d'IA.
+- **Drive** : aucune nouvelle vidéo depuis le 21/11, sauvegarde à jour.
+
 ## 12/12/2026 : veille quotidienne
 - **Relevé technique** : celui de 5 h 17 UTC n'est pas encore parti à 6 h 50 (horaire retardé par GitHub, comme chaque jour ;
   le robot de veille le relance vers 7 h 10). Dernier relevé : 11/12 à 21 h 59 UTC, réussi. API Instagram en v26.0 (Meta en
