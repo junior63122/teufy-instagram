@@ -1,16 +1,6 @@
 {
   "extras": [
     {
-      "date": "2026-12-05",
-      "type": "pret",
-      "variante": "2026-12-05-reel-samedi",
-      "remplace": "reel",
-      "raison": "Revue de croissance du 01/12 : 2e réel en vraies vidéos de soirée à la place du réel « tendance » du samedi (28/11 : 1 058 comptes touchés). Publié seulement si validé (publication.json « valide »).",
-      "cree_le": "2026-12-01T11:00:00Z",
-      "premier": true,
-      "heure_utc": 17
-    },
-    {
       "date": "2026-12-11",
       "type": "pret",
       "variante": "2026-12-11-grande-vadrouille",
@@ -84,6 +74,6 @@
     }
   ],
   "_note": "Écrit par le robot (src/reactif.mjs) : suites programmées après un engouement, jours déplacés selon les résultats, journal des changements.",
-  "dernier_controle": "2026-12-12T21:08:18.909Z",
+  "dernier_controle": "2026-12-13T02:12:04.564Z",
   "dernier_replanning": "2026-12-07T15:07:39.439Z"
 }
