@@ -2024,6 +2024,119 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/p/dgfgj8bmtnl#2026-12-17": {
+   "nom": "La Jam Session",
+   "jour": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgfgj8BMTnL/",
+   "lieu": "Zitto Speakeasy, Nice",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg48ueilw-e#2026-12-17": {
+   "nom": "CASSÉ‑NOISETTE",
+   "jour": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dg48UEIlW-E/",
+   "lieu": "Palais Nikaïa, Nice",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://my.weezevent.com/the-riviera-skate-balade#2026-12-18": {
+   "nom": "The Riviera Skate Balade - Gratuit",
+   "jour": "2026-12-18",
+   "url": "https://my.weezevent.com/the-riviera-skate-balade",
+   "lieu": "Gare du Sud",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/reel/dg3aifxqgex#2026-12-19": {
+   "nom": "Illuminations de Noël et feu d’artifice",
+   "jour": "2026-12-19",
+   "url": "https://www.instagram.com/reel/Dg3aIfxqgeX/",
+   "lieu": "Place Foch – Hôtel de Ville, Le Cannet",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg3ja0no1so#2026-12-19": {
+   "nom": "Delta JNT – DJ Set",
+   "jour": "2026-12-19",
+   "url": "https://www.instagram.com/p/Dg3jA0no1sO/",
+   "lieu": "Le Barathym, Toulon",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2854,29 +2967,59 @@
     "date": "source_illisible",
     "lieu": "source_illisible"
    }
+  },
+  "actu|2026-12|o sullivans mandelieu prépare le grand réveillon du nouvel an 2027": {
+   "titre": "Le Grand Réveillon d’O’Sullivans Mandelieu le 31 décembre 2026",
+   "source": "https://www.instagram.com/p/Dg5ojQNDdyB/",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
+  },
+  "actu|2026-12|multi prizme ii débarque à nice le 13 février 2027": {
+   "titre": "Multi Prizme II : le 109 de Nice se transforme en multivers le 13 février 2027",
+   "source": "https://www.instagram.com/reel/Dg5RZy7AJ9R/",
+   "relu_le": "2026-12-13T20:00:33.571Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
   }
  },
- "tour": 149,
+ "tour": 156,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-13T07:14:23.282Z",
+ "maj": "2026-12-13T20:00:33.571Z",
  "resume": {
-  "soirees_a_venir": 51,
-  "relues_ce_passage": 2,
+  "soirees_a_venir": 53,
+  "relues_ce_passage": 5,
   "soirees": {
-   "source_illisible": 63,
-   "confirmee": 27,
+   "source_illisible": 67,
+   "confirmee": 28,
    "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
    "confirmee": 2,
-   "source_illisible": 49,
+   "source_illisible": 51,
    "non_confirmee": 3
   },
   "manquants": {
-   "affiche": 23,
-   "billetterie": 17,
-   "prix": 18,
+   "billetterie": 21,
+   "prix": 21,
+   "affiche": 24,
    "heure": 5
   },
   "relecteurs": [
@@ -2887,14 +3030,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "DJ K‑NET (after) – Berlin Techno",
-   "jour": "2026-12-12",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
   {
    "nom": "Réouverture du Calypso",
    "jour": "2026-12-13",
@@ -2915,7 +3050,7 @@
   {
    "nom": "Plages Comedy Club – édition 2",
    "jour": "2026-12-16",
-   "lieu": "Le Dix-Huit, Nice",
+   "lieu": "Le Dix‑Huit, Nice",
    "manque": [
     "prix",
     "affiche",
@@ -2941,9 +3076,27 @@
    ]
   },
   {
+   "nom": "La Jam Session",
+   "jour": "2026-12-17",
+   "lieu": "Zitto Speakeasy, Nice",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Facteur Party – Soirée des célibataires",
    "jour": "2026-12-17",
    "lieu": "Calypso, Fréjus",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "CASSÉ‑NOISETTE",
+   "jour": "2026-12-17",
+   "lieu": "Palais Nikaïa, Nice",
    "manque": [
     "prix",
     "billetterie"
@@ -2984,9 +3137,17 @@
    ]
   },
   {
+   "nom": "The Riviera Skate Balade - Gratuit",
+   "jour": "2026-12-18",
+   "lieu": "Gare du Sud",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
    "nom": "Adamé live",
    "jour": "2026-12-18",
-   "lieu": "Le Dix-Huit, Nice",
+   "lieu": "Le Dix‑Huit, Nice",
    "manque": [
     "prix",
     "affiche",
@@ -3031,7 +3192,7 @@
   {
    "nom": "Le Dix‑Huit – Rap & Pop‑Rock Night",
    "jour": "2026-12-18",
-   "lieu": "Le Dix-Huit, Nice",
+   "lieu": "Le Dix‑Huit, Nice",
    "manque": [
     "prix"
    ]
@@ -3092,6 +3253,16 @@
    ]
   },
   {
+   "nom": "Illuminations de Noël et feu d’artifice",
+   "jour": "2026-12-19",
+   "lieu": "Place Foch – Hôtel de Ville, Le Cannet",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
    "jour": "2026-12-19",
    "lieu": "Marché Forville, Cannes",
@@ -3139,6 +3310,14 @@
    "lieu": "Dieze Warehouse, Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Delta JNT – DJ Set",
+   "jour": "2026-12-19",
+   "lieu": "Le Barathym, Toulon",
+   "manque": [
     "billetterie"
    ]
   },

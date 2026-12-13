@@ -1242,18 +1242,44 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-13T07:14:21.654Z",
-   "soirees": 0,
-   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "vides": 0,
+   "teste_le": "2026-12-13T20:00:07.411Z",
+   "soirees": 15,
+   "raison": "15 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
     "https://nouvelle-vague.com/wp-json/tribe/events/v1/"
    ],
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "Thursday Live Sessions : DIRTY DEEP",
+     "debut": "2026-12-17T17:30:00.000Z",
+     "lieu": "Grimaldi Forum, Monaco"
+    },
+    {
+     "nom": "« Echoes From Morocco »",
+     "debut": "2026-12-17T19:00:00.000Z",
+     "lieu": "Théâtre de Grasse, Grasse"
+    },
+    {
+     "nom": "KLT & ALICE CHAHBAZIAN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Lou Mesclun, Nice"
+    },
+    {
+     "nom": "DAVID SUN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Stockfish, Nice"
+    },
+    {
+     "nom": "FELIX RADU",
+     "debut": "2026-12-18T19:30:00.000Z",
+     "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
+    }
+   ],
+   "soirees_publiees": 11,
    "activee_le": "2026-12-11"
   },
   {
@@ -2822,18 +2848,24 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-13T07:14:21.654Z",
-   "soirees": 0,
-   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "vides": 0,
+   "teste_le": "2026-12-13T20:00:07.411Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/du-18-decembre-au-10-janvier-2027-reves-de-cirque-museum/"
    ],
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "Carmen",
+     "debut": "2027-01-23T18:30:00.000Z",
+     "lieu": "Église Holy Trinity, Cannes"
+    }
+   ],
+   "soirees_publiees": 1,
    "activee_le": "2026-12-12"
   },
   {
@@ -2870,18 +2902,24 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-13T07:14:21.654Z",
-   "soirees": 0,
-   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "vides": 0,
+   "teste_le": "2026-12-13T20:00:07.411Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
     "https://www.sortir06.fr/agenda/par-mois/samedi-12-decembre-2026-noel-des-artisans/"
    ],
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "Carmen",
+     "debut": "2027-01-23T18:30:00.000Z",
+     "lieu": "Église Holy Trinity, Cannes"
+    }
+   ],
+   "soirees_publiees": 1,
    "activee_le": "2026-12-12"
   },
   {
@@ -2962,7 +3000,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-13T07:14:21.654Z",
+   "teste_le": "2026-12-13T20:00:07.411Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -2973,8 +3011,31 @@
      "lieu": "Gare du Sud"
     }
    ],
-   "soirees_publiees": 0,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-12"
+  },
+  {
+   "url": "https://lecannet-tourisme.fr/",
+   "nom": "Le Cannet Tourisme ️",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-13",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-13T20:00:07.411Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://lecannet-tourisme.fr/",
+    "https://lecannet-tourisme.fr/fr/agenda/",
+    "https://lecannet-tourisme.fr/fr/billetterie/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -3049,14 +3110,23 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 1
+  },
+  {
+   "le": "2026-12-13T20:00:07.411Z",
+   "testes": 5,
+   "nouvelles": 1,
+   "activees": 0,
+   "rejetees": 1,
+   "a_retester": 0,
+   "soirees_en_plus": 18
   }
  ],
- "tour": 136,
+ "tour": 137,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-13T07:14:21.654Z",
+ "maj": "2026-12-13T20:00:07.411Z",
  "resume": {
   "actives": 4,
-  "rejetees": 127,
+  "rejetees": 128,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [

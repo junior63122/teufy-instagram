@@ -1,5 +1,5 @@
 {
- "le": "2026-12-13T07:12:30.936Z",
+ "le": "2026-12-13T19:57:53.425Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -95,52 +95,52 @@
    "soirees": 2
   },
   "https://www.eventbrite.fr/d/france--nice/nightlife/": {
-   "http": 200,
-   "soirees": 18
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--nice/parties/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--cannes/parties/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--antibes/nightlife/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/monaco--monaco/nightlife/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--toulon/nightlife/": {
-   "http": 200,
-   "soirees": 20
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--nice/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--cannes/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--saint-tropez/events/": {
-   "http": 200,
-   "soirees": 16
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--frejus/events/": {
-   "http": 200,
-   "soirees": 16
+   "http": 405,
+   "soirees": 0
   },
   "https://www.eventbrite.fr/d/france--toulon/music--events/": {
-   "http": 200,
-   "soirees": 8
+   "http": 405,
+   "soirees": 0
   },
   "https://www.bizouk.com/": {
    "http": 200,
@@ -154,7 +154,7 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 23,
+   "soirees": 25,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
@@ -164,27 +164,27 @@
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 19,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 9,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 9,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
@@ -246,22 +246,21 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-12T21:19:46.178Z",
+  "maj": "2026-12-13T09:21:01.362Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 40,
+  "semaine": 42,
   "sans_heure": 4,
-  "sans_prix": 12,
-  "sans_affiche": 11,
-  "sans_billetterie": 4,
+  "sans_prix": 14,
+  "sans_affiche": 12,
+  "sans_billetterie": 3,
   "par_ville": {
+   "Toulon": 3,
    "Fréjus-Plage": 2,
    "Nice": 23,
-   "Toulon": 2,
-   "Menton": 1,
    "Monaco": 4,
    "Théoule-sur-Mer": 1,
    "Antibes": 1,
@@ -269,14 +268,16 @@
    "Bandol": 1,
    "Fréjus": 1,
    "La Valette-du-Var": 1,
+   "La Farlède": 1,
    "Cannes": 1,
-   "Auron": 1
+   "Auron": 1,
+   "Le Cannet": 1
   }
  },
  "images": {
-  "total": 67,
-  "sans_image": 21,
-  "dans_7_jours": 9
+  "total": 65,
+  "sans_image": 20,
+  "dans_7_jours": 8
  },
  "sites_lieux": {
   "verifies": 97,
@@ -286,11 +287,11 @@
  "alertes": [
   {
    "sujet": "Sources",
-   "detail": "6 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.bizouk.com/ (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venue/lillys-club-monte-carlo (200) ; https://xceed.me/fr/saint-tropez/events (200) ; https://xceed.me/fr/toulon/events (200)"
+   "detail": "18 source(s) sans soirée lue : https://shotgun.live/fr/cities/nice (429) ; https://www.eventbrite.fr/d/france--nice/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/parties/ (405) ; https://www.eventbrite.fr/d/france--cannes/parties/ (405) ; https://www.eventbrite.fr/d/france--antibes/nightlife/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/nightlife/ (405) ; https://www.eventbrite.fr/d/france--toulon/nightlife/ (405) ; https://www.eventbrite.fr/d/france--nice/music--events/ (405) ; https://www.eventbrite.fr/d/france--cannes/music--events/ (405) ; https://www.eventbrite.fr/d/monaco--monaco/music--events/ (405) ; https://www.eventbrite.fr/d/france--saint-tropez/events/ (405) ; https://www.eventbrite.fr/d/france--frejus/events/ (405) ; https://www.eventbrite.fr/d/france--toulon/music--events/ (405) ; https://www.bizouk.com/ (200) ; https://xceed.me/fr/cannes/events (200) ; https://xceed.me/fr/monaco/venu"
   },
   {
    "sujet": "Images",
-   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Take Control (High Club, 2026-12-12) ; Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix-Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
+   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
   },
   {
    "sujet": "Relecture",
@@ -298,30 +299,30 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-13T07:14:21.654Z",
+  "maj": "2026-12-13T20:00:07.411Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 0,
-    "soirees_publiees": 0,
+    "soirees": 15,
+    "soirees_publiees": 11,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
     "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
     "type": "recherche-web",
-    "soirees": 0,
-    "soirees_publiees": 0,
+    "soirees": 1,
+    "soirees_publiees": 1,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
     "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
     "type": "recherche-web",
-    "soirees": 0,
-    "soirees_publiees": 0,
+    "soirees": 1,
+    "soirees_publiees": 1,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -329,11 +330,11 @@
     "nom": "Panda Events",
     "type": "site-organisateur",
     "soirees": 1,
-    "soirees_publiees": 0,
+    "soirees_publiees": 1,
     "trouvee_par": "Kylian Brémond"
    }
   ],
-  "rejetees": 127,
+  "rejetees": 128,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -345,34 +346,34 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-13T07:14:21.654Z",
-   "testes": 4,
-   "nouvelles": 0,
+   "le": "2026-12-13T20:00:07.411Z",
+   "testes": 5,
+   "nouvelles": 1,
    "activees": 0,
-   "rejetees": 0,
+   "rejetees": 1,
    "a_retester": 0,
-   "soirees_en_plus": 1
+   "soirees_en_plus": 18
   }
  },
  "relecture": {
-  "maj": "2026-12-13T07:14:23.282Z",
-  "soirees_a_venir": 51,
-  "relues_ce_passage": 2,
+  "maj": "2026-12-13T20:00:33.571Z",
+  "soirees_a_venir": 53,
+  "relues_ce_passage": 5,
   "soirees": {
-   "source_illisible": 63,
-   "confirmee": 27,
+   "source_illisible": 67,
+   "confirmee": 28,
    "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
    "confirmee": 2,
-   "source_illisible": 49,
+   "source_illisible": 51,
    "non_confirmee": 3
   },
   "manquants": {
-   "affiche": 23,
-   "billetterie": 17,
-   "prix": 18,
+   "billetterie": 21,
+   "prix": 21,
+   "affiche": 24,
    "heure": 5
   },
   "relecteurs": [
@@ -396,14 +397,6 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "DJ K‑NET (after) – Berlin Techno",
-    "jour": "2026-12-12",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
     "nom": "Réouverture du Calypso",
     "jour": "2026-12-13",
     "lieu": "Calypso, Fréjus",
@@ -423,7 +416,7 @@
    {
     "nom": "Plages Comedy Club – édition 2",
     "jour": "2026-12-16",
-    "lieu": "Le Dix-Huit, Nice",
+    "lieu": "Le Dix‑Huit, Nice",
     "manque": [
      "prix",
      "affiche",
@@ -449,9 +442,27 @@
     ]
    },
    {
+    "nom": "La Jam Session",
+    "jour": "2026-12-17",
+    "lieu": "Zitto Speakeasy, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Facteur Party – Soirée des célibataires",
     "jour": "2026-12-17",
     "lieu": "Calypso, Fréjus",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "CASSÉ‑NOISETTE",
+    "jour": "2026-12-17",
+    "lieu": "Palais Nikaïa, Nice",
     "manque": [
      "prix",
      "billetterie"
@@ -492,9 +503,17 @@
     ]
    },
    {
+    "nom": "The Riviera Skate Balade - Gratuit",
+    "jour": "2026-12-18",
+    "lieu": "Gare du Sud",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
     "nom": "Adamé live",
     "jour": "2026-12-18",
-    "lieu": "Le Dix-Huit, Nice",
+    "lieu": "Le Dix‑Huit, Nice",
     "manque": [
      "prix",
      "affiche",
@@ -539,7 +558,7 @@
    {
     "nom": "Le Dix‑Huit – Rap & Pop‑Rock Night",
     "jour": "2026-12-18",
-    "lieu": "Le Dix-Huit, Nice",
+    "lieu": "Le Dix‑Huit, Nice",
     "manque": [
      "prix"
     ]
@@ -600,6 +619,16 @@
     ]
    },
    {
+    "nom": "Illuminations de Noël et feu d’artifice",
+    "jour": "2026-12-19",
+    "lieu": "Place Foch – Hôtel de Ville, Le Cannet",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
     "jour": "2026-12-19",
     "lieu": "Marché Forville, Cannes",
@@ -647,6 +676,14 @@
     "lieu": "Dieze Warehouse, Nice",
     "manque": [
      "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Delta JNT – DJ Set",
+    "jour": "2026-12-19",
+    "lieu": "Le Barathym, Toulon",
+    "manque": [
      "billetterie"
     ]
    },
