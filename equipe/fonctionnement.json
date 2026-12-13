@@ -96,5 +96,53 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": ""
+ },
+ {
+  "id": "fonct-nour-caron-2026-12-13",
+  "auteur": "nour-caron",
+  "nom": "Nour Caron",
+  "poste": "Expert clubbing Côte d’Azur",
+  "sujet": "Retard de validation du comité avant l'heure prévue",
+  "constat": "Sur 15 publications récentes, 9 ont été publiées en retard (retard moyen 54 min). Le comité se réunit 6 h avant la publication prévue, mais la règle impose qu’un post soit approuvé avant l’heure prévue ; lorsqu’il ne l’est pas, il est publié en retard ou pas du tout. Les retards les plus lourds (81 min, 145 min) surviennent lorsque le comité n’a pas pu approuver à temps.",
+  "proposition": "Mettre en place un rappel automatisé 30 min avant l’heure de publication, avec notification directe aux membres du comité et un délai de réponse maximum de 15 min. Si aucune réponse, le post est bloqué et un message d’avertissement est envoyé à l’équipe de rédaction.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Refusé. Un rappel 30 min avant, c'est du bruit. Si le comité n'a pas validé, c'est qu'il n'a pas fait le job ou que le timing est pourri. Bloquer le post est bien, mais le rappel ne change rien à la décision. C'est de la gestion de l'urgence, pas de la solution. On veut du système, pas des pings."
+ },
+ {
+  "id": "fonct-axel-camara-2026-12-13",
+  "auteur": "axel-camara",
+  "nom": "Axel Camara",
+  "poste": "Analyste performance",
+  "sujet": "Retard dû à la réunion du comité tardive",
+  "constat": "Le comité se réunit 6h avant la publication prévue, mais le robot est programmé à 9h. Les publications réelles sont en moyenne 54 min en retard, avec des écarts allant jusqu’à 145 min, indiquant que le comité n’a pas toujours validé à temps.",
+  "proposition": "Déplacer la réunion du comité à 7h30, soit 1h30 avant l’heure de publication, et instaurer un rappel automatisé 15 min avant la publication pour vérifier l’approbation. Si le comité n’a pas validé, le robot doit suspendre la publication jusqu’à la prochaine fenêtre de 30 min.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Partiellement retenu. L'idée de suspendre la pub si pas validé est bonne (règle stricte), mais déplacer la réunion à 7h30 est arbitraire et ne résout pas le décalage horaire pour les pubs de fin de journée. C'est mieux que rien, mais Hugo a déjà couvert le fond."
+ },
+ {
+  "id": "fonct-leila-romano-2026-12-13",
+  "auteur": "leila-romano",
+  "nom": "Leïla Romano",
+  "poste": "Rédacteur légendes",
+  "sujet": "Retard de publication dû au délai de validation du comité",
+  "constat": "Le robot est programmé à 9h-22h, mais le comité avance 6h et la préparation maximale est de 35min. Dans les publications récentes, 7 sur 15 ont dépassé la marge de 15min, avec un retard moyen de 54min. Les retards les plus lourds (81,145min) proviennent d'un manque de temps entre la préparation et la validation, entraînant des publications en retard ou annulées.",
+  "proposition": "Réorganiser le calendrier de validation : fixer un créneau fixe de 30min pour le comité juste avant l'heure de publication prévue, et limiter la préparation à 20min. Cela garantit que la validation soit terminée avant la publication, réduisant les retards majeurs.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Refusé. Limiter la préparation à 20 min ? Tu veux qu'on fasse quoi, des posts en 20 min ? C'est irréaliste. La qualité (DA, vérification des infos, source) prend du temps. Tu proposes de sacrifier la qualité pour la vitesse, c'est l'inverse de ce qu'on veut. Le problème n'est pas le temps de rédaction, c'est le paramétrage du comité."
+ },
+ {
+  "id": "fonct-hugo-mercadier-2026-12-13",
+  "auteur": "hugo-mercadier",
+  "nom": "Hugo Mercadier",
+  "poste": "Ingénieur données",
+  "constat": "Le retard moyen de 54 minutes sur les publications planifiées s'explique par le décalage entre l'horloge du robot et le comité d'approbation. Le robot tourne de 9h à 22h, mais le comité est configuré pour se réunir 6 heures avant l'heure prévue (comite_avance_h: 6). Or, sur les publications de 17h00 à 20h00, le comité se réunit donc entre 11h00 et 14h00. Les retards les plus élevés (82, 81, 145 min) coïncident avec des publications de fin de journée où le délai de préparation (35 min max) et la validation humaine ne sont pas alignés sur le pic d'activité du robot. Le cas de 'Les dates à bloquer' (retard 145 min) montre que le post n'a pas été validé avant l'heure prévue, contrairement à la règle.",
+  "priorite": "haute",
+  "proposition": "Ajuster dynamiquement l'heure de réunion du comité en fonction de l'heure de publication cible. Pour une publication à 19h00, le comité doit se réunir à 18h00 (1h avant) et non 6h avant. Il faut modifier le paramètre comite_avance_h pour qu'il soit calculé comme suit : heure_pub - 1h, avec un minimum de 35 minutes pour la préparation. Cela garantit que la validation a lieu juste avant la publication, réduisant le risque de retard et d'obsolescence du contenu.",
+  "sujet": "Alignement horaire robot-comité",
+  "statut": "retenu",
+  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème technique (le paramètre `comite_avance_h` figé à 6h). Le reste c'est du band-aid. On modifie le code, on aligne l'horloge, on publie à l'heure. Concret, rapide, efficace. Pas besoin de réunion de 3h pour ça."
  }
 ]

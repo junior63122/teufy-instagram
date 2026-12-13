@@ -15,5 +15,16 @@
    "Veille des chefs de pôle"
   ],
   "tenue_le": "2026-12-12T20:12:25.681Z"
+ },
+ {
+  "id": "reunion-2026-12-14",
+  "le": "2026-12-14T02:12:09.069Z",
+  "cree_le": "2026-12-13T02:12:09.069Z",
+  "convoque_par": "Direction marketing (comité)",
+  "motif": "suivi de 2 point(s) de fonctionnement urgents",
+  "ordre_du_jour": [
+   "Retard dû à la réunion du comité tardive : Déplacer la réunion du comité à 7h30, soit 1h30 avant l’heure de publication, et instaurer un rappel automatisé 15 min avant la publication pour vérifier l’approbation. Si le comité n’a pas validé, le robot doit suspendre la publication jusqu’à la prochaine fenêtre de 30 min.",
+   "Alignement horaire robot-comité : Ajuster dynamiquement l'heure de réunion du comité en fonction de l'heure de publication cible. Pour une publication à 19h00, le comité doit se réunir à 18h00 (1h avant) et non 6h avant. Il faut modifier le paramètre comite_avance_h pour qu'il soit calculé comme suit : heure_pub - 1h, avec un minimum de 35 minutes pour la préparation. Cela garantit que la validation a lieu juste avant la publication, réduisant le risque de retard et d'obsolescence du contenu."
+  ]
  }
 ]
