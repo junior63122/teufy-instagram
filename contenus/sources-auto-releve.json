@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T09:21:11.599Z",
+ "maj": "2026-12-13T22:21:32.917Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -228,6 +228,60 @@
   },
   {
    "source": "source-auto",
+   "name": "BERTRAND BELIN",
+   "start": "2027-01-16T19:00:00.000Z",
+   "end": "2027-01-16T19:00:00.000Z",
+   "venue": "Théâtre de Grasse",
+   "city": "Grasse",
+   "address": "2 Avenue Maximin Isnard 06130 Grasse",
+   "url": "https://nouvelle-vague.com/evenement/bertrand-belin-4/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "ANDRÉ MANOUKIAN",
+   "start": "2027-01-16T19:30:00.000Z",
+   "end": "2027-01-16T19:30:00.000Z",
+   "venue": "Le Carré Sainte-Maxime",
+   "city": "Sainte-Maxime",
+   "address": "107 Route du Plan de la Tour 83120 Sainte-Maxime",
+   "url": "https://nouvelle-vague.com/evenement/andre-manoukian-6/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "AAGUT",
+   "start": "2027-01-16T19:30:00.000Z",
+   "end": "2027-01-16T19:30:00.000Z",
+   "venue": "Théâtre Marélios",
+   "city": "La Valette-du-Var",
+   "address": "4 Rue Louis Jouvet 83160 La Valette-du-Var",
+   "url": "https://nouvelle-vague.com/evenement/aagut/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
    "name": "Carmen",
    "start": "2027-01-23T18:30:00.000Z",
    "end": "2027-01-23T23:59:00.000Z",
@@ -288,7 +342,7 @@
  ],
  "sources": {
   "https://nouvelle-vague.com/": {
-   "soirees": 12
+   "soirees": 15
   },
   "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": {
    "soirees": 1

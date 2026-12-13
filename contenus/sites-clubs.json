@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T09:21:01.362Z",
+ "maj": "2026-12-13T22:21:22.417Z",
  "evenements": [],
  "sites": {
   "https://nikkibeach.com/monte-carlo/": {
@@ -21,6 +21,11 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
+   "lieu": "Jimmy’z",
+   "pages": 4,
+   "soirees": 0
+  },
   "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
    "lieu": "Club Discothèque",
    "erreur": "HTTP 403"
@@ -33,11 +38,6 @@
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
    "lieu": "La Vague",
    "pages": 1,
-   "soirees": 0
-  },
-  "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
-   "lieu": "Jimmy’z",
-   "pages": 4,
    "soirees": 0
   },
   "https://www.club55.fr": {

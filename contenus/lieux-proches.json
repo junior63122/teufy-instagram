@@ -11613,5 +11613,44 @@
    "nom": "cyclo nice",
    "m": 235
   }
+ },
+ "43.12706,5.98966": {
+  "le": "2026-12-13T22:23:38.407Z",
+  "parkings": [
+   {
+    "nom": "Parking Tennis n°2",
+    "type": "",
+    "payant": null,
+    "m": 39
+   },
+   {
+    "nom": "Parking Tennis n°1",
+    "type": "",
+    "payant": null,
+    "m": 80
+   },
+   {
+    "nom": "Parking - allée Albert Camus",
+    "type": "surface",
+    "payant": null,
+    "m": 81
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Valéry",
+    "type": "bus",
+    "m": 198,
+    "lignes": "1;31"
+   },
+   {
+    "nom": "Paul Valéry",
+    "type": "bus",
+    "m": 301,
+    "lignes": "1;31"
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
