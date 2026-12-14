@@ -2951,7 +2951,6 @@ const VILLES_SEO = [
   { slug: 'soirees-saint-tropez', cle: 'sttropez', re: /saint-tropez|st[- ]tropez|ramatuelle|sainte-maxime|gassin|grimaud|cogolin/i, photo: null },
   { slug: 'soirees-frejus-saint-raphael', cle: 'frejus', re: /fr[eé]jus|saint-rapha[eë]l|st[- ]rapha|puget-sur-argens|roquebrune-sur-argens|agay/i, photo: null },
 ];
-const PHOTO_STYLE = { techno: 'foule', house: 'baskets', afro: 'rire', shatta: 'dj', latino: 'taxi', rap: 'file' };
 
 // Panel tour 12 : agenda en cartes compactes à côté d'une date étroite sur ordinateur (accueil compris). Grosse modification
 // visuelle : désactivée tant que le directeur n'a pas validé les captures avant / après (classe « mise-compacte » sur <html>).
@@ -3682,7 +3681,7 @@ function pageStyle({ lang, t, tr, base, compte, T, chemin, cleStyle, soirees, ma
   const st = STYLES_MUSIQUE.find((x) => x.cle === cleStyle);
   const nom = nomStyle(cleStyle, t, lang);
   soirees = soirees.map((x) => ({ ...x, stylePage: cleStyle })); // vignette au mot du style de la page (panel tour 9)
-  const corps = `${heroCourt({ partage: t.partager, base, ...(affichesTete(soirees).length >= 3 ? { photo: null, images: affichesTete(soirees) } : { photo: PHOTO_STYLE[cleStyle] }), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: introAgenda(esc(tr(st.intro)), esc(t.villeN(soirees.length))), live: texteCeSoir(t, soirees, lang) || true })}
+  const corps = `${heroCourt({ partage: t.partager, base, /* veille du 14/12/2026 (revue visuelle : /soirees-techno/ sans affiche au premier écran du téléphone, photo d'ambiance de 400 px en tête) : plus de photo d'ambiance en tête des styles, comme les villes (panel tour 14) */ photo: null, ...(affichesTete(soirees).length >= 3 ? { images: affichesTete(soirees) } : {}), alt: nom, etiquette: `${t.styleEtiquette} · ${nom}`, h1: t.styleH1(esc(nom)), p: introAgenda(esc(tr(st.intro)), esc(t.villeN(soirees.length))), live: texteCeSoir(t, soirees, lang) || true })}
 ${ceSoir(t, soirees, base, lang)}
 ${agenda(soirees, { t, base, lang, filtreStyle: false, afficheDabord: true, ouvrirSurAffiche: true })}
 ${blocAbonnement({ tr, base, nom: `agenda-${cleStyle}`, libelle: nom })}
