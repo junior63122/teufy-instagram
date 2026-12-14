@@ -25,3 +25,20 @@ test('decoderTexte : pas de caractère de contrôle, entité inconnue gardée', 
   assert.equal(decoderTexte('R&amp;#038;B'), 'R&B');
   assert.equal(decoderTexte('&inconnue;'), '&inconnue;');
 });
+
+test('relevé des sources automatiques gardé en cache : organisateur nettoyé à la lecture', async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const path = (await import('node:path')).default;
+  const { lireSourcesAuto } = await import('../src/nouvelles-sources.mjs');
+  const root = mkdtempSync(path.join(tmpdir(), 'teufy-releve-'));
+  mkdirSync(path.join(root, 'contenus'));
+  const now = new Date('2026-12-14T09:00:00Z');
+  const ev = (nom, organisateur) => ({ name: nom, start: '2027-01-23T18:30:00.000Z', city: 'Cannes', organisateur });
+  writeFileSync(path.join(root, 'contenus', 'sources-auto-releve.json'), JSON.stringify({ maj: '2026-12-13T22:21:32.917Z', evenements: [ev('Carmen', 'Agenda Cote d&#039;Azur (06)'), ev('Autre', 'Op&#039;Azur'), ev('Sans', undefined)] }));
+  const l = await lireSourcesAuto({ root, now });
+  assert.equal(l.length, 3);
+  assert.equal('organisateur' in l[0], false);
+  assert.equal(l[1].organisateur, "Op'Azur");
+  assert.equal(l[2].organisateur, undefined);
+});

@@ -15,7 +15,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { extractEvents } from './extract.mjs';
+import { extractEvents, nomOrganisateurSource } from './extract.mjs';
 import { fetchHtml, dansZoneSite } from './sources.mjs';
 import { liensAgenda, soireesDuLieu, uneSaison } from './sites-clubs.mjs';
 import { pasUneSoireeTeufy, horsSoiree } from './filtre-agenda.mjs';
@@ -202,7 +202,9 @@ export function rechercheGratuite() {
 export async function lireSourcesAuto({ root = ROOT, now = new Date(), lireHtml = (u) => fetchHtml(u, 2), robots = gardienRobots(), heures = 12, minutes = 2, max = 20, log = () => {} } = {}) {
   const F = path.join(root, 'contenus', 'sources-auto-releve.json');
   const cache = lire(F, { maj: null, evenements: [] });
-  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3);
+  // Veille du 14/12/2026 : un relevé gardé d'avant la correction (« Agenda Cote d&#039;Azur (06) ») est nettoyé à la lecture.
+  const propre = (e) => { if (typeof e?.organisateur !== 'string') return e; const { organisateur, ...x } = e; const o = nomOrganisateurSource(decoderEntites(organisateur)); return o ? { ...x, organisateur: o } : x; };
+  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3).map(propre);
   if (cache.maj && now.getTime() - Date.parse(cache.maj) < heures * 3600e3) return avenir(cache.evenements);
   const actives = (lire(path.join(root, 'contenus', 'sources-auto.json'), {}).sources || []).filter((s) => s.statut === 'active').slice(0, max);
   if (!actives.length) return [];
