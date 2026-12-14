@@ -11874,5 +11874,56 @@
    "nom": "",
    "m": 283
   }
+ },
+ "43.55144,7.02244": {
+  "le": "2026-12-14T15:10:46.237Z",
+  "parkings": [
+   {
+    "nom": "Parking du Gray D'albion",
+    "type": "underground",
+    "payant": true,
+    "m": 160
+   },
+   {
+    "nom": "Marché Gambetta",
+    "type": "surface",
+    "payant": true,
+    "m": 214
+   },
+   {
+    "nom": "Palais Stéphanie",
+    "type": "underground",
+    "payant": true,
+    "m": 264
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Gray d'Albion",
+    "type": "bus",
+    "m": 129,
+    "lignes": ""
+   },
+   {
+    "nom": "Rue des Serbes - BHNS",
+    "type": "bus",
+    "m": 140,
+    "lignes": ""
+   },
+   {
+    "nom": "Cannes",
+    "type": "train",
+    "m": 363,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Bike Trip",
+   "m": 350
+  },
+  "taxi": {
+   "nom": "Taxi Cannes VTC Driver | RYSE Cab",
+   "m": 192
+  }
  }
 }
