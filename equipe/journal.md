@@ -40,3 +40,7 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 ## Questions tranchées par le comité, 2026-12-14 15:09 (avis simulés)
 
 - carmen-opera : pas tranchée ce passage (question carmen-opera : comité impossible à réunir (2 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-14 16:07 (avis simulés)
+
+- carmen-opera : **Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal** (Adam Renard (Direction marketing)). Conserver la cohérence de l’agenda nocturne tout en offrant une visibilité ciblée aux amateurs de culture, sans diluer l’identité clubbing de Teufy. Conditions : Respecter la règle 1 : aucune information inventée, la fiche de la soirée (source sortir06.fr, 23/01) doit fournir date, heure, lieu, prix, artistes et style (opéra). ; Appliquer la règle 2 : vérifier que 15 000 jeunes de 17‑30 ans de la Côte d’Azur réagissent positivement à l’opéra (portée, engagement) ; si non, ne pas publier dans l’agenda principal. ; Utiliser la règle 3 : afficher l’affiche officielle et une vraie photo de la scène, sans nom seul.  ; Éviter les emojis, l’alcool, la fausse rareté, et ne taguer que des comptes vérifiés.  ; Ne pas republier la même soirée dans un post avant 10 jours.  ; Assurer que le visuel respecte la DA du flux (couvertures, mise en page)..

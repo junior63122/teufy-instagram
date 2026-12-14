@@ -420,7 +420,84 @@
     "Le garder",
     "Le retirer et exclure l'opéra et le théâtre classique de la collecte",
     "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal"
-   ]
+   ],
+   "reponse": {
+    "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+    "motif": "Conserver la cohérence de l’agenda nocturne tout en offrant une visibilité ciblée aux amateurs de culture, sans diluer l’identité clubbing de Teufy.",
+    "conditions": [
+     "Respecter la règle 1 : aucune information inventée, la fiche de la soirée (source sortir06.fr, 23/01) doit fournir date, heure, lieu, prix, artistes et style (opéra).",
+     "Appliquer la règle 2 : vérifier que 15 000 jeunes de 17‑30 ans de la Côte d’Azur réagissent positivement à l’opéra (portée, engagement) ; si non, ne pas publier dans l’agenda principal.",
+     "Utiliser la règle 3 : afficher l’affiche officielle et une vraie photo de la scène, sans nom seul. ",
+     "Éviter les emojis, l’alcool, la fausse rareté, et ne taguer que des comptes vérifiés. ",
+     "Ne pas republier la même soirée dans un post avant 10 jours. ",
+     "Assurer que le visuel respecte la DA du flux (couvertures, mise en page)."
+    ],
+    "votes": {
+     "Le garder": 0,
+     "Le retirer et exclure l'opéra et le théâtre classique de la collecte": 2,
+     "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal": 6
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les dernières performances montrent que les contenus purement nocturnes génèrent plus d'engagement ; l'opéra dilue la cible principale tout en pouvant être valorisé dans la rubrique culture."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les dernières performances montrent que les contenus purement techno/club génèrent plus d'engagement (portées >300) que les formats généralistes, donc on préserve la pertinence de l'agenda principal tout en offrant une visibilité culturelle ciblée."
+     },
+     {
+      "id": "samuel-chaouch",
+      "nom": "Samuel Chaouch",
+      "poste": "Expert contenus courts",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les dernières performances montrent que les contenus techno et afters génèrent bien plus d'engagement que les formats généralistes ; placer l'opéra dans les pages culture préserve la pertinence de l'agenda nocturne tout en offrant une visibilité ciblée aux amateurs de culture."
+     },
+     {
+      "id": "sofiane-blanc",
+      "nom": "Sofiane Blanc",
+      "poste": "Community manager",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les dernières performances montrent que les contenus techno et afters génèrent le meilleur engagement ; un opéra diluerait l'identité nocturne tout en pouvant être valorisé dans la rubrique culture."
+     },
+     {
+      "id": "loic-guerin",
+      "nom": "Loïc Guerin",
+      "poste": "Brand manager",
+      "choix": "Le retirer et exclure l'opéra et le théâtre classique de la collecte",
+      "argument": "Les résultats montrent que les soirées techno et les événements de nuit dominent l’engagement ; un opéra classique ne correspond pas à l’audience cible de 17‑30 ans et dilue la proposition de valeur de Teufy."
+     },
+     {
+      "id": "nour-caron",
+      "nom": "Nour Caron",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Le retirer et exclure l'opéra et le théâtre classique de la collecte",
+      "argument": "Les données montrent que les formats de soirées classiques ne génèrent pas de portée ou d'engagement significatif sur Teufy, et l'opéra ne correspond pas à l'identité clubbing de l'agenda."
+     },
+     {
+      "id": "assia-torres",
+      "nom": "Assia Torres",
+      "poste": "Expert storytelling",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les dernières performances montrent que les contenus purement techno/club génèrent plus d'engagement; intégrer l'opéra uniquement dans la rubrique culture évite de diluer l'identité nocturne tout en offrant une visibilité ciblée."
+     },
+     {
+      "id": "zoe-fontaine",
+      "nom": "Zoé Fontaine",
+      "poste": "Expert réactions et commentaires",
+      "choix": "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal",
+      "argument": "Les données montrent que les formats musicaux dominent l'engagement (ex. techno, soirées à ne pas rater), tandis que l'opéra n'apporte pas de traction supplémentaire pour la cible 17‑30 ans, donc il est préférable de le réserver aux pages culturelles spécialisées."
+     }
+    ],
+    "par": "Adam Renard (Direction marketing)",
+    "le": "2026-12-14"
+   }
   }
  ]
 }
