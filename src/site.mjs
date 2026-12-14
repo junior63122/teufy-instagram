@@ -4370,7 +4370,8 @@ async function imagesActus(actus, { soirees, hist }) {
     // 3. L'image de la source (téléchargée une fois : les liens Instagram expirent).
     if (!a.image_site && /^https?:/.test(a.image || '')) {
       const g = path.join(dossier, `${h(a.image)}-src.jpg`);
-      if (existsSync(g) || await telecharger(a.image, g)) a.image_site = path.relative(ROOT, g);
+      // Audit du 14/12/2026 (606 images d'actus sans width/height, décalage de page de 0,06 sur ordinateur) : dimensions lues comme en 4.
+      if (existsSync(g) || await telecharger(a.image, g)) { a.image_site = path.relative(ROOT, g); a.dims = tailleJpeg(g) || undefined; }
     }
     // 4. L'image de partage officielle (og:image) de l'article source.
     if (!a.image_site && /^https?:/.test(a.source || '')) {

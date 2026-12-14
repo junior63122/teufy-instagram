@@ -48,3 +48,13 @@ test('audit 14/12 : pages de style sans photo d\'ambiance en tête (première af
     assert.doesNotMatch(html, /class="hero-photo"/, `${cleStyle} : photo d'ambiance en tête`);
   }
 });
+
+test('audit 14/12 : l\'image d\'une actu reprise de sa source garde ses dimensions (width/height, pas de décalage de page)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  // Chaque image d'actu téléchargée (source, og:image, illustration) a ses dimensions lues dans le fichier.
+  for (const motif of ['-src.jpg', '-og.jpg']) {
+    const bloc = src.slice(src.indexOf(motif), src.indexOf(motif) + 400);
+    assert.match(bloc, /a\.image_site = path\.relative\(ROOT, g\); a\.dims = tailleJpeg\(g\)/, `${motif} : dimensions non lues`);
+  }
+});
