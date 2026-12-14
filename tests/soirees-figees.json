@@ -1,0 +1,533 @@
+{
+ "_note": "Copie figée (commit 1c4564250d0, 11/12/2026) des soirées vérifiées par les tests de données : une soirée passée sort de evenements-web.json et billetteries.json, le test garde ses vérifications sur cette copie (14/12/2026).",
+ "web": [
+  {
+   "source": "web",
+   "source_site": "Office de Tourisme de Bandol",
+   "name": "Soirées DJ du Village de Noël de Bandol",
+   "start": "2026-12-12T17:00:00.000Z",
+   "venue": "Quai Charles de Gaulle",
+   "city": "Bandol",
+   "address": "",
+   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
+   "price": null,
+   "tags": [
+    "house",
+    "open format",
+    "dance",
+    "électro"
+   ],
+   "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
+   "public_cible": 0.75,
+   "confiance": 0.95,
+   "buzz": 0.6,
+   "buzz_raison": "Open air gratuit sur le port avec trois scènes et ambiances simultanées.",
+   "accroche": "Trois espaces DJ sur le quai du port de Bandol, au cœur du village de Noël.",
+   "instagram": [
+    "villedebandol",
+    "bandoltourismeofficiel"
+   ],
+   "offres": [
+    {
+     "plateforme": "bandoltourisme.fr",
+     "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+     "prix": null
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "styles_web": true,
+   "sources_sites": [
+    "https://www.bandoltourisme.fr/agenda/soirees-dj/"
+   ],
+   "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché."
+  },
+  {
+   "source": "web",
+   "source_site": "Office de Tourisme de Bandol",
+   "name": "Soirées DJ du Village de Noël de Bandol",
+   "start": "2026-12-19T17:00:00.000Z",
+   "venue": "Quai Charles de Gaulle",
+   "city": "Bandol",
+   "address": "",
+   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
+   "price": null,
+   "tags": [
+    "house",
+    "open format",
+    "dance",
+    "électro"
+   ],
+   "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
+   "public_cible": 0.75,
+   "confiance": 0.95,
+   "buzz": 0.6,
+   "buzz_raison": "Open air gratuit sur le port avec trois scènes et ambiances simultanées.",
+   "accroche": "Trois espaces DJ sur le quai du port de Bandol, au cœur du village de Noël.",
+   "instagram": [
+    "villedebandol",
+    "bandoltourismeofficiel"
+   ],
+   "offres": [
+    {
+     "plateforme": "bandoltourisme.fr",
+     "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+     "prix": null
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "styles_web": true,
+   "sources_sites": [
+    "https://www.bandoltourisme.fr/agenda/soirees-dj/"
+   ],
+   "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché."
+  },
+  {
+   "source": "web",
+   "source_site": "Office de Tourisme de Bandol",
+   "name": "Soirées DJ du Village de Noël de Bandol",
+   "start": "2026-12-26T17:00:00.000Z",
+   "venue": "Quai Charles de Gaulle",
+   "city": "Bandol",
+   "address": "",
+   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
+   "price": null,
+   "tags": [
+    "house",
+    "open format",
+    "dance",
+    "électro"
+   ],
+   "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
+   "public_cible": 0.75,
+   "confiance": 0.95,
+   "buzz": 0.6,
+   "buzz_raison": "Open air gratuit sur le port avec trois scènes et ambiances simultanées.",
+   "accroche": "Trois espaces DJ sur le quai du port de Bandol, au cœur du village de Noël.",
+   "instagram": [
+    "villedebandol",
+    "bandoltourismeofficiel"
+   ],
+   "offres": [
+    {
+     "plateforme": "bandoltourisme.fr",
+     "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+     "prix": null
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "styles_web": true,
+   "sources_sites": [
+    "https://www.bandoltourisme.fr/agenda/soirees-dj/"
+   ],
+   "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché."
+  },
+  {
+   "source": "web",
+   "source_site": "Office de Tourisme de Bandol",
+   "name": "Soirées DJ du Village de Noël de Bandol",
+   "start": "2027-01-02T17:00:00.000Z",
+   "venue": "Quai Charles de Gaulle",
+   "city": "Bandol",
+   "address": "",
+   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
+   "price": null,
+   "tags": [
+    "house",
+    "open format",
+    "dance",
+    "électro"
+   ],
+   "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
+   "public_cible": 0.75,
+   "confiance": 0.95,
+   "buzz": 0.6,
+   "buzz_raison": "Open air gratuit sur le port avec trois scènes et ambiances simultanées.",
+   "accroche": "Trois espaces DJ sur le quai du port de Bandol, au cœur du village de Noël.",
+   "instagram": [
+    "villedebandol",
+    "bandoltourismeofficiel"
+   ],
+   "offres": [
+    {
+     "plateforme": "bandoltourisme.fr",
+     "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+     "prix": null
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
+   "styles_web": true,
+   "sources_sites": [
+    "https://www.bandoltourisme.fr/agenda/soirees-dj/"
+   ],
+   "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché."
+  },
+  {
+   "source": "web",
+   "source_site": "cannes.com",
+   "name": "Fête de la Saint-Sylvestre : Drone Show & Nuit du Nouvel An sur la Croisette",
+   "start": "2026-12-31T22:30:00.000Z",
+   "venue": "Baie de Cannes & Plages de la Croisette",
+   "city": "Cannes",
+   "address": "",
+   "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/feu-d-artifice-du-nouvel-an.html",
+   "image": "https://www.cannes.com/_object/ametys-internal%253Asites/www/ametys-internal%253Acontents/feu-d-artifice-du-nouvel-an-evenement-2-2-2-2-2/_attribute/poster/image/feu-d-artifice-2026-affiche_max729x486.jpg",
+   "price": 0,
+   "tags": [
+    "Musiques de films remixées",
+    "Électro-Pop"
+   ],
+   "description": "Rassemble tes potes sur la Croisette pour fêter le passage à la nouvelle année au bord de l'eau. La ville de Cannes propose un spectacle grandiose associant ballet de drones et grand feu d'artifice synchronisé sur une bande-son électro-pop inspirée du cinéma. Le rendez-vous est libre et gratuit dès 23h30 pour trinquer à minuit sur la plage avant de filer poursuivre la nuit dans les clubs cannois.",
+   "public_cible": 0.8,
+   "confiance": 0.95,
+   "buzz": 0.85,
+   "buzz_raison": "Rassemblement festif massif gratuit réunissant des milliers de fêtards pour le réveillon",
+   "accroche": "Passe le réveillon du Nouvel An sur la plage de Cannes avec un show de drones géant !",
+   "instagram": [
+    "villecannes",
+    "cannesisyours"
+   ],
+   "offres": [
+    {
+     "plateforme": "cannes.com",
+     "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/feu-d-artifice-du-nouvel-an.html",
+     "prix": 0
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.cannes.com/fr/agenda/annee-2026/decembre/feu-d-artifice-du-nouvel-an.html",
+   "styles_web": true
+  },
+  {
+   "source": "web",
+   "source_site": "Estérel Côte d'Azur",
+   "name": "Électro Party DJ de Noël",
+   "start": "2026-12-19T18:00:00.000Z",
+   "venue": "Place Jean Camille Formigé",
+   "city": "Fréjus",
+   "address": "",
+   "url": "https://www.esterel-cotedazur.com/fiches/electro-party-de-noel/",
+   "image": "https://www.esterel-cotedazur.com/wp-content/uploads/external/1813f0aa3d258bcfc814a30c84ca4c6e-43879904-710x1000.png",
+   "price": 0,
+   "tags": [
+    "Électro",
+    "House",
+    "Dance",
+    "EDM",
+    "Club House"
+   ],
+   "description": "Fréjus installe une ambiance clubbing en plein air avec l'Électro Party DJ sur la place Formigé. Plusieurs DJs invités prennent le contrôle des platines pour envoyer du gros son club house et dance de 19h00 à minuit. Des animations lumineuses accompagnent la fête au milieu du village d'hiver. C'est l'occasion parfaite de te chauffer gratuitement un samedi soir entre potes.",
+   "public_cible": 0.8,
+   "confiance": 0.9,
+   "buzz": 0.6,
+   "buzz_raison": "Grand événement open air gratuit au centre de Fréjus pour les fêtes.",
+   "accroche": "Open air électro festif et gratuit en plein cœur de Fréjus.",
+   "instagram": [
+    "villedefrejus",
+    "esterelcotedazur"
+   ],
+   "offres": [],
+   "sources_sites": [
+    "Estérel Côte d'Azur",
+    "Estérel Côte d'Azur / Ville de Fréjus"
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "styles_web": true,
+   "end": "2026-12-19T23:00:00.000Z",
+   "lien_verifie": "https://www.esterel-cotedazur.com/fiches/electro-party-de-noel/",
+   "_note": "Corrigée le 09/12/2026 (panel tour 13) : 19h00 à minuit d'après l'affiche officielle de la Ville de Fréjus et l'horaire d'ouverture de la fiche Estérel Côte d'Azur ; affiche officielle de la soirée (l'ancienne image était celle de tout « Fréjus vive Noël »)."
+  },
+  {
+   "source": "web",
+   "source_site": "Ville de Fréjus / Estérel Côte d'Azur",
+   "name": "Soirée Années 80 : Fréjus remonte le temps !",
+   "start": "2026-12-12T18:00:00.000Z",
+   "venue": "Place Jean Camille Formigé",
+   "city": "Fréjus",
+   "address": "",
+   "url": "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
+   "image": "https://www.esterel-cotedazur.com/wp-content/uploads/external/64057245c95e223bff6c52deff8d4c9c-43642254-710x1000.png",
+   "price": 0,
+   "tags": [
+    "Années 80",
+    "Pop",
+    "New Wave",
+    "Disco",
+    "Synthpop",
+    "pop",
+    "disco",
+    "retro"
+   ],
+   "description": "La place Formigé devient un grand dancefloor à ciel ouvert le temps d'une soirée consacrée aux tubes cultes des années 80. Au programme, des DJ sets enchaînant pop-rock, synthpop et disco de 19h00 à minuit. Le look rétro est vivement recommandé pour profiter de l'ambiance et des chalets gourmands aux alentours. L'entrée est totalement gratuite et ouverte à tous.",
+   "public_cible": 0.6,
+   "confiance": 0.95,
+   "buzz": 0.55,
+   "buzz_raison": "Open air rétro gratuit et festif au centre-ville.",
+   "accroche": "Open air rétro gratuit au cœur du centre historique avec DJ sets 100 % années 80.",
+   "instagram": [
+    "villedefrejus",
+    "frejustourisme"
+   ],
+   "offres": [],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "sources_sites": [
+    "Ville de Fréjus / Estérel Côte d'Azur",
+    "provence-alpes-cotedazur.com"
+   ],
+   "styles_web": true,
+   "end": "2026-12-12T23:00:00.000Z",
+   "lien_verifie": "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
+   "_note": "Corrigée le 09/12/2026 (panel tour 13) : 19h00 à minuit d'après l'affiche officielle et l'horaire d'ouverture de la fiche de l'office de tourisme Estérel Côte d'Azur (le texte de la même fiche dit 18h, contredit par les deux) ; affiche entière (710x1000) au lieu du bandeau rogné."
+  },
+  {
+   "source": "web",
+   "source_site": "Ville de Saint-Tropez / Saint-Tropez Tourisme",
+   "name": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
+   "start": "2026-12-31T18:30:00.000Z",
+   "venue": "Port de Saint-Tropez",
+   "city": "Saint-Tropez",
+   "address": "",
+   "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+   "image": "https://synapi.sainttropeztourisme.com/apidae/filestore/objets-touristiques/images/47/220/43441199.jpeg",
+   "price": 0,
+   "tags": [
+    "Open format",
+    "Pop",
+    "Club hits"
+   ],
+   "description": "Pour le passage à la nouvelle année, rendez-vous sur le port de Saint-Tropez, au môle Jean-Réveille : feu d'artifice au-dessus de la mer, à partir de 19h30. L'accès est libre et gratuit.",
+   "public_cible": 0.8,
+   "confiance": 0.95,
+   "buzz": 0.75,
+   "buzz_raison": "Rassemblement incontournable du Nouvel An avec feu d'artifice sur le port.",
+   "accroche": "Feu d'artifice de la Saint-Sylvestre sur le port de Saint-Tropez, gratuit, dès 19h30.",
+   "instagram": [
+    "sainttropez.officiel",
+    "saint_tropez_tourisme"
+   ],
+   "offres": [],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+   "styles_web": true,
+   "_note": "Corrigée le 09/12/2026 (panel tour 19, lot données) d'après la fiche officielle de l'Office de Tourisme (sainttropeztourisme.com) : « Feu d'artifice du 31 décembre », jeudi 31 décembre à partir de 19h30, gratuit, port de Saint-Tropez. Le DJ et l'heure de 18h30 n'étaient dans aucune source ; l'image était celle d'un chalet du père Noël (gassin.eu)."
+  },
+  {
+   "source": "web",
+   "source_site": "MJC Picaud",
+   "name": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
+   "start": "2026-12-12T19:00:00.000Z",
+   "venue": "MJC Picaud / Studio 13",
+   "city": "Cannes",
+   "address": "",
+   "url": "https://mjcpicaud.fr/concert/",
+   "image": "https://www.cannes.com/_object/ametys-internal%3Asites/www/ametys-internal%3Acontents/nouvelle-page-evenement-16/_attribute/illustration/image/luzula_960x640.jpg",
+   "price": 0,
+   "tags": [
+    "dark electro",
+    "post-punk",
+    "synthwave",
+    "gothique"
+   ],
+   "description": "",
+   "public_cible": 0.75,
+   "confiance": 0.95,
+   "buzz": 0.65,
+   "buzz_raison": "Nuit clubbing alternative darkwave underground dans le spot musiques actuelles cannois.",
+   "accroche": "Soirée darkwave, post-punk et rock au Studio 13 de la MJC Picaud, à Cannes.",
+   "instagram": [
+    "mjcpicaud"
+   ],
+   "offres": [],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://mjcpicaud.fr/concert/",
+   "styles_web": true,
+   "end": "2026-12-12T23:00:00.000Z",
+   "_note": "Corrigée le 09/12/2026 (panel tour 19, lot données) d'après la page Concerts de la MJC Picaud (mjcpicaud.fr/concert/) : 12/12/2026 à 20h00, durée 4h00, « Showcase #5 : Luzula (entrée libre) ». L'heure (23h), la fin à 3h et le prix de 10 € venaient d'un agrégateur (Infoconcert)."
+  }
+ ],
+ "billetteries": [
+  {
+   "source": "xceed",
+   "name": "NEW YEAR'S EVE 2026",
+   "start": "2026-12-31T00:00:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "Twiga Monte Carlo",
+   "city": "Monaco",
+   "address": "10 Avenue Princesse Grace Grimaldi Forum - 2nd Floor, 98000, Monaco Monaco",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
+   "price": 150,
+   "tags": [],
+   "description": "31 décembre 2026 – À partir de 1h00 Célébrez le réveillon du Nouvel An au Twiga Monte Carlo avec un DJ set exceptionnel de Francis Key. - Politique d’admission stricte. - L’accès est réservé aux personnes âgées de 18 ans et plus. - Les billets d’entrée sont disponibles en quantité limitée et leur tarif est susceptible d’augmenter. - Les billets ne sont ni remboursables ni modifiables. Une tenue chic et élégante est exigée. Les clients sont invités à adopter une tenue raffinée et soignée. Les vêtements de sport, les jeans déchirés et les casquettes ne sont pas autorisés.",
+   "popularite": null,
+   "disponibilite": "en_vente",
+   "organisateur": "Twiga Monte Carlo",
+   "artistes": [
+    "Francis Key"
+   ]
+  },
+  {
+   "source": "xceed",
+   "name": "NEW YEAR'S EVE 2026",
+   "start": "2026-12-31T00:00:00.000Z",
+   "end": "2027-01-01T04:00:00.000Z",
+   "venue": "",
+   "city": "",
+   "address": "",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png?w=1920&ar=16%3A9&fm=auto",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "artistes": [
+    "Francis Key"
+   ],
+   "organisateur": "Twiga Monte Carlo"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  },
+  {
+   "source": "eventbrite",
+   "name": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
+   "start": "2026-12-12T19:00:00.000Z",
+   "end": "2026-12-12T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud 06100 Nice",
+   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198821052%2F2988009644804%2F1%2Foriginal.20261128-091757?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70716d1e11f266a3c314ac3f56f86308",
+   "price": 11.85,
+   "tags": [],
+   "description": "Une soirée 100 % reggae, entre rythmes jamaïcains, vibrations positives et culture sound system !",
+   "popularite": null,
+   "texte_complet": "Reggae Lovers 06 vous donne rendez-vous au Quartier du Poulpe pour une soirée dédiée à la culture reggae, avec Marcus Davidson et Wax Digga.\nPlongez dans l’univers du roots reggae, laissez-vous emporter par les basses profondes, les rythmes chaleureux et toute l’énergie d’une musique qui rassemble.\nAu programme : du groove, de la danse, des vibrations authentiques et un esprit de partage, dans l’ambiance conviviale et intimiste du Quartier du Poulpe.\nQue vous soyez passionnés de reggae ou simplement amateurs de bonnes vibrations, venez partager un moment festif aux couleurs de la Jamaïque.\nINFORMATIONS PRATIQUES\n📅 Samedi 12 décembre 2026\n🕗 À partir de 20h\n🎶 Marcus Davidson & Wax Digga\n📍 Le Quartier du Poulpe – Bar culturel\n34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association\nUne soirée présentée par Reggae Lovers 06.\nONE LOVE, ONE PEOPLE, GOOD VIBES !"
+  }
+ ]
+}

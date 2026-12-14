@@ -1,4 +1,5 @@
 // Panel simulé, tour 19 (09/12/2026), lot données : cas réels relevés par le panel. Aucun appel réseau, aucune IA.
+import { avecWebFige } from './soirees-figees.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -83,7 +84,7 @@ test('heure après minuit : la fiche précise la nuit (Twiga 1er janvier 1 h = n
 });
 
 test("organisateur des fêtes de villes : la ville quand sa source la nomme, sinon rien", () => {
-  const web = JSON.parse(lire('evenements-web.json')).evenements;
+  const web = avecWebFige(JSON.parse(lire('evenements-web.json')).evenements);
   const parNom = (n) => web.find((e) => e.name.startsWith(n));
   assert.equal(organisateurPublic(parNom('Fête de la Saint-Sylvestre')), 'Ville de Cannes'); // « La ville de Cannes propose… »
   assert.equal(organisateurPublic(parNom('Soirée Années 80')), 'Ville de Fréjus'); // source : Ville de Fréjus, place, gratuit
@@ -129,7 +130,7 @@ test('kit presse : chaque fichier du zip porte sa vraie date, plus le 09/12/2025
 });
 
 test('Showcase #5 et Saint-Tropez : lien vers la source officielle, faits de la source seulement', () => {
-  const web = JSON.parse(lire('evenements-web.json')).evenements;
+  const web = avecWebFige(JSON.parse(lire('evenements-web.json')).evenements);
   const sc = web.find((e) => e.name.startsWith('Showcase #5'));
   assert.equal(sc.url, 'https://mjcpicaud.fr/concert/');
   assert.equal(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(new Date(sc.start)), '20:00');

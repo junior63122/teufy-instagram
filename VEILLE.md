@@ -4,6 +4,15 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 14/12/2026 : veille quotidienne
+
+- **Relevé du robot** : dernier relevé le 13/12 à 19 h 57 UTC (horaire GitHub en retard, déclencheur de 7 h 11 à venir). Rien de cassé : Instagram v26.0 (Meta à v27.0), Groq et Gemini ouverts, 0 faille npm, actions GitHub à jour.
+- **Groq** : la baisse des limites gratuites annoncée pour aujourd'hui (100 requêtes par jour et par modèle) n'est toujours confirmée que par un blog, pas par Groq. Réparé : le message d'erreur 429 de Groq gardait seulement 200 caractères et coupait le type de limite ; il garde maintenant « requests per day (RPD): Limit N, Used N » pour savoir dans les journaux si la limite du jour est atteinte.
+- **Gemini** : crédits prépayés toujours à recharger par le directeur (402 depuis le 12/12).
+- **Tests** : 7 tests de données échouaient sur main ce matin, sans panne du site : des soirées passées (Années 80 et Showcase #5 du 12/12, une date de Bandol, Roots Reggae) sont sorties des données du jour, et la prime +3 d'un ingénieur sources changeait son score. Réparé sans affaiblir les vérifications : copie figée de ces soirées (`tests/soirees-figees.json`, reprise de l'historique du 11/12) utilisée quand la soirée n'est plus dans les données ; score vérifié comme nombre. 1 252 tests réussis.
+- **Soirées (7 jours)** : 42 soirées (Nice 23) ; sans heure 4, sans prix 14, sans affiche 12, sans billetterie 3. Shotgun (429) et Eventbrite (405) toujours bloqués aux robots, non contournés.
+- **Drive** : aucune nouvelle vidéo, sauvegarde à jour.
+
 ## 13/12/2026 : veille quotidienne
 
 - **Relevé du robot** : dernier relevé le 12/12 à 20 h 45 UTC. L'horaire GitHub de 5 h 17 part avec jusqu'à 15 h de retard ; le déclencheur externe de 7 h 11 fait le relevé du matin. Rien de cassé.

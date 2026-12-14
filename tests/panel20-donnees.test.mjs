@@ -1,4 +1,5 @@
 // Panel simulé, tour 20 (09/12/2026), lot données : cas réels relevés par le panel. Aucun appel réseau, aucune IA.
+import { avecWebFige, avecBilletteriesFigees } from './soirees-figees.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -27,7 +28,7 @@ test('Roots Reggae : description complète de la page Eventbrite gardée à part
 });
 
 test('Roots Reggae et Twiga : relevés gardés avec le texte complet et l’organisateur de la billetterie', () => {
-  const bil = lire('contenus/billetteries.json').evenements;
+  const bil = avecBilletteriesFigees(lire('contenus/billetteries.json').evenements);
   const roots = bil.filter((e) => /roots-reggae-vibes/.test(e.url || ''));
   assert.ok(roots.length && roots.every((e) => /présentée par Reggae Lovers 06/.test(e.texte_complet || '')));
   const twiga = bil.filter((e) => /xceed\.me\/fr\/monaco\/event\/new-years-eve-2026-4/.test(e.url || ''));
@@ -108,7 +109,7 @@ test('/presse/ : abonnés Instagram (chiffre publiable) avec la date du relevé 
 });
 
 test('/noel/ Bandol : page officielle de l’Office de Tourisme et son visuel, rien de plus que ce qu’elle écrit', () => {
-  const b = lire('evenements-web.json').evenements.filter((e) => e.name === 'Soirées DJ du Village de Noël de Bandol');
+  const b = avecWebFige(lire('evenements-web.json').evenements).filter((e) => e.name === 'Soirées DJ du Village de Noël de Bandol');
   assert.equal(b.length, 4);
   for (const e of b) {
     assert.equal(e.url, 'https://www.bandoltourisme.fr/agenda/soirees-dj/');

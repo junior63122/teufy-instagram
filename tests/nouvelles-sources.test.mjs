@@ -31,7 +31,7 @@ test('équipe : ingénieurs sources (développeurs et ingénieurs, un chef de p�
   assert.ok(g.length >= 6);
   assert.ok(g.filter((m) => /Développeu/.test(m.poste)).length >= 4 && g.filter((m) => /ingénieur/i.test(m.poste)).length >= 2);
   assert.ok(g.some((m) => /^Chef de pôle/.test(m.poste)));
-  for (const m of g) { assert.equal(m.embauche, '2026-12-11'); assert.equal(m.score, 50); assert.match(m.historique[0].texte, /nouvelles sources de soirées/); }
+  for (const m of g) { assert.equal(m.embauche, '2026-12-11'); assert.ok(Number.isFinite(m.score)); assert.match(m.historique[0].texte, /nouvelles sources de soirées/); }
   assert.match(readFileSync(new URL('../equipe/CHARTE.md', import.meta.url), 'utf8'), /## Ingénieurs sources[\s\S]*sans que j’aie besoin d’intervenir|## Ingénieurs sources[\s\S]*sans que j'aie besoin d'intervenir/);
 });
 

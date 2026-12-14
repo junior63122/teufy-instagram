@@ -357,7 +357,8 @@ async function groqAppel(body, essai = 0, { tronqueOk = false } = {}) {
     return groqAppel(body, essai + 1, { tronqueOk });
   }
   const txt = await res.text();
-  if (!res.ok) { const e = new Error(`Groq HTTP ${res.status} ${txt.slice(0, 200)}`); e.status = res.status; throw e; }
+  // 14/12/2026 : le type de limite (par minute ou par jour, « Limit N ») était coupé à 200 caractères : gardé dans le message.
+  if (!res.ok) { const lim = txt.match(/on (?:tokens|requests) per \w+ \(\w+\): Limit \d+, Used \d+/)?.[0]; const e = new Error(`Groq HTTP ${res.status} ${txt.slice(0, 200)}${lim ? ` [${lim}]` : ''}`); e.status = res.status; throw e; }
   const j = JSON.parse(txt); // une réponse non JSON (comme le « OK » de GitHub Models) lève une erreur : jamais pris pour un succès
   const c = j.choices?.[0]?.message?.content;
   if (!c || !String(c).trim()) throw new Error('Groq : réponse vide');

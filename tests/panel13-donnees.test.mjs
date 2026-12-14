@@ -72,7 +72,8 @@ import { siteOfficiel, robotsAutorise, ogImage } from '../outils/images-festival
 import { genresList } from '../src/genres.mjs';
 import { createHash } from 'node:crypto';
 
-const WEB = JSON.parse(readFileSync(new URL('../evenements-web.json', import.meta.url), 'utf8')).evenements;
+import { avecWebFige } from './soirees-figees.mjs';
+const WEB = avecWebFige(JSON.parse(readFileSync(new URL('../evenements-web.json', import.meta.url), 'utf8')).evenements);
 const paris = (iso) => new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
 test('Fréjus : années 80 et Électro Party à 19 h (heure de Paris) comme sur l\'affiche officielle, affiche entière, page officielle', () => {
