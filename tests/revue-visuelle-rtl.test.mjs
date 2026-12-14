@@ -20,3 +20,13 @@ test('revue visuelle : texte coupé mesuré sur le texte lui-même, scrollWidth 
   assert.equal(texteDeborde(elt(300, 60)), true); // vraiment coupé
   assert.equal(texteDeborde(elt(150, 178)), true); // dépasse la place du contenu (178 - 32)
 });
+
+// Veille du 14/12/2026 : deux fausses alertes « grand vide » (/soirees-nice/ sur téléphone, /faq/ sur ordinateur). Les cartes de
+// l'agenda n'entrent qu'au défilement (opacité 0 avant) et les questions de la FAQ (<summary>) n'étaient pas comptées.
+// Contrôle de l'outil : un vrai vide de 700 px injecté dans /soirees-nice/ est toujours signalé (720 px sur téléphone).
+test('revue visuelle : cartes de l’agenda entrées et questions de la FAQ comptées avant la mesure du vide', () => {
+  assert.match(src, /querySelectorAll\('\.liste \.carte:not\(\.entre\)'\)\.forEach\(\(e\) => e\.classList\.add\('entre'\)\)/);
+  const ligne = src.split('\n').find((l) => l.includes('const blocs ='));
+  assert.match(ligne, /figure, summary'/);
+  assert.match(src, /if \(vide > H \* 0\.4\)/); // seuil inchangé
+});
