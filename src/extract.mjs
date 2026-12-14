@@ -121,8 +121,8 @@ export function coupePropre(t, max = 600) {
   const esp = c.lastIndexOf(' ');
   return `${(esp > 0 ? c.slice(0, esp) : x.slice(0, max)).replace(/[\s,;:–—-]+$/, '')}…`;
 }
-// Billetteries et intitulés génériques : jamais crédités comme organisateur.
-const PAS_ORGANISATEUR = /^(?:xceed|shotgun|dice|eventbrite|ticketmaster|live nation|fnac(?: spectacles)?|see ?tickets|weezevent|billetweb|resident advisor|ra|allevents|infoconcert|bizouk|festik|helloasso|yurplan|fever|digitick|tickeasy|promoter|promoteur|organizer|organiser|organisateur|unknown|inconnu|n\/a|-+)$/i;
+// Billetteries, agendas (« Agenda Cote d'Azur (06) » de sortir06.fr, veille du 14/12/2026) et intitulés génériques : jamais crédités comme organisateur.
+const PAS_ORGANISATEUR = /^(?:xceed|shotgun|dice|eventbrite|ticketmaster|live nation|fnac(?: spectacles)?|see ?tickets|weezevent|billetweb|resident advisor|ra|allevents|infoconcert|bizouk|festik|helloasso|yurplan|fever|digitick|tickeasy|promoter|promoteur|organizer|organiser|organisateur|unknown|inconnu|n\/a|-+|agendas?\b.*)$/i;
 /** Nom d'organisateur donné par la source (objet schema.org ou texte), '' s'il est vide, générique ou une billetterie. */
 export function nomOrganisateurSource(v) {
   const n = clean(typeof v === 'string' ? v : str(v?.name) || str(v?.title) || str(v?.displayName));
@@ -197,7 +197,21 @@ function num(v) {
   const n = typeof v === 'number' ? v : parseFloat(String(v).replace(',', '.'));
   return Number.isFinite(n) ? n : null;
 }
-function clean(s) { return decodeEntities(String(s || '')).replace(/\s+/g, ' ').trim(); }
+// Veille du 14/12/2026 : entités numériques des sites WordPress (« Cote d&#039;Azur », « Carmen &#8211; ») et entités nommées
+// courantes décodées dans les textes (nom, lieu, organisateur…) ; un caractère de contrôle devient une espace.
+const ENTITES_TEXTE = { nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»', apos: "'", eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê', ocirc: 'ô', euro: '€' };
+export function decoderTexte(s) {
+  let t = decodeEntities(String(s || ''));
+  for (let i = 0; i < 2 && /&(?:#\d+|#x[0-9a-f]+|[a-z]+);/i.test(t); i++) {
+    t = t.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, c) => {
+      if (c[0] !== '#') { const v = ENTITES_TEXTE[c.toLowerCase()] ?? { amp: '&', quot: '"', lt: '<', gt: '>' }[c.toLowerCase()]; return v ?? m; }
+      const n = c[1].toLowerCase() === 'x' ? parseInt(c.slice(2), 16) : Number(c.slice(1));
+      return !Number.isFinite(n) || n > 0x10ffff ? m : n < 32 ? ' ' : String.fromCodePoint(n);
+    });
+  }
+  return t;
+}
+function clean(s) { return decoderTexte(s).replace(/\s+/g, ' ').trim(); }
 
 function date(...cands) {
   for (const c of cands) {

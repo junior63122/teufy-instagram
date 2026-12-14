@@ -37,6 +37,10 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
         await p.goto(B + u, { waitUntil: 'load', timeout: 45000 });
         await p.waitForTimeout(1200); // fin des animations d'apparition (contraste et position mesurés sur la page posée)
         await p.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => e.classList.add('vu', 'visible', 'in')));
+        // Veille du 14/12/2026 : les cartes de l'agenda apparaissent quand le visiteur les fait défiler (.liste .carte:not(.entre)
+        // = opacité 0) ; sans les faire entrer, les cartes du 2e écran comptaient comme un « grand vide » (/soirees-nice/).
+        await p.evaluate(() => document.querySelectorAll('.liste .carte:not(.entre)').forEach((e) => e.classList.add('entre')));
+        await p.waitForTimeout(900); // animation d'entrée des cartes (0,6 s + décalage)
         await p.screenshot({ path: path.join(OUT, `${nom}.jpg`), type: 'jpeg', quality: 70 });
         const r = await p.evaluate(({ agenda }) => {
           const S = [], H = innerHeight, W = innerWidth;
@@ -56,10 +60,14 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
             if (devant) S.push(`décor de saison par-dessus ${devant} texte(s) du premier écran : ${ex.join(' ; ')}`);
           }
           // 3. Texte coupé (titre, bouton, lien) sans points de suspension voulus.
-          const coupes = [...document.querySelectorAll('h1, h2, h3, button, .bouton, nav a')].filter((e) => vis(e) && e.getBoundingClientRect().top < H * 2 && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).textOverflow !== 'ellipsis' && /hidden|clip/.test(getComputedStyle(e).overflowX));
+          // Veille du 14/12/2026 : en arabe (de droite à gauche), le reflet animé des boutons (::after poussé hors du bouton) gonflait
+          // scrollWidth sans couper le texte. On mesure donc aussi le texte lui-même : coupé seulement s'il dépasse la place du contenu.
+          const texteDeborde = (e) => { const rg = document.createRange(); rg.selectNodeContents(e); const w = rg.getBoundingClientRect().width, cs = getComputedStyle(e); return w > e.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) + 2; };
+          const coupes = [...document.querySelectorAll('h1, h2, h3, button, .bouton, nav a')].filter((e) => vis(e) && e.getBoundingClientRect().top < H * 2 && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).textOverflow !== 'ellipsis' && /hidden|clip/.test(getComputedStyle(e).overflowX) && texteDeborde(e));
           if (coupes.length) S.push(`texte coupé : ${coupes.slice(0, 3).map(nomEl).join(' ; ')}`);
           // 4. Grand vide : plus de 40 % de la hauteur d'écran sans texte, image ni champ dans les 2 premiers écrans.
-          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure')].filter((e) => vis(e) && !e.closest('.decor-saison, canvas.decor-hero, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
+          // Questions de la FAQ (<summary> des <details> fermés) comptées comme du texte (veille du 14/12/2026 : fausse alerte /faq/).
+          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure, summary')].filter((e) => vis(e) && !e.closest('.decor-saison, canvas.decor-hero, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
             .map((e) => { const r = e.getBoundingClientRect(); return [r.top + scrollY, r.bottom + scrollY]; }).filter(([t]) => t < H * 2).sort((a, b) => a[0] - b[0]);
           let fin = 0, vide = 0, ou = 0; for (const [t, bas] of blocs) { if (t - fin > vide) { vide = t - fin; ou = fin; } fin = Math.max(fin, bas); }
           if (vide > H * 0.4) S.push(`grand vide de ${Math.round(vide)} px (${Math.round(vide / H * 100)} % de l'écran) à ${Math.round(ou)} px du haut`);
