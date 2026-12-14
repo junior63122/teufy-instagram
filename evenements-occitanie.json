@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-11T13:33:33.150Z",
+  "maj": "2026-12-14T07:17:43.781Z",
   "evenements": [
     {
       "source": "eventbrite",
@@ -18,7 +18,59 @@
       "texte_complet": "Et si ton prochain voyage te coûtait moins cher que prévu ?\nDécouvre une nouvelle façon de voyager lors de notre Travel Party !\nJeudi 17 décembre à 19h\nL'Atmosphère, Montpellier\nEntrée 100 % gratuite !\nUne soirée qui pourrait changer ta façon de voyager !\nInfos et réservations via Eventbrite.",
       "confiance": 0.9,
       "verifie": true,
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "eventbrite.com",
+          "url": "https://www.eventbrite.com/e/billets-travel-party-2006404468777",
+          "prix": 0
+        }
+      ]
+    },
+    {
+      "source": "eventbrite",
+      "name": "Journée Portes Ouvertes Christmas Shopping Party by Kim'Concept",
+      "start": "2027-01-19T09:00:00.000Z",
+      "end": "2027-01-19T17:00:00.000Z",
+      "venue": "KIM'CONCEPT VISAGE & STYLE",
+      "city": "LATTES",
+      "address": "VILLAGE DU LEZ 34970 LATTES",
+      "url": "https://www.eventbrite.fr/e/journee-portes-ouvertes-christmas-shopping-party-by-kimconcept-tickets-2006514849930",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199621780%2F3023485048418%2F1%2Foriginal.20261211-145307?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d5734df4a4905d80d691dc873a468c44",
+      "price": 0,
+      "tags": [],
+      "description": "Portes ouvertes spécial Noël : découvrez un nouveau concept mode, beauté et conseil en image; dénichez des pépites et des idées cadeaux!",
+      "popularite": null,
+      "texte_complet": "Du shopping, de la beauté, du style et une bonne dose d’esprit de Noël !\nUn tout nouveau concept vient d’ouvrir ses portes à Lattes : un showroom mode, un studio visage et du conseil en image réunis dans un même lieu, à l’univers haut en couleur.\nPour l’occasion, Kim’ Concept Visage&Style organise sa première journée portes ouvertes, spéciale Noël !\nAu programme :\n• Shopping : vêtements, bijoux, sacs et accessoires de mode\n• Sélection de produits beauté\n• Conseils en style et en beauté\n• Découverte des soins visage et des accompagnements personnalisés\n• Idées cadeaux et bons cadeaux\n• Offres spéciales ouverture\n• Boissons chaudes et gourmandises\nQue vous soyez à la recherche de cadeaux de Noël, de nouvelles pépites mode ou simplement curieuse de découvrir ce nouveau concept, cette journée est ouverte à toutes, sans obligation d’achat.\nSamedi 19 décembre, de 10h à 18h\nKim’ Concept Visage&Style\nVillage du Lez – 955 avenue de l’Agau, 34970 Lattes\n(À ne pas confondre avec le Marché du Lez.)\nEntrée libre et gratuite.\nSeule, entre copines ou en famille, rendez-vous pour un Noël qui ne manque pas de style !",
+      "confiance": 0.9,
+      "verifie": true,
       "instagram": []
+    },
+    {
+      "source": "eventbrite",
+      "name": "Soirée Spectacle \"Le Mini Arte Show\"",
+      "start": "2026-12-15T19:30:00.000Z",
+      "end": "2026-12-15T21:30:00.000Z",
+      "venue": "Salle Le CAP",
+      "city": "Toulouse",
+      "address": "75 Cours Rosalind Franklin 31400 Toulouse",
+      "url": "https://www.eventbrite.fr/e/soiree-spectacle-le-mini-arte-show-tickets-2006117550597",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199402305%2F485475726133%2F1%2Foriginal.20261208-115734?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7c5d95c64794010322278868915128eb",
+      "price": 0,
+      "tags": [],
+      "description": "Une soirée en guise de clôture de ce premier semestre d’ateliers de pratiques artistiques.",
+      "popularite": null,
+      "texte_complet": "Bientôt la fin du semestre : période idéale pour un concentré culturel à la salle Le CAP !\nAu programme : de la musique, de l'impro et des morceaux revisités par la chorale rock !\nSur la scène, une violoniste étudiante artiste lance la soirée. Pauline Mangin-Rodriguez, étudiante en Sciences de la Vie, poursuit sa formation artistique au Conservatoire de Toulouse. Et pour cette saison 26/27, elle a réussi le concours d'entrée à l'Orchestre Français des Jeunes.\nL’atelier «Face au public» et la Chorale Rock se partagent ensuite le programme de cette soirée.\nCertains sauront nous prouver que oui, ils et elles savent maintenant s'exprimer et improviser devant vous, cher public !\nD'autres donneront une interprétation toute particulière de deux (ou trois !) incontournables du répertoire rock et 100% féminin !\nEt \"les plus pro\" donneront un aperçu de la maîtrise de leur art !\nNos étudiantes et étudiants ont du talent. Qui en doute encore ?",
+      "confiance": 0.9,
+      "verifie": true,
+      "instagram": [],
+      "offres": [
+        {
+          "plateforme": "eventbrite.fr",
+          "url": "https://www.eventbrite.fr/e/soiree-spectacle-le-mini-arte-show-tickets-2006117550597",
+          "prix": 0
+        }
+      ]
     },
     {
       "source": "eventbrite",
@@ -48,25 +100,6 @@
     },
     {
       "source": "eventbrite",
-      "name": "Soirée Spectacle \"Le Mini Arte Show\"",
-      "start": "2026-12-15T19:30:00.000Z",
-      "end": "2026-12-15T21:30:00.000Z",
-      "venue": "Salle Le CAP",
-      "city": "Toulouse",
-      "address": "75 Cours Rosalind Franklin 31400 Toulouse",
-      "url": "https://www.eventbrite.fr/e/soiree-spectacle-le-mini-arte-show-tickets-2006117550597",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199402305%2F485475726133%2F1%2Foriginal.20261208-115734?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7c5d95c64794010322278868915128eb",
-      "price": 0,
-      "tags": [],
-      "description": "Une soirée en guise de clôture de ce premier semestre d’ateliers de pratiques artistiques.",
-      "popularite": null,
-      "texte_complet": "Bientôt la fin du semestre : période idéale pour un concentré culturel à la salle Le CAP !\nAu programme : de la musique, de l'impro et des morceaux revisités par la chorale rock !\nSur la scène, une violoniste étudiante artiste lance la soirée. Pauline Mangin-Rodriguez, étudiante en Sciences de la Vie, poursuit sa formation artistique au Conservatoire de Toulouse. Et pour cette saison 26/27, elle a réussi le concours d'entrée à l'Orchestre Français des Jeunes.\nL’atelier «Face au public» et la Chorale Rock se partagent ensuite le programme de cette soirée.\nCertains sauront nous prouver que oui, ils et elles savent maintenant s'exprimer et improviser devant vous, cher public !\nD'autres donneront une interprétation toute particulière de deux (ou trois !) incontournables du répertoire rock et 100% féminin !\nEt \"les plus pro\" donneront un aperçu de la maîtrise de leur art !\nNos étudiantes et étudiants ont du talent. Qui en doute encore ?",
-      "confiance": 0.9,
-      "verifie": true,
-      "instagram": []
-    },
-    {
-      "source": "eventbrite",
       "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
       "start": "2026-12-18T18:00:00.000Z",
       "end": "2026-12-18T20:00:00.000Z",
@@ -92,108 +125,6 @@
     },
     {
       "source": "web",
-      "source_site": "Shotgun",
-      "name": "Marta + Baby Berserk + Dab Rozer ... Bazr Festival",
-      "start": "2026-12-11T18:00:00.000Z",
-      "venue": "Le Dancing (Chai des Moulins)",
-      "city": "Sète",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/marta-baby-berserk-dab-rozer-bazr-festival",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto/production/artworks/event11decbazr_s4y4pw.jpg",
-      "price": 20.9,
-      "tags": [
-        "rock",
-        "pop",
-        "electro house",
-        "techno"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Le festival BAZR s'installe au Dancing avec un line-up hybride rock et techno.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Fulu Miziki + Il Est Vilaine + Sarra Wild... Bazr Festival",
-      "start": "2026-12-12T18:00:00.000Z",
-      "venue": "Le Dancing (Chai des Moulins)",
-      "city": "Sète",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/fulu-miziki-il-est-vilaine-sarra-wild-bazr-festival",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/BandeauFB_event12decbazr_ossviv.jpg",
-      "price": 20.9,
-      "tags": [
-        "techno",
-        "house",
-        "afro house",
-        "electro",
-        "afrobeats"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Deuxième soirée du BAZR avec Fulu Miziki, Il Est Vilaine et Sarra Wild.",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Fever",
-      "name": "Candlelight : Coldplay et Imagine Dragons",
-      "start": "2026-12-11T20:00:00.000Z",
-      "venue": "Palais des Congrès (Auditorium Charles Trénet)",
-      "city": "Perpignan",
-      "address": "",
-      "url": "https://feverup.com/fr/perpignan/candlelight",
-      "image": "",
-      "price": 18.5,
-      "tags": [
-        "musique classique",
-        "pop rock alternatif"
-      ],
-      "description": "",
-      "public_cible": 0.55,
-      "confiance": 0.8,
-      "verifie": false,
-      "buzz": 0.5,
-      "accroche": "Les tubes de Coldplay et Imagine Dragons revisités à la bougie",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "See Tickets France",
-      "name": "Piche",
-      "start": "2026-12-12T19:30:00.000Z",
-      "venue": "El Mediator",
-      "city": "Perpignan",
-      "address": "",
-      "url": "https://www.seetickets.com/fr/d/event/piche/el-mediator/10786524",
-      "image": "https://statics.digitick.com/commun/images/upload/events/c8/78/1996H_300.jpg",
-      "price": 22,
-      "tags": [
-        "rap",
-        "drag pop",
-        "hip-hop"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.7,
-      "accroche": "Piche débarque au Mediator pour un samedi rap et drag pop",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "See Tickets France",
       "name": "Rim'K",
       "start": "2026-12-18T19:30:00.000Z",
@@ -214,31 +145,6 @@
       "buzz": 0.75,
       "accroche": "Rim'K en concert au Mediator, un vendredi rap avant les fêtes",
       "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "fest.fr",
-      "name": "XMAS ELECTRO",
-      "start": "2026-12-12T22:59:00.000Z",
-      "venue": "Théâtre Minotaure",
-      "city": "Béziers",
-      "address": "",
-      "url": "https://www.fest.fr/xmas-electro-2728783.html",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "électro",
-        "DJ set"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.75,
-      "verifie": false,
-      "buzz": 0.6,
-      "accroche": "Soirée électro de Noël au Minotaure, 10 € avec une conso incluse.",
-      "instagram": [],
-      "heure_inconnue": true,
       "styles_web": true
     },
     {
