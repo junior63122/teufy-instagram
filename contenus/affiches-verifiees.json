@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-12T13:16:17.512Z",
+  "le": "2026-12-14T15:19:09.079Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12155,6 +12155,22 @@
   },
   "commun": [
    "techno"
+  ]
+ },
+ "v2|2af172a93176": {
+  "ok": true,
+  "le": "2026-12-14T15:19:06.940Z",
+  "nom": "New Year’s Eve · Twiga Monte-Carlo",
+  "lu": {
+   "titre": "NEW YEAR'S EVE Monaco The parties",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "year"
   ]
  }
 }
