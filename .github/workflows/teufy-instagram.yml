@@ -79,6 +79,10 @@ jobs:
       MEDIA_FALLBACK_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/media
     steps:
       - uses: actions/checkout@v7
+      # 14/12/2026 (audit des bots) : le premier « git pull » de chaque passage récupérait les 37 branches et tous les tags du dépôt
+      # (5 min 19 s le 13/12 à 22 h 07, 5 min 49 s le 12/12 à 16 h 07) : autant de retard sur la publication. Seule la branche du robot.
+      - name: Git - ne récupérer que la branche du robot (ni les autres branches ni les tags)
+        run: git config remote.origin.fetch "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}" && git config remote.origin.tagOpt --no-tags
       - name: Clés disponibles (noms seulement, jamais les valeurs)
         run: |
           for v in ELEVENLABS_API_KEY GEMINI_API_KEY ANTHROPIC_API_KEY IG_ACCESS_TOKEN IG_USER_ID PEXELS_API_KEY PIXABAY_API_KEY; do

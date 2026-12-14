@@ -227,7 +227,11 @@ if (cible === 'controle') {
   for (const l of problemes) console.error(`::error::Auto-contrôle : ${l}`);
   const fj = path.join(ROOT, 'contenus', 'controle-publication.json');
   const journal = existsSync(fj) ? JSON.parse(readFileSync(fj, 'utf8')) : { _note: 'Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.', jours: [] };
-  journal.jours = [...journal.jours.filter((x) => x.jour !== jour), { jour, le: NOW.toISOString(), ok: lignes, problemes }].slice(-30);
+  // 14/12/2026 : heures réelles des passages (UTC) gardées pour l'équipe : l'horaire GitHub « 7 9-22 » n'est pas ce qui tourne
+  // vraiment (GitHub saute ou retarde ses horaires ; seul le déclencheur externe est à l'heure).
+  const avant = journal.jours.find((x) => x.jour === jour);
+  const passages = [...new Set([...(avant?.passages || []), NOW.toISOString().slice(11, 16)])].sort();
+  journal.jours = [...journal.jours.filter((x) => x.jour !== jour), { jour, le: NOW.toISOString(), passages, ok: lignes, problemes }].slice(-30);
   await writeFile(fj, JSON.stringify(journal, null, 1) + '\n');
   if (problemes.length) process.exitCode = 1;
   else if (!ig) console.log('  Aucun manque dans le journal, mais rien n\'a été relu sur Instagram (pas d\'accès) : ce n\'est pas une preuve.');

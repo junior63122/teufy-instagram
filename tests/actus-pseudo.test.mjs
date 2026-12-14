@@ -11,3 +11,12 @@ test('un pseudo nu dans une actu devient le nom vérifié, sinon @pseudo', () =>
   assert.equal(a.cle, 'idee_1');
   assert.equal(sansPseudo('https://site.fr/a_b'), 'https://site.fr/a_b');
 });
+
+// Relevé des clients simulés du 14/12/2026 : « krl_mx.666 » restait nu dans le line-up d'une actu (les autres pseudos avaient leur @).
+test('un pseudo terminé par un point et des chiffres prend aussi son @, pas un nom de fichier', () => {
+  assert.equal(sansPseudo('parmi lesquels krl_mx.666, lounj4h et @waza_sound.'), 'parmi lesquels @krl_mx.666, lounj4h et @waza_sound.');
+  assert.equal(sansPseudo('avec dario.saaris_music et sergastek_dj.'), 'avec @dario.saaris_music et @sergastek_dj.');
+  assert.equal(sansPseudo('photo mon_image.jpg et video clip_final.mp4'), 'photo mon_image.jpg et video clip_final.mp4');
+  assert.equal(sansPseudo('voir https://site.fr/a_b.html'), 'voir https://site.fr/a_b.html');
+  assert.equal(sansPseudo('krl_mx.666', { 'krl_mx.666': 'KRL' }), 'KRL');
+});
