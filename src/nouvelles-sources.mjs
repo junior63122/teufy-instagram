@@ -103,7 +103,7 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
   const bruts = c.lieu ? soireesDuLieu(pages, c.lieu, now) : pages.flatMap((p) => extractEvents(p.html, { source: 'source-auto', baseUrl: p.url }).map((e) => ({ ...e, url: e.url || p.url })));
   const vus = new Set(), evenements = [];
   for (const e0 of bruts) {
-    const e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
+    const e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description', 'organisateur']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
     const t = Date.parse(e.start);
     if (!(t > t0 && t < t0 + 90 * 864e5) || uneSaison(e)) continue;
     if (!(e.city || e.address) || !dansZoneSite(e, villes)) continue; // lieu écrit et dans notre zone : rien de deviné
