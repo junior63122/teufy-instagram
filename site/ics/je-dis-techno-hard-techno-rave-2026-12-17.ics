@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:je-dis-techno-hard-techno-rave-2026-12-17@teufy
+DTSTAMP:20261214T092458Z
+DTSTART:20261217T200000Z
+DTEND:20261218T010000Z
+SUMMARY:Je Dis Techno – Hard Techno / Rave
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Hard techno et rave à L’Antre pour clôturer la semaine 3 de
+  décembre.\nInfos : https://www.instagram.com/p/Dg5ZbA6EeIx/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/p/Dg5ZbA6EeIx/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Je Dis Techno – Hard Techno / Rave
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Je Dis Techno – Hard Techno / Rave
+END:VALARM
+END:VEVENT
+END:VCALENDAR
