@@ -1,5 +1,5 @@
 {
- "le": "2026-12-13T19:57:53.425Z",
+ "le": "2026-12-14T07:12:50.820Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,7 +154,7 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 25,
+   "soirees": 24,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
@@ -164,12 +164,12 @@
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -184,12 +184,12 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 9,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -226,7 +226,7 @@
   },
   "https://le109.nice.fr/": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 9,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://zenith-toulon.com/": {
@@ -246,21 +246,22 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-13T09:21:01.362Z",
+  "maj": "2026-12-13T22:21:22.417Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 42,
-  "sans_heure": 4,
-  "sans_prix": 14,
-  "sans_affiche": 12,
+  "semaine": 43,
+  "sans_heure": 5,
+  "sans_prix": 16,
+  "sans_affiche": 13,
   "sans_billetterie": 3,
   "par_ville": {
+   "Cannes": 4,
    "Toulon": 3,
-   "Fréjus-Plage": 2,
-   "Nice": 23,
+   "Nice": 22,
+   "Fréjus-Plage": 1,
    "Monaco": 4,
    "Théoule-sur-Mer": 1,
    "Antibes": 1,
@@ -269,20 +270,19 @@
    "Fréjus": 1,
    "La Valette-du-Var": 1,
    "La Farlède": 1,
-   "Cannes": 1,
    "Auron": 1,
    "Le Cannet": 1
   }
  },
  "images": {
-  "total": 65,
-  "sans_image": 20,
+  "total": 66,
+  "sans_image": 23,
   "dans_7_jours": 8
  },
  "sites_lieux": {
   "verifies": 97,
-  "morts": 11,
-  "ajoutes": 0
+  "morts": 12,
+  "ajoutes": 1
  },
  "alertes": [
   {
@@ -294,19 +294,23 @@
    "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
   },
   {
+   "sujet": "Lieux",
+   "detail": "1 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.bieredelarade.com, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
+  },
+  {
    "sujet": "Relecture",
    "detail": "1 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-13T20:00:07.411Z",
+  "maj": "2026-12-14T07:14:39.437Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
     "soirees": 15,
-    "soirees_publiees": 11,
+    "soirees_publiees": 14,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -346,22 +350,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-13T20:00:07.411Z",
-   "testes": 5,
-   "nouvelles": 1,
+   "le": "2026-12-14T07:14:39.437Z",
+   "testes": 4,
+   "nouvelles": 0,
    "activees": 0,
-   "rejetees": 1,
+   "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 18
   }
  },
  "relecture": {
-  "maj": "2026-12-13T20:00:33.571Z",
-  "soirees_a_venir": 53,
-  "relues_ce_passage": 5,
+  "maj": "2026-12-14T07:14:56.259Z",
+  "soirees_a_venir": 52,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 67,
-   "confirmee": 28,
+   "confirmee": 24,
+   "source_illisible": 56,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -371,10 +375,10 @@
    "non_confirmee": 3
   },
   "manquants": {
+   "prix": 22,
+   "affiche": 25,
    "billetterie": 21,
-   "prix": 21,
-   "affiche": 24,
-   "heure": 5
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -397,18 +401,21 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "Réouverture du Calypso",
-    "jour": "2026-12-13",
-    "lieu": "Calypso, Fréjus",
+    "nom": "Soirée Groovz Cannes",
+    "jour": "2026-12-14",
+    "lieu": "11 rue Victor Cousin, Cannes",
     "manque": [
+     "prix",
+     "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Ladies Night",
-    "jour": "2026-12-13",
-    "lieu": "Bull-Dog Pub Pompei, Nice",
+    "nom": "Glass Club Cannes – Late Night Sessions",
+    "jour": "2026-12-14",
+    "lieu": "6 rue des Frères Pradignac, Cannes",
     "manque": [
+     "heure",
      "prix",
      "billetterie"
     ]

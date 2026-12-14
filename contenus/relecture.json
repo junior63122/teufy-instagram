@@ -1,289 +1,5 @@
 {
  "soirees": {
-  "https://ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085#2026-12-11": {
-   "nom": "BRODINSKI (+ Tobhi TM & Friends / Lariate Club)",
-   "jour": "2026-12-11",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/brodinski-billet/idmanif/677085",
-   "lieu": "Frigo 16, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgnik_nnp65#2026-12-11": {
-   "nom": "Toulon Raclette Winter Festival – Soirée 1",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/p/Dgnik_NNP65/",
-   "lieu": "Place de l’Équerre, Toulon",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://letelegraphe.org/fr/agenda/1153/neniaira-virages#2026-12-11": {
-   "nom": "Nenia Ira + Virages",
-   "jour": "2026-12-11",
-   "url": "https://letelegraphe.org/fr/agenda/1153/neniaira-virages",
-   "lieu": "Le Télégraphe, Toulon",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": false
-  },
-  "https://instagram.com/p/dgsak0lxu9d#2026-12-11": {
-   "nom": "Bobhard 2",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/p/Dgsak0Lxu9D/",
-   "lieu": "Factory, La Farlède",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/fr/venues/l-antre#2026-12-11": {
-   "nom": "SHAÏ HULUD",
-   "jour": "2026-12-11",
-   "url": "https://shotgun.live/fr/venues/l-antre",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 429))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/events/nice-char-bell-11-december-casino-de-beaulieu#2026-12-11": {
-   "nom": "Char Bell",
-   "jour": "2026-12-11",
-   "url": "https://shotgun.live/events/nice-char-bell-11-december-casino-de-beaulieu",
-   "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 429))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/reel/dgme7oidxmk#2026-12-11": {
-   "nom": "Mama Shelter DJ Set",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-   "lieu": "Mama Shelter Nice, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/reel/dgsx5j5kq0s#2026-12-11": {
-   "nom": "Alonzo au Naya",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/reel/DgsX5J5KQ0s/",
-   "lieu": "Naya Club Cannes, Cannes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://highclub.fr/agenda/soiree-etudiante#2026-12-11": {
-   "nom": "Soirée étudiante Fac de Médecine",
-   "jour": "2026-12-11",
-   "url": "https://www.highclub.fr/agenda/soiree-etudiante/",
-   "lieu": "High Club, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgnsczcinpa#2026-12-11": {
-   "nom": "BAD BITCH",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/p/DgnSczciNpA/",
-   "lieu": "116 Av. de Digne, La Garde",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/events/honey-club-x-shafro-france-tour#2026-12-11": {
-   "nom": "Honey Club X Shafro - France Tour",
-   "jour": "2026-12-11",
-   "url": "https://shotgun.live/events/honey-club-x-shafro-france-tour",
-   "lieu": "Honey Club, Antibes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "heure"
-   ],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgpp4zqckpk#2026-12-11": {
-   "nom": "OKILEBO",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/event/antre-okilebo#2026-12-11": {
-   "nom": "Okilebo – AFTER",
-   "jour": "2026-12-11",
-   "url": "https://shotgun.live/event/antre-okilebo",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "affiche"
-   ],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://bandoltourisme.fr/agenda/soirees-dj#2026-12-12": {
    "nom": "Soirées DJ du Village de Noël de Bandol",
    "jour": "2026-12-12",
@@ -1456,95 +1172,6 @@
    "details": {},
    "fiche_trouvee": false
   },
-  "https://nouvelle-vague.com/evenement/jason-brokerss#2026-12-11": {
-   "nom": "JASON BROKERSS",
-   "jour": "2026-12-11",
-   "url": "https://nouvelle-vague.com/evenement/jason-brokerss/",
-   "lieu": "Théâtre Lino Ventura, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://nouvelle-vague.com/evenement/la-serpent-verte#2026-12-11": {
-   "nom": "« La Serpent Verte »",
-   "jour": "2026-12-11",
-   "url": "https://nouvelle-vague.com/evenement/la-serpent-verte/",
-   "lieu": "Centre Culturel la Providence, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://instagram.com/reel/dgw_moxtu4e#2026-12-11": {
-   "nom": "Le Choc Techno × Rap",
-   "jour": "2026-12-11",
-   "url": "https://www.instagram.com/reel/Dgw_moxtU4e/",
-   "lieu": "Frigo 16, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://nouvelle-vague.com/evenement/amaury-filliard-trio#2026-12-11": {
-   "nom": "AMAURY FILLIARD TRIO",
-   "jour": "2026-12-11",
-   "url": "https://nouvelle-vague.com/evenement/amaury-filliard-trio/",
-   "lieu": "MJC Picaud, Cannes",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
   "https://eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406565117#2026-12-12": {
    "nom": "Language Exchange Rooftop by Event Nice - Free Entry",
    "jour": "2026-12-12",
@@ -2125,6 +1752,54 @@
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
    "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dg21e5sadhu#2026-12-14": {
+   "nom": "Soirée Groovz Cannes",
+   "jour": "2026-12-14",
+   "url": "https://www.instagram.com/reel/Dg21e5SAdHu/",
+   "lieu": "11 rue Victor Cousin, Cannes",
+   "relu_le": "2026-12-14T07:14:56.259Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dgpegcnoond#2026-12-14": {
+   "nom": "Glass Club Cannes – Late Night Sessions",
+   "jour": "2026-12-14",
+   "url": "https://www.instagram.com/p/DgpeGcnoonD/",
+   "lieu": "6 rue des Frères Pradignac, Cannes",
+   "relu_le": "2026-12-14T07:14:56.259Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure",
+    "prix",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -2999,15 +2674,15 @@
    }
   }
  },
- "tour": 156,
+ "tour": 158,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-13T20:00:33.571Z",
+ "maj": "2026-12-14T07:14:56.259Z",
  "resume": {
-  "soirees_a_venir": 53,
-  "relues_ce_passage": 5,
+  "soirees_a_venir": 52,
+  "relues_ce_passage": 2,
   "soirees": {
-   "source_illisible": 67,
-   "confirmee": 28,
+   "confirmee": 24,
+   "source_illisible": 56,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -3017,10 +2692,10 @@
    "non_confirmee": 3
   },
   "manquants": {
+   "prix": 22,
+   "affiche": 25,
    "billetterie": 21,
-   "prix": 21,
-   "affiche": 24,
-   "heure": 5
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -3031,18 +2706,21 @@
  },
  "a_completer": [
   {
-   "nom": "Réouverture du Calypso",
-   "jour": "2026-12-13",
-   "lieu": "Calypso, Fréjus",
+   "nom": "Soirée Groovz Cannes",
+   "jour": "2026-12-14",
+   "lieu": "11 rue Victor Cousin, Cannes",
    "manque": [
+    "prix",
+    "affiche",
     "billetterie"
    ]
   },
   {
-   "nom": "Ladies Night",
-   "jour": "2026-12-13",
-   "lieu": "Bull-Dog Pub Pompei, Nice",
+   "nom": "Glass Club Cannes – Late Night Sessions",
+   "jour": "2026-12-14",
+   "lieu": "6 rue des Frères Pradignac, Cannes",
    "manque": [
+    "heure",
     "prix",
     "billetterie"
    ]

@@ -1243,7 +1243,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-13T20:00:07.411Z",
+   "teste_le": "2026-12-14T07:14:39.437Z",
    "soirees": 15,
    "raison": "15 soirée(s) future(s) dans la zone",
    "pages": [
@@ -1279,7 +1279,7 @@
      "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
     }
    ],
-   "soirees_publiees": 11,
+   "soirees_publiees": 14,
    "activee_le": "2026-12-11"
   },
   {
@@ -2849,7 +2849,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-13T20:00:07.411Z",
+   "teste_le": "2026-12-14T07:14:39.437Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2903,7 +2903,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-13T20:00:07.411Z",
+   "teste_le": "2026-12-14T07:14:39.437Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -3000,7 +3000,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-13T20:00:07.411Z",
+   "teste_le": "2026-12-14T07:14:39.437Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -3119,11 +3119,20 @@
    "rejetees": 1,
    "a_retester": 0,
    "soirees_en_plus": 18
+  },
+  {
+   "le": "2026-12-14T07:14:39.437Z",
+   "testes": 4,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 18
   }
  ],
  "tour": 137,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-13T20:00:07.411Z",
+ "maj": "2026-12-14T07:14:39.437Z",
  "resume": {
   "actives": 4,
   "rejetees": 128,
