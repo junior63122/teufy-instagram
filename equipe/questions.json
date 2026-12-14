@@ -409,6 +409,18 @@
    },
    "applique_le": "2026-12-11",
    "application": "Cartes Noël, réveillon et Nouvel An désactivées (config.json fetes, actif: false)."
+  },
+  {
+   "id": "carmen-opera",
+   "posee_le": "2026-12-14",
+   "par": "Claude (veille du 14/12)",
+   "question": "L'opéra « Carmen » (relevé sur sortir06.fr, 23/01) doit-il apparaître dans l'agenda des soirées ?",
+   "contexte": "Teufy est un agenda de soirées (clubs, concerts, fêtes). Un opéra classique est relevé par une source d'agenda généraliste et affiché comme une soirée. Le garder élargit l'offre ; le retirer garde l'agenda centré sur la nuit.",
+   "options": [
+    "Le garder",
+    "Le retirer et exclure l'opéra et le théâtre classique de la collecte",
+    "Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal"
+   ]
   }
  ]
 }

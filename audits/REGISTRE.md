@@ -2,7 +2,7 @@
 
 > Tenu par la veille hebdomadaire (`outils/PROMPT-VEILLE-HEBDO.md`). Jamais de valeur de secret ici : seulement leur nom
 > et leur emplacement. « Vérifié le » = date du dernier contrôle réel ; « non vérifié » si le contrôle n'a pas pu être fait.
-> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48).
+> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48) et le 14/12/2026 (contrôle complet, section 3).
 
 ## 1. Site teufyparty.com
 
@@ -36,8 +36,15 @@
 
 ## 3. Tâches programmées de Claude
 
-Contrôle quotidien des publications (19 h 52), veille quotidienne (7 h 47), chiffres et concurrents (mardi et vendredi
-11 h 13), veille hebdomadaire et audit en alternance (lundi 10 h 41), tirage du concours Frigo 16 (25/11 à 18 h 05).
+Depuis le 14/12/2026 (économie des crédits) : veille technique, soirées et contrôle des publications les lundi, mercredi et
+vendredi à 7 h 47 (toute la période depuis le passage précédent) ; chiffres, concurrents et planning le vendredi à 11 h 13 ;
+réel du samedi le jeudi à 14 h 37 ; audit complet (veille, audit intégral, contrôle terrain, 10 000 parcours) le 8 du mois
+à 10 h 41. Désactivées le 14/12 : veille hebdomadaire du lundi, contrôle terrain (mer/sam), contrôle quotidien des publications.
+
+**Contrôle du 14/12/2026** (`audits/2026-12-14.md`) : domaine teufyparty.com valable jusqu'au 08/06/2027 (SUCCESS_VERIFIED) ;
+certificat SSL UNKNOWN (proxy) ; 23 sauvegardes, restauration locale testée le 14/12 (SUCCESS_VERIFIED) ; robot Instagram :
+passages réels seulement de 15 h 07 à 22 h 07 UTC (déclencheur externe), l'horaire GitHub ne donne qu'un passage par jour :
+le comité « 6 h avant » ne peut pas fonctionner tant que le déclencheur externe ne couvre pas 9 h–14 h UTC (FAILED, action du directeur).
 
 ## 4. Connecteurs et API tiers
 
