@@ -2780,7 +2780,9 @@ export const pageDeVente = (u) => { try { const x = new URL(u); return BILLETTER
 export const lienBillet = (u) => !!u && !RESEAU_SOCIAL.test(u) && !PAGE_GENERALE.test(u) && !AGREGATEUR.test(u) && !billetterieImitee(u) && pageDeVente(u);
 // 08/12/2026 (panel, lecteurs d'écran : 41 liens « Billets » identiques sur l'accueil) : nom accessible distinct, qui commence
 // par le texte visible (« Billets : <nom de la soirée> »).
-const nomAcc = (texte, s) => ` aria-label="${esc(`${texte} : ${s.nom}`)}"`;
+// Audit du 14/12/2026 (41 cartes sur 75 : « Ajouter aux favoris : DAVID SUN » alors que la carte affiche « David Sun ») : le nom lu
+// par les lecteurs d'écran suit la même casse que le titre visible (casseTitre), jamais le nom brut en capitales de la source.
+const nomAcc = (texte, s) => ` aria-label="${esc(`${texte} : ${casseTitre(s.nom) || s.nom}`)}"`;
 // 09/12/2026 (lot données, panel tour 8 : 12 réveillons sans bouton Billets) : page de billetterie de l'organisateur (lien en bio
 // de son compte confirmé), en bouton secondaire sur la fiche, jamais présentée comme les billets de la soirée.
 export const LIB_BILLETTERIE_ORGA = { fr: "Billetterie de l'organisateur", en: "Organiser's ticket page", it: "Biglietteria dell'organizzatore", es: 'Taquilla del organizador', zh: '主办方售票页', ar: 'صفحة تذاكر المنظِّم' };
@@ -2995,7 +2997,11 @@ export const nomCoupePropre = (nom, n) => { const x = String(nom || '').replace(
   for (let i = 0; i < 4 && MOT_VIDE_FIN.test(c); i++) c = c.replace(MOT_VIDE_FIN, '');
   return c.replace(/[\s,;:·–—(-]+$/, '').trim() || couperMot(x, n); };
 // Autres pages : titre raccourci en gardant la marque à la fin.
-export const titrePage = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); if (x.length <= 90) return x; const m = x.match(/^(.*?)( · Teufy)$/); return m ? `${couperMot(m[1], 82)}${m[2]}` : couperMot(x, 90); };
+// Audit du 14/12/2026 (titres coupés sur un mot vide : « … soirées sur la · Teufy », « … en multiverso el 13 de febrero de · Teufy ») :
+// après la coupe, les petits mots qui restent seuls en fin de titre sont retirés (6 langues du site).
+const MOT_VIDE_TITRE = /[\s,;:·–—(|&-]+(?:sur|sous|au|aux|à|a|en|de|du|des|d['’]|le|la|les|l['’]|chez|dans|par|pour|avec|vers|et|at|on|in|the|of|to|by|for|and|with|el|los|las|del|al|y|con|para|por|di|della|delle|dei|del|il|lo|nel|nella|per|da|e|ed|@|&|\|)$/i;
+const sansMotVideFin = (c) => { for (let i = 0; i < 4 && MOT_VIDE_TITRE.test(c); i++) c = c.replace(MOT_VIDE_TITRE, ''); return c.replace(/[\s,;:·–—(|&-]+$/, ''); };
+export const titrePage = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); if (x.length <= 90) return x; const m = x.match(/^(.*?)( · Teufy)$/); return m ? `${sansMotVideFin(couperMot(m[1], 82)) || couperMot(m[1], 82)}${m[2]}` : sansMotVideFin(couperMot(x, 90)) || couperMot(x, 90); };
 // Navigation instantanée (Chrome, Edge) : la page visée est préparée dès qu'on survole ou touche un lien interne.
 // Pages suivantes probables (08/12/2026, fluidité) : téléchargées au survol ou au toucher d'un lien du site (« moderate ») et
 // préparées en entier au moment du clic (« conservative ») : rapide sans gaspiller le forfait des téléphones.
@@ -4362,7 +4368,8 @@ async function imagesActus(actus, { soirees, hist }) {
     // 3. L'image de la source (téléchargée une fois : les liens Instagram expirent).
     if (!a.image_site && /^https?:/.test(a.image || '')) {
       const g = path.join(dossier, `${h(a.image)}-src.jpg`);
-      if (existsSync(g) || await telecharger(a.image, g)) a.image_site = path.relative(ROOT, g);
+      // Audit du 14/12/2026 (606 images d'actus sans width/height, décalage de page de 0,06 sur ordinateur) : dimensions lues comme en 4.
+      if (existsSync(g) || await telecharger(a.image, g)) { a.image_site = path.relative(ROOT, g); a.dims = tailleJpeg(g) || undefined; }
     }
     // 4. L'image de partage officielle (og:image) de l'article source.
     if (!a.image_site && /^https?:/.test(a.source || '')) {
@@ -6006,7 +6013,7 @@ export function titreRetiree({ t, nom = '', ou = '', max = 90 }) {
 // « Year's Eve »), années « 2026 2027 » → « 2026-2027 », sigles (VIP, DJ, NYE, BDE) ; casse de titre pour un nom anglais.
 // Un nom qui a déjà des capitales au milieu est laissé tel quel.
 const PETITS_MOTS = /^(de|du|des|la|le|les|et|au|aux|en|sur|of|the|and|a|à|d|l)$/;
-export const nomRetirePropre = (nom = '') => { let x = String(nom || '').replace(/\s+/g, ' ').trim(); if (!x || /\p{Lu}/u.test(x.slice(1))) return x;
+export const nomRetirePropre = (nom = '') => { let x = String(nom || '').replace(/\s+/g, ' ').trim().replace(/^[«“"]\s*([^«»“”"]+?)\s*[»”"]$/, '$1') /* audit 14/12 : « « Echoes From Morocco » » (nom déjà entre guillemets) */; if (!x || /\p{Lu}/u.test(x.slice(1))) return x;
   x = majusculesVilles(x.charAt(0).toLowerCase() + x.slice(1)).replace(/\b([a-z]+) s (?=[a-z])/gi, "$1's ").replace(/\b(20\d\d) (20\d\d)\b/g, '$1-$2').replace(/\b(vip|dj|nye|bde)\b/gi, (m) => m.toUpperCase());
   if (/'s\b|\b(new year|eve|night|party|guaranteed|with|the)\b/i.test(x)) x = x.split(' ').map((w, i) => (i && PETITS_MOTS.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
   return x.charAt(0).toUpperCase() + x.slice(1); };
