@@ -36,7 +36,7 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
       try {
         await p.goto(B + u, { waitUntil: 'load', timeout: 45000 });
         await p.waitForTimeout(1200); // fin des animations d'apparition (contraste et position mesurés sur la page posée)
-        await p.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => e.classList.add('vu', 'visible', 'in')));
+        await p.evaluate(() => { document.querySelectorAll('.reveal').forEach((e) => e.classList.add('vu', 'visible', 'in')); document.querySelectorAll('article.carte:not(.entre)').forEach((e) => e.classList.add('entre')); }); // audit 14/12 : les cartes sous l'écran (opacité 0 avant leur apparition) comptaient comme du vide
         await p.screenshot({ path: path.join(OUT, `${nom}.jpg`), type: 'jpeg', quality: 70 });
         const r = await p.evaluate(({ agenda }) => {
           const S = [], H = innerHeight, W = innerWidth;
@@ -59,7 +59,7 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
           const coupes = [...document.querySelectorAll('h1, h2, h3, button, .bouton, nav a')].filter((e) => vis(e) && e.getBoundingClientRect().top < H * 2 && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).textOverflow !== 'ellipsis' && /hidden|clip/.test(getComputedStyle(e).overflowX));
           if (coupes.length) S.push(`texte coupé : ${coupes.slice(0, 3).map(nomEl).join(' ; ')}`);
           // 4. Grand vide : plus de 40 % de la hauteur d'écran sans texte, image ni champ dans les 2 premiers écrans.
-          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure')].filter((e) => vis(e) && !e.closest('.decor-saison, canvas.decor-hero, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
+          const blocs = [...document.querySelectorAll('h1, h2, h3, p, img, svg, input, button, a, li, video, iframe, canvas, figure, summary')] /* audit 14/12 : questions repliées de la FAQ (summary) comptées */.filter((e) => vis(e) && !e.closest('.decor-saison, canvas.decor-hero, [aria-hidden="true"].diaporama') && !getComputedStyle(e).position.match(/fixed|sticky/))
             .map((e) => { const r = e.getBoundingClientRect(); return [r.top + scrollY, r.bottom + scrollY]; }).filter(([t]) => t < H * 2).sort((a, b) => a[0] - b[0]);
           let fin = 0, vide = 0, ou = 0; for (const [t, bas] of blocs) { if (t - fin > vide) { vide = t - fin; ou = fin; } fin = Math.max(fin, bas); }
           if (vide > H * 0.4) S.push(`grand vide de ${Math.round(vide)} px (${Math.round(vide / H * 100)} % de l'écran) à ${Math.round(ou)} px du haut`);
