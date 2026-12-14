@@ -64,3 +64,41 @@ test('comité : un appel d\'IA refusé (limite par minute) est réessayé après
   const src = (await import('node:fs')).readFileSync(new URL('../src/equipe-robot.mjs', import.meta.url), 'utf8');
   assert.match(src, /for \(const pause of \[0, \.\.\.PAUSES_IA\]\)/);
 });
+
+// 14/12/2026 (audit des bots) : contexteFonctionnement lisait « controle.passages » alors que le journal de l'auto-contrôle est
+// { jours: [...] } : l'équipe ne voyait jamais aucun échec (ex. post du 10/12 « introuvable sur Instagram »), et ne voyait que
+// l'horaire GitHub théorique (« 7 9-22 »), pas les heures où le robot a vraiment tourné (rien avant 15 h 07 UTC certains jours).
+test('contexte du fonctionnement : échecs du vrai journal d\'auto-contrôle et heures réelles des passages', () => {
+  const d = racine();
+  mkdirSync(path.join(d, 'contenus'), { recursive: true });
+  writeFileSync(path.join(d, 'contenus', 'controle-publication.json'), JSON.stringify({ _note: 'x', jours: [
+    { jour: '2026-12-10', le: '2026-12-10T22:07:50Z', passages: ['15:07', '16:07', '22:07'], ok: ['story soirees : 3 image(s) en ligne', 'techno : EN RETARD (prévu à 17 h 07, repris au prochain passage)'], problemes: ['incontournables-techno (https://www.instagram.com/p/X/) : introuvable sur Instagram'] },
+    { jour: '2026-12-11', le: '2026-12-11T22:13:54Z', ok: ['pret : en ligne et conforme'], problemes: [] },
+    { jour: '2026-12-20', le: '2026-12-20T22:00:00Z', passages: ['15:07'], ok: [], problemes: ['futur : ne doit pas compter'] },
+  ] }));
+  const c = contexteFonctionnement({ racine: d, now: new Date('2026-12-11T19:00:00Z') });
+  assert.ok(c.echecs_recents.some((l) => /2026-12-10 : incontournables-techno .*introuvable sur Instagram/.test(l)), JSON.stringify(c.echecs_recents));
+  assert.ok(c.echecs_recents.some((l) => /EN RETARD/.test(l)));
+  assert.ok(!c.echecs_recents.some((l) => /en ligne|futur/.test(l)), 'ni les réussites ni un jour à venir');
+  assert.deepEqual(c.passages_constates, [{ jour: '2026-12-10', heures_utc: ['15:07', '16:07', '22:07'] }]);
+  assert.match(c.passages_note, /théorique/);
+});
+
+test('l\'auto-contrôle garde l\'heure réelle de chaque passage du jour', async () => {
+  const { readFileSync } = await import('node:fs');
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  const bloc = run.slice(run.indexOf("if (cible === 'controle')"), run.indexOf("if (cible === 'reactif')"));
+  assert.match(bloc, /passages = \[\.\.\.new Set\(\[\.\.\.\(avant\?\.passages \|\| \[\]\), NOW\.toISOString\(\)\.slice\(11, 16\)\]\)\]/);
+  assert.match(bloc, /\{ jour, le: NOW\.toISOString\(\), passages, ok: lignes, problemes \}/);
+});
+
+// 14/12/2026 (audit des bots) : le premier « git pull » d'un passage récupérait les 37 branches et les tags (plus de 5 min
+// de retard sur la publication, relevé dans les journaux du 12 et du 13/12). Seule la branche du robot est récupérée.
+test('robot Instagram : la récupération git est limitée à sa branche, avant le premier git pull', async () => {
+  const { readFileSync } = await import('node:fs');
+  const wf = readFileSync(new URL('../.github/workflows/teufy-instagram.yml', import.meta.url), 'utf8');
+  const config = wf.indexOf('git config remote.origin.fetch "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"');
+  assert.ok(config > wf.indexOf('actions/checkout'), 'après la récupération du dépôt');
+  assert.ok(config < wf.indexOf('git pull --rebase'), 'avant le premier git pull');
+  assert.match(wf, /git config remote\.origin\.tagOpt --no-tags/);
+});

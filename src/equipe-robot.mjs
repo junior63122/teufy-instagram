@@ -102,9 +102,15 @@ export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {})
     return { date: h.date, titre: h.titre || h.id, prevue_paris: p ? heureParis(p) : null, reelle_paris: heureParis(le), retard_min: p ? Math.round((le - p) / 60e3) : null };
   });
   const controle = lire(path.join(racine, 'contenus', 'controle-publication.json'), []);
-  const echecs = (Array.isArray(controle) ? controle : controle.passages || []).slice(-30).flatMap((c) => (c.lignes || c.problemes || []).filter((l) => /échec|manqu|erreur|refus|retard/i.test(String(l)))).slice(-15);
+  // 14/12/2026 : le journal est { jours: [...] } ; l'ancienne lecture (« passages ») ne trouvait rien : l'équipe ne voyait aucun échec.
+  // Tout « problème » du contrôle est un échec ; parmi les lignes « ok », seuls les retards comptent.
+  const jours = (Array.isArray(controle) ? controle : controle.jours || controle.passages || []).filter((c) => !c.jour || Date.parse(c.jour) <= now.getTime());
+  const echecs = jours.slice(-30).flatMap((c) => [...(c.problemes || []).map(String), ...(c.lignes || c.ok || []).map(String).filter((l) => /échec|manqu|erreur|refus|retard/i.test(l))].map((l) => (c.jour ? `${c.jour} : ${l}` : l))).slice(-15);
+  const passages_constates = jours.slice(-7).filter((c) => c.jour && Array.isArray(c.passages)).map((c) => ({ jour: c.jour, heures_utc: c.passages }));
   return {
     passages_du_robot: (wf.match(/cron: "([^"]+)"/) || [])[1] || null,
+    passages_note: 'horaire GitHub théorique : GitHub saute ou retarde beaucoup de passages ; les heures réellement constatées sont dans passages_constates',
+    passages_constates,
     comite_avance_h: config.instagram?.comite_avance_h ?? 6,
     duree_max_preparation_min: 35,
     regle: 'le comité doit avoir approuvé un post avant l\'heure prévue ; sinon il est publié en retard ou pas du tout',

@@ -94,15 +94,29 @@ async function visiter(navigateur, c) {
     const entree = { 'page-ville': `${pre}soirees-${c.ville === 'var' || c.ville === 'tout' ? 'nice' : c.ville}/`, 'billet': `${pre}soiree/${un(IDS)}/`, 'rentrer': `${pre}soiree/${un(IDS)}/`, 'egare': `${pre}existe-pas/` }[c.intention] || pre;
     const rep = await p.goto(B + entree, { waitUntil: 'domcontentloaded' });
     if (c.intention !== 'egare' && (!rep || rep.status() >= 400)) { souci(`page d'entrée en erreur ${rep?.status()} : ${entree}`); throw new Error('entrée'); }
+    // 14/12/2026 : une fiche déplacée (nouvelle date) redirige tout de suite (meta refresh) : on attend la vraie page avant de
+    // la lire, sinon « Execution context was destroyed » était compté comme un blocage du visiteur.
+    if (await p.locator('meta[http-equiv="refresh"]').count().catch(() => 1)) { r.redirige = true; await p.waitForURL((u) => u.href !== B + entree, { timeout: 5000 }).catch(() => {}); await p.waitForLoadState('domcontentloaded').catch(() => {}); }
     await p.locator('main').first().waitFor({ state: 'visible' });
     r.premierAffichage = Date.now() - t0;
     if (r.premierAffichage > (c.lent ? 6000 : 2500)) souci(`page lente à s'afficher (${r.premierAffichage} ms${c.lent ? ', connexion 3G' : ''})`);
-    switch (c.intention) {
+    // 14/12/2026 : une fiche retirée de l'agenda (page-retiree, noindex, environ 1 fiche sur 4 dans soiree/) n'a volontairement
+    // ni billetterie ni heure : on exige qu'elle le dise et propose d'autres soirées, au lieu de compter un faux « pas de billet ».
+    if (['billet', 'rentrer'].includes(c.intention) && (await p.locator('.page-retiree').count())) {
+      r.retiree = true;
+      r.ok = (await p.locator('.page-retiree h1').filter({ visible: true }).count()) > 0 && (await p.locator('main a.bouton, main .carte h3 a').filter({ visible: true }).count()) > 0;
+      if (!r.ok) souci('fiche retirée : ni explication ni lien vers d\'autres soirées');
+      r.intention = `${c.intention}-retiree`;
+    }
+    switch (r.retiree ? '' : c.intention) {
       case 'ce-soir': {
-        await act((f) => p.locator('nav.onglets a[href$="ce-soir/"], nav.nav a[href$="ce-soir/"]').filter({ visible: true }).first().click({ force: f }));
+        // 14/12/2026 : sur téléphone, la barre d'onglets du bas est retirée (08/12) : « Ce soir » est dans l'en-tête (.tete-soir).
+        await act((f) => p.locator('nav.onglets a[href$="ce-soir/"], nav.nav a[href$="ce-soir/"], header.barre a.tete-soir[href$="ce-soir/"]').filter({ visible: true }).first().click({ force: f }));
         await p.waitForURL(/ce-soir\//);
         if (c.ville !== 'tout') { const vv = c.ville === 'var' ? 'toulon' : c.ville; const b = p.locator(`[data-jc-ville="${vv}"], [data-jc-ville^="${vv}"]`).filter({ visible: true }).first(); if (await b.count()) await act((f) => b.click({ force: f })); else souci(`ville « ${vv} » absente des choix de « Ce soir »`); }
-        const n = await visibles().count(), vide = await p.locator('[data-aucune-soiree]:not([hidden]), [data-soir-ville-vide]:not([hidden])').count();
+        // 14/12/2026 : depuis le panel tour 16 (09/12), un soir sans soirée, app.js remplace [data-aucune-soiree] par le message
+        // « Pas de soirée ce soir : les prochaines » (.pas-ce-soir, role=status) : il compte comme message s'il est à l'écran.
+        const n = await visibles().count(), vide = await p.locator('[data-aucune-soiree]:not([hidden]), [data-soir-ville-vide]:not([hidden])').count() + await p.locator('.pas-ce-soir[role="status"]').filter({ visible: true, hasText: /\S/ }).count();
         r.ok = n > 0 || vide > 0; if (!r.ok) souci('« Ce soir » : ni soirée ni message expliquant pourquoi');
         if (n === 0 && vide === 0 && c.ville === 'nice' && [5, 6].includes(new Date().getDay())) souci('« Ce soir » à Nice : aucune soirée affichée un vendredi ou samedi soir');
         break; }

@@ -5757,7 +5757,9 @@ export const offresPropres = (l = []) => (l.some((o) => o.prix > 0) ? l.map((o) 
 
 // Pseudo Instagram écrit nu dans un titre d'actu (« avec unica_culture », relevé des clients simulés du 08/12/2026) :
 // remplacé par le nom vérifié du compte, sinon écrit « @pseudo » pour qu'on comprenne que c'est un compte.
-export const sansPseudo = (t, noms = {}) => String(t).replace(/(^|[^@\w.\/])([a-z0-9]+(?:[._][a-z0-9]+)*_[a-z0-9_]+)\b(?![.\/]\w)/g, (m, avant, ps) => `${avant}${noms[ps] || `@${ps}`}`);
+// 14/12/2026 (clients simulés) : « krl_mx.666 » (pseudo avec un point à la fin) restait affiché nu ; seuls les noms de fichier
+// (« mon_image.jpg ») et les adresses restent tels quels.
+export const sansPseudo = (t, noms = {}) => String(t).replace(/(^|[^@\w.\/])([a-z0-9]+(?:[._][a-z0-9]+)*_[a-z0-9_]+(?:\.[a-z0-9_]+)*)\b(?!\/|\.\w)/g, (m, avant, ps) => (/\.(?:jpe?g|png|webp|gif|avif|svg|mp4|mov|webm|pdf|html?|json|m?js|css|txt|xml|csv)$/i.test(ps) ? m : `${avant}${noms[ps] || `@${ps}`}`));
 let NOMS_COMPTES;
 const nomsComptes = () => (NOMS_COMPTES ??= Object.fromEntries(Object.entries(lire(path.join(ROOT, 'contenus', 'comptes-verifies.json'), {})).filter(([, v]) => v?.ok && typeof v.nom === 'string' && v.nom.trim()).map(([k, v]) => [k, v.nom.trim().slice(0, 60)])));
 // Panel tour 26 (actu Magnolia : « réservations ouvertes via le numéro indiqué », numéro absent de l'actu) : une phrase qui renvoie à
