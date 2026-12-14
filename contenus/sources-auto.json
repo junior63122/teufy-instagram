@@ -310,10 +310,12 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:25:30.622Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
-   "statut": "a_retester"
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   },
   {
    "url": "https://app.tableo.com/widget/basta-pinsa",
@@ -371,10 +373,12 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:25:30.622Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (fetch failed)",
-   "statut": "a_retester"
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   },
   {
    "url": "http://www.lesincompris.com/",
@@ -433,10 +437,12 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:25:30.622Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
-   "statut": "a_retester"
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   },
   {
    "url": "https://fr.mamashelter.com/nice/restaurants/",
@@ -951,10 +957,12 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:25:30.622Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 0,
-   "raison": "page illisible ou refusée (The operation was aborted due to timeout)",
-   "statut": "a_retester"
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   },
   {
    "url": "https://elisabethbar06.eatbu.com",
@@ -1243,9 +1251,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T07:14:39.437Z",
-   "soirees": 15,
-   "raison": "15 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-14T22:45:44.888Z",
+   "soirees": 16,
+   "raison": "16 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1334,10 +1342,12 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-11T13:25:30.622Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
-   "statut": "a_retester"
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   },
   {
    "url": "http://www.bokaclub.fr/",
@@ -2849,7 +2859,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T07:14:39.437Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2903,7 +2913,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T07:14:39.437Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -3000,7 +3010,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T07:14:39.437Z",
+   "teste_le": "2026-12-14T22:45:44.888Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -3128,11 +3138,20 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 18
+  },
+  {
+   "le": "2026-12-14T22:45:44.888Z",
+   "testes": 9,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 5,
+   "soirees_en_plus": 19
   }
  ],
  "tour": 137,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-14T07:14:39.437Z",
+ "maj": "2026-12-14T22:45:44.888Z",
  "resume": {
   "actives": 4,
   "rejetees": 128,

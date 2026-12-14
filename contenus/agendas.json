@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-14T07:15:25.959Z",
+ "maj": "2026-12-14T22:51:36.405Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 6
+   "evenements": 7
   },
   {
    "source": "openagenda",
@@ -12,7 +12,7 @@
  ],
  "par_rubrique": {
   "occitanie": 2,
-  "france": 4
+  "france": 5
  },
  "evenements": [
   {
@@ -55,6 +55,27 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Decius (Live) + Afterparty by Rasputin",
+   "start": "2026-12-19T21:30:00.000Z",
+   "end": "2026-12-20T02:30:00.000Z",
+   "venue": "Le Makeda",
+   "city": "Marseille 5e Arrondissement",
+   "address": "103 rue ferrari, 13005, Marseille 5e Arrondissement",
+   "lat": 43.293233,
+   "lng": 5.39175,
+   "url": "https://shotgun.live/fr/events/deciuslivebyrasputin",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/117/181/43496821.jpg",
+   "price": 20.9,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Rasputin reçoit Decius en live au Makeda pour une expérience hors normes, entre grooves déviants, énergie brute et transe collective.",
    "popularite": null
   },
   {
@@ -118,23 +139,19 @@
   },
   {
    "source": "datatourisme",
-   "name": "Element",
-   "start": "2027-02-06T18:00:00.000Z",
-   "end": "2027-02-07T04:00:00.000Z",
-   "venue": "Palais des Congrès",
-   "city": "Marseille",
-   "address": "2 bd Rabatau, 13008, Marseille",
-   "lat": 43.272882,
-   "lng": 5.391181,
+   "name": "Dj Schnake : all night long",
+   "start": "2026-12-19T22:30:00.000Z",
+   "end": "2026-12-20T03:30:00.000Z",
+   "venue": "Cabaret Aléatoire",
+   "city": "Marseille 3e Arrondissement",
+   "address": "41 rue Jobin, 13003, Marseille 3e Arrondissement",
+   "lat": 43.310187,
+   "lng": 5.390442,
    "url": "http://www.cabaret-aleatoire.com/",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/117/126/43875957.jpg",
-   "price": 35,
-   "tags": [
-    "MusicEvent",
-    "Concert",
-    "CulturalEvent"
-   ],
-   "description": "Element : 10 heures de musiques électroniques au Parc Chanot, avec Mosimann en tête d'affiche. Tapage Nocturne, Kahos et le Cabaret Aléatoire s'associent pour la première fois.",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/196/185/43891140.jpg",
+   "price": 17.99,
+   "tags": [],
+   "description": "EXTRA invite DJ Schnake pour son premier all night long à Marseille, entre hard music, kicks ravageurs et énergie 100 % Chipiecore.",
    "popularite": null
   }
  ]

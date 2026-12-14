@@ -1,5 +1,5 @@
 {
- "le": "2026-12-14T07:12:50.820Z",
+ "le": "2026-12-14T22:43:40.504Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,7 +154,7 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 23,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
@@ -164,7 +164,7 @@
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,7 +174,7 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
@@ -184,7 +184,7 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 8,
+   "soirees": 11,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
@@ -241,26 +241,28 @@
   },
   "https://letelegraphe.org/": {
    "http": 200,
-   "soirees": 3,
+   "soirees": 4,
    "mesure": "fiches de soirées de la Côte"
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-13T22:21:22.417Z",
+  "maj": "2026-12-14T11:18:12.324Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 43,
-  "sans_heure": 5,
-  "sans_prix": 16,
+  "semaine": 55,
+  "sans_heure": 7,
+  "sans_prix": 19,
   "sans_affiche": 13,
   "sans_billetterie": 3,
   "par_ville": {
-   "Cannes": 4,
+   "Nice": 25,
+   "Juan-les-Pins": 2,
+   "Cannes": 8,
+   "La Garde": 3,
    "Toulon": 3,
-   "Nice": 22,
    "Fréjus-Plage": 1,
    "Monaco": 4,
    "Théoule-sur-Mer": 1,
@@ -275,14 +277,14 @@
   }
  },
  "images": {
-  "total": 66,
-  "sans_image": 23,
-  "dans_7_jours": 8
+  "total": 73,
+  "sans_image": 24,
+  "dans_7_jours": 9
  },
  "sites_lieux": {
   "verifies": 97,
   "morts": 12,
-  "ajoutes": 1
+  "ajoutes": 0
  },
  "alertes": [
   {
@@ -291,11 +293,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
-  },
-  {
-   "sujet": "Lieux",
-   "detail": "1 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.bieredelarade.com, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/"
+   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Gare Croisette – Stand‑up & Club Disco (Gare Maritime de Cannes, 2026-12-18) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
   },
   {
    "sujet": "Relecture",
@@ -303,13 +301,13 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-14T07:14:39.437Z",
+  "maj": "2026-12-14T22:45:44.888Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 15,
+    "soirees": 16,
     "soirees_publiees": 14,
     "trouvee_par": "Bilal Haddouche"
    },
@@ -350,35 +348,35 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-14T07:14:39.437Z",
-   "testes": 4,
+   "le": "2026-12-14T22:45:44.888Z",
+   "testes": 9,
    "nouvelles": 0,
    "activees": 0,
    "rejetees": 0,
-   "a_retester": 0,
-   "soirees_en_plus": 18
+   "a_retester": 5,
+   "soirees_en_plus": 19
   }
  },
  "relecture": {
-  "maj": "2026-12-14T07:14:56.259Z",
-  "soirees_a_venir": 52,
-  "relues_ce_passage": 2,
+  "maj": "2026-12-14T22:46:34.707Z",
+  "soirees_a_venir": 65,
+  "relues_ce_passage": 45,
   "soirees": {
-   "confirmee": 24,
-   "source_illisible": 56,
+   "confirmee": 27,
+   "source_illisible": 67,
    "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
-   "confirmee": 2,
-   "source_illisible": 51,
-   "non_confirmee": 3
+   "source_illisible": 54,
+   "non_confirmee": 3,
+   "confirmee": 1
   },
   "manquants": {
-   "prix": 22,
-   "affiche": 25,
-   "billetterie": 21,
-   "heure": 6
+   "prix": 25,
+   "affiche": 26,
+   "billetterie": 30,
+   "heure": 7
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -396,7 +394,7 @@
       "DJ set"
      ]
     },
-    "par": "Théo Vasseur (Relecteur)"
+    "par": "Inès Carpentier (Relectrice (cheffe de la relecture))"
    }
   ],
   "infos_manquantes": [
@@ -449,9 +447,17 @@
     ]
    },
    {
-    "nom": "La Jam Session",
+    "nom": "Soirée étudiante High Club",
     "jour": "2026-12-17",
-    "lieu": "Zitto Speakeasy, Nice",
+    "lieu": "High Club, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Era 2000 – Throwback Party",
+    "jour": "2026-12-17",
+    "lieu": "Naho Club, La Garde",
     "manque": [
      "prix",
      "billetterie"
@@ -492,11 +498,11 @@
     ]
    },
    {
-    "nom": "HIGH WINTER STUDENTS",
+    "nom": "JE-DIS-TECHNO – Hard Techno / Rave",
     "jour": "2026-12-17",
-    "lieu": "High Club, Nice",
+    "lieu": "L'Antre, Nice",
     "manque": [
-     "heure"
+     "billetterie"
     ]
    },
    {
@@ -518,12 +524,20 @@
     ]
    },
    {
+    "nom": "Gare Croisette – Stand‑up & Club Disco",
+    "jour": "2026-12-18",
+    "lieu": "Gare Maritime de Cannes, Cannes",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Adamé live",
     "jour": "2026-12-18",
     "lieu": "Le Dix‑Huit, Nice",
     "manque": [
      "prix",
-     "affiche",
      "billetterie"
     ]
    },
@@ -571,6 +585,14 @@
     ]
    },
    {
+    "nom": "CORE BACK – SPEEDYQ’S / ARMAGUET NAD – Hardcore",
+    "jour": "2026-12-18",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Mama Shelter DJ Set",
     "jour": "2026-12-18",
     "lieu": "Mama Shelter Nice, Nice",
@@ -590,11 +612,30 @@
     ]
    },
    {
+    "nom": "Favela",
+    "jour": "2026-12-18",
+    "lieu": "116 Av. de Digne, La Garde",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "More Than Dream",
     "jour": "2026-12-18",
     "lieu": "High Club, Nice",
     "manque": [
      "heure"
+    ]
+   },
+   {
+    "nom": "Honey Club – M’JIE EN FOLIE",
+    "jour": "2026-12-18",
+    "lieu": "Honey Club, Antibes",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
     ]
    },
    {
@@ -644,20 +685,19 @@
     ]
    },
    {
+    "nom": "Soirée Noël Lou Castelet",
+    "jour": "2026-12-19",
+    "lieu": "Lou Castelet – Théoule-sur-Mer, Villeneuve-Loubet",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Damn Peach X Café Toulonnais",
     "jour": "2026-12-19",
     "lieu": "Les Halles de Toulon, Toulon",
     "manque": [
      "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée Noël Lou Castelet",
-    "jour": "2026-12-19",
-    "lieu": "Lou Castelet, Théoule-sur-Mer",
-    "manque": [
-     "affiche",
      "billetterie"
     ]
    },
@@ -678,6 +718,23 @@
     ]
    },
    {
+    "nom": "DÏDJØK – House / Tech‑House / Techno",
+    "jour": "2026-12-19",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Gare Croisette – Afro & Amapiano Night",
+    "jour": "2026-12-19",
+    "lieu": "Gare Maritime de Cannes, Cannes",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Technoël 2026",
     "jour": "2026-12-19",
     "lieu": "Dieze Warehouse, Nice",
@@ -687,64 +744,11 @@
     ]
    },
    {
-    "nom": "Delta JNT – DJ Set",
+    "nom": "BANGER",
     "jour": "2026-12-19",
-    "lieu": "Le Barathym, Toulon",
+    "lieu": "116 Av. de Digne, La Garde",
     "manque": [
      "billetterie"
-    ]
-   },
-   {
-    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
-    "jour": "2026-12-21",
-    "lieu": "Glass Club Cannes, Cannes",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Brunch festif",
-    "jour": "2026-12-25",
-    "lieu": "Mama Claus, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Brunch festif Mama Shelter Nice",
-    "jour": "2026-12-25",
-    "lieu": "Mama Shelter Nice, Nice",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "La Sauvagerie de Noël",
-    "jour": "2026-12-25",
-    "lieu": "Honey Club, Antibes",
-    "manque": [
-     "heure",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Dj Set - Nico Pac",
-    "jour": "2026-12-26",
-    "lieu": "Mama Shelter Nice, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "MANSORY MUZIK",
-    "jour": "2026-12-26",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "affiche"
     ]
    }
   ]
