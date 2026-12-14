@@ -554,7 +554,7 @@
  "le beer boat|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:37.279Z"
+  "le": "2026-12-14T21:10:21.526Z"
  },
  "legend prosper club|hyeres": {
   "lat": 43.09617,
@@ -564,7 +564,7 @@
  "barracuda cannes|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:39.960Z"
+  "le": "2026-12-14T21:10:24.268Z"
  },
  "au son des guitares|nice": {
   "lat": 43.69591,
@@ -594,7 +594,7 @@
  "makao klub|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:42.793Z"
+  "le": "2026-12-14T21:10:27.257Z"
  },
  "chrysalide|la seyne-sur-mer": {
   "lat": 43.11712,
@@ -604,7 +604,7 @@
  "sunbar|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:45.409Z"
+  "le": "2026-12-14T21:10:30.315Z"
  },
  "le carre|saint-laurent-du-var": {
   "lat": 43.65548,
@@ -614,12 +614,12 @@
  "le bar ephemere|antibes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:49.598Z"
+  "le": "2026-12-14T21:10:34.727Z"
  },
  "junga nice|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:52.036Z"
+  "le": "2026-12-14T21:10:37.458Z"
  },
  "les marches|cannes": {
   "lat": 43.5509,
@@ -714,7 +714,7 @@
  "le spot mourillon|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:55.900Z"
+  "le": "2026-12-14T21:10:42.296Z"
  },
  "les incompris|menton": {
   "lat": 43.77668,
@@ -724,7 +724,7 @@
  "marea cannes (canopy by hilton)|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-11-30T16:08:58.387Z"
+  "le": "2026-12-14T21:10:45.203Z"
  },
  "lou'bar|villeneuve-loubet": {
   "lat": 43.65828,
@@ -2776,5 +2776,15 @@
   "lat": 43.55092,
   "lng": 7.02399,
   "le": "2026-12-14T15:09:56.504Z"
+ },
+ "nice (lieu a confirmer)|nice": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-14T21:10:15.631Z"
+ },
+ "high club - nice|nice": {
+  "lat": 43.69397,
+  "lng": 7.25593,
+  "le": "2026-12-14T21:10:17.312Z"
  }
 }

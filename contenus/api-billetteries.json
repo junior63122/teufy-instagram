@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T14:24:04.839Z",
+ "maj": "2026-12-14T21:11:51.574Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -374,12 +374,29 @@
    "popularite": null,
    "pays": "FR",
    "organisateur": "LE QUARTIER DU POULPE"
+  },
+  {
+   "source": "eventbrite",
+   "name": "VIP Ceilidh",
+   "start": "2027-05-14T08:00:00.000Z",
+   "end": "2027-05-14T10:00:00.000Z",
+   "venue": "Boulevard de la Croisette",
+   "city": "Cannes",
+   "address": "Boulevard de la Croisette, 06400 Cannes",
+   "url": "https://www.eventbrite.co.uk/e/vip-ceilidh-tickets-1986675837911",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181774944%2F176877852198%2F1%2Foriginal.20260409-122036?auto=format%2Ccompress&q=75&sharp=10&s=afcb0bf9fcdfbb6b6bd24349d7f849ec",
+   "price": 100,
+   "tags": [],
+   "description": "Cannes Film Festival Ceilidh",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "London Themed Run"
   }
  ],
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 22
+   "evenements": 23
   },
   {
    "source": "ticketmaster-api",
