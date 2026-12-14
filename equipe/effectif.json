@@ -62,8 +62,8 @@
     "polemique"
    ],
    "role": "valide ou refuse chaque post et chaque planning ; tranche les débats",
-   "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 3
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 4
   },
   {
    "id": "amira-moreau",
@@ -134,8 +134,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 3
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 4
   },
   {
    "id": "margaux-mendy",
@@ -169,8 +169,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 3
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 4
   },
   {
    "id": "florian-benali",
@@ -267,7 +267,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "arthur-amrani",
@@ -296,7 +297,10 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "hugo-camara",
@@ -325,7 +329,10 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "solene-aubert",
@@ -414,7 +421,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "salome-lemoine",
@@ -501,7 +509,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Top 3 soirées à ne pas rater en décembre : Assia Lambert : 'Top 3' avec des métriques dans l'accroche ? Les gens ne lisent pas tes KPIs. C'est nul. '30% de portée en plus' ? Qui s'en fout ? Montre les soirées. Et 'Barracuda Cannes – Open Bar Night' ? Mettre l'alcool en avant est interdit. Change le titre, enlève les stats, et vérifie que les 3 soirées sont bien sourcées. Sinon, c'est du vent.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "tom-bertrand",
@@ -528,7 +545,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -536,12 +553,19 @@
      "type": "proposition-retenue",
      "texte": "Techno December: 5 soirées à ne pas manquer : Le post est conforme aux règles de Teufy : toutes les soirées sont listées avec source, dates, lieux et artistes. Le format carrousel est pertinent pour la techno et le titre prometteur. Le seul point d’amélioration est de préciser le prix de chaque soirée pour renforcer l’appel à l’action et de limiter le texte à 90 caractères pour plus de punch. Une version plus concise gagnerait en impact.",
      "points": 5
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
     }
    ],
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "ilyes-aubert",
@@ -599,7 +623,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Réveillon à la plage : le meilleur choix 2027 : Florian Pereira : 'Avant que les billets ne disparaissent' ? C'est de la fausse rareté. Interdit. Et 'le meilleur choix 2027' ? C'est subjectif et non sourcé. Tu mets 30€, c'est bien, mais le reste est du remplissage. Si tu veux vendre le réveillon, montre l'affiche, donne l'heure, le lieu. Pas de blabla sur le soleil qui se couche. Sois direct.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "victor-meziane",
@@ -804,7 +837,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "noah-sow",
@@ -949,7 +983,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "5 soirées à ne pas rater ce week‑end : Mia Leroy : '2026 AFTERPARTY IS LIVE' ? C'est quoi ce titre ? Il ne correspond pas au contenu (5 soirées). C'est incohérent. Et tu mets 'Open Bar Night' dans la liste ? Interdit. Tu mélanges les réveillons et les week-ends. C'est du chaos. Un post doit avoir une promesse claire. Là, c'est une liste de courses. Refais avec une thématique unique et des infos sourcées.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "enzo-caron",
@@ -1121,7 +1164,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1129,12 +1172,19 @@
      "type": "proposition-retenue",
      "texte": "Le Dix‑Huit – Rap & Pop‑Rock Night : Le post ne respecte pas la règle 1 : la fiche de la soirée ne contient pas le style Rap & Pop‑Rock, donc l’affirmation est inventée. De plus, il manque la source, la date, le lieu et le prix, ce qui rend la proposition non conforme. Pour être accepté, il faut fournir les informations exactes de la fiche, ajouter la source, et détailler le prix et l’heure. Sans ces éléments, le post est rejeté.",
      "points": 5
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
     }
    ],
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "antoine-meziane",
@@ -1163,7 +1213,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "La Jam Session : Vibes & Rythmes à Nice : Antoine Meziane : 'La Jam Session' ? Quelle source ? Tu ne donnes pas de date, pas de prix, pas de lieu précis (juste Zitto Speakeasy). C'est du vide. 'Vibes & Rythmes' ? C'est du remplissage. Si tu n'as pas les infos officielles, tu ne publies pas. Le test des 15 000 personnes : est-ce que ça donne envie ? Non, c'est flou. Apporte les faits ou on jette.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "quentin-dupuis",
@@ -1223,7 +1282,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "ilyes-sow",
@@ -1254,7 +1314,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "elias-keita",
@@ -1430,7 +1491,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "raphael-amrani",
@@ -1548,7 +1610,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "solene-fabre",
@@ -1637,7 +1700,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "inaya-mansouri",
@@ -1697,7 +1761,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "inaya-esposito",
@@ -1815,7 +1880,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "ayoub-blanc",
@@ -1871,9 +1937,27 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 60,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Techno en folie à la Côte d’Azur : Laura Kaci : Tu listes 5 soirées techno. C'est bien pour la niche, mais c'est long à lire. Le test des 15 000 personnes : est-ce qu'ils veulent scroller 5 slides pour voir un seul nom ? Non. Réduis à 3 max, ou fais un reel dynamique. Et 'Techno en folie' ? C'est cliché. Sois plus précis sur le style (hard, minimal, etc.) si c'est dans la fiche.",
+     "points": 5
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "clement-martin",
@@ -2020,7 +2104,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "adam-ricci",
@@ -2055,7 +2140,10 @@
      "quoi": "revue du fonctionnement : point refuse"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-11"
+   "derniere_revue_fonctionnement": "2026-12-11",
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "lucas-mansouri",
@@ -2185,7 +2273,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "justine-bertrand",
@@ -2308,7 +2397,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Nouveaux horizons techno à la Côte d'Azur : Emma Bouzid : 'Nouveaux horizons' ? C'est quoi ça ? Du jargon. Tu parles de Boiler Room, mais on est sur Teufy, pas sur un blog techno. Montre la soirée, pas tes références. L'accroche est trop abstraite. Si tu veux du reel, il faut du mouvement, de la vraie image. Là, c'est du texte sur du texte. Revois ta copie.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "samy-camara",
@@ -2339,7 +2437,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "nassim-marchetti",
@@ -2370,7 +2469,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "louna-pereira",
@@ -2401,7 +2501,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "valentin-renard",
@@ -2490,7 +2591,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "paul-leroy",
@@ -2637,7 +2739,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "quentin-lemoine",
@@ -2726,7 +2829,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "moussa-ba",
@@ -2931,7 +3035,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "louna-nguyen",
@@ -3020,7 +3125,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "maya-leroy",
@@ -3457,7 +3563,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "antoine-ndiaye",
@@ -3517,7 +3624,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "clement-diallo",
@@ -3548,7 +3656,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "elsa-giraud",
@@ -3604,9 +3713,21 @@
     "TikTok tendances"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Le Dix‑Huit – Rap & Pop‑Rock Night : Mia Hamdi : C'est le seul post qui tient la route. Prix clair (15€), date précise, cible identifiée. Le format reel est bon. J'attends juste la vraie vidéo d'usage, pas une photo d'ambiance. Si l'affiche officielle est là, on publie. C'est concret, c'est vite, c'est pro. Go.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "dylan-barbier",
@@ -3637,7 +3758,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "jade-fontaine",
@@ -3697,7 +3819,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "valentin-esposito",
@@ -3728,7 +3851,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "zoe-fontaine",
@@ -3788,7 +3912,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "dylan-lemoine",
@@ -4051,7 +4176,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "nassim-brun",
@@ -4165,9 +4291,21 @@
     "Brut"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Techno en décembre : Clara Cohen : Tu pousse la techno, j'aime. Mais ton accroche est du vent. 'Expérience unique' ? C'est du marketing creux. Et tu mélanges des dates (31 déc) avec un titre 'Techno en décembre' qui est trop large. Vérifie que chaque soirée a bien une source et une affiche. Si c'est du hard techno, montre le. Sinon, c'est du bruit.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "paul-bonnet",
@@ -4256,7 +4394,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "laura-pereira",
@@ -4316,7 +4455,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "lilou-mercier",
@@ -4347,7 +4487,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "inaya-ricci",
@@ -4407,7 +4548,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "lucas-arnaud",
@@ -4514,7 +4656,8 @@
    ],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
    "comites": 1,
-   "derniere_revue_fonctionnement": "2026-12-13"
+   "derniere_revue_fonctionnement": "2026-12-13",
+   "semaines_80": 0
   },
   {
    "id": "quentin-moreau",
@@ -4574,7 +4717,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "kevin-romano",
@@ -4750,7 +4894,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "inaya-santos",
@@ -4808,7 +4953,10 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "valentin-guerin",
@@ -4839,7 +4987,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "justine-torres",
@@ -4870,7 +5019,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "louis-saidi",
@@ -4959,7 +5109,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "camille-dupuis",
@@ -4990,7 +5141,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-12T20:12:25.681Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "malik-meziane",
@@ -5048,7 +5200,10 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T01:07:00.060Z",
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "samy-garcia",
@@ -5079,7 +5234,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "camille-lemoine",
@@ -5186,7 +5342,8 @@
    ],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
    "comites": 1,
-   "derniere_revue_fonctionnement": "2026-12-13"
+   "derniere_revue_fonctionnement": "2026-12-13",
+   "semaines_80": 0
   },
   {
    "id": "ali-cohen",
@@ -5217,7 +5374,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "lilou-hamdi",
@@ -5622,7 +5780,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 56,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -5630,9 +5788,25 @@
      "type": "embauche",
      "texte": "embauche demandée par le directeur le 11/12/2026 : trouver et tester de nouvelles sources de soirées sans son intervention (src/nouvelles-sources.mjs). Directeur : « Il faut que tu embauches 4 relecteurs qui relisent chaque article ou événement afin de vérifier que les infos sont justes et pas inventées ou manquantes ! Pareil, tu dois créer des développeurs et des ingénieurs qui ont pour but de toujours trouver de nouvelles façons d’obtenir de nouvelles sources de soirées en plus, sans que j’aie besoin d’intervenir ! »",
      "points": 0
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime-source",
+     "texte": "source https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime-source",
+     "texte": "source https://my.weezevent.com/the-riviera-skate-balade : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
-   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur"
+   "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
+   "primes_sources": {
+    "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": "2026-12-14",
+    "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14"
+   }
   },
   {
    "id": "lena-garnier",
@@ -5692,7 +5866,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 56,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -5710,11 +5884,18 @@
     {
      "le": "2026-12-12",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-14",
+     "type": "prime-source",
+     "texte": "source https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
-    "https://nouvelle-vague.com/": "2026-12-12"
+    "https://nouvelle-vague.com/": "2026-12-12",
+    "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14"
    },
    "derniere_revue_fonctionnement": "2026-12-12"
   }

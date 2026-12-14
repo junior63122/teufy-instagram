@@ -1,0 +1,144 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-14T01:07:00.060Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 1
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "corrections": [
+    "Ajouter au moins une image ou une vidéo (nb_images > 0 ou video = true) pour respecter la DA du flux et la règle de montrer le sujet en vrai.",
+    "Remplir le champ 'soirees' avec les fiches officielles contenant les faits vérifiés (date, lieu, prix, artistes) pour chaque case du planning.",
+    "Remplacer la légende JSON illisible par un texte lisible et concis qui tient la promesse du titre 'Planning de la semaine'."
+   ],
+   "decision": "refuse",
+   "motif": "Le post est vide de contenu factuel (soirees vide) et de visuels (0 image, pas de vidéo). Il viole la règle de ne pas publier sans source concrète et le test des 15 000 personnes car il n'offre aucune information utile ni visuelle à la cible."
+  },
+  "direction": {
+   "corrections": [
+    "Intégrer les fiches soirées officielles (date, lieu, prix, artistes) pour chaque case du planning afin de respecter la règle de la source et de l'authenticité.",
+    "Ajouter des visuels conformes à la DA (affiches officielles ou vraies photos) pour chaque jour, car un post sans image ni vidéo viole la règle de montrer le sujet en vrai.",
+    "Remplacer la légende JSON brute par un texte lisible et concis qui tient la promesse du titre 'Planning de la semaine'."
+   ],
+   "decision": "refuse",
+   "motif": "Le post est vide de contenu factuel (soirees vide) et de visuels (0 image, pas de vidéo). Il viole la règle de ne pas publier sans source concrète et le test des 15 000 personnes car il n'offre aucune information utile ni visuelle à la cible."
+  },
+  "avis": [
+   {
+    "id": "arthur-amrani",
+    "nom": "Arthur Amrani",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte aucune des règles non négociables : il n’y a aucune affiche officielle, aucune vraie photo d’ambiance, et il ne présente aucune soirée concrète à réserver.",
+     "Le format \"planning\" avec 0 image et aucune vidéo ne correspond aux formats qui performent sur Instagram (reels bruts, carrousels visuels). Le texte JSON de la légende est illisible pour les utilisateurs.",
+     "Les performances récentes montrent que les contenus similaires (bonplan, incontournable) n’ont jamais dépassé 1 300 de portée, bien en dessous du seuil des 15 000 cibles, donc publier tel quel ne générera pas l’impact attendu."
+    ],
+    "risque": "Publication d’un contenu non conforme qui dilue la crédibilité de la marque, risque de sanction par l’algorithme et perte d’engagement auprès de la cible 17‑30 ans.",
+    "amelioration": "Créer un carrousel de 5 images avec les affiches officielles des soirées de la semaine, chaque slide contenant le titre, le style musical (ex. techno, house) et le lien de réservation. Accompagner d’une légende concise et percutante, taguer les artistes vérifiés, et programmer la publication au moment où l’audience est la plus active."
+   },
+   {
+    "id": "hugo-camara",
+    "nom": "Hugo Camara",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle du format « planning » : il n’y a aucune image ni vidéo, alors que le feed exige des visuels conformes à la DA (couvertures, mise en page qui tourne).",
+     "Le contenu proposé (bonplans, incontournables) ne provient d’une fiche soirée officielle ; il n’y a aucune affiche ou photo réelle, ce qui contrevient à l’obligation de montrer le sujet en vrai.",
+     "Les performances récentes montrent une portée très faible (< 400) pour ce type de post, donc il ne passe pas le test des 15 000 jeunes ciblés et ne génère pas d’engagement suffisant."
+    ],
+    "risque": "Publication d’un post non conforme qui dilue la crédibilité de la marque et gaspille le budget publicitaire sans atteindre l’objectif de 15 000 impressions.",
+    "amelioration": "Créer un carrousel visuel avec les affiches officielles des soirées du week‑end, en respectant la grille de la DA, et ajouter un texte concis qui met en avant les dates, le style musical et le prix, tout en taguant uniquement les comptes vérifiés des artistes."
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : aucune soirée ne dépasse ce seuil, donc il n’est pas pertinent pour notre audience cible.",
+     "Il manque des visuels conformes : aucune photo d’affiche officielle ou de foule n’est incluse, ce qui viole la règle de montrer le sujet en vrai.",
+     "Le format « planning » avec 0 images et une légende complexe ne respecte pas la DA du flux, ni la promesse de titre (aucune indication de dates précises)."
+    ],
+    "risque": "Perte de crédibilité et de confiance auprès de la communauté, risque de désengagement massif.",
+    "amelioration": "Créer un planning visuel avec 5 images réelles (affiches officielles) pour chaque soirée, ajouter les dates précises, et limiter le contenu aux soirées ayant un potentiel de 15 000 personnes."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne contient aucune image, alors que la règle exige au moins une photo officielle ou affichage de la soirée ; sans visuel, la portée sera faible et la DA du flux sera violée.",
+     "La légende est un JSON de planning sans aucune donnée de soirée réelle (soirees vide) ; cela ne respecte pas la règle de ne pas publier sans source concrète et risque de donner l’impression d’un contenu générique.",
+     "Le planning propose des variantes « petits-prix » et « tekno » sans préciser d’événement spécifique, ce qui viole la règle d’authenticité et peut créer de la confusion auprès de la cible 25‑30 ans."
+    ],
+    "risque": "Perte de crédibilité auprès de l’audience et risque de désengagement si le contenu est perçu comme trop générique ou faux.",
+    "amelioration": "Ajouter au moins une photo officielle d’une soirée réelle (ex. affichage de la salle ou photo de foule) et remplacer le planning JSON par une liste d’événements concrets avec date, lieu, artiste et prix, en respectant la règle de 10 jours entre publications."
+   },
+   {
+    "id": "clara-cohen",
+    "nom": "Clara Cohen",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "adam-renard",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "arthur-amrani",
+    "hugo-camara",
+    "laura-kaci",
+    "adam-ricci",
+    "clara-cohen",
+    "mia-hamdi"
+   ]
+  }
+ }
+]
