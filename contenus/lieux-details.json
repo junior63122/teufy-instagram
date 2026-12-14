@@ -157,21 +157,8 @@
   "relu": "verification 2026-11-13"
  },
  "blue-gin-monaco": {
-  "le": "2026-11-13T17:38:33.455Z",
-  "styles": "Lounge · DJ résident (jeu–sam)",
-  "dress_code": "",
-  "horaires": "lun–dim 18h30–1h30",
-  "prix_verre": "",
-  "entree": "",
-  "age_min": "",
-  "sources": [
-   "https://www.montecarlosbm.com/fr/bar-nightclub-monaco/le-blue-gin",
-   "https://www.montecarlosbm.com/en/bar-nightclub-monaco/the-blue-gin",
-   "https://www.montecarlosbm.com/fr/agenda/pop-up-hivernal-au-blue-gin",
-   "https://year-end-celebrations.montecarlosbm.com/en/bar-nightclub-monaco/the-blue-gin",
-   "https://monacolife.net/cosy-up-at-blue-gins-alpine-inspired-winter-chalet/"
-  ],
-  "relu": "verification 2026-11-13"
+  "le": "2026-12-14T00:50:27.338Z",
+  "vide": true
  },
  "jimbaran-plage-golfe-juan": {
   "le": "2026-11-13T17:38:33.455Z",
@@ -660,22 +647,8 @@
   "relu": "verification 2026-11-13"
  },
  "nikki-beach-monte-carlo-monaco": {
-  "le": "2026-11-13T17:38:33.455Z",
-  "styles": "",
-  "dress_code": "Smart casual / « resort casual » (tenue jugée inappropriée refusée)",
-  "horaires": "lun–dim 8h–20h (en saison, d'avril à septembre)",
-  "prix_verre": "",
-  "entree": "",
-  "age_min": "",
-  "sources": [
-   "https://www.fairmont.com/monte-carlo/dining/nikki-beach-at-fairmont-monte-carlo",
-   "https://nikkibeach.com/monte-carlo",
-   "https://www.visitmonaco.com/en/enjoy/beaches-and-swimming-pools/hotel-swimming-pools-in-monaco",
-   "https://monacolife.net/fairmont-monte-carlo-reopens-rooftop-venues-for-summer-spotlighting-amu-restaurant-and-nikki-beach",
-   "https://joinpearl.co/restaurants/monte-carlo-monaco/nikki-beach-monte-carlo",
-   "https://www.therooftopguide.com/rooftop-bars-in-monaco/nikki-beach-monte-carlo.html"
-  ],
-  "relu": "verification 2026-11-13"
+  "le": "2026-12-14T00:50:27.338Z",
+  "vide": true
  },
  "le-corner-by-3-tapas-beausoleil": {
   "le": "2026-11-10T19:13:48.783Z",
@@ -2168,5 +2141,13 @@
    "https://robbreportmonaco.com/food-drink/gustave-cocktail-bar-hotel-hermitage-monaco",
    "https://www.instagram.com/p/DZvBwrTE99V"
   ]
+ },
+ "buddha-bar-monte-carlo-monaco": {
+  "le": "2026-12-14T00:50:27.338Z",
+  "vide": true
+ },
+ "bar-americain-hotel-de-paris-monaco": {
+  "le": "2026-12-14T00:50:27.338Z",
+  "vide": true
  }
 }

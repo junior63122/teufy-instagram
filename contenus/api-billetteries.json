@@ -1,23 +1,6 @@
 {
- "maj": "2026-12-13T16:22:06.596Z",
+ "maj": "2026-12-14T00:51:31.644Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Soirée Live Music avec Dolce Farniente",
-   "start": "2026-12-13T18:30:00.000Z",
-   "end": "2026-12-13T21:00:00.000Z",
-   "venue": "Le Quartier du Poulpe",
-   "city": "Nice",
-   "address": "34 Boulevard Auguste Raynaud, 06100 Nice",
-   "url": "https://www.eventbrite.com/e/soiree-live-music-avec-dolce-farniente-tickets-2005219313947",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198478853%2F2988009644804%2F1%2Foriginal.20261122-115332?auto=format%2Ccompress&q=75&sharp=10&s=062904a464348f1321bd051ad26e5a99",
-   "price": 0,
-   "tags": [],
-   "description": "Venez profiter d'une soirée musicale chaleureuse et conviviale en compagnie de Dolce Farniente",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "LE QUARTIER DU POULPE"
-  },
   {
    "source": "eventbrite",
    "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
@@ -396,7 +379,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 23
+   "evenements": 22
   },
   {
    "source": "ticketmaster-api",

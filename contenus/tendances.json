@@ -323,6 +323,16 @@
         "titre": "Tonton au repas : « et les soirées, ça va ? »",
         "sous": "Tague le cousin qui sort",
         "ajout": "2026-12-12"
+      },
+      {
+        "titre": "Il a promis de conduire le 31. Il s'en souvient ?",
+        "sous": "Tague-le",
+        "ajout": "2026-12-14"
+      },
+      {
+        "titre": "1er janvier, 6 h : qui a les clés de l'appart ?",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-14"
       }
     ],
     "techno": [
@@ -491,6 +501,11 @@
         "titre": "Le 25 à minuit : la bûche ou le kick ?",
         "sous": "Réponds en com",
         "ajout": "2026-12-12"
+      },
+      {
+        "titre": "Le 31 en warehouse. Ta famille croit que t'es au resto.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-14"
       }
     ],
     "petits-prix": [
@@ -635,6 +650,11 @@
         "titre": "Le 20 du mois, 12 € et un samedi à remplir",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-12"
+      },
+      {
+        "titre": "Le 31 est payé. Janvier, lui, n'a rien prévu.",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-14"
       }
     ]
   },
@@ -701,7 +721,9 @@
       "Samedi avant Noël : ceux de Paris sont rentrés, ceux de Sophia sont descendus. Une soirée à Nice, une à Cannes, une à Monaco. Écris ta ville en com et tague celui qui débarque juste pour les fêtes.",
       "Le groupe parle du 31 depuis un mois et oublie ce samedi. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a renommé le groupe.",
       "Dernier week-end avant Noël. Les cadeaux attendront dimanche. Une soirée à Nice, une à Cannes, une à Monaco : écris ta ville en com et envoie-le à celui qui finit ses achats le 24.",
-      "Les pulls de Noël sont sortis, le groupe aussi. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui garde son pull en boîte."
+      "Les pulls de Noël sont sortis, le groupe aussi. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui garde son pull en boîte.",
+      "Le groupe du 31 a trois plans et zéro décision. Une soirée à Nice, une à Cannes, une à Monaco. Écris ta ville en com, la majorité gagne. Tague celui qui conduit.",
+      "Dernier week-end avant Noël, tout le monde est rentré. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le à celui qui débarque vendredi soir."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -752,11 +774,13 @@
       "Il disait « c'est que du boum boum ». Aujourd'hui, il connaît le line-up par cœur. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Le 21, la nuit dure plus de 15 h. Assez pour un set entier et le lever du jour. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau.",
       "Le 24 en famille, le 25 au calme. Ce week-end, on prend de l'avance sur les kicks. Les dates qui tapent de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
-      "La famille, c'est pour Noël. La famille techno, c'est pour ce samedi. Les soirées du week-end sur la Côte. Enregistre, et tague celui qui est toujours au premier rang."
+      "La famille, c'est pour Noël. La famille techno, c'est pour ce samedi. Les soirées du week-end sur la Côte. Enregistre, et tague celui qui est toujours au premier rang.",
+      "Le 31, certains attendent minuit. Nous, on attend le lever du jour. Les dates qui tapent de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
+      "Pas de cotillons, pas de carré. Un kick, un binôme, une nuit entière. Les soirées techno de la fin d'année sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau."
     ]
   },
-  "objectif_semaine": 38,
-  "derniere_analyse": "2026-12-12T09:28:28.461Z",
+  "objectif_semaine": 35,
+  "derniere_analyse": "2026-12-14T00:47:00.015Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -785,28 +809,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel techno de 6 à 8 dates, titre 1r3r9v3, couverture en bas, appel final « écris juste le nom de ta date »",
-      "pourquoi": "C'est notre seul format qui atteint 100/100 de façon répétée, avec 22 partages.",
-      "source": "Chiffres du compte, posts du 04/12 et du 12/11",
-      "ajout": "2026-12-12"
+      "format": "Carrousel « une soirée par ville » (Nice, Cannes, Monaco) avec vote en commentaire",
+      "pourquoi": "Le carrousel domine chez les comptes suivis et le match de villes donne une raison de commenter et de taguer.",
+      "source": "Tendances autres comptes : carrousel 29,77 contre reel 5,12 sur 859 posts",
+      "ajout": "2026-12-14"
     },
     {
-      "format": "Concours Nouvel An : 2 places à gagner, tague le pote avec qui tu passes minuit",
-      "pourquoi": "Les concours font 80 à 100/100 et ramènent 4 à 8 abonnés par post. Le tag passe naturellement le test du partage.",
-      "source": "Chiffres du compte, concours de l'équipe (mars à août 2026)",
-      "ajout": "2026-12-12"
+      "format": "Trial Reel : deux accroches du même reel testées sur les non-abonnés",
+      "pourquoi": "Nos reels touchent 500 à 1 250 personnes sans partage. Tester l'accroche avant de publier évite de gâcher la portée.",
+      "source": "https://finance.yahoo.com/news/instagram-tests-trial-reels-dont-153759940.html",
+      "ajout": "2026-12-14"
     },
     {
-      "format": "Récap de fin d'année façon « afterparty 2026 » : remise de prix au groupe d'amis",
-      "pourquoi": "Le meilleur post des inspirations cette semaine, et il pousse à taguer un pote par prix.",
-      "source": "https://www.instagram.com/p/DgszmxpHF_8/ (partiful)",
-      "ajout": "2026-12-12"
+      "format": "Réponse pince-sans-rire aux excuses ou commentaires du public",
+      "pourquoi": "Le ton absurde et court se partage en message privé et crée un personnage de marque.",
+      "source": "ryanair (https://www.instagram.com/p/Dgu2X5moTm3/)",
+      "ajout": "2026-12-14"
     },
     {
-      "format": "Deux versions d'accroche testées sur les non-abonnés (Trial Reels) avant publication",
-      "pourquoi": "Nos reels ont de la portée mais 0 partage. Valider l'accroche avant de publier coûte peu.",
-      "source": "Veille, https://www.instagram.com/popular/reels-app-updates-2026 (non officiel, à vérifier dans l'app)",
-      "ajout": "2026-12-12"
+      "format": "Concours places du 31 ou de janvier, « tague ton binôme »",
+      "pourquoi": "Nos concours font 18 à 24 commentaires et le plus d'abonnés gagnés du compte.",
+      "source": "Chiffres du compte : concours du 10/08 (100), du 28/04 (100), du 03/05 (82)",
+      "ajout": "2026-12-14"
+    },
+    {
+      "format": "Carrousel « récap de l'année » façon annonce de soirée",
+      "pourquoi": "Le format récap de fin d'année explose chez Partiful en décembre. On l'adapte en fierté locale de la Côte.",
+      "source": "partiful (https://www.instagram.com/p/DgszmxpHF_8/)",
+      "ajout": "2026-12-14"
     }
   ],
   "inspirations_internationales": {

@@ -8,6 +8,58 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "Barracuda Cannes – Open Bar Night",
+      "start": "2026-12-14T19:00:00.000Z",
+      "venue": "9 Rue du Batéguier - Carré d’Or",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg5a1TsG52y/",
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958332037_17966860812250848_5222427048862188365_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FxQFYLAZrh0Q7kNvwH6Edg7&_nc_oc=Adq4Yws0o90o0Ins2Ae0zeAmOuXINlvzM6rxEYZ3-XskAWv4blNgwTE7izwDlU4H5WI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sc_cpmuCbXAj9gLf2QjHXg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXuB59Ve8NNqkqXXM0iol3NPR5zppMue2dF2jb155wOtA&oe=6B250F69",
+      "price": null,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "Ce mercredi, le Barracuda débarque au Carré d’Or à Cannes pour une soirée cocktail à prix cassé : 1 acheté = 1 offert et tous les cocktails à 8 €. Le programme s’étend de 20 h à 2h30, idéal pour prolonger la nuit entre amis. L’ambiance pirate et les sons électro/house promettent de faire vibrer la piste. Dress code libre, entrée gratuite mais prépare ton portefeuille pour les boissons. À ne pas manquer si tu veux profiter d’une soirée festive sans te ruiner.",
+      "public_cible": 0.95,
+      "confiance": 0.7,
+      "buzz": 0.5,
+      "buzz_raison": "Offre cocktail attractive, lieu connu, soirée en semaine.",
+      "accroche": "Cocktails à 8 €, 1 acheté = 1 offert, ambiance pirate jusqu’à 2h30 au Carré d’Or !",
+      "instagram": [
+        "barracuda.cannes"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Glass Club Cannes – Late Night Sessions",
+      "start": "2026-12-14T23:00:00.000Z",
+      "venue": "6 rue des Frères Pradignac",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DgpeGcnoonD/",
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/943440874_18003031980105115_6540685266491744990_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_V-nEj_Qp3IQ7kNvwHCxTJD&_nc_oc=AdqX-vs4t9FdNIkUbcgEO060_Km5SJ-PbOv8NvBjHCKihIxE33y0E9LRrQPZyg6Kz8E&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-4mVntFAQiuu9yjIP42mcQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXI1hOpgNrBsQRSiki59dnza9Yw6zjIzcpMRNHP4ea7fA&oe=6B2509AD",
+      "price": null,
+      "tags": [
+        "electro",
+        "techno"
+      ],
+      "description": "Le Glass Club de Cannes ouvre ses portes de minuit à six heures du matin du jeudi au samedi. Lieu intimiste au 6 rue des Frères Pradignac, il propose des sets électro et techno qui font danser jusqu’au petit matin. Pas de prix d’entrée indiqué, prépare-toi à profiter d’une ambiance underground et d’un service de bar complet. Parfait pour les noctambules qui veulent prolonger la fête après les clubs habituels.",
+      "public_cible": 0.9,
+      "confiance": 0.7,
+      "buzz": 0.4,
+      "buzz_raison": "Club connu, horaires tardifs, attractif pour les noctambules.",
+      "accroche": "De minuit à six heures, la nuit s’allonge au Glass Club !",
+      "instagram": [
+        "glass_club_cannes"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "Delta JNT – DJ Set",
       "start": "2026-12-19T22:00:00.000Z",
       "venue": "Le Barathym",
@@ -4020,6 +4072,6 @@
       "lien_verifie": "https://www.instagram.com/reel/Dg21e5SAdHu/"
     }
   ],
-  "maj_instagram": "2026-12-13T22:18:50.887Z",
+  "maj_instagram": "2026-12-14T00:50:27.338Z",
   "echec_web": "2026-12-13T22:18:50.887Z"
 }
