@@ -140,5 +140,152 @@
     "mia-hamdi"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-14T15:09:05.147Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 2,
+   "refuser": 4
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "amelioration": "Remplacer le format statique par un Reel 'Avant/Après' : montrer l'écran de l'app Teufy qui filtre les soirées à moins de 15 euros, puis couper sur une vraie photo de foule dans une de ces salles. Légende : '3 soirées, moins de 15 balles. T'as pas d'excuse. Lien en bio.'",
+    "arguments": [
+     "Le format planning est mort : tes résultats récents montrent que le 'pret' et l'urgence ('a-reserver') performent, mais un planning sans visuel (nb_images: 0) est un suicide. Personne ne scrolle pour lire une liste.",
+     "Tu répètes la techno du 04/12 (1231 portées) et du 02/12. C'est du recyclage paresseux. Le test des 15 000 personnes : est-ce que ça fait pro ? Non, ça fait robot qui tourne en boucle.",
+     "Zéro image, zéro vidéo. Tu veux battre Shotgun ou Dice ? Ils montrent la vibe. Toi, tu envoies du texte brut. C'est inacceptable pour un compte qui vend de l'émotion et des réservations."
+    ],
+    "note": 2,
+    "risque": "Le post ne sera pas publié car il viole la règle 'Montrer le sujet en vrai' (aucune image) et le test des 15 000 personnes (manque de pertinence et de propreté visuelle).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ La légende contient 15 items mais aucune image n’est fournie (nb_images=0). Instagram exige visuel, sinon le post sera rejeté.",
+     "2️⃣ Les variantes « petits-prix » et « tekno/techno » ne correspondent pas aux fiches officielles des soirées ; aucune source n’est indiquée, ce qui viole la règle d’authenticité.",
+     "3️⃣ Le format « planning » n’est pas autorisé sans affiches officielles ; il faut afficher les logos des soirées, pas des textes génériques."
+    ],
+    "risque": "Rejet du post par Instagram et perte de crédibilité auprès de la communauté.",
+    "amelioration": "Ajouter une image par jour (au moins 5) avec les affiches officielles, corriger les variantes pour qu’elles correspondent aux fiches sources, et limiter le planning à 3 jours maximum pour rester dans les 10 jours de non-reprise."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Remplacer le format 'planning' statique par une story interactive type 'sondage' ou 'quiz' (ex: 'Tu es plutôt petit prix ou gros son ?') pour générer des réponses et de l'engagement, ou bien publier un carrousel vidéo montrant l'appli en usage pour trier ces soirées, comme tu le fais le 05/12.",
+    "arguments": [
+     "Le format 'planning' avec 0 image est un désastre visuel pour l'algorithme Instagram en 2026, il ne génère aucune portée ni save, contrairement à tes vidéos d'appli qui ont déjà prouvé leur efficacité.",
+     "Tu mélanges 'tekno' et 'techno' dans tes variantes, ce qui est incohérent avec la DA et la clarté pour l'utilisateur, surtout que la techno a déjà performé (1231 portées) le 04/12, il faut capitaliser sur cette tendance sans la diluer.",
+     "Le post ne respecte pas le test des 15 000 personnes : un simple planning texte sans visuel officiel ni preuve sociale ne donne pas envie de sortir, c'est trop froid et peu engageant pour la cible 17-30 ans."
+    ],
+    "note": 2,
+    "risque": "Baisse drastique de la portée organique et désabonnement des utilisateurs fatigués par le contenu statique et peu esthétique.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Supprimer le bloc 'commercial' du vendredi, remplacer par un format 'pret' ou 'bonplan' basé sur une vraie fiche, et ajouter au minimum 3 visuels (affiches officielles) pour respecter la règle de montrer le sujet en vrai.",
+    "arguments": [
+     "Le champ 'soirees' est vide : on ne peut pas publier un planning sans les données sources (dates, lieux, prix), c'est une violation directe de la règle 'Aucune information inventée'.",
+     "Le format 'planning' avec 0 image est un non-sens visuel sur Instagram ; le test des 15 000 personnes échoue car un texte brut ou une grille vide ne fait pas pro et ne donne pas envie.",
+     "La variante 'commercial' avec story 'debat' sur 5 slots vendredi est un piège à engagement artificiel et potentiellement non conforme si les soirées ne sont pas réellement en débat ou si les comptes ne sont pas vérifiés."
+    ],
+    "note": 2,
+    "risque": "Publication d'un contenu vide ou factice qui nuit à la crédibilité de Teufy et viole les règles de base sur les sources et les visuels.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "amelioration": "Remplacer les listes textuelles par un carrousel visuel où chaque slide est une vraie affiche officielle ou une photo de l'artiste, avec le nom du club et le prix en surimpression. Si tu n'as pas les visuels, tu ne publies pas un planning nu. Ajoute un CTA clair vers l'appli pour filtrer par style.",
+    "arguments": [
+     "nb_images à 0 sur un format planning, c'est un suicide éditorial. Un planning sans visuels, c'est du texte brut qui ne scrolle pas. Tu veux de la portée ? Il faut de l'image. C'est basique.",
+     "La légende est un blob JSON illisible. Tu veux qu'on lise ça ? Non. Il faut une structure claire : Jour, Club, Artiste, Prix. Et attention, 'tekno' et 'techno' sont mélangés dans les variantes, c'est de la fainéantise typographique qui fait amateur.",
+     "Tes résultats récents montrent que le format 'incontournables' avec des visuels (1231 de portée le 04/12) marche, mais tes 'bonplans' et 'plannings' textuels stagnent sous les 300. Tu veux de la vitalité, arrête de publier du texte nu."
+    ],
+    "note": 2,
+    "risque": "Zéro engagement. L'algorithme va t'enterrer parce que personne ne s'arrête sur une liste de texte sans image. De plus, l'absence de visuels viole la règle de montrer le sujet en vrai, rendant le post non conforme à la DA de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le planning ne respecte pas la règle du 10 jours : la soirée du 2 décembre a déjà été publiée (format veille) et est réutilisée ici sous un format différent, ce qui viole la contrainte de non-repassage avant 10 jours.",
+     "Les légendes ne contiennent pas d’images ni de visuels réels ; elles sont uniquement des données JSON sans photos officielles, ce qui ne respecte pas la règle de montrer le sujet en vrai.",
+     "La légende inclut des variantes « a‑reserver » et « petit‑prix » sans préciser de prix ou de lieu, ce qui crée une ambiguïté et ne respecte pas la règle de ne pas inventer d’informations.",
+     ""
+    ],
+    "risque": "Perte de confiance de l’audience et risque de non‑conformité aux directives internes, ce qui pourrait entraîner un retrait du post par la direction.",
+    "amelioration": "Créer un carrousel de 5 images, chacune avec l’affiche officielle de la soirée, le titre, la date, le lieu et le prix clairement indiqués. Utiliser un format « planning » mais avec des visuels clairs, respecter le délai de 10 jours et éviter les doublons."
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "adam-renard",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "florian-pereira",
+    "lou-ndiaye",
+    "sabrina-colombo",
+    "valentin-renard",
+    "laura-pereira",
+    "dylan-lemoine"
+   ]
+  }
  }
 ]

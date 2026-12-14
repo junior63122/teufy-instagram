@@ -62,8 +62,8 @@
     "polemique"
    ],
    "role": "valide ou refuse chaque post et chaque planning ; tranche les débats",
-   "dernier_comite": "2026-12-14T01:07:00.060Z",
-   "comites": 4
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 5
   },
   {
    "id": "amira-moreau",
@@ -134,8 +134,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-14T01:07:00.060Z",
-   "comites": 4
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 5
   },
   {
    "id": "margaux-mendy",
@@ -169,8 +169,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-14T01:07:00.060Z",
-   "comites": 4
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 5
   },
   {
    "id": "florian-benali",
@@ -390,7 +390,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Techno hard à L’Antre – 17 / 18 / 19 / 20 / 26 Déc : Moyen – le reel est intéressant mais les dates sont tronquées (17 Déc etc.). Utilisez le format complet (17 / 18 / 19 / 20 / 26 Déc) et ajoutez les prix.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "sabrina-giraud",
@@ -621,7 +630,7 @@
     "Later"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -629,10 +638,18 @@
      "type": "proposition-refusee",
      "texte": "Réveillon à la plage : le meilleur choix 2027 : Florian Pereira : 'Avant que les billets ne disparaissent' ? C'est de la fausse rareté. Interdit. Et 'le meilleur choix 2027' ? C'est subjectif et non sourcé. Tu mets 30€, c'est bien, mais le reste est du remplissage. Si tu veux vendre le réveillon, montre l'affiche, donne l'heure, le lieu. Pas de blabla sur le soleil qui se couche. Sois direct.",
      "points": 0
+    },
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables techno de la fin d'année : Excellent – la liste est complète, les dates et prix sont précis, la DA est respectée. Reste à ajouter une vraie photo d’affiche officielle pour chaque soirée.",
+     "points": 5
     }
    ],
-   "propositions": 1,
-   "retenues": 0
+   "propositions": 2,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "victor-meziane",
@@ -1219,9 +1236,15 @@
      "type": "proposition-refusee",
      "texte": "La Jam Session : Vibes & Rythmes à Nice : Antoine Meziane : 'La Jam Session' ? Quelle source ? Tu ne donnes pas de date, pas de prix, pas de lieu précis (juste Zitto Speakeasy). C'est du vide. 'Vibes & Rythmes' ? C'est du remplissage. Si tu n'as pas les infos officielles, tu ne publies pas. Le test des 15 000 personnes : est-ce que ça donne envie ? Non, c'est flou. Apporte les faits ou on jette.",
      "points": 0
+    },
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Hard Techno à L’Antre – 17 / 18 / 19 / 20 Décembre : Moyen – la liste est trop vague, pas de dates ni de prix. Il faut les compléter pour être conforme.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0
   },
   {
@@ -1402,7 +1425,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "La techno en décembre : 5 soirées à ne pas rater : Bon – format carrousel solide. Vérifiez que les titres ne se répètent pas et que chaque soirée a une photo officielle.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "lou-ndiaye",
@@ -1431,7 +1463,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "samuel-chaouch",
@@ -1521,7 +1555,8 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "derniere_veille": "2026-12-14"
   },
   {
    "id": "lilou-ba",
@@ -1579,7 +1614,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "laura-santos",
@@ -1640,7 +1677,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "La techno en décembre : 5 soirées à ne pas rater : Faible – la proposition mélange techno et house sans justification claire. Il faut se concentrer sur un style unique et fournir les dates précises.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "diego-colombo",
@@ -2403,9 +2449,15 @@
      "type": "proposition-refusee",
      "texte": "Nouveaux horizons techno à la Côte d'Azur : Emma Bouzid : 'Nouveaux horizons' ? C'est quoi ça ? Du jargon. Tu parles de Boiler Room, mais on est sur Teufy, pas sur un blog techno. Montre la soirée, pas tes références. L'accroche est trop abstraite. Si tu veux du reel, il faut du mouvement, de la vraie image. Là, c'est du texte sur du texte. Revois ta copie.",
      "points": 0
+    },
+    {
+     "le": "2026-12-14",
+     "type": "proposition-refusee",
+     "texte": "Techno à l’Antre : la nuit qui ne s’arrête pas : Acceptable – le reel est dynamique mais manque de précision sur les prix et dates. Ajoutez ces éléments.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0
   },
   {
@@ -2531,7 +2583,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "enzo-conti",
@@ -3940,9 +3994,20 @@
     "TikTok tendances"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Techno & Rave à Nice : 4 soirées à ne pas rater : Bon – cohérence des soirées et prix. Ajoutez les dates exactes et assurez‑vous que les affiches sont réelles.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "karim-torres",
@@ -4422,9 +4487,20 @@
     "comptes humour soirée"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-14",
+     "type": "proposition-retenue",
+     "texte": "Techno & House à l’Antre : la rentrée des sons : Très bon – format carrousel bien ciblé. Il faut préciser les dates exactes et les prix pour chaque soirée afin de respecter la règle de source.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "clara-lopez",
@@ -4863,7 +4939,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "lisa-masson",
@@ -5078,7 +5156,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-14T15:09:05.147Z",
+   "comites": 1
   },
   {
    "id": "nassim-giraud",
