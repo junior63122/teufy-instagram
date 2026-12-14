@@ -1,19 +1,51 @@
-# Rapport qualité du site Teufy — audit du 23 novembre 2026 (veille hebdomadaire, semaine ISO 48)
+# Rapport qualité du site Teufy — audit du 14 décembre 2026 (veille hebdomadaire, semaine ISO 51)
 
-Détail complet : `audits/2026-11-23.md`. Notes honnêtes, mesurées aujourd'hui ; ce n'est pas une certification indépendante.
+Protocole `outils/PROMPT-AUDIT.md`, copie du site reconstruite en local sans IA (jamais publiée). Chaque défaut a été reproduit
+deux fois avant d'être corrigé. Notes honnêtes, mesurées aujourd'hui ; ce n'est pas une certification indépendante.
 
-- **A. Note générale** : 93,6 au début, **94,2 / 100** à la fin (objectif 99 non atteint). Grille plus sévère que le 12/11 (97) : soirées sans affiche et Lighthouse local comptés.
-- **B. Notes** : design 9,6/10 ; UX 9,6/10 ; performances 9,4/10 ; animations 9/10 ; fonctionnalités 14,4/15 ; compatibilité 9,3/10 ; SEO 9,5/10 ; contenus 4,6/5 ; médias 4,5/5 ; sécurité 4,9/5 ; accessibilité 4,8/5 ; innovation 4,6/5.
-- **C. Inventaire** : 3 027 pages, 610 164 liens internes, 62 551 liens externes (non visités), 37 541 images, 2 988 blocs JSON-LD, 177 fiches soirée, 252 boutons « Itinéraire » vérifiés, 7 428 fichiers passés au contrôle de sécurité.
-- **D. Bugs** : texte des lieux fermés illisible (contraste 2,1:1) ; décalage de page sur ordinateur (CLS 0,124 Ce soir, 0,093 Manger tard) ; 12 pages h1 → h3 ; agendas DATAtourisme sans soirée gardée.
-- **E. Corrections** : `site/style.css` (seule l'image des lieux fermés est atténuée) ; `src/site.mjs` (police du texte préchargée, titres h2 sur Avantages et Manger tard) ; `src/agendas.mjs` (dates).
-- **F. Tests** : 158 tests unitaires verts ; tester-site 4 écrans ✓ ; robustesse ✓ (seule sur la machine) ; sécurité 0 faille ; données piégées 0 faille ; liens 0 cassé ; contrôle des données 0 erreur ; audit SEO 0 bloquant. Non exécutés : CI Firefox et WebKit, tests clavier.
-- **G. Performances** (local, sans compression) : mobile accueil 95, Ce soir 88-94, Nice 98, Clubs 98, Actus 91-92, Manger tard 95 ; ordinateur 100 partout ; CLS ≤ 0,023 après correction.
-- **H. SEO** : 3 024 URL dans le sitemap, 0 problème bloquant ; restent 396 images sans dimensions déclarées et 13 titres longs (arabe).
-- **I. Compatibilité** : Chromium, iPhone, Pixel 7, tablette, ordinateur 1350-1440 px (simulés). Aucun appareil physique.
-- **J. Limites** : production non mesurée (Lighthouse en local) ; Search Console inaccessible ; formulaires non testables en réel ; captures de référence absentes.
-- **K. À améliorer** : LCP mobile de Ce soir et Actus (au-dessus de 2,5 s) ; affiches manquantes (24 soirées) ; dimensions des images d'actus.
-- **L. Verdict** : site fiable et sûr, 94/100 mesuré ; les écarts restants sont surtout des contenus manquants (affiches, heures, prix) et le LCP mobile de deux pages.
+- **A. Note générale** : 93,8 au début, **94,6 / 100** à la fin (objectif 99 non atteint). Grille du 23/11 gardée.
+- **B. Notes** (avant → après) : design 9,5 → 9,7/10 ; UX 9,6/10 ; performances 9,2 → 9,3/10 ; animations 9/10 ; fonctionnalités 14,5/15 ;
+  compatibilité 9,3/10 ; SEO 9,4 → 9,6/10 ; contenus 4,6 → 4,7/5 ; médias 4,4 → 4,5/5 ; sécurité 4,9/5 ; accessibilité 4,8 → 4,9/5 ;
+  innovation 4,6/5. Justification : 26 soirées sur 74 sans affiche (médias), mesures Lighthouse prises sur une machine chargée
+  (performances), pas de Safari ni Firefox en local (compatibilité), animations inchangées.
+- **C. Inventaire** : 3 204 pages et 501 038 liens internes vérifiés ; 2 529 pages au contrôle SEO (24 322 images, 2 490 blocs
+  JSON-LD) ; 71 modèles de pages (fr, en, ar, zh ; fiches, artistes, actus, lieux, 404) × 3 écrans (390, 768, 1440) × 3 passages
+  = 639 chargements (console, requêtes, débordements, images, h1, liens vides ; axe-core WCAG 2.2 AA sur 2 passages) ; revue visuelle 35 pages × 2
+  écrans (2 passages) ; 48 interactions (clavier, menu, Échap, favoris en double clic et après rechargement, recherche piégée et
+  très longue, langue, retour, calendrier .ics, partage, 404) × 3 écrans ; 24 pages d'agenda × 2 langues de navigateur (affiche au
+  premier écran) ; 24 mesures Lighthouse. Formulaires (contact, ambassadeurs, BDE, partenaires) : ouvrent Instagram ou l'e-mail, pas
+  de serveur d'envoi. Aucune vidéo sur le site.
+- **D. Bugs** (reproduits 2 fois) : 1. pages Techno, Afro, Shatta, Latino et Rap sans aucune affiche au premier écran du téléphone
+  (photo d'ambiance de 300 px en tête, règle du directeur du 08/12) ; 2. titres d'onglet coupés sur un petit mot (« … soirées sur la ·
+  Teufy », « … el 13 de febrero de · Teufy »), 6 langues ; 3. lecteurs d'écran : 41 cartes sur 75 lisaient « Ajouter aux favoris :
+  DAVID SUN » quand la carte affiche « David Sun » ; 4. pages de soirée retirée : « « Echoes From Morocco » » (guillemets doublés) ;
+  5. 306 images d'actus sans largeur ni hauteur (décalage de page 0,045 à 0,063 sur ordinateur) ; 6. outil de revue visuelle :
+  faux « grand vide » (cartes pas encore apparues, questions repliées de la FAQ).
+- **E. Corrections** : `src/site.mjs` (en-tête des pages de style comme celui des villes : leurs propres affiches, plus de photo
+  d'ambiance ; `titrePage` retire le petit mot final après la coupe ; `nomAcc` suit la casse du titre visible ; `nomRetirePropre`
+  enlève les guillemets d'un nom déjà cité ; dimensions lues pour l'image source des actus) ; `outils/revue-visuelle.cjs` (cartes
+  et questions repliées comptées) ; tests `tests/audit-14-12.test.mjs` (5 tests, en échec avant correction).
+- **F. Tests** : `npm test` 1 257 réussis, 0 échec ; tester-site 4 écrans ✓ (version corrigée) ; robustesse ✓ ; liens 0 cassé ;
+  SEO 0 bloquant (808 → 502 avertissements) ; revue visuelle 6 → 2 alertes (les 2 restantes : boutons en arabe, fausse alerte
+  vérifiée en capture) ; axe-core : 0 vraie violation (les alertes « cible cachée » de /ce-soir/ et d'une fiche de lieu viennent du
+  rendu différé des rubriques hors écran : 0 après défilement complet, vérifié 2 fois) ; interactions 47/48 (le seul « KO » : la
+  tablette 768 px a la barre de navigation d'ordinateur, pas de bouton menu, comportement voulu). Non exécutés : Firefox, WebKit.
+- **G. Performances** (Lighthouse local, sans compression, machine chargée par deux autres contrôles : charge 7 à 11 sur 4 cœurs) :
+  1er / 2e passage : mobile accueil 88 / 95, Ce soir 88 / 92, fiche 100 / 99, Techno 98 (après correction), actu 98, Clubs 90 / 90 ; ordinateur 92-100 (écarts dus à la charge de la machine, pas aux corrections) ; LCP ≤ 2,3 s ; CLS ≤ 0,01
+  sur les pages mesurées, actus 0,063 → 0,000 sur ordinateur. Le temps de blocage mobile (150 à 480 ms) varie avec la charge.
+- **H. SEO** : 2 496 URL dans le sitemap, hreflang 6 langues, 0 problème bloquant ; restent 160 titres de 76 à 90 caractères (limite
+  du site : 90) et 300 images d'en-tête des pages artistes sans dimensions (cadre de taille fixe, pas de décalage mesuré).
+- **I. Compatibilité** : Chromium seulement (simulations iPhone 13, 390, 768, 1440 px), fr, en, ar, zh. Aucun appareil physique.
+- **J. Limites** : Lighthouse en local sur machine chargée (production non mesurée) ; Search Console inaccessible ; formulaires sans
+  envoi réel testable ; compétence `claude-site-audit:site-audit` chargée mais ses fichiers de critères et de rapport PDF sont absents
+  (PARTIAL : contrôles faits à la main) ; `design:accessibility-review` appliquée (axe-core + clavier), pas de lecteur d'écran réel.
+- **K. À améliorer** : soirées sans affiche (26 sur 74 ; /soirees-rap/ et /occitanie/ n'ont aucune affiche à montrer en tête) ;
+  temps de blocage mobile de l'accueil, de Ce soir et des Clubs (script principal de 313 Ko) ; `/favicon.ico` absent (404 pour les
+  outils qui ne lisent pas la balise icon) ; dimensions des photos d'en-tête des artistes ; test humain du site (5 personnes de 18 à 25 ans).
+- **L. Verdict** : 94,6/100 mesuré, objectif 99 non atteint. Le site est fiable (aucune erreur JavaScript sur 639 chargements, 0 lien
+  cassé, tous les parcours passent) ; les corrections du jour rendent les vraies affiches visibles en tête des pages de style et
+  suppriment le dernier décalage de page mesuré. Les écarts restants sont surtout des affiches manquantes et la mesure de
+  performance en production.
 
 ---
 
