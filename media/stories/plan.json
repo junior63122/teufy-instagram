@@ -1,16 +1,10 @@
 {
-  "jour": "2026-12-14",
+  "jour": "2026-12-15",
   "plan": [
     {
-      "type": "question",
-      "cles": [
-        "q-meilleure-soiree-2026"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-14-question.jpg"
-        }
-      ]
+      "type": "soirees",
+      "cles": [],
+      "frames": []
     }
   ]
 }
