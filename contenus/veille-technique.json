@@ -1,5 +1,5 @@
 {
- "le": "2026-12-14T22:43:40.504Z",
+ "le": "2026-12-15T07:12:30.152Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,12 +154,12 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 23,
+   "soirees": 22,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
@@ -169,7 +169,7 @@
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 7,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -184,12 +184,12 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 11,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,21 +246,21 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-14T11:18:12.324Z",
+  "maj": "2026-12-15T01:25:42.699Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 55,
-  "sans_heure": 7,
-  "sans_prix": 19,
-  "sans_affiche": 13,
+  "semaine": 52,
+  "sans_heure": 6,
+  "sans_prix": 16,
+  "sans_affiche": 12,
   "sans_billetterie": 3,
   "par_ville": {
    "Nice": 25,
    "Juan-les-Pins": 2,
-   "Cannes": 8,
+   "Cannes": 5,
    "La Garde": 3,
    "Toulon": 3,
    "Fréjus-Plage": 1,
@@ -279,7 +279,7 @@
  "images": {
   "total": 73,
   "sans_image": 24,
-  "dans_7_jours": 9
+  "dans_7_jours": 10
  },
  "sites_lieux": {
   "verifies": 97,
@@ -293,7 +293,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Gare Croisette – Stand‑up & Club Disco (Gare Maritime de Cannes, 2026-12-18) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19)"
+   "detail": "10 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Gare Croisette – Stand‑up & Club Disco (Gare Maritime de Cannes, 2026-12-18) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; Le Dix‑Huit – Rap & Pop‑Rock Night (Le Dix‑Huit, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19) ; Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21)"
   },
   {
    "sujet": "Relecture",
@@ -301,14 +301,14 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-14T22:45:44.888Z",
+  "maj": "2026-12-15T07:14:18.937Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
     "soirees": 16,
-    "soirees_publiees": 14,
+    "soirees_publiees": 15,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -348,22 +348,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-14T22:45:44.888Z",
-   "testes": 9,
+   "le": "2026-12-15T07:14:18.937Z",
+   "testes": 4,
    "nouvelles": 0,
    "activees": 0,
    "rejetees": 0,
-   "a_retester": 5,
+   "a_retester": 0,
    "soirees_en_plus": 19
   }
  },
  "relecture": {
-  "maj": "2026-12-14T22:46:34.707Z",
-  "soirees_a_venir": 65,
-  "relues_ce_passage": 45,
+  "maj": "2026-12-15T07:14:36.737Z",
+  "soirees_a_venir": 62,
+  "relues_ce_passage": 0,
   "soirees": {
-   "confirmee": 27,
-   "source_illisible": 67,
+   "source_illisible": 50,
+   "confirmee": 17,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -373,10 +373,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 25,
-   "affiche": 26,
-   "billetterie": 30,
-   "heure": 7
+   "prix": 24,
+   "affiche": 25,
+   "billetterie": 29,
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -398,26 +398,6 @@
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "Soirée Groovz Cannes",
-    "jour": "2026-12-14",
-    "lieu": "11 rue Victor Cousin, Cannes",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Glass Club Cannes – Late Night Sessions",
-    "jour": "2026-12-14",
-    "lieu": "6 rue des Frères Pradignac, Cannes",
-    "manque": [
-     "heure",
-     "prix",
-     "billetterie"
-    ]
-   },
    {
     "nom": "Plages Comedy Club – édition 2",
     "jour": "2026-12-16",
@@ -451,6 +431,15 @@
     "jour": "2026-12-17",
     "lieu": "High Club, Nice",
     "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "La Jam Session",
+    "jour": "2026-12-17",
+    "lieu": "Zitto Speakeasy, Nice",
+    "manque": [
+     "prix",
      "billetterie"
     ]
    },
@@ -747,6 +736,14 @@
     "nom": "BANGER",
     "jour": "2026-12-19",
     "lieu": "116 Av. de Digne, La Garde",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Delta JNT – DJ Set",
+    "jour": "2026-12-19",
+    "lieu": "Le Barathym, Toulon",
     "manque": [
      "billetterie"
     ]

@@ -1,457 +1,5 @@
 {
  "soirees": {
-  "https://bandoltourisme.fr/agenda/soirees-dj#2026-12-12": {
-   "nom": "Soirées DJ du Village de Noël de Bandol",
-   "jour": "2026-12-12",
-   "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
-   "lieu": "Quai Charles de Gaulle, Bandol",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": false
-  },
-  "https://instagram.com/p/dgie44covrw#2026-12-12": {
-   "nom": "Golden Vibes & Birthday Party",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/DgIe44COVrW/",
-   "lieu": "Playa Chica, Mandelieu-la-Napoule",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://le109.nice.fr/programmation/mungo-s-hi-fi#2026-12-12": {
-   "nom": "Mungo’s HI FI",
-   "jour": "2026-12-12",
-   "url": "https://le109.nice.fr/programmation/mungo-s-hi-fi",
-   "lieu": "Frigo 16, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "absent_de_la_source",
-    "lieu": "confirme",
-    "prix": "confirme",
-    "styles": "absent_de_la_source",
-    "artistes": "confirme"
-   },
-   "details": {
-    "styles_absents": [
-     "dub",
-     "reggae sound system",
-     "bass music",
-     "reggae",
-     "Dub",
-     "Reggae",
-     "Drum & Bass",
-     "Bass Music",
-     "Reggae Sound System",
-     "Stepper",
-     "Sound System Culture",
-     "Sound System culture"
-    ]
-   },
-   "fiche_trouvee": false
-  },
-  "https://eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479#2026-12-12": {
-   "nom": "ROOTS REGGAE VIBES – Marcus Davidson & Wax Digga au Quartier du Poulpe",
-   "jour": "2026-12-12",
-   "url": "https://www.eventbrite.com/e/roots-reggae-vibes-marcus-davidson-wax-digga-au-quartier-du-poulpe-tickets-2005563186479",
-   "lieu": "Le Quartier du Poulpe, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://mjcpicaud.fr/concert#2026-12-12": {
-   "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
-   "jour": "2026-12-12",
-   "url": "https://mjcpicaud.fr/concert/",
-   "lieu": "MJC Picaud / Studio 13, Cannes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "absent_de_la_source",
-    "lieu": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": false
-  },
-  "https://instagram.com/reel/dgicitatzpb#2026-12-12": {
-   "nom": "Soirée techno à Frigo 16",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/reel/DgIcITAtZPB/",
-   "lieu": "89 route de Turin, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgsw4mliii0#2026-12-12": {
-   "nom": "Concert de Noël Vanina & Friends",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/DgSw4mLIII0/",
-   "lieu": "Espace Miramar, Cannes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://ticketmaster.fr/fr/manifestation/tiwayo-betsy-rose-billet/idmanif/670861/idtier/43209120#2026-12-12": {
-   "nom": "Tiwayo et Betsy Rose",
-   "jour": "2026-12-12",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/tiwayo-betsy-rose-billet/idmanif/670861/idtier/43209120",
-   "lieu": "Théâtre Denis, Hyères",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/fr/events/ben-carter#2026-12-12": {
-   "nom": "Ben Carter",
-   "jour": "2026-12-12",
-   "url": "https://shotgun.live/fr/events/ben-carter",
-   "lieu": "Le Dix-Huit, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "affiche"
-   ],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/event/antre-revoltek#2026-12-12": {
-   "nom": "DJ RÉVOLTEK – Before Party",
-   "jour": "2026-12-12",
-   "url": "https://shotgun.live/event/antre-revoltek",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 429))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgvmf1aiif0#2026-12-12": {
-   "nom": "LA CALIFORNIA LOVE",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/DgvmF1AiIf0/",
-   "lieu": "garecroisette, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgnnpcdihyw#2026-12-12": {
-   "nom": "Slackreb Live Set",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/DgNnPcdiHyW/",
-   "lieu": "Green Musik, Antibes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgx1prtckeu#2026-12-12": {
-   "nom": "TOCARDISE 12/12",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/Dgx1prTCKeU/",
-   "lieu": "Green Room, Antibes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/reel/dfz-kjdbq-4#2026-12-12": {
-   "nom": "La Tocardise – édition Hard",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/reel/Dfz-kJDBQ-4/",
-   "lieu": "Green Musik, Antibes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/events/switch-to-vido-odyze-b-2-b-nz-furious-tao#2026-12-12": {
-   "nom": "Switch To Vido - Odyze B2b Nzø - Furious - Tao",
-   "jour": "2026-12-12",
-   "url": "https://shotgun.live/events/switch-to-vido-odyze-b-2-b-nz-furious-tao",
-   "lieu": "Switch Club, Roquebrune-sur-Argens",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://highclub.fr/event/take-control#2026-12-12": {
-   "nom": "Take Control",
-   "jour": "2026-12-12",
-   "url": "https://www.highclub.fr/event/take-control/",
-   "lieu": "High Club, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "heure"
-   ],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/reel/dgnpo6lzq83#2026-12-12": {
-   "nom": "Kompa Raboday",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/reel/DgnpO6lzQ83/",
-   "lieu": "Boka Club, Toulon",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "heure",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dglci7pikmj#2026-12-12": {
-   "nom": "Tocardise 12/12 – Galingas",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/DgLCI7PiKMJ/",
-   "lieu": "Lieu à confirmer (probable Antibes), Antibes",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "heure",
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dgpp4zqckpk#2026-12-12": {
-   "nom": "DJ K‑NET",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/Dgpp4ZqCKPk/",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://shotgun.live/fr/venues/l-antre#2026-12-12": {
-   "nom": "DJ K‑NET (after) – Berlin Techno",
-   "jour": "2026-12-12",
-   "url": "https://shotgun.live/fr/venues/l-antre",
-   "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "affiche"
-   ],
-   "statut": "source_illisible",
-   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://instagram.com/p/dgrtqfuikd_#2026-12-13": {
    "nom": "Ladies Night",
    "jour": "2026-12-13",
@@ -1133,25 +681,6 @@
     "artistes": "source_illisible"
    }
   },
-  "https://esterel-cotedazur.com/fiches/soiree-annees-80#2026-12-12": {
-   "nom": "Soirée Années 80 : Fréjus remonte le temps !",
-   "jour": "2026-12-12",
-   "url": "https://www.esterel-cotedazur.com/fiches/soiree-annees-80/",
-   "lieu": "Place Jean Camille Formigé, Fréjus",
-   "relu_le": "2026-12-11T13:29:27.156Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": false
-  },
   "https://esterel-cotedazur.com/fiches/electro-party-de-noel#2026-12-19": {
    "nom": "Électro Party DJ de Noël",
    "jour": "2026-12-19",
@@ -1170,113 +699,6 @@
    },
    "details": {},
    "fiche_trouvee": false
-  },
-  "https://eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406565117#2026-12-12": {
-   "nom": "Language Exchange Rooftop by Event Nice - Free Entry",
-   "jour": "2026-12-12",
-   "url": "https://www.eventbrite.com/e/billets-language-exchange-rooftop-by-event-nice-free-entry-857406565117",
-   "lieu": "Hôtel Mercure Nice Centre Notre Dame, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3#2026-12-12": {
-   "nom": "THE DIRE STRAITS EXPERIENCE",
-   "jour": "2026-12-12",
-   "url": "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/",
-   "lieu": "Zénith de Toulon, Toulon",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://nouvelle-vague.com/evenement/dies-goa-unit-3#2026-12-12": {
-   "nom": "DIES GOA UNIT",
-   "jour": "2026-12-12",
-   "url": "https://nouvelle-vague.com/evenement/dies-goa-unit-3/",
-   "lieu": "Galerie Depardieu, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://nouvelle-vague.com/evenement/sharon-eyal#2026-12-12": {
-   "nom": "SHARON EYAL",
-   "jour": "2026-12-12",
-   "url": "https://nouvelle-vague.com/evenement/sharon-eyal/",
-   "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
-  "https://nouvelle-vague.com/evenement/wonderfull-project#2026-12-12": {
-   "nom": "WONDERFULL PROJECT",
-   "jour": "2026-12-12",
-   "url": "https://nouvelle-vague.com/evenement/wonderfull-project/",
-   "lieu": "Salle Polyvalente d’Opio, Opio",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
   },
   "https://eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-2005713708695#2026-12-13": {
    "nom": "Karaoké aux Folies d'Edmonde",
@@ -1381,29 +803,6 @@
    "manquants": [
     "heure",
     "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dg2lealil-_#2026-12-12": {
-   "nom": "Saturday Night Fever",
-   "jour": "2026-12-12",
-   "url": "https://www.instagram.com/p/Dg2LeAlIL-_/",
-   "lieu": "Bull-Dog Pub Pompei, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -3016,13 +2415,13 @@
  },
  "tour": 253,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-14T22:46:34.707Z",
+ "maj": "2026-12-15T07:14:36.737Z",
  "resume": {
-  "soirees_a_venir": 65,
-  "relues_ce_passage": 45,
+  "soirees_a_venir": 62,
+  "relues_ce_passage": 0,
   "soirees": {
-   "confirmee": 27,
-   "source_illisible": 67,
+   "source_illisible": 50,
+   "confirmee": 17,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -3032,10 +2431,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 25,
-   "affiche": 26,
-   "billetterie": 30,
-   "heure": 7
+   "prix": 24,
+   "affiche": 25,
+   "billetterie": 29,
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -3045,26 +2444,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "Soirée Groovz Cannes",
-   "jour": "2026-12-14",
-   "lieu": "11 rue Victor Cousin, Cannes",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Glass Club Cannes – Late Night Sessions",
-   "jour": "2026-12-14",
-   "lieu": "6 rue des Frères Pradignac, Cannes",
-   "manque": [
-    "heure",
-    "prix",
-    "billetterie"
-   ]
-  },
   {
    "nom": "Plages Comedy Club – édition 2",
    "jour": "2026-12-16",
@@ -3098,6 +2477,15 @@
    "jour": "2026-12-17",
    "lieu": "High Club, Nice",
    "manque": [
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "La Jam Session",
+   "jour": "2026-12-17",
+   "lieu": "Zitto Speakeasy, Nice",
+   "manque": [
+    "prix",
     "billetterie"
    ]
   },
