@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Ladies Night",
+      "start": "2026-12-20T19:00:00.000Z",
+      "venue": "Bulldog Pub",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg9kDevod7v/",
+      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/954054242_18220473859369532_2803969751873713955_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oVR42pFmSvMQ7kNvwGYcaZ6&_nc_oc=AdrGaztVS2BzsemxGKHVVB8vXQUxu1wknV9RpuA_ap54xoBFTAQoSAXtvDhX6vzmzbs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0ZxSQqvSu-1ssy9eLSlGUQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWUTYmUcPgNLqoQKD1bsqhEUgebGrS4pdrObEm96-DItQ&oe=6B26B001",
+      "price": null,
+      "tags": [
+        "house",
+        "electro"
+      ],
+      "description": "Tous les mardis, le Bulldog Pub te propose une Ladies Night : happy hour long island pour les ladies et DJ Kenzo qui enflamme la piste avec du house et de l’électro. Ambiance détendue, cocktails à prix doux et public majoritairement 18‑30 ans. L’entrée est libre, préviens tes potes pour profiter d’une soirée entre filles à Nice.",
+      "public_cible": 0.95,
+      "confiance": 0.7,
+      "buzz": 0.45,
+      "buzz_raison": "Événement récurrent, DJ local connu, bonne visibilité Instagram, mais pas d'édition spéciale.",
+      "accroche": "Ladies Night chaque mardi avec DJ Kenzo, happy hour long island pour toutes les femmes !",
+      "instagram": [
+        "bulldogpompeipub",
+        "dj_kenzo_officiel"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "shotgun.live",
       "name": "Roller Disco - Gratuit @ Frigo 16",
       "start": "2026-12-18T17:00:00.000Z",
@@ -4316,6 +4343,6 @@
       "lien_verifie": "https://www.instagram.com/p/Dg7m8dCt9_L/"
     }
   ],
-  "maj_instagram": "2026-12-15T07:17:59.288Z",
+  "maj_instagram": "2026-12-15T08:17:24.034Z",
   "echec_web": "2026-12-15T07:17:59.288Z"
 }
