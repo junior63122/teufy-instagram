@@ -1,5 +1,5 @@
 {
- "le": "2026-12-15T12:17:11.804Z",
+ "le": "2026-12-15T13:17:14.584Z",
  "total": 73,
  "sans_image": [
   {
@@ -93,15 +93,6 @@
    "url": "https://shotgun.live/fr/events/santa-s-house-party"
   },
   {
-   "id": "reveillon-du-nouvel-an-2026-12-31",
-   "nom": "Réveillon du Nouvel An",
-   "jour": "2026-12-31",
-   "lieu": "Magnolia Café",
-   "ville": "Nice",
-   "instagram": "magnoliacafenice",
-   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
-  },
-  {
    "id": "aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31",
    "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
    "jour": "2026-12-31",
@@ -109,6 +100,15 @@
    "ville": "Mandelieu-la-Napoule",
    "instagram": "club_sonore",
    "url": ""
+  },
+  {
+   "id": "reveillon-du-nouvel-an-2026-12-31",
+   "nom": "Reveillon du nouvel an",
+   "jour": "2026-12-31",
+   "lieu": "Le Brulat",
+   "ville": "Le Castellet",
+   "instagram": "magnoliacafenice",
+   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
   },
   {
    "id": "etienne-daho-2027-01-05",
