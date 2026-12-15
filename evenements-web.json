@@ -7,6 +7,32 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (highclubnice)",
+      "name": "Soirée étudiante BDE Massena",
+      "start": "2026-12-16T23:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg7m8dCt9_L/",
+      "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/966320878_18118432502607553_6117060532815204082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XvWptYs78pAQ7kNvwFZfCgJ&_nc_oc=AdrXizuFJrqwu_3Mppuee1Zr5zosdHL8QFeI3pY7y9kyDvhUF4aiN6EEoBpm8xjsczU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ikSKMwUR5KfOIBzvVzvROw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWsoll-jypF1fmI4uJqQON6dbkRi_jJMz0S_Cs9ayXurA&oe=6B2770E1",
+      "price": 15,
+      "tags": [
+        "French Urban Rap"
+      ],
+      "description": "Le jeudi 17 décembre, le High Club de Nice accueille la soirée étudiante du BDE Massena. Au programme, du French Urban Rap avec une ambiance festive et décontractée. L’entrée est à 15 € sur place ou 20 € en Fast Pass en ligne, ouverte à tous les 18+. Les bouteilles sont à 90 € et les verres à 10 €, parfait pour trinquer entre potes. Une soirée idéale pour danser, rencontrer d’autres étudiants et profiter d’une ambiance urbaine sur la Côte d’Azur.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.6,
+      "buzz_raison": "soirée étudiante, rap urbain populaire, prix abordable, diffusion sur Instagram",
+      "accroche": "Soirée étudiante BDE Massena au High Club, rap urbain à 15€ d’entrée.",
+      "instagram": [
+        "highclubnice"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Caribbean Royal 2027",
@@ -4611,6 +4637,6 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-15T17:18:19.688Z",
+  "maj_instagram": "2026-12-15T19:18:58.505Z",
   "echec_web": "2026-12-15T14:16:45.670Z"
 }
