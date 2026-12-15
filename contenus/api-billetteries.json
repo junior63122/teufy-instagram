@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T13:23:21.329Z",
+ "maj": "2026-12-15T20:24:46.607Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -224,6 +224,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe",
+   "start": "2026-12-19T18:00:00.000Z",
+   "end": "2026-12-19T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud, 06100 Nice",
+   "url": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199831628%2F2988009644804%2F1%2Foriginal.20261215-141620?auto=format%2Ccompress&q=75&sharp=10&s=b5dc44f423a4a074a21e251d22735ac6",
+   "price": 0,
+   "tags": [],
+   "description": "Le Quartier du Poulpe vous invite à une soirée mexicaine festive en collaboration avec MEXI Beaucoup !",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "LE QUARTIER DU POULPE"
+  },
+  {
+   "source": "eventbrite",
    "name": "XMASROC – House × Tech House au Castelroc",
    "start": "2026-12-19T18:30:00.000Z",
    "end": "2026-12-20T02:00:00.000Z",
@@ -368,7 +385,7 @@
    "address": "34 boulevard Auguste Raynaud, 06100 Nice",
    "url": "https://www.eventbrite.com/e/akeem-garrison-live-reggae-from-jamaica-tickets-2006820476066",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199811171%2F2988009644804%2F1%2Foriginal.20261215-053204?auto=format%2Ccompress&q=75&sharp=10&s=30c6a11e309131c0775548877985a7ae",
-   "price": 9.72,
+   "price": 16.11,
    "tags": [],
    "description": "De Trench Town à Nice : une soirée reggae roots, authentique et solidaire au QDP",
    "popularite": null,
@@ -413,7 +430,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 24
+   "evenements": 25
   },
   {
    "source": "ticketmaster-api",

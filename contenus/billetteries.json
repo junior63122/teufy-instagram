@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T13:23:21.324Z",
+ "maj": "2026-12-15T20:24:46.603Z",
  "evenements": [
   {
    "source": "dice",
@@ -108,21 +108,6 @@
   },
   {
    "source": "allevents",
-   "name": "The Jazz Room Nice : Sinatra et Armstrong Billets",
-   "start": "2027-02-12T19:30:00.000Z",
-   "end": "2027-02-12T20:30:00.000Z",
-   "venue": "Casino Barrière Le Ruhl Nice, 1 Prom. des Anglais, Nice, 06000, Nice, FR",
-   "city": "Nice",
-   "address": "1 Promenade des Anglais, 06000 Nice",
-   "url": "https://allevents.in/nice/the-jazz-room-nice-sinatra-et-armstrong-billets/200031270932337",
-   "image": "https://cdn-az.allevents.in/events2/banners/e879aecd692fd9111f2728452c90f8f7c6f42181b381f6e8d09e82c986c0cbc0-rimg-w768-h768-dc182828-gmir?v=1796980837",
-   "price": null,
-   "tags": [],
-   "description": "Entre dans The Jazz Room pour un voyage musical porté par les chansons de Frank Sinatra et de Louis Armstrong à Nice. Achète tes billets !",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
    "name": "JAM SESSION & CONCERT DE JAZZ — Jeudi 17 décembre à partir de 20h",
    "start": "2026-12-17T19:00:00.000Z",
    "end": "2026-12-17T23:00:00.000Z",
@@ -139,32 +124,17 @@
   },
   {
    "source": "allevents",
-   "name": "New Year’s Eve 2026",
-   "start": "2026-12-31T23:00:00.000Z",
-   "end": null,
-   "venue": "Monte-Carlo, Monaco",
-   "city": "Monte-carlo",
-   "address": "",
-   "url": "https://allevents.in/monte-carlo/new-years-eve-2026/200031289469358",
-   "image": "https://cdn-az.allevents.in/events7/banners/d8e83e7ae139d901265f90ec09c32c5ede2cea5164f37cbb64efd08a2700ac44-rimg-w768-h960-dc080808-gmir?v=1797234178",
+   "name": "The Jazz Room Nice : Sinatra et Armstrong Billets",
+   "start": "2027-02-12T19:30:00.000Z",
+   "end": "2027-02-12T20:30:00.000Z",
+   "venue": "Casino Barrière Le Ruhl Nice, 1 Prom. des Anglais, Nice, 06000, Nice, FR",
+   "city": "Nice",
+   "address": "1 Promenade des Anglais, 06000 Nice",
+   "url": "https://allevents.in/nice/the-jazz-room-nice-sinatra-et-armstrong-billets/200031270932337",
+   "image": "https://cdn-az.allevents.in/events2/banners/e879aecd692fd9111f2728452c90f8f7c6f42181b381f6e8d09e82c986c0cbc0-rimg-w768-h768-dc182828-gmir?v=1796980837",
    "price": null,
    "tags": [],
-   "description": "Start on the terrace at Blue Gin or join the crowd at Port Hercule for midnight. Where will we find you when 2027 begins? Send this Monaco New Year’s Eve guide to your group and choose a meeting spot together. lovinriviera.com #LovinRiviera #Monaco #MonteCarlo #NewYearsEve #FrenchRiviera",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
-   "name": "XMASROC – House × Tech House au Castelroc",
-   "start": "2026-12-19T18:30:00.000Z",
-   "end": "2026-12-20T02:00:00.000Z",
-   "venue": "Castelroc",
-   "city": "Monaco City",
-   "address": "Place du Palais 98000 Monaco City",
-   "url": "https://allevents.in/monaco-city/xmasroc-house-×-tech-house-au-castelroc/100002005969601076",
-   "image": "https://cdn-az.allevents.in/events4/banners/7a438b727980801f2a13ae9c51e386a19f2949f7cccf28d499f9e7b891ed3544-rimg-w1200-h1500-dc080808-gmir.jpg?v=1796631364",
-   "price": 17.18,
-   "tags": [],
-   "description": "La soirée de Noël house et tech house sur le Rocher, avec Diego (CO), Arkitek et Nico Farow.",
+   "description": "Entre dans The Jazz Room pour un voyage musical porté par les chansons de Frank Sinatra et de Louis Armstrong à Nice. Achète tes billets !",
    "popularite": null
   },
   {
@@ -259,6 +229,21 @@
   },
   {
    "source": "allevents",
+   "name": "NOUVEL AN !",
+   "start": "2026-12-31T19:00:00.000Z",
+   "end": null,
+   "venue": "132 RDN 7 , 83600 Fréjus, France",
+   "city": "Frejus",
+   "address": "Intermarche Frejus, 96 Avenue de l'Europe, 83600 Frejus",
+   "url": "https://allevents.in/frejus/nouvel-an/200031187451735",
+   "image": "https://cdn-az.allevents.in/events3/banners/213853dfb1b10af8ff3987b9013de95ad36e1e184fe22cb7099da07c39614321-rimg-w960-h541-dc280808-gmir?v=1796169635",
+   "price": null,
+   "tags": [],
+   "description": "🎉Réveillon Nouvel An chez Ôcargo Fréjus 🎉 Venez fêter la nouvelle année dans une ambiance festive et gourmande ! 🎶 Chanteuse Live LORIA · Show Cabaret & DragQueen ✨ DJ Set MATT S - CORVEN Fermeture exceptionnelle à 3 heures du matin. Formules disponibles : 🍽️ Formule Dîner spectacle & Soirée",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
    "name": "NEW YEAR'S EVE 🍾 La compil’ Hits 90s 2000s @ Palais de la Méditerranée NICE",
    "start": "2026-12-31T19:00:00.000Z",
    "end": "2027-01-01T01:00:00.000Z",
@@ -285,6 +270,81 @@
    "price": null,
    "tags": [],
    "description": "✨ Le Nouvel An se fête ensemble à Fréjus ✨ Parce que vous nous l'avez demandé nous vous proposons une soirée du nouvel an 2026 au cœur du centre ville, sous les lumières, la musique et les étoiles 🌟 Oubliez le canapé. Oubliez les soirées classiques. Cette année, le Nouvel An revient sur la place",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "NOUVEL AN !",
+   "start": "2026-12-31T19:00:00.000Z",
+   "end": null,
+   "venue": "132 RDN 7 , 83600 Fréjus, France",
+   "city": "Frejus",
+   "address": "Intermarche Frejus, 96 Avenue de l'Europe, 83600 Frejus",
+   "url": "https://allevents.in/frejus/nouvel-an/200031187451735",
+   "image": "https://cdn-az.allevents.in/events3/banners/213853dfb1b10af8ff3987b9013de95ad36e1e184fe22cb7099da07c39614321-rimg-w960-h541-dc280808-gmir?v=1796169635",
+   "price": null,
+   "tags": [],
+   "description": "🎉Réveillon Nouvel An chez Ôcargo Fréjus 🎉 Venez fêter la nouvelle année dans une ambiance festive et gourmande ! 🎶 Chanteuse Live LORIA · Show Cabaret & DragQueen ✨ DJ Set MATT S - CORVEN Fermeture exceptionnelle à 3 heures du matin. Formules disponibles : 🍽️ Formule Dîner spectacle & Soirée",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "Spirituals Jazz Orchestra",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": null,
+   "venue": "Théâtre Galli",
+   "city": "Sanary-sur-Mer",
+   "address": "297 Rue Andre Tassy, 83110 Sanary-sur-Mer",
+   "url": "https://allevents.in/sanary-sur-mer/spirituals-jazz-orchestra/200031267536249",
+   "image": "https://cdn-az.allevents.in/events5/banners/e0936b0a0ba85f93b8c34a2e653289ecc83540d83379a6378d3fdfe8fd49abfa-rimg-w1200-h675-dcf8f8e8-gmir?v=1796964229",
+   "price": null,
+   "tags": [],
+   "description": "Programme complet de la saison 2026/2027 📖 https://www.calameo.com/read/0051452105d0af75bcbdd 📍 Petit Galli Le Jazz des années 20 mêle ragtime, blues, swing et gospel. Les spirituals, chants nés dans l’église invisible, étaient chantés par des Africains en secret et évoquaient la souffrance mais",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "The Jazz Room Nice : Sinatra et Armstrong Billets",
+   "start": "2027-02-12T19:30:00.000Z",
+   "end": "2027-02-12T20:30:00.000Z",
+   "venue": "Casino Barrière Le Ruhl Nice, 1 Prom. des Anglais, Nice, 06000, Nice, FR",
+   "city": "Nice",
+   "address": "1 Promenade des Anglais, 06000 Nice",
+   "url": "https://allevents.in/nice/the-jazz-room-nice-sinatra-et-armstrong-billets/200031270932337",
+   "image": "https://cdn-az.allevents.in/events2/banners/e879aecd692fd9111f2728452c90f8f7c6f42181b381f6e8d09e82c986c0cbc0-rimg-w768-h768-dc182828-gmir?v=1796980837",
+   "price": null,
+   "tags": [],
+   "description": "Entre dans The Jazz Room pour un voyage musical porté par les chansons de Frank Sinatra et de Louis Armstrong à Nice. Achète tes billets !",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "New Year’s Eve 2026",
+   "start": "2026-12-31T23:00:00.000Z",
+   "end": null,
+   "venue": "Monte-Carlo, Monaco",
+   "city": "Monte-carlo",
+   "address": "",
+   "url": "https://allevents.in/monte-carlo/new-years-eve-2026/200031289469358",
+   "image": "https://cdn-az.allevents.in/events7/banners/d8e83e7ae139d901265f90ec09c32c5ede2cea5164f37cbb64efd08a2700ac44-rimg-w768-h960-dc080808-gmir?v=1797234178",
+   "price": null,
+   "tags": [],
+   "description": "Start on the terrace at Blue Gin or join the crowd at Port Hercule for midnight. Where will we find you when 2027 begins? Send this Monaco New Year’s Eve guide to your group and choose a meeting spot together. lovinriviera.com #LovinRiviera #Monaco #MonteCarlo #NewYearsEve #FrenchRiviera",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "XMASROC – House × Tech House au Castelroc",
+   "start": "2026-12-19T18:30:00.000Z",
+   "end": "2026-12-20T02:00:00.000Z",
+   "venue": "Castelroc",
+   "city": "Monaco City",
+   "address": "Place du Palais 98000 Monaco City",
+   "url": "https://allevents.in/monaco-city/xmasroc-house-×-tech-house-au-castelroc/100002005969601076",
+   "image": "https://cdn-az.allevents.in/events4/banners/7a438b727980801f2a13ae9c51e386a19f2949f7cccf28d499f9e7b891ed3544-rimg-w1200-h1500-dc080808-gmir.jpg?v=1796631364",
+   "price": 17.18,
+   "tags": [],
+   "description": "La soirée de Noël house et tech house sur le Rocher, avec Diego (CO), Arkitek et Nico Farow.",
    "popularite": null
   },
   {
@@ -319,6 +379,66 @@
   },
   {
    "source": "allevents",
+   "name": "Noël à Saint-Raphaël - Dire au revoir à 2026 en musique",
+   "start": "2026-12-31T17:30:00.000Z",
+   "end": null,
+   "venue": "Jardin Bonaparte - Saint-Raphaël",
+   "city": "Frejus",
+   "address": "",
+   "url": "https://allevents.in/frejus/noël-à-saint-raphaël-dire-au-revoir-à-2026-en-musique/200031220638220",
+   "image": "https://cdn-az.allevents.in/events9/banners/4abc06649f2ccbc2455aed781d5ca53068b3033100f14a929237bc4f348dc88f-rimg-w1200-h628-dc3878c8-gmir?v=1796489480",
+   "price": null,
+   "tags": [],
+   "description": "Pour célébrer les dernières heures de 2026, la Ville de Saint-Raphaël vous invite à une soirée festive et musicale au jardin Bonaparte ! Venez profiter en famille ou entre amis des animations et du feu d’artifice pour terminer l’année en beauté. Au programme : 🎶 Dès 18h30 : animation DJ et prestat",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "Spirituals Jazz Orchestra",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": null,
+   "venue": "Théâtre Galli",
+   "city": "Sanary-sur-Mer",
+   "address": "297 Rue Andre Tassy, 83110 Sanary-sur-Mer",
+   "url": "https://allevents.in/sanary-sur-mer/spirituals-jazz-orchestra/200031267536249",
+   "image": "https://cdn-az.allevents.in/events5/banners/e0936b0a0ba85f93b8c34a2e653289ecc83540d83379a6378d3fdfe8fd49abfa-rimg-w1200-h675-dcf8f8e8-gmir?v=1796964229",
+   "price": null,
+   "tags": [],
+   "description": "Programme complet de la saison 2026/2027 📖 https://www.calameo.com/read/0051452105d0af75bcbdd 📍 Petit Galli Le Jazz des années 20 mêle ragtime, blues, swing et gospel. Les spirituals, chants nés dans l’église invisible, étaient chantés par des Africains en secret et évoquaient la souffrance mais",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "NOUVEL AN - Bal Masqué",
+   "start": "2026-12-31T21:00:00.000Z",
+   "end": null,
+   "venue": "514, chemin de Saint Tropez, 83480 Puget-sur Argens, France",
+   "city": "Puget-sur-Argens",
+   "address": "554 Chemin de Saint-Tropez, 83480 Puget-sur-Argens",
+   "url": "https://allevents.in/saint-tropez/nouvel-an-bal-masqué/200031131715208",
+   "image": "https://cdn-az.allevents.in/events10/banners/3428cdf278c449fca5e11798d9f008583d080dd19f198cdc72bf8d13bf939d29-rimg-w1200-h628-dc180808-gmir?v=1795632547",
+   "price": null,
+   "tags": [],
+   "description": "🎭 NOUVEL AN | BAL MASQUÉ Pour célébrer le passage à 2027, le Mas d’Hiver vous donne rendez-vous le 31 décembre pour une soirée placée sous le signe du mystère et de l’élégance. Cette année, le réveillon prend des airs de Bal Masqué ! Plumes, dorures, masques extravagants ou créations plus discrète",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "NEW YEAR'S EVE 🍾 La compil’ Hits 90s 2000s @ Palais de la Méditerranée NICE",
+   "start": "2026-12-31T19:00:00.000Z",
+   "end": "2027-01-01T01:00:00.000Z",
+   "venue": "Palais de la Méditerranée",
+   "city": "Nice",
+   "address": "The Sea Side, Rue du Congres, 06000 Nice",
+   "url": "https://allevents.in/nice/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-méditerranée-nice/200031131987103",
+   "image": "https://cdn-az.allevents.in/events10/banners/55f4dff8fb6b5ca085d1528404eb1c781a2147823c56fd164f7e059b31c0b0c6-rimg-w960-h540-dc181818-gmir?v=1795633384",
+   "price": null,
+   "tags": [],
+   "description": "🎭 NICE, ON FÊTE LE NOUVEL AN AVEC LA COMPIL' ! 🪩 Pour terminer 2026 en beauté et commencer 2027 comme il se doit, La compil' vous donne rendez-vous pour un réveillon exceptionnel sur le thème MASCARADE ! Le jeudi 31 décembre, de 20h à 02h, retrouvez-nous dans le cadre mythique du Palais de la Médi",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
    "name": "Grande soirée du nouvel an à Fréjus",
    "start": "2026-12-31T17:00:00.000Z",
    "end": "2027-01-01T01:00:00.000Z",
@@ -330,6 +450,21 @@
    "price": null,
    "tags": [],
    "description": "✨ Le Nouvel An se fête ensemble à Fréjus ✨ Parce que vous nous l'avez demandé nous vous proposons une soirée du nouvel an 2026 au cœur du centre ville, sous les lumières, la musique et les étoiles 🌟 Oubliez le canapé. Oubliez les soirées classiques. Cette année, le Nouvel An revient sur la place",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "Reveillon du nouvel an",
+   "start": "2026-12-31T19:00:00.000Z",
+   "end": null,
+   "venue": "473 Boulevard des Acacias, Le Brulat",
+   "city": "Le Castellet",
+   "address": "473 Boulevard des Acacias, 83330 Le Castellet",
+   "url": "https://allevents.in/sanary-sur-mer/reveillon-du-nouvel-an/200031273521441",
+   "image": "https://cdn-az.allevents.in/events5/banners/37d0837a965bff36c1ce63c3e7fd591e6ba74b6b42e92b8223b8ade1cc189687-rimg-w1200-h756-dc080808-gmir?v=1797000881",
+   "price": null,
+   "tags": [],
+   "description": "� 𝗥𝗘́𝗩𝗘𝗜𝗟𝗟𝗢𝗡 𝗚𝗢𝗨𝗥𝗠𝗔𝗡𝗗 𝗔𝗨 𝗕𝗢𝗟 𝗗’𝗢𝗥 � � Le Brûlat du Castellet � 𝗝𝗲𝘂𝗱𝗶 𝟯𝟭 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲 𝗮̀ 𝟮𝟬𝗵𝟬𝟬 Pour le dernier dîner de l’année, on a mis les petits plats dans les grands ! Venez savourer notre 𝗺𝗲𝗻𝘂 𝗱𝗲 𝗳𝗲̂𝘁𝗲 𝗲𝗻𝘁𝗶𝗲̀𝗿𝗲𝗺𝗲𝗻𝘁 𝗳𝗮𝗶𝘁 𝗺𝗮𝗶𝘀𝗼𝗻, imaginé et préparé dans nos cuisines Ambiance musicale. � Au B",
    "popularite": null
   },
   {
@@ -360,21 +495,6 @@
    "price": null,
    "tags": [],
    "description": "✨ Le Nouvel An se fête ensemble à Fréjus ✨ Parce que vous nous l'avez demandé nous vous proposons une soirée du nouvel an 2026 au cœur du centre ville, sous les lumières, la musique et les étoiles 🌟 Oubliez le canapé. Oubliez les soirées classiques. Cette année, le Nouvel An revient sur la place",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
-   "name": "Noël à Saint-Raphaël - Dire au revoir à 2026 en musique",
-   "start": "2026-12-31T17:30:00.000Z",
-   "end": null,
-   "venue": "Jardin Bonaparte - Saint-Raphaël",
-   "city": "Frejus",
-   "address": "",
-   "url": "https://allevents.in/frejus/noël-à-saint-raphaël-dire-au-revoir-à-2026-en-musique/200031220638220",
-   "image": "https://cdn-az.allevents.in/events9/banners/4abc06649f2ccbc2455aed781d5ca53068b3033100f14a929237bc4f348dc88f-rimg-w1200-h628-dc3878c8-gmir?v=1796489480",
-   "price": null,
-   "tags": [],
-   "description": "Pour célébrer les dernières heures de 2026, la Ville de Saint-Raphaël vous invite à une soirée festive et musicale au jardin Bonaparte ! Venez profiter en famille ou entre amis des animations et du feu d’artifice pour terminer l’année en beauté. Au programme : 🎶 Dès 18h30 : animation DJ et prestat",
    "popularite": null
   },
   {
@@ -499,47 +619,32 @@
   },
   {
    "source": "allevents",
-   "name": "NOUVEL AN - Bal Masqué",
-   "start": "2026-12-31T21:00:00.000Z",
-   "end": null,
-   "venue": "514, chemin de Saint Tropez, 83480 Puget-sur Argens, France",
-   "city": "Puget-sur-Argens",
-   "address": "554 Chemin de Saint-Tropez, 83480 Puget-sur-Argens",
-   "url": "https://allevents.in/saint-tropez/nouvel-an-bal-masqué/200031131715208",
-   "image": "https://cdn-az.allevents.in/events10/banners/3428cdf278c449fca5e11798d9f008583d080dd19f198cdc72bf8d13bf939d29-rimg-w1200-h628-dc180808-gmir?v=1795632547",
-   "price": null,
-   "tags": [],
-   "description": "🎭 NOUVEL AN | BAL MASQUÉ Pour célébrer le passage à 2027, le Mas d’Hiver vous donne rendez-vous le 31 décembre pour une soirée placée sous le signe du mystère et de l’élégance. Cette année, le réveillon prend des airs de Bal Masqué ! Plumes, dorures, masques extravagants ou créations plus discrète",
-   "popularite": null
-  },
-  {
-   "source": "allevents",
-   "name": "NEW YEAR'S EVE 🍾 La compil’ Hits 90s 2000s @ Palais de la Méditerranée NICE",
+   "name": "Reveillon du nouvel an",
    "start": "2026-12-31T19:00:00.000Z",
-   "end": "2027-01-01T01:00:00.000Z",
-   "venue": "Palais de la Méditerranée",
-   "city": "Nice",
-   "address": "The Sea Side, Rue du Congres, 06000 Nice",
-   "url": "https://allevents.in/nice/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-méditerranée-nice/200031131987103",
-   "image": "https://cdn-az.allevents.in/events10/banners/55f4dff8fb6b5ca085d1528404eb1c781a2147823c56fd164f7e059b31c0b0c6-rimg-w960-h540-dc181818-gmir?v=1795633384",
+   "end": null,
+   "venue": "473 Boulevard des Acacias, Le Brulat",
+   "city": "Le Castellet",
+   "address": "473 Boulevard des Acacias, 83330 Le Castellet",
+   "url": "https://allevents.in/sanary-sur-mer/reveillon-du-nouvel-an/200031273521441",
+   "image": "https://cdn-az.allevents.in/events5/banners/37d0837a965bff36c1ce63c3e7fd591e6ba74b6b42e92b8223b8ade1cc189687-rimg-w1200-h756-dc080808-gmir?v=1797000881",
    "price": null,
    "tags": [],
-   "description": "🎭 NICE, ON FÊTE LE NOUVEL AN AVEC LA COMPIL' ! 🪩 Pour terminer 2026 en beauté et commencer 2027 comme il se doit, La compil' vous donne rendez-vous pour un réveillon exceptionnel sur le thème MASCARADE ! Le jeudi 31 décembre, de 20h à 02h, retrouvez-nous dans le cadre mythique du Palais de la Médi",
+   "description": "� 𝗥𝗘́𝗩𝗘𝗜𝗟𝗟𝗢𝗡 𝗚𝗢𝗨𝗥𝗠𝗔𝗡𝗗 𝗔𝗨 𝗕𝗢𝗟 𝗗’𝗢𝗥 � � Le Brûlat du Castellet � 𝗝𝗲𝘂𝗱𝗶 𝟯𝟭 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲 𝗮̀ 𝟮𝟬𝗵𝟬𝟬 Pour le dernier dîner de l’année, on a mis les petits plats dans les grands ! Venez savourer notre 𝗺𝗲𝗻𝘂 𝗱𝗲 𝗳𝗲̂𝘁𝗲 𝗲𝗻𝘁𝗶𝗲̀𝗿𝗲𝗺𝗲𝗻𝘁 𝗳𝗮𝗶𝘁 𝗺𝗮𝗶𝘀𝗼𝗻, imaginé et préparé dans nos cuisines Ambiance musicale. � Au B",
    "popularite": null
   },
   {
    "source": "allevents",
-   "name": "Grande soirée du nouvel an à Fréjus",
-   "start": "2026-12-31T17:00:00.000Z",
-   "end": "2027-01-01T01:00:00.000Z",
-   "venue": "Sur La Place De La Mairie De Frejus",
-   "city": "Frejus",
-   "address": "",
-   "url": "https://allevents.in/frejus/grande-soirée-du-nouvel-an-à-fréjus/200031131793839",
-   "image": "https://cdn-az.allevents.in/events5/banners/325b0a1c5b6118bcfbe523888886a22a381266a12d4d9843d73aa9ee17cbfcb8-rimg-w640-h960-dcd80818-gmir?v=1795632701",
+   "name": "Spirituals Jazz Orchestra",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": null,
+   "venue": "Théâtre Galli",
+   "city": "Sanary-sur-Mer",
+   "address": "297 Rue Andre Tassy, 83110 Sanary-sur-Mer",
+   "url": "https://allevents.in/sanary-sur-mer/spirituals-jazz-orchestra/200031267536249",
+   "image": "https://cdn-az.allevents.in/events5/banners/e0936b0a0ba85f93b8c34a2e653289ecc83540d83379a6378d3fdfe8fd49abfa-rimg-w1200-h675-dcf8f8e8-gmir?v=1796964229",
    "price": null,
    "tags": [],
-   "description": "✨ Le Nouvel An se fête ensemble à Fréjus ✨ Parce que vous nous l'avez demandé nous vous proposons une soirée du nouvel an 2026 au cœur du centre ville, sous les lumières, la musique et les étoiles 🌟 Oubliez le canapé. Oubliez les soirées classiques. Cette année, le Nouvel An revient sur la place",
+   "description": "Programme complet de la saison 2026/2027 📖 https://www.calameo.com/read/0051452105d0af75bcbdd 📍 Petit Galli Le Jazz des années 20 mêle ragtime, blues, swing et gospel. Les spirituals, chants nés dans l’église invisible, étaient chantés par des Africains en secret et évoquaient la souffrance mais",
    "popularite": null
   },
   {
@@ -604,17 +709,32 @@
   },
   {
    "source": "allevents",
-   "name": "Reveillon du nouvel an",
-   "start": "2026-12-31T19:00:00.000Z",
-   "end": null,
-   "venue": "473 Boulevard des Acacias, Le Brulat",
-   "city": "Le Castellet",
-   "address": "473 Boulevard des Acacias, 83330 Le Castellet",
-   "url": "https://allevents.in/sanary-sur-mer/reveillon-du-nouvel-an/200031273521441",
-   "image": "https://cdn-az.allevents.in/events5/banners/37d0837a965bff36c1ce63c3e7fd591e6ba74b6b42e92b8223b8ade1cc189687-rimg-w1200-h756-dc080808-gmir?v=1797000881",
+   "name": "The Jazz Room Nice : Sinatra et Armstrong Billets",
+   "start": "2027-02-12T19:30:00.000Z",
+   "end": "2027-02-12T20:30:00.000Z",
+   "venue": "Casino Barrière Le Ruhl Nice, 1 Prom. des Anglais, Nice, 06000, Nice, FR",
+   "city": "Nice",
+   "address": "1 Promenade des Anglais, 06000 Nice",
+   "url": "https://allevents.in/nice/the-jazz-room-nice-sinatra-et-armstrong-billets/200031270932337",
+   "image": "https://cdn-az.allevents.in/events2/banners/e879aecd692fd9111f2728452c90f8f7c6f42181b381f6e8d09e82c986c0cbc0-rimg-w768-h768-dc182828-gmir?v=1796980837",
    "price": null,
    "tags": [],
-   "description": "� 𝗥𝗘́𝗩𝗘𝗜𝗟𝗟𝗢𝗡 𝗚𝗢𝗨𝗥𝗠𝗔𝗡𝗗 𝗔𝗨 𝗕𝗢𝗟 𝗗’𝗢𝗥 � � Le Brûlat du Castellet � 𝗝𝗲𝘂𝗱𝗶 𝟯𝟭 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲 𝗮̀ 𝟮𝟬𝗵𝟬𝟬 Pour le dernier dîner de l’année, on a mis les petits plats dans les grands ! Venez savourer notre 𝗺𝗲𝗻𝘂 𝗱𝗲 𝗳𝗲̂𝘁𝗲 𝗲𝗻𝘁𝗶𝗲̀𝗿𝗲𝗺𝗲𝗻𝘁 𝗳𝗮𝗶𝘁 𝗺𝗮𝗶𝘀𝗼𝗻, imaginé et préparé dans nos cuisines Ambiance musicale. � Au B",
+   "description": "Entre dans The Jazz Room pour un voyage musical porté par les chansons de Frank Sinatra et de Louis Armstrong à Nice. Achète tes billets !",
+   "popularite": null
+  },
+  {
+   "source": "allevents",
+   "name": "Spirituals Jazz Orchestra",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": null,
+   "venue": "Théâtre Galli",
+   "city": "Sanary-sur-Mer",
+   "address": "297 Rue Andre Tassy, 83110 Sanary-sur-Mer",
+   "url": "https://allevents.in/sanary-sur-mer/spirituals-jazz-orchestra/200031267536249",
+   "image": "https://cdn-az.allevents.in/events5/banners/e0936b0a0ba85f93b8c34a2e653289ecc83540d83379a6378d3fdfe8fd49abfa-rimg-w1200-h675-dcf8f8e8-gmir?v=1796964229",
+   "price": null,
+   "tags": [],
+   "description": "Programme complet de la saison 2026/2027 📖 https://www.calameo.com/read/0051452105d0af75bcbdd 📍 Petit Galli Le Jazz des années 20 mêle ragtime, blues, swing et gospel. Les spirituals, chants nés dans l’église invisible, étaient chantés par des Africains en secret et évoquaient la souffrance mais",
    "popularite": null
   },
   {
@@ -656,23 +776,6 @@
   },
   {
    "source": "xceed",
-   "name": "HIGH SOIRÉE BLANCHE",
-   "start": "2026-12-18T22:59:00.000Z",
-   "end": "2026-12-19T04:00:00.000Z",
-   "venue": "High Club",
-   "city": "Nice",
-   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
-   "url": "https://xceed.me/fr/nice/event/high-soiree-blanche/255680",
-   "image": "https://images.xceed.me/events/banners/high-soiree-blanche-nice-xceed-square-93dc.jpg?w=1920&ar=16%3A9&fm=auto",
-   "price": 20,
-   "tags": [],
-   "description": "Vendredi 18 décembre @ High club - NICE 🤩🤗😍 Friday December 18th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
-   "popularite": null,
-   "disponibilite": "en_vente",
-   "organisateur": "High Club"
-  },
-  {
-   "source": "xceed",
    "name": "HIGH WINTER STUDENTS",
    "start": "2026-12-17T22:59:00.000Z",
    "end": "2026-12-18T04:00:00.000Z",
@@ -684,6 +787,23 @@
    "price": 20,
    "tags": [],
    "description": "Jeudi 17 décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
+   "popularite": null,
+   "disponibilite": "en_vente",
+   "organisateur": "High Club"
+  },
+  {
+   "source": "xceed",
+   "name": "HIGH SOIRÉE BLANCHE",
+   "start": "2026-12-18T22:59:00.000Z",
+   "end": "2026-12-19T04:00:00.000Z",
+   "venue": "High Club",
+   "city": "Nice",
+   "address": "45 Prom. des Anglais, 06000 Nice, France Nice",
+   "url": "https://xceed.me/fr/nice/event/high-soiree-blanche/255680",
+   "image": "https://images.xceed.me/events/banners/high-soiree-blanche-nice-xceed-square-93dc.jpg?w=1920&ar=16%3A9&fm=auto",
+   "price": 20,
+   "tags": [],
+   "description": "Vendredi 18 décembre @ High club - NICE 🤩🤗😍 Friday December 18th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )",
    "popularite": null,
    "disponibilite": "en_vente",
    "organisateur": "High Club"
@@ -791,68 +911,6 @@
    "price": 20,
    "tags": [],
    "description": "concert. Plongez dans l’atmosphère feutrée du Voodoo Club au Telegraphe ! Le pianiste et chanteur Julien Brunetaud, figure du blues et du boogie-woogie, vous offre un voyage musical entre New Orleans…"
-  },
-  {
-   "source": "le109",
-   "name": "OUTCAST TORINO",
-   "start": "2027-01-22T19:00:00.000Z",
-   "end": "2027-01-23T03:00:00.000Z",
-   "venue": "Le 109 – Frigo 16",
-   "city": "Nice",
-   "url": "https://le109.nice.fr/programmation/outcast-torino",
-   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.09.09.png",
-   "price": 10,
-   "tags": [],
-   "description": "",
-   "affiche_du_lieu": true,
-   "offres": [
-    {
-     "plateforme": "panda-events.com",
-     "url": "https://www.panda-events.com/evenement/outcast-torino/",
-     "prix": 10
-    }
-   ]
-  },
-  {
-   "source": "le109",
-   "name": "NICK CURLY",
-   "start": "2027-02-19T19:00:00.000Z",
-   "end": "2027-02-20T03:00:00.000Z",
-   "venue": "Le 109 – Frigo 16",
-   "city": "Nice",
-   "url": "https://le109.nice.fr/programmation/nick-curly",
-   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.10.52.png",
-   "price": 10,
-   "tags": [],
-   "description": "",
-   "affiche_du_lieu": true,
-   "offres": [
-    {
-     "plateforme": "panda-events.com",
-     "url": "https://www.panda-events.com/evenement/nick-curly/",
-     "prix": 10
-    }
-   ]
-  },
-  {
-   "source": "le109",
-   "name": "JOE YORKE",
-   "start": "2027-02-26T19:00:00.000Z",
-   "venue": "Le 109 – Frigo 16",
-   "city": "Nice",
-   "url": "https://le109.nice.fr/programmation/joe-yorke",
-   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.12.36.png",
-   "price": 15,
-   "tags": [],
-   "description": "",
-   "affiche_du_lieu": true,
-   "offres": [
-    {
-     "plateforme": "panda-events.com",
-     "url": "https://www.panda-events.com/evenement/joe-yorke/",
-     "prix": 15
-    }
-   ]
   },
   {
    "source": "tandem",
@@ -991,6 +1049,68 @@
     {
      "plateforme": "billetweb.fr",
      "url": "https://www.billetweb.fr/pro/tandem-scene-de-musiques-actuelles-du-var?event_name=deli%20teli"
+    }
+   ]
+  },
+  {
+   "source": "le109",
+   "name": "OUTCAST TORINO",
+   "start": "2027-01-22T19:00:00.000Z",
+   "end": "2027-01-23T03:00:00.000Z",
+   "venue": "Le 109 – Frigo 16",
+   "city": "Nice",
+   "url": "https://le109.nice.fr/programmation/outcast-torino",
+   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.09.09.png",
+   "price": 10,
+   "tags": [],
+   "description": "",
+   "affiche_du_lieu": true,
+   "offres": [
+    {
+     "plateforme": "panda-events.com",
+     "url": "https://www.panda-events.com/evenement/outcast-torino/",
+     "prix": 10
+    }
+   ]
+  },
+  {
+   "source": "le109",
+   "name": "NICK CURLY",
+   "start": "2027-02-19T19:00:00.000Z",
+   "end": "2027-02-20T03:00:00.000Z",
+   "venue": "Le 109 – Frigo 16",
+   "city": "Nice",
+   "url": "https://le109.nice.fr/programmation/nick-curly",
+   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.10.52.png",
+   "price": 10,
+   "tags": [],
+   "description": "",
+   "affiche_du_lieu": true,
+   "offres": [
+    {
+     "plateforme": "panda-events.com",
+     "url": "https://www.panda-events.com/evenement/nick-curly/",
+     "prix": 10
+    }
+   ]
+  },
+  {
+   "source": "le109",
+   "name": "JOE YORKE",
+   "start": "2027-02-26T19:00:00.000Z",
+   "venue": "Le 109 – Frigo 16",
+   "city": "Nice",
+   "url": "https://le109.nice.fr/programmation/joe-yorke",
+   "image": "https://le109.nice.fr/files/2026-10/capture-d-e-cran-2026-10-12-a-10.12.36.png",
+   "price": 15,
+   "tags": [],
+   "description": "",
+   "affiche_du_lieu": true,
+   "offres": [
+    {
+     "plateforme": "panda-events.com",
+     "url": "https://www.panda-events.com/evenement/joe-yorke/",
+     "prix": 15
     }
    ]
   },
@@ -1594,22 +1714,6 @@
   },
   {
    "source": "eventbrite",
-   "name": "Blind Wine Tasting of 6 Local Wines – Nice Experience",
-   "start": "2026-12-15T10:00:00.000Z",
-   "end": "2026-12-15T11:00:00.000Z",
-   "venue": "La pêche à la vigne",
-   "city": "Nice",
-   "address": "13 Rue Cassini 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/blind-wine-tasting-of-6-local-wines-nice-experience-tickets-2004355329747",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178194751%2F2149570374853%2F1%2Foriginal.20260223-133213?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C72%2C2560%2C1280&s=14c12965b10d979b5667bfa2fca8107e",
-   "price": 65.15,
-   "tags": [],
-   "description": "Discover 6 local wines in a fun blind tasting experience in the heart of Nice. Learn, taste, and challenge your senses.",
-   "popularite": null,
-   "texte_complet": "Step into an authentic wine experience in the heart of Nice and discover the region through your senses.\nDuring this exclusive blind tasting workshop, you will sample six carefully selected local wines from the South of France. Without seeing the labels, you will rely on aroma, texture, structure, and flavor to identify grape varieties and uncover hidden notes.\nGuided by a passionate wine expert, you will learn how to taste like a professional, understand terroir influences, and recognize key characteristics of Mediterranean wines. This experience is both educational and entertaining, designed for beginners and wine lovers alike.\nThe blind format removes preconceived ideas and transforms the tasting into a fun and interactive challenge. Compare impressions, share discoveries, and refine your palate in a relaxed and welcoming atmosphere.\nWhether you are visiting Nice or looking for a unique evening activity, this tasting offers a sophisticated yet approachable way to explore local wine culture.\nWhat’s included:\n– Tasting of 6 local wines\n– Professional wine guidance\n– Introduction to tasting techniques\n– Aromas and flavor analysis\n– Friendly small-group atmosphere\nPerfect for couples, friends, solo travelers, or corporate groups looking for an elegant and engaging experience in Nice."
-  },
-  {
-   "source": "eventbrite",
    "name": "Nice New Year's Eve 2026-2027 — Guaranteed VIP Club Entry & 5 Free Shots",
    "start": "2026-12-31T20:00:00.000Z",
    "end": "2027-01-01T03:00:00.000Z",
@@ -1831,22 +1935,6 @@
    "description": "Experience Nice nightlife through a high-energy pub crawl with great vibes, music and unforgettable party moments across the city.",
    "popularite": null,
    "texte_complet": "Join a high-energy nightlife experience in Nice where great vibes, music and unforgettable moments set the tone for the evening.\nThroughout the night, you’ll move through several lively spots in the city, each offering a different atmosphere. As the night goes on, the energy builds naturally, creating an exciting and dynamic group experience.\nExpect a mix of fun moments, music and a vibrant party atmosphere that keeps the group engaged and fully immersed in the night.\nWhether you come alone or with friends, this experience is the perfect way to enjoy Nice by night, discover great places and live a truly memorable night out."
-  },
-  {
-   "source": "eventbrite",
-   "name": "Blind Wine Tasting of 6 Local Wines – Nice Experience",
-   "start": "2026-12-15T10:00:00.000Z",
-   "end": "2026-12-15T11:00:00.000Z",
-   "venue": "La pêche à la vigne",
-   "city": "Nice",
-   "address": "13 Rue Cassini 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/blind-wine-tasting-of-6-local-wines-nice-experience-tickets-2004355329747",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178194751%2F2149570374853%2F1%2Foriginal.20260223-133213?w=1080&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C72%2C2560%2C1280&s=14c12965b10d979b5667bfa2fca8107e",
-   "price": 65.15,
-   "tags": [],
-   "description": "Discover 6 local wines in a fun blind tasting experience in the heart of Nice. Learn, taste, and challenge your senses.",
-   "popularite": null,
-   "texte_complet": "Step into an authentic wine experience in the heart of Nice and discover the region through your senses.\nDuring this exclusive blind tasting workshop, you will sample six carefully selected local wines from the South of France. Without seeing the labels, you will rely on aroma, texture, structure, and flavor to identify grape varieties and uncover hidden notes.\nGuided by a passionate wine expert, you will learn how to taste like a professional, understand terroir influences, and recognize key characteristics of Mediterranean wines. This experience is both educational and entertaining, designed for beginners and wine lovers alike.\nThe blind format removes preconceived ideas and transforms the tasting into a fun and interactive challenge. Compare impressions, share discoveries, and refine your palate in a relaxed and welcoming atmosphere.\nWhether you are visiting Nice or looking for a unique evening activity, this tasting offers a sophisticated yet approachable way to explore local wine culture.\nWhat’s included:\n– Tasting of 6 local wines\n– Professional wine guidance\n– Introduction to tasting techniques\n– Aromas and flavor analysis\n– Friendly small-group atmosphere\nPerfect for couples, friends, solo travelers, or corporate groups looking for an elegant and engaging experience in Nice."
   },
   {
    "source": "eventbrite",
@@ -3643,13 +3731,13 @@
   "https://shotgun.live/fr/cities/nice",
   "https://www.eventbrite.fr/d/france--nice/parties/",
   "https://www.eventbrite.fr/d/france--nice/nightlife/",
+  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
+  "https://www.eventbrite.fr/d/france--cannes/parties/",
   "https://www.eventbrite.fr/d/france--toulon/nightlife/",
-  "https://www.eventbrite.fr/d/france--nice/music--events/",
   "https://www.eventbrite.fr/d/france--antibes/nightlife/",
+  "https://www.eventbrite.fr/d/france--nice/music--events/",
   "https://www.eventbrite.fr/d/france--cannes/music--events/",
   "https://www.eventbrite.fr/d/monaco--monaco/music--events/",
-  "https://www.eventbrite.fr/d/france--cannes/parties/",
-  "https://www.eventbrite.fr/d/monaco--monaco/nightlife/",
   "https://www.eventbrite.fr/d/france--saint-tropez/events/",
   "https://www.eventbrite.fr/d/france--frejus/events/",
   "https://www.eventbrite.fr/d/france--toulon/music--events/"
