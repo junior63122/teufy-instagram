@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T21:11:51.574Z",
+ "maj": "2026-12-15T06:34:43.743Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -360,6 +360,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "AKEEM GARRISON – Live Reggae from Jamaica",
+   "start": "2027-02-05T19:00:00.000Z",
+   "end": "2027-02-05T23:30:00.000Z",
+   "venue": "Le Quartier du Poulpe",
+   "city": "Nice",
+   "address": "34 boulevard Auguste Raynaud, 06100 Nice",
+   "url": "https://www.eventbrite.com/e/akeem-garrison-live-reggae-from-jamaica-tickets-2006820476066",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199811171%2F2988009644804%2F1%2Foriginal.20261215-053204?auto=format%2Ccompress&q=75&sharp=10&s=30c6a11e309131c0775548877985a7ae",
+   "price": 9.72,
+   "tags": [],
+   "description": "De Trench Town à Nice : une soirée reggae roots, authentique et solidaire au QDP",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "LE QUARTIER DU POULPE"
+  },
+  {
+   "source": "eventbrite",
    "name": "Le Piume di Morris – Concert live au Quartier du Poulpe",
    "start": "2027-02-12T19:45:00.000Z",
    "end": "2027-02-12T22:59:00.000Z",
@@ -396,7 +413,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 23
+   "evenements": 24
   },
   {
    "source": "ticketmaster-api",
