@@ -11925,5 +11925,38 @@
    "nom": "Taxi Cannes VTC Driver | RYSE Cab",
    "m": 192
   }
+ },
+ "43.68799,7.33581": {
+  "le": "2026-12-15T15:10:13.111Z",
+  "parkings": [
+   {
+    "nom": "Place du Centenaire",
+    "type": "surface",
+    "payant": true,
+    "m": 141
+   },
+   {
+    "nom": "Le Port",
+    "type": "surface",
+    "payant": true,
+    "m": 442
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Ferme de May",
+    "type": "bus",
+    "m": 272,
+    "lignes": "15"
+   },
+   {
+    "nom": "Port de Saint-Jean",
+    "type": "bus",
+    "m": 311,
+    "lignes": "15"
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
