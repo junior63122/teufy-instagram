@@ -27,5 +27,18 @@
    "Alignement horaire robot-comité : Ajuster dynamiquement l'heure de réunion du comité en fonction de l'heure de publication cible. Pour une publication à 19h00, le comité doit se réunir à 18h00 (1h avant) et non 6h avant. Il faut modifier le paramètre comite_avance_h pour qu'il soit calculé comme suit : heure_pub - 1h, avec un minimum de 35 minutes pour la préparation. Cela garantit que la validation a lieu juste avant la publication, réduisant le risque de retard et d'obsolescence du contenu."
   ],
   "tenue_le": "2026-12-14T15:09:05.147Z"
+ },
+ {
+  "id": "reunion-2026-12-15",
+  "le": "2026-12-15T21:08:04.182Z",
+  "cree_le": "2026-12-15T21:08:04.182Z",
+  "convoque_par": "Vigie des publications (automatique)",
+  "motif": "Jours sans publication : 3 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
+  "ordre_du_jour": [
+   "Pourquoi aucun post n'est sorti (planning, comité, IA, robot) et qui devait le voir",
+   "Ce qui garantit un post chaque jour à partir de demain",
+   "Sanctions et responsabilités des managers"
+  ],
+  "tenue_le": "2026-12-15T21:08:04.182Z"
  }
 ]

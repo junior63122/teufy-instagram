@@ -1,0 +1,108 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-15T21:08:04.182Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "tom-arnaud",
+    "nom": "Tom Arnaud",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune image ni vidéo alors que le format \"planning\" exige une grille visuelle conforme à la DA du flux (couvertures, mise en page qui tourne).",
+     "La légende est un JSON brut incompréhensible pour les étudiants ; il faut la transformer en texte accrocheur, avec des emojis de style texte (mais pas dans le visuel) et des appels à l'action clairs.",
+     "Aucun élément visuel officiel (affiche, photo) n'est présent, ce qui contrevient à la règle de montrer le sujet en vrai."
+    ],
+    "risque": "Perte d'engagement et non‑conformité aux exigences de la charte graphique, ce qui peut réduire la portée et nuire à la crédibilité de Teufy auprès du public cible.",
+    "amelioration": "Créer une image carrée au format grille Instagram présentant le planning de la semaine avec les icônes de chaque catégorie (bonplan, incontournables, etc.), intégrer les titres lisibles et ajouter une légende concise : \"🗓️ Planning de la semaine – les bons plans et les incontournables techno à ne pas manquer ! Swipe 👉 pour tout découvrir et réservez via le lien en bio.\""
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "tom-arnaud",
+    "solene-aubert",
+    "raphael-amrani",
+    "enzo-conti",
+    "paul-bonnet",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]

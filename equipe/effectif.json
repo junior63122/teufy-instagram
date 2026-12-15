@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 40,
+   "score": 35,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -140,6 +140,12 @@
      "type": "avertissement",
      "texte": "4 jours sans post dans le fil (12 au 15/12) sans que la direction ne donne l'alerte (décision de Claude, demande du directeur du 15/12 : « et les managers alors ?? »)",
      "points": -10
+    },
+    {
+     "le": "2026-12-15",
+     "type": "avertissement",
+     "texte": "vigie des publications : 3 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
+     "points": -5
     }
    ],
    "supervise": [
@@ -147,8 +153,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-14T15:09:05.147Z",
-   "comites": 5
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 6
   },
   {
    "id": "margaux-mendy",
@@ -182,8 +188,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-14T15:09:05.147Z",
-   "comites": 5
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 6
   },
   {
    "id": "florian-benali",
@@ -276,7 +282,7 @@
     "Social Media Today"
    ],
    "statut": "avertissement",
-   "score": 40,
+   "score": 35,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -284,6 +290,12 @@
      "type": "avertissement",
      "texte": "4 jours sans post dans le fil (12 au 15/12) sans que la direction ne donne l'alerte (décision de Claude, demande du directeur du 15/12 : « et les managers alors ?? »)",
      "points": -10
+    },
+    {
+     "le": "2026-12-15",
+     "type": "avertissement",
+     "texte": "vigie des publications : 3 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
+     "points": -5
     }
    ],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
@@ -381,7 +393,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "leila-chaouch",
@@ -509,7 +523,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-refusee",
+     "texte": "Le week-end low cost sur la Côte d'Azur : Sarah, ton titre 'Le week-end low cost' est trop vague. 'Low cost' est un terme marketing un peu plat. L'angle 'moins de 15€' est moins percutant que '5€ ou gratuit'. De plus, tu listes des soirées sans dates précises dans le champ 'soirees', ce qui rend la validation difficile. Précise les dates et les lieux pour que je puisse vérifier la conformité avec les fiches.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "assia-lambert",
@@ -698,7 +721,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-refusee",
+     "texte": "La techno en décembre : top 3 à ne pas rater : Victor, ton accroche est trop longue et trop 'vente'. 'Potentiel de crowd 15 000 jeunes' ? C'est interne, ça ne parle pas au public. Le public veut savoir où aller et combien ça coûte, pas ta stratégie de croissance. Simplifie. De plus, tu ne donnes pas les dates dans la liste des soirées, ce qui est un problème majeur de lisibilité.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "nassim-lopez",
@@ -1114,9 +1146,20 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables techno de fin décembre : Tom, tu proposes 5 soirées, mais tu inclues 'Techno hard' le 26/12. On est en plein milieu de la semaine (15/12), c'est trop loin pour un post 'incontournables de fin décembre' qui veut créer de l'urgence immédiate. De plus, mélanger des soirées à 5€ et une gratuite le 26/12 dans un même carrousel sans distinction claire peut brouiller le message. Concentre-toi sur le week-end immédiat.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "juliette-conti",
@@ -1576,7 +1619,9 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "derniere_veille": "2026-12-14"
+   "derniere_veille": "2026-12-14",
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "lilou-ba",
@@ -1857,7 +1902,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-refusee",
+     "texte": "La techno en décembre : Inaya, ton post est trop minimaliste. 'La techno en décembre' comme titre et accroche, c'est insuffisant. Il n'y a pas de valeur ajoutée, pas de raison de cliquer. Tu listes 5 soirées sans dates ni prix dans le champ 'soirees'. C'est illisible et non conforme à la règle de montrer le sujet en vrai avec les infos clés. Refais avec des données complètes.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "laura-nguyen",
@@ -2369,7 +2423,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-refusee",
+     "texte": "Weekend techno & fun à Nice : Justine, tu proposes 'Roller Disco' et 'DÏDJØK'. Le Roller Disco est un format différent de la techno. Si tu veux faire un post 'techno', ne mélange pas les genres. Si tu veux faire un post 'week-end fun', alors le titre 'Weekend techno & fun' est trompeur si le roller disco n'est pas techno. De plus, tu n'as pas les dates et prix dans le champ 'soirees'. C'est trop flou pour être validé.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "amine-santos",
@@ -2634,7 +2697,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "anais-vidal",
@@ -3953,9 +4018,20 @@
     "Brut"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-retenue",
+     "texte": "Le top 5 des soirées à moins de 5€ ce week-end : Zoé, ton angle 'moins de 5€' est très pertinent pour les étudiants. Cependant, tu inclues 'Stand-up & Club Disco' et 'Honey Club'. Si ces soirées ne sont pas clairement identifiables comme des événements 'techno' ou 'club' dans le sens strict de la fiche, on risque de diluer le message. De plus, le titre 'top 5 des soirées à moins de 5€' est un peu long. Rapproche-toi de l'angle de Paul mais en gardant ta sélection si elle est 100% vérifiée.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "quentin-rolland",
@@ -4417,9 +4493,20 @@
     "comptes humour soirée"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "proposition-retenue",
+     "texte": "La techno et le gratuit à 5 euros max : Paul, c'est la meilleure option. L'angle 'petits prix' est un levier de conversion puissant pour la cible 17-30 ans, et le titre est accrocheur. Attention à la cohérence : tu mixes techno, roller disco et amapiano. Si les fiches le confirment, c'est un bon 'best of' du week-end. Vérifie juste que le style 'Afro & Amapiano' est bien sur la fiche de la Gare Croisette pour ne pas violer la règle des styles inventés. Sinon, on part sur ça.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "manon-barbier",
@@ -4930,7 +5017,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "karim-camara",
@@ -5271,7 +5360,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   },
   {
    "id": "louis-bouzid",
@@ -6034,7 +6125,9 @@
      "texte": "remplace Adam Renard (licencié le 15/12, 4 jours sans post sans alerte)"
     }
    ],
-   "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)"
+   "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
+   "dernier_comite": "2026-12-15T21:08:04.182Z",
+   "comites": 1
   }
  ]
 }
