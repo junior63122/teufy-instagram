@@ -8,8 +8,28 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-2026-12-19@teuf
+ y
+DTSTAMP:20261215T202815Z
+DTSTART:20261219T180000Z
+DTEND:20261219T233000Z
+SUMMARY:La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe
+LOCATION:Le Quartier du Poulpe\, Nice
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/la-posada-mexi
+ caine-fiesta-latina-au-quartier-du-poulpe-2026-12-19/\nVia Teufy @teufy_of
+ ficial
+URL:https://teufyparty.com/soiree/la-posada-mexicaine-fiesta-latina-au-quar
+ tier-du-poulpe-2026-12-19/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : La Posada Mexicaine – Fiesta Latina au Quartier du 
+ Poulpe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:zona-de-perreo-frigo-16-nice-2026-12-19@teufy
-DTSTAMP:20261215T192630Z
+DTSTAMP:20261215T202815Z
 DTSTART:20261219T190000Z
 DTEND:20261220T010000Z
 SUMMARY:Zona De Perreo • Frigo 16 Nice
