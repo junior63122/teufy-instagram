@@ -7,6 +7,96 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Roller Disco - Gratuit @ Frigo 16",
+      "start": "2026-12-18T17:00:00.000Z",
+      "venue": "Frigo 16",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/ROLLERDISCO26-ANNONCE-cover_knmj7f.jpg",
+      "price": 0,
+      "tags": [
+        "disco",
+        "disco house",
+        "funk",
+        "Disco",
+        "Funk",
+        "House",
+        "Italo Disco",
+        "Nu-Disco",
+        "house",
+        "retro dance",
+        "Disco House",
+        "Groove",
+        "new funk",
+        "R&B",
+        "neo soul",
+        "acid jazz",
+        "hip‑hop",
+        "roller clubbing",
+        "tech house",
+        "hard groove",
+        "soul funk",
+        "itali",
+        "electro rock",
+        "oldschool classics",
+        "italo",
+        "hip‑hop 90’s",
+        "néo‑soul",
+        "acid‑jazz",
+        "Oldschool",
+        "Hard‑Music",
+        "Gabber",
+        "roller",
+        "Roller",
+        "Free",
+        "disco‑funk",
+        "skate"
+      ],
+      "description": "Le vendredi 18 décembre, Frigo 16 te donne rendez‑vous pour une Roller Disco endiablée. Dès 18 h, tu pourras enfiler tes patins et danser sur des sons disco dans une ambiance rétro et festive. L’entrée est gratuite sur inscription, avec bar et food sur place, et le parking est disponible. Le club se situe au 89 route de Turin, 06300 Nice, et la soirée dure jusqu’à 2 h30. N’oublie pas de réserver rapidement, les places partent comme des petits pains !",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Format insolite, ultra convivial et entièrement gratuit.",
+      "accroche": "Patins, boules à facettes et son disco gratuit au Frigo 16.",
+      "instagram": [
+        "frigo.16",
+        "pandaevents06",
+        "pandaevents"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
+          "prix": 0
+        },
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/agenda/",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "panda-events.com",
+        "Shotgun Live",
+        "Shotgun",
+        "instagram.com",
+        "Shotgun live (Facebook post)",
+        "Instagram"
+      ],
+      "via_veille": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
+      "offres_verifiees": [
+        "https://www.panda-events.com/agenda/"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram (lantretechno)",
       "name": "JE-DIS-TECHNO – Hard Techno / Rave",
       "start": "2026-12-17T20:00:00.000Z",
@@ -417,34 +507,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dg5NKRwDRJW/",
       "lien_verifie": "https://www.instagram.com/p/Dg5NKRwDRJW/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Barracuda Cannes – Open Bar Night",
-      "start": "2026-12-14T19:00:00.000Z",
-      "venue": "9 Rue du Batéguier - Carré d’Or",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg5a1TsG52y/",
-      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958332037_17966860812250848_5222427048862188365_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FxQFYLAZrh0Q7kNvwH6Edg7&_nc_oc=Adq4Yws0o90o0Ins2Ae0zeAmOuXINlvzM6rxEYZ3-XskAWv4blNgwTE7izwDlU4H5WI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sc_cpmuCbXAj9gLf2QjHXg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXuB59Ve8NNqkqXXM0iol3NPR5zppMue2dF2jb155wOtA&oe=6B250F69",
-      "price": null,
-      "tags": [
-        "electro",
-        "house"
-      ],
-      "description": "Ce mercredi, le Barracuda débarque au Carré d’Or à Cannes pour une soirée cocktail à prix cassé : 1 acheté = 1 offert et tous les cocktails à 8 €. Le programme s’étend de 20 h à 2h30, idéal pour prolonger la nuit entre amis. L’ambiance pirate et les sons électro/house promettent de faire vibrer la piste. Dress code libre, entrée gratuite mais prépare ton portefeuille pour les boissons. À ne pas manquer si tu veux profiter d’une soirée festive sans te ruiner.",
-      "public_cible": 0.95,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "Offre cocktail attractive, lieu connu, soirée en semaine.",
-      "accroche": "Cocktails à 8 €, 1 acheté = 1 offert, ambiance pirate jusqu’à 2h30 au Carré d’Or !",
-      "instagram": [
-        "barracuda.cannes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg5a1TsG52y/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5a1TsG52y/"
     },
     {
       "source": "web",
@@ -1688,95 +1750,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.montecarlosbm.com/en/nightlife/jimmyz-monte-carlo",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Roller Disco - Gratuit @ Frigo 16",
-      "start": "2026-12-18T17:00:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/ROLLERDISCO26-ANNONCE-cover_knmj7f.jpg",
-      "price": 0,
-      "tags": [
-        "disco",
-        "disco house",
-        "funk",
-        "Disco",
-        "Funk",
-        "House",
-        "Italo Disco",
-        "Nu-Disco",
-        "house",
-        "retro dance",
-        "Disco House",
-        "Groove",
-        "new funk",
-        "R&B",
-        "neo soul",
-        "acid jazz",
-        "hip‑hop",
-        "roller clubbing",
-        "tech house",
-        "hard groove",
-        "soul funk",
-        "itali",
-        "electro rock",
-        "oldschool classics",
-        "italo",
-        "hip‑hop 90’s",
-        "néo‑soul",
-        "acid‑jazz",
-        "Oldschool",
-        "Hard‑Music",
-        "Gabber",
-        "roller",
-        "Roller",
-        "Free",
-        "disco‑funk",
-        "skate"
-      ],
-      "description": "Le vendredi 18 décembre, Frigo 16 te donne rendez‑vous pour une Roller Disco endiablée. Dès 18 h, tu pourras enfiler tes patins et danser sur des sons disco dans une ambiance rétro et festive. L’entrée est gratuite sur inscription, avec bar et food sur place, et le parking est disponible. Le club se situe au 89 route de Turin, 06300 Nice, et la soirée dure jusqu’à 2 h30. N’oublie pas de réserver rapidement, les places partent comme des petits pains !",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Format insolite, ultra convivial et entièrement gratuit.",
-      "accroche": "Patins, boules à facettes et son disco gratuit au Frigo 16.",
-      "instagram": [
-        "frigo.16",
-        "pandaevents06",
-        "pandaevents"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
-          "prix": 0
-        },
-        {
-          "plateforme": "panda-events.com",
-          "url": "https://www.panda-events.com/agenda/",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "panda-events.com",
-        "Shotgun Live",
-        "Shotgun",
-        "instagram.com",
-        "Shotgun live (Facebook post)"
-      ],
-      "via_veille": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
-      "offres_verifiees": [
-        "https://www.panda-events.com/agenda/"
-      ],
       "styles_web": true
     },
     {
@@ -4390,6 +4363,6 @@
       "lien_verifie": "https://www.instagram.com/p/Dg7m8dCt9_L/"
     }
   ],
-  "maj_instagram": "2026-12-14T22:17:45.105Z",
+  "maj_instagram": "2026-12-15T01:25:22.007Z",
   "echec_web": "2026-12-14T22:17:45.105Z"
 }

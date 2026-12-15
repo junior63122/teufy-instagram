@@ -898,6 +898,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -905,6 +910,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -1064,17 +1070,18 @@
    "prochaines": [],
    "soirs": [],
    "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Musique live · DJ",
+    "le": "2026-12-15T01:25:22.007Z",
+    "styles": "salsa · tech‑house · afro‑house · techno",
     "dress_code": "",
-    "horaires": "",
+    "horaires": "Mar–Dim 12h–19h · Mar–Sam 19h–03h",
     "prix_verre": "",
-    "entree": "",
+    "entree": "10 €",
     "age_min": "",
     "sources": [
-     "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/leden-bar-six-fours-les-plages-fr-3243232/",
-     "https://www.privateaser.com/lieu/43271-l-eden",
-     "https://www.bottin.fr/annuaire/bar-a-six-fours-les-plages-83129.htm"
+     "https://www.petitfute.com/v33524-six-fours-les-plages-83140/c1169-s-amuser-sortir/c182-bar-cafe/c189-bar-a-musique-a-spectacle/225494-l-eden-bar.html",
+     "https://www.instagram.com/eden_six_fours_officiel?hl=en",
+     "https://eden-fregate.com/",
+     "https://www.provencemed.com/activite/leden-bar-4933935"
     ]
    },
    "insta": null,
@@ -1157,7 +1164,19 @@
    "soirs": [],
    "insta": null,
    "slug": "bar-a-vins-l-embuscade-sanary-sur-mer",
-   "score": 0
+   "score": 0,
+   "details": {
+    "le": "2026-12-15T01:25:22.007Z",
+    "styles": "",
+    "dress_code": "",
+    "horaires": "Lun 10h–22h · Mar 10h–22h · Mer 10h–14h · Jeu fermé · Ven 14h–22h · Sam 14h–22h · Dim 10h–22h",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/lembuscade-sanary-sur-mer-fr-5352554"
+    ]
+   }
   },
   {
    "nom": "CHEZ DIDOU",
@@ -1173,7 +1192,22 @@
    "soirs": [],
    "insta": null,
    "slug": "chez-didou-sanary-sur-mer",
-   "score": 0
+   "score": 0,
+   "details": {
+    "le": "2026-12-15T01:25:22.007Z",
+    "styles": "",
+    "dress_code": "",
+    "horaires": "Lun–Dim 06h–00h",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.pagesjaunes.fr/pros/60532315",
+     "https://sanarysurmer.net/entreprise/chez-didou",
+     "https://www.sanary-tourisme.com/je-suis-sur-place/commerces-2/alimentaire/4795815_chez-didou",
+     "https://provence-alpes-cotedazur.com/sejourner/informations-pratiques/tous-les-services-pratiques/chez-didou-sanary-sur-mer-fr-2882917"
+    ]
+   }
   },
   {
    "nom": "Les Embier",
@@ -1189,7 +1223,19 @@
    "soirs": [],
    "insta": null,
    "slug": "les-embier-sanary-sur-mer",
-   "score": 0
+   "score": 0,
+   "details": {
+    "le": "2026-12-15T01:25:22.007Z",
+    "styles": "",
+    "dress_code": "",
+    "horaires": "Lun–Dim",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.provencesudsaintebaume.com/commerce-et-service/les-embiers-sanary-sur-mer"
+    ]
+   }
   },
   {
    "nom": "Ô Petit Monde",
@@ -1221,7 +1267,21 @@
    "soirs": [],
    "insta": null,
    "slug": "yuka-beach-la-seyne-sur-mer",
-   "score": 0
+   "score": 0,
+   "details": {
+    "le": "2026-12-15T01:25:22.007Z",
+    "styles": "",
+    "dress_code": "",
+    "horaires": "",
+    "prix_verre": "",
+    "entree": "",
+    "age_min": "",
+    "sources": [
+     "https://www.yuka-beach.fr",
+     "https://www.provenceholidays.com/fr/beach-club/sanary-sur-mer-yuka-beach",
+     "https://www.la-seyne.fr"
+    ]
+   }
   },
   {
    "nom": "Monsieur Poulpe Plage",

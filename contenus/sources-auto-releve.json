@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T11:18:22.825Z",
+ "maj": "2026-12-15T01:25:53.215Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -282,6 +282,24 @@
   },
   {
    "source": "source-auto",
+   "name": "SUZANE",
+   "start": "2027-01-17T18:00:00.000Z",
+   "end": "2027-01-17T18:00:00.000Z",
+   "venue": "Grand Auditorium – Palais des Festivals",
+   "city": "Cannes",
+   "address": "",
+   "url": "https://nouvelle-vague.com/evenement/suzane-4/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
    "name": "Carmen",
    "start": "2027-01-23T18:30:00.000Z",
    "end": "2027-01-23T23:59:00.000Z",
@@ -295,7 +313,6 @@
    "description": "Carmen en scène — Le chef-d’œuvre de Bizet s’invite à Cannes. Sous la direction artistique de Guy Bonfiglio, entouré des artistes d’Opér’Azur, redécouvrez l’un des opéras les plus célèbres au monde dans une version vivante, mise en scène et costumée, pensée pour retrouver toute l’intensité théâtrale de l’œuvre.",
    "popularite": null,
    "disponibilite": "en_vente",
-   "organisateur": "Agenda Cote d&#039;Azur (06)",
    "source_site": "sortir06.fr",
    "source_auto": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
    "confiance": 0.85
@@ -315,7 +332,6 @@
    "description": "Carmen en scène — Le chef-d’œuvre de Bizet s’invite à Cannes. Sous la direction artistique de Guy Bonfiglio, entouré des artistes d’Opér’Azur, redécouvrez l’un des opéras les plus célèbres au monde dans une version vivante, mise en scène et costumée, pensée pour retrouver toute l’intensité théâtrale de l’œuvre.",
    "popularite": null,
    "disponibilite": "en_vente",
-   "organisateur": "Agenda Cote d&#039;Azur (06)",
    "source_site": "sortir06.fr",
    "source_auto": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
    "confiance": 0.85
@@ -342,7 +358,7 @@
  ],
  "sources": {
   "https://nouvelle-vague.com/": {
-   "soirees": 15
+   "soirees": 16
   },
   "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": {
    "soirees": 1
