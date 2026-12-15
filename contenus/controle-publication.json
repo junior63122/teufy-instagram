@@ -332,7 +332,7 @@
   },
   {
    "jour": "2026-12-15",
-   "le": "2026-12-15T20:08:01.733Z",
+   "le": "2026-12-15T21:08:02.472Z",
    "passages": [
     "06:48",
     "15:08",
@@ -340,7 +340,8 @@
     "17:10",
     "18:07",
     "19:13",
-    "20:08"
+    "20:08",
+    "21:08"
    ],
    "ok": [
     "story soirees : rien de conforme à montrer aujourd'hui (rien publié plutôt qu'un visuel raté)",
@@ -348,7 +349,9 @@
     "story question : 1 image(s) en ligne",
     "story astuce : 1 image(s) en ligne"
    ],
-   "problemes": []
+   "problemes": [
+    "libre : PAS PUBLIÉ aujourd'hui"
+   ]
   }
  ]
 }
