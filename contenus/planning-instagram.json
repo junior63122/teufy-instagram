@@ -1,5 +1,5 @@
 {
- "le": "2026-12-15T06:33:57.146Z",
+ "le": "2026-12-15T06:35:08.299Z",
  "jours": [
   {
    "date": "2026-12-15",
@@ -31,17 +31,7 @@
   {
    "date": "2026-12-16",
    "pause": null,
-   "publications": [
-    {
-     "id": "bonplan-petits-prix",
-     "type": "bonplan",
-     "variante": "petits-prix",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "19 h",
@@ -206,7 +196,17 @@
   {
    "date": "2026-12-21",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "bonplan-petits-prix",
+     "type": "bonplan",
+     "variante": "petits-prix",
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -260,17 +260,7 @@
   {
    "date": "2026-12-23",
    "pause": null,
-   "publications": [
-    {
-     "id": "bonplan-petits-prix",
-     "type": "bonplan",
-     "variante": "petits-prix",
-     "heure": "17 h 07",
-     "suite": false,
-     "fait": false,
-     "lien": null
-    }
-   ],
+   "publications": [],
    "stories": [
     {
      "heure": "16 h",
@@ -425,7 +415,17 @@
   {
    "date": "2026-12-28",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "bonplan-petits-prix",
+     "type": "bonplan",
+     "variante": "petits-prix",
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",

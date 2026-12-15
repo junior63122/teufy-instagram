@@ -12,7 +12,9 @@
     }
   ],
   "jours": {
-    "post": {},
+    "post": {
+      "3": 1
+    },
     "reel": {}
   },
   "journal": [
@@ -71,9 +73,17 @@
       "quoi": "suite-refusee",
       "media": "18116970512145923",
       "texte": "Engouement sur « bonplan-petits-prix » (6 partages + enregistrements contre 2 d'habitude), mais déjà 3 suites cette semaine."
+    },
+    {
+      "le": "2026-12-15T06:31:39.132Z",
+      "quoi": "jour",
+      "categorie": "post",
+      "de": 3,
+      "vers": 1,
+      "texte": "Post du mercredi déplacé au lundi : note moyenne 44 le lundi contre 24 le mercredi (6 dernières semaines)."
     }
   ],
   "_note": "Écrit par le robot (src/reactif.mjs) : suites programmées après un engouement, jours déplacés selon les résultats, journal des changements.",
   "dernier_controle": "2026-12-14T21:08:38.768Z",
-  "dernier_replanning": "2026-12-07T15:07:39.439Z"
+  "dernier_replanning": "2026-12-15T06:31:39.132Z"
 }
