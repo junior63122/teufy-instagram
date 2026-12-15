@@ -2,9 +2,15 @@
   "jour": "2026-12-15",
   "plan": [
     {
-      "type": "soirees",
-      "cles": [],
-      "frames": []
+      "type": "astuce",
+      "cles": [
+        "a-prevente"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-15-astuce.jpg"
+        }
+      ]
     }
   ]
 }
