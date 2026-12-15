@@ -37,7 +37,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   fait non vérifié ou comité impossible à réunir = **rien n'est publié** (le comité prend un autre des posts préparés, s'il en a approuvé un). Chaque lundi :
   bilan des avis d'après les résultats, salle de rédaction (propositions, critiques), revue du planning, veille, décisions RH
   (avertissement, suspension, licenciement et remplacement, primes, promotions). Claude dirige l'équipe : il lit `equipe/journal.md`
-  et `equipe/reunions/` à la veille des lundi, mercredi et vendredi et à la tâche du vendredi, reprend les propositions retenues dans le
+  et `equipe/reunions/` au contrôle quotidien et aux tâches du mardi et du vendredi, reprend les propositions retenues dans le
   planning, et peut embaucher, suspendre ou licencier lui-même (en l'écrivant dans l'historique du membre). Toujours dire que ce sont
   des avis simulés, pas de vraies personnes. Toujours plusieurs posts préparés (3 par passage : le prévu et deux autres formats qui marchent), le comité choisit parmi
   les approuvés (directeur, 11/12/2026 : « prépare toujours plusieurs posts afin que le comité ne se retrouve jamais sans rien à choisir » ;
@@ -100,7 +100,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
 - **Mise à jour hebdomadaire** (directeur, 19/11/2026 : « toutes les semaines, vois s'il y a des mises à jour à faire, des
   fonctionnalités à rajouter ; contrôle complet, tests de hacking, de pénétration, de contrôle d'accès et de tentative malveillante
   de modification des textes ou images ; si tu trouves des failles, répare-les dans la mise à jour ; mets le numéro de la mise à jour
-  sur le site ») : à l'audit complet du 8 de chaque mois (fréquence du 14/12/2026), `node outils/tester-securite.cjs` (site servi par `outils/serveur-local.cjs`),
+  sur le site ») : chaque lundi (contrôle complet), `node outils/tester-securite.cjs` (site servi par `outils/serveur-local.cjs`),
   `node outils/tester-donnees-piegees.mjs`, `npm audit --omit=dev` (racine et `studio/`, faille corrigée dès que la version corrigée
   a 2 jours au plus tard, directeur, 03/12/2026 : « 2 jours c'est le max »), recherche de clés dans le code et l'historique, revue des workflows (aucune entrée collée dans une commande),
   vérification que la veille et les posts actus tournent, idées de fonctionnalités ; puis réparer, tester (`npm test`), ajouter la
@@ -133,12 +133,12 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   l'a été, et si ce n'est pas fait, tout faire jusqu'à ce que ce soit publié ; un ok ne suffit pas, vérifie que chaque étape a
   fonctionné complètement ») : chaque publication est relue sur Instagram après l'envoi (`verifierMedia`) ; `node src/run.mjs
   controle` à chaque passage horaire (journal `contenus/controle-publication.json`) ; stories reprises tant qu'une image manque ;
-  format de secours si un post ne se prépare pas ; quota de l'API gardé pour les publications. Contrôle par Claude dans la veille
-  des lundi, mercredi et vendredi (tâche programmée, 7 h 47, depuis le 14/12/2026) : lire le journal et tous les passages depuis la veille précédente, réparer ce qui a cassé, et vérifier que la réparation marche.
+  format de secours si un post ne se prépare pas ; quota de l'API gardé pour les publications. Contrôle quotidien par Claude
+  (tâche programmée, 19 h 52) : lire le journal et tous les passages depuis le contrôle précédent, réparer ce qui a cassé, et vérifier que la réparation marche.
   Les reels portent la pastille « RÉEL » sur leur couverture (on les distingue des posts dans la grille).
 - **Revue visuelle du site complet** (directeur, 08/12/2026 : « le site ne rend pas beau, on dirait une vieille web app, tu l'as
   fait tester par des designers ? » puis « ta veille doit être faite sur le site complet ! ») : les robots vérifient que tout
-  MARCHE, pas que c'est BEAU. À l'audit complet du 8 de chaque mois (et après toute modification visible), `node outils/revue-visuelle.cjs` (site servi par
+  MARCHE, pas que c'est BEAU. Chaque lundi (et après toute modification visible), `node outils/revue-visuelle.cjs` (site servi par
   `outils/serveur-local.cjs`) : capture de chaque modèle de page sur téléphone et ordinateur, planche contact
   `out/revue-visuelle/<date>/index.html`, et règles vérifiées : jamais de décor par-dessus un texte, de vraies affiches de soirée
   au premier écran des pages d'agenda, pas de grand vide, pas de texte coupé ni de débordement, zones tactiles assez grandes, pas
@@ -163,7 +163,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   lundi et mardi stories seulement (`reglages.chaque_jour: false`, règle du 23/11 levée) ; plus de reels de remplissage, de « À
   réserver » ni de post Instagram de veille (`veille.instagram: false`, Actus du site gardées). Test des vraies photos (CC0,
   `studio/public/decors/vraies/`, sans étiquette IA) sur les carrousels de soirées, bilan le 22/12. Détail : `ANALYSE-ENGAGEMENT.md`.
-  Tâche programmée (vendredi 11 h 13 depuis le 14/12/2026) : chiffres (`apprentissage.json`, `RAPPORT.md`), comptes comparables (`tendances-auto.json`,
+  Tâche programmée (mardi et vendredi, 11 h 13) : chiffres (`apprentissage.json`, `RAPPORT.md`), comptes comparables (`tendances-auto.json`,
   `contenus/tendances.json`), décisions écrites dans `ANALYSE-ENGAGEMENT.md` (journal daté), planning dans `config.json`, plus de stock de
   spots ni de « Tague ton pote » (arrêtés les 25 et 27/11, trop peu vus). Ce qui marche le mieux (20/11) : ~~actus « un nom vient de
   tomber »~~ (arrêtées le 08/12), techno / Tekno, concours, posts où l'on se reconnaît et où l'on tague. Légendes sans emoji (`nettoyerLegende`).
@@ -204,27 +204,26 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   générales). Musiques du commerce : jamais recopiées dans le dépôt (seulement l'extrait de 13 s du montage) ; vidéos brutes du
   Drive : jamais dans ce dépôt public ni ses « releases » (visages) ; sauvegarde privée : dossier Drive « Teufy / Sauvegarde vidéos de
   soirée (Claude) » (`config.json` `drive.sauvegarde`, 27/11/2026), complétée par Claude avec le connecteur Google Drive. Seuls les montages finis, destinés à être publiés, vont dans `media/tiktok/`.
-- **Veille lundi, mercredi, vendredi** (fréquences du 14/12/2026 pour économiser les crédits : veille et contrôle des publications lun, mer, ven 7 h 47 ; chiffres, concurrents et planning vendredi 11 h 13 ; réel du samedi jeudi 14 h 37 ; audit complet avec contrôle terrain le 8 du mois ; détail `source-de-verite/veille/taches-programmees.md` ; ne jamais remettre une fréquence plus élevée sans demande du directeur, ni recréer une tâche désactivée) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
+- **Veille quotidienne** (fréquences rétablies le 15/12/2026, directeur : « Réactive tout », après l'essai d'économie du 14/12 : veille tous les jours 7 h 47 ; contrôle des publications tous les jours 19 h 52 ; chiffres, concurrents et planning mardi et vendredi 11 h 13 ; contrôle terrain mercredi et samedi 14 h 23 ; contrôle complet chaque lundi 10 h 41 ; veille hebdomadaire (branche `veille-hebdo`) lundi 6 h 53 ; réel du samedi jeudi 14 h 37 ; détail `source-de-verite/veille/taches-programmees.md` ; ne pas baisser ces fréquences sans demande du directeur) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
   pris de cours ; une fois par jour ; en cas de souci, répare sans me demander » ; idem pour les règles des réseaux sociaux et pour
   les soirées : « qu'il ne manque jamais d'informations » ; « connecte toutes les billetteries utiles ») : le robot
   `teufy-veille-technique.yml` (sans IA) écrit chaque matin `contenus/veille-technique.json` (API Instagram, modèles Groq et Gemini,
   actions GitHub, Node, failles npm, état de chaque billetterie de `config.json` `sources`, infos manquantes des soirées).
-  Tâche programmée de Claude les lundi, mercredi et vendredi à 7 h 47 (depuis le 14/12/2026, elle couvre toute la période depuis
-  le passage précédent et reprend le contrôle des publications) : lire ce relevé, lire les annonces officielles (Meta / Instagram, TikTok, Groq, Google,
+  Tâche programmée quotidienne de Claude (7 h 47, toute la période depuis le passage précédent) : lire ce relevé, lire les annonces officielles (Meta / Instagram, TikTok, Groq, Google,
   GitHub, ElevenLabs), réparer et mettre à jour sans demander (tests, push, version), tenir `VEILLE.md` (journal daté :
   changements repérés, règles de publication mises à jour, décisions), puis compte rendu court au directeur.
 - **Protocoles qualité du directeur** (20/11/2026 : « chaque semaine, applique le prompt 3 ; toutes les semaines, ajoute en
   alternance le prompt 1 puis le prompt 2, en mode récurrent ; après chaque modification importante du site ou des bots, applique
   aussi le prompt concerné ; tu as tous les droits pour les exécuter et mettre en œuvre ce que les analyses diront ») :
   `outils/PROMPT-VEILLE-HEBDO.md` (veille hebdomadaire), `outils/PROMPT-AUDIT.md` (audit intégral du site) et
-  `outils/PROMPT-PARCOURS-BOTS.md` (parcours clients `outils/tester-clients.cjs` + fiabilisation des bots) : **les trois à l'audit complet
-  du 8 de chaque mois, avec le contrôle terrain (6 testeurs en parallèle) et 10 000 parcours clients** (`CLIENTS=10000`, directeur, 27/11/2026). **Un contrôle n'est jamais coupé** (directeur,
+  `outils/PROMPT-PARCOURS-BOTS.md` (parcours clients `outils/tester-clients.cjs` + fiabilisation des bots) : **les trois chaque
+  lundi, avec 10 000 parcours clients, et le contrôle terrain (6 testeurs en parallèle) le mercredi et le samedi** (`CLIENTS=10000`, directeur, 27/11/2026). **Un contrôle n'est jamais coupé** (directeur,
   27/11/2026 : « si je te demande quelque chose entre-temps, tu dois continuer le contrôle après ») : répondre, puis reprendre le
   contrôle là où il en était et le finir jusqu'au rapport.
   **Outils ajoutés le 27/11/2026** (directeur : « mets en place la veille avec les nouveaux outils utiles et corrige quand ils notent
-  des choses à corriger ») : à l'audit du 8 de chaque mois, compétences `seo-audit:seo-audit`, `seo-audit:technical-seo-code-audit`,
+  des choses à corriger ») : chaque lundi, compétences `seo-audit:seo-audit`, `seo-audit:technical-seo-code-audit`,
   `seo-aeo-geo-ultimate:seo-geo`, `claude-site-audit:site-audit`, `design:accessibility-review`, revue de sécurité du code ;
-  le vendredi, `marketing:competitive-brief` et `marketing:performance-report` ; à chaque veille (lun, mer, ven), connecteur Google Drive
+  le mardi et le vendredi, `marketing:competitive-brief` et `marketing:performance-report` ; chaque matin, connecteur Google Drive
   (sauvegarde des vidéos). Tout constat est rejoué, puis corrigé avec un test qui l'aurait détecté ; outil absent : le dire. Rapports datés dans `audits/AAAA-MM-JJ.md`, registre maître `audits/REGISTRE.md`. États explicites
   (SUCCESS_VERIFIED, PENDING_VERIFICATION, FAILED, PARTIAL_SUCCESS, UNKNOWN, BLOCKED) ; jamais de note gonflée ; les 1 000 clients
   sont des simulations, pas des tests humains (toujours le dire). Modification importante du site → audit du site ; des bots ou des
@@ -237,7 +236,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   a une photo de la DA (`p.photo`) ou `ia: true` ; `ia: false` explicite pour les vraies photos et vidéos ; relu par `verifierMedia`.
   API Instagram en v26.0 par défaut (`IG_API_VERSION`), repli automatique sur v21.0 (valable jusqu'au 21/01/2027) si refusée.
 - **Tests et publication** (autorisation du directeur, 21/11/2026) : un test en échec ne bloque plus le robot Instagram ; il publie,
-  puis finit le passage en erreur (« Alerte - tests en échec ») ; la veille suivante (lun, mer, ven) répare le test.
+  puis finit le passage en erreur (« Alerte - tests en échec ») ; le contrôle quotidien répare le test le jour même.
 - **Versions et sauvegardes** (directeur, 21/11/2026 : « tu es censé faire le versionning » ; « des sauvegardes pour revenir à une
   version précédente ») : chaque jour où le site change visiblement (pas les simples mises à jour des soirées), ajouter la version le
   jour même dans `contenus/version.json` (titre de 28 caractères au plus, testé par `tests/versions.test.mjs`). Sauvegarde quotidienne
