@@ -5673,7 +5673,7 @@ export function kitPresse({ lang = 'fr', base = '', T = {}, compte = '@teufy_off
   // proportions), version sur fond crème, et 3 captures du site (accueil, fiche, agenda) en WebP légers, dans site/img/presse/.
   const fichiers = [['site/img/logo.png', K.logo, 'teufy-logo.png'], ['site/img/presse/teufy-logo.svg', K.svg, 'teufy-logo.svg'], ['site/img/presse/teufy-logo-creme.svg', K.creme, 'teufy-logo-creme.svg'], ['site/img/presse/teufy-logo-creme.png', K.cremePng, 'teufy-logo-creme.png'], ['site/img/icone-512.png', K.icone, 'teufy-icone.png'], ['site/img/partage-teufy.jpg', K.banniere, 'teufy-visuel.jpg']].filter(([f]) => existsSync(path.join(ROOT, f)));
   // Panel tour 14 (autres : « pas de capture ordinateur, pas de date de création, pas de contact presse ») : capture de l'accueil
-  // sur ordinateur, date de création (config.json fondation = source de vérité, février 2022) et adresse de contact existante.
+  // sur ordinateur, date de création (config.json fondation = source de vérité, mars 2021) et adresse de contact existante.
   // Panel tour 20 (organisateurs, autres : « captures en WebP, mal lues par les logiciels de mise en page ») : chaque capture se
   // télécharge en JPG (format lu partout) ; la version WebP, plus légère, reste proposée à côté.
   const captures = [['capture-accueil', K.capAccueil], ['capture-fiche', K.capFiche], ['capture-agenda', K.capAgenda], ['capture-ordinateur', K.capOrdi]].map(([n, nom]) => [`site/img/presse/${n}.webp`, nom, `teufy-${n}.webp`, existsSync(path.join(ROOT, `site/img/presse/${n}.jpg`)) ? `site/img/presse/${n}.jpg` : '']).filter(([f]) => existsSync(path.join(ROOT, f)));

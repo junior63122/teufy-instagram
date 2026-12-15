@@ -138,7 +138,7 @@ export const BDE = {
 export const RE_ETUDIANT = /[ée]tudiant|student|\bbde\b|\bbds\b|erasmus|\besn\b|integ|campus|universit|[ée]cole|skema|edhec|iae|polytech|kedge|ipag|sup de co/i;
 export const RE_FESTIVAL = /festival|open ?air|fest\b|plages [ée]lectroniques|nuits (du sud|carr[ée]es)|jazz [àa] juan/i;
 
-// Date de création (source de vérité : février 2022, décision du fondateur du 08/12/2026) : « 2022-02 » → « février 2022 ».
+// Date de création (source de vérité : mars 2021, décision du fondateur du 15/12/2026) : « 2021-03 » → « mars 2021 ».
 const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 export const dateFondation = (f) => { const m = String(f || '').match(/^(\d{4})-(\d{2})/); return m ? `${MOIS_FR[Number(m[2]) - 1]} ${m[1]}` : String(f || ''); };
 const EDITEUR = (T) => `${T.raison_sociale || 'Teufy'}${T.forme ? `, ${T.forme}` : ''}${T.siren ? `, SIREN ${T.siren}` : T.siret ? `, SIRET ${T.siret}` : ''}${T.adresse ? `, ${T.adresse}` : ''}${T.fondation ? `, créée en ${dateFondation(T.fondation)}` : ''}`;

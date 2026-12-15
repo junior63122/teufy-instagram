@@ -35,19 +35,19 @@ test('abonnés : arrondi par défaut, au dixième de l\'unité compacte (chinois
   assert.equal(abonnesCompact(19999, 'en-GB'), '19k');
 });
 
-test('date de création : février 2022 (source de vérité) partout, plus jamais 2021', () => {
-  assert.equal(CONFIG.site.fondation, '2022-02');
-  assert.equal(dateFondation('2022-02'), 'février 2022');
+test('date de création : mars 2021 (décision du fondateur du 15/12/2026) partout, plus jamais 2022', () => {
+  assert.equal(CONFIG.site.fondation, '2021-03');
+  assert.equal(dateFondation('2021-03'), 'mars 2021');
   const T = { ...CONFIG.site };
   const tout = JSON.stringify(Object.values(PAGES_LEGALES).map((f) => f(T, '@teufy_official')));
-  assert.match(tout, /créée en février 2022/);
-  assert.doesNotMatch(tout, /2021/);
-  for (const l of LANGUES) { assert.doesNotMatch(TXT[l].bio, /2021/, l); assert.match(TXT[l].bio, /2022/, l); }
+  assert.match(tout, /créée en mars 2021/);
+  assert.doesNotMatch(tout, /2022/);
+  for (const l of LANGUES) { assert.doesNotMatch(TXT[l].bio, /2022/, l); assert.match(TXT[l].bio, /2021/, l); }
   // Les mentions légales traduites existent avec la nouvelle date (pas de retour au français).
   const s = `Le site Teufy est édité par ${'Teufy'}`;
   for (const l of ['en', 'it', 'es', 'zh', 'ar']) {
-    const k = Object.keys(TR).filter((x) => x.startsWith(`${l}|`) && /2022/.test(TR[x]) && /Teufy/.test(TR[x]));
-    assert.ok(k.length >= 5, `${l} : traductions avec 2022`);
+    const k = Object.keys(TR).filter((x) => x.startsWith(`${l}|`) && /2021/.test(TR[x]) && /Teufy/.test(TR[x]));
+    assert.ok(k.length >= 5, `${l} : traductions avec 2021`);
   }
   assert.ok(s);
 });

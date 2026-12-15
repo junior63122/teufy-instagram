@@ -124,14 +124,14 @@ test('panel14 9 : accessibilité : lien « source » lisible, titres de cartes e
 test('panel14 10 : kit presse : capture ordinateur, date de création (source de vérité), contact presse = adresse existante', () => {
   assert.ok(existsSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)));
   assert.ok(readFileSync(new URL('../site/img/presse/capture-ordinateur.webp', import.meta.url)).length < 150_000);
-  const k = kitPresse({ lang: 'fr', base: '../', T: { fondation: '2022-02', email: 'contact@exemple.fr' } });
+  const k = kitPresse({ lang: 'fr', base: '../', T: { fondation: '2021-03', email: 'contact@exemple.fr' } });
   assert.match(k, /<li class="kit-large"><figure><a href="\.\.\/site\/img\/presse\/capture-ordinateur\.jpg" download="teufy-capture-ordinateur\.jpg"><img [^>]*width="1440" height="900"/);
-  assert.match(k, /<li>Créé en février 2022\.<\/li>/);
+  assert.match(k, /<li>Créé en mars 2021\.<\/li>/);
   assert.match(k, /Contact presse : <a class="lien" href="mailto:contact@exemple\.fr\?subject=[^"]*"><bdi>contact@exemple\.fr<\/bdi><\/a>/);
   assert.doesNotMatch(kitPresse({ lang: 'fr', T: {} }), /Créé en/, 'sans date dans la source : rien');
-  assert.match(kitPresse({ lang: 'en', T: { fondation: '2022-02' } }), /Founded in February 2022\./);
+  assert.match(kitPresse({ lang: 'en', T: { fondation: '2021-03' } }), /Founded in March 2021\./);
   const cfg = JSON.parse(lireF('config.json'));
-  assert.equal(Object.values(cfg).find((x) => x && typeof x === 'object' && x.fondation)?.fondation, '2022-02');
+  assert.equal(Object.values(cfg).find((x) => x && typeof x === 'object' && x.fondation)?.fondation, '2021-03');
 });
 
 test('panel14 11 : titre court sur les cartes (Brodinski), fil d\'Ariane propre ; la neige seulement sur l\'accueil et la page de saison', () => {
