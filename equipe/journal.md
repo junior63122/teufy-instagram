@@ -44,3 +44,12 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 ## Questions tranchées par le comité, 2026-12-14 16:07 (avis simulés)
 
 - carmen-opera : **Le garder seulement dans les pages culture, pas dans les posts ni l'agenda principal** (Adam Renard (Direction marketing)). Conserver la cohérence de l’agenda nocturne tout en offrant une visibilité ciblée aux amateurs de culture, sans diluer l’identité clubbing de Teufy. Conditions : Respecter la règle 1 : aucune information inventée, la fiche de la soirée (source sortir06.fr, 23/01) doit fournir date, heure, lieu, prix, artistes et style (opéra). ; Appliquer la règle 2 : vérifier que 15 000 jeunes de 17‑30 ans de la Côte d’Azur réagissent positivement à l’opéra (portée, engagement) ; si non, ne pas publier dans l’agenda principal. ; Utiliser la règle 3 : afficher l’affiche officielle et une vraie photo de la scène, sans nom seul.  ; Éviter les emojis, l’alcool, la fausse rareté, et ne taguer que des comptes vérifiés.  ; Ne pas republier la même soirée dans un post avant 10 jours.  ; Assurer que le visuel respecte la DA du flux (couvertures, mise en page)..
+
+### 2026-12-15 · Décisions RH de Claude (directeur : « ils n'ont pas vu que t'avais pas de publications ? et les managers alors ?? »)
+
+- Constat : aucun post dans le fil du 12 au 15/12 (dernier le 11/12), et personne dans l'équipe n'a donné l'alerte.
+- **Adam Renard (Direction marketing) licencié** : second manquement grave en 4 jours (avertissement du 11/12). Remplacé le jour même.
+- **Diego Sow (Rédaction en chef)** et **Quentin Diallo (Chef de pôle experts digitaux)** : avertissement, -10.
+- Nouvelle règle : vigie des publications à chaque passage du robot, sans IA ; un jour sans post = alerte, avertissement aux managers et réunion extraordinaire.
+- Part de Claude : les lundis et mardis sans post venaient du planning du 08/12 (décision de Claude, annulée le 15/12 : un post chaque jour).
+- Personnages et avis simulés, pas de vraies personnes.

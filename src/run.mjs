@@ -284,6 +284,9 @@ async function ecrirePlanningInstagram(jours = 14) {
 if (cible === 'equipe') {
   const jourP = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(NOW);
   const lundi = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(NOW) === 'Mon';
+  // 15/12/2026 (directeur : « ils n'ont pas vu que t'avais pas de publications ? ») : vigie sans IA à chaque passage, avant tout le
+  // reste ; elle convoque la réunion extraordinaire tenue juste après.
+  try { const { alerteSansPublication } = await import('./equipe-robot.mjs'); const a = alerteSansPublication({ config, now: NOW }); if (a) console.log(a.join('\n')); } catch (err) { console.error(`Vigie des publications : ${err.message}`); }
   const { convocationDue, marquerConvocationTenue } = await import('./equipe-robot.mjs');
   const convocation = convocationDue(NOW); // réunion extraordinaire convoquée (directeur ou comité lui-même), tenue à n'importe quel jour
   // 12/12/2026 : la réunion extraordinaire, coupée à 12 min par le robot, n'était jamais finie ni marquée tenue et recommençait

@@ -224,8 +224,8 @@
     "delai_min_heures": 24,
     "_delai": "Une soirée n'est montrée que si elle commence au moins 24 h après la publication (le temps que les gens voient le post).",
     "ecart_reel_h": 2,
-    "chaque_jour": false,
-    "_chaque_jour": "08/12/2026 : la règle « jamais un jour sans post » (23/11) est levée par le directeur (« à toi de voir ce qui est le mieux ») : les jours sans format fort n'ont que des stories.",
+    "chaque_jour": true,
+    "_chaque_jour": "15/12/2026 (directeur : « réactive les publications », après 4 jours sans post du 12 au 15/12) : un post dans le fil chaque jour ; un jour sans format prévu reçoit un post libre. La levée du 08/12 est annulée.",
     "vraies_photos": true,
     "_vraies_photos": "08/12/2026 : test des vraies photos (sans étiquette IA) sur les carrousels de soirées, bilan le 22/12/2026 (src/photos.mjs BANQUE_VRAIES)."
   },

@@ -91,6 +91,54 @@ const PAGES_TOURNANTES = ['nouvel-an', 'partenaires', 'a-propos', 'faq', 'soiree
 const texteDe = (h) => h.replace(/<(script|style|svg|noscript)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/\s+/g, ' ').trim();
 // Faits sur le fonctionnement, pour la revue du fonctionnement : horaires des passages du robot, avance du comité, publications des
 // 14 derniers jours (heure prévue contre heure réelle, à Paris), échecs du journal de contrôle.
+// Vigie des publications (directeur, 15/12/2026, après 4 jours sans post dans le fil du 12 au 15/12 : « ils n'ont pas vu que t'avais
+// pas de publications ? Donc les devs du marketing sont payés à rien faire dans l'entreprise, et les managers alors ?? »).
+// Sans IA : elle marche même quand Groq et Gemini sont à court (c'est pour ça que l'équipe était muette).
+const jourParis = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+export function vigiePublications({ racine = ROOT, now = new Date(), jours = 7 } = {}) {
+  const hist = lire(path.join(racine, 'historique.json'), []);
+  const posts = (Array.isArray(hist) ? hist : []).filter((h) => h.le && !h.supprime);
+  const avec = new Set(posts.map((h) => jourParis(new Date(h.le))));
+  const jourAvant = (i) => jourParis(new Date(now.getTime() - i * 864e5));
+  let suite = 0; while (suite < 60 && !avec.has(jourAvant(suite + 1))) suite++;
+  return {
+    derniere_publication: posts.map((h) => h.le).sort().at(-1) || null,
+    publie_aujourdhui: avec.has(jourParis(now)),
+    jours_sans_post_d_affilee: suite, // jours pleins écoulés (avant aujourd'hui) sans aucun post dans le fil
+    jours_vides_7j: Array.from({ length: jours }, (_, i) => jourAvant(i + 1)).filter((j) => !avec.has(j)),
+  };
+}
+// Les managers répondent des jours sans post : direction marketing, rédaction en chef, chef de pôle des réseaux (digital).
+export const MANAGERS_PUBLICATION = (e) => (e.membres || []).filter((m) => m.statut !== 'licencie' && m.statut !== 'suspendu'
+  && ((m.pole === 'direction' && /^(Direction marketing|Rédaction en chef)$/.test(m.poste)) || (m.pole === 'digital' && /^Chef de pôle/.test(m.poste))));
+// À chaque passage : si un jour entier est passé sans post alors que le planning en prévoit un chaque jour, alerte écrite dans le
+// journal, avertissement (-5) aux managers et réunion extraordinaire convoquée. Une fois par jour.
+export function alerteSansPublication({ config = {}, racine = ROOT, dossier = DOSSIER, now = new Date(), effectif = null, sauver = true, convoquerFn = convoquer } = {}) {
+  if (config.reglages?.chaque_jour === false) return null;
+  const v = vigiePublications({ racine, now });
+  if (v.jours_sans_post_d_affilee < 1) return null;
+  const jour = jourParis(now), titre = `### ${jour} · Vigie des publications`;
+  const fj = path.join(dossier, 'journal.md');
+  if (existsSync(fj) && readFileSync(fj, 'utf8').includes(titre)) return null;
+  const e = effectif || lireEffectif();
+  const dernier = v.derniere_publication ? jourParis(new Date(v.derniere_publication)) : 'aucun';
+  const motif = `${v.jours_sans_post_d_affilee} jour(s) d'affilée sans post dans le fil (dernier : ${dernier}) sans alerte de l'équipe`;
+  const sanctionnes = MANAGERS_PUBLICATION(e).filter((m) => !m.embauche || m.embauche <= dernier).map((m) => { // pas un manager arrivé après le dernier post
+    m.score = Math.max(0, (m.score ?? 50) - 5);
+    if (m.statut === 'actif') m.statut = 'avertissement';
+    m.historique = [...(m.historique || []), { le: jour, type: 'avertissement', texte: `vigie des publications : ${motif}`, points: -5 }].slice(-40);
+    return m;
+  });
+  if (sauver && !effectif) ecrireEffectif(e);
+  convoquerFn({ motif: `Jours sans publication : ${motif}`, convoque_par: 'Vigie des publications (automatique)', le: now.toISOString(), now,
+    ordre_du_jour: ['Pourquoi aucun post n\'est sorti (planning, comité, IA, robot) et qui devait le voir', 'Ce qui garantit un post chaque jour à partir de demain', 'Sanctions et responsabilités des managers'] });
+  const lignes = [titre, '', `- **Alerte** : ${motif}. Jours vides sur 7 jours : ${v.jours_vides_7j.join(', ') || 'aucun'}.`,
+    `- Avertissement (-5) aux managers responsables : ${sanctionnes.map((m) => `${m.nom} (${m.poste})`).join(', ') || 'aucun disponible'}.`,
+    '- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)', ''];
+  if (sauver) appendFileSync(fj, `\n${lignes.join('\n')}\n`);
+  return lignes;
+}
+
 export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {}) {
   const heureParis = (d) => new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(d);
   const wf = existsSync(path.join(racine, '.github/workflows/teufy-instagram.yml')) ? readFileSync(path.join(racine, '.github/workflows/teufy-instagram.yml'), 'utf8') : '';
@@ -117,6 +165,7 @@ export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {})
     publications,
     retard_moyen_min: (() => { const r = publications.map((p) => p.retard_min).filter((x) => x != null); return r.length ? Math.round(r.reduce((a, b) => a + b, 0) / r.length) : null; })(),
     echecs_recents: echecs,
+    vigie_publications: vigiePublications({ racine, now }), // 15/12/2026 : un jour sans post dans le fil est un échec
   };
 }
 

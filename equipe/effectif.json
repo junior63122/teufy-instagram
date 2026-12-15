@@ -44,7 +44,7 @@
     "Meta for Creators",
     "Stratégies"
    ],
-   "statut": "avertissement",
+   "statut": "licencie",
    "score": 35,
    "embauche": "2026-12-10",
    "historique": [
@@ -53,6 +53,11 @@
      "type": "avertissement",
      "texte": "Avertissement décidé par Claude : valide chaque post et chaque planning : n’a pas relevé que le comité se réunissait à l’heure même de la publication (posts en retard de 30 à 40 min). Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était pas possible de se réunir à 18 h pour un post qui doit sortir à 18 h ; il n’a pas fait son job ».",
      "points": -15
+    },
+    {
+     "le": "2026-12-15",
+     "type": "licenciement",
+     "texte": "second manquement grave en 4 jours (avertissement du 11/12) : 4 jours sans post dans le fil (12 au 15/12) sans que la direction ne donne l'alerte (décision de Claude, demande du directeur du 15/12 : « et les managers alors ?? »)"
     }
    ],
    "supervise": [
@@ -63,7 +68,8 @@
    ],
    "role": "valide ou refuse chaque post et chaque planning ; tranche les débats",
    "dernier_comite": "2026-12-14T15:09:05.147Z",
-   "comites": 5
+   "comites": 5,
+   "depart": "2026-12-15"
   },
   {
    "id": "amira-moreau",
@@ -125,10 +131,17 @@
     "Stratégies",
     "Le Bonbon"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 40,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "avertissement",
+     "texte": "4 jours sans post dans le fil (12 au 15/12) sans que la direction ne donne l'alerte (décision de Claude, demande du directeur du 15/12 : « et les managers alors ?? »)",
+     "points": -10
+    }
+   ],
    "supervise": [
     "redaction",
     "verification"
@@ -262,10 +275,17 @@
     "Meta for Creators",
     "Social Media Today"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 40,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "avertissement",
+     "texte": "4 jours sans post dans le fil (12 au 15/12) sans que la direction ne donne l'alerte (décision de Claude, demande du directeur du 15/12 : « et les managers alors ?? »)",
+     "points": -10
+    }
+   ],
    "dernier_comite": "2026-12-11T17:14:53.026Z",
    "comites": 1,
    "semaines_80": 0
@@ -5978,6 +5998,43 @@
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14"
    },
    "derniere_revue_fonctionnement": "2026-12-12"
+  },
+  {
+   "id": "rayan-gomez",
+   "nom": "Rayan Gomez",
+   "pole": "direction",
+   "poste": "Direction marketing",
+   "niveau": "direction",
+   "personnalite": "prudent, voit d’abord les risques ; empathique, se met à la place du public",
+   "gouts": {
+    "musique": [
+     "house",
+     "afro house"
+    ],
+    "formats": [
+     "vidéos de l’appli en usage",
+     "memes de soirée"
+    ]
+   },
+   "parti_pris": "apprend des erreurs de son prédécesseur : pousse la techno et la tekno",
+   "defaut": "nouveau, encore en rodage",
+   "veille": [
+    "Konbini",
+    "Meta for Creators",
+    "Stratégies"
+   ],
+   "statut": "actif",
+   "score": 50,
+   "embauche": "2026-12-15",
+   "remplace": "adam-renard",
+   "historique": [
+    {
+     "le": "2026-12-15",
+     "type": "embauche",
+     "texte": "remplace Adam Renard (licencié le 15/12, 4 jours sans post sans alerte)"
+    }
+   ],
+   "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)"
   }
  ]
 }

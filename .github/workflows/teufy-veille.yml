@@ -77,6 +77,25 @@ jobs:
           EN_COURS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow teufy-veille-technique.yml --limit 3 --json status -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo 0)
           if [ "${EN_COURS:-0}" -gt 0 ]; then echo "Veille technique en cours."; elif [ "$AGE" -gt 72000 ] || { [ "${DERNIER:0:10}" != "$(date -u +%F)" ] && [ "$(date -u +%H)" -ge 6 ]; }; then gh workflow run teufy-veille-technique.yml -R "$GITHUB_REPOSITORY" --ref main && echo "Veille technique relancée (dernier passage il y a $((AGE/3600)) h)."; else echo "Veille technique à jour."; fi
 
+      - name: Robot Instagram de 9 h à 14 h UTC (comité réuni 6 h avant) — le déclencheur externe ne le lance qu'à partir de 15 h
+        # 15/12/2026 (directeur : « mets des délais logiques ») : le comité doit se réunir dans les 6 h avant l'heure prévue (16 h-19 h UTC),
+        # mais le robot Instagram ne passait qu'à partir de 15 h 07 (déclencheur externe) et l'horaire GitHub ne donnait qu'un passage
+        # par jour. La veille, elle, passe toutes les 30 min : de 9 h à 14 h UTC, elle lance le robot Instagram comme un passage
+        # automatique s'il n'est pas passé depuis 50 min. Seulement depuis un passage automatique (jamais d'un lancement à la main).
+        if: github.event_name == 'schedule' || inputs.horaire
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(date -u +%-H)
+          if [ "$H" -lt 9 ] || [ "$H" -gt 14 ]; then echo "Hors de la fenêtre du comité (9 h-14 h UTC)."; exit 0; fi
+          EN_COURS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow teufy-instagram.yml --limit 3 --json status -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo 0)
+          DERNIER=$(gh run list -R "$GITHUB_REPOSITORY" --workflow teufy-instagram.yml --limit 1 --json createdAt -q '.[0].createdAt' 2>/dev/null || echo "")
+          AGE=$(( $(date +%s) - $(date -d "${DERNIER:-1970-01-01}" +%s) ))
+          if [ "${EN_COURS:-0}" -gt 0 ]; then echo "Robot Instagram déjà en cours."
+          elif [ "$AGE" -gt 3000 ]; then gh workflow run teufy-instagram.yml -R "$GITHUB_REPOSITORY" --ref main -f quoi="horaire (déclencheur externe, comme un passage programmé)" && echo "Robot Instagram lancé (dernier passage il y a $((AGE/60)) min)."
+          else echo "Robot Instagram passé il y a $((AGE/60)) min."; fi
+
       - name: Veille (détection)
         id: veille
         run: |

@@ -79,7 +79,7 @@ test('résultats : bon pronostic récompensé, mauvais pénalisé', () => {
 test('RH : avertissement, suspension, licenciement avec remplaçant, primes', () => {
   const e = effectif(); const now = new Date('2026-12-14T08:00:00Z');
   const [a, b, c2, d] = e.membres.filter((m) => m.pole === 'digital');
-  Object.assign(a, { score: 35, comites: 3 }); Object.assign(b, { score: 35, comites: 3, statut: 'avertissement' }); Object.assign(c2, { score: 20, comites: 3 }); Object.assign(d, { score: 90, comites: 3 });
+  Object.assign(a, { score: 35, comites: 3, statut: 'actif' }); Object.assign(b, { score: 35, comites: 3, statut: 'avertissement' }); Object.assign(c2, { score: 20, comites: 3 }); Object.assign(d, { score: 90, comites: 3 }); // statut de a remis : le fichier réel évolue (avertissements du 15/12)
   const j = decisionsRH(e, { now, recruter: (m) => nouveauMembre(m, { now, existants: e.membres }) });
   assert.equal(a.statut, 'avertissement');
   assert.equal(b.statut, 'suspendu'); assert.equal(b.suspendu_jusqu_au, '2026-12-28');
