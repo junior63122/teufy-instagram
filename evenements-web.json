@@ -4559,6 +4559,56 @@
         "plagebeaurivagenice"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DAWN TO DUSK : SIGNAL A/V SHOW",
+      "start": "2027-02-13T21:00:00.000Z",
+      "venue": "Nice (lieu exact à confirmer)",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-hAp6guSF/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Techno",
+        "Audiovisuel"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Première française du SIGNAL A/V SHOW avec 5 artistes techno à Nice.",
+      "instagram": [
+        "prizmeconcept"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "NYE 2027 – Up Town Nice",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Up Town & Down Town, 25 Rue Benoit Bunico, Vieux Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Electro",
+        "House"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dernière soirée de l'année avec deux espaces et DJ set jusqu'à 5 h.",
+      "instagram": [
+        "uptown.nice"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-15T17:18:19.688Z",
