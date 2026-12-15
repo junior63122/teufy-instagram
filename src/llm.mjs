@@ -78,7 +78,7 @@ export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté p
   return okJ && okM && okEJ && okEM;
 }
 // Coût estimé d'un appel (euros), réglable dans config.llm.cout_eur : une recherche web coûte bien plus qu'une rédaction.
-const COUT_DEFAUT = { gemini_recherche: 0.04, gemini_appel: 0.004, gemini_image: 0.04, gemini_image_pro: 0.13, anthropic_recherche: 0.6, anthropic_appel: 0.12 };
+const COUT_DEFAUT = { gemini_recherche: 0.04, gemini_appel: 0.004, gemini_image: 0.04, gemini_image_pro: 0.13, anthropic_recherche: 0.6, anthropic_appel: 0.12, anthropic_appel_leger: 0.01 };
 let COUTS = COUT_DEFAUT;
 export const reglerCouts = (L = {}) => { COUTS = { ...COUT_DEFAUT, ...(L.cout_eur || {}) }; };
 export function compter(f, type = 'appel') {
@@ -226,7 +226,7 @@ export async function json({ config, system, prompt, schema, nom = 'reponse', gr
       }
       if (f === 'github') return conforme(schema, await githubModels({ L, system, prompt, schema, nom }), 'GitHub Models');
       if (f === 'groq') { const r = await groqJson({ L, system, prompt, schema, nom }); compter(f); return conforme(schema, r, 'Groq'); }
-      if (f === 'anthropic') { const r = JSON.parse(await claude({ system, prompt, schema, L })); compter(f); return conforme(schema, r, 'Claude'); }
+      if (f === 'anthropic') { const r = JSON.parse(await claude({ system, prompt, schema, L })); compter(f, /haiku/.test(L.modele_claude || '') ? 'appel_leger' : 'appel'); return conforme(schema, r, 'Claude'); }
     } catch (err) { marquerASec(f, err); console.error(`IA ${f} impossible : ${err.message.slice(0, 160)}`); }
   }
   throw new Error('Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)');
@@ -287,7 +287,8 @@ async function claude({ system, prompt, schema, outils = false, L = {} }) {
   const messages = [{ role: 'user', content: prompt }];
   for (let tour = 0; tour < 6; tour++) {
     const res = await client.beta.messages.stream({
-      model: L.modele_claude || 'claude-opus-5-5', max_tokens: 32000, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default', thinking: { type: 'adaptive' }, system, messages,
+      // Haiku 5.5 (secours du comité, 15/12/2026) n'a pas de repli côté serveur en cas de refus : paramètre envoyé aux autres seulement.
+      model: L.modele_claude || 'claude-opus-5-5', max_tokens: 32000, ...(/haiku/.test(L.modele_claude || '') ? {} : { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' }), thinking: { type: 'adaptive' }, system, messages,
       ...(outils ? { tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: L.max_recherches_claude ?? 20 }, { type: 'web_fetch_20260209', name: 'web_fetch', max_uses: 25 }] } : {}),
       ...(schema ? { output_config: { effort: 'medium', format: { type: 'json_schema', schema: schemaClaude(schema) } } } : {}),
     }).finalMessage();

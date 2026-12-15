@@ -8,7 +8,17 @@ const lire = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } cat
 const ROOT = path.resolve(DOSSIER, '..');
 
 // IA des personnages : JSON vérifié par le schéma ; la direction artistique reçoit les vrais visuels (lecture d'image).
-export function iaEquipe(config) {
+// Secours du comité avant publication (15/12/2026, après 4 jours sans post : Gemini sans crédit et Groq saturé, comité
+// « impossible à réunir », donc rien publié) : si les IA gratuites échouent, le comité passe sur Claude Haiku (léger, peu
+// coûteux), réservé à ce comité et aux robots automatiques. La veille, la prospection et les autres tâches restent sans Claude
+// (secours_payant: false du 11/11). Désactivable : config.llm.secours_comite = false.
+export function configSecoursComite(config = {}) {
+  const L = config.llm || {};
+  if (L.secours_comite === false || !L.payant_autorise) return null;
+  return { ...config, llm: { ...L, groq: false, secours_payant: true, modele_claude: L.modele_claude_comite || 'claude-haiku-5-5' } };
+}
+export function iaEquipe(config, { comite = false } = {}) {
+  const secours = comite ? configSecoursComite(config) : null;
   return async (_id, { system, prompt, schema, images = [] }) => {
     const llm = await import('./llm.mjs');
     if (images.length) {
@@ -26,6 +36,7 @@ export function iaEquipe(config) {
       if (llm.tempsIARestant() < pause + 5000) { derniere ||= Object.assign(new Error('IA : temps du passage écoulé'), { status: 408 }); break; }
       if (pause) await new Promise((r) => setTimeout(r, pause));
       try { return await llm.json({ config, system, prompt, schema, nom: 'equipe', gratuit: true }); } catch (err) { derniere = err; }
+      if (secours) { try { return await llm.json({ config: secours, system, prompt, schema, nom: 'equipe', gratuit: true }); } catch (err) { derniere = err; } }
     }
     throw derniere;
   };
@@ -39,7 +50,7 @@ export function resultatsRecents() {
 }
 
 // Comité avant publication. Renvoie la décision ; écrit le journal et met à jour l'effectif.
-export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(config), now = new Date() } = {}) {
+export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(config, { comite: true }), now = new Date() } = {}) {
   const effectif = lireEffectif();
   if (!disponibles(effectif).length) return { decision: 'absent', motif: 'aucun effectif (equipe/effectif.json)' };
   const images = (p.images || []).slice(0, 3).map((n) => path.join(dir, n));
@@ -53,7 +64,7 @@ export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(con
 
 // Plusieurs posts préparés : le comité examine chacun (dans l'ordre, l'IA gratuite a un quota par minute), puis garde le meilleur
 // approuvé (choisirCandidat). Chaque examen est archivé comme un comité ordinaire (equipe/comites/, journal.md).
-export async function comiteChoisir(candidats, { config, ia = iaEquipe(config), now = new Date(), examiner = comiteAvantPublication, journal = path.join(DOSSIER, 'journal.md') } = {}) {
+export async function comiteChoisir(candidats, { config, ia = iaEquipe(config, { comite: true }), now = new Date(), examiner = comiteAvantPublication, journal = path.join(DOSSIER, 'journal.md') } = {}) {
   const res = [];
   for (const c of candidats) {
     let d;
