@@ -134,7 +134,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   fonctionné complètement ») : chaque publication est relue sur Instagram après l'envoi (`verifierMedia`) ; `node src/run.mjs
   controle` à chaque passage horaire (journal `contenus/controle-publication.json`) ; stories reprises tant qu'une image manque ;
   format de secours si un post ne se prépare pas ; quota de l'API gardé pour les publications. Contrôle quotidien par Claude
-  (tâche programmée, 19 h 52) : lire le journal et tous les passages depuis le contrôle précédent, réparer ce qui a cassé, et vérifier que la réparation marche.
+  (tâche programmée, 20 h 37, après le dernier créneau de publication et avant les passages de rattrapage) : lire le journal et tous les passages depuis le contrôle précédent, réparer ce qui a cassé, et vérifier que la réparation marche.
   Les reels portent la pastille « RÉEL » sur leur couverture (on les distingue des posts dans la grille).
 - **Revue visuelle du site complet** (directeur, 08/12/2026 : « le site ne rend pas beau, on dirait une vieille web app, tu l'as
   fait tester par des designers ? » puis « ta veille doit être faite sur le site complet ! ») : les robots vérifient que tout
@@ -204,7 +204,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   générales). Musiques du commerce : jamais recopiées dans le dépôt (seulement l'extrait de 13 s du montage) ; vidéos brutes du
   Drive : jamais dans ce dépôt public ni ses « releases » (visages) ; sauvegarde privée : dossier Drive « Teufy / Sauvegarde vidéos de
   soirée (Claude) » (`config.json` `drive.sauvegarde`, 27/11/2026), complétée par Claude avec le connecteur Google Drive. Seuls les montages finis, destinés à être publiés, vont dans `media/tiktok/`.
-- **Veille quotidienne** (fréquences rétablies le 15/12/2026, directeur : « Réactive tout », après l'essai d'économie du 14/12 : veille tous les jours 7 h 47 ; contrôle des publications tous les jours 19 h 52 ; chiffres, concurrents et planning mardi et vendredi 11 h 13 ; contrôle terrain mercredi et samedi 14 h 23 ; contrôle complet chaque lundi 10 h 41 ; veille hebdomadaire (branche `veille-hebdo`) lundi 6 h 53 ; réel du samedi jeudi 14 h 37 ; détail `source-de-verite/veille/taches-programmees.md` ; ne pas baisser ces fréquences sans demande du directeur) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
+- **Veille quotidienne** (fréquences rétablies le 15/12/2026, directeur : « Réactive tout », après l'essai d'économie du 14/12 : veille tous les jours 7 h 47 ; contrôle des publications tous les jours 20 h 37 ; chiffres, concurrents et planning mardi et vendredi 11 h 13 ; contrôle terrain mercredi et samedi 14 h 23 ; contrôle complet chaque lundi 10 h 41 ; veille hebdomadaire (branche `veille-hebdo`) lundi 6 h 53 ; réel du samedi jeudi 14 h 37 ; détail `source-de-verite/veille/taches-programmees.md` ; ne pas baisser ces fréquences sans demande du directeur) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
   pris de cours ; une fois par jour ; en cas de souci, répare sans me demander » ; idem pour les règles des réseaux sociaux et pour
   les soirées : « qu'il ne manque jamais d'informations » ; « connecte toutes les billetteries utiles ») : le robot
   `teufy-veille-technique.yml` (sans IA) écrit chaque matin `contenus/veille-technique.json` (API Instagram, modèles Groq et Gemini,
