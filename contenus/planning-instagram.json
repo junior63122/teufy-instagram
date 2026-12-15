@@ -1,10 +1,20 @@
 {
- "le": "2026-12-15T20:18:39.106Z",
+ "le": "2026-12-15T21:09:22.330Z",
  "jours": [
   {
    "date": "2026-12-15",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -31,7 +41,17 @@
   {
    "date": "2026-12-16",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "19 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "19 h",
@@ -137,7 +157,17 @@
   {
    "date": "2026-12-19",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -169,7 +199,17 @@
   {
    "date": "2026-12-20",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -233,7 +273,17 @@
   {
    "date": "2026-12-22",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -260,7 +310,17 @@
   {
    "date": "2026-12-23",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "20 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -361,7 +421,17 @@
   {
    "date": "2026-12-26",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
@@ -388,7 +458,17 @@
   {
    "date": "2026-12-27",
    "pause": null,
-   "publications": [],
+   "publications": [
+    {
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
    "stories": [
     {
      "heure": "16 h",
