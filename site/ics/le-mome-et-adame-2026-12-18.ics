@@ -4,10 +4,10 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:le-mome-et-adame-2026-12-18@teufy
-DTSTAMP:20261216T142538Z
+DTSTAMP:20261216T152825Z
 DTSTART:20261218T193000Z
 DTEND:20261219T003000Z
-SUMMARY:Le Mome & Adame
+SUMMARY:Le Môme & Adamé
 LOCATION:Le Dix‑Huit\, 18 boulevard Carabacel\, Nice
 DESCRIPTION:Billets : https://www.ticketmaster.fr/fr/manifestation/le-mome-
  et-adame-billet/idmanif/676342\nVia Teufy @teufy_official
@@ -16,12 +16,12 @@ URL:https://www.ticketmaster.fr/fr/manifestation/le-mome-et-adame-billet/id
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Le Mome & Adame
+DESCRIPTION:Demain : Le Môme & Adamé
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Le Mome & Adame
+DESCRIPTION:Dans 2 h : Le Môme & Adamé
 END:VALARM
 END:VEVENT
 END:VCALENDAR

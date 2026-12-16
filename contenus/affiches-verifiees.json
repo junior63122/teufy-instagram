@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-14T15:19:09.079Z",
+  "le": "2026-12-16T15:23:37.034Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12274,6 +12274,42 @@
   },
   "commun": [
    "year"
+  ]
+ },
+ "v2|b6c05096d5a3": {
+  "ok": false,
+  "le": "2026-12-16T15:22:56.937Z",
+  "nom": "Le Môme & Adamé",
+  "lu": {
+   "titre": "PLACES COMEDY CLUB",
+   "dates": [
+    "2026-11-29"
+   ],
+   "artistes": [
+    "EDIX HUIT"
+   ],
+   "lieu": "LE DIX-HUIT"
+  },
+  "commun": []
+ },
+ "v2|467fa2005edf": {
+  "ok": true,
+  "le": "2026-12-16T15:23:17.276Z",
+  "nom": "Le Môme & Adamé",
+  "lu": {
+   "titre": "Le DIX-HUIT",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [
+    "ADAMÉ",
+    "LE MÔME"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "adame",
+   "mome"
   ]
  }
 }
