@@ -511,7 +511,82 @@
     "Les garder tels quels",
     "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
     "Les garder seulement dans les pages culture, pas dans l'agenda principal ni les posts (comme l'opéra le 16/12)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+    "motif": "Le test des 15 000 personnes montre que présenter un concert assis comme une 'soirée' nuit à la crédibilité de la marque (effet 'fausse promesse'). En reclassant en 'Concert', on préserve la pertinence pour le public cible (17-30 ans) qui cherche de la nuit, tout en gardant une offre culturelle complète et professionnelle, alignée avec les standards de nos concurrents (Shotgun/Dice).",
+    "conditions": [
+     "Vérifier que les fiches sources (nouvelle-vague.com, office de tourisme) confirment bien la nature 'concert/spectacle' pour justifier le changement d'étiquette sans inventer de détails.",
+     "S'assurer que les visuels utilisés sont des affiches officielles ou vraies photos des artistes, et non des photos d'ambiance de club.",
+     "Exclure ces événements des posts 'incontournables' ou 'bonplan' si ceux-ci promettent une ambiance de nuit/club, pour respecter la règle de cohérence du titre.",
+     "Valider que le tag des artistes est bien sur des comptes vérifiés avant publication."
+    ],
+    "votes": {
+     "Les garder tels quels": 0,
+     "Les garder avec l'étiquette « Concert » au lieu de « Soirée »": 8,
+     "Les garder seulement dans les pages culture, pas dans l'agenda principal ni les posts (comme l'opéra le 16/12)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les tests montrent que les spectacles présentés comme soirées sont perçus comme incohérents ; les reclasser en « Concert » préserve la cohérence de l’agenda nocturne tout en conservant la visibilité de l’événement dans le fil culturel."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les données montrent que les posts « incontournables » et « bonplan » génèrent plus d'engagement lorsqu'ils ciblent clairement le type d'événement ; reclasser ces spectacles évite la confusion tout en conservant la visibilité dans l'agenda."
+     },
+     {
+      "id": "paul-bertrand",
+      "nom": "Paul Bertrand",
+      "poste": "Community manager",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les données montrent que les posts « soirée » génèrent plus d'engagement que les formats « bonplan » ou « incontournable » ; reclasser ces événements évite la confusion tout en conservant leur visibilité dans l'agenda."
+     },
+     {
+      "id": "noah-sow",
+      "nom": "Noah Sow",
+      "poste": "Expert algorithmes",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les tests montrent que les jeunes perçoivent ces événements comme des spectacles, pas comme des nuits club; les reclasser évite la confusion tout en conservant la visibilité dans l’agenda."
+     },
+     {
+      "id": "amira-ricci",
+      "nom": "Amira Ricci",
+      "poste": "Brand manager",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les données montrent que les posts « incontournables » et « techno » génèrent plus de portée et d'engagement, donc distinguer clairement les concerts permet de maintenir la cohérence de l'agenda tout en capitalisant sur l'intérêt des utilisateurs pour les événements musicaux assis."
+     },
+     {
+      "id": "enzo-conti",
+      "nom": "Enzo Conti",
+      "poste": "Expert festivals",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les données montrent que les posts actuels ont une portée moyenne de 300-400, mais les formats « soirée » attirent moins de 15 000 jeunes ciblés, tandis que les concerts en salle, bien que moins fréquents, génèrent un intérêt plus ciblé et professionnel, justifiant une catégorisation distincte pour respecter la promesse de contenu et la cohérence de l’agenda."
+     },
+     {
+      "id": "lilou-mercier",
+      "nom": "Lilou Mercier",
+      "poste": "Chargé de communication",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les données montrent que les posts « incontournables » et « bonplan » atteignent plus de 300 portées, mais la confusion entre soirées et concerts nuit à la clarté de l’offre ; étiqueter correctement les concerts permet de cibler les 17‑30 ans tout en respectant la cohérence de l’agenda."
+     },
+     {
+      "id": "dylan-barbier",
+      "nom": "Dylan Barbier",
+      "poste": "Expert buzz",
+      "choix": "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+      "argument": "Les résultats montrent que les posts « incontournables » et « bonplan » ont une portée moyenne de 300‑400, alors que les soirées techno dépassent 1200. En les reclassant comme concerts, on conserve l’offre diversifiée sans diluer la promesse de la nuit, ce qui garde l’audience ciblée et évite de créer de la confusion."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-16"
+   }
   },
   {
    "id": "nouvel-an-calendrier-posts",

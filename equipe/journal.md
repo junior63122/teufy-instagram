@@ -108,3 +108,8 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 
 - concerts-assis-agenda : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
 - nouvel-an-calendrier-posts : pas tranchée ce passage (question nouvel-an-calendrier-posts : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-16 21:08 (avis simulés)
+
+- concerts-assis-agenda : **Les garder avec l'étiquette « Concert » au lieu de « Soirée »** (Rayan Gomez (Direction marketing)). Le test des 15 000 personnes montre que présenter un concert assis comme une 'soirée' nuit à la crédibilité de la marque (effet 'fausse promesse'). En reclassant en 'Concert', on préserve la pertinence pour le public cible (17-30 ans) qui cherche de la nuit, tout en gardant une offre culturelle complète et professionnelle, alignée avec les standards de nos concurrents (Shotgun/Dice). Conditions : Vérifier que les fiches sources (nouvelle-vague.com, office de tourisme) confirment bien la nature 'concert/spectacle' pour justifier le changement d'étiquette sans inventer de détails. ; S'assurer que les visuels utilisés sont des affiches officielles ou vraies photos des artistes, et non des photos d'ambiance de club. ; Exclure ces événements des posts 'incontournables' ou 'bonplan' si ceux-ci promettent une ambiance de nuit/club, pour respecter la règle de cohérence du titre. ; Valider que le tag des artistes est bien sur des comptes vérifiés avant publication..
+- nouvel-an-calendrier-posts : pas tranchée ce passage (question nouvel-an-calendrier-posts : comité impossible à réunir (1 avis)), reprise au suivant.
