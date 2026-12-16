@@ -132,7 +132,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 35,
+   "score": 30,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -145,6 +145,12 @@
      "le": "2026-12-15",
      "type": "avertissement",
      "texte": "vigie des publications : 3 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
+     "points": -5
+    },
+    {
+     "le": "2026-12-16",
+     "type": "avertissement",
+     "texte": "vigie des publications : 4 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
      "points": -5
     }
    ],
@@ -282,7 +288,7 @@
     "Social Media Today"
    ],
    "statut": "avertissement",
-   "score": 35,
+   "score": 30,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -295,6 +301,12 @@
      "le": "2026-12-15",
      "type": "avertissement",
      "texte": "vigie des publications : 3 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
+     "points": -5
+    },
+    {
+     "le": "2026-12-16",
+     "type": "avertissement",
+     "texte": "vigie des publications : 4 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
      "points": -5
     }
    ],

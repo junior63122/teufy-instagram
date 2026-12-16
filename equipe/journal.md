@@ -60,3 +60,10 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 - Avertissement (-5) aux managers responsables : Diego Sow (Rédaction en chef), Quentin Diallo (Chef de pôle experts digitaux).
 - Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)
 
+
+### 2026-12-16 · Vigie des publications
+
+- **Alerte** : 4 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe. Jours vides sur 7 jours : 2026-12-15, 2026-12-14, 2026-12-13, 2026-12-12, 2026-12-10, 2026-12-09.
+- Avertissement (-5) aux managers responsables : Diego Sow (Rédaction en chef), Quentin Diallo (Chef de pôle experts digitaux).
+- Réunion extraordinaire convoquée pour le prochain passage du robot. (Avis et personnages simulés.)
+
