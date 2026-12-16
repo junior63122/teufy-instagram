@@ -12223,5 +12223,57 @@
   "commun": [
    "posada"
   ]
+ },
+ "v2|d7077b829402": {
+  "ok": false,
+  "le": "2026-12-16T14:23:53.567Z",
+  "nom": "Le Mome & Adame",
+  "lu": {
+   "titre": "PLACES COMEDY CLUB",
+   "dates": [
+    "2026-11-29"
+   ],
+   "artistes": [
+    "EDIX HUIT"
+   ],
+   "lieu": "LE DIX-HUIT"
+  },
+  "commun": []
+ },
+ "v2|53e4483431d8": {
+  "ok": true,
+  "le": "2026-12-16T14:24:04.558Z",
+  "nom": "Le Mome & Adame",
+  "lu": {
+   "titre": "",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [
+    "ADAMÉ",
+    "LE MÔME"
+   ],
+   "lieu": "Le DIX-HUIT"
+  },
+  "commun": [
+   "adame",
+   "mome"
+  ]
+ },
+ "v2|4bf3b3104497": {
+  "ok": true,
+  "le": "2026-12-16T14:24:24.325Z",
+  "nom": "New Year's Eve at Monte-Carlo Bay Hotel & Resort",
+  "lu": {
+   "titre": "NEW YEAR'S EVE Monaco The parties",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "year"
+  ]
  }
 }
