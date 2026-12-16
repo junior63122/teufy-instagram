@@ -1,14 +1,22 @@
 {
-  "jour": "2026-12-15",
+  "jour": "2026-12-16",
   "plan": [
     {
-      "type": "question",
+      "type": "soirees",
       "cles": [
-        "d-techno-vs-commercial"
+        "Honey Club – M’JIE EN FOLIE",
+        "Je Dis Techno - Dernier Before & Full Night",
+        "Era 2000 – Throwback Party"
       ],
       "frames": [
         {
-          "image": "2026-12-15-question.jpg"
+          "image": "2026-12-16-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-16-soirees-1.jpg"
+        },
+        {
+          "image": "2026-12-16-soirees-2.jpg"
         }
       ]
     }
