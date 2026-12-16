@@ -42,7 +42,8 @@
       "#nouvelannice",
       "#sortirmonaco",
       "#cotedazurnightlife",
-      "#côtedazur"
+      "#côtedazur",
+      "#nouvelancotedazur"
     ],
     "commercial": [
       "#clubbing",
@@ -339,6 +340,16 @@
         "titre": "Résolution 2027 : rentrer avant 3 h. Tenue jusqu'au 2 janvier.",
         "sous": "Tague-le",
         "ajout": "2026-12-15"
+      },
+      {
+        "titre": "Le 24 en famille. Le 26, au dancefloor.",
+        "sous": "Tague le cousin qui sort",
+        "ajout": "2026-12-16"
+      },
+      {
+        "titre": "Groupe du 31 : 3 sondages, 0 vote, 1 qui décide seul",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-16"
       }
     ],
     "techno": [
@@ -517,6 +528,11 @@
         "titre": "2026 : t'as vu plus de levers de soleil que ta famille",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-15"
+      },
+      {
+        "titre": "Il dit « dernier morceau ». Le DJ en a encore 40.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-16"
       }
     ],
     "petits-prix": [
@@ -671,6 +687,11 @@
         "titre": "Les vacances de Noël, sans payer le prix du 31",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-15"
+      },
+      {
+        "titre": "Entre Noël et le 31, plus personne a un rond",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-16"
       }
     ]
   },
@@ -741,7 +762,9 @@
       "Le groupe du 31 a trois plans et zéro décision. Une soirée à Nice, une à Cannes, une à Monaco. Écris ta ville en com, la majorité gagne. Tague celui qui conduit.",
       "Dernier week-end avant Noël, tout le monde est rentré. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le à celui qui débarque vendredi soir.",
       "Nice, Cannes ou Monaco : quelle ville a gagné 2026 ? Une soirée par ville ce week-end. Écris la tienne en com et tague celui qui défend toujours la mauvaise.",
-      "Les vacances commencent, le groupe est enfin au complet. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le à celui qui rentre ce soir."
+      "Les vacances commencent, le groupe est enfin au complet. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et envoie-le à celui qui rentre ce soir.",
+      "Une tenue. Trois soirées. Un seul samedi. De Nice à Monaco, à envoyer au groupe avant le prochain « on verra ».",
+      "Les fêtes, c'est en famille. Ce week-end, c'est entre potes. Les soirées de Cannes à Monaco. Tague celui qui rentre juste pour ça."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -796,11 +819,13 @@
       "Le 31, certains attendent minuit. Nous, on attend le lever du jour. Les dates qui tapent de Nice à Toulon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Pas de cotillons, pas de carré. Un kick, un binôme, une nuit entière. Les soirées techno de la fin d'année sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau.",
       "2026 s'arrête, les kicks non. Les dernières dates qui tapent de Nice à Toulon avant le 31. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
-      "Cette année, t'as dit « juste un set » combien de fois ? Les soirées techno de la fin d'année sur la Côte. Enregistre, et tague celui qui a fermé toutes les afters avec toi."
+      "Cette année, t'as dit « juste un set » combien de fois ? Les soirées techno de la fin d'année sur la Côte. Enregistre, et tague celui qui a fermé toutes les afters avec toi.",
+      "Pas un réveillon. Une nuit entière. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le à ton binôme.",
+      "Le froid dehors. Les kicks dedans. Les soirées techno de la fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau."
     ]
   },
   "objectif_semaine": 35,
-  "derniere_analyse": "2026-12-15T06:31:39.132Z",
+  "derniere_analyse": "2026-12-16T04:17:38.597Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -829,34 +854,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Incontournables techno de fin d'année en carrousel, couverture en bas, 16 h UTC, #hardtechno",
-      "pourquoi": "Notre seul format qui atteint 100 de façon répétée ; les carrousels dominent aussi chez les autres comptes (score 31 contre 10 pour les reels).",
-      "source": "Chiffres du compte (4/12 et 12/11) + tendances_autres_comptes.formats",
-      "ajout": "2026-12-15"
+      "format": "Reel personnage « ce qu'il dit / ce qu'il veut dire » pour la famille techno, avec une chute à chaque plan",
+      "pourquoi": "La techno est notre public qui partage le plus, et une situation vécue se tague en 1 seconde. Ça passe le test du message privé.",
+      "source": "Chiffres du compte : incontournables-techno du 04/12 (32 partages) et tekno du 12/11 (8 partages)",
+      "ajout": "2026-12-16"
     },
     {
-      "format": "Récap de l'année façon « 2026 Afterparty » : stats de fêtard inventées pour le groupe, pas pour des lieux",
-      "pourquoi": "Le récap d'année est le post le plus fort des inspirations ; chacun se reconnaît et tague son pote.",
-      "source": "https://www.instagram.com/p/DgszmxpHF_8/ (partiful)",
-      "ajout": "2026-12-15"
+      "format": "Carrousel techno court (6 à 8 slides) en visuels recomposés, intro de 2 phrases sensorielles, publié à 16 h UTC",
+      "pourquoi": "Notre meilleur post récent, et les carrousels scorent 3 fois plus que les reels chez les autres comptes.",
+      "source": "Chiffres du compte (creneau:16, moyenne 50) + tendances autres comptes (carrousel 31,24 contre reel 9,96)",
+      "ajout": "2026-12-16"
     },
     {
-      "format": "Trial Reel en double : même concept, deux accroches, on garde celle qui fait le plus de partages",
-      "pourquoi": "Nos reels font de la portée sans partages ; tester sur des non-abonnés limite la casse.",
-      "source": "https://developers.facebook.com/documentation/instagram-platform/changelog",
-      "ajout": "2026-12-15"
+      "format": "Annonce exclusive « C'EST OFFICIEL » d'un nom confirmé, publiée dans les 24 h",
+      "pourquoi": "Info fraîche à transférer au binôme avant qu'il la voie seul.",
+      "source": "Chiffres du compte : veille HUGEL 100/100, 8 partages",
+      "ajout": "2026-12-16"
     },
     {
-      "format": "Image unique à chute sèche, ton pince-sans-rire",
-      "pourquoi": "Une phrase absurde et vraie sur une image se partage en privé sans effort ; testable en 1 post.",
-      "source": "https://www.instagram.com/p/Dgu2X5moTm3/ (ryanair)",
-      "ajout": "2026-12-15"
+      "format": "Concours de places pour une date de fin d'année, mécanique « tague ton +1 »",
+      "pourquoi": "Le format qui génère le plus de commentaires et d'abonnés gagnés.",
+      "source": "Posts de l'équipe : 82 à 100, jusqu'à 24 commentaires et 6 abonnés gagnés",
+      "ajout": "2026-12-16"
     },
     {
-      "format": "Annonce scoop dès qu'un nom officiel tombe",
-      "pourquoi": "L'annonce HUGEL a fait 8 partages et 100 de note avec une seule info vérifiée.",
-      "source": "Chiffres du compte (veille 9/11)",
-      "ajout": "2026-12-15"
+      "format": "Fausse annonce produit absurde, façon « notes de mise à jour » de ta soirée",
+      "pourquoi": "L'humour pince-sans-rire de marque se partage bien et sort du catalogue de soirées.",
+      "source": "ryanair https://www.instagram.com/p/Dgu2X5moTm3/ et partiful « Extra extra! » https://www.instagram.com/reel/Dgs9UaKhNr_/",
+      "ajout": "2026-12-16"
     }
   ],
   "inspirations_internationales": {
