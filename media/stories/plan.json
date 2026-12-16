@@ -2,13 +2,13 @@
   "jour": "2026-12-16",
   "plan": [
     {
-      "type": "pret-vadrouille-rappel",
+      "type": "question",
       "cles": [
-        "pret-vadrouille-rappel"
+        "q-soiree-etudiante"
       ],
       "frames": [
         {
-          "image": "2026-12-16-pret-vadrouille-rappel-1.jpg"
+          "image": "2026-12-16-question.jpg"
         }
       ]
     }
