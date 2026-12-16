@@ -11958,5 +11958,35 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.65493,6.13281": {
+  "le": "2026-12-16T00:44:20.979Z",
+  "parkings": [
+   {
+    "nom": "Parking de la crèche",
+    "type": "surface",
+    "payant": false,
+    "m": 473
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Régusse - Mairie",
+    "type": "bus",
+    "m": 277,
+    "lignes": ""
+   },
+   {
+    "nom": "Pasteur",
+    "type": "bus",
+    "m": 386,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": {
+   "nom": "Taxi Régusse",
+   "m": 331
+  }
  }
 }
