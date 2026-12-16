@@ -83,6 +83,10 @@ jobs:
       # (5 min 19 s le 13/12 à 22 h 07, 5 min 49 s le 12/12 à 16 h 07) : autant de retard sur la publication. Seule la branche du robot.
       - name: Git - ne récupérer que la branche du robot (ni les autres branches ni les tags)
         run: git config remote.origin.fetch "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}" && git config remote.origin.tagOpt --no-tags
+      - name: Dernière version du dépôt (un passage en file d'attente voit le post approuvé entre-temps)
+        # 16/12/2026 : le passage lancé à 17 h 07 avait pris le dépôt d'une seconde avant l'enregistrement du post approuvé à 17 h 07 :
+        # il ne le voyait pas et a refait toute la préparation et le comité pendant plus d'une heure, retardant la publication.
+        run: git pull -q --ff-only origin "${GITHUB_REF_NAME}" || echo "::warning::dépôt non mis à jour (on garde la version du lancement)"
       - name: Clés disponibles (noms seulement, jamais les valeurs)
         run: |
           for v in ELEVENLABS_API_KEY GEMINI_API_KEY ANTHROPIC_API_KEY IG_ACCESS_TOKEN IG_USER_ID PEXELS_API_KEY PIXABAY_API_KEY; do

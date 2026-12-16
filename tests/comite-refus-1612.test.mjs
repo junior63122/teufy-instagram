@@ -27,3 +27,9 @@ test('relance du passage : une valeur autorisée de « quoi » ; conflits résol
   const sauvegardes = wf.match(/git config user\.email "teufy-bot@users\.noreply\.github\.com"\n/g).length;
   assert.equal(wf.match(/git config user\.email "teufy-bot@users\.noreply\.github\.com"\n\s+git diff --name-only --diff-filter=U \| xargs -r git checkout HEAD --/g)?.length, sauvegardes);
 });
+
+test('un passage en file d attente prend la dernière version du dépôt (post approuvé enregistré entre-temps)', () => {
+  const wf = readFileSync(new URL('../.github/workflows/teufy-instagram.yml', import.meta.url), 'utf8');
+  const i = wf.indexOf('git pull -q --ff-only origin "${GITHUB_REF_NAME}"');
+  assert.ok(i > 0 && i < wf.indexOf('Quelle publication ?'), 'la mise à jour doit précéder le choix de la publication');
+});
