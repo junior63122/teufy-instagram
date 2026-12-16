@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T14:22:12.882Z",
+ "maj": "2026-12-16T07:27:40.599Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -300,44 +300,6 @@
   },
   {
    "source": "source-auto",
-   "name": "Carmen",
-   "start": "2027-01-23T18:30:00.000Z",
-   "end": "2027-01-23T23:59:00.000Z",
-   "venue": "Église Holy Trinity",
-   "city": "Cannes",
-   "address": "2 avenue Branly 06400 Cannes",
-   "url": "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-   "image": "https://www.sortir06.fr/wp-content/uploads/2026/12/carmen.webp",
-   "price": 20,
-   "tags": [],
-   "description": "Carmen en scène — Le chef-d’œuvre de Bizet s’invite à Cannes. Sous la direction artistique de Guy Bonfiglio, entouré des artistes d’Opér’Azur, redécouvrez l’un des opéras les plus célèbres au monde dans une version vivante, mise en scène et costumée, pensée pour retrouver toute l’intensité théâtrale de l’œuvre.",
-   "popularite": null,
-   "disponibilite": "en_vente",
-   "source_site": "sortir06.fr",
-   "source_auto": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "Carmen",
-   "start": "2027-01-23T18:30:00.000Z",
-   "end": "2027-01-23T23:59:00.000Z",
-   "venue": "Église Holy Trinity",
-   "city": "Cannes",
-   "address": "2 avenue Branly 06400 Cannes",
-   "url": "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-   "image": "https://www.sortir06.fr/wp-content/uploads/2026/12/carmen.webp",
-   "price": 20,
-   "tags": [],
-   "description": "Carmen en scène — Le chef-d’œuvre de Bizet s’invite à Cannes. Sous la direction artistique de Guy Bonfiglio, entouré des artistes d’Opér’Azur, redécouvrez l’un des opéras les plus célèbres au monde dans une version vivante, mise en scène et costumée, pensée pour retrouver toute l’intensité théâtrale de l’œuvre.",
-   "popularite": null,
-   "disponibilite": "en_vente",
-   "source_site": "sortir06.fr",
-   "source_auto": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
    "name": "The Riviera Skate Balade - Gratuit",
    "start": "2026-12-18T18:00:00.000Z",
    "end": "2026-12-18T19:30:00.000Z",
@@ -361,10 +323,10 @@
    "soirees": 16
   },
   "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": {
-   "soirees": 1
+   "soirees": 0
   },
   "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": {
-   "soirees": 1
+   "soirees": 0
   },
   "https://my.weezevent.com/the-riviera-skate-balade": {
    "soirees": 1

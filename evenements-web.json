@@ -7,6 +7,103 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Dieze System – Techno Night",
+      "start": "2027-01-08T23:00:00.000Z",
+      "venue": "Dieze Warehouse",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg-BeKHjR_v/",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/954374542_18452174842179396_4665054518095715246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m7XBw4yEaycQ7kNvwG7mE3i&_nc_oc=AdrQGmA697AeoRYV9VmhK-D_LkX0S0WphtKg52TMoHUdvOMRYWQFxZDtHn0_Aw1KRvQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=huUTe6a7W0yHVOIhf4tf7A&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXwg6yqlFRpwtrV-I_cu1TeAytq58Dp2YEYR89DujkpfA&oe=6B281A02",
+      "price": 15,
+      "tags": [
+        "techno"
+      ],
+      "description": "Le Dieze System revient pour une soirée dédiée à la tekno. En tête d’affiche, KEFLAT 23 vous emmène dans l’univers underground avec kicks puissants et basses saturées. Le line‑up complet inclut 404ctrl.wav, maya_gora__, Melio Tek et saimon__909. L’ambiance est sombre, intense et réservée aux amateurs de techno. L’entrée est de 15 € avec consommation, et la soirée se déroule à partir de minuit jusqu’à 6 h du matin.",
+      "public_cible": 0.8,
+      "confiance": 0.6,
+      "buzz": 0.5,
+      "buzz_raison": "Line‑up de DJs underground connus, lieu réputé pour la techno.",
+      "accroche": "Une nuit de techno pure au Dieze Warehouse, 00h-06h.",
+      "instagram": [
+        "diezewarehouse",
+        "melio.tek"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dg-BeKHjR_v/",
+      "lien_verifie": "https://www.instagram.com/p/Dg-BeKHjR_v/"
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Afro Experience – Boka Club",
+      "start": "2026-12-17T23:00:00.000Z",
+      "venue": "Boka Club",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg_CELKsC0M/",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/954128118_18154106296552654_4642703459774356315_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iqpR8BaFzDoQ7kNvwGMrlYL&_nc_oc=Adrcjsn5e4nbiW_Ih7lmYSpnItFy-YQxxVpuHEIQN2MJ9anFtVl_mZmpMew3fFNUssw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Bw3JmZbLJ2v6ngSRIG4PtQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVvgDBd2yk_gdu13kTJYswdctCxVJ_KyGdMWprjidJuCg&oe=6B282603",
+      "price": 10,
+      "tags": [
+        "afro"
+      ],
+      "description": "Le 18 décembre, Boka Club accueille une soirée afro avec DJ Ti Maestro et DJ Mitch. La nuit s’étend de minuit à 5 h, avec une entrée de 10 € incluant consommation. L’ambiance est festive, idéale pour les jeunes qui aiment les rythmes afro et les soirées à thème.",
+      "public_cible": 0.9,
+      "confiance": 0.7,
+      "buzz": 0.4,
+      "buzz_raison": "Club réputé, line‑up d’Afro DJs connus, soirée à thème.",
+      "accroche": "Nuit afro à Boka Club, DJ Ti Maestro et DJ Mitch.",
+      "instagram": [
+        "_boka_officiel_"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dg_CELKsC0M/",
+      "lien_verifie": "https://www.instagram.com/p/Dg_CELKsC0M/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram",
+      "name": "Je Dis Techno - Dernier Before & Full Night",
+      "start": "2026-12-17T21:00:00.000Z",
+      "venue": "L'Antre / Kosma",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg-qX-LATUm/",
+      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958155206_18080400680766120_3007016209477649754_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e0D9-uzrK3wQ7kNvwFzmIVe&_nc_oc=AdrDRuf5KIEXwIARevVAgxPkd0DbQXlnKzgQJmV7OeNNRpE7PsWiRTvdO4yXVw_DMTI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=AFTcWZKGRUqz2OEQgWEfxg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWrAbCAVRz29Lv-koDqh3cJm-9qNpDawTVg93hz-3bEzA&oe=6B28295E",
+      "price": 5,
+      "tags": [
+        "techno",
+        "hard techno",
+        "rave",
+        "Hard techno",
+        "Rave"
+      ],
+      "description": "Ce jeudi 17 début décembre, L’Antre te propose JE‑DIS‑TECHNO, un before hard techno / rave qui démarre à 21 h. Le club du Vieux‑Nice, climatisé et équipé d’un son Martin Audio, te promet une ambiance puissante. Le ticket avant ? 5 €, vestiaire inclus, et le premier shot offert si tu passes en after. Dress‑code : viens comme tu es, prêt à vibrer jusqu’au bout de la nuit.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.6,
+      "buzz_raison": "Événement de clôture d'une série de soirées populaires, mais sans information sur la billetterie ou l'affluence spécifique.",
+      "accroche": "Dernier BEFORE à L'Antre suivi d'une FULL NIGHT au Kosma avec Insolente, Setka et ZEP.",
+      "instagram": [
+        "je_dis_techno_nice",
+        "lantretechno"
+      ],
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram (lantretechno)",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwGfegLD&_nc_oc=AdqcM9oF5BJgktwQbffrkyW3NbEQL33H7jCJlWRGVQTJ0sbCqMc5OzygSy_qWEZUumk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uIEolzOJQlp7Bij8RPKvBg&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwEOK59R&_nc_oc=AdqsRYX7R7MBBJY4qWPl_gXzu3ibGnqsakjZ8PUJ01IVGIz4ey6FIgJaWy6QvDORuDg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tyDS9fNj666c0KjDmd3CkA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUX-ivsDe0falbsWrfamyRZ6fR089FCqfqt9FutmE1Ceg&oe=6B25875B"
+      ],
+      "url_verifiee": "https://www.instagram.com/p/Dg-qX-LATUm/",
+      "lien_verifie": "https://www.instagram.com/p/Dg5ZbA6EeIx/"
+    },
+    {
+      "source": "web",
       "source_site": "Instagram (highclubnice)",
       "name": "Soirée étudiante BDE Massena",
       "start": "2026-12-16T23:00:00.000Z",
@@ -220,45 +317,6 @@
         "https://www.panda-events.com/agenda/"
       ],
       "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram (lantretechno)",
-      "name": "JE-DIS-TECHNO – Hard Techno / Rave",
-      "start": "2026-12-17T20:00:00.000Z",
-      "venue": "L’Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg5ZbA6EeIx/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwEOK59R&_nc_oc=AdqsRYX7R7MBBJY4qWPl_gXzu3ibGnqsakjZ8PUJ01IVGIz4ey6FIgJaWy6QvDORuDg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tyDS9fNj666c0KjDmd3CkA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUX-ivsDe0falbsWrfamyRZ6fR089FCqfqt9FutmE1Ceg&oe=6B25875B",
-      "price": 5,
-      "tags": [
-        "hard techno",
-        "rave",
-        "Hard techno",
-        "Rave"
-      ],
-      "description": "Ce jeudi 17 début décembre, L’Antre te propose JE‑DIS‑TECHNO, un before hard techno / rave qui démarre à 21 h. Le club du Vieux‑Nice, climatisé et équipé d’un son Martin Audio, te promet une ambiance puissante. Le ticket avant ? 5 €, vestiaire inclus, et le premier shot offert si tu passes en after. Dress‑code : viens comme tu es, prêt à vibrer jusqu’au bout de la nuit.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Première soirée hard techno de la saison, avant‑after double format, bonne visibilité Instagram.",
-      "accroche": "Hard techno et rave à L’Antre pour clôturer la semaine 3 de décembre !",
-      "instagram": [
-        "lantretechno"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram (lantretechno)",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwGfegLD&_nc_oc=AdqcM9oF5BJgktwQbffrkyW3NbEQL33H7jCJlWRGVQTJ0sbCqMc5OzygSy_qWEZUumk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uIEolzOJQlp7Bij8RPKvBg&_nc_ct=FQQ1Ciw8FQoVAgAAAA"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/Dg5ZbA6EeIx/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5ZbA6EeIx/"
     },
     {
       "source": "web",
@@ -3369,36 +3427,6 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "Naya Cannes Night",
-      "start": "2026-12-15T23:00:00.000Z",
-      "venue": "Naya Club Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dfu1NcdEYA8/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/902440821_18019706546975157_2530539391866746462_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V0Ahj4wk_lEQ7kNvwFhsKLz&_nc_oc=AdqiVtmkwOvPJDZYncPCRRy5GsrbS8gzUTLPWpYOZXAyHaRg-p1KdN-xEVZocd_ThyI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iejl43GiEmrKp-nycvK08Q&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQ58MaZpdVaV9wHhetutVccf2KDJcx6hiCaERwWd_Fofg&oe=6B06046D",
-      "price": null,
-      "tags": [
-        "house",
-        "techno"
-      ],
-      "description": "Le samedi 17 décembre, la programmation électro‑house/techno continue à Naya Club. Adresse : 15 Rue des Frères Pradignac, Cannes. Horaires : 00 h–05 h. Réserve ta table, entrée libre, dress‑code chic‑décontracté. Idéal pour les jeunes qui veulent profiter de la soirée de Noël.",
-      "public_cible": 0.95,
-      "confiance": 0.8,
-      "buzz": 0.6,
-      "buzz_raison": "Régularité, visibilité Instagram, période festive.",
-      "accroche": "Naya Cannes reprend le feu le vendredi 16 dec, soirée jusqu’à 5 h.",
-      "instagram": [
-        "nayaclubcannes"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Dfu1NcdEYA8/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "Coachellito & Le Blanchon Auron 1600 - Opening Edition",
       "start": "2026-12-19T13:30:00.000Z",
@@ -4451,33 +4479,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Soirée Ti‑Punch",
-      "start": "2026-12-15T19:00:00.000Z",
-      "venue": "La Cale Sèche",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958838321_18476458039186229_4821510721637642426_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6mg13bYb9ccQ7kNvwGsAYie&_nc_oc=AdpgI7C3lv84qNdBUVU0QNfkZYWzz9ixEFvuFj7laa-sOwQ8qRAuaFaLOhhCC8tpPaU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6vh-f8nA0O4I9LKXj04Zdg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXCoygTiURO6htRzxJEw_z7G5mX8130aMXtXK2yxw8cQ&oe=6B271C32",
-      "price": null,
-      "tags": [
-        "house",
-        "tropical"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Ti‑Punch toute la nuit pour bien commencer les fêtes.",
-      "instagram": [
-        "lacalesechetoulon"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg8Rx-noYYu/",
-      "lien_verifie": "https://www.instagram.com/p/Dg8Rx-noYYu/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Bouteilles de planteur à 15 €",
       "start": "2026-12-16T19:00:00.000Z",
       "venue": "La Cale Sèche",
@@ -4694,6 +4695,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-15T20:18:39.045Z",
-  "echec_web": "2026-12-15T20:18:39.045Z"
+  "maj_instagram": "2026-12-16T07:16:58.592Z",
+  "echec_web": "2026-12-16T07:16:58.592Z"
 }
