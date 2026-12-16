@@ -49,5 +49,5 @@ test('boucle d urgence sans limite de tours, relance immédiate du passage, nouv
   assert.match(src, /res = await examiner\(nouveaux\)/);
   const wf = readFileSync(new URL('../.github/workflows/teufy-instagram.yml', import.meta.url), 'utf8');
   assert.match(wf, /hashFiles\('out\/relancer-comite'\)/);
-  assert.match(wf, /gh workflow run teufy-instagram\.yml[^\n]*quoi="horaire \(relance/);
+  assert.match(wf, /gh workflow run teufy-instagram\.yml[^\n]*quoi="horaire \(déclencheur externe/);
 });

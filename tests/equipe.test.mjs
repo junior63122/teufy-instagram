@@ -41,7 +41,8 @@ test('comité : responsables, journaliste et DA toujours ; panel élargi pour un
 test('le comité voit d’où vient chaque fait (fiche lue ou recherche web)', () => {
   const d = dossierPost({ ...post, soirees: [{ name: 'Soirée web', styles_web: true, tags: ['house'], start: '2026-12-12T21:00:00Z' }] });
   assert.deepEqual(d.soirees[0].styles_sur_la_fiche, []);
-  assert.equal(d.soirees[0].fiche_lue, false);
+  assert.equal(d.soirees[0].styles_confirmes_par_la_source, false);
+  assert.equal('fiche_lue' in d.soirees[0], false); // 16/12/2026 : lu « fiche non lue » par le comité, quatre refus de suite
 });
 
 test('décision : validé seulement si faits vérifiés, rédaction en chef et direction d’accord', async () => {

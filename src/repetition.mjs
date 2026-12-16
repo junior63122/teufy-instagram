@@ -16,3 +16,7 @@ export function dejaMontree(e, hist = [], now = new Date(), jours = JOURS) {
   const vues = soireesMontrees(hist, now, jours);
   return cles(e).some((k) => vues.has(k));
 }
+
+// Lieu non confirmé par la source (recherche web : « Nice (lieu à confirmer) ») : jamais dans un post Instagram (le site garde la soirée).
+// 16/12/2026 : le comité a refusé quatre posts de suite, dont un pour « Nice (lieu à confirmer) ».
+export const lieuAConfirmer = (e = {}) => /(?:^|[\s(])(?:[àa]|lieu (?:exact )?)\s*(?:confirmer|d[ée]finir|pr[ée]ciser)(?![a-z])|\bTBA\b|\bsecret location\b/i.test(`${e.venue || ''} ${e.lieu || ''}`);
