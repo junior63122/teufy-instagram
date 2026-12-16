@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-bal-feerique-de-noel-le-bal-des-fous-2026-12-27@teufy
+DTSTAMP:20261216T221509Z
+DTSTART:20261227T150000Z
+DTEND:20261227T224500Z
+SUMMARY:Le Bal Féérique de Noël (Le Bal des Fous)
+LOCATION:Palais des Festivals (Salon des Ambassadeurs)\, Palais des Festiva
+ ls\, entrée boulevard de la Croisette côté Casino\, 06400 Cannes
+DESCRIPTION:L'édition de Noël du Bal des Fous au Palais des Festivals de 
+ Cannes\, dimanche 27 décembre de 16 h à 23 h 45 : pass 30 € en arrivan
+ t avant 18 h\, 40 € ensuite.\nInfos : https://my.wilout-online.com/6770e
+ 73503df45051c1a37c3fa88db34/s\nVia Teufy @teufy_official
+URL:https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Le Bal Féérique de Noël (Le Bal des Fous)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Le Bal Féérique de Noël (Le Bal des Fous)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

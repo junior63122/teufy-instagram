@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:catchy-peril-bruit-bleu-baby-sharon-creamy-g-geiste-audition-2027-01-22
+ @teufy
+DTSTAMP:20261216T221509Z
+DTSTART:20270122T190000Z
+DTEND:20270123T000000Z
+SUMMARY:Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G + Geiste – Aud
+ itions iNOUïS 2027
+LOCATION:Le Live\, Toulon
+DESCRIPTION:Infos : https://tandem83.com/evenement/inouis_2027_des_printemp
+ s_de_bourges_credit_mutuel-le_pam-le_live-toulon-concerts-2027/\nVia Teufy
+  @teufy_official
+URL:https://tandem83.com/evenement/inouis_2027_des_printemps_de_bourges_cre
+ dit_mutuel-le_pam-le_live-toulon-concerts-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G + G
+ eiste – Auditions iNOUïS 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G +
+  Geiste – Auditions iNOUïS 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

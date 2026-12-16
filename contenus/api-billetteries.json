@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T14:21:04.831Z",
+ "maj": "2026-12-16T22:10:41.695Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -17,23 +17,6 @@
    "popularite": null,
    "pays": "FR",
    "organisateur": "Condé Toulouse"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Concert à Nice : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli, Monti,",
-   "start": "2026-12-16T19:00:00.000Z",
-   "end": "2026-12-16T20:15:00.000Z",
-   "venue": "Théâtre Francis Gag",
-   "city": "Nice",
-   "address": "4 Rue de la Croix, 06300 Nice",
-   "url": "https://www.eventbrite.fr/e/concert-a-nice-tchaikovsky-williams-vivaldi-pachelbel-corelli-monti-tickets-2003962756550",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196675920%2F465876791261%2F1%2Foriginal.20261027-122551?auto=format%2Ccompress&q=75&sharp=10&s=f611ebd8055ebdb3a039a60630638399",
-   "price": 27.84,
-   "tags": [],
-   "description": "Concert de Noël à Nice avec Musicâme France : vivez un moment musical magique entre grands classiques et mélodies de Noël.",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Musicâme France"
   },
   {
    "source": "eventbrite",
@@ -430,7 +413,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 25
+   "evenements": 24
   },
   {
    "source": "ticketmaster-api",
