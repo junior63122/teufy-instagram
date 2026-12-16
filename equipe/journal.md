@@ -81,3 +81,7 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 - 2026-12-16 17:50 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre--choix2 refuse 0.5)
 - 2026-12-16 18:20 UTC · libre--choix3 « Les soirées du Nouvel An sur la Côte » : **refuse** (pour 0, à corriger 7, contre 11) · faits non vérifiés : Soirée 3 (Platurne) : la légende écrit « Platurne – New Year Blast » alors que le nom de la fiche est « Platurne – New Year Techno Blast ». Le mot « Techno » est retiré, ce qui ne correspond pas au champ nom de la fiche. · equipe/comites/2026-12-16-libre--choix3.json
 - 2026-12-16 18:20 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre--choix3 refuse -0.417)
+
+## Questions tranchées par le comité, 2026-12-16 18:44 (avis simulés)
+
+- concerts-assis-agenda : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
