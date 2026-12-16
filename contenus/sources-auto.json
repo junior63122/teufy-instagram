@@ -1251,9 +1251,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-16T01:16:10.675Z",
-   "soirees": 16,
-   "raison": "16 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-16T16:01:51.638Z",
+   "soirees": 15,
+   "raison": "15 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1287,7 +1287,7 @@
      "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
     }
    ],
-   "soirees_publiees": 15,
+   "soirees_publiees": 14,
    "activee_le": "2026-12-11"
   },
   {
@@ -2858,24 +2858,18 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-16T01:16:10.675Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-16T16:01:51.638Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
    "pages": [
+    "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
-    "https://www.sortir06.fr/agenda/par-mois/du-18-decembre-au-10-janvier-2027-reves-de-cirque-museum/"
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Carmen",
-     "debut": "2027-01-23T18:30:00.000Z",
-     "lieu": "Église Holy Trinity, Cannes"
-    }
-   ],
-   "soirees_publiees": 1,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-12"
   },
   {
@@ -2912,24 +2906,18 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-16T01:16:10.675Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-16T16:01:51.638Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
    "pages": [
+    "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
-    "https://www.sortir06.fr/agenda/par-mois/samedi-12-decembre-2026-noel-des-artisans/"
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Carmen",
-     "debut": "2027-01-23T18:30:00.000Z",
-     "lieu": "Église Holy Trinity, Cannes"
-    }
-   ],
-   "soirees_publiees": 1,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-12"
   },
   {
@@ -3009,20 +2997,17 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-16T01:16:10.675Z",
-   "soirees": 1,
-   "raison": "1 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-16T16:01:51.638Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "The Riviera Skate Balade - Gratuit",
-     "debut": "2026-12-18T18:00:00.000Z",
-     "lieu": "Gare du Sud"
-    }
-   ],
-   "soirees_publiees": 1,
-   "activee_le": "2026-12-12"
+   "exemples": [],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-12",
+   "pages": [
+    "https://my.weezevent.com/the-riviera-skate-balade"
+   ]
   },
   {
    "url": "https://lecannet-tourisme.fr/",
@@ -3474,11 +3459,20 @@
    "rejetees": 14,
    "a_retester": 0,
    "soirees_en_plus": 19
+  },
+  {
+   "le": "2026-12-16T16:01:51.638Z",
+   "testes": 4,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 15
   }
  ],
  "tour": 151,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-16T01:16:10.675Z",
+ "maj": "2026-12-16T16:01:51.638Z",
  "resume": {
   "actives": 4,
   "rejetees": 142,

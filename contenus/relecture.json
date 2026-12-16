@@ -949,9 +949,9 @@
    "jour": "2026-12-19",
    "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
    "lieu": "Quai Charles de Gaulle, Bandol",
-   "relu_le": "2026-12-13T07:14:23.282Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-16T16:02:10.704Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "prix"
    ],
@@ -1352,9 +1352,7 @@
    "relu_le": "2026-12-14T22:46:34.707Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "affiche"
-   ],
+   "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -1582,6 +1580,73 @@
    ],
    "statut": "source_illisible",
    "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg-qx-latum#2026-12-17": {
+   "nom": "Je Dis Techno - Dernier Before & Full Night",
+   "jour": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dg-qX-LATUm/",
+   "lieu": "L'Antre / Kosma, Nice",
+   "relu_le": "2026-12-16T16:02:10.704Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg_celksc0m#2026-12-18": {
+   "nom": "Afro Experience",
+   "jour": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dg_CELKsC0M/",
+   "lieu": "Boka Club, Toulon",
+   "relu_le": "2026-12-16T16:02:10.704Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/venues/je-dis-techno#2026-12-26": {
+   "nom": "MANSORY MUZIK",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/venues/je-dis-techno",
+   "lieu": "L'Antre, Nice",
+   "relu_le": "2026-12-16T16:02:10.704Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
     "date": "source_illisible",
     "heure": "source_illisible",
@@ -2516,15 +2581,15 @@
    }
   }
  },
- "tour": 271,
+ "tour": 275,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-16T01:16:55.311Z",
+ "maj": "2026-12-16T16:02:10.704Z",
  "resume": {
-  "soirees_a_venir": 68,
-  "relues_ce_passage": 16,
+  "soirees_a_venir": 69,
+  "relues_ce_passage": 4,
   "soirees": {
    "confirmee": 17,
-   "source_illisible": 53,
+   "source_illisible": 56,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -2534,10 +2599,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 28,
-   "affiche": 29,
+   "prix": 27,
+   "affiche": 27,
    "billetterie": 34,
-   "heure": 6
+   "heure": 7
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -2582,15 +2647,6 @@
    "manque": [
     "prix",
     "affiche"
-   ]
-  },
-  {
-   "nom": "La Jam Session",
-   "jour": "2026-12-17",
-   "lieu": "Zitto Speakeasy, Nice",
-   "manque": [
-    "prix",
-    "billetterie"
    ]
   },
   {
@@ -2645,9 +2701,9 @@
    ]
   },
   {
-   "nom": "JE-DIS-TECHNO – Hard Techno / Rave",
+   "nom": "Je Dis Techno - Dernier Before & Full Night",
    "jour": "2026-12-17",
-   "lieu": "L'Antre, Nice",
+   "lieu": "L'Antre / Kosma, Nice",
    "manque": [
     "billetterie"
    ]
@@ -2660,14 +2716,6 @@
     "heure",
     "prix",
     "billetterie"
-   ]
-  },
-  {
-   "nom": "The Riviera Skate Balade - Gratuit",
-   "jour": "2026-12-18",
-   "lieu": "Gare du Sud",
-   "manque": [
-    "affiche"
    ]
   },
   {
@@ -2724,7 +2772,7 @@
    ]
   },
   {
-   "nom": "Le Dix‑Huit – Rap & Pop‑Rock Night",
+   "nom": "Le Môme & Adamé",
    "jour": "2026-12-18",
    "lieu": "Le Dix‑Huit, Nice",
    "manque": [
@@ -2773,6 +2821,15 @@
    "lieu": "High Club, Nice",
    "manque": [
     "heure"
+   ]
+  },
+  {
+   "nom": "Afro Experience",
+   "jour": "2026-12-18",
+   "lieu": "Boka Club, Toulon",
+   "manque": [
+    "heure",
+    "billetterie"
    ]
   },
   {
@@ -2870,14 +2927,6 @@
    "nom": "Les Bonnes Franquettes - Christmas",
    "jour": "2026-12-19",
    "lieu": "La Séguinière, Valbonne",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "DÏDJØK – House / Tech‑House / Techno",
-   "jour": "2026-12-19",
-   "lieu": "L'Antre, Nice",
    "manque": [
     "affiche"
    ]
