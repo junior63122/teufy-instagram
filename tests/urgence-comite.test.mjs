@@ -40,9 +40,14 @@ test('le comité voit les corrections demandées au tour précédent', () => {
   assert.equal('corrections_demandees_au_tour_precedent' in dossierPost({ type: 'bonplan', legende: 'x' }, { relecture: {} }), false);
 });
 
-test('boucle d urgence branchée dans le choix du comité (15 min, nouveau post et post corrigé)', () => {
+test('boucle d urgence sans limite de tours, relance immédiate du passage, nouveau post et post corrigé', () => {
   const src = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
-  assert.match(src, /urgence_minutes \?\? 15/);
+  assert.match(src, /!res\.gagnant && Date\.now\(\) < finPassage/);
+  assert.match(src, /relancer-comite/);
+  assert.doesNotMatch(src, /urgence_tours/);
   assert.match(src, /reviserLegende\(c\.pub, r\.corrections/);
   assert.match(src, /res = await examiner\(nouveaux\)/);
+  const wf = readFileSync(new URL('../.github/workflows/teufy-instagram.yml', import.meta.url), 'utf8');
+  assert.match(wf, /hashFiles\('out\/relancer-comite'\)/);
+  assert.match(wf, /gh workflow run teufy-instagram\.yml[^\n]*quoi="horaire \(relance/);
 });

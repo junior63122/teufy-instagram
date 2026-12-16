@@ -53,8 +53,13 @@ test('décision : validé seulement si faits vérifiés, rédaction en chef et d
   assert.match(faux.motif, /faits non vérifiés.*Techno & House/);
   const redac = await deliberer(post, { effectif: effectif(), ia: iaSimulee({ decision: (id) => (lireEffectif().membres.find((m) => m.id === id)?.poste === 'Rédaction en chef' ? { decision: 'refuse', motif: 'prix non sourcé', corrections: [] } : null) }) });
   assert.equal(redac.decision, 'refuse');
+  // 16/12/2026 (directeur : « le comité doit être logique ») : une majorité contre ne bloque plus seule ; la direction, qui voit
+  // les votes, ne refuse que pour une raison bloquante (et ce refus bloque toujours).
   const contre = await deliberer(post, { effectif: effectif(), ia: iaSimulee({ verdict: 'refuser' }) });
-  assert.equal(contre.decision, 'refuse');
+  assert.equal(contre.decision, 'valide');
+  const direction = await deliberer(post, { effectif: effectif(), ia: iaSimulee({ decision: (id) => (lireEffectif().membres.find((m) => m.id === id)?.poste === 'Direction marketing' ? { decision: 'refuse', motif: 'alcool mis en avant', corrections: [] } : null) }) });
+  assert.equal(direction.decision, 'refuse');
+  assert.match(direction.motif, /direction marketing : alcool/);
   const panne = await deliberer(post, { effectif: effectif(), ia: iaSimulee({ panne: true }) });
   assert.equal(panne.decision, 'absent', 'comité impossible à réunir : jamais pris pour une validation');
 });

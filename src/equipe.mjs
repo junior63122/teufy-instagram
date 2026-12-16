@@ -115,14 +115,15 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
   // 4. Rédaction en chef (faits) puis direction marketing (décision).
   const resume = `Post :\n${dossier}\n\nVérification des faits : ${JSON.stringify(faits)}\nVotes après débat : ${JSON.stringify(compte)}\nAvis : ${JSON.stringify(valides.map(({ nom, poste, note, verdict, arguments: a }) => ({ nom, poste, note, verdict, arguments: a })))}\nRépliques : ${JSON.stringify(debat.repliques || [])}`;
   const redac = await demander(c.redac, `${resume}\n\nTu es responsable de l'exactitude : refuse si un seul fait n'est pas sur la fiche. Sinon valide. Donne le motif et les corrections exigées.`, SCHEMA_DECISION);
-  const finale = await demander(c.decideur, `${resume}\n\nDécision de la rédaction en chef : ${JSON.stringify(redac)}\n\nTu décides si le post est publié. Refuse s'il ne passe pas le test des 15 000 personnes, si la majorité le refuse avec de bons arguments, ou si la rédaction en chef refuse. Donne le motif et les corrections.`, SCHEMA_DECISION);
+  const finale = await demander(c.decideur, `${resume}\n\nDécision de la rédaction en chef : ${JSON.stringify(redac)}\n\nTu décides si le post est publié. Sois logique (directeur, 16/12/2026 : « le comité doit être logique, il ne peut pas ne vouloir d'aucun post ») : tu ne refuses que pour une raison bloquante, à citer précisément : un fait faux ou absent de la fiche, la rédaction en chef qui refuse, une règle du directeur enfreinte (emoji, fausse rareté, alcool mis en avant, compte non vérifié tagué, sujet qui ne donne pas envie au point de nuire à Teufy). Une question de goût, d'accroche ou de mise en forme n'est pas un refus : tu valides et tu écris ces améliorations dans les corrections, elles seront appliquées avant la publication.`, SCHEMA_DECISION);
   const manque = [faits, redac, finale].some((x) => x.erreur) || valides.length < Math.ceil(membres.length / 2);
   let decision = 'valide', motif = finale.motif || '';
   if (manque) { decision = 'absent'; motif = 'comité impossible à réunir (IA indisponible ou réponses invalides)'; }
   else if (faits.faits_ok !== true || (faits.erreurs || []).length) { decision = 'refuse'; motif = `faits non vérifiés : ${(faits.erreurs || []).join(' ; ') || 'vérification négative'}`; }
   else if (redac.decision !== 'valide') { decision = 'refuse'; motif = `rédaction en chef : ${redac.motif}`; }
   else if (finale.decision !== 'valide') { decision = 'refuse'; motif = `direction marketing : ${finale.motif}`; }
-  else if (compte.refuser > compte.publier + compte.corriger) { decision = 'refuse'; motif = `majorité de l'équipe contre (${compte.refuser} refus)`; }
+  // 16/12/2026 (directeur : « le comité doit être logique ») : une majorité contre ne bloque plus seule ; la direction, qui voit les
+  // votes et les arguments, ne refuse que pour une raison bloquante.
   return { decision, motif, le: now.toISOString(), important: c.important, votes: compte, faits, redaction: redac, direction: finale, avis, debat: debat.repliques || [],
     comite: { decideur: c.decideur.id, redac: c.redac.id, da: c.da?.id, verificateur: c.verificateur.id, graphiste: c.graphiste?.id, panel: c.panel.map((m) => m.id) } };
 }

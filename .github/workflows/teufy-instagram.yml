@@ -332,6 +332,18 @@ jobs:
           git commit -m "Teufy : réunion de l'équipe marketing [skip ci]"
           git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
+      - name: Comité sans post approuvé - nouveau passage relancé tout de suite (pas d'attente de l'heure suivante)
+        # 16/12/2026 (directeur : « tant qu'il valide pas, ça doit continuer ! ») : la boucle d'urgence du comité a duré tout le
+        # passage sans post approuvé ; un nouveau passage automatique repart aussitôt (il attend la fin de celui-ci, même file).
+        if: always() && (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire')) && hashFiles('out/relancer-comite') != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(TZ=Europe/Paris date +%H%M)
+          if [ "$H" -ge 2130 ] || [ "$H" -lt 1000 ]; then echo "Plus de publication possible aujourd'hui (après 21 h 30 à Paris) : pas de relance."; exit 0; fi
+          gh workflow run teufy-instagram.yml -R "$GITHUB_REPOSITORY" --ref main -f quoi="horaire (relance : comité sans post approuvé)" && echo "Nouveau passage relancé : $(cat out/relancer-comite)"
+
       - name: Alerte - tests en échec (signalé après les publications)
         if: always() && steps.tests.outcome == 'failure'
         run: |

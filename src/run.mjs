@@ -39,6 +39,7 @@ const val = (n) => flag(n)?.split('=').slice(1).join('=');
 const [cible = 'auto', etape = 'tout'] = args.filter((a) => !a.startsWith('--'));
 const DRY = !!flag('dry-run') || process.env.DRY_RUN === 'true' || cible === 'mois';
 const NOW = val('now') ? new Date(val('now')) : new Date();
+const DEBUT_PASSAGE = Date.now(); // 16/12/2026 : limite de la boucle d'urgence du comité (fin du passage)
 const MEDIA_DIR = path.join(ROOT, 'media');
 const HIST_FILE = path.join(ROOT, 'historique.json');
 
@@ -314,7 +315,7 @@ if (cible === 'planning') { const p = await ecrirePlanningInstagram(); for (cons
 
 // Échéance de la préparation (03/12/2026) : les passages de 15 h 07 et 16 h 07 ont tourné 110 min (coupés par GitHub,
 // aucun post). Passé ce délai, plus aucun appel d'IA n'est lancé : la préparation finit sans IA et le post sort.
-if (etape === 'preparer') (await import('./llm.mjs')).plafondGlobalIA(Date.now() + (Number(process.env.PREP_BUDGET_MIN) || 35) * 60e3);
+if (etape === 'preparer') (await import('./llm.mjs')).plafondGlobalIA(Date.now() + (Number(process.env.PREP_BUDGET_MIN) || 80) * 60e3);
 
 if (cible === 'auto') {
   const s = slotDuMoment();
@@ -566,12 +567,23 @@ async function choisirParComite(j, id) {
     // Urgence (directeur, 16/12/2026 : « si le comité ne valide pas un post, ça doit être une urgence ; il faut ultra rapidement un
     // autre post avec les modifs, pour qu'en 10-15 min au plus il valide le post ») : dans le même passage, les posts refusés sont
     // corrigés selon les corrections exigées (légende réécrite, aucun fait ajouté) et un format pas encore présenté est préparé ;
-    // le comité les réexamine aussitôt, jusqu'à un post approuvé ou la fin du délai (config.equipe.urgence_minutes, 15).
-    const U = config.equipe || {}, t0 = Date.now(), delai = Number(U.urgence_minutes ?? 15) * 60e3, tours = Number(U.urgence_tours ?? 3);
+    // le comité les réexamine aussitôt, sans limite de tours (directeur, 16/12/2026 : « tant qu'il valide pas ça doit continuer »).
+    // 16/12/2026, le même jour (directeur : « tant qu'il valide pas, ça doit continuer ! ») : plus de nombre de tours ; la boucle
+    // tourne jusqu'à un post approuvé, dans la limite du temps du passage (URGENCE_FIN_MIN après le début du passage). Si le temps
+    // manque, un nouveau passage est relancé aussitôt (fichier out/relancer-comite, lu par le workflow), sans attendre l'heure suivante.
+    const U = config.equipe || {}, t0 = Date.now(), finPassage = DEBUT_PASSAGE + (Number(process.env.URGENCE_FIN_MIN) || Number(U.urgence_fin_passage_min) || 75) * 60e3;
     const { reviserLegende } = await import('./equipe-robot.mjs');
-    for (let tour = 1; !res.gagnant && tour <= tours && Date.now() - t0 < delai; tour++) {
+    const delai = finPassage - t0;
+    for (let tour = 1; !res.gagnant && Date.now() < finPassage; tour++) {
       const refuses = res.candidats.filter((r) => r.decision === 'refuse').sort((a, b) => (b.voix || 0) - (a.voix || 0)); // les mieux notés d'abord
-      if (!refuses.length && res.candidats.every((r) => r.decision === 'absent')) { console.error(`::warning::[${id}] urgence : comité impossible à réunir (IA), pas de nouveau tour.`); break; }
+      if (!refuses.length && res.candidats.every((r) => r.decision === 'absent')) {
+        // Comité impossible à réunir (IA saturée) : courte pause, puis les mêmes posts sont réexaminés.
+        console.error(`::warning::[${id}] urgence (tour ${tour}) : comité impossible à réunir (IA), nouvel essai dans 60 s.`);
+        await new Promise((r) => setTimeout(r, 60e3));
+        const memes = candidats.filter((c) => res.candidats.some((r) => r.id === c.id));
+        res = await examiner(memes);
+        continue;
+      }
       console.error(`::warning::[${id}] URGENCE (tour ${tour}) : aucun post approuvé, corrections et nouveau post soumis au comité tout de suite.`);
       const nouveaux = [];
       for (const r of refuses.slice(0, 2)) {
@@ -607,6 +619,7 @@ async function choisirParComite(j, id) {
       res = await examiner(nouveaux);
       console.log(`[${id}] urgence tour ${tour} (${Math.round((Date.now() - t0) / 60e3)} min) : ${res.gagnant ? `« ${res.gagnant.id} » approuvé` : 'toujours aucun post approuvé'}.`);
     }
+    if (!res.gagnant) { try { mkdirSync(path.join(ROOT, 'out'), { recursive: true }); writeFileSync(path.join(ROOT, 'out', 'relancer-comite'), `${id}\n`); } catch { /* relance facultative */ } }
     if (!res.gagnant) throw new Error(`Comité marketing : aucun des ${candidats.length} posts approuvé (${res.candidats.map((c) => `${c.id} ${c.decision}`).join(', ')})`);
     const g = candidats.find((c) => c.id === res.gagnant.id);
     if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }
