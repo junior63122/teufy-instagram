@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.08.07",
+   "date": "2026-12-16",
+   "titre": "Retour et recherche fiables",
+   "public": [
+    "Le bouton Retour du téléphone ramène directement à la page d'avant après un lien du menu.",
+    "La recherche trouve aussi les artistes de chaque soirée, et les soirées renommées gardent leur lien."
+   ],
+   "notes": "Contrôle terrain du 16/12 (6 testeurs simulés) : titres repris du billet, fiches renommées redirigées, line-up dans la recherche, badge des favoris sans les soirées retirées, accords « 1 soirée », lieu de l'agenda sans doublon, logo de la page 404 par langue, fil d'Ariane, retour du menu (et correction d'une constante masquée qui bloquait le script en préproduction, puis d'une pagination cassée au retour au tri par date, en ligne de 14 h 29 à 15 h UTC environ). Rapport audits/terrain-2026-12-16.md."
+  },
+  {
    "numero": "2.08.06",
    "date": "2026-12-16",
    "titre": "Contenus protégés",
