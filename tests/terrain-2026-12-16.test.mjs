@@ -86,6 +86,9 @@ test('menu plein écran : revenir d une page suivie depuis le menu ne demande qu
   assert.match(app, /\[0\]\?\.type == 'back_forward' \? revenir\(\) : location\.hash == '#menu' && ouvrirMenu\(\);/);
   // le raccourci global PAS ne doit jamais être masqué par une constante locale (erreur « avant initialisation » du 16/12)
   assert.doesNotMatch(app, /\n\s+(?:const|let) PAS\b/);
+  // la pagination de l'agenda garde son pas numérique (20 ou 36) : jamais l'objet { passive: true }
+  assert.doesNotMatch(app, /limite \+?= PAS\b/);
+  assert.equal((app.match(/limite \+?= PAQ;/g) || []).length, 3);
 });
 
 test('page 404 : le logo renvoie vers l accueil de la langue', () => {

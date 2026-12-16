@@ -2643,7 +2643,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (etat.qBrut) document.querySelectorAll('.pcs-accueil').forEach((p) => { p.hidden = true; });
     const seuleVille = etat.ville.size && !etat.q && !etat.qBrut && etat.quand === 'tout' && etat.prix === 'tout' && etat.moment === 'tout' && !etat.style.size && !etat.acces.size;
     qsa('.pcs-accueil').forEach((p) => { if (!p.villes) return; if (seuleVille) p.hidden = !p.villes(etat.ville); else if (!etat.ville.size) p.villes(null); });
-    limite = PAS;
+    limite = PAQ;
     visibles = 0;
     // Panel tour 4 : « rap nice » montrait Roller Disco (tech house, « rap » seulement dans ses mots-clés cachés) en 2e. Panel tour 24 :
     // une soirée a TOUS ses styles (classement et texte affiché, jamais les mots-clés cachés) ; le genre affiché qui correspond passe
