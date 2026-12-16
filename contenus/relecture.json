@@ -1,28 +1,5 @@
 {
  "soirees": {
-  "https://instagram.com/p/dgrtqfuikd_#2026-12-13": {
-   "nom": "Ladies Night",
-   "jour": "2026-12-13",
-   "url": "https://www.instagram.com/p/DgrtQfuIKd_/",
-   "lieu": "Bull-Dog Pub Pompei, Nice",
-   "relu_le": "2026-12-11T13:27:39.584Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://eventbrite.com/e/billets-afterwork-06-nice-1990733174514#2026-12-16": {
    "nom": "AFTERWORK 06 - NICE",
    "jour": "2026-12-16",
@@ -700,25 +677,6 @@
    "details": {},
    "fiche_trouvee": false
   },
-  "https://eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-2005713708695#2026-12-13": {
-   "nom": "Karaoké aux Folies d'Edmonde",
-   "jour": "2026-12-13",
-   "url": "https://www.eventbrite.com/e/billets-karaoke-aux-folies-dedmonde-2005713708695",
-   "lieu": "Les Folies d'Edmonde, Nice",
-   "relu_le": "2026-12-11T22:01:14.624Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
   "https://my.weezevent.com/la-grande-vadrouille#2026-12-19": {
    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
    "jour": "2026-12-19",
@@ -773,9 +731,9 @@
    "jour": "2026-12-18",
    "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
    "lieu": "Mama Shelter Nice, Nice",
-   "relu_le": "2026-12-12T07:15:19.975Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
    "manquants": [
     "prix",
     "affiche",
@@ -797,34 +755,12 @@
    "jour": "2026-12-25",
    "url": "https://www.instagram.com/reel/DgnpDO5z1M0/",
    "lieu": "Honey Club, Antibes",
-   "relu_le": "2026-12-12T07:15:19.975Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "heure",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dg1t_qxdcxy#2026-12-13": {
-   "nom": "Réouverture du Calypso",
-   "jour": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg1t_QxDcXY/",
-   "lieu": "Calypso, Fréjus",
-   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relu_le": "2026-12-16T01:16:55.311Z",
    "relecteur": "Mélissa Ferrand (Relectrice)",
    "relecteur_id": "melissa-ferrand",
    "manquants": [
+    "heure",
+    "affiche",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -843,9 +779,9 @@
    "jour": "2026-12-17",
    "url": "https://nouvelle-vague.com/evenement/echoes-from-morocco/",
    "lieu": "Théâtre de Grasse, Grasse",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
    "manquants": [
     "prix",
     "affiche"
@@ -864,9 +800,9 @@
    "jour": "2026-12-18",
    "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
    "lieu": "Lou Mesclun, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "affiche"
    ],
@@ -885,9 +821,9 @@
    "jour": "2026-12-18",
    "url": "https://nouvelle-vague.com/evenement/david-sun/",
    "lieu": "Stockfish, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
    "manquants": [
     "prix",
     "affiche"
@@ -906,9 +842,9 @@
    "jour": "2026-12-18",
    "url": "https://nouvelle-vague.com/evenement/felix-radu-2/",
    "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "prix",
     "affiche"
@@ -927,9 +863,9 @@
    "jour": "2026-12-19",
    "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
    "lieu": "Black Box, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "affiche"
    ],
@@ -948,7 +884,7 @@
    "jour": "2026-12-25",
    "url": "https://www.instagram.com/reel/Dg0HMB2xgX8/",
    "lieu": "Mama Shelter Nice, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
+   "relu_le": "2026-12-16T01:16:55.311Z",
    "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
    "relecteur_id": "ines-carpentier",
    "manquants": [
@@ -971,9 +907,9 @@
    "jour": "2026-12-26",
    "url": "https://shotgun.live/events/dj-set-nico-pac",
    "lieu": "Mama Shelter Nice, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "affiche"
    ],
@@ -993,9 +929,9 @@
    "jour": "2026-12-26",
    "url": "https://shotgun.live/fr/events/x-mas-party-by-nightcore",
    "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-12T20:48:27.635Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
    "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
@@ -1517,6 +1453,143 @@
    },
    "details": {},
    "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dg8rx-noyyu#2026-12-16": {
+   "nom": "Bouteilles de planteur à 15 €",
+   "jour": "2026-12-16",
+   "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
+   "lieu": "La Cale Sèche, Toulon",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg8rx-noyyu#2026-12-19": {
+   "nom": "Matches foot & rugby",
+   "jour": "2026-12-19",
+   "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
+   "lieu": "La Cale Sèche, Toulon",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500#2026-12-19": {
+   "nom": "La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe",
+   "jour": "2026-12-19",
+   "url": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500",
+   "lieu": "Le Quartier du Poulpe, Nice",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dg8rx-noyyu#2026-12-20": {
+   "nom": "Blindtest de Noël + matches football",
+   "jour": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
+   "lieu": "La Cale Sèche, Toulon",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg9kdevod7v#2026-12-22": {
+   "nom": "Ladies Night",
+   "jour": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9kDevod7v/",
+   "lieu": "Bulldog Pub, Nice",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dg7wpu_tyj3#2026-12-25": {
+   "nom": "Soirée Noël DIVA",
+   "jour": "2026-12-25",
+   "url": "https://www.instagram.com/reel/Dg7wpu_tyJ3/",
+   "lieu": "DIVA restaurant, Nice",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2411,29 +2484,59 @@
     "date": "source_illisible",
     "lieu": "source_illisible"
    }
+  },
+  "actu|2026-12|romeo juliette revient au palais nikaïa du 17 au 19 mars 2028": {
+   "titre": "Romeo & Juliette revient au Palais Nikaïa du 17 au 19 mars 2028",
+   "source": "https://www.instagram.com/p/Dg7FLTdmJTA/",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
+  },
+  "actu|2026-12|dawn to dusk signal a v show à nice": {
+   "titre": "DAWN TO DUSK : le premier SIGNAL A/V SHOW en France débarque à Nice",
+   "source": "https://www.instagram.com/reel/Dg-hAp6guSF/",
+   "relu_le": "2026-12-16T01:16:55.311Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
   }
  },
- "tour": 253,
+ "tour": 271,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-15T07:14:36.737Z",
+ "maj": "2026-12-16T01:16:55.311Z",
  "resume": {
-  "soirees_a_venir": 62,
-  "relues_ce_passage": 0,
+  "soirees_a_venir": 68,
+  "relues_ce_passage": 16,
   "soirees": {
-   "source_illisible": 50,
    "confirmee": 17,
+   "source_illisible": 53,
    "non_confirmee": 2,
    "corrigee": 1
   },
   "actus": {
-   "source_illisible": 54,
+   "source_illisible": 56,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "prix": 24,
-   "affiche": 25,
-   "billetterie": 29,
+   "prix": 28,
+   "affiche": 29,
+   "billetterie": 34,
    "heure": 6
   },
   "relecteurs": [
@@ -2464,6 +2567,15 @@
    ]
   },
   {
+   "nom": "Bouteilles de planteur à 15 €",
+   "jour": "2026-12-16",
+   "lieu": "La Cale Sèche, Toulon",
+   "manque": [
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "« Echoes From Morocco »",
    "jour": "2026-12-17",
    "lieu": "Théâtre de Grasse, Grasse",
@@ -2473,19 +2585,19 @@
    ]
   },
   {
-   "nom": "Soirée étudiante High Club",
-   "jour": "2026-12-17",
-   "lieu": "High Club, Nice",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
    "nom": "La Jam Session",
    "jour": "2026-12-17",
    "lieu": "Zitto Speakeasy, Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée étudiante High Club",
+   "jour": "2026-12-17",
+   "lieu": "High Club, Nice",
+   "manque": [
     "billetterie"
    ]
   },
@@ -2712,6 +2824,16 @@
    ]
   },
   {
+   "nom": "Matches foot & rugby",
+   "jour": "2026-12-19",
+   "lieu": "La Cale Sèche, Toulon",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
    "jour": "2026-12-19",
    "lieu": "Marché Forville, Cannes",
@@ -2805,11 +2927,30 @@
    ]
   },
   {
+   "nom": "Blindtest de Noël + matches football",
+   "jour": "2026-12-20",
+   "lieu": "La Cale Sèche, Toulon",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
    "jour": "2026-12-21",
    "lieu": "Glass Club Cannes, Cannes",
    "manque": [
     "affiche"
+   ]
+  },
+  {
+   "nom": "Ladies Night",
+   "jour": "2026-12-22",
+   "lieu": "Bulldog Pub, Nice",
+   "manque": [
+    "prix",
+    "billetterie"
    ]
   },
   {
@@ -2827,6 +2968,16 @@
    "jour": "2026-12-25",
    "lieu": "Mama Shelter Nice, Nice",
    "manque": [
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée Noël DIVA",
+   "jour": "2026-12-25",
+   "lieu": "DIVA restaurant, Nice",
+   "manque": [
+    "prix",
     "affiche",
     "billetterie"
    ]

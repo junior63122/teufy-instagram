@@ -1251,7 +1251,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-15T07:14:18.937Z",
+   "teste_le": "2026-12-16T01:16:10.675Z",
    "soirees": 16,
    "raison": "16 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2859,7 +2859,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-15T07:14:18.937Z",
+   "teste_le": "2026-12-16T01:16:10.675Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2913,7 +2913,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-15T07:14:18.937Z",
+   "teste_le": "2026-12-16T01:16:10.675Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -3010,7 +3010,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-15T07:14:18.937Z",
+   "teste_le": "2026-12-16T01:16:10.675Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -3042,6 +3042,315 @@
     "https://lecannet-tourisme.fr/",
     "https://lecannet-tourisme.fr/fr/agenda/",
     "https://lecannet-tourisme.fr/fr/billetterie/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://diva-restaurant-nice.fr/fr/booking",
+   "nom": "Diva Restaurant",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://diva-restaurant-nice.fr/fr/booking"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.mairie.mc/agenda",
+   "nom": "Agenda - Mairie de Monaco",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.mairie.mc/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://recreanice.fr/monaco-noel-animations-programme-enfants-marche",
+   "nom": "Village de Noël à Monaco du 06 décembre 2026 au 03 janvier 2027 | RécréaNice",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.monaco-tribune.com/2025/12/decembre-a-monaco-votre-agenda-enchante",
+   "nom": "Décembre à Monaco : votre agenda enchanté",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.monaco-tribune.com/2025/12/decembre-a-monaco-votre-agenda-enchante",
+    "https://www.monaco-tribune.com/format/agenda/",
+    "https://www.monaco-tribune.com/tag/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.visitmonaco.com/actualites/que-faire-en-decembre-a-monaco",
+   "nom": "Que faire en décembre à Monaco ? | VisitMonaco",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.visitmonaco.com/actualites/que-faire-en-decembre-a-monaco"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.principocket.com/fr/events-for/2026-12",
+   "nom": "Tous les événements en décembre 2026 à Monaco",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.principocket.com/fr/events-for/2026-12",
+    "https://www.principocket.com/fr/evenements",
+    "https://www.principocket.com/fr/evenements/demain-a-monaco"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.visitmonaco.com/actualites/8-experiences-en-decembre-a-monaco",
+   "nom": "8 expériences à vivre en décembre à Monaco | VisitMonaco",
+   "type": "recherche-web",
+   "requete": "agenda soirées Monaco décembre 2026",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.visitmonaco.com/actualites/8-experiences-en-decembre-a-monaco",
+    "https://www.visitmonaco.com/evenements/agenda-des-evenements/concert-generation-90-2000-soiree-de-cloture-espace-leo-ferre"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.access.sb/fr/monaco/bars-clubs",
+   "nom": "Le TOP des Bars & Clubs de Monaco en 2026 | sélectionnés par ACCESS",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.access.sb/fr/monaco/bars-clubs",
+    "https://www.access.sb/fr/monaco/le-mag/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.monaco-tribune.com/2024/02/ou-danser-et-ecouter-de-la-musique-a-monaco",
+   "nom": "Où danser et écouter de la musique à Monaco ?",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.monaco-tribune.com/2024/02/ou-danser-et-ecouter-de-la-musique-a-monaco",
+    "https://www.monaco-tribune.com/format/agenda/",
+    "https://www.monaco-tribune.com/sectag/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://dj-monaco.fr/en",
+   "nom": "House DJ in Monaco: villas, yachts, parties | DEEP UNIT",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://dj-monaco.fr/en"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.nicematin.com/loisirs/cathy-guetta-marc-cerrone-jason-derulo-decouvrez-la-programmation-qui-va-enflammer-les-nuits-de-monaco-pendant-le-grand-prix-384428",
+   "nom": "Cathy Guetta, Marc Cerrone, Jason Derulo... Découvrez la programmation qui va en",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.nicematin.com/loisirs/cathy-guetta-marc-cerrone-jason-derulo-decouvrez-la-programmation-qui-va-enflammer-les-nuits-de-monaco-pendant-le-grand-prix-384428"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.nicematin.com/loisirs/c-est-la-premiere-edition-a-monaco-decouvrez-le-programme-complet-du-festival-electro-mona-in-wonderland-10680728",
+   "nom": "C’est la première édition à Monaco : découvrez le programme complet du festival ",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.nicematin.com/loisirs/c-est-la-premiere-edition-a-monaco-decouvrez-le-programme-complet-du-festival-electro-mona-in-wonderland-10680728"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://radio-monaco.com/shows/100-mix-dj",
+   "nom": "100 % Mix DJ - Radio Monaco",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://cueup.io/fr/user/dj-monaco",
+   "nom": "DJ MONACO · Réservez maintenant · Cueup DJ",
+   "type": "recherche-web",
+   "requete": "programmation club Monaco DJ",
+   "trouvee_le": "2026-12-16",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-16T01:16:10.675Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://cueup.io/fr/user/dj-monaco"
    ],
    "statut": "rejetee",
    "exemples": [],
@@ -3156,14 +3465,23 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 19
+  },
+  {
+   "le": "2026-12-16T01:16:10.675Z",
+   "testes": 18,
+   "nouvelles": 14,
+   "activees": 0,
+   "rejetees": 14,
+   "a_retester": 0,
+   "soirees_en_plus": 19
   }
  ],
- "tour": 137,
+ "tour": 151,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-15T07:14:18.937Z",
+ "maj": "2026-12-16T01:16:10.675Z",
  "resume": {
   "actives": 4,
-  "rejetees": 128,
+  "rejetees": 142,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
