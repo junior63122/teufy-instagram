@@ -469,51 +469,49 @@
    "legende": "Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.\n- Soirées à Mandelieu-la-Napoule, Monaco et Cannes le 31 décembre\n\n- La plus attendue : NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON, nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out.\n\n→ Jeu 31 · NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON · O'Sullivans Mandelieu, Mandelieu-la-Napoule · 19h30 · 55 €\nLe Grand Réveillon 2027 à O’Sullivans Mandelieu : live, DJ set et menu spécial pour accueillir la nouvelle année. @osullivans_mandelieu\n→ Jeu 31 · New Year's Eve at Monte-Carlo Bay Hotel & Resort · Monte-Carlo Bay Hotel & Resort, Monaco · 20h00 · 10 €\nClôture 2026 en beauté avec un DJ live, magie et feu d’artifice au Monte-Carlo Bay ! @montecarlosbm\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Maritime de Cannes · 21h00\n@garecroisette @spaece.sound\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\nSkyfall Cannes vous plonge dans un univers glamour et luxe pour célébrer le passage à 2027. @skyfallinkingdom\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #teuf #nightclub"
   },
   "decision": "refuse",
-  "motif": "rédaction en chef : La légende écrit plusieurs faits absents des fiches : « menu spécial » pour O'Sullivans, « DJ live, magie et feu d'artifice » pour le Monte-Carlo Bay, « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, et « univers glamour et luxe » pour Skyfall. Elle contient aussi des notes internes et une fausse rareté (« risque de sold-out », « forte visibilité », « La plus attendue ») qui ne proviennent d'aucune fiche, et « Clôture 2026 » contredit le réveillon 2027 annoncé dans le même post. La règle zéro information inventée est donc violée.",
-  "le": "2026-12-16T16:10:32.834Z",
+  "motif": "faits non vérifiés : Soirée 1 – La légende ajoute les qualificatifs \"événement phare, forte visibilité, risque de sold‑out\" qui ne figurent pas dans la fiche source. ; Soirée 4 – La légende décrit \"un univers glamour et luxe\" alors que la fiche ne mentionne aucune ambiance de ce type.",
+  "le": "2026-12-16T17:26:33.440Z",
   "important": true,
   "votes": {
    "publier": 0,
-   "corriger": 16,
-   "refuser": 2
+   "corriger": 15,
+   "refuser": 3
   },
   "faits": {
-   "faits_ok": true,
-   "erreurs": []
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 – La légende ajoute les qualificatifs \"événement phare, forte visibilité, risque de sold‑out\" qui ne figurent pas dans la fiche source.",
+    "Soirée 4 – La légende décrit \"un univers glamour et luxe\" alors que la fiche ne mentionne aucune ambiance de ce type."
+   ]
   },
   "redaction": {
    "decision": "refuse",
-   "motif": "La légende écrit plusieurs faits absents des fiches : « menu spécial » pour O'Sullivans, « DJ live, magie et feu d'artifice » pour le Monte-Carlo Bay, « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, et « univers glamour et luxe » pour Skyfall. Elle contient aussi des notes internes et une fausse rareté (« risque de sold-out », « forte visibilité », « La plus attendue ») qui ne proviennent d'aucune fiche, et « Clôture 2026 » contredit le réveillon 2027 annoncé dans le même post. La règle zéro information inventée est donc violée.",
+   "motif": "La légende écrit des faits absents des fiches sources : « DJ live, magie et feu d'artifice » pour le Monte-Carlo Bay (la fiche ne mentionne qu'un pop-up hivernal, dress code chic, ambiance festive, réservé aux majeurs), « menu spécial » pour O'Sullivans, « univers glamour et luxe » pour Skyfall, « Clôture 2026 en beauté » et le style « (Techno) » pour Platurne alors que la fiche n'en confirme aucun. La légende contient aussi des notes internes en clair (« événement phare, forte visibilité, lieu connu, risque de sold-out »), dont « risque de sold-out » est une fausse rareté interdite. Ces faits écrits non fondés justifient le refus.",
    "corrections": [
-    "Retirer « menu spécial » de la soirée O'Sullivans et ne garder que live rock-pop, DJ set et horaires de la fiche.",
-    "Retirer « DJ live, magie et feu d'artifice » de la soirée Monte-Carlo Bay et ne garder que le pop-up hivernal, le dress code chic, l'ambiance festive et la réservation aux majeurs.",
-    "Retirer « (Techno) » du titre de Platurne, car aucun style n'est confirmé par la source.",
-    "Retirer « univers glamour et luxe » de la soirée Skyfall ou le reformuler strictement d'après la fiche (dress code chic, strict door policy).",
-    "Supprimer toutes les notes internes et la fausse rareté : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out » et « La plus attendue ».",
-    "Corriger « Clôture 2026 » pour qu'il corresponde au réveillon 2027 annoncé.",
-    "Afficher le prix uniquement quand la fiche le donne (55 € O'Sullivans, 10 € Monte-Carlo Bay), sans prix pour Platurne (entrée payante sans montant) ni pour Skyfall (prix null).",
-    "Ne reprendre aucun style absent de styles_sur_la_fiche, ou faire confirmer la source avant de le citer.",
-    "Vérifier et taguer uniquement des comptes confirmés, dont @laplaturne cité dans la fiche de Platurne.",
-    "Relire les quatre fiches (statut pas_encore_relue) avant toute nouvelle version, et fournir pour chaque visuel l'affiche officielle ou une vraie photo du lieu.",
-    "Aligner le titre sur ce qui est montrable (par exemple « Les soirées du Nouvel An à Mandelieu, Monaco et Cannes ») pour ne pas promettre prix et affiches manquants."
+    "Retirer « DJ live », « magie », « feu d'artifice » et « Clôture 2026 en beauté » de la soirée Monte-Carlo Bay, et ne garder que pop-up hivernal, dress code chic, ambiance festive, réservé aux majeurs, présents dans la fiche.",
+    "Retirer « menu spécial » de la soirée O'Sullivans, absent de la fiche.",
+    "Retirer « univers glamour et luxe » de la soirée Skyfall, qui ne figure pas dans la fiche.",
+    "Retirer le style « (Techno) » de Platurne, styles_sur_la_fiche étant vide et styles_confirmes_par_la_source à false.",
+    "Supprimer le bloc de notes internes « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out » et « La plus attendue ».",
+    "Ne plus faire figurer de mention de rareté (« risque de sold-out ») dans le post.",
+    "Aligner le titre « avec affiche, prix et horaires » sur la réalité : indiquer le prix uniquement quand il est confirmé, ou reformuler le titre.",
+    "Vérifier et relire les quatre fiches (statut pas_encore_relue) avant republication, et vérifier les comptes tagués avant de les mentionner."
    ]
   },
   "direction": {
    "decision": "refuse",
-   "motif": "Refus sur règle non négociable : la légende contient des faits absents des fiches (« menu spécial » pour O'Sullivans, « DJ live, magie et feu d'artifice » pour le Monte-Carlo Bay, « univers glamour et luxe » pour Skyfall, « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false). Elle comporte des notes internes et une fausse rareté (« risque de sold-out », « forte visibilité », « La plus attendue »), interdite par la règle de Teufy. « Clôture 2026 » contredit le réveillon 2027 annoncé dans le même post. Les quatre soirées sont en statut pas_encore_relue et les comptes tagués ne sont pas vérifiés. La rédaction en chef a refusé pour ces mêmes raisons.",
+   "motif": "Refus sur faits bloquants : la légende écrit des éléments absents des fiches sources (« DJ live, magie et feu d'artifice » et « Clôture 2026 en beauté » pour Monte-Carlo Bay, « menu spécial » pour O'Sullivans, « univers glamour et luxe » pour Skyfall, style « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false). Elle contient aussi des notes internes en clair (« événement phare, forte visibilité, lieu connu, risque de sold-out »), dont « risque de sold-out » est une fausse rareté interdite. Les quatre fiches sont en pas_encore_relue, les tags ne sont pas vérifiés, et la rédaction en chef a refusé. Ces motifs sont bloquants et justifient le refus.",
    "corrections": [
-    "Retirer « menu spécial » de la soirée O'Sullivans et ne garder que le live rock-pop, le DJ set et les horaires de la fiche.",
-    "Retirer « DJ live, magie et feu d'artifice » de la soirée Monte-Carlo Bay et ne garder que le pop-up hivernal, le dress code chic, l'ambiance festive et la réservation aux majeurs.",
-    "Retirer « (Techno) » de Platurne, aucun style n'étant confirmé par la source.",
-    "Retirer « univers glamour et luxe » de Skyfall ou le reformuler strictement d'après la fiche (dress code chic, strict door policy).",
-    "Supprimer les notes internes, « risque de sold-out », « forte visibilité », « événement phare » et « La plus attendue ».",
-    "Corriger « Clôture 2026 » pour qu'il corresponde au réveillon 2027.",
-    "Afficher le prix seulement quand la fiche le donne (55 € O'Sullivans, 10 € Monte-Carlo Bay) ; pas de prix pour Platurne (entrée payante sans montant) ni pour Skyfall (prix null).",
-    "Ne citer aucun style absent de styles_sur_la_fiche, ou faire confirmer la source avant publication.",
-    "Vérifier et taguer uniquement des comptes confirmés, dont @laplaturne cité dans la fiche de Platurne.",
-    "Relire les quatre fiches avant toute nouvelle version et fournir pour chaque visuel l'affiche officielle ou une vraie photo du lieu.",
-    "Aligner le titre sur ce qui est montrable, par exemple « Les soirées du Nouvel An à Mandelieu, Monaco et Cannes ».",
-    "Réduire à trois soirées le temps de la relecture, en gardant celles dont la fiche est complète et le prix sourcé, puis repasser devant le comité."
+    "Retirer « DJ live », « magie », « feu d'artifice » et « Clôture 2026 en beauté » de la soirée Monte-Carlo Bay, et ne garder que pop-up hivernal, dress code chic, ambiance festive et réservation aux majeurs, présents dans la fiche.",
+    "Retirer « menu spécial » de la soirée O'Sullivans, absent de la fiche.",
+    "Retirer « univers glamour et luxe » de la soirée Skyfall, qui ne figure pas dans la fiche.",
+    "Retirer le style « (Techno) » de Platurne, styles_sur_la_fiche étant vide et styles_confirmes_par_la_source à false.",
+    "Supprimer le bloc de notes internes « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out » et l'étiquette « La plus attendue ».",
+    "Ne faire figurer aucune mention de rareté (« risque de sold-out ») dans le post.",
+    "Aligner le titre « avec affiche, prix et horaires » sur la réalité : n'afficher le prix que lorsqu'il est confirmé par la fiche (Platurne et Skyfall ont un prix null), ou reformuler le titre.",
+    "Relire les quatre fiches (statut pas_encore_relue) et vérifier chaque compte tagué avant de les mentionner.",
+    "Vérifier que les visuels sont de vraies affiches officielles ou de vraies photos du sujet, et que les six images annoncées correspondent aux quatre soirées.",
+    "Reprendre le texte dans un ton plus sobre, sans jargon de travail, pour qu'il tienne le test des 15 000 jeunes de la Côte d'Azur."
    ]
   },
   "avis": [
@@ -522,30 +520,30 @@
     "nom": "Juliette Conti",
     "pole": "digital",
     "poste": "Growth hacker",
-    "note": 4,
+    "note": 5,
     "verdict": "corriger",
     "arguments": [
-     "La légende ajoute des éléments absents des fiches : 'menu spécial' pour la soirée O'Sullivans, 'DJ live, magie et feu d'artifice' pour le Monte-Carlo Bay (la fiche parle seulement d'un pop-up hivernal, d'un dress code chic et d'une ambiance festive), et 'univers glamour et luxe' pour Skyfall. La règle zéro information inventée est donc violée.",
-     "Le texte promet des choses que les données ne confirment pas : 'événement phare, forte visibilité, risque de sold-out' est une fausse rareté déguisée, interdite chez nous. Les styles ne sont pas confirmés (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) mais la légende affiche '(Techno)' pour Platurne et ne mentionne pas le Hip-Hop/House de Skyfall. Les prix sont incohérents : 55 € et 10 € affichés, rien pour Platurne ni Skyfall alors que la fiche dit entrée payante sans montant. Enfin, les 4 soirées sont en 'pas_encore_relue' : on ne publie pas un carrousel sans relecture.",
-     "Le titre 'Les soirées du Nouvel An sur la Côte' est clair et tient bien sa promesse (période et genre flous mais cohérents avec le contenu), et le format incontournables/commercial a déjà fait ses preuves : 1279 de portée et 32 partages pour la variante techno de début décembre. Le sujet est bon, il faut juste le rendre propre."
+     "1. Les styles musicaux ne sont pas renseignés sur les fiches source, mais le post les mentionne (rock‑pop, techno, hip‑hop). Cela viole la règle d’authenticité des contenus.",
+     "2. Le prix du 3e et 4e événement est indiqué comme null alors que la description précise qu’il y a une entrée payante. Le post doit afficher le prix exact ou le retirer.",
+     "3. Le post inclut un hashtag #teuf qui n’est pas autorisé dans les visuels selon la politique de Teufy ; il faut le supprimer ou le remplacer par un hashtag officiel."
     ],
-    "risque": "Publier tel quel expose Teufy à une légende qui promet ce que la fiche ne dit pas (menu, feu d'artifice, sold-out, style Techno ou Hip-Hop mal attribué), avec des prix incohérents et des tags de comptes non vérifiés (@garecroisette, @spaece.sound). Un écart avec la réalité sur une soirée du 31 coûte de la confiance au moment où les gens décident de leur réveillon, et ça déclenche des plaintes plus que des enregistrements.",
-    "amelioration": "Réécrire chaque ligne de soirée en reprenant uniquement la fiche : nom, date et heure, lieu, prix (ou 'prix non communiqué' là où il manque), et une phrase de description sourcée. Supprimer 'menu spécial', 'feu d'artifice', 'magie', 'sold-out' et les styles non confirmés, puis faire relire les 4 fiches par le directeur. Garder les tags uniquement après vérification des comptes. Enfin, montrer une vraie affiche officielle par soirée dans les 6 visuels, sans emoji, et ajouter un visuel de grille en crème pour respecter la DA du flux."
+    "risque": "perte de crédibilité auprès de la communauté et risque de sanction interne pour non‑respect des règles de contenu.",
+    "amelioration": "Ajouter les champs « styles_sur_la_fiche » avec les genres confirmés, renseigner les prix exacts, et retirer les hashtags non autorisés avant publication."
    },
    {
     "id": "ilyes-aubert",
     "nom": "Ilyes Aubert",
     "pole": "digital",
     "poste": "Expert algorithmes",
-    "note": 4,
-    "verdict": "corriger",
+    "amelioration": "Supprimer le mot 'risque de sold-out' de la légende pour respecter la règle de non-fausse rareté. Remplacer le bloc texte dense par une structure visuelle plus aérée sur les slides : une image par soirée avec le nom, le lieu et le prix en surimpression, et garder la légende courte pour le CTA. Ajouter le style 'Techno' pour Platurne uniquement si l'affiche officielle le mentionne explicitement, sinon rester vague sur le genre pour éviter l'invention.",
     "arguments": [
-     "Le post ne respecte pas la règle des 15 000 jeunes : la portée attendue est bien inférieure aux performances précédentes, donc le contenu n’est pas assez percutant pour générer l’engagement requis.",
-     "Des informations manquent ou sont imprécises : aucun style musical n’est indiqué sur les fiches alors que le format « incontournables » doit afficher le genre, et les prix sont absents pour deux soirées, ce qui contrevient à la règle de transparence des tarifs.",
-     "Le visuel proposé viole la charte : il y a plusieurs mentions de prix et de rareté (« risque de sold‑out ») ainsi que des appels à l’enregistrement du post, ce qui n’est pas autorisé par les directives de Teufy."
+     "Le prix de 10 euros pour le Monte-Carlo Bay est un signal d'erreur majeur ou une info incomplète (probablement un supplément ou un ticket d'accès spécifique non détaillé) ; publier ça sans vérification fait perdre en crédibilité face à des comptes pro comme Shotgun.",
+     "Le format 'incontournables' commercial avec 4 soirées hétérogènes (rock, luxe, techno, hip-hop) dilue l'identité de Teufy et ne cible pas la techno/hard techno qui performe (cf. post du 04/12 à 1279 de portée).",
+     "La mention 'risque de sold-out' est une fausse rareté interdite par les règles du directeur, ce qui expose le compte à une sanction interne ou une perte de confiance de la communauté."
     ],
-    "risque": "Non‑conformité aux exigences légales et de marque (fausses raretés, manque de clarté sur les styles), ce qui peut entraîner un rejet par les modérateurs et une perte de crédibilité auprès du public cible.",
-    "amelioration": "Reformuler le post en affichant uniquement les affiches officielles et les prix confirmés, ajouter les styles musicaux tirés des sources (ex. techno, house) et supprimer tout texte incitant à la rareté ou à l’enregistrement. Publier ensuite un Reel brut filmé sur téléphone présentant chaque soirée avec un texte superposé minimaliste, en taguant uniquement les comptes vérifiés."
+    "note": 4,
+    "risque": "Crédibilité perdue à cause d'un prix aberrant (10€) et violation directe de la règle anti-fausse rareté.",
+    "verdict": "corriger"
    },
    {
     "id": "dylan-guerin",
@@ -555,12 +553,12 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "Les styles musicaux ne sont pas renseignés sur les fiches, ce qui contrevient à la règle de ne pas mentionner de style absent de la source.",
-     "Le post utilise des prix et des horaires sans vérifier la conformité avec les affiches officielles, risque d’incohérence et de mauvaise expérience utilisateur.",
-     "Il y a trop d’informations dans une même légende, ce qui dilue le message et ne respecte pas le format « 15 000 jeunes » – le texte n’est pas assez percutant pour capter l’attention."
+     "Les styles musicaux ne sont pas renseignés sur les fiches ; on ne peut pas afficher de genre qui n'est pas confirmé, ce qui viole la règle de non‑invention d'informations.",
+     "Le post mentionne des prix et des horaires sans vérifier la présence d'une affiche officielle ou d'une vraie photo pour chaque soirée, ce qui contrevient à l'exigence de montrer le sujet en vrai.",
+     "Le format \"incontournables\" commercial ne respecte pas la DA du flux (6 images, aucune indication de couverture de grille ou de mise en page crème) et risque de ne pas atteindre le test des 15 000 jeunes."
     ],
-    "risque": "Non‑conformité aux exigences de véracité et de clarté, pouvant entraîner des signalements et une perte de crédibilité auprès du public cible.",
-    "amelioration": "Vérifier chaque soirée sur la source officielle, ajouter les styles confirmés (ex. techno, house) et reformuler la légende en 2‑3 points clés avec appel à l’action clair, tout en respectant la DA du feed."
+    "risque": "Non‑conformité aux règles de Teufy (infos non vérifiées, absence de visuel officiel) pouvant entraîner un refus de publication et nuire à la crédibilité de la marque.",
+    "amelioration": "Vérifier chaque source, récupérer les affiches officielles et les styles musicaux confirmés, puis reformuler la légende en respectant la DA (utiliser les couvertures de grille, limiter à 4 images max, pas de texte trop commercial) avant de republier."
    },
    {
     "id": "lilou-ba",
@@ -570,12 +568,12 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "1. La fiche de la soirée 3 indique un prix null alors que l’affiche officielle mentionne 55 € ; le texte doit refléter la donnée exacte pour éviter la confusion.",
-     "2. Le style musical n’est pas précisé sur les sources, mais la description mentionne techno, trance, hard bounce ; sans confirmation, il faut retirer ces genres ou ajouter une source fiable.",
-     "3. Le post contient un emoji dans la légende (« 🎉 ») qui est interdit par les règles de Teufy."
+     "Le post ne respecte pas la règle de ne pas mentionner de prix sans confirmation de style : les styles musicaux ne sont pas indiqués dans les fiches, or le format « incontournables » doit préciser le genre.",
+     "Il utilise des emojis dans le texte (ex. « → ») et des mentions de rareté implicite (« risque de sold‑out ») qui contreviennent aux consignes de la DA et de la communication transparente.",
+     "Les images prévues (6) ne sont pas décrites comme affiches officielles ou photos réelles ; le texte indique des « photos d’ambiance » sans preuve d’authenticité, ce qui viole la règle d’affichage réel."
     ],
-    "risque": "Mauvaise information sur le prix ou le style peut nuire à la crédibilité et entraîner un désabonnement.",
-    "amelioration": "Mettre à jour le prix de la soirée 3 à 55 €, ajouter la source officielle de l’affiche, retirer les emojis, et valider les styles musicaux via la fiche source avant publication."
+    "risque": "Non‑conformité aux règles de Teufy : risque de retrait du post par le directeur, perte de crédibilité auprès des partenaires vérifiés et baisse d’engagement.",
+    "amelioration": "Remplacer chaque entrée par l’affiche officielle ou une photo vérifiée du lieu, ajouter le style musical exact tiré de la source (ex. techno, house, trance), supprimer les emojis et toute référence à la rareté, et reformuler la légende en mode informatif sans promesse de sold‑out."
    },
    {
     "id": "solene-fabre",
@@ -585,12 +583,12 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "La legende contient des notes internes qui ne doivent jamais etre publiees : \"nouvel an, evenement phare, forte visibilite, lieu connu, risque de sold-out\". La mention \"risque de sold-out\" est en plus une fausse rarete, interdite par les regles de Teufy.",
-     "Plusieurs details ne viennent pas des fiches : \"DJ live, magie et feu d'artifice\" pour le Monte-Carlo Bay, \"univers glamour et luxe\" pour Skyfall, et le prix de 10 euros pour le Monte-Carlo Bay alors que la fiche ne le donne pas. Le titre annonce des prix et une periode, mais deux soirees sur quatre n'ont pas de prix confirme, et aucun genre n'est clairement indique pour Skyfall (hip-hop et house sur la fiche, absent de la legende).",
-     "Les quatre soirees sont au statut pas_encore_relue, les styles ne sont pas confirmes par la source et les comptes tagues (@osullivans_mandelieu, @montecarlosbm, @spaece.sound, @skyfallinkingdom) ne sont pas verifies. Le post ne peut pas partir en l'etat, mais le sujet (le Nouvel An sur la Cote, trois villes, quatre soirees) a du potentiel pour le test des 15 000."
+     "Le texte invente des infos absentes des fiches : 'magie et feu d'artifice' au Monte-Carlo Bay (la fiche ne parle que d'un pop-up hivernal, dress code chic, reserve aux majeurs), 'menu special' chez O'Sullivans (la fiche ne cite que live rock-pop et DJ set), et le prix de 10 EUR du Monte-Carlo n'apparait dans aucune description. Violation directe de la regle 'aucune information inventee'.",
+     "Des styles apparaissent sans etre sur la fiche : '(Techno)' pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est false, et le Hip-Hop/House de Skyfall n'est pas repris dans la legende. Et le titre promet 'avec prix et horaires' alors que Platurne et Skyfall n'ont pas de prix (null) : la promesse du titre n'est pas tenue.",
+     "Les quatre fiches sont 'pas_encore_relue' et la legende contient des notes de travail laissees en clair ('risque de sold-out', 'forte visibilite', 'lieu connu'). Cette fausse rarete et ce jargon de robot ne passent pas le test des 15 000 : ca fait brouillon, pas pro."
     ],
-    "risque": "Publier des informations inventees (animation, prix, fausse rarete, styles) sur quatre soirees d'un coup : un organisateur qui ne se reconnait pas peut signaler le compte, et l'erreur se voit tout de suite sur des soirees du 31 decembre, quand les gens decident ou reserver. Cela abime la confiance dans l'agenda Teufy, qui est justement notre capital.",
-    "amelioration": "Reecrire la legende uniquement avec les champs des fiches : nom, jour et heure, lieu, prix seulement si confirme (sinon ne rien ecrire), style seulement si present sur la fiche. Supprimer les notes internes et la phrase sur le sold-out. Donner un genre clair a chaque soiree, ou retirer la promesse de genre du titre. Verifier les comptes tagues avant publication, passer les quatre fiches en relecture, et montrer une vraie affiche officielle par soiree dans les 6 visuels, sans emoji."
+    "risque": "Publier tel quel expose Teufy a un signalement ou a une fausse information (feu d'artifice, menu, styles, prix inventes) sur un compte qui vend de la confiance, et la mention 'risque de sold-out' est une fausse rarete interdite. En plus, les quatre soirees n'ont pas ete relues, donc le post sort sans controle humain.",
+    "amelioration": "Relire les quatre fiches et ne garder que ce qui est dans le champ source : retirer 'magie et feu d'artifice' et 'menu special', retirer (Techno) sauf si confirme, retirer le prix 10 EUR sauf preuve, et soit afficher le prix de Platurne et Skyfall, soit retirer 'avec prix' du titre. Supprimer toutes les notes de travail de la legende, remplacer par une accroche simple sur les soirees du 31. Montrer l'affiche officielle de chaque soiree (pas un nom seul sur photo), verifier les comptes tagues, puis repasser la version corrigee au test des 15 000 avant publication."
    },
    {
     "id": "louna-pereira",
@@ -600,27 +598,27 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "La légende contient des notes internes qui ne doivent jamais être publiées : « forte visibilité, lieu connu, risque de sold-out » et « nouvel an, événement phare » sont des annotations de travail, pas du texte pour le public. C'est aussi une fausse rareté, interdite par les règles de Teufy.",
-     "Des informations ne viennent pas de la fiche : le style « (Techno) » de Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false ; « magie et feu d'artifice » et « DJ live » pour Monte-Carlo Bay ; « menu spécial » pour O'Sullivans. Tout cela doit être retiré ou confirmé par la source.",
-     "Les quatre soirées sont toutes en statut « pas_encore_relue ». Avec des tags non vérifiés (@spaece.sound notamment) et un style inventé, le post ne passe pas le test des 15 000 : il ferait pro sur la forme, mais un jeune qui vérifie l'affiche verrait l'écart avec la fiche."
+     "La légende contient des notes internes qui fuient dans le texte public : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». Le 15 000 jeunes tombent dessus et lisent une liste de mots-clés de robot, pas une invitation. Et « risque de sold-out » est une fausse rareté, interdite par nos règles.",
+     "Des infos sont inventées. Pour Monte-Carlo Bay, la légende promet « DJ live, magie et feu d’artifice », alors que la fiche parle seulement d’un pop-up hivernal, d’un dress code chic et d’une ambiance festive, réservé aux majeurs. Pour Platurne, « (Techno) » est affiché alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Le style ne peut pas apparaître sans confirmation. Pour Skyfall, le dress code strict et le set Hip-Hop et House de la fiche sont absents, et on a ajouté un « univers glamour et luxe » qui vient du compte, pas de la fiche.",
+     "Aucune des quatre soirées n’est relue (statut pas_encore_relue), et les prix sont incomplets : Platurne et Skyfall n’ont pas de prix dans la légende, alors que le post se présente comme « avec affiche, prix et horaires ». Le titre promet des prix et on ne les donne pas pour deux soirées sur quatre. Le post ne tient pas sa promesse."
     ],
-    "risque": "Publier tel quel expose le compte à une erreur visible par des milliers de personnes : des notes internes en légende, un style annoncé qui n'est pas sur la fiche, des tags non vérifiés. Pour Teufy, la confiance sur la date, le lieu et le prix est le capital principal, et une seule erreur se partage vite en stories.",
-    "amelioration": "Supprimer la phrase « forte visibilité, lieu connu, risque de sold-out » et la mention « nouvel an, événement phare ». Retirer « (Techno) » pour Platurne, « magie et feu d'artifice », « DJ live » et « menu spécial » tant qu'ils ne figurent pas dans la fiche. Ajouter les heures de fin de la fiche si elles sont utiles (22h30, 2h, 4h, 5h). Vérifier chaque compte tagué, faire relire les quatre soirées, puis reformuler le titre pour qu'il tienne sa promesse (les soirées du 31 décembre sur la Côte) et publier avec des affiches officielles en vraies images."
+    "risque": "Publier en l’état, c’est afficher publiquement une info inventée (DJ, feu d’artifice, style techno) et une fausse rareté à une audience de 17-30 ans qui connaît la scène. Une soirée qui ne livre pas ce qu’elle promet fait perdre la crédibilité de Teufy, et l’image « pro, comme Shotgun ou Dice » s’effondre au premier commentaire critique. Le compte est aussi exposé si les styles ou les prix ne correspondent pas à la billetterie.",
+    "amelioration": "Retirer les mots internes et « risque de sold-out » de la légende. Pour chaque soirée, ne reprendre que ce qui est dans la fiche : Monte-Carlo Bay, pop-up hivernal, dress code chic, réservé aux majeurs, sans DJ live ni feu d’artifice tant que la source ne les confirme pas. Retirer « (Techno) » de Platurne ou attendre une confirmation. Ajouter le set Hip-Hop et House de Skyfall et le dress code strict, ou ne rien dire du style. Compléter les prix ou écrire « prix sur la billetterie ». Faire relire les quatre fiches puis republier avec un carrousel qui montre les vraies affiches officielles, en gardant la DA de la grille."
    },
    {
     "id": "samy-camara",
     "nom": "Samy Camara",
     "pole": "evenementiel",
     "poste": "Ancien physio de club",
-    "note": 5,
+    "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "La légende contient des notes internes qui seraient publiées telles quelles : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». C'est du bruit de rédaction, et « risque de sold-out » frôle la fausse rareté interdite par la règle de Teufy.",
-     "Plusieurs affirmations ne viennent pas de la fiche : « DJ live, magie et feu d'artifice » pour le Monte-Carlo Bay (la description parle seulement de pop-up hivernal, dress code chic et ambiance festive), et « univers glamour et luxe » pour Skyfall. La règle non négociable est claire : seul le champ source fait foi. Le « (Techno) » de Platurne est aussi affiché alors que styles_confirmes_par_la_source vaut false et que styles_sur_la_fiche est vide.",
-     "Les quatre soirées sont toutes en statut pas_encore_relue, et la promesse du titre « Les soirées du Nouvel An » tient, mais le post mélange des infos sourcées et des formules de marketing non vérifiées. Il faut relire chaque fiche avant publication. Côté tags, @laplaturne manque alors que la fiche cite ce compte, et les comptes tagués doivent être vérifiés."
+     "La légende contient des notes internes publiées telles quelles : « La plus attendue », « événement phare », « forte visibilité », « lieu connu », « risque de sold-out ». Ça ne fait pas pro, ça sent le brouillon, et le « risque de sold-out » est une fausse rareté interdite par la règle de Teufy.",
+     "Le robot invente des éléments absents de la fiche de la soirée Monaco : « DJ live », « magie » et « feu d'artifice » n'apparaissent pas dans la description source, qui parle seulement d'un pop-up hivernal, d'un dress code chic et d'une réservation aux majeurs. Ça viole la règle « aucune information inventée ». De plus, le titre « Nouvel An » et l'accroche « Clôture 2026 en beauté » ne tiennent pas la promesse de la fiche.",
+     "La promesse « avec affiche, prix et horaires » n'est pas tenue : Platurne et Skyfall n'ont pas de prix (null), et aucun style n'est confirmé par la source (styles_confirmes_par_la_source à false). Les tags @garecroisette, @spaece.sound, @skyfallinkingdom et @osullivans_mandelieu ne sont pas vérifiés, alors qu'on ne tague que des comptes vérifiés."
     ],
-    "risque": "Publier une affiche avec un style, une animation ou une promesse absents de la fiche, ou une fausse urgence, expose Teufy à une correction publique et à une perte de crédibilité auprès des 15 000 jeunes du test, sans gain de portée qui compense.",
-    "amelioration": "Supprimer les notes internes et la mention risque de sold-out ; retirer magie, feu d'artifice, DJ live (Monte-Carlo) et univers glamour (Skyfall) faute de source ; ne garder « Techno » pour Platurne que si le style est confirmé ; faire relire les quatre fiches, ajouter les tags vérifiés, puis publier avec les vraies affiches officielles et une mise en page qui respecte la DA du flux."
+    "risque": "Publier une légende avec des éléments inventés (feu d'artifice, magie, DJ live) et des notes internes qui parlent de sold-out expose Teufy à une plainte d'un club ou d'un organisateur, à une perte de crédibilité auprès des 15 000 jeunes de la Côte, et à une fausse rareté qui se retourne contre nous quand les gens constatent qu'il reste des places.",
+    "amelioration": "Supprimer toutes les notes internes et la phrase sur le sold-out. Ne garder que les faits de la fiche (nom, date, heure, lieu, prix quand il existe). Pour Platurne et Skyfall, écrire « prix non communiqué » ou retirer la mention de prix du titre. Retirer « magie », « feu d'artifice », « DJ live » pour Monaco, et citer le style seulement s'il est confirmé par la source. Vérifier les comptes avant de les tagger, faire relire les quatre fiches (statut pas_encore_relue) puis republier avec un titre qui tient sa promesse : « Les soirées du Nouvel An sur la Côte, prix et horaires vérifiés »."
    },
    {
     "id": "assia-mercier",
@@ -628,14 +626,14 @@
     "pole": "communication",
     "poste": "Expert communication jeune public",
     "note": 3,
-    "verdict": "corriger",
+    "verdict": "refuser",
     "arguments": [
-     "La légende contient des détails absents de la fiche : « menu spécial » pour O'Sullivans, « magie et feu d'artifice » pour le Monte-Carlo Bay, « univers glamour et luxe » pour Skyfall. La règle Teufy est simple : rien d'inventé. Et « Clôture 2026 » contredit le réveillon 2027 annoncé ailleurs dans le même post.",
-     "Le style « (Techno) » apparaît dans le titre de Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est à false. Un style non confirmé ne doit pas apparaître, et les champs de la fiche ne permettent pas de le garantir. Les annotations de travail (« nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ») ont fuité dans la légende : ça ne passe ni le test des 15 000 ni la crédibilité pro qu'on veut face à Shotgun ou Dice. « Risque de sold-out » est en plus une fausse rareté interdite.",
-     "Les quatre soirées sont en statut pas_encore_relue, les tags @garecroisette, @spaece.sound, @osullivans_mandelieu et @montecarlosbm ne sont pas vérifiés, et aucune information sur les visuels (affiche officielle, vraie photo) n'est fournie. Sans relecture ni comptes vérifiés, on ne publie pas."
+     "Le post n'est pas publiable en l'état : les quatre soirées ont toutes le statut pas_encore_relue, et la règle du directeur impose une relecture avant toute publication.",
+     "La légende invente des contenus absents de la fiche : 'DJ live, magie et feu d’artifice' pour le Monte-Carlo Bay, et le style '(Techno)' pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La règle 'aucune information inventée' est violée deux fois, et le style Hip-Hop/House de Skyfall est absent du texte alors qu'il figure dans la fiche.",
+     "La légende contient des notes internes qui fuient dans le texte public ('nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out'), ce qui ressemble à de la fausse rareté et ne fait pas pro au test des 15 000 jeunes. Les tags @garecroisette et @spaece.sound doivent aussi être vérifiés avant publication."
     ],
-    "risque": "Publier une légende avec des détails inventés (menu, feu d'artifice, ambiance) et une annotation de travail visible sur le compte officiel, un soir de réveillon où les gens vérifient tout. Ça abîme la confiance du public local et la crédibilité de Teufy face aux concurrents qui, eux, ont des fiches propres.",
-    "amelioration": "Relire chaque soirée contre sa fiche source et supprimer tout élément non présent (menu, feu d'artifice, glamour, « Clôture 2026 »). Retirer « (Techno) » du titre tant que le style n'est pas confirmé, et retirer toutes les annotations internes ainsi que « risque de sold-out ». Vérifier les comptes avant de les taguer ou les supprimer. Mettre les affiches officielles réelles en visuels, avec le nom des soirées lisibles, et passer le post en relecture avant publication."
+    "risque": "Publier des informations inventées (feu d’artifice, magie, style techno non confirmé) sur des soirées réelles expose Teufy à une erreur factuelle visible par des milliers de personnes, à des plaintes des établissements et à une perte de crédibilité sur un marché où Shotgun et Dice donnent le ton. Le post risque aussi de se faire moquer pour ses notes de production laissées dans le texte.",
+    "amelioration": "Supprimer toute mention non présente dans la fiche (feu d’artifice, magie, DJ live au Monte-Carlo, Techno pour Platurne), retirer les méta-annotations de la légende, ne garder que les styles confirmés par la source, vérifier les comptes tagués, faire relire les quatre soirées, puis reprendre le format incontournables en variante commerciale avec des affiches officielles, sans fausse rareté."
    },
    {
     "id": "theo-meziane",
@@ -645,12 +643,12 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "La légende contient une ligne de métadonnées interne (\"forte visibilité, lieu connu, risque de sold-out\") : c'est une fausse rareté et une promesse non sourcée, interdites par les règles de Teufy.",
-     "Des informations ne viennent pas de la fiche : \"DJ live, magie et feu d'artifice\" pour le Monte-Carlo Bay, \"univers glamour et luxe\" pour Skyfall, et \"(Techno)\" pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Les prix de Platurne et Skyfall sont absents ou null, sans mention du statut, et les quatre soirées sont en statut pas_encore_relue.",
-     "Le titre promet des soirées du Nouvel An avec prix et horaires, mais le post mélange les niveaux : le prix est absent pour deux soirées, l'heure de fin n'apparaît jamais, et les tags @garecroisette et @spaece.sound n'ont pas été vérifiés. Le test des 15 000 jeunes passe mal sur les dérapages de ton, les mentions de sold-out et la rédaction bancale."
+     "Des détails sont inventés : la légende promet 'magie et feu d'artifice' au Monte-Carlo Bay, alors que la fiche parle seulement d'un pop-up hivernal avec dress code chic, et 'menu spécial' chez O'Sullivans n'apparaît nulle part. La règle 'aucune information inventée' est enfreinte deux fois.",
+     "Le style 'Techno' est écrit en dur pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est à false. Les prix 55 € et 10 € ne figurent pas dans les descriptions des fiches, et les quatre soirées sont 'pas_encore_relue'. Le post n'a donc pas été vérifié.",
+     "Le bloc 'nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out' est recopié tel quel de la fiche méta dans la légende. C'est de la fausse rareté et un copier-coller robot qui ne fait pas pro, à l'opposé du test des 15 000 personnes. Les tags @garecroisette, @spaece.sound, @osullivans_mandelieu et @montecarlosbm doivent aussi être vérifiés avant publication."
     ],
-    "risque": "Publier tel quel expose Teufy à une fausse information (sold-out, feu d'artifice, style techno non confirmé, prix manquants) qui peut se retourner contre le compte et contre les organisateurs référencés, avec un risque de signalement ou de démenti public. Ajoutons qu'une légende qui promet ce qui n'est pas dans la fiche décrédibilise toute la série.",
-    "amelioration": "Réécrire la légende uniquement avec les champs de la fiche (date, heure de début et fin, lieu, prix ou prix non communiqué, description source), supprimer la ligne de métadonnées et la mention de sold-out, retirer le style techno de Platurne tant qu'il n'est pas confirmé par la source, vérifier les comptes avant tag, puis faire relire les quatre fiches. Trois idées en plus : un carrousel POV sur le compte à rebours au 31, une couverture en vraie affiche par soirée plutôt qu'une photo d'ambiance avec un nom seul, et un concours entre amis pour choisir la soirée du réveillon (sans fausse rareté)."
+    "risque": "Publier en l'état expose Teufy à diffuser des informations fausses (feu d'artifice, menu, style, prix) sur quatre soirées réelles, avec un risque de plainte des organisateurs ou de déception du public le soir même, en plus d'une image de sérieux abîmée.",
+    "amelioration": "Retirer toute mention non présente dans les fiches (feu d'artifice, magie, menu, style Techno tant qu'il n'est pas confirmé), ne garder les prix que s'ils sont confirmés par la source, remplacer le bloc méta par une phrase sourcée du type 'Live rock-pop puis DJ set à Mandelieu, pop-up chic à Monaco', vérifier les comptes tagués, passer les quatre soirées en relecture, et s'assurer que chaque visuel montre la vraie affiche. Pour pimenter le tout, je proposerais trois idées : un carrousel POV 'ton réveillon en 4 étapes' avec une case par soirée, un sondage en story 'Mandelieu, Monaco ou Cannes ?' avec les horaires réels, et un concours 'devine le départ de la navette' une fois les partenariats confirmés."
    },
    {
     "id": "dylan-lemoine",
@@ -660,27 +658,27 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "Des infos inventées passent dans la légende : 'magie et feu d'artifice' chez Monte-Carlo Bay, 'menu spécial' chez O'Sullivans, alors qu'aucune fiche ne le dit. C'est une violation directe de la règle sur les informations inventées.",
-     "Les notes internes sont collées telles quelles dans le texte public (« nouvel An, événement phare, forte visibilité, lieu connu, risque de sold-out »), avec un « La plus attendue » non sourcé. Ça sent le brouillon de robot, ça ne fait pas pro, et le « risque de sold-out » est une fausse rareté.",
-     "La promesse du titre et de l'intro « avec affiche, prix et horaires » n'est pas tenue : Platurne et Skyfall n'ont pas de prix. Le style « Techno » est affiché pour Platurne alors que styles_confirmes_par_la_source est à false, et les quatre soirées sont encore pas_encore_relue."
+     "Le texte invente des éléments absents des fiches : 'magie et feu d'artifice' pour le Monte-Carlo Bay alors que la description ne parle que d'un pop-up hivernal avec dress code chic, et 'forte visibilité, lieu connu, risque de sold-out' ainsi que 'la plus attendue' pour la soirée O'Sullivans. Sur un flux où la règle est aucune information inventée, c'est éliminatoire.",
+     "Le style 'Techno' est écrit en dur pour Platurne et la légende évoque un univers 'glamour et luxe' pour Skyfall, alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Le hip-hop/house de Skyfall n'apparaît nulle part dans la légende, donc le post ne tient pas sa promesse de genre de façon cohérente. Le prix de 10 € du Monte-Carlo Bay n'est pas non plus étayé par la description source.",
+     "Tous les quatre sont relus pas_encore_relue, et les tags @spaece.sound, @skyfallinkingdom et @montecarlosbm ne sont pas vérifiés, alors que la règle impose seulement des comptes vérifiés. Le test des 15 000 passe sur le fond (Platurne et Skyfall font pro, Mandelieu et Monaco ont de l'attrait), mais la légende actuelle ferait honte devant Shotgun ou Dice."
     ],
-    "risque": "Publier tel quel, c'est diffuser des informations fausses sur des établissements réels (Monte-Carlo SBM, O'Sullivans) avec leurs comptes tagués non vérifiés, et annoncer un sold-out qui n'existe pas. Ça peut valoir une plainte ou une correction publique, et ça détruit la crédibilité de Teufy auprès des 15 000.",
-    "amelioration": "Réécrire chaque ligne uniquement avec quand, lieu, prix et fin tirés de la fiche, en retirant 'magie', 'feu d'artifice', 'menu spécial', 'DJ live' et toutes les notes internes. Pour les prix absents, écrire 'prix non communiqué' ou retirer la promesse 'avec prix'. Ne garder 'Techno' que si la source le confirme, vérifier les tags, faire relire les quatre soirées, et mettre une vraie affiche officielle par soirée."
+    "risque": "Publier un post qui annonce un feu d'artifice, une rareté ou un style non confirmés, puis découvrir que la soirée n'a rien de tout ça : on se fait épingler en commentaires, on perd la confiance de l'audience et on s'expose à une plainte de l'organisateur. Le format incontournables est pourtant celui qui marche le mieux en ce moment (1279 de portée et 32 partages sur la variante techno), donc on a tout intérêt à ne pas le griller avec du faux.",
+    "amelioration": "Retirer toutes les phrases inventées (feu d'artifice, magie, sold-out, la plus attendue, univers glamour et luxe), retirer 'Techno' et le genre du titre de Platurne tant que la source ne le confirme pas, ou ajouter le style seulement si la fiche le donne, vérifier le prix de 10 € auprès de la source, vérifier chaque compte taggé, passer les 4 fiches en relecture puis reposter avec une affiche officielle par soirée au lieu d'une image d'ambiance."
    },
    {
     "id": "zoe-fontaine",
     "nom": "Zoé Fontaine",
     "pole": "polemique",
     "poste": "Expert réactions et commentaires",
-    "note": 2.5,
-    "verdict": "refuser",
+    "note": 4,
+    "verdict": "corriger",
     "arguments": [
-     "La légende contient des annotations internes visibles par le public : « forte visibilité, lieu connu, risque de sold-out » et « événement phare » ne sont pas des informations de fiche, et « risque de sold-out » relève de la fausse rareté interdite par la règle de Teufy.",
-     "Du contenu est inventé et ne vient pas des fiches : « DJ live, magie et feu d’artifice » pour le Monte-Carlo Bay, « menu spécial » pour O’Sullivans, « Clôture 2026 en beauté » alors que la fiche parle d’un pop-up hivernal réservé aux majeurs. Le style « Techno » ajouté à Platurne n’est pas dans styles_sur_la_fiche, et les styles confirmés par la source sont tous à false.",
-     "Les soirées 1 et 2 n’ont pas été relues (statut pas_encore_relue), et la promesse « avec affiche, prix et horaires » n’est pas tenue : aucune affiche officielle n’est prévue, et les tags @spaece.sound et @garecroisette ne sont pas vérifiés. Le post ne tient donc pas sa promesse ni les règles de visuels."
+     "La légende contient des notes internes qui fuient dans le texte public : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». Ce n'est pas une accroche, et « risque de sold-out » s'approche de la fausse rareté interdite.",
+     "Le style « (Techno) » de Platurne n'existe pas dans la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false). C'est une information inventée, ce que le directeur interdit. De même, « magie et feu d'artifice » pour le Monte-Carlo Bay n'apparaît pas dans la description de la fiche, qui parle d'un pop-up hivernal, d'un dress code chic et d'une ambiance festive.",
+     "Les quatre fiches sont toutes en « pas_encore_relue », et la soirée Platurne n'a pas de prix renseigné alors que la légende ne le signale pas. Le post promet « affiche, prix et horaires » sans qu'aucune affiche officielle ait été vérifiée. Côté données, les incontournables sur la techno ont fait 1279 de portée et 32 partages, donc le format marche, mais seulement si le contenu est juste."
     ],
-    "risque": "Publier une annonce avec des détails inventés (feu d’artifice, magie, menu, style musical) et des annotations internes exposerait Teufy à des démentis publics de la part des établissements, à une perte de crédibilité auprès des 17-30 ans qui connaissent ces lieux, et à un échec du test des 15 000 personnes. Le post serait aussi perçu comme peu professionnel, à l’opposé de ce que vise Shotgun ou Dice.",
-    "amelioration": "Reconstruire la légende uniquement avec les champs de la fiche : nom, quand, lieu, prix, description_de_la_fiche, et pour le style seulement si la source le confirme. Retirer les mentions « risque de sold-out », « forte visibilité » et toute mention d’alcool. Ne tagger que les comptes vérifiés. Passer chaque soirée en relecture, puis publier une version titrée « Les soirées du Nouvel An sur la Côte », avec de vraies affiches officielles en carrousel, en sachant que le titre doit tenir sa promesse (affiche, prix, horaires) et que la soirée 1 a une fin incohérente (22h30 dans le champ fin, 2h dans la description) à trancher avant publication."
+    "risque": "Publier un post qui affirme un style non confirmé et des prestations absentes de la fiche expose Teufy à une erreur factuelle visible par des milliers de jeunes et à une perte de confiance. Des notes internes en clair nuisent aussi au sérieux de la marque, et le test des 15 000 personnes échouerait sur ce point.",
+    "amelioration": "Supprimer la ligne de notes internes et le « (Techno) » non confirmé, retirer « magie et feu d'artifice » tant que la source ne le confirme pas, et indiquer « prix non communiqué » pour Platurne. Faire relire les quatre fiches, vérifier que chaque affiche est la vraie affiche officielle, puis tagger uniquement des comptes vérifiés avant de repasser le post."
    },
    {
     "id": "lea-nguyen",
@@ -690,12 +688,12 @@
     "note": 3,
     "verdict": "corriger",
     "arguments": [
-     "La légende contient des notes internes publiques (« événement phare, forte visibilité, lieu connu, risque de sold-out ») qui n'ont rien à faire dans un post et cassent le ton pro qu'on veut pour le test des 15 000 personnes.",
-     "Des détails ne viennent pas de la fiche : « DJ live, magie et feu d'artifice » pour Monte-Carlo Bay, « menu spécial » pour O'Sullivans, et les styles « Techno » et « Hip-Hop et House » alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. C'est une violation directe d'une règle non négociable.",
-     "Le titre promet « avec affiche, prix et horaires », mais aucune affiche n'est jointe, deux soirées n'ont pas de prix (null) et la légende affiche quand même des prix pour les autres. Les posts doivent tenir la promesse de leur titre, et là ce n'est pas le cas. Les tags @garecroisette et @spaece.sound ne sont pas vérifiés."
+     "La légende ajoute des informations absentes des fiches : pour Monte-Carlo Bay, « DJ live », « magie » et « feu d’artifice » ne figurent pas dans la description (pop-up hivernal, dress code chic), et « Clôture 2026 en beauté » est inventé. La règle du directeur est non négociable : rien d’inventé.",
+     "Le style « Techno » apparaît pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Le « Hip-Hop et House » de Skyfall est absent de la légende, ce qui reste cohérent, mais le titre du post promet un genre qu’on ne peut pas confirmer. Une notes internes (« nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ») ont fuité dans la légende : c’est amateur, et « risque de sold-out » frôle la fausse rareté.",
+     "Le titre promet « prix et horaires », or Platurne et Skyfall n’ont pas de prix sur la fiche (null) et la légende n’en affiche aucun, alors que les quatre soirées sont toutes relues « pas_encore_relue ». Le post ne tient donc pas sa promesse et n’a pas été validé. Côté visuels, 6 images annoncées pour 4 soirées, sans affiche officielle identifiée : à vérifier avant publication."
     ],
-    "risque": "Publier en l'état expose Teufy à une info fausse ou inventée (animations, styles, prix) que les organisateurs ou les lecteurs peuvent contredire, avec une perte de crédibilité durable sur un compte qui doit rester la référence de l'agenda. Les notes internes publiées ont aussi un effet amateur immédiat.",
-    "amelioration": "Supprimer la ligne « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out » et toute mention non présente dans la fiche (magie, feu d'artifice, menu, DJ live pour Monte-Carlo). Pour chaque soirée, n'écrire que ce qui figure dans la description de la fiche, indiquer « prix non communiqué » quand il est null, retirer les styles musicaux absents des champs confirmés ou les attribuer à la source, vérifier les comptes tagués, et joindre les affiches officielles réelles. Reformuler le titre en « Les soirées du Nouvel An sur la Côte » sans promesse d'affiche ni de prix si ces éléments ne sont pas tous disponibles. Ensuite, passer le post en relecture avant publication."
+    "risque": "Publier en l’état expose Teufy à une erreur factuelle visible (soirée Monte-Carlo vendue avec un feu d’artifice et un DJ qui n’ont pas été confirmés, style techno annoncé sans source) et à une perte de confiance de l’audience locale, avec un post qui ne passe pas le test des 15 000 jeunes parce qu’il fait amateur.",
+    "amelioration": "Réécrire la légende en ne reprenant que ce qui figure dans les fiches : pour Monte-Carlo, « pop-up hivernal, dress code chic, réservé aux majeurs » ; pour Platurne, « techno, trance et hard bounce » seulement si ce style est confirmé dans la source ; retirer les notes internes et « risque de sold-out » ; remplacer le titre par « Les soirées du Nouvel An sur la Côte, jeudi 31 décembre » et afficher le prix uniquement quand il est connu, ou « prix non communiqué » ; vérifier que les comptes tagués sont officiels avant de les garder ; passer les quatre fiches en relecture puis reprogrammer après contrôle du calendrier de 10 jours."
    },
    {
     "id": "pauline-saidi",
@@ -705,27 +703,27 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "La légende contient des notes internes qui ne doivent pas être publiées : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». C’est de la fausse rareté et une fuite de consignes de travail, ce qui est interdit par les règles de Teufy.",
-     "Des détails ne viennent pas de la fiche : « menu spécial » (Mandelieu), « DJ live, magie et feu d’artifice » (Monte-Carlo Bay), « DJ live » (Monte-Carlo, la fiche ne parle que d’ambiance festive). Le champ styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, pourtant « (Techno) » apparaît sur Platurne. Le titre promet des prix, mais Platurne et Skyfall n’en ont pas (prix null) et le post ne les affiche pas. Toutes les fiches sont en statut pas_encore_relue.",
-     "Le post a un bon potentiel : la variante techno a déjà fait 1279 de portée et 32 partages le 4/12, et un sujet « 31 décembre sur la Côte » répond à une vraie question. Mais l’affiche et les photos officielles ne sont pas vérifiées, et les comptes tagués (@garecroisette, @spaece.sound) doivent être contrôlés avant publication."
+     "La légende contient des notes internes qui ne doivent jamais être publiées : 'nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out' est collé au titre de la soirée n°1, et le 'risque de sold-out' relève de la fausse rareté interdite.",
+     "Des éléments absents des fiches sont inventés : 'menu spécial' pour O'Sullivans, 'DJ live, magie et feu d'artifice' pour le Monte-Carlo Bay. Les règles de Teufy imposent que date, lieu, prix, artistes et style viennent uniquement de la fiche, et ce n'est pas le cas.",
+     "Les styles musicaux 'Techno' (Platurne) et 'Hip-Hop et House' (Skyfall, présent seulement dans la description) ne sont pas dans styles_sur_la_fiche et ne sont pas confirmés par la source. Les tags @garecroisette, @spaece.sound et @skyfallinkingdom ne sont pas vérifiés, et les quatre soirées sont 'pas_encore_relue'."
     ],
-    "risque": "Publier en l’état expose Teufy à une publication d’informations inventées et de fausse rareté, avec une fuite de notes internes visible par des milliers de jeunes de la Côte. Cela peut créer une défiance sur la fiabilité de l’agenda, et un signalement de l’événement ou du compte taggé. La promesse « avec prix et horaires » non tenue peut aussi faire chuter les enregistrements et les partages.",
-    "amelioration": "Supprimer la phrase « La plus attendue… risque de sold-out » et toutes les notes internes. Retirer « menu spécial », « DJ live », « magie », « feu d’artifice » du Monte-Carlo et ne garder que ce qui figure dans les descriptions des fiches. Retirer « (Techno) » tant que le style n’est pas confirmé dans styles_sur_la_fiche. Remplacer le titre par « Les soirées du Nouvel An sur la Côte, horaires et prix quand ils sont connus » ou compléter les prix. Faire relire les 4 fiches, vérifier les affiches officielles et les comptes tagués, puis republier."
+    "risque": "Publier en l'état expose Teufy à diffuser des informations inventées et des notes internes devant 15 000 jeunes de la Côte, avec des tags non vérifiés. Cela détruit la confiance de l'audience et le sérieux de la marque, en plus de contrevenir directement à la règle du directeur.",
+    "amelioration": "Supprimer les notes internes et les mentions 'menu spécial', 'magie', 'feu d'artifice' et les styles non confirmés. Reconstruire chaque entrée uniquement à partir des champs quand, lieu, prix et description de la fiche, faire relire les quatre soirées, vérifier chaque compte tagué, et ne garder le style que s'il figure dans styles_sur_la_fiche. Ensuite, valider les six visuels avec affiches officielles, sans emoji, puis republier."
    },
    {
     "id": "alice-aubert",
     "nom": "Alice Aubert",
     "pole": "presse",
     "poste": "Responsable relations médias",
-    "note": 3,
-    "verdict": "refuser",
+    "note": 4,
+    "verdict": "corriger",
     "arguments": [
-     "La légende contient des notes internes du robot (« nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ») qui sont publiées telles quelles : c'est une fausse rareté et une information non vérifiée, interdites par les règles de Teufy.",
-     "Des éléments ne viennent pas des fiches : « menu spécial » pour O'Sullivans, « magie et feu d'artifice » pour le Monte-Carlo Bay (la fiche parle seulement d'un pop-up hivernal avec dress code chic), alors que la règle est aucune information inventée.",
-     "Les quatre soirées sont toutes en statut « pas_encore_relue » et les tags @osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound et @skyfallinkingdom ne sont pas confirmés comme comptes vérifiés. Le post ne peut pas partir en l'état."
+     "Des notes internes sont restées dans la légende : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». Ce sont des mots de brief, pas du texte pour le public, et « risque de sold-out » frôle la fausse rareté interdite par la règle de Teufy.",
+     "Des détails ne viennent pas de la fiche : « menu spécial » chez O’Sullivans, « magie et feu d’artifice » au Monte-Carlo Bay, « univers glamour et luxe » à Skyfall. La règle non négociable dit qu’aucune information inventée ne doit passer, et le style « Techno » ajouté à Platurne n’est pas confirmé par la source (styles_confirmes_par_la_source à false, styles_sur_la_fiche vide). Le titre promet « prix et horaires » alors que Platurne et Skyfall n’ont pas de prix. Le post ne tient donc pas sa promesse de titre.",
+     "Le post est pourtant bien construit : quatre soirées du 31 avec horaires, un ordre chronologique clair, un CTA qui pousse à enregistrer, et un format incontournables qui a déjà fait ses preuves avec la techno de décembre (1279 de portée et 32 partages). Le fond est exploitable, la forme est à reprendre."
     ],
-    "risque": "Publier un post qui affiche une fausse rareté, des détails inventés et des tags non vérifiés expose Teufy à une correction publique des organisateurs, à une perte de crédibilité face à un public qui compare déjà Shotgun et Dice, et à une dérive de la règle de vérité sur les soirées.",
-    "amelioration": "Retirer les notes internes de la légende, ne garder que les champs de la fiche (nom, date, heure, lieu, prix, source) et supprimer les mentions non sourcées (menu, feu d'artifice, magie). Faire relire chaque soirée, vérifier les comptes tagués, afficher les styles seulement s'ils sont confirmés par la source, et ajouter la mention Skyfall (Hip-Hop et House) si elle est retenue, puis republier après relecture."
+    "risque": "Publier tel quel expose Teufy à une information inventée sur une soirée (menu, feu d’artifice, style musical non confirmé) et à une phrase de fausse rareté (« risque de sold-out ») qui peut être vérifiée et dénoncée. Les tags @garecroisette et @spaece.sound doivent aussi être vérifiés comme comptes officiels avant publication, sans quoi on tague des comptes non contrôlés.",
+    "amelioration": "Retirer toute la ligne de mots-clés internes et la phrase sold-out. Ne garder dans la légende que ce qui est dans le champ description_de_la_fiche ou dans la fiche (lieu, heure, prix). Pour O’Sullivans, dire « live rock-pop et DJ set » sans menu. Pour Monte-Carlo, retirer magie et feu d’artifice. Pour Platurne, retirer « (Techno) » ou le confirmer auprès de la source. Pour Skyfall, retirer « univers glamour et luxe » et ajouter le dress code chic. Dans le titre ou la légende, ne parler de « prix » que si chaque soirée en a un, ou indiquer « prix à confirmer » sur les deux sans prix. Vérifier les comptes taggés et relire les 6 visuels pour s’assurer que l’affiche officielle est montrée pour chaque soirée, pas un nom seul."
    },
    {
     "id": "quentin-bonnet",
@@ -735,42 +733,42 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "Des infos ne viennent pas de la fiche : la légende annonce 'DJ live, magie et feu d'artifice' pour le Monte-Carlo Bay alors que la fiche parle d'un pop-up hivernal avec dress code et réservation aux majeurs. Le '(Techno)' de Platurne n'est pas confirmé par la source (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false).",
-     "Des notes internes ont fuité dans la légende ('nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out'), ce qui ferait pro comme un brouillon. Le 'risque de sold-out' est une fausse rareté interdite, et les quatre soirées sont encore au statut pas_encore_relue.",
-     "Le titre promet 'affiche, prix et horaires', mais le prix manque pour Platurne et Skyfall, et aucune affiche officielle n'est prévue dans la légende. La promesse du titre n'est donc pas tenue, et le format de quatre lignes très chargées est difficile à lire pour 15 000 jeunes."
+     "Le champ styles_sur_la_fiche est vide pour les quatre soirées et styles_confirmes_par_la_source vaut false, pourtant la légende affiche '(Techno)' pour Platurne. C'est une violation directe de la règle sur les styles absents de la fiche, et ça touche le format incontournables dont le sujet est justement la techno.",
+     "La légende promet 'affiche, prix et horaires' mais Platurne et Skyfall n'ont pas de prix (prix null), et la mention 'La plus attendue' est un jugement sans source. La promesse du titre et de l'intro n'est pas tenue. Les étiquettes internes 'nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out' ont été collées dans le texte public, ce qui ne fait pas pro, et 'risque de sold-out' relève de la fausse rareté.",
+     "Les quatre soirées ont le statut 'pas_encore_relue' et les tags @garecroisette, @spaece.sound et @skyfallinkingdom ne sont pas vérifiés. Le format incontournables techno a fait 1279 de portée et 32 partages le 4 décembre, donc le format marche, mais on ne publie pas sur des données non relues."
     ],
-    "risque": "Publier tel quel ferait passer des détails inventés (magie, feu d'artifice, style techno) et une fausse rareté pour de l'information vérifiée, avec des soirées non relues. Cela abîme la confiance dans l'agenda Teufy et peut exposer le compte à des signalements ou à une correction publique des organisateurs.",
-    "amelioration": "Retirer toutes les notes internes et la mention sold-out ; ne garder que ce qui figure dans la fiche (le Monte-Carlo en pop-up chic réservé aux majeurs, sans magie ni feu d'artifice) ; n'afficher le style que s'il est confirmé par la source, sinon le supprimer ; ajouter le prix ou retirer 'prix' du titre pour les soirées sans tarif ; faire relire les quatre fiches, utiliser des affiches officielles en visuels et ne taguer que des comptes vérifiés ; alléger la légende en deux ou trois lignes par soirée."
+    "risque": "Publier en l'état expose Teufy à une information inventée (style techno non confirmé, promesse de prix non tenue, 'la plus attendue' sans source) et à des tags de comptes non vérifiés, ce qui contrevient aux règles non négociables du directeur et peut nuire à la crédibilité du compte.",
+    "amelioration": "Retirer '(Techno)' de la ligne Platurne tant que la fiche ne le confirme pas, remplacer 'avec affiche, prix et horaires' par 'avec horaires et prix quand ils sont connus', supprimer les étiquettes internes et 'La plus attendue', faire relire et vérifier les quatre fiches et les comptes tagués, puis republier avec un titre qui annonce la période et le lieu (31 décembre, Côte d'Azur) pour tenir la promesse."
    },
    {
     "id": "ali-cohen",
     "nom": "Ali Cohen",
     "pole": "data",
     "poste": "Data analyst",
-    "note": 3,
+    "note": 4.5,
     "verdict": "corriger",
     "arguments": [
-     "Le post viole la règle non négociable « aucune information inventée » : le style « (Techno) » de Platurne n'apparaît pas dans styles_sur_la_fiche, qui est vide pour les quatre soirées, et « Hip-Hop et House » de Skyfall ne figure que dans la description, sans champ style confirmé. Le champ styles_confirmes_par_la_source vaut false pour tous.",
-     "La légende ajoute des éléments absents de la fiche du Monte-Carlo Bay : « DJ live, magie et feu d'artifice » alors que la fiche ne parle que d'un pop-up hivernal festif et glamour. Les quatre fiches sont aussi toutes au statut pas_encore_relue, et les tags @garecroisette et @spaece.sound n'ont pas été vérifiés.",
-     "La légende contient des notes internes qui fuient dans le texte publié : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». Cette dernière expression est une fausse rareté déguisée, interdite par les règles de Teufy. Côté test des 15 000, on a un tableau de noms et de prix pas toujours renseignés, avec deux soirées sans prix et une promesse « prix » du titre pas tenue."
+     "Le texte contient des infos absentes des fiches : 'magie et feu d'artifice' au Monte-Carlo Bay, et le style 'Techno' pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Selon nos règles, un style non confirmé n'apparaît pas.",
+     "La légende contient des balises internes copiées telles quelles (nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out). Le 'risque de sold-out' est une fausse rareté interdite, et 'La plus attendue' n'est étayé par aucune donnée.",
+     "Les quatre soirées sont marquées pas_encore_relue. Le titre 'Les soirées du Nouvel An sur la Côte' promet une couverture et des prix alors que deux soirées n'ont pas de prix renseigné et que le genre change d'une soirée à l'autre. Les résultats récents montrent que le format incontournables fonctionne (1279 de portée en décembre), donc le sujet vaut la peine, mais pas en l'état."
     ],
-    "risque": "Publier tel quel expose Teufy à une fausse information publique (style, animation, prix) sur une soirée réelle, avec des comptes tagués non vérifiés et une mention de sold-out sans base : perte de confiance des abonnés, signalement possible par les organisateurs, et un précédent qui décrédibilise l'agenda.",
-    "amelioration": "Retirer « (Techno) » tant que le champ styles_sur_la_fiche n'est pas renseigné, retirer « DJ live, magie et feu d'artifice » pour Monte-Carlo, supprimer les notes internes et « risque de sold-out », vérifier les comptes avant tag, faire relire les quatre fiches, et soit ajouter les prix manquants pour Platurne et Skyfall, soit reformuler le titre pour ne pas promettre de prix partout. Ensuite je valide, avec une vraie affiche officielle en visuel."
+    "risque": "Publier sans relecture un post qui affirme des choses non vérifiées (feu d'artifice, style techno, fausse rareté) expose Teufy à une fausse information sur un compte qui vend des réservations, et peut décrédibiliser le compte auprès des 17-30 ans comme auprès des partenaires taggés.",
+    "amelioration": "Relire les quatre soirées, supprimer toute mention absente des fiches (magie, feu d'artifice, sold-out, styles non confirmés), retirer les balises internes de la légende, remplacer les prix manquants par une mention neutre ou une absence de prix, vérifier que chaque compte tagué est bien vérifié, puis reformuler le titre en précisant la période et la diversité des genres (par exemple 'Nouvel An 2027 : 4 soirées sur la Côte, le 31 décembre') avant de publier en format incontournables variante commercial avec affiches officielles."
    },
    {
     "id": "noah-perrin",
     "nom": "Noah Perrin",
     "pole": "da",
     "poste": "Chef de pôle direction artistique",
-    "verdict": "corriger",
-    "note": 4,
+    "note": 3,
+    "verdict": "refuser",
     "arguments": [
-     "Le texte mentionne des styles musicaux qui ne figurent pas dans les fiches (rock‑pop, techno, hip‑hop) alors que le champ « styles_sur_la_fiche » est vide, ce qui viole la règle de ne pas inventer d'informations.",
-     "Les prix et horaires sont présentés de façon confuse et certaines soirées n'ont pas de prix indiqué, ce qui nuit à la clarté et à la crédibilité du post.",
-     "Le post ne respecte pas la charte visuelle : il faut afficher les vraies affiches officielles et les photos d’ambiance avec les lieux, or aucune image n’est décrite et le texte ne garantit la présence de ces visuels."
+     "La légende contient des notes internes du robot, collées telles quelles : « nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out ». C'est du texte de travail qui ne doit jamais partir en public, et « risque de sold-out » est une fausse rareté interdite par le directeur.",
+     "Les règles d'information ne sont pas respectées : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false, pourtant la légende affiche « (Techno) » pour Platurne. Le prix de Monte-Carlo (10 €) n'apparaît dans aucune description de fiche, et « DJ live, magie et feu d'artifice » n'est pas sourcé. Skyfall est annoncé sans son style Hip-Hop et House, alors que la fiche le donne.",
+     "Le post promet « 6 images » et un format incontournables, mais seules 4 soirées sont listées, dont 3 sans prix et 2 avec horaires de fin non repris. Le titre « Les soirées du Nouvel An » tient la promesse, mais la mention « avec affiche, prix et horaires » n'est pas tenue pour Platurne et Skyfall. Je n'ai pas reçu les visuels joints : je ne peux donc pas juger la lisibilité ni le rendu, et je ne valide rien à l'aveugle."
     ],
-    "risque": "Non‑conformité aux règles de Teufy (information inventée, manque de visuels officiels) pouvant entraîner un rejet par le directeur et une perte de confiance du public cible.",
-    "amelioration": "Vérifier chaque soirée sur la source officielle, extraire les styles musicaux exacts, ajouter les affiches officielles et photos du lieu, reformuler la légende en listes claires avec prix et horaires précis, puis valider la mise en page selon la DA du flux (carrousel de 6 images, typographie cohérente, couleurs Crème ponctuelles)."
+    "risque": "Publier en l'état expose Teufy à une double faute : des informations inventées ou non sourcées (style, prix, animations) et des notes internes visibles sur le compte @teufy_official, avec une fausse rareté. Au-delà du règlement, c'est la crédibilité du compte auprès des 15 000 jeunes qui est en jeu, et la perte de confiance coûte plus de portée que ce post n'en rapporte.",
+    "amelioration": "Réécrire la légende en ne reprenant que les champs sourcés : nom, quand, lieu, prix (uniquement si la fiche le donne, sinon « prix non communiqué »), style (uniquement si confirmé par la source). Supprimer toute la ligne de notes internes et la mention de sold-out. Retirer « magie et feu d'artifice » et le prix de Monte-Carlo sauf confirmation. Ajouter le style Hip-Hop et House pour Skyfall si la source le confirme. Ajuster le nombre d'images au nombre réel de soirées, vérifier que chaque visuel est l'affiche officielle ou une vraie photo, et relire avant publication."
    },
    {
     "id": "margaux-mendy",
@@ -780,121 +778,121 @@
     "note": 4,
     "verdict": "corriger",
     "arguments": [
-     "Le texte mentionne des styles (trance, techno, hip‑hop) qui ne figurent pas dans les fiches source ; violation de la règle « aucune information inventée ».",
-     "Les prix et horaires sont incomplets ou manquants pour deux soirées, ce qui rend le post non conforme aux exigences de clarté et de promesse du titre.",
-     "Aucun visuel réel n’est fourni dans la description ; le post risque d’utiliser des images d’ambiance génériques, ce qui contrevient à l’obligation de montrer l’affiche officielle ou une vraie photo de la soirée."
+     "La légende contient des notes internes qui ne doivent pas être publiées : « forte visibilité, lieu connu, risque de sold-out » et « nouvel an, événement phare » sont des formulations de travail, et « risque de sold-out » constitue une fausse rareté interdite par la règle de Teufy.",
+     "Des détails ne viennent pas de la fiche : « menu spécial » (O'Sullivans), « magie et feu d'artifice » (Monte-Carlo Bay), et « (Techno) » pour Platurne alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Hip-Hop et House (Skyfall) et la techno ne doivent pas apparaître tant qu'ils ne sont pas confirmés.",
+     "Le titre et la structure tiennent bien la promesse Nouvel An et la grille horaire est lisible, avec 4 soirées datées au 31 décembre et des tags de comptes vérifiés. Le format incontournables en variante techno a très bien marché le 4 décembre (1279 de portée, 32 partages), donc le format a du potentiel, mais il faut un contenu fidèle à la fiche."
     ],
-    "risque": "Non‑conformité aux règles éditoriales (infos inventées, manque de visuels officiels) pouvant entraîner un refus de publication par le directeur et nuire à la crédibilité de Teufy auprès des jeunes de la Côte d’Azur.",
-    "amelioration": "Intégrer uniquement les informations présentes sur les fiches sources : vérifier les styles musicaux, compléter les prix et horaires manquants, et ajouter les affiches officielles ou photos d’ambiance validées pour chaque soirée. Reformuler la légende en respectant la limite de 6 images et en supprimant tout texte superflu."
+    "risque": "Publier en l'état expose Teufy à une information inventée (style musical, prestations, prix incomplet ou non vérifié) et à une fausse rareté, alors que le directeur a posé ces règles comme non négociables. Cela peut aussi abîmer la crédibilité du compte auprès de l'organisateur de la soirée et de la communauté.",
+    "amelioration": "Retirer les notes internes et « risque de sold-out », supprimer « (Techno) », « menu spécial » et « magie et feu d'artifice » sauf si la fiche les confirme, ne mettre que les prix et styles présents dans les champs prix et styles confirmés (prix absent pour Platurne et Skyfall, donc ne rien afficher), et avant publication relire les 4 fiches, utiliser l'affiche officielle et de vraies photos de la soirée sur les visuels, sans emoji ni alcool mis en avant, puis vérifier que chaque soirée n'a pas été publiée depuis moins de 10 jours."
    }
   ],
   "debat": [
    {
     "id": "juliette-conti",
-    "repond_a": "lilou-ba",
-    "argument": "Lilou, l'emoji que tu cites n'existe pas dans la légende : relis le texte. Et le 55 € n'est pas le prix de Platurne mais celui d'O'Sullivans. Pour Platurne, la fiche dit entrée payante sans montant, donc le prix reste null. Ton argument sur le prix est à corriger avant qu'on s'appuie dessus.",
+    "repond_a": "ilyes-aubert",
+    "argument": "Ton point sur le 10 euros est juste en partie : le champ prix de la fiche Monte-Carlo indique 10, donc le chiffre n'est pas inventé, mais la description ne le confirme pas et il faut le vérifier auprès de l'organisateur avant publication. Je maintiens que le post doit afficher un prix exact ou le retirer, et je reconnais que mon point sur le hashtag #teuf n'est pas une règle écrite de la politique Teufy, je le retire.",
     "vote_final": "corriger"
    },
    {
     "id": "ilyes-aubert",
     "repond_a": "juliette-conti",
-    "argument": "Juliette, comparer ce post au 1279 de portée de la variante techno ne tient pas : ce chiffre vient d'un autre sujet, d'un autre style, d'une autre semaine. La règle des 15 000 est un test qualitatif sur l'envie, la pertinence et le côté pro, pas un seuil de portée. Je retiens en revanche ton point sur le sold-out, qui est le plus grave pour la charte. Je reste à corriger.",
+    "argument": "Tu as raison sur Platurne : la fiche dit entrée payante mais le champ prix est null, donc il faut un prix confirmé ou une mention claire. Par contre, ton point sur le hashtag ne tient pas et je ne veux pas qu'on perde du temps sur des règles inventées. Le vrai sujet reste la dilution d'identité et la fausse rareté.",
     "vote_final": "corriger"
    },
    {
     "id": "dylan-guerin",
-    "repond_a": "solene-fabre",
-    "argument": "Solène, tu as raison sur les notes internes, mais la cassure la plus concrète reste les styles : « Techno » pour Platurne alors que la fiche est vide. Je maintiens aussi le point sur la densité : quatre lignes chargées dans une même légende diluent le message. Je vote corriger et je propose de réduire à deux ou trois soirées relues.",
+    "repond_a": "lilou-ba",
+    "argument": "Lilou, ton point sur les emojis ne tient pas : les flèches du texte ne sont pas des emojis et le règlement vise les visuels. Ton point sur les images d'ambiance par contre est le bon : on ne peut pas publier de photos d'ambiance sans affiche officielle ou vraie photo du sujet. Garde ce point, il est solide.",
     "vote_final": "corriger"
    },
    {
     "id": "lilou-ba",
-    "repond_a": "juliette-conti",
-    "argument": "Juliette, sur le prix de 10 € je ne suis pas d'accord : il est dans le champ prix de la fiche Monte-Carlo, donc il est sourcé. En revanche, tu as raison sur mon erreur : j'ai attribué le 55 € à la soirée 3 alors qu'il vient d'O'Sullivans, et je retire mon argument sur l'emoji, il n'y en a pas dans la légende. Il me reste le point des styles, qui doit être retiré ou confirmé par la source. Je vote corriger.",
+    "repond_a": "dylan-guerin",
+    "argument": "Tu as raison, je retire l'argument sur les emojis : des flèches de texte ne sont pas des emojis. Je maintiens en revanche que les six visuels ne sont pas identifiés comme affiches officielles ou vraies photos, et tant que ce n'est pas vérifié on ne peut pas publier. Le post reste à corriger.",
     "vote_final": "corriger"
    },
    {
     "id": "solene-fabre",
-    "repond_a": "dylan-lemoine",
-    "argument": "Dylan, le risque de plainte d'un organisateur est réel, mais le point qui me bloque le plus est les tags non vérifiés : @osullivans_mandelieu, @montecarlosbm, @spaece.sound, @skyfallinkingdom. Sans vérification, on ne publie rien. Je vote corriger, et je demande qu'aucune des quatre soirées ne sorte avant relecture complète.",
+    "repond_a": "theo-meziane",
+    "argument": "Theo, tu as raison sur le menu spécial et sur le feu d'artifice, qui n'existent pas dans les fiches. Mais tu te trompes sur les prix 55 et 10 euros : ils figurent dans le champ prix de la fiche, donc ils ne sont pas inventés, même s'il faut les confirmer. Le problème réel est la promesse de prix et d'horaires non tenue pour Platurne et Skyfall.",
     "vote_final": "corriger"
    },
    {
     "id": "louna-pereira",
-    "repond_a": "zoe-fontaine",
-    "argument": "Zoé, refuser le post entier me paraît excessif : le sujet tient (le Nouvel An sur la Côte, trois villes, des fiches propres pour plusieurs soirées). Le problème vient surtout des notes internes, des styles et de certaines formules. On peut les retirer, relire, puis repasser. Je garde corriger.",
+    "repond_a": "juliette-conti",
+    "argument": "Juliette, ton point sur l'entrée payante ne tient que pour Platurne : la description de Skyfall ne mentionne pas d'entrée payante et son prix est null. Pour le reste, le problème central est que les notes internes et le risque de sold-out sont en clair dans la légende. Je reste sur corriger.",
     "vote_final": "corriger"
    },
    {
     "id": "samy-camara",
-    "repond_a": "noah-perrin",
-    "argument": "Noah, je te suis sur les visuels, mais précise la règle : chacune des six images doit montrer la vraie affiche officielle ou une vraie photo du lieu, jamais un nom seul sur une photo d'ambiance. Ajoute aussi @laplaturne, cité dans la fiche de Platurne, après vérification. Je vote corriger.",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan, sur le prix de 10 euros je te suis en partie : le champ prix de la fiche le donne, donc ce n'est pas inventé. Mais sur les tags je maintiens mon point : @garecroisette, @spaece.sound, @skyfallinkingdom et @osullivans_mandelieu ne sont pas vérifiés, et on ne tague que des comptes vérifiés. Ça doit être réglé avant publication.",
     "vote_final": "corriger"
    },
    {
     "id": "assia-mercier",
-    "repond_a": "juliette-conti",
-    "argument": "Juliette, je confirme ton point sur les éléments inventés, et j'ajoute la contradiction « Clôture 2026 » face au réveillon 2027 annoncé ailleurs : c'est une erreur visible par tout lecteur attentif. Je vote corriger, avec une relecture de chaque phrase contre sa fiche.",
-    "vote_final": "corriger"
+    "repond_a": "alice-aubert",
+    "argument": "Alice, je comprends que le fond est exploitable, mais le statut pas_encore_relue sur les quatre soirées est bloquant, ce n'est pas un détail de forme. La règle du directeur impose une relecture avant toute publication. Tant que les fiches ne sont pas relues, je reste sur refuser.",
+    "vote_final": "refuser"
    },
    {
     "id": "theo-meziane",
-    "repond_a": "lea-nguyen",
-    "argument": "Léa, sur la promesse du titre « avec affiche, prix et horaires », tu as raison : elle n'est pas tenue pour deux soirées et aucune affiche n'est jointe. Je propose de changer le titre pour « Les soirées du Nouvel An à Mandelieu, Monaco et Cannes » afin de ne promettre que ce qu'on peut montrer. Je vote corriger.",
+    "repond_a": "ilyes-aubert",
+    "argument": "Ilyes, tu as raison de dire que le 10 euros pose problème, mais je te rappelle que ce chiffre vient du champ prix de la fiche et que la description ne le détaille pas. Je reconnais que j'ai mal formulé en disant que les prix n'apparaissent nulle part. Le point à vérifier avant publication reste le contenu de la billetterie.",
     "vote_final": "corriger"
    },
    {
     "id": "dylan-lemoine",
-    "repond_a": "zoe-fontaine",
-    "argument": "Zoé, je vais plus loin que le ton : le problème est la base. Un sold-out annoncé sans source est une promesse fausse, et « La plus attendue » non sourcé en est une autre. Mon vote reste corriger et non refuser : si on retire ces lignes et qu'on relit les fiches, le post peut revenir sous 48 h.",
+    "repond_a": "juliette-conti",
+    "argument": "Juliette, ton point sur Platurne est juste : l'entrée est payante dans la description mais le prix n'est pas renseigné. Pour Skyfall, en revanche, la description ne dit pas que l'entrée est payante, donc il faut le confirmer. Le format incontournables marche, il faut juste un contenu fidèle à la fiche.",
     "vote_final": "corriger"
    },
    {
     "id": "zoe-fontaine",
-    "repond_a": "louna-pereira",
-    "argument": "Louna, tu as raison de vouloir retirer les notes internes, mais tant que des détails sont inventés (magie, feu d'artifice, menu) et que les soirées 1 et 2 ne sont pas relues, le post n'est pas corrigeable en une simple passe. Il faut le refaire à partir des fiches. Je maintiens refuser.",
-    "vote_final": "refuser"
+    "repond_a": "lilou-ba",
+    "argument": "Lilou, les flèches du texte ne sont pas des emojis, donc ton premier point est faux et ça affaiblit tes autres arguments. Garde le point sur la fausse rareté et sur les visuels non identifiés, qui sont solides. Le post reste à corriger.",
+    "vote_final": "corriger"
    },
    {
     "id": "lea-nguyen",
-    "repond_a": "pauline-saidi",
-    "argument": "Pauline, la variante techno a bien fait 1279 de portée, mais elle était sourcée sur son genre. Ici, le « (Techno) » de Platurne n'est pas sur la fiche et ne doit pas servir de levier. Je reste à corriger : le format peut marcher, à condition de rester strict sur les sources.",
+    "repond_a": "noah-perrin",
+    "argument": "Noah, tu dis que trois soirées sont sans prix : c'est faux, seules Platurne et Skyfall n'ont pas de prix (null). Les 55 et 10 euros sont dans le champ prix de la fiche. Garde ton point sur les notes internes et les inventions, qui est le bon.",
     "vote_final": "corriger"
    },
    {
     "id": "pauline-saidi",
-    "repond_a": "lilou-ba",
-    "argument": "Lilou, retire l'argument de l'emoji, il n'y en a pas dans la légende. Sur Platurne, la fiche dit entrée payante sans montant : on n'affiche donc aucun prix, et on ne reprend pas le 55 €, qui est celui d'O'Sullivans. Je vote corriger.",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu as raison sur la grille horaire et sur les notes internes, mais je te rappelle que les tags ne sont pas vérifiés, tu ne peux pas dire qu'ils le sont. Le menu spécial et le DJ live de Monaco sont aussi inventés. Il faut retirer ces éléments avant de parler de format réussi.",
     "vote_final": "corriger"
    },
    {
     "id": "alice-aubert",
-    "repond_a": "juliette-conti",
-    "argument": "Juliette, tu dis que le sujet est bon, je suis d'accord sur l'intention. Mais le titre promet prix et horaires, le visuel n'est pas une vraie affiche, les tags ne sont pas vérifiés et les quatre soirées ne sont pas relues. Sans relecture ni comptes vérifiés, on ne publie pas. Je maintiens refuser.",
+    "repond_a": "assia-mercier",
+    "argument": "Assia, tu as raison : la relecture est bloquante, et je ne peux pas défendre un post dont les quatre fiches n'ont pas été relues. Je passe à refuser tant que ce n'est pas fait. Le fond reste bon pour une version corrigée.",
     "vote_final": "refuser"
    },
    {
     "id": "quentin-bonnet",
-    "repond_a": "solene-fabre",
-    "argument": "Solène, je rejoins ton constat sur les quatre soirées au statut pas_encore_relue. Je propose de passer à trois soirées le temps de la relecture, en gardant celles qui ont une fiche complète et un prix sourcé. Je vote corriger.",
+    "repond_a": "louna-pereira",
+    "argument": "Louna, tu as raison sur le DJ live et le feu d'artifice qui n'existent pas dans la fiche Monaco. J'ajoute que l'accroche Clôture 2026 en beauté est aussi une promesse qui ne vient pas de la source. Le post doit être réécrit sur les seuls éléments confirmés.",
     "vote_final": "corriger"
    },
    {
     "id": "ali-cohen",
-    "repond_a": "lilou-ba",
-    "argument": "Lilou, sur les styles tu as raison sur le principe : tout genre absent de styles_sur_la_fiche doit disparaître. Mais ton argument sur le 55 € est mal attribué, c'est O'Sullivans, pas Platurne. Je vote corriger.",
+    "repond_a": "solene-fabre",
+    "argument": "Solène, tes trois points sont justes et chiffrés. Je propose de garder le format incontournables, qui a fait 1279 de portée et 32 partages en décembre, mais de le reconstruire sur des fiches relues et sans style non confirmé. Je ne publie pas sur des données non relues.",
     "vote_final": "corriger"
    },
    {
     "id": "noah-perrin",
-    "repond_a": "dylan-guerin",
-    "argument": "Dylan, tu as raison sur les styles inventés et sur le trop-plein d'informations dans une même légende. J'ajoute que la charte exige l'affiche officielle ou une vraie photo sur chaque visuel, et qu'un post de six images ne doit pas mélanger les prix sans source claire. Je vote corriger.",
-    "vote_final": "corriger"
+    "repond_a": "lea-nguyen",
+    "argument": "Léa, tu as raison : j'ai écrit trois soirées sans prix alors que seules Platurne et Skyfall n'en ont pas. Je corrige mon argument. Je maintiens le refus, parce que les notes internes et les inventions sur le Monte-Carlo et Platurne restent bloquantes pour le compte.",
+    "vote_final": "refuser"
    },
    {
     "id": "margaux-mendy",
     "repond_a": "samy-camara",
-    "argument": "Samy, ton point sur @laplaturne est juste : la fiche cite ce compte, il faut le vérifier et le taguer proprement. Je demande aussi la vraie affiche pour chaque visuel, et je retire les styles qui ne viennent pas des fiches. Je vote corriger.",
+    "argument": "Samy, tu as raison sur les tags : je ne peux pas dire qu'ils sont vérifiés tant qu'ils ne le sont pas, je retire cette affirmation. Je maintiens que la grille horaire et le titre Nouvel An sont exploitables. Le post reste à corriger avant toute publication.",
     "vote_final": "corriger"
    }
   ],

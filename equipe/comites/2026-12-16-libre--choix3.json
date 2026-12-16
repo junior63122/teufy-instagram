@@ -462,5 +462,462 @@
     "raphael-benali"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix3",
+   "titre": "Les soirées du Nouvel An sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31, tout le monde pose la même question : on le passe où ? Les soirées du Nouvel An de la Côte, avec horaires. Soirées à Mandelieu-la-Napoule, Monaco et Cannes le 31 décembre. - NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON – O'Sullivans Mandelieu, Mandelieu-la-Napoule – 19h30 – 55 €. - New Year's Eve at Monte-Carlo Bay Hotel & Resort – Monte-Carlo Bay Hotel & Resort, Monaco – 20h00 – pop-up hivernal, dress code chic, ambiance festive, réservé aux majeurs. - Platurne – New Year Blast – Gare Maritime de Cannes – 21h00, avec Spaece Sound en invité. - Skyfall – Casino Royal New Year’s Eve 2027 – Skyfall, Cannes – 23h00. Le 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - L’agenda complet, jour par jour : teufyparty.com TeufyParty cotedazur cotedazurnightlife teuf nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (Platurne) : la légende écrit « Platurne – New Year Blast » alors que le nom de la fiche est « Platurne – New Year Techno Blast ». Le mot « Techno » est retiré, ce qui ne correspond pas au champ nom de la fiche.",
+  "le": "2026-12-16T18:20:40.717Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 11
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (Platurne) : la légende écrit « Platurne – New Year Blast » alors que le nom de la fiche est « Platurne – New Year Techno Blast ». Le mot « Techno » est retiré, ce qui ne correspond pas au champ nom de la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit « Platurne – New Year Blast » alors que le nom exact de la fiche est « Platurne – New Year Techno Blast ». Le mot « Techno » est retiré, ce qui crée un fait écrit qui ne correspond pas à la fiche. La vérification des faits renvoie la même erreur (faits_ok à false). Les visuels ne sont pas fournis dans le dossier, donc ils ne peuvent pas être validés comme fidèles à la fiche.",
+   "corrections": [
+    "Remplacer « Platurne – New Year Blast » par « Platurne – New Year Techno Blast » dans la légende, exactement comme dans le champ nom de la fiche.",
+    "Faire relire les quatre fiches (statut pas_encore_relue) avant toute republication.",
+    "Fournir les six visuels et vérifier que chacun est une affiche officielle ou une vraie photo du sujet, sans emoji, sinon retirer le titre « avec affiche » et ne garder que « avec horaires ».",
+    "Vérifier chaque compte tagué (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) et ne garder que les comptes vérifiés ; présenter Spaece Sound comme invité et non comme organisateur.",
+    "Ne reprendre aucun style musical dans la légende tant que styles_confirmes_par_la_source reste à false.",
+    "Ne pas afficher de prix pour Platurne et Skyfall (prix null) ; ne citer les prix de O'Sullivans (55 €) et de Monte-Carlo (10 €) qu'après relecture des fiches."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus sur un fait faux : la légende écrit « Platurne – New Year Blast » alors que le nom de la fiche est « Platurne – New Year Techno Blast ». La vérification des faits renvoie la même erreur (faits_ok à false) et la rédaction en chef refuse pour ce motif, que je suis. S'y ajoutent des règles du directeur non respectées : les quatre fiches restent en statut pas_encore_relue, les styles cités ne sont pas confirmés par la source (styles_confirmes_par_la_source à false), et les comptes tagués ne sont pas vérifiés. Les six visuels ne sont pas dans le dossier, donc ils ne peuvent pas être évalués au regard de la règle de vrai sujet.",
+   "corrections": [
+    "Remplacer « Platurne – New Year Blast » par « Platurne – New Year Techno Blast » dans la légende, à l'identique du champ nom de la fiche.",
+    "Faire relire les quatre fiches (statut pas_encore_relue) avant toute republication.",
+    "Ne reprendre aucun style musical dans le post tant que styles_confirmes_par_la_source reste à false.",
+    "Ne garder que les comptes tagués vérifiés ; présenter Spaece Sound comme invité et non comme organisateur.",
+    "Ne pas afficher de prix pour Platurne et Skyfall (prix null) ; ne citer les prix de O'Sullivans (55 €) et de Monte-Carlo (10 €) qu'après relecture des fiches.",
+    "Fournir les six visuels et vérifier que chacun est une affiche officielle ou une vraie photo du sujet, sans emoji ; sinon retirer « avec affiche » du titre et ne garder que « avec horaires ».",
+    "Revoir le nombre de visuels (six) au regard des quatre soirées, pour que chaque image montre un sujet identifiable.",
+    "Pour l'accroche, mettre en avant un seul angle clair (les quatre rendez-vous du 31 avec horaires) plutôt qu'un mélange de genres, et garder la mise en forme de la grille."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont toujours en statut pas_encore_relue et les corrections demandées au tour précédent n'ont pas été faites : le robot republie quasiment à l'identique, ce qui viole la règle de vérification des informations.",
+     "La légende affiche des styles absents de la fiche ou non confirmés par la source (techno, trance, hip-hop, house, rock-pop, hits dancefloor) alors que styles_confirmes_par_la_source vaut false partout, et le nom de Platurne ne correspond pas à la fiche (New Year Techno Blast). Le titre 'Les soirées du Nouvel An' et le 'avec horaires' tiennent, mais le reste ne tient pas la promesse.",
+     "Les comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) ne sont pas vérifiés, Spaece Sound est présenté comme invité sans vérification, et les prix 55 € et 10 € n'ont pas été relus alors que deux soirées n'ont aucun prix : au test des 15 000, ce post fait amateur et non pro."
+    ],
+    "risque": "Publier des infos non relues (prix, styles, nom de soirée, tags) sur des soirées payantes expose Teufy à une erreur factuelle visible par des milliers de followers, à une demande de retrait d'un organisateur ou d'un lieu, et à une perte de crédibilité sur le compte @teufy_official au moment où le réveillon est le sujet n°1 de la semaine.",
+    "amelioration": "Ne rien republier avant relecture des quatre fiches ; retirer toute mention de style musical, retirer les tags non vérifiés, aligner le nom de Platurne sur la fiche, n'afficher que les prix confirmés (55 € et, après relecture, 10 €) et écrire 'prix non communiqués' ou rien pour Platurne et Skyfall ; puis republier avec de vraies affiches ou photos du sujet, sans emoji, en gardant le titre 'avec horaires'."
+   },
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Les prix pour Platurne et Skyfall sont null, mais le texte les présente comme payants, créant une incohérence avec la règle de ne pas afficher de prix lorsqu'ils sont inconnus.",
+     "2. Le tag @spaece.sound est utilisé comme organisateur alors qu’il est invité ; cela viole la règle de ne taguer que les comptes vérifiés et les organisateurs.",
+     "3. Les styles musicaux mentionnés (live rock‑pop, techno, hip‑hop, etc.) ne sont pas confirmés par la source, ce qui contrevient à la règle de ne pas afficher de styles non vérifiés."
+    ],
+    "risque": "Mauvaise réputation et perte de confiance des abonnés, risque de sanction interne pour non‑conformité aux règles de Teufy.",
+    "amelioration": "Relire chaque fiche, confirmer les prix et styles, retirer les tags non vérifiés, et mettre à jour la légende pour ne mentionner que les informations confirmées."
+   },
+   {
+    "id": "elias-camara",
+    "nom": "Elias Camara",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Les prix sont incohérents : O'Sullivans 55 €, Monte‑Carlo 10 € (mais source ne mentionne pas le prix), Platurne et Skyfall sans prix affichés. Cela crée une confusion et viole la règle de ne pas afficher de prix non confirmés.",
+     "2. Aucun style musical n’est confirmé par la source (styles_confirmes_par_la_source=false). Mentionner live rock‑pop, techno, hip‑hop etc. viole la règle d’authenticité.",
+     "3. Plusieurs comptes tagués ne sont pas vérifiés (ex. @montecarlosbm, @spaece.sound). Les tags non vérifiés sont interdits et peuvent nuire à la crédibilité du compte."
+    ],
+    "risque": "Perte de confiance des abonnés et possible sanction de la plateforme pour contenu non conforme aux règles de Teufy.",
+    "amelioration": "Faire relire chaque fiche, confirmer les prix et styles, retirer les tags non vérifiés, et ne publier que les informations explicitement présentes dans les sources officielles."
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le prix de Monte‑Carlo est indiqué à 10 € alors que la fiche source ne précise pas de tarif, ce qui viole la règle d’authenticité des informations.",
+     "2. Les styles musicaux mentionnés (live rock‑pop, techno, trance, hip‑hop, house) ne sont pas confirmés par la source, ce qui crée une fausse promesse de contenu musical.",
+     "3. Les tags @montecarlosbm et @spaece.sound ne sont pas vérifiés, et Spaece Sound est invité, pas organisateur, ce qui enfreint la règle de tag vérifié et de rôle correct."
+    ],
+    "risque": "Publier un contenu contenant des informations non vérifiées pourrait entraîner une perte de crédibilité et un risque de sanction par Instagram pour contenu trompeur.",
+    "amelioration": "Faire relire toutes les fiches, retirer les prix non confirmés, supprimer les styles non vérifiés, et ne taguer que les comptes vérifiés correspondant aux organisateurs. Vérifier que les visuels sont des affiches officielles avant publication."
+   },
+   {
+    "id": "karim-santos",
+    "nom": "Karim Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont encore en statut pas_encore_relue et la source Instagram ne confirme aucun style (styles_confirmes_par_la_source à false), alors que la description parle de live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop et house. Selon la règle du directeur, un style absent de la fiche n'a rien à faire dans le post.",
+     "Le post affiche un prix de 10 € pour Monte-Carlo, qui n'apparaît que dans le champ prix et n'a pas été relu, et il laisse les soirées Platurne et Skyfall sans prix alors que leur champ est null. Une absence de prix ne doit pas être lue comme de la gratuité, et un prix non vérifié reste une information inventée.",
+     "Le nom de Platurne diverge entre la légende (New Year Blast) et la fiche (New Year Techno Blast), et les tags @osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound et @skyfallinkingdom n'ont pas été vérifiés. Au test des 15 000, un post qui se contredit sur le nom et tague des comptes douteux ne fait pas pro, il fait amateur."
+    ],
+    "risque": "Publier maintenant, c'est diffuser à 15 000 jeunes de la Côte des prix, styles et noms de soirées non vérifiés, avec des tags non vérifiés. Si une info est fausse, on perd la confiance de l'audience et on expose Teufy à un signalement ou à une mise en cause par les établissements. Le format commercial avec six visuels non confirmés comme affiches officielles aggrave le risque.",
+    "amelioration": "Faire relire les quatre fiches, puis ne garder que les champs confirmés (date, horaires, lieu, prix seulement si la source le donne, style seulement si confirmé). Retirer les tags non vérifiés, aligner le nom de Platurne sur la fiche, présenter Spaece Sound comme invité, et ne republier qu'avec de vraies affiches ou de vraies photos du sujet, sans emoji ni mention de réduction. Vérifier aussi que cette soirée n'est pas repassée dans un post depuis moins de 10 jours."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont toujours en statut pas_encore_relue et les styles ne sont pas confirmés par la source (styles_confirmes_par_la_source à false), alors que la légende et les descriptions reprennent quand même hip-hop, house, techno, trance et hard bounce. C'est exactement ce que le directeur interdit : une information qui n'est pas dans la fiche ne doit pas apparaître.",
+     "Les cinq comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) ne sont pas vérifiés, et Spaece Sound est présenté comme invité alors qu'il est cité comme tel dans la fiche de Platurne. Le nom de Platurne dans la légende (« New Year Blast ») ne correspond pas à celui de la fiche (« New Year Techno Blast »). Et le titre « avec horaires » promet un détail de prix qui reste partiel : deux soirées n'ont pas de prix, et celui de Monte-Carlo (10 €) n'est même pas repris dans la légende.",
+     "Ce post reprend mot pour mot les corrections demandées au tour précédent sans qu'aucune ne soit traitée : fiches non relues, comptes non vérifiés, visuels non confirmés. Le robot a déjà reçu la liste et ne l'a pas appliquée. Au test des 15 000, un post qui affiche des prix et des styles inventés et des tags non vérifiés ne fait pas pro, et il abîme la confiance de l'audience pour une soirée du 31 qui doit au contraire être la plus solide de l'année."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser des prix, des styles et des tags qui ne viennent pas des fiches (et à taguer des comptes non vérifiés), ce qui est une violation directe des règles du directeur, avec un risque de démenti public et de perte de crédibilité au moment où le trafic du 31 décembre compte le plus.",
+    "amelioration": "Faire relire les quatre fiches et vérifier les cinq comptes avant toute nouvelle version. Retirer les styles non confirmés et les prix absents ou null (ne garder que les 55 € de l'O'Sullivans, si confirmé). Aligner le nom de Platurne sur la fiche, présenter Spaece Sound comme invité, retirer « avec affiche » du titre tant que les visuels ne sont pas des affiches officielles ou de vraies photos du sujet, et ne reprendre le post qu'avec la légende corrigée et sans emoji."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Quatre fiches sur quatre sont encore au statut pas_encore_relue et les styles musicaux ne sont pas confirmés par la source (styles_confirmes_par_la_source à false) : la légende ajoute pourtant live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop et house, ce qui viole la règle de non-invention.",
+     "Le prix de Platurne et de Skyfall est null, mais la légende les laisse sans prix alors que le 10 € de Monte-Carlo n'est pas relu ; le lecteur ne sait pas ce qui est vérifié, et les tags @osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound et @skyfallinkingdom ne sont pas vérifiés, Spaece Sound est présenté comme invité alors que la fiche le classe comme tel sans en faire un organisateur, donc le post ne tient pas le test des 15 000 personnes.",
+     "Le titre et la légende parlent d'horaires et de soirées du Nouvel An, mais six images sont annoncées pour quatre soirées, sans preuve qu'il s'agit d'affiches officielles ou de vraies photos du sujet : le post ne montre pas le sujet en vrai et risque de paraître fait à la va-vite."
+    ],
+    "risque": "Publier une information non relue (prix, styles, tags, visuels) sur un compte public expose Teufy à une erreur factuelle visible par des milliers de jeunes du 06, à un signalement d'un organisateur sur un tag non vérifié, et à une perte de confiance durable en plein pic du 31 décembre : une seule fausse information virale coûte plus cher que la portée gagnée.",
+    "amelioration": "Ne pas republier en l'état : faire relire les quatre fiches et sourcer chaque prix (sinon écrire prix non communiqué, sans jamais suggérer la gratuité), retirer les styles non confirmés, ne garder que les comptes vérifiés en tag, corriger Spaece Sound en invité, titrer Les soirées du Nouvel An sur la Côte avec horaires, et choisir six vraies affiches ou photos du sujet sans emoji ; en parallèle, ouvrir un post reel brut filmé au téléphone de l'appli en usage pour tester la régularité."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont toutes en statut pas_encore_relue et styles_confirmes_par_la_source vaut false, alors que la règle est claire : aucune information non vérifiée. Je demande les sources avant tout, et là je n'ai que des liens Instagram non relus.",
+     "Les styles musicaux (live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop et house) ne figurent dans aucun champ styles_sur_la_fiche, donc ils n'ont rien à faire dans la légende. Le 10 € de Monte-Carlo n'est confirmé que par le champ prix, pas par une relecture.",
+     "Les corrections du tour précédent n'ont pas été faites : tags @osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound et @skyfallinkingdom non vérifiés, Spaece Sound cité en organisateur alors qu'il est invité, et le nom Platurne – New Year Blast ne correspond pas à la fiche (New Year Techno Blast). Le titre promet des horaires alors que plusieurs prix restent absents, et les visuels ne sont pas confirmés comme affiches officielles."
+    ],
+    "risque": "Publier en l'état expose Teufy à une annonce fausse sur quatre soirées (styles, prix, nom d'artiste ou d'organisateur), à des tags de comptes non vérifiés et à une image peu professionnelle face au test des 15 000 jeunes : au final, une perte de crédibilité bien plus coûteuse que quelques partages gagnés.",
+    "amelioration": "Relire les quatre fiches et les confirmer à la source, retirer tous les styles non confirmés, n'afficher que les prix présents dans les fiches (aucun prix pour Platurne et Skyfall), aligner le nom Platurne sur la fiche, retirer les tags non vérifiés et présenter Spaece Sound comme invité, puis republier avec un titre sobre et de vraies affiches officielles. Si la relecture n'est pas faite d'ici là, je préfère une version plus courte, avec seulement les soirées confirmées."
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux sont mentionnés sans validation (rock‑pop, techno, hip‑hop, house) alors que le champ styles_confirmes_par_la_source est à false, ce qui viole la règle de ne pas inventer de styles.",
+     "Des prix sont affichés pour des soirées où le prix est null (Platurne, Skyfall) ou non confirmé (Monte‑Carlo 10 €) ; cela contrevient à l’interdiction de présenter des prix incertains ou de créer une fausse rareté.",
+     "Les tags prévus (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) ne sont pas tous vérifiés et le tag Spaece Sound est mal utilisé (invité, pas organisateur), ce qui enfreint la règle de ne taguer que des comptes vérifiés."
+    ],
+    "risque": "Publication d’informations non vérifiées (styles, prix, tags) qui pourrait entraîner une perte de crédibilité auprès du public cible de 25‑30 ans et une sanction du directeur pour non‑respect des non‑négociables.",
+    "amelioration": "Faire relire chaque fiche, confirmer les styles et les prix auprès des organisateurs, ne publier que les visuels officiels d’affiches, et ne taguer que les comptes vérifiés (ex. @osullivans_mandelieu, @montecarlosbm, @garecroisette, @skyfall) avant de republier."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Quatre fiches sur quatre sont au statut pas_encore_relue et aucun style musical n'est confirme par la source (styles_confirmes_par_la_source à false). La légende parle pourtant de live rock-pop, de DJ set hits dancefloor, de techno et de hip-hop/house : c'est de l'information inventée, interdite par le directeur.",
+     "Les prix sont incohérents. Platurne et Skyfall ont un prix null, et la légende ne les affiche pas, mais le 10 € de Monte-Carlo n'est issu que du champ prix, sans relecture. Un lecteur qui compare avec la fiche voit tout de suite le flou, et ça fait amateur face à Shotgun ou Dice.",
+     "Le tag Spaece Sound est présenté comme un organisateur alors que la fiche le cite comme invité. Les comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) n'ont pas été vérifiés. Le format commercial peut porter, mais l'angle « avec horaires » tient mieux que « avec affiche » tant que les visuels ne sont pas confirmés comme affiches officielles."
+    ],
+    "risque": "Publier en l'état, c'est annoncer des styles et des prix non confirmés et tagguer un artiste comme organisateur alors qu'il est invité. Un organisateur qui repère l'erreur peut demander le retrait, et la crédibilité de Teufy auprès des 15 000 jeunes de la Côte en prend un coup dès le premier commentaire.",
+    "amelioration": "Avant republication : faire relire les quatre fiches et ne garder que les champs confirmés (nom, date, heure, lieu). Supprimer tous les styles musicaux de la légende. Afficher le prix uniquement pour O'Sullivans (55 €) et mettre « prix non communiqué » pour les autres, sans sous-entendre la gratuité. Retirer les tags non vérifiés, corriger Spaece Sound en « avec Spaece Sound en invité », et tenir le titre sur « avec horaires ». Vérifier que les six visuels sont de vraies affiches ou de vraies photos du sujet, sans emoji. Une fois ces points réglés, le post peut partir sur le format commercial, qui fonctionne bien en décembre."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les fiches ne sont pas relues ; le statut \"pas_encore_relue\" viole la règle de validation avant publication.",
+     "Aucun style musical n'est confirmé (styles_confirmes_par_la_source = false) alors que la légende mentionne plusieurs genres, ce qui contrevient à la règle d'absence d'informations non vérifiées.",
+     "Des tags non vérifiés et un tag incorrect (Spaece Sound) sont présents, ce qui enfreint la règle de n'utiliser que des comptes vérifiés."
+    ],
+    "risque": "Publication d'informations non confirmées (prix, styles, tags) qui peut entraîner une perte de crédibilité et des sanctions de la direction pour non‑respect des non‑négociables.",
+    "amelioration": "Faire relire chaque fiche, confirmer les styles et prix via les sources officielles, ne conserver que les comptes Instagram vérifiés et remplacer le tag Spaece Sound par le compte organisateur officiel, puis valider les six visuels comme affiches officielles avant de republier."
+   },
+   {
+    "id": "louna-nguyen",
+    "nom": "Louna Nguyen",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "amelioration": "Remplacer les 6 images par les 4 affiches officielles vérifiées (ou 3 si une est manquante) et reformuler la légende pour ne lister que les 4 soirées avec leurs horaires exacts, en supprimant toute mention de prix non confirmé ou de style musical non validé par la source.",
+    "arguments": [
+     "La légende mentionne des styles musicaux (rock-pop, techno, trance, hip-hop) et des détails (dress code, invités) qui ne sont pas confirmés par le champ 'styles_confirmes_par_la_source' (false), ce qui viole la règle absolue de non-invention d'information.",
+     "Le prix de 10 € pour Monte-Carlo Bay est isolé dans le champ 'prix' mais non corroboré par la description ou la source vérifiée, et les prix null pour Platurne et Skyfall créent une incohérence commerciale dans un post 'commercial' qui doit inspirer confiance.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées crée un ratio incohérent ; si les visuels ne sont pas des affiches officielles distinctes pour chaque événement, le post échoue au test des 15 000 personnes (manque de propreté visuelle et de clarté)."
+    ],
+    "note": 3,
+    "risque": "Publication d'informations non vérifiées (styles, prix, détails) qui exposeront Teufy à des signalements d'erreurs factuelles et à une perte de crédibilité auprès des organisateurs et de l'audience.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "nom": "Thomas Nguyen",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont toujours en statut pas_encore_relue et aucune correction du tour précédent n'a été appliquée : la règle « aucune information inventée » ne peut pas être garantie.",
+     "Les styles musicaux (live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop, house) ne sont pas confirmés par la source (styles_confirmes_par_la_source à false) et la fiche de la soirée 2 n'en mentionne aucun, alors qu'ils figurent dans les descriptions reprises par le robot. Le prix de Monte-Carlo (10 €) n'apparaît que dans le champ prix, et le titre de Platurne diverge de la fiche (« New Year Blast » contre « New Year Techno Blast »).",
+     "Les comptes tagués ne sont pas vérifiés et le tag Spaece Sound est présenté comme un organisateur alors qu'il est invité ; sur six visuels, aucune preuve qu'il s'agit d'affiches officielles ou de vraies photos du sujet. Au test des 15 000, un post de ce niveau d'approximation ne fait pas pro, à l'opposé de Shotgun ou DICE."
+    ],
+    "risque": "Publier en l'état expose Teufy à une erreur factuelle publique (horaires, prix, styles, organisateurs) et à un signalement de compte non vérifié ou d'organisateur qui ne se reconnaît pas. Une seule erreur sur un réveillon, date où tout le monde regarde, peut abîmer la confiance durablement, alors que le gain en portée reste incertain : le format incontournables en version techno a fait 1279 de portée, mais le même format a aussi fait 333 sans partage.",
+    "amelioration": "Relire les quatre fiches auprès de chaque source, puis ne garder que les champs confirmés (nom, date, heure, lieu, prix seulement si présent dans la fiche). Retirer les styles non confirmés et le mot « avec affiche » tant que les visuels ne sont pas validés ; titrer « Les soirées du Nouvel An sur la Côte, avec horaires ». Ne garder que les comptes vérifiés, corriger Spaece Sound en invité, aligner le nom de Platurne sur sa fiche, et refaire les visuels avec de vraies affiches ou photos, sans emoji. Vérifier aussi le budget de production des visuels, point que j'ai tendance à oublier."
+   },
+   {
+    "id": "tom-benali",
+    "nom": "Tom Benali",
+    "pole": "presse",
+    "poste": "Chef de pôle relations presse",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post affiche des styles musicaux (live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop, house) alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est à false. La règle du directeur est claire : un style absent de la fiche ne doit pas apparaître, et la légende promet des soirées 'avec horaires' qui ne tiennent pas face à un contrôle.",
+     "Le prix est inventé pour Platurne et Skyfall (prix null) et le 10 € de Monte-Carlo ne vient que d'un champ non relu. Les quatre fiches sont toujours en pas_encore_relue, et les corrections demandées au tour précédent n'ont pas été appliquées, donc le post ne passe ni le contrôle d'information ni le test des 15 000 personnes, qui exige un contenu pro et fiable.",
+     "Le titre de Platurne ('New Year Blast') ne correspond pas à la fiche ('New Year Techno Blast'), Spaece Sound est présenté comme organisateur alors qu'il est invité, et les cinq tags ne sont pas vérifiés. Le titre 'Les soirées du Nouvel An sur la Côte' promet une couverture que six visuels non confirmés comme affiches officielles ne peuvent pas porter."
+    ],
+    "risque": "Publier maintenant expose Teufy à diffuser des informations fausses (styles, prix, rôle d'un artiste, tags de comptes non vérifiés) auprès de 15 000 jeunes de la Côte, ce qui détruit la crédibilité de la marque sur un créneau (le 31) où elle se joue. Un mauvais tag ou un prix faux se corrige mal une fois le post partagé.",
+    "amelioration": "Faire relire les quatre fiches à la source, puis reconstruire le post sur ce qui est confirmé : retirer tous les styles non confirmés, écrire 'prix non communiqué' là où le prix est null, ne garder que les tags de comptes vérifiés, aligner le titre de Platurne sur la fiche et présenter Spaece Sound comme invité. Titrer 'avec horaires' seulement si les horaires sont confirmés, et ne mettre en visuel que de vraies affiches ou de vraies photos du lieu, sans emoji. Une fois ces points validés, le post pourra revenir en correction et passer le test des 15 000."
+   },
+   {
+    "id": "elias-rolland",
+    "nom": "Elias Rolland",
+    "pole": "redaction",
+    "poste": "Rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches ont toujours le statut pas_encore_relue et les styles musicaux ne sont pas confirmés par la source, alors que les corrections demandées au tour précédent n'ont pas été appliquées : le texte reprend encore techno, trance, hip-hop, house, rock-pop et DJ set hits dancefloor.",
+     "Le post contient des erreurs concrètes : le titre annonce « New Year Techno Blast » alors que la légende écrit « New Year Blast », le prix de Monte-Carlo (10 €) figure dans la fiche mais n'est pas sourcé, et la légende ne tient pas la promesse du titre « Les soirées du Nouvel An sur la Côte » puisqu'elle ne couvre que quatre adresses sur Mandelieu, Monaco et Cannes.",
+     "Les comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) n'ont pas été vérifiés, et Spaece Sound est présenté comme un invité sans avoir été confirmé comme tel au-delà de la fiche Platurne ; le test des 15 000 jeunes de la Côte ne passe pas tant que ces erreurs restent visibles."
+    ],
+    "risque": "Publier en l'état, c'est diffuser des informations non vérifiées (styles, prix, tags, nom de soirée) sous la signature de Teufy, avec des comptes tiers tagués sans autorisation ni vérification, et un visuel dont on ne sait pas s'il s'agit d'une vraie affiche. Au-delà de l'image, cela peut créer un litige avec un organisateur et fragiliser la confiance du public sur l'agenda.",
+    "amelioration": "Faire relire les quatre fiches et ne reprendre que les informations confirmées (date, heure, lieu, prix seulement si présent dans la fiche, et aucun style tant que styles_confirmes_par_la_source reste à false) ; aligner le titre sur la réalité (par exemple « Les soirées du Nouvel An sur la Côte, avec horaires » si les prix restent partiels) ; retirer les comptes non vérifiés, corriger le nom Platurne, présenter Spaece Sound comme invité, et ne publier que des visuels vérifiés comme affiches officielles ou vraies photos, sans emoji."
+   },
+   {
+    "id": "lilou-hamdi",
+    "nom": "Lilou Hamdi",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne passe pas la règle d'or de Teufy : les styles musicaux (live rock-pop, DJ set hits dancefloor, techno, trance, hard bounce, hip-hop, house) ne figurent dans aucun styles_sur_la_fiche et ne sont pas confirmés par la source, alors qu'ils sont présentés comme des faits dans la légende.",
+     "Le titre promet « avec affiche » alors que les six visuels ne sont pas validés comme affiches officielles, et la légende annonce des prix alors que trois soirées sur quatre n'ont pas de prix fiable : Platurne et Skyfall sont à null, Monte-Carlo n'apparaît qu'en 10 € sans relecture, et le titre de Platurne ne correspond pas à la fiche (« New Year Techno Blast » devient « New Year Blast »).",
+     "Les quatre fiches sont encore pas_encore_relue, et les comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) ne sont pas vérifiés. Spaece Sound est présenté comme un tag organisateur alors qu'il n'est qu'invité. On a déjà reçu ces corrections au tour précédent et elles n'ont pas été faites : on ne publie pas un post qui répète les mêmes erreurs."
+    ],
+    "risque": "Publier en l'état, c'est afficher sur le compte officiel des styles, des prix et des tags non vérifiés, avec des promesses de titre qui ne tiennent pas. Pour une soirée qui se déroule le 31, un prix faux ou un lieu mal étiqueté envoie des gens au mauvais endroit, et le compte perd la confiance des 15 000 jeunes qu'on vise. En plus, le post de soirées de réveillon mélange des offres très différentes, sans rapport direct avec les résultats récents qui montrent que seule la techno bien cadrée a vraiment marché (1279 de portée et 32 partages le 4/12).",
+    "amelioration": "Repartir sur un format restreint : un post « Nouvel An à Mandelieu et Cannes, avec horaires » qui ne garde que les soirées dont la fiche est relue et confirmée (au minimum O'Sullivans, avec son horaire 19h30 à 22h30 puis DJ set, et Platurne en tant que soirée avec prix null retiré), titre aligné sur ce qui est vérifié, uniquement des comptes tagués vérifiés, six visuels réels validés, aucun style non confirmé, et aucun prix affiché sans source. Si la relecture ne passe pas avant le 31, on décale ou on retire le post."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches sont en statut pas_encore_relue et styles_confirmes_par_la_source vaut false pour chacune, pourtant la légende affiche des styles (techno, trance, hard bounce, hip-hop, house, rock-pop) qui ne sont confirmés nulle part. C'est exactement la règle « aucune information inventée » qu'on ne peut pas tordre.",
+     "Les prix sont bancals : Platurne et Skyfall ont un prix null et le 10 € de Monte-Carlo n'apparaît que dans le champ prix, pas dans la description de la fiche. Une soirée sans prix confirmé ne devrait pas passer pour un post « avec horaires » fiable devant 15 000 jeunes de la Côte.",
+     "Les comptes tagués (@osullivans_mandelieu, @montecarlosbm, @garecroisette, @spaece.sound, @skyfallinkingdom) n'ont pas été vérifiés, et le titre « avec horaires » promet une précision qu'on n'a pas encore validée. Sans source vérifiée, je ne vois pas de quoi on se sert pour défendre ce post. Et les visuels joints ne sont pas dans le dossier que j'ai reçu : je ne peux pas juger lisibilité, DA ou rendu pro, donc je ne valide rien à l'aveugle."
+    ],
+    "risque": "Publier sur @teufy_official des styles musicaux, des prix et des tags non confirmés, c'est risquer de donner une fausse information à 15 000 personnes, de tagguer des comptes qui n'ont rien demandé, et de perdre la crédibilité de Teufy face à Shotgun ou Dice. Le directeur a posé des règles non négociables, et ce post les viole sur au moins trois points.",
+    "amelioration": "Faire relire les quatre fiches et passer chaque style, prix et horaire au crible de la source ; retirer les styles non confirmés de la légende et ne garder que les prix explicitement confirmés. Vérifier chaque compte tagué et n'en garder que les comptes vérifiés, en corrigeant Spaece Sound comme invité. Ne garder « avec horaires » que si les horaires sont confirmés, retirer « avec affiche » tant que les visuels ne sont pas validés comme affiches officielles ou vraies photos sans emoji, puis renvoyer le post pour une nouvelle revue avec les visuels joints."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Les prix de Monte‑Carlo (10 €) et O’Sullivans (55 €) ne sont pas confirmés par la source ; la fiche indique un champ prix mais aucune preuve sur la page ; publier avec ces chiffres risque de créer une erreur de facturation.",
+     "2. Les styles musicaux mentionnés (live rock‑pop, techno, trance, hip‑hop, house) sont non confirmés (styles_confirmes_par_la_source = false) ; cela viole la règle de ne pas afficher de styles non attestés.",
+     "3. Les visuels ne sont pas vérifiés : aucune preuve qu’ils sont des affiches officielles ou des photos du sujet ; sans confirmation, la légende « avec affiche » est trompeuse et non conforme aux règles de Teufy."
+    ],
+    "risque": "Mauvaise réputation et perte de confiance des abonnés, pouvant entraîner un drop de portée et de réservations.",
+    "amelioration": "Relire chaque fiche, confirmer les prix et styles via les pages officielles, retirer les visuels non vérifiés, et ne publier que les informations certifiées. Une fois validé, republier avec un visuel clair, sans emoji, et un tag uniquement de comptes vérifiés."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "karim-santos",
+    "argument": "Je soutiens le point de Karim sur le nom Platurne et les tags, mais je nuance : le titre tient, le reste non. Je maintiens refuser, car on ne peut pas republier une liste de corrections déjà ignorée deux tours de suite. Au test des 15 000, il n'y a pas de marge.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-meziane",
+    "repond_a": "elias-camara",
+    "argument": "Elias a raison sur les prix, mais il range Monte-Carlo dans le même sac que Platurne et Skyfall alors que 10 € existe dans le champ prix. Je demande de sortir ce chiffre tant que la fiche n'est pas relue, et de ne garder O'Sullivans que si sa fiche est relue aussi. Je passe à corriger, sous condition stricte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-camara",
+    "repond_a": "adam-ricci",
+    "argument": "Adam a raison : les corrections du tour précédent n'ont pas été traitées, et c'est ce qui me fait descendre à corriger ferme. Je ne vais pas jusqu'au refus, car une version limitée aux prix présents dans les fiches relues tient la route. Je maintiens corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-santos",
+    "repond_a": "karim-santos",
+    "argument": "Karim présente le 10 € de Monte-Carlo comme inventé, et je retiens ce point : la description de la fiche ne donne aucun tarif, seul le champ prix en parle. Le problème est la relecture, pas forcément le chiffre. Sans relecture, pas de 10 € dans la légende. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "karim-santos",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste a raison sur le risque de demande de retrait par un organisateur et sur les comptes non vérifiés. Ce n'est pas un détail de style : le post doit être refait après relecture des quatre fiches. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin pointe l'écart entre six visuels et quatre soirées, et je le reprends. Un visuel qui n'est pas une affiche officielle ne se défend pas devant un organisateur. Le problème n'est pas une retouche mais toute la chaîne de vérification. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "elias-rolland",
+    "argument": "Elias a raison : le tag Spaece Sound présenté comme organisateur et le nom de Platurne qui diverge de la fiche sont des erreurs à corriger. Mais un ancien organisateur sait qu'un tag non vérifié peut faire fuir un lieu avant même le 31. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux soulève le titre avec affiche alors que rien ne prouve que les visuels sont officiels, et je la rejoins. J'ajoute que la seule source disponible est une page Instagram non relue. Pour un public jeune, la confiance se perd vite. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "repond_a": "lilou-hamdi",
+    "argument": "Lilou relie le post aux résultats récents : la version techno a marché, pas un mélange de genres. C'est un point de ton utile pour la voix de marque. Je passe à corriger, car une version centrée sur un seul angle, horaires confirmés et sans styles, peut sortir. Celle-ci non.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "tom-benali",
+    "argument": "Tom a raison sur la promesse du titre : un bad buzz commence souvent par un titre qui ne tient pas. Je propose de passer à avec horaires et de retirer les styles. Je reste sur corriger, mais rien ne doit partir tant que les prix ne sont pas relus.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "thomas-nguyen",
+    "argument": "Thomas a raison sur le ton : un post approximatif ne fait pas pro. Mais le fond est la vérification, sur quatre soirées. Je maintiens corriger plutôt que refuser, car une version réduite et relue peut sortir.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louna-nguyen",
+    "repond_a": "clara-lopez",
+    "argument": "Clara pointe les prix affichés pour des soirées dont le prix est null : c'est le point de conversion le plus coûteux. Sur un post commercial, un prix faux fait fuir au moment de réserver. Je passe à refuser, car je ne vois pas de version de celui-ci qui me convainc en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia a raison : le statut pas_encore_relue prime sur tout le reste. Je maintiens refuser, et je demande qu'une checklist de relecture soit imposée avant toute republication automatique.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-benali",
+    "repond_a": "laura-santos",
+    "argument": "Laura a raison sur les tags : un organisateur qui découvre son compte tagué sans vérification, ou présenté comme organisateur alors qu'il est invité, décroche immédiatement. C'est un sujet de relations presse. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elias-rolland",
+    "repond_a": "antoine-meziane",
+    "argument": "Antoine a raison sur l'incohérence entre Platurne et Skyfall présentés comme payants alors que leur prix est null, et je l'ajoute à mes erreurs. Je maintiens refuser : rédiger autrement ne répare pas la fiche, il faut d'abord relire les quatre soirées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste a raison sur la valeur du test des 15 000. Je reste sur refuser, avec un point de données : la version techno a fait 1279 de portée et 32 partages, mais ce post mélange quatre soirées sans angle, donc rien ne pousse au partage.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison : les visuels ne sont pas vérifiés, et je ne les ai pas reçus non plus. Je ne peux pas valider une image que je n'ai pas vue, donc le post n'est pas évaluable en l'état. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : les styles musicaux n'ont rien à faire dans un post où aucun n'est confirmé par la source. Je passe à corriger : une version avec horaires confirmés, sans styles, et des visuels identifiés comme affiches officielles peut tenir. Le reste est à refaire.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "baptiste-garcia",
+    "antoine-meziane",
+    "elias-camara",
+    "laura-santos",
+    "karim-santos",
+    "adam-ricci",
+    "valentin-renard",
+    "dounia-esposito",
+    "clara-lopez",
+    "nina-amrani",
+    "valentin-esposito",
+    "louna-nguyen",
+    "thomas-nguyen",
+    "tom-benali",
+    "elias-rolland",
+    "lilou-hamdi"
+   ]
+  }
  }
 ]
