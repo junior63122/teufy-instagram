@@ -79,3 +79,7 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 - 2026-12-16 16:10 UTC · choix entre 1 posts : **aucun approuvé, rien n’est publié** (libre refuse 0.333)
 - 2026-12-16 16:38 UTC · libre--choix2 « Les soirées du Nouvel An sur la Côte » : **valide** (pour 0, à corriger 18, contre 0) · Les faits de la légende (dates, horaires, lieux, prix 55 € et 10 €, noms des soirées, dress codes, réservation aux majeurs, strict door policy) figurent sur les fiches. Aucun prix n'est affiché pour Platurne ni Skyfall. Les styles cités (live rock-pop, DJ set, techno) apparaissent dans les descripti · equipe/comites/2026-12-16-libre--choix2.json
 - 2026-12-16 16:38 UTC · choix entre 1 posts : **libre--choix2** « Les soirées du Nouvel An sur la Côte » retenu (libre--choix2 valide 0.5)
+
+## Questions tranchées par le comité, 2026-12-16 17:11 (avis simulés)
+
+- concerts-assis-agenda : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
