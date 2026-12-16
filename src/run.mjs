@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto';
 //                debat, reel:weekend, reel:techno, reel:petits-prix
 // Options : --dry-run  --now=2026-11-09T12:00:00Z  --fixtures=tests/fixtures
 //           --quoi (affiche seulement la publication du jour)  --horaire (avec --quoi : attend l'heure apprise)
-import { readFile, writeFile, rm, mkdir, appendFile, readdir, copyFile, rename } from 'node:fs/promises';
+import { readFile, writeFile, rm, mkdir, appendFile, readdir, copyFile, rename, cp } from 'node:fs/promises';
 import { existsSync, copyFileSync, readFileSync, readdirSync, rmSync, mkdirSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
@@ -561,7 +561,52 @@ async function choisirParComite(j, id) {
   console.log(`[${id}] ${candidats.length} post(s) préparé(s) pour le comité : ${candidats.map((c) => `« ${c.pub.titre || c.pub.type} »`).join(', ') || 'aucun'}`);
   try {
     if (!candidats.length) throw new Error('Comité marketing : aucun post à examiner (tous les formats ont échoué)');
-    const res = await comiteChoisir(candidats.map((c) => ({ ...c, pub: { ...c.pub, id: c.id }, dir: path.join(MEDIA_DIR, c.dossier) })), { config });
+    const examiner = (liste) => comiteChoisir(liste.map((c) => ({ ...c, pub: { ...c.pub, id: c.id }, dir: path.join(MEDIA_DIR, c.dossier) })), { config });
+    let res = await examiner(candidats);
+    // Urgence (directeur, 16/12/2026 : « si le comité ne valide pas un post, ça doit être une urgence ; il faut ultra rapidement un
+    // autre post avec les modifs, pour qu'en 10-15 min au plus il valide le post ») : dans le même passage, les posts refusés sont
+    // corrigés selon les corrections exigées (légende réécrite, aucun fait ajouté) et un format pas encore présenté est préparé ;
+    // le comité les réexamine aussitôt, jusqu'à un post approuvé ou la fin du délai (config.equipe.urgence_minutes, 15).
+    const U = config.equipe || {}, t0 = Date.now(), delai = Number(U.urgence_minutes ?? 15) * 60e3, tours = Number(U.urgence_tours ?? 3);
+    const { reviserLegende } = await import('./equipe-robot.mjs');
+    for (let tour = 1; !res.gagnant && tour <= tours && Date.now() - t0 < delai; tour++) {
+      const refuses = res.candidats.filter((r) => r.decision === 'refuse').sort((a, b) => (b.voix || 0) - (a.voix || 0)); // les mieux notés d'abord
+      if (!refuses.length && res.candidats.every((r) => r.decision === 'absent')) { console.error(`::warning::[${id}] urgence : comité impossible à réunir (IA), pas de nouveau tour.`); break; }
+      console.error(`::warning::[${id}] URGENCE (tour ${tour}) : aucun post approuvé, corrections et nouveau post soumis au comité tout de suite.`);
+      const nouveaux = [];
+      for (const r of refuses.slice(0, 2)) {
+        const c = candidats.find((x) => x.id === r.id); if (!c || !r.corrections?.length) continue;
+        const legende = await reviserLegende(c.pub, r.corrections, { config });
+        if (!legende) { console.error(`[${id}] urgence : « ${c.pub.titre || c.pub.type} » non corrigeable sans inventer (révision refusée).`); continue; }
+        const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
+        await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true });
+        await cp(path.join(MEDIA_DIR, c.dossier), path.join(MEDIA_DIR, cid), { recursive: true });
+        const pub = { ...c.pub, legende, corrections_appliquees: r.corrections, corrige_de: c.id };
+        await writeFile(path.join(MEDIA_DIR, cid, 'publication.json'), JSON.stringify(pub, null, 2));
+        nouveaux.push({ id: cid, dossier: cid, pub, format: `${c.format || c.pub.type} corrigé` });
+      }
+      // Un format pas encore présenté (type et variante), en dehors des genres déjà publiés aujourd'hui.
+      const presente = (sl) => candidats.some((c) => c.pub?.type === sl.type && (c.pub?.variante || '') === (sl.variante || ''));
+      COMITE_DIFFERE = true;
+      try {
+        for (const sl of secoursPossibles(j.slot, deja).filter((sl) => !presente(sl))) {
+          if (Date.now() - t0 > delai) break;
+          const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
+          try { await prepare(sl, j.now, cid); const pub = lirePub(cid); if (pub) { nouveaux.push({ id: cid, dossier: cid, pub, format: libelleSecours(sl) }); break; } }
+          catch (err) { console.error(`[${id}] urgence : ${libelleSecours(sl)} impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
+        }
+        // Moins de 2 nouveaux posts : le post prévu est refait (autre tirage : titre, soirées, photo, mise en page).
+        if (nouveaux.length < 2 && Date.now() - t0 < delai) {
+          const cid = `${id}--choix${candidats.length + nouveaux.length + 1}`;
+          try { await prepare(j.slot, j.now, cid); const pub = lirePub(cid); if (pub) nouveaux.push({ id: cid, dossier: cid, pub, format: 'post prévu refait' }); }
+          catch (err) { console.error(`[${id}] urgence : post prévu refait impossible : ${err.message}`); await rm(path.join(MEDIA_DIR, cid), { recursive: true, force: true }); }
+        }
+      } finally { COMITE_DIFFERE = false; }
+      if (!nouveaux.length) { console.error(`[${id}] urgence : aucun nouveau post possible.`); break; }
+      candidats.push(...nouveaux);
+      res = await examiner(nouveaux);
+      console.log(`[${id}] urgence tour ${tour} (${Math.round((Date.now() - t0) / 60e3)} min) : ${res.gagnant ? `« ${res.gagnant.id} » approuvé` : 'toujours aucun post approuvé'}.`);
+    }
     if (!res.gagnant) throw new Error(`Comité marketing : aucun des ${candidats.length} posts approuvé (${res.candidats.map((c) => `${c.id} ${c.decision}`).join(', ')})`);
     const g = candidats.find((c) => c.id === res.gagnant.id);
     if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }

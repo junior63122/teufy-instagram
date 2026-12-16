@@ -81,6 +81,7 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
     styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', fiche_lue: s.styles_web !== true, relecture: vueRelecture(s, relecture),
     ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
+    ...(p.corrections_appliquees?.length ? { corrections_demandees_au_tour_precedent: p.corrections_appliquees } : {}),
     resultats_recents: resultats.slice(-8) };
 }
 

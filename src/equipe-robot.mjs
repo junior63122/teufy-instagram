@@ -62,6 +62,37 @@ export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(con
   return d;
 }
 
+// --- Urgence après un refus (directeur, 16/12/2026 : « si le comité ne valide pas un post, ça doit être une urgence ; il faut
+// ultra rapidement un autre post avec les modifs, pour qu'en 10-15 min au plus il valide le post ») ----------------------------
+/** Corrections exigées par le comité (rédaction en chef, direction, journaliste, améliorations des avis), sans doublon. */
+export function correctionsDuComite(d = {}, max = 8) {
+  const brut = [...(d.redaction?.corrections || []), ...(d.direction?.corrections || []), ...(d.faits?.erreurs || []),
+    ...(d.avis || []).filter((a) => !a.erreur && a.verdict !== 'publier').map((a) => a.amelioration)];
+  const vus = new Set(); const out = [];
+  for (const c of brut) { const t = String(c || '').replace(/\s+/g, ' ').trim(); const k = t.toLowerCase(); if (t.length < 4 || vus.has(k)) continue; vus.add(k); out.push(t.slice(0, 300)); if (out.length >= max) break; }
+  return out;
+}
+const NOMBRES = (t) => (String(t || '').match(/\d+(?:[.,:h]\d+)?/g) || []).map((x) => x.replace(/[.,:h]/g, ':'));
+/** Une révision n'ajoute aucun nombre (date, heure, prix) absent du texte d'origine : rien d'inventé. */
+export function revisionSure(avant, apres) {
+  const ok = new Set(NOMBRES(avant));
+  return !!String(apres || '').trim() && NOMBRES(apres).every((n) => ok.has(n));
+}
+const SCHEMA_REVISION = { type: 'object', additionalProperties: false, required: ['legende'], properties: { legende: { type: 'string' } } };
+/** Légende réécrite selon les corrections du comité ; null si l'IA échoue ou si la révision ajoute un fait. */
+export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(config, { comite: true }) } = {}) {
+  if (!corrections?.length || !pub?.legende) return null;
+  const { nettoyerLegende } = await import('./captions.mjs');
+  let r;
+  try {
+    r = await ia('revision', { system: "Tu es le rédacteur des légendes Instagram de Teufy (agenda des soirées de la Côte d'Azur). Tu appliques les corrections exigées par le comité marketing. Règles absolues : n'invente rien, n'ajoute aucune date, heure, prix, lieu, artiste ni style qui ne soit pas déjà dans la légende ; retire ce que le comité dit non sourcé ; pas d'emoji ; pas de fausse rareté ; garde les mentions @ et les hashtags existants. Réponds en français.",
+      prompt: `Légende actuelle :\n${pub.legende}\n\nCorrections exigées par le comité :\n${corrections.map((c, i) => `${i + 1}. ${c}`).join('\n')}\n\nRéécris la légende complète en appliquant ces corrections.`, schema: SCHEMA_REVISION });
+  } catch { return null; }
+  const legende = nettoyerLegende(String(r?.legende || ''));
+  if (!revisionSure(pub.legende, legende) || legende === pub.legende) return null;
+  return legende;
+}
+
 // Plusieurs posts préparés : le comité examine chacun (dans l'ordre, l'IA gratuite a un quota par minute), puis garde le meilleur
 // approuvé (choisirCandidat). Chaque examen est archivé comme un comité ordinaire (equipe/comites/, journal.md).
 export async function comiteChoisir(candidats, { config, ia = iaEquipe(config, { comite: true }), now = new Date(), examiner = comiteAvantPublication, journal = path.join(DOSSIER, 'journal.md') } = {}) {
@@ -72,7 +103,7 @@ export async function comiteChoisir(candidats, { config, ia = iaEquipe(config, {
     res.push({ ...c, decision_comite: d });
   }
   const g = choisirCandidat(res);
-  const resume = res.map((c) => ({ id: c.id, titre: c.pub?.titre || c.pub?.type || '', decision: c.decision_comite.decision, voix: voixDe(c.decision_comite), motif: c.decision_comite.motif }));
+  const resume = res.map((c) => ({ id: c.id, titre: c.pub?.titre || c.pub?.type || '', decision: c.decision_comite.decision, voix: voixDe(c.decision_comite), motif: c.decision_comite.motif, corrections: correctionsDuComite(c.decision_comite) }));
   try { if (journal) appendFileSync(journal, `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · choix entre ${res.length} posts : ${g ? `**${g.id}** « ${g.pub?.titre || ''} » retenu` : '**aucun approuvé, rien n’est publié**'} (${resume.map((r) => `${r.id} ${r.decision} ${r.voix}`).join(' ; ')})\n`); } catch { /* journal facultatif */ }
   return { gagnant: g ? { id: g.id, ...g.decision_comite } : null, candidats: resume };
 }
