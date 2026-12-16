@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-at-monte-carlo-bay-hotel-et-resort-2026-12-31@teufy
+DTSTAMP:20261216T082548Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:New Year's Eve at Monte-Carlo Bay Hotel & Resort
+LOCATION:Monte-Carlo Bay Hotel & Resort\, Monaco
+DESCRIPTION:Clôture 2026 en beauté avec un DJ live\, magie et feu d’art
+ ifice au Monte‑Carlo Bay.\nInfos : https://www.instagram.com/reel/Dg-V3Y
+ mq3wU/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/reel/Dg-V3Ymq3wU/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : New Year's Eve at Monte-Carlo Bay Hotel & Resort
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : New Year's Eve at Monte-Carlo Bay Hotel & Resort
+END:VALARM
+END:VEVENT
+END:VCALENDAR

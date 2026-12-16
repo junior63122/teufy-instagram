@@ -11988,5 +11988,50 @@
    "nom": "Taxi Régusse",
    "m": 331
   }
+ },
+ "43.74855,7.43897": {
+  "le": "2026-12-16T08:24:17.157Z",
+  "parkings": [
+   {
+    "nom": "Parking des Carmes",
+    "type": "underground",
+    "payant": true,
+    "m": 346
+   },
+   {
+    "nom": "Parking du Larvotto",
+    "type": "underground",
+    "payant": true,
+    "m": 376
+   },
+   {
+    "nom": "Annonciade",
+    "type": "underground",
+    "payant": null,
+    "m": 696
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Sporting",
+    "type": "bus",
+    "m": 106,
+    "lignes": ""
+   },
+   {
+    "nom": "Larvotto",
+    "type": "bus",
+    "m": 190,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Boulevard d'Italie",
+   "m": 267
+  },
+  "taxi": {
+   "nom": "",
+   "m": 301
+  }
  }
 }

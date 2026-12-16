@@ -8,6 +8,95 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "New Year's Eve at Monte-Carlo Bay Hotel & Resort",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Monte-Carlo Bay Hotel & Resort",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-V3Ymq3wU/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "electro",
+        "house"
+      ],
+      "description": "Le compte Monte‑Carlo SBM te propose un pop‑up hivernal au Monte‑Carlo Bay Hotel & Resort pour le réveillon. Au programme : cocktails signatures, spécialités montagnardes, un DJ live, des performances et un feu d’artifice à minuit. Entrée 10 € avec une consommation incluse, gratuit avant minuit. Dress code chic, ambiance festive et glamour, réservé aux majeurs. Réserve vite, l’ambiance sera très demandée.",
+      "public_cible": 0.95,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "NYE dans un lieu prestigieux de Monaco, DJ live et feu d’artifice, forte visibilité Instagram.",
+      "accroche": "Clôture 2026 en beauté avec un DJ live, magie et feu d’artifice au Monte‑Carlo Bay !",
+      "instagram": [
+        "montecarlosbm"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Uptown Nice New Year's Eve",
+      "start": "2026-12-31T21:00:00.000Z",
+      "venue": "Town – Up Town & Down Town",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "house",
+        "techno",
+        "Electro",
+        "House"
+      ],
+      "description": "Uptown Nice te donne rendez‑vous le 31 décembre au Town (25 Rue Benoit Bunico, Vieux Nice) pour le dernier soir de l’année. Deux espaces : happy‑hour cocktails de 20h à 22h, puis le dancefloor s’enflamme de 22h à 5h avec le DJ set de djmccry_. Entrée 10 € incluant une boisson, gratuite avant minuit. Dress code correct, pièce d’identité obligatoire, ambiance électro‑house pour danser jusqu’au petit matin.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "NYE local très suivi, double concept et DJ set, forte interaction sur Instagram.",
+      "accroche": "Double ambiance, cocktails en haut, dancefloor en bas, pour accueillir 2027 à Nice !",
+      "instagram": [
+        "uptown.nice"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
+      "lien_verifie": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Naho Club Weekend Sessions",
+      "start": "2026-12-16T23:00:00.000Z",
+      "venue": "Naho Club",
+      "city": "La Garde",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg-khnvEVHK/",
+      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/957932191_18130834855917771_5372611983733680746_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_9KrERbZEg4Q7kNvwH0Jh1P&_nc_oc=AdpSzOvXJRs8CnCA6XJHu0zkGW2lN0foBvcor3yBrwfQX3wL3ghH4jfh0z9ZG9QpTy0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CEvNyxpTh-ez2GXsUpHBHQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXxVxBuNuDkr8WeQ-r-hK5xrx3Pgpaf-RvGCo7_6HCpZA&oe=6B281779",
+      "price": null,
+      "tags": [
+        "techno",
+        "house",
+        "rap"
+      ],
+      "description": "Le Naho Club te propose un programme de trois soirées du 17 au 19 décembre à La Garde (116 Av. de Digne). Chaque soir un thème différent : ERA, FAVELA, BANGER, avec des DJ sets jusqu’à 5 h du matin. Entrée libre, happy‑hour de 20h à 22h, puis le dancefloor s’ouvre jusqu’à 02h30 (ou 05h le week‑end). Ambiance techno/house/rap, dress code libre, réservé aux majeurs. Idéal pour les noctambules qui veulent finir l’année en force.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Programme de trois nuits consécutives, bonne visibilité locale, mais sans tête d’affiche majeure.",
+      "accroche": "Trois nuits consécutives de sonorités lourdes à La Garde !",
+      "instagram": [
+        "naho_club"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "Dieze System – Techno Night",
       "start": "2027-01-08T23:00:00.000Z",
       "venue": "Dieze Warehouse",
@@ -4640,33 +4729,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "NYE 2027 – Up Town Nice",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Up Town & Down Town, 25 Rue Benoit Bunico, Vieux Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Electro",
-        "House"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Dernière soirée de l'année avec deux espaces et DJ set jusqu'à 5 h.",
-      "instagram": [
-        "uptown.nice"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/Dg-l_f2NZsV/",
-      "lien_verifie": "https://www.instagram.com/reel/Dg-l_f2NZsV/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Girls Only",
       "start": "2026-12-18T19:00:00.000Z",
       "venue": "42__marches",
@@ -4695,6 +4757,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-16T07:16:58.592Z",
+  "maj_instagram": "2026-12-16T08:17:58.100Z",
   "echec_web": "2026-12-16T07:16:58.592Z"
 }
