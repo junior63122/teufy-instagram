@@ -159,7 +159,9 @@ test('13. Petite affiche sur téléphone : bornée à la largeur et à la hauteu
 });
 
 test('14. Favoris : une soirée qui n’est plus en ligne n’est pas comptée et la liste le dit', () => {
-  assert.match(app, /site\/recherche-soirees\.json`\)\.then\(\(r\) => r\.json\(\)\)\.then\(\(x\) => \{ IDS_EN_LIGNE\.ids = new Set/);
+  // 16/12/2026 : chargement partagé avec le badge des favoris (chargerIdsEnLigne, I = IDS_EN_LIGNE).
+  assert.match(app, /site\/recherche-soirees\.json`\)\.then\(\(r\) => r\.json\(\)\)\.then\(\(x\) => \{ I\.ids = new Set/);
+  assert.match(app, /if \(horsPage0\.length\) chargerIdsEnLigne\(appliquer\)/);
   assert.match(app, /const horsPage = horsPage0\.filter\(\(id\) => !horsProgramme\.includes\(id\)\)/);
   assert.match(app, /PLUS_AU_PROGRAMME = \{ fr: "n'est plus au programme"/);
 });

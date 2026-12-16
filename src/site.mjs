@@ -1819,7 +1819,7 @@ async function ics(soirees, compte) {
     const t = debutIcs(s.debut);
     await writeFile(path.join(d, `${s.id}.ics`), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Teufy//Agenda//FR', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
       `UID:${s.id}@teufy`, `DTSTAMP:${f(Date.now())}`, ...datesIcs(s, t, f), `SUMMARY:${e(s.nom)}`,
-      `LOCATION:${e([s.lieu, s.adresse, s.ville].filter(Boolean).join(', '))}`, `DESCRIPTION:${e(`${s.accroche ? `${s.accroche}\n` : ''}${s.url ? `${lienBillet(s.url) ? 'Billets' : 'Infos'} : ${s.url}\n` : ''}Via Teufy ${compte}`)}`,
+      `LOCATION:${e(lieuIcs(s))}`, `DESCRIPTION:${e(`${s.accroche ? `${s.accroche}\n` : ''}${s.url ? `${lienBillet(s.url) ? 'Billets' : 'Infos'} : ${s.url}\n` : ''}Via Teufy ${compte}`)}`,
       ...(s.url ? [`URL:${s.url}`] : []),
       // Rappels (12/11/2026) : la veille au soir (pense à prendre ta place) et 2 h avant (on y va).
       'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-P1D', `DESCRIPTION:${e(`Demain : ${s.nom}`)}`, 'END:VALARM',
@@ -1892,6 +1892,13 @@ const PREP_A = { fr: 'à', en: 'in', it: 'a', es: 'en', zh: '·', ar: 'في' };
 // contrôle terrain 09/12 : l'index des lieux gardait « minuit » (affiché « NaN:undefined » en it/es/zh/ar) : toujours HH:MM
 export const heureIndex = (h) => (/^minuit$/i.test(String(h).trim()) ? '00:00' : String(h).replace(/^(\d+)h(\d*)$/, (m, a, b) => `${a.padStart(2, '0')}:${b || '00'}`));
 const MINUIT = { fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' };
+// Contrôle terrain du 16/12/2026 : « fino alle mezzanotte », « hasta las medianoche » : article accordé devant minuit.
+// Contrôle terrain du 16/12/2026 (« … 06000 Nice Nice, Nice » dans le fichier agenda) : lieu, adresse et ville sans répétition.
+export const lieuIcs = (s) => { const out = [];
+  for (const x of [s.lieu, s.adresse, s.ville]) { const v = String(x || '').replace(/\s+/g, ' ').replace(/(\b[\p{L}][\p{L}'’-]*)(?:\s+\1\b)+/giu, '$1').trim();
+    if (v && !out.some((y) => sansAccent(y).includes(sansAccent(v)))) out.push(v); }
+  return out.join(', '); };
+export const minuitAccorde = (x) => String(x).replace(/\balle mezzanotte\b/g, 'a mezzanotte').replace(/\blas medianoche\b/g, 'la medianoche');
 // 23h59 = « minuit » saisi par les billetteries pour rester sur la bonne date : affiché « minuit », jamais 23h59.
 // 09/12/2026 (panel tour 10 : « Les Copains d'Abord · minuit » puis « LA SPICY · 00h00 » le même soir) : 00h00 aussi, un seul format.
 // Panel tour 23 (curieux : « Opens at 04:00 » à côté de « Opens tonight at 6 pm ») : en anglais, toutes les heures en « 4 am »,
@@ -2000,7 +2007,8 @@ export const sigleNom = (n) => { const m = sansAccent(String(n || '')).toLowerCa
 let SIGLES_ORGAS = new Map();
 export const siglesConnus = (soirees = []) => new Map((soirees || []).map((x) => [sigleNom(x?.organisateur), sansAccent(x?.organisateur).replace(/^@/, '').replace(/[^a-z0-9]+/g, ' ').trim()]).filter(([sg, n]) => sg && n.includes(' ')));
 export const fixerSiglesOrgas = (soirees) => { SIGLES_ORGAS = siglesConnus(soirees); };
-export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr', sigles = SIGLES_ORGAS) => { const x = sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
+// Contrôle terrain du 16/12/2026 : « reckless », « skeno » (artistes du line-up de L'Antre) ne trouvaient rien : le line-up est cherché.
+export const texteRechercheSoiree = (s, t = TXT.fr, lang = 'fr', sigles = SIGLES_ORGAS) => { const x = sansAccent([s.nom, s.lieu, s.ville, s.organisateur || '', s.instagram || '', s.genres, (s.tags || []).join(' '), (Array.isArray(s.artistes) ? s.artistes : []).map((a) => a?.nom || a).join(' '), (s.styles || []).map((k) => `${nomStyle(k, t, 'fr')} ${nomStyle(k, t, lang)}`).join(' '), s.accroche, s.etudiant || RE_ETUDIANT.test(`${s.nom} ${(s.tags || []).join(' ')}`) ? 'teufyetudiant' : '', soireeNouvelAn(s) ? 'teufynouvelan' : '', estAfterSoiree(s.nom, s.debut) ? 'teufyafter' : '', motsDomaines(s), ...(sigleNom(s.organisateur) ? [sigleNom(s.organisateur)] : [])].join(' ')).replace(/\s+/g, ' ');
   const n = ` ${x.replace(/[^a-z0-9]+/g, ' ')} `, plus = [...(sigles || [])].filter(([sg, nom]) => n.includes(` ${nom} `) && !n.includes(` ${sg} `)).map(([sg]) => sg);
   return plus.length ? `${plus.join(' ')} ${x}` : x; };
 // Index léger des soirées à venir pour la couche de recherche (loupe) des pages sans agenda (fiche, /ce-soir/, /clubs-bars/…),
@@ -4923,7 +4931,7 @@ export function blocFermentTard(L = [], { lang = 'fr', tr = (x) => x, n = 3 } = 
   if (l.length < n) return '';
   const heure = (m) => (m % 60 ? ({ fr: `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`, en: `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')} am` }[lang] || `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`) : heureNuit(m / 60, lang));
   return `<nav class="hero-prochaines hero-tard" aria-label="${esc(titre.replace(/<[^>]+>/g, ''))}"><p class="hp-titre">${titre}</p>${l.map(({ x, f }) => { const m = Math.max(...f), varie = new Set(f).size > 1 || f.length < 7; const ic = icoTard(x);
-    return `<a class="hp-soiree" href="#tard-${esc(x.slug || slug(`${x.nom}-${x.ville || ''}`))}"><span class="tard-hp-ico cat-${ic.k}" aria-hidden="true">${ic.svg}</span><span><b>${esc(x.nom)}</b><small>${esc([tr(x.categorie || 'Snack'), x.ville].filter(Boolean).join(' · '))}</small><small class="tard-hp-h">${esc(jusqua.replace('{h}', heure(m)))}${varie ? ` · ${esc(selon)}` : ''}</small></span></a>`; }).join('')}</nav>`;
+    return `<a class="hp-soiree" href="#tard-${esc(x.slug || slug(`${x.nom}-${x.ville || ''}`))}"><span class="tard-hp-ico cat-${ic.k}" aria-hidden="true">${ic.svg}</span><span><b>${esc(x.nom)}</b><small>${esc([tr(x.categorie || 'Snack'), x.ville].filter(Boolean).join(' · '))}</small><small class="tard-hp-h">${esc(minuitAccorde(jusqua.replace('{h}', heure(m))))}${varie ? ` · ${esc(selon)}` : ''}</small></span></a>`; }).join('')}</nav>`;
 }
 function pageMangerTard({ lang, t, tr, base, compte, T, chemin, maj }) {
   const L = TARDIFS.filter((x) => x.type === 'manger-tard').sort((a, b) => Math.max(...Object.values(b.fermetures || { 0: 0 })) - Math.max(...Object.values(a.fermetures || { 0: 0 })));
@@ -5154,7 +5162,7 @@ export const MAX_LIEUX_CE_SOIR = 8;
 export const RENDU_DIFFERE = 'content-visibility:auto;contain-intrinsic-size:auto 900px';
 function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux, now }) {
   const jour = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
-  const auj = jour(new Date(now - 6 * 3600e3)), demain = jour(new Date(now + 18 * 3600e3));
+  const auj = jour(new Date(now - 6 * 3600e3)), demain = jour(new Date(+now + 18 * 3600e3)); // terrain 16/12 : Date + nombre collait du texte (« demain » = aujourd'hui)
   const soir = soirees.filter((s) => (s.jour === auj || s.jour === demain) && duSoir(s)).sort((a, b) => a.debut.localeCompare(b.debut));
   const L = lieuxNuit(lieux);
   // 08/12/2026 (panel tour 3 : page de 25 800 px et 11 190 éléments, « 34 ouverts sur 165 ») : la liste ne garde que les lieux

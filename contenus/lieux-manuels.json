@@ -2,6 +2,13 @@
  "_explication": "Lieux ajoutés à la main par l'équipe (vérifiés) : toujours présents dans l'annuaire Clubs & bars, même après la mise à jour hebdomadaire par recherche web. Ne mettre que des informations publiées par le lieu ou l'organisateur.",
  "lieux": [
   {
+   "nom": "Club Discothèque",
+   "ville": "Juan-les-Pins",
+   "retirer": true,
+   "_raison": "nom de catégorie d'une page du Petit Futé (« club-discotheque »), pas un établissement (contrôle terrain du 16/12/2026)",
+   "_verifie": "2026-12-16"
+  },
+  {
    "nom": "Gwladys Dance Studio",
    "ville": "Le Cannet",
    "retirer": true,

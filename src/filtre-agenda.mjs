@@ -144,7 +144,8 @@ const phrases = (s) => String(s || '').split(/(?<=[.!?…])\s+/).map((x) => x.tr
 // Urgence et fausse rareté (CLAUDE.md : « pas de fausse rareté »).
 // Panel tour 19 (Twiga, recopié d'Xceed) : « disponibles en quantité limitée », « tarif susceptible d'augmenter » (et leurs
 // équivalents anglais) sont de la fausse rareté aussi.
-export const URGENCE = /quantit[ée]s? limit[ée]es?|stocks? limit[ée]s?|dans la limite des (?:places|stocks|billets)|susceptibles? d['’]augmenter|(?:prix|tarifs?) (?:va|vont|peu(?:t|vent)|risque(?:nt)?|pourr(?:a|ont)) (?:augmenter|grimper|monter)|(?:prix|tarifs?) (?:augmente(?:nt)?|grimpe(?:nt)?) (?:bient[ôo]t|vite|rapidement)|limited (?:quantity|quantities|availability|capacity|tickets|spots)|prices? (?:may|will|can|could) (?:increase|rise|go up)|while (?:stocks?|supplies|tickets) last|\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)/i;
+// Contrôle terrain du 16/12/2026 (Roller Disco) : « réserve rapidement, les places partent comme des petits pains » aussi.
+export const URGENCE = /quantit[ée]s? limit[ée]es?|stocks? limit[ée]s?|dans la limite des (?:places|stocks|billets)|susceptibles? d['’]augmenter|(?:prix|tarifs?) (?:va|vont|peu(?:t|vent)|risque(?:nt)?|pourr(?:a|ont)) (?:augmenter|grimper|monter)|(?:prix|tarifs?) (?:augmente(?:nt)?|grimpe(?:nt)?) (?:bient[ôo]t|vite|rapidement)|limited (?:quantity|quantities|availability|capacity|tickets|spots)|prices? (?:may|will|can|could) (?:increase|rise|go up)|while (?:stocks?|supplies|tickets) last|\bvite\b|d[ée]p[êe]che|ne tarde|sans tarder|plus que \d|derni[eè]res? (places?|billets?|tickets?)|places? (tr[eè]s )?limit[ée]es?|entr[ée]e(s)? (est |sont )?limit[ée]e|nombre de places|jauge limit|tr[eè]s demand[ée]|s'arrachent|ne (pas )?(rate|manque)[sz]? (pas )?|pour ne (pas|rien) (rater|manquer)|% des places|d[ée]j[aà] vendu|sold.?out imminent|risque de sold|avant qu'il ne soit trop tard|premiers arriv[ée]s|[àa] ne (?:pas|surtout pas) (?:manquer|rater)|comme des petits pains|r[ée]serve[rz]? (?:tr[eè]s )?rapidement/i;
 // Promesses qu'aucune source vérifiée ne porte (et alcool mis en avant) : jamais affichées.
 export const PROMESSE = /navettes?|consos? (?:incluse|comprise|offerte)s?|(?:avec|\+) (?:une|1|un) (?:conso|consommation|boisson|verre)\b|open.?bar|shots?\b|boissons? offerte|consos? offerte|consommations? offerte|verres? offert|cocktail offert|r[ée]ductions? sur les (verres|boissons)|free (shots?|drinks?)|vip (garanti|guaranteed)|guaranteed|coupe.?file|vestiaire gratuit|parking gratuit|champagne|prosecco|\bcoupe de\b|bouteilles?\b|\b(?:est|sont) offert(?:e|es|s)?\b|offerte? avec (?:le|ton|votre) billet|consommations? (?:incluse|comprise)s?|boissons? (?:incluse|comprise)s?|happy hour|beer.?pong|inclu\w* (?:une|la|1|un) (?:consommation|conso|boisson|coupe|verre)|\bbi[eè]res?\b|\bcocktails?\b|\bspritz\b|\bpicon\b|\bap[ée]ro offert/i;
 // Garanties qu'aucune source vérifiée ne donne (« ambiance garantie », « 100+ participants garantis ») : jamais affichées.
@@ -359,7 +360,8 @@ export function separerArtistes(liste = []) {
   const out = [];
   for (const a of Array.isArray(liste) ? liste : []) {
     if (typeof a !== 'string') { out.push(a); continue; }
-    const x = a.replace(/\s+/g, ' ').trim(); if (!x) continue;
+    // Contrôle terrain du 16/12/2026 : « Spaece | DJ & Coach | Nice Cannes Antibes » (bio Instagram) : le nom est avant la barre.
+    const x = a.replace(/\s+/g, ' ').trim().split(/\s+\|\s+/)[0].trim(); if (!x) continue;
     const parts = artistesInsta().has(cleArtiste(x)) ? [x] : x.split(SEPARATEUR_ARTISTES).map((y) => y.trim());
     const ok = parts.length > 1 && parts.every((y) => y.length >= 2 && y.split(' ').length <= 4);
     for (const y of ok ? parts : [x]) if (!out.some((z) => typeof z === 'string' && cleArtiste(z) === cleArtiste(y))) out.push(y);
@@ -385,10 +387,13 @@ export function sansLineUpRepete(texte, artistes = []) {
 export const HORS_SOIREE = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|social club|speed.?dating|networking|marketing club|afterwork d'entreprise|holiday on ice|sur glace|patinoire|patin(age)? [àa] glace|\bateliers?\b|workshop|masterclass|cours de (danse|cuisine|yoga|dessin|peinture)|visite guid[ée]e|randonn[ée]e|\byoga\b|m[ée]ditation|d[ée]gustation|cin[ée]ma of|projection|cin[ée]-?(club|concert)|\bmagicien|\bcirque\b|marionnette|th[ée][âa]tre|\bop[ée]ra\b|\bballet\b|exposition|vernissage/i;
 // Une vraie marque de soirée (concert, DJ, club, festival) fait passer les cas limites (« vernissage + DJ set », « opéra » d'un club).
 const SOIREE = /\bdjs?\b|dj set|clubbing|\bclub\b|party|techno|tekno|\bhouse\b|\brave\b|festival|concert|\blive\b|showcase|open ?air|electro|shatta|afro|dancehall|reggaeton|hip.?hop|\brap\b|disco|after\b/i;
-const TOUJOURS_HORS = /ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|speed.?dating|networking|marketing club|holiday on ice|sur glace|patinoire|\btribute\b|\bone night of\b|\bcabaret\b|rakugo|talk show|\bcover band\b/i;
+// Contrôle terrain du 16/12/2026 : « Il Était Une Fois… Ennio Morricone & Nino Rota » (Zénith de Toulon, hommage symphonique) affichait
+// les deux compositeurs, morts, « aux platines ».
+const TOUJOURS_HORS = /\bmorricone\b|\bnino rota\b|ventriloq|panacloc|\bsketch\b|[ée]checs|\bchess\b|foodies|new friends|speed.?dating|networking|marketing club|holiday on ice|sur glace|patinoire|\btribute\b|\bone night of\b|\bcabaret\b|rakugo|talk show|\bcover band\b/i;
 // Panel tour 11 (09/12/2026) : tournées des bars (« New Year's Eve Bar Crawl », « Nice Orange Pub Crawl »), concerts Candlelight
 // (bougies, quatuor à cordes, assis) et stages ou cours de danse (« Stage Konpa-Gouyad ») ne sont pas des soirées, même avec un DJ.
-const PAS_UNE_SOIREE = /\b(?:bar|pub)[ -]?crawls?\b|\bdarts?\b|fl[ée]chettes|tourn[ée]e des bars|\bbar[ -]?hopping\b|candlelight|(?<!\b(?:main|open|big|mini|second|grande?|petite?|sur|on)\s)\bstages?\s+(?:de\s+|d['’]\s?|du\s+)?(?:danse|dance|konpa|kompa|gouyad|kizomba|salsa|bachata|zouk|tango|swing|rock|lindy|hip.?hop|afro|dancehall|reggaeton|ragga|semba|initiation|perfectionnement)|\bcours (?:de |d['’])?(?:danse|salsa|bachata|kizomba|tango|zouk|rock)|\binitiation (?:[àa] la |au |aux )?(?:danse|salsa|bachata|kizomba|tango|zouk)/i;
+// Contrôle terrain du 16/12/2026 : « The Riviera Skate Balade » (balade en rollers de 1 h 30, 19 h-20 h 30) affichée comme une soirée.
+const PAS_UNE_SOIREE = /\bskate balade\b|\bbalade (?:en |[àa] )?(?:rollers?|skates?|patins?)\b|\brando(?:nn[ée]e)? (?:en )?rollers?\b|\b(?:bar|pub)[ -]?crawls?\b|\bdarts?\b|fl[ée]chettes|tourn[ée]e des bars|\bbar[ -]?hopping\b|candlelight|(?<!\b(?:main|open|big|mini|second|grande?|petite?|sur|on)\s)\bstages?\s+(?:de\s+|d['’]\s?|du\s+)?(?:danse|dance|konpa|kompa|gouyad|kizomba|salsa|bachata|zouk|tango|swing|rock|lindy|hip.?hop|afro|dancehall|reggaeton|ragga|semba|initiation|perfectionnement)|\bcours (?:de |d['’])?(?:danse|salsa|bachata|kizomba|tango|zouk|rock)|\binitiation (?:[àa] la |au |aux )?(?:danse|salsa|bachata|kizomba|tango|zouk)/i;
 // Offre d'alcool mise en avant (« 5 Free Shots », « open bar », « drink deals », « Guaranteed VIP Club Entry ») : une formule
 // de revendeur, pas une soirée à recommander (règle du directeur : aucun alcool mis en avant).
 // Un « shot offert » avec le billet d'un club (Mansory Muzik à L'Antre) n'en est pas une : seulement plusieurs shots, open bar…
@@ -1164,6 +1169,21 @@ export function fermeASaison(e, details = (DETAILS_LIEUX ??= lire('contenus/lieu
   if (!de || !a) return false;
   return de <= a ? mois >= de && mois <= a : mois >= de || mois <= a;
 }
+// Contrôle terrain du 16/12/2026 : « Le Dix-Huit – Rap & Pop-Rock Night » (titre écrit par la recherche web) était en vrai le concert
+// « Le Môme & Adamé » : sa page Ticketmaster porte le nom du spectacle (« /manifestation/le-mome-et-adame-billet/ »). Quand aucun mot
+// de ce nom n'est dans le titre, le titre devient le nom de la billetterie (accents repris des artistes connus de la soirée).
+const MOTS_VIDES_BILLET = new Set(['billet', 'billets', 'ticket', 'tickets', 'les', 'des', 'aux', 'concert', 'soiree', 'spectacle']);
+export function titreDuBillet(e) {
+  const m = [e?.url, ...((e?.offres || []).map((o) => o?.url))].map((u) => String(u || '').match(/ticketmaster\.fr\/(?:[a-z]{2}\/)?manifestation\/([a-z0-9-]+?)-billet\b/i)).find(Boolean);
+  if (!m) return e;
+  const mots = m[1].toLowerCase().split('-').filter(Boolean);
+  const forts = mots.filter((w) => w.length >= 3 && !MOTS_VIDES_BILLET.has(w));
+  const nom = sansAccent(String(e.name || '')).toLowerCase();
+  if (!forts.length || forts.some((w) => nom.includes(w))) return e;
+  const connus = (Array.isArray(e.artistes) ? e.artistes : []).flatMap((a) => String(a?.nom || a || '').split(/\s+/));
+  const titre = mots.map((w) => (w === 'et' ? '&' : connus.find((a) => sansAccent(a).toLowerCase() === w) || w[0].toUpperCase() + w.slice(1))).join(' ');
+  return { ...e, name: titre, _titre_source: e.name };
+}
 export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(), morts = liensMorts() } = {}) {
   const ecartees = [], gardees = [];
   const liste = lieuxNormalises(events.map((x) => lieuDuCompte(champsVerifies(x))));
@@ -1178,6 +1198,7 @@ export function filtrerAgenda(events, { now = Date.now(), lieux = lieuxAilleurs(
     // Panel tour 11 : soirée dont la seule source est un domaine mort ou faux (« Soirée Cannes-Series » de cotedazurdream.com,
     // « Nouvel An ininterrompu » de lantre.com) : rien ne prouve qu'elle existe, elle n'est pas montrée.
     if (sourceMorte(e0, e, morts)) { ecartees.push({ name: e0.name, start: e0.start, raison: 'seule source morte ou fausse' }); continue; }
+    e = titreDuBillet(e);
     const titre = titreSansLieu({ ...e, name: titrePropre({ ...e, name: titreVerifie(e.name) }) });
     if (titre !== e.name) e = { ...e, name: titre, _titre_source: e.name };
     // Panel tour 18 : texte d'une autre soirée du même lieu (Révoltek avec l'after d'OKILEBO) retiré aussi.

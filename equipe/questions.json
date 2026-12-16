@@ -500,6 +500,18 @@
    },
    "applique_le": "2026-12-16",
    "application": "Opéra, art lyrique et ballet retirés de l agenda principal et des posts (PAS_JEUNE, src/qualite-soirees.mjs ; test tests/opera-hors-agenda.test.mjs). Le site n a pas de page culture : ils ne sont affichés nulle part tant qu une telle page n existe pas."
+  },
+  {
+   "id": "concerts-assis-agenda",
+   "posee_le": "2026-12-16",
+   "par": "Claude (contrôle terrain du 16/12)",
+   "question": "Les concerts et spectacles musicaux en salle, assis (chanson, slam, piano : « Félix Radu – Infini+3 » au Carré de Sainte-Maxime, « Le Môme & Adamé » au Dix-Huit), doivent-ils rester dans l'agenda des soirées ?",
+   "contexte": "Contrôle terrain du 16/12/2026 : sur 34 soirées du 17 au 23/12, plusieurs sont des concerts en salle relevés par des agendas culturels (nouvelle-vague.com, office de tourisme), affichés sous l'étiquette « Soirée ». Les testeurs les ont signalés comme « spectacle présenté comme une soirée » (deux contrôles de suite). Les retirer recentre l'agenda sur la nuit ; les garder élargit l'offre.",
+   "options": [
+    "Les garder tels quels",
+    "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
+    "Les garder seulement dans les pages culture, pas dans l'agenda principal ni les posts (comme l'opéra le 16/12)"
+   ]
   }
  ]
 }

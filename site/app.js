@@ -426,6 +426,8 @@ function instantParis(ms) {
 const enMinutes = (h) => { if (/^(minuit|midnight)$/i.test(String(h).trim())) return 0; const [a, b] = String(h).replace('h', ':').split(':').map(Number); return a * 60 + (b || 0); };
 // Heure d'un horaire (« 02:00 ») dans le format de la langue : « 2h » en français, « 2 am » en anglais, « 02:00 » ailleurs, « minuit ».
 // panel tour 23 : minuit, un seul mot
+// terrain 16/12
+const accMin = (x) => (x + '').replace(/\balle mezzanotte\b/g, 'a mezzanotte').replace(/\blas medianoche\b/g, 'la medianoche');
 function heureLangue(h, LG) { if (/^(00:00|23:5[5-9]|24:00|minuit|midnight)$/i.test(String(h).trim())) return ({ fr: 'minuit', en: 'midnight', it: 'mezzanotte', es: 'medianoche', zh: '午夜', ar: 'منتصف الليل' })[LG] || 'minuit';
   if (LG === 'fr') return h.replace(/^0/, '').replace(':00', 'h').replace(':', 'h');
   const [H, M] = h.split(':').map(Number);
@@ -436,7 +438,7 @@ function texteStatutLieu(r, T, LG) {
   if (r.cle === 'h24') return TEXTE_H24[LG] || TEXTE_H24.fr;
   if (r.cle === 'horsSaison') return T.horsSaison || T.fermeCeSoir || '';
   if (r.cle === 'fermeMaint' || r.cle === 'fermeCeSoir') return T[r.cle] || '';
-  return (T[r.cle] || (r.cle === 'ouvreAJour' ? T.ouvreA : '') || '{h}').replace('{h}', heureLangue(r.h, LG));
+  return accMin((T[r.cle] || (r.cle === 'ouvreAJour' ? T.ouvreA : '') || '{h}').replace('{h}', heureLangue(r.h, LG)));
 }
 // true : en saison (ou pas de saison) ; null : saisonnier sans dates, en été ; false : hors saison.
 const dansSaisonDe = (saison, mmjj) => (!saison ? true : saison === true ? (+mmjj.slice(0, 2) >= 5 && +mmjj.slice(0, 2) <= 9 ? null : false) : (saison.de <= saison.a ? mmjj >= saison.de && mmjj <= saison.a : mmjj >= saison.de || mmjj <= saison.a));
@@ -1358,7 +1360,7 @@ function texteIntention(x, L, locale = 'fr-FR') {
   let p = sansPrix;
   if (x.p === 0) p = gratuit; else if (Number.isFinite(x.p)) { try { p = `${new Intl.NumberFormat(locale, { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(x.p) ? 0 : 2 }).format(x.p)}\u00a0€`; } catch { p = `${x.p}\u00a0€`; } p = des.replace('{x}', p); }
   const bil = BILLETS_INTENTION[L] || BILLETS_INTENTION.fr;
-  return t.replace('{n}', x.n).replace('{j}', j).replace('{h}', hh ? aH.replace('{h}', heureLangue(hh, L)) : '').replace('{p}', p).replace('{b}', bil[x.b === 1 || x.b === 'g' || x.b === 'i' ? x.b : ''] || bil['']);
+  return t.replace('{n}', x.n).replace('{j}', j).replace('{h}', hh ? accMin(aH.replace('{h}', heureLangue(hh, L))) : '').replace('{p}', p).replace('{b}', bil[x.b === 1 || x.b === 'g' || x.b === 'i' ? x.b : ''] || bil['']);
 }
 // Panel tour 25 : ce soir élargi aux prochains jours, on
 // le dit avec le style tapé : « Pas de soirée hip hop ce soir ; les prochaines : ». raison : étape retenue (etapesRecherche).
@@ -2295,7 +2297,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const fr = document.documentElement.lang === 'fr';
       const b = mk('p'); b.className = `tard-ce-soir${f || o ? '' : ' ferme'}`;
       const L3 = TARD || (fr ? ["Ce soir jusqu'à {h}", 'Ouvre dès {h}', 'Fermé tard ce soir'] : ['Tonight until {h}', 'Opens at {h}', 'Not open late tonight']);
-      b.textContent = f ? L3[0].replace('{h}', fmt(f)) : o ? L3[1].replace('{h}', fmt(o)) : L3[2];
+      b.textContent = accMin(f ? L3[0].replace('{h}', fmt(f)) : o ? L3[1].replace('{h}', fmt(o)) : L3[2]);
       // 08/12/2026 (panel tour 2 : « Opens at 05:00 » et « Open now · until 8 pm » sur la même carte) : le badge « Ouvre dès »
       // seulement quand le lieu n'est pas déjà ouvert ou sur le point d'ouvrir (un seul état par carte).
       if (!f && o && !['ouvert', 'bientot', 'soiree'].includes(el.dataset.statut)) el.querySelector('h3')?.after(b);
@@ -2546,6 +2548,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // passées (date à la fin de l'identifiant, ou carte terminée sur cette page) sont retirées automatiquement.
   let favInfo = {};
   const IDS_EN_LIGNE = { charge: false, ids: null };
+  // terrain 16/12 : index partagé (badge des favoris)
+  const chargerIdsEnLigne = (f) => { const I = IDS_EN_LIGNE; if (I.ids) return; (I.suite ||= []).push(f); if (I.charge) return; I.charge = true;
+    fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { I.ids = new Set([].concat(x).map((o) => o?.u || o?.id).filter(Boolean)); I.suite.map((g) => g()); }).catch(() => {}); };
   const PLUS_AU_PROGRAMME = { fr: "n'est plus au programme", en: 'no longer on the schedule', it: 'non è più in programma', es: 'ya no está en el programa', zh: '已不在节目中', ar: 'لم تعد ضمن البرنامج' };
   try { favInfo = JSON.parse(localStorage.getItem('teufy-favoris-info') || '{}') || {}; } catch {}
   const sauverFav = () => { try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch {} };
@@ -2667,7 +2672,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // favoris des autres pages sont confrontés à l'index des soirées en ligne ; une soirée absente n'est plus comptée et la liste
     // dit qu'elle n'est plus au programme.
     // terrain 12/12 : l'identifiant est sous « u » (o.id : tout favori en ligne était dit retiré)
-    if (horsPage0.length && !IDS_EN_LIGNE.charge) { IDS_EN_LIGNE.charge = true; fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { IDS_EN_LIGNE.ids = new Set((Array.isArray(x) ? x : []).map((o) => o?.u || o?.id).filter(Boolean)); appliquer(); }).catch(() => {}); }
+    if (horsPage0.length) chargerIdsEnLigne(appliquer);
     const horsProgramme = IDS_EN_LIGNE.ids ? horsPage0.filter((id) => !IDS_EN_LIGNE.ids.has(id)) : [];
     const horsPage = horsPage0.filter((id) => !horsProgramme.includes(id));
     if ((horsPage.length || horsProgramme.length) && qs('.liste')) {
@@ -2727,7 +2732,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // Vue Favoris : les favoris des autres pages comptent aussi (23/11 : « 0 soirées » affiché à côté de favoris listés plus bas).
     const nbVus = visibles + (typeof horsPage !== 'undefined' ? horsPage.length : 0);
     qsa('.nb-res').forEach((p) => { p.dataset.base = p.textContent = etat.q ? (!visibles ? '' : accordResultats((T.resultats || '').replace('{n}', visibles).replace('{q}', etat.qBrut), visibles)) : cartes.length ? nb(etat.quand === 'favoris' ? nbVus : visibles) : ''; });
-    qsa('.ouvrir-filtres .compte, .voir-n').forEach((b) => { b.textContent = cartes.length ? (b.classList.contains('voir-n') ? (T.voirN || '{n}').replace('{n}', visibles) : visibles) : ''; });
+    qsa('.ouvrir-filtres .compte, .voir-n').forEach((b) => { b.textContent = cartes.length ? (b.classList.contains('voir-n') ? accordSoirees(visibles, T.voirN1, T.voirN, langueCourte()) : visibles) : ''; });
     majNbRes();
     majBoutons();
     remettreAutres();
@@ -3796,7 +3801,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       qsa('.nav-haut a[href$="actus/"], .menu-complet a[href$="actus/"], .g-teufy>summary').forEach((a) => pastille(a, nActus, 'n-actus'));
     }
   } catch {}
-  const majNbFav = () => qsa('.nb-fav:not(.nb-soir):not(.nb-actus)').forEach((b) => { b.textContent = favoris.size; b.hidden = !favoris.size; });
+  const majNbFav = () => { const I = IDS_EN_LIGNE.ids, n = I ? [...favoris].filter((d) => I.has(d)).length : favoris.size;
+    qsa('.nb-fav:not(.nb-soir):not(.nb-actus)').forEach((b) => { b.textContent = n; b.hidden = !n; }); if (favoris.size) chargerIdsEnLigne(majNbFav); };
   majNbFav(); document.addEventListener('click', (e) => { if (e.target.closest('.coeur')) setTimeout(majNbFav, 0); });
 
   // Carrousels (Ce soir, photos) : flèches sur ordinateur à la place de la barre de défilement du navigateur ;

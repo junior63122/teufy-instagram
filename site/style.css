@@ -1812,7 +1812,8 @@ a.retour:hover{border-color:var(--corail)}
 .je-cherche .jc-ou{font-weight:800;margin-inline-end:4px}
 .je-cherche .jc-villes .puce small{opacity:.7;font-weight:700;margin-inline-start:2px}
 .je-cherche .jc-villes .puce.actif{background:var(--creme);color:var(--nuit)}
-@media(max-width:759px){.je-cherche .jc-villes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.je-cherche .jc-villes .puce,.je-cherche .jc-ou{flex:none}}
+/* Contrôle terrain du 16/12/2026 : sur tablette, la rangée « Où ? » passait de 2 lignes à 1 après le calcul des villes ouvertes (CLS 0,12) : une seule ligne qui défile, comme sur téléphone. */
+@media(max-width:1023px){.je-cherche .jc-villes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.je-cherche .jc-villes .puce,.je-cherche .jc-ou{flex:none}}
 .je-cherche:not(.jc-tout) .jc-plus{display:none}
 @media(max-width:759px){.je-cherche .jc-plus:not([hidden]){display:inline-flex!important}.je-cherche .jc-voir-plus{display:none}} /* panel tour 19 : « Mougins 0 » restait visible (le [hidden] du script était écrasé) */
 .groupe-ville small.gris{color:#ffffff80}
@@ -3008,3 +3009,6 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 .jc-villes,.jc-rubriques{padding-block:4px!important;margin-block:-4px}
 }
 @media(max-width:759px){.propose-langue a{position:relative}.propose-langue a::after,.propose-langue button::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}}
+
+/* Contrôle terrain du 16/12/2026 : titres arabes à l'interligne 1,0, les deux lignes se touchaient. */
+:lang(ar) h1,:lang(ar) h2{line-height:1.35}

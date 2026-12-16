@@ -15,7 +15,9 @@
   "Picon",
   "Office de Tourisme de Bandol",
   "Ville de Bandol",
-  "Mojito Social Club"
+  "Mojito Social Club",
+  "Électro Party DJ"
  ],
+ "_note_16_12": "Contrôle terrain du 16/12/2026 : « Électro Party DJ » est le nom de la soirée de Fréjus (esterel-cotedazur.com ne nomme aucun DJ).",
  "_note2": "08/12/2026 (panel tour 2) : artistes seulement cités dans une compil' (Rihanna, Britney Spears, Black Eyed Peas), marque (Picon), ville et office de tourisme : jamais de page artiste. Règle générale : pasUnArtiste (src/filtre-agenda.mjs)."
 }
