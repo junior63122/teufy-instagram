@@ -256,6 +256,11 @@
     "piper": false,
     "_note": "Voix off ElevenLabs (secret ELEVENLABS_API_KEY ; usage commercial à partir de l'offre Starter). voice_id : l'identifiant d'une voix française de ta bibliothèque ElevenLabs (vide = le bot prend une voix française du compte). modele : eleven_v3 (ou eleven_v4 si disponible sur ton compte). Piper (voix de synthèse gratuite) est désactivé."
   },
+  "equipe": {
+    "urgence_minutes": 15,
+    "urgence_tours": 3,
+    "_urgence": "16/12/2026, directeur : « si le comité ne valide pas un post, ça doit être une urgence ; il faut ultra rapidement un autre post avec les modifs, pour qu'en 10-15 min au plus il valide le post ». Dans le même passage : légende corrigée selon les corrections exigées (aucun fait ajouté), format pas encore présenté ou post prévu refait, comité aussitôt."
+  },
   "llm": {
     "explication": "Claude (secret ANTHROPIC_API_KEY, payant) en premier si payant_autorise = true ; sinon et en secours : Gemini (secret GEMINI_API_KEY, gratuit, recherche Google) puis GitHub Models (gratuit dans GitHub Actions). modele_gemini vide = le meilleur modèle Gemini « flash » disponible, choisi automatiquement.",
     "payant_autorise": true,
