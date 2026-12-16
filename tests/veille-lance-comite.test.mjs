@@ -10,6 +10,7 @@ test('la veille lance le robot Instagram sur un lancement du déclencheur extern
   assert.ok(i > 0);
   const etape = wf.slice(i, wf.indexOf('- name:', i + 10));
   const cond = etape.match(/\n\s+if: (.+)\n/)[1];
-  assert.match(cond, /github\.event_name == 'workflow_dispatch' && !inputs\.publier && !inputs\.forcer && !inputs\.exception_ia/);
+  assert.match(cond, /github\.event_name == 'workflow_dispatch' && !inputs\.forcer && !inputs\.exception_ia/);
+  assert.doesNotMatch(cond, /inputs\.publier/); // le déclencheur externe coche « publier » (16/12/2026)
   assert.match(etape, /gh workflow run teufy-instagram\.yml/);
 });

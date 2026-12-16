@@ -84,8 +84,8 @@ jobs:
         # automatique s'il n'est pas passé depuis 50 min.
         # 16/12/2026 : l'étape ne tournait jamais (aucun passage Instagram de 4 h à 13 h 30 UTC) : le déclencheur externe lance la veille
         # sans cocher « horaire », et l'horaire GitHub ne passe qu'une fois par nuit. Elle tourne donc aussi sur un lancement sans option
-        # (celui du déclencheur externe, toutes les 30 min) ; jamais sur un lancement « publier », « forcer » ou « exception_ia ».
-        if: github.event_name == 'schedule' || inputs.horaire || (github.event_name == 'workflow_dispatch' && !inputs.publier && !inputs.forcer && !inputs.exception_ia)
+        # (le déclencheur externe, toutes les 30 min, coche seulement « publier ») ; jamais sur un lancement « forcer » ou « exception_ia ».
+        if: github.event_name == 'schedule' || inputs.horaire || (github.event_name == 'workflow_dispatch' && !inputs.forcer && !inputs.exception_ia)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
