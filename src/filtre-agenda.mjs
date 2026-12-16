@@ -1180,7 +1180,7 @@ export function titreDuBillet(e) {
   const forts = mots.filter((w) => w.length >= 3 && !MOTS_VIDES_BILLET.has(w));
   const nom = sansAccent(String(e.name || '')).toLowerCase();
   if (!forts.length || forts.some((w) => nom.includes(w))) return e;
-  const connus = (Array.isArray(e.artistes) ? e.artistes : []).flatMap((a) => String(a?.nom || a || '').split(/\s+/));
+  const connus = [...(Array.isArray(e.artistes) ? e.artistes : []).map((a) => a?.nom || a), e.description, e.accroche].flatMap((a) => String(a || '').split(/[^\p{L}\p{N}'’-]+/u)).filter((w) => /\p{Lu}/u.test(w[0] || ''));
   const titre = mots.map((w) => (w === 'et' ? '&' : connus.find((a) => sansAccent(a).toLowerCase() === w) || w[0].toUpperCase() + w.slice(1))).join(' ');
   return { ...e, name: titre, _titre_source: e.name };
 }

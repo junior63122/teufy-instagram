@@ -1604,7 +1604,10 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const jour = x.match(/-(\d{4}-\d{2}-\d{2})$/)?.[1];
       if (!jour || jour < new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now)) continue;
       const rel = pre(l) ? '../../../' : '../../';
-      const c0 = cibleRedirection(x, { faites: [...faites], villeDe, ville: ancienne, series: new Map(soirees.filter((y) => y.autres_dates?.length).map((y) => [y.id, y.autres_dates.map((d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(d) - 5 * 3600e3)))])) });
+      // Contrôle terrain du 16/12/2026 (« Rap & Pop-Rock Night » renommée « Le Mome & Adamé ») : une fiche dont seul le nom a changé
+      // (même nuit, même lieu, une seule soirée ce soir-là à ce lieu, pas démentie) renvoie vers sa nouvelle adresse.
+      const cleL = (v) => sansAccent(v).replace(/[^a-z0-9]/g, ''), memeLieu = info.lieu && !RETIREES[x] ? soirees.filter((y) => y.jour === jour && y.id !== x && cleL(y.lieu) === cleL(info.lieu)) : [];
+      const c0 = memeLieu.length === 1 ? `soiree/${memeLieu[0].id}/` : cibleRedirection(x, { faites: [...faites], villeDe, ville: ancienne, series: new Map(soirees.filter((y) => y.autres_dates?.length).map((y) => [y.id, y.autres_dates.map((d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(d) - 5 * 3600e3)))])) });
       mkdirSync(path.join(d, x), { recursive: true });
       const slL = (slParLangue[l] ||= soirees.map((y) => ({ ...y, accroche: trad(l, y.accroche) })));
       const html = pageAncienneFiche({ lang: l, rel, cible: c0, nom: info.nom, ville: ancienne, lieu: info.lieu, styles: info.styles, id: x, compte, soirees: slL, now, maj: majTexte(TXT[l]) });
@@ -2341,7 +2344,9 @@ async function artistesDesSoirees({ soirees, log }) {
   for (const s of soirees) {
     const lus = s.artistes.length ? s.artistes.map((nom) => ({ nom, type: 'artiste' })) : (cache[cleS(s)] || []);
     const duTitre = artistesDuTitre(s.nom, [...connusInsta, ...(s.artistes.length || cache[cleS(s)] !== undefined ? [] : connusCache)]);
-    const liste0 = [...lus, ...duTitre.filter((a) => !lus.some((x) => slugArtiste(x.nom) === slugArtiste(a.nom)))];
+    // Contrôle terrain du 16/12/2026 : « Spaece | DJ & Coach | Nice Cannes Antibes » (nom de profil Instagram) : le nom est avant la barre.
+    const avantBarre = (a) => (/\s\|\s/.test(a?.nom || '') ? { ...a, nom: a.nom.split(/\s+\|\s+/)[0].trim() } : a);
+    const liste0 = [...lus, ...duTitre.filter((a) => !lus.some((x) => slugArtiste(x.nom) === slugArtiste(a.nom)))].map(avantBarre);
     // 08/12/2026 (lot données du tour 2) : plus de page artiste pour une organisation, une marque ou le lieu (Rihanna citée, Picon…).
     const liste = liste0.filter((a) => !pasArtiste(a.nom, s) && !pasUnArtiste(a.nom, s) && !pasUnArtiste(a.nom, s, { type: a.type }));
     s.artistes = [];
@@ -2357,7 +2362,9 @@ async function artistesDesSoirees({ soirees, log }) {
   // Comptes Instagram vérifiés des artistes (outils/artistes-insta.mjs, sans IA) : photo, bio, abonnés, et les
   // soirées où leur nom figure au titre.
   for (const s of soirees) for (const a of s.artistes) { const A = parNom.get(a.slug); if (A) Object.assign(a, { slug: A.slug, nom: A.nom, type: A.type }); }
-  const INSTA = lire(path.join(ROOT, 'contenus', 'artistes-insta.json'), {});
+  // Contrôle terrain du 16/12/2026 : nom de profil « Spaece | DJ & Coach | Nice Cannes Antibes » : le nom (et l'adresse) avant la barre.
+  const INSTA = Object.fromEntries(Object.entries(lire(path.join(ROOT, 'contenus', 'artistes-insta.json'), {})).map(([k, x]) => {
+    const nomB = String(x?.nom || '').split(/\s+\|\s+/)[0].trim(); return nomB && nomB !== x.nom ? [slugArtiste(nomB), { ...x, nom: nomB }] : [k, x]; }));
   for (const [k, x] of Object.entries(INSTA)) {
     if (pasUnArtiste(x.nom, {}, { bio: x.bio })) continue; // compte d'un lieu, d'une ville ou d'un promoteur (Office de tourisme…)
     const kc = cleA(k);
@@ -4128,7 +4135,7 @@ ${mini(style, esc(t.memeStyle))}
   // TM & Friends / Lariate Club) », « PONY PONY RUN RUN ») : Google, WhatsApp et les aperçus montrent le même nom que le H1 (titreFiche).
   const nomPropre = titreFiche(s, lang).titre || s.nom;
   return gabarit({ rubriqueNav, lang, t, titre: titreCourt([nomPropre, dateCourte(s.debut, t), s.lieu || s.ville]), description: `${nomPropre}, ${dateLongue(s.debut, t)}${s.heureInconnue ? '' : ` ${heure(s.debut, t)}`}, ${lieu}. ${s.accroche || ''} ${prixTexte(s.prix, t)}`.trim().slice(0, 300), chemin, base, corps, compte, maj,
-    indexer: !horsZoneIndex(s), image: imagePartage(s), ld: [jsonEvent(s, lang, lieuDe(s, lieux)), fil(lang, [['Teufy', ''], s.zone === 'occitanie' ? ['Occitanie', 'occitanie/'] : s.zone === 'france' ? [t.franceNav, 'france/'] : null, [nomPropre, chemin]].filter(Boolean))] });
+    indexer: !horsZoneIndex(s), image: imagePartage(s), ld: [jsonEvent(s, lang, lieuDe(s, lieux)), fil(lang, [['Teufy', ''], s.zone === 'occitanie' ? ['Occitanie', 'occitanie/'] : s.zone === 'france' ? [t.franceNav, 'france/'] : [t.agenda, '#agenda'], [nomPropre, chemin]].filter(Boolean))] }); // terrain 16/12 : même fil que la page (étape Agenda)
 }
 
 // « Y aller » : parkings, transports, vélos et taxis autour du lieu (OpenStreetMap), plus un itinéraire en transports.

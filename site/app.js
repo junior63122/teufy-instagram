@@ -3,7 +3,7 @@
 // site qui cacherait Teufy sous de faux boutons). GitHub Pages ne permet pas l'en-tête frame-ancestors, d'où ce garde-fou.
 try { if (window.top !== window.self) window.top.location.replace(window.location.href); } catch { document.documentElement.innerHTML = ''; }
 // Raccourcis (panel tour 32 : poids du script) : document.querySelector et document.querySelectorAll.
-const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s);
+const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s), PAS = { passive: true }, PSC = { preventScroll: true };
 // Avertissement dans la console (escroquerie « colle ce code ici ») : la console ne modifie que l'écran de celui qui
 // l'ouvre, jamais le site ; on prévient quand même.
 try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); console.log('%cCette console est réservée aux développeurs. Si quelqu\'un t\'a demandé d\'y coller du code, c\'est une arnaque. Rien de ce qui est fait ici ne modifie teufyparty.com.', 'font-size:15px'); } catch {}
@@ -1816,7 +1816,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   };
   const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
   qsa('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
-  addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, { passive: true });
+  addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, PAS);
   const toast = (m) => { const t = qs('.toast'); if (!t || !m) return; t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); };
 
   // Menu : la rubrique ouverte est centrée dans la barre (on sait où l'on est, même au fond du menu).
@@ -1827,7 +1827,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // Hauteur réelle de la barre d'onglets (zone de sécurité de l'iPhone comprise) : la barre « Billets » s'y colle.
   const ong = qs('.onglets');
   const hOng = () => { if (ong && ong.offsetHeight) document.documentElement.style.setProperty('--h-onglets', `${ong.offsetHeight}px`); };
-  hOng(); addEventListener('resize', hOng, { passive: true });
+  hOng(); addEventListener('resize', hOng, PAS);
   // 23/11/2026 (testeur visuel) : le menu des langues restait ouvert après Échap ou un clic ailleurs : même règle que les autres menus.
   qsa('.nav-groupe, details.langues').forEach((d) => {
     d.addEventListener('toggle', () => {
@@ -2049,7 +2049,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const trop = l.slice(max); trop.forEach(cacher);
       const b = mk('button'); b.type = 'button'; b.className = 'bouton contour voir-ville';
       b.textContent = tx(VOIR_VILLE, L)(trop.length, v || '');
-      b.addEventListener('click', () => { ouvertes.add(v); trop.forEach(montrer); b.remove(); const h3 = trop[0]?.querySelector('h3'); if (h3) { h3.setAttribute('tabindex', '-1'); h3.focus({ preventScroll: true }); } });
+      b.addEventListener('click', () => { ouvertes.add(v); trop.forEach(montrer); b.remove(); const h3 = trop[0]?.querySelector('h3'); if (h3) { h3.setAttribute('tabindex', '-1'); h3.focus(PSC); } });
       l[max - 1].after(b);
     }
     if (suite.length) {
@@ -2550,7 +2550,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const IDS_EN_LIGNE = { charge: false, ids: null };
   // terrain 16/12 : index partagé (badge des favoris)
   const chargerIdsEnLigne = (f) => { const I = IDS_EN_LIGNE; if (I.ids) return; (I.suite ||= []).push(f); if (I.charge) return; I.charge = true;
-    fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { I.ids = new Set([].concat(x).map((o) => o?.u || o?.id).filter(Boolean)); I.suite.map((g) => g()); }).catch(() => {}); };
+    fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { I.ids = new Set([].concat(x).map((o) => o?.u || o?.id).filter(Boolean)); I.suite.map((g) => g()); }).catch(Boolean); };
   const PLUS_AU_PROGRAMME = { fr: "n'est plus au programme", en: 'no longer on the schedule', it: 'non è più in programma', es: 'ya no está en el programa', zh: '已不在节目中', ar: 'لم تعد ضمن البرنامج' };
   try { favInfo = JSON.parse(localStorage.getItem('teufy-favoris-info') || '{}') || {}; } catch {}
   const sauverFav = () => { try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch {} };
@@ -2597,8 +2597,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   let visibles = 0;
   // Affichage progressif : les premières soirées, puis « Voir plus » (pages courtes sur mobile, chargement léger).
   // Les filtres et la recherche portent toujours sur TOUTES les soirées ; seul l'affichage est étalé.
-  const PAS = matchMedia('(min-width: 980px)').matches ? 36 : 20;
-  let limite = PAS;
+  const PAQ = matchMedia('(min-width: 980px)').matches ? 36 : 20;
+  let limite = PAQ;
   const paginer = () => {
     const liste = qs('.liste'); if (!liste) return;
     const vis = [...liste.querySelectorAll('.carte')].filter((c) => !c.hidden);
@@ -2608,7 +2608,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     let b = qs('.voir-plus');
     const reste = vis.length - limite;
     if (reste > 0) {
-      if (!b) { b = mk('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAS; paginer(); animerCartes(); ajusterStyles(); }); liste.after(b); }
+      if (!b) { b = mk('button'); b.type = 'button'; b.className = 'bouton contour voir-plus'; b.addEventListener('click', () => { limite += PAQ; paginer(); animerCartes(); ajusterStyles(); }); liste.after(b); }
       // panel tour 7 : plus de « 1 left » (lu comme une place restante) ; contrôle terrain 09/12 : b.hidden = false était tombé dans ce commentaire, le bouton ne revenait plus
       b.textContent = texteVoirPlus(langueCourte(), reste); b.hidden = false;
     } else if (b) b.hidden = true;
@@ -3432,15 +3432,15 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     let y0 = null, dy = 0;
     // Fermeture au doigt seulement depuis la poignée (20/11/2026 : en faisant défiler la liste en haut, toute la feuille
     // bougeait et sautait sur iPhone).
-    boite.addEventListener('touchstart', (e) => { if (e.target.closest('.feuille-poignee') && !e.target.closest('.feuille-x')) { y0 = e.touches[0].clientY; dy = 0; } }, { passive: true });
-    boite.addEventListener('touchmove', (e) => { if (y0 == null) return; dy = Math.max(0, e.touches[0].clientY - y0); if (dy > 0) boite.style.transform = `translateY(${dy}px)`; }, { passive: true });
+    boite.addEventListener('touchstart', (e) => { if (e.target.closest('.feuille-poignee') && !e.target.closest('.feuille-x')) { y0 = e.touches[0].clientY; dy = 0; } }, PAS);
+    boite.addEventListener('touchmove', (e) => { if (y0 == null) return; dy = Math.max(0, e.touches[0].clientY - y0); if (dy > 0) boite.style.transform = `translateY(${dy}px)`; }, PAS);
     boite.addEventListener('touchend', () => { if (y0 == null) return; y0 = null; boite.style.transform = ''; if (dy > 90) fermer(); });
     feuille.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { e.preventDefault(); fermer(); return; }
       if (e.key === 'Tab') piegerTab(e, feuille, true);
     });
     appliquer();
-    setTimeout(() => feuille?.querySelector('.voir-n')?.focus({ preventScroll: true }), 50);
+    setTimeout(() => feuille?.querySelector('.voir-n')?.focus(PSC), 50);
   };
   function fermer() {
     if (!feuille) return;
@@ -3458,7 +3458,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const liste = qs('.liste'); if (liste && !liste.hasAttribute('tabindex')) liste.setAttribute('tabindex', '-1');
     const retour = focusAvant && focusAvant !== document.body && document.contains(focusAvant) && focusAvant.offsetParent !== null ? focusAvant : flottant && !flottant.hidden ? flottant.querySelector('button') : liste;
     focusAvant = null;
-    retour?.focus?.({ preventScroll: true });
+    retour?.focus?.(PSC);
   }
   const majFlottant = () => {
     if (!flottant || !place || feuille) return;
@@ -3488,7 +3488,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const enBas = innerHeight + y >= document.documentElement.scrollHeight - 40;
       document.documentElement.classList.toggle('onglets-caches', versLeBas && y > 300 && !enBas && !document.documentElement.classList.contains('menu-ouvert'));
     });
-  }, { passive: true });
+  }, PAS);
 
   // --- Une seule vue : la liste (la carte générale a été retirée ; chaque soirée a sa mini-carte) ----------------
   const vue = 'liste';
@@ -3668,7 +3668,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const gauche = () => qs('.fiche-affiche').offsetHeight + aside.offsetHeight;
     for (const b of blocs) { const avant = Math.abs(infos.offsetHeight - gauche()); aside.append(b); if (Math.abs(infos.offsetHeight - gauche()) >= avant) { (source ? source.before(b) : infos.append(b)); } }
   };
-  equilibrerFiche(); addEventListener('resize', () => { clearTimeout(equilibrerFiche.t); equilibrerFiche.t = setTimeout(equilibrerFiche, 200); }, { passive: true });
+  equilibrerFiche(); addEventListener('resize', () => { clearTimeout(equilibrerFiche.t); equilibrerFiche.t = setTimeout(equilibrerFiche, 200); }, PAS);
   // Carte texte : le style trop long pour la place (« Drum & Bass » sur 3 lignes dans une vignette de 86 px) est réduit pas à
   // pas jusqu'à tenir entier, au lieu d'être coupé (« DRUM &… ») ; recalculé quand la largeur change.
   function ajusterStyles() {
@@ -3683,13 +3683,13 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       }
     }
   }
-  ajusterStyles(); addEventListener('resize', () => { clearTimeout(ajusterStyles.t); ajusterStyles.t = setTimeout(ajusterStyles, 200); }, { passive: true });
+  ajusterStyles(); addEventListener('resize', () => { clearTimeout(ajusterStyles.t); ajusterStyles.t = setTimeout(ajusterStyles, 200); }, PAS);
   if (document.fonts?.ready) document.fonts.ready.then(ajusterStyles);
   completerRangees(); completerAutres(); new MutationObserver(() => { clearTimeout(completerAutres.t); completerAutres.t = setTimeout(completerAutres, 60); }).observe(qs('main') || document.body, { subtree: true, attributes: true, attributeFilter: ['hidden', 'class'], childList: true });
   // pages sans filtres (festivals, fiche soirée, lieux…)
   majFlottant();
   // 08/12/2026 : l'accueil n'a plus de champ dans l'agenda, la loupe mène au champ du haut (#recherche-hero).
-  const allerRecherche = (doux) => { const ici = document.getElementById('recherche'), c = ici || document.getElementById('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus({ preventScroll: true }), doux ? 350 : 80); return true; };
+  const allerRecherche = (doux) => { const ici = document.getElementById('recherche'), c = ici || document.getElementById('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus(PSC), doux ? 350 : 80); return true; };
   // Panel tour 22 : la loupe ouvre la couche de recherche (script de l'en-tête, SCRIPT_COUCHE de src/site.mjs) ; ces chemins ne servent
   // plus que si la couche manque (ancienne page en cache). Arrivée sur …/#recherche : la couche s'ouvre aussi.
   const ouvrirCouche = () => !!(document.getElementById('couche-rech') && window.teufyOuvrirRecherche?.());
@@ -3700,9 +3700,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const menu = document.getElementById('menu');
   let avantMenu = null;
   // terrain 12/12 : le bouton Retour du téléphone ferme le menu plein écran au lieu de quitter la page
-  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; document.documentElement.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus({ preventScroll: true }); };
-  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; document.documentElement.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus({ preventScroll: true }); history.state?.menu || history.pushState({ menu: 1 }, ''); };
+  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; document.documentElement.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus(PSC); };
+  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; document.documentElement.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus(PSC); history.state?.menu || history.pushState({ menu: 1 }, ''); };
   addEventListener('popstate', () => history.state?.menu || fermerMenu());
+  // terrain 16/12 : retour sur l'entrée du menu après un lien suivi : une seule pression sur Retour
+  const revenir = () => (history.state?.menu || location.hash == '#menu') && (menu?.hidden ? history.back() : fermerMenu()); addEventListener('pageshow', revenir);
   qsa('[data-menu]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); if (menu.hidden) ouvrirMenu(); else fermerMenu(); }));
   menu?.querySelector('.menu-x').addEventListener('click', (e) => { e.preventDefault(); fermerMenu(); });
   menu?.addEventListener('click', (e) => { const a = e.target.closest('a'); if (a && a.hash && a.pathname === location.pathname && !a.hasAttribute('data-chercher')) fermerMenu(); });
@@ -3711,7 +3713,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   menu?.addEventListener('keydown', (e) => {
     if (e.key === 'Tab' && !menu.hidden) piegerTab(e, menu);
   });
-  if (location.hash === '#menu') ouvrirMenu();
+  performance.getEntriesByType('navigation')[0]?.type == 'back_forward' ? revenir() : location.hash == '#menu' && ouvrirMenu();
   // « Chercher » : sur une page d'agenda, ouvre directement la recherche et les filtres (feuille sur mobile).
   const ouvrirRecherche = (doux) => {
     if (!filtres) return false;
@@ -3721,9 +3723,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // amène maintenant au champ de recherche de la page et ouvre le clavier ; la feuille ne s'ouvre que si elle a son champ.
     if (mobile.matches) {
       const dansFeuille = feuille?.querySelector('input[type="search"]');
-      if (dansFeuille) { ouvrir(); setTimeout(() => dansFeuille.focus({ preventScroll: true }), 80); return true; }
+      if (dansFeuille) { ouvrir(); setTimeout(() => dansFeuille.focus(PSC), 80); return true; }
       const champ = qs('form.recherche input[type="search"], input[type="search"]');
-      if (champ) { champ.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); champ.focus({ preventScroll: true }); return true; }
+      if (champ) { champ.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); champ.focus(PSC); return true; }
       ouvrir(); return true;
     }
     return allerRecherche(doux);
@@ -3770,7 +3772,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
           });
           b.style.setProperty('--pl-bas', `${Math.max(0, Math.round(innerHeight - haut))}px`);
         };
-        addEventListener('scroll', placer, { passive: true }); addEventListener('resize', placer);
+        addEventListener('scroll', placer, PAS); addEventListener('resize', placer);
         document.body.append(b); placer();
       }
     }
@@ -3802,7 +3804,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     }
   } catch {}
   const majNbFav = () => { const I = IDS_EN_LIGNE.ids, n = I ? [...favoris].filter((d) => I.has(d)).length : favoris.size;
-    qsa('.nb-fav:not(.nb-soir):not(.nb-actus)').forEach((b) => { b.textContent = n; b.hidden = !n; }); if (favoris.size) chargerIdsEnLigne(majNbFav); };
+    qsa('.nb-fav:not(.nb-soir):not(.nb-actus)').forEach((b) => { b.textContent = n; b.hidden = !n; }); favoris.size && chargerIdsEnLigne(majNbFav); };
   majNbFav(); document.addEventListener('click', (e) => { if (e.target.closest('.coeur')) setTimeout(majNbFav, 0); });
 
   // Carrousels (Ce soir, photos) : flèches sur ordinateur à la place de la barre de défilement du navigateur ;
@@ -3820,7 +3822,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const p = f(-1), n = f(1);
       // rien ne change sur la rangée elle-même pendant le défilement (Safari iPhone la ramenait au début)
       const maj = () => { const x = Math.abs(r.scrollLeft), max = r.scrollWidth - r.clientWidth - 2; p.hidden = x <= 2; n.hidden = x >= max; };
-      r.addEventListener('scroll', maj, { passive: true }); addEventListener('resize', maj); new ResizeObserver(maj).observe(r); maj();
+      r.addEventListener('scroll', maj, PAS); addEventListener('resize', maj); new ResizeObserver(maj).observe(r); maj();
     });
   }
   // Anciens liens « …/#carte » (partagés avant le retrait de la carte générale) : on arrive sur l'agenda.
@@ -3844,8 +3846,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     vus.add(a.href);
     const l = mk('link'); l.rel = 'prefetch'; l.href = a.href; document.head.appendChild(l);
   };
-  addEventListener('pointerover', precharger, { passive: true });
-  addEventListener('touchstart', precharger, { passive: true });
+  addEventListener('pointerover', precharger, PAS);
+  addEventListener('touchstart', precharger, PAS);
   // Glisser n'est pas cliquer : dans les rangées qui défilent sur le côté, un clic qui suit un déplacement du doigt
   // (ou de la souris) de plus de 10 px est ignoré (sinon un simple glissement ouvrait une soirée sur iPhone).
   { let x0 = 0, y0 = 0, bouge = false;

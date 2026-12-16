@@ -10,6 +10,7 @@ test('titre inventé remplacé par le nom de la billetterie Ticketmaster (« Le 
   const e = titreDuBillet({ name: 'Le Dix‑Huit – Rap & Pop‑Rock Night', url, artistes: ['Adamé'] });
   assert.equal(e.name, 'Le Mome & Adamé');
   assert.equal(e._titre_source, 'Le Dix‑Huit – Rap & Pop‑Rock Night');
+  assert.equal(titreDuBillet({ name: 'Rap & Pop-Rock Night', url, description: 'Le Môme ouvre la soirée, puis Adamé prend le relais.' }).name, 'Le Môme & Adamé');
   // titre déjà juste, ou sans billetterie Ticketmaster : inchangé
   assert.equal(titreDuBillet({ name: 'Le Mome & Adamé', url }).name, 'Le Mome & Adamé');
   assert.equal(titreDuBillet({ name: 'Rap Night', url: 'https://shotgun.live/events/x' }).name, 'Rap Night');
@@ -69,4 +70,30 @@ test('fichier agenda : lieu, adresse et ville sans répétition ; « minuit » a
 test('« Électro Party DJ » (nom de la soirée) n a pas de page artiste', () => {
   const d = JSON.parse(readFileSync(new URL('../contenus/artistes-exclus.json', import.meta.url), 'utf8'));
   assert.ok(d.noms.includes('Électro Party DJ'));
+});
+
+test('nom de profil Instagram coupé à la barre dans les pages artistes ; fiche renommée renvoyée vers la nouvelle adresse', () => {
+  const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.match(site, /const avantBarre = \(a\) =>/);
+  assert.match(site, /\]\.map\(avantBarre\);/);
+  assert.match(site, /const nomB = String\(x\?\.nom \|\| ''\)\.split\(/);
+  assert.match(site, /const c0 = memeLieu\.length === 1 \? `soiree\/\$\{memeLieu\[0\]\.id\}\/` : cibleRedirection/);
+});
+
+test('menu plein écran : revenir d une page suivie depuis le menu ne demande qu un Retour', () => {
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  assert.match(app, /const revenir = \(\) => \(history\.state\?\.menu \|\| location\.hash == '#menu'\) && \(menu\?\.hidden \? history\.back\(\) : fermerMenu\(\)\); addEventListener\('pageshow', revenir\);/);
+  assert.match(app, /\[0\]\?\.type == 'back_forward' \? revenir\(\) : location\.hash == '#menu' && ouvrirMenu\(\);/);
+  // le raccourci global PAS ne doit jamais être masqué par une constante locale (erreur « avant initialisation » du 16/12)
+  assert.doesNotMatch(app, /\n\s+(?:const|let) PAS\b/);
+});
+
+test('page 404 : le logo renvoie vers l accueil de la langue', () => {
+  const js = readFileSync(new URL('../site/page-404.js', import.meta.url), 'utf8');
+  assert.match(js, /logo\.href = new URL\(`\$\{l\}\/`, logo\.href\)\.href/);
+});
+
+test('fiche soirée : le fil d Ariane des données structurées a l étape Agenda comme la page', () => {
+  const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  assert.match(site, /s\.zone === 'france' \? \[t\.franceNav, 'france\/'\] : \[t\.agenda, '#agenda'\], \[nomPropre, chemin\]/);
 });
