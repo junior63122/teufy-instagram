@@ -497,7 +497,9 @@
     ],
     "par": "Adam Renard (Direction marketing)",
     "le": "2026-12-14"
-   }
+   },
+   "applique_le": "2026-12-16",
+   "application": "Opéra, art lyrique et ballet retirés de l agenda principal et des posts (PAS_JEUNE, src/qualite-soirees.mjs ; test tests/opera-hors-agenda.test.mjs). Le site n a pas de page culture : ils ne sont affichés nulle part tant qu une telle page n existe pas."
   }
  ]
 }

@@ -4,6 +4,17 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 16/12/2026 : veille quotidienne
+
+- **Publications du 15/12** : aucun post dans le fil (3 stories en ligne). Cause : les passages de 17 h à 21 h (Paris) tournaient encore avec l'ancien planning (pas de post le mardi) ; « un post chaque jour » n'est arrivé qu'à 21 h 33, et les passages de 22 h 07 et 23 h 07 dépassent l'heure limite de publication (21 h 30). Le comité n'était pas en cause. Simulation du 16/12 : post libre préparé et jugé de 13 h à 18 h (Paris), publié vers 19 h. La vigie a bien donné l'alerte (avertissements, réunion extraordinaire tenue). Le secours Claude Haiku du comité (ajouté hier soir) n'a pas encore servi.
+- **Relevé du robot** (16/12, 1 h 14 UTC) : Instagram v26.0 (Meta en v27.0, rien d'obligatoire ; v21.0 retirée le 21/01/2027, repli seulement) ; Groq et Gemini ouverts (gemini-3.8-flash sans date de fin) ; actions GitHub à jour ; Node 22 (LTS 26).
+- **Réparé** : 5 failles modérées dans le studio (semver 7.5.3 figé par Remotion, ReDoS, version corrigée 7.8.6 du 02/11) : substitution ciblée `semver@7.5.3` → 7.8.6, 0 faille, studio recompilé (liste des compositions lue).
+- **Annonces** : rien de nouveau chez Meta depuis octobre ; baisse des limites gratuites de Groq toujours non confirmée par Groq (429 constatés hier soir) ; Gemini toujours sans crédit (402), à recharger par le directeur.
+- **Comité** : décision « carmen-opera » appliquée (opéra, art lyrique et ballet hors de l'agenda principal et des posts ; pas de page culture sur le site, donc non affichés). Test ajouté.
+- **Soirées (7 jours)** : 59 (Nice 28) ; sans heure 7, sans prix 21, sans affiche 12, sans billetterie 3 ; 10 soirées proches sans affiche ni photo. Shotgun (429) et Eventbrite (405) toujours bloqués aux robots, non contournés.
+- **Drive** : aucune nouvelle vidéo, sauvegarde à jour.
+- `npm test` : 1 278 sur 1 278.
+
 ## 14/12/2026 : veille quotidienne
 
 - **Relevé du robot** : dernier relevé le 13/12 à 19 h 57 UTC (horaire GitHub en retard, déclencheur de 7 h 11 à venir). Rien de cassé : Instagram v26.0 (Meta à v27.0), Groq et Gemini ouverts, 0 faille npm, actions GitHub à jour.
