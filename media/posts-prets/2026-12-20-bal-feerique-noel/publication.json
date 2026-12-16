@@ -1,0 +1,40 @@
+{
+  "_note": "Post prêt préparé le 16/12/2026 après la remarque du directeur (« c'est bizarre qu'il n'y ait pas de post pour le Bal des Fous de Noël le 27 décembre »). Sources : page officielle https://www.lebaldesfous.com/noel-cannes et billetterie officielle Wilout (https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s), lues le 16/12 : date et heure (startDate 27/12/2026 16:00, fermeture 23 h 45), lieu (Salon des Ambassadeurs, Palais des Festivals), pass 30 € avant 18 h et 40 €. Affiche officielle. Aucun style de musique ni artiste (non publiés), aucune boisson mise en avant, aucune fausse rareté. Tag @lebaldesfous : compte lié depuis le site officiel, vérifié par le robot avant publication (retiré s'il n'est pas confirmé). Passe par le comité marketing (avis simulés).",
+  "titre": "Le Bal des Fous fête Noël (27/12, Palais des Festivals)",
+  "photo": null,
+  "ia": false,
+  "story": "stories/annonce.jpg",
+  "valide": true,
+  "_valide": "Remarque du directeur le 16/12/2026 : « c'est bizarre qu'il n'y ait pas de post pour le bal des fous de Noël le 27 décembre » (pas un concours).",
+  "tags": [
+    [
+      "lebaldesfous"
+    ],
+    [],
+    [
+      "lebaldesfous"
+    ]
+  ],
+  "soirees": [
+    {
+      "name": "Le Bal Féérique de Noël (Le Bal des Fous)",
+      "start": "2026-12-27T16:00:00+01:00",
+      "end": "2026-12-27T23:45:00+01:00",
+      "venue": "Palais des Festivals (Salon des Ambassadeurs)",
+      "city": "Cannes",
+      "address": "Palais des Festivals, entrée boulevard de la Croisette côté Casino, 06400 Cannes",
+      "url": "https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s",
+      "image": "https://storage.sbg.cloud.ovh.net/v1/AUTH_114fbeca4ae74537904f2a1c7b60ddcc/0797632f2560b88e0b07088e025164e7772082d3/6770e73503df45051c1a37c3fa88db34/images/imagesVisuel/6770e73503df45051c1a37c3fa88db34-imgVisuel-1796377855370-439c354ed115.jpg",
+      "price": 30,
+      "tags": [],
+      "accroche": "L'édition de Noël du Bal des Fous au Palais des Festivals de Cannes, dimanche 27 décembre de 16 h à 23 h 45 : pass 30 € en arrivant avant 18 h, 40 € ensuite.",
+      "description": "Édition de Noël du Bal des Fous (« Le Bal Féérique de Noël ») au Salon des Ambassadeurs du Palais des Festivals, entrée boulevard de la Croisette côté Casino. Ouverture des portes à 16 h, fermeture à 23 h 45. Accès réservé aux détenteurs d'un pass ou d'une réservation de table : pass à 30 € en arrivant avant 18 h, 40 € à l'heure de son choix (supplément de 10 € à l'entrée pour un pass avant 18 h utilisé après 18 h). Tables avec minimum de consommation.",
+      "confiance": 1,
+      "sources_officielles": [
+        "https://www.lebaldesfous.com/noel-cannes",
+        "https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s"
+      ],
+      "_note": "Ajoutée le 16/12/2026 (le directeur a remarqué qu'elle manquait) : date, heures, lieu et prix relus sur la page officielle lebaldesfous.com/noel-cannes et sur la billetterie Wilout (startDate 27/12/2026 16:00, Early Pass 30 €, Regular Pass 40 €). Aucun style de musique annoncé sur ces pages : aucun style mis."
+    }
+  ]
+}

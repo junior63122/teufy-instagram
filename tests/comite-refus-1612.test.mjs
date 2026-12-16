@@ -33,3 +33,37 @@ test('un passage en file d attente prend la dernière version du dépôt (post a
   const i = wf.indexOf('git pull -q --ff-only origin "${GITHUB_REF_NAME}"');
   assert.ok(i > 0 && i < wf.indexOf('Quelle publication ?'), 'la mise à jour doit précéder le choix de la publication');
 });
+
+test('refus pour une tournure : la légende est corrigée et relue dans le même tour, puis c est elle qui part', async () => {
+  const { comiteChoisir } = await import('../src/equipe-robot.mjs');
+  const appels = [];
+  const examiner = async (pub, dir, { base } = {}) => {
+    appels.push({ legende: pub.legende, rapide: !!base });
+    return /menu spécial/.test(pub.legende)
+      ? { decision: 'refuse', motif: 'faits non vérifiés : « menu spécial » absent de la fiche', faits: { erreurs: ['Retirer « menu spécial », absent de la fiche'] }, votes: { publier: 0, corriger: 15, refuser: 3 }, avis: [] }
+      : { decision: 'valide', motif: 'ok', votes: { publier: 0, corriger: 15, refuser: 3 }, avis: [] };
+  };
+  const reviser = async (pub, corrections) => (corrections.length ? pub.legende.replace(' avec menu spécial', '') : null);
+  const r = await comiteChoisir([{ id: 'libre', pub: { id: 'libre', titre: 'Nouvel An', legende: 'Le Grand Réveillon avec menu spécial, 55 €' }, dir: '/tmp' }], { config: {}, examiner, reviser, journal: null });
+  assert.equal(appels.length, 2);
+  assert.deepEqual(appels.map((a) => a.rapide), [false, true], 'la relecture est rapide (avis repris), pas une nouvelle réunion');
+  assert.equal(r.gagnant?.id, 'libre');
+  assert.equal(r.gagnant.legende_corrigee, 'Le Grand Réveillon, 55 €');
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /if \(res\.gagnant\.legende_corrigee\) \{ g\.pub = \{ \.\.\.g\.pub, legende: res\.gagnant\.legende_corrigee/);
+});
+
+test('une soirée contredite par sa source n est jamais corrigée dans le tour', async () => {
+  const { comiteChoisir } = await import('../src/equipe-robot.mjs');
+  let n = 0;
+  const examiner = async () => { n++; return { decision: 'refuse', relecture_refus: true, motif: 'relecture', faits: { erreurs: ['date fausse'] }, avis: [] }; };
+  const r = await comiteChoisir([{ id: 'x', pub: { id: 'x', legende: 'texte' }, dir: '/tmp' }], { config: {}, examiner, reviser: async () => 'autre', journal: null });
+  assert.equal(n, 1); assert.equal(r.gagnant, null);
+});
+
+test('relecture rapide : les avis et le débat du premier examen sont repris, sans nouvelle réunion', async () => {
+  const { deliberer } = await import('../src/equipe.mjs');
+  const src = readFileSync(new URL('../src/equipe.mjs', import.meta.url), 'utf8');
+  assert.match(src, /for \(let i = 0; !base\?\.avis\?\.length && i < membres\.length; i \+= 4\)/);
+  assert.equal(typeof deliberer, 'function');
+});

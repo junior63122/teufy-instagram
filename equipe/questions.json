@@ -512,6 +512,18 @@
     "Les garder avec l'étiquette « Concert » au lieu de « Soirée »",
     "Les garder seulement dans les pages culture, pas dans l'agenda principal ni les posts (comme l'opéra le 16/12)"
    ]
+  },
+  {
+   "id": "nouvel-an-calendrier-posts",
+   "posee_le": "2026-12-16",
+   "par": "Claude (remarque du directeur le 16/12 : « je suis pas sûr que tu aies mis en avant les meilleures soirées »)",
+   "question": "Comment programmer les listes du Nouvel An d'ici le 31/12 pour montrer les meilleures soirées, sachant qu'une soirée ne peut pas revenir dans un post avant 10 jours (règle du directeur) ?",
+   "contexte": "Le 09/12, la liste « Les soirées du Nouvel An » a montré les plus fortes (Cerrone x Jimmy'z, Je Dis Techno + After à Kosma, Glass Club, Nouvel An des Frenchy à l'Allianz Riviera, Hits 90s-2000s au Palais de la Méditerranée). Le 16/12, la deuxième liste n'a donc eu que des soirées moins fortes (O'Sullivans Mandelieu, Monte-Carlo Bay, Platurne, Skyfall), et 4 autres (show de drones de Cannes, Twiga, Uptown, Nouvel An ininterrompu) ont été écartées pour des affiches trop petites. Les soirées du 09/12 redeviennent possibles à partir du 19/12. Le planning prévoit une liste du Nouvel An le vendredi 18/12.",
+   "options": [
+    "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+    "Garder le 18/12 avec les soirées restantes",
+    "Une seule grande liste finale le 29 ou 30/12, et d'autres sujets d'ici là"
+   ]
   }
  ]
 }

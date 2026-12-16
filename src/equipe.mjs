@@ -86,7 +86,10 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
 }
 
 // Comité complet. `ia(nom, {system, prompt, schema, images})` renvoie le JSON ou lève une erreur (injectable pour les tests).
-export async function deliberer(p, { effectif, ia, now = new Date(), resultats = [], images = [], relecture = lireRelecture() }) {
+// `base` (16/12/2026, directeur : « quand le comité arrête le post pour un petit truc, ça doit être modifié directement dans le même
+// tour ») : décision précédente sur le même post ; ses avis et son débat sont repris, seuls le journaliste, la rédaction en chef et la
+// direction relisent la légende corrigée (3 appels au lieu d'une réunion complète).
+export async function deliberer(p, { effectif, ia, now = new Date(), resultats = [], images = [], relecture = lireRelecture(), base = null }) {
   const c = composerComite(effectif, p, `${p.id || ''}|${p.date || ''}`);
   // Aucune soirée contredite par sa source (date ou lieu, relecture du 11/12/2026) dans un post : refus sans débat.
   const contredites = soireesContredites(p.soirees || [], relecture);
@@ -94,11 +97,11 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
   if (!c.decideur || !c.redac || !c.verificateur) return { decision: 'absent', motif: 'comité incomplet (responsable ou journaliste manquant)', comite: c };
   const dossier = JSON.stringify(dossierPost(p, { resultats, relecture }), null, 1);
   const sys = (m) => `Tu joues ${fiche(m)} Tu travailles dans l'équipe marketing de Teufy (agenda des soirées de la Côte d'Azur, compte Instagram @teufy_official, site teufyparty.com). Ton objectif : la vitalité de Teufy (portée, partages, enregistrements, abonnés, réservations). Tu connais le marché de l'événementiel et des soirées, tu fais ta veille. Tu as le droit d'être sévère, de contredire et de polémiquer, mais avec des arguments précis. Réponds en français, sans emoji.\n${REGLES}`;
-  const avis = [];
+  const avis = base?.avis?.length ? base.avis.map((x) => ({ ...x })) : [];
   const demander = async (m, prompt, schema, imgs) => { try { return await ia(m.id, { system: sys(m), prompt, schema, images: imgs }); } catch (err) { return { erreur: String(err.message || err).slice(0, 160) }; } };
   // 1. Avis individuels (en parallèle par petits groupes : quota de l'IA gratuite).
   const membres = [...c.panel, ...(c.graphiste ? [c.graphiste] : []), ...(c.da ? [c.da] : [])];
-  for (let i = 0; i < membres.length; i += 4) {
+  for (let i = 0; !base?.avis?.length && i < membres.length; i += 4) {
     const lot = membres.slice(i, i + 4);
     const r = await Promise.all(lot.map((m) => demander(m, `Voici le post que le robot veut publier sur Instagram :\n${dossier}\n\nDonne ton avis personnel, dans ton personnage : note sur 10, verdict (publier, corriger ou refuser), tes arguments (3 au plus, concrets), le principal risque, et une amélioration concrète.${m.pole === 'da' || m.poste === 'Direction artistique' ? ' Juge aussi les visuels joints (lisibilité, DA, envie, rendu pro).' : ''}`,
       SCHEMA_AVIS, (m.pole === 'da' || m.poste === 'Direction artistique') ? images : [])));
@@ -108,14 +111,15 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
   const faits = await demander(c.verificateur, `Vérifie le post suivant comme un journaliste :\n${dossier}\n\nPour chaque soirée, chaque fait de la légende (date, heure, lieu, prix, artistes, style de musique, ambiance annoncée) doit correspondre à sa fiche (champs nom, quand, lieu, prix, styles_sur_la_fiche). Un style ou une promesse absent de la fiche est une erreur. Ne sont PAS des erreurs (16/12/2026, quatre refus de suite pour ces raisons) : une relecture « pas_encore_relue » (les relecteurs passent tous les 3 jours, c'est toi qui vérifies ici), des styles non confirmés quand la légende n'en cite pas, une information de la fiche que la légende ne reprend pas, un champ technique de la fiche qui en contredit un autre si la légende n'en parle pas. Liste chaque erreur précisément (soirée, fait faux ou non sourcé). faits_ok = true seulement s'il n'y a aucune erreur.`, SCHEMA_FAITS);
   // 3. Débat : chacun répond à l'argument d'un autre et donne son vote final.
   const valides = avis.filter((a) => !a.erreur);
-  const debat = valides.length >= 2 ? await demander(c.decideur, `Anime le débat de l'équipe sur ce post :\n${dossier}\n\nAvis de chacun :\n${JSON.stringify(valides.map(({ id, nom, poste, note, verdict, arguments: a, risque }) => ({ id, nom, poste, note, verdict, arguments: a, risque })), null, 1)}\n\nPour CHAQUE membre (même id), écris sa réplique : il répond à l'argument le plus fort d'un autre membre (repond_a = id de cet autre), dans son personnage, et donne son vote final (il peut changer d'avis s'il est convaincu).`, SCHEMA_DEBAT) : { repliques: [] };
+  const debat = base?.avis?.length ? { repliques: base.debat || [] } : valides.length >= 2 ? await demander(c.decideur, `Anime le débat de l'équipe sur ce post :\n${dossier}\n\nAvis de chacun :\n${JSON.stringify(valides.map(({ id, nom, poste, note, verdict, arguments: a, risque }) => ({ id, nom, poste, note, verdict, arguments: a, risque })), null, 1)}\n\nPour CHAQUE membre (même id), écris sa réplique : il répond à l'argument le plus fort d'un autre membre (repond_a = id de cet autre), dans son personnage, et donne son vote final (il peut changer d'avis s'il est convaincu).`, SCHEMA_DEBAT) : { repliques: [] };
   const votes = new Map(valides.map((a) => [a.id, a.verdict]));
   for (const r of debat.repliques || []) if (votes.has(r.id)) votes.set(r.id, r.vote_final);
   const compte = { publier: 0, corriger: 0, refuser: 0 }; for (const v of votes.values()) compte[v] = (compte[v] || 0) + 1;
   // 4. Rédaction en chef (faits) puis direction marketing (décision).
   const resume = `Post :\n${dossier}\n\nVérification des faits : ${JSON.stringify(faits)}\nVotes après débat : ${JSON.stringify(compte)}\nAvis : ${JSON.stringify(valides.map(({ nom, poste, note, verdict, arguments: a }) => ({ nom, poste, note, verdict, arguments: a })))}\nRépliques : ${JSON.stringify(debat.repliques || [])}`;
-  const redac = await demander(c.redac, `${resume}\n\nTu es responsable de l'exactitude : refuse si un seul fait ÉCRIT dans la légende ou sur les visuels n'est pas sur la fiche. Une relecture pas encore faite, des styles non confirmés que la légende ne cite pas ou une info de la fiche non reprise ne sont pas des motifs de refus. Sinon valide. Donne le motif et les corrections exigées.`, SCHEMA_DECISION);
-  const finale = await demander(c.decideur, `${resume}\n\nDécision de la rédaction en chef : ${JSON.stringify(redac)}\n\nTu décides si le post est publié. Sois logique (directeur, 16/12/2026 : « le comité doit être logique, il ne peut pas ne vouloir d'aucun post ») : tu ne refuses que pour une raison bloquante, à citer précisément : un fait faux ou absent de la fiche, la rédaction en chef qui refuse, une règle du directeur enfreinte (emoji, fausse rareté, alcool mis en avant, compte non vérifié tagué, sujet qui ne donne pas envie au point de nuire à Teufy). Une question de goût, d'accroche ou de mise en forme n'est pas un refus : tu valides et tu écris ces améliorations dans les corrections, elles seront appliquées avant la publication.`, SCHEMA_DECISION);
+  const corrigee = base ? `\n\nLa légende a été corrigée dans ce même tour selon les corrections exigées au premier examen (${JSON.stringify(p.corrections_appliquees || [])}). Juge la légende ACTUELLE.` : '';
+  const redac = await demander(c.redac, `${resume}${corrigee}\n\nTu es responsable de l'exactitude : refuse si un seul fait ÉCRIT dans la légende ou sur les visuels n'est pas sur la fiche. Une relecture pas encore faite, des styles non confirmés que la légende ne cite pas ou une info de la fiche non reprise ne sont pas des motifs de refus. Sinon valide. Donne le motif et les corrections exigées.`, SCHEMA_DECISION);
+  const finale = await demander(c.decideur, `${resume}${corrigee}\n\nDécision de la rédaction en chef : ${JSON.stringify(redac)}\n\nTu décides si le post est publié. Sois logique (directeur, 16/12/2026 : « le comité doit être logique, il ne peut pas ne vouloir d'aucun post ») : tu ne refuses que pour une raison bloquante, à citer précisément : un fait faux ou absent de la fiche, la rédaction en chef qui refuse, une règle du directeur enfreinte (emoji, fausse rareté, alcool mis en avant, compte non vérifié tagué, sujet qui ne donne pas envie au point de nuire à Teufy). Une question de goût, d'accroche ou de mise en forme n'est pas un refus : tu valides et tu écris ces améliorations dans les corrections, elles seront appliquées avant la publication.`, SCHEMA_DECISION);
   const manque = [faits, redac, finale].some((x) => x.erreur) || valides.length < Math.ceil(membres.length / 2);
   let decision = 'valide', motif = finale.motif || '';
   if (manque) { decision = 'absent'; motif = 'comité impossible à réunir (IA indisponible ou réponses invalides)'; }
@@ -124,7 +128,7 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
   else if (finale.decision !== 'valide') { decision = 'refuse'; motif = `direction marketing : ${finale.motif}`; }
   // 16/12/2026 (directeur : « le comité doit être logique ») : une majorité contre ne bloque plus seule ; la direction, qui voit les
   // votes et les arguments, ne refuse que pour une raison bloquante.
-  return { decision, motif, le: now.toISOString(), important: c.important, votes: compte, faits, redaction: redac, direction: finale, avis, debat: debat.repliques || [],
+  return { decision, motif, le: now.toISOString(), important: c.important, ...(base ? { revu_dans_le_tour: true } : {}), votes: compte, faits, redaction: redac, direction: finale, avis, debat: debat.repliques || [],
     comite: { decideur: c.decideur.id, redac: c.redac.id, da: c.da?.id, verificateur: c.verificateur.id, graphiste: c.graphiste?.id, panel: c.panel.map((m) => m.id) } };
 }
 

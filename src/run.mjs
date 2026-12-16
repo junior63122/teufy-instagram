@@ -623,6 +623,8 @@ async function choisirParComite(j, id) {
     if (!res.gagnant) throw new Error(`Comité marketing : aucun des ${candidats.length} posts approuvé (${res.candidats.map((c) => `${c.id} ${c.decision}`).join(', ')})`);
     const g = candidats.find((c) => c.id === res.gagnant.id);
     if (g.dossier !== id) { await rm(path.join(MEDIA_DIR, id), { recursive: true, force: true }); await rename(path.join(MEDIA_DIR, g.dossier), path.join(MEDIA_DIR, id)); }
+    // Légende corrigée dans le même tour par le comité (16/12/2026) : c'est elle qui part.
+    if (res.gagnant.legende_corrigee) { g.pub = { ...g.pub, legende: res.gagnant.legende_corrigee, corrections_appliquees: res.gagnant.corrections_appliquees }; await writeFile(path.join(MEDIA_DIR, id, 'legende.txt'), res.gagnant.legende_corrigee + '\n').catch(() => {}); }
     const pub = { ...g.pub, id, prepare_le: new Date().toISOString(), comite: { decision: 'valide', motif: res.gagnant.motif, votes: res.gagnant.votes, le: res.gagnant.le, choix: res.candidats.map((c) => ({ id: baseId(c.id) === c.id ? c.id : c.id.replace(/^.*--/, ''), titre: c.titre, decision: c.decision, voix: c.voix })) } };
     await writeFile(path.join(MEDIA_DIR, id, 'publication.json'), JSON.stringify(pub, null, 2));
     console.log(`[${id}] le comité a choisi « ${pub.titre || pub.type} » parmi ${candidats.length} posts.`);

@@ -58,5 +58,35 @@
     ],
     "_note": "Jour J « Ce soir, dès 17 h 30 ». La Grande Vadrouille (Marché Forville, 19/12), demandée par le directeur le 11/12/2026 : « mise en story 2-3 fois d'ici le 19 ».",
     "valide": true
+  },
+  {
+    "jour": "2026-12-20",
+    "h": 18,
+    "cle": "baldesfous-annonce",
+    "fichiers": [
+      "media/posts-prets/2026-12-20-bal-feerique-noel/stories/annonce.jpg"
+    ],
+    "_note": "Annonce, avec le post du 20/12. Le Bal Féérique de Noël (Palais des Festivals, 27/12), remarque du directeur le 16/12/2026.",
+    "valide": true
+  },
+  {
+    "jour": "2026-12-26",
+    "h": 18,
+    "cle": "baldesfous-rappel",
+    "fichiers": [
+      "media/posts-prets/2026-12-20-bal-feerique-noel/stories/rappel.jpg"
+    ],
+    "_note": "Rappel la veille (« Demain »). Le Bal Féérique de Noël (Palais des Festivals, 27/12), remarque du directeur le 16/12/2026.",
+    "valide": true
+  },
+  {
+    "jour": "2026-12-27",
+    "h": 13,
+    "cle": "baldesfous-jour-j",
+    "fichiers": [
+      "media/posts-prets/2026-12-20-bal-feerique-noel/stories/jour-j.jpg"
+    ],
+    "_note": "Jour J (« Aujourd'hui », 14 h à Paris, avant l'ouverture à 16 h). Le Bal Féérique de Noël (Palais des Festivals, 27/12), remarque du directeur le 16/12/2026.",
+    "valide": true
   }
 ]

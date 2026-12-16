@@ -50,12 +50,12 @@ export function resultatsRecents() {
 }
 
 // Comité avant publication. Renvoie la décision ; écrit le journal et met à jour l'effectif.
-export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(config, { comite: true }), now = new Date() } = {}) {
+export async function comiteAvantPublication(p, dir, { config, ia = iaEquipe(config, { comite: true }), now = new Date(), base = null } = {}) {
   const effectif = lireEffectif();
   if (!disponibles(effectif).length) return { decision: 'absent', motif: 'aucun effectif (equipe/effectif.json)' };
   const images = (p.images || []).slice(0, 3).map((n) => path.join(dir, n));
   if (p.couverture) images.unshift(path.join(dir, p.couverture));
-  const d = await deliberer(p, { effectif, ia, now, resultats: resultatsRecents(), images });
+  const d = await deliberer(p, { effectif, ia, now, resultats: resultatsRecents(), images, base });
   const f = archiverComite(p, d, { effectif });
   ecrireEffectif(effectif);
   appendFileSync(path.join(DOSSIER, 'journal.md'), `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · ${p.id} « ${p.titre || ''} » : **${d.decision}**${d.votes ? ` (pour ${d.votes.publier}, à corriger ${d.votes.corriger}, contre ${d.votes.refuser})` : ''} · ${String(d.motif || '').replace(/\s+/g, ' ').slice(0, 300)} · ${path.relative(ROOT, f)}\n`);
@@ -95,17 +95,30 @@ export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(c
 
 // Plusieurs posts préparés : le comité examine chacun (dans l'ordre, l'IA gratuite a un quota par minute), puis garde le meilleur
 // approuvé (choisirCandidat). Chaque examen est archivé comme un comité ordinaire (equipe/comites/, journal.md).
-export async function comiteChoisir(candidats, { config, ia = iaEquipe(config, { comite: true }), now = new Date(), examiner = comiteAvantPublication, journal = path.join(DOSSIER, 'journal.md') } = {}) {
+export async function comiteChoisir(candidats, { config, ia = iaEquipe(config, { comite: true }), now = new Date(), examiner = comiteAvantPublication, reviser = reviserLegende, journal = path.join(DOSSIER, 'journal.md') } = {}) {
   const res = [];
   for (const c of candidats) {
     let d;
     try { d = await examiner(c.pub, c.dir, { config, ia, now }); } catch (err) { d = { decision: 'absent', motif: String(err.message || err).slice(0, 200) }; }
-    res.push({ ...c, decision_comite: d });
+    // Correction dans le même tour (directeur, 16/12/2026 : « quand le comité arrête le post pour un petit truc, ça doit être modifié
+    // directement dans le même tour, c'est logique, surtout si c'est juste une petite tournure de phrase ») : la légende est
+    // réécrite selon les corrections (aucun fait ajouté), puis relue aussitôt par le journaliste, la rédaction en chef et la
+    // direction, avec les avis déjà donnés. Deux reprises au plus ; une soirée contredite par sa source n'est jamais « un petit truc ».
+    let pub = c.pub;
+    for (let k = 0; k < 2 && d.decision === 'refuse' && !d.relecture_refus && pub?.legende; k++) {
+      const corrections = correctionsDuComite(d); if (!corrections.length) break;
+      const legende = await reviser(pub, corrections, { config, ia }); if (!legende) break;
+      const revue = { ...pub, legende, corrections_appliquees: corrections };
+      let d2; try { d2 = await examiner(revue, c.dir, { config, ia, now, base: d }); } catch { break; }
+      if (d2.decision === 'absent') break;
+      pub = revue; d = d2;
+    }
+    res.push({ ...c, ...(pub !== c.pub ? { pub, legende_corrigee: pub.legende, corrections_appliquees: pub.corrections_appliquees } : {}), decision_comite: d });
   }
   const g = choisirCandidat(res);
   const resume = res.map((c) => ({ id: c.id, titre: c.pub?.titre || c.pub?.type || '', decision: c.decision_comite.decision, voix: voixDe(c.decision_comite), motif: c.decision_comite.motif, corrections: correctionsDuComite(c.decision_comite) }));
   try { if (journal) appendFileSync(journal, `- ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · choix entre ${res.length} posts : ${g ? `**${g.id}** « ${g.pub?.titre || ''} » retenu` : '**aucun approuvé, rien n’est publié**'} (${resume.map((r) => `${r.id} ${r.decision} ${r.voix}`).join(' ; ')})\n`); } catch { /* journal facultatif */ }
-  return { gagnant: g ? { id: g.id, ...g.decision_comite } : null, candidats: resume };
+  return { gagnant: g ? { id: g.id, ...g.decision_comite, ...(g.legende_corrigee ? { legende_corrigee: g.legende_corrigee, corrections_appliquees: g.corrections_appliquees } : {}) } : null, candidats: resume };
 }
 
 // --- Questions en attente (equipe/questions.json) : tranchées par le comité, à n'importe quel passage ----------------------
