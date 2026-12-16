@@ -1,6 +1,7 @@
 // Contenus éditoriaux du site (en français). Les autres langues sont traduites par l'IA au moment de générer le site
 // (cache contenus/traductions.json) : on n'écrit qu'une fois, on corrige ici.
 // Règle : rien d'inventé. Pas de chiffre, de prix ou de promesse qu'on ne peut pas tenir.
+import { RESERVE_DROITS } from './anti-scraping.mjs';
 
 // --- Styles musicaux : filtres de l'agenda + pages « Soirées techno / shatta / … » (référencement) -------------
 export const STYLES = [
@@ -160,6 +161,8 @@ export const LEGAL = (T, compte) => ({
     ['Affiches et marques', [
       "Les affiches, logos et noms des soirées appartiennent à leurs organisateurs et sont montrés uniquement pour présenter leurs événements. Pour faire retirer ou modifier un contenu, écris-nous : on le fait rapidement.",
     ]],
+    // Réserve juridique contre le scraping et l'IA (décision du fondateur du 16/12/2026, « bloquer sauf citation »).
+    ['Propriété intellectuelle et intelligence artificielle', RESERVE_DROITS],
     ['Conditions et données personnelles', [
       "L'utilisation du site est régie par les conditions générales d'utilisation (CGU) ; les billets, codes promo et partenariats par les conditions générales de vente et de partenariat (CGV). La façon dont Teufy traite les données et l'absence de cookies sont expliquées dans la politique de confidentialité.",
     ]],
@@ -173,7 +176,7 @@ export const CGU = (T, compte) => ({
     ['2. Accès au site', ["Le site est gratuit, sans inscription et accessible à tous. Les soirées présentées sont destinées à un public majeur : l'accès aux événements est fixé par chaque organisateur (âge minimum, tenue, pièce d'identité).", "Teufy fait le maximum pour que le site soit disponible et à jour, sans pouvoir le garantir en permanence (maintenance, panne de l'hébergeur, mise à jour)."]],
     ['3. Les informations publiées', ["L'agenda, les fiches des lieux, les festivals et les actus sont établis à partir des sources officielles (sites, billetteries et comptes Instagram des organisateurs) et mis à jour chaque jour. Ils peuvent néanmoins changer sans préavis : seule la billetterie ou l'organisateur fait foi.", "Les tendances et compteurs reflètent des données mesurées (intérêt, engagement Instagram) et ne sont jamais achetées. Une mise en avant payée est toujours signalée comme partenariat."]],
     ['4. Billets et liens externes', ["Teufy ne vend aucun billet. Les boutons « Billets » mènent vers les billetteries des organisateurs ou leurs revendeurs, dont les conditions de vente s'appliquent. Teufy n'est pas responsable du contenu, des prix ni du fonctionnement des sites tiers (billetteries, Instagram, Google Maps, OpenStreetMap)."]],
-    ['5. Propriété intellectuelle', ["La marque Teufy, son logo, ses textes, visuels, bases de données et l'ensemble du site sont protégés. Toute reproduction ou réutilisation sans autorisation écrite est interdite.", "Teufy s'oppose expressément à toute fouille de textes et de données (text and data mining) de son site, notamment pour entraîner des systèmes d'intelligence artificielle, au sens de l'article 4 de la directive (UE) 2019/790. Cette réserve est aussi exprimée de façon lisible par machine (robots.txt, protocole TDMRep). L'extraction systématique de l'agenda ou de la base de données est interdite. La simple citation d'une page avec un lien vers Teufy reste bienvenue.", "Les affiches, logos et noms des soirées et des établissements restent la propriété de leurs titulaires et ne sont montrés que pour présenter leurs événements."]],
+    ['5. Propriété intellectuelle', ["La marque Teufy, son logo, ses textes, visuels, bases de données et l'ensemble du site sont protégés. Toute reproduction ou réutilisation sans autorisation écrite est interdite.", ...RESERVE_DROITS, "L'extraction systématique de l'agenda ou de la base de données est interdite.", "Les affiches, logos et noms des soirées et des établissements restent la propriété de leurs titulaires et ne sont montrés que pour présenter leurs événements."]],
     ['6. Signaler un contenu', [`Tout contenu inexact, illicite ou portant atteinte à tes droits peut nous être signalé par e-mail (${T.email || 'teufy.app@gmail.com'}) ou en message privé Instagram ${compte}. Il est vérifié et, si besoin, retiré rapidement.`]],
     ['7. Bon comportement et sécurité', ["Teufy promeut une fête responsable : ne sors jamais seul, garde un œil sur ton verre, ne prends pas le volant après avoir bu, respecte le consentement et les autres. L'abus d'alcool est dangereux pour la santé, à consommer avec modération. En cas d'urgence : 112."]],
     ['8. Responsabilité', ["Teufy ne peut être tenu responsable de l'annulation, du report ou du déroulement d'une soirée, ni des dommages indirects liés à l'utilisation du site. La responsabilité de chaque événement incombe à son organisateur."]],

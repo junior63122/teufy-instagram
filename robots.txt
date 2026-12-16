@@ -1,5 +1,7 @@
-# Teufy : moteurs de recherche et assistants qui citent leurs sources bienvenus ; entraînement d'IA refusé.
+# Teufy : moteurs de recherche, aperçus de liens et citation avec lien par les moteurs à IA bienvenus ; entraînement d'IA, lecture à la demande et scraping refusés.
+# Réserve de fouille de textes et de données : CPI art. L. 122-5-3, directive (UE) 2019/790 art. 4, règlement (UE) 2024/1689 art. 53.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -9,6 +11,9 @@ Disallow: /studio/
 Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
+
+User-agent: __usage_ai-training
+Disallow: /
 
 User-agent: Googlebot
 Allow: /
@@ -54,6 +59,28 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
+User-agent: Qwantbot
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Qwantify
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
 User-agent: YandexBot
 Allow: /
 Disallow: /out/
@@ -76,29 +103,7 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
-User-agent: ChatGPT-User
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
 User-agent: Claude-SearchBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: Claude-User
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -120,28 +125,6 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
-User-agent: Perplexity-User
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: MistralAI-User
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /out/
@@ -153,25 +136,91 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
+User-agent: MistralAI-Index
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Amzn-SearchBot
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: meta-webindexer
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
 User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
 Disallow: /
 
 User-agent: ClaudeBot
 Disallow: /
 
+User-agent: Claude-User
+Disallow: /
+
 User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Perplexity-User
 Disallow: /
 
 User-agent: Google-Extended
 Disallow: /
 
+User-agent: GoogleOther
+Disallow: /
+
 User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Bytespider
 Disallow: /
 
 User-agent: meta-externalagent
@@ -183,6 +232,15 @@ Disallow: /
 User-agent: FacebookBot
 Disallow: /
 
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
 User-agent: cohere-ai
 Disallow: /
 
@@ -192,7 +250,19 @@ Disallow: /
 User-agent: Diffbot
 Disallow: /
 
-User-agent: Omgilibot
+User-agent: YouBot
+Disallow: /
+
+User-agent: MistralAI-Training
+Disallow: /
+
+User-agent: MistralAI-User
+Disallow: /
+
+User-agent: AI2Bot
+Disallow: /
+
+User-agent: Ai2Bot-Dolma
 Disallow: /
 
 User-agent: Timpibot
@@ -201,13 +271,19 @@ Disallow: /
 User-agent: ImagesiftBot
 Disallow: /
 
-User-agent: Amazonbot
+User-agent: Omgilibot
 Disallow: /
 
-User-agent: AI2Bot
+User-agent: omgili
 Disallow: /
 
-User-agent: Ai2Bot-Dolma
+User-agent: webzio-extended
+Disallow: /
+
+User-agent: PanguBot
+Disallow: /
+
+User-agent: Kangaroo Bot
 Disallow: /
 
 User-agent: img2dataset
@@ -220,15 +296,6 @@ User-agent: DataForSeoBot
 Disallow: /
 
 User-agent: magpie-crawler
-Disallow: /
-
-User-agent: webzio-extended
-Disallow: /
-
-User-agent: PanguBot
-Disallow: /
-
-User-agent: Kangaroo Bot
 Disallow: /
 
 User-agent: Sidetrade indexer bot

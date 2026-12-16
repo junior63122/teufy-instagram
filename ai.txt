@@ -1,0 +1,4 @@
+# Teufy : textes, images, vidéos et code de ce site interdits pour les jeux de données et l'entraînement d'IA. La citation avec lien par les moteurs de recherche reste permise (robots.txt).
+User-Agent: *
+Disallow: /
+Disallow: *
