@@ -7,6 +7,36 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com",
+      "name": "Club Vivy x La Treille x Le Dix Huit",
+      "start": "2027-01-16T16:00:00.000Z",
+      "venue": "Le Dix Huit",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-e89fgnXi/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "electro",
+        "hip‑hop"
+      ],
+      "description": "Le 16 janvier 2027, le club Vivy s’associe à La Treille et au bar Le Dix Huit pour une soirée de folie à Nice. Le line‑up comprend Charonne 75, Caswell Vera, lakozooo et gianluuucca, promettant un mix de sons électro et house. L’événement démarre à 17 h et se prolonge jusqu’à 23 h30, avec food toute la soirée et un parking à deux minutes à pied. Les billets sont en vente sur Shotgun via le lien en bio. Ambiance détendue, public jeune, dress‑code libre.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Week‑end de janvier, club connu, billets en prévente, bonne visibilité sur Instagram.",
+      "accroche": "Une soirée club à Nice le 16 janvier avec une programmation DJ éclectique.",
+      "instagram": [
+        "clubvivy",
+        "charonne_75",
+        "caswell_vera"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "offres": []
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "New Year's Eve at Monte-Carlo Bay Hotel & Resort",
       "start": "2026-12-31T19:00:00.000Z",
@@ -4758,33 +4788,8 @@
       "images_autres": [
         "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/960465993_18353569807254355_4378566171166014926_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=R3alVSqswxEQ7kNvwGoDhCV&_nc_oc=AdrHbhUw9wAoYTanlWuPawA5U-jduzmYcy8UWQO7kRGg853dTKEf1_s82G7w_FgAzvo&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CCDj-ANnfs85-Bu4_R9ysg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVrHXb5LLRbqgtYFRJQM0JxZs8UVss6_cBNOBotGHtATQ&oe=6B281316"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Club Vivy x La Treille x Le Dix Huit",
-      "start": "2027-01-16T16:00:00.000Z",
-      "venue": "Le Dix Huit, 18 Boulevard Carabacel",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/Dg-e89fgnXi/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "electro",
-        "hip‑hop"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée multi‑acteurs avec food, 16 jan. 2027 à Nice",
-      "instagram": [
-        "clubvivy"
-      ],
-      "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-16T08:17:58.100Z",
+  "maj_instagram": "2026-12-16T09:17:50.218Z",
   "echec_web": "2026-12-16T07:16:58.592Z"
 }
