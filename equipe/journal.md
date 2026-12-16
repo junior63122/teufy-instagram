@@ -94,3 +94,7 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 ## Questions tranchées par le comité, 2026-12-16 18:56 (avis simulés)
 
 - concerts-assis-agenda : pas tranchée ce passage (question concerts-assis-agenda : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-16 19:10 (avis simulés)
+
+- concerts-assis-agenda : pas tranchée ce passage (question concerts-assis-agenda : comité impossible à réunir (1 avis)), reprise au suivant.
