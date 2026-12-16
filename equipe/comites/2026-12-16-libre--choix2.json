@@ -1,0 +1,461 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les soirées du Nouvel An sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31, tout le monde pose la même question : on le passe où ? Les soirées du Nouvel An de la Côte, avec affiche, prix et horaires. O'Sullivans Mandelieu : 19h30, 55 €. @osullivans_mandelieu. Le 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. L'agenda complet, jour par jour : teufyparty.com TeufyParty nouvelancotedazur"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : Le post ne respecte pas les règles non négociables de Teufy : la fiche n'est pas lue (fiche_lue false, relecture pas encore relue) pour les 4 soirées, aucun champ styles_sur_la_fiche n'est renseigné alors que la légende et les descriptions citent des styles (techno, trance, house, hip-hop, rock-pop, dancehall, afro-caribéen), Caribbean Royal 2027 a un lieu 'à confirmer', Platurne et Skyfall n'ont pas de prix sourcé alors que la légende promet 'affiche, prix et horaires', et les corrections du tour précédent n'ont pas été appliquées. Le post promet des informations que les fiches ne garantissent pas, ce qui viole la règle d'aucune information inventée. Le vote final est majoritairement en refus (12 refus, 6 corrections, 0 publication).",
+  "le": "2026-12-16T14:38:18.399Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 6,
+   "refuser": 12
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post ne respecte pas les règles non négociables de Teufy : la fiche n'est pas lue (fiche_lue false, relecture pas encore relue) pour les 4 soirées, aucun champ styles_sur_la_fiche n'est renseigné alors que la légende et les descriptions citent des styles (techno, trance, house, hip-hop, rock-pop, dancehall, afro-caribéen), Caribbean Royal 2027 a un lieu 'à confirmer', Platurne et Skyfall n'ont pas de prix sourcé alors que la légende promet 'affiche, prix et horaires', et les corrections du tour précédent n'ont pas été appliquées. Le post promet des informations que les fiches ne garantissent pas, ce qui viole la règle d'aucune information inventée. Le vote final est majoritairement en refus (12 refus, 6 corrections, 0 publication).",
+   "corrections": [
+    "Relire chaque fiche source et passer fiche_lue à true avant toute nouvelle proposition.",
+    "Retirer toute mention de style musical absent du champ styles_sur_la_fiche (techno, trance, house, hip-hop, rock-pop, dancehall, afro-caribéen) ainsi que les hashtags correspondants.",
+    "Retirer Caribbean Royal 2027 tant que le lieu n'est pas confirmé dans une source vérifiée.",
+    "N'afficher que les prix sourcés ; retirer la promesse 'prix et horaires' si les prix de Platurne et Skyfall restent absents.",
+    "Recentrer le post sur un seul angle (par exemple O'Sullivans Mandelieu seul, ou Cannes avec Platurne et Skyfall une fois les prix sourcés) avec un nombre d'images cohérent avec les soirées retenues.",
+    "Utiliser une affiche officielle par soirée, jamais un nom seul sur une photo d'ambiance.",
+    "Vérifier les comptes tagués (@osullivans_mandelieu, @garecroisette, @skyfallinkingdom, @spaece.sound, @sowetolesprit) et retirer les emojis éventuels.",
+    "Retirer les méta-mots et adjectifs non sourcés (massive, menu spécial, événement phare, sold-out) et l'angle 'on le passe où ?' trop passif ; garder un hook clair sans fausse rareté.",
+    "Vérifier le délai de 10 jours depuis les derniers passages des soirées concernées."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la rédaction en chef refuse le post, et plusieurs règles non négociables sont enfreintes. Les 4 fiches ne sont pas lues (fiche_lue false, relecture pas encore relue). Le champ styles_sur_la_fiche est vide pour les 4 soirées, alors que la légende et les descriptions citent des styles (techno, trance, house, hip-hop, rock-pop, dancehall, afro-caribéen) : c'est une information absente de la fiche. Caribbean Royal 2027 a un lieu à confirmer. Platurne et Skyfall n'ont pas de prix sourcé, alors que la légende promet 'affiche, prix et horaires'. Le post ne peut donc pas tenir la promesse de son titre et de sa légende. Les corrections du tour précédent ne sont pas appliquées.",
+   "corrections": [
+    "Relire chaque fiche source et passer fiche_lue à true avant toute nouvelle proposition.",
+    "Retirer toute mention de style musical absent du champ styles_sur_la_fiche (techno, trance, house, hip-hop, rock-pop, dancehall, afro-caribéen) ainsi que les hashtags correspondants.",
+    "Retirer Caribbean Royal 2027 tant que le lieu n'est pas confirmé dans une source vérifiée.",
+    "N'afficher que les prix sourcés ; retirer la promesse 'prix et horaires' si les prix de Platurne et Skyfall restent absents.",
+    "Recentrer le post sur un seul angle (O'Sullivans Mandelieu seul, ou Cannes avec Platurne et Skyfall une fois les prix sourcés) avec un nombre d'images cohérent avec les soirées retenues.",
+    "Utiliser une affiche officielle par soirée, jamais un nom seul sur une photo d'ambiance.",
+    "Vérifier les comptes tagués (@osullivans_mandelieu, @garecroisette, @skyfallinkingdom, @spaece.sound, @sowetolesprit) et retirer les emojis éventuels.",
+    "Retirer les méta-mots et adjectifs non sourcés (massive, menu spécial, événement phare, sold-out) ; garder un hook clair sans fausse rareté.",
+    "Vérifier le délai de 10 jours depuis les derniers passages des soirées concernées."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "amelioration": "Supprimer la soirée Caribbean Royal 2027 immédiatement car le lieu est 'à confirmer', ce qui viole la règle de ne pas inventer d'information. Remplacer les 6 images par une seule vidéo de 15 secondes montrant l'interface de l'appli Teufy qui filtre les soirées du 31/12, avec un son shatta en fond. Ajouter un sticker interactif 'Choisis ton vibe' (Rock vs Techno vs Hip-Hop) pour booster les partages, et ne taguer que @osullivans_mandelieu et @garecroisette après vérification stricte de leur statut vérifié.",
+    "arguments": [
+     "Le post est un catalogue froid et non une expérience : 6 images statiques sans vidéo ni interaction, alors que les résultats récents montrent que le format vidéo et les stories interactives génèrent l'essentiel des partages (cf. post du 04/12 à 1279 de portée).",
+     "La présence de 'Caribbean Royal 2027' avec un lieu à confirmer est un risque juridique et de crédibilité majeur : on ne publie jamais une info floue, surtout sur un événement aussi gros que le Nouvel An. Si le lieu change, le post est faux et on perd la confiance de la communauté.",
+     "Le ton de la légende est trop passif ('tout le monde pose la même question') : il faut un angle plus agressif et direct, type 'Tu veux pas rater le 31 ?' pour déclencher l'urgence sans utiliser de fausse rareté interdite."
+    ],
+    "note": 3,
+    "risque": "Publication d'une information fausse (lieu non confirmé) et engagement nul faute de format dynamique (vidéo/interactif), ce qui entretine la stagnation de la portée actuelle.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Supprimer immédiatement Caribbean Royal 2027 (lieu non confirmé, risque de désinformation) et Platurne/Skyfall (prix inconnus, violation de la règle de l'information sourcée). Ne garder que O'Sullivans Mandelieu. Transformer le post en un Reel vertical de 15 secondes filmé au téléphone, montrant l'extérieur du club et l'affiche officielle, avec une légende courte : 'Réveillon à Mandelieu : 55€, 19h30. Lien en bio.' C'est plus authentique, ça respecte le format brut et ça élimine le risque de fausse promesse sur les autres soirées.",
+    "arguments": [
+     "Le post viole la règle absolue de l'information sourcée : 3 soirées sur 4 ont un prix nul ou un lieu 'à confirmer'. Publier 'prix inconnu' ou un lieu vague sur une grille pro, c'est de l'amateurisme qui détruit la confiance de l'utilisateur.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées dont une est incertaine, c'est du remplissage. Les données récentes montrent que le format 'incontournables' techno a explosé (1279 portée) grâce à la clarté, pas à l'accumulation d'infos incomplètes.",
+     "Le ton de la légende est trop générique ('tout le monde pose la même question'). Pour les étudiants, il faut de la précision immédiate : lieu, prix, heure. Le reste, c'est du bruit qui dilue l'appel à l'action."
+    ],
+    "note": 2,
+    "risque": "Publier une information fausse ou incomplète (lieu non confirmé, prix masqué) qui donne une image non professionnelle de Teufy, entraînant une perte de crédibilité auprès des 15 000 jeunes cibles et une baisse des réservations.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer immédiatement Caribbean Royal (lieu inconnu) et les soirées sans prix sourcé (Platurne, Skyfall). Ne garder que O'Sullivans Mandelieu (55 €, 19h30-22h30, Rock-Pop/Dancefloor) et Skyfall (si le prix est confirmé par relecture). Reformuler le titre en 'Le Réveillon à Cannes et Mandelieu' pour être précis. Ajouter une image de la file d'attente ou de la foule pour Skyfall pour justifier le 'strict door policy' sans le dire explicitement.",
+    "arguments": [
+     "Le post actuel est un refus automatique : 4 soirées, 3 sans prix, 1 sans lieu, 0 fiche lue. C'est de la désinformation, pas de l'agenda. Le test des 15 000 personnes échoue car un jeune ne réservera pas pour un 'lieu à confirmer' à 15€.",
+     "La légende est un catalogue froid. Tu listes des infos brutes sans storytelling. Pour du 'commercial', il faut vendre l'expérience, pas juste l'heure. Et tu mélanges des styles (Rock, Techno, Afro) sans les sourcer, ce qui viole la règle n°1.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées (dont 2 invalides) est incohérent. Si tu ne gardes que 2 soirées valides, tu passes en format 'duo' ou 'split screen' pour maximiser le save, pas en carrousel de 6 slides vides."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate du compte @teufy_official. Publier un lieu 'à confirmer' ou un prix manquant sur un événement majeur comme le 31 décembre crée un effet de défiance qui tuera les réservations pour les mois suivants.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "amelioration": "Sécuriser les 3 soirées restantes : obtenir le lieu exact pour Caribbean Royal, les prix pour Platurne et Skyfall, et valider les comptes tagués. Sans ça, on ne publie pas.",
+    "arguments": [
+     "Le post est un patchwork de données manquantes : 2 soirées sans prix, 1 sans lieu, et aucune fiche lue. C'est une violation directe de la règle 'Aucune information inventée' et du test des 15 000 personnes (un pro ne publie pas un agenda avec des trous).",
+     "La légende est un catalogue froid et répétitif. Elle ne crée aucune tension ni envie d'action immédiate, ce qui explique les 0 partages sur les posts récents similaires. Il faut un hook plus agressif ou une promesse de valeur plus claire.",
+     "Le format 'incontournables' commercial avec 6 images est risqué si les visuels ne sont pas des affiches officielles validées. Sans cela, on retombe dans le piège du 'nom sur photo d'ambiance' interdit par les règles."
+    ],
+    "note": 4,
+    "risque": "Publier des informations incomplètes ou erronées (lieu, prix) qui nuisent à la crédibilité de Teufy et engendrent des commentaires négatifs ou des signalements.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Supprimer les soirées sans lieu confirmé ou sans prix sourcé (Caribbean Royal, Platurne, Skyfall). Publier uniquement O'Sullivans Mandelieu avec son affiche officielle et ses infos complètes (19h30, 55€). Si tu veux du volume, attends que les autres fiches soient validées et complètes, sinon tu vends du vent et tu fais fuir les gens qui arrivent sur place sans ticket ni adresse.",
+    "arguments": [
+     "Le post mélange des soirées avec des infos manquantes (lieu à confirmer, prix inconnus) et d'autres complètes, ce qui viole la règle de ne pas inventer et rend le contenu non-actionnable pour l'utilisateur.",
+     "La légende est générique et n'exploite pas la force de l'offre réelle (le seul prix clair est 55€), ce qui dilue l'appel à l'action et ne justifie pas l'enregistrement immédiat.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées dont 3 sont incomplètes crée une incohérence visuelle et éditoriale qui nuit à la crédibilité de la marque face à des concurrents comme DICE."
+    ],
+    "note": 3,
+    "risque": "Publier des informations incomplètes ou erronées (lieu, prix) qui génèrent de la frustration chez les utilisateurs et des signalements, détruisant la confiance et la réputation de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "amelioration": "Supprimer immédiatement Caribbean Royal (lieu flou), retirer les styles musicaux inventés (rock-pop, dancehall, techno) de la légende, et ne garder que les infos sourcées (horaires, prix exacts, lieu précis). Si le résultat est trop vide, on ne publie pas un 'incontournable' faible, on attend la confirmation du lieu ou on bascule sur un format 'POV' plus léger sur les 2 soirées validées.",
+    "arguments": [
+     "Le test des 15 000 est raté : afficher 'lieu à confirmer' et des prix manquants sur un post 'incontournable' c'est de l'amateurisme pur, ça détruit la confiance en Teufy.",
+     "Tu violes la règle de base : tu mets 'rock-pop' et 'dancehall' alors que les champs styles_sur_la_fiche sont vides. C'est de l'invention, donc refus immédiat.",
+     "Le format 'incontournable' commercial avec 4 soirées dont 2 incomplètes (prix/lieu) ne tient pas la route face à la concurrence (Shotgun/Dice) qui est précise et pro."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité majeure et désabonnement des utilisateurs qui cherchent des infos fiables, car le post mélange infos validées et flou artistique non sourcé.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Supprimer immédiatement Caribbean Royal (lieu inconnu = zéro crédibilité) et Skyfall (prix absent = zéro utilité). Garder uniquement O'Sullivans et Platurne. Le titre devient \"Réveillon : 2 options concrètes\". Pour Platurne, si le prix n'est pas sur la fiche, on écrit \"Entrée payante\" et on envoie le lien direct vers la billetterie, on n'invente pas de tarif. On tague uniquement les comptes vérifiés. C'est plus court, plus pro, et ça respecte la règle du \"pas d'info inventée\".",
+    "arguments": [
+     "Le post est un patchwork de 4 soirées dont 2 sont inutilisables (lieu à confirmer, prix inconnu). Pour 15 000 jeunes, ça fait \"amateur\" et \"non fiable\". On ne met pas une soirée sans lieu dans un guide, c'est du bruit.",
+     "La légende mentionne \"affiche, prix et horaires\" mais 2 soirées n'ont pas de prix et une n'a pas de lieu. C'est une fausse promesse. Le test des 15 000 personnes échoue : est-ce que ça fait pro ? Non. Est-ce que ça donne envie ? Non, ça donne envie de vérifier 4 sources différentes.",
+     "Le format 'incontournables' commercial avec 6 images pour 4 soirées dont 2 sont floues, c'est trop dilué. Le post du 4 décembre (techno) a fait 1279 de portée parce qu'il était focalisé. Là, on dilue l'attention. Mieux vaut 2 soirées solides que 4 médiocres."
+    ],
+    "note": 3,
+    "risque": "Crédibilité perdue. Si on publie une soirée avec un lieu 'à confirmer' ou sans prix, on donne l'impression que Teufy ne fait pas sa veille. Les gens ne reviendront pas. C'est un risque direct sur la confiance et les abonnements.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "amelioration": "Supprimer Caribbean Royal 2027 et les soirées sans prix sourcé (Platurne, Skyfall). Ne garder que O'Sullivans Mandelieu (55 €) et Skyfall (si le prix est confirmé sur la fiche source) ou Platurne (si le prix est confirmé). Réduire le nombre d'images à 2 ou 3 (une par soirée validée) pour respecter la cohérence du format et la DA. Ajouter les horaires exacts de fin de soirée dans la légende pour les soirées longues (jusqu'à 4h ou 5h) afin d'attirer les noctambules.",
+    "arguments": [
+     "Le post viole la règle du 'lieu à confirmer' en incluant Caribbean Royal 2027, ce qui est inacceptable pour un agenda pro. On ne publie pas de l'incertitude.",
+     "Trois soirées sur quatre n'ont pas de prix sourcé dans le champ 'prix' (null), ce qui contredit la promesse de la légende ('avec prix'). C'est une fausse information ou une omission grave.",
+     "Le format 'incontournables' avec 6 images pour seulement 4 soirées (dont une invalide) dilue l'attention. Le test des 15 000 personnes échoue : un jeune ne veut pas scroller 6 slides pour trouver une info incomplète."
+    ],
+    "note": 3,
+    "risque": "Perte de crédibilité immédiate auprès des utilisateurs qui cherchent des infos fiables (prix, lieu) et risque de signalement pour information trompeuse ou incomplète.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne mentionner aucun style musical absent de la fiche ; les styles techno, trance, house, hip‑hop, etc. sont cités alors que les fiches ne les listent pas explicitement.",
+     "La soirée Caribbean Royal 2027 apparaît alors que le lieu n’est pas confirmé, ce qui contrevient à la consigne de retirer toute mention non vérifiée.",
+     "Les prix de Platurne et Skyfall sont manquants alors que la règle impose de n’afficher que les prix sourcés ; cela rend le post incomplet et peu professionnel."
+    ],
+    "risque": "Publication d’informations non vérifiées ou incomplètes, ce qui peut nuire à la crédibilité de Teufy et entraîner des signalements ou un désengagement du public cible.",
+    "amelioration": "Recentrer le carrousel sur les deux soirées dont toutes les données sont confirmées (O'Sullivans Mandelieu et Platurne) : ajouter les affiches officielles, indiquer les prix exacts, supprimer toute référence aux styles musicaux non listés, vérifier les comptes Instagram tagués et respecter le délai de 10 jours depuis la dernière diffusion de chaque soirée."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprime Caribbean Royal (lieu flou) et Skyfall (prix manquant). Garde O'Sullivans et Platurne. Change le titre en 'Réveillon à Cannes et Mandelieu : 2 options'. Utilise les affiches officielles des sources Instagram. Vérifie que les comptes @osullivans_mandelieu et @garecroisette sont bien les bons avant de tagger.",
+    "arguments": [
+     "Le post viole la règle du lieu confirmé : Caribbean Royal sans adresse précise, c'est du vent, on ne publie pas du flou.",
+     "Prix manquants sur 2 soirées sur 4 : ça fait amateur, on ne peut pas vendre un billet sans prix, c'est inacceptable.",
+     "La légende est trop longue et générique : elle ne donne pas envie de cliquer, elle ressemble à un catalogue froid plutôt qu'à une recommandation de pote."
+    ],
+    "note": 3,
+    "risque": "Crédibilité en berne : publier des infos incomplètes (lieu, prix) fait passer Teufy pour un agenda non vérifié, ce qui tue la confiance des 15 000 jeunes ciblés.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "amelioration": "Supprimer immédiatement les soirées sans prix sourcé (Platurne, Skyfall) et celle au lieu incertain (Caribbean Royal). Ne garder que O'Sullivans Mandelieu. Transformer le post en un carrousl de 3 slides : 1. Affiche officielle O'Sullivans, 2. Infos clés (19h30, 55€, Mandelieu), 3. CTA 'Agenda complet sur teufyparty.com'. C'est plus propre, plus pro, et ça respecte la règle du prix sourcé.",
+    "arguments": [
+     "Tu mélanges 4 soirées dont 3 ont des données incomplètes (prix null, lieu à confirmer). C'est de l'information non vérifiée, donc interdite. Tu ne peux pas publier des prix absents ou un lieu 'à confirmer'.",
+     "Le post est trop long et dilué. Tu parles de 4 soirées différentes avec des styles différents (rock, afro, techno, hip-hop) sans les nommer (car non sourcés dans les champs styles). C'est confus et ça ne donne pas envie de réserver, ça donne envie de se perdre.",
+     "Le CTA 'Envoie-le à ceux avec qui tu sors' est générique. Pour un réveillon, il faut un angle plus fort : 'Le réveillon à 55€ avec live, c'est rare. Enregistre pour ne pas rater.'"
+    ],
+    "note": 3,
+    "risque": "Publication d'informations non sourcées (prix manquants, lieu incertain) et non-conformité aux règles de Teufy (styles absents de la fiche, lieu non confirmé).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "nathan-nguyen",
+    "nom": "Nathan Nguyen",
+    "pole": "site",
+    "poste": "Expert UX writing",
+    "amelioration": "Supprime la soirée Caribbean Royal (lieu non confirmé) et celles sans prix sourcé. Renseigne 'fiche_lue' à true pour les 2 restantes après vérification manuelle. Publie une carrousel de 2 slides max (une par soirée) avec l'affiche officielle et le prix visible, en insistant sur la réservation via le lien en bio plutôt que de lister des infos incomplètes.",
+    "arguments": [
+     "Le post viole la règle 'Aucune information inventée' en listant des soirées dont le lieu ou le prix est manquant ou non sourcé, ce qui détruit la confiance de l'utilisateur.",
+     "Le format 'incontournables' avec 6 images pour seulement 4 soirées (dont 2 invalides) dilue l'attention et ne respecte pas la promesse de valeur immédiate attendue par les 15 000 jeunes de la Côte.",
+     "Les corrections demandées au tour précédent n'ont pas été appliquées (fiches non relues, lieux non confirmés), montrant un échec de validation qualité avant soumission."
+    ],
+    "note": 2,
+    "risque": "Publier des informations erronées ou incomplètes (lieu 'à confirmer', prix absents) qui génèrent des commentaires négatifs et une perte de crédibilité face à des concurrents comme Shotgun.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "quentin-lemoine",
+    "nom": "Quentin Lemoine",
+    "pole": "app",
+    "poste": "Expert lancement d’appli",
+    "amelioration": "Supprime Caribbean Royal (lieu flou), garde O'Sullivans (prix sourcé) et les deux soirées de Cannes si tu trouves les prix exacts sur leurs fiches sources. Si tu n'as pas les prix pour Cannes, ne mets que O'Sullivans et change le titre en 'Le réveillon à Mandelieu' pour rester honnête. Ajoute les vraies affiches.",
+    "arguments": [
+     "Tu mets 'prix et horaires' dans la légende mais tu n'as que le prix d'O'Sullivans. C'est une fausse promesse, ça viole la règle de base. Si tu ne sais pas le prix de Skyfall ou Platurne, tu ne les mets pas ou tu dis 'prix sur place'.",
+     "Caribbean Royal avec 'lieu à confirmer' c'est du n'importe quoi. On est Teufy, pas un blog de rumeurs. Si le lieu n'est pas dans la source, on ne publie pas. C'est simple.",
+     "6 images pour 4 soirées dont une est incertaine, c'est trop dilué. Le test des 15 000 personnes : est-ce que ça fait pro ? Non, ça fait un copier-coller mal fait. Sois plus sélectif."
+    ],
+    "note": 3,
+    "risque": "Désabonnement massif et perte de crédibilité car on annonce des infos incomplètes (prix manquants) et un lieu incertain, ce qui détruit la confiance de l'audience étudiante qui veut des infos fiables.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "tom-benali",
+    "nom": "Tom Benali",
+    "pole": "presse",
+    "poste": "Chef de pôle relations presse",
+    "amelioration": "Supprime les deux soirées sans lieu confirmé ni prix (Caribbean Royal, Platurne, Skyfall). Publie uniquement O'Sullivans avec son affiche officielle et son prix de 55 euros. Si tu veux du volume, ajoute une seule autre soirée complète et vérifiée, sinon ce sera un post vide et peu engageant.",
+    "arguments": [
+     "Le post viole la règle de base : 3 soirées sur 4 n'ont pas de lieu confirmé ou de prix, ce qui est inacceptable pour un agenda pro.",
+     "Le test des 15 000 échoue : une liste incomplète avec des 'à confirmer' ne fait pas pro et ne donne pas envie de réserver tout de suite.",
+     "La légende est trop longue et générique ; elle ne met pas en avant la valeur ajoutée de Teufy (la certitude de l'info) mais ressemble à un simple copier-coller d'infos brutes."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité immédiate auprès de l'audience qui voit des informations incomplètes, et risque de signalement pour fausse information si les lieux changent.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "jade-chevalier",
+    "nom": "Jade Chevalier",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "amelioration": "Supprimer Caribbean Royal et Skyfall (prix/lieu flous), garder O'Sullivans et Platurne, ajouter le prix de Platurne si trouvé, sinon le retirer aussi. Si on ne peut pas sourcer 2 soirées complètes, on ne publie pas ce format 'incontournables' qui promet le choix. On bascule en post unique sur la soirée la plus forte ou on attend la complétude des fiches.",
+    "arguments": [
+     "Le post viole la règle de base : 2 soirées sur 4 n'ont pas de prix (Platurne, Skyfall) et 1 n'a pas de lieu confirmé (Caribbean Royal). C'est de l'info incomplète, donc non pro. Le test des 15 000 personnes échoue : tu envoies du monde sur un lieu 'à confirmer' ou sans prix, c'est du foutage de gueule.",
+     "La légende est une liste de courses, pas un contenu. 'Le 31, on fait laquelle ?' est une question faible. Tu n'as pas de hook, pas de POV, rien qui accroche. Les résultats récents montrent que le format 'incontournables' techno a fait 1279 de portée, là tu proposes un mélange hétéroclite sans angle fort, tu vas te planter.",
+     "Toutes les fiches sont en 'pas_encore_relue' et 'fiche_lue: false'. Tu veux publier sans avoir vérifié les sources ? C'est inacceptable. Le risque de fausse info (heure, prix, lieu) est maximal. On ne publie rien si la fiche n'est pas lue et validée."
+    ],
+    "note": 2,
+    "risque": "Publier des informations erronées ou incomplètes (lieu non confirmé, prix manquants) qui nuisent à la crédibilité de Teufy et génèrent des commentaires négatifs ou des désabonnements.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "nom": "Lilou Hamdi",
+    "pole": "data",
+    "poste": "Data analyst",
+    "amelioration": "Supprime Caribbean Royal (lieu à confirmer = non pro), garde O'Sullivans, Platurne et Skyfall. Vérifie les prix manquants avant de publier. Si un prix est absent, retire la soirée ou indique 'Infos sur le lien'.",
+    "arguments": [
+     "Le lieu 'à confirmer' pour Caribbean Royal est un non-sens pour un agenda pro, on ne publie pas de l'incertitude.",
+     "Les styles musicaux sont absents des champs 'styles_sur_la_fiche' mais présents dans les descriptions, c'est une violation directe de la règle de non-invention d'infos.",
+     "Le post mélange des prix connus (55€) et des prix inconnus (null), ce qui casse la promesse de clarté et de propreté du format 'incontournables'."
+    ],
+    "note": 3,
+    "risque": "Publier une soirée avec un lieu non confirmé et des informations musicales potentiellement non sourcées, ce qui nuit à la crédibilité de Teufy et peut générer des retours négatifs.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Supprime la soirée Caribbean Royal immédiatement (lieu non confirmé). Ne mets que les 3 soirées avec lieu et source validés. Utilise les affiches officielles des 3 soirées restantes comme images 1, 2 et 3. Ajoute une image 4 avec le logo Teufy et le lien teufyparty.com. Réduis le nombre d'images à 4 maximum pour éviter la dilution. Vérifie les comptes tagués (@osullivans_mandelieu, @garecroisette, @skyfall) avant publication. Si le prix de Platurne ou Skyfall n'est pas sourcé, ne l'affiche pas, mets 'Entrée payante' ou retire la ligne prix.",
+    "arguments": [
+     "Le post mélange 4 soirées avec des lieux et des statuts de validation très différents (un lieu 'à confirmer', des prix absents), ce qui viole la règle de la fiabilité et du test des 15 000 personnes. On ne publie pas du flou.",
+     "La légende est trop longue et liste les infos brutes sans hiérarchie. Elle ne donne pas envie, elle informe. Il faut un hook plus fort et une structure plus aérée.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées (dont une à retirer) est incohérent. Il faut un nombre d'images cohérent avec le nombre de soirées validées."
+    ],
+    "note": 4,
+    "risque": "Publier une soirée avec un lieu non confirmé ('Nice (lieu à confirmer)') est une erreur factuelle grave qui nuit à la crédibilité de Teufy et peut entraîner des plaintes ou des désabonnements.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Supprimer immédiatement la soirée Caribbean Royal (lieu non confirmé) et les soirées sans prix sourcé (Platurne, Skyfall). Ne garder que O'Sullivans (55€) et une seule autre soirée avec prix et lieu validés. Réduire à 3 images maximum : 1 couverture titre, 1 fiche O'Sullivans, 1 fiche seconde soirée. Ajouter un CTA clair vers le site pour les autres options.",
+    "arguments": [
+     "Le post mélange 4 soirées dont 3 ont des données incomplètes (prix null, lieu à confirmer), ce qui viole la règle de ne rien inventer et rend le carrousel illisible et non professionnel pour un public qui veut des infos précises.",
+     "La légende est trop longue et générique ; elle ne met pas en avant l'urgence ni la valeur ajoutée de Teufy (l'agenda complet), ce qui explique les 0 enregistrements sur les posts récents similaires.",
+     "Le format 'incontournables' avec 6 images pour seulement 1 soirée valide (O'Sullivans) est un gaspillage de l'attention ; il faut densifier les infos ou réduire le périmètre."
+    ],
+    "note": 3,
+    "risque": "Publier des informations incomplètes ou fausses (lieu à confirmer, prix manquants) qui nuisent à la crédibilité de Teufy et peuvent entraîner des plaintes ou un désabonnement massif.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "jade-chevalier",
+    "argument": "Jade a raison sur le point bloquant : aucune fiche n'est lue, donc rien ne doit partir. J'ajoute que le lieu a confirmer de Caribbean Royal est un risque inutile sur un 31 decembre. Je maintiens le refus tant que les fiches ne sont pas validees.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison : deux soirees solides valent mieux que quatre fiches bancales. Je retiens l'idee de reduire le post a O'Sullivans et a une soiree de Cannes dont le prix est sourcé. Sans cela, le post reste du remplissage.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "victor-meziane",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara propose de corriger plutot que de refuser, et je la suis : un post recentre sur deux soirees verifiees peut passer. Le format duo que je proposais reste valable, mais seulement apres relecture des fiches et retrait des styles non sources.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "diego-colombo",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim pointe le piege du visuel : sans affiche officielle par soiree, on tombe dans le nom sur photo d'ambiance, interdit par les regles. C'est un argument decisif pour moi. Je reste sur refuser tant que les visuels ne sont pas valides.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ayoub-blanc",
+    "repond_a": "melissa-mercier",
+    "argument": "Melissa a raison : la legende promet des prix alors qu'il en manque. Un post doit annoncer uniquement ce qu'il tient. Si on recentre sur des soirees sourcees, je peux passer en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "lilou-hamdi",
+    "argument": "Lilou a raison sur les styles : les champs styles_sur_la_fiche sont vides, donc on ne cite ni rock-pop, ni dancehall, ni techno. Je ne vais pas deviner un genre a partir d'une description. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "victor-meziane",
+    "argument": "Victor a raison sur le format : six images pour deux soirees valides est incoherent. Un duo ou un split screen serait plus lisible. Je passe en corriger si le post est recentre sur les soirees verifiees.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "jade-chevalier",
+    "argument": "Jade a raison : sans fiche lue, je ne peux pas valider le ton ni les faits. Le ton de marque ne se decide pas sur des infos non verifiees. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-belkacem",
+    "repond_a": "nathan-nguyen",
+    "argument": "Nathan a raison : les corrections demandees au tour precedent n'ont pas ete appliquees. Je maintiens corriger, mais le post ne peut repasser qu'apres relecture des fiches et verification des comptes tagues.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "leila-chaouch",
+    "argument": "Leila a raison sur l'amateurisme : publier un prix inconnu sur une grille pro detruit la confiance. Je pousse plus loin : une legende qui annonce des prix alors qu'il en manque est une promesse non tenue. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la densite : une seule soiree valide ne justifie pas six images. Il faut un nombre d'images coherent avec les soirees retenues. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nathan-nguyen",
+    "repond_a": "tom-benali",
+    "argument": "Tom a raison sur les trois soirees incompletes, c'est confirme par les fiches. Mais le vrai probleme est le process : la validation qualite n'a pas ete faite avant soumission. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-lemoine",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste veut un hook agressif du type tu veux pas rater le 31 : je refuse ce ton, car il pousse vers une urgence proche de la fausse rarete interdite. Je retiens l'idee d'un hook clair, mais sans pression artificielle. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-benali",
+    "repond_a": "diego-colombo",
+    "argument": "Diego a raison sur le patchwork. Si on recentre le post sur un seul angle, par exemple Cannes avec Platurne et Skyfall, apres relecture des fiches et prix sourcés, je passe en corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-chevalier",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara propose de corriger, mais une correction exige fiche_lue a true et des prix sourcés. Tant que ce n'est pas le cas, corriger n'a pas de sens. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-hamdi",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur a bien vu l'invention sur les styles : la description mentionne des genres que le champ styles_sur_la_fiche ne contient pas. Je le confirme. Le lieu a confirmer reste aussi bloquant. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "clara-belkacem",
+    "argument": "Clara a raison de proposer une correction : une affiche officielle par soiree et des visuels valides sont la base. Je passe en corriger, a condition de retirer Caribbean Royal et de ne garder que des soirees completes.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin a raison sur la legende generique : elle doit mettre en avant la valeur de l'agenda et une promesse tenue. Mais tant que les donnees sont incompletes, aucune reecriture ne suffit. Refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "baptiste-mansouri",
+    "leila-chaouch",
+    "victor-meziane",
+    "diego-colombo",
+    "ayoub-blanc",
+    "arthur-nguyen",
+    "amine-santos",
+    "melissa-mercier",
+    "clara-belkacem",
+    "nina-amrani",
+    "valentin-esposito",
+    "nathan-nguyen",
+    "quentin-lemoine",
+    "tom-benali",
+    "jade-chevalier",
+    "lilou-hamdi"
+   ]
+  }
+ }
+]

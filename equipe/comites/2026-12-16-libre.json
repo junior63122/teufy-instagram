@@ -1,0 +1,463 @@
+[
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Les soirées du Nouvel An sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.\n- Soirées à Mandelieu-la-Napoule, Nice et Cannes le 31 décembre\n\n- La plus attendue : NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON, nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out.\n\n→ Jeu 31 · NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON · O'Sullivans Mandelieu, Mandelieu-la-Napoule · 19h30 · 55 €\nLe Grand Réveillon 2027 à O’Sullivans Mandelieu : live, DJ set et menu spécial pour accueillir la nouvelle année. @osullivans_mandelieu\n→ Jeu 31 · Caribbean Royal 2027 · Nice (lieu à confirmer) · 20h00 · 15 €\nCaribbean Royal 2027 : la soirée NYE qui s’annonce massive à Nice. @sowetolesprit\n→ Jeu 31 · Platurne – New Year Techno Blast (Techno) · Gare Maritime de Cannes · 21h00\n@garecroisette @spaece.sound\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\nSkyfall Cannes vous plonge dans un univers glamour et luxe pour célébrer le passage à 2027. @skyfallinkingdom\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #nouvelancotedazur #technonice #technomusic #shatta"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (NEW YEAR’S EVE: MISSION 2027 UNLOCKED) : La légende mentionne 'live, DJ set et menu spécial'. La fiche décrit un 'live rock-pop' puis un 'DJ set', mais ne mentionne aucun 'menu spécial'. C'est une information inventée. ; Soirée 2 (Caribbean Royal 2027) : La légende annonce 'la soirée NYE qui s’annonce massive'. La fiche indique 'lieu à confirmer' et ne mentionne aucune jauge ou capacité pour justifier l'adjectif 'massive'. C'est une affirmation non sourcée. ; Soirée 3 (Platurne – New Year Techno Blast) : La légende mentionne le style 'Techno'. La fiche décrit la programmation comme 'techno, trance et hard bounce'. Bien que la techno soit présente, la légende omet les autres styles majeurs (trance, hard bounce), ce qui donne une image incomplète et potentiellement trompeuse de la programmation réelle. ; Soirée 4 (Skyfall – Casino Royal New Year’s Eve 2027) : La légende décrit un 'univers glamour et luxe'. La fiche mentionne un 'Dress code chic' et un 'strict door policy', mais le terme 'luxe' est une interprétation marketing non présente dans les faits de la fiche (qui parle de Hip-Hop et House).",
+  "le": "2026-12-16T14:18:50.439Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 15,
+   "refuser": 3
+  },
+  "faits": {
+   "erreurs": [
+    "Soirée 1 (NEW YEAR’S EVE: MISSION 2027 UNLOCKED) : La légende mentionne 'live, DJ set et menu spécial'. La fiche décrit un 'live rock-pop' puis un 'DJ set', mais ne mentionne aucun 'menu spécial'. C'est une information inventée.",
+    "Soirée 2 (Caribbean Royal 2027) : La légende annonce 'la soirée NYE qui s’annonce massive'. La fiche indique 'lieu à confirmer' et ne mentionne aucune jauge ou capacité pour justifier l'adjectif 'massive'. C'est une affirmation non sourcée.",
+    "Soirée 3 (Platurne – New Year Techno Blast) : La légende mentionne le style 'Techno'. La fiche décrit la programmation comme 'techno, trance et hard bounce'. Bien que la techno soit présente, la légende omet les autres styles majeurs (trance, hard bounce), ce qui donne une image incomplète et potentiellement trompeuse de la programmation réelle.",
+    "Soirée 4 (Skyfall – Casino Royal New Year’s Eve 2027) : La légende décrit un 'univers glamour et luxe'. La fiche mentionne un 'Dress code chic' et un 'strict door policy', mais le terme 'luxe' est une interprétation marketing non présente dans les faits de la fiche (qui parle de Hip-Hop et House)."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post contient des faits absents des fiches sources : menu spécial, rock-pop, massive, styles (techno, trance, hard bounce, house, hip-hop, afro-caribéen) alors que styles_sur_la_fiche est vide, lieu à confirmer pour Caribbean Royal, prix manquants pour Platurne et Skyfall, et fausse rareté (risque de sold-out). Les fiches ne sont pas relues (fiche_lue false). Le titre promet prix et horaires que le post ne tient pas pour toutes les soirées, et le nombre d'images ne correspond pas aux quatre soirées. Le texte contient aussi des méta-mots de brouillon et des hashtags hors sujet (#shatta).",
+   "corrections": [
+    "Retirer toute mention de styles musicaux non présents dans la fiche (techno, trance, hard bounce, house, hip-hop, rock-pop, afro-caribéen, dancehall) ainsi que les hashtags correspondants (#technonice, #technomusic, #shatta).",
+    "Retirer le menu spécial et l'adjectif massive, ainsi que les méta-mots (nouvel an, événement phare, forte visibilité, lieu connu, risque de sold-out).",
+    "Retirer la soirée Caribbean Royal 2027 tant que le lieu n'est pas confirmé par la source, ou trouver le lieu exact dans une source vérifiée.",
+    "Compléter ou retirer les prix absents (Platurne, Skyfall) après relecture de la fiche, et n'afficher que les prix sourcés.",
+    "Relire et valider chaque fiche (fiche_lue à true) avant toute nouvelle proposition.",
+    "Recentrer le post sur un seul angle (par exemple Cannes avec Platurne et Skyfall) ou le refaire, avec une affiche officielle par soirée et un nombre d'images cohérent.",
+    "Vérifier les comptes tagués avant publication (@sowetolesprit, @spaece.sound, @skyfallinkingdom, @osullivans_mandelieu, @garecroisette) et retirer les emojis éventuels.",
+    "Vérifier le délai de 10 jours depuis les derniers passages des soirées concernées."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : le post enfreint plusieurs règles non négociables. Il affiche des faits absents des fiches sources : « menu spécial » et « live rock-pop » pour O'Sullivans, « massive » pour Caribbean Royal, et des styles (techno, trance, hard bounce, house, hip-hop, afro-caribéen, dancehall) alors que styles_sur_la_fiche est vide pour les quatre soirées. Il utilise une fausse rareté (« risque de sold-out »), interdite. Le lieu de Caribbean Royal est « à confirmer », et les prix de Platurne et Skyfall sont null alors que le titre promet prix et horaires. Les quatre fiches ne sont pas relues (fiche_lue false). Le nombre d'images (6) ne correspond pas aux quatre soirées, et les hashtags #shatta, #technonice et #technomusic n'ont pas de base dans les fiches. La rédaction en chef refuse également.",
+   "corrections": [
+    "Retirer tout style musical absent de la fiche (techno, trance, hard bounce, house, hip-hop, rock-pop, afro-caribéen, dancehall) ainsi que les hashtags correspondants (#technonice, #technomusic, #shatta).",
+    "Retirer « menu spécial », « massive », « risque de sold-out », « forte visibilité », « lieu connu » et « événement phare ».",
+    "Retirer Caribbean Royal 2027 tant que le lieu exact n'est pas confirmé par une source vérifiée.",
+    "Compléter ou retirer les prix absents de Platurne et Skyfall après relecture de la fiche, et n'afficher que les prix sourcés.",
+    "Relire et valider chaque fiche (fiche_lue à true) avant toute nouvelle proposition.",
+    "Recentrer le post sur un seul angle, par exemple Cannes avec Platurne et Skyfall, avec une affiche officielle par soirée et un nombre d'images cohérent avec les soirées retenues.",
+    "Vérifier les comptes tagués avant publication (@osullivans_mandelieu, @sowetolesprit, @garecroisette, @spaece.sound, @skyfallinkingdom) et ne garder que les comptes vérifiés.",
+    "Vérifier le délai de 10 jours depuis le dernier passage des soirées retenues, et refaire la légende avec une accroche qui tient la promesse du titre."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux ne sont pas renseignés dans les fiches, ce qui viole la règle d’authenticité et empêche d’atteindre la cible de 17‑30 ans intéressée par le techno/house.",
+     "Le prix de la soirée Platurne – New Year Techno Blast et Skyfall – Casino Royal New Year’s Eve est manquant, ce qui crée une incertitude pour les prospects et nuit à la conversion.",
+     "La légende contient des emojis et un ton trop promotionnel (« plus que X places ») qui ne respecte pas la charte visuelle de Teufy."
+    ],
+    "risque": "perte de confiance des abonnés et baisse d’engagement",
+    "amelioration": "Ajouter les styles musicaux et les prix exacts, retirer les emojis et reformuler la légende pour respecter la charte visuelle."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le style musical n’est pas renseigné sur la fiche pour les soirées 2, 3 et 4, ce qui viole la règle d’authenticité ; le post ne doit pas mentionner de styles inexistants.",
+     "2. Le prix de la soirée 3 et 4 est absent sur la fiche, mais le post ne précise pas qu’il est gratuit ou non, créant une ambiguïté qui peut décourager les prospects.",
+     "3. Le post inclut un hashtag #technomusic alors que la majorité des soirées ne sont pas techno, ce qui déforme la cible 25‑30 ans et risque de diluer l’engagement."
+    ],
+    "risque": "perte de crédibilité auprès de la communauté cible, baisse d’engagement et risque de désabonnement.",
+    "amelioration": "Ajouter les styles musicaux exacts et les prix (ou préciser gratuit) pour chaque soirée, retirer les hashtags non pertinents, et vérifier que chaque information provient de la fiche source avant publication."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprime immédiatement la mention 'risque de sold-out' (fausse rareté interdite) et le lieu 'à confirmer' (manque de propreté). Remplace le texte générique par les infos précises de la fiche : pour O'Sullivans, précise 'Live rock-pop puis DJ set dancefloor' ; pour Caribbean Royal, cite 'Candie, Jho Brice, house-techno et dancehall' ; pour Platurne, mets en avant 'Techno, Trance et Hard Bounce jusqu'à 4h' ; pour Skyfall, indique 'Hip-Hop et House, dress code chic'.",
+    "arguments": [
+     "Le post viole la règle de non-invention en annonçant un 'risque de sold-out' et un lieu 'à confirmer', ce qui détruit la crédibilité de l'agenda.",
+     "La légende est une liste de courses froide : elle ne donne pas envie de sortir, elle ne met pas en avant les artistes ou les styles précis (rock-pop, afro-caribéen, techno/trance, hip-hop) qui font la différence pour le public 17-30 ans.",
+     "Le format 'incontournables' commercial avec 4 soirées hétérogènes dilue l'attention : sans visuels percutants (affiches officielles) et sans accroche émotionnelle, on ne passe pas le test des 15 000 personnes."
+    ],
+    "note": 3,
+    "risque": "Perte de confiance du public et signalement pour fausse promesse commerciale (fausse rareté) sur Instagram, ce qui peut impacter la portée organique du compte.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux ne sont pas renseignés dans les fiches, ce qui viole la règle d’authenticité ; le post mentionne « techno » sans preuve.",
+     "Le prix de la soirée Platurne et Skyfall est absent, alors qu’il est obligatoire d’afficher le tarif si disponible.",
+     "La légende inclut des hashtags génériques (#technonice) qui ne correspondent pas aux artistes réels, ce qui peut être perçu comme une tentative de manipulation de l’audience."
+    ],
+    "risque": "publier un contenu non conforme aux règles de Teufy pourrait entraîner une perte de crédibilité et un blocage de la publication par Instagram.",
+    "amelioration": "Ajouter les styles musicaux exacts et les prix pour chaque soirée, puis relire chaque fiche pour confirmer les informations avant publication."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprime immédiatement la mention 'Techno' dans le titre de la soirée 3 et le hashtag #technonice. La fiche source de Platurne ne liste aucun style musical (champ vide). Si tu veux parler de techno, attends que le promoteur confirme le genre sur la fiche officielle. En attendant, tu risques un signalement pour info fausse et tu perds la confiance des puristes qui suivent le compte.",
+    "arguments": [
+     "Le post mélange des genres sans hiérarchie claire : un live rock-pop à 19h30, une soirée afro-caribéenne à 20h et de la techno à 21h. Pour le test des 15 000 personnes, c'est illisible. On ne sait pas à qui s'adresse ce post. Soit tu fais un post 'Nouvel An à Cannes' (techno/hard), soit un post 'Nouvel An à Nice/Mandelieu' (plus généraliste), mais pas un patchwork de 4 styles opposés dans un seul carrousel.",
+     "La soirée 2 (Caribbean Royal) a un lieu 'à confirmer'. C'est rédhibitoire. Si je clique sur le post pour réserver et que le lieu n'est pas précis, je pars sur Shotgun ou le site de l'organisateur. Un agenda doit être fiable. Soit tu trouves le lieu exact dans la source, soit tu retires cette soirée du post.",
+     "Le format 'incontournables' avec 4 soirées différentes dans 3 villes différentes dilue l'engagement. Regarde le post du 04/12 : 1279 de portée et 32 partages. Pourquoi ? Parce que c'était de la techno, un style cohérent. Ici, tu dilues l'audience. Le CTA 'Envoie-le à ceux avec qui tu sors' est faible si les goûts musicaux de ton groupe d'amis sont divergents."
+    ],
+    "note": 4,
+    "risque": "Baisse de la crédibilité éditoriale et perte de confiance des utilisateurs sérieux qui utilisent Teufy comme outil de réservation fiable. Le mélange de styles non vérifiés (techno non confirmée sur la fiche) et le lieu manquant créent une friction inutile qui pousse l'utilisateur à quitter le post sans action.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "emma-bouzid",
+    "nom": "Emma Bouzid",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "amelioration": "Supprimer les hashtags génériques, remplacer par des tags géolocalisés précis (#Mandelieu, #GareMaritimeCannes) et ajouter un CTA direct vers le site pour la billetterie.",
+    "arguments": [
+     "Le lieu 'à confirmer' pour Caribbean Royal est un non-sens commercial et fait fuir l'utilisateur, c'est de la désinformation.",
+     "Le hashtag #shatta est un copier-coller d'un autre univers, ça fait amateur et ça pollue l'algorithme.",
+     "Mélanger un réveillon à 55 euros et un 15 euros sans hiérarchisation visuelle crée de la confusion sur la valeur perçue de l'offre."
+    ],
+    "note": 4,
+    "risque": "Crédibilité nulle et désabonnement à cause de l'information erronée sur le lieu de la soirée à Nice.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient des éléments absents des fiches : 'menu spécial' pour O'Sullivans, 's'annonce massive' pour Caribbean Royal et 'univers glamour et luxe' pour Skyfall. Le test des fiches sources ne passe pas, et la règle sur les informations inventées est enfreinte.",
+     "Les styles 'Techno' (Platurne), '#technonice', '#technomusic' et '#shatta' apparaissent alors que styles_sur_la_fiche est vide pour les quatre soirées. Un style absent de la fiche ne doit pas figurer, et #shatta ne correspond à aucune fiche.",
+     "Toutes les fiches sont marquées fiche_lue false et pas_encore_relue, et plusieurs prix manquent (Platurne, Skyfall). Le post ne peut pas partir tant que les sources ne sont pas relues et que le titre 'Les soirées du Nouvel An' n'est pas tenu par des prix et horaires vérifiés pour chaque soirée. La phrase 'risque de sold-out' et les méta-mots-clés collés dans la légende (nouvel an, événement phare, forte visibilité, lieu connu) font aussi fuir le test des 15 000 personnes : on dirait un brouillon de prompt, pas un post."
+    ],
+    "risque": "Publier des informations inventées ou non relues sur Instagram (menu spécial, style annoncé, fausse rareté 'sold-out') et taguer des comptes non vérifiés (@sowetolesprit, @spaece.sound, @skyfallinkingdom) ce qui peut nuire à la crédibilité de Teufy et entraîner un signalement ou une correction publique.",
+    "amelioration": "Relire les quatre fiches (Instagram) et ne garder que les champs confirmés, avec prix et horaires pour chaque soirée. Retirer 'menu spécial', 'massive', 'glamour et luxe', 'risque de sold-out', les mentions de style non présentes sur la fiche (Techno) et les hashtags #technomusic et #shatta. Ne taguer que des comptes vérifiés, remplacer les images par les affiches officielles des soirées, et mettre la mention 'lieu à confirmer' là où elle s'applique sans fausse précision."
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Supprimer immédiatement les mentions de 'live rock-pop' et 'menu spécial' pour la soirée 1 car ces éléments ne sont pas dans le champ 'styles_sur_la_fiche' (qui est vide) et risquent de créer une attente trompeuse si ce n'est que du DJ set. Remplacer le tag @sowetolesprit par le compte officiel de l'organisateur ou de l'artiste CANDIE si vérifié, car taguer un compte tiers non lié à l'événement est une erreur de crédibilité. Corriger le hashtag #shatta qui est hors sujet et incohérent avec le mix techno/house/hip-hop du post.",
+    "arguments": [
+     "La fiche de la soirée 1 (O'Sullivans) a un champ 'styles_sur_la_fiche' vide, donc mentionner 'live rock-pop' et 'menu spécial' viole la règle d'interdiction d'inventer des informations. C'est un risque juridique et de crédibilité majeur.",
+     "Le lieu de la soirée 2 (Caribbean Royal) est 'à confirmer'. Publier un événement sans adresse précise sur un post 'incontournables' est un non-sens pour l'utilisateur qui veut réserver. C'est de la fausse promesse.",
+     "Le hashtag #shatta est totalement hors sujet pour un post mixant techno, house et hip-hop. Cela montre un manque de veille et une incohérence éditoriale qui nuit à la propreté du compte."
+    ],
+    "note": 3,
+    "risque": "Publier des informations non sourcées (menu, live) et un lieu incertain, ce qui peut entraîner des plaintes des organisateurs et une perte de confiance de la communauté Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "assia-torres",
+    "nom": "Assia Torres",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole les règles non négociables : les styles ne viennent pas de la fiche (styles_sur_la_fiche est vide partout), mais le texte affiche « Techno » pour Platurne, « house-techno et dancehall » et « afro-caribéenne » pour Caribbean Royal, et les hashtags #technonice, #technomusic et #shatta. Il faut retirer tout style non sourcé.",
+     "La légende promet « affiche, prix et horaires » mais Platurne et Skyfall n'ont pas de prix (prix null) et la légende ne l'indique pas. Caribbean Royal dit « massive » et l'ensemble contient des méta-mots collés dans le texte (« événement phare, forte visibilité, lieu connu, risque de sold-out »), ce qui est inventé et sonne comme un brouillon. Aucune des quatre fiches n'est relue (fiche_lue false, pas_encore_relue), alors que le test des 15 000 jeunes exige une relecture propre et un ton pro comme Shotgun ou Dice."
+    ],
+    "risque": "Publier en l'état expose Teufy à des informations inventées (styles, prix, « sold-out ») et à une annonce brouillonne, ce qui peut créer de la défiance chez les 17-30 ans de la Côte et faire repérer l'incohérence par les organisateurs ; le post serait aussi mal aligné avec la règle de tenir la promesse du titre.",
+    "amelioration": "Retirer les mots méta et les styles absents de la fiche (ne garder que « live rock-pop et DJ set hits dancefloor » pour Mandelieu, « techno, trance et hard bounce » pour Platurne, « hip-hop et house » pour Skyfall), ajouter le prix officiel ou retirer la promesse « prix » du titre, compléter Skyfall avec l'adresse 21 boulevard de la République, supprimer #shatta et #technonice pour Caribbean Royal, relire et valider chaque fiche, et vérifier que les visuels sont l'affiche officielle avec les comptes tagués confirmés avant publication."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "amelioration": "Supprimer immédiatement la mention 'risque de sold-out' (fausse rareté interdite), remplacer le lieu vague 'Nice (lieu à confirmer)' par le nom exact du club ou retirer la soirée 2, et vérifier que les 6 images sont bien les affiches officielles des 4 soirées listées (pas de photo d'ambiance générique).",
+    "arguments": [
+     "La règle 'Aucune information inventée' est violée : le lieu de Caribbean Royal est 'à confirmer', ce qui est inacceptable pour un post pro et le test des 15 000 personnes échoue sur la crédibilité.",
+     "La mention 'risque de sold-out' dans la légende viole l'interdiction stricte de fausse rareté, ce qui expose Teufy à des signalements et nuit à la confiance.",
+     "Le style 'house-techno' et 'dancehall' pour Caribbean Royal n'apparaît pas dans le champ 'styles_sur_la_fiche' (vide), donc il ne doit pas être mentionné explicitement comme genre principal sans source directe."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité immédiate auprès des utilisateurs et des organisateurs à cause d'informations incomplètes (lieu) et de pratiques marketing interdites (fausse rareté), pouvant entraîner des blocages de compte ou des plaintes.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les fiches n'ont pas été lues (fiche_lue: false sur les quatre soirées, relecture pas encore faite) : on publie des prix, horaires et lieux qu'on n'a pas vérifiés, ce qui viole la règle d'aucune information inventée.",
+     "La légende contient des notes internes qui ne doivent pas être publiées : « forte visibilité, lieu connu, risque de sold-out », et « massive » pour Caribbean Royal. C'est de la fausse urgence et de l'hyperbole sans source, et ça ne passe pas le test des 15 000 : ça fait réseau de bouche-à-oreille, pas pro.",
+     "Les styles sont incohérents avec les fiches : styles_sur_la_fiche est vide pour les quatre soirées, mais la légende affiche « (Techno) » pour Platurne, et la description de Skyfall parle de Hip-Hop et House. Le mélange et le hashtag #shatta n'ont aucune base dans la fiche. Côté visuels, il faut une affiche officielle par soirée, et nb_images (6) ne correspond pas aux quatre soirées."
+    ],
+    "risque": "Publier en l'état, c'est diffuser des infos non vérifiées (prix, lieu à confirmer présenté comme fixe, style inventé) et des notes internes sous le nom de Teufy. En cas d'erreur sur un prix ou un lieu, c'est la crédibilité du compte @teufy_official qui prend, et le post devient un contre-exemple pour les concurrents.",
+    "amelioration": "Relire et valider les quatre fiches sources (fiche_lue à true) avant tout. Retirer les notes internes et les hyperboles de la légende, garder uniquement prix, horaires et lieux de la fiche (Caribbean Royal : « lieu à confirmer »). Retirer le style de Platurne et Skyfall, ou le citer seulement s'il figure sur la fiche. Retirer #shatta. Fournir une affiche officielle par soirée, en vérifiant que les comptes tagués sont bien vérifiés, et aligner nb_images sur les visuels réels. Un format « avant / après » montrant les quatre affiches avec leurs vrais horaires ferait mieux qu'une liste bavarde."
+   },
+   {
+    "id": "chloe-mansouri",
+    "nom": "Chloé Mansouri",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "amelioration": "Supprimer immédiatement le mot 'rock-pop' de la description de la soirée 1 (non présent sur la fiche source, risque de fausse promesse) et remplacer 'lieu à confirmer' par le nom exact du lieu si disponible, sinon retirer la mention d'incertitude pour garder un ton pro. Remplacer le hashtag générique #shatta par #cotedazur pour cibler la géolocalisation réelle.",
+    "arguments": [
+     "La mention 'rock-pop' pour la soirée 1 est une hallucination : la fiche source indique 'live' et 'hits dancefloor', mais pas ce style précis. C'est une violation directe de la règle 'Aucune information inventée'.",
+     "Le lieu 'Nice (lieu à confirmer)' fait peu pro et échoue au test des 15 000 personnes : un jeune ne veut pas d'incertitude sur un événement phare comme le Caribbean Royal. Il faut soit le nom exact, soit retirer cette soirée du post.",
+     "Le format 'incontournables' commercial avec 6 images est dense, mais la légende est trop longue pour un scroll rapide. Le CTA 'Enregistre le post' est bon, mais il faut que l'image 1 soit percutante (affiche officielle) pour justifier l'arrêt du pouce."
+    ],
+    "note": 4,
+    "risque": "Publier une information fausse (style musical inventé) qui peut générer des avis négatifs et éroder la confiance des utilisateurs dans la fiabilité de l'agenda Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "amelioration": "Supprimer la mention 'risque de sold-out' (fausse rareté interdite) et 'lieu à confirmer' (manque de propreté). Remplacer le hashtag #shatta par #dancemusic ou #cotedazur pour toucher la cible 17-30 ans qui ne connaît pas ce terme. Vérifier que les 6 images montrent bien les visuels officiels des 4 soirées + 2 images de contexte ou de la DA Teufy, sans texte superposé illisible.",
+    "arguments": [
+     "La mention 'risque de sold-out' viole strictement la règle interdisant la fausse rareté, ce qui peut entraîner une pénalité algorithmique ou une perte de crédibilité immédiate auprès de notre communauté exigeante.",
+     "Le lieu 'à confirmer' pour Caribbean Royal est inacceptable pour un post 'incontournables' : le test des 15 000 personnes échoue car un jeune ne réservera jamais pour un lieu flou, ce qui nuit à la promesse de service de Teufy.",
+     "Le hashtag #shatta est trop niche et potentiellement daté pour la cible 17-30 ans générale de la Côte d'Azur ; il dilue la portée organique au lieu de la maximiser, contrairement à des tags plus larges comme #cotedazur ou #nouvelan."
+    ],
+    "note": 4,
+    "risque": "Rejet par l'algorithme pour contenu trompeur (fausse urgence/rareté) et baisse de l'engagement car le manque de précision sur le lieu de la soirée n°2 décourage la réservation.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "amelioration": "Supprimer le hashtag #shatta (hors cible), corriger les horaires de fin (2h vs 5h) et remplacer le 'lieu à confirmer' par le nom réel du club ou retirer la soirée si la DA n'a pas l'info.",
+    "arguments": [
+     "Le post mélange des styles opposés (Rock-pop, Afro, Techno, Hip-Hop) sans fil conducteur, ce qui dilue la cible étudiante et viole la règle de pertinence pour les 15 000 jeunes.",
+     "La mention 'lieu à confirmer' pour Caribbean Royal est rédhibitoire : on ne publie pas une info incomplète, c'est de l'amateurisme qui nuit à la crédibilité de Teufy.",
+     "Le hashtag #shatta est un copier-coller d'ailleurs qui n'a aucun sens pour une soirée Techno ou Afro, ça fait spam et ça nuit à l'indexation."
+    ],
+    "note": 4,
+    "risque": "Publier une info fausse ou incomplète (lieu manquant) qui génère des commentaires négatifs et une perte de confiance immédiate auprès de la communauté.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "nom": "Lucas Arnaud",
+    "pole": "redaction",
+    "poste": "Chef de pôle rédaction",
+    "amelioration": "Supprime immédiatement 'Caribbean Royal' (lieu non confirmé = violation règle 1 et 3). Remplace les descriptions vagues par des faits durs issus des fiches : pour O'Sullivans, précise 'Live rock-pop 19h30-22h30 puis DJ set hits dancefloor' ; pour Platurne, ajoute 'Techno, trance et hard bounce jusqu'à 4h' ; pour Skyfall, indique 'Hip-Hop et House, dress code chic'.",
+    "arguments": [
+     "Le lieu 'à confirmer' pour Caribbean Royal est inacceptable : on ne publie pas de l'incertitude, c'est de l'invention ou de la négligence qui tue la crédibilité.",
+     "Le hashtag #shatta est hors sujet pour un post mixant Rock, House, Hip-Hop et Techno : ça dilue l'algorithme et ça trahit le public local.",
+     "La légende est trop descriptive et molle : 'la soirée qui s'annonce massive' est du vent. Il faut du concret : horaires de fin, styles précis, prix. Le public veut savoir s'il peut y aller ou non, pas lire un communiqué de presse."
+    ],
+    "note": 4,
+    "risque": "Publication d'une info fausse (lieu non confirmé) et dilution de l'audience avec des hashtags incohérents, ce qui pénalisera la portée sur les prochains posts.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "amelioration": "Supprimer les styles musicaux inventés (techno, trance, hard bounce, hip-hop, house) des descriptions et des hashtags. Utiliser uniquement les termes de la fiche (live rock-pop, DJ set, afro-caribéen, dancehall). Remplacer le hashtag #shatta par un tag géolocalisé ou un hashtag de marque vérifié.",
+    "arguments": [
+     "Violation directe de la règle 'Aucune information inventée' : les styles 'techno', 'trance', 'hard bounce', 'hip-hop' et 'house' ne figurent pas dans les champs 'styles_sur_la_fiche' (qui sont vides) ni ne sont explicitement listés comme genres principaux dans les descriptions sans ambiguïté (ex: 'rock-pop' n'est pas 'techno').",
+     "Le test des 15 000 personnes échoue sur la crédibilité : affirmer que la soirée à la Gare Maritime est de la 'techno' alors que la fiche mentionne un mélange et que le champ style est vide crée un risque de déception et de perte de confiance de la communauté (qui connaît bien la scène locale).",
+     "Le hashtag #shatta est hors-sujet pour un post 'incontournables' généraliste et non spécifique à un artiste, ce qui dilue la pertinence algorithmique et peut être perçu comme du spam par l'algorithme Meta."
+    ],
+    "note": 4,
+    "risque": "Perte de crédibilité auprès de la communauté locale et signalements pour fausse information, ce qui nuit à la vitalité à long terme de Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle des 15 000 jeunes testés : la portée attendue est bien en dessous du seuil requis pour justifier une publication.",
+     "Aucune image officielle n’est fournie dans le texte ; la légende mentionne des affiches mais aucune preuve visuelle n’est présentée, ce qui contrevient à l’obligation de montrer le sujet en vrai.",
+     "Les styles musicaux ne sont pas renseignés sur les fiches (styles_sur_la_fiche vide) alors que le texte utilise des hashtags techno et house, ce qui crée une incohérence avec les sources et peut induire en erreur."
+    ],
+    "risque": "Publication d’informations non vérifiées ou non conformes aux exigences légales, pouvant entraîner une perte de crédibilité auprès de la cible et des sanctions internes.",
+    "amelioration": "Vérifier chaque fiche, ajouter les styles exacts présents sur les sources, intégrer les affiches officielles et photos d’ambiance provenant des organisateurs, puis recalculer l’impact potentiel (objectif 15 000) avant de re‑soumettre."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer le premier slide par l'affiche officielle de l'événement d'O'Sullivans (source vérifiée) et ajouter le prix de 55 € en surimpression claire pour ancrer la valeur perçue.",
+    "arguments": [
+     "Le post est factuellement invalide : le lieu de Caribbean Royal est 'à confirmer', ce qui viole la règle d'absence d'information inventée ou incertaine.",
+     "La mention 'risque de sold-out' est une fausse rareté interdite par le directeur, ce qui nuit à la crédibilité de la marque.",
+     "Le style 'house-techno' pour Caribbean Royal et 'techno' pour Platurne ne sont pas listés dans les champs 'styles_sur_la_fiche' vides, donc leur inclusion est une hallucination."
+    ],
+    "note": 2,
+    "risque": "Publication d'informations erronées (lieu incertain, styles inventés) et violation des règles de conformité (fausse rareté), menaçant la crédibilité de Teufy.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura a raison sur le lieu : une information incertaine ne se publie pas, ça casse la confiance. Je ne retire pas seulement le lieu, je retire aussi les styles, parce que la fiche est vide. Je garde corriger : on sort Caribbean Royal ou on trouve le lieu exact, on enlève les styles non sourcés et on complète les prix après relecture.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "emma-bouzid",
+    "argument": "Emma pointe le lieu à confirmer, c'est juste. Mais elle mélange les sujets : 55 euros et 15 euros ne posent pas de problème de hiérarchie si chaque soirée garde son prix sur sa propre ligne. Le vrai problème, c'est #technomusic et les styles sans source. Je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "justine-bertrand",
+    "argument": "Justine a raison : le test des fiches ne passe pas et les méta-mots font brouillon. Je reste à refuser, parce que corriger ne suffit pas si on garde quatre soirées dans trois villes. Il faut refaire le post sur un seul angle, avec des affiches officielles et une accroche qui donne envie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clement-martin",
+    "repond_a": "agathe-dupuis",
+    "argument": "Agathe a raison sur la charte : pas d'emoji, pas de ton promo. Son argument sur les styles rejoint le mien. Je reste sur corriger, mais je demande une vérification des comptes taggés avant publication : @sowetolesprit et @spaece.sound ne sont pas vérifiés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim dit que la légende ne donne pas envie, c'est vrai. Je suis d'accord sur le patchwork, pas sur le refus : on peut recentrer le post sur une seule ville et un seul genre, par exemple Cannes avec Platurne et Skyfall, à condition que prix, styles et lieux soient relus. Je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "emma-bouzid",
+    "repond_a": "chloe-mansouri",
+    "argument": "Chloé a raison : rock-pop n'est pas dans la fiche, c'est une hallucination. En revanche, le prix de 55 euros est bien sourcé, je ne le considère pas comme un problème de valeur perçue. Je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la fausse rareté et les styles inventés. Je pousse pour une checklist : chaque phrase doit venir de la fiche. Si la fiche n'a pas de style, il n'y en a pas dans le post. Je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa a raison sur le sold-out : c'est de la fausse rareté, interdite. Le post a trop de failles pour une simple retouche. Tant que le lieu de Caribbean Royal n'est pas confirmé et que les styles ne sont pas sourcés, je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-torres",
+    "repond_a": "chloe-mansouri",
+    "argument": "Chloé a raison : rock-pop est inventé, et la légende ne peut pas garder de style non sourcé. La structure est récupérable. Je vote corriger, à condition de retirer les styles et de compléter les prix manquants.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "baptiste-meziane",
+    "argument": "Baptiste parle de pénalité algorithmique, je ne peux pas le confirmer. Je parle de notre règle maison : la rareté est interdite, point. Je vote corriger : on enlève le sold-out et Caribbean Royal sans lieu fixe, et on garde le reste si la relecture passe.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "samy-garcia",
+    "argument": "Samy dit que la portée est sous le seuil : c'est un argument faible, on ne connaît pas la portée prévisible. Par contre il a raison sur les visuels. Il faut une affiche officielle par soirée, et le nombre d'images doit correspondre aux soirées. Je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "chloe-mansouri",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura a raison : quatre styles opposés dans un seul carrousel, ça dilue le message. Je garde corriger et je propose de couper en deux posts par genre, en respectant le délai de 10 jours entre deux passages d'une même soirée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "agathe-dupuis",
+    "argument": "Agathe signale les emojis, c'est un fait à corriger. Sur #shatta je suis d'accord avec elle, ce hashtag n'a pas sa place. Je vote corriger, avec des tags plus larges et vérifiés.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "justine-bertrand",
+    "argument": "Justine a raison sur les méta-mots et le ton brouillon. Je vote corriger, mais le post ne doit partir qu'après relecture des quatre fiches, avec le titre tenu par les prix et les horaires vérifiés pour chaque soirée.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "lucas-arnaud",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille a raison sur la règle des styles. Je vote corriger : il faut retirer techno, hip-hop et house tant que la fiche ne les porte pas, et ne dire que ce qui est sourcé.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa a raison sur la rareté. Je vote corriger : je veux une version sans style inventé, sans sold-out et sans lieu flou, sinon le post reste une fausse promesse.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "lucas-arnaud",
+    "argument": "Lucas a raison : la légende est molle et ressemble à un communiqué. Je vote corriger, avec des affiches réelles, des horaires de fin et des prix vérifiés pour que le public sache s'il peut y aller.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan a raison sur le menu spécial et le live rock-pop, ces éléments ne sont pas sur les fiches. Le post ne tient pas la promesse de son titre. Une version corrigée serait une nouvelle proposition, pas une retouche. Je maintiens refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "agathe-dupuis",
+    "assia-lambert",
+    "nassim-lopez",
+    "clement-martin",
+    "laura-nguyen",
+    "emma-bouzid",
+    "justine-bertrand",
+    "rayan-dupuis",
+    "assia-torres",
+    "elsa-giraud",
+    "jade-fontaine",
+    "chloe-mansouri",
+    "baptiste-meziane",
+    "antoine-ndiaye",
+    "lucas-arnaud",
+    "camille-lemoine"
+   ]
+  }
+ }
+]

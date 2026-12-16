@@ -1,0 +1,466 @@
+[
+ {
+  "post": {
+   "id": "libre--choix4",
+   "titre": "Les soirées du Nouvel An sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "O'Sullivans Mandelieu vous accueille le 31 décembre à 19h30. @osullivans_mandelieu\n\nConsultez l'agenda complet jour par jour sur teufyparty.com. TeufyParty nouvelancotedazur\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (O'Sullivans Mandelieu) : horaire de fin contradictoire entre les champs (fin 22h30) et la description de la fiche (DJ set jusqu'à 2h). La légende ne peut pas être validée tant que l'horaire n'est pas tranché. ; Soirée 1 (O'Sullivans Mandelieu) : fiche_lue est à false et relecture à pas_encore_relue. La date, l'heure et le lieu de la légende ne sont donc pas vérifiés contre la source. ; Soirée 1 (O'Sullivans Mandelieu) : le compte tagué @osullivans_mandelieu n'est pas vérifié comme compte officiel, puisque la fiche n'a pas été relue. ; Post (titre) : le titre promet « Les soirées du Nouvel An sur la Côte », mais la légende ne présente qu'une seule soirée (O'Sullivans Mandelieu). La promesse du titre n'est pas tenue. ; Post (nb_images) : 6 images annoncées pour 4 soirées fiches, dont une seule est citée dans la légende. Le nombre d'images n'est pas aligné sur les soirées retenues. ; Soirées 2, 3 et 4 (Caribbean Royal, Platurne, Skyfall) : aucune fiche n'a été relue (fiche_lue à false), alors que le post les présente comme des soirées du Nouvel An. Leurs prix (15, null, null), leurs lieux et leurs styles ne sont pas vérifiés, et la fiche Caribbean Royal indique un lieu à confirmer.",
+  "le": "2026-12-16T15:20:10.366Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 15
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (O'Sullivans Mandelieu) : horaire de fin contradictoire entre les champs (fin 22h30) et la description de la fiche (DJ set jusqu'à 2h). La légende ne peut pas être validée tant que l'horaire n'est pas tranché.",
+    "Soirée 1 (O'Sullivans Mandelieu) : fiche_lue est à false et relecture à pas_encore_relue. La date, l'heure et le lieu de la légende ne sont donc pas vérifiés contre la source.",
+    "Soirée 1 (O'Sullivans Mandelieu) : le compte tagué @osullivans_mandelieu n'est pas vérifié comme compte officiel, puisque la fiche n'a pas été relue.",
+    "Post (titre) : le titre promet « Les soirées du Nouvel An sur la Côte », mais la légende ne présente qu'une seule soirée (O'Sullivans Mandelieu). La promesse du titre n'est pas tenue.",
+    "Post (nb_images) : 6 images annoncées pour 4 soirées fiches, dont une seule est citée dans la légende. Le nombre d'images n'est pas aligné sur les soirées retenues.",
+    "Soirées 2, 3 et 4 (Caribbean Royal, Platurne, Skyfall) : aucune fiche n'a été relue (fiche_lue à false), alors que le post les présente comme des soirées du Nouvel An. Leurs prix (15, null, null), leurs lieux et leurs styles ne sont pas vérifiés, et la fiche Caribbean Royal indique un lieu à confirmer."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post ne peut pas être validé : aucune des quatre fiches source n'a été relue (fiche_lue à false, statut pas_encore_relue). Les styles musicaux (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall, afro-caribéen) apparaissent alors que styles_sur_la_fiche est vide. Le lieu de Caribbean Royal est à confirmer, son prix de 15 n'est pas sourcé, et Platurne et Skyfall n'ont pas de prix source. Le prix de 55 euros d'O'Sullivans n'est pas confirmé par la fiche, et l'horaire de fin se contredit (22h30 contre DJ set jusqu'à 2h). Le titre promet les soirées du Nouvel An sur la Côte alors que la légende ne présente qu'une soirée, et le nombre de six images ne correspond pas au contenu. Le vote final est de 15 refus, 3 corrections et 0 publication.",
+   "corrections": [
+    "Relire chaque fiche source (Instagram O'Sullivans Mandelieu, Platurne/Gare Maritime, Skyfall, Caribbean Royal) et passer fiche_lue à true avant toute nouvelle proposition.",
+    "Retirer toute mention de style musical (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall, afro-caribéen) et les hashtags correspondants, tant que styles_sur_la_fiche est vide.",
+    "Retirer Caribbean Royal 2027 tant que le lieu n'est pas confirmé dans une source vérifiée.",
+    "Recentrer le post sur O'Sullivans Mandelieu seul, avec un titre qui tient la promesse (plus de « Les soirées du Nouvel An sur la Côte » sans quatre soirées réellement sourcées).",
+    "Trancher l'horaire de fin d'O'Sullivans Mandelieu (22h30 ou 2h) d'après la fiche relue, et ne publier le prix de 55 euros que s'il est confirmé par la source.",
+    "Aligner le nombre d'images sur le contenu retenu et utiliser une affiche officielle, jamais un nom seul sur une photo d'ambiance.",
+    "Vérifier que le compte tagué @osullivans_mandelieu est officiel avant publication.",
+    "Retirer l'appel passif « Envoie-le à ceux avec qui tu sors » et les adjectifs non sourcés, sans emoji."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la rédaction en chef a refusé le post et aucune des quatre fiches source n'a été relue (fiche_lue à false, statut pas_encore_relue). Les styles musicaux (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall, afro-caribéen) apparaissent alors que styles_sur_la_fiche est vide, ce qui enfreint la règle d'aucune information inventée. Caribbean Royal a un lieu « à confirmer » et un prix de 15 non sourcé ; Platurne et Skyfall n'ont pas de prix source. Le prix de 55 euros d'O'Sullivans n'est pas confirmé par la fiche, et son horaire de fin se contredit (22h30 contre DJ set jusqu'à 2h). Le titre promet « Les soirées du Nouvel An sur la Côte » alors que la légende ne présente qu'une soirée, et six images ne correspondent à aucun contenu cohérent.",
+   "corrections": [
+    "Relire chaque fiche source (Instagram O'Sullivans Mandelieu, Platurne/Gare Maritime, Skyfall, Caribbean Royal) et passer fiche_lue à true avant toute nouvelle proposition.",
+    "Retirer toute mention de style musical (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall, afro-caribéen) et les hashtags correspondants, tant que styles_sur_la_fiche est vide.",
+    "Retirer Caribbean Royal 2027 tant que le lieu n'est pas confirmé dans une source vérifiée.",
+    "Recentrer le post sur O'Sullivans Mandelieu seul, avec un titre qui tient sa promesse.",
+    "Trancher l'horaire de fin d'O'Sullivans Mandelieu (22h30 ou 2h) d'après la fiche relue, et n'afficher le prix de 55 euros que s'il est confirmé par la source.",
+    "Aligner le nombre d'images sur le contenu retenu, avec une affiche officielle, jamais un nom seul sur une photo d'ambiance.",
+    "Vérifier que le compte tagué @osullivans_mandelieu est officiel avant publication.",
+    "Retirer l'appel passif « Envoie-le à ceux avec qui tu sors » et les adjectifs non sourcés, sans emoji."
+   ]
+  },
+  "avis": [
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "amelioration": "Supprimer les 3 soirées non conformes (Caribbean Royal, Platurne, Skyfall) et publier uniquement O'Sullivans Mandelieu avec une seule image de l'affiche officielle. Corriger la légende pour mentionner 'Live rock-pop puis DJ set' (si validé par la fiche) et retirer le hashtag inventé 'nouvelancotedazur'.",
+    "arguments": [
+     "Le post viole la règle 'Aucune information inventée' : 3 soirées sur 4 ont un lieu 'à confirmer' ou des prix/styles absents de la fiche source, ce qui est rédhibitoire pour la crédibilité de Teufy.",
+     "Le format 'incontournables' avec 6 images pour 4 soirées dont une seule est fiable dilue l'attention et ne respecte pas la promesse de montrer le sujet en vrai (affiche officielle) pour chaque événement.",
+     "La légende utilise un hashtag non sourcé et une formulation passive qui ne convertit pas, alors que les données récentes montrent que les posts précis et factuels (comme la techno du 04/12) performent 4x mieux."
+    ],
+    "note": 2,
+    "risque": "Perte de confiance des utilisateurs et des organisateurs si des informations erronées (lieu, prix, style) sont publiées, menaçant la réputation de Teufy comme agenda fiable.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "quentin-dupuis",
+    "nom": "Quentin Dupuis",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "amelioration": "Supprime Caribbean Royal et Skyfall (lieu non confirmé / prix absent). Garde O'Sullivans et Platurne. Titre : 'Réveillon : Mandelieu ou Cannes ?'. Légende : 'O'Sullivans Mandelieu : 55€, 19h30. Gare Maritime Cannes : 21h. Infos complètes sur teufyparty.com. @osullivans_mandelieu @garecroisette'.",
+    "arguments": [
+     "Le lieu de Caribbean Royal est 'à confirmer', c'est de la désinformation pure, on ne publie pas du flou.",
+     "Tu mélanges rock, techno et dancehall sans sourciser les styles, c'est un non-sens éditorial qui casse la crédibilité du compte.",
+     "Le hook 'Envoie-le à ceux avec qui tu sors' est un CTA générique qui n'incite pas à l'action, on perd du temps."
+    ],
+    "note": 2,
+    "risque": "Publier une info fausse sur le lieu de Caribbean Royal et perdre la confiance des abonnés sur l'exactitude de l'agenda.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Supprime Caribbean Royal et Skyfall (prix/lieu flous). Garde O'Sullivans (55€) et Platurne (prix à confirmer). Titre : 'Réveillon 2027 : 2 options à Cannes/Mandelieu'. Légende : 'O'Sullivans Mandelieu (55€) et Platurne à la Gare Maritime. Infos complètes sur teufyparty.com.'",
+    "arguments": [
+     "Caribbean Royal est hors sujet : lieu 'à confirmer' et prix non sourcé, violation directe de la règle 'Aucune information inventée'.",
+     "Le post mélange 4 soirées dont 2 sont incomplètes, ce qui dilue l'engagement et contredit la demande de recentrage du tour précédent.",
+     "L'appel à l'action 'Envoie-le à ceux avec qui tu sors' est passif et génère 0 partages, contrairement à un hook factuel sur les prix ou les lieux."
+    ],
+    "note": 2,
+    "risque": "Publier des informations non vérifiées (lieu, prix) qui nuisent à la crédibilité de Teufy face à la concurrence.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche source n'a été relue (fiche_lue à false pour les quatre soirées) et les corrections demandées au tour précédent ne sont pas appliquées : le robot republie le même texte, avec les mêmes styles musicaux, prix et lieux non sourcés, alors que styles_sur_la_fiche est vide partout.",
+     "Le post ne tient pas sa promesse : le titre annonce « Les soirées du Nouvel An sur la Côte » et 6 visuels pour quatre soirées, mais la légende ne parle que d'O'Sullivans Mandelieu, avec une fin contradictoire (22h30 dans les données, DJ set jusqu'à 2h dans la description). Caribbean Royal reste à Nice sans lieu confirmé, et le prix de 55 € pour O'Sullivans n'est pas vérifié.",
+     "Le test des 15 000 jeunes de la Côte ne passe pas : un lieu « à confirmer », des prix inventés, des genres musicaux non sourcés et l'appel « Envoie-le à ceux avec qui tu sors » donnent un rendu amateur, très loin de la crédibilité d'un Shotgun ou d'un DICE. Je préfère moins de posts mais plus forts."
+    ],
+    "risque": "Publier des informations non vérifiées (lieu, horaire, prix, style, tags de comptes non validés) expose Teufy à de fausses informations en public, à des signalements de l'organisateur et à une perte de confiance de l'audience, pour un gain de portée qui reste faible (les derniers posts tournent entre 200 et 350 de portée sans enregistrements).",
+    "amelioration": "Ne rien republier en l'état : relire les quatre fiches sources, passer fiche_lue à true, puis reconstruire un post à angle unique (O'Sullivans Mandelieu seul, avec horaires et prix uniquement s'ils sont confirmés par la fiche), en retirant les styles musicaux, les adjectifs non sourcés et l'appel passif, avec une affiche officielle et des comptes tagués vérifiés, et un titre qui tient sa promesse."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche n'est relue (fiche_lue false pour les quatre soirées) et les sources sont uniquement des posts Instagram : je ne valide pas une date, un prix ou un lieu sans vérification, et je demande toujours la source avant de publier.",
+     "Le post ne tient pas sa promesse : le titre annonce 'Les soirées du Nouvel An sur la Côte' avec 6 images, mais la légende ne traite que d'O'Sullivans Mandelieu, avec un prix de 55 € non confirmé et une fin contradictoire (22h30 dans les données, DJ set jusqu'à 2h dans la description).",
+     "Les corrections demandées au tour précédent n'ont pas été appliquées : Caribbean Royal reste dans les données alors que son lieu n'est pas confirmé, l'appel passif 'Envoie-le à ceux avec qui tu sors' est toujours là, et l'angle reste flou au lieu d'être recentré sur une soirée. Au test des 15 000, un titre générique suivi d'une seule adresse ne fait pas pro."
+    ],
+    "risque": "Publier une date, un prix ou une fin d'horaire faux ou non sourcés, sur un réveillon où les gens réservent et se déplacent, ce qui abîme la confiance dans l'agenda Teufy et peut générer des réservations sur de fausses informations.",
+    "amelioration": "Relire chaque fiche source, passer fiche_lue à true, puis recentrer le post sur O'Sullivans Mandelieu seul (19h30, prix confirmé, fin confirmée, affiche officielle) avec un titre et un nombre d'images qui correspondent à ce seul lieu, retirer Caribbean Royal et les mentions de style absentes de styles_sur_la_fiche, et remplacer la phrase passive par un hook factuel sans emoji."
+   },
+   {
+    "id": "emma-diallo",
+    "nom": "Emma Diallo",
+    "pole": "evenementiel",
+    "poste": "Programmateur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le test des 15 000 ne passe pas : le titre annonce 'Les soirées du Nouvel An sur la Côte' alors que la légende ne parle que d'O'Sullivans Mandelieu, et 6 images pour 4 fiches dont 3 ne sont pas relues (fiche_lue à false) donnent une impression de confusion, pas de pro comme Shotgun ou Dice.",
+     "Des informations ne viennent pas des fiches : les prix (55 et 15 euros) ne sont pas confirmés, les styles (rock-pop, techno, trance, hip-hop, dancehall, etc.) sont cités alors que styles_sur_la_fiche est vide, et Caribbean Royal est annoncé à Nice sans lieu confirmé, ce qui viole la règle d'aucune information inventée.",
+     "Les corrections du tour précédent n'ont pas été appliquées : l'horaire de fin d'O'Sullivans reste contradictoire (22h30 contre 2h), Caribbean Royal est toujours là, et l'appel passif 'Envoie-le à ceux avec qui tu sors' subsiste au lieu d'un hook factuel."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser de faux prix, de faux styles et un lieu inconnu auprès de 15 000 jeunes de la Côte, avec une perte de confiance durable et une contradiction directe avec les règles écrites par le directeur ; la portée ne compensera pas une erreur visible dans les commentaires.",
+    "amelioration": "Relire les quatre fiches sources, passer fiche_lue à true, et recentrer le post sur O'Sullivans Mandelieu seul (date, horaires 19h30 à 2h seulement si confirmé, prix uniquement s'il est sourcé, aucun style absent de la fiche). Aligner le titre sur cet angle, réduire le carrousel à des visuels officiels de cette soirée, remplacer l'appel passif par un hook factuel, et vérifier que @osullivans_mandelieu est bien le compte officiel avant de repasser le post en validation."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche n'a été relue (fiche_lue false pour les quatre soirées) et le robot n'a pas appliqué les corrections du tour précédent, alors que la règle est claire : on ne publie que ce qu'on a vérifié à la source.",
+     "Les styles musicaux (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall) apparaissent dans le post alors que styles_sur_la_fiche est vide partout. C'est une invention pure, et le test des 15 000 ne passe pas : un jeune qui cherche une soirée repère vite une info fausse, et le compte perd sa crédibilité.",
+     "Le post promet 'Les soirées du Nouvel An sur la Côte' mais ne présente qu'O'Sullivans dans la légende, avec un prix de 55 euros non confirmé et une fin à 22h30 contredite par le DJ set jusqu'à 2h dans la description. Six images pour quatre soirées dont deux sans prix, c'est un post qui ne tient pas sa promesse de titre, de prix et de période. Je suis aussi sévère sur le fait qu'on a mis à la une un lieu 'à confirmer' pour Caribbean Royal."
+    ],
+    "risque": "Publier des informations non sourcées (lieu à confirmer, prix, horaires contradictoires, styles inventés) sur un compte qui vend la confiance : si une soirée est annulée ou si le prix est faux, Teufy perd ses lecteurs et sa réputation auprès des organisateurs, et la portée gagnée sur la techno (1279 vues) ne compensera pas une mauvaise réputation qui ferait fuir les réservations.",
+    "amelioration": "Relire les quatre fiches sources et passer fiche_lue à true. Ne garder que O'Sullivans Mandelieu, avec prix et horaires confirmés, et enlever Caribbean Royal. Retirer tous les styles musicaux et hashtags correspondants, supprimer 'sold out' et l'appel passif, et aligner titre, légende et nombre d'images sur une seule soirée (affiche officielle, compte tagué vérifié). Une seule soirée bien sourcée vaut mieux qu'un post Nouvel An bancal."
+   },
+   {
+    "id": "manon-barbier",
+    "nom": "Manon Barbier",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Les styles musicaux ne sont pas listés dans les fiches sources, mais apparaissent dans la légende et les titres, ce qui viole la règle 1.",
+     "Le prix de 55€ pour O'Sullivans n'est pas confirmé dans la fiche source, donc il faut le retirer ou le valider avant publication.",
+     "Il y a un conflit d'horaire pour O'Sullivans (fin 22h30 vs DJ set jusqu’à 2h) qui doit être clarifié pour respecter la cohérence des informations."
+    ],
+    "risque": "Publier avec des informations non sourcées risque une sanction interne et une perte de crédibilité auprès de la communauté.",
+    "amelioration": "Relire chaque fiche source, valider les prix et les horaires, retirer les styles musicaux non confirmés, et ne publier qu’une seule soirée (O'Sullivans ou Cannes) avec une affiche officielle et un compte vérifié tagué."
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune des quatre fiches n'a été relue (fiche_lue à false pour toutes), alors que les corrections du tour précédent demandaient de le faire avant toute nouvelle proposition. Je ne peux pas valider un post dont les infos n'ont pas été vérifiées à la source.",
+     "Les styles musicaux (rock-pop, techno, trance, house, hip-hop, dancehall) figurent dans les descriptions alors que styles_sur_la_fiche est vide. La règle est claire : un style absent de la fiche ne doit pas apparaître. Le titre et la légende promettent aussi un ensemble que le contenu ne tient pas (titre générique, six images pour quatre soirées dont une sans lieu confirmé, Caribbean Royal à Nice sans adresse).",
+     "Les horaires et prix restent contradictoires : O'Sullivans affiche une fin à 22h30 dans les données et un DJ set jusqu'à 2h dans la description, et les prix de Platurne et Skyfall sont null. Un post pour le Test des 15 000 ne tiendrait pas : il ferait amateur, pas pro, et les jeunes qui cliqueraient tomberaient sur des infos fausses."
+    ],
+    "risque": "Publier maintenant mélange des infos non vérifiées (styles, prix, horaires, lieu de Caribbean Royal) et expose Teufy à une erreur factuelle visible par des milliers de personnes, en contradiction directe avec la règle non négociable du directeur. Le risque de réputation dépasse le gain de portée, d'autant que le post mélange trois angles.",
+    "amelioration": "Repartir sur un seul angle, O'Sullivans Mandelieu seul : relire la fiche Instagram source, passer fiche_lue à true, retirer le prix et les styles non confirmés, aligner le titre sur la soirée du 31 décembre à 19h30, utiliser l'affiche officielle plutôt qu'une photo d'ambiance, vérifier le compte tagué, et remplacer l'appel passif par un hook factuel sans emoji ni adjectif non sourcé."
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune des quatre fiches n'a été relue (fiche_lue à false, statut pas_encore_relue) et styles_sur_la_fiche est vide, pourtant le post affiche rock-pop, techno, trance, hard bounce, house, hip-hop et dancehall : c'est exactement de l'information inventée, interdite par la règle du directeur.",
+     "Le post ne tient pas sa promesse : le titre annonce les soirées du Nouvel An sur la Côte, la légende ne parle que d'O'Sullivans, Caribbean Royal est affiché sans lieu confirmé, le prix de O'Sullivans (55) n'est pas validé et son horaire de fin contredit la description (22h30 contre 2h). Six visuels pour ce flou ne feraient pas pro au test des 15 000.",
+     "Les huit corrections demandées au tour précédent n'ont pas été appliquées : légende inchangée avec l'appel passif 'Envoie-le à ceux avec qui tu sors', hashtags de style conservés, tag @osullivans_mandelieu non vérifié, nombre d'images non aligné sur le contenu."
+    ],
+    "risque": "Publier une date, un lieu, un prix ou un style faux sur un compte tagué d'un établissement réel expose Teufy à une rectification publique, à un signalement et à une perte de confiance des abonnés et des salles partenaires, pour une portée qui reste de toute façon faible (les derniers incontournables tournent autour de 300 à 1 300 de portée).",
+    "amelioration": "Recentrer le post sur un seul angle, O'Sullivans Mandelieu, avec le titre du type 'Le 31 décembre à Mandelieu, le réveillon à O'Sullivans' : relire l'Instagram source, passer fiche_lue à true, ne garder que date, heure et lieu confirmés, retirer les styles et le prix non sourcés, fin à confirmer avant toute chose, utiliser l'affiche officielle plutôt qu'une photo d'ambiance, vérifier le compte tagué, supprimer Caribbean Royal et les adjectifs non sourcés, remplacer la phrase d'appel par un hook factuel sans emoji, puis remettre le post à la relecture avant publication."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les fiches ne sont pas lues (fiche_lue à false pour les quatre soirées) et la relecture est « pas_encore_relue » : aucune donnée ne peut être publiée en l'état, selon la règle de l'information vérifiée.",
+     "Le post est incohérent : le titre annonce « Les soirées du Nouvel An sur la Côte » avec quatre soirées, mais la légende ne parle que d'O'Sullivans Mandelieu, avec un horaire de fin contradictoire (22h30 contre 2h) et un prix de 55 € non confirmé par la fiche ; Caribbean Royal reste à lieu non confirmé, et les styles musicaux de la description ne figurent pas dans styles_sur_la_fiche, donc ils sont interdits.",
+     "Les corrections du tour précédent n'ont pas été appliquées (adjectifs non sourcés comme « méga soirée », appel « Envoie-le à ceux avec qui tu sors », compte tagué non vérifié), et le test des 15 000 échoue : un feed sans angle clair ni données fiables ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier des horaires, un prix ou un lieu non vérifiés expose Teufy à une erreur factuelle visible par des milliers de jeunes sur la Côte, avec des gens qui se déplacent pour rien, et à un tag d'un compte non vérifié : c'est le scénario du bad buzz que je suis payée à éviter.",
+    "amelioration": "Relire les fiches sources (Instagram O'Sullivans Mandelieu en priorité), passer fiche_lue à true, recentrer le post sur O'Sullivans Mandelieu seul avec titre, légende et nombre d'images alignés sur cette seule soirée, utiliser son affiche officielle, ne garder que l'horaire et le prix confirmés, retirer tous les styles absents de la fiche et tout hashtag associé, vérifier le compte tagué, supprimer l'appel passif et le mot sold-out, puis repasser le post en relecture."
+   },
+   {
+    "id": "theo-traore",
+    "nom": "Théo Traoré",
+    "pole": "site",
+    "poste": "Chef de pôle experts communication de site internet",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les huit corrections demandées au tour précédent ne sont pas appliquées : Caribbean Royal (lieu non confirmé) reste dans le post, fiche_lue vaut false pour les quatre soirées, et les styles (rock-pop, techno, trance, hip-hop, house) restent dans les descriptions alors que styles_sur_la_fiche est vide.",
+     "Les données ne tiennent pas la promesse de la légende : O'Sullivans affiche une fin à 22h30 dans les données et un DJ set jusqu'à 2h dans la description, le prix de 55 euros n'est pas confirmé par la fiche, et Platurne et Skyfall n'ont pas de prix sourcé. Le test des 15 000 jeunes ne passe pas avec des infos flottantes, ça fait amateur.",
+     "Le post se présente comme un guide des soirées du Nouvel An sur la Côte avec six visuels, mais la légende ne parle que d'O'Sullivans Mandelieu et conserve la phrase passive « Envoie-le à ceux avec qui tu sors ». Le titre, le nombre d'images et l'angle ne sont pas alignés."
+    ],
+    "risque": "Publier un horaire, un prix ou un lieu faux sur un post de réveillon, avec une promesse de titre non tenue, va attirer des gens à la mauvaise soirée et abîmer la confiance du public, alors qu'on vise les réservations de fin d'année. En plus, la règle sur l'information inventée est non négociable, et un écart avec la source peut couper net la crédibilité de Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Relire les quatre fiches sources, passer fiche_lue à true, puis ne garder que O'Sullivans Mandelieu (live 19h30-22h30 et DJ set, horaire de fin tranché dans la source) en angle unique, avec une affiche officielle, le compte @osullivans_mandelieu vérifié, un prix uniquement s'il est sourcé, un titre factuel comme « Réveillon du 31 décembre à Mandelieu », et une légende sans emoji ni formule passive. Les autres soirées reviennent dans un post Cannes une fois leurs prix et lieux confirmés."
+   },
+   {
+    "id": "paul-leroy",
+    "nom": "Paul Leroy",
+    "pole": "app",
+    "poste": "Chef de pôle experts communication d’appli mobile",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas mentionner de styles musicaux alors que le champ styles_sur_la_fiche est vide, ce qui viole la non‑invention d’informations.",
+     "Des incohérences d’horaires (O'Sullivans : 22 h30 vs DJ set jusqu’à 2 h) et l’absence de prix sourcés pour plusieurs soirées rendent le contenu non fiable pour les 15 000 jeunes ciblés.",
+     "Le post combine quatre soirées alors que la consigne impose de recentrer le contenu sur un seul angle et d’utiliser l’affiche officielle de chaque événement."
+    ],
+    "risque": "Publication d’informations non vérifiées ou contradictoires, ce qui décrédibilise Teufy auprès du public cible et contrevient aux exigences de Shotgun/Dice.",
+    "amelioration": "Sélectionner une seule soirée (par exemple O'Sullivans Mandelieu) dont toutes les données (prix, horaires, style) sont confirmées, afficher son affiche officielle, harmoniser le titre, la légende et le nombre d’images, et supprimer toute mention de style ou de prix non sourcés."
+   },
+   {
+    "id": "ines-barbier",
+    "nom": "Inès Barbier",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ignore les règles non négociables : aucune fiche n'est relue (fiche_lue à false pour les quatre soirées), alors que la source doit être vérifiée avant toute proposition. Le prix de O'Sullivans (55) et les horaires de fin ne sont pas confirmés, et la fin de la soirée contredit la description (22h30 contre DJ set jusqu'à 2h).",
+     "Les corrections du tour précédent n'ont pas été appliquées : Caribbean Royal est toujours là avec un lieu à confirmer, les styles musicaux (rock-pop, techno, trance, house, dancehall) et les hashtags restent alors que styles_sur_la_fiche est vide, Platurne et Skyfall publient sans prix source, et la légende garde l'appel passif 'Envoie-le à ceux avec qui tu sors'. Le titre promet 'les soirées du Nouvel An sur la Côte' alors qu'une seule soirée est vraiment sourcée. Nb_images à 6 pour une seule soirée n'a aucun sens.",
+     "Le test des 15 000 ne passe pas : un post qui promet une sélection de réveillon en annonçant des prix, des lieux et des styles non vérifiés, avec six images pour une soirée, fait amateur et ne donnera pas envie d'aller en réservation. Le format incontournables marche (le 4 décembre a fait 1279 de portée et 32 partages), mais on ne le sauve pas avec ce contenu."
+    ],
+    "risque": "Publier des informations inventées ou non vérifiées (prix, lieu, horaires, styles) sur un compte Instagram public, avec des tags de comptes non vérifiés : cela casse la confiance des abonnés, expose Teufy à une erreur factuelle visible par les organisateurs et viole directement la règle du directeur.",
+    "amelioration": "Repartir sur un post centré sur O'Sullivans Mandelieu seul : relire la fiche Instagram, passer fiche_lue à true, publier uniquement l'horaire 19h30 à 22h30 et le DJ set de 22h30 à 2h seulement si la fiche le confirme, prix et styles affichés uniquement s'ils sont sourcés, une affiche officielle à la place de photos d'ambiance avec un nom seul, un compte tagué vérifié, et un hook factuel sans emoji ni appel passif. Aligner titre, légende et nombre d'images sur cette seule soirée (ou revenir sur Cannes une fois les prix sourcés)."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de ne pas mentionner de styles musicaux tant que le champ styles_sur_la_fiche est vide, or la légende et les descriptions en parlent explicitement.",
+     "Des informations contradictoires subsistent (heure de fin d’O'Sullivans : 22 h30 vs DJ set jusqu’à 2 h) et le prix de 55 € n’est pas confirmé dans la source, ce qui viole la règle d’affichage de prix sourcés.",
+     "Le post regroupe quatre soirées alors que les corrections demandées imposent de recentrer le contenu sur une seule soirée ou, au maximum, deux avec prix vérifiés, et d’utiliser une affiche officielle pour chaque événement."
+    ],
+    "risque": "Publication d’informations non vérifiées ou contradictoires qui décrédibilise Teufy auprès du public cible et contrevient aux exigences légales du directeur.",
+    "amelioration": "Sélectionner uniquement O'Sullivans Mandelieu (après validation du prix et de l’heure de fin) ou la soirée de Cannes avec prix confirmé, intégrer l’affiche officielle correspondante, supprimer toute mention de styles et d’adjectifs non sourcés, harmoniser titre, légende et nombre d’images, puis marquer chaque fiche comme \"fiche_lue\": true avant de proposer à nouveau."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post viole plusieurs règles non négociables : fiche_lue est à false et relecture est 'pas_encore_relue' pour les quatre soirées, alors que la règle impose des informations issues de fiches vérifiées.",
+     "Les styles musicaux (rock-pop, techno, trance, hard bounce, house, hip-hop, dancehall) sont absents de styles_sur_la_fiche, donc ils ne doivent pas apparaître ; or le corpus de la légende et des descriptions les répète. Le prix de O'Sullivans (55) n'est pas confirmé par la fiche, et les horaires de fin se contredisent (22h30 contre 2h).",
+     "Le titre annonce 'Les soirées du Nouvel An sur la Côte' avec six images, mais la légende ne met en avant qu'une seule soirée, et Caribbean Royal est à Nice sans lieu confirmé. Le post ne tient donc pas sa promesse et ne passe pas le test des 15 000 : il ne fait pas pro et la légende reprend l'appel passif 'Envoie-le à ceux avec qui tu sors' que le robot devait retirer."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser un lieu, un prix, un horaire et un style inventés ou contradictoires, ce qui fait perdre la confiance du public et ouvre un risque de litige avec les organisateurs. Le même post mal recentré ne performera pas non plus : les derniers résultats montrent des portées faibles (de 221 à 361) pour les formats sans angle net.",
+    "amelioration": "Relire les fiches Instagram de O'Sullivans Mandelieu et passer fiche_lue à true ; ne garder qu'une soirée sourcée (O'Sullivans, avec un horaire de fin et un prix confirmés ou sans prix), retirer tous les styles et hashtags musicaux non listés, réduire le visuel à l'affiche officielle de cette soirée, aligner titre et nombre d'images sur ce seul angle, et remplacer l'appel passif par un hook factuel sans emoji ni adjectif non sourcé."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche n'a été relue (fiche_lue false pour les quatre soirées) et les huit corrections du tour précédent n'ont pas été appliquées : styles musicaux, prix non sourcés, lieu de Caribbean Royal encore à confirmer et horaire de fin de O'Sullivans contradictoire (22h30 contre 2h) restent dans le post, ce qui viole les règles du directeur sur les informations inventées.",
+     "Le post mélange quatre soirées de trois lieux et deux communes sous un titre générique, avec un nombre d'images (6) qui ne correspond à aucun angle cohérent ; le test des 15 000 ne passe pas, car rien ne tient la promesse du titre pour un lecteur qui cherche une soirée précise.",
+     "La légende reprend un appel passif sans valeur (Envoie-le à ceux avec qui tu sors), un hashtag sans logique et un prix de 55 euros non vérifié, alors que notre crédibilité repose sur des chiffres sourcés ; et aucun visuel n'est joint, donc je ne peux ni juger la lisibilité ni la DA ni le rendu pro."
+    ],
+    "risque": "Publier maintenant ferait afficher sur Instagram un prix, un style musical et un horaire de fin non vérifiés, et un lieu encore incertain, devant des jeunes de la Côte : une erreur visible, une réservation ratée et une perte de confiance dans l'agenda, en pleine saison du réveillon, sans parler du non-respect direct des règles écrites du directeur.",
+    "amelioration": "Relire les fiches sources (O'Sullivans en priorité) et passer fiche_lue à true, puis recentrer le post sur une seule soirée confirmée (O'Sullivans Mandelieu, 31 décembre 19h30) avec son horaire de fin vérifié, retirer tout style et prix non sourcés, retirer Caribbean Royal, ne garder qu'une affiche officielle taguée vérifiée, supprimer l'appel passif et proposer un hook factuel (ex. le titre donne la date, le lieu et l'heure), puis me renvoyer les visuels pour un jugement sur la DA et le rendu."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche n'est relue (fiche_lue false, statut pas_encore_relue) alors que la règle de vérification est non négociable, et les corrections du tour précédent ne sont pas appliquées : le post reprend exactement les mêmes erreurs.",
+     "Des styles musicaux (rock-pop, techno, trance, house, hip-hop, dancehall, afro-caribéen) apparaissent alors que styles_sur_la_fiche est vide, donc ils sont inventés ; les prix 55 et 15 et l'absence de prix ne sont pas sourcés, et le lieu de Caribbean Royal est 'à confirmer', ce qui casse la promesse du titre et le test des 15 000.",
+     "L'horaire de O'Sullivans se contredit (fin à 22h30 dans les données, DJ set jusqu'à 2h dans la description), le titre annonce les soirées du Nouvel An sur la Côte alors que la légende ne parle que d'un lieu, et l'appel 'Envoie-le à ceux avec qui tu sors' remplace un hook factuel."
+    ],
+    "risque": "Publier sur un compte public des prix, horaires et styles non vérifiés expose Teufy à des informations fausses, à une plainte des organisateurs et à une perte de crédibilité auprès de 15 000 jeunes de la Côte, sans compter un post qui ne tient pas sa promesse de titre.",
+    "amelioration": "Relire les quatre fiches sources et passer fiche_lue à true, garder un seul angle (O'Sullivans Mandelieu le 31 décembre, ou Cannes si les prix sont sourcés), retirer tous les styles et adjectifs non sourcés et les hashtags associés, n'afficher que l'horaire et le prix confirmés, écrire un hook factuel sans emoji, utiliser une affiche officielle par soirée avec le compte vérifié tagué, et ne jamais mettre un nom seul sur une photo d'ambiance. Aucun visuel n'est réellement joint à ma lecture, donc je ne peux pas juger la lisibilité ni la DA : à fournir pour une nouvelle revue."
+   }
+  ],
+  "debat": [
+   {
+    "id": "amira-martin",
+    "repond_a": "inaya-mansouri",
+    "argument": "Inaya a raison sur le test des 15 000 : un titre generique suivi d'une seule adresse ne convertit pas. Le 04/12 a marche parce qu'il avait un angle net et une seule promesse. Je maintiens le refus tant que les fiches ne sont pas relues.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-dupuis",
+    "repond_a": "emma-diallo",
+    "argument": "Emma a raison sur les prix, mais le point le plus grave reste le lieu de Caribbean Royal. Sur Instagram, une adresse fausse est signalee en commentaire en moins d'une heure, et la correction ne rattrape jamais le premier doute. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "manon-barbier",
+    "argument": "Manon propose de corriger, mais corriger ne suffit pas : les points sur les styles, les prix et les horaires reposent sur des fiches non relues. Il faut repartir d'une fiche verifiee, pas retoucher le texte actuel. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim cite le 1279 de portee de la techno, mais ce post avait une seule soirée, une fiche claire et un angle net. Reproduire le format sur quatre soirees sans sources ne reproduit pas le resultat. Je passerais a corriger seulement avec un angle unique et une fiche relue.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "mathis-romano",
+    "argument": "Mathis a raison : aucune des quatre fiches n'est relue, donc rien ne peut partir. Je demande toujours la source avant de valider une date ou un prix. Je reste sur refuser tant que la verification n'est pas faite.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-diallo",
+    "repond_a": "paul-leroy",
+    "argument": "Paul propose de corriger en recentrant, mais je ne corrige pas un post dont le titre annonce une selection de soirees. Le recentrage est une nouvelle proposition, pas une correction. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "manon-barbier",
+    "argument": "Manon dit qu'il suffit de valider le prix de 55 euros. Or la fiche source ne le confirme pas, et sans ce chiffre il n'y a plus de base pour publier. Un prix se confirme avant d'etre affiche, pas apres. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "manon-barbier",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur l'absence de visuel, mais ce n'est pas bloquant si l'affiche officielle est fournie. Je maintiens corriger : recentrer sur O'Sullivans seul, retirer les styles, et ne publier le prix qu'une fois confirme par la fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mathis-romano",
+    "repond_a": "quentin-moreau",
+    "argument": "Quentin propose de garder une ou deux soirees avec prix verifies, mais Platurne et Skyfall n'ont pas de prix sourcé et Caribbean Royal n'a pas de lieu. Recentrer ne regle pas les fiches non relues. Je reste sur refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clement-diallo",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le decalage entre titre et contenu. Un titre sur les soirees du Nouvel An avec une seule adresse et des styles inventes ne passe pas le test des 15 000. Je maintiens refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison : 1279 de portee ne compense pas une mauvaise reputation. Si une soiree est annulee ou si le prix est faux, les commentaires resteront, et la portee aura servi a diffuser l'erreur plus loin. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "theo-traore",
+    "repond_a": "axel-camara",
+    "argument": "Axel montre que les formats sans angle net tournent entre 221 et 361 de portee, et je le confirme sur le site : sans fiche relue et sans titre aligne, la page ne convertit pas. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-leroy",
+    "repond_a": "inaya-mansouri",
+    "argument": "Inaya a raison sur le test des 15 000, mais le post peut etre corrige : recentrer sur O'Sullivans, sourcer le prix et clarifier l'horaire de fin. Ce n'est pas un refus definitif. Je reste sur corriger avec une fiche relue.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ines-barbier",
+    "repond_a": "quentin-moreau",
+    "argument": "Quentin propose de recentrer sur une ou deux soirees, mais le nombre de six images pour une seule soiree n'a aucun sens. Le recentrage doit d'abord repartir d'une fiche verifiee, et aucune fiche ne l'est. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison sur le lieu de Caribbean Royal : on ne corrige pas une adresse qui n'est pas confirmee. Avec ce point et les styles inventes, je change mon vote et passe a refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a raison sur la source, et je l'applique : aucune date ou prix sans fiche relue. Mais un recentrage sur une seule soiree avec fiche verifiee reste faisable, donc je garde corriger et non refuser.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "amira-martin",
+    "argument": "Amira a raison sur la precision, mais le facteur 4x n'est pas demontre : nous avons un seul post de reference et des formats differents. Sans visuel joint et sans fiche relue, je ne peux pas valider. Refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "clement-diallo",
+    "argument": "Clement a raison sur les huit corrections non appliquees : le post reprend les memes erreurs. Sans fiche relue, sans styles sources et sans lieu confirme, je ne peux pas valider une direction artistique. Refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "amira-martin",
+    "quentin-dupuis",
+    "sofiane-blanc",
+    "inaya-mansouri",
+    "ethan-conti",
+    "emma-diallo",
+    "nassim-marchetti",
+    "manon-barbier",
+    "mathis-romano",
+    "clement-diallo",
+    "mia-hamdi",
+    "theo-traore",
+    "paul-leroy",
+    "ines-barbier",
+    "quentin-moreau",
+    "axel-camara"
+   ]
+  }
+ }
+]
