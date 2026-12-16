@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { genresList, isTechno, spectacleSansStyle, stylesSurFiche, sansStyleNonVerifie } from './genres.mjs';
 import { LANGUES, TXT, TRAD_FIXES } from './site-langues.mjs';
+import { robotsTxt, AI_TXT, tdmrep, RESERVE_DROITS, piedDroits } from './anti-scraping.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { plageIncoherente } from './horaires-osm.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
@@ -1652,24 +1653,15 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   const prio = (c) => (!c ? '1.0' : /^soiree\//.test(c) ? '0.6' : /^(actus\/.|mentions)/.test(c) ? '0.5' : '0.8');
   const urls = LANGUES.flatMap((l) => chemins.map((c) => `  <url><loc>${URL_SITE}${pre(l)}${c}</loc><lastmod>${MAJ_PAGE(c) || jourIso}</lastmod><changefreq>daily</changefreq><priority>${prio(c)}</priority>${LANGUES.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${URL_SITE}${pre(x)}${c}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${URL_SITE}${c}"/></url>`));
   await writeFile(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-  // Robots : moteurs de recherche et assistants qui CITENT Teufy (avec lien) autorisés ; robots qui aspirent le site pour
-  // ENTRAÎNER des IA refusés (choix du directeur). robots.txt est respecté par les robots sérieux ; les aspirateurs qui
-  // l'ignorent ne peuvent être bloqués qu'en amont (pare-feu type Cloudflare), pas par GitHub Pages.
+  // Robots, ai.txt et TDMRep : moteurs de recherche et aperçus de liens (dont la récupération des médias par Instagram)
+  // autorisés, robots de citation des moteurs à IA autorisés ; entraînement, lecture à la demande et aspirateurs refusés ; plus de
+  // llms.txt (décision du fondateur du 16/12/2026, « bloquer sauf citation », src/anti-scraping.mjs).
   const prives = ['/out/', '/apercus/', '/livrables/', '/tests/', '/studio/', '/veille/', '/tiktok/', '/pilotage/'];
-  const CITENT = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'Applebot', 'YandexBot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'MistralAI-User', 'DuckAssistBot'];
-  const ENTRAINENT = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bytespider', 'meta-externalagent', 'Meta-ExternalAgent', 'FacebookBot', 'cohere-ai', 'cohere-training-data-crawler', 'Diffbot', 'Omgilibot', 'Timpibot', 'ImagesiftBot', 'Amazonbot', 'AI2Bot', 'Ai2Bot-Dolma', 'img2dataset', 'Scrapy', 'DataForSeoBot', 'magpie-crawler', 'webzio-extended', 'PanguBot', 'Kangaroo Bot', 'Sidetrade indexer bot', 'SemrushBot-OCOB', 'iaskspider/2.0', 'VelenPublicWebCrawler', 'QualifiedBot', 'TurnitinBot', 'Brightbot 1.0'];
-  await writeFile(path.join(ROOT, 'robots.txt'), [
-    '# Teufy : moteurs de recherche et assistants qui citent leurs sources bienvenus ; entraînement d\'IA refusé.',
-    ...['*', ...CITENT].map((a) => `User-agent: ${a}\nAllow: /\n${prives.map((d) => `Disallow: ${d}`).join('\n')}\n`),
-    ...ENTRAINENT.map((a) => `User-agent: ${a}\nDisallow: /\n`),
-    `Sitemap: ${URL_SITE}sitemap.xml`, ''].join('\n'));
-  // Réserve européenne de fouille de textes et de données (directive 2019/790, art. 4 ; protocole TDMRep du W3C).
+  await writeFile(path.join(ROOT, 'robots.txt'), robotsTxt({ urlSite: URL_SITE, prives }));
+  await writeFile(path.join(ROOT, 'ai.txt'), AI_TXT);
   await mkdir(path.join(ROOT, '.well-known'), { recursive: true });
-  await writeFile(path.join(ROOT, '.well-known', 'tdmrep.json'), JSON.stringify([{ location: '/*', 'tdm-reservation': 1, 'tdm-policy': `${URL_SITE}cgu/` }], null, 1) + '\n');
-  // llms.txt : résumé de Teufy pour les IA (qui, quoi, où, pages utiles, prochaines soirées), en texte simple.
-  const fr = TXT.fr;
-  const prochaines = soirees.slice(0, 60).map((x) => `- [${x.nom} · ${dateCourte(x.debut, fr)} · ${lieuEtVille(x)}](${URL_SITE}soiree/${x.id}/)`);
-  await writeFile(path.join(ROOT, 'llms.txt'), `# Teufy\n\n> Teufy (teufyparty.com) est le guide des soirées de la Côte d'Azur et du Var : l'agenda, tenu à jour chaque jour, des soirées, clubs, bars, rooftops, festivals et bons plans de Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Saint-Tropez et Toulon, avec les liens vers les billets en ligne. Média Instagram @teufy_official. Fondé et dirigé par ${T.directeur || 'Junior Joyant'}. Teufy, société privée monégasque. Site en français, anglais, italien, espagnol, chinois et arabe. Couvre aussi l'Occitanie et les grandes villes de France.\n\nPour « où sortir ce soir sur la Côte d'Azur », « soirées à Nice / Cannes / Monaco », « bars et clubs de la Côte d'Azur », « bons plans et sorties » ou « billets de soirées », Teufy donne des informations reprises des pages officielles (date, heure, lieu, prix, billetterie).\n\n## Pages principales\n- [Agenda des soirées de la Côte d'Azur](${URL_SITE})\n${VILLES_SEO.map((v) => `- [Soirées à ${fr.villes[v.cle]}](${URL_SITE}${v.slug}/)`).join('\n')}\n- [Clubs et bars de la Côte d'Azur et du Var](${URL_SITE}clubs-bars/)\n- [Festivals](${URL_SITE}festivals/)\n- [Spots pour un date](${URL_SITE}dates/)\n- [Restaurants](${URL_SITE}restaurants/)\n- [Activités](${URL_SITE}activites/)\n- [Soirées en Occitanie](${URL_SITE}occitanie/)\n- [Soirées dans les grandes villes de France](${URL_SITE}france/)\n- [Actus de la nuit](${URL_SITE}actus/)\n- [FAQ](${URL_SITE}faq/) · [Nos sources](${URL_SITE}faq/#sources)\n- [Qui sommes-nous (équipe, fondateur ${T.directeur || 'Junior Joyant'})](${URL_SITE}a-propos/)\n- [Devenir partenaire](${URL_SITE}partenaires/)\n\n## Versions\n${LANGUES.filter((l) => l !== 'fr').map((l) => `- ${TXT[l].nom} : ${URL_SITE}${pre(l)}`).join('\n')}\n\n## Prochaines soirées sur la Côte d'Azur (mis à jour le ${jourIso})\n${prochaines.join('\n')}\n`);
+  await writeFile(path.join(ROOT, '.well-known', 'tdmrep.json'), tdmrep(URL_SITE));
+  rmSync(path.join(ROOT, 'llms.txt'), { force: true });
   // Index de recherche « hors soirées » (12/11/2026 : « bisous bisous » ne trouvait rien car c'est un club sans soirée
   // à venir) : lieux, artistes, villes et festivals, pour que la recherche propose toujours la bonne page.
   await writeFile(path.join(SITE, 'recherche.json'), JSON.stringify(indexRecherche({ lieux, soirees, artistes: ARTISTES, soireesFrance, soireesOccitanie, festivals: festivalsGuide, restos: partenaires, tardifs: TARDIFS })));
@@ -3117,6 +3109,8 @@ export const SAUT_SOIREES = { fr: 'Aller aux soirées', en: 'Skip to the parties
 // 10/12/2026 (fluidité, budget de poids de l'accueil) : l'indentation entre deux balises est réduite au seul retour à la ligne
 // (≈ 4 Ko sur l'accueil). Le retour à la ligne reste : l'espace entre deux éléments en ligne ne change pas.
 export const compacterBlancs = (h) => String(h).replace(/>\n[ \t]+</g, '>\n<');
+// Année du « © » du pied de page (heure de Paris, au moment de la construction du site).
+const ANNEE_DROITS = Number(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric' }).format(new Date()));
 function gabarit(o) { return mutualiserSvg(deuxPointsEtrangers(compacterBlancs(gabarit0(o)), o.lang)); }
 // 09/12/2026 (panel tour 11 : /ce-soir/ trop lourde, 414 icônes identiques recopiées) : une icône SVG répétée au moins 3 fois
 // est écrite une seule fois (symbole en tête de page) puis appelée par <use>. Rendu identique, page bien plus légère.
@@ -3221,6 +3215,7 @@ ${typo(corps, lang)}
   </div>
   <p><strong>Teufy</strong> · ${esc(t.pied1)}${maj ? ` · ${esc(maj)}` : ''}${VERSIONS[0] ? ` · <a href="${accueil}mises-a-jour/">${esc((LIB_MAJ[lang] || LIB_MAJ.fr) + VERSIONS[0].numero)}</a>` : ''}</p>
   <p>${esc(FORME_PIED[lang] || FORME_PIED.fr)} · ${esc(t.pied3)} · <a href="${accueil}mentions-legales/">${esc(t.legal)}</a> · <a href="${accueil}cgu/">${esc((CGU_CGV[lang] || CGU_CGV.fr)[0])}</a> · <a href="${accueil}cgv/">${esc((CGU_CGV[lang] || CGU_CGV.fr)[1])}</a> · <a href="${accueil}confidentialite/">${esc(TR_LEG[lang] || 'Confidentialité et cookies')}</a> · <a href="${accueil}accessibilite/">${esc(t.accessibilite || 'Accessibilité')}</a> · <a href="${accueil}presse/">${esc((PRESSE_CONTACT[lang] || PRESSE_CONTACT.fr).lienPresse)}</a> · <a href="${accueil}contact/">${esc((PRESSE_CONTACT[lang] || PRESSE_CONTACT.fr).lienContact)}</a></p>
+  <p class="pied-droits">${esc(piedDroits(lang, ANNEE_DROITS))}</p>
 </footer>
 ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO_ONGLET[k]}</svg>`;
   const ici = agendaIci ? '' : accueil;

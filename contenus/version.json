@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.08.06",
+   "date": "2026-12-16",
+   "titre": "Contenus protégés",
+   "public": [
+    "Les textes, photos et le design de Teufy sont protégés : la copie automatique et l'entraînement des intelligences artificielles ne sont pas autorisés. Les moteurs de recherche, y compris ceux qui répondent avec une intelligence artificielle, peuvent toujours trouver Teufy et le citer avec un lien."
+   ],
+   "notes": "Décision du fondateur du 16/12/2026, « bloquer sauf citation » (source de vérité, exigences communes section 7 ; remplace l'essai du 15/12 qui bloquait aussi les robots de citation) : robots.txt (entraînement, lecture à la demande et aspirateurs refusés, groupe __usage_ai-training, MistralAI-Training ; OAI-SearchBot, Claude-SearchBot, PerplexityBot, DuckAssistBot, MistralAI-Index, Amzn-SearchBot et meta-webindexer autorisés ; Googlebot, Bingbot, Qwant et aperçus de liens dont facebookexternalhit et meta-externalfetcher autorisés partout, médias compris), Content-Signal search=yes, ai-input=yes, ai-train=no, ai.txt, tdmrep.json, llms.txt supprimé, réserve juridique (CPI L. 122-5-3, directive 2019/790 art. 4, règlement 2024/1689 art. 53) dans les mentions légales et les CGU, « © Teufy. Reproduction et scraping interdits. » en pied de page. src/anti-scraping.mjs, tests/anti-scraping.test.mjs."
+  },
+  {
    "numero": "2.08.05",
    "date": "2026-12-14",
    "titre": "Pages plus nettes",
