@@ -81,8 +81,11 @@ jobs:
         # 15/12/2026 (directeur : « mets des délais logiques ») : le comité doit se réunir dans les 6 h avant l'heure prévue (16 h-19 h UTC),
         # mais le robot Instagram ne passait qu'à partir de 15 h 07 (déclencheur externe) et l'horaire GitHub ne donnait qu'un passage
         # par jour. La veille, elle, passe toutes les 30 min : de 9 h à 14 h UTC, elle lance le robot Instagram comme un passage
-        # automatique s'il n'est pas passé depuis 50 min. Seulement depuis un passage automatique (jamais d'un lancement à la main).
-        if: github.event_name == 'schedule' || inputs.horaire
+        # automatique s'il n'est pas passé depuis 50 min.
+        # 16/12/2026 : l'étape ne tournait jamais (aucun passage Instagram de 4 h à 13 h 30 UTC) : le déclencheur externe lance la veille
+        # sans cocher « horaire », et l'horaire GitHub ne passe qu'une fois par nuit. Elle tourne donc aussi sur un lancement sans option
+        # (celui du déclencheur externe, toutes les 30 min) ; jamais sur un lancement « publier », « forcer » ou « exception_ia ».
+        if: github.event_name == 'schedule' || inputs.horaire || (github.event_name == 'workflow_dispatch' && !inputs.publier && !inputs.forcer && !inputs.exception_ia)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
