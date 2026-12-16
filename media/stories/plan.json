@@ -2,21 +2,24 @@
   "jour": "2026-12-16",
   "plan": [
     {
-      "type": "soirees",
+      "type": "offre",
       "cles": [
-        "Honey Club – M’JIE EN FOLIE",
-        "Je Dis Techno - Dernier Before & Full Night",
-        "Era 2000 – Throwback Party"
+        "code-TEUFYxPANDA20"
       ],
       "frames": [
         {
-          "image": "2026-12-16-soirees-0.jpg"
-        },
+          "image": "2026-12-16-offre.jpg"
+        }
+      ]
+    },
+    {
+      "type": "astuce",
+      "cles": [
+        "a-manger-tard"
+      ],
+      "frames": [
         {
-          "image": "2026-12-16-soirees-1.jpg"
-        },
-        {
-          "image": "2026-12-16-soirees-2.jpg"
+          "image": "2026-12-16-astuce.jpg"
         }
       ]
     }
