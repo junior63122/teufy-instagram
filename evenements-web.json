@@ -3894,7 +3894,10 @@
         "palaisnikaia"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgkxiowDRkW/",
-      "offres": []
+      "offres": [],
+      "images_autres": [
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958273866_18455543902131431_2693403243614334693_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eJlLIRLb5GEQ7kNvwHSpd-V&_nc_oc=AdqO_3H64BPvwHz__CmU8BqxYf7bqvRuO2sCHx2PC7NBSwDXWPc2c01B6Tx-oU7fRZk&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=SaX9kmiOnW9iMXhJ3pehYQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXm_Sm2ZblTUEDvuR9Ley22b86O4c7Nun6rGHbXS-gaxA&oe=6B281CF8"
+      ]
     },
     {
       "source": "web",
@@ -4755,6 +4758,31 @@
       "images_autres": [
         "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/960465993_18353569807254355_4378566171166014926_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=R3alVSqswxEQ7kNvwGoDhCV&_nc_oc=AdrHbhUw9wAoYTanlWuPawA5U-jduzmYcy8UWQO7kRGg853dTKEf1_s82G7w_FgAzvo&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CCDj-ANnfs85-Bu4_R9ysg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVrHXb5LLRbqgtYFRJQM0JxZs8UVss6_cBNOBotGHtATQ&oe=6B281316"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Club Vivy x La Treille x Le Dix Huit",
+      "start": "2027-01-16T16:00:00.000Z",
+      "venue": "Le Dix Huit, 18 Boulevard Carabacel",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/Dg-e89fgnXi/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "electro",
+        "hip‑hop"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée multi‑acteurs avec food, 16 jan. 2027 à Nice",
+      "instagram": [
+        "clubvivy"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-16T08:17:58.100Z",
