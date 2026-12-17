@@ -85,6 +85,7 @@ jobs:
           # azure.archive.ubuntu.com ») : on passe sur le serveur Ubuntu principal, et on libère apt entre deux essais.
           echo "http://archive.ubuntu.com/ubuntu" | sudo tee /etc/apt/apt-mirrors.txt >/dev/null || true
           sudo sed -i 's#http://azure.archive.ubuntu.com/ubuntu#http://archive.ubuntu.com/ubuntu#g' /etc/apt/sources.list 2>/dev/null || true
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources 2>/dev/null || true # 17/12/2026 : dépôt Microsoft en 403
           for i in 1 2 3; do
             timeout 420 sudo -E env "PATH=$PATH" npx playwright install-deps ${{ matrix.navigateur }} && exit 0
             echo "Essai $i échoué, nouvel essai…"; sudo pkill -9 -f apt-get || true; sudo rm -f /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock /var/cache/apt/archives/lock; sudo dpkg --configure -a || true; sleep 15

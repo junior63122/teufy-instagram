@@ -183,7 +183,10 @@ jobs:
         if: steps.choix.outputs.rien != 'true'
         run: |
           npm install --no-audit --no-fund
-          npx playwright install --with-deps chromium
+          # 17/12/2026 : le dépôt apt de Microsoft (préinstallé sur le runner) a répondu 403 et fait échouer tout le passage de 13 h 12 ;
+          # il ne sert à rien ici : retiré avant l'installation, et une seconde tentative si la première échoue.
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources 2>/dev/null || true
+          npx playwright install --with-deps chromium || { sleep 20; npx playwright install --with-deps chromium; }
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-color-emoji tesseract-ocr tesseract-ocr-fra # tesseract : contrôle gratuit des affiches (dates lues)
           npm ci --prefix studio --no-audit --no-fund # studio Remotion (reels créatifs)
 

@@ -1472,7 +1472,14 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       const locale = (e) => { let f = path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`);
         if (!existsSync(f)) f = copieAffiche(e);
         if (!f) return ''; const dst = path.join(autoDir, path.basename(f)); copyFileSync(f, dst); return `evenements/auto/${path.basename(f)}`; };
-      const avecImage = chosen.filter((e) => e.image && !refus.includes(e)).map((e) => ({ ...e, image: locale(e) || hd(e.image) })).slice(0, 8);
+      // Lien d'affiche Instagram expiré sans copie : image du jour du MÊME post, relue sur le compte du lieu (contrôle du 17/12/2026).
+      const fraiches = new Map(); const igF = igConfig();
+      if (igF) { const { imageFraiche } = await import('./affiches-fraiches.mjs');
+        for (const e of chosen.filter((x) => x.image && !refus.includes(x)).slice(0, 8)) {
+          if (existsSync(path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`)) || copieAffiche(e)) continue;
+          const u = await imageFraiche(e, { ig: igF, businessDiscovery }).catch(() => '');
+          if (u) { fraiches.set(e, u); console.log(`Affiche « ${e.name} » : lien Instagram expiré, image du même post relue sur le compte du lieu.`); } } }
+      const avecImage = chosen.filter((e) => e.image && !refus.includes(e)).map((e) => ({ ...e, image: locale(e) || fraiches.get(e) || hd(e.image) })).slice(0, 8);
       const villes = [...new Set(avecImage.map((e) => e.city).filter(Boolean))];
       // Titres calculés sur les dates RÉELLES des soirées gardées (jamais « cette semaine » pour des dates du mois).
       const { periodeDe } = await import('./periode.mjs');

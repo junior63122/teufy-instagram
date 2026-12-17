@@ -77,7 +77,13 @@ const SCHEMA_DECISION = { type: 'object', additionalProperties: false, required:
 const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture); return r ? { statut: r.statut, verdicts: r.verdicts, par: r.relecteur, le: String(r.relu_le || '').slice(0, 10) } : { statut: 'pas_encore_relue' }; };
 export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture() } = {}) {
   const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
-  const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: heure(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
+  // 17/12/2026 (Afro Experience au Boka Club, vendredi 18 à minuit) : le comité lisait « samedi 19 décembre à 00:00 » et a fait
+  // écrire « Sam 19 · 00h00 » à la place de « Ven 18 » : on aurait cru la soirée du samedi soir. Un début entre minuit et 6 h
+  // appartient à la nuit de la veille : la fiche le dit en toutes lettres.
+  const quand = (d) => { const t = heure(d); try { const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date(d)));
+    if (h >= 6) return t; const veille = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(new Date(d).getTime() - 6 * 3600e3));
+    return `soirée du ${veille} (nuit du ${veille} au ${t})`; } catch { return t; } };
+  const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: quand(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
     styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', styles_confirmes_par_la_source: s.styles_web !== true, relecture: vueRelecture(s, relecture),
     ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,

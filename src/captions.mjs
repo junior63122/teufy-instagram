@@ -26,8 +26,12 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   // Hashtag d'un établissement précis (#nayaclub…) : seulement quand ses soirées sont montrées, jamais sur un débat.
   const deLieu = (t) => /club|bar|beach|plage/.test(t.replace(/nightclub|clubbing|clubnight|nightlife/g, ''));
   const tendance = Object.keys(tendancesAuto().hashtags || {}).filter((t) => PERTINENT.test(t) && t !== H.marque.toLowerCase() && !(sansLieux && deLieu(t)));
-  const local = [...new Set([...H.local, ...tendance.filter((t) => /nice|cannes|monaco|antibes|azur|riviera/.test(t))])];
-  const style = [...new Set([...(H[genre] || H.general), ...tendance.filter((t) => !local.includes(t))])];
+  // 17/12/2026 (comité, post « Les soirées à moins de 10 € » du 17/12) : #nouvelancotedazur sur un post sans soirée du Nouvel An.
+  // Un hashtag du Nouvel An seulement si une soirée montrée est la nuit du 31 décembre.
+  const nuit31 = events.some((e) => /-12-31T|-01-01T0[0-5]/.test(String(e.start || e.debut || '')));
+  const horsSujet = (t) => !nuit31 && /nouvelan|newyear|reveillon|nye|saintsylvestre/i.test(t);
+  const local = [...new Set([...H.local, ...tendance.filter((t) => /nice|cannes|monaco|antibes|azur|riviera/.test(t))])].filter((t) => !horsSujet(t));
+  const style = [...new Set([...(H[genre] || H.general), ...tendance.filter((t) => !local.includes(t))])].filter((t) => !horsSujet(t));
   // Pertinence avant tout : hashtags locaux des villes des soirées montrées, et styles réellement à l'affiche.
   const sl = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const villes = [...new Set(events.map((e) => sl(e.city)).filter(Boolean))];
