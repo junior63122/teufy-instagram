@@ -8273,7 +8273,7 @@
  "v2|cf838738e80e": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-14T22:23:22.648Z",
+  "le": "2026-12-17T07:24:22.763Z",
   "nom": "Thursday Live Sessions - DIRTY DEEP",
   "lu": {
    "titre": "",
@@ -12310,6 +12310,22 @@
   "commun": [
    "adame",
    "mome"
+  ]
+ },
+ "v2|b06d51c3fe92": {
+  "ok": true,
+  "le": "2026-12-17T07:24:24.774Z",
+  "nom": "M’JIE EN FOLIE",
+  "lu": {
+   "titre": "MIE EN Folie",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [],
+   "lieu": "HONEY club"
+  },
+  "commun": [
+   "folie"
   ]
  }
 }
