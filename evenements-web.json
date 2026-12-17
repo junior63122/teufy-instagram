@@ -8,13 +8,13 @@
     {
       "source": "web",
       "source_site": "shotgun.live",
-      "name": "Roller Disco - Gratuit @ Frigo 16",
+      "name": "Roller Disco @ Frigo 16",
       "start": "2026-12-18T17:00:00.000Z",
       "venue": "Frigo 16",
       "city": "Nice",
       "address": "",
       "url": "https://shotgun.live/events/roller-disco-gratuit-frigo-16",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/ROLLERDISCO26-ANNONCE-cover_knmj7f.jpg",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958368097_18105029075673284_8770800113796482389_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XEp1se-zHIAQ7kNvwFTfXSN&_nc_oc=AdpNTvTOmhEonEcXwN98kIfRCYTulv2eDZPoS2Zkj99B-KH6QJcgQW5XUsCvgRfZcog&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CLY_764VMWoQdEkKhjGawg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXafFuPAwp78ISknJ-BqVYLt0V8gvFYa6Eeg5_QshXaZw&oe=6B29BD60",
       "price": 0,
       "tags": [
         "disco",
@@ -53,9 +53,10 @@
         "Free",
         "disco‑funk",
         "skate",
-        "electro"
+        "electro",
+        "roller disco"
       ],
-      "description": "Le vendredi 18 décembre, Frigo 16 te donne rendez‑vous pour une Roller Disco endiablée. Dès 18 h, tu pourras enfiler tes patins et danser sur des sons disco dans une ambiance rétro et festive. L’entrée est gratuite sur inscription, avec bar et food sur place, et le parking est disponible. Le club se situe au 89 route de Turin, 06300 Nice, et la soirée dure jusqu’à 2 h30. N’oublie pas de réserver rapidement, les places partent comme des petits pains !",
+      "description": "Le 18 décembre, Frigo 16 à Nice te propose une soirée roller disco gratuite, ouverte dès 18 h jusqu’à 2 h30. Tu pourras glisser sur la piste tout en profitant d’un son électro qui met le feu, avec des stands food & bar pour refaire le plein d’énergie. Les places sont limitées, alors inscris‑toi vite et assure‑toi d’arriver avant 21 h30 pour profiter de la soirée dès le début. Parking disponible à proximité et paiement uniquement par carte. Dress code : confortable et prêt à rouler !",
       "public_cible": 0.9,
       "confiance": 0.95,
       "buzz": 0.8,
@@ -85,7 +86,8 @@
         "Shotgun",
         "instagram.com",
         "Shotgun live (Facebook post)",
-        "Instagram"
+        "Instagram",
+        "Instagram (frigo.16)"
       ],
       "via_veille": true,
       "billetterie_cherchee": true,
@@ -95,8 +97,9 @@
         "https://www.panda-events.com/agenda/"
       ],
       "styles_web": true,
+      "par_le_lieu": true,
       "images_autres": [
-        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320095_18104991872673284_9139512852481437710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0P_obtbW_NoQ7kNvwENeLaV&_nc_oc=AdqkE_4Cn0A6VYSHgUGLdAMs27zejLVNuPQxTI7Cvvv6NVjaJHzeeQB0NUE2yTi5EBM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4glK2Q89Ombj9e0GObM7nA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXTHnwO8SU37ySXUube9yRmOc8ozFOwX6gfxJ4O26vMAg&oe=6B299204"
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320095_18104991872673284_9139512852481437710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0P_obtbW_NoQ7kNvwEfxR1C&_nc_oc=AdoV5_HxBfJ94WJQ4o1KPqCxtqBvRvVrAFxkcUiwiHHFwJ6RGaLE6SRBUGu7MWTyF-U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CLY_764VMWoQdEkKhjGawg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXtRXmMaHLA4GGPOBEER1WkhbbZUUCiuR_2FPVYNei8iA&oe=6B299204"
       ]
     },
     {
@@ -4783,6 +4786,6 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-17T12:13:53.729Z",
+  "maj_instagram": "2026-12-17T12:17:51.669Z",
   "echec_web": "2026-12-17T07:17:19.621Z"
 }

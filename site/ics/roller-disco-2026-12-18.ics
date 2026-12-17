@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:roller-disco-2026-12-18@teufy
+DTSTAMP:20261217T122130Z
+DTSTART:20261218T170000Z
+DTEND:20261218T220000Z
+SUMMARY:Roller Disco
+LOCATION:Frigo 16\, 89 Route de Turin\, 06300 Nice
+DESCRIPTION:Patins\, boules à facettes et son disco gratuit au Frigo 16.\n
+ Billets : https://shotgun.live/events/roller-disco-gratuit-frigo-16\nVia T
+ eufy @teufy_official
+URL:https://shotgun.live/events/roller-disco-gratuit-frigo-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Roller Disco
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Roller Disco
+END:VALARM
+END:VEVENT
+END:VCALENDAR
