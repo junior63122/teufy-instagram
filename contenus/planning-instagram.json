@@ -1,5 +1,5 @@
 {
- "le": "2026-12-17T13:19:28.038Z",
+ "le": "2026-12-17T14:17:13.630Z",
  "jours": [
   {
    "date": "2026-12-17",
@@ -80,11 +80,20 @@
    "pause": null,
    "publications": [
     {
-     "id": "libre",
-     "type": "libre",
-     "variante": null,
+     "id": "incontournables-commercial",
+     "type": "incontournables",
+     "variante": "commercial",
      "heure": "17 h 07",
      "suite": false,
+     "fait": false,
+     "lien": null
+    },
+    {
+     "id": "pret-2026-12-19-reel-samedi-suite",
+     "type": "pret",
+     "variante": "2026-12-19-reel-samedi",
+     "heure": "19 h 07",
+     "suite": true,
      "fait": false,
      "lien": null
     }
@@ -507,9 +516,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "libre",
-     "type": "libre",
-     "variante": null,
+     "id": "incontournables-commercial",
+     "type": "incontournables",
+     "variante": "commercial",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
