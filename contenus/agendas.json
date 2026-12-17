@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-16T16:03:02.218Z",
+ "maj": "2026-12-17T07:15:48.572Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 5
+   "evenements": 6
   },
   {
    "source": "openagenda",
@@ -11,7 +11,7 @@
   }
  ],
  "par_rubrique": {
-  "france": 5
+  "france": 6
  },
  "evenements": [
   {
@@ -58,9 +58,30 @@
   },
   {
    "source": "datatourisme",
+   "name": "Viva Piccolo : concert de la Saint Valentin",
+   "start": "2027-02-14T17:00:00.000Z",
+   "end": "2027-02-14T18:30:00.000Z",
+   "venue": "Temple Grignan",
+   "city": "Marseille 6e Arrondissement",
+   "address": "15 Rue Grignan, 13006, Marseille 6e Arrondissement",
+   "lat": 43.292585,
+   "lng": 5.378732,
+   "url": "https://www.piccolo-beaumadier.com/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/89/103/43673433.jpg",
+   "price": 7,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Depuis plusieurs années, Jean-Louis Beaumadier a entrepris un travail en profondeur pour faire mieux connaître le piccolo et faire partager aux autres sa joie d’en jouer",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
    "name": "JAM JAM JAZZ au 3C",
-   "start": "2026-12-16T18:00:00.000Z",
-   "end": "2026-12-16T20:45:00.000Z",
+   "start": "2026-12-17T18:00:00.000Z",
+   "end": "2026-12-17T20:45:00.000Z",
    "venue": "Le 3C - Café Culturel Citoyen",
    "city": "Aix-en-Provence",
    "address": "23 Boulevard Carnot, 13100, Aix-en-Provence",

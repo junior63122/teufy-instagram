@@ -1,21 +1,19 @@
 {
  "mois": "2026-12",
- "jour": "2026-12-16",
+ "jour": "2026-12-17",
  "total": {
   "tavily": 322,
-  "groq": 2230,
+  "groq": 2259,
   "anthropic": 66
  },
  "aujourdhui": {
-  "tavily": 22,
-  "groq": 116,
-  "anthropic": 58
+  "groq": 29
  },
- "euros_jour": 0.69,
+ "euros_jour": 0,
  "euros_mois": 2.01,
  "euros_ia": {
   "anthropic": {
-   "jour": 0.69,
+   "jour": 0,
    "mois": 2.01
   },
   "tavily": {
