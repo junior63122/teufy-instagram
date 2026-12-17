@@ -1,5 +1,5 @@
 {
- "le": "2026-12-16T15:59:35.693Z",
+ "le": "2026-12-17T07:12:24.312Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -52,7 +52,7 @@
    "actions/checkout@v7": "v7.0.1",
    "actions/setup-node@v7": "v7.2.0",
    "actions/upload-artifact@v7": "v7.0.2",
-   "actions/upload-pages-artifact@v5": "v5.0.0",
+   "actions/upload-pages-artifact@v5": "v5.0.1",
    "actions/deploy-pages@v5": "v5.0.1",
    "actions/cache@v6": "v6.1.0"
   }
@@ -159,12 +159,12 @@
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,12 +174,12 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
@@ -189,7 +189,7 @@
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 11,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -226,7 +226,7 @@
   },
   "https://le109.nice.fr/": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://zenith-toulon.com/": {
@@ -241,29 +241,29 @@
   },
   "https://letelegraphe.org/": {
    "http": 200,
-   "soirees": 4,
+   "soirees": 5,
    "mesure": "fiches de soirées de la Côte"
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-16T07:27:30.358Z",
+  "maj": "2026-12-16T22:12:25.528Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 60,
-  "sans_heure": 8,
-  "sans_prix": 21,
-  "sans_affiche": 12,
-  "sans_billetterie": 3,
+  "semaine": 54,
+  "sans_heure": 6,
+  "sans_prix": 19,
+  "sans_affiche": 10,
+  "sans_billetterie": 2,
   "par_ville": {
    "Côte d'Azur": 1,
-   "La Garde": 4,
-   "Toulon": 7,
-   "Nice": 28,
+   "Toulon": 6,
+   "Nice": 24,
    "Juan-les-Pins": 2,
    "Cannes": 4,
+   "La Garde": 3,
    "Fréjus-Plage": 1,
    "Monaco": 4,
    "Théoule-sur-Mer": 1,
@@ -278,7 +278,7 @@
   }
  },
  "images": {
-  "total": 74,
+  "total": 76,
   "sans_image": 25,
   "dans_7_jours": 9
  },
@@ -302,7 +302,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-16T16:01:51.638Z",
+  "maj": "2026-12-17T07:14:32.695Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -337,7 +337,7 @@
     "trouvee_par": "Kylian Brémond"
    }
   ],
-  "rejetees": 142,
+  "rejetees": 157,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -349,22 +349,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-16T16:01:51.638Z",
-   "testes": 4,
-   "nouvelles": 0,
+   "le": "2026-12-17T07:14:32.695Z",
+   "testes": 19,
+   "nouvelles": 15,
    "activees": 0,
-   "rejetees": 0,
+   "rejetees": 15,
    "a_retester": 0,
    "soirees_en_plus": 15
   }
  },
  "relecture": {
-  "maj": "2026-12-16T16:02:10.704Z",
-  "soirees_a_venir": 69,
-  "relues_ce_passage": 4,
+  "maj": "2026-12-17T07:15:11.143Z",
+  "soirees_a_venir": 65,
+  "relues_ce_passage": 6,
   "soirees": {
-   "confirmee": 17,
-   "source_illisible": 56,
+   "confirmee": 18,
+   "source_illisible": 55,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -374,10 +374,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 27,
-   "affiche": 27,
-   "billetterie": 34,
-   "heure": 7
+   "prix": 28,
+   "affiche": 26,
+   "billetterie": 33,
+   "heure": 8
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -400,40 +400,21 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "Plages Comedy Club – édition 2",
-    "jour": "2026-12-16",
-    "lieu": "Le Dix‑Huit, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Redouane BougheraB",
-    "jour": "2026-12-16",
-    "lieu": "Palais Nikaïa, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Bouteilles de planteur à 15 €",
-    "jour": "2026-12-16",
-    "lieu": "La Cale Sèche, Toulon",
-    "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
     "nom": "« Echoes From Morocco »",
     "jour": "2026-12-17",
     "lieu": "Théâtre de Grasse, Grasse",
     "manque": [
      "prix",
      "affiche"
+    ]
+   },
+   {
+    "nom": "La Jam Session",
+    "jour": "2026-12-17",
+    "lieu": "Zitto Speakeasy, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
     ]
    },
    {
@@ -749,6 +730,26 @@
     "jour": "2026-12-19",
     "lieu": "Le Barathym, Toulon",
     "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Honey Club – SPICY",
+    "jour": "2026-12-19",
+    "lieu": "Honey Club, Antibes",
+    "manque": [
+     "heure",
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Blindtest de Noël + matches football",
+    "jour": "2026-12-20",
+    "lieu": "La Cale Sèche, Toulon",
+    "manque": [
+     "prix",
+     "affiche",
      "billetterie"
     ]
    }

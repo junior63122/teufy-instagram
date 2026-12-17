@@ -1251,7 +1251,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-16T16:01:51.638Z",
+   "teste_le": "2026-12-17T07:14:32.695Z",
    "soirees": 15,
    "raison": "15 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2858,8 +2858,8 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-16T16:01:51.638Z",
+   "vides": 2,
+   "teste_le": "2026-12-17T07:14:32.695Z",
    "soirees": 0,
    "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
    "pages": [
@@ -2906,8 +2906,8 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-16T16:01:51.638Z",
+   "vides": 2,
+   "teste_le": "2026-12-17T07:14:32.695Z",
    "soirees": 0,
    "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
    "pages": [
@@ -2997,8 +2997,8 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-16T16:01:51.638Z",
+   "vides": 2,
+   "teste_le": "2026-12-17T07:14:32.695Z",
    "soirees": 0,
    "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "statut": "active",
@@ -3340,6 +3340,323 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://billetterie.seetickets.fr/",
+   "nom": "billetterie.seetickets.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G + Geiste – Auditions iNOUïS 2027",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 403)",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://airdancia.com/sociales/toulon",
+   "nom": "Soirées de danse à Toulon : agenda et stages",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://salsa.faurax.fr/index.php/Toulon",
+   "nom": "Soirées Salsa à Toulon - décembre 2026 - Liste Salsa d'Olivier",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://salsa.faurax.fr/index.php/Toulon"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.vamoseventos.com/toulon/december",
+   "nom": "48+ Événements et Concerts à Toulon (Décembre 2026) · Dès €3,50 | Vamos",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://83.agendaculturel.fr/festival/soiree-nouvel-an-toulon.html",
+   "nom": "Réveillon 2026-2027 à Toulon : soirées du Nouvel An",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://jailetemps.fr/que-faire-a-toulon-ce-week-end",
+   "nom": "Que faire à Toulon ce week-end (5-6 décembre) : 226 sorties — J’ai le temps, Tou",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://jailetemps.fr/que-faire-a-toulon-ce-week-end"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.varactu.fr/que-faire-cette-semaine-dans-le-var-les-sorties-a-ne-pas-manquer-du-7-au-11-decembre-2026",
+   "nom": "Que faire cette semaine dans le Var ? Les sorties à ne pas manquer du 7 au 11 dé",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.varactu.fr/que-faire-cette-semaine-dans-le-var-les-sorties-a-ne-pas-manquer-du-7-au-11-decembre-2026",
+    "https://www.varactu.fr/category/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.quefairea.fr/toulon/19-decembre-2026",
+   "nom": "Que faire à Toulon le samedi 19 décembre 2026 : 32 sorties | quefairea.fr",
+   "type": "recherche-web",
+   "requete": "agenda soirées Toulon décembre 2026",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://toulon.fr/sites/default/files/2025-06/Programmation%20F%C3%AAte%20de%20la%20musique%202025%20%281%29.pdf",
+   "nom": "https://toulon.fr/sites/default/files/2025-06/Programmation%20F%C3%AAte%20de%20l",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://toulon.fr/sites/default/files/2025-06/Programmation%20F%C3%AAte%20de%20la%20musique%202025%20%281%29.pdf"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.fest.fr/agenda/var/toulon/clubbing-et-soirees-dj?distance=100",
+   "nom": "Agenda des night-clubs et soirées DJ de Toulon - Fest",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.fest.fr/agenda/var/toulon/clubbing-et-soirees-dj?distance=100",
+    "https://www.fest.fr/agenda/var",
+    "https://www.fest.fr/agenda/vaucluse"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://cueup.io/es/toulon/book-dj",
+   "nom": "Encuentra y reserva un DJ en Toulon (encontrados 16 DJs)",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://cueup.io/es/toulon/book-dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.fodors.com/world/europe/france/provence/places/aix-marseille-and-the-central-coast/toulon/things-to-do/nightlife",
+   "nom": "Nightlife in Toulon | Fodor’s Travel",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://cueup.io/ja/toulon/book-dj",
+   "nom": "ToulonでDJを見つけて予約する（16人のDJが見つかりました）",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://cueup.io/ja/toulon/book-dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://sonbytoulon.com",
+   "nom": "Le Son by Toulon – 2026",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://sonbytoulon.com",
+    "https://sonbytoulon.com/programmation",
+    "https://sonbytoulon.com/programmation/kool-the-gang-ub40/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://cueup.io/id/toulon/book-dj",
+   "nom": "Temukan & Pesan DJ di Toulon (ditemukan 16 DJ)",
+   "type": "recherche-web",
+   "requete": "programmation club Toulon DJ",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T07:14:32.695Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://cueup.io/id/toulon/book-dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -3468,14 +3785,23 @@
    "rejetees": 0,
    "a_retester": 0,
    "soirees_en_plus": 15
+  },
+  {
+   "le": "2026-12-17T07:14:32.695Z",
+   "testes": 19,
+   "nouvelles": 15,
+   "activees": 0,
+   "rejetees": 15,
+   "a_retester": 0,
+   "soirees_en_plus": 15
   }
  ],
- "tour": 151,
+ "tour": 166,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-16T16:01:51.638Z",
+ "maj": "2026-12-17T07:14:32.695Z",
  "resume": {
   "actives": 4,
-  "rejetees": 142,
+  "rejetees": 157,
   "a_retester": 5,
   "candidats_restants": 0,
   "ingenieurs": [
