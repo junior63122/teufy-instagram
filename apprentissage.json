@@ -3915,7 +3915,8 @@
         "theme:gratuit",
         "auteur:equipe"
       ],
-      "note": null
+      "note": null,
+      "mesure_finale_tentee": true
     },
     {
       "media": "18111734258260097",
@@ -3954,7 +3955,8 @@
         "auteur:bot"
       ],
       "score": 0.367,
-      "note": 18
+      "note": 18,
+      "mesure_finale_tentee": true
     },
     {
       "media": "17964961565998463",
@@ -4038,7 +4040,8 @@
         "profile_visits": 0
       },
       "mesure_le": "2026-12-03T15:08:23.390Z",
-      "score": 0.263
+      "score": 0.263,
+      "mesure_finale_tentee": true
     },
     {
       "media": "18122386969788856",
@@ -5610,6 +5613,81 @@
       },
       "mesure_le": "2026-12-14T00:47:16.926Z",
       "score": 0.524
+    },
+    {
+      "media": "18154082257664983",
+      "id": "libre",
+      "type": "incontournables",
+      "variante": "commercial",
+      "date": "2026-12-16",
+      "choix": {
+        "creneau": "16",
+        "seuil-qualite": 0.65,
+        "mise-couverture": "bas",
+        "intro-nouvel-an": "u8plyn",
+        "question-nouvel-an": "yl3dp1",
+        "suivre": "tgkzd2",
+        "site": "992dqy",
+        "hashtags-local": [
+          "#cotedazur",
+          "#cotedazurnightlife"
+        ],
+        "hashtags-commercial": [
+          "#teuf",
+          "#nightclub"
+        ]
+      },
+      "features": [
+        "genre:commercial",
+        "source:web",
+        "lieu:o-sullivans-mandelieu",
+        "ville:mandelieu-la-napoule",
+        "prix:cher",
+        "horaire:jour",
+        "genre:commercial",
+        "source:web",
+        "lieu:monte-carlo-bay-hotel-resort",
+        "ville:monaco",
+        "prix:petit",
+        "horaire:nuit",
+        "genre:techno",
+        "source:web",
+        "style:techno",
+        "lieu:gare-maritime-de-cannes",
+        "ville:cannes",
+        "prix:inconnu",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:web",
+        "lieu:skyfall",
+        "ville:cannes",
+        "prix:inconnu",
+        "horaire:nuit"
+      ],
+      "nb_images": 6,
+      "legende": "Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.\n- Soirées à Mandelieu-la-Napoule, Monaco et Cannes le 31 décembre\n\n→ Jeu 31 · NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON · O'Sullivans Mandelieu, Mandelieu-la-Napoule · 19h30 · 55 €\nLe Grand Réveillon 2027 à O’Sullivans Mandelieu : live rock-pop et DJ set pour accueillir la nouvelle année. @osullivans_mandelieu\n→ Jeu 31 · New Year's Eve at Monte-Carlo Bay Hotel & Resort · Monte-Carlo Bay Hotel & Resort, Monaco · 20h00 · 10 €\nPassage à 2027 au Monte-Carlo Bay : pop-up hivernal, dress code chic, ambiance festive, réservation aux majeurs. @montecarlosbm\n→ Jeu 31 · Platurne – New Year Techno Blast · Gare Maritime de Cannes · 21h00\n@garecroisette @spaece.sound\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\nSkyfall Cannes accueille le passage à 2027 avec dress code chic et strict door policy. @skyfallinkingdom\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #teuf #nightclub",
+      "titre": "Les soirées du Nouvel An sur la Côte",
+      "theme": "nouvel-an",
+      "publie_le": "2026-12-16T18:55:53.283Z",
+      "source": "bot",
+      "caption": "Le 31, tout le monde pose la même question : on le passe où ?\nLes soirées du Nouvel An de la Côte, avec affiche, prix et horaires.\n- Soirées à Mandelieu-la-Napoule, Monaco et Cannes le 31 décembre\n\n→ Jeu 31 · NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON · O'Sullivans Mandelieu, Mandelieu-la-Napoule · 19h30 · 55 €\nLe Grand Réveillon 2027 à O’Sullivans Mandelieu : live rock-pop et DJ set pour accueillir la nouvelle année. @osullivans_mandelieu\n→ Jeu 31 · New Year's Eve at Monte-Carlo Bay Hotel & Resort · Monte-Carlo Bay Hotel & Resort, Monaco · 20h00 · 10 €\nPassage à 2027 au Monte-Carlo Bay : pop-up hivernal, dress code chic, ambiance festive, réservation aux majeurs. @montecarlosbm\n→ Jeu 31 · Platurne – New Year Techno Blast · Gare Maritime de Cannes · 21h00\n@garecroisette @spaece.sound\n→ Jeu 31 · Skyfall – Casino Royal New Year’s Eve 2027 · Skyfall, Cannes · 23h00\nSkyfall Cannes accueille le passage à 2027 avec dress code chic et strict door policy. @skyfallinkingdom\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cotedazurnightlife #teuf #nightclub",
+      "features_generales": [
+        "heure:19h",
+        "jour:mer",
+        "format:carrousel",
+        "type:incontournables-commercial",
+        "legende:longue",
+        "accroche:question",
+        "hashtag:#teufyparty",
+        "hashtag:#cotedazur",
+        "hashtag:#cotedazurnightlife",
+        "hashtag:#teuf",
+        "hashtag:#nightclub",
+        "theme:techno",
+        "theme:fetes",
+        "auteur:bot"
+      ],
+      "note": null
     }
   ],
   "abonnes": [
@@ -5768,6 +5846,10 @@
     {
       "date": "2026-12-16",
       "n": 14378
+    },
+    {
+      "date": "2026-12-17",
+      "n": 14372
     }
   ]
 }
