@@ -4698,6 +4698,32 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/Dg-hikYskBi/",
       "lien_verifie": "https://www.instagram.com/reel/Dg-hikYskBi/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Christmas Karaoke & DJ Set",
+      "start": "2026-12-17T20:00:00.000Z",
+      "venue": "O’Sullivans Mandelieu - Festive Irish Pub",
+      "city": "Mandelieu",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhBCT-yBlwt/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "karaoke",
+        "electro",
+        "festif"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Entrée gratuite, karaoke de Noël et tombola de 200 € cash.",
+      "instagram": [
+        "osullivans_mandelieu"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-17T07:17:19.621Z",
