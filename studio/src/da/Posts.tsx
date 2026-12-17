@@ -11,7 +11,7 @@ import type {Soiree} from '../posts/Affiches';
 /** Mises en page des couvertures (19/11/2026, directeur : « tous les posts ont la même couverture (image + texte en bas),
  *  triste et monotone »). Même DA (photos de nuit, Bricolage, nuit/crème/corail, étiquette), cinq compositions qui tournent
  *  dans la grille : jamais la même deux fois de suite (src/photos.mjs, choisirMise). */
-export type Mise = 'bas' | 'haut' | 'cadre' | 'bandeau' | 'centre' | 'affiche';
+export type Mise = 'bas' | 'haut' | 'cadre' | 'bandeau' | 'centre' | 'affiche' | 'affiche-haut';
 // 17/12/2026 (directeur : grille « trop sombre et triste comme DA pour une app de soirée ») : mise « affiche » = la vraie affiche
 // de la soirée en héros, sur un fond fait de ses propres couleurs (affiche floutée) ; réservée aux couvertures qui ont des affiches.
 // Grille du profil Instagram (relevé sur capture du 20/11/2026) : vignettes en 3:4, nombre de vues en bas à gauche (≈ 10 % de
@@ -23,7 +23,7 @@ const BAS_GRILLE = 210;
 /** Couverture générique (carrousel, débat, bon plan, actu, couverture de reel). */
 export const Couverture: React.FC<{photo?: string; position?: string; rubrique: string; titre: string; sous?: string; fond?: 'photo' | 'creme' | 'nuit'; grand?: string; vignettes?: string[]; glisse?: boolean; options?: string[]; mise?: Mise}> = ({photo, position, rubrique, titre, sous, fond = 'photo', grand, vignettes, glisse, options, mise = 'bas'}) => {
   // Sans photo (bon plan sur fond crème) : la composition d'origine.
-  const m = (mise === 'affiche' ? (vignettes?.length ? 'affiche' : 'bas') : photo && fond !== 'creme' ? mise : 'bas') as Mise;
+  const m = (mise === 'affiche' || mise === 'affiche-haut' ? (vignettes?.length ? mise : 'bas') : photo && fond !== 'creme' ? mise : 'bas') as Mise;
   // 03/12/2026 (directeur : « met moi du crème aussi, ça fait respirer ») : la mise « cadre » est de nouveau posée sur le papier
   // crème (règle « grille toujours sombre » du 25/11 retirée : c'était une mauvaise lecture de sa remarque).
   const papier = fond === 'creme' || m === 'cadre';
@@ -35,17 +35,17 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   // 17/12/2026 (critique de la nouvelle DA) : le crème sur corail manquait de contraste (≈ 2,9:1) : sur l'aplat corail, le mot
   // mis en avant est en corail sur un surlignage encre.
   const accent = C.corail;
-  const accentFond = vif || m === 'affiche' ? C.nuit : undefined; // sur l'affiche, le corail se perdait dans les fonds orangés
+  const accentFond = vif || m === 'affiche' || m === 'affiche-haut' ? C.nuit : undefined; // sur l'affiche, le corail se perdait dans les fonds orangés
   const centre = m === 'centre';
   const debat = !!options?.length;
   const long = titre.length > 50; // question de débat sur 4 lignes : photo plus courte
   const hautCadre = debat ? (long ? 280 : 460) : 480; // hauteur de la photo encadrée
   const hautBandeau = debat ? (long ? 420 : 620) : 680; // hauteur de la photo du bandeau
   const vign = vignettes?.length ? vignettes.slice(0, 3) : [];
-  const affiche = m === 'affiche';
+  const affiche = m === 'affiche' || m === 'affiche-haut';
   // 17/12/2026 (critique) : la mise « affiche » alterne titre en bas et titre en haut (selon le titre), pour casser la structure
   // toujours identique de la grille ; « glisse → » retiré des couvertures (Instagram montre déjà l'icône du carrousel).
-  const afficheHaut = affiche && titre.length % 2 === 1;
+  const afficheHaut = m === 'affiche-haut'; // 17/12/2026 : mise à part (rotation de la grille), plus la parité du titre
   const petites = m === 'cadre' || m === 'bandeau';
   const pile = vign.length && !affiche ? (
     <div style={{display: 'flex', justifyContent: centre ? 'center' : 'flex-start', paddingLeft: 10}}>
@@ -56,7 +56,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   ) : null;
   const texte = (
     <>
-      <Etiquette style={{marginBottom: 26}} fond={papier || vif ? C.nuit : C.corail} couleur={papier || vif ? C.creme : C.nuit}>{rubrique}</Etiquette>
+      <Etiquette style={{marginBottom: 26}} fond={papier || vif || affiche ? C.nuit : C.corail} couleur={papier || vif || affiche ? C.creme : C.nuit}>{rubrique}</Etiquette>
       <Titre taille={titre.length > 34 ? 104 : 128} lignes={debat ? 4 : 3} couleur={encre} accent={accent} accentFond={accentFond} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
       {debat ? (
         <div style={{display: 'flex', flexDirection: 'column', gap: 14, marginTop: 30, textAlign: 'left'}}>
@@ -297,7 +297,7 @@ const MarqueReel: React.FC = () => (
   </div>
 );
 export const CouvertureReel: React.FC<{photo: string; position?: string; rubrique: string; titre: string; sous?: string; lecture?: boolean; mise?: Mise; marque?: boolean}> = ({photo, position, rubrique, titre, sous, lecture = true, mise: miseDemandee = 'bas', marque = true}) => {
-  const mise: Exclude<Mise, 'affiche'> = (miseDemandee === 'affiche' ? 'bas' : miseDemandee) as Exclude<Mise, 'affiche'>; // pas d'affiche sur un reel
+  const mise = (miseDemandee === 'affiche' || miseDemandee === 'affiche-haut' ? 'bas' : miseDemandee) as Exclude<Mise, 'affiche' | 'affiche-haut'>; // pas d'affiche sur un reel
   const papier = mise === 'cadre'; // 03/12/2026 (directeur) : du crème dans la grille, « ça fait respirer »
   const vif = mise === 'bandeau'; // 17/12/2026 (directeur : grille « trop sombre et triste ») : aplat corail, comme les posts
   const encre = papier || vif ? C.nuit : C.creme;

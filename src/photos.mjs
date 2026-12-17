@@ -110,7 +110,7 @@ export const LUMINEUSES = ['fetes-11', 'fetes-13', 'foule-1', 'foule-3', 'foule-
 export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, 'studio', 'public', 'decors', 'vraies')).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')).filter((f) => !TROP_SOMBRES.includes(f)); } catch { return []; } })();
 // 17/12/2026 : les carrousels de soirées tournent entre crème (« cadre »), corail (« bandeau ») et la vraie affiche en héros
 // (« affiche ») : plus aucune couverture de soirées sur fond noir.
-export const MISES_VRAIES = ['cadre', 'bandeau', 'affiche'];
+export const MISES_VRAIES = ['cadre', 'bandeau', 'affiche', 'affiche-haut'];
 export const FENETRE = 12;
 export const famille = (p) => String(p).replace(/-\d+$/, '');
 // Photos des dernières couvertures de la grille, la plus récente d'abord (historique.json : champ `photo`).
@@ -133,15 +133,27 @@ export function choisirPhoto(preferees, recentes, banque = BANQUE) {
 // longtemps, jamais une des MISE_FENETRE dernières. Les anciennes couvertures (sans champ `mise`) comptent comme « bas ».
 // 17/12/2026 (directeur : « continue à critiquer ») : « affiche » (vraie affiche en héros, couleurs de l'affiche) entre dans la
 // rotation de tous les formats et passe en premier ; sans affiche, la couverture retombe sur « bas » (studio/src/da/Posts.tsx).
-export const MISES = ['affiche', 'cadre', 'bandeau', 'bas', 'haut', 'centre'];
+export const MISES = ['affiche', 'affiche-haut', 'cadre', 'bandeau', 'bas', 'haut', 'centre'];
 export const MISE_FENETRE = 3;
 export function misesRecentes(historique, n = 12) {
   return historique.filter((h) => (h.photo || h.mise) && !h.hors_grille).slice(-n).reverse().map((h) => h.mise || 'bas');
 }
 // `eviter` : mise de la dernière publication du même créneau (03/12/2026 : « À réserver avant le sold out » sorti deux mardis de
 // suite avec la même photo ET la même mise en page : deux cases identiques dans la grille).
+// 17/12/2026 (critique de la nouvelle DA) : la rotation « la moins récente » donnait un cycle de 3 ou 6 sur une grille de
+// 3 colonnes, donc des colonnes entières de la même mise (crème toujours au milieu, une rangée entière sombre). Désormais :
+// jamais la même mise que la case de gauche ni celle du dessus (et, s'il y a assez de mises, aucune des 3 dernières),
+// jamais deux tons pareils côte à côte (clair, corail, couleur, sombre), puis la moins servie des 6 dernières cases.
+export const TON_MISE = { affiche: 'couleur', 'affiche-haut': 'couleur', cadre: 'clair', bandeau: 'corail', bas: 'sombre', haut: 'sombre', centre: 'sombre' };
 export function choisirMise(recentes, mises = MISES, eviter = null) {
   const age = (m) => { const i = recentes.indexOf(m); return i < 0 ? Infinity : i; };
-  const l = mises.filter((m) => m !== eviter);
-  return [...(l.length ? l : mises)].sort((a, b) => age(b) - age(a) || mises.indexOf(a) - mises.indexOf(b))[0];
+  const voisins = mises.length > 4 ? recentes.slice(0, MISE_FENETRE) : [recentes[0], recentes[2]];
+  let l = mises.filter((m) => m !== eviter && !voisins.includes(m));
+  const ton = TON_MISE[recentes[0]];
+  const autreTon = l.filter((m) => TON_MISE[m] !== ton);
+  if (autreTon.length) l = autreTon;
+  if (!l.length) l = mises.filter((m) => m !== eviter && m !== recentes[0]);
+  if (!l.length) l = mises;
+  const n = (m) => recentes.slice(0, 6).filter((x) => x === m).length;
+  return [...l].sort((a, b) => n(a) - n(b) || age(b) - age(a) || mises.indexOf(a) - mises.indexOf(b))[0];
 }

@@ -67,7 +67,7 @@ test('vraies photos : banque présente, crédits CC0, publication sans étiquett
   const cr = JSON.parse(readFileSync(new URL('../studio/public/decors/vraies/CREDITS.json', import.meta.url), 'utf8'));
   assert.ok(BANQUE_VRAIES.length >= 20);
   for (const b of BANQUE_VRAIES) assert.equal(cr[b]?.licence, 'CC0', `${b} : crédit CC0`);
-  assert.deepEqual(MISES_VRAIES, ['cadre', 'bandeau', 'affiche'], 'photos paysage : mises encadrées (nettes) ou affiche en héros (17/12/2026)');
+  assert.deepEqual(MISES_VRAIES, ['cadre', 'bandeau', 'affiche', 'affiche-haut'], 'photos paysage : mises encadrées (nettes) ou affiche en héros (17/12/2026)');
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
   assert.match(run, /VRAIE_COUV && pub\.ia == null \? \{ ia: false \}/);
 });

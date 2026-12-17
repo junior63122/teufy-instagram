@@ -51,7 +51,7 @@ test('mises en page : jamais la même deux fois de suite, toutes servent sur un 
   for (let i = 0; i < 15; i++) { const m = choisirMise(misesRecentes(hist)); suite.push(m); hist.push({ photo: 'x', mise: m }); }
   assert.notEqual(suite[0], 'bas');
   for (let i = 1; i < suite.length; i++) assert.ok(!suite.slice(Math.max(0, i - MISE_FENETRE), i).includes(suite[i]), suite.join(' '));
-  assert.deepEqual(new Set(suite.slice(0, MISES.length)), new Set(MISES));
+  assert.deepEqual(new Set(suite.slice(0, MISES.length + 2)), new Set(MISES)); // 17/12/2026 : tons alternés, cycle un peu plus long
 });
 
 test('mises en page : stories et posts hors grille ne comptent pas', () => {
