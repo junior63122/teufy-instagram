@@ -398,3 +398,19 @@ Décisions :
 - Guide retiré du dimanche : 3 posts forts par semaine (mercredi, jeudi, vendredi) + réel du samedi s'il est validé, comme en 2025.
 - Verrou : un guide ne part que si chaque adresse a une vraie photo du lieu et son type de cuisine.
 - Règle permanente « test des 15 000 personnes » (CLAUDE.md).
+
+## 17/12/2026 : réel du samedi 19/12 (vraies vidéos de soirée)
+
+Mesure du réel de la semaine précédente : le réel prêt pour le samedi 12/12 **n'a jamais été publié** (aucun post du 12 au 15/12,
+comité impossible à réunir), donc aucun compte touché à mesurer. Derniers réels en vraies vidéos mesurés (`apprentissage.json`) :
+- 28/11 : 1 251 comptes touchés, 5 j'aime, 1 enregistrement ;
+- 05/12 : 685 comptes touchés, 5 j'aime.
+Ces deux réels restent au-dessus des posts de la même période sauf les listes techno et petits prix (3 450 à 4 657 vues).
+
+Décisions :
+- Le montage du 12/12, jamais vu, part le samedi 19/12 (`media/posts-prets/2026-12-19-reel-samedi/`), en plus de la liste du
+  Nouvel An ; légende refaite avec 4 soirées du 19/12 confirmées sur leur source officielle (Bandol, Posada mexicaine, Xmasroc,
+  Stella Peel au Black Box).
+- Drive : plus assez de plans neufs de même qualité pour un nouveau montage (restent surtout des soirées en appartement, des plans
+  sombres ou avec bouteilles et gobelets ; 3 fichiers de plus de 10 Mo illisibles par le connecteur). Pour le samedi 26/12, il
+  faut de nouvelles vidéos de soirée dans le Drive.

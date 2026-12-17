@@ -35,6 +35,13 @@
       "raison": "Décision du comité marketing simulé du 17/12/2026 : dernière liste du Nouvel An le mercredi 30/12, à la place des petits prix ; plus de 10 jours après celle du 19/12.",
       "cree_le": "2026-12-17T12:00:00.000Z",
       "remplace": "post"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "pret",
+      "variante": "2026-12-19-reel-samedi",
+      "raison": "Réel du samedi en vraies vidéos de soirée (préparé le 10/12 pour le 12/12, jamais publié pendant les 4 jours sans post), légende refaite le 17/12 avec les soirées du 19/12 confirmées sur leur source officielle. En plus de la liste du Nouvel An du jour (2 publications au plus).",
+      "cree_le": "2026-12-17T14:30:00.000Z"
     }
   ],
   "jours": {
