@@ -7,6 +7,44 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com",
+      "name": "Gare Croisette – Karaoké Noël",
+      "start": "2026-12-17T18:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg4uPUAms1b/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/950131417_18038402120854803_4968139532705326470_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lVtYoI93ApgQ7kNvwHbTOGp&_nc_oc=Adq1yydMCXNa7hvFjorEGMNv4hN55fFHV5yLJIxWFpXKOKdhvsEKmfIFGbzvJYcweHs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=gMOFuq2VcVnnm5k5-uBFWg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWPk9fkI9cSDPtPzxoW3gRBarl-FgiQ_y9vikcsC2trZA&oe=6B25603A",
+      "price": 0,
+      "tags": [
+        "pop",
+        "karaoke",
+        "disco",
+        "afro",
+        "amapiano",
+        "afrobeats",
+        "stand‑up"
+      ],
+      "description": "Du 17 au 20 décembre, la Gare Croisette de Cannes te propose une programmation variée : soirée de Noël le jeudi 18h‑00h, stand‑up et club disco le vendredi, jeux de société et danse afro le samedi, puis Amapiano & Afrobeats jusqu’à l’aube. Entrée libre, ambiance festive et bonne humeur garantie pour les 17‑30 ans.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Événement de pré‑Noël, bonne interaction locale, 62 likes.",
+      "accroche": "Jeudi 17 / Cannes, karaoké de Noël et tournoi de fléchettes à la Gare Croisette.",
+      "instagram": [
+        "garecroisette"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/Dg4uPUAms1b/",
+      "lien_verifie": "https://www.instagram.com/p/Dg4uPUAms1b/",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "M’JIE EN FOLIE",
       "start": "2026-12-17T23:00:00.000Z",
@@ -764,34 +802,6 @@
       "buzz": 0.4,
       "buzz_raison": "Programme mixte, bonne visibilité locale, 62 likes sur le post.",
       "accroche": "Vendredi 18 / Cannes, stand‑up suivi d’une soirée disco funk.",
-      "instagram": [
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "lien_verifie": "https://www.instagram.com/p/Dg4uPUAms1b/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "name": "Gare Croisette – Karaoké Noël",
-      "start": "2026-12-17T18:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/950131417_18038402120854803_4968139532705326470_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lVtYoI93ApgQ7kNvwHbTOGp&_nc_oc=Adq1yydMCXNa7hvFjorEGMNv4hN55fFHV5yLJIxWFpXKOKdhvsEKmfIFGbzvJYcweHs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=gMOFuq2VcVnnm5k5-uBFWg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWPk9fkI9cSDPtPzxoW3gRBarl-FgiQ_y9vikcsC2trZA&oe=6B25603A",
-      "price": 0,
-      "tags": [
-        "pop",
-        "karaoke"
-      ],
-      "description": "Le jeudi 17 décembre, la Gare Croisette lance son karaoké de Noël dès 19h, suivi d’un tournoi de fléchettes jusqu’à 21h, puis blind test jusqu’à minuit. L’entrée est libre, avec un menu spécial camembert rôti toute la soirée. Ambiance festive pour les jeunes qui veulent chanter leurs classiques de Noël.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.4,
-      "buzz_raison": "Événement de pré‑Noël, bonne interaction locale, 62 likes.",
-      "accroche": "Jeudi 17 / Cannes, karaoké de Noël et tournoi de fléchettes à la Gare Croisette.",
       "instagram": [
         "garecroisette"
       ],
@@ -4726,6 +4736,6 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-17T07:17:19.621Z",
+  "maj_instagram": "2026-12-17T08:17:21.545Z",
   "echec_web": "2026-12-17T07:17:19.621Z"
 }

@@ -3553,7 +3553,7 @@
  "v2|15a2668e1102": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-14T22:23:25.677Z",
+  "le": "2026-12-17T08:18:17.741Z",
   "nom": "Coachellito & Le Blanchon Auron 1600 - Opening Edition",
   "lu": {
    "titre": "",
@@ -8537,7 +8537,7 @@
  "v2|cdd0f186c46d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-14T22:23:37.809Z",
+  "le": "2026-12-17T08:18:19.352Z",
   "nom": "Dj Set - Karl Zen K",
   "lu": {
    "titre": "",
@@ -11883,7 +11883,7 @@
  "v2|d6267dd8813d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T08:18:03.648Z",
+  "le": "2026-12-17T08:18:31.551Z",
   "nom": "LUZ CASAL",
   "lu": {
    "titre": "",
@@ -12177,7 +12177,7 @@
  "v2|d74350055a4b": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T01:26:38.983Z",
+  "le": "2026-12-17T08:19:23.347Z",
   "nom": "SUZANE",
   "lu": {
    "titre": "",
@@ -12327,5 +12327,55 @@
   "commun": [
    "folie"
   ]
+ },
+ "v2|72fda1adfa24": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-17T08:18:51.129Z",
+  "nom": "Laphigue – Sortie de résidence",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|b49abffa1a1a": {
+  "ok": true,
+  "le": "2026-12-17T08:19:40.250Z",
+  "nom": "Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G + Geiste – Auditions iNOUïS 2027",
+  "lu": {
+   "titre": "LES INOUI'S 2027",
+   "dates": [],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "catchy",
+   "peril",
+   "bruit",
+   "bleu",
+   "baby"
+  ]
+ },
+ "v2|f20cc29aff7d": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-17T08:20:14.719Z",
+  "nom": "Malted Milk",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
  }
 }
