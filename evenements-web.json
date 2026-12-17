@@ -4734,6 +4734,49 @@
         "osullivans_mandelieu"
       ],
       "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "New Years on the Beach",
+      "start": "2026-12-31T18:00:00.000Z",
+      "venue": "Club Sonore, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhBA4IXgjN7/",
+      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954438388_17921321256505737_907174545104451562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vOZek2Wlx9IQ7kNvwFfnZEh&_nc_oc=AdrGXHGLrxpEJN3pKtmwf_xLF_qLdNzVAGUtLUgVAIDyS-ePxrxbuqac441Eud9QQnQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=awqNbt4-T8mKsDzXl7meHA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXJqxdDMl4bPIQJ6fJxVeYhAf-t58TxlcfgHmqf5irBtg&oe=6B2996EC",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Réveillon sur la plage avec live & light, entrée réservée au 06 70 85 56 99",
+      "instagram": [
+        "clubsonore_frenchriviera"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Nawell Madani",
+      "start": "2027-01-23T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "http://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Spectacle d'humour, billets 29‑49 €, réservation sur Www Nikaia.fr",
+      "instagram": [
+        "palaisnikaia",
+        "www.nikaia"
+      ]
     }
   ],
   "maj_instagram": "2026-12-17T08:17:21.545Z",
