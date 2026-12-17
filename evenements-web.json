@@ -99,7 +99,8 @@
       "styles_web": true,
       "par_le_lieu": true,
       "images_autres": [
-        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320095_18104991872673284_9139512852481437710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0P_obtbW_NoQ7kNvwEfxR1C&_nc_oc=AdoV5_HxBfJ94WJQ4o1KPqCxtqBvRvVrAFxkcUiwiHHFwJ6RGaLE6SRBUGu7MWTyF-U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CLY_764VMWoQdEkKhjGawg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXtRXmMaHLA4GGPOBEER1WkhbbZUUCiuR_2FPVYNei8iA&oe=6B299204"
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320095_18104991872673284_9139512852481437710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0P_obtbW_NoQ7kNvwEfxR1C&_nc_oc=AdoV5_HxBfJ94WJQ4o1KPqCxtqBvRvVrAFxkcUiwiHHFwJ6RGaLE6SRBUGu7MWTyF-U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CLY_764VMWoQdEkKhjGawg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXtRXmMaHLA4GGPOBEER1WkhbbZUUCiuR_2FPVYNei8iA&oe=6B299204",
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958368097_18105029075673284_8770800113796482389_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XEp1se-zHIAQ7kNvwHQJTvK&_nc_oc=Adq_J4FDbV3PRvR00Y8ZqqHD8muhbueum2lWcrmy-z2XBlByMrI1ss_BVGov54VPnqM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=C7qRo_QD2lfuTLCwzKnl5w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXo0mehuKov_a4xtHTteI8stZx6-mNScm5qtGqqGhWdkw&oe=6B29BD60"
       ]
     },
     {
@@ -4790,6 +4791,31 @@
       ],
       "url_verifiee": "http://www.nikaia.fr",
       "lien_verifie": "http://www.nikaia.fr"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Stand‑up au Théâtre Francis‑Gag",
+      "start": "2026-12-18T19:00:00.000Z",
+      "venue": "Théâtre Francis‑Gag, Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhA9SPuNSjT/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320104_18137504615477208_5366284169244549043_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kx_A8WlVijgQ7kNvwGcFM56&_nc_oc=AdrCME9aVrGma_aSlhFc8i8wcXqaD3ivGzcvvWks_OgcER4TgrofiwRl305FktQ3cCM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=D_T5JiAuDHwu0C6PfZ6u_A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW8j0tSukfsCZW_QR6h7_U9nxFe_AkRv7Z4c8KAnXdTmw&oe=6B29B26C",
+      "price": null,
+      "tags": [
+        "humour",
+        "spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Stand‑up live avec Wilfried et Camille Lorente le 18 déc.",
+      "instagram": [
+        "unica_culture"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-17T13:19:27.968Z",
