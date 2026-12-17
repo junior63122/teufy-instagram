@@ -32,7 +32,10 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   // claires et colorées, et les voiles noirs des trois autres sont allégés.
   const vif = !papier && m === 'bandeau';
   const encre = papier || vif ? C.nuit : C.creme;
-  const accent = vif ? C.creme : C.corail;
+  // 17/12/2026 (critique de la nouvelle DA) : le crème sur corail manquait de contraste (≈ 2,9:1) : sur l'aplat corail, le mot
+  // mis en avant est en corail sur un surlignage encre.
+  const accent = C.corail;
+  const accentFond = vif || m === 'affiche' ? C.nuit : undefined; // sur l'affiche, le corail se perdait dans les fonds orangés
   const centre = m === 'centre';
   const debat = !!options?.length;
   const long = titre.length > 50; // question de débat sur 4 lignes : photo plus courte
@@ -51,7 +54,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   const texte = (
     <>
       <Etiquette style={{marginBottom: 26}} fond={papier || vif ? C.nuit : C.corail} couleur={papier || vif ? C.creme : C.nuit}>{rubrique}</Etiquette>
-      <Titre taille={titre.length > 34 ? 104 : 128} lignes={debat ? 4 : 3} couleur={encre} accent={accent} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
+      <Titre taille={titre.length > 34 ? 104 : 128} lignes={debat ? 4 : 3} couleur={encre} accent={accent} accentFond={accentFond} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
       {debat ? (
         <div style={{display: 'flex', flexDirection: 'column', gap: 14, marginTop: 30, textAlign: 'left'}}>
           {options!.slice(0, 2).map((o, i) => (
@@ -74,7 +77,10 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
       {affiche ? (
         <>
           <Img src={staticFile(vign[0])} style={{position: 'absolute', inset: -80, width: 'calc(100% + 160px)', height: 'calc(100% + 160px)', objectFit: 'cover', filter: 'blur(50px) saturate(1.6) brightness(1.05)'}} />
-          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.25) 0%, rgba(11,11,15,0) 30%, rgba(11,11,15,.15) 55%, rgba(11,11,15,.82) 82%, rgba(11,11,15,.9) 100%)'}} />
+          {/* 17/12/2026 (critique) : une affiche sombre donnait un fond sombre, et le bas redevenait noir. Voile coloré (corail vers
+              violet) pour réchauffer, et bas moins noir. */}
+          <AbsoluteFill style={{background: `linear-gradient(160deg, ${C.corail} 0%, #8B3DFF 100%)`, mixBlendMode: 'soft-light', opacity: 0.75}} />
+          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.2) 0%, rgba(11,11,15,0) 30%, rgba(11,11,15,.1) 55%, rgba(11,11,15,.6) 82%, rgba(11,11,15,.68) 100%)'}} />
           {vign.slice(1, 3).map((v, i) => (
             <Img key={v} src={staticFile(v)} style={{position: 'absolute', top: 190, [i ? 'right' : 'left']: 40, width: 300, height: 400, objectFit: 'cover', borderRadius: 12, border: `4px solid ${C.creme}`, transform: `rotate(${i ? 7 : -7}deg)`, boxShadow: '0 20px 50px rgba(0,0,0,.45)', opacity: 0.95}} />
           ))}
@@ -296,7 +302,7 @@ export const CouvertureReel: React.FC<{photo: string; position?: string; rubriqu
         {marque ? <MarqueReel /> : null}
         <Etiquette fond={papier || vif ? C.nuit : C.corail} couleur={papier || vif ? C.creme : C.nuit}>{rubrique}</Etiquette>
       </div>
-      <Titre taille={128} lignes={3} couleur={encre} accent={vif ? C.creme : C.corail} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
+      <Titre taille={128} lignes={3} couleur={encre} accent={C.corail} accentFond={vif ? C.nuit : undefined} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
       {sous ? <Ajuste max={36} lignes={2} interligne={1.25} style={{fontFamily: B, fontWeight: 500, color: encre, opacity: 0.85, marginTop: 22, textAlign: centre ? 'center' : 'left'}}>{sous}</Ajuste> : null}
     </>
   );

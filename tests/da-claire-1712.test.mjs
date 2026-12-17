@@ -37,3 +37,11 @@ test('plus de photo avec alcool en couverture, « affiche » en tête de la rota
   assert.ok(!AVEC_ALCOOL.includes(choisirPhoto(['terrasse', 'rire'], [])));
   assert.equal(MISES[0], 'affiche');
 });
+
+test('critique de la nouvelle DA : mot mis en avant lisible et jamais coupé', () => {
+  const charte = readFileSync(new URL('../studio/src/da/charte.tsx', import.meta.url), 'utf8');
+  assert.match(charte, /accentFond \? \{color: accent, background: accentFond/);
+  assert.match(charte, /replace\(\/ \/g, '\\u00a0'\)/);
+  assert.match(tsx, /const accentFond = vif \|\| m === 'affiche' \? C\.nuit : undefined;/);
+  assert.match(tsx, /mixBlendMode: 'soft-light'/);
+});
