@@ -600,7 +600,153 @@
     "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
     "Garder le 18/12 avec les soirées restantes",
     "Une seule grande liste finale le 29 ou 30/12, et d'autres sujets d'ici là"
-   ]
+   ],
+   "reponse": {
+    "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+    "motif": "En tant que Direction marketing, je privilégie la prudence : publier le 18/12 avec des soirées 'restes' (O'Sullivans, Monte-Carlo Bay) affaiblirait la marque et risquerait de ne pas passer le test des 15 000 personnes, car l'audience attend des têtes d'affiche pour le Nouvel An. En décalant au 19/12, on respecte strictement la règle des 10 jours du directeur (09/12 + 10 jours = 19/12) et on réintroduit les événements forts (Cerrone, Je Dis Techno) qui ont généré le plus d'engagement (portée 1279 sur la techno). La liste finale du 29/30/12 servira de rappel ultime pour les indécis, maximisant la conversion sans diluer l'impact des gros noms.",
+    "conditions": [
+     "Vérifier que les fiches sources des soirées du 09/12 (Cerrone, Je Dis Techno, etc.) sont à jour et que les affiches officielles sont disponibles en haute résolution pour le post du 19/12.",
+     "S'assurer que le post du 19/12 respecte la DA (couverture crème/corail, vraies affiches, pas de grille triste) et le test des 15 000 personnes.",
+     "Préparer le contenu intermédiaire (18/12, 20-28/12) avec des sujets variés (bon plans, guides, veille) pour éviter la fatigue éditoriale sans repasser les mêmes soirées.",
+     "Valider que la liste finale du 29/12 ou 30/12 ne contient aucune soirée déjà publiée depuis moins de 10 jours (vérifier les dates de publication des posts intermédiaires).",
+     "Confirmer que les prix et disponibilités des soirées majeures sont toujours exacts au moment de la publication finale."
+    ],
+    "votes": {
+     "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles": 17,
+     "Garder le 18/12 avec les soirées restantes": 0,
+     "Une seule grande liste finale le 29 ou 30/12, et d'autres sujets d'ici là": 1
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les performances récentes montrent une portée maximale lorsqu’on regroupe les meilleures soirées dans un créneau proche du Nouvel An ; décaler permet de respecter le délai de 10 jours et de maximiser l’impact du second pic le 29/30 12."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les performances récentes montrent une portée maximale autour de 1 200, donc regrouper les meilleures soirées en deux pics (19/12 puis fin décembre) maximise l'engagement tout en respectant la règle des 10 jours."
+     },
+     {
+      "id": "noah-sow",
+      "nom": "Noah Sow",
+      "poste": "Expert algorithmes",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Le report permet de respecter la règle des 10 jours, de réintégrer les soirées les plus fortes du 09/12 et d'optimiser la portée en profitant du pic d'engagement avant le réveillon."
+     },
+     {
+      "id": "samuel-chaouch",
+      "nom": "Samuel Chaouch",
+      "poste": "Expert contenus courts",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les soirées du 09/12 redeviennent disponibles à partir du 19/12 ; en décalant la première liste, on maximise la visibilité des événements les plus forts et on respecte la règle de 10 jours sans répétition."
+     },
+     {
+      "id": "elias-keita",
+      "nom": "Elias Keita",
+      "poste": "Expert algorithmes",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les soirées du 09/12 redeviennent disponibles à partir du 19/12, et une publication supplémentaire le 29/30/12 permet de capitaliser sur les meilleures soirées tout en respectant le délai de 10 jours."
+     },
+     {
+      "id": "malik-benali",
+      "nom": "Malik Benali",
+      "poste": "Expert offre et prix",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Cette stratégie respecte la règle des 10 jours, maximise la visibilité des soirées les plus fortes et permet de capter l’attention des 15 000 jeunes ciblés avant le Nouvel An."
+     },
+     {
+      "id": "moussa-chaouch",
+      "nom": "Moussa Chaouch",
+      "poste": "Expert partenariats",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les résultats montrent que les publications de fin d’année génèrent plus de portée lorsqu’elles sont espacées de 10 jours, et la liste du 18/12 ne peut pas être réutilisée avant le 19/12, donc un décalage optimise la visibilité et respecte la règle du directeur."
+     },
+     {
+      "id": "emma-bouzid",
+      "nom": "Emma Bouzid",
+      "poste": "Expert festivals",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les soirées du 09/12 ne peuvent être réaffichées qu’à partir du 19/12, donc décaler la première liste permet de respecter la règle des 10 jours tout en maximisant la visibilité des événements les plus forts avant le Nouvel An."
+     },
+     {
+      "id": "justine-bertrand",
+      "nom": "Justine Bertrand",
+      "poste": "Expert scène techno",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les résultats montrent que les premières listes attirent plus d'engagement; en décalant, on respecte la règle des 10 jours et on maximise la visibilité des soirées les plus fortes en fin de mois."
+     },
+     {
+      "id": "camille-ferrari",
+      "nom": "Camille Ferrari",
+      "poste": "Expert storytelling",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les soirées du 09/12 ne sont disponibles qu’à partir du 19/12, donc décaler la première liste permet de respecter la règle de 10 jours et d’optimiser la portée en réintroduisant les événements les plus forts dans une liste finale de fin d’année."
+     },
+     {
+      "id": "justine-caron",
+      "nom": "Justine Caron",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les listes de 9/12 et 16/12 ont déjà saturé les soirées les plus fortes ; décaler permet de respecter la règle des 10 jours tout en maximisant l’impact des soirées majeures dans une liste finale forte, ce qui optimise la portée et l’engagement."
+     },
+     {
+      "id": "quentin-rolland",
+      "nom": "Quentin Rolland",
+      "poste": "Expert buzz",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les premières listes génèrent plus d’engagement ; en décalant, on respecte la règle du directeur et on maximise l’impact de la dernière grande liste avant le Nouvel An."
+     },
+     {
+      "id": "mia-hamdi",
+      "nom": "Mia Hamdi",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que le format 'incontournables' génère l'engagement le plus fort (1279 de portée le 04/12), donc on ne dilue pas les têtes d'affiche du 09/12 dans une liste moyenne du 18/12. On décale pour publier les meilleures soirées le 19/12, ce qui respecte la règle des 10 jours et maximise l'impact commercial avant les fêtes."
+     },
+     {
+      "id": "imane-pereira",
+      "nom": "Imane Pereira",
+      "poste": "Expert recherche Google",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les listes thématiques fortes (techno) explosent en portée, tandis que les listes génériques stagnent ; décaler au 19/12 permet de réintégrer les têtes d'affiche (Cerrone, Je Dis Techno) pour maximiser l'engagement, et une seconde vague le 29/12 capte les derniers indécis sans diluer le message."
+     },
+     {
+      "id": "moussa-ba",
+      "nom": "Moussa Ba",
+      "poste": "Expert notifications",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que la liste techno du 04/12 a explosé (1279 portée, 32 partages) grâce aux gros noms, donc il faut absolument réintégrer Cerrone et les autres têtes d'affiche le 19/12. Publier le 18/12 avec des restes serait un suicide pour l'engagement, on cale la liste finale le 29/12 pour maximiser le buzz."
+     },
+     {
+      "id": "assia-chevalier",
+      "nom": "Assia Chevalier",
+      "poste": "Attaché de presse",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent qu'un post de liste a une durée de vie limitée (pic le 04/12, retombée rapide), donc rouler sur les mêmes soirées faibles le 18/12 serait un suicide éditorial. On décale pour aligner le pic d'engagement avec le retour des grosses têtes d'affiche le 19/12, et on sécurise un dernier coup de massue le 30/12 pour capter les derniers indécis."
+     },
+     {
+      "id": "leila-romano",
+      "nom": "Leïla Romano",
+      "poste": "Rédacteur légendes",
+      "choix": "Une seule grande liste finale le 29 ou 30/12, et d'autres sujets d'ici là",
+      "argument": "Les données montrent que les listes thématiques fortes (techno) performent très bien, donc il faut maximiser l'impact en regroupant les soirées majeures (Cerrone, etc.) dans une seule publication finale le 29/12 pour créer un pic d'engagement, plutôt que de diluer l'attention avec des listes intermédiaires faibles qui risquent de saturer l'audience."
+     },
+     {
+      "id": "raphael-benali",
+      "nom": "Raphaël Benali",
+      "poste": "Data analyst",
+      "choix": "Décaler la liste du vendredi 18/12 au samedi 19/12 ou au lundi 21/12, puis une dernière liste le 29 ou 30/12 avec les plus fortes de nouveau possibles",
+      "argument": "Les données montrent que les listes de genre (techno) performent bien mieux que les listes commerciales, donc on ne dilue pas l'impact avec des soirées faibles le 18/12. On décale pour regrouper les plus grosses soirées dans une seule liste finale de fin décembre, ce qui maximise la rétention et respecte la règle des 10 jours."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-17"
+   }
   }
  ]
 }
