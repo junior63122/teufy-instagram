@@ -1,0 +1,215 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-17T01:27:04.030Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune image ni vidéo alors que le format \"planning\" exige une visibilité visuelle forte (photos de foule ou captures d'écran de l'appli) pour capter l'attention de la cible 17‑30 ans.",
+     "La légende se limite à un tableau JSON incompréhensible pour les utilisateurs Instagram ; elle ne respecte pas le principe de titre clair et d'accroche qui doit refléter le contenu (ex. \"Planning techno de la semaine\").",
+     "Aucun élément de preuve (affiche officielle, vraie photo) n'est présent, ce qui contrevient aux règles de Teufy qui interdisent les contenus génériques ou non vérifiés."
+    ],
+    "risque": "Faible engagement et non‑conformité aux exigences de visibilité et de véracité, pouvant entraîner une perte de crédibilité auprès des 15 000 jeunes ciblés.",
+    "amelioration": "Intégrer une vraie image d'affiche ou une capture d'écran de l'application montrant le planning, reformuler la légende en texte lisible avec les jours et les types d'événements, et ajouter les hashtags pertinents ainsi que le tag du compte vérifié @teufy_official."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : le planning ne cible pas un public suffisamment large pour être pertinent, et il manque de visuels concrets (affiches, photos officielles) ; sans image, le contenu est trop abstrait pour susciter l’engagement.",
+     "La légende contient des variantes « petits-prix » et « tekno » qui ne sont pas présentes dans la fiche officielle des soirées, ce qui viole la règle d’authenticité et peut induire en erreur.",
+     "Le format « planning » sans images (nb_images = 0) ne respecte pas la DA du flux qui exige des couvertures de grille et des mises en page dynamiques ; un planning vide ne crée pas de valeur visuelle pour l’audience."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à l’absence de visuels et à la non-conformité aux données officielles.",
+    "amelioration": "Créer un carousel de 5 images, chacune présentant une soirée avec son affiche officielle, son titre, date, lieu et prix, en respectant la règle des 10 jours entre publications et en ajoutant un appel à l’action clair (ex. « Réservez maintenant »)."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format \"planning\" est trop générique et ne respecte pas la règle de ne pas publier un même événement avant 10 jours ; plusieurs soirées du même type sont déjà présentes dans les résultats récents.",
+     "La légende contient des variantes de techno et de commercial sans photos officielles ni titres complets, ce qui viole la règle de ne pas afficher de nom seul sur une photo d'ambiance.",
+     "Il n’y a aucune image ni vidéo, donc le post ne respecte pas la politique de visuels (affiche officielle, vraie photo)."
+    ],
+    "risque": "Perte de crédibilité et possible sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Créer un carousel de 5 images avec les affiches officielles des soirées du jour, ajouter un titre clair, taguer les comptes vérifiés des organisateurs, et s’assurer que chaque événement n’a pas été publié dans les 10 derniers jours."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende contient 15 entrées pour le même jour (jour 3) sans image ni vidéo, ce qui viole la règle de 10 jours entre publications d’une même soirée et crée un contenu trop dense pour le fil.",
+     "Les variantes « petits-prix » et « techno » sont mentionnées sans source de soirée correspondante, ce qui enfreint la règle d’authenticité (pas d’inventaire).",
+     "Le post ne respecte pas la contrainte de montrer un visuel officiel (affiche ou photo) pour chaque soirée, pourtant la légende l’implique.",
+     ""
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté 25-30 ans et risque de désengagement si le contenu est perçu comme spam.",
+    "amelioration": "Réorganiser la légende en un carousel de 5 images, chacune présentant une soirée unique avec son affiche officielle, son date, son prix et son genre. Supprimer les entrées sans source et limiter à une seule soirée par jour. Respecter le délai de 10 jours avant de republier une même soirée."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "amelioration": "Supprimer le bloc 'petits-prix' du mercredi (trop de répétition, risque de saturation) et remplacer le jeudi par une mixité techno/trance pour capter les deux cibles, en s'assurant que chaque case affiche l'artiste principal et le lieu pour passer le test des 15 000.",
+    "arguments": [
+     "Le format planning sans image (nb_images: 0) est un suicide éditorial : sans visuel d'ambiance ou d'affiche, on viole la règle de montrer le sujet en vrai et on ne passe pas le test des 15 000 personnes qui attendent du visuel.",
+     "La légende est un déballage technique illisible ('jour:3, rang:1...') qui ne dit rien au lecteur, contrairement à un post qui met en avant les artistes et les lieux concrets.",
+     "On recadre sur du 'commercial' et du 'tekno' sans preuve de la vitalité de ces soirées spécifiques, alors que les résultats récents montrent que la techno (1279 portées) fonctionne mieux que les formats génériques comme le 'bonplan' (277 portées)."
+    ],
+    "note": 2,
+    "risque": "Déchiffrement immédiat par l'algorithme et par la communauté pour manque de contenu visuel et de valeur ajoutée, ce qui fait chuter l'engagement et la crédibilité de la marque.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Supprimer la légende JSON brute et la remplacer par un texte court et percutant type 'Le top 3 du week-end, sans chichi. Lien en bio pour réserver avant que ce soit complet.'",
+    "arguments": [
+     "La légende est un code JSON illisible, ce qui est inacceptable pour un post public et détruit la crédibilité de la marque.",
+     "Aucune image n'est fournie (nb_images: 0), ce qui viole la règle de montrer le sujet en vrai et rend le post invisible et non engageant.",
+     "Le format planning sans visuel ni texte clair ne passe pas le test des 15 000 personnes : ça ne donne aucune envie et ça fait amateur."
+    ],
+    "note": 1,
+    "risque": "Image de marque catastrophique et zéro engagement, le post sera ignoré ou signalé pour contenu incohérent.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Remplacer le titre par 'Le planning de la semaine (12-14 déc)' et intégrer les 15 soirées dans un carrousel de 5 slides (3 par jour) avec les noms des artistes et les prix, en respectant la DA Teufy.",
+    "arguments": [
+     "nb_images à 0 est un suicide éditorial : sans visuel, le post n'existe pas sur le feed, il ne passe pas le test des 15 000 personnes qui scrollent rapidement.",
+     "Le format 'planning' sans images est illisible et non engageant, contrairement aux formats 'incontournables' ou 'bonplan' qui ont déjà prouvé leur efficacité avec des visuels clairs.",
+     "La légende est un dump JSON brut, ce qui est inacceptable pour un post public ; il faut une structure lisible avec les noms des soirées, les lieux et les prix."
+    ],
+    "note": 2,
+    "risque": "Le post sera invisible, génère zéro engagement et abîme la crédibilité du compte en montrant une erreur technique ou un manque de soin.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer le format planning vide par un carrousel 'Top 3 soirées de la semaine' avec les vraies affiches officielles des 3 événements les plus forts (ex: 1 techno, 1 commercial, 1 bon plan) pour maximiser les enregistrements.",
+    "arguments": [
+     "nb_images à 0 est inacceptable : un planning sans visuel ne génère aucune portée organique et viole la règle de montrer le sujet en vrai.",
+     "La légende JSON brute est illisible et non conforme à la DA : il faut un titre accrocheur et une structure claire pour les 15 000 jeunes ciblés.",
+     "Les résultats récents montrent que les formats 'incontournables' avec vraies photos (portée 1279, 32 partages) performent 4x mieux que les formats statiques ou vides."
+    ],
+    "note": 2,
+    "risque": "Publication d'un post vide ou illisible qui détruit la crédibilité de la grille et la confiance des abonnés, avec un risque de baisse d'engagement sur les posts suivants.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "argument": "La légende est un code JSON illisible, ce qui est inacceptable pour un post public et détruit la crédibilité de la marque.",
+    "id": "paul-bertrand",
+    "repond_a": "dylan-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La légende contient des variantes « petits-prix » et « tekno » qui ne sont pas présentes dans la fiche officielle des soirées, ce qui viole la règle d'authenticité et peut induire en erreur.",
+    "id": "emma-pereira",
+    "repond_a": "lilou-mercier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Le format planning sans image (nb_images: 0) est un suicide éditorial : sans visuel d'ambiance ou d'affiche, on viole la règle de montrer le sujet en vrai et on ne passe pas le test des 15 000 personnes qui attendent du visuel.",
+    "id": "amira-ricci",
+    "repond_a": "nassim-giraud",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "La légende contient 15 entrées pour le même jour (jour 3) sans image ni vidéo, ce qui viole la règle de 10 jours entre publications d’une même soirée et crée un contenu trop dense pour le fil.",
+    "id": "enzo-conti",
+    "repond_a": "margaux-mendy",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "On recadre sur du 'commercial' et du 'tekno' sans preuve de la vitalité de ces soirées spécifiques, alors que les résultats récents montrent que la techno (1279 portées) fonctionne mieux que les formats génériques comme le 'bonplan' (277 portées).",
+    "id": "lilou-mercier",
+    "repond_a": "emma-pereira",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "Aucune image n'est fournie (nb_images: 0), ce qui viole la règle de montrer le sujet en vrai et rend le post invisible et non engageant.",
+    "id": "dylan-barbier",
+    "repond_a": "paul-bertrand",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "nb_images à 0 est un suicide éditorial : sans visuel, le post n'existe pas sur le feed, il ne passe pas le test des 15 000 personnes qui scrollent rapidement.",
+    "id": "nassim-giraud",
+    "repond_a": "dylan-barbier",
+    "vote_final": "refuser"
+   },
+   {
+    "argument": "nb_images à 0 est inacceptable : un planning sans visuel ne génère aucune portée organique et viole la règle de montrer le sujet en vrai.",
+    "id": "margaux-mendy",
+    "repond_a": "amira-ricci",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "paul-bertrand",
+    "emma-pereira",
+    "amira-ricci",
+    "enzo-conti",
+    "lilou-mercier",
+    "dylan-barbier"
+   ]
+  }
+ }
+]

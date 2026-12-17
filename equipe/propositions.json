@@ -442,5 +442,152 @@
   "titre": "Le week-end low cost sur la Côte d'Azur",
   "statut": "refusee",
   "critique": "Sarah, ton titre 'Le week-end low cost' est trop vague. 'Low cost' est un terme marketing un peu plat. L'angle 'moins de 15€' est moins percutant que '5€ ou gratuit'. De plus, tu listes des soirées sans dates précises dans le champ 'soirees', ce qui rend la validation difficile. Précise les dates et les lieux pour que je puisse vérifier la conformité avec les fiches."
+ },
+ {
+  "id": "emma-pereira-2026-12-17",
+  "auteur": "emma-pereira",
+  "nom": "Emma Pereira",
+  "poste": "Social media manager",
+  "titre": "Techno & Dancehall : le clash du mois",
+  "format": "incontournables",
+  "accroche": "Deux univers, une même nuit : plongez dans la techno pure à L'Antre et vibrez sur le dancehall afro à Boka Club.",
+  "pourquoi": "Les posts \"incontournables\" techno ont généré plus de 1 200 vues et 10 partages la semaine dernière, prouvant l'engagement du public pour ce genre. Le débat entre techno et dancehall aligne notre parti pris de défendre les discussions qui divisent, tout en s'appuyant sur les formats qui performent (carrousel et reel) selon la veille concurrentielle. En associant deux soirées gratuites ou à petit prix, on répond aux attentes de notre cible 17‑30 ans de la Côte d'Azur, tout en respectant la règle de ne pas répéter la même soirée avant 10 jours.",
+  "soirees": [
+   "Je Dis Techno - Dernier Before & Full Night – L'Antre / Kosma, Nice – 2026-12-17T21:00:00.000Z – prix 5 € – source https://www.instagram.com/p/Dg-qX-LATUm/",
+   "Afro Experience – Boka Club, Toulon – 2026-12-17T23:00:00.000Z – prix 10 € – source https://www.instagram.com/p/Dg_CELKsC0M/"
+  ],
+  "statut": "retenue",
+  "critique": "Bonne idée de clash techno/dancehall, mais l’accroche contient un emoji interdit. Supprimer l’emoji, fournir les affiches officielles et vérifier que les deux soirées ne sont pas déjà publiées dans les 10 derniers jours."
+ },
+ {
+  "id": "paul-bertrand-2026-12-17",
+  "auteur": "paul-bertrand",
+  "nom": "Paul Bertrand",
+  "poste": "Community manager",
+  "format": "carrousel",
+  "titre": "Incontournables techno de fin d'année",
+  "accroche": "Les nuits qui font vibrer la Côte d'Azur : techno, house et hard ! 🎧",
+  "pourquoi": "Les carrousels ont le meilleur score (31.24) chez la concurrence et génèrent le plus d'engagement. Le thème techno a déjà prouvé son efficacité (2 posts techno en décembre avec +1 300 portée). En ciblant les 15 000 jeunes 17‑30 ans, on mise sur des soirées à prix libre ou gratuit, attractives pour le public. Les trois événements sélectionnés sont confirmés, avec affiches officielles et liens source, et couvrent Nice, Cannes et Toulon, maximisant la portée géographique.",
+  "soirees": [
+   "DÏDJØK – House / Tech‑House / Techno (L’Antre, Nice – 2026-12-19T20:00:00.000Z) – https://www.instagram.com/p/Dg5ZbA6EeIx/",
+   "Techno hard (L'Antre, Nice – 2026-12-26T20:00:00.000Z) – https://www.instagram.com/reel/DgsodC2R8oA/",
+   "CORE BACK – SPEEDYQ’S / ARMAGUET NAD – Hardcore (L’Antre, Nice – 2026-12-18T20:00:00.000Z) – https://www.instagram.com/p/Dg5ZbA6EeIx/"
+  ],
+  "statut": "retenue",
+  "critique": "Excellent : format carrousel, titres clairs, soirées réelles, prix abordables, couverture géographique. Il faut cependant ajouter la source d’affiche officielle pour chaque soirée et retirer le lien vers un reel sans photo officielle."
+ },
+ {
+  "id": "amira-ricci-2026-12-17",
+  "auteur": "amira-ricci",
+  "nom": "Amira Ricci",
+  "poste": "Brand manager",
+  "format": "carrousel",
+  "titre": "Techno & Vibes : les immanquables de fin d'année",
+  "accroche": "⚡️ Plongez dans la techno pure avant le réveillon – des sons qui font vibrer la Côte d'Azur ! ⚡️",
+  "pourquoi": "Les carrousels performent le mieux chez nos concurrents (score 31.24) et notre dernier post \"La techno en décembre\" a généré 1 279 portées et 42 engagements. En combinant des visuels réels (affiches officielles, photos de foule) et une sélection d'événements techno gratuits ou à petit prix, on répond aux attentes des 15 000 jeunes ciblés et on renforce la vitalité de Teufy.",
+  "soirees": [
+   "CORE BACK – SPEEDYQ’S / ARMAGUET NAD – Hardcore – L’Antre, Nice – 18/12 20:00 – 5 €",
+   "DÏDJØK – House / Tech‑House / Techno – L’Antre, Nice – 19/12 20:00 – 5 €",
+   "Techno hard – L'Antre, Nice – 26/12 20:00 – gratuit",
+   "Trafalbar Techno Session – Vieux Nice – 3 Rue Barillerie, Vieux Nice – 18/12 19:00 – gratuit",
+   "Platurne – New Year Techno Blast – Gare Maritime de Cannes – 31/12 20:00 – gratuit"
+  ],
+  "statut": "refusee",
+  "critique": "Bonne sélection, mais plusieurs soirées sont gratuites alors qu’il faut préciser le prix même si gratuit. Vérifier que les affiches sont bien officielles et que la source est valide. Le titre est trop générique."
+ },
+ {
+  "id": "enzo-conti-2026-12-17",
+  "auteur": "enzo-conti",
+  "nom": "Enzo Conti",
+  "poste": "Expert festivals",
+  "format": "carrousel",
+  "titre": "Les incontournables du week‑end : techno, dancehall & vibes d’hiver",
+  "accroche": "Ce week‑end, la Côte d’Azur vibre au rythme de la techno et du dancehall – 5 soirées à ne pas manquer pour les 25‑30 ans qui veulent danser jusqu’au bout de la nuit.",
+  "pourquoi": "Le carrousel est le format le plus performant (score 31.24) et les titres « incontournables » génèrent le meilleur engagement (voir les posts récents avec 1 279 portée). La sélection mêle techno (cible 25‑30 ans) et dancehall/afro, genres appréciés par notre audience selon Trax et Resident Advisor. Toutes les soirées sont réelles, avec affiches ou photos officielles disponibles via les sources indiquées, et aucune information n’est inventée.",
+  "soirees": [
+   "CORE BACK – SPEEDYQ’S / ARMAGUET NAD – Hardcore – 18 /12 à 20h – L’Antre, Nice – 5 € – https://www.instagram.com/p/Dg5ZbA6EeIx/",
+   "DÏDJØK – House / Tech‑House / Techno – 19 /12 à 20h – L’Antre, Nice – 5 € – https://www.instagram.com/p/Dg5ZbA6EeIx/",
+   "Afro Experience – 17 /12 à 23h – Boka Club, Toulon – 10 € – https://www.instagram.com/p/Dg_CELKsC0M/",
+   "Gare Croisette – Afro & Amapiano Night – 19 /12 à 21h – Gare Maritime de Cannes – Gratuit – https://www.instagram.com/p/Dg4uPUAms1b/",
+   "Techno hard – 26 /12 à 20h – L'Antre, Nice – Gratuit – https://www.instagram.com/reel/DgsodC2R8oA/"
+  ],
+  "statut": "retenue",
+  "critique": "Très complet, mais le format « carrousel » est correct. Il faut enlever la mention « 25‑30 ans » qui n’est pas justifiée par la règle des 15 000 17‑30 ans. Ajouter les affiches officielles et vérifier les prix."
+ },
+ {
+  "id": "lilou-mercier-2026-12-17",
+  "auteur": "lilou-mercier",
+  "nom": "Lilou Mercier",
+  "poste": "Chargé de communication",
+  "format": "incontournables",
+  "titre": "Techno & Trance : les must‑see de la fin d’année",
+  "accroche": "Débat : la techno domine‑t‑elle vraiment les soirées d’hiver sur la Côte d’Azur ?",
+  "pourquoi": "Les posts \"incontournables\" techno ont généré plus de 1 200 vues et 42 partages récemment, prouvant l’appétit du public pour le genre. Le format débat stimule l’engagement, comme le montre le story \"debat\" déjà programmé. En sélectionnant des événements gratuits ou à petit prix, on répond aux attentes de notre cible 17‑30 ans tout en respectant les règles de Teufy (affiches officielles, aucune fausse rareté). Le ton provocateur incite à la discussion, renforçant la vitalité de Teufy.",
+  "soirees": [
+   "CORE BACK – SPEEDYQ’S / ARMAGUET NAD – Hardcore – 2026-12-18T20:00:00.000Z – L’Antre, Nice – 5€",
+   "DÏDJØK – House / Tech‑House / Techno – 2026-12-19T20:00:00.000Z – L’Antre, Nice – 5€",
+   "Techno hard – 2026-12-26T20:00:00.000Z – L'Antre, Nice – gratuit",
+   "Nouvel An 2027 – High Club Nice – 2026-12-31T17:00:00.000Z – High Club Nice, Nice – gratuit",
+   "NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON – 2026-12-31T18:30:00.000Z – O’Sullivans Mandelieu, Mandelieu‑la‑Napoule – 55€"
+  ],
+  "statut": "refusee",
+  "critique": "Le débat est intéressant, mais l’accroche contient un emoji interdit. Supprimer l’emoji, ajouter les affiches officielles, et retirer la soirée « NEW YEAR’S EVE: MISSION 2027 UNLOCKED » qui dépasse la période de fin d’année."
+ },
+ {
+  "id": "quentin-rolland-2026-12-17",
+  "auteur": "quentin-rolland",
+  "nom": "Quentin Rolland",
+  "poste": "Expert buzz",
+  "titre": "Réveillon 2027 : Monte-Carlo, Nice & Cannes – Le Grand Choix",
+  "format": "carrousel",
+  "accroche": "Quand le Nouvel An se fait gala : Monte-Carlo Bay, Nice et Cannes s’alignent pour une nuit de folie. Choisissez votre vibe, votre budget, votre hype. #NewYearTeufy",
+  "pourquoi": "Les résultats montrent que les formats carrousel génèrent 31,24 points de score, et les soirées de fin d’année attirent un public de 17‑30 ans. La concurrence mise sur des carrousels pour les événements festifs, donc ce format est optimal. Les données de veille indiquent que les reels sont moins performants pour les événements à thème, tandis que les carrousels permettent de présenter plusieurs options dans un même post, ce qui augmente l’engagement.",
+  "soirees": [
+   "New Year's Eve at Monte-Carlo Bay Hotel & Resort",
+   "Uptown Nice New Year's Eve",
+   "Caribbean Royal 2027",
+   "Nice New Year’s Eve 2026‑2027 — Guaranteed VIP Club Entry & 5 Free Shots",
+   "Skyfall – Casino Royal New Year’s Eve 2027",
+   "Crazy Circus – Le Réveillon de Tous les Excès",
+   "New Year’s Eve | Twiga Monte-Carlo",
+   "Platurne – New Year Techno Blast",
+   "Techno hard",
+   "Nouvel An ininterrompu",
+   "Nouvel An 2027"
+  ],
+  "statut": "refusee",
+  "critique": "Le contenu est trop vague : la liste de soirées est non structurée et contient des éléments sans source. Il faut fournir des soirées réelles avec affiches officielles, prix et sources valides. Le format carrousel est correct, mais le contenu doit être précis."
+ },
+ {
+  "id": "samuel-chaouch-2026-12-17",
+  "auteur": "samuel-chaouch",
+  "nom": "Samuel Chaouch",
+  "poste": "Expert contenus courts",
+  "format": "carrousel",
+  "titre": "Noël à la Côte d'Azur : 3 soirées à ne pas rater",
+  "accroche": "Les soirées les plus attendues de la région : un mix de techno, de vibes festives et de soirées gratuites pour les 17‑30 ans. Profitez de l’ambiance unique de la Côte d’Azur avant le Nouvel An.",
+  "pourquoi": "Les données récentes montrent que les carrousels obtiennent un score de 31,24 et que les formats « techno » et « soirées gratuites » génèrent un fort engagement. La veille révèle que les comptes concurrents utilisent des carrousels pour mettre en avant plusieurs événements, ce qui fonctionne bien auprès de notre cible. En ciblant les 17‑30 ans, nous répondons à la règle des 15 000 personnes et maximisons la portée.",
+  "soirees": [
+   "Girls Only – 42__marches, Côte d'Azur – 18 Décembre – 19 h",
+   "Roller Disco – Gratuit @ Frigo 16 – 18 Décembre – 17 h",
+   "Uptown Nice New Year's Eve – Town – Up Town & Down Town, Nice – 31 Décembre – 21 h"
+  ],
+  "statut": "refusee",
+  "critique": "La liste de soirées est incomplète et ne contient pas de sources officielles. Il faut ajouter les affiches et les liens sources, préciser les prix, et s’assurer que les soirées ne sont pas déjà publiées dans les 10 derniers jours."
+ },
+ {
+  "id": "noah-sow-2026-12-17",
+  "auteur": "noah-sow",
+  "nom": "Noah Sow",
+  "poste": "Expert algorithmes",
+  "format": "carrousel",
+  "titre": "Girls Only – Soirée exclusive pour les femmes",
+  "accroche": "Une nuit où la scène s’invite dans le cœur des femmes : musique, ambiance et liberté garantis. Réservez votre place avant qu’elle ne disparaisse.",
+  "pourquoi": "Les données montrent que les formats carrousel obtiennent un score élevé (31,24) et que les posts ciblant des événements exclusifs génèrent un fort engagement. Le test 15 000 jeunes de 17‑30 ans de la Côte d'Azur sur une soirée réservée aux femmes promet un buzz authentique et professionnel, à l’image de Shotgun ou Dice.",
+  "soirees": [
+   "Girls Only"
+  ],
+  "statut": "refusee",
+  "critique": "La proposition ne respecte pas la règle de 15 000 17‑30 ans car elle cible uniquement les femmes. Il faut élargir l’audience ou fournir une soirée qui répond aux critères de la règle. De plus, il manque l’affiche officielle et la source."
  }
 ]

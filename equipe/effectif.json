@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-16T18:20:40.717Z",
-   "comites": 13
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 14
   },
   {
    "id": "margaux-mendy",
@@ -194,8 +194,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-16T18:20:40.717Z",
-   "comites": 13
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 14
   },
   {
    "id": "florian-benali",
@@ -874,9 +874,20 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-retenue",
+     "texte": "Techno & Dancehall : le clash du mois : Bonne idée de clash techno/dancehall, mais l’accroche contient un emoji interdit. Supprimer l’emoji, fournir les affiches officielles et vérifier que les deux soirées ne sont pas déjà publiées dans les 10 derniers jours.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 1
   },
   {
    "id": "paul-bertrand",
@@ -903,9 +914,20 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-retenue",
+     "texte": "Incontournables techno de fin d'année : Excellent : format carrousel, titres clairs, soirées réelles, prix abordables, couverture géographique. Il faut cependant ajouter la source d’affiche officielle pour chaque soirée et retirer le lien vers un reel sans photo officielle.",
+     "points": 5
+    }
+   ],
+   "propositions": 1,
+   "retenues": 1,
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 1
   },
   {
    "id": "yanis-bouzid",
@@ -966,7 +988,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-refusee",
+     "texte": "Girls Only – Soirée exclusive pour les femmes : La proposition ne respecte pas la règle de 15 000 17‑30 ans car elle cible uniquement les femmes. Il faut élargir l’audience ou fournir une soirée qui répond aux critères de la règle. De plus, il manque l’affiche officielle et la source.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "mehdi-arnaud",
@@ -1611,7 +1642,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-refusee",
+     "texte": "Noël à la Côte d'Azur : 3 soirées à ne pas rater : La liste de soirées est incomplète et ne contient pas de sources officielles. Il faut ajouter les affiches et les liens sources, préciser les prix, et s’assurer que les soirées ne sont pas déjà publiées dans les 10 derniers jours.",
+     "points": 0
+    }
+   ],
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "mehdi-saidi",
@@ -1932,10 +1972,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-refusee",
+     "texte": "Techno & Vibes : les immanquables de fin d'année : Bonne sélection, mais plusieurs soirées sont gratuites alors qu’il faut préciser le prix même si gratuit. Vérifier que les affiches sont bien officielles et que la source est valide. Le titre est trop générique.",
+     "points": 0
+    }
+   ],
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 2,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "inaya-esposito",
@@ -2793,11 +2842,25 @@
     "Tsugi"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 58,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-15T21:08:04.182Z",
-   "comites": 1
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables du week‑end : techno, dancehall & vibes d’hiver : Très complet, mais le format « carrousel » est correct. Il faut enlever la mention « 25‑30 ans » qui n’est pas justifiée par la règle des 15 000 17‑30 ans. Ajouter les affiches officielles et vérifier les prix.",
+     "points": 5
+    },
+    {
+     "le": "2026-12-17",
+     "quoi": "revue du fonctionnement : point retenu"
+    }
+   ],
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 2,
+   "propositions": 1,
+   "retenues": 1,
+   "derniere_revue_fonctionnement": "2026-12-17"
   },
   {
    "id": "anais-vidal",
@@ -4030,8 +4093,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-16T14:59:24.529Z",
-   "comites": 2,
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 3,
    "semaines_80": 0
   },
   {
@@ -4196,10 +4259,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-refusee",
+     "texte": "Réveillon 2027 : Monte-Carlo, Nice & Cannes – Le Grand Choix : Le contenu est trop vague : la liste de soirées est non structurée et contient des éléments sans source. Il faut fournir des soirées réelles avec affiches officielles, prix et sources valides. Le format carrousel est correct, mais le contenu doit être précis.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-16T14:59:24.529Z",
    "comites": 2,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "dylan-lemoine",
@@ -4826,10 +4898,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "proposition-refusee",
+     "texte": "Techno & Trance : les must‑see de la fin d’année : Le débat est intéressant, mais l’accroche contient un emoji interdit. Supprimer l’emoji, ajouter les affiches officielles, et retirer la soirée « NEW YEAR’S EVE: MISSION 2027 UNLOCKED » qui dépasse la période de fin d’année.",
+     "points": 0
+    }
+   ],
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 2,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "inaya-ricci",
@@ -5031,11 +5112,17 @@
     "Tsugi"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "quoi": "revue du fonctionnement : point retenu"
+    }
+   ],
    "dernier_comite": "2026-12-16T15:20:10.366Z",
-   "comites": 1
+   "comites": 1,
+   "derniere_revue_fonctionnement": "2026-12-17"
   },
   {
    "id": "elias-rolland",
@@ -5190,8 +5277,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-15T21:08:04.182Z",
-   "comites": 1
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 2
   },
   {
    "id": "karim-camara",
@@ -5473,8 +5560,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-16T14:38:18.399Z",
-   "comites": 2,
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 3,
    "semaines_80": 0
   },
   {
@@ -6308,8 +6395,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-16T18:20:40.717Z",
-   "comites": 8
+   "dernier_comite": "2026-12-17T01:27:04.030Z",
+   "comites": 9
   }
  ]
 }

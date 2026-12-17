@@ -158,5 +158,29 @@
   "sujet": "Délai de validation du comité vs génération du contenu",
   "statut": "refuse",
   "critique": ""
+ },
+ {
+  "id": "fonct-enzo-conti-2026-12-17",
+  "auteur": "enzo-conti",
+  "nom": "Enzo Conti",
+  "poste": "Expert festivals",
+  "sujet": "Délais de validation du comité avant l’heure prévue",
+  "constat": "Le comité ne se réunit qu’à 6 h d’avance (comite_avance_h) et la durée maximale de préparation est de 35 min. En pratique, 73 min de retard moyen sur les publications indique que le comité n’est pas disponible à temps, entraînant des posts publiés en retard ou non publiés. Les échecs récents montrent des posts non publiés ou sans images, signe d’un manque de coordination.",
+  "proposition": "Mettre en place un système de rappel automatisé 30 min avant l’heure de publication, avec un canal dédié (ex. Slack ou Discord) pour que les membres du comité puissent approuver ou refuser rapidement. Si aucune réponse est reçue, le post est publié automatiquement avec un avertissement de retard. Cela réduit le temps de décision et assure la ponctualité.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. Le rappel automatisé réduit la marge d’erreur et aligne le comité sur les délais de publication. Cela répond directement au problème de retard moyen de 73 min et améliore la coordination."
+ },
+ {
+  "id": "fonct-quentin-moreau-2026-12-17",
+  "auteur": "quentin-moreau",
+  "nom": "Quentin Moreau",
+  "poste": "Secrétaire de rédaction",
+  "sujet": "Synchronisation du comité avec les passages du robot",
+  "constat": "Le comité se réunit à 6h (comite_avance_h=6) alors que le robot ne commence ses passages qu'à 9h (passages_du_robot=\"7 9-22 * * *\"). Résultat : les publications prévues avant 9h sont systématiquement en retard (ex. retard moyen 73 min, plusieurs postes publiés avec +70 min).",
+  "proposition": "Avancer l'heure de réunion du comité à 8h et prévoir un créneau de validation de 30 minutes avant le premier passage du robot à 9h, afin que le contenu soit approuvé à temps pour la première diffusion.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu, mais à condition de tester l’impact sur la charge de travail du comité. Avancer la réunion à 8h est logique, mais il faut s’assurer que les membres soient disponibles et que cela n’augmente pas la fatigue avant le robot."
  }
 ]

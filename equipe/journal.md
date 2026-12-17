@@ -117,3 +117,7 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 ## Questions tranchées par le comité, 2026-12-16 22:07 (avis simulés)
 
 - nouvel-an-calendrier-posts : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-17 01:27 (avis simulés)
+
+- nouvel-an-calendrier-posts : pas tranchée ce passage (question nouvel-an-calendrier-posts : comité impossible à réunir (0 avis)), reprise au suivant.
