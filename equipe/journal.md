@@ -121,3 +121,10 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 ## Questions tranchées par le comité, 2026-12-17 01:27 (avis simulés)
 
 - nouvel-an-calendrier-posts : pas tranchée ce passage (question nouvel-an-calendrier-posts : comité impossible à réunir (0 avis)), reprise au suivant.
+
+## Direction artistique, 2026-12-17 (décision de Claude, avis simulés)
+
+- Le directeur trouve la grille « trop sombre et triste comme DA pour une app de soirée ». Personne dans l'équipe ne l'avait signalé.
+- Avertissement (-5) à Margaux Mendy (direction artistique).
+- Changements : les carrousels de soirées tournent entre crème (« cadre »), corail (« bandeau ») et la vraie affiche en héros sur ses propres couleurs (« affiche ») ; plus de couverture de soirées sur fond noir. Voiles noirs allégés et photos plus lumineuses sur les autres formats ; 11 photos trop sombres retirées.
+- Au comité, la DA doit désormais dire si une couverture fait triste, terne ou trop sombre (verdict « corriger »).

@@ -25,9 +25,9 @@ export const policesCharte = () => `
 
 /** Titre de la charte : Bricolage 800, serré. Les mots entre [crochets] passent en corail.
  *  `taille` = taille maximale : le titre rétrécit tout seul pour tenir en `lignes` lignes, jamais coupé. */
-export const Titre: React.FC<{children: string; taille?: number; couleur?: string; style?: React.CSSProperties; largeur?: number; lignes?: number}> = ({children, taille = 120, couleur = C.creme, style, largeur = 80, lignes = 3}) => (
+export const Titre: React.FC<{children: string; taille?: number; couleur?: string; accent?: string; style?: React.CSSProperties; largeur?: number; lignes?: number}> = ({children, taille = 120, couleur = C.creme, accent = C.corail, style, largeur = 80, lignes = 3}) => (
   <Ajuste max={taille} min={40} lignes={lignes} interligne={0.92} style={{fontFamily: T, fontWeight: 800, fontStretch: `${largeur}%`, fontVariationSettings: '"opsz" 96', letterSpacing: '-0.02em', color: couleur, ...style}}>
-    {children.split(/(\[[^\]]+\])/).map((p, i) => (p.startsWith('[') ? <span key={i} style={{color: C.corail}}>{p.slice(1, -1)}</span> : <React.Fragment key={i}>{p}</React.Fragment>))}
+    {children.split(/(\[[^\]]+\])/).map((p, i) => (p.startsWith('[') ? <span key={i} style={{color: accent}}>{p.slice(1, -1)}</span> : <React.Fragment key={i}>{p}</React.Fragment>))}
   </Ajuste>
 );
 
@@ -39,7 +39,7 @@ export const Etiquette: React.FC<{children: string; fond?: string; couleur?: str
 /** Photo plein cadre, étalonnée pareil partout (contraste, noirs denses, grain). */
 export const Photo: React.FC<{src: string; position?: string; assombrir?: number; style?: React.CSSProperties}> = ({src, position = 'center', assombrir = 0, style}) => (
   <>
-    <Img src={staticFile(src)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: position, filter: 'contrast(1.08) saturate(1.05)', ...style}} />
+    <Img src={staticFile(src)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: position, filter: 'contrast(1.06) saturate(1.2) brightness(1.06)', ...style}} />
     {assombrir ? <AbsoluteFill style={{background: `rgba(11,11,15,${assombrir})`}} /> : null}
   </>
 );

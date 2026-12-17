@@ -97,8 +97,13 @@ export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public
 // est une photo générée tournent à 158-290 comptes touchés, contre 555 à 1 205 pour les posts en vraies images la même période.
 // Test : les carrousels de soirées prennent de VRAIES photos (CC0, studio/public/decors/vraies, crédits dans CREDITS.json),
 // sans étiquette IA, en mise « cadre » ou « bandeau » (photo paysage, nette). Bilan à la revue du 22/12/2026.
-export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, 'studio', 'public', 'decors', 'vraies')).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')); } catch { return []; } })();
-export const MISES_VRAIES = ['cadre', 'bandeau'];
+// 17/12/2026 (directeur : grille « trop sombre et triste ») : photos trop sombres (luminosité moyenne < 45 sur 255, mesurée le
+// 17/12/2026) retirées des couvertures.
+export const TROP_SOMBRES = ['fetes-2', 'fetes-3', 'fetes-4', 'fetes-5', 'fetes-6', 'fetes-8', 'foule-9', 'foule-11', 'techno-4', 'techno-7', 'techno-9'];
+export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, 'studio', 'public', 'decors', 'vraies')).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')).filter((f) => !TROP_SOMBRES.includes(f)); } catch { return []; } })();
+// 17/12/2026 : les carrousels de soirées tournent entre crème (« cadre »), corail (« bandeau ») et la vraie affiche en héros
+// (« affiche ») : plus aucune couverture de soirées sur fond noir.
+export const MISES_VRAIES = ['cadre', 'bandeau', 'affiche'];
 export const FENETRE = 12;
 export const famille = (p) => String(p).replace(/-\d+$/, '');
 // Photos des dernières couvertures de la grille, la plus récente d'abord (historique.json : champ `photo`).

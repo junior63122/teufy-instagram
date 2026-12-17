@@ -186,10 +186,17 @@
     "Konbini",
     "Le Bonbon"
    ],
-   "statut": "actif",
-   "score": 50,
+   "statut": "avertissement",
+   "score": 45,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-17",
+     "type": "avertissement",
+     "texte": "grille Instagram jugée « trop sombre et triste comme DA pour une app de soirée » par le directeur ; la direction artistique ne l’avait jamais signalé alors qu’elle relit chaque visuel (décision de Claude)",
+     "points": -5
+    }
+   ],
    "supervise": [
     "da"
    ],

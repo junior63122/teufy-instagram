@@ -11,7 +11,9 @@ import type {Soiree} from '../posts/Affiches';
 /** Mises en page des couvertures (19/11/2026, directeur : « tous les posts ont la même couverture (image + texte en bas),
  *  triste et monotone »). Même DA (photos de nuit, Bricolage, nuit/crème/corail, étiquette), cinq compositions qui tournent
  *  dans la grille : jamais la même deux fois de suite (src/photos.mjs, choisirMise). */
-export type Mise = 'bas' | 'haut' | 'cadre' | 'bandeau' | 'centre';
+export type Mise = 'bas' | 'haut' | 'cadre' | 'bandeau' | 'centre' | 'affiche';
+// 17/12/2026 (directeur : grille « trop sombre et triste comme DA pour une app de soirée ») : mise « affiche » = la vraie affiche
+// de la soirée en héros, sur un fond fait de ses propres couleurs (affiche floutée) ; réservée aux couvertures qui ont des affiches.
 // Grille du profil Instagram (relevé sur capture du 20/11/2026) : vignettes en 3:4, nombre de vues en bas à gauche (≈ 10 % de
 // la hauteur), icône (carrousel, réel) en haut à droite (≈ 14 %). Rien d'important dans ces deux coins.
 // 03/12/2026 (capture du directeur) : 150 px ne suffisaient pas, la date passait sous le nombre de vues (icône + chiffres jusqu'à
@@ -21,19 +23,25 @@ const BAS_GRILLE = 210;
 /** Couverture générique (carrousel, débat, bon plan, actu, couverture de reel). */
 export const Couverture: React.FC<{photo?: string; position?: string; rubrique: string; titre: string; sous?: string; fond?: 'photo' | 'creme' | 'nuit'; grand?: string; vignettes?: string[]; glisse?: boolean; options?: string[]; mise?: Mise}> = ({photo, position, rubrique, titre, sous, fond = 'photo', grand, vignettes, glisse, options, mise = 'bas'}) => {
   // Sans photo (bon plan sur fond crème) : la composition d'origine.
-  const m = (photo && fond !== 'creme' ? mise : 'bas') as Mise;
+  const m = (mise === 'affiche' ? (vignettes?.length ? 'affiche' : 'bas') : photo && fond !== 'creme' ? mise : 'bas') as Mise;
   // 03/12/2026 (directeur : « met moi du crème aussi, ça fait respirer ») : la mise « cadre » est de nouveau posée sur le papier
   // crème (règle « grille toujours sombre » du 25/11 retirée : c'était une mauvaise lecture de sa remarque).
   const papier = fond === 'creme' || m === 'cadre';
-  const encre = papier ? C.nuit : C.creme;
+  // 17/12/2026 (directeur, capture de la grille : « trop sombre et triste comme DA pour une app de soirée ») : la mise « bandeau »
+  // passe sur un aplat corail (photo en haut, texte encre sur corail) ; avec le crème du « cadre », deux couvertures sur cinq sont
+  // claires et colorées, et les voiles noirs des trois autres sont allégés.
+  const vif = !papier && m === 'bandeau';
+  const encre = papier || vif ? C.nuit : C.creme;
+  const accent = vif ? C.creme : C.corail;
   const centre = m === 'centre';
   const debat = !!options?.length;
   const long = titre.length > 50; // question de débat sur 4 lignes : photo plus courte
   const hautCadre = debat ? (long ? 280 : 460) : 480; // hauteur de la photo encadrée
   const hautBandeau = debat ? (long ? 420 : 620) : 680; // hauteur de la photo du bandeau
   const vign = vignettes?.length ? vignettes.slice(0, 3) : [];
+  const affiche = m === 'affiche';
   const petites = m === 'cadre' || m === 'bandeau';
-  const pile = vign.length ? (
+  const pile = vign.length && !affiche ? (
     <div style={{display: 'flex', justifyContent: centre ? 'center' : 'flex-start', paddingLeft: 10}}>
       {vign.map((v, i) => (
         <Img key={i} src={staticFile(v)} style={{width: petites ? 190 : 270, height: petites ? 238 : 338, objectFit: 'cover', borderRadius: 12, border: `4px solid ${C.creme}`, marginLeft: i ? (petites ? -30 : -40) : 0, transform: `rotate(${[-5, 2, 6][i]}deg) translateY(${[10, -8, 6][i]}px)`, boxShadow: '0 18px 40px rgba(0,0,0,.5)', zIndex: 3 - i}} />
@@ -42,13 +50,13 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   ) : null;
   const texte = (
     <>
-      <Etiquette style={{marginBottom: 26}} fond={papier ? C.nuit : C.corail} couleur={papier ? C.creme : C.nuit}>{rubrique}</Etiquette>
-      <Titre taille={titre.length > 34 ? 104 : 128} lignes={debat ? 4 : 3} couleur={encre} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
+      <Etiquette style={{marginBottom: 26}} fond={papier || vif ? C.nuit : C.corail} couleur={papier || vif ? C.creme : C.nuit}>{rubrique}</Etiquette>
+      <Titre taille={titre.length > 34 ? 104 : 128} lignes={debat ? 4 : 3} couleur={encre} accent={accent} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
       {debat ? (
         <div style={{display: 'flex', flexDirection: 'column', gap: 14, marginTop: 30, textAlign: 'left'}}>
           {options!.slice(0, 2).map((o, i) => (
-            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 18, background: papier ? '#fff' : 'rgba(244,239,230,.12)', border: `2px solid ${encre}33`, borderRadius: 14, padding: '14px 20px'}}>
-              <span style={{fontFamily: T, fontWeight: 800, fontSize: 44, color: C.corail, width: 40}}>{'AB'[i]}</span>
+            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 18, background: papier ? '#fff' : vif ? 'rgba(244,239,230,.35)' : 'rgba(244,239,230,.12)', border: `2px solid ${encre}33`, borderRadius: 14, padding: '14px 20px'}}>
+              <span style={{fontFamily: T, fontWeight: 800, fontSize: 44, color: vif ? C.nuit : C.corail, width: 40}}>{'AB'[i]}</span>
               <Ajuste max={36} style={{flex: 1, minWidth: 0, fontFamily: B, fontWeight: 700, color: encre}}>{o}</Ajuste>
             </div>
           ))}
@@ -58,11 +66,21 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
     </>
   );
   return (
-    <AbsoluteFill style={{background: papier ? C.papier : C.nuit, overflow: 'hidden'}}>
-      {m === 'bas' && fond === 'photo' && photo ? <><Photo src={photo} position={position} /><Voile bas={0.92} haut={0.5} /></> : null}
-      {m === 'bas' && fond === 'nuit' && photo ? <><Photo src={photo} position={position} assombrir={0.62} /><Voile bas={0.9} haut={0.4} /></> : null}
-      {m === 'haut' ? <><Photo src={photo!} position={position} assombrir={fond === 'nuit' ? 0.4 : 0} /><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.93) 0%, rgba(11,11,15,.82) 38%, rgba(11,11,15,.15) 68%, rgba(11,11,15,.55) 100%)'}} /></> : null}
-      {m === 'centre' ? <><Photo src={photo!} position={position} assombrir={0.58} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(11,11,15,.35) 0%, rgba(11,11,15,.8) 75%)'}} /></> : null}
+    <AbsoluteFill style={{background: papier ? C.papier : vif ? C.corail : C.nuit, overflow: 'hidden'}}>
+      {m === 'bas' && fond === 'photo' && photo ? <><Photo src={photo} position={position} /><Voile bas={0.88} haut={0.22} /></> : null}
+      {m === 'bas' && fond === 'nuit' && photo ? <><Photo src={photo} position={position} assombrir={0.42} /><Voile bas={0.88} haut={0.25} /></> : null}
+      {m === 'haut' ? <><Photo src={photo!} position={position} assombrir={fond === 'nuit' ? 0.3 : 0} /><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.88) 0%, rgba(11,11,15,.7) 36%, rgba(11,11,15,0) 62%, rgba(11,11,15,0) 85%, rgba(11,11,15,.3) 100%)'}} /></> : null}
+      {m === 'centre' ? <><Photo src={photo!} position={position} assombrir={0.32} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(11,11,15,.45) 0%, rgba(11,11,15,.2) 45%, rgba(11,11,15,.55) 85%)'}} /></> : null}
+      {affiche ? (
+        <>
+          <Img src={staticFile(vign[0])} style={{position: 'absolute', inset: -80, width: 'calc(100% + 160px)', height: 'calc(100% + 160px)', objectFit: 'cover', filter: 'blur(50px) saturate(1.6) brightness(1.05)'}} />
+          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.25) 0%, rgba(11,11,15,0) 30%, rgba(11,11,15,.15) 55%, rgba(11,11,15,.82) 82%, rgba(11,11,15,.9) 100%)'}} />
+          {vign.slice(1, 3).map((v, i) => (
+            <Img key={v} src={staticFile(v)} style={{position: 'absolute', top: 190, [i ? 'right' : 'left']: 40, width: 300, height: 400, objectFit: 'cover', borderRadius: 12, border: `4px solid ${C.creme}`, transform: `rotate(${i ? 7 : -7}deg)`, boxShadow: '0 20px 50px rgba(0,0,0,.45)', opacity: 0.95}} />
+          ))}
+          <Img src={staticFile(vign[0])} style={{position: 'absolute', left: (1080 - 470) / 2, top: 120, width: 470, height: 588, objectFit: 'cover', borderRadius: 14, border: `5px solid ${C.creme}`, transform: 'rotate(-1.5deg)', boxShadow: '0 30px 80px rgba(0,0,0,.55)'}} />
+        </>
+      ) : null}
       {m === 'cadre' ? (
         <div style={{position: 'absolute', left: 56, right: 56, top: 128, height: hautCadre, borderRadius: 16, overflow: 'hidden', transform: 'rotate(-1.2deg)', boxShadow: '0 30px 70px rgba(11,11,15,.35)'}}>
           <Photo src={photo!} position={position} />
@@ -74,7 +92,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
             <Photo src={photo!} position={position} />
             <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.5) 0%, rgba(11,11,15,0) 30%)'}} />
           </div>
-          <div style={{position: 'absolute', left: 0, right: 0, top: hautBandeau, height: 10, background: C.corail}} />
+          <div style={{position: 'absolute', left: 0, right: 0, top: hautBandeau, height: 10, background: vif ? C.nuit : C.corail}} />
         </>
       ) : null}
       <Signature sombre={papier} />
@@ -101,7 +119,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
           </div>
         </>
       )}
-      <Grain o={papier ? 0.12 : 0.08} />
+      <Grain o={papier || vif ? 0.12 : 0.08} />
       <ControleVisuel />
     </AbsoluteFill>
   );
@@ -266,27 +284,29 @@ const MarqueReel: React.FC = () => (
     <span style={{fontFamily: B, fontWeight: 800, fontSize: 26, letterSpacing: '0.14em'}}>RÉEL</span>
   </div>
 );
-export const CouvertureReel: React.FC<{photo: string; position?: string; rubrique: string; titre: string; sous?: string; lecture?: boolean; mise?: Mise; marque?: boolean}> = ({photo, position, rubrique, titre, sous, lecture = true, mise = 'bas', marque = true}) => {
+export const CouvertureReel: React.FC<{photo: string; position?: string; rubrique: string; titre: string; sous?: string; lecture?: boolean; mise?: Mise; marque?: boolean}> = ({photo, position, rubrique, titre, sous, lecture = true, mise: miseDemandee = 'bas', marque = true}) => {
+  const mise: Exclude<Mise, 'affiche'> = (miseDemandee === 'affiche' ? 'bas' : miseDemandee) as Exclude<Mise, 'affiche'>; // pas d'affiche sur un reel
   const papier = mise === 'cadre'; // 03/12/2026 (directeur) : du crème dans la grille, « ça fait respirer »
-  const encre = papier ? C.nuit : C.creme;
+  const vif = mise === 'bandeau'; // 17/12/2026 (directeur : grille « trop sombre et triste ») : aplat corail, comme les posts
+  const encre = papier || vif ? C.nuit : C.creme;
   const centre = mise === 'centre';
   const texte = (
     <>
       <div style={{display: 'flex', gap: 14, alignItems: 'center', justifyContent: centre ? 'center' : 'flex-start', marginBottom: 26}}>
         {marque ? <MarqueReel /> : null}
-        <Etiquette fond={papier ? C.nuit : C.corail} couleur={papier ? C.creme : C.nuit}>{rubrique}</Etiquette>
+        <Etiquette fond={papier || vif ? C.nuit : C.corail} couleur={papier || vif ? C.creme : C.nuit}>{rubrique}</Etiquette>
       </div>
-      <Titre taille={128} lignes={3} couleur={encre} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
+      <Titre taille={128} lignes={3} couleur={encre} accent={vif ? C.creme : C.corail} style={centre ? {textAlign: 'center'} : undefined}>{titre}</Titre>
       {sous ? <Ajuste max={36} lignes={2} interligne={1.25} style={{fontFamily: B, fontWeight: 500, color: encre, opacity: 0.85, marginTop: 22, textAlign: centre ? 'center' : 'left'}}>{sous}</Ajuste> : null}
     </>
   );
   // position du bouton lecture selon la mise
   const yLecture = {bas: 720, haut: 1150, cadre: 608, bandeau: 600, centre: 500}[mise];
   return (
-    <AbsoluteFill style={{background: papier ? C.papier : C.nuit, overflow: 'hidden'}}>
-      {mise === 'bas' ? <><Photo src={photo} position={position} /><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.55) 0%, rgba(11,11,15,.2) 22%, rgba(11,11,15,0) 40%, rgba(11,11,15,.35) 58%, rgba(11,11,15,.92) 88%, rgba(11,11,15,.95) 100%)'}} /></> : null}
+    <AbsoluteFill style={{background: papier ? C.papier : vif ? C.corail : C.nuit, overflow: 'hidden'}}>
+      {mise === 'bas' ? <><Photo src={photo} position={position} /><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.35) 0%, rgba(11,11,15,0) 22%, rgba(11,11,15,0) 45%, rgba(11,11,15,.35) 60%, rgba(11,11,15,.92) 88%, rgba(11,11,15,.95) 100%)'}} /></> : null}
       {mise === 'haut' ? <><Photo src={photo} position={position} /><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.95) 0%, rgba(11,11,15,.9) 30%, rgba(11,11,15,.7) 45%, rgba(11,11,15,.05) 62%, rgba(11,11,15,.2) 85%, rgba(11,11,15,.6) 100%)'}} /></> : null}
-      {mise === 'centre' ? <><Photo src={photo} position={position} assombrir={0.55} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, rgba(11,11,15,.3) 0%, rgba(11,11,15,.85) 75%)'}} /></> : null}
+      {mise === 'centre' ? <><Photo src={photo} position={position} assombrir={0.32} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, rgba(11,11,15,.4) 0%, rgba(11,11,15,.2) 45%, rgba(11,11,15,.6) 85%)'}} /></> : null}
       {mise === 'cadre' ? (
         <div style={{position: 'absolute', left: 56, right: 56, top: 400, height: 600, borderRadius: 18, overflow: 'hidden', transform: 'rotate(-1.2deg)', boxShadow: '0 30px 70px rgba(11,11,15,.35)'}}>
           <Photo src={photo} position={position} />
@@ -298,7 +318,7 @@ export const CouvertureReel: React.FC<{photo: string; position?: string; rubriqu
             <Photo src={photo} position={position} />
             <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.55) 0%, rgba(11,11,15,0) 35%)'}} />
           </div>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 1000, height: 10, background: C.corail}} />
+          <div style={{position: 'absolute', left: 0, right: 0, top: 1000, height: 10, background: vif ? C.nuit : C.corail}} />
         </>
       ) : null}
       {/* Marque « RÉEL » (19/11/2026, directeur : « on doit vite pouvoir différencier les réels des posts ») : pastille en
@@ -308,7 +328,7 @@ export const CouvertureReel: React.FC<{photo: string; position?: string; rubriqu
       {mise === 'haut' ? <div style={{position: 'absolute', left: 56, right: 56, top: 400}}>{texte}</div>
         : centre ? <div style={{position: 'absolute', left: 56, right: 56, top: 760, display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center'}}>{texte}</div>
         : <div style={{position: 'absolute', left: 56, right: 56, bottom: 1920 - 1500}}>{texte}</div>}
-      <Grain o={papier ? 0.12 : 0.08} />
+      <Grain o={papier || vif ? 0.12 : 0.08} />
       <ControleVisuel />
     </AbsoluteFill>
   );

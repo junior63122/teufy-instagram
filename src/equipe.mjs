@@ -58,7 +58,7 @@ export const REGLES = `Règles de Teufy (non négociables, écrites par le direc
 - Montrer le sujet en vrai (affiche officielle, vraie photo), jamais un nom seul sur une photo d'ambiance.
 - Pas d'emoji dans les visuels, pas d'alcool mis en avant, pas de fausse rareté (« plus que X places »), pas de collaboration demandée, seulement des comptes vérifiés tagués.
 - Une même soirée ne repasse pas dans un post avant 10 jours. Les posts doivent tenir la promesse de leur titre (période, genre, prix).
-- La DA du flux est respectée (couvertures de la grille, mises en page qui tournent, crème de temps en temps).`;
+- La DA du flux est respectée (couvertures de la grille, mises en page qui tournent, crème, corail et vraies affiches ; jamais une grille triste ou toute noire, directeur, 17/12/2026).`;
 
 const SCHEMA_AVIS = { type: 'object', additionalProperties: false, required: ['note', 'verdict', 'arguments', 'risque', 'amelioration'], properties: {
   note: { type: 'number' }, verdict: { type: 'string', enum: ['publier', 'corriger', 'refuser'] },
@@ -103,7 +103,7 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
   const membres = [...c.panel, ...(c.graphiste ? [c.graphiste] : []), ...(c.da ? [c.da] : [])];
   for (let i = 0; !base?.avis?.length && i < membres.length; i += 4) {
     const lot = membres.slice(i, i + 4);
-    const r = await Promise.all(lot.map((m) => demander(m, `Voici le post que le robot veut publier sur Instagram :\n${dossier}\n\nDonne ton avis personnel, dans ton personnage : note sur 10, verdict (publier, corriger ou refuser), tes arguments (3 au plus, concrets), le principal risque, et une amélioration concrète.${m.pole === 'da' || m.poste === 'Direction artistique' ? ' Juge aussi les visuels joints (lisibilité, DA, envie, rendu pro).' : ''}`,
+    const r = await Promise.all(lot.map((m) => demander(m, `Voici le post que le robot veut publier sur Instagram :\n${dossier}\n\nDonne ton avis personnel, dans ton personnage : note sur 10, verdict (publier, corriger ou refuser), tes arguments (3 au plus, concrets), le principal risque, et une amélioration concrète.${m.pole === 'da' || m.poste === 'Direction artistique' ? ' Juge aussi les visuels joints (lisibilité, DA, envie, rendu pro) et dis franchement si la couverture fait triste, terne ou trop sombre pour une appli de soirée : dans la grille, elle doit donner envie de sortir (couleurs, vraies affiches, lumière), sinon verdict « corriger ».' : ''}`,
       SCHEMA_AVIS, (m.pole === 'da' || m.poste === 'Direction artistique') ? images : [])));
     lot.forEach((m, k) => avis.push({ id: m.id, nom: m.nom, pole: m.pole, poste: m.poste, ...r[k] }));
   }
