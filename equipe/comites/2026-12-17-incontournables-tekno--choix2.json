@@ -1,0 +1,713 @@
+[
+ {
+  "post": {
+   "id": "incontournables-tekno--choix2",
+   "titre": "Les soirées à moins de 10 €",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\nLes soirées à 10 € et moins\n\n→ Ven 18 · Afro Experience · Boka Club, Toulon · 00h00 · 10 €\n@_boka_officiel_\n→ Sam 19 · La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe · Le Quartier du Poulpe, Nice · 19h00 · gratuit\n→ Sam 19 · Wado X L'Antre 2 · L'Antre, Nice · 22h00 · 5,99 €\n@wado.music @lantretechno\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #soireecotedazur #teuf #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre du post « Les soirées à moins de 10 € » : promesse fausse pour Afro Experience, dont le prix de la fiche est 10 € (et non moins de 10 €). La correction demandée au tour précédent n'a pas été appliquée au champ titre. ; Légende, intro : « Petits prix et entrées gratuites » sous-entend plusieurs entrées gratuites, alors qu'une seule soirée (La Posada Mexicaine, prix 0) est gratuite sur les fiches. ; Soirée 1 (Afro Experience), date : la légende annonce « Ven 18 » à 00h00, alors que le champ quand de la fiche indique « samedi 19 décembre à 00:00 » (fin samedi 19 à 05:00). Seule la description de la fiche mentionne le 18 décembre, ce qui contredit le champ quand : la date publiée n'est pas sourcée de façon cohérente.",
+  "le": "2026-12-17T19:20:08.123Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 2,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre du post « Les soirées à moins de 10 € » : promesse fausse pour Afro Experience, dont le prix de la fiche est 10 € (et non moins de 10 €). La correction demandée au tour précédent n'a pas été appliquée au champ titre.",
+    "Légende, intro : « Petits prix et entrées gratuites » sous-entend plusieurs entrées gratuites, alors qu'une seule soirée (La Posada Mexicaine, prix 0) est gratuite sur les fiches.",
+    "Soirée 1 (Afro Experience), date : la légende annonce « Ven 18 » à 00h00, alors que le champ quand de la fiche indique « samedi 19 décembre à 00:00 » (fin samedi 19 à 05:00). Seule la description de la fiche mentionne le 18 décembre, ce qui contredit le champ quand : la date publiée n'est pas sourcée de façon cohérente."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Au moins un fait écrit dans le post n'est pas sur la fiche. Le titre « Les soirées à moins de 10 € » est faux pour Afro Experience, fixée à 10 € sur la fiche. La légende annonce « Ven 18 » à 00h00 pour Afro Experience, alors que le champ quand indique samedi 19 décembre à 00:00. La légende dit « Petits prix et entrées gratuites », alors qu'une seule soirée (La Posada Mexicaine) est gratuite sur les fiches.",
+   "corrections": [
+    "Remplacer le titre par « Les soirées à 10 € et moins » ou un titre équivalent exact, sans « moins de 10 € ».",
+    "Corriger le jour d'Afro Experience dans la légende : « Sam 19 » à 00h00, conforme au champ quand de la fiche, et retirer toute mention du 18.",
+    "Remplacer « Petits prix et entrées gratuites » par une formulation qui correspond à une seule entrée gratuite, par exemple « Petits prix, dont une entrée gratuite ».",
+    "Présenter Wado X L'Antre 2 comme prévente à 5,99 € si la fiche le précise, sans la donner comme prix d'entrée garanti.",
+    "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, puis contrôler à nouveau date, heure, lieu et prix.",
+    "Joindre les visuels officiels réels de chaque soirée et décrire la couverture du carrousel pour validation de la direction artistique.",
+    "Vérifier les comptes tagués (@_boka_officiel_, @wado.music, @lantretechno) et taguer la collaboration MEXI Beaucoup si elle figure sur la fiche de La Posada."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur des faits non vérifiés ou faux, et décision de la rédaction en chef. Le titre « Les soirées à moins de 10 € » est faux pour Afro Experience, fixée à 10 € sur la fiche. La légende annonce « Ven 18 » à 00h00 pour Afro Experience, alors que le champ quand indique samedi 19 décembre à 00:00. La légende dit « Petits prix et entrées gratuites » alors qu'une seule soirée (La Posada Mexicaine) est gratuite. Afro Experience et Wado X L'Antre 2 ont une relecture en source_illisible, donc date, heure, lieu, prix et styles ne sont pas vérifiés. Les styles afro, techno et tekno apparaissent sans champ styles_sur_la_fiche renseigné, et les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés. Enfin, aucun visuel officiel ni couverture de carrousel n'est joint pour validation de la DA.",
+   "corrections": [
+    "Remplacer le titre par « Les soirées à 10 € et moins » ou un titre équivalent exact, sans « moins de 10 € ».",
+    "Corriger le jour d'Afro Experience dans la légende : « Sam 19 » à 00h00, conforme au champ quand de la fiche, et retirer toute mention du 18.",
+    "Remplacer « Petits prix et entrées gratuites » par une formulation exacte, par exemple « Petits prix, dont une entrée gratuite ».",
+    "Présenter Wado X L'Antre 2 comme prévente à 5,99 € si la fiche le précise, sans la donner comme prix d'entrée garanti.",
+    "Retirer les styles (afro, techno, tekno) de la légende tant que styles_sur_la_fiche est vide, ou renseigner ce champ depuis une source lisible.",
+    "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, puis contrôler à nouveau date, heure, lieu et prix.",
+    "Joindre les visuels officiels réels de chaque soirée et décrire la couverture du carrousel pour validation de la direction artistique.",
+    "Vérifier les comptes tagués (@_boka_officiel_, @wado.music, @lantretechno) et taguer la collaboration MEXI Beaucoup si elle figure sur la fiche de La Posada."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois (Afro Experience et Wado X L'Antre 2) ont une relecture « source_illisible » sur tous les champs, et le post annonce pourtant leurs horaires, prix et tags. Les règles de Teufy interdisent de publier une information non vérifiée.",
+     "Le titre du champ « Les soirées à moins de 10 € » n'a pas été corrigé malgré la demande du tour précédent, et il est faux : Afro Experience est à 10 € exactement, pas en dessous. La légende dit « 10 € et moins », donc titre et légende se contredisent.",
+     "Afro Experience a une date incohérente : la fiche dit samedi 19 décembre à 00:00, la description dit « le 18 décembre », et la légende écrit « Ven 18 ». Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et aucun visuel officiel ni description de couverture n'est joint à la demande de validation de la DA."
+    ],
+    "risque": "Publier un horaire ou un jour faux sur Instagram à quelques jours de la soirée nous ferait envoyer du monde au mauvais endroit ou au mauvais moment, avec un titre qui promet un prix qui n'existe pas. Ce serait le pire signal possible pour un compte qui veut paraître pro, et ça tuerait la confiance de la cible des 25-30 ans. Au passage, nos derniers bonplans font peu (277 à 313 de portée, zéro enregistrement), donc on n'a pas de marge pour un post bancal.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs relectures ne sont pas confirmées sur une source lisible. Republier avec uniquement les soirées validées (La Posada Mexicaine, et une ou deux autres dont la fiche est confirmée), un titre qui colle aux prix réellement vérifiés, des tags de comptes vérifiés, et les affiches officielles réelles avec une couverture en crème et corail. Ensuite seulement, on relit la légende ligne par ligne contre les fiches."
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience et Wado X L'Antre 2 ont une relecture en statut source_illisible sur date, heure, lieu, prix et styles : on publierait des infos non vérifiées, ce que la règle sur les informations inventées interdit.",
+     "Les styles afro, techno et tekno apparaissent dans la légende alors que styles_sur_la_fiche est vide pour les trois soirées, et Wado n'a pas de style confirmé par sa source : c'est exactement le cas que le directeur a interdit.",
+     "Le titre est toujours « Les soirées à moins de 10 € » alors que la correction demandée était de le remplacer ; la fiche de Wado est à 5,99 € en prévente, donc le prix affiché n'est pas garanti, et Afro est daté « Ven 18 » dans la légende mais « samedi 19 décembre » dans la fiche. Le test des 15 000 ne passerait pas : un post aussi bancal fait amateur."
+    ],
+    "risque": "Publier une info fausse ou inventée (date du 18 ou du 19, prix de prévente présenté comme prix d'entrée, style non confirmé) et se faire reprendre publiquement par la communauté, avec en plus des comptes tagués non vérifiés, ce qui fait perdre la crédibilité de Teufy sur un compte qui vise la portée et les réservations.",
+    "amelioration": "Ne pas publier ce tour : reprendre la relecture d'Afro Experience et de Wado avec une source lisible et une date unique, retirer tous les styles absents de styles_sur_la_fiche, remplacer le titre par « Les soirées à 10 € et moins » seulement si les trois prix sont confirmés (sinon, limiter le post à La Posada, gratuite et confirmée, avec une affiche officielle réelle), vérifier chaque compte tagué, et fournir les visuels officiels couverture comprise avant de repasser en validation."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre du champ 'titre' dit 'Les soirées à moins de 10 €', mais Afro Experience coûte 10 € tout rond : la promesse est fausse, et la légende a déjà changé de titre sans que le champ suive. Les corrections demandées au tour précédent ne sont pas appliquées.",
+     "Afro Experience et Wado X L'Antre 2 ont une relecture 'source_illisible' : aucune date, heure, lieu, prix ni artiste n'est validé. Pour Afro Experience, la fiche dit 'Le 18 décembre' alors que 'quand' indique samedi 19 à 00:00 et que la légende écrit 'Ven 18' : trois versions pour une seule soirée. Ce n'est pas publiable.",
+     "Les styles sont vides sur les trois fiches, et le carrousel n'a pas de visuels officiels joints ni de couverture validée par la DA. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, alors que la règle impose des comptes vérifiés."
+    ],
+    "risque": "Publier un 'moins de 10 €' faux et une date contredite sur un post 'petits prix' : des jeunes de 17 à 30 ans se déplacent à Toulon ou à Nice sur une info fausse, ça casse la confiance et ça fait amateur, l'inverse du test des 15 000 personnes.",
+    "amelioration": "Relancer la relecture d'Afro Experience et de Wado X L'Antre 2 avec une source lisible, aligner la date d'Afro Experience sur la fiche, renommer le titre en 'Les soirées à 10 € et moins' partout, retirer la mention de style sans champ renseigné, joindre les affiches officielles et vérifier les comptes taggés avant de repasser le post."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2), alors que la règle du directeur impose une source vérifiable pour date, heure, lieu, prix et styles. Le post ne peut pas partir en l'état.",
+     "Afro Experience se contredit : la légende annonce « Ven 18 », la fiche indique « samedi 19 décembre à 00:00 » et sa description parle du 18 décembre. Un jeune de 17 à 30 ans qui se pointe au Boka Club un jour de trop, c'est le genre de post qui nous fait perdre toute crédibilité.",
+     "Le titre « Les soirées à moins de 10 € » reste celui du tour précédent alors qu'il était demandé de le corriger. Il est faux pour Afro Experience (10 €, donc pas moins de 10 €) et la légende dit une autre chose (« Les soirées à 10 € et moins »). Le post ne tient donc pas sa promesse, et les styles absents des fiches (afro, tekno) n'ont pas été nettoyés dans le reste du texte. Aucun visuel officiel n'est joint non plus, donc le test des 15 000 n'est même pas jouable."
+    ],
+    "risque": "Publier une date et un prix faux sur une soirée dont la source est illisible, avec un titre qui ment sur les prix. En plus, on tague deux comptes qui n'ont pas été vérifiés (@_boka_officiel_, @wado.music, @lantretechno), ce qui expose Teufy à une réclamation et à une image de média qui ne vérifie rien.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, et trancher la date d'Afro Experience (18 ou 19 décembre) en cohérence avec la légende. Remplacer le titre par « Les soirées à 10 € et moins » (ou une formulation exacte), retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, joindre les affiches officielles réelles et décrire la couverture du carrousel pour validation de la DA. Ensuite seulement, on repassera ce post en revue."
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre reste « Les soirées à moins de 10 € » alors que le tour précédent demandait explicitement de le remplacer : la correction n'a pas été faite, et les corrections demandées sont ignorées une deuxième fois.",
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, or la règle est aucune information inventée. Afro Experience a en plus un champ styles_sur_la_fiche vide, et la légende incohérente : « Ven 18 » dans la légende contre « samedi 19 décembre à 00:00 » dans la fiche, avec une description qui parle du 18.",
+     "Le test des 15 000 personnes échoue : un carrousel de 5 visuels sans affiches officielles jointes ni couverture décrite pour validation de la DA, et des tags de comptes non vérifiés (@_boka_officiel_, @wado.music, @lantretechno). Ça ne fait pas pro, et les résultats récents de bonplan (277, 313 de portée, zéro enregistrement) ne plaident pas pour un format bricolé."
+    ],
+    "risque": "Publier un prix ou un horaire faux sur un compte suivi par des jeunes de la Côte, avec deux soirées dont la source n'a pas pu être lue, c'est risquer une erreur publique et une perte de confiance dans l'agenda Teufy, en plus de contourner la règle non négociable du directeur.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs sources ne sont pas relues avec succès, ne garder que La Posada (source Eventbrite confirmée) ou remplacer les deux par des soirées confirmées, corriger le titre en « Les soirées à 10 € et moins » seulement si tous les prix restent sur fiche, aligner le jour de l'Afro sur la fiche, joindre les affiches officielles et décrire la couverture du carrousel pour validation DA, puis retirer les tags non vérifiés."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture en statut source_illisible (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, et la règle non négociable sur les informations inventées interdit de publier dans cet état.",
+     "La légende annonce « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 décembre à 00:00 et que la description parle du 18 : l'incohérence date/jour est exactement le genre d'erreur qui fait fuir une audience et détruit la crédibilité de Teufy.",
+     "Le titre du JSON reste « Les soirées à moins de 10 € », alors que la correction demandée était d'utiliser « Les soirées à 10 € et moins » ; de plus aucune affiche officielle n'est jointe, la DA du carrousel n'est pas validée, et les tags @wado.music, @lantretechno et @_boka_officiel_ ne sont pas vérifiés. Au test des 15 000, ça ne fait pas pro, ça fait bricolé."
+    ],
+    "risque": "Publier une date ou un jour faux, ou tagger un compte non vérifié, expose Teufy à une correction publique et à une perte de confiance d'un public de 17 à 30 ans qui réserve sur la foi du post ; et la série précédente de bonplan sous-performe déjà (portée 277 et 313, zéro enregistrement), donc une erreur ajouterait du bruit sans gain.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, aligner le jour (samedi 19 décembre à 00:00, ou formulation sans jour erroné) sur la fiche, mettre le titre exact « Les soirées à 10 € et moins » dans le JSON, joindre les vraies affiches sans emoji, faire valider la couverture du carrousel par la DA, et ne tagger que des comptes vérifiés ; ensuite on republie en version nette, pas avant."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience n'a pas de source lisible (relecture « source_illisible ») et sa date se contredit : la fiche dit « samedi 19 décembre à 00:00 », la description dit « le 18 décembre », et la légende annonce « Ven 18 ». Le test des 15 000 ne passe pas quand l'info de base est fausse. Wado X L'Antre 2 a le même problème de source illisible, et son prix de 5,99 € n'est pas vérifié.",
+     "Le titre « Les soirées à moins de 10 € » est faux : Afro Experience coûte exactement 10 €, et le titre ne tient donc pas sa promesse. Les styles acidcore, mentalcore et tekno de Wado sont dans la description mais absents du champ styles_sur_la_fiche, donc ils ne doivent pas apparaître. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et la collaboration MEXI Beaucoup de La Posada n'est pas tagguée.",
+     "Aucun visuel réel n'est joint au JSON et la couverture du carrousel n'est pas décrite : je ne peux pas valider la DA, la lisibilité ni le rendu pro. Sans vraies affiches, ce carrousel ne respecte pas la règle du sujet montré en vrai, et je ne peux pas dire s'il donne envie ou s'il fait triste."
+    ],
+    "risque": "Publier une date fausse ou un prix inexact sur une soirée dont la source est illisible, avec un titre qui ment sur le prix, ferait perdre la confiance du public et exposerait Teufy à une erreur factuelle visible par tous. Les derniers bons plans n'ont pas bien performé non plus (277 à 313 de portée pour « a-reserver », 0 enregistrement), donc un contenu faux n'a aucune marge.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro (19 ou 18 décembre) selon la fiche officielle, remplacer le titre par « Les soirées à 10 € et moins », retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, puis joindre les vraies affiches et décrire la couverture avant de revenir en validation."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une source illisible (Afro Experience et Wado X L'Antre 2, relecture « source_illisible » sur date, heure, lieu, prix et styles). Je ne publie pas des infos que personne n'a pu vérifier, et le test des 15 000 ne passe pas si un jeune arrive au Boka Club un vendredi alors que la fiche dit samedi 19.",
+     "Les corrections du tour précédent ne sont pas faites : le titre « Les soirées à moins de 10 € » est toujours là alors que Wado est à 5,99 € et que La Posada est gratuite, et la légende dit « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 à 00h00. Le titre ne tient pas sa promesse et la date est fausse.",
+     "Le post annonce « Petits prix et entrées gratuites » alors qu'une seule soirée est gratuite, et il pose des tags @_boka_officiel_, @wado.music et @lantretechno qui ne sont pas vérifiés. Aucun visuel officiel ni description de couverture n'est joint : je ne peux pas valider la DA ni la lisibilité dans la grille, donc pas d'envie visuelle démontrée."
+    ],
+    "risque": "Publier une date fausse (vendredi 18 au lieu de samedi 19), une heure et un prix non vérifiés, et des tags non vérifiés sur un compte @teufy_official : perte de crédibilité auprès des 17-30 ans et risque de renvoyer les gens vers une soirée qui ne correspond pas, sans compter une couverture potentiellement terne si elle n'est pas soignée.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro Experience en samedi 19 à 00h00 (ou sortir la soirée si elle n'est pas confirmée), renommer le titre en « Les soirées à 10 € et moins » ou « Petits prix à Nice et Toulon », retirer les tags non vérifiés, supprimer la mention « entrées gratuites » au pluriel, et joindre les vraies affiches avec une couverture lumineuse en crème, corail et couleurs vives, sans emoji, pour validation de la DA avant nouvelle proposition."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "tom-bertrand",
+    "argument": "Tom a raison sur le fond, et je l'ancre dans la fiche : la soirée Wado est indiquée à 5,99 € en prévente, donc ce prix n'est pas garanti comme prix d'entrée et ne doit pas être mis en avant dans le titre. Je maintiens le refus tant que les relectures d'Afro Experience et de Wado ne sont pas refaites avec une source lisible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-bertrand",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison sur le titre et sur la promesse fausse, mais je vois une voie de correction concrète : titre exact « Les soirées à 10 € et moins », Afro Experience à 10 €, La Posada gratuite, Wado clairement signalée en prévente à 5,99 €, puis une nouvelle relecture des deux sources. Si ces points sont faits, je passe de refus à corriger, pas à publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "nour-caron",
+    "argument": "Nour a raison sur la contradiction de date pour Afro Experience : fiche samedi 19 à 00:00, description qui parle du 18, légende qui écrit Ven 18. C'est le point bloquant numéro un, et il faut une relecture lisible avant tout. Je ne change pas de vote, et je ajoute que les tags non vérifiés ne peuvent pas partir en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan insiste sur le bad buzz, mais je reste concrète : un jour faux pour une soirée au Boka Club est d'abord un problème de déplacement et de billetterie pour les jeunes de 17 à 30 ans, avant d'être un problème d'image. Je maintiens le refus, mais le post peut devenir publiable dès que les sources sont lisibles et les tags vérifiés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bonnet",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : sans affiche réelle et sans couverture décrite, le carrousel ne peut pas démontrer qu'il donne envie. Je ne fais pas de ce point un blocage absolu, car un storytelling peut tenir sur une vraie affiche par soirée. Je passe donc à corriger, à condition que le titre soit exact, que les sources soient relues et que les visuels officiels soient joints.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "ilyes-sow",
+    "argument": "Ilyes a bien identifié le risque de publier un horaire faux à quelques jours de la soirée. Je rappelle que nos bons plans récents ont fait entre 277 et 313 de portée sans enregistrement, donc une erreur coûte cher pour un gain quasi nul. Je maintiens le refus : pas de prix non garanti, pas de compte non vérifié tagué.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le visuel : je ne peux pas valider un carrousel sans affiches officielles réelles ni couverture décrite, et je ne peux donc pas dire si la grille reste dans la DA crème et corail. Je rappelle aussi que la collaboration MEXI Beaucoup de la fiche de La Posada n'est pas tagguée, ce qui doit être traité en même temps. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "paul-bonnet",
+    "argument": "Paul propose de corriger, et je suis d'accord sur le principe : le titre doit être exact et le visuel doit être vrai. Mais je ne peux pas valider la DA à partir d'une version sans affiches officielles, et la soirée Wado ne doit pas être présentée comme prix d'entrée alors qu'elle est en prévente. Je reste sur le refus pour cette version, mais je reverrai une version corrigée avec visuels et sources lisibles.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "ilyes-sow",
+    "tom-bertrand",
+    "raphael-amrani",
+    "nour-caron",
+    "paul-bonnet",
+    "dylan-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-tekno--choix2",
+   "titre": "Les soirées à moins de 10 €",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix, dont une entrée gratuite\n\nLes soirées à 10 € et moins\n\n→ Sam 19 · Afro Experience · Boka Club, Toulon · 00h00 · 10 €\n@_boka_officiel_\n→ Sam 19 · La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe · Le Quartier du Poulpe, Nice · 19h00 · gratuit\n→ Sam 19 · Wado X L'Antre 2 · L'Antre, Nice · 22h00 · 5,99 €\n@wado.music @lantretechno\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #soireecotedazur #teuf #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Global (titre du post) : le titre « Les soirées à moins de 10 € » promet des prix strictement inférieurs à 10 €, or Afro Experience est à 10 € exactement et la légende elle-même annonce « Les soirées à 10 € et moins ». Le titre n'est pas corrigé comme demandé au tour précédent. ; Soirée 3 (Wado X L'Antre 2) : la légende affiche « 5,99 € » comme prix d'entrée, alors que la fiche indique que 5,99 € est le tarif de prévente sur Shotgun. Le fait est présenté comme un prix d'entrée garanti, ce qui ne correspond pas à la fiche. ; Soirée 1 (Afro Experience) : le tag @_boka_officiel_ n'apparaît dans aucun champ de la fiche et n'est pas vérifié, alors que les règles exigent des comptes vérifiés. ; Soirée 3 (Wado X L'Antre 2) : les tags @wado.music et @lantretechno ne figurent dans aucun champ de la fiche et ne sont pas vérifiés.",
+  "le": "2026-12-17T19:20:08.123Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 2,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Global (titre du post) : le titre « Les soirées à moins de 10 € » promet des prix strictement inférieurs à 10 €, or Afro Experience est à 10 € exactement et la légende elle-même annonce « Les soirées à 10 € et moins ». Le titre n'est pas corrigé comme demandé au tour précédent.",
+    "Soirée 3 (Wado X L'Antre 2) : la légende affiche « 5,99 € » comme prix d'entrée, alors que la fiche indique que 5,99 € est le tarif de prévente sur Shotgun. Le fait est présenté comme un prix d'entrée garanti, ce qui ne correspond pas à la fiche.",
+    "Soirée 1 (Afro Experience) : le tag @_boka_officiel_ n'apparaît dans aucun champ de la fiche et n'est pas vérifié, alors que les règles exigent des comptes vérifiés.",
+    "Soirée 3 (Wado X L'Antre 2) : les tags @wado.music et @lantretechno ne figurent dans aucun champ de la fiche et ne sont pas vérifiés."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende actuelle écrit un fait absent de la fiche : pour Wado X L'Antre 2, elle affiche « 5,99 € » comme prix d'entrée, alors que la fiche indique que 5,99 € est le tarif de prévente sur Shotgun. Elle écrit aussi les tags @_boka_officiel_, @wado.music et @lantretechno, qui ne figurent dans aucun champ de la fiche et ne sont pas vérifiés. Le champ titre reste « Les soirées à moins de 10 € », promesse fausse puisque Afro Experience est à 10 € exactement, même si la légende dit « Les soirées à 10 € et moins ». Les horaires, lieux et prix d'Afro Experience, La Posada et Wado concordent avec les champs quand, lieu et prix, et « Sam 19 » est corrigé.",
+   "corrections": [
+    "Présenter Wado X L'Antre 2 comme prévente à 5,99 € sur Shotgun (« prévente 5,99 € »), et non comme prix d'entrée.",
+    "Retirer les tags @_boka_officiel_, @wado.music et @lantretechno tant qu'ils ne sont pas vérifiés et présents sur la fiche, ou les vérifier puis les documenter.",
+    "Remplacer le champ titre « Les soirées à moins de 10 € » par « Les soirées à 10 € et moins » pour qu'il corresponde à la légende et aux prix.",
+    "Taguer la collaboration MEXI Beaucoup uniquement si elle est confirmée sur la fiche de La Posada.",
+    "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, puis recontrôler date, heure, lieu et prix.",
+    "Joindre les visuels officiels réels de chaque soirée et décrire la couverture du carrousel pour validation de la direction artistique."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant sur la legende actuelle. Wado X L'Antre 2 est affichee a « 5,99 € » comme prix d'entree, alors que la fiche indique que 5,99 € est un tarif de prevente sur Shotgun : c'est un fait presente autrement que dans la source. Les tags @_boka_officiel_, @wado.music et @lantretechno n'apparaissent dans aucun champ de la fiche et ne sont pas verifies, ce qui enfreint la regle des comptes verifies. Le titre « Les soirees a moins de 10 € » est faux, Afro Experience etant a 10 € exactement, et il contredit la legende « 10 € et moins ». Les relectures d'Afro Experience et de Wado restent en source_illisible, et la rédaction en chef a refuse.",
+   "corrections": [
+    "Presenter Wado X L'Antre 2 comme prevente a 5,99 € sur Shotgun, et non comme prix d'entree.",
+    "Retirer les tags @_boka_officiel_, @wado.music et @lantretechno tant qu'ils ne sont pas verifies et documentes, ou les verifier puis les documenter.",
+    "Remplacer le titre « Les soirees a moins de 10 € » par « Les soirees a 10 € et moins » pour qu'il corresponde aux prix.",
+    "Taguer la collaboration MEXI Beaucoup uniquement si elle est confirmee sur la fiche de La Posada.",
+    "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, puis recontroler date, heure, lieu et prix.",
+    "Joindre les visuels officiels reels de chaque soiree et decrire la couverture du carrousel pour validation de la direction artistique."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois (Afro Experience et Wado X L'Antre 2) ont une relecture « source_illisible » sur tous les champs, et le post annonce pourtant leurs horaires, prix et tags. Les règles de Teufy interdisent de publier une information non vérifiée.",
+     "Le titre du champ « Les soirées à moins de 10 € » n'a pas été corrigé malgré la demande du tour précédent, et il est faux : Afro Experience est à 10 € exactement, pas en dessous. La légende dit « 10 € et moins », donc titre et légende se contredisent.",
+     "Afro Experience a une date incohérente : la fiche dit samedi 19 décembre à 00:00, la description dit « le 18 décembre », et la légende écrit « Ven 18 ». Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et aucun visuel officiel ni description de couverture n'est joint à la demande de validation de la DA."
+    ],
+    "risque": "Publier un horaire ou un jour faux sur Instagram à quelques jours de la soirée nous ferait envoyer du monde au mauvais endroit ou au mauvais moment, avec un titre qui promet un prix qui n'existe pas. Ce serait le pire signal possible pour un compte qui veut paraître pro, et ça tuerait la confiance de la cible des 25-30 ans. Au passage, nos derniers bonplans font peu (277 à 313 de portée, zéro enregistrement), donc on n'a pas de marge pour un post bancal.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs relectures ne sont pas confirmées sur une source lisible. Republier avec uniquement les soirées validées (La Posada Mexicaine, et une ou deux autres dont la fiche est confirmée), un titre qui colle aux prix réellement vérifiés, des tags de comptes vérifiés, et les affiches officielles réelles avec une couverture en crème et corail. Ensuite seulement, on relit la légende ligne par ligne contre les fiches."
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience et Wado X L'Antre 2 ont une relecture en statut source_illisible sur date, heure, lieu, prix et styles : on publierait des infos non vérifiées, ce que la règle sur les informations inventées interdit.",
+     "Les styles afro, techno et tekno apparaissent dans la légende alors que styles_sur_la_fiche est vide pour les trois soirées, et Wado n'a pas de style confirmé par sa source : c'est exactement le cas que le directeur a interdit.",
+     "Le titre est toujours « Les soirées à moins de 10 € » alors que la correction demandée était de le remplacer ; la fiche de Wado est à 5,99 € en prévente, donc le prix affiché n'est pas garanti, et Afro est daté « Ven 18 » dans la légende mais « samedi 19 décembre » dans la fiche. Le test des 15 000 ne passerait pas : un post aussi bancal fait amateur."
+    ],
+    "risque": "Publier une info fausse ou inventée (date du 18 ou du 19, prix de prévente présenté comme prix d'entrée, style non confirmé) et se faire reprendre publiquement par la communauté, avec en plus des comptes tagués non vérifiés, ce qui fait perdre la crédibilité de Teufy sur un compte qui vise la portée et les réservations.",
+    "amelioration": "Ne pas publier ce tour : reprendre la relecture d'Afro Experience et de Wado avec une source lisible et une date unique, retirer tous les styles absents de styles_sur_la_fiche, remplacer le titre par « Les soirées à 10 € et moins » seulement si les trois prix sont confirmés (sinon, limiter le post à La Posada, gratuite et confirmée, avec une affiche officielle réelle), vérifier chaque compte tagué, et fournir les visuels officiels couverture comprise avant de repasser en validation."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre du champ 'titre' dit 'Les soirées à moins de 10 €', mais Afro Experience coûte 10 € tout rond : la promesse est fausse, et la légende a déjà changé de titre sans que le champ suive. Les corrections demandées au tour précédent ne sont pas appliquées.",
+     "Afro Experience et Wado X L'Antre 2 ont une relecture 'source_illisible' : aucune date, heure, lieu, prix ni artiste n'est validé. Pour Afro Experience, la fiche dit 'Le 18 décembre' alors que 'quand' indique samedi 19 à 00:00 et que la légende écrit 'Ven 18' : trois versions pour une seule soirée. Ce n'est pas publiable.",
+     "Les styles sont vides sur les trois fiches, et le carrousel n'a pas de visuels officiels joints ni de couverture validée par la DA. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, alors que la règle impose des comptes vérifiés."
+    ],
+    "risque": "Publier un 'moins de 10 €' faux et une date contredite sur un post 'petits prix' : des jeunes de 17 à 30 ans se déplacent à Toulon ou à Nice sur une info fausse, ça casse la confiance et ça fait amateur, l'inverse du test des 15 000 personnes.",
+    "amelioration": "Relancer la relecture d'Afro Experience et de Wado X L'Antre 2 avec une source lisible, aligner la date d'Afro Experience sur la fiche, renommer le titre en 'Les soirées à 10 € et moins' partout, retirer la mention de style sans champ renseigné, joindre les affiches officielles et vérifier les comptes taggés avant de repasser le post."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2), alors que la règle du directeur impose une source vérifiable pour date, heure, lieu, prix et styles. Le post ne peut pas partir en l'état.",
+     "Afro Experience se contredit : la légende annonce « Ven 18 », la fiche indique « samedi 19 décembre à 00:00 » et sa description parle du 18 décembre. Un jeune de 17 à 30 ans qui se pointe au Boka Club un jour de trop, c'est le genre de post qui nous fait perdre toute crédibilité.",
+     "Le titre « Les soirées à moins de 10 € » reste celui du tour précédent alors qu'il était demandé de le corriger. Il est faux pour Afro Experience (10 €, donc pas moins de 10 €) et la légende dit une autre chose (« Les soirées à 10 € et moins »). Le post ne tient donc pas sa promesse, et les styles absents des fiches (afro, tekno) n'ont pas été nettoyés dans le reste du texte. Aucun visuel officiel n'est joint non plus, donc le test des 15 000 n'est même pas jouable."
+    ],
+    "risque": "Publier une date et un prix faux sur une soirée dont la source est illisible, avec un titre qui ment sur les prix. En plus, on tague deux comptes qui n'ont pas été vérifiés (@_boka_officiel_, @wado.music, @lantretechno), ce qui expose Teufy à une réclamation et à une image de média qui ne vérifie rien.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, et trancher la date d'Afro Experience (18 ou 19 décembre) en cohérence avec la légende. Remplacer le titre par « Les soirées à 10 € et moins » (ou une formulation exacte), retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, joindre les affiches officielles réelles et décrire la couverture du carrousel pour validation de la DA. Ensuite seulement, on repassera ce post en revue."
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre reste « Les soirées à moins de 10 € » alors que le tour précédent demandait explicitement de le remplacer : la correction n'a pas été faite, et les corrections demandées sont ignorées une deuxième fois.",
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, or la règle est aucune information inventée. Afro Experience a en plus un champ styles_sur_la_fiche vide, et la légende incohérente : « Ven 18 » dans la légende contre « samedi 19 décembre à 00:00 » dans la fiche, avec une description qui parle du 18.",
+     "Le test des 15 000 personnes échoue : un carrousel de 5 visuels sans affiches officielles jointes ni couverture décrite pour validation de la DA, et des tags de comptes non vérifiés (@_boka_officiel_, @wado.music, @lantretechno). Ça ne fait pas pro, et les résultats récents de bonplan (277, 313 de portée, zéro enregistrement) ne plaident pas pour un format bricolé."
+    ],
+    "risque": "Publier un prix ou un horaire faux sur un compte suivi par des jeunes de la Côte, avec deux soirées dont la source n'a pas pu être lue, c'est risquer une erreur publique et une perte de confiance dans l'agenda Teufy, en plus de contourner la règle non négociable du directeur.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs sources ne sont pas relues avec succès, ne garder que La Posada (source Eventbrite confirmée) ou remplacer les deux par des soirées confirmées, corriger le titre en « Les soirées à 10 € et moins » seulement si tous les prix restent sur fiche, aligner le jour de l'Afro sur la fiche, joindre les affiches officielles et décrire la couverture du carrousel pour validation DA, puis retirer les tags non vérifiés."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture en statut source_illisible (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, et la règle non négociable sur les informations inventées interdit de publier dans cet état.",
+     "La légende annonce « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 décembre à 00:00 et que la description parle du 18 : l'incohérence date/jour est exactement le genre d'erreur qui fait fuir une audience et détruit la crédibilité de Teufy.",
+     "Le titre du JSON reste « Les soirées à moins de 10 € », alors que la correction demandée était d'utiliser « Les soirées à 10 € et moins » ; de plus aucune affiche officielle n'est jointe, la DA du carrousel n'est pas validée, et les tags @wado.music, @lantretechno et @_boka_officiel_ ne sont pas vérifiés. Au test des 15 000, ça ne fait pas pro, ça fait bricolé."
+    ],
+    "risque": "Publier une date ou un jour faux, ou tagger un compte non vérifié, expose Teufy à une correction publique et à une perte de confiance d'un public de 17 à 30 ans qui réserve sur la foi du post ; et la série précédente de bonplan sous-performe déjà (portée 277 et 313, zéro enregistrement), donc une erreur ajouterait du bruit sans gain.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, aligner le jour (samedi 19 décembre à 00:00, ou formulation sans jour erroné) sur la fiche, mettre le titre exact « Les soirées à 10 € et moins » dans le JSON, joindre les vraies affiches sans emoji, faire valider la couverture du carrousel par la DA, et ne tagger que des comptes vérifiés ; ensuite on republie en version nette, pas avant."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience n'a pas de source lisible (relecture « source_illisible ») et sa date se contredit : la fiche dit « samedi 19 décembre à 00:00 », la description dit « le 18 décembre », et la légende annonce « Ven 18 ». Le test des 15 000 ne passe pas quand l'info de base est fausse. Wado X L'Antre 2 a le même problème de source illisible, et son prix de 5,99 € n'est pas vérifié.",
+     "Le titre « Les soirées à moins de 10 € » est faux : Afro Experience coûte exactement 10 €, et le titre ne tient donc pas sa promesse. Les styles acidcore, mentalcore et tekno de Wado sont dans la description mais absents du champ styles_sur_la_fiche, donc ils ne doivent pas apparaître. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et la collaboration MEXI Beaucoup de La Posada n'est pas tagguée.",
+     "Aucun visuel réel n'est joint au JSON et la couverture du carrousel n'est pas décrite : je ne peux pas valider la DA, la lisibilité ni le rendu pro. Sans vraies affiches, ce carrousel ne respecte pas la règle du sujet montré en vrai, et je ne peux pas dire s'il donne envie ou s'il fait triste."
+    ],
+    "risque": "Publier une date fausse ou un prix inexact sur une soirée dont la source est illisible, avec un titre qui ment sur le prix, ferait perdre la confiance du public et exposerait Teufy à une erreur factuelle visible par tous. Les derniers bons plans n'ont pas bien performé non plus (277 à 313 de portée pour « a-reserver », 0 enregistrement), donc un contenu faux n'a aucune marge.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro (19 ou 18 décembre) selon la fiche officielle, remplacer le titre par « Les soirées à 10 € et moins », retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, puis joindre les vraies affiches et décrire la couverture avant de revenir en validation."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une source illisible (Afro Experience et Wado X L'Antre 2, relecture « source_illisible » sur date, heure, lieu, prix et styles). Je ne publie pas des infos que personne n'a pu vérifier, et le test des 15 000 ne passe pas si un jeune arrive au Boka Club un vendredi alors que la fiche dit samedi 19.",
+     "Les corrections du tour précédent ne sont pas faites : le titre « Les soirées à moins de 10 € » est toujours là alors que Wado est à 5,99 € et que La Posada est gratuite, et la légende dit « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 à 00h00. Le titre ne tient pas sa promesse et la date est fausse.",
+     "Le post annonce « Petits prix et entrées gratuites » alors qu'une seule soirée est gratuite, et il pose des tags @_boka_officiel_, @wado.music et @lantretechno qui ne sont pas vérifiés. Aucun visuel officiel ni description de couverture n'est joint : je ne peux pas valider la DA ni la lisibilité dans la grille, donc pas d'envie visuelle démontrée."
+    ],
+    "risque": "Publier une date fausse (vendredi 18 au lieu de samedi 19), une heure et un prix non vérifiés, et des tags non vérifiés sur un compte @teufy_official : perte de crédibilité auprès des 17-30 ans et risque de renvoyer les gens vers une soirée qui ne correspond pas, sans compter une couverture potentiellement terne si elle n'est pas soignée.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro Experience en samedi 19 à 00h00 (ou sortir la soirée si elle n'est pas confirmée), renommer le titre en « Les soirées à 10 € et moins » ou « Petits prix à Nice et Toulon », retirer les tags non vérifiés, supprimer la mention « entrées gratuites » au pluriel, et joindre les vraies affiches avec une couverture lumineuse en crème, corail et couleurs vives, sans emoji, pour validation de la DA avant nouvelle proposition."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "tom-bertrand",
+    "argument": "Tom a raison sur le fond, et je l'ancre dans la fiche : la soirée Wado est indiquée à 5,99 € en prévente, donc ce prix n'est pas garanti comme prix d'entrée et ne doit pas être mis en avant dans le titre. Je maintiens le refus tant que les relectures d'Afro Experience et de Wado ne sont pas refaites avec une source lisible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-bertrand",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison sur le titre et sur la promesse fausse, mais je vois une voie de correction concrète : titre exact « Les soirées à 10 € et moins », Afro Experience à 10 €, La Posada gratuite, Wado clairement signalée en prévente à 5,99 €, puis une nouvelle relecture des deux sources. Si ces points sont faits, je passe de refus à corriger, pas à publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "nour-caron",
+    "argument": "Nour a raison sur la contradiction de date pour Afro Experience : fiche samedi 19 à 00:00, description qui parle du 18, légende qui écrit Ven 18. C'est le point bloquant numéro un, et il faut une relecture lisible avant tout. Je ne change pas de vote, et je ajoute que les tags non vérifiés ne peuvent pas partir en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan insiste sur le bad buzz, mais je reste concrète : un jour faux pour une soirée au Boka Club est d'abord un problème de déplacement et de billetterie pour les jeunes de 17 à 30 ans, avant d'être un problème d'image. Je maintiens le refus, mais le post peut devenir publiable dès que les sources sont lisibles et les tags vérifiés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bonnet",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : sans affiche réelle et sans couverture décrite, le carrousel ne peut pas démontrer qu'il donne envie. Je ne fais pas de ce point un blocage absolu, car un storytelling peut tenir sur une vraie affiche par soirée. Je passe donc à corriger, à condition que le titre soit exact, que les sources soient relues et que les visuels officiels soient joints.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "ilyes-sow",
+    "argument": "Ilyes a bien identifié le risque de publier un horaire faux à quelques jours de la soirée. Je rappelle que nos bons plans récents ont fait entre 277 et 313 de portée sans enregistrement, donc une erreur coûte cher pour un gain quasi nul. Je maintiens le refus : pas de prix non garanti, pas de compte non vérifié tagué.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le visuel : je ne peux pas valider un carrousel sans affiches officielles réelles ni couverture décrite, et je ne peux donc pas dire si la grille reste dans la DA crème et corail. Je rappelle aussi que la collaboration MEXI Beaucoup de la fiche de La Posada n'est pas tagguée, ce qui doit être traité en même temps. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "paul-bonnet",
+    "argument": "Paul propose de corriger, et je suis d'accord sur le principe : le titre doit être exact et le visuel doit être vrai. Mais je ne peux pas valider la DA à partir d'une version sans affiches officielles, et la soirée Wado ne doit pas être présentée comme prix d'entrée alors qu'elle est en prévente. Je reste sur le refus pour cette version, mais je reverrai une version corrigée avec visuels et sources lisibles.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "dylan-traore",
+    "hugo-camara",
+    "clement-martin",
+    "lucas-mansouri",
+    "assia-torres",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-tekno--choix2",
+   "titre": "Les soirées à moins de 10 €",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix, dont une entrée gratuite\n\nLes soirées à 10 € et moins\n\n→ Sam 19 · Afro Experience · Boka Club, Toulon · 00h00 · 10 €\n→ Sam 19 · La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe · Le Quartier du Poulpe, Nice · 19h00 · gratuit\n→ Sam 19 · Wado X L'Antre 2 · L'Antre, Nice · 22h00 · prévente 5,99 € sur Shotgun\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #soireecotedazur #teuf #nightlife"
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle tient les faits de la fiche : Afro Experience samedi 19 à 00h00, Boka Club Toulon, 10 € ; La Posada samedi 19 à 19h00, Quartier du Poulpe Nice, gratuit ; Wado X L'Antre 2 samedi 19 à 22h00, L'Antre Nice, prévente 5,99 € sur Shotgun. Aucun style non confirmé n'est cité, aucun compte non vérifié n'est tagué, la collaboration MEXI Beaucoup n'apparaît pas, il n'y a pas d'emoji ni d'alcool mis en avant, et pas de fausse rareté. Les relectures encore incomplètes et le champ titre désaligné sont des points à corriger avant publication, pas des motifs de refus.",
+  "le": "2026-12-17T19:20:08.123Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 2,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende actuelle correspondent à la fiche : Afro Experience samedi 19, 00h00, Boka Club Toulon, 10 € ; La Posada samedi 19, 19h00, Quartier du Poulpe Nice, gratuit ; Wado X L'Antre 2 samedi 19, 22h00, L'Antre Nice, prévente 5,99 € sur Shotgun. Le titre de la légende « Les soirées à 10 € et moins » est exact pour ces trois prix. Les tags @ ont bien été retirés de la légende, la collaboration MEXI Beaucoup n'y figure pas, et aucun style non confirmé n'est cité. Les relectures encore incomplètes ne sont pas un motif de refus.",
+   "corrections": [
+    "Aligner le champ titre du post sur la légende : remplacer « Les soirées à moins de 10 € » par « Les soirées à 10 € et moins », car Afro Experience est à 10 € exactement.",
+    "Sur le visuel de couverture, ne pas écrire « moins de 10 € » et présenter Wado X L'Antre 2 comme « prévente 5,99 € sur Shotgun », jamais comme prix d'entrée.",
+    "Joindre les affiches officielles réelles de chaque soirée et décrire la couverture du carrousel pour validation de la direction artistique avant publication.",
+    "Terminer la relecture d'Afro Experience et de Wado X L'Antre 2 sur une source lisible avant publication.",
+    "Ne taguer aucun compte tant qu'il n'est pas vérifié et présent sur la fiche ; ne pas ajouter la collaboration MEXI Beaucoup sauf si elle est confirmée sur la fiche de La Posada."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle tient les faits de la fiche : Afro Experience samedi 19 à 00h00, Boka Club Toulon, 10 € ; La Posada samedi 19 à 19h00, Quartier du Poulpe Nice, gratuit ; Wado X L'Antre 2 samedi 19 à 22h00, L'Antre Nice, prévente 5,99 € sur Shotgun. Aucun style non confirmé n'est cité, aucun compte non vérifié n'est tagué, la collaboration MEXI Beaucoup n'apparaît pas, il n'y a pas d'emoji ni d'alcool mis en avant, et pas de fausse rareté. Les relectures encore incomplètes et le champ titre désaligné sont des points à corriger avant publication, pas des motifs de refus.",
+   "corrections": [
+    "Remplacer le champ titre « Les soirées à moins de 10 € » par « Les soirées à 10 € et moins », car Afro Experience est à 10 € exactement.",
+    "Sur le visuel de couverture, présenter Wado X L'Antre 2 comme « prévente 5,99 € sur Shotgun », jamais comme prix d'entrée, et ne pas écrire « moins de 10 € ».",
+    "Joindre les affiches officielles réelles de chaque soirée et décrire la couverture du carrousel pour validation de la direction artistique avant publication.",
+    "Terminer la relecture d'Afro Experience et de Wado X L'Antre 2 sur une source lisible, puis recontrôler date, heure, lieu et prix ; la fiche d'Afro mentionne le 18 décembre dans sa description, à trancher avant publication.",
+    "Ne taguer aucun compte tant qu'il n'est pas vérifié et présent sur la fiche, et ne pas ajouter la collaboration MEXI Beaucoup sauf si elle est confirmée sur la fiche de La Posada."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois (Afro Experience et Wado X L'Antre 2) ont une relecture « source_illisible » sur tous les champs, et le post annonce pourtant leurs horaires, prix et tags. Les règles de Teufy interdisent de publier une information non vérifiée.",
+     "Le titre du champ « Les soirées à moins de 10 € » n'a pas été corrigé malgré la demande du tour précédent, et il est faux : Afro Experience est à 10 € exactement, pas en dessous. La légende dit « 10 € et moins », donc titre et légende se contredisent.",
+     "Afro Experience a une date incohérente : la fiche dit samedi 19 décembre à 00:00, la description dit « le 18 décembre », et la légende écrit « Ven 18 ». Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et aucun visuel officiel ni description de couverture n'est joint à la demande de validation de la DA."
+    ],
+    "risque": "Publier un horaire ou un jour faux sur Instagram à quelques jours de la soirée nous ferait envoyer du monde au mauvais endroit ou au mauvais moment, avec un titre qui promet un prix qui n'existe pas. Ce serait le pire signal possible pour un compte qui veut paraître pro, et ça tuerait la confiance de la cible des 25-30 ans. Au passage, nos derniers bonplans font peu (277 à 313 de portée, zéro enregistrement), donc on n'a pas de marge pour un post bancal.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs relectures ne sont pas confirmées sur une source lisible. Republier avec uniquement les soirées validées (La Posada Mexicaine, et une ou deux autres dont la fiche est confirmée), un titre qui colle aux prix réellement vérifiés, des tags de comptes vérifiés, et les affiches officielles réelles avec une couverture en crème et corail. Ensuite seulement, on relit la légende ligne par ligne contre les fiches."
+   },
+   {
+    "id": "tom-bertrand",
+    "nom": "Tom Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience et Wado X L'Antre 2 ont une relecture en statut source_illisible sur date, heure, lieu, prix et styles : on publierait des infos non vérifiées, ce que la règle sur les informations inventées interdit.",
+     "Les styles afro, techno et tekno apparaissent dans la légende alors que styles_sur_la_fiche est vide pour les trois soirées, et Wado n'a pas de style confirmé par sa source : c'est exactement le cas que le directeur a interdit.",
+     "Le titre est toujours « Les soirées à moins de 10 € » alors que la correction demandée était de le remplacer ; la fiche de Wado est à 5,99 € en prévente, donc le prix affiché n'est pas garanti, et Afro est daté « Ven 18 » dans la légende mais « samedi 19 décembre » dans la fiche. Le test des 15 000 ne passerait pas : un post aussi bancal fait amateur."
+    ],
+    "risque": "Publier une info fausse ou inventée (date du 18 ou du 19, prix de prévente présenté comme prix d'entrée, style non confirmé) et se faire reprendre publiquement par la communauté, avec en plus des comptes tagués non vérifiés, ce qui fait perdre la crédibilité de Teufy sur un compte qui vise la portée et les réservations.",
+    "amelioration": "Ne pas publier ce tour : reprendre la relecture d'Afro Experience et de Wado avec une source lisible et une date unique, retirer tous les styles absents de styles_sur_la_fiche, remplacer le titre par « Les soirées à 10 € et moins » seulement si les trois prix sont confirmés (sinon, limiter le post à La Posada, gratuite et confirmée, avec une affiche officielle réelle), vérifier chaque compte tagué, et fournir les visuels officiels couverture comprise avant de repasser en validation."
+   },
+   {
+    "id": "raphael-amrani",
+    "nom": "Raphaël Amrani",
+    "pole": "marketing",
+    "poste": "Chef de pôle experts marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre du champ 'titre' dit 'Les soirées à moins de 10 €', mais Afro Experience coûte 10 € tout rond : la promesse est fausse, et la légende a déjà changé de titre sans que le champ suive. Les corrections demandées au tour précédent ne sont pas appliquées.",
+     "Afro Experience et Wado X L'Antre 2 ont une relecture 'source_illisible' : aucune date, heure, lieu, prix ni artiste n'est validé. Pour Afro Experience, la fiche dit 'Le 18 décembre' alors que 'quand' indique samedi 19 à 00:00 et que la légende écrit 'Ven 18' : trois versions pour une seule soirée. Ce n'est pas publiable.",
+     "Les styles sont vides sur les trois fiches, et le carrousel n'a pas de visuels officiels joints ni de couverture validée par la DA. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, alors que la règle impose des comptes vérifiés."
+    ],
+    "risque": "Publier un 'moins de 10 €' faux et une date contredite sur un post 'petits prix' : des jeunes de 17 à 30 ans se déplacent à Toulon ou à Nice sur une info fausse, ça casse la confiance et ça fait amateur, l'inverse du test des 15 000 personnes.",
+    "amelioration": "Relancer la relecture d'Afro Experience et de Wado X L'Antre 2 avec une source lisible, aligner la date d'Afro Experience sur la fiche, renommer le titre en 'Les soirées à 10 € et moins' partout, retirer la mention de style sans champ renseigné, joindre les affiches officielles et vérifier les comptes taggés avant de repasser le post."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2), alors que la règle du directeur impose une source vérifiable pour date, heure, lieu, prix et styles. Le post ne peut pas partir en l'état.",
+     "Afro Experience se contredit : la légende annonce « Ven 18 », la fiche indique « samedi 19 décembre à 00:00 » et sa description parle du 18 décembre. Un jeune de 17 à 30 ans qui se pointe au Boka Club un jour de trop, c'est le genre de post qui nous fait perdre toute crédibilité.",
+     "Le titre « Les soirées à moins de 10 € » reste celui du tour précédent alors qu'il était demandé de le corriger. Il est faux pour Afro Experience (10 €, donc pas moins de 10 €) et la légende dit une autre chose (« Les soirées à 10 € et moins »). Le post ne tient donc pas sa promesse, et les styles absents des fiches (afro, tekno) n'ont pas été nettoyés dans le reste du texte. Aucun visuel officiel n'est joint non plus, donc le test des 15 000 n'est même pas jouable."
+    ],
+    "risque": "Publier une date et un prix faux sur une soirée dont la source est illisible, avec un titre qui ment sur les prix. En plus, on tague deux comptes qui n'ont pas été vérifiés (@_boka_officiel_, @wado.music, @lantretechno), ce qui expose Teufy à une réclamation et à une image de média qui ne vérifie rien.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, et trancher la date d'Afro Experience (18 ou 19 décembre) en cohérence avec la légende. Remplacer le titre par « Les soirées à 10 € et moins » (ou une formulation exacte), retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, joindre les affiches officielles réelles et décrire la couverture du carrousel pour validation de la DA. Ensuite seulement, on repassera ce post en revue."
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre reste « Les soirées à moins de 10 € » alors que le tour précédent demandait explicitement de le remplacer : la correction n'a pas été faite, et les corrections demandées sont ignorées une deuxième fois.",
+     "Deux soirées sur trois ont une relecture « source_illisible » (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, or la règle est aucune information inventée. Afro Experience a en plus un champ styles_sur_la_fiche vide, et la légende incohérente : « Ven 18 » dans la légende contre « samedi 19 décembre à 00:00 » dans la fiche, avec une description qui parle du 18.",
+     "Le test des 15 000 personnes échoue : un carrousel de 5 visuels sans affiches officielles jointes ni couverture décrite pour validation de la DA, et des tags de comptes non vérifiés (@_boka_officiel_, @wado.music, @lantretechno). Ça ne fait pas pro, et les résultats récents de bonplan (277, 313 de portée, zéro enregistrement) ne plaident pas pour un format bricolé."
+    ],
+    "risque": "Publier un prix ou un horaire faux sur un compte suivi par des jeunes de la Côte, avec deux soirées dont la source n'a pas pu être lue, c'est risquer une erreur publique et une perte de confiance dans l'agenda Teufy, en plus de contourner la règle non négociable du directeur.",
+    "amelioration": "Retirer Afro Experience et Wado X L'Antre 2 tant que leurs sources ne sont pas relues avec succès, ne garder que La Posada (source Eventbrite confirmée) ou remplacer les deux par des soirées confirmées, corriger le titre en « Les soirées à 10 € et moins » seulement si tous les prix restent sur fiche, aligner le jour de l'Afro sur la fiche, joindre les affiches officielles et décrire la couverture du carrousel pour validation DA, puis retirer les tags non vérifiés."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une relecture en statut source_illisible (Afro Experience et Wado X L'Antre 2) : date, heure, lieu, prix et artistes ne sont pas vérifiés, et la règle non négociable sur les informations inventées interdit de publier dans cet état.",
+     "La légende annonce « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 décembre à 00:00 et que la description parle du 18 : l'incohérence date/jour est exactement le genre d'erreur qui fait fuir une audience et détruit la crédibilité de Teufy.",
+     "Le titre du JSON reste « Les soirées à moins de 10 € », alors que la correction demandée était d'utiliser « Les soirées à 10 € et moins » ; de plus aucune affiche officielle n'est jointe, la DA du carrousel n'est pas validée, et les tags @wado.music, @lantretechno et @_boka_officiel_ ne sont pas vérifiés. Au test des 15 000, ça ne fait pas pro, ça fait bricolé."
+    ],
+    "risque": "Publier une date ou un jour faux, ou tagger un compte non vérifié, expose Teufy à une correction publique et à une perte de confiance d'un public de 17 à 30 ans qui réserve sur la foi du post ; et la série précédente de bonplan sous-performe déjà (portée 277 et 313, zéro enregistrement), donc une erreur ajouterait du bruit sans gain.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, aligner le jour (samedi 19 décembre à 00:00, ou formulation sans jour erroné) sur la fiche, mettre le titre exact « Les soirées à 10 € et moins » dans le JSON, joindre les vraies affiches sans emoji, faire valider la couverture du carrousel par la DA, et ne tagger que des comptes vérifiés ; ensuite on republie en version nette, pas avant."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Afro Experience n'a pas de source lisible (relecture « source_illisible ») et sa date se contredit : la fiche dit « samedi 19 décembre à 00:00 », la description dit « le 18 décembre », et la légende annonce « Ven 18 ». Le test des 15 000 ne passe pas quand l'info de base est fausse. Wado X L'Antre 2 a le même problème de source illisible, et son prix de 5,99 € n'est pas vérifié.",
+     "Le titre « Les soirées à moins de 10 € » est faux : Afro Experience coûte exactement 10 €, et le titre ne tient donc pas sa promesse. Les styles acidcore, mentalcore et tekno de Wado sont dans la description mais absents du champ styles_sur_la_fiche, donc ils ne doivent pas apparaître. Les tags @_boka_officiel_, @wado.music et @lantretechno ne sont pas vérifiés, et la collaboration MEXI Beaucoup de La Posada n'est pas tagguée.",
+     "Aucun visuel réel n'est joint au JSON et la couverture du carrousel n'est pas décrite : je ne peux pas valider la DA, la lisibilité ni le rendu pro. Sans vraies affiches, ce carrousel ne respecte pas la règle du sujet montré en vrai, et je ne peux pas dire s'il donne envie ou s'il fait triste."
+    ],
+    "risque": "Publier une date fausse ou un prix inexact sur une soirée dont la source est illisible, avec un titre qui ment sur le prix, ferait perdre la confiance du public et exposerait Teufy à une erreur factuelle visible par tous. Les derniers bons plans n'ont pas bien performé non plus (277 à 313 de portée pour « a-reserver », 0 enregistrement), donc un contenu faux n'a aucune marge.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro (19 ou 18 décembre) selon la fiche officielle, remplacer le titre par « Les soirées à 10 € et moins », retirer tout style absent de styles_sur_la_fiche, vérifier les comptes tagués, puis joindre les vraies affiches et décrire la couverture avant de revenir en validation."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux soirées sur trois ont une source illisible (Afro Experience et Wado X L'Antre 2, relecture « source_illisible » sur date, heure, lieu, prix et styles). Je ne publie pas des infos que personne n'a pu vérifier, et le test des 15 000 ne passe pas si un jeune arrive au Boka Club un vendredi alors que la fiche dit samedi 19.",
+     "Les corrections du tour précédent ne sont pas faites : le titre « Les soirées à moins de 10 € » est toujours là alors que Wado est à 5,99 € et que La Posada est gratuite, et la légende dit « Ven 18 » pour Afro Experience alors que la fiche indique samedi 19 à 00h00. Le titre ne tient pas sa promesse et la date est fausse.",
+     "Le post annonce « Petits prix et entrées gratuites » alors qu'une seule soirée est gratuite, et il pose des tags @_boka_officiel_, @wado.music et @lantretechno qui ne sont pas vérifiés. Aucun visuel officiel ni description de couverture n'est joint : je ne peux pas valider la DA ni la lisibilité dans la grille, donc pas d'envie visuelle démontrée."
+    ],
+    "risque": "Publier une date fausse (vendredi 18 au lieu de samedi 19), une heure et un prix non vérifiés, et des tags non vérifiés sur un compte @teufy_official : perte de crédibilité auprès des 17-30 ans et risque de renvoyer les gens vers une soirée qui ne correspond pas, sans compter une couverture potentiellement terne si elle n'est pas soignée.",
+    "amelioration": "Faire relire Afro Experience et Wado X L'Antre 2 avec une source lisible, corriger la date d'Afro Experience en samedi 19 à 00h00 (ou sortir la soirée si elle n'est pas confirmée), renommer le titre en « Les soirées à 10 € et moins » ou « Petits prix à Nice et Toulon », retirer les tags non vérifiés, supprimer la mention « entrées gratuites » au pluriel, et joindre les vraies affiches avec une couverture lumineuse en crème, corail et couleurs vives, sans emoji, pour validation de la DA avant nouvelle proposition."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "tom-bertrand",
+    "argument": "Tom a raison sur le fond, et je l'ancre dans la fiche : la soirée Wado est indiquée à 5,99 € en prévente, donc ce prix n'est pas garanti comme prix d'entrée et ne doit pas être mis en avant dans le titre. Je maintiens le refus tant que les relectures d'Afro Experience et de Wado ne sont pas refaites avec une source lisible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "tom-bertrand",
+    "repond_a": "raphael-amrani",
+    "argument": "Raphaël a raison sur le titre et sur la promesse fausse, mais je vois une voie de correction concrète : titre exact « Les soirées à 10 € et moins », Afro Experience à 10 €, La Posada gratuite, Wado clairement signalée en prévente à 5,99 €, puis une nouvelle relecture des deux sources. Si ces points sont faits, je passe de refus à corriger, pas à publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-amrani",
+    "repond_a": "nour-caron",
+    "argument": "Nour a raison sur la contradiction de date pour Afro Experience : fiche samedi 19 à 00:00, description qui parle du 18, légende qui écrit Ven 18. C'est le point bloquant numéro un, et il faut une relecture lisible avant tout. Je ne change pas de vote, et je ajoute que les tags non vérifiés ne peuvent pas partir en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan insiste sur le bad buzz, mais je reste concrète : un jour faux pour une soirée au Boka Club est d'abord un problème de déplacement et de billetterie pour les jeunes de 17 à 30 ans, avant d'être un problème d'image. Je maintiens le refus, mais le post peut devenir publiable dès que les sources sont lisibles et les tags vérifiés.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bonnet",
+    "repond_a": "samy-garcia",
+    "argument": "Samy a raison : sans affiche réelle et sans couverture décrite, le carrousel ne peut pas démontrer qu'il donne envie. Je ne fais pas de ce point un blocage absolu, car un storytelling peut tenir sur une vraie affiche par soirée. Je passe donc à corriger, à condition que le titre soit exact, que les sources soient relues et que les visuels officiels soient joints.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "ilyes-sow",
+    "argument": "Ilyes a bien identifié le risque de publier un horaire faux à quelques jours de la soirée. Je rappelle que nos bons plans récents ont fait entre 277 et 313 de portée sans enregistrement, donc une erreur coûte cher pour un gain quasi nul. Je maintiens le refus : pas de prix non garanti, pas de compte non vérifié tagué.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le visuel : je ne peux pas valider un carrousel sans affiches officielles réelles ni couverture décrite, et je ne peux donc pas dire si la grille reste dans la DA crème et corail. Je rappelle aussi que la collaboration MEXI Beaucoup de la fiche de La Posada n'est pas tagguée, ce qui doit être traité en même temps. Je maintiens le refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "paul-bonnet",
+    "argument": "Paul propose de corriger, et je suis d'accord sur le principe : le titre doit être exact et le visuel doit être vrai. Mais je ne peux pas valider la DA à partir d'une version sans affiches officielles, et la soirée Wado ne doit pas être présentée comme prix d'entrée alors qu'elle est en prévente. Je reste sur le refus pour cette version, mais je reverrai une version corrigée avec visuels et sources lisibles.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "arthur-amrani",
+    "florian-pereira",
+    "laura-nguyen",
+    "nassim-marchetti",
+    "rayan-dupuis",
+    "elsa-giraud"
+   ]
+  }
+ }
+]

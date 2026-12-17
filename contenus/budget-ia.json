@@ -4,19 +4,19 @@
  "total": {
   "tavily": 338,
   "groq": 2340,
-  "anthropic": 72
+  "anthropic": 113
  },
  "aujourdhui": {
   "groq": 110,
   "tavily": 16,
-  "anthropic": 6
+  "anthropic": 47
  },
- "euros_jour": 0.06,
- "euros_mois": 2.07,
+ "euros_jour": 0.47,
+ "euros_mois": 2.48,
  "euros_ia": {
   "anthropic": {
-   "jour": 0.06,
-   "mois": 2.07
+   "jour": 0.47,
+   "mois": 2.48
   },
   "tavily": {
    "jour": 0,
