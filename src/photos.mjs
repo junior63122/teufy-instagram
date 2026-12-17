@@ -104,6 +104,9 @@ export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public
 // 17/12/2026 (directeur : grille « trop sombre et triste ») : photos trop sombres (luminosité moyenne < 45 sur 255, mesurée le
 // 17/12/2026) retirées des couvertures.
 export const TROP_SOMBRES = ['fetes-2', 'fetes-3', 'fetes-4', 'fetes-5', 'fetes-6', 'fetes-8', 'foule-9', 'foule-11', 'techno-4', 'techno-7', 'techno-9'];
+// Photos claires (luminosité moyenne ≥ 80 sur 255, mesurée le 17/12/2026) : seules gardées pour la mise « bandeau », dont la
+// moitié haute est la photo (une photo sombre coupait la case en deux).
+export const LUMINEUSES = ['fetes-11', 'fetes-13', 'foule-1', 'foule-3', 'foule-12', 'foule-14', 'foule-21', 'foule-22', 'plage-2', 'plage-3', 'plage-4', 'plage-5', 'plage-6', 'plage-7', 'plage-8', 'plage-9', 'potes-2', 'potes-3', 'techno-3', 'techno-6', 'techno-11', 'techno-12'];
 export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, 'studio', 'public', 'decors', 'vraies')).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')).filter((f) => !TROP_SOMBRES.includes(f)); } catch { return []; } })();
 // 17/12/2026 : les carrousels de soirées tournent entre crème (« cadre »), corail (« bandeau ») et la vraie affiche en héros
 // (« affiche ») : plus aucune couverture de soirées sur fond noir.

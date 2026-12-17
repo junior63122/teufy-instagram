@@ -43,6 +43,9 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
   const hautBandeau = debat ? (long ? 420 : 620) : 680; // hauteur de la photo du bandeau
   const vign = vignettes?.length ? vignettes.slice(0, 3) : [];
   const affiche = m === 'affiche';
+  // 17/12/2026 (critique) : la mise « affiche » alterne titre en bas et titre en haut (selon le titre), pour casser la structure
+  // toujours identique de la grille ; « glisse → » retiré des couvertures (Instagram montre déjà l'icône du carrousel).
+  const afficheHaut = affiche && titre.length % 2 === 1;
   const petites = m === 'cadre' || m === 'bandeau';
   const pile = vign.length && !affiche ? (
     <div style={{display: 'flex', justifyContent: centre ? 'center' : 'flex-start', paddingLeft: 10}}>
@@ -65,7 +68,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
           ))}
         </div>
       ) : null}
-      {sous || glisse ? <div style={{display: 'flex', justifyContent: centre ? 'center' : 'space-between', alignItems: 'baseline', gap: 24, fontFamily: B, color: encre, marginTop: 22}}><Ajuste max={36} lignes={2} interligne={1.25} style={{flex: centre ? undefined : 1, minWidth: 0, maxWidth: centre ? 760 : undefined, fontWeight: 500, opacity: 0.85, textAlign: centre ? 'center' : 'left'}}>{sous ?? ''}</Ajuste>{glisse && !centre ? <span data-verif="bloc" style={{fontWeight: 700, fontSize: 30, whiteSpace: 'nowrap'}}>glisse →</span> : null}</div> : null}
+      {sous ? <div style={{display: 'flex', justifyContent: centre ? 'center' : 'space-between', alignItems: 'baseline', gap: 24, fontFamily: B, color: encre, marginTop: 22}}><Ajuste max={36} lignes={2} interligne={1.25} style={{flex: centre ? undefined : 1, minWidth: 0, maxWidth: centre ? 760 : undefined, fontWeight: 500, opacity: 0.85, textAlign: centre ? 'center' : 'left'}}>{sous ?? ''}</Ajuste></div> : null}
     </>
   );
   return (
@@ -80,11 +83,12 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
           {/* 17/12/2026 (critique) : une affiche sombre donnait un fond sombre, et le bas redevenait noir. Voile coloré (corail vers
               violet) pour réchauffer, et bas moins noir. */}
           <AbsoluteFill style={{background: `linear-gradient(160deg, ${C.corail} 0%, #8B3DFF 100%)`, mixBlendMode: 'soft-light', opacity: 0.75}} />
-          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.2) 0%, rgba(11,11,15,0) 30%, rgba(11,11,15,.1) 55%, rgba(11,11,15,.6) 82%, rgba(11,11,15,.68) 100%)'}} />
+          <AbsoluteFill style={{background: afficheHaut ? 'linear-gradient(180deg, rgba(11,11,15,.62) 0%, rgba(11,11,15,.5) 30%, rgba(11,11,15,0) 48%, rgba(11,11,15,.1) 100%)' : 'linear-gradient(180deg, rgba(11,11,15,.2) 0%, rgba(11,11,15,0) 30%, rgba(11,11,15,.1) 55%, rgba(11,11,15,.6) 82%, rgba(11,11,15,.68) 100%)'}} />
+          {/* affiche un peu plus petite (son propre titre ne doit pas écraser le nôtre), affiches voisines atténuées */}
           {vign.slice(1, 3).map((v, i) => (
-            <Img key={v} src={staticFile(v)} style={{position: 'absolute', top: 190, [i ? 'right' : 'left']: 40, width: 300, height: 400, objectFit: 'cover', borderRadius: 12, border: `4px solid ${C.creme}`, transform: `rotate(${i ? 7 : -7}deg)`, boxShadow: '0 20px 50px rgba(0,0,0,.45)', opacity: 0.95}} />
+            <Img key={v} src={staticFile(v)} style={{position: 'absolute', top: afficheHaut ? 660 : 200, [i ? 'right' : 'left']: 60, width: 260, height: 346, objectFit: 'cover', borderRadius: 12, border: `4px solid ${C.creme}`, transform: `rotate(${i ? 7 : -7}deg)`, boxShadow: '0 20px 50px rgba(0,0,0,.45)', filter: 'brightness(.8) saturate(.9)'}} />
           ))}
-          <Img src={staticFile(vign[0])} style={{position: 'absolute', left: (1080 - 470) / 2, top: 120, width: 470, height: 588, objectFit: 'cover', borderRadius: 14, border: `5px solid ${C.creme}`, transform: 'rotate(-1.5deg)', boxShadow: '0 30px 80px rgba(0,0,0,.55)'}} />
+          <Img src={staticFile(vign[0])} style={{position: 'absolute', left: (1080 - 410) / 2, top: afficheHaut ? 600 : 130, width: 410, height: 512, objectFit: 'cover', borderRadius: 14, border: `5px solid ${C.creme}`, transform: 'rotate(-1.5deg)', boxShadow: '0 30px 80px rgba(0,0,0,.55)'}} />
         </>
       ) : null}
       {m === 'cadre' ? (
@@ -95,8 +99,10 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
       {m === 'bandeau' ? (
         <>
           <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: hautBandeau, overflow: 'hidden'}}>
-            <Photo src={photo!} position={position} />
-            <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.5) 0%, rgba(11,11,15,0) 30%)'}} />
+            <Photo src={photo!} position={position} style={vif ? {filter: 'contrast(1.04) saturate(1.25) brightness(1.15)'} : undefined} />
+            {/* 17/12/2026 (critique) : une photo sombre coupait la case en deux ; voile corail pour lier la photo à l'aplat */}
+            {vif ? <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(255,90,60,0) 40%, ${C.corail} 100%)`, opacity: 0.55}} /> : null}
+            <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,11,15,.4) 0%, rgba(11,11,15,0) 25%)'}} />
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: hautBandeau, height: 10, background: vif ? C.nuit : C.corail}} />
         </>
@@ -105,7 +111,7 @@ export const Couverture: React.FC<{photo?: string; position?: string; rubrique: 
       {grand ? (
         <div style={{position: 'absolute', left: 50, top: 150, fontFamily: T, fontWeight: 800, fontStretch: '75%', fontSize: 420, lineHeight: 0.8, letterSpacing: '-0.04em', color: C.corail}}>{grand}</div>
       ) : null}
-      {m === 'haut' ? (
+      {m === 'haut' || afficheHaut ? (
         <>
           <div style={{position: 'absolute', left: 56, right: 56, top: 150}}>{texte}</div>
           {pile ? <div style={{position: 'absolute', right: 70, bottom: BAS_GRILLE, display: 'flex', justifyContent: 'flex-end'}}>{pile}</div> : null}

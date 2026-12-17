@@ -26,7 +26,7 @@ const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/
 import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
 import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
-import { BANQUE, BANQUE_VRAIES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
+import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
 import { adresseVersionnee, servieIdentique, LOCAUX } from './medias-en-ligne.mjs';
@@ -1500,6 +1500,8 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
         entree.photo = `decors/vraies/${couv}.jpg`; entree.photoFin = `decors/vraies/${fin}.jpg`;
         PHOTO_COUV = `vraies/${couv}`; VRAIE_COUV = true;
         if (!MISES_VRAIES.includes(entree.mise)) entree.mise = MISE_COUV = choisirMise(misesRecentes([...AMORCE_PHOTOS, ...hist]), MISES_VRAIES);
+        // 17/12/2026 : la mise « bandeau » ne prend qu'une photo claire (la moitié haute de la case est la photo).
+        if (entree.mise === 'bandeau' && !LUMINEUSES.includes(couv)) { const claire = choisirPhoto(pref, recentes, BANQUE_VRAIES.filter((x) => LUMINEUSES.includes(x))); if (claire && LUMINEUSES.includes(claire)) { entree.photo = `decors/vraies/${claire}.jpg`; PHOTO_COUV = `vraies/${claire}`; } }
       }
       const lancer = async () => { await writeFile(fe, JSON.stringify(entree)); return spawnSync('node', [path.join(ROOT, 'studio', 'scripts', 'affiches.mjs'), fe, dir], { cwd: path.join(ROOT, 'studio'), stdio: 'inherit', timeout: 15 * 60e3, env: { ...process.env, NODE_USE_ENV_PROXY: '1', GEMINI_EN_PAUSE: (await import('./llm.mjs')).geminiEnPause(config) ? '1' : '0' } }); };
       let r = await lancer();

@@ -45,3 +45,14 @@ test('critique de la nouvelle DA : mot mis en avant lisible et jamais coupé', (
   assert.match(tsx, /const accentFond = vif \|\| m === 'affiche' \? C\.nuit : undefined;/);
   assert.match(tsx, /mixBlendMode: 'soft-light'/);
 });
+
+test('défauts restants corrigés : affiche plus petite, titre en haut ou en bas, bandeau sur photo claire, plus de « glisse »', async () => {
+  assert.match(tsx, /const afficheHaut = affiche && titre\.length % 2 === 1;/);
+  assert.match(tsx, /m === 'haut' \|\| afficheHaut/);
+  assert.match(tsx, /width: 410, height: 512/);
+  assert.doesNotMatch(tsx, />glisse →</);
+  const { LUMINEUSES, BANQUE_VRAIES } = await import('../src/photos.mjs');
+  assert.ok(BANQUE_VRAIES.filter((x) => LUMINEUSES.includes(x)).length >= 10);
+  const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
+  assert.match(run, /entree\.mise === 'bandeau' && !LUMINEUSES\.includes\(couv\)/);
+});
