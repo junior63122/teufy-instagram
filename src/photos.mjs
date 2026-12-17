@@ -89,7 +89,11 @@ export async function photoSource({ univers, saison, fetes = false, debat = fals
 const BANQUE_DE_BASE = ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers', 'selfie', 'rooftop', 'taxi', 'baskets', 'file'];
 // 23/11/2026 (directeur : « tout se ressemble ») : la banque grandit chaque jour (variantes « danse-2 », « foule-3 »… générées par
 // le robot dans le style de la DA, src/run.mjs enrichirDA) ; elle est lue sur le disque.
-export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public', 'decors', 'da'); const l = readdirSync(d).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')); return [...new Set([...BANQUE_DE_BASE.filter((x) => l.includes(x)), ...l])]; } catch { return BANQUE_DE_BASE; } })();
+// 17/12/2026 : photos où l'alcool est au centre (verres levés, cocktails : « terrasse », « terrasse-2 » et leurs variantes)
+// retirées des couvertures (« aucun alcool mis en avant »), et c'était la scène la plus répétée de la grille.
+export const AVEC_ALCOOL = ['terrasse', 'terrasse-2'];
+const sansAlcool = (x) => !AVEC_ALCOOL.some((a) => x === a || x.startsWith(`${a}-`));
+export const BANQUE = (() => { try { const d = path.join(ROOT, 'studio', 'public', 'decors', 'da'); const l = readdirSync(d).filter((f) => f.endsWith('.jpg')).map((f) => f.replace(/\.jpg$/, '')); return [...new Set([...BANQUE_DE_BASE.filter((x) => l.includes(x)), ...l])].filter(sansAlcool); } catch { return BANQUE_DE_BASE.filter(sansAlcool); } })();
 // 03/12/2026 (directeur, capture de la grille : « t'étais pas censé faire un beau flux ? ») : la même photo des deux garçons
 // au cocktail revenait à 7 cases (« terrasse » puis « terrasse-2 », variante générée de la même scène). Une variante compte
 // maintenant comme sa photo d'origine (famille), et la fenêtre couvre 4 rangées (ce qu'on voit d'un coup sur un téléphone).
@@ -114,7 +118,7 @@ export function photosRecentes(historique, n = FENETRE) {
 export function choisirPhoto(preferees, recentes, banque = BANQUE) {
   // Chaque thème préféré compte avec toutes ses variantes (« danse », « danse-2 »…), la moins vue en premier.
   const variantes = (p) => banque.filter((b) => b === p || b.startsWith(`${p}-`)).sort((a, b) => (recentes.indexOf(a) < 0 ? -1 : recentes.indexOf(a)) - (recentes.indexOf(b) < 0 ? -1 : recentes.indexOf(b)));
-  const ordre = [...new Set([...preferees.flatMap((p) => { const v = variantes(p); return v.length ? v : [p]; }), ...banque])];
+  const ordre = [...new Set([...preferees.flatMap((p) => { const v = variantes(p); return v.length ? v : [p]; }), ...banque])].filter(sansAlcool);
   const familles = new Set(recentes.map(famille));
   const libre = ordre.find((x) => !familles.has(famille(x))) || ordre.find((x) => !recentes.includes(x));
   if (libre) return libre;
@@ -124,7 +128,9 @@ export function choisirPhoto(preferees, recentes, banque = BANQUE) {
 // Mises en page des couvertures (19/11/2026, directeur : grille « triste et monotone », toujours image + texte en bas).
 // Cinq compositions de la même DA (studio/src/da/Posts.tsx) qui tournent : on prend celle qui n'a pas servi depuis le plus
 // longtemps, jamais une des MISE_FENETRE dernières. Les anciennes couvertures (sans champ `mise`) comptent comme « bas ».
-export const MISES = ['bas', 'haut', 'cadre', 'bandeau', 'centre'];
+// 17/12/2026 (directeur : « continue à critiquer ») : « affiche » (vraie affiche en héros, couleurs de l'affiche) entre dans la
+// rotation de tous les formats et passe en premier ; sans affiche, la couverture retombe sur « bas » (studio/src/da/Posts.tsx).
+export const MISES = ['affiche', 'cadre', 'bandeau', 'bas', 'haut', 'centre'];
 export const MISE_FENETRE = 3;
 export function misesRecentes(historique, n = 12) {
   return historique.filter((h) => (h.photo || h.mise) && !h.hors_grille).slice(-n).reverse().map((h) => h.mise || 'bas');

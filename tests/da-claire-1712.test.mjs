@@ -30,3 +30,10 @@ test('comité : la DA dit si la couverture fait triste ou trop sombre', () => {
   const eq = readFileSync(new URL('../src/equipe.mjs', import.meta.url), 'utf8');
   assert.match(eq, /triste, terne ou trop sombre/);
 });
+
+test('plus de photo avec alcool en couverture, « affiche » en tête de la rotation', async () => {
+  const { BANQUE, AVEC_ALCOOL, MISES, choisirPhoto } = await import('../src/photos.mjs');
+  for (const a of AVEC_ALCOOL) assert.ok(!BANQUE.some((b) => b === a || b.startsWith(`${a}-`)), a);
+  assert.ok(!AVEC_ALCOOL.includes(choisirPhoto(['terrasse', 'rire'], [])));
+  assert.equal(MISES[0], 'affiche');
+});

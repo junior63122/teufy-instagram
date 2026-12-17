@@ -23,7 +23,7 @@ test('jamais une des 9 dernières couvertures', () => {
 
 test('la photo qui colle au sujet passe en premier quand elle est libre', () => {
   assert.equal(choisirPhoto(['taxi', 'terrasse'], ['lasers', 'foule']), 'taxi');
-  assert.equal(choisirPhoto(['taxi', 'terrasse'], ['taxi', 'foule']), 'terrasse');
+  assert.equal(choisirPhoto(['taxi', 'rire'], ['taxi', 'foule']), 'rire'); // 17/12/2026 : « terrasse » (alcool) retirée
 });
 
 test('les reels hors grille ne comptent pas', () => {
