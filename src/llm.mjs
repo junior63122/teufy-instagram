@@ -348,16 +348,21 @@ export const plafondGlobalIA = (t = Infinity) => { PLAFOND_GLOBAL = t; ECHEANCE 
 export const echeanceIA = (t = Infinity) => { ECHEANCE = Math.min(t, PLAFOND_GLOBAL); };
 export const tempsIARestant = () => ECHEANCE - Date.now(); // 12/12/2026 : pas de pause ni de nouvel essai après l'échéance
 const resteIA = () => { const r = ECHEANCE - Date.now(); if (r < 5000) { const e = new Error('IA : temps du passage écoulé'); e.status = 408; throw e; } return r; };
+export const GROQ_EPUISES = new Set(); // modèles Groq dont la limite du jour est atteinte (mis de côté pour le passage)
 async function groqAppel(body, essai = 0, { tronqueOk = false } = {}) {
   const reste = resteIA();
   const res = await fetch(GROQ(), { method: 'POST', headers: groqEntetes(), body: JSON.stringify(body), signal: AbortSignal.timeout(Math.min(180000, reste)) });
+  const txt = await res.text();
+  // 17/12/2026 : limite PAR JOUR d'un modèle (« tokens per day », « requests per day ») : attendre ne sert à rien, le modèle
+  // est mis de côté pour tout le passage (le 16/12 au soir, chaque appel attendait 2 × 12 s sur 3 modèles épuisés).
+  const parJour = res.status === 429 && /per day/i.test(txt);
+  if (parJour && body?.model) GROQ_EPUISES.add(body.model);
   // Limite par minute de l'offre gratuite (HTTP 429) : on attend le délai indiqué par Groq (au plus 30 s), deux fois au plus.
-  if (res.status === 429 && essai < 2 && ECHEANCE - Date.now() > 60000) {
+  if (res.status === 429 && !parJour && essai < 2 && ECHEANCE - Date.now() > 60000) {
     const attente = Math.min(30, parseFloat(res.headers?.get?.('retry-after')) || 12);
     await new Promise((ok) => setTimeout(ok, attente * 1000));
     return groqAppel(body, essai + 1, { tronqueOk });
   }
-  const txt = await res.text();
   // 14/12/2026 : le type de limite (par minute ou par jour, « Limit N ») était coupé à 200 caractères : gardé dans le message.
   if (!res.ok) { const lim = txt.match(/on (?:tokens|requests) per \w+ \(\w+\): Limit \d+, Used \d+/)?.[0]; const e = new Error(`Groq HTTP ${res.status} ${txt.slice(0, 200)}${lim ? ` [${lim}]` : ''}`); e.status = res.status; throw e; }
   const j = JSON.parse(txt); // une réponse non JSON (comme le « OK » de GitHub Models) lève une erreur : jamais pris pour un succès
@@ -374,7 +379,8 @@ async function groqAppel(body, essai = 0, { tronqueOk = false } = {}) {
 }
 // JSON : sortie structurée stricte si le modèle la prend, sinon mode JSON, sinon texte ; toujours relu et vérifié.
 async function groqJson({ L, system, prompt, schema, nom }) {
-  const modeles = estXai() ? await modelesXai() : (await choisirGroq(PREF_JSON, L.modele_groq)).slice(0, 3);
+  const modeles = estXai() ? await modelesXai() : (await choisirGroq(PREF_JSON, L.modele_groq)).filter((m) => !GROQ_EPUISES.has(m)).slice(0, 3);
+  if (!modeles.length) throw Object.assign(new Error('Groq : limite du jour atteinte sur tous les modèles JSON (reprise au passage suivant)'), { status: 429 });
   const formats = [{ type: 'json_schema', json_schema: { name: nom, strict: true, schema } }, { type: 'json_object' }, null];
   const journal = [];
   for (const model of modeles) for (const format of formats) {
@@ -384,7 +390,7 @@ async function groqJson({ L, system, prompt, schema, nom }) {
       if (m) { const r = JSON.parse(m[0]); const pb = ecartsSchema(schema, r); if (!pb.length) return r; journal.push(`${model} ${format?.type || 'texte'} : non conforme (${pb.join(', ')})`); continue; }
       journal.push(`${model} ${format?.type || 'texte'} : pas de JSON`);
     } catch (err) {
-      journal.push(`${model} ${format?.type || 'texte'} : ${err.message.slice(0, 120)}`);
+      journal.push(`${model} ${format?.type || 'texte'} : ${err.message.slice(0, 120)}${err.message.match(/ \[on [^\]]+\]/)?.[0] || ''}`);
       if (err.status === 429 || err.status === 401 || err.status === 404 || err.status === 413 || /max completion tokens|too large|tronqu/i.test(err.message)) break; // modèle absent, quota, trop long : modèle suivant
     }
   }
@@ -418,7 +424,7 @@ export async function tavily(requete, { max = 8, secondaire = false } = {}) {
 // 21/11/2026 : une limite d'appels (429) sur un modèle faisait perdre une recherche Tavily déjà payée → modèle suivant.
 async function groqSuivant(modeles, corps, opts) {
   let derniere;
-  for (const model of modeles) {
+  for (const model of modeles.filter((m) => !GROQ_EPUISES.has(m))) {
     try { return await groqAppel({ model, ...(/gpt-oss/.test(model) ? { reasoning_effort: 'low' } : {}), ...corps }, 0, opts); } catch (err) { derniere = err; if (![429, 404, 413, 503].includes(err.status)) throw err; }
   }
   throw derniere || new Error('aucun modèle Groq ouvert');
