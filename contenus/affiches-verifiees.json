@@ -11218,7 +11218,7 @@
  "v2|4c3348ce6bcd": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T10:18:10.386Z",
+  "le": "2026-12-17T12:18:39.115Z",
   "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
   "lu": {
    "titre": "",
@@ -11249,7 +11249,7 @@
  "v2|c6a8d9c16afb": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T10:17:56.487Z",
+  "le": "2026-12-17T12:18:18.744Z",
   "nom": "Soirées DJ du Village de Noël de Bandol",
   "lu": {
    "titre": "",
@@ -11916,7 +11916,7 @@
  "v2|1c5c1880d7d1": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T11:18:18.313Z",
+  "le": "2026-12-17T12:18:58.142Z",
   "nom": "FLAVIA COELHO",
   "lu": {
    "titre": "",
@@ -11929,7 +11929,7 @@
  "v2|d6144bf9c1b2": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T10:18:49.974Z",
+  "le": "2026-12-17T12:19:17.683Z",
   "nom": "Thursday Live Sessions : THE SPITTERS",
   "lu": {
    "titre": "",
@@ -11942,7 +11942,7 @@
  "v2|7751eb6fbbcd": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-15T10:19:14.532Z",
+  "le": "2026-12-17T12:19:37.469Z",
   "nom": "« De Prague aux Balkans »",
   "lu": {
    "titre": "",
@@ -12377,5 +12377,22 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|cf6f6df86971": {
+  "ok": true,
+  "le": "2026-12-17T12:18:13.513Z",
+  "nom": "Roller Disco",
+  "lu": {
+   "titre": "ROLLER DISCO",
+   "dates": [
+    "2026-12-18"
+   ],
+   "artistes": [],
+   "lieu": "LE 109"
+  },
+  "commun": [
+   "roller",
+   "disco"
+  ]
  }
 }
