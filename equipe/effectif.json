@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-17T01:27:04.030Z",
-   "comites": 14
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 15
   },
   {
    "id": "margaux-mendy",
@@ -201,8 +201,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-17T01:27:04.030Z",
-   "comites": 14
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 15
   },
   {
    "id": "florian-benali",
@@ -1518,7 +1518,9 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": []
+   "historique": [],
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 1
   },
   {
    "id": "agathe-dupuis",
@@ -1658,7 +1660,9 @@
     }
    ],
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 1
   },
   {
    "id": "mehdi-saidi",
@@ -2123,8 +2127,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1,
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 2,
    "semaines_80": 0
   },
   {
@@ -2579,8 +2583,8 @@
    ],
    "propositions": 1,
    "retenues": 0,
-   "dernier_comite": "2026-12-16T14:18:50.439Z",
-   "comites": 1
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 2
   },
   {
    "id": "amine-santos",
@@ -4274,8 +4278,8 @@
      "points": 0
     }
    ],
-   "dernier_comite": "2026-12-16T14:59:24.529Z",
-   "comites": 2,
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 3,
    "semaines_80": 0,
    "propositions": 1,
    "retenues": 0
@@ -4565,8 +4569,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-11T18:10:00.501Z",
-   "comites": 1,
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 2,
    "semaines_80": 0
   },
   {
@@ -5505,8 +5509,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-16T14:18:50.439Z",
-   "comites": 1
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 2
   },
   {
    "id": "noah-perrin",
@@ -5599,8 +5603,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-16T14:59:24.529Z",
-   "comites": 2,
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 3,
    "semaines_80": 0
   },
   {
@@ -6402,8 +6406,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-17T01:27:04.030Z",
-   "comites": 9
+   "dernier_comite": "2026-12-17T19:10:34.734Z",
+   "comites": 10
   }
  ]
 }
