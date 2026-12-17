@@ -746,7 +746,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-17"
-   }
+   },
+   "applique_le": "2026-12-17",
+   "application": "Appliqué le 17/12/2026 par Claude (demande du directeur : « applique le calendrier du nouvel an maintenant ») : config.json reglages.nouvel_an_listes = 19/12 et 30/12 (src/themes-posts.mjs fenetreNouvelAn : la liste du Nouvel An ne part que ces jours-là), et un post « à la place » ces deux jours dans contenus/planning-auto.json. Le vendredi 18/12 garde la liste habituelle de la semaine, sans thème Nouvel An. Dernière liste le 30/12 plutôt que le 29/12 : le 29, les soirées du 19/12 pourraient encore être à moins de 10 jours selon l'heure du passage."
   }
  ]
 }

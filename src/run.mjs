@@ -896,7 +896,7 @@ async function prepare(slot, now, id) {
     // Analyse du 24/11/2026 : les listes à thème daté marchent 3 à 8 fois mieux que « nos coups de cœur » (Nouvel An 2025 :
     // 3 900 comptes touchés et 58 partages ; Halloween : 5 442 et 174 partages). En décembre (jusqu'au 30), le carrousel
     // « commercial » devient « Les soirées du Nouvel An » dès qu'il y a 4 soirées du 31 avec affiche, une fois par semaine.
-    const nouvelAn = !techno ? fenetreNouvelAn(now, hist) : null;
+    const nouvelAn = !techno ? fenetreNouvelAn(now, hist, config.reglages?.nouvel_an_listes) : null;
     let list = nouvelAn ? await pickEv(nouvelAn) : [];
     if (nouvelAn && list.filter((e) => e.image).length >= 4) win = nouvelAn; else list = await pickEv(win, pred);
     const estNouvelAn = win === nouvelAn;

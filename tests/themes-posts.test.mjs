@@ -18,3 +18,14 @@ test('Nouvel An : du 1er au 30 décembre seulement, nuit du 31, une fois par sem
   assert.equal(fenetreNouvelAn(new Date('2026-12-10T12:00:00Z'), hist), null);
   assert.ok(fenetreNouvelAn(new Date('2026-12-15T12:00:00Z'), hist));
 });
+
+test('calendrier du Nouvel An décidé par le comité (17/12/2026) : seulement les jours listés, une fois par jour', () => {
+  const listes = ['2026-12-19', '2026-12-30'];
+  const hist = [{ date: '2026-12-16', le: '2026-12-16T18:55:53.283Z', publication: { theme: 'nouvel-an' } }];
+  assert.equal(fenetreNouvelAn(new Date('2026-12-18T12:00:00Z'), hist, listes), null);
+  assert.ok(fenetreNouvelAn(new Date('2026-12-19T12:00:00Z'), hist, listes), 'le 19/12 malgré la liste du 16/12');
+  assert.equal(fenetreNouvelAn(new Date('2026-12-19T12:00:00Z'), [...hist, { date: '2026-12-19', publication: { theme: 'nouvel-an' } }], listes), null);
+  assert.equal(fenetreNouvelAn(new Date('2026-12-24T12:00:00Z'), hist, listes), null);
+  assert.ok(fenetreNouvelAn(new Date('2026-12-30T12:00:00Z'), hist, listes));
+  assert.ok(fenetreNouvelAn(new Date('2026-12-10T12:00:00Z'), [], ['2025-12-20']), 'listes d’une autre année ignorées');
+});

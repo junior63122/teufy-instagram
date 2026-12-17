@@ -19,6 +19,22 @@
       "cree_le": "2026-12-16T19:20:38.374Z",
       "premier": true,
       "remplace": "post"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "incontournables",
+      "variante": "commercial",
+      "raison": "Décision du comité marketing simulé du 17/12/2026 (question nouvel-an-calendrier-posts) : liste « Les soirées du Nouvel An » le samedi 19/12, à la place du post du jour ; les soirées fortes du 09/12 redeviennent possibles.",
+      "cree_le": "2026-12-17T12:00:00.000Z",
+      "remplace": "post"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "incontournables",
+      "variante": "commercial",
+      "raison": "Décision du comité marketing simulé du 17/12/2026 : dernière liste du Nouvel An le mercredi 30/12, à la place des petits prix ; plus de 10 jours après celle du 19/12.",
+      "cree_le": "2026-12-17T12:00:00.000Z",
+      "remplace": "post"
     }
   ],
   "jours": {
