@@ -4732,7 +4732,9 @@
       "tags": [
         "karaoke",
         "electro",
-        "festif"
+        "festif",
+        "Karaoke",
+        "DJ"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -4743,7 +4745,8 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DhBCT-yBlwt/",
-      "lien_verifie": "https://www.instagram.com/reel/DhBCT-yBlwt/"
+      "lien_verifie": "https://www.instagram.com/reel/DhBCT-yBlwt/",
+      "offres": []
     },
     {
       "source": "web",
@@ -4814,6 +4817,56 @@
       "accroche": "Stand‑up live avec Wilfried et Camille Lorente le 18 déc.",
       "instagram": [
         "unica_culture"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Glitter Party",
+      "start": "2026-12-17T20:00:00.000Z",
+      "venue": "Bulldog Pompei Pub",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhCuFCSxJdU/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958777055_18220734763369532_7580381966947809003_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=15zSRTc4n_8Q7kNvwHIzh__&_nc_oc=Adpl8sZepMBCOswn6bKhGLpv8k_uYdkAFHSB6PMPMOO32L6wzfPU09XEnGxr-UlbYrI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kpwn-bOQ1HgXt3Qkv3NL7Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQURg3O10qqFAwyPY82HbgbUyytGBIyN3SSLpFURrs1dSg&oe=6B29E38D",
+      "price": null,
+      "tags": [
+        "Club",
+        "DJ"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée paillettes à 21h",
+      "instagram": [
+        "bulldogpompeipub"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Live Music & DJ Set",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "O’Sullivans Mandelieu",
+      "city": "Mandelieu",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhArXpLt6CW/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Live Music",
+        "DJ"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée du Nouvel An à 21h",
+      "instagram": [
+        "osullivans_mandelieu"
       ],
       "styles_web": true
     }
