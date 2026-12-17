@@ -111,6 +111,11 @@ export const BANQUE_VRAIES = (() => { try { return readdirSync(path.join(ROOT, '
 // 17/12/2026 : les carrousels de soirées tournent entre crème (« cadre »), corail (« bandeau ») et la vraie affiche en héros
 // (« affiche ») : plus aucune couverture de soirées sur fond noir.
 export const MISES_VRAIES = ['cadre', 'bandeau', 'affiche', 'affiche-haut'];
+// 17/12/2026 (directeur : « corrige aussi les défauts qui restent ») : les cases sombres de la grille (débat, bon plan, reels,
+// veille) gardaient des photos générées par IA, plus ternes et moins vues (158-290 comptes contre 555-1 205 en vraies photos).
+// Toutes les couvertures prennent maintenant une vraie photo ; les thèmes de la banque IA sont traduits en familles de vraies photos.
+const VERS_VRAIES = { danse: 'foule', foule: 'foule', selfie: 'potes', file: 'foule', baskets: 'foule', dj: 'techno', lasers: 'techno', rire: 'potes', rooftop: 'potes', taxi: 'potes', terrasse: 'potes', plage: 'plage', fetes: 'fetes', techno: 'techno', potes: 'potes' };
+export function versVraies(preferees) { return [...new Set(preferees.map((p) => VERS_VRAIES[famille(p)] || 'foule'))]; }
 export const FENETRE = 12;
 export const famille = (p) => String(p).replace(/-\d+$/, '');
 // Photos des dernières couvertures de la grille, la plus récente d'abord (historique.json : champ `photo`).
@@ -152,6 +157,9 @@ export function choisirMise(recentes, mises = MISES, eviter = null) {
   const ton = TON_MISE[recentes[0]];
   const autreTon = l.filter((m) => TON_MISE[m] !== ton);
   if (autreTon.length) l = autreTon;
+  // 17/12/2026 : pas non plus la mise de la case deux rangées au-dessus (le crème revenait en colonne une rangée sur deux).
+  const loin = l.filter((m) => m !== recentes[5]);
+  if (loin.length) l = loin;
   if (!l.length) l = mises.filter((m) => m !== eviter && m !== recentes[0]);
   if (!l.length) l = mises;
   const n = (m) => recentes.slice(0, 6).filter((x) => x === m).length;

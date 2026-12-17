@@ -26,7 +26,8 @@ const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/
 import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
 import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
-import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes } from './photos.mjs';
+import { nomDiapo, titreFrais } from './titres.mjs';
+import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes, versVraies } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
 import { adresseVersionnee, servieIdentique, LOCAUX } from './medias-en-ligne.mjs';
@@ -790,7 +791,7 @@ async function prepare(slot, now, id) {
     const fichier = path.join(dir, `flash-${stamp}.jpg`);
     // 25/11/2026 (directeur : « tu as utilisé 3 fois la même photo sur les 3 derniers posts ») : le post de veille prenait toujours
     // la photo de foule sans la noter ; il passe maintenant par la même rotation que les autres couvertures (notée dans l'historique).
-    const photoVeille = `decors/da/${photoCouv(s.type === 'actu' ? ['foule', 'danse', 'dj', 'rire'] : ['lasers', 'dj', 'foule'])}.jpg`;
+    const photoVeille = cheminCouv(s.type === 'actu' ? ['foule', 'danse', 'dj', 'rire'] : ['lasers', 'dj', 'foule']);
     const B = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
     const rr = spawnSync(path.join(STUDIO, 'node_modules', '.bin', 'remotion'), ['still', 'src/index.ts', 'flash', fichier, `--props=${JSON.stringify({ ...(await import('./captions.mjs')).sansEmoji({ f }), photo: photoVeille })}`, '--image-format=jpeg', '--jpeg-quality=92', '--log=error', ...(existsSync(B) ? [`--browser-executable=${B}`] : [])], { cwd: STUDIO, stdio: 'inherit' });
     if (rr.status !== 0) throw new Error('Rendu du post de veille impossible');
@@ -802,7 +803,7 @@ async function prepare(slot, now, id) {
     const nouvelAn = th.tempsFort?.titre?.includes('Nouvel An');
     const quand = nouvelAn ? 'pour le Nouvel An' : 'ce week-end';
     const photos = await photoSource({ univers: 'club', saison: th.saison, fetes: !!th.tempsFort?.fetes, ch, r });
-    const files = [await couvertureDA({ photo: `decors/da/${photoCouv(['dj', 'foule', 'danse'])}.jpg`, rubrique: 'Organisateurs', titre: `Tu organises une soirée ${quand} ? [Poste-la ici]`, sous: `Mets le lien en commentaire avec ${th.hashtag}` }, path.join(dir, `orgas-${stamp}.jpg`))];
+    const files = [await couvertureDA({ photo: cheminCouv(['dj', 'foule', 'danse']), rubrique: 'Organisateurs', titre: `Tu organises une soirée ${quand} ? [Poste-la ici]`, sous: `Mets le lien en commentaire avec ${th.hashtag}` }, path.join(dir, `orgas-${stamp}.jpg`))];
     pub = { images: files, legende: captionOrgas({ quand, ch, r }), format: 'orgas' };
   } else if (slot.type === 'guide') {
     // Carrousel « Guide » (idée du directeur) : « Où manger à Cannes après la boîte », « Les afters à Nice »… Le format
@@ -849,13 +850,13 @@ async function prepare(slot, now, id) {
     if (!pool.length) pool = all; // tout a été utilisé : on recommence
     const debat = ch.pick('debat', pool, (d) => d.id);
     usedHere.add(debat.id);
-    const files = [await couvertureDA({ photo: `decors/da/${photoCouv(['lasers', 'rooftop', 'foule', 'terrasse', 'rire'])}.jpg`, fond: 'nuit', rubrique: 'Débat', titre: debat.q, options: [debat.a, debat.b] }, path.join(dir, `debat-${stamp}.jpg`))];
+    const files = [await couvertureDA({ photo: cheminCouv(['lasers', 'rooftop', 'foule', 'terrasse', 'rire']), fond: 'nuit', rubrique: 'Débat', titre: debat.q, options: [debat.a, debat.b] }, path.join(dir, `debat-${stamp}.jpg`))];
     pub = { images: files, legende: captionDebat({ debat, ch, r }), debat: debat.id };
   } else if (slot.type === 'bonplan') {
     const manuel = await bonPlanManuel(now);
     if (manuel) {
       usedHere.add(manuel.titre);
-      const files = [await couvertureDA({ fond: 'nuit', photo: `decors/da/${photoCouv(['terrasse', 'rire', 'foule'])}.jpg`, rubrique: 'Bon plan', titre: manuel.titre, sous: String(manuel.texte).split(/(?<=[.!?])\s/)[0] }, path.join(dir, `bonplan-${stamp}.jpg`))];
+      const files = [await couvertureDA({ fond: 'nuit', photo: cheminCouv(['terrasse', 'rire', 'foule']), rubrique: 'Bon plan', titre: manuel.titre, sous: String(manuel.texte).split(/(?<=[.!?])\s/)[0] }, path.join(dir, `bonplan-${stamp}.jpg`))];
       pub = { images: files, legende: captionBonPlan({ manuel, ch, r }), bonplan: manuel.titre };
     } else {
       let variante = slot.variante;
@@ -875,11 +876,11 @@ async function prepare(slot, now, id) {
       const reserve = variante === 'a-reserver';
       // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
       const dernierTitre = [...hist].reverse().find((h) => h.id === baseId(id) && h.titre)?.titre;
-      const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir à moins de [${prixMax} €]`];
+      const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir à moins de [${prixMax} €]`, `Les soirées à moins de [${prixMax} €]`, `Moins de [${prixMax} €] l'entrée`];
       const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
-        titreFlash: titreBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
-      pub = { images: files, legende: captionBonPlan({ variante, events: chosen, ...win, ch, r }), titre: titreBP.replace(/[[\]]/g, ''), soirees: chosen, coherence: coh };
+        titreFlash: titreBP, alternatives: titresBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
+      pub = { images: files, legende: captionBonPlan({ variante, events: chosen, ...win, ch, r }), titre: chosen.titrePost || titreBP.replace(/[[\]]/g, ''), soirees: chosen, coherence: coh };
     }
   } else if (slot.type === 'incontournables') {
     // « Édition Tekno » (chaque jeudi) : soirées techno UNDERGROUND des 7 prochains jours, jamais de house.
@@ -927,10 +928,10 @@ async function prepare(slot, now, id) {
     let files = null;
     // Carrousel du studio (affiches officielles, DA éditoriale) ; repli sur l'ancien gabarit si impossible.
     files = await carrouselDA({ chosen, id, dir, now, edition: tekno ? 'tekno' : enTechno ? 'techno' : 'commercial', titre: [titre, ''],
-      ...(estNouvelAn ? { titreFlash: 'Les soirées du [Nouvel An]', question: 'Tu passes le réveillon [où] ?', rubrique: "Nouvel An · Côte d'Azur" } : {}) });
+      ...(estNouvelAn ? { titreFlash: 'Les soirées du [Nouvel An]', alternatives: ['Ton [31 décembre] sur la Côte', 'Le [réveillon] sur la Côte', 'Nouvel An : les [grosses dates]'], question: 'Tu passes le réveillon [où] ?', rubrique: "Nouvel An · Côte d'Azur" } : {}) });
     if (!files) throw new Error('Carrousel de la DA impossible (studio absent ou moins de 2 affiches) : rien n\'est publié.');
     files ||= await renderPages(programme(pages, chosen, { th, photos, titre, sous: fort ? `En ${MOIS(now)}` : elargi ? 'Ces prochains jours' : 'Cette semaine' }), dir, `incontournables-${stamp}`, { width: 1080, height: 1350 });
-    pub = { images: files, legende: captionIncontournables({ variante: enTechno || !techno ? slot.variante : 'commercial', events: chosen, ...win, ch, r, periode: chosen.periode, theme: estNouvelAn ? 'nouvel-an' : undefined }), soirees: chosen, titre: estNouvelAn ? titre : chosen.titrePost || titre, coherence: coh, ...(estNouvelAn ? { theme: 'nouvel-an' } : {}) };
+    pub = { images: files, legende: captionIncontournables({ variante: enTechno || !techno ? slot.variante : 'commercial', events: chosen, ...win, ch, r, periode: chosen.periode, theme: estNouvelAn ? 'nouvel-an' : undefined }), soirees: chosen, titre: chosen.titrePost || titre, coherence: coh, ...(estNouvelAn ? { theme: 'nouvel-an' } : {}) };
   } else if (slot.type === 'reel' && ['grand-debat', 'serie-nuit', 'spot-promo', 'tague-ton-pote'].includes(slot.variante)) {
     // « Le Grand Débat » (14/11/2026, directeur : 2 épisodes par semaine) : épisodes fabriqués à part (série animée
     // Kévin / Léo) et déposés dans media/grand-debat/ : episode.mp4 + episode.txt (légende). Le plus ancien non publié part.
@@ -941,7 +942,7 @@ async function prepare(slot, now, id) {
     await copyFile(ep.video, video);
     // Couverture : jamais une image du dessin animé (elle casse la DA de la grille et de l'onglet Reels) ; gabarit de la DA
     // (photo de nuit sombre + titre), comme les autres reels. Image de l'épisode seulement si le gabarit échoue.
-    await couvertureReel({ photo: `decors/da/${photoCouv([ep.couvPhoto || (slot.variante === 'serie-nuit' ? 'lasers' : slot.variante === 'spot-promo' ? 'foule' : slot.variante === 'tague-ton-pote' ? 'selfie' : 'rire')])}.jpg`, rubrique: ep.nom, titre: ep.couvTitre }, cover, id, video, 0.4);
+    await couvertureReel({ photo: cheminCouv([ep.couvPhoto || (slot.variante === 'serie-nuit' ? 'lasers' : slot.variante === 'spot-promo' ? 'foule' : slot.variante === 'tague-ton-pote' ? 'selfie' : 'rire')]), rubrique: ep.nom, titre: ep.couvTitre }, cover, id, video, 0.4);
     const d = parseFloat(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]).stdout?.toString()) || 0;
     if (ep.accroche) ch.choix['accroche-spot'] = ep.accroche; // aussi quand un seul spot attendait : la mesure compte
     for (const f of ep.fonctionnalites) (ch.choix['fonction-spot'] ||= []).push(f);
@@ -1005,7 +1006,7 @@ async function prepare(slot, now, id) {
       if (!couvDA) console.error(`[${id}] couverture DA non conforme, image du reel à la place.`);
     }
     // Toujours une couverture DA (directeur, 19/11/2026) : photo de la banque si le reel n'a pas sa propre photo.
-    if (!couvDA) await couvertureReel({ photo: `decors/da/${photoCouv(['foule', 'dj', 'danse', 'rire'])}.jpg`, rubrique: c.rubrique || 'Teufy', titre: c.titre_couverture || c.titre }, cover, id, video, c.couverture ?? 1.5);
+    if (!couvDA) await couvertureReel({ photo: cheminCouv(['foule', 'dj', 'danse', 'rire']), rubrique: c.rubrique || 'Teufy', titre: c.titre_couverture || c.titre }, cover, id, video, c.couverture ?? 1.5);
     const d = parseFloat(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]).stdout?.toString()) || 0;
     pub = { video, couverture: cover, legende: c.legende, titre: c.titre, concept: c.id, duree: +d.toFixed(1), rubrique: c.rubrique };
     console.log(`[${id}] reel studio « ${c.id} » (${c.type}) ${d.toFixed(1)} s`);
@@ -1127,7 +1128,7 @@ async function prepare(slot, now, id) {
     }
     // Couverture DA (19/11/2026 : jamais une image tirée de la vidéo, sauf panne).
     const cover = path.join(dir, `reel-${stamp}-couverture.jpg`);
-    await couvertureReel({ photo: `decors/da/${photoCouv(variante === 'techno' ? ['lasers', 'dj', 'foule'] : ['danse', 'foule', 'dj', 'lasers'])}.jpg`, rubrique: 'Sorties', titre: String(hook.titre || 'Les soirées de la semaine') }, cover, id, video, 1.2);
+    await couvertureReel({ photo: cheminCouv(variante === 'techno' ? ['lasers', 'dj', 'foule'] : ['danse', 'foule', 'dj', 'lasers']), rubrique: 'Sorties', titre: String(hook.titre || 'Les soirées de la semaine') }, cover, id, video, 1.2);
     pub.couverture = cover;
     console.log(`[${id}] reel ${variante} ${res.total.toFixed(1)} s${res.grammaire ? `, montage ${res.grammaire} (${res.etalonnage})` : ''}, musique : ${res.son ? res.musique : res.musique ? path.basename(String(res.musique)) : 'aucune'}`);
   } else {
@@ -1185,7 +1186,7 @@ async function prepare(slot, now, id) {
       if (!pool.length) pool = vecus.length ? vecus : all;
       const debat = ch.pick('debat', pool, (d) => d.id);
       usedHere.add(debat.id);
-      const img = await couvertureDA({ photo: `decors/da/${photoCouv(['lasers', 'rooftop', 'foule', 'terrasse', 'rire'])}.jpg`, fond: 'nuit', rubrique: 'Débat', titre: debat.q, options: [debat.a, debat.b] }, path.join(dir, `debat-${stamp}.jpg`));
+      const img = await couvertureDA({ photo: cheminCouv(['lasers', 'rooftop', 'foule', 'terrasse', 'rire']), fond: 'nuit', rubrique: 'Débat', titre: debat.q, options: [debat.a, debat.b] }, path.join(dir, `debat-${stamp}.jpg`));
       const STUDIO = path.join(ROOT, 'studio');
       const src = path.join('evenements', 'auto', `debat-${id}.jpg`);
       await mkdir(path.join(STUDIO, 'public', 'evenements', 'auto'), { recursive: true });
@@ -1398,6 +1399,16 @@ function sansAccentTag(x) { return String(x).toLowerCase().normalize('NFD').repl
 function photoDA(noms, now) { const l = noms.flatMap((n) => BANQUE.filter((b) => b === n || b.startsWith(`${n}-`))); const liste = l.length ? l : noms; return `decors/da/${liste[Math.floor(now / 864e5) % liste.length]}.jpg`; }
 // Couverture de la grille : photo qui colle au sujet, jamais une des 9 dernières couvertures (src/photos.mjs).
 function photoCouv(preferees) { PHOTO_COUV = choisirPhoto(preferees, photosRecentes([...AMORCE_PHOTOS, ...hist])); return PHOTO_COUV; }
+// 17/12/2026 : chemin complet de la couverture, en vraie photo quand la banque existe (src/photos.mjs, versVraies), sinon la banque IA.
+function cheminCouv(preferees) {
+  if (config.reglages?.vraies_photos !== false && BANQUE_VRAIES.length >= 4) {
+    const recentes = photosRecentes([...AMORCE_PHOTOS, ...hist]).filter((x) => String(x).startsWith('vraies/')).map((x) => x.slice(7));
+    const c = choisirPhoto(versVraies(preferees), recentes, BANQUE_VRAIES);
+    PHOTO_COUV = `vraies/${c}`; VRAIE_COUV = true;
+    return `decors/vraies/${c}.jpg`;
+  }
+  return `decors/da/${photoCouv(preferees)}.jpg`;
+}
 
 // Mise en page de la couverture : choisie une fois par publication (toutes les images d'un même post gardent la même),
 // celle qui n'a pas servi depuis le plus longtemps dans la grille (src/photos.mjs).
@@ -1434,7 +1445,7 @@ async function rendreCouverture(props, fichier, composition) {
   return fichier;
 }
 
-async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubrique, question, edition }) {
+async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alternatives = [], rubrique, question, edition }) {
   const STUDIO = path.join(ROOT, 'studio');
   if (!existsSync(path.join(STUDIO, 'node_modules'))) spawnSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd: STUDIO, stdio: 'inherit' });
   if (chosen.filter((e) => e.image).length < 2) throw new Error('Moins de 2 soirées avec affiche officielle : pas de carrousel.');
@@ -1456,7 +1467,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
       const { createHash } = await import('node:crypto');
       const autoDir = path.join(ROOT, 'studio', 'public', 'evenements', 'auto');
       await mkdir(autoDir, { recursive: true });
-      const { copieAffiche } = await import('./site.mjs');
+      const { copieAffiche, nomVignette } = await import('./site.mjs');
       // Lien Instagram changé ou expiré (403) : copie vérifiée de l'affiche officielle de CETTE soirée (décision du comité, 11/12/2026).
       const locale = (e) => { let f = path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`);
         if (!existsSync(f)) f = copieAffiche(e);
@@ -1473,19 +1484,20 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, rubri
           : P.cle === 'weekend' ? ['Ton week-end est [réglé]', 'Où sortir [ce week-end]', `${nb} soirées à ne pas [rater]`]
           : P.cle === 'mois' ? [`Où sortir en [${P.mois}]`, `${nb} dates à ne pas rater en [${P.mois}]`]
           : [`${nb} soirées à ne pas [rater]`, `${nb} sorties qu'on [valide]`];
-        if (edition === 'techno') T.splice(0, T.length, P.cle === 'mois' ? `La techno en [${P.mois}]` : `${nb} dates techno à ne pas [rater]`);
-        titreFlash ||= T[sem % T.length];
+        if (edition === 'techno') T.splice(0, T.length, ...(P.cle === 'mois' ? [`La techno en [${P.mois}]`, `Les dates techno de [${P.mois}]`, `${nb} soirées techno en [${P.mois}]`] : [`${nb} dates techno à ne pas [rater]`, `Les dates techno à [bloquer]`, `Ça tape [fort] ${P.label}`]));
+        // 17/12/2026 : jamais le titre d'une des 9 dernières cases de la grille (src/titres.mjs).
+        titreFlash = titreFrais([titreFlash, ...alternatives, ...(alternatives.length ? [] : [...T.slice(sem % T.length), ...T])], hist);
         question ||= edition === 'tekno' ? `Tu vas raver [où] ${P.label} ?` : `Tu vas [où] ${P.label} ?`;
         rubrique ||= edition === 'tekno' ? "Édition Tekno · Côte d'Azur" : undefined;
         chosen.titrePost = titreFlash.replace(/[[\]]/g, '');
         console.log(`Carrousel : période « ${P.label} », titre « ${chosen.titrePost} »`);
-      }
+      } else if (titreFlash) { titreFlash = titreFrais([titreFlash, ...alternatives], hist); chosen.titrePost = titreFlash.replace(/[[\]]/g, ''); }
       const dts = avecImage.map((e) => new Date(Date.parse(e.start) - 5 * 3600e3)).sort((a, b) => a - b);
       const fmt = (d, o) => new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', ...o }).format(d);
       const sous = dts.length ? (fmt(dts[0], { day: 'numeric', month: 'long' }) === fmt(dts.at(-1), { day: 'numeric', month: 'long' }) ? `le ${fmt(dts[0], { weekday: 'long', day: 'numeric', month: 'long' })}`
         : `du ${fmt(dts[0], { day: 'numeric', ...(fmt(dts[0], { month: 'long' }) === fmt(dts.at(-1), { month: 'long' }) ? {} : { month: 'long' }) })} au ${fmt(dts.at(-1), { day: 'numeric', month: 'long' })}`) : '';
-      const entree = { photo: `decors/da/${photoCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers'])}.jpg`, sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
-        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: e.name, genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: `dès ${heure(e.start)}`, // « dès minuit » pour 23h59 (voir dates.mjs)
+      const entree = { photo: cheminCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers']), sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
+        soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: `dès ${heure(e.start)}`, // « dès minuit » pour 23h59 (voir dates.mjs)
           prix: e.price == null ? 'prix sur la billetterie' : e.price === 0 ? 'gratuit' : `dès ${String(Math.round(e.price * 100) / 100).replace('.', ',')} €`, lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
