@@ -1251,7 +1251,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-17T07:14:32.695Z",
+   "teste_le": "2026-12-17T11:44:46.994Z",
    "soirees": 15,
    "raison": "15 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2858,16 +2858,16 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 2,
-   "teste_le": "2026-12-17T07:14:32.695Z",
+   "vides": 3,
+   "teste_le": "2026-12-17T11:44:46.994Z",
    "soirees": 0,
-   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (4 page(s) lue(s)))",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
    ],
-   "statut": "active",
+   "statut": "a_retester",
    "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-12"
@@ -2906,16 +2906,16 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 2,
-   "teste_le": "2026-12-17T07:14:32.695Z",
+   "vides": 3,
+   "teste_le": "2026-12-17T11:44:46.994Z",
    "soirees": 0,
-   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (4 page(s) lue(s)))",
    "pages": [
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
     "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
    ],
-   "statut": "active",
+   "statut": "a_retester",
    "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-12"
@@ -2997,11 +2997,11 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 2,
-   "teste_le": "2026-12-17T07:14:32.695Z",
+   "vides": 3,
+   "teste_le": "2026-12-17T11:44:46.994Z",
    "soirees": 0,
-   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
-   "statut": "active",
+   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (1 page(s) lue(s)))",
+   "statut": "a_retester",
    "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-12",
@@ -3657,6 +3657,25 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.piccolo-beaumadier.com/",
+   "nom": "piccolo-beaumadier.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Viva Piccolo : concert de la Saint Valentin",
+   "trouvee_le": "2026-12-17",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-17T11:44:46.994Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -3794,15 +3813,24 @@
    "rejetees": 15,
    "a_retester": 0,
    "soirees_en_plus": 15
+  },
+  {
+   "le": "2026-12-17T11:44:46.994Z",
+   "testes": 5,
+   "nouvelles": 1,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 4,
+   "soirees_en_plus": 15
   }
  ],
- "tour": 166,
+ "tour": 167,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-17T07:14:32.695Z",
+ "maj": "2026-12-17T11:44:46.994Z",
  "resume": {
-  "actives": 4,
+  "actives": 1,
   "rejetees": 157,
-  "a_retester": 5,
+  "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",
