@@ -4,6 +4,17 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 17/12/2026 : veille quotidienne
+
+- **Publications du 16/12** : carrousel « Les soirées du Nouvel An sur la Côte » en ligne (19 h 55, conforme), 5 séries de stories en ligne ; passages de 20 h 07 à 23 h 07 et de 1 h 24 sans erreur de publication. Post du 17/12 (« incontournables Tekno ») préparé à partir de 9 h UTC, avec la nouvelle DA (crème, corail ou affiche).
+- **Groq épuisé** : depuis le 16/12 au soir, les trois modèles JSON répondent 429 (limite du jour) ; questions et réunion du jeudi « comité absent ». Une baisse des limites gratuites au 14/12 (100 appels par jour et par modèle) est rapportée par des sources secondaires, pas confirmée par Groq. **Réparé** : un modèle épuisé pour la journée est mis de côté pour le passage, sans les attentes de 2 × 12 s par appel, et le type de limite reste dans le journal (`src/llm.mjs`, test `tests/groq-limite-jour.test.mjs`). Le comité avant publication garde son secours Claude Haiku. Gemini toujours sans crédit (402).
+- **Comité (personnages simulés)** : question `concerts-assis-agenda` tranchée (« étiquette Concert ») et **appliquée** (`estConcertAssis`, étiquette « Concert » sur le site, concerts en salle hors des posts de soirées ; version 2.08.08). Question `nouvel-an-calendrier-posts` toujours ouverte (Groq). 6 points de fonctionnement « retenus » non appliqués, motifs écrits : contraires à la règle du comité réuni 6 h avant, ou canal de discussion sans personne réelle.
+- **Relevé du robot** : la « Veille technique » de 5 h 17 UTC n'a pas encore tourné (retard habituel des horaires GitHub ; dernière le 16/12 à 16 h UTC, succès). 18 sources sans soirée (Eventbrite 405, Shotgun 429, déjà connues), 9 soirées des 7 jours sans affiche, 1 soirée contredite par sa source (Grande Vadrouille du 19/12, champ retiré par la relecture).
+- **Soirées 17-23/12** : 32 sur le site (Nice 14, Cannes 4, Antibes 3, Toulon 3, Monaco 1, Var 7) ; 8 sans prix, 12 sans affiche.
+- **Annonces** : Meta, rien de nouveau (Graph API v26.0 ; v21.0 retirée le 21/01/2027) ; Groq, pas de retrait annoncé pour nos modèles.
+- **Drive** : aucune nouvelle vidéo depuis la dernière sauvegarde (27/11).
+- **DA** : grille jugée « trop sombre et triste » par le directeur : nouvelles couvertures (crème, corail, vraie affiche en héros), voiles allégés, photos trop sombres retirées.
+
 ## 16/12/2026 : veille quotidienne
 
 - **Publications du 15/12** : aucun post dans le fil (3 stories en ligne). Cause : les passages de 17 h à 21 h (Paris) tournaient encore avec l'ancien planning (pas de post le mardi) ; « un post chaque jour » n'est arrivé qu'à 21 h 33, et les passages de 22 h 07 et 23 h 07 dépassent l'heure limite de publication (21 h 30). Le comité n'était pas en cause. Simulation du 16/12 : post libre préparé et jugé de 13 h à 18 h (Paris), publié vers 19 h. La vigie a bien donné l'alerte (avertissements, réunion extraordinaire tenue). Le secours Claude Haiku du comité (ajouté hier soir) n'a pas encore servi.

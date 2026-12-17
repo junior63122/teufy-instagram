@@ -22,7 +22,9 @@
   "sujet": "Alignement des délais de validation du comité sur les temps réels de production",
   "statut": "retenu",
   "critique": "Retenu en complément. Le verrouillage créatif à H-3h est pertinent pour sécuriser le contenu, mais ta proposition de décaler le comité à H-2h est trop juste si on garde le rythme actuel. Avec la réduction du cron de Lucas, H-2h devient viable. Ton analyse des délais est solide, mais ta solution seule ne suffit pas. On garde le verrouillage, on ajuste le timing selon le nouveau cron.",
-  "suite": "Non appliqué (Claude, 12/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le retard venait du comité réuni à l'heure même ; depuis le 11/12, le post approuvé en avance est publié tel quel à l'heure (dejaPrepare)."
+  "suite": "Non appliqué (Claude, 12/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le retard venait du comité réuni à l'heure même ; depuis le 11/12, le post approuvé en avance est publié tel quel à l'heure (dejaPrepare).",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : contraire aux règles du directeur (passages horaires de 9 h à 14 h UTC et comité réuni 6 h avant, 11 et 15/12/2026)."
  },
  {
   "id": "fonct-lucas-arnaud-2026-12-11",
@@ -35,7 +37,9 @@
   "sujet": "Cadence du robot vs délais du comité",
   "statut": "retenu",
   "critique": "Retenu. C'est la seule proposition qui traite la cause racine : la surcharge du cron. Passer de 7 passages à 2 alignés sur les slots de pub, c'est du concret, c'est rapide à implémenter et ça arrête l'hémorragie de retards. Les autres proposent de courir plus vite, toi tu proposes de courir moins. Validé.",
-  "suite": "Non appliqué (Claude, 12/12/2026) : 2 passages par jour supprimeraient l'auto-contrôle horaire exigé par le directeur (19/11), les stories horaires, les rattrapages et les 6 h de passages du comité (règle du directeur du 11/12). Cause réelle traitée autrement : publication à l'heure du post préparé en avance, réunion plafonnée (12/12)."
+  "suite": "Non appliqué (Claude, 12/12/2026) : 2 passages par jour supprimeraient l'auto-contrôle horaire exigé par le directeur (19/11), les stories horaires, les rattrapages et les 6 h de passages du comité (règle du directeur du 11/12). Cause réelle traitée autrement : publication à l'heure du post préparé en avance, réunion plafonnée (12/12).",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : contraire aux règles du directeur (passages horaires de 9 h à 14 h UTC et comité réuni 6 h avant, 11 et 15/12/2026)."
  },
  {
   "id": "fonct-clara-delorme-2026-12-11",
@@ -120,7 +124,9 @@
   "priorite": "haute",
   "statut": "retenu",
   "critique": "Partiellement retenu. L'idée de suspendre la pub si pas validé est bonne (règle stricte), mais déplacer la réunion à 7h30 est arbitraire et ne résout pas le décalage horaire pour les pubs de fin de journée. C'est mieux que rien, mais Hugo a déjà couvert le fond.",
-  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même."
+  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même.",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : contraire à la règle du directeur du 11/12/2026 (« il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire plusieurs passages ») ; le comité se réunit déjà dès 9 h UTC et refait des tours tant qu’aucun post n’est validé."
  },
  {
   "id": "fonct-leila-romano-2026-12-13",
@@ -145,7 +151,9 @@
   "sujet": "Alignement horaire robot-comité",
   "statut": "retenu",
   "critique": "Retenu. C'est la seule proposition qui traite la racine du problème technique (le paramètre `comite_avance_h` figé à 6h). Le reste c'est du band-aid. On modifie le code, on aligne l'horloge, on publie à l'heure. Concret, rapide, efficace. Pas besoin de réunion de 3h pour ça.",
-  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même."
+  "suite": "Non appliqué (Claude, 13/12/2026) : contraire à la règle écrite du directeur du 11/12 (comité réuni 6 h avant, plusieurs passages de création et de réunion possibles). Le post approuvé en avance est publié tel quel à l'heure prévue (dejaPrepare) : la réunion n'est plus à l'heure même.",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : contraire à la règle du directeur du 11/12/2026 (« il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire plusieurs passages ») ; le comité se réunit déjà dès 9 h UTC et refait des tours tant qu’aucun post n’est validé."
  },
  {
   "id": "fonct-arthur-nguyen-2026-12-16",
@@ -169,7 +177,9 @@
   "proposition": "Mettre en place un système de rappel automatisé 30 min avant l’heure de publication, avec un canal dédié (ex. Slack ou Discord) pour que les membres du comité puissent approuver ou refuser rapidement. Si aucune réponse est reçue, le post est publié automatiquement avec un avertissement de retard. Cela réduit le temps de décision et assure la ponctualité.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. Le rappel automatisé réduit la marge d’erreur et aligne le comité sur les délais de publication. Cela répond directement au problème de retard moyen de 73 min et améliore la coordination."
+  "critique": "Retenu. Le rappel automatisé réduit la marge d’erreur et aligne le comité sur les délais de publication. Cela répond directement au problème de retard moyen de 73 min et améliore la coordination.",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : les membres du comité sont des personnages simulés par le robot, un canal de discussion n’aurait personne pour y répondre ; la relance automatique existe déjà (urgence du comité, out/relancer-comite)."
  },
  {
   "id": "fonct-quentin-moreau-2026-12-17",
@@ -181,6 +191,8 @@
   "proposition": "Avancer l'heure de réunion du comité à 8h et prévoir un créneau de validation de 30 minutes avant le premier passage du robot à 9h, afin que le contenu soit approuvé à temps pour la première diffusion.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu, mais à condition de tester l’impact sur la charge de travail du comité. Avancer la réunion à 8h est logique, mais il faut s’assurer que les membres soient disponibles et que cela n’augmente pas la fatigue avant le robot."
+  "critique": "Retenu, mais à condition de tester l’impact sur la charge de travail du comité. Avancer la réunion à 8h est logique, mais il faut s’assurer que les membres soient disponibles et que cela n’augmente pas la fatigue avant le robot.",
+  "fait_le": "2026-12-17",
+  "motif": "Non appliqué : contraire à la règle du directeur du 11/12/2026 (« il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire plusieurs passages ») ; le comité se réunit déjà dès 9 h UTC et refait des tours tant qu’aucun post n’est validé."
  }
 ]
