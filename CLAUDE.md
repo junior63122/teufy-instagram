@@ -96,7 +96,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   4 076 pour le carrousel « Sortir à moins de 10 € ») : le mercredi passe en carrousel bon plan « petits prix », plus de spot en
   secours. Les spots déjà faits peuvent servir sur TikTok seulement ; n'en produire de nouveaux que sur demande du directeur. Avant d'en
   produire : `node outils/bilan-spots.mjs`, puis varier accroche, décor, rythme et fonctionnalités par rapport aux précédents.
-  Couverture DA avec bouton lecture (photo de `decors/da/`). Chiffres affichés : relevés sur le site le jour même, sinon pas de chiffre.
+  Couverture DA avec bouton lecture (vraie photo de `decors/vraies/` depuis le 17/12/2026, `decors/da/` en secours). Chiffres affichés : relevés sur le site le jour même, sinon pas de chiffre.
 - **Mise à jour hebdomadaire** (directeur, 19/11/2026 : « toutes les semaines, vois s'il y a des mises à jour à faire, des
   fonctionnalités à rajouter ; contrôle complet, tests de hacking, de pénétration, de contrôle d'accès et de tentative malveillante
   de modification des textes ou images ; si tu trouves des failles, répare-les dans la mise à jour ; mets le numéro de la mise à jour
@@ -120,9 +120,13 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   slides, stories, vidéos), ni dans les légendes des concours et des posts prêts ; on compte avec « 1. », « 2. ».
 - **Couvertures de la grille** (directeur, 19/11/2026 : « tu devais faire une image de couverture pour les réels », « tous les
   posts ont la même couverture (image + texte en bas), triste et monotone ») : chaque reel a sa couverture DA avec bouton lecture
-  (jamais une image tirée de la vidéo, sauf panne, signalée dans le journal). Cinq mises en page de la DA tournent (`bas`, `haut`,
-  `cadre`, `bandeau`, `centre` : `studio/src/da/Posts.tsx`, choix dans `src/photos.mjs` `choisirMise`) : jamais la même deux fois
-  de suite, en plus de la règle des photos. Toute nouvelle mise est vérifiée à l'œil (texte long, débat, vignettes, reel).
+  (jamais une image tirée de la vidéo, sauf panne, signalée dans le journal). Sept mises en page de la DA tournent (`affiche`,
+  `affiche-haut`, `cadre`, `bandeau`, `bas`, `haut`, `centre` : `studio/src/da/Posts.tsx`, choix dans `src/photos.mjs` `choisirMise`) :
+  jamais la même que la case de gauche, celle du dessus ni celle deux rangées au-dessus, jamais deux tons pareils côte à côte
+  (crème, corail, affiche, sombre), en plus de la règle des photos. **Refonte du 17/12/2026** (directeur : « trop sombre et triste
+  comme DA pour une app de soirée ») : vraie affiche en héros, crème et corail en tête de rotation ; toutes les couvertures en vraies
+  photos (`studio/public/decors/vraies`, `cheminCouv`), la banque IA `decors/da/` seulement en secours ; ni photo trop sombre ni
+  alcool ; titre jamais repris dans les 9 dernières cases (`src/titres.mjs`) ; ronds « à la une » corail et crème (`media/a-la-une/`). Toute nouvelle mise est vérifiée à l'œil (texte long, débat, vignettes, reel).
   Grille du profil (relevé du 20/11/2026) : vignettes recadrées en 3:4, icône Instagram en haut à droite, nombre de vues en bas
   à gauche ; rien d'important dans ces coins (posts : 150 px libres en bas ; reels : contenu entre y 300 et y 1500 sur 1920).
   Vérifier chaque nouvelle couverture dans les deux grilles (profil 3:4 et onglet Réels 9:16).
