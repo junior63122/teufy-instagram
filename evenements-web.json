@@ -3510,34 +3510,6 @@
     {
       "source": "web",
       "source_site": "Instagram",
-      "name": "SOIRÉE PICON",
-      "start": "2026-12-17T16:00:00.000Z",
-      "venue": "Barrio Chicago – Place de l’Équerre",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/DfM9waQMzU8/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/883374870_18180669466444237_7786088558785717952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZSZIaah-VKQQ7kNvwEP74Y5&_nc_oc=AdpKxpijSJ9LdzlyIMCNMW5BDm6pFqOpl8mody7jvaQArDt22EMVPBEI_DX6bue2IHM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VBvO1W3_Q6X6IqkVaHwUyw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRoji7qa0BoesqD6tU335GDthLHdYa2pEaY9bQqkX7F2Q&oe=6B067156",
-      "price": 0,
-      "tags": [
-        "house"
-      ],
-      "description": "La soirée Picon du Barrio Chicago te fait découvrir un cocktail créatif à base de Picon, accompagné de bières et d’une ambiance musicale conviviale. Le club, situé sur la Place de l’Équerre, propose un cadre décontracté avec un line‑up de DJ house pour rythmer la soirée. L’entrée est gratuite, l’événement démarre à 17h et s’adresse aux 17‑30 ans qui aiment la bonne musique et les bons moments. La soirée est annoncée sur Instagram avec un visuel coloré et un compte de 3 475 abonnés.",
-      "public_cible": 0.8,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "Annonce officielle, lieu connu, ambiance conviviale, date proche.",
-      "accroche": "Soirée Picon, bière, cocktails et bonne humeur à Toulon",
-      "instagram": [
-        "barriochicagotoulon"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DfM9waQMzU8/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
       "name": "Le Réveillon du Bar Éphémère",
       "start": "2026-12-31T18:00:00.000Z",
       "venue": "Auberge TAO",
@@ -4819,7 +4791,9 @@
       "instagram": [
         "unica_culture"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhA9SPuNSjT/",
+      "lien_verifie": "https://www.instagram.com/p/DhA9SPuNSjT/"
     },
     {
       "source": "web",
@@ -4844,7 +4818,9 @@
       "instagram": [
         "bulldogpompeipub"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhCuFCSxJdU/",
+      "lien_verifie": "https://www.instagram.com/p/DhCuFCSxJdU/"
     },
     {
       "source": "web",
@@ -4869,7 +4845,9 @@
       "instagram": [
         "osullivans_mandelieu"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhArXpLt6CW/",
+      "lien_verifie": "https://www.instagram.com/reel/DhArXpLt6CW/"
     },
     {
       "source": "web",
@@ -4894,7 +4872,9 @@
       "instagram": [
         "_lestocards_"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhD9C2boV9y/",
+      "lien_verifie": "https://www.instagram.com/reel/DhD9C2boV9y/"
     },
     {
       "source": "web",
@@ -4919,7 +4899,9 @@
       "instagram": [
         "les.bonnesfranquettes"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhAlZq-ojJ5/",
+      "lien_verifie": "https://www.instagram.com/reel/DhAlZq-ojJ5/"
     },
     {
       "source": "web",
@@ -4944,9 +4926,11 @@
       "instagram": [
         "lebarathymtoulon"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhDzxRfI5lA/",
+      "lien_verifie": "https://www.instagram.com/p/DhDzxRfI5lA/"
     }
   ],
-  "maj_instagram": "2026-12-17T18:09:22.573Z",
-  "echec_web": "2026-12-17T13:19:27.968Z"
+  "maj_instagram": "2026-12-17T22:16:47.585Z",
+  "echec_web": "2026-12-17T22:16:47.585Z"
 }
