@@ -2431,5 +2431,68 @@
       "titre": "Les soirées du Nouvel An sur la Côte",
       "theme": "nouvel-an"
     }
+  },
+  {
+    "id": "incontournables-tekno",
+    "date": "2026-12-17",
+    "media": "18174556243463846",
+    "lien": "https://www.instagram.com/p/DhD7abDmNtD/",
+    "titre": "Les soirées à moins de 10 €",
+    "photo": "vraies/potes-1",
+    "mise": "affiche",
+    "verifie": true,
+    "soirees": [
+      "https://www.instagram.com/p/Dg_CELKsC0M/",
+      "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500",
+      "https://shotgun.live/events/wado-x-l-antre-2"
+    ],
+    "le": "2026-12-17T19:27:58.242Z",
+    "publication": {
+      "id": "incontournables-tekno",
+      "type": "bonplan",
+      "variante": "petits-prix",
+      "date": "2026-12-17",
+      "choix": {
+        "creneau": "19",
+        "seuil-qualite": 0.7,
+        "titre-bonplan": "q38zm4",
+        "suivre": "tgkzd2",
+        "intro-petits-prix": "ehrl9o",
+        "fin-petits-prix": "1cprfgr",
+        "site": "v0kxs6",
+        "hashtags-local": [
+          "#nouvelancotedazur",
+          "#soireecotedazur"
+        ],
+        "hashtags-general": [
+          "#teuf",
+          "#nightlife"
+        ]
+      },
+      "features": [
+        "genre:commercial",
+        "source:web",
+        "style:afro",
+        "lieu:boka-club",
+        "ville:toulon",
+        "prix:petit",
+        "horaire:nuit",
+        "genre:commercial",
+        "source:eventbrite",
+        "lieu:le-quartier-du-poulpe",
+        "ville:nice",
+        "prix:gratuit",
+        "horaire:jour",
+        "genre:techno",
+        "source:web",
+        "lieu:l-antre",
+        "ville:nice",
+        "prix:petit",
+        "horaire:nuit"
+      ],
+      "nb_images": 5,
+      "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix, dont une entrée gratuite\n\nLes soirées à 10 € et moins\n\n→ Sam 19 · Afro Experience · Boka Club, Toulon · 00h00 · 10 €\n→ Sam 19 · La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe · Le Quartier du Poulpe, Nice · 19h00 · gratuit\n→ Sam 19 · Wado X L'Antre 2 · L'Antre, Nice · 22h00 · prévente 5,99 € sur Shotgun\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #nouvelancotedazur #soireecotedazur #teuf #nightlife",
+      "titre": "Les soirées à moins de 10 €"
+    }
   }
 ]
