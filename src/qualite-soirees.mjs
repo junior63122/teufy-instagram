@@ -829,3 +829,17 @@ const FRAIS_ANNEXES = String.raw`(?:booking\s+fees?|frais\s+de\s+(?:r[ée]servat
 const RE_CLAUSE_FRAIS = new RegExp(String.raw`\s*,?\s*(?:avec|et|plus)\s+(?:un|une|des|le|la|les)?\s*${FRAIS_ANNEXES}\s+(?:de|d['’]|à|:)?\s*\d[\d\s.,]*\s?(?:€|euros?)`, 'gi');
 const RE_FRAIS = new RegExp(`${FRAIS_ANNEXES}[^.!?]*\\d[^.!?]*(?:€|euros?)|\\d[^.!?]*(?:€|euros?)[^.!?]*${FRAIS_ANNEXES}`, 'i');
 export const sansFraisAnnexes = (texte = '') => String(texte || '').replace(RE_CLAUSE_FRAIS, '').split(/(?<=[.!?])\s+/).filter((p) => !RE_FRAIS.test(p)).join(' ').trim();
+
+// Concerts et spectacles en salle (17/12/2026, décision du comité, question « concerts-assis-agenda » : « les garder avec
+// l'étiquette Concert au lieu de Soirée » ; conditions : pas dans les posts qui promettent une nuit en club). Reconnus par le
+// nom ou la description (concert, récital, slam, sur scène…) ou par une salle de spectacle, jamais quand le nom ou les styles
+// parlent de club (DJ, techno, house, after, styles de danse).
+const CONCERT_MOTS = /\ben concert\b|\bconcerts?\b|r[ée]cital|chanson fran[çc]aise|\bslam\b|piano[- ]voix|sur (?:la )?sc[èe]ne|seule? en sc[èe]ne|\bspectacle\b|\bchanteu(?:r|se)\b|\bjam session\b|\btribute\b/i;
+const SALLE_SPECTACLE = /\bth[ée][âa]tre\b|\ble carr[ée](?![a-zé])|auditorium|salle de spectacle|centre culturel|espace culturel|\bconservatoire\b|\bchapiteau\b/i;
+const NUIT_CLUB = /\bdj\b|dj.?set|\bclub(?:bing)?\b|\btechno\b|\btekno\b|\bhouse\b|\bafter\b|\bparty\b|\brave\b|dancefloor|\bdisco\b|hard ?(?:style|techno)|soir[ée]e dansante|\bafro|\bshatta\b|\bbouyon\b|dancehall|reggaeton|\bkompa\b|amapiano|\bzouk\b|\bbachata\b|\bsalsa\b|\bdrum ?(?:&|and|n) ?bass\b|\btrance\b/i;
+export const estConcertAssis = (e = {}) => {
+  const nom = e.name || e.nom || '', lieu = e.venue || e.lieu || '', desc = String(e.description || e.desc || '');
+  const styles = [...(e.tags || []), ...(e.styles || []), ...String(e.genres || '').split(' · ')].join(' ');
+  if (NUIT_CLUB.test(`${nom} ${styles}`)) return false;
+  return CONCERT_MOTS.test(`${nom} ${desc.slice(0, 400)}`) || SALLE_SPECTACLE.test(lieu);
+};

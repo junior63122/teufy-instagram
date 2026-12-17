@@ -586,7 +586,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-16"
-   }
+   },
+   "applique_le": "2026-12-17",
+   "application": "Étiquette « Concert » sur le site (estConcertAssis, src/qualite-soirees.mjs) et concerts en salle exclus des posts de soirées (src/run.mjs). Conditions : aucune info ajoutée (reconnaissance par le nom, la description ou la salle), visuels inchangés (affiche officielle ou vignette), tags inchangés (comptes vérifiés seulement)."
   },
   {
    "id": "nouvel-an-calendrier-posts",

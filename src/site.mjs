@@ -30,7 +30,7 @@ import { avantagesAffichables, adresseSure, nettoyerDetailsLieu, sourceLieuValab
 import { fusionnerLieux, motsDuLieu } from './lieux-doublons.mjs';
 import { lieuxSources, communeDeLAdresse, communeDuPoint } from './lieux-verite.mjs';
 import { photoLieuRefusee, photoLieuValidee, photoLieuPourSoiree, photoValideeDuCompte, empreintePhoto, ecartEmpreintes, unePhotoParSoiree } from './photos-lieux.mjs';
-import { sansFraisAnnexes, sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree, BILLETTERIE_CONNUE, prixCitesDuTexte, sansGratuitContredit, lieuSansGratuit } from './qualite-soirees.mjs';
+import { sansFraisAnnexes, sourceOfficielle, texteAfficheProgramme, imagePartageInterdite, estAfterSoiree, BILLETTERIE_CONNUE, prixCitesDuTexte, sansGratuitContredit, lieuSansGratuit, estConcertAssis } from './qualite-soirees.mjs';
 import { afficheAutreDate, afficheInstaDouteuse, datesDeLAffiche, texteDeLAffiche, afficheLueProgramme } from './affiches-dates.mjs';
 import { organisateurDeLaSoiree, compteDuNom, creditOrganisateur, organisateurNonPrecise, lieuEnTeteDuTitre, compteVerifie, partenaireDuTitre, titreNomOfficiel } from './organisateur-texte.mjs';
 // Panel tour 15 (lot données) : organisateur écrit dans la soirée (« X présente », « organisé par X », « le collectif X ») ou sur son
@@ -1132,6 +1132,7 @@ export const RE_DIALECTE_AR = /(?<![\u0621-\u065f\u066e-\u06d3])(إزاي|ازا
 // main (mêmes mots que les suggestions de recherche de site/app.js), sans attendre l'IA.
 export const TYPES_LIEU_TRAD = {
   'Bar à cocktails': { en: 'Cocktail bar', it: 'Cocktail bar', es: 'Coctelería', zh: '鸡尾酒吧', ar: 'بار كوكتيل' },
+  Concert: { en: 'Concert', it: 'Concerto', es: 'Concierto', zh: '音乐会', ar: 'حفلة موسيقية' },
   'Salle de concert': { en: 'Concert hall', it: 'Sala concerti', es: 'Sala de conciertos', zh: '音乐厅', ar: 'قاعة حفلات' },
   'Boîte de nuit': { en: 'Nightclub', it: 'Discoteca', es: 'Discoteca', zh: '夜店', ar: 'ملهى ليلي' },
   Club: { en: 'Club', it: 'Club', es: 'Club', zh: '夜店', ar: 'كلوب' },
@@ -2682,6 +2683,8 @@ const PAS_UN_STYLE = /^(club|clubbing|soir[ée]e|bar|live|f[êe]te|party|after|b
 // 09/12/2026 (panel tour 9 : grande vignette « TECHNO » pour Brodinski sur /soirees-rap/) : sur une page de style
 // (s.stylePage), le mot affiché est celui du style de la page (le genre de la soirée qui lui correspond, « Trap »), jamais un autre.
 export const styleAffiche = (s, t, lang = 'fr') => {
+  // 17/12/2026 (comité, « concerts-assis-agenda ») : un concert ou un spectacle en salle s'affiche « Concert », jamais comme une soirée.
+  if (estConcertAssis(s)) return trad(lang, 'Concert');
   const genres = String(s.genres || '').split(' · ').map((x) => x.trim()).filter((x) => x && !PAS_UN_STYLE.test(x));
   const traduit = (g) => (lang === 'fr' ? g : (genresLangue(g, lang) !== g ? genresLangue(g, lang) : trad(lang, g)));
   if (s.stylePage && (s.styles || []).includes(s.stylePage)) {

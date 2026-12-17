@@ -10,7 +10,7 @@ test('un lieu « à confirmer » n entre pas dans un post', () => {
     assert.equal(lieuAConfirmer({ venue: v }), true, v);
   for (const v of ['Le Dix-Huit', 'High Club', 'Plage à Antibes', 'La Confiserie']) assert.equal(lieuAConfirmer({ venue: v }), false, v);
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
-  assert.match(run, /\.filter\(\(e\) => !lieuAConfirmer\(e\)\)/);
+  assert.match(run, /\.filter\(\(e\) => !lieuAConfirmer\(e\)(?: && !estConcertAssis\(e\))?\)/);
 });
 
 test('le comité ne refuse plus pour une relecture pas encore faite ni des styles que la légende ne cite pas', () => {

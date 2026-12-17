@@ -31,6 +31,7 @@ import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, 
 import { theme } from './theme.mjs';
 import { adresseVersionnee, servieIdentique, LOCAUX } from './medias-en-ligne.mjs';
 import { dejaMontree, lieuAConfirmer } from './repetition.mjs';
+import { estConcertAssis } from './qualite-soirees.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -688,7 +689,7 @@ async function prepare(slot, now, id) {
     // Posts : soirées fiables ET pertinentes pour les 17-30 ans (le site, lui, recense plus large).
     return list.filter((e) => e.source !== 'web' || (!e.douteux && (e.verifie || (e.confiance ?? 0) >= 0.85) && (e.public_cible ?? 1) >= (config.recherche_web?.pertinence_min ?? 0.5))).filter(pred)
       .filter((e) => !dejaMontree(e, hist, now)) // directeur, 10/12/2026 : jamais la même soirée dans deux posts à quelques jours d'écart
-      .filter((e) => !lieuAConfirmer(e)); // 16/12/2026 : comité refusé 4 fois (« Nice (lieu à confirmer) ») : un lieu non confirmé n'entre pas dans un post
+      .filter((e) => !lieuAConfirmer(e) && !estConcertAssis(e)); // 17/12/2026 (comité) : un concert en salle n'entre pas dans un post de soirées. 16/12/2026 : comité refusé 4 fois (« Nice (lieu à confirmer) ») : un lieu non confirmé n'entre pas dans un post
   };
   const best = (list, n) => selectBest(list, n, MODEL, r);
   // Carrousel : jusqu'à 8 soirées (10 diapos avec couverture et fin), mais seulement les bonnes. Le seuil de qualité
