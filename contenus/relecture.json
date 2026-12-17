@@ -1652,6 +1652,80 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/reel/dhbct-yblwt#2026-12-17": {
+   "nom": "Christmas Karaoke & DJ Set",
+   "jour": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhBCT-yBlwt/",
+   "lieu": "O'Sullivans Mandelieu, Mandelieu-la-Napoule",
+   "relu_le": "2026-12-17T11:45:11.827Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg7nypdaaur#2026-12-18": {
+   "nom": "M’JIE EN FOLIE",
+   "jour": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dg7nYpDAAUR/",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-17T11:45:11.827Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dg7nypdaaur#2026-12-19": {
+   "nom": "SPICY",
+   "jour": "2026-12-19",
+   "url": "https://www.instagram.com/p/Dg7nYpDAAUR/",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-17T11:45:11.827Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -2578,15 +2652,15 @@
    }
   }
  },
- "tour": 283,
+ "tour": 286,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-17T07:15:11.143Z",
+ "maj": "2026-12-17T11:45:11.827Z",
  "resume": {
-  "soirees_a_venir": 65,
-  "relues_ce_passage": 6,
+  "soirees_a_venir": 68,
+  "relues_ce_passage": 3,
   "soirees": {
    "confirmee": 18,
-   "source_illisible": 55,
+   "source_illisible": 58,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -2597,7 +2671,7 @@
   },
   "manquants": {
    "prix": 28,
-   "affiche": 26,
+   "affiche": 29,
    "billetterie": 33,
    "heure": 8
   },
@@ -2616,15 +2690,6 @@
    "manque": [
     "prix",
     "affiche"
-   ]
-  },
-  {
-   "nom": "La Jam Session",
-   "jour": "2026-12-17",
-   "lieu": "Zitto Speakeasy, Nice",
-   "manque": [
-    "prix",
-    "billetterie"
    ]
   },
   {
@@ -2676,6 +2741,16 @@
    "lieu": "Le Télégraphe, Toulon",
    "manque": [
     "affiche"
+   ]
+  },
+  {
+   "nom": "Christmas Karaoke & DJ Set",
+   "jour": "2026-12-17",
+   "lieu": "O'Sullivans Mandelieu, Mandelieu-la-Napoule",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
    ]
   },
   {
@@ -2802,21 +2877,22 @@
    ]
   },
   {
-   "nom": "Afro Experience",
-   "jour": "2026-12-18",
-   "lieu": "Boka Club, Toulon",
-   "manque": [
-    "heure",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Honey Club – M’JIE EN FOLIE",
+   "nom": "M’JIE EN FOLIE",
    "jour": "2026-12-18",
    "lieu": "Honey Club, Antibes",
    "manque": [
     "heure",
     "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Afro Experience",
+   "jour": "2026-12-18",
+   "lieu": "Boka Club, Toulon",
+   "manque": [
+    "heure",
     "billetterie"
    ]
   },
@@ -2944,12 +3020,13 @@
    ]
   },
   {
-   "nom": "Honey Club – SPICY",
+   "nom": "SPICY",
    "jour": "2026-12-19",
    "lieu": "Honey Club, Antibes",
    "manque": [
     "heure",
     "prix",
+    "affiche",
     "billetterie"
    ]
   },

@@ -1,5 +1,5 @@
 {
- "le": "2026-12-17T07:12:24.312Z",
+ "le": "2026-12-17T11:42:13.069Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,17 +154,17 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 17,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 17,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,7 +174,7 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
@@ -184,12 +184,12 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 9,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -231,7 +231,7 @@
   },
   "https://zenith-toulon.com/": {
    "http": 200,
-   "soirees": 63,
+   "soirees": 64,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://tandem83.com/programmation/": {
@@ -246,23 +246,23 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-16T22:12:25.528Z",
+  "maj": "2026-12-17T11:15:27.892Z",
   "lus": 7,
   "avec_soirees": 0,
   "total": 10
  },
  "donnees": {
-  "semaine": 54,
+  "semaine": 56,
   "sans_heure": 6,
-  "sans_prix": 19,
-  "sans_affiche": 10,
-  "sans_billetterie": 2,
+  "sans_prix": 20,
+  "sans_affiche": 11,
+  "sans_billetterie": 3,
   "par_ville": {
+   "Cannes": 4,
+   "Juan-les-Pins": 2,
+   "Nice": 25,
    "Côte d'Azur": 1,
    "Toulon": 6,
-   "Nice": 24,
-   "Juan-les-Pins": 2,
-   "Cannes": 4,
    "La Garde": 3,
    "Fréjus-Plage": 1,
    "Monaco": 4,
@@ -274,11 +274,12 @@
    "La Valette-du-Var": 1,
    "La Farlède": 1,
    "Auron": 1,
-   "Le Cannet": 1
+   "Le Cannet": 1,
+   "Mandelieu": 1
   }
  },
  "images": {
-  "total": 76,
+  "total": 78,
   "sans_image": 25,
   "dans_7_jours": 9
  },
@@ -297,12 +298,16 @@
    "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Julien Brunetaud invite Victor Puertas (Le Télégraphe, 2026-12-17) ; Gare Croisette – Stand‑up & Club Disco (Gare Maritime de Cannes, 2026-12-18) ; KLT & ALICE CHAHBAZIAN (Lou Mesclun, 2026-12-18) ; FELIX RADU (Le Carré Sainte-Maxime, 2026-12-18) ; More Than Dream (High Club, 2026-12-18) ; La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19) ; Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21)"
   },
   {
+   "sujet": "Nouvelles sources",
+   "detail": "3 source(s) automatique(s) sans soirée depuis 3 passages : https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse, https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse, https://my.weezevent.com/the-riviera-skate-balade"
+  },
+  {
    "sujet": "Relecture",
    "detail": "1 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-17T07:14:32.695Z",
+  "maj": "2026-12-17T11:44:46.994Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -311,34 +316,10 @@
     "soirees": 15,
     "soirees_publiees": 14,
     "trouvee_par": "Bilal Haddouche"
-   },
-   {
-    "url": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
-    "nom": "Sortie Grasse | Mardi 1er décembre 2026 : Orgueilleuse",
-    "type": "recherche-web",
-    "soirees": 0,
-    "soirees_publiees": 0,
-    "trouvee_par": "Kylian Brémond"
-   },
-   {
-    "url": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
-    "nom": "Sortie Grasse | Du 11 au 13 décembre 2026 : Le Marché de Noël à Grasse",
-    "type": "recherche-web",
-    "soirees": 0,
-    "soirees_publiees": 0,
-    "trouvee_par": "Bilal Haddouche"
-   },
-   {
-    "url": "https://my.weezevent.com/the-riviera-skate-balade",
-    "nom": "Panda Events",
-    "type": "site-organisateur",
-    "soirees": 0,
-    "soirees_publiees": 0,
-    "trouvee_par": "Kylian Brémond"
    }
   ],
   "rejetees": 157,
-  "a_retester": 5,
+  "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",
@@ -349,22 +330,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-17T07:14:32.695Z",
-   "testes": 19,
-   "nouvelles": 15,
+   "le": "2026-12-17T11:44:46.994Z",
+   "testes": 5,
+   "nouvelles": 1,
    "activees": 0,
-   "rejetees": 15,
-   "a_retester": 0,
+   "rejetees": 0,
+   "a_retester": 4,
    "soirees_en_plus": 15
   }
  },
  "relecture": {
-  "maj": "2026-12-17T07:15:11.143Z",
-  "soirees_a_venir": 65,
-  "relues_ce_passage": 6,
+  "maj": "2026-12-17T11:45:11.827Z",
+  "soirees_a_venir": 68,
+  "relues_ce_passage": 3,
   "soirees": {
    "confirmee": 18,
-   "source_illisible": 55,
+   "source_illisible": 58,
    "non_confirmee": 2,
    "corrigee": 1
   },
@@ -375,7 +356,7 @@
   },
   "manquants": {
    "prix": 28,
-   "affiche": 26,
+   "affiche": 29,
    "billetterie": 33,
    "heure": 8
   },
@@ -406,15 +387,6 @@
     "manque": [
      "prix",
      "affiche"
-    ]
-   },
-   {
-    "nom": "La Jam Session",
-    "jour": "2026-12-17",
-    "lieu": "Zitto Speakeasy, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
     ]
    },
    {
@@ -466,6 +438,16 @@
     "lieu": "Le Télégraphe, Toulon",
     "manque": [
      "affiche"
+    ]
+   },
+   {
+    "nom": "Christmas Karaoke & DJ Set",
+    "jour": "2026-12-17",
+    "lieu": "O'Sullivans Mandelieu, Mandelieu-la-Napoule",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
     ]
    },
    {
@@ -592,21 +574,22 @@
     ]
    },
    {
-    "nom": "Afro Experience",
-    "jour": "2026-12-18",
-    "lieu": "Boka Club, Toulon",
-    "manque": [
-     "heure",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Honey Club – M’JIE EN FOLIE",
+    "nom": "M’JIE EN FOLIE",
     "jour": "2026-12-18",
     "lieu": "Honey Club, Antibes",
     "manque": [
      "heure",
      "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Afro Experience",
+    "jour": "2026-12-18",
+    "lieu": "Boka Club, Toulon",
+    "manque": [
+     "heure",
      "billetterie"
     ]
    },
@@ -734,12 +717,13 @@
     ]
    },
    {
-    "nom": "Honey Club – SPICY",
+    "nom": "SPICY",
     "jour": "2026-12-19",
     "lieu": "Honey Club, Antibes",
     "manque": [
      "heure",
      "prix",
+     "affiche",
      "billetterie"
     ]
    },
