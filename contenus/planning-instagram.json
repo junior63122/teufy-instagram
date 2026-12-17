@@ -1,43 +1,6 @@
 {
- "le": "2026-12-17T22:16:47.639Z",
+ "le": "2026-12-17T23:39:48.928Z",
  "jours": [
-  {
-   "date": "2026-12-17",
-   "pause": null,
-   "publications": [
-    {
-     "id": "incontournables-tekno",
-     "type": "incontournables",
-     "variante": "tekno",
-     "heure": "19 h 07",
-     "suite": false,
-     "fait": true,
-     "lien": "https://www.instagram.com/p/DhD7abDmNtD/"
-    }
-   ],
-   "stories": [
-    {
-     "heure": "16 h",
-     "type": "soirees",
-     "cle": null
-    },
-    {
-     "heure": "18 h",
-     "type": "repost",
-     "cle": null
-    },
-    {
-     "heure": "20 h",
-     "type": "question",
-     "cle": null
-    },
-    {
-     "heure": "22 h",
-     "type": "coeur",
-     "cle": null
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "pause": null,
@@ -544,6 +507,43 @@
     {
      "heure": "17 h",
      "type": "astuce",
+     "cle": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "pause": null,
+   "publications": [
+    {
+     "id": "incontournables-techno",
+     "type": "incontournables",
+     "variante": "techno",
+     "heure": "17 h 07",
+     "suite": false,
+     "fait": false,
+     "lien": null
+    }
+   ],
+   "stories": [
+    {
+     "heure": "16 h",
+     "type": "soirees",
+     "cle": null
+    },
+    {
+     "heure": "18 h",
+     "type": "repost",
+     "cle": null
+    },
+    {
+     "heure": "20 h",
+     "type": "question",
+     "cle": null
+    },
+    {
+     "heure": "22 h",
+     "type": "coeur",
      "cle": null
     }
    ]

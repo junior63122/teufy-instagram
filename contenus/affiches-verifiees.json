@@ -12419,5 +12419,45 @@
    "bleu",
    "baby"
   ]
+ },
+ "og|https://nouvelle-vague.com/evenement/julien-brunetaud-trio-malo-mazurie/": "https://nouvelle-vague.com/wp-content/uploads/Logo-Nouvelle-Vague-website-272x78-1.png",
+ "v2|ac2666e1ae5e": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-17T23:40:23.587Z",
+  "nom": "JULIEN BRUNETAUD TRIO & MALO MAZURIE",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|28b895b83069": {
+  "ok": true,
+  "le": "2026-12-17T23:40:25.392Z",
+  "nom": "Catchy Peril + Bruit Bleu + Baby Sharon + Creamy G + Geiste – Auditions iNOUïS 2027",
+  "lu": {
+   "titre": "LES INOUI'S 2027 DU PRINTEMPS DE BOURGES CRÉDIT MUTUEL",
+   "dates": [
+    "2027-01-22"
+   ],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": "LE LIVE TOULON"
+  },
+  "commun": [
+   "catchy",
+   "peril",
+   "bruit",
+   "bleu",
+   "baby"
+  ]
  }
 }

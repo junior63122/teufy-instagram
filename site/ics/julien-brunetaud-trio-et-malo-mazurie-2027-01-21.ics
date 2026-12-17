@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:julien-brunetaud-trio-et-malo-mazurie-2027-01-21@teufy
+DTSTAMP:20261217T234157Z
+DTSTART:20270121T193000Z
+DTEND:20270122T003000Z
+SUMMARY:JULIEN BRUNETAUD TRIO & MALO MAZURIE
+LOCATION:Petit Galli\, 65 Chemin de la Pinède 83110 Sanary-sur-Mer
+DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/julien-brunetaud-t
+ rio-malo-mazurie/\nVia Teufy @teufy_official
+URL:https://nouvelle-vague.com/evenement/julien-brunetaud-trio-malo-mazurie
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : JULIEN BRUNETAUD TRIO & MALO MAZURIE
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : JULIEN BRUNETAUD TRIO & MALO MAZURIE
+END:VALARM
+END:VEVENT
+END:VCALENDAR
