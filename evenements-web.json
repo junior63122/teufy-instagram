@@ -7,6 +7,34 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (cdr_cannes)",
+      "name": "Mous‑K Showcase @ Naya Cannes",
+      "start": "2026-12-18T21:00:00.000Z",
+      "venue": "Naya Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhDuVbCx3cI/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "electro",
+        "techno",
+        "house"
+      ],
+      "description": "Le Naya Cannes accueille le DJ Mous‑K en showcase le vendredi 18 décembre. La soirée promet une ambiance électro‑techno intense, avec des tables réservées pour les filles et la possibilité de réserver en DM. L’entrée est gratuite mais les réservations sont conseillées, surtout pour les tables. Prépare‑toi à danser jusqu’au bout de la nuit dans l’un des clubs les plus branchés de Cannes.",
+      "public_cible": 0.9,
+      "confiance": 0.6,
+      "buzz": 0.6,
+      "buzz_raison": "Mous‑K est connu sur la scène locale, le Naya est un lieu populaire, soirée en plein vendredi soir.",
+      "accroche": "Mous‑K en showcase au Naya Cannes pour une nuit de folie le 18 décembre !",
+      "instagram": [
+        "cdr_cannes"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "highclub.fr",
       "name": "More Than Dream",
       "start": "2026-12-18T22:59:00.000Z",
@@ -4403,6 +4431,6 @@
       "lien_verifie": "https://www.instagram.com/p/DhDd0tSNfOm/"
     }
   ],
-  "maj_instagram": "2026-12-18T07:17:43.012Z",
+  "maj_instagram": "2026-12-18T08:18:16.121Z",
   "echec_web": "2026-12-18T07:17:43.012Z"
 }
