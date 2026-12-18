@@ -1,0 +1,84 @@
+{
+  "id": "pret-2026-12-20-bal-feerique-noel",
+  "type": "pret",
+  "variante": "2026-12-20-bal-feerique-noel",
+  "date": "2026-12-18",
+  "images": [
+    "pret-01.jpg",
+    "pret-02.jpg",
+    "pret-03.jpg"
+  ],
+  "legende": "Un dimanche de Noël qui se danse à Cannes.\n\nDimanche 27 décembre, le Bal des Fous fête Noël au Palais des Festivals de Cannes.\n\nL'édition de Noël du Bal des Fous, « Le Bal Féérique de Noël », s'installe au Salon des Ambassadeurs.\n\nDimanche 27/12 · portes à 16 h, fermeture à 23 h 45\nPalais des Festivals, Cannes (entrée boulevard de la Croisette, côté Casino)\nPass 30 € pour une arrivée avant 18 h. Le supplément de 10 € s'applique à un pass acheté pour une arrivée avant 18 h et utilisé après 18 h.\n40 € à l'heure de ton choix\nEntrée seulement avec un pass ou une réservation de table\nTables avec minimum de consommation\n\nBilletterie et tables sur lebaldesfous.com\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #baldesfous #cotedazur #noelcannes",
+  "titre": "Le Bal des Fous fête Noël (27/12, Palais des Festivals)",
+  "photo": null,
+  "tags": [
+    [],
+    []
+  ],
+  "soirees": [
+    {
+      "name": "Le Bal Féérique de Noël (Le Bal des Fous)",
+      "start": "2026-12-27T16:00:00+01:00",
+      "end": "2026-12-27T23:45:00+01:00",
+      "venue": "Palais des Festivals (Salon des Ambassadeurs)",
+      "city": "Cannes",
+      "address": "Palais des Festivals, entrée boulevard de la Croisette côté Casino, 06400 Cannes",
+      "url": "https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s",
+      "image": "https://storage.sbg.cloud.ovh.net/v1/AUTH_114fbeca4ae74537904f2a1c7b60ddcc/0797632f2560b88e0b07088e025164e7772082d3/6770e73503df45051c1a37c3fa88db34/images/imagesVisuel/6770e73503df45051c1a37c3fa88db34-imgVisuel-1796377855370-439c354ed115.jpg",
+      "price": 30,
+      "tags": [],
+      "accroche": "L'édition de Noël du Bal des Fous au Palais des Festivals de Cannes, dimanche 27 décembre de 16 h à 23 h 45 : pass 30 € en arrivant avant 18 h, 40 € ensuite.",
+      "description": "Édition de Noël du Bal des Fous (« Le Bal Féérique de Noël ») au Salon des Ambassadeurs du Palais des Festivals, entrée boulevard de la Croisette côté Casino. Ouverture des portes à 16 h, fermeture à 23 h 45. Accès réservé aux détenteurs d'un pass ou d'une réservation de table : pass à 30 € en arrivant avant 18 h, 40 € à l'heure de son choix (supplément de 10 € à l'entrée pour un pass avant 18 h utilisé après 18 h). Tables avec minimum de consommation.",
+      "confiance": 1,
+      "sources_officielles": [
+        "https://www.lebaldesfous.com/noel-cannes",
+        "https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s"
+      ],
+      "_note": "Ajoutée le 16/12/2026 (le directeur a remarqué qu'elle manquait) : date, heures, lieu et prix relus sur la page officielle lebaldesfous.com/noel-cannes et sur la billetterie Wilout (startDate 27/12/2026 16:00, Early Pass 30 €, Regular Pass 40 €). Aucun style de musique annoncé sur ces pages : aucun style mis."
+    }
+  ],
+  "collabs": [],
+  "choix": {
+    "creneau": "18"
+  },
+  "features": [
+    "genre:commercial",
+    "source:undefined",
+    "lieu:palais-des-festivals-salon-des-ambassadeurs",
+    "ville:cannes",
+    "prix:cher",
+    "horaire:jour"
+  ],
+  "nb_images": 3,
+  "story": "story-pret.jpg",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "La legende actuelle ne contient aucun fait absent de la fiche : dimanche 27 decembre, portes a 16 h, fermeture a 23 h 45, Palais des Festivals (Salon des Ambassadeurs, entree cote Casino), pass a 30 euros, supplement de 10 euros reformule selon la fiche, 40 euros a l'heure choisie, entree avec pass ou reservation de table, tables avec minimum de consommation. Le compte @lebaldesfous a ete retire et remplace par le domaine lebaldesfous.com, present dans les sources officielles. Aucun style musical n'est cite, la fiche n'en listant aucun. Aucun emoji, aucune fausse rarete, aucun alcool mis en avant, aucune collaboration demandee, et pas de repost avant 10 jours d'apres les resultats. Le visuel n'est pas decrit dans le dossier, mais ce n'est pas un fait ecrit contredisant la fiche : c'est une verification a faire avant mise en grille, pas un motif de refus.",
+    "votes": {
+      "publier": 0,
+      "corriger": 18,
+      "refuser": 0
+    },
+    "le": "2026-12-18T20:34:41.568Z",
+    "choix": [
+      {
+        "id": "choix2",
+        "titre": "Le Bal des Fous fête Noël (27/12, Palais des Festivals)",
+        "decision": "valide",
+        "voix": 0.5
+      }
+    ]
+  },
+  "corrections_appliquees": [
+    "Retirer @lebaldesfous de la légende, ou le remplacer par un compte officiel vérifié et attesté dans la fiche ou les sources officielles avant toute nouvelle soumission.",
+    "Remplacer « sur le site du Bal des Fous @lebaldesfous » par une mention reprise de la fiche, par exemple « billetterie et tables sur lebaldesfous.com », si ce site est confirmé comme source officielle.",
+    "Reformuler la ligne de supplément mot pour mot à partir de la fiche : le supplément de 10 € s'applique à un pass acheté pour une arrivée avant 18 h et utilisé après 18 h.",
+    "Ajouter que les tables sont avec minimum de consommation, information présente dans la fiche.",
+    "Joindre les trois visuels et vérifier qu'il s'agit de l'affiche officielle ou de vraies photos de l'événement, sans nom seul sur une image d'ambiance.",
+    "Ajouter une accroche d'ambiance courte en tête de légende pour répondre au test des 15 000, sans changer les faits de la fiche.",
+    "Vérifier le compte @lebaldesfous sur le site officiel lebaldesfous.com/noel-cannes avant publication, ou retirer le tag en gardant le lien du site ; faire en sorte que la première image soit la vraie affiche officielle de l'édition de Noël, puis faire un carrousel liste avec les 3 vues (date et lieu",
+    "Ajouter à la légende une ligne du type « Tables avec minimum de consommation » ; ne tagger @lebaldesfous qu'après vérification du compte officiel, sinon citer lebaldesfous.com ; vérifier que les 3 visuels sont l'affiche officielle ou une vraie photo du Salon des Ambassadeurs. Pistes complémentaires "
+  ],
+  "prepare_le": "2026-12-18T20:36:49.568Z"
+}
