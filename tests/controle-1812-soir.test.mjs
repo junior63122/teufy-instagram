@@ -15,3 +15,10 @@ test('controle 18/12 : la page Ce soir donne une liste de fiches, pas 25 Event c
   assert.match(site, /\[ldListe\(soir, lang\)\]/);
   assert.doesNotMatch(site, /jsonld\(soir, lang\)/);
 });
+
+test('controle 18/12 : une coupure courte de GitHub ne fait plus perdre un passage Instagram (checkout repris deux fois)', () => {
+  const wf = readFileSync(new URL('../.github/workflows/teufy-instagram.yml', import.meta.url), 'utf8');
+  assert.match(wf, /id: checkout1\n\s+continue-on-error: true/);
+  assert.match(wf, /if: steps\.checkout1\.outcome == 'failure'\n\s+run: sleep 90/);
+  assert.equal((wf.match(/uses: actions\/checkout@/g) || []).length, 3);
+});

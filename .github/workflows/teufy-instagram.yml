@@ -78,7 +78,24 @@ jobs:
       MEDIA_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/media
       MEDIA_FALLBACK_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/media
     steps:
+      # 18/12/2026 : le passage de 20 h 07 UTC n'a jamais démarré (GitHub injoignable depuis la machine pendant 30 s, trois essais
+      # du checkout ratés) et aucun autre passage n'était possible avant 21 h 30 à Paris : le post du jour est perdu. Une coupure
+      # courte ne coûte plus un passage : second essai après 90 s, puis troisième après 3 min.
       - uses: actions/checkout@v7
+        id: checkout1
+        continue-on-error: true
+      - name: Checkout - second essai après une coupure de GitHub
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 90
+      - uses: actions/checkout@v7
+        id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        continue-on-error: true
+      - name: Checkout - troisième essai
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 180
+      - uses: actions/checkout@v7
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
       # 14/12/2026 (audit des bots) : le premier « git pull » de chaque passage récupérait les 37 branches et tous les tags du dépôt
       # (5 min 19 s le 13/12 à 22 h 07, 5 min 49 s le 12/12 à 16 h 07) : autant de retard sur la publication. Seule la branche du robot.
       - name: Git - ne récupérer que la branche du robot (ni les autres branches ni les tags)
