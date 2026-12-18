@@ -4429,6 +4429,36 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhDd0tSNfOm/",
       "lien_verifie": "https://www.instagram.com/p/DhDd0tSNfOm/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "NYE Trafalbar",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "3 Rue Barillerie, Vieux Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhDvzN1FPNV/",
+      "image": "https://www.instagram.com/p/DhDvzN1FPNV/",
+      "price": null,
+      "tags": [
+        "electro",
+        "pop"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée NYE pirate au Trafalbar, happy hour et rhum à foison.",
+      "instagram": [
+        "trafalbarnice",
+        "barracuda.cannes"
+      ],
+      "offres": [],
+      "images_autres": [
+        "https://www.instagram.com/p/DhDxlerFLbh/"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-18T10:17:21.197Z",
