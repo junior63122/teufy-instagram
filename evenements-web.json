@@ -7,6 +7,55 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "highclub.fr",
+      "name": "More Than Dream",
+      "start": "2026-12-18T22:59:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.highclub.fr/event/more-than-dream/",
+      "image": "https://www.highclub.fr/wp-content/uploads/2025/06/morethandreamsite-956x956.png",
+      "price": 20,
+      "tags": [
+        "house",
+        "electro",
+        "hip-hop",
+        "House",
+        "Hip-Hop",
+        "Latino",
+        "rap",
+        "urban"
+      ],
+      "description": "Le BDE Staps organise une soirée étudiante au High Club de Nice le vendredi 18 décembre. Au programme : du French Urban Rap pour faire vibrer la piste, une entrée sur place à 15 €, ou un Fast Pass en ligne à 20 €. L’accès est ouvert à tous les 18 ans et plus, avec des bouteilles à 90 € et des verres à 10 €. Une ambiance décontractée, idéale pour se détendre après les cours et profiter d’une nuit de rap énergique dans un club branché de la Côte d’Azur.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Soirée marquant le début des vacances de Noël.",
+      "accroche": "Célèbre le lancement des vacances de fin d'année sur le grand dancefloor du front de mer.",
+      "instagram": [
+        "highclubnice"
+      ],
+      "offres": [
+        {
+          "plateforme": "highclub.fr",
+          "url": "https://www.highclub.fr/event/more-than-dream/",
+          "prix": 20
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://www.highclub.fr/event/more-than-dream/",
+      "styles_web": true,
+      "sources_sites": [
+        "highclub.fr",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966320702_18118880762607553_7919437625098807513_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PDmekRe1Y9kQ7kNvwGSM5LN&_nc_oc=Adrr125FAF-NdW4JC0owQPyTOiSjNdmn7GjGM1lCc-nwmmbmsEqXQj8jM1WKye8Ha2c&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=s1bDwgzW3vFI6HirBzEyuw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVNtFrCxDCigpiDBCV3eoBbIDwA1YvX9hCm_MbH7vNgtQ&oe=6B2ABD4E"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram",
       "name": "REF SESSION #19 x OUTCAST TORINO",
       "start": "2027-01-22T19:00:00.000Z",
@@ -153,82 +202,6 @@
     },
     {
       "source": "web",
-      "source_site": "instagram.com",
-      "name": "Gare Croisette – Karaoké Noël",
-      "start": "2026-12-17T18:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/950131417_18038402120854803_4968139532705326470_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lVtYoI93ApgQ7kNvwHbTOGp&_nc_oc=Adq1yydMCXNa7hvFjorEGMNv4hN55fFHV5yLJIxWFpXKOKdhvsEKmfIFGbzvJYcweHs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=gMOFuq2VcVnnm5k5-uBFWg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWPk9fkI9cSDPtPzxoW3gRBarl-FgiQ_y9vikcsC2trZA&oe=6B25603A",
-      "price": 0,
-      "tags": [
-        "pop",
-        "karaoke",
-        "disco",
-        "afro",
-        "amapiano",
-        "afrobeats",
-        "stand‑up"
-      ],
-      "description": "Du 17 au 20 décembre, la Gare Croisette de Cannes te propose une programmation variée : soirée de Noël le jeudi 18h‑00h, stand‑up et club disco le vendredi, jeux de société et danse afro le samedi, puis Amapiano & Afrobeats jusqu’à l’aube. Entrée libre, ambiance festive et bonne humeur garantie pour les 17‑30 ans.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Événement de pré‑Noël, bonne interaction locale, 62 likes.",
-      "accroche": "Jeudi 17 / Cannes, karaoké de Noël et tournoi de fléchettes à la Gare Croisette.",
-      "instagram": [
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "lien_verifie": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "offres": [],
-      "sources_sites": [
-        "instagram.com",
-        "Instagram"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "M’JIE EN FOLIE",
-      "start": "2026-12-17T23:00:00.000Z",
-      "venue": "Honey Club",
-      "city": "Juan-les-Pins",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg7nYpDAAUR/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/956580248_18114431549255127_7842427458368478178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V_iLXahbtdEQ7kNvwGKAYKp&_nc_oc=Adp0efzG0wZeLNlGNoHvGGIGQTDL0Plinh0FTW7jXwk24uTUF8uovDP5lRo1IffXShw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Izr6Fcsy8PwF2LN2FvWm7g&_nc_ct=FQQlAhUKLDwVCAAAA",
-      "price": 0,
-      "tags": [
-        "techno",
-        "house",
-        "afro house",
-        "electro"
-      ],
-      "description": "Le vendredi 18 décembre, le Honey Club de Juan‑les‑Pins te propose « M’JIE EN FOLIE ». Deux DJ, Gianni et M’JIE, prennent les platines pour une nuit de techno et house déjantée, de minuit à 5 h. L’entrée est gratuite pour les filles avant 00 h30, alors viens avec ta team et profite d’une ambiance folle. Réserve une table ou des bouteilles en DM si tu veux un coin VIP. Dress code : libre, viens comme tu es !",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.6,
-      "buzz_raison": "Première soirée du duo Gianni & M’JIE, entrée gratuite pour les filles, promotion Instagram active.",
-      "accroche": "M’JIE EN FOLIE au Honey Club : Gianni & M’JIE enflamment la piste dès minuit !",
-      "instagram": [
-        "honeyclubjuanlespins"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg7nYpDAAUR/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5jZVJI7mG/",
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952241556_18114369551255127_5324244243622047309_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Yzs9IwrzMREQ7kNvwH7gYpY&_nc_oc=AdrXbIXYl5gkrnscoWab1d1Hrfzjtp8GLQdiMLo6tAsrMLw8d3pCTPxHUh2eYCG-9Ok&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JkxrmnvvkFfKv2CGCpHxzA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjAOcAdFb47o5yUMjG9_h-WTRxJusGs2qwBPHWH0TjrQ&oe=6B255443"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "Instagram",
       "name": "SPICY",
       "start": "2026-12-18T23:00:00.000Z",
@@ -264,49 +237,6 @@
       "images_autres": [
         "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958155082_18114369770255127_5052822203094233203_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=t_IRsM3LxOUQ7kNvwGB7K7U&_nc_oc=Ado6gwhn6UJ_KAW0VKZJ1Qz8sATyhM3GOsWkPoZO7SH0TjWlRLqsqmEieSUfPvoQeS8"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "Je Dis Techno - Dernier Before & Full Night",
-      "start": "2026-12-17T21:00:00.000Z",
-      "venue": "L'Antre / Kosma",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg-qX-LATUm/",
-      "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958155206_18080400680766120_3007016209477649754_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e0D9-uzrK3wQ7kNvwFzmIVe&_nc_oc=AdrDRuf5KIEXwIARevVAgxPkd0DbQXlnKzgQJmV7OeNNRpE7PsWiRTvdO4yXVw_DMTI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=AFTcWZKGRUqz2OEQgWEfxg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWrAbCAVRz29Lv-koDqh3cJm-9qNpDawTVg93hz-3bEzA&oe=6B28295E",
-      "price": 5,
-      "tags": [
-        "techno",
-        "hard techno",
-        "rave",
-        "Hard techno",
-        "Rave"
-      ],
-      "description": "Le 17 décembre, le collectif Je dis Techno organise son dernier show à L'Antre à Nice avant de déménager au Kosma. Une soirée techno pure pour dire adieu à ce lieu mythique, avec une programmation surprise. L’événement débute aux 20 h et se prolonge jusqu’à tard dans la nuit. Entrée gratuite mais place limitée, alors arrive tôt. Dress code libre, ambiance underground garantie.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Événement de clôture d'une série de soirées populaires, mais sans information sur la billetterie ou l'affluence spécifique.",
-      "accroche": "Dernier BEFORE à L'Antre suivi d'une FULL NIGHT au Kosma avec Insolente, Setka et ZEP.",
-      "instagram": [
-        "je_dis_techno_nice",
-        "lantretechno"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram (lantretechno)",
-        "instagram.com",
-        "Instagram"
-      ],
-      "images_autres": [
-        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwGfegLD&_nc_oc=AdqcM9oF5BJgktwQbffrkyW3NbEQL33H7jCJlWRGVQTJ0sbCqMc5OzygSy_qWEZUumk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uIEolzOJQlp7Bij8RPKvBg&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
-        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwEOK59R&_nc_oc=AdqsRYX7R7MBBJY4qWPl_gXzu3ibGnqsakjZ8PUJ01IVGIz4ey6FIgJaWy6QvDORuDg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tyDS9fNj666c0KjDmd3CkA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUX-ivsDe0falbsWrfamyRZ6fR089FCqfqt9FutmE1Ceg&oe=6B25875B"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/Dg-qX-LATUm/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5ZbA6EeIx/"
     },
     {
       "source": "web",
@@ -475,44 +405,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dg-BeKHjR_v/",
       "lien_verifie": "https://www.instagram.com/p/Dg-BeKHjR_v/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Afro Experience",
-      "start": "2026-12-17T23:00:00.000Z",
-      "venue": "Boka Club, 3261 Avenue de la Résistance, 83000 Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg_CELKsC0M/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/954128118_18154106296552654_4642703459774356315_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iqpR8BaFzDoQ7kNvwGXehAV&_nc_oc=AdryYZiB7my3VO3IXlu6OY8nu05MDCVQ2eJxc5HbC3Lu0-Mwm0xkFynMuDLei8QV_do&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ThNEQeHsYSyAsQ9pguv_VQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUBCYAdxalox1bu2cdGZzDprcQsCY4ovUDwHel4ZuRgVQ&oe=6B285E43",
-      "price": 10,
-      "tags": [
-        "Afro",
-        "Electronic",
-        "afro"
-      ],
-      "description": "Le 18 décembre, Boka Club accueille une soirée afro avec DJ Ti Maestro et DJ Mitch. La nuit s’étend de minuit à 5 h, avec une entrée de 10 € incluant consommation. L’ambiance est festive, idéale pour les jeunes qui aiment les rythmes afro et les soirées à thème.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Une nuit afro avec DJ Ti Maestro et DJ Mitch au Boka Club.",
-      "instagram": [
-        "_boka_officiel_"
-      ],
-      "buzz": 0.4,
-      "buzz_raison": "Club réputé, line‑up d’Afro DJs connus, soirée à thème.",
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg_CELKsC0M/",
-      "lien_verifie": "https://www.instagram.com/p/Dg_CELKsC0M/",
-      "offres": [],
-      "sources_sites": [
-        "instagram.com",
-        "Instagram"
-      ],
-      "images_autres": [
-        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/954128118_18154106296552654_4642703459774356315_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iqpR8BaFzDoQ7kNvwGMrlYL&_nc_oc=Adrcjsn5e4nbiW_Ih7lmYSpnItFy-YQxxVpuHEIQN2MJ9anFtVl_mZmpMew3fFNUssw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Bw3JmZbLJ2v6ngSRIG4PtQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVvgDBd2yk_gdu13kTJYswdctCxVJ_KyGdMWprjidJuCg&oe=6B282603"
-      ]
     },
     {
       "source": "web",
@@ -817,34 +709,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dg4uPUAms1b/",
       "lien_verifie": "https://www.instagram.com/p/Dg4uPUAms1b/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "name": "Era 2000 – Throwback Party",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "Naho Club",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg5bHagjYZ8/",
-      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946818137_18130676818917771_820075029165277300_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bzIOh3jhPHkQ7kNvwHpE1ag&_nc_oc=AdoniSH8gLMKnrgiUqdvPOVtmdbs8tZ62sqwpUdD_YetTiTZ0_BE5SpUHZyk8icwtVA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=LKS1Rgn1amCaWlPhrAko-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWPO_dS1xd7XZzo7rOhKY1QrAWORNCy3c5FI6TqhESNsw&oe=6B258501",
-      "price": null,
-      "tags": [
-        "pop",
-        "retro"
-      ],
-      "description": "Le jeudi 17 décembre, le Naho Club à La Garde propose une soirée « Era 2000 » où les hits de Britney, Rihanna, Beyoncé et d’autres icônes des années 2000 seront mixés par delviinleak. Entrée libre (prix non précisé), ambiance rétro‑pop pour les fans de la génération Y‑Z. Réservations téléphoniques disponibles.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Concept nostalgique, bonne visibilité (143 likes), cible 17‑30 ans.",
-      "accroche": "Jeudi 17 / La Garde, soirée 2000‑s hits avec delviinleak aux platines.",
-      "instagram": [
-        "naho_club"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg5bHagjYZ8/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5bHagjYZ8/"
     },
     {
       "source": "web",
@@ -1230,30 +1094,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dgx0_moj3Tt/",
       "lien_verifie": "https://www.instagram.com/p/Dgx0_moj3Tt/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Facteur Party – Soirée des célibataires",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "Calypso",
-      "city": "Fréjus-Plage",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgwkTsasues/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/934771856_122148958941067888_3318146504149917346_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RT-h8Y98WYwQ7kNvwFkZe76&_nc_oc=AdpThQpt9aIyUJ_m2gDxOu_nWfUdCMwjMnW4o5UZRqRosm0x7PyDo3CKiqJfvk_iYrU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=9EdoEN6vinfRvhb-S2QI_A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyLIx7-KItP728nyaa_UmXeYhoxg5jz_EqxEEtqE4pFQ&oe=6B2096CB",
-      "price": null,
-      "tags": [],
-      "description": "Le jeudi 17 décembre, le Calypso de Fréjus‑Plage lance la Facteur Party, une soirée dédiée aux célibataires. Le concept : chaque membre du staff (serveuses, serveurs, DJ) reçoit un numéro et les participants échangent des messages pour créer des rencontres inattendues. Ambiance festive, musique variée et surprises tout au long de la nuit, le tout dans le cadre cosy du club en bord de mer. Pas de dress code imposé, l’entrée est libre mais prépare‑toi à être actif et à oser le premier pas. Une occasion idéale de mixer fun et nouvelles rencontres sous les lumières de la Côte d’Azur.",
-      "public_cible": 0.9,
-      "confiance": 0.7,
-      "buzz": 0.45,
-      "buzz_raison": "Première soirée à thème célibataire du Calypso, promotion active sur Instagram, date en semaine mais concept original.",
-      "accroche": "Une soirée célibataire décalée où le staff du Calypso devient le jeu !",
-      "instagram": [
-        "le_calypso_frejus"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DgwkTsasues/",
-      "lien_verifie": "https://www.instagram.com/p/DgwkTsasues/"
     },
     {
       "source": "web",
@@ -1792,33 +1632,6 @@
     {
       "source": "web",
       "source_site": "Instagram",
-      "name": "La Jam Session",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "Zitto Speakeasy",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dgfgj8BMTnL/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/926875642_1146395345050567_1817483059197054264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sj0QtxBybywQ7kNvwHwO0Qb&_nc_oc=AdpBwFLt8sIttBvzSSGIMAMEuYtddA5hPd3mOJwxTeVaC4VAme3Et5co9TSuXtPPPk8&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QekxCveEF6MJVrZqbEE_ug&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUk1hOKcgjOwWlIRN_RkXL-OyXkhp9czVjEmAc6W2Dkvw&oe=6B178D9A",
-      "price": null,
-      "tags": [
-        "live music",
-        "improvisation"
-      ],
-      "description": "Venez découvrir la Jam Session de Zitto Speakeasy le 17 décembre. L’ambiance est intime, les musiciens improvisent sur scène et vous invitent à partager des moments uniques. L’événement se déroule dans le speakeasy de Nice, à partir de 20h, sans dress code. Le tarif est libre, mais la billetterie est ouverte sur la page Instagram de l’organisateur. C’est l’occasion de rencontrer d’autres passionnés de musique et de profiter d’une soirée conviviale.",
-      "public_cible": 0.8,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "Jam Sessions peu fréquentes, ambiance conviviale, audience locale",
-      "accroche": "Une soirée Jam Session à Zitto Speakeasy, 17 décembre, pour vivre la musique en direct dans un speakeasy cosy.",
-      "instagram": [
-        "zittospeakeasy"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/Dgfgj8BMTnL/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
       "name": "CARIBBEAN ROYAL 2027",
       "start": "2027-12-31T19:00:00.000Z",
       "venue": "Boka Club",
@@ -2266,49 +2079,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.instagram.com/reel/DgNjX6zIRvL/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "grimaldiforum.com",
-      "name": "Thursday Live Sessions - DIRTY DEEP",
-      "start": "2026-12-17T17:30:00.000Z",
-      "venue": "Espace Indigo - Grimaldi Forum Monaco",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.grimaldiforum.com/fr/agenda-manifestations-monaco/thursday-live-sessions-dirty-deep",
-      "image": "https://www.grimaldiforum.com/medias/c/465x254/content/AGENDA/2026/2%C3%88ME%20SEMESTRE%202026/shrek-image-1.jpg",
-      "price": 0,
-      "tags": [
-        "Heavy Blues",
-        "Garage Rock",
-        "Rock alternatif",
-        "deep house",
-        "techno"
-      ],
-      "description": "Le Grimaldi Forum t’invite à une session live dédiée à la deep‑house et au techno. La soirée, prévue le 17 décembre, se déroule dans un cadre intime, propice à la découverte de talents émergents. Les DJs sélectionnés promettent une ambiance électrisante, mêlant grooves profonds et beats techno. L’entrée est à 30 € et l’événement est ouvert aux 18‑30 ans, sans dress code particulier.",
-      "public_cible": 0.65,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Concert live 100 % gratuit face à la mer.",
-      "accroche": "Concert heavy blues rock survolté et gratuit face à la mer au Grimaldi Forum.",
-      "instagram": [
-        "grimaldiforum"
-      ],
-      "offres": [
-        {
-          "plateforme": "grimaldiforum.com",
-          "url": "https://www.grimaldiforum.com/fr/agenda-manifestations-monaco/thursday-live-sessions-dirty-deep",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "grimaldiforum.com",
-        "https://www.grimaldiforum.com/en"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.grimaldiforum.com/fr/agenda-manifestations-monaco/thursday-live-sessions-dirty-deep",
       "styles_web": true
     },
     {
@@ -2838,46 +2608,6 @@
     },
     {
       "source": "web",
-      "source_site": "highclub.fr",
-      "name": "More Than Dream",
-      "start": "2026-12-18T22:59:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.highclub.fr/event/more-than-dream/",
-      "image": "https://www.highclub.fr/wp-content/uploads/2025/06/morethandreamsite-956x956.png",
-      "price": 20,
-      "tags": [
-        "house",
-        "electro",
-        "hip-hop",
-        "House",
-        "Hip-Hop",
-        "Latino"
-      ],
-      "description": "Le High Club lance les festivités de fin d'année avec sa soirée thématique More Than Dream. Deux salles t'ouvrent leurs portes pour alterner entre rythmes latino brûlants et sons house ou hip-hop mixés par les résidents. Déco travaillée et grand show lumière t'attendent dès 23h59 pour célébrer l'arrivée des vacances en plein centre de la Promenade des Anglais.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Soirée marquant le début des vacances de Noël.",
-      "accroche": "Célèbre le lancement des vacances de fin d'année sur le grand dancefloor du front de mer.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "offres": [
-        {
-          "plateforme": "highclub.fr",
-          "url": "https://www.highclub.fr/event/more-than-dream/",
-          "prix": 20
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.highclub.fr/event/more-than-dream/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "shotgun.live",
       "name": "Wado X L'Antre 2",
       "start": "2026-12-19T21:00:00.000Z",
@@ -3043,44 +2773,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo-puccinelli",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun Live",
-      "name": "Ben Carter Live",
-      "start": "2026-12-17T19:30:00.000Z",
-      "venue": "Nice (salle partenaire Shotgun)",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/ben-carter-nice",
-      "image": "",
-      "price": 20,
-      "tags": [
-        "electro",
-        "house",
-        "indie dance"
-      ],
-      "description": "Le producteur et performeur Ben Carter débarque à Nice pour un set live électro et indie dance. Une soirée pensée pour les amateurs de sons électroniques alternatifs et de créations en direct. L'événement commence à 20h30 dans un établissement niçois partenaire de la billetterie Shotgun. Les places sont accessibles dès 20 euros.",
-      "public_cible": 0.8,
-      "confiance": 0.6,
-      "buzz": 0.5,
-      "buzz_raison": "Live électro alternatif avec jauge intimiste.",
-      "accroche": "Ben Carter en performance électro live intimiste dans une salle partenaire à Nice.",
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/ben-carter",
-          "prix": 18
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/ben-carter-nice",
-      "offres_verifiees": [
-        "https://shotgun.live/events/ben-carter"
-      ],
       "styles_web": true
     },
     {
@@ -3350,89 +3042,6 @@
     },
     {
       "source": "web",
-      "source_site": "montecarlosbm.com",
-      "name": "Coldplay Tribute by Coldshivers - New Moods Monte-Carlo",
-      "start": "2026-12-17T18:30:00.000Z",
-      "venue": "New Moods",
-      "city": "Monaco",
-      "address": "",
-      "url": "",
-      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/new-moods-monte-carlo-monaco.jpg.webp",
-      "price": 65,
-      "tags": [
-        "Pop Rock",
-        "Pop alternative"
-      ],
-      "description": "Le New Moods t'accueille sous le Café de Paris pour une soirée club intimiste de 19h30 à minuit. Le groupe Coldshivers montera sur scène pour reprendre les plus grands tubes pop-rock de Coldplay dans une salle limitée à 320 places. La formule est accessible dès 65 euros comprenant le concert et une dépense minimum en finger food ou boisson. Une ambiance lounge prendra le relais pour la fin de soirée.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Capacité limitée à 320 places sur la Place du Casino.",
-      "accroche": "Tous les hymnes de Coldplay repris en live sous la Place du Casino au New Moods.",
-      "instagram": [
-        "montecarlosbm",
-        "newmoodsmontecarlo"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ben Carter @ Le Dix-Huit (Neon Experience)",
-      "start": "2026-12-17T19:30:00.000Z",
-      "venue": "Le Dix-Huit - Adresse d'Expériences",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/ben-carter-nice",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto/production/artworks/SHOTGUN1920x1080_zet2ay.png",
-      "price": 18,
-      "tags": [
-        "afro house",
-        "indie dance",
-        "tech house",
-        "Afro House",
-        "Indie Dance",
-        "Latin Tech",
-        "Afro-Tech",
-        "Electro",
-        "House",
-        "electronic"
-      ],
-      "description": "Le DJ Ben Carter débarque aux platines du Dix‑Huit pour une soirée afro‑house et indie dance. Le line‑up promet des percussions puissantes, des rythmes afro‑latins et des sons électroniques. Le club, situé au 18 boulevard Carabacel, ouvre ses portes à 22 h pour une nuit de danse. Le tarif d’entrée est de 15 €, sans prévente. L’événement est prévu pour le 17 décembre 2026, un vendredi soir, idéal pour une sortie en fin d’année.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Format clubbing porté par l'équipe du Neon Festival avec un invité d'Ibiza.",
-      "accroche": "Neon Experience invite Ben Carter au Dix-Huit pour un set afro house et tech house percutant.",
-      "instagram": [
-        "ledixhuitnice",
-        "neonfestivalnice",
-        "bencartermusic"
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun",
-        "shotgun.live",
-        "Instagram",
-        "Shotgun Live / Neon Festival"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/ben-carter-nice",
-          "prix": 18
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/ben-carter-nice",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
       "start": "2026-12-31T18:00:00.000Z",
@@ -3534,36 +3143,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.instagram.com/p/Df7lbliDpSz/",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram",
-      "name": "La Rascasse Darts Tournament",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "La Rascasse Monaco",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.instagram.com/p/Df5Ad7nDgtA/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/907402936_18505161919097373_1226780540721350682_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HI3Y6AUWtS0Q7kNvwHuFNPJ&_nc_oc=Adp4KN1YUeKUregBf5NMBh1T2kWk-C9Za2lp29ZzzWq-8VDJUd6Hgfu3wN-H_7sE5KE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0Fk4zPT8n4jt_5Gg9QPpRw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQlUV_ss5PBGy4G_zeY2vAHwZDAR6wg48mwTJvSbZrumg&oe=6B0646BE",
-      "price": 20,
-      "tags": [
-        "darts",
-        "social"
-      ],
-      "description": "Le 17 décembre, La Rascasse Monaco accueille un tournoi de darts ouvert à tous. Pas besoin d’être pro, il suffit de vouloir s’amuser et partager un verre. La soirée démarre à 20 h, l’entrée est de 20 € et la réservation se fait via le lien bio. L’ambiance est détendue, idéale pour rencontrer des amis et profiter de l’atmosphère du club. Pas de dress‑code, juste du fun et de la bonne humeur.",
-      "public_cible": 0.5,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "tournoi de darts ouvert, 20 € de réservation, soirée conviviale, club reconnu",
-      "accroche": "Tente ta chance au tournoi de darts de La Rascasse Monaco – 20€ de réservation, soirée conviviale et fun.",
-      "instagram": [
-        "larascassemc"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/Df5Ad7nDgtA/",
       "styles_web": true
     },
     {
@@ -3834,32 +3413,6 @@
       ],
       "lien_verifie": "https://instagram.com/p/DgiC8AXI9Rp/",
       "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Réouverture Plage Beau Rivage",
-      "start": "2026-12-17T23:00:00.000Z",
-      "venue": "107 Quai des États-Unis, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DghQASZo27p/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/939828630_18658046845039642_7341060238865831808_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3VybGdlbi5DMyJ9&_nc_ohc=mR0dI2fhXXsQ7kNvwG6iI0I&_nc_oc=Adp5Ciap4uT_y7_JOaPoIaID0iuZpkGDmeBuoB9bcPvT1diZ1hELqLQIi-7pgu3qnOc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0-DNj3Vr3_bVmgg6mV_2lQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXlefnDWHJP8L8SaiRPwrsZo-30itudglklVJBWoQF7Bw&oe=6B191890",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Réouverture du 18 décembre",
-      "instagram": [
-        "plagebeaurivagenice"
-      ],
-      "lien_verifie": "https://www.instagram.com/p/DghQASZo27p/",
-      "offres": [],
-      "images_autres": [
-        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958749607_18661968622039642_1984381752718625657_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2VgZbsR52hAQ7kNvwFzAwI6&_nc_oc=AdqiUrpHPnFVwuSW1LKoq2vtZnbq4guz72kB2P1UXncW6y9yjTMiTLKkWscGfyTprMU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Owdzn5yqkeCjFvQef1L0_g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX1F8087ncRaWgtkK_XaeR1EtiAAtPWy8bIKwVY6IfXTQ&oe=6B26B803"
-      ]
     },
     {
       "source": "web",
@@ -4455,55 +4008,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "CASSÉ‑NOISETTE",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg48UEIlW-E/",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/946854873_18455102212131431_9192030134441004934_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8WU6gyYxti4Q7kNvwFyr21e&_nc_oc=AdqWb8c1ugxcUsqmGZu2AlSKi3CyKcFO-Y-WPJyWqU2GMmLeFl5oH2cuYmzrGc0CCqA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1ggLZmPGefHUjjorfu2pIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW6xm6uqmwncZpvAUShDcIypThDYzh_O5zmT0gIDK88EA&oe=6B24AD6A",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Concours Instagram pour gagner des places à CASSÉ‑NOISETTE le 17 déc.",
-      "instagram": [
-        "palaisnikaia"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/Dg48UEIlW-E/",
-      "lien_verifie": "https://www.instagram.com/p/Dg48UEIlW-E/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Soirée étudiante High Club",
-      "start": "2026-12-17T19:00:00.000Z",
-      "venue": "High Club - Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg7m8dCt9_L/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320878_18118432502607553_6117060532815204082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XvWptYs78pAQ7kNvwHRTKLW&_nc_oc=AdqYK9qMDFNlTnDPbxVCOdfYe-IFiOfT_hwAHOxbWV_dUYHPcF3-rXKnyyB1MdnVPU4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=p0MiNjEfoNirZunn6Pca0w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXVVg44AadcHhpmy4Y5t7DRmkjbbvUqDOa2O41Maez2DA&oe=6B261F61",
-      "price": 15,
-      "tags": [
-        "French Urban Rap"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée étudiante au High Club Nice, entrée 15 €",
-      "instagram": [
-        "highclubnice"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg7m8dCt9_L/",
-      "lien_verifie": "https://www.instagram.com/p/Dg7m8dCt9_L/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée Noël DIVA",
       "start": "2026-12-25T19:00:00.000Z",
       "venue": "DIVA restaurant, Nice",
@@ -4694,37 +4198,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Christmas Karaoke & DJ Set",
-      "start": "2026-12-17T20:00:00.000Z",
-      "venue": "O’Sullivans Mandelieu - Festive Irish Pub",
-      "city": "Mandelieu",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhBCT-yBlwt/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "karaoke",
-        "electro",
-        "festif",
-        "Karaoke",
-        "DJ"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Entrée gratuite, karaoke de Noël et tombola de 200 € cash.",
-      "instagram": [
-        "osullivans_mandelieu"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhBCT-yBlwt/",
-      "lien_verifie": "https://www.instagram.com/reel/DhBCT-yBlwt/",
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "New Years on the Beach",
       "start": "2026-12-31T18:00:00.000Z",
       "venue": "Club Sonore, Nice",
@@ -4794,33 +4267,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhA9SPuNSjT/",
       "lien_verifie": "https://www.instagram.com/p/DhA9SPuNSjT/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Glitter Party",
-      "start": "2026-12-17T20:00:00.000Z",
-      "venue": "Bulldog Pompei Pub",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhCuFCSxJdU/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958777055_18220734763369532_7580381966947809003_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=15zSRTc4n_8Q7kNvwHIzh__&_nc_oc=Adpl8sZepMBCOswn6bKhGLpv8k_uYdkAFHSB6PMPMOO32L6wzfPU09XEnGxr-UlbYrI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kpwn-bOQ1HgXt3Qkv3NL7Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQURg3O10qqFAwyPY82HbgbUyytGBIyN3SSLpFURrs1dSg&oe=6B29E38D",
-      "price": null,
-      "tags": [
-        "Club",
-        "DJ"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée paillettes à 21h",
-      "instagram": [
-        "bulldogpompeipub"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhCuFCSxJdU/",
-      "lien_verifie": "https://www.instagram.com/p/DhCuFCSxJdU/"
     },
     {
       "source": "web",
@@ -4952,9 +4398,11 @@
       "instagram": [
         "highclubnice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhDd0tSNfOm/",
+      "lien_verifie": "https://www.instagram.com/p/DhDd0tSNfOm/"
     }
   ],
-  "maj_instagram": "2026-12-17T22:16:47.585Z",
-  "echec_web": "2026-12-17T22:16:47.585Z"
+  "maj_instagram": "2026-12-18T07:17:43.012Z",
+  "echec_web": "2026-12-18T07:17:43.012Z"
 }

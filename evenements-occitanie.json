@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-17T07:17:19.621Z",
+  "maj": "2026-12-18T07:17:43.012Z",
   "evenements": [
     {
       "source": "eventbrite",
@@ -23,32 +23,6 @@
         {
           "plateforme": "eventbrite.com",
           "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-          "prix": 0
-        }
-      ]
-    },
-    {
-      "source": "eventbrite",
-      "name": "Travel Party",
-      "start": "2026-12-17T18:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "venue": "Restaurant L'Atmosphère Montpellier",
-      "city": "Montpellier",
-      "address": "90 Rue de Galata 34000 Montpellier",
-      "url": "https://www.eventbrite.com/e/billets-travel-party-2006404468777",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199563950%2F3023417696230%2F1%2Foriginal.20261210-171901?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=98071124076ff0a0adf7e348060ad196",
-      "price": 0,
-      "tags": [],
-      "description": "Et si vos voyages pouvaient vous coûter moins cher tout en vous rapportant ? Venez découvrir comment ! Rejoignez-nous pour une soirée conv",
-      "popularite": null,
-      "texte_complet": "Et si vos voyages pouvaient vous coûter moins cher tout en vous rapportant ?\nVenez découvrir comment !\nRejoignez-nous pour une soirée conviviale et découvrez un concept innovant qui permet à des milliers de personnes de voyager davantage tout en réduisant leur budget.\nVous découvrirez également une opportunité pour générer un revenu complémentaire dans l'univers du voyage 🌴.\n📅 Jeudi 17 décembre 2026\n🕖 19h00\n📍 L'Atmosphère\n90 rue de Galata\n34000 MONTPELLIER\n🎟️ Entrée gratuite - Inscription obligatoire\n⚠️ Places limitées\nhttps://www.eventbrite.com/e/billets-travel-party-2006404468777?aff=ebdsshother&utm_share_source=listing_android&sg=aa8e2a540ef68c6748db98043f8cfcd739a790ff0ec1f2e992290a6490b7adf3182113292928edd8b95b6566e97d2f6cadef227be97144c07693f35e073108fdd646a4d891ffdc54758630764d0c",
-      "confiance": 0.9,
-      "verifie": true,
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "eventbrite.com",
-          "url": "https://www.eventbrite.com/e/billets-travel-party-2006404468777",
           "prix": 0
         }
       ]
