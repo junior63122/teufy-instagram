@@ -1,0 +1,165 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-18T09:12:36.374Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 5
+  },
+  "faits": {
+   "erreurs": [],
+   "faits_ok": true
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "amelioration": "Remplacer le titre générique par 'Le planning de la semaine : 3 soirées à moins de 15 euros' pour ancrer la promesse de prix et utiliser les vraies affiches officielles des 15 soirées listées pour respecter la règle du sujet visible.",
+    "arguments": [
+     "Zéro image et zéro soirée listée : c'est une coquille vide qui viole la règle de montrer le sujet en vrai, impossible de valider le test des 15 000 personnes sur du vide.",
+     "La légende est un JSON brut illisible pour l'utilisateur, ce qui tue l'engagement et la clarté de la promesse de 'petits prix' et 'incontournables'.",
+     "Le format planning sans visuel ne respecte pas la DA (grille, couleurs) et ne génère aucune valeur perçue pour le scroll Instagram."
+    ],
+    "note": 2,
+    "risque": "Rejet immédiat par l'algorithme pour contenu vide et non pertinent, perte de crédibilité de la marque face à des concurrents comme Shotgun.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "tom-arnaud",
+    "nom": "Tom Arnaud",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : le planning ne contient aucune soirée avec plus de 15 000 participants, donc il ne génère pas l’effet de buzz attendu.",
+     "Il manque les visuels obligatoires (affiches officielles, photos de foule) ; un planning vide (nb_images = 0) ne respecte pas la DA du flux qui exige des couvertures de grille colorées.",
+     "Les légendes sont encodées en JSON, ce qui n’est pas lisible par les abonnés et ne respecte pas la promesse de titre (planning de la semaine) – il faut un texte clair et attractif."
+    ],
+    "risque": "Perte d’engagement et de crédibilité auprès de la cible, car le contenu paraît incomplet et non conforme aux standards visuels de Teufy.",
+    "amelioration": "Créer un carrousel de 5 à 7 images, chacune présentant une soirée clé avec son affiche officielle, un titre court, le lieu, la date et le prix. Ajouter une légende concise et dynamique (ex : « Cette semaine, 5 soirées à prix mini : 3 techno, 2 commerciales ») et respecter la palette couleur (crème, corail)."
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : aucune soirée ne dépasse ce seuil, donc la promesse de « planning de la semaine » est trop générique et ne crée pas d’engagement.",
+     "Il n’y a aucune image ni vidéo, pourtant le format exige au moins une image pour un planning ; sans visuel, le flux ne tourne pas et la DA est violée.",
+     "Les légendes sont des objets JSON imbriqués, ce qui ne correspond pas au format attendu (texte lisible). Le lecteur ne comprend pas le contenu, ce qui nuit à la portée et aux partages."
+    ],
+    "risque": "perte de crédibilité et baisse de l’engagement dû à l’absence de visuel et de clarté.",
+    "amelioration": "Créer un carrousel de 5 images, chacune présentant une soirée clé (titre, date, lieu, prix), avec une légende concise et lisible, et ajouter un appel à l’action pour réserver."
+   },
+   {
+    "id": "emma-diallo",
+    "nom": "Emma Diallo",
+    "pole": "evenementiel",
+    "poste": "Programmateur",
+    "amelioration": "Remplacer le planning générique par un Reel 'Coulisses' montrant l'équipe de Teufy qui sélectionne les 3 meilleures soirées de la semaine (avant/après), avec une mention précise des dates et lieux vérifiés, pour capitaliser sur la viralité du format 'pret' qui a déjà fonctionné.",
+    "arguments": [
+     "Le format planning est mort : tes derniers posts 'pret' et 'incontournables' ont fait 700 à 1300 de portée, ce planning à 0 image et 0 soirée listée va faire 50. C'est du bruit, pas du signal.",
+     "Tu violates la règle de la DA : une grille vide ou un planning sans visuel officiel est une 'grille triste'. Le directeur a interdit ça le 17/12. Tu ne peux pas publier du vide.",
+     "Le test des 15 000 personnes échoue : un planning sans nom, sans date, sans lieu, c'est de l'information zéro. Personne ne partage un planning qu'il doit aller chercher ailleurs. Tu dois donner la valeur directement dans le post."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité et désabonnement massif : tu donnes l'impression d'un agenda vide ou d'un robot qui recycle du contenu creux, ce qui tue l'engagement à long terme.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "clara-belkacem",
+    "nom": "Clara Belkacem",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le planning ne respecte pas la règle 10 jours avant publication : les soirées du 4 et 5 décembre ont déjà été mentionnées dans les résultats récents (4 déc. et 5 déc.)",
+     "La légende inclut des variantes « petits-prix » et « commercial » sans source officielle ; aucune fiche de soirée ne fournit ces informations, ce qui viole la règle d’authenticité",
+     "Le format « planning » doit être visuel, mais nb_images=0, donc le post ne sera pas attractif et ne respecte pas la DA du flux"
+    ],
+    "risque": "perte de crédibilité auprès de la communauté et risque de sanction interne pour non-conformité aux règles de Teufy",
+    "amelioration": "Ajouter des images réelles des affiches officielles, vérifier que chaque soirée n’a pas été publiée dans les 10 derniers jours, et s’assurer que les variantes correspondent aux fiches officielles avant de poster"
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "amelioration": "Remplacer le format 'planning' vide par un carrousel 'Top 5 des soirées de la semaine' avec les vraies affiches, les prix exacts et les lieux, en mettant en avant les 2 soirées qui ont généré 32 partages la semaine dernière pour capitaliser sur la viralité.",
+    "arguments": [
+     "Le champ 'soirees' est vide et 'nb_images' est à 0 : c'est un post fantôme qui viole la règle de montrer le sujet en vrai et le test des 15 000 personnes (un planning sans contenu n'est pas pertinent).",
+     "La légende est une chaîne JSON brute illisible pour l'utilisateur final, ce qui est inacceptable pour une marque comme Teufy qui doit faire pro.",
+     "Les résultats récents montrent que le format 'incontournables' avec des variantes spécifiques (techno, commercial) performe mieux (1305 portée, 32 partages) qu'un planning générique qui n'a jamais été testé avec succès dans les données fournies."
+    ],
+    "note": 1,
+    "risque": "Publier un post vide ou illisible détruit la crédibilité de la marque et réduit l'engagement, ce qui est contraire à l'objectif de vitalité de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "amelioration": "Remplacer le format 'planning' vide par un carrousel 'Top 5 des soirées de ce week-end' avec les vraies affiches officielles en couverture, en respectant la DA crème/corail et en mettant en avant les artistes réels pour générer de l'envie immédiate.",
+    "arguments": [
+     "Un planning sans images ni soirées listées est un post mort qui viole la règle du 'test des 15 000 personnes' : ça ne donne aucune envie de sortir et ça fait amateur.",
+     "La répétition de la variante 'commercial' sur 5 slots identiques sans contenu visuel distinct est un non-sens éditorial qui dilue la marque et ne respecte pas la promesse de montrer le sujet en vrai.",
+     "Les résultats récents montrent que les formats 'incontournables' avec de la vraie techno (1305 portées) performent, alors que ce post vide risque d'effondrer l'engagement et de pénaliser l'algorithme."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité de la marque Teufy et chute brutale de l'engagement car le post ne contient aucune information utile ni visuel attractif.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Ajouter 3 visuels minimum : une photo de foule dynamique pour le mercredi, une affiche officielle pour le jeudi et une image lumineuse pour le vendredi. Utiliser les codes crème et corail en overlay pour lier les éléments et éviter le noir total.",
+    "arguments": [
+     "nb_images est à 0, c'est un post vide, on ne publie pas du vide sur Instagram, c'est inacceptable pour la DA.",
+     "Le format planning sans visuels ne respecte pas la règle de montrer le sujet en vrai (affiche officielle ou vraie photo), on ne peut pas vendre une soirée avec juste du texte.",
+     "Les résultats récents montrent que les formats visuels (incontournables, guides) performent mieux que les formats texte seuls, il faut capitaliser sur les enregistrements et partages."
+    ],
+    "note": 2,
+    "risque": "Le post est illisible et non engageant, il risque d'être ignoré par l'algorithme et de nuire à la perception professionnelle de la marque Teufy.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "lou-ndiaye",
+    "tom-arnaud",
+    "diego-colombo",
+    "emma-diallo",
+    "clara-belkacem",
+    "valentin-esposito"
+   ]
+  }
+ }
+]

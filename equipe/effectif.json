@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-17T19:20:08.123Z",
-   "comites": 21
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 22
   },
   {
    "id": "margaux-mendy",
@@ -201,8 +201,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-17T19:20:08.123Z",
-   "comites": 21
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 22
   },
   {
    "id": "florian-benali",
@@ -412,9 +412,18 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-refusee",
+     "texte": "Top 3 : Moins de 10 euros, plus de vibes : Top 3 est attractif, mais les soirées sélectionnées ne sont pas toutes issues de fiches officielles (Gare Croisette – Stand‑up & Club Disco manque de détails). Assurez la conformité des données.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-15T21:08:04.182Z",
-   "comites": 1
+   "comites": 1,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "leila-chaouch",
@@ -1236,12 +1245,18 @@
      "type": "proposition-retenue",
      "texte": "Les incontournables techno de fin décembre : Tom, tu proposes 5 soirées, mais tu inclues 'Techno hard' le 26/12. On est en plein milieu de la semaine (15/12), c'est trop loin pour un post 'incontournables de fin décembre' qui veut créer de l'urgence immédiate. De plus, mélanger des soirées à 5€ et une gratuite le 26/12 dans un même carrousel sans distinction claire peut brouiller le message. Concentre-toi sur le week-end immédiat.",
      "points": 5
+    },
+    {
+     "le": "2026-12-18",
+     "type": "proposition-refusee",
+     "texte": "Décembre en folie : 5 soirées incontournables : Les soirées listées ne proviennent pas de fiches officielles, ce qui viole la règle d’information. Revérifiez les sources et assurez la conformité avant de soumettre.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 1,
-   "dernier_comite": "2026-12-15T21:08:04.182Z",
-   "comites": 1
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 2
   },
   {
    "id": "juliette-conti",
@@ -1620,11 +1635,20 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-14T15:09:05.147Z",
-   "comites": 1
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-retenue",
+     "texte": "Techno & Afro vibes du week‑end : 5 soirées à ne pas manquer : Très bon format carrousel, bonnes données de performance, mais la liste contient des soirées non conformes (prix gratuit pour un hard techno). Vérifiez la source avant de publier.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 2,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "samuel-chaouch",
@@ -1889,11 +1913,20 @@
     "Shotgun (blog et réseaux)"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-16T14:38:18.399Z",
-   "comites": 1
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-retenue",
+     "texte": "Techno & Fêtes : 5 soirées qui vont faire vibrer la Côte : Bonne diversité, mais trop de soirées pour un seul post. Risque de surcharge visuelle. Limitez à 4-5 événements et assurez une cohérence de style.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 2,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "moussa-chaouch",
@@ -2160,9 +2193,18 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-refusee",
+     "texte": "New Year’s Eve à la Côte d’Azur : 5 soirées qui vont faire vibrer : ",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-16T14:38:18.399Z",
-   "comites": 1
+   "comites": 1,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "laura-kaci",
@@ -2658,10 +2700,18 @@
      "type": "avertissement",
      "texte": "Avertissement décidé par Claude : programmateur : n’a pas signalé que l’heure de publication était intenable avec un comité réuni au dernier moment. Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était pas possible de se réunir à 18 h pour un post qui doit sortir à 18 h ; il n’a pas fait son job ».",
      "points": -15
+    },
+    {
+     "le": "2026-12-18",
+     "type": "proposition-refusee",
+     "texte": "Weekend de vibes à Nice : Bonne approche « bonplan », mais le post ne respecte pas la règle des 10 jours pour la première soirée. Attendez 10 jours avant de republier.",
+     "points": 0
     }
    ],
-   "dernier_comite": "2026-12-16T15:20:10.366Z",
-   "comites": 1
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 2,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "emma-bouzid",
@@ -4174,10 +4224,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-refusee",
+     "texte": "Roller Disco @ Frigo 16 : la soirée qui fait vibrer la Côte : Le reel est pertinent, mais l’accroche manque de preuve de la valeur ajoutée. Ajoutez un visuel officiel et un appel à l’action clair.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-16T18:20:40.717Z",
    "comites": 3,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "valentin-esposito",
@@ -4207,8 +4266,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-16T18:20:40.717Z",
-   "comites": 3,
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 4,
    "semaines_80": 0
   },
   {
@@ -4450,11 +4509,20 @@
     "Konbini"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-16T14:38:18.399Z",
-   "comites": 1
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "proposition-retenue",
+     "texte": "Techno à l’Antre : le 18 décembre qui fait vibrer la Côte : Excellent focus sur un seul soir, respect des règles, contenu précis, mais manque de variété de styles. Pour la prochaine fois, inclure un autre type de musique pour élargir l’audience.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 2,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "assia-torres",
@@ -5302,8 +5370,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-17T01:27:04.030Z",
-   "comites": 2
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 3
   },
   {
    "id": "karim-camara",
@@ -5680,8 +5748,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-17T19:18:01.802Z",
-   "comites": 3,
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 4,
    "semaines_80": 0
   },
   {
@@ -6431,8 +6499,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-17T19:20:08.123Z",
-   "comites": 16
+   "dernier_comite": "2026-12-18T09:12:36.374Z",
+   "comites": 17
   }
  ]
 }

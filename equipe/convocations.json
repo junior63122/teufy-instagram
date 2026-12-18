@@ -50,6 +50,7 @@
   "ordre_du_jour": [
    "Délais de validation du comité avant l’heure prévue : Mettre en place un système de rappel automatisé 30 min avant l’heure de publication, avec un canal dédié (ex. Slack ou Discord) pour que les membres du comité puissent approuver ou refuser rapidement. Si aucune réponse est reçue, le post est publié automatiquement avec un avertissement de retard. Cela réduit le temps de décision et assure la ponctualité.",
    "Synchronisation du comité avec les passages du robot : Avancer l'heure de réunion du comité à 8h et prévoir un créneau de validation de 30 minutes avant le premier passage du robot à 9h, afin que le contenu soit approuvé à temps pour la première diffusion."
-  ]
+  ],
+  "tenue_le": "2026-12-18T09:12:36.374Z"
  }
 ]
