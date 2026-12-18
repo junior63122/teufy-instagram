@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T09:33:08.137Z",
+ "maj": "2026-12-18T10:54:52.738Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -1811,6 +1811,29 @@
    "site": "",
    "source": "https://www.openstreetmap.org/node/5670111421",
    "slug": "3-tapas-monaco"
+  },
+  {
+   "nom": "La Rotonde",
+   "type": "resto-soir",
+   "categorie": "Restaurant",
+   "ville": "Saint-Raphaël",
+   "adresse": "",
+   "horaires": "lun–dim 8h–0h",
+   "fermetures": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "lat": 43.4242557,
+   "lng": 6.7663909,
+   "instagram": "",
+   "site": "https://www.larotonde-saintraphael.com",
+   "source": "https://www.openstreetmap.org/node/5760020257",
+   "slug": "la-rotonde-saint-raphael"
   },
   {
    "nom": "Les Sablettes",
@@ -3969,7 +3992,7 @@
    "categorie": "Café",
    "ville": "Saint-Laurent-du-Var",
    "adresse": "",
-   "horaires": "lun–dim 5h–22h",
+   "horaires": "lun 5h–22h · mar–jeu 5h–21h · ven 5h–21h30 · sam 5h–21h · dim 5h–22h",
    "fermetures": {
     "1": 0,
     "2": 0,

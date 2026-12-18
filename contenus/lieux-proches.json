@@ -12276,5 +12276,19 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.73594,7.38343": {
+  "le": "2026-12-18T10:48:13.529Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "Saint-Laurent d'Éze / RN7",
+    "type": "bus",
+    "m": 416,
+    "lignes": "83;602"
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
