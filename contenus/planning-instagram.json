@@ -1,14 +1,14 @@
 {
- "le": "2026-12-18T19:16:13.870Z",
+ "le": "2026-12-18T20:15:42.604Z",
  "jours": [
   {
    "date": "2026-12-18",
    "pause": null,
    "publications": [
     {
-     "id": "incontournables-commercial",
-     "type": "incontournables",
-     "variante": "commercial",
+     "id": "pret-2026-12-20-bal-feerique-noel",
+     "type": "pret",
+     "variante": "2026-12-20-bal-feerique-noel",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
@@ -94,9 +94,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "pret-2026-12-20-bal-feerique-noel",
-     "type": "pret",
-     "variante": "2026-12-20-bal-feerique-noel",
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
