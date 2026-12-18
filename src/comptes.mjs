@@ -220,8 +220,11 @@ export function compteOrganisateur(e = {}) {
   const { cache, corr, lieux } = contexteComptes();
   const k = mots(e.venue).join(' ');
   const duLieu = (h) => (k && lieux[k] === h) || (e.venue && cache[h]?.ok && correspond(h, cache[h], [e.venue]) && !correspond(h, cache[h], [e.name, e.organisateur, ...(e.artistes || [])].filter(Boolean)));
-  return l.map((h) => propre(corr[propre(h)] || h)).find((h) => !duLieu(h)) || '';
+  // Contrôle du 18/12/2026 : @eventbrite (vérifié par l'API) sortait « organisateur » d'une annonce Allevents ; une billetterie
+  // ou un agrégateur n'organise jamais la soirée.
+  return l.map((h) => propre(corr[propre(h)] || h)).find((h) => !duLieu(h) && !BILLETTERIE_COMPTE.test(h)) || '';
 }
+const BILLETTERIE_COMPTE = /^(?:eventbrite\w*|allevents\w*|shotgun\w*|dicefm|dice\.fm|xceed\w*|ticketmaster\w*|fnacspectacles|weezevent|billetweb|helloasso|fever_?\w*)$/i;
 
 // Clé d'un lieu (mots significatifs de son nom) : la même partout (vérification, site, publications).
 export const cleLieu = (x) => mots(x).join(' ');
