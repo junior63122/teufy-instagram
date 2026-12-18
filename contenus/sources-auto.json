@@ -310,7 +310,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T22:45:44.888Z",
+   "teste_le": "2026-12-18T07:17:36.133Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -373,7 +373,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T22:45:44.888Z",
+   "teste_le": "2026-12-18T07:17:36.133Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (fetch failed)",
    "statut": "a_retester",
@@ -437,7 +437,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T22:45:44.888Z",
+   "teste_le": "2026-12-18T07:17:36.133Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -957,12 +957,16 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T22:45:44.888Z",
+   "teste_le": "2026-12-18T07:17:36.133Z",
    "soirees": 0,
-   "raison": "robots.txt injoignable (fetch failed)",
-   "statut": "a_retester",
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "statut": "rejetee",
    "exemples": [],
-   "soirees_publiees": 0
+   "soirees_publiees": 0,
+   "pages": [
+    "http://www.kosmaclub.com/",
+    "https://www.kosmaclub.com/programme/"
+   ]
   },
   {
    "url": "https://elisabethbar06.eatbu.com",
@@ -1250,44 +1254,18 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-17T11:44:46.994Z",
-   "soirees": 15,
-   "raison": "15 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
     "https://nouvelle-vague.com/wp-json/tribe/events/v1/"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Thursday Live Sessions : DIRTY DEEP",
-     "debut": "2026-12-17T17:30:00.000Z",
-     "lieu": "Grimaldi Forum, Monaco"
-    },
-    {
-     "nom": "« Echoes From Morocco »",
-     "debut": "2026-12-17T19:00:00.000Z",
-     "lieu": "Théâtre de Grasse, Grasse"
-    },
-    {
-     "nom": "KLT & ALICE CHAHBAZIAN",
-     "debut": "2026-12-18T19:00:00.000Z",
-     "lieu": "Lou Mesclun, Nice"
-    },
-    {
-     "nom": "DAVID SUN",
-     "debut": "2026-12-18T19:00:00.000Z",
-     "lieu": "Stockfish, Nice"
-    },
-    {
-     "nom": "FELIX RADU",
-     "debut": "2026-12-18T19:30:00.000Z",
-     "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
-    }
-   ],
-   "soirees_publiees": 14,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-11"
   },
   {
@@ -1342,7 +1320,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-14T22:45:44.888Z",
+   "teste_le": "2026-12-18T07:17:36.133Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -3676,6 +3654,313 @@
    "statut": "a_retester",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://aixbaleti.wixsite.com/",
+   "nom": "aixbaleti.wixsite.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Bal Electro Trad",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://tropicanalodge.com/region-tropicana-lodge/feux-dartifice-sud-dates-lieux",
+   "nom": "Feux d'artifice Saint-Raphaël et Var 2026 : Noël, 31 déc., été",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://tropicanalodge.com/region-tropicana-lodge/feux-dartifice-sud-dates-lieux",
+    "https://tropicanalodge.com/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.billetweb.fr/soiree-decouverte-8-decembre-2026",
+   "nom": "Tickets : Soirée Découverte 8 Décembre 2026 - Billetweb",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.billetweb.fr/soiree-decouverte-8-decembre-2026",
+    "https://www.billetweb.fr/files/event/32/1510696.jpg",
+    "https://www.billetweb.fr/files/event/150/1510696.jpg"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.experiencecotedazur.com/activites/sejours-et-weekends-cote-azur/sejour-reveillon",
+   "nom": "Réveillon Nouvel An & Noël | Saint-Raphaël, Fréjus - Expérience Côte d'Azur",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.experiencecotedazur.com/activites/sejours-et-weekends-cote-azur/sejour-reveillon"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.varactu.fr/que-faire-ce-week-end-dans-le-var-les-sorties-a-ne-pas-manquer-du-4-au-6-decembre-2026",
+   "nom": "Que faire ce week-end dans le Var ? Les sorties à ne pas manquer du 4 au 6 décem",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.varactu.fr/que-faire-ce-week-end-dans-le-var-les-sorties-a-ne-pas-manquer-du-4-au-6-decembre-2026",
+    "https://www.varactu.fr/category/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.esterel-cotedazur.com/visiter/agenda-evenements",
+   "nom": "Agenda des événements - Estérel Côte d'Azur",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.esterel-cotedazur.com/visiter/agenda-evenements",
+    "https://www.esterel-cotedazur.com/en/visit/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.villa-giovanna.com/uk/christmas-saint-raphael-frejus",
+   "nom": "Christmas at Saint-Raphaël and Fréjus – Luxury holiday villa with a pool near th",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.tv83.info/saint-raphael-fete-de-la-musique-2",
+   "nom": "Saint-Raphaël : Fête de la Musique | TV83",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.tv83.info/saint-raphael-fete-de-la-musique-2"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.lememechut.com/experience-live-booking-dj-et-artistes-w1",
+   "nom": "Booking DJ & artistes PACA | Ambiance musicale sur-mesure & performers pros - Le",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.lememechut.com/experience-live-booking-dj-et-artistes-w1"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.esterel-cotedazur.com/les-experiences/bars-et-restaurants-ou-ecouter-de-la-musique-live",
+   "nom": "Bars et restaurants : où écouter de la musique live ? - Estérel Côte d'Azur",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.esterel-cotedazur.com/les-experiences/bars-et-restaurants-ou-ecouter-de-la-musique-live"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.lememechut.com/frejus+et+saint+raphael+83+sur+la+cote+d+azur-y28",
+   "nom": "Fréjus et Saint‑Raphaël (83) sur la Côte d’Azur",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.lememechut.com/frejus+et+saint+raphael+83+sur+la+cote+d+azur-y28"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/saint-raphael/dj",
+   "nom": "DJ Saint-Raphaël (83700, Var): Animation DJ Événements Saint-Raphaël",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/saint-raphael/dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://linkaband.com/l/dj/saint-raphael",
+   "nom": "DJ à Saint-Raphaël (83530, Var) pour tous vos événement",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://linkaband.com/l/dj/saint-raphael"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.cheznousroquebrune.fr/restaurant+bar+a+vins+avec+dj+set+tout+l+ete+frejus+83600+pres+de+saint-raphael-z248",
+   "nom": "Restaurant bar à vins avec Dj Set tout l'été Fréjus (83600) près de Saint-Raphaë",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T07:17:36.133Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.cheznousroquebrune.fr/restaurant+bar+a+vins+avec+dj+set+tout+l+ete+frejus+83600+pres+de+saint-raphael-z248"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -3822,15 +4107,24 @@
    "rejetees": 0,
    "a_retester": 4,
    "soirees_en_plus": 15
+  },
+  {
+   "le": "2026-12-18T07:17:36.133Z",
+   "testes": 20,
+   "nouvelles": 14,
+   "activees": 0,
+   "rejetees": 15,
+   "a_retester": 4,
+   "soirees_en_plus": 0
   }
  ],
- "tour": 167,
+ "tour": 181,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-17T11:44:46.994Z",
+ "maj": "2026-12-18T07:17:36.133Z",
  "resume": {
   "actives": 1,
-  "rejetees": 157,
-  "a_retester": 9,
+  "rejetees": 172,
+  "a_retester": 8,
   "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",
