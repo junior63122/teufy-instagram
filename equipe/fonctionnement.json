@@ -194,5 +194,53 @@
   "critique": "Retenu, mais à condition de tester l’impact sur la charge de travail du comité. Avancer la réunion à 8h est logique, mais il faut s’assurer que les membres soient disponibles et que cela n’augmente pas la fatigue avant le robot.",
   "fait_le": "2026-12-17",
   "motif": "Non appliqué : contraire à la règle du directeur du 11/12/2026 (« il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire plusieurs passages ») ; le comité se réunit déjà dès 9 h UTC et refait des tours tant qu’aucun post n’est validé."
+ },
+ {
+  "id": "fonct-arthur-dupuis-2026-12-18",
+  "auteur": "arthur-dupuis",
+  "nom": "Arthur Dupuis",
+  "poste": "Expert clubbing Côte d’Azur",
+  "sujet": "Synchronisation du passage du robot avec l'approbation du comité",
+  "constat": "Le robot publie selon le cron \"7 9-22 * * *\" (toutes les heures de 9h à 22h), mais le comité ne se réunit qu'à 6h et doit approuver avant l'heure prévue. Les publications montrent un retard moyen de 59 minutes et plusieurs échecs (ex. 2026-12-16 retard de 176 min). Ainsi, le robot publie souvent avant que le comité n'ait validé, entraînant des retards ou des non‑publications.",
+  "proposition": "Décaler le cron du robot à 10 minutes après l'heure d'approbation du comité (ex. \"17 10-23 * * *\"), ou instaurer un point d'arrêt automatisé qui attend la validation du comité avant de déclencher la publication. Cette synchronisation garantirait que chaque post soit validé à temps et éliminerait les retards excessifs.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Arthur, ta proposition est la plus pragmatique. Aligner le cron sur la réalité du comité (et non l'inverse) est la seule façon de garantir que je puisse valider en dernier sans stress. C'est retenu car c'est la base d'un flux propre. Les autres proposent des automatisations qui contournent ma responsabilité, ce qui est inacceptable pour la qualité."
+ },
+ {
+  "id": "fonct-ali-cohen-2026-12-18",
+  "auteur": "ali-cohen",
+  "nom": "Ali Cohen",
+  "poste": "Data analyst",
+  "sujet": "Retard du comité d’approbation",
+  "constat": "Le comité se réunit 6 h avant l’heure prévue, mais les publications montrent des retards moyens de 59 min, avec des échecs fréquents (ex. 2026‑12‑06, 2026‑12‑07, 2026‑12‑15). Les passages du robot sont souvent décalés (ex. 2026‑12‑14 15:09 au lieu de 15:00).",
+  "proposition": "Mettre en place un workflow automatisé de validation qui envoie une notification au comité 30 min avant la publication prévue, avec un délai de réponse maximal de 15 min. Si aucune approbation n’est reçue, le post est publié automatiquement à l’heure prévue. Cela réduira les retards et évitera les échecs de publication.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Ali, ton idée de publier automatiquement si le comité ne répond pas en 15 min est dangereuse. Le 'Test des 15 000 personnes' exige une validation humaine stricte. Une publication automatique sans validation finale est une faute professionnelle grave. C'est rejeté car ça met en péril la crédibilité de la marque et ma responsabilité directe."
+ },
+ {
+  "id": "fonct-elias-rolland-2026-12-18",
+  "auteur": "elias-rolland",
+  "nom": "Elias Rolland",
+  "poste": "Rédacteur",
+  "sujet": "Retard du comité d'approbation avant l'heure prévue",
+  "constat": "Les publications sont souvent publiées en retard, avec un retard moyen de 59 minutes. Le comité doit approuver un post avant l'heure prévue, mais les réunions du comité avancent de 6h et la durée maximale de préparation est de 35min, ce qui ne laisse pas suffisamment de marge pour traiter les posts publiés à l'heure prévue. Par conséquent, plusieurs posts sont publiés en retard ou ne sont pas publiés du tout, comme indiqué dans les échecs récents.",
+  "proposition": "Mettre en place une réunion de comité quotidienne à 14h00 UTC, avec un délai d'approbation de 30 minutes maximum, et un système de rappel automatique pour les posts planifiés. En parallèle, ajuster le cron du robot pour qu'il publie les posts 15 minutes avant l'heure prévue afin de donner du temps au comité.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Elias, proposer une réunion à 14h00 UTC est irréalisable pour un public azuréen et ne résout pas le problème de fond : la synchronisation temporelle. De plus, publier 15 min avant l'heure prévue pour 'donner du temps' est un non-sens logique. C'est rejeté car c'est une solution qui crée plus de chaos qu'elle n'en résout."
+ },
+ {
+  "id": "fonct-kylian-bremond-2026-12-18",
+  "auteur": "kylian-bremond",
+  "nom": "Kylian Brémond",
+  "poste": "Développeur sources",
+  "sujet": "Retard systématique du comité d’approbation avant l’heure prévue",
+  "constat": "Les publications sont souvent publiées en retard, avec un retard moyen de 59 min. Le comité doit être réuni 6 h avant l’heure prévue, mais les passages constatés montrent des heures de publication bien après la planification, notamment le 2026‑12‑04 (retard 17 min), 2026‑12‑07 (90 min), 2026‑12‑16 (176 min). Les échecs récents indiquent que plusieurs posts n’ont pas été publiés à l’heure prévue, ce qui viole la règle du comité. Le robot passe à 9 h‑22 h, mais les horaires réels montrent des écarts importants, suggérant que le comité n’est pas disponible ou que la coordination est insuffisante.",
+  "proposition": "Mettre en place un système de rappel automatisé 30 min avant l’heure prévue, avec un ticket Slack/Discord pour le comité. Si le comité ne valide pas, le post est automatiquement publié avec un message de retard. Documenter chaque étape dans un tableau de bord partagé pour suivre les retards et ajuster les horaires de réunion du comité.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Kylian, ton système de ticketing est utile pour la traçabilité, mais publier automatiquement en cas de non-validation est un risque majeur. Si je ne suis pas là ou si le post a un défaut, on part en live sans filet. C'est retenu partiellement pour le dashboard, mais l'auto-publication est rejetée. On ne publie jamais un post non validé par la direction marketing."
  }
 ]

@@ -2541,12 +2541,18 @@
     "Boiler Room"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "quoi": "revue du fonctionnement : point retenu"
+    }
+   ],
    "dernier_comite": "2026-12-16T17:50:44.433Z",
    "comites": 2,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-18"
   },
   {
    "id": "justine-bertrand",
@@ -5164,10 +5170,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
    "dernier_comite": "2026-12-16T18:20:40.717Z",
    "comites": 2,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-18"
   },
   {
    "id": "kevin-romano",
@@ -5843,10 +5855,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
    "dernier_comite": "2026-12-16T17:26:33.440Z",
    "comites": 2,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-18"
   },
   {
    "id": "lilou-hamdi",
@@ -6253,7 +6271,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 56,
+   "score": 59,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -6273,13 +6291,18 @@
      "type": "prime-source",
      "texte": "source https://my.weezevent.com/the-riviera-skate-balade : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-18",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
     "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": "2026-12-14",
     "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14"
-   }
+   },
+   "derniere_revue_fonctionnement": "2026-12-18"
   },
   {
    "id": "lena-garnier",
