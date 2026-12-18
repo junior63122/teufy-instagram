@@ -1,5 +1,57 @@
 # Journal des revues de croissance
 
+## Revue du 18/12/2026 (vendredi, tâche programmée)
+Sources : apprentissage.json (mesures du 18/12), historique.json, equipe/ (journal, comités, réunion du jeudi 17/12, propositions),
+tendances-auto.json (relevé du 18/12 à 00 h 27, 61 comptes). La revue du mardi 15/12 n'a pas été écrite (4 jours sans post du 12 au 15/12).
+
+**En bref** : semaine creuse. Un seul post neuf mesuré (16/12) et il fait partie des plus faibles. Le test du jeudi (liste techno
+du mois, à comparer au 04/12) n'a pas pu avoir lieu. Les abonnés baissent de nouveau plus vite.
+
+| Indicateur | Cette revue | Revue du 11/12 | Lecture |
+|---|---|---|---|
+| Abonnés | 14 389 (11/12) → 14 372 (18/12), −17 en 7 jours | −3 en 7 jours | la baisse reprend ; 4 jours sans post (12-15/12) dans la période |
+| Liste du Nouvel An (16/12, 19 h 55) | 195 comptes, 1 partage, 2 enregistrements, 0 abonné | non mesurée (09/12 supprimé) | 4e plus faible des posts mesurés depuis le 01/11 |
+| Grande Vadrouille (11/12, post prêt) | 290 comptes, 1 partage | - | moyen bas |
+| Petits prix (17/12, 20 h 27) | pas encore mesuré | - | à la revue de mardi |
+| Liste techno du 07/12 | jamais mesurée (pas de chiffres relevés pour ce post) | - | point fermé, plus mesurable |
+
+**Heure de publication** (posts mesurés depuis le 01/11, heure de Paris, comptes touchés en moyenne) : 17 h 539 (5 posts),
+18 h 603 (9), 19 h 531 (5), **20 h 340 (6)**, 21 h 425 (3). Les deux derniers posts sont partis à 19 h 55 et 20 h 27, au-delà
+des créneaux prévus, à cause des refus du comité et des pannes. Le robot a lui-même retiré 19 h UTC (20 h à Paris) de ses créneaux
+ce matin (statistiques du 18/12). Le comité se réunit dès 10 h (Paris) : un post refusé a encore le temps d'être refait avant 17-19 h.
+
+**Pourquoi le 16/12 a peu touché** (hypothèses, une seule mesure) : 1) l'heure (19 h 55) ; 2) le retour après 4 jours sans post ;
+3) le contenu : un pub de Mandelieu, un hôtel de Monaco, peu de soirées de club ; 4) un hashtag hors sujet. Le comité
+(personnages simulés) avait relevé les deux derniers points.
+
+**Concurrents** (61 comptes lus) : rien de neuf sur le fond. Les concours des organisateurs de la Côte font toujours les
+commentaires (prizmeconcept : 520 commentaires pour 4 663 abonnés ; « Do you like… tekno ? », 286) ; les petits comptes techno de
+Toulon (la_techno_toulonnaise, 970 abonnés) font 80 à 95 likes avec la seule affiche. Carrousels en tête des formats (score 2,68
+contre 2,12 aux réels et 1,96 aux images).
+
+**Mesures prises** :
+1. Points ouverts : 07/12 et 09/12 fermés (non mesurables) ; heure de publication tranchée (17-19 h, robot déjà réglé) ;
+   abonnés : la baisse est revenue, à suivre avec un post chaque jour depuis le 15/12.
+2. Cause de l'échec du jeudi réparée le 17/12 : une affiche Instagram expirée est relue sur le même post du compte du lieu
+   (`src/affiches-fraiches.mjs`). Le test « liste techno du mois » est reporté au jeudi 24/12 (4e jeudi : liste techno) ;
+   les mêmes seuils restent : plus de 1 000 comptes et plus de 10 partages.
+3. Planning gardé : liste du Nouvel An le 19/12 avec les plus fortes soirées et réel du samedi en plus ; Bal féerique (post prêt)
+   le 20/12 ; dernière liste le 30/12.
+4. Concours : le comité a tranché « toutes les deux semaines » le 11/12, mais aucun n'est sorti depuis le 19/11. Il faut des
+   places offertes par un organisateur, et le directeur valide les visuels (sa règle). Bloqué tant qu'il n'y a pas de places.
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) :
+- prime de +3 à Amira Martin (expert stories) : au comité du 16/12, elle a relevé le hashtag hors sujet et les soirées faibles ;
+- 17 propositions « retenues » de la salle de rédaction : ce sont toutes des listes de soirées déjà au planning (techno, afro,
+  commercial). Elles ne font pas de post à part ; la suite est écrite dans `equipe/propositions.json` ;
+- pas d'autre décision RH : une seule mesure ne suffit pas à juger les avis (direction : Rayan Gomez, depuis le 15/12).
+
+**Prochaine revue (mardi 22/12)** :
+1. petits prix du 17/12, commercial du 18/12, Nouvel An du 19/12 et réel du 19/12 : comptes, partages, heure réelle de publication ;
+2. abonnés après une semaine entière avec un post chaque jour ;
+3. bilan du test des vraies photos (prévu le 22/12) ;
+4. le jeudi 24/12 : la liste techno se fait-elle, et passe-t-elle 1 000 comptes et 10 partages ?
+
 ## Revue du 11/12/2026 (vendredi, tâche programmée)
 Sources : apprentissage.json (mesures du 11/12 à 07 h 35), historique.json, contenus/controle-publication.json, journaux des
 passages GitHub du 10/12, tendances-auto.json (relevé du 11/12 à 07 h 34). Plan de la compétence `marketing:performance-report`.

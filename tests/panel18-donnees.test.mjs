@@ -95,7 +95,9 @@ test("Révoltek : la description de l'after d'OKILEBO (même lieu) est retirée 
   // Données réelles : aucune autre fiche touchée par la règle.
   const web = JSON.parse(lire('evenements-web.json')).evenements;
   const touchees = filtrerAgenda(web, { now: Date.parse('2026-12-09T12:00:00Z') }).soirees.filter((e) => /autre soirée du lieu/.test(`${e._description_retiree || ''} ${e._accroche_retiree || ''}`)).map((e) => e.name);
-  assert.ok(touchees.every((n) => /voltek/i.test(n)), touchees.join(', '));
+  // 18/12/2026 : « More Than Dream » (High Club, 18/12) portait le texte de l'autre fiche du club ce soir-là (« Soirée étudiante
+  // High Club », BDE Staps, rap) : retrait vérifié et juste. Toute autre fiche touchée reste une erreur.
+  assert.ok(touchees.every((n) => /voltek|^More Than Dream$/i.test(n)), touchees.join(', '));
 });
 
 test("couverture de reel (bouton lecture) jamais affiche de la soirée, sauf si sa lecture en donne le nom (vraie affiche)", () => {

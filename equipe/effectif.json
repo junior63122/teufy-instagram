@@ -1104,9 +1104,16 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-18",
+     "type": "prime",
+     "texte": "Prime décidée par Claude (revue de croissance du 18/12) : au comité du 16/12, a relevé le hashtag hors sujet « #nouvelancotedazur » et des soirées non conformes. Le post publié ce soir-là a touché 195 comptes (4e plus faible des posts mesurés depuis le 01/11), et le hashtag a été retiré du code le 17/12 (captions.mjs).",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-16T15:20:10.366Z",
    "comites": 1
   },
