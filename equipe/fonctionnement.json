@@ -205,7 +205,9 @@
   "proposition": "Décaler le cron du robot à 10 minutes après l'heure d'approbation du comité (ex. \"17 10-23 * * *\"), ou instaurer un point d'arrêt automatisé qui attend la validation du comité avant de déclencher la publication. Cette synchronisation garantirait que chaque post soit validé à temps et éliminerait les retards excessifs.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Arthur, ta proposition est la plus pragmatique. Aligner le cron sur la réalité du comité (et non l'inverse) est la seule façon de garantir que je puisse valider en dernier sans stress. C'est retenu car c'est la base d'un flux propre. Les autres proposent des automatisations qui contournent ma responsabilité, ce qui est inacceptable pour la qualité."
+  "critique": "Arthur, ta proposition est la plus pragmatique. Aligner le cron sur la réalité du comité (et non l'inverse) est la seule façon de garantir que je puisse valider en dernier sans stress. C'est retenu car c'est la base d'un flux propre. Les autres proposent des automatisations qui contournent ma responsabilité, ce qui est inacceptable pour la qualité.",
+  "fait_le": "2026-12-18",
+  "motif": "Non appliqué : le point d’arrêt existe déjà (rien n’est publié sans approbation du comité, règle du 10/12/2026) et le comité se réunit dès 9 h UTC, jusqu’à 6 h avant l’heure prévue. Le retard du 17/12 (20 h 27 au lieu de 20 h 07, Paris) ne venait pas de l’horaire : l’Édition Tekno n’avait que 2 affiches vérifiées sur 3 (lien Instagram expiré) et le passage de 13 h 12 a échoué à l’installation. Les deux causes sont réparées (contrôle du 17/12)."
  },
  {
   "id": "fonct-ali-cohen-2026-12-18",
@@ -241,6 +243,8 @@
   "proposition": "Mettre en place un système de rappel automatisé 30 min avant l’heure prévue, avec un ticket Slack/Discord pour le comité. Si le comité ne valide pas, le post est automatiquement publié avec un message de retard. Documenter chaque étape dans un tableau de bord partagé pour suivre les retards et ajuster les horaires de réunion du comité.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Kylian, ton système de ticketing est utile pour la traçabilité, mais publier automatiquement en cas de non-validation est un risque majeur. Si je ne suis pas là ou si le post a un défaut, on part en live sans filet. C'est retenu partiellement pour le dashboard, mais l'auto-publication est rejetée. On ne publie jamais un post non validé par la direction marketing."
+  "critique": "Kylian, ton système de ticketing est utile pour la traçabilité, mais publier automatiquement en cas de non-validation est un risque majeur. Si je ne suis pas là ou si le post a un défaut, on part en live sans filet. C'est retenu partiellement pour le dashboard, mais l'auto-publication est rejetée. On ne publie jamais un post non validé par la direction marketing.",
+  "fait_le": "2026-12-18",
+  "motif": "Non appliqué : publier sans validation est contraire à la règle du directeur du 10/12/2026 (refus ou comité absent = rien n’est publié) ; un canal Slack ou Discord n’aurait personne pour y répondre (personnages simulés). La relance immédiate existe déjà (urgence du comité, nouveaux tours jusqu’à 21 h 30 Paris)."
  }
 ]

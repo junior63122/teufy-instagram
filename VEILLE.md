@@ -4,6 +4,17 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 18/12/2026 : veille quotidienne
+
+- **Publications du 17/12** : carrousel « Les soirées à moins de 10 € » en ligne (20 h 27 Paris, conforme), 4 séries de stories en ligne. Le contrôle du soir a déjà réparé les causes du retard (affiche Instagram expirée, installation en échec à 13 h 12). Passages de 21 h à 1 h 27 sans erreur. Post du 18/12 : « incontournables commercial », préparé à partir de 9 h UTC.
+- **Réparé** : une soirée trouvée par la recherche web, « Jimmy'z – Friday Night DJ Set (DJ Karl Hannaberg) » (18/12, 150 €), avait pour source la page générale du club, sans cette date ni cette heure ; le programme officiel du Jimmy'z publié s'arrête en septembre (seul le Nouvel An est annoncé en décembre). Règle ajoutée à la relecture : source lisible sans la date ni l'heure = soirée retirée de l'agenda et des posts ; une soirée récurrente dont l'heure est lue (Bandol, « tous les samedis ») reste. Test ajouté.
+- **Contrôle qualité du site** : un échec à 19 h 44 UTC (3 pages de bars de Monaco, une carte de soirée écrasée dans une 4e colonne en trop sur ordinateur) ; passage suivant (22 h 50) réussi, non reproduit sur le site en ligne (1 180, 1 440 et 1 920 px). Correctif préparé (ne compter que les colonnes de même largeur) mais non poussé : il dépasse le budget de poids de app.js fixé par les tests ; à reprendre au contrôle complet de lundi.
+- **Relevé du robot** : dernier relevé le 17/12 à 11 h 42 UTC (celui de ce matin pas encore passé). Instagram v26.0 (Meta en v27.0, rien d'obligatoire) ; actions GitHub à jour ; 0 faille npm ; Node 22. Gemini toujours sans crédit (402), Groq limité par moments (429).
+- **Annonces** : rien de nouveau chez Meta depuis octobre (dernier changelog Instagram le 05/10/2026).
+- **Soirées 18-24/12** : 42 (Nice 20, Toulon 4, Cannes 3, Antibes 2, La Garde 2, Monaco 1, autres 10) ; 16 sans prix, 11 sans affiche. Shotgun (429) et Eventbrite (405) toujours bloqués aux robots, non contournés.
+- **Comité (personnages simulés)** : aucune question en attente ; 2 points de fonctionnement « retenus » (publier sans validation, canal Slack, cron après l'approbation) non appliqués, motifs écrits dans `equipe/fonctionnement.json`.
+- **Drive** : aucune nouvelle vidéo, sauvegarde à jour.
+
 ## 17/12/2026 : veille quotidienne
 
 - **Publications du 16/12** : carrousel « Les soirées du Nouvel An sur la Côte » en ligne (19 h 55, conforme), 5 séries de stories en ligne ; passages de 20 h 07 à 23 h 07 et de 1 h 24 sans erreur de publication. Post du 17/12 (« incontournables Tekno ») préparé à partir de 9 h UTC, avec la nouvelle DA (crème, corail ou affiche).

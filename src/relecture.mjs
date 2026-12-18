@@ -199,6 +199,11 @@ export function appliquerRelecture(events = [], relecture = lireRelecture()) {
     if (!r) { soirees.push(e0); continue; }
     const v = r.verdicts || {};
     if (v.date === 'contredit' || v.lieu === 'contredit') { retirees.push({ name: e0.name, start: e0.start, raison: `relecture (${r.relecteur || 'relecteur'}) : ${v.date === 'contredit' ? `date contredite par la source (${r.details?.date?.source || '?'})` : `lieu contredit par la source (${r.details?.lieu?.source || '?'})`}` }); continue; }
+    // Veille du 18/12/2026 (« Jimmy'z – Friday Night DJ Set (DJ Karl Hannaberg) », 18/12, 150 € : source = la page générale du club, qui
+    // ne donne ni cette date ni cette heure ; programme officiel arrêté en septembre) : source lisible sans la date NI l'heure de la
+    // soirée = rien de daté n'est sourcé, soirée retirée (jamais d'invention). Une date absente mais l'heure lue (soirée récurrente,
+    // « tous les samedis ») reste.
+    if (sansDateNiHeure(v)) { retirees.push({ name: e0.name, start: e0.start, raison: `relecture (${r.relecteur || 'relecteur'}) : ni la date ni l'heure ne figurent sur sa source` }); continue; }
     let e = { ...e0, _relecture: { statut: r.statut, par: r.relecteur, le: r.relu_le } };
     if (v.prix === 'contredit') e = { ...e, price: null, offres: (e.offres || []).map((o) => ({ ...o, prix: null })), _prix_retire_relecture: r.details?.prix || true };
     if (v.heure === 'contredit') { const { end, ...reste } = e; void end; e = { ...reste, heure_inconnue: true, _heure_retiree_relecture: r.details?.heure || true }; }
@@ -207,8 +212,9 @@ export function appliquerRelecture(events = [], relecture = lireRelecture()) {
   }
   return { soirees, retirees };
 }
-/** Soirées d'un post contredites par la relecture (date ou lieu) : le post ne peut pas partir avec elles. */
-export const soireesContredites = (liste = [], relecture = lireRelecture()) => liste.filter((s) => { const v = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture)?.verdicts || {}; return v.date === 'contredit' || v.lieu === 'contredit'; });
+export const sansDateNiHeure = (v = {}) => v.date === 'absent_de_la_source' && v.heure === 'absent_de_la_source';
+/** Soirées d'un post contredites par la relecture (date ou lieu), ou sans date ni heure sur leur source : le post ne peut pas partir avec elles. */
+export const soireesContredites = (liste = [], relecture = lireRelecture()) => liste.filter((s) => { const v = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture)?.verdicts || {}; return v.date === 'contredit' || v.lieu === 'contredit' || sansDateNiHeure(v); });
 export const actuContredite = (a, relecture = lireRelecture()) => relecture?.actus?.[cleActu(a)]?.statut === 'contredite';
 
 // --- Passage quotidien --------------------------------------------------------------------------------------------------
