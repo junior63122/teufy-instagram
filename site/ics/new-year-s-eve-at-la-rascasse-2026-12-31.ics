@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-at-la-rascasse-2026-12-31@teufy
+DTSTAMP:20261218T211828Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:New Year’s Eve at La Rascasse
+LOCATION:La Rascasse\, Monaco
+DESCRIPTION:Feux d’artifice\, 3 DJ sets et vue sur le port : le Réveillo
+ n ultime à La Rascasse.\nInfos : https://www.instagram.com/p/DhGBMlTAHqZ/
+ \nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhGBMlTAHqZ/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : New Year’s Eve at La Rascasse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : New Year’s Eve at La Rascasse
+END:VALARM
+END:VEVENT
+END:VCALENDAR
