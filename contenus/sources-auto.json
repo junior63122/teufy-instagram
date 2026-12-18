@@ -1254,18 +1254,44 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-18T07:17:36.133Z",
-   "soirees": 0,
-   "raison": "robots.txt : robots.txt inaccessible (HTTP 503) : lecture refusée par prudence",
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 14,
+   "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
     "https://nouvelle-vague.com/wp-json/tribe/events/v1/"
    ],
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "KLT & ALICE CHAHBAZIAN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Lou Mesclun, Nice"
+    },
+    {
+     "nom": "DAVID SUN",
+     "debut": "2026-12-18T19:00:00.000Z",
+     "lieu": "Stockfish, Nice"
+    },
+    {
+     "nom": "FELIX RADU",
+     "debut": "2026-12-18T19:30:00.000Z",
+     "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
+    },
+    {
+     "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
+     "debut": "2026-12-19T19:30:00.000Z",
+     "lieu": "Black Box, Nice"
+    },
+    {
+     "nom": "ÉTIENNE DAHO",
+     "debut": "2027-01-05T19:00:00.000Z",
+     "lieu": "Anthéa, Antibes"
+    }
+   ],
+   "soirees_publiees": 14,
    "activee_le": "2026-12-11"
   },
   {
@@ -3961,6 +3987,165 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.vandb.fr/nos-magasins/v-and-b-nice-vauban",
+   "nom": "V & B",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "V & B",
+    "ville": "Nice",
+    "instagram": ""
+   },
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.vandb.fr/nos-magasins/v-and-b-nice-vauban"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.esterel-cotedazur.com/en/visit/agenda/main-events",
+   "nom": "Main events - Entertain | Estérel Côte d'Azur",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.esterel-cotedazur.com/en/visit/agenda/main-events",
+    "https://www.esterel-cotedazur.com/en/visit/agenda/",
+    "https://www.esterel-cotedazur.com/en/visit/agenda/fireworks/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.ville-frejus.fr/ma-ville/actualites/agenda",
+   "nom": "L’Agenda - Site officiel de la ville de Fréjus",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.ville-frejus.fr/ma-ville/actualites/agenda",
+    "https://www.ville-frejus.fr/ma-ville/actualites/agenda/vive-noel/",
+    "https://www.ville-frejus.fr/ma-ville/actualites/agenda/ekoi-challenge/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.plageprivee.com/france/83-var/frejus-saint-raphael",
+   "nom": "Plages privées Fréjus Saint-Raphaël (83 - Var)",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.plageprivee.com/france/83-var/frejus-saint-raphael"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.frejus.fr/agenda",
+   "nom": "Agenda - Office de tourisme de Fréjus",
+   "type": "recherche-web",
+   "requete": "agenda soirées Fréjus Saint-Raphaël décembre 2026",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.lememechut.com/details-proposer+un+show+musical+itinerant+avec+dj+et+sonorisation+puissante+a+frejus+et+a+saint-raphael-583",
+   "nom": "Proposer un show musical itinérant avec DJ et sonorisation puissante à Fréjus et",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.lememechut.com/details-proposer+un+show+musical+itinerant+avec+dj+et+sonorisation+puissante+a+frejus+et+a+saint-raphael-583"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.varactu.fr/que-faire-dans-le-var-ce-samedi-1er-aout-2026-notre-selection-des-meilleures-sorties",
+   "nom": "Que faire dans le Var ce samedi 1er août 2026 ? Notre sélection des meilleures s",
+   "type": "recherche-web",
+   "requete": "programmation club Fréjus Saint-Raphaël DJ",
+   "trouvee_le": "2026-12-18",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-18T11:24:18.201Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.varactu.fr/que-faire-dans-le-var-ce-samedi-1er-aout-2026-notre-selection-des-meilleures-sorties"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -4116,14 +4301,23 @@
    "rejetees": 15,
    "a_retester": 4,
    "soirees_en_plus": 0
+  },
+  {
+   "le": "2026-12-18T11:24:18.201Z",
+   "testes": 8,
+   "nouvelles": 7,
+   "activees": 0,
+   "rejetees": 7,
+   "a_retester": 0,
+   "soirees_en_plus": 14
   }
  ],
- "tour": 181,
+ "tour": 188,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-18T07:17:36.133Z",
+ "maj": "2026-12-18T11:24:18.201Z",
  "resume": {
   "actives": 1,
-  "rejetees": 172,
+  "rejetees": 179,
   "a_retester": 8,
   "candidats_restants": 0,
   "ingenieurs": [

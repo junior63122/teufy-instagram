@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-18T07:20:14.774Z",
+ "maj": "2026-12-18T11:25:18.899Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 8
+   "evenements": 13
   },
   {
    "source": "openagenda",
@@ -11,8 +11,9 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 3,
-  "france": 5
+  "occitanie": 6,
+  "cote": 1,
+  "france": 6
  },
  "evenements": [
   {
@@ -76,6 +77,89 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "HANCOCK EN STOCK",
+   "start": "2026-12-18T20:00:00.000Z",
+   "end": "",
+   "venue": "LE TAQUIN",
+   "city": "Toulouse",
+   "address": "23 Rue des Amidonniers, 31000, Toulouse",
+   "lat": 43.60594,
+   "lng": 1.42788,
+   "url": "https://www.facebook.com/taquintoulouse",
+   "image": "",
+   "price": 15.8,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Après avoir mené une carrière exemplaire dans le monde du jazz, Herbie Hancock a été l’un des principaux artisans du jazz funk. A partir de 1973 et l’album Headhunters, le célèbre pianiste invente en effet les codes d’une musique mêlant l’harmonie du jazz à la pulsation du funk.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "QUINTETTE À VENT",
+   "start": "2027-01-08T11:30:00.000Z",
+   "end": "",
+   "venue": "",
+   "city": "Perpignan",
+   "address": "THÉÂTRE DE L'ARCHIPEL, Avenue Général Leclerc, 66000, Perpignan",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.facebook.com/theatredelarchipel/",
+   "image": "https://cdt66.media.tourinsoft.eu/upload/Quintette-a-vent.jpg",
+   "price": null,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent",
+    "ShowEvent"
+   ],
+   "description": "Des nuances rares, entre souffle catalan et éclats cuivrés. Un concert haut en couleurs où les timbres se mêlent pour inventer un paysage musical inattendu.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "RIFLE DES GÉANTS DE VILLEFRANCHE",
+   "start": "2026-12-24T20:00:00.000Z",
+   "end": "",
+   "venue": "",
+   "city": "Villefranche-de-Conflent",
+   "address": "21 Rue Saint-Jean, 66820, Villefranche-de-Conflent",
+   "lat": 42.5871299,
+   "lng": 2.3660757,
+   "url": "",
+   "image": "https://cdt66.media.tourinsoft.eu/upload/G2022-rifles-affiche-2.jpg",
+   "price": null,
+   "tags": [
+    "SocialEvent",
+    "LocalAnimation"
+   ],
+   "description": "Participez à la rifle organisée par l’Association des Géants de Villefranche-de-Conflent ! Au programme : lots traditionnels, lots surprises et bourriche garnie grâce aux commerçants et artisans. Une soirée conviviale pour tenter sa chance et partager un moment festif avant Noël.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "SPECTACLES LES OISEAUX DE NUITS",
+   "start": "2026-12-31T19:30:00.000Z",
+   "end": "2026-12-31T21:00:00.000Z",
+   "venue": "",
+   "city": "Canet-en-Roussillon",
+   "address": "Ave de la Méditerranée ( Ramblas), 66140, Canet-en-Roussillon",
+   "lat": null,
+   "lng": null,
+   "url": "",
+   "image": "https://cdt66.media.tourinsoft.eu/upload/Bando-oisequx-de-nuit.jpg",
+   "price": null,
+   "tags": [
+    "CulturalEvent",
+    "ShowEvent"
+   ],
+   "description": "✨Le 31 décembre, rendez-vous sur les Ramblas pour débuter votre soirée de réveillon sous le signe de la fête, du glamour et de l’émerveillement avec le spectacle « Les Oiseaux de Nuit » !🌙🎭",
    "popularite": null
   },
   {
@@ -169,6 +253,27 @@
    "price": null,
    "tags": [],
    "description": "Bal Electro-Trad organisé par Aix Balèti gratuit pour le monde étudiant, afin de faire découvrir les musiques et les danses trad au plus grand nombre au cœur du campus universitaire.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Concert Deniz Tek Band - No jazz quartet - Dj Beer the Ber",
+   "start": "2027-02-08T19:30:00.000Z",
+   "end": "2027-02-08T22:30:00.000Z",
+   "venue": "L'intermédiaire Live",
+   "city": "Marseille 6e Arrondissement",
+   "address": "63, place jean Jaurès, 13006, Marseille 6e Arrondissement",
+   "lat": 43.293952,
+   "lng": 5.386506,
+   "url": "https://www.helloasso.com/associations/disques-tchoc/evenements/denis-tek-radio-birdman-and-his-band-special-guest-no-jazz-quartet",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/159/21/43980191.jpg",
+   "price": 10,
+   "tags": [
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
+   ],
+   "description": "Evènement avec le concert de l'australien  DENIZ TEK guitariste culte de Radio Birdman ayant joué avec les plus grands comme Iggy Pop and the Stooges.\r\nEn première partie, premier concert chez eux depuis 6 mois des teigneux marseillais de NO JAZZ QUARTET.",
    "popularite": null
   }
  ]

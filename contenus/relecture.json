@@ -278,9 +278,9 @@
    "jour": "2026-12-18",
    "url": "https://www.eventbrite.com/e/fat-cat-live-le-retour-du-groove-au-quartier-du-poulpe-tickets-2005561705048",
    "lieu": "Le Quartier du Poulpe, Nice",
-   "relu_le": "2026-12-14T22:46:34.707Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-18T11:24:40.778Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [],
    "statut": "confirmee",
    "verdicts": {
@@ -969,7 +969,7 @@
    "jour": "2026-12-26",
    "url": "https://shotgun.live/fr/venues/l-antre",
    "lieu": "L'Antre, Nice",
-   "relu_le": "2026-12-13T07:14:23.282Z",
+   "relu_le": "2026-12-18T11:24:40.778Z",
    "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
    "relecteur_id": "ines-carpentier",
    "manquants": [
@@ -1263,9 +1263,9 @@
    "jour": "2026-12-19",
    "url": "https://www.eventbrite.fr/e/billets-xmasroc-house-tech-house-au-castelroc-2005969601076",
    "lieu": "Castelroc, Monaco",
-   "relu_le": "2026-12-14T22:46:34.707Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
+   "relu_le": "2026-12-18T11:24:40.778Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [],
    "statut": "confirmee",
    "verdicts": {
@@ -1713,7 +1713,6 @@
    "manquants": [
     "heure",
     "prix",
-    "affiche",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -2283,6 +2282,74 @@
    "relu_le": "2026-12-18T07:18:31.904Z",
    "relecteur": "Yanis Boudjema (Relecteur)",
    "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhdd0tsnfom#2026-12-18": {
+   "nom": "Soirée étudiante High Club",
+   "jour": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhDd0tSNfOm/",
+   "lieu": "High Club, Nice",
+   "relu_le": "2026-12-18T11:24:40.778Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dhduvbcx3ci#2026-12-18": {
+   "nom": "Mous‑K Showcase",
+   "jour": "2026-12-18",
+   "url": "https://www.instagram.com/reel/DhDuVbCx3cI/",
+   "lieu": "Naya Club Cannes, Cannes",
+   "relu_le": "2026-12-18T11:24:40.778Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhdvzn1fpnv#2026-12-31": {
+   "nom": "NYE Trafalbar",
+   "jour": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhDvzN1FPNV/",
+   "lieu": "3 Rue Barillerie, Nice",
+   "relu_le": "2026-12-18T11:24:40.778Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "prix",
     "billetterie"
@@ -3322,15 +3389,15 @@
    }
   }
  },
- "tour": 396,
+ "tour": 402,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-18T07:18:31.904Z",
+ "maj": "2026-12-18T11:24:40.778Z",
  "resume": {
-  "soirees_a_venir": 83,
-  "relues_ce_passage": 54,
+  "soirees_a_venir": 86,
+  "relues_ce_passage": 6,
   "soirees": {
    "confirmee": 20,
-   "source_illisible": 79,
+   "source_illisible": 82,
    "non_confirmee": 3,
    "corrigee": 1,
    "contredite": 1
@@ -3340,10 +3407,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "affiche": 33,
-   "billetterie": 49,
+   "affiche": 32,
+   "billetterie": 50,
    "prix": 41,
-   "heure": 8
+   "heure": 6
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -3398,6 +3465,14 @@
    ]
   },
   {
+   "nom": "Soirée étudiante High Club",
+   "jour": "2026-12-18",
+   "lieu": "High Club, Nice",
+   "manque": [
+    "billetterie"
+   ]
+  },
+  {
    "nom": "FELIX RADU",
    "jour": "2026-12-18",
    "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime",
@@ -3419,6 +3494,15 @@
    "jour": "2026-12-18",
    "lieu": "L'Antre, Nice",
    "manque": [
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Mous‑K Showcase",
+   "jour": "2026-12-18",
+   "lieu": "Naya Club Cannes, Cannes",
+   "manque": [
+    "affiche",
     "billetterie"
    ]
   },
@@ -3459,26 +3543,6 @@
    ]
   },
   {
-   "nom": "M’JIE EN FOLIE",
-   "jour": "2026-12-18",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "heure",
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Afro Experience",
-   "jour": "2026-12-18",
-   "lieu": "Boka Club, Toulon",
-   "manque": [
-    "heure",
-    "billetterie"
-   ]
-  },
-  {
    "nom": "Kids Party de Noël",
    "jour": "2026-12-18",
    "lieu": "Mama Nice, Nice",
@@ -3491,7 +3555,7 @@
   {
    "nom": "Réouverture Plage Beau Rivage",
    "jour": "2026-12-19",
-   "lieu": "107 Quai des États-Unis, Nice",
+   "lieu": "107 Quai des États‑Unis, Nice",
    "manque": [
     "prix",
     "billetterie"
@@ -3627,7 +3691,6 @@
    "manque": [
     "heure",
     "prix",
-    "affiche",
     "billetterie"
    ]
   },
@@ -3780,7 +3843,7 @@
   {
    "nom": "NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON",
    "jour": "2026-12-31",
-   "lieu": "O'Sullivans Mandelieu, Mandelieu-la-Napoule",
+   "lieu": "O'Sullivans Mandelieu, Mandelieu‑la‑Napoule",
    "manque": [
     "billetterie"
    ]
@@ -3835,6 +3898,15 @@
    ]
   },
   {
+   "nom": "NYE Trafalbar",
+   "jour": "2026-12-31",
+   "lieu": "3 Rue Barillerie, Nice",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Platurne – New Year Techno Blast",
    "jour": "2026-12-31",
    "lieu": "Gare Maritime de Cannes, Cannes",
@@ -3874,7 +3946,7 @@
   {
    "nom": "Réveillon du Nouvel An 2027 – Calypso Frejus",
    "jour": "2026-12-31",
-   "lieu": "Calypso, Fréjus",
+   "lieu": "Calypso – Fréjus-Plage, Fréjus",
    "manque": [
     "prix",
     "billetterie"
