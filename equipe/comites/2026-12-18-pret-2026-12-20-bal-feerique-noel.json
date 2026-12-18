@@ -1,0 +1,455 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-20-bal-feerique-noel",
+   "titre": "Le Bal des Fous fête Noël (27/12, Palais des Festivals)",
+   "type": "pret",
+   "variante": "2026-12-20-bal-feerique-noel",
+   "legende": "Dimanche 27 décembre, le Bal des Fous fête Noël au Palais des Festivals de Cannes.\n\nL'édition de Noël du Bal des Fous, « Le Bal Féérique de Noël », s'installe au Salon des Ambassadeurs.\n\nDimanche 27/12 · portes à 16 h, fermeture à 23 h 45\nPalais des Festivals, Cannes (entrée boulevard de la Croisette, côté Casino)\nPass 30 € pour une arrivée avant 18 h (sinon 10 € de supplément à l'entrée), 40 € à l'heure de ton choix\nEntrée seulement avec un pass ou une réservation de table\n\nBilletterie et tables : sur le site du Bal des Fous @lebaldesfous\n\nEnvoie ça à ceux avec qui tu y vas.\n\n#TeufyParty #cannes #baldesfous #cotedazur #noelcannes"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soiree n°1 (Le Bal Féérique de Noël, Le Bal des Fous) : la légende cite le compte Instagram @lebaldesfous comme lieu de billetterie et de réservation de tables, mais ce handle n'apparaît dans aucun champ de la fiche (la fiche ne donne que le site lebaldesfous.com et l'URL Wilout). Ce fait est non sourcé et le compte n'est pas vérifié : il faut le retirer ou le remplacer par le site officiel tiré de la fiche.",
+  "le": "2026-12-18T20:31:15.910Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 17,
+   "refuser": 1
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soiree n°1 (Le Bal Féérique de Noël, Le Bal des Fous) : la légende cite le compte Instagram @lebaldesfous comme lieu de billetterie et de réservation de tables, mais ce handle n'apparaît dans aucun champ de la fiche (la fiche ne donne que le site lebaldesfous.com et l'URL Wilout). Ce fait est non sourcé et le compte n'est pas vérifié : il faut le retirer ou le remplacer par le site officiel tiré de la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit le compte Instagram @lebaldesfous comme lieu de billetterie et de réservation de tables. Ce handle n'apparaît dans aucun champ de la fiche, qui ne donne que le site lebaldesfous.com et l'URL Wilout. Un fait écrit dans la légende doit venir de la fiche, donc le post ne peut pas partir en l'état.",
+   "corrections": [
+    "Retirer le handle @lebaldesfous de la légende et du tag, ou le remplacer par le site officiel tiré de la fiche (lebaldesfous.com/noel-cannes).",
+    "Ne plus citer de compte Instagram tant qu'il n'est pas vérifié et présent dans la fiche.",
+    "Reformuler le supplément de 10 € pour qu'il ne se lise pas comme un prix plein : pass 30 € avant 18 h, supplément de 10 € seulement si ce pass est utilisé après 18 h, 40 € à l'heure choisie.",
+    "Mentionner le minimum de consommation des tables, qui figure dans la fiche.",
+    "Joindre les trois visuels avec leur description (affiche officielle ou vraie photo du sujet) pour une nouvelle relecture avant publication."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Le post ne peut pas partir en l'état : la légende cite le compte Instagram @lebaldesfous comme lieu de billetterie et de réservation de tables, alors que ce handle n'apparaît dans aucun champ de la fiche (qui ne donne que lebaldesfous.com et l'URL Wilout). C'est un fait absent de la fiche et un compte non vérifié tagué, deux violations bloquantes des règles du directeur. La rédaction en chef a aussi refusé pour ce motif.",
+   "corrections": [
+    "Retirer le handle @lebaldesfous de la légende et du tag, ou le remplacer par le site officiel tiré de la fiche (lebaldesfous.com/noel-cannes).",
+    "Ne plus citer de compte Instagram tant qu'il n'est pas vérifié et présent dans la fiche.",
+    "Reformuler le supplément de 10 € pour qu'il ne se lise pas comme un prix plein : pass 30 € avant 18 h, supplément de 10 € seulement si ce pass est utilisé après 18 h, 40 € à l'heure choisie.",
+    "Mentionner le minimum de consommation des tables, qui figure dans la fiche.",
+    "Joindre les trois visuels avec leur description (affiche officielle ou vraie photo du sujet) pour une nouvelle relecture avant publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "amelioration": "Remplacer la légende par un format 'Top 3 raisons d'y aller' (1. Le lieu mythique, 2. Le prix fixe sans surprise, 3. L'ambiance féérique) et ajouter un CTA direct 'Lien en bio pour réserver ta table ou ton pass'.",
+    "arguments": [
+     "Le test des 15 000 échoue : un dimanche à 16h, c'est un événement familial ou senior, pas une cible 17-30 ans qui cherche la fête nocturne.",
+     "La légende est un pavé illisible qui viole ta règle de concision ; personne ne lit les détails horaires sur Instagram, on clique ou on scroll.",
+     "Le format 'pret' avec 3 images sans vidéo est statique et peu engageant comparé aux tops et memes qui performent mieux sur ton compte."
+    ],
+    "note": 3,
+    "risque": "Rejet massif par la cible étudiante et perte de crédibilité en publiant un événement qui ne correspond pas à l'ADN 'soirée' de Teufy.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "amelioration": "Remplacer le CTA 'Envoie ça à ceux avec qui tu y vas' par une question directe sur le format (table vs pass) pour déclencher l'engagement, et vérifier que la couverture montre l'ambiance festive réelle du Salon des Ambassadeurs plutôt qu'un simple logo.",
+    "arguments": [
+     "Le format 'pret' a historiquement une portée faible (290-700) comparé aux 'incontournables' (1305), mais l'événement est unique et daté, ce qui justifie la publication si la DA est impeccable.",
+     "L'absence de style musical sur la fiche est un risque : le Bal des Fous est souvent perçu comme un événement déguisé ou festif, il faut s'assurer que la photo reflète cette identité pour ne pas tromper l'attente des 25-30 ans.",
+     "Le prix de 30-40 € est accessible, mais le CTA actuel est faible ; il faut pousser à l'action de réservation immédiate car l'événement est le 27/12 et les places sont limitées (réservation de table obligatoire pour certains créneaux)."
+    ],
+    "note": 7,
+    "risque": "Le post pourrait être perçu comme trop institutionnel ou 'vieux jeu' par la cible 25-30 ans si la photo n'est pas assez dynamique, et le CTA est trop passif pour générer des partages.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "amelioration": "Remplacer la mention 'Pass 30 € pour une arrivée avant 18 h (sinon 10 € de supplément à l'entrée)' par 'Pass 30 € avant 18 h / 40 € après' pour éviter la confusion sur le prix final et aligner strictement avec la fiche source.",
+    "arguments": [
+     "Le post viole la règle de clarté tarifaire : la fiche indique 30 € avant 18 h et 40 € à l'heure de son choix, mais la légende mélange les deux concepts (supplément vs prix plein tarif), ce qui crée de l'ambiguïté et risque de générer des retours négatifs en DM.",
+     "Le format 'pret' avec 3 images sans vidéo est sous-performant par rapport aux 'incontournables' récents (1305 portée vs 290-700), et l'appel à l'action 'Envoie ça à ceux avec qui tu y vas' est trop générique pour un événement de niche comme le Bal des Fous.",
+     "L'absence de style musical confirmé (styles_sur_la_fiche vide) empêche de cibler une audience précise, rendant le post moins pertinent pour l'algorithme que les posts techno qui ont généré 32 partages le 04/12."
+    ],
+    "note": 6,
+    "risque": "Confusion tarifaire entraînant des plaintes clients et perte de crédibilité de l'agenda Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "amelioration": "Remplacer le titre par 'Bal Féérique de Noël au Palais des Festivals' et ajouter l'heure de fermeture (23h45) dans la première ligne de la légende pour clarifier que ce n'est pas une soirée jusqu'au bout de la nuit.",
+    "arguments": [
+     "Le format 'pret' avec 3 images est trop lourd pour un événement qui se termine à 23h45 ; le public cible (17-30 ans) cherche des soirées longues, cette offre est perçue comme un événement familial ou de jour, ce qui réduit la viralité.",
+     "L'absence totale de style musical sur la fiche est un handicap majeur : sans précision sur l'ambiance (classique, jazz, pop ?), on ne peut pas cibler les passionnés de musique, ce qui viole le test des 15 000 personnes qui cherchent une identité sonore.",
+     "La mention 'Envoie ça à ceux avec qui tu y vas' est générique ; pour un événement de prestige au Palais des Festivals, il faut un CTA plus direct vers la billetterie ou les tables, car le prix (30-40€) et la réservation de table sont les vrais freins à la conversion."
+    ],
+    "note": 6,
+    "risque": "Le post semble être une simple annonce d'information sans 'hook' émotionnel ou musical, ce qui risque de passer inaperçu dans le flux saturé de fin d'année, surtout avec une fermeture précoce qui ne correspond pas aux attentes des jeunes pour une 'soirée'.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Les infos de la légende (dimanche 27/12, portes 16 h, fermeture 23 h 45, Palais des Festivals, pass 30 € avant 18 h, 40 € ensuite, supplément de 10 €) correspondent à la fiche et à la relecture confirmée du 17/12, et aucun style absent de la fiche n'apparaît.",
+     "Le titre tient sa promesse (date, lieu, événement) et le test des 15 000 passe : une soirée de Noël au Palais des Festivals avec un vrai nom de marque, ça fait pro et ça peut donner envie.",
+     "Le compte @lebaldesfous est tagué dans la légende sans que sa vérification soit documentée, et les trois visuels ne sont pas décrits comme affiche officielle ou vraie photo : c'est le point que les règles du directeur ne laissent pas passer en l'état."
+    ],
+    "risque": "Publier avec un compte non vérifié tagué et des visuels dont on ne sait pas s'ils montrent le sujet en vrai : on expose Teufy à une règle non respectée, et une erreur de visuel ou de tag se voit tout de suite sur une soirée à 30 €.",
+    "amelioration": "Vérifier que @lebaldesfous est le compte officiel avant publication, confirmer que les trois images sont l'affiche officielle ou une vraie photo de l'édition (jamais un simple nom sur une photo d'ambiance), puis publier tel quel avec le lien de la fiche officielle en source."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le fond tient : soirée datée (dimanche 27/12, 16 h à 23 h 45), lieu précis (Palais des Festivals, Salon des Ambassadeurs), prix et conditions d'accès repris fidèlement de la fiche relue le 17/12, et aucune soirée du même type n'est repassée depuis le 4/12, donc pas de doublon.",
+     "Le test des 15 000 passe à moitié : un Noël au Palais des Festivals avec deux tarifs et une entrée conditionnée, c'est pro et ça intrigue. Mais la légende ne dit rien du genre musical et le titre ne donne ni prix ni promesse concrète, alors que la règle veut que le titre tienne sa promesse. Les chiffres récents des formats prêt montrent qu'on reste sous les 700 de portée sans accroche forte.",
+     "Le compte @lebaldesfous est tagué sans que rien ne prouve qu'il est vérifié, et les trois visuels ne sont pas décrits : si ce sont des affiches officielles en vraie photo, c'est bon ; si c'est un nom seul sur une photo d'ambiance, c'est refusé d'office."
+    ],
+    "risque": "Tag non vérifié et visuels non validés : si l'un ou l'autre ne respecte pas les règles Teufy (compte vérifié, affiche officielle, pas de nom seul sur photo), le post sort hors cadre et le directeur le retire. Second risque, plus mou : un titre sans prix ni genre fait tomber la portée au même niveau que les posts faibles du flux.",
+    "amelioration": "Vérifier le compte @lebaldesfous et s'assurer que les trois images sont l'affiche officielle ou une vraie photo de l'événement avec le titre visible, puis réécrire le titre en intégrant le prix (par exemple : Le Bal des Fous fête Noël, dimanche 27/12, pass dès 30 €, Palais des Festivals) et ajouter une ligne sur le genre si la source le confirme ; sinon garder le texte tel quel."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "amelioration": "Remplacer le CTA générique par une incitation à l'action directe : \"Réserve ta table ou ton pass avant que le Salon des Ambassadeurs soit complet, le lien est dans la bio.\" Et ajouter une image de la salle ou de l'ambiance festive réelle pour éviter l'effet catalogue froid.",
+    "arguments": [
+     "Le format 'pret' avec 3 images sans vidéo est un piège : les données récentes montrent que les posts 'pret' stagnent (290-700 de portée) sauf s'ils sont ultra-visuels. Ici, on risque de passer pour une simple fiche technique, or le Bal des Fous est une expérience immersive qui se vend par l'émotion et le visuel, pas par la liste des prix.",
+     "La mention 'Entrée seulement avec un pass ou une réservation de table' dans la légende crée une barrière psychologique immédiate. Pour un public de 17-30 ans qui scrolle vite, cela peut donner l'impression d'un événement élitiste ou complexe, alors que le prix de 30 € est très accessible. Il faut vendre l'accessibilité, pas la contrainte.",
+     "Le titre 'Le Bal des Fous fête Noël' est faible. Il manque l'urgence et le lieu iconique. 'Palais des Festivals' est un mot-clé puissant pour la Côte d'Azur, il doit être plus visible dans le titre ou la première image pour capter l'attention de ceux qui cherchent une alternative au Nouvel An standard."
+    ],
+    "note": 6,
+    "risque": "Faible engagement et impression de 'fiche administrative' plutôt que d'invitation à la fête, ce qui contredit la promesse de vitalité de Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "amelioration": "Ajouter un visuel de la fiche (affiche officielle) et reformuler le CTA pour inciter à l'enregistrement plutôt qu'au partage, car les données montrent que les partages sont quasi nuls sur les formats 'pret' récents.",
+    "arguments": [
+     "Le CTA 'Envoie ça' est inefficace : les 3 derniers posts 'pret' ont généré 0 à 1 partage, alors que les formats 'incontournables' génèrent des partages massifs (32 sur le post du 04/12).",
+     "Le post est trop long et dense pour un format 'pret' (prêt à poster) ; les utilisateurs ne lisent pas les détails de prix complexes (30€ vs 40€) dans un feed, ils enregistrent ou scrollent.",
+     "Le titre manque de punch et ne respecte pas la règle de la vitalité : 'Le Bal des Fous fête Noël' est descriptif, pas engageant, et ne donne pas envie de cliquer immédiatement."
+    ],
+    "note": 4.5,
+    "risque": "Faible engagement (portée < 300) et aucun enregistrement, car le format est trop informatif et le CTA est mal calibré par rapport aux performances passées.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "amelioration": "Ajouter une ligne en gras sur la 2e image : 'ATTENTION : Pas de pass = Pas d'entrée. Réservation table ou pass obligatoire.'",
+    "arguments": [
+     "Le format 'pret' est mort : les 3 derniers posts de ce type ont eu 0 enregistrement et moins de 300 de portée, alors que la cible 17-30 ans ne scrolle pas pour lire des horaires de fermeture.",
+     "Le prix à 40 € et l'obligation de réservation table créent une barrière à l'entrée qui tue le partage organique ; on ne tague pas un pote pour lui dire 'il faut payer 40 balles pour entrer', on le fait pour une vibe, pas pour un contrat.",
+     "La mention 'Palais des Festivals' attire les touristes et les 40 ans+, pas la cible Teufy ; il faut cadrer sur l'expérience 'fête de Noël' et le lieu exact (Salon des Ambassadeurs) pour éviter le no-show."
+    ],
+    "note": 4,
+    "risque": "Risque de non-publication par le directeur pour 'grille triste' ou manque de dynamisme, car le visuel est probablement une affiche statique sans hook visuel fort, et le texte est trop administratif.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Les faits (date, heure, lieu, prix, fin) collent à la fiche relue le 17/12 par Yanis Boudjema, et aucun style n'est inventé : le champ styles est vide et la légende n'en cite aucun, ce qui respecte la règle. Pas d'emoji, pas de fausse rareté, pas d'alcool mis en avant, pas de collaboration demandée, et l'événement n'a pas été repris dans les 10 derniers jours.",
+     "Le texte est une fiche administrative : trois blocs d'infos, un seul hook faible (« Envoie ça à ceux avec qui tu y vas »), aucun angle POV, coulisses ou humour, alors que c'est ce qui marche chez nous. Les résultats récents le confirment : les posts guide et incontournables font mieux que le pret sans accroche (290 de portée pour La Grande Vadrouille contre 1305 pour La techno en décembre).",
+     "Le titre tient la promesse de période et de lieu mais ne dit ni genre ni prix, alors que la règle demande que le post tienne sa promesse sur ces trois points. Au test des 15 000, le message passe, mais il ne donne pas envie au premier coup d'œil."
+    ],
+    "risque": "Les visuels ne sont pas décrits : si les trois images ne sont pas l'affiche officielle ou une vraie photo de l'édition, la règle du sujet montré en vrai est violée, et le compte @lebaldesfous n'est pas confirmé comme vérifié avant tag.",
+    "amelioration": "Mettre l'affiche officielle en slide 1 (vérifier qu'elle est bien tirée de la source), ajouter le prix dans le titre (par exemple Le Bal des Fous fête Noël dès 30 € le 27/12 au Palais des Festivals), ouvrir la légende sur un POV ou une phrase de coulisses en une ligne, puis garder les infos pratiques en liste courte, et vérifier le compte @lebaldesfous avant publication."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le contenu tient la fiche : date (dimanche 27 décembre), heure (16 h à 23 h 45), lieu (Palais des Festivals, Salon des Ambassadeurs) et prix (pass 30 €, 40 € à l'heure de son choix, supplément de 10 €) correspondent à la source, et la relecture de Yanis est confirmée le 17/12. Pas d'alcool mis en avant, pas de fausse rareté, pas de collaboration demandée, pas d'emoji dans le texte.",
+     "Le test des 15 000 passe à moitié. Un Bal des Fous à Noël au Palais des Festivals, c'est pro et ça donne envie, mais la légende est un bloc d'infos logistiques sans accroche : pour un jeune de 17 à 30 ans, rien ne dit pourquoi y aller plutôt qu'ailleurs. Le titre fait le job, le corps du texte non.",
+     "Le post est propre sur la promesse (période, lieu, prix) et n'a pas été publié depuis une autre variante, donc pas de répétition avant 10 jours. Mais la mention @lebaldesfous n'apparaît dans aucune source vérifiée de la fiche, et les 3 visuels ne sont pas décrits : je ne valide pas sans voir l'affiche officielle."
+    ],
+    "risque": "Publier avec un compte @lebaldesfous non vérifié ou une affiche qui n'est pas la vraie affiche de l'événement viole la règle des comptes vérifiés et du sujet montré en vrai. Et la formulation du supplément (sinon 10 € de supplément à l'entrée) peut être lue comme un prix pour tout le monde alors que la fiche ne vise que le pass avant 18 h utilisé après 18 h.",
+    "amelioration": "Vérifier le compte @lebaldesfous sur lebaldesfous.com/noel-cannes et ne le taguer que s'il est confirmé, sinon citer le nom sans tag. Mettre en visuel 1 l'affiche officielle réelle, pas un nom sur une photo d'ambiance. Reformuler le prix : 30 € pour un pass pris avant 18 h, avec 10 € de supplément si on arrive après 18 h ; 40 € pour une entrée à l'heure de son choix. Ajouter une accroche de vrai débat ou de coulisse dans la première ligne, par exemple pourquoi un bal de Noël au Palais, et garder la DA crème et corail sans emoji."
+   },
+   {
+    "id": "wassim-haddad",
+    "nom": "Wassim Haddad",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations du texte (dimanche 27 décembre, portes à 16 h, fermeture à 23 h 45, Palais des Festivals, Salon des Ambassadeurs, pass 30 € avant 18 h, 40 € ensuite) correspondent à la fiche et à la relecture confirmée du 17/12, et aucun style musical absent de la fiche n'apparaît.",
+     "Le post respecte les règles de forme : pas d'emoji, pas d'alcool mis en avant, pas de fausse rareté, pas de demande de collaboration.",
+     "Le test des 15 000 tient à peu près : le titre dit la date et le lieu, et « Envoie ça à ceux avec qui tu y vas » donne une raison de partager, mais le texte reste un peu administratif, avec trop de conditions d'accès et de tarifs pour un feed."
+    ],
+    "risque": "Trois images sont annoncées sans que rien ne prouve qu'il s'agit de l'affiche officielle ou d'une vraie photo du sujet, et le tag @lebaldesfous n'est pas vérifié. Sans cela, on risque une image d'ambiance sans lien avec l'événement ou un tag vers un compte non vérifié, ce qui contrevient aux règles de Teufy.",
+    "amelioration": "Avant publication, vérifier que la première image est l'affiche officielle du Bal Féérique de Noël et que les deux autres sont de vraies photos de l'événement, puis confirmer que @lebaldesfous est bien le compte officiel. Ajouter aussi la mention du minimum de consommation pour les tables, présent dans la fiche, pour éviter une attente trompeuse sur le prix."
+   },
+   {
+    "id": "moussa-ba",
+    "nom": "Moussa Ba",
+    "pole": "app",
+    "poste": "Expert notifications",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post tient les infos de la fiche (dimanche 27/12, portes 16 h, fermeture 23 h 45, Salon des Ambassadeurs, pass 30 € avant 18 h, 40 € ensuite) et la relecture de Yanis est confirmée, donc rien d'inventé. Le test des 15 000 passe : un Bal des Fous de Noël au Palais, ça fait pro et ça donne envie.",
+     "La légende est trop floue sur le prix : « Pass 30 € pour une arrivée avant 18 h (sinon 10 € de supplément à l'entrée) » se lit mal. Un jeune de 19 ans va croire qu'il paie 40 € dans tous les cas. Il faut écrire noir sur blanc que le supplément de 10 € s'applique à un pass avant 18 h utilisé après 18 h. Et la fiche parle de tables avec minimum de consommation, ce qui n'apparaît pas du tout : ça touche à l'alcool, donc à surveiller.",
+     "Le tag @lebaldesfous n'est pas vérifié dans les données que j'ai, et je n'ai aucune trace de visuel officiel validé pour ces 3 images. Ça ne passe pas la règle des comptes vérifiés ni celle du sujet montré en vrai. Sans ça, on ne publie pas, même si le contenu est propre."
+    ],
+    "risque": "Publier avec un tag non vérifié et des visuels dont on n'est pas sûrs : risque de rupture de la règle de Teufy, et une erreur de prix dans la légende qui fait des commentaires agressifs et une mauvaise image pour un événement payant.",
+    "amelioration": "Vérifier le compte @lebaldesfous et utiliser les vraies affiches officielles pour les 3 images, puis reformuler le prix en une ligne claire : « Pass 30 € si tu arrives avant 18 h, 40 € à l'heure de ton choix. Un pass pris avant 18 h et utilisé après coûte 10 € de plus. » Ajouter une mention des tables avec minimum de consommation si on la garde, et laisser le titre tel quel."
+   },
+   {
+    "id": "assia-chevalier",
+    "nom": "Assia Chevalier",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Date, heure, lieu et prix collent à la fiche (dimanche 27/12, portes 16 h, fermeture 23 h 45, pass 30 € avant 18 h, 40 € ensuite) et la relecture de Yanis est confirmée : on ne peut pas nous reprocher une info inventée. Aucun style n'apparaît, ce qui est juste puisque la fiche n'en donne aucun.",
+     "Le format tient la promesse du titre (période, lieu) et le texte reste sobre, sans emoji, sans fausse rareté ni appel à collaboration. Ça passe le test des 15 000 : une soirée de Noël au Palais des Festivals a de la gueule, et le sujet est nommé clairement.",
+     "Les résultats récents des posts « pret » sont faibles (290 et 700 de portée, 0 enregistrement pour la plupart). Ce post a un vrai potentiel de dernière minute, mais il doit être plus incisif pour sortir du lot, sans sacrifier la rigueur."
+    ],
+    "risque": "Le compte @lebaldesfous est tagué dans la légende sans que sa vérification soit établie dans la fiche, ce qui viole la règle des comptes vérifiés. La mention « tables avec minimum de consommation », présente dans la fiche, est absente du post : on vend une réservation de table sans dire qu'il y a une obligation de dépense, à côté d'une règle qui interdit de mettre l'alcool en avant. Si les visuels ne montrent pas l'affiche officielle, on tombe dans le nom seul sur une photo d'ambiance.",
+    "amelioration": ""
+   },
+   {
+    "id": "leila-romano",
+    "nom": "Leïla Romano",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 7,
+    "verdict": "corriger",
+    "arguments": [
+     "Les infos de la légende (date 27/12, portes 16 h, fermeture 23 h 45, Palais des Festivals, pass 30 € avant 18 h, 40 € ensuite, supplément de 10 €) correspondent à la fiche et à la relecture confirmée du 17/12, et aucun style musical n'est inventé.",
+     "Le post passe le test des 15 000 : une soirée de Noël au Palais des Festivals avec pass et tables a un côté pro et désirable, et la formule « Envoie ça à ceux avec qui tu y vas » est propre, sans demande de collaboration ni fausse rareté.",
+     "Il n'y a ni emoji, ni alcool mis en avant, ni « plus que X places », et la soirée n'a pas été publiée récemment (aucun repost dans les 10 jours dans les résultats), donc les règles de forme et de répétition sont respectées."
+    ],
+    "risque": "Le compte @lebaldesfous est cité dans la légende sans que son statut vérifié soit établi, ce qui enfreint la règle des comptes vérifiés tagués. Les trois visuels ne sont pas décrits : si ce ne sont pas l'affiche officielle ou une vraie photo de l'événement, on tombe dans le nom seul sur une photo d'ambiance. Enfin, la fiche indique des styles confirmés par la source mais aucun style listé : on ne doit rien ajouter, mais il faut le savoir avant de vendre la soirée comme techno ou autre.",
+    "amelioration": "Vérifier que @lebaldesfous est bien le compte officiel et le taguer seulement s'il est vérifié (sinon citer « Le Bal des Fous » sans @). Utiliser pour les 3 images l'affiche officielle du Bal Féérique de Noël et une vraie photo de la salle Ambassadeurs, avec la date et le lieu lisibles, sans emoji ni nom seul. Ajouter dans la légende le lien sources_officielles (lebaldesfous.com/noel-cannes) et garder le format sur la grille crème et corail."
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les informations clés (dimanche 27 décembre, 16 h à 23 h 45, Palais des Festivals Salon des Ambassadeurs, pass 30 € avant 18 h, 40 € à l'heure choisie) correspondent à la fiche et à la relecture confirmée du 17/12, donc la règle d'aucune information inventée est respectée.",
+     "Le titre tient sa promesse (date, lieu, événement) et la légende explique clairement la condition d'entrée : pass ou réservation de table, avec le supplément de 10 € pour un pass avant 18 h utilisé après 18 h. Le post est pragmatique, sans fausse rareté, sans emoji et sans alcool mis en avant.",
+     "Il manque une preuve visuelle : rien ne garantit que les 3 visuels montrent la vraie affiche officielle du Bal Féérique de Noël, et le tag @lebaldesfous n'est pas vérifié comme compte officiel. Les résultats récents du format prêt sont faibles (700 de portée et 0 enregistrement sur le reel du 05/12), ce qui ne plaide pas pour le publier tel quel."
+    ],
+    "risque": "Publier un tag non vérifié et des tables présentées sans leur minimum de consommation peut créer une promesse incomplète sur le prix réel, avec des retours négatifs des abonnés et un visuel qui ne montre pas le vrai sujet.",
+    "amelioration": "Vérifier que @lebaldesfous est bien le compte officiel avant de le tagger, ajouter dans la légende « tables avec minimum de consommation, détails sur la fiche », et remplacer au moins une des 3 images par la vraie affiche officielle de l'édition de Noël. Garder le reste du post, qui est propre, et relire les prix contre la source avant mise en ligne."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le texte est solide : date, heure, lieu, prix et conditions d'entrée (pass 30 € avant 18 h, 40 € à l'heure choisie, supplément de 10 €) reprennent fidèlement la fiche et le relecteur a confirmé date, heure et lieu le 17/12. Le titre tient sa promesse (27/12, Palais des Festivals) et aucune fausse rareté ni alcool n'est mis en avant.",
+     "Je ne peux pas juger les 3 visuels : le post arrive sans fichiers ni description. Or c'est là que la soirée se vend. Sur un flux qui doit ressembler à Shotgun ou Dice, un visuel sans vraie affiche officielle ou sans lumière de fête ferait une grille terne, et je ne valide pas ça à l'aveugle.",
+     "Le compte @lebaldesfous apparaît dans la légende sans que son statut vérifié soit documenté. La règle impose de ne taguer que des comptes vérifiés, donc on ne tague pas tant que ce point n'est pas réglé. La fiche ne mentionne pas non plus de style musical, ce qui est correct, mais aucun genre ne doit être ajouté par la légende."
+    ],
+    "risque": "Publier avec des visuels non vérifiés (ou une affiche qui n'est pas la version officielle) et un tag non validé : la soirée tombe sur 15 000 jeunes sans image forte et sans preuve que le compte cité est le bon, ce qui affaiblit la confiance et la portée d'une annonce qui est pourtant pertinente.",
+    "amelioration": "Avant publication : faire valider par le relecteur que @lebaldesfous est bien le compte officiel vérifié (sinon retirer le tag et garder le lien du site officiel), joindre la vraie affiche officielle de la soirée comme première image avec les mentions date, lieu et prix lisibles, et vérifier que les 3 visuels sont en crème, corail ou vraie photo et sans emoji. Si la première image reste sombre, la remplacer par la vraie affiche avant de la pousser dans la grille."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les donnees du post sont coherentes avec la fiche : date dimanche 27 decembre, portes a 16 h, fermeture a 23 h 45, lieu Palais des Festivals (Salon des Ambassadeurs), pass a 30 euros avant 18 h et 40 euros a l'heure choisie, supplement de 10 euros. Le titre tient la promesse de periode et de prix, et aucun style musical n'est invente puisque la fiche n'en mentionne aucun.",
+     "Les visuels ne sont pas joints a la soumission : je ne peux donc pas juger leur lisibilite, la DA du flux ni leur rendu. Sans vraie affiche officielle ni photo reelle montrant le sujet, je ne valide pas la couverture pour la grille, qui doit donner envie de sortir avec des couleurs et une lumiere vraies.",
+     "Le texte omet le minimum de consommation applique aux tables, pourtant mentionne dans la fiche. Sur un public de 17 a 30 ans, cette omission peut frustrer a l'arrivee et nuit a la transparence du post face au test des 15 000 personnes."
+    ],
+    "risque": "Le compte @lebaldesfous est tague alors que son statut de compte verifie n'est pas etabli, ce qui enfreint la regle de Teufy. Le post risque aussi de publier sans visuels valides et sans la precision sur le minimum de consommation des tables.",
+    "amelioration": "Verifier que @lebaldesfous est un compte officiel verifie avant de le tagguer, sinon le retirer. Fournir trois visuels avec la vraie affiche officielle du Bal Feerique de Noel et une photo reelle de l'ambiance, dans les couleurs creme et corail de la grille. Ajouter une phrase sur le minimum de consommation des tables, puis republier."
+   }
+  ],
+  "debat": [
+   {
+    "id": "solene-aubert",
+    "repond_a": "samy-camara",
+    "argument": "Samy dit que le test passe à moitié, je réponds que il échoue sur l'horaire. Un dimanche à 16 h, la cible 17-30 ans est au travail ou chez ses parents, et une fermeture à 23 h 45 ne ressemble pas à une soirée. Je maintiens refuser tant que le titre ne parle pas de la vraie fête.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "melissa-mercier",
+    "argument": "Melissa a raison sur le CTA mou, mais je ne suivrai pas l'idée de places limitées : la fiche ne le dit nulle part et on ne met pas de fausse rareté. Je corrige le CTA vers la billetterie et j'ajoute le minimum de consommation des tables. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "moussa-ba",
+    "argument": "Moussa a raison : le mot supplément brouille le tarif. Je réécris la règle exacte, pass 30 € avant 18 h, supplément de 10 € seulement si ce pass est utilisé après 18 h, et 40 € à l'heure choisie. Corriger, et je demande la relecture du tarif avant publication.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ayoub-blanc",
+    "repond_a": "solene-aubert",
+    "argument": "Solène dit qu'un dimanche à 16 h est familial. Je ne suis pas d'accord : le 27 décembre est un jour de congé pour les 17-30 ans, et la fiche parle bien de soirée de Noël avec tables. Je retiens quand même son point sur le CTA. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le minimum de consommation, il est dans la fiche et on ne peut pas le cacher. Je l'intègre dans la légende sans le mettre en avant. Le tag @lebaldesfous reste bloqué tant que la vérification n'est pas documentée. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "solene-aubert",
+    "argument": "Solène dit que 16 h tue la cible, mais la donnée ne dit pas ça : le post vend un Noël au Palais des Festivals, pas une soirée de jour. Je demande quand même que la date et l'horaire soient visibles dès le titre. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya dit que le Palais attire les touristes et les 40 ans et plus. Je ne suis pas d'accord : le lieu iconique de la Côte est justement ce que les 20-30 ans veulent voir sur leur feed. Il faut le mettre plus haut dans le titre. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "assia-lambert",
+    "argument": "Assia dit que l'événement unique suffit à justifier la publication. Unique ne suffit pas : le titre doit porter un prix ou un genre, et la fiche ne donne aucun genre. Je veux un titre qui tienne sa promesse. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "louna-pereira",
+    "argument": "Louna a raison sur la barrière psychologique, mais le problème vient surtout de la lecture administrative des conditions. Je ne parle pas de vendre moins cher, je parle de rendre la phrase de pass plus simple. Le format pret n'est pas mort pour autant : 290 à 700 de portée, ce n'est pas zéro. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan a raison sur la formulation du supplément, et c'est le point qui peut créer des plaintes. Je valide la correction du tarif, mais je refuse toute publication tant que les trois visuels ne sont pas vérifiés comme affiche officielle. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "ayoub-blanc",
+    "argument": "Ayoub critique la fermeture à 23 h 45. Je réponds que c'est la fiche : on ne l'invente pas et on ne la change pas. Il faut l'assumer dans le texte, en parlant de la soirée complète de 16 h à 23 h 45. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "wassim-haddad",
+    "repond_a": "moussa-ba",
+    "argument": "Moussa a trouvé le minimum de consommation absent de la légende. C'est vrai, la fiche le mentionne et le post doit le dire. Je demande aussi que le texte soit allégé des conditions les plus lourdes. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "moussa-ba",
+    "repond_a": "assia-chevalier",
+    "argument": "Assia Chevalier a bien vu le minimum de consommation, je l'avais relevé aussi. Pour rester dans la règle, on l'écrit de façon factuelle sans mettre l'alcool en avant. Le tag non vérifié reste un blocage. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-chevalier",
+    "repond_a": "leila-romano",
+    "argument": "Leïla a raison : la fiche confirme des styles mais n'en liste aucun. On ne doit rien ajouter, donc on vend la soirée sur le lieu, la date et le format pass. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-romano",
+    "repond_a": "raphael-benali",
+    "argument": "Raphaël pointe les tables présentées sans minimum de consommation. Je note le point, il faut corriger la légende avant tout. Mes autres remarques restent les mêmes : pas de tag non vérifié, pas de visuel non décrit. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "raphael-benali",
+    "repond_a": "noah-perrin",
+    "argument": "Noah veut voir les visuels, je suis d'accord avec lui. Sans fichiers, on ne peut pas dire si les trois images montrent la vraie affiche ou une photo d'ambiance. Je demande les fichiers avant tout nouveau passage en validation. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux dit que les visuels ne sont pas joints, je confirme. Une grille de Noël au Palais doit montrer une vraie lumière de fête, sinon elle est terne. Je ne valide rien à l'aveugle. Corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison : le tag @lebaldesfous n'est pas documenté comme compte vérifié. Tant que ce n'est pas réglé, le post ne peut pas partir, même si les infos de la fiche sont propres. Corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "solene-aubert",
+    "assia-lambert",
+    "agathe-dupuis",
+    "ayoub-blanc",
+    "loic-guerin",
+    "samy-camara",
+    "louna-pereira",
+    "melissa-mercier",
+    "inaya-ricci",
+    "nina-amrani",
+    "dylan-barbier",
+    "wassim-haddad",
+    "moussa-ba",
+    "assia-chevalier",
+    "leila-romano",
+    "raphael-benali"
+   ]
+  }
+ }
+]
