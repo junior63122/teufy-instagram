@@ -2939,6 +2939,10 @@ export function finAffichage(s = {}) {
 // (celles du premier écran de l'agenda) ; les pages de ville, de style et de sélection gardent 25.
 export const LD_ACCUEIL = 10;
 const jsonld = (soirees, lang, n = 25) => soirees.slice(0, n).map((s) => jsonEvent(s, lang, lieuDe(s, LIEUX_TOUS)));
+// Contrôle du 18/12/2026 (Ce soir à 442 Ko pour un budget de 420 Ko, dont 28 Ko de JSON-LD : 23 Event complets) : la page
+// « Ce soir » est une page de liste ; elle donne à Google la liste des fiches (ItemList, schéma des pages de synthèse), et
+// chaque fiche de soirée garde son Event complet.
+export const ldListe = (soirees, lang, n = 25) => ({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: soirees.slice(0, n).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${URL_SITE}${pre(lang)}soiree/${s.id}/` })) });
 const fil = (lang, liste) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: liste.map(([nom, c], i) => ({ '@type': 'ListItem', position: i + 1, name: nom, item: `${URL_SITE}${pre(lang)}${c}` })) });
 
 // Périmètre du nombre de soirées affiché (accueil et « Qui sommes-nous ») : un seul calcul (soirées de la Côte d'Azur et du
@@ -5251,7 +5255,7 @@ ${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien comme
   });
   const corpsFaq = `${corps}\n${blocFaq(tr('Ce soir : <em>vos questions</em>'), faqSoir)}`;
   return gabarit({ lang, t, titre: tr("Où sortir ce soir sur la Côte d'Azur : soirées et boîtes ouvertes · Teufy"), description: tr("On fait quoi ce soir ? Toutes les soirées de ce soir à Nice, Cannes, Monaco, Antibes et dans le Var, les boîtes de nuit et bars ouverts maintenant, où manger après la boîte, près de toi."), chemin, base, corps: corpsFaq, compte, maj,
-    ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [tr('Ce soir'), chemin]]), ...jsonld(soir, lang), ldFaq(faqSoir)] });
+    ld: [...ldOrganisation(T, compte, t, lang), fil(lang, [['Teufy', ''], [tr('Ce soir'), chemin]]), ...(soir.length ? [ldListe(soir, lang)] : []), ldFaq(faqSoir)] });
 }
 
 // Panel tour 22 (jeunes, curieux : /clubs-bars/ 28 700 px et 5 300 éléments sur téléphone) : au premier rendu, les villes dont
