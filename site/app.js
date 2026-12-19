@@ -3488,7 +3488,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       attente = false;
       const y = scrollY, d = y - dernierY;
       if (Math.abs(d) > 6) { versLeBas = d > 0; dernierY = y; }
-      majFlottant(); if (haut) haut.hidden = y < Math.max(900, innerHeight * 1.5);
+      majFlottant(); if (haut) haut.hidden = mobile.matches || y < Math.max(900, innerHeight * 1.5);
       document.documentElement.classList.toggle('defile-bas', versLeBas && y > 300);
       // Barre d'onglets : cachée en descendant (lecture), revient en remontant ou en bas de page.
       const enBas = innerHeight + y >= document.documentElement.scrollHeight - 40;

@@ -9,7 +9,7 @@
 // Résultat mis en cache dans evenements-web.json (rafraîchi tous les N jours).
 import * as LLM from './llm.mjs';
 import { dateParis, heureAbsente, parisToUtc } from './dates.mjs';
-import { lienInvente, titreGenerique, champSansSource } from './filtre-agenda.mjs';
+import { lienInvente, titreGenerique, champSansSource, prixBilletterieDabord } from './filtre-agenda.mjs';
 import { cleLieu } from './comptes.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
@@ -446,6 +446,7 @@ export function fusionner(liste) {
     // Prix laissé vide par l'équipe : les billetteries de l'autre source restent en lien, sans leur prix (jamais « dès X € »).
     const offresAutre = [...(autre.offres || []), ...offresDe([autre])].map((o) => (champSansSource('price', garde, autre) ? { ...o, prix: null, price: null } : o));
     garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...offresAutre]);
+    prixBilletterieDabord(garde, autre); // comité, 19/12/2026 : le prix de la billetterie (frais compris) l'emporte
     if (garde.source_site !== autre.source_site) garde.sources_sites = [...new Set([...(garde.sources_sites || [garde.source_site]), autre.source_site])];
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le
     // site) : son nom et son affiche l'emportent, le reste (heure, prix, billetterie) est complété par l'autre source.

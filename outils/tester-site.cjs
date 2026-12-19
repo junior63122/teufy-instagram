@@ -372,6 +372,12 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
     await p.evaluate(() => scrollTo(0, 4000)); await p.waitForTimeout(400); await p.evaluate(() => scrollBy(0, -150)); await p.waitForTimeout(500);
     for (let i = 0; i < 6 && !(await p.locator('.haut').isVisible()); i++) { await p.evaluate(() => scrollBy(0, -120)); await p.waitForTimeout(400); } // WebKit mobile en CI : défilement plus lent
     const telephone = (p.viewportSize()?.width || 1000) < 760; // bouton masqué exprès sur téléphone (barre d'onglets en bas)
+    if (telephone) { // Comité, 19/12/2026 : sur téléphone, un appui sur l'onglet actif (« Ce soir » sur Ce soir) remonte en haut, sans recharger.
+      await p.goto(B + 'ce-soir/', { waitUntil: 'load' }); await p.waitForTimeout(600);
+      await p.evaluate(() => { window.__memePage = 1; scrollTo(0, 3000); }); await p.waitForTimeout(500);
+      await p.locator('.tete-soir').first().click(); for (let i = 0; i < 15 && (await p.evaluate(() => scrollY)) >= 50; i++) await p.waitForTimeout(200);
+      ok(await p.evaluate(() => scrollY < 50 && window.__memePage === 1), `${nom} : l'onglet actif « Ce soir » ne remonte pas en haut (ou recharge la page)`);
+    }
     if (telephone) ok(!(await p.locator('.haut').isVisible()), `${nom} : « Haut de page » visible sur téléphone alors qu'il est masqué exprès`); else if (await p.locator('.haut').isVisible()) { await p.locator('.haut').click(); await p.waitForTimeout(2500); ok(await p.evaluate(() => scrollY) < 50, `${nom} : « Haut de page » ne remonte pas`); } else echecs.push(`${nom} : bouton « Haut de page » absent`);
 
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }

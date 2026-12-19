@@ -5,7 +5,7 @@ import { extractEvents, dedupe, keyOf } from './extract.mjs';
 import { fusionner, villeOccitanie, citeVille, VILLES_FRANCE, PAS_SOIREE, EST_SOIREE } from './recherche.mjs';
 import { dateParis } from './dates.mjs';
 import { genresListBrut as genresList } from './genres.mjs'; // tri des soirées (pas l'affichage)
-import { pasUneSoireeTeufy } from './filtre-agenda.mjs';
+import { pasUneSoireeTeufy, BILLETTERIES } from './filtre-agenda.mjs';
 
 // 08/12/2026 : robot annoncé honnêtement (avant : faux navigateur Chrome). Les billetteries qui acceptent les robots répondent
 // pareil ; celles qui les refusent (Shotgun, Eventbrite depuis les serveurs de GitHub) ne sont pas contournées.
@@ -259,6 +259,13 @@ export async function enrich(events, { max = 25, debugDir } = {}) {
       if (m) {
         for (const f of ['image', 'venue', 'city', 'address', 'description', 'popularite']) if (!e[f] && m[f]) e[f] = m[f];
         if (e.price == null && m.price != null) e.price = m.price;
+        // Comité, 19/12/2026 (« prix-frais-compris ») : la page lue est la billetterie officielle de la soirée (même soirée, même
+        // jour) : son prix, frais compris, remplace celui de la recherche web ou du texte de l'organisateur.
+        else if (m.price > 0 && e.price !== m.price && !e.manuel && BILLETTERIES.test(e.url) && (keyOf(m) === keyOf(e) || m.start?.slice(0, 10) === e.start?.slice(0, 10))) {
+          if (typeof e.price === 'number') e._prix_organisateur = e.price;
+          e.price = m.price;
+          if (Array.isArray(e.offres)) e.offres = e.offres.map((o) => (o?.url === e.url ? { ...o, prix: m.price } : o));
+        }
         if (m.tags?.length) e.tags = [...new Set([...(e.tags || []), ...m.tags])];
       }
       // Pas d'affiche dans les données : image de partage de la page (og:image), souvent l'affiche.

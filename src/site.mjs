@@ -2995,6 +2995,18 @@ const jsonld = (soirees, lang, n = 25) => soirees.slice(0, n).map((s) => jsonEve
 // « Ce soir » est une page de liste ; elle donne à Google la liste des fiches (ItemList, schéma des pages de synthèse), et
 // chaque fiche de soirée garde son Event complet.
 export const ldListe = (soirees, lang, n = 25) => ({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: soirees.slice(0, n).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${URL_SITE}${pre(lang)}soiree/${s.id}/` })) });
+// Comité, 19/12/2026 (« fil-ariane-listes ») : les pages de liste qui déclarent un fil d'Ariane (BreadcrumbList) l'affichent aussi,
+// sobre, avec le composant des fiches (classe « ariane ») : mêmes libellés et mêmes liens que les données structurées (Google demande
+// que le balisage reflète le contenu visible). Les fiches (soirée, club, actu) ont déjà le leur : rien n'est ajouté.
+const LIB_ARIANE = { fr: "Fil d'Ariane", en: 'Breadcrumb', it: 'Percorso di navigazione', es: 'Ruta de navegación', zh: '导航路径', ar: 'مسار التنقل' };
+export function arianeVisible({ ld = [], corps = '', base = '', lang = 'fr' }) {
+  if (/<nav class="ariane[\s"]/.test(corps)) return '';
+  const f = ld.find((x) => x && x['@type'] === 'BreadcrumbList'), l = f?.itemListElement || [];
+  if (l.length < 2) return '';
+  const href = (u) => (String(u).startsWith(URL_SITE) ? `${base}${String(u).slice(URL_SITE.length)}` : '');
+  const morceaux = l.map((x, i) => (i === l.length - 1 ? `<span aria-current="page">${esc(x.name)}</span>` : `<a href="${esc(href(x.item))}">${esc(x.name)}</a>`));
+  return `<nav class="ariane ariane-liste" aria-label="${esc(LIB_ARIANE[lang] || LIB_ARIANE.fr)}">${morceaux.join(' <i aria-hidden="true">›</i> ')}</nav>\n`;
+}
 const fil = (lang, liste) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: liste.map(([nom, c], i) => ({ '@type': 'ListItem', position: i + 1, name: nom, item: `${URL_SITE}${pre(lang)}${c}` })) });
 
 // Périmètre du nombre de soirées affiché (accueil et « Qui sommes-nous ») : un seul calcul (soirées de la Côte d'Azur et du
@@ -3239,7 +3251,7 @@ ${ld.length ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/
 ${coucheRecherche({ t, lang, accueil })}
 <a class="saut" href="#contenu">${esc(t.contenu)}</a>${corps.includes('id="liste-soirees"') ? `<a class="saut saut-soirees" href="#liste-soirees">${esc(SAUT_SOIREES[lang] || SAUT_SOIREES.fr)}</a>` : ''}
 <header class="barre">
-  <a class="marque" href="${accueil || './'}" aria-label="Teufy"><img src="${base}site/img/logo-96.webp" alt="Teufy" width="39" height="32"></a>
+  <a class="marque" href="${chemin === '' ? '#top' : accueil || './'}"${chemin === '' ? ' aria-current="page"' : ''} aria-label="Teufy"><img src="${base}site/img/logo-96.webp" alt="Teufy" width="39" height="32"></a>
   <div class="barre-droite">
     ${(() => { // Ordinateur : « Pros » et « Teufy » dans la barre du haut, à part des rubriques pour sortir.
       const G = Object.fromEntries(groupesNav({ t, lang, SA }).map((g) => [g[0], g]));
@@ -3249,7 +3261,9 @@ ${coucheRecherche({ t, lang, accueil })}
     <a class="loupe" href="${agendaIci ? '' : accueil}#recherche" aria-label="${esc(t.rechercher)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
     ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ic = (k) => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO_ONGLET[k]}</svg>`;
       // Téléphone : plus de barre d'onglets en bas (effet « appli web ») ; les raccourcis passent dans l'en-tête.
-      return `<a class="tete-soir seul-mobile" href="${accueil}ce-soir/"${chemin === 'ce-soir/' ? ' aria-current="page"' : ''}><i class="point"></i>${esc(t.js.ceSoir)}</a><a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#recherche" data-chercher aria-label="${esc(L.chercher)}">${ic('chercher')}</a><a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#favoris" data-favoris aria-label="${esc(L.favoris)}">${ic('favoris')}<b class="nb-fav" hidden></b></a><a class="tete-btn seul-mobile" href="#menu" data-menu aria-haspopup="dialog" aria-controls="menu" aria-label="${esc(L.menu)}">${ic('menu')}<b class="nb-fav nb-actus" hidden></b></a>`; })()}
+      // Comité, 19/12/2026 (« bouton-haut-telephone ») : l'onglet de la page en cours (« Ce soir » sur Ce soir, logo sur l'agenda) mène à
+      // « #top » : un appui remonte en haut de la page, sans la recharger ni perdre les filtres (doux sauf mouvement réduit, sans script).
+      return `${chemin === 'ce-soir/' ? `<a class="tete-soir seul-mobile" href="#top" aria-current="page"><i class="point"></i>${esc(t.js.ceSoir)}</a>` : `<a class="tete-soir seul-mobile" href="${accueil}ce-soir/"><i class="point"></i>${esc(t.js.ceSoir)}</a>`}<a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#recherche" data-chercher aria-label="${esc(L.chercher)}">${ic('chercher')}</a><a class="tete-btn seul-mobile" href="${agendaIci ? '' : accueil}#favoris" data-favoris aria-label="${esc(L.favoris)}">${ic('favoris')}<b class="nb-fav" hidden></b></a><a class="tete-btn seul-mobile" href="#menu" data-menu aria-haspopup="dialog" aria-controls="menu" aria-label="${esc(L.menu)}">${ic('menu')}<b class="nb-fav nb-actus" hidden></b></a>`; })()}
     <details class="langues"><summary><span class="vh">${esc(t.langue)} : </span>${lang.toUpperCase()}</summary><div>${LANGUES.map((l) => `<a href="${base}${pre(l)}${chemin}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(TXT[l].nom)}</a>`).join('')}</div></details>
     <a class="ig" href="https://www.instagram.com/${esc(handle)}/" target="_blank" rel="noopener" aria-label="Instagram ${esc(compte)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
   </div>
@@ -3269,7 +3283,7 @@ ${(() => { // 09/12/2026 (panel tour 8, axe « region ») : bandeau dans un rep�
     // une seule ligne ; sur un bandeau étroit (texte agrandi, petit écran), « Toutes les soirées » reste lu mais n'est plus affiché.
     SA ? `<a class="bandeau-saison bandeau-sa" href="${accueil}${SA.slug}/"><b>${esc(SA.nom[lang] || SA.nom.fr)}</b><span class="bs-suite"><span class="bs-sep" aria-hidden="true">·</span>${esc(t.toutes)}</span><span class="bs-fleche" aria-hidden="true">→</span></a>` : ''].filter(Boolean).join('');
   return b ? `<aside class="bandeau-zone" aria-label="${esc(LIB_BANDEAU[lang] || LIB_BANDEAU.fr)}">${b}</aside>\n` : ''; })()}${lang === 'fr' ? '<div class="pl-place"></div>\n' : ''}<main id="contenu" tabindex="-1">
-${typo(corps, lang)}
+${arianeVisible({ ld, corps, base, lang })}${typo(corps, lang)}
 </main>
 <footer>
   <div class="pied-colonnes">
@@ -3292,7 +3306,7 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
 </div>
 <nav class="onglets" aria-label="${esc(L.raccourcis)}" data-notif="${esc(JSON.stringify(NOTIF))}">
   <a href="${ici}#agenda"${chemin === '' ? ' aria-current="page"' : ''}>${ico('agenda')}<span>${esc(L.agenda)}</span></a>
-  <a href="${accueil}ce-soir/"${chemin === 'ce-soir/' ? ' aria-current="page"' : ''}>${ico('soir')}<span>${esc(t.js.ceSoir)}</span><b class="nb-fav nb-soir" hidden></b></a>
+  <a href="${chemin === 'ce-soir/' ? '#top' : `${accueil}ce-soir/`}"${chemin === 'ce-soir/' ? ' aria-current="page"' : ''}>${ico('soir')}<span>${esc(t.js.ceSoir)}</span><b class="nb-fav nb-soir" hidden></b></a>
   <a href="${ici}#recherche" data-chercher>${ico('chercher')}<span>${esc(L.chercher)}</span></a>
   <a href="${ici}#favoris" data-favoris>${ico('favoris')}<span>${esc(L.favoris)}</span><b class="nb-fav" hidden></b></a>
   <a href="#menu" data-menu aria-haspopup="dialog" aria-controls="menu">${ico('menu')}<span>${esc(L.menu)}</span><b class="nb-fav nb-actus" hidden></b></a>

@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.09.01",
+   "date": "2026-12-19",
+   "titre": "Prix réels et navigation",
+   "public": [
+    "Quand une billetterie donne son prix, Teufy affiche ce que tu paies vraiment, frais compris.",
+    "Sur téléphone, toucher l'onglet de la page où tu es te ramène en haut, et chaque page de liste montre où tu te trouves dans le site."
+   ],
+   "notes": "Décisions du comité (personnages simulés) du 19/12/2026, equipe/questions.json : prix-frais-compris (prixDeBilletterie et prixBilletterieDabord dans src/filtre-agenda.mjs, appelés par fusionner, fusionnerMemeNuit et enrich : le prix lu sur la billetterie officielle, frais compris, remplace celui de l'organisateur ou de la recherche web, sur la soirée et l'offre de cette billetterie ; saisie de l'équipe jamais changée ; ancien prix gardé en note _prix_organisateur, jamais affiché ; prix sur place plus bas inchangé, autre canal d'achat) ; bouton-haut-telephone (site/app.js : appui sur le lien de la page en cours dans l'en-tête ou les onglets = retour en haut, doux sauf mouvement réduit, focus sur #contenu ; bouton flottant jamais affiché sous 760 px, ses règles CSS téléphone retirées) ; fil-ariane-listes (arianeVisible dans src/site.mjs : fil construit depuis le BreadcrumbList, 528 pages de liste dans les 6 langues, zones de 44 px). Tests : tests/comite-1912.test.mjs, parcours ajouté à outils/tester-site.cjs ; feuille critique régénérée."
+  },
+  {
    "numero": "2.08.10",
    "date": "2026-12-19",
    "titre": "Infos de soirées vérifiées",

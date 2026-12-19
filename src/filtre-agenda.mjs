@@ -1063,7 +1063,28 @@ export function titreSansLieu(e) {
 // lien de LA soirée : le site l'affiche comme « Billetterie de l'organisateur », jamais comme « Billets ». Un seul lien
 // possible, sinon rien (deux comptes, deux billetteries : on ne choisit pas).
 const PAGE_BILLETTERIE = /^https:\/\/(?:www\.)?(?:shotgun\.live\/(?:[a-z]{2}\/)?(?:venues|organizers)\/[\w-]+\/?$|xceed\.me\/(?:[a-z]{2}\/)?[\w-]+\/venue\/[\w-]+\/?$|eventbrite\.\w+(?:\.\w+)?\/o\/[\w-]+\/?$|dice\.fm\/venue\/[\w-]+\/?$|my\.weezevent\.com\/[\w-]+\/?$)/i;
-const BILLETTERIES = /shotgun\.(?:live|co)|xceed\.me|eventbrite\.|weezevent\.|dice\.fm|ticketmaster\.|fnacspectacles\.|seetickets\.|billetweb\.|helloasso\.|yurplan\.|digitick\.|festik\./i;
+export const BILLETTERIES = /shotgun\.(?:live|co)|xceed\.me|eventbrite\.|weezevent\.|dice\.fm|ticketmaster\.|fnacspectacles\.|seetickets\.|billetweb\.|helloasso\.|yurplan\.|digitick\.|festik\./i;
+// Décision du comité (personnages simulés, question « prix-frais-compris », 19/12/2026) : quand une billetterie officielle donne un
+// prix frais compris (Eventbrite « dès 17,18 € ») et l'organisateur un autre prix (« 15 € en prévente »), Teufy affiche celui de la
+// billetterie, ce que l'acheteur paie. Prix « de billetterie » = lu par le robot sur la billetterie elle-même (source de la
+// billetterie et lien vers elle), jamais un prix trouvé par la recherche web ni écrit dans un texte. Jamais inventé ni arrondi.
+const SOURCES_BILLETTERIE = /^(?:eventbrite|shotgun|dice|xceed|bizouk|ticketmaster|weezevent|billetweb|seetickets|fnac|helloasso|yurplan|digitick|festik)$/i;
+const LIEN_BILLETTERIE = new RegExp(`${BILLETTERIES.source}|bizouk\\.`, 'i');
+/** Vrai quand `e.price` a été lu sur la billetterie officielle elle-même (prix frais compris). */
+export const prixDeBilletterie = (e = {}) => SOURCES_BILLETTERIE.test(String(e.source || '')) && LIEN_BILLETTERIE.test(String(e.url || ''))
+  && typeof e.price === 'number' && isFinite(e.price) && e.price > 0 && e.price <= 2000;
+const hoteDe = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+/** Fusion de deux annonces de la même soirée : le prix de la billetterie (frais compris) l'emporte sur l'autre prix (organisateur,
+ *  recherche web), sur la soirée et sur l'offre de cette billetterie. Une saisie de l'équipe n'est jamais changée. Rend la soirée. */
+export function prixBilletterieDabord(garde, autre = {}) {
+  if (!garde || garde.manuel) return garde;
+  const bil = prixDeBilletterie(garde) ? garde : prixDeBilletterie(autre) ? autre : null;
+  if (!bil) return garde;
+  if (bil !== garde && garde.price !== bil.price) { if (typeof garde.price === 'number') garde._prix_organisateur = garde.price; garde.price = bil.price; }
+  const h = hoteDe(bil.url);
+  if (h && Array.isArray(garde.offres)) garde.offres = garde.offres.map((o) => (o && hoteDe(o.url) === h && o.prix !== bil.price ? { ...o, prix: bil.price } : o));
+  return garde;
+}
 let COMPTES_VERIFIES;
 export function billetterieOrganisateur(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/comptes-verifies.json', {})) } = {}) {
   if (!e || e.billetterie_organisateur) return e;

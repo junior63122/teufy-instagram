@@ -403,7 +403,6 @@ a.puce:hover{background:var(--corail);color:var(--nuit)}
 
 /* boutons flottants, toast, 404 */
 .haut{position:fixed;inset-inline-end:16px;bottom:18px;z-index:29;width:46px;height:46px;border-radius:50%;border:0;background:var(--nuit2);color:var(--creme);box-shadow:0 10px 26px #000a,inset 0 0 0 1.5px #ffffff33;cursor:pointer;display:flex;align-items:center;justify-content:center;animation:monteBas .3s var(--doux)}
-@media(max-width:759px){.haut{bottom:84px}}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:50;background:var(--creme);color:var(--nuit);font-weight:800;padding:12px 20px;border-radius:999px;box-shadow:0 12px 30px #000a;animation:monteBas .3s var(--doux)}
 .page-404{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px}
 .page-404 h1{font-size:clamp(6.25rem,30vw,13.75rem)}
@@ -1293,7 +1292,7 @@ html.menu-ouvert,html.menu-ouvert body{overflow:hidden}
 .menu-pros a:first-child,.menu-pros a:nth-child(2){background:var(--corail);color:var(--nuit);border-color:transparent}
 /* Retour en haut : stable (plus de disparition selon le sens du défilement), au-dessus de la barre d'onglets. */
 .defile-bas .haut{transform:none;opacity:1;pointer-events:auto}
-@media(max-width:759px){.haut{bottom:calc(84px + env(safe-area-inset-bottom))}.toast{bottom:calc(90px + env(safe-area-inset-bottom))!important}}
+@media(max-width:759px){.toast{bottom:calc(90px + env(safe-area-inset-bottom))!important}}
 @media(max-width:759px){.barre-billets{bottom:calc(82px + env(safe-area-inset-bottom))}}
 .menu-x{display:grid;place-items:center;text-decoration:none}
 .toast{width:max-content;max-width:calc(100vw - 32px);text-align:center;border-radius:18px;line-height:1.35}
@@ -1388,11 +1387,9 @@ footer{max-width:1240px}
 html.onglets-caches .onglets{transform:translateY(105%)}
 @media(max-width:759px){
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-  .haut,.barre-billets{transition:bottom .28s cubic-bezier(.2,.8,.2,1),transform .3s,opacity .3s}
-  html.onglets-caches .haut{bottom:calc(18px + env(safe-area-inset-bottom))}
+  .barre-billets{transition:bottom .28s cubic-bezier(.2,.8,.2,1),transform .3s,opacity .3s}
   html.onglets-caches .barre-billets{bottom:calc(12px + env(safe-area-inset-bottom))}
   .barre-billets{bottom:calc(70px + env(safe-area-inset-bottom))}
-  .haut{bottom:calc(76px + env(safe-area-inset-bottom))}
 }
 /* Favoris enregistrés sur d'autres pages */
 .fav-ailleurs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 16px}
@@ -1923,8 +1920,6 @@ button.puce.actif{background:var(--creme);color:var(--nuit)}
 /* 23/11/2026 (testeurs) : boutons <button> dans la police du site ; repère de focus sur l'épingle de la carte. */
 button.bouton{font-family:var(--texte)}
 .maplibregl-marker:focus-visible,.mini-carte :focus-visible{outline:3px solid var(--corail);outline-offset:3px}
-/* 23/11/2026 (testeur navigation) : sur la fiche soirée (téléphone), « Haut de page » passait sous la barre Billets. */
-@media(max-width:759px){body:has(.barre-billets:not([hidden])) .haut{bottom:calc(150px + env(safe-area-inset-bottom))}}
 [dir=rtl] .bandeau-nouveau .bn-fleche,[dir=rtl] .bandeau-nouveau .fleche{display:inline-block;transform:scaleX(-1)}
 .bloc-large[id^="v-"]{scroll-margin-top:120px}
 /* 24/11/2026 (directeur) : événements de journée gardés mais bien distincts de la nuit (pastille jaune soleil, menu « Moment »). */
@@ -2003,7 +1998,8 @@ button.bouton{font-family:var(--texte)}
   .liste .carte .actions{margin-top:4px}
   .liste .carte .actions .bouton{padding:7px 16px;font-size:0.875rem;min-height:36px}
   /* Panel tour 4 : un seul style de bouton sur les cartes (le bouton corail) ; « Voir la soirée » redevient un simple lien. */
-  .haut{display:none!important}
+  /* Comité, 19/12/2026 (« bouton-haut-telephone ») : plus de bouton flottant « Haut de page » sur téléphone (jamais affiché par
+     site/app.js sous 760 px) ; un appui sur l'onglet actif (logo sur l'agenda, « Ce soir » sur Ce soir) remonte en haut. */
   .agenda .filtres{padding-bottom:4px}
   .pas-ce-soir{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#ffffff10;font-weight:700;font-size:0.9375rem}
   .menu-complet .menu-groupe div{gap:4px}
@@ -2041,8 +2037,7 @@ html[data-saison=noel] .bandeau-saison,.bandeau-saison[href$="noel/"]{background
   .tete-soir{align-items:center;gap:7px;height:34px;padding:0 13px;margin-inline-end:4px;border-radius:999px;border:1.5px solid #ffffff2e;font-weight:800;font-size:0.8438rem;text-decoration:none;color:var(--creme)}
   .tete-soir .point{width:7px;height:7px;border-radius:50%;background:var(--corail);box-shadow:0 0 0 3px #ff6b4a33}
   .tete-soir[aria-current]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
-  html:has(.tete-btn) .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}
-  html:has(.tete-btn) .haut{bottom:calc(18px + env(safe-area-inset-bottom))!important}}
+  html:has(.tete-btn) .barre-billets{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))!important;border-radius:18px}}
 
 /* Panel critique du 08/12/2026 (lot neige-js) ==================================== (détail : historique git) */
 .decor-hero{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
@@ -3012,3 +3007,11 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 
 /* Contrôle terrain du 16/12/2026 : titres arabes à l'interligne 1,0, les deux lignes se touchaient. */
 :lang(ar) h1,:lang(ar) h2{line-height:1.35}
+
+/* Comité, 19/12/2026 (« fil-ariane-listes ») : fil d'Ariane visible des pages de liste, même composant que les fiches (.ariane),
+   sobre : une ligne fine au-dessus du contenu, « Teufy » en crème, séparateur en corail, marges du haut de page. */
+.ariane-liste{display:flex;align-items:center;gap:6px;min-height:44px;margin:0;padding:0 16px;font-size:.8125rem;color:#b8b2a8}
+.ariane-liste a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--creme)}
+.ariane-liste i{font-style:normal;color:var(--corail)}
+[dir=rtl] .ariane-liste i{display:inline-block;transform:scaleX(-1)}
+@media(min-width:980px){.ariane-liste{padding-inline:max(40px,50vw - 620px)}}
