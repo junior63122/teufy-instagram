@@ -1,0 +1,1357 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-19-reel-samedi-suite",
+   "titre": "Moi qui avais dit « je sors pas »",
+   "type": "pret",
+   "variante": "2026-12-19-reel-samedi",
+   "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ?\n\nQuelques soirées de ce samedi 19 décembre (heures de Paris) :\n1. Soirées DJ du village de Noël, quai Charles-de-Gaulle, Bandol, 18 h (@villedebandol)\n2. Xmasroc, house et tech house avec Diego, Arkitek et Nico Farow au Castelroc, Monaco, 19 h 30\n3. Stella Peel, Tessina et Old Ships au Black Box, Nice, 20 h 30\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça au pote qui dit toujours « je sors pas ».\n\n#TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirées DJ du village de Noël : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu) ne sont pas sourcées. ; Xmasroc : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu, artistes Diego, Arkitek et Nico Farow, styles house et tech house) ne sont pas sourcées. ; Stella Peel, Tessina et Old Ships : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu, artistes) ne sont pas sourcées.",
+  "le": "2026-12-19T17:10:15.086Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 12,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirées DJ du village de Noël : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu) ne sont pas sourcées.",
+    "Xmasroc : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu, artistes Diego, Arkitek et Nico Farow, styles house et tech house) ne sont pas sourcées.",
+    "Stella Peel, Tessina et Old Ships : aucune fiche de soirée n'est fournie dans le post, les informations (date, heure, lieu, artistes) ne sont pas sourcées."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Infraction directe à la règle fondamentale d'exactitude : le tableau des soirées est totalement vide, ce qui signifie qu'aucun des faits mentionnés dans la légende (dates, horaires, lieux, programmations artistiques et styles musicaux à Bandol, Monaco et Nice) n'est adossé à une fiche source vérifiée. De plus, le visuel ne présente ni affiche officielle ni image réelle d'ambiance conforme aux standards rigoureux de la direction artistique.",
+   "corrections": [
+    "Intégrer obligatoirement dans les métadonnées les fiches sources complètes et vérifiées pour chaque événement cité (Bandol, Castelroc, Black Box) afin d'attester les horaires, adresses exactes, prix et artistes programmés.",
+    "Remplacer le visuel textuel brut par une vidéo présentant les affiches officielles ou une démonstration concrète de l'application, accompagnée d'une couverture de grille respectant la charte crème et corail pour éviter une vignette sombre sur le feed.",
+    "Supprimer la formulation déconnectée « heures de Paris » et harmoniser la sélection pour offrir une promesse éditoriale cohérente et ciblée, digne du niveau d'exigence de Shotgun ou Dice face à notre public cible."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse le post, et les informations mentionnees dans la legende (horaires, lieux, programmations artistiques et styles musicaux) ne reposent sur aucune fiche source dans les metadonnees du post, ce qui enfreint la regle absolue interdisant toute donnee non verifiee.",
+   "corrections": [
+    "Renseigner les fiches sources completes et verifiees dans le champ soirees pour chaque evenement cite (Bandol, Castelroc, Black Box) avec date, horaires, adresse, tarifs et artistes confirmes.",
+    "Remplacer le simple texte sur video par un reel montrant l application en usage reel ou integrant les affiches officielles, avec une couverture calibree sur la charte creme et corail.",
+    "Retirer la mention deconnectee 'heures de Paris' et cibler une programmation coherente pour reussir le test des 15 000 jeunes de la Cote d Azur."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "La légende mentionne des lieux et artistes qui ne sont pas accompagnés d'affiches officielles ou de vraies photos, ce qui contrevient à la règle d'afficher le sujet en vrai.",
+     "Le texte utilise le ton « Envoie ça au pote » et un style trop familier, risquant de ne pas passer le test des 15 000 jeunes ciblés en termes de pertinence et de professionnalisme attendu (style Shotgun/Dice).",
+     "Le post ne précise aucun prix, aucune information de billet et ne renvoie clairement vers la page de réservation, ce qui rend la promesse du titre incomplet et viole la règle de tenir la promesse du contenu."
+    ],
+    "risque": "Non‑conformité aux exigences légales du directeur (absence d'affiche officielle et de photo réelle) pouvant entraîner le refus de publication et nuire à la crédibilité de la marque.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée citée (au format 1080x1080 ou 1080x1350) avec les logos des organisateurs, ajouter les prix et le lien direct de billetterie, et reformuler la légende en mode « Découvrez les soirées du samedi 19 / 12 : … » pour rester professionnel tout en restant engageant."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne trois soirées dont les artistes et lieux ne sont pas présents dans la fiche source ; cela contrevient à la règle d'absence d'information inventée.",
+     "Seul le compte @villedebandol est vérifié et tagué, les autres mentions (Xmasroc, Castelroc, Black Box) ne sont pas dans la liste des comptes vérifiés, ce qui enfreint la consigne de ne taguer que les comptes déjà validés.",
+     "Le post regroupe plusieurs événements différents alors que le format \"pret\" doit présenter une seule soirée avec ses informations précises (heure, prix, lien), sinon la promesse du titre n’est pas tenue."
+    ],
+    "risque": "Publication d’informations non vérifiées qui pourrait entraîner une perte de crédibilité auprès des 15 000 jeunes ciblés et une sanction du directeur pour non‑respect des règles de contenu.",
+    "amelioration": "Concentrer le Reel sur une seule soirée dont toutes les données (date, heure, lieu, artistes, style musical) sont présentes dans la fiche source, taguer uniquement les comptes Instagram vérifiés listés, et ajouter une vraie affiche officielle en visuel pour respecter la DA."
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne des soirées sans afficher les affiches officielles ou photos vérifiées, contre la règle d’afficher le sujet en vrai.",
+     "Le post ne respecte pas le format car il s’agit d’un Reel avec texte uniquement, alors que la DA du flux impose des couvertures de grille et une mise en page corail/crème.",
+     "Le ton « Envoie ça au pote » ressemble à une fausse rareté et incite à partager sans valeur ajoutée, ce qui n’est pas conforme aux exigences de pertinence et de professionnalisme."
+    ],
+    "risque": "Non‑conformité aux exigences visuelles et éditoriales peut entraîner un rejet par le directeur et diminuer la crédibilité auprès de la cible de 15 000 jeunes.",
+    "amelioration": "Intégrer les affiches officielles des trois soirées (format carré, couleurs corail/crème) en carrousel, taguer les comptes vérifiés associés et ajouter un micro‑trottoir vidéo d’un participant qui parle de son expérience du week‑end, afin de respecter la DA et d’enrichir le contenu."
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de la vraie affiche officielle ou vraie photo ; il ne comporte aucune image d’affiche, seulement un texte générique.",
+     "Les horaires et lieux sont présentés sous forme de liste sans validation de la source ; il faut s’assurer que chaque soirée provient d’une fiche officielle, sinon c’est de la désinformation.",
+     "Le texte utilise un ton trop familier et ne garantit pas la promesse du titre (« Moi qui avais dit « je sors pas » ») avec un appel à l’action clair et mesurable, ce qui affaiblit l’impact."
+    ],
+    "risque": "Non‑conformité aux exigences du directeur (absence d’affiche officielle et possible information non‑vérifiée) qui pourrait entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l’affiche officielle de l’une des soirées listées (par ex. la soirée au Black Box, Nice) en tant que visuel, vérifier chaque événement via la fiche source et reformuler la légende pour mettre en avant le lien bio avec un appel à l’action précis (« Réserve ta place avant 22 h ») tout en conservant le ton provocateur mais factuel."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La fiche ne contient aucune source fiable (date, heure, lieu, prix, artistes) pour les trois soirées mentionnées ; le format exige que ces éléments proviennent d’une fiche officielle.",
+     "Le tableau « soirees » est vide alors que le texte en légende en liste trois événements ; cela viole la règle de cohérence entre texte et données structurées.",
+     "Le post ne respecte pas la contrainte de ne pas republier une même soirée avant 10 jours, car aucune référence à la date de la dernière publication n’est fournie, ce qui risque de créer un doublon non contrôlé."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant entraîner une perte de crédibilité et un risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches officielles de chaque événement (date, heure, lieu, prix, artistes, source) et ajouter une image officielle de l’affiche ou du lieu avant de republier."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des horaires en heure de Paris alors que le public cible est sur la Côte d'Azur ; il faut préciser l'heure locale pour éviter la confusion.",
+     "2. Le post ne respecte pas la règle de ne pas inclure d'images d'ambiance sans affiches officielles ; il n'y a pas d'affiche de la soirée du village de Noël, donc le visuel est non conforme.",
+     "3. Le hashtag #TeufyParty est trop générique et ne respecte pas la politique de DA qui exige des hashtags ciblés (ex. #TeufyBandol)."
+    ],
+    "risque": "Perte de crédibilité auprès des 25-30 ans qui s'attendent à des infos précises et visuellement cohérentes.",
+    "amelioration": "Ajouter l'affiche officielle du village de Noël, convertir les horaires en heure de la Côte d'Azur, et remplacer le hashtag générique par un hashtag officiel de Teufy."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des soirées sans préciser les artistes ou styles exacts, violant la règle d’authenticité et de source; elle ne respecte pas le format « format prêt » qui exige des détails précis.",
+     "2. Le post ne contient qu’une seule image alors que le format « reel » demande une vidéo; la présence de « video:true » mais pas de vidéo réelle crée un conflit de format.",
+     "3. Le hashtag #TeufyParty est présent, mais aucune mention d’un compte vérifié autre que @villedebandol, alors que les soirées incluent des lieux à Monaco et Nice qui ne sont pas tagués, ce qui limite la portée et l’engagement."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à la non-conformité aux règles de Teufy, pouvant entraîner un rejet par le directeur.",
+    "amelioration": "Remplacer la légende par une version courte et précise, ajouter la vidéo correspondante, taguer les comptes vérifiés des lieux (ex. @monacocastelroc, @blackboxnice) et préciser les artistes et styles pour chaque soirée."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "amelioration": "Ajouter une ligne de prix ou 'prix en bio' pour chaque événement et remplacer le texte par une superposition dynamique sur l'audio pour maximiser la rétention.",
+    "arguments": [
+     "Le format 'pret' a déjà été testé le 05/12 avec un échec (0 partages) ; le titre 'Moi qui avais dit' est trop générique et ne crée pas de FOMO.",
+     "L'absence de prix dans la légende viole l'objectif de vitalité commerciale et freine la conversion vers teufyparty.com.",
+     "Le ton 'POV' est bon mais la structure en liste texte est illisible sur mobile ; il faut une DA plus percutante."
+    ],
+    "note": 4,
+    "risque": "Baisse d'engagement et non-respect de la promesse commerciale (prix/horaires) qui freine les réservations.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "C'est une liste de courses déguisée en post, zéro image, zéro affiche officielle, c'est illisible et ça ne fait pas pro, c'est de la pure information sans valeur visuelle.",
+     "Le format Reel avec une seule image et un pavé de 300 signes, c'est de la merière, personne ne va regarder une liste de 3 soirées dans une story, c'est du scroll direct.",
+     "Tu mélanges Bandol, Monte-Caro et Nice dans le même post, tu dilues le message au lieu de cibler une vibe précise, et tu ne mets aucune vraie photo d'ambiance ou d'artiste pour ancrer le désir."
+    ],
+    "risque": "Le post va passer inaperçu, zéro engagement, et ça va casser la dynamique du compte en montrant que Teufy ne sait même pas faire une belle affiche, c'est de la pub gratuite pour les organisateurs locaux sans contrepartie.",
+    "amelioration": "Passe sur un carrouel statique avec 3 slides, une par soirée, affiche officielle en couverture, nom de l'artiste en gros, infos pratiques en bas, et un CTA clair vers le site, c'est ça qui fait des partages et des enregistrements."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Supprimer le titre moqueur et le CTA 'envoie au pote' qui sonnent faux. Remplacer par un titre factuel et direct : 'Ce samedi 19/12 : House à Monaco et DJ à Bandol'. Garder la liste des 3 soirées avec les horaires exacts, taguer @villedebandol, et insérer une vraie photo du Castelroc ou du Black Box en couverture pour respecter la règle du 'montrer le sujet en vrai'.",
+    "arguments": [
+     "Le titre 'Moi qui avais dit je sors pas' est un cliché de contenu générique qui ne cible pas la Côte d'Azur et ne donne pas envie de réserver, il dilue la promesse du compte.",
+     "L'absence de visuel concret (affiche ou photo réelle) sur une liste de 3 soirées différentes viole la règle du 'montrer le sujet en vrai' et fait paraître le post comme un simple texte sans valeur ajoutée visuelle.",
+     "Le format liste de 3 soirées sans hiérarchisation ni prix visibles dans le texte ne passe pas le test des 15 000 : c'est trop flou pour un jeune qui veut savoir où aller et combien ça coûte sans cliquer."
+    ],
+    "note": 3,
+    "risque": "Le post sera perçu comme du remplissage générique, générant zéro engagement et une baisse de la crédibilité de l'agenda par rapport à des comptes locaux plus précis.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée. La fiche de soirée ne contient pas de source indiquant l'heure exacte pour le village de Noël ; l'heure 18h est supposée, pas confirmée.",
+     "Le format « reel-samedi » est correct mais le contenu ne respecte pas la DA du flux : aucune photo officielle ni affiche, seulement une vidéo sans visuel de la soirée.",
+     "Le post mentionne un compte vérifié (@villedebandol) mais ne respecte pas la règle de ne pas inclure d'alcool ou de rareté ; le texte ne contient pas ces éléments, mais il manque la mention explicite des horaires, prix et billets, ce qui est obligatoire pour le format « pret ».",
+     ""
+    ],
+    "risque": "Faible portée et perte de crédibilité auprès de la communauté étudiante, car le contenu ne fournit pas d'information vérifiable et ne respecte pas les exigences de transparence du directeur.",
+    "amelioration": "Ajouter la photo officielle de l'affiche du village de Noël, préciser l'heure exacte, le prix et le lien de réservation, et supprimer toute mention implicite d'alcool ou de rareté. Vérifier que la vidéo respecte la DA du flux (couleurs, mise en page) avant publication."
+   },
+   {
+    "id": "nathan-lefevre",
+    "nom": "Nathan Lefèvre",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des soirées sans préciser les dates exactes dans le format ISO requis, ce qui viole la règle de transparence ; il faut ajouter les dates précises et les horaires exacts.",
+     "Le post ne respecte pas la règle de la DA : il n’y a pas d’affiche officielle ou de photo de la soirée, seulement une légende texte ; il faut ajouter une image officielle de la soirée pour être conforme.",
+     "Il manque la mention des comptes vérifiés pour les autres lieux (Monaco, Nice) ; il faut taguer @castelroc et @blackbox_nice si vérifiés pour éviter de laisser un seul tag.",
+     ""
+    ],
+    "risque": "Le post risque d’être retiré pour non-conformité aux règles de transparence et de DA, ce qui réduira la portée et l’engagement.",
+    "amelioration": "Ajouter les dates précises (par ex. 19/12/2026), les horaires exacts, les affiches officielles, et taguer les comptes vérifiés des autres lieux."
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'accroche meme au format reel brut est un excellent vecteur de partages pour dynamiser le compte, mais le grand ecart entre un village de Noel a Bandol, de la tech house a Monaco et une salle a Nice manque cruellement de coherence.",
+     "Le tableau des soirees est totalement vide dans les donnees sources, ce qui viole la regle de controle strict des horaires et des genres musicaux avant publication.",
+     "Un reel de recommandation doit respecter les standards visuels d'un Dice ou d'un Shotgun en integrant les visuels reels ou des apercus authentiques des lieux, et non un simple texte plaque."
+    ],
+    "risque": "Perdre en credibilite produit aupres des 15 000 jeunes cibles en proposant une selection fourre-tout qui ne convertit pas vers le site web.",
+    "amelioration": "Resserrer la selection sur une ligne claire, integrer au montage des extraits reels ou affiches officielles de chaque lieu, et documenter proprement les fiches evenements dans la source."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L accroche meme et le call to action de partage parlent direct aux etudiants, c est le bon ton provocateur et viral pour faire decoller les partages.",
+     "La selection manque de coherence : balancer le marche de Noel de Bandol a 18 h a cote d un set tech house a Monaco, ca ne passe pas le test des 15 000 jeunes qui cherchent une vraie teuf de samedi soir.",
+     "La mention heures de Paris fait totalement robot deconnecte de la realite locale azureenne et casse le cote pro digne d un Dice ou Shotgun."
+    ],
+    "risque": "Faire fuir la cible etudiante vers Shotgun en proposant des animations familiales de marche de Noel plutot que des vraies soirees clubbing.",
+    "amelioration": "Remplacer l animation de Bandol par un vrai plan etudiant ou un clubbing house a Nice, supprimer la mention des heures de Paris et caler une video de l appli Teufy en cours d utilisation pour montrer concretement comment on degaine sa soiree."
+   },
+   {
+    "id": "kevin-romano",
+    "nom": "Kevin Romano",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale de fiches sources dans les métadonnées (tableau 'soirees' vide) : impossible de vérifier les horaires, les programmations ou les prix, ce qui viole la règle stricte sur les informations non vérifiées.",
+     "L'écart éditorial échoue au test des 15 000 jeunes : mixer le village de Noël de Bandol à 18 h avec de la tech house à Monaco et un concert au Black Box manque d'identité et ne ressemble en rien à la précision d'un Shotgun ou d'un Dice.",
+     "Le format vidéo repose sur un gimmick textuel réchauffé ('Moi qui avais dit...') sans préciser le support visuel, au détriment de vraies affiches ou d'extraits live concrets."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public 17-30 ans en publiant un agrégat fourre-tout sans sources techniques vérifiables ni ligne musicale identifiable.",
+    "amelioration": "Injecter les fiches complètes des événements avec leurs sources exactes, et resserrer la sélection sur un carrousel thématique fort (par exemple le choc tech house à Monaco vs live à Nice) en affichant les visuels officiels."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les métriques de Meta Business Suite confirment l'échec de ce type de reel générique : le format similaire du 5 décembre a plafonné à zéro enregistrement et zéro partage, loin de l'impact des classements thématiques comme le top techno à 33 partages.",
+     "L'angle narratif du meme réchauffé manque cruellement de consistance : disperser trois événements de Bandol à Monaco sans fil conducteur n'apporte aucune valeur de curation pour les 15 000 jeunes qui attendent un guide pointu digne de Dice.",
+     "Le champ des soirées est vide dans les métadonnées et un seul flux vidéo risque de noyer les événements sans afficher leurs visuels officiels, ce qui déroge à l'obligation de montrer le sujet en vrai."
+    ],
+    "risque": "Générer une vidéo consommée passivement qui produit un taux d'enregistrement nul et dégrade notre crédibilité éditoriale sans inciter à visiter le site.",
+    "amelioration": "Restructurer le contenu sous un format avant / après percutant mettant en scène le dilemme du samedi soir opposé à l'ambiance réelle des clubs, puis basculer sur un classement clair intégrant les affiches officielles et les styles musicaux précis."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le concept du meme « Moi qui avais dit je sors pas » est éculé et vu partout sur TikTok depuis trois ans ; pour se démarquer et faire pro comme Shotgun ou Dice, une vidéo doit montrer l'appli Teufy en usage réel avec une navigation fluide.",
+     "La couverture du Reel n'est ni définie ni calibrée sur notre charte : sans visuel d'accroche soigné sur fond crème ou corail intégrant des extraits des affiches officielles, le post va créer une vignette sombre et terne qui plombera la grille du feed.",
+     "Le listing en légende juxtapose Bandol, Monaco et Nice sans impact visuel direct, privant les utilisateurs des éléments graphiques forts des vraies affiches de ces événements."
+    ],
+    "risque": "Projeter une image de page de mèmes amateur et générique plutôt que celle d'un média prescriptor haut de gamme, ce qui décrédibilise l'appli auprès des 17-30 ans et ruine la cohérence visuelle du flux.",
+    "amelioration": "Remplacer la vidéo par une capture animée de l'interface de l'appli en train de filtrer ces trois plans du samedi, et imposer une couverture dédiée respectant notre DA crème et corail avec les affiches officielles détourées."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les chiffres sont clairs : le dernier Reel pret du 5 decembre a genere 702 de portee mais zero enregistrement et zero partage, prouvant que ce format meme video sans valeur visuelle forte ne convertit pas notre cible.",
+     "La direction artistique de la grille est compromise : aucune couverture chartree en creme et corail n est definie pour ce Reel, risquant d afficher une vignette video sombre et terne qui ne repond pas au standard pro impose.",
+     "Le post ne montre pas les vrais sujets : aligner trois soirees en legende sans afficher les visuels officiels ni des photos d ambiance de foule empeche de valider le test d attractivite aupres des 15 000 jeunes."
+    ],
+    "risque": "Affaiblir la DA de la grille avec une miniature video terne et non chartree, tout en generant un visionnage passif sans enregistrements ni clics vers le site.",
+    "amelioration": "Ajouter une couverture dediee respectant la charte Teufy (teintes creme et corail, titrage lisible pour la grille) et integrer dans la video les vraies affiches ou des extraits visuels des soirees mentionnees."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lou-ndiaye",
+    "repond_a": "kevin-romano",
+    "argument": "Kevin a totalement raison sur le plan technique et produit : le tableau des soirees est vide, ce qui nous prive des prix, des horaires exacts et des liens de billetterie. Sans ces elements clairs, nous ne pouvons mettre en place aucun tunnel de conversion digne de Dice ou Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a vu juste en soulignant qu un simple texte sur une video generique est depasse. Pour capter les 15 000 jeunes sans trahir nos regles, ce Reel doit imperativement mettre en scene l interface de l application Teufy en navigation reelle plutot qu un pave de texte indigeste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim souleve le probleme central : sans visuels concrets ni affiches officielles integrees dans la video, nous serons zappes en une seconde. Il faut restructurer le contenu pour montrer les lieux en situation reelle conformement aux exigences de notre DA.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ayoub-blanc",
+    "repond_a": "kevin-romano",
+    "argument": "L absence de donnees sources dans la fiche technique met directement en danger notre promesse de marque. Teufy ne peut pas se permettre d inventer des horaires ou des programmations artistiques sans fiche validee, le risque pour notre reputation est trop eleve.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya pointe la faiblesse de l engagement, mais le probleme de fond est que les metadonnees sont inexistantes. Sans fiches evenements rattachees, il est impossible de tracer les clics sortants ou de garantir le respect du delai de dix jours entre deux publications.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine a parfaitement cible l absurdite de la programmation : melanger des animations familiales sur le quai de Bandol a 18 h avec un clubbing nocturne a Monaco brouille notre positionnement et decridibilise Teufy aupres des clubbers.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a souligne la presence d artistes et de lieux non sources. Pour la house et la tech house au Castelroc, nous devons verifier la programmation exacte a la source avant d envoyer notre public vers une soiree dont nous ne maitrisons pas les parametres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan a raison : l accroche textuelle est un cliche sans ancrage local. Si nous gardons le ton humoristique, il doit servir un vrai guide lisible sur smartphone avec des tarifs explicites, sinon nous allons droit vers un nouvel echec a zero partage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "baptiste-meziane",
+    "argument": "Baptiste tente de sauver le cote viral du meme, mais ce post n est qu un listing paresseux sans aucune matiere graphique. Les 17-30 ans ne lisent pas un pavillon de texte en legende sur un Reel statique, c est une publication fantome assurée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine fantasme sur la viralite d une phrase lue mille fois, mais les chiffres du 5 decembre ont demontre le contraire. Sans affiche officielle ni exclusivite locale percutante, aucun jeune de la Cote n enverra cette video a ses amis.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a mis le doigt sur la faille critique : le tableau technique est vide. Nous risquons de voir des commentaires d abonnés furieux reclamant les prix et les acces reels, exposant notre manque de rigueur en public.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nathan-lefevre",
+    "repond_a": "camille-lemoine",
+    "argument": "Les chiffres rappeles par Camille prouvent que le visionnage passif ne mene nulle part sans call to action oriente billetterie. Pour convertir, il faut imperativement adosser la video a des fiches soirees precises avec les prix d entree.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "louis-bouzid",
+    "argument": "Je rejoins Louis sur la solution technique : au lieu d un texte abstrait, transformons ce Reel en demonstration dynamique de l application en pleine recherche de soirees du samedi, ce qui servira nos objectifs de telechargement et d usage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a souleve un detail symptomatique : ecrire heures de Paris pour un agenda azureen donne l impression que le contenu est automatise par une agence parisienne. Nous devons corriger ce vocabulaire pour reaffirmer notre proximite.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kevin-romano",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a isole l infraction majeure : le tableau soirees etant vide, chaque mention en legende releve d informations non verifiees selon la charte interne. Sur le plan editorial et reglementaire, ce draft ne peut pas etre valide en l etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "inaya-ricci",
+    "argument": "Les donnees du 5 decembre sur un format similaire sont sans appel avec zero enregistrement. Si nous ne fournissons pas de fiches verifiees ni de selection thematique tranchee, la portee organique restera sterile.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux confirme l urgence visuelle : publier ce Reel sans miniature etudiee en creme et corail va saboter la coherence du flux. Il faut imposer une couverture conforme a la DA du directeur avant toute mise en ligne.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis decrit parfaitement l ecueil : nous allons heriter d une case noire et terne sur la grille si nous ne cadrons pas la miniature. De plus, l absence totale des affiches officielles prive le public de reperes visuels essentiels.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "lou-ndiaye",
+    "assia-lambert",
+    "agathe-dupuis",
+    "ayoub-blanc",
+    "ethan-conti",
+    "enzo-conti",
+    "justine-bertrand",
+    "inaya-ricci",
+    "nassim-brun",
+    "dylan-barbier",
+    "zoe-fontaine",
+    "nathan-lefevre",
+    "baptiste-meziane",
+    "antoine-ndiaye",
+    "kevin-romano",
+    "camille-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-19-reel-samedi-suite",
+   "titre": "Moi qui avais dit « je sors pas »",
+   "type": "pret",
+   "variante": "2026-12-19-reel-samedi",
+   "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ? Soirée de ce samedi 19 décembre : Stella Peel, Tessina et Old Ships au Black Box, Nice, 20 h 30. Toutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio). Envoie ça au pote qui dit toujours « je sors pas ». TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée au Black Box : aucune fiche de soirée n'est renseignée dans le champ « soirees », rendant invérifiables et non sourcés la date (samedi 19 décembre), l'horaire (20 h 30), le lieu (Black Box, Nice) ainsi que la présence des artistes Stella Peel, Tessina et Old Ships.",
+  "le": "2026-12-19T17:10:15.086Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 12,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée au Black Box : aucune fiche de soirée n'est renseignée dans le champ « soirees », rendant invérifiables et non sourcés la date (samedi 19 décembre), l'horaire (20 h 30), le lieu (Black Box, Nice) ainsi que la présence des artistes Stella Peel, Tessina et Old Ships."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Refus categorique pour manquement a la regle absolue de verifiabilite : le tableau des soirees est totalement vide dans les donnees sources. Les mentions ecrites dans la legende concernant la soiree du samedi 19 decembre au Black Box a Nice a 20 h 30 avec Stella Peel, Tessina et Old Ships ne reposent sur aucune fiche validee. En l'etat, ces faits sont consideres comme inventes. De plus, un reel sans visuel officiel ni couverture chartree en creme et corail degrade la direction artistique du feed.",
+   "corrections": [
+    "Integrer imperativement dans le tableau soirees la fiche source officielle et complete de l'evenement au Black Box a Nice attestant la date du 19 decembre 2026, l'horaire de 20 h 30, les artistes Stella Peel, Tessina et Old Ships, ainsi que les tarifs.",
+    "Remplacer le reel purement textuel par un format video integrant les affiches officielles ou des images reelles de foule, et calibrer une vignette de couverture respectant la charte graphique creme et corail.",
+    "Afficher clairement le prix ou les modalites d'acces dans le texte pour respecter la promesse editoriale et les standards de professionnalisme exiges."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé ce post et les informations mentionnées en légende sont totalement absentes des fiches sources. Le tableau des soirées est vide, ce qui rend la date, l'horaire à 20 h 30, le lieu au Black Box à Nice et les artistes Stella Peel, Tessina et Old Ships invérifiables. Cela enfreint la règle absolue interdisant toute information non sourcée. De plus, l'absence de visuel officiel ou d'aperçu réel de l'application et l'absence de couverture crème et corail ne respectent ni la direction artistique ni le test des 15 000 jeunes.",
+   "corrections": [
+    "Renseigner obligatoirement dans les métadonnées la fiche source officielle et complète de la soirée au Black Box à Nice avec date, horaires, artistes et tarifs vérifiés.",
+    "Remplacer le texte brut par une vidéo montrant l'application Teufy en usage réel ou intégrant l'affiche officielle de l'événement.",
+    "Créer une image de couverture conforme à la charte graphique de la grille aux teintes crème et corail pour éviter une vignette sombre sur le fil."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "La légende mentionne des lieux et artistes qui ne sont pas accompagnés d'affiches officielles ou de vraies photos, ce qui contrevient à la règle d'afficher le sujet en vrai.",
+     "Le texte utilise le ton « Envoie ça au pote » et un style trop familier, risquant de ne pas passer le test des 15 000 jeunes ciblés en termes de pertinence et de professionnalisme attendu (style Shotgun/Dice).",
+     "Le post ne précise aucun prix, aucune information de billet et ne renvoie clairement vers la page de réservation, ce qui rend la promesse du titre incomplet et viole la règle de tenir la promesse du contenu."
+    ],
+    "risque": "Non‑conformité aux exigences légales du directeur (absence d'affiche officielle et de photo réelle) pouvant entraîner le refus de publication et nuire à la crédibilité de la marque.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée citée (au format 1080x1080 ou 1080x1350) avec les logos des organisateurs, ajouter les prix et le lien direct de billetterie, et reformuler la légende en mode « Découvrez les soirées du samedi 19 / 12 : … » pour rester professionnel tout en restant engageant."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne trois soirées dont les artistes et lieux ne sont pas présents dans la fiche source ; cela contrevient à la règle d'absence d'information inventée.",
+     "Seul le compte @villedebandol est vérifié et tagué, les autres mentions (Xmasroc, Castelroc, Black Box) ne sont pas dans la liste des comptes vérifiés, ce qui enfreint la consigne de ne taguer que les comptes déjà validés.",
+     "Le post regroupe plusieurs événements différents alors que le format \"pret\" doit présenter une seule soirée avec ses informations précises (heure, prix, lien), sinon la promesse du titre n’est pas tenue."
+    ],
+    "risque": "Publication d’informations non vérifiées qui pourrait entraîner une perte de crédibilité auprès des 15 000 jeunes ciblés et une sanction du directeur pour non‑respect des règles de contenu.",
+    "amelioration": "Concentrer le Reel sur une seule soirée dont toutes les données (date, heure, lieu, artistes, style musical) sont présentes dans la fiche source, taguer uniquement les comptes Instagram vérifiés listés, et ajouter une vraie affiche officielle en visuel pour respecter la DA."
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne des soirées sans afficher les affiches officielles ou photos vérifiées, contre la règle d’afficher le sujet en vrai.",
+     "Le post ne respecte pas le format car il s’agit d’un Reel avec texte uniquement, alors que la DA du flux impose des couvertures de grille et une mise en page corail/crème.",
+     "Le ton « Envoie ça au pote » ressemble à une fausse rareté et incite à partager sans valeur ajoutée, ce qui n’est pas conforme aux exigences de pertinence et de professionnalisme."
+    ],
+    "risque": "Non‑conformité aux exigences visuelles et éditoriales peut entraîner un rejet par le directeur et diminuer la crédibilité auprès de la cible de 15 000 jeunes.",
+    "amelioration": "Intégrer les affiches officielles des trois soirées (format carré, couleurs corail/crème) en carrousel, taguer les comptes vérifiés associés et ajouter un micro‑trottoir vidéo d’un participant qui parle de son expérience du week‑end, afin de respecter la DA et d’enrichir le contenu."
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de la vraie affiche officielle ou vraie photo ; il ne comporte aucune image d’affiche, seulement un texte générique.",
+     "Les horaires et lieux sont présentés sous forme de liste sans validation de la source ; il faut s’assurer que chaque soirée provient d’une fiche officielle, sinon c’est de la désinformation.",
+     "Le texte utilise un ton trop familier et ne garantit pas la promesse du titre (« Moi qui avais dit « je sors pas » ») avec un appel à l’action clair et mesurable, ce qui affaiblit l’impact."
+    ],
+    "risque": "Non‑conformité aux exigences du directeur (absence d’affiche officielle et possible information non‑vérifiée) qui pourrait entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l’affiche officielle de l’une des soirées listées (par ex. la soirée au Black Box, Nice) en tant que visuel, vérifier chaque événement via la fiche source et reformuler la légende pour mettre en avant le lien bio avec un appel à l’action précis (« Réserve ta place avant 22 h ») tout en conservant le ton provocateur mais factuel."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La fiche ne contient aucune source fiable (date, heure, lieu, prix, artistes) pour les trois soirées mentionnées ; le format exige que ces éléments proviennent d’une fiche officielle.",
+     "Le tableau « soirees » est vide alors que le texte en légende en liste trois événements ; cela viole la règle de cohérence entre texte et données structurées.",
+     "Le post ne respecte pas la contrainte de ne pas republier une même soirée avant 10 jours, car aucune référence à la date de la dernière publication n’est fournie, ce qui risque de créer un doublon non contrôlé."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant entraîner une perte de crédibilité et un risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches officielles de chaque événement (date, heure, lieu, prix, artistes, source) et ajouter une image officielle de l’affiche ou du lieu avant de republier."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des horaires en heure de Paris alors que le public cible est sur la Côte d'Azur ; il faut préciser l'heure locale pour éviter la confusion.",
+     "2. Le post ne respecte pas la règle de ne pas inclure d'images d'ambiance sans affiches officielles ; il n'y a pas d'affiche de la soirée du village de Noël, donc le visuel est non conforme.",
+     "3. Le hashtag #TeufyParty est trop générique et ne respecte pas la politique de DA qui exige des hashtags ciblés (ex. #TeufyBandol)."
+    ],
+    "risque": "Perte de crédibilité auprès des 25-30 ans qui s'attendent à des infos précises et visuellement cohérentes.",
+    "amelioration": "Ajouter l'affiche officielle du village de Noël, convertir les horaires en heure de la Côte d'Azur, et remplacer le hashtag générique par un hashtag officiel de Teufy."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des soirées sans préciser les artistes ou styles exacts, violant la règle d’authenticité et de source; elle ne respecte pas le format « format prêt » qui exige des détails précis.",
+     "2. Le post ne contient qu’une seule image alors que le format « reel » demande une vidéo; la présence de « video:true » mais pas de vidéo réelle crée un conflit de format.",
+     "3. Le hashtag #TeufyParty est présent, mais aucune mention d’un compte vérifié autre que @villedebandol, alors que les soirées incluent des lieux à Monaco et Nice qui ne sont pas tagués, ce qui limite la portée et l’engagement."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à la non-conformité aux règles de Teufy, pouvant entraîner un rejet par le directeur.",
+    "amelioration": "Remplacer la légende par une version courte et précise, ajouter la vidéo correspondante, taguer les comptes vérifiés des lieux (ex. @monacocastelroc, @blackboxnice) et préciser les artistes et styles pour chaque soirée."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "amelioration": "Ajouter une ligne de prix ou 'prix en bio' pour chaque événement et remplacer le texte par une superposition dynamique sur l'audio pour maximiser la rétention.",
+    "arguments": [
+     "Le format 'pret' a déjà été testé le 05/12 avec un échec (0 partages) ; le titre 'Moi qui avais dit' est trop générique et ne crée pas de FOMO.",
+     "L'absence de prix dans la légende viole l'objectif de vitalité commerciale et freine la conversion vers teufyparty.com.",
+     "Le ton 'POV' est bon mais la structure en liste texte est illisible sur mobile ; il faut une DA plus percutante."
+    ],
+    "note": 4,
+    "risque": "Baisse d'engagement et non-respect de la promesse commerciale (prix/horaires) qui freine les réservations.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "C'est une liste de courses déguisée en post, zéro image, zéro affiche officielle, c'est illisible et ça ne fait pas pro, c'est de la pure information sans valeur visuelle.",
+     "Le format Reel avec une seule image et un pavé de 300 signes, c'est de la merière, personne ne va regarder une liste de 3 soirées dans une story, c'est du scroll direct.",
+     "Tu mélanges Bandol, Monte-Caro et Nice dans le même post, tu dilues le message au lieu de cibler une vibe précise, et tu ne mets aucune vraie photo d'ambiance ou d'artiste pour ancrer le désir."
+    ],
+    "risque": "Le post va passer inaperçu, zéro engagement, et ça va casser la dynamique du compte en montrant que Teufy ne sait même pas faire une belle affiche, c'est de la pub gratuite pour les organisateurs locaux sans contrepartie.",
+    "amelioration": "Passe sur un carrouel statique avec 3 slides, une par soirée, affiche officielle en couverture, nom de l'artiste en gros, infos pratiques en bas, et un CTA clair vers le site, c'est ça qui fait des partages et des enregistrements."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Supprimer le titre moqueur et le CTA 'envoie au pote' qui sonnent faux. Remplacer par un titre factuel et direct : 'Ce samedi 19/12 : House à Monaco et DJ à Bandol'. Garder la liste des 3 soirées avec les horaires exacts, taguer @villedebandol, et insérer une vraie photo du Castelroc ou du Black Box en couverture pour respecter la règle du 'montrer le sujet en vrai'.",
+    "arguments": [
+     "Le titre 'Moi qui avais dit je sors pas' est un cliché de contenu générique qui ne cible pas la Côte d'Azur et ne donne pas envie de réserver, il dilue la promesse du compte.",
+     "L'absence de visuel concret (affiche ou photo réelle) sur une liste de 3 soirées différentes viole la règle du 'montrer le sujet en vrai' et fait paraître le post comme un simple texte sans valeur ajoutée visuelle.",
+     "Le format liste de 3 soirées sans hiérarchisation ni prix visibles dans le texte ne passe pas le test des 15 000 : c'est trop flou pour un jeune qui veut savoir où aller et combien ça coûte sans cliquer."
+    ],
+    "note": 3,
+    "risque": "Le post sera perçu comme du remplissage générique, générant zéro engagement et une baisse de la crédibilité de l'agenda par rapport à des comptes locaux plus précis.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée. La fiche de soirée ne contient pas de source indiquant l'heure exacte pour le village de Noël ; l'heure 18h est supposée, pas confirmée.",
+     "Le format « reel-samedi » est correct mais le contenu ne respecte pas la DA du flux : aucune photo officielle ni affiche, seulement une vidéo sans visuel de la soirée.",
+     "Le post mentionne un compte vérifié (@villedebandol) mais ne respecte pas la règle de ne pas inclure d'alcool ou de rareté ; le texte ne contient pas ces éléments, mais il manque la mention explicite des horaires, prix et billets, ce qui est obligatoire pour le format « pret ».",
+     ""
+    ],
+    "risque": "Faible portée et perte de crédibilité auprès de la communauté étudiante, car le contenu ne fournit pas d'information vérifiable et ne respecte pas les exigences de transparence du directeur.",
+    "amelioration": "Ajouter la photo officielle de l'affiche du village de Noël, préciser l'heure exacte, le prix et le lien de réservation, et supprimer toute mention implicite d'alcool ou de rareté. Vérifier que la vidéo respecte la DA du flux (couleurs, mise en page) avant publication."
+   },
+   {
+    "id": "nathan-lefevre",
+    "nom": "Nathan Lefèvre",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des soirées sans préciser les dates exactes dans le format ISO requis, ce qui viole la règle de transparence ; il faut ajouter les dates précises et les horaires exacts.",
+     "Le post ne respecte pas la règle de la DA : il n’y a pas d’affiche officielle ou de photo de la soirée, seulement une légende texte ; il faut ajouter une image officielle de la soirée pour être conforme.",
+     "Il manque la mention des comptes vérifiés pour les autres lieux (Monaco, Nice) ; il faut taguer @castelroc et @blackbox_nice si vérifiés pour éviter de laisser un seul tag.",
+     ""
+    ],
+    "risque": "Le post risque d’être retiré pour non-conformité aux règles de transparence et de DA, ce qui réduira la portée et l’engagement.",
+    "amelioration": "Ajouter les dates précises (par ex. 19/12/2026), les horaires exacts, les affiches officielles, et taguer les comptes vérifiés des autres lieux."
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'accroche meme au format reel brut est un excellent vecteur de partages pour dynamiser le compte, mais le grand ecart entre un village de Noel a Bandol, de la tech house a Monaco et une salle a Nice manque cruellement de coherence.",
+     "Le tableau des soirees est totalement vide dans les donnees sources, ce qui viole la regle de controle strict des horaires et des genres musicaux avant publication.",
+     "Un reel de recommandation doit respecter les standards visuels d'un Dice ou d'un Shotgun en integrant les visuels reels ou des apercus authentiques des lieux, et non un simple texte plaque."
+    ],
+    "risque": "Perdre en credibilite produit aupres des 15 000 jeunes cibles en proposant une selection fourre-tout qui ne convertit pas vers le site web.",
+    "amelioration": "Resserrer la selection sur une ligne claire, integrer au montage des extraits reels ou affiches officielles de chaque lieu, et documenter proprement les fiches evenements dans la source."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L accroche meme et le call to action de partage parlent direct aux etudiants, c est le bon ton provocateur et viral pour faire decoller les partages.",
+     "La selection manque de coherence : balancer le marche de Noel de Bandol a 18 h a cote d un set tech house a Monaco, ca ne passe pas le test des 15 000 jeunes qui cherchent une vraie teuf de samedi soir.",
+     "La mention heures de Paris fait totalement robot deconnecte de la realite locale azureenne et casse le cote pro digne d un Dice ou Shotgun."
+    ],
+    "risque": "Faire fuir la cible etudiante vers Shotgun en proposant des animations familiales de marche de Noel plutot que des vraies soirees clubbing.",
+    "amelioration": "Remplacer l animation de Bandol par un vrai plan etudiant ou un clubbing house a Nice, supprimer la mention des heures de Paris et caler une video de l appli Teufy en cours d utilisation pour montrer concretement comment on degaine sa soiree."
+   },
+   {
+    "id": "kevin-romano",
+    "nom": "Kevin Romano",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale de fiches sources dans les métadonnées (tableau 'soirees' vide) : impossible de vérifier les horaires, les programmations ou les prix, ce qui viole la règle stricte sur les informations non vérifiées.",
+     "L'écart éditorial échoue au test des 15 000 jeunes : mixer le village de Noël de Bandol à 18 h avec de la tech house à Monaco et un concert au Black Box manque d'identité et ne ressemble en rien à la précision d'un Shotgun ou d'un Dice.",
+     "Le format vidéo repose sur un gimmick textuel réchauffé ('Moi qui avais dit...') sans préciser le support visuel, au détriment de vraies affiches ou d'extraits live concrets."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public 17-30 ans en publiant un agrégat fourre-tout sans sources techniques vérifiables ni ligne musicale identifiable.",
+    "amelioration": "Injecter les fiches complètes des événements avec leurs sources exactes, et resserrer la sélection sur un carrousel thématique fort (par exemple le choc tech house à Monaco vs live à Nice) en affichant les visuels officiels."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les métriques de Meta Business Suite confirment l'échec de ce type de reel générique : le format similaire du 5 décembre a plafonné à zéro enregistrement et zéro partage, loin de l'impact des classements thématiques comme le top techno à 33 partages.",
+     "L'angle narratif du meme réchauffé manque cruellement de consistance : disperser trois événements de Bandol à Monaco sans fil conducteur n'apporte aucune valeur de curation pour les 15 000 jeunes qui attendent un guide pointu digne de Dice.",
+     "Le champ des soirées est vide dans les métadonnées et un seul flux vidéo risque de noyer les événements sans afficher leurs visuels officiels, ce qui déroge à l'obligation de montrer le sujet en vrai."
+    ],
+    "risque": "Générer une vidéo consommée passivement qui produit un taux d'enregistrement nul et dégrade notre crédibilité éditoriale sans inciter à visiter le site.",
+    "amelioration": "Restructurer le contenu sous un format avant / après percutant mettant en scène le dilemme du samedi soir opposé à l'ambiance réelle des clubs, puis basculer sur un classement clair intégrant les affiches officielles et les styles musicaux précis."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le concept du meme « Moi qui avais dit je sors pas » est éculé et vu partout sur TikTok depuis trois ans ; pour se démarquer et faire pro comme Shotgun ou Dice, une vidéo doit montrer l'appli Teufy en usage réel avec une navigation fluide.",
+     "La couverture du Reel n'est ni définie ni calibrée sur notre charte : sans visuel d'accroche soigné sur fond crème ou corail intégrant des extraits des affiches officielles, le post va créer une vignette sombre et terne qui plombera la grille du feed.",
+     "Le listing en légende juxtapose Bandol, Monaco et Nice sans impact visuel direct, privant les utilisateurs des éléments graphiques forts des vraies affiches de ces événements."
+    ],
+    "risque": "Projeter une image de page de mèmes amateur et générique plutôt que celle d'un média prescriptor haut de gamme, ce qui décrédibilise l'appli auprès des 17-30 ans et ruine la cohérence visuelle du flux.",
+    "amelioration": "Remplacer la vidéo par une capture animée de l'interface de l'appli en train de filtrer ces trois plans du samedi, et imposer une couverture dédiée respectant notre DA crème et corail avec les affiches officielles détourées."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les chiffres sont clairs : le dernier Reel pret du 5 decembre a genere 702 de portee mais zero enregistrement et zero partage, prouvant que ce format meme video sans valeur visuelle forte ne convertit pas notre cible.",
+     "La direction artistique de la grille est compromise : aucune couverture chartree en creme et corail n est definie pour ce Reel, risquant d afficher une vignette video sombre et terne qui ne repond pas au standard pro impose.",
+     "Le post ne montre pas les vrais sujets : aligner trois soirees en legende sans afficher les visuels officiels ni des photos d ambiance de foule empeche de valider le test d attractivite aupres des 15 000 jeunes."
+    ],
+    "risque": "Affaiblir la DA de la grille avec une miniature video terne et non chartree, tout en generant un visionnage passif sans enregistrements ni clics vers le site.",
+    "amelioration": "Ajouter une couverture dediee respectant la charte Teufy (teintes creme et corail, titrage lisible pour la grille) et integrer dans la video les vraies affiches ou des extraits visuels des soirees mentionnees."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lou-ndiaye",
+    "repond_a": "kevin-romano",
+    "argument": "Kevin a totalement raison sur le plan technique et produit : le tableau des soirees est vide, ce qui nous prive des prix, des horaires exacts et des liens de billetterie. Sans ces elements clairs, nous ne pouvons mettre en place aucun tunnel de conversion digne de Dice ou Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a vu juste en soulignant qu un simple texte sur une video generique est depasse. Pour capter les 15 000 jeunes sans trahir nos regles, ce Reel doit imperativement mettre en scene l interface de l application Teufy en navigation reelle plutot qu un pave de texte indigeste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim souleve le probleme central : sans visuels concrets ni affiches officielles integrees dans la video, nous serons zappes en une seconde. Il faut restructurer le contenu pour montrer les lieux en situation reelle conformement aux exigences de notre DA.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ayoub-blanc",
+    "repond_a": "kevin-romano",
+    "argument": "L absence de donnees sources dans la fiche technique met directement en danger notre promesse de marque. Teufy ne peut pas se permettre d inventer des horaires ou des programmations artistiques sans fiche validee, le risque pour notre reputation est trop eleve.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya pointe la faiblesse de l engagement, mais le probleme de fond est que les metadonnees sont inexistantes. Sans fiches evenements rattachees, il est impossible de tracer les clics sortants ou de garantir le respect du delai de dix jours entre deux publications.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine a parfaitement cible l absurdite de la programmation : melanger des animations familiales sur le quai de Bandol a 18 h avec un clubbing nocturne a Monaco brouille notre positionnement et decridibilise Teufy aupres des clubbers.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a souligne la presence d artistes et de lieux non sources. Pour la house et la tech house au Castelroc, nous devons verifier la programmation exacte a la source avant d envoyer notre public vers une soiree dont nous ne maitrisons pas les parametres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan a raison : l accroche textuelle est un cliche sans ancrage local. Si nous gardons le ton humoristique, il doit servir un vrai guide lisible sur smartphone avec des tarifs explicites, sinon nous allons droit vers un nouvel echec a zero partage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "baptiste-meziane",
+    "argument": "Baptiste tente de sauver le cote viral du meme, mais ce post n est qu un listing paresseux sans aucune matiere graphique. Les 17-30 ans ne lisent pas un pavillon de texte en legende sur un Reel statique, c est une publication fantome assurée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine fantasme sur la viralite d une phrase lue mille fois, mais les chiffres du 5 decembre ont demontre le contraire. Sans affiche officielle ni exclusivite locale percutante, aucun jeune de la Cote n enverra cette video a ses amis.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a mis le doigt sur la faille critique : le tableau technique est vide. Nous risquons de voir des commentaires d abonnés furieux reclamant les prix et les acces reels, exposant notre manque de rigueur en public.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nathan-lefevre",
+    "repond_a": "camille-lemoine",
+    "argument": "Les chiffres rappeles par Camille prouvent que le visionnage passif ne mene nulle part sans call to action oriente billetterie. Pour convertir, il faut imperativement adosser la video a des fiches soirees precises avec les prix d entree.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "louis-bouzid",
+    "argument": "Je rejoins Louis sur la solution technique : au lieu d un texte abstrait, transformons ce Reel en demonstration dynamique de l application en pleine recherche de soirees du samedi, ce qui servira nos objectifs de telechargement et d usage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a souleve un detail symptomatique : ecrire heures de Paris pour un agenda azureen donne l impression que le contenu est automatise par une agence parisienne. Nous devons corriger ce vocabulaire pour reaffirmer notre proximite.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kevin-romano",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a isole l infraction majeure : le tableau soirees etant vide, chaque mention en legende releve d informations non verifiees selon la charte interne. Sur le plan editorial et reglementaire, ce draft ne peut pas etre valide en l etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "inaya-ricci",
+    "argument": "Les donnees du 5 decembre sur un format similaire sont sans appel avec zero enregistrement. Si nous ne fournissons pas de fiches verifiees ni de selection thematique tranchee, la portee organique restera sterile.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux confirme l urgence visuelle : publier ce Reel sans miniature etudiee en creme et corail va saboter la coherence du flux. Il faut imposer une couverture conforme a la DA du directeur avant toute mise en ligne.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis decrit parfaitement l ecueil : nous allons heriter d une case noire et terne sur la grille si nous ne cadrons pas la miniature. De plus, l absence totale des affiches officielles prive le public de reperes visuels essentiels.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "solene-aubert",
+    "victor-meziane",
+    "salome-lemoine",
+    "thomas-laurent",
+    "lilou-ba",
+    "amine-santos",
+    "nassim-marchetti",
+    "assia-mercier",
+    "mathis-romano",
+    "mia-hamdi",
+    "clement-diallo",
+    "solene-ricci",
+    "quentin-lemoine",
+    "tom-benali",
+    "quentin-moreau",
+    "lilou-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-19-reel-samedi-suite",
+   "titre": "Moi qui avais dit « je sors pas »",
+   "type": "pret",
+   "variante": "2026-12-19-reel-samedi",
+   "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ? Toutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio). Envoie ça au pote qui dit toujours « je sors pas ». TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée au Black Box : aucune fiche source officielle n'est renseignée dans le champ « soirees », rendant invérifiables et non sourcés la tenue de l'événement le samedi 19 décembre 2026, l'horaire de 20 h 30, le lieu (Black Box à Nice), les artistes Stella Peel, Tessina et Old Ships, ainsi que les tarifs.",
+  "le": "2026-12-19T17:10:15.086Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 12,
+   "refuser": 6
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée au Black Box : aucune fiche source officielle n'est renseignée dans le champ « soirees », rendant invérifiables et non sourcés la tenue de l'événement le samedi 19 décembre 2026, l'horaire de 20 h 30, le lieu (Black Box à Nice), les artistes Stella Peel, Tessina et Old Ships, ainsi que les tarifs."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle a été purgée de toute mention factuelle non sourcée (Black Box, artistes, horaires ou tarifs non vérifiés). Le texte se concentre désormais sur une accroche générique et renvoie vers le site pour le détail des événements. Aucun fait écrit dans la légende ne contredit ou n'outrepasse les données vérifiées.",
+   "corrections": [
+    "Veiller à ce que la vignette de couverture du Reel respecte rigoureusement la charte graphique en crème et corail lors de la mise en ligne pour préserver l'harmonie du feed."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La redaction en chef a valide le post apres la suppression complete des mentions non sourcees, eliminant ainsi le risque d'erreur factuelle. Bien que le meme soit un classique du genre, ce format video de soiree repond a nos objectifs de viralite et de partage, a condition d'etre parfaitement execute visuellement.",
+   "corrections": [
+    "Assurer une vignette de couverture rigoureusement conforme a la DA sur fond creme et corail pour eviter toute case sombre dans la grille du compte.",
+    "Mettre en scene la video avec l'application Teufy en cours d'utilisation reelle pour apporter une vraie valeur produit et convertir le visionnage en visites sur le site.",
+    "Veiller a ce qu'aucun visuel associe n'affiche d'alcool de maniere ostensible lors du montage final."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "verdict": "corriger",
+    "note": 4,
+    "arguments": [
+     "La légende mentionne des lieux et artistes qui ne sont pas accompagnés d'affiches officielles ou de vraies photos, ce qui contrevient à la règle d'afficher le sujet en vrai.",
+     "Le texte utilise le ton « Envoie ça au pote » et un style trop familier, risquant de ne pas passer le test des 15 000 jeunes ciblés en termes de pertinence et de professionnalisme attendu (style Shotgun/Dice).",
+     "Le post ne précise aucun prix, aucune information de billet et ne renvoie clairement vers la page de réservation, ce qui rend la promesse du titre incomplet et viole la règle de tenir la promesse du contenu."
+    ],
+    "risque": "Non‑conformité aux exigences légales du directeur (absence d'affiche officielle et de photo réelle) pouvant entraîner le refus de publication et nuire à la crédibilité de la marque.",
+    "amelioration": "Intégrer l'affiche officielle de chaque soirée citée (au format 1080x1080 ou 1080x1350) avec les logos des organisateurs, ajouter les prix et le lien direct de billetterie, et reformuler la légende en mode « Découvrez les soirées du samedi 19 / 12 : … » pour rester professionnel tout en restant engageant."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne trois soirées dont les artistes et lieux ne sont pas présents dans la fiche source ; cela contrevient à la règle d'absence d'information inventée.",
+     "Seul le compte @villedebandol est vérifié et tagué, les autres mentions (Xmasroc, Castelroc, Black Box) ne sont pas dans la liste des comptes vérifiés, ce qui enfreint la consigne de ne taguer que les comptes déjà validés.",
+     "Le post regroupe plusieurs événements différents alors que le format \"pret\" doit présenter une seule soirée avec ses informations précises (heure, prix, lien), sinon la promesse du titre n’est pas tenue."
+    ],
+    "risque": "Publication d’informations non vérifiées qui pourrait entraîner une perte de crédibilité auprès des 15 000 jeunes ciblés et une sanction du directeur pour non‑respect des règles de contenu.",
+    "amelioration": "Concentrer le Reel sur une seule soirée dont toutes les données (date, heure, lieu, artistes, style musical) sont présentes dans la fiche source, taguer uniquement les comptes Instagram vérifiés listés, et ajouter une vraie affiche officielle en visuel pour respecter la DA."
+   },
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La légende mentionne des soirées sans afficher les affiches officielles ou photos vérifiées, contre la règle d’afficher le sujet en vrai.",
+     "Le post ne respecte pas le format car il s’agit d’un Reel avec texte uniquement, alors que la DA du flux impose des couvertures de grille et une mise en page corail/crème.",
+     "Le ton « Envoie ça au pote » ressemble à une fausse rareté et incite à partager sans valeur ajoutée, ce qui n’est pas conforme aux exigences de pertinence et de professionnalisme."
+    ],
+    "risque": "Non‑conformité aux exigences visuelles et éditoriales peut entraîner un rejet par le directeur et diminuer la crédibilité auprès de la cible de 15 000 jeunes.",
+    "amelioration": "Intégrer les affiches officielles des trois soirées (format carré, couleurs corail/crème) en carrousel, taguer les comptes vérifiés associés et ajouter un micro‑trottoir vidéo d’un participant qui parle de son expérience du week‑end, afin de respecter la DA et d’enrichir le contenu."
+   },
+   {
+    "id": "ayoub-blanc",
+    "nom": "Ayoub Blanc",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de la vraie affiche officielle ou vraie photo ; il ne comporte aucune image d’affiche, seulement un texte générique.",
+     "Les horaires et lieux sont présentés sous forme de liste sans validation de la source ; il faut s’assurer que chaque soirée provient d’une fiche officielle, sinon c’est de la désinformation.",
+     "Le texte utilise un ton trop familier et ne garantit pas la promesse du titre (« Moi qui avais dit « je sors pas » ») avec un appel à l’action clair et mesurable, ce qui affaiblit l’impact."
+    ],
+    "risque": "Non‑conformité aux exigences du directeur (absence d’affiche officielle et possible information non‑vérifiée) qui pourrait entraîner un refus de publication et nuire à la crédibilité de Teufy.",
+    "amelioration": "Intégrer l’affiche officielle de l’une des soirées listées (par ex. la soirée au Black Box, Nice) en tant que visuel, vérifier chaque événement via la fiche source et reformuler la légende pour mettre en avant le lien bio avec un appel à l’action précis (« Réserve ta place avant 22 h ») tout en conservant le ton provocateur mais factuel."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La fiche ne contient aucune source fiable (date, heure, lieu, prix, artistes) pour les trois soirées mentionnées ; le format exige que ces éléments proviennent d’une fiche officielle.",
+     "Le tableau « soirees » est vide alors que le texte en légende en liste trois événements ; cela viole la règle de cohérence entre texte et données structurées.",
+     "Le post ne respecte pas la contrainte de ne pas republier une même soirée avant 10 jours, car aucune référence à la date de la dernière publication n’est fournie, ce qui risque de créer un doublon non contrôlé."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant entraîner une perte de crédibilité et un risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Remplir le champ « soirees » avec les fiches officielles de chaque événement (date, heure, lieu, prix, artistes, source) et ajouter une image officielle de l’affiche ou du lieu avant de republier."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des horaires en heure de Paris alors que le public cible est sur la Côte d'Azur ; il faut préciser l'heure locale pour éviter la confusion.",
+     "2. Le post ne respecte pas la règle de ne pas inclure d'images d'ambiance sans affiches officielles ; il n'y a pas d'affiche de la soirée du village de Noël, donc le visuel est non conforme.",
+     "3. Le hashtag #TeufyParty est trop générique et ne respecte pas la politique de DA qui exige des hashtags ciblés (ex. #TeufyBandol)."
+    ],
+    "risque": "Perte de crédibilité auprès des 25-30 ans qui s'attendent à des infos précises et visuellement cohérentes.",
+    "amelioration": "Ajouter l'affiche officielle du village de Noël, convertir les horaires en heure de la Côte d'Azur, et remplacer le hashtag générique par un hashtag officiel de Teufy."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La légende mentionne des soirées sans préciser les artistes ou styles exacts, violant la règle d’authenticité et de source; elle ne respecte pas le format « format prêt » qui exige des détails précis.",
+     "2. Le post ne contient qu’une seule image alors que le format « reel » demande une vidéo; la présence de « video:true » mais pas de vidéo réelle crée un conflit de format.",
+     "3. Le hashtag #TeufyParty est présent, mais aucune mention d’un compte vérifié autre que @villedebandol, alors que les soirées incluent des lieux à Monaco et Nice qui ne sont pas tagués, ce qui limite la portée et l’engagement."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à la non-conformité aux règles de Teufy, pouvant entraîner un rejet par le directeur.",
+    "amelioration": "Remplacer la légende par une version courte et précise, ajouter la vidéo correspondante, taguer les comptes vérifiés des lieux (ex. @monacocastelroc, @blackboxnice) et préciser les artistes et styles pour chaque soirée."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "amelioration": "Ajouter une ligne de prix ou 'prix en bio' pour chaque événement et remplacer le texte par une superposition dynamique sur l'audio pour maximiser la rétention.",
+    "arguments": [
+     "Le format 'pret' a déjà été testé le 05/12 avec un échec (0 partages) ; le titre 'Moi qui avais dit' est trop générique et ne crée pas de FOMO.",
+     "L'absence de prix dans la légende viole l'objectif de vitalité commerciale et freine la conversion vers teufyparty.com.",
+     "Le ton 'POV' est bon mais la structure en liste texte est illisible sur mobile ; il faut une DA plus percutante."
+    ],
+    "note": 4,
+    "risque": "Baisse d'engagement et non-respect de la promesse commerciale (prix/horaires) qui freine les réservations.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "C'est une liste de courses déguisée en post, zéro image, zéro affiche officielle, c'est illisible et ça ne fait pas pro, c'est de la pure information sans valeur visuelle.",
+     "Le format Reel avec une seule image et un pavé de 300 signes, c'est de la merière, personne ne va regarder une liste de 3 soirées dans une story, c'est du scroll direct.",
+     "Tu mélanges Bandol, Monte-Caro et Nice dans le même post, tu dilues le message au lieu de cibler une vibe précise, et tu ne mets aucune vraie photo d'ambiance ou d'artiste pour ancrer le désir."
+    ],
+    "risque": "Le post va passer inaperçu, zéro engagement, et ça va casser la dynamique du compte en montrant que Teufy ne sait même pas faire une belle affiche, c'est de la pub gratuite pour les organisateurs locaux sans contrepartie.",
+    "amelioration": "Passe sur un carrouel statique avec 3 slides, une par soirée, affiche officielle en couverture, nom de l'artiste en gros, infos pratiques en bas, et un CTA clair vers le site, c'est ça qui fait des partages et des enregistrements."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "amelioration": "Supprimer le titre moqueur et le CTA 'envoie au pote' qui sonnent faux. Remplacer par un titre factuel et direct : 'Ce samedi 19/12 : House à Monaco et DJ à Bandol'. Garder la liste des 3 soirées avec les horaires exacts, taguer @villedebandol, et insérer une vraie photo du Castelroc ou du Black Box en couverture pour respecter la règle du 'montrer le sujet en vrai'.",
+    "arguments": [
+     "Le titre 'Moi qui avais dit je sors pas' est un cliché de contenu générique qui ne cible pas la Côte d'Azur et ne donne pas envie de réserver, il dilue la promesse du compte.",
+     "L'absence de visuel concret (affiche ou photo réelle) sur une liste de 3 soirées différentes viole la règle du 'montrer le sujet en vrai' et fait paraître le post comme un simple texte sans valeur ajoutée visuelle.",
+     "Le format liste de 3 soirées sans hiérarchisation ni prix visibles dans le texte ne passe pas le test des 15 000 : c'est trop flou pour un jeune qui veut savoir où aller et combien ça coûte sans cliquer."
+    ],
+    "note": 3,
+    "risque": "Le post sera perçu comme du remplissage générique, générant zéro engagement et une baisse de la crédibilité de l'agenda par rapport à des comptes locaux plus précis.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée. La fiche de soirée ne contient pas de source indiquant l'heure exacte pour le village de Noël ; l'heure 18h est supposée, pas confirmée.",
+     "Le format « reel-samedi » est correct mais le contenu ne respecte pas la DA du flux : aucune photo officielle ni affiche, seulement une vidéo sans visuel de la soirée.",
+     "Le post mentionne un compte vérifié (@villedebandol) mais ne respecte pas la règle de ne pas inclure d'alcool ou de rareté ; le texte ne contient pas ces éléments, mais il manque la mention explicite des horaires, prix et billets, ce qui est obligatoire pour le format « pret ».",
+     ""
+    ],
+    "risque": "Faible portée et perte de crédibilité auprès de la communauté étudiante, car le contenu ne fournit pas d'information vérifiable et ne respecte pas les exigences de transparence du directeur.",
+    "amelioration": "Ajouter la photo officielle de l'affiche du village de Noël, préciser l'heure exacte, le prix et le lien de réservation, et supprimer toute mention implicite d'alcool ou de rareté. Vérifier que la vidéo respecte la DA du flux (couleurs, mise en page) avant publication."
+   },
+   {
+    "id": "nathan-lefevre",
+    "nom": "Nathan Lefèvre",
+    "pole": "site",
+    "poste": "Expert conversion",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende mentionne des soirées sans préciser les dates exactes dans le format ISO requis, ce qui viole la règle de transparence ; il faut ajouter les dates précises et les horaires exacts.",
+     "Le post ne respecte pas la règle de la DA : il n’y a pas d’affiche officielle ou de photo de la soirée, seulement une légende texte ; il faut ajouter une image officielle de la soirée pour être conforme.",
+     "Il manque la mention des comptes vérifiés pour les autres lieux (Monaco, Nice) ; il faut taguer @castelroc et @blackbox_nice si vérifiés pour éviter de laisser un seul tag.",
+     ""
+    ],
+    "risque": "Le post risque d’être retiré pour non-conformité aux règles de transparence et de DA, ce qui réduira la portée et l’engagement.",
+    "amelioration": "Ajouter les dates précises (par ex. 19/12/2026), les horaires exacts, les affiches officielles, et taguer les comptes vérifiés des autres lieux."
+   },
+   {
+    "id": "baptiste-meziane",
+    "nom": "Baptiste Meziane",
+    "pole": "app",
+    "poste": "Expert App Store (ASO)",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'accroche meme au format reel brut est un excellent vecteur de partages pour dynamiser le compte, mais le grand ecart entre un village de Noel a Bandol, de la tech house a Monaco et une salle a Nice manque cruellement de coherence.",
+     "Le tableau des soirees est totalement vide dans les donnees sources, ce qui viole la regle de controle strict des horaires et des genres musicaux avant publication.",
+     "Un reel de recommandation doit respecter les standards visuels d'un Dice ou d'un Shotgun en integrant les visuels reels ou des apercus authentiques des lieux, et non un simple texte plaque."
+    ],
+    "risque": "Perdre en credibilite produit aupres des 15 000 jeunes cibles en proposant une selection fourre-tout qui ne convertit pas vers le site web.",
+    "amelioration": "Resserrer la selection sur une ligne claire, integrer au montage des extraits reels ou affiches officielles de chaque lieu, et documenter proprement les fiches evenements dans la source."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L accroche meme et le call to action de partage parlent direct aux etudiants, c est le bon ton provocateur et viral pour faire decoller les partages.",
+     "La selection manque de coherence : balancer le marche de Noel de Bandol a 18 h a cote d un set tech house a Monaco, ca ne passe pas le test des 15 000 jeunes qui cherchent une vraie teuf de samedi soir.",
+     "La mention heures de Paris fait totalement robot deconnecte de la realite locale azureenne et casse le cote pro digne d un Dice ou Shotgun."
+    ],
+    "risque": "Faire fuir la cible etudiante vers Shotgun en proposant des animations familiales de marche de Noel plutot que des vraies soirees clubbing.",
+    "amelioration": "Remplacer l animation de Bandol par un vrai plan etudiant ou un clubbing house a Nice, supprimer la mention des heures de Paris et caler une video de l appli Teufy en cours d utilisation pour montrer concretement comment on degaine sa soiree."
+   },
+   {
+    "id": "kevin-romano",
+    "nom": "Kevin Romano",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale de fiches sources dans les métadonnées (tableau 'soirees' vide) : impossible de vérifier les horaires, les programmations ou les prix, ce qui viole la règle stricte sur les informations non vérifiées.",
+     "L'écart éditorial échoue au test des 15 000 jeunes : mixer le village de Noël de Bandol à 18 h avec de la tech house à Monaco et un concert au Black Box manque d'identité et ne ressemble en rien à la précision d'un Shotgun ou d'un Dice.",
+     "Le format vidéo repose sur un gimmick textuel réchauffé ('Moi qui avais dit...') sans préciser le support visuel, au détriment de vraies affiches ou d'extraits live concrets."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public 17-30 ans en publiant un agrégat fourre-tout sans sources techniques vérifiables ni ligne musicale identifiable.",
+    "amelioration": "Injecter les fiches complètes des événements avec leurs sources exactes, et resserrer la sélection sur un carrousel thématique fort (par exemple le choc tech house à Monaco vs live à Nice) en affichant les visuels officiels."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les métriques de Meta Business Suite confirment l'échec de ce type de reel générique : le format similaire du 5 décembre a plafonné à zéro enregistrement et zéro partage, loin de l'impact des classements thématiques comme le top techno à 33 partages.",
+     "L'angle narratif du meme réchauffé manque cruellement de consistance : disperser trois événements de Bandol à Monaco sans fil conducteur n'apporte aucune valeur de curation pour les 15 000 jeunes qui attendent un guide pointu digne de Dice.",
+     "Le champ des soirées est vide dans les métadonnées et un seul flux vidéo risque de noyer les événements sans afficher leurs visuels officiels, ce qui déroge à l'obligation de montrer le sujet en vrai."
+    ],
+    "risque": "Générer une vidéo consommée passivement qui produit un taux d'enregistrement nul et dégrade notre crédibilité éditoriale sans inciter à visiter le site.",
+    "amelioration": "Restructurer le contenu sous un format avant / après percutant mettant en scène le dilemme du samedi soir opposé à l'ambiance réelle des clubs, puis basculer sur un classement clair intégrant les affiches officielles et les styles musicaux précis."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le concept du meme « Moi qui avais dit je sors pas » est éculé et vu partout sur TikTok depuis trois ans ; pour se démarquer et faire pro comme Shotgun ou Dice, une vidéo doit montrer l'appli Teufy en usage réel avec une navigation fluide.",
+     "La couverture du Reel n'est ni définie ni calibrée sur notre charte : sans visuel d'accroche soigné sur fond crème ou corail intégrant des extraits des affiches officielles, le post va créer une vignette sombre et terne qui plombera la grille du feed.",
+     "Le listing en légende juxtapose Bandol, Monaco et Nice sans impact visuel direct, privant les utilisateurs des éléments graphiques forts des vraies affiches de ces événements."
+    ],
+    "risque": "Projeter une image de page de mèmes amateur et générique plutôt que celle d'un média prescriptor haut de gamme, ce qui décrédibilise l'appli auprès des 17-30 ans et ruine la cohérence visuelle du flux.",
+    "amelioration": "Remplacer la vidéo par une capture animée de l'interface de l'appli en train de filtrer ces trois plans du samedi, et imposer une couverture dédiée respectant notre DA crème et corail avec les affiches officielles détourées."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les chiffres sont clairs : le dernier Reel pret du 5 decembre a genere 702 de portee mais zero enregistrement et zero partage, prouvant que ce format meme video sans valeur visuelle forte ne convertit pas notre cible.",
+     "La direction artistique de la grille est compromise : aucune couverture chartree en creme et corail n est definie pour ce Reel, risquant d afficher une vignette video sombre et terne qui ne repond pas au standard pro impose.",
+     "Le post ne montre pas les vrais sujets : aligner trois soirees en legende sans afficher les visuels officiels ni des photos d ambiance de foule empeche de valider le test d attractivite aupres des 15 000 jeunes."
+    ],
+    "risque": "Affaiblir la DA de la grille avec une miniature video terne et non chartree, tout en generant un visionnage passif sans enregistrements ni clics vers le site.",
+    "amelioration": "Ajouter une couverture dediee respectant la charte Teufy (teintes creme et corail, titrage lisible pour la grille) et integrer dans la video les vraies affiches ou des extraits visuels des soirees mentionnees."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lou-ndiaye",
+    "repond_a": "kevin-romano",
+    "argument": "Kevin a totalement raison sur le plan technique et produit : le tableau des soirees est vide, ce qui nous prive des prix, des horaires exacts et des liens de billetterie. Sans ces elements clairs, nous ne pouvons mettre en place aucun tunnel de conversion digne de Dice ou Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a vu juste en soulignant qu un simple texte sur une video generique est depasse. Pour capter les 15 000 jeunes sans trahir nos regles, ce Reel doit imperativement mettre en scene l interface de l application Teufy en navigation reelle plutot qu un pave de texte indigeste.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim souleve le probleme central : sans visuels concrets ni affiches officielles integrees dans la video, nous serons zappes en une seconde. Il faut restructurer le contenu pour montrer les lieux en situation reelle conformement aux exigences de notre DA.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ayoub-blanc",
+    "repond_a": "kevin-romano",
+    "argument": "L absence de donnees sources dans la fiche technique met directement en danger notre promesse de marque. Teufy ne peut pas se permettre d inventer des horaires ou des programmations artistiques sans fiche validee, le risque pour notre reputation est trop eleve.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya pointe la faiblesse de l engagement, mais le probleme de fond est que les metadonnees sont inexistantes. Sans fiches evenements rattachees, il est impossible de tracer les clics sortants ou de garantir le respect du delai de dix jours entre deux publications.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine a parfaitement cible l absurdite de la programmation : melanger des animations familiales sur le quai de Bandol a 18 h avec un clubbing nocturne a Monaco brouille notre positionnement et decridibilise Teufy aupres des clubbers.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a souligne la presence d artistes et de lieux non sources. Pour la house et la tech house au Castelroc, nous devons verifier la programmation exacte a la source avant d envoyer notre public vers une soiree dont nous ne maitrisons pas les parametres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan a raison : l accroche textuelle est un cliche sans ancrage local. Si nous gardons le ton humoristique, il doit servir un vrai guide lisible sur smartphone avec des tarifs explicites, sinon nous allons droit vers un nouvel echec a zero partage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "baptiste-meziane",
+    "argument": "Baptiste tente de sauver le cote viral du meme, mais ce post n est qu un listing paresseux sans aucune matiere graphique. Les 17-30 ans ne lisent pas un pavillon de texte en legende sur un Reel statique, c est une publication fantome assurée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine fantasme sur la viralite d une phrase lue mille fois, mais les chiffres du 5 decembre ont demontre le contraire. Sans affiche officielle ni exclusivite locale percutante, aucun jeune de la Cote n enverra cette video a ses amis.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a mis le doigt sur la faille critique : le tableau technique est vide. Nous risquons de voir des commentaires d abonnés furieux reclamant les prix et les acces reels, exposant notre manque de rigueur en public.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nathan-lefevre",
+    "repond_a": "camille-lemoine",
+    "argument": "Les chiffres rappeles par Camille prouvent que le visionnage passif ne mene nulle part sans call to action oriente billetterie. Pour convertir, il faut imperativement adosser la video a des fiches soirees precises avec les prix d entree.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "baptiste-meziane",
+    "repond_a": "louis-bouzid",
+    "argument": "Je rejoins Louis sur la solution technique : au lieu d un texte abstrait, transformons ce Reel en demonstration dynamique de l application en pleine recherche de soirees du samedi, ce qui servira nos objectifs de telechargement et d usage.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a souleve un detail symptomatique : ecrire heures de Paris pour un agenda azureen donne l impression que le contenu est automatise par une agence parisienne. Nous devons corriger ce vocabulaire pour reaffirmer notre proximite.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "kevin-romano",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a isole l infraction majeure : le tableau soirees etant vide, chaque mention en legende releve d informations non verifiees selon la charte interne. Sur le plan editorial et reglementaire, ce draft ne peut pas etre valide en l etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "inaya-ricci",
+    "argument": "Les donnees du 5 decembre sur un format similaire sont sans appel avec zero enregistrement. Si nous ne fournissons pas de fiches verifiees ni de selection thematique tranchee, la portee organique restera sterile.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux confirme l urgence visuelle : publier ce Reel sans miniature etudiee en creme et corail va saboter la coherence du flux. Il faut imposer une couverture conforme a la DA du directeur avant toute mise en ligne.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis decrit parfaitement l ecueil : nous allons heriter d une case noire et terne sur la grille si nous ne cadrons pas la miniature. De plus, l absence totale des affiches officielles prive le public de reperes visuels essentiels.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "mia-leroy",
+    "nassim-lopez",
+    "leila-chaouch",
+    "inaya-mansouri",
+    "solene-fabre",
+    "arthur-nguyen",
+    "emma-bouzid",
+    "manon-barbier",
+    "karim-torres",
+    "dylan-lemoine",
+    "elsa-giraud",
+    "theo-ouali",
+    "lisa-boyer",
+    "assia-chevalier",
+    "quentin-bonnet",
+    "raphael-benali"
+   ]
+  }
+ }
+]

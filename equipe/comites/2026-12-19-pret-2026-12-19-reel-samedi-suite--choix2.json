@@ -1,0 +1,895 @@
+[
+ {
+  "post": {
+   "id": "pret-2026-12-19-reel-samedi-suite--choix2",
+   "titre": "Moi qui avais dit « je sors pas »",
+   "type": "pret",
+   "variante": "2026-12-19-reel-samedi",
+   "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ?\n\nDécouvrez les soirées du samedi 19 décembre (heures de Paris) :\n1. Soirées DJ du village de Noël, quai Charles-de-Gaulle, Bandol, 18 h (@villedebandol)\n2. Xmasroc, house et tech house avec Diego, Arkitek et Nico Farow au Castelroc, Monaco, 19 h 30\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça au pote qui dit toujours « je sors pas ».\n\n#TeufyParty"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirées DJ du village de Noël : aucune fiche événement n'est présente dans le champ « soirees », rendant impossibles à vérifier la tenue de l'événement le samedi 19 décembre, l'horaire de 18 h ainsi que le lieu (quai Charles-de-Gaulle, Bandol). ; Xmasroc : aucune fiche événement n'est fournie dans le champ « soirees », ce qui rend invérifiables et non sourcés la tenue de la soirée le samedi 19 décembre, l'horaire de 19 h 30, le lieu (Castelroc à Monaco), les artistes (Diego, Arkitek, Nico Farow) ainsi que les styles musicaux house et tech house.",
+  "le": "2026-12-19T17:16:24.405Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirées DJ du village de Noël : aucune fiche événement n'est présente dans le champ « soirees », rendant impossibles à vérifier la tenue de l'événement le samedi 19 décembre, l'horaire de 18 h ainsi que le lieu (quai Charles-de-Gaulle, Bandol).",
+    "Xmasroc : aucune fiche événement n'est fournie dans le champ « soirees », ce qui rend invérifiables et non sourcés la tenue de la soirée le samedi 19 décembre, l'horaire de 19 h 30, le lieu (Castelroc à Monaco), les artistes (Diego, Arkitek, Nico Farow) ainsi que les styles musicaux house et tech house."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le champ des soirées est entièrement vide dans les données sources, ce qui rend l'intégralité des informations citées dans la légende (horaires, lieux à Bandol et Monaco, artistes Diego, Arkitek et Nico Farow, styles house et tech house) strictement invérifiables et non sourcées, en violation directe avec la règle absolue de Teufy.",
+   "corrections": [
+    "Renseigner les fiches descriptives complètes et validées dans le champ « soirees » pour tous les événements cités afin de certifier les dates, horaires, lieux, programmations et styles musicaux.",
+    "Intégrer les affiches officielles ou des photos réelles des soirées plutôt qu'une simple vidéo mème sans élément concret, conformément à l'obligation de montrer le sujet en vrai.",
+    "Définir une vignette de couverture rigoureusement conforme à la charte graphique en crème et corail pour garantir la tenue esthétique de la grille Instagram."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé le post et la règle absolue de Teufy est enfreinte : le champ « soirees » est strictement vide, rendant invérifiables l'ensemble des faits annoncés dans la légende (horaires, lieux à Bandol et Monaco, artistes Diego, Arkitek et Nico Farow, genres house et tech house).",
+   "corrections": [
+    "Injecter dans le champ « soirees » les fiches d'événements complètes et sourcées pour chaque soirée mentionnée dans le post afin de certifier les dates, horaires, lieux, programmations et styles musicaux.",
+    "Montrer le sujet en vrai en intégrant les visuels officiels ou des captations réelles des événements au lieu d'une simple vidéo d'ambiance avec du texte.",
+    "Prévoir une vignette de couverture respectant la charte crème et corail pour sécuriser l'harmonie visuelle du feed."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ des soirées sources est strictement vide alors que le texte cite deux événements avec lieux, horaires, artistes et genres musicaux, ce qui enfreint directement la règle de base sur les données vérifiées.",
+     "Un concept meme sans intégration visuelle de l'application en usage ni affiches officielles ne passe pas le test des 15 000 jeunes et nuit à l'image professionnelle de Teufy.",
+     "L'absence de preuves concrètes bride totalement la conversion et le partage utile, comme le montrent nos statistiques d'enregistrements en berne sur les formats similaires."
+    ],
+    "risque": "Diffuser des horaires ou des programmations inexactes auprès de notre communauté locale, ruinant la confiance accordée à Teufy face à des plateformes comme Shotgun ou Dice.",
+    "amelioration": "Intégrer les fiches complètes des deux soirées dans les sources, filmer un vrai screencast de l'appli Teufy avec une cover crème et corail, et doubler le post d'une story interactive avec sticker sondage pour capter les indécis. Mes trois idées supplémentaires pour exploser la portée : un template meme CapCut tendance repéré sur TikTok Creative Center montrant le passage direct du canapé au club, un test en story demandant à quelle heure les abonnés craquent le samedi, et une mise en avant shatta ou house ultra rythmée pour dynamiser la bande-son."
+   },
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui rend l'integralite des details de la legende (artistes Diego, Arkitek, Nico Farow, horaires et styles musicaux a Bandol et Monaco) invérifiable et contraire a la regle de non-invention des donnees sources.",
+     "Absence des affiches officielles ou de visuels reels des soirees dans le contenu propose, reduisant le post a un meme video sans element concret pour inciter les 15 000 jeunes cibles a se deplacer.",
+     "Faible performance strategique averee : les tests recents sur le format pret revelent zero enregistrement et zero partage, prouvant que ce type de video generique n'apporte aucune valeur d'agenda."
+    ],
+    "risque": "Perdre toute credibilite aupres de l'audience et des organisateurs en publiant des programmations non verifiees issues d'une base de donnees vide, avec un taux d'engagement et de conversion nul vers le site teufyparty.com.",
+    "amelioration": "Renseigner systematiquement les fiches sources completes dans le champ soirees et integrer les visuels des affiches officielles dans le montage video ou sous format carrousel avec vignette creme et corail."
+   },
+   {
+    "id": "quentin-dupuis",
+    "nom": "Quentin Dupuis",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide dans les donnees, ce qui signifie que Bandol et le Xmasroc a Monaco avec leurs artistes et horaires sont balances sans aucune fiche source verifiee, violant la regle absolue de Teufy.",
+     "Le concept du meme je sors pas est bon pour gratter des partages sur un Reel, mais balancer un texte plat sans montrer les vraies affiches officielles ou l appli en action echoue completement au test des 15 000 personnes.",
+     "Une seule image video sans garantie sur la vignette cree encore le risque d avoir une case sombre et non conforme dans notre grille qui exige creme et corail."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience et des clubs en publiant des informations non sourcees susceptibles d etre fausses ou annulees.",
+    "amelioration": "Fournir les fiches sources officielles completes pour chaque soiree mentionnee, monter le Reel avec les visuels reels des soirees et verrouiller une couverture video creme et corail conforme a la charte."
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Infraction directe à la règle fondamentale : le champ source « soirees » est totalement vide, alors que la légende avance des lieux, horaires, artistes et genres musicaux non vérifiables.",
+     "Échec au test des 15 000 jeunes : un Reel au concept générique de meme sans mise en avant d'affiches officielles ni valeur ajoutée produit ressemble à du remplissage amateur, loin des standards de Shotgun ou Dice.",
+     "Absence complète de données utiles comme les tarifs ou les accès billetterie, ce qui empêche toute conversion vers le site teufyparty.com et affaiblit les enregistrements."
+    ],
+    "risque": "Tromper notre audience et ruiner la crédibilité de la marque en publiant des programmations non sourcées dont nous ne maîtrisons ni la tenue ni les détails contractuels.",
+    "amelioration": "Injecter les fiches officielles complètes dans le champ « soirees » avant rédaction, intégrer les visuels d'affiches réelles dans le montage et calibrer la couverture sur la charte crème et corail."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide. D'ou sortent la soiree Xmasroc a Monaco, le style tech house et les artistes Diego, Arkitek et Nico Farow ? Sans fiche source dans les donnees, c'est une violation directe de la regle zero invention de Teufy.",
+     "Le concept textuel de meme sans integration de l'application Teufy en usage reel ne montre rien du produit. Sur Shotgun ou DICE, les formats qui cartonnent prouvent immediatement la valeur de l'outil a l'ecran au lieu de faire du remplissage.",
+     "Aucune affiche officielle n'est integree dans le concept visuel du Reel, on retombe dans le piege du texte generique sur fond flou, ce qui rate completement le test des 15 000 jeunes."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 utilisateurs et des organisateurs partenaires en publiant des programmations sans source validee dans la base Teufy.",
+    "amelioration": "Renseigner les fiches sources completes des soirees dans les donnees et monter le Reel avec une capture de l'application Teufy en cours d'utilisation montrant les affiches officielles des evenements electro du samedi."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale de données dans le champ soirees : d'où sortent les artistes Diego, Arkitek, Nico Farow et le style house pour Monaco ? Sans fiche source officielle, c'est une violation directe de la règle d'or d'exactitude.",
+     "Le test des 15 000 jeunes n'est absolument pas passé : un texte générique de meme associé au village de Noël de Bandol sans visuel d'affiche officielle ni DA soignée donne un rendu amateur indigne de Shotgun ou Dice.",
+     "La vidéo n'exploite ni une capture de l'application en usage réel ni un format de top ou classement percutant, ce qui va plomber le taux d'enregistrement et la conversion vers teufyparty.com."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public clubbing azuréen en publiant des programmations non vérifiées à Monaco, tout en générant un engagement nul faute d'affiche et de vraie démonstration produit.",
+    "amelioration": "Renseigner les fiches sources officielles complètes dans l'outil, transformer ce Reel en un top dynamique montrant l'écran de l'application Teufy en action avec les vraies affiches, et compléter par une story interactive pour faire voter la communauté."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : balancer des noms d artistes, des styles house ou tech house et des horaires a Monaco et Bandol sans aucune fiche source valide est une violation directe des regles Teufy.",
+     "Le concept du meme video sans demonstrateur produit est creux : on veut voir l application Teufy utilisee en conditions reelles sur smartphone pour donner envie et convertir en reservations.",
+     "Echec total au test des 15 000 jeunes : balancer une liste texte sans aucune affiche officielle ni extrait musical ne rivalise pas une seconde avec Dice ou Shotgun."
+    ],
+    "risque": "Perdre toute credibilite aupres des clubbers de la Cote d Azur en publiant des informations non sourcees, tout en enregistrant un taux de conversion nul faute de mise en avant concrete de l application.",
+    "amelioration": "Renseigner obligatoirement les fiches completes dans le champ soirees avec leurs affiches officielles, puis tourner un Reel axe sur l interface de Teufy en usage reel montrant la decouverte de ces soirees sur la carte."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui rend impossible la verification des dates, horaires, lieux et styles musicaux comme la house a Monaco ou le DJ set a Bandol, violant directement la regle absolue de non-invention.",
+     "Le grand ecart geographique entre Bandol et Monaco dans un seul et meme format court brouille le ciblage et n apporte aucune valeur concrète aux jeunes de la Cote d Azur qui cherchent un plan coherent.",
+     "L idee du POV humoristique est un bon levier d engagement, mais balancer des noms sans afficher les visuels officiels ou les visages des artistes tue la promesse qualitative digne de Shotgun ou Dice."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience et des organisateurs en relayant des informations invérifiables, avec le risque de pointer vers des soirees annulees ou des line-up errones.",
+    "amelioration": "Renseigner les fiches sources completes, puis valoriser le Castelroc avec son affiche officielle en proposant trois idees supplementaires : un POV des coulisses cote bar et orga qui preparent le rush, un debat tranche en commentaire sur le couvre-feu du samedi, et un jeu concours express pour faire gagner deux entrees."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ des soirées est strictement vide. Aucune fiche source n'est fournie pour justifier les événements cités dans la légende, qu'il s'agisse des horaires, des lieux ou des artistes Diego, Arkitek et Nico Farow, ainsi que des genres house et tech house attribués à la soirée Xmasroc.",
+     "La règle Teufy impose de montrer le sujet en vrai avec une affiche officielle ou une photo authentique de l'événement. Un Reel vidéo humoristique générique sans visuel concret de programmation ne passe pas le test de crédibilité face à des plateformes comme Shotgun ou Dice.",
+     "Ce type de format mème sans valeur d'information vérifiée génère des taux d'engagement nuls, comme le prouve notre historique sur les variantes similaires qui n'apportent ni enregistrements ni partages pérennes."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience cible de 17-30 ans en publiant des informations non sourcées et non vérifiables, tout en dégradant le positionnement professionnel du compte Teufy.",
+    "amelioration": "Remplir rigoureusement les fiches sources complètes des événements dans les données du post, puis remplacer ce concept de mème par un classement vidéo ou carrousel montrant les vraies affiches officielles sur fond crème et corail."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : mentionner des artistes, des styles musicaux et des horaires a Monaco ou Bandol sans aucune fiche source enfreint directement la regle non negociable sur la fiabilite des donnees.",
+     "Le concept « Moi qui avais dit je sors pas » est use jusqu'a la corde : c'est du rechauffe vu mille fois sur TikTok et Konbini, totalement indigne du standard Shotgun ou Dice aupres des 15 000 jeunes.",
+     "Le format annonce une simple video sans integrer la moindre affiche officielle ni photo reelle d'organisateur ou de DJ, ce qui contrevient a l'obligation de montrer le sujet en vrai."
+    ],
+    "risque": "Passer pour un compte amateur sans personnalite qui reposte des memes perimes tout en risquant d'induire le public en erreur avec des informations non certifiees par les organisateurs.",
+    "amelioration": "Fournir les fiches sources officielles pour ces soirees et abandonner ce meme fade. Je propose trois options bien plus percutantes : 1) Un format coulisses montrant le soundcheck l'apres-midi et la montee de pression des organisateurs ; 2) Un reel avant / apres radical confrontant le club desert a 17h avec la foule en sueur a 2h du matin ; 3) Un focus esthetique facon annees 2000 mettant en valeur les vraies affiches graphiques et les vinyles des artistes programmés."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ source des soirees est absolument vide : vous annoncez des artistes, des styles house et tech house et des horaires precis a Monaco et Bandol sans aucune fiche d'evenement pour le prouver, ce qui viole frontalement la regle absolue de Teufy sur la veracite des donnees.",
+     "Le format POV et humour est sur le papier un excellent levier de viralite pour notre cible, mais plaquer une liste textuelle sans montrer la realite du terrain, une vraie foule qui vibre ou l'affiche officielle detruit la promesse et fait passer Teufy pour un compte amateur face a Dice ou Shotgun.",
+     "Le test des 15 000 jeunes n'est absolument pas passe : aucun clubber de 17 a 30 ans ne va enregistrer ou partager une video qui balance deux lignes de texte non sourcees sans immersion ni valeur ajoutee concrete."
+    ],
+    "risque": "Un retour de flamme brutal et une perte de credibilite publique si un DJ ou un etablissement conteste les horaires ou la programmation sur les reseaux, ce qui ruinera nos efforts pour devenir le referent de la nuit sur la Cote d'Azur.",
+    "amelioration": "Renseigner imperativement les fiches techniques completes des soirees dans les donnees sources, appuyer le reel sur de veritables images de foule ou des coulisses des lieux mentionnes, et afficher les affiches officielles avec une couverture conforme a notre charte creme et corail."
+   },
+   {
+    "id": "theo-ndiaye",
+    "nom": "Théo Ndiaye",
+    "pole": "site",
+    "poste": "Expert recherche Google",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide dans la requete, ce qui viole frontalement la regle absolue de Teufy : sans fiche source, il est impossible de certifier les horaires, lieux et artistes de Bandol et Monaco.",
+     "Le Reel s'appuie sur une accroche texte generique sans afficher les vraies affiches officielles ni montrer l'application Teufy, echouant completement au test des 15 000 jeunes qui veulent du concret facon Dice ou Shotgun.",
+     "Proposer un village de Noel municipal un samedi soir sans aucune alternative techno ou clubbing solide bride totalement notre portee organique et le potentiel de partages."
+    ],
+    "risque": "Diffuser des horaires non certifies a notre audience et perdre toute credibilite technique et communautaire avec un contenu non source qui n'apporte aucun trafic qualifie sur teufyparty.com.",
+    "amelioration": "Injecter les fiches sources completes dans l'objet de publication, integrer la veritable affiche de Xmasroc dans la video avec une cover creme et corail, et derouler trois idees fortes : une capture d'ecran dynamique du site teufyparty.com montrant la recherche en live pour booster le SEO et les visites, un meme axe sur le drop techno de fin de soiree qui renvoie vers le line-up, et un carrousel comparatif des clubs ouverts samedi soir."
+   },
+   {
+    "id": "paul-leroy",
+    "nom": "Paul Leroy",
+    "pole": "app",
+    "poste": "Chef de pôle experts communication d’appli mobile",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ source soirees est integralement vide : balancer les noms de Diego, Arkitek, Nico Farow ou le style house sans aucune fiche descriptive certifiee enfreint la regle cardinale de Teufy sur la verification des donnees.",
+     "Ce poncif use du reel meme Moi qui avais dit je sors pas est paresseux et ne montre aucune affiche officielle ni la vraie realite des soirees, manquant cruellement a notre exigence d authenticite visuelle.",
+     "Ce contenu echoue lamentablement au test des 15 000 jeunes : aucune plus-value de curation musicale comme le feraient DICE ou Shotgun, aucun ancrage dans notre DA corail et creme, et zero interet pour convertir vers le site."
+    ],
+    "risque": "Passer pour un compte communautaire amateur relayant des rumeurs d evenements non sources, ce qui detruit la confiance des utilisateurs et sabote l image de marque tech de Teufy.",
+    "amelioration": "Remplacer immediatement ce concept par un carrousel liste a fort taux d enregistrement ou un format avant / apres presentant les veritables affiches officielles des soirees valides en base, sous notre charte corail et creme. Idees supplementaires : 1) un carrousel focus rap et dancehall du week-end sur la Cote, 2) un format ecran produit inspire de Product Hunt demontrant la decouverte en direct sur teufyparty.com, 3) un avant / apres confrontation direct entre le samedi soir galere sans plan et la soiree ciblee avec les veritables line-ups."
+   },
+   {
+    "id": "alice-aubert",
+    "nom": "Alice Aubert",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Sur le plan éditorial, j'approuve totalement l'angle d'attaque humoristique en POV qui capte parfaitement les codes de la semaine et stimule le partage direct entre amis, mais cette bonne intention est totalement anéantie par le fait que le champ des soirées sources est rigoureusement vide, ce qui bafoue la règle fondamentale interdisant toute donnée non sourcée.",
+     "La légende mentionne la Xmasroc au Castelroc à Monaco et le village de Noël à Bandol avec des artistes et des styles précis sans qu'aucune fiche technique ne vienne attester l'exactitude des horaires, des prix ou de la programmation, ce qui empêche ce Reel de rivaliser avec les standards d'une curation professionnelle à la Shotgun pour nos 15 000 jeunes cibles.",
+     "Le format vidéo d'une seule ressource sans affichage des véritables affiches officielles ni captation de foule réelle laisse présager un visuel d'ambiance générique, en contradiction directe avec notre impératif de matérialiser les événements et de sécuriser une vignette crème et corail irréprochable dans la grille."
+    ],
+    "risque": "Diffuser des événements non sourcés expose Teufy à relayer des erreurs de programmation auprès de la scène locale, détruisant la confiance des utilisateurs et la crédibilité média de la marque.",
+    "amelioration": "Intégrer les fiches sources officielles complètes dans les métadonnées pour chaque soirée citée, conserver le ton POV en l'adossant aux véritables affiches officielles, et verrouiller une couverture conforme à notre charte graphique crème et corail."
+   },
+   {
+    "id": "juliette-boyer",
+    "nom": "Juliette Boyer",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "J'adore le parti pris POV et humour sur le pote qui jurait de rester au lit, c'est parfait pour maximiser les partages en DM comme sur Konbini, mais le champ soirees est strictement vide : injecter des artistes et styles musicaux sans fiche source officielle viole la regle absolue de Teufy.",
+     "La promesse du hook humoristique est coupee net par une liste plate de seulement deux soirees sans affiches officielles ni visuels reels, ce qui echoue totalement au test des 15 000 jeunes habitues aux standards de Shotgun ou Dice.",
+     "Proposer un Reel d'agenda du samedi sans verifier les horaires et les prix via la base de donnees expose le compte a relayer des informations fausses ou obsoletes."
+    ],
+    "risque": "Perdre la confiance de la communaute en publiant des programmations inventees ou non verifiees, tout en gaspillant le potentiel viral du format POV a cause d'une realisation sans visuel officiel.",
+    "amelioration": "Remplir d'abord les fiches sources officielles avec affiches et prix, puis enrichir la strategie avec mes 3 idees de test : Test A (POV pur) : le protagoniste scrolle l'agenda Teufy en direct avec incrustation des vraies affiches corail et creme ; Test B (Classement top 3) : le top 3 des pires excuses pour ne pas sortir couple a la soiree ideale pour se faire violence ; Test C (Format Brut) : interview face cam d'un pote qui a craque a 22h avec annonce des bons plans rap et reggaeton du week-end."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la regle absolue de Teufy : le champ soirees est strictement vide, rendant les informations sur Bandol et Castelroc (artistes Diego, Arkitek, Nico Farow, styles house et tech house) non sourcees et illegitimes sur notre grille.",
+     "Ce Reel rate le test des 15 000 personnes : un POV textuel sans affichage des affiches officielles ni visuel concret des lieux fait amateur et n'atteint pas le niveau d'exigence d'une plateforme comme Shotgun ou Dice.",
+     "Sur le plan de la performance organique, un mème use sans affichage direct du line-up ou des tarifs n'incite ni a l'enregistrement ni a la conversion vers teufyparty.com, comme le confirment les faibles signaux de nos reels recents."
+    ],
+    "risque": "Detruire la credibilite de Teufy aupres de l'audience locale en diffusant des soirees non tracees, tout en generant un taux de rebond eleve sans aucun engagement d'enregistrement durable.",
+    "amelioration": "Injecter les fiches sources verifiees dans le champ soirees, monter la video sous forme de micro-trottoir ou d'integration dynamique de la vraie affiche officielle de Castelroc, et afficher clairement les prix pour generer des partages reels."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est litteralement vide : d'ou sortent la soiree Xmasroc au Castelroc a Monaco, les artistes Diego, Arkitek, Nico Farow et la mention house et tech house ? Sans fiche source verifiable, c'est une violation directe de la regle absolue de Teufy.",
+     "Montrer le sujet en vrai est obligatoire : balancer un Reel sans afficher les vraies affiches officielles ni les visuels authentiques des lieux, c'est un echec total au test des 15 000 jeunes. Dice et Shotgun ne publient jamais du vent.",
+     "La vignette de couverture n'est meme pas definie selon notre charte creme et corail : laisser passer une video sans verifier qu'elle apporte de la lumiere et du contraste dans la grille va encore plomber notre feed avec un rendu terne et amateur."
+    ],
+    "risque": "Perdre toute credibilite aupres des noctambules et des organisateurs en publiant des horaires ou des line-ups non sources, tout en abimant l'image de marque de Teufy avec un feed Instagram sans tenue visuelle.",
+    "amelioration": "Injecter les fiches sources valides dans le champ soirees pour chaque evenement cite, integrer les veritables affiches officielles et caler une vignette de couverture percutante aux couleurs creme et corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ source des soirees est totalement vide, ce qui viole frontalement la regle absolue de Teufy : aucune donnee ne peut etre publiee sans fiche source validee pour verifier lieux, horaires et styles musicaux.",
+     "Sur le plan visuel et de la DA, aucune vignette de couverture creme et corail n'est fournie : publier une video brute risque de creer une case sombre et terne qui detruit l'harmonie lumineuse de notre grille Instagram.",
+     "Les chiffres parlent d'eux-memes : le dernier Reel pret du 5 decembre n'a genere aucun enregistrement et zero partage, prouvant que ce format video sans valeur visuelle concrete ni carrousel de vraies affiches ne convertit pas notre cible."
+    ],
+    "risque": "Perdre la credibilite aupres des 15 000 jeunes de la Cote d'Azur avec une publication vide de sources verifiees et une grille degradee par une miniature sombre ne ressemblant pas au standard pro de Dice ou Shotgun.",
+    "amelioration": "Remplir imperativement les fiches sources des deux soirees et integrer une couverture au format 9:16 respectant strictement la DA creme et corail, montrant les affiches officielles des soirees ou une vraie photo de foule eclatante pour dynamiser le flux."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux propose de corriger, mais comment veux-tu corriger un post dont le tableau des soirees est litteralement vide ? Si aucune donnee n est dans la base, on ne peut rien verifier, ni les artistes ni les horaires. On doit couper net et refuser pour eviter de cramer notre reach sur du vent.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-martin",
+    "repond_a": "juliette-boyer",
+    "argument": "Juliette insiste sur la force du meme et du hook en DM, mais sans source reelle pour Bandol et Monaco, on envoie notre audience vers une impasse. Le public veut des plans concrets et fiables a partager en story, pas une blague creuse qui ne renvoie a aucune fiche validee sur le site.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-dupuis",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux tente de sauver le concept en parlant de DA, mais la regle d or reste bafouee. Proposer de corriger sans la moindre donnee source sous les yeux, c est perdre notre temps. Sans fiches officielles pour appuyer la video et sans vignette cadree, ce reel ne peut pas partir.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-esposito",
+    "repond_a": "alice-aubert",
+    "argument": "Alice a totalement raison d insister sur le risque d image. Un POV d ambiance ne compense pas le vide des donnees sources. Teufy doit s imposer avec la rigueur d un Shotgun, pas comme un compte fan qui annonce des DJ sets au doigt mouille sans aucune fiche descriptive certifiee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a tape en plein dans le mille : mentionner Diego, Arkitek ou le Castelroc sans aucune fiche partenaire dans la base, c est s exposer a un retour violent des clubs. C est un manque total de serieux professionnel qui sabote les relations avec les lieux locaux.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "theo-meziane",
+    "argument": "Theo pointe a juste titre l ecart incoherent entre Bandol et Monaco. Mais au-dela de la distance, inventer ou deviner une programmation tech house sans fiche source certifiee est inadmissible pour les habitues du clubbing. On detruit notre reputation sur la scene locale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a parfaitement raison sur l absence des affiches et de l ambiance reelle. Si on veut capter les clubbers avec de la house ou de la tekno, il faut du lourd et du verifiable a l ecran, pas une simple ligne de texte collee sur une video impersonnelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "nina-amrani",
+    "argument": "Nina alerte sur le risque de bad buzz et c est exactement le danger si un organisateur de Monaco vient nous demander d ou sortent ces infos. La communication de Teufy ne peut pas porter un message dont les fondations sont totalement absentes de notre propre base.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison de denoncer un meme use qui ne prend plus sur la cible. Les jeunes de 17 a 30 ans attendent une curation impeccable avec l affiche officielle et le line-up confirme. Sans la preuve par l image et sans donnees sources, ce format dessert completement l application.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "juliette-boyer",
+    "argument": "Juliette met en avant le potentiel de partage du theme je sors pas, mais ce genre de formule est deja sature partout sur les reseaux. Si on n y adosse pas des soirees reelles et verifiees issues de notre base, le post passe juste pour du spam sans ame.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "axel-camara",
+    "argument": "Axel demontre clairement que le manque de donnees plombe directement l engagement. Si on poste sans fiches sources, on cumule deux risques majeurs : un flop complet en portee et une contestation publique des artistes cites a tort.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "theo-ndiaye",
+    "repond_a": "nour-caron",
+    "argument": "Nour souligne a quel point le public clubbing est exigeant, et je confirme que sur le plan de la recherche, citer des artistes sans fiche officielle ne genere aucune recherche utile ni clic vers teufyparty.com. C est une impasse totale pour notre visibilite.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-leroy",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux voudrait corriger la copie, mais on ne bâtit pas un produit sur du neant. En tant qu application mobile, Teufy doit prouver sa valeur en montrant son interface et des fiches valides. Quand le champ soirees est a zero, il n y a rien a sauver, on rejette en bloc.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "alice-aubert",
+    "repond_a": "inaya-esposito",
+    "argument": "Inaya pose la frontiere entre une marque pro et un compte d amateurs. Relayer des noms sans verification dans notre base detruit la confiance des medias et des organisateurs que nous demarchons. On ne peut pas transiger avec la regle source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "juliette-boyer",
+    "repond_a": "jade-fontaine",
+    "argument": "Je reconnais que Jade marque un point decisif sur la credibilite : meme avec un bon hook redactoriel, faire reposer une legende sur des soirees absentes du champ source est indéfendable au regard de notre charte. Je vote donc pour refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a souligne l absence totale de conversion, et nos statistiques le confirment deja avec les precedents reels sans preuve concrète. Sans fiche source dans les metadonnees, ce post n a aucun avenir technique ni analytique.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux evoque la couleur de la vignette, mais le fond du probleme est photographique et factuel : nous n avons ni affiche officielle a montrer, ni photo reelle du lieu. Ce vide iconographique complete le vide des donnees sources, le refus est imperatif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "paul-leroy",
+    "argument": "Paul et Baptiste ont raison, j ai ete trop indulgente en proposant une correction. Sans donnees injectees dans le champ soirees pour verifier les informations et sans affiches reelles pour calibrer notre DA creme et corail, le post doit etre purement refuse.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "baptiste-mansouri",
+    "amira-martin",
+    "quentin-dupuis",
+    "inaya-esposito",
+    "maelys-garcia",
+    "nour-caron",
+    "lucas-mansouri",
+    "theo-meziane",
+    "arthur-guerin",
+    "jade-fontaine",
+    "nina-amrani",
+    "theo-ndiaye",
+    "paul-leroy",
+    "alice-aubert",
+    "juliette-boyer",
+    "axel-camara"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "pret-2026-12-19-reel-samedi-suite--choix2",
+   "titre": "Moi qui avais dit « je sors pas »",
+   "type": "pret",
+   "variante": "2026-12-19-reel-samedi",
+   "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ?\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça au pote qui dit toujours « je sors pas ».\n\n@villedebandol\nTeufyParty"
+  },
+  "decision": "valide",
+  "motif": "La rédaction en chef a validé le contenu après nettoyage complet des éléments non sourcés, les faits sont conformes et le compte mentionné figure bien dans la liste des comptes vérifiés. Le format mème de soirée correspond à nos leviers d'engagement pour inciter au partage en message privé et rediriger vers teufyparty.com.",
+  "le": "2026-12-19T17:16:24.405Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle a été totalement nettoyée des mentions d'événements non sourcées (Xmasroc, horaires, artistes et détails du village de Noël). Aucun fait erroné ou non vérifié ne figure dans le texte ou les visuels, le compte mentionné est validé et la vérification des faits est conforme. Le post respecte nos critères stricts d'exactitude.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La rédaction en chef a validé le contenu après nettoyage complet des éléments non sourcés, les faits sont conformes et le compte mentionné figure bien dans la liste des comptes vérifiés. Le format mème de soirée correspond à nos leviers d'engagement pour inciter au partage en message privé et rediriger vers teufyparty.com.",
+   "corrections": [
+    "S'assurer que la vignette de couverture du Reel applique strictement la charte graphique crème et corail pour garantir l'harmonie et la luminosité de la grille Instagram.",
+    "Intégrer à l'écran un aperçu concret de l'application Teufy en usage pour valoriser l'outil auprès des 15 000 jeunes cibles et stimuler les visites sur teufyparty.com."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-mansouri",
+    "nom": "Baptiste Mansouri",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ des soirées sources est strictement vide alors que le texte cite deux événements avec lieux, horaires, artistes et genres musicaux, ce qui enfreint directement la règle de base sur les données vérifiées.",
+     "Un concept meme sans intégration visuelle de l'application en usage ni affiches officielles ne passe pas le test des 15 000 jeunes et nuit à l'image professionnelle de Teufy.",
+     "L'absence de preuves concrètes bride totalement la conversion et le partage utile, comme le montrent nos statistiques d'enregistrements en berne sur les formats similaires."
+    ],
+    "risque": "Diffuser des horaires ou des programmations inexactes auprès de notre communauté locale, ruinant la confiance accordée à Teufy face à des plateformes comme Shotgun ou Dice.",
+    "amelioration": "Intégrer les fiches complètes des deux soirées dans les sources, filmer un vrai screencast de l'appli Teufy avec une cover crème et corail, et doubler le post d'une story interactive avec sticker sondage pour capter les indécis. Mes trois idées supplémentaires pour exploser la portée : un template meme CapCut tendance repéré sur TikTok Creative Center montrant le passage direct du canapé au club, un test en story demandant à quelle heure les abonnés craquent le samedi, et une mise en avant shatta ou house ultra rythmée pour dynamiser la bande-son."
+   },
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui rend l'integralite des details de la legende (artistes Diego, Arkitek, Nico Farow, horaires et styles musicaux a Bandol et Monaco) invérifiable et contraire a la regle de non-invention des donnees sources.",
+     "Absence des affiches officielles ou de visuels reels des soirees dans le contenu propose, reduisant le post a un meme video sans element concret pour inciter les 15 000 jeunes cibles a se deplacer.",
+     "Faible performance strategique averee : les tests recents sur le format pret revelent zero enregistrement et zero partage, prouvant que ce type de video generique n'apporte aucune valeur d'agenda."
+    ],
+    "risque": "Perdre toute credibilite aupres de l'audience et des organisateurs en publiant des programmations non verifiees issues d'une base de donnees vide, avec un taux d'engagement et de conversion nul vers le site teufyparty.com.",
+    "amelioration": "Renseigner systematiquement les fiches sources completes dans le champ soirees et integrer les visuels des affiches officielles dans le montage video ou sous format carrousel avec vignette creme et corail."
+   },
+   {
+    "id": "quentin-dupuis",
+    "nom": "Quentin Dupuis",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide dans les donnees, ce qui signifie que Bandol et le Xmasroc a Monaco avec leurs artistes et horaires sont balances sans aucune fiche source verifiee, violant la regle absolue de Teufy.",
+     "Le concept du meme je sors pas est bon pour gratter des partages sur un Reel, mais balancer un texte plat sans montrer les vraies affiches officielles ou l appli en action echoue completement au test des 15 000 personnes.",
+     "Une seule image video sans garantie sur la vignette cree encore le risque d avoir une case sombre et non conforme dans notre grille qui exige creme et corail."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience et des clubs en publiant des informations non sourcees susceptibles d etre fausses ou annulees.",
+    "amelioration": "Fournir les fiches sources officielles completes pour chaque soiree mentionnee, monter le Reel avec les visuels reels des soirees et verrouiller une couverture video creme et corail conforme a la charte."
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Infraction directe à la règle fondamentale : le champ source « soirees » est totalement vide, alors que la légende avance des lieux, horaires, artistes et genres musicaux non vérifiables.",
+     "Échec au test des 15 000 jeunes : un Reel au concept générique de meme sans mise en avant d'affiches officielles ni valeur ajoutée produit ressemble à du remplissage amateur, loin des standards de Shotgun ou Dice.",
+     "Absence complète de données utiles comme les tarifs ou les accès billetterie, ce qui empêche toute conversion vers le site teufyparty.com et affaiblit les enregistrements."
+    ],
+    "risque": "Tromper notre audience et ruiner la crédibilité de la marque en publiant des programmations non sourcées dont nous ne maîtrisons ni la tenue ni les détails contractuels.",
+    "amelioration": "Injecter les fiches officielles complètes dans le champ « soirees » avant rédaction, intégrer les visuels d'affiches réelles dans le montage et calibrer la couverture sur la charte crème et corail."
+   },
+   {
+    "id": "maelys-garcia",
+    "nom": "Maëlys Garcia",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide. D'ou sortent la soiree Xmasroc a Monaco, le style tech house et les artistes Diego, Arkitek et Nico Farow ? Sans fiche source dans les donnees, c'est une violation directe de la regle zero invention de Teufy.",
+     "Le concept textuel de meme sans integration de l'application Teufy en usage reel ne montre rien du produit. Sur Shotgun ou DICE, les formats qui cartonnent prouvent immediatement la valeur de l'outil a l'ecran au lieu de faire du remplissage.",
+     "Aucune affiche officielle n'est integree dans le concept visuel du Reel, on retombe dans le piege du texte generique sur fond flou, ce qui rate completement le test des 15 000 jeunes."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 utilisateurs et des organisateurs partenaires en publiant des programmations sans source validee dans la base Teufy.",
+    "amelioration": "Renseigner les fiches sources completes des soirees dans les donnees et monter le Reel avec une capture de l'application Teufy en cours d'utilisation montrant les affiches officielles des evenements electro du samedi."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale de données dans le champ soirees : d'où sortent les artistes Diego, Arkitek, Nico Farow et le style house pour Monaco ? Sans fiche source officielle, c'est une violation directe de la règle d'or d'exactitude.",
+     "Le test des 15 000 jeunes n'est absolument pas passé : un texte générique de meme associé au village de Noël de Bandol sans visuel d'affiche officielle ni DA soignée donne un rendu amateur indigne de Shotgun ou Dice.",
+     "La vidéo n'exploite ni une capture de l'application en usage réel ni un format de top ou classement percutant, ce qui va plomber le taux d'enregistrement et la conversion vers teufyparty.com."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public clubbing azuréen en publiant des programmations non vérifiées à Monaco, tout en générant un engagement nul faute d'affiche et de vraie démonstration produit.",
+    "amelioration": "Renseigner les fiches sources officielles complètes dans l'outil, transformer ce Reel en un top dynamique montrant l'écran de l'application Teufy en action avec les vraies affiches, et compléter par une story interactive pour faire voter la communauté."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : balancer des noms d artistes, des styles house ou tech house et des horaires a Monaco et Bandol sans aucune fiche source valide est une violation directe des regles Teufy.",
+     "Le concept du meme video sans demonstrateur produit est creux : on veut voir l application Teufy utilisee en conditions reelles sur smartphone pour donner envie et convertir en reservations.",
+     "Echec total au test des 15 000 jeunes : balancer une liste texte sans aucune affiche officielle ni extrait musical ne rivalise pas une seconde avec Dice ou Shotgun."
+    ],
+    "risque": "Perdre toute credibilite aupres des clubbers de la Cote d Azur en publiant des informations non sourcees, tout en enregistrant un taux de conversion nul faute de mise en avant concrete de l application.",
+    "amelioration": "Renseigner obligatoirement les fiches completes dans le champ soirees avec leurs affiches officielles, puis tourner un Reel axe sur l interface de Teufy en usage reel montrant la decouverte de ces soirees sur la carte."
+   },
+   {
+    "id": "theo-meziane",
+    "nom": "Théo Meziane",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui rend impossible la verification des dates, horaires, lieux et styles musicaux comme la house a Monaco ou le DJ set a Bandol, violant directement la regle absolue de non-invention.",
+     "Le grand ecart geographique entre Bandol et Monaco dans un seul et meme format court brouille le ciblage et n apporte aucune valeur concrète aux jeunes de la Cote d Azur qui cherchent un plan coherent.",
+     "L idee du POV humoristique est un bon levier d engagement, mais balancer des noms sans afficher les visuels officiels ou les visages des artistes tue la promesse qualitative digne de Shotgun ou Dice."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience et des organisateurs en relayant des informations invérifiables, avec le risque de pointer vers des soirees annulees ou des line-up errones.",
+    "amelioration": "Renseigner les fiches sources completes, puis valoriser le Castelroc avec son affiche officielle en proposant trois idees supplementaires : un POV des coulisses cote bar et orga qui preparent le rush, un debat tranche en commentaire sur le couvre-feu du samedi, et un jeu concours express pour faire gagner deux entrees."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ des soirées est strictement vide. Aucune fiche source n'est fournie pour justifier les événements cités dans la légende, qu'il s'agisse des horaires, des lieux ou des artistes Diego, Arkitek et Nico Farow, ainsi que des genres house et tech house attribués à la soirée Xmasroc.",
+     "La règle Teufy impose de montrer le sujet en vrai avec une affiche officielle ou une photo authentique de l'événement. Un Reel vidéo humoristique générique sans visuel concret de programmation ne passe pas le test de crédibilité face à des plateformes comme Shotgun ou Dice.",
+     "Ce type de format mème sans valeur d'information vérifiée génère des taux d'engagement nuls, comme le prouve notre historique sur les variantes similaires qui n'apportent ni enregistrements ni partages pérennes."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience cible de 17-30 ans en publiant des informations non sourcées et non vérifiables, tout en dégradant le positionnement professionnel du compte Teufy.",
+    "amelioration": "Remplir rigoureusement les fiches sources complètes des événements dans les données du post, puis remplacer ce concept de mème par un classement vidéo ou carrousel montrant les vraies affiches officielles sur fond crème et corail."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : mentionner des artistes, des styles musicaux et des horaires a Monaco ou Bandol sans aucune fiche source enfreint directement la regle non negociable sur la fiabilite des donnees.",
+     "Le concept « Moi qui avais dit je sors pas » est use jusqu'a la corde : c'est du rechauffe vu mille fois sur TikTok et Konbini, totalement indigne du standard Shotgun ou Dice aupres des 15 000 jeunes.",
+     "Le format annonce une simple video sans integrer la moindre affiche officielle ni photo reelle d'organisateur ou de DJ, ce qui contrevient a l'obligation de montrer le sujet en vrai."
+    ],
+    "risque": "Passer pour un compte amateur sans personnalite qui reposte des memes perimes tout en risquant d'induire le public en erreur avec des informations non certifiees par les organisateurs.",
+    "amelioration": "Fournir les fiches sources officielles pour ces soirees et abandonner ce meme fade. Je propose trois options bien plus percutantes : 1) Un format coulisses montrant le soundcheck l'apres-midi et la montee de pression des organisateurs ; 2) Un reel avant / apres radical confrontant le club desert a 17h avec la foule en sueur a 2h du matin ; 3) Un focus esthetique facon annees 2000 mettant en valeur les vraies affiches graphiques et les vinyles des artistes programmés."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ source des soirees est absolument vide : vous annoncez des artistes, des styles house et tech house et des horaires precis a Monaco et Bandol sans aucune fiche d'evenement pour le prouver, ce qui viole frontalement la regle absolue de Teufy sur la veracite des donnees.",
+     "Le format POV et humour est sur le papier un excellent levier de viralite pour notre cible, mais plaquer une liste textuelle sans montrer la realite du terrain, une vraie foule qui vibre ou l'affiche officielle detruit la promesse et fait passer Teufy pour un compte amateur face a Dice ou Shotgun.",
+     "Le test des 15 000 jeunes n'est absolument pas passe : aucun clubber de 17 a 30 ans ne va enregistrer ou partager une video qui balance deux lignes de texte non sourcees sans immersion ni valeur ajoutee concrete."
+    ],
+    "risque": "Un retour de flamme brutal et une perte de credibilite publique si un DJ ou un etablissement conteste les horaires ou la programmation sur les reseaux, ce qui ruinera nos efforts pour devenir le referent de la nuit sur la Cote d'Azur.",
+    "amelioration": "Renseigner imperativement les fiches techniques completes des soirees dans les donnees sources, appuyer le reel sur de veritables images de foule ou des coulisses des lieux mentionnes, et afficher les affiches officielles avec une couverture conforme a notre charte creme et corail."
+   },
+   {
+    "id": "theo-ndiaye",
+    "nom": "Théo Ndiaye",
+    "pole": "site",
+    "poste": "Expert recherche Google",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide dans la requete, ce qui viole frontalement la regle absolue de Teufy : sans fiche source, il est impossible de certifier les horaires, lieux et artistes de Bandol et Monaco.",
+     "Le Reel s'appuie sur une accroche texte generique sans afficher les vraies affiches officielles ni montrer l'application Teufy, echouant completement au test des 15 000 jeunes qui veulent du concret facon Dice ou Shotgun.",
+     "Proposer un village de Noel municipal un samedi soir sans aucune alternative techno ou clubbing solide bride totalement notre portee organique et le potentiel de partages."
+    ],
+    "risque": "Diffuser des horaires non certifies a notre audience et perdre toute credibilite technique et communautaire avec un contenu non source qui n'apporte aucun trafic qualifie sur teufyparty.com.",
+    "amelioration": "Injecter les fiches sources completes dans l'objet de publication, integrer la veritable affiche de Xmasroc dans la video avec une cover creme et corail, et derouler trois idees fortes : une capture d'ecran dynamique du site teufyparty.com montrant la recherche en live pour booster le SEO et les visites, un meme axe sur le drop techno de fin de soiree qui renvoie vers le line-up, et un carrousel comparatif des clubs ouverts samedi soir."
+   },
+   {
+    "id": "paul-leroy",
+    "nom": "Paul Leroy",
+    "pole": "app",
+    "poste": "Chef de pôle experts communication d’appli mobile",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ source soirees est integralement vide : balancer les noms de Diego, Arkitek, Nico Farow ou le style house sans aucune fiche descriptive certifiee enfreint la regle cardinale de Teufy sur la verification des donnees.",
+     "Ce poncif use du reel meme Moi qui avais dit je sors pas est paresseux et ne montre aucune affiche officielle ni la vraie realite des soirees, manquant cruellement a notre exigence d authenticite visuelle.",
+     "Ce contenu echoue lamentablement au test des 15 000 jeunes : aucune plus-value de curation musicale comme le feraient DICE ou Shotgun, aucun ancrage dans notre DA corail et creme, et zero interet pour convertir vers le site."
+    ],
+    "risque": "Passer pour un compte communautaire amateur relayant des rumeurs d evenements non sources, ce qui detruit la confiance des utilisateurs et sabote l image de marque tech de Teufy.",
+    "amelioration": "Remplacer immediatement ce concept par un carrousel liste a fort taux d enregistrement ou un format avant / apres presentant les veritables affiches officielles des soirees valides en base, sous notre charte corail et creme. Idees supplementaires : 1) un carrousel focus rap et dancehall du week-end sur la Cote, 2) un format ecran produit inspire de Product Hunt demontrant la decouverte en direct sur teufyparty.com, 3) un avant / apres confrontation direct entre le samedi soir galere sans plan et la soiree ciblee avec les veritables line-ups."
+   },
+   {
+    "id": "alice-aubert",
+    "nom": "Alice Aubert",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Sur le plan éditorial, j'approuve totalement l'angle d'attaque humoristique en POV qui capte parfaitement les codes de la semaine et stimule le partage direct entre amis, mais cette bonne intention est totalement anéantie par le fait que le champ des soirées sources est rigoureusement vide, ce qui bafoue la règle fondamentale interdisant toute donnée non sourcée.",
+     "La légende mentionne la Xmasroc au Castelroc à Monaco et le village de Noël à Bandol avec des artistes et des styles précis sans qu'aucune fiche technique ne vienne attester l'exactitude des horaires, des prix ou de la programmation, ce qui empêche ce Reel de rivaliser avec les standards d'une curation professionnelle à la Shotgun pour nos 15 000 jeunes cibles.",
+     "Le format vidéo d'une seule ressource sans affichage des véritables affiches officielles ni captation de foule réelle laisse présager un visuel d'ambiance générique, en contradiction directe avec notre impératif de matérialiser les événements et de sécuriser une vignette crème et corail irréprochable dans la grille."
+    ],
+    "risque": "Diffuser des événements non sourcés expose Teufy à relayer des erreurs de programmation auprès de la scène locale, détruisant la confiance des utilisateurs et la crédibilité média de la marque.",
+    "amelioration": "Intégrer les fiches sources officielles complètes dans les métadonnées pour chaque soirée citée, conserver le ton POV en l'adossant aux véritables affiches officielles, et verrouiller une couverture conforme à notre charte graphique crème et corail."
+   },
+   {
+    "id": "juliette-boyer",
+    "nom": "Juliette Boyer",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "J'adore le parti pris POV et humour sur le pote qui jurait de rester au lit, c'est parfait pour maximiser les partages en DM comme sur Konbini, mais le champ soirees est strictement vide : injecter des artistes et styles musicaux sans fiche source officielle viole la regle absolue de Teufy.",
+     "La promesse du hook humoristique est coupee net par une liste plate de seulement deux soirees sans affiches officielles ni visuels reels, ce qui echoue totalement au test des 15 000 jeunes habitues aux standards de Shotgun ou Dice.",
+     "Proposer un Reel d'agenda du samedi sans verifier les horaires et les prix via la base de donnees expose le compte a relayer des informations fausses ou obsoletes."
+    ],
+    "risque": "Perdre la confiance de la communaute en publiant des programmations inventees ou non verifiees, tout en gaspillant le potentiel viral du format POV a cause d'une realisation sans visuel officiel.",
+    "amelioration": "Remplir d'abord les fiches sources officielles avec affiches et prix, puis enrichir la strategie avec mes 3 idees de test : Test A (POV pur) : le protagoniste scrolle l'agenda Teufy en direct avec incrustation des vraies affiches corail et creme ; Test B (Classement top 3) : le top 3 des pires excuses pour ne pas sortir couple a la soiree ideale pour se faire violence ; Test C (Format Brut) : interview face cam d'un pote qui a craque a 22h avec annonce des bons plans rap et reggaeton du week-end."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la regle absolue de Teufy : le champ soirees est strictement vide, rendant les informations sur Bandol et Castelroc (artistes Diego, Arkitek, Nico Farow, styles house et tech house) non sourcees et illegitimes sur notre grille.",
+     "Ce Reel rate le test des 15 000 personnes : un POV textuel sans affichage des affiches officielles ni visuel concret des lieux fait amateur et n'atteint pas le niveau d'exigence d'une plateforme comme Shotgun ou Dice.",
+     "Sur le plan de la performance organique, un mème use sans affichage direct du line-up ou des tarifs n'incite ni a l'enregistrement ni a la conversion vers teufyparty.com, comme le confirment les faibles signaux de nos reels recents."
+    ],
+    "risque": "Detruire la credibilite de Teufy aupres de l'audience locale en diffusant des soirees non tracees, tout en generant un taux de rebond eleve sans aucun engagement d'enregistrement durable.",
+    "amelioration": "Injecter les fiches sources verifiees dans le champ soirees, monter la video sous forme de micro-trottoir ou d'integration dynamique de la vraie affiche officielle de Castelroc, et afficher clairement les prix pour generer des partages reels."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est litteralement vide : d'ou sortent la soiree Xmasroc au Castelroc a Monaco, les artistes Diego, Arkitek, Nico Farow et la mention house et tech house ? Sans fiche source verifiable, c'est une violation directe de la regle absolue de Teufy.",
+     "Montrer le sujet en vrai est obligatoire : balancer un Reel sans afficher les vraies affiches officielles ni les visuels authentiques des lieux, c'est un echec total au test des 15 000 jeunes. Dice et Shotgun ne publient jamais du vent.",
+     "La vignette de couverture n'est meme pas definie selon notre charte creme et corail : laisser passer une video sans verifier qu'elle apporte de la lumiere et du contraste dans la grille va encore plomber notre feed avec un rendu terne et amateur."
+    ],
+    "risque": "Perdre toute credibilite aupres des noctambules et des organisateurs en publiant des horaires ou des line-ups non sources, tout en abimant l'image de marque de Teufy avec un feed Instagram sans tenue visuelle.",
+    "amelioration": "Injecter les fiches sources valides dans le champ soirees pour chaque evenement cite, integrer les veritables affiches officielles et caler une vignette de couverture percutante aux couleurs creme et corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ source des soirees est totalement vide, ce qui viole frontalement la regle absolue de Teufy : aucune donnee ne peut etre publiee sans fiche source validee pour verifier lieux, horaires et styles musicaux.",
+     "Sur le plan visuel et de la DA, aucune vignette de couverture creme et corail n'est fournie : publier une video brute risque de creer une case sombre et terne qui detruit l'harmonie lumineuse de notre grille Instagram.",
+     "Les chiffres parlent d'eux-memes : le dernier Reel pret du 5 decembre n'a genere aucun enregistrement et zero partage, prouvant que ce format video sans valeur visuelle concrete ni carrousel de vraies affiches ne convertit pas notre cible."
+    ],
+    "risque": "Perdre la credibilite aupres des 15 000 jeunes de la Cote d'Azur avec une publication vide de sources verifiees et une grille degradee par une miniature sombre ne ressemblant pas au standard pro de Dice ou Shotgun.",
+    "amelioration": "Remplir imperativement les fiches sources des deux soirees et integrer une couverture au format 9:16 respectant strictement la DA creme et corail, montrant les affiches officielles des soirees ou une vraie photo de foule eclatante pour dynamiser le flux."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-mansouri",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux propose de corriger, mais comment veux-tu corriger un post dont le tableau des soirees est litteralement vide ? Si aucune donnee n est dans la base, on ne peut rien verifier, ni les artistes ni les horaires. On doit couper net et refuser pour eviter de cramer notre reach sur du vent.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-martin",
+    "repond_a": "juliette-boyer",
+    "argument": "Juliette insiste sur la force du meme et du hook en DM, mais sans source reelle pour Bandol et Monaco, on envoie notre audience vers une impasse. Le public veut des plans concrets et fiables a partager en story, pas une blague creuse qui ne renvoie a aucune fiche validee sur le site.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-dupuis",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux tente de sauver le concept en parlant de DA, mais la regle d or reste bafouee. Proposer de corriger sans la moindre donnee source sous les yeux, c est perdre notre temps. Sans fiches officielles pour appuyer la video et sans vignette cadree, ce reel ne peut pas partir.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-esposito",
+    "repond_a": "alice-aubert",
+    "argument": "Alice a totalement raison d insister sur le risque d image. Un POV d ambiance ne compense pas le vide des donnees sources. Teufy doit s imposer avec la rigueur d un Shotgun, pas comme un compte fan qui annonce des DJ sets au doigt mouille sans aucune fiche descriptive certifiee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "maelys-garcia",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a tape en plein dans le mille : mentionner Diego, Arkitek ou le Castelroc sans aucune fiche partenaire dans la base, c est s exposer a un retour violent des clubs. C est un manque total de serieux professionnel qui sabote les relations avec les lieux locaux.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "theo-meziane",
+    "argument": "Theo pointe a juste titre l ecart incoherent entre Bandol et Monaco. Mais au-dela de la distance, inventer ou deviner une programmation tech house sans fiche source certifiee est inadmissible pour les habitues du clubbing. On detruit notre reputation sur la scene locale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a parfaitement raison sur l absence des affiches et de l ambiance reelle. Si on veut capter les clubbers avec de la house ou de la tekno, il faut du lourd et du verifiable a l ecran, pas une simple ligne de texte collee sur une video impersonnelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "theo-meziane",
+    "repond_a": "nina-amrani",
+    "argument": "Nina alerte sur le risque de bad buzz et c est exactement le danger si un organisateur de Monaco vient nous demander d ou sortent ces infos. La communication de Teufy ne peut pas porter un message dont les fondations sont totalement absentes de notre propre base.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison de denoncer un meme use qui ne prend plus sur la cible. Les jeunes de 17 a 30 ans attendent une curation impeccable avec l affiche officielle et le line-up confirme. Sans la preuve par l image et sans donnees sources, ce format dessert completement l application.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "juliette-boyer",
+    "argument": "Juliette met en avant le potentiel de partage du theme je sors pas, mais ce genre de formule est deja sature partout sur les reseaux. Si on n y adosse pas des soirees reelles et verifiees issues de notre base, le post passe juste pour du spam sans ame.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "axel-camara",
+    "argument": "Axel demontre clairement que le manque de donnees plombe directement l engagement. Si on poste sans fiches sources, on cumule deux risques majeurs : un flop complet en portee et une contestation publique des artistes cites a tort.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "theo-ndiaye",
+    "repond_a": "nour-caron",
+    "argument": "Nour souligne a quel point le public clubbing est exigeant, et je confirme que sur le plan de la recherche, citer des artistes sans fiche officielle ne genere aucune recherche utile ni clic vers teufyparty.com. C est une impasse totale pour notre visibilite.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-leroy",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux voudrait corriger la copie, mais on ne bâtit pas un produit sur du neant. En tant qu application mobile, Teufy doit prouver sa valeur en montrant son interface et des fiches valides. Quand le champ soirees est a zero, il n y a rien a sauver, on rejette en bloc.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "alice-aubert",
+    "repond_a": "inaya-esposito",
+    "argument": "Inaya pose la frontiere entre une marque pro et un compte d amateurs. Relayer des noms sans verification dans notre base detruit la confiance des medias et des organisateurs que nous demarchons. On ne peut pas transiger avec la regle source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "juliette-boyer",
+    "repond_a": "jade-fontaine",
+    "argument": "Je reconnais que Jade marque un point decisif sur la credibilite : meme avec un bon hook redactoriel, faire reposer une legende sur des soirees absentes du champ source est indéfendable au regard de notre charte. Je vote donc pour refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "baptiste-mansouri",
+    "argument": "Baptiste a souligne l absence totale de conversion, et nos statistiques le confirment deja avec les precedents reels sans preuve concrète. Sans fiche source dans les metadonnees, ce post n a aucun avenir technique ni analytique.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux evoque la couleur de la vignette, mais le fond du probleme est photographique et factuel : nous n avons ni affiche officielle a montrer, ni photo reelle du lieu. Ce vide iconographique complete le vide des donnees sources, le refus est imperatif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "paul-leroy",
+    "argument": "Paul et Baptiste ont raison, j ai ete trop indulgente en proposant une correction. Sans donnees injectees dans le champ soirees pour verifier les informations et sans affiches reelles pour calibrer notre DA creme et corail, le post doit etre purement refuse.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "mehdi-arnaud",
+    "dylan-guerin",
+    "sofiane-blanc",
+    "laura-santos",
+    "amira-ricci",
+    "emma-diallo",
+    "arthur-dupuis",
+    "clara-lopez",
+    "lilou-mercier",
+    "quentin-rolland",
+    "valentin-esposito",
+    "agathe-vidal",
+    "pauline-saidi",
+    "ines-barbier",
+    "elias-rolland",
+    "ali-cohen"
+   ]
+  }
+ }
+]
