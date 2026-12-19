@@ -12290,5 +12290,47 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.69274,7.2458": {
+  "le": "2026-12-19T09:18:51.641Z",
+  "parkings": [
+   {
+    "nom": "Parking Coppet",
+    "type": "",
+    "payant": null,
+    "m": 22
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Magnan",
+    "type": "bus",
+    "m": 110,
+    "lignes": "60"
+   },
+   {
+    "nom": "Magnan",
+    "type": "tram",
+    "m": 118,
+    "lignes": ""
+   },
+   {
+    "nom": "Magnan / Promenade",
+    "type": "bus",
+    "m": 220,
+    "lignes": "12+;601;630;741;742;744;Exp3"
+   },
+   {
+    "nom": "Centre Universitaire Méditerranéen",
+    "type": "tram",
+    "m": 301,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 109
+  },
+  "taxi": null
  }
 }
