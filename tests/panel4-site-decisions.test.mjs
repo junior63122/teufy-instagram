@@ -10,7 +10,7 @@ import { TXT, LANGUES } from '../src/site-langues.mjs';
 import { LEGAL, CGU } from '../src/site-contenus.mjs';
 
 const lire = (f) => readFileSync(new URL(f, import.meta.url), 'utf8');
-const site = lire('../src/site.mjs'), langues = lire('../src/site-langues.mjs'), contenus = lire('../src/site-contenus.mjs');
+const site = lire('../src/site.mjs'), langues = lire('../src/site-langues.mjs'), contenus = `${lire('../src/site-contenus.mjs')}\n${lire('../src/site-legal.mjs')}`; // pages juridiques dans site-legal.mjs depuis le 19/12/2026
 const TR = JSON.parse(lire('../contenus/traductions.json'));
 const h = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
 const sansCommentaires = (x) => x.split('\n').filter((l) => !/^\s*\/\//.test(l)).join('\n');

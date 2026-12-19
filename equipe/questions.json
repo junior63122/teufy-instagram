@@ -837,7 +837,7 @@
     "le": "2026-12-19"
    },
    "applique_le": "2026-12-19",
-   "application": "Prix lu sur la billetterie officielle (frais compris) prioritaire à chaque fusion d'annonces (fusionner, fusionnerMemeNuit, lecture de la page de billetterie) : il remplace le prix de l'organisateur ou de la recherche web, sur la soirée et sur l'offre, et suit la billetterie quand le palier change. Jamais de prix inventé ; saisie de l'équipe inchangée ; prix « sur place » plus bas gardé (autre canal d'achat). Version 2.09.01, tests/comite-1912.test.mjs."
+   "application": "Prix lu sur la billetterie officielle (frais compris) prioritaire à chaque fusion d'annonces (fusionner, fusionnerMemeNuit, lecture de la page de billetterie) : il remplace le prix de l'organisateur ou de la recherche web, sur la soirée et sur l'offre, et suit la billetterie quand le palier change. Jamais de prix inventé ; saisie de l'équipe inchangée ; prix « sur place » plus bas gardé (autre canal d'achat). Version 2.10.01, tests/comite-1912.test.mjs."
   },
   {
    "id": "bouton-haut-telephone",
@@ -926,7 +926,7 @@
     "le": "2026-12-19"
    },
    "applique_le": "2026-12-19",
-   "application": "Sur téléphone, un appui sur le lien de la page en cours (logo sur l'agenda, « Ce soir » sur Ce soir, onglet actif) remonte en haut sans recharger ni perdre les filtres, en douceur sauf mouvement réduit, focus remis en haut du contenu. Bouton flottant jamais affiché sous 760 px, ses règles CSS téléphone retirées ; tablette et ordinateur inchangés. Version 2.09.01."
+   "application": "Sur téléphone, un appui sur le lien de la page en cours (logo sur l'agenda, « Ce soir » sur Ce soir, onglet actif) remonte en haut sans recharger ni perdre les filtres, en douceur sauf mouvement réduit, focus remis en haut du contenu. Bouton flottant jamais affiché sous 760 px, ses règles CSS téléphone retirées ; tablette et ordinateur inchangés. Version 2.10.01."
   },
   {
    "id": "fil-ariane-listes",
@@ -1014,7 +1014,7 @@
     "le": "2026-12-19"
    },
    "applique_le": "2026-12-19",
-   "application": "Fil « Teufy › Page » visible en tête des pages de liste (528 pages, 6 langues), construit à partir du BreadcrumbList (mêmes libellés, mêmes liens), composant des fiches, crème et corail, 44 px de haut. Version 2.09.01, correspondance testée sur un échantillon de pages construites."
+   "application": "Fil « Teufy › Page » visible en tête des pages de liste (528 pages, 6 langues), construit à partir du BreadcrumbList (mêmes libellés, mêmes liens), composant des fiches, crème et corail, 44 px de haut. Version 2.10.01, correspondance testée sur un échantillon de pages construites."
   }
  ]
 }
