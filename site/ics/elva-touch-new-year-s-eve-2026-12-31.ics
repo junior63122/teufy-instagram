@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:elva-touch-new-year-s-eve-2026-12-31@teufy
+DTSTAMP:20261219T132143Z
+DTSTART:20261231T220000Z
+DTEND:20270101T030000Z
+SUMMARY:Elva Touch – New Year’s Eve
+LOCATION:Elva Club\, Cannes
+DESCRIPTION:Infos : https://www.instagram.com/p/DhGK66riPqn/\nVia Teufy @te
+ ufy_official
+URL:https://www.instagram.com/p/DhGK66riPqn/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Elva Touch – New Year’s Eve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Elva Touch – New Year’s Eve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

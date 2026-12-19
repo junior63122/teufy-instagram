@@ -1,23 +1,28 @@
 {
- "maj": "2026-12-19T00:26:01.732Z",
+ "maj": "2026-12-19T13:19:03.879Z",
  "evenements": [],
  "sites": {
-  "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
-   "lieu": "Jimmy’z",
-   "erreur": "HTTP 403"
-  },
   "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
    "lieu": "Gustave",
    "erreur": "HTTP 403"
   },
-  "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
-   "lieu": "Club Le Magot (BOKA Club)",
-   "erreur": "fetch failed"
+  "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
+   "lieu": "Jimmy’z",
+   "erreur": "HTTP 403"
+  },
+  "https://nikkibeach.com/monte-carlo/": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "pages": 1,
+   "soirees": 0
   },
   "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
    "lieu": "Doppio Malto",
    "pages": 1,
    "soirees": 0
+  },
+  "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
+   "lieu": "Club Le Magot (BOKA Club)",
+   "erreur": "fetch failed"
   },
   "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
    "lieu": "Club Discothèque",
@@ -28,18 +33,13 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.club55.fr": {
-   "lieu": "Club 55",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
    "lieu": "La Vague",
    "pages": 1,
    "soirees": 0
   },
-  "https://nikkibeach.com/monte-carlo/": {
-   "lieu": "Nikki Beach Monte-Carlo",
+  "https://www.club55.fr": {
+   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
