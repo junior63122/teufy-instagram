@@ -1015,6 +1015,18 @@
    },
    "applique_le": "2026-12-19",
    "application": "Fil « Teufy › Page » visible en tête des pages de liste (528 pages, 6 langues), construit à partir du BreadcrumbList (mêmes libellés, mêmes liens), composant des fiches, crème et corail, 44 px de haut. Version 2.10.01, correspondance testée sur un échantillon de pages construites."
+  },
+  {
+   "id": "prix-sur-place",
+   "posee_le": "2026-12-19",
+   "par": "Claude (application de prix-frais-compris)",
+   "question": "Quand l'organisateur annonce un prix « sur place » plus bas que le prix de la billetterie frais compris, Teufy l'affiche-t-il ?",
+   "contexte": "Règle actuelle gardée : « 10 € sur place » est affiché quand la billetterie vend 11,85 € frais compris. La décision du 19/12 (prix frais compris) portait sur le prix de prévente, pas sur l'entrée sur place, qui est un autre moyen d'entrer.",
+   "options": [
+    "Garder « X € sur place » à côté du prix de la billetterie",
+    "N'afficher que le prix de la billetterie frais compris",
+    "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée"
+   ]
   }
  ]
 }
