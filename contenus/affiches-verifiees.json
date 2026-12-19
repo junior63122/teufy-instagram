@@ -3553,7 +3553,7 @@
  "v2|15a2668e1102": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:18:17.741Z",
+  "le": "2026-12-19T10:16:14.956Z",
   "nom": "Coachellito & Le Blanchon Auron 1600 - Opening Edition",
   "lu": {
    "titre": "",
@@ -8537,7 +8537,7 @@
  "v2|cdd0f186c46d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:18:19.352Z",
+  "le": "2026-12-19T10:16:16.194Z",
   "nom": "Dj Set - Karl Zen K",
   "lu": {
    "titre": "",
@@ -11883,7 +11883,7 @@
  "v2|d6267dd8813d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:18:31.551Z",
+  "le": "2026-12-19T10:16:48.385Z",
   "nom": "LUZ CASAL",
   "lu": {
    "titre": "",
@@ -12177,7 +12177,7 @@
  "v2|d74350055a4b": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:19:23.347Z",
+  "le": "2026-12-19T10:17:27.709Z",
   "nom": "SUZANE",
   "lu": {
    "titre": "",
@@ -12331,7 +12331,7 @@
  "v2|72fda1adfa24": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:18:51.129Z",
+  "le": "2026-12-19T10:17:08.167Z",
   "nom": "Laphigue – Sortie de résidence",
   "lu": {
    "titre": "",
@@ -12368,7 +12368,7 @@
  "v2|f20cc29aff7d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T08:20:14.719Z",
+  "le": "2026-12-19T10:18:46.710Z",
   "nom": "Malted Milk",
   "lu": {
    "titre": "",
@@ -12491,5 +12491,63 @@
   "commun": []
  },
  "og|https://nouvelle-vague.com/evenement/le-journal-danne-frank/": "https://nouvelle-vague.com/wp-content/uploads/Logo-Nouvelle-Vague-website-272x78-1.png",
- "og|https://nouvelle-vague.com/evenement/ghibli-fantasy/": "https://nouvelle-vague.com/wp-content/uploads/Logo-Nouvelle-Vague-website-272x78-1.png"
+ "og|https://nouvelle-vague.com/evenement/ghibli-fantasy/": "https://nouvelle-vague.com/wp-content/uploads/Logo-Nouvelle-Vague-website-272x78-1.png",
+ "v2|9182e016ae9d": {
+  "ok": true,
+  "le": "2026-12-19T10:16:28.851Z",
+  "nom": "New Year’s Eve at La Rascasse",
+  "lu": {
+   "titre": "New Year's Eve PARTY",
+   "dates": [],
+   "artistes": [],
+   "lieu": "LA RASCASSE"
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|74726bab4e25": {
+  "ok": true,
+  "le": "2026-12-19T10:17:47.575Z",
+  "nom": "Auditions iNOUïS 2027",
+  "lu": {
+   "titre": "LES INOUI'S 2027",
+   "dates": [],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|452ccd92655e": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-19T10:18:07.238Z",
+  "nom": "« Le Journal d’Anne Frank »",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|9805172e0f02": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-19T10:18:26.751Z",
+  "nom": "« Ghibli Fantasy »",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ }
 }

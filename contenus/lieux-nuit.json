@@ -1228,6 +1228,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1235,6 +1240,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -3932,7 +3938,7 @@
    ]
   },
   "letoilecannes": {
-   "le": "2026-12-16T07:16:58.592Z",
+   "le": "2026-12-19T10:15:36.729Z",
    "absent": true
   },
   "bulldogpompeipub": {
@@ -9210,7 +9216,7 @@
    ]
   },
   "barrelcannespub": {
-   "le": "2026-12-16T07:16:58.592Z",
+   "le": "2026-12-19T10:15:36.729Z",
    "absent": true
   },
   "prostcrastination": {

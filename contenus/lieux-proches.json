@@ -12332,5 +12332,44 @@
    "m": 109
   },
   "taxi": null
+ },
+ "43.64189,7.00639": {
+  "le": "2026-12-19T10:20:00.064Z",
+  "parkings": [
+   {
+    "nom": "Valis Bona",
+    "type": "surface",
+    "payant": false,
+    "m": 27
+   },
+   {
+    "nom": "Paure Ai",
+    "type": "surface",
+    "payant": false,
+    "m": 132
+   },
+   {
+    "nom": "Pré de la Vignasse",
+    "type": "surface",
+    "payant": false,
+    "m": 133
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Valbonne Village",
+    "type": "bus",
+    "m": 87,
+    "lignes": ""
+   },
+   {
+    "nom": "Valbonne - Hôtel de Ville",
+    "type": "bus",
+    "m": 172,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
