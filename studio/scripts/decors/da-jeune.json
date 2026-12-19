@@ -1,0 +1,107 @@
+{
+  "concept": "da-jeune",
+  "_note": "Lot du 19/12/2026 (directeur : « les gens ont l'air un peu vieux, Teufy c'est 18-25 ans, faut que ça fasse jeune, génère encore d'autres images »). Exception IA écrite. Banque de secours : vraies photos d'abord ; chaque image vérifiée à l'œil avant usage.",
+  "style": "Bright candid editorial photograph of Gen Z nightlife on the French Riviera in winter, shot on a 35mm point-and-shoot film camera with direct flash mixed with warm festive light: luminous, joyful and energetic, never dark or gloomy, cream white and coral red accents, natural film grain, a bit of motion blur. Young people clearly aged 18 to 24, diverse, fresh Gen Z style: oversized puffer jackets, cargo pants, baggy jeans, crop tops, chunky sneakers, small rectangular sunglasses, silver jewelry, claw clips, beanies, phones in hand. Genuine, spontaneous, slightly chaotic student vibe, like photos posted by a 20-year-old on a photo dump. Absolutely no text, no letters, no logos, no brand names, no watermarks, no drugs, no alcohol, no bottles, no drink glasses or cups, no cigarettes or vapes. Vertical 4:5 framing.",
+  "decors": [
+    {
+      "id": "crew-flash",
+      "format": "4:5",
+      "prompt": "A group of five 19-year-old friends squeezed together for a flash photo in a bright club hallway, peace signs and laughter, puffer jackets."
+    },
+    {
+      "id": "dancefloor-jeune",
+      "format": "4:5",
+      "prompt": "Students jumping on a dancefloor with coral and white lights, confetti in the flash, arms in the air, sneakers and baggy jeans."
+    },
+    {
+      "id": "selfie-groupe",
+      "format": "4:5",
+      "prompt": "A 20-year-old girl taking a selfie with her friends behind her at a party, flash photo, everyone pulling funny faces."
+    },
+    {
+      "id": "file-entree",
+      "format": "4:5",
+      "prompt": "Young people in puffer jackets queuing outside a club on a winter night under warm white lights, chatting and laughing, breath visible in the cold."
+    },
+    {
+      "id": "dj-jeune",
+      "format": "4:5",
+      "prompt": "A 22-year-old DJ with headphones around the neck and a beanie smiling at the crowd, warm coral light, young crowd with phones up."
+    },
+    {
+      "id": "photo-dump",
+      "format": "4:5",
+      "prompt": "A blurry spontaneous flash photo of two friends hugging and laughing on a dancefloor, film grain, coral and cream tones."
+    },
+    {
+      "id": "trottinette",
+      "format": "4:5",
+      "prompt": "Two 19-year-old friends riding an electric scooter along the Nice seafront at night under warm lights, laughing, motion blur."
+    },
+    {
+      "id": "kebab-sortie",
+      "format": "4:5",
+      "prompt": "Friends aged 20 sharing fries outside a late-night snack shop in winter coats, warm shop light, laughing on the sidewalk."
+    },
+    {
+      "id": "telephone-video",
+      "format": "4:5",
+      "prompt": "A young woman filming the stage with her phone held high in a bright crowd, coral stage lights, friends around her cheering."
+    },
+    {
+      "id": "pre-soiree",
+      "format": "4:5",
+      "prompt": "Friends aged 19 getting ready in a bright student apartment, one doing another's hair, music speaker, fairy lights, mirror selfies, no drinks."
+    },
+    {
+      "id": "tram-nuit",
+      "format": "4:5",
+      "prompt": "A group of 20-year-olds laughing in a brightly lit tram at night, winter jackets, one showing something on a phone."
+    },
+    {
+      "id": "concert-pogo",
+      "format": "4:5",
+      "prompt": "Young fans jumping together at an indoor concert, warm white and coral lights, hands up, joyful faces, no barrier visible."
+    },
+    {
+      "id": "noel-amis",
+      "format": "4:5",
+      "prompt": "Friends aged 21 in beanies at a bright Christmas market at night, laughing, one holding a giant pretzel, warm festive lights."
+    },
+    {
+      "id": "nouvel-an",
+      "format": "4:5",
+      "prompt": "Young friends counting down to New Year on a seafront, sparklers in hand, fireworks blooming over the bay, coral and gold glow."
+    },
+    {
+      "id": "vestiaire",
+      "format": "4:5",
+      "prompt": "Friends laughing while handing coats at a club cloakroom, warm bright light, puffers and scarves, candid flash photo."
+    },
+    {
+      "id": "rue-sortie",
+      "format": "4:5",
+      "prompt": "A group of 20-year-olds walking down a lively old-town street at night toward a club, arms linked, warm lanterns, motion blur."
+    },
+    {
+      "id": "techno-jeune",
+      "format": "4:5",
+      "prompt": "A young techno crowd dancing under white strobe and coral light, oversized tees and sunglasses, energetic but bright, light haze."
+    },
+    {
+      "id": "rooftop-hiver",
+      "format": "4:5",
+      "prompt": "Friends aged 22 in winter coats on a rooftop at dusk, fairy lights, the illuminated city and sea behind, laughing and dancing."
+    },
+    {
+      "id": "photomaton",
+      "format": "4:5",
+      "prompt": "Four young friends squeezed into a party photo booth curtain, making faces, bright flash, coral curtain."
+    },
+    {
+      "id": "fin-soiree",
+      "format": "4:5",
+      "prompt": "Friends sitting on the seafront steps at dawn after a party, tired but happy, sharing a hoodie, soft pink and cream sky."
+    }
+  ]
+}
