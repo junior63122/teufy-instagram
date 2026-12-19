@@ -342,7 +342,8 @@
  "elva club|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-19T13:20:46.591Z"
+  "le": "2026-12-19T13:20:46.591Z",
+  "ia": true
  },
  "skyfall|cannes": {
   "lat": 43.55369,
@@ -1931,10 +1932,10 @@
   "ia": true
  },
  "hyatt regency palais de la mediterranee|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-19T15:22:54.080Z",
-  "adr": true
+  "lat": 43.6953,
+  "lng": 7.2625,
+  "le": "2026-12-19T21:25:08.157Z",
+  "ia": true
  },
  "arev saint-tropez|saint-tropez": {
   "introuvable": true,
@@ -2829,12 +2830,14 @@
  "town – up town & down town|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-16T08:23:38.272Z"
+  "le": "2026-12-16T08:23:38.272Z",
+  "ia": true
  },
  "le dix huit|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-16T15:38:10.579Z"
+  "le": "2026-12-16T15:38:10.579Z",
+  "ia": true
  },
  "club discotheque|juan-les-pins": {
   "introuvable": true,
@@ -2842,15 +2845,16 @@
   "le": "2026-12-16T15:38:23.217Z"
  },
  "palais des festivals (salon des ambassadeurs)|cannes": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-16T22:08:55.593Z",
-  "adr": true
+  "lat": 43.5515,
+  "lng": 7.0175,
+  "le": "2026-12-19T21:25:08.157Z",
+  "ia": true
  },
  "l’anglicane|hyeres": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-16T22:13:50.077Z"
+  "lat": 43.1207,
+  "lng": 6.1246,
+  "le": "2026-12-19T21:25:08.157Z",
+  "ia": true
  },
  "theatre l'escale|la garde": {
   "lat": 43.12581,
