@@ -52,6 +52,27 @@ export function dateEcrite(hay, jour) {
     `${String(j).padStart(2, '0')} ${String(m).padStart(2, '0')}`, `${a} ${String(m).padStart(2, '0')} ${String(j).padStart(2, '0')}`];
   return formes.some((f) => ` ${hay} `.includes(` ${f} `));
 }
+// Veille du 19/12/2026 : les soirées DJ du village de Noël de Bandol (« Du 12/12/2026 au 02/01/2027, le samedi » ; « Tous les
+// samedis du 12 décembre au 2 janvier ») restaient « date absente de la source ». Une période ne confirme une date que si le
+// jour est dans la période ET que la page nomme ce jour de la semaine (ou « tous les jours ») juste avant ou juste après.
+const JOURS_SEM = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+export function periodeEcrite(hay, jour) {
+  const [a, m, j] = jour.split('-').map(Number); if (!a) return false;
+  const cible = Date.UTC(a, m - 1, j), js = JOURS_SEM[new Date(cible).getUTCDay()];
+  const mois = (x) => (/^\d+$/.test(x) ? Number(x) : MOIS.findIndex((mo) => mo === x || mo.slice(0, 3) === x) + 1);
+  const M = `(\\d{1,2}|${MOIS.join('|')}|${MOIS.map((x) => x.slice(0, 3)).join('|')})`;
+  const re = new RegExp(` du (\\d{1,2})(?:er)? ${M}(?: (\\d{4}))? au (\\d{1,2})(?:er)? ${M}(?: (\\d{4}))? `, 'g');
+  for (const r of ` ${hay} `.matchAll(re)) {
+    const m1 = mois(r[2]), m2 = mois(r[5]); if (!m1 || !m2 || m1 > 12 || m2 > 12) continue;
+    const a2 = r[6] ? Number(r[6]) : m1 > m2 && m >= m1 ? a + 1 : a; // période à cheval sur deux années
+    const a1 = r[3] ? Number(r[3]) : m1 > m2 ? a2 - 1 : a2;
+    const debut = Date.UTC(a1, m1 - 1, Number(r[1])), fin = Date.UTC(a2, m2 - 1, Number(r[4]));
+    if (!(debut <= cible && cible <= fin) || fin - debut > 120 * 86400e3) continue;
+    const autour = ` ${hay} `.slice(Math.max(0, r.index - 40), r.index + r[0].length + 30);
+    if (new RegExp(`\\b(?:le|les|tous les|chaque) ${js}s?\\b|\\btous les jours\\b`).test(autour)) return true;
+  }
+  return false;
+}
 const heureEcrite = (hay, hhmm) => { const [h, mi] = hhmm.split(':'); const hh = String(+h); return [`${hh}h${mi === '00' ? '' : mi}`, `${hh}h ${mi}`, `${hh} h ${mi}`, `${hh}h`, `${hh} h`, `${h} ${mi}`, `${hh} ${mi}`].some((f) => ` ${hay} `.includes(` ${f.trim()} `)); };
 const prixDuTexte = (html) => {
   const t = texteVisible(html), r = new Set();
@@ -110,7 +131,7 @@ export function relireSoiree(e, html, url = e.url) {
   // Date (la nuit de la soirée).
   const nuit = nuitParis(e.start), jour = jourParis(e.start);
   if (fiche) { const n = nuitParis(fiche.start); v.date = n === nuit ? 'confirme' : 'contredit'; if (n !== nuit) details.date = { notre: nuit, source: n }; }
-  else v.date = dateEcrite(hay, jour) || dateEcrite(hay, nuit) ? 'confirme' : 'absent_de_la_source';
+  else v.date = dateEcrite(hay, jour) || dateEcrite(hay, nuit) || periodeEcrite(hay, jour) ? 'confirme' : 'absent_de_la_source';
   // Heure (seulement si elle est affichée).
   const h = heureParis(e.start);
   if (h && h !== '00:00' && h !== '23:59' && e.heure_inconnue !== true) {

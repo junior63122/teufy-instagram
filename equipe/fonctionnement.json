@@ -269,7 +269,9 @@
   "proposition": "Synchroniser le planning du comité avec le cron du robot : fixer des réunions automatiques 6h avant chaque publication prévue, envoyer un rappel 30 min avant l’heure de publication, et bloquer la publication si aucune approbation n’est reçue. Implémenter un tableau de bord affichant en temps réel l’état de chaque post (en attente, approuvé, en retard).",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Partiellement retenu. Le tableau de bord et le blocage automatique sont d'excellentes idées pour la transparence. Cependant, ta proposition de 'réunions automatiques' est techniquement irréaliste si le robot est instable. On ne peut pas automatiser une décision humaine complexe. Garde le dashboard et le blocage, mais laisse la flexibilité humaine pour l'approbation finale. C'est utile, mais moins critique que la synchronisation du planning."
+  "critique": "Partiellement retenu. Le tableau de bord et le blocage automatique sont d'excellentes idées pour la transparence. Cependant, ta proposition de 'réunions automatiques' est techniquement irréaliste si le robot est instable. On ne peut pas automatiser une décision humaine complexe. Garde le dashboard et le blocage, mais laisse la flexibilité humaine pour l'approbation finale. C'est utile, mais moins critique que la synchronisation du planning.",
+  "fait_le": "2026-12-19",
+  "motif": "Déjà en place : comité réuni dans les 6 h avant (comite_avance_h, passages horaires dès 9 h UTC), rien n'est publié sans approbation, état des posts visible sur /pilotage/. Pas de rappel en plus : la reprise du checkout (18/12) traite la vraie cause du retard du 18/12."
  },
  {
   "id": "fonct-kevin-romano-2026-12-19",
@@ -281,7 +283,8 @@
   "proposition": "Synchroniser le planning du robot avec le planning réel du comité en introduisant un délai tampon de 30 min avant l’heure de publication prévue, et mettre en place une notification immédiate au comité dès qu’un passage du robot est détecté. De plus, automatiser la vérification de la disponibilité du contenu (affiche officielle, photo, source) avant le passage afin de réduire les échecs.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème : le décalage entre le planning théorique et l'exécution réelle du robot. En ajoutant un délai tampon et une notification immédiate, on sécurise le flux. C'est pragmatique et ça protège la réactivité de l'équipe. On ne peut pas publier ce qu'on n'a pas vu, donc synchroniser le comité sur la réalité du robot est la priorité absolue."
+  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème : le décalage entre le planning théorique et l'exécution réelle du robot. En ajoutant un délai tampon et une notification immédiate, on sécurise le flux. C'est pragmatique et ça protège la réactivité de l'équipe. On ne peut pas publier ce qu'on n'a pas vu, donc synchroniser le comité sur la réalité du robot est la priorité absolue.",
+  "suite": "2026-12-19 : partie utile retenue pour le contrôle complet du lundi 21/12 (vérifier dès 9 h UTC que le format prévu et ses secours ont au moins 3 affiches vérifiées, sinon préparer un autre format) ; c'est la cause du 18/12 (0 post préparé). Délai tampon et notification : non, le comité est déjà réuni 6 h avant."
  },
  {
   "id": "fonct-sarah-benali-2026-12-19",

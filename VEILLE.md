@@ -4,6 +4,18 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 19/12/2026 : veille quotidienne
+
+- **Publications du 18/12** : aucun post de 10 h 11 à 19 h 07 UTC (carrousels « décembre » avec 1 ou 2 affiches vérifiées sur 3). Le post prêt du Bal des Fous a été avancé au 18/12. Le passage de 20 h 07 UTC n'a pas démarré (panne réseau de GitHub, checkout impossible, reprise du checkout ajoutée au workflow). Le passage programmé, lancé en retard à 20 h 28 UTC, a publié à 20 h 41 UTC (21 h 41 Paris) : https://www.instagram.com/p/DhGordTGq9H/, plus une story, contrôlé conforme. Tous les passages de 21 h 07 à 0 h 22 UTC ont réussi.
+- **Post du 19/12** (réel du samedi, validé, prévu vers 16 h UTC) : faits relus ce matin sur les sources officielles. Bandol (soirées DJ du village de Noël, samedis du 12/12 au 02/01, 18 h-23 h, quai Charles-de-Gaulle) sur bandoltourisme.fr. Xmasroc (19/12, 19 h 30, Castelroc, Monaco ; Diego (CO), Arkitek, Nico Farow) sur Eventbrite. Stella Peel, Tessina et Old Ships (19/12, 20 h 30, Salle Blackbox, Nice) sur nice.fr. Tout est conforme.
+- **Réparé** : la relecture laissait les soirées DJ de Bandol en « date absente » ; la page donne une période (« Du 12/12/2026 au 02/01/2027, le samedi »). `periodeEcrite` confirme maintenant une date comprise dans une période écrite, seulement si la page nomme aussi ce jour de la semaine (test `relecture-1912`).
+- **Relevé du robot** : dernier relevé le 18/12 à 11 h 22 UTC (celui de ce matin pas encore passé). Instagram v26.0 (Meta en v27.0, rien d'obligatoire) ; actions GitHub à jour ; 0 faille npm ; Node 22. Shotgun (429) et Eventbrite (405) toujours bloqués aux robots, non contournés. Une source trouvée par les ingénieurs (nouvelle-vague.com, 14 soirées publiées).
+- **Annonces** : rien de nouveau chez Meta (dernier changelog Instagram le 05/10/2026 ; v21.0 retirée le 21/01/2027).
+- **Soirées 18-24/12** (relevé du robot) : 46 ; 18 sans prix, 14 sans affiche, 4 sans heure.
+- **Comité (personnages simulés)** : aucune question ouverte. Revue du fonctionnement du 19/12 : 2 points retenus. Le premier est déjà en place (réunion 6 h avant, rien sans approbation, /pilotage/). Le second, vérifier tôt qu'un format a ses 3 affiches, est gardé pour le contrôle complet de lundi.
+- **Drive** : aucune nouvelle vidéo, sauvegarde à jour.
+- `npm test` : 1 338 sur 1 338.
+
 ## 18/12/2026 : veille quotidienne
 
 - **Publications du 17/12** : carrousel « Les soirées à moins de 10 € » en ligne (20 h 27 Paris, conforme), 4 séries de stories en ligne. Le contrôle du soir a déjà réparé les causes du retard (affiche Instagram expirée, installation en échec à 13 h 12). Passages de 21 h à 1 h 27 sans erreur. Post du 18/12 : « incontournables commercial », préparé à partir de 9 h UTC.
