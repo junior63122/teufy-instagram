@@ -1026,7 +1026,82 @@
     "Garder « X € sur place » à côté du prix de la billetterie",
     "N'afficher que le prix de la billetterie frais compris",
     "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée"
-   ]
+   ],
+   "reponse": {
+    "choix": "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée",
+    "motif": "En tant que nouveau directeur, je privilégie la prudence et la gestion des risques. Afficher un prix 'sur place' inférieur en feed crée un risque majeur de bad buzz (public qui se présente sans billet et se fait refouler, ce qui nous retombe dessus) et dilue le message commercial principal (la prévente). Cette approche aligne notre communication avec une image professionnelle et fiable, tout en respectant l'obligation de transparence via la fiche détaillée.",
+    "conditions": [
+     "Le post feed doit afficher exclusivement le prix de la billetterie frais compris, tel qu'indiqué dans le champ 'source' de la fiche.",
+     "L'information 'prix sur place' ne doit apparaître que dans la fiche détaillée de la soirée sur l'application, jamais dans le visuel ou la légende du post.",
+     "Vérifier que le prix affiché en feed correspond strictement au prix de prévente pour éviter toute confusion ou accusation de tromperie.",
+     "S'assurer que la mention 'sur place' sur la fiche est bien distincte et précise pour informer les utilisateurs sans inciter à la venue sans billet si la jauge est limitée."
+    ],
+    "votes": {
+     "Garder « X € sur place » à côté du prix de la billetterie": 2,
+     "N'afficher que le prix de la billetterie frais compris": 3,
+     "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée": 3
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "N'afficher que le prix de la billetterie frais compris",
+      "argument": "Les performances récentes montrent que la clarté du prix prévente est primordiale pour éviter toute ambiguïté ; afficher uniquement le tarif tout‑compris garantit transparence et conformité aux attentes de notre audience."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "N'afficher que le prix de la billetterie frais compris",
+      "argument": "Les récentes publications montrent une portée limitée lorsqu'on ajoute des mentions « sur place » ; se concentrer sur le prix tout‑inclut simplifie le message et maximise la lisibilité pour notre cible."
+     },
+     {
+      "id": "baptiste-garcia",
+      "nom": "Baptiste Garcia",
+      "poste": "Expert contenus courts",
+      "choix": "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée",
+      "argument": "Les récentes performances montrent que les posts avec trop d'informations tarifaires divisent l'engagement ; garder le prix unique en feed simplifie le message et réserve le détail « sur place » à la fiche où les utilisateurs cherchent les modalités."
+     },
+     {
+      "id": "elias-keita",
+      "nom": "Elias Keita",
+      "poste": "Expert algorithmes",
+      "choix": "Garder « X € sur place » à côté du prix de la billetterie",
+      "argument": "Les données montrent que les posts avec un prix sur place distinct génèrent plus d’engagement (ex. 2026‑12‑04 « La techno en décembre »), donc conserver cette information aide à attirer l’attention des 17‑30 ans."
+     },
+     {
+      "id": "raphael-amrani",
+      "nom": "Raphaël Amrani",
+      "poste": "Chef de pôle experts marketing",
+      "choix": "Garder « X € sur place » à côté du prix de la billetterie",
+      "argument": "Les données montrent que les posts avec un prix « sur place » distinct génèrent plus d’engagement (ex. 2026‑12‑01 bonplan) et clarifient l’offre aux 17‑30 ans, ce qui respecte la promesse de transparence et la règle de Teufy."
+     },
+     {
+      "id": "amine-santos",
+      "nom": "Amine Santos",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "N'afficher que le prix de la billetterie frais compris",
+      "argument": "Les données montrent que les posts avec un prix « sur place » distinct n’attirent pas davantage d’engagement ; la clarté du prix frais compris est plus pertinente pour les 15 000 jeunes ciblés."
+     },
+     {
+      "id": "justine-caron",
+      "nom": "Justine Caron",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée",
+      "argument": "Mettre en avant un tarif sur place sur nos visuels incite le public à venir sans prévente, au risque de se faire refouler si l'événement affiche complet. Concentrer nos posts sur le prix garanti de la billetterie assure un positionnement net et professionnel à la Shotgun, tout en conservant l'information complète pour les utilisateurs qui consultent la fiche."
+     },
+     {
+      "id": "dylan-lemoine",
+      "nom": "Dylan Lemoine",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Afficher le prix de la billetterie, et « sur place » seulement sur la fiche de la soirée",
+      "argument": "Mettre en avant un tarif sur place inférieur incite le public à venir sans prévente au risque de se faire recaler si c'est plein, ce qui nous retombe directement dessus en commentaires. On verrouille la com sur le prix garanti de la billetterie et on garde l'info sur place sur la fiche pour les initiés."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-19"
+   }
   }
  ]
 }
