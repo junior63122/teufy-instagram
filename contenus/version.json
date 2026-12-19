@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.08.10",
+   "date": "2026-12-19",
+   "titre": "Infos de soirées vérifiées",
+   "public": [
+    "Les codes promo ne s'affichent plus que sur les soirées où ils marchent, et les conditions d'entrée (consommation obligatoire, heure de fin) sont reprises de la source.",
+    "Les clubs fermés pour l'hiver à Saint-Tropez et Ramatuelle sont signalés, et les horaires de plusieurs lieux ont été corrigés."
+   ],
+   "notes": "Contrôle terrain du 19/12/2026, domaine vérité (testeurs simulés) : F-03 (code Panda Events : billet_eligible), F-04 (Caves du Roy, Club 55 : saisons-nuit.json), F-05 (Beau Rivage), F-06 (Inky Bar), F-07 (barathym.net page de connexion : liens-morts.json et constatSite), F-08 (La Posada : prix_condition), F-09 (Bandol : fin 23 h), F-10 (Stella Peel : « Prix relevé sur nice.fr »). Détail : audits/terrain-2026-12-19.md."
+  },
+  {
    "numero": "2.08.09",
    "date": "2026-12-19",
    "titre": "Favoris et compteurs justes",

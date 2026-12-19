@@ -1396,6 +1396,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       .../* panel tour 11 : jamais le lieu en organisateur d'une annonce d'agrégateur ; tour 16 : l'organisateur écrit passe devant le compte du lieu */ creditSoiree(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
+      // Contrôle terrain du 19/12/2026 : condition du prix relue sur la source (F-08, « consommation obligatoire ») et page où un champ a
+      // été relu à la main (F-10, prix de Stella Peel lu sur nice.fr, pas sur nouvelle-vague.com) : citée sur la fiche.
+      prixCondition: typeof e.prix_condition === 'string' ? e.prix_condition.trim().slice(0, 60) : '', verifieSur: /^https:\/\/[^\s"<>]+$/.test(e._verifie_sur?.url || '') ? { url: e._verifie_sur.url, champs: (e._verifie_sur.champs || []).filter((k) => typeof k === 'string') } : null,
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
     };
   };
@@ -2063,7 +2066,7 @@ export const villeLangue = (ville, t, lang) => { if (lang !== 'ar' && lang !== '
 const ouCarte = (s, t, lang) => { if (lang !== 'ar' && lang !== 'zh') return esc(lieuEtVille(s)); const v = lieuEtVille(s) === (s.lieu || '') ? '' : s.ville; const l = s.lieu ? `<bdi>${esc(s.lieu)}</bdi>` : ''; return [l, v ? esc(villeLangue(v, t, lang)) : ''].filter(Boolean).join(lang === 'ar' ? '، ' : '，'); };
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
   const s = sansProgramme(s0);
-  const prix = prixTexte(s.prix, t);
+  const prix = prixAvecCondition(s, t);
   const lien = `${base}${pre(lang)}soiree/${s.id}/`;
   const q = texteRechercheSoiree(s, t, lang);
   // 08/12/2026 (panel tour 2) : « teufyetudiant » = marque cachée des soirées étudiantes (« student party », « soirée étudiante »).
@@ -2110,7 +2113,13 @@ function accesDe(s) {
 }
 // Codes promo négociés avec les partenaires (config.json, rubrique « codes_promo ») : affichés sur les soirées concernées.
 let CODES = [];
-const promoDe = (s) => (s.prix === 0 ? null : CODES.find((c) => (!c.jusqu_au || Date.parse(c.jusqu_au) >= Date.parse(s.debut)) && new RegExp(c.s_applique.replace(/^\(\?i\)/, ''), 'i').test(`${s.nom} ${s.lieu} ${s.url}`))); // gratuit : pas de code promo (23/11/2026)
+// Contrôle terrain du 19/12/2026 (F-03 : « Valable pour cette soirée » sur Zona De Perreo, Latin Addict sur Shotgun, alors que le code de
+// Panda Events vaut pour ses concerts au Frigo 16 et les REF Sessions) : en plus du lieu (s_applique), la soirée doit porter un signe
+// d'éligibilité tiré des conditions (billet_eligible : REF Session, billetterie Weezevent de Panda Events). Sans lui, aucun code annoncé.
+const regexCode = (x) => new RegExp(String(x).replace(/^\(\?i\)/, ''), 'i');
+export const promoDe = (s) => (s.prix === 0 ? null : CODES.find((c) => (!c.jusqu_au || Date.parse(c.jusqu_au) >= Date.parse(s.debut)) && regexCode(c.s_applique).test(`${s.nom} ${s.lieu} ${s.url}`)
+  && (!c.billet_eligible || regexCode(c.billet_eligible).test(`${s.nom} ${s.url || ''} ${(s.offres || []).map((o) => o.url).join(' ')}`)))); // gratuit : pas de code promo (23/11/2026)
+export const codesPourTests = (l) => { CODES = l; };
 // Économie concrète d'un code : « -20 % » ou « -5 € » appliqué au prix affiché de la soirée (place la moins chère).
 const euros = (x, t) => new Intl.NumberFormat(t.locale, { style: 'currency', currency: 'EUR' }).format(Math.round(x * 100) / 100);
 function economie(c, prix) {
@@ -2899,7 +2908,15 @@ export const boutonCarte = (s, t, lien) => { if (lienBilletDe(s) && (s.prix !== 
 
 // 08/12/2026 (panel tour 2) : « Prix sur la billetterie » seulement s'il y a une billetterie ; sinon « Prix non communiqué ».
 export const aBilletterie = (s) => lienBillet(s.url) || (s.offres || []).some((o) => lienBillet(o.url));
-export const prixAffiche = (s, t) => prixTexte(s.prix, t) || (aBilletterie(s) ? t.prixBillet : (t.prixNC || t.prixBillet));
+// Contrôle terrain du 19/12/2026 (F-08, La Posada : « Gratuit » alors qu'Eventbrite dit « Entrée libre – consommation obligatoire ») :
+// la condition relevée sur la source suit le prix partout où il est écrit (fiche, cartes, barre des billets).
+export const prixAvecCondition = (s, t) => { const p = prixTexte(s.prix, t); return p && s.prixCondition ? `${p} · ${trad(langDe(t), s.prixCondition)}` : p; };
+// Contrôle terrain du 19/12/2026 (F-10) : un champ relu à la main sur une autre page que la source de la fiche (soirees-verifiees.json)
+// cite cette page-là, pour que le visiteur qui vérifie trouve l'information à l'endroit indiqué.
+export const sourceVerifiee = (s, tr = (x) => x) => { const v = s?.verifieSur; if (!v?.url || (s.url && nomDomaine(v.url) === nomDomaine(s.url))) return '';
+  const lib = v.champs.includes('price') ? 'Prix relevé sur' : v.champs.some((k) => k === 'start' || k === 'end') ? 'Horaires relevés sur' : 'Infos vérifiées sur';
+  return `${esc(tr(lib))} <a href="${esc(v.url)}" target="_blank" rel="noopener nofollow">${esc(nomDomaine(v.url))}</a> · `; };
+export const prixAffiche = (s, t) => prixAvecCondition(s, t) || (aBilletterie(s) ? t.prixBillet : (t.prixNC || t.prixBillet));
 // Panel tour 31 (concurrents : « Prix non communiqué » en corail sur 52 fiches, lu comme une info) : une absence d'info reste en gris.
 export const prixInconnu = (s, t) => !prixTexte(s.prix, t) && !aBilletterie(s);
 // Préposition devant un nom de lieu (« au Dix-Huit », « à L'Antre », « aux Planches », « à Cannes ») : jamais « au L'Antre ».
@@ -4172,7 +4189,7 @@ function pageSoiree({ lang, t, tr, base, compte, T, chemin, s, soirees, maj, lie
         const H = horairesSoir(L);
         return `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/" data-ville="${esc(slug(L.ville || ''))}"${H ? ` data-horaires="${esc(JSON.stringify(H.plages))}"` : ''}${L.soirs?.length ? ` data-soirs="${esc(JSON.stringify(L.soirs))}"` : ''}>${L.photo ? `<img src="${base}${esc(L.photo)}" alt="" width="56" height="56" loading="lazy">` : ''}<span><small>${esc(tr('Le lieu'))}</small><b>${esc(L.nom)}</b><span class="lieu-statut" hidden></span><em>${esc(tr('Horaires, dress code et autres soirées'))} →</em></span></a>`; })()}
       ${nuitComplete(s, { lieux, tr, base, lang })}
-      <p class="source-fiche">${s.url || s.sourcePage ? `${esc(tr('Infos relevées sur'))} <a href="${esc(s.url || s.sourcePage)}" target="_blank" rel="noopener nofollow">${esc(nomPlateforme(s.url || s.sourcePage))}</a> · ` : ''}${esc(tr('Une erreur ?'))} ${esc(tr('Signale-la'))} <a href="https://ig.me/m/${esc(compte.replace(/^@/, ''))}" target="_blank" rel="noopener">${esc(t.surInstagram)}</a> ${esc(t.ouBien)} <a href="mailto:${esc(emailContact(T))}?subject=${encodeURIComponent(`Teufy : ${s.nom}`)}">${esc(t.parEmail)}</a> · <a href="${base}${P}faq/#sources">${esc(tr('Nos sources'))}</a></p>
+      <p class="source-fiche">${s.url || s.sourcePage ? `${esc(tr('Infos relevées sur'))} <a href="${esc(s.url || s.sourcePage)}" target="_blank" rel="noopener nofollow">${esc(nomPlateforme(s.url || s.sourcePage))}</a> · ` : ''}${sourceVerifiee(s, tr)}${esc(tr('Une erreur ?'))} ${esc(tr('Signale-la'))} <a href="https://ig.me/m/${esc(compte.replace(/^@/, ''))}" target="_blank" rel="noopener">${esc(t.surInstagram)}</a> ${esc(t.ouBien)} <a href="mailto:${esc(emailContact(T))}?subject=${encodeURIComponent(`Teufy : ${s.nom}`)}">${esc(t.parEmail)}</a> · <a href="${base}${P}faq/#sources">${esc(tr('Nos sources'))}</a></p>
     </div>
     <div class="fiche-aside">
       ${yAller(s, t, lieu, { sansRentrer: true })}

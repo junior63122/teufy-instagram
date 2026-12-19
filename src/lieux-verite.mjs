@@ -139,15 +139,22 @@ export async function constatSite(url, { resoudre, ouvrir } = {}) {
   for (let i = 0; i < 2; i++) {
     try { await resoudre(u.hostname); break; } catch (err) { if (!/ENOTFOUND|NXDOMAIN/i.test(String(err?.code || err?.message || err))) return ''; if (i === 1) return 'domaine'; }
   }
-  try { const r = await ouvrir(url); return [404, 410].includes(r?.status) ? 'lien' : ''; } catch { return ''; }
+  try {
+    const r = await ouvrir(url); if ([404, 410].includes(r?.status)) return 'lien';
+    // Contrôle terrain du 19/12/2026 (F-07 : barathym.net, « WordPress › You need to login to access that page », WP Staging) : une
+    // page qui ne montre qu'un écran de connexion n'est pas un site public. Constat sûr (le texte du site lui-même), pas un blocage.
+    if (r?.status === 200 && typeof r.text === 'function' && PAGE_CONNEXION.test(String(await r.text()).slice(0, 30000))) return 'connexion';
+    return '';
+  } catch { return ''; }
 }
+export const PAGE_CONNEXION = /<title>[^<]*(?:you need to login to access that page|log in\s*(?:&lsaquo;|‹|&rsaquo;|›)|se connecter\s*(?:&lsaquo;|‹))|id=["']loginform["'][^>]*action=["'][^"']*wp-login\.php/i;
 /** Ajoute les constats ({ url, constat }) à liens-morts.json (objet), sans doublon ; rend le nombre d'ajouts. */
 export function ajouterLiensMorts(d, constats = [], le = new Date().toISOString().slice(0, 10)) {
   d.liens ||= []; d.domaines ||= []; let n = 0;
   for (const { url, constat } of constats) {
     let h = ''; try { h = new URL(url).hostname.replace(/^www\./, '').toLowerCase(); } catch { continue; }
     if (constat === 'domaine' && !d.domaines.some((x) => String(x.domaine || x).toLowerCase().replace(/^www\./, '') === h)) { d.domaines.push({ domaine: h, le, source: 'veille technique (sites des lieux) : domaine inexistant, deux résolutions DNS' }); n++; }
-    if (constat === 'lien' && !d.liens.some((x) => String(x.url || x).replace(/\/+$/, '') === url.replace(/\/+$/, ''))) { d.liens.push({ url, le, source: 'veille technique (sites des lieux) : HTTP 404/410' }); n++; }
+    if ((constat === 'lien' || constat === 'connexion') && !d.liens.some((x) => String(x.url || x).replace(/\/+$/, '') === url.replace(/\/+$/, ''))) { d.liens.push({ url, le, source: constat === 'connexion' ? 'veille technique (sites des lieux) : page de connexion, site non public' : 'veille technique (sites des lieux) : HTTP 404/410' }); n++; }
   }
   return n;
 }

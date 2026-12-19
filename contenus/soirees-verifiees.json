@@ -2,6 +2,35 @@
   "_note": "Champs d'une soirée relus à la main sur sa source officielle (billetterie, office de tourisme, agenda de la salle) : ils remplacent ce que la recherche web a écrit (src/filtre-agenda.mjs champsVerifies), à chaque construction, même si le robot réécrit la donnée. Une ligne par soirée : url (ou nom + date AAAA-MM-JJ), champs (start en UTC, price = prix le plus bas), source, le. Jamais un champ sans source.",
   "soirees": [
     {
+      "url": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500",
+      "nom": "La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe",
+      "date": "2026-12-19",
+      "champs": { "price": 0, "prix_condition": "consommation obligatoire" },
+      "source": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500 : « Entrée libre – consommation obligatoire », samedi 19 décembre 2026, 19h00-00h30 (contrôle terrain du 19/12/2026, F-08)",
+      "le": "2026-12-19"
+    },
+    {
+      "nom": "Soirées DJ du Village de Noël de Bandol",
+      "date": "2026-12-19",
+      "champs": { "end": "2026-12-19T22:00:00.000Z" },
+      "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
+      "le": "2026-12-19"
+    },
+    {
+      "nom": "Soirées DJ du Village de Noël de Bandol",
+      "date": "2026-12-26",
+      "champs": { "end": "2026-12-26T22:00:00.000Z" },
+      "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
+      "le": "2026-12-19"
+    },
+    {
+      "nom": "Soirées DJ du Village de Noël de Bandol",
+      "date": "2027-01-02",
+      "champs": { "end": "2027-01-02T22:00:00.000Z" },
+      "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
+      "le": "2026-12-19"
+    },
+    {
       "url": "https://shotgun.live/events/dakeez-rennes",
       "nom": "Dakeez - Première Tournée Solo",
       "date": "2026-12-12",

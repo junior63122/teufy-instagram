@@ -1138,8 +1138,12 @@ export function champsVerifies(e, liste = (VERIFIEES ??= lire('contenus/soirees-
   const u = normUrl(e?.url), jour = String(e?.start || '').slice(0, 10), nom = sansAccent(e?.name).replace(/[^a-z0-9]+/g, '');
   const v = liste.find((x) => x?.champs && x.source && ((x.url && normUrl(x.url) === u) || (x.nom && x.date && sansAccent(x.nom).replace(/[^a-z0-9]+/g, '') === nom && x.date === jour)));
   if (!v) return e;
-  const champs = Object.fromEntries(Object.entries(v.champs).filter(([k]) => ['start', 'price', 'venue', 'city', 'address'].includes(k)));
-  return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)), _prix_verifie: true } : {}), _champs_verifies: v.source };
+  // Contrôle terrain du 19/12/2026 : « end » (F-09, fin des soirées DJ de Bandol, 23 h sur bandoltourisme.fr) et « prix_condition »
+  // (F-08, La Posada : « Entrée libre – consommation obligatoire » sur Eventbrite) ; la page source est gardée (F-10) pour être citée.
+  const champs = Object.fromEntries(Object.entries(v.champs).filter(([k, x]) => ['start', 'end', 'price', 'venue', 'city', 'address', 'prix_condition'].includes(k) && (k !== 'prix_condition' || (typeof x === 'string' && x.trim() && x.length <= 60))));
+  const urlSource = String(v.source).match(/https:\/\/[^\s"<>]+/)?.[0] || '';
+  return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)), _prix_verifie: true } : {}), _champs_verifies: v.source,
+    ...(urlSource ? { _verifie_sur: { url: urlSource, champs: Object.keys(champs) } } : {}) };
 }
 // Contrôle terrain du 12/12/2026 : lieu donné par son pseudo Instagram (« garecroisette ») et ville prise sur le compte qui
 // publie (Nice) alors que le lieu est à Cannes. Le pseudo d'un lieu de contenus/lieux-manuels.json (champ « instagram », fiche

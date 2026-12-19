@@ -141,7 +141,9 @@ await essai('sites_lieux', async () => {
   const { constatSite, ajouterLiensMorts } = await import('../src/lieux-verite.mjs');
   const { lookup } = await import('node:dns/promises');
   const lireJ = (f) => { try { return JSON.parse(readFileSync(path.join(ROOT, f), 'utf8')); } catch { return {}; } };
-  const sites = [...new Set(['contenus/lieux-nuit.json', 'contenus/lieux-manuels.json', 'contenus/lieux-osm.json'].flatMap((f) => (lireJ(f).lieux || []).map((l) => String(l?.site || '').trim())).filter((u) => /^https?:\/\//.test(u)))];
+  // Contrôle terrain du 19/12/2026 (F-07) : les sites des partenaires (partenaires-infos.json, fiches lues) sont aussi vérifiés.
+  const sitesPartenaires = Object.values(lireJ('contenus/partenaires-infos.json')).map((x) => String(x?.fiche?.site || '').trim());
+  const sites = [...new Set([...['contenus/lieux-nuit.json', 'contenus/lieux-manuels.json', 'contenus/lieux-osm.json'].flatMap((f) => (lireJ(f).lieux || []).map((l) => String(l?.site || '').trim())), ...sitesPartenaires].filter((u) => /^https?:\/\//.test(u)))];
   const constats = [];
   for (const url of sites) { const c = await constatSite(url, { resoudre: (h) => lookup(h), ouvrir: (u) => get(u, { redirect: 'follow' }) }); if (c) constats.push({ url, constat: c }); }
   const F = path.join(ROOT, 'contenus', 'liens-morts.json'), d = lireJ('contenus/liens-morts.json');

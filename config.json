@@ -593,6 +593,8 @@
       "partenaire": "pandaevents06",
       "description": "20 % de réduction sur chaque place achetée, saison 2026-2027.",
       "s_applique": "(?i)frigo ?16|\\bref\\b",
+      "billet_eligible": "(?i)\\bref\\b|weez\\.li|weezevent\\.com",
+      "_billet_eligible": "Contrôle terrain du 19/12/2026 (F-03) : le code n'est annoncé que si la soirée est une REF Session ou vendue sur la billetterie Weezevent de Panda Events (liens ci-dessous), d'après ses conditions. Une soirée d'un autre organisateur au Frigo 16 sur Shotgun (ex. Zona De Perreo, Latin Addict) n'a pas de code : rien n'établit qu'il y marche. Testé sur le nom, le lien de la fiche et les liens de billetterie.",
       "conditions": "Concerts au Frigo 16 (sélection éligible) et toutes les REF Sessions, hors Time Ticket, hors REF x UMA et hors Pass Family.",
       "liens": [
         "https://weez.li/billetterie-frigo-16",
