@@ -8,119 +8,6 @@
     {
       "source": "web",
       "source_site": "ticketmaster.com",
-      "name": "The Dire Straits Experience",
-      "start": "2026-12-12T19:00:00.000Z",
-      "venue": "Zénith de Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2",
-      "image": "",
-      "price": 44,
-      "tags": [
-        "Rock",
-        "Pop"
-      ],
-      "description": "Rejoins l’expérience live de Dire Straits avec un set complet de leurs classiques. Ambiance rock authentique, éclairage épique et son haute fidélité. Entrée à 44€ à partir de 20h. Pas de dress‑code, mais prévente disponible.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Hommage à un groupe légendaire, sold‑out en prévente",
-      "accroche": "Live hommage à Dire Straits, 20h à Toulon",
-      "instagram": [
-        "zenithtoulon"
-      ],
-      "offres": [
-        {
-          "plateforme": "zenith-toulon.com",
-          "url": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2",
-          "prix": 41
-        },
-        {
-          "plateforme": "adamconcerts.com",
-          "url": "https://adamconcerts.com/the-dire-straits-experience-6-60778",
-          "prix": 41
-        },
-        {
-          "plateforme": "jds.fr",
-          "url": "https://www.jds.fr/toulon/concerts/pop-folk/the-dire-straits-experience-the-long-highway-tour-2026-1291513_A",
-          "prix": 41
-        }
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2",
-      "lien_verifie": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2",
-      "offres_verifiees": [
-        "https://www.jds.fr/toulon/concerts/pop-folk/the-dire-straits-experience-the-long-highway-tour-2026-1291513_A",
-        "https://adamconcerts.com/the-dire-straits-experience-6-60778"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "ticketmaster.com",
-      "name": "Zucchero – World Tour",
-      "start": "2026-12-13T19:00:00.000Z",
-      "venue": "Palais Nikaïa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://ticketmaster.com/",
-      "image": "",
-      "price": 65,
-      "tags": [
-        "Pop",
-        "Folk"
-      ],
-      "description": "Le légendaire Zucchero en concert à Nice. Mélange de pop et de folk, ambiance chaleureuse. Entrée 65€ à partir de 20h. Prévente disponible.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "Artiste italien sold‑out en 2h",
-      "accroche": "Zucchero en tournée mondiale, 20h à Nice",
-      "instagram": [
-        "nikaia"
-      ],
-      "styles_web": true,
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://ticketmaster.com/",
-      "lien_verifie": "https://ticketmaster.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "ticketmaster.com",
-      "name": "Djadja & Dinaz",
-      "start": "2026-11-26T19:00:00.000Z",
-      "venue": "Zénith de Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://ticketmaster.com/",
-      "image": "",
-      "price": 44,
-      "tags": [
-        "Rap",
-        "Pop"
-      ],
-      "description": "Du rap français à son apogée avec Djadja & Dinaz. Ambiance club, éclairage LED. Entrée 44€ à partir de 20h. Prévente en cours.",
-      "public_cible": 0.5,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Dupe duo rap sold‑out",
-      "accroche": "Djadja & Dinaz live à Toulon, 20h",
-      "instagram": [
-        "zenithtoulon"
-      ],
-      "styles_web": true,
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://ticketmaster.com/",
-      "lien_verifie": "https://ticketmaster.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "ticketmaster.com",
       "name": "Keen V",
       "start": "2027-01-01T19:00:00.000Z",
       "venue": "Zénith de Toulon",
@@ -4186,5 +4073,6 @@
       "url_verifiee": "https://www.instagram.com/p/DhDBzHQtzUU/",
       "lien_verifie": "https://www.instagram.com/p/DhDBzHQtzUU/"
     }
-  ]
+  ],
+  "maj_instagram": "2026-12-19T11:17:10.222Z"
 }
