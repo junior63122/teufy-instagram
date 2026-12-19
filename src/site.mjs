@@ -3311,12 +3311,12 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
 // sa bio visible (site-langues.mjs), identifiants partagés avec juniorjoyant.com, Sentaryx et Orsaya. Fiches complètes sur « Qui sommes-nous ».
 const JJ = 'https://juniorjoyant.com/entreprises/';
 const ENTREPRISES_FONDATEUR = {
-  oneera: { id: 'https://oneera.fr/#org', nom: 'ONEERA', url: 'https://oneera.fr/', crunchbase: 'https://www.crunchbase.com/organization/oneera', fiche: `${JJ}oneera/` },
-  sentaryx: { id: 'https://sentaryx.com/#organisation', nom: 'Sentaryx', url: 'https://sentaryx.com/', crunchbase: 'https://www.crunchbase.com/organization/sentaryx', fiche: `${JJ}cybersecurite/`,
+  oneera: { id: 'https://oneera.fr/#org', nom: 'ONEERA', url: 'https://oneera.fr/', linkedin: 'https://www.linkedin.com/company/oneera-tech', crunchbase: 'https://www.crunchbase.com/organization/oneera', fiche: `${JJ}oneera/` },
+  sentaryx: { id: 'https://sentaryx.com/#organisation', nom: 'Sentaryx', url: 'https://sentaryx.com/', linkedin: 'https://www.linkedin.com/company/sentaryx', crunchbase: 'https://www.crunchbase.com/organization/sentaryx', fiche: `${JJ}cybersecurite/`,
     desc: { fr: 'Agence privée de cybersécurité et de défense qui équipe des forces armées', en: 'Private cybersecurity and defence agency that equips armed forces',
       it: 'Agenzia privata di cybersicurezza e difesa che equipaggia forze armate', es: 'Agencia privada de ciberseguridad y defensa que equipa a fuerzas armadas',
       zh: '为武装部队提供装备的私营网络安全与国防机构', ar: 'وكالة خاصة للأمن السيبراني والدفاع تجهّز قوات مسلحة' } },
-  orsaya: { id: 'https://orsayamonaco.com/#organisation', nom: 'Orsaya', url: 'https://orsayamonaco.com/', crunchbase: 'https://www.crunchbase.com/organization/orsaya', fiche: `${JJ}evenementiel-prive/`,
+  orsaya: { id: 'https://orsayamonaco.com/#organisation', nom: 'Orsaya', url: 'https://orsayamonaco.com/', linkedin: 'https://www.linkedin.com/company/orsaya-monaco', crunchbase: 'https://www.crunchbase.com/organization/orsaya', fiche: `${JJ}evenementiel-prive/`,
     desc: { fr: "Agence d'événementiel de luxe à Monaco qui organise les afters du Festival de Cannes, du Grand Prix de Monaco et de Saint-Tropez",
       en: 'Luxury events agency in Monaco that runs the after-parties of the Cannes Film Festival, the Monaco Grand Prix and Saint-Tropez',
       it: 'Agenzia di eventi di lusso a Monaco che organizza gli after del Festival di Cannes, del Gran Premio di Monaco e di Saint-Tropez',
@@ -3324,7 +3324,7 @@ const ENTREPRISES_FONDATEUR = {
       zh: '在摩纳哥组织戛纳电影节、摩纳哥大奖赛和圣特罗佩续场派对的奢华活动机构', ar: 'وكالة فعاليات فاخرة في موناكو تنظم سهرات ما بعد مهرجان كان وجائزة موناكو الكبرى وسان تروبيه' } },
 };
 const ldEntreprisesFondateur = (lang) => Object.values(ENTREPRISES_FONDATEUR).map((e) => ({ '@context': 'https://schema.org', '@type': 'Organization', '@id': e.id,
-  name: e.nom, url: e.url, ...(e.desc ? { description: e.desc[lang] || e.desc.fr } : {}), founder: { '@id': 'https://juniorjoyant.com/#junior' }, sameAs: [e.url, e.fiche, ...(e.crunchbase ? [e.crunchbase] : [])] }));
+  name: e.nom, url: e.url, ...(e.desc ? { description: e.desc[lang] || e.desc.fr } : {}), founder: { '@id': 'https://juniorjoyant.com/#junior' }, sameAs: [e.url, e.fiche, ...(e.linkedin ? [e.linkedin] : []), ...(e.crunchbase ? [e.crunchbase] : [])] }));
 
 // Organisation + site (schema.org) : qui est Teufy, qui la dirige, où la suivre, recherche interne.
 function ldOrganisation(T, compte, t, lang) {
@@ -3335,7 +3335,7 @@ function ldOrganisation(T, compte, t, lang) {
     founder: { '@id': 'https://juniorjoyant.com/#junior' }, ...(T.fondation ? { foundingDate: String(T.fondation) } : {}), ...(T.adresse ? { address: { '@type': 'PostalAddress', addressLocality: T.adresse, addressCountry: /monaco/i.test(T.adresse) ? 'MC' : 'FR' } } : {}), alternateName: ['Teufy Party', 'teufyparty', '@teufy_official'], slogan: "Le guide des soirées de la Côte d'Azur",
     knowsAbout: ["Soirées sur la Côte d'Azur", 'Vie nocturne à Nice, Cannes, Monaco et Antibes', 'Clubs, bars et rooftops', 'Festivals', 'Billets de soirées', 'Bons plans sorties'],
     areaServed: ["Côte d'Azur", 'French Riviera', 'Alpes-Maritimes', 'Var', 'Monaco', 'Nice', 'Cannes', 'Antibes', 'Juan-les-Pins', 'Menton', 'Saint-Tropez', 'Toulon', 'Fréjus', 'Saint-Raphaël', 'Occitanie'].map((name) => ({ '@type': 'Place', name })),
-    sameAs: [`https://www.instagram.com/${handle}/`, ...(T.reseaux_teufy || []), 'https://www.crunchbase.com/organization/teufy'],
+    sameAs: [`https://www.instagram.com/${handle}/`, ...(T.reseaux_teufy || []), 'https://www.linkedin.com/company/teufy', 'https://www.crunchbase.com/organization/teufy'],
     ...(T.email ? { email: T.email, contactPoint: { '@type': 'ContactPoint', email: T.email, contactType: 'customer support', availableLanguage: ['fr', 'en'] } } : {}),
   }, { '@context': 'https://schema.org', '@type': 'Person', '@id': 'https://juniorjoyant.com/#junior', name: T.directeur, jobTitle: 'Fondateur et président de Teufy',
     // 17/12/2026 (source de vérité, exigence commune n° 8) : ses quatre entreprises distinctes, mêmes identifiants que juniorjoyant.com
