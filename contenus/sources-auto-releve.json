@@ -1,63 +1,6 @@
 {
- "maj": "2026-12-18T12:16:18.938Z",
+ "maj": "2026-12-19T00:26:12.251Z",
  "evenements": [
-  {
-   "source": "source-auto",
-   "name": "KLT & ALICE CHAHBAZIAN",
-   "start": "2026-12-18T19:00:00.000Z",
-   "end": "2026-12-18T19:00:00.000Z",
-   "venue": "Lou Mesclun",
-   "city": "Nice",
-   "address": "",
-   "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
-   "image": "",
-   "price": 10,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85,
-   "offres": [],
-   "_prix_verifie": true,
-   "_champs_verifies": "https://www.nice.fr/agenda/klt-alice-chahbazian/20261218-2000/ : « Ven. 18 décembre 2026 20h00 », Salle Lou Mesclun, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché"
-  },
-  {
-   "source": "source-auto",
-   "name": "DAVID SUN",
-   "start": "2026-12-18T19:00:00.000Z",
-   "end": "2026-12-18T19:00:00.000Z",
-   "venue": "Stockfish",
-   "city": "Nice",
-   "address": "5 Avenue François Mitterrand 06300 Nice",
-   "url": "https://nouvelle-vague.com/evenement/david-sun/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
-  {
-   "source": "source-auto",
-   "name": "FELIX RADU",
-   "start": "2026-12-18T19:30:00.000Z",
-   "end": "2026-12-18T19:30:00.000Z",
-   "venue": "Le Carré Sainte-Maxime",
-   "city": "Sainte-Maxime",
-   "address": "107 Route du Plan de la Tour 83120 Sainte-Maxime",
-   "url": "https://nouvelle-vague.com/evenement/felix-radu-2/",
-   "image": "",
-   "price": null,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85
-  },
   {
    "source": "source-auto",
    "name": "STELLA PEEL, TESSINA & OLD SHIPS",
@@ -261,11 +204,47 @@
    "source_site": "nouvelle-vague.com",
    "source_auto": "https://nouvelle-vague.com/",
    "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "« Le Journal d’Anne Frank »",
+   "start": "2027-01-23T16:00:00.000Z",
+   "end": "2027-01-23T16:00:00.000Z",
+   "venue": "Espace Magnan",
+   "city": "Nice",
+   "address": "31 Rue Louis de Coppet 06000 Nice",
+   "url": "https://nouvelle-vague.com/evenement/le-journal-danne-frank/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "« Ghibli Fantasy »",
+   "start": "2027-01-23T19:00:00.000Z",
+   "end": "2027-01-23T19:00:00.000Z",
+   "venue": "Le Pré des Arts",
+   "city": "Valbonne",
+   "address": "Place de la Vignasse 06560 Valbonne",
+   "url": "https://nouvelle-vague.com/evenement/ghibli-fantasy/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "nouvelle-vague.com",
+   "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
   }
  ],
  "sources": {
   "https://nouvelle-vague.com/": {
-   "soirees": 14
+   "soirees": 13
   }
  }
 }
