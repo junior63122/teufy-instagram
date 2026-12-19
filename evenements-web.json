@@ -7,6 +7,83 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Xmas Party By Nightcore",
+      "start": "2026-12-26T22:00:00.000Z",
+      "venue": "L'Antre",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhGHBedROaZ/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "techno"
+      ],
+      "description": "Le 26 décembre, L'Antre te donne rendez‑vous pour une Xmas Party explosée. Au line‑up : Reckless, Bo/Ron, le duo Joshy B2B Monpetit et Aloha pour faire chauffer la piste jusqu’à 02h30. Billetterie sur Shotgun, lien en bio. Ambiance festive, décor de Noël et son techno qui te fera danser jusqu’au bout de la nuit. Dress code libre, âge minimum 18 ans.",
+      "public_cible": 1,
+      "confiance": 0.8,
+      "buzz": 0.6,
+      "buzz_raison": "Line‑up de DJs locaux, soirée à thème Noël, date proche des fêtes.",
+      "accroche": "Une soirée techno de Noël à L'Antre avec Reckless, Bo/Ron, Joshy B2B Monpetit et Aloha.",
+      "instagram": [
+        "nightcore_musicoff"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Spicy Night avec Aleks",
+      "start": "2026-12-18T23:00:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhIQr-rAdec/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "afro",
+        "urban"
+      ],
+      "description": "Ce soir 19 décembre, Aleks, venu tout droit de Paris, prend le micro au Honey Club pour une soirée Spicy. Au programme du son afro‑urban qui fait lever les bras, avec les résidents Gianni & Shaylan aux platines. Entrée gratuite pour les filles avant 00h30, le reste du public paie le tarif d’entrée standard. Dress code libre, ambiance chaude et énergie garantie jusqu’à 5h du matin.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "DJ invité de Paris, entrée gratuite partielle, soirée du week‑end.",
+      "accroche": "Aleks débarque de Paris pour enflammer le Honey Club avec du son afro‑urban.",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "New Year 2027 at Honey Club",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhGeGPmgpL7/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958155148_18114785123255127_5018399914311019968_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yUjVzonS9KoQ7kNvwE0dWq3&_nc_oc=AdpvVQ35tTEAZnHOZLpxOwodMWGWsMAUMlZZrH4VsAx7EjUSkTY0r0kju3U3fpkcr1I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=V9Hxf6plaHCv1rLG236IyA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW1h2cfmZfP4xLxLBfKPh8g3H8VmlOdnD6O_sqphjmrQA&oe=6B2C5FC5",
+      "price": 0,
+      "tags": [
+        "techno",
+        "house"
+      ],
+      "description": "Le 31 décembre, le Honey Club te propose la dernière danse de 2026 et la première de 2027. Aux platines Gianni, Shaylan et Mixterio te feront danser jusqu’à 5h du matin. Entrée gratuite pour les filles avant 23h30, le reste du public paie le tarif d’entrée habituel. Ambiance festive, décor de fin d’année, dress code libre, âge minimum 18 ans. Réserve ta place et prépare-toi à accueillir 2027 sur la Côte d’Azur.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Soirée de passage d'année, line‑up local, entrée gratuite partielle, forte visibilité sur Instagram.",
+      "accroche": "Clôture 2026 et ouverture 2027 avec Gianni, Shaylan et Mixterio jusqu’à 5h.",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "ticketmaster.com",
       "name": "Keen V",
       "start": "2027-01-01T19:00:00.000Z",
@@ -4074,5 +4151,5 @@
       "lien_verifie": "https://www.instagram.com/p/DhDBzHQtzUU/"
     }
   ],
-  "maj_instagram": "2026-12-19T11:17:10.222Z"
+  "maj_instagram": "2026-12-19T12:15:46.391Z"
 }
