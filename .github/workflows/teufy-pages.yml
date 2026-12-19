@@ -54,15 +54,21 @@ jobs:
             git fetch --depth 1 origin "refs/tags/$CIBLE:refs/tags/$CIBLE" && git checkout -q "$CIBLE"
             echo "::warning::Site remis à la sauvegarde $CIBLE (pour revenir à la version actuelle : supprimer contenus/gel-site.txt)"
           else echo "Version actuelle du site."; fi
+      # 19/12/2026 (contrôle des liens et du SEO) : les fiches de l'équipe simulée (equipe/) et les fichiers de travail des posts
+      # (légendes .txt, .json, sources/ et visuels.html de media/) étaient servis en public. Restent en ligne dans media/ les
+      # images et les vidéos : Instagram les récupère sur teufyparty.com/media/ pour publier, et le site affiche certaines d'entre elles.
+      # « /veille/ » ancré à la racine : sans la barre, media/veille/ (images des posts de veille) n'était pas publié.
       - name: Ne garder que le site public
         run: |
           mkdir -p ../_site
           rsync -a --delete \
             --exclude='.git*' --exclude='.github' --exclude='.claude' \
             --exclude='src/' --exclude='outils/' --exclude='tests/' --exclude='studio/' --exclude='contenus/' \
-            --exclude='node_modules/' --exclude='out/' --exclude='livrables/' --exclude='veille/' --exclude='apercus/' \
+            --exclude='node_modules/' --exclude='out/' --exclude='livrables/' --exclude='/veille/' --exclude='apercus/' \
             --exclude='/*.json' --exclude='*.md' --exclude='audits/' --exclude='*.mjs' --exclude='*.cjs' \
             --exclude='site/sw-source.js' --exclude='site/app.js' --exclude='site/style.css' \
+            --exclude='/equipe/' --exclude='/media/**/sources/' \
+            --exclude='/media/**.txt' --exclude='/media/**.json' --exclude='/media/**.html' \
             ./ ../_site/
           mv ../_site ./_site
           touch _site/.nojekyll
