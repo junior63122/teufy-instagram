@@ -760,7 +760,82 @@
     "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
     "Prix de l'organisateur, hors frais, avec la mention « hors frais »",
     "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés"
-   ]
+   ],
+   "reponse": {
+    "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+    "motif": "En me mettant à la place du public et en anticipant le risque de déception, afficher ce que le teufeur débourse réellement sur son compte en banque est indispensable. Si un jeune ouvre le lien et découvre un montant supérieur à la promesse du post, la confiance envers Teufy est brisée. Pour valider le test des 15 000 personnes et égaler le niveau d'exigence de Shotgun ou Dice, la transparence sur le coût effectif prime sur la mention complexe des paliers hors frais.",
+    "conditions": [
+     "Extraire le tarif exact directement depuis la billetterie officielle (champ source Eventbrite/Shotgun/Dice) sans rien inventer ni arrondir arbitrairement.",
+     "Actualiser le prix affiché dès que le palier tarifaire change dans la source (par exemple à la fin de la période de prévente).",
+     "Garder un visuel épuré sans surcharge de mentions ni emojis, en respectant la charte graphique Teufy.",
+     "Ne jamais ajouter d'injonction d'urgence ou de fausse rareté autour du tarif affiché."
+    ],
+    "votes": {
+     "Prix de la billetterie, frais compris (ce que l'acheteur paie)": 5,
+     "Prix de l'organisateur, hors frais, avec la mention « hors frais »": 0,
+     "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés": 3
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés",
+      "argument": "Le prix annoncé par l’organisateur (15 € en prévente) et le prix affiché sur la billetterie (17,18 € frais compris) sont tous deux vérifiables dans les sources ; les afficher conjointement respecte la transparence attendue par notre audience."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés",
+      "argument": "Le prix annoncé par l'organisateur (15 € prévente) est la base hors frais, et la billetterie indique le tarif final incluant les frais (17,18 €). Afficher les deux valeurs respecte la transparence et les sources disponibles."
+     },
+     {
+      "id": "lou-ndiaye",
+      "nom": "Lou Ndiaye",
+      "poste": "Growth hacker",
+      "choix": "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés",
+      "argument": "La billetterie indique le prix final avec frais, tandis que l’organisateur propose un tarif pré‑vente. Afficher les deux respecte la transparence et les règles de Teufy."
+     },
+     {
+      "id": "agathe-dupuis",
+      "nom": "Agathe Dupuis",
+      "poste": "Expert stories",
+      "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+      "argument": "Teufy privilégie la transparence tarifaire pour l’acheteur final ; le prix affiché sur Eventbrite inclut les frais, ce qui correspond à la politique de l’outil et respecte la règle de ne pas inventer d’informations."
+     },
+     {
+      "id": "ayoub-blanc",
+      "nom": "Ayoub Blanc",
+      "poste": "Brand manager",
+      "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+      "argument": "On ne ment pas sur ce que le client paie : si l'acheteur sort 17,18 € de sa poche, c'est ce prix qu'on affiche pour éviter le sentiment d'être arnaqué, car la transparence totale est la seule façon de garder la confiance du public et de passer le test de crédibilité."
+     },
+     {
+      "id": "enzo-conti",
+      "nom": "Enzo Conti",
+      "poste": "Expert festivals",
+      "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+      "argument": "L'acheteur doit voir le coût réel pour éviter la frustration à la caisse, ce qui renforce la confiance et le professionnalisme exigés par le test des 15 000 personnes. Afficher le prix frais compris est la seule option qui respecte la transparence et la promesse de clarté du flux."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+      "argument": "Pour éviter le risque d'une mauvaise surprise au panier et rester crédible face aux standards de Shotgun ou Dice, afficher le montant exact débité protège notre promesse auprès du public. Cela évite toute contestation sur nos sélections commerciales tout en garantissant une transparence totale."
+     },
+     {
+      "id": "dylan-barbier",
+      "nom": "Dylan Barbier",
+      "poste": "Expert buzz",
+      "choix": "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+      "argument": "On s'adresse à des jeunes qui vont payer en ligne, pas à des comptables : afficher un faux prix hors frais détruit la confiance à la seconde où ils ouvrent la billetterie. Soit on est carrés et pros comme Shotgun en donnant la somme réelle prélevée, soit on passe pour des amateurs qui survendent."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-19"
+   }
   },
   {
    "id": "bouton-haut-telephone",
@@ -772,7 +847,82 @@
     "Le remettre sur téléphone, au-dessus de la barre d'onglets",
     "Le laisser masqué et retirer le code inutile",
     "Remplacer par un appui sur l'onglet actif qui remonte en haut"
-   ]
+   ],
+   "reponse": {
+    "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+    "motif": "En me mettant à la place de l'utilisateur, devoir remonter 14 000 px au doigt est une friction majeure, mais remettre un bouton flottant au-dessus de la barre d'onglets présente le risque d'obstruer nos affiches officielles et de donner un rendu amateur. L'appui sur l'onglet actif reprend le standard naturel des applications de référence comme Shotgun, Dice et Instagram, validant pleinement le test des 15 000 jeunes avec une interface propre et professionnelle.",
+    "conditions": [
+     "Nettoyer le CSS en supprimant le code mort associé à l'ancien bouton flottant mobile (notamment bottom: 84px et .haut{display:none!important}).",
+     "Garantir un défilement fluide (smooth scroll) vers le sommet sans rechargement brutal de la vue ni perte de position des filtres.",
+     "Veiller à ce que l'interaction fonctionne de manière native sur l'onglet actif sans masquer ni perturber la lisibilité des affiches officielles et informations d'événements.",
+     "Maintenir le bouton bureau/tablette inchangé puisqu'il fonctionne déjà parfaitement à 46 px sans gêner la DA."
+    ],
+    "votes": {
+     "Le remettre sur téléphone, au-dessus de la barre d'onglets": 0,
+     "Le laisser masqué et retirer le code inutile": 0,
+     "Remplacer par un appui sur l'onglet actif qui remonte en haut": 8
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Sur une page de 14 000 px, un bouton flottant alourdit inutilement la mise en page au-dessus de la barre de navigation. L'appui sur l'onglet actif pour remonter est le standard ergonomique des applications de référence comme Shotgun ou Dice, préservant ainsi la pureté du design sans sacrifier l'expérience mobile."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Sur une page de 14 000 px, ajouter un bouton flottant au-dessus de la barre d'onglets alourdit l'interface et masque nos visuels, alors que le tap sur l'onglet actif reprend le standard ergonomique parfait de Shotgun et Instagram pour garder une grille totalement nette."
+     },
+     {
+      "id": "lou-ndiaye",
+      "nom": "Lou Ndiaye",
+      "poste": "Growth hacker",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Avec 14 000 pixels de scroll sur mobile, obliger l'utilisateur à remonter manuellement dégrade la rétention et l'accès aux fonctionnalités clés, mais un bouton flottant encombre inutilement l'écran au-dessus de la navigation. L'appui sur l'onglet actif reprend le standard ergonomique de TikTok et Instagram, garantissant une remontée instantanée sans parasiter l'interface ni diluer nos taux de conversion."
+     },
+     {
+      "id": "assia-lambert",
+      "nom": "Assia Lambert",
+      "poste": "Expert contenus courts",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Sur une page de 14 000 px, forcer l'utilisateur a scroller manuellement nuit a l'experience, mais recharger l'ecran avec un bouton flottant degrade le design pour la cible des 25-30 ans. L'appui sur l'onglet actif reprend le standard de navigation eprouve sur Instagram et Meta for Creators, offrant le compromis parfait entre ergonomie fluide et interface epuree."
+     },
+     {
+      "id": "ayoub-blanc",
+      "nom": "Ayoub Blanc",
+      "poste": "Brand manager",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Se taper 14 000 px de scroll au pouce est une punition inadmissible pour nos utilisateurs, mais coller un bouton flottant par-dessus notre DA ferait cheap et ringard. Adopter le réflexe standard des apps comme DICE ou Instagram offre une navigation fluide et ultra pro sans polluer l'écran."
+     },
+     {
+      "id": "enzo-conti",
+      "nom": "Enzo Conti",
+      "poste": "Expert festivals",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Sur une page de 14 000 px, infliger un défilement manuel au public est une mauvaise expérience, mais un bouton flottant polluerait visuellement l'interface. Adopter le tap sur l'onglet actif reprend le standard naturel et épuré des meilleures applications comme Shotgun ou Dice sans surcharger l'écran."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Ajouter un bouton flottant risque d'encombrer l'écran et de masquer nos affiches officielles de soirées au-dessus de la barre d'onglets, ce qui fait brouillon face aux standards de Shotgun ou Dice. L'appui sur l'onglet actif reprend le réflexe naturel des utilisateurs sur mobile pour remonter facilement les 14 000 px sans polluer visuellement le flux."
+     },
+     {
+      "id": "dylan-barbier",
+      "nom": "Dylan Barbier",
+      "poste": "Expert buzz",
+      "choix": "Remplacer par un appui sur l'onglet actif qui remonte en haut",
+      "argument": "Se taper 14 000 pixels à la main c'est insupportable pour l'utilisateur, mais coller un bouton flottant ringard au-dessus de la barre d'onglets casse toute l'interface. L'appui sur l'onglet actif est le réflexe universel sur TikTok et Instagram, c'est net, efficace et ça fait enfin pro."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-19"
+   }
   },
   {
    "id": "fil-ariane-listes",
@@ -784,7 +934,81 @@
     "Afficher un petit fil « Teufy › Page » en haut de ces pages",
     "Retirer le BreadcrumbList des pages sans fil visible",
     "Ne rien changer"
-   ]
+   ],
+   "reponse": {
+    "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+    "motif": "Laisser du balisage Schema.org sans contrepartie visuelle fait courir un risque direct de rétrogradation SEO par Google sur 456 pages stratégiques. En intégrant un fil d'Ariane discret et soigné, on élimine ce risque algorithmique tout en offrant aux 15 000 jeunes un repère de navigation fluide et professionnel digne de Shotgun ou Dice.",
+    "conditions": [
+     "Intégrer le fil de manière ultra sobre et responsive, parfaitement calibrée pour mobile, dans le respect strict de la charte visuelle (tons crème et corail, typographies épurées sans emoji).",
+     "Garantir une correspondance exacte et dynamique entre les libellés/liens visibles et le balisage BreadcrumbList JSON-LD, déclinée fidèlement dans les 6 langues sans inventer de hiérarchie fictive.",
+     "Veiller à ce que l'ajout ne repousse pas le contenu principal (titres, dates, fiches d'événements) sous la ligne de flottaison pour préserver l'expérience utilisateur immédiate."
+    ],
+    "votes": {
+     "Afficher un petit fil « Teufy › Page » en haut de ces pages": 7,
+     "Retirer le BreadcrumbList des pages sans fil visible": 1,
+     "Ne rien changer": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "Pour rester irréprochable face aux exigences de Google et garantir une parfaite régularité avec nos fiches détaillées, intégrons un fil discret et soigné qui sert la navigation sans encombrer la mise en page."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "Intégrer visuellement ce fil de façon sobre harmonise la DA de nos 456 pages avec les fiches existantes, tout en sécurisant notre trafic SEO pour maximiser la portée auprès de nos 15 000 utilisateurs cibles."
+     },
+     {
+      "id": "lou-ndiaye",
+      "nom": "Lou Ndiaye",
+      "poste": "Growth hacker",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "En growth, on ne sacrifie pas l'affichage enrichi et le CTR de 456 pages d'atterrissage stratégiques : afficher ce fil en toute discrétion sécurise notre référencement Google sans dégrader l'expérience utilisateur."
+     },
+     {
+      "id": "solene-aubert",
+      "nom": "Solène Aubert",
+      "poste": "Community manager",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "Pour réussir le test des 15 000 jeunes et rivaliser avec l'expérience ultra propre d'applis comme Shotgun ou Dice, intégrer un fil discret et élégant renforce la navigation de nos étudiants tout en sécurisant notre référencement sur Google. Cela évite de perdre nos données structurées et garde nos pages parfaitement lisibles et professionnelles pour le public du week-end."
+     },
+     {
+      "id": "ayoub-blanc",
+      "nom": "Ayoub Blanc",
+      "poste": "Brand manager",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "Si on veut rivaliser avec le niveau d'exigence de plateformes comme DICE ou Shotgun au lieu de bricoler sous le capot, on assume une navigation propre jusqu'au bout. Afficher ce fil discret offre un repère immédiat aux teufeurs tout en blindant notre visibilité Google sans risquer la moindre sanction SEO."
+     },
+     {
+      "id": "enzo-conti",
+      "nom": "Enzo Conti",
+      "poste": "Expert festivals",
+      "choix": "Retirer le BreadcrumbList des pages sans fil visible",
+      "argument": "Ajouter un fil « Teufy › Page » surchargerait inutilement l'interface de nos listes sans rien apporter à l'expérience d'un public de 25-30 ans habitué aux designs épurés de Shotgun ou Dice. Supprimer ce balisage fantôme permet de se conformer aux exigences de Google tout en préservant la pureté visuelle de nos mises en page."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "Laisser du balisage invisible expose Teufy a un risque direct de penalite Google sur 456 pages cles de listing, alors qu'afficher ce fil discret securise notre referencement tout en offrant un vrai repere de navigation pro pour les utilisateurs. Pour aller plus loin, on pourrait en profiter pour styliser ce bandeau aux couleurs creme et corail de la charte, y ajouter un filtre rapide par ville, et tester un micro-fil d'Ariane cliquable optimise pour mobile."
+     },
+     {
+      "id": "dylan-barbier",
+      "nom": "Dylan Barbier",
+      "poste": "Expert buzz",
+      "choix": "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+      "argument": "On ne va pas risquer de se faire plomber par Google pour une bête histoire de balise masquée alors qu'il suffit d'afficher un fil propre. En plus, ça clarifie la navigation et ça donne directement un rendu pro digne de Dice ou Shotgun aux 15 000 jeunes qui débarquent sur le site."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-19"
+   }
   }
  ]
 }
