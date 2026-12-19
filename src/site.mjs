@@ -3255,8 +3255,8 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
 // sa bio visible (site-langues.mjs), identifiants partagés avec juniorjoyant.com, Sentaryx et Orsaya. Fiches complètes sur « Qui sommes-nous ».
 const JJ = 'https://juniorjoyant.com/entreprises/';
 const ENTREPRISES_FONDATEUR = {
-  oneera: { id: `${JJ}oneera/#organisation`, nom: 'ONEERA', url: 'https://oneera.fr/', fiche: `${JJ}oneera/` },
-  sentaryx: { id: 'https://sentaryx.com/#organisation', nom: 'Sentaryx', url: 'https://sentaryx.com/', fiche: `${JJ}cybersecurite/`,
+  oneera: { id: 'https://oneera.fr/#org', nom: 'ONEERA', url: 'https://oneera.fr/', crunchbase: 'https://www.crunchbase.com/organization/oneera', fiche: `${JJ}oneera/` },
+  sentaryx: { id: 'https://sentaryx.com/#organisation', nom: 'Sentaryx', url: 'https://sentaryx.com/', crunchbase: 'https://www.crunchbase.com/organization/sentaryx', fiche: `${JJ}cybersecurite/`,
     desc: { fr: 'Agence privée de cybersécurité et de défense qui équipe des forces armées', en: 'Private cybersecurity and defence agency that equips armed forces',
       it: 'Agenzia privata di cybersicurezza e difesa che equipaggia forze armate', es: 'Agencia privada de ciberseguridad y defensa que equipa a fuerzas armadas',
       zh: '为武装部队提供装备的私营网络安全与国防机构', ar: 'وكالة خاصة للأمن السيبراني والدفاع تجهّز قوات مسلحة' } },
@@ -3279,7 +3279,7 @@ function ldOrganisation(T, compte, t, lang) {
     founder: { '@id': 'https://juniorjoyant.com/#junior' }, ...(T.fondation ? { foundingDate: String(T.fondation) } : {}), ...(T.adresse ? { address: { '@type': 'PostalAddress', addressLocality: T.adresse, addressCountry: /monaco/i.test(T.adresse) ? 'MC' : 'FR' } } : {}), alternateName: ['Teufy Party', 'teufyparty', '@teufy_official'], slogan: "Le guide des soirées de la Côte d'Azur",
     knowsAbout: ["Soirées sur la Côte d'Azur", 'Vie nocturne à Nice, Cannes, Monaco et Antibes', 'Clubs, bars et rooftops', 'Festivals', 'Billets de soirées', 'Bons plans sorties'],
     areaServed: ["Côte d'Azur", 'French Riviera', 'Alpes-Maritimes', 'Var', 'Monaco', 'Nice', 'Cannes', 'Antibes', 'Juan-les-Pins', 'Menton', 'Saint-Tropez', 'Toulon', 'Fréjus', 'Saint-Raphaël', 'Occitanie'].map((name) => ({ '@type': 'Place', name })),
-    sameAs: [`https://www.instagram.com/${handle}/`, ...(T.reseaux_teufy || [])],
+    sameAs: [`https://www.instagram.com/${handle}/`, ...(T.reseaux_teufy || []), 'https://www.crunchbase.com/organization/teufy'],
     ...(T.email ? { email: T.email, contactPoint: { '@type': 'ContactPoint', email: T.email, contactType: 'customer support', availableLanguage: ['fr', 'en'] } } : {}),
   }, { '@context': 'https://schema.org', '@type': 'Person', '@id': 'https://juniorjoyant.com/#junior', name: T.directeur, jobTitle: 'Fondateur et président de Teufy',
     // 17/12/2026 (source de vérité, exigence commune n° 8) : ses quatre entreprises distinctes, mêmes identifiants que juniorjoyant.com
