@@ -1933,7 +1933,8 @@
  "hyatt regency palais de la mediterranee|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-08T08:19:53.781Z"
+  "le": "2026-12-19T15:22:54.080Z",
+  "adr": true
  },
  "arev saint-tropez|saint-tropez": {
   "introuvable": true,
@@ -2935,5 +2936,10 @@
   "lat": 43.69683,
   "lng": 7.27672,
   "le": "2026-12-19T10:17:42.475Z"
+ },
+ "le sube|saint-tropez": {
+  "lat": 43.27177,
+  "lng": 6.6392,
+  "le": "2026-12-19T15:22:49.365Z"
  }
 }
