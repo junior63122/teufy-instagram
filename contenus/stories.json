@@ -2327,5 +2327,45 @@
   "absentes": [],
   "manquantes": [],
   "le": "2026-12-18T21:12:31.502Z"
+ },
+ {
+  "jour": "2026-12-19",
+  "type": "pret-vadrouille-jour-j",
+  "cles": [
+   "pret-vadrouille-jour-j"
+  ],
+  "ids": [
+   "17924019651464934"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-19T15:10:38.317Z"
+ },
+ {
+  "jour": "2026-12-19",
+  "type": "soirees",
+  "cles": [
+   "Zona De Perreo • Frigo 16 Nice",
+   "Wado X L'Antre 2",
+   "Delta JNT – DJ Set"
+  ],
+  "ids": [
+   "17995129827083681",
+   "18147604933611427",
+   "17927132526458494"
+  ],
+  "faites": [
+   0,
+   1,
+   2
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-19T15:11:18.577Z"
  }
 ]
