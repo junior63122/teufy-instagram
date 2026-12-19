@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-19T07:14:41.907Z",
+   "teste_le": "2026-12-19T10:49:59.635Z",
    "soirees": 13,
    "raison": "13 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4448,6 +4448,30 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://adamconcerts.com/",
+   "nom": "adamconcerts.com",
+   "type": "billetterie-citee",
+   "vu_dans": "The Dire Straits Experience",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T10:49:59.635Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://adamconcerts.com/",
+    "https://adamconcerts.com/programmation/",
+    "https://adamconcerts.com/programmation/enfants/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -4621,14 +4645,23 @@
    "rejetees": 13,
    "a_retester": 1,
    "soirees_en_plus": 13
+  },
+  {
+   "le": "2026-12-19T10:49:59.635Z",
+   "testes": 2,
+   "nouvelles": 1,
+   "activees": 0,
+   "rejetees": 1,
+   "a_retester": 0,
+   "soirees_en_plus": 13
   }
  ],
- "tour": 202,
+ "tour": 203,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-19T07:14:41.907Z",
+ "maj": "2026-12-19T10:49:59.635Z",
  "resume": {
   "actives": 1,
-  "rejetees": 192,
+  "rejetees": 193,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [

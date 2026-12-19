@@ -1283,7 +1283,6 @@
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
    "manquants": [
-    "affiche",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -3556,10 +3555,10 @@
  },
  "tour": 425,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-19T07:15:08.189Z",
+ "maj": "2026-12-19T10:50:13.635Z",
  "resume": {
   "soirees_a_venir": 75,
-  "relues_ce_passage": 18,
+  "relues_ce_passage": 0,
   "soirees": {
    "confirmee": 19,
    "source_illisible": 88,
@@ -3572,10 +3571,10 @@
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 37,
+   "prix": 36,
    "billetterie": 49,
    "affiche": 28,
-   "heure": 5
+   "heure": 4
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -3698,7 +3697,6 @@
    "jour": "2026-12-19",
    "lieu": "Gare Maritime de Cannes, Cannes",
    "manque": [
-    "affiche",
     "billetterie"
    ]
   },
@@ -3724,16 +3722,6 @@
    "jour": "2026-12-19",
    "lieu": "Le Barathym, Toulon",
    "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "SPICY",
-   "jour": "2026-12-19",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "heure",
-    "prix",
     "billetterie"
    ]
   },
@@ -4092,6 +4080,15 @@
    "lieu": "Le Kosma, Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Keen V",
+   "jour": "2027-01-01",
+   "lieu": "Zénith de Toulon, Toulon",
+   "manque": [
+    "affiche",
     "billetterie"
    ]
   },
