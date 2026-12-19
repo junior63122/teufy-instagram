@@ -1,0 +1,107 @@
+{
+  "concept": "da-jeune-2",
+  "_note": "Lot du 19/12/2026 (directeur : « fais un dernier lot avec des tenues plus variées »), après le lot da-jeune jugé trop uniforme (mêmes doudounes crème et corail). Exception IA du directeur. Banque de secours, chaque image vérifiée à l'œil.",
+  "style": "Bright candid editorial photograph of Gen Z nightlife on the French Riviera in winter, shot on a 35mm point-and-shoot film camera with direct flash mixed with warm ambient light: luminous, joyful and energetic, never dark or gloomy, natural film grain, a bit of motion blur. Young people clearly aged 18 to 24, diverse in ethnicity, body type and gender expression. VARIED OUTFITS AND COLORS, no two people dressed alike and NO matching puffer jackets: mix of leather jackets, oversized blazers, vintage football shirts, knitted cardigans, slip dresses with tights, tracksuits, denim jackets, hoodies in green, blue, yellow, purple, black and brown, long wool coats, bomber jackets, mesh tops, berets, headscarves, caps. Genuine, spontaneous, like a photo dump posted by a 20-year-old. Absolutely no text, no letters, no logos, no brand names, no watermarks, no drugs, no alcohol, no bottles, no drink glasses or cups, no cigarettes or vapes. Vertical 4:5 framing.",
+  "decors": [
+    {
+      "id": "bande-cuir",
+      "format": "4:5",
+      "prompt": "Five friends in leather jackets, a vintage football shirt and a green hoodie laughing in a bright club corridor, flash photo."
+    },
+    {
+      "id": "danse-blazer",
+      "format": "4:5",
+      "prompt": "A young woman in an oversized grey blazer and a guy in a yellow tracksuit dancing face to face on a lit dancefloor, confetti."
+    },
+    {
+      "id": "selfie-beret",
+      "format": "4:5",
+      "prompt": "Three friends, one in a beret and long camel coat, one in a purple hoodie, one in a denim jacket, taking a selfie in front of Christmas lights."
+    },
+    {
+      "id": "file-hiver-2",
+      "format": "4:5",
+      "prompt": "A varied group queuing outside a club at night: bomber jacket, red scarf, brown teddy coat, cap backwards, warm entrance light."
+    },
+    {
+      "id": "dj-casquette",
+      "format": "4:5",
+      "prompt": "A young DJ in a blue cap and vintage shirt laughing behind the decks, friends in mixed outfits dancing in front, warm light."
+    },
+    {
+      "id": "salon-presoiree",
+      "format": "4:5",
+      "prompt": "Friends getting ready in a bright apartment: one in a slip dress with tights, one in a knitted cardigan, one in a tracksuit, playing music, fairy lights."
+    },
+    {
+      "id": "cinema-sortie",
+      "format": "4:5",
+      "prompt": "Friends in colorful coats coming out of a cinema at night, laughing under the bright marquee lights, no readable text."
+    },
+    {
+      "id": "bowling",
+      "format": "4:5",
+      "prompt": "A young group bowling and cheering in a bright bowling alley, varied casual outfits, neon colors, flash."
+    },
+    {
+      "id": "karaoke",
+      "format": "4:5",
+      "prompt": "Friends singing karaoke into microphones in a bright private room, mixed styles, laughing, colorful lights, no screen text."
+    },
+    {
+      "id": "patinoire",
+      "format": "4:5",
+      "prompt": "Young friends ice skating at a festive outdoor rink at night, holding hands, colorful scarves and hats, warm string lights."
+    },
+    {
+      "id": "street-food",
+      "format": "4:5",
+      "prompt": "Friends sharing socca and churros at a night street food stand in old Nice, varied jackets, warm lights, laughing."
+    },
+    {
+      "id": "concert-rap",
+      "format": "4:5",
+      "prompt": "A young crowd jumping at an indoor rap concert, hands up, bright white and purple stage lights, varied streetwear."
+    },
+    {
+      "id": "vieux-port",
+      "format": "4:5",
+      "prompt": "Friends sitting on the edge of a harbour at night, boats and city lights behind, a girl in a black puffer, a guy in a brown leather jacket, chatting."
+    },
+    {
+      "id": "blind-test",
+      "format": "4:5",
+      "prompt": "Young people at a bar quiz night raising their hands and laughing around a table with snacks, bright warm light, no drinks visible."
+    },
+    {
+      "id": "billard",
+      "format": "4:5",
+      "prompt": "Two friends playing pool in a bright lounge, one in a mesh top, one in a green bomber, others cheering, warm light."
+    },
+    {
+      "id": "bus-nuit",
+      "format": "4:5",
+      "prompt": "Friends laughing at a lit bus stop at night by the sea, varied outfits, one sitting on another's shoulders, flash photo."
+    },
+    {
+      "id": "anniversaire",
+      "format": "4:5",
+      "prompt": "A surprise birthday on a dancefloor, friends in mixed outfits cheering around a girl with a small cake with sparkler candles."
+    },
+    {
+      "id": "vintage-club",
+      "format": "4:5",
+      "prompt": "A young crowd dancing in a club with warm red and gold lights, 70s style mixed with streetwear, joyful."
+    },
+    {
+      "id": "terrasse-hiver",
+      "format": "4:5",
+      "prompt": "Friends at a heated winter terrace at night under patio heaters and garlands, colorful knitwear, laughing, hot chocolates."
+    },
+    {
+      "id": "aube-plage",
+      "format": "4:5",
+      "prompt": "Friends watching the sunrise on a pebble beach after a night out, wrapped in a shared blanket, varied coats, soft pink light."
+    }
+  ]
+}
