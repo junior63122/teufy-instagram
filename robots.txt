@@ -169,6 +169,39 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
 User-agent: facebookexternalhit
 Allow: /
 
@@ -196,22 +229,13 @@ Allow: /
 User-agent: GPTBot
 Disallow: /
 
-User-agent: ChatGPT-User
-Disallow: /
-
 User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-User
 Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
 
 User-agent: Claude-Web
-Disallow: /
-
-User-agent: Perplexity-User
 Disallow: /
 
 User-agent: Google-Extended

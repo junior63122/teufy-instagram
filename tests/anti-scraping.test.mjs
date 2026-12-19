@@ -17,12 +17,12 @@ const prives = ['/out/', '/apercus/', '/livrables/', '/tests/', '/studio/', '/ve
 
 for (const [nom, txt] of [['robots.txt généré', robotsTxt({ urlSite: `${U}/`, prives })], ['robots.txt du dépôt', lire('robots.txt')]]) {
   test(`${nom} : entraînement et aspirateurs refusés partout ; moteurs, citation et aperçus autorisés, médias Instagram toujours lisibles`, () => {
-    for (const ua of ['GPTBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Perplexity-User', 'MistralAI-User', 'MistralAI-Training', '__usage_ai-training',
+    for (const ua of ['GPTBot', 'ClaudeBot', 'MistralAI-User', 'MistralAI-Training', '__usage_ai-training',
       'Google-Extended', 'GoogleOther', 'Applebot-Extended', 'meta-externalagent', 'CCBot', 'Bytespider', 'Amazonbot', 'Diffbot', 'img2dataset', 'Scrapy', ...ROBOTS_IA]) {
       assert.equal(robotsPermet(txt, `${U}/`, ua.split('/')[0]), false, `${ua} doit être refusé`);
       assert.equal(robotsPermet(txt, `${U}/media/x.jpg`, ua.split('/')[0]), false, `${ua} doit être refusé sur /media/`);
     }
-    for (const ua of ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'DuckAssistBot', 'MistralAI-Index', 'Amzn-SearchBot', 'meta-webindexer'])
+    for (const ua of ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'DuckAssistBot', 'MistralAI-Index', 'Amzn-SearchBot', 'meta-webindexer', 'ChatGPT-User', 'Claude-User', 'Perplexity-User'])
       assert.ok(CITATION.includes(ua) && !ROBOTS_IA.includes(ua), `${ua} : robot de citation`);
     for (const ua of [...MOTEURS, ...CITATION]) {
       assert.equal(robotsPermet(txt, `${U}/`, ua), true, `${ua} : accueil`);

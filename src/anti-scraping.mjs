@@ -12,10 +12,12 @@ export const MOTEURS = ['Googlebot', 'Bingbot', 'DuckDuckBot', 'Applebot', 'Qwan
 /** Aperçus de liens et récupération des médias par les réseaux sociaux : autorisés partout (y compris /media/). */
 export const APERCUS = ['facebookexternalhit', 'meta-externalfetcher', 'Twitterbot', 'LinkedInBot', 'WhatsApp', 'TelegramBot', 'Slackbot', 'Discordbot'];
 /** Robots de citation des moteurs de recherche à IA (réponse avec un lien vers Teufy) : autorisés, sauf les dossiers privés. */
-export const CITATION = ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'DuckAssistBot', 'MistralAI-Index', 'Amzn-SearchBot', 'meta-webindexer'];
+// ChatGPT-User, Claude-User et Perplexity-User (récupération quand un utilisateur pose une question) : autorisés (décision du fondateur du 2026-12-19).
+export const CITATION = ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'DuckAssistBot', 'MistralAI-Index', 'Amzn-SearchBot', 'meta-webindexer',
+  'ChatGPT-User', 'Claude-User', 'Perplexity-User'];
 /** Robots d'entraînement d'IA, agents de lecture à la demande et aspirateurs : refusés sur tout le site. */
-export const ROBOTS_IA = ['GPTBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'Claude-Web',
-  'Perplexity-User', 'Google-Extended', 'GoogleOther', 'Applebot-Extended', 'meta-externalagent', 'Meta-ExternalAgent', 'FacebookBot',
+export const ROBOTS_IA = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'Claude-Web',
+  'Google-Extended', 'GoogleOther', 'Applebot-Extended', 'meta-externalagent', 'Meta-ExternalAgent', 'FacebookBot',
   'CCBot', 'Bytespider', 'Amazonbot', 'cohere-ai', 'cohere-training-data-crawler', 'Diffbot', 'YouBot', 'MistralAI-Training', 'MistralAI-User',
   'AI2Bot', 'Ai2Bot-Dolma', 'Timpibot', 'ImagesiftBot', 'Omgilibot', 'omgili', 'webzio-extended', 'PanguBot', 'Kangaroo Bot', 'img2dataset', 'Scrapy',
   'DataForSeoBot', 'magpie-crawler', 'Sidetrade indexer bot', 'SemrushBot-OCOB', 'iaskspider/2.0', 'VelenPublicWebCrawler', 'QualifiedBot',

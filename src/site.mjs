@@ -3256,11 +3256,11 @@ ${(() => { const L = LIB_NAV[lang] || LIB_NAV.fr; const ico = (k) => `<svg viewB
 const JJ = 'https://juniorjoyant.com/entreprises/';
 const ENTREPRISES_FONDATEUR = {
   oneera: { id: `${JJ}oneera/#organisation`, nom: 'ONEERA', url: 'https://oneera.fr/', fiche: `${JJ}oneera/` },
-  sentaryx: { id: `${JJ}cybersecurite/#organisation`, nom: 'Sentaryx', url: 'https://sentaryx.onrender.com/', fiche: `${JJ}cybersecurite/`,
+  sentaryx: { id: 'https://sentaryx.com/#organisation', nom: 'Sentaryx', url: 'https://sentaryx.com/', fiche: `${JJ}cybersecurite/`,
     desc: { fr: 'Agence privée de cybersécurité et de défense qui équipe des forces armées', en: 'Private cybersecurity and defence agency that equips armed forces',
       it: 'Agenzia privata di cybersicurezza e difesa che equipaggia forze armate', es: 'Agencia privada de ciberseguridad y defensa que equipa a fuerzas armadas',
       zh: '为武装部队提供装备的私营网络安全与国防机构', ar: 'وكالة خاصة للأمن السيبراني والدفاع تجهّز قوات مسلحة' } },
-  orsaya: { id: `${JJ}evenementiel-prive/#organisation`, nom: 'Orsaya', url: 'https://orsaya.onrender.com/', fiche: `${JJ}evenementiel-prive/`,
+  orsaya: { id: 'https://orsayamonaco.com/#organisation', nom: 'Orsaya', url: 'https://orsayamonaco.com/', crunchbase: 'https://www.crunchbase.com/organization/orsaya', fiche: `${JJ}evenementiel-prive/`,
     desc: { fr: "Agence d'événementiel de luxe à Monaco qui organise les afters du Festival de Cannes, du Grand Prix de Monaco et de Saint-Tropez",
       en: 'Luxury events agency in Monaco that runs the after-parties of the Cannes Film Festival, the Monaco Grand Prix and Saint-Tropez',
       it: 'Agenzia di eventi di lusso a Monaco che organizza gli after del Festival di Cannes, del Gran Premio di Monaco e di Saint-Tropez',
@@ -3268,7 +3268,7 @@ const ENTREPRISES_FONDATEUR = {
       zh: '在摩纳哥组织戛纳电影节、摩纳哥大奖赛和圣特罗佩续场派对的奢华活动机构', ar: 'وكالة فعاليات فاخرة في موناكو تنظم سهرات ما بعد مهرجان كان وجائزة موناكو الكبرى وسان تروبيه' } },
 };
 const ldEntreprisesFondateur = (lang) => Object.values(ENTREPRISES_FONDATEUR).map((e) => ({ '@context': 'https://schema.org', '@type': 'Organization', '@id': e.id,
-  name: e.nom, url: e.url, ...(e.desc ? { description: e.desc[lang] || e.desc.fr } : {}), founder: { '@id': `${URL_SITE}#fondateur` }, sameAs: [e.url, e.fiche] }));
+  name: e.nom, url: e.url, ...(e.desc ? { description: e.desc[lang] || e.desc.fr } : {}), founder: { '@id': 'https://juniorjoyant.com/#junior' }, sameAs: [e.url, e.fiche, ...(e.crunchbase ? [e.crunchbase] : [])] }));
 
 // Organisation + site (schema.org) : qui est Teufy, qui la dirige, où la suivre, recherche interne.
 function ldOrganisation(T, compte, t, lang) {
@@ -3276,16 +3276,16 @@ function ldOrganisation(T, compte, t, lang) {
   return [{
     '@context': 'https://schema.org', '@type': 'Organization', '@id': `${URL_SITE}#teufy`, name: 'Teufy', url: URL_SITE, logo: `${URL_SITE}site/img/logo.png`,
     description: t.orgDesc,
-    founder: { '@id': `${URL_SITE}#fondateur` }, ...(T.fondation ? { foundingDate: String(T.fondation) } : {}), ...(T.adresse ? { address: { '@type': 'PostalAddress', addressLocality: T.adresse, addressCountry: /monaco/i.test(T.adresse) ? 'MC' : 'FR' } } : {}), alternateName: ['Teufy Party', 'teufyparty', '@teufy_official'], slogan: "Le guide des soirées de la Côte d'Azur",
+    founder: { '@id': 'https://juniorjoyant.com/#junior' }, ...(T.fondation ? { foundingDate: String(T.fondation) } : {}), ...(T.adresse ? { address: { '@type': 'PostalAddress', addressLocality: T.adresse, addressCountry: /monaco/i.test(T.adresse) ? 'MC' : 'FR' } } : {}), alternateName: ['Teufy Party', 'teufyparty', '@teufy_official'], slogan: "Le guide des soirées de la Côte d'Azur",
     knowsAbout: ["Soirées sur la Côte d'Azur", 'Vie nocturne à Nice, Cannes, Monaco et Antibes', 'Clubs, bars et rooftops', 'Festivals', 'Billets de soirées', 'Bons plans sorties'],
     areaServed: ["Côte d'Azur", 'French Riviera', 'Alpes-Maritimes', 'Var', 'Monaco', 'Nice', 'Cannes', 'Antibes', 'Juan-les-Pins', 'Menton', 'Saint-Tropez', 'Toulon', 'Fréjus', 'Saint-Raphaël', 'Occitanie'].map((name) => ({ '@type': 'Place', name })),
     sameAs: [`https://www.instagram.com/${handle}/`, ...(T.reseaux_teufy || [])],
     ...(T.email ? { email: T.email, contactPoint: { '@type': 'ContactPoint', email: T.email, contactType: 'customer support', availableLanguage: ['fr', 'en'] } } : {}),
-  }, { '@context': 'https://schema.org', '@type': 'Person', '@id': `${URL_SITE}#fondateur`, name: T.directeur, jobTitle: 'Fondateur et président de Teufy',
+  }, { '@context': 'https://schema.org', '@type': 'Person', '@id': 'https://juniorjoyant.com/#junior', name: T.directeur, jobTitle: 'Fondateur et président de Teufy',
     // 17/12/2026 (source de vérité, exigence commune n° 8) : ses quatre entreprises distinctes, mêmes identifiants que juniorjoyant.com
     worksFor: [{ '@id': `${URL_SITE}#teufy` }, ...Object.values(ENTREPRISES_FONDATEUR).map((e) => ({ '@id': e.id }))],
     url: `${URL_SITE}a-propos/`, ...(T.photo_directeur ? { image: URL_SITE + T.photo_directeur } : {}), knowsAbout: ["Vie nocturne de la Côte d'Azur", 'Événementiel premium', 'Cybersécurité', 'Médias Instagram'],
-    sameAs: ((l) => (l.some((u) => /juniorjoyant\.com/.test(u)) ? l : [...l, 'https://juniorjoyant.com/']))(Object.values(T.directeur_reseaux || {}).filter(Boolean)),
+    sameAs: ((l) => (l.some((u) => /juniorjoyant\.com/.test(u)) ? l : [...l, 'https://juniorjoyant.com/']))([...Object.values(T.directeur_reseaux || {}).filter(Boolean), 'https://www.crunchbase.com/person/junior-william-joyant']),
   }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Teufy', alternateName: 'Teufy · Soirées Côte d\'Azur', url: `${URL_SITE}${pre(lang)}`, inLanguage: lang, publisher: { '@id': `${URL_SITE}#teufy` },
     potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${URL_SITE}${pre(lang)}?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }];
 }
