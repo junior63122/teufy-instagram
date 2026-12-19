@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T15:20:17.778Z",
+ "maj": "2026-12-19T22:14:05.970Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -34,23 +34,6 @@
    "popularite": null,
    "pays": "MC",
    "organisateur": "Le Castelroc"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Concert à Strasbourg : Tchaikovsky, Williams, Vivaldi, Pachelbel, Corelli,",
-   "start": "2026-12-19T19:00:00.000Z",
-   "end": "2026-12-19T20:15:00.000Z",
-   "venue": "Église Saint-Thomas",
-   "city": "Strasbourg",
-   "address": "11 Rue Martin Luther, 67000 Strasbourg",
-   "url": "https://www.eventbrite.fr/e/concert-a-strasbourg-tchaikovsky-williams-vivaldi-pachelbel-corelli-tickets-2004058784773",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196838996%2F465876791261%2F1%2Foriginal.20261029-093148?auto=format%2Ccompress&q=75&sharp=10&s=1406d8f316b1e929a6c509f4bdfa43ae",
-   "price": 27.84,
-   "tags": [],
-   "description": "Concert de Noël à Strasbourg avec Musicâme : grands classiques et mélodies de Noël pour une soirée musicale festive et pleine d’émotions !",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Musicâme France"
   },
   {
    "source": "eventbrite",
@@ -170,6 +153,23 @@
    "popularite": null,
    "pays": "FR",
    "organisateur": "Riviera Bar Crawl & Tours"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Live Music aux Folies d'Edmonde",
+   "start": "2026-12-26T20:00:00.000Z",
+   "end": "2026-12-26T23:00:00.000Z",
+   "venue": "Les folies d'Edmonde",
+   "city": "Nice",
+   "address": "16 Rue Benoît Bunico, 06300 Nice",
+   "url": "https://www.eventbrite.com/e/billets-live-music-aux-folies-dedmonde-2007419513804",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197418918%2F1005056076123%2F1%2Foriginal.20261106-105310?auto=format%2Ccompress&q=75&sharp=10&s=fbbfb9eead00c8bc2945fca52bf6e4a3",
+   "price": 0,
+   "tags": [],
+   "description": "Musique live dans notre cave voûtée du XVIIe, Vieux-Nice. Live music in our 17th-century vaulted cellar in Old Town Nice.",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Les Folies d'Edmonde"
   },
   {
    "source": "eventbrite",
