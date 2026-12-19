@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.09.01",
+   "date": "2026-12-19",
+   "titre": "Pages juridiques refaites",
+   "public": [
+    "Mentions légales, conditions d'utilisation, conditions de vente et politique de confidentialité ont été entièrement réécrites, avec les textes de loi cités, dans les six langues.",
+    "Un règlement des concours est maintenant publié : participation gratuite, 18 ans et plus, tirage au sort, lots et mise en garde contre les faux comptes."
+   ],
+   "notes": "Refonte juridique demandée par le fondateur le 19/12/2026 : src/site-legal.mjs (5 pages, 6 langues écrites à la main, aucune IA), nouvelle page /reglement-concours/, inventaire du stockage et des tiers vérifié par tests/pages-juridiques.test.mjs. Revue par 16 avocats simulés et 1 000 litiges simulés : /home/claude/audits-juridiques-2026-12-19/teufy/ (hors dépôt)."
+  },
+  {
    "numero": "2.08.10",
    "date": "2026-12-19",
    "titre": "Infos de soirées vérifiées",

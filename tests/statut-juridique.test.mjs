@@ -14,13 +14,13 @@ test('statut juridique : la configuration du site dit « société privée moné
   assert.equal(c.forme, 'société privée monégasque');
   assert.ok(!c.siren && !c.siret, 'aucun numéro de l\'ancienne entreprise individuelle');
   for (const v of Object.values(c)) assert.doesNotMatch(JSON.stringify(v), INTERDIT);
-  assert.doesNotMatch(readFileSync(path.join(ROOT, 'src/site-contenus.mjs'), 'utf8'), INTERDIT);
+  for (const f of ['src/site-contenus.mjs', 'src/site-legal.mjs']) assert.doesNotMatch(readFileSync(path.join(ROOT, f), 'utf8'), INTERDIT, f);
 });
 
 test('statut juridique : aucune page légale ni « à propos » construite ne parle d\'auto-entrepreneur (toutes les langues)', () => {
   const langues = ['', 'en/', 'es/', 'it/', 'ar/', 'zh/', 'de/'];
   let vues = 0;
-  for (const l of langues) for (const p of ['mentions-legales', 'cgu', 'cgv', 'confidentialite', 'a-propos', 'qui-sommes-nous']) {
+  for (const l of langues) for (const p of ['mentions-legales', 'cgu', 'cgv', 'confidentialite', 'reglement-concours', 'a-propos', 'qui-sommes-nous']) {
     const f = path.join(ROOT, l, p, 'index.html');
     if (!existsSync(f)) continue;
     vues++;

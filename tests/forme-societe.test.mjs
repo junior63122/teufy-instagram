@@ -16,5 +16,5 @@ test('Teufy est présentée partout comme une société privée monégasque', ()
   assert.equal(forme.fr, 'Teufy, société privée monégasque');
   assert.match(site, /<footer>[\s\S]*FORME_PIED\[lang\][\s\S]*<\/footer>/, 'pied de page sans la forme de la société');
   assert.match(lire('src/prospection.mjs'), /Teufy, société privée monégasque\./);
-  for (const f of ['src/site.mjs', 'src/site-contenus.mjs', 'src/prospection.mjs', 'config.json']) assert.doesNotMatch(lire(f), /société de droit monégasque/, f);
+  for (const f of ['src/site.mjs', 'src/site-contenus.mjs', 'src/site-legal.mjs', 'src/prospection.mjs', 'config.json']) assert.doesNotMatch(lire(f), /société de droit monégasque/, f);
 });
