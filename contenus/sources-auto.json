@@ -1255,9 +1255,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-18T11:24:18.201Z",
-   "soirees": 14,
-   "raison": "14 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 13,
+   "raison": "13 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1265,21 +1265,6 @@
    ],
    "statut": "active",
    "exemples": [
-    {
-     "nom": "KLT & ALICE CHAHBAZIAN",
-     "debut": "2026-12-18T19:00:00.000Z",
-     "lieu": "Lou Mesclun, Nice"
-    },
-    {
-     "nom": "DAVID SUN",
-     "debut": "2026-12-18T19:00:00.000Z",
-     "lieu": "Stockfish, Nice"
-    },
-    {
-     "nom": "FELIX RADU",
-     "debut": "2026-12-18T19:30:00.000Z",
-     "lieu": "Le Carré Sainte-Maxime, Sainte-Maxime"
-    },
     {
      "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
      "debut": "2026-12-19T19:30:00.000Z",
@@ -1289,9 +1274,24 @@
      "nom": "ÉTIENNE DAHO",
      "debut": "2027-01-05T19:00:00.000Z",
      "lieu": "Anthéa, Antibes"
+    },
+    {
+     "nom": "LUZ CASAL",
+     "debut": "2027-01-09T19:30:00.000Z",
+     "lieu": "Grand Auditorium – Palais des Festivals, Cannes"
+    },
+    {
+     "nom": "FLAVIA COELHO",
+     "debut": "2027-01-10T18:00:00.000Z",
+     "lieu": "Anthéa, Antibes"
+    },
+    {
+     "nom": "Thursday Live Sessions : THE SPITTERS",
+     "debut": "2027-01-14T17:30:00.000Z",
+     "lieu": "Grimaldi Forum, Monaco"
     }
    ],
-   "soirees_publiees": 14,
+   "soirees_publiees": 13,
    "activee_le": "2026-12-11"
   },
   {
@@ -4146,6 +4146,308 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://earcare.fr/",
+   "nom": "earcare.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Protection auditive – Earcare × AGI‑SON",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://oazis.app/sorties/saint-tropez/musique/decembre-2026",
+   "nom": "Music around Saint-Tropez in December 2026 — events & dates | Oazis",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.helloasso.com/",
+   "nom": "helloasso.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Concert Deniz Tek Band - No jazz quartet - Dj Beer the Ber",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://iconicriviera.com/fr/%C3%89v%C3%A9nements-de-no%C3%ABl-%C3%A0-saint-tropez",
+   "nom": "Saint-Tropez 🎄 Marché de Noël et événements 2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://iconicriviera.com/fr/%C3%89v%C3%A9nements-de-no%C3%ABl-%C3%A0-saint-tropez"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.saint-tropez.fr/decouvrir/agenda",
+   "nom": "Agenda - Site officiel de la ville de Saint-Tropez",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.saint-tropez.fr/decouvrir/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.provenceweb.fr/f/vie-locale/traditions/nouvel-an-provence.htm",
+   "nom": "Où passer le Nouvel An en Provence cette année ? Tous nos conseils",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.provenceweb.fr/f/vie-locale/traditions/nouvel-an-provence.htm"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.miraparent.com/sorties/saint-tropez/noel",
+   "nom": "Marché de Noël Saint-Tropez 2026 : dates et horaires | Mira",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.miraparent.com/sorties/saint-tropez/noel"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://nuitsdetropez.com/saint-tropez",
+   "nom": "Lineup Saint-Tropez 2026 — soirées, DJs & beach clubs | Nuits de Tropez",
+   "type": "recherche-web",
+   "requete": "agenda soirées Saint-Tropez décembre 2026",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://nuitsdetropez.com/saint-tropez",
+    "https://nuitsdetropez.com/soiree/katz-gaio-2026-08-17/",
+    "https://nuitsdetropez.com/soiree/nomis-gaio-2026-08-19/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.inlist.com/event/E20338D20260823-lilly-s-club-saint-tropez---august-2026-dj-line-up",
+   "nom": "InList",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.inlist.com/event/E20338D20260823-lilly-s-club-saint-tropez---august-2026-dj-line-up"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.pablo-saint-tropez.fr/en/faq",
+   "nom": "FAQ - Pablo in Saint-Tropez",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.pablo-saint-tropez.fr/en/faq"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.fest.fr/agenda/var/saint-tropez/clubbing-et-soirees-dj",
+   "nom": "Agenda des night-clubs et soirées DJ de Saint-Tropez - Fest",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.fest.fr/agenda/var/saint-tropez/clubbing-et-soirees-dj",
+    "https://www.fest.fr/agenda/var",
+    "https://www.fest.fr/agenda/vaucluse"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://alixdj.fr",
+   "nom": "Alix Dj - Dj à Saint Tropez et évènements haut de gamme",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://alixdj.fr"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lacarte.menu/restaurants/saint-tropez/gaio-2",
+   "nom": "Gaïo Club Saint-Tropez",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://nuitsdetropez.com/en/club/lillys-club",
+   "nom": "Lilly's Club — DJ lineup & events 2026 (Saint-Tropez) | Nuits de Tropez",
+   "type": "recherche-web",
+   "requete": "programmation club Saint-Tropez DJ",
+   "trouvee_le": "2026-12-19",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-19T07:14:41.907Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://nuitsdetropez.com/en/club/lillys-club",
+    "https://nuitsdetropez.com/en/soiree/argy-lillys-club-2026-07-09/",
+    "https://nuitsdetropez.com/en/soiree/arbat-lillys-club-2026-07-22/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -4310,15 +4612,24 @@
    "rejetees": 7,
    "a_retester": 0,
    "soirees_en_plus": 14
+  },
+  {
+   "le": "2026-12-19T07:14:41.907Z",
+   "testes": 15,
+   "nouvelles": 14,
+   "activees": 0,
+   "rejetees": 13,
+   "a_retester": 1,
+   "soirees_en_plus": 13
   }
  ],
- "tour": 188,
+ "tour": 202,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-18T11:24:18.201Z",
+ "maj": "2026-12-19T07:14:41.907Z",
  "resume": {
   "actives": 1,
-  "rejetees": 179,
-  "a_retester": 8,
+  "rejetees": 192,
+  "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",
