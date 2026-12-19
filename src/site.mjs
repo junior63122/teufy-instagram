@@ -1590,6 +1590,12 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // 09/12/2026 (panel tour 8) : les pages « retirée » ne nommaient plus la soirée (le nom se perdait d'une reconstruction à
   // l'autre). Il est relu dans les soirées brutes des sources (même identifiant : nom + date), sans rien deviner.
   const RETIREES = lire(path.join(ROOT, 'contenus', 'fiches-retirees.json'), {});
+  // 19/12/2026 (Search Console : 934 pages en 404, anciennes soirées) : une fiche passée n'est plus supprimée sans rien laisser.
+  // Son adresse garde une page « soirée terminée » (sans index, renvoi immédiat vers l'agenda), pendant 365 jours après la soirée.
+  // Liste des adresses à garder : contenus/soirees-passees.json (identifiant → jour), complétée à chaque reconstruction.
+  const FICHIER_PASSEES = path.join(ROOT, 'contenus', 'soirees-passees.json');
+  const PASSEES = soireesPasseesAGarder(lire(FICHIER_PASSEES, {}).soirees || {}, now);
+  const aujourdhuiParis = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
   const brutes = brutesParId([...(events || []), ...(eventsFrance || []), ...(eventsOccitanie || [])]);
   // Contrôle terrain du 19/12/2026 (C-01 : favori d'une soirée France ou Occitanie dit « n'est plus au programme » ; C-02 : favori d'une
   // fiche renommée perdu) : liste de toutes les fiches en ligne et table ancien identifiant → nouvelle fiche (site/soirees-en-ligne.json).
@@ -1613,7 +1619,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // été retirée laissait une 404 (liens partagés, favoris cassés). Son ancienne adresse renvoie vers la fiche de la même
       // nuit au nom le plus proche, sinon vers l'agenda ; jamais indexée.
       const jour = x.match(/-(\d{4}-\d{2}-\d{2})$/)?.[1];
-      if (!jour || jour < new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now)) continue;
+      if (!jour) continue;
+      if (jour < aujourdhuiParis) { if (ID_FICHE.test(x) && passeeAGarder(jour, now)) PASSEES[x] = jour; continue; } // page « soirée terminée » écrite plus bas
       const rel = pre(l) ? '../../../' : '../../';
       // Contrôle terrain du 16/12/2026 (« Rap & Pop-Rock Night » renommée « Le Mome & Adamé ») : une fiche dont seul le nom a changé
       // (même nuit, même lieu, une seule soirée ce soir-là à ce lieu, pas démentie) renvoie vers sa nouvelle adresse.
@@ -1627,6 +1634,13 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
         if (l === 'fr' && cible && (memeLieu.length === 1 || dans(mots(x), mots(cible)) || dans(mots(cible), mots(x)))) ENLIGNE.a[x] = cible; }
       const html = pageAncienneFiche({ lang: l, rel, cible: c0, nom: info.nom, ville: ancienne, lieu: info.lieu, styles: info.styles, id: x, compte, soirees: slL, now, maj: majTexte(TXT[l]) });
       writeFileSync(path.join(d, x, 'index.html'), l === 'ar' ? html.replace(/→/g, '←') : html);
+    }
+    // Soirées passées (celles de ce passage et celles des passages précédents) : page « soirée terminée » vers l'agenda.
+    for (const [x, jour] of Object.entries(PASSEES)) {
+      if (faites.has(x) || jour >= aujourdhuiParis || !ID_FICHE.test(x)) continue;
+      const f = path.join(d, x, 'index.html');
+      mkdirSync(path.join(d, x), { recursive: true });
+      writeFileSync(f, pageSoireeTerminee({ lang: l, rel: pre(l) ? '../../../' : '../../', nom: RETIREES[x]?.nom || nomDepuisId(x) }));
     }
     // Pages de villes (France, Occitanie) sans soirée à venir : supprimées elles aussi.
     for (const r of ['france', 'occitanie']) { const dr = path.join(ROOT, pre(l), r); if (existsSync(dr)) for (const x of readdirSync(dr, { withFileTypes: true })) if (x.isDirectory() && !pages.some(([c]) => c === `${pre(l)}${r}/${x.name}/`)) rmSync(path.join(dr, x.name), { recursive: true, force: true }); }
@@ -1682,6 +1696,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Panel tour 22 (directeur, iPhone : la loupe rechargeait l'accueil) : index léger des soirées pour la couche de recherche.
   await writeFile(path.join(SITE, 'recherche-soirees.json'), JSON.stringify(indexSoirees(soirees)));
   await writeFile(path.join(SITE, 'soirees-en-ligne.json'), JSON.stringify(ENLIGNE));
+  await writeFile(FICHIER_PASSEES, `${JSON.stringify({ note: 'Adresses de soirées passées gardées en page « soirée terminée » (sans index, renvoi vers l\'agenda), 365 jours après la soirée. Complété par src/site.mjs.', soirees: Object.fromEntries(Object.entries(soireesPasseesAGarder(PASSEES, now)).sort()) }, null, 1)}\n`);
   await writeFile(path.join(ROOT, '.nojekyll'), '');
   // IndexNow (Bing, Yandex, Seznam… et donc la recherche de ChatGPT) : fichier de clé publique ; l'envoi des pages se fait après publication (outils/indexnow.mjs).
   if (/^[a-f0-9]{16,128}$/.test(T.indexnow_cle || '')) await writeFile(path.join(ROOT, `${T.indexnow_cle}.txt`), T.indexnow_cle);
@@ -6109,6 +6124,20 @@ export const nomRetirePropre = (nom = '') => { let x = String(nom || '').replace
 // Panel tour 26 : adresse d'une fiche de lieu fusionnée avec son double. Jamais indexée, canonique vers la fiche gardée.
 /** Panel tour 31 : adresses naturelles des pages pros dans chaque langue → page existante (renvoi sans index). */
 export const ALIAS_PAGES_LANGUE = { en: { partners: 'partenaires/' }, it: { partner: 'partenaires/' }, es: { socios: 'partenaires/' } };
+// 19/12/2026 (Search Console : 934 adresses d'anciennes soirées en 404) : adresse d'une soirée passée. Page minuscule, jamais indexée,
+// renvoi immédiat vers l'agenda de la même langue, canonique vers l'accueil de cette langue (une canonique ne porte pas de #).
+export const ID_FICHE = /^[a-z0-9][a-z0-9-]*-\d{4}-\d{2}-\d{2}(?:-\d+)?$/;
+export const JOURS_PASSEES = 365;
+export const passeeAGarder = (jour, now = new Date()) => /^\d{4}-\d{2}-\d{2}$/.test(jour || '') && Date.parse(`${jour}T12:00:00Z`) >= now.getTime() - JOURS_PASSEES * 864e5;
+export const soireesPasseesAGarder = (m = {}, now = new Date()) => Object.fromEntries(Object.entries(m && typeof m === 'object' ? m : {})
+  .filter(([id, jour]) => ID_FICHE.test(id) && id.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] === jour && passeeAGarder(jour, now)));
+const LIB_TERMINEE = { fr: 'Soirée terminée', en: 'This party is over', it: 'Serata terminata', es: 'Fiesta terminada', zh: '派对已结束', ar: 'انتهت الحفلة' };
+export function pageSoireeTerminee({ lang = 'fr', rel = '../../', nom = '' } = {}) {
+  const t = TXT[lang] || TXT.fr, url = `${rel}${pre(lang)}#agenda`, csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+  const titre = `${LIB_TERMINEE[lang] || LIB_TERMINEE.fr}${nom ? ` : ${nom}` : ''}`;
+  return `<!doctype html><html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="${csp}"><meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="terminee"><meta http-equiv="refresh" content="0; url=${esc(url)}"><link rel="canonical" href="${URL_SITE}${pre(lang)}"><title>${esc(titrePage(`${titre} · Teufy`))}</title></head><body><p>${esc(titre)}.</p><p><a href="${esc(url)}">${esc(t.retireeAgenda)}</a></p></body></html>
+`;
+}
 export function pageAliasLieu({ lang = 'fr', rel = '../../', cible = '', nom = '', type = 'lieu-fusionne' } = {}) {
   // Même politique de sécurité que les autres pages de renvoi (script-src explicite, contrôlé par outils/tester-securite.cjs).
   const url = `${rel}${pre(lang)}${cible}`, csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
