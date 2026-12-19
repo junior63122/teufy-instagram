@@ -1,16 +1,6 @@
 {
   "extras": [
     {
-      "date": "2026-12-11",
-      "type": "pret",
-      "variante": "2026-12-11-grande-vadrouille",
-      "heure_utc": 17,
-      "raison": "Demande du directeur le 11/12/2026 : poster aujourd'hui La Grande Vadrouille (Marché Forville, 19/12), en collaboration avec @lagrandevadrouille.cannes, après passage devant le comité. Directeur, 11/12 : « poste-le vers 18 h » : en tête à 17 h UTC (18 h à Paris), la liste du vendredi passe après. Directeur, 11/12 : « pas de liste du vendredi pour ce soir » : à la place du post du vendredi.",
-      "cree_le": "2026-12-11T13:32:14.423Z",
-      "premier": true,
-      "remplace": "post"
-    },
-    {
       "date": "2026-12-18",
       "type": "pret",
       "variante": "2026-12-20-bal-feerique-noel",
@@ -118,6 +108,6 @@
     }
   ],
   "_note": "Écrit par le robot (src/reactif.mjs) : suites programmées après un engouement, jours déplacés selon les résultats, journal des changements.",
-  "dernier_controle": "2026-12-18T21:07:40.922Z",
+  "dernier_controle": "2026-12-19T00:27:58.242Z",
   "dernier_replanning": "2026-12-15T06:31:39.132Z"
 }
