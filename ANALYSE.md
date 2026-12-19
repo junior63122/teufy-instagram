@@ -1,48 +1,39 @@
-## Analyse de la semaine du 2026-12-18
+## Analyse de la semaine du 2026-12-19
 
-Semaine contrastée : le post Nouvel An commercial du 16/12 fait 64/100 grâce à une question simple, mais les autres formats de décembre stagnent, et la note moyenne reste proche de l'objectif de 31. Le seul gagnant constant est le carrousel incontournables techno publié à 16 h UTC, avec la couverture en bas, #cotedazur et #hardtechno : 100/100 le 04/12 avec 32 partages, 100/100 le 12/11. Les bonplans à réserver, les reels promo et le samedi restent nettement sous la moyenne. Une quarantaine de posts sont notés, mais chaque option n'a que 2 à 11 essais : on garde des tests variés. Côté veille, beaucoup d'affirmations ne sont pas sourcées (Instants, sons tendance, compte qui explose). On ne retient que l'originalité, les partages en privé, les Trial Reels et la limite de 5 hashtags. Les règles ne changent pas.
+Aucune nouveauté officielle Instagram sur les 14 derniers jours : on garde les règles actuelles. Avec une quarantaine de posts notés, la tendance est nette. Les carrousels techno (titre 1r3r9v3, couverture en bas, #hardtechno) restent nos meilleurs posts : 100/100 le 4/12 avec 33 partages et 10 enregistrements. Le commercial plafonne, sauf quand il pose la question du 31 (57 le 16/12). Les bons plans « à réserver » et les publications à 19 h tirent la moyenne vers le bas. Cette semaine de Noël, on mise sur la techno de fin d'année, la question du réveillon, un concours et des reels situationnels à envoyer au cousin ou au binôme.
 
-**Objectif des prochains posts : 38/100**
+**Objectif des prochains posts : 36/100**
 
 ### Nouveautés Instagram / Meta
-- 🟢 officiel · 2026-12-05 · **Trial Reels : tester un reel auprès des non-abonnés avant de le montrer aux abonnés** : Fonction déjà existante. Les concepts viraux passent d'abord en Trial et on ne garde que ceux qui sont partagés en privé. Ça évite de griller l'audience avec un reel promo faible (notes de 10 à 14). ([source](https://smashballoon.com/fr/how-the-instagram-algorithm-works))
-- 🟡 non officiel · 2026-12-13 · **Partages en message privé et temps de visionnage mis en avant dans les statistiques** : Source non officielle, mais cohérente avec nos chiffres : le meilleur post (04/12) a 32 partages. Chaque légende doit donner une raison précise d'envoyer le post à quelqu'un. ([source](https://mylittlebigweb.com/blogue/comment-programmer-des-publications-sur-instagram))
-- 🟢 officiel · 2026-12-10 · **Contenu original favorisé, repost brut exclu des recommandations** : Déjà dans nos règles : chaque visuel est recomposé, sans filigrane ni affiche brute reprise telle quelle. ([source](https://www.instagram.com/p/DeGvT8ZCqyw))
-- 🟡 non officiel · 2026-12-09 · **Maximum 5 hashtags par publication (rappel)** : Règle déjà appliquée depuis l'annonce @creators de décembre 2025. Rien ne change. ([source](https://axio-formation.com/blog/instagram-2026-nouveautes-pros))
-- 🟡 non officiel · 2026-12-07 · **Carrousels jusqu'à 20 diapositives** : Non confirmé côté API de publication. Nos carrousels performants sont courts, donc on ne change pas le format. ([source](https://smashballoon.com/fr/how-the-instagram-algorithm-works))
-- 🟡 non officiel · 2026-12-10 · **Instants, sons Midnight Pulse et French Summer 2026, compte @ClubMilanParis** : Non vérifié et sans source fiable. On n'en tient pas compte. ([source](https://www.instagram.com/p/DYwUCOoRz5e))
+- Rien de nouveau cette semaine.
 
 ### Pourquoi certains posts marchent mieux
-- **Le carrousel incontournables techno est notre seul format qui fait partager.** (04/12 : 100/100, 32 partages, 10 enregistrements, 1305 de portée. 12/11 tekno : 100/100, 8 partages. titre-techno 1r3r9v3 : moyenne 75 sur 4 posts. #hardtechno : 115 de moyenne.) → Garder 2 incontournables techno par semaine, avec le titre 1r3r9v3, #hardtechno et une accroche courte et sensorielle de 6 mots maximum.
-- **Une accroche courte et poétique bat une accroche longue et bavarde.** (« Pas juste des soirées. Des nuits entières. » fait 100. « Les incontournables techno en décembre. » fait 23 avec le même titre, publié 2 jours avant.) → Accroches de couverture de 7 mots maximum, avec une image ou une tension, jamais une description.
-- **16 h UTC et la couverture en bas restent les meilleurs réglages.** (creneau:16 : moyenne 51 sur 7 posts, contre 29 à 31 pour 17 h et 18 h, et 17 pour 19 h. mise-couverture:bas : 48, contre 7 pour centre. suivre:tgkzd2 : 55. #soireecotedazur : 69. #cotedazur : 64.) → Mettre par défaut 16 h, la couverture en bas, suivre:tgkzd2 et #cotedazur ou #soireecotedazur. Abandonner 19 h, la couverture au centre et #soirée.
-- **Les posts « réserve avant le sold out » et les reels qui vendent un service ne sont pas partagés.** (bonplan-a-reserver : 10 et 11 en décembre, effet de -39. Reels promo : 10 à 14, 0 partage. À l'inverse, les concours font 100 et 80 avec plus de 20 commentaires.) → Remplacer un bonplan-a-reserver par semaine par un post « annonce » (un nom tombé, une date officielle) ou par un concours avec un partenaire.
-- **Une question Nouvel An simple relance le commercial.** (16/12 « on le passe où ? » : 64, avec 1 commentaire et 1 partage. Les autres incontournables commerciaux de fin novembre sont entre 7 et 36.) → Jusqu'au 31, les incontournables commerciaux ouvrent sur une seule question liée au 31, pas sur un sketch de 3 phrases.
+- **Le carrousel techno est notre format le plus partagé, surtout avec une accroche courte et sensorielle.** (Techno du 04/12 : 100/100, 1324 de portée, 33 partages, 10 enregistrements. Tekno du 12/11 : 100/100 et 8 partages. Le titre-techno 1r3r9v3 fait 77 de moyenne et la question-techno 1ey3mre 87.) → Deux carrousels techno cette semaine, avec titre 1r3r9v3, couverture en bas, question 1ey3mre et #hardtechno. Accroche de 6 mots maximum.
+- **Le commercial générique ne marche pas. La question du 31 fonctionne.** (Genre commercial : -33 sur 15 posts. Titre-commercial 140lf6o : 18 de moyenne. Pourtant « Le 31, on le passe où ? » a fait 57, avec 2 enregistrements, 1 partage et 1 commentaire.) → Remplacer les « soirées du week-end » commerciales par un seul carrousel Nouvel An par ville, avec une question en commentaire.
+- **Les créneaux de 19 h et de 15 h sont faibles, celui de 16 h est le meilleur.** (Créneau 16 : 51 de moyenne (7 posts). Créneau 17 : 31. Créneau 18 : 29. Créneau 15 : 29. Créneau 19 : 16 (le bon plan du 17/12 à 19 h a fait 11).) → Carrousels à 16 h UTC, reels à 17 h. On abandonne 19 h.
+- **Les bons plans « à réserver » sont rejetés. Les petits prix marchent quand ils parlent fin de mois, pas quand ils listent.** (Type bonplan-a-reserver : -39 (notes de 10 à 12 depuis le 24/11). Petits prix du 18/11 (« Fin de mois difficile ? ») : 42 et 1655 de portée. Celui du 17/12 (« moins de 10 € ») : 11.) → Mettre en pause « à réserver ». Un seul post petits prix, entre Noël et le 31, avec une tension budget en accroche.
+- **Les annonces exclusives et les concours font partager.** (HUGEL aux Plages Électroniques : 100 et 8 partages. Concours Frigo 16 : 47 et 1 abonné gagné. Concours d'août : 100, avec 24 commentaires et 6 abonnés.) → Lancer un concours de 2 places pour une soirée du 31 ou de début janvier, avec la mécanique « tague ton binôme ».
+- **Le seuil de qualité à 0,65 et le CTA suivre tgkzd2 sont les meilleurs réglages testés.** (Seuil 0,65 : 50 de moyenne, contre 26 à 0,7 et 29 à 0,55. Suivre tgkzd2 : 46, contre 16 pour xlf2qa. Couverture centre : 7, contre 49 en bas.) → Fixer le seuil à 0,65, le suivre à tgkzd2 et la couverture en bas. On ne teste plus la couverture au centre.
 
 ### Formats et manières de poster à tester
-- **Carrousel incontournables techno à 16 h UTC, accroche courte de 6 mots, couverture en bas** : C'est notre seul format qui atteint 100 de façon répétée, avec jusqu'à 32 partages. ([source](Chiffres du compte, posts du 04/12 et du 12/11))
-- **Post « annonce officielle » : un nom ou une date vient de tomber, visuel recomposé** : HUGEL aux Plages Électroniques : 100/100 et 8 partages. On envoie ce type de post à son binôme. ([source](Chiffres du compte, post du 09/11))
-- **Concours avec un lieu partenaire : tague le pote avec qui tu viens** : Les concours d'équipe font 100 et 80 avec plus de 20 commentaires. Chaque participation est un tag, donc un partage. ([source](Chiffres du compte, posts du 10/08, du 03/05 et du 20/11))
-- **Concepts viraux publiés d'abord en Trial Reel, gardés seulement s'ils sont partagés en privé** : Les reels promo font de 10 à 14. Le Trial permet de tester sans pénaliser le compte. ([source](https://smashballoon.com/fr/how-the-instagram-algorithm-works))
-- **Visuel unique façon constat ironique (« C'est fou comme… »)** : Le post image de le_bonbon fait 35, au-dessus de leurs reels. Il se lit en 1 seconde et se partage seul. ([source](https://www.instagram.com/p/Dg66w1ViPo2/))
+- **Carrousel « nos soirées préférées du 31 » : une soirée par ville, ton chaleureux, question en com** : Le carrousel des fêtes de Partiful est le post le mieux noté de la veille. Chez nous, la question du 31 a fait 57. ([source](https://www.instagram.com/p/DgyKIcPjvwp/ et post du 16/12))
+- **Concours de 2 places pour une soirée de fin d'année, avec « tague ton binôme » et « partage en story »** : Le concours apporte des commentaires, des partages et des abonnés, notre point le plus faible. ([source](Chiffres du compte : concours d'août (100, 24 commentaires, 6 abonnés) et Frigo 16 (47)))
+- **Annonce exclusive « premier nom tombé » en image simple** : L'info fraîche se partage tout de suite au groupe. ([source](Chiffres du compte : HUGEL aux Plages Électroniques (100, 8 partages)))
+- **Reel humour feel-good sans liste de soirées (situation vraie et chaleureuse, à taguer)** : Les comptes américains de sortie font leurs meilleurs reels avec de l'émotion simple, pas de l'info. ([source](https://www.instagram.com/reel/Dg-Zu6avCGu/ (partiful, score 112)))
 
 ### Concepts de reels inventés cette semaine (à valider)
-- **T'as plein de potes quand t'as une voiture le 31** (personnage, inspiré de le_bonbon https://www.instagram.com/p/Dg66w1ViPo2/) : « C'est fou comme t'as des potes quand t'as une voiture » → Tout le monde connaît celui qui a la voiture. Le reel est construit pour être envoyé directement à ce pote, et il parle aux galères de Sophia et de Juan.
-- **Le galet de la Prom' raconte ta nuit** (personnage, inspiré de ryanair https://www.instagram.com/p/Dg9mlhSHO3X/) : « Je suis un galet de la Prom'. J'ai tout vu. » → Un ton pince-sans-rire à la Ryanair et une fierté 100 % niçoise, avec des galets que tout le monde a déjà maudits. Impossible à faire ailleurs.
-- **Les cadeaux de Noël classés : survivent-ils au 31 ?** (classement, inspiré de partiful https://www.instagram.com/p/DhDwxhXkTGR/) : « Tes cadeaux de Noël, classés selon le 31 » → Un sujet ultra saisonnier entre le 25 et le 31, où chacun se reconnaît dans un cadeau. Le classement donne envie de commenter le sien.
+- **Ta famille de Noël, version boîte de nuit** (personnage, inspiré de ryanair (https://www.instagram.com/p/Dg9mlhSHO3X/) : humour pince-sans-rire sur une situation que tout le monde vit) : « Le repas de Noël, c'est une boîte de nuit » → Tout le monde vit ce repas cette semaine. Le parallèle famille et boîte est immédiat, et le tag du cousin est évident.
+- **Les héros de 4 h du mat'** (classement, inspiré de partiful (https://www.instagram.com/reel/Dg-Zu6avCGu/) « Humans are so wholesome ») : « Ces inconnus ont sauvé ta nuit sur la Côte » → C'est un contenu chaleureux de période de fêtes. Chaque plan évoque une personne précise, ce qui pousse à l'envoyer en message privé.
 
 ### Ce que le bot a changé
-- accroche weekend : « Noël : il a eu une chemise. Il la met le 31. »
-- accroche weekend : « Le 26, le groupe veut ressortir. Personne a digéré. »
-- accroche techno : « 4 h à table le 24. 8 h au premier rang le 31. »
-- accroche petits-prix : « Le 27, les cadeaux sont payés. Il reste samedi. »
-- intro techno : « Plus de bûche, plus de repas. Juste des kicks. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le à ton binôme. »
-- intro techno : « Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau. »
-- intro commercial : « Le 31 approche, une seule question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com. »
-- intro commercial : « Entre Noël et le 31, le groupe est enfin au complet. Trois ambiances ce week-end sur la Côte. Réponds 1, 2 ou 3 en com. »
-- débat « Le 31 à minuit, tu fais quoi ? »
-- débat « Le 26 décembre, tu fais quoi ? »
-- heures de publication (UTC) 16, 17, 18, 19 → 16, 17, 18
-- concept de reel « T'as plein de potes quand t'as une voiture le 31 » (personnage, inspiré de le_bonbon https://www.instagram.com/p/Dg66w1ViPo2/)
-- concept de reel « Le galet de la Prom' raconte ta nuit » (personnage, inspiré de ryanair https://www.instagram.com/p/Dg9mlhSHO3X/)
-- concept de reel « Les cadeaux de Noël classés : survivent-ils au 31 ? » (classement, inspiré de partiful https://www.instagram.com/p/DhDwxhXkTGR/)
+- accroche weekend : « Il a offert des préventes à Noël. Meilleur cadeau du groupe. »
+- accroche weekend : « Le 30 au soir, le groupe du 31 change de plan. Encore. »
+- accroche techno : « Le 24 à table, t'écoutais le set de samedi dans ta tête »
+- accroche petits-prix : « Les étrennes sont tombées. Elles finissent en prévente ? »
+- intro commercial : « Noël est passé, le 31 arrive dans quelques jours. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à celui qui n'a toujours pas sa place. »
+- intro commercial : « Le 31, on le passe où ? Trois ambiances de Nice à Monaco, une seule nuit. Réponds 1, 2 ou 3 en com et envoie-le au groupe qui n'a rien décidé. »
+- intro techno : « Le 24 à table, le 31 au premier rang. Les dates qui tapent de Nice à Toulon d'ici le réveillon. Envoie-le à ton binôme et écris juste le nom de ta date en com. »
+- hashtag #nice06
+- sujet de reel « Le 21, la nuit la plus longue de l'année »
+- concept de reel « Ta famille de Noël, version boîte de nuit » (personnage, inspiré de ryanair (https://www.instagram.com/p/Dg9mlhSHO3X/) : humour pince-sans-rire sur une situation que tout le monde vit)
+- concept de reel « Les héros de 4 h du mat' » (classement, inspiré de partiful (https://www.instagram.com/reel/Dg-Zu6avCGu/) « Humans are so wholesome »)

@@ -43,7 +43,8 @@
       "#sortirmonaco",
       "#cotedazurnightlife",
       "#côtedazur",
-      "#nouvelancotedazur"
+      "#nouvelancotedazur",
+      "#nice06"
     ],
     "commercial": [
       "#clubbing",
@@ -360,6 +361,16 @@
         "titre": "Le 26, le groupe veut ressortir. Personne a digéré.",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-18"
+      },
+      {
+        "titre": "Il a offert des préventes à Noël. Meilleur cadeau du groupe.",
+        "sous": "Tague-le",
+        "ajout": "2026-12-19"
+      },
+      {
+        "titre": "Le 30 au soir, le groupe du 31 change de plan. Encore.",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-19"
       }
     ],
     "techno": [
@@ -548,6 +559,11 @@
         "titre": "4 h à table le 24. 8 h au premier rang le 31.",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-18"
+      },
+      {
+        "titre": "Le 24 à table, t'écoutais le set de samedi dans ta tête",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-19"
       }
     ],
     "petits-prix": [
@@ -712,6 +728,11 @@
         "titre": "Le 27, les cadeaux sont payés. Il reste samedi.",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-18"
+      },
+      {
+        "titre": "Les étrennes sont tombées. Elles finissent en prévente ?",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-19"
       }
     ]
   },
@@ -786,7 +807,9 @@
       "Une tenue. Trois soirées. Un seul samedi. De Nice à Monaco, à envoyer au groupe avant le prochain « on verra ».",
       "Les fêtes, c'est en famille. Ce week-end, c'est entre potes. Les soirées de Cannes à Monaco. Tague celui qui rentre juste pour ça.",
       "Le 31 approche, une seule question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com.",
-      "Entre Noël et le 31, le groupe est enfin au complet. Trois ambiances ce week-end sur la Côte. Réponds 1, 2 ou 3 en com."
+      "Entre Noël et le 31, le groupe est enfin au complet. Trois ambiances ce week-end sur la Côte. Réponds 1, 2 ou 3 en com.",
+      "Noël est passé, le 31 arrive dans quelques jours. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à celui qui n'a toujours pas sa place.",
+      "Le 31, on le passe où ? Trois ambiances de Nice à Monaco, une seule nuit. Réponds 1, 2 ou 3 en com et envoie-le au groupe qui n'a rien décidé."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -845,11 +868,12 @@
       "Pas un réveillon. Une nuit entière. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le à ton binôme.",
       "Le froid dehors. Les kicks dedans. Les soirées techno de la fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.",
       "Plus de bûche, plus de repas. Juste des kicks. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le à ton binôme.",
-      "Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau."
+      "Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.",
+      "Le 24 à table, le 31 au premier rang. Les dates qui tapent de Nice à Toulon d'ici le réveillon. Envoie-le à ton binôme et écris juste le nom de ta date en com."
     ]
   },
-  "objectif_semaine": 38,
-  "derniere_analyse": "2026-12-18T00:27:50.090Z",
+  "objectif_semaine": 36,
+  "derniere_analyse": "2026-12-19T00:23:40.983Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -878,34 +902,28 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel incontournables techno à 16 h UTC, accroche courte de 6 mots, couverture en bas",
-      "pourquoi": "C'est notre seul format qui atteint 100 de façon répétée, avec jusqu'à 32 partages.",
-      "source": "Chiffres du compte, posts du 04/12 et du 12/11",
-      "ajout": "2026-12-18"
+      "format": "Carrousel « nos soirées préférées du 31 » : une soirée par ville, ton chaleureux, question en com",
+      "pourquoi": "Le carrousel des fêtes de Partiful est le post le mieux noté de la veille. Chez nous, la question du 31 a fait 57.",
+      "source": "https://www.instagram.com/p/DgyKIcPjvwp/ et post du 16/12",
+      "ajout": "2026-12-19"
     },
     {
-      "format": "Post « annonce officielle » : un nom ou une date vient de tomber, visuel recomposé",
-      "pourquoi": "HUGEL aux Plages Électroniques : 100/100 et 8 partages. On envoie ce type de post à son binôme.",
-      "source": "Chiffres du compte, post du 09/11",
-      "ajout": "2026-12-18"
+      "format": "Concours de 2 places pour une soirée de fin d'année, avec « tague ton binôme » et « partage en story »",
+      "pourquoi": "Le concours apporte des commentaires, des partages et des abonnés, notre point le plus faible.",
+      "source": "Chiffres du compte : concours d'août (100, 24 commentaires, 6 abonnés) et Frigo 16 (47)",
+      "ajout": "2026-12-19"
     },
     {
-      "format": "Concours avec un lieu partenaire : tague le pote avec qui tu viens",
-      "pourquoi": "Les concours d'équipe font 100 et 80 avec plus de 20 commentaires. Chaque participation est un tag, donc un partage.",
-      "source": "Chiffres du compte, posts du 10/08, du 03/05 et du 20/11",
-      "ajout": "2026-12-18"
+      "format": "Annonce exclusive « premier nom tombé » en image simple",
+      "pourquoi": "L'info fraîche se partage tout de suite au groupe.",
+      "source": "Chiffres du compte : HUGEL aux Plages Électroniques (100, 8 partages)",
+      "ajout": "2026-12-19"
     },
     {
-      "format": "Concepts viraux publiés d'abord en Trial Reel, gardés seulement s'ils sont partagés en privé",
-      "pourquoi": "Les reels promo font de 10 à 14. Le Trial permet de tester sans pénaliser le compte.",
-      "source": "https://smashballoon.com/fr/how-the-instagram-algorithm-works",
-      "ajout": "2026-12-18"
-    },
-    {
-      "format": "Visuel unique façon constat ironique (« C'est fou comme… »)",
-      "pourquoi": "Le post image de le_bonbon fait 35, au-dessus de leurs reels. Il se lit en 1 seconde et se partage seul.",
-      "source": "https://www.instagram.com/p/Dg66w1ViPo2/",
-      "ajout": "2026-12-18"
+      "format": "Reel humour feel-good sans liste de soirées (situation vraie et chaleureuse, à taguer)",
+      "pourquoi": "Les comptes américains de sortie font leurs meilleurs reels avec de l'émotion simple, pas de l'info.",
+      "source": "https://www.instagram.com/reel/Dg-Zu6avCGu/ (partiful, score 112)",
+      "ajout": "2026-12-19"
     }
   ],
   "inspirations_internationales": {
