@@ -78,6 +78,17 @@ export function revisionSure(avant, apres) {
   const ok = new Set(NOMBRES(avant));
   return !!String(apres || '').trim() && NOMBRES(apres).every((n) => ok.has(n));
 }
+// 19/12/2026 (réel « Moi qui avais dit je sors pas ») : la révision a retiré les soirées mais laissé « @villedebandol » seul sur
+// une ligne et écrit « TeufyParty » sans son #. On remet le # des hashtags d'origine et on retire une ligne faite seulement
+// de mentions qui, dans la légende d'origine, accompagnaient une phrase désormais retirée.
+export function reparerRevision(avant, apres) {
+  const tags = [...String(avant || '').matchAll(/#([\p{L}\p{N}_]{2,})/gu)].map((m) => m[1]);
+  let t = String(apres || '');
+  for (const h of tags) t = t.replace(new RegExp(`(^|[^#\\p{L}\\p{N}_@])${h}(?![\\p{L}\\p{N}_])`, 'gmu'), (m, a) => (t.includes(`#${h}`) ? m : `${a}#${h}`));
+  const seules = new Set(String(avant || '').split('\n').map((l) => l.trim()).filter((l) => /^(@[A-Za-z0-9._]{2,30}\s*)+$/.test(l)));
+  t = t.split('\n').filter((l) => !/^(@[A-Za-z0-9._]{2,30}\s*)+$/.test(l.trim()) || seules.has(l.trim())).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  return t;
+}
 const SCHEMA_REVISION = { type: 'object', additionalProperties: false, required: ['legende'], properties: { legende: { type: 'string' } } };
 /** Légende réécrite selon les corrections du comité ; null si l'IA échoue ou si la révision ajoute un fait. */
 export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(config, { comite: true }) } = {}) {
@@ -85,10 +96,10 @@ export async function reviserLegende(pub, corrections, { config, ia = iaEquipe(c
   const { nettoyerLegende } = await import('./captions.mjs');
   let r;
   try {
-    r = await ia('revision', { system: "Tu es le rédacteur des légendes Instagram de Teufy (agenda des soirées de la Côte d'Azur). Tu appliques les corrections exigées par le comité marketing. Règles absolues : n'invente rien, n'ajoute aucune date, heure, prix, lieu, artiste ni style qui ne soit pas déjà dans la légende ; retire ce que le comité dit non sourcé ; pas d'emoji ; pas de fausse rareté ; garde les mentions @ et les hashtags existants. Réponds en français.",
+    r = await ia('revision', { system: "Tu es le rédacteur des légendes Instagram de Teufy (agenda des soirées de la Côte d'Azur). Tu appliques les corrections exigées par le comité marketing. Règles absolues : n'invente rien, n'ajoute aucune date, heure, prix, lieu, artiste ni style qui ne soit pas déjà dans la légende ; retire ce que le comité dit non sourcé ; pas d'emoji ; pas de fausse rareté ; garde les hashtags existants avec leur # ; garde les mentions @ des soirées que tu gardes, et retire la mention d'une soirée que tu retires. Réponds en français.",
       prompt: `Légende actuelle :\n${pub.legende}\n\nCorrections exigées par le comité :\n${corrections.map((c, i) => `${i + 1}. ${c}`).join('\n')}\n\nRéécris la légende complète en appliquant ces corrections.`, schema: SCHEMA_REVISION });
   } catch { return null; }
-  const legende = nettoyerLegende(String(r?.legende || ''));
+  const legende = reparerRevision(pub.legende, nettoyerLegende(String(r?.legende || '')));
   if (!revisionSure(pub.legende, legende) || legende === pub.legende) return null;
   return legende;
 }

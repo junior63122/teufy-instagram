@@ -742,7 +742,10 @@ async function prepare(slot, now, id) {
       if (!existsSync(path.join(src, 'couverture.jpg'))) throw new Error(`Réel prêt ${slot.variante} : couverture.jpg manquante`);
       const video = path.join(dir, 'pret-video.mp4'), cover = path.join(dir, 'pret-couverture.jpg');
       await copyFile(path.join(src, 'video.mp4'), video); await copyFile(path.join(src, 'couverture.jpg'), cover);
-      pub = { video, couverture: cover, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null, ia: meta.ia ?? false, rubrique: meta.rubrique || 'Soirées' };
+      pub = { video, couverture: cover, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null, ia: meta.ia ?? false, rubrique: meta.rubrique || 'Soirées',
+        // 19/12/2026 : le réel du samedi est passé devant le comité sans ses fiches ; ses trois soirées, vérifiées sur leur source
+        // officielle, ont été retirées de la légende. Comme pour les carrousels prêts, publication.json « soirees » va au comité.
+        ...(Array.isArray(meta.soirees) && meta.soirees.length ? { soirees: meta.soirees } : {}) };
       console.log(`[${id}] réel prêt « ${pub.titre} »`);
     } else {
     const images = [];
