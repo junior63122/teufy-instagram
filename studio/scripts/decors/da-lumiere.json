@@ -1,0 +1,107 @@
+{
+  "concept": "da-lumiere",
+  "_note": "Lot du 19/12/2026, exception IA écrite par le directeur (« ok » à la demande d'un petit lot d'environ 20 images, DA lumineuse crème et corail). Banque de secours seulement : vraies photos d'abord ; chaque image vérifiée à l'œil avant usage.",
+  "style": "Bright candid editorial photograph of nightlife and going-out moments on the French Riviera, shot on 35mm film at golden hour, blue hour or under warm festive lights: luminous, joyful and airy, never dark or gloomy, soft warm cream tones with coral and peach accents, gentle natural film grain, shallow depth of field. People aged 20 to 28, diverse, stylish casual outfits, seen from behind, in profile, in motion blur or out of focus so that no face is clearly recognizable. Absolutely no text, no letters, no logos, no brand names, no watermarks, no drugs, no alcohol, no bottles, no glasses of drinks, no cigarettes. Vertical 4:5 framing.",
+  "decors": [
+    {
+      "id": "terrasse-coucher",
+      "format": "4:5",
+      "prompt": "Friends seen from behind on a seaside terrace at sunset, the sea and pastel sky glowing coral, one friend pointing at the horizon."
+    },
+    {
+      "id": "promenade-soir",
+      "format": "4:5",
+      "prompt": "Young people walking arm in arm along a Riviera seafront promenade at blue hour, palm trees and warm street lamps, motion blur."
+    },
+    {
+      "id": "guirlandes",
+      "format": "4:5",
+      "prompt": "A courtyard party under warm string lights in an old Provencal town, cream stone walls, silhouettes dancing softly out of focus."
+    },
+    {
+      "id": "plage-dj",
+      "format": "4:5",
+      "prompt": "A sunset beach party on a pebble beach, a DJ booth draped in cream fabric, people dancing barefoot, seen from a distance."
+    },
+    {
+      "id": "mains-levees",
+      "format": "4:5",
+      "prompt": "Raised hands against a bright coral and peach lit stage haze, confetti floating, crowd seen from behind."
+    },
+    {
+      "id": "confettis",
+      "format": "4:5",
+      "prompt": "Close-up of cream and coral confetti falling through warm light above a dancing crowd, faces out of frame."
+    },
+    {
+      "id": "rooftop-jour",
+      "format": "4:5",
+      "prompt": "A rooftop terrace at golden hour with linen cushions and plants, friends chatting seen in profile and softly blurred, the old town roofs behind."
+    },
+    {
+      "id": "platines",
+      "format": "4:5",
+      "prompt": "Close-up of a DJ's hands on turntables in warm golden light, cream backdrop, no visible brand."
+    },
+    {
+      "id": "pas-de-danse",
+      "format": "4:5",
+      "prompt": "Feet in white sneakers dancing on a light wooden floor, warm sunlight streaks and a few confetti."
+    },
+    {
+      "id": "ruelle-vieux-nice",
+      "format": "4:5",
+      "prompt": "A narrow old-town street at dusk with ochre facades and warm lanterns, a small group walking away from camera toward the music."
+    },
+    {
+      "id": "marche-noel",
+      "format": "4:5",
+      "prompt": "A festive Christmas market at night with warm lights and wooden chalets, people in coats seen from behind, cozy and bright."
+    },
+    {
+      "id": "feu-artifice",
+      "format": "4:5",
+      "prompt": "Silhouettes of friends on a beach watching fireworks over the bay, bright golden and coral bursts reflected in the sea."
+    },
+    {
+      "id": "concert-plein-air",
+      "format": "4:5",
+      "prompt": "An open-air concert in a stone amphitheatre at dusk, warm stage lights, crowd seen from the back rows."
+    },
+    {
+      "id": "velo-soir",
+      "format": "4:5",
+      "prompt": "Two friends riding bicycles along the seafront at golden hour, motion blur, warm light, seen from behind."
+    },
+    {
+      "id": "salle-lumiere",
+      "format": "4:5",
+      "prompt": "A bright club room with warm amber and coral spotlights through light haze, crowd silhouettes softly blurred, airy not dark."
+    },
+    {
+      "id": "vinyles",
+      "format": "4:5",
+      "prompt": "A hand flipping through vinyl records in a warm-lit record shop, cream and coral tones, no readable covers."
+    },
+    {
+      "id": "escaliers-mer",
+      "format": "4:5",
+      "prompt": "Friends sitting on stone steps by the sea at sunset, laughing, seen from behind and in profile, warm glow."
+    },
+    {
+      "id": "piste-boule",
+      "format": "4:5",
+      "prompt": "A mirror ball scattering warm golden light spots over a cream wall and a softly blurred dancing crowd."
+    },
+    {
+      "id": "bateau-soir",
+      "format": "4:5",
+      "prompt": "A small group on the deck of a boat at blue hour off the Riviera coast, town lights twinkling, seen from behind."
+    },
+    {
+      "id": "ticket-telephone",
+      "format": "4:5",
+      "prompt": "A hand holding a smartphone with a blank bright screen in front of a blurred festive crowd in warm light, no text on the screen."
+    }
+  ]
+}
