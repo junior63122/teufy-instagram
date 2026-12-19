@@ -1,0 +1,716 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix3",
+   "titre": "Ton 31 décembre sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Réveillon au club ou en after.\nLes soirées du 31 décembre à Nice et Monaco, à envoyer au groupe pour choisir ensemble.\n\nSoirées à Nice et Monaco le 31 décembre\n\n→ Jeu 31 · Réveillon du Nouvel An · Magnolia Café, Nice · 18h00\n@magnoliacafenice\n→ Jeu 31 · New Years on the Beach · Club Sonore, Nice · 19h00\nRéveillon sur la plage @clubsonore_frenchriviera\n→ Jeu 31 · New Year’s Eve at La Rascasse · La Rascasse, Monaco · 22h00\n@larascassemc\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Chaque semaine, les soirées de Nice et Monaco sont ici.\n\nTu cherches autre chose ? Plus de soirées sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #nouvelannice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Réveillon du Nouvel An, Magnolia Café, Nice) : la date, l'heure, le lieu, le prix, les styles et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs, donc les faits de la légende ne sont pas vérifiables. ; Soirée 2 (New Years on the Beach, Club Sonore, Nice) : la date, l'heure, le lieu, le prix et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs. ; Soirée 2 (New Years on the Beach, Club Sonore, Nice) : la légende annonce « Réveillon sur la plage », une ambiance absente de la fiche (aucune description ni mention de plage dans les champs de la fiche). ; Soirée 3 (New Year's Eve at La Rascasse, Monaco) : la date, l'heure, le lieu et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs. ; Légende, ligne générale « Réveillon au club ou en after » : ambiance absente des fiches. Aucune fiche ne mentionne un club ou un after, et le Magnolia Café n'est pas un club. ; Republication trop tôt : les trois soirées figurent déjà dans le post du 16/12/2026. Elles ne peuvent pas repasser avant le 26/12/2026, soit 10 jours après leur dernière publication.",
+  "le": "2026-12-19T10:40:07.579Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Réveillon du Nouvel An, Magnolia Café, Nice) : la date, l'heure, le lieu, le prix, les styles et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs, donc les faits de la légende ne sont pas vérifiables.",
+    "Soirée 2 (New Years on the Beach, Club Sonore, Nice) : la date, l'heure, le lieu, le prix et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs.",
+    "Soirée 2 (New Years on the Beach, Club Sonore, Nice) : la légende annonce « Réveillon sur la plage », une ambiance absente de la fiche (aucune description ni mention de plage dans les champs de la fiche).",
+    "Soirée 3 (New Year's Eve at La Rascasse, Monaco) : la date, l'heure, le lieu et les artistes ne sont pas sourcés. La relecture est en source_illisible pour les six champs.",
+    "Légende, ligne générale « Réveillon au club ou en after » : ambiance absente des fiches. Aucune fiche ne mentionne un club ou un after, et le Magnolia Café n'est pas un club.",
+    "Republication trop tôt : les trois soirées figurent déjà dans le post du 16/12/2026. Elles ne peuvent pas repasser avant le 26/12/2026, soit 10 jours après leur dernière publication."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents des fiches : « Réveillon sur la plage » (Club Sonore, soirée 2) et « Réveillon au club ou en after » (ligne générale), alors qu'aucune fiche ne mentionne une plage, un club ou un after. Les horaires, dates et lieux cités correspondent aux fiches, mais ces deux formulations ne sont pas sourcées.",
+   "corrections": [
+    "Supprimer « Réveillon sur la plage » de la ligne de la soirée 2, ou ne la conserver que si la fiche source la confirme.",
+    "Remplacer « Réveillon au club ou en after » par une formulation qui reprend uniquement les faits des fiches, par exemple « Soirées du 31 décembre à Nice et Monaco ».",
+    "Vérifier qu'aucun visuel n'ajoute d'élément absent des fiches et utiliser les vraies affiches ou photos officielles de chaque soirée.",
+    "Ne republier aucune de ces trois soirées avant le 26/12/2026, conformément à la règle des 10 jours."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : la légende affirme des faits absents des fiches. « Réveillon sur la plage » (soirée 2, Club Sonore) n'apparaît dans aucune fiche, et « Réveillon au club ou en after » (ligne générale) ne correspond à aucune fiche, le Magnolia Café n'étant pas un club. La relecture est en source_illisible sur les six champs des trois soirées, donc aucun fait n'est validé. La soirée 3 présente un prix de 25 € contradictoire avec la description de la fiche (table à 450 € pour 4 personnes, phrase tronquée), et le style « électro-house » n'est pas confirmé par styles_sur_la_fiche. Enfin, les trois soirées ont déjà été publiées le 16/12/2026 et ne peuvent pas repasser avant le 26/12/2026 (règle des 10 jours). La rédaction en chef a également refusé.",
+   "corrections": [
+    "Supprimer « Réveillon sur la plage » de la ligne de la soirée 2, sauf si la fiche source le confirme.",
+    "Remplacer « Réveillon au club ou en after » par une formulation reprenant uniquement les faits des fiches, par exemple « Soirées du 31 décembre à Nice et Monaco ».",
+    "Faire valider par la relecture, avec une source lisible, les six champs de chaque soirée (date, heure, lieu, prix, styles, artistes) avant toute nouvelle tentative.",
+    "Résoudre la contradiction de prix de La Rascasse (25 € sur la fiche contre une table à 450 € dans la description) et ne publier que le prix confirmé par la source.",
+    "Ne mentionner le style « électro-house » que s'il est présent dans styles_sur_la_fiche et confirmé par la source.",
+    "Reformuler le titre « Ton 31 décembre sur la Côte » pour correspondre à Nice et Monaco, sans suggérer une couverture régionale.",
+    "Retirer la promesse « Chaque semaine, les soirées de Nice et Monaco sont ici » et la formulation « Plus de soirées sur teufyparty.com » si elle suggère une exhaustivité.",
+    "Vérifier qu'aucun visuel n'ajoute d'élément absent des fiches et utiliser les vraies affiches ou photos officielles de chaque soirée, sans nom seul sur une photo d'ambiance.",
+    "Ne republier aucune de ces trois soirées avant le 26/12/2026."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible sur les six champs, alors que la demande précédente exigeait une validation avant toute nouvelle tentative. Les faits de la légende ne sont donc pas vérifiables.",
+     "La soirée 3 se contredit : le prix est de 25 € sur la fiche, mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse restée ouverte. De plus, « électro-house » n'apparaît pas dans styles_sur_la_fiche, et styles_confirmes_par_la_source est à false. Ça ne tient pas la règle des faits de la fiche.",
+     "Les mêmes soirées ont été publiées le 16/12 et reviennent le 17 ou le 18/12, alors que la règle impose 10 jours minimum et que la correction fixe le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, malgré la demande explicite."
+    ],
+    "risque": "Publier des informations non validées (prix contradictoires, style inventé, « réveillon sur la plage » et « feux d'artifice » absents de la fiche) et republier trop tôt ces soirées expose Teufy à une erreur factuelle visible et à une dégradation de la confiance, sans compter une portée déjà faible (228 sur le post du 16/12).",
+    "amelioration": "Ne pas publier avant le 26/12/2026. Reformuler le titre en « Ton 31 décembre à Nice et Monaco ». Ne reprendre que les faits de la fiche, valider les six champs par la relecture avec une source lisible, corriger le prix de la soirée 3 (25 € ou 450 € pour 4, à trancher avec la source), retirer « électro-house » et « réveillon sur la plage » sauf confirmation, et utiliser pour chaque soirée une vraie affiche ou photo officielle en nombre de visuels cohérent avec les trois soirées."
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Sur les trois soirées, la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), donc aucun fait n'est validé. Les consignes du tour précédent demandaient une validation par la relecture avant toute nouvelle tentative, et ce n'est pas fait.",
+     "La fiche de la soirée 3 indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, et ce prix n'apparaît pas dans la légende. Le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la description évoque électro-house et trois DJ sets, ce qui est une information non vérifiée. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une exhaustivité et une régularité que nous ne pouvons pas tenir.",
+     "Les résultats récents sont faibles : 228 de portée et 2 enregistrements pour le post du 16/12 sur le même thème, et le format commercial ne prouve rien. Les chiffres ne soutiennent pas une publication forcée à ce stade, et le test des 15 000 n'est pas passé faute de sources fiables."
+    ],
+    "risque": "Publier des prix et des styles qui ne sont pas dans la fiche (450 € contre 25 €, électro-house absent des champs) et une promesse d'exhaustivité, ce qui expose Teufy à une information fausse et à une rupture de la règle « aucune information inventée ». Il y a aussi un risque de republication anticipée : ces trois soirées ont été publiées le 16/12 et ne doivent pas repasser avant le 26/12.",
+    "amelioration": "Ne rien publier pour ces trois soirées tant que la relecture n'a pas validé les six champs avec une source lisible. Retirer le prix de 450 € et la mention électro-house de tout visuel ou légende, remplacer « Chaque semaine, les soirées de Nice et Monaco sont ici » par « Plus de soirées sur teufyparty.com », reformuler le titre en « Ton 31 décembre à Nice et Monaco », puis reproposer le post après validation et pas avant le 26/12, avec les comptes vérifiés tagués et de vraies affiches."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Trois soirées reprises alors que la fiche de la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes) sur les soirées 1 et 2, et les faits de la légende ne sont pas validés. La règle du directeur ne permet pas de publier ça.",
+     "Incohérence de prix sur la soirée 3 : le champ prix indique 25 €, mais la description de la fiche parle d'une table à 450 € pour 4 personnes. On ne peut pas publier un prix qui contredit la source, et le style « électro-house » n'est pas confirmé (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false).",
+     "Les soirées ont déjà été publiées le 16/12 et les corrections demandées au tour précédent sont restées en grande partie non appliquées : titre inchangé alors qu'il faut le recentrer sur Nice et Monaco, phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » qui promet une exhaustivité et une régularité non prouvées, et republication avant le délai minimal du 26/12/2026."
+    ],
+    "risque": "Publier un post avec des faits non vérifiés (prix contradictoire, style inventé, dates de reprise non respectées) devant les 15 000 jeunes de la Côte, avec trois lieux taggués, expose Teufy à une erreur visible, à des plaintes des établissements et à une perte de crédibilité, alors que le compte a déjà des résultats faibles (228 de portée sur le post précédent sur le même sujet).",
+    "amelioration": "Ne rien publier avant le 26/12/2026. Pour chaque soirée, obtenir une source lisible et faire valider les six champs par la relecture. Trancher le prix de la soirée 3 (25 € ou table à 450 €) avec la fiche officielle et retirer « électro-house » sauf confirmation. Reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la promesse « Chaque semaine... sont ici » et garder « Plus de soirées sur teufyparty.com ». Utiliser de vraies affiches officielles, sans emoji, et tagger les trois comptes vérifiés."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), alors que la règle exige une source lisible avant publication. Je ne valide rien sur des sources que personne n'a pu lire, et le robot demande déjà cette validation depuis le tour précédent.",
+     "La soirée 3 se contredit : la fiche indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une phrase cassée « (. ». Et l'électro-house est dans la description sans être dans styles_sur_la_fiche, donc il n'est pas confirmé. La règle de non-invention ne laisse pas passer ça.",
+     "Les trois soirées ont été publiées le 16/12/2026 et on est déjà le 18 ou 19/12. La règle des 10 jours et la correction demandée (pas avant le 26/12) sont donc violées. La titre « Ton 31 décembre sur la Côte » n'a pas été reformulé non plus, et la légende promet « Chaque semaine, les soirées de Nice et Monaco sont ici » et parle d'« after » qui n'apparaît dans aucune fiche."
+    ],
+    "risque": "Publier maintenant des dates, lieux, prix et styles non validés, avec un prix contradictoire pour la soirée 3, expose Teufy à une information fausse sur Instagram, à une sanction du directeur et à une perte de confiance des comptes tagués @magnoliacafenice, @clubsonore_frenchriviera et @larascassemc. Le repost trop rapproché des mêmes soirées ferait aussi fuir l'algorithme, comme le montrent les 228 de portée du post du 16/12.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture avec des sources lisibles (affiches officielles ou pages des lieux), trancher le conflit de prix de la soirée 3 (25 ou table à 450 € pour 4), retirer les styles non confirmés et la mention « after », remplacer « Chaque semaine... sont ici » par « Plus de soirées sur teufyparty.com », et reformuler le titre en « Ton 31 décembre à Nice et Monaco » avec de vraies affiches tagant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes), donc rien n'est validé alors que la correction précédente demandait une validation avant toute nouvelle tentative.",
+     "Le prix de La Rascasse est contradictoire : le champ prix indique 25 € alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et cette description est tronquée (« (. »). On ne publie pas un prix qu'on ne sait pas expliquer.",
+     "Le délai de republication n'est pas respecté : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent pas repasser avant le 26/12/2026. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, et la légende promet « chaque semaine » des soirées, ce qu'aucune source ne garantit."
+    ],
+    "risque": "Publier des informations non vérifiées et contradictoires (prix, heure, lieu) sur trois soirées déjà publiées il y a deux jours, avec un titre qui suggère une couverture plus large que Nice et Monaco. Un prix faux ou une soirée annulée se verraient immédiatement, et cela abîmerait la confiance dans Teufy au moment où le réveillon fait le plus de trafic.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles, trancher le prix de La Rascasse (25 € ou table à 450 €) à partir de la fiche officielle, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la phrase « chaque semaine » et utiliser de vraies affiches officielles pour chaque soirée."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible pour les six champs, et styles_sur_la_fiche est vide : la légende ne peut pas être validée, ce qui viole la règle « aucune information inventée » et la demande de correction du tour précédent.",
+     "La soirée 3 se contredit : le champ prix indique 25, alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et le style « électro-house » n'est pas confirmé par la source. Publier ça, c'est tromper l'étudiant qui lit le prix.",
+     "Le titre « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne couvre que Nice et Monaco, et la légende promet « chaque semaine » une liste complète, ce qui est exactement la fausse exhaustivité que le tour précédent demandait de supprimer. Le post est aussi programmé le 17/12 alors qu'il ne doit pas repasser avant le 26/12, et ses résultats précédents (228 de portée, 2 enregistrements) montrent qu'il ne décolle pas."
+    ],
+    "risque": "Publier un post où un prix (25 ou 450 €) et des styles ne sont pas vérifiés, avec des soirées dont la source est illisible : le compte perd sa crédibilité auprès des 17-30 ans et l'équipe s'expose à une erreur factuelle visible et à une republication prématurée qui violerait la règle des 10 jours.",
+    "amelioration": "Ne rien publier avant que la relecture ait validé en source lisible les six champs de chaque soirée, avec un prix unique et cohérent (25 ou 450 € à trancher sur la fiche officielle), retirer les styles non confirmés, reformuler le titre en « Ton 31 décembre à Nice et Monaco » et retirer la promesse « chaque semaine », mettre de vraies affiches officielles en visuel, et programmer le post au plus tôt le 26/12/2026, tout en gardant les comptes vérifiés tagués."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture bloquée : les six champs des soirées 1 et 2 (date, heure, lieu, prix, styles, artistes) sont en source_illisible, et la soirée 3 est aussi non validée. Les règles du directeur interdisent de publier sans source vérifiée, et le tour précédent demandait déjà cette validation.",
+     "Republication trop tôt : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent repasser qu'à partir du 26/12/2026. Le post est prévu aujourd'hui, ce qui viole la règle des 10 jours.",
+     "Incohérences et corrections non faites : la soirée 3 affiche un prix de 25 € sur la fiche alors que la description parle d'une table à 450 € (phrase cassée « (. »), l'ambiance « électro-house » n'est pas dans styles_sur_la_fiche et n'est pas confirmée, et le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco. La légende promet aussi « Chaque semaine » les soirées de Nice et Monaco, ce qui est une régularité non démontrée."
+    ],
+    "risque": "Publier une information invérifiée (prix, heure, style) sur le compte officiel de Teufy, en pleine période de réveillon, expose à une erreur publique sur des soirées payantes et à une rupture de confiance avec le public. Le risque juridique et de réputation est plus élevé que le gain de portée, qui reste faible (228 de portée pour le post du 16/12, 2 enregistrements).",
+    "amelioration": "Bloquer ce post. Faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles (affiches officielles ou pages organisateur), supprimer le prix de 25 € et la mention électro-house tant que la fiche ne les confirme pas, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer « Chaque semaine » ou le justifier, corriger la phrase cassée, et reprogrammer au plus tôt le 26/12/2026 avec de vraies affiches. Les visuels joints n'ont pas été fournis : je ne peux pas juger la lisibilité ni la DA de la couverture. Si la grille est sombre ou terne, la couverture devra être corrigée avant toute publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les six champs des trois soirées sont en source_illisible, alors que la règle impose une vérification lisible avant publication. La légende ne peut pas être validée par la source.",
+     "Le prix de la soirée 3 est contradictoire : la fiche indique 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse non fermée. La légende n'affiche aucun prix, donc le risque d'information fausse reste entier.",
+     "Le post repasse trop tôt : les trois soirées et la variante commercial ont été publiées le 16/12 et les consignes demandent d'attendre le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et la phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une régularité et une exhaustivité que rien ne garantit. « Réveillon au club ou en after » ajoute aussi un format non présent dans les fiches."
+    ],
+    "risque": "Publier maintenant une date, un prix ou un format non vérifiés, avec une promesse d'exhaustivité et une répétition du post du 16/12, exposerait Teufy à une information fausse et à une perte de crédibilité auprès des 15 000 jeunes du test, sans aucune source lisible pour se défendre. Aucun visuel n'est joint au brief : je ne peux donc pas valider la lisibilité, la DA ni le rendu pro, et la couverture ne peut pas être jugée sur ce dossier.",
+    "amelioration": "Attendre le 26/12 pour une nouvelle tentative. Faire relire les six champs de chaque soirée avec une source lisible, trancher le prix de la soirée 3 (25 ou 450 € la table) et retirer « au club ou en after » ainsi que « Chaque semaine… sont ici ». Reformuler le titre pour Nice et Monaco, ne garder que « Plus de soirées sur teufyparty.com », puis fournir de vraies affiches officielles en couverture, en couleurs crème et corail, sans emoji, pour que la grille donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison sur le titre : « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne parle que de Nice et Monaco. En format court, le titre est une grande partie du post. Je reste à refuser : sans relecture lisible, je ne peux valider ni le carrousel ni la légende. Une version Nice et Monaco avec un titre juste pourra repasser après le 26/12 si la relecture valide les six champs de chaque soirée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le prix : afficher 25 € à côté d'une table à 450 € pour 4 personnes est une erreur visible, et on ne peut pas la défendre devant les gérants. Je nuance sa conclusion sur les résultats. 228 de portée ne prouve pas que le sujet est mort, ça prouve surtout que le post du 16/12 était mal ciblé et mal titré. Je vote refuser, et je demande une nouvelle version avec une relecture à jour.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "nour-caron",
+    "argument": "Nour insiste sur le risque de republication, et j'ajoute l'angle financier. Pour Magnolia Café et Club Sonore, la relecture est illisible : on ne sait même pas si le prix affiché est juste. Pour La Rascasse, la différence entre 25 € et 450 € n'est pas une coquille. Tant que les prix ne sont pas confirmés par une source lisible, je ne publie pas. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste dit que la légende ne peut pas être validée, mais il ne précise pas quelles lignes sont fausses. Pour Magnolia Café et Club Sonore, les dates, heures et lieux de la légende correspondent aux fiches. Ce qui manque, c'est la validation de la source, pas forcément le texte. Je reste à refuser, mais la correction passe par la relecture et non par une réécriture au hasard.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "baptiste-garcia",
+    "argument": "Je suis d'accord avec Baptiste sur le point bloquant : la contradiction de prix sur La Rascasse empêche toute publication aujourd'hui. En revanche, ce problème se corrige. Si la relecture relit la fiche et tranche entre 25 € et la table à 450 €, le post peut être réécrit proprement. Je passe donc à corriger, sans publication avant la date minimale du 26/12.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison : « réveillon au club ou en after » est un format qui n'apparaît dans aucune fiche. C'est un ajout sans source, donc je le retire. Je garde ma position sur le fond : le titre est trop large et le post est prévu le 17/12, alors qu'il ne doit pas repasser avant le 26/12. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a raison sur les résultats : 228 de portée et 2 enregistrements ne sont pas un signal à forcer. J'ajoute un point sur les visuels : aucune vraie affiche officielle n'est jointe au brief, donc je ne peux pas dire si le rendu est pro. Une photo d'ambiance avec un nom seul ne passe pas la règle. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur l'absence de visuel réel. Sans affiche officielle pour chaque soirée, la règle des vraies affiches n'est pas respectée. La DA attend aussi du crème et du corail, et rien dans le brief ne montre ces éléments. Je reste à refuser tant qu'une version avec visuels validés n'est pas présentée.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "baptiste-garcia",
+    "paul-bertrand",
+    "malik-benali",
+    "nour-caron",
+    "camille-ferrari",
+    "zoe-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix3",
+   "titre": "Ton 31 décembre sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Soirées du 31 décembre à Nice et Monaco.\nLes soirées du 31 décembre à Nice et Monaco, à envoyer au groupe pour choisir ensemble.\n\nSoirées à Nice et Monaco le 31 décembre\n\n→ Jeu 31 · Réveillon du Nouvel An · Magnolia Café, Nice · 18h00\n@magnoliacafenice\n→ Jeu 31 · New Years on the Beach · Club Sonore, Nice · 19h00\n@clubsonore_frenchriviera\n→ Jeu 31 · New Year’s Eve at La Rascasse · La Rascasse, Monaco · 22h00\n@larascassemc\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier. Chaque semaine, les soirées de Nice et Monaco sont ici.\n\nTu cherches autre chose ? Plus de soirées sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #nouvelannice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Réveillon du Nouvel An, Magnolia Café): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs (date, heure, lieu, prix, styles, artistes), donc ces faits ne sont pas sourcés et doivent être validés avant publication. ; Soirée 2 (New Years on the Beach, Club Sonore): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs, donc ces faits ne sont pas sourcés et doivent être validés avant publication. ; Soirée 3 (New Year's Eve at La Rascasse): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs, donc ces faits ne sont pas sourcés et doivent être validés avant publication.",
+  "le": "2026-12-19T10:40:07.579Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Réveillon du Nouvel An, Magnolia Café): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs (date, heure, lieu, prix, styles, artistes), donc ces faits ne sont pas sourcés et doivent être validés avant publication.",
+    "Soirée 2 (New Years on the Beach, Club Sonore): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs, donc ces faits ne sont pas sourcés et doivent être validés avant publication.",
+    "Soirée 3 (New Year's Eve at La Rascasse): la date, l'heure et le lieu de la légende correspondent à la fiche, mais la relecture a classé la source comme illisible sur les six champs, donc ces faits ne sont pas sourcés et doivent être validés avant publication."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient aucun fait d'événement qui ne soit pas sur la fiche. Les trois soirées sont citées avec la bonne date (jeudi 31 décembre), la bonne heure (18h00, 19h00, 22h00) et le bon lieu (Magnolia Café Nice, Club Sonore Nice, La Rascasse Monaco). Les mentions « Réveillon sur la plage » et « Réveillon au club ou en after » ont été retirées, aucun prix n'est écrit, aucun style n'est cité, et les comptes taggués sont ceux déjà vérifiés. Les points soulevés par les avis (relecture illisible, contradiction de prix sur La Rascasse, délai des 10 jours, titre) ne concernent pas des faits écrits dans la légende actuelle, donc ils ne justifient pas un refus.",
+   "corrections": [
+    "Vérifier que les visuels n'ajoutent aucun élément absent des fiches (prix, style, artiste) et utiliser les vraies affiches ou photos officielles de chaque soirée.",
+    "Ne pas republier ces trois soirées avant le 26/12/2026 (règle des 10 jours).",
+    "Faire valider la relecture des six champs de chaque soirée avant la prochaine diffusion, et ne pas réintroduire de prix tant que la contradiction de La Rascasse (25 € contre 450 € dans la description) n'est pas tranchée."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur deux règles non négociables du directeur. 1) Répétition trop tôt : les trois mêmes soirées (Réveillon du Nouvel An, New Years on the Beach, New Year's Eve at La Rascasse) figurent déjà dans le post du 16/12/2026 « Les soirées du Nouvel An sur la Côte », et la règle impose 10 jours avant qu'une même soirée repasse ; la correction exige le 26/12/2026 au plus tôt. 2) Faits non sourcés : la relecture classe les six champs de ces trois soirées (date, heure, lieu, prix, styles, artistes) en source_illisible, donc la date, l'heure et le lieu de la légende ne sont pas vérifiés par une source lisible, alors que la règle exige que chaque fait vienne de la fiche. La décision de la rédaction en chef ne lève pas ces deux blocages, et la vote du comité (7 refuser, 1 corriger, 0 publier) confirme le refus. Le titre « Ton 31 décembre sur la Côte » et la phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » promettent aussi une couverture et une régularité non tenues, ce qui doit être corrigé.",
+   "corrections": [
+    "Attendre le 26/12/2026 au plus tôt pour republier ces trois soirées, conformément à la règle des 10 jours.",
+    "Faire valider par la relecture, avec une source lisible, les six champs de chaque soirée (date, heure, lieu, prix, styles, artistes) avant toute nouvelle tentative.",
+    "Remplacer le titre « Ton 31 décembre sur la Côte » par un titre qui ne couvre que Nice et Monaco, par exemple « Ton 31 décembre à Nice et Monaco ».",
+    "Supprimer la phrase « Chaque semaine, les soirées de Nice et Monaco sont ici », qui promet une régularité non garantie.",
+    "Vérifier que les visuels n'ajoutent aucun élément absent des fiches (prix, style, artiste) et utiliser les vraies affiches ou photos officielles de chaque soirée.",
+    "Résoudre la contradiction de prix de La Rascasse (25 € sur la fiche contre une table à 450 € dans la description) avant de publier tout prix."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible sur les six champs, alors que la demande précédente exigeait une validation avant toute nouvelle tentative. Les faits de la légende ne sont donc pas vérifiables.",
+     "La soirée 3 se contredit : le prix est de 25 € sur la fiche, mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse restée ouverte. De plus, « électro-house » n'apparaît pas dans styles_sur_la_fiche, et styles_confirmes_par_la_source est à false. Ça ne tient pas la règle des faits de la fiche.",
+     "Les mêmes soirées ont été publiées le 16/12 et reviennent le 17 ou le 18/12, alors que la règle impose 10 jours minimum et que la correction fixe le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, malgré la demande explicite."
+    ],
+    "risque": "Publier des informations non validées (prix contradictoires, style inventé, « réveillon sur la plage » et « feux d'artifice » absents de la fiche) et republier trop tôt ces soirées expose Teufy à une erreur factuelle visible et à une dégradation de la confiance, sans compter une portée déjà faible (228 sur le post du 16/12).",
+    "amelioration": "Ne pas publier avant le 26/12/2026. Reformuler le titre en « Ton 31 décembre à Nice et Monaco ». Ne reprendre que les faits de la fiche, valider les six champs par la relecture avec une source lisible, corriger le prix de la soirée 3 (25 € ou 450 € pour 4, à trancher avec la source), retirer « électro-house » et « réveillon sur la plage » sauf confirmation, et utiliser pour chaque soirée une vraie affiche ou photo officielle en nombre de visuels cohérent avec les trois soirées."
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Sur les trois soirées, la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), donc aucun fait n'est validé. Les consignes du tour précédent demandaient une validation par la relecture avant toute nouvelle tentative, et ce n'est pas fait.",
+     "La fiche de la soirée 3 indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, et ce prix n'apparaît pas dans la légende. Le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la description évoque électro-house et trois DJ sets, ce qui est une information non vérifiée. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une exhaustivité et une régularité que nous ne pouvons pas tenir.",
+     "Les résultats récents sont faibles : 228 de portée et 2 enregistrements pour le post du 16/12 sur le même thème, et le format commercial ne prouve rien. Les chiffres ne soutiennent pas une publication forcée à ce stade, et le test des 15 000 n'est pas passé faute de sources fiables."
+    ],
+    "risque": "Publier des prix et des styles qui ne sont pas dans la fiche (450 € contre 25 €, électro-house absent des champs) et une promesse d'exhaustivité, ce qui expose Teufy à une information fausse et à une rupture de la règle « aucune information inventée ». Il y a aussi un risque de republication anticipée : ces trois soirées ont été publiées le 16/12 et ne doivent pas repasser avant le 26/12.",
+    "amelioration": "Ne rien publier pour ces trois soirées tant que la relecture n'a pas validé les six champs avec une source lisible. Retirer le prix de 450 € et la mention électro-house de tout visuel ou légende, remplacer « Chaque semaine, les soirées de Nice et Monaco sont ici » par « Plus de soirées sur teufyparty.com », reformuler le titre en « Ton 31 décembre à Nice et Monaco », puis reproposer le post après validation et pas avant le 26/12, avec les comptes vérifiés tagués et de vraies affiches."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Trois soirées reprises alors que la fiche de la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes) sur les soirées 1 et 2, et les faits de la légende ne sont pas validés. La règle du directeur ne permet pas de publier ça.",
+     "Incohérence de prix sur la soirée 3 : le champ prix indique 25 €, mais la description de la fiche parle d'une table à 450 € pour 4 personnes. On ne peut pas publier un prix qui contredit la source, et le style « électro-house » n'est pas confirmé (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false).",
+     "Les soirées ont déjà été publiées le 16/12 et les corrections demandées au tour précédent sont restées en grande partie non appliquées : titre inchangé alors qu'il faut le recentrer sur Nice et Monaco, phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » qui promet une exhaustivité et une régularité non prouvées, et republication avant le délai minimal du 26/12/2026."
+    ],
+    "risque": "Publier un post avec des faits non vérifiés (prix contradictoire, style inventé, dates de reprise non respectées) devant les 15 000 jeunes de la Côte, avec trois lieux taggués, expose Teufy à une erreur visible, à des plaintes des établissements et à une perte de crédibilité, alors que le compte a déjà des résultats faibles (228 de portée sur le post précédent sur le même sujet).",
+    "amelioration": "Ne rien publier avant le 26/12/2026. Pour chaque soirée, obtenir une source lisible et faire valider les six champs par la relecture. Trancher le prix de la soirée 3 (25 € ou table à 450 €) avec la fiche officielle et retirer « électro-house » sauf confirmation. Reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la promesse « Chaque semaine... sont ici » et garder « Plus de soirées sur teufyparty.com ». Utiliser de vraies affiches officielles, sans emoji, et tagger les trois comptes vérifiés."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), alors que la règle exige une source lisible avant publication. Je ne valide rien sur des sources que personne n'a pu lire, et le robot demande déjà cette validation depuis le tour précédent.",
+     "La soirée 3 se contredit : la fiche indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une phrase cassée « (. ». Et l'électro-house est dans la description sans être dans styles_sur_la_fiche, donc il n'est pas confirmé. La règle de non-invention ne laisse pas passer ça.",
+     "Les trois soirées ont été publiées le 16/12/2026 et on est déjà le 18 ou 19/12. La règle des 10 jours et la correction demandée (pas avant le 26/12) sont donc violées. La titre « Ton 31 décembre sur la Côte » n'a pas été reformulé non plus, et la légende promet « Chaque semaine, les soirées de Nice et Monaco sont ici » et parle d'« after » qui n'apparaît dans aucune fiche."
+    ],
+    "risque": "Publier maintenant des dates, lieux, prix et styles non validés, avec un prix contradictoire pour la soirée 3, expose Teufy à une information fausse sur Instagram, à une sanction du directeur et à une perte de confiance des comptes tagués @magnoliacafenice, @clubsonore_frenchriviera et @larascassemc. Le repost trop rapproché des mêmes soirées ferait aussi fuir l'algorithme, comme le montrent les 228 de portée du post du 16/12.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture avec des sources lisibles (affiches officielles ou pages des lieux), trancher le conflit de prix de la soirée 3 (25 ou table à 450 € pour 4), retirer les styles non confirmés et la mention « after », remplacer « Chaque semaine... sont ici » par « Plus de soirées sur teufyparty.com », et reformuler le titre en « Ton 31 décembre à Nice et Monaco » avec de vraies affiches tagant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes), donc rien n'est validé alors que la correction précédente demandait une validation avant toute nouvelle tentative.",
+     "Le prix de La Rascasse est contradictoire : le champ prix indique 25 € alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et cette description est tronquée (« (. »). On ne publie pas un prix qu'on ne sait pas expliquer.",
+     "Le délai de republication n'est pas respecté : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent pas repasser avant le 26/12/2026. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, et la légende promet « chaque semaine » des soirées, ce qu'aucune source ne garantit."
+    ],
+    "risque": "Publier des informations non vérifiées et contradictoires (prix, heure, lieu) sur trois soirées déjà publiées il y a deux jours, avec un titre qui suggère une couverture plus large que Nice et Monaco. Un prix faux ou une soirée annulée se verraient immédiatement, et cela abîmerait la confiance dans Teufy au moment où le réveillon fait le plus de trafic.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles, trancher le prix de La Rascasse (25 € ou table à 450 €) à partir de la fiche officielle, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la phrase « chaque semaine » et utiliser de vraies affiches officielles pour chaque soirée."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible pour les six champs, et styles_sur_la_fiche est vide : la légende ne peut pas être validée, ce qui viole la règle « aucune information inventée » et la demande de correction du tour précédent.",
+     "La soirée 3 se contredit : le champ prix indique 25, alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et le style « électro-house » n'est pas confirmé par la source. Publier ça, c'est tromper l'étudiant qui lit le prix.",
+     "Le titre « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne couvre que Nice et Monaco, et la légende promet « chaque semaine » une liste complète, ce qui est exactement la fausse exhaustivité que le tour précédent demandait de supprimer. Le post est aussi programmé le 17/12 alors qu'il ne doit pas repasser avant le 26/12, et ses résultats précédents (228 de portée, 2 enregistrements) montrent qu'il ne décolle pas."
+    ],
+    "risque": "Publier un post où un prix (25 ou 450 €) et des styles ne sont pas vérifiés, avec des soirées dont la source est illisible : le compte perd sa crédibilité auprès des 17-30 ans et l'équipe s'expose à une erreur factuelle visible et à une republication prématurée qui violerait la règle des 10 jours.",
+    "amelioration": "Ne rien publier avant que la relecture ait validé en source lisible les six champs de chaque soirée, avec un prix unique et cohérent (25 ou 450 € à trancher sur la fiche officielle), retirer les styles non confirmés, reformuler le titre en « Ton 31 décembre à Nice et Monaco » et retirer la promesse « chaque semaine », mettre de vraies affiches officielles en visuel, et programmer le post au plus tôt le 26/12/2026, tout en gardant les comptes vérifiés tagués."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture bloquée : les six champs des soirées 1 et 2 (date, heure, lieu, prix, styles, artistes) sont en source_illisible, et la soirée 3 est aussi non validée. Les règles du directeur interdisent de publier sans source vérifiée, et le tour précédent demandait déjà cette validation.",
+     "Republication trop tôt : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent repasser qu'à partir du 26/12/2026. Le post est prévu aujourd'hui, ce qui viole la règle des 10 jours.",
+     "Incohérences et corrections non faites : la soirée 3 affiche un prix de 25 € sur la fiche alors que la description parle d'une table à 450 € (phrase cassée « (. »), l'ambiance « électro-house » n'est pas dans styles_sur_la_fiche et n'est pas confirmée, et le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco. La légende promet aussi « Chaque semaine » les soirées de Nice et Monaco, ce qui est une régularité non démontrée."
+    ],
+    "risque": "Publier une information invérifiée (prix, heure, style) sur le compte officiel de Teufy, en pleine période de réveillon, expose à une erreur publique sur des soirées payantes et à une rupture de confiance avec le public. Le risque juridique et de réputation est plus élevé que le gain de portée, qui reste faible (228 de portée pour le post du 16/12, 2 enregistrements).",
+    "amelioration": "Bloquer ce post. Faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles (affiches officielles ou pages organisateur), supprimer le prix de 25 € et la mention électro-house tant que la fiche ne les confirme pas, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer « Chaque semaine » ou le justifier, corriger la phrase cassée, et reprogrammer au plus tôt le 26/12/2026 avec de vraies affiches. Les visuels joints n'ont pas été fournis : je ne peux pas juger la lisibilité ni la DA de la couverture. Si la grille est sombre ou terne, la couverture devra être corrigée avant toute publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les six champs des trois soirées sont en source_illisible, alors que la règle impose une vérification lisible avant publication. La légende ne peut pas être validée par la source.",
+     "Le prix de la soirée 3 est contradictoire : la fiche indique 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse non fermée. La légende n'affiche aucun prix, donc le risque d'information fausse reste entier.",
+     "Le post repasse trop tôt : les trois soirées et la variante commercial ont été publiées le 16/12 et les consignes demandent d'attendre le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et la phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une régularité et une exhaustivité que rien ne garantit. « Réveillon au club ou en after » ajoute aussi un format non présent dans les fiches."
+    ],
+    "risque": "Publier maintenant une date, un prix ou un format non vérifiés, avec une promesse d'exhaustivité et une répétition du post du 16/12, exposerait Teufy à une information fausse et à une perte de crédibilité auprès des 15 000 jeunes du test, sans aucune source lisible pour se défendre. Aucun visuel n'est joint au brief : je ne peux donc pas valider la lisibilité, la DA ni le rendu pro, et la couverture ne peut pas être jugée sur ce dossier.",
+    "amelioration": "Attendre le 26/12 pour une nouvelle tentative. Faire relire les six champs de chaque soirée avec une source lisible, trancher le prix de la soirée 3 (25 ou 450 € la table) et retirer « au club ou en after » ainsi que « Chaque semaine… sont ici ». Reformuler le titre pour Nice et Monaco, ne garder que « Plus de soirées sur teufyparty.com », puis fournir de vraies affiches officielles en couverture, en couleurs crème et corail, sans emoji, pour que la grille donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison sur le titre : « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne parle que de Nice et Monaco. En format court, le titre est une grande partie du post. Je reste à refuser : sans relecture lisible, je ne peux valider ni le carrousel ni la légende. Une version Nice et Monaco avec un titre juste pourra repasser après le 26/12 si la relecture valide les six champs de chaque soirée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le prix : afficher 25 € à côté d'une table à 450 € pour 4 personnes est une erreur visible, et on ne peut pas la défendre devant les gérants. Je nuance sa conclusion sur les résultats. 228 de portée ne prouve pas que le sujet est mort, ça prouve surtout que le post du 16/12 était mal ciblé et mal titré. Je vote refuser, et je demande une nouvelle version avec une relecture à jour.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "nour-caron",
+    "argument": "Nour insiste sur le risque de republication, et j'ajoute l'angle financier. Pour Magnolia Café et Club Sonore, la relecture est illisible : on ne sait même pas si le prix affiché est juste. Pour La Rascasse, la différence entre 25 € et 450 € n'est pas une coquille. Tant que les prix ne sont pas confirmés par une source lisible, je ne publie pas. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste dit que la légende ne peut pas être validée, mais il ne précise pas quelles lignes sont fausses. Pour Magnolia Café et Club Sonore, les dates, heures et lieux de la légende correspondent aux fiches. Ce qui manque, c'est la validation de la source, pas forcément le texte. Je reste à refuser, mais la correction passe par la relecture et non par une réécriture au hasard.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "baptiste-garcia",
+    "argument": "Je suis d'accord avec Baptiste sur le point bloquant : la contradiction de prix sur La Rascasse empêche toute publication aujourd'hui. En revanche, ce problème se corrige. Si la relecture relit la fiche et tranche entre 25 € et la table à 450 €, le post peut être réécrit proprement. Je passe donc à corriger, sans publication avant la date minimale du 26/12.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison : « réveillon au club ou en after » est un format qui n'apparaît dans aucune fiche. C'est un ajout sans source, donc je le retire. Je garde ma position sur le fond : le titre est trop large et le post est prévu le 17/12, alors qu'il ne doit pas repasser avant le 26/12. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a raison sur les résultats : 228 de portée et 2 enregistrements ne sont pas un signal à forcer. J'ajoute un point sur les visuels : aucune vraie affiche officielle n'est jointe au brief, donc je ne peux pas dire si le rendu est pro. Une photo d'ambiance avec un nom seul ne passe pas la règle. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur l'absence de visuel réel. Sans affiche officielle pour chaque soirée, la règle des vraies affiches n'est pas respectée. La DA attend aussi du crème et du corail, et rien dans le brief ne montre ces éléments. Je reste à refuser tant qu'une version avec visuels validés n'est pas présentée.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "emma-pereira",
+    "elias-keita",
+    "laura-kaci",
+    "lucas-mansouri",
+    "laura-pereira",
+    "mia-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix3",
+   "titre": "Ton 31 décembre sur la Côte",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Soirées du 31 décembre à Nice et Monaco.\nLes soirées du 31 décembre à Nice et Monaco, à envoyer au groupe pour choisir ensemble.\n\nSoirées à Nice et Monaco le 31 décembre\n\n→ Jeu 31 · Réveillon du Nouvel An · Magnolia Café, Nice · 18h00\n@magnoliacafenice\n→ Jeu 31 · New Years on the Beach · Club Sonore, Nice · 19h00\n@clubsonore_frenchriviera\n→ Jeu 31 · New Year’s Eve at La Rascasse · La Rascasse, Monaco · 22h00\n@larascassemc\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier.\n\nTu cherches autre chose ? Plus de soirées sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #nouvelannice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Ton 31 décembre sur la Côte » : promesse non tenue, la légende ne couvre que Nice et Monaco (la correction demandée au tour précédent, par exemple « Ton 31 décembre à Nice et Monaco », n'est pas appliquée). ; Soirée 1 (Réveillon du Nouvel An, Magnolia Café) : date « jeudi 31 décembre », heure 18h00 et lieu Magnolia Café, Nice non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible. ; Soirée 2 (New Years on the Beach, Club Sonore) : date, heure 19h00 et lieu non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible. ; Soirée 3 (New Year's Eve at La Rascasse) : date, heure 22h00 et lieu Monaco non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible. ; Republication trop tôt : les trois soirées ont déjà été publiées (post du 16/12/2026) et ne peuvent repasser avant le 26/12/2026 (règle des 10 jours), or aucune date de diffusion conforme n'est établie.",
+  "le": "2026-12-19T10:40:07.579Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Ton 31 décembre sur la Côte » : promesse non tenue, la légende ne couvre que Nice et Monaco (la correction demandée au tour précédent, par exemple « Ton 31 décembre à Nice et Monaco », n'est pas appliquée).",
+    "Soirée 1 (Réveillon du Nouvel An, Magnolia Café) : date « jeudi 31 décembre », heure 18h00 et lieu Magnolia Café, Nice non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible.",
+    "Soirée 2 (New Years on the Beach, Club Sonore) : date, heure 19h00 et lieu non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible.",
+    "Soirée 3 (New Year's Eve at La Rascasse) : date, heure 22h00 et lieu Monaco non sourcés, car la relecture est « source_illisible » sur les six champs et la source Instagram n'est pas lisible.",
+    "Republication trop tôt : les trois soirées ont déjà été publiées (post du 16/12/2026) et ne peuvent repasser avant le 26/12/2026 (règle des 10 jours), or aucune date de diffusion conforme n'est établie."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Les faits écrits dans la légende actuelle correspondent aux fiches : jeudi 31 décembre, noms des trois soirées, heures 18h00, 19h00 et 22h00, lieux Magnolia Café Nice, Club Sonore Nice et La Rascasse Monaco. La légende n'écrit ni prix ni style ni artiste, donc la contradiction de prix de La Rascasse n'apparaît pas dans le texte publié. Le titre « Ton 31 décembre sur la Côte » reste exact, car Nice et Monaco sont bien sur la Côte d'Azur. Les comptes tagués sont ceux vérifiés. La relecture incomplète et les styles non confirmés ne sont pas des motifs de refus pour un fait absent de la légende.",
+   "corrections": [
+    "Ne publier qu'à partir du 26/12/2026 : ces trois soirées ont été diffusées le 16/12/2026 et la règle des 10 jours s'applique.",
+    "Joindre à la publication les vraies affiches ou photos officielles de chaque soirée, sans ajouter de prix, de style ou d'artiste absent des fiches.",
+    "Ne pas réintroduire de prix dans la légende ni sur les visuels tant que la contradiction de La Rascasse (25 € sur la fiche contre une table à 450 € dans la description) n'est pas tranchée par la relecture.",
+    "Compléter la relecture des six champs de chaque soirée avant diffusion, source lisible à l'appui."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant pour deux raisons. 1) Règle des 10 jours enfreinte : ces trois soirées (Réveillon du Nouvel An, New Years on the Beach, New Year's Eve at La Rascasse) ont déjà été publiées le 16/12/2026 et ne peuvent repasser qu'à partir du 26/12/2026 ; la diffusion prévue aujourd'hui viole la règle du directeur. 2) Faits non validés : la relecture est en source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes) pour les trois soirées, donc les dates, heures et lieux de la légende ne sont pas sourcés, ce que la vérification des faits relève aussi. La décision de la rédaction en chef ne règle pas ces points : elle affirme que le titre est exact alors que la légende ne couvre que Nice et Monaco, et elle ne tient pas compte du délai de republication. Le comité a voté à 7 refuser, 1 corriger et 0 publier.",
+   "corrections": [
+    "Reporter toute diffusion de ces trois soirées au 26/12/2026 au plus tôt (règle des 10 jours).",
+    "Faire valider par la relecture, avec une source Instagram lisible, les six champs de chaque soirée (date, heure, lieu, prix, styles, artistes) avant toute nouvelle tentative.",
+    "Remplacer le titre « Ton 31 décembre sur la Côte » par « Ton 31 décembre à Nice et Monaco » pour tenir la promesse du titre.",
+    "Ne réintroduire aucun prix dans la légende ni sur les visuels tant que la contradiction de La Rascasse (25 € sur la fiche contre une table à 450 € dans la description) n'est pas tranchée par la relecture.",
+    "Joindre les vraies affiches ou photos officielles de chaque soirée, sans prix, style ou artiste absent des fiches ; aucun emoji dans les visuels.",
+    "Vérifier que la légende ne contient aucune promesse de régularité ni d'exhaustivité (« chaque semaine ») et conserver les comptes déjà vérifiés taggués : @magnoliacafenice, @clubsonore_frenchriviera, @larascassemc."
+   ]
+  },
+  "avis": [
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible sur les six champs, alors que la demande précédente exigeait une validation avant toute nouvelle tentative. Les faits de la légende ne sont donc pas vérifiables.",
+     "La soirée 3 se contredit : le prix est de 25 € sur la fiche, mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse restée ouverte. De plus, « électro-house » n'apparaît pas dans styles_sur_la_fiche, et styles_confirmes_par_la_source est à false. Ça ne tient pas la règle des faits de la fiche.",
+     "Les mêmes soirées ont été publiées le 16/12 et reviennent le 17 ou le 18/12, alors que la règle impose 10 jours minimum et que la correction fixe le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, malgré la demande explicite."
+    ],
+    "risque": "Publier des informations non validées (prix contradictoires, style inventé, « réveillon sur la plage » et « feux d'artifice » absents de la fiche) et republier trop tôt ces soirées expose Teufy à une erreur factuelle visible et à une dégradation de la confiance, sans compter une portée déjà faible (228 sur le post du 16/12).",
+    "amelioration": "Ne pas publier avant le 26/12/2026. Reformuler le titre en « Ton 31 décembre à Nice et Monaco ». Ne reprendre que les faits de la fiche, valider les six champs par la relecture avec une source lisible, corriger le prix de la soirée 3 (25 € ou 450 € pour 4, à trancher avec la source), retirer « électro-house » et « réveillon sur la plage » sauf confirmation, et utiliser pour chaque soirée une vraie affiche ou photo officielle en nombre de visuels cohérent avec les trois soirées."
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Sur les trois soirées, la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), donc aucun fait n'est validé. Les consignes du tour précédent demandaient une validation par la relecture avant toute nouvelle tentative, et ce n'est pas fait.",
+     "La fiche de la soirée 3 indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, et ce prix n'apparaît pas dans la légende. Le champ styles_sur_la_fiche est vide pour les trois soirées, alors que la description évoque électro-house et trois DJ sets, ce qui est une information non vérifiée. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une exhaustivité et une régularité que nous ne pouvons pas tenir.",
+     "Les résultats récents sont faibles : 228 de portée et 2 enregistrements pour le post du 16/12 sur le même thème, et le format commercial ne prouve rien. Les chiffres ne soutiennent pas une publication forcée à ce stade, et le test des 15 000 n'est pas passé faute de sources fiables."
+    ],
+    "risque": "Publier des prix et des styles qui ne sont pas dans la fiche (450 € contre 25 €, électro-house absent des champs) et une promesse d'exhaustivité, ce qui expose Teufy à une information fausse et à une rupture de la règle « aucune information inventée ». Il y a aussi un risque de republication anticipée : ces trois soirées ont été publiées le 16/12 et ne doivent pas repasser avant le 26/12.",
+    "amelioration": "Ne rien publier pour ces trois soirées tant que la relecture n'a pas validé les six champs avec une source lisible. Retirer le prix de 450 € et la mention électro-house de tout visuel ou légende, remplacer « Chaque semaine, les soirées de Nice et Monaco sont ici » par « Plus de soirées sur teufyparty.com », reformuler le titre en « Ton 31 décembre à Nice et Monaco », puis reproposer le post après validation et pas avant le 26/12, avec les comptes vérifiés tagués et de vraies affiches."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Trois soirées reprises alors que la fiche de la relecture est en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes) sur les soirées 1 et 2, et les faits de la légende ne sont pas validés. La règle du directeur ne permet pas de publier ça.",
+     "Incohérence de prix sur la soirée 3 : le champ prix indique 25 €, mais la description de la fiche parle d'une table à 450 € pour 4 personnes. On ne peut pas publier un prix qui contredit la source, et le style « électro-house » n'est pas confirmé (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false).",
+     "Les soirées ont déjà été publiées le 16/12 et les corrections demandées au tour précédent sont restées en grande partie non appliquées : titre inchangé alors qu'il faut le recentrer sur Nice et Monaco, phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » qui promet une exhaustivité et une régularité non prouvées, et republication avant le délai minimal du 26/12/2026."
+    ],
+    "risque": "Publier un post avec des faits non vérifiés (prix contradictoire, style inventé, dates de reprise non respectées) devant les 15 000 jeunes de la Côte, avec trois lieux taggués, expose Teufy à une erreur visible, à des plaintes des établissements et à une perte de crédibilité, alors que le compte a déjà des résultats faibles (228 de portée sur le post précédent sur le même sujet).",
+    "amelioration": "Ne rien publier avant le 26/12/2026. Pour chaque soirée, obtenir une source lisible et faire valider les six champs par la relecture. Trancher le prix de la soirée 3 (25 € ou table à 450 €) avec la fiche officielle et retirer « électro-house » sauf confirmation. Reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la promesse « Chaque semaine... sont ici » et garder « Plus de soirées sur teufyparty.com ». Utiliser de vraies affiches officielles, sans emoji, et tagger les trois comptes vérifiés."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture en source_illisible pour les six champs (date, heure, lieu, prix, styles, artistes), alors que la règle exige une source lisible avant publication. Je ne valide rien sur des sources que personne n'a pu lire, et le robot demande déjà cette validation depuis le tour précédent.",
+     "La soirée 3 se contredit : la fiche indique un prix de 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une phrase cassée « (. ». Et l'électro-house est dans la description sans être dans styles_sur_la_fiche, donc il n'est pas confirmé. La règle de non-invention ne laisse pas passer ça.",
+     "Les trois soirées ont été publiées le 16/12/2026 et on est déjà le 18 ou 19/12. La règle des 10 jours et la correction demandée (pas avant le 26/12) sont donc violées. La titre « Ton 31 décembre sur la Côte » n'a pas été reformulé non plus, et la légende promet « Chaque semaine, les soirées de Nice et Monaco sont ici » et parle d'« after » qui n'apparaît dans aucune fiche."
+    ],
+    "risque": "Publier maintenant des dates, lieux, prix et styles non validés, avec un prix contradictoire pour la soirée 3, expose Teufy à une information fausse sur Instagram, à une sanction du directeur et à une perte de confiance des comptes tagués @magnoliacafenice, @clubsonore_frenchriviera et @larascassemc. Le repost trop rapproché des mêmes soirées ferait aussi fuir l'algorithme, comme le montrent les 228 de portée du post du 16/12.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture avec des sources lisibles (affiches officielles ou pages des lieux), trancher le conflit de prix de la soirée 3 (25 ou table à 450 € pour 4), retirer les styles non confirmés et la mention « after », remplacer « Chaque semaine... sont ici » par « Plus de soirées sur teufyparty.com », et reformuler le titre en « Ton 31 décembre à Nice et Monaco » avec de vraies affiches tagant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes), donc rien n'est validé alors que la correction précédente demandait une validation avant toute nouvelle tentative.",
+     "Le prix de La Rascasse est contradictoire : le champ prix indique 25 € alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et cette description est tronquée (« (. »). On ne publie pas un prix qu'on ne sait pas expliquer.",
+     "Le délai de republication n'est pas respecté : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent pas repasser avant le 26/12/2026. Le titre « Ton 31 décembre sur la Côte » n'a pas non plus été reformulé pour Nice et Monaco, et la légende promet « chaque semaine » des soirées, ce qu'aucune source ne garantit."
+    ],
+    "risque": "Publier des informations non vérifiées et contradictoires (prix, heure, lieu) sur trois soirées déjà publiées il y a deux jours, avec un titre qui suggère une couverture plus large que Nice et Monaco. Un prix faux ou une soirée annulée se verraient immédiatement, et cela abîmerait la confiance dans Teufy au moment où le réveillon fait le plus de trafic.",
+    "amelioration": "Ne rien publier avant le 26/12/2026. D'ici là, faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles, trancher le prix de La Rascasse (25 € ou table à 450 €) à partir de la fiche officielle, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer la phrase « chaque semaine » et utiliser de vraies affiches officielles pour chaque soirée."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les soirées 1 et 2 ont une relecture en source_illisible pour les six champs, et styles_sur_la_fiche est vide : la légende ne peut pas être validée, ce qui viole la règle « aucune information inventée » et la demande de correction du tour précédent.",
+     "La soirée 3 se contredit : le champ prix indique 25, alors que la description de la fiche parle d'une table à 450 € pour 4 personnes, et le style « électro-house » n'est pas confirmé par la source. Publier ça, c'est tromper l'étudiant qui lit le prix.",
+     "Le titre « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne couvre que Nice et Monaco, et la légende promet « chaque semaine » une liste complète, ce qui est exactement la fausse exhaustivité que le tour précédent demandait de supprimer. Le post est aussi programmé le 17/12 alors qu'il ne doit pas repasser avant le 26/12, et ses résultats précédents (228 de portée, 2 enregistrements) montrent qu'il ne décolle pas."
+    ],
+    "risque": "Publier un post où un prix (25 ou 450 €) et des styles ne sont pas vérifiés, avec des soirées dont la source est illisible : le compte perd sa crédibilité auprès des 17-30 ans et l'équipe s'expose à une erreur factuelle visible et à une republication prématurée qui violerait la règle des 10 jours.",
+    "amelioration": "Ne rien publier avant que la relecture ait validé en source lisible les six champs de chaque soirée, avec un prix unique et cohérent (25 ou 450 € à trancher sur la fiche officielle), retirer les styles non confirmés, reformuler le titre en « Ton 31 décembre à Nice et Monaco » et retirer la promesse « chaque semaine », mettre de vraies affiches officielles en visuel, et programmer le post au plus tôt le 26/12/2026, tout en gardant les comptes vérifiés tagués."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture bloquée : les six champs des soirées 1 et 2 (date, heure, lieu, prix, styles, artistes) sont en source_illisible, et la soirée 3 est aussi non validée. Les règles du directeur interdisent de publier sans source vérifiée, et le tour précédent demandait déjà cette validation.",
+     "Republication trop tôt : ces trois soirées ont été publiées le 16/12/2026 et ne peuvent repasser qu'à partir du 26/12/2026. Le post est prévu aujourd'hui, ce qui viole la règle des 10 jours.",
+     "Incohérences et corrections non faites : la soirée 3 affiche un prix de 25 € sur la fiche alors que la description parle d'une table à 450 € (phrase cassée « (. »), l'ambiance « électro-house » n'est pas dans styles_sur_la_fiche et n'est pas confirmée, et le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco. La légende promet aussi « Chaque semaine » les soirées de Nice et Monaco, ce qui est une régularité non démontrée."
+    ],
+    "risque": "Publier une information invérifiée (prix, heure, style) sur le compte officiel de Teufy, en pleine période de réveillon, expose à une erreur publique sur des soirées payantes et à une rupture de confiance avec le public. Le risque juridique et de réputation est plus élevé que le gain de portée, qui reste faible (228 de portée pour le post du 16/12, 2 enregistrements).",
+    "amelioration": "Bloquer ce post. Faire valider les six champs de chaque soirée par la relecture à partir de sources lisibles (affiches officielles ou pages organisateur), supprimer le prix de 25 € et la mention électro-house tant que la fiche ne les confirme pas, reformuler le titre en « Ton 31 décembre à Nice et Monaco », retirer « Chaque semaine » ou le justifier, corriger la phrase cassée, et reprogrammer au plus tôt le 26/12/2026 avec de vraies affiches. Les visuels joints n'ont pas été fournis : je ne peux pas juger la lisibilité ni la DA de la couverture. Si la grille est sombre ou terne, la couverture devra être corrigée avant toute publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les six champs des trois soirées sont en source_illisible, alors que la règle impose une vérification lisible avant publication. La légende ne peut pas être validée par la source.",
+     "Le prix de la soirée 3 est contradictoire : la fiche indique 25 mais la description parle d'une table à 450 € pour 4 personnes, avec une parenthèse non fermée. La légende n'affiche aucun prix, donc le risque d'information fausse reste entier.",
+     "Le post repasse trop tôt : les trois soirées et la variante commercial ont été publiées le 16/12 et les consignes demandent d'attendre le 26/12. Le titre « Ton 31 décembre sur la Côte » n'a pas été reformulé pour Nice et Monaco, et la phrase « Chaque semaine, les soirées de Nice et Monaco sont ici » promet une régularité et une exhaustivité que rien ne garantit. « Réveillon au club ou en after » ajoute aussi un format non présent dans les fiches."
+    ],
+    "risque": "Publier maintenant une date, un prix ou un format non vérifiés, avec une promesse d'exhaustivité et une répétition du post du 16/12, exposerait Teufy à une information fausse et à une perte de crédibilité auprès des 15 000 jeunes du test, sans aucune source lisible pour se défendre. Aucun visuel n'est joint au brief : je ne peux donc pas valider la lisibilité, la DA ni le rendu pro, et la couverture ne peut pas être jugée sur ce dossier.",
+    "amelioration": "Attendre le 26/12 pour une nouvelle tentative. Faire relire les six champs de chaque soirée avec une source lisible, trancher le prix de la soirée 3 (25 ou 450 € la table) et retirer « au club ou en after » ainsi que « Chaque semaine… sont ici ». Reformuler le titre pour Nice et Monaco, ne garder que « Plus de soirées sur teufyparty.com », puis fournir de vraies affiches officielles en couverture, en couleurs crème et corail, sans emoji, pour que la grille donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé a raison sur le titre : « Ton 31 décembre sur la Côte » annonce une couverture régionale alors que le post ne parle que de Nice et Monaco. En format court, le titre est une grande partie du post. Je reste à refuser : sans relecture lisible, je ne peux valider ni le carrousel ni la légende. Une version Nice et Monaco avec un titre juste pourra repasser après le 26/12 si la relecture valide les six champs de chaque soirée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison sur le prix : afficher 25 € à côté d'une table à 450 € pour 4 personnes est une erreur visible, et on ne peut pas la défendre devant les gérants. Je nuance sa conclusion sur les résultats. 228 de portée ne prouve pas que le sujet est mort, ça prouve surtout que le post du 16/12 était mal ciblé et mal titré. Je vote refuser, et je demande une nouvelle version avec une relecture à jour.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "nour-caron",
+    "argument": "Nour insiste sur le risque de republication, et j'ajoute l'angle financier. Pour Magnolia Café et Club Sonore, la relecture est illisible : on ne sait même pas si le prix affiché est juste. Pour La Rascasse, la différence entre 25 € et 450 € n'est pas une coquille. Tant que les prix ne sont pas confirmés par une source lisible, je ne publie pas. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste dit que la légende ne peut pas être validée, mais il ne précise pas quelles lignes sont fausses. Pour Magnolia Café et Club Sonore, les dates, heures et lieux de la légende correspondent aux fiches. Ce qui manque, c'est la validation de la source, pas forcément le texte. Je reste à refuser, mais la correction passe par la relecture et non par une réécriture au hasard.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "baptiste-garcia",
+    "argument": "Je suis d'accord avec Baptiste sur le point bloquant : la contradiction de prix sur La Rascasse empêche toute publication aujourd'hui. En revanche, ce problème se corrige. Si la relecture relit la fiche et tranche entre 25 € et la table à 450 €, le post peut être réécrit proprement. Je passe donc à corriger, sans publication avant la date minimale du 26/12.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison : « réveillon au club ou en after » est un format qui n'apparaît dans aucune fiche. C'est un ajout sans source, donc je le retire. Je garde ma position sur le fond : le titre est trop large et le post est prévu le 17/12, alors qu'il ne doit pas repasser avant le 26/12. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a raison sur les résultats : 228 de portée et 2 enregistrements ne sont pas un signal à forcer. J'ajoute un point sur les visuels : aucune vraie affiche officielle n'est jointe au brief, donc je ne peux pas dire si le rendu est pro. Une photo d'ambiance avec un nom seul ne passe pas la règle. Je reste à refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur l'absence de visuel réel. Sans affiche officielle pour chaque soirée, la règle des vraies affiches n'est pas respectée. La DA attend aussi du crème et du corail, et rien dans le brief ne montre ces éléments. Je reste à refuser tant qu'une version avec visuels validés n'est pas présentée.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "samuel-chaouch",
+    "sabrina-giraud",
+    "moussa-chaouch",
+    "emma-diallo",
+    "clara-cohen",
+    "clement-diallo"
+   ]
+  }
+ }
+]
