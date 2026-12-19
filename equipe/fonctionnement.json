@@ -246,5 +246,53 @@
   "critique": "Kylian, ton système de ticketing est utile pour la traçabilité, mais publier automatiquement en cas de non-validation est un risque majeur. Si je ne suis pas là ou si le post a un défaut, on part en live sans filet. C'est retenu partiellement pour le dashboard, mais l'auto-publication est rejetée. On ne publie jamais un post non validé par la direction marketing.",
   "fait_le": "2026-12-18",
   "motif": "Non appliqué : publier sans validation est contraire à la règle du directeur du 10/12/2026 (refus ou comité absent = rien n’est publié) ; un canal Slack ou Discord n’aurait personne pour y répondre (personnages simulés). La relance immédiate existe déjà (urgence du comité, nouveaux tours jusqu’à 21 h 30 Paris)."
+ },
+ {
+  "id": "fonct-justine-bertrand-2026-12-19",
+  "auteur": "justine-bertrand",
+  "nom": "Justine Bertrand",
+  "poste": "Expert scène techno",
+  "sujet": "Retard de publication dû à l’intervalle de réunion du comité",
+  "constat": "Le comité se réunit 6 h avant l’heure prévue, ce qui laisse peu de marge pour l’approbation et la correction des posts. Les données montrent un retard moyen de 77 min, avec des échecs récurrents (ex. 2026‑12‑15 : post non publié).",
+  "proposition": "Déplacer la réunion du comité à 3 h avant l’heure prévue et introduire un système de pré‑validation automatisé (ex. un bot qui vérifie la conformité aux règles et signale les écarts avant la réunion).",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Déplacer la réunion à 3h avant, c'est un risque majeur. Avec un retard moyen de 77 min et des pics à 176 min, on n'a aucune marge. Si le robot est en retard, on publie en retard ou on ne publie pas. Le pré-validation automatisé est une bonne idée, mais elle ne remplace pas l'œil humain pour la qualité et la conformité aux règles strictes de Teufy. On garde le délai de 6h pour avoir une vraie marge de manœuvre en cas d'imprévu."
+ },
+ {
+  "id": "fonct-lilou-hamdi-2026-12-19",
+  "auteur": "lilou-hamdi",
+  "nom": "Lilou Hamdi",
+  "poste": "Data analyst",
+  "sujet": "Retard du comité d’approbation",
+  "constat": "Le comité doit approuver un post 6h avant l’heure prévue, mais les passages constatés montrent que les publications sont souvent publiées 16 à 176 minutes en retard, avec un retard moyen de 77 min. Les échecs récents indiquent que le comité ne valide pas à temps, notamment le 2026‑12‑15 où le post n’a pas été publié du tout.",
+  "proposition": "Synchroniser le planning du comité avec le cron du robot : fixer des réunions automatiques 6h avant chaque publication prévue, envoyer un rappel 30 min avant l’heure de publication, et bloquer la publication si aucune approbation n’est reçue. Implémenter un tableau de bord affichant en temps réel l’état de chaque post (en attente, approuvé, en retard).",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Partiellement retenu. Le tableau de bord et le blocage automatique sont d'excellentes idées pour la transparence. Cependant, ta proposition de 'réunions automatiques' est techniquement irréaliste si le robot est instable. On ne peut pas automatiser une décision humaine complexe. Garde le dashboard et le blocage, mais laisse la flexibilité humaine pour l'approbation finale. C'est utile, mais moins critique que la synchronisation du planning."
+ },
+ {
+  "id": "fonct-kevin-romano-2026-12-19",
+  "auteur": "kevin-romano",
+  "nom": "Kevin Romano",
+  "poste": "Secrétaire de rédaction",
+  "sujet": "Retard du comité d'approbation par rapport aux horaires de publication",
+  "constat": "Les publications prévues à 18h, 16h, 19h sont systématiquement publiées 15–90 minutes après, avec un retard moyen de 77 min. Le comité se réunit 6 h avant l’heure prévue, mais les passages du robot indiquent des horaires réels très irréguliers (ex. 15 h 09 – 22 h 07 le 14 / 15 / 16 / 17 / 18 / 19 / 20 / 21 / 22 h), ce qui empêche le comité d’avoir le contenu prêt à temps. De plus, deux échecs récents montrent que le robot ne publie pas même lorsqu’il est programmé (ex. 15 / 10 / 12 / 13 / 14 / 15 / 16 / 17 / 18 / 19 / 20 / 21 / 22 h).",
+  "proposition": "Synchroniser le planning du robot avec le planning réel du comité en introduisant un délai tampon de 30 min avant l’heure de publication prévue, et mettre en place une notification immédiate au comité dès qu’un passage du robot est détecté. De plus, automatiser la vérification de la disponibilité du contenu (affiche officielle, photo, source) avant le passage afin de réduire les échecs.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. C'est la seule proposition qui traite la racine du problème : le décalage entre le planning théorique et l'exécution réelle du robot. En ajoutant un délai tampon et une notification immédiate, on sécurise le flux. C'est pragmatique et ça protège la réactivité de l'équipe. On ne peut pas publier ce qu'on n'a pas vu, donc synchroniser le comité sur la réalité du robot est la priorité absolue."
+ },
+ {
+  "id": "fonct-sarah-benali-2026-12-19",
+  "auteur": "sarah-benali",
+  "nom": "Sarah Benali",
+  "poste": "Développeuse sources",
+  "constat": "Le délai de préparation maximal de 35 minutes est incompatible avec la réalité des retards GitHub. Les passages théoriques sont espacés de 60 minutes, mais les exécutions réelles sont erratiques (ex: 2026-12-17 avec 18 passages en 21h, ou des sauts de plusieurs heures). Avec un retard moyen de 77 minutes et des pics à 176 minutes, le comité (qui se réunit 6h avant) approuve des posts qui ne sont pas encore prêts ou qui arrivent trop tard dans le cycle de publication, provoquant des retards de 16 à 176 minutes ou des échecs de publication.",
+  "priorite": "haute",
+  "proposition": "Augmenter la durée_max_preparation_min à 90 minutes et décaler le comite_avance_h à 8h. Cela permettrait d'absorber les retards GitHub les plus fréquents (jusqu'à 176 min observés) et de garantir que le contenu est validé avant l'heure de publication cible, même en cas de latence du robot.",
+  "sujet": "Incompatibilité délais préparation vs latence GitHub",
+  "statut": "refuse",
+  "critique": "Non retenu. Augmenter le délai de préparation à 90 minutes et le comité à 8h avant, c'est un band-aid. Ça ne résout pas l'instabilité du robot, ça ne fait que repousser le problème. Si le robot saute des heures, avoir 8h d'avance ne garantit pas que le post sera prêt à l'heure. C'est une solution de contournement qui alourdit la charge de travail sans traiter la cause racine. On préfère fiabiliser le robot plutôt que d'étirer les délais."
  }
 ]
