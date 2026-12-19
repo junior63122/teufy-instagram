@@ -94,7 +94,9 @@
       "image": "",
       "price": null,
       "tags": [
-        "techno"
+        "techno",
+        "Techno",
+        "Xmas"
       ],
       "description": "Le 26 décembre, L'Antre te donne rendez‑vous pour une Xmas Party explosée. Au line‑up : Reckless, Bo/Ron, le duo Joshy B2B Monpetit et Aloha pour faire chauffer la piste jusqu’à 02h30. Billetterie sur Shotgun, lien en bio. Ambiance festive, décor de Noël et son techno qui te fera danser jusqu’au bout de la nuit. Dress code libre, âge minimum 18 ans.",
       "public_cible": 1,
@@ -105,7 +107,13 @@
       "instagram": [
         "nightcore_musicoff"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ]
     },
     {
       "source": "web",
@@ -4238,6 +4246,56 @@
       "accroche": "Entrée libre et gratuite à Garecroisette",
       "instagram": [
         "tweltyprod"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Soirée Afro & Shatta",
+      "start": "2026-12-25T23:00:00.000Z",
+      "venue": "3261 avenue de la Résistance, 83000 Toulon",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhGS0-iCjbj/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Afro",
+        "Shatta"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Showcase CECINELLE + DJ BADBERONE, entrée 10 € avec boisson incluse de 00h à 01h.",
+      "instagram": [
+        "_boka_officiel_"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Happy Hours Uptown",
+      "start": "2026-12-19T19:00:00.000Z",
+      "venue": "25 Rue Benoit Bunico, Vieux Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhI7DjVhOmp/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Bar",
+        "Cocktails"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Happy Hours 20h‑22h, ouverture 20h‑04h30, Vieux Nice.",
+      "instagram": [
+        "uptown.nice"
       ],
       "styles_web": true
     }
