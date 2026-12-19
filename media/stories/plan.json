@@ -1,14 +1,33 @@
 {
-  "jour": "2026-12-18",
+  "jour": "2026-12-19",
   "plan": [
     {
-      "type": "coeur",
+      "type": "pret-vadrouille-jour-j",
       "cles": [
-        "c-Wado X L'Antre 2"
+        "pret-vadrouille-jour-j"
       ],
       "frames": [
         {
-          "image": "2026-12-18-coeur.jpg"
+          "image": "2026-12-19-pret-vadrouille-jour-j-1.jpg"
+        }
+      ]
+    },
+    {
+      "type": "soirees",
+      "cles": [
+        "Zona De Perreo • Frigo 16 Nice",
+        "Wado X L'Antre 2",
+        "Delta JNT – DJ Set"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-19-soirees-0.jpg"
+        },
+        {
+          "image": "2026-12-19-soirees-1.jpg"
+        },
+        {
+          "image": "2026-12-19-soirees-2.jpg"
         }
       ]
     }
