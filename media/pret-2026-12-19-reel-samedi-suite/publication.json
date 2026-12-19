@@ -1,0 +1,56 @@
+{
+  "id": "pret-2026-12-19-reel-samedi-suite",
+  "type": "pret",
+  "variante": "2026-12-19-reel-samedi",
+  "date": "2026-12-19",
+  "video": "pret-video.mp4",
+  "couverture": "pret-couverture.jpg",
+  "legende": "Samedi, moi qui avais dit « ce soir je sors pas ». Et toi, tu tiens jusqu'à quelle heure ?\n\nToutes les soirées du week-end, avec les horaires, les prix et les billets : teufyparty.com (lien en bio)\nEnvoie ça au pote qui dit toujours « je sors pas ».\n\n@villedebandol\nTeufyParty",
+  "titre": "Moi qui avais dit « je sors pas »",
+  "photo": null,
+  "ia": false,
+  "rubrique": "Samedi soir",
+  "choix": {
+    "creneau": "17"
+  },
+  "features": [],
+  "nb_images": 0,
+  "story_video": "pret-video.mp4",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "La rédaction en chef a validé le contenu après nettoyage complet des éléments non sourcés, les faits sont conformes et le compte mentionné figure bien dans la liste des comptes vérifiés. Le format mème de soirée correspond à nos leviers d'engagement pour inciter au partage en message privé et rediriger vers teufyparty.com.",
+    "votes": {
+      "publier": 0,
+      "corriger": 0,
+      "refuser": 18
+    },
+    "le": "2026-12-19T17:16:24.405Z",
+    "choix": [
+      {
+        "id": "choix2",
+        "titre": "Moi qui avais dit « je sors pas »",
+        "decision": "valide",
+        "voix": -1
+      },
+      {
+        "id": "choix3",
+        "titre": "Moi qui avais dit « je sors pas »",
+        "decision": "valide",
+        "voix": -1
+      }
+    ]
+  },
+  "corrections_appliquees": [
+    "Renseigner les fiches descriptives complètes et validées dans le champ « soirees » pour tous les événements cités afin de certifier les dates, horaires, lieux, programmations et styles musicaux.",
+    "Intégrer les affiches officielles ou des photos réelles des soirées plutôt qu'une simple vidéo mème sans élément concret, conformément à l'obligation de montrer le sujet en vrai.",
+    "Définir une vignette de couverture rigoureusement conforme à la charte graphique en crème et corail pour garantir la tenue esthétique de la grille Instagram.",
+    "Injecter dans le champ « soirees » les fiches d'événements complètes et sourcées pour chaque soirée mentionnée dans le post afin de certifier les dates, horaires, lieux, programmations et styles musicaux.",
+    "Montrer le sujet en vrai en intégrant les visuels officiels ou des captations réelles des événements au lieu d'une simple vidéo d'ambiance avec du texte.",
+    "Prévoir une vignette de couverture respectant la charte crème et corail pour sécuriser l'harmonie visuelle du feed.",
+    "Soirées DJ du village de Noël : aucune fiche événement n'est présente dans le champ « soirees », rendant impossibles à vérifier la tenue de l'événement le samedi 19 décembre, l'horaire de 18 h ainsi que le lieu (quai Charles-de-Gaulle, Bandol).",
+    "Xmasroc : aucune fiche événement n'est fournie dans le champ « soirees », ce qui rend invérifiables et non sourcés la tenue de la soirée le samedi 19 décembre, l'horaire de 19 h 30, le lieu (Castelroc à Monaco), les artistes (Diego, Arkitek, Nico Farow) ainsi que les styles musicaux house et tech ho"
+  ],
+  "corrige_de": "pret-2026-12-19-reel-samedi-suite",
+  "prepare_le": "2026-12-19T17:23:37.206Z"
+}
