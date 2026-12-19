@@ -63,5 +63,167 @@
  "terrasse-2": {
   "modele": "gemini-3-pro-image-preview",
   "le": "2026-11-24T23:52:24.982Z"
+ },
+ "confettis": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:27:08.021Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "feu-artifice": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:27:58.387Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "mains-levees": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:27:00.561Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "marche-noel": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:27:49.834Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "piste-boule": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:28:49.676Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "promenade-soir": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:26:41.479Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "ruelle-vieux-nice": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:27:39.533Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "salle-lumiere": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T13:28:24.025Z",
+  "lot": "da-lumiere",
+  "ajoute_le": "2026-12-19"
+ },
+ "concert-pogo": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:48.789Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "crew-flash": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:02:26.526Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "dancefloor-jeune": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:02:34.115Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "dj-jeune": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:02:57.552Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "file-entree": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:02:50.238Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "fin-soiree": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:49.460Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "kebab-sortie": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:20.507Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "noel-amis": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:58.378Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "nouvel-an": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:05.253Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "photo-dump": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:04.378Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "photomaton": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:42.695Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "pre-soiree": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:33.884Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "rooftop-hiver": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:35.869Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "rue-sortie": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:21.209Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "selfie-groupe": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:02:42.876Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "techno-jeune": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:28.815Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "telephone-video": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:27.074Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "tram-nuit": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:03:42.897Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
+ },
+ "vestiaire": {
+  "modele": "gemini-3.1-flash-image-preview",
+  "le": "2026-12-19T14:04:13.977Z",
+  "lot": "da-jeune",
+  "ajoute_le": "2026-12-19"
  }
 }
