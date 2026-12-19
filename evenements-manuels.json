@@ -107,13 +107,14 @@
     "url": "https://my.weezevent.com/la-grande-vadrouille",
     "image": "",
     "price": 0,
+    "reservation_payante": true,
     "tags": [
       "DJ set"
     ],
     "accroche": "Cuisine faite sous tes yeux et DJs aux platines au Marché Forville, samedi 19 décembre de 17 h 30 à 22 h 30, entrée libre.",
     "description": "Annoncé par @lagrandevadrouille.cannes : un père et sa fille cuisinent au Marché Forville (kefta marocaine, figatelli corse, pain brioché au foie gras, bœuf effiloché), avec des DJs aux platines. Entrée libre ; places assises sur réservation.",
     "confiance": 1,
-    "_note": "Ajoutée le 11/12/2026 à la demande du directeur : horaires, lieu, menu et entrée libre relus sur le post officiel de l'organisatrice et la page Weezevent (réservations suspendues au 11/12, prix non affichés)."
+    "_note": "Ajoutée le 11/12/2026 à la demande du directeur : horaires, lieu, menu et entrée libre relus sur le post officiel de l'organisatrice et la page Weezevent (réservations suspendues au 11/12, prix non affichés). Contrôle terrain du 19/12/2026 : la page Weezevent ne vend qu'une « MENU & RÉSERVATION 25€ » (plat, frites, boisson) ; entrée libre, réservation payante facultative (reservation_payante)."
   },
   {
     "name": "Le Bal Féérique de Noël (Le Bal des Fous)",

@@ -76,5 +76,5 @@ test('panel27 6 : descriptions de lieux sans alcool mis en avant ; plus de prix 
 
 test('panel27 7 : /soirees-gratuites/ ouvre sur les soirées gratuites, puis les petits prix sous leur titre', () => {
   assert.match(site, /slug: 'soirees-gratuites'[\s\S]{0,400}gratuitesDabord: true/);
-  assert.match(site, /tr\('Entrée gratuite'\)[\s\S]{0,400}tr\('Petits prix \(10 € ou moins\)'\)/);
+  assert.match(site, /tr\('Entrée gratuite'\)[\s\S]{0,700}tr\('Petits prix \(10 € ou moins\)'\)/);
 });

@@ -86,7 +86,8 @@ const B = process.env.BASE || 'http://localhost:8765/';
       const r = await x.evaluate(() => ({ ariane: document.querySelector('.ariane')?.textContent || '', h1: document.querySelector('h1')?.textContent.trim() || '' }));
       ok('Fil d\'Ariane des actus : titre de l\'actu présent', r.h1 && r.ariane.includes(r.h1.slice(0, 20)), r.ariane.slice(0, 120)); }
     await x.goto(B, { waitUntil: 'networkidle' });
-    const emo = await x.evaluate(() => /\p{Extended_Pictographic}/u.test([...document.querySelectorAll('nav, .menu-complet, .bandeau-saison, footer')].map((n) => n.textContent).join(' ')));
+    const emo = await x.evaluate(() => /(?![©®™])\p{Extended_Pictographic}/u.test([...document.querySelectorAll('nav, .menu-complet, .bandeau-saison, footer')].map((n) => n.textContent).join(' ')));
+    // 19/12/2026 : « © » du pied de page (mention légale du 16/12) n'est pas un emoji, comme ® et ™.
     ok('Menu, bandeau et pied de page sans emoji', !emo, String(emo)); await x.close(); }
   // 09/12/2026 (contrôle terrain, navigation et visuel).
   { const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }); const x = await c.newPage(); await x.goto(B, { waitUntil: 'networkidle' });

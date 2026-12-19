@@ -307,6 +307,7 @@ function matchBracket(s, start) {
 // Même annonce sous deux titres (23/11/2026 : « HBR Book Webinar » et « HBR Press Webinar ») : même heure de début et
 // même image (adresse sans ses paramètres de recadrage) = un seul événement.
 const cleImage = (e) => (e.image && e.start ? `${e.start}|${String(e.image).replace(/^https?:\/\//, '').split('?')[0]}` : '');
+const agregateur = (e) => /^(?:allevents|infoconcert)/i.test(String(e?.source || '')) || /allevents\.in|infoconcert\.com/i.test(String(e?.url || ''));
 export function dedupe(events) {
   const map = new Map(), parImage = new Map();
   for (const e of events) {
@@ -315,6 +316,9 @@ export function dedupe(events) {
     const prev = map.get(k) || (ki && parImage.get(ki));
     if (!prev && ki) parImage.set(ki, e);
     if (!prev) { map.set(k, e); continue; }
+    // Contrôle terrain du 19/12/2026 (F-01, XMASROC : l'annonce Allevents, lue en premier, gardait son lien ; le lien Eventbrite de la
+    // billetterie était perdu et la soirée sortait de l'agenda, « seule source : un agrégateur ») : la billetterie passe devant l'agrégateur.
+    if (agregateur(prev) && !agregateur(e)) { const p0 = { ...prev }; for (const f of Object.keys(p0)) delete prev[f]; Object.assign(prev, e); for (const f of Object.keys(p0)) if (!prev[f] && p0[f]) prev[f] = p0[f]; if (p0.tags?.length) prev.tags = [...new Set([...(e.tags || []), ...p0.tags])]; if (p0.source !== e.source && !prev.sources) prev.sources = [e.source, p0.source]; continue; }
     // On fusionne en gardant les champs renseignés.
     for (const f of Object.keys(e)) if (!prev[f] && e[f]) prev[f] = e[f];
     if (e.tags?.length) prev.tags = [...new Set([...(prev.tags || []), ...e.tags])];

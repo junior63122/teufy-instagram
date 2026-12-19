@@ -75,7 +75,7 @@ test('« Électro Party DJ » (nom de la soirée) n a pas de page artiste', () =
 test('nom de profil Instagram coupé à la barre dans les pages artistes ; fiche renommée renvoyée vers la nouvelle adresse', () => {
   const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
   assert.match(site, /const avantBarre = \(a\) =>/);
-  assert.match(site, /\]\.map\(avantBarre\);/);
+  assert.match(site, /\]\.map\(avantBarre\)\.flatMap\(coupe\)\.map\(typeSur\);/); // 19/12/2026 : listes « A, B & C » coupées, type « dj » vérifié
   assert.match(site, /const nomB = String\(x\?\.nom \|\| ''\)\.split\(/);
   assert.match(site, /const c0 = memeLieu\.length === 1 \? `soiree\/\$\{memeLieu\[0\]\.id\}\/` : cibleRedirection/);
 });

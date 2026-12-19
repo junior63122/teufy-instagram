@@ -749,6 +749,42 @@
    },
    "applique_le": "2026-12-17",
    "application": "Appliqué le 17/12/2026 par Claude (demande du directeur : « applique le calendrier du nouvel an maintenant ») : config.json reglages.nouvel_an_listes = 19/12 et 30/12 (src/themes-posts.mjs fenetreNouvelAn : la liste du Nouvel An ne part que ces jours-là), et un post « à la place » ces deux jours dans contenus/planning-auto.json. Le vendredi 18/12 garde la liste habituelle de la semaine, sans thème Nouvel An. Dernière liste le 30/12 plutôt que le 29/12 : le 29, les soirées du 19/12 pourraient encore être à moins de 10 jours selon l'heure du passage."
+  },
+  {
+   "id": "prix-frais-compris",
+   "posee_le": "2026-12-19",
+   "par": "Claude (contrôle terrain du 19/12, V2 et F-01)",
+   "question": "Quand une billetterie affiche un prix frais compris (Eventbrite : « dès 17,18 € ») et que l'organisateur annonce un autre prix (15 € en prévente, puis 20 €), quel prix Teufy affiche-t-il ?",
+   "contexte": "XMASROC (Castelroc, Monaco, 19/12) : la page Eventbrite donne lowPrice 17,18 € et highPrice 22,51 € (relu le 19/12) ; le texte de l'organisateur dit « 15 € en prévente jusqu'au 18 décembre à 19h30, puis 20 € ». La soirée était sortie de l'agenda le 18/12 à cause d'une fusion qui gardait le lien de l'agrégateur (corrigé le 19/12) ; elle revient avec le prix de la billetterie.",
+   "options": [
+    "Prix de la billetterie, frais compris (ce que l'acheteur paie)",
+    "Prix de l'organisateur, hors frais, avec la mention « hors frais »",
+    "Les deux : « 15 € (17,18 € frais compris) » quand les deux sont sourcés"
+   ]
+  },
+  {
+   "id": "bouton-haut-telephone",
+   "posee_le": "2026-12-19",
+   "par": "Claude (contrôle terrain du 19/12, NAV-04)",
+   "question": "Le bouton « Haut de page » doit-il revenir sur téléphone ?",
+   "contexte": "Il est masqué sous 760 px (site/style.css, « .haut{display:none!important} »), probablement à cause de la barre d'onglets du bas. Il marche sur tablette et ordinateur (46 px, jamais recouvert). L'accueil fait environ 14 000 px de haut sur un téléphone de 390 px. Le code propre au téléphone (bottom:84px) est donc inutilisé.",
+   "options": [
+    "Le remettre sur téléphone, au-dessus de la barre d'onglets",
+    "Le laisser masqué et retirer le code inutile",
+    "Remplacer par un appui sur l'onglet actif qui remonte en haut"
+   ]
+  },
+  {
+   "id": "fil-ariane-listes",
+   "posee_le": "2026-12-19",
+   "par": "Claude (contrôle terrain du 19/12, NAV-05)",
+   "question": "Les 456 pages de liste (villes, styles, Ce soir, FAQ, Actus…) déclarent un fil d'Ariane (BreadcrumbList) sans fil d'Ariane visible : faut-il en afficher un ou retirer le balisage ?",
+   "contexte": "Google demande que les données structurées reflètent le contenu visible. Les fiches (soirée, club, actu) ont un fil visible conforme dans les 6 langues ; les 456 pages de liste ont « Teufy > Page » en données seulement.",
+   "options": [
+    "Afficher un petit fil « Teufy › Page » en haut de ces pages",
+    "Retirer le BreadcrumbList des pages sans fil visible",
+    "Ne rien changer"
+   ]
   }
  ]
 }

@@ -107,7 +107,10 @@ const memeLieu = (a, b) => { const x = lieuCle(a), y = lieuCle(b); return !!x &&
 const nuit = (e) => { const t = Date.parse(e.start); return t ? new Date(t - 6 * 3600e3).toISOString().slice(0, 10) : ''; };
 // Panel tour 17 : une soirée saisie par l'équipe (evenements-manuels.json, source relue) passe toujours devant, comme dans fusionner
 // (src/recherche.mjs) : le réveillon du Twiga relu sur sa publication perdait son nom et sa date face à la recherche web (confiance 0,8).
-const rang = (e) => (e.manuel ? -1 : /instagram\.com/.test(e.url || '') || e.source === 'web' ? 1 : 0); // équipe, puis billetterie
+// Contrôle terrain du 19/12/2026 (F-01, XMASROC au Castelroc : l'annonce Allevents passait devant la billetterie Eventbrite, la soirée
+// fusionnée n'avait plus que le lien de l'agrégateur et sortait de l'agenda, « seule source : un agrégateur ») : un agrégateur passe après
+// tout le reste.
+const rang = (e) => (e.manuel ? -1 : /^(?:allevents|infoconcert)/i.test(String(e.source || '')) || /allevents\.in|infoconcert\.com/i.test(e.url || '') ? 2 : /instagram\.com/.test(e.url || '') || e.source === 'web' ? 1 : 0); // équipe, billetterie, puis agrégateur
 
 /** 4. Même lieu, même nuit, mêmes mots du titre (2 au moins) ou même lien : une seule soirée. */
 export function fusionnerMemeNuit(events) {

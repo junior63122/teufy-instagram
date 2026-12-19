@@ -1422,13 +1422,25 @@ export function actuPassee(a, now = new Date()) {
   const auj = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(now);
   return d[d.length - 1] < auj;
 }
+// Contrôle terrain du 19/12/2026 (D-06, « Nuits Guitares 2027 » publiée le 17/12/2026 : « Upsilone le 19 juin 2026 ») : une annonce qui
+// écrit une date complète (jour, mois, année) antérieure à sa propre parution se contredit ; elle n'est pas publiée (rien n'est corrigé
+// à la place de la source). Renvoie la première date fautive, ou ''.
+export function actuDateAnterieure(a = {}) {
+  const pub = Date.parse(a.date); if (!pub) return '';
+  const t = sansAccent([a.titre, a.chapo, ...(a.paragraphes || [])].join(' ')).toLowerCase();
+  for (const m of t.matchAll(new RegExp(`\\b([0-3]?\\d)(?:er)?\\s+(${RE_MOIS})\\.?\\s+(20\\d\\d)\\b`, 'g'))) {
+    const j = +m[1], mo = MOIS[m[2]]; if (!j || j > 31 || !mo) continue;
+    if (Date.UTC(+m[3], mo - 1, j) < pub - 864e5) return `${m[3]}-${String(mo).padStart(2, '0')}-${String(j).padStart(2, '0')}`;
+  }
+  return '';
+}
 /** Une actu dont l'événement est passé sort de la une : elle passe après les autres (ordre gardé de part et d'autre). */
 export const rangerActus = (actus = [], now = new Date()) => [...actus.filter((a) => !actuPassee(a, now)), ...actus.filter((a) => actuPassee(a, now))];
 // Panel tour 25 (lot données, actu Magnolia : « avec champagne » dans le chapô et le texte) : l'alcool n'est jamais mis en avant dans
 // le texte d'une actu. L'élément d'une énumération qui n'est qu'un alcool (« champagne », « du champagne », « cocktails ») est retiré
 // de la phrase, sans rien ajouter (« avec champagne, créations spéciales et ambiance festive » → « avec créations spéciales et
 // ambiance festive »). Une phrase dont l'alcool est le sujet ne se répare pas : elle part.
-const ALCOOL_SEUL = new RegExp(String.raw`^(?:(?:avec|incluant|dont|et|ou|plus|sans oublier)\s+)?(?:(?:du|de la|de l'|des|de|d'|le|la|les|l'|un|une|ses|leurs?|nos|vos)\s*)?(?:${ALCOOLS}|shots?|spritz|mojitos?|prosecco|ap[eé]ritifs?|ap[eé]ros?|drinks?|boissons? alcoolis[ée]es?)(?:\s+(?:signatures?|maison|offerts?|à volont[eé]|fruit[ée]s?|frais|premium|millésim[ée]s?|de qualit[eé]|sp[ée]cia(?:l|le|les|ux)|du moment|exclusifs?|exclusives?))*(?:\s+(?:nomm[ée]e?|appel[ée]e?|baptis[ée]e?)\s+.+)?$`, 'i');
+const ALCOOL_SEUL = new RegExp(String.raw`^(?:(?:avec|incluant|dont|et|ou|plus|sans oublier)\s+)?(?:(?:du|de la|de l'|des|de|d'|le|la|les|l'|un|une|ses|leurs?|nos|vos)\s*)?(?:(?:service|bar|carte)\s+(?:de|à|a)\s+)?(?:${ALCOOLS}|shots?|spritz|mojitos?|prosecco|ap[eé]ritifs?|ap[eé]ros?|drinks?|boissons? alcoolis[ée]es?)(?:\s+(?:signatures?|maison|offerts?|à volont[eé]|fruit[ée]s?|frais|premium|millésim[ée]s?|de qualit[eé]|sp[ée]cia(?:l|le|les|ux)|du moment|exclusifs?|exclusives?))*(?:\s+(?:nomm[ée]e?|appel[ée]e?|baptis[ée]e?)\s+.+)?$`, 'i');
 const PREPO = /^(avec|incluant|dont|plus|sans oublier)\s+/i;
 // « le cocktail Miami Vice » : un alcool suivi de son nom propre compte aussi.
 const alcoolSeul = (x) => ALCOOL_SEUL.test(x) || ALCOOL_SEUL.test(String(x).replace(/(?:\s+\p{Lu}[\p{L}'’-]*){1,3}$/u, ''));

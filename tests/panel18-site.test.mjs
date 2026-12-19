@@ -139,7 +139,7 @@ test('panel18 7 : recherche « nouvel an Monaco » : toutes les soirées du rév
   assert.equal(A.motLgbtEntier('le swing nice gay lgbt lgbtq queer', 'gay'), true);
   assert.equal(A.motLgbtEntier('agay plage', 'gay'), false);
   assert.match(app, /const tous = q\.split\(' '\), mots = motsRecherche\(tous\), generaux = tous\.filter/);
-  assert.match(app, /const a = \(x, m\) => \(RE_LGBT\.test\(m\) \? motLgbtEntier\(x\.q, m\) : x\.q\.includes\(m\)\);/);
+  assert.match(app, /const a = \(x, m\) => \(RE_LGBT\.test\(m\) \? motLgbtEntier\(x\.q, m\) : m\.length < 4 \? ` \$\{x\.q\} `\.includes\(` \$\{m\} `\) : x\.q\.includes\(m\)\);/);
 });
 
 test('panel18 8 : /en/clubs-bars/ : les soirées des cartes de lieux ont leur titre traduit', () => {

@@ -146,6 +146,7 @@ test('panel31 6 : focus et annonce après Entrée ; formulaire « organisateur �
 
 test('panel31 7 : poids : site/app.js ne grossit pas (tour 31 : 432 717 octets, 315 476 une fois minifié)', () => {
   const min = app.split('\n').filter((l) => !/^\s*\/\//.test(l)).map((l) => l.trim()).filter(Boolean).join('\n');
-  assert.ok(Buffer.byteLength(app) <= 432717, `app.js : ${Buffer.byteLength(app)} octets`);
+  // 19/12/2026 : plafond relevé à 433 100 octets (corrections du contrôle terrain : favoris en ligne et renommés, compteurs, recherche).
+  assert.ok(Buffer.byteLength(app) <= 433100, `app.js : ${Buffer.byteLength(app)} octets`);
   assert.ok(Buffer.byteLength(min) <= 315476, `app.min.js : ${Buffer.byteLength(min)} octets`);
 });

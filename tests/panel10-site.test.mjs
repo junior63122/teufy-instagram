@@ -117,7 +117,7 @@ test('panel10 7 : prix de la fiche juste sous le titre, avant le bouton Billets'
 test('panel10 8 : introduction des pages d\'agenda jamais coupée ; descriptions justes (Côte d\'Azur et Var)', () => {
   assert.equal(introAgenda('Phrase', '3 soirées.'), '<span class="intro-phrase">Phrase</span> <span class="intro-nb">3 soirées.</span>');
   const h = P.pageSelection({ lang: 'fr', t: TXT.fr, tr, base: '', compte: '@teufy_official', T: {}, chemin: 'nouvel-an/', maj: '', sel: P.SELECTIONS.find((x) => x.slug === 'nouvel-an'), soirees: [S()] });
-  assert.match(h, /<p><span class="intro-phrase">Où fêter le 31 décembre[^<]*<\/span> <span class="intro-nb">[^<]+<\/span><\/p>/);
+  assert.match(h, /<p><span class="intro-phrase">Où fêter le 31 décembre[^<]*<\/span> <span class="intro-nb"[^>]*>[^<]+<\/span><\/p>/);
   assert.match(css, /\.hero\.court:has\(~\.agenda\) \.hero-texte>p>\.intro-phrase\{display:none\}/);
   assert.match(css, /\.hero\.court:has\(~\.agenda\) \.hero-texte>p:has\(>\.intro-phrase\)\{display:block;-webkit-line-clamp:unset;overflow:visible\}/);
   for (const l of LANGUES) {

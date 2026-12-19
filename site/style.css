@@ -1563,7 +1563,7 @@ html.onglets-caches .onglets{transform:translateY(105%)}
   .fiche-grille>.fiche-infos{grid-area:infos}
   .fiche-grille>.fiche-aside{grid-area:aside}
 }
-.lieux-fermes{margin-top:28px}
+.lieux-fermes{margin-top:28px;flex-basis:100%;width:100%}
 .lieux-fermes h3{font-size:clamp(1.375rem,2.2vw,1.75rem);margin:0 0 14px;color:#c8c8d0}
 /* Dernière carte de lieu ou de texte seule sur sa rangée : format horizontal sur toute la place restante. */
 @media(min-width:980px){

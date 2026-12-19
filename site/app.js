@@ -999,9 +999,9 @@ const JOURS_LANGUES = [['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 
 const synFam = (t) => Object.fromEntries(t.split(';').flatMap((g) => { const [v, l] = g.split(':'); return l.split('|').map((k) => [k, v]); }));
 const SYN_RECHERCHE = {
   ville: synFam('nice:nice|nizza|niza;cannes:cannes|le cannet|mandelieu;monaco:monaco|monte carlo|monte-carlo|menton|mentone|beausoleil;antibes:antibes|juan|juan les pins|juan-les-pins|golfe juan;var:var|toulon|tolone|hyeres|la seyne|frejus|saint raphael|saint-raphael|saint tropez|saint-tropez|sanary|bandol|six fours'),
-  style: synFam('techno:techno|hard techno|tekno|free party|free parties|teknival|trance|psytrance|hard trance|electro;house:house|deep house|tech house;afro:afro|afrobeat|afrobeats|amapiano;shatta:shatta|dancehall;latino:latino|latina|reggaeton|salsa|bachata;rap:rap|rnb|r&b|hip hop|hip-hop;commercial:commercial|generaliste|annees;live:live|concert|concerts'),
+  style: synFam('techno:techno|hard techno|tekno|free party|free parties|teknival|trance|psytrance|hard trance|electro;house:house|deep house|tech house;afro:afro|afrobeat|afrobeats|amapiano;shatta:shatta|dancehall;latino:latino|latina|reggaeton|salsa|bachata;rap:rap|rnb|r&b|hip hop|hip-hop;commercial:commercial|generaliste;live:live|concert|concerts'),
   quand: synFam("soir:ce soir|soir|tonight|today|stasera|stanotte|oggi|esta noche|hoy|aujourd'hui|aujourdhui|aujourd hui;weekend:this weekend|fin de semana|este fin de semana|este finde|finde|fine settimana|questo fine settimana|questo weekend|este weekend|ce week end|ce we|ce wk|ce wknd|wknd|ce week-end|week end|week-end|weekend;wkp:week end prochain|week-end prochain|weekend prochain|prochain week end|prochain week-end|next weekend|next week end|prossimo fine settimana|prossimo weekend|proximo fin de semana|fin de semana que viene;semaine:this week|cette semaine|semaine|questa settimana|esta semana"),
-  prix: synFam('gratuit:gratuit|gratuite|gratuites|gratuits|free|gratis|gratuito|gratuita|gratuiti|gratuitos|gratuitas|entree libre|entrada libre|ingresso libero|free entry;10:cheap|low cost|economico|barato|barata|pas cher|pas chere|petit prix|moins de 10|bon plan|bons plans|petits prix|good deal|good deals|budget|buon prezzo|buena oferta'),
+  prix: synFam('gratuit:gratuit|gratos|gratosse|gratuite|gratuites|gratuits|free|gratis|gratuito|gratuita|gratuiti|gratuitos|gratuitas|entree libre|entrada libre|ingresso libero|free entry;10:cheap|low cost|economico|barato|barata|pas cher|pas chere|petit prix|moins de 10|bon plan|bons plans|petits prix|good deal|good deals|budget|buon prezzo|buena oferta'),
   theme: synFam('teufyetudiant:student|students|etudiant|etudiante|etudiants|etudiantes|studenti|studentesca|universitaria|universitarie|estudiante|estudiantes|universitaire|universitaires|bde|erasmus|campus|university party|uni party;teufyafter:after|afters|after party|after-party|afterparty'),
   noel: synFam('teufynoel:noel|christmas|xmas|x mas|natale|navidad|christmas eve|veille de noel|reveillon de noel|nochebuena|vigilia di natale|boxing day|lendemain de noel|vacances de noel'),
   nouvelan: synFam("teufynouvelan:nouvel an|nouvel-an|reveillon|reveillon du nouvel an|saint sylvestre|saint-sylvestre|new year|new years|new year's|new years eve|new year's eve|nye|31 decembre|31 december|capodanno|nochevieja|fin de ano"),
@@ -1143,14 +1143,16 @@ function etapesRecherche(c) {
       [{ ...base, q: themes.join(' '), quand: 'tout', date: '', acces: new Set(), style: new Set(), ville: new Set() }, 'ville']] : []),
     // Panel tour 27 (curieux : « techno this weekend in Cannes » → « autres styles », alors que La Tocardise (Antibes) et Brodinski (Nice)
     // sont ce week-end) : même style, même moment, dans les villes voisines (moins de 30 km), avant d'élargir la date ou le style.
-    ...(voisines.size && c.style.size && quand ? [[{ ...base, q: '', ville: voisines }, 'voisines']] : []),
-    ...memeJour({ ...base, q: '' }),
+    // terrain 19/12 (AG-09 : « soirée étudiante » → 64 soirées « à d'autres dates ») : un thème n'est jamais retiré
+    ...themes.length ? [] : [
+      ...(voisines.size && c.style.size && quand ? [[{ ...base, q: '', ville: voisines }, 'voisines']] : []),
+      ...memeJour({ ...base, q: '' }),
     [{ ...base, q: '', quand: quand === 'soir' || quand === 'date' ? 'semaine' : quand, date: '' }, 'date'],
     [{ ...base, q: '', quand: 'tout', date: '', acces: new Set() }, 'date'],
     ...(voisines.size && c.style.size ? [[{ ...base, q: '', quand: 'tout', date: '', acces: new Set(), ville: voisines }, 'voisines']] : []),
     [{ ...base, q: '', quand: quand === 'soir' || quand === 'date' ? 'semaine' : quand, date: '', style: new Set() }, 'style'],
     [{ ...base, q: '', quand: quand, date, ville: new Set() }, 'ville'],
-    [{ ...base, q: '', quand: 'tout', date: '', style: new Set(), acces: new Set() }, 'tout'],
+    [{ ...base, q: '', quand: 'tout', date: '', style: new Set(), acces: new Set() }, 'tout']],
   ];
   return etapes;
 }
@@ -1587,7 +1589,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
 
 // Terrain 12/12/2026 (tests/terrain-2026-12-12-lot-a.test.mjs) : km au format de la langue ; suite de « aucune soirée à <ville> ».
 const kmLangue = (km, L = langueCourte()) => { const t = km.toFixed(1); return /^(fr|it|es)$/.test(L) ? t.replace('.', ',') : t; };
-const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOuverts) || ds.sansLieux || avec);
+const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOuverts) || (` ${ds.annuaire} `.includes(` ${v} `) && ds.sansHoraires) || ds.sansLieux || avec);
 (() => {
   const T = JSON.parse(document.getElementById('teufy-t')?.textContent || '{}');
   // Texte venu des données (nom de ville…) inséré en HTML : toujours échappé (revue de sécurité du 27/11/2026).
@@ -1883,7 +1885,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (o) o.textContent = String(l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length);
       // « 1 ouvert sur 10 »
       { const n = l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length, sp = o?.parentElement?.querySelector('[data-accord-ouverts]'); if (sp) { sp.dataset.plur ||= sp.textContent; sp.textContent = n <= 1 && sp.dataset.un ? sp.dataset.un : sp.dataset.plur; } }
-      if (tt) tt.textContent = String(l.length);
+      if (tt) tt.textContent = String(l.filter((x) => x.dataset.statut != 'inconnu').length); // terrain 19/12 (D-12) : « sur N aux horaires publiés »
       // contrôle terrain 09/12 : jamais « 0 ouvert sur 0 »
       { const c = (o || tt)?.closest('.compte-ce-soir'); if (c) c.hidden = !l.length; }
       // Bouton « Voir les lieux fermés » : le nombre suit la ville et le type choisis ; caché s'il n'y en a aucun.
@@ -2481,7 +2483,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     } }
   qsa('.la-plus .carte').forEach((c) => { if (c.dataset.jour < auj) c.closest('.la-plus').hidden = true; });
   // Prochaines soirées du haut de l'accueil (ordinateur) : une soirée finie disparaît (la page n'est régénérée que périodiquement).
-  qsa('.hp-soiree[data-debut]').forEach((a) => { if (maintenant > finC(a)) a.hidden = true; });
+  // terrain 19/12 (NAV-01) : bloc « Entrée gratuite » aussi, caché quand il est vide
+  qsa('.hp-soiree[data-debut],.selection-gratuites .carte,.collage img[data-fin],.av-soirees li').forEach((a) => { if (maintenant > finC(a)) a.hidden = true; });
+  qsa('.selection-gratuites').forEach((s) => { s.hidden = !s.querySelector('.carte:not([hidden])'); });
 
   // --- Bandeau qui défile : bouton pause (30/11/2026, WCAG 2.2.2) ----------------------------------------------
   qsa('.defile-pause').forEach((b) => b.addEventListener('click', () => {
@@ -2550,7 +2554,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const IDS_EN_LIGNE = { charge: false, ids: null };
   // terrain 16/12 : index partagé (badge des favoris)
   const chargerIdsEnLigne = (f) => { const I = IDS_EN_LIGNE; if (I.ids) return; (I.suite ||= []).push(f); if (I.charge) return; I.charge = true;
-    fetch(`${T.base || ''}site/recherche-soirees.json`).then((r) => r.json()).then((x) => { I.ids = new Set([].concat(x).map((o) => o?.u || o?.id).filter(Boolean)); I.suite.map((g) => g()); }).catch(Boolean); };
+    // terrain 19/12 (C-01, C-02) : toutes les fiches en ligne (France, Occitanie) et a = ancien id → nouveau (fiche renommée)
+    fetch(`${T.base || ''}site/soirees-en-ligne.json`).then((r) => r.json()).then((x) => { I.ids = new Set(x.u); let m; for (const [o, n] of Object.entries(x.a || {})) if (favoris.delete(o)) m = favoris.add(n); m && (sauverFav(), majCoeurs()); I.suite.map((g) => g()); }).catch(Boolean); };
   const PLUS_AU_PROGRAMME = { fr: "n'est plus au programme", en: 'no longer on the schedule', it: 'non è più in programma', es: 'ya no está en el programa', zh: '已不在节目中', ar: 'لم تعد ضمن البرنامج' };
   try { favInfo = JSON.parse(localStorage.getItem('teufy-favoris-info') || '{}') || {}; } catch {}
   const sauverFav = () => { try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch {} };
@@ -2982,7 +2987,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // sous le champ trouvaient) : même lecture que les suggestions (« bar » général retiré à côté de « gay », mot LGBTQ+ entier).
     const tous = q.split(' '), mots = motsRecherche(tous), generaux = tous.filter((m) => !mots.includes(m));
     const horsType = (x) => +generaux.some((g) => !norm(x.d || '').includes(g.replace(/s$/, '')));
-    const a = (x, m) => (RE_LGBT.test(m) ? motLgbtEntier(x.q, m) : x.q.includes(m));
+    // terrain 19/12 (AG-04 : « rap » trouvait Saint-Raphaël) : un mot de moins de 4 lettres est cherché entier
+    const a = (x, m) => (RE_LGBT.test(m) ? motLgbtEntier(x.q, m) : m.length < 4 ? ` ${x.q} `.includes(` ${m} `) : x.q.includes(m));
     // Les correspondances exactes d'abord (23/11/2026 : « Cannes » proposait d'abord des lieux de Cagnes-sur-Mer).
     const exacts = INDEX.filter((x) => mots.every((m) => a(x, m)));
     // Panel tour 22 (jeunes : « bar lgbt nice » + Entrée mettait les lieux 8 400 px plus bas ; « bar ouvert tard Cannes » n'en montrait

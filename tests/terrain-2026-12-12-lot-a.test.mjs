@@ -28,7 +28,8 @@ test('2. Filtre ville de Ce soir : une carte d\'une autre ville reste cachée en
 });
 
 test('3. Favoris d\'autres pages : l\'index des soirées en ligne est lu par « u » (identifiant), plus par « o.id »', () => {
-  assert.match(app, /\.map\(\(o\) => o\?\.u \|\| o\?\.id\)/);
+  // 19/12/2026 (C-01) : les identifiants en ligne viennent de site/soirees-en-ligne.json ({ u: [...], a: {...} }).
+  assert.match(app, /I\.ids = new Set\(x\.u\)/);
   const idx = JSON.parse(lireF('site/recherche-soirees.json'));
   assert.ok(idx.length && idx.every((o) => typeof o.u === 'string' && o.u), 'chaque entrée de l\'index a son identifiant « u »');
 });
