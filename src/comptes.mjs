@@ -156,6 +156,16 @@ export async function nettoyerComptes(p, opts = {}) {
   return { remplace, aTester, confirmes: [...ok] };
 }
 
+// Directeur, 19/12/2026 (« tu es censé taguer les gens non ? ») : le post prêt du Bal des Fous est parti sans aucune
+// identification (« tags »: [[], []] dans son dossier). Un post prêt sans identification tague sur sa 1re image les comptes
+// cités dans sa légende ; nettoyerComptes ne garde ensuite que les comptes vérifiés (jamais un compte inventé).
+export function tagsPret(tags, n, legende = '') {
+  const l = Array.isArray(tags) ? tags.slice(0, n) : [];
+  if (l.some((x) => Array.isArray(x) && x.length)) return l;
+  const cites = [...new Set([...String(legende).matchAll(/(?:^|[^\w.@])@([A-Za-z0-9._]{2,30})(?![\w])/g)].map((m) => m[1].replace(/\.+$/, '').toLowerCase()))].filter((h) => h !== 'teufy_official');
+  return cites.length ? [cites.slice(0, 5), ...Array.from({ length: Math.max(0, n - 1) }, () => [])] : l;
+}
+
 /** Légende finale : retire les @mentions des comptes « à tester » qu'Instagram a refusés. */
 export function legendeFinale(legende, aTester = [], acceptes = []) {
   const refuses = new Set(aTester.map(propre).filter((h) => !acceptes.map(propre).includes(h)));

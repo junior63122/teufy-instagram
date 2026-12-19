@@ -20,7 +20,7 @@ import { TITRES_COMMERCIAL, fenetreNouvelAn } from './themes-posts.mjs';
 import { windowFor, rolling, isoLocal, plage, slotOfDay, daysOfMonth } from './dates.mjs';
 import { isTechno, isUnderground } from './genres.mjs';
 import { captionIncontournables, captionBonPlan, captionDebat, captionReel, captionOrgas, captionExplicatif, rng } from './captions.mjs';
-import { nettoyerComptes, legendeFinale, abonnesDe, comptesConfirmes, comptesSursVeille, mentionsSuresVeille } from './comptes.mjs';
+import { nettoyerComptes, tagsPret, legendeFinale, abonnesDe, comptesConfirmes, comptesSursVeille, mentionsSuresVeille } from './comptes.mjs';
 import { igConfig, publishCarousel, publishSingle, publishReel, publishStory, permalink, insights, followers, businessDiscovery, compteMedia, publicationInconnue } from './instagram.mjs';
 const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 import { TENDANCES, analyserComptes } from './tendances.mjs';
@@ -749,7 +749,7 @@ async function prepare(slot, now, id) {
     for (const f of readdirSync(src).filter((x) => /^\d+[^/]*\.jpe?g$/i.test(x)).sort()) { const d = path.join(dir, `pret-${f}`); await copyFile(path.join(src, f), d); images.push(d); }
     if (!images.length || images.length > 10) throw new Error(`Post prêt ${slot.variante} : ${images.length} image(s) (1 à 10)`);
     pub = { images, legende: readFileSync(path.join(src, 'legende.txt'), 'utf8').trim(), titre: meta.titre || slot.variante, photo: meta.photo || null,
-      ...(Array.isArray(meta.tags) ? { tags: meta.tags.slice(0, images.length) } : {}), // identifications par image (vérifiées avant publication)
+      tags: tagsPret(meta.tags, images.length, readFileSync(path.join(src, 'legende.txt'), 'utf8')), // identifications par image (vérifiées avant publication)
       // Fiche de la soirée (11/12/2026 : le comité a refusé La Grande Vadrouille faute de fiche pour vérifier les faits) : le post
       // prêt porte la fiche officielle dans publication.json « soirees », que le journaliste du comité compare à la légende.
       ...(Array.isArray(meta.soirees) && meta.soirees.length ? { soirees: meta.soirees } : {}),

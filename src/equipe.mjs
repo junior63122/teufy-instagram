@@ -56,7 +56,7 @@ export const REGLES = `Règles de Teufy (non négociables, écrites par le direc
 - Aucune information inventée : date, heure, lieu, prix, artistes, style de musique viennent de la fiche de la soirée (champ « source »). Un style absent de la fiche ne doit pas apparaître.
 - Test des 15 000 personnes : si 15 000 jeunes de 17 à 30 ans de la Côte d'Azur tombent dessus, est-ce que ça donne envie, est-ce que c'est pertinent, est-ce que ça fait pro (comme Shotgun ou Dice) ? Sinon on ne publie pas.
 - Montrer le sujet en vrai (affiche officielle, vraie photo), jamais un nom seul sur une photo d'ambiance.
-- Pas d'emoji dans les visuels, pas d'alcool mis en avant, pas de fausse rareté (« plus que X places »), pas de collaboration demandée, seulement des comptes vérifiés tagués.
+- Pas d'emoji dans les visuels, pas d'alcool mis en avant, pas de fausse rareté (« plus que X places »), pas de collaboration demandée, seulement des comptes vérifiés tagués. Les comptes listés dans « comptes_instagram_verifies » sont déjà vérifiés : on les tague et on les mentionne, ne demande jamais de les retirer.
 - Une même soirée ne repasse pas dans un post avant 10 jours. Les posts doivent tenir la promesse de leur titre (période, genre, prix).
 - La DA du flux est respectée (couvertures de la grille, mises en page qui tournent, crème, corail et vraies affiches ; jamais une grille triste ou toute noire, directeur, 17/12/2026).`;
 
@@ -86,7 +86,12 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   const soirees = (p.soirees || []).map((s, i) => ({ n: i + 1, nom: s.name || s.nom, quand: quand(s.start || s.debut), lieu: [s.venue, s.city].filter(Boolean).join(', '), prix: s.price ?? null,
     styles_sur_la_fiche: s.styles_web === true ? [] : (s.tags || []).slice(0, 6), source: s.url || '', site_source: s.source_site || s.source || '', styles_confirmes_par_la_source: s.styles_web !== true, relecture: vueRelecture(s, relecture),
     ...(s.end ? { fin: heure(s.end) } : {}), ...(s.description ? { description_de_la_fiche: String(s.description).slice(0, 700) } : {}), ...(s.sources_officielles ? { sources_officielles: s.sources_officielles } : {}) }));
+  // 19/12/2026 : le comité a fait retirer @lebaldesfous (« compte non attesté dans la fiche ») alors que le robot l'avait vérifié
+  // par l'API Instagram juste avant ; le post est parti sans aucune identification. Le dossier dit maintenant quels comptes sont
+  // déjà vérifiés (nettoyerComptes passe avant le comité : toute @mention restante et toute identification le sont).
+  const comptes = [...new Set([...String(p.legende || '').matchAll(/(?:^|[^\w.@])@([A-Za-z0-9._]{2,30})(?![\w])/g)].map((m) => m[1].replace(/\.+$/, '').toLowerCase()).concat((p.tags || []).flat().map((h) => String(h).toLowerCase())))].filter((h) => h && h !== 'teufy_official');
   return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
+    ...(comptes.length ? { comptes_instagram_verifies: comptes.map((h) => `@${h}`), note_comptes: "Comptes déjà vérifiés par le robot (existence et correspondance avec le lieu, l'organisateur ou l'artiste, via l'API Instagram). Les mentionner et les identifier est voulu (règle du directeur : taguer les comptes vérifiés) ; ne jamais demander de les retirer." } : {}),
     ...(p.corrections_appliquees?.length ? { corrections_demandees_au_tour_precedent: p.corrections_appliquees } : {}),
     resultats_recents: resultats.slice(-8) };
 }
