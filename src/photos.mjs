@@ -140,8 +140,11 @@ export function choisirPhoto(preferees, recentes, banque = BANQUE) {
 // rotation de tous les formats et passe en premier ; sans affiche, la couverture retombe sur « bas » (studio/src/da/Posts.tsx).
 export const MISES = ['affiche', 'affiche-haut', 'cadre', 'bandeau', 'bas', 'haut', 'centre'];
 export const MISE_FENETRE = 3;
+// 19/12/2026 : les posts prêts et les réels (sans photo ni mise du studio) étaient sautés : la rotation croyait que la case du
+// dessous était celle d'avant, et « Ton 31 décembre » (bandeau) s'est retrouvé au-dessus d'un autre bandeau. Toute case de la grille
+// compte désormais pour sa position ; une couverture faite à part vaut « externe » (n'empêche aucune mise).
 export function misesRecentes(historique, n = 12) {
-  return historique.filter((h) => (h.photo || h.mise) && !h.hors_grille).slice(-n).reverse().map((h) => h.mise || 'bas');
+  return historique.filter((h) => (h.photo || h.mise || h.media) && !h.hors_grille && !h.supprime).slice(-n).reverse().map((h) => h.mise || (h.photo ? 'bas' : 'externe'));
 }
 // `eviter` : mise de la dernière publication du même créneau (03/12/2026 : « À réserver avant le sold out » sorti deux mardis de
 // suite avec la même photo ET la même mise en page : deux cases identiques dans la grille).

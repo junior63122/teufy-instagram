@@ -29,3 +29,13 @@ test('Club Sonore du 31/12 : lieu de l’affiche (Playa Chica, Mandelieu), pas N
   assert.equal(e.city, 'Mandelieu-la-Napoule');
   assert.match(e.venue, /Playa Chica/);
 });
+
+test('grille : un post prêt ou un réel garde sa case dans la rotation des mises', async () => {
+  const { misesRecentes, choisirMise, MISES_VRAIES } = await import('../src/photos.mjs');
+  // Ordre réel du 16 au 18/12 : libre (bandeau), tekno (affiche), Bal des Fous (post prêt, couverture faite à part).
+  const hist = [{ id: 'libre', mise: 'bandeau', photo: 'vraies/plage-2' }, { id: 'tekno', mise: 'affiche', photo: 'vraies/potes-1' }, { id: 'bal', media: '1' }];
+  const r = misesRecentes(hist);
+  assert.deepEqual(r, ['externe', 'affiche', 'bandeau']);
+  assert.notEqual(choisirMise(r, MISES_VRAIES), 'bandeau'); // la case du dessous serait un bandeau
+  assert.deepEqual(misesRecentes([...hist, { id: 'retire', mise: 'cadre', photo: 'x', supprime: true }]), r);
+});
