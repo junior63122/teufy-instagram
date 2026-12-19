@@ -125,7 +125,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   jamais la même que la case de gauche, celle du dessus ni celle deux rangées au-dessus, jamais deux tons pareils côte à côte
   (crème, corail, affiche, sombre), en plus de la règle des photos. **Refonte du 17/12/2026** (directeur : « trop sombre et triste
   comme DA pour une app de soirée ») : vraie affiche en héros, crème et corail en tête de rotation ; toutes les couvertures en vraies
-  photos (`studio/public/decors/vraies`, `cheminCouv`), la banque IA `decors/da/` seulement en secours ; ni photo trop sombre ni
+  photos (`studio/public/decors/vraies`, `cheminCouv`), la banque IA `decors/da/` seulement en secours (19/12/2026 : trois lots Gemini générés en exception, `da-lumiere`, `da-jeune`, `da-jeune-2`, « tu pourras utiliser les 3 lots » ; 42 images retenues à l'œil dans `decors/da/`, cible 18-25 ans, tenues variées ; images d'été de `da-lumiere` gardées pour la saison ; écartées : faux noms de lieux, texte lisible, marque, image déformée) ; ni photo trop sombre ni
   alcool ; titre jamais repris dans les 9 dernières cases (`src/titres.mjs`) ; ronds « à la une » corail et crème (`media/a-la-une/`). Toute nouvelle mise est vérifiée à l'œil (texte long, débat, vignettes, reel).
   Grille du profil (relevé du 20/11/2026) : vignettes recadrées en 3:4, icône Instagram en haut à droite, nombre de vues en bas
   à gauche ; rien d'important dans ces coins (posts : 150 px libres en bas ; reels : contenu entre y 300 et y 1500 sur 1920).
