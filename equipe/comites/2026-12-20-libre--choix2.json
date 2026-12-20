@@ -1,0 +1,698 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Ça tape fort du 31 décembre au 16 janvier",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.\n- Soirées techno à Cannes, Nice et Saint-Raphaël du 31 décembre au 16 janvier\n\n- La plus attendue : Edition - Estérel Arena, plus gros événement musiques dures en salle de spectacle dans l'Est-Var avec Doruksen et Von Bikräv.\n\n→ Jeu 31 déc · Platurne – New Year Techno Blast (Techno) · Gare Croisette, Cannes · 21h00 · 28,25 €\nCarte blanche techno sans concession pour le réveillon face au Vieux-Port. @garecroisette\n→ Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 €\nRéveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice\n→ Jeu 31 déc · L’Heure Rouge · Anantara Plaza Nice Hotel · 21h00 · 15 €\nUn réveillon intimiste sous lumières rouges dans un palace niçois.\n→ Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno (Hard techno) · Altherax Music, Nice · 22h00 · 11 €\nScène centrale 360 degrés et hard techno dans un hangar à Nice.\n→ Jeu 31 déc · Nouvel An : Je Dis Techno + After (Techno) · Le Kosma, Nice · 23h00 · 12,99 €\n@kosma.liveclub\n→ Ven 8 janv · Ritual Of Bass Vol.5 - Birthday Party Light · Secret Place, Nice · 19h30 · 8 €\nSoundsystem 15 kW et teuf underground à Nice pour la Ritual Of Bass Vol.5. @kontakt_6tem\n→ Sam 16 janv · Edition - Estérel Arena · Estérel Arena, Saint-Raphaël · 17h00 · 25,2 €\n\nTu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cotedazur #soireecotedazur #hardtechno #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (Platurne – New Year Techno Blast) : la relecture est au statut 'source_illisible' (aucun fait vérifiable sur la billetterie). De plus, le style '(Techno)' et la mention 'techno' sont ajoutés dans la légende alors que le champ styles_sur_la_fiche est vide et non confirmé par la source. ; Soirée 4 (Format Boiler 360° NYE 2027) : le style '(Hard techno)' et la mention 'hard techno' sont avancés dans la légende alors que le champ styles_sur_la_fiche est vide et non confirmé par la source. ; Soirée 5 (Nouvel An : Je Dis Techno + After) : le style '(Techno)' est mentionné entre parenthèses dans la légende alors qu'aucun style n'est renseigné dans le champ styles_sur_la_fiche. ; Promesse globale du post : le post annonce une sélection de soirées techno ('variante techno', 'Soirées techno à Cannes, Nice et Saint-Raphaël'), mais les fiches n'ont aucun style validé dans styles_sur_la_fiche, et certaines soirées comme L'Heure Rouge ne correspondent pas à la promesse 'Ça tape fort'.",
+  "le": "2026-12-20T11:17:49.877Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (Platurne – New Year Techno Blast) : la relecture est au statut 'source_illisible' (aucun fait vérifiable sur la billetterie). De plus, le style '(Techno)' et la mention 'techno' sont ajoutés dans la légende alors que le champ styles_sur_la_fiche est vide et non confirmé par la source.",
+    "Soirée 4 (Format Boiler 360° NYE 2027) : le style '(Hard techno)' et la mention 'hard techno' sont avancés dans la légende alors que le champ styles_sur_la_fiche est vide et non confirmé par la source.",
+    "Soirée 5 (Nouvel An : Je Dis Techno + After) : le style '(Techno)' est mentionné entre parenthèses dans la légende alors qu'aucun style n'est renseigné dans le champ styles_sur_la_fiche.",
+    "Promesse globale du post : le post annonce une sélection de soirées techno ('variante techno', 'Soirées techno à Cannes, Nice et Saint-Raphaël'), mais les fiches n'ont aucun style validé dans styles_sur_la_fiche, et certaines soirées comme L'Heure Rouge ne correspondent pas à la promesse 'Ça tape fort'."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Plusieurs faits écrits dans la légende n'apparaissent pas sur les fiches des soirées : des mentions explicites de styles musicaux comme Techno et Hard techno ont été ajoutées entre parenthèses pour les soirées Platurne, Format Boiler et Nouvel An Je Dis Techno alors que le champ styles_sur_la_fiche est totalement vide. De plus, la soirée Platurne fait l'objet d'un statut source_illisible bloquant la vérification des informations, et la promesse Ça tape fort est contredite par l'inclusion d'une soirée feutrée en palace avec tenue exigée.",
+   "corrections": [
+    "Supprimer les mentions de genres musicaux ajoutées entre parenthèses (Techno, Hard techno) tant que ces styles ne figurent pas explicitement dans les champs validés de la fiche.",
+    "Retirer la soirée Platurne – New Year Techno Blast tant que sa source sur Shotgun demeure illisible et non vérifiée par la relecture.",
+    "Retirer la soirée L’Heure Rouge à l'Anantara Plaza de cette sélection pour respecter la promesse éditoriale Ça tape fort et préserver la cohérence avec les musiques dures.",
+    "Recentrer l'intitulé et la temporalité du post sur le réveillon du Nouvel An, qui représente l'écrasante majorité de la sélection, ou compléter la période jusqu'au 16 janvier avec des dates dûment renseignées."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef refuse le post en raison d'infractions bloquantes aux règles fondamentales : la soirée Platurne présente une source illisible rendant ses données invérifiables, des styles musicaux non confirmés ont été inventés dans le texte, et l'inclusion d'une soirée feutrée en palace cinq étoiles trahit la promesse d'une sélection annoncée comme musiques dures.",
+   "corrections": [
+    "Retirer la soirée Platurne tant que sa source sur Shotgun demeure illisible et non validée par la relecture.",
+    "Supprimer les ajouts de styles entre parenthèses dans la légende qui n'apparaissent pas sur les fiches des soirées.",
+    "Retirer la soirée L'Heure Rouge à l'Anantara Plaza pour préserver la promesse éditoriale et la crédibilité de Teufy auprès des amateurs de techno.",
+    "Recadrer la sélection et le titre autour du réveillon du 31 décembre pour maximiser l'urgence et l'engagement du public."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des règles de données : la soirée Platurne est classée source_illisible par Ines et aucun style n'est validé sur les fiches, pourtant le robot colle des mentions Techno et Hard techno dans le texte.",
+     "Biais éditorial incohérent : sur sept dates, cinq concernent uniquement le 31 décembre. Vendre une sélection jusqu'au 16 janvier alors que 70 % du post est un guide de réveillon crée une promesse bancale qui plombe les enregistrements.",
+     "Grand écart de positionnement destructeur : mixer un réveillon feutré en palace à l'Anantara avec du frapcore, de la hard techno en hangar et des sound systems tekno sans trier par ambiance va perdre les 25-30 ans."
+    ],
+    "risque": "Tromper la communauté avec des infos techniques non validées par la relecture et ruiner la performance d'un créneau techno pourtant porteur en noyant le choix du 31 décembre dans une temporalité trop large.",
+    "amelioration": "Éliminer d'office l'événement à source illisible, requalifier immédiatement ce post en top 100 % dédié au réveillon techno du 31 décembre pour déclencher des partages de groupe, et garder l'Estérel Arena pour un carrousel de reprise en janvier."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée Platurne à Gare Croisette a un statut de relecture source_illisible sur tous les points critiques, ce qui enfreint directement la règle de vérification absolue des données.",
+     "Cinq soirées sur sept se déroulent le soir du 31 décembre : packager cela sous une promesse tiède allant jusqu au 16 janvier casse l urgence du réveillon et dilue l impact auprès de la cible.",
+     "Les mentions de genre entre parenthèses comme Techno et Hard techno sont greffées dans la légende alors que le champ styles_sur_la_fiche est vide pour l ensemble des événements."
+    ],
+    "risque": "Passer pour un média amateur en diffusant des informations non vérifiées issues d une source illisible, tout en enregistrant un taux d engagement médiocre à cause d un carrousel fourre-tout sans focus clair.",
+    "amelioration": "Supprimer l événement non validé, resserrer le sujet sur un format exclusivement dédié au réveillon techno du 31 décembre, et faire apparaître les véritables affiches officielles sans extrapoler les styles musicaux non renseignés."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des sources compromise : la soirée Platurne est classée source illisible par la relecture et aucune fiche ne possède de styles validés, violant la règle stricte interdisant d'inventer des genres musicaux non sourcés.",
+     "Temporalité confuse pour l'acquisition : mélanger cinq soirées du Nouvel An avec des dates isolées jusqu'au 16 janvier nuit à la clarté et dilue l'urgence de réservation propre au 31 décembre.",
+     "Potentiel de conversion et de partage sous-exploité sur une sélection tekno et hard music qui mériterait une mécanique d'acquisition plus agressive."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public averti en diffusant des horaires ou des programmations non vérifiés sur des événements underground complexes.",
+    "amelioration": "Faire revérifier les liens sources par l'équipe, scinder le post pour consacrer un carrousel net au 31 décembre et négocier deux places à faire gagner sur l'Estérel Arena avec un concours pour exploser les partages."
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree a Gare Croisette est marquee source illisible par la cheffe de relecture, ce qui enfreint directement nos regles de verification des donnees avant publication.",
+     "L'Heure Rouge a l'Anantara Plaza est une soiree chic afro house et house en palace avec tenue correcte exigee, ce qui casse totalement la promesse d'un guide intitule Ca tape fort oriente musiques dures.",
+     "La selection globale sur la tekno et la hard techno repond a une vraie attente et le format incontournables techno a deja prouve son potentiel d'engagement avec 33 partages debut decembre, il faut donc sauver le post plutot que le jeter."
+    ],
+    "risque": "Perdre toute credibilite aupres de la communaute techno et raves locales en envoyant des amateurs de gros son dans un palace cinq etoiles a tenue correcte exigee, tout en risquant de diffuser des informations erronees sur le reveillon a Cannes.",
+    "amelioration": "Retirer L'Heure Rouge pour garder une ligne directrice 100 % percutante, valider manuellement les informations de la soiree Platurne a Cannes sur Shotgun avant diffusion, et ajouter un appel a identifier son binome de teuf pour booster les partages."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Faute éliminatoire sur les données : la première soirée Platurne à Gare Croisette est classée source illisible sur l'ensemble des critères par la cheffe de relecture, la publier violerait directement la règle de fiabilité absolue de Teufy.",
+     "Grand écart curatorial indéfendable : caser une soirée d'hôtel cinq étoiles à l'Anantara Plaza avec tenue correcte exigée et afro house au milieu d'un carrousel hard techno, hangar et soundsystem 15 kW décrédibilise totalement la promesse auprès des puristes.",
+     "Structure temporelle bancale : empiler cinq soirées pour le seul 31 décembre puis étirer artificiellement jusqu'au 16 janvier donne un post fourre-tout qui rate à la fois le pic d'engagement du réveillon et la visibilité des événements de rentrée."
+    ],
+    "risque": "Perdre toute autorité auprès du public techno local exigeant en envoyant des ravers dans un palace feutré, tout en risquant de diffuser des horaires et tarifs faux sur un événement non validé.",
+    "amelioration": "Sortir Platurne et Anantara, resserrer la sélection sur un format clash ou top 5 spécial réveillon underground pour le 31 décembre, puis programmer un carrousel dédié à la rentrée musiques dures début janvier avec l'Estérel Arena en tête d'affiche."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation des regles de validation : la soiree Platurne est classee en source_illisible par la cheffe de relecture, et l'ensemble des soirees presente un champ styles_sur_la_fiche vide alors que la legende leur attribue arbitrairement les mentions Techno et Hard techno.",
+     "Desequilibre structurel du carrousel : 5 des 7 soirees ont lieu le 31 decembre, ce qui rend la promesse du 31 decembre au 16 janvier trompeuse et dilue l'impact par rapport au potentiel demontre par le post techno du 4 decembre (1349 de portee et 33 partages).",
+     "Incoherence de positionnement musical : placer un evenement feutre en palace comme L'Heure Rouge au milieu d'affiches hard techno, frapcore et soundsystems 15 kW casse la segmentation de l'audience cible."
+    ],
+    "risque": "Perte de credibilite technique et baisse de retention sur le compte a cause d'informations non certifiees et d'une incoherence flagrante de curation musicale.",
+    "amelioration": "Supprimer Platurne dont la source est illisible, retirer L'Heure Rouge hors-cible, synchroniser les styles officiels sur les fiches valides et recentrer l'axe editorial sur un special Nouvel An underground pour capitaliser sur les partages."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree Platurne est classee en source illisible par la relecture d'Ines, ce qui enfreint la regle absolue de Teufy sur la fiabilite des donnees : on ne publie rien sans validation des horaires et des tarifs.",
+     "La promesse temporelle est desequilibree : regrouper cinq soirees le 31 decembre puis seulement deux sur deux semaines cree un creux enorme au lieu de frapper fort avec un vrai focus special reveillon ultra lisible.",
+     "Sur le plan visuel, la variante techno tend vers des fonds sombres et froids qui plombent la grille. Pour rivaliser avec la DA de Shotgun ou Boiler Room, la couverture doit integrer nos accents creme et corail et mettre en avant les vraies affiches plutot qu'une esthetique terne et anonyme."
+    ],
+    "risque": "Perdre la confiance des utilisateurs avec des donnees non verifiees sur Platurne et casser l'attractivite de notre grille Instagram aupres des 15 000 jeunes cibles a cause d'une couverture trop obscure et triste.",
+    "amelioration": "Verifier et valider la fiche de Platurne avant publication, puis retravailler la couverture avec du contraste, la palette corail et creme et les vraies affiches d'artistes pour donner une vraie envie de clubbing percutante."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5.8,
+    "verdict": "corriger",
+    "arguments": [
+     "Le carrousel techno est notre meilleur format d'acquisition : l'édition du 4 décembre a généré 1349 de portée et 33 partages, ce qui surperforme largement tous nos autres posts récents.",
+     "Le traitement visuel du thème hard techno risque de basculer dans le piège de la grille toute noire et terne, en contradiction directe avec la charte Teufy (fonds crème, accents corail, photos de foule vibrantes et lisibilité immédiate).",
+     "Rigueur des données insuffisante : les styles musicaux sont affichés entre parenthèses dans la légende alors qu'ils sont vides sur les fiches d'origine, et la soirée Platurne est marquée comme source illisible par la relecture."
+    ],
+    "risque": "Plomber le taux d'enregistrement et de clic avec une couverture trop sombre qui ternit l'harmonie de la grille Instagram, tout en risquant des retours négatifs sur des styles non vérifiés sur les fiches sources.",
+    "amelioration": "Retravailler la couverture avec un visuel de foule énergique sous des jeux de lumière contrastés, intégrer les repères visuels corail et crème de Teufy, et faire valider la source de la soirée Platurne avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur veut sauver le post pour capitaliser sur les chiffres de debut decembre, mais envoyer notre audience raves dans un palace cinq etoiles a l'Anantara ou relayer une fiche classee illisible par Ines ruinerait notre credibilite communautaire des le 1er janvier.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "yanis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux rappelle a juste titre l'enorme traction du format techno, mais diluer cinq soirees du Nouvel An dans un titre qui s'etire jusqu'au 16 janvier tue completement le sentiment d'urgence et le potentiel viral aupres des jeunes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur met en avant le volume de partages du creneau techno, mais en acquisition, pousser des fiches sans genres verifies et avec une source illisible sur Platurne sabote directement le taux de clic vers l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-dupuis",
+    "repond_a": "karim-torres",
+    "argument": "Karim a parfaitement raison sur l'incoherence fatale d'Anantara et le statut bloque de Platurne : si la relecture ne valide rien a Gare Croisette et qu'on melange palace et hard techno, je rejoins le constat, c'est irrecuperable en l'etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur voulait proteger le potentiel du creneau, mais la regle de Teufy est limpide : une donnee illisible et une programmation qui envoie des amateurs de son lourd dans un hotel de luxe constituent deux fautes eliminatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "malik-meziane",
+    "argument": "Malik propose d'eclaircir la DA, mais le probleme de fond reste la structure des donnees : les styles musicaux sont absents des fiches sources et le 31 decembre vampirise 70 pour cent de la selection sous un faux titre generaliste.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "karim-torres",
+    "argument": "Karim pointe exactement le vrai risque pour notre image : au-dela du piege d'une grille trop sombre, diffuser un tarif et des horaires non verifies sur Cannes penaliserait definitivement notre contrat de confiance avec le public.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin a raison sur les fondations techniques : malgre la tentation de reproduire notre carton de decembre, on ne peut pas batir une belle maquette sur des styles inventes et une source classee illisible par la relecture.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "ilyes-sow",
+    "yanis-bouzid",
+    "ethan-conti",
+    "arthur-dupuis",
+    "karim-torres",
+    "valentin-esposito"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Ça tape fort du 31 décembre au 16 janvier",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau. - Soirées techno à Nice pour le réveillon du 31 décembre → Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 € Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice → Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno · Altherax Music, Nice · 22h00 · 11 € Scène centrale 360 degrés et hard techno dans un hangar à Nice. → Jeu 31 déc · Nouvel An : Je Dis Techno + After · Le Kosma, Nice · 23h00 · 12,99 € @kosma.liveclub Tu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com #TeufyParty #cotedazur #soireecotedazur #hardtechno #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre : promesse non tenue sur la période. Le titre annonce des soirées du 31 décembre au 16 janvier, mais la légende ne détaille que le réveillon du 31 décembre. ; Soirée Format Boiler 360° NYE 2027 (Altherax Music) : le style « hard techno » est mentionné dans le texte descriptif de la légende alors que le champ styles_sur_la_fiche est vide. ; Soirée NEW YEAR'S EVE: SKENO / K-NET (L'Antre) : l'étiquette « underground » et la catégorisation « techno » dans la légende ne figurent pas dans le champ styles_sur_la_fiche.",
+  "le": "2026-12-20T11:17:49.877Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre : promesse non tenue sur la période. Le titre annonce des soirées du 31 décembre au 16 janvier, mais la légende ne détaille que le réveillon du 31 décembre.",
+    "Soirée Format Boiler 360° NYE 2027 (Altherax Music) : le style « hard techno » est mentionné dans le texte descriptif de la légende alors que le champ styles_sur_la_fiche est vide.",
+    "Soirée NEW YEAR'S EVE: SKENO / K-NET (L'Antre) : l'étiquette « underground » et la catégorisation « techno » dans la légende ne figurent pas dans le champ styles_sur_la_fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue et des faits non documentés apparaissent dans le texte. Le titre annonce une couverture jusqu'au 16 janvier alors que la légende ne traite que du 31 décembre. De plus, la qualification underground attribuée au réveillon de L'Antre n'est pas présente dans sa fiche descriptive.",
+   "corrections": [
+    "Ajuster le titre pour le restreindre au réveillon du 31 décembre ou intégrer explicitement dans la légende les soirées des 8 et 16 janvier annoncées dans la sélection.",
+    "Supprimer le terme underground de la description de la soirée à L'Antre, cette mention n'existant pas sur la fiche source."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé le post et plusieurs critères bloquants interdisent sa mise en ligne. Le titre annonce des soirées jusqu'au 16 janvier alors que la légende n'en détaille aucune après le 31 décembre, ce qui trahit la promesse faite au public. De plus, des termes non vérifiés ou absents des fiches ont été intégrés dans le texte (comme le qualificatif underground pour L'Antre), et la soirée Platurne reste classée en source illisible par la cheffe de relecture.",
+   "corrections": [
+    "Ajuster le titre pour cibler exclusivement le réveillon du 31 décembre, ou intégrer les événements des 8 et 16 janvier dans le corps de la légende.",
+    "Supprimer le terme underground de la description de la soirée à L'Antre pour respecter scrupuleusement la fiche source.",
+    "Retirer la soirée Platurne de la sélection tant que sa source sur Shotgun n'a pas été validée par la relecture.",
+    "Supprimer toute mention de style musical qui n'est pas explicitement confirmée dans les données de la fiche."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des règles de données : la soirée Platurne est classée source_illisible par Ines et aucun style n'est validé sur les fiches, pourtant le robot colle des mentions Techno et Hard techno dans le texte.",
+     "Biais éditorial incohérent : sur sept dates, cinq concernent uniquement le 31 décembre. Vendre une sélection jusqu'au 16 janvier alors que 70 % du post est un guide de réveillon crée une promesse bancale qui plombe les enregistrements.",
+     "Grand écart de positionnement destructeur : mixer un réveillon feutré en palace à l'Anantara avec du frapcore, de la hard techno en hangar et des sound systems tekno sans trier par ambiance va perdre les 25-30 ans."
+    ],
+    "risque": "Tromper la communauté avec des infos techniques non validées par la relecture et ruiner la performance d'un créneau techno pourtant porteur en noyant le choix du 31 décembre dans une temporalité trop large.",
+    "amelioration": "Éliminer d'office l'événement à source illisible, requalifier immédiatement ce post en top 100 % dédié au réveillon techno du 31 décembre pour déclencher des partages de groupe, et garder l'Estérel Arena pour un carrousel de reprise en janvier."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée Platurne à Gare Croisette a un statut de relecture source_illisible sur tous les points critiques, ce qui enfreint directement la règle de vérification absolue des données.",
+     "Cinq soirées sur sept se déroulent le soir du 31 décembre : packager cela sous une promesse tiède allant jusqu au 16 janvier casse l urgence du réveillon et dilue l impact auprès de la cible.",
+     "Les mentions de genre entre parenthèses comme Techno et Hard techno sont greffées dans la légende alors que le champ styles_sur_la_fiche est vide pour l ensemble des événements."
+    ],
+    "risque": "Passer pour un média amateur en diffusant des informations non vérifiées issues d une source illisible, tout en enregistrant un taux d engagement médiocre à cause d un carrousel fourre-tout sans focus clair.",
+    "amelioration": "Supprimer l événement non validé, resserrer le sujet sur un format exclusivement dédié au réveillon techno du 31 décembre, et faire apparaître les véritables affiches officielles sans extrapoler les styles musicaux non renseignés."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des sources compromise : la soirée Platurne est classée source illisible par la relecture et aucune fiche ne possède de styles validés, violant la règle stricte interdisant d'inventer des genres musicaux non sourcés.",
+     "Temporalité confuse pour l'acquisition : mélanger cinq soirées du Nouvel An avec des dates isolées jusqu'au 16 janvier nuit à la clarté et dilue l'urgence de réservation propre au 31 décembre.",
+     "Potentiel de conversion et de partage sous-exploité sur une sélection tekno et hard music qui mériterait une mécanique d'acquisition plus agressive."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public averti en diffusant des horaires ou des programmations non vérifiés sur des événements underground complexes.",
+    "amelioration": "Faire revérifier les liens sources par l'équipe, scinder le post pour consacrer un carrousel net au 31 décembre et négocier deux places à faire gagner sur l'Estérel Arena avec un concours pour exploser les partages."
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree a Gare Croisette est marquee source illisible par la cheffe de relecture, ce qui enfreint directement nos regles de verification des donnees avant publication.",
+     "L'Heure Rouge a l'Anantara Plaza est une soiree chic afro house et house en palace avec tenue correcte exigee, ce qui casse totalement la promesse d'un guide intitule Ca tape fort oriente musiques dures.",
+     "La selection globale sur la tekno et la hard techno repond a une vraie attente et le format incontournables techno a deja prouve son potentiel d'engagement avec 33 partages debut decembre, il faut donc sauver le post plutot que le jeter."
+    ],
+    "risque": "Perdre toute credibilite aupres de la communaute techno et raves locales en envoyant des amateurs de gros son dans un palace cinq etoiles a tenue correcte exigee, tout en risquant de diffuser des informations erronees sur le reveillon a Cannes.",
+    "amelioration": "Retirer L'Heure Rouge pour garder une ligne directrice 100 % percutante, valider manuellement les informations de la soiree Platurne a Cannes sur Shotgun avant diffusion, et ajouter un appel a identifier son binome de teuf pour booster les partages."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Faute éliminatoire sur les données : la première soirée Platurne à Gare Croisette est classée source illisible sur l'ensemble des critères par la cheffe de relecture, la publier violerait directement la règle de fiabilité absolue de Teufy.",
+     "Grand écart curatorial indéfendable : caser une soirée d'hôtel cinq étoiles à l'Anantara Plaza avec tenue correcte exigée et afro house au milieu d'un carrousel hard techno, hangar et soundsystem 15 kW décrédibilise totalement la promesse auprès des puristes.",
+     "Structure temporelle bancale : empiler cinq soirées pour le seul 31 décembre puis étirer artificiellement jusqu'au 16 janvier donne un post fourre-tout qui rate à la fois le pic d'engagement du réveillon et la visibilité des événements de rentrée."
+    ],
+    "risque": "Perdre toute autorité auprès du public techno local exigeant en envoyant des ravers dans un palace feutré, tout en risquant de diffuser des horaires et tarifs faux sur un événement non validé.",
+    "amelioration": "Sortir Platurne et Anantara, resserrer la sélection sur un format clash ou top 5 spécial réveillon underground pour le 31 décembre, puis programmer un carrousel dédié à la rentrée musiques dures début janvier avec l'Estérel Arena en tête d'affiche."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation des regles de validation : la soiree Platurne est classee en source_illisible par la cheffe de relecture, et l'ensemble des soirees presente un champ styles_sur_la_fiche vide alors que la legende leur attribue arbitrairement les mentions Techno et Hard techno.",
+     "Desequilibre structurel du carrousel : 5 des 7 soirees ont lieu le 31 decembre, ce qui rend la promesse du 31 decembre au 16 janvier trompeuse et dilue l'impact par rapport au potentiel demontre par le post techno du 4 decembre (1349 de portee et 33 partages).",
+     "Incoherence de positionnement musical : placer un evenement feutre en palace comme L'Heure Rouge au milieu d'affiches hard techno, frapcore et soundsystems 15 kW casse la segmentation de l'audience cible."
+    ],
+    "risque": "Perte de credibilite technique et baisse de retention sur le compte a cause d'informations non certifiees et d'une incoherence flagrante de curation musicale.",
+    "amelioration": "Supprimer Platurne dont la source est illisible, retirer L'Heure Rouge hors-cible, synchroniser les styles officiels sur les fiches valides et recentrer l'axe editorial sur un special Nouvel An underground pour capitaliser sur les partages."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree Platurne est classee en source illisible par la relecture d'Ines, ce qui enfreint la regle absolue de Teufy sur la fiabilite des donnees : on ne publie rien sans validation des horaires et des tarifs.",
+     "La promesse temporelle est desequilibree : regrouper cinq soirees le 31 decembre puis seulement deux sur deux semaines cree un creux enorme au lieu de frapper fort avec un vrai focus special reveillon ultra lisible.",
+     "Sur le plan visuel, la variante techno tend vers des fonds sombres et froids qui plombent la grille. Pour rivaliser avec la DA de Shotgun ou Boiler Room, la couverture doit integrer nos accents creme et corail et mettre en avant les vraies affiches plutot qu'une esthetique terne et anonyme."
+    ],
+    "risque": "Perdre la confiance des utilisateurs avec des donnees non verifiees sur Platurne et casser l'attractivite de notre grille Instagram aupres des 15 000 jeunes cibles a cause d'une couverture trop obscure et triste.",
+    "amelioration": "Verifier et valider la fiche de Platurne avant publication, puis retravailler la couverture avec du contraste, la palette corail et creme et les vraies affiches d'artistes pour donner une vraie envie de clubbing percutante."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5.8,
+    "verdict": "corriger",
+    "arguments": [
+     "Le carrousel techno est notre meilleur format d'acquisition : l'édition du 4 décembre a généré 1349 de portée et 33 partages, ce qui surperforme largement tous nos autres posts récents.",
+     "Le traitement visuel du thème hard techno risque de basculer dans le piège de la grille toute noire et terne, en contradiction directe avec la charte Teufy (fonds crème, accents corail, photos de foule vibrantes et lisibilité immédiate).",
+     "Rigueur des données insuffisante : les styles musicaux sont affichés entre parenthèses dans la légende alors qu'ils sont vides sur les fiches d'origine, et la soirée Platurne est marquée comme source illisible par la relecture."
+    ],
+    "risque": "Plomber le taux d'enregistrement et de clic avec une couverture trop sombre qui ternit l'harmonie de la grille Instagram, tout en risquant des retours négatifs sur des styles non vérifiés sur les fiches sources.",
+    "amelioration": "Retravailler la couverture avec un visuel de foule énergique sous des jeux de lumière contrastés, intégrer les repères visuels corail et crème de Teufy, et faire valider la source de la soirée Platurne avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur veut sauver le post pour capitaliser sur les chiffres de debut decembre, mais envoyer notre audience raves dans un palace cinq etoiles a l'Anantara ou relayer une fiche classee illisible par Ines ruinerait notre credibilite communautaire des le 1er janvier.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "yanis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux rappelle a juste titre l'enorme traction du format techno, mais diluer cinq soirees du Nouvel An dans un titre qui s'etire jusqu'au 16 janvier tue completement le sentiment d'urgence et le potentiel viral aupres des jeunes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur met en avant le volume de partages du creneau techno, mais en acquisition, pousser des fiches sans genres verifies et avec une source illisible sur Platurne sabote directement le taux de clic vers l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-dupuis",
+    "repond_a": "karim-torres",
+    "argument": "Karim a parfaitement raison sur l'incoherence fatale d'Anantara et le statut bloque de Platurne : si la relecture ne valide rien a Gare Croisette et qu'on melange palace et hard techno, je rejoins le constat, c'est irrecuperable en l'etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur voulait proteger le potentiel du creneau, mais la regle de Teufy est limpide : une donnee illisible et une programmation qui envoie des amateurs de son lourd dans un hotel de luxe constituent deux fautes eliminatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "malik-meziane",
+    "argument": "Malik propose d'eclaircir la DA, mais le probleme de fond reste la structure des donnees : les styles musicaux sont absents des fiches sources et le 31 decembre vampirise 70 pour cent de la selection sous un faux titre generaliste.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "karim-torres",
+    "argument": "Karim pointe exactement le vrai risque pour notre image : au-dela du piege d'une grille trop sombre, diffuser un tarif et des horaires non verifies sur Cannes penaliserait definitivement notre contrat de confiance avec le public.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin a raison sur les fondations techniques : malgre la tentation de reproduire notre carton de decembre, on ne peut pas batir une belle maquette sur des styles inventes et une source classee illisible par la relecture.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "lea-laurent",
+    "noah-sow",
+    "thomas-laurent",
+    "valentin-renard",
+    "manon-barbier",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Ça tape fort du 31 décembre au 16 janvier",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Réveillon du 31 décembre 2026. Basses lourdes, lever du jour. Les soirées techno à Nice pour le réveillon du 31 décembre, à envoyer à celui qui reste jusqu'au dernier morceau. - Soirées techno à Nice pour le réveillon du 31 décembre → Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 € Réveillon à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice → Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno · Altherax Music, Nice · 22h00 · 11 € Scène centrale 360 degrés dans un hangar à Nice. → Jeu 31 déc · Nouvel An : Je Dis Techno + After · Le Kosma, Nice · 23h00 · 12,99 € @kosma.liveclub Tu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com #TeufyParty #cotedazur #soireecotedazur #hardtechno #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre : la promesse sur la période n'est pas tenue. Le titre annonce des soirées du 31 décembre au 16 janvier, alors que la légende ne présente que le réveillon du 31 décembre et ignore les événements ultérieurs. ; Style musical : la légende affirme qu'il s'agit de soirées techno, or le champ styles_sur_la_fiche est vide pour toutes les soirées mentionnées (NEW YEAR'S EVE: SKENO / K-NET, Format Boiler 360° et Nouvel An : Je Dis Techno). Aucun style absent de la fiche ne doit être affirmé.",
+  "le": "2026-12-20T11:17:49.877Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre : la promesse sur la période n'est pas tenue. Le titre annonce des soirées du 31 décembre au 16 janvier, alors que la légende ne présente que le réveillon du 31 décembre et ignore les événements ultérieurs.",
+    "Style musical : la légende affirme qu'il s'agit de soirées techno, or le champ styles_sur_la_fiche est vide pour toutes les soirées mentionnées (NEW YEAR'S EVE: SKENO / K-NET, Format Boiler 360° et Nouvel An : Je Dis Techno). Aucun style absent de la fiche ne doit être affirmé."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue et la rigueur sur les styles musicaux n'est pas respectée. Le titre annonce une sélection s'étendant du 31 décembre au 16 janvier, tandis que la légende restreint intégralement son propos au réveillon du 31 décembre en ignorant les dates ultérieures. De plus, la légende affirme qu'il s'agit de soirées techno alors que le champ des styles musicaux est vide sur les fiches des soirées mentionnées.",
+   "corrections": [
+    "Ajuster le titre pour l'aligner sur le contenu réel de la légende (par exemple cibler uniquement le réveillon du 31 décembre), ou intégrer dans le texte de la légende les soirées du 8 et du 16 janvier.",
+    "Retirer l'affirmation catégorique du genre techno dans les accroches de la légende tant que ce style n'est pas formellement renseigné dans le champ styles_sur_la_fiche des événements concernés."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus formel de la redaction en chef et echec de la verification des faits. La promesse du titre annonce une periode du 31 decembre au 16 janvier alors que la legende se limite exclusivement au reveillon du 31 decembre. De plus, la legende affirme le style techno alors que le champ styles_sur_la_fiche est vide pour les soirees presentees, violant la regle stricte de Teufy sur les donnees non sourcees.",
+   "corrections": [
+    "Harmoniser le titre et la legende : soit restreindre le titre au reveillon du 31 decembre a Nice, soit integrer explicitement dans le corps de la legende les dates des 8 et 16 janvier.",
+    "Supprimer toute mention de style musical non present dans le champ styles_sur_la_fiche, ou mettre a jour les fiches avec les sources verifiees avant publication.",
+    "Retirer definitivement de la selection la soiree Platurne a Gare Croisette tant que son statut de relecture reste marque comme source_illisible."
+   ]
+  },
+  "avis": [
+   {
+    "id": "ilyes-sow",
+    "nom": "Ilyes Sow",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des règles de données : la soirée Platurne est classée source_illisible par Ines et aucun style n'est validé sur les fiches, pourtant le robot colle des mentions Techno et Hard techno dans le texte.",
+     "Biais éditorial incohérent : sur sept dates, cinq concernent uniquement le 31 décembre. Vendre une sélection jusqu'au 16 janvier alors que 70 % du post est un guide de réveillon crée une promesse bancale qui plombe les enregistrements.",
+     "Grand écart de positionnement destructeur : mixer un réveillon feutré en palace à l'Anantara avec du frapcore, de la hard techno en hangar et des sound systems tekno sans trier par ambiance va perdre les 25-30 ans."
+    ],
+    "risque": "Tromper la communauté avec des infos techniques non validées par la relecture et ruiner la performance d'un créneau techno pourtant porteur en noyant le choix du 31 décembre dans une temporalité trop large.",
+    "amelioration": "Éliminer d'office l'événement à source illisible, requalifier immédiatement ce post en top 100 % dédié au réveillon techno du 31 décembre pour déclencher des partages de groupe, et garder l'Estérel Arena pour un carrousel de reprise en janvier."
+   },
+   {
+    "id": "yanis-bouzid",
+    "nom": "Yanis Bouzid",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée Platurne à Gare Croisette a un statut de relecture source_illisible sur tous les points critiques, ce qui enfreint directement la règle de vérification absolue des données.",
+     "Cinq soirées sur sept se déroulent le soir du 31 décembre : packager cela sous une promesse tiède allant jusqu au 16 janvier casse l urgence du réveillon et dilue l impact auprès de la cible.",
+     "Les mentions de genre entre parenthèses comme Techno et Hard techno sont greffées dans la légende alors que le champ styles_sur_la_fiche est vide pour l ensemble des événements."
+    ],
+    "risque": "Passer pour un média amateur en diffusant des informations non vérifiées issues d une source illisible, tout en enregistrant un taux d engagement médiocre à cause d un carrousel fourre-tout sans focus clair.",
+    "amelioration": "Supprimer l événement non validé, resserrer le sujet sur un format exclusivement dédié au réveillon techno du 31 décembre, et faire apparaître les véritables affiches officielles sans extrapoler les styles musicaux non renseignés."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des sources compromise : la soirée Platurne est classée source illisible par la relecture et aucune fiche ne possède de styles validés, violant la règle stricte interdisant d'inventer des genres musicaux non sourcés.",
+     "Temporalité confuse pour l'acquisition : mélanger cinq soirées du Nouvel An avec des dates isolées jusqu'au 16 janvier nuit à la clarté et dilue l'urgence de réservation propre au 31 décembre.",
+     "Potentiel de conversion et de partage sous-exploité sur une sélection tekno et hard music qui mériterait une mécanique d'acquisition plus agressive."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public averti en diffusant des horaires ou des programmations non vérifiés sur des événements underground complexes.",
+    "amelioration": "Faire revérifier les liens sources par l'équipe, scinder le post pour consacrer un carrousel net au 31 décembre et négocier deux places à faire gagner sur l'Estérel Arena avec un concours pour exploser les partages."
+   },
+   {
+    "id": "arthur-dupuis",
+    "nom": "Arthur Dupuis",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree a Gare Croisette est marquee source illisible par la cheffe de relecture, ce qui enfreint directement nos regles de verification des donnees avant publication.",
+     "L'Heure Rouge a l'Anantara Plaza est une soiree chic afro house et house en palace avec tenue correcte exigee, ce qui casse totalement la promesse d'un guide intitule Ca tape fort oriente musiques dures.",
+     "La selection globale sur la tekno et la hard techno repond a une vraie attente et le format incontournables techno a deja prouve son potentiel d'engagement avec 33 partages debut decembre, il faut donc sauver le post plutot que le jeter."
+    ],
+    "risque": "Perdre toute credibilite aupres de la communaute techno et raves locales en envoyant des amateurs de gros son dans un palace cinq etoiles a tenue correcte exigee, tout en risquant de diffuser des informations erronees sur le reveillon a Cannes.",
+    "amelioration": "Retirer L'Heure Rouge pour garder une ligne directrice 100 % percutante, valider manuellement les informations de la soiree Platurne a Cannes sur Shotgun avant diffusion, et ajouter un appel a identifier son binome de teuf pour booster les partages."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Faute éliminatoire sur les données : la première soirée Platurne à Gare Croisette est classée source illisible sur l'ensemble des critères par la cheffe de relecture, la publier violerait directement la règle de fiabilité absolue de Teufy.",
+     "Grand écart curatorial indéfendable : caser une soirée d'hôtel cinq étoiles à l'Anantara Plaza avec tenue correcte exigée et afro house au milieu d'un carrousel hard techno, hangar et soundsystem 15 kW décrédibilise totalement la promesse auprès des puristes.",
+     "Structure temporelle bancale : empiler cinq soirées pour le seul 31 décembre puis étirer artificiellement jusqu'au 16 janvier donne un post fourre-tout qui rate à la fois le pic d'engagement du réveillon et la visibilité des événements de rentrée."
+    ],
+    "risque": "Perdre toute autorité auprès du public techno local exigeant en envoyant des ravers dans un palace feutré, tout en risquant de diffuser des horaires et tarifs faux sur un événement non validé.",
+    "amelioration": "Sortir Platurne et Anantara, resserrer la sélection sur un format clash ou top 5 spécial réveillon underground pour le 31 décembre, puis programmer un carrousel dédié à la rentrée musiques dures début janvier avec l'Estérel Arena en tête d'affiche."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation des regles de validation : la soiree Platurne est classee en source_illisible par la cheffe de relecture, et l'ensemble des soirees presente un champ styles_sur_la_fiche vide alors que la legende leur attribue arbitrairement les mentions Techno et Hard techno.",
+     "Desequilibre structurel du carrousel : 5 des 7 soirees ont lieu le 31 decembre, ce qui rend la promesse du 31 decembre au 16 janvier trompeuse et dilue l'impact par rapport au potentiel demontre par le post techno du 4 decembre (1349 de portee et 33 partages).",
+     "Incoherence de positionnement musical : placer un evenement feutre en palace comme L'Heure Rouge au milieu d'affiches hard techno, frapcore et soundsystems 15 kW casse la segmentation de l'audience cible."
+    ],
+    "risque": "Perte de credibilite technique et baisse de retention sur le compte a cause d'informations non certifiees et d'une incoherence flagrante de curation musicale.",
+    "amelioration": "Supprimer Platurne dont la source est illisible, retirer L'Heure Rouge hors-cible, synchroniser les styles officiels sur les fiches valides et recentrer l'axe editorial sur un special Nouvel An underground pour capitaliser sur les partages."
+   },
+   {
+    "id": "malik-meziane",
+    "nom": "Malik Meziane",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La premiere soiree Platurne est classee en source illisible par la relecture d'Ines, ce qui enfreint la regle absolue de Teufy sur la fiabilite des donnees : on ne publie rien sans validation des horaires et des tarifs.",
+     "La promesse temporelle est desequilibree : regrouper cinq soirees le 31 decembre puis seulement deux sur deux semaines cree un creux enorme au lieu de frapper fort avec un vrai focus special reveillon ultra lisible.",
+     "Sur le plan visuel, la variante techno tend vers des fonds sombres et froids qui plombent la grille. Pour rivaliser avec la DA de Shotgun ou Boiler Room, la couverture doit integrer nos accents creme et corail et mettre en avant les vraies affiches plutot qu'une esthetique terne et anonyme."
+    ],
+    "risque": "Perdre la confiance des utilisateurs avec des donnees non verifiees sur Platurne et casser l'attractivite de notre grille Instagram aupres des 15 000 jeunes cibles a cause d'une couverture trop obscure et triste.",
+    "amelioration": "Verifier et valider la fiche de Platurne avant publication, puis retravailler la couverture avec du contraste, la palette corail et creme et les vraies affiches d'artistes pour donner une vraie envie de clubbing percutante."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5.8,
+    "verdict": "corriger",
+    "arguments": [
+     "Le carrousel techno est notre meilleur format d'acquisition : l'édition du 4 décembre a généré 1349 de portée et 33 partages, ce qui surperforme largement tous nos autres posts récents.",
+     "Le traitement visuel du thème hard techno risque de basculer dans le piège de la grille toute noire et terne, en contradiction directe avec la charte Teufy (fonds crème, accents corail, photos de foule vibrantes et lisibilité immédiate).",
+     "Rigueur des données insuffisante : les styles musicaux sont affichés entre parenthèses dans la légende alors qu'ils sont vides sur les fiches d'origine, et la soirée Platurne est marquée comme source illisible par la relecture."
+    ],
+    "risque": "Plomber le taux d'enregistrement et de clic avec une couverture trop sombre qui ternit l'harmonie de la grille Instagram, tout en risquant des retours négatifs sur des styles non vérifiés sur les fiches sources.",
+    "amelioration": "Retravailler la couverture avec un visuel de foule énergique sous des jeux de lumière contrastés, intégrer les repères visuels corail et crème de Teufy, et faire valider la source de la soirée Platurne avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "ilyes-sow",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur veut sauver le post pour capitaliser sur les chiffres de debut decembre, mais envoyer notre audience raves dans un palace cinq etoiles a l'Anantara ou relayer une fiche classee illisible par Ines ruinerait notre credibilite communautaire des le 1er janvier.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "yanis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux rappelle a juste titre l'enorme traction du format techno, mais diluer cinq soirees du Nouvel An dans un titre qui s'etire jusqu'au 16 janvier tue completement le sentiment d'urgence et le potentiel viral aupres des jeunes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur met en avant le volume de partages du creneau techno, mais en acquisition, pousser des fiches sans genres verifies et avec une source illisible sur Platurne sabote directement le taux de clic vers l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-dupuis",
+    "repond_a": "karim-torres",
+    "argument": "Karim a parfaitement raison sur l'incoherence fatale d'Anantara et le statut bloque de Platurne : si la relecture ne valide rien a Gare Croisette et qu'on melange palace et hard techno, je rejoins le constat, c'est irrecuperable en l'etat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "arthur-dupuis",
+    "argument": "Arthur voulait proteger le potentiel du creneau, mais la regle de Teufy est limpide : une donnee illisible et une programmation qui envoie des amateurs de son lourd dans un hotel de luxe constituent deux fautes eliminatoires.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "malik-meziane",
+    "argument": "Malik propose d'eclaircir la DA, mais le probleme de fond reste la structure des donnees : les styles musicaux sont absents des fiches sources et le 31 decembre vampirise 70 pour cent de la selection sous un faux titre generaliste.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-meziane",
+    "repond_a": "karim-torres",
+    "argument": "Karim pointe exactement le vrai risque pour notre image : au-dela du piege d'une grille trop sombre, diffuser un tarif et des horaires non verifies sur Cannes penaliserait definitivement notre contrat de confiance avec le public.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin a raison sur les fondations techniques : malgre la tentation de reproduire notre carton de decembre, on ne peut pas batir une belle maquette sur des styles inventes et une source classee illisible par la relecture.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "arthur-amrani",
+    "mehdi-saidi",
+    "ayoub-blanc",
+    "adam-ricci",
+    "nassim-brun",
+    "jade-fontaine"
+   ]
+  }
+ }
+]

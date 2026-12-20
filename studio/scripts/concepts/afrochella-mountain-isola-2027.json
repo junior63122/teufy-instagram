@@ -1,0 +1,186 @@
+{
+  "id": "afrochella-mountain-isola-2027",
+  "concept": "reelflash",
+  "type": "explicatif",
+  "rubrique": "Actu nuit",
+  "titre": "Afrochella Mountain à Isola 2000",
+  "titre_couverture": "Un festival afro sur la neige d'[Isola] ?",
+  "cree": "2026-12-20T10:14:57.647Z",
+  "source": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+  "voix": {
+    "voice_id": "3Tp5mYhT9wrfnry9pzvV",
+    "nom": "Hugo",
+    "modele": "eleven_v3",
+    "stabilite": 0,
+    "style": 0.85,
+    "vitesse": 1.2
+  },
+  "musique": {
+    "src": "musique/odd-beats.mp3",
+    "volume": 0.42,
+    "ducking": 0.3
+  },
+  "queue": 1.6,
+  "whooshEntreScenes": false,
+  "scenes": [
+    {
+      "id": "s1",
+      "texte": "[shocked] Un festival AFRO sur la neige d'Isola ?",
+      "sons": [
+        {
+          "son": "impact",
+          "mot": "afro",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "texte": "[excited] Afrochella Mountain débarque à DEUX mille mètres d'altitude !",
+      "sons": [
+        {
+          "son": "basse",
+          "mot": "debarque",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "texte": "[curious] Oublie les plages, cet hiver tout le monde monte.",
+      "sons": [
+        {
+          "son": "message",
+          "mot": "monte",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "texte": "[excited] Amapiano, shatta et gros sons entre deux descentes.",
+      "sons": [
+        {
+          "son": "pop",
+          "mot": "shatta",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "texte": "[surprised] Pas de voiture ? Des NAVETTES partent direct de Nice !",
+      "sons": [
+        {
+          "son": "tampon",
+          "mot": "navettes",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "texte": "[laughs] Les packs tout compris partent déjà à toute vitesse.",
+      "sons": [
+        {
+          "son": "caisse",
+          "mot": "packs",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "texte": "[whispers] Tu danses à Isola ? Abonne-toi pour les actus !",
+      "sons": [
+        {
+          "son": "pop",
+          "mot": "abonne",
+          "volume": 0.6
+        }
+      ]
+    }
+  ],
+  "extra": {
+    "plans": [
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s1.jpg",
+        "gros": [
+          {
+            "mot": "afro",
+            "texte": "[AFRO] sur les pistes",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s2.jpg",
+        "gros": [
+          {
+            "mot": "deux",
+            "texte": "2000 [MÈTRES]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s3.jpg",
+        "gros": [],
+        "objet": {
+          "type": "notif",
+          "mot": "monte",
+          "titre": "Le groupe WhatsApp",
+          "texte": "On prend les pass pour Isola ?"
+        },
+        "sombre": 0.4
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s4.jpg",
+        "gros": [
+          {
+            "mot": "shatta",
+            "texte": "Shatta [SUR LA NEIGE]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s5.jpg",
+        "gros": [
+          {
+            "mot": "navettes",
+            "texte": "Navettes [DEPUIS NICE]",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s6.jpg",
+        "gros": [],
+        "objet": {
+          "type": "jauge",
+          "mot": "packs",
+          "motFin": "vitesse",
+          "libelle": "Pass Isola 2000"
+        },
+        "sombre": 0.4
+      },
+      {
+        "photo": "decors/reel-afrochella-mountain-isola-2027/s7.jpg",
+        "gros": [
+          {
+            "mot": "abonne",
+            "texte": "Abonne-toi [À TEUFY]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      }
+    ]
+  },
+  "legende": "L'afrobeat et le shatta débarquent en haut des pistes 🏔️🔥\n\nAfrochella Mountain Edition 2027 s’installe à Isola 2000 avec navettes directes au départ de Nice et formules packagées.\n\nFini d'attendre l'été pour danser dehors : cette fois, c’est grosse ambiance sur la neige à 2 000 mètres d'altitude.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur"
+}

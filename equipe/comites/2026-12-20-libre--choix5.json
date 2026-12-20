@@ -1,0 +1,462 @@
+[
+ {
+  "post": {
+   "id": "libre--choix5",
+   "titre": "Ça tape fort du 31 décembre au 16 janvier",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau. - Soirées du réveillon du 31 décembre à Nice → Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 € Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice → Jeu 31 déc · L’Heure Rouge · Anantara Plaza Nice Hotel · 21h00 · 15 € Un réveillon intimiste sous lumières rouges dans un palace niçois. → Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno · Altherax Music, Nice · 22h00 · 11 € Scène centrale 360 degrés dans un hangar à Nice. → Jeu 31 déc · Nouvel An : Je Dis Techno + After · Le Kosma, Nice · 23h00 · 12,99 € @kosma.liveclub Tu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com #TeufyParty #cotedazur #soireecotedazur #hardtechno #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Promesse du titre non tenue sur la période : le titre annonce des soirées du 31 décembre au 16 janvier, alors que le texte de la légende ne traite exclusivement que du réveillon du 31 décembre à Nice, omettant les soirées du 8 et du 16 janvier. ; Style musical non sourcé : mention du style #hardtechno en mot-dièse alors que le champ styles_sur_la_fiche est vide pour toutes les soirées présentées.",
+  "le": "2026-12-20T11:29:02.881Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Promesse du titre non tenue sur la période : le titre annonce des soirées du 31 décembre au 16 janvier, alors que le texte de la légende ne traite exclusivement que du réveillon du 31 décembre à Nice, omettant les soirées du 8 et du 16 janvier.",
+    "Style musical non sourcé : mention du style #hardtechno en mot-dièse alors que le champ styles_sur_la_fiche est vide pour toutes les soirées présentées."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue et la règle d'or sur les styles musicaux est enfreinte. Le titre annonce une sélection jusqu'au 16 janvier alors que la légende s'arrête brutalement au réveillon du 31 décembre, ignorant les dates de janvier. De plus, le hashtag #hardtechno et la qualification du carrousel affirment un genre musical alors que le champ styles_sur_la_fiche est strictement vide pour l'ensemble des événements.",
+   "corrections": [
+    "Ajuster le titre pour cibler exclusivement le réveillon du 31 décembre à Nice, ou intégrer les événements du 8 et du 16 janvier dans le corps de la légende pour respecter la promesse de période.",
+    "Supprimer le hashtag #hardtechno de la légende tant que ce genre musical n'est pas formellement renseigné et validé dans le champ styles_sur_la_fiche des événements concernés.",
+    "Retirer la soirée Platurne dont la source est marquée comme illisible lors de la relecture afin de garantir une fiabilité totale des données publiées."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a formellement refuse ce post et plusieurs regles cardinales sont bafouees : la promesse du titre sur la periode n'est pas tenue (titre allant jusqu'au 16 janvier alors que la legende s'arrete au 31 decembre), des styles musicaux non renseignes sur la fiche source sont affirmes (mot-diese #hardtechno alors que styles_sur_la_fiche est vide), et la premiere soiree comporte une source classee illisible par la relecture.",
+   "corrections": [
+    "Ajuster le titre pour couvrir uniquement le reveillon du 31 decembre ou integrer le detail des soirees des 8 et 16 janvier dans le corps de la legende pour tenir la promesse editoriale.",
+    "Supprimer le mot-diese #hardtechno et ne pas affirmer de styles musicaux absents du champ styles_sur_la_fiche.",
+    "Retirer du carrousel la soiree Platurne a Gare Croisette tant que son statut de relecture est marque comme source illisible."
+   ]
+  },
+  "avis": [
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 1.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le robot ignore purement et simplement les retours precedents : la promesse du titre qui annonce des soirees jusqu au 16 janvier n est absolument pas tenue dans le corps du texte, qui s arrete brutalement au 31 decembre.",
+     "La fiche numero 1 est formellement classee en source illisible par la relecture d Ines et figure toujours dans le carrousel au lieu d etre ejectee.",
+     "Aucun style musical n est valide dans le champ officiel styles sur la fiche sur l ensemble des evenements, violant directement la charte qui interdit d affirmer un genre absent de la base."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre cœur de cible en publiant une promesse temporelle non tenue et des donnees non verifiees, ce qui tuerait net les enregistrements et les partages.",
+    "amelioration": "Recadrer immediatement le carrousel en top 5 exclusif Reveillon Techno 100 pour cent Nice le 31 decembre, supprimer les fiches non relues ou illisibles, et completer d abord les champs styles sur la base avant d envoyer la publication."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est absolument pas tenue : annoncer une sélection allant du 31 décembre au 16 janvier alors que la légende ne traite exclusivement que du réveillon du 31 décembre crée une rupture immédiate pour les étudiants qui cherchent à s'organiser sur le mois complet.",
+     "La règle stricte sur les styles musicaux est violée : le champ styles_sur_la_fiche est rigoureusement vide sur chaque événement sélectionné, ce qui nous interdit formellement de caler du hardtechno en hashtag ou de vendre une sélection techno sans validation préalable des fiches.",
+     "Le robot récidive en ignorant l'intégralité des corrections du tour précédent : l'événement Platurne classé en source illisible est toujours conservé dans le lot et les dates de janvier sont toujours zappées du texte, ce qui échoue lamentablement au test des 15 000 personnes en termes de rigueur éditoriale."
+    ],
+    "risque": "Perdre la confiance des étudiants et des collectifs locaux en livrant un carrousel mensonger qui promet deux semaines de teuf mais s'arrête au Nouvel An, ruinant nos partages en boucle sur Instagram et notre crédibilité face à des plateformes comme Shotgun.",
+    "amelioration": "Requalifier immédiatement ce contenu en top ultra ciblé Réveillon underground à Nice dès 5 euros en ne gardant que les soirées vérifiées du 31 décembre, faire valider les styles dans les fiches sources, et reprogrammer la teuf de Kontakt 6tem et le format XXL à l'Estérel Arena dans un carrousel tekno de rentrée en janvier."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas respectee : annoncer une periode allant jusqu'au 16 janvier alors que la legende s'arrete net au 31 decembre decevra l'audience et plombera nos enregistrements.",
+     "Infraction directe aux regles de Teufy sur les genres musicaux : le champ styles_sur_la_fiche est totalement vide pour l'ensemble des soirees, interdisant de labelliser ce post en variante techno ou d'utiliser le hashtag hardtechno.",
+     "La selection contient toujours la soiree Platurne a Gare Croisette classee en source_illisible par la cheffe de relecture, ce qui expose l'application a relayer des informations fausses."
+    ],
+    "risque": "Perdre la confiance des 15 000 clubbers cibles en publiant un guide incoherant qui promet janvier mais ne delivre que le 31 decembre, tout en degradant l'image pro de Teufy face a Shotgun ou Dice.",
+    "amelioration": "Resserrer le titre et la legende sur un top 100 % reveillon du 31 decembre a Nice, supprimer l'evenement illisible Platurne et faire valider formellement la mention techno dans les fiches sources avant d'utiliser cette etiquette."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas tenue : le titre annonce une sélection du 31 décembre au 16 janvier, mais la légende s'arrête net au réveillon niçois en zappant totalement les dates du 8 et du 16 janvier.",
+     "Le premier événement de la sélection présente un statut de relecture marqué comme source illisible, ce qui viole frontalement la règle de fiabilité absolue des sources.",
+     "Violation systématique de la règle sur les styles musicaux : le champ styles_sur_la_fiche est vide pour l'ensemble des soirées, alors que le texte et les hashtags assènent techno et hard techno sans validation préalable."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public averti et des organisateurs locaux en publiant des informations non vérifiées et un carrousel mensonger par rapport à son titre.",
+    "amelioration": "Transformer ce post en un véritable top 5 exclusif dédié au réveillon techno du 31 décembre, supprimer l'événement à source illisible, et faire valider formellement le champ styles_sur_la_fiche par l'équipe de relecture avant toute mise en ligne."
+   },
+   {
+    "id": "clara-cohen",
+    "nom": "Clara Cohen",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est absolument pas tenue : le titre annonce des soirees jusqu'au 16 janvier alors que le corps du texte s'arrete net au 31 decembre a Nice, ignorant completement les evenements de janvier.",
+     "Le champ des styles sur la fiche est strictement vide pour chaque soiree, ce qui enfreint la regle editoriale interdisant d'affirmer un genre musical non valide en amont.",
+     "La soiree Platurne a Cannes, explicitement declaree avec une source illisible par la cheffe de relecture, figure toujours dans les donnees du carrousel au lieu d'etre retiree."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre public cible avec un titre trompeur et relayer des donnees non verifiees qui entachent l'image professionnelle de Teufy.",
+    "amelioration": "Recadrer le post a 100 % sur le reveillon du 31 decembre a Nice avec un titre adapte, purger definitivement la fiche illisible et faire renseigner le champ styles_sur_la_fiche avant publication."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Rupture flagrante du contrat de lecture : le titre annonce une sélection du 31 décembre au 16 janvier, mais la légende abandonne purement et simplement les soirées des 8 et 16 janvier pour ne traiter que le réveillon niçois.",
+     "Violation stricte de la règle des styles musicaux : le champ styles_sur_la_fiche est désespérément vide pour tous les événements, rendant l'étiquetage techno et le hashtag hardtechno totalement non conformes aux données vérifiées.",
+     "Recyclage d'erreurs déjà signalées : intégrer sept événements dont une fiche marquée source_illisible par la cheffe de relecture sans avoir assaini la base de données décrédibilise l'ensemble du carrousel."
+    ],
+    "risque": "Perte de crédibilité immédiate auprès du public 25-30 ans exigeant et dégradation de l'image de marque : promettre un calendrier sur deux semaines pour ne délivrer qu'un réveillon localisé passe pour du contenu bâclé digne d'un compte amateur.",
+    "amelioration": "Purger l'événement source_illisible, restreindre le post à un format carré et percutant intitulé 'Le réveillon du 31 décembre à Nice', et renseigner formellement les styles musicaux dans les fiches sources avant d'y coller l'étiquette techno."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le grand écart entre le titre et la légende est inadmissible : annoncer une sélection jusqu'au 16 janvier pour finalement s'arrêter au 31 décembre dans le texte prend notre audience pour des imbéciles.",
+     "La rigueur sur les sources est bafouée : l'événement Platurne est classé 'source illisible' par la relecture et figure encore dans le lot, pendant que tous les champs de styles musicaux restent désespérément vides.",
+     "La promesse visuelle d'un carrousel de 9 slides techno sans DA calibrée court droit au carnage sombre et terne, à l'opposé de la lumière, des vraies affiches contrastées et des tons crème et corail imposés par notre grille."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes ciblés en publiant des informations non vérifiées et une sélection bancale qui ressemble à un brouillon bâclé.",
+    "amelioration": "Éjecter définitivement la date illisible de Platurne, recentrer ce carrousel à 100 % sur le réveillon du 31 décembre à Nice avec des affiches lisibles et lumineuses, et faire sourcer les styles musicaux avant d'écrire la moindre ligne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Divergence flagrante entre la promesse et le contenu : le titre annonce une sélection jusqu'au 16 janvier, mais la légende abandonne les dates de janvier pour ne détailler que le 31 décembre. Ce manque de rigueur pénalise directement nos partages et enregistrements, alors que la techno est notre plus gros levier d'engagement avec 33 partages constatés sur le format de début décembre.",
+     "Non-respect des règles de vérification : la soirée Platurne à Cannes est maintenue alors que sa fiche est estampillée source illisible par la relecture, et le terme techno est martelé partout alors que le champ styles_sur_la_fiche est désespérément vide pour l'ensemble des événements.",
+     "Direction artistique et impact dans la grille : un carrousel techno ne doit pas signifier visuels noirs, ternes et froids qui éteignent le compte. Notre charte impose du crème, du corail et des visuels vivants avec de vraies affiches ou des photos de foule pour réussir le test des 15 000 personnes et donner immédiatement envie de sortir."
+    ],
+    "risque": "Perdre la confiance de notre audience cible avec un carrousel trompeur et illisible qui dégraderait notre taux de conversion teufyparty.com et donnerait une image amateur face à des références comme Shotgun ou Dice.",
+    "amelioration": "Resserrer le titre et la légende exclusivement sur le réveillon du 31 décembre à Nice, éjecter la date Platurne non validée, et habiller la couverture avec notre palette corail/crème et une vraie photo d'ambiance de foule énergique pour dynamiser le flux."
+   }
+  ],
+  "debat": [
+   {
+    "id": "victor-meziane",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu proposes de corriger mais le robot a deja ignore exactement les memes consignes au tour precedent. Garder une soiree classee source illisible et balancer un titre qui court jusqu au 16 janvier sans une ligne dans le texte sur janvier, ce n est plus un ajustement, c est un defaut structurel. On ne peut pas bricoler a ce stade.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "victor-meziane",
+    "argument": "Je rejoins Victor a cent pour cent. Pour notre communaute d etudiants qui planifie son reveillon, se prendre un titre mensonger sur la periode avec des styles non verifies dans les fiches detruirait net le reflexe de partage en story et d envoi en DM.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le potentiel d engagement de la techno, mais le risque d image est trop lourd. Afficher Teufy a cote d acteurs comme Shotgun avec une fiche formellement rejetee par notre cheffe de relecture degrade directement notre autorite de marque.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "victor-meziane",
+    "argument": "Victor a mis le doigt dessus : laisser passer un evenement avec une source illisible a Cannes et un champ musical vide alors que les collectifs locaux lisent chaque virgule, c est se griller aupres des orgas underground de Nice et Cannes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-cohen",
+    "repond_a": "solene-aubert",
+    "argument": "Solene decrit parfaitement le probleme de voix : le contrat moral avec le lecteur est brise des la premiere ligne. Si le titre promet jusqu au 16 janvier, ne parler que du 31 decembre sonne comme un copier-coller sans relecture editoriale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "margaux-mendy",
+    "argument": "Vouloir corriger en boucle un post qui recidive sur ses erreurs est une prise de risque inutile. Quand la source est illisible et que les styles officiels sont absents, le risque de retour de flamme en commentaire est immediat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux souleve le bon point sur la DA qui risque d etre trop sombre, mais tant que les fiches sources et le decoupage du carrousel ne sont pas assainis, aucune balance de creme et de corail ne sauvera ce post aux yeux des 15 000 jeunes cibles.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "victor-meziane",
+    "argument": "Tu as raison Victor, l entetement a conserver la fiche illisible de Platurne et l absence totale de janvier dans la legende prouvent que le post doit etre stoppe net plutot que rustine a la va-vite. Je m aligne sur le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "victor-meziane",
+    "solene-aubert",
+    "sabrina-colombo",
+    "nour-caron",
+    "clara-cohen",
+    "mia-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix5",
+   "titre": "Ça tape fort du 31 décembre au 16 janvier",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Soirées du réveillon du 31 décembre à Nice. Basses lourdes, lever du jour. Les soirées sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau. → Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 € Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice → Jeu 31 déc · L’Heure Rouge · Anantara Plaza Nice Hotel · 21h00 · 15 € Un réveillon intimiste sous lumières rouges dans un palace niçois. → Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno · Altherax Music, Nice · 22h00 · 11 € Scène centrale 360 degrés dans un hangar à Nice. → Jeu 31 déc · Nouvel An : Je Dis Techno + After · Le Kosma, Nice · 23h00 · 12,99 € @kosma.liveclub Tu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com #TeufyParty #cotedazur #soireecotedazur #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Promesse du titre non tenue sur la période : le titre annonce des soirées du 31 décembre au 16 janvier, or la légende se limite exclusivement au réveillon du 31 décembre à Nice et n'intègre pas les dates du 8 et du 16 janvier. ; Présence dans la sélection de la soirée Platurne – New Year Techno Blast dont la source est marquée comme illisible lors de la relecture, avec l'ensemble des verdicts invalidés.",
+  "le": "2026-12-20T11:29:02.881Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Promesse du titre non tenue sur la période : le titre annonce des soirées du 31 décembre au 16 janvier, or la légende se limite exclusivement au réveillon du 31 décembre à Nice et n'intègre pas les dates du 8 et du 16 janvier.",
+    "Présence dans la sélection de la soirée Platurne – New Year Techno Blast dont la source est marquée comme illisible lors de la relecture, avec l'ensemble des verdicts invalidés."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue et contredit directement le corps du texte : le titre annonce une programmation du 31 décembre au 16 janvier alors que la légende annonce et détaille uniquement le réveillon du 31 décembre à Nice, en omettant les dates de janvier. De plus, le carrousel conserve la soirée Platurne dont la source a été invalidée lors de la relecture.",
+   "corrections": [
+    "Harmoniser le titre et la légende : restreindre le titre au réveillon du 31 décembre à Nice, ou intégrer les événements du 8 et du 16 janvier dans le texte de la légende pour respecter la période annoncée.",
+    "Retirer la soirée Platurne du carrousel tant que sa source d'origine demeure illisible et non validée par la relecture."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus formel de la redaction en chef et non-respect des regles editoriales de base : le titre promet une selection jusqu au 16 janvier alors que la legende se limite uniquement au 31 decembre a Nice, et la soiree Platurne est maintenue dans la selection malgre une source declaree illisible par la relecture.",
+   "corrections": [
+    "Ajuster le titre pour cibler strictement le reveillon du 31 decembre a Nice, ou integrer le descriptif des soirees des 8 et 16 janvier dans le corps du texte pour honorer la promesse temporelle.",
+    "Supprimer la soiree Platurne de la selection tant que sa fiche source reste illisible et invalidee par la relecture.",
+    "Renseigner et verifier prealablement les styles musicaux dans les fiches sources avant d affirmer les genres dans la legende et les variantes."
+   ]
+  },
+  "avis": [
+   {
+    "id": "victor-meziane",
+    "nom": "Victor Meziane",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 1.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le robot ignore purement et simplement les retours precedents : la promesse du titre qui annonce des soirees jusqu au 16 janvier n est absolument pas tenue dans le corps du texte, qui s arrete brutalement au 31 decembre.",
+     "La fiche numero 1 est formellement classee en source illisible par la relecture d Ines et figure toujours dans le carrousel au lieu d etre ejectee.",
+     "Aucun style musical n est valide dans le champ officiel styles sur la fiche sur l ensemble des evenements, violant directement la charte qui interdit d affirmer un genre absent de la base."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre cœur de cible en publiant une promesse temporelle non tenue et des donnees non verifiees, ce qui tuerait net les enregistrements et les partages.",
+    "amelioration": "Recadrer immediatement le carrousel en top 5 exclusif Reveillon Techno 100 pour cent Nice le 31 decembre, supprimer les fiches non relues ou illisibles, et completer d abord les champs styles sur la base avant d envoyer la publication."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est absolument pas tenue : annoncer une sélection allant du 31 décembre au 16 janvier alors que la légende ne traite exclusivement que du réveillon du 31 décembre crée une rupture immédiate pour les étudiants qui cherchent à s'organiser sur le mois complet.",
+     "La règle stricte sur les styles musicaux est violée : le champ styles_sur_la_fiche est rigoureusement vide sur chaque événement sélectionné, ce qui nous interdit formellement de caler du hardtechno en hashtag ou de vendre une sélection techno sans validation préalable des fiches.",
+     "Le robot récidive en ignorant l'intégralité des corrections du tour précédent : l'événement Platurne classé en source illisible est toujours conservé dans le lot et les dates de janvier sont toujours zappées du texte, ce qui échoue lamentablement au test des 15 000 personnes en termes de rigueur éditoriale."
+    ],
+    "risque": "Perdre la confiance des étudiants et des collectifs locaux en livrant un carrousel mensonger qui promet deux semaines de teuf mais s'arrête au Nouvel An, ruinant nos partages en boucle sur Instagram et notre crédibilité face à des plateformes comme Shotgun.",
+    "amelioration": "Requalifier immédiatement ce contenu en top ultra ciblé Réveillon underground à Nice dès 5 euros en ne gardant que les soirées vérifiées du 31 décembre, faire valider les styles dans les fiches sources, et reprogrammer la teuf de Kontakt 6tem et le format XXL à l'Estérel Arena dans un carrousel tekno de rentrée en janvier."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas respectee : annoncer une periode allant jusqu'au 16 janvier alors que la legende s'arrete net au 31 decembre decevra l'audience et plombera nos enregistrements.",
+     "Infraction directe aux regles de Teufy sur les genres musicaux : le champ styles_sur_la_fiche est totalement vide pour l'ensemble des soirees, interdisant de labelliser ce post en variante techno ou d'utiliser le hashtag hardtechno.",
+     "La selection contient toujours la soiree Platurne a Gare Croisette classee en source_illisible par la cheffe de relecture, ce qui expose l'application a relayer des informations fausses."
+    ],
+    "risque": "Perdre la confiance des 15 000 clubbers cibles en publiant un guide incoherant qui promet janvier mais ne delivre que le 31 decembre, tout en degradant l'image pro de Teufy face a Shotgun ou Dice.",
+    "amelioration": "Resserrer le titre et la legende sur un top 100 % reveillon du 31 decembre a Nice, supprimer l'evenement illisible Platurne et faire valider formellement la mention techno dans les fiches sources avant d'utiliser cette etiquette."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas tenue : le titre annonce une sélection du 31 décembre au 16 janvier, mais la légende s'arrête net au réveillon niçois en zappant totalement les dates du 8 et du 16 janvier.",
+     "Le premier événement de la sélection présente un statut de relecture marqué comme source illisible, ce qui viole frontalement la règle de fiabilité absolue des sources.",
+     "Violation systématique de la règle sur les styles musicaux : le champ styles_sur_la_fiche est vide pour l'ensemble des soirées, alors que le texte et les hashtags assènent techno et hard techno sans validation préalable."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public averti et des organisateurs locaux en publiant des informations non vérifiées et un carrousel mensonger par rapport à son titre.",
+    "amelioration": "Transformer ce post en un véritable top 5 exclusif dédié au réveillon techno du 31 décembre, supprimer l'événement à source illisible, et faire valider formellement le champ styles_sur_la_fiche par l'équipe de relecture avant toute mise en ligne."
+   },
+   {
+    "id": "clara-cohen",
+    "nom": "Clara Cohen",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est absolument pas tenue : le titre annonce des soirees jusqu'au 16 janvier alors que le corps du texte s'arrete net au 31 decembre a Nice, ignorant completement les evenements de janvier.",
+     "Le champ des styles sur la fiche est strictement vide pour chaque soiree, ce qui enfreint la regle editoriale interdisant d'affirmer un genre musical non valide en amont.",
+     "La soiree Platurne a Cannes, explicitement declaree avec une source illisible par la cheffe de relecture, figure toujours dans les donnees du carrousel au lieu d'etre retiree."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre public cible avec un titre trompeur et relayer des donnees non verifiees qui entachent l'image professionnelle de Teufy.",
+    "amelioration": "Recadrer le post a 100 % sur le reveillon du 31 decembre a Nice avec un titre adapte, purger definitivement la fiche illisible et faire renseigner le champ styles_sur_la_fiche avant publication."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Rupture flagrante du contrat de lecture : le titre annonce une sélection du 31 décembre au 16 janvier, mais la légende abandonne purement et simplement les soirées des 8 et 16 janvier pour ne traiter que le réveillon niçois.",
+     "Violation stricte de la règle des styles musicaux : le champ styles_sur_la_fiche est désespérément vide pour tous les événements, rendant l'étiquetage techno et le hashtag hardtechno totalement non conformes aux données vérifiées.",
+     "Recyclage d'erreurs déjà signalées : intégrer sept événements dont une fiche marquée source_illisible par la cheffe de relecture sans avoir assaini la base de données décrédibilise l'ensemble du carrousel."
+    ],
+    "risque": "Perte de crédibilité immédiate auprès du public 25-30 ans exigeant et dégradation de l'image de marque : promettre un calendrier sur deux semaines pour ne délivrer qu'un réveillon localisé passe pour du contenu bâclé digne d'un compte amateur.",
+    "amelioration": "Purger l'événement source_illisible, restreindre le post à un format carré et percutant intitulé 'Le réveillon du 31 décembre à Nice', et renseigner formellement les styles musicaux dans les fiches sources avant d'y coller l'étiquette techno."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le grand écart entre le titre et la légende est inadmissible : annoncer une sélection jusqu'au 16 janvier pour finalement s'arrêter au 31 décembre dans le texte prend notre audience pour des imbéciles.",
+     "La rigueur sur les sources est bafouée : l'événement Platurne est classé 'source illisible' par la relecture et figure encore dans le lot, pendant que tous les champs de styles musicaux restent désespérément vides.",
+     "La promesse visuelle d'un carrousel de 9 slides techno sans DA calibrée court droit au carnage sombre et terne, à l'opposé de la lumière, des vraies affiches contrastées et des tons crème et corail imposés par notre grille."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes ciblés en publiant des informations non vérifiées et une sélection bancale qui ressemble à un brouillon bâclé.",
+    "amelioration": "Éjecter définitivement la date illisible de Platurne, recentrer ce carrousel à 100 % sur le réveillon du 31 décembre à Nice avec des affiches lisibles et lumineuses, et faire sourcer les styles musicaux avant d'écrire la moindre ligne."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Divergence flagrante entre la promesse et le contenu : le titre annonce une sélection jusqu'au 16 janvier, mais la légende abandonne les dates de janvier pour ne détailler que le 31 décembre. Ce manque de rigueur pénalise directement nos partages et enregistrements, alors que la techno est notre plus gros levier d'engagement avec 33 partages constatés sur le format de début décembre.",
+     "Non-respect des règles de vérification : la soirée Platurne à Cannes est maintenue alors que sa fiche est estampillée source illisible par la relecture, et le terme techno est martelé partout alors que le champ styles_sur_la_fiche est désespérément vide pour l'ensemble des événements.",
+     "Direction artistique et impact dans la grille : un carrousel techno ne doit pas signifier visuels noirs, ternes et froids qui éteignent le compte. Notre charte impose du crème, du corail et des visuels vivants avec de vraies affiches ou des photos de foule pour réussir le test des 15 000 personnes et donner immédiatement envie de sortir."
+    ],
+    "risque": "Perdre la confiance de notre audience cible avec un carrousel trompeur et illisible qui dégraderait notre taux de conversion teufyparty.com et donnerait une image amateur face à des références comme Shotgun ou Dice.",
+    "amelioration": "Resserrer le titre et la légende exclusivement sur le réveillon du 31 décembre à Nice, éjecter la date Platurne non validée, et habiller la couverture avec notre palette corail/crème et une vraie photo d'ambiance de foule énergique pour dynamiser le flux."
+   }
+  ],
+  "debat": [
+   {
+    "id": "victor-meziane",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu proposes de corriger mais le robot a deja ignore exactement les memes consignes au tour precedent. Garder une soiree classee source illisible et balancer un titre qui court jusqu au 16 janvier sans une ligne dans le texte sur janvier, ce n est plus un ajustement, c est un defaut structurel. On ne peut pas bricoler a ce stade.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "victor-meziane",
+    "argument": "Je rejoins Victor a cent pour cent. Pour notre communaute d etudiants qui planifie son reveillon, se prendre un titre mensonger sur la periode avec des styles non verifies dans les fiches detruirait net le reflexe de partage en story et d envoi en DM.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le potentiel d engagement de la techno, mais le risque d image est trop lourd. Afficher Teufy a cote d acteurs comme Shotgun avec une fiche formellement rejetee par notre cheffe de relecture degrade directement notre autorite de marque.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "victor-meziane",
+    "argument": "Victor a mis le doigt dessus : laisser passer un evenement avec une source illisible a Cannes et un champ musical vide alors que les collectifs locaux lisent chaque virgule, c est se griller aupres des orgas underground de Nice et Cannes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-cohen",
+    "repond_a": "solene-aubert",
+    "argument": "Solene decrit parfaitement le probleme de voix : le contrat moral avec le lecteur est brise des la premiere ligne. Si le titre promet jusqu au 16 janvier, ne parler que du 31 decembre sonne comme un copier-coller sans relecture editoriale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "margaux-mendy",
+    "argument": "Vouloir corriger en boucle un post qui recidive sur ses erreurs est une prise de risque inutile. Quand la source est illisible et que les styles officiels sont absents, le risque de retour de flamme en commentaire est immediat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux souleve le bon point sur la DA qui risque d etre trop sombre, mais tant que les fiches sources et le decoupage du carrousel ne sont pas assainis, aucune balance de creme et de corail ne sauvera ce post aux yeux des 15 000 jeunes cibles.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "victor-meziane",
+    "argument": "Tu as raison Victor, l entetement a conserver la fiche illisible de Platurne et l absence totale de janvier dans la legende prouvent que le post doit etre stoppe net plutot que rustine a la va-vite. Je m aligne sur le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "salome-lemoine",
+    "leila-chaouch",
+    "laura-santos",
+    "louna-pereira",
+    "clara-belkacem",
+    "nina-amrani"
+   ]
+  }
+ }
+]

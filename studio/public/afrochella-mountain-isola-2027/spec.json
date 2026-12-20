@@ -1,0 +1,613 @@
+{
+ "id": "afrochella-mountain-isola-2027",
+ "concept": "reelflash",
+ "fps": 30,
+ "duree": 23.12,
+ "mots": [
+  {
+   "w": "Un",
+   "scene": 0,
+   "start": 0.069,
+   "end": 0.08
+  },
+  {
+   "w": "festival",
+   "scene": 0,
+   "start": 0.142,
+   "end": 0.64
+  },
+  {
+   "w": "AFRO",
+   "scene": 0,
+   "start": 0.773,
+   "end": 1.2
+  },
+  {
+   "w": "sur",
+   "scene": 0,
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "w": "la",
+   "scene": 0,
+   "start": 1.467,
+   "end": 1.52
+  },
+  {
+   "w": "neige",
+   "scene": 0,
+   "start": 1.6,
+   "end": 1.92
+  },
+  {
+   "w": "d'Isola",
+   "scene": 0,
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "w": "?",
+   "scene": 0,
+   "start": 2.44,
+   "end": 2.56
+  },
+  {
+   "w": "Afrochella",
+   "scene": 1,
+   "start": 2.896,
+   "end": 3.28
+  },
+  {
+   "w": "Mountain",
+   "scene": 1,
+   "start": 3.351,
+   "end": 3.92
+  },
+  {
+   "w": "débarque",
+   "scene": 1,
+   "start": 4.053,
+   "end": 4.56
+  },
+  {
+   "w": "à",
+   "scene": 1,
+   "start": 4.68,
+   "end": 4.8
+  },
+  {
+   "w": "DEUX",
+   "scene": 1,
+   "start": 4.827,
+   "end": 4.96
+  },
+  {
+   "w": "mille",
+   "scene": 1,
+   "start": 5,
+   "end": 5.12
+  },
+  {
+   "w": "mètres",
+   "scene": 1,
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "w": "d'altitude",
+   "scene": 1,
+   "start": 5.48,
+   "end": 6.08
+  },
+  {
+   "w": "!",
+   "scene": 1,
+   "start": 6.2,
+   "end": 6.32
+  },
+  {
+   "w": "Oublie",
+   "scene": 2,
+   "start": 6.392,
+   "end": 6.56
+  },
+  {
+   "w": "les",
+   "scene": 2,
+   "start": 6.6,
+   "end": 6.72
+  },
+  {
+   "w": "plages,",
+   "scene": 2,
+   "start": 6.773,
+   "end": 7.28
+  },
+  {
+   "w": "cet",
+   "scene": 2,
+   "start": 7.34,
+   "end": 7.52
+  },
+  {
+   "w": "hiver",
+   "scene": 2,
+   "start": 7.56,
+   "end": 7.92
+  },
+  {
+   "w": "tout",
+   "scene": 2,
+   "start": 7.968,
+   "end": 8.16
+  },
+  {
+   "w": "le",
+   "scene": 2,
+   "start": 8.187,
+   "end": 8.24
+  },
+  {
+   "w": "monde",
+   "scene": 2,
+   "start": 8.28,
+   "end": 8.48
+  },
+  {
+   "w": "monte.",
+   "scene": 2,
+   "start": 8.544,
+   "end": 9.04
+  },
+  {
+   "w": "Amapiano,",
+   "scene": 3,
+   "start": 9.27,
+   "end": 10
+  },
+  {
+   "w": "shatta",
+   "scene": 3,
+   "start": 10.053,
+   "end": 10.48
+  },
+  {
+   "w": "et",
+   "scene": 3,
+   "start": 10.56,
+   "end": 10.72
+  },
+  {
+   "w": "gros",
+   "scene": 3,
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "w": "sons",
+   "scene": 3,
+   "start": 11.184,
+   "end": 11.44
+  },
+  {
+   "w": "entre",
+   "scene": 3,
+   "start": 11.493,
+   "end": 11.76
+  },
+  {
+   "w": "deux",
+   "scene": 3,
+   "start": 11.808,
+   "end": 12
+  },
+  {
+   "w": "descentes.",
+   "scene": 3,
+   "start": 12.06,
+   "end": 12.64
+  },
+  {
+   "w": "Pas",
+   "scene": 4,
+   "start": 12.868,
+   "end": 12.88
+  },
+  {
+   "w": "de",
+   "scene": 4,
+   "start": 12.907,
+   "end": 12.96
+  },
+  {
+   "w": "voiture",
+   "scene": 4,
+   "start": 13.02,
+   "end": 13.44
+  },
+  {
+   "w": "?",
+   "scene": 4,
+   "start": 13.56,
+   "end": 13.68
+  },
+  {
+   "w": "Des",
+   "scene": 4,
+   "start": 13.72,
+   "end": 13.84
+  },
+  {
+   "w": "NAVETTES",
+   "scene": 4,
+   "start": 13.92,
+   "end": 14.48
+  },
+  {
+   "w": "partent",
+   "scene": 4,
+   "start": 14.544,
+   "end": 14.96
+  },
+  {
+   "w": "direct",
+   "scene": 4,
+   "start": 15.029,
+   "end": 15.44
+  },
+  {
+   "w": "de",
+   "scene": 4,
+   "start": 15.493,
+   "end": 15.6
+  },
+  {
+   "w": "Nice",
+   "scene": 4,
+   "start": 15.68,
+   "end": 16
+  },
+  {
+   "w": "!",
+   "scene": 4,
+   "start": 16.12,
+   "end": 16.24
+  },
+  {
+   "w": "Les",
+   "scene": 5,
+   "start": 16.44,
+   "end": 16.48
+  },
+  {
+   "w": "packs",
+   "scene": 5,
+   "start": 16.507,
+   "end": 16.64
+  },
+  {
+   "w": "tout",
+   "scene": 5,
+   "start": 16.688,
+   "end": 16.88
+  },
+  {
+   "w": "compris",
+   "scene": 5,
+   "start": 16.92,
+   "end": 17.28
+  },
+  {
+   "w": "partent",
+   "scene": 5,
+   "start": 17.344,
+   "end": 17.76
+  },
+  {
+   "w": "déjà",
+   "scene": 5,
+   "start": 17.824,
+   "end": 18.08
+  },
+  {
+   "w": "à",
+   "scene": 5,
+   "start": 18.16,
+   "end": 18.24
+  },
+  {
+   "w": "toute",
+   "scene": 5,
+   "start": 18.267,
+   "end": 18.4
+  },
+  {
+   "w": "vitesse.",
+   "scene": 5,
+   "start": 18.44,
+   "end": 19.08
+  },
+  {
+   "w": "Tu",
+   "scene": 6,
+   "start": 19.267,
+   "end": 19.28
+  },
+  {
+   "w": "danses",
+   "scene": 6,
+   "start": 19.344,
+   "end": 19.68
+  },
+  {
+   "w": "à",
+   "scene": 6,
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "Isola",
+   "scene": 6,
+   "start": 19.813,
+   "end": 20.08
+  },
+  {
+   "w": "?",
+   "scene": 6,
+   "start": 20.2,
+   "end": 20.32
+  },
+  {
+   "w": "Abonne-toi",
+   "scene": 6,
+   "start": 20.373,
+   "end": 20.8
+  },
+  {
+   "w": "pour",
+   "scene": 6,
+   "start": 20.832,
+   "end": 20.96
+  },
+  {
+   "w": "les",
+   "scene": 6,
+   "start": 21,
+   "end": 21.12
+  },
+  {
+   "w": "actus",
+   "scene": 6,
+   "start": 21.16,
+   "end": 21.36
+  },
+  {
+   "w": "!",
+   "scene": 6,
+   "start": 21.44,
+   "end": 21.52
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "texte": "[shocked] Un festival AFRO sur la neige d'Isola ?",
+   "sons": [
+    {
+     "son": "impact",
+     "mot": "afro",
+     "volume": 0.4
+    }
+   ],
+   "start": 0,
+   "end": 2.776
+  },
+  {
+   "id": "s2",
+   "texte": "[excited] Afrochella Mountain débarque à DEUX mille mètres d'altitude !",
+   "sons": [
+    {
+     "son": "basse",
+     "mot": "debarque",
+     "volume": 0.6
+    }
+   ],
+   "start": 2.776,
+   "end": 6.272
+  },
+  {
+   "id": "s3",
+   "texte": "[curious] Oublie les plages, cet hiver tout le monde monte.",
+   "sons": [
+    {
+     "son": "message",
+     "mot": "monte",
+     "volume": 0.6
+    }
+   ],
+   "start": 6.272,
+   "end": 9.15
+  },
+  {
+   "id": "s4",
+   "texte": "[excited] Amapiano, shatta et gros sons entre deux descentes.",
+   "sons": [
+    {
+     "son": "pop",
+     "mot": "shatta",
+     "volume": 0.6
+    }
+   ],
+   "start": 9.15,
+   "end": 12.748
+  },
+  {
+   "id": "s5",
+   "texte": "[surprised] Pas de voiture ? Des NAVETTES partent direct de Nice !",
+   "sons": [
+    {
+     "son": "tampon",
+     "mot": "navettes",
+     "volume": 0.6
+    }
+   ],
+   "start": 12.748,
+   "end": 16.32
+  },
+  {
+   "id": "s6",
+   "texte": "[laughs] Les packs tout compris partent déjà à toute vitesse.",
+   "sons": [
+    {
+     "son": "caisse",
+     "mot": "packs",
+     "volume": 0.6
+    }
+   ],
+   "start": 16.32,
+   "end": 19.147
+  },
+  {
+   "id": "s7",
+   "texte": "[whispers] Tu danses à Isola ? Abonne-toi pour les actus !",
+   "sons": [
+    {
+     "son": "pop",
+     "mot": "abonne",
+     "volume": 0.6
+    }
+   ],
+   "start": 19.147,
+   "end": 23.12
+  }
+ ],
+ "bruits": [
+  {
+   "src": "sfx/impact.mp3",
+   "at": 0.773,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/basse.mp3",
+   "at": 4.053,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/message.mp3",
+   "at": 8.544,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/pop.mp3",
+   "at": 10.053,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/tampon.mp3",
+   "at": 13.92,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/caisse.mp3",
+   "at": 16.507,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/pop.mp3",
+   "at": 20.373,
+   "volume": 0.6
+  }
+ ],
+ "voix": {
+  "src": "afrochella-mountain-isola-2027/voix.mp3",
+  "volume": 1
+ },
+ "musique": {
+  "src": "musique/odd-beats.mp3",
+  "volume": 0.42,
+  "debut": 0,
+  "ducking": 0.3,
+  "bpm": 118.1,
+  "phase": 0.03500000000000003
+ },
+ "plans": [
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s1.jpg",
+   "gros": [
+    {
+     "mot": "afro",
+     "texte": "[AFRO] sur les pistes",
+     "style": "titre"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s2.jpg",
+   "gros": [
+    {
+     "mot": "deux",
+     "texte": "2000 [MÈTRES]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s3.jpg",
+   "gros": [],
+   "objet": {
+    "type": "notif",
+    "mot": "monte",
+    "titre": "Le groupe WhatsApp",
+    "texte": "On prend les pass pour Isola ?"
+   },
+   "sombre": 0.4
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s4.jpg",
+   "gros": [
+    {
+     "mot": "shatta",
+     "texte": "Shatta [SUR LA NEIGE]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s5.jpg",
+   "gros": [
+    {
+     "mot": "navettes",
+     "texte": "Navettes [DEPUIS NICE]",
+     "style": "titre"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s6.jpg",
+   "gros": [],
+   "objet": {
+    "type": "jauge",
+    "mot": "packs",
+    "motFin": "vitesse",
+    "libelle": "Pass Isola 2000"
+   },
+   "sombre": 0.4
+  },
+  {
+   "photo": "decors/reel-afrochella-mountain-isola-2027/s7.jpg",
+   "gros": [
+    {
+     "mot": "abonne",
+     "texte": "Abonne-toi [À TEUFY]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  }
+ ]
+}

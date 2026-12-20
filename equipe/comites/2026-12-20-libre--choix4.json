@@ -1,0 +1,455 @@
+[
+ {
+  "post": {
+   "id": "libre--choix4",
+   "titre": "Afrochella Mountain à Isola 2000",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "T'es plutôt team ski le matin ou direct devant le DJ set ? Envoie-le au pote qui dit toujours « on verra ». #TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Le champ soirees est totalement vide : aucune fiche de soiree source n'est rattachee au post pour verifier les informations. ; L'evenement Afrochella Mountain et sa localisation a Isola 2000 mentionnes dans le titre et la legende ne reposent sur aucune source averee. ; La promesse d'un DJ set avancee dans la legende n'est justifiee par aucune programmation artistique sur une fiche source.",
+  "le": "2026-12-20T11:29:02.881Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Le champ soirees est totalement vide : aucune fiche de soiree source n'est rattachee au post pour verifier les informations.",
+    "L'evenement Afrochella Mountain et sa localisation a Isola 2000 mentionnes dans le titre et la legende ne reposent sur aucune source averee.",
+    "La promesse d'un DJ set avancee dans la legende n'est justifiee par aucune programmation artistique sur une fiche source."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le champ soirees est strictement vide. Aucune information du titre ou de la legende (l'evenement Afrochella Mountain, la localisation a Isola 2000, la tenue d'un DJ set) ne provient d'une fiche source averee, ce qui viole frontalement la regle absolue de Teufy interdisant toute information inventee.",
+   "corrections": [
+    "Rattacher obligatoirement une fiche de soiree complete et verifiee dans le champ soirees, comprenant la date, les horaires, le lieu exact a Isola 2000, les tarifs et la programmation musicale confirmee.",
+    "Prouver l'existence legale de l'evenement et identifier le compte Instagram officiel verifie de l'organisateur avant toute communication.",
+    "Fournir une affiche officielle ou des images reelles de l'evenement conformes a la charte visuelle de Teufy.",
+    "Reecrire le titre et la legende en se basant exclusivement sur les elements factuels et verifiables de la fiche source."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse le post et le champ soirees est strictement vide. Il est totalement interdit de publier des informations inventees sans fiche source averee (nom de l'evenement, lieu a Isola 2000, promesse d'un DJ set). Ce manque de verification fait courir un risque juridique sur la marque Afrochella et echoue au test des 15 000 jeunes.",
+   "corrections": [
+    "Rattacher obligatoirement une fiche de soiree complete dans le champ soirees comprenant la date, les horaires, le lieu exact, les tarifs et les artistes confirmes.",
+    "Verifier la legitimite juridique de l'evenement et identifier le compte Instagram officiel verifie de l'organisateur.",
+    "Fournir une affiche officielle ou une capture video reelle de l'application conforme a la charte Teufy.",
+    "Reecrire le titre et la legende sur la base exclusive des faits averes issus de la fiche source."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide pour la deuxieme fois consecutive : aucune date, aucun lieu exact, aucun tarif, aucun artiste confirme ni source verifiee, ce qui viole frontalement la regle absolue de Teufy interdisant l'information inventee.",
+     "Toutes les corrections formulees au tour precedent ont ete purement ignorees alors que l'evenement ne dispose d'aucun compte organisateur verifie ni preuve d'existence legale.",
+     "Sur le plan analytique, balancer un Reel sans valeur d'usage, sans affichage de l'application et sans donnee concrete va generer un taux de conversion nul et plomber notre reach deja critique sur les 17-30 ans."
+    ],
+    "risque": "Perte immediate de credibilite et sanction de l'algorithme aupres des 15 000 jeunes cibles en diffusant une fausse annonce non verifiee sans billetterie officielle.",
+    "amelioration": "Remplacer cette proposition par un reel montrant l'application en usage avec un micro-trottoir testant l'agenda d'Isola 2000, adosse a une vraie fiche soiree complete dans la base de donnees."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : aucune donnée source pour la date, le lieu exact, les tarifs ou les artistes, ce qui viole la règle stricte de Teufy interdisant d'inventer des éléments.",
+     "Les retours et corrections du tour précédent ont été entièrement ignorés, maintenant un flou complet sur l'événement et l'absence de compte officiel vérifié à taguer.",
+     "Sur le plan des performances, nos statistiques montrent que l'audience de 25-30 ans n'enregistre et ne partage que les contenus à forte valeur informative et vérifiée ; sans fiche, le taux de conversion et d'enregistrement sera nul."
+    ],
+    "risque": "Décrédibiliser Teufy auprès de notre communauté et de l'algorithme en publiant une fausse information ou un événement non validé juridiquement, sans billetterie ni organisateur identifiable.",
+    "amelioration": "Renseigner une fiche complète et vérifiée dans le champ soirees avec la date, le lieu, la programmation musicale et le compte officiel certifié avant de représenter ce contenu sous un angle concret."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est toujours strictement vide, ce qui enfreint la regle non negociable de Teufy interdisant toute donnee non sourcee sur la date, le lieu, les prix ou la programmation.",
+     "Les huit corrections formulees au tour precedent ont ete totalement ignorees, ce qui temoigne d un manque flagrant de rigueur analytique et operationnelle.",
+     "Ce type de reel sans contenu factuel ne generera aucun enregistrement ni partage utile, a l oppose des carrousels listes qui convertissent reellement notre audience de 17 a 30 ans."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre communaute en publiant un evenement fantome ou non verifie, tout en risquant des poursuites juridiques sur l utilisation non autorisee de la marque Afrochella.",
+    "amelioration": "Supprimer ce projet ou exiger l injection prealable d une fiche soiree complete et verifiee avant de concevoir un carrousel liste detaille sur les evenements reels en station."
+   },
+   {
+    "id": "laura-kaci",
+    "nom": "Laura Kaci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide: aucune date, aucun lieu exact, aucun tarif et aucun artiste verifie, ce qui constitue une violation directe de la regle fondatrice de Teufy interdisant d'inventer des informations.",
+     "Le robot ignore purement et simplement les huit avertissements precedents en proposant un evenement Afrochella Mountain sans organisateur officiel confirme ni legitimite verifiee, ce qui ruine le test des 15 000 jeunes.",
+     "Ce contenu ne montre aucun visuel reel, aucune video de foule ni aucune sequence de l'application Teufy en usage, offrant une legende generique sans le moindre impact sur l'engagement."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre communaute et des professionnels en diffusant un evenement fantome sans billetterie reelle, avec en prime une exposition juridique liee a l'usage non verifie de la marque Afrochella.",
+    "amelioration": "Abandonner definitivement ce concept sans source et produire a la place un Reel axe sur une soiree electro ou tekno confirmee en station, appuyee par une vraie fiche evenementielle, des images de foule reelles et la mention de l'organisateur verifie."
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est strictement vide, réitérant la même faute éliminatoire que lors du passage précédent : aucune date, aucun line-up, aucun horaire ni tarif ne sont documentés, ce qui enfreint directement la règle fondamentale de Teufy interdisant d'inventer ou de relayer des événements sans fiche source vérifiée.",
+     "Afrochella est une marque déposée internationale ayant déjà fait l'objet de contentieux juridiques sévères ; relayer un prétendu Afrochella Mountain à Isola 2000 sans identification formelle de l'organisateur ni rattachement à un compte vérifié nous expose à promouvoir un événement fictif ou illégal, échouant lamentablement au test des 15 000 personnes qui attendent de nous un standard de rigueur digne de Shotgun ou DICE.",
+     "D'un point de vue stratégique, ce format reel flash avec une accroche faussement engageante et creuse ne propose aucune valeur d'usage, aucun contenu archivable, et garantit un taux de sauvegarde inexistant alors que notre priorité sur six mois doit être la rétention et l'utilité réelle de notre agenda."
+    ],
+    "risque": "Perdre toute crédibilité professionnelle auprès du public de la Côte d'Azur et des acteurs institutionnels en relayant un événement fantôme sous une marque contestée, dégradant la réputation de Teufy au rang de simple page amateur de reposts non vérifiés.",
+    "amelioration": "Supprimer définitivement ce concept et concevoir à la place un carrousel liste d'envergure sur les réels temps forts musicaux en station prévus cet hiver (Isola 2000, Auron), en intégrant uniquement des fiches complètes avec visuels officiels, billetteries actives et organisateurs vérifiés."
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est toujours strictement vide malgre huit avertissements au tour precedent, ce qui enfreint la regle fondamentale de Teufy interdisant d'inventer des informations sans fiche source averee.",
+     "L'evenement Afrochella Mountain a Isola 2000 n'est adosse a aucun organisateur verifie, aucun tarif, aucun lieu exact ni aucune date, ce qui echoue totalement au test de credibilite des 15 000 jeunes.",
+     "Meme si le sujet afro house en station a un fort potentiel d'engagement, balancer une video d'ambiance sans affiche officielle ni line-up concret nous fait passer pour des amateurs face a Shotgun ou Dice."
+    ],
+    "risque": "Detruire la reputation de Teufy en faisant la promotion d'un rassemblement fantome a Isola 2000 et s'exposer a des litiges juridiques sur les droits de marque de l'evenement.",
+    "amelioration": "Remplir integralement le champ soirees avec une fiche dument validee comprenant la date exacte, les artistes afro house confirmes, le lieu a Isola 2000 et le compte Instagram verifie de la production avant de retenter un reel."
+   },
+   {
+    "id": "lucas-mansouri",
+    "nom": "Lucas Mansouri",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : il n'y a aucune date, aucun horaire, aucun artiste ni aucun prix vérifié, ce qui enfreint directement la règle Teufy sur l'interdiction formelle d'inventer des faits.",
+     "Les retours du tour précédent ont été purement ignorés : l'événement Afrochella Mountain n'a toujours aucun organisateur vérifié ni preuve de légitimité sur la Côte.",
+     "Il n'y a ni affiche officielle ni capture vidéo concrète de l'application montrant l'événement en situation réelle pour donner envie aux 15 000 jeunes ciblés."
+    ],
+    "risque": "Perdre toute crédibilité en envoyant notre audience vers un événement fantôme sans billetterie ni confirmation officielle à Isola 2000.",
+    "amelioration": "Abandonner ce contenu et ne le reprogrammer que lorsqu'une fiche source réelle sera importée avec date, line-up officiel et visuel contractuel."
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le robot se moque carrement de nous : huit alertes au tour precedent et le champ soirees est toujours totalement vide, sans la moindre date, lieu precis, tarif ou programmation verifiee.",
+     "Balancer un nom comme Afrochella Mountain sans aucune preuve d existence ni compte officiel verifie, c est le degre zero du storytelling et ca detruit notre credibilite face a Shotgun ou Dice.",
+     "Vouloir publier un reel sans aucune image reelle de foule, sans line-up credible et sans affiche officielle ne generera aucun enregistrement, seulement de la frustration."
+    ],
+    "risque": "Detruire la reputation de Teufy aupres des 17-30 ans en faisant la promotion d un evenement fantome et risquer des poursuites juridiques pour usurpation de marque.",
+    "amelioration": "Supprimer ce brouillon et interdire sa publication tant qu une fiche evenement complete et verifiee n est pas integree avec l affiche officielle et un line-up reel a montrer."
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est toujours totalement vide malgre les avertissements repetes, ce qui enfreint la regle absolue de Teufy interdisant d inventer des informations sans fiche source averee.",
+     "Le storytelling tombe completement a plat : balancer une question generique sur le ski sans aucune preuve materielle, sans affiche officielle ni line-up verifiable, c est du vent et ca echoue au test des 15 000 jeunes.",
+     "Ignorer l ensemble des corrections formulees au tour precedent demontre un refus pur et simple des standards de verification et de legalite exiges par la redaction."
+    ],
+    "risque": "Detruire instantanement la credibilite de Teufy aupres de notre public et risquer un contentieux juridique en promouvant sous une fausse appellation un evenement fantome sans organisateur verifie.",
+    "amelioration": "Fournir une fiche evenementielle verifiee et complete dans le champ soirees avec billetterie et compte officiel, ou remplacer ce reel fantome par un vrai micro-trottoir sur une soiree existante a Isola 2000."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est desesperement vide pour la troisieme fois consecutive : aucune donnee factuelle sur la date, les horaires, les tarifs ou la billetterie n'est fournie, ce qui enfreint directement la regle editoriale absolue de Teufy.",
+     "L'evenement Afrochella Mountain ne s'appuie sur aucun compte Instagram verifie ni aucune legitimite juridique verifiable, exposant la marque a un risque severe de promotion d'evenement fantome.",
+     "D'un point de vue analytique, diffuser une promesse sans conversion possible vers l'application Teufy garantit un taux de rebond maximal et des metriques nulles, a l'image des reels recents a zero enregistrement et zero partage."
+    ],
+    "risque": "Perte immediate de credibilite aupres de la communaute etudiante et exposition a des litiges juridiques pour diffusion de fausses informations sur un evenement non source.",
+    "amelioration": "Rejeter definitivement cette proposition et ne traiter que des soirees disposant d'une fiche complete dans l'agenda Teufy, incluant affiche officielle, compte organisateur verifie et lien billetterie direct."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est toujours totalement vide, ignorant purement et simplement les huit avertissements du tour precedent.",
+     "L'utilisation non verifiee du nom Afrochella, marque deposee et festival international sans lien etabli avec Isola 2000, pose un risque legal direct.",
+     "Aucune date, aucun lieu exact, aucun tarif ni programmation: ce post vend du vent a notre audience et viole la regle absolue de Teufy."
+    ],
+    "risque": "Plainte juridique immediate pour atteinte aux droits de marque et discredit fatal aupres des 15 000 jeunes si l'evenement s'avere inexistant ou trompeur.",
+    "amelioration": "Supprimer definitivement ce brouillon et interdire la publication tant qu'une fiche complete issue d'un organisateur officiel verifie avec billetterie reelle n'est pas injectee dans la base."
+   },
+   {
+    "id": "nathan-nguyen",
+    "nom": "Nathan Nguyen",
+    "pole": "site",
+    "poste": "Expert UX writing",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est strictement vide malgre de multiples avertissements, ce qui constitue une infraction directe a la regle d or de Teufy : aucune donnee verifiee, aucune date, aucun lieu exact, aucun tarif ni programmation musicale n existent dans la source pour etayer ce contenu.",
+     "L appellation Afrochella souleve un risque juridique et deontologique majeur de parasitisme de marque notoire, alors qu aucun compte organisateur officiel verifie n est identifie pour legitimer la tenue reelle d un tel evenement en station a Isola 2000.",
+     "Sur le plan purement UX et produit, ce Reel propose un appel a l action sans aucune friction resolue : le spectateur arrive face a une promesse editoriale fantome sans possibilite de reserver ou de verifier la billetterie sur teufyparty.com, ruinant la credibilite de notre plateforme aupres de notre cible."
+    ],
+    "risque": "La publication d un contenu sans fiche source et reposant sur un nom potentiellement depose expose Teufy a un avertissement juridique des ayants droit tout en detruisant la confiance des 15 000 jeunes actifs qui utilisent notre service pour reserver de veritables soirees.",
+    "amelioration": "Remplacer integralement cette tentative non sourcee par une video de demonstration de l application en situation reelle, montrant par exemple comment trouver en dix secondes une soiree verifiee pour le week end a venir sur la Cote d Azur, avec un vrai lien direct vers la billetterie officielle."
+   },
+   {
+    "id": "quentin-lemoine",
+    "nom": "Quentin Lemoine",
+    "pole": "app",
+    "poste": "Expert lancement d’appli",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : il n'y a aucune donnee source pour verifier l'existence, les horaires, les tarifs ou la programmation d'un pretendu Afrochella Mountain a Isola 2000.",
+     "Les retours et corrections obligatoires du tour precedent ont ete completement ignores, ce qui bloque le pipeline de validation.",
+     "Le test des 15 000 jeunes echoue immediatement : relayer un event fantome sans lien billetterie ni organisateur verifie detruit le taux d'activation et la credibilite produit de Teufy face a Shotgun ou Dice."
+    ],
+    "risque": "Perdre definitivement la confiance de notre audience etudiante en relayant une fausse information, degradant notre retention et generant des signalements pour contenu trompeur.",
+    "amelioration": "Fournir une fiche evenementielle complete et sourcee avec date, lieu exact a Isola 2000, artistes confirmes et billetterie active, ou abandonner definitivement ce sujet au profit d'une vraie soiree etudiante validee."
+   },
+   {
+    "id": "assia-chevalier",
+    "nom": "Assia Chevalier",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est desespérément vide : c'est la huitième fois qu'on réclame une fiche source avec une date, un prix, des horaires et des artistes reels, mais l'algorithme balance encore du vent sans aucune donnée vérifiable.",
+     "L'appellation Afrochella Mountain sent l'invention pure ou le litige de marque deposée à plein nez, sans compte Instagram verifie rattaché ni preuve d'autorisation légale de l'organisateur.",
+     "Nos métriques s'effondrent déjà avec 177 à 290 de portée sur les derniers posts, balancer un reel fantôme sans billetterie ni substance va détruire notre taux d'engagement et faire fuir les 15 000 jeunes ciblés."
+    ],
+    "risque": "Perdre toute crédibilité professionnelle auprès de notre communauté et s'exposer à un démenti public cinglant ou à des poursuites juridiques pour diffusion de fausses informations sur un événement inexistant à Isola 2000.",
+    "amelioration": "Supprimer purement et simplement ce brouillon tant qu'une vraie fiche d'événement n'est pas sourcée avec date exacte, lieu officiel à Isola 2000, billetterie active, compte organisateur verifié et affiche officielle conforme."
+   },
+   {
+    "id": "lucas-arnaud",
+    "nom": "Lucas Arnaud",
+    "pole": "redaction",
+    "poste": "Chef de pôle rédaction",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est toujours totalement vide malgre huit rappels a l'ordre precedents, ce qui viole frontalement la regle fondamentale de Teufy interdisant d'inventer des evenements sans fiche source.",
+     "Afrochella Mountain ressemble a une hallucination pure du robot ou a un nom pirate non depose, sans date, sans horaires, sans programmation artistique et sans billetterie reelle.",
+     "Ce contenu echoue lamentablement au test des 15 000 jeunes : balancer une accroche floue sur du ski sans aucune preuve concrete ni affiche officielle detruit notre credibilite pro face a Shotgun ou Dice."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience et des pros en relayant un festival fantome sans base legale ni billetterie verifiable.",
+    "amelioration": "Supprimer definitivement ce brouillon et integrer une vraie fiche evenement complete et sourcee issue d'un organisateur verifie avant de rediger le moindre hook."
+   },
+   {
+    "id": "ali-cohen",
+    "nom": "Ali Cohen",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide pour la deuxieme iteration consecutive : aucune donnee source sur la date, les artistes, les horaires ou les tarifs, ce qui viole frontalement la regle absolue de Teufy contre les informations inventees.",
+     "Sur le plan analytique, un Reel sans billetterie ni details concrets ne genere aucun enregistrement ni conversion vers l application, comme le confirment les etudes Social Insider sur la chute de retention des posts sans valeur d usage.",
+     "Le test des 15 000 personnes echoue completement : envoyer 15 000 jeunes vers un evenement non verifie et non documente detruit la credibilite de notre marque face a des references comme Shotgun ou Dice."
+    ],
+    "risque": "Perte de confiance immediate de la communaute et signal algorithmique desastreux pour le compte en publiant un contenu fantome sans conversion ni preuve d existence.",
+    "amelioration": "Rejeter definitivement ce post et le remplacer par une video de demonstration de l application en usage reel ou par un micro-trottoir axe sur une soiree dont la fiche complete et le compte organisateur verifie sont deja integres."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est strictement vide : aucune donnee source, aucune date, aucun line-up ni tarif verifie, ce qui enfreint directement la regle absolue de Teufy contre les informations inventees.",
+     "Toutes les corrections du tour precedent ont ete purement et simplement ignorees, le robot repropose le meme brouillon fantome sans le moindre contenu reel ni affiche officielle a evaluer.",
+     "Un reel flash sans visuel concret ni capture de l application en usage echoue lamentablement au test des 15 000 jeunes et degrade l image pro que nous devons imposer face a des plateformes comme Shotgun ou Dice."
+    ],
+    "risque": "Detruire la credibilite de Teufy aupres de notre audience en faisant la promotion d un evenement potentiellement inexistant ou non verifie a Isola 2000, sans billetterie ni elements tangibles.",
+    "amelioration": "Abandonner definitivement ce post tant qu une fiche soiree complete n est pas injectee avec son affiche officielle, la date exacte, les horaires et le compte Instagram verifie des organisateurs, puis basculer sur une video de l interface Teufy montrant la reservation en direct sur fond creme ou corail."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide pour la neuvieme fois : aucune date, aucun lieu exact, aucun tarif et aucun artiste verifie ne permettent de justifier ce post.",
+     "Absence totale d affiche officielle ou de video source authentifiee : impossible d assurer la DA Teufy (creme, corail, foule vivante) sans contenu reel.",
+     "Zero valeur pour l audience : sans lien billetterie ni information concrete, ce Reel ne generera aucun enregistrement, aucun partage et va plomber notre reach."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 jeunes du bassin azureen en diffusant un contenu fantome sans billetterie ni preuves.",
+    "amelioration": "Fournir une fiche evenementielle verifiee dans le champ soirees et monter un reel dynamique base sur les vraies images du lieu avec une couverture lumineuse aux couleurs Teufy."
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "ali-cohen",
+    "argument": "Ali a parfaitement raison sur la chute de retention et l'impact algorithmique. Sans fiche source ni billetterie reelle, diffuser ce format flash en reel revient a envoyer nos utilisateurs dans le vide, ce qui va detruire l'engagement de notre cœur de cible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "dylan-lemoine",
+    "argument": "Je rejoins Dylan sur le risque juridique critique. Utiliser le nom Afrochella sans aucun mandat ni lien averé a Isola 2000 est suicidaire pour notre image de marque, surtout avec un champ soirees completement vide.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "nathan-nguyen",
+    "argument": "Nathan cible le point central : proposer un call to action qui ne renvoie a rien de concret sur teufyparty.com detruit notre entonnoir de conversion. Ce post est une promesse creuse qui ne generera aucun enregistrement.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "laura-kaci",
+    "repond_a": "diego-colombo",
+    "argument": "Diego souleve exactement la gravite du litige lie a la marque Afrochella. Nous pretendons rivaliser avec Dice ou Shotgun, nous ne pouvons pas agir comme une page d'agregation pirate sans organisateur verifie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "diego-colombo",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan a totalement raison de sonner l'alarme sur l'exposition legale. Sans organisateur officiel ni accord, relayer un pretendu festival a Isola 2000 nous expose a des sommations immediates et tue notre credibilite institutionnelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "repond_a": "lucas-mansouri",
+    "argument": "Lucas voit juste sur le terrain : annoncer un DJ set en altitude sans aucun line-up, sans lieu precis dans la station et sans tarif, c'est se moquer des fêtards qui préparent leur week-end. En prod, un tel dossier ne franchit meme pas le premier filtre.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lucas-mansouri",
+    "repond_a": "anais-vidal",
+    "argument": "Anais a parfaitement identifie le probleme du manque de concret. Si un jeune de la Cote monte a Isola 2000 sur notre recommandation et trouve porte close, Teufy est grille aupres de l'ensemble de la scene locale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bonnet",
+    "repond_a": "laura-pereira",
+    "argument": "Laura a mille fois raison sur le storytelling : poser une question banale sur le ski sans la moindre matiere narrative ni affiche a montrer, c'est le degre zero de la redaction. On ne raconte pas une histoire avec du neant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "laura-pereira",
+    "repond_a": "paul-bonnet",
+    "argument": "Je souscris a la critique de Paul. Le public de 17 a 30 ans attend de l'authentique et du concret, pas une tentative maladroite d'engagement basee sur une fete inexistante sans le moindre line-up confirme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "assia-chevalier",
+    "argument": "Assia souligne avec justesse l'effondrement de notre portee sur les formats creux. Si nous publions cette legende generique sans lien vers l'appli, la section commentaires va nous sanctionner immediatement pour fausse promesse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "diego-colombo",
+    "argument": "Diego met en lumiere le vrai risque de marque : Afrochella traque severement les usurpations de son nom. Ignorer sciemment huit avertissements pour publier un fake event en station nous conduit tout droit au litige commercial.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nathan-nguyen",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoe a raison sur le plan de l'usage : le parcours utilisateur est brise des la premiere seconde. Sans donnees d'horaires ni bouton de redirection fonctionnel sur notre agenda, l'UX de Teufy perd toute utilite concrete.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-lemoine",
+    "repond_a": "nathan-nguyen",
+    "argument": "Nathan resume bien l'enjeu produit : le but d'un reel flash est de declencher le telechargement et l'usage de l'application Teufy. Un contenu sans fiche n'active aucun utilisateur et sabote notre feuille de route.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "assia-chevalier",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan a totalement cerne le piege mediatique. En cas de dementi d'Isola 2000 ou des fondateurs d'Afrochella, Teufy sera publiquement epingle pour desinformation, ruinant des mois de travail relation presse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lucas-arnaud",
+    "repond_a": "agathe-dupuis",
+    "argument": "Agathe a raison d'insister sur le refus d'integrer les corrections. Le champ soirees reste desesperement vide pour la deuxieme fois, violant la charte editoriale qui impose d'extraire nos textes de faits averes.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ali-cohen",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a cible la donnee fondamentale : les 25-30 ans sauvegardent pour planifier. Un post depourvu d'informations pratiques produit un taux d'enregistrement nul, ce qui degrade le signal d'interet envoye a Meta.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a parfaitement resume le blocage visuel : sans affiche officielle ni media verifie fourni par l'organisateur, nous ne pouvons composer aucun habillage conforme a notre charte creme et corail.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis voit tres juste. Notre regle impose de montrer le sujet en vrai pour passer le test des 15 000 jeunes. Une video d'ambiance anonyme sans preuve materielle trahit la promesse esthetique et editoriale de Teufy.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "agathe-dupuis",
+    "assia-lambert",
+    "mia-leroy",
+    "laura-kaci",
+    "diego-colombo",
+    "anais-vidal",
+    "lucas-mansouri",
+    "paul-bonnet",
+    "laura-pereira",
+    "zoe-fontaine",
+    "dylan-lemoine",
+    "nathan-nguyen",
+    "quentin-lemoine",
+    "assia-chevalier",
+    "lucas-arnaud",
+    "ali-cohen"
+   ]
+  }
+ }
+]
