@@ -134,7 +134,8 @@
  "skyfall cannes x kingdom|cannes": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:05:12.265Z"
+  "le": "2026-12-20T12:05:12.265Z",
+  "ia": true
  },
  "rooftop le meridien|nice": {
   "lat": 43.69528,
@@ -336,7 +337,8 @@
  "inda house|carqueiranne": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:04:51.034Z"
+  "le": "2026-12-20T12:04:51.034Z",
+  "ia": true
  },
  "elva club|cannes": {
   "introuvable": true,
@@ -1880,7 +1882,8 @@
  "altherax music|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:04:48.464Z"
+  "le": "2026-12-20T12:04:48.464Z",
+  "ia": true
  },
  "sky club / sky beach – casino de beaulieu|beaulieu-sur-mer": {
   "introuvable": true,
@@ -2546,7 +2549,8 @@
  "le factory|la farlede": {
   "lat": 43.70093,
   "lng": 7.28302,
-  "le": "2026-12-09T11:20:22.374Z"
+  "le": "2026-12-09T11:20:22.374Z",
+  "ia": true
  },
  "la mome monte‑carlo|monaco": {
   "lat": 43.73715,
@@ -2995,14 +2999,16 @@
   "le": "2026-12-20T10:24:37.926Z"
  },
  "restaurant circe|beaulieu-sur-mer": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:03:55.207Z"
+  "lat": 43.73057,
+  "lng": 7.36112,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "gustave – hotel hermitage monte-carlo|monaco": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:00.577Z"
+  "lat": 43.74,
+  "lng": 7.42498,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "place formige|frejus": {
   "lat": 43.43286,
@@ -3010,9 +3016,10 @@
   "le": "2026-12-20T12:04:02.501Z"
  },
  "sky club – casino de beaulieu|beaulieu-sur-mer": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:07.984Z"
+  "lat": 43.73057,
+  "lng": 7.36112,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "perlone|nice": {
   "lat": 43.70159,
@@ -3020,9 +3027,10 @@
   "le": "2026-12-20T12:04:09.428Z"
  },
  "fenua food by te aki|toulon": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:12.331Z"
+  "lat": 43.12457,
+  "lng": 5.92834,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "place du casino & casino de monte-carlo|monaco": {
   "lat": 43.73916,
@@ -3037,7 +3045,8 @@
  "bar pub le cirque|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:04:21.838Z"
+  "le": "2026-12-20T12:04:21.838Z",
+  "ia": true
  },
  "halles victoria|hyeres": {
   "lat": 43.12024,
@@ -3076,14 +3085,16 @@
   "le": "2026-12-20T12:04:38.563Z"
  },
  "anantara plaza nice hotel|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:41.305Z"
+  "lat": 43.69512,
+  "lng": 7.26789,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "port hercule (quai albert ier)|monaco": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:44.204Z"
+  "lat": 43.74,
+  "lng": 7.42498,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "le meridien beach plaza|monaco": {
   "lat": 43.74824,
@@ -3096,19 +3107,22 @@
   "le": "2026-12-20T12:04:55.174Z"
  },
  "maat club|nice": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:04:59.384Z"
+  "lat": 43.69512,
+  "lng": 7.26789,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "secret place|nice": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:05:02.264Z"
+  "le": "2026-12-20T12:05:02.264Z",
+  "ia": true
  },
  "spot antibes|antibes": {
-  "introuvable": true,
-  "v": 2,
-  "le": "2026-12-20T12:05:05.206Z"
+  "lat": 43.58012,
+  "lng": 7.12457,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  },
  "le blanchon|auron": {
   "lat": 44.22253,
@@ -3118,7 +3132,8 @@
  "lieu secret|saint-maximin-la-sainte-baume": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:05:09.411Z"
+  "le": "2026-12-20T12:05:09.411Z",
+  "ia": true
  },
  "frigo 16 – le 109|nice": {
   "introuvable": true,
@@ -3128,7 +3143,8 @@
  "le live – zenith de toulon|toulon": {
   "introuvable": true,
   "v": 2,
-  "le": "2026-12-20T12:05:18.391Z"
+  "le": "2026-12-20T12:05:18.391Z",
+  "ia": true
  },
  "rooftop taulissa, maison albar - le victoria|nice": {
   "introuvable": true,
@@ -3174,5 +3190,11 @@
   "introuvable": true,
   "v": 2,
   "le": "2026-12-20T17:10:33.997Z"
+ },
+ "hyeres|hyeres": {
+  "introuvable": true,
+  "v": 2,
+  "le": "2026-12-20T21:35:57.652Z",
+  "ia": true
  }
 }

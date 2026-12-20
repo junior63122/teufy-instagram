@@ -1,5 +1,5 @@
 {
- "le": "2026-12-20T20:12:25.943Z",
+ "le": "2026-12-20T21:29:31.610Z",
  "total": 110,
  "sans_image": [
   {
@@ -120,15 +120,6 @@
    "url": "https://shotgun.live/events/fabula"
   },
   {
-   "id": "new-year-s-eve-skeno-k-net-trakkass-2026-12-31",
-   "nom": "NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)",
-   "jour": "2026-12-31",
-   "lieu": "L'Antre",
-   "ville": "Nice",
-   "instagram": "lantretechno",
-   "url": "https://ra.co/events/2047807"
-  },
-  {
    "id": "platurne-new-year-techno-blast-2026-12-31",
    "nom": "Platurne – New Year Techno Blast",
    "jour": "2026-12-31",
@@ -138,13 +129,13 @@
    "url": "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne"
   },
   {
-   "id": "2027-new-year-party-2026-12-31",
-   "nom": "2027 New Year Party",
+   "id": "reveillon-du-nouvel-an-au-village-de-noel-2026-12-31",
+   "nom": "Réveillon du Nouvel An au Village de Noël",
    "jour": "2026-12-31",
-   "lieu": "Bull-Dog Pub Pompei",
-   "ville": "Nice",
-   "instagram": "bulldogpompeipub",
-   "url": "https://www.instagram.com/p/DgfrwN_oLsy/"
+   "lieu": "Port Hercule (Quai Albert Ier)",
+   "ville": "Monaco",
+   "instagram": "",
+   "url": "https://www.mairie.mc/le-village-de-noel"
   },
   {
    "id": "happy-new-year-2026-12-31",
@@ -156,15 +147,6 @@
    "url": "https://www.lesincompris.com/event/happy-new-year/"
   },
   {
-   "id": "elva-touch-new-year-s-eve-2026-12-31",
-   "nom": "Elva Touch – New Year’s Eve",
-   "jour": "2026-12-31",
-   "lieu": "Elva Club",
-   "ville": "Cannes",
-   "instagram": "elvacannes",
-   "url": "https://www.instagram.com/p/DhGK66riPqn/"
-  },
-  {
    "id": "the-last-dance-overdressed-31-12-26-2026-12-31",
    "nom": "The Last Dance - Overdressed : 31.12.26",
    "jour": "2026-12-31",
@@ -172,6 +154,15 @@
    "ville": "Carqueiranne",
    "instagram": "",
    "url": "https://shotgun.live/events/the-last-dance-overdressed-31-12-26"
+  },
+  {
+   "id": "day-one-maison-albar-2027-01-01",
+   "nom": "Day One - Maison Albar",
+   "jour": "2027-01-01",
+   "lieu": "Rooftop Taulissa – Maison Albar – Le Victoria",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://shotgun.live/events/day-one-maison-albar"
   },
   {
    "id": "keen-v-2027-01-01",
