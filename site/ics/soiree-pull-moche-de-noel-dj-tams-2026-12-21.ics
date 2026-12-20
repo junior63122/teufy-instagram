@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-pull-moche-de-noel-dj-tams-2026-12-21@teufy
+DTSTAMP:20261220T072547Z
+DTSTART:20261221T210000Z
+DTEND:20261222T050000Z
+SUMMARY:Soirée Pull Moche de Noël – DJ TAMS
+LOCATION:Calypso Fréjus
+DESCRIPTION:Pull moche\, DJ TAMS\, soirée Noël au Calypso le 21 décemb
+ re.\nInfos : https://www.instagram.com/p/DhJEqnFsk0-/\nVia Teufy @teufy_of
+ ficial
+URL:https://www.instagram.com/p/DhJEqnFsk0-/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée Pull Moche de Noël – DJ TAMS
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée Pull Moche de Noël – DJ TAMS
+END:VALARM
+END:VEVENT
+END:VCALENDAR

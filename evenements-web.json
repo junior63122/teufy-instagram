@@ -7,6 +7,69 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram highclubnice",
+      "name": "Showcase LE CRIME au High Club Nice",
+      "start": "2027-01-01T23:00:00.000Z",
+      "venue": "High Club Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhI44RCNMPz/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "techno",
+        "house",
+        "Clubbing",
+        "Hip-Hop",
+        "Rap"
+      ],
+      "description": "Le collectif LE CRIME prend le contrôle du High Club Nice le samedi 2 janvier. Une soirée techno/house qui promet une ambiance underground, avec des sets puissants et une foule prête à danser jusqu’au bout de la nuit. Les billets sont en vente en ligne via le lien en bio. Pas de dress code imposé, l’âge minimum est de 18 ans.",
+      "public_cible": 0.9,
+      "confiance": 0.8,
+      "buzz": 0.6,
+      "buzz_raison": "Première fois du collectif sur scène, date de week‑end, bonne visibilité Instagram.",
+      "accroche": "LE CRIME en live au High Club Nice, samedi 2 janvier !",
+      "instagram": [
+        "highclubnice"
+      ],
+      "par_le_lieu": true,
+      "via_veille": true,
+      "styles_web": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram highclubnice",
+        "instagram.com"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram le_calypso_frejus",
+      "name": "Soirée Pull Moche de Noël – DJ TAMS",
+      "start": "2026-12-21T21:00:00.000Z",
+      "venue": "Calypso Fréjus",
+      "city": "Fréjus-Plage",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhJEqnFsk0-/",
+      "image": "https://scontent-lga3-1.cdninstagram.com/v/t39.30808-6/962264537_122149798311067888_6003547003786758099_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4GXLbAxYiYgQ7kNvwFySS8f&_nc_oc=Adpji3qVsNPTNIxEYw_blZGY-8WcDE9QwX9wlJM2jM34YcUwRr7w7jdUzIk42KySVdw&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jaq9LImhmDGpHqlrhqkgKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUI97XkinFYBCIYb55o3L0viUDh02fFm5B0_6dthF3QMw&oe=6B2D6225",
+      "price": 0,
+      "tags": [
+        "house",
+        "electro"
+      ],
+      "description": "Le Calypso Fréjus organise une soirée Pull Moche de Noël le 21 décembre de 22 h à 6 h. DJ TAMS aux platines pour faire vibrer la piste avec du house et de l’électro. Le thème du pull le plus kitsch est récompensé, alors prépare ton plus mauvais Noël. Entrée gratuite, lieu ouvert 7 j/7, adresse 320 rue Louis Pasteur, Fréjus‑Plage. Dress‑code : pull de Noël obligatoire, ambiance festive garantie.",
+      "public_cible": 0.95,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Événement thématique Noël, gratuit, forte interaction Instagram, date proche des fêtes.",
+      "accroche": "Pull moche, DJ TAMS, soirée Noël au Calypso le 21 décembre !",
+      "instagram": [
+        "le_calypso_frejus"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Elva Touch – New Year’s Eve",
       "start": "2026-12-31T22:00:00.000Z",
@@ -574,70 +637,6 @@
     {
       "source": "web",
       "source_site": "Instagram (lantretechno)",
-      "name": "DÏDJØK – House / Tech‑House / Techno",
-      "start": "2026-12-19T20:00:00.000Z",
-      "venue": "L’Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg5ZbA6EeIx/",
-      "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwEOK59R&_nc_oc=AdqsRYX7R7MBBJY4qWPl_gXzu3ibGnqsakjZ8PUJ01IVGIz4ey6FIgJaWy6QvDORuDg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tyDS9fNj666c0KjDmd3CkA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUX-ivsDe0falbsWrfamyRZ6fR089FCqfqt9FutmE1Ceg&oe=6B25875B",
-      "price": 5,
-      "tags": [
-        "house",
-        "tech‑house",
-        "techno",
-        "acid tek",
-        "tech-house",
-        "House",
-        "Tech‑House",
-        "Techno",
-        "Acid tek"
-      ],
-      "description": "Dïdjøk ouvre l’after du 19 décembre à L’Antre avec un set qui navigue entre house, tech‑house et techno. Le groove soutenu et les transitions fluides créent une montée progressive qui accompagne le lever du jour. L’ambiance club est garantie grâce à une climatisation puissante, un système de lumière professionnel et un son Martin Audio. Le tarif est de 10 € avec un shot offert et le vestiaire inclus. L’after dure de 5 h à 9 h.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "After unique qui combine deux ambiances, bonne visibilité Instagram.",
-      "accroche": "After élégant entre house, tech‑house et techno le samedi 19 !",
-      "instagram": [
-        "lantretechno"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.fr",
-          "url": "https://shotgun.fr/lantre",
-          "prix": 10
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/didjok-house-tech-house-techno-2",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "Instagram @lantretechno",
-        "Instagram – @lantretechno",
-        "instagram.com"
-      ],
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/reel/DgYM-UqRDnK/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/didjok-house-tech-house-techno-2",
-        "https://teufyparty.com/en/soiree/didj-k-2026-12-19",
-        "https://shotgun.fr/lantre"
-      ],
-      "styles_web": true,
-      "images_autres": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwEV6Qew&_nc_oc=AdrldDhpneOAvCxbjTiEZHortx7glbrBBhHxBmVZ3aXtwjFy1tZqpsMqQQ4c8Kx1AF4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jAW3fucuzrpCO7ERhe-YNA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUcSZMtQloGOBG8TfQXRJhA09hlVXOdqjYOZdrlfAI1zw&oe=6B14EE2E",
-        "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwGfegLD&_nc_oc=AdqcM9oF5BJgktwQbffrkyW3NbEQL33H7jCJlWRGVQTJ0sbCqMc5OzygSy_qWEZUumk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uIEolzOJQlp7Bij8RPKvBg&_nc_ct=FQQ1Ciw8FQoVAgAAAA"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/Dg5ZbA6EeIx/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram (lantretechno)",
       "name": "DJ K‑NET (Résident) – Techno",
       "start": "2026-12-20T04:00:00.000Z",
       "venue": "L’Antre",
@@ -682,111 +681,6 @@
         "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958131888_17943438021407529_2196230622810583937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fprJ4KE_FFkQ7kNvwGfegLD&_nc_oc=AdqcM9oF5BJgktwQbffrkyW3NbEQL33H7jCJlWRGVQTJ0sbCqMc5OzygSy_qWEZUumk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uIEolzOJQlp7Bij8RPKvBg&_nc_ct=FQQ1Ciw8FQoVAgAAAA"
       ],
       "url_verifiee": "https://www.instagram.com/p/Dg5ZbA6EeIx/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "name": "Gare Croisette – Afro & Amapiano Night",
-      "start": "2026-12-19T21:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/950131417_18038402120854803_4968139532705326470_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lVtYoI93ApgQ7kNvwHbTOGp&_nc_oc=Adq1yydMCXNa7hvFjorEGMNv4hN55fFHV5yLJIxWFpXKOKdhvsEKmfIFGbzvJYcweHs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=gMOFuq2VcVnnm5k5-uBFWg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWPk9fkI9cSDPtPzxoW3gRBarl-FgiQ_y9vikcsC2trZA&oe=6B25603A",
-      "price": 0,
-      "tags": [
-        "afro house",
-        "amapiano"
-      ],
-      "description": "Le samedi 19 décembre, la Gare Maritime de Cannes accueille une nuit Afro & Amapiano animée par Twelty. Le programme démarre à 22h et se prolonge jusqu’à 04h, avec des sons afro‑house, afrobeats et amapiano qui feront vibrer la piste. L’entrée est libre (hors soirées spéciales), alors viens profiter d’une ambiance festive avant Noël !",
-      "public_cible": 1,
-      "confiance": 0.9,
-      "buzz": 0.5,
-      "buzz_raison": "Programme varié, lieu connu, post Instagram avec 62 likes.",
-      "accroche": "Samedi 19 / Cannes, soirée Afro & Amapiano à la Gare Maritime, entrée libre.",
-      "instagram": [
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "lien_verifie": "https://www.instagram.com/p/Dg4uPUAms1b/",
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "BANGER",
-      "start": "2026-12-19T22:00:00.000Z",
-      "venue": "116 Av. de Digne",
-      "city": "La Garde",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg5NKRwDRJW/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952326391_18130667791917771_811434023072002909_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7-ZGv40o9j8Q7kNvwHhukM4&_nc_oc=Adq-T2XR-z82JE0xDUydYj6LK0uF2yWBlosHf6MtOtIJZp-Krm6vyDt0UuSqsp_nMEk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=LKS1Rgn1amCaWlPhrAko-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA",
-      "price": null,
-      "tags": [
-        "rap",
-        "hip‑hop"
-      ],
-      "description": "Le samedi 19 décembre, le Naho Club propose une soirée BANGER dédiée au rap français. Le DJ delviinleak enfile les classiques et les derniers hits pour faire vibrer le public. L’événement se déroule au même lieu que la Favela, 116 Av. de Digne à La Garde, et reste ouvert jusqu’au petit matin. Entrée libre, réservations possibles au 06 61 42 26 51. Dress code urbain, ambiance 18+ et ambiance garantie pour les fans de rap.",
-      "public_cible": 0.9,
-      "confiance": 0.8,
-      "buzz": 0.55,
-      "buzz_raison": "Post Instagram avec 166 likes, thème rap très populaire auprès du public 17‑30.",
-      "accroche": "",
-      "instagram": [
-        "naho_club"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg5NKRwDRJW/",
-      "lien_verifie": "https://www.instagram.com/p/Dg5NKRwDRJW/",
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Delta JNT – DJ Set",
-      "start": "2026-12-19T22:00:00.000Z",
-      "venue": "Le Barathym",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg3jA0no1sO/",
-      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952374826_18437685568151135_1362618407411886801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=97Ou9ja8JcIQ7kNvwGsFpYX&_nc_oc=Adq4puYxxcyGCGWVsW0OHrpdyTcoZySfHE6iUoUzGECyHX5pqg0WQS4lXBnmG3cKrvI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=MCI5uwWUXncidqbRIRzzew&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVPJwCiw2TG0ZslQlWc71NOvHgx942GnrAryQX4Rq9biA&oe=6B24675C",
-      "price": 0,
-      "tags": [
-        "house",
-        "afro house",
-        "techno",
-        "groove",
-        "old‑school",
-        "afro‑caribéen"
-      ],
-      "description": "Le Barathym t’invite le 19 décembre de 23 h à 4 h pour le DJ set de Delta JNT. Ce producteur toulonnais mêle house, techno et sonorités afro‑caribéennes, promettant un dancefloor éclectique et énergique. Entrée gratuite, happy‑hour 17h30‑20h et pizza sur place. Le lieu, 32 boulevard du Docteur Cunéo, Toulon, reste ouvert tous les soirs, alors profite d’une soirée sans prise de tête et laisse‑toi porter par le groove.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "DJ local reconnu, soirée gratuite, weekend, bonne visibilité Instagram.",
-      "accroche": "Delta JNT en DJ set au Barathym le 19 décembre, une nuit groove aux influences afro‑caribéennes et old‑school.",
-      "instagram": [
-        "lebarathymtoulon"
-      ],
-      "via_veille": true,
-      "styles_web": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952374826_18437685568151135_1362618407411886801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=97Ou9ja8JcIQ7kNvwGsFpYX&_nc_oc=Adq4puYxxcyGCGWVsW0OHrpdyTcoZySfHE6iUoUzGECyHX5pqg0WQS4lXBnmG3cKrvI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pbh1TZ8h68LsbppQIObvpg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX5XKpnU6HcnSGiX5gyo1JLgmCu_SUuUuAC_zFEQKY3Rg&oe=6B24675C"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/Dg3jA0no1sO/",
-      "lien_verifie": "https://www.instagram.com/p/Dg3jA0no1sO/",
       "billetterie_cherchee": true,
       "offres_cherchees": true
     },
@@ -1688,72 +1582,6 @@
     },
     {
       "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Zona De Perreo • Frigo 16 Nice",
-      "start": "2026-12-19T19:00:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
-      "image": "https://www.panda-events.com/wp-content/uploads/2026/10/069E1914-4837-4E75-81EB-9BE345ACF21B.png",
-      "price": 12,
-      "tags": [
-        "reggaeton",
-        "perreo",
-        "dembow",
-        "Reggaeton",
-        "Perreo",
-        "Shatta",
-        "Dembow",
-        "shatta",
-        "latin urban",
-        "baile funk",
-        "salsa",
-        "bachata",
-        "Neoperreo",
-        "Reggaeton Old School",
-        "Baile Funk",
-        "Salsa Colombienne",
-        "latin club",
-        "Latin Bass",
-        "Electro",
-        "Techno",
-        "Electronic"
-      ],
-      "description": "La Zona De Perreo revient au Frigo 16 pour une édition spéciale de Noël sous haute température. Viens t'ambiancer sur le meilleur du reggaeton, dembow et shatta mixé par les DJ résidents du collectif dans un 109 redécoré pour l'occasion. Le rendez-vous est fixé de 20h00 à 02h00 pour célébrer les vacances de fin d'année. Les préventes sont à chopper dès 12 euros sur Shotgun.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "La référence des soirées perreo et reggaeton à Nice par Latin Addict.",
-      "accroche": "Le temple du perreo et du dembow réinvestit le Frigo 16 avec Latin Addict.",
-      "instagram": [
-        "latinaddict",
-        "pandaevents06",
-        "frigo.16"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
-          "prix": 12
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "panda-events.com",
-        "Shotgun Live",
-        "Shotgun",
-        "Shotgun live (Facebook post)",
-        "https://www.panda-events.com/evenement/zona-de-perreo-2/"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
-      "styles_web": true,
-      "_note": "Affiche officielle reprise le 09/12/2026 (panel tour 13) de la page de l'organisateur Panda Events (https://www.panda-events.com/evenement/zona-de-perreo-2/, balise og:image, robots.txt respecté) : samedi 19 décembre, 20h00-2h00, Frigo 16 ; l'ancienne image était la bannière de saison du Frigo 16."
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun live",
       "name": "Ref Session #20 (Nick Curly)",
       "start": "2027-02-19T19:00:00.000Z",
@@ -1914,88 +1742,6 @@
       "offres_verifiees": [
         "https://shotgun.live/en/events/modern-rave-2-yers-birthday-shlomo"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Dj Set - Karl Zen K",
-      "start": "2026-12-19T19:30:00.000Z",
-      "venue": "Mama Shelter Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/dj-set-karl-zen-k",
-      "image": "https://assets.shotgun.live/image/upload/v1795169835/production/artworks/WhatsApp-Image-2025-11-07-at-12.18.24_oi77bd.webp",
-      "price": 0,
-      "tags": [
-        "house",
-        "melodic house",
-        "tech house",
-        "House",
-        "Tech House",
-        "Nu-Disco"
-      ],
-      "description": "Le Mama Shelter Nice invite Karl Zen K, DJ expérimenté de la Riviera ayant partagé l'affiche avec Bob Sinclar ou Moojo. Il s'empare des platines pour distiller un mix festif entre house, nu-disco et tech house de 20h30 à 00h30. L'ambiance conviviale du spot niçois est idéale pour débuter le week-end. L'entrée est totalement gratuite avec réservation recommandée.",
-      "public_cible": 0.8,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "DJ résident réputé de la scène azuréenne en accès libre.",
-      "accroche": "Set house élégant par Karl Zen K dans l'ambiance cosy du Mama Shelter.",
-      "instagram": [
-        "mamashelternice",
-        "karlzenk"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/dj-set-karl-zen-k",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/dj-set-karl-zen-k",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Les Bonnes Franquettes - Christmas",
-      "start": "2026-12-19T19:30:00.000Z",
-      "venue": "La Séguinière",
-      "city": "Valbonne",
-      "address": "",
-      "url": "https://shotgun.live/events/les-bonnes-franquettes-christmas",
-      "image": "",
-      "price": 16.5,
-      "tags": [
-        "house",
-        "tech house",
-        "electro house"
-      ],
-      "description": "Le collectif Les Bonnes Franquettes réunit sa communauté pour sa grande célébration de Noël à La Séguinière. Retrouve une sélection énergique de house, tech house et electro house orchestrée par les DJs du collectif et leurs invités. Ambiance chaleureuse et festive dès 20h30 dans ce lieu bucolique de l'arrière-pays. Billet d'entrée accessible à 16,50 euros.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Édition spéciale Noël d'un collectif très rassembleur dans le 06.",
-      "accroche": "Fête de fin d'année festive et house avec Les Bonnes Franquettes.",
-      "instagram": [
-        "lesbonnesfranquettes_officiel"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/les-bonnes-franquettes-christmas",
-          "prix": 16.5
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/les-bonnes-franquettes-christmas",
       "styles_web": true
     },
     {
@@ -2268,59 +2014,6 @@
         "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/"
       ],
       "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié)."
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "Wado X L'Antre 2",
-      "start": "2026-12-19T21:00:00.000Z",
-      "venue": "L'Antre Bar Electro Bar à Cocktails",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/wado-x-l-antre-2",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Votre_texte_de_paragraphe_1920_x_1080_px_6_admzqb.png",
-      "price": 5.99,
-      "tags": [
-        "Acid Tekno",
-        "Acidcore",
-        "Mentalcore",
-        "acidcore",
-        "tekno",
-        "mentalcore",
-        "acid tekno",
-        "hardcore",
-        "tribe",
-        "Hard-Melodic Tekno"
-      ],
-      "description": "Le producteur et DJ Wado du Mojo Crew prend d'assaut L'Antre pour un set déchaîné alliant sonorités acidcore, mentalcore et tekno mélodique survitaminée. Viens te perdre dans les lignes de basse analogiques de la TB-303 sur le sound system Martin Audio. Rendez-vous de 22h00 à 02h00 dans le Vieux-Nice. Les préventes sont disponibles au tarif de 5,99 € sur Shotgun.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Artiste tekno en vue sur la scène rave alternative.",
-      "accroche": "Live acidcore et tekno nouvelle génération avec le producteur Wado à L'Antre.",
-      "instagram": [
-        "wado.music",
-        "lantretechno",
-        "mojocrew_fr"
-      ],
-      "sources_sites": [
-        "Shotgun.live / Mojo Crew",
-        "Shotgun"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/wado-x-l-antre-2",
-          "prix": 5
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/wado-x-l-antre-2",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/wado-x-l-antre-2"
-      ],
-      "styles_web": true
     },
     {
       "source": "web",
@@ -2665,43 +2358,6 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/fr/organizers/club-sonore",
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Technoël 2026",
-      "start": "2026-12-19T21:00:00.000Z",
-      "venue": "Dieze Warehouse",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgiaoucDVKp/",
-      "image": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-15/943265237_18104616434655466_3886475160900736771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oC29JTnxvGkQ7kNvwE7jDts&_nc_oc=AdoLMlSzRsyOVfnkmLKHZr0XTGfAd0Yv8aoTDNawEi2QeSQlAEHDKagBt2ct7iKkJlQ&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4dY3f0kdM2ciFbWzeTbg-w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWR-HEvDketf0LccHnduL-uJ8jIfsxmnnwi81y--4TEpA&oe=6B1A598F",
-      "price": 0,
-      "tags": [
-        "Techno",
-        "Electronic",
-        "techno",
-        "hard techno"
-      ],
-      "description": "Le 19 décembre, Prostcrastination transforme le Dieze Warehouse en une rave de Noël. L'entrée est gratuite et la soirée est centrée sur la techno et le hard techno. Le dress code est « Noël version rave » : pères Noël, lutins, rennes et autres déguisements festifs sont encouragés. Le line‑up comprend BLAKEYS, HEARTREAVER, MIDO, PROST et NOA, garantissant une nuit pleine d’énergie. La soirée se déroule en soirée, avec un début à 22h, et se termine vers minuit.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Technoël 2026 à Dieze Warehouse, 90 % des places déjà vendues.",
-      "instagram": [
-        "prostcrastination"
-      ],
-      "buzz": 0.7,
-      "buzz_raison": "Soirée gratuite, thème festif, line‑up connu, hype de Noël.",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgiaoucDVKp/",
-      "offres": [],
-      "sources_sites": [
-        "instagram.com",
-        "Instagram"
-      ],
       "styles_web": true
     },
     {
@@ -3698,33 +3354,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Christmas Edition – Les Bonnes Franquettes",
-      "start": "2026-12-19T19:30:00.000Z",
-      "venue": "2416 Route de Saint-Laurent, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhAlZq-ojJ5/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Electro‑Jazz",
-        "Deep House"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Christmas Edition le 19 décembre 2026, ESSUN & BOREAL.",
-      "instagram": [
-        "les.bonnesfranquettes"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhAlZq-ojJ5/",
-      "lien_verifie": "https://www.instagram.com/reel/DhAlZq-ojJ5/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée Noël des copains du Barathym",
       "start": "2026-12-25T16:30:00.000Z",
       "venue": "Barathym, Toulon",
@@ -3833,32 +3462,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DJ Smaïlo",
-      "start": "2026-12-19T19:00:00.000Z",
-      "venue": "O'Sullivan Mandelieu",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhFtxt6NXMH/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "electro"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "DJ Smaïlo le samedi 19 décembre",
-      "instagram": [
-        "osullivans_mandelieu"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhFtxt6NXMH/",
-      "lien_verifie": "https://www.instagram.com/reel/DhFtxt6NXMH/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Nameless LIVE",
       "start": "2026-12-31T18:30:00.000Z",
       "venue": "O'Sullivan Mandelieu",
@@ -3954,32 +3557,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Soirée Amapiano & Afrobeats",
-      "start": "2026-12-19T21:00:00.000Z",
-      "venue": "Garecroisette",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhIV1rnCFgE/",
-      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958289255_18430474357153713_8752763536032825464_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7BVCqw9O0DcQ7kNvwF-3nsO&_nc_oc=AdoKS1cKH6fvg2l0YdFOGG63ka29rDhfeVfflmxfw0nnmJL1ypO3r6r-iTFJOQTU77A&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=p7xSCIU4rcs5IwSPlzY2Wg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXtOMIPIu-7CR1-qH4M1hs9gl5hfuuLAbvj_XkbvQ_dhA&oe=6B2C7E2C",
-      "price": null,
-      "tags": [
-        "Amapiano",
-        "Afrobeats",
-        "Ragga"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Entrée libre et gratuite à Garecroisette",
-      "instagram": [
-        "tweltyprod"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée Afro & Shatta",
       "start": "2026-12-25T23:00:00.000Z",
       "venue": "3261 avenue de la Résistance, 83000 Toulon",
@@ -3998,31 +3575,6 @@
       "accroche": "Showcase CECINELLE + DJ BADBERONE, entrée 10 € avec boisson incluse de 00h à 01h.",
       "instagram": [
         "_boka_officiel_"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Happy Hours Uptown",
-      "start": "2026-12-19T19:00:00.000Z",
-      "venue": "25 Rue Benoit Bunico, Vieux Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhI7DjVhOmp/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Bar",
-        "Cocktails"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Happy Hours 20h‑22h, ouverture 20h‑04h30, Vieux Nice.",
-      "instagram": [
-        "uptown.nice"
       ],
       "styles_web": true
     },
@@ -4061,32 +3613,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Showcase Le Crime",
-      "start": "2027-01-02T22:30:00.000Z",
-      "venue": "High Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/highclubnice/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "Clubbing",
-        "Hip-Hop",
-        "Rap"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Showcase de Le Crime au High Club pour le premier samedi de janvier.",
-      "instagram": [
-        "highclubnice"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Technoël – Deuxième édition",
       "start": "2026-12-26T19:00:00.000Z",
       "venue": "L’Antre, Nice",
@@ -4110,5 +3636,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-20T00:55:03.136Z"
+  "maj_instagram": "2026-12-20T07:18:10.885Z"
 }

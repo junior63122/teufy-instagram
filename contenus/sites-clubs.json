@@ -1,11 +1,62 @@
 {
- "maj": "2026-12-19T13:19:03.879Z",
- "evenements": [],
- "sites": {
-  "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
-   "lieu": "Gustave",
-   "erreur": "HTTP 403"
+ "maj": "2026-12-20T07:21:58.639Z",
+ "evenements": [
+  {
+   "source": "site-club",
+   "name": "Astaa",
+   "start": "2026-12-26T21:00:00.000Z",
+   "end": "2026-12-27T01:20:00.000Z",
+   "venue": "Les Incompris",
+   "city": "Menton",
+   "address": "",
+   "url": "https://www.lesincompris.com/event/astaa-58/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "<p>22:00 - 02:20</p>\\n",
+   "popularite": null,
+   "source_site": "lesincompris.com",
+   "instagram": [],
+   "confiance": 0.9
   },
+  {
+   "source": "site-club",
+   "name": "Music Live By Kev’O",
+   "start": "2026-12-29T19:00:00.000Z",
+   "end": "2026-12-29T22:00:00.000Z",
+   "venue": "Les Incompris",
+   "city": "Menton",
+   "address": "",
+   "url": "https://www.lesincompris.com/event/music-live-by-kevo-17/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "<p>20:00 - 23:00</p>\\n",
+   "popularite": null,
+   "source_site": "lesincompris.com",
+   "instagram": [],
+   "confiance": 0.9
+  },
+  {
+   "source": "site-club",
+   "name": "Happy New Year",
+   "start": "2026-12-31T21:00:00.000Z",
+   "end": "2027-01-01T01:20:00.000Z",
+   "venue": "Les Incompris",
+   "city": "Menton",
+   "address": "",
+   "url": "https://www.lesincompris.com/event/happy-new-year/",
+   "image": "",
+   "price": null,
+   "tags": [],
+   "description": "<p>22:00 - 02:20</p>\\n",
+   "popularite": null,
+   "source_site": "lesincompris.com",
+   "instagram": [],
+   "confiance": 0.9
+  }
+ ],
+ "sites": {
   "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
    "lieu": "Jimmy’z",
    "erreur": "HTTP 403"
@@ -15,10 +66,13 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
-   "lieu": "Doppio Malto",
-   "pages": 1,
-   "soirees": 0
+  "https://www.montecarlosbm.com/fr/bar-monaco/le-blue-gin": {
+   "lieu": "Blue Gin",
+   "erreur": "HTTP 403"
+  },
+  "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
+   "lieu": "Gustave",
+   "erreur": "HTTP 403"
   },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
@@ -28,8 +82,8 @@
    "lieu": "Club Discothèque",
    "erreur": "HTTP 403"
   },
-  "https://www.lescavesduroy.com": {
-   "lieu": "Les Caves du Roy",
+  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
+   "lieu": "Doppio Malto",
    "pages": 1,
    "soirees": 0
   },
@@ -38,14 +92,295 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.kwartzclub.com": {
+   "lieu": "Kwartz Club",
+   "erreur": "fetch failed"
+  },
+  "https://www.highclub.fr": {
+   "lieu": "High Club",
+   "erreur": "HTTP 403"
+  },
+  "https://www.lescavesduroy.com": {
+   "lieu": "Les Caves du Roy",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.wakabar.com": {
+   "lieu": "Waka Bar",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.club55.fr": {
    "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
+  "https://www.boccamar.com": {
+   "lieu": "Bocca Mar",
+   "pages": 2,
+   "soirees": 0
+  },
+  "https://www.boccanissa.com": {
+   "lieu": "Bocca Nissa",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://delibolesbains.com": {
+   "lieu": "Déli Bo. Les Bains",
+   "erreur": "fetch failed"
+  },
+  "https://www.waynesbar-restaurant.com": {
+   "lieu": "Wayne’s Bar",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://thewindsoririshpub.com": {
+   "lieu": "The Windsor Irish Pub",
+   "erreur": "fetch failed"
+  },
+  "https://www.baystarcafe.com": {
+   "lieu": "Bay Star Beach & Lounge",
+   "erreur": "fetch failed"
+  },
+  "https://port-saint-laurent.com": {
+   "lieu": "Monkeys Bar",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://movida.today": {
+   "lieu": "Movida",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.cafeleffecagnes.fr": {
+   "lieu": "Café Leffe Cros-de-Cagnes",
+   "erreur": "fetch failed"
+  },
+  "https://quai-ouest-pub.fr": {
+   "lieu": "Quai Ouest Pub",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://bisousbisouscannes.com": {
+   "lieu": "Bisous Bisous",
+   "erreur": "fetch failed"
+  },
+  "https://chrystie.com": {
+   "lieu": "Chrystie",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://artbeach.fr": {
+   "lieu": "Art Beach",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.hilton.com/fr/hotels/ncecspy-canopy-cannes/": {
+   "lieu": "Canopy by Hilton Rooftop",
+   "erreur": "HTTP 403"
+  },
+  "https://www.cannes-nightlife.com/morrisons": {
+   "lieu": "Morrison’s Irish Pub",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://hydebeachcannes.com": {
+   "lieu": "Hyde Beach Cannes",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.achills.com": {
+   "lieu": "Achill’s",
+   "pages": 2,
+   "soirees": 0
+  },
+  "http://www.pampam.fr": {
+   "lieu": "Le Pam Pam",
+   "erreur": "HTTP 403"
+  },
+  "https://www.lecigalon.com": {
+   "lieu": "Le Cigalon Plage",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://hopstore-antibes.com": {
+   "lieu": "The Hop Store",
+   "erreur": "fetch failed"
+  },
+  "https://absinthebarantibes.fr": {
+   "lieu": "Absinthe Bar",
+   "erreur": "fetch failed"
+  },
+  "https://juanbynight.com": {
+   "lieu": "Zapata Mexican Bar",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://drinkersclub.fr": {
+   "lieu": "The Drinkers Club",
+   "erreur": "fetch failed"
+  },
+  "https://baolicannes.com": {
+   "lieu": "Bâoli",
+   "pages": 5,
+   "soirees": 0
+  },
+  "https://laboheme-mandelieu.com": {
+   "lieu": "La Bohème Plage",
+   "erreur": "fetch failed"
+  },
+  "https://butterflymandelieu.fr": {
+   "lieu": "Butterfly Mandelieu",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.lapailloteblanche.fr": {
+   "lieu": "La Paillote Blanche",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://port-camille-rayon.fr/portfolio/le-cargo/": {
+   "lieu": "Cargo Golfe-Juan",
+   "erreur": "fetch failed"
+  },
+  "https://www.lecomptoirdelalba.fr": {
+   "lieu": "Le Comptoir de l'Alba",
+   "erreur": "fetch failed"
+  },
+  "https://www.mkmonaco.com": {
+   "lieu": "MK Club Monaco",
+   "erreur": "fetch failed"
+  },
+  "https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse": {
+   "lieu": "La Rascasse",
+   "erreur": "HTTP 403"
+  },
+  "https://latelierjoseph.com": {
+   "lieu": "L’Atelier Joseph",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/": {
+   "lieu": "O’Sullivans Mandelieu (By The Beach)",
+   "pages": 5,
+   "soirees": 0
+  },
+  "https://villadjunah.com": {
+   "lieu": "Villa Djunah (Gardens & Beach)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://lanotebleue.mc": {
+   "lieu": "La Note Bleue",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://twigaworld.com/monaco/": {
+   "lieu": "Twiga Monte-Carlo",
+   "erreur": "HTTP 404"
+  },
+  "https://brasseriedemonaco.com": {
+   "lieu": "Brasserie de Monaco",
+   "pages": 3,
+   "soirees": 0
+  },
+  "https://amazonicorestaurant.com/monaco/": {
+   "lieu": "Amazónico Monte-Carlo",
+   "pages": 3,
+   "soirees": 0
+  },
+  "https://zeits-bar.com": {
+   "lieu": "Zeits Bar",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.rhumerieferdinand.com": {
+   "lieu": "Rhumerie Ferdinand",
+   "pages": 2,
+   "soirees": 0
+  },
+  "https://www.hotel-med-menton.com": {
+   "lieu": "Le Roof Top du Méditerranée",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://boysparadise.fr/": {
+   "lieu": "Le Boy's Paradise",
+   "erreur": "fetch failed"
+  },
+  "https://theduke-toulon.com/": {
+   "lieu": "The Duke",
+   "erreur": "fetch failed"
+  },
   "https://www.hoteldeparis.com/bar-americain": {
    "lieu": "Bar Américain (Hôtel de Paris)",
    "erreur": "fetch failed"
+  },
+  "https://alfredhotels.com/basta-pinsa/": {
+   "lieu": "Rooftop Basta Pinsa (Alfred Hotels)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.grandhoteldauphine.com/": {
+   "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://guinzbar.fr/": {
+   "lieu": "Le GuinZ",
+   "pages": 2,
+   "soirees": 0
+  },
+  "https://www.rivesdorhotel.com/": {
+   "lieu": "Rooftop Le Georges (Hôtel Rives d'Or)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://lobeach.fr/": {
+   "lieu": "L’O Beach",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://palmb.fr/": {
+   "lieu": "Palm-B",
+   "erreur": "fetch failed"
+  },
+  "https://saintbarth-hyeres.com/": {
+   "lieu": "Le Saint-Barth",
+   "erreur": "fetch failed"
+  },
+  "https://www.menton-riviera-merveilles.fr/commerces/le-new-pub-6468779/": {
+   "lieu": "Le New Pub",
+   "erreur": "HTTP 404"
+  },
+  "https://www.le-bardo.com/": {
+   "lieu": "Le Bard'Ô",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://kissclub.fr": {
+   "lieu": "Kiss Club",
+   "erreur": "fetch failed"
+  },
+  "https://www.sams-klub.com/": {
+   "lieu": "Sam's Klub",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.ingeprim.com/le-rooftop-hyeres/": {
+   "lieu": "Le Rooftop",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://lemaraisplage.com/": {
+   "lieu": "Le Marais Plage",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://lesincompris.com": {
+   "lieu": "Les Incompris",
+   "pages": 3,
+   "soirees": 3
   }
  }
 }
