@@ -1372,6 +1372,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1379,6 +1384,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2460,7 +2466,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-20T17:31:24.090Z",
+    "le": "2026-12-20T20:19:55.377Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -2977,6 +2983,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -2984,6 +2995,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3362,6 +3374,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3369,6 +3386,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3713,6 +3731,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3720,6 +3743,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -3742,27 +3766,16 @@
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
    "soirees": [
-    "chalet-des-oublies-x-act-i-2026-12-20",
     "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
-    {
-     "id": "chalet-des-oublies-x-act-i-2026-12-20",
-     "nom": "Chalet Des Oubliés X Act I"
-    },
     {
      "id": "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
      "nom": "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre"
     }
    ],
    "soirs": [
-    [
-     "2026-12-20",
-     "16:00",
-     "chalet-des-oublies-x-act-i-2026-12-20",
-     "Chalet Des Oubliés X Act I"
-    ],
     [
      "2026-12-31",
      "20:00",
@@ -4427,6 +4440,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4434,6 +4452,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:pv-nova-presque-vrai-2027-01-21@teufy
+DTSTAMP:20261220T202045Z
+DTSTART:20270121T193000Z
+DTEND:20270121T213000Z
+SUMMARY:Pv Nova "Presque vrai"
+LOCATION:Hyères
+DESCRIPTION:Infos : https://www.le-mensuel.com/evenement/pv-nova-presque-vr
+ ai/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/pv-nova-presque-vrai/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Pv Nova "Presque vrai"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Pv Nova "Presque vrai"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

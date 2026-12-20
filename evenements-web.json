@@ -7,6 +7,33 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram perlone_nice",
+      "name": "NOUVEL AN 2027 - FORMAT SPECIAL",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Perlone Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/Dg92vvuFdOH/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958153784_18204142327384650_2981963499827609949_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=M_hXIiUXyg8Q7kNvwFvuayx&_nc_oc=Adp1Nz8gEi1vjCb_wzAM0MJNdjjd3JzkMA_7gGDc0dtfLrLu2CXfVfrIgtxnw87AZ5U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=xbdbfVmmP4rgpn4zR79vyQ&_nc_ct=FQQlFBUKLDwVChUEAAAA&oh=00_AQUqZIvwdAtVIar620IzHj-ZuEFW5OokDqhs6AcRznuAFQ&oe=6B2E15BA",
+      "price": 10,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "Le 31 decembre, Perlone Nice te propose un réveillon spécial : dîner à 20 h avec un menu créé par le nouveau chef, puis la soirée club à partir de 23 h jusqu’à 5 h. Le line‑up comprend clubvivy, ogwaaaax, barbarababaoo et __lechal, pour une ambiance house/techno qui te fera danser jusqu’au bout de la nuit. Prix : 80 € pour le dîner + soirée, 10 € en prévente pour la soirée seule (15 € sur place). Réserve ton spot en MP, places limitées !",
+      "public_cible": 0.9,
+      "confiance": 0.8,
+      "buzz": 0.7,
+      "buzz_raison": "Nouvel an, line‑up local, prix attractif, places limitées, forte interaction sur le post.",
+      "accroche": "Célébre le Nouvel An 2027 avec un menu gourmand et un line‑up explosif jusqu’à 5 h du mat’ !",
+      "instagram": [
+        "perlone_nice"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Resident Advisor",
       "name": "Diego (CO) - All Night Long",
       "start": "2026-12-26T17:00:00.000Z",
@@ -6349,5 +6376,5 @@
       "lien_verifie": "https://www.instagram.com/p/DhIhdTuIcJK/"
     }
   ],
-  "maj_instagram": "2026-12-20T11:36:13.241Z"
+  "maj_instagram": "2026-12-20T20:12:25.943Z"
 }
