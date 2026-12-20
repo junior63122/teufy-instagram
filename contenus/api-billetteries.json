@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T07:20:18.036Z",
+ "maj": "2026-12-20T17:12:32.781Z",
  "evenements": [
   {
    "source": "eventbrite",
@@ -173,6 +173,23 @@
   },
   {
    "source": "eventbrite",
+   "name": "SET CATENA – LIVE STUDIO",
+   "start": "2027-01-22T19:00:00.000Z",
+   "end": "2027-01-22T22:30:00.000Z",
+   "venue": "Denger Studio",
+   "city": "Marseille",
+   "address": "268 Avenue de la Capelette, 13010 Marseille",
+   "url": "https://www.eventbrite.com/e/set-catena-live-studio-tickets-2006699857292",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199753017%2F1063671723453%2F1%2Foriginal.20261214-115333?auto=format%2Ccompress&q=75&sharp=10&s=8246d1bc2305b3358f406c0fca496c5b",
+   "price": 0,
+   "tags": [],
+   "description": "Une véritable session live dans un studio d'enregistrement professionnel, exceptionnellement ouvert au public ! (P. A. F.  5€/pers)",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "SET CATENA"
+  },
+  {
+   "source": "eventbrite",
    "name": "AKEEM GARRISON – Live Reggae from Jamaica",
    "start": "2027-02-05T19:00:00.000Z",
    "end": "2027-02-05T23:30:00.000Z",
@@ -226,7 +243,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 13
+   "evenements": 14
   },
   {
    "source": "ticketmaster-api",
