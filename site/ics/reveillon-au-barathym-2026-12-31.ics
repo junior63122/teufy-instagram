@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-au-barathym-2026-12-31@teufy
+DTSTAMP:20261220T102440Z
+DTSTART:20261231T200000Z
+DTEND:20261231T230000Z
+SUMMARY:Réveillon au Barathym
+LOCATION:Le Barathym\, Toulon
+DESCRIPTION:Infos : https://www.instagram.com/p/DhIuUHuIgAz/\nVia Teufy @te
+ ufy_official
+URL:https://www.instagram.com/p/DhIuUHuIgAz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Réveillon au Barathym
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Réveillon au Barathym
+END:VALARM
+END:VEVENT
+END:VCALENDAR

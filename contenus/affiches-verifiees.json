@@ -11821,7 +11821,7 @@
  "v2|035512f5d51f": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-18T09:20:46.205Z",
+  "le": "2026-12-20T10:20:28.800Z",
   "nom": "ÉTIENNE DAHO",
   "lu": {
    "titre": "",
@@ -12011,7 +12011,7 @@
  "v2|75fef1d09f8d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-18T09:21:05.996Z",
+  "le": "2026-12-20T10:20:48.727Z",
   "nom": "BERTRAND BELIN",
   "lu": {
    "titre": "",
@@ -12025,7 +12025,7 @@
  "v2|a94db386dcd5": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-18T09:21:29.662Z",
+  "le": "2026-12-20T10:21:08.304Z",
   "nom": "ANDRÉ MANOUKIAN",
   "lu": {
    "titre": "",
@@ -12039,7 +12039,7 @@
  "v2|67eb74b58d0f": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-18T09:21:49.063Z",
+  "le": "2026-12-20T10:21:28.091Z",
   "nom": "AAGUT",
   "lu": {
    "titre": "",
@@ -12946,6 +12946,26 @@
   },
   "commun": [
    "crime"
+  ]
+ },
+ "v2|c7bf2032904c": {
+  "ok": true,
+  "le": "2026-12-20T10:20:09.055Z",
+  "nom": "Réveillon au Barathym",
+  "lu": {
+   "titre": "RÉVEILLON DU NOUVEL AN",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "MOJITO",
+    "Le BARATHYM"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "reveillon",
+   "barathym"
   ]
  }
 }
