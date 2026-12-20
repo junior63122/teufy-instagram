@@ -2,19 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-20",
-   "le": "2026-11-20T22:13:41.731Z",
-   "ok": [
-    "pret-2026-11-19-concours-frigo16 : en ligne et conforme (https://www.instagram.com/p/Df-DlvCFxb4/)",
-    "story pret-concours-frigo16-tekno : 1 image(s) en ligne",
-    "story soirees : 3 image(s) en ligne",
-    "story offre : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story coeur : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-21",
    "le": "2026-11-21T22:07:42.172Z",
    "ok": [
@@ -458,6 +445,17 @@
     "story repost : 1 image(s) en ligne",
     "story question : 1 image(s) en ligne",
     "story coeur : 1 image(s) en ligne"
+   ],
+   "problemes": []
+  },
+  {
+   "jour": "2026-12-20",
+   "le": "2026-12-20T01:11:03.117Z",
+   "passages": [
+    "01:11"
+   ],
+   "ok": [
+    "libre : pas encore publié (repris au prochain passage)"
    ],
    "problemes": []
   }
