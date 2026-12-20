@@ -770,7 +770,7 @@ const cleJourParis = (t) => (Number.isFinite(t) ? new Intl.DateTimeFormat('en-CA
 export function champSansSource(k, garde, autre = {}) {
   if (k === 'heure_inconnue') return true;
   if (/^(end|fin)$/.test(k) && (garde.heure_inconnue === true || autre.heure_inconnue === true)) return true;
-  if (/^(price|prix|prix_groupe)$/.test(k) && garde.manuel && !autre.manuel) return true;
+  if (/^(price|prix|prix_groupe|prix_sur_place)$/.test(k) && garde.manuel && !autre.manuel) return true;
   return false;
 }
 /** Même soirée lue sans heure (0 h 00, post Instagram) et avec son heure (billetterie), même ville, 2 mots du nom en commun. */

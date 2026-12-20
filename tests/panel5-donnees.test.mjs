@@ -41,13 +41,17 @@ test('panel5 2 : « Joshy B2B Monpetit » = deux artistes ; le line-up n\'est pa
   assert.equal(sansLineUpRepete('Aux platines : Reckless et Inconnu.', ['Reckless']), 'Aux platines : Reckless et Inconnu.');
 });
 
-test('panel5 3 : High Winter « dès 20 € » alors que l\'entrée est à 15 € sur place → 15 € (le plus bas vrai prix)', () => {
+// Décision du comité marketing du 19/12/2026 (equipe/questions.json, « prix-sur-place ») : le prix affiché reste celui de la billetterie
+// (20 €) ; les 15 € sur place sont relevés à part (prix_sur_place) et seulement écrits sur la fiche de la soirée. Avant : 15 € affichés.
+test('panel5 3 : High Winter « dès 20 € », entrée à 15 € sur place → prix 20 € (billetterie), 15 € dans prix_sur_place', () => {
   const hw = { source: 'xceed', name: 'HIGH WINTER STUDENTS', start: '2026-12-17T22:59:00.000Z', venue: 'High Club', city: 'Nice', url: 'https://xceed.me/fr/nice/event/high-winter-students/253976', price: 20,
     description: 'Jeudi 17 décembre @ High club - NICE 🤩🤗😍 Thursday December 17th @ High club - NICE ❌ => HIGH WINTER STUDENTS ❌ => Entrée 15€ sur place / Tickets FAST PASS 20€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 15€ on site / Tickets FAST PASS 20€ online ( fast and priority access )' };
-  assert.equal(verifierFiche(hw).price, 15);
-  // Le texte de la recherche web ne change jamais un prix ; un prix sur place plus cher ne change rien.
-  assert.equal(prixSurPlace({ ...hw, source: 'web' }).price, 20);
+  assert.equal(verifierFiche(hw).price, 20);
+  assert.equal(verifierFiche(hw).prix_sur_place, 15);
+  // Le texte de la recherche web n'est jamais lu ; un prix sur place plus cher n'est pas relevé.
+  assert.equal(prixSurPlace({ ...hw, source: 'web' }).prix_sur_place, undefined);
   assert.equal(prixSurPlace({ ...hw, price: 12 }).price, 12);
+  assert.equal(prixSurPlace({ ...hw, price: 12 }).prix_sur_place, undefined);
 });
 
 test('panel5 3 : IPN Nouvel An « Gratuit » + « billets requis, prix non indiqué » → prix inconnu, phrase creuse retirée', () => {

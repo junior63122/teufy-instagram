@@ -1404,6 +1404,8 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
       // Contrôle terrain du 19/12/2026 : condition du prix relue sur la source (F-08, « consommation obligatoire ») et page où un champ a
       // été relu à la main (F-10, prix de Stella Peel lu sur nice.fr, pas sur nouvelle-vague.com) : citée sur la fiche.
+      // Décision du comité du 19/12/2026 (« prix-sur-place ») : prix sur place plus bas écrit par l'organisateur, montré seulement sur la fiche.
+      surPlace: typeof e.prix_sur_place === 'number' && e.prix_sur_place > 0 && e.prix_sur_place < 500 ? e.prix_sur_place : null,
       prixCondition: typeof e.prix_condition === 'string' ? e.prix_condition.trim().slice(0, 60) : '', verifieSur: /^https:\/\/[^\s"<>]+$/.test(e._verifie_sur?.url || '') ? { url: e._verifie_sur.url, champs: (e._verifie_sur.champs || []).filter((k) => typeof k === 'string') } : null,
       festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
     };
@@ -2937,6 +2939,11 @@ export const prixAvecCondition = (s, t) => { const p = prixTexte(s.prix, t); ret
 export const sourceVerifiee = (s, tr = (x) => x) => { const v = s?.verifieSur; if (!v?.url || (s.url && nomDomaine(v.url) === nomDomaine(s.url))) return '';
   const lib = v.champs.includes('price') ? 'Prix relevé sur' : v.champs.some((k) => k === 'start' || k === 'end') ? 'Horaires relevés sur' : 'Infos vérifiées sur';
   return `${esc(tr(lib))} <a href="${esc(v.url)}" target="_blank" rel="noopener nofollow">${esc(nomDomaine(v.url))}</a> · `; };
+// Décision du comité marketing du 19/12/2026 (equipe/questions.json, « prix-sur-place ») : le prix affiché reste celui de la billetterie ;
+// le prix sur place plus bas, écrit par l'organisateur, n'est montré que sur la fiche de la soirée, à part et sobre (jamais dans les
+// cartes des listes ni dans les posts). Rien quand la soirée est gratuite ou que le prix sur place n'est pas plus bas.
+export const prixSurPlaceTexte = (s, t) => { const p = s?.surPlace; if (!(p > 0) || s.prix === 0 || (s.prix > 0 && p >= s.prix) || typeof t?.surPlace !== 'function') return '';
+  return t.surPlace(nombre(Math.round(p * 100) / 100, t)); };
 export const prixAffiche = (s, t) => prixAvecCondition(s, t) || (aBilletterie(s) ? t.prixBillet : (t.prixNC || t.prixBillet));
 // Panel tour 31 (concurrents : « Prix non communiqué » en corail sur 52 fiches, lu comme une info) : une absence d'info reste en gris.
 export const prixInconnu = (s, t) => !prixTexte(s.prix, t) && !aBilletterie(s);
@@ -3901,7 +3908,7 @@ const finTexte = (s, t) => (finConnue(s) ? ` – ${heure(s.fin, t)}` : '');
 // En-tête de la fiche soirée (08/12/2026, panel « jeunes » : sur iPhone SE, l'affiche prenait tout le premier écran et la date,
 // le prix et le bouton Billets n'arrivaient qu'après avoir défilé). Nom, date, heure, lieu, prix et billets d'abord, sur
 // téléphone comme sur ordinateur ; l'affiche suit. Style écrit ici (la CSP des pages autorise les styles en ligne).
-const STYLE_TETE_FICHE = '<style>.fiche-tete{margin:2px 0 20px;max-width:960px}.fiche-tete .genre{margin:0 0 6px}.fiche-tete h1{font-size:clamp(1.875rem,8.2vw,4rem);line-height:1;margin:0 0 12px;overflow-wrap:anywhere}.fiche-cle{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 14px;font-size:1rem;font-weight:700;line-height:1.35}.fiche-cle>span{white-space:normal}.fiche-cle .fc-prix{color:var(--corail)}.fiche-cle .fc-prix.fc-nc{color:#c8c8d0;font-weight:600}.fiche-cle .fc-ou{opacity:.85;font-weight:600}.fiche-cle-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}.fiche-cle-actions .bouton{min-height:48px;display:inline-flex;align-items:center}</style>';
+const STYLE_TETE_FICHE = '<style>.fiche-tete{margin:2px 0 20px;max-width:960px}.fiche-tete .genre{margin:0 0 6px}.fiche-tete h1{font-size:clamp(1.875rem,8.2vw,4rem);line-height:1;margin:0 0 12px;overflow-wrap:anywhere}.fiche-cle{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 14px;font-size:1rem;font-weight:700;line-height:1.35}.fiche-cle>span{white-space:normal}.fiche-cle .fc-prix{color:var(--corail)}.fiche-cle .fc-prix.fc-nc{color:#c8c8d0;font-weight:600}.fiche-cle .fc-ou{opacity:.85;font-weight:600}.fiche-cle .fc-surplace{font-weight:600;opacity:.8}.fiche-cle-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0}.fiche-cle-actions .bouton{min-height:48px;display:inline-flex;align-items:center}</style>';
 // 09/12/2026 (panel tour 8 : « Samedi 12 décembre · minuit » : nuit de vendredi ou de samedi ?) : sur la fiche, une soirée qui
 // commence à minuit précise la nuit (« minuit (nuit du 12 au 13) »), dans les 6 langues. La date affichée est déjà celle de la nuit.
 const NUIT_DU = { fr: (a, b) => `nuit du ${a} au ${b}`, en: (a, b) => `night of ${a} to ${b}`, it: (a, b) => `notte tra il ${a} e il ${b}`, es: (a, b) => `noche del ${a} al ${b}`, zh: (a, b) => `${a}日至${b}日夜间`, ar: (a, b) => `ليلة ${a} إلى ${b}` };
@@ -3958,7 +3965,7 @@ function enTeteFiche(s, { t, lieu, tr = (x) => x, lang = 'fr', L = null, sousBil
   return `${STYLE_TETE_FICHE}<header class="fiche-tete">
     ${s.genres ? `<p class="genre">${esc(genresLangue(s.genres, lang))}</p>` : ''}
     ${enJournee(s) ? `<p class="moment-jour haut-fiche" title="${esc(t.enJourneeInfo)}">${esc(t.enJournee)}</p>` : ''}${(() => { const { titre, sous } = titreFiche(s, lang); return `<h1>${esc(titre)}</h1>${sous ? `<p class="sous-titre-fiche" dir="auto">${esc(sous)}</p>` : ''}`; })()}
-    <p class="fiche-cle"><span class="fc-quand"><time datetime="${esc(s.heureInconnue ? s.jour : debutLd(s.debut)) /* panel tour 16 : « minuit » 23:59 = 00:00, comme le JSON-LD */}">${esc(dateLongue(s.debut, t))}${esc(heureFiche(s, t))}</time>${esc(finTexte(s, t))}</span>${ou ? `<span class="fc-ou">${esc(ou)}</span>` : ''}<span class="fc-prix${prixInconnu(s, t) ? ' fc-nc' : ''}">${esc(prixAffiche(s, t))}</span>${s.autres_dates?.length ? `<span class="fc-autres">${esc(autresDatesTexte(s, t, tr))}</span>` : ''}</p>
+    <p class="fiche-cle"><span class="fc-quand"><time datetime="${esc(s.heureInconnue ? s.jour : debutLd(s.debut)) /* panel tour 16 : « minuit » 23:59 = 00:00, comme le JSON-LD */}">${esc(dateLongue(s.debut, t))}${esc(heureFiche(s, t))}</time>${esc(finTexte(s, t))}</span>${ou ? `<span class="fc-ou">${esc(ou)}</span>` : ''}<span class="fc-prix${prixInconnu(s, t) ? ' fc-nc' : ''}">${esc(prixAffiche(s, t))}</span>${prixSurPlaceTexte(s, t) ? `<span class="fc-surplace">${esc(prixSurPlaceTexte(s, t))}</span>` : ''}${s.autres_dates?.length ? `<span class="fc-autres">${esc(autresDatesTexte(s, t, tr))}</span>` : ''}</p>
     <p class="fiche-cle-actions">${boutonBillets(s, t, { L })}${boutonOrga(s, lang)}</p>${ligneSource(s, lang)}${sousBillets}
     ${raccourcisFiche(t, lang)}
   </header>`;

@@ -284,9 +284,9 @@ export function prixContreditParTexte(e) {
 }
 
 /** Prix « sur place » plus bas que le prix de la billetterie (tour 5, High Winter Students : « dès 20 € » sur Xceed alors que
- *  l'organisateur écrit « Entrée 15€ sur place / FAST PASS 20€ en ligne ») : le plus bas vrai prix est affiché. Seulement le
- *  texte de l'organisateur (billetterie), jamais celui écrit par la recherche web ; un prix inconnu (retiré car contredit) est
- *  remplacé par le prix sur place écrit par l'organisateur. */
+ *  l'organisateur écrit « Entrée 15€ sur place / FAST PASS 20€ en ligne ») : relevé dans prix_sur_place (le prix de la billetterie
+ *  reste le prix affiché, décision du comité du 19/12/2026). Seulement le texte de l'organisateur (billetterie), jamais celui écrit
+ *  par la recherche web ; un prix inconnu (retiré car contredit) reste inconnu, le prix sur place est seulement relevé. */
 export function prixSurPlace(e) {
   if (!e.source || e.source === 'web' || !(e.price == null || e.price > 0)) return e;
   // Contrôle terrain du 09/12/2026 (Roots Reggae Vibes « dès 11,85 € » en ligne, « Entrée : 10 € sur place » dans la description
@@ -296,7 +296,10 @@ export function prixSurPlace(e) {
   if (!l.length) return e;
   const p = Math.min(...l);
   if (e.price != null && p >= e.price) return e;
-  return { ...e, price: p, _prix_sur_place: { source: e.price, sur_place: p } };
+  // Décision du comité marketing du 19/12/2026 (equipe/questions.json, « prix-sur-place ») : le prix affiché reste celui de la
+  // billetterie, frais compris (posts, cartes du site) ; le prix sur place plus bas est gardé à part (prix_sur_place) et n'est écrit
+  // que sur la fiche détaillée de la soirée, « X € sur place (selon l'organisateur) ». Un prix inconnu reste inconnu.
+  return { ...e, prix_sur_place: p };
 }
 
 /** « Gratuit » qui n'en est pas un (tour 5, IPN New Year's Eve : prix 0 donné par la recherche web, bouton « Billets » et texte
@@ -344,7 +347,7 @@ export function gratuitContredit(e) {
 const GRATUIT_AFFIRME = /entr[ée]e\s+(?:gratuite|libre)|acc[eè]s\s+(?:libre|gratuit)|\bgratuit(?:e|s|es)?\b|free\s+entry|\bfree\s+admission|entrance\s+is\s+free/i;
 const PAYANT_ECRIT = /pr[ée]-?ventes?\b|\bp\.\s?a\.\s?f\b|\bpaf\b|payant|billets?\s+(?:sont\s+|est\s+)?(?:en\s+vente|requis|obligatoires?)|\d\s*(?:€|euros?\b)/i;
 export function gratuitDuTexte(e) {
-  if (e.price != null || e.manuel || e._prix_sans_source != null || e._prix_contredit || e.prix_groupe || e._gratuit_sans_preuve || e._gratuit_contredit || e._prix_agregateur_retire != null) return e;
+  if (e.price != null || e.manuel || e._prix_sans_source != null || e._prix_contredit || e.prix_groupe || e.prix_sur_place != null || e._gratuit_sans_preuve || e._gratuit_contredit || e._prix_agregateur_retire != null) return e;
   if ((e.offres || []).some((o) => o && o.prix != null) || (e._prix_cites || []).length) return e;
   const ph = phrasesDe(`${e.description || ''} ${e.accroche || ''}`);
   if (!ph.some((p) => GRATUIT_AFFIRME.test(p))) return e;

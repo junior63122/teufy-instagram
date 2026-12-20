@@ -1101,7 +1101,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-19"
-   }
+   },
+   "applique_le": "2026-12-20",
+   "application": "Le prix affiché reste celui de la billetterie, frais compris (posts, légendes, cartes du site) ; le prix « sur place » plus bas écrit par l'organisateur est relevé à part (prix_sur_place) et n'est écrit que sur la fiche de la soirée, à côté du prix : « X € sur place (selon l'organisateur) », traduit dans les 6 langues. Prix inconnu : il reste inconnu. Phrase « X € sur place » retirée de l'accroche des posts. Tests : tests/prix-sur-place.test.mjs."
   }
  ]
 }

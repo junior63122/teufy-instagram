@@ -43,6 +43,8 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   return [H.marque, ...l, ...g].slice(0, max).join(' ');
 }
 
+/** Phrase qui donne un prix « sur place » / « à l'entrée » (décision du comité du 19/12/2026) : retirée de l'accroche du post. */
+export const sansPrixSurPlace = (x) => String(x || '').split(/(?<=[.!?])\s+/).filter((p) => !(/\d\s*(?:€|euros?\b)/i.test(p) && /sur place|on site|[àa] l['’]entr[ée]e|at the door/i.test(p))).join(' ').trim();
 // Une ligne d'info par soirée : date, nom, styles, lieu, prix.
 const ligne = (e, avecMois = false) => {
   const sa = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -52,7 +54,8 @@ const ligne = (e, avecMois = false) => {
   // Accroche qui donne envie + comptes de l'organisateur et du lieu (tagués, ils sont prévenus).
   const tags = comptesConfirmes(e).slice(0, 2).map((h) => `@${h}`).join(' '); // comptes vérifiés seulement, jamais deux fois le même
   // 10/12/2026 (directeur : « n'invente jamais de données ») : l'accroche écrite par la recherche web n'est reprise que si la fiche a été lue.
-  const plus = [sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e), tags].filter(Boolean).join(' ');
+  // Décision du comité du 19/12/2026 (« prix-sur-place ») : jamais un prix « sur place » dans la légende, seulement sur la fiche du site.
+  const plus = [sansPrixSurPlace(sansStyleNonVerifie(String(e.accroche || '').replace(/\b23[h:]59\b/g, 'minuit'), e)), tags].filter(Boolean).join(' ');
   return `→ ${jourCourt(e.start)} ${jourNum(e.start)}${avecMois ? ` ${moisCourt(e.start)}` : ''} · ${e.name}${style ? ` (${style})` : ''}${lieu ? ` · ${lieu}` : ''} · ${heure(e.start)}${p}${plus ? `\n   ${plus}` : ''}`;
 };
 // Le mois n'est ajouté que si les dates s'étalent sur plus de 9 jours.

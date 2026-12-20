@@ -52,7 +52,11 @@ test('panel4 P0 : High Club Nouvel An « dès 300 € » contredit par l\'organi
   const brut = { source: 'xceed', name: 'NEW YEAR FAST PASS HIGH CLUB', start: '2026-12-31T22:00:00.000Z', venue: 'High Club', city: 'Nice', price: 300, url: 'https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036',
       description: 'La plus grande soirée pour accueillir 2027 !!! The biggest Party to Welcome 2027 !!! Ouverture à 23h / Opening at 11pm ❌ => Entrée 30€ sur place / Tickets FAST PASS 40€ en ligne ( accès rapide et prioritaire ) ❌ => Entrance fee 30€ on site / Tickets FAST PASS 40€ online' };
   const x = verifierFiche(brut);
-  assert.equal(x.price, 30); // tour 5 : le 300 € contredit part, puis le prix « sur place » écrit par l'organisateur (30 €) est affiché
+  // Tour 5 : le 300 € contredit part. Décision du comité marketing du 19/12/2026 (« prix-sur-place ») : le prix « sur place » écrit par
+  // l'organisateur (30 €) n'est plus le prix affiché (avant : 30 €) ; le prix reste inconnu, les 30 € sont relevés à part et seulement
+  // écrits sur la fiche de la soirée.
+  assert.equal(x.price, null);
+  assert.equal(x.prix_sur_place, 30);
   assert.deepEqual(x._prix_contredit, { source: 300, texte: [30, 40] });
   assert.doesNotMatch(x.description, /❌|!!|=>|\p{Extended_Pictographic}|plus grande|biggest/u);
   assert.match(x.description, /Entrée 30€ sur place/);

@@ -127,7 +127,10 @@ test('8. Heure bouche-trou 18h00 contredite par le texte (Nouvel An ininterrompu
 
 test('9. Prix sur place écrit par l’organisateur dans le texte complet de la billetterie (Roots Reggae Vibes : 10 € sur place, 11,85 € en ligne)', () => {
   const r = prixSurPlace({ source: 'eventbrite', name: 'ROOTS REGGAE VIBES', price: 11.85, description: 'Une soirée 100 % reggae !', texte_complet: "INFORMATIONS PRATIQUES\n🕗 À partir de 20h\n📍 34 boulevard Auguste Raynaud, 06100 Nice\n🎟️ Entrée : 10 € sur place entièrement au profit de l'association" });
-  assert.equal(r.price, 10);
+  // Décision du comité marketing du 19/12/2026 (« prix-sur-place ») : le prix de la billetterie frais compris reste affiché (11,85 €),
+  // les 10 € sur place sont relevés à part et seulement écrits sur la fiche de la soirée. Avant : 10 € affichés.
+  assert.equal(r.price, 11.85);
+  assert.equal(r.prix_sur_place, 10);
 });
 
 test('10. « Entrée gratuite » lue sur l’affiche officielle (Damn Peach), jamais une gratuité sous condition', () => {
