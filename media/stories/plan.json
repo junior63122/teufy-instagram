@@ -2,24 +2,13 @@
   "jour": "2026-12-20",
   "plan": [
     {
-      "type": "pret-baldesfous-annonce",
+      "type": "question",
       "cles": [
-        "pret-baldesfous-annonce"
+        "q-pire-file"
       ],
       "frames": [
         {
-          "image": "2026-12-20-pret-baldesfous-annonce-1.jpg"
-        }
-      ]
-    },
-    {
-      "type": "offre",
-      "cles": [
-        "code-TEUFYxPANDA20"
-      ],
-      "frames": [
-        {
-          "image": "2026-12-20-offre.jpg"
+          "image": "2026-12-20-question.jpg"
         }
       ]
     }
