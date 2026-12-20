@@ -2,14 +2,6 @@
  "_note": "Soirées écartées automatiquement par le contrôle des données (outils/controle-donnees.mjs) : jamais affichées ni publiées tant que l'erreur n'est pas corrigée à la source. Retirer une ligne pour remettre la soirée.",
  "soirees": [
   {
-   "nom": "New Year's Eve",
-   "nom_cle": "newyearseve",
-   "nuit": "2026-12-31",
-   "page": "soiree/new-year-s-eve-at-monte-carlo-bay-hotel-et-resort-2026-12-31/",
-   "raison": "doublon de soiree/new-year-s-eve-at-la-rascasse-2026-12-31/",
-   "le": "2026-12-18T21:18:32.640Z"
-  },
-  {
    "nom": "New Years on the Beach",
    "nom_cle": "newyearsonthebeach",
    "nuit": "2026-12-31",

@@ -88,7 +88,10 @@ for (const [id, html] of parId) {
   for (const m of tn.matchAll(/\b([0-3]?\d)\/([01]?\d)(?:\/(?:20)?\d\d)?\b/g)) if (+m[2] >= 1 && +m[2] <= 12 && (+m[1] !== jp[2] || +m[2] !== jp[1])) err(`soiree/${id}/`, `le titre « ${nom} » annonce le ${m[1]}/${m[2]}, la soirée est le ${jp[2]}/${jp[1]}`);
   for (const m of tn.matchAll(/\b([0-3]?\d)\s+(janv?|fevr?|mars|avr|mai|juin|juil|aout|sept|oct|nov|dec)[a-z]*\b/g)) if (+m[1] !== jp[2] || MOIS[m[2]] !== jp[1]) err(`soiree/${id}/`, `le titre « ${nom} » annonce le ${m[1]} ${m[2]}, la soirée est le ${jp[2]}/${jp[1]}`);
   // Doublons : même nom (simplifié) le même jour.
-  const cle = `${tn.replace(/\(.*?\)|[^a-z0-9]/g, '').slice(0, 24)}|${jp.join('-')}`;
+  // 20/12/2026 : « New Year's Eve » à La Rascasse et au Monte-Carlo Bay (deux soirées différentes, même titre affiché) passaient
+  // pour un doublon : le contrôle qualité échouait à chaque envoi depuis le 19/12. Même nom, même jour ET même lieu.
+  const lieu = sansAccent((Array.isArray(ld?.location) ? ld.location[0] : ld?.location)?.name || '').replace(/[^a-z0-9]/g, '').slice(0, 16);
+  const cle = `${tn.replace(/\(.*?\)|[^a-z0-9]/g, '').slice(0, 24)}|${lieu}|${jp.join('-')}`;
   if (vus.has(cle)) err(`soiree/${id}/`, `doublon de soiree/${vus.get(cle)}/`); else vus.set(cle, id);
   // Prix aberrant.
   const prix = (html.match(/<dt>Prix<\/dt><dd>([^<]*)</) || [])[1] || '';
