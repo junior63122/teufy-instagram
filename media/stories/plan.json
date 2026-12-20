@@ -2,13 +2,24 @@
   "jour": "2026-12-20",
   "plan": [
     {
-      "type": "astuce",
+      "type": "pret-baldesfous-annonce",
       "cles": [
-        "a-dress-code"
+        "pret-baldesfous-annonce"
       ],
       "frames": [
         {
-          "image": "2026-12-20-astuce.jpg"
+          "image": "2026-12-20-pret-baldesfous-annonce-1.jpg"
+        }
+      ]
+    },
+    {
+      "type": "offre",
+      "cles": [
+        "code-TEUFYxPANDA20"
+      ],
+      "frames": [
+        {
+          "image": "2026-12-20-offre.jpg"
         }
       ]
     }
