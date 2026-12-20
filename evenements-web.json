@@ -3831,8 +3831,7 @@
         "Clubbing",
         "Hip-Hop",
         "Rap",
-        "rock",
-        "indie"
+        "rock"
       ],
       "description": "Le collectif LE CRIME prend le contrôle du High Club Nice le samedi 2 janvier. Une soirée techno/house qui promet une ambiance underground, avec des sets puissants et une foule prête à danser jusqu’au bout de la nuit. Les billets sont en vente en ligne via le lien en bio. Pas de dress code imposé, l’âge minimum est de 18 ans.",
       "public_cible": 0.9,
@@ -6376,6 +6375,27 @@
       ],
       "url_verifiee": "https://www.instagram.com/p/DhIhdTuIcJK/",
       "lien_verifie": "https://www.instagram.com/p/DhIhdTuIcJK/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Soirée Palais Nikaïa",
+      "start": "2027-02-19T19:00:00.000Z",
+      "venue": "Palais Nikaïa, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Une soirée à ne pas manquer le 19 février 2027 au Palais Nikaïa.",
+      "instagram": [
+        "palaisnikaia"
+      ]
     }
   ],
   "maj_instagram": "2026-12-20T20:12:25.943Z"
