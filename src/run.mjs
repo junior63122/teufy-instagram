@@ -72,6 +72,13 @@ const CRENEAUX = (() => {
 })();
 // Heure de publication du jour (UTC), choisie selon ce qui a le mieux marché.
 const creneauDuJour = (d) => chooser(MODEL, rng(`${slotOfDay(d).date}-creneau`)).pick('creneau', CRENEAUX, (x) => x);
+// Heure UTC où un post du planning doit partir (même calcul pour le passage qui décide et pour l'historique).
+// 20/12/2026 : l'historique ne gardait que le créneau tiré au sort (« 17 ») alors que le réel du samedi, second post du jour,
+// était prévu à 18 h ; le comité comptait 70 min de retard au lieu de 10 et a proposé de déplacer ses réunions.
+function heurePrevueSlot(s, d) {
+  const premier = +creneauDuJour(d), dernier = Math.max(...CRENEAUX.map(Number));
+  return s?.heure_utc != null ? Number(s.heure_utc) : s?.second ? Math.min(premier + Number(R.ecart_reel_h ?? 2) * (s.troisieme ? 2 : 1), dernier) : premier;
+}
 
 // --- Quelle(s) publication(s) ? --------------------------------------------
 
@@ -329,9 +336,8 @@ if (cible === 'auto') {
     if (s?.type === 'reel' && config.studio?.reels_en_pause) { console.error(`Reels en pause : ${config.studio.reels_en_pause}`); rep = 'rien'; }
     if (s && hist.some((h) => h.id === slotId(s) && h.date === slotOfDay(NOW).date)) rep = 'rien'; // déjà publié aujourd'hui
     else if (s && flag('horaire')) {
-      const premier = +creneauDuJour(NOW), dernier = Math.max(...CRENEAUX.map(Number));
       // Heure imposée par le planning (extra « heure_utc », 27/11/2026 : réel du samedi avancé à 18 h à Paris).
-      const choisi = s?.heure_utc != null ? s.heure_utc : s?.second ? Math.min(premier + Number(R.ecart_reel_h ?? 2) * (s.troisieme ? 2 : 1), dernier) : premier;
+      const choisi = heurePrevueSlot(s, NOW);
       // Comité réuni en avance (directeur, 11/12/2026 : « le comité doit se réunir bien avant l'heure de post, sinon il ne pourra
       // jamais poster à l'heure ») : « --avance » répond le post à préparer dans les heures qui précèdent (comite_avance_h).
       // 6 h (directeur, 11/12/2026 : « il devrait se réunir 6 h avant, afin que si un post ne convient pas, il puisse refaire
@@ -1150,7 +1156,7 @@ async function prepare(slot, now, id) {
   // Dernière vérification avant publication : la moindre incohérence restante bloque le post.
   if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
   if (pub.coherence) delete pub.coherence;
-  const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, photo: pub.photo || PHOTO_COUV, ...(VRAIE_COUV && pub.ia == null ? { ia: false } : {}), mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
+  const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, heure_utc: pub.heure_utc ?? heurePrevueSlot(slot, now), photo: pub.photo || PHOTO_COUV, ...(VRAIE_COUV && pub.ia == null ? { ia: false } : {}), mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
     features: (pub.soirees || []).flatMap(eventFeatures), nb_images: pub.images?.length || 0 };
   if (out.images) out.images = out.images.map(rel);
   if (out.video) { out.video = rel(out.video); out.couverture = rel(out.couverture); if (out.video_instagram) out.video_instagram = rel(out.video_instagram); }
@@ -1322,7 +1328,7 @@ async function publishPrepared(id) {
   // Historique écrit TOUT DE SUITE (20/11/2026) : avant, il ne l'était qu'après la relecture et les stories (jusqu'à
   // 20 min) ; un arrêt entre-temps (délai du job, panne) laissait un post en ligne sans trace, republié au passage suivant.
   const entreeHist = { id, date: p.date, media: res.id, lien: null, fete: p.fete, titre: p.titre, guide: p.guide, debat: p.debat, bonplan: p.bonplan, sujet: p.sujet, son: p.son, concept: p.concept, photo: p.photo || null, mise: p.mise || undefined, ia: ia || undefined, verifie: 'en cours', hors_grille: p.hors_grille || undefined, soirees: (p.soirees || []).map(cleSoiree), le: new Date().toISOString(),
-    publication: { id: p.id, type: p.type, variante: p.variante, date: p.date, choix: p.choix, features: p.features, nb_images: p.nb_images, duree: p.duree, legende: p.legende, titre: p.titre, theme: p.theme } };
+    publication: { id: p.id, type: p.type, variante: p.variante, date: p.date, heure_utc: p.heure_utc, choix: p.choix, features: p.features, nb_images: p.nb_images, duree: p.duree, legende: p.legende, titre: p.titre, theme: p.theme } };
   hist.push(entreeHist);
   await writeFile(HIST_FILE, JSON.stringify(hist.slice(-300), null, 2));
   // Post de veille : le sujet ne compte comme publié qu'à partir d'ici (avant : dès la préparation, même si rien ne partait).

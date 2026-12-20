@@ -284,7 +284,9 @@
   "priorite": "haute",
   "statut": "retenu",
   "critique": "Retenu. C'est la seule proposition qui traite la racine du problème : le décalage entre le planning théorique et l'exécution réelle du robot. En ajoutant un délai tampon et une notification immédiate, on sécurise le flux. C'est pragmatique et ça protège la réactivité de l'équipe. On ne peut pas publier ce qu'on n'a pas vu, donc synchroniser le comité sur la réalité du robot est la priorité absolue.",
-  "suite": "2026-12-19 : partie utile retenue pour le contrôle complet du lundi 21/12 (vérifier dès 9 h UTC que le format prévu et ses secours ont au moins 3 affiches vérifiées, sinon préparer un autre format) ; c'est la cause du 18/12 (0 post préparé). Délai tampon et notification : non, le comité est déjà réuni 6 h avant."
+  "suite": "2026-12-19 : partie utile retenue pour le contrôle complet du lundi 21/12 (vérifier dès 9 h UTC que le format prévu et ses secours ont au moins 3 affiches vérifiées, sinon préparer un autre format) ; c'est la cause du 18/12 (0 post préparé). Délai tampon et notification : non, le comité est déjà réuni 6 h avant.",
+  "fait_le": "2026-12-20",
+  "motif": "Constat faux, cause réparée : l'historique gardait le créneau tiré au sort au lieu de l'heure prévue réelle (réel du samedi prévu à 18 h UTC, publié à 18 h 10, compté 70 min de retard). Le 19/12, les deux posts sont partis 10 min après leur heure. L'heure prévue réelle est maintenant gardée (heure_utc). Délai tampon et vérification préalable des affiches : déjà faits (comité 6 h avant, 3 posts préparés). Rien d'autre à changer."
  },
  {
   "id": "fonct-sarah-benali-2026-12-19",
@@ -308,7 +310,9 @@
   "proposition": "Allonger l’intervalle de planification à 12 h et organiser la réunion du comité à 10 h, afin de garantir un temps de révision suffisant et de réduire les retards. Le robot devra alors ajuster son cron à \"7 10-22 * * *\".",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. La proposition d’allonger l’intervalle à 12h et de déplacer la réunion à 10h est pragmatique et répond directement au problème de délai moyen de 76 min. Elle respecte les contraintes de temps et permet de garder un contrôle humain sans trop impacter le planning."
+  "critique": "Retenu. La proposition d’allonger l’intervalle à 12h et de déplacer la réunion à 10h est pragmatique et répond directement au problème de délai moyen de 76 min. Elle respecte les contraintes de temps et permet de garder un contrôle humain sans trop impacter le planning.",
+  "fait_le": "2026-12-20",
+  "motif": "Non appliqué : le retard moyen de 76 min venait d'une erreur de mesure (voir fonct-kevin-romano-2026-12-19), réparée le 20/12. Le comité se réunit déjà 6 h avant chaque heure prévue, règle écrite du directeur (11/12) ; passer à 12 h ou à une réunion fixe à 10 h n'apporte rien."
  },
  {
   "id": "fonct-camille-lemoine-2026-12-20",
@@ -320,7 +324,9 @@
   "proposition": "Planifier la réunion du comité à 3 h avant l’heure prévue de publication, ou mettre en place un système d’approbation automatisé pour les posts qui respectent les règles de Teufy. Cela réduira le délai moyen de publication à moins de 30 min et évitera les échecs liés au manque de temps de validation.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. Proposer de réduire l’intervalle à 3h ou d’automatiser l’approbation pour les posts conformes est une solution réaliste qui limite les retards tout en préservant la qualité. La priorité est haute, donc cette approche est pertinente."
+  "critique": "Retenu. Proposer de réduire l’intervalle à 3h ou d’automatiser l’approbation pour les posts conformes est une solution réaliste qui limite les retards tout en préservant la qualité. La priorité est haute, donc cette approche est pertinente.",
+  "fait_le": "2026-12-20",
+  "motif": "Non appliqué : retard dû à une erreur de mesure, réparée le 20/12. Réduire l'avance à 3 h va contre la règle du directeur (comité 6 h avant) ; une approbation automatique sans comité va contre sa règle du 10/12 (chaque post validé par l'équipe)."
  },
  {
   "id": "fonct-jade-chevalier-2026-12-20",
