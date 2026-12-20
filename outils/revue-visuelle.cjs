@@ -17,12 +17,12 @@ fs.mkdirSync(OUT, { recursive: true });
 // Une page de chaque modèle (vraie fiche, pas une page de redirection).
 const vraie = (d) => { try { return fs.readdirSync(path.join(ROOT, d)).filter((x) => { const f = path.join(ROOT, d, x, 'index.html'); return fs.existsSync(f) && !/http-equiv="refresh"|name="teufy-ancienne-fiche"/.test(fs.readFileSync(f, 'utf8').slice(0, 3000)); }); } catch { return []; } };
 const premiere = (d) => { const l = vraie(d); return l.length ? [`${d}/${l[Math.floor(l.length / 2)]}/`] : []; };
-const PAGES = ['', 'ce-soir/', 'ce-week-end/', 'soirees-nice/', 'soirees-techno/', 'soirees-gratuites/', 'soirees-etudiantes/', ...premiere('soiree'),
+const PAGES = ['', 'agenda/', 'ce-soir/', 'ce-week-end/', 'soirees-nice/', 'soirees-techno/', 'soirees-gratuites/', 'soirees-etudiantes/', ...premiere('soiree'),
   'clubs-bars/', ...premiere('clubs-bars'), 'manger-tard/', 'after/', 'restaurants/', 'activites/', 'actus/', ...premiere('actus'), 'festivals/',
   'artistes/', 'avantages/', 'bien-sortir/', 'dates/', 'noel/', 'nouvel-an/', 'occitanie/', 'france/', 'partenaires/', 'ambassadeurs/', 'bde/', 'faq/',
   'a-propos/', 'mises-a-jour/', 'mentions-legales/', 'en/', 'ar/', 'page-inexistante/']
   .filter((u, i, a) => a.indexOf(u) === i && (u === 'page-inexistante/' || u === '' || fs.existsSync(path.join(ROOT, u, 'index.html'))));
-const AGENDA = /^(|ce-soir\/|ce-week-end\/|soirees-[a-z-]+\/|noel\/|nouvel-an\/|en\/|ar\/)$/;
+const AGENDA = /^(|agenda\/|ce-soir\/|ce-week-end\/|soirees-[a-z-]+\/|noel\/|nouvel-an\/|en\/|ar\/)$/;
 const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: { width: 1440, height: 900 } }]];
 
 (async () => {

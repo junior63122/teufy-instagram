@@ -84,7 +84,7 @@ test('panel15 4 : « Pas de soirée ce soir » avant la 1re journée, « Prochai
   const html = '<div class="liste"><section class="jour" data-jour="2026-12-10"><article class="carte" data-id="a"></article></section><section class="jour" data-jour="2026-12-11"></section></div>';
   const r = avantJours(html, '<div id="pcs-place"></div>');
   assert.ok(r.indexOf('pcs-place') < r.indexOf('<section class="jour"'));
-  assert.match(site, /\$\{avantJours\(agenda\(soirees, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\)\)/);
+  assert.match(site, /avantJours\(agenda\(sel, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\)\)/ /* 20/12/2026 : sélection de l'accueil (selectionAccueil) */);
   assert.equal(A.prochaineUtile({ url: '/soiree/a/', nom: 'A' }, '/soiree/a/'), null);
   assert.deepEqual(A.prochaineUtile({ url: '/soiree/a/', nom: 'A' }, '/soiree/b/'), { url: '/soiree/a/', nom: 'A' });
   assert.match(app, /prochaine: prochaineUtile\(prochaineSoiree\(cartes\), premiere\)/, 'accueil');

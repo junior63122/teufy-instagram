@@ -81,6 +81,6 @@ export function groupeCritique(chemin = '') {
   if (/^soiree\//.test(c)) return 'fiche';
   if (/^(?:clubs-bars|restaurants|manger-tard)\//.test(c)) return 'lieux';
   if (/^(?:ce-soir|ce-week-end)\//.test(c)) return 'ce-soir';
-  if (/^(?:soirees-[\w-]+|after|noel|nouvel-an|halloween|saint-valentin|fete-de-la-musique|france|occitanie|dates|bde)\//.test(c)) return 'agenda';
+  if (/^(?:soirees-[\w-]+|agenda|after|noel|nouvel-an|halloween|saint-valentin|fete-de-la-musique|france|occitanie|dates|bde)\//.test(c)) return 'agenda';
   return 'autres';
 }

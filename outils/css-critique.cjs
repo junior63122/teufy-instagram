@@ -27,7 +27,7 @@ const PREMIER_ECRAN = 1.25; // hauteurs d'écran prises en compte (le 1er écran
     for (const f of liste) { const h = fs.readFileSync(path.join(R, d, f, 'index.html'), 'utf8'), m = h.indexOf('<main');
       for (const x of h.slice(m).matchAll(/class="([^"]*)"/g)) for (const c of x[1].split(/\s+/)) if (c && !(haut.get(c)?.[1] <= x.index)) haut.set(c, [f, x.index]); }
     return [...new Set([...haut.values()].map(([f]) => `${d}/${f}/`))]; };
-  const pages = [...couvrir('soiree', fiches), ...couvrir('clubs-bars', lieux), '', 'ce-soir/', 'ce-week-end/', 'en/ce-week-end/', 'clubs-bars/', 'soirees-nice/', 'soirees-techno/', 'after/', 'noel/', 'nouvel-an/', 'soirees-gratuites/',
+  const pages = [...couvrir('soiree', fiches), ...couvrir('clubs-bars', lieux), '', 'agenda/', 'ce-soir/', 'ce-week-end/', 'en/ce-week-end/', 'clubs-bars/', 'soirees-nice/', 'soirees-techno/', 'after/', 'noel/', 'nouvel-an/', 'soirees-gratuites/',
     'restaurants/', 'manger-tard/', 'festivals/', 'partenaires/', 'a-propos/', 'faq/', 'actus/', 'avantages/', 'dates/', 'activites/', 'france/', 'occitanie/',
     avecAffiche && `soiree/${avecAffiche}/`, sansAffiche && `soiree/${sansAffiche}/`,
     // Une fiche sur cinq (avec ou sans affiche, programme du lieu, photo du lieu, soirée passée…) et un lieu sur quinze.

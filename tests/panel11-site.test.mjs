@@ -123,7 +123,7 @@ test('panel11 5 : accueil 375 px : « Plus de filtres » dans le flux ; « Ouver
   const r3 = apresCartes(html.replace(/<article[^]*<\/article>/, '<article class="carte" data-id="seule"></article>'), '<div id="pcs-place"></div>', 6);
   assert.ok(r3.indexOf('id="pcs-place"') > r3.indexOf('data-id="seule"'));
   // Panel tour 15 : le bloc « Pas de soirée ce soir » va en haut, avant les jours suivants.
-  assert.match(site, /\$\{avantJours\(agenda\(soirees, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\)\)/);
+  assert.match(site, /avantJours\(agenda\(sel, \{ t, base, lang, rechercheIci: false \}\), placePasCeSoir\(soirees, now\)\)/ /* 20/12/2026 : sélection de l'accueil (selectionAccueil) */);
   assert.ok(avantJours(html, '<div id="pcs-place"></div>').indexOf('id="pcs-place"') < avantJours(html, '<div id="pcs-place"></div>').indexOf('<section class="jour"'));
   assert.match(css, /\.grille>\.pcs-place,\.grille>\.pas-ce-soir\{grid-column:1\/-1\}/);
   // Icônes répétées : un seul symbole + <use>, rendu identique, page plus légère.

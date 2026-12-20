@@ -1529,7 +1529,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
     ...VILLES_SEO.map((v) => [`${v.slug}/`, soirees.filter((x) => v.re.test(`${x.ville} ${x.lieu}`))]),
     ...PAGES_STYLES.map((k) => [`soirees-${k}/`, soirees.filter((x) => x.styles.includes(k))]),
     ...SELECTIONS.map((sel) => [`${sel.slug}/`, soirees.filter((x) => sel.garde(x, now))]),
-    ['festivals/', soirees.filter((x) => x.festival)], ['occitanie/', soireesOccitanie], ['france/', soireesFrance], ['#agenda', soirees],
+    ['festivals/', soirees.filter((x) => x.festival)], ['occitanie/', soireesOccitanie], ['france/', soireesFrance],
   ].filter(([, l]) => l.length > 0);
   COMPTES_NAV = Object.fromEntries(listesNav.map(([d, l]) => [d, l.length]));
   NAV_FINS = Object.fromEntries(listesNav.map(([d, l]) => [d, finsProches(l, now.getTime())]).filter(([, f]) => f));
@@ -3163,7 +3163,7 @@ const LIB_NAV = {
 };
 const groupesNav = ({ t, lang, SA }) => { const L = LIB_NAV[lang] || LIB_NAV.fr; return [
   ['sortir', L.sortir, [['ce-soir/', t.js.ceSoir], ['ce-week-end/', L.ceWe], ...(SA ? [[`${SA.slug}/`, (SA.nom[lang] || SA.nom.fr)]] : []), ...saisonsAVenir(Date.now(), SA).map((x) => [`${x.slug}/`, (x.nom[lang] || x.nom.fr)]), ['soirees-gratuites/', L.gratuit], ['soirees-etudiantes/', L.etud], ['festivals/', t.festivals], ...(ARTISTES.length ? [['artistes/', { fr: 'Artistes & DJ', en: 'Artists & DJs', it: 'Artisti e DJ', es: 'Artistas y DJ', zh: '艺人与 DJ', ar: 'الفنانون والدي جي' }[lang] || 'Artistes & DJ']] : []), ['avantages/', L.avantages]]],
-  ['villes', L.villes, [['#agenda', t.js.toutCote || "Toute la Côte d'Azur et le Var"], ...VILLES_SEO.map((v) => [`${v.slug}/`, t.villes[v.cle]]), ['occitanie/', L.occitanie || 'Occitanie'], ['france/', t.franceNav]]],
+  ['villes', L.villes, [['agenda/', t.js.toutCote || "Toute la Côte d'Azur et le Var"], ...VILLES_SEO.map((v) => [`${v.slug}/`, t.villes[v.cle]]), ['occitanie/', L.occitanie || 'Occitanie'], ['france/', t.franceNav]]],
   ['lieux', L.lieux, [['clubs-bars/', t.lieuxNav], ['restaurants/', t.restos], ['manger-tard/', { fr: 'Manger tard (2 h–5 h)', en: 'Late-night food', it: 'Mangiare di notte', es: 'Comer de madrugada', zh: '深夜美食', ar: 'أكل في آخر الليل' }[lang] || 'Manger tard'], ['after/', { zh: '派对后活动', ar: 'حفلات الأفتر' }[lang] || 'After' /* terrain 12/12 : menu traduit comme la page */], ['activites/', t.activites], ['dates/', t.dates]]],
   ['styles', L.styles, PAGES_STYLES.map((k) => [`soirees-${k}/`, nomStyle(k, t, lang)])],
   ['pros', L.pros, [['partenaires/', L.devenir], ['partenaires/#tarifs', L.tarifs], ['ambassadeurs/', t.ambassadeurs], ['bde/', t.bde]]],
@@ -3174,7 +3174,7 @@ const groupesNav = ({ t, lang, SA }) => { const L = LIB_NAV[lang] || LIB_NAV.fr;
 export const menuCourt = ({ t, lang, SA }) => { const G = Object.fromEntries(groupesNav({ t, lang, SA }).map((g) => [g[0], g])); const garde = (cle, chemins) => [cle, G[cle][1], G[cle][2].filter(([d]) => chemins(d))];
   return [garde('sortir', (d) => !/^(soirees-etudiantes|festivals|artistes|avantages)\//.test(d)), garde('lieux', (d) => /^(clubs-bars|manger-tard|after|restaurants)\//.test(d)),
     // 08/12/2026 (panel tour 2) : rubrique « Organisateurs » visible sur téléphone (partenaires et tarifs), plus cachée sous « À propos ».
-    garde('villes', (d) => !/^(#agenda|occitanie\/|france\/)/.test(d)), garde('pros', (d) => /^partenaires\//.test(d)), garde('teufy', (d) => /^(a-propos\/$|faq\/|mises-a-jour\/|bien-sortir\/)/.test(d))]; };
+    garde('villes', (d) => !/^(agenda\/|occitanie\/|france\/)/.test(d)), garde('pros', (d) => /^partenaires\//.test(d)), garde('teufy', (d) => /^(a-propos\/$|faq\/|mises-a-jour\/|bien-sortir\/)/.test(d))]; };
 const ICO_ONGLET = {
   agenda: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>', soir: '<path d="M15 3a8 8 0 1 0 6 13A7 7 0 0 1 15 3z"/>',
   chercher: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', favoris: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
@@ -3744,7 +3744,11 @@ export const rangNuitLieu = (l = {}, H = null) => (l.type === 'club' || (fermetu
 // 28 la veille) : les données JSON de ce bloc caché sont écrites entre apostrophes, sans « &quot; » (6 octets par guillemet, 572 par
 // accueil) ; &, ' et < restent échappés : une donnée piégée ne sort jamais de l'attribut. dataset rend la même chaîne qu'avant.
 export const escJsonAttr = (v) => JSON.stringify(v).replace(/[&'<>]/g, (c) => ({ '&': '&amp;', "'": '&#39;', '<': '&lt;', '>': '&gt;' }[c]));
-export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr', max = 40 } = {}) {
+// 20/12/2026 (poids, même contrôle : la partie fixe grossissait avec le nombre de soirées) : le navigateur ne lit dans data-soirs que la
+// soirée du jour (app.js, statut « ouvert ce soir ») ; avec `now`, l'accueil n'y écrit plus que les soirées de la veille au surlendemain
+// (la page est reconstruite plusieurs fois par jour).
+export const soirsProches = (soirs = [], now = null) => { if (!now) return soirs; const t = +now, de = jourParis(new Date(t - 864e5)), a = jourParis(new Date(t + 2 * 864e5)); return soirs.filter((x) => x?.[0] >= de && x[0] <= a); };
+export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr', max = 40, now = null } = {}) {
   // Panel tour 13 (jeunes : Le Six et Opera sans aucun visuel au milieu de logos ronds) : la vraie photo du lieu (relue, jamais une
   // affiche) quand on l'a, sinon son logo ; un lieu sans aucun visuel n'entre plus dans le bloc de l'accueil.
   const tous = lieuxNuit(lieux).map((l) => ({ l, H: horairesSoir(l), v: visuelLieuMini(l) })).filter((x) => x.H?.plages?.length && x.v)
@@ -3756,8 +3760,22 @@ export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr',
   // plus tard) passent avant les lounges et bars qui ferment tôt ; puis l'ordre des villes.
   const L = [...nice, ...tous.filter((x) => rangVille(x.l.ville))].slice(0, max).sort((a, b) => rangNuitLieu(a.l, a.H) - rangNuitLieu(b.l, b.H) || rangVille(a.l.ville) - rangVille(b.l.ville));
   if (!L.length) return '';
-  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires='${escJsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : escJsonAttr(H.saison)}'` : ''}${l.soirs?.length ? ` data-soirs='${escJsonAttr(l.soirs)}'` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(villeLangue(l.ville, null, lang))}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
+  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires='${escJsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : escJsonAttr(H.saison)}'` : ''}${soirsProches(l.soirs || [], now).length ? ` data-soirs='${escJsonAttr(soirsProches(l.soirs, now))}'` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(villeLangue(l.ville, null, lang))}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
 }
+// 20/12/2026 (contrôle qualité en échec : accueil 377 722 o pour un plafond de 360 000, partie fixe au-delà de son budget, après la
+// collecte du 20/12 qui a fait passer l'accueil de 61 à 107 soirées) : comme Shotgun ou Dice, l'accueil montre une sélection, les
+// MAX_CARTES_ACCUEIL prochaines soirées dans l'ordre des dates (l'ordre de chaque journée ne change pas), et l'agenda complet, avec
+// les mêmes filtres et sa recherche, est sur /agenda/ (lien sous la liste, menu « Toute la Côte d'Azur et le Var »). Le poids de
+// l'accueil ne dépend plus du nombre de soirées (tests/poids-accueil.test.mjs, 200 soirées simulées). La loupe cherche toujours
+// dans toutes les soirées (site/recherche-soirees.json) et les favoris absents de l'accueil restent listés (« Tes autres favoris »).
+export const MAX_CARTES_ACCUEIL = 60;
+export const selectionAccueil = (l = [], max = MAX_CARTES_ACCUEIL) => {
+  if (l.length <= max) return l;
+  const garde = new Set(l.map((s, i) => [s, i]).sort((a, b) => String(a[0].jour || '9999').localeCompare(String(b[0].jour || '9999')) || (debutTri(a[0]) - debutTri(b[0]) || 0) || a[1] - b[1]).slice(0, max).map(([s]) => s));
+  return l.filter((s) => garde.has(s));
+};
+export const VOIR_AGENDA = { fr: 'Voir toutes les soirées', en: 'See all events', it: 'Vedi tutte le serate', es: 'Ver todas las fiestas', zh: '查看全部活动', ar: 'عرض كل الحفلات' };
+export const lienAgendaComplet = (html, { base = '', lang = 'fr' } = {}) => { const k = html.lastIndexOf('</section>'); const lien = `<p class="retour voir-agenda"><a class="bouton contour" href="${base}${pre(lang)}agenda/">${esc(VOIR_AGENDA[lang] || VOIR_AGENDA.fr)}</a></p>\n`; return k < 0 ? `${html}${lien}` : `${html.slice(0, k)}${lien}${html.slice(k)}`; };
 function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenaires, lieux }) {
   const handle = compte.replace(/^@/, '');
   const semaine = soirees.filter((s) => Date.parse(s.debut) < now.getTime() + 8 * 864e5);
@@ -3777,8 +3795,8 @@ function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenai
     <nav class="gestes" aria-label="${esc(GESTES_NOM[lang] || GESTES_NOM.fr)}">${gestes(lang).map(([u, txt, ico]) => `<a href="${base}${pre(lang)}${u}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ico}</svg><span>${esc(txt)}</span></a>`).join('')}</nav>
   </div>
 </section>
-${lieuxSoirAccueil(lieux, { tr, base, lang })}
-${avantJours(agenda(soirees, { t, base, lang, rechercheIci: false }), placePasCeSoir(soirees, now)) /* panel tour 15 : « Pas de soirée ce soir » en tête, avant les journées suivantes */}
+${lieuxSoirAccueil(lieux, { tr, base, lang, now })}
+${(() => { const sel = selectionAccueil(soirees), h = avantJours(agenda(sel, { t, base, lang, rechercheIci: false }), placePasCeSoir(soirees, now)) /* panel tour 15 : « Pas de soirée ce soir » en tête, avant les journées suivantes */; return sel.length < soirees.length ? lienAgendaComplet(h, { base, lang }) : h; })()}
 ${CODES.length ? `<section class="bloc-large reveal"><h2>${t.bonsPlansH2}</h2><div class="cartes-texte" tabindex="0">${CODES.map((c) => `<article class="carte-texte">${blocPromo(c, t, (x) => trad(lang, x))}</article>`).join('')}</div></section>` : ''}
 ${grilleInsta(posts, { t, base, compte, lang })}
 ${blocFaq(t.faqH, faq)}`;
@@ -4937,6 +4955,11 @@ const SELECTIONS = [
   { slug: 'nouvel-an', unJour: true, etiquette: 'Nouvel an', h1: 'Réveillon du <em>Nouvel an</em> sur la Côte d\'Azur', titre: 'Soirées du Nouvel an à Nice, Cannes, Monaco et Saint-Tropez · Teufy',
     intro: "Où fêter le 31 décembre : soirées du réveillon dans les clubs, rooftops et beach clubs de la Côte d'Azur et du Var, ajoutées dès leur annonce.",
     garde: (x) => soireeNouvelAn(x) },
+  // 20/12/2026 : l'agenda complet (toutes les soirées de la zone, jour par jour, filtres et recherche), l'accueil n'en montrant plus
+  // qu'une sélection (MAX_CARTES_ACCUEIL) ; même ordre que l'agenda de l'accueil.
+  { slug: 'agenda', parHeure: true, etiquette: 'Agenda complet', h1: 'Toutes les <em>soirées</em> de la Côte d\'Azur', titre: 'Agenda des soirées sur la Côte d\'Azur et dans le Var · Teufy',
+    intro: "Chaque soirée à venir à Nice, Cannes, Monaco, Antibes et dans le Var, jour par jour, avec les prix et les billets.",
+    garde: () => true },
 ];
 // 09/12/2026 (panel tour 9 : « /nouvel-an/ annonce 16 soirées alors que 17 fiches du 31/12 existent ») : les soirées du thème
 // hors Côte d'Azur (IPN à Aix…) ne sont plus invisibles : bloc « Ailleurs en France » sous l'agenda, compté à part.
@@ -6237,4 +6260,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy')
   .replace(/\b(verre|shooter|shot|cocktail|coupe)s? offert?s?/gi, 'entrée offerte');
 
-export const pourTests = { pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };
+export const pourTests = { pageAccueil: (o) => page(o), pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };

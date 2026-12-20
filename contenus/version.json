@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.11.01",
+   "date": "2026-12-20",
+   "titre": "Agenda complet",
+   "public": [
+    "L'accueil montre les prochaines soirées et reste léger, même quand l'agenda se remplit. Toutes les soirées, avec les filtres et la recherche, sont sur la nouvelle page Agenda, reliée sous la liste et dans le menu."
+   ],
+   "notes": "Contrôle qualité du 20/12/2026 en échec (run 50673238169 : partie fixe de l'accueil 115 054 o pour 113 864, accueil 377 722 o pour 360 000) après la collecte du 20/12 (61 → 107 soirées à l'accueil). Accueil : sélection des MAX_CARTES_ACCUEIL = 60 prochaines soirées (selectionAccueil, ordre des dates), lien « Voir toutes les soirées » (lienAgendaComplet) vers /agenda/ (nouvelle entrée de SELECTIONS, garde () => true, filtres, recherche) ; menu « Toute la Côte d'Azur et le Var » vers agenda/ ; data-soirs des lieux de l'accueil limité à la veille-surlendemain (soirsProches, seule la soirée du jour est lue par app.js). Test : tests/poids-accueil.test.mjs (200 soirées simulées)."
+  },
+  {
    "numero": "2.10.02",
    "date": "2026-12-20",
    "titre": "Agenda plus net",

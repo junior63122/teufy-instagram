@@ -31,7 +31,7 @@ const ficheOrga = (() => { for (const d of fs.readdirSync(path.join(ROOT, 'soire
   if (/http-equiv="refresh"|<title>Soirée terminée/.test(t)) continue;
   const m = t.match(/"organizer":\{"@type":"Organization","name":"[^"]*","url":"https:\/\/www\.instagram\.com\/([\w.]+)\/"/); if (m) return { id: d, insta: m[1] }; } return null; })();
 const soireePromo = fs.readdirSync(path.join(ROOT, 'soiree')).filter(vraieFiche).find((d) => /frigo|ref-session/.test(d)) || premiereSoiree;
-const PAGES = ['', 'en/', 'ar/', 'zh/', 'soirees-nice/', 'soirees-cannes/', 'soirees-monaco/', 'soirees-antibes/', 'soirees-shatta/', 'soirees-techno/', `soiree/${premiereSoiree}/`, `ar/soiree/${premiereSoiree}/`,
+const PAGES = ['', 'agenda/', 'en/', 'ar/', 'zh/', 'soirees-nice/', 'soirees-cannes/', 'soirees-monaco/', 'soirees-antibes/', 'soirees-shatta/', 'soirees-techno/', `soiree/${premiereSoiree}/`, `ar/soiree/${premiereSoiree}/`,
   'festivals/', 'clubs-bars/', 'france/', 'actus/', 'partenaires/', 'ambassadeurs/', 'bde/', 'dates/', 'restaurants/', 'activites/', 'a-propos/', 'faq/', 'occitanie/', 'ce-soir/', 'clubs-bars/high-club-nice/', 'soirees-toulon/', 'mentions-legales/', 'cgu/', 'cgv/', 'confidentialite/', 'existe-pas/'];
 const APPAREILS = { mobile: devices['iPhone 13'], tablette: devices['iPad Mini'], ordi: { viewport: { width: 1440, height: 900 } }, grand: { viewport: { width: 1920, height: 1080 } } };
 
