@@ -297,5 +297,53 @@
   "sujet": "Incompatibilité délais préparation vs latence GitHub",
   "statut": "refuse",
   "critique": "Non retenu. Augmenter le délai de préparation à 90 minutes et le comité à 8h avant, c'est un band-aid. Ça ne résout pas l'instabilité du robot, ça ne fait que repousser le problème. Si le robot saute des heures, avoir 8h d'avance ne garantit pas que le post sera prêt à l'heure. C'est une solution de contournement qui alourdit la charge de travail sans traiter la cause racine. On préfère fiabiliser le robot plutôt que d'étirer les délais."
+ },
+ {
+  "id": "fonct-amine-santos-2026-12-20",
+  "auteur": "amine-santos",
+  "nom": "Amine Santos",
+  "poste": "Expert clubbing Côte d’Azur",
+  "sujet": "Retard de publication dû à l’intervalle trop court entre la planification et la réunion du comité",
+  "constat": "Le robot planifie les publications 6 h avant l’heure prévue, mais la réunion du comité se tient souvent à 17 h, ce qui laisse parfois moins de 30 min pour valider un post. Cela entraîne des retards moyens de 76 min et plusieurs échecs (ex. 2026‑12‑07, 2026‑12‑11, 2026‑12‑16).",
+  "proposition": "Allonger l’intervalle de planification à 12 h et organiser la réunion du comité à 10 h, afin de garantir un temps de révision suffisant et de réduire les retards. Le robot devra alors ajuster son cron à \"7 10-22 * * *\".",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. La proposition d’allonger l’intervalle à 12h et de déplacer la réunion à 10h est pragmatique et répond directement au problème de délai moyen de 76 min. Elle respecte les contraintes de temps et permet de garder un contrôle humain sans trop impacter le planning."
+ },
+ {
+  "id": "fonct-camille-lemoine-2026-12-20",
+  "auteur": "camille-lemoine",
+  "nom": "Camille Lemoine",
+  "poste": "Chef de pôle analyse des résultats",
+  "sujet": "Retard de publication dû à l’intervalle de réunion du comité",
+  "constat": "Le comité se réunit 6 h avant l’heure prévue de publication (comite_avance_h:6). Les publications réelles sont systématiquement retardées d’une moyenne de 76 min, avec des écarts allant jusqu’à 176 min. Le robot ne peut pas publier avant l’approbation, mais la réunion du comité ne se tient pas à temps pour couvrir toutes les publications programmées, entraînant des retards répétés.",
+  "proposition": "Planifier la réunion du comité à 3 h avant l’heure prévue de publication, ou mettre en place un système d’approbation automatisé pour les posts qui respectent les règles de Teufy. Cela réduira le délai moyen de publication à moins de 30 min et évitera les échecs liés au manque de temps de validation.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. Proposer de réduire l’intervalle à 3h ou d’automatiser l’approbation pour les posts conformes est une solution réaliste qui limite les retards tout en préservant la qualité. La priorité est haute, donc cette approche est pertinente."
+ },
+ {
+  "id": "fonct-jade-chevalier-2026-12-20",
+  "auteur": "jade-chevalier",
+  "nom": "Jade Chevalier",
+  "poste": "Rédacteur légendes",
+  "sujet": "Retards fréquents du comité d'approbation",
+  "constat": "Les publications sont souvent publiées en retard, avec un retard moyen de 76 min. Sur 10 publications récentes, 7 ont dépassé la marge de 30 min, et 3 ont été publiées après la date prévue. Le comité se réunit 6 h avant l'heure prévue, mais le temps de préparation maximal est de 35 min, ce qui ne suffit pas pour les posts complexes.",
+  "proposition": "Mettre en place un processus de pré-approbation automatisé : le robot doit soumettre les posts 2 h avant l'heure prévue, le comité dispose alors d’un délai de 2 h pour valider. Si aucune validation n’est reçue dans ce délai, le post est publié automatiquement. Cette règle réduira les retards à moins de 15 min et garantira la ponctualité.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Le système de pré-approbation automatique à 2h avant la publication crée un risque de publication non vérifiée si le comité ne répond pas, ce qui va à l’encontre de la règle de validation finale. La solution est trop permissive pour un rôle de direction marketing."
+ },
+ {
+  "id": "fonct-lena-garnier-2026-12-20",
+  "auteur": "lena-garnier",
+  "nom": "Léna Garnier",
+  "poste": "Développeuse sources",
+  "sujet": "Retard systématique des publications dû à l’intervalle entre le passage du robot et la réunion du comité",
+  "constat": "Les horaires de passage du robot (7 h – 22 h) ne coïncident pas avec la disponibilité du comité (réunion à 6 h avant la publication). Le délai moyen de retard est de 76 min, avec des retards allant jusqu’à 176 min, indiquant que le comité n’est pas toujours prêt à approuver à temps.",
+  "proposition": "Planifier la réunion du comité à 4 h avant l’heure prévue de publication, afin de réduire le délai de décision à moins de 30 min. Mettre en place un rappel automatisé 30 min avant la publication pour signaler l’approbation manquante.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Planifier la réunion à 4h avant la publication ne résout pas le problème fondamental de disponibilité du comité. Les rappels automatiques ne compensent pas l’absence de décision à temps et risquent de créer des publications en retard ou non conformes."
  }
 ]
