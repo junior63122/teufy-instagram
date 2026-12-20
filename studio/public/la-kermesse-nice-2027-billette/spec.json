@@ -1,0 +1,602 @@
+{
+ "id": "la-kermesse-nice-2027-billette",
+ "concept": "reelflash",
+ "fps": 30,
+ "duree": 18.963,
+ "mots": [
+  {
+   "w": "La",
+   "scene": 0,
+   "start": 0.187,
+   "end": 0.24
+  },
+  {
+   "w": "Kermesse",
+   "scene": 0,
+   "start": 0.32,
+   "end": 0.8
+  },
+  {
+   "w": "à",
+   "scene": 0,
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "w": "Nice",
+   "scene": 0,
+   "start": 0.96,
+   "end": 1.28
+  },
+  {
+   "w": "OUVRE",
+   "scene": 0,
+   "start": 1.36,
+   "end": 1.6
+  },
+  {
+   "w": "sa",
+   "scene": 0,
+   "start": 1.653,
+   "end": 1.76
+  },
+  {
+   "w": "billetterie",
+   "scene": 0,
+   "start": 1.8,
+   "end": 2.24
+  },
+  {
+   "w": "!",
+   "scene": 0,
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "w": "Trois",
+   "scene": 1,
+   "start": 2.696,
+   "end": 2.88
+  },
+  {
+   "w": "jours",
+   "scene": 1,
+   "start": 2.907,
+   "end": 3.04
+  },
+  {
+   "w": "de",
+   "scene": 1,
+   "start": 3.093,
+   "end": 3.2
+  },
+  {
+   "w": "pure",
+   "scene": 1,
+   "start": 3.248,
+   "end": 3.44
+  },
+  {
+   "w": "NOSTALGIE",
+   "scene": 1,
+   "start": 3.52,
+   "end": 4.16
+  },
+  {
+   "w": "sur",
+   "scene": 1,
+   "start": 4.22,
+   "end": 4.4
+  },
+  {
+   "w": "la",
+   "scene": 1,
+   "start": 4.427,
+   "end": 4.48
+  },
+  {
+   "w": "Prom'",
+   "scene": 1,
+   "start": 4.544,
+   "end": 4.96
+  },
+  {
+   "w": "!",
+   "scene": 1,
+   "start": 5.04,
+   "end": 5.119
+  },
+  {
+   "w": "Les",
+   "scene": 2,
+   "start": 5.253,
+   "end": 5.283
+  },
+  {
+   "w": "pass",
+   "scene": 2,
+   "start": 5.331,
+   "end": 5.523
+  },
+  {
+   "w": "early",
+   "scene": 2,
+   "start": 5.59,
+   "end": 5.923
+  },
+  {
+   "w": "partent",
+   "scene": 2,
+   "start": 5.987,
+   "end": 6.323
+  },
+  {
+   "w": "à",
+   "scene": 2,
+   "start": 6.363,
+   "end": 6.403
+  },
+  {
+   "w": "une",
+   "scene": 2,
+   "start": 6.423,
+   "end": 6.483
+  },
+  {
+   "w": "VITESSE",
+   "scene": 2,
+   "start": 6.523,
+   "end": 6.883
+  },
+  {
+   "w": "folle",
+   "scene": 2,
+   "start": 6.943,
+   "end": 7.283
+  },
+  {
+   "w": "!",
+   "scene": 2,
+   "start": 7.483,
+   "end": 7.683
+  },
+  {
+   "w": "Ne",
+   "scene": 3,
+   "start": 7.752,
+   "end": 7.763
+  },
+  {
+   "w": "refais",
+   "scene": 3,
+   "start": 7.843,
+   "end": 8.163
+  },
+  {
+   "w": "pas",
+   "scene": 3,
+   "start": 8.183,
+   "end": 8.243
+  },
+  {
+   "w": "l'ERREUR",
+   "scene": 3,
+   "start": 8.283,
+   "end": 8.643
+  },
+  {
+   "w": "de",
+   "scene": 3,
+   "start": 8.696,
+   "end": 8.803
+  },
+  {
+   "w": "payer",
+   "scene": 3,
+   "start": 8.87,
+   "end": 9.203
+  },
+  {
+   "w": "plein",
+   "scene": 3,
+   "start": 9.23,
+   "end": 9.363
+  },
+  {
+   "w": "tarif",
+   "scene": 3,
+   "start": 9.43,
+   "end": 9.763
+  },
+  {
+   "w": "!",
+   "scene": 3,
+   "start": 9.803,
+   "end": 9.843
+  },
+  {
+   "w": "Tu",
+   "scene": 4,
+   "start": 10.63,
+   "end": 10.643
+  },
+  {
+   "w": "te",
+   "scene": 4,
+   "start": 10.696,
+   "end": 10.803
+  },
+  {
+   "w": "souviens",
+   "scene": 4,
+   "start": 10.843,
+   "end": 11.123
+  },
+  {
+   "w": "du",
+   "scene": 4,
+   "start": 11.176,
+   "end": 11.283
+  },
+  {
+   "w": "banger",
+   "scene": 4,
+   "start": 11.323,
+   "end": 11.763
+  },
+  {
+   "w": "de",
+   "scene": 4,
+   "start": 11.79,
+   "end": 11.843
+  },
+  {
+   "w": "l'an",
+   "scene": 4,
+   "start": 11.883,
+   "end": 12.003
+  },
+  {
+   "w": "DERNIER",
+   "scene": 4,
+   "start": 12.043,
+   "end": 12.323
+  },
+  {
+   "w": "?",
+   "scene": 4,
+   "start": 12.483,
+   "end": 12.643
+  },
+  {
+   "w": "C'est",
+   "scene": 5,
+   "start": 12.779,
+   "end": 12.803
+  },
+  {
+   "w": "l'open",
+   "scene": 5,
+   "start": 12.843,
+   "end": 13.123
+  },
+  {
+   "w": "air",
+   "scene": 5,
+   "start": 13.183,
+   "end": 13.363
+  },
+  {
+   "w": "le",
+   "scene": 5,
+   "start": 13.416,
+   "end": 13.523
+  },
+  {
+   "w": "plus",
+   "scene": 5,
+   "start": 13.571,
+   "end": 13.763
+  },
+  {
+   "w": "ATTENDU",
+   "scene": 5,
+   "start": 13.823,
+   "end": 14.163
+  },
+  {
+   "w": "de",
+   "scene": 5,
+   "start": 14.216,
+   "end": 14.323
+  },
+  {
+   "w": "l'été",
+   "scene": 5,
+   "start": 14.343,
+   "end": 14.643
+  },
+  {
+   "w": "!",
+   "scene": 5,
+   "start": 14.803,
+   "end": 14.963
+  },
+  {
+   "w": "Tague",
+   "scene": 6,
+   "start": 15.143,
+   "end": 15.203
+  },
+  {
+   "w": "ton",
+   "scene": 6,
+   "start": 15.243,
+   "end": 15.363
+  },
+  {
+   "w": "pote",
+   "scene": 6,
+   "start": 15.443,
+   "end": 15.763
+  },
+  {
+   "w": "et",
+   "scene": 6,
+   "start": 15.816,
+   "end": 15.923
+  },
+  {
+   "w": "bloque",
+   "scene": 6,
+   "start": 15.969,
+   "end": 16.243
+  },
+  {
+   "w": "ton",
+   "scene": 6,
+   "start": 16.283,
+   "end": 16.403
+  },
+  {
+   "w": "PASS",
+   "scene": 6,
+   "start": 16.467,
+   "end": 16.723
+  },
+  {
+   "w": "direct",
+   "scene": 6,
+   "start": 16.792,
+   "end": 17.203
+  },
+  {
+   "w": "!",
+   "scene": 6,
+   "start": 17.283,
+   "end": 17.363
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "texte": "[shocked] La Kermesse à Nice OUVRE sa billetterie !",
+   "sons": [
+    {
+     "son": "impact",
+     "mot": "ouvre",
+     "volume": 0.4
+    }
+   ],
+   "start": 0,
+   "end": 2.576
+  },
+  {
+   "id": "s2",
+   "texte": "[excited] Trois jours de pure NOSTALGIE sur la Prom' !",
+   "sons": [
+    {
+     "son": "pop",
+     "mot": "trois",
+     "volume": 0.6
+    }
+   ],
+   "start": 2.576,
+   "end": 5.133
+  },
+  {
+   "id": "s3",
+   "texte": "[surprised] Les pass early partent à une VITESSE folle !",
+   "sons": [
+    {
+     "son": "caisse",
+     "mot": "vitesse",
+     "volume": 0.6
+    }
+   ],
+   "start": 5.133,
+   "end": 7.632
+  },
+  {
+   "id": "s4",
+   "texte": "[whispers] Ne refais pas l'ERREUR de payer plein tarif !",
+   "sons": [
+    {
+     "son": "impact",
+     "mot": "payer",
+     "volume": 0.4
+    }
+   ],
+   "start": 7.632,
+   "end": 10.51
+  },
+  {
+   "id": "s5",
+   "texte": "[curious] Tu te souviens du banger de l'an DERNIER ?",
+   "sons": [
+    {
+     "son": "pop",
+     "mot": "banger",
+     "volume": 0.6
+    }
+   ],
+   "start": 10.51,
+   "end": 12.659
+  },
+  {
+   "id": "s6",
+   "texte": "[excited] C'est l'open air le plus ATTENDU de l'été !",
+   "sons": [
+    {
+     "son": "basse",
+     "mot": "attendu",
+     "volume": 0.6
+    }
+   ],
+   "start": 12.659,
+   "end": 15.023
+  },
+  {
+   "id": "s7",
+   "texte": "[laughs] Tague ton pote et bloque ton PASS direct !",
+   "sons": [
+    {
+     "son": "tampon",
+     "mot": "bloque",
+     "volume": 0.6
+    }
+   ],
+   "start": 15.023,
+   "end": 18.963
+  }
+ ],
+ "bruits": [
+  {
+   "src": "sfx/impact.mp3",
+   "at": 1.36,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.mp3",
+   "at": 2.696,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/caisse.mp3",
+   "at": 6.523,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/impact.mp3",
+   "at": 8.87,
+   "volume": 0.4
+  },
+  {
+   "src": "sfx/pop.mp3",
+   "at": 11.323,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/basse.mp3",
+   "at": 13.823,
+   "volume": 0.6
+  },
+  {
+   "src": "sfx/tampon.mp3",
+   "at": 15.969,
+   "volume": 0.6
+  }
+ ],
+ "voix": {
+  "src": "la-kermesse-nice-2027-billette/voix.mp3",
+  "volume": 1
+ },
+ "musique": {
+  "src": "musique/odd-beats.mp3",
+  "volume": 0.42,
+  "debut": 0,
+  "ducking": 0.3,
+  "bpm": 118.1,
+  "phase": 0.03500000000000003
+ },
+ "plans": [
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s1.jpg",
+   "gros": [
+    {
+     "mot": "la",
+     "texte": "KERMESSE [2027]",
+     "style": "titre"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s2.jpg",
+   "gros": [
+    {
+     "mot": "nostalgie",
+     "texte": "FOLIE [TOTALE]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s3.jpg",
+   "gros": [],
+   "objet": {
+    "type": "jauge",
+    "mot": "pass",
+    "motFin": "folle",
+    "libelle": "Pass early Nice"
+   },
+   "sombre": 0.4
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s4.jpg",
+   "gros": [],
+   "objet": {
+    "type": "prix",
+    "mot": "refais",
+    "motApres": "tarif",
+    "de": "39 €",
+    "a": "75 €"
+   },
+   "sombre": 0.4
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s5.jpg",
+   "gros": [
+    {
+     "mot": "dernier",
+     "texte": "AMBIEUR [N°1]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s6.jpg",
+   "gros": [
+    {
+     "mot": "attendu",
+     "texte": "SUR LA [PROM']",
+     "style": "titre"
+    }
+   ],
+   "sombre": 0.15
+  },
+  {
+   "photo": "decors/reel-la-kermesse-nice-2027-billette/s7.jpg",
+   "gros": [
+    {
+     "mot": "pass",
+     "texte": "GO [SUR TEUFY]",
+     "style": "sticker"
+    }
+   ],
+   "sombre": 0.15
+  }
+ ]
+}

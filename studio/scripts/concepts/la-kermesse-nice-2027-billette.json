@@ -1,0 +1,187 @@
+{
+  "id": "la-kermesse-nice-2027-billette",
+  "concept": "reelflash",
+  "type": "explicatif",
+  "rubrique": "Actu nuit",
+  "titre": "La Kermesse Festival 2027 : ouverture de la billetterie à Nice",
+  "titre_couverture": "La Kermesse Nice ouvre sa [billetterie]",
+  "cree": "2026-12-20T11:36:52.689Z",
+  "source": "https://www.jds.fr",
+  "voix": {
+    "voice_id": "3Tp5mYhT9wrfnry9pzvV",
+    "nom": "Hugo",
+    "modele": "eleven_v3",
+    "stabilite": 0,
+    "style": 0.85,
+    "vitesse": 1.2
+  },
+  "musique": {
+    "src": "musique/odd-beats.mp3",
+    "volume": 0.42,
+    "ducking": 0.3
+  },
+  "queue": 1.6,
+  "whooshEntreScenes": false,
+  "scenes": [
+    {
+      "id": "s1",
+      "texte": "[shocked] La Kermesse à Nice OUVRE sa billetterie !",
+      "sons": [
+        {
+          "son": "impact",
+          "mot": "ouvre",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "texte": "[excited] Trois jours de pure NOSTALGIE sur la Prom' !",
+      "sons": [
+        {
+          "son": "pop",
+          "mot": "trois",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "texte": "[surprised] Les pass early partent à une VITESSE folle !",
+      "sons": [
+        {
+          "son": "caisse",
+          "mot": "vitesse",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "texte": "[whispers] Ne refais pas l'ERREUR de payer plein tarif !",
+      "sons": [
+        {
+          "son": "impact",
+          "mot": "payer",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "texte": "[curious] Tu te souviens du banger de l'an DERNIER ?",
+      "sons": [
+        {
+          "son": "pop",
+          "mot": "banger",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "texte": "[excited] C'est l'open air le plus ATTENDU de l'été !",
+      "sons": [
+        {
+          "son": "basse",
+          "mot": "attendu",
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "texte": "[laughs] Tague ton pote et bloque ton PASS direct !",
+      "sons": [
+        {
+          "son": "tampon",
+          "mot": "bloque",
+          "volume": 0.6
+        }
+      ]
+    }
+  ],
+  "extra": {
+    "plans": [
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s1.jpg",
+        "gros": [
+          {
+            "mot": "la",
+            "texte": "KERMESSE [2027]",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s2.jpg",
+        "gros": [
+          {
+            "mot": "nostalgie",
+            "texte": "FOLIE [TOTALE]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s3.jpg",
+        "gros": [],
+        "objet": {
+          "type": "jauge",
+          "mot": "pass",
+          "motFin": "folle",
+          "libelle": "Pass early Nice"
+        },
+        "sombre": 0.4
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s4.jpg",
+        "gros": [],
+        "objet": {
+          "type": "prix",
+          "mot": "refais",
+          "motApres": "tarif",
+          "de": "39 €",
+          "a": "75 €"
+        },
+        "sombre": 0.4
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s5.jpg",
+        "gros": [
+          {
+            "mot": "dernier",
+            "texte": "AMBIEUR [N°1]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s6.jpg",
+        "gros": [
+          {
+            "mot": "attendu",
+            "texte": "SUR LA [PROM']",
+            "style": "titre"
+          }
+        ],
+        "sombre": 0.15
+      },
+      {
+        "photo": "decors/reel-la-kermesse-nice-2027-billette/s7.jpg",
+        "gros": [
+          {
+            "mot": "pass",
+            "texte": "GO [SUR TEUFY]",
+            "style": "sticker"
+          }
+        ],
+        "sombre": 0.15
+      }
+    ]
+  },
+  "legende": "Alerte générale à Nice : la billetterie de La Kermesse Festival 2027 vient d'ouvrir !\n\nChaque été, c'est le rendez-vous le plus chaud de la Prom' avec 3 jours de sons cultes et d'open air face à la mer.\n\nComme d'habitude, les pass early partent en quelques heures avant que les tarifs ne grimpent (tarifs montrés à titre d'exemple indicatif).\n\nTu seras dans la fosse cet été ou tu laisses passer le train ?\n\n#TeufyParty #Nice06 #LaKermesseFestival #SortirANice #SoireeNice"
+}

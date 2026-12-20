@@ -694,5 +694,701 @@
     "jade-fontaine"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Moins de 10 € l'entrée",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Lun 21 · Soirée Pull Moche de Noël – DJ TAMS · Calypso Fréjus · 22h00 · gratuit\nPull moche, DJ TAMS, soirée Noël au Calypso le 21 décembre ! @le_calypso_frejus\n→ Mer 23 · Trafalbar Techno Session (Techno) · Trafalbar, Nice · 20h00 · 7 €\nTechno Session au cœur du Vieux-Nice : beats lourds, happy-hour et ambiance de fin d’année. @trafalbarnice\n→ Dim 27 · MANSORY MUZIK - Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after tech house et techno au cœur du Vieux Nice. @lantretechno @je_dis_techno_nice\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #vieuxnice #soireecotedazur #teuf #technomusic"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre du post : la promesse 'Moins de 10 € l'entrée' n'est pas tenue, l'entrée pour MANSORY MUZIK à L'Antre est affichée à 10 €. ; Soirée 2 (Trafalbar Techno Session) : mention de 'happy-hour' et 'beats lourds' inventée, aucune trace de cette promesse ou offre sur la fiche. ; Soirée 2 (Trafalbar Techno Session) : ajout du style '(Techno)' dans la légende alors que le champ 'styles_sur_la_fiche' est vide. ; Soirée 3 (MANSORY MUZIK) : mention des styles '(Techno · House)' dans la ligne descriptive alors que le champ 'styles_sur_la_fiche' est vide.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre du post : la promesse 'Moins de 10 € l'entrée' n'est pas tenue, l'entrée pour MANSORY MUZIK à L'Antre est affichée à 10 €.",
+    "Soirée 2 (Trafalbar Techno Session) : mention de 'happy-hour' et 'beats lourds' inventée, aucune trace de cette promesse ou offre sur la fiche.",
+    "Soirée 2 (Trafalbar Techno Session) : ajout du style '(Techno)' dans la légende alors que le champ 'styles_sur_la_fiche' est vide.",
+    "Soirée 3 (MANSORY MUZIK) : mention des styles '(Techno · House)' dans la ligne descriptive alors que le champ 'styles_sur_la_fiche' est vide."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Plusieurs faits ecrits dans la legende sont absents des fiches ou contredisent la promesse editoriale. Le titre promet Moins de 10 euros alors que la soiree a L'Antre est a 10 euros. De plus, les styles Techno et House ont ete ajoutes alors que le champ styles_sur_la_fiche est vide pour ces soirees, et des mentions inventees comme happy-hour et beats lourds ont ete inserees.",
+   "corrections": [
+    "Ajuster le titre pour tenir la promesse tarifaire (par exemple 10 euros ou moins ou Jusqu'a 10 euros) ou retirer la soiree MANSORY MUZIK fixee a 10 euros.",
+    "Supprimer la mention du style (Techno) pour la soiree au Trafalbar ainsi que (Techno · House) pour la soiree a L'Antre, conformement a la regle interdisant d'afficher des styles absents de la fiche.",
+    "Retirer les mentions inventees 'happy-hour' et 'beats lourds' dans la description de la soiree au Trafalbar.",
+    "Faire verifier et valider les sources classees comme illisibles avant toute mise en ligne pour garantir l'exactitude des horaires et modalites d'acces."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus de la redaction en chef et violations bloquantes des regles Teufy : informations inventees et promesse du titre non tenue. La soiree a L'Antre est a 10 euros pour un titre promettant 'Moins de 10 euros', les styles Techno et House sont ajoutes alors que le champ styles_sur_la_fiche est vide, et des mentions non presentes sur la fiche comme 'happy-hour' et 'beats lourds' ont ete inserees.",
+   "corrections": [
+    "Ajuster le titre du post pour respecter la tarification reelle (par exemple 'Jusqu'a 10 euros l'entree') ou retirer la soiree a 10 euros.",
+    "Supprimer les styles musicaux ajoutes dans le texte (Techno, House) non renseignes sur les fiches des soirees 2 et 3.",
+    "Retirer les mentions inventees 'happy-hour' et 'beats lourds' de la legende pour le Trafalbar.",
+    "Attendre la validation complete des sources actuellement classees comme illisibles avant programmation."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Infraction directe aux regles de Teufy sur les styles : les fiches des soirees 2 et 3 ont le champ styles vide, pourtant la legende invente Techno et House.",
+     "La promesse du titre n'est pas tenue avec Mansory Muzik a 10 euros pour un post intitule Moins de 10 euros, sans compter que deux sources sur trois sont classees illisibles par les relecteurs.",
+     "Repeter le format petits prix trois jours apres le flop du 17 decembre (177 de portee, zero partage, zero save) va achever notre reach sur l'algorithme."
+    ],
+    "risque": "Perdre la confiance de la communaute avec des donnees non verifiees et une promesse tarifaire trompeuse, tout en sabotant nos signaux d'engagement sur Instagram.",
+    "amelioration": "Rebasculer sur un reel brut teste au smartphone axe sur les soirees du week-end dont les sources sont validees a 100 %, harmoniser le titre en 10 euros ou moins, et supprimer tous les styles musicaux absents des fiches."
+   },
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet Moins de 10 € l'entrée mais la soirée à L'Antre est à 10 € pile, la promesse n'est pas tenue pour le public.",
+     "Les styles musicaux Techno et House ajoutés dans la légende ne figurent pas dans les styles validés de la fiche, en violation directe de la règle sur les informations inventées.",
+     "Deux sources sur trois sont classées source_illisible par les relecteurs, rendant les informations invérifiables, tandis qu'un format petits-prix identique a déjà floppé le 17 décembre."
+    ],
+    "risque": "Perdre toute crédibilité auprès de la commu avec des prix erronés par rapport à la promesse du titre et des données d'événements non fiables issues de sources illisibles.",
+    "amelioration": "Faire valider proprement les sources par la modération, renommer le post 'Les plans à 10 € max' et s'en tenir strictement aux genres musicaux confirmés par l'orga."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources sont inexploitables ou non vérifiées : les relectures indiquent 'source_illisible' pour Fréjus et le Trafalbar, et l'Antre n'est pas relue. En acquisition, envoyer du trafic vers des infos non sourcées tue la rétention.",
+     "Règle éditoriale violée et promesse fausse : les styles musicaux techno et house sont ajoutés dans la légende alors que 'styles_sur_la_fiche' est vide. De plus, le titre promet 'Moins de 10 €' alors que l'Antre coûte exactement 10 €.",
+     "Saturation sur un format qui floppe : ce même format petits-prix a tourné le 17 décembre pour un résultat nul de 177 de portée et 0 enregistrement. Répéter la même formule trois jours après sans accroche forte est inefficace."
+    ],
+    "risque": "Perdre la confiance de l'audience locale avec des informations musicales non vérifiées et une promesse de prix inexacte, tout en dégradant l'engagement algorithmique du compte.",
+    "amelioration": "Faire valider formellement les sources et les styles sur les fiches avant publication, renommer en 'Jusqu'à 10 € l'entrée', et tester plutôt un format concours d'entrées pour stimuler la portée organique."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre annonce Moins de 10 euros alors que la soirée à L'Antre est affichée à 10 euros, ce qui casse immédiatement la promesse et décrédibilise Teufy auprès du public.",
+     "Les fiches 1 et 2 sont marquées avec le statut source illisible par l'équipe de relecture, et la fiche 3 n'a même pas été relue ; envoyer ces données à notre audience sans validation est inacceptable.",
+     "Des genres musicaux comme Techno et House ont été injectés entre parenthèses dans le texte alors que le champ styles_sur_la_fiche est totalement vide pour les trois événements, en violation directe des règles éditoriales."
+    ],
+    "risque": "Perdre la confiance des jeunes fauchés qui se déplacent en s'attendant à payer moins de 10 euros et propager de fausses informations issues de sources illisibles, détruisant l'image de marque de l'application.",
+    "amelioration": "Faire valider manuellement les sources par les relecteurs, supprimer les mentions de styles absentes des fiches, et renommer le post Soirées à 10 euros ou moins pour inclure honnêtement les entrées à 10 euros."
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe de la règle sur les styles musicaux : les fiches n'indiquent aucun genre validé pour le Trafalbar et L'Antre, mais la légende invente Techno et House.",
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée' alors que la soirée à L'Antre est affichée à 10 € pile.",
+     "Fiabilité critique : deux sources sur trois sont classées comme illisibles par les relecteurs, ce qui expose Teufy à relayer des dates ou horaires erronés."
+    ],
+    "risque": "Décrédibiliser Teufy auprès des 15 000 jeunes en publiant des informations non vérifiées et en brisant la promesse tarifaire annoncée dès la première slide.",
+    "amelioration": "Reformuler le titre en '10 € ou moins l'entrée', retirer tous les styles musicaux absents des fiches sources et attendre la validation complète des sources illisibles avant programmation."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la charte de données : les styles Techno et House sont inventés dans la légende alors que le champ styles_sur_la_fiche est totalement vide pour les soirées 2 et 3, et l'entrée à 10 € invalide mathématiquement la promesse du titre Moins de 10 €.",
+     "Audit de vérification dans le rouge : les soirées 1 et 2 ont été classées en source_illisible par l'équipe de modération, ce qui expose la marque à relayer des horaires ou conditions d'accès erronés sans aucun filet de sécurité.",
+     "Saturation du feed et grand écart éditorial ridicule : ce format petits prix a déjà fait un bide complet le 17 décembre (177 de portée, 0 enregistrement) et mélanger un concours de pull moche à Fréjus avec un after techno pointu à 5h du matin tue toute cohérence de curation pour les 25-30 ans."
+    ],
+    "risque": "Perte sèche d'autorité et risque de bad buzz auprès de notre audience si un clubber se voit refuser l'accès ou payer un tarif différent à cause de sources illisibles et d'un titre mensonger sur le prix.",
+    "amelioration": "Supprimer ce post, revoir les fiches avec des sources vérifiables, harmoniser la promesse du titre en '10 € et moins' pour inclure l'after, et basculer sur un reel brut axé uniquement sur la scène clubbing du week-end pour engager les 25-30 ans."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée', or la soirée à L'Antre est affichée à 10 € pile dans la fiche.",
+     "Violation directe de la règle sur les styles musicaux : les champs 'styles_sur_la_fiche' sont vides pour Trafalbar et Mansory Muzik, pourtant la légende invente et injecte 'Techno' et 'Techno · House'.",
+     "Fatigue du flux et redondance : un format 'bonplan / petits-prix' sur les soirées à moins de 10 € a déjà été publié le 17 décembre avec un échec cuisant d'engagement, sortir la même formule à peine quelques jours plus tard sature la grille."
+    ],
+    "risque": "Perte de crédibilité immédiate auprès des 17-30 ans qui verront une promesse de prix fausse dès le troisième slide, couplée à un signal algorithmique négatif en recyclant un concept rejeté trois jours plus tôt.",
+    "amelioration": "Remplacer ce carrousel statique et répétitif par un Top 3 vidéo immersif montrant l'application en usage avec les vraies affiches officielles intégrées, en alignant rigoureusement le titre avec les données réelles (par exemple 'Les plans à 10 € max') et en supprimant les styles non sourcés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres démontrent l'échec de cet angle : le carrousel petits prix du 17 décembre a plafonné à 177 de portée et zéro enregistrement, le republier quatre jours plus tard va plomber notre algorithme.",
+     "La promesse du titre n'est pas respectée puisque Mansory Muzik est à 10 euros tout pile et non à moins de 10 euros, sans compter deux fiches avec sources illisibles et une non vérifiée.",
+     "Sur le plan visuel, recycler des soirées sans matière graphique vérifiée garantit une couverture terne et sans dynamisme, incapable de rivaliser avec le standard visuel de Shotgun ou Dice."
+    ],
+    "risque": "Perdre la crédibilité auprès de notre audience avec une promesse de prix erronée tout en détruisant l'engagement du compte à cause de la saturation d'un format qui ne performe pas.",
+    "amelioration": "Remplacer ce carrousel par une sélection festive centrée sur de vraies affiches contrastées aux couleurs corail et crème, en vérifiant rigoureusement que les prix correspondent au centime près au titre annoncé."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia a parfaitement raison sur le grand écart éditorial absurde. Balancer un concours de pull kitsch à Fréjus à côté d'un after techno underground à cinq heures du matin détruit notre cohérence de curation, sans compter l'absence totale de styles validés dans les fiches.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan cible exactement le vrai danger avec les relectures dans le rouge. Si on pousse des événements marqués source illisible, la rétention s'écroule et notre crédibilité sur les réseaux est anéantie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin met le doigt sur le point de friction critique. Si un utilisateur se déplace en pensant payer moins de 10 euros et découvre un tarif à 10 euros pile, la confiance envers la marque s'effondre net.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "mathis-romano",
+    "argument": "Mathis résume bien le risque sur le terrain. Injecter des genres comme Techno ou House dans le texte alors que la fiche source est vierge de tout style confirmé, c'est la certitude de se faire allumer par les habitués des lieux.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mathis-romano",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis souligne la rupture de confiance immédiate. Le titre Moins de 10 euros ment dès la dernière slide avec une entrée fixée à 10 euros, ce qui détruit la valeur informative de la rédaction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a parfaitement identifié le double risque réputationnel et algorithmique. On s'expose à un bad buzz avec des sources non confirmées et des styles inventés, tout en réactivant un format qui a déjà boudé l'engagement il y a trois jours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le rendu global. Sans visuels fiables ni données stabilisées, le carrousel va donner une image amateur indigne du standing visuel attendu par notre cible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a parfaitement vu le piège de la redondance. Reposter un carrousel petits prix trois jours après un flop cuisant à 177 de portée, tout en empilant des fiches illisibles, plombe définitivement l'esthétique et la performance du compte.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "sofiane-blanc",
+    "mehdi-arnaud",
+    "ethan-conti",
+    "valentin-renard",
+    "mathis-romano",
+    "mia-hamdi"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Moins de 10 € l'entrée",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Jusqu'à 10 euros l'entrée et entrées gratuites\n\n→ Lun 21 · Soirée Pull Moche de Noël – DJ TAMS · Calypso Fréjus · 22h00 · gratuit\nPull moche, DJ TAMS, soirée Noël au Calypso le 21 décembre ! @le_calypso_frejus\n→ Mer 23 · Trafalbar Techno Session · Trafalbar, Nice · 20h00 · 7 €\nAu cœur du Vieux-Nice : ambiance de fin d’année. @trafalbarnice\n→ Dim 27 · MANSORY MUZIK · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after au cœur du Vieux Nice. @lantretechno @je_dis_techno_nice\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #vieuxnice #soireecotedazur #teuf #technomusic"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre du post non respecté : le titre annonce 'Moins de 10 € l'entrée', or la soirée 3 (MANSORY MUZIK à L'Antre) est à 10 €, ce qui ne respecte pas la promesse tarifaire stricte du titre. ; Soirée 2 (Trafalbar Techno Session) : la mention 'ambiance de fin d’année' est une ambiance annoncée inventée, absente de la fiche de la soirée.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre du post non respecté : le titre annonce 'Moins de 10 € l'entrée', or la soirée 3 (MANSORY MUZIK à L'Antre) est à 10 €, ce qui ne respecte pas la promesse tarifaire stricte du titre.",
+    "Soirée 2 (Trafalbar Techno Session) : la mention 'ambiance de fin d’année' est une ambiance annoncée inventée, absente de la fiche de la soirée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue : le post annonce 'Moins de 10 € l'entrée' alors que la soirée MANSORY MUZIK à L'Antre est fixée à 10 € pile. De plus, la mention d'une 'ambiance de fin d'année' pour le Trafalbar est totalement absente de la fiche source et constitue un ajout inventé non toléré par notre charte.",
+   "corrections": [
+    "Ajuster le titre du post en 'Jusqu'à 10 € l'entrée' ou '10 € ou moins l'entrée' pour tenir la promesse tarifaire, ou bien retirer la soirée MANSORY MUZIK fixée à 10 €.",
+    "Supprimer la mention inventée 'ambiance de fin d'année' dans la description de la soirée au Trafalbar.",
+    "Supprimer le hashtag #technomusic en fin de légende, aucun style techno n'étant validé dans les champs styles des fiches."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus conforme à la décision de la rédaction en chef et aux règles fondamentales de Teufy : la promesse tarifaire du titre n'est pas respectée car la soirée MANSORY MUZIK est à 10 € (et non strictement moins de 10 €), la mention 'ambiance de fin d’année' est inventée et absente de la fiche source du Trafalbar, et le hashtag #technomusic introduit un style musical absent des fiches.",
+   "corrections": [
+    "Ajuster le titre du post en 'Jusqu'à 10 € l'entrée' ou '10 € ou moins l'entrée' afin d'intégrer légitimement la soirée à 10 €, ou retirer l'événement MANSORY MUZIK.",
+    "Supprimer la mention inventée 'ambiance de fin d’année' pour la soirée au Trafalbar.",
+    "Supprimer le hashtag #technomusic en fin de légende, aucun style techno n'étant validé sur les fiches des événements.",
+    "Attendre la validation des sources actuellement marquées comme illisibles avant toute nouvelle soumission."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Infraction directe aux regles de Teufy sur les styles : les fiches des soirees 2 et 3 ont le champ styles vide, pourtant la legende invente Techno et House.",
+     "La promesse du titre n'est pas tenue avec Mansory Muzik a 10 euros pour un post intitule Moins de 10 euros, sans compter que deux sources sur trois sont classees illisibles par les relecteurs.",
+     "Repeter le format petits prix trois jours apres le flop du 17 decembre (177 de portee, zero partage, zero save) va achever notre reach sur l'algorithme."
+    ],
+    "risque": "Perdre la confiance de la communaute avec des donnees non verifiees et une promesse tarifaire trompeuse, tout en sabotant nos signaux d'engagement sur Instagram.",
+    "amelioration": "Rebasculer sur un reel brut teste au smartphone axe sur les soirees du week-end dont les sources sont validees a 100 %, harmoniser le titre en 10 euros ou moins, et supprimer tous les styles musicaux absents des fiches."
+   },
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet Moins de 10 € l'entrée mais la soirée à L'Antre est à 10 € pile, la promesse n'est pas tenue pour le public.",
+     "Les styles musicaux Techno et House ajoutés dans la légende ne figurent pas dans les styles validés de la fiche, en violation directe de la règle sur les informations inventées.",
+     "Deux sources sur trois sont classées source_illisible par les relecteurs, rendant les informations invérifiables, tandis qu'un format petits-prix identique a déjà floppé le 17 décembre."
+    ],
+    "risque": "Perdre toute crédibilité auprès de la commu avec des prix erronés par rapport à la promesse du titre et des données d'événements non fiables issues de sources illisibles.",
+    "amelioration": "Faire valider proprement les sources par la modération, renommer le post 'Les plans à 10 € max' et s'en tenir strictement aux genres musicaux confirmés par l'orga."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources sont inexploitables ou non vérifiées : les relectures indiquent 'source_illisible' pour Fréjus et le Trafalbar, et l'Antre n'est pas relue. En acquisition, envoyer du trafic vers des infos non sourcées tue la rétention.",
+     "Règle éditoriale violée et promesse fausse : les styles musicaux techno et house sont ajoutés dans la légende alors que 'styles_sur_la_fiche' est vide. De plus, le titre promet 'Moins de 10 €' alors que l'Antre coûte exactement 10 €.",
+     "Saturation sur un format qui floppe : ce même format petits-prix a tourné le 17 décembre pour un résultat nul de 177 de portée et 0 enregistrement. Répéter la même formule trois jours après sans accroche forte est inefficace."
+    ],
+    "risque": "Perdre la confiance de l'audience locale avec des informations musicales non vérifiées et une promesse de prix inexacte, tout en dégradant l'engagement algorithmique du compte.",
+    "amelioration": "Faire valider formellement les sources et les styles sur les fiches avant publication, renommer en 'Jusqu'à 10 € l'entrée', et tester plutôt un format concours d'entrées pour stimuler la portée organique."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre annonce Moins de 10 euros alors que la soirée à L'Antre est affichée à 10 euros, ce qui casse immédiatement la promesse et décrédibilise Teufy auprès du public.",
+     "Les fiches 1 et 2 sont marquées avec le statut source illisible par l'équipe de relecture, et la fiche 3 n'a même pas été relue ; envoyer ces données à notre audience sans validation est inacceptable.",
+     "Des genres musicaux comme Techno et House ont été injectés entre parenthèses dans le texte alors que le champ styles_sur_la_fiche est totalement vide pour les trois événements, en violation directe des règles éditoriales."
+    ],
+    "risque": "Perdre la confiance des jeunes fauchés qui se déplacent en s'attendant à payer moins de 10 euros et propager de fausses informations issues de sources illisibles, détruisant l'image de marque de l'application.",
+    "amelioration": "Faire valider manuellement les sources par les relecteurs, supprimer les mentions de styles absentes des fiches, et renommer le post Soirées à 10 euros ou moins pour inclure honnêtement les entrées à 10 euros."
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe de la règle sur les styles musicaux : les fiches n'indiquent aucun genre validé pour le Trafalbar et L'Antre, mais la légende invente Techno et House.",
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée' alors que la soirée à L'Antre est affichée à 10 € pile.",
+     "Fiabilité critique : deux sources sur trois sont classées comme illisibles par les relecteurs, ce qui expose Teufy à relayer des dates ou horaires erronés."
+    ],
+    "risque": "Décrédibiliser Teufy auprès des 15 000 jeunes en publiant des informations non vérifiées et en brisant la promesse tarifaire annoncée dès la première slide.",
+    "amelioration": "Reformuler le titre en '10 € ou moins l'entrée', retirer tous les styles musicaux absents des fiches sources et attendre la validation complète des sources illisibles avant programmation."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la charte de données : les styles Techno et House sont inventés dans la légende alors que le champ styles_sur_la_fiche est totalement vide pour les soirées 2 et 3, et l'entrée à 10 € invalide mathématiquement la promesse du titre Moins de 10 €.",
+     "Audit de vérification dans le rouge : les soirées 1 et 2 ont été classées en source_illisible par l'équipe de modération, ce qui expose la marque à relayer des horaires ou conditions d'accès erronés sans aucun filet de sécurité.",
+     "Saturation du feed et grand écart éditorial ridicule : ce format petits prix a déjà fait un bide complet le 17 décembre (177 de portée, 0 enregistrement) et mélanger un concours de pull moche à Fréjus avec un after techno pointu à 5h du matin tue toute cohérence de curation pour les 25-30 ans."
+    ],
+    "risque": "Perte sèche d'autorité et risque de bad buzz auprès de notre audience si un clubber se voit refuser l'accès ou payer un tarif différent à cause de sources illisibles et d'un titre mensonger sur le prix.",
+    "amelioration": "Supprimer ce post, revoir les fiches avec des sources vérifiables, harmoniser la promesse du titre en '10 € et moins' pour inclure l'after, et basculer sur un reel brut axé uniquement sur la scène clubbing du week-end pour engager les 25-30 ans."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée', or la soirée à L'Antre est affichée à 10 € pile dans la fiche.",
+     "Violation directe de la règle sur les styles musicaux : les champs 'styles_sur_la_fiche' sont vides pour Trafalbar et Mansory Muzik, pourtant la légende invente et injecte 'Techno' et 'Techno · House'.",
+     "Fatigue du flux et redondance : un format 'bonplan / petits-prix' sur les soirées à moins de 10 € a déjà été publié le 17 décembre avec un échec cuisant d'engagement, sortir la même formule à peine quelques jours plus tard sature la grille."
+    ],
+    "risque": "Perte de crédibilité immédiate auprès des 17-30 ans qui verront une promesse de prix fausse dès le troisième slide, couplée à un signal algorithmique négatif en recyclant un concept rejeté trois jours plus tôt.",
+    "amelioration": "Remplacer ce carrousel statique et répétitif par un Top 3 vidéo immersif montrant l'application en usage avec les vraies affiches officielles intégrées, en alignant rigoureusement le titre avec les données réelles (par exemple 'Les plans à 10 € max') et en supprimant les styles non sourcés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres démontrent l'échec de cet angle : le carrousel petits prix du 17 décembre a plafonné à 177 de portée et zéro enregistrement, le republier quatre jours plus tard va plomber notre algorithme.",
+     "La promesse du titre n'est pas respectée puisque Mansory Muzik est à 10 euros tout pile et non à moins de 10 euros, sans compter deux fiches avec sources illisibles et une non vérifiée.",
+     "Sur le plan visuel, recycler des soirées sans matière graphique vérifiée garantit une couverture terne et sans dynamisme, incapable de rivaliser avec le standard visuel de Shotgun ou Dice."
+    ],
+    "risque": "Perdre la crédibilité auprès de notre audience avec une promesse de prix erronée tout en détruisant l'engagement du compte à cause de la saturation d'un format qui ne performe pas.",
+    "amelioration": "Remplacer ce carrousel par une sélection festive centrée sur de vraies affiches contrastées aux couleurs corail et crème, en vérifiant rigoureusement que les prix correspondent au centime près au titre annoncé."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia a parfaitement raison sur le grand écart éditorial absurde. Balancer un concours de pull kitsch à Fréjus à côté d'un after techno underground à cinq heures du matin détruit notre cohérence de curation, sans compter l'absence totale de styles validés dans les fiches.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan cible exactement le vrai danger avec les relectures dans le rouge. Si on pousse des événements marqués source illisible, la rétention s'écroule et notre crédibilité sur les réseaux est anéantie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin met le doigt sur le point de friction critique. Si un utilisateur se déplace en pensant payer moins de 10 euros et découvre un tarif à 10 euros pile, la confiance envers la marque s'effondre net.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "mathis-romano",
+    "argument": "Mathis résume bien le risque sur le terrain. Injecter des genres comme Techno ou House dans le texte alors que la fiche source est vierge de tout style confirmé, c'est la certitude de se faire allumer par les habitués des lieux.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mathis-romano",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis souligne la rupture de confiance immédiate. Le titre Moins de 10 euros ment dès la dernière slide avec une entrée fixée à 10 euros, ce qui détruit la valeur informative de la rédaction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a parfaitement identifié le double risque réputationnel et algorithmique. On s'expose à un bad buzz avec des sources non confirmées et des styles inventés, tout en réactivant un format qui a déjà boudé l'engagement il y a trois jours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le rendu global. Sans visuels fiables ni données stabilisées, le carrousel va donner une image amateur indigne du standing visuel attendu par notre cible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a parfaitement vu le piège de la redondance. Reposter un carrousel petits prix trois jours après un flop cuisant à 177 de portée, tout en empilant des fiches illisibles, plombe définitivement l'esthétique et la performance du compte.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "antoine-meziane",
+    "heloise-pereira",
+    "thomas-laurent",
+    "samy-camara",
+    "karim-torres",
+    "zoe-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Moins de 10 € l'entrée",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Jusqu'à 10 € l'entrée et entrées gratuites\n\n→ Lun 21 · Soirée Pull Moche de Noël – DJ TAMS · Calypso Fréjus · 22h00 · gratuit\nPull moche, DJ TAMS, soirée Noël au Calypso le 21 décembre ! @le_calypso_frejus\n→ Mer 23 · Trafalbar Techno Session · Trafalbar, Nice · 20h00 · 7 €\nAu cœur du Vieux-Nice. @trafalbarnice\n→ Dim 27 · MANSORY MUZIK · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after au cœur du Vieux Nice. @lantretechno @je_dis_techno_nice\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #vieuxnice #soireecotedazur #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre du post non respecté : le titre annonce 'Moins de 10 € l'entrée', or la soirée 3 (MANSORY MUZIK à L'Antre) est fixée à 10 €, ce qui ne respecte pas la promesse tarifaire stricte. ; Soirée 2 (Trafalbar Techno Session) : la localisation 'Au cœur du Vieux-Nice' n'apparaît pas sur la fiche de l'événement, qui mentionne uniquement 'Trafalbar, Nice'.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre du post non respecté : le titre annonce 'Moins de 10 € l'entrée', or la soirée 3 (MANSORY MUZIK à L'Antre) est fixée à 10 €, ce qui ne respecte pas la promesse tarifaire stricte.",
+    "Soirée 2 (Trafalbar Techno Session) : la localisation 'Au cœur du Vieux-Nice' n'apparaît pas sur la fiche de l'événement, qui mentionne uniquement 'Trafalbar, Nice'."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du titre n'est pas tenue et une mention non sourcée est présente dans la légende. Le titre annonce 'Moins de 10 € l'entrée' alors que la soirée MANSORY MUZIK est affichée à 10 € sur sa fiche. De plus, la mention 'Au cœur du Vieux-Nice' pour le Trafalbar ne figure pas sur la fiche de l'événement.",
+   "corrections": [
+    "Modifier le titre du post en 'Jusqu'à 10 € l'entrée' ou '10 € ou moins l'entrée' pour respecter la tarification de la soirée à L'Antre, ou retirer cette soirée de la sélection.",
+    "Supprimer la mention 'Au cœur du Vieux-Nice' sous la soirée du Trafalbar, la fiche indiquant uniquement 'Trafalbar, Nice'."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé le post et deux faits non conformes bloquent la diffusion : le titre promet 'Moins de 10 € l'entrée' alors que la soirée MANSORY MUZIK est tarifée à 10 € pile, rompant la promesse éditoriale, et la mention 'Au cœur du Vieux-Nice' pour le Trafalbar n'apparaît nulle part sur la fiche source.",
+   "corrections": [
+    "Ajuster le titre du post en 'Jusqu'à 10 € l'entrée' ou '10 € ou moins l'entrée' pour respecter la tarification de la soirée à L'Antre, ou retirer cette soirée de la sélection.",
+    "Supprimer la mention 'Au cœur du Vieux-Nice' pour la soirée Trafalbar Techno Session afin de respecter strictement les données de la fiche.",
+    "Faire vérifier et valider les sources signalées comme illisibles par l'équipe de modération avant toute reprogrammation."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Infraction directe aux regles de Teufy sur les styles : les fiches des soirees 2 et 3 ont le champ styles vide, pourtant la legende invente Techno et House.",
+     "La promesse du titre n'est pas tenue avec Mansory Muzik a 10 euros pour un post intitule Moins de 10 euros, sans compter que deux sources sur trois sont classees illisibles par les relecteurs.",
+     "Repeter le format petits prix trois jours apres le flop du 17 decembre (177 de portee, zero partage, zero save) va achever notre reach sur l'algorithme."
+    ],
+    "risque": "Perdre la confiance de la communaute avec des donnees non verifiees et une promesse tarifaire trompeuse, tout en sabotant nos signaux d'engagement sur Instagram.",
+    "amelioration": "Rebasculer sur un reel brut teste au smartphone axe sur les soirees du week-end dont les sources sont validees a 100 %, harmoniser le titre en 10 euros ou moins, et supprimer tous les styles musicaux absents des fiches."
+   },
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre promet Moins de 10 € l'entrée mais la soirée à L'Antre est à 10 € pile, la promesse n'est pas tenue pour le public.",
+     "Les styles musicaux Techno et House ajoutés dans la légende ne figurent pas dans les styles validés de la fiche, en violation directe de la règle sur les informations inventées.",
+     "Deux sources sur trois sont classées source_illisible par les relecteurs, rendant les informations invérifiables, tandis qu'un format petits-prix identique a déjà floppé le 17 décembre."
+    ],
+    "risque": "Perdre toute crédibilité auprès de la commu avec des prix erronés par rapport à la promesse du titre et des données d'événements non fiables issues de sources illisibles.",
+    "amelioration": "Faire valider proprement les sources par la modération, renommer le post 'Les plans à 10 € max' et s'en tenir strictement aux genres musicaux confirmés par l'orga."
+   },
+   {
+    "id": "ethan-conti",
+    "nom": "Ethan Conti",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources sont inexploitables ou non vérifiées : les relectures indiquent 'source_illisible' pour Fréjus et le Trafalbar, et l'Antre n'est pas relue. En acquisition, envoyer du trafic vers des infos non sourcées tue la rétention.",
+     "Règle éditoriale violée et promesse fausse : les styles musicaux techno et house sont ajoutés dans la légende alors que 'styles_sur_la_fiche' est vide. De plus, le titre promet 'Moins de 10 €' alors que l'Antre coûte exactement 10 €.",
+     "Saturation sur un format qui floppe : ce même format petits-prix a tourné le 17 décembre pour un résultat nul de 177 de portée et 0 enregistrement. Répéter la même formule trois jours après sans accroche forte est inefficace."
+    ],
+    "risque": "Perdre la confiance de l'audience locale avec des informations musicales non vérifiées et une promesse de prix inexacte, tout en dégradant l'engagement algorithmique du compte.",
+    "amelioration": "Faire valider formellement les sources et les styles sur les fiches avant publication, renommer en 'Jusqu'à 10 € l'entrée', et tester plutôt un format concours d'entrées pour stimuler la portée organique."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre annonce Moins de 10 euros alors que la soirée à L'Antre est affichée à 10 euros, ce qui casse immédiatement la promesse et décrédibilise Teufy auprès du public.",
+     "Les fiches 1 et 2 sont marquées avec le statut source illisible par l'équipe de relecture, et la fiche 3 n'a même pas été relue ; envoyer ces données à notre audience sans validation est inacceptable.",
+     "Des genres musicaux comme Techno et House ont été injectés entre parenthèses dans le texte alors que le champ styles_sur_la_fiche est totalement vide pour les trois événements, en violation directe des règles éditoriales."
+    ],
+    "risque": "Perdre la confiance des jeunes fauchés qui se déplacent en s'attendant à payer moins de 10 euros et propager de fausses informations issues de sources illisibles, détruisant l'image de marque de l'application.",
+    "amelioration": "Faire valider manuellement les sources par les relecteurs, supprimer les mentions de styles absentes des fiches, et renommer le post Soirées à 10 euros ou moins pour inclure honnêtement les entrées à 10 euros."
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe de la règle sur les styles musicaux : les fiches n'indiquent aucun genre validé pour le Trafalbar et L'Antre, mais la légende invente Techno et House.",
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée' alors que la soirée à L'Antre est affichée à 10 € pile.",
+     "Fiabilité critique : deux sources sur trois sont classées comme illisibles par les relecteurs, ce qui expose Teufy à relayer des dates ou horaires erronés."
+    ],
+    "risque": "Décrédibiliser Teufy auprès des 15 000 jeunes en publiant des informations non vérifiées et en brisant la promesse tarifaire annoncée dès la première slide.",
+    "amelioration": "Reformuler le titre en '10 € ou moins l'entrée', retirer tous les styles musicaux absents des fiches sources et attendre la validation complète des sources illisibles avant programmation."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la charte de données : les styles Techno et House sont inventés dans la légende alors que le champ styles_sur_la_fiche est totalement vide pour les soirées 2 et 3, et l'entrée à 10 € invalide mathématiquement la promesse du titre Moins de 10 €.",
+     "Audit de vérification dans le rouge : les soirées 1 et 2 ont été classées en source_illisible par l'équipe de modération, ce qui expose la marque à relayer des horaires ou conditions d'accès erronés sans aucun filet de sécurité.",
+     "Saturation du feed et grand écart éditorial ridicule : ce format petits prix a déjà fait un bide complet le 17 décembre (177 de portée, 0 enregistrement) et mélanger un concours de pull moche à Fréjus avec un after techno pointu à 5h du matin tue toute cohérence de curation pour les 25-30 ans."
+    ],
+    "risque": "Perte sèche d'autorité et risque de bad buzz auprès de notre audience si un clubber se voit refuser l'accès ou payer un tarif différent à cause de sources illisibles et d'un titre mensonger sur le prix.",
+    "amelioration": "Supprimer ce post, revoir les fiches avec des sources vérifiables, harmoniser la promesse du titre en '10 € et moins' pour inclure l'after, et basculer sur un reel brut axé uniquement sur la scène clubbing du week-end pour engager les 25-30 ans."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La promesse du titre n'est pas tenue : le post s'intitule 'Moins de 10 € l'entrée', or la soirée à L'Antre est affichée à 10 € pile dans la fiche.",
+     "Violation directe de la règle sur les styles musicaux : les champs 'styles_sur_la_fiche' sont vides pour Trafalbar et Mansory Muzik, pourtant la légende invente et injecte 'Techno' et 'Techno · House'.",
+     "Fatigue du flux et redondance : un format 'bonplan / petits-prix' sur les soirées à moins de 10 € a déjà été publié le 17 décembre avec un échec cuisant d'engagement, sortir la même formule à peine quelques jours plus tard sature la grille."
+    ],
+    "risque": "Perte de crédibilité immédiate auprès des 17-30 ans qui verront une promesse de prix fausse dès le troisième slide, couplée à un signal algorithmique négatif en recyclant un concept rejeté trois jours plus tôt.",
+    "amelioration": "Remplacer ce carrousel statique et répétitif par un Top 3 vidéo immersif montrant l'application en usage avec les vraies affiches officielles intégrées, en alignant rigoureusement le titre avec les données réelles (par exemple 'Les plans à 10 € max') et en supprimant les styles non sourcés."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres démontrent l'échec de cet angle : le carrousel petits prix du 17 décembre a plafonné à 177 de portée et zéro enregistrement, le republier quatre jours plus tard va plomber notre algorithme.",
+     "La promesse du titre n'est pas respectée puisque Mansory Muzik est à 10 euros tout pile et non à moins de 10 euros, sans compter deux fiches avec sources illisibles et une non vérifiée.",
+     "Sur le plan visuel, recycler des soirées sans matière graphique vérifiée garantit une couverture terne et sans dynamisme, incapable de rivaliser avec le standard visuel de Shotgun ou Dice."
+    ],
+    "risque": "Perdre la crédibilité auprès de notre audience avec une promesse de prix erronée tout en détruisant l'engagement du compte à cause de la saturation d'un format qui ne performe pas.",
+    "amelioration": "Remplacer ce carrousel par une sélection festive centrée sur de vraies affiches contrastées aux couleurs corail et crème, en vérifiant rigoureusement que les prix correspondent au centime près au titre annoncé."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "mia-hamdi",
+    "argument": "Mia a parfaitement raison sur le grand écart éditorial absurde. Balancer un concours de pull kitsch à Fréjus à côté d'un after techno underground à cinq heures du matin détruit notre cohérence de curation, sans compter l'absence totale de styles validés dans les fiches.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan cible exactement le vrai danger avec les relectures dans le rouge. Si on pousse des événements marqués source illisible, la rétention s'écroule et notre crédibilité sur les réseaux est anéantie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "ethan-conti",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin met le doigt sur le point de friction critique. Si un utilisateur se déplace en pensant payer moins de 10 euros et découvre un tarif à 10 euros pile, la confiance envers la marque s'effondre net.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "mathis-romano",
+    "argument": "Mathis résume bien le risque sur le terrain. Injecter des genres comme Techno ou House dans le texte alors que la fiche source est vierge de tout style confirmé, c'est la certitude de se faire allumer par les habitués des lieux.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mathis-romano",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis souligne la rupture de confiance immédiate. Le titre Moins de 10 euros ment dès la dernière slide avec une entrée fixée à 10 euros, ce qui détruit la valeur informative de la rédaction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "mia-hamdi",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a parfaitement identifié le double risque réputationnel et algorithmique. On s'expose à un bad buzz avec des sources non confirmées et des styles inventés, tout en réactivant un format qui a déjà boudé l'engagement il y a trois jours.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le rendu global. Sans visuels fiables ni données stabilisées, le carrousel va donner une image amateur indigne du standing visuel attendu par notre cible.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "ethan-conti",
+    "argument": "Ethan a parfaitement vu le piège de la redondance. Reposter un carrousel petits prix trois jours après un flop cuisant à 177 de portée, tout en empilant des fiches illisibles, plombe définitivement l'esthétique et la performance du compte.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "sarah-ba",
+    "enzo-caron",
+    "ayoub-blanc",
+    "justine-bertrand",
+    "melissa-mercier",
+    "dylan-lemoine"
+   ]
+  }
  }
 ]

@@ -1354,5 +1354,1359 @@
     "axel-camara"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "La Kermesse Festival 2027 : ouverture de la billetterie à Nice",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "Alerte générale à Nice : la billetterie de La Kermesse Festival 2027 vient d'ouvrir !\n\nChaque été, c'est le rendez-vous le plus chaud de la Prom' avec 3 jours de sons cultes et d'open air face à la mer.\n\nComme d'habitude, les pass early partent en quelques heures avant que les tarifs ne grimpent (tarifs montrés à titre d'exemple indicatif).\n\nTu seras dans la fosse cet été ou tu laisses passer le train ?\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #Nice06 #LaKermesseFestival #SortirANice #SoireeNice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : La Kermesse Festival 2027 : aucune fiche de soirée n'est fournie dans le champ soirees pour vérifier l'existence de l'événement, l'ouverture réelle de la billetterie, l'édition 2027, le lieu (Promenade des Anglais / face à la mer) et la programmation de 3 jours. ; La Kermesse Festival 2027 : l'évocation de pass early et de tarifs indicatifs non sourcés, couplée à l'affirmation qu'ils partent en quelques heures, ne repose sur aucune donnée vérifiée et enfreint l'interdiction d'inventer des prix.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "La Kermesse Festival 2027 : aucune fiche de soirée n'est fournie dans le champ soirees pour vérifier l'existence de l'événement, l'ouverture réelle de la billetterie, l'édition 2027, le lieu (Promenade des Anglais / face à la mer) et la programmation de 3 jours.",
+    "La Kermesse Festival 2027 : l'évocation de pass early et de tarifs indicatifs non sourcés, couplée à l'affirmation qu'ils partent en quelques heures, ne repose sur aucune donnée vérifiée et enfreint l'interdiction d'inventer des prix."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Infraction caractérisée à la règle fondamentale de Teufy : le champ soirées est totalement vide, ce qui signifie que l'intégralité des faits énoncés est inventée (édition 2027, ouverture de billetterie, format de 3 jours face à la mer). De plus, la mention explicite de tarifs indicatifs et l'allégation selon laquelle les pass early partent en quelques heures constituent une invention de prix et une création artificielle de fausse rareté, deux pratiques formellement proscrites par notre charte.",
+   "corrections": [
+    "Intégrer une fiche de soirée officielle et vérifiée dans le champ soirées comprenant les dates fermes, le lieu exact, la programmation et la grille tarifaire réelle.",
+    "Supprimer toute formulation de fausse rareté ou d'urgence artificielle telle que l'affirmation sur les pass early qui partent en quelques heures.",
+    "Bannir l'utilisation de tarifs indicatifs ou inventés : seuls les prix officiels et confirmés par les organisateurs doivent être mentionnés.",
+    "Fournir une affiche officielle ou une captation réelle de foule validée pour le visuel, conformément aux exigences du test des 15 000 personnes et à la DA de la grille."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Plusieurs règles bloquantes sont enfreintes : la rédaction en chef a refusé le post, le champ soirées est vide ce qui entraîne des faits totalement absents et inventés (dates, édition 2027, programmation, tarifs indicatifs), et le texte utilise un procédé de fausse rareté formellement proscrit en affirmant que les pass early partent en quelques heures.",
+   "corrections": [
+    "Fournir une fiche événement complète et vérifiée dans le champ soirées avec dates, lieu précis et prix réels confirmés par les organisateurs.",
+    "Supprimer toute notion de fausse rareté et d'urgence artificielle telle que la mention sur les pass early qui partent en quelques heures.",
+    "Remplacer les tarifs montrés à titre d'exemple indicatif par les prix exacts issus de la billetterie officielle.",
+    "Intégrer une affiche officielle ou une captation réelle et vérifiée de l'événement respectant la direction artistique crème et corail."
+   ]
+  },
+  "avis": [
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la mention '2027' et 'billetterie ouverte' si la fiche source ne le confirme pas. Remplacer par un post 'Incontournables' ou 'Guide' sur les festivals d'été de la Prom' avec les vraies dates 2026 confirmées, ou attendre la fiche officielle 2027. Si on garde le sujet, utiliser une vraie photo de l'édition précédente (pas un visuel générique) et une légende factuelle sans promesses de prix.",
+    "arguments": [
+     "Règle absolue : aucune info inventée. La fiche 'soirees' est vide. Inventer l'ouverture de la billetterie 2027 et des tarifs est une faute professionnelle majeure qui détruit la crédibilité de Teufy.",
+     "Le test des 15 000 personnes échoue : un post qui annonce un événement 2027 en décembre 2026 sans preuve visuelle officielle (affiche) et avec des prix 'indicatifs' fait amateur, pas pro comme Shotgun ou Dice.",
+     "Le format 'flash' est inadapté pour une info non vérifiée. On ne fait pas de l'alerte fake. La vitalité de Teufy repose sur la confiance, pas sur le spam d'infos potentiellement fausses."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité totale auprès de la communauté et des organisateurs, signalement pour désinformation, et image de marque dégradée (fausse rareté, infos non sourcées).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ de donnees soirees est totalement vide et la legende admet presenter des tarifs a titre d'exemple indicatif, ce qui viole frontalement la regle Teufy interdisant formellement l'invention de prix ou d'informations.",
+     "La formulation affirmant que les pass early partent en quelques heures releve d'une creation artificielle d'urgence et de fausse rarete, une pratique proscrite par notre charte editoriale qui vise le standard de professionnalisme de Shotgun ou Dice.",
+     "L'analyse de nos performances montre que les annonces vagues ne convertissent pas, a l'inverse du post techno de debut de mois qui a cumule 1 349 de portee et 33 partages grace a une promesse precise et verifiable."
+    ],
+    "risque": "Perdre la confiance de notre audience cible des 17-30 ans en relayant des donnees tarifaires approximatives sans lien direct avec une fiche verifiee dans l'agenda Teufy.",
+    "amelioration": "Rattacher la fiche evenement officielle verifiee dans l'outil, mentionner le compte Instagram verifie du festival et presenter une video montrant l'application Teufy en cours d'utilisation avec les tarifs reels et dates exactes."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la phrase sur les tarifs indicatifs (risque de désinformation) et remplacer le visuel par la vraie affiche du festival ou une vidéo brute de l'édition précédente filmée au téléphone pour respecter la règle de l'authenticité.",
+    "arguments": [
+     "La mention 'tarifs montrés à titre d'exemple indicatif' viole la règle absolue de ne pas inventer d'informations : si les prix ne sont pas dans la fiche source, on ne les cite pas, même avec une précision.",
+     "Le ton 'Alerte générale' et la promesse de rareté ('partent en quelques heures') sans preuve factuelle dans la source tombe sous le coup de l'interdiction de la fausse rareté et du clickbait.",
+     "L'absence de visuel concret (affiche officielle ou vraie photo) dans la description du post (nb_images: 1 sans détail) risque de ne pas passer le test des 15 000 personnes si ce n'est qu'un simple texte sur fond générique, ce qui est proscrit."
+    ],
+    "note": 2,
+    "risque": "Non-conformité réglementaire sur la véracité des informations (prix) et violation de la charte graphique/contenu (manque de preuve visuelle réelle), pouvant entraîner une suppression par le directeur ou une perte de crédibilité auprès de la communauté.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirées est totalement vide : aucune source officielle, aucune date précise, aucun lieu exact hormis une mention vague de la Prom, ce qui enfreint directement la règle de Teufy sur les informations vérifiées.",
+     "Parler de tarifs montrés à titre d'exemple indicatif et affirmer que les pass partent en quelques heures relève du vent et de la fausse urgence, exactement le genre d'amateurisme qui détruit notre crédibilité face à Shotgun ou Dice.",
+     "Aucun prix réel n'est donné alors qu'on annonce une ouverture de billetterie : l'utilisateur veut savoir immédiatement combien il doit sortir de sa poche pour un pass 1 jour ou 3 jours."
+    ],
+    "risque": "Passer pour un compte putaclic qui brasse du vide sans fournir le prix ni les dates fermes, ruinant la confiance des festivaliers locaux qui attendent des faits concrets.",
+    "amelioration": "Rattacher la vraie fiche événement avec les dates exactes, intégrer la grille tarifaire réelle des phases early bird et regular, et montrer une capture vidéo brute de la billetterie officielle en action."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui enfreint la regle absolue de Teufy : aucune donnee verifiee, aucune source sur les dates, le lieu ou les tarifs reels.",
+     "La mention 'tarifs montres a titre d exemple indicatif' et la phrase sur les pass qui partent en quelques heures creent une fausse urgence artificielle, a l oppose du standard pro impose par Shotgun ou Dice.",
+     "Aucun compte officiel n est mentionne et aucun visuel officiel n est attache, alors que La Kermesse Festival est un mastodonte regional qui exige une rigueur irreprochable sous peine de froisser l organisateur."
+    ],
+    "risque": "Passer pour des amateurs diffusant des rumeurs sans billetterie reelle, ce qui detruit la confiance des utilisateurs et ferme la porte a un partenariat commercial strategique avec le festival.",
+    "amelioration": "Attendre d integrer la fiche officielle dans la base avec l affiche contractuelle, les vrais tarifs et un apercu video de l application Teufy montrant comment reserver son pass en direct."
+   },
+   {
+    "id": "emma-diallo",
+    "nom": "Emma Diallo",
+    "pole": "evenementiel",
+    "poste": "Programmateur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : relayer une ouverture de billetterie sans aucune fiche source pour certifier les dates, le lieu exact et les prix reels enfreint directement la regle de non-invention des donnees.",
+     "La formulation sur les pass early qui partent en quelques heures et les tarifs a titre indicatif cree une fausse urgence artificielle, ce qui dessert notre credibilite aupres du public exigeant de 17 a 30 ans.",
+     "Un reel flash sans programmation annoncee ni coulisses reelles ne tient pas la comparaison avec un traitement pro a la Shotgun ou Dice."
+    ],
+    "risque": "Perdre la confiance de la communaute en publiant une annonce non verifiee basee sur des tarifs indicatifs et une urgence de vente non constatee.",
+    "amelioration": "Attendre d integrer la fiche officielle de l evenement dans la base avec dates et tarifs verifies, puis monter un reel brut exploitant les images d archives reelles de l edition precedente."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et la légende avoue elle-même utiliser des tarifs montrés à titre d'exemple indicatif, ce qui enfreint directement la règle interdisant toute information inventée ou non sourcée.",
+     "L'argumentaire repose sur une rhétorique d'urgence agressive ('les pass early partent en quelques heures') qui flirte avec la fausse rareté proscrite par notre charte éditoriale.",
+     "Pour le public des 25-30 ans habitué aux standards léchés de Dice ou Shotgun, relayer un festival sans line-up, sans dates certifiées et sans visuel officiel identifié donne une image amateur et opportuniste."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience et braquer la direction du festival en diffusant des informations tarifaires non vérifiées et du FOMO artificiel.",
+    "amelioration": "Remplir une fiche événement rigoureuse avec les dates exactes et les tarifs réels issus de la billetterie officielle, puis concevoir un format carrousel axé sur l'affiche officielle et la programmation en taguant le compte vérifié de La Kermesse."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée ni source n'est rattachée au post, ce qui rend impossible la vérification de l'ouverture réelle de la billetterie pour 2027.",
+     "La mention de tarifs montrés à titre d'exemple indicatif et l'affirmation que les pass partent en quelques heures violent l'interdiction d'inventer des prix et de créer une fausse urgence.",
+     "Le post ne présente aucune preuve visuelle concrète, ni affiche officielle ni line-up vérifié, échouant au test de crédibilité face à notre audience."
+    ],
+    "risque": "Diffuser une fausse alerte sur un festival majeur avec des prix non sourcés, détruisant la crédibilité de Teufy auprès de la communauté et des organisateurs.",
+    "amelioration": "Attendre l'annonce officielle vérifiable de La Kermesse avec les dates et tarifs réels, puis faire un Reel brut avec des vidéos réelles des éditions précédentes au lieu de spéculer."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée n'est rattachée au post (liste vide) : la règle d'or Teufy impose que chaque date, lieu et tarif provienne d'une source officielle vérifiée, pas d'une spéculation sur 2027.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la fausse rareté et de l'invention pure, ce qui enfreint directement nos règles internes.",
+     "Même si le thème rétro années 2000 de La Kermesse parle à notre audience, ce Reel flash n'intègre aucune capture de l'application Teufy en usage et ne pousse aucune conversion vers notre écosystème."
+    ],
+    "risque": "Passer pour un compte amateur en quête de clics en publiant des alertes non vérifiées sans tarifs exacts, ce qui détruit la confiance des 15 000 jeunes de la Côte face à des concurrents rigoureux comme Dice ou Shotgun.",
+    "amelioration": "Attendre l'officialisation des dates et tarifs 2027 pour créer la fiche dans notre base, puis publier un Reel montrant l'écran de l'application Teufy avec un top des artistes cultes programmés et le lien direct pour réserver."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le tableau des soirees est completement vide : aucune fiche source, aucune date precise ni programmation validee, ce qui viole directement la regle de base sur l'interdiction d'inventer des donnees.",
+     "La formule tarifs montres a titre d exemple indicatif fait amateur au possible et detruit notre credibilite face a des standards comme Shotgun ou Dice.",
+     "La Kermesse est un sujet en or pour polariser l audience entre nostalgiques des annees 2000 et puristes, mais balancer une alerte billetterie a blanc sans artistes ni visuel officiel va generer un bad buzz d inefficacite."
+    ],
+    "risque": "Tromper la communaute avec une fausse alerte billetterie non sourcee et ruiner notre reputation aupres des 17-30 ans.",
+    "amelioration": "Rattacher la fiche officielle de l evenement avec les vraies dates et les vrais tarifs des pass, puis orienter le Reel sur un debat tranche autour du line-up pour declencher des partages massifs."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour vérifier la date exacte, le lieu ou les prix, ce qui enfreint la règle absolue sur les informations non vérifiées.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la spéculation et de la fausse urgence, deux éléments interdits par notre charte.",
+     "Sans visuel officiel validé ni compte officiel tagué pour attester de cette ouverture de billetterie, le compte s'expose à un démenti public immédiat de l'organisation du festival."
+    ],
+    "risque": "Un bad buzz violent dans les commentaires si les tarifs ou les dates annoncés s'avèrent inexacts, entachant la crédibilité de Teufy auprès des festivaliers et des organisateurs de La Kermesse.",
+    "amelioration": "Intégrer la fiche technique complète de l'événement dans la base avec la source officielle, supprimer toute spéculation sur les prix, et utiliser l'affiche officielle 2027 validée en taguant le compte certifié du festival."
+   },
+   {
+    "id": "maya-leroy",
+    "nom": "Maya Leroy",
+    "pole": "site",
+    "poste": "Expert recherche Google",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des regles Teufy : le champ soirees est vide, aucune source officielle n'est fournie et balancer des tarifs montres a titre indicatif equivaut a inventer de la donnee, ce qui est strictement proscrit.",
+     "Ce Reel n'est pas une video : une seule image sans captation reelle, sans affichage dynamique de l'application ni preuve visuelle du festival, c'est le degre zero du dynamisme sur Instagram.",
+     "Le test des 15 000 jeunes echoue lamentablement : le texte utilise une urgence artificielle bancale alors que le public cible veut des dates fermes, un vrai lien billetterie et un line-up, pas une promesse floue pour 2027."
+    ],
+    "risque": "Detruire la credibilite du compte Teufy aupres de la communaute locale en relayant un effet d'annonce fantome sans billletterie verifiee, entrainant des signalements, des desabonnements et une chute de reach sur l'algorithme Explore.",
+    "amelioration": "Rattacher une fiche festival complete verifiee et transformer ce post statique en contenu video pertinent. Mes trois idees supplementaires pour exploser le reach : 1) Format POV humoristique en video d'appli montrant l'utilisateur qui actualise Teufy a la seconde exacte de l'ouverture du drop ; 2) Reel clivant qui ouvre le debat en demandant si La Kermesse merite son buzz face aux vrais festivals electro et trance de la region ; 3) Tutoriel express de recherche sur le site teufyparty.com montrant comment filtrer les alertes billetterie de l'ete pour capter du trafic direct Google et Instagram."
+   },
+   {
+    "id": "lisa-boyer",
+    "nom": "Lisa Boyer",
+    "pole": "app",
+    "poste": "Expert lancement d’appli",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : aucune fiche source, aucune date ni prix officiel, ce qui viole directement la règle fondamentale de Teufy contre les infos inventées ou non sourcées.",
+     "Le texte utilise un ressort de fausse urgence (partent en quelques heures, tarifs indicatifs) interdit par nos règles et totalement amateur par rapport aux standards de DICE ou Shotgun.",
+     "Un reel flash sans programmation concrete ni rushs de foule reels pour appuyer l annonce ne passera jamais le test des 15 000 jeunes qui veulent du concret immediat."
+    ],
+    "risque": "Passer pour un compte clickbait qui balance du vent sans billetterie verifiable, grillant la credibilite de l appli aupres du public local.",
+    "amelioration": "Remplir d abord la fiche soiree avec les dates exactes et le lien verifie, puis monter un reel percutant a partir de rushs bruts de la foule de l an dernier avec mention du compte officiel verifie."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et aucune source n'est fournie, ce qui enfreint directement la règle Teufy sur les informations vérifiées, alors qu'on parle déjà de 2027.",
+     "La formulation joue sur une fausse rareté et un sentiment d'urgence artificiel interdit par nos chartes avec des tarifs montrés à titre indicatif et des pass qui partiraient en quelques heures.",
+     "Pour un Reel censé enflammer les étudiants niçois, balancer un contenu sans vidéo de foule vivante ni démonstration concrète de l'application Teufy garantit un nouveau flop d'audience."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public jeune et se faire recadrer publiquement par la production de La Kermesse pour diffusion d'informations non vérifiées et spéculatives.",
+    "amelioration": "Remplir une vraie fiche événement sourcée, récupérer un extrait vidéo percutant de la foule de l'édition précédente, taguer le compte officiel vérifié du festival et montrer concrètement la billetterie via l'interface de l'application Teufy."
+   },
+   {
+    "id": "leila-romano",
+    "nom": "Leïla Romano",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date, le lieu exact ni la grille tarifaire de cette édition 2027, ce qui enfreint la règle Teufy interdisant toute information inventée.",
+     "La formulation affirmant que les pass early partent en quelques heures avec des tarifs a titre d'exemple indicatif flirte dangereusement avec la fausse rareté et décrédibilise Teufy face aux standards de plateformes comme Shotgun ou Dice.",
+     "Un format flash avec une seule image sans line-up ni visuel officiel validé ne passera jamais le test des 15 000 jeunes qui attendent du concret avant d'engager leur budget festival."
+    ],
+    "risque": "Perdre la confiance de notre audience et nous faire recadrer publiquement par les organisateurs du festival en diffusant des estimations tarifaires non sourcées pour 2027.",
+    "amelioration": "Attendre les éléments officiels pour transformer cette annonce en un contenu clivant et générateur d'engagement avec trois idées supplémentaires : 1) un micro-trottoir sur la Promenade des Anglais demandant si la nostalgie des années 2000 justifie le prix des pass, 2) un Reel comparatif clash opposant le modèle des festivals rétro aux open airs électro locaux, 3) un débat en carrousel qui divise la commu : pour ou contre les hausses de tarifs dès les premières vagues de billetterie."
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est vide dans les données : aucune source factuelle n'est fournie pour prouver l'ouverture de la billetterie, les dates exactes ou le lieu, ce qui enfreint directement la règle de Teufy sur les informations inventées.",
+     "La légende mentionne explicitement des tarifs montrés à titre d'exemple indicatif, ce qui confirme l'invention de données de prix et flirte avec la fausse urgence des pass qui partiraient en quelques heures.",
+     "Aucun compte vérifié n'est tagué dans le post pour relayer l'annonce officielle du festival, ce qui abaisse le niveau de professionnalisme attendu au test des 15 000 jeunes."
+    ],
+    "risque": "Perte de crédibilité majeure auprès de notre communauté et signalements pour désinformation si les tarifs affichés sont erronés ou si la billetterie n'est pas effectivement lancée.",
+    "amelioration": "Intégrer la fiche complète de l'événement dans le flux source avec l'affiche officielle, les vrais paliers tarifaires vérifiés et le tag du compte officiel avant d'envisager une publication."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fausse rareté et informations inventées : parler de pass qui partent en quelques heures et mentionner des tarifs indicatifs viole totalement la règle Teufy interdisant le FOMO artificiel et les données non sourcées.",
+     "Fiche soirée totalement vide : aucune source rattachée, aucun artiste mentionné, aucune date précise, ce qui donne un rendu amateur indigne du standing Shotgun ou Dice.",
+     "Direction artistique absente : aucun enregistrement de l'application en usage n'est prévu et sans affiche officielle fournie, on fonce vers une couverture terne et sombre qui va ruiner la cohérence crème et corail du feed."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 17-30 ans en passant pour un compte racoleur qui publie du vent et des prix fictifs pour forcer l'engagement.",
+    "amelioration": "Attendre l'ouverture réelle avec les vrais tarifs et le visuel officiel du festival, puis monter un Reel dynamique montrant l'application Teufy en cours d'utilisation avec une couverture lumineuse et contrastée."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le tableau des soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date exacte, les tarifs reels et le lieu, ce qui enfreint la regle absolue de Teufy sur les donnees non verifiees.",
+     "La formule sur les pass early qui partent en quelques heures flirte dangereusement avec la fausse rarete interdite par notre charte editoriale.",
+     "En tant que Reel flash d'une seule sequence sans affiche officielle ou visuel de foule eclatant valide dans le flux, le rendu risque d'etre terne dans la grille au lieu de porter notre signature creme et corail festive."
+    ],
+    "risque": "Perdre la credibilite de Teufy aupres des 15 000 jeunes du 06 en diffusant des alertes billetterie sans donnees officielles verifiees, tout en creant un sentiment artificiel d'urgence.",
+    "amelioration": "Rattacher la fiche evenement officielle avec les dates et prix reels, supprimer l'allusion a la vitesse d'ecoulement des billets, et integrer une couverture video lumineuse basee sur l'identite visuelle du festival avec nos codes creme et corail."
+   }
+  ],
+  "debat": [
+   {
+    "id": "nassim-lopez",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, proposer de corriger alors que la fiche soirées est totalement vide n'a aucun sens : on ne bâtit pas un post sur du vent et des tarifs fictifs.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a parfaitement raison : promettre une ouverture de billetterie sans pouvoir afficher le moindre prix réel brise le contrat de confiance avec notre communauté.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-pereira",
+    "repond_a": "noah-perrin",
+    "argument": "Noah cible juste sur la forme : balancer une fausse alerte sans affiche officielle ni DA corail et crème détruit l'image professionnelle qu'on construit face à Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin confirme l'impasse : même pour générer du buzz, inventer des tarifs indicatifs est une faute lourde qui va nous décrédibiliser auprès des festivaliers.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa souligne le vrai danger institutionnel : diffuser des approximations sur La Kermesse sans accord ni lien vérifié nous expose à un démenti officiel assassin.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-diallo",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a vu juste sur les exigences du public : annoncer une édition 2027 sans artistes ni dates vérifiées dans la source est un non-sens absolu en programmation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine met le doigt sur le point critique : les festivals majeurs ne tolèrent aucune spéculation sur leur billetterie et nos relations presse en pâtiraient directement.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia démontre bien que l'angle nostalgique ne sauve rien quand il n'y a aucune application Teufy en démonstration ni matière concrète à raconter.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "maya-leroy",
+    "argument": "Maya a raison : les jeunes de 17 à 30 ans repèrent immédiatement la fausse rareté et le FOMO forcé, ils vont simplement scroller et nous cataloguer putaclic.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "lisa-boyer",
+    "argument": "Lisa tape juste : un coup de com sans produit ni billet derrière ne crée aucun engagement durable, juste une frustration inutile pour les utilisateurs de l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "raphael-benali",
+    "argument": "Raphaël pointe la source du risque : l'absence totale de fiche et de compte vérifié rend la publication indéfendable en cas de signalement pour désinformation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "maya-leroy",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim résume l'essentiel : publier un flash sur une base de données vide est le pire signal envoyé à la fois aux utilisateurs et à l'algorithme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lisa-boyer",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a totalement raison : l'urgence artificielle sur des pass qui partiraient en quelques heures est proscrite par notre charte et ruine le sérieux de la marque.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "amira-ricci",
+    "argument": "Amira voit très clair : on ne s'attaque pas à un mastodonte comme La Kermesse avec des suppositions d'amateurs si on veut négocier des partenariats officiels.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "leila-romano",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a vu juste : la mention légale de tarifs indicatifs dans le texte trahit elle-même l'absence d'information vérifiée, ce qui interdit toute diffusion.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-benali",
+    "repond_a": "camille-ferrari",
+    "argument": "Camille a raison sur la promesse non tenue : nos données prouvent que les posts sans détails factuels coulent en portée et ne convertissent personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, il n'y a rien à corriger visuellement puisqu'on n'a ni visuel officiel ni matière brute pour composer un reel conforme à notre grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur l'impossibilité de rattraper le tir : sans matière graphique officielle ni données réelles dans la source, la seule issue responsable est le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "nassim-lopez",
+    "paul-bertrand",
+    "emma-pereira",
+    "malik-benali",
+    "amira-ricci",
+    "emma-diallo",
+    "enzo-conti",
+    "camille-ferrari",
+    "dounia-esposito",
+    "quentin-rolland",
+    "elsa-giraud",
+    "maya-leroy",
+    "lisa-boyer",
+    "antoine-ndiaye",
+    "leila-romano",
+    "raphael-benali"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "La Kermesse Festival 2027 : ouverture de la billetterie à Nice",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "La billetterie de La Kermesse Festival 2027 est ouverte à Nice. Chaque été, c'est le rendez-vous de la Prom' avec 3 jours de sons cultes et d'open air face à la mer. Tu seras dans la fosse cet été ? Envoie-le au pote qui dit toujours « on verra ». #TeufyParty #Nice06 #LaKermesseFestival #SortirANice #SoireeNice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Le champ soirees est vide : aucune fiche de soiree n'est fournie comme source pour verifier les faits annonces. ; L'evenement La Kermesse Festival 2027, l'ouverture de sa billetterie, sa localisation a Nice sur la Prom, sa duree de 3 jours, le format open air face a la mer et la mention de sons cultes ne reposent sur aucune fiche source.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Le champ soirees est vide : aucune fiche de soiree n'est fournie comme source pour verifier les faits annonces.",
+    "L'evenement La Kermesse Festival 2027, l'ouverture de sa billetterie, sa localisation a Nice sur la Prom, sa duree de 3 jours, le format open air face a la mer et la mention de sons cultes ne reposent sur aucune fiche source."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le champ soirees est totalement vide. La regle editoriale d'or de Teufy est non negociable : aucun fait, aucune date, aucun lieu ni aucune ouverture de billetterie ne peut etre publie sans figurer explicitement dans une fiche source verifiee. L'integralite des affirmations de la legende et du titre (La Kermesse Festival 2027, billetterie ouverte, Nice, la Prom', format de 3 jours, open air) repose sur du vent.",
+   "corrections": [
+    "Fournir une fiche source officielle et validee dans le champ soirees comprenant le nom exact, les dates fermes, le lieu confirme et les conditions de billetterie avant toute redaction.",
+    "Aligner strictement les mentions du titre et de la legende sur les donnees presentes dans la fiche source.",
+    "Integrer un visuel officiel verifie ou une captation de foule conforme a la DA creme et corail attestant reellement de l'evenement."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus categorique pour deux raisons bloquantes majeures : d'une part, la redaction en chef a refuse le post ; d'autre part, la regle absolue de Teufy interdisant toute information inventee est enfreinte, le champ soirees etant totalement vide. L'ensemble des faits annonces dans le titre et la legende (La Kermesse Festival 2027, ouverture de billetterie, lieu sur la Prom, duree de 3 jours, format open air) ne repose sur aucune fiche source verifiee.",
+   "corrections": [
+    "Renseigner obligatoirement une fiche soiree complete et validee dans le champ soirees avant toute tentative de redaction.",
+    "Bannir toute information non issue directement de la fiche source officielle (dates, prix, lieu, artistes).",
+    "Fournir une affiche officielle ou une captation video reelle montrant l'application en usage et respectant la charte graphique creme et corail."
+   ]
+  },
+  "avis": [
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la mention '2027' et 'billetterie ouverte' si la fiche source ne le confirme pas. Remplacer par un post 'Incontournables' ou 'Guide' sur les festivals d'été de la Prom' avec les vraies dates 2026 confirmées, ou attendre la fiche officielle 2027. Si on garde le sujet, utiliser une vraie photo de l'édition précédente (pas un visuel générique) et une légende factuelle sans promesses de prix.",
+    "arguments": [
+     "Règle absolue : aucune info inventée. La fiche 'soirees' est vide. Inventer l'ouverture de la billetterie 2027 et des tarifs est une faute professionnelle majeure qui détruit la crédibilité de Teufy.",
+     "Le test des 15 000 personnes échoue : un post qui annonce un événement 2027 en décembre 2026 sans preuve visuelle officielle (affiche) et avec des prix 'indicatifs' fait amateur, pas pro comme Shotgun ou Dice.",
+     "Le format 'flash' est inadapté pour une info non vérifiée. On ne fait pas de l'alerte fake. La vitalité de Teufy repose sur la confiance, pas sur le spam d'infos potentiellement fausses."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité totale auprès de la communauté et des organisateurs, signalement pour désinformation, et image de marque dégradée (fausse rareté, infos non sourcées).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ de donnees soirees est totalement vide et la legende admet presenter des tarifs a titre d'exemple indicatif, ce qui viole frontalement la regle Teufy interdisant formellement l'invention de prix ou d'informations.",
+     "La formulation affirmant que les pass early partent en quelques heures releve d'une creation artificielle d'urgence et de fausse rarete, une pratique proscrite par notre charte editoriale qui vise le standard de professionnalisme de Shotgun ou Dice.",
+     "L'analyse de nos performances montre que les annonces vagues ne convertissent pas, a l'inverse du post techno de debut de mois qui a cumule 1 349 de portee et 33 partages grace a une promesse precise et verifiable."
+    ],
+    "risque": "Perdre la confiance de notre audience cible des 17-30 ans en relayant des donnees tarifaires approximatives sans lien direct avec une fiche verifiee dans l'agenda Teufy.",
+    "amelioration": "Rattacher la fiche evenement officielle verifiee dans l'outil, mentionner le compte Instagram verifie du festival et presenter une video montrant l'application Teufy en cours d'utilisation avec les tarifs reels et dates exactes."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la phrase sur les tarifs indicatifs (risque de désinformation) et remplacer le visuel par la vraie affiche du festival ou une vidéo brute de l'édition précédente filmée au téléphone pour respecter la règle de l'authenticité.",
+    "arguments": [
+     "La mention 'tarifs montrés à titre d'exemple indicatif' viole la règle absolue de ne pas inventer d'informations : si les prix ne sont pas dans la fiche source, on ne les cite pas, même avec une précision.",
+     "Le ton 'Alerte générale' et la promesse de rareté ('partent en quelques heures') sans preuve factuelle dans la source tombe sous le coup de l'interdiction de la fausse rareté et du clickbait.",
+     "L'absence de visuel concret (affiche officielle ou vraie photo) dans la description du post (nb_images: 1 sans détail) risque de ne pas passer le test des 15 000 personnes si ce n'est qu'un simple texte sur fond générique, ce qui est proscrit."
+    ],
+    "note": 2,
+    "risque": "Non-conformité réglementaire sur la véracité des informations (prix) et violation de la charte graphique/contenu (manque de preuve visuelle réelle), pouvant entraîner une suppression par le directeur ou une perte de crédibilité auprès de la communauté.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirées est totalement vide : aucune source officielle, aucune date précise, aucun lieu exact hormis une mention vague de la Prom, ce qui enfreint directement la règle de Teufy sur les informations vérifiées.",
+     "Parler de tarifs montrés à titre d'exemple indicatif et affirmer que les pass partent en quelques heures relève du vent et de la fausse urgence, exactement le genre d'amateurisme qui détruit notre crédibilité face à Shotgun ou Dice.",
+     "Aucun prix réel n'est donné alors qu'on annonce une ouverture de billetterie : l'utilisateur veut savoir immédiatement combien il doit sortir de sa poche pour un pass 1 jour ou 3 jours."
+    ],
+    "risque": "Passer pour un compte putaclic qui brasse du vide sans fournir le prix ni les dates fermes, ruinant la confiance des festivaliers locaux qui attendent des faits concrets.",
+    "amelioration": "Rattacher la vraie fiche événement avec les dates exactes, intégrer la grille tarifaire réelle des phases early bird et regular, et montrer une capture vidéo brute de la billetterie officielle en action."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui enfreint la regle absolue de Teufy : aucune donnee verifiee, aucune source sur les dates, le lieu ou les tarifs reels.",
+     "La mention 'tarifs montres a titre d exemple indicatif' et la phrase sur les pass qui partent en quelques heures creent une fausse urgence artificielle, a l oppose du standard pro impose par Shotgun ou Dice.",
+     "Aucun compte officiel n est mentionne et aucun visuel officiel n est attache, alors que La Kermesse Festival est un mastodonte regional qui exige une rigueur irreprochable sous peine de froisser l organisateur."
+    ],
+    "risque": "Passer pour des amateurs diffusant des rumeurs sans billetterie reelle, ce qui detruit la confiance des utilisateurs et ferme la porte a un partenariat commercial strategique avec le festival.",
+    "amelioration": "Attendre d integrer la fiche officielle dans la base avec l affiche contractuelle, les vrais tarifs et un apercu video de l application Teufy montrant comment reserver son pass en direct."
+   },
+   {
+    "id": "emma-diallo",
+    "nom": "Emma Diallo",
+    "pole": "evenementiel",
+    "poste": "Programmateur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : relayer une ouverture de billetterie sans aucune fiche source pour certifier les dates, le lieu exact et les prix reels enfreint directement la regle de non-invention des donnees.",
+     "La formulation sur les pass early qui partent en quelques heures et les tarifs a titre indicatif cree une fausse urgence artificielle, ce qui dessert notre credibilite aupres du public exigeant de 17 a 30 ans.",
+     "Un reel flash sans programmation annoncee ni coulisses reelles ne tient pas la comparaison avec un traitement pro a la Shotgun ou Dice."
+    ],
+    "risque": "Perdre la confiance de la communaute en publiant une annonce non verifiee basee sur des tarifs indicatifs et une urgence de vente non constatee.",
+    "amelioration": "Attendre d integrer la fiche officielle de l evenement dans la base avec dates et tarifs verifies, puis monter un reel brut exploitant les images d archives reelles de l edition precedente."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et la légende avoue elle-même utiliser des tarifs montrés à titre d'exemple indicatif, ce qui enfreint directement la règle interdisant toute information inventée ou non sourcée.",
+     "L'argumentaire repose sur une rhétorique d'urgence agressive ('les pass early partent en quelques heures') qui flirte avec la fausse rareté proscrite par notre charte éditoriale.",
+     "Pour le public des 25-30 ans habitué aux standards léchés de Dice ou Shotgun, relayer un festival sans line-up, sans dates certifiées et sans visuel officiel identifié donne une image amateur et opportuniste."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience et braquer la direction du festival en diffusant des informations tarifaires non vérifiées et du FOMO artificiel.",
+    "amelioration": "Remplir une fiche événement rigoureuse avec les dates exactes et les tarifs réels issus de la billetterie officielle, puis concevoir un format carrousel axé sur l'affiche officielle et la programmation en taguant le compte vérifié de La Kermesse."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée ni source n'est rattachée au post, ce qui rend impossible la vérification de l'ouverture réelle de la billetterie pour 2027.",
+     "La mention de tarifs montrés à titre d'exemple indicatif et l'affirmation que les pass partent en quelques heures violent l'interdiction d'inventer des prix et de créer une fausse urgence.",
+     "Le post ne présente aucune preuve visuelle concrète, ni affiche officielle ni line-up vérifié, échouant au test de crédibilité face à notre audience."
+    ],
+    "risque": "Diffuser une fausse alerte sur un festival majeur avec des prix non sourcés, détruisant la crédibilité de Teufy auprès de la communauté et des organisateurs.",
+    "amelioration": "Attendre l'annonce officielle vérifiable de La Kermesse avec les dates et tarifs réels, puis faire un Reel brut avec des vidéos réelles des éditions précédentes au lieu de spéculer."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée n'est rattachée au post (liste vide) : la règle d'or Teufy impose que chaque date, lieu et tarif provienne d'une source officielle vérifiée, pas d'une spéculation sur 2027.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la fausse rareté et de l'invention pure, ce qui enfreint directement nos règles internes.",
+     "Même si le thème rétro années 2000 de La Kermesse parle à notre audience, ce Reel flash n'intègre aucune capture de l'application Teufy en usage et ne pousse aucune conversion vers notre écosystème."
+    ],
+    "risque": "Passer pour un compte amateur en quête de clics en publiant des alertes non vérifiées sans tarifs exacts, ce qui détruit la confiance des 15 000 jeunes de la Côte face à des concurrents rigoureux comme Dice ou Shotgun.",
+    "amelioration": "Attendre l'officialisation des dates et tarifs 2027 pour créer la fiche dans notre base, puis publier un Reel montrant l'écran de l'application Teufy avec un top des artistes cultes programmés et le lien direct pour réserver."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le tableau des soirees est completement vide : aucune fiche source, aucune date precise ni programmation validee, ce qui viole directement la regle de base sur l'interdiction d'inventer des donnees.",
+     "La formule tarifs montres a titre d exemple indicatif fait amateur au possible et detruit notre credibilite face a des standards comme Shotgun ou Dice.",
+     "La Kermesse est un sujet en or pour polariser l audience entre nostalgiques des annees 2000 et puristes, mais balancer une alerte billetterie a blanc sans artistes ni visuel officiel va generer un bad buzz d inefficacite."
+    ],
+    "risque": "Tromper la communaute avec une fausse alerte billetterie non sourcee et ruiner notre reputation aupres des 17-30 ans.",
+    "amelioration": "Rattacher la fiche officielle de l evenement avec les vraies dates et les vrais tarifs des pass, puis orienter le Reel sur un debat tranche autour du line-up pour declencher des partages massifs."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour vérifier la date exacte, le lieu ou les prix, ce qui enfreint la règle absolue sur les informations non vérifiées.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la spéculation et de la fausse urgence, deux éléments interdits par notre charte.",
+     "Sans visuel officiel validé ni compte officiel tagué pour attester de cette ouverture de billetterie, le compte s'expose à un démenti public immédiat de l'organisation du festival."
+    ],
+    "risque": "Un bad buzz violent dans les commentaires si les tarifs ou les dates annoncés s'avèrent inexacts, entachant la crédibilité de Teufy auprès des festivaliers et des organisateurs de La Kermesse.",
+    "amelioration": "Intégrer la fiche technique complète de l'événement dans la base avec la source officielle, supprimer toute spéculation sur les prix, et utiliser l'affiche officielle 2027 validée en taguant le compte certifié du festival."
+   },
+   {
+    "id": "maya-leroy",
+    "nom": "Maya Leroy",
+    "pole": "site",
+    "poste": "Expert recherche Google",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des regles Teufy : le champ soirees est vide, aucune source officielle n'est fournie et balancer des tarifs montres a titre indicatif equivaut a inventer de la donnee, ce qui est strictement proscrit.",
+     "Ce Reel n'est pas une video : une seule image sans captation reelle, sans affichage dynamique de l'application ni preuve visuelle du festival, c'est le degre zero du dynamisme sur Instagram.",
+     "Le test des 15 000 jeunes echoue lamentablement : le texte utilise une urgence artificielle bancale alors que le public cible veut des dates fermes, un vrai lien billetterie et un line-up, pas une promesse floue pour 2027."
+    ],
+    "risque": "Detruire la credibilite du compte Teufy aupres de la communaute locale en relayant un effet d'annonce fantome sans billletterie verifiee, entrainant des signalements, des desabonnements et une chute de reach sur l'algorithme Explore.",
+    "amelioration": "Rattacher une fiche festival complete verifiee et transformer ce post statique en contenu video pertinent. Mes trois idees supplementaires pour exploser le reach : 1) Format POV humoristique en video d'appli montrant l'utilisateur qui actualise Teufy a la seconde exacte de l'ouverture du drop ; 2) Reel clivant qui ouvre le debat en demandant si La Kermesse merite son buzz face aux vrais festivals electro et trance de la region ; 3) Tutoriel express de recherche sur le site teufyparty.com montrant comment filtrer les alertes billetterie de l'ete pour capter du trafic direct Google et Instagram."
+   },
+   {
+    "id": "lisa-boyer",
+    "nom": "Lisa Boyer",
+    "pole": "app",
+    "poste": "Expert lancement d’appli",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : aucune fiche source, aucune date ni prix officiel, ce qui viole directement la règle fondamentale de Teufy contre les infos inventées ou non sourcées.",
+     "Le texte utilise un ressort de fausse urgence (partent en quelques heures, tarifs indicatifs) interdit par nos règles et totalement amateur par rapport aux standards de DICE ou Shotgun.",
+     "Un reel flash sans programmation concrete ni rushs de foule reels pour appuyer l annonce ne passera jamais le test des 15 000 jeunes qui veulent du concret immediat."
+    ],
+    "risque": "Passer pour un compte clickbait qui balance du vent sans billetterie verifiable, grillant la credibilite de l appli aupres du public local.",
+    "amelioration": "Remplir d abord la fiche soiree avec les dates exactes et le lien verifie, puis monter un reel percutant a partir de rushs bruts de la foule de l an dernier avec mention du compte officiel verifie."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et aucune source n'est fournie, ce qui enfreint directement la règle Teufy sur les informations vérifiées, alors qu'on parle déjà de 2027.",
+     "La formulation joue sur une fausse rareté et un sentiment d'urgence artificiel interdit par nos chartes avec des tarifs montrés à titre indicatif et des pass qui partiraient en quelques heures.",
+     "Pour un Reel censé enflammer les étudiants niçois, balancer un contenu sans vidéo de foule vivante ni démonstration concrète de l'application Teufy garantit un nouveau flop d'audience."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public jeune et se faire recadrer publiquement par la production de La Kermesse pour diffusion d'informations non vérifiées et spéculatives.",
+    "amelioration": "Remplir une vraie fiche événement sourcée, récupérer un extrait vidéo percutant de la foule de l'édition précédente, taguer le compte officiel vérifié du festival et montrer concrètement la billetterie via l'interface de l'application Teufy."
+   },
+   {
+    "id": "leila-romano",
+    "nom": "Leïla Romano",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date, le lieu exact ni la grille tarifaire de cette édition 2027, ce qui enfreint la règle Teufy interdisant toute information inventée.",
+     "La formulation affirmant que les pass early partent en quelques heures avec des tarifs a titre d'exemple indicatif flirte dangereusement avec la fausse rareté et décrédibilise Teufy face aux standards de plateformes comme Shotgun ou Dice.",
+     "Un format flash avec une seule image sans line-up ni visuel officiel validé ne passera jamais le test des 15 000 jeunes qui attendent du concret avant d'engager leur budget festival."
+    ],
+    "risque": "Perdre la confiance de notre audience et nous faire recadrer publiquement par les organisateurs du festival en diffusant des estimations tarifaires non sourcées pour 2027.",
+    "amelioration": "Attendre les éléments officiels pour transformer cette annonce en un contenu clivant et générateur d'engagement avec trois idées supplémentaires : 1) un micro-trottoir sur la Promenade des Anglais demandant si la nostalgie des années 2000 justifie le prix des pass, 2) un Reel comparatif clash opposant le modèle des festivals rétro aux open airs électro locaux, 3) un débat en carrousel qui divise la commu : pour ou contre les hausses de tarifs dès les premières vagues de billetterie."
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est vide dans les données : aucune source factuelle n'est fournie pour prouver l'ouverture de la billetterie, les dates exactes ou le lieu, ce qui enfreint directement la règle de Teufy sur les informations inventées.",
+     "La légende mentionne explicitement des tarifs montrés à titre d'exemple indicatif, ce qui confirme l'invention de données de prix et flirte avec la fausse urgence des pass qui partiraient en quelques heures.",
+     "Aucun compte vérifié n'est tagué dans le post pour relayer l'annonce officielle du festival, ce qui abaisse le niveau de professionnalisme attendu au test des 15 000 jeunes."
+    ],
+    "risque": "Perte de crédibilité majeure auprès de notre communauté et signalements pour désinformation si les tarifs affichés sont erronés ou si la billetterie n'est pas effectivement lancée.",
+    "amelioration": "Intégrer la fiche complète de l'événement dans le flux source avec l'affiche officielle, les vrais paliers tarifaires vérifiés et le tag du compte officiel avant d'envisager une publication."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fausse rareté et informations inventées : parler de pass qui partent en quelques heures et mentionner des tarifs indicatifs viole totalement la règle Teufy interdisant le FOMO artificiel et les données non sourcées.",
+     "Fiche soirée totalement vide : aucune source rattachée, aucun artiste mentionné, aucune date précise, ce qui donne un rendu amateur indigne du standing Shotgun ou Dice.",
+     "Direction artistique absente : aucun enregistrement de l'application en usage n'est prévu et sans affiche officielle fournie, on fonce vers une couverture terne et sombre qui va ruiner la cohérence crème et corail du feed."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 17-30 ans en passant pour un compte racoleur qui publie du vent et des prix fictifs pour forcer l'engagement.",
+    "amelioration": "Attendre l'ouverture réelle avec les vrais tarifs et le visuel officiel du festival, puis monter un Reel dynamique montrant l'application Teufy en cours d'utilisation avec une couverture lumineuse et contrastée."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le tableau des soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date exacte, les tarifs reels et le lieu, ce qui enfreint la regle absolue de Teufy sur les donnees non verifiees.",
+     "La formule sur les pass early qui partent en quelques heures flirte dangereusement avec la fausse rarete interdite par notre charte editoriale.",
+     "En tant que Reel flash d'une seule sequence sans affiche officielle ou visuel de foule eclatant valide dans le flux, le rendu risque d'etre terne dans la grille au lieu de porter notre signature creme et corail festive."
+    ],
+    "risque": "Perdre la credibilite de Teufy aupres des 15 000 jeunes du 06 en diffusant des alertes billetterie sans donnees officielles verifiees, tout en creant un sentiment artificiel d'urgence.",
+    "amelioration": "Rattacher la fiche evenement officielle avec les dates et prix reels, supprimer l'allusion a la vitesse d'ecoulement des billets, et integrer une couverture video lumineuse basee sur l'identite visuelle du festival avec nos codes creme et corail."
+   }
+  ],
+  "debat": [
+   {
+    "id": "nassim-lopez",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, proposer de corriger alors que la fiche soirées est totalement vide n'a aucun sens : on ne bâtit pas un post sur du vent et des tarifs fictifs.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a parfaitement raison : promettre une ouverture de billetterie sans pouvoir afficher le moindre prix réel brise le contrat de confiance avec notre communauté.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-pereira",
+    "repond_a": "noah-perrin",
+    "argument": "Noah cible juste sur la forme : balancer une fausse alerte sans affiche officielle ni DA corail et crème détruit l'image professionnelle qu'on construit face à Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin confirme l'impasse : même pour générer du buzz, inventer des tarifs indicatifs est une faute lourde qui va nous décrédibiliser auprès des festivaliers.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa souligne le vrai danger institutionnel : diffuser des approximations sur La Kermesse sans accord ni lien vérifié nous expose à un démenti officiel assassin.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-diallo",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a vu juste sur les exigences du public : annoncer une édition 2027 sans artistes ni dates vérifiées dans la source est un non-sens absolu en programmation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine met le doigt sur le point critique : les festivals majeurs ne tolèrent aucune spéculation sur leur billetterie et nos relations presse en pâtiraient directement.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia démontre bien que l'angle nostalgique ne sauve rien quand il n'y a aucune application Teufy en démonstration ni matière concrète à raconter.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "maya-leroy",
+    "argument": "Maya a raison : les jeunes de 17 à 30 ans repèrent immédiatement la fausse rareté et le FOMO forcé, ils vont simplement scroller et nous cataloguer putaclic.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "lisa-boyer",
+    "argument": "Lisa tape juste : un coup de com sans produit ni billet derrière ne crée aucun engagement durable, juste une frustration inutile pour les utilisateurs de l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "raphael-benali",
+    "argument": "Raphaël pointe la source du risque : l'absence totale de fiche et de compte vérifié rend la publication indéfendable en cas de signalement pour désinformation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "maya-leroy",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim résume l'essentiel : publier un flash sur une base de données vide est le pire signal envoyé à la fois aux utilisateurs et à l'algorithme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lisa-boyer",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a totalement raison : l'urgence artificielle sur des pass qui partiraient en quelques heures est proscrite par notre charte et ruine le sérieux de la marque.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "amira-ricci",
+    "argument": "Amira voit très clair : on ne s'attaque pas à un mastodonte comme La Kermesse avec des suppositions d'amateurs si on veut négocier des partenariats officiels.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "leila-romano",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a vu juste : la mention légale de tarifs indicatifs dans le texte trahit elle-même l'absence d'information vérifiée, ce qui interdit toute diffusion.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-benali",
+    "repond_a": "camille-ferrari",
+    "argument": "Camille a raison sur la promesse non tenue : nos données prouvent que les posts sans détails factuels coulent en portée et ne convertissent personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, il n'y a rien à corriger visuellement puisqu'on n'a ni visuel officiel ni matière brute pour composer un reel conforme à notre grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur l'impossibilité de rattraper le tir : sans matière graphique officielle ni données réelles dans la source, la seule issue responsable est le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "amira-martin",
+    "juliette-conti",
+    "dylan-guerin",
+    "moussa-chaouch",
+    "maelys-garcia",
+    "amine-santos",
+    "arthur-dupuis",
+    "lilou-mercier",
+    "clara-lopez",
+    "dylan-barbier",
+    "jade-fontaine",
+    "theo-traore",
+    "moussa-ba",
+    "alice-aubert",
+    "juliette-boyer",
+    "camille-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "La Kermesse Festival 2027 : ouverture de la billetterie à Nice",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "Envoie-le au pote qui dit toujours « on verra ». #TeufyParty #Nice06 #SortirANice #SoireeNice"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Le champ soirees est vide : aucune fiche de soiree n'est fournie pour attester de l'existence et des modalites de l'evenement. ; L'evenement La Kermesse Festival 2027, la localisation a Nice et l'ouverture de sa billetterie mentionnes dans le titre ne reposent sur aucune donnee issue d'une fiche source officielle.",
+  "le": "2026-12-20T11:41:34.079Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 18
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Le champ soirees est vide : aucune fiche de soiree n'est fournie pour attester de l'existence et des modalites de l'evenement.",
+    "L'evenement La Kermesse Festival 2027, la localisation a Nice et l'ouverture de sa billetterie mentionnes dans le titre ne reposent sur aucune donnee issue d'une fiche source officielle."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le champ soirees est completement vide. Le titre annonce La Kermesse Festival 2027, sa localisation a Nice et l'ouverture de sa billetterie sans la moindre fiche source a l'appui. Chez Teufy, chaque fait, chaque date et chaque lieu mentionne a l'ecrit doit obligatoirement provenir d'une fiche officielle validee.",
+   "corrections": [
+    "Renseigner une fiche soiree complete et officielle dans le champ soirees avant toute redaction, incluant les dates, le lieu exact et les modalites reelles de billetterie.",
+    "Aligner rigoureusement le titre et tout element textuel sur les informations strictement attestees par la fiche source.",
+    "Fournir une affiche officielle ou un contenu video authentifie conforme a la charte visuelle creme et corail."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse le post et le champ soirees est totalement vide. Annoncer La Kermesse Festival 2027 et une ouverture de billetterie a Nice sans aucune fiche source officielle enfreint la regle absolue de Teufy interdisant d'inventer des informations. En tant que garant marketing, diffuser une annonce non verifiee represente un risque majeur de perte de confiance aupres de notre public.",
+   "corrections": [
+    "Integrer obligatoirement une fiche soiree validee et complete dans le champ soirees avec dates certifiees, lieu precis et modalites reelles de billetterie avant toute redaction.",
+    "Ajuster le titre et l ensemble du texte pour qu ils correspondent rigoureusement aux seules donnees prouvees par la source.",
+    "Fournir une affiche officielle validee ou une captation video attestee respectant la charte visuelle creme et corail."
+   ]
+  },
+  "avis": [
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la mention '2027' et 'billetterie ouverte' si la fiche source ne le confirme pas. Remplacer par un post 'Incontournables' ou 'Guide' sur les festivals d'été de la Prom' avec les vraies dates 2026 confirmées, ou attendre la fiche officielle 2027. Si on garde le sujet, utiliser une vraie photo de l'édition précédente (pas un visuel générique) et une légende factuelle sans promesses de prix.",
+    "arguments": [
+     "Règle absolue : aucune info inventée. La fiche 'soirees' est vide. Inventer l'ouverture de la billetterie 2027 et des tarifs est une faute professionnelle majeure qui détruit la crédibilité de Teufy.",
+     "Le test des 15 000 personnes échoue : un post qui annonce un événement 2027 en décembre 2026 sans preuve visuelle officielle (affiche) et avec des prix 'indicatifs' fait amateur, pas pro comme Shotgun ou Dice.",
+     "Le format 'flash' est inadapté pour une info non vérifiée. On ne fait pas de l'alerte fake. La vitalité de Teufy repose sur la confiance, pas sur le spam d'infos potentiellement fausses."
+    ],
+    "note": 2,
+    "risque": "Perte de crédibilité totale auprès de la communauté et des organisateurs, signalement pour désinformation, et image de marque dégradée (fausse rareté, infos non sourcées).",
+    "verdict": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ de donnees soirees est totalement vide et la legende admet presenter des tarifs a titre d'exemple indicatif, ce qui viole frontalement la regle Teufy interdisant formellement l'invention de prix ou d'informations.",
+     "La formulation affirmant que les pass early partent en quelques heures releve d'une creation artificielle d'urgence et de fausse rarete, une pratique proscrite par notre charte editoriale qui vise le standard de professionnalisme de Shotgun ou Dice.",
+     "L'analyse de nos performances montre que les annonces vagues ne convertissent pas, a l'inverse du post techno de debut de mois qui a cumule 1 349 de portee et 33 partages grace a une promesse precise et verifiable."
+    ],
+    "risque": "Perdre la confiance de notre audience cible des 17-30 ans en relayant des donnees tarifaires approximatives sans lien direct avec une fiche verifiee dans l'agenda Teufy.",
+    "amelioration": "Rattacher la fiche evenement officielle verifiee dans l'outil, mentionner le compte Instagram verifie du festival et presenter une video montrant l'application Teufy en cours d'utilisation avec les tarifs reels et dates exactes."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer la phrase sur les tarifs indicatifs (risque de désinformation) et remplacer le visuel par la vraie affiche du festival ou une vidéo brute de l'édition précédente filmée au téléphone pour respecter la règle de l'authenticité.",
+    "arguments": [
+     "La mention 'tarifs montrés à titre d'exemple indicatif' viole la règle absolue de ne pas inventer d'informations : si les prix ne sont pas dans la fiche source, on ne les cite pas, même avec une précision.",
+     "Le ton 'Alerte générale' et la promesse de rareté ('partent en quelques heures') sans preuve factuelle dans la source tombe sous le coup de l'interdiction de la fausse rareté et du clickbait.",
+     "L'absence de visuel concret (affiche officielle ou vraie photo) dans la description du post (nb_images: 1 sans détail) risque de ne pas passer le test des 15 000 personnes si ce n'est qu'un simple texte sur fond générique, ce qui est proscrit."
+    ],
+    "note": 2,
+    "risque": "Non-conformité réglementaire sur la véracité des informations (prix) et violation de la charte graphique/contenu (manque de preuve visuelle réelle), pouvant entraîner une suppression par le directeur ou une perte de crédibilité auprès de la communauté.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirées est totalement vide : aucune source officielle, aucune date précise, aucun lieu exact hormis une mention vague de la Prom, ce qui enfreint directement la règle de Teufy sur les informations vérifiées.",
+     "Parler de tarifs montrés à titre d'exemple indicatif et affirmer que les pass partent en quelques heures relève du vent et de la fausse urgence, exactement le genre d'amateurisme qui détruit notre crédibilité face à Shotgun ou Dice.",
+     "Aucun prix réel n'est donné alors qu'on annonce une ouverture de billetterie : l'utilisateur veut savoir immédiatement combien il doit sortir de sa poche pour un pass 1 jour ou 3 jours."
+    ],
+    "risque": "Passer pour un compte putaclic qui brasse du vide sans fournir le prix ni les dates fermes, ruinant la confiance des festivaliers locaux qui attendent des faits concrets.",
+    "amelioration": "Rattacher la vraie fiche événement avec les dates exactes, intégrer la grille tarifaire réelle des phases early bird et regular, et montrer une capture vidéo brute de la billetterie officielle en action."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide, ce qui enfreint la regle absolue de Teufy : aucune donnee verifiee, aucune source sur les dates, le lieu ou les tarifs reels.",
+     "La mention 'tarifs montres a titre d exemple indicatif' et la phrase sur les pass qui partent en quelques heures creent une fausse urgence artificielle, a l oppose du standard pro impose par Shotgun ou Dice.",
+     "Aucun compte officiel n est mentionne et aucun visuel officiel n est attache, alors que La Kermesse Festival est un mastodonte regional qui exige une rigueur irreprochable sous peine de froisser l organisateur."
+    ],
+    "risque": "Passer pour des amateurs diffusant des rumeurs sans billetterie reelle, ce qui detruit la confiance des utilisateurs et ferme la porte a un partenariat commercial strategique avec le festival.",
+    "amelioration": "Attendre d integrer la fiche officielle dans la base avec l affiche contractuelle, les vrais tarifs et un apercu video de l application Teufy montrant comment reserver son pass en direct."
+   },
+   {
+    "id": "emma-diallo",
+    "nom": "Emma Diallo",
+    "pole": "evenementiel",
+    "poste": "Programmateur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : relayer une ouverture de billetterie sans aucune fiche source pour certifier les dates, le lieu exact et les prix reels enfreint directement la regle de non-invention des donnees.",
+     "La formulation sur les pass early qui partent en quelques heures et les tarifs a titre indicatif cree une fausse urgence artificielle, ce qui dessert notre credibilite aupres du public exigeant de 17 a 30 ans.",
+     "Un reel flash sans programmation annoncee ni coulisses reelles ne tient pas la comparaison avec un traitement pro a la Shotgun ou Dice."
+    ],
+    "risque": "Perdre la confiance de la communaute en publiant une annonce non verifiee basee sur des tarifs indicatifs et une urgence de vente non constatee.",
+    "amelioration": "Attendre d integrer la fiche officielle de l evenement dans la base avec dates et tarifs verifies, puis monter un reel brut exploitant les images d archives reelles de l edition precedente."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et la légende avoue elle-même utiliser des tarifs montrés à titre d'exemple indicatif, ce qui enfreint directement la règle interdisant toute information inventée ou non sourcée.",
+     "L'argumentaire repose sur une rhétorique d'urgence agressive ('les pass early partent en quelques heures') qui flirte avec la fausse rareté proscrite par notre charte éditoriale.",
+     "Pour le public des 25-30 ans habitué aux standards léchés de Dice ou Shotgun, relayer un festival sans line-up, sans dates certifiées et sans visuel officiel identifié donne une image amateur et opportuniste."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience et braquer la direction du festival en diffusant des informations tarifaires non vérifiées et du FOMO artificiel.",
+    "amelioration": "Remplir une fiche événement rigoureuse avec les dates exactes et les tarifs réels issus de la billetterie officielle, puis concevoir un format carrousel axé sur l'affiche officielle et la programmation en taguant le compte vérifié de La Kermesse."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée ni source n'est rattachée au post, ce qui rend impossible la vérification de l'ouverture réelle de la billetterie pour 2027.",
+     "La mention de tarifs montrés à titre d'exemple indicatif et l'affirmation que les pass partent en quelques heures violent l'interdiction d'inventer des prix et de créer une fausse urgence.",
+     "Le post ne présente aucune preuve visuelle concrète, ni affiche officielle ni line-up vérifié, échouant au test de crédibilité face à notre audience."
+    ],
+    "risque": "Diffuser une fausse alerte sur un festival majeur avec des prix non sourcés, détruisant la crédibilité de Teufy auprès de la communauté et des organisateurs.",
+    "amelioration": "Attendre l'annonce officielle vérifiable de La Kermesse avec les dates et tarifs réels, puis faire un Reel brut avec des vidéos réelles des éditions précédentes au lieu de spéculer."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune fiche soirée n'est rattachée au post (liste vide) : la règle d'or Teufy impose que chaque date, lieu et tarif provienne d'une source officielle vérifiée, pas d'une spéculation sur 2027.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la fausse rareté et de l'invention pure, ce qui enfreint directement nos règles internes.",
+     "Même si le thème rétro années 2000 de La Kermesse parle à notre audience, ce Reel flash n'intègre aucune capture de l'application Teufy en usage et ne pousse aucune conversion vers notre écosystème."
+    ],
+    "risque": "Passer pour un compte amateur en quête de clics en publiant des alertes non vérifiées sans tarifs exacts, ce qui détruit la confiance des 15 000 jeunes de la Côte face à des concurrents rigoureux comme Dice ou Shotgun.",
+    "amelioration": "Attendre l'officialisation des dates et tarifs 2027 pour créer la fiche dans notre base, puis publier un Reel montrant l'écran de l'application Teufy avec un top des artistes cultes programmés et le lien direct pour réserver."
+   },
+   {
+    "id": "quentin-rolland",
+    "nom": "Quentin Rolland",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le tableau des soirees est completement vide : aucune fiche source, aucune date precise ni programmation validee, ce qui viole directement la regle de base sur l'interdiction d'inventer des donnees.",
+     "La formule tarifs montres a titre d exemple indicatif fait amateur au possible et detruit notre credibilite face a des standards comme Shotgun ou Dice.",
+     "La Kermesse est un sujet en or pour polariser l audience entre nostalgiques des annees 2000 et puristes, mais balancer une alerte billetterie a blanc sans artistes ni visuel officiel va generer un bad buzz d inefficacite."
+    ],
+    "risque": "Tromper la communaute avec une fausse alerte billetterie non sourcee et ruiner notre reputation aupres des 17-30 ans.",
+    "amelioration": "Rattacher la fiche officielle de l evenement avec les vraies dates et les vrais tarifs des pass, puis orienter le Reel sur un debat tranche autour du line-up pour declencher des partages massifs."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour vérifier la date exacte, le lieu ou les prix, ce qui enfreint la règle absolue sur les informations non vérifiées.",
+     "La mention de tarifs montrés à titre indicatif et l'affirmation que les pass partent en quelques heures relèvent de la spéculation et de la fausse urgence, deux éléments interdits par notre charte.",
+     "Sans visuel officiel validé ni compte officiel tagué pour attester de cette ouverture de billetterie, le compte s'expose à un démenti public immédiat de l'organisation du festival."
+    ],
+    "risque": "Un bad buzz violent dans les commentaires si les tarifs ou les dates annoncés s'avèrent inexacts, entachant la crédibilité de Teufy auprès des festivaliers et des organisateurs de La Kermesse.",
+    "amelioration": "Intégrer la fiche technique complète de l'événement dans la base avec la source officielle, supprimer toute spéculation sur les prix, et utiliser l'affiche officielle 2027 validée en taguant le compte certifié du festival."
+   },
+   {
+    "id": "maya-leroy",
+    "nom": "Maya Leroy",
+    "pole": "site",
+    "poste": "Expert recherche Google",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation directe des regles Teufy : le champ soirees est vide, aucune source officielle n'est fournie et balancer des tarifs montres a titre indicatif equivaut a inventer de la donnee, ce qui est strictement proscrit.",
+     "Ce Reel n'est pas une video : une seule image sans captation reelle, sans affichage dynamique de l'application ni preuve visuelle du festival, c'est le degre zero du dynamisme sur Instagram.",
+     "Le test des 15 000 jeunes echoue lamentablement : le texte utilise une urgence artificielle bancale alors que le public cible veut des dates fermes, un vrai lien billetterie et un line-up, pas une promesse floue pour 2027."
+    ],
+    "risque": "Detruire la credibilite du compte Teufy aupres de la communaute locale en relayant un effet d'annonce fantome sans billletterie verifiee, entrainant des signalements, des desabonnements et une chute de reach sur l'algorithme Explore.",
+    "amelioration": "Rattacher une fiche festival complete verifiee et transformer ce post statique en contenu video pertinent. Mes trois idees supplementaires pour exploser le reach : 1) Format POV humoristique en video d'appli montrant l'utilisateur qui actualise Teufy a la seconde exacte de l'ouverture du drop ; 2) Reel clivant qui ouvre le debat en demandant si La Kermesse merite son buzz face aux vrais festivals electro et trance de la region ; 3) Tutoriel express de recherche sur le site teufyparty.com montrant comment filtrer les alertes billetterie de l'ete pour capter du trafic direct Google et Instagram."
+   },
+   {
+    "id": "lisa-boyer",
+    "nom": "Lisa Boyer",
+    "pole": "app",
+    "poste": "Expert lancement d’appli",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : aucune fiche source, aucune date ni prix officiel, ce qui viole directement la règle fondamentale de Teufy contre les infos inventées ou non sourcées.",
+     "Le texte utilise un ressort de fausse urgence (partent en quelques heures, tarifs indicatifs) interdit par nos règles et totalement amateur par rapport aux standards de DICE ou Shotgun.",
+     "Un reel flash sans programmation concrete ni rushs de foule reels pour appuyer l annonce ne passera jamais le test des 15 000 jeunes qui veulent du concret immediat."
+    ],
+    "risque": "Passer pour un compte clickbait qui balance du vent sans billetterie verifiable, grillant la credibilite de l appli aupres du public local.",
+    "amelioration": "Remplir d abord la fiche soiree avec les dates exactes et le lien verifie, puis monter un reel percutant a partir de rushs bruts de la foule de l an dernier avec mention du compte officiel verifie."
+   },
+   {
+    "id": "antoine-ndiaye",
+    "nom": "Antoine Ndiaye",
+    "pole": "presse",
+    "poste": "Attaché de presse",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est totalement vide et aucune source n'est fournie, ce qui enfreint directement la règle Teufy sur les informations vérifiées, alors qu'on parle déjà de 2027.",
+     "La formulation joue sur une fausse rareté et un sentiment d'urgence artificiel interdit par nos chartes avec des tarifs montrés à titre indicatif et des pass qui partiraient en quelques heures.",
+     "Pour un Reel censé enflammer les étudiants niçois, balancer un contenu sans vidéo de foule vivante ni démonstration concrète de l'application Teufy garantit un nouveau flop d'audience."
+    ],
+    "risque": "Perdre toute crédibilité auprès du public jeune et se faire recadrer publiquement par la production de La Kermesse pour diffusion d'informations non vérifiées et spéculatives.",
+    "amelioration": "Remplir une vraie fiche événement sourcée, récupérer un extrait vidéo percutant de la foule de l'édition précédente, taguer le compte officiel vérifié du festival et montrer concrètement la billetterie via l'interface de l'application Teufy."
+   },
+   {
+    "id": "leila-romano",
+    "nom": "Leïla Romano",
+    "pole": "redaction",
+    "poste": "Rédacteur légendes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date, le lieu exact ni la grille tarifaire de cette édition 2027, ce qui enfreint la règle Teufy interdisant toute information inventée.",
+     "La formulation affirmant que les pass early partent en quelques heures avec des tarifs a titre d'exemple indicatif flirte dangereusement avec la fausse rareté et décrédibilise Teufy face aux standards de plateformes comme Shotgun ou Dice.",
+     "Un format flash avec une seule image sans line-up ni visuel officiel validé ne passera jamais le test des 15 000 jeunes qui attendent du concret avant d'engager leur budget festival."
+    ],
+    "risque": "Perdre la confiance de notre audience et nous faire recadrer publiquement par les organisateurs du festival en diffusant des estimations tarifaires non sourcées pour 2027.",
+    "amelioration": "Attendre les éléments officiels pour transformer cette annonce en un contenu clivant et générateur d'engagement avec trois idées supplémentaires : 1) un micro-trottoir sur la Promenade des Anglais demandant si la nostalgie des années 2000 justifie le prix des pass, 2) un Reel comparatif clash opposant le modèle des festivals rétro aux open airs électro locaux, 3) un débat en carrousel qui divise la commu : pour ou contre les hausses de tarifs dès les premières vagues de billetterie."
+   },
+   {
+    "id": "raphael-benali",
+    "nom": "Raphaël Benali",
+    "pole": "data",
+    "poste": "Data analyst",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirées est vide dans les données : aucune source factuelle n'est fournie pour prouver l'ouverture de la billetterie, les dates exactes ou le lieu, ce qui enfreint directement la règle de Teufy sur les informations inventées.",
+     "La légende mentionne explicitement des tarifs montrés à titre d'exemple indicatif, ce qui confirme l'invention de données de prix et flirte avec la fausse urgence des pass qui partiraient en quelques heures.",
+     "Aucun compte vérifié n'est tagué dans le post pour relayer l'annonce officielle du festival, ce qui abaisse le niveau de professionnalisme attendu au test des 15 000 jeunes."
+    ],
+    "risque": "Perte de crédibilité majeure auprès de notre communauté et signalements pour désinformation si les tarifs affichés sont erronés ou si la billetterie n'est pas effectivement lancée.",
+    "amelioration": "Intégrer la fiche complète de l'événement dans le flux source avec l'affiche officielle, les vrais paliers tarifaires vérifiés et le tag du compte officiel avant d'envisager une publication."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Fausse rareté et informations inventées : parler de pass qui partent en quelques heures et mentionner des tarifs indicatifs viole totalement la règle Teufy interdisant le FOMO artificiel et les données non sourcées.",
+     "Fiche soirée totalement vide : aucune source rattachée, aucun artiste mentionné, aucune date précise, ce qui donne un rendu amateur indigne du standing Shotgun ou Dice.",
+     "Direction artistique absente : aucun enregistrement de l'application en usage n'est prévu et sans affiche officielle fournie, on fonce vers une couverture terne et sombre qui va ruiner la cohérence crème et corail du feed."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 17-30 ans en passant pour un compte racoleur qui publie du vent et des prix fictifs pour forcer l'engagement.",
+    "amelioration": "Attendre l'ouverture réelle avec les vrais tarifs et le visuel officiel du festival, puis monter un Reel dynamique montrant l'application Teufy en cours d'utilisation avec une couverture lumineuse et contrastée."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le tableau des soirees est totalement vide : nous n'avons aucune fiche source pour certifier la date exacte, les tarifs reels et le lieu, ce qui enfreint la regle absolue de Teufy sur les donnees non verifiees.",
+     "La formule sur les pass early qui partent en quelques heures flirte dangereusement avec la fausse rarete interdite par notre charte editoriale.",
+     "En tant que Reel flash d'une seule sequence sans affiche officielle ou visuel de foule eclatant valide dans le flux, le rendu risque d'etre terne dans la grille au lieu de porter notre signature creme et corail festive."
+    ],
+    "risque": "Perdre la credibilite de Teufy aupres des 15 000 jeunes du 06 en diffusant des alertes billetterie sans donnees officielles verifiees, tout en creant un sentiment artificiel d'urgence.",
+    "amelioration": "Rattacher la fiche evenement officielle avec les dates et prix reels, supprimer l'allusion a la vitesse d'ecoulement des billets, et integrer une couverture video lumineuse basee sur l'identite visuelle du festival avec nos codes creme et corail."
+   }
+  ],
+  "debat": [
+   {
+    "id": "nassim-lopez",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, proposer de corriger alors que la fiche soirées est totalement vide n'a aucun sens : on ne bâtit pas un post sur du vent et des tarifs fictifs.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "malik-benali",
+    "argument": "Malik a parfaitement raison : promettre une ouverture de billetterie sans pouvoir afficher le moindre prix réel brise le contrat de confiance avec notre communauté.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-pereira",
+    "repond_a": "noah-perrin",
+    "argument": "Noah cible juste sur la forme : balancer une fausse alerte sans affiche officielle ni DA corail et crème détruit l'image professionnelle qu'on construit face à Shotgun.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "quentin-rolland",
+    "argument": "Quentin confirme l'impasse : même pour générer du buzz, inventer des tarifs indicatifs est une faute lourde qui va nous décrédibiliser auprès des festivaliers.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "elsa-giraud",
+    "argument": "Elsa souligne le vrai danger institutionnel : diffuser des approximations sur La Kermesse sans accord ni lien vérifié nous expose à un démenti officiel assassin.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-diallo",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a vu juste sur les exigences du public : annoncer une édition 2027 sans artistes ni dates vérifiées dans la source est un non-sens absolu en programmation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "antoine-ndiaye",
+    "argument": "Antoine met le doigt sur le point critique : les festivals majeurs ne tolèrent aucune spéculation sur leur billetterie et nos relations presse en pâtiraient directement.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia démontre bien que l'angle nostalgique ne sauve rien quand il n'y a aucune application Teufy en démonstration ni matière concrète à raconter.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "maya-leroy",
+    "argument": "Maya a raison : les jeunes de 17 à 30 ans repèrent immédiatement la fausse rareté et le FOMO forcé, ils vont simplement scroller et nous cataloguer putaclic.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-rolland",
+    "repond_a": "lisa-boyer",
+    "argument": "Lisa tape juste : un coup de com sans produit ni billet derrière ne crée aucun engagement durable, juste une frustration inutile pour les utilisateurs de l'appli.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "raphael-benali",
+    "argument": "Raphaël pointe la source du risque : l'absence totale de fiche et de compte vérifié rend la publication indéfendable en cas de signalement pour désinformation.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "maya-leroy",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim résume l'essentiel : publier un flash sur une base de données vide est le pire signal envoyé à la fois aux utilisateurs et à l'algorithme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lisa-boyer",
+    "repond_a": "paul-bertrand",
+    "argument": "Paul a totalement raison : l'urgence artificielle sur des pass qui partiraient en quelques heures est proscrite par notre charte et ruine le sérieux de la marque.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "antoine-ndiaye",
+    "repond_a": "amira-ricci",
+    "argument": "Amira voit très clair : on ne s'attaque pas à un mastodonte comme La Kermesse avec des suppositions d'amateurs si on veut négocier des partenariats officiels.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "leila-romano",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a vu juste : la mention légale de tarifs indicatifs dans le texte trahit elle-même l'absence d'information vérifiée, ce qui interdit toute diffusion.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "raphael-benali",
+    "repond_a": "camille-ferrari",
+    "argument": "Camille a raison sur la promesse non tenue : nos données prouvent que les posts sans détails factuels coulent en portée et ne convertissent personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, il n'y a rien à corriger visuellement puisqu'on n'a ni visuel officiel ni matière brute pour composer un reel conforme à notre grille.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "noah-perrin",
+    "argument": "Noah a raison sur l'impossibilité de rattraper le tir : sans matière graphique officielle ni données réelles dans la source, la seule issue responsable est le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "ilyes-aubert",
+    "baptiste-mansouri",
+    "elias-camara",
+    "karim-santos",
+    "inaya-esposito",
+    "adam-ricci",
+    "emma-bouzid",
+    "arthur-guerin",
+    "theo-meziane",
+    "valentin-esposito",
+    "clement-diallo",
+    "lea-nguyen",
+    "paul-leroy",
+    "tom-benali",
+    "jade-chevalier",
+    "lilou-hamdi"
+   ]
+  }
  }
 ]

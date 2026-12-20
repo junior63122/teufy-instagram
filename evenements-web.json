@@ -8,59 +8,6 @@
     {
       "source": "web",
       "source_site": "Resident Advisor",
-      "name": "DJ K-NET (RÉSIDENT) - Techno",
-      "start": "2026-12-20T04:00:00.000Z",
-      "venue": "L'Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://ra.co/events/2047805",
-      "image": "https://images.ra.co/1920b7ee422e95c5b1a5034ba2cb69fec6e2b455.jpg",
-      "price": 10,
-      "tags": [
-        "techno"
-      ],
-      "description": "Tu cherches à prolonger ton week-end jusqu'au bout de la nuit ? L'Antre Bar t'accueille dès 5h du matin pour une session underground intimiste en plein Vieux-Nice. Aux commandes, le DJ résident K-Net délivre un set percutant entre sonorités industrielles et tribe. L'ambiance est feutrée et sans filtre pour les passionnés de gros kicks. Entrée sur place ou prévente à partir de 11 euros.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.55,
-      "buzz_raison": "Dernier after du club avant Noël avec un set 100 % vinyle.",
-      "accroche": "Mix 100 % vinyle et ambiance cave underground pour clôturer le week-end à Nice.",
-      "instagram": [
-        "lantretechno",
-        "lantre_nice",
-        "trakkass"
-      ],
-      "offres": [
-        {
-          "plateforme": "ra.co",
-          "url": "https://ra.co/events/2047805",
-          "prix": 10
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/dj-k-net-resident-techno-20-dec",
-          "prix": 10
-        }
-      ],
-      "sources_sites": [
-        "Resident Advisor",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/SHOTGUN_4_ami7jb.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://ra.co/events/2047805",
-      "lien_verifie": "https://ra.co/events/2047805",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/dj-k-net-resident-techno-20-dec"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
       "name": "Diego (CO) - All Night Long",
       "start": "2026-12-26T17:00:00.000Z",
       "venue": "Gustave – Hôtel Hermitage Monte-Carlo",
@@ -444,126 +391,6 @@
       "offres_verifiees": [
         "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "DAKEEX + Première Partie @ Frigo 16",
-      "start": "2026-12-05T19:00:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/en/events/dakeez-frigo16",
-      "image": "",
-      "price": 22.5,
-      "tags": [
-        "rap",
-        "trapsoul",
-        "rnb",
-        "hip-hop"
-      ],
-      "description": "Retrouve Dakeex, auteur-compositeur-interprète et danseur franco-italien, pour un show visuel et rythmé au Frigo 16 à Nice. Après avoir rempli la Boule Noire et le Nouveau Casino, il débarque pour un live énergique à la croisée du R&B, de la trapsoul et du hip-hop, accompagné d'une première partie. Rendez-vous de 20h à 2h au 109. Le parking sur place est à 5 euros et le bar fonctionne en cashless.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.75,
-      "buzz_raison": "Artiste montant ayant déjà affiché complet à Paris (Boule Noire, Nouveau Casino).",
-      "accroche": "Dakeex en live au Frigo 16 pour un show frénétique mêlant rap, R&B et trapsoul.",
-      "instagram": [
-        "pandaevents",
-        "frigo16"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/en/events/dakeez-frigo16",
-          "prix": 22.5
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/en/events/dakeez-frigo16",
-      "lien_verifie": "https://shotgun.live/en/events/dakeez-frigo16"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "BRODINSKI + PHANTOM (Première Partie) @ Frigo 16",
-      "start": "2026-12-11T19:00:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/en/events/brodinski-frigo16",
-      "image": "",
-      "price": 17.49,
-      "tags": [
-        "house",
-        "electro",
-        "techno"
-      ],
-      "description": "Figure majeure de la scène électronique et ancien membre de Bromance, Brodinski s'installe au Frigo 16 pour une date exclusive. Il présente son univers oscillant entre house, techno et influences hip-hop avec son projet Monocity, entouré d'une première partie assurée par Phantom. Rendez-vous de 20h à 2h au 109 à Nice pour un set immersif. Paiement en cashless possible sur place.",
-      "public_cible": 0.9,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "Producteur reconnu, ancien pilier de Bromance, tournée pour son projet Monocity.",
-      "accroche": "Brodinski débarque au Frigo 16 avec son projet Monocity et un DJ set électro pointu.",
-      "instagram": [
-        "pandaevents",
-        "frigo16"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/en/events/brodinski-frigo16",
-          "prix": 17.49
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/en/events/brodinski-frigo16",
-      "lien_verifie": "https://shotgun.live/en/events/brodinski-frigo16"
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "MAMACARE @ FRIGO16",
-      "start": "2026-12-05T22:30:00.000Z",
-      "venue": "Frigo 16",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
-      "image": "",
-      "price": 12.49,
-      "tags": [
-        "reggaeton",
-        "baile funk",
-        "shatta",
-        "latino"
-      ],
-      "description": "Le collectif Mamacare investit le Frigo 16 pour une nuit dédiée aux sonorités latines et urbaines. Au programme, des sets percutants alternant reggaeton, baile funk et shatta pour propager la culture latine sur la Côte d'Azur. La soirée se déroule de 23h30 à 4h au 109. Prévois le cashless pour tes consommations sur place et un stationnement à 5 euros au 109.",
-      "public_cible": 0.95,
-      "confiance": 0.85,
-      "buzz": 0.7,
-      "buzz_raison": "Collectif réputé de la scène parisienne (14k followers) pour sa troisième venue à Nice.",
-      "accroche": "Ambiance reggaeton, baile funk et shatta à Nice avec le collectif parisien Mamacare.",
-      "instagram": [
-        "pandaevents",
-        "frigo16",
-        "mamacita"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
-          "prix": 12.49
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/mamacita-frigo16-2026",
-      "lien_verifie": "https://shotgun.live/fr/events/mamacita-frigo16-2026"
     },
     {
       "source": "web",
@@ -6544,5 +6371,6 @@
       "url_verifiee": "https://www.instagram.com/p/DhIhdTuIcJK/",
       "lien_verifie": "https://www.instagram.com/p/DhIhdTuIcJK/"
     }
-  ]
+  ],
+  "maj_instagram": "2026-12-20T11:36:13.241Z"
 }
