@@ -7,6 +7,31 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "SPICY – HONEY CLUB",
+      "start": "2026-12-18T23:00:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhIwu9gNW_f/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "house"
+      ],
+      "description": "Ce samedi 19 décembre, le Honey Club de Juan‑les‑Pins s’enflamme de 00h à 05h. Gianni, Aleks et Shaylan prennent le contrôle des platines pour te faire danser jusqu’au petit matin. L’entrée est gratuite pour les filles avant 00h30, le reste du public paie le tarif d’entrée standard. Dress code ? Sois sexy et prépare‑toi à vivre une nuit épicée sur la Riviera. Réserve ta table ou tes bouteilles en DM si tu veux un coin VIP.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.4,
+      "buzz_raison": "Post récent, 19 likes, 8 k abonnés, soirée week‑end, entrée gratuite partielle, potentiel de forte affluence.",
+      "accroche": "",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Réveillon Place de l'Équerre",
@@ -3639,5 +3664,5 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-20T08:18:10.741Z"
+  "maj_instagram": "2026-12-20T09:16:56.483Z"
 }
