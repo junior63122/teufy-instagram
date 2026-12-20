@@ -1255,9 +1255,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-19T10:49:59.635Z",
-   "soirees": 13,
-   "raison": "13 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 12,
+   "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1265,11 +1265,6 @@
    ],
    "statut": "active",
    "exemples": [
-    {
-     "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
-     "debut": "2026-12-19T19:30:00.000Z",
-     "lieu": "Black Box, Nice"
-    },
     {
      "nom": "ÉTIENNE DAHO",
      "debut": "2027-01-05T19:00:00.000Z",
@@ -1289,9 +1284,14 @@
      "nom": "Thursday Live Sessions : THE SPITTERS",
      "debut": "2027-01-14T17:30:00.000Z",
      "lieu": "Grimaldi Forum, Monaco"
+    },
+    {
+     "nom": "« De Prague aux Balkans »",
+     "debut": "2027-01-15T19:00:00.000Z",
+     "lieu": "Centre Culturel la Providence, Nice"
     }
    ],
-   "soirees_publiees": 13,
+   "soirees_publiees": 12,
    "activee_le": "2026-12-11"
   },
   {
@@ -4472,6 +4472,318 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.auberge-tao.com",
+   "nom": "L’Auberge de TAO",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.auberge-tao.com",
+    "https://auberge-tao.com/evenements",
+    "https://auberge-tao.com/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://oazis.app/sorties/hyeres/decembre-2026",
+   "nom": "What's on in Hyères in December 2026? — events guide | Oazis",
+   "type": "recherche-web",
+   "requete": "agenda soirées Hyères décembre 2026",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-mensuel.com/agenda/hyeres",
+   "nom": "Agenda Hyères : sorties, concerts, spectacles et événements | Le Mensuel",
+   "type": "recherche-web",
+   "requete": "agenda soirées Hyères décembre 2026",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 15,
+   "raison": "15 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://www.le-mensuel.com/agenda/",
+    "https://www.le-mensuel.com/agenda/nice/"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Stéphane Battini et Léa Casanova dans \"Mon mari est enceint (e)\"",
+     "debut": "2026-12-31T17:00:00.000Z",
+     "lieu": "Hyères, Hyères"
+    },
+    {
+     "nom": "Compagnie Grand Tigre \"M.O.L.I.È.R.E\"",
+     "debut": "2027-01-15T19:30:00.000Z",
+     "lieu": "Hyères, Hyères"
+    },
+    {
+     "nom": "Charlène Broucxau et Terry Cometti dans \"Mon colocataire est une garce\"",
+     "debut": "2027-01-15T19:30:00.000Z",
+     "lieu": "Hyères, Hyères"
+    },
+    {
+     "nom": "Pv Nova \"Presque vrai\"",
+     "debut": "2027-01-21T19:30:00.000Z",
+     "lieu": "Hyères, Hyères"
+    },
+    {
+     "nom": "Isabelle Aubret \"On n’empêche pas un oiseau de chanter\"",
+     "debut": "2027-01-31T16:00:00.000Z",
+     "lieu": "Hyères, Hyères"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-20"
+  },
+  {
+   "url": "https://salsa.faurax.fr/index.php/fr/83",
+   "nom": "Soirées Salsa du département 83 (Var) - décembre 2026 - Liste Salsa d'Olivier",
+   "type": "recherche-web",
+   "requete": "agenda soirées Hyères décembre 2026",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://salsa.faurax.fr/index.php/fr/83"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://salsa.faurax.fr/index.php/dpt/83",
+   "nom": "Soirées Salsa du département 83 (Var) - décembre 2026 - Liste Salsa d'Olivier",
+   "type": "recherche-web",
+   "requete": "agenda soirées Hyères décembre 2026",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://salsa.faurax.fr/index.php/dpt/83"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.info83.fr/agenda-des-sorties-dans-le-var-week-end-du-11-au-13-decembre-2026",
+   "nom": "Agenda des sorties dans le Var : week-end du 11 au 13 décembre 2026 - Info 83",
+   "type": "recherche-web",
+   "requete": "agenda soirées Hyères décembre 2026",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.info83.fr/agenda-des-sorties-dans-le-var-week-end-du-11-au-13-decembre-2026"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://hyeres.fr/wp-content/uploads/2024/06/prog_votre_ete_a_hyeres_2024.pdf",
+   "nom": "https://hyeres.fr/wp-content/uploads/2024/06/prog_votre_ete_a_hyeres_2024.pdf",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://hyeres.fr/wp-content/uploads/2024/06/prog_votre_ete_a_hyeres_2024.pdf"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.hallesvictoria.com/details-dj+hugo+aux+halles+victoria+a+hyeres+soiree+beach+club+dj+set+et+ambiance+festive+au+coeur+de+la+ville+-+samedi+27+juin-603",
+   "nom": "DJ HUGO AUX HALLES VICTORIA À HYÈRES : SOIRÉE BEACH CLUB, DJ SET ET AMBIANCE FES",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.hallesvictoria.com/details-dj+hugo+aux+halles+victoria+a+hyeres+soiree+beach+club+dj+set+et+ambiance+festive+au+coeur+de+la+ville+-+samedi+27+juin-603"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.club-plein-sud-hyeres.com/fr/le-top-des-activites-a-hyeres/decouvrir-hyeres/ou-sortir-a-hyeres",
+   "nom": "Où sortir à Hyères ? Le guide des bars, cafés, pubs et boites de nuit…",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.club-plein-sud-hyeres.com/fr/le-top-des-activites-a-hyeres/decouvrir-hyeres/ou-sortir-a-hyeres"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://linkaband.com/l/dj/hyeres",
+   "nom": "DJ à Hyères (83400, Var) disponible pour vos événements",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://linkaband.com/l/dj/hyeres"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://alaunedetroyes.fr/bars-hyeres-meilleures-adresses",
+   "nom": "Bars À Hyères Les Meilleures Adresses Où Sortir Et Boire Un Verre",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://alaunedetroyes.fr/bars-hyeres-meilleures-adresses"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/hyeres/dj",
+   "nom": "DJ Hyères : Réservez pour votre soirée",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/hyeres/dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/dj/hyeres",
+   "nom": "DJ Hyères 2026-2027 : Prix et Avis",
+   "type": "recherche-web",
+   "requete": "programmation club Hyères DJ",
+   "trouvee_le": "2026-12-20",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-20T10:57:08.955Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/dj/hyeres"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -4654,14 +4966,23 @@
    "rejetees": 1,
    "a_retester": 0,
    "soirees_en_plus": 13
+  },
+  {
+   "le": "2026-12-20T10:57:08.955Z",
+   "testes": 14,
+   "nouvelles": 13,
+   "activees": 1,
+   "rejetees": 12,
+   "a_retester": 0,
+   "soirees_en_plus": 27
   }
  ],
- "tour": 203,
+ "tour": 216,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-19T10:49:59.635Z",
+ "maj": "2026-12-20T10:57:08.955Z",
  "resume": {
-  "actives": 1,
-  "rejetees": 193,
+  "actives": 2,
+  "rejetees": 205,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [

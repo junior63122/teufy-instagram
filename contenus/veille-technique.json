@@ -1,5 +1,5 @@
 {
- "le": "2026-12-19T10:47:50.978Z",
+ "le": "2026-12-20T10:51:55.284Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,17 +154,17 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,27 +174,27 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 15,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 7,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
    "http": 200,
-   "soirees": 1
+   "soirees": 2
   },
   "https://xceed.me/fr/cannes/events": {
    "http": 200,
@@ -206,7 +206,7 @@
   },
   "https://xceed.me/fr/nice/venue/high-club": {
    "http": 200,
-   "soirees": 1
+   "soirees": 2
   },
   "https://xceed.me/fr/monaco/venue/twiga-monte-carlo": {
    "http": 200,
@@ -246,41 +246,38 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-19T00:26:01.732Z",
-  "lus": 5,
-  "avec_soirees": 0,
-  "total": 10
+  "maj": "2026-12-20T07:21:58.639Z",
+  "lus": 41,
+  "avec_soirees": 1,
+  "total": 71
  },
  "donnees": {
-  "semaine": 32,
-  "sans_heure": 1,
-  "sans_prix": 13,
-  "sans_affiche": 10,
-  "sans_billetterie": 1,
+  "semaine": 26,
+  "sans_heure": 3,
+  "sans_prix": 12,
+  "sans_affiche": 8,
+  "sans_billetterie": 3,
   "par_ville": {
+   "Fréjus-Plage": 1,
    "Nice": 15,
-   "Cannes": 2,
-   "La Garde": 1,
-   "Toulon": 5,
+   "Monaco": 1,
+   "Juan-les-Pins": 1,
    "Antibes": 2,
-   "Théoule-sur-Mer": 1,
-   "Valbonne": 1,
    "Bandol": 1,
-   "Fréjus": 1,
    "La Farlède": 1,
-   "Auron": 1,
-   "Le Cannet": 1
+   "Cannes": 1,
+   "Toulon": 3
   }
  },
  "images": {
-  "total": 62,
+  "total": 58,
   "sans_image": 22,
-  "dans_7_jours": 4
+  "dans_7_jours": 2
  },
  "sites_lieux": {
-  "verifies": 97,
-  "morts": 11,
-  "ajoutes": 0
+  "verifies": 293,
+  "morts": 40,
+  "ajoutes": 26
  },
  "alertes": [
   {
@@ -289,11 +286,15 @@
   },
   {
    "sujet": "Soirées",
-   "detail": "seulement 32 soirée(s) dans les 7 prochains jours : sources à renforcer."
+   "detail": "seulement 26 soirée(s) dans les 7 prochains jours : sources à renforcer."
   },
   {
    "sujet": "Images",
-   "detail": "4 soirée(s) des 7 prochains jours sans affiche ni photo : La Grande Vadrouille : le marché Forville part en vadrouille (Marché Forville, 2026-12-19) ; STELLA PEEL, TESSINA & OLD SHIPS (Black Box, 2026-12-19) ; Les Bonnes Franquettes - Christmas (La Séguinière, 2026-12-19) ; Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21)"
+   "detail": "2 soirée(s) des 7 prochains jours sans affiche ni photo : Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21) ; Astaa (Les Incompris, 2026-12-26)"
+  },
+  {
+   "sujet": "Lieux",
+   "detail": "26 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.kwartzclub.com, https://delibolesbains.com, https://thewindsoririshpub.com, https://www.baystarcafe.com, https://www.cafeleffecagnes.fr, https://bisousbisouscannes.com, https://hopstore-antibes.com, https://drinkersclub.fr, https://absinthebarantibes.fr, https://laboheme-mandelieu.com, https://port-camille-rayon.fr/portfolio/le-cargo/, https://www.lecomptoirdelalba.fr, https://www.mkmonaco.com, https://twigaworld.com/monaco/, https://www.menton-riviera-merveilles.fr/commerces/le-new-pub-6468779/, https://boysparadise.fr/, https://theduke-toulon.com/, https://palmb.fr/, https://sain"
   },
   {
    "sujet": "Nouvelles sources",
@@ -301,22 +302,30 @@
   },
   {
    "sujet": "Relecture",
-   "detail": "2 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19) ; La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez (2026-12-31)"
+   "detail": "3 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19) ; La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez (2026-12-31) ; NEW YEAR'S EVE 2026 (2026-12-31)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-19T10:49:59.635Z",
+  "maj": "2026-12-20T10:57:08.955Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 13,
-    "soirees_publiees": 13,
+    "soirees": 12,
+    "soirees_publiees": 12,
     "trouvee_par": "Bilal Haddouche"
+   },
+   {
+    "url": "https://www.le-mensuel.com/agenda/hyeres",
+    "nom": "Agenda Hyères : sorties, concerts, spectacles et événements | Le Mensuel",
+    "type": "recherche-web",
+    "soirees": 15,
+    "soirees_publiees": 0,
+    "trouvee_par": "Hugo Mercadier"
    }
   ],
-  "rejetees": 193,
+  "rejetees": 205,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -328,35 +337,35 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-19T10:49:59.635Z",
-   "testes": 2,
-   "nouvelles": 1,
-   "activees": 0,
-   "rejetees": 1,
+   "le": "2026-12-20T10:57:08.955Z",
+   "testes": 14,
+   "nouvelles": 13,
+   "activees": 1,
+   "rejetees": 12,
    "a_retester": 0,
-   "soirees_en_plus": 13
+   "soirees_en_plus": 27
   }
  },
  "relecture": {
-  "maj": "2026-12-19T10:50:13.635Z",
-  "soirees_a_venir": 75,
-  "relues_ce_passage": 0,
+  "maj": "2026-12-20T10:57:37.452Z",
+  "soirees_a_venir": 70,
+  "relues_ce_passage": 22,
   "soirees": {
-   "confirmee": 19,
    "source_illisible": 88,
+   "confirmee": 22,
    "non_confirmee": 3,
    "corrigee": 1,
-   "contredite": 1
+   "contredite": 2
   },
   "actus": {
-   "source_illisible": 66,
+   "source_illisible": 73,
    "non_confirmee": 3
   },
   "manquants": {
-   "prix": 36,
-   "billetterie": 49,
+   "prix": 35,
    "affiche": 28,
-   "heure": 4
+   "billetterie": 48,
+   "heure": 8
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -391,150 +400,21 @@
      }
     },
     "par": "Yanis Boudjema (Relecteur)"
+   },
+   {
+    "nom": "NEW YEAR'S EVE 2026",
+    "jour": "2026-12-31",
+    "statut": "contredite",
+    "details": {
+     "date": {
+      "notre": "2026-12-31",
+      "source": "2026-12-30"
+     }
+    },
+    "par": "Théo Vasseur (Relecteur)"
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "Réouverture Plage Beau Rivage",
-    "jour": "2026-12-19",
-    "lieu": "107 Quai des États‑Unis, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirées DJ du Village de Noël de Bandol",
-    "jour": "2026-12-19",
-    "lieu": "Quai Charles de Gaulle, Bandol",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Kids Party",
-    "jour": "2026-12-19",
-    "lieu": "Mama Claus, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Illuminations de Noël et feu d’artifice",
-    "jour": "2026-12-19",
-    "lieu": "Place Foch – Hôtel de Ville, Le Cannet",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Matches foot & rugby",
-    "jour": "2026-12-19",
-    "lieu": "La Cale Sèche, Toulon",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
-    "jour": "2026-12-19",
-    "lieu": "Marché Forville, Cannes",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Soirée Noël Lou Castelet",
-    "jour": "2026-12-19",
-    "lieu": "Lou Castelet – Théoule-sur-Mer, Villeneuve-Loubet",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Damn Peach X Café Toulonnais",
-    "jour": "2026-12-19",
-    "lieu": "Les Halles de Toulon, Toulon",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "DJ Smaïlo",
-    "jour": "2026-12-19",
-    "lieu": "O'Sullivan Mandelieu, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "STELLA PEEL, TESSINA & OLD SHIPS",
-    "jour": "2026-12-19",
-    "lieu": "Black Box, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Les Bonnes Franquettes - Christmas",
-    "jour": "2026-12-19",
-    "lieu": "La Séguinière, Valbonne",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Christmas Edition – Les Bonnes Franquettes",
-    "jour": "2026-12-19",
-    "lieu": "2416 Route de Saint-Laurent, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Gare Croisette – Afro & Amapiano Night",
-    "jour": "2026-12-19",
-    "lieu": "Gare Maritime de Cannes, Cannes",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Technoël 2026",
-    "jour": "2026-12-19",
-    "lieu": "Dieze Warehouse, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "BANGER",
-    "jour": "2026-12-19",
-    "lieu": "116 Av. de Digne, La Garde",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Delta JNT – DJ Set",
-    "jour": "2026-12-19",
-    "lieu": "Le Barathym, Toulon",
-    "manque": [
-     "billetterie"
-    ]
-   },
    {
     "nom": "Blindtest de Noël + matches football",
     "jour": "2026-12-20",
@@ -542,6 +422,32 @@
     "manque": [
      "prix",
      "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Cafetoulonnais",
+    "jour": "2026-12-20",
+    "lieu": "Nice (lieu à préciser), Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Bal de Noël – 21e édition",
+    "jour": "2026-12-20",
+    "lieu": "Salle Empire – Hôtel de Paris Monte‑Carlo, Monaco",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirée Pull Moche de Noël – DJ TAMS",
+    "jour": "2026-12-21",
+    "lieu": "Calypso Fréjus, Fréjus",
+    "manque": [
      "billetterie"
     ]
    },
@@ -559,6 +465,24 @@
     "lieu": "Bulldog Pub, Nice",
     "manque": [
      "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Trafalbar Techno Session",
+    "jour": "2026-12-23",
+    "lieu": "Trafalbar, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Pandaprès",
+    "jour": "2026-12-24",
+    "lieu": "Nice, Nice",
+    "manque": [
+     "heure",
+     "affiche",
      "billetterie"
     ]
    },
@@ -610,6 +534,24 @@
     ]
    },
    {
+    "nom": "Soirée Afro & Shatta",
+    "jour": "2026-12-25",
+    "lieu": "3261 avenue de la Résistance, Toulon",
+    "manque": [
+     "heure",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "jour": "2026-12-26",
+    "lieu": "Quai Charles de Gaulle, Bandol",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
     "nom": "Soirée Noël La Diva 26 déc.",
     "jour": "2026-12-26",
     "lieu": "La Diva, Nice",
@@ -619,10 +561,37 @@
     ]
    },
    {
+    "nom": "Technoël – Deuxième édition",
+    "jour": "2026-12-26",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Dj Set - Nico Pac",
     "jour": "2026-12-26",
     "lieu": "Mama Shelter Nice, Nice",
     "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Techno hard",
+    "jour": "2026-12-26",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Astaa",
+    "jour": "2026-12-26",
+    "lieu": "Les Incompris, Menton",
+    "manque": [
+     "prix",
      "affiche"
     ]
    },
@@ -640,6 +609,15 @@
     "lieu": "Palais des Festivals (Salon des Ambassadeurs), Cannes",
     "manque": [
      "prix"
+    ]
+   },
+   {
+    "nom": "Music Live By Kev’O",
+    "jour": "2026-12-29",
+    "lieu": "Les Incompris, Menton",
+    "manque": [
+     "prix",
+     "affiche"
     ]
    },
    {
@@ -681,15 +659,6 @@
     ]
    },
    {
-    "nom": "New Years on the Beach",
-    "jour": "2026-12-31",
-    "lieu": "Club Sonore, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
     "nom": "NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON",
     "jour": "2026-12-31",
     "lieu": "O'Sullivans Mandelieu, Mandelieu‑la‑Napoule",
@@ -716,11 +685,19 @@
     ]
    },
    {
-    "nom": "NEW YEAR'S EVE La compil’ Hits 90s 2000s",
+    "nom": "NEW YEAR'S EVE - La compil' Hits 90s 2000s",
     "jour": "2026-12-31",
-    "lieu": "Palais de la Méditerranée, Nice",
+    "lieu": "Hyatt Regency Palais de la Méditerranée, Nice",
     "manque": [
      "prix"
+    ]
+   },
+   {
+    "nom": "Réveillon Place de l'Équerre",
+    "jour": "2026-12-31",
+    "lieu": "Place de l'Équerre, Toulon",
+    "manque": [
+     "billetterie"
     ]
    },
    {
@@ -728,14 +705,7 @@
     "jour": "2026-12-31",
     "lieu": "Monte-Carlo Bay Hotel & Resort, Monaco",
     "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Place de l'Querre New Year’s Party",
-    "jour": "2026-12-31",
-    "lieu": "Place de l'Querre, Toulon",
-    "manque": [
+     "affiche",
      "billetterie"
     ]
    },
@@ -744,6 +714,58 @@
     "jour": "2026-12-31",
     "lieu": "Nice (lieu à confirmer), Nice",
     "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "New Year's Eve : Prohibition Edition",
+    "jour": "2026-12-31",
+    "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez",
+    "jour": "2026-12-31",
+    "lieu": "AREV Saint-Tropez, Saint-Tropez",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "NYE Trafalbar",
+    "jour": "2026-12-31",
+    "lieu": "3 Rue Barillerie, Nice",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Réveillon au Barathym",
+    "jour": "2026-12-31",
+    "lieu": "Le Barathym, Toulon",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Platurne – New Year Techno Blast",
+    "jour": "2026-12-31",
+    "lieu": "Gare Maritime de Cannes, Cannes",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Nouvel An ininterrompu",
+    "jour": "2026-12-31",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "prix",
      "billetterie"
     ]
    }

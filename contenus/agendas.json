@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-19T10:50:43.555Z",
+ "maj": "2026-12-20T10:58:32.269Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 13
+   "evenements": 11
   },
   {
    "source": "openagenda",
@@ -11,7 +11,7 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 6,
+  "occitanie": 4,
   "cote": 1,
   "france": 6
  },
@@ -40,26 +40,6 @@
   },
   {
    "source": "datatourisme",
-   "name": "CONCERT \"NOARSI WOMEN'S HEALING SONGS\"",
-   "start": "2026-12-19T20:30:00.000Z",
-   "end": "",
-   "venue": "CAFÉ DES 4 CHEMINS",
-   "city": "Montauban-de-Luchon",
-   "address": "4 Rue de Sous Baylo, 31110, Montauban-de-Luchon",
-   "lat": 42.7917585,
-   "lng": 0.60663431,
-   "url": "",
-   "image": "https://cdt31.media.tourinsoft.eu/upload/noarsi.jpg",
-   "price": null,
-   "tags": [
-    "CulturalEvent",
-    "ShowEvent"
-   ],
-   "description": "Le duo Noarsi, porté par les artistes toulousaines Jahilaaa & Kira ama et accompagnées par Gabriel aux percus.\nPossibilité de restauration locale et végétarienne sur place de 19h à 21h30.",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
    "name": "RÉVEILLON DU NOUVEL AN AU BIKINI",
    "start": "2026-12-31T22:00:00.000Z",
    "end": "2027-01-01T04:30:00.000Z",
@@ -77,27 +57,6 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "HANCOCK EN STOCK",
-   "start": "2026-12-19T20:00:00.000Z",
-   "end": "",
-   "venue": "LE TAQUIN",
-   "city": "Toulouse",
-   "address": "23 Rue des Amidonniers, 31000, Toulouse",
-   "lat": 43.60594,
-   "lng": 1.42788,
-   "url": "https://www.facebook.com/taquintoulouse",
-   "image": "",
-   "price": 15.8,
-   "tags": [
-    "MusicEvent",
-    "Concert",
-    "CulturalEvent"
-   ],
-   "description": "Après avoir mené une carrière exemplaire dans le monde du jazz, Herbie Hancock a été l’un des principaux artisans du jazz funk. A partir de 1973 et l’album Headhunters, le célèbre pianiste invente en effet les codes d’une musique mêlant l’harmonie du jazz à la pulsation du funk.",
    "popularite": null
   },
   {
@@ -207,8 +166,8 @@
   {
    "source": "datatourisme",
    "name": "Événement Exceptionnel de Noël Chez Bistro Wu",
-   "start": "2026-12-19T18:00:00.000Z",
-   "end": "2026-12-19T22:30:00.000Z",
+   "start": "2026-12-20T18:00:00.000Z",
+   "end": "2026-12-20T22:30:00.000Z",
    "venue": "Bistro Wu",
    "city": "Aix-en-Provence",
    "address": "15 rue Boulegon, 13100, Aix-en-Provence",
@@ -219,23 +178,6 @@
    "price": 100,
    "tags": [],
    "description": "Bistro WU a le plaisir d’accueillir Chef Zhao Yao, révélé par l’émission culinaire chinoise Chef of China (« 一饭封神 ») et ancien sous-chef du restaurant Maison Ariber, pour deux soirées gastronomiques exceptionnelles.",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
-   "name": "Dj Schnake : all night long",
-   "start": "2026-12-19T22:30:00.000Z",
-   "end": "2026-12-20T03:30:00.000Z",
-   "venue": "Cabaret Aléatoire",
-   "city": "Marseille 3e Arrondissement",
-   "address": "41 rue Jobin, 13003, Marseille 3e Arrondissement",
-   "lat": 43.310187,
-   "lng": 5.390442,
-   "url": "http://www.cabaret-aleatoire.com/",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/196/185/43891140.jpg",
-   "price": 17.99,
-   "tags": [],
-   "description": "EXTRA invite DJ Schnake pour son premier all night long à Marseille, entre hard music, kicks ravageurs et énergie 100 % Chipiecore.",
    "popularite": null
   },
   {
@@ -253,6 +195,23 @@
    "price": null,
    "tags": [],
    "description": "Bal Electro-Trad organisé par Aix Balèti gratuit pour le monde étudiant, afin de faire découvrir les musiques et les danses trad au plus grand nombre au cœur du campus universitaire.",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "Soirée repas - Plat de résistance au 3C",
+   "start": "2026-12-20T19:00:00.000Z",
+   "end": "2026-12-20T22:00:00.000Z",
+   "venue": "Le 3C - Café Culturel Citoyen",
+   "city": "Aix-en-Provence",
+   "address": "23 Boulevard Carnot, 13100, Aix-en-Provence",
+   "lat": 43.52586,
+   "lng": 5.454787,
+   "url": "http://cafeculturelcitoyen.org/",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/43/11/19073835.png",
+   "price": null,
+   "tags": [],
+   "description": "Pour créer une ambiance de partage, de rencontre et de discussion, les bénévoles du 3C mettent la main à la pâte et préparent le plat principal. Pour construire la résistance solidaire, on commence par se retrouver.",
    "popularite": null
   },
   {
