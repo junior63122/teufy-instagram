@@ -1,6 +1,6 @@
 {
- "le": "2026-12-20T17:30:30.678Z",
- "total": 106,
+ "le": "2026-12-20T20:12:25.943Z",
+ "total": 110,
  "sans_image": [
   {
    "id": "oriental-fusion-paul-palmera-dj-et-live-show-2026-12-20",
@@ -19,6 +19,15 @@
    "ville": "Cannes",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/santa-s-house-party"
+  },
+  {
+   "id": "dj-set-nico-pac-2026-12-26",
+   "nom": "Dj Set - Nico Pac",
+   "jour": "2026-12-26",
+   "lieu": "Mama Shelter Nice",
+   "ville": "Nice",
+   "instagram": "mamashelternice",
+   "url": "https://shotgun.live/events/dj-set-nico-pac"
   },
   {
    "id": "astaa-2026-12-26",
@@ -48,6 +57,24 @@
    "url": "https://www.lesincompris.com/event/music-live-by-kevo-17/"
   },
   {
+   "id": "al-vince-a-perlone-2026-12-30",
+   "nom": "Al Vince à Perlone",
+   "jour": "2026-12-30",
+   "lieu": "Perlone",
+   "ville": "Nice",
+   "instagram": "perlone_nice",
+   "url": "https://ra.co/events/2056230"
+  },
+  {
+   "id": "reveillon-2026-fenua-food-2026-12-31",
+   "nom": "Réveillon 2026 – FENUA FOOD",
+   "jour": "2026-12-31",
+   "lieu": "FENUA FOOD By Te Aki",
+   "ville": "Toulon",
+   "instagram": "",
+   "url": "https://www.billetweb.fr/reveillon-20262"
+  },
+  {
    "id": "reveillon-du-nouvel-an-2026-12-31",
    "nom": "Réveillon du Nouvel An",
    "jour": "2026-12-31",
@@ -75,13 +102,13 @@
    "url": "https://shotgun.live/events/nouvel-an-halles-victoria"
   },
   {
-   "id": "new-year-s-eve-la-compil-hits-90s-2000s-2026-12-31",
-   "nom": "New Year's Eve : La Compil' Hits 90s 2000s",
+   "id": "soiree-du-reveillon-avec-repas-et-dj-kln-s-au-studio-87-2026-12-31",
+   "nom": "Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87",
    "jour": "2026-12-31",
-   "lieu": "Hyatt Regency Nice Palais de la Méditerranée",
-   "ville": "Nice",
-   "instagram": "frenchy_prod",
-   "url": "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice"
+   "lieu": "Salle Studio 87",
+   "ville": "Draguignan",
+   "instagram": "",
+   "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree"
   },
   {
    "id": "fabula-2026-12-31",
@@ -93,6 +120,33 @@
    "url": "https://shotgun.live/events/fabula"
   },
   {
+   "id": "new-year-s-eve-skeno-k-net-trakkass-2026-12-31",
+   "nom": "NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)",
+   "jour": "2026-12-31",
+   "lieu": "L'Antre",
+   "ville": "Nice",
+   "instagram": "lantretechno",
+   "url": "https://ra.co/events/2047807"
+  },
+  {
+   "id": "platurne-new-year-techno-blast-2026-12-31",
+   "nom": "Platurne – New Year Techno Blast",
+   "jour": "2026-12-31",
+   "lieu": "Gare Croisette",
+   "ville": "Cannes",
+   "instagram": "garecroisette",
+   "url": "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne"
+  },
+  {
+   "id": "2027-new-year-party-2026-12-31",
+   "nom": "2027 New Year Party",
+   "jour": "2026-12-31",
+   "lieu": "Bull-Dog Pub Pompei",
+   "ville": "Nice",
+   "instagram": "bulldogpompeipub",
+   "url": "https://www.instagram.com/p/DgfrwN_oLsy/"
+  },
+  {
    "id": "happy-new-year-2026-12-31",
    "nom": "Happy New Year",
    "jour": "2026-12-31",
@@ -100,6 +154,15 @@
    "ville": "Menton",
    "instagram": "",
    "url": "https://www.lesincompris.com/event/happy-new-year/"
+  },
+  {
+   "id": "elva-touch-new-year-s-eve-2026-12-31",
+   "nom": "Elva Touch – New Year’s Eve",
+   "jour": "2026-12-31",
+   "lieu": "Elva Club",
+   "ville": "Cannes",
+   "instagram": "elvacannes",
+   "url": "https://www.instagram.com/p/DhGK66riPqn/"
   },
   {
    "id": "the-last-dance-overdressed-31-12-26-2026-12-31",
@@ -134,7 +197,7 @@
    "jour": "2027-01-07",
    "lieu": "Zénith de Toulon",
    "ville": "Toulon",
-   "instagram": "",
+   "instagram": "zenithdetoulon",
    "url": "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145"
   },
   {
@@ -240,7 +303,7 @@
    "id": "ref-session-19-x-outcast-torino-2027-01-22",
    "nom": "REF Session #19 x Outcast Torino",
    "jour": "2027-01-22",
-   "lieu": "Frigo 16 – Le 109",
+   "lieu": "Frigo 16",
    "ville": "Nice",
    "instagram": "",
    "url": "https://ra.co/events/2034988"
