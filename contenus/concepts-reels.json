@@ -1,45 +1,5 @@
 [
   {
-    "id": "c-2026-11-15-yr0n6u",
-    "titre": "Le groupe WhatsApp du vendredi",
-    "format": "POV",
-    "accroche": "POV : le groupe WhatsApp un vendredi à 18 h",
-    "plans": [
-      {
-        "texte": "18 h : « bon, on sort où ce soir ? »",
-        "video": "phone group chat notifications night"
-      },
-      {
-        "texte": "Le premier : « Vieux-Nice comme d'hab ? »",
-        "video": "friends texting on phone city street"
-      },
-      {
-        "texte": "Le deuxième : « fin de mois, moi je passe »",
-        "video": "young man looking at empty wallet"
-      },
-      {
-        "texte": "La troisième envoie un vocal de 3 minutes",
-        "video": "woman recording voice message phone"
-      },
-      {
-        "texte": "23 h : 47 messages, toujours aucun plan",
-        "video": "phone screen scrolling messages dark room"
-      },
-      {
-        "texte": "1 h : tout le monde en pyjama sur le canap'",
-        "video": "friends on couch watching tv bored"
-      }
-    ],
-    "musique": "house groovy légère 120 bpm, coupée net au dernier plan",
-    "legende": "Chaque vendredi, le même film. 47 messages, trois vocaux, zéro décision. Ce week-end, quelqu'un tranche. Envoie ça au groupe et désigne le chef de soirée en commentaire.",
-    "cta": "Envoie ça au groupe qui ne décide jamais",
-    "inspire_de": "partiful, https://www.instagram.com/p/DfZ4QmknMPs/",
-    "pourquoi_viral": "Situation vécue par tous les groupes de potes, chute drôle, appel direct à l'envoi dans le groupe : le geste de partage est le sujet même du reel.",
-    "test_du_partage": "Au groupe « sorties du week-end », avec « c'est littéralement nous ».",
-    "statut": "propose",
-    "ajout": "2026-11-15"
-  },
-  {
     "id": "c-2026-11-15-frkni5",
     "titre": "Tu sais que t'es de la Côte quand…",
     "format": "classement",
@@ -3074,5 +3034,93 @@
     "test_du_partage": "Au pote qui t'a ramené à Sophia ou tenu ta veste, avec « merci, c'est toi »",
     "statut": "propose",
     "ajout": "2026-12-19"
+  },
+  {
+    "id": "c-2026-12-20-kkcjki",
+    "titre": "Ton signe décide ton 31 sur la Côte",
+    "format": "classement",
+    "accroche": "Ton signe décide ton 31. Cherche le tien.",
+    "plans": [
+      {
+        "texte": "Bélier : arrivé à 23 h, encore là au lever du jour",
+        "video": "friends arriving nightclub entrance night"
+      },
+      {
+        "texte": "Taureau : il sait déjà où manger à 4 h",
+        "video": "late night street food friends laughing"
+      },
+      {
+        "texte": "Gémeaux : trois soirées, trois villes, une seule nuit",
+        "video": "friends walking city night lights"
+      },
+      {
+        "texte": "Cancer : envoie « t'es rentré ? » à tout le groupe",
+        "video": "phone texting night club lights"
+      },
+      {
+        "texte": "Lion : au centre du dancefloor à minuit pile",
+        "video": "new year countdown crowd dancing confetti"
+      },
+      {
+        "texte": "Capricorne : son anniv' et le 31 la même semaine",
+        "video": "birthday friends party celebration night"
+      },
+      {
+        "texte": "Sagittaire : propose la plage à 7 h. Tout le monde suit.",
+        "video": "sunrise beach friends after party"
+      }
+    ],
+    "musique": "afro house énergique 122 bpm",
+    "legende": "On a demandé aux astres. Ils ont répondu : ton 31 est déjà écrit. Trouve ton signe, puis celui de ton pote, et dis-nous en com qui a le pire programme. Nice, Cannes, Monaco : les étoiles sortent aussi.",
+    "cta": "Envoie-le au pote dont le signe dit tout",
+    "inspire_de": "https://www.instagram.com/p/DhI51IpkZGW/",
+    "pourquoi_viral": "Chacun cherche son signe et celui de ses potes : réflexe d'envoi immédiat, commentaires pour contester.",
+    "test_du_partage": "À son pote Sagittaire : « c'est littéralement toi le 1er janvier ».",
+    "statut": "propose",
+    "ajout": "2026-12-20"
+  },
+  {
+    "id": "c-2026-12-20-6iw9vh",
+    "titre": "Le GPS de ta nuit du 31",
+    "format": "personnage",
+    "accroche": "Le GPS de ta nuit du 31, sans filtre",
+    "plans": [
+      {
+        "texte": "Dans 200 m, before chez Léa. Durée prévue : 1 h.",
+        "video": "friends apartment pre party laughing"
+      },
+      {
+        "texte": "Recalcul. Le before dure depuis 3 h.",
+        "video": "friends party apartment clock night"
+      },
+      {
+        "texte": "Prenez la Prom' direction le club. Vent de face.",
+        "video": "seaside promenade night wind walking"
+      },
+      {
+        "texte": "Vous êtes arrivé. La file aussi.",
+        "video": "nightclub queue night street"
+      },
+      {
+        "texte": "Minuit. Itinéraire bloqué : tout le monde se fait la bise.",
+        "video": "new year midnight crowd celebration"
+      },
+      {
+        "texte": "5 h. Plus de tram. À pied : 47 min.",
+        "video": "empty street dawn walking friends"
+      },
+      {
+        "texte": "Destination finale : la plage, 7 h 30.",
+        "video": "sunrise mediterranean beach friends"
+      }
+    ],
+    "musique": "house mélodique 124 bpm, montée progressive",
+    "legende": "Itinéraire prévu : before, club, retour à 3 h. Itinéraire réel : tu connais. Le GPS du 31 sur la Côte ne ment jamais. Tague celui qui fait toujours recalculer le groupe.",
+    "cta": "Envoie-le à celui qui fait recalculer tout le groupe le 31",
+    "inspire_de": "https://www.instagram.com/p/DhGVQyGhsnw/",
+    "pourquoi_viral": "Voix de GPS reconnue par tous, chaque plan est une situation vécue du 31, chute sur la plage locale.",
+    "test_du_partage": "Au groupe du 31 : « on sait tous qui c'est le before qui dure 3 h ».",
+    "statut": "propose",
+    "ajout": "2026-12-20"
   }
 ]

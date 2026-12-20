@@ -12424,7 +12424,7 @@
  "v2|ac2666e1ae5e": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-17T23:40:23.587Z",
+  "le": "2026-12-20T01:00:40.185Z",
   "nom": "JULIEN BRUNETAUD TRIO & MALO MAZURIE",
   "lu": {
    "titre": "",
@@ -12631,5 +12631,248 @@
    "lieu": ""
   },
   "commun": []
- }
+ },
+ "v2|a4a1f2d56f7a": {
+  "ok": true,
+  "le": "2026-12-20T01:00:42.414Z",
+  "nom": "Spray 2k27 · Jardins Suspendus & L'Aérosol",
+  "lu": {
+   "titre": "SPRAY 2K27",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "TEKI LATEX",
+    "VALENTINE GROOVE",
+    "SALE MIOCHE",
+    "CALI",
+    "LINA",
+    "RIDDLE"
+   ],
+   "lieu": "L'AÉROSOL"
+  },
+  "commun": [
+   "spray",
+   "2k27"
+  ]
+ },
+ "v2|cd05866239a7": {
+  "ok": true,
+  "le": "2026-12-20T01:00:53.928Z",
+  "nom": "The Hip Hop And Afrobeat New Year Eve 2027",
+  "lu": {
+   "titre": "THE BIGGEST HIP-HOP & AFROBEATS NEW YEAR'S EVE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "SOLUM - PONT ALEXANDRE III"
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|80904738871d": {
+  "ok": true,
+  "le": "2026-12-20T01:01:13.984Z",
+  "nom": "New Year's Eve 2027 Djoon Family",
+  "lu": {
+   "titre": "FAMILY NEW YEAR'S EVE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "SOFIA",
+    "GREG GAUTHIER",
+    "KAPELA",
+    "YOUNG PULSE",
+    "AFSHIN"
+   ],
+   "lieu": "djoon"
+  },
+  "commun": [
+   "family",
+   "year"
+  ]
+ },
+ "v2|6fc34215cee1": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-20T01:01:36.184Z",
+  "nom": "23:59 – NYE 12H MARATHON",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|e8ff7806609a": {
+  "ok": true,
+  "le": "2026-12-20T01:01:55.429Z",
+  "nom": "Caribbean Flavour 31/12",
+  "lu": {
+   "titre": "CARIBBEAN Flavour",
+   "dates": [
+    "2027-12-31"
+   ],
+   "artistes": [
+    "DJ LUCCS",
+    "SOUPA"
+   ],
+   "lieu": "ARENE CLUB"
+  },
+  "commun": [
+   "caribbean",
+   "flavour"
+  ]
+ },
+ "v2|a8d2f38bf6ee": {
+  "ok": true,
+  "le": "2026-12-20T01:02:15.749Z",
+  "nom": "La Boum du 31 au Makeda",
+  "lu": {
+   "titre": "LA BOUM Du 31 FROM 90' TO 2027",
+   "dates": [
+    "2027-12-31"
+   ],
+   "artistes": [
+    "BOINE",
+    "DJ LED-K",
+    "MAKEDA"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "boum",
+   "makeda"
+  ]
+ },
+ "v2|919dbed6261d": {
+  "ok": true,
+  "le": "2026-12-20T01:02:22.779Z",
+  "nom": "New Year's Eve - Casino Royale",
+  "lu": {
+   "titre": "CASINO ROYALE",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "SONIC"
+   ],
+   "lieu": "AZAR"
+  },
+  "commun": [
+   "casino",
+   "royale"
+  ]
+ },
+ "v2|776d1d6505b7": {
+  "ok": true,
+  "le": "2026-12-20T01:02:32.663Z",
+  "nom": "New Year's Eve 31/12 : The Last Dance",
+  "lu": {
+   "titre": "NEW YEAR'S EVE the last dance",
+   "dates": [],
+   "artistes": [
+    "LA MARIANNE"
+   ],
+   "lieu": "SIX CLUB"
+  },
+  "commun": [
+   "year",
+   "last",
+   "dance"
+  ]
+ },
+ "v2|41d6f4a22f50": {
+  "ok": true,
+  "le": "2026-12-20T01:03:23.973Z",
+  "nom": "New Year's Eve : The Crazy Masquerade Ball (Chicks Luv Us)",
+  "lu": {
+   "titre": "NEW YEAR'S EVE",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "CHICKS LUV US"
+   ],
+   "lieu": "Chez Pablo"
+  },
+  "commun": [
+   "year",
+   "chicks"
+  ]
+ },
+ "v2|5587c00247ad": {
+  "ok": true,
+  "le": "2026-12-20T01:03:30.457Z",
+  "nom": "After Nouvel An Morning Club W/ Zäk, Stevezz B2B Emm2vn.",
+  "lu": {
+   "titre": "MORNING CLUB",
+   "dates": [
+    "2027-01-01"
+   ],
+   "artistes": [
+    "YANIV",
+    "STEVEZZ",
+    "EMM2VN",
+    "ZÄK"
+   ],
+   "lieu": "38 RUE SAINT SAËNS 13001"
+  },
+  "commun": [
+   "morning",
+   "stevezz",
+   "emm2vn"
+  ]
+ },
+ "v2|7680ef2a16dd": {
+  "ok": true,
+  "le": "2026-12-20T01:03:36.995Z",
+  "nom": "Ice Cream – 3rd Edition (Black & Yellow)",
+  "lu": {
+   "titre": "ICE CREAM - BLACK & YELLOW EDITION",
+   "dates": [
+    "2027-01-06"
+   ],
+   "artistes": [
+    "KEVIN MCFLY",
+    "DJ SOON",
+    "HARLESSE",
+    "MONSIEUR MIEL"
+   ],
+   "lieu": "BELLINI"
+  },
+  "commun": [
+   "cream",
+   "black",
+   "yellow"
+  ]
+ },
+ "v2|56abbe261ae7": {
+  "ok": true,
+  "le": "2026-12-20T01:03:43.212Z",
+  "nom": "Boogie Nights #6 - Discobolos Invite",
+  "lu": {
+   "titre": "Boogie Nights",
+   "dates": [
+    "2026-01-08"
+   ],
+   "artistes": [
+    "Discobolos",
+    "Mathieu Sartous",
+    "Victor Mantel"
+   ],
+   "lieu": "MAKEDA"
+  },
+  "commun": [
+   "boogie",
+   "nights",
+   "discobolos"
+  ]
+ },
+ "og|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "",
+ "og-le|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "2026-12-20T01:03:43.582Z"
 }

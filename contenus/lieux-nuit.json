@@ -2254,22 +2254,19 @@
    ],
    "photo": "site/lieux/highclubnice-176.webp",
    "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · House · Pop",
-    "dress_code": "Selon les soirées : « casual » sur Xceed, tenue soignée conseillée (pas de tenue de sport ni short) selon les guides",
-    "horaires": "ven–sam 23h45–5h30",
-    "prix_verre": "",
-    "entree": "20–30 € selon les soirées (ex. Bal des Licornes, 10 nov. 2026)",
+    "le": "2026-12-20T00:55:03.136Z",
+    "styles": "Électro · Hip-Hop · Reggaeton · Généraliste",
+    "dress_code": "Tenue correcte et soignée exigée, vêtements de sport et de plage interdits.",
+    "horaires": "Ven–Sam · 0h–5h",
+    "prix_verre": "bière 10–12 € · cocktail 12–18 €",
+    "entree": "15–25 €",
     "age_min": "18 ans",
     "sources": [
-     "https://www.privateaser.com/lieu/46520-high-club",
-     "https://www.technoairlines.com/club/high-club-nice",
-     "https://www.rexby.com/TheTravelBunny/ttd/large-nightclub-with-multiple-rooms-on-the-seafront",
-     "https://www.pagesjaunes.fr/pros/07987572",
-     "https://cotedazurfrance.fr/offres/le-bal-des-licornes-au-high-nice-fr-6865772/",
-     "https://sandbeds.com/clubs/high-club-nice/"
-    ],
-    "relu": "verification 2026-11-13"
+     "https://www.highclub.fr",
+     "https://www.instagram.com/highclubnice",
+     "https://shotgun.live/organizers/high-club",
+     "https://xceed.me/fr/nice/club/high-club-club-nice"
+    ]
    },
    "insta": {
     "abonnes": 27366,
@@ -2369,7 +2366,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-20T00:55:37.934Z",
+    "le": "2026-12-20T01:08:08.629Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -2448,7 +2445,22 @@
    },
    "slug": "bocca-mar-nice",
    "score": 0.78125,
-   "photo": "site/lieux/boccamar-176.webp"
+   "photo": "site/lieux/boccamar-176.webp",
+   "details": {
+    "le": "2026-12-20T00:55:03.136Z",
+    "styles": "House · Afro House · Deep House · Disco House",
+    "dress_code": "Tenue correcte exigée (Smart Casual chic)",
+    "horaires": "Lun–Dim · 9h–0h30",
+    "prix_verre": "bière 5–9 € · cocktail 13–15 €",
+    "entree": "Entrée libre · 20–30 € lors des soirées DJ",
+    "age_min": "18 ans (en soirée)",
+    "sources": [
+     "https://www.boccamar.com",
+     "https://www.boccamar.com/menu",
+     "https://shotgun.live/venues/bocca-mar",
+     "https://www.explorenicecotedazur.com"
+    ]
+   }
   },
   {
    "nom": "Achill’s",
@@ -2695,22 +2707,19 @@
    "soirs": [],
    "photo": "site/lieux/baolicannes-176.webp",
    "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "",
-    "dress_code": "Tenue chic et élégante ; shorts, sandales, couvre-chefs et tenues de sport refusés",
-    "horaires": "lun–dim 20h–5h (1er mai–31 oct. 2026 ; hors saison selon l'affluence)",
-    "prix_verre": "",
-    "entree": "Gratuite (admission à la discrétion de la porte, réservation conseillée)",
+    "le": "2026-12-20T00:55:03.136Z",
+    "styles": "House · Deep House · Afro House · Tech House",
+    "dress_code": "Chic et élégant, vêtements de sport et shorts interdits",
+    "horaires": "Lun–Dim · 0h–5h (en saison)",
+    "prix_verre": "cocktail 20–25 €",
+    "entree": "Gratuit (accès sélectif, payant selon événements)",
     "age_min": "18 ans",
     "sources": [
-     "https://cotedazurfrance.fr/offres/baoli-cannes-cannes-fr-3466869/",
-     "https://cotedazurfrance.fr/offres/le-club-baoli-cannes-fr-3602769/",
-     "https://provence-alpes-cotedazur.com/en/offers/le-baoli-cannes-cannes-en-3466519",
-     "https://www.clubbable.com/fr-FR/Cannes/Baoli",
-     "https://www.technoairlines.com/club/baoli-cannes",
-     "https://news.yahoo.com/went-la-baoli-lavish-cannes-195817156.html"
-    ],
-    "relu": "verification 2026-11-13"
+     "https://baolicannes.com/contact/",
+     "https://baolicannes.com/le-club/",
+     "https://baolicannes.com/wp-content/uploads/2026/05/COCKTAIL-MENU.pdf",
+     "https://shotgun.live/venues/baoli-cannes"
+    ]
    },
    "insta": {
     "abonnes": 98674,
@@ -3095,7 +3104,21 @@
    "slug": "villa-djunah-gardens-et-beach-antibes",
    "score": 0,
    "photo": "site/lieux/villadjunah-176.webp",
-   "instagram_non_verifie": "villadjunah"
+   "details": {
+    "le": "2026-12-20T00:55:03.136Z",
+    "styles": "House · Deep House · Afro House · Tech House",
+    "dress_code": "Tenue correcte exigée (chic Riviera)",
+    "horaires": "Lun–Dim 10h–22h30 · Ven–Sam 18h–4h (en saison)",
+    "prix_verre": "bière 6 € · cocktail 11–16 €",
+    "entree": "Gratuit (15–20 € soirées spéciales)",
+    "age_min": "",
+    "sources": [
+     "https://villadjunah.com",
+     "https://villadjunah.com/events/",
+     "https://www.instagram.com/villadjunah",
+     "https://www.instagram.com/villadjunahbeach"
+    ]
+   }
   },
   {
    "nom": "O’Sullivans Mandelieu (By The Beach)",
@@ -3423,22 +3446,19 @@
    ],
    "photo": "site/lieux/jimmyzmc-176.webp",
    "details": {
-    "le": "2026-11-13T17:38:33.455Z",
-    "styles": "Électro · House · Rap · Disco",
-    "dress_code": "Chic et élégant (smart casual exigé, tenues de plage et de sport refusées)",
-    "horaires": "ven–sam 23h30–5h (mars–juin et sept.) · mer–sam dès 23h30 (juil.–août) · fermé oct.–fév. (sauf événements, ex. Nouvel An)",
-    "prix_verre": "à partir d'environ 30 € le verre ; tables à partir d'environ 300 €",
-    "entree": "Sur réservation ou guest-list",
+    "le": "2026-12-20T00:55:03.136Z",
+    "styles": "Électronique · Deep House · Hip-Hop · Disco",
+    "dress_code": "Tenue très élégante et chic exigée, tenue de sport et de plage refusées",
+    "horaires": "Mer–Sam · 23h30–6h (en saison)",
+    "prix_verre": "soft 12–18 € · bière 15–25 € · cocktail 20–35 €",
+    "entree": "20–65 € (150–350 € lors d'événements spéciaux)",
     "age_min": "18 ans",
     "sources": [
      "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
-     "https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/04/mcsbm-press-release-jimmyz-monte-carlo-2026-season.pdf",
-     "https://media-trade.visitmonaco.com/en/editorial-resources/press-releases/with-a-mix-of-electronic-music-rap-and-disco-nights-jimmy-z-monte-carlo-promises-an-even-more-festive-season-in-2026",
-     "https://www.montecarlosbm.com/fr/inspiration/lhistoire-du-jimmyz-monte-carlo",
-     "https://www.montecarlosbm.com/fr/agenda/nouvel-an-jimmyz-monte-carlo",
-     "https://sandbeds.com/clubs/jimmyz-monte-carlo/"
-    ],
-    "relu": "verification 2026-11-13"
+     "https://www.montecarlosbm.com/fr/bar-nightclub-monaco/jimmyz-monte-carlo",
+     "https://www.instagram.com/jimmyzmc/",
+     "https://www.sevenrooms.com/reservations/jimmyzmontecarlo"
+    ]
    },
    "insta": {
     "abonnes": 61775,

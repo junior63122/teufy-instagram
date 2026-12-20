@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:boogie-nights-6-discobolos-invite-2027-01-08@teufy
+DTSTAMP:20261220T010851Z
+DTSTART:20270108T213000Z
+DTEND:20270109T023000Z
+SUMMARY:Boogie Nights #6 - Discobolos Invite
+LOCATION:Le Makeda\, Marseille
+DESCRIPTION:Billets : https://shotgun.live/fr/events/boogie-nights-6-discob
+ olos-invite\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/boogie-nights-6-discobolos-invite
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Boogie Nights #6 - Discobolos Invite
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Boogie Nights #6 - Discobolos Invite
+END:VALARM
+END:VEVENT
+END:VCALENDAR

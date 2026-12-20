@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-boum-du-31-au-makeda-2026-12-31@teufy
+DTSTAMP:20261220T010851Z
+DTSTART:20261231T213000Z
+DTEND:20270101T023000Z
+SUMMARY:La Boum du 31 au Makeda
+LOCATION:Le Makeda\, Marseille
+DESCRIPTION:Hits des années 90-2000 et pluie de confettis pour le réveill
+ on au Makeda.\nBillets : https://shotgun.live/fr/events/la-boum-du-31\nVia
+  Teufy @teufy_official
+URL:https://shotgun.live/fr/events/la-boum-du-31
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : La Boum du 31 au Makeda
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : La Boum du 31 au Makeda
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ice-cream-3rd-edition-black-et-yellow-2027-01-06@teufy
+DTSTAMP:20261220T010851Z
+DTSTART:20270106T190000Z
+DTEND:20270107T010000Z
+SUMMARY:Ice Cream – 3rd Edition (Black & Yellow)
+LOCATION:Le Bellini\, Marseille
+DESCRIPTION:Billets : https://shotgun.live/fr/events/3-th-edition\nVia Teuf
+ y @teufy_official
+URL:https://shotgun.live/fr/events/3-th-edition
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Ice Cream – 3rd Edition (Black & Yellow)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Ice Cream – 3rd Edition (Black & Yellow)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
