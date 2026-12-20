@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31@
+ teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T190000Z
+DTEND:20270101T040000Z
+SUMMARY:Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sy
+ lvestre
+LOCATION:Twiga\, Monaco
+DESCRIPTION:Clubbing survolté\, show pyrotechnique et DJ sets jusqu'à 5h 
+ du matin au Twiga.\nInfos : https://twigaworld.com/montecarlo/\nVia Teufy 
+ @teufy_official
+URL:https://twigaworld.com/montecarlo/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Twiga Monte-Carlo – Soirées Clubbing & Réveillon d
+ e la Saint-Sylvestre
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Twiga Monte-Carlo – Soirées Clubbing & Réveillon
+  de la Saint-Sylvestre
+END:VALARM
+END:VEVENT
+END:VCALENDAR

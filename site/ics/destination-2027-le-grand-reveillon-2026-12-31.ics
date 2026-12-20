@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:destination-2027-le-grand-reveillon-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T183000Z
+DTEND:20261231T233000Z
+SUMMARY:Destination 2027 - Le grand réveillon
+LOCATION:Salle des fêtes de Tourrette-Levens
+DESCRIPTION:Billets : https://www.billetweb.fr/destination-2027-le-grand-re
+ veillon\nVia Teufy @teufy_official
+URL:https://www.billetweb.fr/destination-2027-le-grand-reveillon
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Destination 2027 - Le grand réveillon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Destination 2027 - Le grand réveillon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

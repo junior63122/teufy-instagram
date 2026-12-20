@@ -1,7 +1,16 @@
 {
- "le": "2026-12-20T11:17:49.484Z",
- "total": 60,
+ "le": "2026-12-20T12:00:26.226Z",
+ "total": 106,
  "sans_image": [
+  {
+   "id": "oriental-fusion-paul-palmera-dj-et-live-show-2026-12-20",
+   "nom": "Oriental Fusion - Paul Palmera - Dj & Live Show",
+   "jour": "2026-12-20",
+   "lieu": "Restaurant Circé",
+   "ville": "Beaulieu-sur-Mer",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-show"
+  },
   {
    "id": "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
@@ -12,15 +21,6 @@
    "url": "https://shotgun.live/fr/events/santa-s-house-party"
   },
   {
-   "id": "la-mescla-2026-12-26",
-   "nom": "La Mescla",
-   "jour": "2026-12-26",
-   "lieu": "Gare Maritime de Cannes",
-   "ville": "Cannes",
-   "instagram": "garecroisette",
-   "url": "https://www.instagram.com/p/DhKvw57GqhM/"
-  },
-  {
    "id": "astaa-2026-12-26",
    "nom": "Astaa",
    "jour": "2026-12-26",
@@ -28,6 +28,15 @@
    "ville": "Menton",
    "instagram": "",
    "url": "https://www.lesincompris.com/event/astaa-58/"
+  },
+  {
+   "id": "merry-switch-mas-devine-la-line-up-2026-12-26",
+   "nom": "Merry Switch'mas - Devine La Line Up",
+   "jour": "2026-12-26",
+   "lieu": "Switch Club",
+   "ville": "Roquebrune-sur-Argens",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place"
   },
   {
    "id": "music-live-by-kev-o-2026-12-29",
@@ -48,13 +57,40 @@
    "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
   },
   {
-   "id": "nouvel-an-ininterrompu-2026-12-31",
-   "nom": "Nouvel An ininterrompu",
+   "id": "f-cking-new-year-2026-12-31",
+   "nom": "F#cking New Year",
    "jour": "2026-12-31",
-   "lieu": "L'Antre",
+   "lieu": "Bar Pub le Cirque",
+   "ville": "Toulon",
+   "instagram": "",
+   "url": "https://shotgun.live/events/xxl-f-cking-new-year"
+  },
+  {
+   "id": "nouvel-an-aux-halles-victoria-2026-12-31",
+   "nom": "Nouvel An aux Halles Victoria",
+   "jour": "2026-12-31",
+   "lieu": "Halles Victoria",
+   "ville": "Hyères",
+   "instagram": "",
+   "url": "https://shotgun.live/events/nouvel-an-halles-victoria"
+  },
+  {
+   "id": "new-year-s-eve-la-compil-hits-90s-2000s-2026-12-31",
+   "nom": "New Year's Eve : La Compil' Hits 90s 2000s",
+   "jour": "2026-12-31",
+   "lieu": "Hyatt Regency Nice Palais de la Méditerranée",
    "ville": "Nice",
-   "instagram": "nightcore_musicoff",
-   "url": ""
+   "instagram": "frenchy_prod",
+   "url": "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice"
+  },
+  {
+   "id": "fabula-2026-12-31",
+   "nom": "Fābŭla",
+   "jour": "2026-12-31",
+   "lieu": "Fort Napoléon",
+   "ville": "La Seyne-sur-Mer",
+   "instagram": "",
+   "url": "https://shotgun.live/events/fabula"
   },
   {
    "id": "happy-new-year-2026-12-31",
@@ -64,6 +100,15 @@
    "ville": "Menton",
    "instagram": "",
    "url": "https://www.lesincompris.com/event/happy-new-year/"
+  },
+  {
+   "id": "the-last-dance-overdressed-31-12-26-2026-12-31",
+   "nom": "The Last Dance - Overdressed : 31.12.26",
+   "jour": "2026-12-31",
+   "lieu": "Inda House",
+   "ville": "Carqueiranne",
+   "instagram": "",
+   "url": "https://shotgun.live/events/the-last-dance-overdressed-31-12-26"
   },
   {
    "id": "keen-v-2027-01-01",
@@ -111,13 +156,13 @@
    "url": "https://nouvelle-vague.com/evenement/flavia-coelho/"
   },
   {
-   "id": "thursday-live-sessions-the-spitters-2027-01-14",
-   "nom": "Thursday Live Sessions : THE SPITTERS",
-   "jour": "2027-01-14",
-   "lieu": "Grimaldi Forum",
-   "ville": "Monaco",
+   "id": "anl-b2b-disrupt-tchai-2027-01-10",
+   "nom": "Anl B2B Disrupt Tchaï",
+   "jour": "2027-01-10",
+   "lieu": "Spot Antibes",
+   "ville": "Antibes",
    "instagram": "",
-   "url": "https://nouvelle-vague.com/evenement/thursday-live-sessions-the-spitters/"
+   "url": "https://shotgun.live/events/anl-b2b-disrupt-tchai"
   },
   {
    "id": "de-prague-aux-balkans-2027-01-15",
@@ -129,13 +174,22 @@
    "url": "https://nouvelle-vague.com/evenement/de-prague-aux-balkans/"
   },
   {
-   "id": "club-vivy-x-la-treille-x-le-dix-huit-2027-01-16",
-   "nom": "Club Vivy x La Treille x Le Dix Huit",
+   "id": "coachellito-et-le-blanchon-1600-w-soubeiran-auron-2027-01-16",
+   "nom": "Coachellito & Le Blanchon 1600 w/ Soubeiran - Auron",
+   "jour": "2027-01-16",
+   "lieu": "Le Blanchon",
+   "ville": "Auron",
+   "instagram": "",
+   "url": ""
+  },
+  {
+   "id": "le-dix-huit-x-club-vivy-x-la-treille-2027-01-16",
+   "nom": "Le DIX Huit X Club Vivy X La Treille",
    "jour": "2027-01-16",
    "lieu": "Le Dix Huit",
    "ville": "Nice",
    "instagram": "ledixhuit_nice",
-   "url": "https://www.instagram.com/reel/Dg-e89fgnXi/"
+   "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
   },
   {
    "id": "bertrand-belin-2027-01-16",
@@ -183,6 +237,15 @@
    "url": "https://nouvelle-vague.com/evenement/julien-brunetaud-trio-malo-mazurie/"
   },
   {
+   "id": "ref-session-19-x-outcast-torino-2027-01-22",
+   "nom": "REF Session #19 x Outcast Torino",
+   "jour": "2027-01-22",
+   "lieu": "Frigo 16 – Le 109",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://ra.co/events/2034988"
+  },
+  {
    "id": "le-journal-d-anne-frank-2027-01-23",
    "nom": "« Le Journal d’Anne Frank »",
    "jour": "2027-01-23",
@@ -201,13 +264,22 @@
    "url": "https://nouvelle-vague.com/evenement/ghibli-fantasy/"
   },
   {
-   "id": "blakeys-birthday-w-so-juice-2027-01-23",
-   "nom": "Blakeys Birthday w/ SO JUICE",
+   "id": "electric-pyramid-2027-01-23",
+   "nom": "Electric Pyramid",
    "jour": "2027-01-23",
-   "lieu": "Switch.place",
-   "ville": "Nice",
-   "instagram": "prostcrastination",
-   "url": "https://shotgun.live/events/blakeys-invits-so-juice-prost-zep"
+   "lieu": "Le Live – Zénith de Toulon",
+   "ville": "Toulon",
+   "instagram": "zenithdetoulon",
+   "url": "https://zenith-toulon.com/evenement/electric-pyramid/"
+  },
+  {
+   "id": "blakeys-invits-so-juice-prost-zep-2027-01-23",
+   "nom": "Blakeys Invits : So Juice, Prost, Zep.",
+   "jour": "2027-01-23",
+   "lieu": "Switch Club",
+   "ville": "Roquebrune-sur-Argens",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep"
   }
  ]
 }

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:santa-s-house-party-sud-spicious-x-glass-club-2026-12-21@teufy
-DTSTAMP:20261220T112019Z
+DTSTAMP:20261220T120742Z
 DTSTART:20261221T220000Z
 DTEND:20261222T030000Z
 SUMMARY:Santa's House Party — Sud'Spicious X Glass Club
@@ -24,6 +24,41 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : Santa's House Party — Sud'Spicious X Glass Club
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mansory-muzik-tech-house-techno-2026-12-27@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261227T040000Z
+DTEND:20261227T073000Z
+SUMMARY:MANSORY MUZIK - Tech-House / Techno
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Prolonge ton samedi soir avec un after tech house et techno au 
+ cœur du Vieux Nice.\nFiche et billets : https://teufyparty.com/soiree/man
+ sory-muzik-tech-house-techno-2026-12-27/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/mansory-muzik-tech-house-techno-2026-12-2
+ 7/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : MANSORY MUZIK - Tech-House / Techno
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-fast-pass-high-club-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T220000Z
+DTEND:20270101T050000Z
+SUMMARY:NEW YEAR FAST PASS HIGH CLUB
+LOCATION:High Club\, Nice
+DESCRIPTION:Passe le Nouvel An sur la Promenade des Anglais avec deux salle
+ s et pass.\nFiche et billets : https://teufyparty.com/soiree/new-year-fast
+ -pass-high-club-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/new-year-fast-pass-high-club-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : NEW YEAR FAST PASS HIGH CLUB
 END:VALARM
 END:VEVENT
 END:VCALENDAR

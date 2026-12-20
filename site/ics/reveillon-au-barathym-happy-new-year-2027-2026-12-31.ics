@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-au-barathym-happy-new-year-2027-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Réveillon au Barathym - Happy New Year 2027
+LOCATION:Le Barathym\, Toulon
+DESCRIPTION:Passe le réveillon 2027 au Mourillon avec DJ Mojito aux platin
+ es et entrée gratuite.\nInfos : https://www.instagram.com/p/DhIuUHuIgAz/\
+ nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhIuUHuIgAz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Réveillon au Barathym - Happy New Year 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Réveillon au Barathym - Happy New Year 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

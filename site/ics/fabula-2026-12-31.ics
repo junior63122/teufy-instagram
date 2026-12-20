@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fabula-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:Fābŭla
+LOCATION:Fort Napoléon\, La Seyne-sur-Mer
+DESCRIPTION:Réveillon scénographié dans les salles voûtées d'un monume
+ nt historique.\nBillets : https://shotgun.live/events/fabula\nVia Teufy @t
+ eufy_official
+URL:https://shotgun.live/events/fabula
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Fābŭla
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Fābŭla
+END:VALARM
+END:VEVENT
+END:VCALENDAR

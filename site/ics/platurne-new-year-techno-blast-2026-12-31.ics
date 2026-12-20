@@ -4,14 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:platurne-new-year-techno-blast-2026-12-31@teufy
-DTSTAMP:20261220T112019Z
+DTSTAMP:20261220T120742Z
 DTSTART:20261231T200000Z
 DTEND:20270101T030000Z
 SUMMARY:Platurne – New Year Techno Blast
-LOCATION:Gare Maritime de Cannes
-DESCRIPTION:Nouvel An 2027 en techno pure à la Gare Maritime de Cannes.\nI
- nfos : https://www.instagram.com/p/DhKvw57GqhM/\nVia Teufy @teufy_official
-URL:https://www.instagram.com/p/DhKvw57GqhM/
+LOCATION:Gare Croisette\, Cannes
+DESCRIPTION:Carte blanche techno sans concession pour le réveillon face au
+  Vieux-Port.\nBillets : https://shotgun.live/events/nouvel-an-a-gare-crois
+ ette-by-platurne\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

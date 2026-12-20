@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:maat-club-new-year-s-eve-after-celebration-2027-01-01@teufy
+DTSTAMP:20261220T120742Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Maat Club New Year's Eve After Celebration
+LOCATION:Maat Club\, Nice
+DESCRIPTION:Billets : https://shotgun.live/events/maat-club-new-year-s-eve-
+ after-celebration\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/maat-club-new-year-s-eve-after-celebration
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Maat Club New Year's Eve After Celebration
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Maat Club New Year's Eve After Celebration
+END:VALARM
+END:VEVENT
+END:VCALENDAR

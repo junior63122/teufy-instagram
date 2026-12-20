@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:glass-club-new-year-s-eve-2027-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T210000Z
+DTEND:20270101T060000Z
+SUMMARY:Glass Club / New Year's Eve 2027
+LOCATION:Glass Club Cannes
+DESCRIPTION:Billets : https://shotgun.live/events/nye-see-you-in-2027-ambre
+ -ballester-b2b-ugo-puccinelli\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/nye-see-you-in-2027-ambre-ballester-b2b-ugo
+ -puccinelli
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Glass Club / New Year's Eve 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Glass Club / New Year's Eve 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -7,4 +7,21 @@ X-WR-CALNAME:Teufy · Latino · Reggaeton
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:new-year-fast-pass-high-club-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T220000Z
+DTEND:20270101T050000Z
+SUMMARY:NEW YEAR FAST PASS HIGH CLUB
+LOCATION:High Club\, Nice
+DESCRIPTION:Passe le Nouvel An sur la Promenade des Anglais avec deux salle
+ s et pass.\nFiche et billets : https://teufyparty.com/soiree/new-year-fast
+ -pass-high-club-2026-12-31/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/new-year-fast-pass-high-club-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : NEW YEAR FAST PASS HIGH CLUB
+END:VALARM
+END:VEVENT
 END:VCALENDAR

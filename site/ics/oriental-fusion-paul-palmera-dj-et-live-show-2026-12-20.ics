@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:oriental-fusion-paul-palmera-dj-et-live-show-2026-12-20@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261220T183000Z
+DTEND:20261220T233000Z
+SUMMARY:Oriental Fusion - Paul Palmera - Dj & Live Show
+LOCATION:Restaurant Circé\, Beaulieu-sur-Mer
+DESCRIPTION:Billets : https://shotgun.live/fr/events/oriental-fusion-paul-p
+ almera-dj-live-show\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-sho
+ w
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Oriental Fusion - Paul Palmera - Dj & Live Show
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Oriental Fusion - Paul Palmera - Dj & Live Show
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-nouvel-an-des-frenchy-au-stade-allianz-riviera-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T183000Z
+DTEND:20270101T010000Z
+SUMMARY:Le Nouvel An des Frenchy au Stade Allianz Riviera
+LOCATION:Salons VIP du Stade Allianz Riviera\, Nice
+DESCRIPTION:Passe le réveillon dans les salons VIP de l'Allianz Riviera fa
+ ce au terrain.\nBillets : https://my.weezevent.com/le-nouvel-an-des-french
+ y-a-lallianz-riviera-nice\nVia Teufy @teufy_official
+URL:https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-ni
+ ce
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Le Nouvel An des Frenchy au Stade Allianz Riviera
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Le Nouvel An des Frenchy au Stade Allianz Riviera
+END:VALARM
+END:VEVENT
+END:VCALENDAR

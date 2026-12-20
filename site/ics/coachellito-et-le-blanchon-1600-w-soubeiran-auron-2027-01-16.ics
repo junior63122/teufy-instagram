@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:coachellito-et-le-blanchon-1600-w-soubeiran-auron-2027-01-16@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20270116T133000Z
+DTEND:20270116T183000Z
+SUMMARY:Coachellito & Le Blanchon 1600 w/ Soubeiran - Auron
+LOCATION:Le Blanchon\, Auron
+DESCRIPTION:Via Teufy @teufy_official
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Coachellito & Le Blanchon 1600 w/ Soubeiran - Auron
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Coachellito & Le Blanchon 1600 w/ Soubeiran - Auron
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mad-new-year-2k27-opening-x-new-year-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T210000Z
+DTEND:20270101T040000Z
+SUMMARY:Mad - New Year 2k27 (Opening x New Year)
+LOCATION:K27\, Six-Fours-les-Plages
+DESCRIPTION:Réouverture du K27 pour le Nouvel An avec le collectif MAD.\nB
+ illets : https://shotgun.live/events/mad-new-year-2k27\nVia Teufy @teufy_o
+ fficial
+URL:https://shotgun.live/events/mad-new-year-2k27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Mad - New Year 2k27 (Opening x New Year)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Mad - New Year 2k27 (Opening x New Year)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:local-presente-phase-2027-01-16@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20270116T210000Z
+DTEND:20270117T030000Z
+SUMMARY:Local Présente Phase
+LOCATION:Lieu secret\, Saint-Maximin-la-Sainte-Baume
+DESCRIPTION:Billets : https://shotgun.live/fr/events/local-presente-phase\n
+ Via Teufy @teufy_official
+URL:https://shotgun.live/fr/events/local-presente-phase
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Local Présente Phase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Local Présente Phase
+END:VALARM
+END:VEVENT
+END:VCALENDAR

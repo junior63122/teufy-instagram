@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-years-eve-gatsby-edition-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T223000Z
+DTEND:20270101T033000Z
+SUMMARY:New Years Eve – Gatsby Edition
+LOCATION:OMA\, Nice
+DESCRIPTION:Billets : https://shotgun.live/events/new-years-eve-gatsby-edit
+ ion-oma-club-31-12\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/new-years-eve-gatsby-edition-oma-club-31-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : New Years Eve – Gatsby Edition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : New Years Eve – Gatsby Edition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

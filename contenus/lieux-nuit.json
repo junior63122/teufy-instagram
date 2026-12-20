@@ -10,21 +10,21 @@
    "site": "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo",
    "description": "Club ouvert depuis 50 ans, DJ internationaux et soirées à thème, ambiance luxueuse et sélecte avec vue sur la mer.",
    "soirees": [
-    "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
+    "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
+     "id": "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
+     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An"
     }
    ],
    "soirs": [
     [
      "2026-12-31",
-     "22:00",
-     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "Cerrone X Jimmy'Z MC - New Year's Eve"
+     "23:00",
+     "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
+     "Le Jimmy'z Monte-Carlo fête le Nouvel An"
     ]
    ],
    "instagram_non_verifie": "jimmyz_monaco",
@@ -152,10 +152,24 @@
    "instagram": "",
    "site": "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo",
    "description": "",
-   "soirees": [],
+   "soirees": [
+    "diego-co-all-night-long-2026-12-26"
+   ],
    "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "prochaines": [
+    {
+     "id": "diego-co-all-night-long-2026-12-26",
+     "nom": "Diego (CO) - All Night Long"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-26",
+     "18:00",
+     "diego-co-all-night-long-2026-12-26",
+     "Diego (CO) - All Night Long"
+    ]
+   ],
    "instagram_non_verifie": "gustave_hotelhermitage",
    "insta": null,
    "slug": "gustave-monaco",
@@ -184,10 +198,24 @@
    "instagram": "",
    "site": "",
    "description": "",
-   "soirees": [],
+   "soirees": [
+    "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31"
+   ],
    "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "prochaines": [
+    {
+     "id": "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31",
+     "nom": "Nouvel An au Buddha-Bar Monte-Carlo"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-31",
+     "20:00",
+     "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31",
+     "Nouvel An au Buddha-Bar Monte-Carlo"
+    ]
+   ],
    "instagram_non_verifie": "buddhabar_monaco",
    "insta": null,
    "slug": "buddha-bar-monte-carlo-monaco",
@@ -1326,6 +1354,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1333,6 +1366,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2265,14 +2299,18 @@
    "lat": 43.6939661,
    "lng": 7.2559313,
    "soirees": [
-    "nouvel-an-2027-2026-12-31",
+    "new-year-fast-pass-high-club-2026-12-31",
     "le-crime-tickets-high-club-2027-01-02"
    ],
-   "stylesSoirees": [],
+   "stylesSoirees": [
+    "house",
+    "latino",
+    "rap"
+   ],
    "prochaines": [
     {
-     "id": "nouvel-an-2027-2026-12-31",
-     "nom": "Nouvel An 2027"
+     "id": "new-year-fast-pass-high-club-2026-12-31",
+     "nom": "NEW YEAR FAST PASS HIGH CLUB"
     },
     {
      "id": "le-crime-tickets-high-club-2027-01-02",
@@ -2283,8 +2321,8 @@
     [
      "2026-12-31",
      "23:00",
-     "nouvel-an-2027-2026-12-31",
-     "Nouvel An 2027"
+     "new-year-fast-pass-high-club-2026-12-31",
+     "NEW YEAR FAST PASS HIGH CLUB"
     ],
     [
      "2027-01-02",
@@ -2407,7 +2445,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-20T11:18:58.793Z",
+    "le": "2026-12-20T12:03:39.475Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -2909,6 +2947,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -2916,6 +2959,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3200,21 +3244,21 @@
    "site": "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/",
    "description": "Pub irlandais festif face au château avec retransmissions sportives et DJ sets clubbing en fin de semaine.",
    "soirees": [
-    "new-year-s-eve-mission-2027-unlocked-le-grand-reveillon-2026-12-31"
+    "new-year-s-eve-le-grand-reveillon-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "new-year-s-eve-mission-2027-unlocked-le-grand-reveillon-2026-12-31",
-     "nom": "NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON"
+     "id": "new-year-s-eve-le-grand-reveillon-2026-12-31",
+     "nom": "New Year's Eve : Le Grand Réveillon"
     }
    ],
    "soirs": [
     [
      "2026-12-31",
-     "19:30",
-     "new-year-s-eve-mission-2027-unlocked-le-grand-reveillon-2026-12-31",
-     "NEW YEAR’S EVE: MISSION 2027 UNLOCKED – LE GRAND RÉVEILLON"
+     "17:00",
+     "new-year-s-eve-le-grand-reveillon-2026-12-31",
+     "New Year's Eve : Le Grand Réveillon"
     ]
    ],
    "photo": "site/lieux/osullivans_mandelieu-176.webp",
@@ -3276,6 +3320,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3283,6 +3332,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3528,21 +3578,21 @@
    },
    "typeEquipe": true,
    "soirees": [
-    "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31"
+    "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "nom": "Cerrone X Jimmy'Z MC - New Year's Eve"
+     "id": "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
+     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An"
     }
    ],
    "soirs": [
     [
      "2026-12-31",
-     "22:00",
-     "cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31",
-     "Cerrone X Jimmy'Z MC - New Year's Eve"
+     "23:00",
+     "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
+     "Le Jimmy'z Monte-Carlo fête le Nouvel An"
     ]
    ],
    "photo": "site/lieux/jimmyzmc-176.webp",
@@ -3609,6 +3659,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3616,6 +3671,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -3635,16 +3691,34 @@
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
    "soirees": [
-    "new-year-s-eve-twiga-monte-carlo-2026-12-31"
+    "chalet-des-oublies-x-act-i-2026-12-20",
+    "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "new-year-s-eve-twiga-monte-carlo-2026-12-31",
-     "nom": "New Year’s Eve · Twiga Monte-Carlo"
+     "id": "chalet-des-oublies-x-act-i-2026-12-20",
+     "nom": "Chalet Des Oubliés X Act I"
+    },
+    {
+     "id": "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
+     "nom": "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre"
     }
    ],
-   "soirs": [],
+   "soirs": [
+    [
+     "2026-12-20",
+     "16:00",
+     "chalet-des-oublies-x-act-i-2026-12-20",
+     "Chalet Des Oubliés X Act I"
+    ],
+    [
+     "2026-12-31",
+     "20:00",
+     "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
+     "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre"
+    ]
+   ],
    "photo": "site/lieux/twigamontecarlo-176.webp",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
@@ -3679,10 +3753,24 @@
    "site": "https://amazonicorestaurant.com/monaco/",
    "description": "Restaurant-bar festif au thème amazonien installé sur le toit du Café de Paris, place du Casino, avec DJ résident ou invité aux sonorités électro-tropicales (électro et rythmes latino-américains).",
    "saison": true,
-   "soirees": [],
+   "soirees": [
+    "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31"
+   ],
    "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "prochaines": [
+    {
+     "id": "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31",
+     "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-31",
+     "20:00",
+     "tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31",
+     "Tropicalia Amazónico – Réveillon du Nouvel An 2027"
+    ]
+   ],
    "instagram_non_verifie": "amazonicomontecarlo",
    "details": {
     "le": "2026-11-13T17:38:33.455Z",
@@ -4270,6 +4358,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4277,6 +4370,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

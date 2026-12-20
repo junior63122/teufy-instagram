@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:blakeys-invits-so-juice-prost-zep-2027-01-23@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20270123T223000Z
+DTEND:20270124T043000Z
+SUMMARY:Blakeys Invits : So Juice\, Prost\, Zep.
+LOCATION:Switch Club\, Roquebrune-sur-Argens
+DESCRIPTION:Billets : https://shotgun.live/fr/events/blakeys-invits-so-juic
+ e-prost-zep\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Blakeys Invits : So Juice\, Prost\, Zep.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Blakeys Invits : So Juice\, Prost\, Zep.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-2026-fenua-food-2026-12-31@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T160000Z
+DTEND:20261231T210000Z
+SUMMARY:Réveillon 2026 – FENUA FOOD
+LOCATION:FENUA FOOD By Te Aki\, Toulon
+DESCRIPTION:Réveillon bringue polynésienne sur le port de Toulon avec liv
+ e et danseurs.\nBillets : https://www.billetweb.fr/reveillon-20262\nVia Te
+ ufy @teufy_official
+URL:https://www.billetweb.fr/reveillon-20262
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Réveillon 2026 – FENUA FOOD
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Réveillon 2026 – FENUA FOOD
+END:VALARM
+END:VEVENT
+END:VCALENDAR

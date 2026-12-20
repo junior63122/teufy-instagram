@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-nouvelle-annee-au-casino-de-monte-carlo-et-midnight-show-2026-12-31@
+ teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261231T170000Z
+DTEND:20261231T220000Z
+SUMMARY:La nouvelle année au Casino de Monte-Carlo & Midnight Show
+LOCATION:Place du Casino & Casino de Monte-Carlo\, Monaco
+DESCRIPTION:Décompte géant Midnight Show sur la Place du Casino avec DJ s
+ ets et danseuses.\nInfos : https://www.montecarlosbm.com/fr/agenda/la-nouv
+ elle-annee-se-fete-au-casino-de-monte-carlo\nVia Teufy @teufy_official
+URL:https://www.montecarlosbm.com/fr/agenda/la-nouvelle-annee-se-fete-au-ca
+ sino-de-monte-carlo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : La nouvelle année au Casino de Monte-Carlo & Midnight
+  Show
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : La nouvelle année au Casino de Monte-Carlo & Midnig
+ ht Show
+END:VALARM
+END:VEVENT
+END:VCALENDAR

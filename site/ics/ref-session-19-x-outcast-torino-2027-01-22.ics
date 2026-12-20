@@ -4,23 +4,24 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ref-session-19-x-outcast-torino-2027-01-22@teufy
-DTSTAMP:20261220T112019Z
+DTSTAMP:20261220T120742Z
 DTSTART:20270122T190000Z
 DTEND:20270123T030000Z
-SUMMARY:REF SESSION #19 x OUTCAST TORINO
-LOCATION:Frigo 16\, Nice
-DESCRIPTION:Infos : https://www.instagram.com/p/Dgxv5l9DZQZ/\nVia Teufy @te
- ufy_official
-URL:https://www.instagram.com/p/Dgxv5l9DZQZ/
+SUMMARY:REF Session #19 x Outcast Torino
+LOCATION:Frigo 16 – Le 109\, Nice
+DESCRIPTION:Alexia Glensy et le crew Outcast Torino jouent au Frigo 16 au F
+ rigo 16 à Nice.\nBillets : https://ra.co/events/2034988\nVia Teufy @teufy
+ _official
+URL:https://ra.co/events/2034988
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : REF SESSION #19 x OUTCAST TORINO
+DESCRIPTION:Demain : REF Session #19 x Outcast Torino
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : REF SESSION #19 x OUTCAST TORINO
+DESCRIPTION:Dans 2 h : REF Session #19 x Outcast Torino
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:chalet-des-oublies-x-act-i-2026-12-20@teufy
+DTSTAMP:20261220T120742Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:Chalet Des Oubliés X Act I
+LOCATION:Twiga\, Monaco
+DESCRIPTION:Ambiance station de ski et fête rétro au Twiga pour une day p
+ arty gratuite.\nBillets : https://shotgun.live/events/chalet-des-oublies-x
+ -act-i\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/chalet-des-oublies-x-act-i
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Chalet Des Oubliés X Act I
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Chalet Des Oubliés X Act I
+END:VALARM
+END:VEVENT
+END:VCALENDAR
