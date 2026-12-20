@@ -81,13 +81,17 @@ test("détection du programme par le texte : vraies affiches de soirée jamais p
   assert.equal(texteDeProgramme('Roots Reggae Vibes\nau programme : Marcus Davidson et Wax Digga'), false);
   assert.equal(texteDeProgramme('WEEK/2\njeu.10/BEFORE\nven.11/BEFORE\nsam.12/AFTER\ndim.13/AFTER'), true);
   assert.equal(texteDeProgramme(''), false);
+  // 20/12/2026 : programme annoncé pour plus tard sur l'affiche d'une seule soirée (Area Tahiti Eve, 31/12) ; un vrai programme reste reconnu.
+  assert.equal(texteDeProgramme('JEUDI 31 DECEMBRE 2026\nAREA TAHITI EVE\nRestez connectés : Le programme et les détails arrivent lundi matin.'), false);
+  assert.equal(texteDeProgramme('Le programme sera dévoilé bientôt'), false);
+  assert.equal(texteDeProgramme('PROGRAMME DE DÉCEMBRE\n12 Nightcore\n19 Wado'), true);
   // Toutes les lectures en cache : aucune affiche d'une seule soirée ne passe pour un programme (plafond fixé).
   const lues = JSON.parse(lire('contenus/affiches-dates-lues.json'));
   // Les couvertures de la série « prog / DJS / BEFORE & AFTER » de L'Antre (une par date, même en-tête de programme mensuel, comme
   // a0aa55533fed ci-dessus) sont des programmes voulus : le robot en ajoute à chaque nouvelle date (57a270f68d38 le 09/12/2026).
   const serieAntre = (v) => /DJS\s*\/\s*BEFORE\s*&\s*AFTER/i.test(v); // « prog » est parfois mal lu (« )26 »)
   const progs = Object.entries(lues).filter(([, v]) => typeof v === 'string' && texteDeProgramme(v) && !serieAntre(v)).map(([k]) => k.split('|')[0]);
-  for (const f of progs) assert.ok(['e58f9f3b571c.jpg', '985fa1d8f565.jpg', 'a0aa55533fed.jpg', 'b7f9e0bbbdc3.jpg', '130948a12e76.jpg' /* 2e copie du programme Gare Croisette 10 → 13 décembre, vérifiée à l'œil le 10/12 */, '7489ec563d5e.jpg' /* programme Gare Croisette 17 → 20 décembre, vérifié à l'œil le 15/12 */].includes(f), `programme inattendu : ${f}`);
+  for (const f of progs) assert.ok(['e58f9f3b571c.jpg', '985fa1d8f565.jpg', 'a0aa55533fed.jpg', 'b7f9e0bbbdc3.jpg', '130948a12e76.jpg' /* 2e copie du programme Gare Croisette 10 → 13 décembre, vérifiée à l'œil le 10/12 */, '7489ec563d5e.jpg' /* programme Gare Croisette 17 → 20 décembre, vérifié à l'œil le 15/12 */, 'c3daa1351dbc.jpg' /* programme Gare Croisette 26 décembre → 2 janvier, vérifié à l'œil le 20/12 */].includes(f), `programme inattendu : ${f}`);
   assert.equal(serieAntre('Roots Reggae Vibes\nau programme : Marcus Davidson'), false); // une vraie affiche ne passe pas pour la série
 });
 

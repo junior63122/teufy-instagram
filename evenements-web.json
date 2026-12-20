@@ -69,8 +69,8 @@
       "accroche": "Prolonge ton samedi soir avec un after tech house et techno au cœur du Vieux Nice.",
       "instagram": [
         "lantretechno",
-        "lantre_nice",
-        "mansory.muzik"
+        "mansory.muzik",
+        "lantre_nice"
       ],
       "offres": [
         {
@@ -102,7 +102,8 @@
       "offres_verifiees": [
         "https://ra.co/events/2047806",
         "https://shotgun.live/fr/events/mansory-muzik-tech-house-techno"
-      ]
+      ],
+      "age_min": 18
     },
     {
       "source": "web",
@@ -157,17 +158,22 @@
       "price": 5,
       "tags": [
         "techno",
-        "tribe"
+        "tribe",
+        "house",
+        "Techno",
+        "Tribe",
+        "Mental",
+        "mental",
+        "New Year"
       ],
-      "description": "L'Antre te propose une formule complète pour fêter le passage en 2027 avec un Before de 21h00 à 02h30 puis un After de 05h00 à 09h00. Skeno venu tout droit d'Italie partage les platines avec DJ K-NET du crew Trakkass pour envoyer du son techno mental et des rythmes tribe hypnotiques. Compte 5 euros pour le Before et 10 euros pour l'After avec vestiaire et shot compris, le plan le plus accessible du 31.",
+      "description": "Le 31 décembre, L’Antre reste ouvert toute la nuit pour accueillir 2027 sur un dancefloor chargé de techno tribe et mentale. Au programme, SKENO, fondateur du Teknical Punch Crew, et le résident K‑NET, co‑fondateur de Trakkass, qui font vibrer le club de 21 h jusqu’au lever du jour. Le lieu, climatisé et équipé d’un sound system puissant, promet une ambiance immersive jusqu’à 9 h du matin. Entrée gratuite, mais prépare‑toi à danser jusqu’à l’aube dans le Vieux‑Nice. Dress code libre, ambiance résolument underground.",
       "public_cible": 0.9,
       "confiance": 0.95,
-      "buzz": 0.7,
+      "buzz": 0.8,
       "buzz_raison": "Réveillon du Nouvel An en deux sessions à prix très bas dans le Vieux Nice.",
       "accroche": "Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After.",
       "instagram": [
         "lantretechno",
-        "lantre_nice",
         "trakkass"
       ],
       "offres": [
@@ -185,7 +191,8 @@
       "sources_sites": [
         "Resident Advisor",
         "teupparty.com",
-        "Shotgun"
+        "Shotgun",
+        "lantre.com"
       ],
       "styles_web": true,
       "billetterie_cherchee": true,
@@ -194,6 +201,10 @@
       "lien_verifie": "https://ra.co/events/2047807",
       "offres_verifiees": [
         "https://shotgun.live/fr/events"
+      ],
+      "via_veille": true,
+      "images_autres": [
+        "https://www.lantre.com/soiree/31-12-2026"
       ]
     },
     {
@@ -500,7 +511,7 @@
       "address": "",
       "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
       "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
-      "price": 0,
+      "price": null,
       "tags": [
         "house",
         "open format",
@@ -508,7 +519,7 @@
         "électro",
         "DJ set"
       ],
-      "description": "Rendez-vous sur le Quai Charles de Gaulle pour une soirée festive au cœur du village de Noël de Bandol. Au programme : DJ sets avec 3 espaces et 3 ambiances musicales différentes de 18h à 23h. L'événement se déroule en plein air sur le port et l'accès est entièrement libre et gratuit. C'est l'occasion idéale pour te chauffer en début de soirée avec tes potes au bord de l'eau.",
+      "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
       "public_cible": 0.75,
       "confiance": 0.95,
       "buzz": 0.6,
@@ -522,12 +533,12 @@
         {
           "plateforme": "bandoltourisme.fr",
           "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
-          "prix": 0
+          "prix": null
         },
         {
           "plateforme": "provence-alpes-cotedazur.com",
           "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337",
-          "prix": 0
+          "prix": null
         }
       ],
       "billetterie_cherchee": true,
@@ -535,8 +546,7 @@
       "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
       "styles_web": true,
       "sources_sites": [
-        "https://www.bandoltourisme.fr/agenda/soirees-dj/",
-        "provence-alpes-cotedazur.com"
+        "https://www.bandoltourisme.fr/agenda/soirees-dj/"
       ],
       "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché.",
       "offres_verifiees": [
@@ -553,7 +563,7 @@
       "address": "",
       "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
       "image": "https://www.bandoltourisme.fr/wp-content/uploads/wpetourisme/43492763-diaporama-1200x900.jpg",
-      "price": 0,
+      "price": null,
       "tags": [
         "house",
         "open format",
@@ -563,7 +573,7 @@
         "dj set",
         "pop"
       ],
-      "description": "Rendez-vous sur le Quai Charles de Gaulle pour une soirée festive au cœur du village de Noël de Bandol. Au programme : DJ sets avec 3 espaces et 3 ambiances musicales différentes de 18h à 23h. L'événement se déroule en plein air sur le port et l'accès est entièrement libre et gratuit. C'est l'occasion idéale pour te chauffer en début de soirée avec tes potes au bord de l'eau.",
+      "description": "Tous les samedis du 12 décembre au 2 janvier, le village de Noël de Bandol accueille des soirées DJ : 3 espaces, 3 ambiances, tout au long du quai de Gaulle, de 18 h à 23 h.",
       "public_cible": 0.75,
       "confiance": 0.95,
       "buzz": 0.6,
@@ -577,12 +587,12 @@
         {
           "plateforme": "bandoltourisme.fr",
           "url": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
-          "prix": 0
+          "prix": null
         },
         {
           "plateforme": "provence-alpes-cotedazur.com",
           "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337",
-          "prix": 0
+          "prix": null
         }
       ],
       "billetterie_cherchee": true,
@@ -590,8 +600,7 @@
       "lien_verifie": "https://www.bandoltourisme.fr/agenda/soirees-dj/",
       "styles_web": true,
       "sources_sites": [
-        "https://www.bandoltourisme.fr/agenda/soirees-dj/",
-        "provence-alpes-cotedazur.com"
+        "https://www.bandoltourisme.fr/agenda/soirees-dj/"
       ],
       "_note": "Panel tour 20 (09/12/2026) : l'ancien lien (provence-alpes-cotedazur.com/fiche/soirees-dj-8041695/) redirige vers une page de test. Page officielle de l'Office de Tourisme de Bandol lue le 09/12 : « Tous les samedis du 12 décembre au 2 janvier, soirées DJ au cœur du village de Noël, 3 espaces, 3 ambiances, quai de Gaulle, de 18 h à 23 h » ; image = visuel de cette page (og:image). Prix : la page officielle n'en donne pas (« gratuit » n'y est pas écrit) : non affiché.",
       "offres_verifiees": [
@@ -1496,9 +1505,9 @@
       "buzz_raison": "Marathon de 12 heures incluant l'after officiel avec les artistes de la scène rave sudiste.",
       "accroche": "12 heures de rave sans pause avec after inclus au sous-sol du Kosma.",
       "instagram": [
-        "jedistechno",
+        "je_dis_techno_nice",
         "kosmaclubnice",
-        "kosma_nice"
+        "kosma_club"
       ],
       "offres": [
         {
@@ -3105,34 +3114,34 @@
     },
     {
       "source": "web",
-      "source_site": "AllEvents",
-      "name": "Le Nouvel An des Frenchy au Stade Allianz Riviera",
+      "source_site": "Weezevent",
+      "name": "Le nouvel an des Frenchy @ Salons VIP Stade Allianz Riviera",
       "start": "2026-12-31T18:30:00.000Z",
-      "venue": "Salons VIP du Stade Allianz Riviera",
+      "venue": "Salons VIP Est – Stade Allianz Riviera",
       "city": "Nice",
       "address": "",
       "url": "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
-      "image": "https://cdn-az.allevents.in/events1/banners/36a4ab40edea8f3e8b6139ba44661629b3d5100989cc21cf3b28ea11f9d3b516-rimg-w1200-h676-dc480808-gmir?v=1795484780",
-      "price": 30,
+      "image": "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
+      "price": null,
       "tags": [
+        "chanson française",
+        "pop",
+        "hits francophones",
         "Chanson festive",
         "Pop française",
         "Hits généralistes",
-        "Open format",
-        "chanson française",
-        "pop",
-        "hits francophones"
+        "Open format"
       ],
-      "description": "Passe le cap de la nouvelle année dans un cadre insolite au coeur des salons VIP du stade Allianz Riviera à Nice. L'équipe des Frenchy propose une nuit 100% festive avec karaoké géant, animations et DJs qui enchaînent les hymnes populaires et bangers festifs. Des bars et de la restauration sont prévus sur place de 19h30 à 02h00. Tenue festive de rigueur pour faire la fête entre potes.",
-      "public_cible": 0.85,
+      "description": "L'apéro des Frenchy s'installe dans les espaces lounge du stade Allianz Riviera pour le Nouvel An. Au programme: DJ set festif dédié aux classiques français et tubes populaires, karaoké en live, photobox et compte à rebours de minuit sous les strass et paillettes. Rendez-vous de 19h30 à 01h30 pour fêter le passage à 2027 dans un cadre atypique.",
+      "public_cible": 0.8,
       "confiance": 0.85,
       "buzz": 0.75,
-      "buzz_raison": "Lieu atypique dans les salons VIP du stade de Nice pour le réveillon.",
-      "accroche": "Passe le réveillon dans les salons VIP de l'Allianz Riviera face au terrain.",
+      "buzz_raison": "Soirée du Nouvel An dans les salons VIP du grand stade Allianz Riviera.",
+      "accroche": "Célèbre le réveillon du 31 décembre dans les salons VIP de l'Allianz Riviera.",
       "instagram": [
+        "frenchy_prod",
         "aperodesfrenchy",
-        "allianzriviera",
-        "frenchy_prod"
+        "allianzriviera"
       ],
       "offres": [
         {
@@ -3149,45 +3158,46 @@
       "sources_sites": [
         "https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice",
         "https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/",
-        "Weezevent"
+        "AllEvents"
       ],
       "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/le-nouvel-an-des-frenchy/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 19h30 à 1h30, salons VIP Est de l'Allianz Riviera. Prix non repris (paliers early bird / plein / dernière minute, palier en cours non vérifié).",
       "images_autres": [
-        "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg"
+        "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2587835.jpg",
+        "https://cdn-az.allevents.in/events1/banners/36a4ab40edea8f3e8b6139ba44661629b3d5100989cc21cf3b28ea11f9d3b516-rimg-w1200-h676-dc480808-gmir?v=1795484780"
       ]
     },
     {
       "source": "web",
-      "source_site": "AllEvents",
-      "name": "New Year's Eve : La Compil' Hits 90s 2000s @ Palais de la Méditerranée",
+      "source_site": "Weezevent",
+      "name": "NEW YEAR'S EVE - La compil' Hits 90s 2000s @ Palais de la Méditerranée",
       "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Hyatt Regency Nice Palais de la Méditerranée",
+      "venue": "Hyatt Regency Palais de la Méditerranée",
       "city": "Nice",
       "address": "",
       "url": "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice",
-      "image": "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg",
-      "price": 35,
+      "image": "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg",
+      "price": null,
       "tags": [
+        "hits 90s",
+        "hits 2000s",
+        "eurodance",
+        "pop",
         "Hits 90s",
         "Hits 2000s",
         "Afro house",
         "Dance",
-        "Clubbing",
-        "hits 90s",
-        "hits 2000s",
-        "eurodance",
-        "pop"
+        "Clubbing"
       ],
-      "description": "Célèbre la Saint-Sylvestre dans le palace mythique de la Promenade des Anglais au Hyatt Regency. La Compil organise une soirée masquée rythmée par le DJ MIRAGE et ses résidents, mixant bangers rétro 90s/2000s et beats afro house. Ton ticket à partir de 35 euros inclut une consommation offerte. Rendez-vous de 20h00 à 02h00 en tenue chic et festive avec ton masque pour une nuit mémorable face à la mer.",
+      "description": "Passe le Nouvel An au prestigieux Hyatt Regency Palais de la Méditerranée sur le thème mascarade. Les DJs résidents de La compil revisitent les plus gros hymnes des années 90 et 2000, de Britney Spears à Rihanna en passant par les Black Eyed Peas. Une consommation est offerte avec le billet d'entrée. Soirée interdite aux mineurs, de 20h à 2h du matin avec masques recommandés.",
       "public_cible": 0.85,
       "confiance": 0.9,
       "buzz": 0.8,
-      "buzz_raison": "Cadre prestigieux sur la Promenade des Anglais et thème mascarade festif.",
-      "accroche": "Réveillon mascarade chic sur la Prom avec le meilleur des années 90 et 2000.",
+      "buzz_raison": "Réveillon du Nouvel An dans un palace emblématique avec dress code mascarade.",
+      "accroche": "Réveillon masqué et rétro au cœur d'un palace de la Promenade des Anglais.",
       "instagram": [
+        "frenchy_prod",
         "lacompil.events",
-        "hyattregencynice",
-        "frenchy_prod"
+        "hyattregencynice"
       ],
       "offres": [
         {
@@ -3204,12 +3214,14 @@
       "sources_sites": [
         "https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-mediterranee-nice",
         "https://www.explorenicecotedazur.com/evenement/la-compil-new-years-eve-mascarade/",
-        "Weezevent"
+        "AllEvents"
       ],
       "_note": "Panel tour 14 (09/12/2026) : page Weezevent de la soirée relevée sur la fiche de l'Office de Tourisme Nice Côte d'Azur (https://www.explorenicecotedazur.com/evenement/la-compil-new-years-eve-mascarade/), qui cite l'organisateur Frenchy Prod (@frenchy_prod) ; page Weezevent lue le 09/12 : 31/12 de 20h à 2h, Palais de la Méditerranée. Prix non repris (paliers, palier en cours non vérifié).",
       "images_autres": [
-        "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg"
-      ]
+        "https://wzeweb-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg",
+        "https://weezevent-p-visuelorga-evn-affiche.s3.eu-west-1.amazonaws.com/affiche_2573581.jpg"
+      ],
+      "age_min": 18
     },
     {
       "source": "web",
@@ -4559,53 +4571,6 @@
     },
     {
       "source": "web",
-      "source_site": "lantre.com",
-      "name": "Nouvel An ininterrompu",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "L'Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://lantre.com/",
-      "image": "https://www.lantre.com/soiree/31-12-2026",
-      "price": 15,
-      "tags": [
-        "techno",
-        "house",
-        "Techno",
-        "Tribe",
-        "Mental",
-        "tribe",
-        "mental",
-        "New Year"
-      ],
-      "description": "Le 31 décembre, L’Antre reste ouvert toute la nuit pour accueillir 2027 sur un dancefloor chargé de techno tribe et mentale. Au programme, SKENO, fondateur du Teknical Punch Crew, et le résident K‑NET, co‑fondateur de Trakkass, qui font vibrer le club de 21 h jusqu’au lever du jour. Le lieu, climatisé et équipé d’un sound system puissant, promet une ambiance immersive jusqu’à 9 h du matin. Entrée gratuite, mais prépare‑toi à danser jusqu’à l’aube dans le Vieux‑Nice. Dress code libre, ambiance résolument underground.",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "buzz": 0.8,
-      "buzz_raison": "No‑stop DJ night, 24h club",
-      "accroche": "No‑stop DJ night techno/house, 24h à L'Antre.",
-      "instagram": [
-        "lantreclub",
-        "lantretechno",
-        "mamashelternice"
-      ],
-      "offres": [],
-      "sources_sites": [
-        "lantre.com",
-        "https://teufyparty.com/actus",
-        "instagram.com"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://lantre.com/",
-      "offres_verifiees": [
-        "https://teufyparty.com/actus"
-      ],
-      "styles_web": true,
-      "via_veille": true
-    },
-    {
-      "source": "web",
       "source_site": "nicepremium.fr",
       "name": "Marché de Noël à Nice 2026",
       "start": "2026-12-24T09:00:00.000Z",
@@ -5121,7 +5086,13 @@
         "sainttropez.officiel",
         "saint_tropez_tourisme"
       ],
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "sainttropeztourisme.com",
+          "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+          "prix": 0
+        }
+      ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
@@ -5151,13 +5122,18 @@
       "buzz_raison": "Tournée rétro grand public fêtant un anniversaire marquant en Zénith.",
       "accroche": "Le méga show revival des années 80 pour chanter sur des tubes rétro au Zénith.",
       "instagram": [
-        "rfmfrance",
-        "zenithdetoulon"
+        "zenithdetoulon",
+        "rfmfrance"
       ],
       "offres": [
         {
           "plateforme": "infoconcert.com",
           "url": "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html",
+          "prix": 35
+        },
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145",
           "prix": 35
         }
       ],
@@ -6057,7 +6033,8 @@
       ],
       "url_verifiee": "https://www.instagram.com/p/DhBA4IXgjN7/",
       "lien_verifie": "https://www.instagram.com/p/DhBA4IXgjN7/",
-      "correction": "19/12/2026 : lieu et heure corrigés d'après l'affiche (Playa Chica, Mandelieu-la-Napoule ; soirée 22 h - 2 h), la mise en forme avait mis Club Sonore, Nice, 19 h"
+      "correction": "19/12/2026 : lieu et heure corrigés d'après l'affiche (Playa Chica, Mandelieu-la-Napoule ; soirée 22 h - 2 h), la mise en forme avait mis Club Sonore, Nice, 19 h",
+      "offres": []
     },
     {
       "source": "web",

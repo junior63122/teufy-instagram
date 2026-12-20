@@ -10,7 +10,8 @@
 import * as LLM from './llm.mjs';
 import { dateParis, heureAbsente, parisToUtc } from './dates.mjs';
 import { lienInvente, titreGenerique, champSansSource, prixBilletterieDabord } from './filtre-agenda.mjs';
-import { cleLieu } from './comptes.mjs';
+import { cleLieu, contexteComptes } from './comptes.mjs';
+import { ageDuTexte } from './qualite-soirees.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -288,7 +289,14 @@ export function memeSoiree(a, b) {
   // Panel tour 25 (lot données, Jimmy'z) : même lieu, même nuit, et l'un des titres n'a rien de propre à la soirée (« L'année 2027
   // s'annonce festive au Jimmy'z Monte-Carlo ! ») : la même soirée annoncée deux fois.
   const vague = (x) => titreGenerique(String(x.name || '').replace(/\b(?:annee|année|annonce|s'annonce|festive?s?|20\d\d|year|new|eve|nouvel|an|reveillon|réveillon|bonne|happy)\b/gi, ' '), `${x.venue || ''} ${x.city || ''}`);
-  return nomSeul || memePost || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
+  // 20/12/2026 (collecte du jour, L'Antre le 31/12) : « Nouvel An ininterrompu » (site du lieu, 18 h) a pour texte « SKENO … et
+  // K-NET … de 21 h jusqu'au lever du jour », la soirée « NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) » (Resident Advisor, 21 h) : deux
+  // cartes. Même lieu, débuts à 4 h au plus d'écart, et le texte de l'une nomme l'autre (un mot propre à son titre) sans se nommer
+  // elle-même = la même soirée. Un before et l'after du lendemain matin (Révoltek, OKILEBO : 16 h d'écart) restent deux soirées.
+  const texteDe = (x) => ` ${sansAccents(`${x.description || ''} ${x.accroche || ''}`).replace(/[^a-z0-9]+/g, ' ')} `;
+  const nommeAutre = (x, dx, dy) => { const t = texteDe(x); return dy.size > 0 && [...dy].some((w) => t.includes(` ${w} `)) && ![...dx].some((w) => t.includes(` ${w} `)); };
+  const parLeTexte = lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 4 * 3600e3 && (nommeAutre(a, da, db) || nommeAutre(b, db, da));
+  return nomSeul || memePost || parLeTexte || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
     || !!billetterieDuClub(a, b, { memeNuit: true });
 }
 // Panel tour 3 (08/12/2026) : Cerrone deux fois le 31/12 à Monaco. Le compte du Jimmy'z (jimmyzmc) avait annoncé la soirée
@@ -428,25 +436,40 @@ export function fusionner(liste) {
     if (!prev) { out.push({ ...e, _rang_styles: rangStyles(e) }); continue; }
     // On garde la version la plus fiable et on complète les champs vides.
     // Une soirée saisie à la main par l'équipe (vérifiée) l'emporte toujours sur ce que la recherche web a trouvé.
-    const rang = (x) => (x.manuel ? 2 : 0) + (x.confiance ?? 0);
+    // 20/12/2026 (collecte du jour) : une fiche corrigée à la main d'après sa source officielle (`_note` ou `correction` : Bandol,
+    // Frenchy, la Compil, RFM Party 80, Saint-Tropez…) était écrasée par la nouvelle annonce de la recherche web (même confiance) :
+    // nom, texte et prix (« gratuit », jamais écrit sur la page de l'Office de Tourisme) revenaient. Elle l'emporte désormais
+    // comme une saisie de l'équipe : l'autre annonce ne fait que compléter les champs vides, jamais le prix ni le texte.
+    const fixe = (x) => !!(x.manuel || x._note || x.correction);
+    const rang = (x) => (x.manuel ? 2 : fixe(x) ? 1 : 0) + (x.confiance ?? 0);
     const [garde, autre] = rang(e) > rang(prev) ? [{ ...e }, prev] : [prev, e];
+    const gardeSrc = garde.manuel || !fixe(garde) ? garde : { ...garde, manuel: true }; // règles de prix de la saisie de l'équipe
     const rangDe = (x) => (x === prev ? (prev._rang_styles ?? rangStyles(prev)) : rangStyles(x)), rg = rangDe(garde), ra = rangDe(autre), tagsG = garde.tags, tagsA = autre.tags;
     // Panel tour 18 (Twiga : « dès 100 € » et « – 05h00 » sur une saisie de l'équipe sans prix ni heure) : l'heure d'une autre
     // source ne remplace une date seule que si cette source la donne vraiment (billetterie) et jamais pour une saisie de l'équipe.
     if (garde.heure_inconnue === true && !garde.manuel && autre.heure_inconnue !== true && Date.parse(autre.start) && !heureFloue(autre.start) && jourDe(autre.start) === jourDe(garde.start)) {
       garde.start = autre.start; delete garde.heure_inconnue; if (autre.end) garde.end = autre.end;
     }
-    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null && !champSansSource(k, garde, autre) && !(k === 'end' && !(Date.parse(autre.end) - Date.parse(garde.start) < 36 * 3600e3))) garde[k] = autre[k]; // panel tour 25 : jamais la fin d'une saison (31/12/2027) sur une soirée
-    garde.instagram = [...new Set([...(garde.instagram || []), ...(autre.instagram || [])])].slice(0, 3);
+    for (const k of Object.keys(autre)) if ((garde[k] == null || garde[k] === '' || (Array.isArray(garde[k]) && !garde[k].length)) && autre[k] != null && !champSansSource(k, gardeSrc, autre) && !(k === 'end' && !(Date.parse(autre.end) - Date.parse(garde.start) < 36 * 3600e3))) garde[k] = autre[k]; // panel tour 25 : jamais la fin d'une saison (31/12/2027) sur une soirée
+    // 20/12/2026 (Nouvel An Je Dis Techno : @je_dis_techno_nice, confirmé, coupé par la limite de 3 au profit de comptes refusés
+    // ou jamais vérifiés de la nouvelle annonce) : les comptes confirmés par l'API passent d'abord, les comptes refusés en dernier.
+    { const { cache: cv } = contexteComptes(); const rangC = (h) => (cv[h]?.ok === true ? 0 : cv[h]?.ok === false ? 2 : 1);
+      const tous = [...new Set([...(garde.instagram || []), ...(autre.instagram || [])])];
+      const gardes = new Set(tous.map((h, i) => [h, i]).sort((a, b) => rangC(a[0]) - rangC(b[0]) || a[1] - b[1]).slice(0, 3).map(([h]) => h));
+      garde.instagram = tous.filter((h) => gardes.has(h)); } // ordre d'origine gardé
     // Styles : seuls ceux de la source la plus fiable (équipe > billetterie / organisateur > recherche web), jamais mélangés.
     garde.tags = rg > ra ? tagsG : ra > rg ? [...tagsA] : [...new Set([...(tagsG || []), ...(tagsA || [])])];
     garde._rang_styles = Math.max(rg, ra);
-    if (!garde.manuel && (autre.description || '').length > (garde.description || '').length) garde.description = autre.description; // la présentation la plus complète
+    // 20/12/2026 (collecte du jour : Mansory Muzik « 18+ », la Compil 90s-2000s « interdite aux mineurs ») : la présentation
+    // la plus longue remplaçait l'autre et l'âge minimum, écrit seulement dans le texte écarté, disparaissait de la fiche. L'âge
+    // lu dans le texte de l'une des deux annonces de la même soirée est gardé en nombre (rien n'est deviné).
+    if (garde.age_min == null && !garde.manuel) { const a = ageDuTexte(garde) ?? ageDuTexte(autre); if (a) garde.age_min = a; }
+    if (!fixe(garde) && (autre.description || '').length > (garde.description || '').length) garde.description = autre.description; // la présentation la plus complète
     garde.buzz = Math.max(garde.buzz ?? 0, autre.buzz ?? 0) || garde.buzz;
     // Prix laissé vide par l'équipe : les billetteries de l'autre source restent en lien, sans leur prix (jamais « dès X € »).
-    const offresAutre = [...(autre.offres || []), ...offresDe([autre])].map((o) => (champSansSource('price', garde, autre) ? { ...o, prix: null, price: null } : o));
+    const offresAutre = [...(autre.offres || []), ...offresDe([autre])].map((o) => (champSansSource('price', gardeSrc, autre) ? { ...o, prix: null, price: null } : o));
     garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...offresAutre]);
-    prixBilletterieDabord(garde, autre); // comité, 19/12/2026 : le prix de la billetterie (frais compris) l'emporte
+    if (!fixe(garde)) prixBilletterieDabord(garde, autre); // comité, 19/12/2026 : le prix de la billetterie (frais compris) l'emporte
     if (garde.source_site !== autre.source_site) garde.sources_sites = [...new Set([...(garde.sources_sites || [garde.source_site]), autre.source_site])];
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le
     // site) : son nom et son affiche l'emportent, le reste (heure, prix, billetterie) est complété par l'autre source.

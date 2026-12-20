@@ -1020,7 +1020,9 @@ export function lieuxNormalises(events, { connus = lieuxConnus() } = {}) {
     if (!PLUSIEURS_LIEUX.test(e.venue)) {
       const parts = e.venue.split(/\s+[–—-]\s+/);
       // « Le 109 – Frigo 16 » : complexe puis salle qu'il abrite (annuaire, champ `dans`) → la salle.
-      const kc = `${ville}|${cleDuLieu(parts[0], e.city)}`, salle = parts.length === 2 && (dans.get(kc) || []).find((x) => x.cle === `${ville}|${cleDuLieu(parts[1], e.city)}`);
+      // 20/12/2026 (collecte du jour : « Frigo 16 – Le 109 ») : aussi dans l'autre ordre, la salle puis le complexe qui l'abrite.
+      const kc = `${ville}|${cleDuLieu(parts[0], e.city)}`, salle = parts.length === 2 && ((dans.get(kc) || []).find((x) => x.cle === `${ville}|${cleDuLieu(parts[1], e.city)}`)
+        || (dans.get(`${ville}|${cleDuLieu(parts[1], e.city)}`) || []).find((x) => x.cle === kc));
       // « Le Dix-Huit - Adresse d'Expériences », « KOSMA - Live Club » : le premier morceau est un lieu connu, le reste n'en est pas un.
       const k1 = `${ville}|${cleDuLieu(parts[0], e.city)}`;
       if (salle) cible = salle.cle;

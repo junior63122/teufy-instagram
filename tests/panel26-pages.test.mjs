@@ -71,11 +71,17 @@ test('panel26 1 : feuille critique : découpage fidèle, règles retrouvées dan
 
 test('panel26 1 : poids : une page construite ne porte plus 216 Ko de CSS (accueil, Ce soir, clubs et bars)', () => {
   // Pages construites avec ce code (feuille versionnée) : budget HTML. Les pages d'avant la reconstruction du robot sont ignorées.
-  const budgets = { 'index.html': 330_000, 'ce-soir/index.html': 420_000, 'clubs-bars/index.html': 420_000 };
+  // 20/12/2026 : le budget total (330 Ko pour l'accueil) suivait le nombre de soirées, pas le CSS : la collecte du jour a fait passer
+  // l'accueil de 61 à 107 cartes (263 → 374 Ko) avec une partie fixe inchangée (127 → 128 Ko). Le budget porte donc sur la partie
+  // fixe (page sans ses cartes : 216 Ko de CSS recollés la font dépasser) et sur le poids moyen d'une carte, quel que soit leur nombre.
+  const budgets = { 'index.html': 160_000, 'ce-soir/index.html': 160_000, 'clubs-bars/index.html': 160_000 };
   for (const [f, max] of Object.entries(budgets)) {
     if (!existsSync(new URL(`../${f}`, import.meta.url))) continue;
     const h = lireF(f); if (!/site\/style\.min\.css\?v=/.test(h)) continue;
-    assert.ok(h.length < max, `${f} : ${h.length} octets (budget ${max})`);
+    const cartes = [...h.matchAll(/<article\b[\s\S]*?<\/article>/g)].map((m) => m[0].length);
+    const fixe = h.length - cartes.reduce((a, b) => a + b, 0);
+    assert.ok(fixe < max, `${f} : partie fixe de ${fixe} octets (budget ${max})`);
+    assert.ok(!cartes.length || cartes.reduce((a, b) => a + b, 0) / cartes.length < 3_000, `${f} : carte moyenne de ${Math.round(cartes.reduce((a, b) => a + b, 0) / cartes.length)} octets (budget 3 000)`);
     const styles = [...h.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1].length);
     assert.ok(Math.max(0, ...styles) < 80_000, `${f} : bloc <style> de ${Math.max(...styles)} octets`);
   }

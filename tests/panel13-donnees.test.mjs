@@ -98,7 +98,11 @@ test('billetterie : une page de recherche ou de liste n\'est jamais la billetter
   // Panel tour 14 : la page Weezevent de la soirée a été relevée sur la fiche de l'office de tourisme : elle remplace la
   // page de recherche (qui reste refusée).
   assert.match(p.url, /^https:\/\/my\.weezevent\.com\/le-nouvel-an-des-frenchy/, 'Frenchy : page de la soirée, jamais la recherche Weezevent');
-  assert.equal(liensPropres({ ...frenchy, url: 'https://recherche.weezevent.com/', lien_verifie: '' }, new Set()).url, '');
+  // 20/12/2026 : la collecte du jour a ajouté la page Weezevent de la soirée en offre ; avec elle, c'est elle qui remplace la page
+  // de recherche (jamais la recherche) ; sans offre exacte, aucun lien (vérification d'origine inchangée).
+  assert.equal(liensPropres({ ...frenchy, url: 'https://recherche.weezevent.com/', lien_verifie: '', offres: [] }, new Set()).url, '');
+  assert.equal(liensPropres({ ...frenchy, url: 'https://recherche.weezevent.com/', lien_verifie: '', offres: [{ url: 'https://recherche.weezevent.com/?q=frenchy' }] }, new Set()).url, '');
+  assert.match(liensPropres({ ...frenchy, url: 'https://recherche.weezevent.com/', lien_verifie: '', offres: [{ url: 'https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-nice' }] }, new Set()).url, /^https:\/\/my\.weezevent\.com\/le-nouvel-an-des-frenchy/);
 });
 
 test('billetterie : Infoconcert est un agenda, le bouton dit « Infos » (pas « Billets »)', () => {
@@ -126,7 +130,9 @@ test('affiches : titre générique (« Réveillon du Nouvel An ») et affiche du
   assert.equal(jugerAffiche(magnolia, { titre: 'GOLDEN NIGHTS', dates: ['2026-12-31'], artistes: [], lieu: 'MAGNOLIA CAFE' }), true);
   assert.equal(jugerAffiche(magnolia, { titre: 'GOLDEN NIGHTS', dates: ['2026-12-30'], artistes: [], lieu: 'MAGNOLIA CAFE' }), false);
   assert.equal(jugerAffiche({ ...magnolia, name: 'Soirée Kizomba' }, { titre: 'GOLDEN NIGHTS', dates: ['2026-12-31'], artistes: [], lieu: 'MAGNOLIA CAFE' }), false);
-  const zona = WEB.find((x) => x.name.startsWith('Zona De Perreo'));
+  // 20/12/2026 : une autre date de Zona De Perreo (Gare Croisette, 15/01, affiche Shotgun) est arrivée ; la vérification vise la
+  // soirée du Frigo 16 (19/12, passée : copie figée), dont l'affiche officielle vient de la page de Panda Events.
+  const zona = WEB.find((x) => x.name === 'Zona De Perreo • Frigo 16 Nice');
   assert.match(zona.image, /panda-events\.com\/wp-content\/uploads\//);
   assert.equal(imageDeLaSource(zona), true);
   assert.equal(imageDeLaSource({ ...zona, sources_sites: ['shotgun.live'] }), false, 'image d\'un site qui n\'est pas une source de la soirée : jamais acceptée sans lecture');

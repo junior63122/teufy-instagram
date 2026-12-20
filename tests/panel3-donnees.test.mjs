@@ -7,6 +7,7 @@ import {
   artistesDuTitre, filtrerAgenda, horsSoiree, sortieHorsSoiree, fusionnerSansHeure, liensPropres, lienMortConnu, liensMorts,
 } from '../src/filtre-agenda.mjs';
 import { memeSoiree, fusionner } from '../src/recherche.mjs';
+import { avecWebFige } from './soirees-figees.mjs';
 
 const LIEUX = new Map();
 const SANS_MORTS = new Set();
@@ -115,7 +116,9 @@ test('panel3 : highclubnice.com (domaine inexistant) n\'est jamais un lien Bille
 
 test('panel3 : données du Nouvel An du High Club sans lien, prix ni heure venus de la page inventée', () => {
   const ew = JSON.parse(readFileSync(new URL('../evenements-web.json', import.meta.url), 'utf8')).evenements;
-  const h = ew.filter((e) => e.venue === 'High Club Nice' && /^2026-12-31/.test(e.start));
+  // 20/12/2026 : la collecte a fusionné ce post avec sa billetterie Xceed (heure et prix de la billetterie, voir panel8 4) ; la
+  // fiche d'origine est vérifiée sur la copie figée, et aucune soirée du jour n'envoie vers le domaine inventé (plus bas).
+  const h = avecWebFige(ew).filter((e) => e.venue === 'High Club Nice' && /^2026-12-31/.test(e.start));
   assert.ok(h.length >= 1);
   for (const e of h) {
     assert.ok(!/highclubnice\.com/.test(JSON.stringify([e.url, e.lien_verifie, e.offres, e.image])), 'aucun lien vers highclubnice.com');

@@ -129,7 +129,9 @@ export function texteDeLAffiche(f) {
 // 1re vignette de l'accueil. Le texte lu sur l'image (Tesseract, gratuit, déjà en cache) dit que c'est un programme, pas l'affiche
 // d'une soirée : mot « prog » / « programmation » / « programme » (pas « au programme »), « before & after », ou au moins 4 jours
 // de la semaine datés (« jeu.03 », « sam.19 »). Sans IA.
-const MOT_PROGRAMME = /(?:^|[^a-z])(?:prog|programmation|line\s?-?up du mois)(?![a-z])|(?<!\bau )\bprogramme\b|\bbefore\s*(?:&|et|and)\s*after\b/i;
+// 20/12/2026 (affiche du réveillon Area Tahiti Eve, Toulon : « Le programme et les détails arrivent lundi matin ») : un programme
+// annoncé pour plus tard (« arrive », « sera dévoilé », « bientôt », « à venir ») n'en est pas un ; l'affiche reste celle de la soirée.
+const MOT_PROGRAMME = /(?:^|[^a-z])(?:prog|programmation|line\s?-?up du mois)(?![a-z])|(?<!\bau )\bprogramme\b(?![^.\n]{0,40}?\b(?:arrivent?|arrive|sera|seront|bientot|a venir|devoile)\b)|\bbefore\s*(?:&|et|and)\s*after\b/i;
 export function texteDeProgramme(t = '') {
   const x = String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   if (!x.trim()) return false;

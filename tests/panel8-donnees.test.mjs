@@ -10,10 +10,13 @@ import { ageDuTexte, ageEnNombre, finEtAgeDuTexte } from '../src/qualite-soirees
 import { lieuxNormalises, fusionnerSansHeure, billetterieOrganisateur } from '../src/filtre-agenda.mjs';
 import { photoLieuRefusee, photosRefusees, empreintePhoto, ecartEmpreintes, sourceStable, unePhotoParSoiree } from '../src/photos-lieux.mjs';
 import { ageMinSoiree } from '../src/site.mjs';
+import { avecWebFige } from './soirees-figees.mjs';
 
 const lire = (f) => JSON.parse(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'));
 const racine = (f) => new URL(`../${f}`, import.meta.url).pathname;
-const web = () => lire('evenements-web.json').evenements;
+// 20/12/2026 : soirées passées (Wado X L'Antre 2, 19/12) ou fusionnées par la collecte (post « Nouvel An 2027 » du High Club, rejoint
+// par sa billetterie Xceed) : les vérifications portent aussi sur la copie figée (tests/soirees-figees.json), données du jour d'abord.
+const web = () => avecWebFige(lire('evenements-web.json').evenements);
 
 test('panel8 1 : « 18+ » et « interdite aux mineurs » donnent un âge que le site lit (nombre)', () => {
   const mansory = web().find((e) => /Mansory Muzik/.test(e.description || ''));
@@ -35,11 +38,11 @@ test('panel8 1 : « 18+ » et « interdite aux mineurs » donnent un âge que le
 
 test('panel8 2 : Frigo 16 sous un seul nom ; Honey Club et Switch Club aussi', () => {
   // Données réelles du moment + 6 exemples fixes (les soirées passées sortent des données : le test ne dépend plus de la date).
-  const fixes = ['Frigo 16', 'Le Frigo 16', 'FRIGO 16, Nice', 'Le 109 - Frigo 16', 'Frigo16', 'Frigo 16 Nice'].map((venue, i) => ({ name: `Soirée ${i}`, venue, city: 'Nice', description: 'Au Frigo 16.' }));
+  const fixes = ['Frigo 16', 'Le Frigo 16', 'FRIGO 16, Nice', 'Le 109 - Frigo 16', 'Frigo16', 'Frigo 16 Nice', 'Frigo 16 – Le 109'].map((venue, i) => ({ name: `Soirée ${i}`, venue, city: 'Nice', description: 'Au Frigo 16.' }));
   const ev = [...web().filter((e) => /frigo|^le.109/i.test((e.venue || '').replace(/\s/g, ' ')) && e.city === 'Nice'), ...fixes];
   const out = lieuxNormalises(ev);
   const avecFrigo = out.filter((e, i) => /frigo/i.test(`${ev[i].venue} ${ev[i].name} ${ev[i].description} ${ev[i].accroche}`));
-  assert.ok(avecFrigo.length >= 6);
+  assert.ok(avecFrigo.length >= 7); // 20/12/2026 : « Frigo 16 – Le 109 » (salle puis complexe, collecte du jour) ajouté
   assert.deepEqual([...new Set(avecFrigo.map((e) => e.venue))], ['Frigo 16']);
   // « Le 109 » sans mention du Frigo 16 dans le texte : le complexe reste nommé tel quel (rien n'est deviné).
   const seul = lieuxNormalises([{ name: 'Acidpach @ Le 109', venue: 'Le 109, Nice', city: 'Nice', accroche: 'Techno mentale au 109.' }]);

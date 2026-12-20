@@ -1,5 +1,5 @@
 {
- "_note": "Copie figée (commit 1c4564250d0, 11/12/2026) des soirées vérifiées par les tests de données : une soirée passée sort de evenements-web.json et billetteries.json, le test garde ses vérifications sur cette copie (14/12/2026).",
+ "_note": "Copie figée (commit 1c4564250d0, 11/12/2026) des soirées vérifiées par les tests de données : une soirée passée sort de evenements-web.json et billetteries.json, le test garde ses vérifications sur cette copie (14/12/2026). 20/12/2026 : ajout (commit 0ffa13daaba) de Zona De Perreo • Frigo 16 Nice et Wado X L'Antre 2 (passées le 19/12) et du post « Nouvel An 2027 » du High Club, fusionné le 20/12 par la collecte avec sa billetterie Xceed.",
  "web": [
   {
    "source": "web",
@@ -359,6 +359,173 @@
    "styles_web": true,
    "end": "2026-12-12T23:00:00.000Z",
    "_note": "Corrigée le 09/12/2026 (panel tour 19, lot données) d'après la page Concerts de la MJC Picaud (mjcpicaud.fr/concert/) : 12/12/2026 à 20h00, durée 4h00, « Showcase #5 : Luzula (entrée libre) ». L'heure (23h), la fin à 3h et le prix de 10 € venaient d'un agrégateur (Infoconcert)."
+  },
+  {
+   "source": "web",
+   "source_site": "shotgun.live",
+   "name": "Zona De Perreo • Frigo 16 Nice",
+   "start": "2026-12-19T19:00:00.000Z",
+   "venue": "Frigo 16",
+   "city": "Nice",
+   "address": "",
+   "url": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
+   "image": "https://www.panda-events.com/wp-content/uploads/2026/10/069E1914-4837-4E75-81EB-9BE345ACF21B.png",
+   "price": 12,
+   "tags": [
+    "reggaeton",
+    "perreo",
+    "dembow",
+    "Reggaeton",
+    "Perreo",
+    "Shatta",
+    "Dembow",
+    "shatta",
+    "latin urban",
+    "baile funk",
+    "salsa",
+    "bachata",
+    "Neoperreo",
+    "Reggaeton Old School",
+    "Baile Funk",
+    "Salsa Colombienne",
+    "latin club",
+    "Latin Bass",
+    "Electro",
+    "Techno",
+    "Electronic"
+   ],
+   "description": "La Zona De Perreo revient au Frigo 16 pour une édition spéciale de Noël sous haute température. Viens t'ambiancer sur le meilleur du reggaeton, dembow et shatta mixé par les DJ résidents du collectif dans un 109 redécoré pour l'occasion. Le rendez-vous est fixé de 20h00 à 02h00 pour célébrer les vacances de fin d'année. Les préventes sont à chopper dès 12 euros sur Shotgun.",
+   "public_cible": 0.95,
+   "confiance": 0.95,
+   "buzz": 0.85,
+   "buzz_raison": "La référence des soirées perreo et reggaeton à Nice par Latin Addict.",
+   "accroche": "Le temple du perreo et du dembow réinvestit le Frigo 16 avec Latin Addict.",
+   "instagram": [
+    "latinaddict",
+    "pandaevents06",
+    "frigo.16"
+   ],
+   "offres": [
+    {
+     "plateforme": "shotgun.live",
+     "url": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
+     "prix": 12
+    }
+   ],
+   "sources_sites": [
+    "shotgun.live",
+    "panda-events.com",
+    "Shotgun Live",
+    "Shotgun",
+    "Shotgun live (Facebook post)",
+    "https://www.panda-events.com/evenement/zona-de-perreo-2/"
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://shotgun.live/events/zona-de-perreo-frigo-16-nice",
+   "styles_web": true,
+   "_note": "Affiche officielle reprise le 09/12/2026 (panel tour 13) de la page de l'organisateur Panda Events (https://www.panda-events.com/evenement/zona-de-perreo-2/, balise og:image, robots.txt respecté) : samedi 19 décembre, 20h00-2h00, Frigo 16 ; l'ancienne image était la bannière de saison du Frigo 16."
+  },
+  {
+   "source": "web",
+   "source_site": "shotgun.live",
+   "name": "Wado X L'Antre 2",
+   "start": "2026-12-19T21:00:00.000Z",
+   "venue": "L'Antre Bar Electro Bar à Cocktails",
+   "city": "Nice",
+   "address": "",
+   "url": "https://shotgun.live/events/wado-x-l-antre-2",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Votre_texte_de_paragraphe_1920_x_1080_px_6_admzqb.png",
+   "price": 5.99,
+   "tags": [
+    "Acid Tekno",
+    "Acidcore",
+    "Mentalcore",
+    "acidcore",
+    "tekno",
+    "mentalcore",
+    "acid tekno",
+    "hardcore",
+    "tribe",
+    "Hard-Melodic Tekno"
+   ],
+   "description": "Le producteur et DJ Wado du Mojo Crew prend d'assaut L'Antre pour un set déchaîné alliant sonorités acidcore, mentalcore et tekno mélodique survitaminée. Viens te perdre dans les lignes de basse analogiques de la TB-303 sur le sound system Martin Audio. Rendez-vous de 22h00 à 02h00 dans le Vieux-Nice. Les préventes sont disponibles au tarif de 5,99 € sur Shotgun.",
+   "public_cible": 0.9,
+   "confiance": 0.95,
+   "buzz": 0.7,
+   "buzz_raison": "Artiste tekno en vue sur la scène rave alternative.",
+   "accroche": "Live acidcore et tekno nouvelle génération avec le producteur Wado à L'Antre.",
+   "instagram": [
+    "wado.music",
+    "lantretechno",
+    "mojocrew_fr"
+   ],
+   "sources_sites": [
+    "Shotgun.live / Mojo Crew",
+    "Shotgun"
+   ],
+   "offres": [
+    {
+     "plateforme": "shotgun.live",
+     "url": "https://shotgun.live/fr/events/wado-x-l-antre-2",
+     "prix": 5
+    }
+   ],
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "lien_verifie": "https://shotgun.live/events/wado-x-l-antre-2",
+   "offres_verifiees": [
+    "https://shotgun.live/fr/events/wado-x-l-antre-2"
+   ],
+   "styles_web": true
+  },
+  {
+   "source": "web",
+   "source_site": "instagram",
+   "name": "Nouvel An 2027",
+   "start": "2026-12-31T17:00:00.000Z",
+   "venue": "High Club Nice",
+   "city": "Nice",
+   "address": "",
+   "url": "",
+   "image": "",
+   "price": null,
+   "tags": [
+    "techno",
+    "house",
+    "afro",
+    "electro",
+    "dance",
+    "Électro",
+    "Open format",
+    "Clubbing",
+    "Urban",
+    "House",
+    "Electro",
+    "Hip‑Hop",
+    "Club Hits",
+    "Généraliste"
+   ],
+   "description": "",
+   "public_cible": 0.9,
+   "confiance": 0.95,
+   "buzz": 0.9,
+   "buzz_raison": "",
+   "accroche": "",
+   "instagram": [
+    "highclubnice"
+   ],
+   "offres": [],
+   "sources_sites": [
+    "instagram"
+   ],
+   "lien_verifie": "",
+   "billetterie_cherchee": true,
+   "offres_cherchees": true,
+   "via_veille": true,
+   "_nettoye": "08/12/2026 (panel tour 2) : texte, offres et comptes d'autres soirées (The Place, Le Mas d'Hiver, Magnolia Café, Fréjus) retirés après une fusion sur le seul titre. 08/12/2026 (panel tour 3) : highclubnice.com n'existe pas (DNS NXDOMAIN) : lien, prix (25 €) et heure (18h00) venus de cette page inventée retirés ; image retirée (page niteapp, pas une image). Soirée confirmée par le post Instagram du club du 03/12/2026 (« The biggest Party to welcome 2027, Thursday December 31th, Tickets and Tables booking online => Bio »), sans heure ni prix.",
+   "heure_inconnue": true,
+   "styles_web": true
   }
  ],
  "billetteries": [
