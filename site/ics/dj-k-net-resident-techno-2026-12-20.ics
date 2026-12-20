@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-k-net-resident-techno-2026-12-20@teufy
+DTSTAMP:20261220T072547Z
+DTSTART:20261220T040000Z
+DTEND:20261220T080000Z
+SUMMARY:DJ K‑NET (Résident) – Techno
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Dernier after avant Noël avec le résident DJ K‑NET.\nInfos 
+ : https://www.instagram.com/p/Dg5ZbA6EeIx/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/Dg5ZbA6EeIx/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : DJ K‑NET (Résident) – Techno
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : DJ K‑NET (Résident) – Techno
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,27 +1,6 @@
 {
- "maj": "2026-12-19T13:19:14.379Z",
+ "maj": "2026-12-20T07:22:13.861Z",
  "evenements": [
-  {
-   "source": "source-auto",
-   "name": "STELLA PEEL, TESSINA & OLD SHIPS",
-   "start": "2026-12-19T19:30:00.000Z",
-   "end": "2026-12-19T19:30:00.000Z",
-   "venue": "Black Box",
-   "city": "Nice",
-   "address": "2 Pont René Coty 06300 Nice",
-   "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
-   "image": "",
-   "price": 10,
-   "tags": [],
-   "description": "",
-   "popularite": null,
-   "source_site": "nouvelle-vague.com",
-   "source_auto": "https://nouvelle-vague.com/",
-   "confiance": 0.85,
-   "offres": [],
-   "_prix_verifie": true,
-   "_champs_verifies": "https://www.nice.fr/agenda/stella-peel-tessina-old-ships/20261219-2030/ : « Sam. 19 décembre 2026 20h30 », Salle Blackbox, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché"
-  },
   {
    "source": "source-auto",
    "name": "ÉTIENNE DAHO",
@@ -244,7 +223,7 @@
  ],
  "sources": {
   "https://nouvelle-vague.com/": {
-   "soirees": 13
+   "soirees": 12
   }
  }
 }
