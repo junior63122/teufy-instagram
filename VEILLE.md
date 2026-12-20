@@ -4,6 +4,13 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 20/12/2026 : veille quotidienne
+
+- **Publications du 19/12** : carrousel « Ton 31 décembre sur la Côte » (16 h 10 UTC) et réel du samedi (18 h 10 UTC), relus conformes ; tous les passages jusqu'à 1 h 11 UTC réussis. Erreur de lieu dans le carrousel (« New Years on the Beach » : Playa Chica, Mandelieu-la-Napoule, 22 h, et non Club Sonore, Nice, 19 h) corrigée dans les données le 19/12 au soir ; légende à corriger à la main par le directeur.
+- **Contrôle qualité du site en échec depuis le 19/12** : faux doublon « New Year's Eve » (La Rascasse et Monte-Carlo Bay, même titre affiché) : le lieu entre dans la clé des doublons, correction automatique erronée retirée. Scénarios d'usage (navigateurs) et 2 tests de traduction en échec : réparation en cours.
+- **Comité (personnages simulés)** : 3 points de fonctionnement retenus sur un « retard moyen de 76 min ». Mesure fausse : l'historique gardait le créneau tiré au sort, pas l'heure prévue du second post. Heure prévue réelle désormais gardée ; propositions (réunion à 12 h, 3 h, approbation automatique) non appliquées, contraires aux règles du directeur.
+- **Technique** : relevé du 19/12 (le robot de ce matin n'est pas encore passé). API Instagram v27.0 disponible (on reste en v26.0, repli v21.0) ; rien de nouveau au changelog Instagram depuis le 05/10. Groq : aucun retrait annoncé ; une baisse des limites gratuites au 14/12 est rapportée par un blog, non confirmée par Groq. npm : 0 faille. Drive : aucune nouvelle vidéo depuis le 18/12.
+
 ## 19/12/2026 : veille quotidienne
 
 - **Publications du 18/12** : aucun post de 10 h 11 à 19 h 07 UTC (carrousels « décembre » avec 1 ou 2 affiches vérifiées sur 3). Le post prêt du Bal des Fous a été avancé au 18/12. Le passage de 20 h 07 UTC n'a pas démarré (panne réseau de GitHub, checkout impossible, reprise du checkout ajoutée au workflow). Le passage programmé, lancé en retard à 20 h 28 UTC, a publié à 20 h 41 UTC (21 h 41 Paris) : https://www.instagram.com/p/DhGordTGq9H/, plus une story, contrôlé conforme. Tous les passages de 21 h 07 à 0 h 22 UTC ont réussi.
