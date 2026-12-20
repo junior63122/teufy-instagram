@@ -2,18 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-21",
-   "le": "2026-11-21T22:07:42.172Z",
-   "ok": [
-    "reel-spot-promo : en ligne et conforme (https://www.instagram.com/reel/DgAvEaFkjEB/)",
-    "story soirees : 3 image(s) en ligne",
-    "story repost : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story coeur : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-22",
    "le": "2026-11-22T22:07:31.264Z",
    "ok": [
@@ -476,6 +464,17 @@
     "story offre : 1 image(s) en ligne",
     "story question : 1 image(s) en ligne",
     "story astuce : 1 image(s) en ligne"
+   ],
+   "problemes": []
+  },
+  {
+   "jour": "2026-12-21",
+   "le": "2026-12-20T23:26:03.603Z",
+   "passages": [
+    "23:26"
+   ],
+   "ok": [
+    "bonplan-petits-prix : EN RETARD (prévu à 17 h 07, repris au prochain passage)"
    ],
    "problemes": []
   }
