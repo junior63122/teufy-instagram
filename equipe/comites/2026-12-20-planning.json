@@ -1,0 +1,165 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-20T23:26:06.287Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 4,
+   "refuser": 4
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "arthur-amrani",
+    "nom": "Arthur Amrani",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le planning ne respecte pas la règle 10 jours avant la prochaine publication de la même soirée – plusieurs soirées de la même semaine sont déjà dans les résultats récents, ce qui viole la contrainte de récurrence.",
+     "Il manque les visuels obligatoires (affiches officielles, photos réelles) pour chaque soirée listée, ce qui est contraire aux règles de Teufy.",
+     "La légende est trop générique et ne mentionne pas les artistes, lieux ou prix précis, ce qui ne respecte pas la règle d’authenticité des informations provenant de la fiche de soirée."
+    ],
+    "risque": "Perte de crédibilité et sanction interne pour non-conformité aux directives de Teufy.",
+    "amelioration": "Ajouter pour chaque entrée du planning une image officielle (affiche ou photo) et détailler le lieu, la date, l’heure, le prix et les artistes. S’assurer que chaque soirée n’a pas été publiée dans les 10 derniers jours et que les informations proviennent directement de la fiche de soirée."
+   },
+   {
+    "id": "hugo-camara",
+    "nom": "Hugo Camara",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : aucune soirée ne dépasse ce seuil, donc le contenu ne génère pas l’effet de buzz attendu.",
+     "La légende contient des variantes « petits-prix » et « techno » sans affiches ou photos officielles, ce qui viole la règle de ne pas inventer d’éléments visuels.",
+     "Il manque les images : nb_images=0 alors que le format planning exige une grille visuelle pour la semaine, ce qui nuit à la DA et à la lisibilité."
+    ],
+    "risque": "perte de crédibilité auprès de l’audience et possible sanction interne pour non‑conformité aux règles de Teufy.",
+    "amelioration": "Créer une grille visuelle avec les affiches officielles de chaque soirée, ajouter au moins 5 images, et ne publier que les événements qui ont déjà généré plus de 15 000 interactions ou qui sont prévus dans les 10 prochains jours."
+   },
+   {
+    "id": "lilou-ba",
+    "nom": "Lilou Ba",
+    "pole": "marketing",
+    "poste": "Expert acquisition",
+    "amelioration": "Remplacer le planning générique par une série de 3 posts 'avant/après' (affiche officielle vs ambiance) sur les 3 soirées phares de la semaine, en mettant en avant les artistes vérifiés pour maximiser les enregistrements.",
+    "arguments": [
+     "Le format planning est mort : tes derniers résultats montrent que les posts 'pret' et 'incontournables' cibles génèrent 3x plus de portée que les listes génériques (1349 vs 177-313).",
+     "Zéro image et zéro vidéo, c'est un suicide algorithmique : le test des 15 000 personnes échoue car un texte seul ne fait pas pro, il fait catalogue de supermarché.",
+     "La répétition des variantes 'petits-prix' et 'commercial' sans visuel réel viole la règle de montrer le sujet en vrai, ce qui tue l'envie de réserver."
+    ],
+    "note": 2,
+    "risque": "Décroissance rapide de l'engagement et perte de crédibilité auprès des organisateurs qui voient leurs événements noyés dans une liste sans visage.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "amelioration": "Ajoute les 15 soirées réelles dans le champ 'soirees' avec leurs fiches complètes (date, lieu, prix, artistes) et génère les visuels correspondants. Sans contenu, le post est une coquille vide qui viole la règle de ne jamais publier un nom seul ou une info inventée. Si tu veux un planning, il doit montrer les affiches officielles des événements, pas juste des cases vides.",
+    "arguments": [
+     "Le champ 'soirees' est vide : tu ne peux pas publier un planning sans les événements, c'est une violation directe de la règle 'Aucune information inventée'.",
+     "Le test des 15 000 personnes échoue : un post 'Planning de la semaine' sans aucune image ni détail est perçu comme du spam ou une erreur technique, ça ne fait pas pro du tout.",
+     "La légende est une structure JSON brute et illisible pour l'utilisateur final, ce qui rend le post inutilisable et non engageant."
+    ],
+    "note": 1,
+    "risque": "Publier un post vide ou illisible qui abîme la crédibilité de la marque et génère des commentaires négatifs sur la qualité du service.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucune photo officielle ni visuel de soirée, ce qui viole la règle de montrer le sujet en vrai.",
+     "Il n’y a aucune information provenant d’une fiche de soirée (date, lieu, prix, artistes), donc le contenu est non conforme aux règles de véracité.",
+     "Le format « planning » sans visuel ne respecte pas la DA du flux (couvertures de la grille, couleurs)."
+    ],
+    "risque": "Publication d’un contenu non conforme aux règles internes, risque de sanction interne et perte de crédibilité auprès de l’audience.",
+    "amelioration": "Ajouter une photo officielle d’une soirée du planning (ex. affiche ou photo de foule) et inclure les détails exacts (date, lieu, prix, artiste) provenant de la fiche de soirée, tout en respectant la palette de couleurs et la grille du flux."
+   },
+   {
+    "id": "mia-hamdi",
+    "nom": "Mia Hamdi",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne respecte pas la règle 1 : aucune information inventée. Il présente un planning sans aucune soirée réelle, seulement des catégories génériques. Cela viole la contrainte de ne pas publier sans fiche de soirée vérifiée.",
+     "La légende contient 15 éléments, mais aucune image ni vidéo, ce qui crée un contenu vide et ne respecte pas la DA du flux (couvertures de la grille, couleur).",
+     "Il y a un risque majeur de confusion et de perte de crédibilité auprès de la cible 25‑30 ans, qui attend des infos précises et des visuels attractifs."
+    ],
+    "risque": "perte de confiance et baisse d’engagement",
+    "amelioration": "Créer un planning basé sur des soirées réelles avec affiches officielles, ajouter des visuels cohérents (couleurs Teufy) et limiter la légende à 5‑7 items pertinents."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le post ne respecte pas la règle de 15 000 personnes : aucune soirée ne dépasse ce seuil, donc l’argument de « test des 15 000 » n’est pas valide.",
+     "2. La légende contient des variantes « petits-prix » et « commercial » qui ne sont pas présentes dans les fiches officielles des soirées ; il faut s’appuyer uniquement sur les données source.",
+     "3. La couverture visuelle est trop sombre et manque de couleur vive, ce qui donne une impression de tristesse et ne correspond pas à l’esthétique attendue pour une grille de soirées (couleurs corail/crème, affiches officielles)."
+    ],
+    "risque": "Perte de crédibilité et de portée, risque de non-conformité aux règles internes, perte d’engagement.",
+    "amelioration": "Revoir la légende en se basant uniquement sur les soirées réelles, ajouter une image de couverture lumineuse avec une vraie affiche, et vérifier que chaque soirée a au moins 15 000 personnes ciblées pour valider le post."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le post contient 0 images, ce qui viole la règle de visuels obligatoires pour un planning; sans visuel, la grille devient terne et manque d’attrait.",
+     "2. La légende est un tableau JSON non lisible pour l’audience; elle ne respecte pas la promesse de titre « Planning de la semaine » et ne donne pas de visuel attractif (couleurs, affiches réelles).",
+     "3. Aucun hashtag ou tag de comptes vérifiés n’est présent, ce qui réduit la portée et l’engagement potentiel.",
+     ""
+    ],
+    "risque": "Perte de visibilité et d’engagement, perception de manque de professionnalisme.",
+    "amelioration": "Ajouter 5-7 images de soirées réelles (affiches, photos de foule) avec légende claire et hashtags ciblés, tout en respectant les couleurs de la palette Teufy (crème, corail)."
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "arthur-amrani",
+    "hugo-camara",
+    "lilou-ba",
+    "anais-vidal",
+    "justine-caron",
+    "mia-hamdi"
+   ]
+  }
+ }
+]

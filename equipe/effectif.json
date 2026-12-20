@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 67
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 68
   },
   {
    "id": "margaux-mendy",
@@ -201,8 +201,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 67
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 68
   },
   {
    "id": "florian-benali",
@@ -294,7 +294,7 @@
     "Meta for Creators",
     "Social Media Today"
    ],
-   "statut": "avertissement",
+   "statut": "suspendu",
    "score": 30,
    "embauche": "2026-12-10",
    "historique": [
@@ -315,11 +315,18 @@
      "type": "avertissement",
      "texte": "vigie des publications : 4 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
      "points": -5
+    },
+    {
+     "le": "2026-12-20",
+     "type": "suspension",
+     "texte": "score 30 sous l'objectif deux semaines de suite : suspendu 2 semaines",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "suspendu_jusqu_au": "2027-01-03"
   },
   {
    "id": "arthur-amrani",
@@ -346,12 +353,21 @@
     "Instagram @creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-retenue",
+     "texte": "Techno à moins de 10 € pour finir 2026 en mode hard : Ton angle « prix mini » est pertinent, mais tu as mélangé plusieurs soirées sans préciser les dates exactes pour chaque entrée. De plus, tu n’as pas fourni de source officielle pour les prix. Corrige les dates et ajoute les liens d’affiche officielle.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 5,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "hugo-camara",
@@ -378,12 +394,21 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables du Nouvel An sur la Côte d'Azur : Excellent proposition : ton carrousel respecte la règle de l’affiche officielle, le prix est abordable et la date du 31/12 est pertinente. Cependant, il manque la vérification des comptes Instagram tagués et la présence d’une source fiable pour chaque soirée. Ajoute les liens vers les pages officielles et tague les comptes vérifiés pour être conforme aux règles.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 5,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "solene-aubert",
@@ -423,7 +448,8 @@
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 4,
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "semaines_80": 0
   },
   {
    "id": "leila-chaouch",
@@ -463,7 +489,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "sabrina-giraud",
@@ -492,10 +519,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-refusee",
+     "texte": "3 plans pour le 31, moins de 15€ : Tu proposes trois soirées, mais tu as omis les liens vers les affiches officielles et les comptes vérifiés. De plus, la date du 31/12 est mentionnée mais pas clairement pour chaque événement. Ajoute les sources et les tags pour être conforme.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "salome-lemoine",
@@ -526,7 +562,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "sarah-ba",
@@ -566,7 +603,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "assia-lambert",
@@ -606,7 +644,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "tom-bertrand",
@@ -633,7 +672,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 60,
+   "score": 65,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -644,6 +683,12 @@
     },
     {
      "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-20",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -684,7 +729,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "florian-pereira",
@@ -730,7 +776,8 @@
    "propositions": 2,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "victor-meziane",
@@ -770,7 +817,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "nassim-lopez",
@@ -801,7 +849,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "sofiane-blanc",
@@ -832,7 +881,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "baptiste-mansouri",
@@ -863,7 +913,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "emma-pereira",
@@ -903,7 +954,8 @@
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "paul-bertrand",
@@ -943,7 +995,8 @@
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "yanis-bouzid",
@@ -1015,7 +1068,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "mehdi-arnaud",
@@ -1046,7 +1100,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "elias-camara",
@@ -1077,7 +1132,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "amira-martin",
@@ -1115,7 +1171,8 @@
     }
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "mia-leroy",
@@ -1155,7 +1212,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "enzo-caron",
@@ -1186,7 +1244,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "baptiste-garcia",
@@ -1217,7 +1276,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "tom-arnaud",
@@ -1263,7 +1323,8 @@
    "propositions": 2,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "juliette-conti",
@@ -1294,7 +1355,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "heloise-pereira",
@@ -1325,7 +1387,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "dylan-traore",
@@ -1352,7 +1415,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 60,
+   "score": 65,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1363,6 +1426,12 @@
     },
     {
      "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-20",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -1418,7 +1487,8 @@
    "propositions": 2,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "quentin-dupuis",
@@ -1449,7 +1519,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "lea-laurent",
@@ -1510,10 +1581,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-refusee",
+     "texte": "Petits prix, gros vibes : Ton format bonplan est intéressant, mais la liste est trop longue et inclut des événements hors de la période cible. De plus, aucune source officielle n’est fournie. Réduis la sélection à 5-7 soirées, ajoute les liens d’affiche officielle et les tags vérifiés.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "elias-keita",
@@ -1544,7 +1624,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "agathe-dupuis",
@@ -1575,7 +1656,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "dylan-guerin",
@@ -1615,7 +1697,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "lou-ndiaye",
@@ -1655,7 +1738,8 @@
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
    "propositions": 1,
-   "retenues": 1
+   "retenues": 1,
+   "semaines_80": 0
   },
   {
    "id": "samuel-chaouch",
@@ -1695,7 +1779,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "mehdi-saidi",
@@ -1759,7 +1844,8 @@
    "historique": [],
    "derniere_veille": "2026-12-14",
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "lilou-ba",
@@ -1786,11 +1872,21 @@
     "Fever"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables du Nouvel An sur la Côte d'Azur : Bonne structure et titres clairs. Tu as bien limité le nombre d’événements et inclus les liens. Mais tu n’as pas mentionné la vérification des comptes Instagram et tu as omis la date exacte pour le 27/12. Ajoute la date complète et les tags vérifiés pour valider la publication.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 5,
+   "propositions": 1,
+   "retenues": 1,
+   "semaines_80": 0
   },
   {
    "id": "sabrina-colombo",
@@ -1821,7 +1917,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "laura-santos",
@@ -1893,7 +1990,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "diego-colombo",
@@ -1933,7 +2031,8 @@
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 5,
    "propositions": 1,
-   "retenues": 1
+   "retenues": 1,
+   "semaines_80": 0
   },
   {
    "id": "moussa-chaouch",
@@ -1996,7 +2095,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "amira-ricci",
@@ -2077,7 +2177,8 @@
    "propositions": 1,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "laura-nguyen",
@@ -2108,7 +2209,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "maelys-garcia",
@@ -2139,7 +2241,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "malik-benali",
@@ -2211,7 +2314,8 @@
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "semaines_80": 0
   },
   {
    "id": "laura-kaci",
@@ -2238,7 +2342,7 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 60,
+   "score": 65,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -2249,6 +2353,12 @@
     },
     {
      "le": "2026-12-14",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-20",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -2289,7 +2399,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "loic-guerin",
@@ -2320,7 +2431,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "ethan-conti",
@@ -2351,7 +2463,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "thomas-laurent",
@@ -2382,7 +2495,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "karim-santos",
@@ -2489,7 +2603,8 @@
    ],
    "derniere_revue_fonctionnement": "2026-12-12",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 6
+   "comites": 6,
+   "semaines_80": 0
   },
   {
    "id": "nour-caron",
@@ -2522,11 +2637,20 @@
     {
      "le": "2026-12-13",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-20",
+     "type": "proposition-refusee",
+     "texte": "Techno & Tekno : le New Year à ne pas manquer sur la Côte d’Azur : Tu as bien ciblé le techno/tekno, mais la liste dépasse les 10 soirées autorisées et inclut des événements hors de la période 27/12-02/01. Réduis la sélection à 5 soirées, assure-toi que chaque prix est exact et tague les comptes vérifiés.",
+     "points": 0
     }
    ],
    "derniere_revue_fonctionnement": "2026-12-13",
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5
+   "comites": 5,
+   "propositions": 1,
+   "retenues": 0,
+   "semaines_80": 0
   },
   {
    "id": "arthur-nguyen",
@@ -2563,7 +2687,8 @@
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-16"
+   "derniere_revue_fonctionnement": "2026-12-16",
+   "semaines_80": 0
   },
   {
    "id": "arthur-dupuis",
@@ -2646,7 +2771,8 @@
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-19"
+   "derniere_revue_fonctionnement": "2026-12-19",
+   "semaines_80": 0
   },
   {
    "id": "amine-santos",
@@ -2683,7 +2809,8 @@
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-20"
+   "derniere_revue_fonctionnement": "2026-12-20",
+   "semaines_80": 0
   },
   {
    "id": "emma-diallo",
@@ -2709,7 +2836,7 @@
     "programmations des clubs de Nice, Cannes et Monaco",
     "Resident Advisor"
    ],
-   "statut": "avertissement",
+   "statut": "suspendu",
    "score": 35,
    "embauche": "2026-12-10",
    "historique": [
@@ -2724,12 +2851,20 @@
      "type": "proposition-refusee",
      "texte": "Weekend de vibes à Nice : Bonne approche « bonplan », mais le post ne respecte pas la règle des 10 jours pour la première soirée. Attendez 10 jours avant de republier.",
      "points": 0
+    },
+    {
+     "le": "2026-12-20",
+     "type": "suspension",
+     "texte": "score 35 sous l'objectif deux semaines de suite : suspendu 2 semaines",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "suspendu_jusqu_au": "2027-01-03",
+   "semaines_80": 0
   },
   {
    "id": "emma-bouzid",
@@ -2775,7 +2910,8 @@
    "propositions": 2,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 6
+   "comites": 6,
+   "semaines_80": 0
   },
   {
    "id": "samy-camara",
@@ -2902,7 +3038,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 7
+   "comites": 7,
+   "semaines_80": 0
   },
   {
    "id": "enzo-conti",
@@ -2947,7 +3084,8 @@
    "comites": 7,
    "propositions": 1,
    "retenues": 1,
-   "derniere_revue_fonctionnement": "2026-12-17"
+   "derniere_revue_fonctionnement": "2026-12-17",
+   "semaines_80": 0
   },
   {
    "id": "anais-vidal",
@@ -2977,8 +3115,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 6,
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 7,
    "semaines_80": 0
   },
   {
@@ -3010,7 +3148,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "baptiste-meziane",
@@ -3041,7 +3180,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "pauline-saidi",
@@ -3072,7 +3212,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "lina-chaouch",
@@ -3103,7 +3244,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "victor-fontaine",
@@ -3166,7 +3308,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "lisa-boyer",
@@ -3197,7 +3340,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "agathe-romano",
@@ -3260,7 +3404,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "thomas-nguyen",
@@ -3291,7 +3436,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "theo-traore",
@@ -3322,7 +3468,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "valentin-garcia",
@@ -3353,7 +3500,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-18T20:34:41.568Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "theo-ndiaye",
@@ -3384,7 +3532,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "theo-ouali",
@@ -3415,7 +3564,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:10:15.086Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "eva-moreau",
@@ -3478,7 +3628,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-16T18:20:40.717Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "jordan-mercier",
@@ -3509,7 +3660,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "kevin-laurent",
@@ -3572,7 +3724,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "samuel-marchetti",
@@ -3603,7 +3756,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-18T20:34:41.568Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "lea-nguyen",
@@ -3634,7 +3788,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "nathan-lefevre",
@@ -3665,7 +3820,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:10:15.086Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "agathe-vidal",
@@ -3696,7 +3852,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "arthur-lambert",
@@ -3727,7 +3884,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-16T17:50:44.433Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "chloe-mansouri",
@@ -3758,7 +3916,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "nathan-nguyen",
@@ -3789,7 +3948,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 2
+   "comites": 2,
+   "semaines_80": 0
   },
   {
    "id": "solene-ricci",
@@ -3820,7 +3980,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:10:15.086Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "kenza-hamdi",
@@ -3851,7 +4012,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "wassim-haddad",
@@ -3882,7 +4044,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-18T20:31:15.910Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "imane-pereira",
@@ -3913,7 +4076,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
-   "comites": 1
+   "comites": 1,
+   "semaines_80": 0
   },
   {
    "id": "tom-benali",
@@ -3944,7 +4108,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 6
+   "comites": 6,
+   "semaines_80": 0
   },
   {
    "id": "assia-chevalier",
@@ -3975,7 +4140,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "ines-barbier",
@@ -4038,7 +4204,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "alice-aubert",
@@ -4133,7 +4300,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 9
+   "comites": 9,
+   "semaines_80": 0
   },
   {
    "id": "mia-hamdi",
@@ -4172,8 +4340,8 @@
    ],
    "propositions": 1,
    "retenues": 1,
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 10,
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 11,
    "semaines_80": 0
   },
   {
@@ -4237,7 +4405,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 8
+   "comites": 8,
+   "semaines_80": 0
   },
   {
    "id": "nina-amrani",
@@ -4350,7 +4519,8 @@
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 10
+   "comites": 10,
+   "semaines_80": 0
   },
   {
    "id": "quentin-rolland",
@@ -4426,12 +4596,19 @@
      "type": "proposition-retenue",
      "texte": "Techno & Rave à Nice : 4 soirées à ne pas rater : Bon – cohérence des soirées et prix. Ajoutez les dates exactes et assurez‑vous que les affiches sont réelles.",
      "points": 5
+    },
+    {
+     "le": "2026-12-20",
+     "type": "proposition-refusee",
+     "texte": "Noël à l'Antre : Techno & Réveillon 2027 : Bonne description, mais tu n’as fourni qu’un seul événement sans lien officiel ni affiche. Ajoute la source et vérifie que le prix et le lieu correspondent à la fiche. Sans ces éléments, la proposition est incomplète.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 12
+   "comites": 12,
+   "semaines_80": 0
   },
   {
    "id": "karim-torres",
@@ -4462,7 +4639,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "mathis-romano",
@@ -4493,7 +4671,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "theo-meziane",
@@ -4524,7 +4703,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "clara-belkacem",
@@ -4564,7 +4744,8 @@
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 5,
    "propositions": 1,
-   "retenues": 1
+   "retenues": 1,
+   "semaines_80": 0
   },
   {
    "id": "assia-torres",
@@ -4595,7 +4776,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "rayan-dupuis",
@@ -4626,7 +4808,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "melissa-mercier",
@@ -4657,7 +4840,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "camille-ferrari",
@@ -4720,7 +4904,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "assia-mercier",
@@ -4751,7 +4936,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "arthur-guerin",
@@ -4782,7 +4968,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "clara-cohen",
@@ -4863,7 +5050,8 @@
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "manon-barbier",
@@ -4894,7 +5082,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "dounia-esposito",
@@ -4966,7 +5155,8 @@
    "propositions": 1,
    "retenues": 1,
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "clara-lopez",
@@ -5070,7 +5260,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "justine-caron",
@@ -5099,10 +5290,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-20",
+     "type": "proposition-refusee",
+     "texte": "NOUVEL AN 2027 – FORMAT SPÉCIAL à Perlone Nice : Le concept manque de détails : aucune soirée listée, aucune date ni prix. Sans informations concrètes, la proposition ne respecte pas les règles. Ajoute au moins trois soirées avec affiches officielles, dates et prix.",
+     "points": 0
+    }
+   ],
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 5,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "lucas-arnaud",
@@ -5139,7 +5339,8 @@
    ],
    "derniere_revue_fonctionnement": "2026-12-11",
    "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 4
+   "comites": 4,
+   "semaines_80": 0
   },
   {
    "id": "quentin-bonnet",
@@ -5176,7 +5377,8 @@
    ],
    "derniere_revue_fonctionnement": "2026-12-12",
    "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "leila-romano",
@@ -5251,7 +5453,8 @@
    ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 3,
-   "derniere_revue_fonctionnement": "2026-12-17"
+   "derniere_revue_fonctionnement": "2026-12-17",
+   "semaines_80": 0
   },
   {
    "id": "elias-rolland",
@@ -5326,7 +5529,8 @@
    ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 3,
-   "derniere_revue_fonctionnement": "2026-12-19"
+   "derniere_revue_fonctionnement": "2026-12-19",
+   "semaines_80": 0
   },
   {
    "id": "jade-chevalier",
@@ -5363,7 +5567,8 @@
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 4,
-   "derniere_revue_fonctionnement": "2026-12-20"
+   "derniere_revue_fonctionnement": "2026-12-20",
+   "semaines_80": 0
   },
   {
    "id": "juliette-boyer",
@@ -5394,7 +5599,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 3
+   "comites": 3,
+   "semaines_80": 0
   },
   {
    "id": "lucas-keita",
@@ -5425,7 +5631,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 8
+   "comites": 8,
+   "semaines_80": 0
   },
   {
    "id": "karim-camara",
@@ -5456,7 +5663,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 8
+   "comites": 8,
+   "semaines_80": 0
   },
   {
    "id": "lisa-masson",
@@ -5486,8 +5694,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 9,
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 10,
    "semaines_80": 0
   },
   {
@@ -5519,7 +5727,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 7
+   "comites": 7,
+   "semaines_80": 0
   },
   {
    "id": "antoine-ouali",
@@ -5646,7 +5855,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 9
+   "comites": 9,
+   "semaines_80": 0
   },
   {
    "id": "noah-perrin",
@@ -5677,7 +5887,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 9
+   "comites": 9,
+   "semaines_80": 0
   },
   {
    "id": "nassim-giraud",
@@ -5772,7 +5983,8 @@
    "embauche": "2026-12-10",
    "historique": [],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 10
+   "comites": 10,
+   "semaines_80": 0
   },
   {
    "id": "louis-bouzid",
@@ -5834,8 +6046,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 11,
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 12,
    "semaines_80": 0
   },
   {
@@ -5877,7 +6089,8 @@
    ],
    "derniere_revue_fonctionnement": "2026-12-20",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 6
+   "comites": 6,
+   "semaines_80": 0
   },
   {
    "id": "raphael-benali",
@@ -5914,7 +6127,8 @@
    ],
    "derniere_revue_fonctionnement": "2026-12-12",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5
+   "comites": 5,
+   "semaines_80": 0
   },
   {
    "id": "axel-camara",
@@ -6027,7 +6241,8 @@
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-19"
+   "derniere_revue_fonctionnement": "2026-12-19",
+   "semaines_80": 0
   },
   {
    "id": "clement-haddad",
@@ -6504,7 +6719,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 56,
+   "score": 59,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -6528,11 +6743,17 @@
      "type": "prime-source",
      "texte": "source https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse : 1 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-20",
+     "type": "prime-source",
+     "texte": "source https://nouvelle-vague.com/ : 12 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
-    "https://nouvelle-vague.com/": "2026-12-12",
+    "https://nouvelle-vague.com/": "2026-12-20",
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14"
    },
    "derniere_revue_fonctionnement": "2026-12-12"
@@ -6573,8 +6794,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 62
+   "dernier_comite": "2026-12-20T23:26:06.287Z",
+   "comites": 63
   }
  ]
 }
