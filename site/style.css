@@ -3015,3 +3015,13 @@ p.retour{display:block;text-align:center;background:none;border:0;padding-inline
 .ariane-liste i{font-style:normal;color:var(--corail)}
 [dir=rtl] .ariane-liste i{display:inline-block;transform:scaleX(-1)}
 @media(min-width:980px){.ariane-liste{padding-inline:max(40px,50vw - 620px)}}
+
+/* 20/12/2026 (contrôle qualité, ordinateur : journée de 2 soirées + panneau « week-end », la carte sans grande affiche s'arrêtait
+   283 px plus haut que ses voisines, trou noir dessous) : dans une rangée complétée par ce panneau, les cartes prennent la hauteur
+   de la rangée et c'est la zone d'affiche qui s'allonge (affiche entière sur son fond flou), jamais un aplat crème vide. */
+@media(min-width:760px){
+  .grille:has(> .carte-suggestion){align-items:stretch}
+  .grille:has(> .carte-suggestion) > .carte{align-self:stretch}
+  .grille:has(> .carte-suggestion) > .carte > .affiche{flex:1 0 auto}
+  .grille:has(> .carte-suggestion) > .carte > .infos{flex-grow:0}
+}

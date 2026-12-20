@@ -22,7 +22,13 @@ test('panel21 1 : ordinateur : une carte courte n\'est jamais étirée à la hau
   assert.ok(regles('.jour.jour-court').some((d) => /align-items:start/.test(d)));
   const apres21 = css.slice(css.indexOf('.grille,.jour.jour-court{align-items:start}'));
   assert.ok(apres21.length > 100, 'bloc du tour 21 présent');
-  assert.doesNotMatch(apres21, /\.grille[^{}]*\{[^{}]*align-(?:items|self):stretch/, 'rien ne remet l\'étirement après le tour 21');
+  // 20/12/2026 : seule exception, la rangée complétée par le panneau « week-end » (.carte-suggestion, 1 ou 2 soirées) : la carte courte
+  // laissait un trou noir de 283 px (contrôle qualité). Elle prend la hauteur de la rangée, mais c'est sa zone d'affiche qui s'allonge
+  // (fond flou), jamais le bloc crème : vérifié juste en dessous. Toute autre règle d'étirement reste interdite.
+  const horsSugg = apres21.replace(/\.grille:has\(> ?\.carte-suggestion\)[^{}]*\{[^{}]*\}/g, '');
+  assert.doesNotMatch(horsSugg, /\.grille[^{}]*\{[^{}]*align-(?:items|self):stretch/, 'rien ne remet l\'étirement après le tour 21');
+  assert.match(css, /\.grille:has\(> ?\.carte-suggestion\) ?> ?\.carte ?> ?\.affiche\{flex:1 0 auto\}/);
+  assert.match(css, /\.grille:has\(> ?\.carte-suggestion\) ?> ?\.carte ?> ?\.infos\{flex-grow:0\}/);
   assert.ok(regles('.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo)').every((d) => !/align-self:stretch/.test(d)));
 });
 

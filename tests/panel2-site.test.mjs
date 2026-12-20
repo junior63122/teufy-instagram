@@ -116,7 +116,11 @@ test('accueil un soir sans soirée : d\'abord les clubs et bars ouverts (vraies 
   const lieux = [{ nom: 'Le Club', slug: 'le-club-nice', ville: 'Nice', type: 'club', photo: 'site/lieux/x.jpg', score: 1, details: { horaires: 'jeu–sam 23h–5h' } }, { nom: 'Sans Horaires', slug: 'sh', ville: 'Nice', type: 'bar' }];
   const src = lieuxSoirAccueil(lieux);
   assert.match(src, /id="soir-lieux-source" hidden/);
-  assert.match(src, /data-horaires="/);
+  // 20/12/2026 (budget de poids) : données JSON entre apostrophes, sans « &quot; » ; &, ' et < toujours échappés.
+  assert.match(src, /data-horaires='\[\{"j":\[4,5,6\]/);
+  const piege = lieuxSoirAccueil([{ ...lieux[0], soirs: [['2026-12-31', '23:00', 'x', "L'<img src=x onerror=alert(1)>&"]] }]);
+  assert.match(piege, /data-soirs='[^']*L&#39;&lt;img src=x onerror=alert\(1\)&gt;&amp;/);
+  assert.doesNotMatch(piege, /<img src=x/);
   assert.doesNotMatch(src, /Sans Horaires/, 'jamais un lieu sans horaires publiés');
   const html = F.htmlPasCeSoir('fr', { lienLieux: 'ce-soir/#lieux-ouverts', prochaine: { nom: 'X', url: 'soiree/x/', quand: 'jeudi' }, lieux: ['<a class="fiche-lieu lieu-mini">Le Club</a>'] }, echap);
   // Panel tour 18 : le message n'est plus une petite ligne grise en pied ; il titre le bloc, avant les lieux ouverts.

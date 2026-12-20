@@ -20,6 +20,16 @@ const ok = (cond, msg) => { if (!cond) echecs.push(msg); return !!cond; };
 // 08/12/2026 : la première fiche par ordre alphabétique était une page de redirection (soirée retirée) : on prend une vraie fiche.
 const vraieFiche = (d) => { try { return !/http-equiv="refresh"|name="teufy-ancienne-fiche"/.test(fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8')); } catch { return false; } };
 const premiereSoiree = fs.readdirSync(path.join(ROOT, 'soiree')).find(vraieFiche);
+// 20/12/2026 : le contrôle WhatsApp lisait la fiche fixe « la-tocardise-2026-11-14 », passée depuis (une fiche « Soirée terminée »
+// n'a plus de bouton « Proposer à mes potes », exprès). On prend la première vraie fiche d'une soirée à venir (date du dossier).
+const ficheAVenir = fs.readdirSync(path.join(ROOT, 'soiree')).filter((d) => (d.match(/(\d{4}-\d{2}-\d{2})$/) || [])[1] >= new Date().toISOString().slice(0, 10)).find((d) => vraieFiche(d) && !/<title>Soirée terminée/.test(fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8')));
+// Même date (20/12/2026) : le contrôle « compte Instagram de l'organisateur mis en avant » ouvrait cette même fiche, devenue une
+// redirection vers « /#agenda » : la navigation suivante (Monaco) était interrompue. On prend une fiche à venir dont les données
+// structurées nomment un organisateur avec son compte Instagram (organizer.url), et la carte de l'organisateur doit y être visible.
+const ficheOrga = (() => { for (const d of fs.readdirSync(path.join(ROOT, 'soiree')).filter((d) => (d.match(/(\d{4}-\d{2}-\d{2})$/) || [])[1] >= new Date().toISOString().slice(0, 10))) {
+  let t = ''; try { t = fs.readFileSync(path.join(ROOT, 'soiree', d, 'index.html'), 'utf8'); } catch { continue; }
+  if (/http-equiv="refresh"|<title>Soirée terminée/.test(t)) continue;
+  const m = t.match(/"organizer":\{"@type":"Organization","name":"[^"]*","url":"https:\/\/www\.instagram\.com\/([\w.]+)\/"/); if (m) return { id: d, insta: m[1] }; } return null; })();
 const soireePromo = fs.readdirSync(path.join(ROOT, 'soiree')).filter(vraieFiche).find((d) => /frigo|ref-session/.test(d)) || premiereSoiree;
 const PAGES = ['', 'en/', 'ar/', 'zh/', 'soirees-nice/', 'soirees-cannes/', 'soirees-monaco/', 'soirees-antibes/', 'soirees-shatta/', 'soirees-techno/', `soiree/${premiereSoiree}/`, `ar/soiree/${premiereSoiree}/`,
   'festivals/', 'clubs-bars/', 'france/', 'actus/', 'partenaires/', 'ambassadeurs/', 'bde/', 'dates/', 'restaurants/', 'activites/', 'a-propos/', 'faq/', 'occitanie/', 'ce-soir/', 'clubs-bars/high-club-nice/', 'soirees-toulon/', 'mentions-legales/', 'cgu/', 'cgv/', 'confidentialite/', 'existe-pas/'];
@@ -257,12 +267,17 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
       return { liveOk: !live || live.hidden || [...live.querySelectorAll('.carte')].every((c) => c.querySelector('.statut.en-cours')), tardOk: !tard || tard.hidden || [...tard.querySelectorAll('.carte')].every((c) => !c.querySelector('.statut.en-cours')), titres: [...document.querySelectorAll('.groupe-soir:not([hidden]) h3')].map((h) => h.textContent) }; });
     ok(g.liveOk && g.tardOk && g.titres.length >= 1, `${nom} : « En ce moment » et « Plus tard ce soir » mélangés (${g.titres.join(' / ')})`);
     }
-    await p.fill('#recherche-hero', 'shatta'); await p.locator('.hero-recherche button[type=submit]').click({ force: true }).catch(() => p.press('#recherche-hero', 'Enter'));
-    await p.waitForURL(/[?&]q=shatta/, { timeout: 8000 }).catch(() => {});
+    // 20/12/2026 : « shatta » était fixe ; à la date du test (samedi qui vient), plus aucune soirée shatta à venir dans les données
+    // (la seule était le 20/12) : la recherche ne pouvait que tout montrer. On cherche le premier style de cette liste présent sur
+    // une partie seulement des soirées affichées (shatta d'abord, comme avant) : même contrôle (la recherche filtre, elle est dans l'adresse).
+    const mot = await p.evaluate(() => { const v = [...document.querySelectorAll('.liste .carte:not([hidden])')].map((c) => ` ${c.dataset.styles || ''} `);
+      return ['shatta', 'techno', 'house', 'afro', 'rap', 'commercial', 'live'].find((m) => { const k = v.filter((x) => x.includes(` ${m} `)).length; return k > 0 && k < v.length; }) || 'shatta'; });
+    await p.fill('#recherche-hero', mot); await p.locator('.hero-recherche button[type=submit]').click({ force: true }).catch(() => p.press('#recherche-hero', 'Enter'));
+    await p.waitForURL(new RegExp(`[?&]q=${mot}`), { timeout: 8000 }).catch(() => {});
     for (let i = 0; i < 20 && (await p.locator('.liste .carte:not([hidden])').count()) >= total; i++) await p.waitForTimeout(200);
     const nShatta = await p.locator('.liste .carte:not([hidden])').count();
-    ok(nShatta > 0 && nShatta < total, `${nom} : la recherche « shatta » ne filtre pas (${nShatta}/${total})`);
-    ok(new URL(p.url()).searchParams.get('q') === 'shatta', `${nom} : la recherche n'est pas dans l'adresse`);
+    ok(nShatta > 0 && nShatta < total, `${nom} : la recherche « ${mot} » ne filtre pas (${nShatta}/${total})`);
+    ok(new URL(p.url()).searchParams.get('q') === mot, `${nom} : la recherche n'est pas dans l'adresse`);
     const champ = (await p.locator('#recherche').count()) ? '#recherche' : '#recherche-hero';
     await p.locator(champ).fill('zzzzzz'); await attendreNb(p, '.liste .carte:not([hidden])', 0); // CI plus lente ; pas de waitForFunction (eval bloqué par la CSP sous Firefox)
     ok(await p.locator('.liste .carte:not([hidden])').count() === 0 && await p.locator('#aucune').isVisible(), `${nom} : pas de message « aucune soirée »`);
@@ -550,11 +565,10 @@ if (require.main === module && process.argv[2] !== '--poids') (async () => {
         return trou; }).length);
       ok(trous === 0, `${nom} : ${trous} grille(s) de soirées avec un trou visible (${pg || 'accueil'})`); }
     await p.goto(B, { waitUntil: 'load' });
-    const wa = await p.evaluate(async (B) => { const r = await fetch(B + 'soiree/la-tocardise-2026-11-14/'); if (!r.ok) return 'absente'; const t = await r.text(); return /wa\.me\/\?text=[^"]*soiree%2Fla-tocardise/.test(t) ? 'ok' : 'manquant'; }, B);
+    const wa = ficheAVenir ? await p.evaluate(async ([B, id]) => { const r = await fetch(B + `soiree/${id}/`); if (!r.ok) return 'absente'; const t = await r.text(); return t.includes(`wa.me/?text=`) && t.includes(encodeURIComponent(`soiree/${id}/`)) ? 'ok' : 'manquant'; }, [B, ficheAVenir]) : 'manquant';
     ok(wa !== 'manquant', `${nom} : bouton « Proposer à mes potes » (WhatsApp) absent ou sans lien de la soirée`);
     ok(await p.locator('.menu-complet .menu-villes .nb-nav').count() > 0 && await p.locator('.nav .g-villes .nb-nav').count() > 0, `${nom} : nombre de soirées absent à côté des villes dans les menus`);
-    const orga = await p.evaluate(async () => { const a = document.querySelector('.liste .carte h3 a'); return a ? a.href : ''; });
-    if (orga) { await p.goto(B + 'soiree/la-tocardise-2026-11-14/', { waitUntil: 'load' }).catch(() => {}); if (await p.locator('h1').count()) ok(await p.locator('.orga-carte[href*="instagram.com/_lestocards_"]').isVisible().catch(() => false) || !/Tocardise/.test(await p.locator('h1').innerText()), `${nom} : le compte Instagram de l'organisateur n'est pas mis en avant`); }
+    if (ficheOrga) { await p.goto(B + `soiree/${ficheOrga.id}/`, { waitUntil: 'load' }); ok(await p.locator(`.orga-carte[href*="instagram.com/${ficheOrga.insta}/"]`).first().isVisible().catch(() => false), `${nom} : le compte Instagram de l'organisateur n'est pas mis en avant (${ficheOrga.id})`); }
     } catch (e) { echecs.push(`${nom} : étape interrompue (${e.message.split('\n')[0]} @l.${(String(e.stack).match(/tester-site\.cjs:(\d+)/) || [])[1] || '?'})`); }
     // --- Vidéo d'en-tête : quand une page en a une, elle tourne en entier et en boucle, pas seulement 2 secondes ---
     // Panel tour 14 (09/12/2026) : plus de vidéo ni de photo d'ambiance en tête de Monaco, ses propres affiches seulement (comme les

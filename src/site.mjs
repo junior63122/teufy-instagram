@@ -20,7 +20,7 @@ import { plageIncoherente } from './horaires-osm.mjs';
 import { cssCritique, groupeCritique } from './css-critique.mjs';
 import { STYLES as STYLES_MUSIQUE, PAGES_STYLES, FESTIVALS, RENDEZ_VOUS, PARTENAIRE, AMBASSADEUR, BDE, LEGAL, PAGES_LEGALES, NOMS_LEGAUX, RE_ETUDIANT, RE_FESTIVAL, SORTIES, SPOTS_DATE, FAQ } from './site-contenus.mjs';
 import { VILLES_FRANCE, VILLES_OCCITANIE, villeOccitanie, fusionner, PAS_BILLETTERIE } from './recherche.mjs';
-import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, sourceActuPrecise, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu, datesActuSoiree } from './filtre-agenda.mjs';
+import { pasUnArtiste, lienMortConnu, datesLuesCompatibles, dateLueCompatible, afficheNouvelAn, filtrerActus, sourceActuPrecise, NETTETE_MIN, titreGenerique, titreTraduit, sansPromesse, soireeDeLActu, datesActuSoiree, sansPhrasesCreuses } from './filtre-agenda.mjs';
 const nomDomaine = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 import * as LLM from './llm.mjs';
 import { compteOrganisateur, comptesConfirmes, cleLieu as cleNomLieu, origineAgregateur } from './comptes.mjs';
@@ -831,10 +831,16 @@ export function fusionnerPartenaires(logos = [], comptes = []) {
 // du moment (engagement Instagram récent, surtout les commentaires, et nombre de soirées à venir). Cache : contenus/lieux-nuit.json.
 const LIEUX = path.join(ROOT, 'contenus', 'lieux-nuit.json');
 const cleFusion = (l) => `${l?.nom || ''}|${l?.ville || ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9|]+/g, '');
+// 20/12/2026 (« virage mythique de la F1 », La Rascasse, remis par la recherche web de la semaine alors que le panel 6 l'avait retiré
+// à la main le 08/12) : la description d'un lieu trouvé par la recherche web passe par le même nettoyage que les soirées
+// (sansPhrasesCreuses : « enflamme ») et perd les adjectifs de jugement « mythique » et « légendaire ».
+export const descriptionLieuPropre = (d) => (typeof d === 'string' && d
+  ? sansPhrasesCreuses(d.replace(/\s+(?:mythiques?|l[ée]gendaires?)\b/giu, '').replace(/\b(?:mythiques?|l[ée]gendaires?)\s+/giu, '')).replace(/\s{2,}/g, ' ').trim()
+  : d);
 /** Lieux de la recherche web ajoutés aux lieux connus, sans jamais réduire la liste (une recherche ratée ne vide pas l'annuaire). */
 export function ajouterLieuxWeb(anciens = [], nouveaux = []) {
-  const par = new Map((anciens || []).filter((l) => l?.nom).map((l) => [cleFusion(l), l]));
-  for (const l of nouveaux || []) if (l?.nom) { const k = cleFusion(l); const a = par.get(k) || {}; par.set(k, { ...a, ...Object.fromEntries(Object.entries(l).filter(([, v]) => v !== '' && v != null)) }); }
+  const par = new Map((anciens || []).filter((l) => l?.nom).map((l) => [cleFusion(l), l.description ? { ...l, description: descriptionLieuPropre(l.description) } : l]));
+  for (const l0 of nouveaux || []) if (l0?.nom) { const l = l0.description ? { ...l0, description: descriptionLieuPropre(l0.description) } : l0; const k = cleFusion(l); const a = par.get(k) || {}; par.set(k, { ...a, ...Object.fromEntries(Object.entries(l).filter(([, v]) => v !== '' && v != null)) }); }
   return [...par.values()];
 }
 // Panel tour 24 (Honey Club affiché « Salle de concert » d'après une fiche Songkick notée « _fiabilite: faible » alors qu'OpenStreetMap
@@ -3727,6 +3733,10 @@ export const fermetureMax = (plages = []) => { const l = (plages || []).filter((
   if (!l.length) return null; const m = (h) => +h.slice(0, 2) * 60 + +h.slice(3); return Math.max(...l.map((x) => (m(x.a) <= m(x.de) ? m(x.a) + 1440 : m(x.a)))); };
 /** 0 : lieu de nuit (club, ou fermeture à 2 h ou plus tard) ; 1 : le reste (lounge, bar qui ferme tôt). */
 export const rangNuitLieu = (l = {}, H = null) => (l.type === 'club' || (fermetureMax(H?.plages) ?? 0) >= 26 * 60 ? 0 : 1);
+// 20/12/2026 (poids : partie fixe de l'accueil 116 095 o pour un budget de 113 864, venue des 36 lieux du bloc « ouverts ce soir »,
+// 28 la veille) : les données JSON de ce bloc caché sont écrites entre apostrophes, sans « &quot; » (6 octets par guillemet, 572 par
+// accueil) ; &, ' et < restent échappés : une donnée piégée ne sort jamais de l'attribut. dataset rend la même chaîne qu'avant.
+export const escJsonAttr = (v) => JSON.stringify(v).replace(/[&'<>]/g, (c) => ({ '&': '&amp;', "'": '&#39;', '<': '&lt;', '>': '&gt;' }[c]));
 export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr', max = 40 } = {}) {
   // Panel tour 13 (jeunes : Le Six et Opera sans aucun visuel au milieu de logos ronds) : la vraie photo du lieu (relue, jamais une
   // affiche) quand on l'a, sinon son logo ; un lieu sans aucun visuel n'entre plus dans le bloc de l'accueil.
@@ -3739,7 +3749,7 @@ export function lieuxSoirAccueil(lieux, { tr = (x) => x, base = '', lang = 'fr',
   // plus tard) passent avant les lounges et bars qui ferment tôt ; puis l'ordre des villes.
   const L = [...nice, ...tous.filter((x) => rangVille(x.l.ville))].slice(0, max).sort((a, b) => rangNuitLieu(a.l, a.H) - rangNuitLieu(b.l, b.H) || rangVille(a.l.ville) - rangVille(b.l.ville));
   if (!L.length) return '';
-  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires="${esc(JSON.stringify(H.plages))}"${H.saison ? ` data-saison="${H.saison === true ? '1' : esc(JSON.stringify(H.saison))}"` : ''}${l.soirs?.length ? ` data-soirs="${esc(JSON.stringify(l.soirs))}"` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(villeLangue(l.ville, null, lang))}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
+  return `<div id="soir-lieux-source" hidden>${L.map(({ l, H, v }) => `<a class="fiche-lieu lieu-mini" href="${base}${pre(lang)}clubs-bars/${esc(l.slug)}/" data-ville="${esc(slug(l.ville || ''))}"${rangNuitLieu(l, H) ? '' : ` data-nuit="${l.type === 'club' ? 'club' : '1'}"`} data-horaires='${escJsonAttr(H.plages)}'${H.saison ? ` data-saison='${H.saison === true ? '1' : escJsonAttr(H.saison)}'` : ''}${l.soirs?.length ? ` data-soirs='${escJsonAttr(l.soirs)}'` : ''}><img${v.photo ? ' class="lieu-photo"' : ''} src="${base}${esc(v.src)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>${esc(tr(TYPES_NOMS[l.type] || ''))}${l.ville ? ` · ${esc(villeLangue(l.ville, null, lang))}` : ''}</small><b>${esc(l.nom)}</b><span class="lieu-statut" hidden></span></span></a>`).join('')}</div>`;
 }
 function page({ lang, t, tr, base, compte, T, soirees, posts, now, maj, partenaires, lieux }) {
   const handle = compte.replace(/^@/, '');

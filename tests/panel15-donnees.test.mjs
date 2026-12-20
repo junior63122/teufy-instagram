@@ -129,7 +129,17 @@ test('suggestions 跨年 : titres des fêtes traduits (gabarit « Nouvel An : X 
 test("italien : « Nightcore Music festa di Natale » corrigé (verbe), aucune phrase « X festa di Natale a »", () => {
   const tr = JSON.parse(lire('contenus/traductions.json'));
   assert.match(tr['it|312e28263d78'], /^Nightcore Music festeggia il Natale a L’Antre/);
-  for (const [k, v] of Object.entries(tr)) if (k.startsWith('it|')) assert.doesNotMatch(String(v), /^[A-Z][\w’' ]+ festa di Natale a /, k);
+  // 20/12/2026 : le contrôle visait « Nom festa di Natale a » (nom employé comme verbe). L'ancienne expression prenait aussi la
+  // phrase correcte « Il collettivo … riunisce la sua community per la grande festa di Natale a La Séguinière » : on regarde
+  // maintenant le mot juste avant « festa » ; un article, un adjectif ou une préposition (la, una, grande, alla…) font une phrase juste.
+  const AVANT_OK = new Set(['la', 'una', 'grande', 'bella', 'sua', 'loro', 'nostra', 'alla', 'della', 'nella', 'per', 'di', 'e', 'una', 'vera', 'tradizionale']);
+  for (const [k, v] of Object.entries(tr)) if (k.startsWith('it|')) {
+    const m = String(v).match(/^[A-Z][\w’' ]* ([\w’']+) festa di Natale a /u);
+    assert.ok(!m || AVANT_OK.has(m[1].toLowerCase()), `${k} : ${v}`);
+  }
+  // L'ancienne faute est toujours détectée.
+  const m0 = 'Nightcore Music festa di Natale a L’Antre'.match(/^[A-Z][\w’' ]* ([\w’']+) festa di Natale a /u);
+  assert.ok(m0 && !AVANT_OK.has(m0[1].toLowerCase()));
 });
 
 test('kit presse : la capture de fiche n\'est plus l\'ancienne (titre brut « BRODINSKI (+ Tobhi TM & Friends / Lariate Club) »)', () => {

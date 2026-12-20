@@ -143,6 +143,15 @@ test('panel6 4 : « enflamment » et « mythique » remplacés par des tournures
   assert.ok(!/mythique|enflamm/i.test(textes));
 });
 
+test('panel6 4 (20/12/2026) : la recherche web des lieux ne remet plus « mythique » ni « enflamme » dans une description', async () => {
+  const { ajouterLieuxWeb } = await import('../src/site.mjs');
+  const r = ajouterLieuxWeb([{ nom: 'Jimmy’z', ville: 'Monaco', description: 'Club mythique depuis 50 ans, DJ internationaux.' }],
+    [{ nom: 'La Rascasse', ville: 'Monaco', description: 'Établissement culte situé sur le virage mythique de la F1, DJ sets jusqu’à l’aube.' }]);
+  assert.equal(r.find((l) => l.nom === 'La Rascasse').description, 'Établissement culte situé sur le virage de la F1, DJ sets jusqu’à l’aube.');
+  assert.equal(r.find((l) => /Jimmy/.test(l.nom)).description, 'Club depuis 50 ans, DJ internationaux.');
+  assert.ok(!/mythique|enflamm/i.test(JSON.stringify(r)));
+});
+
 test('panel6 5 : texte recopié en français et en anglais : seule la partie française reste', () => {
   assert.equal(uneSeuleLangue('Jeudi 17 décembre @ High club - NICE. Thursday December 17th @ High club - NICE. Soirée étudiante, entrée 15 € sur place. Entrance fee 15€ on site.'),
     'Jeudi 17 décembre @ High club - NICE. Soirée étudiante, entrée 15 € sur place.');
