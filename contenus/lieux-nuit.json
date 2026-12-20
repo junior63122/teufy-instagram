@@ -1321,6 +1321,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1328,6 +1333,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2317,7 +2323,7 @@
    "type": "club",
    "ville": "Nice",
    "adresse": "2 Rue Bréa, 06300 Nice",
-   "site": "https://www.kwartzclub.com",
+   "site": "",
    "description": "Club intimiste du Vieux-Nice doté d'un gros soundsystem dédié à la musique techno, tech-house et électro pointue.",
    "instagram_non_verifie": "kwartzclub"
   },
@@ -2401,7 +2407,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-20T10:25:38.311Z",
+    "le": "2026-12-20T11:18:58.793Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -2539,7 +2545,7 @@
    "ville": "Villefranche-sur-Mer",
    "adresse": "Promenade des Marinières, 06230 Villefranche-sur-Mer",
    "instagram": "",
-   "site": "https://delibolesbains.com",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -2623,7 +2629,7 @@
    "ville": "Saint-Laurent-du-Var",
    "adresse": "Port de Plaisance, Quai La Pérouse, 06700 Saint-Laurent-du-Var",
    "instagram": "",
-   "site": "https://thewindsoririshpub.com",
+   "site": "",
    "description": "Taverne irlandaise conviviale située sur le port, animée par des concerts en direct et des soirées thématiques.",
    "soirees": [],
    "stylesSoirees": [],
@@ -2640,7 +2646,7 @@
    "ville": "Saint-Laurent-du-Var",
    "adresse": "167 Promenade des Flots Bleus, 06700 Saint-Laurent-du-Var",
    "instagram": "",
-   "site": "https://www.baystarcafe.com",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -2713,7 +2719,7 @@
    "ville": "Cagnes-sur-Mer",
    "adresse": "72 Promenade de la Plage, 06800 Cagnes-sur-Mer",
    "instagram": "",
-   "site": "https://www.cafeleffecagnes.fr",
+   "site": "",
    "description": "Pub et brasserie du bord de mer très fréquenté pour les retransmissions de matchs et les afterworks animés.",
    "soirees": [],
    "stylesSoirees": [],
@@ -2771,7 +2777,7 @@
    "ville": "Cannes",
    "adresse": "Casino Barrière Le Croisette (Palais des Festivals), 1 Espace Lucien Barrière, 06400 Cannes",
    "instagram": "",
-   "site": "https://bisousbisouscannes.com",
+   "site": "",
    "description": "Club du groupe Barrière installé au-dessus du Casino Barrière Le Croisette, au Palais des Festivals, avec une grande terrasse sur le port.",
    "soirees": [],
    "stylesSoirees": [],
@@ -2898,6 +2904,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -2905,6 +2916,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3045,7 +3057,7 @@
    "ville": "Antibes",
    "adresse": "38 Boulevard d'Aguillon, 06600 Antibes",
    "instagram": "",
-   "site": "https://hopstore-antibes.com",
+   "site": "",
    "description": "Pub irlandais du Vieil Antibes, près du port, avec musique live et DJ du mercredi au samedi en été.",
    "typeOsm": "pub",
    "lat": 43.5829242,
@@ -3080,7 +3092,7 @@
    "ville": "Antibes",
    "adresse": "12 Rue Aubernon, 06600 Antibes",
    "instagram": "",
-   "site": "https://drinkersclub.fr",
+   "site": "",
    "description": "",
    "typeOsm": "bar",
    "lat": 43.58209,
@@ -3116,7 +3128,7 @@
    "type": "bar",
    "ville": "Antibes",
    "adresse": "25 Cours Masséna, 06600 Antibes",
-   "site": "https://absinthebarantibes.fr",
+   "site": "",
    "description": "Petit bar en cave voûtée du Vieil Antibes consacré à l'absinthe, avec fontaines anciennes et soirée piano les vendredis et samedis.",
    "typeOsm": "bar",
    "lat": 43.5808449,
@@ -3259,6 +3271,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3266,6 +3283,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3299,7 +3317,7 @@
    "ville": "Mandelieu-la-Napoule",
    "adresse": "Avenue du Capitaine de Corvette Guilbaud, 06210 Mandelieu-la-Napoule",
    "instagram": "",
-   "site": "https://laboheme-mandelieu.com",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -3334,7 +3352,7 @@
    "ville": "Vallauris",
    "adresse": "109 Avenue des Frères Roustan (Port Camille Rayon), 06220 Golfe-Juan",
    "instagram": "",
-   "site": "https://port-camille-rayon.fr/portfolio/le-cargo/",
+   "site": "",
    "description": "Bar festif du port proposant des concerts de reprises pop-rock en direct.",
    "soirees": [],
    "stylesSoirees": [],
@@ -3369,7 +3387,7 @@
    "ville": "Le Cannet",
    "adresse": "52 Boulevard Sadi Carnot, 06110 Le Cannet",
    "instagram": "",
-   "site": "https://www.lecomptoirdelalba.fr",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -3385,7 +3403,7 @@
    "type": "club",
    "ville": "Monaco",
    "adresse": "18 Route de la Piscine, 98000 Monaco (Port Hercule)",
-   "site": "https://www.mkmonaco.com",
+   "site": "",
    "description": "Clubbing intimiste et énergique très populaire auprès des étudiants et des 18–25 ans de la région, avec des soirées animées au son du hip-hop, du reggaeton et de la house commerciale.",
    "instagram_non_verifie": "mkclubmonaco"
   },
@@ -3586,6 +3604,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3593,6 +3616,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -3608,7 +3632,7 @@
    "ville": "Monaco",
    "adresse": "10 Avenue Princesse Grace (Grimaldi Forum, 2e étage), 98000 Monaco",
    "instagram": "twigamontecarlo",
-   "site": "https://twigaworld.com/monaco/",
+   "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
    "soirees": [
     "new-year-s-eve-twiga-monte-carlo-2026-12-31"
@@ -3804,7 +3828,7 @@
    "ville": "Menton",
    "adresse": "51 quai Bonaparte, 06500 Menton",
    "instagram": "",
-   "site": "https://www.menton-riviera-merveilles.fr/commerces/le-new-pub-6468779/",
+   "site": "",
    "description": "",
    "typeEquipe": true,
    "soirees": [],
@@ -3888,7 +3912,7 @@
    "ville": "Toulon",
    "adresse": "1 Boulevard Pierre Toesca, 83000 Toulon",
    "instagram": "",
-   "site": "https://boysparadise.fr/",
+   "site": "",
    "description": "Club gay historique du centre de Toulon, qui accueille aussi des soirées queer (ex. Dérapage).",
    "typeOsm": "nightclub",
    "lat": 43.1284824,
@@ -3922,7 +3946,7 @@
    "ville": "Toulon",
    "adresse": "11 Rue Gimelli, 83000 Toulon",
    "instagram": "",
-   "site": "https://theduke-toulon.com/",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -4144,7 +4168,7 @@
    "ville": "Bandol",
    "adresse": "Boulevard Victor Hugo, 83150 Bandol",
    "instagram": "",
-   "site": "https://palmb.fr/",
+   "site": "",
    "description": "",
    "soirees": [],
    "stylesSoirees": [],
@@ -4161,7 +4185,7 @@
    "ville": "Hyères",
    "adresse": "28 Avenue du Docteur Robin, 83400 Hyères",
    "instagram": "",
-   "site": "https://saintbarth-hyeres.com/",
+   "site": "",
    "description": "Bar festif du port d'Hyères réputé pour sa terrasse animée et ses DJ sets mêlant hip-hop, shatta et hits actuels.",
    "soirees": [],
    "stylesSoirees": [],
@@ -4241,6 +4265,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4248,6 +4277,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

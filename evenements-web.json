@@ -7,6 +7,102 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (garecroisette)",
+      "name": "La Mescla – Happy Hour & Mixology + DJ set",
+      "start": "2026-12-26T17:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhKvw57GqhM/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/953986814_18039115421854803_1450158055786477549_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VwIPrttlYXwQ7kNvwFOUZK3&_nc_oc=Adp1JYBmpVXIxoaQ59EFW-wKGVQON8AP49YmTtsUgz0NFHygKcAxWhax-gZTlVIJqzc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=F1wBZFXigkOI07ijN08ORg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX0J0-kMacXSk-8bgjKDa31rt4UODjaRTXSt57dK1VIyg&oe=6B2D725A",
+      "price": 0,
+      "tags": [
+        "amapiano",
+        "shatta",
+        "zouk",
+        "dancehall",
+        "bouyon"
+      ],
+      "description": "Le 26 décembre, la Gare Maritime de Cannes se transforme en un vrai laboratoire du son : happy hour de 18 h à 20 h, atelier de mixologie à 19 h, puis le DJ set de lamesclafestival qui balance amapiano, shatta, zouk, dancehall et bouyon jusqu’à 2 h du matin. Entrée libre, ambiance festive et cocktails à gogo, parfait pour bien commencer les fêtes. Dress code : soirée décontractée, prépare‑toi à danser !",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Première soirée de la série, bonne visibilité locale, post Instagram avec 127 likes.",
+      "accroche": "Happy hour, atelier de mixologie et DJ set amapiano‑shatta à la Gare Maritime de Cannes !",
+      "instagram": [
+        "garecroisette"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram (garecroisette)",
+      "name": "Platurne – New Year Techno Blast",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhKvw57GqhM/",
+      "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/950136186_18038276870854803_7424548308307769636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NtBUAlYBYckQ7kNvwFiGcik&_nc_oc=AdrAuJ1go-T7QbUGRkag_HTCKbeZPJAFTed3ZARQ0IumLAZF4U_YWsZoESDRu-VwILg&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0_f2OAQSu4CMzawa_NTmVw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWbnWg8PJrvrBajW8kebuaagXvPraNz4Q48oLC1AjCusg&oe=6B206C79",
+      "price": 0,
+      "tags": [
+        "techno",
+        "trance",
+        "hard bounce"
+      ],
+      "description": "Le 31 décembre, la nuit du Nouvel An s’allume à la Gare Maritime de Cannes avec La Platurne qui propose une soirée 100 % techno de 21 h à 4 h. Le line‑up comprend SPÆCE, LUI, LOVI_TESS et NO2THEG, des têtes d’affiche reconnues dans la scène techno française. Entrée libre mais réservations obligatoires via le lien en bio. Dress code : club / noir, prépare‑toi à danser jusqu’au petit matin pour bien démarrer 2027.",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Événement phare du Nouvel An, forte visibilité, plusieurs artistes techno connus.",
+      "accroche": "Nouvel An 2027 en techno pure à la Gare Maritime de Cannes !",
+      "instagram": [
+        "garecroisette",
+        "spaece.sound",
+        "lui_wav"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DgxBiv6kd8g/",
+      "lien_verifie": "https://www.instagram.com/p/DgxBiv6kd8g/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "sources_sites": [
+        "Instagram (garecroisette)",
+        "Instagram – garecroisette"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram (garecroisette)",
+      "name": "Do Brasil – Samba & DJ set",
+      "start": "2027-01-02T19:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhKvw57GqhM/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/953986814_18039115421854803_1450158055786477549_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VwIPrttlYXwQ7kNvwFOUZK3&_nc_oc=Adp1JYBmpVXIxoaQ59EFW-wKGVQON8AP49YmTtsUgz0NFHygKcAxWhax-gZTlVIJqzc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=F1wBZFXigkOI07ijN08ORg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX0J0-kMacXSk-8bgjKDa31rt4UODjaRTXSt57dK1VIyg&oe=6B2D725A",
+      "price": 0,
+      "tags": [
+        "samba",
+        "afro house"
+      ],
+      "description": "Le 2 janvier, la Gare Maritime de Cannes accueille Do Brasil : cours de danse samba de 20 h à 21 h (inscription via le lien en bio), suivi d’un show de danse brésilienne puis le DJ set de tweltyprod qui mixe afro‑house et sons brésiliens jusqu’à 4 h. Entrée libre, ambiance tropicale et festive pour tenir tes bonnes résolutions. Dress code : couleur et légèreté, prépare‑toi à bouger !",
+      "public_cible": 1,
+      "confiance": 0.9,
+      "buzz": 0.5,
+      "buzz_raison": "Programme varié mais moins médiatisé que le Nouvel An.",
+      "accroche": "Samba, cours de danse et DJ set brésilien pour bien commencer 2027 !",
+      "instagram": [
+        "garecroisette"
+      ],
+      "par_le_lieu": true,
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Réveillon au Barathym",
       "start": "2026-12-31T20:00:00.000Z",
@@ -893,41 +989,6 @@
         "instagram.com"
       ],
       "url_verifiee": "https://www.instagram.com/reel/DgvO6EQIusl/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram – garecroisette",
-      "name": "Platurne – New Year Techno Blast",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/p/DgxBiv6kd8g/",
-      "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/950136186_18038276870854803_7424548308307769636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NtBUAlYBYckQ7kNvwFiGcik&_nc_oc=AdrAuJ1go-T7QbUGRkag_HTCKbeZPJAFTed3ZARQ0IumLAZF4U_YWsZoESDRu-VwILg&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0_f2OAQSu4CMzawa_NTmVw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWbnWg8PJrvrBajW8kebuaagXvPraNz4Q48oLC1AjCusg&oe=6B206C79",
-      "price": null,
-      "tags": [
-        "techno",
-        "trance",
-        "hard bounce"
-      ],
-      "description": "Le 31 décembre, la Gare Maritime de Cannes se transforme en vaisseau orbital pour le réveillon. Platurne et ses invités (laplaturne, Spaece Sound, lovi_tess_, Lui Wav, no2theg) balancent techno, trance et hard bounce jusqu’à 4 h du matin. Billetterie en ligne, place limitée, ambiance futuriste garantie. Dress code libre, 21 h, entrée payante.",
-      "public_cible": 0.9,
-      "confiance": 0.85,
-      "buzz": 0.8,
-      "buzz_raison": "Tête d’affiche Platurne très suivie, événement de réveillon, forte promotion Instagram.",
-      "accroche": "Platurne prend les commandes du Nouvel An à la Gare Maritime de Cannes : techno, trance et hard bounce jusqu’à 4 h !",
-      "instagram": [
-        "garecroisette",
-        "spaece.sound",
-        "lui_wav"
-      ],
-      "par_le_lieu": true,
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DgxBiv6kd8g/",
-      "lien_verifie": "https://www.instagram.com/p/DgxBiv6kd8g/",
-      "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
     },
@@ -3640,6 +3701,6 @@
       "lien_verifie": "https://www.instagram.com/p/DhIhdTuIcJK/"
     }
   ],
-  "maj_instagram": "2026-12-20T10:18:40.590Z",
+  "maj_instagram": "2026-12-20T11:17:49.484Z",
   "echec_web": "2026-12-20T10:18:40.590Z"
 }
