@@ -86,6 +86,22 @@ export function reparerRevision(avant, apres) {
   let t = String(apres || '');
   for (const h of tags) t = t.replace(new RegExp(`(^|[^#\\p{L}\\p{N}_@])${h}(?![\\p{L}\\p{N}_])`, 'gmu'), (m, a) => (t.includes(`#${h}`) ? m : `${a}#${h}`));
   const seules = new Set(String(avant || '').split('\n').map((l) => l.trim()).filter((l) => /^(@[A-Za-z0-9._]{2,30}\s*)+$/.test(l)));
+  // 20/12/2026 (post libre « Ça tape fort ») : la révision a rendu la légende sur une seule ligne ; publiée en un bloc illisible.
+  // Si l'original avait des retours à la ligne et la révision presque plus, on les remet aux débuts de ligne d'origine.
+  const nl = (x) => (String(x).match(/\n/g) || []).length;
+  if (nl(avant) >= 3 && nl(t) * 3 < nl(avant)) {
+    t = t.replace(/\s+(→\s)/g, '\n$1');
+    const lignes = String(avant).split('\n');
+    lignes.forEach((l, i) => {
+      const debut = l.trim().slice(0, 24); if (debut.length < 8 || /^→/.test(debut)) return;
+      const k = t.indexOf(debut); if (k <= 0 || t[k - 1] === '\n') return;
+      const sep = i > 0 && !lignes[i - 1].trim() ? '\n\n' : '\n';
+      t = t.slice(0, k).replace(/\s+$/, '') + sep + t.slice(k);
+    });
+    if (/\n\n→/.test(String(avant)) && !/\n\n→/.test(t)) t = t.replace(/\n→/, '\n\n→');
+    const ht = t.search(/\s#[\p{L}\p{N}_]+(\s+#[\p{L}\p{N}_]+)*\s*$/u);
+    if (ht > 0 && /\n\s*#/.test(String(avant))) t = t.slice(0, ht).replace(/\s+$/, '') + '\n\n' + t.slice(ht).trim();
+  }
   t = t.split('\n').filter((l) => !/^(@[A-Za-z0-9._]{2,30}\s*)+$/.test(l.trim()) || seules.has(l.trim())).join('\n').replace(/\n{3,}/g, '\n\n').trim();
   return t;
 }

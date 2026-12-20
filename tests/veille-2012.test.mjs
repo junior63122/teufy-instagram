@@ -24,3 +24,12 @@ test('historique : l’heure prévue réelle de chaque post est gardée (retards
   const eq = readFileSync(new URL('../src/equipe-robot.mjs', import.meta.url), 'utf8');
   assert.match(eq, /h\.publication\?\.heure_utc \?\?/);
 });
+
+test('révision de légende : les retours à la ligne aplatis par l’IA sont remis (post libre du 20/12)', async () => {
+  const { reparerRevision } = await import('../src/equipe-robot.mjs');
+  const avant = "Le froid dehors. Les kicks dedans. Les soirées techno du réveillon.\n\n→ Jeu 31 déc · A · Nice · 21h00 · 5 €\nRéveillon underground à Nice dès 5 €. @lantretechno\n→ Sam 16 janv · B · 17h00\n\nTu seras à laquelle ? Enregistre le post.\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #technonice";
+  const apres = "Le froid dehors. Les kicks dedans. Les soirées sur la Côte. → Jeu 31 déc · A · Nice · 21h00 · 5 € Réveillon underground à Nice dès 5 €. @lantretechno → Sam 16 janv · B · 17h00 Tu seras à laquelle ? Enregistre le post. Envoie-le à ceux avec qui tu sors. #TeufyParty #technonice";
+  assert.equal(reparerRevision(avant, apres), "Le froid dehors. Les kicks dedans. Les soirées sur la Côte.\n\n→ Jeu 31 déc · A · Nice · 21h00 · 5 €\nRéveillon underground à Nice dès 5 €. @lantretechno\n→ Sam 16 janv · B · 17h00\n\nTu seras à laquelle ? Enregistre le post.\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #technonice");
+  // Une révision qui garde ses retours à la ligne n'est pas touchée.
+  assert.equal(reparerRevision(avant, avant.replace('techno du réveillon', 'sur la Côte')), avant.replace('techno du réveillon', 'sur la Côte'));
+});
