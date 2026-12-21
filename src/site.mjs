@@ -1824,8 +1824,15 @@ const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw'
 // largeur de la carte et la taille normale suffit (une taille agrandie ferait charger une image deux fois trop lourde).
 // Meta description d'une actu : chapô, sinon premier paragraphe, sinon titre (jamais vide).
 export function descriptionActu(a, tr = (x) => x) {
-  for (const x of [a?.chapo, ...(a?.paragraphes || []), a?.titre]) { const v = String(x || '').trim(); if (v) { const d = String(tr(v)).trim(); return d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, '')}…` : d; } }
-  return '';
+  // Audit du 21/12/2026 (audit-seo : description de 22 caractères en chinois, chapô traduit très court) : tant que la description
+  // fait moins de 50 caractères, la phrase suivante de l'actu (chapô puis paragraphes, jamais le titre) est ajoutée.
+  const coupe = (d) => (d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, '')}…` : d);
+  const morceaux = [a?.chapo, ...(a?.paragraphes || [])].map((x) => String(x || '').trim()).filter(Boolean).map((v) => String(tr(v)).trim()).filter(Boolean);
+  let d = '';
+  for (const m of morceaux) { d = d ? `${d} ${m}` : m; if (d.length >= 50) break; }
+  if (d) return coupe(d);
+  const titre = String(a?.titre || '').trim();
+  return titre ? coupe(String(tr(titre)).trim()) : '';
 }
 export const taillesCarte = () => TAILLES.carte;
 
@@ -2486,13 +2493,16 @@ function pageArtiste({ lang, t, tr, base, compte, T, chemin, maj, a, soirees }) 
   const faits = faitsArtiste(a.slug);
   const intro = prochaine ? `${a.nom}${a.styles?.length ? ` (${a.styles.slice(0, 3).join(', ').toLowerCase()})` : ''} ${liste.length > 1 ? `joue ${liste.length} fois` : 'joue'} bientôt sur la Côte : ${dateLongue(prochaine.debut, t).toLowerCase()}${prochaine.lieu ? ` au ${prochaine.lieu}` : ''}${prochaine.ville && !sansAccent(prochaine.lieu || '').toLowerCase().includes(sansAccent(prochaine.ville).toLowerCase()) ? ` à ${prochaine.ville}` : ''}.` : '';
   const img = a.photo || affiches[0] || '';
+  // Audit du 21/12/2026 (audit-seo : 300 photos d'en-tête des pages artistes sans largeur ni hauteur, point K du 14/12) : dimensions
+  // du fichier ; le cadre reste fixé par la feuille de style (.artiste-fond img : 100 % × 100 %, object-fit), rien ne bouge à l'écran.
+  const dimsImg = img && /\.jpe?g$/i.test(img) ? tailleJpeg(path.join(ROOT, img)) : null;
   // Bio Instagram utile seulement : sans liens, e-mails, « booking », flèches « lien ici » ; trop courte → présentation.
   const bio = String(a.bio || '').split(/\n+/).map((l) => l.trim()).filter((l) => l && !/(https?:|www\.|@\S+\.\w|link|lien|👇|⬇|booking|contact|mgmt|management|📩|✉|📧)/i.test(l))
     .map((l) => l.replace(/[@#][\p{L}\p{N}._]+/gu, '').replace(/[\p{Extended_Pictographic}\uFE0F\u200d]/gu, '').replace(/\s{2,}/g, ' ').replace(/^[\s|·•,;:-]+|[\s|·•,;:-]+$/g, '').trim()).filter((l) => l.length > 2).join(' · ');
   // Une bio n'est montrée que si c'est une vraie phrase (pas une liste de comptes « Boss @… @… »).
   a = { ...a, bio: bio.length >= 40 && bio.split(' ').length >= 7 ? bio : '' };
   const hero = `<section class="artiste-hero${img ? '' : ' sans-photo'}">
-  ${img ? `<div class="artiste-fond">${image(base, img, { alt: a.nom, sizes: '100vw', attrs: 'fetchpriority="high"' })}</div>` : '<div class="hero-deco" aria-hidden="true"><span></span><span></span><span></span></div>'}
+  ${img ? `<div class="artiste-fond">${image(base, img, { alt: a.nom, sizes: '100vw', attrs: `fetchpriority="high"${dimsImg ? ` width="${dimsImg[0]}" height="${dimsImg[1]}"` : ''}` })}</div>` : '<div class="hero-deco" aria-hidden="true"><span></span><span></span><span></span></div>'}
   <div class="artiste-texte">
     <a class="retour" href="${base}${pre(lang)}artistes/">← ${esc(tr('Tous les artistes'))}</a>
     ${a.avatar ? `<img class="artiste-avatar" src="${base}${a.avatar}" alt="${esc(a.nom)}" width="120" height="120">` : ''}
@@ -3700,7 +3710,10 @@ const blocProchainesHero = (soirees, { t, tr, base, lang, now }) => {
 // sur téléphone, seul le nombre reste visible (jamais de phrase coupée par « … »), la phrase complète reste dans la page.
 // Contrôle terrain du 19/12/2026 (NAV-02 : à 2 h, « 22 soirées à venir » sur /soirees-nice/ pour 18 au menu et dans la liste) : avec la
 // liste, le nombre porte data-nb-avenir et data-fins, décomptés par le navigateur comme les compteurs du menu (site/app.js, [data-fins]).
+// Audit du 21/12/2026 (revue visuelle : « 0 soirée à venir. » en tête et dans la description Google de /soirees-etudiantes/,
+// /soirees-afro/, /saint-valentin/…) : liste vide = la phrase seule, jamais un compteur à zéro.
 export const introAgenda = (phrase, nb, liste = null) => { const f = liste ? finsProches(liste, GENERE) : '';
+  if (Array.isArray(liste) && !liste.length) return `<span class="intro-phrase">${phrase}</span>`;
   return `<span class="intro-phrase">${phrase}</span> <span class="intro-nb"${liste ? ` data-nb-avenir="${liste.length}"` : ''}${f ? ` data-fins="${f}"` : ''}>${nb}</span>`; };
 // Panel tour 18 : `cote` = bloc légendé à la place du collage (prochaines soirées datées sur /ce-soir/, adresses qui ferment le plus
 // tard sur /manger-tard/), avec sa classe (`coteClasse`) ; le collage décoratif n'est alors plus rendu.
@@ -5760,22 +5773,22 @@ function pageAccessibilite({ lang, t, base, compte, T, chemin, maj }) {
 // officiel déjà utilisé par le site et le compte Instagram, rien d'autre (pas d'adresse postale : décision du directeur).
 // Écrites à la main dans les 6 langues ; aucun chiffre ni promesse de délai.
 export const PRESSE_CONTACT = {
-  fr: { presse: ['Presse · Teufy', 'Journalistes et médias : comment joindre Teufy.', 'Presse', "Journaliste, média, créateur de contenu : pour une question, une interview ou des visuels, écris-nous par e-mail en mettant « Presse » en objet.", "Teufy est l'agenda des soirées de la Côte d'Azur et du Var, et un média Instagram. Tout ce qu'on peut dire de l'entreprise est sur la page Qui sommes-nous."],
+  fr: { presse: ['Presse · Teufy', "Journalistes et médias : comment joindre Teufy, l'agenda des soirées de la Côte d'Azur et du Var.", 'Presse', "Journaliste, média, créateur de contenu : pour une question, une interview ou des visuels, écris-nous par e-mail en mettant « Presse » en objet.", "Teufy est l'agenda des soirées de la Côte d'Azur et du Var, et un média Instagram. Tout ce qu'on peut dire de l'entreprise est sur la page Qui sommes-nous."],
     contact: ['Contact · Teufy', 'Comment écrire à Teufy : par e-mail ou sur Instagram.', 'Contact', "Une question, une soirée à signaler, une erreur sur une fiche ? Écris-nous par e-mail ou sur Instagram.", "Tu organises des soirées ? La page Partenaires explique ce que Teufy peut faire pour toi."],
     email: 'Écrire par e-mail', insta: 'Écrire sur Instagram', qui: 'Qui sommes-nous', partenaires: 'Partenaires', lienPresse: 'Presse', lienContact: 'Contact' },
-  en: { presse: ['Press · Teufy', 'Journalists and media: how to reach Teufy.', 'Press', 'Journalist, media outlet, content creator: for a question, an interview or visuals, email us with "Press" in the subject line.', 'Teufy is the party guide for the French Riviera and the Var, and an Instagram media. Everything we can share about the company is on the About page.'],
-    contact: ['Contact · Teufy', 'How to reach Teufy: by email or on Instagram.', 'Contact', 'A question, a party to report, a mistake on a listing? Email us or message us on Instagram.', 'Do you organise parties? The Partners page explains what Teufy can do for you.'],
+  en: { presse: ['Press · Teufy', 'Journalists and media: how to reach Teufy, the party guide for the French Riviera and the Var.', 'Press', 'Journalist, media outlet, content creator: for a question, an interview or visuals, email us with "Press" in the subject line.', 'Teufy is the party guide for the French Riviera and the Var, and an Instagram media. Everything we can share about the company is on the About page.'],
+    contact: ['Contact · Teufy', 'How to reach Teufy, the party guide for the French Riviera: by email or on Instagram.', 'Contact', 'A question, a party to report, a mistake on a listing? Email us or message us on Instagram.', 'Do you organise parties? The Partners page explains what Teufy can do for you.'],
     email: 'Email us', insta: 'Message us on Instagram', qui: 'About us', partenaires: 'Partners', lienPresse: 'Press', lienContact: 'Contact' },
-  it: { presse: ['Stampa · Teufy', 'Giornalisti e media: come contattare Teufy.', 'Stampa', 'Giornalista, testata, creatore di contenuti: per una domanda, un\'intervista o delle immagini, scrivici via e-mail con « Stampa » nell\'oggetto.', 'Teufy è l\'agenda delle serate della Costa Azzurra e del Var, e un media su Instagram. Tutto quello che possiamo dire dell\'azienda è nella pagina Chi siamo.'],
-    contact: ['Contatti · Teufy', 'Come scrivere a Teufy: via e-mail o su Instagram.', 'Contatti', 'Una domanda, una serata da segnalare, un errore in una scheda? Scrivici via e-mail o su Instagram.', 'Organizzi serate? La pagina Partner spiega cosa può fare Teufy per te.'],
+  it: { presse: ['Stampa · Teufy', "Giornalisti e media: come contattare Teufy, l'agenda delle serate della Costa Azzurra e del Var.", 'Stampa', 'Giornalista, testata, creatore di contenuti: per una domanda, un\'intervista o delle immagini, scrivici via e-mail con « Stampa » nell\'oggetto.', 'Teufy è l\'agenda delle serate della Costa Azzurra e del Var, e un media su Instagram. Tutto quello che possiamo dire dell\'azienda è nella pagina Chi siamo.'],
+    contact: ['Contatti · Teufy', "Come scrivere a Teufy, l'agenda delle serate della Costa Azzurra: via e-mail o su Instagram.", 'Contatti', 'Una domanda, una serata da segnalare, un errore in una scheda? Scrivici via e-mail o su Instagram.', 'Organizzi serate? La pagina Partner spiega cosa può fare Teufy per te.'],
     email: 'Scrivici via e-mail', insta: 'Scrivici su Instagram', qui: 'Chi siamo', partenaires: 'Partner', lienPresse: 'Stampa', lienContact: 'Contatti' },
-  es: { presse: ['Prensa · Teufy', 'Periodistas y medios: cómo contactar con Teufy.', 'Prensa', 'Periodista, medio, creador de contenido: para una pregunta, una entrevista o imágenes, escríbenos por e-mail con « Prensa » en el asunto.', 'Teufy es la agenda de fiestas de la Costa Azul y el Var, y un medio en Instagram. Todo lo que podemos contar de la empresa está en la página Quiénes somos.'],
-    contact: ['Contacto · Teufy', 'Cómo escribir a Teufy: por e-mail o en Instagram.', 'Contacto', '¿Una pregunta, una fiesta que señalar, un error en una ficha? Escríbenos por e-mail o en Instagram.', '¿Organizas fiestas? La página Socios explica lo que Teufy puede hacer por ti.'],
+  es: { presse: ['Prensa · Teufy', 'Periodistas y medios: cómo contactar con Teufy, la agenda de fiestas de la Costa Azul y el Var.', 'Prensa', 'Periodista, medio, creador de contenido: para una pregunta, una entrevista o imágenes, escríbenos por e-mail con « Prensa » en el asunto.', 'Teufy es la agenda de fiestas de la Costa Azul y el Var, y un medio en Instagram. Todo lo que podemos contar de la empresa está en la página Quiénes somos.'],
+    contact: ['Contacto · Teufy', 'Cómo escribir a Teufy, la agenda de fiestas de la Costa Azul: por e-mail o en Instagram.', 'Contacto', '¿Una pregunta, una fiesta que señalar, un error en una ficha? Escríbenos por e-mail o en Instagram.', '¿Organizas fiestas? La página Socios explica lo que Teufy puede hacer por ti.'],
     email: 'Escríbenos por e-mail', insta: 'Escríbenos en Instagram', qui: 'Quiénes somos', partenaires: 'Socios', lienPresse: 'Prensa', lienContact: 'Contacto' },
-  zh: { presse: ['媒体 · Teufy', '记者和媒体：如何联系 Teufy。', '媒体', '记者、媒体、内容创作者：如有问题、采访或需要图片，请发邮件给我们，邮件主题写“媒体”。', 'Teufy 是蔚蓝海岸和瓦尔省的派对指南，也是一个 Instagram 媒体。关于公司我们能公开的信息都在“关于我们”页面。'],
+  zh: { presse: ['媒体 · Teufy', '记者和媒体：如何联系 Teufy——蔚蓝海岸和瓦尔省的派对指南。', '媒体', '记者、媒体、内容创作者：如有问题、采访或需要图片，请发邮件给我们，邮件主题写“媒体”。', 'Teufy 是蔚蓝海岸和瓦尔省的派对指南，也是一个 Instagram 媒体。关于公司我们能公开的信息都在“关于我们”页面。'],
     contact: ['联系 · Teufy', '如何联系 Teufy：发邮件或在 Instagram 上留言。', '联系我们', '有问题、要推荐派对，或发现页面有错误？请发邮件或在 Instagram 上联系我们。', '你在组织派对吗？“合作伙伴”页面介绍了 Teufy 能为你做什么。'],
     email: '发邮件给我们', insta: '在 Instagram 上联系我们', qui: '关于我们', partenaires: '合作伙伴', lienPresse: '媒体', lienContact: '联系' },
-  ar: { presse: ['الصحافة · Teufy', 'الصحفيون ووسائل الإعلام: كيف تتواصل مع Teufy.', 'الصحافة', 'صحفي أو وسيلة إعلام أو صانع محتوى: لسؤال أو مقابلة أو صور، راسلنا بالبريد الإلكتروني واكتب « صحافة » في عنوان الرسالة.', 'Teufy هو دليل سهرات الكوت دازور ومنطقة الفار، ووسيلة إعلامية على إنستغرام. كل ما يمكننا قوله عن الشركة موجود في صفحة من نحن.'],
+  ar: { presse: ['الصحافة · Teufy', 'الصحفيون ووسائل الإعلام: كيف تتواصل مع Teufy، دليل الحفلات في الكوت دازور والفار.', 'الصحافة', 'صحفي أو وسيلة إعلام أو صانع محتوى: لسؤال أو مقابلة أو صور، راسلنا بالبريد الإلكتروني واكتب « صحافة » في عنوان الرسالة.', 'Teufy هو دليل سهرات الكوت دازور ومنطقة الفار، ووسيلة إعلامية على إنستغرام. كل ما يمكننا قوله عن الشركة موجود في صفحة من نحن.'],
     contact: ['اتصل بنا · Teufy', 'كيف تراسل Teufy: بالبريد الإلكتروني أو على إنستغرام.', 'اتصل بنا', 'سؤال، سهرة تريد الإبلاغ عنها، خطأ في صفحة؟ راسلنا بالبريد الإلكتروني أو على إنستغرام.', 'هل تنظم سهرات؟ صفحة الشركاء تشرح ما يمكن أن يقدمه لك Teufy.'],
     email: 'راسلنا بالبريد الإلكتروني', insta: 'راسلنا على إنستغرام', qui: 'من نحن', partenaires: 'الشركاء', lienPresse: 'الصحافة', lienContact: 'اتصل بنا' },
 };

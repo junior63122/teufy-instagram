@@ -1128,6 +1128,18 @@
     "Ne rien écrire à la place du prix",
     "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli"
    ]
+  },
+  {
+   "id": "ce-week-end-affiches-en-tete",
+   "posee_le": "2026-12-21",
+   "par": "Claude (audit intégral du site du 21/12)",
+   "question": "La page « Ce week-end » doit-elle montrer les vraies affiches des soirées du week-end dans son en-tête, comme les pages des villes et des styles ?",
+   "contexte": "Revue visuelle du 21/12 (copie locale, 14 soirées ce week-end) : sur téléphone, aucune affiche au premier écran de /ce-week-end/ ; l'en-tête, la recherche et les filtres occupent l'écran et la première carte n'apparaît qu'en bas, avec une photo et non une affiche. Les pages des villes et des styles ont reçu leurs affiches en tête le 14/12 (règle du directeur du 08/12 : vraies affiches au premier écran des pages d'agenda). C'est une modification visible : captures avant / après à montrer au directeur avant la mise en ligne. Maquette du 21/12 (out/avant-apres-2026-12-21/, non publiée) : les pages des villes ne montrent pas leur collage d'affiches sur téléphone (masqué par la feuille de style) ; elles passent la règle parce que leur liste met les soirées avec affiche en premier dans chaque jour. /ce-week-end/ garde l'ordre des heures (décision du panel, tour 11) : sa 1re carte (La Sauvagerie de Noël) a une photo, pas d'affiche. Mettre les soirées à affiche en premier dans chaque jour ne suffirait pas aujourd'hui : aucune soirée du vendredi 25/12 n'a d'affiche. Maquette de l'option 1 (rangée de 3 affiches du week-end sous l'en-tête, téléphone) : out/avant-apres-2026-12-21/ce-week-end-telephone-apres-maquette.jpg ; elle repousse la 1re soirée d'environ 450 px.",
+   "options": [
+    "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+    "Garder l'ordre des heures mais mettre d'abord les soirées avec affiche dans chaque jour (sans effet quand un jour n'a aucune affiche)",
+    "Ne rien changer"
+   ]
   }
  ]
 }
