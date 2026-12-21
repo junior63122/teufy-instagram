@@ -1547,7 +1547,83 @@
     "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
     "Laisser entrer les fiches d’une salle de concert connue (liste relue à la main) même sans texte",
     "Laisser entrer les artistes musicaux déjà confirmés par une autre source (billetterie, RA) même sans texte"
-   ]
+   ],
+   "reponse": {
+    "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+    "motif": "En tant que nouveau directeur, je privilégie la prudence et la crédibilité. Les performances récentes montrent que les posts vagues ou sans contexte clair génèrent peu d'engagement et risquent de faire passer Teufy pour un simple agrégateur de noms sans valeur ajoutée. Pour nos 15 000 jeunes cibles, un agenda doit être fiable et pro. Publier un nom seul sans savoir si c'est un concert ou une soirée est un risque d'image trop élevé. On apprend des erreurs passées en étant strict : si la source ne nous donne pas les infos, on n'invente rien et on n'affiche rien. C'est mieux d'avoir 8 sorties propres que 30 sorties douteuses.",
+    "conditions": [
+     "Aucune fiche sans mention explicite de 'soirée' ou 'concert' dans le nom, le genre ou la description ne doit être publiée, même si l'artiste est célèbre ou la salle connue.",
+     "Les fiches de nouvelle-vague.com sans texte (comme Étienne Daho ou Suzane) restent écartées jusqu'à ce que la source mette à jour ses métadonnées.",
+     "Toute publication doit respecter la règle du 'nom seul sur photo d'ambiance' : si le texte de la fiche ne permet pas de qualifier l'événement, on ne publie pas.",
+     "La DA doit rester conforme : pas de grille triste ou toute noire, utilisation des vraies affiches et des couleurs crème/corail.",
+     "Vérification quotidienne par la direction marketing de chaque post entrant dans l'agenda pour s'assurer que la promesse de pertinence (test des 15 000) est tenue."
+    ],
+    "votes": {
+     "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)": 7,
+     "Laisser entrer les fiches d’une salle de concert connue (liste relue à la main) même sans texte": 1,
+     "Laisser entrer les artistes musicaux déjà confirmés par une autre source (billetterie, RA) même sans texte": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les performances récentes montrent que le respect de la règle stricte garantit la cohérence éditoriale et évite les erreurs de classification, ce qui maintient la crédibilité auprès de notre audience ciblée."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les performances récentes montrent que le respect de la règle stricte maintient la cohérence du flux et évite les erreurs de classification, ce qui protège notre taux d'engagement et la crédibilité auprès des 15 000 jeunes ciblés."
+     },
+     {
+      "id": "leila-chaouch",
+      "nom": "Leïla Chaouch",
+      "poste": "Community manager",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les performances récentes montrent que le respect de la règle stricte garantit une cohérence éditoriale et évite les faux positifs, ce qui préserve la crédibilité auprès de notre audience étudiante."
+     },
+     {
+      "id": "agathe-dupuis",
+      "nom": "Agathe Dupuis",
+      "poste": "Expert stories",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les données récentes montrent que les posts sans mention explicite de soirée ou concert génèrent peu de portée et de partages, ce qui ne justifie pas l’ajout de contenu non conforme aux critères de qualité et de pertinence de l’application."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les données récentes montrent que les posts sans texte explicite génèrent peu d’engagement, et maintenir la rigueur évite les confusions tout en respectant la politique de vérification de Teufy."
+     },
+     {
+      "id": "valentin-renard",
+      "nom": "Valentin Renard",
+      "poste": "Ancien organisateur de soirées",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "Les résultats montrent que les posts sans texte explicite génèrent peu d’engagement, et la prudence de la politique de 15 000 personnes exige une cohérence stricte pour maintenir la crédibilité et la régularité de l’agenda."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "Laisser entrer les fiches d’une salle de concert connue (liste relue à la main) même sans texte",
+      "argument": "L'option 2 est la seule qui respecte la règle absolue de ne jamais inventer un style absent de la fiche, tout en évitant de perdre des événements majeurs comme Daho ou Suzane simplement parce que la source est paresseuse. C'est le seul compromis qui garde notre crédibilité pro face aux 15 000 jeunes sans transformer notre agenda en cimetière de noms vides."
+     },
+     {
+      "id": "nina-amrani",
+      "nom": "Nina Amrani",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+      "argument": "La lecture stricte est la seule qui tienne la promesse de pro et évite les visuels vides qui tuent l'engagement, comme le prouve le flop des posts récents sans vraie info. On ne publie pas un nom seul sur une ambiance, c'est non négociable."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-21"
+   }
   }
  ]
 }
