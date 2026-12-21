@@ -1104,6 +1104,18 @@
    },
    "applique_le": "2026-12-20",
    "application": "Le prix affiché reste celui de la billetterie, frais compris (posts, légendes, cartes du site) ; le prix « sur place » plus bas écrit par l'organisateur est relevé à part (prix_sur_place) et n'est écrit que sur la fiche de la soirée, à côté du prix : « X € sur place (selon l'organisateur) », traduit dans les 6 langues. Prix inconnu : il reste inconnu. Phrase « X € sur place » retirée de l'accroche des posts. Tests : tests/prix-sur-place.test.mjs."
+  },
+  {
+   "id": "spectacles-sans-genre",
+   "posee_le": "2026-12-21",
+   "par": "Claude (contrôle du 21/12, parcours clients et robots)",
+   "question": "Les spectacles relevés par les nouvelles sources sans genre écrit (pièce, concert assis, spectacle jeune public) doivent-ils rester dans l'agenda des soirées ?",
+   "contexte": "Le 21/12, sur 30 sorties lues par les nouvelles sources (le-mensuel.com, nouvelle-vague.com, sortir06.fr), 6 avaient un genre écrit qui n'est pas une soirée (4 comédies, 1 stand-up, 1 spectacle de danse) : elles sont maintenant écartées. 5 autres n'ont aucun genre ni description (« Le Journal d'Anne Frank » à l'Espace Magnan, « Ghibli Fantasy », « De Prague aux Balkans », Isabelle Aubret, « M.O.L.I.È.R.E ») et restent en ligne : rien ne permet de dire, sans inventer, si ce sont des soirées. Les concerts debout (Ninho, Keen'V, Étienne Daho, Suzane) ne sont pas concernés.",
+   "options": [
+    "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+    "Les garder tant qu'aucune source ne dit que ce n'est pas une soirée",
+    "Les garder seulement sur l'agenda du site, jamais dans un post Instagram"
+   ]
   }
  ]
 }

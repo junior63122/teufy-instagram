@@ -56,9 +56,26 @@ export function filtrerCoherentes(list, opts) {
 }
 
 /** Vérification finale d'un post : rend la liste des incohérences (vide = on peut publier). */
-export function controlePost({ soirees = [], legende = '', ...opts }) {
+// 21/12/2026 (comité du 20/12, « Moins de 10 € l'entrée » refusé : MANSORY MUZIK à 10 €) : un prix promis par le titre
+// est tenu par chaque soirée du post. « moins de N € » : strictement sous N ; « N € max », « jusqu'à N € » : N au plus ;
+// Un prix inconnu ne tient pas la promesse. (« Gratuit » n'est pas contrôlé ici : « entrée gratuite avant minuit » existe.)
+export function promessePrixTitre(titre = '') {
+  const t = String(titre || '').replace(/[[\]]/g, '').replace(/\u00a0/g, ' ');
+  let m = t.match(/moins de\s*(\d+(?:[.,]\d+)?)\s*(?:€|euros?)/i);
+  if (m) return { max: Number(m[1].replace(',', '.')), strict: true };
+  m = t.match(/(\d+(?:[.,]\d+)?)\s*(?:€|euros?)\s*max/i) || t.match(/jusqu['’]à\s*(\d+(?:[.,]\d+)?)\s*(?:€|euros?)/i);
+  if (m) return { max: Number(m[1].replace(',', '.')), strict: false };
+  return null;
+}
+
+export function controlePost({ soirees = [], legende = '', titre = '', ...opts }) {
   const out = [];
   const vu = new Set();
+  const promesse = promessePrixTitre(titre);
+  if (promesse) for (const e of soirees) {
+    const prix = e.price == null || e.price === '' ? NaN : Number(e.price);
+    if (!Number.isFinite(prix) || (promesse.strict ? prix >= promesse.max : prix > promesse.max)) out.push(`${e.name} : prix ${Number.isFinite(prix) ? `${prix} €` : 'inconnu'} contraire au titre « ${titre} »`);
+  }
   for (const e of soirees) {
     const k = cleCoherence(e);
     if (vu.has(k)) out.push(`${e.name} : en double`);

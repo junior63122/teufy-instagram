@@ -1160,7 +1160,7 @@ async function prepare(slot, now, id) {
   // Collaboration : les organisateurs des 3 soirées vedettes (celles affichées sur la couverture).
   if (pub.soirees?.length && pub.images?.length > 1 && !pub.collabs_directeur) { pub.collabs = comptesCollab(pub.soirees); console.error(`Collaborations proposées (du plus suivi au moins suivi) : ${pub.collabs.map((h) => `@${h} (${abonnesDe(h) || '?'})`).join(', ')}`); }
   // Dernière vérification avant publication : la moindre incohérence restante bloque le post.
-  if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
+  if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, titre: pub.titre || '', ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
   if (pub.coherence) delete pub.coherence;
   const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, heure_utc: pub.heure_utc ?? heurePrevueSlot(slot, now), photo: pub.photo || PHOTO_COUV, ...(VRAIE_COUV && pub.ia == null ? { ia: false } : {}), mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
     features: (pub.soirees || []).flatMap(eventFeatures), nb_images: pub.images?.length || 0 };
