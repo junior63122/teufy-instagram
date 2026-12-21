@@ -1,3 +1,51 @@
+# Rapport qualité du site Teufy — audit du 21 décembre 2026 (contrôle complet du lundi, partie 2)
+
+Protocole `outils/PROMPT-AUDIT.md` et `.claude/commands/audit.md`, copie du site reconstruite en local sans IA (jamais publiée,
+pages reconstruites jamais committées). Chaque défaut a été reproduit sur la copie locale avant d'être corrigé avec un test. Notes
+honnêtes ; ce n'est pas une certification indépendante, et aucun designer ni test humain n'a validé le site.
+
+- **A. Note générale** : 94,4 au début, **94,6 / 100** à la fin (objectif 99 non atteint).
+- **B. Notes** (avant → après) : design 9,6/10 (alerte nouvelle : /ce-week-end/ sans affiche au premier écran du téléphone) ; UX 9,6/10 ;
+  performances 9,3/10 (non remesurées, voir J) ; animations 9/10 ; fonctionnalités 14,5/15 ; compatibilité 9,3/10 ; SEO 9,6 → 9,7/10 ;
+  contenus 4,6 → 4,7/5 ; médias 4,5/5 (35 soirées sur 108 sans affiche) ; sécurité 4,9/5 ; accessibilité 4,9/5 (non remesurée) ; innovation 4,6/5.
+- **C. Inventaire** : 3 165 pages au contrôle SEO (3 042 URL dans le sitemap, 32 494 images, 3 120 blocs JSON-LD) ; 625 042 liens internes
+  vérifiés ; revue visuelle 36 pages × 2 écrans (72 captures) ; tester-site (scénarios de bout en bout et budget de poids) ; robustesse
+  (données piégées) ; tester-securite (5 injections). Formulaires : ouvrent Instagram ou l'e-mail, pas de serveur d'envoi. Aucune vidéo.
+- **D. Bugs** (reproduits) : 1. `outils/revue-visuelle.cjs` en erreur de syntaxe depuis la fusion du 14/12 (revue impossible à lancer) ;
+  2. « 0 soirée à venir. » en tête et dans la description Google des pages de sélection vides (/soirees-etudiantes/…) ; 3. 300 photos
+  d'en-tête des pages artistes sans largeur ni hauteur ; 4. `/favicon.ico` absent (404) ; 5. descriptions Presse et Contact de 42 à 49
+  caractères (6 langues) ; 6. description d'actu de 22 caractères en chinois (chapô traduit très court) ; 7. deux tests en échec après
+  reconstruction (forme du code de la revue visuelle ; fiche « The Glow » passée retirée des données).
+- **E. Corrections** : `src/site.mjs` (`introAgenda` sans compteur sur liste vide, description des sélections sans « 0 » ; dimensions
+  de la photo d'artiste ; `PRESSE_CONTACT` ; `descriptionActu` ajoute la phrase suivante sous 50 caractères, jamais le titre) ; `favicon.ico`
+  (16 et 32 px) ; `outils/revue-visuelle.cjs` ; `tests/panel7-donnees.test.mjs` (fiche copiée, même vérification) ; tests
+  `tests/audit-21-12.test.mjs` (6 tests, en échec avant correction).
+- **F. Tests** : `npm test` 1 412 réussis, 0 échec, 1 sauté (rsync absent) ; tester-site ✓ ; robustesse ✓ ; sécurité ✓ ; liens 0 cassé ;
+  SEO 0 bloquant (324 avertissements, 502 le 14/12 : 201 titres de 76 à 90 caractères, 122 pages volontairement en noindex, 1 description courte
+  corrigée ensuite) ; revue visuelle 3 alertes : /ce-week-end/ (téléphone, voir K) et /soirees-etudiantes/ (téléphone et ordinateur :
+  aucune soirée étudiante annoncée, donc aucune affiche à montrer ; le message « aucune soirée annoncée » est bien affiché).
+- **G. Performances** : budgets de poids relevés (`node outils/tester-site.cjs --poids`) : `app.min.js` 313 959 o pour 319 736 (98,2 %,
+  101 Ko compressé) ; `style.css` 281 585 o pour 287 194 (98,0 %, 67 Ko compressé) ; accueil 270 392 o (plafond 360 000), partie fixe
+  111 770 pour 113 864 (98,2 %), carte moyenne 2 373 pour 2 452 (61 cartes), 47,7 Ko compressé. Tout tient dans le budget, sans
+  allègement nécessaire aujourd'hui, mais la marge n'est que d'environ 2 %. Lighthouse non mesuré (outil absent de la copie, machine
+  chargée à 10-12 sur 4 cœurs : mesure non significative).
+- **H. SEO** : 0 problème bloquant ; images des artistes avec dimensions ; `/favicon.ico` servi (200) ; restent 201 titres longs (sous la
+  limite du site de 90 caractères).
+- **I. Compatibilité** : Chromium seulement (iPhone 13 et ordinateur pour la revue visuelle ; écrans de tester-site). Ni Firefox, ni
+  WebKit, ni appareil physique en local.
+- **J. Limites** : Lighthouse et axe-core non relancés (performances et accessibilité reprises du 14/12, non remesurées) ; production
+  non mesurée ; Search Console inaccessible ; formulaires sans envoi réel testable.
+- **K. À améliorer** : /ce-week-end/ sur téléphone n'a aucune affiche au premier écran (la 1re soirée du vendredi 25/12 n'a qu'une
+  photo, et aucune soirée de ce jour n'a d'affiche) : proposition seulement, maquette avant / après dans `out/avant-apres-2026-12-21/`
+  (rangée de 3 vraies affiches du week-end sous l'en-tête), question posée au comité (`equipe/questions.json`,
+  `ce-week-end-affiches-en-tete`) et accord du directeur sur les captures avant toute mise en ligne ; soirées sans affiche (35 sur 108) ;
+  marge des budgets de poids (2 %) ; test humain du site (5 personnes de 18 à 25 ans).
+- **L. Verdict** : 94,6/100 mesuré, objectif 99 non atteint. Le site est fiable (0 lien cassé, tous les scénarios passent, aucune faille
+  trouvée) ; les corrections du jour enlèvent des défauts visibles (compteur à zéro, descriptions trop courtes) et l'outil de revue
+  visuelle remarche. Les écarts restants : affiches manquantes, mesures de performance et d'accessibilité à refaire hors charge.
+
+---
+
 # Rapport qualité du site Teufy — audit du 14 décembre 2026 (veille hebdomadaire, semaine ISO 51)
 
 Protocole `outils/PROMPT-AUDIT.md`, copie du site reconstruite en local sans IA (jamais publiée). Chaque défaut a été reproduit
