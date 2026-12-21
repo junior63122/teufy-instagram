@@ -7,6 +7,39 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Naya Cannes Christmas Party",
+      "start": "2026-12-23T23:00:00.000Z",
+      "venue": "Naya Cannes – 15 Rue des Frères Pradignac, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhNs8nKojph/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "Le Naya Cannes relance sa fameuse soirée de Noël le jeudi 24 décembre 2026. Après le succès d’il y a un an, les organisateurs promettent une ambiance encore plus forte avec des tables girls en promo et une vibe festive. Réserve ta place en DM, le dress code reste libre mais prépare-toi à danser jusqu’au bout de la nuit. L’entrée est à la carte, renseigne‑toi en DM pour les tarifs et les réservations.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée de Noël au Naya Cannes, jeudi 24 décembre, de minuit à 5h.",
+      "instagram": [
+        "cdr_cannes"
+      ],
+      "buzz": 0.7,
+      "buzz_raison": "Soirée récurrente très attendue, promotion sur Instagram, date proche du week‑end de Noël, risque de sold‑out.",
+      "par_le_lieu": true,
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram (cdr_cannes)"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "La Sauvagerie de Noël",
       "start": "2026-12-24T23:00:00.000Z",
@@ -6915,27 +6948,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Naya Cannes Christmas Party",
-      "start": "2026-12-23T23:00:00.000Z",
-      "venue": "Naya Cannes – 15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhNs8nKojph/",
-      "image": "",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée de Noël au Naya Cannes, jeudi 24 décembre, de minuit à 5h.",
-      "instagram": [
-        "cdr_cannes"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Concert musiques de cinéma Ennio Morricone & Nino Rotà",
       "start": "2027-01-10T19:00:00.000Z",
       "venue": "Palais Nikaïa",
@@ -6959,5 +6971,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-21T21:16:12.510Z"
+  "maj_instagram": "2026-12-21T22:17:10.470Z"
 }
