@@ -1104,6 +1104,18 @@
    },
    "applique_le": "2026-12-20",
    "application": "Le prix affiché reste celui de la billetterie, frais compris (posts, légendes, cartes du site) ; le prix « sur place » plus bas écrit par l'organisateur est relevé à part (prix_sur_place) et n'est écrit que sur la fiche de la soirée, à côté du prix : « X € sur place (selon l'organisateur) », traduit dans les 6 langues. Prix inconnu : il reste inconnu. Phrase « X € sur place » retirée de l'accroche des posts. Tests : tests/prix-sur-place.test.mjs."
+  },
+  {
+   "id": "prix-sans-billetterie-carrousel",
+   "posee_le": "2026-12-21",
+   "par": "Claude (contrôle des données du 21/12)",
+   "question": "Dans les diapos de carrousel, que doit-on écrire à la place du prix pour une soirée sans billetterie en ligne (annoncée sur Instagram, réservation par téléphone ou sur place) ?",
+   "contexte": "Le carrousel du 19/12 « Ton 31 décembre sur la Côte » écrivait « prix sur la billetterie » pour le Magnolia Café et Club Sonore, qui n'ont pas de billetterie. Depuis le 21/12, la diapo écrit « prix non communiqué », comme le site. Aucune soirée n'a aujourd'hui de champ « réservation par téléphone » relu sur la source : le mode de réservation n'est donc pas écrit.",
+   "options": [
+    "Garder « prix non communiqué »",
+    "Ne rien écrire à la place du prix",
+    "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli"
+   ]
   }
  ]
 }

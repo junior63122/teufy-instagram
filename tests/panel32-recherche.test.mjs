@@ -178,6 +178,8 @@ test('panel32 8 : poids : site/app.js ne grossit pas (avant le tour 32 : 432 010
   // Contrôle terrain du 19/12/2026 : plafonds relevés à 433 100 et 314 000 octets (+ 1 090 et + 533) pour les corrections P1 et P2
   // (favoris des soirées France, Occitanie et renommées, bloc « Entrée gratuite », lieux sans horaires, recherche). Budget de
   // outils/tester-site.cjs inchangé (319 736 octets minifiés).
-  assert.ok(Buffer.byteLength(app) <= 433100, `app.js : ${Buffer.byteLength(app)} octets`);
-  assert.ok(Buffer.byteLength(min) <= 314000, `app.min.js : ${Buffer.byteLength(min)} octets`);
+  // 21/12/2026 : plafonds relevés à 433 400 et 314 250 octets (+ 300 et + 250) : panneau « week-end » vide sur ordinateur le samedi et le
+  // dimanche (fenêtre du week-end fausse), repli sur les prochaines soirées. Budget de outils/tester-site.cjs inchangé (319 736 octets).
+  assert.ok(Buffer.byteLength(app) <= 433400, `app.js : ${Buffer.byteLength(app)} octets`);
+  assert.ok(Buffer.byteLength(min) <= 314250, `app.min.js : ${Buffer.byteLength(min)} octets`);
 });

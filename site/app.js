@@ -1675,15 +1675,17 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (!nbCartes || nbCartes >= 3 || !matchMedia('(min-width: 760px)').matches) return;
     // Un seul panneau compact, rempli d'infos réelles : les prochaines soirées du week-end (affiche, nom, jour, lieu)
     // et deux accès (lieux ouverts ce soir, tout le week-end). Il occupe la place restante de la rangée.
-    const vues = new Set(), prochaines = [...qsa('.liste .carte, #sugg-source .carte')]
-      .filter((c) => c.dataset.jour > auj && c.dataset.jour <= dimanche && c.dataset.jour >= vendredi && duSoir(c) && !vues.has(c.dataset.id) && vues.add(c.dataset.id)).slice(0, 4);
+    // 21/12/2026 : samedi, le week-end en cours ; dimanche, le suivant ; sinon les prochaines soirées ; jamais de panneau vide.
+    const [weDe, weA] = dow === 6 ? [jPlus(-1), jPlus(1)] : dow ? [vendredi, dimanche] : [jPlus(5), jPlus(7)], vues = new Set(), dansWe = (c) => c.dataset.jour >= weDe && c.dataset.jour <= weA;
+    const tout = [...qsa('.liste .carte, #sugg-source .carte')].filter((c) => c.dataset.jour > auj && duSoir(c) && c.querySelector('h3 a') && !vues.has(c.dataset.id) && vues.add(c.dataset.id)), duWeekend = tout.some(dansWe), prochaines = (duWeekend ? tout.filter(dansWe) : tout).slice(0, 4);
+    if (!prochaines.length) return;
     const p = mk('aside'); p.className = 'carte-suggestion';
     p.style.gridColumn = `span ${Math.max(1, (getComputedStyle(conteneur).gridTemplateColumns.split(' ').length || 3) - nbCartes)}`;
     const tete = mk('p'); tete.className = 'sugg-tete';
-    tete.append(Object.assign(mk('small'), { textContent: T.suggWeP || '' }), Object.assign(mk('b'), { textContent: T.suggWe || '' }));
+    tete.append(Object.assign(mk('small'), { textContent: T.suggWeP || '' }), Object.assign(mk('b'), { textContent: (duWeekend ? T.suggWe : T.suggProchaines) || '' }));
     const ul = mk('ul'); ul.className = 'sugg-liste';
     for (const c of prochaines) {
-      const lien = c.querySelector('h3 a'); if (!lien) continue;
+      const lien = c.querySelector('h3 a');
       const li = mk('li'), a = mk('a'); a.href = lien.href;
       const im = c.querySelector('img.principale');
       const vig = mk('span'); vig.className = 'sugg-vig';
