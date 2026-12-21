@@ -34,7 +34,7 @@ test('relevé des sources automatiques gardé en cache : organisateur nettoyé �
   const root = mkdtempSync(path.join(tmpdir(), 'teufy-releve-'));
   mkdirSync(path.join(root, 'contenus'));
   const now = new Date('2026-12-14T09:00:00Z');
-  const ev = (nom, organisateur) => ({ name: nom, start: '2027-01-23T18:30:00.000Z', city: 'Cannes', organisateur });
+  const ev = (nom, organisateur) => ({ name: nom, start: '2027-01-23T18:30:00.000Z', city: 'Cannes', description: 'Concert', organisateur }); // 21/12 : une sortie des nouvelles sources doit dire soirée ou concert (comité, spectacles-sans-genre)
   writeFileSync(path.join(root, 'contenus', 'sources-auto-releve.json'), JSON.stringify({ maj: '2026-12-13T22:21:32.917Z', evenements: [ev('Carmen', 'Agenda Cote d&#039;Azur (06)'), ev('Autre', 'Op&#039;Azur'), ev('Sans', undefined)] }));
   const l = await lireSourcesAuto({ root, now });
   assert.equal(l.length, 3);

@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.02",
+   "date": "2026-12-21",
+   "titre": "Menu plus clair",
+   "public": [
+    "Le menu « Sortir » ne propose plus de rubrique vide : « Soirées étudiantes » réapparaît dès qu'une soirée étudiante est annoncée."
+   ],
+   "notes": "Décisions du comité marketing du 21/12/2026 (equipe/questions.json) : selection-etudiante-vide (lienMenuVisible, MENU_SI_NON_VIDE dans src/site.mjs : barre, menu du téléphone et pied de page), prix-sans-billetterie-carrousel (reservationTelephone, contenus/reservation-telephone.json, champ reservation_telephone relu à la main), spectacles-sans-genre (ditSoireeOuConcert, src/nouvelles-sources.mjs). Tests : tests/comite-2112.test.mjs. Tests de données réparés : panel13 (photo d'équipe du Dix-Huit en réduction dans tests/fixtures-reelles, le fichier du site ayant été remplacé par le robot des lieux) et panel17 (2e copie du programme Barracuda 3bdce4163f51 vérifiée à l'œil)."
+  },
+  {
    "numero": "2.12.01",
    "date": "2026-12-21",
    "titre": "Affiches du week-end en tête",

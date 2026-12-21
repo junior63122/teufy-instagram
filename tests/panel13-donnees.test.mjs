@@ -67,7 +67,7 @@ import { readFileSync } from 'node:fs';
 import { lienGenerique, liensPropres, stylesVerifies, titrePropre } from '../src/filtre-agenda.mjs';
 import { affichesNonSpecifiques, programmeNommeLaSoiree, sourceOfficielle, cleImage } from '../src/qualite-soirees.mjs';
 import { jugerAffiche, imageDeLaSource, nomDepuisId, lienBilletDe } from '../src/site.mjs';
-import { photoLieuRefusee, photoLieuValidee, empreintePhoto } from '../src/photos-lieux.mjs';
+import { photoLieuRefusee, photoLieuValidee, empreintePhoto, ecartEmpreintes } from '../src/photos-lieux.mjs';
 import { siteOfficiel, robotsAutorise, ogImage } from '../outils/images-festivals.mjs';
 import { genresList } from '../src/genres.mjs';
 import { createHash } from 'node:crypto';
@@ -139,11 +139,20 @@ test('affiches : titre générique (« Réveillon du Nouvel An ») et affiche du
 });
 
 test('photo de lieu : la photo d\'équipe posée devant l\'enseigne du Dix-Huit n\'est plus une photo du lieu', () => {
-  const f = 'site/lieux/ledixhuit_nice-couv.jpg';
-  if (!empreintePhoto(f)) return; // ffmpeg ou fichier absent
+  // 21/12/2026 : le robot des lieux a retiré la photo d'équipe (29f633d9fd2) puis relevé à sa place la dernière publication du
+  // compte (visuel « Joyeuses fêtes, 2 places offertes », ni validé ni refusé : jamais montré). Le fichier du site change avec les
+  // relevés ; la vérification porte sur la photo elle-même, gardée en réduction dans tests/fixtures-reelles (même empreinte à 4 bits près).
+  const f = 'tests/fixtures-reelles/photo-equipe-dixhuit.jpg';
+  if (!empreintePhoto(f)) return; // ffmpeg absent
   assert.equal(photoLieuValidee(f), '');
   assert.match(photoLieuRefusee(f), /équipe/);
-  assert.match(photoLieuRefusee('site/lieux/ledixhuit_nice-couv2.jpg'), /équipe/);
+  // Quel que soit le fichier relevé aujourd'hui sous ce nom, il n'est montré que s'il a été validé à l'œil, et jamais s'il est la photo d'équipe.
+  for (const n of ['', '2', '3']) {
+    const g = `site/lieux/ledixhuit_nice-couv${n}.jpg`;
+    const e = empreintePhoto(g);
+    if (!e) continue;
+    if (ecartEmpreintes(e, empreintePhoto(f)) <= 8) { assert.match(photoLieuRefusee(g), /équipe/); assert.equal(photoLieuValidee(g), ''); }
+  }
 });
 
 test('source officielle des soirées gratuites (ville, office de tourisme) préparée pour la fiche', () => {

@@ -1,0 +1,4 @@
+{
+ "_note": "Comité marketing, 21/12/2026 (prix-sans-billetterie-carrousel) : soirées sans billetterie dont la réservation par téléphone est écrite sur la source officielle (post, visuel ou texte du lieu ou de l'organisateur), relue à la main avant d'ajouter la ligne. Les diapos de carrousel écrivent alors « réservation par téléphone » à la place de « prix non communiqué ». Format : { \"nom_cle\": nom sans accents ni espaces ni ponctuation, en minuscules, \"nuit\": \"AAAA-MM-JJ\" (heure de Paris), \"source\": lien https de la source relue, \"le\": date de la relecture }. Jamais rempli automatiquement.",
+ "soirees": []
+}

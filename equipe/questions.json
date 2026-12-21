@@ -1191,7 +1191,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-21"
-   }
+   },
+   "applique_le": "2026-12-21",
+   "application": "Dans les menus (barre « Sortir », menu du téléphone, pied de page), /soirees-etudiantes/ n'apparaît que si elle a au moins une soirée à venir à la construction du site (MENU_SI_NON_VIDE et lienMenuVisible, src/site.mjs) ; elle revient seule dès qu'une soirée étudiante est annoncée. Par un lien direct, la page vide garde son message neutre, sans « 0 soirée », noindex et hors du plan du site (déjà en place). Test : tests/comite-2112.test.mjs. Version 2.12.02."
   },
   {
    "id": "prix-sans-billetterie-carrousel",
@@ -1278,7 +1280,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-21"
-   }
+   },
+   "applique_le": "2026-12-21",
+   "application": "Dans les diapos de carrousel (prixDiapo, src/site.mjs), « réservation par téléphone » remplace « prix non communiqué » seulement si la soirée porte reservation_telephone: true posé à la main (evenements-manuels.json) ou une ligne de contenus/reservation-telephone.json (nom_cle, nuit, lien https de la source officielle relue) ; jamais déduit d'un texte ou d'un numéro. Prix connu ou billetterie : inchangé. Aucune soirée remplie aujourd'hui (aucune relecture faite) : la mention par défaut reste. Test : tests/comite-2112.test.mjs."
   },
   {
    "id": "ce-week-end-affiches-en-tete",
@@ -1529,7 +1533,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-21"
-   }
+   },
+   "applique_le": "2026-12-21",
+   "application": "Une sortie des nouvelles sources n'entre que si son nom, son genre écrit ou sa description dit soirée ou concert (soirée, teuf, club, DJ, festival, concert, live, showcase, party, night, style de club comme techno ou afro, ou genre musical écrit comme « Genre : Rap ») : ditSoireeOuConcert, src/nouvelles-sources.mjs, appliqué à la lecture des sources et au relevé gardé. Sur le relevé du 21/12 : 8 sorties sur 30 restent ; écartées aussi les fiches sans aucun texte de nouvelle-vague.com (dont Étienne Daho et Suzane), qui reviennent si la source écrit le genre. Test : tests/comite-2112.test.mjs."
   }
  ]
 }

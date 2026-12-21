@@ -37,6 +37,13 @@ const HORS_SOURCE_AUTO = /\bmusical\b|com[ée]die musicale|marathon|\b\d+\s?km\b
 // « Entre Ils et Elle »), avec un humoriste et un spectacle de danse : le-mensuel.com écrit le genre (« Genre : Comédie »).
 // Un genre écrit qui n'est pas une soirée l'écarte ; sans genre écrit, rien n'est deviné (question au comité).
 export const GENRE_PAS_SOIREE = /\bGenre\s*:\s*(?:Com[ée]die(?!\s+musicale)|Th[ée][âa]tre|Stand[- ]?up|Humour|One[- ]?(?:wo)?man[- ]?show|Danse|Jeune public|Enfants?|Classique|Op[ée]ra|Cirque|Magie|Conf[ée]rence)/i;
+// Comité marketing, 21/12/2026 (« spectacles-sans-genre », 18 voix sur 18) : une sortie des nouvelles sources n'entre que si son nom,
+// son genre écrit ou sa description DIT que c'est une soirée ou un concert (soirée, teuf, club, DJ, festival, concert, live, showcase,
+// party, night, un style de club écrit dans le nom ou le texte (techno, house, afro…), ou un genre musical écrit : « Genre : Rap », « Variété française / Pop », « Tribute »…). Sinon (« Le Journal d'Anne Frank »,
+// « M.O.L.I.È.R.E », fiche sans genre ni description) elle est écartée : rien n'est deviné. Elle revient seule si la source l'écrit.
+const GENRES_MUSIQUE = 'rap|hip[- ]?hop|pop|rock|vari[ée]t[ée]|chanson|[ée]lectro\\w*|techno|tekno|house|trance|drum|dnb|bass|dub|jazz|blues|soul|funk|disco|r&b|rnb|reggae\\w*|dancehall|afro\\w*|amapiano|kompa|zouk|latino?|salsa|bachata|reggaeton|metal|punk|folk|world|tribute|k-?pop|gospel';
+const DIT_SOIREE = new RegExp(`\\bsoir[ée]es?(?![a-z])|\\bteufs?\\b|\\bclub(?:bing)?s?\\b|\\bdjs?\\b|\\bfestival|\\bconcerts?\\b|\\blive\\b|\\bshowcase|\\bpart(?:y|ies)\\b|\\bnights?\\b|(?<![a-z])(?:techno|tekno|house|[ée]lectro|afro\\w*|amapiano|reggaeton|dancehall|hip[- ]?hop|trance|drum (?:&|and|n) bass|dnb|edm)\\b|\\bchanteu(?:r|se)s?\\b|\\brappeu(?:r|se)s?\\b|\\bmusique\\b|\\bsingle\\b|\\balbum\\b|\\bGenre\\s*:\\s*(?:${GENRES_MUSIQUE})`, 'i'); // pas de limite de mot après le genre : « TributeSalle », « Variété française »
+export const ditSoireeOuConcert = (e) => DIT_SOIREE.test(`${e?.name || ''}\n${e?.genre || ''}\n${Array.isArray(e?.genres) ? e.genres.join(' ') : e?.genres || ''}\n${e?.description || ''}`);
 // Entités HTML laissées dans les données des sites WordPress (« Laura Perrudin &#038; Louis Winsberg », « Mungo&rsquo;s ») : décodées.
 const ENTITES = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»', eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê', ocirc: 'ô', euro: '€' };
 export function decoderEntites(t = '') {
@@ -112,6 +119,7 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
     if (!(t > t0 && t < t0 + 90 * 864e5) || uneSaison(e)) continue;
     if (!(e.city || e.address) || !dansZoneSite(e, villes)) continue; // lieu écrit et dans notre zone : rien de deviné
     if (pasUneSoireeTeufy(e) || horsSoiree(e) || HORS_SOURCE_AUTO.test(`${e.name || ''} ${e.description || ''}`) || GENRE_PAS_SOIREE.test(e.description || '') || PAS_SOIREE.test(`${e.name || ''} ${e.description || ''}`)) continue; // mêmes règles que la collecte
+    if (!ditSoireeOuConcert(e)) continue; // comité, 21/12/2026 : ni le genre ni la description ne disent soirée ou concert
     const k = `${sansAccent(e.name)}|${String(e.start).slice(0, 10)}`; if (vus.has(k)) continue; vus.add(k);
     evenements.push({ ...e, source: 'source-auto', source_site: hote(c.url), source_auto: c.url, confiance: 0.85 });
   }
@@ -208,7 +216,8 @@ export async function lireSourcesAuto({ root = ROOT, now = new Date(), lireHtml 
   const cache = lire(F, { maj: null, evenements: [] });
   // Veille du 14/12/2026 : un relevé gardé d'avant la correction (« Agenda Cote d&#039;Azur (06) ») est nettoyé à la lecture.
   const propre = (e) => { if (typeof e?.organisateur !== 'string') return e; const { organisateur, ...x } = e; const o = nomOrganisateurSource(decoderEntites(organisateur)); return o ? { ...x, organisateur: o } : x; };
-  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3).map(propre);
+  // Comité, 21/12/2026 (« spectacles-sans-genre ») : le relevé gardé d'avant la règle est filtré à la lecture.
+  const avenir = (l) => (l || []).filter((e) => Date.parse(e.start) > now.getTime() - 6 * 3600e3 && ditSoireeOuConcert(e)).map(propre);
   if (cache.maj && now.getTime() - Date.parse(cache.maj) < heures * 3600e3) return avenir(cache.evenements);
   const actives = (lire(path.join(root, 'contenus', 'sources-auto.json'), {}).sources || []).filter((s) => s.statut === 'active').slice(0, max);
   if (!actives.length) return [];
