@@ -1412,6 +1412,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1419,6 +1424,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2365,11 +2371,7 @@
     "new-year-fast-pass-high-club-2026-12-31",
     "le-crime-tickets-high-club-2027-01-02"
    ],
-   "stylesSoirees": [
-    "house",
-    "latino",
-    "rap"
-   ],
+   "stylesSoirees": [],
    "prochaines": [
     {
      "id": "new-year-fast-pass-high-club-2026-12-31",
@@ -2383,7 +2385,7 @@
    "soirs": [
     [
      "2026-12-31",
-     "23:00",
+     "00:00",
      "new-year-fast-pass-high-club-2026-12-31",
      "NEW YEAR FAST PASS HIGH CLUB"
     ],
@@ -2508,7 +2510,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-21T13:18:18.976Z",
+    "le": "2026-12-21T15:25:43.841Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -3065,6 +3067,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -3072,6 +3079,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3498,6 +3506,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3505,6 +3518,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3897,6 +3911,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3904,6 +3923,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -4648,6 +4668,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4655,6 +4680,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

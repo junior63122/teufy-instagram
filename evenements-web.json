@@ -99,7 +99,8 @@
       "tags": [
         "house",
         "techno",
-        "pop"
+        "pop",
+        "electro"
       ],
       "description": "Le 26 décembre, le Barracuda Bar à Cannes propose une after‑Christmas Party dès 20 h, happy hour 20‑22 h (1 acheté = 1 offert). Lieu : 9 Rue du Batéguier, Carré d’Or, ouvert jusqu’à 2h30. Dress code : soirée festive, ambiance club avec house et techno. Entrée libre, boissons à prix promo, ambiance détendue pour prolonger les festivités de fin d’année.",
       "public_cible": 0.88,
@@ -108,9 +109,15 @@
       "buzz_raison": "Événement local post‑Noël, happy hour attractif, visibilité modérée sur Instagram.",
       "accroche": "Après les fêtes, le navire s’ouvre pour une after‑Christmas party à Cannes !",
       "instagram": [
-        "barracuda.cannes"
+        "barracuda.cannes",
+        "trafalbarnice"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "images_autres": [
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958884121_17967750072250848_2743111108637575265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vQ5PRSsEw9cQ7kNvwHQwmqh&_nc_oc=AdqAZtsV61ImQgOBJ8D99S33V2DULdqazrdJeXDW_qoSPtj0wenxIGBkSbLht8u2yA8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ka5GfvfO6jHU2DZJhiaosw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVwkBCCz0pXCWLDOgBnXrf70UN7tm6qVTqBrDvnGnA83w&oe=6B2F1D32"
+      ]
     },
     {
       "source": "web",
@@ -126,7 +133,8 @@
       "tags": [
         "house",
         "techno",
-        "pop"
+        "pop",
+        "electro"
       ],
       "description": "Le 26 décembre, le Trafalbar de Nice ouvre ses portes de 20 h à 2h30 pour une after‑Christmas Party. Happy hour 20‑22 h (1 acheté = 1 offert) et tous les planteurs à 10 €. Lieu : 3 Rue Barillerie, Vieux Nice. Dress code : soirée décontractée, ambiance électro/house. Entrée libre, boissons à prix promo, idéal pour prolonger les festivités de fin d’année.",
       "public_cible": 0.87,
@@ -135,9 +143,15 @@
       "buzz_raison": "Événement local avec promos boissons, visibilité Instagram moyenne, date de week‑end.",
       "accroche": "Nice garde la fête jusqu’au 2 h 30 avec l’After Christmas Party du Trafalbar !",
       "instagram": [
-        "trafalbarnice"
+        "trafalbarnice",
+        "barracuda.cannes"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "via_veille": true,
+      "offres": [],
+      "images_autres": [
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958273771_18172042507471955_3185741576892597522_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g0encTGm8bYQ7kNvwHgKcFO&_nc_oc=AdqQKZ9nwTURwJeZdf-aYRqL8SAQt-js-HVPWBiM4ww6u7juDa0SXyig6JNgiLtYwx4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BoMZLjv7qg-_vkAoDN5_SA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUkMwKPxs4W358P09gLNaEo-1DjVru3GZLqyQqgyHnAwQ&oe=6B2F2A97"
+      ]
     },
     {
       "source": "web",
@@ -6847,5 +6861,5 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-21T12:16:42.743Z"
+  "maj_instagram": "2026-12-21T15:19:18.722Z"
 }

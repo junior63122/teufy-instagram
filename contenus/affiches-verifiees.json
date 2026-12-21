@@ -11249,7 +11249,7 @@
  "v2|c6a8d9c16afb": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-19T13:19:26.835Z",
+  "le": "2026-12-21T15:23:26.211Z",
   "nom": "Soirées DJ du Village de Noël de Bandol",
   "lu": {
    "titre": "",
@@ -13954,5 +13954,79 @@
    "lieu": ""
   },
   "commun": []
- }
+ },
+ "v2|0f000fbf51dd": {
+  "ok": false,
+  "le": "2026-12-21T15:23:28.263Z",
+  "nom": "After Christmas Party – Barracuda Cannes",
+  "lu": {
+   "titre": "PROGRAMME DE LA SEMAINE",
+   "dates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|57e5d03ab27b": {
+  "ok": false,
+  "le": "2026-12-21T15:23:48.465Z",
+  "nom": "After Christmas Party – Trafalbar Nice",
+  "lu": {
+   "titre": "PROGRAMME DE LA SEMAINE",
+   "dates": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|7bc2ef6739c4": {
+  "ok": true,
+  "le": "2026-12-21T15:24:08.629Z",
+  "nom": "SHATTA – Noël aux couleurs des Caraïbes",
+  "lu": {
+   "titre": "SHATTA Hot & Wild",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [
+    "DJ DEVIN LEAK"
+   ],
+   "lieu": "116 AV. DE DIGNÉ, 83130 LA GARDE"
+  },
+  "commun": [
+   "shatta"
+  ]
+ },
+ "v2|3338f38326a0": {
+  "ok": true,
+  "le": "2026-12-21T15:24:29.310Z",
+  "nom": "Shatta Paradise",
+  "lu": {
+   "titre": "Shatta Paradise",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [
+    "Mixterio"
+   ],
+   "lieu": "Honey Club"
+  },
+  "commun": [
+   "shatta",
+   "paradise"
+  ]
+ },
+ "og|https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721": "",
+ "og-le|https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721": "2026-12-21T15:24:42.378Z"
 }

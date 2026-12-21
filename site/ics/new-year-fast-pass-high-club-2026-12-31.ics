@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:new-year-fast-pass-high-club-2026-12-31@teufy
-DTSTAMP:20261221T131953Z
-DTSTART:20261231T220000Z
+DTSTAMP:20261221T152742Z
+DTSTART:20261231T230000Z
 DTEND:20270101T050000Z
 SUMMARY:NEW YEAR FAST PASS HIGH CLUB
 LOCATION:High Club\, 45 Prom. des Anglais\, 06000 Nice
 DESCRIPTION:Passe le Nouvel An sur la Promenade des Anglais avec deux salle
  s et pass.\nBillets : https://xceed.me/fr/nice/event/new-year-fast-pass-hi
- gh-club/252036\nVia Teufy @teufy_official
-URL:https://xceed.me/fr/nice/event/new-year-fast-pass-high-club/252036
+ gh-club--149721\nVia Teufy @teufy_official
+URL:https://xceed.me/fr/nice/event/new-year-fast-pass-high-club--149721
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

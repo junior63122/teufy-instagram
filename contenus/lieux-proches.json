@@ -12853,5 +12853,25 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.46827,6.7349": {
+  "le": "2026-12-21T15:26:40.610Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "ZI du Capitou",
+    "type": "bus",
+    "m": 130,
+    "lignes": ""
+   },
+   {
+    "nom": "Rond-Point du Bonfin",
+    "type": "bus",
+    "m": 185,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
