@@ -29,9 +29,25 @@ const STYLES = ['techno', 'house', 'afro', 'shatta', 'rap', 'latino'];
 const INTENTIONS = [['ce-soir', 16], ['style-weekend', 12], ['recherche', 12], ['billet', 10], ['rentrer', 6], ['manger-tard', 6], ['club-ouvert', 8], ['favoris', 5], ['gratuit', 5], ['date-precise', 4], ['page-ville', 6], ['actus', 4], ['partenaire', 2], ['nouveautes', 1], ['bien-sortir', 1], ['egare', 2]];
 
 // Données du site (pour savoir ce qu'un client cherche vraiment).
+// 21/12/2026 : depuis le 19/12, les adresses des soirées passées gardent une page « soirée terminée » (meta teufy-ancienne-fiche
+// = terminee, renvoi immédiat vers l'agenda) : 759 dossiers sur 883 dans soiree/. Tirées au hasard comme des fiches, elles
+// faisaient compter « pas d'itinéraire » (749) et « rien pour rentrer » (215) sur l'agenda où le visiteur est renvoyé.
+// Les fiches en ligne et les pages terminées sont maintenant séparées, et une page terminée a son propre contrôle.
+const TERMINEE = /<meta name="teufy-ancienne-fiche" content="terminee">/;
 const lireIds = () => fs.readdirSync(path.join(RACINE, 'soiree')).filter((d) => fs.existsSync(path.join(RACINE, 'soiree', d, 'index.html')));
-const IDS = lireIds();
+const TOUS_IDS = lireIds();
+const estTerminee = (d) => TERMINEE.test(fs.readFileSync(path.join(RACINE, 'soiree', d, 'index.html'), 'utf8').slice(0, 2000));
+const TERMINEES = TOUS_IDS.filter(estTerminee);
+const IDS = TOUS_IDS.filter((d) => !TERMINEES.includes(d));
+// Une visite sur 10 vers une fiche arrive par un vieux lien (soirée passée), comme depuis un ancien post ou Google.
+const ficheAuHasard = () => (TERMINEES.length && hasard() < 0.1 ? { id: un(TERMINEES), terminee: true } : { id: un(IDS), terminee: false });
 const accueil = fs.readFileSync(path.join(RACINE, 'index.html'), 'utf8');
+// 21/12/2026 : le site ne propose un style dans les filtres que s'il a des soirées à venir (aucune soirée afro ce jour-là).
+// Chercher un bouton « afro » absent comptait « filtre introuvable » puis « 13 soirées d'un autre style » (liste non filtrée).
+// Le client choisit parmi les styles réellement proposés sur l'accueil (repli sur la liste complète si le bloc change).
+const blocStyles = (accueil.match(/data-filtre="style"[\s\S]{0,4000}?<\/div>/) || [''])[0];
+const STYLES_PROPOSES = STYLES.filter((x) => blocStyles.includes(`data-v="${x}"`));
+const STYLES_JOUES = STYLES_PROPOSES.length ? STYLES_PROPOSES : STYLES;
 const NOMS = [...accueil.matchAll(/<h3><a href="[^"]*soiree\/([^/"]+)\/">([^<]+)<\/a><\/h3>/g)].map((m) => ({ id: m[1], nom: m[2].replace(/&#39;/g, "'").replace(/&amp;/g, '&') }));
 const LIEUX = [...new Set([...accueil.matchAll(/<span class="ou">([^<,]+)/g)].map((m) => m[1].replace(/&#39;/g, "'").trim()).filter((x) => x.length >= 4))];
 const deforme = (s) => { const r = hasard(); if (r < 0.3) return s.toLowerCase(); if (r < 0.5) return s.normalize('NFD').replace(/[̀-ͯ]/g, ''); if (r < 0.65 && s.length > 5) { const i = 1 + Math.floor(hasard() * (s.length - 2)); return s.slice(0, i) + s.slice(i + 1); } return s; };
@@ -39,7 +55,7 @@ const PREFIXE = { fr: '', en: 'en/', it: 'it/', es: 'es/' };
 const TECHNIQUE = /\b(Gemini|Groq|Grok|Tavily|API|TAVILY|GROQ|token|undefined|null|NaN|\[object|lorem|TODO)\b/;
 
 function client(i) {
-  return { n: i + 1, appareil: pondere(APPAREILS), langue: pondere(LANGUES), ville: pondere(VILLES), style: un(STYLES), intention: pondere(INTENTIONS), lent: hasard() < 0.15 };
+  return { n: i + 1, appareil: pondere(APPAREILS), langue: pondere(LANGUES), ville: pondere(VILLES), style: un(STYLES_JOUES), intention: pondere(INTENTIONS), lent: hasard() < 0.15 };
 }
 
 async function visiter(navigateur, c) {
@@ -91,7 +107,9 @@ async function visiter(navigateur, c) {
     for (const v of ['Monaca', 'Pennsylvania', ', PA ']) if (d.texte.includes(v)) souci(`soirée hors zone affichée (${v.trim()})`);
   };
   try {
-    const entree = { 'page-ville': `${pre}soirees-${c.ville === 'var' || c.ville === 'tout' ? 'nice' : c.ville}/`, 'billet': `${pre}soiree/${un(IDS)}/`, 'rentrer': `${pre}soiree/${un(IDS)}/`, 'egare': `${pre}existe-pas/` }[c.intention] || pre;
+    const fiche = ['billet', 'rentrer'].includes(c.intention) ? ficheAuHasard() : null;
+    if (fiche?.terminee) r.terminee = true;
+    const entree = { 'page-ville': `${pre}soirees-${c.ville === 'var' || c.ville === 'tout' ? 'nice' : c.ville}/`, 'billet': `${pre}soiree/${fiche?.id}/`, 'rentrer': `${pre}soiree/${fiche?.id}/`, 'egare': `${pre}existe-pas/` }[c.intention] || pre;
     const rep = await p.goto(B + entree, { waitUntil: 'domcontentloaded' });
     if (c.intention !== 'egare' && (!rep || rep.status() >= 400)) { souci(`page d'entrée en erreur ${rep?.status()} : ${entree}`); throw new Error('entrée'); }
     // 14/12/2026 : une fiche déplacée (nouvelle date) redirige tout de suite (meta refresh) : on attend la vraie page avant de
@@ -108,7 +126,19 @@ async function visiter(navigateur, c) {
       if (!r.ok) souci('fiche retirée : ni explication ni lien vers d\'autres soirées');
       r.intention = `${c.intention}-retiree`;
     }
-    switch (r.retiree ? '' : c.intention) {
+    // Page « soirée terminée » : le visiteur doit arriver sur l'agenda de sa langue, avec des soirées à venir (ou le message
+    // d'agenda vide), jamais rester sur une page blanche.
+    if (r.terminee) {
+      const u = p.url();
+      const surAgenda = /#agenda$/.test(u) && !/\/soiree\//.test(u);
+      const cartes = await p.locator('#agenda .carte, .liste .carte').filter({ visible: true }).count().catch(() => 0);
+      const vide = await p.locator('#aucune:not([hidden]), .vide:not([hidden])').filter({ visible: true }).count().catch(() => 0);
+      r.ok = surAgenda && (cartes > 0 || vide > 0);
+      if (!surAgenda) souci(`soirée terminée : pas de renvoi vers l'agenda (${u.replace(B, '/')})`);
+      else if (!r.ok) souci('soirée terminée : agenda sans soirée ni message');
+      r.intention = `${c.intention}-terminee`;
+    }
+    switch (r.retiree || r.terminee ? '' : c.intention) {
       case 'ce-soir': {
         // 14/12/2026 : sur téléphone, la barre d'onglets du bas est retirée (08/12) : « Ce soir » est dans l'en-tête (.tete-soir).
         await act((f) => p.locator('nav.onglets a[href$="ce-soir/"], nav.nav a[href$="ce-soir/"], header.barre a.tete-soir[href$="ce-soir/"]').filter({ visible: true }).first().click({ force: f }));
@@ -155,9 +185,15 @@ async function visiter(navigateur, c) {
           await p.evaluate(() => document.querySelector('.feuille-corps')?.scrollTo(0, 0));
         }
         await act((f) => p.locator('#recherche-hero:visible, #recherche:visible').first().fill(q));
+        const avantUrl = p.url();
         await p.keyboard.press('Enter').catch(() => {});
         await p.waitForTimeout(500);
+        // 21/12/2026 : « Nouvel An » ouvre la page /nouvel-an/ (36 soirées) ; sous forte charge, 500 ms ne suffisaient pas à la
+        // charger et 15 parcours comptaient « aucun résultat ». Si la recherche change de page, on attend cette page (3 s au plus).
+        if (p.url() !== avantUrl) { await p.waitForLoadState('domcontentloaded').catch(() => {}); await visibles().first().waitFor({ timeout: 3000 }).catch(() => {}); }
         r.resultats = await visibles().count();
+        // Rien encore à l'écran : un seul second regard 1,5 s plus tard (page de thème encore en chargement), jamais plus.
+        if (!r.resultats) { await p.waitForTimeout(1500); await p.waitForLoadState('domcontentloaded').catch(() => {}); r.resultats = await visibles().count(); }
         r.ok = r.resultats > 0; if (!r.ok) souci(`recherche « ${q} » : aucun résultat alors que « ${cible} » existe`);
         break; }
       case 'billet': {

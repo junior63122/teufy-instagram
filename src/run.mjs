@@ -26,7 +26,7 @@ const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/
 import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
 import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
-import { nomDiapo, titreFrais } from './titres.mjs';
+import { nomDiapo, titreFrais, titreApresRetrait } from './titres.mjs';
 import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes, versVraies } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
 import { theme } from './theme.mjs';
@@ -1160,7 +1160,7 @@ async function prepare(slot, now, id) {
   // Collaboration : les organisateurs des 3 soirées vedettes (celles affichées sur la couverture).
   if (pub.soirees?.length && pub.images?.length > 1 && !pub.collabs_directeur) { pub.collabs = comptesCollab(pub.soirees); console.error(`Collaborations proposées (du plus suivi au moins suivi) : ${pub.collabs.map((h) => `@${h} (${abonnesDe(h) || '?'})`).join(', ')}`); }
   // Dernière vérification avant publication : la moindre incohérence restante bloque le post.
-  if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
+  if (pub.soirees?.length && pub.coherence) { const pb = controlePost({ soirees: pub.soirees, titre: pub.titre || '', ...pub.coherence }); if (pb.length) throw new Error(`Post incohérent, rien n'est publié : ${pb.join(' ; ')}`); }
   if (pub.coherence) delete pub.coherence;
   const out = { id, type: slot.type, variante: slot.variante || null, date: stamp, ...pub, heure_utc: pub.heure_utc ?? heurePrevueSlot(slot, now), photo: pub.photo || PHOTO_COUV, ...(VRAIE_COUV && pub.ia == null ? { ia: false } : {}), mise: pub.mise || MISE_COUV || undefined, couverture_secours: COUV_SECOURS || undefined, choix: ch.choix,
     features: (pub.soirees || []).flatMap(eventFeatures), nb_images: pub.images?.length || 0 };
@@ -1543,8 +1543,25 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       // Mise en page refusée par le contrôle visuel (texte trop long…) : on refait avec la composition d'origine.
       if (r.status !== 0 && r.status !== 3 && entree.mise !== 'bas') { console.error(`Couverture « ${entree.mise} » refusée : mise « bas » à la place.`); entree.mise = MISE_COUV = 'bas'; r = await lancer(); }
       if (r.status === 0) {
-        const fichiers = JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).fichiers;
-        const gardesIds = new Set(JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).soirees);
+        let fichiers = JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).fichiers;
+        let gardesIds = new Set(JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).soirees);
+        // 21/12/2026 (comité du 20/12, « 8 soirées à ne pas rater » refusé : 7 soirées dans le post) : le studio écarte une diapo
+        // (affiche illisible…) après que le titre a compté les soirées. Le titre et la couverture sont refaits sur les soirées gardées.
+        const avant = entree.soirees.length, gardees = entree.soirees.filter((x) => gardesIds.has(x.id));
+        const titreJuste = titreApresRetrait(entree.titreFlash, avant, gardees.length);
+        if ((titreJuste !== entree.titreFlash || (!entree.titreFlash && gardees.length < avant)) && gardees.length >= 2) {
+          console.error(`Carrousel : ${avant - gardees.length} diapo(s) écartée(s) par le studio, titre refait (« ${String(entree.titreFlash).replace(/[[\]]/g, '')} » → « ${titreJuste.replace(/[[\]]/g, '')} »).`);
+          entree.soirees = gardees; if (titreJuste) { entree.titreFlash = titreFlash = titreJuste; chosen.titrePost = titreJuste.replace(/[[\]]/g, ''); }
+          // Période de la couverture recalculée sur les soirées gardées (« du 26 au 31 décembre »).
+          const dg = gardees.map((x) => new Date(Date.parse(x.debut) - 5 * 3600e3)).sort((a, b) => a - b);
+          if (dg.length) entree.sous = fmt(dg[0], { day: 'numeric', month: 'long' }) === fmt(dg.at(-1), { day: 'numeric', month: 'long' }) ? `le ${fmt(dg[0], { weekday: 'long', day: 'numeric', month: 'long' })}`
+            : `du ${fmt(dg[0], { day: 'numeric', ...(fmt(dg[0], { month: 'long' }) === fmt(dg.at(-1), { month: 'long' }) ? {} : { month: 'long' }) })} au ${fmt(dg.at(-1), { day: 'numeric', month: 'long' })}`;
+          r = await lancer();
+          if (r.status !== 0) throw new Error('Carrousel refait après retrait d\'une diapo : contrôle visuel en échec, rien n\'est publié plutôt qu\'un titre faux.');
+          fichiers = JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).fichiers;
+          gardesIds = new Set(JSON.parse(await readFile(path.join(dir, 'carrousel.json'), 'utf8')).soirees);
+          if (gardesIds.size !== gardees.length && (titreApresRetrait(entree.titreFlash, gardees.length, gardesIds.size) !== entree.titreFlash || !entree.titreFlash)) throw new Error('Carrousel : le nombre de soirées du titre ne correspond toujours pas aux diapos, rien n\'est publié.');
+        }
         chosen.splice(0, chosen.length, ...avecImage.filter((e, i) => gardesIds.has(`${i}-${hash(e.name)}`)));
         return fichiers;
       }

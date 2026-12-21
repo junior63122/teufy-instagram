@@ -33,6 +33,10 @@ const PAS_SOURCE = /(?:^|\.)(?:instagram\.com|facebook\.com|fb\.me|tiktok\.com|x
 export const pasUneSource = (u) => !/^https?:\/\//.test(u || '') || PAS_SOURCE.test(hote(u));
 // Sorties qui ne sont pas des soirées, vues sur les premiers sites testés le 11/12/2026 (course de 10 km, comédie musicale).
 const HORS_SOURCE_AUTO = /\bmusical\b|com[ée]die musicale|marathon|\b\d+\s?km\b|course [àa] pied|\btrail\b|\brunning\b|\bjogging\b|randonn[ée]e/i;
+// 21/12/2026 (10 000 parcours simulés) : des pièces de théâtre passaient pour des soirées (« Mon mari est enceint(e) » le 31/12,
+// « Entre Ils et Elle »), avec un humoriste et un spectacle de danse : le-mensuel.com écrit le genre (« Genre : Comédie »).
+// Un genre écrit qui n'est pas une soirée l'écarte ; sans genre écrit, rien n'est deviné (question au comité).
+export const GENRE_PAS_SOIREE = /\bGenre\s*:\s*(?:Com[ée]die(?!\s+musicale)|Th[ée][âa]tre|Stand[- ]?up|Humour|One[- ]?(?:wo)?man[- ]?show|Danse|Jeune public|Enfants?|Classique|Op[ée]ra|Cirque|Magie|Conf[ée]rence)/i;
 // Entités HTML laissées dans les données des sites WordPress (« Laura Perrudin &#038; Louis Winsberg », « Mungo&rsquo;s ») : décodées.
 const ENTITES = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»', eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê', ocirc: 'ô', euro: '€' };
 export function decoderEntites(t = '') {
@@ -107,7 +111,7 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
     const t = Date.parse(e.start);
     if (!(t > t0 && t < t0 + 90 * 864e5) || uneSaison(e)) continue;
     if (!(e.city || e.address) || !dansZoneSite(e, villes)) continue; // lieu écrit et dans notre zone : rien de deviné
-    if (pasUneSoireeTeufy(e) || horsSoiree(e) || HORS_SOURCE_AUTO.test(`${e.name || ''} ${e.description || ''}`) || PAS_SOIREE.test(`${e.name || ''} ${e.description || ''}`)) continue; // mêmes règles que la collecte
+    if (pasUneSoireeTeufy(e) || horsSoiree(e) || HORS_SOURCE_AUTO.test(`${e.name || ''} ${e.description || ''}`) || GENRE_PAS_SOIREE.test(e.description || '') || PAS_SOIREE.test(`${e.name || ''} ${e.description || ''}`)) continue; // mêmes règles que la collecte
     const k = `${sansAccent(e.name)}|${String(e.start).slice(0, 10)}`; if (vus.has(k)) continue; vus.add(k);
     evenements.push({ ...e, source: 'source-auto', source_site: hote(c.url), source_auto: c.url, confiance: 0.85 });
   }

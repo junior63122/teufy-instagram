@@ -27,3 +27,28 @@ test('fiches retirées et déplacées : reconnues par l\'outil comme par le site
   // Une fiche retirée doit toujours le dire et proposer d'autres soirées : l'outil l'exige (pas d'assouplissement).
   assert.match(outil, /page-retiree h1[\s\S]{0,200}main a\.bouton, main \.carte h3 a/);
 });
+
+// 21/12/2026 : 720 dossiers de soiree/ sur 883 sont des pages « soirée terminée » (renvoi vers l'agenda, 19/12). Tirées comme
+// des fiches, elles faisaient compter 749 « pas d'itinéraire » et 215 « rien pour rentrer » sur l'agenda. Et le bouton « afro »
+// cherché alors qu'aucune soirée afro n'était au programme (le site cache ce style) : 212 faux « filtre introuvable ».
+test('pages « soirée terminée » : l\'outil reconnaît la balise que le site écrit et contrôle le renvoi vers l\'agenda', () => {
+  assert.match(site, /<meta name="teufy-ancienne-fiche" content="terminee">/);
+  assert.match(outil, /<meta name="teufy-ancienne-fiche" content="terminee">/);
+  // Pas d'assouplissement : une page terminée doit renvoyer sur l'agenda avec des soirées ou le message d'agenda vide.
+  assert.match(outil, /surAgenda && \(cartes > 0 \|\| vide > 0\)/);
+  assert.match(outil, /soirée terminée : pas de renvoi vers l'agenda/);
+  assert.match(site, /const LIB_TERMINEE[\s\S]{0,400}url = `\$\{rel\}\$\{pre\(lang\)\}#agenda`/);
+});
+
+test('filtre de style : l\'outil ne choisit que les styles que l\'accueil propose (le site cache un style sans soirée)', () => {
+  assert.match(outil, /STYLES_PROPOSES = STYLES\.filter\(\(x\) => blocStyles\.includes\(`data-v="\$\{x\}"`\)\)/);
+  assert.match(outil, /style: un\(STYLES_JOUES\)/);
+  // L'outil vérifie toujours que les cartes affichées sont du style choisi.
+  assert.match(outil, /filtre style « \$\{c\.style\} » : \$\{faux\.length\} soirée\(s\) d'un autre style/);
+});
+
+test('recherche qui ouvre une page de thème (« Nouvel An » → /nouvel-an/) : l\'outil attend la page avant de compter', () => {
+  assert.match(outil, /if \(p\.url\(\) !== avantUrl\) \{ await p\.waitForLoadState\('domcontentloaded'\)/);
+  // Toujours au moins un résultat exigé après le second regard.
+  assert.match(outil, /r\.ok = r\.resultats > 0; if \(!r\.ok\) souci\(`recherche « \$\{q\} » : aucun résultat alors que/);
+});

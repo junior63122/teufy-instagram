@@ -20,6 +20,15 @@ import { TENDANCES, tendancesAuto, scoreHashtag } from './tendances.mjs';
 // 5 hashtags maximum (règle Instagram depuis décembre 2025) : #TeufyParty + 2 locaux + 2 du style.
 // Le choix suit ce qui a marché sur le compte (apprentissage) et les tendances des autres comptes.
 const PERTINENT = /nice|cannes|monaco|antibes|azur|riviera|techno|house|club|night|soir|teuf|rave|party|afro|shatta|amapiano/i;
+/** Villes des soirées, de la plus représentée à la moins représentée (à égalité, dans l'ordre des soirées). */
+export const villesParNombre = (events = []) => {
+  const n = new Map();
+  for (const e of events) if (e?.city) n.set(e.city, (n.get(e.city) || 0) + 1);
+  return [...n.keys()].sort((a, b) => n.get(b) - n.get(a));
+};
+/** « Nice, Cannes et Monaco » ; au-delà de 4 villes, les 4 premières puis « et ailleurs sur la Côte ». */
+export const listeVilles = (villes = []) => villes.length > 4 ? `${villes.slice(0, 4).join(', ')} et ailleurs sur la Côte` : villes.join(', ').replace(/, ([^,]*)$/, ' et $1');
+
 export function hashtags(ch, genre = 'general', { events = [], sansLieux = false } = {}) {
   const H = TENDANCES.hashtags_candidats;
   const max = TENDANCES.regles_instagram.hashtags_max;
@@ -36,10 +45,16 @@ export function hashtags(ch, genre = 'general', { events = [], sansLieux = false
   const sl = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const villes = [...new Set(events.map((e) => sl(e.city)).filter(Boolean))];
   const styles = [...new Set(events.flatMap((e) => (e.tags || []).map(sl)).filter(Boolean))];
-  const localOk = villes.length ? local.filter((t) => villes.some((v) => t.includes(v.slice(0, 5))) || /cotedazur|frenchriviera|riviera|nightlifecotedazur/.test(t)) : local;
-  const styleOk = styles.length ? style.filter((t) => !/afro|shatta|amapiano|dancehall|afrobeat|house|techno|rave/.test(t) || styles.some((x) => t.includes(x.slice(0, 5)) || x.includes(t.slice(1, 6)))) : style;
-  const l = ch.pickMany(`hashtags-local`, localOk.length >= 2 ? localOk : local, 2, scoreHashtag);
-  const g = ch.pickMany(`hashtags-${genre}`, (styleOk.length >= max - 3 ? styleOk : style).filter((t) => !l.includes(t)), max - 3, scoreHashtag);
+  const styleTenu = (t) => !/afro|shatta|amapiano|dancehall|afrobeat|house|techno|rave/.test(t) || styles.some((x) => t.includes(x.slice(0, 5)) || x.includes(t.slice(1, 6)));
+  // 21/12/2026 : un hashtag local porteur d'un style (#technocotedazur) passe aussi par le filtre des styles.
+  const localOk = (villes.length ? local.filter((t) => villes.some((v) => t.includes(v.slice(0, 5))) || /cotedazur|frenchriviera|riviera|nightlifecotedazur/.test(t)) : local).filter((t) => !styles.length || styleTenu(t));
+  const styleOk = styles.length ? style.filter(styleTenu) : style;
+  const l = ch.pickMany(`hashtags-local`, localOk.length >= 2 ? localOk : local.filter((t) => !styles.length || styleTenu(t)), 2, scoreHashtag);
+  // 21/12/2026 (comité, « 8 soirées à ne pas rater ») : quand trop peu de hashtags passaient le filtre des styles, le repli
+  // reprenait toute la liste, styles absents compris (#dancehall sans aucune soirée dancehall). Le repli complète maintenant
+  // avec les hashtags généraux, jamais avec un style qui n'est pas à l'affiche.
+  const repli = [...new Set([...styleOk, ...H.general.filter((t) => !horsSujet(t))])];
+  const g = ch.pickMany(`hashtags-${genre}`, (styleOk.length >= max - 3 ? styleOk : repli).filter((t) => !l.includes(t)), max - 3, scoreHashtag);
   return [H.marque, ...l, ...g].slice(0, max).join(' ');
 }
 
@@ -81,6 +96,37 @@ const SUIVRE = [
 
 // --- Les incontournables de la semaine ------------------------------------
 
+// 21/12/2026 (comité du 20/12, post « 8 soirées à ne pas rater ») : une accroche proposée par l'analyse hebdomadaire
+// (contenus/tendances.json intros_ajoutees) disait « Une tenue. Trois soirées. Un seul samedi. De Nice à Monaco » sur un
+// carrousel de 7 soirées, surtout le jeudi 31, à Beaulieu, Biot, Monaco et Cannes : refusée par le comité. Une accroche
+// ajoutée n'est gardée que si ce qu'elle affirme colle aux soirées du post : nombre de soirées, « 1, 2 ou 3 », villes citées,
+// jour de la semaine cité, avant ou après Noël.
+const NOMBRES_MOTS = { deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10 };
+const VILLES_ACCROCHE = ['Nice', 'Cannes', 'Monaco', 'Antibes', 'Toulon', 'Menton', 'Fréjus', 'Saint-Raphaël', 'Saint-Tropez', 'Juan-les-Pins', 'Marseille', 'Hyères', 'Grasse', 'Beaulieu'];
+const JOURS_ACCROCHE = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+const sansAccent = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** Nuit d'une soirée (un début avant 6 h compte pour la veille), à Paris : { jour 0-6, mois 1-12, date 1-31 }. */
+const nuitDe = (d) => { const t = new Date(Date.parse(d) - 6 * 3600e3); if (Number.isNaN(t.getTime())) return null;
+  const f = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short', day: 'numeric', month: 'numeric' }).formatToParts(t).map((x) => [x.type, x.value]));
+  return { jour: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(f.weekday), mois: Number(f.month), date: Number(f.day) }; };
+export function introCoherente(t, events = []) {
+  const txt = String(t || ''); const bas = sansAccent(txt); const n = events.length;
+  if (!n) return true;
+  for (const m of bas.matchAll(/\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d{1,2})\s+(soirees|ambiances|dates|plans|sorties|clubs)\b/g)) {
+    const k = NOMBRES_MOTS[m[1]] ?? Number(m[1]); if (k !== n) return false; }
+  if (/\b1, 2 ou 3\b/.test(txt) && n !== 3) return false;
+  const villes = sansAccent(events.map((e) => [e.city, e.venue].filter(Boolean).join(' ')).join(' | '));
+  for (const v of VILLES_ACCROCHE) if (new RegExp(`(^|[^a-z])${sansAccent(v).replace(/-/g, '[- ]')}([^a-z]|$)`).test(bas) && !villes.includes(sansAccent(v))) return false;
+  const nuits = events.map((e) => nuitDe(e.start || e.debut)).filter(Boolean);
+  if (nuits.length) {
+    for (const [i, j] of JOURS_ACCROCHE.entries()) if (new RegExp(`\\b${j}s?\\b`).test(bas) && !nuits.some((x) => x.jour === i)) return false;
+    const avantNoel = (x) => x.mois < 12 || (x.mois === 12 && x.date < 25);
+    if (/avant noel/.test(bas) && !nuits.every(avantNoel)) return false;
+    if (/(noel est passe|apres noel|entre noel et|entre la buche et)/.test(bas) && nuits.some(avantNoel)) return false;
+  }
+  return true;
+}
+
 export function captionIncontournables({ variante, events, from, to, ch, r, periode, theme }) {
   const tekno = variante === 'tekno';
   const techno = variante === 'techno' || tekno;
@@ -89,7 +135,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   const P = periode || { cle: techno ? 'mois' : 'semaine', label: techno ? 'ce mois-ci' : 'cette semaine' };
   const Lc = P.label, Lmaj = Lc.charAt(0).toUpperCase() + Lc.slice(1);
   // 08/12/2026 : « week-end » seulement si les soirées sont bien du week-end (le carrousel du Nouvel An disait « les soirées du week-end »).
-  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t));
+  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t)) && introCoherente(t, events);
   const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter(coherente); // proposées par l'analyse hebdomadaire
   const nouvelAn = theme === 'nouvel-an';
   const intro = nouvelAn ? ch.pick('intro-nouvel-an', [
@@ -119,8 +165,11 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
     : [`Tu sors où ${Lc} ?`, 'Laquelle on fait ensemble ?', 'Ta préférée, c\'est laquelle ?']);
   const suivre = ch.pick('suivre', SUIVRE);
   // Mots-clés lisibles par la recherche Instagram (villes + période) et la soirée la plus attendue en premier.
-  const villes = [...new Set(events.map((e) => e.city).filter(Boolean))].slice(0, 4);
-  const motsCles = villes.length ? `📍 Soirées ${tekno ? 'techno underground ' : techno ? 'techno ' : ''}à ${villes.join(', ').replace(/, ([^,]*)$/, ' et $1')} ${Lc}` : '';
+  // 21/12/2026 (comité, « 8 soirées à ne pas rater ») : les 4 premières villes dans l'ordre des dates donnaient « Soirées à
+  // Beaulieu-sur-Mer, Mandelieu-la-Napoule, Cannes et Monaco » sans Nice, qui avait 4 soirées sur 8. Les villes sont rangées par
+  // nombre de soirées ; au-delà de 4, la liste le dit (« et ailleurs sur la Côte ») au lieu d'en taire une.
+  const villes = villesParNombre(events);
+  const motsCles = villes.length ? `📍 Soirées ${tekno ? 'techno underground ' : techno ? 'techno ' : ''}à ${listeVilles(villes)} ${Lc}` : '';
   const star = [...events].filter((e) => typeof e.buzz === 'number' && e.buzz >= 0.7).sort((a, b) => b.buzz - a.buzz)[0];
   const coeur = star ? `🔥 La plus attendue : ${star.name}${sansStyleNonVerifie(star.buzz_raison, star) ? `, ${sansStyleNonVerifie(star.buzz_raison, star).replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, (c) => c.toLowerCase())}` : ''}.` : '';
   return clip(`${intro}\n${motsCles}\n\n${coeur ? `${coeur}\n\n` : ''}${liste(events)}\n\n${question} Enregistre le post pour ne pas oublier. ${suivre}\n\n${ch.pick('site', SITE)}\n\n${hashtags(ch, tekno ? 'techno' : variante, { events })}`);

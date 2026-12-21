@@ -1140,6 +1140,18 @@
     "Garder l'ordre des heures mais mettre d'abord les soirées avec affiche dans chaque jour (sans effet quand un jour n'a aucune affiche)",
     "Ne rien changer"
    ]
+  },
+  {
+   "id": "spectacles-sans-genre",
+   "posee_le": "2026-12-21",
+   "par": "Claude (contrôle du 21/12, parcours clients et robots)",
+   "question": "Les spectacles relevés par les nouvelles sources sans genre écrit (pièce, concert assis, spectacle jeune public) doivent-ils rester dans l'agenda des soirées ?",
+   "contexte": "Le 21/12, sur 30 sorties lues par les nouvelles sources (le-mensuel.com, nouvelle-vague.com, sortir06.fr), 6 avaient un genre écrit qui n'est pas une soirée (4 comédies, 1 stand-up, 1 spectacle de danse) : elles sont maintenant écartées. 5 autres n'ont aucun genre ni description (« Le Journal d'Anne Frank » à l'Espace Magnan, « Ghibli Fantasy », « De Prague aux Balkans », Isabelle Aubret, « M.O.L.I.È.R.E ») et restent en ligne : rien ne permet de dire, sans inventer, si ce sont des soirées. Les concerts debout (Ninho, Keen'V, Étienne Daho, Suzane) ne sont pas concernés.",
+   "options": [
+    "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+    "Les garder tant qu'aucune source ne dit que ce n'est pas une soirée",
+    "Les garder seulement sur l'agenda du site, jamais dans un post Instagram"
+   ]
   }
  ]
 }
