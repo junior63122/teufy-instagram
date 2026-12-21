@@ -1536,6 +1536,18 @@
    },
    "applique_le": "2026-12-21",
    "application": "Une sortie des nouvelles sources n'entre que si son nom, son genre écrit ou sa description dit soirée ou concert (soirée, teuf, club, DJ, festival, concert, live, showcase, party, night, style de club comme techno ou afro, ou genre musical écrit comme « Genre : Rap ») : ditSoireeOuConcert, src/nouvelles-sources.mjs, appliqué à la lecture des sources et au relevé gardé. Sur le relevé du 21/12 : 8 sorties sur 30 restent ; écartées aussi les fiches sans aucun texte de nouvelle-vague.com (dont Étienne Daho et Suzane), qui reviennent si la source écrit le genre. Test : tests/comite-2112.test.mjs."
+  },
+  {
+   "id": "concerts-sans-texte",
+   "posee_le": "2026-12-21",
+   "par": "Claude (contrôle du soir, 21/12)",
+   "question": "Les concerts debout relevés sans aucun texte (nom d’artiste seul) doivent-ils revenir dans l’agenda ?",
+   "contexte": "Décision spectacles-sans-genre appliquée le 21/12 en lecture stricte : une sortie des nouvelles sources n’entre que si son nom, son genre ou sa description dit soirée ou concert. Sur le relevé du 21/12, 8 sorties sur 30 passent. Les fiches de nouvelle-vague.com sans aucun texte sont aussi écartées, dont Étienne Daho et Suzane, que la question précédente disait non concernés. Elles reviennent dès que la source écrit le genre.",
+   "options": [
+    "Garder la lecture stricte (rien sans texte qui dit soirée ou concert)",
+    "Laisser entrer les fiches d’une salle de concert connue (liste relue à la main) même sans texte",
+    "Laisser entrer les artistes musicaux déjà confirmés par une autre source (billetterie, RA) même sans texte"
+   ]
   }
  ]
 }
