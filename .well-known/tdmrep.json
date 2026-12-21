@@ -1,12 +1,12 @@
 [
  {
   "location": "/",
-  "tdm-reservation": 1,
+  "tdm-reservation": 0,
   "tdm-policy": "https://teufyparty.com/cgu/"
  },
  {
   "location": "/*",
-  "tdm-reservation": 1,
+  "tdm-reservation": 0,
   "tdm-policy": "https://teufyparty.com/cgu/"
  }
 ]

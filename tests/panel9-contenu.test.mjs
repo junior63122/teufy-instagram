@@ -89,10 +89,10 @@ test('panel9 : aucune photo de boisson pour illustrer Nico Pac (Mama Shelter)', 
 test('panel9 : fiches hors zone (Lille, Rennes, Nantes) en noindex et hors du plan du site ; la Côte reste indexée', () => {
   const S = { id: 'soiree-lille-2026-12-12', nom: 'Soirée Lille', debut: '2026-12-12T23:00:00+01:00', fin: '', jour: '2026-12-12', lieu: 'Club', ville: 'Lille', prix: 10, offres: [], styles: [], tags: [], genres: 'Techno', url: 'https://example.com/', artistes: [] };
   const f = (s) => P.pageSoiree({ lang: 'fr', t: TXT.fr, tr: (x) => x, base: '../../', compte: '@teufy_official', T: { directeur: 'X', nbPartenaires: '200' }, chemin: `soiree/${s.id}/`, s, soirees: [s], maj: '', lieux: [] });
-  assert.match(f({ ...S, zone: 'france' }), /<meta name="robots" content="noindex, noai, noimageai">/);
+  assert.match(f({ ...S, zone: 'france' }), /<meta name="robots" content="noindex">/);
   assert.ok(HORS_INDEX.has(`soiree/${S.id}/`));
   const cote = { ...S, id: 'soiree-nice-2026-12-12', ville: 'Nice' };
-  assert.match(f(cote), /<meta name="robots" content="max-image-preview:large, noai, noimageai">/);
+  assert.match(f(cote), /<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">/);
   assert.ok(!HORS_INDEX.has(`soiree/${cote.id}/`));
 });
 

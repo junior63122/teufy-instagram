@@ -1696,9 +1696,9 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   const prio = (c) => (!c ? '1.0' : /^soiree\//.test(c) ? '0.6' : /^(actus\/.|mentions)/.test(c) ? '0.5' : '0.8');
   const urls = LANGUES.flatMap((l) => chemins.map((c) => `  <url><loc>${URL_SITE}${pre(l)}${c}</loc><lastmod>${MAJ_PAGE(c) || jourIso}</lastmod><changefreq>daily</changefreq><priority>${prio(c)}</priority>${LANGUES.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${URL_SITE}${pre(x)}${c}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${URL_SITE}${c}"/></url>`));
   await writeFile(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
-  // Robots, ai.txt et TDMRep : moteurs de recherche et aperçus de liens (dont la récupération des médias par Instagram)
-  // autorisés, robots de citation des moteurs à IA autorisés ; entraînement, lecture à la demande et aspirateurs refusés ; plus de
-  // llms.txt (décision du fondateur du 16/12/2026, « bloquer sauf citation », src/anti-scraping.mjs).
+  // Robots, ai.txt et TDMRep : moteurs de recherche, aperçus de liens (dont la récupération des médias par Instagram) et IA
+  // autorisés, entraînement compris ; seuls les aspirateurs sans intérêt refusés (décision du fondateur du 21/12/2026,
+  // src/anti-scraping.mjs). Pas de llms.txt pour le moment.
   const prives = ['/out/', '/apercus/', '/livrables/', '/tests/', '/studio/', '/veille/', '/tiktok/', '/pilotage/'];
   await writeFile(path.join(ROOT, 'robots.txt'), robotsTxt({ urlSite: URL_SITE, prives }));
   await writeFile(path.join(ROOT, 'ai.txt'), AI_TXT);
@@ -3285,7 +3285,7 @@ ${(() => { // Image principale de la page (fetchpriority="high") annoncée dès 
   return src ? `<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}"` : ''}${sizes ? ` imagesizes="${sizes}"` : ''} fetchpriority="high">` : ''; })()}
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-${HASH_SPECULATION}' 'sha256-${HASH_LANGUE}' 'sha256-${HASH_PCS}' 'sha256-${HASH_HP}' 'sha256-${HASH_COUCHE}' 'sha256-${HASH_FEUILLE}'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org https://teufy.goatcounter.com; font-src 'self'; media-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="tdm-reservation" content="1"><meta name="tdm-policy" content="${URL_SITE}cgu/"><meta name="robots" content="${indexer ? 'max-image-preview:large' : 'noindex'}, noai, noimageai">
+<meta name="robots" content="${indexer ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex'}">
 <script>document.documentElement.classList.add('js')</script>
 <script>${SCRIPT_COUCHE}</script>
 ${lang === 'fr' ? `<script>${SCRIPT_LANGUE}</script>\n` : ''}<script type="speculationrules">${SPECULATION}</script>
@@ -6260,7 +6260,7 @@ export function pageAncienneFiche({ lang = 'fr', rel = '../../', cible = '#agend
 ${proches.length ? `<section class="bloc-large"><h2>${LIB_PROCHES[lang] || LIB_PROCHES.fr}</h2><div class="grille">${proches.map((x) => carte(x, { t, base: rel, lang })).join('')}</div></section>` : ''}`;
   const html = gabarit({ lang, t, titre: titreRetiree({ t, nom, ou }), description: `${titre}. ${t.retireeP}`, chemin: `soiree/${id}/`, base: rel, corps, compte, maj });
   const reperes = `<meta name="robots" content="noindex"><meta name="teufy-ancienne-fiche" content="retiree"><meta name="teufy-ville" content="${esc(ville)}">${nom ? `<meta name="teufy-nom" content="${esc(nom)}">` : ''}${lieu ? `<meta name="teufy-lieu" content="${esc(lieu)}">` : ''}${st.length ? `<meta name="teufy-styles" content="${esc(st.join(' '))}">` : ''}`;
-  return html.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${reperes}`).replace('<meta name="robots" content="max-image-preview:large, noai, noimageai">', '<meta name="robots" content="noindex, noai, noimageai">');
+  return html.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${reperes}`).replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', '<meta name="robots" content="noindex">');
 }
 // Infos d'une ancienne page (fiche complète : données Google de l'événement ; page « retirée » : ses repères), pour la page
 // qui la remplace. Rien n'est deviné : un champ absent reste vide.

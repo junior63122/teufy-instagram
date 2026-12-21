@@ -30,7 +30,7 @@ test('panel7 : soirée retirée = page du site (menu, pied de page), nom, date, 
     const r = pageAncienneFiche({ lang: l, rel: l === 'fr' ? '../../' : '../../../', id: 'vieille-techno-2026-12-19', nom: 'Vieille Soirée', ville: 'Nice', lieu: 'Le Club', soirees, now });
     assert.doesNotMatch(r, /http-equiv="refresh"/, l);
     assert.match(r, /<meta name="robots" content="noindex">/, l);
-    assert.doesNotMatch(r, /content="max-image-preview:large, noai, noimageai"/, l);
+    assert.doesNotMatch(r, /content="index, follow, max-image-preview:large, max-snippet:-1"/, l);
     assert.match(r, /<meta name="teufy-ancienne-fiche" content="retiree">/, l);
     assert.match(r, /<header class="barre">/, l);
     assert.match(r, /<footer>/, l);

@@ -1,7 +1,7 @@
-# Teufy : moteurs de recherche, aperçus de liens et citation avec lien par les moteurs à IA bienvenus ; entraînement d'IA, lecture à la demande et scraping refusés.
-# Réserve de fouille de textes et de données : CPI art. L. 122-5-3, directive (UE) 2019/790 art. 4, règlement (UE) 2024/1689 art. 53.
+# Teufy : moteurs de recherche, aperçus de liens et IA bienvenus (recherche, réponses et entraînement) ; seuls les aspirateurs sans intérêt sont refusés.
+# Droits d'auteur et droit à l'image réservés pour toute autre réutilisation (mentions légales).
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -11,9 +11,6 @@ Disallow: /studio/
 Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
-
-User-agent: __usage_ai-training
-Disallow: /
 
 User-agent: Googlebot
 Allow: /
@@ -92,73 +89,8 @@ Disallow: /veille/
 Disallow: /tiktok/
 Disallow: /pilotage/
 
-User-agent: OAI-SearchBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: Claude-SearchBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: PerplexityBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: DuckAssistBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: MistralAI-Index
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: Amzn-SearchBot
-Allow: /
-Disallow: /out/
-Disallow: /apercus/
-Disallow: /livrables/
-Disallow: /tests/
-Disallow: /studio/
-Disallow: /veille/
-Disallow: /tiktok/
-Disallow: /pilotage/
-
-User-agent: meta-webindexer
+User-agent: GPTBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -170,6 +102,31 @@ Disallow: /tiktok/
 Disallow: /pilotage/
 
 User-agent: ChatGPT-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: OAI-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: ClaudeBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -181,6 +138,79 @@ Disallow: /tiktok/
 Disallow: /pilotage/
 
 User-agent: Claude-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Claude-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: anthropic-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Google-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: GoogleOther
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Applebot-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: PerplexityBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -192,6 +222,115 @@ Disallow: /tiktok/
 Disallow: /pilotage/
 
 User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Amazonbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: Amzn-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: meta-externalagent
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: meta-webindexer
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: MistralAI-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: MistralAI-Index
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: DuckAssistBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: cohere-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /out/
+Disallow: /apercus/
+Disallow: /livrables/
+Disallow: /tests/
+Disallow: /studio/
+Disallow: /veille/
+Disallow: /tiktok/
+Disallow: /pilotage/
+
+User-agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /out/
 Disallow: /apercus/
@@ -226,67 +365,16 @@ Allow: /
 User-agent: Discordbot
 Allow: /
 
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: GoogleOther
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: Meta-ExternalAgent
-Disallow: /
-
-User-agent: FacebookBot
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
 User-agent: Bytespider
 Disallow: /
 
-User-agent: Amazonbot
+User-agent: img2dataset
 Disallow: /
 
-User-agent: cohere-ai
-Disallow: /
-
-User-agent: cohere-training-data-crawler
+User-agent: Scrapy
 Disallow: /
 
 User-agent: Diffbot
-Disallow: /
-
-User-agent: YouBot
-Disallow: /
-
-User-agent: MistralAI-Training
-Disallow: /
-
-User-agent: MistralAI-User
-Disallow: /
-
-User-agent: AI2Bot
-Disallow: /
-
-User-agent: Ai2Bot-Dolma
 Disallow: /
 
 User-agent: Timpibot
@@ -298,49 +386,10 @@ Disallow: /
 User-agent: Omgilibot
 Disallow: /
 
-User-agent: omgili
-Disallow: /
-
-User-agent: webzio-extended
-Disallow: /
-
 User-agent: PanguBot
 Disallow: /
 
 User-agent: Kangaroo Bot
-Disallow: /
-
-User-agent: img2dataset
-Disallow: /
-
-User-agent: Scrapy
-Disallow: /
-
-User-agent: DataForSeoBot
-Disallow: /
-
-User-agent: magpie-crawler
-Disallow: /
-
-User-agent: Sidetrade indexer bot
-Disallow: /
-
-User-agent: SemrushBot-OCOB
-Disallow: /
-
-User-agent: iaskspider/2.0
-Disallow: /
-
-User-agent: VelenPublicWebCrawler
-Disallow: /
-
-User-agent: QualifiedBot
-Disallow: /
-
-User-agent: TurnitinBot
-Disallow: /
-
-User-agent: Brightbot 1.0
 Disallow: /
 
 Sitemap: https://teufyparty.com/sitemap.xml

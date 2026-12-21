@@ -14,7 +14,7 @@ export const LANGUES_LEGALES = ['en', 'it', 'es', 'zh', 'ar'];
 export const VERSION_LEGALE = { date: '2026-12-19', precedente: '22 novembre 2026' };
 
 const L = (fr, en, it, es, zh, ar) => ({ fr, en, it, es, zh, ar });
-const RESERVE = Symbol('reserve'); // les 3 paragraphes de réserve juridique (anti-scraping.mjs, déjà traduits dans TRAD_FIXES)
+const RESERVE = Symbol('reserve'); // les 2 paragraphes sur les moteurs et l'IA (anti-scraping.mjs, déjà traduits dans TRAD_FIXES)
 
 // --- Variables ---------------------------------------------------------------------------------------------------
 const MOIS = {
@@ -338,12 +338,12 @@ const CGU_P = {
         'تُحفظ المفضلة والمرشحات واختيار اللغة على جهازك (تخزين المتصفح) ولا تُرسل أبدًا إلى Teufy. ولا يستخدم زر «بالقرب مني» موقعك إلا بموافقة متصفحك، ويجري الحساب على جهازك. وتُعِدّ أزرار المشاركة والإضافة إلى التقويم رسالة أو ملفًا ترسله أنت بنفسك.'),
     ]],
     [L('7. Utilisations interdites', '7. Prohibited uses', '7. Usi vietati', '7. Usos prohibidos', '7. 禁止的用途', '7. الاستخدامات المحظورة'), [
-      L("Sont interdits : l'extraction automatisée du site ou de sa base de données (scraping), la copie de l'agenda, toute tentative d'accès non autorisé, de surcharge ou d'attaque, la modification ou le détournement des contenus, l'usurpation de l'identité ou de la marque Teufy (faux comptes, faux concours, fausses billetteries) et toute utilisation contraire à la loi.",
-        'The following are prohibited: automated extraction of the website or its database (scraping), copying the listings, any attempt at unauthorised access, overload or attack, modifying or misusing content, impersonating Teufy or its brand (fake accounts, fake contests, fake ticketing sites) and any unlawful use.',
-        "Sono vietati: l'estrazione automatizzata del sito o della sua banca dati (scraping), la copia dell'agenda, qualsiasi tentativo di accesso non autorizzato, sovraccarico o attacco, la modifica o l'uso improprio dei contenuti, l'usurpazione dell'identità o del marchio Teufy (falsi account, falsi concorsi, false biglietterie) e qualsiasi uso contrario alla legge.",
-        'Quedan prohibidos: la extracción automatizada del sitio o de su base de datos (scraping), la copia de la agenda, todo intento de acceso no autorizado, sobrecarga o ataque, la modificación o el desvío de los contenidos, la suplantación de la identidad o de la marca Teufy (cuentas falsas, concursos falsos, ticketeras falsas) y todo uso contrario a la ley.',
-        '禁止：自动提取网站或其数据库（爬取）、复制活动日程、任何未经授权的访问、过载或攻击企图、篡改或盗用内容、冒用 Teufy 的身份或品牌（虚假账号、虚假比赛、虚假售票平台）以及任何违法用途。',
-        'يُحظر: الاستخراج الآلي للموقع أو لقاعدة بياناته (scraping)، ونسخ الأجندة، وكل محاولة دخول غير مأذون به أو إغراق أو هجوم، وتعديل المحتويات أو تحريفها، وانتحال هوية Teufy أو علامتها (حسابات مزيفة، ومسابقات مزيفة، ومنصات تذاكر مزيفة)، وكل استخدام مخالف للقانون.'),
+      L("Sont interdits : l'extraction automatisée du site ou de sa base de données (scraping), hors moteurs de recherche et intelligences artificielles, qui sont autorisés, la copie de l'agenda, toute tentative d'accès non autorisé, de surcharge ou d'attaque, la modification ou le détournement des contenus, l'usurpation de l'identité ou de la marque Teufy (faux comptes, faux concours, fausses billetteries) et toute utilisation contraire à la loi.",
+        'The following are prohibited: automated extraction of the website or its database (scraping), other than by search engines and artificial intelligence, which are permitted, copying the listings, any attempt at unauthorised access, overload or attack, modifying or misusing content, impersonating Teufy or its brand (fake accounts, fake contests, fake ticketing sites) and any unlawful use.',
+        "Sono vietati: l'estrazione automatizzata del sito o della sua banca dati (scraping), esclusi i motori di ricerca e l'intelligenza artificiale, che sono consentiti, la copia dell'agenda, qualsiasi tentativo di accesso non autorizzato, sovraccarico o attacco, la modifica o l'uso improprio dei contenuti, l'usurpazione dell'identità o del marchio Teufy (falsi account, falsi concorsi, false biglietterie) e qualsiasi uso contrario alla legge.",
+        'Quedan prohibidos: la extracción automatizada del sitio o de su base de datos (scraping), salvo por los motores de búsqueda y la inteligencia artificial, que están autorizados, la copia de la agenda, todo intento de acceso no autorizado, sobrecarga o ataque, la modificación o el desvío de los contenidos, la suplantación de la identidad o de la marca Teufy (cuentas falsas, concursos falsos, ticketeras falsas) y todo uso contrario a la ley.',
+        '禁止：自动提取网站或其数据库（爬取，搜索引擎和人工智能除外，二者获得允许）、复制活动日程、任何未经授权的访问、过载或攻击企图、篡改或盗用内容、冒用 Teufy 的身份或品牌（虚假账号、虚假比赛、虚假售票平台）以及任何违法用途。',
+        'يُحظر: الاستخراج الآلي للموقع أو لقاعدة بياناته (scraping) باستثناء محركات البحث والذكاء الاصطناعي المسموح لها بذلك، ونسخ الأجندة، وكل محاولة دخول غير مأذون به أو إغراق أو هجوم، وتعديل المحتويات أو تحريفها، وانتحال هوية Teufy أو علامتها (حسابات مزيفة، ومسابقات مزيفة، ومنصات تذاكر مزيفة)، وكل استخدام مخالف للقانون.'),
       L("Ces faits peuvent constituer des infractions, notamment l'accès ou le maintien frauduleux dans un système de traitement automatisé de données (article 323-1 du Code pénal français), et engager la responsabilité de leur auteur.",
         'Such acts may constitute criminal offences, in particular fraudulent access to or remaining in an automated data processing system (Article 323-1 of the French Criminal Code), and make their author liable.',
         "Tali fatti possono costituire reati, in particolare l'accesso o il mantenimento fraudolento in un sistema di trattamento automatizzato di dati (articolo 323-1 del Codice penale francese), e comportare la responsabilità del loro autore.",
@@ -353,9 +353,9 @@ const CGU_P = {
     ]],
     [L('8. Propriété intellectuelle', '8. Intellectual property', '8. Proprietà intellettuale', '8. Propiedad intelectual', '8. 知识产权', '8. الملكية الفكرية'), [
       P_PI, RESERVE,
-      L("L'extraction systématique de l'agenda ou de la base de données est interdite.", 'Systematic extraction of the listings or the database is prohibited.',
-        "L'estrazione sistematica dell'agenda o della banca dati è vietata.", 'Queda prohibida la extracción sistemática de la agenda o de la base de datos.',
-        '禁止系统性提取活动日程或数据库。', 'يُحظر الاستخراج المنهجي للأجندة أو لقاعدة البيانات.'),
+      L("En dehors des moteurs de recherche et des intelligences artificielles, l'extraction systématique de l'agenda ou de la base de données est interdite.", 'Apart from search engines and artificial intelligence, systematic extraction of the listings or the database is prohibited.',
+        "Al di fuori dei motori di ricerca e dell'intelligenza artificiale, l'estrazione sistematica dell'agenda o della banca dati è vietata.", 'Salvo para los motores de búsqueda y la inteligencia artificial, queda prohibida la extracción sistemática de la agenda o de la base de datos.',
+        '除搜索引擎和人工智能外，禁止系统性提取活动日程或数据库。', 'باستثناء محركات البحث والذكاء الاصطناعي، يُحظر الاستخراج المنهجي للأجندة أو لقاعدة البيانات.'),
       P_TIERS,
     ]],
     [L('9. Contenus envoyés à Teufy', '9. Content sent to Teufy', '9. Contenuti inviati a Teufy', '9. Contenidos enviados a Teufy', '9. 发送给 Teufy 的内容', '9. المحتويات المرسلة إلى Teufy'), [
