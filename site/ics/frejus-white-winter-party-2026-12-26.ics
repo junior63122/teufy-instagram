@@ -4,13 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:frejus-white-winter-party-2026-12-26@teufy
-DTSTAMP:20261221T091712Z
+DTSTAMP:20261221T112532Z
 DTSTART:20261226T180000Z
 DTEND:20261226T230000Z
 SUMMARY:Fréjus White Winter Party
 LOCATION:Place Formigé\, 1 Place Formige\, 83600 Frejus
 DESCRIPTION:Dancefloor en plein air et DJ set festif en plein cœur histori
- que de Fréjus.\nVia Teufy @teufy_official
+ que de Fréjus.\nInfos : https://www.frejus.fr/fete-manifestation/frejus-w
+ hite-winter-party/\nVia Teufy @teufy_official
+URL:https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

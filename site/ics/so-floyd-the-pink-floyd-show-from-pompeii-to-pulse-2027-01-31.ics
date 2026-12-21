@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:so-floyd-the-pink-floyd-show-from-pompeii-to-pulse-2027-01-31@teufy
+DTSTAMP:20261221T112532Z
+DTSTART:20270131T170000Z
+DTEND:20270131T220000Z
+SUMMARY:SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO PULSE »)
+LOCATION:Palais Nikaïa\, Nice
+DESCRIPTION:Plonge dans l'univers de Pink Floyd avec un show laser et visue
+ l immersif.\nBillets : https://www.ticketmaster.fr/fr/manifestation/the-pi
+ nk-floyd-show-billet/idmanif/658268\nVia Teufy @teufy_official
+URL:https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet
+ /idmanif/658268
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO P
+ ULSE »)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO
+  PULSE »)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,6 @@
 {
- "le": "2026-12-21T09:14:32.120Z",
- "total": 108,
+ "le": "2026-12-21T11:18:19.586Z",
+ "total": 119,
  "sans_image": [
   {
    "id": "santa-s-house-party-sud-spicious-x-glass-club-2026-12-21",
@@ -118,6 +118,15 @@
    "ville": "Menton",
    "instagram": "",
    "url": "https://www.lesincompris.com/event/happy-new-year/"
+  },
+  {
+   "id": "elva-touch-new-year-s-eve-2026-12-31",
+   "nom": "Elva Touch – New Year’s Eve",
+   "jour": "2026-12-31",
+   "lieu": "Elva Club",
+   "ville": "Cannes",
+   "instagram": "elvacannes",
+   "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes"
   },
   {
    "id": "the-last-dance-overdressed-31-12-26-2026-12-31",
@@ -246,13 +255,13 @@
    "url": "https://nouvelle-vague.com/evenement/aagut/"
   },
   {
-   "id": "suzane-2027-01-17",
-   "nom": "SUZANE",
-   "jour": "2027-01-17",
-   "lieu": "Grand Auditorium – Palais des Festivals",
+   "id": "etienne-daho-pop-satori-et-eden-symphonique-midem-live-2027-01-19",
+   "nom": "ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)",
+   "jour": "2027-01-19",
+   "lieu": "Palais des Festivals – Grand Auditorium Louis Lumière",
    "ville": "Cannes",
    "instagram": "",
-   "url": "https://nouvelle-vague.com/evenement/suzane-4/"
+   "url": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182"
   },
   {
    "id": "julien-brunetaud-trio-et-malo-mazurie-2027-01-21",
@@ -291,15 +300,6 @@
    "url": "https://nouvelle-vague.com/evenement/ghibli-fantasy/"
   },
   {
-   "id": "electric-pyramid-2027-01-23",
-   "nom": "Electric Pyramid",
-   "jour": "2027-01-23",
-   "lieu": "Le Live – Zénith de Toulon",
-   "ville": "Toulon",
-   "instagram": "zenithdetoulon",
-   "url": "https://zenith-toulon.com/evenement/electric-pyramid/"
-  },
-  {
    "id": "blakeys-invits-so-juice-prost-zep-2027-01-23",
    "nom": "Blakeys Invits : So Juice, Prost, Zep.",
    "jour": "2027-01-23",
@@ -307,6 +307,15 @@
    "ville": "Roquebrune-sur-Argens",
    "instagram": "",
    "url": "https://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep"
+  },
+  {
+   "id": "so-floyd-the-pink-floyd-show-from-pompeii-to-pulse-2027-01-31",
+   "nom": "SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO PULSE »)",
+   "jour": "2027-01-31",
+   "lieu": "Palais Nikaïa",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268"
   }
  ]
 }

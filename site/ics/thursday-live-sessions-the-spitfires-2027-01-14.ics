@@ -4,12 +4,11 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:thursday-live-sessions-the-spitfires-2027-01-14@teufy
-DTSTAMP:20261221T091712Z
+DTSTAMP:20261221T112532Z
 DTSTART:20270114T173000Z
 DTEND:20270114T223000Z
-SUMMARY:Thursday Live Sessions – The Spitfires
-LOCATION:Espace Indigo – Grimaldi Forum Monaco\, 10 Avenue Princesse Grac
- e 98000 Monaco
+SUMMARY:Thursday Live Sessions - The Spitfires
+LOCATION:Grimaldi Forum Monaco\, 10 Avenue Princesse Grace 98000 Monaco
 DESCRIPTION:Infos : https://nouvelle-vague.com/evenement/thursday-live-sess
  ions-the-spitters/\nVia Teufy @teufy_official
 URL:https://nouvelle-vague.com/evenement/thursday-live-sessions-the-spitter
@@ -17,12 +16,12 @@ URL:https://nouvelle-vague.com/evenement/thursday-live-sessions-the-spitter
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Thursday Live Sessions – The Spitfires
+DESCRIPTION:Demain : Thursday Live Sessions - The Spitfires
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Thursday Live Sessions – The Spitfires
+DESCRIPTION:Dans 2 h : Thursday Live Sessions - The Spitfires
 END:VALARM
 END:VEVENT
 END:VCALENDAR

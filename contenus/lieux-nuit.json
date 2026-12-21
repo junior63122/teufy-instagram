@@ -16,7 +16,7 @@
    "prochaines": [
     {
      "id": "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
-     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An"
+     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An !"
     }
    ],
    "soirs": [
@@ -24,7 +24,7 @@
      "2026-12-31",
      "23:00",
      "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
-     "Le Jimmy'z Monte-Carlo fête le Nouvel An"
+     "Le Jimmy'z Monte-Carlo fête le Nouvel An !"
     ]
    ],
    "instagram_non_verifie": "jimmyz_monaco",
@@ -199,21 +199,21 @@
    "site": "",
    "description": "",
    "soirees": [
-    "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31"
+    "le-buddha-bar-monte-carlo-celebre-le-jour-de-l-an-party-club-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31",
-     "nom": "Nouvel An au Buddha-Bar Monte-Carlo"
+     "id": "le-buddha-bar-monte-carlo-celebre-le-jour-de-l-an-party-club-2026-12-31",
+     "nom": "Le Buddha-Bar Monte-Carlo célèbre le jour de l'An (Party Clubbing)"
     }
    ],
    "soirs": [
     [
      "2026-12-31",
      "20:00",
-     "nouvel-an-au-buddha-bar-monte-carlo-2026-12-31",
-     "Nouvel An au Buddha-Bar Monte-Carlo"
+     "le-buddha-bar-monte-carlo-celebre-le-jour-de-l-an-party-club-2026-12-31",
+     "Le Buddha-Bar Monte-Carlo célèbre le jour de l'An (Party Clubbing)"
     ]
    ],
    "instagram_non_verifie": "buddhabar_monaco",
@@ -1397,6 +1397,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1404,6 +1409,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2490,7 +2496,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-21T09:16:13.966Z",
+    "le": "2026-12-21T11:20:20.666Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -3032,6 +3038,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -3039,6 +3050,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3447,6 +3459,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3454,6 +3471,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3603,21 +3621,21 @@
    "lng": 7.423194,
    "typeEquipe": true,
    "soirees": [
-    "new-year-s-eve-at-la-rascasse-2026-12-31"
+    "la-rascasse-celebre-le-nouvel-an-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
-     "id": "new-year-s-eve-at-la-rascasse-2026-12-31",
-     "nom": "New Year’s Eve at La Rascasse"
+     "id": "la-rascasse-celebre-le-nouvel-an-2026-12-31",
+     "nom": "La Rascasse célèbre le Nouvel An !"
     }
    ],
    "soirs": [
     [
      "2026-12-31",
-     "22:00",
-     "new-year-s-eve-at-la-rascasse-2026-12-31",
-     "New Year’s Eve at La Rascasse"
+     "21:00",
+     "la-rascasse-celebre-le-nouvel-an-2026-12-31",
+     "La Rascasse célèbre le Nouvel An !"
     ]
    ],
    "photo": "site/lieux/larascassemc-176.webp",
@@ -3713,7 +3731,7 @@
    "prochaines": [
     {
      "id": "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
-     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An"
+     "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An !"
     }
    ],
    "soirs": [
@@ -3721,7 +3739,7 @@
      "2026-12-31",
      "23:00",
      "le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31",
-     "Le Jimmy'z Monte-Carlo fête le Nouvel An"
+     "Le Jimmy'z Monte-Carlo fête le Nouvel An !"
     ]
    ],
    "photo": "site/lieux/jimmyzmc-176.webp",
@@ -3828,6 +3846,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3835,6 +3858,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -3862,13 +3886,18 @@
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
    "soirees": [
-    "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31"
+    "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
+    "new-year-s-eve-2026-twiga-monte-carlo-2027-01-01"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
      "id": "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
      "nom": "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre"
+    },
+    {
+     "id": "new-year-s-eve-2026-twiga-monte-carlo-2027-01-01",
+     "nom": "NEW YEAR'S EVE 2026 – Twiga Monte Carlo"
     }
    ],
    "soirs": [
@@ -4561,6 +4590,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4568,6 +4602,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

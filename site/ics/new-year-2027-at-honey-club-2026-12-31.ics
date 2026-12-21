@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:new-year-2027-at-honey-club-2026-12-31@teufy
-DTSTAMP:20261221T091712Z
+DTSTAMP:20261221T112532Z
 DTSTART:20261231T220000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year 2027 at Honey Club
 LOCATION:Honey Club\, Antibes
 DESCRIPTION:Clôture 2026 et ouverture 2027 avec Gianni\, Shaylan et Mixter
- io jusqu’à 5h.\nInfos : https://www.instagram.com/p/DhGeGPmgpL7/\nVia T
- eufy @teufy_official
-URL:https://www.instagram.com/p/DhGeGPmgpL7/
+ io jusqu’à 5h.\nBillets : https://shotgun.live/fr/events/honey-club-new
+ -year-party\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/honey-club-new-year-party
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

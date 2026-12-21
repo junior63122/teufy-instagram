@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:etienne-daho-pop-satori-et-eden-symphonique-midem-live-2027-01-19@teufy
+DTSTAMP:20261221T112532Z
+DTSTART:20270119T190000Z
+DTEND:20270120T000000Z
+SUMMARY:ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)
+LOCATION:Palais des Festivals – Grand Auditorium Louis Lumière\, Cannes
+DESCRIPTION:Billets : https://www.ticketmaster.fr/fr/manifestation/etienne-
+ daho-billet/idmanif/676182\nVia Teufy @teufy_official
+URL:https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmani
+ f/676182
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM
+  LIVE)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MID
+ EM LIVE)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

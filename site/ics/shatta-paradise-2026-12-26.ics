@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:shatta-paradise-2026-12-26@teufy
+DTSTAMP:20261221T112532Z
+DTSTART:20261226T230000Z
+DTEND:20261227T040000Z
+SUMMARY:Shatta Paradise
+LOCATION:Honey Club\, Antibes
+DESCRIPTION:Billets : https://shotgun.live/events/shatta-paradise\nVia Teuf
+ y @teufy_official
+URL:https://shotgun.live/events/shatta-paradise
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Shatta Paradise
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Shatta Paradise
+END:VALARM
+END:VEVENT
+END:VCALENDAR

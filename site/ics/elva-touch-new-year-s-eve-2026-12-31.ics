@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:elva-touch-new-year-s-eve-2026-12-31@teufy
-DTSTAMP:20261221T091712Z
+DTSTAMP:20261221T112532Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Elva Touch – New Year’s Eve
 LOCATION:Elva Club\, Cannes
-DESCRIPTION:Infos : https://www.instagram.com/p/DhGK66riPqn/\nVia Teufy @te
- ufy_official
-URL:https://www.instagram.com/p/DhGK66riPqn/
+DESCRIPTION:Billets : https://shotgun.live/fr/events/elva-touch-new-year-s-
+ eve-cannes\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

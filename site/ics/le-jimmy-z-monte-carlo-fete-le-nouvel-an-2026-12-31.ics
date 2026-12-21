@@ -4,25 +4,25 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:le-jimmy-z-monte-carlo-fete-le-nouvel-an-2026-12-31@teufy
-DTSTAMP:20261221T091712Z
+DTSTAMP:20261221T112532Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
-SUMMARY:Le Jimmy'z Monte-Carlo fête le Nouvel An
+SUMMARY:Le Jimmy'z Monte-Carlo fête le Nouvel An !
 LOCATION:Jimmy’z\, Monaco
-DESCRIPTION:Passe le réveillon au Jimmy'z avec la légende DJ Cerrone aux 
- platines jusqu'au petit matin.\nInfos : https://www.montecarlosbm.com/fr/a
- genda/le-jimmyz-monte-carlo-fete-le-nouvel-an\nVia Teufy @teufy_official
+DESCRIPTION:Cerrone aux platines du Jimmy'z pour fêter le passage à 2027 
+ à Monte-Carlo.\nInfos : https://www.montecarlosbm.com/fr/agenda/le-jimmyz
+ -monte-carlo-fete-le-nouvel-an\nVia Teufy @teufy_official
 URL:https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-n
  ouvel-an
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Le Jimmy'z Monte-Carlo fête le Nouvel An
+DESCRIPTION:Demain : Le Jimmy'z Monte-Carlo fête le Nouvel An !
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Le Jimmy'z Monte-Carlo fête le Nouvel An
+DESCRIPTION:Dans 2 h : Le Jimmy'z Monte-Carlo fête le Nouvel An !
 END:VALARM
 END:VEVENT
 END:VCALENDAR
