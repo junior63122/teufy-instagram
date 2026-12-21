@@ -7,6 +7,43 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "La Sauvagerie de Noël",
+      "start": "2026-12-24T23:00:00.000Z",
+      "venue": "HONEY CLUB",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DgnpDO5z1M0/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958111156_17987795985134913_5838660866674405260_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zzWabsq0OhkQ7kNvwF_yxRQ&_nc_oc=AdroRje-LM6vxOTKlKS13eZU13ki6yjoyvAeLPgBjS0WFGUuWnhP0zYgivOHJAFUank&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=293K5Lh004r6A30HECsNAg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXbtZHhrrG2vB-t6_XQPC32LHstKh0k7VkCHYsezJ6PCw&oe=6B2F6ACC",
+      "price": 15,
+      "tags": [
+        "house",
+        "electro",
+        "Electro‑dance"
+      ],
+      "description": "Le 25 décembre, le Honey Club d’Antibes ouvre ses portes pour une nuit de Noël hors du commun. DJ BADBERONE et DJ MIIXTERIO enflamment les platines de house et d’électro, de minuit à 5 h du matin. L’entrée à 15 € te donne accès à la piste et à l’ambiance survoltée, avec un dress‑code festif recommandé. Adresse : 5 avenue Georges Galice, 06160 Antibes. Viens prolonger la magie de Noël en mode bruit et good vibes.",
+      "public_cible": 1,
+      "confiance": 0.96,
+      "buzz": 0.7,
+      "buzz_raison": "Événement de Noël, club connu, forte attente sur les réseaux.",
+      "accroche": "La Sauvagerie de Noël le 25 déc au Honey Club d'Antibes : Noël sauvage, beats house et DJ Badberone.",
+      "instagram": [
+        "sowetolesprit"
+      ],
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com",
+        "Instagram sowetolesprit"
+      ],
+      "lien_verifie": "https://www.instagram.com/reel/DgnpDO5z1M0/",
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
       "source_site": "Shotgun",
       "name": "X-Mas Party By Nightcore",
       "start": "2026-12-26T20:00:00.000Z",
@@ -4822,43 +4859,6 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "La Sauvagerie de Noël",
-      "start": "2026-12-24T23:00:00.000Z",
-      "venue": "HONEY CLUB",
-      "city": "Antibes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DgnpDO5z1M0/",
-      "image": "",
-      "price": 15,
-      "tags": [
-        "house",
-        "electro",
-        "Electro‑dance"
-      ],
-      "description": "Le 25 décembre, le Honey Club d’Antibes ouvre ses portes pour une nuit de Noël hors du commun. DJ BADBERONE et DJ MIIXTERIO enflamment les platines de house et d’électro, de minuit à 5 h du matin. L’entrée à 15 € te donne accès à la piste et à l’ambiance survoltée, avec un dress‑code festif recommandé. Adresse : 5 avenue Georges Galice, 06160 Antibes. Viens prolonger la magie de Noël en mode bruit et good vibes.",
-      "public_cible": 1,
-      "confiance": 0.96,
-      "buzz": 0.7,
-      "buzz_raison": "Événement de Noël, club connu, forte attente sur les réseaux.",
-      "accroche": "La Sauvagerie de Noël le 25 déc au Honey Club d'Antibes : Noël sauvage, beats house et DJ Badberone.",
-      "instagram": [
-        "sowetolesprit"
-      ],
-      "via_veille": true,
-      "offres": [],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com",
-        "Instagram sowetolesprit"
-      ],
-      "lien_verifie": "https://www.instagram.com/reel/DgnpDO5z1M0/",
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Brunch festif Mama Shelter Nice",
@@ -6923,5 +6923,5 @@
       ]
     }
   ],
-  "maj_instagram": "2026-12-21T17:18:10.195Z"
+  "maj_instagram": "2026-12-21T20:16:04.185Z"
 }
