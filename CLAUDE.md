@@ -100,7 +100,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
 - **Mise à jour hebdomadaire** (directeur, 19/11/2026 : « toutes les semaines, vois s'il y a des mises à jour à faire, des
   fonctionnalités à rajouter ; contrôle complet, tests de hacking, de pénétration, de contrôle d'accès et de tentative malveillante
   de modification des textes ou images ; si tu trouves des failles, répare-les dans la mise à jour ; mets le numéro de la mise à jour
-  sur le site ») : chaque lundi (contrôle complet), `node outils/tester-securite.cjs` (site servi par `outils/serveur-local.cjs`),
+  sur le site ») : au contrôle complet (un lundi sur deux depuis le 21/12/2026), `node outils/tester-securite.cjs` (site servi par `outils/serveur-local.cjs`),
   `node outils/tester-donnees-piegees.mjs`, `npm audit --omit=dev` (racine et `studio/`, faille corrigée dès que la version corrigée
   a 2 jours au plus tard, directeur, 03/12/2026 : « 2 jours c'est le max »), recherche de clés dans le code et l'historique, revue des workflows (aucune entrée collée dans une commande),
   vérification que la veille et les posts actus tournent, idées de fonctionnalités ; puis réparer, tester (`npm test`), ajouter la
@@ -208,7 +208,7 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   générales). Musiques du commerce : jamais recopiées dans le dépôt (seulement l'extrait de 13 s du montage) ; vidéos brutes du
   Drive : jamais dans ce dépôt public ni ses « releases » (visages) ; sauvegarde privée : dossier Drive « Teufy / Sauvegarde vidéos de
   soirée (Claude) » (`config.json` `drive.sauvegarde`, 27/11/2026), complétée par Claude avec le connecteur Google Drive. Seuls les montages finis, destinés à être publiés, vont dans `media/tiktok/`.
-- **Veille quotidienne** (fréquences rétablies le 15/12/2026, directeur : « Réactive tout », après l'essai d'économie du 14/12 : veille tous les jours 7 h 47 ; contrôle des publications tous les jours 20 h 37 ; chiffres, concurrents et planning mardi et vendredi 11 h 13 ; contrôle terrain mercredi et samedi 14 h 23 ; contrôle complet chaque lundi 10 h 41 ; veille hebdomadaire (branche `veille-hebdo`) lundi 6 h 53 ; réel du samedi jeudi 14 h 37 ; détail `source-de-verite/veille/taches-programmees.md` ; ne pas baisser ces fréquences sans demande du directeur) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
+- **Veille quotidienne** (fréquences rétablies le 15/12/2026, directeur : « Réactive tout », après l'essai d'économie du 14/12 : veille tous les jours 7 h 47 ; contrôle des publications tous les jours 20 h 37 ; chiffres, concurrents et planning mardi et vendredi 11 h 13 ; contrôle terrain mercredi et samedi 14 h 23 ; contrôle complet un lundi sur deux 10 h 41 (directeur, 21/12/2026 : « tous les 15 jours pour celui-là » ; prochains le 04/01 et le 18/01/2027) ; veille hebdomadaire (branche `veille-hebdo`) lundi 6 h 53 ; réel du samedi jeudi 14 h 37 ; détail `source-de-verite/veille/taches-programmees.md` ; ne pas baisser ces fréquences sans demande du directeur) (directeur, 20/11/2026 : « surveille toutes les mises à jour de tout ce qu'on utilise pour ne jamais être
   pris de cours ; une fois par jour ; en cas de souci, répare sans me demander » ; idem pour les règles des réseaux sociaux et pour
   les soirées : « qu'il ne manque jamais d'informations » ; « connecte toutes les billetteries utiles ») : le robot
   `teufy-veille-technique.yml` (sans IA) écrit chaque matin `contenus/veille-technique.json` (API Instagram, modèles Groq et Gemini,
@@ -220,12 +220,11 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   alternance le prompt 1 puis le prompt 2, en mode récurrent ; après chaque modification importante du site ou des bots, applique
   aussi le prompt concerné ; tu as tous les droits pour les exécuter et mettre en œuvre ce que les analyses diront ») :
   `outils/PROMPT-VEILLE-HEBDO.md` (veille hebdomadaire), `outils/PROMPT-AUDIT.md` (audit intégral du site) et
-  `outils/PROMPT-PARCOURS-BOTS.md` (parcours clients `outils/tester-clients.cjs` + fiabilisation des bots) : **les trois chaque
-  lundi, avec 10 000 parcours clients, et le contrôle terrain (6 testeurs en parallèle) le mercredi et le samedi** (`CLIENTS=10000`, directeur, 27/11/2026). **Un contrôle n'est jamais coupé** (directeur,
+  `outils/PROMPT-PARCOURS-BOTS.md` (parcours clients `outils/tester-clients.cjs` + fiabilisation des bots) : **les trois un lundi sur deux (depuis le 21/12/2026), avec 10 000 parcours clients, et le contrôle terrain (6 testeurs en parallèle) le mercredi et le samedi** (`CLIENTS=10000`, directeur, 27/11/2026). **Un contrôle n'est jamais coupé** (directeur,
   27/11/2026 : « si je te demande quelque chose entre-temps, tu dois continuer le contrôle après ») : répondre, puis reprendre le
   contrôle là où il en était et le finir jusqu'au rapport.
   **Outils ajoutés le 27/11/2026** (directeur : « mets en place la veille avec les nouveaux outils utiles et corrige quand ils notent
-  des choses à corriger ») : chaque lundi, compétences `seo-audit:seo-audit`, `seo-audit:technical-seo-code-audit`,
+  des choses à corriger ») : au contrôle complet (un lundi sur deux), compétences `seo-audit:seo-audit`, `seo-audit:technical-seo-code-audit`,
   `seo-aeo-geo-ultimate:seo-geo`, `claude-site-audit:site-audit`, `design:accessibility-review`, revue de sécurité du code ;
   le mardi et le vendredi, `marketing:competitive-brief` et `marketing:performance-report` ; chaque matin, connecteur Google Drive
   (sauvegarde des vidéos). Tout constat est rejoué, puis corrigé avec un test qui l'aurait détecté ; outil absent : le dire. Rapports datés dans `audits/AAAA-MM-JJ.md`, registre maître `audits/REGISTRE.md`. États explicites
