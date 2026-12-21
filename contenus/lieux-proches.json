@@ -12988,5 +12988,50 @@
    "nom": "",
    "m": 113
   }
+ },
+ "43.74824,7.4358": {
+  "le": "2026-12-21T18:57:58.936Z",
+  "parkings": [
+   {
+    "nom": "Parking des Carmes",
+    "type": "underground",
+    "payant": true,
+    "m": 89
+   },
+   {
+    "nom": "Parking du Larvotto",
+    "type": "underground",
+    "payant": true,
+    "m": 132
+   },
+   {
+    "nom": "Annonciade",
+    "type": "underground",
+    "payant": null,
+    "m": 440
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Sea Club",
+    "type": "bus",
+    "m": 38,
+    "lignes": ""
+   },
+   {
+    "nom": "Saint-Roman",
+    "type": "bus",
+    "m": 102,
+    "lignes": "1"
+   }
+  ],
+  "velo": {
+   "nom": "Boulevard d'Italie",
+   "m": 88
+  },
+  "taxi": {
+   "nom": "",
+   "m": 46
+  }
  }
 }
