@@ -40,7 +40,7 @@ const ECRANS = [['telephone', devices['iPhone 13']], ['ordinateur', { viewport: 
         // Veille du 14/12/2026 : les cartes de l'agenda apparaissent quand le visiteur les fait défiler (.liste .carte:not(.entre)
         // = opacité 0) ; sans les faire entrer, les cartes du 2e écran comptaient comme un « grand vide » (/soirees-nice/).
         // Audit du 21/12/2026 : la fusion du 14/12 avait laissé deux instructions sans accolades (erreur de syntaxe, revue impossible à lancer).
-        await p.evaluate(() => document.querySelectorAll('.liste .carte:not(.entre), article.carte:not(.entre)').forEach((e) => e.classList.add('entre')));
+        await p.evaluate(() => { document.querySelectorAll('.liste .carte:not(.entre)').forEach((e) => e.classList.add('entre')); document.querySelectorAll('article.carte:not(.entre)').forEach((e) => e.classList.add('entre')); });
         await p.waitForTimeout(900); // animation d'entrée des cartes (0,6 s + décalage)
         await p.screenshot({ path: path.join(OUT, `${nom}.jpg`), type: 'jpeg', quality: 70 });
         const r = await p.evaluate(({ agenda }) => {
