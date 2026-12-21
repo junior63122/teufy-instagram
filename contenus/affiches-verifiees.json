@@ -11883,7 +11883,7 @@
  "v2|d6267dd8813d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-19T10:16:48.385Z",
+  "le": "2026-12-21T20:17:25.867Z",
   "nom": "LUZ CASAL",
   "lu": {
    "titre": "",
@@ -11916,7 +11916,7 @@
  "v2|1c5c1880d7d1": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-19T13:19:58.007Z",
+  "le": "2026-12-21T20:17:45.365Z",
   "nom": "FLAVIA COELHO",
   "lu": {
    "titre": "",
@@ -14100,6 +14100,51 @@
   },
   "commun": [
    "masque"
+  ]
+ },
+ "v2|098e2a280109": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-21T20:16:46.414Z",
+  "nom": "Le Jimmy'z Monte-Carlo fête le Nouvel An !",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|208dccd72277": {
+  "ok": true,
+  "le": "2026-12-21T20:16:48.729Z",
+  "nom": "NEW YEAR FAST PASS HIGH CLUB",
+  "lu": {
+   "titre": "NEW YEAR PARTY",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "45 PROMENADE DES ANGLAIS"
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|27e5065c50d6": {
+  "ok": true,
+  "le": "2026-12-21T20:17:05.644Z",
+  "nom": "Ana Godefroy – On s’accroche",
+  "lu": {
+   "titre": "QUI EST ANA GODEFROY ?",
+   "dates": [],
+   "artistes": [
+    "Ana Godefroy"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "godefroy"
   ]
  }
 }
