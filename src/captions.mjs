@@ -81,6 +81,37 @@ const SUIVRE = [
 
 // --- Les incontournables de la semaine ------------------------------------
 
+// 21/12/2026 (comité du 20/12, post « 8 soirées à ne pas rater ») : une accroche proposée par l'analyse hebdomadaire
+// (contenus/tendances.json intros_ajoutees) disait « Une tenue. Trois soirées. Un seul samedi. De Nice à Monaco » sur un
+// carrousel de 7 soirées, surtout le jeudi 31, à Beaulieu, Biot, Monaco et Cannes : refusée par le comité. Une accroche
+// ajoutée n'est gardée que si ce qu'elle affirme colle aux soirées du post : nombre de soirées, « 1, 2 ou 3 », villes citées,
+// jour de la semaine cité, avant ou après Noël.
+const NOMBRES_MOTS = { deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10 };
+const VILLES_ACCROCHE = ['Nice', 'Cannes', 'Monaco', 'Antibes', 'Toulon', 'Menton', 'Fréjus', 'Saint-Raphaël', 'Saint-Tropez', 'Juan-les-Pins', 'Marseille', 'Hyères', 'Grasse', 'Beaulieu'];
+const JOURS_ACCROCHE = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+const sansAccent = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** Nuit d'une soirée (un début avant 6 h compte pour la veille), à Paris : { jour 0-6, mois 1-12, date 1-31 }. */
+const nuitDe = (d) => { const t = new Date(Date.parse(d) - 6 * 3600e3); if (Number.isNaN(t.getTime())) return null;
+  const f = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short', day: 'numeric', month: 'numeric' }).formatToParts(t).map((x) => [x.type, x.value]));
+  return { jour: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(f.weekday), mois: Number(f.month), date: Number(f.day) }; };
+export function introCoherente(t, events = []) {
+  const txt = String(t || ''); const bas = sansAccent(txt); const n = events.length;
+  if (!n) return true;
+  for (const m of bas.matchAll(/\b(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d{1,2})\s+(soirees|ambiances|dates|plans|sorties|clubs)\b/g)) {
+    const k = NOMBRES_MOTS[m[1]] ?? Number(m[1]); if (k !== n) return false; }
+  if (/\b1, 2 ou 3\b/.test(txt) && n !== 3) return false;
+  const villes = sansAccent(events.map((e) => [e.city, e.venue].filter(Boolean).join(' ')).join(' | '));
+  for (const v of VILLES_ACCROCHE) if (new RegExp(`(^|[^a-z])${sansAccent(v).replace(/-/g, '[- ]')}([^a-z]|$)`).test(bas) && !villes.includes(sansAccent(v))) return false;
+  const nuits = events.map((e) => nuitDe(e.start || e.debut)).filter(Boolean);
+  if (nuits.length) {
+    for (const [i, j] of JOURS_ACCROCHE.entries()) if (new RegExp(`\\b${j}s?\\b`).test(bas) && !nuits.some((x) => x.jour === i)) return false;
+    const avantNoel = (x) => x.mois < 12 || (x.mois === 12 && x.date < 25);
+    if (/avant noel/.test(bas) && !nuits.every(avantNoel)) return false;
+    if (/(noel est passe|apres noel|entre noel et|entre la buche et)/.test(bas) && nuits.some(avantNoel)) return false;
+  }
+  return true;
+}
+
 export function captionIncontournables({ variante, events, from, to, ch, r, periode, theme }) {
   const tekno = variante === 'tekno';
   const techno = variante === 'techno' || tekno;
@@ -89,7 +120,7 @@ export function captionIncontournables({ variante, events, from, to, ch, r, peri
   const P = periode || { cle: techno ? 'mois' : 'semaine', label: techno ? 'ce mois-ci' : 'cette semaine' };
   const Lc = P.label, Lmaj = Lc.charAt(0).toUpperCase() + Lc.slice(1);
   // 08/12/2026 : « week-end » seulement si les soirées sont bien du week-end (le carrousel du Nouvel An disait « les soirées du week-end »).
-  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t));
+  const coherente = (t) => (P.cle === 'semaine' || !/semaine/i.test(t)) && (P.cle === 'mois' || !/\bmois\b/i.test(t)) && (P.cle === 'weekend' || !/week-end/i.test(t)) && introCoherente(t, events);
   const ajoutees = theme ? [] : (TENDANCES.intros_ajoutees?.[variante] || []).filter(coherente); // proposées par l'analyse hebdomadaire
   const nouvelAn = theme === 'nouvel-an';
   const intro = nouvelAn ? ch.pick('intro-nouvel-an', [
