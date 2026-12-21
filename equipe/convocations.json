@@ -52,5 +52,16 @@
    "Synchronisation du comité avec les passages du robot : Avancer l'heure de réunion du comité à 8h et prévoir un créneau de validation de 30 minutes avant le premier passage du robot à 9h, afin que le contenu soit approuvé à temps pour la première diffusion."
   ],
   "tenue_le": "2026-12-18T09:12:36.374Z"
+ },
+ {
+  "id": "reunion-2026-12-22",
+  "le": "2026-12-22T09:17:45.435Z",
+  "cree_le": "2026-12-21T09:17:45.435Z",
+  "convoque_par": "Direction marketing (comité)",
+  "motif": "suivi de 2 point(s) de fonctionnement urgents",
+  "ordre_du_jour": [
+   "Retard du comité d'approbation : Déplacer la réunion du comité à 12 h avant l’heure prévue et instaurer un système de rappel automatisé 30 min avant l’horaire de publication, afin de garantir l’approbation à temps.",
+   "Retard moyen de 71 minutes à la publication lié aux déclenchements du robot : Appliquer rigoureusement la validation par le comité 6 heures avant l'échéance et décaler l'heure cible de programmation 45 minutes en amont du créneau visé pour absorber la durée maximale de préparation de 35 minutes et les aléas de passage du robot."
+  ]
  }
 ]

@@ -351,5 +351,53 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": "Non retenu. Planifier la réunion à 4h avant la publication ne résout pas le problème fondamental de disponibilité du comité. Les rappels automatiques ne compensent pas l’absence de décision à temps et risquent de créer des publications en retard ou non conformes."
+ },
+ {
+  "id": "fonct-emma-bouzid-2026-12-21",
+  "auteur": "emma-bouzid",
+  "nom": "Emma Bouzid",
+  "poste": "Expert festivals",
+  "sujet": "Retard du comité d'approbation",
+  "constat": "Le comité ne se réunit qu’à 6 h avant l’heure prévue, ce qui ne laisse pas de marge pour la vérification, la correction et la publication, d’où un retard moyen de 71 min et plusieurs échecs (ex. 2026‑12‑10, 2026‑12‑15).",
+  "proposition": "Déplacer la réunion du comité à 12 h avant l’heure prévue et instaurer un système de rappel automatisé 30 min avant l’horaire de publication, afin de garantir l’approbation à temps.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu en partie. L'idée du rappel automatisé 30 min avant est bonne et simple à implémenter. Cependant, déplacer la réunion à 12h avant est trop ambitieux et risque de créer un goulet d'étranglement si le contenu n'est pas prêt. On garde le rappel, on ajuste le timing avec Raphaël."
+ },
+ {
+  "id": "fonct-raphael-benali-2026-12-21",
+  "auteur": "raphael-benali",
+  "nom": "Raphaël Benali",
+  "poste": "Data analyst",
+  "sujet": "Retard moyen de 71 minutes à la publication lié aux déclenchements du robot",
+  "constat": "Sur les 9 dernières publications, le retard moyen est de 71 minutes, avec des pointes à 176 minutes le 16 décembre (prévu à 17h00, publié à 19h55) et 162 minutes le 18 décembre (prévu à 19h00, publié à 21h41). Les passages constatés du robot révèlent des trous critiques dans l'exécution de GitHub Actions, notamment aucun passage entre 04h23 et 15h57 le 16 décembre et seulement deux passages le 21 décembre (09h17 et 23h26), contribuant également à l'échec de publication du 15 décembre.",
+  "proposition": "Appliquer rigoureusement la validation par le comité 6 heures avant l'échéance et décaler l'heure cible de programmation 45 minutes en amont du créneau visé pour absorber la durée maximale de préparation de 35 minutes et les aléas de passage du robot.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. C'est la seule analyse qui identifie la vraie cause racine : les trous dans l'exécution du robot (GitHub Actions). Proposer de décaler l'heure cible de 45 min en amont est une solution technique pragmatique qui absorbe les aléas. Sans ça, on continue de publier à 21h41, ce qui est inacceptable pour notre cible."
+ },
+ {
+  "id": "fonct-juliette-boyer-2026-12-21",
+  "auteur": "juliette-boyer",
+  "nom": "Juliette Boyer",
+  "poste": "Rédacteur légendes",
+  "sujet": "Synchronisation du comité avec les passages du robot",
+  "constat": "Le comité se réunit à 6 h (comite_avance_h = 6) alors que le robot ne commence ses passages qu'à partir de 09 h (exemple 2026‑12‑21 09:17). Cette désynchronisation crée des retards moyens de 71 minutes et plusieurs échecs de publication.",
+  "proposition": "Avancer l'heure de réunion du comité à 08 h (ou décaler le premier passage du robot à 07 h) afin que le comité puisse valider les posts avant le premier passage du robot, garantissant ainsi le respect du délai de 6 h imposé par la règle.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. La proposition de décaler le robot à 7h ou le comité à 8h ignore la contrainte de préparation de 35 min et la réalité des passages du robot. C'est une solution de facilité qui ne résout pas le problème de synchronisation fondamental. Trop théorique."
+ },
+ {
+  "id": "fonct-clara-delorme-2026-12-21",
+  "auteur": "clara-delorme",
+  "nom": "Clara Delorme",
+  "poste": "Chef de pôle ingénieurs sources",
+  "sujet": "Retard du comité d'approbation",
+  "constat": "Le comité ne se réunit que 6 h avant la publication prévue, mais la préparation maximale autorisée est de 35 min. Le délai entre l'approbation et la publication dépasse souvent ces 35 min, comme le montre le retard moyen de 71 min et les publications avec retard > 90 min.",
+  "proposition": "Définir un créneau fixe de réunion du comité 2 h avant la publication et instaurer un workflow automatisé qui envoie un rappel de dernière minute 30 min avant la publication, afin de garantir que l'approbation soit finalisée dans les 35 min de préparation.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Proposer une réunion à 2h avant est irréaliste et contredit la règle des 6h d'avance. De plus, le workflow automatisé proposé est redondant avec celui d'Emma. Manque de vision globale et de compréhension des contraintes opérationnelles existantes."
  }
 ]

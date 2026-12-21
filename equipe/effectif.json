@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-20T23:26:06.287Z",
-   "comites": 68
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 69
   },
   {
    "id": "margaux-mendy",
@@ -201,8 +201,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-20T23:26:06.287Z",
-   "comites": 68
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 69
   },
   {
    "id": "florian-benali",
@@ -517,7 +517,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -525,13 +525,19 @@
      "type": "proposition-refusee",
      "texte": "3 plans pour le 31, moins de 15€ : Tu proposes trois soirées, mais tu as omis les liens vers les affiches officielles et les comptes vérifiés. De plus, la date du 31/12 est mentionnée mais pas clairement pour chaque événement. Ajoute les sources et les tags pour être conforme.",
      "points": 0
+    },
+    {
+     "le": "2026-12-21",
+     "type": "proposition-retenue",
+     "texte": "Techno & Tech-House : le best of du Nouvel An sur la Côte d'Azur : Bonne proposition : le focus techno/tech‑house colle à notre ligne éditoriale et les sources sont indiquées. Le titre promet le « best of » du Nouvel An, ce qui est pertinent. À valider après avoir retiré le petit emoji dans l’accroche (les visuels n’en contiennent pas, mais l’accroche texte ne doit pas en comporter).",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 5,
    "semaines_80": 0,
-   "propositions": 1,
-   "retenues": 0
+   "propositions": 2,
+   "retenues": 1
   },
   {
    "id": "salome-lemoine",
@@ -672,7 +678,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 65,
+   "score": 70,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -689,6 +695,12 @@
     },
     {
      "le": "2026-12-20",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-21",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -1415,7 +1427,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 65,
+   "score": 70,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1432,6 +1444,12 @@
     },
     {
      "le": "2026-12-20",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-21",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -1549,10 +1567,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "proposition-refusee",
+     "texte": "NOUVEL AN 2027 : VIBES HARD TECHNO : Le post comporte trop de soirées (9) et dépasse la limite raisonnable pour un carrousel, ce qui dilue l’impact. De plus, l’accroche mentionne « 10 jours après la dernière publication », ce qui n’est pas nécessaire et peut être perçu comme du filler. Réduire la sélection à 4‑5 événements et simplifier l’accroche.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "ilyes-sow",
@@ -1587,12 +1614,18 @@
      "type": "proposition-refusee",
      "texte": "Petits prix, gros vibes : Ton format bonplan est intéressant, mais la liste est trop longue et inclut des événements hors de la période cible. De plus, aucune source officielle n’est fournie. Réduis la sélection à 5-7 soirées, ajoute les liens d’affiche officielle et les tags vérifiés.",
      "points": 0
+    },
+    {
+     "le": "2026-12-21",
+     "type": "proposition-refusee",
+     "texte": "New Year Fast Pass High Club – L’ultime soirée 2027 : Le concept du Fast Pass est intéressant, mais le prix de 20 € dépasse le seuil « à petit prix » que notre audience attend pour un NYE. De plus, l’accroche mentionne des « shots gratuits », ce qui met en avant l’alcool, interdit par les règles Teufy. Revoir le positionnement prix et supprimer toute référence à l’alcool.",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
    "semaines_80": 0,
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0
   },
   {
@@ -1620,12 +1653,21 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 3,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "proposition-retenue",
+     "texte": "Techno & Tekno : le New Year qui fait vibrer la Côte d'Azur : Proposition pertinente, mais le titre « New Year qui fait vibrer » est trop générique et ne mentionne pas explicitement le genre techno/tekno, ce qui affaiblit la promesse. De plus, le texte mentionne « préparez vos sneakers », ce qui frôle le ton commercial. Ajuster le titre pour mettre le genre en avant et alléger le ton marketing.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 4,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "agathe-dupuis",
@@ -1977,7 +2019,7 @@
     "Fever"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1985,12 +2027,18 @@
      "type": "proposition-refusee",
      "texte": "La techno en décembre : 5 soirées à ne pas rater : Faible – la proposition mélange techno et house sans justification claire. Il faut se concentrer sur un style unique et fournir les dates précises.",
      "points": 0
+    },
+    {
+     "le": "2026-12-21",
+     "type": "proposition-retenue",
+     "texte": "Ton 31 decembre sur la Côte d'Azur : les incontournables à ne pas manquer : Très solide : le titre est clair, l’accroche cible le public et les soirées sont toutes vérifiées avec sources. Respect des règles Teufy (affiches officielles, pas d’emoji, pas de rareté). Le mix techno/house répond à notre nouveau parti pris. À retenir tel quel.",
+     "points": 5
     }
    ],
-   "propositions": 1,
-   "retenues": 0,
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
+   "propositions": 2,
+   "retenues": 1,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 5,
    "semaines_80": 0
   },
   {
@@ -2342,7 +2390,7 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 65,
+   "score": 70,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -2359,6 +2407,12 @@
     },
     {
      "le": "2026-12-20",
+     "type": "prime",
+     "texte": "salarié de la semaine",
+     "points": 5
+    },
+    {
+     "le": "2026-12-21",
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
@@ -2646,8 +2700,8 @@
     }
    ],
    "derniere_revue_fonctionnement": "2026-12-13",
-   "dernier_comite": "2026-12-20T11:29:02.881Z",
-   "comites": 5,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 6,
    "propositions": 1,
    "retenues": 0,
    "semaines_80": 0
@@ -2891,7 +2945,7 @@
     "Tsugi"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -2905,13 +2959,18 @@
      "type": "proposition-refusee",
      "texte": "Techno à l’Antre : la nuit qui ne s’arrête pas : Acceptable – le reel est dynamique mais manque de précision sur les prix et dates. Ajoutez ces éléments.",
      "points": 0
+    },
+    {
+     "le": "2026-12-21",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "propositions": 2,
    "retenues": 0,
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-21"
   },
   {
    "id": "samy-camara",
@@ -3004,10 +3063,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "proposition-refusee",
+     "texte": "Les incontournables du Nouvel An sur la Côte d'Azur : Le contenu est correct, mais l’accroche contient un emoji 🎉 qui est interdit dans les visuels et, par extension, dans le texte de publication. Supprimer l’emoji et veiller à ne pas dépasser le nombre de soirées (5 max) pour rester lisible. Le reste respecte les règles.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 6,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "valentin-renard",
@@ -3146,10 +3214,18 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "site-refuse",
+     "texte": "/ : Remplacer le titre actuel par « Teufy – Agenda des soirées Côte d’Azur : où sortir ce soir à Nice, Cannes, Monaco » afin d’aligner le titre avec le contenu et les attentes des visiteurs. Retenu – Le titre SEO « agenda » est indispensable pour le référencement et l’expérience utilisateur. Simple à implémenter, impact immédiat.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 3,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "baptiste-meziane",
@@ -3464,12 +3540,20 @@
     "Ahrefs blog"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "site-retenu",
+     "texte": "/ : Renouveler le certificat SSL avec un fournisseur reconnu (ex. Let's Encrypt) et automatiser son renouvellement via le workflow GitHub Actions afin de garantir une validité continue et afficher le cadenas sécurisé dans le navigateur. Retenu – Le SSL est un point bloquant pour la confiance et le SEO. La proposition est claire, réaliste et prioritaire.",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 2,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "valentin-garcia",
@@ -3496,12 +3580,20 @@
     "Abondance"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "site-retenu",
+     "texte": "/ : Ajouter en haut de la page un carrousel listes d’affiches officielles (vraies photos) des soirées à venir, avec navigation fluide, couleurs crème/corail et typographie conforme, afin de respecter la charte graphique et d’attirer immédiatement le public cible. Retenu – La DA du flux est centrale pour capter les 15 000 jeunes. Un carrousel d’affiches officielles répond directement aux règles de Teufy.",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-18T20:34:41.568Z",
    "comites": 1,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "theo-ndiaye",
@@ -4602,12 +4694,18 @@
      "type": "proposition-refusee",
      "texte": "Noël à l'Antre : Techno & Réveillon 2027 : Bonne description, mais tu n’as fourni qu’un seul événement sans lien officiel ni affiche. Ajoute la source et vérifie que le prix et le lieu correspondent à la fiche. Sans ces éléments, la proposition est incomplète.",
      "points": 0
+    },
+    {
+     "le": "2026-12-21",
+     "type": "proposition-refusee",
+     "texte": "NYE à petit prix sur la Côte d'Azur : Bonne idée de prix bas, mais plusieurs liens Instagram sont fournis alors que les règles interdisent de mettre des URLs dans le texte et de mentionner des comptes non‑vérifiés. Enlever les URLs et ne taguer que les comptes vérifiés listés. Le reste du format est correct.",
+     "points": 0
     }
    ],
-   "propositions": 2,
+   "propositions": 3,
    "retenues": 1,
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 12,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 13,
    "semaines_80": 0
   },
   {
@@ -4739,13 +4837,20 @@
      "type": "proposition-retenue",
      "texte": "Techno à l’Antre : le 18 décembre qui fait vibrer la Côte : Excellent focus sur un seul soir, respect des règles, contenu précis, mais manque de variété de styles. Pour la prochaine fois, inclure un autre type de musique pour élargir l’audience.",
      "points": 5
+    },
+    {
+     "le": "2026-12-21",
+     "type": "site-refuse",
+     "texte": "/avantages/ : Afficher un pauvre deal unique avec une phrase aussi passive détruit la conversion des 15 000 jeunes ciblés. Pour faire décoller nos chiffres de clics vers la billetterie de REF Session #19 de Panda Events, il faut du storytelling commercial agressif. Mes trois idées en plus : 1. Chiffrer l'économie réelle en euros juste au-dessus du code TEUFYxPANDA20 au lieu d'un simple pourcentage abstrait. 2. Transformer l'accès à ce code en mécanique de concours pour booster le reach et mesurer le volume d'utilisateurs engagés. 3. Créer un encart orienté coulisses de l'organisateur Panda Events afin de légitimer la réduction et attirer d'autres gros partenaires payants. Non retenu – La proposition dépasse les limites de la charte (ton agressif, mise en avant d’une offre sans validation, mécanique de concours non approuvée). Elle risque de violer les règles de Teufy et de nuire à la crédibilité.",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 5,
    "propositions": 1,
    "retenues": 1,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "assia-torres",
@@ -4807,8 +4912,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:17:49.877Z",
-   "comites": 4,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 5,
    "semaines_80": 0
   },
   {
@@ -4902,10 +5007,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "proposition-refusee",
+     "texte": "Nouvel An à L'Antre : Skeno & K-Net (Trakkass) : Proposition trop restreinte : un seul événement ne suffit pas à justifier un carrousel et ne crée pas de valeur ajoutée pour notre audience. Ajouter au moins 3‑4 soirées complémentaires, toujours en respectant les sources officielles, pour rendre le post exploitable.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "assia-mercier",
@@ -5597,10 +5711,16 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "quoi": "revue du fonctionnement : point refuse"
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 3,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-21"
   },
   {
    "id": "lucas-keita",
@@ -5790,8 +5910,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 9,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 10,
    "semaines_80": 0
   },
   {
@@ -5883,12 +6003,20 @@
     "Are.na"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-21",
+     "type": "site-retenu",
+     "texte": "/ : Intégrer, pour chaque événement listé, l'affiche officielle ou une vraie photo fournie par l'organisateur, placée en haut du bloc avec un lien vers l'image en haute résolution, afin de respecter la règle et d'augmenter la crédibilité visuelle. Retenu – Montrer le sujet en vrai est non négociable. L’ajout systématique d’affiches résout plusieurs infractions simultanément.",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 9,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "nassim-giraud",
@@ -5918,8 +6046,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 15,
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 16,
    "semaines_80": 0
   },
   {
@@ -6085,12 +6213,19 @@
     {
      "le": "2026-12-20",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-21",
+     "type": "site-refuse",
+     "texte": "/ce-soir/ : Aligner le titre, la description et le contenu de la page « Ce soir » en mettant en avant une soirée principale (ou un classement des soirées les plus attendues) et en retirant les éléments de filtre qui ne correspondent pas à l’objectif de la page. Mettre à jour le titre en « Soirée du soir : où sortir ce soir sur la Côte d’Azur » et la description en indiquant clairement qu’il s’agit d’une sélection de soirées et de boîtes ouvertes. Retenu – L’incohérence titre/contenu crée de la confusion. Aligner la page améliore le parcours utilisateur et la conversion.",
+     "points": 0
     }
    ],
    "derniere_revue_fonctionnement": "2026-12-20",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-21"
   },
   {
    "id": "raphael-benali",
@@ -6117,15 +6252,19 @@
     "Social Insider"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
    "historique": [
     {
      "le": "2026-12-12",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-21",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-12",
+   "derniere_revue_fonctionnement": "2026-12-21",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
    "semaines_80": 0
@@ -6513,10 +6652,14 @@
     {
      "le": "2026-12-11",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-21",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
-   "derniere_revue_fonctionnement": "2026-12-11"
+   "derniere_revue_fonctionnement": "2026-12-21"
   },
   {
    "id": "hugo-mercadier",
@@ -6543,7 +6686,7 @@
     "billetteries"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 56,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -6555,10 +6698,19 @@
     {
      "le": "2026-12-13",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-21",
+     "type": "prime-source",
+     "texte": "source https://www.le-mensuel.com/agenda/hyeres : 6 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
-   "derniere_revue_fonctionnement": "2026-12-13"
+   "derniere_revue_fonctionnement": "2026-12-13",
+   "primes_sources": {
+    "https://www.le-mensuel.com/agenda/hyeres": "2026-12-21"
+   }
   },
   {
    "id": "sarah-benali",
@@ -6794,8 +6946,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-20T23:26:06.287Z",
-   "comites": 63
+   "dernier_comite": "2026-12-21T09:17:45.435Z",
+   "comites": 64
   }
  ]
 }

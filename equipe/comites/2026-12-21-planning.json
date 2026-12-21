@@ -1,0 +1,228 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : Le post ne respecte pas les règles essentielles de Teufy : il ne comporte aucun visuel (nb_images=0) alors que le format planning nécessite une couverture visuelle conforme à la charte graphique (affiches officielles, photos de foule, couleurs crème/corail). La légende est fournie en JSON brut, illisible pour les utilisateurs Instagram, et ne contient aucune information vérifiable (prix, lieu, artistes) provenant des fiches soirée, violant ainsi la règle d'absence d'information inventée. De plus, aucune des soirées listées n'atteint le seuil de 15 000 jeunes ciblés, rendant le contenu non attractif selon le test des 15 000 personnes.",
+  "le": "2026-12-21T09:17:45.435Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post ne respecte pas les règles essentielles de Teufy : il ne comporte aucun visuel (nb_images=0) alors que le format planning nécessite une couverture visuelle conforme à la charte graphique (affiches officielles, photos de foule, couleurs crème/corail). La légende est fournie en JSON brut, illisible pour les utilisateurs Instagram, et ne contient aucune information vérifiable (prix, lieu, artistes) provenant des fiches soirée, violant ainsi la règle d'absence d'information inventée. De plus, aucune des soirées listées n'atteint le seuil de 15 000 jeunes ciblés, rendant le contenu non attractif selon le test des 15 000 personnes.",
+   "corrections": [
+    "Ajouter un carrousel d'images ou une vidéo incluant les affiches officielles et des photos réelles de foule pour chaque soirée mentionnée, en respectant la charte couleur crème et corail.",
+    "Transformer la légende JSON en texte lisible, en présentant clairement les jours, les types d'événements, les variantes, les prix, les lieux et les artistes, avec un appel à l'action (ex. « Réserve ta place dès maintenant »).",
+    "Vérifier que chaque événement présenté possède une source (fiche soirée) et inclure les informations obligatoires (date, heure, lieu, prix, artistes, style musical) tirées de ces fiches.",
+    "Intégrer des tags des comptes Instagram vérifiés pertinents (listés dans « comptes_instagram_verifies ») pour augmenter la visibilité.",
+    "Reformuler le titre du post pour qu'il soit accrocheur et cible explicitement les 17‑30 ans, en incluant un hook qui suscite l'envie de sortir (ex. « Les meilleures soirées de la semaine à ne pas manquer »)."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le post ne respecte pas la charte graphique et manque de visuels ainsi que d'informations lisibles, mais ces points sont corrigibles sans violer une règle bloquante (faux faits, informations inventées ou interdiction d'emoji).",
+   "corrections": [
+    "Ajouter un carrousel d'images ou une vidéo incluant les affiches officielles et des photos réelles de foule pour chaque soirée mentionnée, en respectant la charte couleur crème et corail.",
+    "Transformer la légende JSON en texte lisible, en présentant clairement les jours, les types d'événements, les variantes, les prix, les lieux et les artistes, avec un appel à l'action (ex. « Réserve ta place dès maintenant »).",
+    "Vérifier que chaque événement présenté possède une source (fiche soirée) et inclure les informations obligatoires (date, heure, lieu, prix, artistes, style musical) tirées de ces fiches.",
+    "Intégrer des tags des comptes Instagram vérifiés pertinents (listés dans « comptes_instagram_verifies ») pour augmenter la visibilité.",
+    "Reformuler le titre du post pour qu'il soit accrocheur et cible explicitement les 17‑30 ans, en incluant un hook qui suscite l'envie de sortir (ex. « Les meilleures soirées de la semaine à ne pas manquer »)."
+   ]
+  },
+  "avis": [
+   {
+    "id": "elias-keita",
+    "nom": "Elias Keita",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne respecte pas la règle de 15 000 personnes : aucune soirée listée ne dépasse ce seuil, ce qui rend le contenu peu attractif pour notre cible.",
+     "Il manque des visuels : nb_images=0 alors que le format planning exige une couverture visuelle, ce qui va réduire l’engagement.",
+     "La légende contient des variantes « petits-prix » et « commercial » mais aucune information de prix ou de lieu n’est fournie, violant la règle d’authenticité des données."
+    ],
+    "risque": "Perte d’engagement et possible sanction interne pour non-conformité aux directives de Teufy.",
+    "amelioration": "Ajouter une image de couverture illustrant le planning, inclure les prix et lieux exacts pour chaque soirée, et filtrer les événements pour ne publier que ceux qui atteignent le seuil de 15 000 participants ou qui ont un potentiel de viralité démontré. "
+   },
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format \"planning\" ne correspond à aucun des formats validés (bonplan, incontournables, pret) et ne respecte pas la DA du flux : aucune image, aucune vraie affiche, ce qui rend le post visuellement vide.",
+     "La légende est un JSON brut non lisible pour les utilisateurs Instagram ; elle ne crée pas d’engagement et ne passe pas le test des 15 000 jeunes (pas de hook, pas de visuel attractif).",
+     "Aucun élément de rareté, d’appel à l’action ou de tag de comptes vérifiés n’est présent, ce qui contrevient aux règles de visibilité et de crédibilité de Teufy."
+    ],
+    "risque": "Le post risque d’être perçu comme du spam ou du contenu incompréhensible, entraînant un faible taux d’engagement et une perte de crédibilité auprès de la cible.",
+    "amelioration": "Transformer le planning en carrousel d’images : chaque slide montre l’affiche officielle d’une soirée (ou d’un bon plan) avec le titre, la date, le prix et le tag du compte Instagram vérifié de l’organisateur. Ajouter une légende concise qui résume le planning de la semaine et incite à enregistrer le post pour ne rien manquer."
+   },
+   {
+    "id": "solene-fabre",
+    "nom": "Solène Fabre",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le planning manque d'affiches officielles et de photos réelles pour chaque soirée, ce qui viole la règle de visuels authentiques.",
+     "Il y a 0 images déclarées, mais le format « planning » exige au moins une image ou vidéo pour illustrer le contenu, sinon le post sera considéré comme vide.",
+     "Les légendes sont encodées en JSON, ce qui n’est pas lisible par Instagram et ne respecte pas la structure attendue (texte brut)."
+    ],
+    "risque": "Perte de crédibilité et risque de désengagement si les abonnés ne voient pas de visuels attractifs.",
+    "amelioration": "Ajouter une image par jour (ou un carousel) avec l’affiche officielle de chaque soirée, convertir la légende en texte lisible (ex. « Lundi : Bonplan – petits prix – 3 soirées ») et supprimer le JSON encodé."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune image ni vidéo alors que le format \"planning\" doit être visuel (affiche officielle ou story interactive) ; le flux Instagram de Teufy exige des visuels conformes à la DA (crème, corail, vraie affiches).",
+     "La légende est un JSON brut incompréhensible pour les utilisateurs ; elle ne respecte pas le ton éditorial ni la lisibilité attendue sur Instagram.",
+     "Aucun des éléments présentés (bonplan, incontournables) n’est rattaché à une source vérifiable (fiche soirée, affiche officielle) ; le robot ne peut donc garantir l’absence d’informations inventées."
+    ],
+    "risque": "Publier ce contenu pourrait être perçu comme du spam ou du remplissage de fil d’actualité, nuisant à la crédibilité de Teufy et à l’engagement des 15 000 jeunes ciblés.",
+    "amelioration": "Créer un carrousel de 5 à 7 images : chaque slide montre une vraie affiche ou photo d’ambiance d’une soirée, avec le titre, le prix et le lien Teufy. Accompagner chaque slide d’une légende courte et claire, en français, incluant les hashtags pertinents et le tag des comptes Instagram vérifiés associés."
+   },
+   {
+    "id": "rayan-dupuis",
+    "nom": "Rayan Dupuis",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format \"planning\" ne comporte aucune image ni vidéo alors que la DA du flux exige des visuels (affiches officielles, photos réelles) et une mise en page colorée corail/crème.",
+     "La légende est un JSON brut incompréhensible pour les utilisateurs Instagram ; elle ne respecte pas le ton convivial et ne suscite pas d’engagement.",
+     "Aucun des posts récents n’a généré de portée significative (max 703) et le contenu proposé ne cible pas clairement les 17‑30 ans avec un appel à l’action clair."
+    ],
+    "risque": "Publier tel quel risque de réduire l’engagement, d’être perçu comme du contenu automatisé et de nuire à l’image professionnelle de Teufy.",
+    "amelioration": "Transformer le planning en un carrousel d’images : chaque slide montre l’affiche officielle d’une soirée avec le jour, le genre et le prix, accompagnée d’une légende concise et d’un appel à réserver via le lien en bio. Utiliser le format reels brut filmé au téléphone pour présenter le planning en mouvement, en taguant les comptes Instagram vérifiés pertinents."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune image ni vidéo alors que le format \"planning\" exige un carrousel visuel ; le feed Instagram de Teufy doit rester visuel et attractif.",
+     "La légende est un JSON brut incompréhensible pour les utilisateurs, ce qui ne génère aucun engagement et ne respecte pas la règle de clarté du message.",
+     "Aucun élément de la fiche soirée n'est présent (affiche officielle, photo réelle) ; le contenu ne passe pas le test des 15 000 jeunes ciblés car il ne suscite aucune envie de sortie."
+    ],
+    "risque": "Publication d'un post vide et incompréhensible qui dilue la crédibilité de la marque et entraîne une chute d'engagement.",
+    "amelioration": "Transformer le planning en carrousel de 5 images : chaque slide montre l'affiche officielle d'une soirée du jour avec le titre, le prix et le lien de réservation, accompagnée d'une légende concise et percutante. Utiliser le format texte lisible, pas du JSON, et respecter la charte graphique (crème, corail, vraie affiches)."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. Le post ne respecte pas la règle de 15 000 personnes : aucune soirée n’atteint ce seuil, donc la promesse de « planning de la semaine » est trop vague et ne crée pas d’engagement. 2. La légende est un tableau JSON non lisible par l’utilisateur final ; Instagram ne supporte pas ce format et le texte sera invisible. 3. Aucun visuel n’est fourni (nb_images = 0) alors que la DA exige des affiches officielles et des photos de qualité. Sans visuel, la grille devient terne et ne donne aucune envie de sortir."
+    ],
+    "risque": "Perte de crédibilité et de portée, car le contenu ne respecte pas les règles de Teufy et ne suscite pas l’engagement attendu.",
+    "amelioration": "Remplacer la légende JSON par un texte clair, ajouter 5–10 visuels (affiches officielles, photos de soirées récentes) et vérifier que chaque soirée mentionnée a au moins 15 000 impressions ou justifier pourquoi elle est pertinente pour la cible."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post ne comporte aucune image (nb_images = 0) alors que la DA de Teufy exige des visuels lumineux, des affiches officielles et des photos de foule pour susciter l’envie de sortir.",
+     "Le format \"planning\" avec une légende purement textuelle ne respecte pas la règle de lisibilité dans la grille Instagram ; il faut un carrousel ou une mise en page graphique qui respecte les couleurs crème et corail de la marque.",
+     "Les performances récentes montrent des portées modestes (max 703) et aucun engagement significatif, ce qui indique que le contenu proposé ne capte pas l’attention du public cible de 15 000 jeunes."
+    ],
+    "risque": "Publier tel quel risque de réduire encore l’engagement, de donner une image ternie du compte et de ne pas respecter les exigences de la direction artistique, ce qui pourrait entraîner une perte de crédibilité auprès des partenaires vérifiés.",
+    "amelioration": "Créer un carrousel de 5 à 7 images avec le vrai visuel de chaque soirée (affiche officielle, photo de foule), appliquer la palette couleur crème/corail, ajouter des titres clairs et des icônes de genre, puis reformuler la légende en texte court et percutant pour chaque slide."
+   }
+  ],
+  "debat": [
+   {
+    "id": "elias-keita",
+    "repond_a": "sabrina-giraud",
+    "argument": "Je comprends que le format \"planning\" ne soit pas répertorié parmi nos formats standards, mais même en l'adaptant, il faut impérativement fournir un visuel. Sans image, le post ne respecte ni la DA ni les exigences d'engagement. Je maintiens ma recommandation de corriger le post en ajoutant des affiches officielles et en reformulant la légende.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sabrina-giraud",
+    "repond_a": "solene-fabre",
+    "argument": "Solène souligne l'absence d'affiches officielles, ce qui est crucial pour la crédibilité. En plus, le JSON brut dans la légende rend le contenu illisible. Je partage cette analyse et je propose d'ajouter un carrousel d'images et de transformer la légende en texte clair, donc je vote pour corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "solene-fabre",
+    "repond_a": "nour-caron",
+    "argument": "Nour met en avant le manque de source vérifiable pour chaque événement. Sans fiche soirée ou affiche, on risque d'inventer des informations, ce qui est strictement interdit. Je confirme qu'il faut intégrer les sources officielles avant toute publication, d'où mon vote de corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "rayan-dupuis",
+    "argument": "Rayan insiste sur l'absence d'appel à l'action et de ton convivial. Même avec des visuels, le texte doit inciter les jeunes à interagir. Je propose d'ajouter un CTA clair et de reformuler la légende, ce qui me conduit à voter corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "rayan-dupuis",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan rappelle que le post ne génère aucun engagement parce qu'il est vide visuellement. Sans carrousel, notre feed perd en attractivité. J'appuie cette observation et recommande d'intégrer un carrousel d'affiches, donc je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim souligne que le planning ne passe pas le test des 15 000 jeunes faute de promesse forte. Même avec des visuels, il faut un hook qui crée l'envie. Je suis d'accord et je propose d'ajouter un titre accrocheur et des visuels percutants, d'où mon vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux insiste sur la nécessité de respecter la charte graphique (crème, corail) et d'utiliser des images de foule. Sans cela, le feed devient terne. Je partage cette exigence et je recommande de retravailler le visuel avant publication, donc je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "elias-keita",
+    "argument": "Elias a rappelé le critère des 15 000 jeunes, ce qui est le pivot de notre stratégie. Même avec de beaux visuels, si le contenu ne cible pas cette audience, il échouera. Je confirme la nécessité d'ajuster le message pour répondre à ce critère, d'où mon vote corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "elias-keita",
+    "sabrina-giraud",
+    "solene-fabre",
+    "nour-caron",
+    "rayan-dupuis",
+    "dylan-lemoine"
+   ]
+  }
+ }
+]

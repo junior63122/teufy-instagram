@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "id": "site-theo-traore-2026-12-21",
+  "auteur": "theo-traore",
+  "nom": "Théo Traoré",
+  "poste": "Chef de pôle experts communication de site internet",
+  "page": "/",
+  "constat": "Le certificat SSL du domaine teufyparty.com est indiqué comme UNKNOWN, ce qui peut nuire à la confiance des utilisateurs et au référencement.",
+  "action": "ameliorer",
+  "proposition": "Renouveler le certificat SSL avec un fournisseur reconnu (ex. Let's Encrypt) et automatiser son renouvellement via le workflow GitHub Actions afin de garantir une validité continue et afficher le cadenas sécurisé dans le navigateur.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu – Le SSL est un point bloquant pour la confiance et le SEO. La proposition est claire, réaliste et prioritaire."
+ },
+ {
+  "id": "site-valentin-garcia-2026-12-21",
+  "auteur": "valentin-garcia",
+  "nom": "Valentin Garcia",
+  "poste": "Expert contenus du site",
+  "page": "/",
+  "constat": "La page d'accueil présente uniquement du texte dense et des listes de dates sans affiches officielles ni carrousel, ce qui ne respecte pas la DA du flux (affiches vraies, mise en page qui tourne, couleurs crème/corail) et ne capte pas l’attention des 15 000 jeunes ciblés.",
+  "action": "ameliorer",
+  "proposition": "Ajouter en haut de la page un carrousel listes d’affiches officielles (vraies photos) des soirées à venir, avec navigation fluide, couleurs crème/corail et typographie conforme, afin de respecter la charte graphique et d’attirer immédiatement le public cible.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu – La DA du flux est centrale pour capter les 15 000 jeunes. Un carrousel d’affiches officielles répond directement aux règles de Teufy."
+ },
+ {
+  "id": "site-paul-leroy-2026-12-21",
+  "auteur": "paul-leroy",
+  "nom": "Paul Leroy",
+  "poste": "Chef de pôle experts communication d’appli mobile",
+  "page": "/",
+  "constat": "Le titre de la page d’accueil ne reflète pas la promesse de l’« agenda des soirées » et ne contient pas le mot-clé « agenda » qui est essentiel pour le SEO et l’UX.",
+  "action": "changer",
+  "proposition": "Remplacer le titre actuel par « Teufy – Agenda des soirées Côte d’Azur : où sortir ce soir à Nice, Cannes, Monaco » afin d’aligner le titre avec le contenu et les attentes des visiteurs.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Retenu – Le titre SEO « agenda » est indispensable pour le référencement et l’expérience utilisateur. Simple à implémenter, impact immédiat."
+ },
+ {
+  "id": "site-noah-perrin-2026-12-21",
+  "auteur": "noah-perrin",
+  "nom": "Noah Perrin",
+  "poste": "Chef de pôle direction artistique",
+  "page": "/",
+  "constat": "Les listes de soirées n'affichent aucune affiche officielle ni vraie photo, ce qui contrevient à la règle de montrer le sujet en vrai.",
+  "action": "ameliorer",
+  "proposition": "Intégrer, pour chaque événement listé, l'affiche officielle ou une vraie photo fournie par l'organisateur, placée en haut du bloc avec un lien vers l'image en haute résolution, afin de respecter la règle et d'augmenter la crédibilité visuelle.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu – Montrer le sujet en vrai est non négociable. L’ajout systématique d’affiches résout plusieurs infractions simultanément."
+ },
+ {
+  "id": "site-clara-belkacem-2026-12-21",
+  "auteur": "clara-belkacem",
+  "nom": "Clara Belkacem",
+  "poste": "Expert storytelling",
+  "page": "/avantages/",
+  "constat": "1 offre en ce moment, réservée aux lecteurs de Teufy : il suffit de montrer Teufy sur place. Proposer un avantage est un choix libre de chaque partenaire, la liste s’allonge au fil de leurs offres.",
+  "action": "ameliorer",
+  "proposition": "Afficher un pauvre deal unique avec une phrase aussi passive détruit la conversion des 15 000 jeunes ciblés. Pour faire décoller nos chiffres de clics vers la billetterie de REF Session #19 de Panda Events, il faut du storytelling commercial agressif. Mes trois idées en plus : 1. Chiffrer l'économie réelle en euros juste au-dessus du code TEUFYxPANDA20 au lieu d'un simple pourcentage abstrait. 2. Transformer l'accès à ce code en mécanique de concours pour booster le reach et mesurer le volume d'utilisateurs engagés. 3. Créer un encart orienté coulisses de l'organisateur Panda Events afin de légitimer la réduction et attirer d'autres gros partenaires payants.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu – La proposition dépasse les limites de la charte (ton agressif, mise en avant d’une offre sans validation, mécanique de concours non approuvée). Elle risque de violer les règles de Teufy et de nuire à la crédibilité."
+ },
+ {
+  "id": "site-camille-lemoine-2026-12-21",
+  "auteur": "camille-lemoine",
+  "nom": "Camille Lemoine",
+  "poste": "Chef de pôle analyse des résultats",
+  "page": "/ce-soir/",
+  "constat": "Le titre et la description de la page « Ce soir » ne reflètent pas la promesse de la page, car le titre indique « Où sortir ce soir sur la Côte d’Azur : soirées et boîtes ouvertes », alors que le contenu principal est un mélange de soirées, bars ouverts et autres filtres, sans mise en avant claire d’une soirée spécifique. Cela crée une incohérence entre le titre, la description et le contenu affiché, ce qui peut dérouter l’utilisateur et nuire à l’expérience.",
+  "action": "changer",
+  "proposition": "Aligner le titre, la description et le contenu de la page « Ce soir » en mettant en avant une soirée principale (ou un classement des soirées les plus attendues) et en retirant les éléments de filtre qui ne correspondent pas à l’objectif de la page. Mettre à jour le titre en « Soirée du soir : où sortir ce soir sur la Côte d’Azur » et la description en indiquant clairement qu’il s’agit d’une sélection de soirées et de boîtes ouvertes.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Retenu – L’incohérence titre/contenu crée de la confusion. Aligner la page améliore le parcours utilisateur et la conversion."
+ }
+]
