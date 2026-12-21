@@ -14054,5 +14054,52 @@
    "lieu": "FRASCASSE"
   },
   "commun": []
+ },
+ "v2|b7ed57201ce1": {
+  "ok": false,
+  "le": "2026-12-21T17:19:00.470Z",
+  "nom": "Glass Club / New Year's Eve 2027",
+  "lu": {
+   "titre": "HOUSE MUSIC TEMPLE",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|b2fb01151ebe": {
+  "ok": true,
+  "le": "2026-12-21T17:19:01.698Z",
+  "nom": "Glass Club / New Year's Eve 2027",
+  "lu": {
+   "titre": "SEE YOU IN 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "AMBRE BALLESTER",
+    "UGO PUCCINELLI"
+   ],
+   "lieu": "GLASS CLUB"
+  },
+  "commun": []
+ },
+ "v2|b33051a526c4": {
+  "ok": true,
+  "le": "2026-12-21T17:19:12.290Z",
+  "nom": "NOUVEL AN - Bal Masqué",
+  "lu": {
+   "titre": "Bal masqué",
+   "dates": [],
+   "artistes": [
+    "DJ DUFF",
+    "GAUTIER",
+    "ANTOINE V."
+   ],
+   "lieu": "514 CHEMIN DE SAINT TROPEZ - 83480 PUGET SUR ARGENS"
+  },
+  "commun": [
+   "masque"
+  ]
  }
 }
