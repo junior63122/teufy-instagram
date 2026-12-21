@@ -4,6 +4,16 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 21/12/2026 : veille quotidienne
+
+- **Publications du 20/12** : post libre « Ça tape fort du 31 décembre au 16 janvier » (16 h 10 UTC) et 5 stories, faits relus sur les billetteries (RA, Shotgun) : conformes. Légende sortie sur une ligne après révision du comité : `reparerRevision` remet les retours à la ligne (soir du 20/12). Contrôle qualité du site de nouveau au vert (version 2.11.01, accueil limité aux 60 prochaines soirées, page /agenda/).
+- **Faux retard après minuit** : à 0 h 26 à Paris, le bon plan du lundi prévu à 17 h 07 était noté « EN RETARD » (heure UTC de la veille comparée au jour de Paris). Minutes comptées depuis minuit à Paris (`minutesUtcJourParis`, src/dates.mjs) et heure prévue réelle du créneau.
+- **Comité (personnages simulés)** : 20/12, 3 refus d'un reel Flash tiré d'une actu vérifiée (Afrochella Mountain, Isola 2000) faute de fiche : l'actu et sa source partent maintenant dans le dossier (`actusDeSource`, `actus_sources`). 3 refus de « Moins de 10 € l'entrée » pour une soirée à 10 € pile : titres « 10 € max », la règle reste à 10 € ou moins. Décision `prix-sur-place` appliquée le 20/12.
+- **Technique** : relevé du 20/12 (celui de ce matin pas encore passé). Instagram v26.0 (v27.0 disponible, rien d'obligatoire ; v21.0, notre repli, s'arrête le 21/01/2027) ; aucun retrait Groq annoncé, nos modèles (gpt-oss-120b, gpt-oss-20b, qwen3.8-27b) ouverts ; Gemini 3.8 Flash ouvert ; actions GitHub à jour, 0 faille npm, Node 22. Shotgun (429) et Eventbrite (405) toujours bloqués aux robots, non contournés.
+- **Soirées (7 jours)** : 26 (Nice 15, Toulon 3, Antibes 2, autres 6) ; sans heure 3, sans prix 12, sans affiche 8, sans billetterie 3. Semaine de Noël plus creuse ; nouvelle-vague.com toujours active (12 soirées publiées).
+- **Drive** : aucune nouvelle vidéo depuis le 18/12, sauvegarde à jour.
+- **Reste** : fusion à tort « Prohibition Edition » (Casino de Beaulieu) avec « The Other Side » (Sky Club) le 31/12 (contrôle complet de ce lundi) ; ligne Club Sonore du carrousel du 31/12 à corriger à la main par le directeur.
+
 ## 20/12/2026 : veille quotidienne
 
 - **Publications du 19/12** : carrousel « Ton 31 décembre sur la Côte » (16 h 10 UTC) et réel du samedi (18 h 10 UTC), relus conformes ; tous les passages jusqu'à 1 h 11 UTC réussis. Erreur de lieu dans le carrousel (« New Years on the Beach » : Playa Chica, Mandelieu-la-Napoule, 22 h, et non Club Sonore, Nice, 19 h) corrigée dans les données le 19/12 au soir ; légende à corriger à la main par le directeur.
