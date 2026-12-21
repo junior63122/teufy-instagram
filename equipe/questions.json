@@ -1115,7 +1115,83 @@
     "La garder dans le menu, avec son message « Aucune soirée annoncée pour l'instant »",
     "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
     "La garder dans le menu et montrer à la place les soirées à 10 € ou moins (« petits prix »)"
-   ]
+   ],
+   "reponse": {
+    "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+    "motif": "En tant que Direction Marketing, je privilégie la prudence et l'expérience utilisateur. Afficher une catégorie vide dans le menu principal crée une frustration immédiate et une impression d'amateurisme qui ne passe pas le test des 15 000 personnes. Les plateformes de référence masquent les catégories vides pour garantir une navigation fluide et une promesse tenue. Bien que la visibilité continue soit tentante, elle est ici contre-productive car elle dilue l'attention sur du vide. Retirer temporairement la page protège la marque et assure que chaque élément du menu correspond à une offre réelle et engageante.",
+    "conditions": [
+     "La page /soirees-etudiantes/ doit être strictement masquée de la navigation principale (menu 'Sortir') tant que le compteur de soirées à venir est inférieur ou égal à 0.",
+     "La réintégration dans le menu doit être automatique et immédiate dès qu'une première soirée étudiante est validée et publiée dans la base de données.",
+     "La page doit rester non indexée par les moteurs de recherche (noindex) et absente du plan du site (sitemap) pendant toute la période de vide pour éviter les erreurs 404 ou les résultats vides dans les recherches.",
+     "Le message d'erreur '0 soirée à venir' doit être techniquement supprimé ; si par exception la page est accessible via un lien direct, elle doit afficher un message neutre et professionnel sans promettre de contenu inexistant.",
+     "Cette décision priorise l'expérience utilisateur et la crédibilité de la plateforme (test des 15 000 personnes) en évitant les impasses de navigation, conformément aux standards de référence (Shotgun, Dice)."
+    ],
+    "votes": {
+     "La garder dans le menu, avec son message « Aucune soirée annoncée pour l'instant »": 2,
+     "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)": 6,
+     "La garder dans le menu et montrer à la place les soirées à 10 € ou moins (« petits prix »)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "La garder dans le menu, avec son message « Aucune soirée annoncée pour l'instant »",
+      "argument": "Les données montrent que les contenus liés aux soirées étudiantes génèrent une portée moyenne de 300 à 700, donc maintenir la page dans le menu assure une visibilité continue et prépare le terrain pour la prochaine annonce sans perdre l’audience habituelle."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "La garder dans le menu, avec son message « Aucune soirée annoncée pour l'instant »",
+      "argument": "Les données montrent que la page est déjà visible et que les utilisateurs attendent un retour rapide ; garder le menu rassure et évite de créer une confusion, tout en respectant la règle de non-indexation lorsqu’elle est vide."
+     },
+     {
+      "id": "mia-leroy",
+      "nom": "Mia Leroy",
+      "poste": "Social media manager",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Les données montrent que la page est vide et que les publications récentes n'incluent aucune soirée étudiantes, donc la maintenir visible dilue la valeur de la section et risque de frustrer les utilisateurs qui cherchent des événements."
+     },
+     {
+      "id": "agathe-dupuis",
+      "nom": "Agathe Dupuis",
+      "poste": "Expert stories",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Envoyer les utilisateurs vers un écran vide dégrade le taux de rétention et ne passe pas le test des 15 000 personnes en termes d'image pro. La masquer dynamiquement optimise le parcours sans fausser la promesse du menu ni générer de clics déceptifs pendant la trêve des vacances."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Pour réussir le test des 15 000 jeunes et maintenir un niveau d'expérience digne de Shotgun ou Dice, il faut éviter à tout prix les impasses de navigation qui déçoivent l'utilisateur. La retirer temporairement garantit une navigation fluide et valorise les formats actifs sans afficher un contenu vide pendant les vacances."
+     },
+     {
+      "id": "justine-bertrand",
+      "nom": "Justine Bertrand",
+      "poste": "Expert scène techno",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Proposer un onglet qui débouche sur du vide détruit l'expérience utilisateur et ne passe absolument pas le test des 15 000 personnes face à des plateformes comme Shotgun ou Dice. Il faut épurer notre interface pour ne garder que des promesses tenues, quitte à réactiver l'entrée dès la reprise des programmations."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Promettre un univers pour livrer un désert ou tromper sur la marchandise avec d'autres formats détruit la crédibilité de l'histoire qu'on raconte. Sur une appli pro comme Dice ou Shotgun, si le contenu n'existe pas, on masque l'entrée pour respecter le parcours de l'utilisateur."
+     },
+     {
+      "id": "clement-diallo",
+      "nom": "Clément Diallo",
+      "poste": "Chef de pôle experts polémique",
+      "choix": "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+      "argument": "Garder une page vide dans le menu casse l'expérience utilisateur et le test des 15 000 personnes, car un jeune qui clique sur 'Sortir' attend une offre concrète et non un message d'absence, ce qui nuit à la crédibilité de la plateforme. Retirer la page tant qu'elle est vide permet de maintenir un flux propre et professionnel, en évitant de diluer l'attention sur des catégories sans contenu."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-21"
+   }
   },
   {
    "id": "prix-sans-billetterie-carrousel",
@@ -1127,7 +1203,82 @@
     "Garder « prix non communiqué »",
     "Ne rien écrire à la place du prix",
     "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli"
-   ]
+   ],
+   "reponse": {
+    "choix": "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli",
+    "motif": "En me mettant à la place des jeunes qui consultent nos carrousels, lire « prix non communiqué » bloque l'action et donne une impression d'amateurisme indigne de Shotgun ou Dice, ce qui a pesé lourd sur nos statistiques d'enregistrement le 19 décembre. Mon rôle est d'anticiper les risques de déception tout en respectant scrupuleusement la règle d'or de Teufy : encadrer la donnée avec un champ relu à la main directement sur l'affiche ou le texte officiel permet d'offrir une modalité concrète sans jamais rien inventer.",
+    "conditions": [
+     "L'information du numéro ou de la mention de réservation doit figurer explicitement sur la source officielle (post Instagram, visuel ou texte du lieu/organisateur) et être vérifiée manuellement avant saisie.",
+     "Si la mention de réservation n'est pas précisée sur la source officielle, ne rien inventer et conserver temporairement la mention par défaut sans tromper l'utilisateur.",
+     "Ne jamais ajouter d'émojis sur le visuel de la diapo pour accompagner le numéro ou la modalité de réservation, conformément à la DA.",
+     "Taguer uniquement le compte Instagram vérifié du lieu ou de l'organisateur dans la publication, sans inciter à des collaborations non confirmées."
+    ],
+    "votes": {
+     "Garder « prix non communiqué »": 3,
+     "Ne rien écrire à la place du prix": 1,
+     "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli": 4
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Garder « prix non communiqué »",
+      "argument": "Option 1 : Garder « prix non communiqué ». C'est la seule formulation qui respecte la règle absolue de ne jamais inventer d'information (la billetterie n'existe pas) tout en signalant clairement au lecteur qu'il doit se renseigner, ce qui est plus pro et utile qu'un simple vide ou une mention de réservation non sourcée."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Ne rien écrire à la place du prix",
+      "argument": "L'option 2 est la seule qui respecte strictement la règle de non-invention d'information, car le mode de réservation n'est pas relu sur la source ; l'option 1 crée une confusion factuelle avec le site et l'option 3 introduit un champ non validé, ce qui est inacceptable pour la DA."
+     },
+     {
+      "id": "leila-chaouch",
+      "nom": "Leïla Chaouch",
+      "poste": "Community manager",
+      "choix": "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli",
+      "argument": "La mention « prix non communiqué » plombe la crédibilité pro auprès des étudiants et explique en partie nos 0 enregistrement sur le carrousel du 19 décembre. Un champ vérifié à la main sécurise la donnée sans enfreindre la règle des sources, tout en donnant une vraie modalité d'action exploitable."
+     },
+     {
+      "id": "agathe-dupuis",
+      "nom": "Agathe Dupuis",
+      "poste": "Expert stories",
+      "choix": "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli",
+      "argument": "Pour viser les 15 000 jeunes et remonter les enregistrements tombés à zéro le 19 décembre, nous devons structurer la donnée à six mois avec une information exploitable plutôt qu'une mention floue qui ne fait pas pro."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Garder « prix non communiqué »",
+      "argument": "C'est le compromis le plus efficace pour rester cohérent avec le site et afficher un rendu net et pro comme sur Shotgun, tout en respectant la règle stricte de Teufy qui interdit d'inventer des informations non vérifiées."
+     },
+     {
+      "id": "lucas-mansouri",
+      "nom": "Lucas Mansouri",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Garder « prix non communiqué »",
+      "argument": "Il faut aller vite et rester carré : « prix non communiqué » reflète fidèlement la fiche sans inventer d'information ni alourdir notre process avec de la saisie manuelle. C'est clair pour les teufeurs et ça garde un rendu pro comme sur Shotgun ou Dice."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli",
+      "argument": "Écrire « prix non communiqué » casse complètement le récit et donne l'impression d'une fiche bâclée qui fait fuir notre audience, alors qu'indiquer clairement le moyen réel de réserver raconte la vraie démarche pour entrer en teuf et passe enfin le test du rendu pro."
+     },
+     {
+      "id": "nina-amrani",
+      "nom": "Nina Amrani",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Ajouter un champ relu à la main « réservation par téléphone » et l'écrire quand il est rempli",
+      "argument": "Laisser « prix non communiqué » fait amateur, sabote notre crédibilité face à Shotgun et attire immanquablement des retours énervés d'utilisateurs perdus qui cherchent comment entrer ; intégrer une modalité de réservation vérifiée à la main règle définitivement le problème sans rien inventer."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-21"
+   }
   },
   {
    "id": "ce-week-end-affiches-en-tete",
@@ -1139,7 +1290,82 @@
     "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
     "Garder l'ordre des heures mais mettre d'abord les soirées avec affiche dans chaque jour (sans effet quand un jour n'a aucune affiche)",
     "Ne rien changer"
-   ]
+   ],
+   "reponse": {
+    "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+    "motif": "En me mettant à la place de l'utilisateur sur mobile, arriver sur un écran saturé de filtres avec une simple photo d'ambiance ne passe pas le test des 15 000 personnes face à Shotgun ou Dice, et trahit la consigne du 08/12 exigeant de vraies affiches au premier écran. L'option 2 étant inefficace dès qu'un jour manque d'affiche (comme ce vendredi), l'intégration de cette rangée de 3 visuels officiels est la seule solution viable, sous réserve de sécuriser le risque ergonomique en faisant valider formellement la maquette par la direction.",
+    "conditions": [
+     "Présenter formellement les captures comparatives avant/après (out/avant-apres-2026-12-21/) au directeur et obtenir sa validation expresse avant toute mise en production.",
+     "Utiliser exclusivement de vraies affiches officielles associées à des événements réels et vérifiés du week-end en cours, sans aucune information inventée.",
+     "Contrôler que le décalage vertical d'environ 450 px ne dégrade pas l'accès aux filtres et à la première fiche événement sur les petits écrans mobiles.",
+     "Garantir le respect strict de la direction artistique de Teufy (pas d'emoji, pas d'alcool mis en avant, visuels nets et pros)."
+    ],
+    "votes": {
+     "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures": 8,
+     "Garder l'ordre des heures mais mettre d'abord les soirées avec affiche dans chaque jour (sans effet quand un jour n'a aucune affiche)": 0,
+     "Ne rien changer": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "En tant que puriste du design, voir un premier écran sans visuel fort ne passe pas le test des 15 000 personnes face aux standards de Shotgun ou Dice. Intégrer cette rangée de vraies affiches respecte scrupuleusement la règle du directeur du 08/12, tout en garantissant un impact immédiat même quand le premier jour listé manque d'affiches."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "Pour convertir l'audience selon nos standards visuels pros, la règle du directeur impose de vraies affiches dès le premier écran, ce que l'option 2 ne permet pas d'assurer pour le vendredi 25 décembre qui n'en possède aucune. La maquette garantit un impact immédiat fidèle à notre DA dès le chargement mobile, à valider sur les captures avant/après."
+     },
+     {
+      "id": "assia-lambert",
+      "nom": "Assia Lambert",
+      "poste": "Expert contenus courts",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "L'option 2 est inopérante ce vendredi faute d'affiche, tandis que la maquette avant / après de l'option 1 garantit immédiatement trois visuels concrets au premier écran pour optimiser le taux d'engagement des 25-30 ans tout en validant la consigne de direction."
+     },
+     {
+      "id": "mia-leroy",
+      "nom": "Mia Leroy",
+      "poste": "Social media manager",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "L'option 2 est totalement inefficace dès qu'un jour manque d'affiche comme ce vendredi, alors que cette rangée garantit immédiatement le respect de la règle du directeur et le standard visuel pro type Shotgun au premier écran."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "Pour réussir le test des 15 000 jeunes et rivaliser avec les standards de Shotgun, il est indispensable de montrer de vraies affiches officielles dès le premier écran plutôt qu'une interface purement textuelle. Cette rangée offre le parfait compromis visuel pour valoriser la direction artistique du week-end, sans être pénalisé par l'absence d'affiche sur la soirée du vendredi."
+     },
+     {
+      "id": "adam-ricci",
+      "nom": "Adam Ricci",
+      "poste": "Chef de pôle experts événementiel",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "Pour immerger directement les 25-30 ans dans l'ambiance des clubs et respecter nos standards visuels proches de Shotgun ou Resident Advisor, cette rangée d'affiches officielles pose d'emblée l'histoire du week-end au premier écran sans attendre le scroll."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "Un agenda sans visuels dès la première seconde ne raconte rien et ressemble à un banal tableau d'horaires de train, loin du niveau d'exigence visuelle d'un Shotgun ou d'un Dice. Il faut claquer ces trois affiches en haut pour plonger immédiatement les jeunes dans l'histoire de leur week-end, même si cela repousse le reste de la page."
+     },
+     {
+      "id": "clement-diallo",
+      "nom": "Clément Diallo",
+      "poste": "Chef de pôle experts polémique",
+      "choix": "Afficher sur téléphone une rangée de 3 vraies affiches du week-end sous l'en-tête de /ce-week-end/ (maquette), après accord du directeur sur les captures",
+      "argument": "En me mettant à la place d'un utilisateur mobile, un premier écran bloqué par des filtres et une simple photo d'ambiance manque cruellement de crédibilité face aux standards de Shotgun ou Dice. Cette rangée garantit d'afficher des visuels officiels dès l'arrivée sur la page, ce que le tri par heure ne peut pas assurer quand un jour est dépourvu d'affiches."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-21"
+   }
   },
   {
    "id": "spectacles-sans-genre",
@@ -1151,7 +1377,152 @@
     "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
     "Les garder tant qu'aucune source ne dit que ce n'est pas une soirée",
     "Les garder seulement sur l'agenda du site, jamais dans un post Instagram"
-   ]
+   ],
+   "reponse": {
+    "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+    "motif": "En me mettant à la place d'un jeune de 17 à 30 ans qui ouvre Teufy pour trouver une teuf, tomber sur du théâtre classique ou un spectacle assis non qualifié détruit immédiatement notre crédibilité et échoue au test des 15 000 personnes. De plus, la règle absolue de Teufy interdit d'inventer des informations : sans mention explicite dans la source prouvant qu'il s'agit d'une soirée ou d'un concert, nous prendrions un risque d'image inutile face aux standards de Shotgun ou Dice.",
+    "conditions": [
+     "Vérifier strictement que la fiche source contient une mention explicite caractérisant l'événement comme soirée, teuf, clubbing, festival ou concert en live avant intégration.",
+     "Ne jamais déduire ou attribuer un genre musical ou festif absent de la source brute pour combler un manque de description.",
+     "Réintégrer immédiatement une sortie écartée si une mise à jour de la source officielle confirme expressément un format soirée ou concert conforme à notre cible.",
+     "Garantir qu'aucun événement rejeté à l'entrée du crawl n'apparaisse ni sur l'agenda web ni dans les sélections pour les posts Instagram."
+    ],
+    "votes": {
+     "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert": 18,
+     "Les garder tant qu'aucune source ne dit que ce n'est pas une soirée": 0,
+     "Les garder seulement sur l'agenda du site, jamais dans un post Instagram": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Notre promesse éditoriale doit rester irréprochable et passer le test des 15 000 jeunes : sans confirmation explicite dans la source qu'il s'agit d'une soirée ou d'un concert, nous ne pouvons rien déduire sans inventer et risquer de perdre la crédibilité digne d'un Shotgun ou Dice."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Pour valider le test des 15 000 jeunes et préserver notre positionnement digne de Shotgun ou Dice, nous devons nous concentrer sur la teuf : nos chiffres prouvent que l'engagement explose sur les vrais rendez-vous festifs (1366 de portée et 34 partages sur la techno), alors que pousser du théâtre assis décrédibilise totalement notre direction artistique."
+     },
+     {
+      "id": "leila-chaouch",
+      "nom": "Leïla Chaouch",
+      "poste": "Community manager",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Laisser passer des événements comme une pièce de théâtre ou du classique non identifié fait rater le test des 15 000 jeunes et détruit notre crédibilité d'application festive auprès des étudiants. C'est un risque majeur de faire chuter le taux de conversion et l'engagement, il faut donc filtrer strictement dès la source pour rester au niveau d'exigence de Shotgun ou Dice."
+     },
+     {
+      "id": "assia-lambert",
+      "nom": "Assia Lambert",
+      "poste": "Expert contenus courts",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Les chiffres prouvent que la performance repose sur un positionnement musical net, comme le montre le pic à 1 366 de portée sur la techno. Laisser des événements non qualifiés fait échouer le test des 15 000 jeunes et dégrade la crédibilité de notre offre auprès des 25-30 ans."
+     },
+     {
+      "id": "mia-leroy",
+      "nom": "Mia Leroy",
+      "poste": "Social media manager",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Nos performances prouvent que seule une offre musicale ciblée performe, à l'image du carrousel techno qui culmine à 1366 de portée et 34 partages. Laisser passer du théâtre ou des spectacles assis échoue au test des 15 000 jeunes et détruit le positionnement net de Teufy."
+     },
+     {
+      "id": "sabrina-colombo",
+      "nom": "Sabrina Colombo",
+      "poste": "Brand manager",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Pour préserver notre image de marque et réussir le test des 15 000 jeunes comme sur Shotgun, Teufy doit garantir une sélection festive sans ambiguïté ; laisser passer des pièces de théâtre affaiblirait totalement notre promesse."
+     },
+     {
+      "id": "amira-ricci",
+      "nom": "Amira Ricci",
+      "poste": "Brand manager",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Si nous voulons rivaliser avec Shotgun et Dice sur les six prochains mois, Teufy doit afficher un positionnement festif irréprochable : laisser passer du théâtre ou des spectacles assis détruit notre crédibilité auprès des 17-30 ans et échoue totalement au test des 15 000 personnes."
+     },
+     {
+      "id": "lucas-mansouri",
+      "nom": "Lucas Mansouri",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Si un jeune ouvre Teufy et tombe sur une pièce de théâtre assis ou Isabelle Aubret au milieu des plans clubbing, on perd direct toute crédibilité face à Shotgun ou Dice. Il faut trancher net : si rien n'indique clairement que c'est une teuf ou un vrai concert live, ça dégage de nos flux."
+     },
+     {
+      "id": "justine-bertrand",
+      "nom": "Justine Bertrand",
+      "poste": "Expert scène techno",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Shotgun ou Dice ne listeraient jamais une pièce de théâtre dans un agenda dédié à la fête : pour passer le test des 15 000 jeunes et rester crédibles, nous devons filtrer drastiquement et ne retenir que ce qui est explicitement qualifié de soirée ou concert dans la source."
+     },
+     {
+      "id": "laura-pereira",
+      "nom": "Laura Pereira",
+      "poste": "Expert storytelling",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Proposer Le Journal d'Anne Frank ou du théâtre assis à des jeunes qui cherchent un plan teuf tue net le récit de marque et nous décrédibilise face à Shotgun ou Dice. Si l'événement ne raconte ni une fête ni un concert en live, ça n'a rien à faire chez nous."
+     },
+     {
+      "id": "lilou-mercier",
+      "nom": "Lilou Mercier",
+      "poste": "Chargé de communication",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Laisser passer une pièce de théâtre ou du classique sans vérifier flingue totalement notre crédibilité et rate lamentablement le test des 15 000 jeunes qui attendent une vraie sélection digne de Shotgun ou Dice. C'est un risque d'image inutile : si rien n'indique que ça bouge ou que c'est une teuf, on dégage d'office sans se poser de questions."
+     },
+     {
+      "id": "valentin-esposito",
+      "nom": "Valentin Esposito",
+      "poste": "Expert débats",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "D'un point de vue purement analytique, intégrer des pièces comme « Le Journal d'Anne Frank » détruit notre taux de conversion et échoue immédiatement au test de pertinence des 15 000 jeunes face aux standards ergonomiques de Shotgun ou Dice. Sans mention explicite dans la source, classifier arbitrairement ces fiches en sorties festives violerait notre protocole de données, d'où la nécessité d'un filtrage strict à l'entrée."
+     },
+     {
+      "id": "clement-diallo",
+      "nom": "Clément Diallo",
+      "poste": "Chef de pôle experts polémique",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "En me mettant à la place d'un jeune de 20 ans qui cherche un plan teuf, tomber sur du théâtre assis décrédibilise totalement Teufy et rate le test des 15 000 personnes face à Shotgun ou Dice. Si la source brute ne spécifie ni soirée ni concert, nous n'avons pas la qualification requise et la règle interdit formellement d'extrapoler."
+     },
+     {
+      "id": "arthur-lambert",
+      "nom": "Arthur Lambert",
+      "poste": "Expert contenus du site",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Pour viser les 25-30 ans comme le font Shotgun ou Dice à Paris, l'agenda doit rester ultra ciblé fête et musique live, sans polluer le crawl avec du théâtre classique qui échoue au test des 15 000 personnes."
+     },
+     {
+      "id": "lina-chaouch",
+      "nom": "Lina Chaouch",
+      "poste": "Expert notifications",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Proposer des représentations théâtrales ou assises sans mention de teuf échoue au test des 15 000 personnes et ne correspond pas au standard d'applications comme Shotgun ou DICE. Sans confirmation explicite dans la source, nous risquons de fausser nos recommandations et de décrédibiliser notre catalogue."
+     },
+     {
+      "id": "ines-barbier",
+      "nom": "Inès Barbier",
+      "poste": "Responsable relations médias",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Afficher Isabelle Aubret ou Anne Frank détruit notre crédibilité auprès des 17-30 ans et échoue net au test des 15 000 personnes. Nos datas montrent que notre public vient chercher de la vraie fête comme la techno à 1 366 de portée, pas du théâtre assis non qualifié."
+     },
+     {
+      "id": "elias-rolland",
+      "nom": "Elias Rolland",
+      "poste": "Rédacteur",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Par précaution et pour respecter notre promesse, afficher une pièce comme Le Journal d'Anne Frank échoue au test des 15 000 jeunes qui cherchent une vraie teuf façon Shotgun ou Dice. Sans mention explicite de concert ou de soirée dans la source, nous risquons d'inventer la nature de l'événement et de décrédibiliser notre curation."
+     },
+     {
+      "id": "axel-camara",
+      "nom": "Axel Camara",
+      "poste": "Analyste performance",
+      "choix": "Écarter une sortie des nouvelles sources quand ni son genre ni sa description ne disent que c'est une soirée ou un concert",
+      "argument": "Laisser entrer des pièces de théâtre ou de la variété assise comme Isabelle Aubret détruit notre positionnement face à Shotgun ou Dice et rate lamentablement le test des 15 000 jeunes. Pour installer durablement Teufy d'ici six mois, la curation doit être chirurgicale et ne retenir que ce qui fait vibrer notre cible sans diluer notre promesse."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-21"
+   }
   }
  ]
 }
