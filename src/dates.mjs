@@ -104,3 +104,12 @@ export function daysOfMonth(now = new Date()) {
 export function rolling(now, a, b) {
   return { from: new Date(now.getTime() + a * 86400e3), to: new Date(now.getTime() + b * 86400e3) };
 }
+
+/** Minutes UTC écoulées depuis minuit (heure de Paris) du jour de Paris en cours : à 0 h 26 à Paris (23 h 26 UTC la veille),
+ *  donne -34 ; à 18 h 10 à Paris en hiver, 1030 (17 h 10 UTC). Sert à comparer avec une heure prévue en UTC du même jour. */
+export function minutesUtcJourParis(d) {
+  const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d).split(':').map(Number);
+  const local = h * 60 + m, utc = d.getUTCHours() * 60 + d.getUTCMinutes();
+  const decalage = ((local - utc) % 1440 + 1440) % 1440;
+  return local - decalage;
+}

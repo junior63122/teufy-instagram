@@ -17,7 +17,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectEvents, filterEvents, enrich } from './sources.mjs';
 import { TITRES_COMMERCIAL, fenetreNouvelAn } from './themes-posts.mjs';
-import { windowFor, rolling, isoLocal, plage, slotOfDay, daysOfMonth } from './dates.mjs';
+import { windowFor, rolling, isoLocal, plage, slotOfDay, daysOfMonth, minutesUtcJourParis } from './dates.mjs';
 import { isTechno, isUnderground } from './genres.mjs';
 import { captionIncontournables, captionBonPlan, captionDebat, captionReel, captionOrgas, captionExplicatif, rng } from './captions.mjs';
 import { nettoyerComptes, tagsPret, legendeFinale, abonnesDe, comptesConfirmes, comptesSursVeille, mentionsSuresVeille } from './comptes.mjs';
@@ -212,8 +212,11 @@ if (cible === 'controle') {
     const sid = slotId(sl), h = hist.find((x) => x.id === sid && x.date === jour);
     // 23/11/2026 : un post prévu à 17 h 07 et toujours absent à 19 h 11 était noté « ok ». Passé son créneau d'une heure, il est
     // signalé « EN RETARD » (sans faire échouer l'étape avant l'heure limite : le passage suivant le reprend).
-    const prevu = (sl.second ? Math.min(+creneauDuJour(NOW) + Number(R.ecart_reel_h ?? 2) * (sl.troisieme ? 2 : 1), Math.max(...CRENEAUX.map(Number))) : +creneauDuJour(NOW)) * 60 + 7;
-    const hUtc = NOW.getUTCHours() * 60 + NOW.getUTCMinutes();
+    const prevu = heurePrevueSlot(sl, NOW) * 60 + 7;
+    // 21/12/2026 : à 23 h 26 UTC le 20/12 (0 h 26 à Paris, donc déjà le jour du 21/12), le post prévu le 21 à 17 h 07 était
+    // noté « EN RETARD » : l'heure UTC du jour d'avant était comparée à l'heure prévue du jour de Paris. On compte désormais
+    // les minutes UTC depuis minuit à Paris (négatives juste après minuit).
+    const hUtc = minutesUtcJourParis(NOW);
     if (!h) { (passe ? problemes : lignes).push(`${sid} : ${passe ? 'PAS PUBLIÉ aujourd\'hui' : hUtc > prevu + 60 ? `EN RETARD (prévu à ${new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).format(new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), NOW.getUTCDate(), 0, prevu))).replace(':', ' h ')}, repris au prochain passage)` : 'pas encore publié (repris au prochain passage)'}`); continue; }
     // 11/12/2026 : post retiré d'Instagram par le directeur (infos fausses) : ni panne, ni republication.
     if (h.supprime) { lignes.push(`${sid} : supprimé par le ${h.supprime.par || 'directeur'} le ${h.supprime.le || '?'}, pas republié`); continue; }
@@ -885,7 +888,7 @@ async function prepare(slot, now, id) {
       const reserve = variante === 'a-reserver';
       // 03/12/2026 : même titre chaque mardi ; on change de titre d'une fois sur l'autre (jamais celui du dernier bon plan).
       const dernierTitre = [...hist].reverse().find((h) => h.id === baseId(id) && h.titre)?.titre;
-      const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir à moins de [${prixMax} €]`, `Les soirées à moins de [${prixMax} €]`, `Moins de [${prixMax} €] l'entrée`];
+      const titresBP = reserve ? ['Les grosses dates à [réserver]', 'Les dates à [bloquer]', 'À noter dans [ton agenda]'] : [`Sortir pour [${prixMax} € max]`, `Les soirées à [${prixMax} € max]`, `[${prixMax} € max] l'entrée`]; // 21/12/2026 : « Moins de 10 € » refusé par le comité, une soirée à 10 € pile (la règle garde ≤ 10 €)
       const titreBP = ch.pick('titre-bonplan', titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre).length ? titresBP.filter((t) => t.replace(/[[\]]/g, '') !== dernierTitre) : titresBP);
       const files = await carrouselDA({ chosen, id, dir, now, rubrique: 'Bon plan', question: reserve ? 'Tu prends [laquelle] ?' : 'Tu fais [laquelle] ?',
         titreFlash: titreBP, alternatives: titresBP, titre: ['', reserve ? 'les grosses dates' : 'sans se ruiner'] });
@@ -1017,7 +1020,10 @@ async function prepare(slot, now, id) {
     // Toujours une couverture DA (directeur, 19/11/2026) : photo de la banque si le reel n'a pas sa propre photo.
     if (!couvDA) await couvertureReel({ photo: cheminCouv(['foule', 'dj', 'danse', 'rire']), rubrique: c.rubrique || 'Teufy', titre: c.titre_couverture || c.titre }, cover, id, video, c.couverture ?? 1.5);
     const d = parseFloat(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]).stdout?.toString()) || 0;
-    pub = { video, couverture: cover, legende: c.legende, titre: c.titre, concept: c.id, duree: +d.toFixed(1), rubrique: c.rubrique };
+    // 21/12/2026 : le reel Flash « Afrochella Mountain à Isola 2000 » (tiré d'une actu vérifiée de la veille) a été refusé trois
+    // fois par le comité, « aucune fiche source » : le dossier ne contenait pas l'actu. L'actu d'origine part avec le reel.
+    const actus = (await import('./equipe.mjs')).actusDeSource(c.source);
+    pub = { video, couverture: cover, legende: c.legende, titre: c.titre, concept: c.id, duree: +d.toFixed(1), rubrique: c.rubrique, ...(c.source ? { source: c.source } : {}), ...(actus.length ? { actus } : {}) };
     console.log(`[${id}] reel studio « ${c.id} » (${c.type}) ${d.toFixed(1)} s`);
   } else if (slot.type === 'reel') {
     let variante = slot.variante;

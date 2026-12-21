@@ -75,6 +75,17 @@ const SCHEMA_DECISION = { type: 'object', additionalProperties: false, required:
 // Relecture (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ou événement ») : le comité voit, pour chaque
 // soirée, le verdict des relecteurs contre la source (confirmée, contredite, corrigée, source illisible, pas encore relue).
 const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture); return r ? { statut: r.statut, verdicts: r.verdicts, par: r.relecteur, le: String(r.relu_le || '').slice(0, 10) } : { statut: 'pas_encore_relue' }; };
+/** Actus vérifiées (contenus/actus.json) dont la source est `url` : titre, chapô, texte et source, pour le comité. */
+export function actusDeSource(url, fichier = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'contenus', 'actus.json')) {
+  const u = String(url || '').trim().replace(/[?#].*$/, '').replace(/\/+$/, '');
+  if (!/^https?:\/\//.test(u)) return [];
+  let liste = [];
+  try { const d = JSON.parse(readFileSync(fichier, 'utf8')); liste = Array.isArray(d) ? d : d.actus || d.articles || []; } catch { return []; }
+  const meme = (x) => String(x || '').trim().replace(/[?#].*$/, '').replace(/\/+$/, '') === u;
+  return liste.filter((a) => meme(a.source) || meme(a.url) || (a.sources || []).some((x) => meme(x?.url || x))).slice(0, 2)
+    .map((a) => ({ titre: a.titre, chapo: a.chapo || '', texte: [].concat(a.texte || a.paragraphes || a.corps || []).join('\n').slice(0, 1500), source: a.source || String(url).trim(), date: a.date || a.le || undefined }));
+}
+
 export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture() } = {}) {
   const heure = (d) => { try { return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(new Date(d)); } catch { return ''; } };
   // 17/12/2026 (Afro Experience au Boka Club, vendredi 18 à minuit) : le comité lisait « samedi 19 décembre à 00:00 » et a fait
@@ -90,7 +101,10 @@ export function dossierPost(p = {}, { resultats = [], relecture = lireRelecture(
   // par l'API Instagram juste avant ; le post est parti sans aucune identification. Le dossier dit maintenant quels comptes sont
   // déjà vérifiés (nettoyerComptes passe avant le comité : toute @mention restante et toute identification le sont).
   const comptes = [...new Set([...String(p.legende || '').matchAll(/(?:^|[^\w.@])@([A-Za-z0-9._]{2,30})(?![\w])/g)].map((m) => m[1].replace(/\.+$/, '').toLowerCase()).concat((p.tags || []).flat().map((h) => String(h).toLowerCase())))].filter((h) => h && h !== 'teufy_official');
-  return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees,
+  // 21/12/2026 : un reel tiré d'une actu vérifiée (Afrochella Mountain à Isola 2000) n'a pas de fiche de soirée : l'actu et sa
+  // source officielle sont sa fiche.
+  const actus = (p.actus || []).map((a) => ({ titre: a.titre, chapo: a.chapo || '', texte: String(a.texte || '').slice(0, 1500), source: a.source || '' }));
+  return { format: p.type, variante: p.variante, titre: p.titre, nb_images: p.images?.length || (p.video ? 1 : 0), video: !!p.video, legende: p.legende || '', soirees, ...(actus.length ? { actus_sources: actus } : {}),
     ...(comptes.length ? { comptes_instagram_verifies: comptes.map((h) => `@${h}`), note_comptes: "Comptes déjà vérifiés par le robot (existence et correspondance avec le lieu, l'organisateur ou l'artiste, via l'API Instagram). Les mentionner et les identifier est voulu (règle du directeur : taguer les comptes vérifiés) ; ne jamais demander de les retirer." } : {}),
     ...(p.corrections_appliquees?.length ? { corrections_demandees_au_tour_precedent: p.corrections_appliquees } : {}),
     resultats_recents: resultats.slice(-8) };
@@ -119,7 +133,7 @@ export async function deliberer(p, { effectif, ia, now = new Date(), resultats =
     lot.forEach((m, k) => avis.push({ id: m.id, nom: m.nom, pole: m.pole, poste: m.poste, ...r[k] }));
   }
   // 2. Vérification des faits (journaliste) : rien qui ne soit sur la fiche.
-  const faits = await demander(c.verificateur, `Vérifie le post suivant comme un journaliste :\n${dossier}\n\nPour chaque soirée, chaque fait de la légende (date, heure, lieu, prix, artistes, style de musique, ambiance annoncée) doit correspondre à sa fiche (champs nom, quand, lieu, prix, styles_sur_la_fiche). Un style ou une promesse absent de la fiche est une erreur. Ne sont PAS des erreurs (16/12/2026, quatre refus de suite pour ces raisons) : une relecture « pas_encore_relue » (les relecteurs passent tous les 3 jours, c'est toi qui vérifies ici), des styles non confirmés quand la légende n'en cite pas, une information de la fiche que la légende ne reprend pas, un champ technique de la fiche qui en contredit un autre si la légende n'en parle pas. Liste chaque erreur précisément (soirée, fait faux ou non sourcé). faits_ok = true seulement s'il n'y a aucune erreur.`, SCHEMA_FAITS);
+  const faits = await demander(c.verificateur, `Vérifie le post suivant comme un journaliste :\n${dossier}\n\nPour chaque soirée, chaque fait de la légende (date, heure, lieu, prix, artistes, style de musique, ambiance annoncée) doit correspondre à sa fiche (champs nom, quand, lieu, prix, styles_sur_la_fiche). Un style ou une promesse absent de la fiche est une erreur. Ne sont PAS des erreurs (16/12/2026, quatre refus de suite pour ces raisons) : une relecture « pas_encore_relue » (les relecteurs passent tous les 3 jours, c'est toi qui vérifies ici), des styles non confirmés quand la légende n'en cite pas, une information de la fiche que la légende ne reprend pas, un champ technique de la fiche qui en contredit un autre si la légende n'en parle pas. Si le dossier contient « actus_sources » (post tiré d'une actualité vérifiée), c'est la fiche : chaque fait doit y figurer, et l'absence de fiche de soirée n'est pas une erreur. Liste chaque erreur précisément (soirée, fait faux ou non sourcé). faits_ok = true seulement s'il n'y a aucune erreur.`, SCHEMA_FAITS);
   // 3. Débat : chacun répond à l'argument d'un autre et donne son vote final.
   const valides = avis.filter((a) => !a.erreur);
   const debat = base?.avis?.length ? { repliques: base.debat || [] } : valides.length >= 2 ? await demander(c.decideur, `Anime le débat de l'équipe sur ce post :\n${dossier}\n\nAvis de chacun :\n${JSON.stringify(valides.map(({ id, nom, poste, note, verdict, arguments: a, risque }) => ({ id, nom, poste, note, verdict, arguments: a, risque })), null, 1)}\n\nPour CHAQUE membre (même id), écris sa réplique : il répond à l'argument le plus fort d'un autre membre (repond_a = id de cet autre), dans son personnage, et donne son vote final (il peut changer d'avis s'il est convaincu).`, SCHEMA_DEBAT) : { repliques: [] };
