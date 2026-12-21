@@ -12931,5 +12931,62 @@
   "transports": [],
   "velo": null,
   "taxi": null
+ },
+ "43.69649,7.26666": {
+  "le": "2026-12-21T18:22:57.565Z",
+  "parkings": [
+   {
+    "nom": "Ruhl Méridien",
+    "type": "underground",
+    "payant": true,
+    "m": 85
+   },
+   {
+    "nom": "Espace Grimaldi",
+    "type": "",
+    "payant": null,
+    "m": 254
+   },
+   {
+    "nom": "Massena",
+    "type": "underground",
+    "payant": true,
+    "m": 290
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Jardin d'Arménie",
+    "type": "bus",
+    "m": 85,
+    "lignes": "8+;12+;630"
+   },
+   {
+    "nom": "Albert 1er",
+    "type": "bus",
+    "m": 218,
+    "lignes": "8;12;98;630;Exp3"
+   },
+   {
+    "nom": "Masséna",
+    "type": "tram",
+    "m": 303,
+    "lignes": ""
+   },
+   {
+    "nom": "Jean Médecin",
+    "type": "tram",
+    "m": 399,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "MobilBoard",
+   "m": 139
+  },
+  "taxi": {
+   "nom": "",
+   "m": 113
+  }
  }
 }

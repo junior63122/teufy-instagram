@@ -1,32 +1,6 @@
 {
-  "maj": "2026-12-18T07:17:43.012Z",
+  "maj": "2026-12-21T18:19:30.691Z",
   "evenements": [
-    {
-      "source": "eventbrite",
-      "name": "The Glow presents a Christmas night/ La Lueur présente une soirée de Noël",
-      "start": "2026-12-18T18:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Kyriad Montpellier Centre-Antigone",
-      "city": "Montpellier",
-      "address": "890 Avenue Jean Mermoz 34000 Montpellier",
-      "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197858500%2F3012762233479%2F1%2Foriginal.20261112-170359?crop=focalpoint&fit=crop&w=1080&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=638c4c6cb8b40c32353a2c890c34081d",
-      "price": 0,
-      "tags": [],
-      "description": "A Christmas night in person for students and beginners.",
-      "popularite": null,
-      "texte_complet": "FR:Que tu viennes d'arriver à Montpellier ou que tu y vives depuis des années, si tu as envie de t'amuser avant Noël, rejoins-nous pour notre fête de Noël de fin d'année ! Au programme : jeux de société et de quoi manger, pour profiter ensemble des jours qui précèdent le réveillon de Noël. Et qui sait, il y aura peut-être même un karaoké !\nNous sommes La Lueur, une initiative jeunesse chretien pour celles et ceux qui veulent apprendre l'anglais dans un cadre détendu. La soirée se déroulera donc en anglais et en français, mais tout le monde est le bienvenu !\nEN: Whether you're new to Montpellier or have been here for years, if you're looking to have some fun before Christmas, join us for our end of year Christmas Party! We'll have some board games/food as we enjoy our time before Christmas Eve. Who knows - we might even have some karaoke!\nWe are La Lueur, a Christian Youth initiative for those who want to learn English in a relaxed venue, so the event will be in both English and French - but everyone's welcome!",
-      "confiance": 0.9,
-      "verifie": true,
-      "instagram": [],
-      "offres": [
-        {
-          "plateforme": "eventbrite.com",
-          "url": "https://www.eventbrite.com/e/billets-the-glow-presents-a-christmas-night-la-lueur-presente-une-soiree-de-noel-2004776632876",
-          "prix": 0
-        }
-      ]
-    },
     {
       "source": "eventbrite",
       "name": "Journée Portes Ouvertes Christmas Shopping Party by Kim'Concept",
@@ -52,78 +26,6 @@
           "prix": 0
         }
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "See Tickets France",
-      "name": "Rim'K",
-      "start": "2026-12-18T19:30:00.000Z",
-      "venue": "El Mediator",
-      "city": "Perpignan",
-      "address": "",
-      "url": "https://www.seetickets.com/fr/d/event/rim-k/el-mediator/10848201",
-      "image": "https://statics.digitick.com/commun/images/upload/events/70/21/visuelRIMK1_300.jpg",
-      "price": 25,
-      "tags": [
-        "rap français",
-        "hip-hop"
-      ],
-      "description": "",
-      "public_cible": 0.85,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.75,
-      "accroche": "Rim'K en concert au Mediator, un vendredi rap avant les fêtes",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Bizouk",
-      "name": "Konpa Nwèl Toulouse - Stage Konpa-Gouyad",
-      "start": "2026-12-18T22:30:00.000Z",
-      "venue": "Le Baia Club",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/events/details/konpa-nwel-toulouse-stage-konpa-gouyad/133612",
-      "image": "https://thumb.bizouk.com/t/width=500,height=600,fit=scale-down/events/images/13/36/12/133612_57f12028b7721678ec281b811a06dc16.jpg?v=2",
-      "price": 10.99,
-      "tags": [
-        "konpa",
-        "gouyad"
-      ],
-      "description": "",
-      "public_cible": 0.7,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Konpa Nwèl au Baia Club, stage konpa-gouyad avant Noël",
-      "instagram": [],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "Bizouk",
-      "name": "Kompassion X Solution Gouyad",
-      "start": "2026-12-18T22:00:00.000Z",
-      "venue": "Urban Lab",
-      "city": "Toulouse",
-      "address": "",
-      "url": "https://www.bizouk.com/events/details/kompassion-x-solution-gouyad/133419",
-      "image": "",
-      "price": null,
-      "tags": [
-        "kompa",
-        "gouyad"
-      ],
-      "description": "",
-      "public_cible": 0.7,
-      "confiance": 0.85,
-      "verifie": true,
-      "buzz": 0.55,
-      "accroche": "Kompassion et Solution Gouyad réunis à l'Urban Lab",
-      "instagram": [],
-      "styles_web": true
     }
   ]
 }
