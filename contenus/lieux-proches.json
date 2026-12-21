@@ -13033,5 +13033,79 @@
    "nom": "",
    "m": 46
   }
+ },
+ "43.11991,5.84329": {
+  "le": "2026-12-21T21:18:16.855Z",
+  "parkings": [],
+  "transports": [
+   {
+    "nom": "L'Europe",
+    "type": "bus",
+    "m": 279,
+    "lignes": "72;AB80"
+   },
+   {
+    "nom": "Entreprises",
+    "type": "bus",
+    "m": 328,
+    "lignes": "72;AB80"
+   }
+  ],
+  "velo": null,
+  "taxi": null
+ },
+ "43.68037,7.22327": {
+  "le": "2026-12-21T21:18:19.217Z",
+  "parkings": [
+   {
+    "nom": "Parking Arcadia",
+    "type": "surface",
+    "payant": null,
+    "m": 296
+   },
+   {
+    "nom": "Carrefour parking",
+    "type": "underground",
+    "payant": null,
+    "m": 471
+   },
+   {
+    "nom": "Parking de l'Église",
+    "type": "surface",
+    "payant": false,
+    "m": 486
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Somora",
+    "type": "bus",
+    "m": 132,
+    "lignes": ""
+   },
+   {
+    "nom": "Costabella",
+    "type": "bus",
+    "m": 172,
+    "lignes": ""
+   },
+   {
+    "nom": "Ferber",
+    "type": "tram",
+    "m": 560,
+    "lignes": ""
+   },
+   {
+    "nom": "Carras",
+    "type": "tram",
+    "m": 591,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 395
+  },
+  "taxi": null
  }
 }
