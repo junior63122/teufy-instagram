@@ -55,11 +55,14 @@ export function partSecondaire(now = new Date()) {
   const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(now);
   return Math.round(Math.min(0.75, Math.max(0.15, 0.15 + (0.6 * (h - 8)) / 14)) * 100) / 100;
 }
+const GRATUITS_PARTOUT = new Set(['groq', 'tavily']);
 export function budgetOk(f, L = {}, secondaire = false) { // L est réaffecté pour Gemini (budget propre)
   if (aSec.has(f)) return false;
   if (f === 'github') return true; // gratuit
   // Groq est gratuit : permis même lancé à la main (seules Gemini et Claude, payantes, sont réservées aux robots automatiques).
-  if (iaPayanteInterdite() && f !== 'groq') { if (!(budgetOk.manuel ||= new Set()).has(f)) console.error(`IA ${f} non utilisée : lancement manuel (réservée aux robots automatiques, sauf exception).`); budgetOk.manuel.add(f); return false; }
+  // 21/12/2026 (contrôle parcours et robots) : Tavily, gratuit lui aussi (règle du directeur : « Groq et Tavily restent permis
+  // partout »), était refusé en lancement manuel : la recherche web Groq + Tavily rendait une réponse vide. Son plafond reste compté.
+  if (iaPayanteInterdite() && !GRATUITS_PARTOUT.has(f)) { if (!(budgetOk.manuel ||= new Set()).has(f)) console.error(`IA ${f} non utilisée : lancement manuel (réservée aux robots automatiques, sauf exception).`); budgetOk.manuel.add(f); return false; }
   const exception = publication() && !secondaire;
   const b = lireBudget(), [dj, dm] = PLAFONDS[f] || [Infinity, Infinity];
   const okJ = (b.aujourdhui[f] || 0) < (L[`max_appels_${f}_jour`] ?? dj), okM = (b.total[f] || 0) < (L[`max_appels_${f}_mois`] ?? dm);

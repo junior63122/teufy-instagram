@@ -92,3 +92,22 @@ test('comité : une source illisible n’est pas un motif de refus (Platurne, 20
   assert.match(faits, /« source_illisible »[^.]*ne confirme ni ne contredit/);
   assert.ok(prompts.some((p) => /source illisible \(ni confirmée ni contredite\)/.test(p)), 'la rédaction en chef a la même règle');
 });
+
+// Contrôle du 21/12/2026 : sous TEUFY_IA_MANUEL=1 (lancement à la main), tests/groq.test.mjs échouait : Tavily, gratuit, était
+// refusé comme une IA payante et la recherche web Groq + Tavily rendait « ». Gemini et Claude restent refusés.
+test('lancement manuel : Groq et Tavily (gratuits) permis, Gemini et Claude refusés', async () => {
+  const os = await import('node:os'); const path = await import('node:path');
+  const avant = { m: process.env.TEUFY_IA_MANUEL, b: process.env.TEUFY_BUDGET_FICHIER };
+  process.env.TEUFY_IA_MANUEL = '1';
+  process.env.TEUFY_BUDGET_FICHIER = path.join(os.tmpdir(), `teufy-budget-manuel-${process.pid}.json`);
+  try {
+    const { budgetOk } = await import('../src/llm.mjs?manuel-2112');
+    assert.equal(budgetOk('tavily', {}), true);
+    assert.equal(budgetOk('groq', {}), true);
+    assert.equal(budgetOk('gemini', {}), false);
+    assert.equal(budgetOk('anthropic', {}), false);
+  } finally {
+    if (avant.m === undefined) delete process.env.TEUFY_IA_MANUEL; else process.env.TEUFY_IA_MANUEL = avant.m;
+    if (avant.b === undefined) delete process.env.TEUFY_BUDGET_FICHIER; else process.env.TEUFY_BUDGET_FICHIER = avant.b;
+  }
+});
