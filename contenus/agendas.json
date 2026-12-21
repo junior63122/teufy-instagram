@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-20T10:58:32.269Z",
+ "maj": "2026-12-21T07:19:01.561Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 11
+   "evenements": 13
   },
   {
    "source": "openagenda",
@@ -11,11 +11,31 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 4,
+  "occitanie": 6,
   "cote": 1,
   "france": 6
  },
  "evenements": [
+  {
+   "source": "datatourisme",
+   "name": "Menu du réveillon au restaurant Chez Suzanne",
+   "start": "2026-12-31T18:00:00.000Z",
+   "end": "2027-01-01T18:00:00.000Z",
+   "venue": "",
+   "city": "Cahors",
+   "address": "32 Avenue André Breton, 46000, Cahors",
+   "lat": 44.44567,
+   "lng": 1.4332,
+   "url": "",
+   "image": "https://cdt46.media.tourinsoft.eu/upload/b37dcf46-da26-4394-adf2-81d41651991c.jpg",
+   "price": 130,
+   "tags": [
+    "SocialEvent",
+    "TraditionalCelebration"
+   ],
+   "description": "<p>Menu gastronomique de fête proposé par le restaurant Chez Suzanne, composé de plusieurs plats raffinés spécialement imaginés pour célébrer la soirée de la Saint Sylvestre et le nouvel an.</p>",
+   "popularite": null
+  },
   {
    "source": "datatourisme",
    "name": "LE KALINKA FÊTE 2027",
@@ -57,6 +77,25 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "GRAFF TOUR",
+   "start": "2027-02-15T09:00:00.000Z",
+   "end": "2027-02-15T11:30:00.000Z",
+   "venue": "Place Arnaud Bernard",
+   "city": "Toulouse",
+   "address": "PLACE ARNAUD BERNARD - DEVANT LA PHARMACIE DU PALAIS DES SPORTS, 31000, Toulouse",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.toulouse-tourisme.com/agenda/graff-tour/#reservation",
+   "image": "https://cdt31.media.tourinsoft.eu/upload/Graff-Les-Amidonnieres-----Remi-Deligeon---Agence-d-Attractivite-Toulouse-copie-2.jpg",
+   "price": 15,
+   "tags": [
+    "CulturalEvent"
+   ],
+   "description": "Le graff s’est fait une vraie place sur nos murs. Découvrez ses origines et ses codes, les artistes qui ont marqué Toulouse depuis les années 1990 et, bien sûr, les œuvres encore visibles dans nos rues, comme celles réalisées pendant le festival du Latino Graff ou le festival Rose Béton.",
    "popularite": null
   },
   {
@@ -165,23 +204,6 @@
   },
   {
    "source": "datatourisme",
-   "name": "Événement Exceptionnel de Noël Chez Bistro Wu",
-   "start": "2026-12-20T18:00:00.000Z",
-   "end": "2026-12-20T22:30:00.000Z",
-   "venue": "Bistro Wu",
-   "city": "Aix-en-Provence",
-   "address": "15 rue Boulegon, 13100, Aix-en-Provence",
-   "lat": 43.530937,
-   "lng": 5.449753,
-   "url": "http://www.bistrowu.com/",
-   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/10/96/43868170.jpg",
-   "price": 100,
-   "tags": [],
-   "description": "Bistro WU a le plaisir d’accueillir Chef Zhao Yao, révélé par l’émission culinaire chinoise Chef of China (« 一饭封神 ») et ancien sous-chef du restaurant Maison Ariber, pour deux soirées gastronomiques exceptionnelles.",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
    "name": "Bal Electro Trad",
    "start": "2027-01-27T19:30:00.000Z",
    "end": "2027-01-27T23:30:00.000Z",
@@ -192,16 +214,33 @@
    "lng": 5.445906,
    "url": "https://aixbaleti.wixsite.com/aixbaleti",
    "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/171/50/43922091.jpg",
-   "price": null,
+   "price": 12,
    "tags": [],
    "description": "Bal Electro-Trad organisé par Aix Balèti gratuit pour le monde étudiant, afin de faire découvrir les musiques et les danses trad au plus grand nombre au cœur du campus universitaire.",
    "popularite": null
   },
   {
    "source": "datatourisme",
+   "name": "Dîner concert de la Saint-Sylvestre",
+   "start": "2026-12-31T18:30:00.000Z",
+   "end": "2027-01-01T00:30:00.000Z",
+   "venue": "Latté",
+   "city": "Marseille 2e Arrondissement",
+   "address": "16 Rue De l'Evêché, 13002, Marseille 2e Arrondissement",
+   "lat": 43.298176,
+   "lng": 5.365987,
+   "url": "",
+   "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/43/24/43980843.jpg",
+   "price": 15,
+   "tags": [],
+   "description": "Et si vous terminiez l'année autour d'une belle table avant de la commencer sur la piste de danse ?",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
    "name": "Soirée repas - Plat de résistance au 3C",
-   "start": "2026-12-20T19:00:00.000Z",
-   "end": "2026-12-20T22:00:00.000Z",
+   "start": "2026-12-21T19:00:00.000Z",
+   "end": "2026-12-21T22:00:00.000Z",
    "venue": "Le 3C - Café Culturel Citoyen",
    "city": "Aix-en-Provence",
    "address": "23 Boulevard Carnot, 13100, Aix-en-Provence",

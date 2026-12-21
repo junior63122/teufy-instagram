@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-20T10:57:08.955Z",
+   "teste_le": "2026-12-21T07:16:52.846Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2862,19 +2862,25 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 3,
-   "teste_le": "2026-12-17T11:44:46.994Z",
-   "soirees": 0,
-   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (4 page(s) lue(s)))",
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
-    "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
+    "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
-   "statut": "a_retester",
-   "exemples": [],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Oria",
+     "debut": "2027-03-20T20:00:00.000Z",
+     "lieu": "Stockfish, Nice"
+    }
+   ],
    "soirees_publiees": 0,
-   "activee_le": "2026-12-12"
+   "activee_le": "2026-12-21"
   },
   {
    "url": "https://www.ville-grasse.fr/actualites/noel-a-grasse",
@@ -2910,19 +2916,25 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 3,
-   "teste_le": "2026-12-17T11:44:46.994Z",
-   "soirees": 0,
-   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (4 page(s) lue(s)))",
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
-    "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
     "https://www.sortir06.fr/agenda/par-mois/samedi-23-janvier-2027-carmen-2/",
-    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/"
+    "https://www.sortir06.fr/agenda/par-mois/du-12-au-17-fevrier-2027-canneseries/",
+    "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/"
    ],
-   "statut": "a_retester",
-   "exemples": [],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Oria",
+     "debut": "2027-03-20T20:00:00.000Z",
+     "lieu": "Stockfish, Nice"
+    }
+   ],
    "soirees_publiees": 0,
-   "activee_le": "2026-12-12"
+   "activee_le": "2026-12-21"
   },
   {
    "url": "https://www.tradingview.com/news/afp:bfc78c4974053:0?mobileapp_new=true",
@@ -3002,10 +3014,10 @@
     "poste": "Développeur sources"
    },
    "vides": 3,
-   "teste_le": "2026-12-17T11:44:46.994Z",
+   "teste_le": "2026-12-21T07:16:52.846Z",
    "soirees": 0,
-   "raison": "3 passages de suite sans soirée (aucune soirée future dans notre zone (1 page(s) lue(s)))",
-   "statut": "a_retester",
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0,
    "activee_le": "2026-12-12",
@@ -3674,7 +3686,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-17T11:44:46.994Z",
+   "teste_le": "2026-12-21T07:16:52.846Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4527,9 +4539,9 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-20T10:57:08.955Z",
-   "soirees": 15,
-   "raison": "15 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 16,
+   "raison": "16 soirée(s) future(s) dans la zone",
    "pages": [
     "https://www.le-mensuel.com/agenda/",
     "https://www.le-mensuel.com/agenda/nice/"
@@ -4562,7 +4574,7 @@
      "lieu": "Hyères, Hyères"
     }
    ],
-   "soirees_publiees": 0,
+   "soirees_publiees": 6,
    "activee_le": "2026-12-20"
   },
   {
@@ -4784,6 +4796,425 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.myeventstickets.com/",
+   "nom": "myeventstickets.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Nawell Madani",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.myeventstickets.com/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.radio-menton.fr/news",
+   "nom": "Actualités - Radio Menton : Actualités de Menton, Monaco et de la Riviéra",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.radio-menton.fr/news",
+    "https://www.radio-menton.fr/agenda",
+    "https://www.radio-menton.fr/agenda/menton-le-traditionnel-bain-du-nouvel-an-revient-aux-sablettes-le-3-janvier-2027-33"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://concerts.paris/",
+   "nom": "concerts.paris",
+   "type": "billetterie-citee",
+   "vu_dans": "Crossover Club - Fakear @ Frigo 16",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://concerts.paris/",
+    "https://concerts.paris/events/tour-sdm",
+    "https://concerts.paris/events/tour-sch"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://06.agendaculturel.fr/festival/festival-de-musique-de-menton.html",
+   "nom": "Festival de Musique de Menton 2027 programme et billetterie",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.ville-saintraphael.fr/",
+   "nom": "ville-saintraphael.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 418)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.hotellouvia.com/menton-en-hiver",
+   "nom": "Menton en hiver : que faire à Noël et en janvier 2027",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.hotellouvia.com/menton-en-hiver"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://openagenda.com/",
+   "nom": "openagenda.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Electric Pyramid en Concert",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://openagenda.com/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://radio-menton.fr/news/que-faire-a-menton-ce-week-end-des-12-et-13-decembre-2026-concerts-parades-de-noel-et-rendez-vous-culturels-145",
+   "nom": "Que faire à Menton ce week-end des 12 et 13 décembre 2026 ? Concerts, parades de",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://radio-menton.fr/news/que-faire-a-menton-ce-week-end-des-12-et-13-decembre-2026-concerts-parades-de-noel-et-rendez-vous-culturels-145",
+    "https://radio-menton.fr/agenda",
+    "https://radio-menton.fr/agenda/menton-le-traditionnel-bain-du-nouvel-an-revient-aux-sablettes-le-3-janvier-2027-33"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.mairie.mc/",
+   "nom": "mairie.mc",
+   "type": "billetterie-citee",
+   "vu_dans": "Réveillon du Nouvel An au Village de Noël",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.mairie.mc/",
+    "https://mairie.mc/evenements",
+    "https://www.mairie.mc/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.noel-menton.fr/agenda.php?page=programme-par-date&date=2026-12-12",
+   "nom": "Programme du samedi 12 décembre 2026 - Noël à Menton",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.noel-menton.fr/agenda.php?page=programme-par-date&date=2026-12-12"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.menton.fr/festival-menton-du-rire.html",
+   "nom": "Festival Menton du Rire - @villedementon",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.menton.fr/festival-menton-du-rire.html"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://radio-menton.fr/news/que-faire-a-menton-les-19-et-20-decembre-2026-le-programme-du-dernier-week-end-avant-noel-150",
+   "nom": "Que faire à Menton les 19 et 20 décembre 2026 ? Le programme du dernier week-end",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://radio-menton.fr/news/que-faire-a-menton-les-19-et-20-decembre-2026-le-programme-du-dernier-week-end-avant-noel-150",
+    "https://radio-menton.fr/agenda",
+    "https://radio-menton.fr/agenda/menton-le-traditionnel-bain-du-nouvel-an-revient-aux-sablettes-le-3-janvier-2027-33"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://06.agendaculturel.fr/festival/spectacles-de-noel-menton.html",
+   "nom": "Spectacles de Noël 2026 à Menton : le programme",
+   "type": "recherche-web",
+   "requete": "agenda soirées Menton décembre 2026",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.nicematin.com/loisirs/a-menton-l-ete-sera-tres-festif-entre-mer-et-emotions-et-on-vous-donne-tous-les-details-de-la-programmation-10686553",
+   "nom": "À Menton, l’été sera très festif « entre mer et émotions » et on vous donne tous",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.nicematin.com/loisirs/a-menton-l-ete-sera-tres-festif-entre-mer-et-emotions-et-on-vous-donne-tous-les-details-de-la-programmation-10686553"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.menton.fr/nuits-du-soleil.html",
+   "nom": "Nuits du Soleil - @villedementon",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.menton.fr/nuits-du-soleil.html"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/menton/dj",
+   "nom": "DJ Menton (06500, Alpes-Maritimes): Animation DJ Événements Menton",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/menton/dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://linkaband.com/l/dj/menton",
+   "nom": "DJ à Menton (06500, Alpes Maritimes) top 10 sur mesure",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://linkaband.com/l/dj/menton"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/menton",
+   "nom": "Groupes de musique & DJs Menton (06500, Alpes-Maritimes)",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/menton"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.1001salles.com/dj-animation-musicale-3-menton-v.html",
+   "nom": "DJ et Groupes de musique à Menton (06500) - 1001 Salles PRO",
+   "type": "recherche-web",
+   "requete": "programmation club Menton DJ",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T07:16:52.846Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.1001salles.com/dj-animation-musicale-3-menton-v.html"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -4975,16 +5406,25 @@
    "rejetees": 12,
    "a_retester": 0,
    "soirees_en_plus": 27
+  },
+  {
+   "le": "2026-12-21T07:16:52.846Z",
+   "testes": 25,
+   "nouvelles": 19,
+   "activees": 2,
+   "rejetees": 19,
+   "a_retester": 2,
+   "soirees_en_plus": 30
   }
  ],
- "tour": 216,
+ "tour": 235,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-20T10:57:08.955Z",
+ "maj": "2026-12-21T07:16:52.846Z",
  "resume": {
-  "actives": 2,
-  "rejetees": 205,
-  "a_retester": 9,
-  "candidats_restants": 0,
+  "actives": 4,
+  "rejetees": 224,
+  "a_retester": 7,
+  "candidats_restants": 2,
   "ingenieurs": [
    "Clara Delorme",
    "Hugo Mercadier",
