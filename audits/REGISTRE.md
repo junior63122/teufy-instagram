@@ -2,7 +2,7 @@
 
 > Tenu par la veille hebdomadaire (`outils/PROMPT-VEILLE-HEBDO.md`). Jamais de valeur de secret ici : seulement leur nom
 > et leur emplacement. « Vérifié le » = date du dernier contrôle réel ; « non vérifié » si le contrôle n'a pas pu être fait.
-> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48) et le 14/12/2026 (contrôle complet, section 3).
+> Créé le 20/11/2026. Mis à jour le 23/11/2026 (veille hebdomadaire S48), le 14/12/2026 (contrôle complet, section 3) et le 21/12/2026 (contrôle complet).
 
 ## 1. Site teufyparty.com
 
@@ -29,7 +29,7 @@
 | Lieux (images, carte, transports) | `teufy-site.yml` | 4 h 37, 12 h 37, 16 h 37 UTC | photos, carte, OpenStreetMap | aucune | 20/11/2026 | SUCCESS_VERIFIED (passage complet de 15 h 27, enregistré) |
 | Veille technique | `teufy-veille-technique.yml` | 5 h 17 UTC | versions, modèles, billetteries, infos manquantes | aucune (liste des modèles seulement) | 23/11/2026 | SUCCESS_VERIFIED le 23/11 à 8 h 41 (relancé par la veille) après un échec à 7 h 11 (fichier absent, corrigé) ; Drive, agendas, visites, sauvegarde du jour |
 | Mise en ligne | `teufy-pages.yml` | après les robots | GitHub Pages | aucune | 23/11/2026 | SUCCESS_VERIFIED (58 mises en ligne réussies sur 58 en 20 h) |
-| Contrôle qualité du site | `teufy-qualite.yml` | à la main / à chaque modification | Playwright 3 navigateurs | aucune | non vérifié cette semaine | UNKNOWN |
+| Contrôle qualité du site | `teufy-qualite.yml` | à la main / à chaque modification | Playwright 3 navigateurs | aucune | 21/12/2026 | voir `audits/2026-12-21.md` (CI du commit de fusion) |
 | Prospection | `teufy-prospection.yml` | 8 h 20 UTC du lundi au vendredi | partenaires | Groq | non vérifié | UNKNOWN |
 | Paiements | `teufy-paiements.yml` | toutes les heures | suivi des paiements | Groq | 23/11/2026 | SUCCESS_VERIFIED (3 passages réussis sur 3 en 20 h) |
 | Studio, test IA | `teufy-studio.yml`, `teufy-test-ia.yml` | à la main | décors, essais | selon exception | — | — |
@@ -98,3 +98,14 @@ Rapport : `audits/parties-2026-12-21-veille.md`.
   sont maintenant vérifiés par `tests/outils-syntaxe.test.mjs`.
 - API Instagram : v26.0 utilisée, v27.0 sortie ; repli v21.0 valable jusqu'au 21/01/2027. Node 22 utilisé (LTS 26).
 - Jeton Instagram, permissions Meta, double authentification : toujours UNKNOWN (pas d'accès).
+
+## Contrôle complet du 21/12/2026 (4 parties fusionnées, interrompu puis repris le jour même)
+
+Rapport : `audits/2026-12-21.md` (parties : `audits/parties-2026-12-21-{veille,audit,parcours,donnees}.md`). Version **2.11.02**.
+- Après fusion sur `main` : `npm test` 1 444 tests, 0 échec ; reconstruction sans IA, liens (644 146, 0 cassé), SEO, contrôle des
+  données, données piégées, tester-site, robustesse et sécurité : SUCCESS_VERIFIED en local.
+- 10 000 parcours **simulés** joués sur 10 000 (pas des humains) : 9 833 aboutis.
+- Corrigé à la fusion : le nom du club (mot présent dans le nom de deux autres soirées du lieu) n'est plus pris pour une autre soirée
+  (`texteAutreSoiree`).
+- Contrôle complet désormais **un lundi sur deux** (directeur, 21/12/2026) : prochains le 04/01 et le 18/01/2027.
+- Toujours UNKNOWN : jeton Instagram, permissions Meta, double authentification, Search Console ; Lighthouse BLOCKED.

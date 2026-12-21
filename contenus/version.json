@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.11.02",
+   "date": "2026-12-21",
+   "titre": "Contrôle du 21 décembre",
+   "public": [
+    "Les pages sans soirée annoncée n'affichent plus « 0 soirée à venir », le panneau du week-end n'est jamais vide et deux soirées du Nouvel An mélangées à tort sont de nouveau séparées.",
+    "Les spectacles qui ne sont pas des soirées (théâtre, humour) sont désormais écartés de l'agenda, et l'icône du site s'affiche partout."
+   ],
+   "notes": "Contrôle complet du lundi 21/12/2026 (interrompu puis repris le jour même), 4 parties fusionnées : veille (revue-visuelle.cjs réparé, sélection vide non indexée, entrée « quoi » du workflow Instagram passée par env), données (memeSoiree : salle comparée au lieu entier, Prohibition Edition / The Other Side séparées, panneau week-end jamais vide, « prix non communiqué » dans les carrousels sans billetterie, cible 18-25 ans), audit (favicon.ico, dimensions des photos d'artistes, descriptions Presse/Contact et actus), parcours (faux défauts de tester-clients, villes rangées par nombre de soirées, hashtags de style absents retirés, prix promis par le titre contrôlé dans controlePost, sorties non festives des nouvelles sources écartées). Fusion : texteAutreSoiree ne prend plus le nom du club (mot présent dans le nom de deux autres soirées du lieu) pour une autre soirée (BLOCK au Naho) ; deux programmes vérifiés à l'œil ajoutés à panel17. Rapport : audits/2026-12-21.md."
+  },
+  {
    "numero": "2.11.01",
    "date": "2026-12-20",
    "titre": "Agenda complet",
