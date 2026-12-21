@@ -1104,6 +1104,18 @@
    },
    "applique_le": "2026-12-20",
    "application": "Le prix affiché reste celui de la billetterie, frais compris (posts, légendes, cartes du site) ; le prix « sur place » plus bas écrit par l'organisateur est relevé à part (prix_sur_place) et n'est écrit que sur la fiche de la soirée, à côté du prix : « X € sur place (selon l'organisateur) », traduit dans les 6 langues. Prix inconnu : il reste inconnu. Phrase « X € sur place » retirée de l'accroche des posts. Tests : tests/prix-sur-place.test.mjs."
+  },
+  {
+   "id": "selection-etudiante-vide",
+   "posee_le": "2026-12-21",
+   "par": "Claude (veille hebdomadaire du 21/12)",
+   "question": "La page « Soirées étudiantes » reste-t-elle dans le menu « Sortir » quand elle n'a aucune soirée à venir ?",
+   "contexte": "Le 21/12, /soirees-etudiantes/ a 0 soirée à venir (pause des vacances). Correction technique faite : plus de « 0 soirée à venir » affiché, page non indexée et hors du plan du site tant qu'elle est vide. Elle reste dans le menu et affiche « Aucune soirée annoncée pour l'instant ».",
+   "options": [
+    "La garder dans le menu, avec son message « Aucune soirée annoncée pour l'instant »",
+    "La retirer du menu tant qu'elle est vide (elle revient dès qu'une soirée étudiante est annoncée)",
+    "La garder dans le menu et montrer à la place les soirées à 10 € ou moins (« petits prix »)"
+   ]
   }
  ]
 }

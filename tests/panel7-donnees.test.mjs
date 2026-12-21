@@ -51,7 +51,10 @@ test('panel7 2 : les phrases anglaises sont retirées des fiches françaises, ja
   assert.ok(phraseAnglaise('A Christmas night in person for students and beginners.'));
   for (const p of ['Full night de minuit à 5h, immersion industrielle.', 'Les DJs résidents de La compil revisitent les plus gros hymnes des années 90 et 2000, de Britney Spears à Rihanna en passant par les Black Eyed Peas.', 'Neon Experience invite Ben Carter au Dix-Huit pour un set afro house et tech house.', 'Brodinski et le Lariate Club fusionnent techno sombre et trap au Frigo 16.'])
     assert.ok(!phraseAnglaise(p), p);
-  const glow = lire('evenements-occitanie.json').evenements.find((e) => /The Glow/.test(e.name));
+  // Veille du 21/12 : la fiche (soirée du 18/12) sort des données à la collecte suivante ; le test garde sa copie, sans
+  // dépendre des données du jour (il cassait dès que la soirée était passée).
+  const glow = lire('evenements-occitanie.json').evenements.find((e) => /The Glow/.test(e.name))
+    || { name: 'The Glow presents a Christmas night/ La Lueur présente une soirée de Noël', description: 'A Christmas night in person for students and beginners.', start: '2026-12-18T18:00:00.000Z', city: 'Montpellier', venue: 'Kyriad Montpellier Centre-Antigone' };
   assert.equal(verifierFiche(glow).description, '');
   const x = sansAnglais({ accroche: "No‑stop DJ night techno/house, 24h à L'Antre.", description: 'L’Antre propose une nuit ininterrompue pour accueillir 2027.' });
   assert.equal(x.accroche, '');

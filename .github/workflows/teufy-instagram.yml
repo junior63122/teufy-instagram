@@ -166,8 +166,10 @@ jobs:
 
       - name: Quelle publication ?
         id: choix
+        env:
+          QUOI_ENTREE: ${{ inputs.quoi || 'auto' }} # entrée passée par l'environnement, jamais collée dans la commande
         run: |
-          QUOI="${{ inputs.quoi || 'auto' }}"
+          QUOI="$QUOI_ENTREE"
           QUOI="${QUOI%% *}"
           if [ "$QUOI" = "collecter" ]; then echo "rien=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ "$QUOI" = "site" ]; then echo "rien=true" >> "$GITHUB_OUTPUT"; exit 0; fi
