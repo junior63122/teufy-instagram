@@ -1,10 +1,770 @@
 {
-  "maj": "2026-12-20T10:14:02.371Z",
-  "du": "2026-12-20",
-  "au": "2027-02-03",
-  "nb_bruts": 164,
+  "maj": "2026-12-21T10:14:16.789Z",
+  "du": "2026-12-21",
+  "au": "2027-02-04",
+  "nb_bruts": 16,
   "recherches_abouties": "24/24",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Eventbrite",
+      "name": "Nice New Year's Eve 2026-2027 – Guaranteed VIP Club Entry & 5 Free Shots",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "La Chapa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
+      "price": 200,
+      "tags": [
+        "house",
+        "techno",
+        "electro",
+        "House",
+        "Hip‑hop",
+        "Electro",
+        "dance",
+        "pop",
+        "hip-hop",
+        "Open Format",
+        "Électro",
+        "Hip-Hop",
+        "Club",
+        "New Year",
+        "club",
+        "Clubbing",
+        "Reggaeton",
+        "EDM",
+        "Hip-hop"
+      ],
+      "description": "Pour le réveillon du Nouvel An 2026-2027, prépare-toi à une tournée nocturne réunissant plus de 120 teufeurs internationaux. Au programme : plusieurs clubs partenaires, 5 shots offerts et une entrée VIP garantie dans un club niçois. Le point de rendez-vous est fixé à La Chapa sur le Quai des États-Unis dès 21h. Ambiance house, techno et électro pour fêter le passage à la nouvelle année jusqu'au bout de la nuit.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 1,
+      "buzz_raison": "Réveillon du Nouvel An sold out des semaines à l'avance et public international.",
+      "accroche": "Passe le réveillon à Nice avec un pub crawl international et une entrée club VIP garantie.",
+      "instagram": [
+        "nice_new_years",
+        "lachapanice",
+        "eventbrite"
+      ],
+      "offres": [
+        {
+          "plateforme": "eventbrite.fr",
+          "url": "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678",
+          "prix": 38
+        }
+      ],
+      "sources_sites": [
+        "eventbrite.fr",
+        "AllEvents",
+        "instagram.com",
+        "Eventbrite Nice",
+        "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "via_veille": true,
+      "lien_verifie": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
+      "styles_web": true,
+      "images_autres": [
+        "https://cdn-az.allevents.in/events6/banners/1d1f55d1a2adcdee487fb9782ea9b27f394b61c4544d32edd1c707047ca99aa3-rimg-w1200-h800-dc181818-gmir.jpg?v=1793821549"
+      ],
+      "offres_verifiees": [
+        "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678"
+      ],
+      "url_verifiee": "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678"
+    },
+    {
+      "source": "web",
+      "source_site": "Eventbrite",
+      "name": "New Year’s Eve Pub Crawl – 4 Bars, 5 Free Shots & VIP Club",
+      "start": "2026-12-31T19:30:00.000Z",
+      "venue": "Paddy’s Pub",
+      "city": "Saint-Laurent-du-Var",
+      "address": "",
+      "url": "",
+      "image": "https://cdn-az.allevents.in/events2/banners/eb0b07fa5c5325ed57ec2e1b1f07a9c32d8de3d7ccff57a8ecb30be4bd8c9d52-rimg-w1200-h800-dc181818-gmir.jpg?v=1797059773",
+      "price": 30,
+      "tags": [
+        "pop",
+        "dance",
+        "club hits",
+        "Open format",
+        "Electro",
+        "Hip-hop",
+        "Pop party",
+        "Clubbing"
+      ],
+      "description": "Pour passer le cap de la nouvelle année sans prise de tête, rejoins la tournée des bars du Vieux-Nice. Le programme comprend 4 bars animés, 5 shots offerts, des jeux pour briser la glace et surtout une entrée VIP coupe-file assurée au 305 Vice Club pour finir jusqu'à 05h00. Départ donné à 20h30 au Paddy's Pub. Ambiance internationale et survoltée garantie avec de jeunes fêtards du monde entier.",
+      "public_cible": 0.95,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "Soirée festive du Nouvel An avec accès bar crawl et club.",
+      "accroche": "Fête le Nouvel An avec une tournée de 4 bars, 5 shots offerts et une entrée club VIP.",
+      "instagram": [
+        "new_years_pub_crawl_slv",
+        "paddys_slv",
+        "nicepubcrawl"
+      ],
+      "styles_web": true,
+      "offres": [],
+      "sources_sites": [
+        "Eventbrite",
+        "AllEvents"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "ticketmaster.fr",
+      "name": "ONE NIGHT OF QUEEN – THE WEMBLEY SHOW",
+      "start": "2027-01-08T19:30:00.000Z",
+      "venue": "Zénith de Toulon",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/one-night-of-queen-billet/idmanif/657591",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565759/mediaflows/legacy%20import%20folder/n_one-night-of-queen.jpg",
+      "price": 24.5,
+      "tags": [
+        "rock",
+        "pop rock",
+        "glam rock",
+        "classic rock",
+        "stadium rock"
+      ],
+      "description": "Prépare-toi à chanter sur Bohemian Rhapsody et We Will Rock You au Zénith de Toulon. Sur scène, Gary Mullen and The Works ressuscitent le concert historique de Wembley 1986 avec une scénographie grandiose et une ambiance digne des plus grands stades rock. Le show commence à 20h30 en configuration assise numérotée. Les places démarrent dès 24,50 euros en billetterie officielle.",
+      "public_cible": 0.55,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Plus grand tribute mondial de Queen en tournée des grandes salles.",
+      "accroche": "Revis en direct l'énergie du concert mythique de Queen à Wembley !",
+      "instagram": [
+        "richardwalterproductions",
+        "zenithdetoulon",
+        "palaisnikaia"
+      ],
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/one-night-of-queen-billet/idmanif/657591",
+          "prix": 24.5
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://zenith-toulon.com",
+      "styles_web": true,
+      "sources_sites": [
+        "ticketmaster.fr",
+        "Ticketmaster / Zénith de Toulon"
+      ],
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/one-night-of-queen-billet/idmanif/657591",
+      "offres_verifiees": [
+        "https://www.ticketmaster.fr/fr/manifestation/one-night-of-queen-billet/idmanif/657591"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "ticketmaster.fr",
+      "name": "SUZANE – MILLENIUM TOUR",
+      "start": "2027-01-17T18:00:00.000Z",
+      "venue": "Palais des Festivals – Grand Auditorium Louis Lumière",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/suzane-billet/idmanif/679010",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565842/mediaflows/legacy%20import%20folder/n_suzane_720x405.jpg",
+      "price": 29.2,
+      "tags": [
+        "électro",
+        "synth-pop",
+        "chanson française"
+      ],
+      "description": "Suzane débarque à Cannes avec son Millenium Tour pour un concert explosif d'une heure et quart. Récompensée aux Victoires de la Musique, l'artiste combine sonorités électro affûtées, chorégraphies physiques et textes forts sur notre génération. Le rendez-vous est fixé à 19h00 dans le cadre prestigieux du Grand Auditorium du Palais des Festivals. Les moins de 26 ans profitent d'un tarif préférentiel à partir de 29,20 euros.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.75,
+      "buzz_raison": "Artiste électro-pop incontournable adorée des 18-30 ans, réduction jeune disponible.",
+      "accroche": "Beats percutants et textes engagés avec Suzane en live sur la Croisette.",
+      "instagram": [
+        "palaisdesfestivals",
+        "suzanemusique"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/suzane-billet/idmanif/679010",
+          "prix": 29.2
+        },
+        {
+          "plateforme": "palaisdesfestivals.com",
+          "url": "https://www.palaisdesfestivals.com/offres/suzane-cannes-fr-6398153/",
+          "prix": 27
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/suzane-palais-des-festivals-des-congres-cannes-19951491/",
+          "prix": 29.2
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/suzane-billet/idmanif/679010",
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/suzane-billet/idmanif/679010",
+      "offres_verifiees": [
+        "https://www.palaisdesfestivals.com/offres/suzane-cannes-fr-6398153/",
+        "https://www.fnacspectacles.com/event/suzane-palais-des-festivals-des-congres-cannes-19951491/"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "ticketmaster.fr",
+      "name": "ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)",
+      "start": "2027-01-19T19:00:00.000Z",
+      "venue": "Palais des Festivals – Grand Auditorium Louis Lumière",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182",
+      "image": "https://assets.tmassets.fr/image/upload/v1792484962/mediaflows/event%20image%20final/a_676182.jpg",
+      "price": 40,
+      "tags": [
+        "pop",
+        "électro-pop",
+        "french pop"
+      ],
+      "description": "Dans le cadre du festival MIDEM Live Cannes, l'icône pop Étienne Daho célèbre les anniversaires de Pop Satori et d'Eden. Il interprète ses classiques comme Duel au soleil et Épaule Tattoo aux côtés des 44 musiciens de l'Orchestre national de Cannes, fusionnant arrangements symphoniques et beats électroniques. Coup d'envoi à 20h00 au Palais des Festivals. Les premières places sont à 40 euros et le Carré Or affiche déjà complet.",
+      "public_cible": 0.65,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Concert exclusif au MIDEM avec 44 musiciens, carré or déjà sold out.",
+      "accroche": "Étienne Daho revisite ses chefs-d'œuvre pop et électro en version symphonique.",
+      "instagram": [
+        "midem.official",
+        "palaisdesfestivals",
+        "etienne.daho"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182",
+          "prix": 40
+        },
+        {
+          "plateforme": "francebillet.com",
+          "url": "https://www.francebillet.com/event/etienne-daho-joue-pop-satori-et-eden-symphonique-palais-des-festivals-des-congres-cannes-19830704/",
+          "prix": 40
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182",
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182",
+      "offres_verifiees": [
+        "https://www.francebillet.com/event/etienne-daho-joue-pop-satori-et-eden-symphonique-palais-des-festivals-des-congres-cannes-19830704/"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "ticketmaster.fr",
+      "name": "ELECTRIC PYRAMID",
+      "start": "2027-01-23T19:00:00.000Z",
+      "venue": "Le Live Toulon",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/677603",
+      "image": "https://assets.tmassets.fr/image/upload/v1792419392/mediaflows/event%20image%20final/n_electric-pyramid_1066x600.jpg",
+      "price": 20,
+      "tags": [
+        "rock",
+        "indie rock",
+        "Rock",
+        "Indie Rock"
+      ],
+      "description": "Le quintet anglais Electric Pyramid débarque en tournée club au Live Toulon. Repérés en ouverture de ZZ Top et Richard Ashcroft, les Londoniens viennent défendre leur album Lion et de nouveaux morceaux énergiques portés par le chanteur Ol Beach. Ambiance rock 70s survoltée en format intimiste, placement 100% debout dans la fosse. Le concert démarre à 20h00 pour un tarif accessible à 20 euros.",
+      "public_cible": 0.65,
+      "confiance": 0.95,
+      "buzz": 0.55,
+      "buzz_raison": "Groupe rock montant en tournée club avec fosse debout à prix doux.",
+      "accroche": "Ambiance fosse club et gros riffs rock avec la révélation Electric Pyramid.",
+      "instagram": [
+        "gerarddrouotproductions",
+        "zenithdetoulon",
+        "electricpyramid"
+      ],
+      "offres": [
+        {
+          "plateforme": "zenith-toulon.com",
+          "url": "https://zenith-toulon.com/evenement/electric-pyramid/",
+          "prix": 20
+        },
+        {
+          "plateforme": "openagenda.com",
+          "url": "https://openagenda.com/events/electric-pyramid-toulon",
+          "prix": null
+        },
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/677603",
+          "prix": 20
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/electric-pyramid-le-live-toulon-toulon-19786453/",
+          "prix": 20
+        }
+      ],
+      "sources_sites": [
+        "Zénith de Toulon / Ticketmaster",
+        "OpenAgenda"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/677603",
+      "lien_verifie": "https://zenith-toulon.com/evenement/electric-pyramid/",
+      "offres_verifiees": [
+        "https://openagenda.com/events/electric-pyramid-toulon",
+        "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/677603",
+        "https://www.fnacspectacles.com/event/electric-pyramid-le-live-toulon-toulon-19786453/"
+      ],
+      "images_autres": [
+        "https://assets.tmassets.fr/image/upload/v1792404001/mediaflows/event%20image%20final/n_electric-pyramid.jpg"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "ticketmaster.fr",
+      "name": "SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO PULSE »)",
+      "start": "2027-01-31T17:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268",
+      "image": "https://assets.tmassets.fr/image/upload/v1781565826/mediaflows/legacy%20import%20folder/n_so-floyd-the-pink-floyd-show.jpg",
+      "price": 29.5,
+      "tags": [
+        "rock",
+        "rock progressif",
+        "psychedelic rock"
+      ],
+      "description": "Vivez l'expérience So Floyd au Palais Nikaïa avec un spectacle son et lumière monumental retraçant les époques phares du groupe britannique. D'Echoes à Comfortably Numb en passant par Money, le live enchaîne les morceaux cultes soutenus par un écran géant circulaire et des jeux de laser intenses. Début du show à 18h00 en configuration assise numérotée. Billets disponibles dès 29,50 euros.",
+      "public_cible": 0.5,
+      "confiance": 0.95,
+      "buzz": 0.6,
+      "buzz_raison": "Production visuelle immersive d'envergure avec lasers et écran arène.",
+      "accroche": "Plonge dans l'univers de Pink Floyd avec un show laser et visuel immersif.",
+      "instagram": [
+        "richardwalterproductions",
+        "palaisnikaia"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268",
+          "prix": 29.5
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/so-floyd-the-pink-floyd-tribute-palais-nikaia-nice-19607514/",
+          "prix": 29.5
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268",
+      "lien_verifie": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268",
+      "offres_verifiees": [
+        "https://www.fnacspectacles.com/event/so-floyd-the-pink-floyd-tribute-palais-nikaia-nice-19607514/"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun.live",
+      "name": "Caribbean Royal 2027",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Boka Club",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://shotgun.live/events/caribbean-royal-2027",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
+      "price": 15,
+      "tags": [
+        "Afrobeat",
+        "Dancehall",
+        "Shatta",
+        "Zouk",
+        "Kompa",
+        "Amapiano",
+        "Hip-Hop",
+        "R&B",
+        "house",
+        "techno",
+        "afro",
+        "electro",
+        "party",
+        "hip-hop"
+      ],
+      "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Soirée de réveillon avec concerts live et 4 DJs sur un format afro-caribéen très attendu.",
+      "accroche": "Réveillon chic afro-caribéen avec showcases zouk live et 4 DJs jusqu'au matin.",
+      "instagram": [
+        "soweto_lesprit",
+        "privilux",
+        "_boka_officiel_"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/caribbean-royal-2027",
+          "prix": 15
+        },
+        {
+          "plateforme": "shotgun.co",
+          "url": "https://shotgun.co/boka-club/caribbean-royal-2027",
+          "prix": 15
+        },
+        {
+          "plateforme": "evous.fr",
+          "url": "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html",
+          "prix": 15
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun",
+        "Instagram - sowetolesprit",
+        "evous.fr"
+      ],
+      "via_veille": true,
+      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.co/boka-club/caribbean-royal-2027",
+        "https://shotgun.live/events/caribbean-royal-2027",
+        "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html"
+      ],
+      "styles_web": true,
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938120087_17984775639134913_7555981565779174242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK0pCefRCiIQ7kNvwFWzGZz&_nc_oc=AdpfAnfWq9A_Fq5i3U_SfZvodNBej3Uud6X_V06Fc-IBIx9u_m_0l4TVwjXIA_mgQpk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1QUemNqYuS10pBzC2Mw2YQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXS5x_V-QKEI9dMrdQq8ZxkRn79ZuYv7nxKyvk0LbRzXQ&oe=6B1232A3"
+      ],
+      "url_verifiee": "https://shotgun.live/events/caribbean-royal-2027"
+    },
+    {
+      "source": "web",
+      "source_site": "montecarlosbm.com",
+      "name": "Le Jimmy'z Monte-Carlo fête le Nouvel An !",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Jimmy'z Monte-Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
+      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/A7407671.jpg.webp",
+      "price": 55,
+      "tags": [
+        "disco",
+        "house",
+        "nu-disco",
+        "dance",
+        "electro",
+        "Disco House",
+        "Afro House",
+        "Classic House",
+        "House",
+        "Disco",
+        "French Touch"
+      ],
+      "description": "Pour basculer en 2027, le Jimmy'z Monte-Carlo s'associe au collectif house TANTRÜM pour une nuit clubbing d'exception. En tête d'affiche, retrouve le pionnier mondial du disco et de la French Touch Cerrone pour un live DJ set exclusif jusqu'au petit matin. Prépare-toi à un mix percutant entre disco, house et afro house dans l'un des clubs les plus réputés du Rocher. Début de la soirée dès 22h00, préventes à partir de 55 euros sur Shotgun et tenue chic de rigueur.",
+      "public_cible": 0.85,
+      "confiance": 0.95,
+      "buzz": 0.9,
+      "buzz_raison": "Tête d'affiche internationale Cerrone pour le réveillon dans un club mythique.",
+      "accroche": "Cerrone aux platines du mythique Jimmy'z pour fêter le passage à 2027 à Monte-Carlo.",
+      "instagram": [
+        "montecarlosbm",
+        "jimmyzmc",
+        "cerroneofficial"
+      ],
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
+          "prix": 55
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+          "prix": 55
+        }
+      ],
+      "sources_sites": [
+        "montecarlosbm.com",
+        "Shotgun"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+      "styles_web": true,
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/DC56A1DB-CEA2-4D49-97CF-C06DB6306AAA_xd4wh9.jpg"
+      ],
+      "url_verifiee": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
+      "offres_verifiees": [
+        "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "xceed.me",
+      "name": "NEW YEAR'S EVE 2026 – Twiga Monte Carlo",
+      "start": "2027-01-01T22:59:00.000Z",
+      "venue": "Twiga Monte Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
+      "image": "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png",
+      "price": 150,
+      "tags": [
+        "house",
+        "afro house",
+        "melodic house"
+      ],
+      "description": "Le Twiga t'accueille pour le Nouvel An au deuxième étage du Grimaldi Forum avec vue sur la mer. Aux platines, le DJ résident international Francis Key balance un set house et afro house percutant de 01h00 à 05h00. Événement strictement réservé aux majeurs (+18 ans) avec préventes dès 150 € sur Xceed et dress code smart elegant exigé.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Clubbing du Nouvel An très prisé sur le port avec quota limité sur Xceed.",
+      "accroche": "Réveillon clubbing au Twiga Monte Carlo avec Francis Key pour une nuit house et afro house.",
+      "instagram": [
+        "twigamontecarlo",
+        "twigaworld",
+        "djfranciskey"
+      ],
+      "heure_inconnue": true,
+      "styles_web": true,
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
+      "lien_verifie": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465"
+    },
+    {
+      "source": "web",
+      "source_site": "montecarlosbm.com",
+      "name": "La Rascasse célèbre le Nouvel An !",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "La Rascasse",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-an",
+      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/%40Orphic-8%201.jpg.webp",
+      "price": 25,
+      "tags": [
+        "dance",
+        "clubbing",
+        "pop",
+        "house",
+        "techno",
+        "electro"
+      ],
+      "description": "Le 31 décembre, La Rascasse t’invite à fêter le passage à 2027 face aux feux d’artifice du port Hercule. Trois DJ sets te feront danser jusqu’au petit matin. Réserve ta table à 450 € pour 4 personnes (bouteille incluse) ou viens en free‑float à 25 € à l’entrée. Lieu mythique de Monaco, ambiance électro‑house, dress code chic‑décontracté. Ouvert jusqu’à l’aube.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.85,
+      "buzz_raison": "Spotfestif n°1 du Port Hercule pour admirer les feux de minuit.",
+      "accroche": "Fête le Nouvel An au Port Hercule avec DJs résidents et vue sur le feu d'artifice.",
+      "instagram": [
+        "montecarlosbm",
+        "larascassemc"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-an",
+          "prix": 25
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-an",
+      "lien_verifie": "https://www.instagram.com/p/DhGBMlTAHqZ/",
+      "sources_sites": [
+        "montecarlosbm.com",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/948791002_18511045528097373_429923734082283440_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3fuSPE6gDHsQ7kNvwHxFK6C&_nc_oc=AdobDjJ0WQcBWLecZWC72CZXfSpli27twPgAdnqeqbEB7O5HxKRkUDvq1h6szmTLcoI&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=r2FKUB2jxtE7HrFukYlv0g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWoGw7zshsbYBL3gKV0B916UXrbm05sXz_1JRYcGR9dVQ&oe=6B2B7889"
+      ],
+      "offres_verifiees": [
+        "https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-an"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "montecarlosbm.com",
+      "name": "Le Buddha-Bar Monte-Carlo célèbre le jour de l'An (Party Clubbing)",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Buddha-Bar Monte-Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.montecarlosbm.com/fr/agenda/le-buddha-bar-monte-carlo-celebre-le-jour-de-lan",
+      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/%40Orphic-14%20%281%29.jpg.webp",
+      "price": 250,
+      "tags": [
+        "deep house",
+        "lounge",
+        "tech-house",
+        "organic house",
+        "electro"
+      ],
+      "description": "Le spot emblématique de la Place du Casino passe en mode réveillon sous sa statue géante de Bouddha. Après la partie dîner, l'endroit s'enflamme avec des sets rythmés signés DJ Akram et DJ Terence. Attends-toi à une ambiance festive chic qui mêle sons deep house et vibes orientales jusqu'au bout de la nuit. La réservation est obligatoire par mail ou par téléphone auprès du lieu.",
+      "public_cible": 0.65,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Cadre réputé de la Place du Casino pour fêter la Saint-Sylvestre.",
+      "accroche": "Soirée réveillon lounge et clubbing sous le Bouddha géant avec DJ Akram et DJ Terence.",
+      "instagram": [
+        "montecarlosbm",
+        "buddhabarmc"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.montecarlosbm.com/fr/agenda/le-buddha-bar-monte-carlo-celebre-le-jour-de-lan",
+      "lien_verifie": "https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-buddha-bar-monte-carlo",
+      "offres": [
+        {
+          "plateforme": "montecarlosbm.com",
+          "url": "https://www.montecarlosbm.com/fr/agenda/le-buddha-bar-monte-carlo-celebre-le-jour-de-lan",
+          "prix": 250
+        },
+        {
+          "plateforme": "eu.sevenrooms.com",
+          "url": "https://eu.sevenrooms.com/experiences/buddhabarmontecarlo",
+          "prix": 450
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://www.montecarlosbm.com/fr/agenda/le-buddha-bar-monte-carlo-celebre-le-jour-de-lan",
+        "https://eu.sevenrooms.com/experiences/buddhabarmontecarlo"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "grimaldiforum.com",
+      "name": "Thursday Live Sessions - The Spitfires",
+      "start": "2027-01-14T17:30:00.000Z",
+      "venue": "Grimaldi Forum Monaco",
+      "city": "Monaco",
+      "address": "",
+      "url": "",
+      "image": "https://www.grimaldiforum.com/medias/content/AGENDA/2027/TLS/3-photos-de-presse-the-sptifires-photograhe-brett-clarke.jpeg",
+      "price": 0,
+      "tags": [
+        "indie rock",
+        "punk rock",
+        "dj set",
+        "punk-rock",
+        "rock",
+        "britpop"
+      ],
+      "description": "Viens chiller et t'enjailler au bord de l'eau à l'Espace Indigo avec les Thursday Live Sessions. Dès 18h30, la soirée démarre avec un apéromix en DJ set pour boire un verre entre potes. À 20h30, place à l'énergie survoltée du groupe anglais The Spitfires pour un live punk-rock et mod revival. L'entrée est libre dans la limite des 200 places disponibles, réservation de table conseillée.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.7,
+      "buzz_raison": "Événement 100 % gratuit au Grimaldi Forum avec jauge intimiste de 200 places.",
+      "accroche": "Apéromix DJ et concert rock explosif des Britanniques The Spitfires en entrée gratuite.",
+      "instagram": [
+        "grimaldiforum",
+        "thespitfiresuk"
+      ],
+      "styles_web": true,
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Shatta Paradise",
+      "start": "2026-12-26T22:59:00.000Z",
+      "venue": "Honey Club",
+      "city": "Juan-les-Pins",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhNKSUNAIVO/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958519859_18114982310255127_7383879534933530894_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7ZG8wpZyPQsQ7kNvwEhxXjm&_nc_oc=AdqiG6Pz9Svzx__VurewwpAlnQjn4yNIAGIHwXF8sQR-Boao5Z-7SVerXznan0OeKXU&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=w6QgXGMAjodLgBkxjWl07w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVr0-5PUG1AxHvQM8EL0qJ1NZSj9Bq2TtZBZgoaajvx_A&oe=6B2ECDAB",
+      "price": 0,
+      "tags": [
+        "shatta",
+        "bouyon",
+        "dancehall",
+        "afro"
+      ],
+      "description": "Le Honey Club te donne rendez-vous pour sa soirée Shatta Paradise afin de fêter le dernier samedi de 2026. Aux platines, Mixterio et le DJ résident Gianni s'occupent de chauffer la piste au rythme du shatta, bouyon, dancehall et afro. Le club t'accueille de minuit à 5h au 5 avenue Georges Gallice à Juan-les-Pins. L'entrée est gratuite pour les filles avant 00h30 et les réservations de tables ou VIP se font directement en DM.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.65,
+      "buzz_raison": "Dernier samedi de l'année, programmation shatta et entrée offerte aux filles avant 00h30.",
+      "accroche": "Dernier samedi de 2026 avec Mixterio et Gianni aux platines du Honey Club !",
+      "instagram": [
+        "honeyclubjuanlespins"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/shatta-paradise",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.instagram.com/p/DhNKSUNAIVO/",
+      "lien_verifie": "https://www.instagram.com/p/DhNKSUNAIVO/",
+      "offres_verifiees": [
+        "https://shotgun.live/events/shatta-paradise"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Solly Smith au Twiga Monte-Carlo",
+      "start": "2026-12-26T19:00:00.000Z",
+      "venue": "Twiga Monte-Carlo",
+      "city": "Monaco",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwGP51Lu&_nc_oc=Adqk0GEnR0WJ7CnvO96S6oLOssOjimYRGhxcSOF1uBGfCqF8J1Ms7qdrv62iqGFiPRY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lJSZTOmYfdUADj1jyo7BWg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXIy6OnIJPgHOGzqwYhiRomgPCfRtDP2wJa6Fdg-Nu52g&oe=6B2EDF18",
+      "price": null,
+      "tags": [
+        "clubbing",
+        "house"
+      ],
+      "description": "Le Twiga Monte-Carlo t'invite à poursuivre les célébrations festives entre dîner et dancefloor le samedi 26 décembre. Solly Smith sera derrière les platines pour enflammer le club monégasque tout au long de la nuit. Rendez-vous au Grimaldi Forum à Monaco pour prolonger l'ambiance des fêtes en musique.",
+      "public_cible": 0.65,
+      "confiance": 0.8,
+      "buzz": 0.55,
+      "buzz_raison": "Lieu réputé de la vie nocturne monégasque avec Solly Smith aux platines le week-end de Noël.",
+      "accroche": "Prolonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith.",
+      "instagram": [
+        "twigamontecarlo",
+        "solly_smith"
+      ],
+      "styles_web": true,
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "lien_verifie": "https://www.instagram.com/p/DhNL1ATAM-w/"
+    },
     {
       "source": "web",
       "source_site": "Instagram perlone_nice",
@@ -30,7 +790,21 @@
         "perlone_nice"
       ],
       "par_le_lieu": true,
-      "styles_web": true
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/nouvel-an-perlone",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.instagram.com/p/Dg92vvuFdOH/",
+      "lien_verifie": "https://www.instagram.com/p/Dg92vvuFdOH/",
+      "offres_verifiees": [
+        "https://shotgun.live/events/nouvel-an-perlone"
+      ]
     },
     {
       "source": "web",
@@ -365,73 +1139,6 @@
     },
     {
       "source": "web",
-      "source_site": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
-      "name": "Nice New Year’s Eve 2026‑2027 — Guaranteed VIP Club Entry & 5 Free Shots",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "La Chapa",
-      "city": "Nice",
-      "address": "",
-      "url": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197180661%2F2149570374853%2F1%2Foriginal.20241229-105819?w=1880&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C215%2C2048%2C1024&s=b83f036940fc184a8715201972bdddd8",
-      "price": 50,
-      "tags": [
-        "House",
-        "Hip‑hop",
-        "Electro",
-        "dance",
-        "pop",
-        "electro",
-        "hip-hop",
-        "Open Format",
-        "Électro",
-        "Hip-Hop",
-        "Club",
-        "New Year",
-        "club",
-        "house",
-        "Clubbing",
-        "Reggaeton",
-        "EDM",
-        "Hip-hop"
-      ],
-      "description": "Pour le réveillon du Nouvel An 2026-2027, rejoins la soirée internationale au club La Chapa à Nice. Le concept réunit des danseurs de plus de 30 nationalités sur la piste pour célébrer le passage à 2027 avec un compte à rebours filmé par un photographe pro. Le club garantit une entrée VIP avec consos incluses de 21h à 4h du matin le jeudi 31 décembre 2026. Prévois ta place à l'avance pour t'assurer l'accès.",
-      "public_cible": 1,
-      "confiance": 0.95,
-      "buzz": 1,
-      "buzz_raison": "Entrée VIP garantie, 5 shots gratuits, international, billets vendus dès le 15 /12 2026.",
-      "accroche": "Le plus grand NYE de Nice : 120+ voyageurs internationaux, 5 shots gratuits, entrée VIP garantie.",
-      "instagram": [
-        "lachapanice",
-        "eventbrite",
-        "lachapa"
-      ],
-      "offres": [
-        {
-          "plateforme": "eventbrite.fr",
-          "url": "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678",
-          "prix": 38
-        }
-      ],
-      "sources_sites": [
-        "eventbrite.fr",
-        "AllEvents",
-        "instagram.com",
-        "Eventbrite Nice"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "via_veille": true,
-      "lien_verifie": "https://teufyparty.com/soiree/nice-new-year-s-eve-2026-2027-guaranteed-vip-club-entry-et-5-2026-12-31",
-      "styles_web": true,
-      "images_autres": [
-        "https://cdn-az.allevents.in/events6/banners/1d1f55d1a2adcdee487fb9782ea9b27f394b61c4544d32edd1c707047ca99aa3-rimg-w1200-h800-dc181818-gmir.jpg?v=1793821549"
-      ],
-      "offres_verifiees": [
-        "https://www.eventbrite.fr/e/nice-new-years-eve-2026-2027-guaranteed-vip-club-entry-5-free-shots-tickets-2004295126678"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Nawell Madani",
@@ -492,41 +1199,6 @@
         "https://www.myeventstickets.com/117-venue-nice/tickets-palais-nikaia",
         "https://www.fnacspectacles.com/event/nawell-madani-palais-nikaia-nice-19416182/"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "provence-alpes-cotedazur.com",
-      "name": "Soirées DJ",
-      "start": "2026-12-20T17:00:00.000Z",
-      "venue": "Quai Charles de Gaulle",
-      "city": "Bandol",
-      "address": "",
-      "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "DJ set",
-        "électro"
-      ],
-      "description": "Rendez-vous sur le Quai Charles de Gaulle pour une soirée festive au cœur du village de Noël de Bandol. Au programme : DJ sets avec 3 espaces et 3 ambiances musicales différentes de 18h à 23h. L'événement se déroule en plein air sur le port et l'accès est entièrement libre et gratuit. C'est l'occasion idéale pour te chauffer en début de soirée avec tes potes au bord de l'eau.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "buzz": 0.4,
-      "buzz_raison": "Open air gratuit sur le port mais format village de Noël communal sans têtes d'affiche.",
-      "accroche": "DJ sets en open air sur le port avec 3 espaces et 3 ambiances au village de Noël.",
-      "instagram": [],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "provence-alpes-cotedazur.com",
-          "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337",
-      "lien_verifie": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/soirees-dj-bandol-fr-6871337"
     },
     {
       "source": "web",
@@ -941,47 +1613,6 @@
       "offres_verifiees": [
         "https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Chalet Des Oubliés X Act I",
-      "start": "2026-12-20T15:00:00.000Z",
-      "venue": "Twiga Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://shotgun.live/events/chalet-des-oublies-x-act-i",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/Bannie%CC%80re_CDO_20_dec_3_qykxiz.png",
-      "price": 0,
-      "tags": [
-        "Disco",
-        "Pop",
-        "Variété Française",
-        "R&B",
-        "Années 90/2000"
-      ],
-      "description": "Viens vivre l'après-ski directement sur le bord de mer monégasque avec l'Apéro des Oubliés. Le Twiga se transforme en village alpin avec des stands sucrés de gaufres, churros et barbe à papa avant de monter en puissance en mode clubbing. Côté musique, prépare-toi à chanter sur les classiques des années 90 et 2000, du R&B et de la pop. Le rendez-vous est fixé de 16h00 à 23h00, l'entrée est gratuite sur inscription Shotgun et une tenue soignée est recommandée.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.75,
-      "buzz_raison": "Spot chic monégasque, gratuit sur Shotgun et concept après-ski immersif.",
-      "accroche": "Ambiance station de ski et fête rétro au Twiga pour une day party gratuite.",
-      "instagram": [
-        "aperodesoublies",
-        "twiga_mc"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/chalet-des-oublies-x-act-i",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/events/chalet-des-oublies-x-act-i",
-      "lien_verifie": "https://shotgun.live/events/chalet-des-oublies-x-act-i"
     },
     {
       "source": "web",
@@ -1777,48 +2408,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Oriental Fusion - Paul Palmera - Dj & Live Show",
-      "start": "2026-12-20T18:30:00.000Z",
-      "venue": "Restaurant Circé",
-      "city": "Beaulieu-sur-Mer",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-show",
-      "image": "",
-      "price": 30,
-      "tags": [
-        "Afro House",
-        "Arabic House",
-        "Electro House",
-        "afro house",
-        "arabic house",
-        "electro house"
-      ],
-      "description": "Découvre une soirée festive au bord de l'eau mêlant live show et sonorités électroniques métissées. Paul Palmera prend le contrôle du Circé avec une prestation qui fusionne house moderne et instruments orientaux traditionnels. Le cadre raffiné du port de Beaulieu offre une ambiance chaleureuse idéale pour débuter la soirée dans un décor marin. Tarifs à partir de 30 euros pour cette expérience festive.",
-      "public_cible": 0.65,
-      "confiance": 0.85,
-      "buzz": 0.55,
-      "buzz_raison": "Cadre face a la mer et show hybride DJ percussions en direct.",
-      "accroche": "Show live et DJ set fusion afro house face a la mer a Beaulieu.",
-      "instagram": [
-        "circebeaulieu",
-        "circe_beaulieu"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-show",
-          "prix": 25
-        }
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-show",
-      "lien_verifie": "https://shotgun.live/fr/events/oriental-fusion-paul-palmera-dj-live-show"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "Merry Switch'mas - Devine La Line Up",
       "start": "2026-12-26T22:30:00.000Z",
       "venue": "switch Club",
@@ -2439,98 +3028,6 @@
     {
       "source": "web",
       "source_site": "Shotgun.live",
-      "name": "The First Date",
-      "start": "2026-12-20T16:00:00.000Z",
-      "venue": "Le Petit Bain",
-      "city": "Hyères",
-      "address": "",
-      "url": "https://shotgun.live/events/the-first-date",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/Affiche_n%C3%A9on_Mixterio_nj1ibf.png",
-      "price": 8.99,
-      "tags": [
-        "Hip-Hop",
-        "Rap",
-        "House"
-      ],
-      "description": "Viens profiter d'une day party en bord de mer pour terminer le week-end en beauté. Au programme : restauration festive, cocktails et DJ sets oscillant entre hip-hop, rap et house. Le rendez-vous commence dès 17h00 au Petit Bain à Hyères avec les résidents et leurs invités. Les préventes débutent à 8,99 euros.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Format apéro et clubbing du dimanche très prisé par la jeunesse locale hyéroise.",
-      "accroche": "Day party festive en bord de mer mêlant cocktails, rap et house à Hyères.",
-      "instagram": [
-        "lepetitbainhyeres"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/the-first-date",
-          "prix": 5.99
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/events/the-first-date",
-      "lien_verifie": "https://shotgun.live/events/the-first-date"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Shafro @Toulon #3 Afro, Shatta, Bouyon : Free Party",
-      "start": "2026-12-20T19:00:00.000Z",
-      "venue": "Le Factory",
-      "city": "La Farlède",
-      "address": "",
-      "url": "https://shotgun.live/events/shafro-toulon-3",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto/production/artworks/84DAB69F-4961-4F8A-AA7B-691D1D89DFEB_glhemc.jpg",
-      "price": 0,
-      "tags": [
-        "Afrobeat",
-        "Shatta",
-        "Dancehall",
-        "Bouyon",
-        "shatta",
-        "afro",
-        "afrobeats",
-        "bouyon",
-        "Afro",
-        "Afrobeats"
-      ],
-      "description": "Troisième round toulonnais pour la tournée SHAFRO au Factory La Farlède juste avant les fêtes de fin d'année. DJ Abi et les résidents SEG Agency prennent les commandes pour te faire transpirer sur du pur shatta, afrobeats et bouyon. L'événement t'attend de 20h00 à 02h00 pour célébrer le début des vacances. Les billets débutent à 7,99 euros sur la billetterie.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Entrée gratuite et styles musicaux ultra populaires auprès des étudiants du bassin toulonnais.",
-      "accroche": "Free party 100% afro, shatta et bouyon pour danser toute la soirée.",
-      "instagram": [
-        "shafro_party",
-        "lefactory_lafarlede",
-        "shafroevents"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/shafro-toulon-3",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/shafro-toulon-3-afro-shatta-bouyon",
-      "styles_web": true,
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "url_verifiee": "https://shotgun.live/events/shafro-toulon-3",
-      "offres_verifiees": [
-        "https://shotgun.live/events/shafro-toulon-3"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
       "name": "Mad - Crazy Santa's Party (1 an de MAD)",
       "start": "2026-12-23T21:00:00.000Z",
       "venue": "Le Barathym",
@@ -2607,74 +3104,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://shotgun.live/events/e-n-s-e-m-b-l-e",
       "lien_verifie": "https://shotgun.live/events/e-n-s-e-m-b-l-e"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Caribbean Royal 2027",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Boka Club",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://shotgun.live/events/caribbean-royal-2027",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
-      "price": 15,
-      "tags": [
-        "Afrobeat",
-        "Dancehall",
-        "Shatta",
-        "Zouk",
-        "Kompa",
-        "Amapiano",
-        "Hip-Hop",
-        "R&B",
-        "house",
-        "techno",
-        "afro",
-        "electro",
-        "party"
-      ],
-      "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Soirée de réveillon avec concerts live et 4 DJs sur un format afro-caribéen très attendu.",
-      "accroche": "Réveillon chic afro-caribéen avec showcases zouk live et 4 DJs jusqu'au matin.",
-      "instagram": [
-        "bokaclub",
-        "soweto_lesprit",
-        "privilux"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/caribbean-royal-2027",
-          "prix": 15
-        },
-        {
-          "plateforme": "shotgun.co",
-          "url": "https://shotgun.co/boka-club/caribbean-royal-2027",
-          "prix": 15
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun",
-        "Instagram - sowetolesprit"
-      ],
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.co/boka-club/caribbean-royal-2027",
-        "https://shotgun.live/events/caribbean-royal-2027"
-      ],
-      "styles_web": true,
-      "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938120087_17984775639134913_7555981565779174242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK0pCefRCiIQ7kNvwFWzGZz&_nc_oc=AdpfAnfWq9A_Fq5i3U_SfZvodNBej3Uud6X_V06Fc-IBIx9u_m_0l4TVwjXIA_mgQpk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1QUemNqYuS10pBzC2Mw2YQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXS5x_V-QKEI9dMrdQq8ZxkRn79ZuYv7nxKyvk0LbRzXQ&oe=6B1232A3"
-      ],
-      "url_verifiee": "https://shotgun.live/events/caribbean-royal-2027"
     },
     {
       "source": "web",
@@ -2903,7 +3332,16 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/events/boomerang-la-soiree-80-s-90-s",
-      "lien_verifie": "https://shotgun.live/events/boomerang-la-soiree-80-s-90-s"
+      "lien_verifie": "https://shotgun.live/events/boomerang-la-soiree-80-s-90-s",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/boomerang-la-soiree-80-s-90-s",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -2947,6 +3385,11 @@
           "plateforme": "infoconcert.com",
           "url": "https://www.infoconcert.com/concert/les-inouis-2027-du-printemps-de-bourges-credit-mutuel-toulon/",
           "prix": 0
+        },
+        {
+          "plateforme": "lesinouisduprintempsdebourges.seetickets.com",
+          "url": "https://lesinouisduprintempsdebourges.seetickets.com/event/les-inouis-2027-du-printemps-de-bourges-credit-mutuel/le-live/3241512",
+          "prix": 0
         }
       ],
       "sources_sites": [
@@ -2960,59 +3403,11 @@
       "url_verifiee": "https://zenith-toulon.com/evenement/auditions-inouis-2027/",
       "lien_verifie": "https://zenith-toulon.com/evenement/auditions-inouis-2027/",
       "offres_verifiees": [
-        "https://www.infoconcert.com/concert/les-inouis-2027-du-printemps-de-bourges-credit-mutuel-toulon/"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Zénith de Toulon / Ticketmaster",
-      "name": "Electric Pyramid en Concert",
-      "start": "2027-01-23T19:00:00.000Z",
-      "venue": "Le Live - Zénith de Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://zenith-toulon.com/evenement/electric-pyramid/",
-      "image": "https://assets.tmassets.fr/image/upload/v1792404001/mediaflows/event%20image%20final/n_electric-pyramid.jpg",
-      "price": 20,
-      "tags": [
-        "Rock",
-        "Indie Rock",
-        "rock",
-        "indie rock"
+        "https://www.infoconcert.com/concert/les-inouis-2027-du-printemps-de-bourges-credit-mutuel-toulon/",
+        "https://lesinouisduprintempsdebourges.seetickets.com/event/les-inouis-2027-du-printemps-de-bourges-credit-mutuel/le-live/3241512"
       ],
-      "description": "Le quintet de classic rock moderne Electric Pyramid, fondé par Ol Beach, fait étape à Toulon dans le cadre de sa tournée club 2027. Après avoir ouvert pour Richard Ashcroft et ZZ Top, le groupe propose un live intense au plus près des spectateurs dans la salle Le Live du Zénith. Rendez-vous samedi 23 janvier dès 20h00. Billets à 20 euros.",
-      "public_cible": 0.55,
-      "confiance": 0.95,
-      "buzz": 0.5,
-      "buzz_raison": "Groupe de rock ayant fait de grosses premières parties nationales.",
-      "accroche": "Concert club énergique du quintet de modern rock Electric Pyramid à Toulon.",
-      "instagram": [
-        "electricpyramid",
-        "zenithdetoulon",
-        "tandem83"
-      ],
-      "offres": [
-        {
-          "plateforme": "zenith-toulon.com",
-          "url": "https://zenith-toulon.com/evenement/electric-pyramid/",
-          "prix": 20
-        },
-        {
-          "plateforme": "openagenda.com",
-          "url": "https://openagenda.com/events/electric-pyramid-toulon",
-          "prix": null
-        }
-      ],
-      "sources_sites": [
-        "Zénith de Toulon / Ticketmaster",
-        "OpenAgenda"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://zenith-toulon.com/evenement/electric-pyramid/",
-      "lien_verifie": "https://zenith-toulon.com/evenement/electric-pyramid/",
-      "offres_verifiees": [
-        "https://openagenda.com/events/electric-pyramid-toulon"
-      ]
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3022,7 +3417,7 @@
       "venue": "Place Formigé",
       "city": "Fréjus",
       "address": "",
-      "url": "https://www.esterel-cotedazur.com/",
+      "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
       "image": "https://cdn-az.allevents.in/events2/banners/147360f0253d98a908d20c13b340ce9e9216c8f85b34dca156569ea1a511cb6d-rimg-w640-h960-dcc81818-gmir?v=1795632657",
       "price": 0,
       "tags": [
@@ -3045,14 +3440,25 @@
         "esterelcotedazur",
         "frejustourisme"
       ],
-      "offres": [],
+      "offres": [
+        {
+          "plateforme": "frejus.fr",
+          "url": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
+          "prix": 0
+        }
+      ],
       "sources_sites": [
         "Estérel Côte d'Azur / Ville de Fréjus",
         "AllEvents"
       ],
       "styles_web": true,
-      "url_verifiee": "https://www.esterel-cotedazur.com/",
-      "lien_verifie": "https://www.esterel-cotedazur.com/"
+      "url_verifiee": "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/",
+      "lien_verifie": "https://www.esterel-cotedazur.com/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://www.frejus.fr/fete-manifestation/frejus-white-winter-party/"
+      ]
     },
     {
       "source": "web",
@@ -3064,7 +3470,7 @@
       "address": "",
       "url": "https://allevents.in/saint-tropez/parties",
       "image": "",
-      "price": null,
+      "price": 18.4,
       "tags": [
         "clubbing",
         "open format",
@@ -3079,7 +3485,19 @@
       "instagram": [],
       "styles_web": true,
       "url_verifiee": "https://allevents.in/saint-tropez/parties",
-      "lien_verifie": "https://allevents.in/saint-tropez/parties"
+      "lien_verifie": "https://allevents.in/saint-tropez/parties",
+      "offres": [
+        {
+          "plateforme": "le-mas-hiver.seetickets.com",
+          "url": "https://le-mas-hiver.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/1691230",
+          "prix": 18.4
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://le-mas-hiver.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver/1691230"
+      ]
     },
     {
       "source": "web",
@@ -3109,7 +3527,24 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree",
-      "lien_verifie": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree"
+      "lien_verifie": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree",
+      "offres": [
+        {
+          "plateforme": "billetweb.fr",
+          "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree",
+          "prix": 70
+        },
+        {
+          "plateforme": "fest.fr",
+          "url": "https://www.fest.fr/soiree-du-reveillons-avec-repas-et-dj-au-studio-87-2756790.html",
+          "prix": null
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://www.fest.fr/soiree-du-reveillons-avec-repas-et-dj-au-studio-87-2756790.html"
+      ]
     },
     {
       "source": "web",
@@ -3252,100 +3687,6 @@
     },
     {
       "source": "web",
-      "source_site": "AllEvents",
-      "name": "New Year's Eve Pub Crawl Nice 2027",
-      "start": "2026-12-31T19:30:00.000Z",
-      "venue": "Paddy's Pub",
-      "city": "Nice",
-      "address": "",
-      "url": "",
-      "image": "https://cdn-az.allevents.in/events2/banners/eb0b07fa5c5325ed57ec2e1b1f07a9c32d8de3d7ccff57a8ecb30be4bd8c9d52-rimg-w1200-h800-dc181818-gmir.jpg?v=1797059773",
-      "price": 35,
-      "tags": [
-        "Open format",
-        "Electro",
-        "Hip-hop",
-        "Pop party",
-        "Clubbing"
-      ],
-      "description": "Pour passer le cap de la nouvelle année sans prise de tête, rejoins la tournée des bars du Vieux-Nice. Le programme comprend 4 bars animés, 5 shots offerts, des jeux pour briser la glace et surtout une entrée VIP coupe-file assurée au 305 Vice Club pour finir jusqu'à 05h00. Départ donné à 20h30 au Paddy's Pub. Ambiance internationale et survoltée garantie avec de jeunes fêtards du monde entier.",
-      "public_cible": 0.95,
-      "confiance": 0.85,
-      "buzz": 0.75,
-      "buzz_raison": "Accès club VIP garanti pour le réveillon quand les boîtes sont saturées.",
-      "accroche": "4 bars, 5 shots offerts et entrée VIP club garantie dans le Vieux-Nice.",
-      "instagram": [
-        "nicepubcrawl",
-        "305viceclub",
-        "paddyspubnice"
-      ],
-      "styles_web": true,
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "montecarlosbm.com",
-      "name": "Le Jimmy'z Monte-Carlo fête le Nouvel An",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "Jimmy'z Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
-      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/A7407671.jpg.webp",
-      "price": 55,
-      "tags": [
-        "disco",
-        "nu-disco",
-        "house",
-        "electro",
-        "Disco House",
-        "Afro House",
-        "Classic House",
-        "House",
-        "Disco",
-        "French Touch"
-      ],
-      "description": "Pour basculer en 2027, le Jimmy'z Monte-Carlo s'associe au collectif house TANTRÜM pour une nuit clubbing d'exception. En tête d'affiche, retrouve le pionnier mondial du disco et de la French Touch Cerrone pour un live DJ set exclusif jusqu'au petit matin. Prépare-toi à un mix percutant entre disco, house et afro house dans l'un des clubs les plus réputés du Rocher. Début de la soirée dès 22h00, préventes à partir de 55 euros sur Shotgun et tenue chic de rigueur.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Réouverture hivernale exceptionnelle du club mythique avec la superstar Cerrone.",
-      "accroche": "Passe le réveillon au Jimmy'z avec la légende DJ Cerrone aux platines jusqu'au petit matin.",
-      "instagram": [
-        "jimmyzmc",
-        "montecarlosbm",
-        "cerroneofficial"
-      ],
-      "offres": [
-        {
-          "plateforme": "montecarlosbm.com",
-          "url": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
-          "prix": 55
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
-          "prix": 55
-        }
-      ],
-      "sources_sites": [
-        "montecarlosbm.com",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
-      "styles_web": true,
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/DC56A1DB-CEA2-4D49-97CF-C06DB6306AAA_xd4wh9.jpg"
-      ],
-      "url_verifiee": "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an",
-      "offres_verifiees": [
-        "https://www.montecarlosbm.com/fr/agenda/le-jimmyz-monte-carlo-fete-le-nouvel-an"
-      ]
-    },
-    {
-      "source": "web",
       "source_site": "mairie.mc",
       "name": "Réveillon du Nouvel An au Village de Noël",
       "start": "2026-12-31T20:00:00.000Z",
@@ -3373,65 +3714,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.mairie.mc/le-village-de-noel",
       "lien_verifie": "https://www.mairie.mc/le-village-de-noel"
-    },
-    {
-      "source": "web",
-      "source_site": "grimaldiforum.com",
-      "name": "Thursday Live Sessions – The Spitfires",
-      "start": "2027-01-14T17:30:00.000Z",
-      "venue": "Espace Indigo – Grimaldi Forum Monaco",
-      "city": "Monaco",
-      "address": "",
-      "url": "",
-      "image": "https://www.grimaldiforum.com/medias/content/AGENDA/2027/TLS/3-photos-de-presse-the-sptifires-photograhe-brett-clarke.jpeg",
-      "price": 0,
-      "tags": [
-        "punk-rock",
-        "rock",
-        "britpop"
-      ],
-      "description": "Viens chiller et t'enjailler au bord de l'eau à l'Espace Indigo avec les Thursday Live Sessions. Dès 18h30, la soirée démarre avec un apéromix en DJ set pour boire un verre entre potes. À 20h30, place à l'énergie survoltée du groupe anglais The Spitfires pour un live punk-rock et mod revival. L'entrée est libre dans la limite des 200 places disponibles, réservation de table conseillée.",
-      "public_cible": 0.75,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Concert rock britannique gratuit en live avec jauge très exclusive de 200 personnes.",
-      "accroche": "Apéromix puis concert punk-rock gratuit des Spitfires dans un format clubbing intimiste.",
-      "instagram": [
-        "grimaldiforum",
-        "thespitfiresuk"
-      ],
-      "styles_web": true,
-      "offres": []
-    },
-    {
-      "source": "web",
-      "source_site": "montecarlosbm.com",
-      "name": "Nouvel An au Buddha-Bar Monte-Carlo",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "Buddha-Bar Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-buddha-bar-monte-carlo",
-      "image": "https://asset.montecarlosbm.com/styles/hero_desktop_wide_responsive_webp/s3/media/image/%40Orphic-14%20%281%29.jpg.webp",
-      "price": null,
-      "tags": [
-        "deep house",
-        "organic house",
-        "electro"
-      ],
-      "description": "Le spot emblématique de la Place du Casino passe en mode réveillon sous sa statue géante de Bouddha. Après la partie dîner, l'endroit s'enflamme avec des sets rythmés signés DJ Akram et DJ Terence. Attends-toi à une ambiance festive chic qui mêle sons deep house et vibes orientales jusqu'au bout de la nuit. La réservation est obligatoire par mail ou par téléphone auprès du lieu.",
-      "public_cible": 0.7,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Lieu nocturne emblématique de Monaco avec programmation électro pour le réveillon.",
-      "accroche": "Célèbre la nouvelle année au Buddha-Bar avec les sets envoûtants de DJ Akram et DJ Terence.",
-      "instagram": [
-        "buddhabarmc",
-        "montecarlosbm"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-buddha-bar-monte-carlo",
-      "lien_verifie": "https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-buddha-bar-monte-carlo"
     },
     {
       "source": "web",
@@ -3767,7 +4049,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhIuUHuIgAz/",
-      "lien_verifie": "https://www.instagram.com/p/DhIuUHuIgAz/"
+      "lien_verifie": "https://www.instagram.com/p/DhIuUHuIgAz/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3824,7 +4109,7 @@
       "address": "",
       "url": "https://www.instagram.com/reel/DhI44RCNMPz/",
       "image": "",
-      "price": null,
+      "price": 20,
       "tags": [
         "techno",
         "house",
@@ -3851,7 +4136,9 @@
         "instagram.com"
       ],
       "url_verifiee": "https://www.instagram.com/reel/DhI44RCNMPz/",
-      "lien_verifie": "https://www.instagram.com/reel/DhI44RCNMPz/"
+      "lien_verifie": "https://www.instagram.com/reel/DhI44RCNMPz/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3880,7 +4167,10 @@
       "par_le_lieu": true,
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhJEqnFsk0-/",
-      "lien_verifie": "https://www.instagram.com/p/DhJEqnFsk0-/"
+      "lien_verifie": "https://www.instagram.com/p/DhJEqnFsk0-/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3908,7 +4198,19 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhGK66riPqn/",
-      "lien_verifie": "https://www.instagram.com/p/DhGK66riPqn/"
+      "lien_verifie": "https://www.instagram.com/p/DhGK66riPqn/",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes"
+      ]
     },
     {
       "source": "web",
@@ -3935,35 +4237,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhGTJ8EG0uk/",
-      "lien_verifie": "https://www.instagram.com/p/DhGTJ8EG0uk/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Bal de Noël – 21e édition",
-      "start": "2026-12-20T19:00:00.000Z",
-      "venue": "Salle Empire – Hôtel de Paris Monte‑Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhGDHHlj_zn/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958154508_18688527799016302_1728849050936024091_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0aW1hZ2VfdXJsZ2VuLmRzMiJ9&_nc_ohc=89jXuEXyeDcQ7kNvwEDHeD9&_nc_oc=Adr3mTmk7SU2J5zp_eo6b55qpP_B9pnElcDahLAioSPG-VlQ4j5FphB5WCC54Vt3zik&oe=6B2C54A0",
-      "price": null,
-      "tags": [
-        "electro",
-        "pop"
-      ],
-      "description": "Le 20 décembre, la Salle Empire de l’Hôtel de Paris Monte‑Carlo accueille la 21e édition du Bal de Noël, un événement de prestige soutenu par la Princesse Charlène. Le programme mêle musique électro‑pop, performances d’artistes renommés et une vente aux enchères caritative au profit du Monaco SPCA. Le dress‑code est chic‑festif, l’âge minimum est de 18 ans. Les billets sont en vente via la billetterie officielle (prix non communiqué). Une soirée élégante pour les amateurs de soirées haut de gamme, mais moins ciblée sur le public 17‑30 ans.",
-      "public_cible": 0.4,
-      "confiance": 0.7,
-      "buzz": 0.5,
-      "buzz_raison": "Événement de prestige, visibilité médiatique, mais public plus mature",
-      "accroche": "Bal de Noël à l’Hôtel de Paris : ambiance féérique sous le patronage de la Princesse Charlène.",
-      "instagram": [
-        "montecarlosbm"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhGDHHlj_zn/",
-      "lien_verifie": "https://www.instagram.com/p/DhGDHHlj_zn/"
+      "lien_verifie": "https://www.instagram.com/p/DhGTJ8EG0uk/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -3991,7 +4268,19 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DhGeGPmgpL7/",
-      "lien_verifie": "https://www.instagram.com/p/DhGeGPmgpL7/"
+      "lien_verifie": "https://www.instagram.com/p/DhGeGPmgpL7/",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/honey-club-new-year-party",
+          "prix": 0
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/honey-club-new-year-party"
+      ]
     },
     {
       "source": "web",
@@ -4023,38 +4312,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://ticketmaster.com/",
       "lien_verifie": "https://ticketmaster.com/"
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "New Year’s Eve at La Rascasse",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "La Rascasse",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhGBMlTAHqZ/",
-      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/948791002_18511045528097373_429923734082283440_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3fuSPE6gDHsQ7kNvwHxFK6C&_nc_oc=AdobDjJ0WQcBWLecZWC72CZXfSpli27twPgAdnqeqbEB7O5HxKRkUDvq1h6szmTLcoI&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=r2FKUB2jxtE7HrFukYlv0g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWoGw7zshsbYBL3gKV0B916UXrbm05sXz_1JRYcGR9dVQ&oe=6B2B7889",
-      "price": 25,
-      "tags": [
-        "house",
-        "techno",
-        "electro"
-      ],
-      "description": "Le 31 décembre, La Rascasse t’invite à fêter le passage à 2027 face aux feux d’artifice du port Hercule. Trois DJ sets te feront danser jusqu’au petit matin. Réserve ta table à 450 € pour 4 personnes (bouteille incluse) ou viens en free‑float à 25 € à l’entrée. Lieu mythique de Monaco, ambiance électro‑house, dress code chic‑décontracté. Ouvert jusqu’à l’aube.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.85,
-      "buzz_raison": "Lieu prestigieux, feu d’artifice, forte visibilité et tarif table très médiatisé.",
-      "accroche": "Feux d’artifice, 3 DJ sets et vue sur le port : le Réveillon ultime à La Rascasse.",
-      "instagram": [
-        "larascassemc"
-      ],
-      "styles_web": true,
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://www.instagram.com/p/DhGBMlTAHqZ/",
-      "lien_verifie": "https://www.instagram.com/p/DhGBMlTAHqZ/"
     },
     {
       "source": "web",
@@ -4227,37 +4484,6 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dg-dTumCPtA/",
       "lien_verifie": "https://www.instagram.com/p/Dg-dTumCPtA/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "Ladies Night",
-      "start": "2026-12-20T19:00:00.000Z",
-      "venue": "Bulldog Pub",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg9kDevod7v/",
-      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/954054242_18220473859369532_2803969751873713955_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oVR42pFmSvMQ7kNvwGYcaZ6&_nc_oc=AdrGaztVS2BzsemxGKHVVB8vXQUxu1wknV9RpuA_ap54xoBFTAQoSAXtvDhX6vzmzbs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0ZxSQqvSu-1ssy9eLSlGUQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWUTYmUcPgNLqoQKD1bsqhEUgebGrS4pdrObEm96-DItQ&oe=6B26B001",
-      "price": null,
-      "tags": [
-        "house",
-        "electro"
-      ],
-      "description": "Tous les mardis, le Bulldog Pub te propose une Ladies Night : happy hour long island pour les ladies et DJ Kenzo qui enflamme la piste avec du house et de l’électro. Ambiance détendue, cocktails à prix doux et public majoritairement 18‑30 ans. L’entrée est libre, préviens tes potes pour profiter d’une soirée entre filles à Nice.",
-      "public_cible": 0.95,
-      "confiance": 0.7,
-      "buzz": 0.45,
-      "buzz_raison": "Événement récurrent, DJ local connu, bonne visibilité Instagram, mais pas d'édition spéciale.",
-      "accroche": "Ladies Night chaque mardi avec DJ Kenzo, happy hour long island pour toutes les femmes !",
-      "instagram": [
-        "bulldogpompeipub",
-        "dj_kenzo_officiel"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg9kDevod7v/",
-      "lien_verifie": "https://www.instagram.com/p/Dg9kDevod7v/",
       "billetterie_cherchee": true,
       "offres_cherchees": true
     },
@@ -5026,38 +5252,6 @@
     },
     {
       "source": "web",
-      "source_site": "Ticketmaster / Zénith de Toulon",
-      "name": "One Night of Queen - Wembley Show",
-      "start": "2027-01-08T19:30:00.000Z",
-      "venue": "Zénith de Toulon",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://zenith-toulon.com",
-      "image": "",
-      "price": 49,
-      "tags": [
-        "classic rock",
-        "stadium rock",
-        "pop rock"
-      ],
-      "description": "Gary Mullen and The Works investissent le Zénith de Toulon pour reproduire l'énergie scénique des concerts mythiques de Queen à Wembley. Ce show hommage international reprend les hymnes rock de Freddie Mercury avec scénographie grand format. Le concert débute à 20h30 avec des places assises et debout à partir de 49 euros.",
-      "public_cible": 0.35,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Tournée internationale hommage à Queen régulièrement complète dans les zéniths.",
-      "accroche": "Le grand show hommage à Freddie Mercury et Queen en live au Zénith de Toulon.",
-      "instagram": [
-        "onenightofqueenofficial",
-        "zenithdetoulon"
-      ],
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://zenith-toulon.com",
-      "styles_web": true
-    },
-    {
-      "source": "web",
       "source_site": "AREV Collection St Tropez",
       "name": "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez",
       "start": "2026-12-31T19:00:00.000Z",
@@ -5174,7 +5368,8 @@
       ],
       "_note": "Panel tour 14 (09/12/2026) : lien de réservation (Ticketmaster) donné par la fiche officielle du Comité régional du tourisme (lue le 09/12 : jeudi 7 janvier 2027, 20h, Zénith Toulon, de 35 à 70 €). Page Ticketmaster non lue (protection anti-robot respectée). InfoConcert refuse les robots.",
       "offres_verifiees": [
-        "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html"
+        "https://www.infoconcert.com/artiste/rfm-party-80-33307/concerts.html",
+        "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145"
       ],
       "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145"
     },
@@ -5454,7 +5649,7 @@
       "address": "",
       "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
       "image": "",
-      "price": null,
+      "price": 39,
       "tags": [
         "Brunch"
       ],
@@ -5467,7 +5662,9 @@
       ],
       "offres": [],
       "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "styles_web": true
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5480,7 +5677,7 @@
       "address": "",
       "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
       "image": "",
-      "price": null,
+      "price": 39,
       "tags": [
         "Brunch"
       ],
@@ -5492,7 +5689,10 @@
         "mamashelternice"
       ],
       "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "styles_web": true
+      "styles_web": true,
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5505,7 +5705,7 @@
       "address": "",
       "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
       "image": "",
-      "price": null,
+      "price": 59,
       "tags": [
         "Brunch"
       ],
@@ -5518,7 +5718,9 @@
       ],
       "offres": [],
       "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "styles_web": true
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5531,7 +5733,7 @@
       "address": "",
       "url": "https://www.instagram.com/reel/Dgme7oIDxmK/",
       "image": "",
-      "price": null,
+      "price": 42,
       "tags": [
         "Brunch"
       ],
@@ -5543,7 +5745,10 @@
         "mamashelternice"
       ],
       "lien_verifie": "https://www.instagram.com/reel/Dgme7oIDxmK/",
-      "styles_web": true
+      "styles_web": true,
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5556,7 +5761,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/Dgp4CFLIyzD/",
       "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943440878_17922478443541553_7914671669041770000_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7I7OITrWgZkQ7kNvwFdQpC0&_nc_oc=AdofZw9kwgXxwoRsDoyKfxQ3zvX758bueRRB0yfZ9D4XLgJi2RxmszsqpU-x-D2qJ98&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JI06NWA21HNZOUr6LFpg6A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV8dh4T42HF6hQ-QxvErxq4c89xtGkt54K_j3o3xSDgRg&oe=6B1CEB59",
-      "price": null,
+      "price": 8.3,
       "tags": [
         "Bass",
         "Techno",
@@ -5570,8 +5775,19 @@
         "kontakt_6tem"
       ],
       "lien_verifie": "https://www.instagram.com/p/Dgp4CFLIyzD/",
-      "offres": [],
-      "styles_web": true
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/ritual-of-bass-vol-5",
+          "prix": 8.3
+        }
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/ritual-of-bass-vol-5"
+      ]
     },
     {
       "source": "web",
@@ -5584,7 +5800,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/DgsHVB_DdWx/",
       "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/945581670_18120790391030968_7566958197278913970_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LDoGm24GXz4Q7kNvwHGZKbk&_nc_oc=AdrHt3vnjRFmHnVUzvfhRRa_f0KJ2ArCH7lBnRX8-FeyH0JRd5LjvM7Rm9cqzIjaVvI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y9TkB8a_1j7tCnASgnYhzQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVYZ_393pgdrIgKP7MCrH9xaRUdic_t8bdR9RQdiy813w&oe=6B1E32BE",
-      "price": null,
+      "price": 33.5,
       "tags": [
         "House",
         "Electronic"
@@ -5598,7 +5814,19 @@
         "alac.music"
       ],
       "lien_verifie": "https://www.instagram.com/p/DgsHVB_DdWx/",
-      "styles_web": true
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/day-one-maison-albar",
+          "prix": 33.5
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/day-one-maison-albar"
+      ]
     },
     {
       "source": "web",
@@ -5611,7 +5839,7 @@
       "address": "",
       "url": "https://www.prizmeconcept.com/billetterie",
       "image": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/952241572_18037606199913950_4438899036750612935_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X_...",
-      "price": null,
+      "price": 16.43,
       "tags": [
         "Techno",
         "Hard Techno",
@@ -5626,7 +5854,24 @@
         "23hz_official"
       ],
       "styles_web": true,
-      "lien_verifie": "https://www.prizmeconcept.com/billetterie"
+      "lien_verifie": "https://www.prizmeconcept.com/billetterie",
+      "offres": [
+        {
+          "plateforme": "prizmeconcept.com",
+          "url": "https://www.prizmeconcept.com/billetterie",
+          "prix": 16.43
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/multi-prizme-ii-le-109-nice",
+          "prix": 16.43
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/multi-prizme-ii-le-109-nice"
+      ]
     },
     {
       "source": "web",
@@ -5639,7 +5884,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/DgsfhfjCGS3/",
       "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944700118_18381016549242585_905391191109137074_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2tGB-6e57MwQ7kNvwHGZaF8&_nc_oc=AdpzQWBgSXeMfwnkh9Xr7WSnnQoxl4-jC9flLwdx0d0GQ9g1WDxBw9m9ADgUeKJ4mwc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=V0zqazaQDLYPCa2YNxcSOQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXc2Ub2n0aVDNLVti8_kJpt4WeNty_mEX6xS-OEW3tdrg&oe=6B1EF760",
-      "price": null,
+      "price": 12.5,
       "tags": [
         "Reggaeton",
         "Latin"
@@ -5653,7 +5898,19 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgsfhfjCGS3/",
-      "lien_verifie": "https://www.instagram.com/p/DgsfhfjCGS3/"
+      "lien_verifie": "https://www.instagram.com/p/DgsfhfjCGS3/",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/jetlag-gang-11-rennes",
+          "prix": 12.5
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/jetlag-gang-11-rennes"
+      ]
     },
     {
       "source": "web",
@@ -5679,7 +5936,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgsrESEBRTd/",
-      "lien_verifie": "https://www.instagram.com/p/DgsrESEBRTd/"
+      "lien_verifie": "https://www.instagram.com/p/DgsrESEBRTd/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5705,7 +5965,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/Dguv5MPhoSL/",
-      "lien_verifie": "https://www.instagram.com/reel/Dguv5MPhoSL/"
+      "lien_verifie": "https://www.instagram.com/reel/Dguv5MPhoSL/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5716,9 +5979,9 @@
       "venue": "Théâtre Lino Ventura",
       "city": "Nice",
       "address": "",
-      "url": "https://www.panda-events.com",
+      "url": "https://www.ticketmaster.fr/fr/manifestation/ana-godefroy-billet/idmanif/603417",
       "image": "",
-      "price": null,
+      "price": 33.7,
       "tags": [
         "humour",
         "stand‑up"
@@ -5731,8 +5994,32 @@
         "pandaevents06"
       ],
       "styles_web": true,
-      "url_verifiee": "https://www.panda-events.com",
-      "lien_verifie": "https://www.panda-events.com"
+      "url_verifiee": "https://www.ticketmaster.fr/fr/manifestation/ana-godefroy-billet/idmanif/603417",
+      "lien_verifie": "https://www.panda-events.com",
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/ana-godefroy-billet/idmanif/603417",
+          "prix": 33.7
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/ana-godefroy-on-saccroche-theatre-lino-ventura-nice-19369986/",
+          "prix": 33.9
+        },
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/agenda/ana-godefroy/",
+          "prix": 30
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://www.ticketmaster.fr/fr/manifestation/ana-godefroy-billet/idmanif/603417",
+        "https://www.panda-events.com/agenda/ana-godefroy/",
+        "https://www.fnacspectacles.com/event/ana-godefroy-on-saccroche-theatre-lino-ventura-nice-19369986/"
+      ]
     },
     {
       "source": "web",
@@ -5745,7 +6032,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/DgsjfiWgANS/",
       "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/952241572_18037606199913950_4438899036750612935_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0XWltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-J3T2NE6iW0Q7kNvwGI0RE-&_nc_oc=Adp8zi6uI9uasH7oAvzRC1h2IypwFkgh6s7Sy-bdvb8fIwZziiwQ7Nb20kjD9HLavbo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8tQyvkBlg-3UnQlXd5kmYQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXmXOPd74LAOSveWGlbVQKuVv2PtpfllRFWbZUScstI-Q&oe=6B1F9F71",
-      "price": null,
+      "price": 15.99,
       "tags": [
         "Techno",
         "Hard‑techno",
@@ -5760,7 +6047,19 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgsjfiWgANS/",
-      "lien_verifie": "https://www.instagram.com/p/DgsjfiWgANS/"
+      "lien_verifie": "https://www.instagram.com/p/DgsjfiWgANS/",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/multi-prizme-ii-le-109-nice",
+          "prix": 15.99
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/multi-prizme-ii-le-109-nice"
+      ]
     },
     {
       "source": "web",
@@ -5789,7 +6088,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DgvJMgsIGS9/",
-      "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/"
+      "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5818,7 +6120,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DgvJMgsIGS9/",
-      "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/"
+      "lien_verifie": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5845,7 +6150,10 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dgx2v7qIG3a/",
-      "lien_verifie": "https://www.instagram.com/p/Dgx2v7qIG3a/"
+      "lien_verifie": "https://www.instagram.com/p/Dgx2v7qIG3a/",
+      "offres": [],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -5858,7 +6166,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/DgzVuDDlSPm/",
       "image": "",
-      "price": null,
+      "price": 37.8,
       "tags": [
         "K‑POP",
         "Concours"
@@ -5872,7 +6180,25 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/DgzVuDDlSPm/",
-      "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/"
+      "lien_verifie": "https://www.instagram.com/p/DgzVuDDlSPm/",
+      "offres": [
+        {
+          "plateforme": "ticketmaster.fr",
+          "url": "https://www.ticketmaster.fr/fr/manifestation/k-pop-sensations-billet/idmanif/653366",
+          "prix": 37.8
+        },
+        {
+          "plateforme": "fnacspectacles.com",
+          "url": "https://www.fnacspectacles.com/event/k-pop-sensations-nouveau-tribute-paris-et-tournee-palais-nikaia-nice-19337070/",
+          "prix": 39
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://www.ticketmaster.fr/fr/manifestation/k-pop-sensations-billet/idmanif/653366",
+        "https://www.fnacspectacles.com/event/k-pop-sensations-nouveau-tribute-paris-et-tournee-palais-nikaia-nice-19337070/"
+      ]
     },
     {
       "source": "web",
@@ -5885,7 +6211,7 @@
       "address": "",
       "url": "https://www.instagram.com/p/Dg0G5WKjV2w/",
       "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/950555928_18118042139607553_5140562519456667692_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mumhtS8IliUQ7kNvwGqCZkp&_nc_oc=AdpF3onsyU8uw360RvDFG3emxeLJ2BpW8hU329J9TM5Fj32W292RjEJ4H9EjczL4I3E&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com",
-      "price": null,
+      "price": 15,
       "tags": [
         "electro",
         "pop"
@@ -5899,7 +6225,19 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/p/Dg0G5WKjV2w/",
-      "lien_verifie": "https://www.instagram.com/p/Dg0G5WKjV2w/"
+      "lien_verifie": "https://www.instagram.com/p/Dg0G5WKjV2w/",
+      "offres": [
+        {
+          "plateforme": "tex.st",
+          "url": "https://tex.st/copainsdab",
+          "prix": 15
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://tex.st/copainsdab"
+      ]
     },
     {
       "source": "web",
@@ -5930,34 +6268,9 @@
       "offres": [],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/Dg7wpu_tyJ3/",
-      "lien_verifie": "https://www.instagram.com/reel/Dg7wpu_tyJ3/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Blindtest de Noël + matches football",
-      "start": "2026-12-20T16:30:00.000Z",
-      "venue": "La Cale Sèche",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958838321_18476458039186229_4821510721637642426_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6mg13bYb9ccQ7kNvwGsAYie&_nc_oc=AdpgI7C3lv84qNdBUVU0QNfkZYWzz9ixEFvuFj7laa-sOwQ8qRAuaFaLOhhCC8tpPaU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6vh-f8nA0O4I9LKXj04Zdg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXCoygTiURO6htRzxJEw_z7G5mX8130aMXtXK2yxw8cQ&oe=6B271C32",
-      "price": null,
-      "tags": [
-        "games",
-        "sport"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Blindtest de Noël suivi d’Arsenal / ManU puis Bordeaux‑Bègles / Pau.",
-      "instagram": [
-        "lacalesechetoulon"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/Dg8Rx-noYYu/",
-      "lien_verifie": "https://www.instagram.com/p/Dg8Rx-noYYu/"
+      "lien_verifie": "https://www.instagram.com/reel/Dg7wpu_tyJ3/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -6357,29 +6670,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Cafetoulonnais",
-      "start": "2026-12-20T18:00:00.000Z",
-      "venue": "Nice (lieu à préciser)",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhIhdTuIcJK/",
-      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/960722184_18013763156990129_6268251831144483762_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_hjGEF4qF1gQ7kNvwE6WPAH&_nc_oc=AdqI-zzq32yXKfc90BDo4ALRiwrZ3uTJewxn0puB0OdAKehMlzHc9EIRFR1NsoDMYqA&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=cuEm3L21qEKLAG6im1-xhg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVr9PT5HMgaK8S0qBYEcyxxUfR3hgXiNjxilZT9CZLEwQ&oe=6B2D6677",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée 19h‑00h à Nice, presque complète, arrivez tôt !",
-      "instagram": [
-        "damnpeach__"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhIhdTuIcJK/",
-      "lien_verifie": "https://www.instagram.com/p/DhIhdTuIcJK/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée Palais Nikaïa",
       "start": "2027-02-19T19:00:00.000Z",
       "venue": "Palais Nikaïa, Nice",
@@ -6395,8 +6685,9 @@
       "accroche": "Une soirée à ne pas manquer le 19 février 2027 au Palais Nikaïa.",
       "instagram": [
         "palaisnikaia"
-      ]
+      ],
+      "url_verifiee": "https://www.nikaia.fr",
+      "lien_verifie": "https://www.nikaia.fr"
     }
-  ],
-  "maj_instagram": "2026-12-20T20:12:25.943Z"
+  ]
 }

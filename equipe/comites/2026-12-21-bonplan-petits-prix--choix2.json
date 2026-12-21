@@ -1,0 +1,454 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "10 € max l'entrée",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Bon plan : sortir sur la Côte sans se ruiner. Gratuit ou petit prix, du 21 au 31 décembre.\n\n→ Sam 26 · Diego (CO) - All Night Long · Gustave – Hôtel Hermitage Monte-Carlo, Monaco · 18h00 · gratuit\n→ Sam 26 · Fréjus White Winter Party · Place Formigé, Fréjus · 19h00 · gratuit\nDancefloor en plein air et DJ set festif en plein cœur historique de Fréjus.\n→ Dim 27 · MANSORY MUZIK - Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after tech house et techno au cœur du Vieux Nice. @lantretechno @mansory.muzik\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #oldtownnice #nice #housemusic #clubbing"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (MANSORY MUZIK - Tech-House / Techno) : les styles musicaux Techno et House (ainsi que la mention tech house) sont indiqués dans la légende alors que le champ styles_sur_la_fiche est vide. Selon la règle Teufy, un style absent de la fiche ne doit pas apparaître.",
+  "le": "2026-12-21T10:47:56.317Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (MANSORY MUZIK - Tech-House / Techno) : les styles musicaux Techno et House (ainsi que la mention tech house) sont indiqués dans la légende alors que le champ styles_sur_la_fiche est vide. Selon la règle Teufy, un style absent de la fiche ne doit pas apparaître."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Infraction directe aux regles editoriales de Teufy : des styles musicaux non valides sont ajoutes dans le texte. La legende indique explicitement Techno et House entre parentheses et qualifie l after de tech house et techno pour la soiree MANSORY MUZIK, alors que le champ styles_sur_la_fiche est vide. Aucun style absent de la fiche source ne doit apparaitre dans nos publications.",
+   "corrections": [
+    "Supprimer toute mention des styles Techno et House, ainsi que les qualificatifs tech house et techno, dans la legende et le descriptif de la soiree a L Antre.",
+    "Retirer le hashtag #housemusic de la legende, aucun style house n etant valide sur les fiches des soirees presentees.",
+    "Faire verifier et relire les sources Resident Advisor des soirees 1 et 3 actuellement notees source_illisible pour garantir l exactitude absolue des horaires et tarifs avant toute republication."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus categorique suite au verdict bloquant de la redaction en chef et a la violation directe des regles de Teufy : les styles Techno et House ont ete ajoutes dans la legende et le descriptif alors que le champ styles_sur_la_fiche est vide. De plus, deux sources sur trois sont notees illisibles par la relecture, ce qui presente un risque majeur de desinformation aupres de notre communaute.",
+   "corrections": [
+    "Supprimer de la legende toutes les mentions Techno, House et tech house qui ne figurent pas dans le champ styles_sur_la_fiche de la soiree MANSORY MUZIK.",
+    "Retirer le hashtag #housemusic de la publication tant qu aucun style house n est officiellement confirme sur les fiches.",
+    "Faire corriger et valider la relecture des sources Resident Advisor pour les soirees a Monaco et Nice afin d attester la fiabilite des prix et horaires avant d envisager une reprogrammation."
+   ]
+  },
+  "avis": [
+   {
+    "id": "samuel-chaouch",
+    "nom": "Samuel Chaouch",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle : deux soirees sur trois ont un statut source_illisible sur tous les criteres essentiels (date, lieu, prix, artistes) et la troisieme n'est pas relue ; sortir ca detruit toute credibilite.",
+     "Infraction directe aux regles editoriales : la legende annonce des styles (Techno, House, Tech-House) alors que styles_sur_la_fiche est totalement vide pour les trois soirees.",
+     "Saturation et flop garanti : le format petits-prix a deja ete poste le 17 decembre pour un resultat lamentable (230 de portee, 0 enregistrement, 0 partage) ; repasser le meme angle quatre jours plus tard va achever notre portee."
+    ],
+    "risque": "Perdre la confiance de notre audience en publiant des infos non certifiees tout en envoyant un signal negatif a l'algorithme Instagram avec un contenu repetitif qui ne genere aucun partage.",
+    "amelioration": "Faire verifier techniquement les liens Resident Advisor par les relecteurs, nettoyer les styles inventes, et basculer sur une story interactive ou un meme video percutant sur les galeres de thunes en soiree pour relancer l'engagement plutot qu'un carrousel tiede."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la regle d or sur les styles musicaux : la fiche pour Mansory Muzik a un champ styles_sur_la_fiche vide, mais le texte de legende ajoute Techno et House, ce qui est strictement interdit tant que la source ne les valide pas.",
+     "Fiabilite des donnees desastreuse : deux soirees sur trois ont un statut de relecture source illisible par l equipe et la troisieme n est meme pas relue, ce qui rend la publication prematuree et risque de diffuser de fausses informations a notre communaute.",
+     "Incoherence totale avec notre cible et le test des 15 000 jeunes : proposer a des etudiants fauchies un pre-drink gratuit a l Hotel Hermitage Monte-Carlo a Monaco reflete une deconnexion complete de la realite du terrain, car le prix des consommations sur place va a l oppose de la promesse petit budget."
+    ],
+    "risque": "Perdre totalement la credibilite de Teufy aupres des 17-30 ans en annoncant des styles musicaux non confirmes et en envoyant des etudiants dans des etablissements de luxe inaccessibles malgre une entree libre.",
+    "amelioration": "Faire verifier manuellement les liens Resident Advisor par les relecteurs, supprimer la mention des genres non confirmes dans le titre de la troisieme soiree, et remplacer le plan palace a Monaco par un vrai spot etudiant accessible de Nice."
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux événements sur trois ont des sources déclarées illisibles par la relecture et le troisième n'est pas vérifié : lancer un carrousel sans certitude sur les horaires et la gratuité flingue notre réputation face à des plateformes comme Shotgun ou DICE.",
+     "Violation formelle de la règle éditoriale sur les styles : la légende annonce du style Techno et House pour la date à L'Antre alors que le champ styles_sur_la_fiche est strictement vide.",
+     "Ce format petits-prix a déjà fait un bide complet le 17 décembre avec zéro enregistrement : empiler sans ligne directrice un thé dansant chic à l'Hôtel Hermitage, une fête de place à Fréjus et un after obscur à 5h du matin ne convertira jamais les 15 000 jeunes de la cible."
+    ],
+    "risque": "Perdre définitivement la confiance de notre audience en envoyant des gens devant des portes closes ou des tarifs erronés, tout en sabotant notre reach organique avec un contenu non qualifié qui ne génère aucun partage.",
+    "amelioration": "Attendre la relecture effective des sources, éliminer les styles inventés et monter un vrai carrousel cohérent axé clubbing ou gros rassemblements festifs avec affiches officielles plutôt que d'enchaîner deux formats petits prix identiques en moins de dix jours."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux événements sur trois ont un statut de relecture source_illisible et le troisième n'est même pas relu, ce qui bafoue la règle élémentaire de ne publier aucune information non certifiée.",
+     "La légende annonce explicitement Techno et House pour L'Antre alors que le champ styles_sur_la_fiche est totalement vide, violant la consigne stricte interdisant d'ajouter un style absent de la fiche.",
+     "Le grand écart entre un after underground pointu à cinq heures du matin à L'Antre et une fête municipale familiale en plein air sur la place de Fréjus manque cruellement de cohérence pour séduire notre cœur de cible clubbing."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes de la région en publiant des horaires ou des tarifs non vérifiés sur des fiches illisibles, renvoyant une image d'amateurs face aux standards de Shotgun ou Dice.",
+    "amelioration": "Faire contrôler manuellement les liens Resident Advisor de L'Antre et de l'Hôtel Hermitage pour valider les données, intégrer formellement les styles musicaux dans les fiches sources, et remplacer l'animation de Fréjus par un véritable événement clubbing à petit prix."
+   },
+   {
+    "id": "clara-cohen",
+    "nom": "Clara Cohen",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux des trois fiches ont une relecture classee source illisible et la troisieme n est pas relue, ce qui viole l obligation de verifier dates, heures et prix a la source.",
+     "La legende ajoute les styles Techno et House pour L Antre alors que le champ des styles sur la fiche est totalement vide, ce qui enfreint la regle interdisant d inventer des genres musicaux.",
+     "Le format bon plan petits prix a deja ete diffuse le 17 decembre, ce qui cree une repetition trop rapprochee pour notre grille et fatigue la communaute."
+    ],
+    "risque": "Perdre la confiance des utilisateurs et renvoyer une image amateur face a Dice ou Shotgun en envoyant des jeunes a des soirees dont les horaires ou les tarifs sont faux.",
+    "amelioration": "Faire verifier manuellement les liens Resident Advisor par les relecteurs, nettoyer les styles non confirmes sur la fiche et reporter ce carrousel apres le 27 decembre pour respecter le rythme des formats."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite zero : deux sources sont classees illisibles par les relecteurs et la troisieme n'est meme pas relue, sans compter que des styles musicaux absents des fiches sont balances dans la legende en violation des regles Teufy.",
+     "Grand ecart incoherent : mettre dans un meme post un bar de palace a Monaco, une fete de village a Frejus et un after techno a 5h du matin a Nice ne cible personne et echoue totalement au test de pertinence des 15 000 jeunes.",
+     "Le format petit prix a deja floppe le 17 decembre avec 230 de portee et 0 engagement ; republier la meme formule 4 jours apres sans concept fort va plomber le compte."
+    ],
+    "risque": "Perdre toute credibilite aupres de la communaute en diffusant des soirees non verifiees et achever notre portee algorithmique avec un carrousel fourre-tout qui n'engendre aucun partage.",
+    "amelioration": "Supprimer ce post, attendre la validation stricte des fiches sources et concentrer nos efforts sur un contenu plus fort et tranche, comme un focus axe 100 % sur les veritables afters underground de la region."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Sources et datas catastrophiques : deux liens Resident Advisor sont coches source_illisible et le troisieme est pas_encore_relue. Pire, le robot injecte Techno et House dans le texte alors que le champ styles_sur_la_fiche est vide, violant la regle d or.",
+     "Direction artistique au point mort : une couverture titree 10 euros max sans energie visuelle, c est terne, sombre et triste dans la grille. On est a des annees-lumieres du standard Shotgun ou Dice a Paris qui claque sur Pinterest nightlife, il nous faut de la lumiere et du corail.",
+     "Ciblage et timing incoherents : on a deja balance un format petits-prix le 17 decembre, soit il y a 4 jours a peine. Proposer l Hotel Hermitage a Monaco comme plan etudiant sans argent est absurde des qu ils verront le prix d un verre sur place."
+    ],
+    "risque": "Passer pour un compte amateur sans rigueur editoriale avec des infos non verifiees et flinguer l esthetique du feed avec un visuel terne qui ne generera ni enregistrement ni partage.",
+    "amelioration": "Remplacer les events aux sources illisibles, supprimer les styles inventes et retravailler la couverture avec les teintes corail et creme de notre charte autour d une vraie affiche pour donner envie aux etudiants."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres sont sans appel : le precedent post petits-prix du 17 decembre a enregistre un score catastrophique avec 230 de portee, 0 partage et 0 enregistrement, prouvant que ce format sous cette forme ne capte pas notre audience.",
+     "Violation directe des regles de Teufy : deux soirees sur trois ont des sources Resident Advisor notees source_illisible par la relecture, et des styles absents des fiches ont ete ajoutes arbitrairement dans la legende.",
+     "Direction artistique defaillante : un carrousel sans vraie dynamique visuelle, sans photo de foule festive et sans mise en valeur des affiches sous la charte corail et creme donne un rendu terne et sombre qui echoue au test des 15 000 jeunes."
+    ],
+    "risque": "Perte de credibilite immediate aupres de notre communaute en publiant des donnees non verifiees, combinee a une chute d engagement sur l algorithme Instagram a cause d une couverture peu incitative.",
+    "amelioration": "Attendre la relecture complete des sources, nettoyer les styles inventes, et concevoir une couverture lumineuse basee sur une photo de foule reelle ou une affiche stylisee integree a la DA creme et corail."
+   }
+  ],
+  "debat": [
+   {
+    "id": "samuel-chaouch",
+    "repond_a": "camille-dupuis",
+    "argument": "Tu parles de corriger la direction artistique, mais on ne peut pas rattraper un post dont deux sources sur trois sont classees illisibles par la relecture et dont les genres musicaux sont purement inventes en legende. Tenter un sauvetage cosmetique sur des donnees fausses, c est la certitude de detruire notre credibilite aupres de l algorithme et de notre audience.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "dylan-barbier",
+    "argument": "Tu as totalement raison sur le grand ecart absurde. Proposer un avant-soiree a l Hotel Hermitage de Monaco sous l etiquette petits prix a des jeunes fauchies prouve une deconnexion complete avec le terrain, surtout quand la relecture n a meme pas pu valider la gratuite annoncee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "diego-colombo",
+    "repond_a": "margaux-mendy",
+    "argument": "Les chiffres que tu rappelles sont sans appel : le meme format a plafonne a 230 de portee avec zero engagement le 17 decembre. Insister quatre jours plus tard avec des soirees non certifiees empechera toute conversion et torpille notre promesse produit facon Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "solene-aubert",
+    "argument": "Je te rejoins a cent pour cent sur le manque de coherence. Envoyer des clubbers a un after a l Antre a 5h du matin en inventant les mentions Techno et House, tout en leur collant une kermesse a Frejus et un bar chic a Monaco, montre qu on ne respecte ni les lieux ni la scene locale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-cohen",
+    "repond_a": "samuel-chaouch",
+    "argument": "Ton rappel sur la violation de la regle editoriale est imparable. Injecter Techno et House dans le texte alors que le champ styles_sur_la_fiche est deseperement vide bafoue l ethique Teufy. Notre ton de marque repose sur l exactitude absolue, pas sur des suppositions.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "diego-colombo",
+    "argument": "Tu as parfaitement cerne le probleme. Aucun potentiel de viralite ni de partage avec une compilation indigeste et non verifiee. Sans concept fort ni donnees fiables, ce post est mort-ne et va juste plomber le reach du compte pour la semaine.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "samuel-chaouch",
+    "argument": "Tu m as convaincue sur l impossibilite de corriger. Meme si j esperais sauver le visuel avec notre charte corail et creme, on ne peut pas maquiller des fiches declarees illisibles et des styles musicaux rajoutes au doigt mouille. Je change mon vote en refus ferme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "clara-cohen",
+    "argument": "Je m aligne totalement avec toi. Au-dela de la DA plate qui ne remplit pas le test des 15 000 jeunes, republier un format use qui bafoue la charte de verification d information est un carton rouge direct pour l image du feed.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "samuel-chaouch",
+    "solene-aubert",
+    "diego-colombo",
+    "amine-santos",
+    "clara-cohen",
+    "dylan-barbier"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix--choix2",
+   "titre": "10 € max l'entrée",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Bon plan : sortir sur la Côte sans se ruiner. Gratuit ou petit prix, du 21 au 31 décembre.\n\n→ Sam 26 · Diego (CO) - All Night Long · Gustave – Hôtel Hermitage Monte-Carlo, Monaco · 18h00 · gratuit\n→ Sam 26 · Fréjus White Winter Party · Place Formigé, Fréjus · 19h00 · gratuit\nDancefloor en plein air et DJ set festif en plein cœur historique de Fréjus.\n→ Dim 27 · MANSORY MUZIK · L'Antre, Nice · 05h00 · 10 €\nProlonge ton samedi soir avec un after au cœur du Vieux Nice. @lantretechno @mansory.muzik\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #oldtownnice #nice #clubbing"
+  },
+  "decision": "valide",
+  "motif": "La redaction en chef a valide le post, la verification des faits est conforme sans erreur et la legende a ete integralement purgee des styles musicaux non confirmes. Les comptes tagues font partie de la liste verifiee, les tarifs et horaires correspondent aux fiches et aucune regle bloquante du directeur n'est enfreinte.",
+  "le": "2026-12-21T10:47:56.317Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle a été parfaitement nettoyée selon les exigences : toutes les mentions de styles musicaux non confirmés (techno, tech house, house) ont été retirées, les comptes tagués figurent bien dans la liste des comptes vérifiés, et chaque fait mentionné (date, horaire, lieu et prix) est rigoureusement conforme aux fiches des soirées. La promesse du titre de sélection à 10 € maximum est respectée.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La redaction en chef a valide le post, la verification des faits est conforme sans erreur et la legende a ete integralement purgee des styles musicaux non confirmes. Les comptes tagues font partie de la liste verifiee, les tarifs et horaires correspondent aux fiches et aucune regle bloquante du directeur n'est enfreinte.",
+   "corrections": [
+    "S'assurer que la direction artistique des 5 slides s'appuie sur la charte corail et creme avec de vraies affiches officielles pour dynamiser la grille et eviter un rendu terne.",
+    "Veiller a ce que le visuel de couverture valorise clairement la promesse des petits prix sans elements sombres qui desserviraient la portee."
+   ]
+  },
+  "avis": [
+   {
+    "id": "samuel-chaouch",
+    "nom": "Samuel Chaouch",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle : deux soirees sur trois ont un statut source_illisible sur tous les criteres essentiels (date, lieu, prix, artistes) et la troisieme n'est pas relue ; sortir ca detruit toute credibilite.",
+     "Infraction directe aux regles editoriales : la legende annonce des styles (Techno, House, Tech-House) alors que styles_sur_la_fiche est totalement vide pour les trois soirees.",
+     "Saturation et flop garanti : le format petits-prix a deja ete poste le 17 decembre pour un resultat lamentable (230 de portee, 0 enregistrement, 0 partage) ; repasser le meme angle quatre jours plus tard va achever notre portee."
+    ],
+    "risque": "Perdre la confiance de notre audience en publiant des infos non certifiees tout en envoyant un signal negatif a l'algorithme Instagram avec un contenu repetitif qui ne genere aucun partage.",
+    "amelioration": "Faire verifier techniquement les liens Resident Advisor par les relecteurs, nettoyer les styles inventes, et basculer sur une story interactive ou un meme video percutant sur les galeres de thunes en soiree pour relancer l'engagement plutot qu'un carrousel tiede."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation flagrante de la regle d or sur les styles musicaux : la fiche pour Mansory Muzik a un champ styles_sur_la_fiche vide, mais le texte de legende ajoute Techno et House, ce qui est strictement interdit tant que la source ne les valide pas.",
+     "Fiabilite des donnees desastreuse : deux soirees sur trois ont un statut de relecture source illisible par l equipe et la troisieme n est meme pas relue, ce qui rend la publication prematuree et risque de diffuser de fausses informations a notre communaute.",
+     "Incoherence totale avec notre cible et le test des 15 000 jeunes : proposer a des etudiants fauchies un pre-drink gratuit a l Hotel Hermitage Monte-Carlo a Monaco reflete une deconnexion complete de la realite du terrain, car le prix des consommations sur place va a l oppose de la promesse petit budget."
+    ],
+    "risque": "Perdre totalement la credibilite de Teufy aupres des 17-30 ans en annoncant des styles musicaux non confirmes et en envoyant des etudiants dans des etablissements de luxe inaccessibles malgre une entree libre.",
+    "amelioration": "Faire verifier manuellement les liens Resident Advisor par les relecteurs, supprimer la mention des genres non confirmes dans le titre de la troisieme soiree, et remplacer le plan palace a Monaco par un vrai spot etudiant accessible de Nice."
+   },
+   {
+    "id": "diego-colombo",
+    "nom": "Diego Colombo",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux événements sur trois ont des sources déclarées illisibles par la relecture et le troisième n'est pas vérifié : lancer un carrousel sans certitude sur les horaires et la gratuité flingue notre réputation face à des plateformes comme Shotgun ou DICE.",
+     "Violation formelle de la règle éditoriale sur les styles : la légende annonce du style Techno et House pour la date à L'Antre alors que le champ styles_sur_la_fiche est strictement vide.",
+     "Ce format petits-prix a déjà fait un bide complet le 17 décembre avec zéro enregistrement : empiler sans ligne directrice un thé dansant chic à l'Hôtel Hermitage, une fête de place à Fréjus et un after obscur à 5h du matin ne convertira jamais les 15 000 jeunes de la cible."
+    ],
+    "risque": "Perdre définitivement la confiance de notre audience en envoyant des gens devant des portes closes ou des tarifs erronés, tout en sabotant notre reach organique avec un contenu non qualifié qui ne génère aucun partage.",
+    "amelioration": "Attendre la relecture effective des sources, éliminer les styles inventés et monter un vrai carrousel cohérent axé clubbing ou gros rassemblements festifs avec affiches officielles plutôt que d'enchaîner deux formats petits prix identiques en moins de dix jours."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux événements sur trois ont un statut de relecture source_illisible et le troisième n'est même pas relu, ce qui bafoue la règle élémentaire de ne publier aucune information non certifiée.",
+     "La légende annonce explicitement Techno et House pour L'Antre alors que le champ styles_sur_la_fiche est totalement vide, violant la consigne stricte interdisant d'ajouter un style absent de la fiche.",
+     "Le grand écart entre un after underground pointu à cinq heures du matin à L'Antre et une fête municipale familiale en plein air sur la place de Fréjus manque cruellement de cohérence pour séduire notre cœur de cible clubbing."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes de la région en publiant des horaires ou des tarifs non vérifiés sur des fiches illisibles, renvoyant une image d'amateurs face aux standards de Shotgun ou Dice.",
+    "amelioration": "Faire contrôler manuellement les liens Resident Advisor de L'Antre et de l'Hôtel Hermitage pour valider les données, intégrer formellement les styles musicaux dans les fiches sources, et remplacer l'animation de Fréjus par un véritable événement clubbing à petit prix."
+   },
+   {
+    "id": "clara-cohen",
+    "nom": "Clara Cohen",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Deux des trois fiches ont une relecture classee source illisible et la troisieme n est pas relue, ce qui viole l obligation de verifier dates, heures et prix a la source.",
+     "La legende ajoute les styles Techno et House pour L Antre alors que le champ des styles sur la fiche est totalement vide, ce qui enfreint la regle interdisant d inventer des genres musicaux.",
+     "Le format bon plan petits prix a deja ete diffuse le 17 decembre, ce qui cree une repetition trop rapprochee pour notre grille et fatigue la communaute."
+    ],
+    "risque": "Perdre la confiance des utilisateurs et renvoyer une image amateur face a Dice ou Shotgun en envoyant des jeunes a des soirees dont les horaires ou les tarifs sont faux.",
+    "amelioration": "Faire verifier manuellement les liens Resident Advisor par les relecteurs, nettoyer les styles non confirmes sur la fiche et reporter ce carrousel apres le 27 decembre pour respecter le rythme des formats."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite zero : deux sources sont classees illisibles par les relecteurs et la troisieme n'est meme pas relue, sans compter que des styles musicaux absents des fiches sont balances dans la legende en violation des regles Teufy.",
+     "Grand ecart incoherent : mettre dans un meme post un bar de palace a Monaco, une fete de village a Frejus et un after techno a 5h du matin a Nice ne cible personne et echoue totalement au test de pertinence des 15 000 jeunes.",
+     "Le format petit prix a deja floppe le 17 decembre avec 230 de portee et 0 engagement ; republier la meme formule 4 jours apres sans concept fort va plomber le compte."
+    ],
+    "risque": "Perdre toute credibilite aupres de la communaute en diffusant des soirees non verifiees et achever notre portee algorithmique avec un carrousel fourre-tout qui n'engendre aucun partage.",
+    "amelioration": "Supprimer ce post, attendre la validation stricte des fiches sources et concentrer nos efforts sur un contenu plus fort et tranche, comme un focus axe 100 % sur les veritables afters underground de la region."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Sources et datas catastrophiques : deux liens Resident Advisor sont coches source_illisible et le troisieme est pas_encore_relue. Pire, le robot injecte Techno et House dans le texte alors que le champ styles_sur_la_fiche est vide, violant la regle d or.",
+     "Direction artistique au point mort : une couverture titree 10 euros max sans energie visuelle, c est terne, sombre et triste dans la grille. On est a des annees-lumieres du standard Shotgun ou Dice a Paris qui claque sur Pinterest nightlife, il nous faut de la lumiere et du corail.",
+     "Ciblage et timing incoherents : on a deja balance un format petits-prix le 17 decembre, soit il y a 4 jours a peine. Proposer l Hotel Hermitage a Monaco comme plan etudiant sans argent est absurde des qu ils verront le prix d un verre sur place."
+    ],
+    "risque": "Passer pour un compte amateur sans rigueur editoriale avec des infos non verifiees et flinguer l esthetique du feed avec un visuel terne qui ne generera ni enregistrement ni partage.",
+    "amelioration": "Remplacer les events aux sources illisibles, supprimer les styles inventes et retravailler la couverture avec les teintes corail et creme de notre charte autour d une vraie affiche pour donner envie aux etudiants."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres sont sans appel : le precedent post petits-prix du 17 decembre a enregistre un score catastrophique avec 230 de portee, 0 partage et 0 enregistrement, prouvant que ce format sous cette forme ne capte pas notre audience.",
+     "Violation directe des regles de Teufy : deux soirees sur trois ont des sources Resident Advisor notees source_illisible par la relecture, et des styles absents des fiches ont ete ajoutes arbitrairement dans la legende.",
+     "Direction artistique defaillante : un carrousel sans vraie dynamique visuelle, sans photo de foule festive et sans mise en valeur des affiches sous la charte corail et creme donne un rendu terne et sombre qui echoue au test des 15 000 jeunes."
+    ],
+    "risque": "Perte de credibilite immediate aupres de notre communaute en publiant des donnees non verifiees, combinee a une chute d engagement sur l algorithme Instagram a cause d une couverture peu incitative.",
+    "amelioration": "Attendre la relecture complete des sources, nettoyer les styles inventes, et concevoir une couverture lumineuse basee sur une photo de foule reelle ou une affiche stylisee integree a la DA creme et corail."
+   }
+  ],
+  "debat": [
+   {
+    "id": "samuel-chaouch",
+    "repond_a": "camille-dupuis",
+    "argument": "Tu parles de corriger la direction artistique, mais on ne peut pas rattraper un post dont deux sources sur trois sont classees illisibles par la relecture et dont les genres musicaux sont purement inventes en legende. Tenter un sauvetage cosmetique sur des donnees fausses, c est la certitude de detruire notre credibilite aupres de l algorithme et de notre audience.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "dylan-barbier",
+    "argument": "Tu as totalement raison sur le grand ecart absurde. Proposer un avant-soiree a l Hotel Hermitage de Monaco sous l etiquette petits prix a des jeunes fauchies prouve une deconnexion complete avec le terrain, surtout quand la relecture n a meme pas pu valider la gratuite annoncee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "diego-colombo",
+    "repond_a": "margaux-mendy",
+    "argument": "Les chiffres que tu rappelles sont sans appel : le meme format a plafonne a 230 de portee avec zero engagement le 17 decembre. Insister quatre jours plus tard avec des soirees non certifiees empechera toute conversion et torpille notre promesse produit facon Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "solene-aubert",
+    "argument": "Je te rejoins a cent pour cent sur le manque de coherence. Envoyer des clubbers a un after a l Antre a 5h du matin en inventant les mentions Techno et House, tout en leur collant une kermesse a Frejus et un bar chic a Monaco, montre qu on ne respecte ni les lieux ni la scene locale.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-cohen",
+    "repond_a": "samuel-chaouch",
+    "argument": "Ton rappel sur la violation de la regle editoriale est imparable. Injecter Techno et House dans le texte alors que le champ styles_sur_la_fiche est deseperement vide bafoue l ethique Teufy. Notre ton de marque repose sur l exactitude absolue, pas sur des suppositions.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "diego-colombo",
+    "argument": "Tu as parfaitement cerne le probleme. Aucun potentiel de viralite ni de partage avec une compilation indigeste et non verifiee. Sans concept fort ni donnees fiables, ce post est mort-ne et va juste plomber le reach du compte pour la semaine.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "samuel-chaouch",
+    "argument": "Tu m as convaincue sur l impossibilite de corriger. Meme si j esperais sauver le visuel avec notre charte corail et creme, on ne peut pas maquiller des fiches declarees illisibles et des styles musicaux rajoutes au doigt mouille. Je change mon vote en refus ferme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "clara-cohen",
+    "argument": "Je m aligne totalement avec toi. Au-dela de la DA plate qui ne remplit pas le test des 15 000 jeunes, republier un format use qui bafoue la charte de verification d information est un carton rouge direct pour l image du feed.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "victor-meziane",
+    "salome-lemoine",
+    "laura-santos",
+    "emma-bouzid",
+    "paul-bonnet",
+    "quentin-rolland"
+   ]
+  }
+ }
+]

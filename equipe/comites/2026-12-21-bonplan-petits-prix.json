@@ -1,0 +1,702 @@
+[
+ {
+  "post": {
+   "id": "bonplan-petits-prix",
+   "titre": "8 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Du 26 décembre au 29 janvier, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.\n- Soirées à Beaulieu-sur-Mer, Mandelieu-la-Napoule, Cannes et Monaco du 26 décembre au 29 janvier\n\n- La plus attendue : Kaaris · Live Showcase · Sky Club · Casino De Beaulieu.\n\n→ Sam 26 déc · Kaaris · Live Showcase · Sky Club · Casino De Beaulieu · Sky Club – Casino de Beaulieu · 23h30 · 26 €\n@casinodebeaulieu\n→ Jeu 31 déc · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set clubbing et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 déc · Glass Club / New Year's Eve 2027 · Glass Club Cannes · 22h00 · 49,99 €\n@glass_club_cannes\n→ Jeu 31 déc · Le Jimmy'z Monte-Carlo fête le Nouvel An ! · Jimmy’z, Monaco · 23h00 · 55 €\nCerrone aux platines du Jimmy'z pour fêter le passage à 2027 à Monte-Carlo. @montecarlosbm @jimmyzmc\n→ Jeu 31 déc · NEW YEAR FAST PASS HIGH CLUB (Latino · Rap) · High Club, Nice · 23h00 · 40 €\nPasse le Nouvel An sur la Promenade des Anglais avec deux salles et pass. @highclubnice\n→ Jeu 31 déc · New Years Eve – Gatsby Edition · OMA, Nice · 23h30 · 14,3 €\n@oma_club_\n→ Ven 8 janv · DJ Lucky (Cactus Jack DJ) · OMA, Nice · 23h55 · 14,3 €\n@oma_club_ @djlucky_official\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 19,49 €\nFakear en live clubbing intimiste au Frigo 16 avec le Festival Crossover. @pandaevents06 @frigo.16\n\nTu sors où du 26 décembre au 29 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cannesbynight #dancehall #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 2 (New Year's Eve : Le Grand Réveillon) : la mention 'Concert live, DJ set clubbing' annonce des styles et formats absents du champ styles_sur_la_fiche, qui est vide. ; Soirée 4 (Le Jimmy'z Monte-Carlo fête le Nouvel An !) : l'artiste Cerrone est cité dans la légende alors qu'il n'apparaît dans aucun champ officiel de la fiche (nom, lieu ou styles). ; Soirée 5 (NEW YEAR FAST PASS HIGH CLUB) : le style 'Rap' est ajouté dans la légende mais est absent de styles_sur_la_fiche (seul 'hip-hop' est présent). Les mentions 'sur la Promenade des Anglais' et 'deux salles' ne figurent pas non plus sur la fiche. ; Soirée 8 (Crossover Club - Fakear) : le style et ambiance 'live clubbing intimiste' n'apparaissent pas dans styles_sur_la_fiche, qui est vide. ; Légende générale : la liste des villes ('Beaulieu-sur-Mer, Mandelieu-la-Napoule, Cannes et Monaco') omet Nice, alors que la moitié des soirées du post (soirées 5, 6, 7 et 8) s'y déroulent. ; Légende générale : présence du hashtag #dancehall alors qu'aucun événement de la sélection ne propose ce style musical.",
+  "le": "2026-12-21T10:47:56.317Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 2 (New Year's Eve : Le Grand Réveillon) : la mention 'Concert live, DJ set clubbing' annonce des styles et formats absents du champ styles_sur_la_fiche, qui est vide.",
+    "Soirée 4 (Le Jimmy'z Monte-Carlo fête le Nouvel An !) : l'artiste Cerrone est cité dans la légende alors qu'il n'apparaît dans aucun champ officiel de la fiche (nom, lieu ou styles).",
+    "Soirée 5 (NEW YEAR FAST PASS HIGH CLUB) : le style 'Rap' est ajouté dans la légende mais est absent de styles_sur_la_fiche (seul 'hip-hop' est présent). Les mentions 'sur la Promenade des Anglais' et 'deux salles' ne figurent pas non plus sur la fiche.",
+    "Soirée 8 (Crossover Club - Fakear) : le style et ambiance 'live clubbing intimiste' n'apparaissent pas dans styles_sur_la_fiche, qui est vide.",
+    "Légende générale : la liste des villes ('Beaulieu-sur-Mer, Mandelieu-la-Napoule, Cannes et Monaco') omet Nice, alors que la moitié des soirées du post (soirées 5, 6, 7 et 8) s'y déroulent.",
+    "Légende générale : présence du hashtag #dancehall alors qu'aucun événement de la sélection ne propose ce style musical."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Plusieurs informations écrites dans la légende ne figurent pas sur les fiches des soirées : l'ajout du style 'Rap' ainsi que les mentions 'sur la Promenade des Anglais' et 'deux salles' pour le High Club sont inventés, et le hashtag #dancehall ne correspond à aucun événement de la sélection. La règle Teufy est absolue : aucune information non vérifiée sur la fiche ne doit être publiée.",
+   "corrections": [
+    "Supprimer la mention 'Rap' pour le High Club (seul 'hip-hop' figure sur la fiche)",
+    "Retirer les précisions 'sur la Promenade des Anglais' et 'deux salles' pour le High Club car elles n'apparaissent nulle part sur la fiche",
+    "Supprimer le hashtag #dancehall de la légende, ce style étant absent de l'ensemble des fiches de la sélection",
+    "Ajouter Nice dans la liste d'introduction des villes où se déroulent les événements pour respecter le contenu réel de la sélection"
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse la publication en raison du non-respect de la regle absolue de Teufy : plusieurs informations presentes dans la legende sont absentes des fiches sources ou inventees (mentions de style Rap, deux salles et Promenade des Anglais pour le High Club, artiste Cerrone non specifie dans les champs officiels, hashtag #dancehall sans rapport avec la programmation). De plus, le grand ecart musical sous une variante techno ne reussit pas le test des 15 000 personnes.",
+   "corrections": [
+    "Supprimer la mention 'Rap' et les ajouts 'sur la Promenade des Anglais' et 'deux salles' pour la soiree du High Club car ils ne figurent pas sur la fiche source",
+    "Retirer la mention de Cerrone pour le Jimmy'z Monte-Carlo ou l'ajouter prealablement aux champs officiels de la fiche source apres verification",
+    "Supprimer le hashtag #dancehall qui ne correspond a aucun des evenements presentes",
+    "Ajouter Nice dans la liste d'introduction des communes concernees par la selection",
+    "Retravailler la coherence musicale de la selection ou requalifier la variante qui ne correspond en rien a de la techno"
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Dissonance totale entre la variante affichée techno et le contenu réel qui mêle rap avec Kaaris ou DJ Lucky, disco avec Cerrone et pop-rock au pub ; un ciblage algorithmique aussi brouillon fait fuir l'audience et détruit le temps de rétention.",
+     "Non-respect des règles de vérification : six fiches d'événements sur huit sont marquées en source illisible et deux ne sont pas encore relues, sans styles validés dans les sources.",
+     "Temporalité bancale étalée sur plus d'un mois (du 26 décembre au 29 janvier) qui noie cinq soirées du réveillon du Nouvel An au milieu de dates isolées, annihilant l'incitation à l'enregistrement immédiat."
+    ],
+    "risque": "Perte de crédibilité sur le positionnement musical et décrochage algorithmique lié à un taux d'enregistrement et de complétion nul causé par une promesse non tenue.",
+    "amelioration": "Supprimer ce post fourre-tout pour créer à la place un carrousel liste ultra-ciblé spécial réveillon du 31 décembre, en ne retenant que les fiches dont la relecture et les styles musicaux sont formellement validés par la source."
+   },
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Rupture totale de la promesse de niche : la variante est étiquetée techno alors que la sélection propose Kaaris, DJ Lucky (rap US), du pop-rock au O'Sullivans et du latino au High Club. Devant 15 000 personnes, ce manque de cohérence musicale tue l'engagement et fait fuir la cible.",
+     "Fiabilité des données compromise : 5 événements ont un statut de relecture source_illisible et 2 ne sont pas encore relus. Publier des dates, prix ou horaires non confirmés va directement à l'encontre de la charte Teufy.",
+     "Éparpillement du calendrier : étaler un carrousel du 26 décembre au 29 janvier avec 5 soirées concentrées sur le seul réveillon du 31 crée un doublon inutile après les récents posts du 16 et du 19 décembre sur le Nouvel An."
+    ],
+    "risque": "Perdre la confiance de notre audience jeune avec une promesse de style trompeuse et relayer des informations erronées en raison de sources illisibles.",
+    "amelioration": "Recadrer le post sur une période courte et cohérente, supprimer les soirées dont la source est illisible, et faire correspondre rigoureusement l'étiquette de style avec le contenu réel de la programmation."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Schizophrénie totale de curation : le post est enregistré sous la variante techno, mais nous empilons Kaaris, un pub irlandais pop-rock et une soirée latino-rap au High Club. Une plateforme comme DICE ou Shotgun ne ferait jamais un tel contresens, cela massacre notre identité de marque auprès du public clubbing.",
+     "Violation des règles de vérification : cinq soirées sur huit sont classées source illisible et deux ne sont même pas relues. En prime, l'ajout explicite de la mention Latino Rap sur le High Club contrevient à la règle stricte sur les styles absents de la source.",
+     "Éparpillement éditorial grossier : condenser cinq soirées du Nouvel An entre un showcase le 26 décembre et Fakear le 29 janvier sous un titre bateau prive le contenu de tout impact auprès des 15 000 jeunes ciblés."
+    ],
+    "risque": "Décrédibiliser Teufy en passant pour des algorithmes aveugles dénués de culture musicale, faisant fuir les amateurs de musiques électroniques avec une sélection fourre-tout.",
+    "amelioration": "Scinder ce contenu pour assumer un parti pris clair : d'un côté un véritable carrousel 100 % Réveillon du 31 décembre, et de l'autre une curation de genre musicale cohérente une fois les sources relues et validées."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Incoherence musicale et narrative absolue : ce post empile un showcase rap de Kaaris, un pub pop-rock a Mandelieu, du disco chic avec Cerrone au Jimmy'z et de la trap US a l'OMA. Il n'y a aucune histoire, aucune vibration clubbing credible pour le public des 17-30 ans.",
+     "Fiabilite critique des informations : 5 soirees sur 8 affichent un statut de relecture source_illisible et 2 ne sont pas encore relues. Publier des dates, prix ou horaires non verifies detruit la credibilite pro voulue par Teufy.",
+     "Overdose du 31 decembre et calendrier artificiel : 5 evenements sur 8 se deroulent le soir du Nouvel An, alors que deux posts specialises ont deja ete publies les 16 et 19 decembre. Etaler artificiellement le reste jusqu'au 29 janvier gache la lecture de l'agenda."
+    ],
+    "risque": "Passer pour un compte amateur aupres des 15 000 jeunes de la Cote d'Azur en diffusant des soirees non certifiees et un patchwork sans ligne directrice.",
+    "amelioration": "Attendre la validation reelle des fiches et scinder le contenu en vrais carrousels a identite forte, par exemple un carrousel dedie aux nuits electroniques avec leurs affiches officielles et un recit clair pour chaque lieu."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Six soirées sur huit ont des fiches marquées source illisible ou non relues par l'équipe, ce qui enfreint directement la règle de Teufy sur l'exactitude stricte des informations.",
+     "La mention Latino Rap pour le High Club viole l'interdiction d'inventer des styles musicaux, puisque le relecteur a explicitement validé que ces styles sont absents de la source.",
+     "Le grand écart musical et temporel entre Kaaris, Fakear, le rock de pub et le disco de Cerrone sur plus d'un mois noie totalement la proposition de valeur pour notre cible de 17 à 30 ans."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes en relayant des tarifs ou des horaires faux issus de sources non vérifiées, tout en générant un taux d'engagement catastrophique à cause d'une sélection fourre-tout sans promesse claire.",
+    "amelioration": "Recalibrer immédiatement sur un format commercial fort et vérifier les liens. Je propose trois idées de remplacement : 1) Un Reel POV humoristique 'Quand tu dois choisir entre Kaaris à Beaulieu et Cerrone au Jimmyz pour le Nouvel An'. 2) Un carrousel 100 % commercial et urbain 'Où fêter le Nouvel An si tu n'écoutes que du rap et du shatta' centré sur l'OMA, le High Club et le Sky Club. 3) Un carrousel focus clubbing grand format 'Les têtes d'affiche de janvier sur la Côte' mettant uniquement en avant les visuels officiels de Fakear et DJ Lucky avec des dates et prix certifiés."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des données compromise : 5 fiches d'événements sont classées en 'source_illisible' et 2 en 'pas_encore_relue', ce qui enfreint directement la règle de Teufy sur l'exactitude des prix, dates et lieux.",
+     "Saturation algorithmique : nos métriques du 19 décembre sur une sélection similaire du réveillon affichent 306 de portée et 0 enregistrement ; recycler un troisième post axé sur le 31 décembre en moins d'une semaine va plomber le taux d'engagement global.",
+     "Cohérence éditoriale et cible étudiante inexistantes : mixer Kaaris, du rock-pop et de l'électro sur une amplitude incohérente de 35 jours avec des entrées à 40 € ou 55 € ne crée aucun déclencheur d'enregistrement chez les 17-30 ans."
+    ],
+    "risque": "Perte d'abonnés et rupture de confiance avec l'audience étudiante en publiant des tarifs non certifiés sur un catalogue sans ligne directrice, générant un reach minimal.",
+    "amelioration": "Attendre la validation complète des sources et scinder la sélection en deux tops ciblés et lisibles : un classement d'urgence pour le réveillon axé sur les petits budgets, puis un top reprise pour fin janvier avec Fakear et OMA."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Curation bordélique : empiler cinq soirées du Nouvel An au milieu d'un grand écart temporel de plus d'un mois entre Kaaris et Fakear n'a aucun sens pour l'utilisateur qui cherche un guide clair.",
+     "Infraction directe aux règles Teufy : la mention Latino et Rap pour le High Club a été ajoutée dans la légende alors que la relecture indique explicitement que les styles sont absents de la source.",
+     "La promesse éditoriale et la DA sont confuses : le post est tagué en variante techno alors qu'on y trouve du rap, de la pop-rock et du disco, avec une couverture trop sombre qui manque de relief et de nos codes crème et corail."
+    ],
+    "risque": "Passer pour des amateurs auprès de notre cœur de cible en publiant un fourre-tout mal sourcé avec des infos non vérifiées et une grille terne indigne du standard Shotgun.",
+    "amelioration": "Supprimer la mention Latino et Rap non sourcée sur le High Club, resserrer la sélection sur un vrai spécial Nouvel An cohérent et injecter une couverture lumineuse mettant en avant les vraies affiches et une capture vidéo de l'appli en usage."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le grand écart de programmation va tuer le taux de complétion : le robot classe la variante en techno mais aligne Kaaris, du pop-rock, du disco et du rap US sur 10 slides, ce qui dilue l audience cible et détruit nos métriques de partage.",
+     "La promesse visuelle et la DA de couverture ne passent pas le test de la grille : un titre générique sans parti pris coloré fort (crème, corail, lumière) donne un rendu terne et sombre qui n incitera aucun des 15 000 jeunes ciblés à swiper.",
+     "Cinq fiches sur huit présentent une source illisible et des styles inventés dans la légende pour le High Club, ce qui viole nos règles éditoriales et risque de nous faire perdre notre crédibilité face aux standards Shotgun ou Dice."
+    ],
+    "risque": "Un décrochage algorithmique immédiat avec une portée bloquée sous les 300 impressions et aucun enregistrement, causé par une couverture trop sombre dans le feed et une promesse musicale confuse.",
+    "amelioration": "Resserrer la sélection sur un carrousel thématique lisible (par exemple le réveillon du 31 décembre), habiller la première slide avec notre charte lumineuse corail/crème et une vraie photo de foule vibrante, puis purger les fiches non vérifiées."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "noah-perrin",
+    "argument": "Noah propose de corriger la maquette, mais aucune retouche ne peut sauver un ciblage algorithmique sabote : coller l etiquette techno sur un carrousel qui melange Kaaris, un pub pop-rock et du disco detruit completement les signaux d interet et garantit un taux de completion proche de zero.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux envisage une correction visuelle, mais le probleme de fond reste le format : infliger 10 slides eparpillees sur 35 jours sans fil conducteur tue immediatement l attention des 17-30 ans des les premieres secondes de swipe.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "noah-perrin",
+    "argument": "Je rejoins le constat de Noah sur le cote bordelique, mais corriger ne suffit pas : brander techno une selection qui affiche du rap US et du latino viole la promesse du post et degrade notre image de marque face a des references comme Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoe a parfaitement raison sur la saturation du 31 decembre : l audience locale est deja servie par nos posts precedents, et empiler des soirees non verifiees au Jimmy z ou a l OMA sous un faux label musical montre une meconnaissance totale de la realite des clubs azuréens.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "loic-guerin",
+    "argument": "Loic met le doigt sur l infraction majeure : ajouter arbitrairement la mention Latino Rap pour le High Club alors que la source l exclut et maintenir six fiches sans validation de source enfreint directement la regle absolue de Teufy sur l exactitude des donnees.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste a vu juste sur la perte de confiance : balancer des tarifs a 40 ou 50 euros sans confirmation fiable pour des soirees qui ne correspondent pas au genre annonce va declencher des retours negatifs et un desabonnement massif de notre public etudiant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya m a convaincu : je pensais pouvoir rattraper la DA avec nos codes creme et corail, mais aligner des informations non verifiees et des genres inventes est incompatible avec le standard pro impose par la direction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lea-laurent",
+    "argument": "L argument de Lea sur le decrochage algorithmique est imparable : meme en rehaussant la luminosite de la couverture, un carrousel fourre-tout base sur des fiches illisibles n obtiendra ni partages ni enregistrements dans la grille.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "lea-laurent",
+    "baptiste-garcia",
+    "loic-guerin",
+    "louna-pereira",
+    "inaya-ricci",
+    "zoe-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix",
+   "titre": "8 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Du 26 décembre au 29 janvier, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.\n- Soirées à Beaulieu-sur-Mer, Mandelieu-la-Napoule, Cannes, Monaco et Nice du 26 décembre au 29 janvier\n\n- La plus attendue : Kaaris · Live Showcase · Sky Club · Casino De Beaulieu.\n\n→ Sam 26 déc · Kaaris · Live Showcase · Sky Club · Casino De Beaulieu · Sky Club – Casino de Beaulieu · 23h30 · 26 €\n@casinodebeaulieu\n→ Jeu 31 déc · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set clubbing et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 déc · Glass Club / New Year's Eve 2027 · Glass Club Cannes · 22h00 · 49,99 €\n@glass_club_cannes\n→ Jeu 31 déc · Le Jimmy'z Monte-Carlo fête le Nouvel An ! · Jimmy’z, Monaco · 23h00 · 55 €\nPour fêter le passage à 2027 à Monte-Carlo. @montecarlosbm @jimmyzmc\n→ Jeu 31 déc · NEW YEAR FAST PASS HIGH CLUB (Latino) · High Club, Nice · 23h00 · 40 €\nPasse le Nouvel An avec pass. @highclubnice\n→ Jeu 31 déc · New Years Eve – Gatsby Edition · OMA, Nice · 23h30 · 14,3 €\n@oma_club_\n→ Ven 8 janv · DJ Lucky (Cactus Jack DJ) · OMA, Nice · 23h55 · 14,3 €\n@oma_club_ @djlucky_official\n→ Ven 29 janv · Crossover Club - Fakear · Frigo 16, Nice · 20h00 · 19,49 €\nFakear en live clubbing intimiste au Frigo 16 avec le Festival Crossover. @pandaevents06 @frigo.16\n\nTu sors où du 26 décembre au 29 janvier ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cannesbynight #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 2 (O'Sullivans Mandelieu) : le style 'clubbing' et la précision 'face a la plage du Chateau' ne figurent pas dans les champs officiels de la fiche (styles_sur_la_fiche est vide et le champ lieu n'indique que 'O'Sullivans Mandelieu, Mandelieu-la-Napoule'). ; Soirée 8 (Crossover Club - Fakear) : la promesse d'ambiance et de style 'live clubbing intimiste' ne figure pas sur la fiche (le champ styles_sur_la_fiche est vide).",
+  "le": "2026-12-21T10:47:56.317Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 2 (O'Sullivans Mandelieu) : le style 'clubbing' et la précision 'face a la plage du Chateau' ne figurent pas dans les champs officiels de la fiche (styles_sur_la_fiche est vide et le champ lieu n'indique que 'O'Sullivans Mandelieu, Mandelieu-la-Napoule').",
+    "Soirée 8 (Crossover Club - Fakear) : la promesse d'ambiance et de style 'live clubbing intimiste' ne figure pas sur la fiche (le champ styles_sur_la_fiche est vide)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient des affirmations et des qualificatifs de style musical non conformes aux champs officiels des fiches : la mention du style 'clubbing' et la localisation 'face a la plage du Chateau' pour le O'Sullivans Mandelieu, ainsi que la formule 'live clubbing intimiste' pour Fakear au Frigo 16, alors que les styles sont inexistants sur la fiche.",
+   "corrections": [
+    "Supprimer la mention du style 'clubbing' ainsi que la précision 'face a la plage du Chateau' dans la description de la soirée à l'O'Sullivans Mandelieu.",
+    "Retirer la qualification 'live clubbing intimiste' pour la soirée Crossover Club - Fakear au Frigo 16, aucun style musical ne figurant sur la fiche officielle."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a émis un refus ferme en raison d'informations et de qualificatifs absents des fiches officielles (mentions inventées pour l'O'Sullivans Mandelieu et Fakear au Frigo 16), ce qui viole la règle stricte interdisant toute information non confirmée par la source.",
+   "corrections": [
+    "Supprimer la mention du style clubbing ainsi que la précision face a la plage du Chateau dans la description de la soirée à l'O'Sullivans Mandelieu",
+    "Retirer la qualification live clubbing intimiste pour Fakear au Frigo 16 car aucun style musical ne figure sur la fiche officielle",
+    "Harmoniser la variante éditoriale afin de ne pas afficher une promesse techno pour une programmation disparate non confirmée"
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Dissonance totale entre la variante affichée techno et le contenu réel qui mêle rap avec Kaaris ou DJ Lucky, disco avec Cerrone et pop-rock au pub ; un ciblage algorithmique aussi brouillon fait fuir l'audience et détruit le temps de rétention.",
+     "Non-respect des règles de vérification : six fiches d'événements sur huit sont marquées en source illisible et deux ne sont pas encore relues, sans styles validés dans les sources.",
+     "Temporalité bancale étalée sur plus d'un mois (du 26 décembre au 29 janvier) qui noie cinq soirées du réveillon du Nouvel An au milieu de dates isolées, annihilant l'incitation à l'enregistrement immédiat."
+    ],
+    "risque": "Perte de crédibilité sur le positionnement musical et décrochage algorithmique lié à un taux d'enregistrement et de complétion nul causé par une promesse non tenue.",
+    "amelioration": "Supprimer ce post fourre-tout pour créer à la place un carrousel liste ultra-ciblé spécial réveillon du 31 décembre, en ne retenant que les fiches dont la relecture et les styles musicaux sont formellement validés par la source."
+   },
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Rupture totale de la promesse de niche : la variante est étiquetée techno alors que la sélection propose Kaaris, DJ Lucky (rap US), du pop-rock au O'Sullivans et du latino au High Club. Devant 15 000 personnes, ce manque de cohérence musicale tue l'engagement et fait fuir la cible.",
+     "Fiabilité des données compromise : 5 événements ont un statut de relecture source_illisible et 2 ne sont pas encore relus. Publier des dates, prix ou horaires non confirmés va directement à l'encontre de la charte Teufy.",
+     "Éparpillement du calendrier : étaler un carrousel du 26 décembre au 29 janvier avec 5 soirées concentrées sur le seul réveillon du 31 crée un doublon inutile après les récents posts du 16 et du 19 décembre sur le Nouvel An."
+    ],
+    "risque": "Perdre la confiance de notre audience jeune avec une promesse de style trompeuse et relayer des informations erronées en raison de sources illisibles.",
+    "amelioration": "Recadrer le post sur une période courte et cohérente, supprimer les soirées dont la source est illisible, et faire correspondre rigoureusement l'étiquette de style avec le contenu réel de la programmation."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Schizophrénie totale de curation : le post est enregistré sous la variante techno, mais nous empilons Kaaris, un pub irlandais pop-rock et une soirée latino-rap au High Club. Une plateforme comme DICE ou Shotgun ne ferait jamais un tel contresens, cela massacre notre identité de marque auprès du public clubbing.",
+     "Violation des règles de vérification : cinq soirées sur huit sont classées source illisible et deux ne sont même pas relues. En prime, l'ajout explicite de la mention Latino Rap sur le High Club contrevient à la règle stricte sur les styles absents de la source.",
+     "Éparpillement éditorial grossier : condenser cinq soirées du Nouvel An entre un showcase le 26 décembre et Fakear le 29 janvier sous un titre bateau prive le contenu de tout impact auprès des 15 000 jeunes ciblés."
+    ],
+    "risque": "Décrédibiliser Teufy en passant pour des algorithmes aveugles dénués de culture musicale, faisant fuir les amateurs de musiques électroniques avec une sélection fourre-tout.",
+    "amelioration": "Scinder ce contenu pour assumer un parti pris clair : d'un côté un véritable carrousel 100 % Réveillon du 31 décembre, et de l'autre une curation de genre musicale cohérente une fois les sources relues et validées."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Incoherence musicale et narrative absolue : ce post empile un showcase rap de Kaaris, un pub pop-rock a Mandelieu, du disco chic avec Cerrone au Jimmy'z et de la trap US a l'OMA. Il n'y a aucune histoire, aucune vibration clubbing credible pour le public des 17-30 ans.",
+     "Fiabilite critique des informations : 5 soirees sur 8 affichent un statut de relecture source_illisible et 2 ne sont pas encore relues. Publier des dates, prix ou horaires non verifies detruit la credibilite pro voulue par Teufy.",
+     "Overdose du 31 decembre et calendrier artificiel : 5 evenements sur 8 se deroulent le soir du Nouvel An, alors que deux posts specialises ont deja ete publies les 16 et 19 decembre. Etaler artificiellement le reste jusqu'au 29 janvier gache la lecture de l'agenda."
+    ],
+    "risque": "Passer pour un compte amateur aupres des 15 000 jeunes de la Cote d'Azur en diffusant des soirees non certifiees et un patchwork sans ligne directrice.",
+    "amelioration": "Attendre la validation reelle des fiches et scinder le contenu en vrais carrousels a identite forte, par exemple un carrousel dedie aux nuits electroniques avec leurs affiches officielles et un recit clair pour chaque lieu."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Six soirées sur huit ont des fiches marquées source illisible ou non relues par l'équipe, ce qui enfreint directement la règle de Teufy sur l'exactitude stricte des informations.",
+     "La mention Latino Rap pour le High Club viole l'interdiction d'inventer des styles musicaux, puisque le relecteur a explicitement validé que ces styles sont absents de la source.",
+     "Le grand écart musical et temporel entre Kaaris, Fakear, le rock de pub et le disco de Cerrone sur plus d'un mois noie totalement la proposition de valeur pour notre cible de 17 à 30 ans."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes en relayant des tarifs ou des horaires faux issus de sources non vérifiées, tout en générant un taux d'engagement catastrophique à cause d'une sélection fourre-tout sans promesse claire.",
+    "amelioration": "Recalibrer immédiatement sur un format commercial fort et vérifier les liens. Je propose trois idées de remplacement : 1) Un Reel POV humoristique 'Quand tu dois choisir entre Kaaris à Beaulieu et Cerrone au Jimmyz pour le Nouvel An'. 2) Un carrousel 100 % commercial et urbain 'Où fêter le Nouvel An si tu n'écoutes que du rap et du shatta' centré sur l'OMA, le High Club et le Sky Club. 3) Un carrousel focus clubbing grand format 'Les têtes d'affiche de janvier sur la Côte' mettant uniquement en avant les visuels officiels de Fakear et DJ Lucky avec des dates et prix certifiés."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des données compromise : 5 fiches d'événements sont classées en 'source_illisible' et 2 en 'pas_encore_relue', ce qui enfreint directement la règle de Teufy sur l'exactitude des prix, dates et lieux.",
+     "Saturation algorithmique : nos métriques du 19 décembre sur une sélection similaire du réveillon affichent 306 de portée et 0 enregistrement ; recycler un troisième post axé sur le 31 décembre en moins d'une semaine va plomber le taux d'engagement global.",
+     "Cohérence éditoriale et cible étudiante inexistantes : mixer Kaaris, du rock-pop et de l'électro sur une amplitude incohérente de 35 jours avec des entrées à 40 € ou 55 € ne crée aucun déclencheur d'enregistrement chez les 17-30 ans."
+    ],
+    "risque": "Perte d'abonnés et rupture de confiance avec l'audience étudiante en publiant des tarifs non certifiés sur un catalogue sans ligne directrice, générant un reach minimal.",
+    "amelioration": "Attendre la validation complète des sources et scinder la sélection en deux tops ciblés et lisibles : un classement d'urgence pour le réveillon axé sur les petits budgets, puis un top reprise pour fin janvier avec Fakear et OMA."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Curation bordélique : empiler cinq soirées du Nouvel An au milieu d'un grand écart temporel de plus d'un mois entre Kaaris et Fakear n'a aucun sens pour l'utilisateur qui cherche un guide clair.",
+     "Infraction directe aux règles Teufy : la mention Latino et Rap pour le High Club a été ajoutée dans la légende alors que la relecture indique explicitement que les styles sont absents de la source.",
+     "La promesse éditoriale et la DA sont confuses : le post est tagué en variante techno alors qu'on y trouve du rap, de la pop-rock et du disco, avec une couverture trop sombre qui manque de relief et de nos codes crème et corail."
+    ],
+    "risque": "Passer pour des amateurs auprès de notre cœur de cible en publiant un fourre-tout mal sourcé avec des infos non vérifiées et une grille terne indigne du standard Shotgun.",
+    "amelioration": "Supprimer la mention Latino et Rap non sourcée sur le High Club, resserrer la sélection sur un vrai spécial Nouvel An cohérent et injecter une couverture lumineuse mettant en avant les vraies affiches et une capture vidéo de l'appli en usage."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le grand écart de programmation va tuer le taux de complétion : le robot classe la variante en techno mais aligne Kaaris, du pop-rock, du disco et du rap US sur 10 slides, ce qui dilue l audience cible et détruit nos métriques de partage.",
+     "La promesse visuelle et la DA de couverture ne passent pas le test de la grille : un titre générique sans parti pris coloré fort (crème, corail, lumière) donne un rendu terne et sombre qui n incitera aucun des 15 000 jeunes ciblés à swiper.",
+     "Cinq fiches sur huit présentent une source illisible et des styles inventés dans la légende pour le High Club, ce qui viole nos règles éditoriales et risque de nous faire perdre notre crédibilité face aux standards Shotgun ou Dice."
+    ],
+    "risque": "Un décrochage algorithmique immédiat avec une portée bloquée sous les 300 impressions et aucun enregistrement, causé par une couverture trop sombre dans le feed et une promesse musicale confuse.",
+    "amelioration": "Resserrer la sélection sur un carrousel thématique lisible (par exemple le réveillon du 31 décembre), habiller la première slide avec notre charte lumineuse corail/crème et une vraie photo de foule vibrante, puis purger les fiches non vérifiées."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "noah-perrin",
+    "argument": "Noah propose de corriger la maquette, mais aucune retouche ne peut sauver un ciblage algorithmique sabote : coller l etiquette techno sur un carrousel qui melange Kaaris, un pub pop-rock et du disco detruit completement les signaux d interet et garantit un taux de completion proche de zero.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux envisage une correction visuelle, mais le probleme de fond reste le format : infliger 10 slides eparpillees sur 35 jours sans fil conducteur tue immediatement l attention des 17-30 ans des les premieres secondes de swipe.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "noah-perrin",
+    "argument": "Je rejoins le constat de Noah sur le cote bordelique, mais corriger ne suffit pas : brander techno une selection qui affiche du rap US et du latino viole la promesse du post et degrade notre image de marque face a des references comme Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoe a parfaitement raison sur la saturation du 31 decembre : l audience locale est deja servie par nos posts precedents, et empiler des soirees non verifiees au Jimmy z ou a l OMA sous un faux label musical montre une meconnaissance totale de la realite des clubs azuréens.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "loic-guerin",
+    "argument": "Loic met le doigt sur l infraction majeure : ajouter arbitrairement la mention Latino Rap pour le High Club alors que la source l exclut et maintenir six fiches sans validation de source enfreint directement la regle absolue de Teufy sur l exactitude des donnees.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste a vu juste sur la perte de confiance : balancer des tarifs a 40 ou 50 euros sans confirmation fiable pour des soirees qui ne correspondent pas au genre annonce va declencher des retours negatifs et un desabonnement massif de notre public etudiant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya m a convaincu : je pensais pouvoir rattraper la DA avec nos codes creme et corail, mais aligner des informations non verifiees et des genres inventes est incompatible avec le standard pro impose par la direction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lea-laurent",
+    "argument": "L argument de Lea sur le decrochage algorithmique est imparable : meme en rehaussant la luminosite de la couverture, un carrousel fourre-tout base sur des fiches illisibles n obtiendra ni partages ni enregistrements dans la grille.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "ilyes-sow",
+    "yanis-bouzid",
+    "raphael-amrani",
+    "enzo-conti",
+    "nassim-brun",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "bonplan-petits-prix",
+   "titre": "8 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "techno",
+   "legende": "Le 31 décembre, la Côte d'Azur ne dort pas.\nNice, Cannes, Monaco… des ambiances, des styles, des vibes pour tous.\n- Soirées à Mandelieu-la-Napoule, Cannes, Monaco et Nice le 31 décembre\n\n→ Jeu 31 déc · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set et entrée gratuite. @osullivans_mandelieu\n→ Jeu 31 déc · Glass Club / New Year's Eve 2027 · Glass Club Cannes · 22h00 · 49,99 €\n@glass_club_cannes\n→ Jeu 31 déc · Le Jimmy'z Monte-Carlo fête le Nouvel An ! · Jimmy’z, Monaco · 23h00 · 55 €\nPour fêter le passage à 2027 à Monte-Carlo. @montecarlosbm @jimmyzmc\n→ Jeu 31 déc · NEW YEAR FAST PASS HIGH CLUB (Latino) · High Club, Nice · 23h00 · 40 €\nPasse le Nouvel An avec pass. @highclubnice\n→ Jeu 31 déc · New Years Eve – Gatsby Edition · OMA, Nice · 23h30 · 14,3 €\n@oma_club_\n\nTu sors où le 31 décembre ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #cotedazur #cannesbynight #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Le titre annonce '8 soirées à ne pas rater', or la légende n'en présente que 5 (exclusivement pour le 31 décembre), ignorant les soirées du 26 décembre, du 8 janvier et du 29 janvier présentes dans le dossier. ; La variante éditoriale 'techno' ne correspond pas à la sélection présentée, qui couvre des ambiances généralistes, pop-rock, latino ou disco. ; Pour la soirée au High Club (fiche 5), le nom officiel sur la fiche est 'NEW YEAR FAST PASS HIGH CLUB' et ne comprend pas la mention '(Latino)' ajoutée dans la légende.",
+  "le": "2026-12-21T10:47:56.317Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Le titre annonce '8 soirées à ne pas rater', or la légende n'en présente que 5 (exclusivement pour le 31 décembre), ignorant les soirées du 26 décembre, du 8 janvier et du 29 janvier présentes dans le dossier.",
+    "La variante éditoriale 'techno' ne correspond pas à la sélection présentée, qui couvre des ambiances généralistes, pop-rock, latino ou disco.",
+    "Pour la soirée au High Club (fiche 5), le nom officiel sur la fiche est 'NEW YEAR FAST PASS HIGH CLUB' et ne comprend pas la mention '(Latino)' ajoutée dans la légende."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La promesse du post n'est pas tenue et des faits sont altérés : le titre annonce 8 soirées alors que la légende n'en détaille que 5 en se focalisant uniquement sur le 31 décembre. De plus, le nom officiel de l'événement au High Club a été modifié en y ajoutant arbitrairement la mention '(Latino)', absente de la source. Enfin, classer cette sélection hétéroclite sous la variante 'techno' trompe l'audience.",
+   "corrections": [
+    "Harmoniser le titre et la légende pour présenter exactement les 8 soirées du carrousel ou ajuster le titre à 5 soirées si le post ne traite que du 31 décembre.",
+    "Retirer la mention '(Latino)' ajoutée au nom de la soirée au High Club pour respecter l'intitulé officiel de la fiche ('NEW YEAR FAST PASS HIGH CLUB').",
+    "Changer la variante 'techno' qui ne correspond à aucun des événements programmés dans cette sélection."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse la publication et le post viole la regle absolue de Teufy sur l'exactitude des informations : la mention '(Latino)' a ete inventee et ajoutee au titre officiel de la soiree du High Club alors qu'elle est absente de la fiche et invalidee par la relecture. De plus, la promesse du post n'est pas respectee avec un titre annoncant 8 soirees contre 5 presentees dans la legende, sous une variante 'techno' sans rapport avec la programmation reelle.",
+   "corrections": [
+    "Supprimer la mention inventee '(Latino)' dans le titre de la soiree au High Club pour respecter l'intitule officiel de la source : 'NEW YEAR FAST PASS HIGH CLUB'.",
+    "Aligner le titre et la legende : soit ajuster le titre a '5 soirees pour le Nouvel An' en supprimant les trois fiches hors 31 decembre, soit integrer les 8 soirees dans le texte.",
+    "Modifier l'etiquette de variante 'techno' qui trompe l'audience face a une selection generaliste et clubbing.",
+    "Attendre la validation complete des sources illisibles avant de pousser ces dates a notre audience."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Dissonance totale entre la variante affichée techno et le contenu réel qui mêle rap avec Kaaris ou DJ Lucky, disco avec Cerrone et pop-rock au pub ; un ciblage algorithmique aussi brouillon fait fuir l'audience et détruit le temps de rétention.",
+     "Non-respect des règles de vérification : six fiches d'événements sur huit sont marquées en source illisible et deux ne sont pas encore relues, sans styles validés dans les sources.",
+     "Temporalité bancale étalée sur plus d'un mois (du 26 décembre au 29 janvier) qui noie cinq soirées du réveillon du Nouvel An au milieu de dates isolées, annihilant l'incitation à l'enregistrement immédiat."
+    ],
+    "risque": "Perte de crédibilité sur le positionnement musical et décrochage algorithmique lié à un taux d'enregistrement et de complétion nul causé par une promesse non tenue.",
+    "amelioration": "Supprimer ce post fourre-tout pour créer à la place un carrousel liste ultra-ciblé spécial réveillon du 31 décembre, en ne retenant que les fiches dont la relecture et les styles musicaux sont formellement validés par la source."
+   },
+   {
+    "id": "baptiste-garcia",
+    "nom": "Baptiste Garcia",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Rupture totale de la promesse de niche : la variante est étiquetée techno alors que la sélection propose Kaaris, DJ Lucky (rap US), du pop-rock au O'Sullivans et du latino au High Club. Devant 15 000 personnes, ce manque de cohérence musicale tue l'engagement et fait fuir la cible.",
+     "Fiabilité des données compromise : 5 événements ont un statut de relecture source_illisible et 2 ne sont pas encore relus. Publier des dates, prix ou horaires non confirmés va directement à l'encontre de la charte Teufy.",
+     "Éparpillement du calendrier : étaler un carrousel du 26 décembre au 29 janvier avec 5 soirées concentrées sur le seul réveillon du 31 crée un doublon inutile après les récents posts du 16 et du 19 décembre sur le Nouvel An."
+    ],
+    "risque": "Perdre la confiance de notre audience jeune avec une promesse de style trompeuse et relayer des informations erronées en raison de sources illisibles.",
+    "amelioration": "Recadrer le post sur une période courte et cohérente, supprimer les soirées dont la source est illisible, et faire correspondre rigoureusement l'étiquette de style avec le contenu réel de la programmation."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Schizophrénie totale de curation : le post est enregistré sous la variante techno, mais nous empilons Kaaris, un pub irlandais pop-rock et une soirée latino-rap au High Club. Une plateforme comme DICE ou Shotgun ne ferait jamais un tel contresens, cela massacre notre identité de marque auprès du public clubbing.",
+     "Violation des règles de vérification : cinq soirées sur huit sont classées source illisible et deux ne sont même pas relues. En prime, l'ajout explicite de la mention Latino Rap sur le High Club contrevient à la règle stricte sur les styles absents de la source.",
+     "Éparpillement éditorial grossier : condenser cinq soirées du Nouvel An entre un showcase le 26 décembre et Fakear le 29 janvier sous un titre bateau prive le contenu de tout impact auprès des 15 000 jeunes ciblés."
+    ],
+    "risque": "Décrédibiliser Teufy en passant pour des algorithmes aveugles dénués de culture musicale, faisant fuir les amateurs de musiques électroniques avec une sélection fourre-tout.",
+    "amelioration": "Scinder ce contenu pour assumer un parti pris clair : d'un côté un véritable carrousel 100 % Réveillon du 31 décembre, et de l'autre une curation de genre musicale cohérente une fois les sources relues et validées."
+   },
+   {
+    "id": "louna-pereira",
+    "nom": "Louna Pereira",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Incoherence musicale et narrative absolue : ce post empile un showcase rap de Kaaris, un pub pop-rock a Mandelieu, du disco chic avec Cerrone au Jimmy'z et de la trap US a l'OMA. Il n'y a aucune histoire, aucune vibration clubbing credible pour le public des 17-30 ans.",
+     "Fiabilite critique des informations : 5 soirees sur 8 affichent un statut de relecture source_illisible et 2 ne sont pas encore relues. Publier des dates, prix ou horaires non verifies detruit la credibilite pro voulue par Teufy.",
+     "Overdose du 31 decembre et calendrier artificiel : 5 evenements sur 8 se deroulent le soir du Nouvel An, alors que deux posts specialises ont deja ete publies les 16 et 19 decembre. Etaler artificiellement le reste jusqu'au 29 janvier gache la lecture de l'agenda."
+    ],
+    "risque": "Passer pour un compte amateur aupres des 15 000 jeunes de la Cote d'Azur en diffusant des soirees non certifiees et un patchwork sans ligne directrice.",
+    "amelioration": "Attendre la validation reelle des fiches et scinder le contenu en vrais carrousels a identite forte, par exemple un carrousel dedie aux nuits electroniques avec leurs affiches officielles et un recit clair pour chaque lieu."
+   },
+   {
+    "id": "inaya-ricci",
+    "nom": "Inaya Ricci",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Six soirées sur huit ont des fiches marquées source illisible ou non relues par l'équipe, ce qui enfreint directement la règle de Teufy sur l'exactitude stricte des informations.",
+     "La mention Latino Rap pour le High Club viole l'interdiction d'inventer des styles musicaux, puisque le relecteur a explicitement validé que ces styles sont absents de la source.",
+     "Le grand écart musical et temporel entre Kaaris, Fakear, le rock de pub et le disco de Cerrone sur plus d'un mois noie totalement la proposition de valeur pour notre cible de 17 à 30 ans."
+    ],
+    "risque": "Perdre toute crédibilité auprès des 15 000 jeunes en relayant des tarifs ou des horaires faux issus de sources non vérifiées, tout en générant un taux d'engagement catastrophique à cause d'une sélection fourre-tout sans promesse claire.",
+    "amelioration": "Recalibrer immédiatement sur un format commercial fort et vérifier les liens. Je propose trois idées de remplacement : 1) Un Reel POV humoristique 'Quand tu dois choisir entre Kaaris à Beaulieu et Cerrone au Jimmyz pour le Nouvel An'. 2) Un carrousel 100 % commercial et urbain 'Où fêter le Nouvel An si tu n'écoutes que du rap et du shatta' centré sur l'OMA, le High Club et le Sky Club. 3) Un carrousel focus clubbing grand format 'Les têtes d'affiche de janvier sur la Côte' mettant uniquement en avant les visuels officiels de Fakear et DJ Lucky avec des dates et prix certifiés."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des données compromise : 5 fiches d'événements sont classées en 'source_illisible' et 2 en 'pas_encore_relue', ce qui enfreint directement la règle de Teufy sur l'exactitude des prix, dates et lieux.",
+     "Saturation algorithmique : nos métriques du 19 décembre sur une sélection similaire du réveillon affichent 306 de portée et 0 enregistrement ; recycler un troisième post axé sur le 31 décembre en moins d'une semaine va plomber le taux d'engagement global.",
+     "Cohérence éditoriale et cible étudiante inexistantes : mixer Kaaris, du rock-pop et de l'électro sur une amplitude incohérente de 35 jours avec des entrées à 40 € ou 55 € ne crée aucun déclencheur d'enregistrement chez les 17-30 ans."
+    ],
+    "risque": "Perte d'abonnés et rupture de confiance avec l'audience étudiante en publiant des tarifs non certifiés sur un catalogue sans ligne directrice, générant un reach minimal.",
+    "amelioration": "Attendre la validation complète des sources et scinder la sélection en deux tops ciblés et lisibles : un classement d'urgence pour le réveillon axé sur les petits budgets, puis un top reprise pour fin janvier avec Fakear et OMA."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Curation bordélique : empiler cinq soirées du Nouvel An au milieu d'un grand écart temporel de plus d'un mois entre Kaaris et Fakear n'a aucun sens pour l'utilisateur qui cherche un guide clair.",
+     "Infraction directe aux règles Teufy : la mention Latino et Rap pour le High Club a été ajoutée dans la légende alors que la relecture indique explicitement que les styles sont absents de la source.",
+     "La promesse éditoriale et la DA sont confuses : le post est tagué en variante techno alors qu'on y trouve du rap, de la pop-rock et du disco, avec une couverture trop sombre qui manque de relief et de nos codes crème et corail."
+    ],
+    "risque": "Passer pour des amateurs auprès de notre cœur de cible en publiant un fourre-tout mal sourcé avec des infos non vérifiées et une grille terne indigne du standard Shotgun.",
+    "amelioration": "Supprimer la mention Latino et Rap non sourcée sur le High Club, resserrer la sélection sur un vrai spécial Nouvel An cohérent et injecter une couverture lumineuse mettant en avant les vraies affiches et une capture vidéo de l'appli en usage."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le grand écart de programmation va tuer le taux de complétion : le robot classe la variante en techno mais aligne Kaaris, du pop-rock, du disco et du rap US sur 10 slides, ce qui dilue l audience cible et détruit nos métriques de partage.",
+     "La promesse visuelle et la DA de couverture ne passent pas le test de la grille : un titre générique sans parti pris coloré fort (crème, corail, lumière) donne un rendu terne et sombre qui n incitera aucun des 15 000 jeunes ciblés à swiper.",
+     "Cinq fiches sur huit présentent une source illisible et des styles inventés dans la légende pour le High Club, ce qui viole nos règles éditoriales et risque de nous faire perdre notre crédibilité face aux standards Shotgun ou Dice."
+    ],
+    "risque": "Un décrochage algorithmique immédiat avec une portée bloquée sous les 300 impressions et aucun enregistrement, causé par une couverture trop sombre dans le feed et une promesse musicale confuse.",
+    "amelioration": "Resserrer la sélection sur un carrousel thématique lisible (par exemple le réveillon du 31 décembre), habiller la première slide avec notre charte lumineuse corail/crème et une vraie photo de foule vibrante, puis purger les fiches non vérifiées."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "noah-perrin",
+    "argument": "Noah propose de corriger la maquette, mais aucune retouche ne peut sauver un ciblage algorithmique sabote : coller l etiquette techno sur un carrousel qui melange Kaaris, un pub pop-rock et du disco detruit completement les signaux d interet et garantit un taux de completion proche de zero.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "baptiste-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux envisage une correction visuelle, mais le probleme de fond reste le format : infliger 10 slides eparpillees sur 35 jours sans fil conducteur tue immediatement l attention des 17-30 ans des les premieres secondes de swipe.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "noah-perrin",
+    "argument": "Je rejoins le constat de Noah sur le cote bordelique, mais corriger ne suffit pas : brander techno une selection qui affiche du rap US et du latino viole la promesse du post et degrade notre image de marque face a des references comme Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louna-pereira",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoe a parfaitement raison sur la saturation du 31 decembre : l audience locale est deja servie par nos posts precedents, et empiler des soirees non verifiees au Jimmy z ou a l OMA sous un faux label musical montre une meconnaissance totale de la realite des clubs azuréens.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-ricci",
+    "repond_a": "loic-guerin",
+    "argument": "Loic met le doigt sur l infraction majeure : ajouter arbitrairement la mention Latino Rap pour le High Club alors que la source l exclut et maintenir six fiches sans validation de source enfreint directement la regle absolue de Teufy sur l exactitude des donnees.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "baptiste-garcia",
+    "argument": "Baptiste a vu juste sur la perte de confiance : balancer des tarifs a 40 ou 50 euros sans confirmation fiable pour des soirees qui ne correspondent pas au genre annonce va declencher des retours negatifs et un desabonnement massif de notre public etudiant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "inaya-ricci",
+    "argument": "Inaya m a convaincu : je pensais pouvoir rattraper la DA avec nos codes creme et corail, mais aligner des informations non verifiees et des genres inventes est incompatible avec le standard pro impose par la direction.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "lea-laurent",
+    "argument": "L argument de Lea sur le decrochage algorithmique est imparable : meme en rehaussant la luminosite de la couverture, un carrousel fourre-tout base sur des fiches illisibles n obtiendra ni partages ni enregistrements dans la grille.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "mehdi-saidi",
+    "noah-sow",
+    "laura-kaci",
+    "arthur-dupuis",
+    "clara-belkacem",
+    "jade-fontaine"
+   ]
+  }
+ }
+]
