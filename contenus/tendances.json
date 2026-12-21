@@ -73,7 +73,8 @@
       "#underground",
       "#technolovers",
       "#soiréetechno",
-      "#acidtechno"
+      "#acidtechno",
+      "#ravefrance"
     ],
     "general": [
       "#soiree",
@@ -381,6 +382,11 @@
         "titre": "1er janvier, 7 h, la Prom' : qui est encore debout ?",
         "sous": "Tague-le",
         "ajout": "2026-12-20"
+      },
+      {
+        "titre": "1er janvier : la même photo floue dans 14 stories",
+        "sous": "Tague celui qui l'a postée",
+        "ajout": "2026-12-21"
       }
     ],
     "techno": [
@@ -579,6 +585,11 @@
         "titre": "À minuit, ils comptent les secondes. Toi, les BPM.",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-20"
+      },
+      {
+        "titre": "Résolution 2027 : rentrer tôt. Tenue jusqu'au premier kick.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-21"
       }
     ],
     "petits-prix": [
@@ -753,6 +764,11 @@
         "titre": "Le 2 janvier, compte à zéro. Le groupe veut ressortir.",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-20"
+      },
+      {
+        "titre": "Le 31 a tout pris. Le 27, il te reste combien ?",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-21"
       }
     ]
   },
@@ -831,7 +847,8 @@
       "Noël est passé, le 31 arrive dans quelques jours. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le à celui qui n'a toujours pas sa place.",
       "Le 31, on le passe où ? Trois ambiances de Nice à Monaco, une seule nuit. Réponds 1, 2 ou 3 en com et envoie-le au groupe qui n'a rien décidé.",
       "Le 31 approche, la tenue est prête, le plan non. Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, envoie-le au groupe.",
-      "Entre la bûche et le 31, il reste un week-end. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré."
+      "Entre la bûche et le 31, il reste un week-end. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré.",
+      "Tu sais que t'es de la Côte quand ton 31 se joue entre la Prom', la Croisette et le Rocher. Une soirée par ville. Écris la tienne en com et envoie-le au groupe qui hésite encore."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -893,11 +910,12 @@
       "Le 31 ne se compte pas en minutes. Il se compte en sets. Les soirées techno de fin d'année sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.",
       "Le 24 à table, le 31 au premier rang. Les dates qui tapent de Nice à Toulon d'ici le réveillon. Envoie-le à ton binôme et écris juste le nom de ta date en com.",
       "Une nuit. Un kick. Jusqu'au matin. Les dates qui tapent de Nice à Toulon pour finir l'année. Envoie-le à ton binôme.",
-      "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau."
+      "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.",
+      "Dernière semaine de 2026. Ton binôme a sa prévente, toi pas encore. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le-lui et écris ton camp en un mot en com."
     ]
   },
-  "objectif_semaine": 42,
-  "derniere_analyse": "2026-12-20T00:52:30.078Z",
+  "objectif_semaine": 50,
+  "derniere_analyse": "2026-12-21T09:12:36.839Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -926,34 +944,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel « va à la slide de ton signe » pour le 31 (une soirée ou une situation par slide)",
-      "pourquoi": "Chacun cherche sa slide et l'envoie au pote concerné ; les carrousels scorent 24,8 contre 10 pour les reels chez les autres comptes.",
-      "source": "https://www.instagram.com/p/DhI51IpkZGW/ (partiful, score 4930) + tendances_autres_comptes",
-      "ajout": "2026-12-20"
+      "format": "Carrousel techno « par camp » (tekno, hard techno, trance) avec une question de camp en un mot",
+      "pourquoi": "C'est notre meilleur format : 34 partages et 100/100 le 04/12. La famille techno l'envoie à son binôme.",
+      "source": "Chiffres du compte (04/12 et 12/11)",
+      "ajout": "2026-12-21"
     },
     {
-      "format": "Incontournable techno à intro courte et sensorielle",
-      "pourquoi": "Meilleur post du compte : 33 partages, 1 349 de portée.",
-      "source": "Chiffres du compte, post du 4/12",
-      "ajout": "2026-12-20"
+      "format": "Carrousel duel de villes Nice, Cannes, Monaco, à la place de la liste commerciale",
+      "pourquoi": "Les carrousels font 25 de score chez les autres comptes, contre 10 pour les reels. La fierté locale fait commenter et taguer.",
+      "source": "tendances_autres_comptes + type commercial à -32",
+      "ajout": "2026-12-21"
     },
     {
-      "format": "Concours places pour le 31 ou janvier : tague 2 potes",
-      "pourquoi": "Le concours d'août a fait 24 commentaires et 6 abonnés ; Frigo 16 a fait 539 de portée.",
-      "source": "Chiffres du compte, posts du 10/08 et du 20/11",
-      "ajout": "2026-12-20"
+      "format": "Reel personnage ou rôle dans le groupe (« chacun son pouvoir »), CTA de tag multiple",
+      "pourquoi": "Les partages en message privé sont le premier signal. Un rôle par plan, c'est un pote tagué par plan.",
+      "source": "https://www.instagram.com/p/DeGvT8ZCqyw + https://www.instagram.com/reel/DhGjMLLOvnl/",
+      "ajout": "2026-12-21"
     },
     {
-      "format": "Carrousel « les types de fêtards du 31 sur la Côte », un type par slide",
-      "pourquoi": "Identification immédiate, on tague le pote concerné.",
-      "source": "Veille : carrousel @partyhumor (non vérifié)",
-      "ajout": "2026-12-20"
+      "format": "Trial Reel sur un concept avant publication aux abonnés",
+      "pourquoi": "Nos reels du samedi touchent large mais sont peu partagés. On valide d'abord auprès de non-abonnés. Fonction à vérifier dans l'app.",
+      "source": "https://comdigitale.blog/instagram-planifier-vos-trial-reels-pour-tester-et-croitre",
+      "ajout": "2026-12-21"
     },
     {
-      "format": "Reel annonce de line-up dès qu'un nom tombe",
-      "pourquoi": "HUGEL Plages Électroniques : note 100, 8 partages.",
-      "source": "Chiffres du compte, post du 9/11",
-      "ajout": "2026-12-20"
+      "format": "Replace Audio sur le reel « Moi qui avais dit je sors pas »",
+      "pourquoi": "C'est le reel récent le plus partagé. On le relance avec un son plus actuel, sans repartir de zéro.",
+      "source": "https://www.propulse.me/fr/blog/actualites-infos-propulse/nouveautes-instagram-2026",
+      "ajout": "2026-12-21"
     }
   ],
   "inspirations_internationales": {
