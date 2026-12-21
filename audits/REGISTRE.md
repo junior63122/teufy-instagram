@@ -84,3 +84,17 @@ Rapport : `audits/2026-12-08.md`. Sécurité : 42 alertes CSP sur les pages de r
 10 000 clients **simulés** (robots, pas des humains) : 9 904 aboutis, 8 818 sans souci ; recherche avec fautes et pseudos
 d'actus corrigés (v1.22.03). Compétences d'audit externes non lancées (BLOCKED). Accès à la source de vérité : BLOCKED
 (autorisation du directeur nécessaire).
+
+## Contrôle du 21/12/2026 (veille hebdomadaire, partie 1)
+
+Rapport : `audits/parties-2026-12-21-veille.md`.
+- Domaine teufyparty.com : expire le 08/06/2027 (RDAP, SUCCESS_VERIFIED). Certificat Let's Encrypt valable jusqu'au 07/02/2027
+  (lu à travers le proxy, SUCCESS_VERIFIED ; renouvellement automatique par GitHub Pages).
+- Sauvegardes : ce sont des **étiquettes** Git `sauvegarde-AAAA-MM-JJ` (30 au 21/12, de 2026-11-22 à 2026-12-21). Restauration
+  locale de celle du 20/12 testée le 21/12 (SUCCESS_VERIFIED). Gel en ligne jamais essayé.
+- Nouvelle page : `agenda/` (et ses 5 langues), agenda complet depuis le 20/12 ; l'accueil ne montre plus que 60 soirées.
+- Robot Instagram : passages de 9 h à 22 h UTC (lancé par la veille de 9 h à 14 h) ; 102 passages du 14 au 21/12, 21 en échec.
+- Outil `outils/revue-visuelle.cjs` : cassé du 14 au 21/12 (erreur de syntaxe), réparé ; tous les scripts de `src/` et `outils/`
+  sont maintenant vérifiés par `tests/outils-syntaxe.test.mjs`.
+- API Instagram : v26.0 utilisée, v27.0 sortie ; repli v21.0 valable jusqu'au 21/01/2027. Node 22 utilisé (LTS 26).
+- Jeton Instagram, permissions Meta, double authentification : toujours UNKNOWN (pas d'accès).
