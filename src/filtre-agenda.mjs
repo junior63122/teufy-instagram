@@ -1623,12 +1623,18 @@ export function texteAutreSoiree(e, texte, autres = []) {
   // 10/12/2026 (« Gare Croisette – Week of Parties ») : le programme de plusieurs jours (« du jeudi 10 au dimanche 13 ») cite les
   // soirées qu'il contient ; ce n'est pas le texte recopié d'une autre soirée.
   if (/ du (?:lundi |mardi |mercredi |jeudi |vendredi |samedi |dimanche )?\d{1,2} (?:[a-z]+ ){0,2}au (?:lundi |mardi |mercredi |jeudi |vendredi |samedi |dimanche )?\d{1,2} /.test(t)) return '';
+  // 21/12/2026 (« BLOCK – édition spéciale Noël », lieu écrit « 116 Av. de Digne ») : l'accroche « le rap français prend le contrôle
+  // du Naho » était retirée à cause de « Christmas by Naho ». Un mot présent dans le nom de deux autres soirées du même lieu
+  // (« Christmas by Naho », « Naho Club New Year's Eve Party ») est le nom du club, pas celui d'une soirée.
+  const vus = new Map();
+  for (const g of autres) if (g !== e && g?.venue && memeLieuNomme(g, e) && nomCle(g.name) !== nomCle(e.name)) for (const w of motsPropresSoiree(g)) vus.set(w, (vus.get(w) || 0) + 1);
+  const nomDuLieu = new Set([...vus].filter(([, n]) => n >= 2).map(([w]) => w));
   for (const g of autres) {
     if (g === e || !g?.venue || !memeLieuNomme(g, e) || nomCle(g.name) === nomCle(e.name)) continue;
     const ecart = Math.abs(Date.parse(g.start) - a);
     if (!(ecart <= 3 * 864e5) || ecart < 3600e3) continue; // même heure : la même soirée annoncée deux fois (la fusion s'en charge)
     // un mot du lieu de la fiche (« Gare Croisette ») n'est pas le nom de l'autre soirée
-    const w = [...motsPropresSoiree(g)].find((x) => !propres.has(x) && !lieuE.has(x) && t.includes(` ${x} `));
+    const w = [...motsPropresSoiree(g)].find((x) => !propres.has(x) && !lieuE.has(x) && !nomDuLieu.has(x) && t.includes(` ${x} `));
     if (w) return `décrit une autre soirée du lieu (${g.name})`;
   }
   return '';
