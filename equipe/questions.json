@@ -1364,8 +1364,15 @@
      }
     ],
     "par": "Rayan Gomez (Direction marketing)",
-    "le": "2026-12-21"
-   }
+    "le": "2026-12-21",
+    "valide_par_directeur": {
+     "le": "2026-12-21",
+     "reponse": "oui",
+     "objet": "maquette out/avant-apres-2026-12-21/ce-week-end-telephone-apres-maquette.jpg (condition 1 du comité remplie)"
+    }
+   },
+   "applique_le": "2026-12-21",
+   "application": "Tranchée par le directeur le 2026-12-21 (« oui » à la maquette). En tête de /ce-week-end/, le bloc des prochaines soirées de l'accueil et de /ce-soir/ (blocProchainesHero, src/site.mjs) : jusqu'à 3 vraies affiches officielles des soirées du week-end (une par lieu, déjà dans la liste), chacune liée à sa fiche, nom de la soirée en texte alternatif, 1re affiche prioritaire et les autres en différé, dimensions fixes ; aucune rangée sous 2 affiches. Sur ordinateur, ces affiches remplacent le collage décoratif à droite de l'en-tête. Règles déjà dans la feuille critique de la page. Test : tests/ce-week-end-affiches.test.mjs. Version 2.12.01."
   },
   {
    "id": "spectacles-sans-genre",

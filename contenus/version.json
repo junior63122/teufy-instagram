@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.01",
+   "date": "2026-12-21",
+   "titre": "Affiches du week-end en tête",
+   "public": [
+    "La page « Ce week-end » montre dès l'ouverture les vraies affiches des prochaines soirées du week-end : touchez-en une pour ouvrir sa fiche."
+   ],
+   "notes": "Validé par le directeur le 21/12/2026 (« oui » à la maquette out/avant-apres-2026-12-21/). /ce-week-end/ reprend en tête le bloc hero-prochaines (blocProchainesHero, options min: 2 et differe : texte alternatif = nom, 1re image prioritaire, autres en lazy) ; sur ordinateur il remplace le collage décoratif. Aucune règle CSS ajoutée (groupe critique ce-soir). Question equipe/questions.json ce-week-end-affiches-en-tete appliquée. Test tests/ce-week-end-affiches.test.mjs."
+  },
+  {
    "numero": "2.11.02",
    "date": "2026-12-21",
    "titre": "Contrôle du 21 décembre",
