@@ -1104,6 +1104,18 @@
    },
    "applique_le": "2026-12-20",
    "application": "Le prix affiché reste celui de la billetterie, frais compris (posts, légendes, cartes du site) ; le prix « sur place » plus bas écrit par l'organisateur est relevé à part (prix_sur_place) et n'est écrit que sur la fiche de la soirée, à côté du prix : « X € sur place (selon l'organisateur) », traduit dans les 6 langues. Prix inconnu : il reste inconnu. Phrase « X € sur place » retirée de l'accroche des posts. Tests : tests/prix-sur-place.test.mjs."
+  },
+  {
+   "id": "ce-week-end-affiches-en-tete",
+   "posee_le": "2026-12-21",
+   "par": "Claude (audit intégral du site du 21/12)",
+   "question": "La page « Ce week-end » doit-elle montrer les vraies affiches des soirées du week-end dans son en-tête, comme les pages des villes et des styles ?",
+   "contexte": "Revue visuelle du 21/12 (copie locale, 14 soirées ce week-end) : sur téléphone, aucune affiche au premier écran de /ce-week-end/ ; l'en-tête, la recherche et les filtres occupent l'écran et la première carte n'apparaît qu'en bas, avec une photo et non une affiche. Les pages des villes et des styles ont reçu leurs affiches en tête le 14/12 (règle du directeur du 08/12 : vraies affiches au premier écran des pages d'agenda). C'est une modification visible : captures avant / après à montrer au directeur avant la mise en ligne.",
+   "options": [
+    "Mettre les affiches du week-end en tête de /ce-week-end/ (même en-tête que les villes), après captures avant / après",
+    "Garder l'en-tête actuel et réduire seulement la hauteur des filtres sur téléphone",
+    "Ne rien changer"
+   ]
   }
  ]
 }
