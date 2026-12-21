@@ -70,3 +70,17 @@ test('audit 21/12 : jamais « 0 soirée à venir » (en tête ni dans la descrip
     assert.match(h, /class="vide"/, 'le message « aucune soirée annoncée » reste');
   }
 });
+
+test('audit 21/12 : description d\'une actu jamais trop courte quand le chapô traduit est bref (audit-seo : 22 caractères en chinois)', async () => {
+  const { descriptionActu } = await import('../src/site.mjs');
+  const a = { chapo: 'Une soirée scintillante dès 21 h.', paragraphes: ['Le pub organise une Glitter Party jeudi.', 'Entrée gratuite.'], titre: 'Glitter Party' };
+  const zh = { 'Une soirée scintillante dès 21 h.': 'DJ Kenzo的闪耀之夜将于21:00开始', 'Le pub organise une Glitter Party jeudi.': '酒吧周四举办闪耀派对，现场气氛热烈，欢迎大家一起来跳舞。' };
+  const d = descriptionActu(a, (x) => zh[x] || x);
+  assert.ok(d.length >= 25, `${d.length} caractères`);
+  assert.ok(d.startsWith('DJ Kenzo'), 'le chapô reste en tête');
+  assert.doesNotMatch(d, /Glitter Party$/, 'jamais le titre ajouté');
+  // Chapô déjà assez long : inchangé.
+  const long = 'Une soirée scintillante animée par DJ Kenzo vous attend dès 21 h.';
+  assert.equal(descriptionActu({ chapo: long, paragraphes: ['Autre phrase.'] }), long);
+  assert.ok(descriptionActu({ chapo: 'x', paragraphes: ['y'.repeat(300)] }).length <= 160);
+});

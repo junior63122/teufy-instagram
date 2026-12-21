@@ -1824,8 +1824,15 @@ const TAILLES = { carte: '(min-width:980px) 360px, (min-width:640px) 46vw, 92vw'
 // largeur de la carte et la taille normale suffit (une taille agrandie ferait charger une image deux fois trop lourde).
 // Meta description d'une actu : chapô, sinon premier paragraphe, sinon titre (jamais vide).
 export function descriptionActu(a, tr = (x) => x) {
-  for (const x of [a?.chapo, ...(a?.paragraphes || []), a?.titre]) { const v = String(x || '').trim(); if (v) { const d = String(tr(v)).trim(); return d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, '')}…` : d; } }
-  return '';
+  // Audit du 21/12/2026 (audit-seo : description de 22 caractères en chinois, chapô traduit très court) : tant que la description
+  // fait moins de 50 caractères, la phrase suivante de l'actu (chapô puis paragraphes, jamais le titre) est ajoutée.
+  const coupe = (d) => (d.length > 160 ? `${d.slice(0, 157).replace(/\s+\S*$/, '')}…` : d);
+  const morceaux = [a?.chapo, ...(a?.paragraphes || [])].map((x) => String(x || '').trim()).filter(Boolean).map((v) => String(tr(v)).trim()).filter(Boolean);
+  let d = '';
+  for (const m of morceaux) { d = d ? `${d} ${m}` : m; if (d.length >= 50) break; }
+  if (d) return coupe(d);
+  const titre = String(a?.titre || '').trim();
+  return titre ? coupe(String(tr(titre)).trim()) : '';
 }
 export const taillesCarte = () => TAILLES.carte;
 
