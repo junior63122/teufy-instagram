@@ -9,7 +9,7 @@
 // Résultat mis en cache dans evenements-web.json (rafraîchi tous les N jours).
 import * as LLM from './llm.mjs';
 import { dateParis, heureAbsente, parisToUtc } from './dates.mjs';
-import { lienInvente, titreGenerique, champSansSource, prixBilletterieDabord } from './filtre-agenda.mjs';
+import { lienInvente, titreGenerique, champSansSource, prixBilletterieDabord, MOTS_GENERIQUES, lienGenerique, offreAutreSoiree } from './filtre-agenda.mjs';
 import { cleLieu, contexteComptes } from './comptes.mjs';
 import { ageDuTexte } from './qualite-soirees.mjs';
 import { readFileSync, existsSync } from 'node:fs';
@@ -265,7 +265,18 @@ export function memeSoiree(a, b) {
   const [petit, grand] = ma.size <= mb.size ? [ma, mb] : [mb, ma];
   const compact = (x) => sansAccents(x).replace(/[^a-z0-9]+/g, ''), [ca, cb] = [compact(a.venue), compact(b.venue)]; // « Le Servan » = « Leservan »
   const lieu = (lieuCle(a.venue) && lieuCle(a.venue) === lieuCle(b.venue)) || (petit.size > 0 && [...petit].every((w) => grand.has(w))) || (ca.length >= 5 && cb.length >= 5 && (ca.startsWith(cb) || cb.startsWith(ca)));
-  const nom = jaccard(a.name, b.name);
+  // Contrôle du 21/12/2026 (31/12, Casino de Beaulieu) : « New Year's Eve : Prohibition Edition @ Casino de Beaulieu » (Salon Belle
+  // Époque, 20 h) et « 31 · The Other Side · New Year's Eve · Sky Club » (« Sky Club – Casino de Beaulieu », 23 h) étaient fusionnées :
+  // le lieu de l'une est contenu dans celui de l'autre (le Sky Club est une salle du casino) et les titres ne partageaient que
+  // « new year eve ». Quand les lieux ne se rejoignent que par inclusion (une salle d'un lieu d'un côté, le lieu entier de l'autre),
+  // les mots de fête (Nouvel An, New Year's Eve, réveillon…) et les mots des lieux ne comptent plus dans la ressemblance des titres :
+  // il faut un mot propre à la soirée en commun. Les autres preuves (même billetterie, même post, débuts à moins d'une heure) restent.
+  const memeLieuExact = (lieuCle(a.venue) && lieuCle(a.venue) === lieuCle(b.venue)) || (ma.size === mb.size && [...ma].every((w) => mb.has(w))) || (ca.length >= 5 && cb.length >= 5 && (ca.startsWith(cb) || cb.startsWith(ca)));
+  const salleDuLieu = lieu && !memeLieuExact;
+  const motsLieux = new Set([...ma, ...mb, ...mots(`${a.city || ''} ${b.city || ''}`)]);
+  const motsPropres = (x) => [...mots(x)].filter((w) => !MOTS_GENERIQUES.has(w) && !motsLieux.has(w) && !/^\d+$/.test(w));
+  const nomPropre = (() => { const A = motsPropres(a.name), B = new Set(motsPropres(b.name)); if (!A.length || !B.size) return 0; return A.filter((w) => B.has(w)).length / Math.min(A.length, B.size); })();
+  const nom = salleDuLieu ? Math.min(jaccard(a.name, b.name), nomPropre) : jaccard(a.name, b.name);
   // Même lieu, même nuit et un mot distinctif commun (nom d'artiste, de concept) : la même soirée annoncée sous deux
   // noms par deux sources (« Caravel (+ No2theG, May-Li) » = « LQB Session #7 : Caravel », 12/11/2026).
   const da = distinctifs(a.name), db = distinctifs(b.name);
@@ -296,7 +307,11 @@ export function memeSoiree(a, b) {
   const texteDe = (x) => ` ${sansAccents(`${x.description || ''} ${x.accroche || ''}`).replace(/[^a-z0-9]+/g, ' ')} `;
   const nommeAutre = (x, dx, dy) => { const t = texteDe(x); return dy.size > 0 && [...dy].some((w) => t.includes(` ${w} `)) && ![...dx].some((w) => t.includes(` ${w} `)); };
   const parLeTexte = lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 4 * 3600e3 && (nommeAutre(a, da, db) || nommeAutre(b, db, da));
-  return nomSeul || memePost || parLeTexte || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
+  // Contrôle du 21/12/2026 (« Arrava Winter Opening » deux fois, « Station d'Auron » et « Front de neige / domaine de Saint-Étienne-de-Tinée ») :
+  // même titre propre (écrit pareil), même commune et même heure de début = la même soirée, quelle que soit l'écriture du lieu.
+  const titreNet = (x) => sansAccents(x).replace(/[^a-z0-9]+/g, ' ').trim();
+  const memeTitreMemeHeure = !generique && titreNet(a.name).length >= 6 && titreNet(a.name) === titreNet(b.name) && memeVille && !!sansAccents(a.city).trim() && Date.parse(a.start) === Date.parse(b.start);
+  return nomSeul || memePost || parLeTexte || memeTitreMemeHeure || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
     || !!billetterieDuClub(a, b, { memeNuit: true });
 }
 // Panel tour 3 (08/12/2026) : Cerrone deux fois le 31/12 à Monaco. Le compte du Jimmy'z (jimmyzmc) avait annoncé la soirée
@@ -413,6 +428,10 @@ export function assainir(e) {
   // Monte-Carlo (« Y aller » menait au mauvais endroit). Un lieu nommé dans le texte (en tête de l'adresse et dans le titre) prime.
   const nomTexte = lieuNommeDansLeTexte(o);
   if (nomTexte) o.venue = nomTexte;
+  // Contrôle du 21/12/2026 (infos manquantes des 7 jours : « Merry Switch'mas », lien « shotgun.live/fr/events » alors que son offre est
+  // la page exacte de la soirée) : un lien principal générique (page d'accueil, liste) est remplacé par la page exacte d'une offre de
+  // la soirée elle-même (jamais celle d'une autre soirée). Rien n'est deviné : sans offre exacte, le lien reste tel quel.
+  if (lienGenerique(o.url)) { const exacte = (o.offres || []).find((x) => /^https?:\/\//.test(x?.url || '') && !lienGenerique(x.url) && !offreAutreSoiree(x, o)); if (exacte) o.url = exacte.url; }
   if (o.price != null && (typeof o.price !== 'number' || !isFinite(o.price) || o.price < 0 || o.price > 2000)) o.price = null;
   // Panel tour 18 (Xmas Electro « vendredi 11 · 01h00 ») : une soirée de la recherche web enregistrée avec minuit UTC pile (date
   // sans heure, 1 h du matin à Paris) n'a pas d'heure dans sa source : date seule (23h59 à Paris), aucune heure affichée.
