@@ -96,7 +96,7 @@
    "type": "bar-a-cocktails",
    "ville": "Monaco",
    "adresse": "40 Avenue Princesse Grace (Monte-Carlo Bay Hotel & Resort), 98000 Monaco",
-   "site": "https://www.montecarlosbm.com/fr/bar-monaco/le-blue-gin",
+   "site": "",
    "description": "Bar lounge du Monte-Carlo Bay Hotel & Resort avec terrasse face à la mer, ouvert tous les soirs.",
    "soirees": [],
    "stylesSoirees": [],
@@ -1407,6 +1407,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1414,6 +1419,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -2502,7 +2508,7 @@
    "soirs": [],
    "instagram_non_verifie": "movida_nice",
    "details": {
-    "le": "2026-12-21T12:20:36.614Z",
+    "le": "2026-12-21T13:18:18.976Z",
     "styles": "DJ résidents (ven–sam après 22h)",
     "dress_code": "",
     "horaires": "lun–dim 10h–2h",
@@ -3054,6 +3060,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -3061,6 +3072,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -3481,6 +3493,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -3488,6 +3505,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -3628,7 +3646,7 @@
    "ville": "Monaco",
    "adresse": "1 Quai Antoine 1er, 98000 Monaco (Port Hercule)",
    "instagram": "larascassemc",
-   "site": "https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse",
+   "site": "https://www.larascassemontecarlo.com/",
    "description": "Établissement culte situé sur le virage de la F1 où les jeunes se retrouvent pour des afterworks festifs avec concerts live en début de soirée, avant que les DJ sets généralistes ne fassent danser la foule jusqu'à l'aube.",
    "typeOsm": "bar",
    "horairesOsm": {
@@ -3874,6 +3892,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -3881,6 +3904,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -3910,18 +3934,13 @@
    "site": "",
    "description": "Restaurant puis club au 2e étage du Grimaldi Forum, avec dîner en soirée et club jusqu'à 4-5 h selon les soirs.",
    "soirees": [
-    "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
-    "new-year-s-eve-2026-twiga-monte-carlo-2027-01-01"
+    "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31"
    ],
    "stylesSoirees": [],
    "prochaines": [
     {
      "id": "twiga-monte-carlo-soirees-clubbing-et-reveillon-de-la-saint-2026-12-31",
      "nom": "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre"
-    },
-    {
-     "id": "new-year-s-eve-2026-twiga-monte-carlo-2027-01-01",
-     "nom": "NEW YEAR'S EVE 2026 – Twiga Monte Carlo"
     }
    ],
    "soirs": [
@@ -4624,6 +4643,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -4631,6 +4655,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

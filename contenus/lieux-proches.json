@@ -12826,5 +12826,32 @@
    "nom": "",
    "m": 55
   }
+ },
+ "43.78652,7.27573": {
+  "le": "2026-12-21T13:19:07.890Z",
+  "parkings": [
+   {
+    "nom": "Parking des Rapatriés",
+    "type": "surface",
+    "payant": false,
+    "m": 601
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Le Frogier",
+    "type": "bus",
+    "m": 289,
+    "lignes": ""
+   },
+   {
+    "nom": "Collège René Cassin",
+    "type": "bus",
+    "m": 334,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
