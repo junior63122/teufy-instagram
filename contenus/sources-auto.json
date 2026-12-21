@@ -310,7 +310,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-18T07:17:36.133Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -373,7 +373,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-18T07:17:36.133Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (fetch failed)",
    "statut": "a_retester",
@@ -437,7 +437,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-18T07:17:36.133Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T07:16:52.846Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 12,
    "raison": "12 soirée(s) future(s) dans la zone",
    "pages": [
@@ -1346,7 +1346,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-18T07:17:36.133Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -2863,7 +2863,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T07:16:52.846Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2917,7 +2917,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T07:16:52.846Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4539,7 +4539,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T07:16:52.846Z",
+   "teste_le": "2026-12-21T13:05:51.770Z",
    "soirees": 16,
    "raison": "16 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5215,6 +5215,198 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.francebillet.com/",
+   "nom": "francebillet.com",
+   "type": "billetterie-citee",
+   "vu_dans": "ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (The operation was aborted due to timeout)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.evous.fr/",
+   "nom": "evous.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Caribbean Royal 2027",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.evous.fr/",
+    "https://www.evous.fr/agenda/",
+    "https://www.evous.fr/agenda/spip.php"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://eu.sevenrooms.com/",
+   "nom": "eu.sevenrooms.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Le Buddha-Bar Monte-Carlo célèbre le jour de l'An (Party Clubbing)",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://eu.sevenrooms.com/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lesinouisduprintempsdebourges.seetickets.com/",
+   "nom": "lesinouisduprintempsdebourges.seetickets.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Auditions Régionales PACA - Les iNOUïS du Printemps de Bourges Crédit Mutuel 2027",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.frejus.fr/",
+   "nom": "frejus.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Fréjus White Winter Party",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://le-mas-hiver.seetickets.com/",
+   "nom": "le-mas-hiver.seetickets.com",
+   "type": "billetterie-citee",
+   "vu_dans": "NOUVEL AN - Bal Masqué",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.fest.fr/",
+   "nom": "fest.fr",
+   "type": "billetterie-citee",
+   "vu_dans": "Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.fest.fr/",
+    "https://www.fest.fr/agenda/lot",
+    "https://www.fest.fr/agenda/ain"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://tex.st/",
+   "nom": "tex.st",
+   "type": "billetterie-citee",
+   "vu_dans": "Les Copains d’abord",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://tex.st/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.toulouse-tourisme.com/",
+   "nom": "toulouse-tourisme.com",
+   "type": "billetterie-citee",
+   "vu_dans": "GRAFF TOUR",
+   "trouvee_le": "2026-12-21",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-21T13:05:51.770Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.toulouse-tourisme.com/",
+    "https://www.toulouse-tourisme.com/agenda/visite-contee/",
+    "https://www.toulouse-tourisme.com/agenda/noel-dasterion/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -5415,16 +5607,25 @@
    "rejetees": 19,
    "a_retester": 2,
    "soirees_en_plus": 30
+  },
+  {
+   "le": "2026-12-21T13:05:51.770Z",
+   "testes": 17,
+   "nouvelles": 9,
+   "activees": 0,
+   "rejetees": 8,
+   "a_retester": 5,
+   "soirees_en_plus": 30
   }
  ],
- "tour": 235,
+ "tour": 244,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-21T07:16:52.846Z",
+ "maj": "2026-12-21T13:05:51.770Z",
  "resume": {
   "actives": 4,
-  "rejetees": 224,
-  "a_retester": 7,
-  "candidats_restants": 2,
+  "rejetees": 232,
+  "a_retester": 8,
+  "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",
    "Hugo Mercadier",
