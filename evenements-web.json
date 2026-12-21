@@ -1128,7 +1128,9 @@
       "price": null,
       "tags": [
         "clubbing",
-        "house"
+        "house",
+        "electro",
+        "dinner‑party"
       ],
       "description": "Le Twiga Monte-Carlo t'invite à poursuivre les célébrations festives entre dîner et dancefloor le samedi 26 décembre. Solly Smith sera derrière les platines pour enflammer le club monégasque tout au long de la nuit. Rendez-vous au Grimaldi Forum à Monaco pour prolonger l'ambiance des fêtes en musique.",
       "public_cible": 0.65,
@@ -1145,7 +1147,15 @@
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "url_verifiee": "https://www.instagram.com/p/DhNL1ATAM-w/",
-      "lien_verifie": "https://www.instagram.com/p/DhNL1ATAM-w/"
+      "lien_verifie": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwG6aexS&_nc_oc=Adq3Tfu53mN0Wk-ksMOk7cTx2baogBsrXBU2Q_pt8kZverZd2rAh8qW7YmkQjxjPKUc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-gAAqaWuiV9IlpvYM8dOGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVWdf4tnT_Yk2PnXASvu875iyDfq13LwJM0VWlTEx43KQ&oe=6B2F87D8"
+      ]
     },
     {
       "source": "web",
@@ -6921,6 +6931,32 @@
       "instagram": [
         "cdr_cannes"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Concert musiques de cinéma Ennio Morricone & Nino Rotà",
+      "start": "2027-01-10T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.nikaia.fr",
+      "image": "",
+      "price": null,
+      "tags": [
+        "cinéma",
+        "live",
+        "orchestral"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Musiques de cinéma en live au Palais Nikaïa le 10 janvier.",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-21T21:16:12.510Z"
