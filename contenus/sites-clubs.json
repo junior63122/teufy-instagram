@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T20:12:38.866Z",
+ "maj": "2026-12-21T09:14:32.252Z",
  "evenements": [
   {
    "source": "site-club",
@@ -57,20 +57,25 @@
   }
  ],
  "sites": {
+  "https://nikkibeach.com/monte-carlo/": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
    "lieu": "Jimmy’z",
-   "erreur": "HTTP 403"
-  },
-  "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
-   "lieu": "Gustave",
    "erreur": "HTTP 403"
   },
   "https://www.montecarlosbm.com/fr/bar-monaco/le-blue-gin": {
    "lieu": "Blue Gin",
    "erreur": "HTTP 403"
   },
-  "https://nikkibeach.com/monte-carlo/": {
-   "lieu": "Nikki Beach Monte-Carlo",
+  "https://www.montecarlosbm.com/fr/nightlife/gustave-le-nouveau-bar-de-lhotel-hermitage-monte-carlo": {
+   "lieu": "Gustave",
+   "erreur": "HTTP 403"
+  },
+  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
+   "lieu": "Doppio Malto",
    "pages": 1,
    "soirees": 0
   },
@@ -85,16 +90,6 @@
   "https://www.highclub.fr": {
    "lieu": "High Club",
    "erreur": "HTTP 403"
-  },
-  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
-   "lieu": "La Vague",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
-   "lieu": "Doppio Malto",
-   "pages": 1,
-   "soirees": 0
   },
   "https://www.lescavesduroy.com": {
    "lieu": "Les Caves du Roy",
@@ -111,6 +106,11 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
+   "lieu": "La Vague",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.club55.fr": {
    "lieu": "Club 55",
    "pages": 1,
@@ -121,13 +121,13 @@
    "pages": 2,
    "soirees": 0
   },
-  "https://movida.today": {
-   "lieu": "Movida",
+  "https://www.waynesbar-restaurant.com": {
+   "lieu": "Wayne’s Bar",
    "pages": 1,
    "soirees": 0
   },
-  "https://www.waynesbar-restaurant.com": {
-   "lieu": "Wayne’s Bar",
+  "https://movida.today": {
+   "lieu": "Movida",
    "pages": 1,
    "soirees": 0
   },
@@ -138,7 +138,8 @@
   },
   "https://artbeach.fr": {
    "lieu": "Art Beach",
-   "erreur": "fetch failed"
+   "pages": 1,
+   "soirees": 0
   },
   "https://chrystie.com": {
    "lieu": "Chrystie",
@@ -159,18 +160,8 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.achills.com": {
-   "lieu": "Achill’s",
-   "pages": 2,
-   "soirees": 0
-  },
   "https://hydebeachcannes.com": {
    "lieu": "Hyde Beach Cannes",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.lecigalon.com": {
-   "lieu": "Le Cigalon Plage",
    "pages": 1,
    "soirees": 0
   },
@@ -179,13 +170,23 @@
    "pages": 5,
    "soirees": 0
   },
+  "https://juanbynight.com": {
+   "lieu": "Zapata Mexican Bar",
+   "pages": 1,
+   "soirees": 0
+  },
   "http://www.pampam.fr": {
    "lieu": "Le Pam Pam",
    "erreur": "HTTP 403"
   },
-  "https://juanbynight.com": {
-   "lieu": "Zapata Mexican Bar",
+  "https://www.lecigalon.com": {
+   "lieu": "Le Cigalon Plage",
    "pages": 1,
+   "soirees": 0
+  },
+  "https://www.achills.com": {
+   "lieu": "Achill’s",
+   "pages": 2,
    "soirees": 0
   },
   "https://www.lapailloteblanche.fr": {
@@ -212,18 +213,8 @@
    "pages": 5,
    "soirees": 0
   },
-  "https://lanotebleue.mc": {
-   "lieu": "La Note Bleue",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://villadjunah.com": {
    "lieu": "Villa Djunah (Gardens & Beach)",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://zeits-bar.com": {
-   "lieu": "Zeits Bar",
    "pages": 1,
    "soirees": 0
   },
@@ -232,14 +223,25 @@
    "pages": 3,
    "soirees": 0
   },
+  "https://lanotebleue.mc": {
+   "lieu": "La Note Bleue",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://zeits-bar.com": {
+   "lieu": "Zeits Bar",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.rhumerieferdinand.com": {
    "lieu": "Rhumerie Ferdinand",
    "pages": 2,
    "soirees": 0
   },
-  "https://www.hoteldeparis.com/bar-americain": {
-   "lieu": "Bar Américain (Hôtel de Paris)",
-   "erreur": "fetch failed"
+  "https://www.hotel-med-menton.com": {
+   "lieu": "Le Roof Top du Méditerranée",
+   "pages": 1,
+   "soirees": 0
   },
   "https://brasseriedemonaco.com": {
    "lieu": "Brasserie de Monaco",
@@ -251,24 +253,24 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.rivesdorhotel.com/": {
-   "lieu": "Rooftop Le Georges (Hôtel Rives d'Or)",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.hotel-med-menton.com": {
-   "lieu": "Le Roof Top du Méditerranée",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://www.grandhoteldauphine.com/": {
    "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.rivesdorhotel.com/": {
+   "lieu": "Rooftop Le Georges (Hôtel Rives d'Or)",
    "pages": 1,
    "soirees": 0
   },
   "https://guinzbar.fr/": {
    "lieu": "Le GuinZ",
    "pages": 2,
+   "soirees": 0
+  },
+  "https://www.le-bardo.com/": {
+   "lieu": "Le Bard'Ô",
+   "pages": 1,
    "soirees": 0
   },
   "https://lobeach.fr/": {
@@ -281,24 +283,23 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.le-bardo.com/": {
-   "lieu": "Le Bard'Ô",
-   "pages": 1,
-   "soirees": 0
+  "https://www.hoteldeparis.com/bar-americain": {
+   "lieu": "Bar Américain (Hôtel de Paris)",
+   "erreur": "fetch failed"
   },
   "https://www.ingeprim.com/le-rooftop-hyeres/": {
    "lieu": "Le Rooftop",
    "pages": 1,
    "soirees": 0
   },
-  "https://kissclub.fr": {
-   "lieu": "Kiss Club",
-   "erreur": "fetch failed"
-  },
   "https://lemaraisplage.com/": {
    "lieu": "Le Marais Plage",
    "pages": 1,
    "soirees": 0
+  },
+  "https://kissclub.fr": {
+   "lieu": "Kiss Club",
+   "erreur": "fetch failed"
   },
   "https://lesincompris.com": {
    "lieu": "Les Incompris",

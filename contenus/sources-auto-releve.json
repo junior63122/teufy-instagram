@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T20:13:01.273Z",
+ "maj": "2026-12-21T09:14:50.120Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -218,6 +218,44 @@
    "popularite": null,
    "source_site": "nouvelle-vague.com",
    "source_auto": "https://nouvelle-vague.com/",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Oria",
+   "start": "2027-03-20T20:00:00.000Z",
+   "end": "2027-03-20T23:59:00.000Z",
+   "venue": "Stockfish",
+   "city": "Nice",
+   "address": "5 avenue François Mitterrand 06300 Nice",
+   "url": "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/",
+   "image": "https://www.sortir06.fr/wp-content/uploads/2026/12/oria.webp",
+   "price": 29,
+   "tags": [],
+   "description": "Née dans le quartier de la gare à Nice, entre un père corse et une mère franco-tunisienne, Oria a lâché ses études pour se donner à 100 % à la musique. Résultat : « Soirée mondaine » certifié single d’or et N°1 Shazam en France, un passage remarqué sur TikTok et Danse avec les stars, et des titres comme « Place Masséna » avec Claudio Capéo ou « Femme de ».",
+   "popularite": null,
+   "disponibilite": "en_vente",
+   "source_site": "sortir06.fr",
+   "source_auto": "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Oria",
+   "start": "2027-03-20T20:00:00.000Z",
+   "end": "2027-03-20T23:59:00.000Z",
+   "venue": "Stockfish",
+   "city": "Nice",
+   "address": "5 avenue François Mitterrand 06300 Nice",
+   "url": "https://www.sortir06.fr/agenda/par-mois/samedi-20-mars-2027-oria-2/",
+   "image": "https://www.sortir06.fr/wp-content/uploads/2026/12/oria.webp",
+   "price": 29,
+   "tags": [],
+   "description": "Née dans le quartier de la gare à Nice, entre un père corse et une mère franco-tunisienne, Oria a lâché ses études pour se donner à 100 % à la musique. Résultat : « Soirée mondaine » certifié single d’or et N°1 Shazam en France, un passage remarqué sur TikTok et Danse avec les stars, et des titres comme « Place Masséna » avec Claudio Capéo ou « Femme de ».",
+   "popularite": null,
+   "disponibilite": "en_vente",
+   "source_site": "sortir06.fr",
+   "source_auto": "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse",
    "confiance": 0.85
   },
   {
@@ -582,6 +620,12 @@
  "sources": {
   "https://nouvelle-vague.com/": {
    "soirees": 12
+  },
+  "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": {
+   "soirees": 1
+  },
+  "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": {
+   "soirees": 1
   },
   "https://www.le-mensuel.com/agenda/hyeres": {
    "soirees": 16
