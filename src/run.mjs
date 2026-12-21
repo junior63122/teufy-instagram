@@ -1482,7 +1482,7 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       const { createHash } = await import('node:crypto');
       const autoDir = path.join(ROOT, 'studio', 'public', 'evenements', 'auto');
       await mkdir(autoDir, { recursive: true });
-      const { copieAffiche, nomVignette } = await import('./site.mjs');
+      const { copieAffiche, nomVignette, prixDiapo } = await import('./site.mjs');
       // Lien Instagram changé ou expiré (403) : copie vérifiée de l'affiche officielle de CETTE soirée (décision du comité, 11/12/2026).
       const locale = (e) => { let f = path.join(ROOT, 'site', 'affiches', `${createHash('sha1').update(String(e.image)).digest('hex').slice(0, 12)}.jpg`);
         if (!existsSync(f)) f = copieAffiche(e);
@@ -1518,9 +1518,10 @@ async function carrouselDA({ chosen, id, dir, now, titre = [], titreFlash, alter
       const fmt = (d, o) => new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', ...o }).format(d);
       const sous = dts.length ? (fmt(dts[0], { day: 'numeric', month: 'long' }) === fmt(dts.at(-1), { day: 'numeric', month: 'long' }) ? `le ${fmt(dts[0], { weekday: 'long', day: 'numeric', month: 'long' })}`
         : `du ${fmt(dts[0], { day: 'numeric', ...(fmt(dts[0], { month: 'long' }) === fmt(dts.at(-1), { month: 'long' }) ? {} : { month: 'long' }) })} au ${fmt(dts.at(-1), { day: 'numeric', month: 'long' })}`) : '';
+      // 21/12/2026 : prix des diapos par prixDiapo (src/site.mjs) : « prix sur la billetterie » seulement s'il y a une billetterie.
       const entree = { photo: cheminCouv(edition === 'tekno' || edition === 'techno' ? ['lasers', 'dj', 'foule', 'danse'] : ['danse', 'foule', 'dj', 'rire', 'terrasse', 'plage', 'lasers']), sous, titre, titreFlash, rubrique, question, lieu: (villes.length === 1 ? villes[0] : "CÔTE D'AZUR").toUpperCase(), pied: villes.slice(0, 3).map((v) => v.replace(/-du-.*$/i, '')).join(' · ').toUpperCase(),
         soirees: avecImage.map((e, i) => ({ id: `${i}-${hash(e.name)}`, vedette: vedettes(avecImage).includes(e), nom: nomDiapo(e, nomVignette), genre: (genresList(e).slice(0, 2).join(' & ') || 'soirée').toLowerCase(), jour: jourC(e.start), debut: e.start, heures: `dès ${heure(e.start)}`, // « dès minuit » pour 23h59 (voir dates.mjs)
-          prix: e.price == null ? 'prix sur la billetterie' : e.price === 0 ? 'gratuit' : `dès ${String(Math.round(e.price * 100) / 100).replace('.', ',')} €`, lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
+          prix: prixDiapo(e), lieu: [e.venue, e.city && !String(e.venue || '').toLowerCase().includes(String(e.city).toLowerCase().split(/[\s-]/)[0]) ? e.city : ''].filter(Boolean).join(' · '), image: e.image })) };
       const fe = path.join(ROOT, 'out', `carrousel-${id}.json`);
       await mkdir(path.dirname(fe), { recursive: true });
       entree.mise = miseCouv();

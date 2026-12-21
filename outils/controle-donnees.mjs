@@ -90,7 +90,9 @@ for (const [id, html] of parId) {
   // Doublons : même nom (simplifié) le même jour.
   // 20/12/2026 : « New Year's Eve » à La Rascasse et au Monte-Carlo Bay (deux soirées différentes, même titre affiché) passaient
   // pour un doublon : le contrôle qualité échouait à chaque envoi depuis le 19/12. Même nom, même jour ET même lieu.
-  const lieu = sansAccent((Array.isArray(ld?.location) ? ld.location[0] : ld?.location)?.name || '').replace(/[^a-z0-9]/g, '').slice(0, 16);
+  // 21/12/2026 : le nom du lieu était coupé à 16 lettres ; « Casino de Beaulieu » et « Casino de Beaulieu - Sky Club » (deux salles
+  // du même casino, deux soirées le 31/12) avaient alors la même clé. Le nom entier du lieu compte.
+  const lieu = sansAccent((Array.isArray(ld?.location) ? ld.location[0] : ld?.location)?.name || '').replace(/[^a-z0-9]/g, '').slice(0, 60);
   const cle = `${tn.replace(/\(.*?\)|[^a-z0-9]/g, '').slice(0, 24)}|${lieu}|${jp.join('-')}`;
   if (vus.has(cle)) err(`soiree/${id}/`, `doublon de soiree/${vus.get(cle)}/`); else vus.set(cle, id);
   // Prix aberrant.

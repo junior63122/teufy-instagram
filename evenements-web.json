@@ -2393,17 +2393,14 @@
         "House",
         "Pop",
         "Rap",
-        "Club music",
-        "deep house",
-        "nu-disco",
-        "tech house"
+        "Club music"
       ],
-      "description": "Célèbre le passage à 2027 dans le Salon Belle Époque du Casino de Beaulieu avec un réveillon Prohibition chic. Sors ta tenue Années Folles ou Peaky Blinders pour assister au spectacle de performers avant de basculer en mode clubbing house et nu-disco avec Enzo Trulli et JT. Le décompte de minuit s'annonce grandiose avec une fête jusqu'à 05h00 du matin. Billets soirée clubbing à partir de 25 euros.",
+      "description": "",
       "public_cible": 0.9,
       "confiance": 0.95,
       "buzz": 0.75,
-      "buzz_raison": "Soirée de réveillon très fréquentée avec show visuel complet dans un club chic de la Côte.",
-      "accroche": "Réveillon chic et show performers face à la mer au Sky Club.",
+      "buzz_raison": "",
+      "accroche": "",
       "instagram": [
         "casinodebeaulieu",
         "skyclub_beaulieu",
@@ -2412,14 +2409,53 @@
       "offres": [
         {
           "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt",
-          "prix": 20
+          "url": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club",
+          "prix": 26
         }
       ],
       "sources_sites": [
         "Shotgun.live",
-        "Shotgun",
-        "Shotgun Live"
+        "Shotgun"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club",
+      "_note": "21/12/2026 : séparée à la main de « New Year's Eve : Prohibition Edition @ Casino de Beaulieu » (Salon Belle Époque, 20 h), fusionnée à tort le 20/12 (deux salles du même casino). Texte, accroche, styles house/nu-disco et offre à 20 € de l'autre soirée retirés ; affiche relue le 20/12 : NEW YEAR'S EVE, DJ SEIGHT, MC TAYLOR SOSSA, SKY CLUB."
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun Live",
+      "name": "New Year's Eve : Prohibition Edition @ Casino de Beaulieu",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Casino de Beaulieu",
+      "city": "Beaulieu-sur-Mer",
+      "address": "",
+      "url": "https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu",
+      "image": "",
+      "price": 25,
+      "tags": [
+        "house",
+        "deep house",
+        "nu-disco",
+        "tech house"
+      ],
+      "description": "Célèbre le passage à 2027 dans le Salon Belle Époque du Casino de Beaulieu avec un réveillon Prohibition chic. Sors ta tenue Années Folles ou Peaky Blinders pour assister au spectacle de performers avant de basculer en mode clubbing house et nu-disco avec Enzo Trulli et JT. Le décompte de minuit s'annonce grandiose avec une fête jusqu'à 05h00 du matin. Billets soirée clubbing à partir de 25 euros.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "Réveillon du Nouvel An immersif à thème dans un cadre historique en bord de mer.",
+      "accroche": "Réveillon thème Années Folles et Prohibition face à la mer au Casino de Beaulieu.",
+      "instagram": [
+        "casinodebeaulieu"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt",
+          "prix": 20
+        }
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
@@ -2428,7 +2464,7 @@
         "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt"
       ],
       "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club"
+      "_note": "21/12/2026 : remise dans l'agenda après sa fusion à tort, le 20/12, avec « 31 · The Other Side · New Year's Eve · Sky Club » (salle différente du même casino). Fiche telle qu'enregistrée le 19/12."
     },
     {
       "source": "web",
@@ -2547,7 +2583,7 @@
       "venue": "switch Club",
       "city": "Roquebrune-sur-Argens",
       "address": "",
-      "url": "https://shotgun.live/fr/events",
+      "url": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place",
       "image": "",
       "price": 10.99,
       "tags": [
@@ -2645,10 +2681,10 @@
       "source_site": "Shotgun",
       "name": "Arrava Winter Opening",
       "start": "2026-12-27T13:00:00.000Z",
-      "venue": "Station d'Auron",
+      "venue": "Front de neige / domaine de Saint-Étienne-de-Tinée",
       "city": "Saint-Étienne-de-Tinée",
       "address": "",
-      "url": "https://shotgun.live/fr/events",
+      "url": "https://shotgun.live/fr/events/arrava-winter-opening",
       "image": "",
       "price": 0,
       "tags": [
@@ -2659,27 +2695,21 @@
         "Melodic House & Techno"
       ],
       "description": "Chausse tes boots et viens fêter l'ouverture de la saison d'hiver en plein air. Le collectif Arrava débarque sur la station d'Auron dès 14h00 pour un après-ski électronique unique face aux cimes enneigées. Au programme, des sonorités deep house et melodic techno envoûtantes pour danser sous le soleil d'altitude. L'accès est totalement gratuit, parfait pour combiner glisse et teuf entre potes.",
-      "public_cible": 0.9,
-      "confiance": 0.8,
+      "public_cible": 0.85,
+      "confiance": 0.9,
       "buzz": 0.7,
-      "buzz_raison": "Open air gratuit sur les pistes de ski attirant de nombreux jeunes de la Côte.",
-      "accroche": "Open air gratuit sur les pistes d'Auron avec le collectif Arrava.",
+      "buzz_raison": "Open air gratuit en altitude sur les pistes pour lancer la saison.",
+      "accroche": "Day party gratuite en plein air au cœur de la station pour fêter l'ouverture de l'hiver.",
       "instagram": [
         "arrava_events",
         "arrava_records"
       ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events",
-          "prix": 0
-        }
-      ],
       "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/arrava-winter-opening",
+      "lien_verifie": "https://shotgun.live/fr/events/arrava-winter-opening",
+      "offres": [],
       "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events",
-      "lien_verifie": "https://shotgun.live/fr/events"
+      "offres_cherchees": true
     },
     {
       "source": "web",
@@ -4099,35 +4129,6 @@
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/events/la-wave-shatta-seduction-2-cannes",
       "lien_verifie": "https://shotgun.live/events/la-wave-shatta-seduction-2-cannes"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Arrava Winter Opening",
-      "start": "2026-12-27T13:00:00.000Z",
-      "venue": "Front de neige / domaine de Saint-Étienne-de-Tinée",
-      "city": "Saint-Étienne-de-Tinée",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/arrava-winter-opening",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "deep house",
-        "melodic house",
-        "techno"
-      ],
-      "description": "Le crew Arrava lance la saison hivernale avec un open air en altitude sur le front de neige de Saint-Étienne-de-Tinée. Retrouve les DJs résidents pour une session deep house et melodic techno festive dès 14h00. Événement en accès libre et gratuit les pieds dans la neige.",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "buzz": 0.65,
-      "buzz_raison": "Open air gratuit en altitude sur les pistes pour lancer la saison.",
-      "accroche": "Day party gratuite en plein air au cœur de la station pour fêter l'ouverture de l'hiver.",
-      "instagram": [
-        "arrava_events"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/arrava-winter-opening",
-      "lien_verifie": "https://shotgun.live/fr/events/arrava-winter-opening"
     },
     {
       "source": "web",

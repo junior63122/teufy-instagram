@@ -47,10 +47,10 @@ export const PARTENAIRE = {
   titre: 'Devenir partenaire Teufy · Clubs, organisateurs, BDE, marques',
   desc: "Clubs, bars, beach clubs, organisateurs, festivals, artistes : rejoins les partenaires de Teufy, le guide des soirées de la Côte d'Azur. Agenda en six langues, posts, stories et reels.",
   etiquette: 'Partenaires', h1: 'Fais connaître ta soirée avec <em>Teufy</em>',
-  chapo: "Teufy, c'est l'agenda des soirées de la Côte d'Azur et le média Instagram des 18-30 ans qui sortent. On met ta soirée devant les gens qui cherchent où sortir ce soir.",
+  chapo: "Teufy, c'est l'agenda des soirées de la Côte d'Azur et le média Instagram des 18-25 ans qui sortent. On met ta soirée devant les gens qui cherchent où sortir ce soir.",
   pourquoiH2: 'Pourquoi <em>Teufy</em>',
   pourquoi: [
-    ["Un public qui sort vraiment", "Les 18-30 ans de Nice, Cannes, Antibes et Monaco qui cherchent leur prochaine soirée, au moment où ils la cherchent."],
+    ["Un public qui sort vraiment", "Les 18-25 ans de Nice, Cannes, Antibes et Monaco qui cherchent leur prochaine soirée, au moment où ils la cherchent."],
     // 08/12/2026 (panel tour 2) : « agenda vérifié chaque jour » est une affirmation à prouver (registre agenda_verifie) :
     // on décrit ce qui est fait, sans promesse.
     ['Les infos de la source officielle', "Date, heure, lieu, prix et lien de billetterie sont repris de la page officielle de la soirée (billetterie ou organisateur), et chaque fiche indique sa source."],

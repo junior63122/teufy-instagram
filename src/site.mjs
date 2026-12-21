@@ -2931,6 +2931,9 @@ export const boutonCarte = (s, t, lien) => { if (lienBilletDe(s) && (s.prix !== 
 
 // 08/12/2026 (panel tour 2) : « Prix sur la billetterie » seulement s'il y a une billetterie ; sinon « Prix non communiqué ».
 export const aBilletterie = (s) => lienBillet(s.url) || (s.offres || []).some((o) => lienBillet(o.url));
+// Contrôle du 21/12/2026 (carrousel « Ton 31 décembre sur la Côte » du 19/12 : « prix sur la billetterie » pour le Magnolia Café et
+// Club Sonore, annoncés sur Instagram et réservés par téléphone, sans billetterie) : prix des diapos de carrousel, même règle que le site.
+export const prixDiapo = (e) => (e?.price === 0 ? 'gratuit' : e?.price > 0 ? `dès ${String(Math.round(e.price * 100) / 100).replace('.', ',')} €` : lienBillet(e?.url) || (e?.offres || []).some((o) => lienBillet(o.url)) ? 'prix sur la billetterie' : 'prix non communiqué');
 // Contrôle terrain du 19/12/2026 (F-08, La Posada : « Gratuit » alors qu'Eventbrite dit « Entrée libre – consommation obligatoire ») :
 // la condition relevée sur la source suit le prix partout où il est écrit (fiche, cartes, barre des billets).
 export const prixAvecCondition = (s, t) => { const p = prixTexte(s.prix, t); return p && s.prixCondition ? `${p} · ${trad(langDe(t), s.prixCondition)}` : p; };
