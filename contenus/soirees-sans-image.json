@@ -1,5 +1,5 @@
 {
- "le": "2026-12-22T13:18:59.148Z",
+ "le": "2026-12-22T15:18:21.226Z",
  "total": 130,
  "sans_image": [
   {
@@ -84,15 +84,6 @@
    "url": "https://www.billetweb.fr/reveillon-20262"
   },
   {
-   "id": "reveillon-du-nouvel-an-2026-12-31",
-   "nom": "Réveillon du Nouvel An",
-   "jour": "2026-12-31",
-   "lieu": "Magnolia Café",
-   "ville": "Nice",
-   "instagram": "magnoliacafenice",
-   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
-  },
-  {
    "id": "juma-s-new-year-nouvel-an-cannes-mougins-2026-12-31",
    "nom": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
    "jour": "2026-12-31",
@@ -100,6 +91,15 @@
    "ville": "Mougins",
    "instagram": "",
    "url": "https://www.billetweb.fr/nouvel-an-cannes-mougins"
+  },
+  {
+   "id": "reveillon-du-nouvel-an-2026-12-31",
+   "nom": "Réveillon du Nouvel An",
+   "jour": "2026-12-31",
+   "lieu": "Magnolia Café",
+   "ville": "Nice",
+   "instagram": "magnoliacafenice",
+   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
   },
   {
    "id": "the-last-ink-new-year-s-eve-2026-12-31",
@@ -204,7 +204,7 @@
    "id": "le-dix-huit-x-club-vivy-x-la-treille-2027-01-16",
    "nom": "Le Dix-Huit x Club Vivy x La Treille",
    "jour": "2027-01-16",
-   "lieu": "Le Dix‑Huit",
+   "lieu": "Le Dix-Huit",
    "ville": "Nice",
    "instagram": "ledixhuit_nice",
    "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
