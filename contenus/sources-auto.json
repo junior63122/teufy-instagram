@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-22T12:49:43.292Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-22T12:49:43.292Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-22T12:49:43.292Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-22T12:49:43.292Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-22T12:49:43.292Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5767,6 +5767,50 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://rivierabarcrawltours.com/",
+   "nom": "rivierabarcrawltours.com",
+   "type": "billetterie-citee",
+   "vu_dans": "New Year's Eve Bar Crawl Party Nice",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T12:49:43.292Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://rivierabarcrawltours.com/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.visitmonaco.com/",
+   "nom": "visitmonaco.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Réveillon du Nouvel An au Port Hercule",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T12:49:43.292Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.visitmonaco.com/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -5985,14 +6029,23 @@
    "rejetees": 15,
    "a_retester": 1,
    "soirees_en_plus": 17
+  },
+  {
+   "le": "2026-12-22T12:49:43.292Z",
+   "testes": 7,
+   "nouvelles": 2,
+   "activees": 0,
+   "rejetees": 2,
+   "a_retester": 0,
+   "soirees_en_plus": 17
   }
  ],
- "tour": 260,
+ "tour": 262,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-22T07:17:57.869Z",
+ "maj": "2026-12-22T12:49:43.292Z",
  "resume": {
   "actives": 5,
-  "rejetees": 247,
+  "rejetees": 249,
   "a_retester": 8,
   "candidats_restants": 0,
   "ingenieurs": [

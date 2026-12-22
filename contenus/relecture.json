@@ -120,9 +120,7 @@
    "relu_le": "2026-12-22T07:18:55.149Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "affiche"
-   ],
+   "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -1564,9 +1562,7 @@
    "relu_le": "2026-12-21T07:17:48.098Z",
    "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
    "relecteur_id": "ines-carpentier",
-   "manquants": [
-    "affiche"
-   ],
+   "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -2214,10 +2210,7 @@
    "relu_le": "2026-12-21T07:17:48.098Z",
    "relecteur": "Yanis Boudjema (Relecteur)",
    "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "prix",
-    "affiche"
-   ],
+   "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -2339,7 +2332,9 @@
    "relu_le": "2026-12-21T07:17:48.098Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [],
+   "manquants": [
+    "prix"
+   ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -2734,8 +2729,7 @@
    "relecteur": "Mélissa Ferrand (Relectrice)",
    "relecteur_id": "melissa-ferrand",
    "manquants": [
-    "heure",
-    "affiche"
+    "heure"
    ],
    "statut": "contredite",
    "verdicts": {
@@ -2827,6 +2821,1021 @@
     }
    },
    "fiche_trouvee": true
+  },
+  "https://shotgun.live/fr/venues/nice-guide#2026-12-22": {
+   "nom": "Mardi Comme DI-Sco",
+   "jour": "2026-12-22",
+   "url": "https://shotgun.live/fr/venues/nice-guide",
+   "lieu": "Podium Bistrot Festif, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/mad-crazy-santas-party#2026-12-23": {
+   "nom": "Mad - Crazy Santa's Party",
+   "jour": "2026-12-23",
+   "url": "https://shotgun.live/fr/events/mad-crazy-santas-party",
+   "lieu": "Le Barathym, Toulon",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/venues/podium-nice#2026-12-23": {
+   "nom": "Les Mercredis Twist à Podium - 23 Décembre",
+   "jour": "2026-12-23",
+   "url": "https://shotgun.live/fr/venues/podium-nice",
+   "lieu": "Podium Bistrot Disco, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html#2026-12-24": {
+   "nom": "Gare Croisette — Pop up culturel et festif",
+   "jour": "2026-12-24",
+   "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html",
+   "lieu": "Gare Maritime de Cannes, Cannes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "non_confirmee",
+   "verdicts": {
+    "date": "absent_de_la_source",
+    "heure": "absent_de_la_source",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": false
+  },
+  "https://instagram.com/p/dhm5emsh71l#2026-12-24": {
+   "nom": "Calypso Fréjus – After‑Noël",
+   "jour": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhM5EmSh71l/",
+   "lieu": "Calypso, Fréjus",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/cannes-rozhdestvo-vmeste-s-events-pati#2026-12-25": {
+   "nom": "Cannes / Рождество Вместе С Events Pati",
+   "jour": "2026-12-25",
+   "url": "https://shotgun.live/events/cannes-rozhdestvo-vmeste-s-events-pati",
+   "lieu": "Skyfall Cannes x Kingdom, Cannes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhpw6azn1u9#2026-12-25": {
+   "nom": "High Club Nice – Noël",
+   "jour": "2026-12-25",
+   "url": "https://www.instagram.com/p/DhPw6AzN1u9/",
+   "lieu": "High Club, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron#2026-12-26": {
+   "nom": "Tantrüm Altitude X Aura - Auron",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron",
+   "lieu": "Aura, Auron",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://bizouk.com/events/details/xmas-after-christmas/136088#2026-12-26": {
+   "nom": "Xmas After Christmas",
+   "jour": "2026-12-26",
+   "url": "https://bizouk.com/events/details/xmas-after-christmas/136088",
+   "lieu": "Le Skipper, Saint-Mandrier-sur-Mer",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://shotgun.live/events/x-mas-party-by-nightcore#2026-12-26": {
+   "nom": "X-Mas Party By Nightcore",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
+   "lieu": "L'Antre, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26#2026-12-26": {
+   "nom": "Error 404 X Velvet By Mathias D. & Bloody",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/fr/events/error-404-x-velvet-by-mathias-d-bloody-26-12-26",
+   "lieu": "Inda House, Carqueiranne",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/mansory-muzik-tech-house-techno#2026-12-26": {
+   "nom": "Mansory Muzik - Tech-House / Techno",
+   "jour": "2026-12-26",
+   "url": "https://shotgun.live/events/mansory-muzik-tech-house-techno",
+   "lieu": "L'Antre, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/e-n-s-e-m-b-l-e#2026-12-27": {
+   "nom": "E.N.S.E.M.B.L.E.",
+   "jour": "2026-12-27",
+   "url": "https://shotgun.live/fr/events/e-n-s-e-m-b-l-e",
+   "lieu": "Fort Napoléon, La Seyne-sur-Mer",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/arrava-winter-opening#2026-12-27": {
+   "nom": "Arrava Winter Opening",
+   "jour": "2026-12-27",
+   "url": "https://shotgun.live/fr/events/arrava-winter-opening",
+   "lieu": "Station d'Auron, Auron",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/rewind-old-school-night#2026-12-27": {
+   "nom": "Rewind - Old School Night",
+   "jour": "2026-12-27",
+   "url": "https://shotgun.live/events/rewind-old-school-night",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://montecarlosbm.com/fr/agenda/nouvel-an-au-monte-carlo-bay-hotel-resort#2026-12-31": {
+   "nom": "New Year's Eve Party au Blue Gin",
+   "jour": "2026-12-31",
+   "url": "https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-monte-carlo-bay-hotel-resort",
+   "lieu": "Blue Gin – Monte-Carlo Bay Hotel & Resort, Monaco",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "source_illisible",
+   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 403))",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://billetweb.fr/nouvel-an-cannes-mougins#2026-12-31": {
+   "nom": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
+   "jour": "2026-12-31",
+   "url": "https://www.billetweb.fr/nouvel-an-cannes-mougins",
+   "lieu": "Juma, Mougins",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": false
+  },
+  "https://shotgun.live/fr/events/xxl-f-cking-new-year#2026-12-31": {
+   "nom": "F#CKING NEW YEAR (WAZA SOUND x BPM MARS)",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/xxl-f-cking-new-year",
+   "lieu": "Bar Pub le CIRQUE, Hyères",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/nouvel-an-halles-victoria#2026-12-31": {
+   "nom": "Nouvel An Halles Victoria",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/nouvel-an-halles-victoria",
+   "lieu": "Halles Victoria, Hyères",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/the-last-ink-new-year-s-eve#2026-12-31": {
+   "nom": "The Last Ink — New Year's Eve",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/the-last-ink-new-year-s-eve",
+   "lieu": "La Petite Garçonnière Tattoo, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12#2026-12-31": {
+   "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
+   "lieu": "Playa Chica, Mandelieu-la-Napoule",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/reveillon-np-events-2026#2026-12-31": {
+   "nom": "Réveillon Np Events 2026",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/reveillon-np-events-2026",
+   "lieu": "Bowling de Grasse, Grasse",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/nouvel-an-a-back-to-bac#2026-12-31": {
+   "nom": "Nouvel An À Back To Bac",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/events/nouvel-an-a-back-to-bac",
+   "lieu": "Back to Bac, Toulon",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/caribbean-royal-2027#2026-12-31": {
+   "nom": "Caribbean Royal 2027",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/caribbean-royal-2027",
+   "lieu": "Boka Club, Toulon",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/fabula#2026-12-31": {
+   "nom": "Fābŭla",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/fabula",
+   "lieu": "Fort Napoléon, La Seyne-sur-Mer",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://montecarlosbm.com/fr/bar-monaco/le-buddha-bar-monte-carlo#2026-12-31": {
+   "nom": "New Year's Eve Party au Buddha-Bar Monte-Carlo",
+   "jour": "2026-12-31",
+   "url": "https://www.montecarlosbm.com/fr/bar-monaco/le-buddha-bar-monte-carlo",
+   "lieu": "Buddha-Bar Monte-Carlo, Monaco",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 404))",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhok-qmnvv1#2026-12-31": {
+   "nom": "Blakeys – Set spécial de fin d'année",
+   "jour": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhOK-qmnVV1/",
+   "lieu": "Nice (lieu à préciser), Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne#2026-12-31": {
+   "nom": "Platurne – New Year Techno Blast",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne",
+   "lieu": "Gare Croisette, Cannes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/lheure-rouge#2026-12-31": {
+   "nom": "L'Heure Rouge",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/lheure-rouge",
+   "lieu": "Anantara Plaza Nice Hotel, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://montecarlosbm.com/fr/agenda/reveillon-casino-de-monte-carlo#2026-12-31": {
+   "nom": "Réveillon et DJ set Place du Casino",
+   "jour": "2026-12-31",
+   "url": "https://www.montecarlosbm.com/fr/agenda/reveillon-casino-de-monte-carlo",
+   "lieu": "Place du Casino, Monaco",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "source_illisible",
+   "raison": "source refusée ou illisible (bloqué par une vérification anti-robot (HTTP 404))",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve#2026-12-31": {
+   "nom": "Cerrone X Jimmy'Z MC - New Year's Eve",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve",
+   "lieu": "Jimmy’z, Monaco",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v#2026-12-31": {
+   "nom": "NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/nye-ambre-ballester-b2b-ugo-yves-b-sensoria-nico-v",
+   "lieu": "Glass Club Cannes, Cannes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/new-year-edition-switch-club#2026-12-31": {
+   "nom": "New Year Edition - Mosmoz - 6clone &More",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/new-year-edition-switch-club",
+   "lieu": "Switch Club, Roquebrune-sur-Argens",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/mad-new-year-2k27#2026-12-31": {
+   "nom": "Mad - New Year 2k27",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/mad-new-year-2k27",
+   "lieu": "K27, Six-Fours-les-Plages",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/la-mescla-2027-le-31-en-lieu-secret-la-garde-83#2026-12-31": {
+   "nom": "La Mescla 2027 - Le 31 En Lieu Secret",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/la-mescla-2027-le-31-en-lieu-secret-la-garde-83",
+   "lieu": "Lieu secret, La Garde",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://my.weezevent.com/nouvel-an-ange-demon#2026-12-31": {
+   "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
+   "jour": "2026-12-31",
+   "url": "https://my.weezevent.com/nouvel-an-ange-demon",
+   "lieu": "Le Bal Pop', Toulon",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://shotgun.live/fr/events/gatsby-night-reveillon#2026-12-31": {
+   "nom": "Gatsby Night Réveillon",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/gatsby-night-reveillon",
+   "lieu": "Casa Paula, Toulon",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhobwx9duga#2026-12-31": {
+   "nom": "Happy New Year",
+   "jour": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhOBWx9Duga/",
+   "lieu": "Naho, La Garde",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://xceed.me/fr/nice/event/new-year-high-club/252036#2026-12-31": {
+   "nom": "NEW YEAR HIGH CLUB",
+   "jour": "2026-12-31",
+   "url": "https://xceed.me/fr/nice/event/new-year-high-club/252036",
+   "lieu": "High Club, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme",
+    "styles": "absent_de_la_source"
+   },
+   "details": {
+    "styles_absents": [
+     "électro",
+     "edm",
+     "hip-hop",
+     "Généraliste",
+     "Hip-Hop",
+     "House",
+     "house",
+     "latino",
+     "electro",
+     "dance",
+     "Électro",
+     "Open format",
+     "Urban",
+     "Electro",
+     "Hip‑Hop",
+     "Club Hits"
+    ]
+   },
+   "fiche_trouvee": true
+  },
+  "https://shotgun.live/events/honey-club-new-year-party#2026-12-31": {
+   "nom": "HONEY CLUB - NEW YEAR PARTY",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/events/honey-club-new-year-party",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/the-last-dance-overdressed-31-12-26#2026-12-31": {
+   "nom": "The Last Dance - Overdressed : 31.12.26",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/the-last-dance-overdressed-31-12-26",
+   "lieu": "Inda House, Carqueiranne",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/nye-2027-special-guest-davy-oma-club-31-12#2026-12-31": {
+   "nom": "NYE 2027 – Spécial Guest « Davy »",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/nye-2027-special-guest-davy-oma-club-31-12",
+   "lieu": "OMA, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/flower-power-nouvel-an-podium#2026-12-31": {
+   "nom": "Flower Power · Nouvel An",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/fr/events/flower-power-nouvel-an-podium",
+   "lieu": "Podium Bistrot Festif, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/venues/je-dis-techno#2026-12-31": {
+   "nom": "Blakeys Live",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/venues/je-dis-techno",
+   "lieu": "Lieu non précisé, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "heure",
+    "prix"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/day-one-maison-albar#2027-01-01": {
+   "nom": "DAY ONE - Maison Albar - Le Victoria",
+   "jour": "2027-01-01",
+   "url": "https://shotgun.live/fr/events/day-one-maison-albar",
+   "lieu": "Maison Albar – Le Victoria, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/tantrum-riviera-x-playa-chica-new-year-s-day#2027-01-01": {
+   "nom": "Tantrüm Riviera X Playa Chica — New Year's Day",
+   "jour": "2027-01-01",
+   "url": "https://shotgun.live/fr/events/tantrum-riviera-x-playa-chica-new-year-s-day",
+   "lieu": "Playa Chica, Mandelieu-la-Napoule",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/maat-club-new-year-s-eve-after-celebration#2027-01-01": {
+   "nom": "Maat Club New Year's Eve After Celebration",
+   "jour": "2027-01-01",
+   "url": "https://shotgun.live/fr/events/maat-club-new-year-s-eve-after-celebration",
+   "lieu": "MAAT Club, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/fr/events/back-to-2000-at-oma-by-made-02-01#2027-01-02": {
+   "nom": "Back To 2000 At Oma - By Made",
+   "jour": "2027-01-02",
+   "url": "https://shotgun.live/fr/events/back-to-2000-at-oma-by-made-02-01",
+   "lieu": "OMA, Nice",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "affiche"
+   ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -4045,30 +5054,45 @@
     "date": "source_illisible",
     "lieu": "source_illisible"
    }
+  },
+  "actu|2026-12|mix party cannes 3 soirées festival": {
+   "titre": "Mix Party Cannes : trois soirées plage pendant le Festival de Cannes 2027",
+   "source": "https://www.instagram.com/reel/DhOLqWDoCOv/",
+   "relu_le": "2026-12-22T12:50:11.978Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "soiree_dans_agenda": "absent_de_l_agenda",
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "nom": "source_illisible",
+    "date": "source_illisible",
+    "lieu": "source_illisible"
+   }
   }
  },
- "tour": 611,
+ "tour": 660,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-22T07:18:55.149Z",
+ "maj": "2026-12-22T12:50:11.978Z",
  "resume": {
-  "soirees_a_venir": 108,
-  "relues_ce_passage": 13,
+  "soirees_a_venir": 130,
+  "relues_ce_passage": 48,
   "soirees": {
-   "source_illisible": 101,
-   "confirmee": 22,
+   "source_illisible": 144,
+   "confirmee": 26,
    "contredite": 4,
-   "non_confirmee": 2
+   "non_confirmee": 3
   },
   "actus": {
-   "source_illisible": 75,
+   "source_illisible": 76,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "billetterie": 39,
-   "prix": 39,
-   "heure": 12,
-   "affiche": 33
+   "billetterie": 43,
+   "affiche": 30,
+   "prix": 43,
+   "heure": 15
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -4083,6 +5107,23 @@
    "jour": "2026-12-23",
    "lieu": "Trafalbar, Nice",
    "manque": [
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Les Mercredis Twist à Podium - 23 Décembre",
+   "jour": "2026-12-23",
+   "lieu": "Podium Bistrot Disco, Nice",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
+   "nom": "Calypso Fréjus – After‑Noël",
+   "jour": "2026-12-24",
+   "lieu": "Calypso, Fréjus",
+   "manque": [
+    "prix",
     "billetterie"
    ]
   },
@@ -4149,6 +5190,23 @@
    "lieu": "116 Av. de Digne, La Garde",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Cannes / Рождество Вместе С Events Pati",
+   "jour": "2026-12-25",
+   "lieu": "Skyfall Cannes x Kingdom, Cannes",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
+   "nom": "High Club Nice – Noël",
+   "jour": "2026-12-25",
+   "lieu": "High Club, Nice",
+   "manque": [
+    "heure",
     "billetterie"
    ]
   },
@@ -4226,22 +5284,6 @@
    ]
   },
   {
-   "nom": "Dj Set - Nico Pac",
-   "jour": "2026-12-26",
-   "lieu": "Mama Shelter Nice, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "X-Mas Party By Nightcore",
-   "jour": "2026-12-26",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "prix"
-   ]
-  },
-  {
    "nom": "Astaa",
    "jour": "2026-12-26",
    "lieu": "Les Incompris, Menton",
@@ -4260,15 +5302,17 @@
    ]
   },
   {
-   "nom": "Merry Switch'mas - Devine La Line Up",
+   "nom": "Christmas Party",
    "jour": "2026-12-26",
-   "lieu": "Switch Club, Roquebrune-sur-Argens",
+   "lieu": "High Club, Nice",
    "manque": [
-    "affiche"
+    "heure",
+    "prix",
+    "billetterie"
    ]
   },
   {
-   "nom": "Shatta Paradise",
+   "nom": "SHATTA PARADISE",
    "jour": "2026-12-26",
    "lieu": "Honey Club, Antibes",
    "manque": [
@@ -4314,6 +5358,23 @@
    ]
   },
   {
+   "nom": "Réveillon de la Saint Sylvestre",
+   "jour": "2026-12-31",
+   "lieu": "Front de neige du Garibeuil, Valberg",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "New Year's Eve Party au Blue Gin",
+   "jour": "2026-12-31",
+   "lieu": "Blue Gin – Monte-Carlo Bay Hotel & Resort, Monaco",
+   "manque": [
+    "prix"
+   ]
+  },
+  {
    "nom": "Réveillon du Nouvel An",
    "jour": "2026-12-31",
    "lieu": "Magnolia Café, Nice",
@@ -4331,34 +5392,17 @@
    ]
   },
   {
-   "nom": "La nouvelle année au Casino de Monte-Carlo & Midnight Show",
+   "nom": "The Last Ink — New Year's Eve",
    "jour": "2026-12-31",
-   "lieu": "Place du Casino & Casino de Monte-Carlo, Monaco",
+   "lieu": "La Petite Garçonnière Tattoo, Nice",
    "manque": [
-    "prix"
+    "affiche"
    ]
   },
   {
    "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
    "jour": "2026-12-31",
    "lieu": "Playa Chica, Mandelieu-la-Napoule",
-   "manque": [
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "F#cking New Year",
-   "jour": "2026-12-31",
-   "lieu": "Bar Pub le Cirque, Toulon",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Nouvel An aux Halles Victoria",
-   "jour": "2026-12-31",
-   "lieu": "Halles Victoria, Hyères",
    "manque": [
     "affiche"
    ]
@@ -4398,20 +5442,11 @@
    ]
   },
   {
-   "nom": "New Year's Eve : Prohibition Edition",
+   "nom": "Réveillon Place de l'Équerre",
    "jour": "2026-12-31",
-   "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
+   "lieu": "Place de l'Équerre, Toulon",
    "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Fābŭla",
-   "jour": "2026-12-31",
-   "lieu": "Fort Napoléon, La Seyne-sur-Mer",
-   "manque": [
-    "prix",
-    "affiche"
+    "billetterie"
    ]
   },
   {
@@ -4429,31 +5464,6 @@
    "lieu": "Amazónico Monte-Carlo, Monaco",
    "manque": [
     "prix"
-   ]
-  },
-  {
-   "nom": "Twiga Monte-Carlo – Soirées Clubbing & Réveillon de la Saint-Sylvestre",
-   "jour": "2026-12-31",
-   "lieu": "Twiga, Monaco",
-   "manque": [
-    "prix"
-   ]
-  },
-  {
-   "nom": "Réveillon Place de l'Équerre",
-   "jour": "2026-12-31",
-   "lieu": "Place de l'Équerre, Toulon",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "New Year's Eve at Monte-Carlo Bay Hotel & Resort",
-   "jour": "2026-12-31",
-   "lieu": "Monte-Carlo Bay Hotel & Resort, Monaco",
-   "manque": [
-    "affiche",
-    "billetterie"
    ]
   },
   {
@@ -4475,6 +5485,15 @@
    ]
   },
   {
+   "nom": "Blakeys – Set spécial de fin d'année",
+   "jour": "2026-12-31",
+   "lieu": "Nice (lieu à préciser), Nice",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Réveillon au Barathym - Happy New Year 2027",
    "jour": "2026-12-31",
    "lieu": "Le Barathym, Toulon",
@@ -4483,11 +5502,27 @@
    ]
   },
   {
+   "nom": "Réveillon et DJ set Place du Casino",
+   "jour": "2026-12-31",
+   "lieu": "Place du Casino, Monaco",
+   "manque": [
+    "prix"
+   ]
+  },
+  {
    "nom": "Happy New Year",
    "jour": "2026-12-31",
    "lieu": "Les Incompris, Menton",
    "manque": [
     "prix",
+    "affiche"
+   ]
+  },
+  {
+   "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
+   "jour": "2026-12-31",
+   "lieu": "Le Bal Pop', Toulon",
+   "manque": [
     "affiche"
    ]
   },
@@ -4503,7 +5538,16 @@
   {
    "nom": "Réveillon du Nouvel An 2027 – Calypso Frejus",
    "jour": "2026-12-31",
-   "lieu": "Calypso Fréjus, Fréjus",
+   "lieu": "Calypso, Fréjus",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Happy New Year",
+   "jour": "2026-12-31",
+   "lieu": "Naho, La Garde",
    "manque": [
     "prix",
     "billetterie"
@@ -4520,20 +5564,20 @@
    ]
   },
   {
+   "nom": "HONEY CLUB - NEW YEAR PARTY",
+   "jour": "2026-12-31",
+   "lieu": "Honey Club, Antibes",
+   "manque": [
+    "prix"
+   ]
+  },
+  {
    "nom": "Nocturne Techno - Réveillon 2027",
    "jour": "2026-12-31",
    "lieu": "L'Antre, Nice",
    "manque": [
     "prix",
     "affiche"
-   ]
-  },
-  {
-   "nom": "New Year 2027 at Honey Club",
-   "jour": "2026-12-31",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "prix"
    ]
   },
   {
@@ -4556,19 +5600,20 @@
    ]
   },
   {
-   "nom": "The Last Dance - Overdressed : 31.12.26",
+   "nom": "Flower Power · Nouvel An",
    "jour": "2026-12-31",
-   "lieu": "Inda House, Carqueiranne",
+   "lieu": "Podium Bistrot Festif, Nice",
    "manque": [
-    "affiche"
+    "heure"
    ]
   },
   {
-   "nom": "NEW YEAR FAST PASS HIGH CLUB",
+   "nom": "Blakeys Live",
    "jour": "2026-12-31",
-   "lieu": "High Club, Nice",
+   "lieu": "Lieu non précisé, Nice",
    "manque": [
-    "heure"
+    "heure",
+    "prix"
    ]
   },
   {
@@ -4596,7 +5641,8 @@
    "jour": "2027-01-01",
    "lieu": "Playa Chica, Mandelieu-la-Napoule",
    "manque": [
-    "prix"
+    "prix",
+    "affiche"
    ]
   },
   {
@@ -4627,18 +5673,17 @@
    ]
   },
   {
-   "nom": "NEW YEAR'S EVE 2026 – Twiga Monte Carlo",
+   "nom": "Maat Club New Year's Eve After Celebration",
    "jour": "2027-01-01",
-   "lieu": "Twiga, Monaco",
+   "lieu": "MAAT Club, Nice",
    "manque": [
-    "heure",
-    "affiche"
+    "heure"
    ]
   },
   {
-   "nom": "Maat Club New Year's Eve After Celebration",
+   "nom": "New Year's Eve 2026 – Francis Key",
    "jour": "2027-01-01",
-   "lieu": "Maat Club, Nice",
+   "lieu": "Twiga, Monaco",
    "manque": [
     "heure"
    ]
@@ -4651,6 +5696,14 @@
     "heure",
     "prix",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "Back To 2000 At Oma - By Made",
+   "jour": "2027-01-02",
+   "lieu": "OMA, Nice",
+   "manque": [
+    "affiche"
    ]
   },
   {
