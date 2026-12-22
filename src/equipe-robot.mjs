@@ -257,13 +257,28 @@ export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {})
   };
 }
 
+// Contrôle du 22/12/2026 : la revue du site lisait « Pas de soirée annoncée Pas de soirée annoncée » sur /soirees-nice/ : deux blocs
+// cachés (attribut hidden, jamais montrés au visiteur). Le texte transmis à l'équipe ne garde que ce qui est visible.
+export function sansCaches(html) {
+  let h = String(html || '');
+  for (let n = 0; n < 2000; n++) {
+    const m = /<([a-z][a-z0-9]*)\b[^>]*\shidden(?:\s|=|>|\/)[^>]*>/i.exec(h); if (!m) break;
+    const tag = m[1].toLowerCase(), debut = m.index; let i = debut + m[0].length, prof = 1;
+    if (/^(img|input|br|hr|meta|link|source)$/.test(tag)) { h = h.slice(0, debut) + h.slice(i); continue; }
+    const re = new RegExp(`<(/?)${tag}\\b[^>]*>`, 'gi'); re.lastIndex = i; let t;
+    while (prof && (t = re.exec(h))) prof += t[1] ? -1 : 1;
+    h = h.slice(0, debut) + (t && !prof ? h.slice(re.lastIndex) : h.slice(i)); // bloc mal fermé : seule la balise ouvrante part
+  }
+  return h;
+}
+
 export function contexteSite({ racine = ROOT, now = new Date() } = {}) {
   const semaine = Math.floor(now.getTime() / (7 * 864e5));
   const tour = [0, 1, 2].map((k) => PAGES_TOURNANTES[(semaine * 3 + k) % PAGES_TOURNANTES.length]);
   const pages = [];
   for (const d of [...PAGES_FIXES, ...tour]) {
     const f = path.join(racine, d, 'index.html'); if (!existsSync(f)) continue;
-    const h = readFileSync(f, 'utf8');
+    const h = sansCaches(readFileSync(f, 'utf8'));
     const t = (re) => texteDe((h.match(re) || [])[1] || '');
     pages.push({ page: `/${d ? `${d}/` : ''}`, titre: t(/<title[^>]*>([\s\S]*?)<\/title>/i), description: texteDe((h.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || ''),
       h1: t(/<h1[^>]*>([\s\S]*?)<\/h1>/i), h2: [...h.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((m) => texteDe(m[1])).filter(Boolean).slice(0, 10),

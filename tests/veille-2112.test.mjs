@@ -78,3 +78,31 @@ test('revue du 22/12 : la revue du site reçoit les visuels de chaque page (affi
   assert.ok(accueil.visuels.affiches_de_soirees > 0, 'l\'accueil montre des affiches');
   assert.equal(accueil.visuels.affiches_en_tete, true);
 });
+
+test('contrôle du 22/12 : un texte qui cite seulement le lieu (« casino de Beaulieu ») ne fusionne pas deux soirées du casino', async () => {
+  const { memeSoiree } = await import('../src/recherche.mjs');
+  const prohibition = { name: "New Year's Eve : Prohibition Edition @ Casino de Beaulieu", venue: 'Casino de Beaulieu', city: 'Beaulieu-sur-Mer', start: '2026-12-31T19:00:00.000Z', url: 'https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu' };
+  const otherSide = { name: "31 · The Other Side · New Year's Eve · Sky Club", venue: 'Sky Club – Casino de Beaulieu', city: 'Beaulieu-sur-Mer', start: '2026-12-31T22:00:00.000Z', url: 'https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club',
+    description: "Direction le Sky Club au casino de Beaulieu-sur-Mer pour fêter le passage à la nouvelle année dans une atmosphère clubbing festive. L'événement démarre à 23h00 pour se clore à 05h00." };
+  assert.equal(memeSoiree(prohibition, otherSide), false);
+  assert.equal(memeSoiree(otherSide, prohibition), false);
+});
+
+test('contrôle du 22/12 : la description d\'une page de style sans soirée ne dit jamais « 0 soirées » (6 langues)', async () => {
+  const mod = await import('../src/site-langues.mjs');
+  const tables = Object.values(mod).flatMap((v) => (v && typeof v === 'object' ? Object.values(v) : [])).filter((t) => t && typeof t.styleDesc === 'function');
+  assert.ok(tables.length >= 6, `tables trouvées : ${tables.length}`);
+  for (const t of tables) {
+    assert.doesNotMatch(t.styleDesc('Rap', 0), /\b0\b/);
+    assert.match(t.styleDesc('Rap', 3), /3/);
+  }
+});
+
+test('contrôle du 22/12 : la revue du site ne lit pas les blocs cachés (« Pas de soirée annoncée » en double)', async () => {
+  const { sansCaches } = await import('../src/equipe-robot.mjs');
+  const h = '<main><div class="groupe-soir" data-groupe="live" hidden><h3><span>Pas de soirée annoncée</span></h3><div class="rangee"></div></div><div class="groupe-soir" data-groupe="tard"><h3><span>Plus tard ce soir</span></h3><div class="rangee"><div>carte</div></div></div><p hidden>caché</p><img hidden src="x"></main>';
+  const v = sansCaches(h);
+  assert.doesNotMatch(v, /Pas de soirée annoncée|caché|<img/);
+  assert.match(v, /Plus tard ce soir/);
+  assert.match(v, /carte/);
+});

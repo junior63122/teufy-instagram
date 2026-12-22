@@ -94,7 +94,9 @@
   "proposition": "Modifier le template dynamique de la balise meta description pour ne jamais afficher « 0 soirées à venir », ce qui détruit le taux de clic sur Google et signale une page vide. Trois idées de plus pour dynamiser cette page : 1. Ajouter un bloc de capture e-mail pour alerter dès qu'une soirée urbaine est ajoutée ; 2. Renvoyer vers les fiches des clubs et bars de la région qui programment du son urbain ; 3. Mettre en place un balisage schema.org ItemList propre selon les recommandations Google Search Central pour éviter la déqualification en soft 404.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. C'est l'analyse la plus complète sur ce problème de balise meta : afficher '0 soirées' flingue notre conversion dès Google. Tes solutions concrètes (capture mail et fiches lieux) transforment un point mort en opportunité de rétention sans survendre."
+  "critique": "Retenu. C'est l'analyse la plus complète sur ce problème de balise meta : afficher '0 soirées' flingue notre conversion dès Google. Tes solutions concrètes (capture mail et fiches lieux) transforment un point mort en opportunité de rétention sans survendre.",
+  "fait_le": "2026-12-22",
+  "motif": "Fait : une page de style sans soirée ne dit plus « 0 soirées à venir » dans sa description (6 langues, src/site-langues.mjs, test). La page Rap en compte 3 aujourd’hui. Les « trois idées de plus » (alerte e-mail…) ne sont pas reprises : elles demandent des données personnelles et un envoi qui n’existent pas."
  },
  {
   "id": "site-theo-ouali-2026-12-22",
@@ -133,7 +135,9 @@
   "proposition": "Supprimer ce doublon technique indigne d'une plateforme pro. Afficher deux fois de suite 'Pas de soirée annoncée' sous le bandeau En direct renvoie une image de site non entretenu et buggé, ce qui échoue totalement au test des 15 000 jeunes si on veut rivaliser avec le niveau d'exigence de Shotgun ou Dice.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. Ce doublon de texte sur Nice fait amateur au possible. Si 15 000 jeunes débarquent et voient un bug d'affichage pareil, on perd toute crédibilité face au standard Shotgun ou Dice. À corriger d'urgence."
+  "critique": "Retenu. Ce doublon de texte sur Nice fait amateur au possible. Si 15 000 jeunes débarquent et voient un bug d'affichage pareil, on perd toute crédibilité face au standard Shotgun ou Dice. À corriger d'urgence.",
+  "fait_le": "2026-12-22",
+  "motif": "Pas de défaut visible : les deux « Pas de soirée annoncée » sont des blocs cachés (attribut hidden, aussi cachés par le script du site), jamais montrés au visiteur. Le robot les transmettait à l’équipe ; la revue du site ne lit plus les blocs cachés (sansCaches, src/equipe-robot.mjs, test)."
  },
  {
   "id": "site-arthur-guerin-2026-12-22",
@@ -159,6 +163,8 @@
   "proposition": "Renseigner le secret d'accès GoatCounter manquant pour débloquer immédiatement la remontée des métriques essentielles (pages vues, provenance et clics Billets) afin de mesurer les performances réelles du site et suivre les avant / après.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu en priorité absolue. Sans cette clé GoatCounter, on pilote à l'aveugle sans voir le trafic réel ni les clics billetterie de nos campagnes. C'est le prérequis marketing n°1 pour mesurer l'impact de nos actions."
+  "critique": "Retenu en priorité absolue. Sans cette clé GoatCounter, on pilote à l'aveugle sans voir le trafic réel ni les clics billetterie de nos campagnes. C'est le prérequis marketing n°1 pour mesurer l'impact de nos actions.",
+  "fait_le": "2026-12-22",
+  "motif": "Ne dépend pas de l’équipe : le secret GOATCOUNTER_TOKEN (lecture des visites) doit être ajouté par le directeur dans les réglages GitHub ; Claude ne demande ni n’écrit jamais de clé. Signalé au directeur le 22/12."
  }
 ]

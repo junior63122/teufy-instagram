@@ -4267,6 +4267,48 @@
     },
     {
       "source": "web",
+      "source_site": "Shotgun Live",
+      "name": "New Year's Eve : Prohibition Edition @ Casino de Beaulieu",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "Casino de Beaulieu",
+      "city": "Beaulieu-sur-Mer",
+      "address": "",
+      "url": "https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu",
+      "image": "",
+      "price": 25,
+      "tags": [
+        "house",
+        "deep house",
+        "nu-disco",
+        "tech house"
+      ],
+      "description": "Célèbre le passage à 2027 dans le Salon Belle Époque du Casino de Beaulieu avec un réveillon Prohibition chic. Sors ta tenue Années Folles ou Peaky Blinders pour assister au spectacle de performers avant de basculer en mode clubbing house et nu-disco avec Enzo Trulli et JT. Le décompte de minuit s'annonce grandiose avec une fête jusqu'à 05h00 du matin. Billets soirée clubbing à partir de 25 euros.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "Réveillon du Nouvel An immersif à thème dans un cadre historique en bord de mer.",
+      "accroche": "Réveillon thème Années Folles et Prohibition face à la mer au Casino de Beaulieu.",
+      "instagram": [
+        "casinodebeaulieu"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt",
+          "prix": 20
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-de-beaulieu",
+      "offres_verifiees": [
+        "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt"
+      ],
+      "styles_web": true,
+      "_note": "21/12/2026 : remise dans l'agenda après sa fusion à tort, le 20/12, avec « 31 · The Other Side · New Year's Eve · Sky Club » (salle différente du même casino). Fiche telle qu'enregistrée le 19/12."
+    },
+    {
+      "source": "web",
       "source_site": "Shotgun.live",
       "name": "31 · The Other Side · New Year's Eve · Sky Club",
       "start": "2026-12-31T22:00:00.000Z",
@@ -4283,24 +4325,18 @@
         "House",
         "Pop",
         "Rap",
-        "Club music",
-        "Hip-Hop",
-        "Pop Club",
-        "club hits",
-        "deep house",
-        "nu-disco",
-        "tech house"
+        "Club music"
       ],
-      "description": "Direction le Sky Club au casino de Beaulieu-sur-Mer pour fêter le passage à la nouvelle année dans une atmosphère clubbing festive. L'animation sonore sera assurée par DJ Seight et le maître de cérémonie Taylor Sossa, entourés de performers en direct et d'une mise en scène spéciale. L'événement démarre à 23h00 pour se clore à 05h00. Le billet d'entrée est proposé dès 26 euros avec une boisson incluse.",
+      "description": "",
       "public_cible": 0.9,
       "confiance": 0.95,
       "buzz": 0.75,
-      "buzz_raison": "Soirée de réveillon très fréquentée sur le littoral azuréen avec show performers.",
-      "accroche": "Décompte festif, performers en live et vue sur mer au Sky Club pour Nouvel An !",
+      "buzz_raison": "",
+      "accroche": "",
       "instagram": [
         "casinodebeaulieu",
         "skyclub_beaulieu",
-        "skyclubcotedazur"
+        "theotherside_events"
       ],
       "offres": [
         {
@@ -4311,22 +4347,14 @@
       ],
       "sources_sites": [
         "Shotgun.live",
-        "Shotgun",
-        "Shotgun Live"
+        "Shotgun"
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "lien_verifie": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club",
       "styles_web": true,
       "url_verifiee": "https://shotgun.live/fr/events/31-the-other-side-new-year-s-eve-sky-club",
-      "_note": "21/12/2026 : séparée à la main de « New Year's Eve : Prohibition Edition @ Casino de Beaulieu » (Salon Belle Époque, 20 h), fusionnée à tort le 20/12 (deux salles du même casino). Texte, accroche, styles house/nu-disco et offre à 20 € de l'autre soirée retirés ; affiche relue le 20/12 : NEW YEAR'S EVE, DJ SEIGHT, MC TAYLOR SOSSA, SKY CLUB.",
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
-        "https://assets.shotgun.live/image/upload/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png"
-      ],
-      "offres_verifiees": [
-        "https://shotgun.live/events/new-year-s-eve-2026-i-mercredi-31-decembre-i-prohibition-edt"
-      ]
+      "_note": "21/12/2026 : séparée à la main de « New Year's Eve : Prohibition Edition @ Casino de Beaulieu » (Salon Belle Époque, 20 h), fusionnée à tort le 20/12 (deux salles du même casino). Texte, accroche, styles house/nu-disco et offre à 20 € de l'autre soirée retirés ; affiche relue le 20/12 : NEW YEAR'S EVE, DJ SEIGHT, MC TAYLOR SOSSA, SKY CLUB."
     },
     {
       "source": "web",
@@ -4771,58 +4799,6 @@
         "instagram.com",
         "Instagram",
         "AllEvents"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "twigaworld.com",
-      "name": "New Year's Eve 2026 – Francis Key",
-      "start": "2027-01-01T22:59:00.000Z",
-      "venue": "Twiga Monte-Carlo",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
-      "image": "https://twigaworld.com/wp-content/uploads/2026/12/6f8e9477-13ff-4871-a5ca-25da32b990cc.png",
-      "price": 150,
-      "tags": [
-        "House",
-        "Afro House",
-        "Electro",
-        "house",
-        "afro house",
-        "melodic house"
-      ],
-      "description": "Le Twiga t'accueille pour le Nouvel An au deuxième étage du Grimaldi Forum avec vue sur la mer. Aux platines, le DJ résident international Francis Key balance un set house et afro house percutant de 01h00 à 05h00. Événement strictement réservé aux majeurs (+18 ans) avec préventes dès 150 € sur Xceed et dress code smart elegant exigé.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Club incontournable de la Principauté très prisé pour la nuit du 31 décembre.",
-      "accroche": "Passe le Nouvel An au Twiga Monte-Carlo avec DJ Francis Key jusqu'au bout de la nuit.",
-      "instagram": [
-        "twigamontecarlo",
-        "twigaworld",
-        "djfranciskey"
-      ],
-      "heure_inconnue": true,
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "xceed.me",
-          "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
-          "prix": 150
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
-      "lien_verifie": "https://xceed.me/fr/monaco/event/new-years-eve-2026--176465",
-      "age_min": 18,
-      "sources_sites": [
-        "twigaworld.com",
-        "xceed.me"
-      ],
-      "images_autres": [
-        "https://images.xceed.me/events/banners/new-years-eve-2026-4-monaco-xceed-square-c5ee.png"
       ]
     },
     {

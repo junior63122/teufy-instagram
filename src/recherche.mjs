@@ -306,7 +306,11 @@ export function memeSoiree(a, b) {
   // elle-même = la même soirée. Un before et l'after du lendemain matin (Révoltek, OKILEBO : 16 h d'écart) restent deux soirées.
   const texteDe = (x) => ` ${sansAccents(`${x.description || ''} ${x.accroche || ''}`).replace(/[^a-z0-9]+/g, ' ')} `;
   const nommeAutre = (x, dx, dy) => { const t = texteDe(x); return dy.size > 0 && [...dy].some((w) => t.includes(` ${w} `)) && ![...dx].some((w) => t.includes(` ${w} `)); };
-  const parLeTexte = lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 4 * 3600e3 && (nommeAutre(a, da, db) || nommeAutre(b, db, da));
+  // Contrôle du 22/12/2026 : « The Other Side » (Sky Club) a reçu le texte « Direction le Sky Club au casino de Beaulieu-sur-Mer… » et
+  // « New Year's Eve : Prohibition Edition @ Casino de Beaulieu » a disparu, fusionnée : « casino » et « beaulieu » venaient du nom
+  // du lieu dans le titre de l'autre. Les mots du lieu et de la ville ne comptent pas comme mots propres à la soirée.
+  const [pa_, pb_] = [new Set([...da].filter((w) => !motsLieux.has(w))), new Set([...db].filter((w) => !motsLieux.has(w)))];
+  const parLeTexte = lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 4 * 3600e3 && (nommeAutre(a, pa_, pb_) || nommeAutre(b, pb_, pa_));
   // Contrôle du 21/12/2026 (« Arrava Winter Opening » deux fois, « Station d'Auron » et « Front de neige / domaine de Saint-Étienne-de-Tinée ») :
   // même titre propre (écrit pareil), même commune et même heure de début = la même soirée, quelle que soit l'écriture du lieu.
   const titreNet = (x) => sansAccents(x).replace(/[^a-z0-9]+/g, ' ').trim();
