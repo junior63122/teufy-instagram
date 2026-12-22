@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T21:18:42.817Z",
+ "maj": "2026-12-22T09:18:43.386Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -190,6 +190,157 @@
     45,
     80
    ]
+  },
+  {
+   "source": "source-auto",
+   "name": "X-mas party by Nightcore",
+   "start": "2026-12-26T20:00:00.000Z",
+   "end": null,
+   "venue": "Nightcore music",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/x-mas-party-by-nightcore",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
+   "start": "2026-12-26T22:55:00.000Z",
+   "end": null,
+   "venue": "OMA",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/black-code-dress-in-black-oma-club-2612",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/5B605F02-AA55-4FE3-9847-F863AD5EC2DD_mjlgyc.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "OMA CLUB"
+  },
+  {
+   "source": "source-auto",
+   "name": "MANSORY MUZIK - Tech-House / Techno",
+   "start": "2026-12-27T04:00:00.000Z",
+   "end": null,
+   "venue": "L'Antre",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/mansory-muzik-tech-house-techno",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/16_tn2e6s.webp",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "L’Antre"
+  },
+  {
+   "source": "source-auto",
+   "name": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
+   "start": "2026-12-31T18:00:00.000Z",
+   "end": null,
+   "venue": "AZTEK OFC",
+   "city": "Mandelieu-la-Napoule",
+   "address": "",
+   "url": "https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-sonore-x-playa-chica-new-year-eve-3112",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/2225FF9D-1678-49BD-AE9C-3254DDF3FC2B_acg0cz.png",
+   "price": 0,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "disponibilite": "en_vente",
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
+   "start": "2026-12-31T21:00:00.000Z",
+   "end": null,
+   "venue": "Les Nuits Insolentes",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/format-boiler-360-nye-2027-hangar-and-hard-techno",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/Untitled_design_od5rz0.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+   "start": "2026-12-31T22:00:00.000Z",
+   "end": null,
+   "venue": "Casino de Beaulieu",
+   "city": "Beaulieu-sur-Mer",
+   "address": "",
+   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "Nouvel An : Je Dis Techno + After",
+   "start": "2026-12-31T22:00:00.000Z",
+   "end": null,
+   "venue": "Je Dis Techno",
+   "city": "Nice",
+   "address": "",
+   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85
+  },
+  {
+   "source": "source-auto",
+   "name": "NYE 2027 - SPÉCIAL GUEST « DAVY »- OMA CLUB - 31.12",
+   "start": "2026-12-31T22:30:00.000Z",
+   "end": null,
+   "venue": "OMA",
+   "city": "Nice",
+   "address": "",
+   "url": "",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/C50ECB4E-DE28-4C3C-A779-53710666BEC2_p7bdnh.png",
+   "price": null,
+   "tags": [],
+   "description": "",
+   "popularite": null,
+   "source_site": "lupop.fr",
+   "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "confiance": 0.85,
+   "_lieu_source": "OMA CLUB",
+   "_lien_retire": [
+    "https://lupop.fr/sortir/nice/evenement/new-years-eve-gatsby-edition-oma-club-3112"
+   ]
   }
  ],
  "sources": {
@@ -204,6 +355,9 @@
   },
   "https://www.le-mensuel.com/agenda/hyeres": {
    "soirees": 6
+  },
+  "https://lupop.fr/sortir/departement/alpes-maritimes/techno": {
+   "soirees": 8
   }
  }
 }
