@@ -13320,5 +13320,56 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.73709,7.42115": {
+  "le": "2026-12-22T13:22:08.918Z",
+  "parkings": [
+   {
+    "nom": "",
+    "type": "underground",
+    "payant": null,
+    "m": 197
+   },
+   {
+    "nom": "d'Ostende",
+    "type": "underground",
+    "payant": true,
+    "m": 198
+   },
+   {
+    "nom": "Parking Roqueville",
+    "type": "underground",
+    "payant": true,
+    "m": 245
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Place Sainte-Dévote (Gare)",
+    "type": "bus",
+    "m": 36,
+    "lignes": ""
+   },
+   {
+    "nom": "Louis Aureglia",
+    "type": "bus",
+    "m": 140,
+    "lignes": ""
+   },
+   {
+    "nom": "Monaco - Monte Carlo",
+    "type": "train",
+    "m": 186,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Monabike",
+   "m": 41
+  },
+  "taxi": {
+   "nom": "",
+   "m": 142
+  }
  }
 }
