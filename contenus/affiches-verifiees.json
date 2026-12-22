@@ -14782,5 +14782,43 @@
    "cking",
    "year"
   ]
+ },
+ "v2|bb80175fde19": {
+  "ok": true,
+  "le": "2026-12-22T21:18:01.550Z",
+  "nom": "Nouvel An Halles Victoria",
+  "lu": {
+   "titre": "Nouvel An aux Halles Victoria",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "MAGIC DOUD",
+    "TOMBOLO",
+    "GUI GUI 2 BONDY"
+   ],
+   "lieu": "Halles Victoria"
+  },
+  "commun": [
+   "nouvel",
+   "halles",
+   "victoria"
+  ]
+ },
+ "v2|cdf38ec3d200": {
+  "ok": true,
+  "le": "2026-12-22T21:18:03.208Z",
+  "nom": "Réveillon Np Events 2026",
+  "lu": {
+   "titre": "REVEILLON",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "47 ROUTE DE LA MARIGARDE 06130 GRASSE - BOWLING"
+  },
+  "commun": [
+   "reveillon"
+  ]
  }
 }
