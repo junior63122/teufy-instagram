@@ -9093,6 +9093,52 @@
       "instagram": [
         "downtown.nice"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "New Year’s Eve at DIVA",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "DIVA, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
+      "image": "",
+      "price": null,
+      "tags": [],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dîner, DJ set et cocktails pour fêter le passage à 2027 à DIVA.",
+      "instagram": [
+        "diva__restaurant"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Soirée artistique – gis.l.art",
+      "start": "2027-01-05T17:30:00.000Z",
+      "venue": "Foam Pin Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhQfexhxh8C/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "artistique",
+        "live"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Performance de gis.l.art à Foam Pin Nice, réservations obligatoires.",
+      "instagram": [
+        "lesaperosartistiques"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-22T20:17:58.761Z"
