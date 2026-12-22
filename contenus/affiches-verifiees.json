@@ -14820,5 +14820,49 @@
   "commun": [
    "reveillon"
   ]
+ },
+ "v2|ad6e412b498c": {
+  "ok": true,
+  "le": "2026-12-22T22:22:20.808Z",
+  "nom": "Nouvel An À Back To Bac",
+  "lu": {
+   "titre": "RÉVEILLON 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "BACK TO BAC"
+  },
+  "commun": []
+ },
+ "v2|5ed53b574be3": {
+  "ok": false,
+  "le": "2026-12-22T22:22:27.929Z",
+  "nom": "Fābŭla",
+  "lu": {
+   "titre": "FORNAP",
+   "dates": [],
+   "artistes": [
+    "FORNAP"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|8c0b9f9ebce0": {
+  "ok": true,
+  "le": "2026-12-22T22:22:39.810Z",
+  "nom": "Fābŭla",
+  "lu": {
+   "titre": "fābūla",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "FORT NAPOLEON"
+  },
+  "commun": [
+   "fabula"
+  ]
  }
 }
