@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:so-floyd-the-pink-floyd-show-2027-01-31@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20270131T170000Z
+DTEND:20270131T220000Z
+SUMMARY:So Floyd - The Pink Floyd Show
+LOCATION:Palais Nikaïa\, Nice
+DESCRIPTION:Voyage psychédélique et light show immersif sur la discograph
+ ie culte de Pink Floyd.\nBillets : https://www.ticketmaster.fr/fr/manifest
+ ation/so-floyd-the-pink-floyd-show-billet/idmanif/661858\nVia Teufy @teufy
+ _official
+URL:https://www.ticketmaster.fr/fr/manifestation/so-floyd-the-pink-floyd-sh
+ ow-billet/idmanif/661858
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : So Floyd - The Pink Floyd Show
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : So Floyd - The Pink Floyd Show
+END:VALARM
+END:VEVENT
+END:VCALENDAR

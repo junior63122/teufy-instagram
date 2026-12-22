@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-party-au-blue-gin-2026-12-31@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261231T160000Z
+DTEND:20261231T210000Z
+SUMMARY:New Year's Eve Party au Blue Gin
+LOCATION:Blue Gin – Monte-Carlo Bay Hotel & Resort\, Monaco
+DESCRIPTION:Fête le réveillon face à la mer dans l'ambiance chalet d'hiv
+ er du Blue Gin avec DJ Nicolas Saad.\nInfos : https://www.montecarlosbm.co
+ m/fr/agenda/nouvel-an-au-monte-carlo-bay-hotel-resort\nVia Teufy @teufy_of
+ ficial
+URL:https://www.montecarlosbm.com/fr/agenda/nouvel-an-au-monte-carlo-bay-ho
+ tel-resort
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : New Year's Eve Party au Blue Gin
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : New Year's Eve Party au Blue Gin
+END:VALARM
+END:VEVENT
+END:VCALENDAR

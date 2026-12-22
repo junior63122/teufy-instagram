@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:you-turn-me-2027-01-30@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20270130T230000Z
+DTEND:20270131T050000Z
+SUMMARY:You Turn Me
+LOCATION:High Club\, Nice
+DESCRIPTION:Clôture le mois de janvier sur le dancefloor de la Promenade a
+ vec You Turn Me.\nBillets : https://www.highclub.fr/events/you-turn-me/\nV
+ ia Teufy @teufy_official
+URL:https://www.highclub.fr/events/you-turn-me/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : You Turn Me
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : You Turn Me
+END:VALARM
+END:VEVENT
+END:VCALENDAR

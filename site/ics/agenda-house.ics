@@ -8,21 +8,20 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mansory-muzik-tech-house-techno-2026-12-28@teufy
-DTSTAMP:20261222T102559Z
-DTSTART:20261228T040000Z
-DTEND:20261228T073000Z
-SUMMARY:MANSORY MUZIK - Tech-House / Techno
+UID:mansory-muzik-tech-house-techno-2026-12-27@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261227T040000Z
+DTEND:20261227T080000Z
+SUMMARY:Mansory Muzik - Tech-House / Techno
 LOCATION:L'Antre\, Nice
-DESCRIPTION:Prolonge ton samedi soir avec un after tech house et techno au 
- cœur du Vieux Nice.\nFiche et billets : https://teufyparty.com/soiree/man
- sory-muzik-tech-house-techno-2026-12-28/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/mansory-muzik-
+ tech-house-techno-2026-12-27/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/mansory-muzik-tech-house-techno-2026-12-2
- 8/
+ 7/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : MANSORY MUZIK - Tech-House / Techno
+DESCRIPTION:Ce soir : Mansory Muzik - Tech-House / Techno
 END:VALARM
 END:VEVENT
 END:VCALENDAR

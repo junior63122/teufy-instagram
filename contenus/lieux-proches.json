@@ -13254,5 +13254,71 @@
    "m": 118
   },
   "taxi": null
+ },
+ "44.22632,6.93144": {
+  "le": "2026-12-22T12:09:33.282Z",
+  "parkings": [
+   {
+    "nom": "Chastellares",
+    "type": "surface",
+    "payant": false,
+    "m": 764
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Auron Station",
+    "type": "bus",
+    "m": 0,
+    "lignes": ""
+   },
+   {
+    "nom": "Auron",
+    "type": "bus",
+    "m": 79,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
+ },
+ "43.59769,7.08417": {
+  "le": "2026-12-22T12:11:03.309Z",
+  "parkings": [
+   {
+    "nom": "Croix Rouge",
+    "type": "surface",
+    "payant": false,
+    "m": 384
+   },
+   {
+    "nom": "Parking des Combes",
+    "type": "surface",
+    "payant": true,
+    "m": 633
+   },
+   {
+    "nom": "Martyrs de la résistance",
+    "type": "surface",
+    "payant": false,
+    "m": 684
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Foyer P. Merli",
+    "type": "bus",
+    "m": 85,
+    "lignes": ""
+   },
+   {
+    "nom": "Weissweiller",
+    "type": "bus",
+    "m": 267,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nouvel-an-halles-victoria-2026-12-31@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261231T180000Z
+DTEND:20270101T020000Z
+SUMMARY:Nouvel An Halles Victoria
+LOCATION:Halles Victoria\, Hyères
+DESCRIPTION:Entrée gratuite et dancefloor festif pour le 31 dans les Halle
+ s Victoria de Hyères.\nBillets : https://shotgun.live/fr/events/nouvel-an
+ -halles-victoria\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/nouvel-an-halles-victoria
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Nouvel An Halles Victoria
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Nouvel An Halles Victoria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

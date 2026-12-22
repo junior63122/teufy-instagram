@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:care-yourself-2027-01-08@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20270108T230000Z
+DTEND:20270109T040000Z
+SUMMARY:Care Yourself
+LOCATION:High Club\, Nice
+DESCRIPTION:Reprends le rythme du clubbing nicois pour le tout premier week
+ -end complet de janvier.\nBillets : https://www.highclub.fr/events/care-yo
+ urself/\nVia Teufy @teufy_official
+URL:https://www.highclub.fr/events/care-yourself/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Care Yourself
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Care Yourself
+END:VALARM
+END:VEVENT
+END:VCALENDAR

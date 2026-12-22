@@ -1,7 +1,16 @@
 {
- "le": "2026-12-22T10:18:02.450Z",
- "total": 102,
+ "le": "2026-12-22T12:03:54.202Z",
+ "total": 130,
  "sans_image": [
+  {
+   "id": "les-mercredis-twist-a-podium-23-decembre-2026-12-23",
+   "nom": "Les Mercredis Twist à Podium - 23 Décembre",
+   "jour": "2026-12-23",
+   "lieu": "Podium Bistrot Disco",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/venues/podium-nice"
+  },
   {
    "id": "after-christmas-party-barracuda-cannes-2026-12-26",
    "nom": "After Christmas Party – Barracuda Cannes",
@@ -30,13 +39,13 @@
    "url": "https://www.lesincompris.com/event/astaa-58/"
   },
   {
-   "id": "merry-switch-mas-devine-la-line-up-2026-12-26",
-   "nom": "Merry Switch'mas - Devine La Line Up",
+   "id": "christmas-party-2026-12-26",
+   "nom": "Christmas Party",
    "jour": "2026-12-26",
-   "lieu": "Switch Club",
-   "ville": "Roquebrune-sur-Argens",
-   "instagram": "",
-   "url": "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place"
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": ""
   },
   {
    "id": "music-live-by-kev-o-2026-12-29",
@@ -75,22 +84,22 @@
    "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
   },
   {
-   "id": "f-cking-new-year-2026-12-31",
-   "nom": "F#cking New Year",
+   "id": "juma-s-new-year-nouvel-an-cannes-mougins-2026-12-31",
+   "nom": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
    "jour": "2026-12-31",
-   "lieu": "Bar Pub le Cirque",
-   "ville": "Toulon",
+   "lieu": "Juma",
+   "ville": "Mougins",
    "instagram": "",
-   "url": "https://shotgun.live/events/xxl-f-cking-new-year"
+   "url": "https://www.billetweb.fr/nouvel-an-cannes-mougins"
   },
   {
-   "id": "nouvel-an-aux-halles-victoria-2026-12-31",
-   "nom": "Nouvel An aux Halles Victoria",
+   "id": "the-last-ink-new-year-s-eve-2026-12-31",
+   "nom": "The Last Ink — New Year's Eve",
    "jour": "2026-12-31",
-   "lieu": "Halles Victoria",
-   "ville": "Hyères",
+   "lieu": "La Petite Garçonnière Tattoo",
+   "ville": "Nice",
    "instagram": "",
-   "url": "https://shotgun.live/events/nouvel-an-halles-victoria"
+   "url": "https://shotgun.live/fr/events/the-last-ink-new-year-s-eve"
   },
   {
    "id": "soiree-du-reveillon-avec-repas-et-dj-kln-s-au-studio-87-2026-12-31",
@@ -102,24 +111,6 @@
    "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree"
   },
   {
-   "id": "fabula-2026-12-31",
-   "nom": "Fābŭla",
-   "jour": "2026-12-31",
-   "lieu": "Fort Napoléon",
-   "ville": "La Seyne-sur-Mer",
-   "instagram": "",
-   "url": "https://shotgun.live/events/fabula"
-  },
-  {
-   "id": "reveillon-du-nouvel-an-au-village-de-noel-2026-12-31",
-   "nom": "Réveillon du Nouvel An au Village de Noël",
-   "jour": "2026-12-31",
-   "lieu": "Port Hercule (Quai Albert Ier)",
-   "ville": "Monaco",
-   "instagram": "",
-   "url": "https://www.mairie.mc/le-village-de-noel"
-  },
-  {
    "id": "happy-new-year-2026-12-31",
    "nom": "Happy New Year",
    "jour": "2026-12-31",
@@ -129,22 +120,22 @@
    "url": "https://www.lesincompris.com/event/happy-new-year/"
   },
   {
-   "id": "the-last-dance-overdressed-31-12-26-2026-12-31",
-   "nom": "The Last Dance - Overdressed : 31.12.26",
+   "id": "ange-ou-demon-nouvel-an-2026-au-bal-pop-2026-12-31",
+   "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
    "jour": "2026-12-31",
-   "lieu": "Inda House",
-   "ville": "Carqueiranne",
+   "lieu": "Le Bal Pop'",
+   "ville": "Toulon",
    "instagram": "",
-   "url": "https://shotgun.live/events/the-last-dance-overdressed-31-12-26"
+   "url": "https://my.weezevent.com/nouvel-an-ange-demon"
   },
   {
-   "id": "day-one-maison-albar-2027-01-01",
-   "nom": "Day One - Maison Albar",
-   "jour": "2027-01-01",
-   "lieu": "Rooftop Taulissa – Maison Albar – Le Victoria",
+   "id": "flower-power-nouvel-an-2026-12-31",
+   "nom": "Flower Power · Nouvel An",
+   "jour": "2026-12-31",
+   "lieu": "Podium Bistrot Festif",
    "ville": "Nice",
    "instagram": "",
-   "url": "https://shotgun.live/events/day-one-maison-albar"
+   "url": "https://shotgun.live/fr/events/flower-power-nouvel-an-podium"
   },
   {
    "id": "keen-v-2027-01-01",
@@ -165,49 +156,157 @@
    "url": "https://www.ticketmaster.fr/fr/manifestation/rfm-party-80-billet/idmanif/650145"
   },
   {
-   "id": "anl-b2b-disrupt-tchai-2027-01-10",
-   "nom": "Anl B2B Disrupt Tchaï",
-   "jour": "2027-01-10",
-   "lieu": "Spot Antibes",
-   "ville": "Antibes",
-   "instagram": "",
-   "url": "https://shotgun.live/events/anl-b2b-disrupt-tchai"
+   "id": "ritual-of-bass-vol-5-light-birthday-party-2027-01-08",
+   "nom": "Ritual Of Bass Vol. 5 (Light Birthday Party)",
+   "jour": "2027-01-08",
+   "lieu": "Secret Place",
+   "ville": "Nice",
+   "instagram": "kontakt_6tem",
+   "url": "https://shotgun.live/fr/events/ritual-of-bass-vol-5"
   },
   {
-   "id": "coachellito-et-le-blanchon-1600-w-soubeiran-auron-2027-01-16",
-   "nom": "Coachellito & Le Blanchon 1600 w/ Soubeiran - Auron",
-   "jour": "2027-01-16",
-   "lieu": "Le Blanchon",
-   "ville": "Auron",
-   "instagram": "",
+   "id": "care-yourself-2027-01-08",
+   "nom": "Care Yourself",
+   "jour": "2027-01-08",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/events/care-yourself/"
+  },
+  {
+   "id": "french-rap-2027-01-09",
+   "nom": "French Rap",
+   "jour": "2027-01-09",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
    "url": ""
   },
   {
-   "id": "le-dix-huit-x-club-vivy-x-la-treille-2027-01-16",
-   "nom": "Le DIX Huit X Club Vivy X La Treille",
+   "id": "time-to-dance-2027-01-15",
+   "nom": "Time to Dance",
+   "jour": "2027-01-15",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": ""
+  },
+  {
+   "id": "coachellito-et-le-blanchon-1600-w-soubeiran-2027-01-16",
+   "nom": "Coachellito & Le Blanchon 1600 W/ Soubeiran",
    "jour": "2027-01-16",
-   "lieu": "Le Dix Huit",
+   "lieu": "Le Blanchon 1600",
+   "ville": "Auron",
+   "instagram": "",
+   "url": "https://shotgun.live/fr/events/coachellito-le-blanchon-1600-w-soubeiran-auron"
+  },
+  {
+   "id": "le-dix-huit-x-club-vivy-x-la-treille-2027-01-16",
+   "nom": "Le Dix-Huit x Club Vivy x La Treille",
+   "jour": "2027-01-16",
+   "lieu": "Le Dix-Huit",
    "ville": "Nice",
    "instagram": "ledixhuit_nice",
    "url": "https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille"
   },
   {
-   "id": "etienne-daho-pop-satori-et-eden-symphonique-midem-live-2027-01-19",
-   "nom": "ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)",
-   "jour": "2027-01-19",
-   "lieu": "Palais des Festivals – Grand Auditorium Louis Lumière",
-   "ville": "Cannes",
-   "instagram": "",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/676182"
+   "id": "to-have-fun-2027-01-16",
+   "nom": "To Have Fun",
+   "jour": "2027-01-16",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/events/to-have-fun/"
   },
   {
-   "id": "so-floyd-the-pink-floyd-show-from-pompeii-to-pulse-2027-01-31",
-   "nom": "SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO PULSE »)",
+   "id": "etienne-daho-joue-pop-satori-et-eden-symphonique-2027-01-19",
+   "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
+   "jour": "2027-01-19",
+   "lieu": "Palais des Festivals – Grand Auditorium Lumière",
+   "ville": "Cannes",
+   "instagram": "palaisdesfestivals",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmanif/674069"
+  },
+  {
+   "id": "what-s-up-nice-2027-01-22",
+   "nom": "What's Up Nice",
+   "jour": "2027-01-22",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/events/whats-up-nice/"
+  },
+  {
+   "id": "electric-pyramid-2027-01-23",
+   "nom": "Electric Pyramid",
+   "jour": "2027-01-23",
+   "lieu": "Le Live",
+   "ville": "Toulon",
+   "instagram": "",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/673550"
+  },
+  {
+   "id": "blakeys-invits-so-juice-prost-zep-birthday-edition-2027-01-23",
+   "nom": "Blakeys Invits : So Juice, Prost, Zep. (Birthday Edition)",
+   "jour": "2027-01-23",
+   "lieu": "Switch Club",
+   "ville": "Roquebrune-sur-Argens",
+   "instagram": "prostcrastination",
+   "url": "https://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep"
+  },
+  {
+   "id": "good-times-2027-01-23",
+   "nom": "Good Times",
+   "jour": "2027-01-23",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/events/good-times/"
+  },
+  {
+   "id": "crossover-club-fakear-2027-01-29",
+   "nom": "Crossover Club - Fakear",
+   "jour": "2027-01-29",
+   "lieu": "Frigo 16",
+   "ville": "Nice",
+   "instagram": "pandaevents06",
+   "url": "https://shotgun.live/fr/events/crossover-club-fakear-frigo-16"
+  },
+  {
+   "id": "undrgrnd-winter-opening-2027-01-30",
+   "nom": "Undrgrnd Winter Opening",
+   "jour": "2027-01-30",
+   "lieu": "Chalet Belvédère",
+   "ville": "Isola 2000",
+   "instagram": "",
+   "url": "https://shotgun.live/events/undrgrnd-winter-opening"
+  },
+  {
+   "id": "the-show-club-sonore-x-bocca-nissa-2027-01-30",
+   "nom": "The Show Club Sonore x Bocca Nissa",
+   "jour": "2027-01-30",
+   "lieu": "Bocca Nissa",
+   "ville": "Nice",
+   "instagram": "theshow_clubsonore",
+   "url": "https://shotgun.live/fr/events/the-show-club-sonore-x-bocca-nissa-x-sam-31-janv"
+  },
+  {
+   "id": "you-turn-me-2027-01-30",
+   "nom": "You Turn Me",
+   "jour": "2027-01-30",
+   "lieu": "High Club",
+   "ville": "Nice",
+   "instagram": "highclubnice",
+   "url": "https://www.highclub.fr/events/you-turn-me/"
+  },
+  {
+   "id": "so-floyd-the-pink-floyd-show-2027-01-31",
+   "nom": "So Floyd - The Pink Floyd Show",
    "jour": "2027-01-31",
    "lieu": "Palais Nikaïa",
    "ville": "Nice",
    "instagram": "",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/the-pink-floyd-show-billet/idmanif/658268"
+   "url": "https://www.ticketmaster.fr/fr/manifestation/so-floyd-the-pink-floyd-show-billet/idmanif/661858"
   }
  ]
 }

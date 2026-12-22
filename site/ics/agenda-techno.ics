@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:x-mas-party-by-nightcore-2026-12-26@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261226T200000Z
 DTEND:20261227T013000Z
 SUMMARY:X-Mas Party By Nightcore
 LOCATION:L'Antre\, Nice
-DESCRIPTION:Édition spéciale Noël avec le collectif Nightcore pour une d
- ose de hard techno musclée.\nFiche et billets : https://teufyparty.com/so
- iree/x-mas-party-by-nightcore-2026-12-26/\nVia Teufy @teufy_official
+DESCRIPTION:Session hard groove et hard techno dans le Vieux-Nice avec le c
+ ollectif Nightcore.\nFiche et billets : https://teufyparty.com/soiree/x-ma
+ s-party-by-nightcore-2026-12-26/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/x-mas-party-by-nightcore-2026-12-26/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,32 +25,31 @@ DESCRIPTION:Ce soir : X-Mas Party By Nightcore
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mansory-muzik-tech-house-techno-2026-12-28@teufy
-DTSTAMP:20261222T102559Z
-DTSTART:20261228T040000Z
-DTEND:20261228T073000Z
-SUMMARY:MANSORY MUZIK - Tech-House / Techno
+UID:mansory-muzik-tech-house-techno-2026-12-27@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261227T040000Z
+DTEND:20261227T080000Z
+SUMMARY:Mansory Muzik - Tech-House / Techno
 LOCATION:L'Antre\, Nice
-DESCRIPTION:Prolonge ton samedi soir avec un after tech house et techno au 
- cœur du Vieux Nice.\nFiche et billets : https://teufyparty.com/soiree/man
- sory-muzik-tech-house-techno-2026-12-28/\nVia Teufy @teufy_official
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/mansory-muzik-
+ tech-house-techno-2026-12-27/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/mansory-muzik-tech-house-techno-2026-12-2
- 8/
+ 7/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : MANSORY MUZIK - Tech-House / Techno
+DESCRIPTION:Ce soir : Mansory Muzik - Tech-House / Techno
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:platurne-new-year-techno-blast-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T200000Z
 DTEND:20270101T030000Z
 SUMMARY:Platurne – New Year Techno Blast
 LOCATION:Gare Croisette\, Cannes
-DESCRIPTION:Carte blanche techno sans concession pour le réveillon face au
-  Vieux-Port.\nFiche et billets : https://teufyparty.com/soiree/platurne-ne
+DESCRIPTION:La Saint-Sylvestre techno cannoise dans le tiers-lieu du port p
+ ar Platurne.\nFiche et billets : https://teufyparty.com/soiree/platurne-ne
  w-year-techno-blast-2026-12-31/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/platurne-new-year-techno-blast-2026-12-31
  /
@@ -62,25 +61,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:format-boiler-360-nye-2027-hangar-and-hard-techno-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T210000Z
 DTEND:20270101T040000Z
-SUMMARY:Format Boiler 360° NYE 2027 - Hangar And Hard Techno
+SUMMARY:Format Boiler 360° NYE 2027 - Hangar and Hard Techno
 LOCATION:Altherax Music\, Nice
-DESCRIPTION:Scène centrale 360 degrés et hard techno dans un hangar à Ni
- ce.\nFiche et billets : https://teufyparty.com/soiree/format-boiler-360-ny
- e-2027-hangar-and-hard-techno-2026-12-31/\nVia Teufy @teufy_official
+DESCRIPTION:Célèbre le réveillon 2027 en hangar autour d'un DJ booth cen
+ tral à 360°.\nFiche et billets : https://teufyparty.com/soiree/format-bo
+ iler-360-nye-2027-hangar-and-hard-techno-2026-12-31/\nVia Teufy @teufy_off
+ icial
 URL:https://teufyparty.com/soiree/format-boiler-360-nye-2027-hangar-and-har
  d-techno-2026-12-31/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Format Boiler 360° NYE 2027 - Hangar And Hard Techno
+DESCRIPTION:Ce soir : Format Boiler 360° NYE 2027 - Hangar and Hard Techno
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nouvel-an-je-dis-techno-after-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T220000Z
 DTEND:20270101T100000Z
 SUMMARY:Nouvel An : Je Dis Techno + After
@@ -96,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:after-nye-2027-hard-techno-at-kosma-club-2027-01-01@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270101T050000Z
 DTEND:20270101T100000Z
 SUMMARY:AFTER NYE 2027 – Hard Techno at Kosma Club

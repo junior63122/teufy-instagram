@@ -4,23 +4,24 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:edition-esterel-arena-2027-01-16@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270116T160000Z
-DTEND:20270116T233000Z
-SUMMARY:Edition - Estérel Arena
-LOCATION:Estérel Arena\, Saint-Raphaël
-DESCRIPTION:Billets : https://shotgun.live/fr/events/xxl-edition-esterel-ar
- ena\nVia Teufy @teufy_official
+DTEND:20270116T210000Z
+SUMMARY:Edition - Esterel Arena
+LOCATION:Esterel Arena\, Saint-Raphaël
+DESCRIPTION:L'arène géante de Saint-Raphaël vibre avec Von Bikräv et Do
+ ruksen.\nBillets : https://shotgun.live/fr/events/xxl-edition-esterel-aren
+ a\nVia Teufy @teufy_official
 URL:https://shotgun.live/fr/events/xxl-edition-esterel-arena
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Edition - Estérel Arena
+DESCRIPTION:Demain : Edition - Esterel Arena
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Edition - Estérel Arena
+DESCRIPTION:Dans 2 h : Edition - Esterel Arena
 END:VALARM
 END:VEVENT
 END:VCALENDAR

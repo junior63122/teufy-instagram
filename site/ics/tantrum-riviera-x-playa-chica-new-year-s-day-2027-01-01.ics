@@ -4,15 +4,16 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tantrum-riviera-x-playa-chica-new-year-s-day-2027-01-01@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270101T120000Z
 DTEND:20270101T170000Z
 SUMMARY:Tantrüm Riviera X Playa Chica — New Year's Day
 LOCATION:Playa Chica\, Mandelieu-la-Napoule
-DESCRIPTION:Billets : https://shotgun.live/events/tantrum-riviera-x-playa-c
- hica-new-year-s-day\nVia Teufy @teufy_official
-URL:https://shotgun.live/events/tantrum-riviera-x-playa-chica-new-year-s-da
- y
+DESCRIPTION:Day party du premier de l'an les pieds dans le sable a Playa Ch
+ ica.\nBillets : https://shotgun.live/fr/events/tantrum-riviera-x-playa-chi
+ ca-new-year-s-day\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/tantrum-riviera-x-playa-chica-new-year-s
+ -day
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

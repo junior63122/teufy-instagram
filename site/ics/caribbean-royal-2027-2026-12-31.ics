@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:caribbean-royal-2027-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
 SUMMARY:Caribbean Royal 2027
 LOCATION:Boka Club\, Toulon
-DESCRIPTION:Billets : https://shotgun.live/events/caribbean-royal-2027\nVia
-  Teufy @teufy_official
-URL:https://shotgun.live/events/caribbean-royal-2027
+DESCRIPTION:Billets : https://shotgun.live/fr/events/caribbean-royal-2027\n
+ Via Teufy @teufy_official
+URL:https://shotgun.live/fr/events/caribbean-royal-2027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

@@ -7,4 +7,38 @@ X-WR-CALNAME:Teufy · Rap · RnB
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:le-crime-tickets-high-club-2027-01-02@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20270102T230000Z
+DTEND:20270103T040000Z
+SUMMARY:LE CRIME TICKETS HIGH CLUB
+LOCATION:High Club\, Nice
+DESCRIPTION:LE CRIME en live au High Club Nice\, samedi 2 janvier.\nFiche e
+ t billets : https://teufyparty.com/soiree/le-crime-tickets-high-club-2027-
+ 01-02/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/le-crime-tickets-high-club-2027-01-02/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : LE CRIME TICKETS HIGH CLUB
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:french-rap-2027-01-09@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20270109T230000Z
+DTEND:20270110T040000Z
+SUMMARY:French Rap
+LOCATION:High Club\, Nice
+DESCRIPTION:Une nuit entière dédiée aux plus gros bangers et classiques 
+ du rap francophone.\nFiche et billets : https://teufyparty.com/soiree/fren
+ ch-rap-2027-01-09/\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/french-rap-2027-01-09/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : French Rap
+END:VALARM
+END:VEVENT
 END:VCALENDAR

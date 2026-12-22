@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:arrava-winter-opening-2026-12-27@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261227T130000Z
+DTEND:20261227T180000Z
+SUMMARY:Arrava Winter Opening
+LOCATION:Station d'Auron
+DESCRIPTION:Opening d'hiver gratuit en plein air au coeur de la station d'A
+ uron.\nBillets : https://shotgun.live/fr/events/arrava-winter-opening\nVia
+  Teufy @teufy_official
+URL:https://shotgun.live/fr/events/arrava-winter-opening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Arrava Winter Opening
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Arrava Winter Opening
+END:VALARM
+END:VEVENT
+END:VCALENDAR

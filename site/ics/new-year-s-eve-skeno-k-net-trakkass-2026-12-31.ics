@@ -4,24 +4,24 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:new-year-s-eve-skeno-k-net-trakkass-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T200000Z
 DTEND:20270101T010000Z
-SUMMARY:NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)
+SUMMARY:New Year's Eve: Skeno / K-Net Trakkass
 LOCATION:L'Antre\, Nice
-DESCRIPTION:Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NE
- T en Before et After.\nBillets : https://ra.co/events/2047807\nVia Teufy @
- teufy_official
-URL:https://ra.co/events/2047807
+DESCRIPTION:Réveillon 100% sound system et mix vinyle dans le Vieux-Nice p
+ our passer 2027.\nBillets : https://shotgun.live/events/new-year-s-eve-ske
+ no-k-net-trakkass\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)
+DESCRIPTION:Demain : New Year's Eve: Skeno / K-Net Trakkass
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)
+DESCRIPTION:Dans 2 h : New Year's Eve: Skeno / K-Net Trakkass
 END:VALARM
 END:VEVENT
 END:VCALENDAR

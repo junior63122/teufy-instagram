@@ -4,15 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ref-session-19-x-outcast-torino-2027-01-22@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270122T190000Z
 DTEND:20270123T030000Z
 SUMMARY:REF Session #19 x Outcast Torino
 LOCATION:Frigo 16\, Nice
-DESCRIPTION:Alexia Glensy et le crew Outcast Torino jouent au Frigo 16 au F
- rigo 16 à Nice.\nBillets : https://ra.co/events/2034988\nVia Teufy @teufy
- _official
-URL:https://ra.co/events/2034988
+DESCRIPTION:Le collectif italien Outcast Torino débarque au Frigo 16.\nBil
+ lets : https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo-
+ 16\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo-16
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D

@@ -4,23 +4,24 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:le-dix-huit-x-club-vivy-x-la-treille-2027-01-16@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270116T160000Z
 DTEND:20270116T223000Z
-SUMMARY:Le DIX Huit X Club Vivy X La Treille
-LOCATION:Le Dix Huit\, Nice
-DESCRIPTION:Billets : https://shotgun.live/events/le-dix-huit-x-club-vivy-x
- -la-treille\nVia Teufy @teufy_official
+SUMMARY:Le Dix-Huit x Club Vivy x La Treille
+LOCATION:Le Dix-Huit\, Nice
+DESCRIPTION:Day party conviviale entre vins vivants et micro-clubbing au bo
+ ulevard Carabacel.\nBillets : https://shotgun.live/events/le-dix-huit-x-cl
+ ub-vivy-x-la-treille\nVia Teufy @teufy_official
 URL:https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : Le DIX Huit X Club Vivy X La Treille
+DESCRIPTION:Demain : Le Dix-Huit x Club Vivy x La Treille
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : Le DIX Huit X Club Vivy X La Treille
+DESCRIPTION:Dans 2 h : Le Dix-Huit x Club Vivy x La Treille
 END:VALARM
 END:VEVENT
 END:VCALENDAR

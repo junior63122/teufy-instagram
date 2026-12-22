@@ -4,23 +4,23 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:new-year-edition-mosmoz-6clone-et-more-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T210000Z
 DTEND:20270101T060000Z
-SUMMARY:New Year Edition - Mosmoz - 6clone & More
+SUMMARY:New Year Edition - Mosmoz - 6clone &More
 LOCATION:Switch Club\, Roquebrune-sur-Argens
-DESCRIPTION:Billets : https://shotgun.live/fr/events/new-year-edition-mosmo
- z-6-clone-more\nVia Teufy @teufy_official
-URL:https://shotgun.live/fr/events/new-year-edition-mosmoz-6-clone-more
+DESCRIPTION:Billets : https://shotgun.live/fr/events/new-year-edition-switc
+ h-club\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/new-year-edition-switch-club
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Demain : New Year Edition - Mosmoz - 6clone & More
+DESCRIPTION:Demain : New Year Edition - Mosmoz - 6clone &More
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:Dans 2 h : New Year Edition - Mosmoz - 6clone & More
+DESCRIPTION:Dans 2 h : New Year Edition - Mosmoz - 6clone &More
 END:VALARM
 END:VEVENT
 END:VCALENDAR

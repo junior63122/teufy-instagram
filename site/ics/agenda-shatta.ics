@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:shatta-noel-aux-couleurs-des-caraibes-2026-12-26@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261226T210000Z
 DTEND:20261227T020000Z
 SUMMARY:SHATTA – Noël aux couleurs des Caraïbes
@@ -26,10 +26,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shatta-paradise-2026-12-26@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261226T230000Z
 DTEND:20261227T040000Z
-SUMMARY:Shatta Paradise
+SUMMARY:SHATTA PARADISE
 LOCATION:Honey Club\, Antibes
 DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/shatta-paradis
  e-2026-12-26/\nVia Teufy @teufy_official
@@ -37,12 +37,12 @@ URL:https://teufyparty.com/soiree/shatta-paradise-2026-12-26/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Shatta Paradise
+DESCRIPTION:Ce soir : SHATTA PARADISE
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:caribbean-royal-2027-2026-12-31@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
 SUMMARY:Caribbean Royal 2027
@@ -58,14 +58,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-wave-shatta-seduction-2-cannes-2027-01-16@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270116T223000Z
-DTEND:20270117T040000Z
+DTEND:20270117T033000Z
 SUMMARY:La Wave - Shatta Séduction #2 - Cannes
 LOCATION:Skyfall Cannes x Kingdom\, Cannes
-DESCRIPTION:Vibes caribeennes\, shatta et bouyon dès 7\,99 € au Skyfall 
- a Cannes.\nFiche et billets : https://teufyparty.com/soiree/la-wave-shatta
- -seduction-2-cannes-2027-01-16/\nVia Teufy @teufy_official
+DESCRIPTION:La tournée virale shatta et bouyon revient faire trembler Cann
+ es.\nFiche et billets : https://teufyparty.com/soiree/la-wave-shatta-seduc
+ tion-2-cannes-2027-01-16/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/la-wave-shatta-seduction-2-cannes-2027-01
  -16/
 BEGIN:VALARM

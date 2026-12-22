@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mardi-comme-di-sco-2026-12-22@teufy
+DTSTAMP:20261222T121215Z
+DTSTART:20261222T220000Z
+DTEND:20261223T030000Z
+SUMMARY:Mardi Comme DI-Sco
+LOCATION:Podium Bistrot Festif\, Nice
+DESCRIPTION:Infos : https://shotgun.live/fr/venues/nice-guide\nVia Teufy @t
+ eufy_official
+URL:https://shotgun.live/fr/venues/nice-guide
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Mardi Comme DI-Sco
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Mardi Comme DI-Sco
+END:VALARM
+END:VEVENT
+END:VCALENDAR

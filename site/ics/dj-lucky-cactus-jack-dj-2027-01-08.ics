@@ -4,14 +4,15 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dj-lucky-cactus-jack-dj-2027-01-08@teufy
-DTSTAMP:20261222T102559Z
+DTSTAMP:20261222T121215Z
 DTSTART:20270108T225500Z
 DTEND:20270109T040000Z
 SUMMARY:DJ Lucky (Cactus Jack DJ)
 LOCATION:OMA\, Nice
-DESCRIPTION:Billets : https://shotgun.live/events/dj-lucky-cactus-jack-dj-o
- ma-club-08-01\nVia Teufy @teufy_official
-URL:https://shotgun.live/events/dj-lucky-cactus-jack-dj-oma-club-08-01
+DESCRIPTION:Le DJ officiel du label de Travis Scott prend le contrôle du d
+ ancefloor à Nice.\nBillets : https://shotgun.live/fr/events/dj-lucky-cact
+ us-jack-dj-oma-club-08-01\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/dj-lucky-cactus-jack-dj-oma-club-08-01
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
