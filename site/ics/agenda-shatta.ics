@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:shatta-noel-aux-couleurs-des-caraibes-2026-12-26@teufy
-DTSTAMP:20261222T182421Z
+DTSTAMP:20261222T194211Z
 DTSTART:20261226T210000Z
 DTEND:20261227T020000Z
 SUMMARY:SHATTA – Noël aux couleurs des Caraïbes
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:caribbean-royal-2027-2026-12-31@teufy
-DTSTAMP:20261222T182421Z
+DTSTAMP:20261222T194211Z
 DTSTART:20261231T190000Z
 DTEND:20270101T000000Z
 SUMMARY:Caribbean Royal 2027
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-wave-shatta-seduction-2-cannes-2027-01-16@teufy
-DTSTAMP:20261222T182421Z
+DTSTAMP:20261222T194211Z
 DTSTART:20270116T223000Z
 DTEND:20270117T033000Z
 SUMMARY:La Wave - Shatta Séduction #2 - Cannes
@@ -56,6 +56,25 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
 DESCRIPTION:Ce soir : La Wave - Shatta Séduction #2 - Cannes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:akeem-garrison-live-reggae-from-jamaica-2027-02-05@teufy
+DTSTAMP:20261222T194211Z
+DTSTART:20270205T190000Z
+DTEND:20270205T233000Z
+SUMMARY:AKEEM GARRISON – Live Reggae from Jamaica
+LOCATION:Le Quartier du Poulpe\, Nice
+DESCRIPTION:Le chanteur jamaïcain Akeem Garrison en concert live reggae et
+  sound system à Nice.\nFiche et billets : https://teufyparty.com/soiree/a
+ keem-garrison-live-reggae-from-jamaica-2027-02-05/\nVia Teufy @teufy_offic
+ ial
+URL:https://teufyparty.com/soiree/akeem-garrison-live-reggae-from-jamaica-2
+ 027-02-05/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : AKEEM GARRISON – Live Reggae from Jamaica
 END:VALARM
 END:VEVENT
 END:VCALENDAR

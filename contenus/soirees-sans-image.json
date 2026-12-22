@@ -1,6 +1,6 @@
 {
- "le": "2026-12-22T18:20:15.720Z",
- "total": 129,
+ "le": "2026-12-22T19:39:01.456Z",
+ "total": 131,
  "sans_image": [
   {
    "id": "mardi-comme-di-sco-2026-12-22",
@@ -73,15 +73,6 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://www.billetweb.fr/reveillon-20262"
-  },
-  {
-   "id": "juma-s-new-year-nouvel-an-cannes-mougins-2026-12-31",
-   "nom": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
-   "jour": "2026-12-31",
-   "lieu": "Juma",
-   "ville": "Mougins",
-   "instagram": "",
-   "url": "https://www.billetweb.fr/nouvel-an-cannes-mougins"
   },
   {
    "id": "reveillon-du-nouvel-an-2026-12-31",
@@ -298,6 +289,15 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/so-floyd-the-pink-floyd-show-billet/idmanif/661858"
+  },
+  {
+   "id": "kemmler-2027-02-05",
+   "nom": "KEMMLER",
+   "jour": "2027-02-05",
+   "lieu": "Théâtre Lino Ventura",
+   "ville": "Nice",
+   "instagram": "pandaevents06",
+   "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura"
   }
  ]
 }
