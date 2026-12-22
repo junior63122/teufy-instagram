@@ -159,8 +159,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-22T11:27:36.843Z",
-   "comites": 78
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 79
   },
   {
    "id": "margaux-mendy",
@@ -201,8 +201,8 @@
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-22T11:27:36.843Z",
-   "comites": 78
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 79
   },
   {
    "id": "florian-benali",
@@ -783,12 +783,18 @@
      "type": "proposition-retenue",
      "texte": "Les incontournables techno de la fin d'année : Excellent – la liste est complète, les dates et prix sont précis, la DA est respectée. Reste à ajouter une vraie photo d’affiche officielle pour chaque soirée.",
      "points": 5
+    },
+    {
+     "le": "2026-12-22",
+     "type": "proposition-refusee",
+     "texte": "Débat : Le rap vs l’électro pour le Nouvel An : Refusé. Erreur factuelle majeure : la soirée X-Mas Party by Nightcore se déroule pour Noël (le 26 décembre) et non le 31 décembre. Tu ne peux pas monter un débat du Nouvel An en opposant un showcase du 31 à une soirée du 26. Règle absolue de Teufy : aucune invention sur les dates.",
+     "points": 0
     }
    ],
-   "propositions": 2,
+   "propositions": 3,
    "retenues": 1,
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 6,
    "semaines_80": 0
   },
   {
@@ -1180,11 +1186,19 @@
      "type": "prime",
      "texte": "Prime décidée par Claude (revue de croissance du 18/12) : au comité du 16/12, a relevé le hashtag hors sujet « #nouvelancotedazur » et des soirées non conformes. Le post publié ce soir-là a touché 195 comptes (4e plus faible des posts mesurés depuis le 01/11), et le hashtag a été retiré du code le 17/12 (captions.mjs).",
      "points": 3
+    },
+    {
+     "le": "2026-12-22",
+     "type": "proposition-refusee",
+     "texte": "Format Boiler 360° NYE 2027 – Hard Techno à Altherax : Refusé. Deux infractions graves à nos règles : tu as réutilisé au premier degré le test interne des '15 000 jeunes' comme s'ils allaient rentrer dans l'Altherax (ce qui est faux et trompeur), et tu ajoutes 'avant le sold-out', ce qui viole l'interdiction de créer une fausse rareté.",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 4,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "mia-leroy",
@@ -1767,7 +1781,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1775,12 +1789,18 @@
      "type": "proposition-retenue",
      "texte": "Techno & Afro vibes du week‑end : 5 soirées à ne pas manquer : Très bon format carrousel, bonnes données de performance, mais la liste contient des soirées non conformes (prix gratuit pour un hard techno). Vérifiez la source avant de publier.",
      "points": 5
+    },
+    {
+     "le": "2026-12-22",
+     "type": "proposition-retenue",
+     "texte": "Les incontournables techno du 31/12 sur la Côte d'Azur : Excellente proposition, validée en tête. Le positionnement techno pour le 31 décembre répond parfaitement à la demande de notre cible et respecte la promesse du titre. Les trois événements sont bien confirmés à cette date sur la Côte d'Azur, le format carrousel est idéal pour valoriser les visuels officiels et les prix sont transparents.",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5,
-   "propositions": 1,
-   "retenues": 1,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 6,
+   "propositions": 2,
+   "retenues": 2,
    "semaines_80": 0
   },
   {
@@ -2451,10 +2471,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "proposition-refusee",
+     "texte": "Techno & House à Nice : 31 décembre qui déchire : Refusé en l'état. Rupture de promesse : ton titre annonce 'Techno & House à Nice', or Platurne a lieu à Cannes (Gare Croisette) et ta sélection ne contient que de la techno / hard techno, aucune house. Aligne strictement le titre avec la réalité géographique et musicale des fiches.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "loic-guerin",
@@ -2577,12 +2606,21 @@
     "Shotgun (blog et réseaux)"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 5,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "proposition-retenue",
+     "texte": "Que faire le samedi 26 décembre sur la Côte : Très bon post de vigie. Cibler le samedi 26 décembre permet d'occuper le terrain entre Noël et le Nouvel An sans saturer sur le 31. La sélection est variée, cohérente avec la date et le ton est percutant sans en faire trop. Assure-toi juste que la DA sur les slides mette en avant les affiches officielles.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 6,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "adam-ricci",
@@ -2997,12 +3035,18 @@
     "Tsugi"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "quoi": "revue du fonctionnement : point retenu"
+    }
+   ],
    "dernier_comite": "2026-12-22T11:27:36.843Z",
    "comites": 8,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-22"
   },
   {
    "id": "nassim-marchetti",
@@ -3031,10 +3075,19 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "proposition-refusee",
+     "texte": "🎉 Nouvel An à Petit Prix : Les soirées qui font vibrer la Côte d'Azur : Refusé. Ton post s'intitule 'Nouvel An à Petit Prix', mais deux des soirées listées (Merry Switch'mas et Black Code) sont des événements du week-end de Noël et non du réveillon du 31 décembre. De plus, retire l'emoji du titre. Respecte scrupuleusement la promesse éditoriale.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 7,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "louna-pereira",
@@ -3105,8 +3158,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 7,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 8,
    "semaines_80": 0
   },
   {
@@ -3254,10 +3307,18 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "site-refuse",
+     "texte": "/soirees-rap/ : Modifier le template dynamique de la balise meta description lorsqu'aucun événement n'est programmé afin d'éviter la mention repoussoir « 0 soirées à venir », et privilégier une formule sur l'actualisation continue des dates et clubs urbains pour préserver le taux de clic et l'attractivité du service. Non retenu. Même constat que tes collègues mais sans valeur ajoutée supplémentaire. Sur le web, le plan de Théo Ndiaye prévaut ; concentre plutôt tes analyses pointues sur l'ASO des stores.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-20T11:17:49.877Z",
    "comites": 3,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "pauline-saidi",
@@ -3624,12 +3685,20 @@
     "Abondance"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "site-retenu",
+     "texte": "/soirees-rap/ : Modifier le template dynamique de la balise meta description pour ne jamais afficher « 0 soirées à venir », ce qui détruit le taux de clic sur Google et signale une page vide. Trois idées de plus pour dynamiser cette page : 1. Ajouter un bloc de capture e-mail pour alerter dès qu'une soirée urbaine est ajoutée ; 2. Renvoyer vers les fiches des clubs et bars de la région qui programment du son urbain ; 3. Mettre en place un balisage schema.org ItemList propre selon les recommandations Google Search Central pour éviter la déqualification en soft 404. Retenu. C'est l'analyse la plus complète sur ce problème de balise meta : afficher '0 soirées' flingue notre conversion dès Google. Tes solutions concrètes (capture mail et fiches lieux) transforment un point mort en opportunité de rétention sans survendre.",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-19T17:16:24.405Z",
    "comites": 1,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "theo-ouali",
@@ -3658,10 +3727,18 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "site-refuse",
+     "texte": "/soirees-rap/ : Modifier la génération de la balise meta description pour exclure la mention « 0 soirées à venir », qui ruine le taux de clic sur Google et signale une page vide. Formuler plutôt une promesse d'agenda sur les clubs et programmations rap régulières de la Côte d'Azur. Non retenu. Le constat sur le CTR Google est juste, mais la proposition est un doublon direct de celle de Théo Ndiaye, qui est bien plus poussée techniquement et stratégiquement.",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-19T17:10:15.086Z",
    "comites": 1,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "eva-moreau",
@@ -4610,12 +4687,18 @@
      "type": "proposition-retenue",
      "texte": "Le top 5 des soirées à moins de 5€ ce week-end : Zoé, ton angle 'moins de 5€' est très pertinent pour les étudiants. Cependant, tu inclues 'Stand-up & Club Disco' et 'Honey Club'. Si ces soirées ne sont pas clairement identifiables comme des événements 'techno' ou 'club' dans le sens strict de la fiche, on risque de diluer le message. De plus, le titre 'top 5 des soirées à moins de 5€' est un peu long. Rapproche-toi de l'angle de Paul mais en gardant ta sélection si elle est 100% vérifiée.",
      "points": 5
+    },
+    {
+     "le": "2026-12-22",
+     "type": "proposition-refusee",
+     "texte": "Techno à Nice : 5 soirées incontournables : Refusé d'office. Tu as copié-collé notre consigne interne ('Testez 15 000 jeunes...') directement dans l'accroche publique, ce qui n'a aucun sens pour le lecteur. De plus, Platurne est à Cannes et non à Nice, et tu as laissé un emoji dans le texte. Vigilance et relecture obligatoires.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 1,
-   "dernier_comite": "2026-12-21T10:47:56.317Z",
-   "comites": 11,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 12,
    "semaines_80": 0
   },
   {
@@ -5082,12 +5165,28 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-20T11:41:34.079Z",
-   "comites": 4,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "proposition-retenue",
+     "texte": "Mardi Comme DI‑Sco : soirée gratuite à Nice : Proposition recevable pour couvrir le jour même (mardi 22), mais un format carrousel pour un seul événement manque de consistance et ressemble plus à un post simple ou une story. Évite aussi d'intégrer des URLs brutes dans le texte du post Instagram : le lien va en bio ou en sticker story.",
+     "points": 5
+    },
+    {
+     "le": "2026-12-22",
+     "type": "site-refuse",
+     "texte": "/soirees-rap/ : Ne pas afficher publiquement un compteur à 0 soirée associé à la mention d'horaires et billetterie dans la description et le contenu. Quand aucune date n'est sourcée, afficher un message d'attente invitant à consulter les dates à venir ou les formats hip-hop en club sans promettre une sélection active, afin de réussir le test de crédibilité auprès des 15 000 jeunes. Retenu en complément. Tu as le bon réflexe empathique pour l'expérience utilisateur : promettre billetterie et horaires pour afficher zéro résultat détruit la confiance. Le message d'attente sobre est la bonne posture.",
+     "points": 0
+    }
+   ],
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 5,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "clara-cohen",
@@ -5453,9 +5552,13 @@
     {
      "le": "2026-12-11",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-22",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-11",
+   "derniere_revue_fonctionnement": "2026-12-22",
    "dernier_comite": "2026-12-20T11:29:02.881Z",
    "comites": 4,
    "semaines_80": 0
@@ -5882,8 +5985,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-21T10:47:56.317Z",
-   "comites": 9,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 10,
    "semaines_80": 0
   },
   {
@@ -6051,12 +6154,20 @@
     "Shotgun (visuels)"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-22",
+     "type": "site-retenu",
+     "texte": "/soirees-nice/ : Supprimer ce doublon technique indigne d'une plateforme pro. Afficher deux fois de suite 'Pas de soirée annoncée' sous le bandeau En direct renvoie une image de site non entretenu et buggé, ce qui échoue totalement au test des 15 000 jeunes si on veut rivaliser avec le niveau d'exigence de Shotgun ou Dice. Retenu. Ce doublon de texte sur Nice fait amateur au possible. Si 15 000 jeunes débarquent et voient un bug d'affichage pareil, on perd toute crédibilité face au standard Shotgun ou Dice. À corriger d'urgence.",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-22T11:27:36.843Z",
    "comites": 17,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "camille-dupuis",
@@ -6182,8 +6293,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-21T10:47:56.317Z",
-   "comites": 13,
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 14,
    "semaines_80": 0
   },
   {
@@ -6260,7 +6371,7 @@
     "Social Insider"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 56,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -6274,12 +6385,19 @@
     {
      "le": "2026-12-22",
      "quoi": "revue de croissance du 22/12 (Claude) : constat en partie faux (« deux passages le 21/12 », il y en a eu 16 ; retards du 18-19/12 surestimés). Cause : données incomplètes transmises par le robot, corrigées le 22/12. Pas de pénalité."
+    },
+    {
+     "le": "2026-12-22",
+     "type": "site-retenu",
+     "texte": "site/app.js : Renseigner le secret d'accès GoatCounter manquant pour débloquer immédiatement la remontée des métriques essentielles (pages vues, provenance et clics Billets) afin de mesurer les performances réelles du site et suivre les avant / après. Retenu en priorité absolue. Sans cette clé GoatCounter, on pilote à l'aveugle sans voir le trafic réel ni les clics billetterie de nos campagnes. C'est le prérequis marketing n°1 pour mesurer l'impact de nos actions.",
+     "points": 3
     }
    ],
    "derniere_revue_fonctionnement": "2026-12-21",
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 5,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_site": "2026-12-22"
   },
   {
    "id": "axel-camara",
@@ -6312,11 +6430,15 @@
     {
      "le": "2026-12-13",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-22",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "dernier_comite": "2026-12-22T11:27:36.843Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-13",
+   "derniere_revue_fonctionnement": "2026-12-22",
    "semaines_80": 0
   },
   {
@@ -6787,7 +6909,7 @@
     "pages agenda des clubs"
    ],
    "statut": "actif",
-   "score": 59,
+   "score": 62,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -6811,12 +6933,19 @@
     {
      "le": "2026-12-18",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-22",
+     "type": "prime-source",
+     "texte": "source https://lupop.fr/sortir/departement/alpes-maritimes/techno : 8 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
     "https://www.sortir06.fr/agenda/par-mois/mardi-1er-decembre-2026-orgueilleuse": "2026-12-14",
-    "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14"
+    "https://my.weezevent.com/the-riviera-skate-balade": "2026-12-14",
+    "https://lupop.fr/sortir/departement/alpes-maritimes/techno": "2026-12-22"
    },
    "derniere_revue_fonctionnement": "2026-12-18"
   },
@@ -6883,7 +7012,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 59,
+   "score": 62,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -6913,6 +7042,10 @@
      "type": "prime-source",
      "texte": "source https://nouvelle-vague.com/ : 12 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-22",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
@@ -6920,7 +7053,7 @@
     "https://nouvelle-vague.com/": "2026-12-20",
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14"
    },
-   "derniere_revue_fonctionnement": "2026-12-12"
+   "derniere_revue_fonctionnement": "2026-12-22"
   },
   {
    "id": "rayan-gomez",
@@ -6958,8 +7091,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-22T11:27:36.843Z",
-   "comites": 73
+   "dernier_comite": "2026-12-22T11:35:54.990Z",
+   "comites": 74
   }
  ]
 }

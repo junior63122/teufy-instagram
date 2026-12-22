@@ -82,5 +82,83 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": "Retenu – L’incohérence titre/contenu crée de la confusion. Aligner la page améliore le parcours utilisateur et la conversion."
+ },
+ {
+  "id": "site-theo-ndiaye-2026-12-22",
+  "auteur": "theo-ndiaye",
+  "nom": "Théo Ndiaye",
+  "poste": "Expert recherche Google",
+  "page": "/soirees-rap/",
+  "constat": "La balise description affiche textuellement : « Toutes les soirées Rap · RnB de la Côte d’Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…) : 0 soirées à venir, avec horaires, prix et billetterie. »",
+  "action": "changer",
+  "proposition": "Modifier le template dynamique de la balise meta description pour ne jamais afficher « 0 soirées à venir », ce qui détruit le taux de clic sur Google et signale une page vide. Trois idées de plus pour dynamiser cette page : 1. Ajouter un bloc de capture e-mail pour alerter dès qu'une soirée urbaine est ajoutée ; 2. Renvoyer vers les fiches des clubs et bars de la région qui programment du son urbain ; 3. Mettre en place un balisage schema.org ItemList propre selon les recommandations Google Search Central pour éviter la déqualification en soft 404.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. C'est l'analyse la plus complète sur ce problème de balise meta : afficher '0 soirées' flingue notre conversion dès Google. Tes solutions concrètes (capture mail et fiches lieux) transforment un point mort en opportunité de rétention sans survendre."
+ },
+ {
+  "id": "site-theo-ouali-2026-12-22",
+  "auteur": "theo-ouali",
+  "nom": "Théo Ouali",
+  "poste": "Expert pages locales",
+  "page": "/soirees-rap/",
+  "constat": "Toutes les soirées Rap · RnB de la Côte d’Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…) : 0 soirées à venir, avec horaires, prix et billetterie.",
+  "action": "changer",
+  "proposition": "Modifier la génération de la balise meta description pour exclure la mention « 0 soirées à venir », qui ruine le taux de clic sur Google et signale une page vide. Formuler plutôt une promesse d'agenda sur les clubs et programmations rap régulières de la Côte d'Azur.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Le constat sur le CTR Google est juste, mais la proposition est un doublon direct de celle de Théo Ndiaye, qui est bien plus poussée techniquement et stratégiquement."
+ },
+ {
+  "id": "site-baptiste-meziane-2026-12-22",
+  "auteur": "baptiste-meziane",
+  "nom": "Baptiste Meziane",
+  "poste": "Expert App Store (ASO)",
+  "page": "/soirees-rap/",
+  "constat": "Toutes les soirées Rap · RnB de la Côte d’Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…) : 0 soirées à venir, avec horaires, prix et billetterie.",
+  "action": "changer",
+  "proposition": "Modifier le template dynamique de la balise meta description lorsqu'aucun événement n'est programmé afin d'éviter la mention repoussoir « 0 soirées à venir », et privilégier une formule sur l'actualisation continue des dates et clubs urbains pour préserver le taux de clic et l'attractivité du service.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Même constat que tes collègues mais sans valeur ajoutée supplémentaire. Sur le web, le plan de Théo Ndiaye prévaut ; concentre plutôt tes analyses pointues sur l'ASO des stores."
+ },
+ {
+  "id": "site-nassim-giraud-2026-12-22",
+  "auteur": "nassim-giraud",
+  "nom": "Nassim Giraud",
+  "poste": "Photographe de nuit",
+  "page": "/soirees-nice/",
+  "constat": "Pas de soirée annoncée Pas de soirée annoncée",
+  "action": "supprimer",
+  "proposition": "Supprimer ce doublon technique indigne d'une plateforme pro. Afficher deux fois de suite 'Pas de soirée annoncée' sous le bandeau En direct renvoie une image de site non entretenu et buggé, ce qui échoue totalement au test des 15 000 jeunes si on veut rivaliser avec le niveau d'exigence de Shotgun ou Dice.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. Ce doublon de texte sur Nice fait amateur au possible. Si 15 000 jeunes débarquent et voient un bug d'affichage pareil, on perd toute crédibilité face au standard Shotgun ou Dice. À corriger d'urgence."
+ },
+ {
+  "id": "site-arthur-guerin-2026-12-22",
+  "auteur": "arthur-guerin",
+  "nom": "Arthur Guerin",
+  "poste": "Expert communication jeune public",
+  "page": "/soirees-rap/",
+  "constat": "Toutes les soirées Rap · RnB de la Côte d’Azur et du Var (Nice, Cannes, Monaco, Antibes, Toulon…) : 0 soirées à venir, avec horaires, prix et billetterie.",
+  "action": "ameliorer",
+  "proposition": "Ne pas afficher publiquement un compteur à 0 soirée associé à la mention d'horaires et billetterie dans la description et le contenu. Quand aucune date n'est sourcée, afficher un message d'attente invitant à consulter les dates à venir ou les formats hip-hop en club sans promettre une sélection active, afin de réussir le test de crédibilité auprès des 15 000 jeunes.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Retenu en complément. Tu as le bon réflexe empathique pour l'expérience utilisateur : promettre billetterie et horaires pour afficher zéro résultat détruit la confiance. Le message d'attente sobre est la bonne posture."
+ },
+ {
+  "id": "site-raphael-benali-2026-12-22",
+  "auteur": "raphael-benali",
+  "nom": "Raphaël Benali",
+  "poste": "Data analyst",
+  "page": "site/app.js",
+  "constat": "Mesure des visites (nouveau 22/11) | `site/app.js` → GoatCounter (sans cookie) | pages vues, provenance, clics Billets | 23/11/2026 | PARTIAL_SUCCESS (pixel en place ; relevé des chiffres bloqué : secret `GOATCOUNTER_T",
+  "action": "ameliorer",
+  "proposition": "Renseigner le secret d'accès GoatCounter manquant pour débloquer immédiatement la remontée des métriques essentielles (pages vues, provenance et clics Billets) afin de mesurer les performances réelles du site et suivre les avant / après.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu en priorité absolue. Sans cette clé GoatCounter, on pilote à l'aveugle sans voir le trafic réel ni les clics billetterie de nos campagnes. C'est le prérequis marketing n°1 pour mesurer l'impact de nos actions."
  }
 ]

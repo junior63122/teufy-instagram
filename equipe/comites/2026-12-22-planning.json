@@ -1,0 +1,226 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : Ce contenu est un dump technique de configuration interne et non une publication finalisée. Il ne contient aucun visuel (nb_images à zéro), aucune soirée répertoriée dans la fiche source, et la légende est une chaîne de code brut inexploitable pour notre audience. L'ensemble échoue totalement au test des 15 000 personnes et ne respecte aucune exigence de crédibilité éditoriale ou visuelle de Teufy.",
+  "le": "2026-12-22T11:35:54.990Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Ce contenu est un dump technique de configuration interne et non une publication finalisée. Il ne contient aucun visuel (nb_images à zéro), aucune soirée répertoriée dans la fiche source, et la légende est une chaîne de code brut inexploitable pour notre audience. L'ensemble échoue totalement au test des 15 000 personnes et ne respecte aucune exigence de crédibilité éditoriale ou visuelle de Teufy.",
+   "corrections": [
+    "Fournir les visuels réels conformes à la charte graphique Teufy (affiches officielles et photos de foule, formats carrousels ou vidéos).",
+    "Rattacher des soirées concrètes et vérifiées issues de nos fiches d'événements avec dates, lieux, artistes, styles et prix.",
+    "Rédiger une véritable légende éditoriale structurée et attractive pour le public 17-30 ans à la place de l'export JSON brut."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La rédaction en chef a refusé le post. De plus, les règles fondamentales du directeur sont bafouées : nb_images est à zéro, la liste des soirées est vide et la légende est un simple dump technique en JSON brut. Il est impossible de montrer le sujet en vrai avec des affiches officielles et ce contenu échoue lamentablement au test des 15 000 personnes, présentant un risque direct pour la crédibilité et l'engagement de Teufy.",
+   "corrections": [
+    "Intégrer les visuels requis (affiches officielles et charte crème et corail) avec nb_images supérieur à zéro.",
+    "Renseigner de véritables fiches de soirées vérifiées avec dates, lieux, programmation musicale et tarifs.",
+    "Rédiger un texte de légende clair et engageant pour le public cible, en supprimant intégralement les données informatiques brutes."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lou-ndiaye",
+    "nom": "Lou Ndiaye",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Le contenu est techniquement vide : zero image, aucune soiree renseignee et la legende n'est qu'un dump de code JSON interne totalement incomprehensible pour les utilisateurs.",
+     "Ce type de publication fantome detruit nos metriques : alors que notre portee stagne autour de 300 vues et que nos enregistrements sont proches de zero, publier un bug algorithmique va flinguer notre retention.",
+     "Le test des 15 000 jeunes est totalement bafoue : a cote d'applications propres comme Shotgun ou Dice, Teufy passerait pour un projet amateur sans contenu reel."
+    ],
+    "risque": "Detruire la credibilite de Teufy aupres de l'audience et subir un desengagement immediat qui penaliserait lourdement le compte dans l'algorithme Instagram.",
+    "amelioration": "Bloquer l'envoi, renseigner les vraies soirees issues de la base avec leurs affiches officielles, et rediger une legende lisible axee sur la valeur pour booster partages et enregistrements."
+   },
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "C'est un fichier de configuration technique interne et non un post : zero image, zero video, et une legende qui balance du code JSON brut.",
+     "Echec total au test des 15 000 personnes : si notre cible voit une absence d'affiches et du texte informatique, on perd toute credibilite face a Shotgun ou Dice.",
+     "La liste des soirees est completement vide, ce qui viole la regle de base Teufy qui impose d'ancrer le contenu sur des fiches reelles verifiees."
+    ],
+    "risque": "Afficher publiquement une erreur de developpement, ce qui detruirait notre image de marque et tuerait net l'engagement du compte.",
+    "amelioration": "Injecter de vraies soirees issues de la base et decliner ce planning en trois formats d'attaque : 1) une serie de stories interactives avec stickers debats pour trancher entre tekno et commercial, 2) un reel brut filme au telephone montrant l'avant/apres de ton week-end grace a l'agenda, 3) un carrousel DA creme et corail integrant les veritables affiches officielles des soirees a petits prix."
+   },
+   {
+    "id": "karim-santos",
+    "nom": "Karim Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Il n'y a aucun contenu visuel ni aucune soirée renseignée dans la fiche : nb_images est à zéro et la liste des soirées est totalement vide.",
+     "La légende n'est pas un texte rédigé mais un vulgaire dump de code JSON interne, illisible pour notre audience et indigne du niveau Shotgun ou Dice.",
+     "Le test des 15 000 jeunes est totalement bafoué : balancer une coquille vide avec du code brut détruit instantanément notre crédibilité."
+    ],
+    "risque": "Perte immédiate de crédibilité auprès de notre communauté et vague de désabonnements en publiant un bug technique visible de tous sur le feed.",
+    "amelioration": "Rejeter ce brouillon de configuration, charger les véritables fiches soirées avec leurs affiches officielles et rédiger une vraie légende qui met en valeur les prix et la programmation."
+   },
+   {
+    "id": "valentin-renard",
+    "nom": "Valentin Renard",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ne contient aucun visuel ni aucune soirée renseignée, ce qui échoue totalement au test des 15 000 personnes et donne une image amatrice indigne d'un agenda comme Shotgun ou Dice.",
+     "La légende injectée est un dump brut de données internes de planification au lieu d'un texte clair, utile et engageant pour le public azuréen.",
+     "En tant qu'organisateur, publier une coquille vide sans affiche officielle détruit la confiance du public et plombe l'engagement du compte sur le long terme."
+    ],
+    "risque": "Afficher publiquement un bug technique d'automatisation, détruisant la crédibilité de Teufy auprès des fêtards et des collectifs de la Côte d'Azur.",
+    "amelioration": "Bloquer la publication pour générer un véritable carrousel aux couleurs Teufy intégrant les vraies affiches des soirées programmées et une légende rédigée indiquant dates, lieux et tarifs exacts."
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste des soirees est completement vide et la legende n'est qu'un dump technique de code JSON brut, totalement inexploitable pour notre audience.",
+     "Ce projet viole la regle imperative du test des 15 000 personnes et de la DA Teufy : aucun visuel reel, zero image, zero video, ce qui ressemble a une erreur technique indigne d'un concurrent de Shotgun ou Dice.",
+     "Il n'y a aucune source a verifier sur les evenements, dates ou line-ups, rendant tout controle editorial impossible."
+    ],
+    "risque": "Afficher publiquement un bug de configuration technique a notre communaute, ce qui detruirait instantanement le serieux du media et ferait chuter la retention.",
+    "amelioration": "Injecter de veritables fiches soirees sourcees et transformer ce planning en un carrousel top 5 de la semaine avec les affiches officielles et une legende redigee."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 0.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post contient 0 image, aucune vidéo et la liste des soirées est vide, ce qui constitue une coquille technique vide impossible à diffuser sur Instagram.",
+     "La légende injecte une chaîne JSON brute de planification interne au lieu d'un texte exploitable, ce qui ruine immédiatement les métriques d'engagement et le taux de conversion.",
+     "Ce livrable échoue totalement au test des 15 000 jeunes en ne montrant aucun visuel réel, aucune affiche officielle ni aucune valeur ajoutée pour notre cible étudiante."
+    ],
+    "risque": "Perte d'abonnés immédiate et dégradation critique du signal algorithmique du compte due à un contenu perçu comme un bug technique.",
+    "amelioration": "Remplacer cette sortie brute par un carrousel visuel soigné sous forme de top ou classement hebdomadaire, intégrant les affiches réelles des soirées et une légende lisible avec prix et dates."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Zéro visuel au compteur (nb_images: 0) : impossible de valider la DA crème et corail, ni de vérifier la présence des affiches officielles et de la lumière requises pour donner envie de sortir.",
+     "La liste des soirées est totalement vide et la légende n'est qu'un dump de code JSON brut, sans aucune source, lieu, date ou artiste vérifiable.",
+     "Ce brouillon ne passe absolument pas le test des 15 000 jeunes : balancer du code sans image ni contenu décrédibilise l'appli face à des références comme Shotgun ou Dice."
+    ],
+    "risque": "Perdre instantanément la crédibilité de Teufy en publiant un post fantôme sans visuel ni information, ruinant la portée et le taux d'engagement du compte.",
+    "amelioration": "Injecter les fiches complètes des événements avec leurs sources, concevoir un carrousel visuel lumineux intégrant les vraies affiches et rédiger une légende claire valorisant les temps forts techno et tekno."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 0,
+    "verdict": "refuser",
+    "arguments": [
+     "Absence totale d'image ou de vidéo (nb_images à 0) : impossible d'alimenter la grille ni d'incarner l'univers visuel crème et corail sans le moindre support graphique.",
+     "La légende n'est qu'un export de données techniques brutes en JSON, sans texte éditorial ni mise en page adaptée aux standards de Meta for Creators.",
+     "Le post ne contient aucune soirée exploitable (liste vide), ce qui rend le contenu totalement nul en valeur ajoutée et échoue au test des 15 000 jeunes."
+    ],
+    "risque": "Projeter une image de bug technique amateur sur le feed, ruinant la crédibilité de l'application et provoquant des désabonnements massifs avec un taux d'engagement à zéro.",
+    "amelioration": "Créer un véritable carrousel liste aux teintes crème et corail intégrant les visuels et affiches officielles des soirées, accompagné d'un texte clair orienté conversion et partages."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lou-ndiaye",
+    "repond_a": "margaux-mendy",
+    "argument": "Je rejoins Margaux sur le désastre visuel, mais au-delà de la charte graphique, c'est notre portée et notre rétention qui vont s'effondrer si on publie ce fichier brut. Avec nos statistiques actuelles qui plafonnent autour de 300 impressions, diffuser un bug technique va flinguer le signal algorithmique du compte auprès de notre audience.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "florian-pereira",
+    "repond_a": "lou-ndiaye",
+    "argument": "Lou a parfaitement raison sur l'impact algorithmique. Ce contenu n'est même pas une publication finie mais une matrice interne de planification non compilée. Aucun jeune sur la Côte d'Azur ne va décoder un tableau JSON pour savoir où sortir ce week-end. C'est un refus immédiat.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "karim-santos",
+    "repond_a": "valentin-renard",
+    "argument": "Valentin souligne le manque d'affiches, mais pour moi l'anomalie absolue reste l'absence totale de soirées et de prix dans la fiche. La promesse de bons plans petits prix est impossible à tenir sans aucune donnée sourcée ni billetterie vérifiée. On ne peut rien vendre ici.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-renard",
+    "repond_a": "karim-santos",
+    "argument": "Karim pointe le fond du problème : il n'y a aucun événement vérifié derrière ces lignes techniques. Si un organisateur local voit son nom associé à un bug de configuration sans affiche ni programmation, notre crédibilité pro est anéantie face à Shotgun ou Dice. Le test des 15 000 jeunes échoue totalement.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-guerin",
+    "repond_a": "florian-pereira",
+    "argument": "Florian a vu juste : exposer des données brutes de back-office à notre cœur de cible 17-30 ans est impensable. Les fêtards veulent de la clarté immédiate, des noms d'artistes et des visuels qui donnent envie de faire la fête, pas un script de base de données.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "arthur-guerin",
+    "argument": "Arthur a raison sur l'expérience utilisateur. Si cette coquille vide part en ligne, nos commentaires vont se limiter à des railleries sur une publication accidentelle. Les partages et enregistrements seront à zéro et notre engagement va plonger.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a identifié le point de non-retour : zéro image, zéro vidéo, aucune présence de scène de nuit ni d'affiche officielle. Sans matière visuelle concrète, la grille perd tout son sens et l'ambiance des soirées azuréennes est inexistante.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "samy-garcia",
+    "argument": "Samy met le doigt sur l'évidence : la direction artistique crème et corail est absente car le post n'a aucun fichier média attaché. C'est une erreur technique d'automatisation qui ne respecte aucune consigne de notre grille. On bloque ce livrable.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "lou-ndiaye",
+    "florian-pereira",
+    "karim-santos",
+    "valentin-renard",
+    "arthur-guerin",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]

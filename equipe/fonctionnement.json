@@ -403,5 +403,53 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": "Non retenu. Proposer une réunion à 2h avant est irréaliste et contredit la règle des 6h d'avance. De plus, le workflow automatisé proposé est redondant avec celui d'Emma. Manque de vision globale et de compréhension des contraintes opérationnelles existantes."
+ },
+ {
+  "id": "fonct-samy-camara-2026-12-22",
+  "auteur": "samy-camara",
+  "nom": "Samy Camara",
+  "poste": "Ancien physio de club",
+  "sujet": "Retard de publication sur les créneaux du soir et blocage de validation",
+  "constat": "Le retard moyen est de 68 minutes sur l'ensemble et de 67 minutes sur 7 jours. Les créneaux de 18h00 à 20h00 subissent des dérives massives : 176 minutes de retard le 16 décembre, 162 minutes le 18 décembre et 71 minutes le 19 décembre, avec un échec complet le 15 décembre sans publication. À l'inverse, les programmations prévues à 17h00 tombent de manière stable entre 17h10 et 17h11 avec seulement 10 à 11 minutes d'écart.",
+  "proposition": "Fixer systématiquement l'heure cible de publication à 17h00 Paris pour s'aligner sur le passage effectif du robot de 16h10-16h11 UTC, et imposer la clôture des approbations du comité au plus tard à 11h00 Paris pour respecter la règle des 6 heures d'avance.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu en priorité. Proposition très prudente et concrète : cibler 17h00 capitalise sur le créneau qui fonctionne réellement et fixer la validation à 11h00 sécurise mon contrôle final sans stress. Cela garantit qu'on touche nos 15 000 jeunes à l'heure de pointe sans risquer un nouveau jour blanc."
+ },
+ {
+  "id": "fonct-axel-camara-2026-12-22",
+  "auteur": "axel-camara",
+  "nom": "Axel Camara",
+  "poste": "Analyste performance",
+  "sujet": "Retards chroniques de publication et dépendance aux passages du robot",
+  "constat": "Le retard moyen atteint 68 minutes sur l'ensemble des publications (67 minutes sur les 7 derniers jours), avec des dérives de 176 minutes le 16 décembre et 162 minutes le 18 décembre, ainsi qu'un jour sans aucune publication le 15 décembre.",
+  "proposition": "Anticiper l'approbation du comité pour qu'elle soit validée au moins 6 heures avant l'heure cible et caler les déclenchements du robot avec une marge de sécurité supérieure aux 35 minutes de préparation maximale avant les heures de pointe de 17h00 et 19h00 pour absorber les décalages de GitHub.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu dans l'immédiat car trop flou. L'analyse des risques est bonne et intégrer les 35 minutes de marge est indispensable, mais la solution reste un vœu pieux sans heure fixe d'atterrissage ni mécanisme précis pour contrer les sauts de GitHub."
+ },
+ {
+  "id": "fonct-lucas-arnaud-2026-12-22",
+  "auteur": "lucas-arnaud",
+  "nom": "Lucas Arnaud",
+  "poste": "Chef de pôle rédaction",
+  "sujet": "Retards massifs sur les heures réelles de publication",
+  "constat": "Le retard moyen est de 68 minutes au global et de 67 minutes sur les 7 derniers jours. On a des dérives inacceptables comme 176 minutes de retard le 16 décembre (prévu 17h00, sorti à 19h55), 162 minutes le 18 décembre (prévu 19h00, sorti à 21h41) et 71 minutes le 19 décembre, en plus d'un jour blanc complet le 15 décembre. Les passages GitHub sautent des créneaux et la règle exige que le comité valide avant l'heure prévue.",
+  "proposition": "Verrouiller les validations du comité 6 heures avant sans dérogation pour absorber le délai de préparation de 35 minutes, et déclencher manuellement le robot dès que l'approbation est actée au lieu d'attendre les passages erratiques du cron GitHub.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Le verrou des 6 heures est sain, mais imposer un déclenchement manuel est une fausse bonne idée trop risquée. Si la vigie ou un membre est en réunion ou indisponible, on aggrave le retard ou on rate la publication du jour. Le process doit tourner sans dépendre d'une action humaine de dernière minute."
+ },
+ {
+  "id": "fonct-bilal-haddouche-2026-12-22",
+  "auteur": "bilal-haddouche",
+  "nom": "Bilal Haddouche",
+  "poste": "Développeur sources",
+  "sujet": "Retard récurrent de publication lié aux passages instables du robot",
+  "constat": "Le retard moyen de publication est de 68 minutes (67 minutes sur les 7 derniers jours), avec des pointes à 176 minutes le 16/12 et 162 minutes le 18/12. Le cron théorique 7 9-22 * * * subit de gros sauts sur GitHub Actions, comme le 16/12 où seulement 10 passages ont eu lieu avec aucun passage entre 04:23 et 15:57 UTC, entraînant des publications bien après l'heure prévue.",
+  "proposition": "Rapprocher la fréquence des passages du robot aux heures clés de publication ou forcer un déclenchement immédiat dès que le comité a validé le post et que la durée de préparation de 35 minutes maximum est écoulée, afin de ne plus subir la latence du cron GitHub.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu en complément technique. Forcer un déclenchement automatisé ou resserrer les crons aux heures charnières traite la racine du problème GitHub. Automatiser la sécurité technique nous évite de subir des décalages imprévisibles de deux heures qui décrédibilisent l'image pro de Teufy."
  }
 ]
