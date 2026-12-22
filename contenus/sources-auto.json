@@ -1255,9 +1255,9 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
-   "soirees": 12,
-   "raison": "12 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 1,
+   "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
     "https://nouvelle-vague.com/evenements",
     "https://nouvelle-vague.com/evenements/",
@@ -1266,32 +1266,12 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "ÉTIENNE DAHO",
-     "debut": "2027-01-05T19:00:00.000Z",
-     "lieu": "Anthéa, Antibes"
-    },
-    {
-     "nom": "LUZ CASAL",
-     "debut": "2027-01-09T19:30:00.000Z",
-     "lieu": "Grand Auditorium – Palais des Festivals, Cannes"
-    },
-    {
-     "nom": "FLAVIA COELHO",
-     "debut": "2027-01-10T18:00:00.000Z",
-     "lieu": "Anthéa, Antibes"
-    },
-    {
      "nom": "Thursday Live Sessions : THE SPITTERS",
      "debut": "2027-01-14T17:30:00.000Z",
      "lieu": "Grimaldi Forum, Monaco"
-    },
-    {
-     "nom": "« De Prague aux Balkans »",
-     "debut": "2027-01-15T19:00:00.000Z",
-     "lieu": "Centre Culturel la Providence, Nice"
     }
    ],
-   "soirees_publiees": 12,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-11"
   },
   {
@@ -2863,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-22T07:17:57.869Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2917,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-22T07:17:57.869Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4171,7 +4151,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-19T07:14:41.907Z",
+   "teste_le": "2026-12-22T07:17:57.869Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4539,9 +4519,9 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
-   "soirees": 16,
-   "raison": "16 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 6,
+   "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
     "https://www.le-mensuel.com/agenda/",
     "https://www.le-mensuel.com/agenda/nice/"
@@ -4549,32 +4529,32 @@
    "statut": "active",
    "exemples": [
     {
-     "nom": "Stéphane Battini et Léa Casanova dans \"Mon mari est enceint (e)\"",
-     "debut": "2026-12-31T17:00:00.000Z",
+     "nom": "Vincent Niclo",
+     "debut": "2027-02-13T19:30:00.000Z",
      "lieu": "Hyères, Hyères"
     },
     {
-     "nom": "Compagnie Grand Tigre \"M.O.L.I.È.R.E\"",
-     "debut": "2027-01-15T19:30:00.000Z",
-     "lieu": "Hyères, Hyères"
+     "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+     "debut": "2027-01-31T17:00:00.000Z",
+     "lieu": "Nice, Nice"
     },
     {
-     "nom": "Charlène Broucxau et Terry Cometti dans \"Mon colocataire est une garce\"",
-     "debut": "2027-01-15T19:30:00.000Z",
-     "lieu": "Hyères, Hyères"
+     "nom": "★ Palais Nikaia : Keen'V \"À nos 20 ans\"",
+     "debut": "2027-02-14T16:00:00.000Z",
+     "lieu": "Nice, Nice"
     },
     {
-     "nom": "Pv Nova \"Presque vrai\"",
-     "debut": "2027-01-21T19:30:00.000Z",
-     "lieu": "Hyères, Hyères"
+     "nom": "★ Palais Nikaia : The Australian Pink Floyd Show",
+     "debut": "2027-03-07T18:00:00.000Z",
+     "lieu": "Nice, Nice"
     },
     {
-     "nom": "Isabelle Aubret \"On n’empêche pas un oiseau de chanter\"",
-     "debut": "2027-01-31T16:00:00.000Z",
-     "lieu": "Hyères, Hyères"
+     "nom": "★ Palais Nikaia : \"K-Pop Forever ! \"",
+     "debut": "2027-03-16T18:30:00.000Z",
+     "lieu": "Nice, Nice"
     }
    ],
-   "soirees_publiees": 6,
+   "soirees_publiees": 1,
    "activee_le": "2026-12-20"
   },
   {
@@ -5407,6 +5387,386 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.allianz-riviera.fr/fr/billetterie/gims",
+   "nom": "Allianz Riviera",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.allianz-riviera.fr/fr/billetterie/gims",
+    "https://www.allianz-riviera.fr/fr/billetterie",
+    "https://www.allianz-riviera.fr/fr/entreprises/programmation/gims-offres-vip"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://grassemat.info?e-page-62c7857=832",
+   "nom": "Grasse Mat’ – Page 832 – L’information positive du pays de Grasse historique",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://grassemat.info?e-page-62c7857=832",
+    "https://grassemat.info/agenda/",
+    "https://grassemat.info/evenements/2021-05-14/jardins-familiaux/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "http://www.tcgroupsas.com.co",
+   "nom": "Casino de Montecarlo | Casino Suba",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "http://www.tcgroupsas.com.co"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://stop-solitude.fr/sorties/grasse/don-du-sang-palais-des-congres-salle-des-galas-grasse-2026-12-16-f45afd22",
+   "nom": "Don du sang — Palais des Congrès, Salle… : mercredi 16 décembre 2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://stop-solitude.fr/sorties/grasse/don-du-sang-palais-des-congres-salle-des-galas-grasse-2026-12-16-f45afd22"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.sophianet.com/agenda",
+   "nom": "Agenda | Sophianet",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.sophianet.com/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+   "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T20:00:00.000Z",
+     "lieu": "Nightcore music, Nice"
+    },
+    {
+     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
+     "debut": "2026-12-26T22:55:00.000Z",
+     "lieu": "OMA, Nice"
+    },
+    {
+     "nom": "MANSORY MUZIK - Tech-House / Techno",
+     "debut": "2026-12-27T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
+     "debut": "2026-12-31T18:00:00.000Z",
+     "lieu": "AZTEK OFC, Mandelieu-la-Napoule"
+    },
+    {
+     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
+     "debut": "2026-12-31T21:00:00.000Z",
+     "lieu": "Les Nuits Insolentes, Nice"
+    }
+   ],
+   "soirees_publiees": 8,
+   "activee_le": "2026-12-22"
+  },
+  {
+   "url": "https://stop-solitude.fr/sorties/grasse/rencontre-entre-les-etablissements-scolaires-entreprises-2026-12-01-ece75a09",
+   "nom": "Rencontre entre les établissements… : mardi 1er décembre 2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (HTTP 404)",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://actu.fr/meteo/provence-alpes-cote-d-azur/grasse_06069",
+   "nom": "Météo Grasse (06130) - Prévisions du Mercredi 16 Décembre 2026 | actu.fr",
+   "type": "recherche-web",
+   "requete": "agenda soirées Grasse décembre 2026",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://actu.fr/meteo/provence-alpes-cote-d-azur/grasse_06069"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/grasse/dj",
+   "nom": "DJ Grasse (06130, Alpes-Maritimes): Animation DJ Événements Grasse",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/grasse/dj"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.1001salles.com/dj-animation-musicale-3-grasse-v.html",
+   "nom": "DJ et Groupes de musique à Grasse (06130) - 1001 Salles PRO",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.1001salles.com/dj-animation-musicale-3-grasse-v.html"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.livetonight.fr/groupe-musique-dj/grasse",
+   "nom": "Groupes de musique & DJs Grasse (06130, Alpes-Maritimes)",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.livetonight.fr/groupe-musique-dj/grasse"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.ici.fr/evenements/les-flaneries-nocturnes-de-grasse-2025-le-marche-d-ete-qui-sent-bon-la-provence-7576662",
+   "nom": "Les Flâneries Nocturnes de Grasse 2025 : le marché d’été qui sent bon la Provenc",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.ici.fr/evenements/les-flaneries-nocturnes-de-grasse-2025-le-marche-d-ete-qui-sent-bon-la-provence-7576662",
+    "https://www.ici.fr/evenements/que-faire-a-nice-antibes-mougins-entre-autres-du-21-au-28-decembre-2026-7083892",
+    "https://www.ici.fr/evenements/decouvrez-le-top-10-des-produits-made-in-cote-d-azur-a-gagner-sur-ici-azur-3300270"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.hotel-delcloy-capferrat.com/grasse/ou-sortir-grasse",
+   "nom": "Où sortir à Grasse ? Le guide des bars, pubs, événements…",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://www.hotel-delcloy-capferrat.com/grasse/ou-sortir-grasse",
+    "https://www.hotel-delcloy-capferrat.com/evenements/",
+    "https://www.hotel-delcloy-capferrat.com/evenements/demande-de-devis/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://yesicannes.com/fr/grasse-rues-en-musee-ciel-ouvert-pour-jean-luc-desset-141947",
+   "nom": "Grasse : les Rues en Musée à Ciel Ouvert Pour Jean-Luc Desset -",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://yesicannes.com/fr/grasse-rues-en-musee-ciel-ouvert-pour-jean-luc-desset-141947"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://tribuca.net/que-faire-ce-week-end-du-28-au-30-aout-sur-la-cote-dazur",
+   "nom": "Que faire ce week-end du 28 au 30 août sur la Côte d'Azur ? - Tribuca.net",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://tribuca.net/que-faire-ce-week-end-du-28-au-30-aout-sur-la-cote-dazur",
+    "https://tribuca.net/wp-json/tribe/events/v1/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.paysdegrassetourisme.fr/wp-content/uploads/2025/04/Dossier-de-Presse-Programmation-ete-2025.pdf",
+   "nom": "https://www.paysdegrassetourisme.fr/wp-content/uploads/2025/04/Dossier-de-Presse",
+   "type": "recherche-web",
+   "requete": "programmation club Grasse DJ",
+   "trouvee_le": "2026-12-22",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-22T07:17:57.869Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.paysdegrassetourisme.fr/wp-content/uploads/2025/04/Dossier-de-Presse-Programmation-ete-2025.pdf"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -5616,14 +5976,23 @@
    "rejetees": 8,
    "a_retester": 5,
    "soirees_en_plus": 30
+  },
+  {
+   "le": "2026-12-22T07:17:57.869Z",
+   "testes": 21,
+   "nouvelles": 16,
+   "activees": 1,
+   "rejetees": 15,
+   "a_retester": 1,
+   "soirees_en_plus": 17
   }
  ],
- "tour": 244,
+ "tour": 260,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-21T13:05:51.770Z",
+ "maj": "2026-12-22T07:17:57.869Z",
  "resume": {
-  "actives": 4,
-  "rejetees": 232,
+  "actives": 5,
+  "rejetees": 247,
   "a_retester": 8,
   "candidats_restants": 0,
   "ingenieurs": [

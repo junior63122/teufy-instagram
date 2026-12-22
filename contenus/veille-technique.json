@@ -1,5 +1,5 @@
 {
- "le": "2026-12-21T13:00:45.369Z",
+ "le": "2026-12-22T07:12:41.783Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,12 +154,12 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 25,
+   "soirees": 27,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
@@ -169,27 +169,27 @@
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 15,
+   "soirees": 16,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 8,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,43 +246,42 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-21T09:14:32.252Z",
-  "lus": 41,
+  "maj": "2026-12-21T21:18:27.760Z",
+  "lus": 38,
   "avec_soirees": 1,
-  "total": 52
+  "total": 49
  },
  "donnees": {
-  "semaine": 36,
-  "sans_heure": 4,
-  "sans_prix": 10,
-  "sans_affiche": 10,
+  "semaine": 35,
+  "sans_heure": 5,
+  "sans_prix": 12,
+  "sans_affiche": 8,
   "sans_billetterie": 3,
   "par_ville": {
-   "La Garde": 3,
    "Cannes": 2,
-   "Nice": 15,
+   "Antibes": 2,
+   "Nice": 16,
+   "La Garde": 3,
    "Juan-les-Pins": 1,
    "Monaco": 2,
    "Bandol": 1,
    "Beaulieu-sur-Mer": 1,
    "Roquebrune-sur-Argens": 1,
-   "Saint-Étienne-de-Tinée": 2,
+   "Saint-Étienne-de-Tinée": 1,
    "Toulon": 3,
    "La Seyne-sur-Mer": 1,
-   "Fréjus": 1,
-   "Fréjus-Plage": 1,
-   "Antibes": 2
+   "Fréjus": 1
   }
  },
  "images": {
-  "total": 119,
-  "sans_image": 34,
-  "dans_7_jours": 3
+  "total": 103,
+  "sans_image": 24,
+  "dans_7_jours": 5
  },
  "sites_lieux": {
-  "verifies": 274,
-  "morts": 24,
-  "ajoutes": 2
+  "verifies": 272,
+  "morts": 22,
+  "ajoutes": 0
  },
  "alertes": [
   {
@@ -291,30 +290,26 @@
   },
   {
    "sujet": "Soirées",
-   "detail": "seulement 36 soirée(s) dans les 7 prochains jours : sources à renforcer."
+   "detail": "seulement 35 soirée(s) dans les 7 prochains jours : sources à renforcer."
   },
   {
    "sujet": "Images",
-   "detail": "3 soirée(s) des 7 prochains jours sans affiche ni photo : Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21) ; Astaa (Les Incompris, 2026-12-26) ; Merry Switch'mas - Devine La Line Up (Switch Club, 2026-12-26)"
-  },
-  {
-   "sujet": "Lieux",
-   "detail": "2 site(s) de lieu mort(s) ajouté(s) à liens-morts.json : https://www.montecarlosbm.com/fr/bar-monaco/le-blue-gin, https://www.montecarlosbm.com/fr/bar-monaco/la-rascasse, https://www.nikkibeach.com/sttropez/, https://shapkobar.fr/, https://le-truc-de-nice.business.site/, https://www.lattraitmousse.com/, https://cave-les-vendanges.business.site/, http://www.brooklyn83.fr, https://monaco.trinitybar.com/en/irish-bar, https://vikings-bar.com/, https://monaco.trinitybar.com/en/cocktail-club, https://lomegaclub.business.site/, https://bedonuts-antibes.com/, https://barathym.net, https://mixparty.fr, https://www.mixparty.fr, https://youtube.com/@djmvoffici"
+   "detail": "5 soirée(s) des 7 prochains jours sans affiche ni photo : Santa's House Party — Sud'Spicious X Glass Club (Glass Club Cannes, 2026-12-21) ; After Christmas Party – Barracuda Cannes (9 Rue du Batéguier, 2026-12-26) ; After Christmas Party – Trafalbar Nice (3 Rue Barillerie, 2026-12-26) ; Astaa (Les Incompris, 2026-12-26) ; Merry Switch'mas - Devine La Line Up (Switch Club, 2026-12-26)"
   },
   {
    "sujet": "Relecture",
-   "detail": "4 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Vadrouille : le marché Forville part en vadrouille (2026-12-19) ; La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez (2026-12-31) ; NEW YEAR'S EVE 2026 (2026-12-31) ; NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01)"
+   "detail": "4 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez (2026-12-31) ; NEW YEAR'S EVE 2026 (2026-12-31) ; NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-21T13:05:51.770Z",
+  "maj": "2026-12-22T07:17:57.869Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
     "nom": "nouvelle-vague.com",
     "type": "billetterie-citee",
-    "soirees": 12,
-    "soirees_publiees": 12,
+    "soirees": 1,
+    "soirees_publiees": 1,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -337,12 +332,20 @@
     "url": "https://www.le-mensuel.com/agenda/hyeres",
     "nom": "Agenda Hyères : sorties, concerts, spectacles et événements | Le Mensuel",
     "type": "recherche-web",
-    "soirees": 16,
-    "soirees_publiees": 6,
+    "soirees": 6,
+    "soirees_publiees": 1,
     "trouvee_par": "Hugo Mercadier"
+   },
+   {
+    "url": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
+    "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
+    "type": "recherche-web",
+    "soirees": 8,
+    "soirees_publiees": 8,
+    "trouvee_par": "Kylian Brémond"
    }
   ],
-  "rejetees": 232,
+  "rejetees": 247,
   "a_retester": 8,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -354,36 +357,35 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-21T13:05:51.770Z",
-   "testes": 17,
-   "nouvelles": 9,
-   "activees": 0,
-   "rejetees": 8,
-   "a_retester": 5,
-   "soirees_en_plus": 30
+   "le": "2026-12-22T07:17:57.869Z",
+   "testes": 21,
+   "nouvelles": 16,
+   "activees": 1,
+   "rejetees": 15,
+   "a_retester": 1,
+   "soirees_en_plus": 17
   }
  },
  "relecture": {
-  "maj": "2026-12-21T13:07:01.550Z",
-  "soirees_a_venir": 109,
-  "relues_ce_passage": 33,
+  "maj": "2026-12-22T07:18:55.149Z",
+  "soirees_a_venir": 108,
+  "relues_ce_passage": 13,
   "soirees": {
-   "source_illisible": 120,
-   "confirmee": 27,
-   "corrigee": 1,
-   "non_confirmee": 3,
-   "contredite": 3
+   "source_illisible": 101,
+   "confirmee": 22,
+   "contredite": 4,
+   "non_confirmee": 2
   },
   "actus": {
-   "source_illisible": 74,
+   "source_illisible": 75,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "billetterie": 38,
-   "affiche": 31,
-   "prix": 38,
-   "heure": 10
+   "billetterie": 39,
+   "prix": 39,
+   "heure": 12,
+   "affiche": 33
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -392,17 +394,6 @@
    "Yanis Boudjema"
   ],
   "contradictions": [
-   {
-    "nom": "La Grande Vadrouille : le marché Forville part en vadrouille",
-    "jour": "2026-12-19",
-    "statut": "corrigee",
-    "details": {
-     "styles_absents": [
-      "DJ set"
-     ]
-    },
-    "par": "Yanis Boudjema (Relecteur)"
-   },
    {
     "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
     "jour": "2026-12-31",
@@ -446,25 +437,21 @@
      }
     },
     "par": "Mélissa Ferrand (Relectrice)"
+   },
+   {
+    "nom": "NEW YEAR FAST PASS HIGH CLUB",
+    "jour": "2026-12-31",
+    "statut": "contredite",
+    "details": {
+     "date": {
+      "notre": "2026-12-31",
+      "source": "2024-03-28"
+     }
+    },
+    "par": "Mélissa Ferrand (Relectrice)"
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "Soirée Pull Moche de Noël – DJ TAMS",
-    "jour": "2026-12-21",
-    "lieu": "Calypso Fréjus, Fréjus",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
-    "jour": "2026-12-21",
-    "lieu": "Glass Club Cannes, Cannes",
-    "manque": [
-     "affiche"
-    ]
-   },
    {
     "nom": "Trafalbar Techno Session",
     "jour": "2026-12-23",
@@ -483,20 +470,22 @@
     ]
    },
    {
-    "nom": "Pandaprès",
+    "nom": "Naya Cannes Christmas Party",
     "jour": "2026-12-24",
-    "lieu": "Nice, Nice",
+    "lieu": "Naya Club Cannes, Cannes",
     "manque": [
      "heure",
+     "prix",
      "affiche",
      "billetterie"
     ]
    },
    {
-    "nom": "Brunch festif",
-    "jour": "2026-12-25",
-    "lieu": "Mama Claus, Nice",
+    "nom": "Pandaprès",
+    "jour": "2026-12-24",
+    "lieu": "Nice, Nice",
     "manque": [
+     "heure",
      "affiche",
      "billetterie"
     ]
@@ -570,6 +559,7 @@
     "jour": "2026-12-26",
     "lieu": "9 Rue du Batéguier, Cannes",
     "manque": [
+     "affiche",
      "billetterie"
     ]
    },
@@ -661,6 +651,15 @@
     ]
    },
    {
+    "nom": "Brunch festif",
+    "jour": "2026-12-27",
+    "lieu": "Mama Claus, Nice",
+    "manque": [
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "Le Bal Féérique de Noël (Le Bal des Fous)",
     "jour": "2026-12-27",
     "lieu": "Palais des Festivals (Salon des Ambassadeurs), Cannes",
@@ -689,11 +688,12 @@
     ]
    },
    {
-    "nom": "Stéphane Battini et Léa Casanova dans \"Mon mari est enceint (e)\"",
+    "nom": "Réveillon du Nouvel An",
     "jour": "2026-12-31",
-    "lieu": "Hyères, Hyères",
+    "lieu": "Magnolia Café, Nice",
     "manque": [
-     "prix"
+     "prix",
+     "billetterie"
     ]
    },
    {
@@ -710,15 +710,6 @@
     "lieu": "Place du Casino & Casino de Monte-Carlo, Monaco",
     "manque": [
      "prix"
-    ]
-   },
-   {
-    "nom": "Réveillon du Nouvel An",
-    "jour": "2026-12-31",
-    "lieu": "Magnolia Café, Nice",
-    "manque": [
-     "prix",
-     "billetterie"
     ]
    },
    {
@@ -781,6 +772,14 @@
     ]
    },
    {
+    "nom": "New Year's Eve : Prohibition Edition",
+    "jour": "2026-12-31",
+    "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
     "nom": "Fābŭla",
     "jour": "2026-12-31",
     "lieu": "Fort Napoléon, La Seyne-sur-Mer",
@@ -796,6 +795,14 @@
     "manque": [
      "prix",
      "affiche"
+    ]
+   },
+   {
+    "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
+    "jour": "2026-12-31",
+    "lieu": "Amazónico Monte-Carlo, Monaco",
+    "manque": [
+     "prix"
     ]
    }
   ]
