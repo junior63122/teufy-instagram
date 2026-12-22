@@ -14645,5 +14645,53 @@
    "shatta",
    "paradise"
   ]
+ },
+ "v2|f172aada1018": {
+  "ok": true,
+  "le": "2026-12-22T18:20:46.439Z",
+  "nom": "Mansory Muzik - Tech-House / Techno",
+  "lu": {
+   "titre": "MANSORY MUZIK",
+   "dates": [
+    "2026-12-27"
+   ],
+   "artistes": [
+    "MANSORY MUZIK"
+   ],
+   "lieu": "L'ANTRE_TECHNO"
+  },
+  "commun": [
+   "mansory",
+   "muzik"
+  ]
+ },
+ "v2|4ec2a2691723": {
+  "ok": true,
+  "le": "2026-12-22T18:20:49.359Z",
+  "nom": "E.N.S.E.M.B.L.E.",
+  "lu": {
+   "titre": "ART HUMAIN EN LIVE",
+   "dates": [
+    "2026-12-27"
+   ],
+   "artistes": [
+    "E.N.S.E.M.B.L.E"
+   ],
+   "lieu": "FORT NAPOLEON"
+  },
+  "commun": []
+ },
+ "v2|c4333ac07196": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-22T18:20:59.035Z",
+  "nom": "New Year's Eve Party au Blue Gin",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
  }
 }
