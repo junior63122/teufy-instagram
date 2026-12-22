@@ -3276,13 +3276,15 @@
       "address": "",
       "url": "https://www.highclub.fr/events/",
       "image": "https://www.highclub.fr/wp-content/uploads/2022/08/193A6968-192B-40EE-9DF0-53122D721470.jpg",
-      "price": null,
+      "price": 0,
       "tags": [
         "Généraliste",
         "Hip-Hop",
         "House",
         "Reggaeton",
-        "Shatta"
+        "Shatta",
+        "electro",
+        "techno"
       ],
       "description": "Le plus grand complexe de nuit nicois t'accueille pour sa grande Christmas Party sur la Prom'. Les DJs residents prennent les platines des deux salles pour mixer sons clubbing, hip-hop, reggaeton et shatta. Les portes ouvrent a 23h59 pour une nuit festive jusqu'au petit matin. N'oublie pas ta carte d'identite a l'entree car l'acces est reserve aux majeurs.",
       "public_cible": 0.9,
@@ -3295,7 +3297,17 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.highclub.fr/events/",
-      "lien_verifie": "https://www.highclub.fr/events/"
+      "lien_verifie": "https://www.highclub.fr/events/",
+      "via_veille": true,
+      "age_min": 18,
+      "offres": [],
+      "sources_sites": [
+        "highclub.fr",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966321142_18119468222607553_3765247348939772486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d5noHkpXawcQ7kNvwEoO9lq&_nc_oc=Adrm1bjyYxAELIkSHjwJUiAm72EXeri57lUnsZMBIykAb7cFgmJDu-9LwVStTxifaUc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y3tikOEAnaUQR0KmK8829Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUyrVOu_mljTjonwAPw7XEUz-KyEMgGaehVCAfqgIZGEw&oe=6B308F86"
+      ]
     },
     {
       "source": "web",
@@ -8985,6 +8997,56 @@
       "accroche": "Absolem ouvre le concert de JeanJass le 27 février 2027 à Nice.",
       "instagram": [
         "pandaevents06"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Spectacle des Chevaliers du Fiel",
+      "start": "2027-03-28T19:00:00.000Z",
+      "venue": "Palais Nikaïa",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhPXMP8jv3l/",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968997746_18456464614131431_1919025706858941202_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2QzwXFri7rUQ7kNvwH5EjuK&_nc_oc=AdpgofHF_dWS-PUM01-KynCuTPNuMzAI5SSG4t928EMqzvYb6-GbZJ4Swsu9eRoOBvY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YaiM-oqvLz2_80Ld11trFA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUZSm5KTGkIjUqJz7UXfW9niAGJ8AJA-mRiFOKknqfsfw&oe=6B306AA8",
+      "price": null,
+      "tags": [
+        "rock",
+        "spectacle"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Spectacle des Chevaliers du Fiel le 28 mars 2027 au Palais Nikaïa",
+      "instagram": [
+        "palaisnikaia"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Laurent Barat – S’enchaîne",
+      "start": "2027-01-17T19:00:00.000Z",
+      "venue": "Le Dix‑Huit",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.le-dix-huit.com/billetterie",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/964551550_122132127897335208_5307670806592488611_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=swWXPszh0v0Q7kNvwHvShMJ&_nc_oc=AdqUAUHc-f9ElEHCreZ2b4CK2daKPUpJtmIrOjifo-lmVsaFopFdY30ZxTTdDhTOh2A&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=HR7uiBqDEFO7hYe1n0ewaw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXhFWKznY6flMYgPhDMYSbd3TetKNOgbrpbk-BHMfT4EQ&oe=6B309D4B",
+      "price": null,
+      "tags": [
+        "humour",
+        "stand‑up"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Laurent Barat, « S’enchaîne », 17 janvier 2027, Le Dix‑Huit, Nice",
+      "instagram": [
+        "ledixhuit_nice"
       ],
       "styles_web": true
     }
