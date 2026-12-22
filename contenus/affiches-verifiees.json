@@ -14693,5 +14693,94 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|925d7e51a334": {
+  "ok": false,
+  "le": "2026-12-22T20:19:42.351Z",
+  "nom": "Arrava Winter Opening",
+  "lu": {
+   "titre": "ARPALIA",
+   "dates": [
+    "2026-12-27"
+   ],
+   "artistes": [
+    "ZERMATI",
+    "BEBIANO"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|c95a6ae15b32": {
+  "ok": true,
+  "le": "2026-12-22T20:19:43.697Z",
+  "nom": "Rewind - Old School Night",
+  "lu": {
+   "titre": "REWIND 90/2000",
+   "dates": [
+    "2026-12-27"
+   ],
+   "artistes": [
+    "DJ SHAYLAN",
+    "NICOPAC"
+   ],
+   "lieu": "TWENTY ONE LOUNGE"
+  },
+  "commun": [
+   "rewind"
+  ]
+ },
+ "v2|c97eca62673f": {
+  "ok": false,
+  "le": "2026-12-22T20:19:51.619Z",
+  "nom": "Réveillon de la Saint Sylvestre",
+  "lu": {
+   "titre": "NEW YEAR 2027",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|cb29c865bb67": {
+  "ok": true,
+  "le": "2026-12-22T20:20:11.236Z",
+  "nom": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
+  "lu": {
+   "titre": "JUM",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|d155cbc87c25": {
+  "ok": true,
+  "le": "2026-12-22T20:20:30.829Z",
+  "nom": "F#CKING NEW YEAR (WAZA SOUND x BPM MARS)",
+  "lu": {
+   "titre": "WAZA SOUND X BPM MARS XXL F#CKING NEW YEAR",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "IND",
+    "FOUSSY",
+    "CAIKA",
+    "ASHKA",
+    "LAKAVE",
+    "SERGASTEK"
+   ],
+   "lieu": "LE CIRQUE"
+  },
+  "commun": [
+   "waza",
+   "sound",
+   "mars",
+   "cking",
+   "year"
+  ]
  }
 }
