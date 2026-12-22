@@ -1,5 +1,60 @@
 # Journal des revues de croissance
 
+## Revue du 22/12/2026 (mardi, tâche programmée)
+Sources : apprentissage.json (mesures du 21 et du 22/12), historique.json, passages du robot Instagram (GitHub, 20-22/12), equipe/
+(réunion du 21/12, site.json, fonctionnement.json, propositions), tendances-auto.json (relevé du 21/12).
+
+**En bref** : un post chaque jour depuis le 15/12, mais la portée par post ne bouge pas (230 à 326 comptes). Le réel du samedi
+reste le meilleur (699). Le test des vraies photos est négatif : elles n'ont pas fait remonter la portée. Les abonnés baissent toujours.
+
+| Post (heure de Paris) | Comptes touchés | Partages | Enregistrements | Abonnés gagnés |
+|---|---|---|---|---|
+| Liste commerciale 16/12, 19 h 55 | 306 | 2 | 3 | 0 |
+| Petits prix 17/12, 20 h 27 | 230 | 0 | 0 | 2 |
+| Bal féerique de Noël (post prêt) 18/12, 21 h 41 | 280 | 2 | 1 | 0 |
+| Liste du 31 décembre 19/12, 17 h 10 | 306 | 0 | 0 | 0 |
+| Réel du samedi 19/12, 19 h 10 | **699** | 2 | 2 | - |
+| Techno du 31/12 au 16/01, 20/12, 17 h 10 | 326 | 1 | 0 | 0 |
+| 10 € max l'entrée, 21/12, 17 h 11 | pas encore mesuré | | | |
+
+- **Abonnés** : 14 372 (18/12) → 14 356 (22/12), soit −16 en 4 jours (−4 par jour, contre −2,4 la semaine d'avant). Sur la semaine
+  du 15/12 : −24. Un post par jour n'a pas freiné la baisse.
+- **Heure** : depuis le 19/12, les posts du jour sortent à l'heure (17 h 10 pour 17 h). Les retards du 16 au 18/12 (28 à 176 min)
+  viennent des refus du comité et de pannes réparées depuis.
+- **Vraies photos (bilan prévu le 22/12)** : depuis le 08/12, les carrousels et, depuis le 17/12, toutes les couvertures sont en vraies
+  photos. Portée : 230 à 326 comptes par post, contre 158 à 340 avec les photos générées (24/11-07/12). Aucun gain mesurable. La
+  photo n'est pas ce qui freine la portée ; on les garde quand même, pour la DA voulue par le directeur (17/12).
+- **Ce qui marche encore** : les vraies vidéos de soirée (réels du samedi : 1 251, 703, 699) et la liste techno du mois du 04/12 (1 366).
+  Les listes quotidiennes restent à environ 300 comptes.
+
+**Concurrents** (relevé du 21/12, 40 comptes lus) : carrousels toujours en tête (score 25 contre 10 aux réels et 16 aux images). Les
+clubs locaux (Down Town, Up Town) font leurs meilleurs scores avec l'affiche de LEUR grosse date et des réels drôles à visage connu ;
+Time Out et les comptes de New York font des listes « New Year's Eve » très détaillées. Rien de neuf à copier sans inventer.
+
+**Mesures prises** :
+1. Le comité (personnages simulés) recevait des données fausses ou incomplètes. Il disait « seulement deux passages du robot le
+   21/12 » alors qu'il y en a eu 16, et « accueil sans affiches » alors qu'il en montre 92. Corrigé : il reçoit le nombre de passages
+   par jour, le jour en cours marqué incomplet, le retard des 7 derniers jours (`contexteFonctionnement`) et les images réellement
+   affichées sur chaque page (`contexteSite`, `visuels`). Testé (`tests/veille-2112.test.mjs`).
+2. Points retenus le 21/12, tous notés « fait_le » avec leur motif :
+   - certificat : déjà renouvelé automatiquement par GitHub Pages ;
+   - affiches en tête de l'accueil, et affiche pour chaque soirée : déjà en place ;
+   - comité réuni 12 h avant : refusé, contraire à la règle du directeur (6 h) ;
+   - avance de 45 min : inutile, les posts sortent à l'heure.
+3. Planning gardé : jeudi 24/12, liste techno (test : plus de 1 000 comptes et plus de 10 partages) ; dernière liste du Nouvel An le
+   30/12 ; réel du samedi dès qu'une vidéo validée est prête (seul format au-dessus de 600 comptes en décembre).
+4. Concours : toujours bloqués faute de places offertes par un organisateur (le directeur valide les visuels).
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) :
+- Raphaël Benali, Valentin Garcia et Noah Perrin ont fait des constats faux. La cause est le robot, qui leur transmettait des données
+  incomplètes : c'est noté dans leur historique, sans pénalité ;
+- aucune autre décision RH : le 21/12 n'est pas encore mesuré.
+
+**Prochaine revue (vendredi 25/12)** :
+1. 10 € max (21/12), posts des 22 et 23/12, liste techno du 24/12 (plus de 1 000 comptes et plus de 10 partages ?) ;
+2. abonnés : la baisse de 4 par jour continue-t-elle ?
+3. le comité, avec des données justes, refait-il des constats faux ?
+
 ## Revue du 18/12/2026 (vendredi, tâche programmée)
 Sources : apprentissage.json (mesures du 18/12), historique.json, equipe/ (journal, comités, réunion du jeudi 17/12, propositions),
 tendances-auto.json (relevé du 18/12 à 00 h 27, 61 comptes). La revue du mardi 15/12 n'a pas été écrite (4 jours sans post du 12 au 15/12).

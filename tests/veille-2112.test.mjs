@@ -59,3 +59,22 @@ test('veille 22/12 : la même soirée sous deux écritures du lieu (L\'Antre) es
   const e = { name: 'Technoël – Deuxième édition', venue: "L'Antre, Nice", city: 'Nice', start: '2026-12-26T18:00:00.000Z' };
   assert.equal(memeSoiree(a, e), false);
 });
+
+test('revue du 22/12 : le comité voit le nombre de passages par jour, le jour en cours marqué incomplet, et le retard des 7 derniers jours', async () => {
+  const { contexteFonctionnement } = await import('../src/equipe-robot.mjs');
+  const c = contexteFonctionnement({ now: new Date('2026-12-22T10:30:00Z') });
+  const j21 = c.passages_constates.find((x) => x.jour === '2026-12-21');
+  if (j21) { assert.equal(j21.nombre, j21.heures_utc.length); assert.equal(j21.en_cours, undefined); }
+  const j22 = c.passages_constates.find((x) => x.jour === '2026-12-22');
+  if (j22) assert.equal(j22.en_cours, true);
+  assert.ok('retard_moyen_7j_min' in c);
+});
+
+test('revue du 22/12 : la revue du site reçoit les visuels de chaque page (affiches réellement affichées)', async () => {
+  const { contexteSite } = await import('../src/equipe-robot.mjs');
+  const c = contexteSite({ now: new Date('2026-12-22T10:30:00Z') });
+  const accueil = c.pages.find((p) => p.page === '/');
+  assert.ok(accueil && accueil.visuels, 'accueil sans visuels');
+  assert.ok(accueil.visuels.affiches_de_soirees > 0, 'l\'accueil montre des affiches');
+  assert.equal(accueil.visuels.affiches_en_tete, true);
+});

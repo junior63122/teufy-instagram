@@ -10,7 +10,9 @@
   "proposition": "Renouveler le certificat SSL avec un fournisseur reconnu (ex. Let's Encrypt) et automatiser son renouvellement via le workflow GitHub Actions afin de garantir une validité continue et afficher le cadenas sécurisé dans le navigateur.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu – Le SSL est un point bloquant pour la confiance et le SEO. La proposition est claire, réaliste et prioritaire."
+  "critique": "Retenu – Le SSL est un point bloquant pour la confiance et le SEO. La proposition est claire, réaliste et prioritaire.",
+  "fait_le": "2026-12-22",
+  "motif": "Rien à changer : teufyparty.com est servi en HTTPS par GitHub Pages, qui renouvelle lui-même le certificat (Let’s Encrypt). « UNKNOWN » dans le registre veut dire « date non lisible depuis l’environnement de contrôle », pas « certificat absent »."
  },
  {
   "id": "site-valentin-garcia-2026-12-21",
@@ -23,7 +25,9 @@
   "proposition": "Ajouter en haut de la page un carrousel listes d’affiches officielles (vraies photos) des soirées à venir, avec navigation fluide, couleurs crème/corail et typographie conforme, afin de respecter la charte graphique et d’attirer immédiatement le public cible.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu – La DA du flux est centrale pour capter les 15 000 jeunes. Un carrousel d’affiches officielles répond directement aux règles de Teufy."
+  "critique": "Retenu – La DA du flux est centrale pour capter les 15 000 jeunes. Un carrousel d’affiches officielles répond directement aux règles de Teufy.",
+  "fait_le": "2026-12-22",
+  "motif": "Déjà en place : l’accueil montre une rangée d’affiches en tête (« Prochaines soirées ») et 92 vraies affiches. Le constat venait de ce que l’équipe ne recevait que le texte des pages ; elle reçoit maintenant les visuels (contexteSite, 22/12)."
  },
  {
   "id": "site-paul-leroy-2026-12-21",
@@ -49,7 +53,9 @@
   "proposition": "Intégrer, pour chaque événement listé, l'affiche officielle ou une vraie photo fournie par l'organisateur, placée en haut du bloc avec un lien vers l'image en haute résolution, afin de respecter la règle et d'augmenter la crédibilité visuelle.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu – Montrer le sujet en vrai est non négociable. L’ajout systématique d’affiches résout plusieurs infractions simultanément."
+  "critique": "Retenu – Montrer le sujet en vrai est non négociable. L’ajout systématique d’affiches résout plusieurs infractions simultanément.",
+  "fait_le": "2026-12-22",
+  "motif": "Déjà en place pour chaque soirée qui a une affiche officielle (52 sur la page Nice, 92 sur l’accueil) ; 10 soirées des 7 prochains jours n’en ont pas encore, aucune n’est inventée."
  },
  {
   "id": "site-clara-belkacem-2026-12-21",

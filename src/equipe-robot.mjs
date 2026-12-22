@@ -236,7 +236,10 @@ export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {})
   // Tout « problème » du contrôle est un échec ; parmi les lignes « ok », seuls les retards comptent.
   const jours = (Array.isArray(controle) ? controle : controle.jours || controle.passages || []).filter((c) => !c.jour || Date.parse(c.jour) <= now.getTime());
   const echecs = jours.slice(-30).flatMap((c) => [...(c.problemes || []).map(String), ...(c.lignes || c.ok || []).map(String).filter((l) => /échec|manqu|erreur|refus|retard/i.test(l))].map((l) => (c.jour ? `${c.jour} : ${l}` : l))).slice(-15);
-  const passages_constates = jours.slice(-7).filter((c) => c.jour && Array.isArray(c.passages)).map((c) => ({ jour: c.jour, heures_utc: c.passages }));
+  // Revue de croissance du 22/12/2026 : la revue du fonctionnement du 21/12 lisait « seulement deux passages le 21/12 » alors que le robot
+  // était passé 16 fois ce jour-là. Chaque jour porte maintenant son nombre de passages, et le jour en cours est marqué incomplet.
+  const aujourdhui = now.toISOString().slice(0, 10);
+  const passages_constates = jours.slice(-7).filter((c) => c.jour && Array.isArray(c.passages)).map((c) => ({ jour: c.jour, nombre: c.passages.length, heures_utc: c.passages, ...(c.jour === aujourdhui ? { en_cours: true, note: 'journée pas finie : les passages suivants ne sont pas encore faits' } : {}) }));
   return {
     passages_du_robot: (wf.match(/cron: "([^"]+)"/) || [])[1] || null,
     passages_note: 'horaire GitHub théorique : GitHub saute ou retarde beaucoup de passages ; les heures réellement constatées sont dans passages_constates',
@@ -246,6 +249,9 @@ export function contexteFonctionnement({ racine = ROOT, now = new Date() } = {})
     regle: 'le comité doit avoir approuvé un post avant l\'heure prévue ; sinon il est publié en retard ou pas du tout',
     publications,
     retard_moyen_min: (() => { const r = publications.map((p) => p.retard_min).filter((x) => x != null); return r.length ? Math.round(r.reduce((a, b) => a + b, 0) / r.length) : null; })(),
+    // Les retards d'avant le 19/12 venaient de pannes réparées (heure prévue mal lue après minuit, comité en retard) : la moyenne des
+    // 7 derniers jours dit ce qui se passe maintenant.
+    retard_moyen_7j_min: (() => { const r = publications.filter((p) => p.date && Date.parse(p.date) > now.getTime() - 7 * 864e5).map((p) => p.retard_min).filter((x) => x != null); return r.length ? Math.round(r.reduce((a, b) => a + b, 0) / r.length) : null; })(),
     echecs_recents: echecs,
     vigie_publications: vigiePublications({ racine, now }), // 15/12/2026 : un jour sans post dans le fil est un échec
   };
@@ -261,10 +267,15 @@ export function contexteSite({ racine = ROOT, now = new Date() } = {}) {
     const t = (re) => texteDe((h.match(re) || [])[1] || '');
     pages.push({ page: `/${d ? `${d}/` : ''}`, titre: t(/<title[^>]*>([\s\S]*?)<\/title>/i), description: texteDe((h.match(/<meta name="description" content="([^"]*)"/i) || [])[1] || ''),
       h1: t(/<h1[^>]*>([\s\S]*?)<\/h1>/i), h2: [...h.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((m) => texteDe(m[1])).filter(Boolean).slice(0, 10),
-      debut: texteDe((h.match(/<main[\s\S]*?<\/main>/i) || [h])[0]).slice(0, 600) });
+      debut: texteDe((h.match(/<main[\s\S]*?<\/main>/i) || [h])[0]).slice(0, 600),
+      // Revue de croissance du 22/12/2026 : la revue du site du 21/12 disait l'accueil « sans affiches officielles » alors qu'il en
+      // montre 92, avec une rangée d'affiches en tête : l'équipe ne recevait que le texte. Elle reçoit maintenant ce qui est montré.
+      visuels: (() => { const main = (h.match(/<main[\s\S]*?<\/main>/i) || [h])[0]; const imgs = main.match(/<img\b[^>]*>/gi) || [];
+        return { images: imgs.length, affiches_de_soirees: imgs.filter((i) => /\/affiches\//.test(i)).length,
+          affiches_en_tete: /hero-affiches|hero-prochaines|rangee-affiches/.test(h) }; })() });
   }
   const reg = existsSync(path.join(racine, 'audits', 'REGISTRE.md')) ? readFileSync(path.join(racine, 'audits', 'REGISTRE.md'), 'utf8').split('\n').filter((l) => /FAILED|PARTIAL|PENDING|BLOCKED|UNKNOWN/.test(l)).slice(0, 25).map((l) => l.slice(0, 220)) : [];
-  return { pages, constats_ouverts_des_audits: reg };
+  return { pages, note_visuels: 'visuels : images réellement affichées dans la page (affiches_de_soirees = vraies affiches officielles) ; ne pas dire qu\'une page est sans affiche si ce nombre est positif', constats_ouverts_des_audits: reg };
 }
 
 // --- Réunion hebdomadaire (chaque lundi, passage programmé) ------------------------------------------------------------

@@ -80,7 +80,7 @@ test('contexte du fonctionnement : échecs du vrai journal d\'auto-contrôle et 
   assert.ok(c.echecs_recents.some((l) => /2026-12-10 : incontournables-techno .*introuvable sur Instagram/.test(l)), JSON.stringify(c.echecs_recents));
   assert.ok(c.echecs_recents.some((l) => /EN RETARD/.test(l)));
   assert.ok(!c.echecs_recents.some((l) => /en ligne|futur/.test(l)), 'ni les réussites ni un jour à venir');
-  assert.deepEqual(c.passages_constates, [{ jour: '2026-12-10', heures_utc: ['15:07', '16:07', '22:07'] }]);
+  assert.deepEqual(c.passages_constates, [{ jour: '2026-12-10', nombre: 3, heures_utc: ['15:07', '16:07', '22:07'] }]); // nombre de passages du jour (22/12/2026)
   assert.match(c.passages_note, /théorique/);
 });
 

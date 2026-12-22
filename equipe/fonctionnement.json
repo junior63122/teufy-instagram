@@ -362,7 +362,9 @@
   "proposition": "Déplacer la réunion du comité à 12 h avant l’heure prévue et instaurer un système de rappel automatisé 30 min avant l’horaire de publication, afin de garantir l’approbation à temps.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu en partie. L'idée du rappel automatisé 30 min avant est bonne et simple à implémenter. Cependant, déplacer la réunion à 12h avant est trop ambitieux et risque de créer un goulet d'étranglement si le contenu n'est pas prêt. On garde le rappel, on ajuste le timing avec Raphaël."
+  "critique": "Retenu en partie. L'idée du rappel automatisé 30 min avant est bonne et simple à implémenter. Cependant, déplacer la réunion à 12h avant est trop ambitieux et risque de créer un goulet d'étranglement si le contenu n'est pas prêt. On garde le rappel, on ajuste le timing avec Raphaël.",
+  "fait_le": "2026-12-22",
+  "motif": "Non appliqué : le comité réuni 6 h avant est une règle du directeur (11/12/2026). Depuis le 19/12 les posts du jour sortent 10 min après l’heure prévue (17 h 10 pour 17 h)."
  },
  {
   "id": "fonct-raphael-benali-2026-12-21",
@@ -374,7 +376,9 @@
   "proposition": "Appliquer rigoureusement la validation par le comité 6 heures avant l'échéance et décaler l'heure cible de programmation 45 minutes en amont du créneau visé pour absorber la durée maximale de préparation de 35 minutes et les aléas de passage du robot.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu. C'est la seule analyse qui identifie la vraie cause racine : les trous dans l'exécution du robot (GitHub Actions). Proposer de décaler l'heure cible de 45 min en amont est une solution technique pragmatique qui absorbe les aléas. Sans ça, on continue de publier à 21h41, ce qui est inacceptable pour notre cible."
+  "critique": "Retenu. C'est la seule analyse qui identifie la vraie cause racine : les trous dans l'exécution du robot (GitHub Actions). Proposer de décaler l'heure cible de 45 min en amont est une solution technique pragmatique qui absorbe les aléas. Sans ça, on continue de publier à 21h41, ce qui est inacceptable pour notre cible.",
+  "fait_le": "2026-12-22",
+  "motif": "Cause déjà réparée : « deux passages le 21/12 » était faux (16 passages ce jour-là) et les retards de 71 et 162 min viennent du 18 et du 19/12, avant le stockage de l’heure réellement prévue (heure_utc, depuis le 20/12 ; le réel du 19/12 était prévu à 19 h et est sorti à 19 h 10). Le comité reçoit maintenant le nombre de passages par jour, le jour en cours marqué incomplet et le retard des 7 derniers jours. Pas de décalage de 45 min : les posts sortent à l’heure."
  },
  {
   "id": "fonct-juliette-boyer-2026-12-21",
