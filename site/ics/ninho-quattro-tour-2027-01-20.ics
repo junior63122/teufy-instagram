@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ninho-quattro-tour-2027-01-20@teufy
+DTSTAMP:20261222T072604Z
+DTSTART:20270120T190000Z
+DTEND:20270121T000000Z
+SUMMARY:Ninho – Quattro Tour
+LOCATION:Salle non précisée à Nantes
+DESCRIPTION:Ninho en tournée Quattro Tour à Nantes\, le numéro 1 fra
+ nçais.\nInfos : https://www.eventim.fr/en/city/nantes-2034/concerts-festi
+ vals-93/rap-2046\nVia Teufy @teufy_official
+URL:https://www.eventim.fr/en/city/nantes-2034/concerts-festivals-93/rap-20
+ 46
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Ninho – Quattro Tour
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Ninho – Quattro Tour
+END:VALARM
+END:VEVENT
+END:VCALENDAR
