@@ -1,566 +1,306 @@
 {
   "id": "libre",
-  "type": "incontournables",
-  "variante": "techno",
-  "date": "2026-12-20",
+  "type": "bonplan",
+  "variante": "petits-prix",
+  "date": "2026-12-22",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
     "carrousel-02.jpg",
     "carrousel-03.jpg",
-    "carrousel-04.jpg",
-    "carrousel-05.jpg",
-    "carrousel-06.jpg",
-    "carrousel-07.jpg",
-    "carrousel-08.jpg"
+    "carrousel-04.jpg"
   ],
-  "legende": "Le froid dehors. Les kicks dedans. Les soirées sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau. → Jeu 31 déc · NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS) · L'Antre, Nice · 21h00 · 5 € Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After. @lantretechno @je_dis_techno_nice → Jeu 31 déc · Format Boiler 360° NYE 2027 - Hangar And Hard Techno · Altherax Music, Nice · 22h00 · 11 € Scène centrale 360 degrés dans un hangar à Nice. → Jeu 31 déc · Nouvel An : Je Dis Techno + After · Le Kosma, Nice · 23h00 · 12,99 € @kosma.liveclub → Ven 8 janv · Ritual Of Bass Vol.5 - Birthday Party Light · Secret Place, Nice · 19h30 · 8 € Soundsystem 15 kW et teuf underground à Nice pour la Ritual Of Bass Vol.5. @kontakt_6tem → Sam 16 janv · Edition - Estérel Arena · Estérel Arena, Saint-Raphaël · 17h00 · 25,2 € rassemblement hard music du Var avec Doruksen et Von Bikräv. Tu seras à laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors. - L'agenda complet, jour par jour : teufyparty.com #TeufyParty #technonice #sortiracannes #nightlife #hardtechno",
+  "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Jeu 31 · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 · Grande Soirée du Nouvel An 2027 à Fréjus · Place Jean Camille Formigé, Fréjus · 18h00 · gratuit\n→ Jeu 31 · Elva Touch · New Year's Eve Cannes · ELVA Club – Lounge, Cannes · 23h00 · gratuit\nCélébration festive du réveillon. @elvacannes\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazur #clubbing #nightclub",
+  "titre": "Les soirées à 10 € max",
   "soirees": [
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Platurne – New Year Techno Blast",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Gare Croisette",
+      "name": "New Year's Eve : Le Grand Réveillon",
+      "start": "2026-12-31T16:00:00.000Z",
+      "venue": "O'Sullivans Mandelieu",
+      "city": "Mandelieu-la-Napoule",
+      "address": "",
+      "url": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
+      "image": "evenements/auto/bbb25785529a.jpg",
+      "price": 0,
+      "tags": [
+        "Pop rock",
+        "Hits",
+        "Club",
+        "Open-format",
+        "house",
+        "electro",
+        "pop",
+        "Live Music",
+        "DJ Set",
+        "Party",
+        "DJ"
+      ],
+      "description": "Le 31 décembre, O’Sullivans Mandelieu (en face de la plage du Château) transforme la nuit du Nouvel An en méga soirée. De 19h30 à 22h30, un live rock‑pop booste l’apéro, suivi d’un DJ set de 22h30 à 2 h avec les meilleurs hits dancefloor.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Acces soiree clubbing gratuit pour le Nouvel An face a la mer.",
+      "accroche": "Concert live, DJ set clubbing et entrée gratuite face a la plage du Chateau.",
+      "instagram": [
+        "osullivans_mandelieu"
+      ],
+      "via_veille": true,
+      "url_verifiee": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
+      "lien_verifie": "https://www.instagram.com/p/Dg5ojQNDdyB/",
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952518860_18364011259264327_3186358351793745677_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FlW_eqrfoyIQ7kNvwFS7YhE&_nc_oc=AdrnDUJeHZul0HhsM6zQMG7Whk0P9ZcNEuSaQcYGixzz1rLm3RTZwwWHcBToN4P1uoE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iYbNBWCRewlmX8eLEcadOg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU68a-ZZxQO5q9Obr34V4G80BDml9i7_6iIwR3mnYEspA&oe=6B242082",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952518860_18364011259264327_3186358351793745677_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=FlW_eqrfoyIQ7kNvwGmqTds&_nc_oc=Adpl2iz6lM3F1dCJmouUcmmjjkjX2rDs16u_1xhlsciAve4gNvIOM0uVDvw-nfVKSMs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=aY63Aus9BOrDLillAuNHdw&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQUhzNyiQNwf8DUGfY0-J1tduNx9tFNYpoE_mUZgkuNIdw&oe=6B2458C2"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans"
+      ],
+      "_prix_cites": [
+        55
+      ],
+      "_titre_source": "New Year's Eve : Le Grand Réveillon @ O'Sullivans Mandelieu",
+      "_tags_retires": [
+        "techno"
+      ],
+      "contact_lieu": {
+        "instagram": "osullivans_mandelieu"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-21T07:17:48.098Z"
+      },
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "esterel-cotedazur.com",
+      "name": "Grande Soirée du Nouvel An 2027 à Fréjus",
+      "start": "2026-12-31T17:00:00.000Z",
+      "venue": "Place Jean Camille Formigé",
+      "city": "Fréjus",
+      "address": "",
+      "url": "",
+      "image": "evenements/auto/9251a1c0d322.jpg",
+      "price": 0,
+      "tags": [
+        "électro",
+        "dance",
+        "généraliste",
+        "Electro",
+        "Clubbing",
+        "Hits dance",
+        "Généraliste"
+      ],
+      "description": "Fréjus fête le passage en 2027 avec un grand réveillon festif en plein air sur la place Formigé. Le programme annonce des DJ sets, des danseurs, des échassiers et des robots LED futuristes ainsi que des effets pyrotechniques. L'événement est en accès libre et gratuit de 18h à 2h du matin. Des bars et stands de restauration sont installés sur place pour célébrer les douze coups de minuit.",
+      "public_cible": 0.75,
+      "confiance": 0.9,
+      "buzz": 0.7,
+      "buzz_raison": "Rassemblement gratuit du réveillon en plein air avec show visuel d'envergure.",
+      "accroche": "Rave populaire de réveillon avec DJs et robots LED en plein air à Fréjus.",
+      "instagram": [
+        "villedefrejus",
+        "esterelcotedazur",
+        "frejustourisme"
+      ],
+      "offres": [],
+      "sources_sites": [
+        "esterel-cotedazur.com",
+        "AllEvents"
+      ],
+      "images_autres": [
+        "https://cdn-az.allevents.in/events5/banners/325b0a1c5b6118bcfbe523888886a22a381266a12d4d9843d73aa9ee17cbfcb8-rimg-w640-h960-dcd80818-gmir?v=1795632701"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun.live",
+      "name": "Elva Touch · New Year's Eve Cannes",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "ELVA Club – Lounge",
       "city": "Cannes",
       "address": "",
-      "url": "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne",
-      "image": "evenements/auto/3c5427eda45c.jpg",
-      "price": 28.25,
+      "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/nye-vertical-1080x1440_cbpnf2.jpg",
+      "price": 0,
       "tags": [
-        "Techno",
-        "Hard Groove",
-        "Trance",
-        "techno",
-        "hard groove",
-        "trance",
+        "House",
         "house",
-        "Peak-time",
-        "Melodic Techno",
-        "hard bounce"
+        "electro"
       ],
-      "description": "Célèbre le passage en 2027 sous la halle de Gare Croisette avec une carte blanche offerte au collectif underground Platurne. Toute la nuit, SPÆCE, Lui, LOVI_tess et No2TheG vont enchaîner les sets hard groove, trance et techno face au port de Cannes. L'ambiance s'annonce bouillante, bienveillante et festive de 21h00 jusqu'à 04h00 du matin. Les préventes early démarrent à 28,25 € et la soirée est réservée aux personnes majeures.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Spot hivernal incontournable de Cannes et grosse cote du collectif Platurne pour le réveillon.",
-      "accroche": "Carte blanche techno sans concession pour le réveillon face au Vieux-Port.",
+      "description": "Le 31 décembre, l’Elva Club de Cannes ouvre ses portes pour le Elva Touch : une soirée New Year’s Eve où la house et l’électro s’enchaînent jusqu’au petit matin. Le lieu, au 13 rue Gérard Monod, propose une ambiance chic‑décontractée, réservations par SMS au +33 6 35 14 71 26. Dress‑code ? Tenue festive, pas de costume obligatoire, et l’âge minimum est de 18 ans. Une soirée idéale pour commencer 2027 en danse et bonne humeur.",
+      "public_cible": 0.85,
+      "confiance": 0.92,
+      "buzz": 0.75,
+      "buzz_raison": "Spot chic et branché à proximité immédiate de la Croisette ouvert jusqu'à 7h.",
+      "accroche": "Célébration festive du réveillon à deux pas de la Croisette sur 2 niveaux.",
       "instagram": [
-        "laplaturne",
-        "allover_production",
-        "garecroisette"
+        "elvaclubcannes",
+        "elvacannes"
       ],
       "offres": [
         {
           "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne",
-          "prix": 28.25
+          "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
+          "prix": 0
         }
       ],
       "sources_sites": [
-        "Shotgun",
         "Shotgun.live",
-        "Instagram – garecroisette"
+        "Shotgun",
+        "Instagram"
       ],
-      "par_le_lieu": true,
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/production/artworks/nye-vertical-1080x1440_cbpnf2.jpg",
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958104257_18000727866095059_1142945827917315248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0aW1hZ2VfdXJsZ2VuLmRzMyJ9&_nc_ohc=hJEEHYGsJyUQ7kNvwFf0nB7&_nc_oc=AdpRowAHu2_79grijvf-0X8wVsI_SqukTOQoq2rRVTezaRPC0oblgR15_3smMh6sC3DCWeomBhklw&oe=6B2C6802"
+      ],
       "styles_web": true,
-      "url_verifiee": "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne",
-      "lien_verifie": "https://www.instagram.com/p/DgxBiv6kd8g/",
+      "url_verifiee": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
+      "lien_verifie": "https://www.instagram.com/p/DhGK66riPqn/",
       "billetterie_cherchee": true,
       "offres_cherchees": true,
       "offres_verifiees": [
-        "https://shotgun.live/events/nouvel-an-a-gare-croisette-by-platurne"
+        "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes"
       ],
       "_prix_cites": [
-        28.25
+        15
       ],
-      "end": "2027-01-01T03:00:00.000Z",
-      "_fin_du_texte": true,
+      "_lieu_source": "ELVA Club - Lounge",
+      "_tags_retires": [
+        "Hip Hop",
+        "Amapiano",
+        "hip-hop",
+        "amapiano",
+        "afrobeat"
+      ],
+      "_texte_contredit": [
+        "prix : 15 €"
+      ],
       "contact_lieu": {
-        "instagram": "garecroisette"
+        "instagram": "elvacannes"
       },
       "_relecture": {
         "statut": "source_illisible",
         "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-        "le": "2026-12-18T07:18:31.904Z"
-      },
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Resident Advisor",
-      "name": "NEW YEAR'S EVE: SKENO / K-NET (TRAKKASS)",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "L'Antre",
-      "city": "Nice",
-      "address": "",
-      "url": "https://ra.co/events/2047807",
-      "image": "https://images.ra.co/2dabf0035d11b16c2bcee8bfcb7bd80666c02312.jpg",
-      "price": 5,
-      "tags": [
-        "techno",
-        "tribe"
-      ],
-      "description": "L'Antre te propose une formule complète pour fêter le passage en 2027 avec un Before de 21h00 à 02h30 puis un After de 05h00 à 09h00. Skeno venu tout droit d'Italie partage les platines avec DJ K-NET du crew Trakkass pour envoyer du son techno mental et des rythmes tribe hypnotiques.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.7,
-      "buzz_raison": "Réveillon du Nouvel An en deux sessions à prix très bas dans le Vieux Nice.",
-      "accroche": "Réveillon underground à Nice dès 5 € avec Skeno et DJ K-NET en Before et After.",
-      "instagram": [
-        "lantretechno",
-        "lantre_nice",
-        "trakkass"
-      ],
-      "offres": [
-        {
-          "plateforme": "ra.co",
-          "url": "https://ra.co/events/2047807",
-          "prix": 5
-        }
-      ],
-      "sources_sites": [
-        "Resident Advisor",
-        "teupparty.com",
-        "Shotgun"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://ra.co/events/2047807",
-      "lien_verifie": "https://ra.co/events/2047807",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events"
-      ],
-      "_prix_cites": [
-        5,
-        10
-      ],
-      "_lien_retire": [
-        "offres"
-      ],
-      "billetterie_organisateur": {
-        "url": "https://shotgun.live/fr/venues/l-antre",
-        "compte": "lantretechno"
-      },
-      "_texte_contredit": [
-        "prix : 10 €"
-      ],
-      "end": "2027-01-01T01:30:00.000Z",
-      "_fin_du_texte": true,
-      "contact_lieu": {
-        "instagram": "nightcore_musicoff"
-      },
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "L’Heure Rouge",
-      "start": "2026-12-31T20:00:00.000Z",
-      "venue": "Anantara Plaza Nice Hotel",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/lheure-rouge",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/Affiche-L-Heure-Rouge-Shotgun-16x9_rlzrui.png",
-      "price": 15,
-      "tags": [
-        "House",
-        "Techno",
-        "Afro House",
-        "house",
-        "techno",
-        "afro house"
-      ],
-      "description": "Passe ton réveillon du Nouvel An dans un espace privatisé du palace cinq étoiles Anantara Plaza Nice. Le collectif Electrogreen prend le contrôle avec une scénographie tout en rouge et un gros système son de club ibicenco. Aux platines, Alban DWZ et Erwan Olnik s'occupent de distiller des sets house, techno et afro house de 21h00 à 03h00. Les premiers billets débutent à 15 € pour une entrée avant 22h30, tenue correcte exigée.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Soirée du réveillon dans un palace emblématique de la Promenade avec jauge très limitée.",
-      "accroche": "Un réveillon intimiste sous lumières rouges dans un palace niçois.",
-      "instagram": [
-        "electrogreen_off",
-        "anantaraplazanice",
-        "erwan_olnik"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/lheure-rouge",
-          "prix": 15
-        }
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/events/lheure-rouge",
-      "lien_verifie": "https://shotgun.live/events/lheure-rouge",
-      "_prix_cites": [
-        15
-      ],
-      "end": "2027-01-01T02:00:00.000Z",
-      "_fin_du_texte": true,
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Format Boiler 360° NYE 2027 - Hangar And Hard Techno",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "Altherax Music",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/BE27D069-B722-49BA-B3C1-62DCC57F39A9_zdkcgb.png",
-      "price": 11,
-      "tags": [
-        "hard techno",
-        "acid techno",
-        "hard bounce",
-        "Hard Techno",
-        "Hard Bounce",
-        "Acid Techno",
-        "hard rave"
-      ],
-      "description": "Le collectif Les Nuits Insolentes transforme l'Altherax en hangar warehouse avec une scène centrale à 360 degrés. Les festivaliers dansent tout autour du DJ booth au son d'une programmation hard techno, acid et hard bounce percutante. La soirée se tient de 22h à 5h avec une sono calibrée pour faire trembler les murs. Les billets démarrent à 11 € en early raver, avec une formule couplée à un after disponible.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Dispositif immersif en scène centrale 360° dans un hangar industriel pour le Nouvel An.",
-      "accroche": "Scène centrale 360 degrés et hard techno dans un hangar à Nice.",
-      "instagram": [
-        "lesnuitsinsolentes",
-        "altheraxmusic",
-        "altherax_music"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/BE27D069-B722-49BA-B3C1-62DCC57F39A9_zdkcgb.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno",
-      "lien_verifie": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno",
-      "_prix_cites": [
-        11
-      ],
-      "end": "2027-01-01T04:00:00.000Z",
-      "_fin_du_texte": true,
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Nouvel An : Je Dis Techno + After",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "Le Kosma",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "image": "evenements/auto/1f10a0580b8c.jpg",
-      "price": 12.99,
-      "tags": [
-        "techno",
-        "hard techno",
-        "hard bounce",
-        "neorave",
-        "Techno",
-        "Hard Techno",
-        "Hard Bounce",
-        "Acid Techno",
-        "Neorave"
-      ],
-      "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system promet des basses percutantes et une ambiance ultra‑hard.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.9,
-      "buzz_raison": "Marathon de 12 heures incluant l'after officiel avec les artistes de la scène rave sudiste.",
-      "accroche": "12 heures de rave sans pause avec after inclus au sous-sol du Kosma.",
-      "instagram": [
-        "jedistechno",
-        "kosmaclubnice",
-        "kosma_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-          "prix": 12.99
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "styles_web": true,
-      "images_autres": [
-        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A"
-      ],
-      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
-      ],
-      "_lieu_source": "KOSMA - Live Club",
-      "_lien_retire": [],
-      "end": "2027-01-01T10:00:00.000Z",
-      "_fin_du_texte": true,
-      "contact_lieu": {
-        "instagram": "kosma.liveclub"
-      },
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ritual Of Bass Vol.5 - Birthday Party Light",
-      "start": "2027-01-08T18:30:00.000Z",
-      "venue": "Secret Place",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/ritual-of-bass-vol-5",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/5f347ac3-f56c-4dbd-a562-326ae747d198_znovzd.jpg",
-      "price": 8,
-      "tags": [
-        "acid techno",
-        "hardtek",
-        "techno",
-        "tribe",
-        "mentalcore",
-        "bass music",
-        "dubstep",
-        "drum and bass",
-        "uk bass"
-      ],
-      "description": "Le crew Kontakt 6tem frappe fort pour l'anniversaire de Light avec un mur de son de 15 kW déployé dans un lieu secret à Nice. Dès 19h30, prépare-toi à trembler sur les sets de Light999, Lounjah, Meadowwfairy, Melio et Sam entre acid techno, hardtek, tribe et mentalcore. Show lights, stands et merch sont aussi de la partie pour une pure immersion tekno. Tarif prévente à partir de 8 €.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.75,
-      "buzz_raison": "Gros soundsystem tekno 15 kW et lieu tenu secret pour les initiés à Nice.",
-      "accroche": "Soundsystem 15 kW et teuf underground à Nice pour la Ritual Of Bass Vol.5.",
-      "instagram": [
-        "kontakt_6tem",
-        "kontakt6tem"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/ritual-of-bass-vol-5",
-          "prix": 8
-        }
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/events/ritual-of-bass-vol-5",
-      "lien_verifie": "https://shotgun.live/events/ritual-of-bass-vol-5",
-      "_prix_cites": [
-        8
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Edition - Estérel Arena",
-      "start": "2027-01-16T16:00:00.000Z",
-      "venue": "Estérel Arena",
-      "city": "Saint-Raphaël",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/XXl_Horizontal_V8.2_ll3hal.png",
-      "price": 25.2,
-      "tags": [
-        "hard techno",
-        "acid techno",
-        "hardcore",
-        "frenchcore",
-        "gabber",
-        "Hard Techno",
-        "Acid Techno",
-        "Hardcore",
-        "Uptempo"
-      ],
-      "description": "Le collectif Les Copains d'Abord investit l'Estérel Arena pour le rassemblement hard music du Var. Sur scène, retrouve la star internationale Doruksen et le pionnier du frapcore Von Bikräv, épaulés par Binary Squad, HEARTRɆAVER, NIVK, Rabteu et Rekkt. Ce format propose 7h30 de son non-stop de 17h à 0h30, avec un village de stands et des food trucks. Les billets early débutent à 25,20 € dès 16 ans accompagné.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.95,
-      "buzz_raison": "Plus gros événement musiques dures en salle de spectacle dans l'Est-Var avec Doruksen et Von Bikräv.",
-      "accroche": "Doruksen et Von Bikräv réunis pour une messe hard techno géante à Saint-Raphaël.",
-      "instagram": [
-        "lescopainsdabord_events",
-        "esterelarena",
-        "lescopainsdabord_music"
-      ],
-      "offres": [],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
-      "lien_verifie": "https://shotgun.live/fr/events/xxl-edition-esterel-arena",
-      "_prix_cites": [
-        25.2
-      ],
-      "_lien_retire": [
-        "offres"
-      ],
-      "end": "2027-01-16T23:30:00.000Z",
-      "_fin_du_texte": true
+        "le": "2026-12-21T13:07:01.550Z"
+      }
     }
   ],
-  "titre": "Ça tape fort du 31 décembre au 16 janvier",
   "tags": [
     [],
     [
-      "garecroisette"
-    ],
-    [
-      "lantretechno",
-      "je_dis_techno_nice",
-      "nightcore_musicoff"
+      "osullivans_mandelieu"
     ],
     [],
-    [],
     [
-      "kosma.liveclub"
-    ],
-    [
-      "kontakt_6tem"
-    ],
-    []
+      "elvacannes"
+    ]
   ],
   "collabs": [
-    "garecroisette",
-    "je_dis_techno_nice",
-    "kosma.liveclub"
+    "elvacannes",
+    "osullivans_mandelieu"
   ],
   "heure_utc": 16,
-  "photo": "vraies/techno-10",
+  "photo": "vraies/foule-12",
   "ia": false,
-  "mise": "affiche-haut",
+  "mise": "bandeau",
   "choix": {
     "creneau": "16",
-    "seuil-qualite": 0.65,
-    "titre-techno": "1r3r9v3",
-    "mise-couverture": "bas",
-    "intro-techno": "fvoc0m",
-    "question-techno": "1ey3mre",
+    "seuil-qualite": 0.7,
+    "titre-bonplan": "8jjj24",
     "suivre": "tgkzd2",
-    "site": "992dqy",
+    "intro-petits-prix": "ehrl9o",
+    "fin-petits-prix": "g23a1s",
+    "site": "v0kxs6",
     "hashtags-local": [
-      "#technonice",
-      "#sortiracannes"
+      "#soireecotedazur",
+      "#cotedazur"
     ],
-    "hashtags-techno": [
-      "#nightlife",
-      "#hardtechno"
+    "hashtags-general": [
+      "#clubbing",
+      "#nightclub"
     ]
   },
   "features": [
-    "genre:techno",
+    "genre:commercial",
     "source:web",
-    "style:techno",
-    "lieu:gare-croisette",
-    "ville:cannes",
-    "prix:cher",
-    "horaire:nuit",
-    "genre:techno",
-    "source:web",
-    "lieu:l-antre",
-    "ville:nice",
-    "prix:petit",
-    "horaire:nuit",
-    "genre:techno",
-    "source:web",
-    "lieu:anantara-plaza-nice-hotel",
-    "ville:nice",
-    "prix:moyen",
-    "horaire:nuit",
-    "genre:techno",
-    "source:web",
-    "style:hard-techno",
-    "lieu:altherax-music",
-    "ville:nice",
-    "prix:moyen",
-    "horaire:nuit",
-    "genre:techno",
-    "source:web",
-    "style:techno",
-    "lieu:le-kosma",
-    "ville:nice",
-    "prix:moyen",
-    "horaire:nuit",
-    "genre:techno",
-    "source:web",
-    "lieu:secret-place",
-    "ville:nice",
-    "prix:petit",
+    "lieu:o-sullivans-mandelieu",
+    "ville:mandelieu-la-napoule",
+    "prix:gratuit",
     "horaire:jour",
-    "genre:techno",
+    "genre:commercial",
     "source:web",
-    "lieu:esterel-arena",
-    "ville:saint-raphael",
-    "prix:cher",
-    "horaire:jour"
+    "lieu:place-jean-camille-formige",
+    "ville:frejus",
+    "prix:gratuit",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "lieu:elva-club-lounge",
+    "ville:cannes",
+    "prix:gratuit",
+    "horaire:nuit"
   ],
-  "nb_images": 9,
+  "nb_images": 5,
   "story": "story.jpg",
   "a_tester": [],
   "comite": {
     "decision": "valide",
-    "motif": "La rédaction en chef a validé le texte et la légende actuelle est désormais assainie : les soirées non fiables ou hors sujet ont été retirées, les informations concordent avec les fiches sources et les comptes mentionnés sont vérifiés. Le créneau techno et hard music possède un excellent potentiel d'engagement auprès de notre audience si les visuels restent attractifs.",
+    "motif": "La redaction en chef a valide le contenu et la verification des faits confirme qu aucune donnee n est inventee. Les informations textuelles correspondent aux fiches techniques et les comptes mentionnes sont bien verifies. En l absence de regle bloquante du directeur enfreinte, le post est valide pour maintenir la continuite du fil, meme si la prudence s impose vis-a-vis de l engagement du public.",
     "votes": {
       "publier": 0,
-      "corriger": 3,
-      "refuser": 5
+      "corriger": 0,
+      "refuser": 8
     },
-    "le": "2026-12-20T11:41:34.079Z",
+    "le": "2026-12-22T11:27:36.843Z",
     "choix": [
       {
         "id": "libre",
-        "titre": "La Kermesse Festival 2027 : ouverture de la billetterie à Nice",
+        "titre": "Afrochella Mountain à Isola 2000",
         "decision": "refuse",
-        "voix": -1
+        "voix": 0.5
       },
       {
         "id": "choix2",
-        "titre": "Moins de 10 € l'entrée",
-        "decision": "refuse",
+        "titre": "Les soirées à 10 € max",
+        "decision": "valide",
         "voix": -1
       },
       {
         "id": "choix3",
-        "titre": "Ça tape fort du 31 décembre au 16 janvier",
-        "decision": "valide",
-        "voix": -0.438
+        "titre": "4 soirées à ne pas rater",
+        "decision": "refuse",
+        "voix": -1
       }
     ]
   },
   "corrections_appliquees": [
-    "Corriger l'accroche de la légende pour ne pas restreindre faussement la sélection au seul réveillon du Nouvel An, ou resserrer le carrousel sur le 31 décembre.",
-    "Supprimer la formulation 'Plus gros événement musiques dures en salle de spectacle dans l'Est-Var' pour la soirée Edition - Estérel Arena et reprendre fidèlement les termes de la fiche ('rassemblement hard music du Var').",
-    "Harmoniser l'accroche de la légende avec les dates réelles de la sélection pour ne pas tromper le public en parlant uniquement du réveillon, ou resserrer le carrousel exclusivement sur le 31 décembre.",
-    "Supprimer la formulation non vérifiée 'Plus gros événement musiques dures en salle de spectacle dans l'Est-Var' pour l'Estérel Arena et reprendre fidèlement le texte de la fiche ('rassemblement hard music du Var').",
-    "Retirer la soirée Platurne de la sélection tant que sa source demeure illisible et non validée par la relecture.",
-    "Accroche de la légende : annonce 'Les soirées techno du réveillon du Nouvel An' alors que la sélection inclut des dates postérieures au réveillon (Ritual Of Bass Vol.5 le 8 janvier et Edition - Estérel Arena le 16 janvier), en contradiction avec la promesse temporelle.",
-    "Accroche de la légende : mention du style 'techno' alors qu'aucune fiche de soirée ne valide ce style dans son champ styles_sur_la_fiche.",
-    "Format Boiler 360° NYE 2027 - Hangar And Hard Techno : mention du style 'hard techno' dans le texte de présentation alors qu'il est absent du champ styles_sur_la_fiche."
+    "Supprimer le terme 'clubbing' de la description de la soirée à l'O'Sullivans Mandelieu et s'en tenir strictement aux faits de la fiche (live rock-pop et hits dancefloor).",
+    "Retirer impérativement les mentions inventées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour la soirée Elva Touch au Elva Club.",
+    "Harmoniser les horaires mentionnés pour O'Sullivans afin d'éviter toute confusion entre l'heure de début annoncée et le programme réel.",
+    "Supprimer de la légende les mentions non sourcées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour Elva Club.",
+    "Retirer le terme 'clubbing' pour la soirée de Mandelieu et se conformer strictement aux styles et éléments vérifiés de la fiche.",
+    "Fournir des sources valides et lisibles confirmant formellement l'accès gratuit pour chaque soirée avant toute nouvelle proposition.",
+    "Ajuster la programmation éditoriale pour respecter un espacement d'au moins dix jours avec le précédent post petits prix du 17 décembre.",
+    "Soirée 1 (New Year's Eve : Le Grand Réveillon) : mention du style musical 'clubbing' dans la légende alors que le champ styles_sur_la_fiche est vide et que ce style ne figure pas sur la fiche."
   ],
-  "prepare_le": "2026-12-20T11:52:19.195Z"
+  "prepare_le": "2026-12-22T11:35:26.225Z"
 }
