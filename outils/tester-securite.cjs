@@ -34,7 +34,16 @@ for (const f of pages) {
 }
 const robots = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
 for (const d of ['/out/', '/studio/', '/veille/']) if (!robots.includes(`Disallow: ${d}`)) ko(`robots.txt : ${d} non protégé`);
-for (const bot of ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended']) if (!new RegExp(`User-agent: ${bot}\\nDisallow: /\\n`).test(robots)) ko(`robots.txt : ${bot} (entraînement d'IA) non bloqué`);
+// Accès des IA ouvert (décision du fondateur du 21/12/2026, standards/exigences-communes.md) : les robots des grandes IA
+// sont autorisés (entraînement compris), mais gardent les dossiers internes fermés ; les aspirateurs restent refusés.
+const groupe = (bot) => (robots.match(new RegExp(`User-agent: ${bot}\\n([\\s\\S]*?)(?:\\n\\n|$)`)) || [])[1];
+for (const bot of ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended']) {
+  const g = groupe(bot);
+  if (!g || !/^Allow: \/$/m.test(g)) ko(`robots.txt : ${bot} (IA) non autorisé explicitement`);
+  else if (/^Disallow: \/$/m.test(g)) ko(`robots.txt : ${bot} (IA) bloqué`);
+  else if (!g.includes('Disallow: /out/')) ko(`robots.txt : ${bot} peut lire /out/`);
+}
+for (const bot of ['Bytespider', 'img2dataset']) { const g = groupe(bot); if (!g || !/^Disallow: \/$/m.test(g)) ko(`robots.txt : aspirateur ${bot} non bloqué`); }
 // 6. Tentatives d'injection dans le navigateur.
 (async () => {
   const b = await pw.chromium.launch(); const p = await b.newPage(); let alerte = false;

@@ -311,7 +311,14 @@ export function memeSoiree(a, b) {
   // même titre propre (écrit pareil), même commune et même heure de début = la même soirée, quelle que soit l'écriture du lieu.
   const titreNet = (x) => sansAccents(x).replace(/[^a-z0-9]+/g, ' ').trim();
   const memeTitreMemeHeure = !generique && titreNet(a.name).length >= 6 && titreNet(a.name) === titreNet(b.name) && memeVille && !!sansAccents(a.city).trim() && Date.parse(a.start) === Date.parse(b.start);
-  return nomSeul || memePost || parLeTexte || memeTitreMemeHeure || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
+  // Veille du 22/12/2026 (26/12, L'Antre à Nice) : « X-Mas Party By Nightcore » (Shotgun, « L'Antre Bar Électro Bar à Cocktails »,
+  // 21 h) et « XMAS PARTY BY NIGHTCORE » (Instagram, « L'Antre Techno », 22 h) : deux cartes, les deux écritures du lieu ne se
+  // rejoignaient pas. Même ville, même premier mot du nom du lieu (l'enseigne), débuts à 2 h au plus d'écart et un mot propre à la
+  // soirée en commun (hors mots des lieux et de la ville) = la même soirée.
+  const enseigne = (m) => [...m][0] || '';
+  const propreCommun = [...da].some((w) => db.has(w) && !motsLieux.has(w));
+  const memeEnseigne = memeVille && enseigne(ma).length >= 4 && enseigne(ma) === enseigne(mb) && Math.abs(Date.parse(a.start) - Date.parse(b.start)) <= 2 * 3600e3 && propreCommun;
+  return nomSeul || memePost || parLeTexte || memeTitreMemeHeure || memeEnseigne || (lieu && (vague(a) || vague(b))) || (lieu && nom >= 0.8) || (lieu && nom >= 0.34) || (lieu && Math.abs(Date.parse(a.start) - Date.parse(b.start)) < 3600e3) || (lieu && motCommun)
     || !!billetterieDuClub(a, b, { memeNuit: true });
 }
 // Panel tour 3 (08/12/2026) : Cerrone deux fois le 31/12 à Monaco. Le compte du Jimmy'z (jimmyzmc) avait annoncé la soirée

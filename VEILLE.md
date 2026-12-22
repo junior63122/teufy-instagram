@@ -4,6 +4,15 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 22/12/2026 : veille quotidienne
+
+- Technique : relevé du robot du 21/12 13 h (celui du 22 pas encore passé). API Instagram v26 (v27 disponible, repli v21 jusqu'au 21/01/2027), 0 faille npm, Node 22, pas de retrait de modèle Groq ou Gemini annoncé depuis hier. Billetteries anti-robot inchangées (Shotgun 429, Eventbrite 405 : jamais contournées).
+- CI qualité en échec le 21/12 à 22 h 05 (9e5f95b, accès des IA ouvert, décision du fondateur du 21/12) : `outils/tester-securite.cjs` exigeait encore le blocage de GPTBot, ClaudeBot, CCBot et Google-Extended. Test adapté au nouveau standard (`standards/exigences-communes.md`) : ces robots doivent être autorisés (Allow: /) avec /out/ fermé, les aspirateurs (Bytespider, img2dataset) toujours refusés. Rejoué en local : aucune faille.
+- Soirées : 36 dans les 7 jours (Nice 15, Toulon et La Garde 6, Monaco 2, Cannes 2, Antibes 2…), 10 sans prix, 10 sans affiche, 4 sans heure, 3 sans billetterie. Doublon trouvé pour le 26/12 : « X-Mas Party By Nightcore » (Shotgun, « L'Antre Bar Électro », 21 h) et « XMAS PARTY BY NIGHTCORE » (Instagram, « L'Antre Techno », 22 h). Règle ajoutée dans `memeSoiree` (même enseigne, même ville, 2 h d'écart au plus, un mot propre en commun) avec test ; les deux salles du casino de Beaulieu restent séparées. À surveiller : « La Sauvagerie de Noël » au Honey Club (nuit du 24 à minuit, 15 €, et 25 à 22 h, 12 €) : deux posts Instagram, impossible de trancher sans lire la source.
+- Publications : 21/12 bon plan « 10 € max l'entrée » en ligne et conforme, 4 stories. Post du 22/12 pas encore publié (prévu dans l'après-midi).
+- Comité (personnages simulés) : question `concerts-sans-texte` tranchée (lecture stricte gardée), notée appliquée sans changement. Aucun point retenu en attente dans `site.json` ni `fonctionnement.json`.
+- Drive : aucune nouvelle vidéo depuis le 18/12, sauvegarde à jour.
+
 ## 21/12/2026 : veille quotidienne
 
 - **Publications du 20/12** : post libre « Ça tape fort du 31 décembre au 16 janvier » (16 h 10 UTC) et 5 stories, faits relus sur les billetteries (RA, Shotgun) : conformes. Légende sortie sur une ligne après révision du comité : `reparerRevision` remet les retours à la ligne (soir du 20/12). Contrôle qualité du site de nouveau au vert (version 2.11.01, accueil limité aux 60 prochaines soirées, page /agenda/).

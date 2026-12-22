@@ -47,3 +47,15 @@ test('bon plan petits prix : le titre ne promet jamais « moins de » le plafond
   assert.match(ligne, /\$\{prixMax\} € max/);
   assert.match(readFileSync(new URL('../src/coherence.mjs', import.meta.url), 'utf8'), /Number\(e\.price\) <= prixMax/);
 });
+
+test('veille 22/12 : la même soirée sous deux écritures du lieu (L\'Antre) est fusionnée, pas deux soirées du casino de Beaulieu', async () => {
+  const { memeSoiree } = await import('../src/recherche.mjs');
+  const a = { name: 'X-Mas Party By Nightcore', venue: "L'Antre Bar Électro Bar à Cocktails", city: 'Nice', start: '2026-12-26T20:00:00.000Z', url: 'https://shotgun.live/fr/events/x-mas-party-by-nightcore' };
+  const b = { name: 'XMAS PARTY BY NIGHTCORE', venue: "L'Antre Techno", city: 'Nice', start: '2026-12-26T21:00:00.000Z', url: 'https://www.instagram.com/p/DhNN3mCkfj_/' };
+  assert.equal(memeSoiree(a, b), true);
+  const c = { name: "New Year's Eve : Prohibition Edition @ Casino de Beaulieu", venue: 'Casino de Beaulieu', city: 'Beaulieu-sur-Mer', start: '2026-12-31T19:00:00.000Z' };
+  const d = { name: "31 · The Other Side · New Year's Eve · Sky Club", venue: 'Sky Club – Casino de Beaulieu', city: 'Beaulieu-sur-Mer', start: '2026-12-31T22:00:00.000Z' };
+  assert.equal(memeSoiree(c, d), false);
+  const e = { name: 'Technoël – Deuxième édition', venue: "L'Antre, Nice", city: 'Nice', start: '2026-12-26T18:00:00.000Z' };
+  assert.equal(memeSoiree(a, e), false);
+});
