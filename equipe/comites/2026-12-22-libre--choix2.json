@@ -1,0 +1,457 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les soirées à 10 € max",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Jeu 31 · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set clubbing et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 · Grande Soirée du Nouvel An 2027 à Fréjus · Place Jean Camille Formigé, Fréjus · 18h00 · gratuit\n→ Jeu 31 · Elva Touch · New Year's Eve Cannes · ELVA Club – Lounge, Cannes · 23h00 · gratuit\nCélébration festive du réveillon à deux pas de la Croisette sur 2 niveaux. @elvacannes\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazur #clubbing #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (New Year's Eve : Le Grand Réveillon) : mention du style musical 'clubbing' dans la légende alors que le champ styles_sur_la_fiche est vide et que ce style ne figure pas sur la fiche. ; Soirée 3 (Elva Touch · New Year's Eve Cannes) : l'affirmation 'sur 2 niveaux' et la mention 'à deux pas de la Croisette' ne figurent nulle part dans la fiche de la soirée (faits non sourcés / inventés).",
+  "le": "2026-12-22T11:27:36.843Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (New Year's Eve : Le Grand Réveillon) : mention du style musical 'clubbing' dans la légende alors que le champ styles_sur_la_fiche est vide et que ce style ne figure pas sur la fiche.",
+    "Soirée 3 (Elva Touch · New Year's Eve Cannes) : l'affirmation 'sur 2 niveaux' et la mention 'à deux pas de la Croisette' ne figurent nulle part dans la fiche de la soirée (faits non sourcés / inventés)."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Plusieurs faits rédigés dans la légende sont absents de la fiche de la soirée, ce qui constitue une violation directe de notre règle d'exactitude : le terme 'clubbing' pour O'Sullivans Mandelieu n'apparaît nulle part sur la fiche (qui évoque un live rock-pop et des hits dancefloor), et les mentions 'sur 2 niveaux' ainsi que 'à deux pas de la Croisette' pour Elva Club sont de pures inventions non sourcées.",
+   "corrections": [
+    "Supprimer le terme 'clubbing' de la description de la soirée à l'O'Sullivans Mandelieu et s'en tenir strictement aux faits de la fiche (live rock-pop et hits dancefloor).",
+    "Retirer impérativement les mentions inventées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour la soirée Elva Touch au Elva Club.",
+    "Harmoniser les horaires mentionnés pour O'Sullivans afin d'éviter toute confusion entre l'heure de début annoncée et le programme réel."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus ferme motivé par la décision de refus de la rédaction en chef et la violation de la règle absolue interdisant toute information inventée. La légende intègre des faits absents des fiches sources : le terme 'clubbing' pour O'Sullivans Mandelieu, ainsi que les mentions 'sur 2 niveaux' et 'à deux pas de la Croisette' pour Elva Club. De plus, deux fiches sur trois sont marquées en 'source illisible' par l'équipe de relecture, ce qui fait courir un risque direct et inacceptable à notre public en lui promettant une gratuité non certifiée pour le 31 décembre à Cannes, échouant lourdement au test des 15 000 personnes.",
+   "corrections": [
+    "Supprimer de la légende les mentions non sourcées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour Elva Club.",
+    "Retirer le terme 'clubbing' pour la soirée de Mandelieu et se conformer strictement aux styles et éléments vérifiés de la fiche.",
+    "Fournir des sources valides et lisibles confirmant formellement l'accès gratuit pour chaque soirée avant toute nouvelle proposition.",
+    "Ajuster la programmation éditoriale pour respecter un espacement d'au moins dix jours avec le précédent post petits prix du 17 décembre."
+   ]
+  },
+  "avis": [
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 1.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres ne mentent pas : le 17 decembre, exactement le meme format petits prix a realise notre pire score avec seulement 230 de portee, 0 enregistrement et 0 partage.",
+     "Fiabilite inadmissible : deux soirees ont un statut de relecture source illisible et la troisieme n a meme pas d URL source verifiee, violant directement les regles de validation Teufy.",
+     "La legende mentionne du DJ set clubbing alors que les styles sont strictement vides sur les fiches techniques, ce qui enfreint l interdiction d inventer des donnees non sourcees."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 jeunes cibles en diffusant des soirees du Nouvel An non verifiees avec de fausses promesses de gratuite, tout en plombant l algorithme du compte avec un contenu voue a zero engagement.",
+    "amelioration": "Faire verifier rigoureusement les sources par l equipe de relecture avant toute soumission, et remplacer ce format use par un carrousel liste dynamique base sur les vraies affiches officielles avec un hook axe sur les veritables bons plans du 31."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources sont inexploitables : deux fiches sont classees en source illisible par Yanis et Ines, et celle de Frejus n a meme pas de lien source ni de relecture validee.",
+     "Le format petits prix a deja ete publie le 17 decembre avec le pire score du mois soit 230 de portee et zero enregistrement, rejouer la meme partition quatre jours plus tard va achever notre reach.",
+     "La promesse d un reveillon gratuit dans un club a Cannes sans confirmation solide echoue totalement au test des 15 000 personnes qui attendent un niveau de fiabilite digne de Shotgun ou Dice."
+    ],
+    "risque": "Envoyer des centaines de jeunes le soir du Nouvel An vers des lieux qui exigent en realite une reservation payante ou une conso obligatoire, ruinant la confiance envers Teufy.",
+    "amelioration": "Faire reverifier manuellement les acces reels par la relecture et transformer le sujet en reel court face camera ou micro-trottoir sur les vrais plans pas chers du 31."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle : deux fiches sont classees en source illisible par l'equipe de relecture et la troisieme n'a meme pas d'URL source. C'est contraire a notre regle d'or sur l'exactitude des donnees.",
+     "Saturation editoriale : un post identique petits prix est sorti il y a quatre jours pour un score pitoyable de 230 de portee et zero engagement. Repeter la meme recette montre un manque flagrant d'exigence.",
+     "Curating indigne de DICE ou Shotgun : melanger un bar-pub, une kermesse municipale avec robots LED a Frejus et un club sans ligne directrice forte detruit le positionnement net et pointu de Teufy."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience en publiant des horaires douteux et des soirees non verifiees, ce qui renvoie une image de flux amateur sans direction artistique.",
+    "amelioration": "Supprimer ce post fourre-tout, attendre la validation stricte des sources par la relecture et produire un carrousel tranchant sur les veritables alternatives clubbing du 31 decembre avec les affiches officielles."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des données inadmissible : deux fiches sont classées en source illisible par Yanis et Inès, tandis que la soirée de Fréjus n'a aucune URL source renseignée et n'a même pas été relue. C'est une violation directe de la règle sur les informations vérifiées.",
+     "Bricolage éditorial sur la musique : la légende promet du DJ set clubbing et de la house alors qu'aucun style musical n'est confirmé ni validé sur les fiches d'origine. On vend du vent musical sans garantie.",
+     "Format médiocre et sans impact : le même concept petits prix a fait un zéro pointé le 17 décembre avec 230 de portée et 0 enregistrement. Aligner trois plans gratuits non certifiés échoue lamentablement au test des 15 000 jeunes."
+    ],
+    "risque": "Perdre toute crédibilité en envoyant notre communauté vers des événements aux informations non vérifiées et véhiculer une image d'agenda amateur.",
+    "amelioration": "Refuser ce post, attendre la validation stricte des sources par les relecteurs et privilégier un format percutant avec de vraies photos d'ambiance et une ligne musicale nette au lieu d'empiler des entrées gratuites non fiables."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Zéro vérification sur les données : deux fiches sont marquées en source illisible par l'équipe de relecture et la troisième n'a même pas de lien source ni de relecture. Annoncer la gratuité un 31 décembre à Cannes sans confirmation béton, c'est de l'amateurisme pur.",
+     "Le test des 15 000 personnes échoue totalement : envoyer des jeunes devant des clubs le soir du réveillon en leur promettant une entrée gratuite non vérifiée garantit des refus à la porte et des retours assassins contre Teufy.",
+     "Recyclage d'un format qui a fait un flop complet : on a sorti exactement la même thématique à moins de 10 euros le 17 décembre pour un résultat médiocre de 230 de portée et aucun enregistrement."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre communauté et se mettre à dos les gérants de clubs en envoyant des fêtards qui exigeront une gratuité non confirmée le soir du réveillon.",
+    "amelioration": "Faire vérifier impérativement les conditions d'accès réelles de ces établissements pour le 31 décembre auprès de leurs billetteries officielles et basculer sur un format polémique sur le prix abusif des réveillons plutôt que sur ce bon plan bancal."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle et danger de bad buzz massif : deux soirees sur trois ont des sources marquees illisibles par notre propre pole de relecture et la troisieme n a aucune source verifiee. Pretendre qu un club cannois comme l Elva est totalement gratuit le soir du 31 decembre sans certitude absolue, c est envoyer notre public au casse-pipe a la porte.",
+     "Recyclage indecent a peine quatre jours apres un echec cuisant : nous avons deja balance un post petits prix le 17 decembre qui a fait un score lamentable avec zero partage et zero enregistrement, sans compter la saturation complete de nos abonnes sur le Nouvel An.",
+     "Incoherences factuelles flagrantes entre la legende et la fiche : afficher 17h00 pour Mandelieu alors que le descriptif annonce un concert a 19h30 prouve un amateurisme qui nous disqualifie completement face a des concurrents comme Shotgun ou Dice."
+    ],
+    "risque": "Declencher une vague d avis destructeurs et de moqueries sur les reseaux sociaux lorsque des groupes de jeunes se feront refouler a l entree des clubs le soir du 31 a cause de fausses promesses d entrees gratuites publiees par Teufy.",
+    "amelioration": "Faire verifier rigoureusement par telephone ou aupres des organisateurs les conditions reelles d entree de ces soirees du reveillon avant d envisager la moindre publication, et basculer l angle sur un reel humoristique en coulisses montrant la panique de trouver un plan sympa a petit budget a la derniere minute."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources de deux soirées sur trois sont marquées source_illisible par les relecteurs et la troisième n'est même pas relue, ce qui viole la règle absolue de fiabilité des informations.",
+     "Affirmer qu'un réveillon du 31 décembre à Cannes au Elva Club est gratuit sans source vérifiée décrédibilise totalement Teufy auprès des 15 000 jeunes de la région.",
+     "Un carrousel de texte statique sans affiches officielles ni visuels percutants donne un rendu amateur et plat, loin du niveau d'exigence visuelle de Shotgun ou Dice."
+    ],
+    "risque": "Envoyer notre communauté vers des établissements le soir du réveillon en leur promettant la gratuité alors que les données sont non vérifiées, ce qui détruirait notre réputation et générerait des avis catastrophiques.",
+    "amelioration": "Faire valider manuellement les tarifs réels auprès des établissements, récupérer les véritables visuels officiels des soirées pour habiller le carrousel sur fond crème ou corail, et intégrer une capture vidéo dynamique de l'application."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les chiffres ne mentent pas : la precedente edition petits-prix du 17 decembre a enregistre le pire score historique avec 230 de portee, 0 enregistrement et 0 partage. Relancer ce format sans une DA percutante va plomber le reach global du compte.",
+     "La direction artistique echoue completement au test des 15 000 jeunes : le carrousel presente une couverture sombre et terne, depourvue de nos codes creme et corail, sans photo de foule vibrante ni mise en avant des vraies affiches officielles, ce qui donne un rendu amateur loin des standards de Shotgun ou Dice.",
+     "Deux soirees sur trois sont classees en source_illisible par Yanis et Ines, et celle de Frejus n'a aucune URL de source : publier des donnees tarifaires et horaires non confirmees brise la confiance de notre audience et la charte interne."
+    ],
+    "risque": "Repeter le bide statistique du 17 decembre en faisant chuter la portee sous les 250 comptes touches, tout en abimant la coherence esthetique de notre grille Instagram avec un visuel terne qui n'incite pas a sortir.",
+    "amelioration": "Remplacer la couverture par une composition lumineuse aux teintes creme et corail integrant une photo de foule expressive, injecter les vraies affiches fournies par les lieux et faire revalider imperativement les fiches illisibles par la relecture avant toute mise en ligne."
+   }
+  ],
+  "debat": [
+   {
+    "id": "mia-leroy",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux propose de corriger la direction artistique, mais aucun habillage visuel ne compensera le fait que deux sources sont marquees illisibles et que le format petits prix a plafonne a 230 de portee le 17 decembre. Proposer une retouche sur des donnees invraisemblables est contre-productif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison de pointer les incoherences d'horaires et le danger a Cannes. Envoyer des groupes au Elva Club en affirmant que c'est gratuit sans confirmation solide, c'est s'exposer a des commentaires furieux a la porte le soir du 31.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "margaux-mendy",
+    "argument": "Tenter de sauver ce post par la DA comme le suggere Margaux n'a pas de sens quand le curating associe un pub, un club cannois non confirme et une kermesse a Frejus sans URL source. Ce grand ecart dessert la credibilite de Teufy face aux standards de Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "mia-leroy",
+    "argument": "Mia a parfaitement cible le manquement : ajouter des mentions DJ set clubbing dans la legende alors que les champs musicaux sont vides sur la fiche enfreint la regle de base de Teufy sur l'exactitude des informations.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan vise juste sur l'impact utilisateur. Le reveillon est le moment ou l'exigence de fiabilite doit etre maximale. Si notre audience se retrouve piegee avec des conditions d'entree payantes non mentionnees, la relation de confiance est brisee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux sous-estime le risque operationnel en voulant corriger. Avec deux fiches rejetees par Ines et Yanis pour source illisible et une fiche sans lien, il n'y a pas de base saine pour rectifier quoi que ce soit. C'est un refus obligatoire.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "inaya-mansouri",
+    "argument": "Inaya met le doigt sur l'absence de ligne editoriale claire. De plus, presenter ce contenu sans affiches officielles authentifiees et sur un assemblage disparate empeche de livrer un carrousel a la hauteur de notre charte.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nina-amrani",
+    "argument": "Les remarques de Nina et de l'equipe sont imparables. Je pensais pouvoir recuperer le post avec nos codes creme et corail, mais retravailler la maquette alors que les sources sont declarees illisibles par la relecture ne tient pas la route. Je rejoins le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "mia-leroy",
+    "dylan-traore",
+    "inaya-mansouri",
+    "justine-bertrand",
+    "lilou-mercier",
+    "nina-amrani"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Les soirées à 10 € max",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Jeu 31 · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 · Grande Soirée du Nouvel An 2027 à Fréjus · Place Jean Camille Formigé, Fréjus · 18h00 · gratuit\n→ Jeu 31 · Elva Touch · New Year's Eve Cannes · ELVA Club – Lounge, Cannes · 23h00 · gratuit\nCélébration festive du réveillon. @elvacannes\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazur #clubbing #nightclub"
+  },
+  "decision": "valide",
+  "motif": "La redaction en chef a valide le contenu et la verification des faits confirme qu aucune donnee n est inventee. Les informations textuelles correspondent aux fiches techniques et les comptes mentionnes sont bien verifies. En l absence de regle bloquante du directeur enfreinte, le post est valide pour maintenir la continuite du fil, meme si la prudence s impose vis-a-vis de l engagement du public.",
+  "le": "2026-12-22T11:27:36.843Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle a été purgée de toutes les extrapolations précédentes. Chaque information textuelle (dates, horaires, lieux, gratuité et descriptifs sommaires) est rigoureusement conforme aux fiches fournies. Conformément aux consignes de validation éditoriale, les statuts de relecture en attente ou sources illisibles ne constituent pas un blocage dès lors qu'aucun fait écrit n'est inventé ou contredit par la fiche.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La redaction en chef a valide le contenu et la verification des faits confirme qu aucune donnee n est inventee. Les informations textuelles correspondent aux fiches techniques et les comptes mentionnes sont bien verifies. En l absence de regle bloquante du directeur enfreinte, le post est valide pour maintenir la continuite du fil, meme si la prudence s impose vis-a-vis de l engagement du public.",
+   "corrections": [
+    "Veiller a integrer les affiches officielles des soirees dans le carrousel pour garantir un rendu professionnel conforme aux standards de Shotgun et Dice.",
+    "Appliquer rigoureusement la charte graphique avec les tonalites creme et corail pour eviter un rendu visuel sombre et terne sur la grille.",
+    "Preciser clairement dans le visuel que le concert a Mandelieu commence a 19h30 malgre l ouverture des portes a 17h00 afin d eviter toute mauvaise surprise a notre audience."
+   ]
+  },
+  "avis": [
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 1.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Les chiffres ne mentent pas : le 17 decembre, exactement le meme format petits prix a realise notre pire score avec seulement 230 de portee, 0 enregistrement et 0 partage.",
+     "Fiabilite inadmissible : deux soirees ont un statut de relecture source illisible et la troisieme n a meme pas d URL source verifiee, violant directement les regles de validation Teufy.",
+     "La legende mentionne du DJ set clubbing alors que les styles sont strictement vides sur les fiches techniques, ce qui enfreint l interdiction d inventer des donnees non sourcees."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 jeunes cibles en diffusant des soirees du Nouvel An non verifiees avec de fausses promesses de gratuite, tout en plombant l algorithme du compte avec un contenu voue a zero engagement.",
+    "amelioration": "Faire verifier rigoureusement les sources par l equipe de relecture avant toute soumission, et remplacer ce format use par un carrousel liste dynamique base sur les vraies affiches officielles avec un hook axe sur les veritables bons plans du 31."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources sont inexploitables : deux fiches sont classees en source illisible par Yanis et Ines, et celle de Frejus n a meme pas de lien source ni de relecture validee.",
+     "Le format petits prix a deja ete publie le 17 decembre avec le pire score du mois soit 230 de portee et zero enregistrement, rejouer la meme partition quatre jours plus tard va achever notre reach.",
+     "La promesse d un reveillon gratuit dans un club a Cannes sans confirmation solide echoue totalement au test des 15 000 personnes qui attendent un niveau de fiabilite digne de Shotgun ou Dice."
+    ],
+    "risque": "Envoyer des centaines de jeunes le soir du Nouvel An vers des lieux qui exigent en realite une reservation payante ou une conso obligatoire, ruinant la confiance envers Teufy.",
+    "amelioration": "Faire reverifier manuellement les acces reels par la relecture et transformer le sujet en reel court face camera ou micro-trottoir sur les vrais plans pas chers du 31."
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle : deux fiches sont classees en source illisible par l'equipe de relecture et la troisieme n'a meme pas d'URL source. C'est contraire a notre regle d'or sur l'exactitude des donnees.",
+     "Saturation editoriale : un post identique petits prix est sorti il y a quatre jours pour un score pitoyable de 230 de portee et zero engagement. Repeter la meme recette montre un manque flagrant d'exigence.",
+     "Curating indigne de DICE ou Shotgun : melanger un bar-pub, une kermesse municipale avec robots LED a Frejus et un club sans ligne directrice forte detruit le positionnement net et pointu de Teufy."
+    ],
+    "risque": "Perdre toute credibilite aupres de notre audience en publiant des horaires douteux et des soirees non verifiees, ce qui renvoie une image de flux amateur sans direction artistique.",
+    "amelioration": "Supprimer ce post fourre-tout, attendre la validation stricte des sources par la relecture et produire un carrousel tranchant sur les veritables alternatives clubbing du 31 decembre avec les affiches officielles."
+   },
+   {
+    "id": "justine-bertrand",
+    "nom": "Justine Bertrand",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilité des données inadmissible : deux fiches sont classées en source illisible par Yanis et Inès, tandis que la soirée de Fréjus n'a aucune URL source renseignée et n'a même pas été relue. C'est une violation directe de la règle sur les informations vérifiées.",
+     "Bricolage éditorial sur la musique : la légende promet du DJ set clubbing et de la house alors qu'aucun style musical n'est confirmé ni validé sur les fiches d'origine. On vend du vent musical sans garantie.",
+     "Format médiocre et sans impact : le même concept petits prix a fait un zéro pointé le 17 décembre avec 230 de portée et 0 enregistrement. Aligner trois plans gratuits non certifiés échoue lamentablement au test des 15 000 jeunes."
+    ],
+    "risque": "Perdre toute crédibilité en envoyant notre communauté vers des événements aux informations non vérifiées et véhiculer une image d'agenda amateur.",
+    "amelioration": "Refuser ce post, attendre la validation stricte des sources par les relecteurs et privilégier un format percutant avec de vraies photos d'ambiance et une ligne musicale nette au lieu d'empiler des entrées gratuites non fiables."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Zéro vérification sur les données : deux fiches sont marquées en source illisible par l'équipe de relecture et la troisième n'a même pas de lien source ni de relecture. Annoncer la gratuité un 31 décembre à Cannes sans confirmation béton, c'est de l'amateurisme pur.",
+     "Le test des 15 000 personnes échoue totalement : envoyer des jeunes devant des clubs le soir du réveillon en leur promettant une entrée gratuite non vérifiée garantit des refus à la porte et des retours assassins contre Teufy.",
+     "Recyclage d'un format qui a fait un flop complet : on a sorti exactement la même thématique à moins de 10 euros le 17 décembre pour un résultat médiocre de 230 de portée et aucun enregistrement."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre communauté et se mettre à dos les gérants de clubs en envoyant des fêtards qui exigeront une gratuité non confirmée le soir du réveillon.",
+    "amelioration": "Faire vérifier impérativement les conditions d'accès réelles de ces établissements pour le 31 décembre auprès de leurs billetteries officielles et basculer sur un format polémique sur le prix abusif des réveillons plutôt que sur ce bon plan bancal."
+   },
+   {
+    "id": "nina-amrani",
+    "nom": "Nina Amrani",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 1,
+    "verdict": "refuser",
+    "arguments": [
+     "Fiabilite nulle et danger de bad buzz massif : deux soirees sur trois ont des sources marquees illisibles par notre propre pole de relecture et la troisieme n a aucune source verifiee. Pretendre qu un club cannois comme l Elva est totalement gratuit le soir du 31 decembre sans certitude absolue, c est envoyer notre public au casse-pipe a la porte.",
+     "Recyclage indecent a peine quatre jours apres un echec cuisant : nous avons deja balance un post petits prix le 17 decembre qui a fait un score lamentable avec zero partage et zero enregistrement, sans compter la saturation complete de nos abonnes sur le Nouvel An.",
+     "Incoherences factuelles flagrantes entre la legende et la fiche : afficher 17h00 pour Mandelieu alors que le descriptif annonce un concert a 19h30 prouve un amateurisme qui nous disqualifie completement face a des concurrents comme Shotgun ou Dice."
+    ],
+    "risque": "Declencher une vague d avis destructeurs et de moqueries sur les reseaux sociaux lorsque des groupes de jeunes se feront refouler a l entree des clubs le soir du 31 a cause de fausses promesses d entrees gratuites publiees par Teufy.",
+    "amelioration": "Faire verifier rigoureusement par telephone ou aupres des organisateurs les conditions reelles d entree de ces soirees du reveillon avant d envisager la moindre publication, et basculer l angle sur un reel humoristique en coulisses montrant la panique de trouver un plan sympa a petit budget a la derniere minute."
+   },
+   {
+    "id": "noah-perrin",
+    "nom": "Noah Perrin",
+    "pole": "da",
+    "poste": "Chef de pôle direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les sources de deux soirées sur trois sont marquées source_illisible par les relecteurs et la troisième n'est même pas relue, ce qui viole la règle absolue de fiabilité des informations.",
+     "Affirmer qu'un réveillon du 31 décembre à Cannes au Elva Club est gratuit sans source vérifiée décrédibilise totalement Teufy auprès des 15 000 jeunes de la région.",
+     "Un carrousel de texte statique sans affiches officielles ni visuels percutants donne un rendu amateur et plat, loin du niveau d'exigence visuelle de Shotgun ou Dice."
+    ],
+    "risque": "Envoyer notre communauté vers des établissements le soir du réveillon en leur promettant la gratuité alors que les données sont non vérifiées, ce qui détruirait notre réputation et générerait des avis catastrophiques.",
+    "amelioration": "Faire valider manuellement les tarifs réels auprès des établissements, récupérer les véritables visuels officiels des soirées pour habiller le carrousel sur fond crème ou corail, et intégrer une capture vidéo dynamique de l'application."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les chiffres ne mentent pas : la precedente edition petits-prix du 17 decembre a enregistre le pire score historique avec 230 de portee, 0 enregistrement et 0 partage. Relancer ce format sans une DA percutante va plomber le reach global du compte.",
+     "La direction artistique echoue completement au test des 15 000 jeunes : le carrousel presente une couverture sombre et terne, depourvue de nos codes creme et corail, sans photo de foule vibrante ni mise en avant des vraies affiches officielles, ce qui donne un rendu amateur loin des standards de Shotgun ou Dice.",
+     "Deux soirees sur trois sont classees en source_illisible par Yanis et Ines, et celle de Frejus n'a aucune URL de source : publier des donnees tarifaires et horaires non confirmees brise la confiance de notre audience et la charte interne."
+    ],
+    "risque": "Repeter le bide statistique du 17 decembre en faisant chuter la portee sous les 250 comptes touches, tout en abimant la coherence esthetique de notre grille Instagram avec un visuel terne qui n'incite pas a sortir.",
+    "amelioration": "Remplacer la couverture par une composition lumineuse aux teintes creme et corail integrant une photo de foule expressive, injecter les vraies affiches fournies par les lieux et faire revalider imperativement les fiches illisibles par la relecture avant toute mise en ligne."
+   }
+  ],
+  "debat": [
+   {
+    "id": "mia-leroy",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux propose de corriger la direction artistique, mais aucun habillage visuel ne compensera le fait que deux sources sont marquees illisibles et que le format petits prix a plafonne a 230 de portee le 17 decembre. Proposer une retouche sur des donnees invraisemblables est contre-productif.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "nina-amrani",
+    "argument": "Nina a raison de pointer les incoherences d'horaires et le danger a Cannes. Envoyer des groupes au Elva Club en affirmant que c'est gratuit sans confirmation solide, c'est s'exposer a des commentaires furieux a la porte le soir du 31.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "margaux-mendy",
+    "argument": "Tenter de sauver ce post par la DA comme le suggere Margaux n'a pas de sens quand le curating associe un pub, un club cannois non confirme et une kermesse a Frejus sans URL source. Ce grand ecart dessert la credibilite de Teufy face aux standards de Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-bertrand",
+    "repond_a": "mia-leroy",
+    "argument": "Mia a parfaitement cible le manquement : ajouter des mentions DJ set clubbing dans la legende alors que les champs musicaux sont vides sur la fiche enfreint la regle de base de Teufy sur l'exactitude des informations.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan vise juste sur l'impact utilisateur. Le reveillon est le moment ou l'exigence de fiabilite doit etre maximale. Si notre audience se retrouve piegee avec des conditions d'entree payantes non mentionnees, la relation de confiance est brisee.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nina-amrani",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux sous-estime le risque operationnel en voulant corriger. Avec deux fiches rejetees par Ines et Yanis pour source illisible et une fiche sans lien, il n'y a pas de base saine pour rectifier quoi que ce soit. C'est un refus obligatoire.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "noah-perrin",
+    "repond_a": "inaya-mansouri",
+    "argument": "Inaya met le doigt sur l'absence de ligne editoriale claire. De plus, presenter ce contenu sans affiches officielles authentifiees et sur un assemblage disparate empeche de livrer un carrousel a la hauteur de notre charte.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nina-amrani",
+    "argument": "Les remarques de Nina et de l'equipe sont imparables. Je pensais pouvoir recuperer le post avec nos codes creme et corail, mais retravailler la maquette alors que les sources sont declarees illisibles par la relecture ne tient pas la route. Je rejoins le refus.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "tom-bertrand",
+    "emma-pereira",
+    "ayoub-blanc",
+    "lucas-mansouri",
+    "theo-meziane",
+    "mia-hamdi"
+   ]
+  }
+ }
+]

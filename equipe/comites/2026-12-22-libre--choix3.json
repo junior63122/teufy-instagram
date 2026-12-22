@@ -1,0 +1,232 @@
+[
+ {
+  "post": {
+   "id": "libre--choix3",
+   "titre": "4 soirées à ne pas rater",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Tu connais forcément quelqu'un qui dit toujours « on verra ». Cette semaine, il n'a plus d'excuse.\n- Soirées à Nice, Beaulieu-sur-Mer et Antibes cette semaine\n\n- La plus attendue : Kaaris · Live Showcase Exclusif.\n\n→ Sam 26 · Kaaris · Live Showcase Exclusif · Sky Club – Casino de Beaulieu · 23h30 · 32 €\n@casinodebeaulieu\n→ Sam 26 · Black Code – Dress In Black · OMA, Nice · 23h55 · 14,3 €\n@oma_club_\n→ Sam 26 · SHATTA PARADISE (Shatta) · Honey Club, Antibes · 00h00\n@honeyclubjuanlespins\n→ Dim 27 · Mansory Muzik - Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 11 €\n@lantretechno @je_dis_techno_nice\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazur #shatta #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (SHATTA PARADISE) : le style « Shatta » est mentionné dans la légende alors que le champ styles_sur_la_fiche est vide. ; Soirée 4 (Mansory Muzik - Tech-House / Techno) : les styles « Techno · House » sont mentionnés dans la légende alors que le champ styles_sur_la_fiche est vide.",
+  "le": "2026-12-22T11:27:36.843Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (SHATTA PARADISE) : le style « Shatta » est mentionné dans la légende alors que le champ styles_sur_la_fiche est vide.",
+    "Soirée 4 (Mansory Muzik - Tech-House / Techno) : les styles « Techno · House » sont mentionnés dans la légende alors que le champ styles_sur_la_fiche est vide."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Des styles musicaux non renseignés dans les fiches (styles_sur_la_fiche vide) ont été ajoutés dans le texte de la légende pour SHATTA PARADISE ('Shatta') et Mansory Muzik ('Techno · House'). La règle est formelle : aucun fait ni genre musical absent de la fiche ne doit être publié.",
+   "corrections": [
+    "Supprimer la mention du style '(Shatta)' dans la ligne consacrée à la soirée SHATTA PARADISE au Honey Club.",
+    "Supprimer la mention des styles '(Techno · House)' dans la ligne consacrée à Mansory Muzik à L'Antre.",
+    "Corriger la typographie du prix d'OMA Club en affichant 14,30 € au lieu de 14,3 € pour conserver un rendu professionnel digne de Shotgun ou Dice."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus ferme motivé par le veto de la rédaction en chef et la violation directe de la règle d'or sur les données : des styles musicaux non mentionnés dans les fiches officielles ('Shatta' et 'Techno · House') ont été ajoutés dans la légende. En tant que responsable marketing, je ne peux pas exposer la marque à un risque d'erreur face à 15 000 jeunes alors que l'ensemble des sources est de surcroît marqué comme illisible par nos relecteurs.",
+   "corrections": [
+    "Supprimer strictement les mentions de styles musicaux inventées '(Shatta)' et '(Techno · House)' dans le corps du texte.",
+    "Faire vérifier et certifier l'ensemble des données sources (dates, heures, lieux, prix) par l'équipe de relecture avant d'envisager une republication.",
+    "Résoudre la contradiction tarifaire sur le showcase de Kaaris (32 € affichés contre des places annoncées dès 26 € dans la fiche) et corriger l'écriture du tarif de l'OMA Club en 14,30 €."
+   ]
+  },
+  "avis": [
+   {
+    "id": "tom-arnaud",
+    "nom": "Tom Arnaud",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Violation des règles de données : les quatre événements sont marqués en statut source illisible par l'équipe de relecture, et des genres musicaux sont ajoutés dans la légende alors que le champ des styles sur la fiche est totalement vide.",
+     "Accroche et titre génériques : '4 soirées à ne pas rater' et l'amorce sur 'on verra' manquent d'angle fort, ce qui plombe le potentiel d'enregistrements et de partages face aux standards de Shotgun ou Dice.",
+     "Incohérences de typographie et de prix : afficher 14,3 € au lieu de 14,30 € dégrade immédiatement la crédibilité et le professionnalisme du post auprès de notre cible."
+    ],
+    "risque": "Perdre la confiance de la communauté en publiant des informations non vérifiées et diluer la portée organique avec un contenu au positionnement flou.",
+    "amelioration": "Faire valider manuellement les liens Shotgun par les relecteurs, nettoyer les styles non déclarés dans la base, et requalifier le carrousel avec un angle thématique précis comme le week-end du 26 décembre."
+   },
+   {
+    "id": "paul-bertrand",
+    "nom": "Paul Bertrand",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre fiches portent le statut source_illisible assigne par les relecteurs, ce qui enfreint la regle fondamentale de non-invention des donnees de prix, horaires et lieux.",
+     "La legende extrapole des styles musicaux entre parentheses comme Shatta et Techno House alors que le champ styles_sur_la_fiche est totalement vide pour l ensemble des soirees.",
+     "D un point de vue analytique, les carrousels incontournables stagnent autour de 300 a 320 de portee avec quasi zero sauvegarde, montrant l essoufflement d un simple listing statique non certifie."
+    ],
+    "risque": "Perte de credibilite immediate aupres de notre cible de 17-30 ans si des erreurs de tarifs ou d horaires sur des soirees a Beaulieu ou Nice sont signalees en commentaire, degradant le score d engagement du compte.",
+    "amelioration": "Faire revalider manuellement les sources par les relecteurs pour certifier les donnees, supprimer les ajouts de styles non conformes et repackager ce contenu sous un angle de classement plus dynamique en valorisant le showcase exclusif de Kaaris."
+   },
+   {
+    "id": "malik-benali",
+    "nom": "Malik Benali",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Incohérence flagrante sur les prix : Kaaris est affiché à 32 euros dans le texte alors que la description indique des billets dès 26 euros, et le tarif du Honey Club est tout simplement absent.",
+     "Violation directe des règles éditoriales : des styles musicaux comme Shatta, Techno et House sont ajoutés dans la légende alors que le champ des styles sur les fiches est totalement vide.",
+     "Fiabilité zéro : les quatre soirées de la sélection ont un statut de relecture marqué en source illisible, il est hors de question d'envoyer notre communauté vers des informations non vérifiées."
+    ],
+    "risque": "Tromper les utilisateurs sur les tarifs à l'entrée et détruire la crédibilité de Teufy face à 15 000 jeunes qui attendent des informations fiables comme sur Dice ou Shotgun.",
+    "amelioration": "Faire valider manuellement les liens Shotgun par les relecteurs, harmoniser les prix d'appel exacts et retirer les mentions de genres musicaux non confirmées avant d'envisager une publication."
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "note": 3.5,
+    "verdict": "refuser",
+    "arguments": [
+     "Toutes les relectures indiquent un statut source_illisible sur l'ensemble des critères critiques, ce qui enfreint directement la règle de fiabilité absolue des données de Teufy.",
+     "Des genres musicaux comme Shatta, Techno et House sont affichés entre parenthèses dans la légende alors que le champ styles_sur_la_fiche est totalement vide pour chaque événement.",
+     "La sélection mélange maladroitement showcase rap grand public, clubbing commercial, shatta et after techno underground à 5h du matin sans fil conducteur clair, ce qui dilue l'impact auprès de nos cibles."
+    ],
+    "risque": "Perdre toute crédibilité auprès des clubbers exigeants et des établissements en publiant des informations non vérifiées issues de sources illisibles, tout en passant pour des amateurs face aux agendas concurrents.",
+    "amelioration": "Faire valider manuellement les fiches Shotgun par l'équipe pour confirmer les prix et styles, puis restructurer ce carrousel sous forme de vrai classement thématique ou par créneau horaire bien identifié."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Toutes les fiches sources sont marquees comme source_illisible par les relecteurs, ce qui rend impossible la verification fiable des dates, horaires et tarifs.",
+     "Des genres musicaux comme Shatta ou Techno et House ont ete ajoutes dans la legende alors que le champ des styles musicaux est strictement vide sur les fiches.",
+     "Il y a une incoherence tarifaire directe sur Kaaris entre le prix annonce a 32 euros et la description qui evoque des places des 26 euros."
+    ],
+    "risque": "Perte totale de credibilite aupres de notre audience si les horaires ou les tarifs affiches s averent errones a cause de sources non validees.",
+    "amelioration": "Faire verifier manuellement les liens Shotgun par l equipe pour valider les donnees brutes avant de republier, et supprimer les mentions de styles absentes des fiches."
+   },
+   {
+    "id": "dylan-lemoine",
+    "nom": "Dylan Lemoine",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Toutes les fiches sans exception sont marquees en source_illisible par les trois relecteurs humains : balancer des dates, des lieux et des prix sans verification technique directe est la recette parfaite pour un plantage public.",
+     "Les styles musicaux affiches dans la legende comme Shatta ou Techno House sont absents des fiches officielles et non confirmes par les sources, ce qui viole frontalement la regle Teufy.",
+     "Incoherence flagrante sur le showcase de Kaaris avec un prix annonce a 32 euros dans le listing alors que la description parle de places des 26 euros."
+    ],
+    "risque": "Perte totale de credibilite et vagues de commentaires negatifs de festivaliers induits en erreur sur les prix, les styles ou les horaires reels des soirees alors qu'aucune donnee n'a ete validee.",
+    "amelioration": "Faire controler manuellement les liens Shotgun par l'equipe pour valider les sources avant de generer le carrousel, et nettoyer les styles musicaux ajoutes arbitrairement dans la legende."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Violation directe de la règle d or : styles_sur_la_fiche est totalement vide pour les 4 soirées, mais la légende invente et affiche Shatta et Techno House.",
+     "Direction artistique générique et terne : le titre 4 soirées à ne pas rater manque d identité, la couverture ne met pas en valeur les vraies affiches avec notre palette crème et corail, et le post fait l impasse sur la vidéo de l appli en usage.",
+     "Fiabilité des données à revoir : les 4 fiches sont marquées source_illisible par les relecteurs et le prix de Kaaris affiche 32 euros en haut contre 26 euros dans la description."
+    ],
+    "risque": "Décrédibiliser Teufy auprès des 15 000 jeunes ciblés en publiant des données non vérifiées et en polluant la grille Instagram avec un visuel sombre et sans relief digne d un compte amateur.",
+    "amelioration": "Supprimer les styles non sourcés dans le texte, vérifier les tarifs sur Shotgun, et refaire la couverture sur fond crème avec le corail Teufy en mettant en avant l affiche officielle du showcase de Kaaris et un aperçu vidéo de l appli."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les métriques récentes montrent un décrochage net sur les carrousels avec zéro enregistrement et des portées qui stagnent autour de 300 : une couverture terne sans contraste corail ou crème et sans affiche officielle percutante ne convertira jamais les 15 000 jeunes ciblés.",
+     "Toutes les relectures affichent le statut source illisible et des styles musicaux comme Shatta ou Techno House sont injectés dans la légende alors que le champ styles sur la fiche est strictement vide, ce qui enfreint directement nos règles de validation.",
+     "Le titre générique 4 soirées à ne pas rater manque de punch analytique et le pricing est bancal, avec 32 euros affichés pour Kaaris contre 26 euros dans la description et une absence de tarif pour Honey Club."
+    ],
+    "risque": "Perdre toute crédibilité auprès de notre audience face à des plateformes comme Shotgun ou Dice en diffusant des données non vérifiées, tout en maintenant un taux d'enregistrement à zéro à cause d'une DA trop sombre dans la grille.",
+    "amelioration": "Rétablir la conformité des sources avec les relecteurs, retirer les styles inventés, caler le prix exact de Kaaris et retravailler la première slide avec un fond corail, une typographie lisible et de vrais visuels de foule ou affiches pour doper les partages."
+   }
+  ],
+  "debat": [
+   {
+    "id": "tom-arnaud",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis veut tenter de corriger la direction artistique, mais le fond du probleme est technique : les quatre fiches sont bloquees en source illisible. Aucun travail graphique en creme et corail ne sauvera un carrousel dont les donnees fondamentales sont invérifiables.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "paul-bertrand",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux note a juste titre le decrochage des sauvegardes, mais publier des tarifs contradictoires comme les 32 euros de Kaaris face aux 26 euros annonces ailleurs detruirait definitivement notre credibilite aupres des 15 000 jeunes qui nous suivent.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "malik-benali",
+    "repond_a": "camille-ferrari",
+    "argument": "Camille a parfaitement cible le danger des incoherences financieres. Entre l absence de prix pour le Honey Club, la coquille sur OMA a 14,3 euros et le flou total sur Kaaris, c est un non-sens commercial absolu.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "tom-arnaud",
+    "argument": "Tom souligne tres justement l invention des genres. Glisser Shatta ou Techno House entre parentheses alors que les champs officiels sont vides trahit la charte Teufy et nuit a notre credibilite aupres des connaisseurs de la scene electronique.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur met en avant le melange indigeste entre showcase rap grand public et after tekno a 5h du matin. Sur le plan narratif, il est impossible de raconter une promesse forte et coherente a notre communaute avec un tel grand ecart sans sources fiables.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dylan-lemoine",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis espere un sauvetage via des corrections, mais balancer des horaires et des soirees basees sur un statut source illisible generalise, c est tendre le baton pour se faire lyncher en commentaires des le samedi soir.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "dylan-lemoine",
+    "argument": "Dylan a totalement raison sur le risque d explosion en commentaires. Face a quatre fiches integralement invalidees par la relecture et des styles inventes, aucune retouche visuelle ne suffira a sauver ce carrousel. Je bascule sur un refus net.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "malik-benali",
+    "argument": "Malik a raison, le test des 15 000 personnes n est pas valide des lors que les prix sont faux et les sources illisibles. Inutile d ajuster la grille si la donnee brute est defaillante des le depart. Je rejoins l avis general.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "tom-arnaud",
+    "paul-bertrand",
+    "malik-benali",
+    "arthur-nguyen",
+    "camille-ferrari",
+    "dylan-lemoine"
+   ]
+  }
+ }
+]

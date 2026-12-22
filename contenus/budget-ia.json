@@ -2,22 +2,23 @@
  "mois": "2026-12",
  "jour": "2026-12-22",
  "total": {
-  "tavily": 511,
-  "groq": 3006,
-  "anthropic": 262,
-  "gemini": 454
+  "tavily": 529,
+  "groq": 3009,
+  "anthropic": 263,
+  "gemini": 561
  },
  "aujourdhui": {
-  "groq": 99,
-  "gemini": 20,
-  "tavily": 26
+  "groq": 102,
+  "gemini": 127,
+  "tavily": 44,
+  "anthropic": 1
  },
- "euros_jour": 0.332,
- "euros_mois": 9.44,
+ "euros_jour": 1.886,
+ "euros_mois": 10.994,
  "euros_ia": {
   "anthropic": {
-   "jour": 0,
-   "mois": 4.42
+   "jour": 0.01,
+   "mois": 4.43
   },
   "tavily": {
    "jour": 0,
@@ -28,8 +29,8 @@
    "mois": 0
   },
   "gemini": {
-   "jour": 0.332,
-   "mois": 5.02
+   "jour": 1.876,
+   "mois": 6.564
   }
  }
 }

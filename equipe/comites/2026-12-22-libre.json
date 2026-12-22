@@ -1,0 +1,454 @@
+[
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Afrochella Mountain à Isola 2000",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "L'afrobeat et le shatta débarquent en haut des pistes\n\nAfrochella Mountain Edition 2027 s’installe à Isola 2000 avec navettes directes au départ de Nice et formules packagées.\n\nFini d'attendre l'été pour danser dehors : cette fois, c’est grosse ambiance sur la neige à 2 000 mètres d'altitude.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Afrochella Mountain à Isola 2000 : les styles musicaux afrobeat et shatta mentionnés dans la légende ne figurent pas dans la fiche source, qui indique uniquement un festival afro-caribéen. ; Afrochella Mountain à Isola 2000 : la mention de navettes directes n'est pas sourcée dans la fiche, qui mentionne seulement un transport depuis Nice.",
+  "le": "2026-12-22T11:27:36.843Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 18,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Afrochella Mountain à Isola 2000 : les styles musicaux afrobeat et shatta mentionnés dans la légende ne figurent pas dans la fiche source, qui indique uniquement un festival afro-caribéen.",
+    "Afrochella Mountain à Isola 2000 : la mention de navettes directes n'est pas sourcée dans la fiche, qui mentionne seulement un transport depuis Nice."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La legende contient des informations inventees qui ne figurent pas dans la fiche source : les styles musicaux afrobeat et shatta ne sont mentionnes nulle part (la fiche parle exclusivement de festival afro-caribeen), et les navettes directes sont une extrapolation du transport depuis Nice. Conformement a la regle absolue de Teufy, aucun fait non source ne doit etre publie.",
+   "corrections": [
+    "Supprimer toute reference a l afrobeat et au shatta et s en tenir strictement a la qualification officielle de festival afro-caribeen issue de la fiche source.",
+    "Remplacer l affirmation navettes directes par la formulation exacte transport depuis Nice.",
+    "Ajouter les donnees logistiques fondamentales presentes dans la source : les dates des deux sessions (4 au 6 mars 2027 pour le Ski Festival et 11 au 14 mars 2027 pour Whine & Snow) ainsi que la fourchette de prix des packs (de 90 euros a 550 euros).",
+    "Remplacer le visuel d ambiance generique par l affiche officielle ou des images reelles de l evenement sur un gabarit conforme a la direction artistique de Teufy."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La redaction en chef a refuse le post et la verification des faits est negative. Le texte viole la regle non negociable de Teufy sur l'exactitude des sources en inventant des styles musicaux absents de la fiche (afrobeat et shatta alors que seule la mention festival afro-caribeen est attestee) et en extrapolant des navettes directes a partir d'un simple transport depuis Nice.",
+   "corrections": [
+    "Supprimer toute mention des termes afrobeat et shatta pour s'en tenir strictement a la qualification de festival afro-caribeen issue de la fiche source.",
+    "Remplacer l'expression navettes directes par la formulation exacte transport depuis Nice issue de la source.",
+    "Ajouter les dates precises indispensables a l'organisation des jeunes (du 4 au 6 mars 2027 pour le Ski Festival et du 11 au 14 mars 2027 pour Whine & Snow) ainsi que la fourchette de prix des packs (de 90 a 550 euros).",
+    "Remplacer le visuel d'ambiance generique par l'affiche officielle de l'evenement sur un gabarit lumineux respectant la direction artistique de Teufy."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Infraction directe a la regle des sources : la legende invente les styles afrobeat et shatta alors que la fiche source mentionne uniquement un festival afro-caribeen.",
+     "Absence totale des donnees cles de conversion : les dates exactes (4 au 6 mars et 11 au 14 mars 2027) ainsi que la fourchette de prix (90 a 550 euros) sont omises, ce qui empeche tout enregistrement utile selon mes analyses de performance.",
+     "Le format Reel flash survole le sujet sans exploiter la valeur concrete des packs transport et hebergement, alors que nos chiffres montrent qu il faut du contenu hautement actionnable pour transformer la portee."
+    ],
+    "risque": "Generer de la mefiance chez les 17-30 ans avec des promesses musicales non sourcees et perdre l opportunite de clics vers l application par manque d informations pratiques.",
+    "amelioration": "Supprimer les termes afrobeat et shatta pour s aligner sur la source (festival afro-caribeen), integrer les dates exactes, mentionner les tarifs a partir de 90 euros et integrer une sequence montrant l application Teufy pour reserver le transport depuis Nice."
+   },
+   {
+    "id": "leila-chaouch",
+    "nom": "Leïla Chaouch",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le concept d'un festival afro-caribéen à Isola 2000 avec transport depuis Nice est une opportunité majeure pour capter les étudiants, et nos chiffres récents prouvent que le format Reel surperforme largement avec 699 comptes touchés contre 300 en moyenne sur les autres formats.",
+     "La légende fait l'impasse sur les dates précises (4-6 mars et 11-14 mars 2027) et sur les tarifs (dès 90 euros avec pack transport), ce qui détruit le potentiel d'enregistrements, métrique essentielle pour pousser le contenu dans l'algorithme Instagram.",
+     "La fiche source mentionne un festival afro-caribéen sans spécifier nommément l'afrobeat ou le shatta, ce qui enfreint la règle stricte de Teufy interdisant d'ajouter des styles musicaux absents de la source."
+    ],
+    "risque": "Diffuser une annonce d'événement sans dates ni prix crée un manque de crédibilité face aux standards de Shotgun ou Dice et bride le taux d'enregistrement indispensable à la viralité du Reel.",
+    "amelioration": "Ajouter les dates exactes des deux sessions (4 au 6 mars et 11 au 14 mars 2027), mentionner le tarif d'accès dès 90 euros incluant transport et forfaits, et remplacer 'afrobeat et shatta' par 'festival afro-caribéen' conformément à la source."
+   },
+   {
+    "id": "assia-lambert",
+    "nom": "Assia Lambert",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche source indique festival afro-caribeen et non afrobeat ou shatta, ce qui contrevient a la regle stricte de Teufy interdisant d'ajouter un style absent de la source.",
+     "L'absence totale des dates precises (du 4 au 6 mars et du 11 au 14 mars 2027) et des tarifs (de 90 a 550 euros) ruine le potentiel d'enregistrements, alors que nos donnees montrent que les posts sans elements concrets restent a zero sauvegarde.",
+     "Le format reel genere notre meilleure portee (699 vues sur le dernier reel contre 300 en moyenne sur les carousels), mais cette audience 25-30 ans ne convertira pas sans donnees logistiques claires sur les formules et le transport."
+    ],
+    "risque": "Perdre l'interet des 25-30 ans qui attendent un niveau de service type Shotgun avec dates et prix nets, entrainant un taux d'enregistrement nul et un engagement sterile.",
+    "amelioration": "Remplacer shatta et afrobeat par afro-caribeen, puis integrer directement dans le texte les dates des deux sessions de mars 2027, la grille tarifaire des packs des 90 euros et l'appel a l'action precis pour enregistrer le post."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le positionnement est pile dans la tendance forte de la saison reperee sur Shotgun : les festivals de musique urbaine en station attirent massivement notre cible des 17-30 ans, ce qui assure un fort potentiel d enregistrements.",
+     "La legende fait l impasse sur des informations capitales pourtant presentes dans la source : les dates precises du 4 au 14 mars 2027 et le prix d entree a partir de 90 euros avec navette depuis Nice manquent cruellement pour declencher des reservations.",
+     "Attention au respect strict des faits : la source parle de festival afro-caribeen et non explicitement de shatta ou afrobeat, il faut securiser le wording conformement a la charte Teufy."
+    ],
+    "risque": "Perdre tout l interet de conversion et de partage pratique aupres des 15 000 jeunes si les dates et les tarifs ne figurent pas directement dans le texte du Reel.",
+    "amelioration": "Ajouter les deux sessions precises (Ski Festival du 4 au 6 mars et Whine & Snow du 11 au 14 mars 2027), mentionner l acces des 90 euros avec transport depuis Nice, et synchroniser la video avec l affiche officielle et une vue dynamique de l application Teufy."
+   },
+   {
+    "id": "laura-nguyen",
+    "nom": "Laura Nguyen",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche source parle d'un festival afro-caribéen mais ne mentionne nulle part afrobeat ou shatta, ce qui enfreint la règle interne sur les styles inventés.",
+     "Il manque l'essentiel pour un festival à package : aucune mention des dates (du 4 au 14 mars 2027) ni du prix d'appel (dès 90 euros) dans la légende, ce qui casse l'utilité pratique.",
+     "Le potentiel d'enregistrement et de viralité est fort sur Isola 2000, mais l'absence de call-to-action vers l'application Teufy ou teufyparty.com rate une occasion nette d'acquisition."
+    ],
+    "risque": "Perdre en crédibilité auprès de la cible 17-30 ans habituée aux standards précis de Shotgun ou Dice, en publiant une annonce d'événement sans dates ni repères tarifaires.",
+    "amelioration": "Remplacer les genres non sourcés par festival afro-caribéen, ajouter impérativement les dates (4-14 mars 2027), la fourchette de prix (dès 90 euros avec options pass, ski et navette depuis Nice), et intégrer un aperçu de l'écran de l'événement dans l'application Teufy au montage vidéo."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Tu oublies l'essentiel pour convertir : aucune date n'apparaît dans la légende alors que la source précise du 4 au 14 mars 2027. Sans date précise, personne ne réserve ni ne bloque son week-end.",
+     "Règle Teufy violée : la source parle de festival afro-caribéen, tu as rajouté shatta de nulle part. On n'invente aucun style musical non sourcé.",
+     "Le concept a un gros potentiel de viralité pour les 17-30 ans et peut exploser notre record de 699 vues sur le format Reel, à condition de poser les chiffres concrets au lieu de faire du blabla flou."
+    ],
+    "risque": "Perdre les partages et les enregistrements parce que le public n'a ni les dates ni la fourchette de prix, laissant le post au niveau d'un teaser creux sans utilité pratique.",
+    "amelioration": "Ajoute les deux sessions (Ski Festival du 4 au 6 mars, Whine & Snow du 11 au 14 mars 2027), mentionne le prix d'entrée à 90 euros et recadre le genre musical sur afro-caribéen comme stipulé dans la source."
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'histoire est excellente pour notre cible 25-30 ans : transposer l'énergie d'un festival afro-caribéen sur les pistes d'Isola 2000 crée un récit visuel puissant qui rivalise avec les formats d'altitude européens.",
+     "Infraction directe à la règle Teufy sur les styles musicaux : la fiche source mentionne uniquement un festival afro-caribéen, les termes afrobeat et shatta n'y figurent pas et ne doivent pas être extrapolés.",
+     "Le post manque de précision logistique digne de Dice ou Shotgun : pour un événement à packages, omettre les deux créneaux distincts (4-6 mars et 11-14 mars) et le tarif d'entrée à 90 € pénalise l'utilité du contenu."
+    ],
+    "risque": "Perdre en crédibilité auprès de notre audience si la programmation effective ne correspond pas aux sous-genres avancés et générer de la confusion sur les dates de réservation des packs.",
+    "amelioration": "Remplacer l'accroche par les termes exacts de la source (festival afro-caribéen) et structurer la légende avec les dates des deux formats (Ski Festival du 4 au 6 mars, Whine & Snow du 11 au 14 mars) ainsi que le prix d'appel des pass."
+   },
+   {
+    "id": "laura-pereira",
+    "nom": "Laura Pereira",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "L'histoire a un potentiel monstre : transposer l'esprit afro-caribéen à deux mille mètres sur la neige, c'est le genre de friction visuelle et culturelle qui secoue le flux Teufy et fait jaser en commentaire.",
+     "Faute professionnelle sur les styles musicaux : la source mentionne un festival afro-caribéen et Whine and Snow, mais nulle part les termes shatta ou afrobeat. Selon la règle Teufy, interdiction formelle d'ajouter un genre non présent dans le texte source.",
+     "Le storytelling oublie le concret : tu balances du rêve sur Isola 2000 mais tu zappes les dates précises de mars 2027 et la fourchette de prix, ce qui empêche les potes de vraiment s'organiser."
+    ],
+    "risque": "Perdre la confiance de la communauté et passer pour des amateurs en inventant des sous-genres musicaux non validés par l'organisation tout en omettant la date de l'événement.",
+    "amelioration": "Recadrer l'accroche sur le terme exact festival afro-caribéen, caler les dates du 4 au 14 mars 2027 dès la deuxième ligne avec la mention des packs à partir de 90 euros, et transformer la question finale en duel clivant en story pour polariser la commu entre puristes du ski et clubbers de l'extrême."
+   },
+   {
+    "id": "mathis-romano",
+    "nom": "Mathis Romano",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement a un potentiel viral énorme sur notre cible 17-30 ans avec le concept festival afro-caribéen sur les pistes d'Isola 2000.",
+     "La légende oublie les informations clés indispensables pour faire pro : les dates de mars 2027 et le prix de départ des packs.",
+     "La mention du shatta est une extrapolation non sourcée alors que le texte officiel parle uniquement de festival afro-caribéen."
+    ],
+    "risque": "Perdre en crédibilité auprès des 15 000 jeunes en publiant une annonce incomplète sans dates ni prix, ce qui génère de la frustration plutôt que des enregistrements.",
+    "amelioration": "Ajouter les dates officielles du 4 au 14 mars 2027, mentionner les packs dès 90 euros avec navette depuis Nice, et remplacer shatta par les termes exacts de la source."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "D'un point de vue analytique, le format Reel est le seul qui surperforme sur nos statistiques récentes (699 de portée le 19/12 contre une moyenne de 300 sur les carrousels), le choix de diffusion est donc cohérent.",
+     "La légende omet les données transactionnelles fondamentales : aucune mention des dates exactes (4 au 14 mars 2027) ni de la grille tarifaire (packs dès 90 euros), ce qui condamne le taux d'enregistrement à zéro.",
+     "Le texte simplifie à l'excès sans segmenter les deux formats identifiés par la source, à savoir le Ski Festival et la session Whine and Snow, ce qui affaiblit la proposition de valeur auprès du cœur de cible."
+    ],
+    "risque": "Faire de la portée purement passive sans conversion ni sauvegarde, l'utilisateur n'ayant ni les dates pour bloquer son week-end ni le prix d'appel pour évaluer l'offre.",
+    "amelioration": "Ajouter explicitement dans le corps du texte les deux sessions (Ski Festival du 4 au 6 mars, Whine & Snow du 11 au 14 mars 2027), le prix d'appel à 90 euros et la mention des navettes depuis Nice avec redirection vers teufyparty.com."
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les dates exactes sont totalement absentes de la legende alors que l'evenement est scinde en deux sessions bien distinctes du 4 au 6 mars et du 11 au 14 mars 2027.",
+     "Le terme shatta est ajoute dans l'accroche alors qu'il ne figure pas dans le texte source qui mentionne uniquement un festival afro-caribeen.",
+     "La grille tarifaire demarrant a 90 euros n'est pas indiquee, ce qui prive le public d'une information decisive pour reserver son pack et sa navette depuis Nice."
+    ],
+    "risque": "Frustrer les utilisateurs qui cherchent immediatement quand partir et passer pour un relais d'information approximatif incapable de donner les bases d'un agenda pro.",
+    "amelioration": "Ajouter les dates des deux sessions ainsi que le prix d'appel des 90 euros dans la legende, et remplacer shatta par les termes exacts de la source sur l'univers afro-caribeen."
+   },
+   {
+    "id": "arthur-lambert",
+    "nom": "Arthur Lambert",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La règle Teufy sur les styles musicaux est enfreinte : la source indique un festival afro-caribéen, mais ne mentionne nulle part textuellement les termes afrobeat et shatta.",
+     "La légende omet complètement les dates de l'événement, alors que pour un week-end packagé en station en mars 2027, la cible 25-30 ans a impérativement besoin des dates pour planifier et réserver.",
+     "Le concept a un potentiel viral massif qui rappelle les grands formats parisiens délocalisés en altitude, idéal pour faire exploser nos partages et enregistrements si les détails pratiques sont posés."
+    ],
+    "risque": "Frustrer l'audience avec un manque d'informations concrètes sur les dates et risquer une contestation sur la programmation musicale en inventant des genres non mentionnés dans la source.",
+    "amelioration": "Remplacer l'accroche par les termes exacts de la source, mentionner clairement les dates des deux sessions en mars 2027 et indiquer le prix d'entrée des premiers packs à partir de 90 euros."
+   },
+   {
+    "id": "pauline-saidi",
+    "nom": "Pauline Saidi",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 6.2,
+    "verdict": "corriger",
+    "arguments": [
+     "Le sujet shatta et afrobeat en station colle parfaitement a notre cible des 17-30 ans et la question finale ouvre bien l'espace commentaire sur un debat de soiree, ce qui maximise le taux d'engagement organique.",
+     "La legende souffre d'un manque critique de donnees operationnelles indispensables a un produit type festival : les dates precises des deux sessions en mars 2027 ainsi que la fourchette tarifaire des packs sont totalement absentes du texte alors qu'elles figurent dans la fiche source.",
+     "Pour un format d'anticipation sur un sejour complet a Isola 2000, l'absence de dates rend le post purement decoratif au lieu de generer de la valeur d'usage, des sauvegardes et des redirections vers l'agenda de teufyparty.com comme le font Shotgun ou DICE."
+    ],
+    "risque": "Perdre toute credibilite aupres des 15 000 jeunes cibles en diffusant une annonce d'evenement qui oublie d'indiquer les dates exactes et les tarifs, entrainant des questions frustrees en commentaire sans conversion vers notre agenda.",
+    "amelioration": "Integrer explicitement dans le corps de la legende les deux sessions officielles (Ski Festival du 4 au 6 mars et Whine & Snow du 11 au 14 mars 2027), preciser les tarifs d'acces allant de 90 a 550 euros selon les packs, et ajouter un call-to-action pour reserver ou enregistrer le post afin de planifier le depart depuis Nice."
+   },
+   {
+    "id": "ines-barbier",
+    "nom": "Inès Barbier",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Les dates exactes (4 au 6 mars et 11 au 14 mars 2027) et les tarifs (packs de 90 € à 550 €) sont totalement absents de la légende alors qu'ils sont cruciaux pour déclencher des réservations.",
+     "La règle stricte sur les sources n'est pas respectée : le texte source parle de festival afro-caribéen, les termes afrobeat et shatta n'y figurent pas explicitement.",
+     "Le format vidéo est le seul qui tire nos chiffres vers le haut (699 de portée sur le dernier reel contre une moyenne de 300 sur le reste), mais sans data concrète, le taux d'enregistrement sera nul."
+    ],
+    "risque": "Diffuser une annonce évasive qui ne convertit pas, faisant passer Teufy pour un simple compte de rumeurs plutôt que pour un agenda prescripteur rigoureux comme Shotgun ou Dice.",
+    "amelioration": "Ajouter immédiatement les dates de mars 2027, le prix de départ à 90 € avec navettes depuis Nice, recadrer le style musical sur afro-caribéen selon la fiche et s'assurer que le visuel vidéo montre une vraie foule en festival."
+   },
+   {
+    "id": "elias-rolland",
+    "nom": "Elias Rolland",
+    "pole": "redaction",
+    "poste": "Rédacteur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "L'histoire est excellente et le dilemme posé entre ski le matin et DJ set sur les pistes colle parfaitement a notre cible des 17-30 ans, avec une vibe caribéenne en altitude tres excitante.",
+     "Infraction nette a la regle Teufy sur les genres musicaux : la fiche source parle d'un festival afro-caribéen et de scenes urbaines, mais les termes afrobeat et shatta n'y apparaissent nulle part.",
+     "La legende oublie d'indiquer les dates de l'evenement, a savoir du 4 au 14 mars 2027, ce qui empeche le public de se projeter et d'organiser son depart depuis Nice."
+    ],
+    "risque": "Perdre la confiance de la communaute et des organisateurs en annoncant des styles specifiques non confirmés officiellement et en omettant la periode exacte des festivites.",
+    "amelioration": "Remplacer la mention afrobeat et shatta par festival afro-caribéen conformement a la source, et preciser d'entree de jeu les dates des deux sessions de mars 2027 dans la legende."
+   },
+   {
+    "id": "axel-camara",
+    "nom": "Axel Camara",
+    "pole": "data",
+    "poste": "Analyste performance",
+    "note": 4.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Violation de la règle stricte sur les styles musicaux : le terme 'shatta' est absent de la source officielle, qui mentionne uniquement un festival afro-caribéen.",
+     "Omission critique des dates (4 au 14 mars 2027) et des tarifs dans la légende : sans repères temporels, le post rate le test des 15 000 jeunes et ne génère aucun enregistrement utile.",
+     "L'accroche et l'appel à l'action restent trop génériques pour un Reel : poser une question bateau 'ski ou DJ set' n'apporte ni la force d'un POV percutant ni la valeur d'une vraie annonce événementielle."
+    ],
+    "risque": "Perdre en crédibilité en affirmant un genre musical non sourcé tout en générant un taux d'abandon élevé car les groupes d'amis ne peuvent pas s'organiser sans les dates exactes.",
+    "amelioration": "Supprimer la mention de shatta, intégrer explicitement les deux sessions de mars 2027 avec la mention du pack 4 Friends dès 90 euros, et structurer le Reel avec un angle POV sur l'organisation du départ de Nice pour déclencher le partage de groupe."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le visuel est une photo d'ambiance générique qui viole la règle absolue de montrer le sujet en vrai : on ne voit ni l'affiche officielle d'Afrochella, ni le lieu Isola 2000, ni le programme. C'est du vent visuel.",
+     "La couverture est trop sombre et terne pour une appli de soirée. Dans la grille, ça fait 'triste' et ça ne donne aucune envie de sortir, contrairement à la DA qui exige de la lumière et de la couleur.",
+     "La légende parle de 'shatta' et de 'navettes directes' sans que ce soit clairement sourcé dans la fiche fournie, et le ton est trop mou pour un format 'flash' qui doit piquer."
+    ],
+    "risque": "Publier une image d'ambiance sans le sujet réel (l'affiche ou le lieu) crée un décalage de confiance immédiat avec l'utilisateur, qui ne voit pas le produit qu'on lui vend.",
+    "amelioration": "Remplacer la photo d'ambiance par l'affiche officielle d'Afrochella Mountain ou une vraie photo de la station Isola 2000 avec le logo du festival bien visible, et éclaircir le rendu pour qu'il tienne la route dans la grille."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6.5,
+    "verdict": "corriger",
+    "arguments": [
+     "La couverture est trop sombre et terne : dans la grille, elle se fond dans le noir et ne donne pas l'envie de sortir, contrairement à la DA qui exige de la lumière et de la vitalité.",
+     "Le visuel ne montre pas le sujet en vrai : on voit une ambiance nocturne générique, mais aucune affiche officielle d'Afrochella ni élément distinctif du festival, ce qui viole la règle de montrer le sujet.",
+     "Le titre 'Un festival afro sur la neige d'Isola ?' est interrogatif et flou, alors que l'actu est une annonce concrète avec dates et packs : on doit vendre la certitude, pas poser une question."
+    ],
+    "risque": "Le post passe inaperçu dans la grille à cause du manque de luminosité et de l'absence d'élément visuel fort (affiche), ce qui réduit la portée et les enregistrements.",
+    "amelioration": "Remplacer la couverture par l'affiche officielle d'Afrochella Mountain ou une photo de jour en altitude avec neige et DJ set, et reformuler le titre en 'Afrochella débarque à Isola 2000 (4-14 mars)' pour être direct et percutant."
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison de pointer la faiblesse visuelle, mais refuser le post serait du gachis alors que le concept cartonne : il suffit d'exiger l'affiche officielle et de reintegrer les dates du 4 au 14 mars ainsi que les tarifs des packs pour declencher des enregistrements.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "leila-chaouch",
+    "repond_a": "pauline-saidi",
+    "argument": "Pauline a raison sur l'engagement en commentaire, mais sans les dates precises ni le tarif d'appel a 90 euros, les gens ne partageront pas la video a leurs potes pour reserver leur sejour.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "assia-lambert",
+    "repond_a": "valentin-esposito",
+    "argument": "Valentin analyse tres bien la situation : nos Reels crevent le plafond de portee, mais faire 700 vues sans aucune sauvegarde parce qu'on a masque les dates et les packs hebergement ne sert a rien.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "margaux-mendy",
+    "argument": "Je rejoins Margaux sur l'impact de marque : pour rivaliser avec la credibilite de Shotgun ou Dice, on ne peut pas publier une cover sombre sans l'affiche reelle du festival ni mention de ses dates officielles.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-nguyen",
+    "repond_a": "samy-camara",
+    "argument": "Samy pointe le vrai blocage : comment veux-tu qu'on valorise les packs et le partenariat transport depuis Nice si le prix de 90 euros et les week-ends concernes ne sont meme pas ecrits dans la legende ?",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim veut couper court au debat, mais l'actu d'Afrochella a Isola 2000 est bien trop puissante pour etre jetee : on impose l'affiche officielle, on degage le mot shatta non source et on pose les dates.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "adam-ricci",
+    "repond_a": "clement-diallo",
+    "argument": "Clement a parfaitement raison : segmenter clairement les deux sessions du 4 au 6 mars et du 11 au 14 mars est indispensable pour structurer l'information comme un vrai media prescripteur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-pereira",
+    "repond_a": "mathis-romano",
+    "argument": "Mathis a vu juste sur le texte : on n'a pas besoin d'extrapoler des sous-genres pour rendre l'histoire excitante, l'energie d'un festival afro-caribeen a 2000 metres d'altitude se suffit a elle-meme si on pose les faits.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mathis-romano",
+    "repond_a": "arthur-lambert",
+    "argument": "Arthur rappelle la regle fondamentale : on remplace afrobeat et shatta par festival afro-caribeen, on ajoute les dates de mars et le tarif d'appel, et on obtient un texte impeccable.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "axel-camara",
+    "argument": "Axel prouve par les chiffres qu'un Reel sans donnee logistique est un coup d'epee dans l'eau : integrer les packs de 90 a 550 euros est la seule maniere de convertir l'attention en engagement durable.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clement-diallo",
+    "repond_a": "agathe-dupuis",
+    "argument": "Agathe a raison sur la gravite de l'infraction : inventer des styles musicaux non confirmes par l'organisation met Teufy en porte-a-faux direct avec les producteurs de l'evenement.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "arthur-lambert",
+    "repond_a": "laura-nguyen",
+    "argument": "Laura a raison sur l'utilite du contenu : sans les dates et le lien d'intention vers les navettes a Nice, on ne renvoie aucune valeur vers l'agenda web et on rate notre mission d'information.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "pauline-saidi",
+    "repond_a": "ines-barbier",
+    "argument": "Ines resume parfaitement le risque de reputation : balancer un teaser vague sans dates ni prix des formules nous ferait passer pour des amateurs alors que le produit merite un traitement rigoureux.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "ines-barbier",
+    "repond_a": "adam-ricci",
+    "argument": "Adam souligne exactement ce qui nous separe des references du marche : la fiabilite des faits est non negociable, on doit s'en tenir aux termes du communique officiel.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elias-rolland",
+    "repond_a": "sabrina-colombo",
+    "argument": "Sabrina a raison sur l'interet du public : les jeunes veulent monter en station pour cet evenement, donnons-leur les dates de mars 2027 et le tarif au lieu de rester dans le flou.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "axel-camara",
+    "repond_a": "assia-lambert",
+    "argument": "Assia a totalement raison sur les metriques : la portee video ne construit pas une marque sans conversion, il faut exiger l'affichage net du tarif a 90 euros et de la periode.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux confirme que l'image sombre sans l'affiche officielle trahit la charte Teufy. Si l'equipe s'engage a remplacer le visuel par la vraie affiche du festival et a injecter les dates, je passe a corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim pose la condition non negociable : on supprime l'ambiance sombre actuelle, on incruste l'affiche officielle d'Afrochella sur un gabarit lumineux conforme a notre DA et on valide.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "agathe-dupuis",
+    "leila-chaouch",
+    "assia-lambert",
+    "sabrina-colombo",
+    "laura-nguyen",
+    "samy-camara",
+    "adam-ricci",
+    "laura-pereira",
+    "mathis-romano",
+    "valentin-esposito",
+    "clement-diallo",
+    "arthur-lambert",
+    "pauline-saidi",
+    "ines-barbier",
+    "elias-rolland",
+    "axel-camara"
+   ]
+  }
+ }
+]
