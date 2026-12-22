@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:akeem-garrison-live-reggae-from-jamaica-2027-02-05@teufy
+DTSTAMP:20261222T194211Z
+DTSTART:20270205T190000Z
+DTEND:20270205T233000Z
+SUMMARY:AKEEM GARRISON – Live Reggae from Jamaica
+LOCATION:Le Quartier du Poulpe\, 34 boulevard Auguste Raynaud\, 06100 Nice
+DESCRIPTION:Le chanteur jamaïcain Akeem Garrison en concert live reggae et
+  sound system à Nice.\nBillets : https://www.eventbrite.com/e/akeem-garri
+ son-live-reggae-from-jamaica-tickets-2006820476066\nVia Teufy @teufy_offic
+ ial
+URL:https://www.eventbrite.com/e/akeem-garrison-live-reggae-from-jamaica-ti
+ ckets-2006820476066
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : AKEEM GARRISON – Live Reggae from Jamaica
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : AKEEM GARRISON – Live Reggae from Jamaica
+END:VALARM
+END:VEVENT
+END:VCALENDAR
