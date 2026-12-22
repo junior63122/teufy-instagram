@@ -553,7 +553,7 @@
  },
  "tandem83": {
   "ok": false,
-  "le": "2026-12-11T21:22:54.407Z"
+  "le": "2026-12-22T09:14:07.170Z"
  },
  "masshysteria_official": {
   "ok": true,
@@ -1913,11 +1913,11 @@
  },
  "lieusecret": {
   "ok": false,
-  "le": "2026-12-15T06:32:33.277Z"
+  "le": "2026-12-22T09:13:59.739Z"
  },
  "lieu_secret": {
   "ok": false,
-  "le": "2026-12-15T06:32:33.428Z"
+  "le": "2026-12-22T09:13:59.856Z"
  },
  "lieu.secret": {
   "ok": true,
@@ -1929,19 +1929,19 @@
  },
  "lieusecret_officiel": {
   "ok": false,
-  "le": "2026-12-15T06:32:33.571Z"
+  "le": "2026-12-22T09:13:59.965Z"
  },
  "lieusecretofficiel": {
   "ok": false,
-  "le": "2026-12-15T06:32:33.778Z"
+  "le": "2026-12-22T09:14:00.089Z"
  },
  "lieu_secret_officiel": {
   "ok": false,
-  "le": "2026-12-15T06:32:33.984Z"
+  "le": "2026-12-22T09:14:00.199Z"
  },
  "lieusecret_official": {
   "ok": false,
-  "le": "2026-12-15T06:32:34.741Z"
+  "le": "2026-12-22T09:14:00.325Z"
  },
  "lieusecretlavaletteduvar": {
   "ok": false,
@@ -5996,8 +5996,12 @@
   "le": "2026-12-18T17:08:52.173Z"
  },
  "cerroneofficial": {
-  "ok": false,
-  "le": "2026-12-13T15:08:52.254Z"
+  "ok": true,
+  "nom": "Marc Cerrone",
+  "bio": "Everything starts with a kick drum 🪩\nLOVE IN C MINOR EP alongside @juliengranel\n21.01.27",
+  "site": "",
+  "abonnes": 118181,
+  "le": "2026-12-22T09:13:57.826Z"
  },
  "ugopuccinelli": {
   "ok": false,
@@ -6257,7 +6261,7 @@
  },
  "rfmfrance": {
   "ok": false,
-  "le": "2026-12-13T15:08:49.737Z"
+  "le": "2026-12-22T09:14:07.171Z"
  },
  "frigo16": {
   "ok": false,
@@ -6381,7 +6385,7 @@
  },
  "twigaworld": {
   "ok": false,
-  "le": "2026-11-29T20:08:52.504Z"
+  "le": "2026-12-22T09:14:05.277Z"
  },
  "jimmyzmonaco": {
   "ok": false,
@@ -10607,5 +10611,85 @@
  "etienne.daho": {
   "ok": false,
   "le": "2026-12-21T21:17:05.883Z"
+ },
+ "kosmaclubnice": {
+  "ok": false,
+  "le": "2026-12-22T09:13:57.941Z"
+ },
+ "theotherside_events": {
+  "ok": false,
+  "le": "2026-12-22T09:13:58.113Z"
+ },
+ "highclub": {
+  "ok": false,
+  "le": "2026-12-22T09:13:58.263Z"
+ },
+ "tantrum.music": {
+  "ok": false,
+  "le": "2026-12-22T09:14:03.541Z"
+ },
+ "gioe_music": {
+  "ok": true,
+  "nom": "GIOE (FR)",
+  "bio": "Lose Yourself out now on @mindgame_official \nFound You out now on @sapiensrec \nMister Dj out now on @moodchild.art \n☄️ Founder @welcometohotmess_",
+  "site": "https://linktr.ee/guillaumegioe",
+  "abonnes": 6732,
+  "le": "2026-12-22T09:14:04.882Z"
+ },
+ "gerarddrouotproductions": {
+  "ok": false,
+  "le": "2026-12-22T09:14:05.007Z"
+ },
+ "electricpyramid": {
+  "ok": false,
+  "le": "2026-12-22T09:14:05.158Z"
+ },
+ "djfranciskey": {
+  "ok": false,
+  "le": "2026-12-22T09:14:05.394Z"
+ },
+ "thespitfiresuk": {
+  "ok": true,
+  "nom": "The Spitfires",
+  "bio": "Mgmt: spitfiresthe@gmail.com\nLabel: @bellevue_music_towers\nPR (FR): @thibaultguilhem\nAgent (FR): @gwenalguriec",
+  "site": "http://linktr.ee/thespitfires",
+  "abonnes": 7373,
+  "le": "2026-12-22T09:14:05.742Z"
+ },
+ "ref.festival": {
+  "ok": false,
+  "le": "2026-12-22T09:14:06.260Z"
+ },
+ "outcast_torino": {
+  "ok": true,
+  "nom": "Outcast Torino",
+  "bio": "Electronic music crew since 2013 \n@outloud_festival \n@oscillate_agency",
+  "site": "https://linktr.ee/outcast_torino",
+  "abonnes": 36582,
+  "le": "2026-12-22T09:14:07.050Z"
+ },
+ "crossoverfestival": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.170Z"
+ },
+ "fakear": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.170Z"
+ },
+ "latinaddict_official": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.170Z"
+ },
+ "latreille_nice": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.170Z"
+ },
+ "charonne_music": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.170Z"
+ },
+ "lesinouisduprintempsdebourges": {
+  "ok": false,
+  "le": "2026-12-22T09:14:07.171Z"
  }
 }

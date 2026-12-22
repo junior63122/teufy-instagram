@@ -13200,5 +13200,59 @@
    "nom": "",
    "m": 120
   }
+ },
+ "43.69641,7.27712": {
+  "le": "2026-12-22T09:15:32.854Z",
+  "parkings": [
+   {
+    "nom": "Palais de Justice",
+    "type": "underground",
+    "payant": true,
+    "m": 243
+   },
+   {
+    "nom": "Parking Corvésy",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 402
+   },
+   {
+    "nom": "Parking Sulzer",
+    "type": "underground",
+    "payant": true,
+    "m": 514
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Cours Saleya",
+    "type": "bus",
+    "m": 168,
+    "lignes": "98"
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "tram",
+    "m": 230,
+    "lignes": ""
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "bus",
+    "m": 232,
+    "lignes": "33;33S;98"
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 348,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Scoty",
+   "m": 118
+  },
+  "taxi": null
  }
 }
