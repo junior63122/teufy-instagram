@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-18T16:18:33.299Z",
+  "le": "2026-12-22T01:22:53.659Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12368,7 +12368,7 @@
  "v2|f20cc29aff7d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-19T10:18:46.710Z",
+  "le": "2026-12-22T01:23:41.785Z",
   "nom": "Malted Milk",
   "lu": {
    "titre": "",
@@ -12698,7 +12698,7 @@
  "v2|6fc34215cee1": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-20T01:01:36.184Z",
+  "le": "2026-12-22T01:23:54.188Z",
   "nom": "23:59 – NYE 12H MARATHON",
   "lu": {
    "titre": "",
@@ -14159,5 +14159,172 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|da315832bafb": {
+  "ok": true,
+  "le": "2026-12-22T01:21:28.570Z",
+  "nom": "SUZANE – MILLENIUM TOUR",
+  "lu": {
+   "titre": "SUZANE EN CONCERT",
+   "dates": [],
+   "artistes": [
+    "SUZANE"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "suzane"
+  ]
+ },
+ "v2|675430abb16d": {
+  "ok": false,
+  "le": "2026-12-22T01:21:29.661Z",
+  "nom": "ÉTIENNE DAHO – POP SATORI & EDEN SYMPHONIQUE (MIDEM LIVE)",
+  "lu": {
+   "titre": "Nantes sources fest",
+   "dates": [],
+   "artistes": [
+    "Méline",
+    "Zaho",
+    "Nèg' Marrons",
+    "Don Choa",
+    "Lino / Årsenik"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|e02ad825886d": {
+  "ok": true,
+  "le": "2026-12-22T01:21:47.918Z",
+  "nom": "REF Session #19 x Outcast Torino",
+  "lu": {
+   "titre": "RSF SESSION #19",
+   "dates": [
+    "2027-01-22"
+   ],
+   "artistes": [
+    "ALEXIA GLENSY",
+    "ALEX DIMA",
+    "CRISTIAN SARDE",
+    "MUNIR NADIR"
+   ],
+   "lieu": "FRIGO 16"
+  },
+  "commun": []
+ },
+ "v2|965cdc9b9505": {
+  "ok": true,
+  "le": "2026-12-22T01:22:09.047Z",
+  "nom": "Auditions Régionales PACA - Les iNOUïS du Printemps de Bourges Crédit Mutuel 2027",
+  "lu": {
+   "titre": "LES INOUI'S 2027 DU PRINTEMPS DE BOURGES CRÉDIT MUTUEL",
+   "dates": [
+    "2027-01-22"
+   ],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": "LE LIVE TOULON"
+  },
+  "commun": [
+   "printemps",
+   "bourges",
+   "credit",
+   "mutuel"
+  ]
+ },
+ "v2|42a987bafb3f": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-22T01:22:35.091Z",
+  "nom": "ELECTRIC PYRAMID",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|97e2752b0fca": {
+  "ok": true,
+  "le": "2026-12-22T01:23:25.779Z",
+  "nom": "Blakeys Invits : So Juice, Prost, Zep.",
+  "lu": {
+   "titre": "BLAKEYS INVIT BIRTHDAY",
+   "dates": [
+    "2026-01-23"
+   ],
+   "artistes": [
+    "SO JUICE",
+    "BLAKEYS",
+    "BROWKSY",
+    "FURIOUS",
+    "GUIZZBLANC",
+    "PROST"
+   ],
+   "lieu": "SWITCH CLUB"
+  },
+  "commun": [
+   "blakeys",
+   "juice",
+   "prost"
+  ]
+ },
+ "v2|00b1087f03b3": {
+  "ok": true,
+  "le": "2026-12-22T01:23:38.522Z",
+  "nom": "Crossover Club - Fakear",
+  "lu": {
+   "titre": "CROSSOVER CLUB",
+   "dates": [
+    "2027-01-29"
+   ],
+   "artistes": [
+    "FAKEAR"
+   ],
+   "lieu": "Frigo 16 - Le 109"
+  },
+  "commun": [
+   "crossover",
+   "fakear"
+  ]
+ },
+ "v2|6619f7b6e378": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-22T01:23:46.640Z",
+  "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|80c23a3aff7f": {
+  "ok": true,
+  "le": "2026-12-22T01:23:50.236Z",
+  "nom": "SO FLOYD – THE PINK FLOYD SHOW (« FROM POMPEII TO PULSE »)",
+  "lu": {
+   "titre": "From Pompeii to Pulse",
+   "dates": [],
+   "artistes": [
+    "So Floyd"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "from",
+   "pompeii",
+   "pulse",
+   "floyd"
+  ]
  }
 }

@@ -2,20 +2,20 @@
 
 Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habituelle du compte pour ce format, 100 = deux fois mieux. Elle combine likes, commentaires (×2), enregistrements (×3), partages (×4), abonnés gagnés (×10), visites du profil, portée et, pour les reels, la part de la vidéo regardée.
 
-**Abonnés** : 14363 (-69 sur 30 jours) · **Posts notés** : 102 · **Moyenne bot** : 34 · **Moyenne posts de l'équipe** : 70
+**Abonnés** : 14356 (-74 sur 30 jours) · **Posts notés** : 103 · **Moyenne bot** : 35 · **Moyenne posts de l'équipe** : 71
 
-## Objectif du prochain post : 41/100
+## Objectif du prochain post : 42/100
 
-- 2026-12-19 pret-2026-12-19-reel-samedi-suite : 36/100 ❌
-- 2026-12-19 incontournables-commercial : 12/100 ❌
-- 2026-12-18 pret-2026-12-20-bal-feerique-noel : 51/100 ✅
-- 2026-12-17 incontournables-tekno : 84/100 ✅
-- 2026-12-16 libre : 62/100 ✅
-- 2026-12-11 pret-2026-12-11-grande-vadrouille : 26/100 ❌
+- 2026-12-20 libre : 27/100 ❌
+- 2026-12-19 pret-2026-12-19-reel-samedi-suite : 37/100 ❌
+- 2026-12-19 incontournables-commercial : 13/100 ❌
+- 2026-12-18 pret-2026-12-20-bal-feerique-noel : 53/100 ✅
+- 2026-12-17 incontournables-tekno : 87/100 ✅
+- 2026-12-16 libre : 63/100 ✅
+- 2026-12-11 pret-2026-12-11-grande-vadrouille : 27/100 ❌
 - 2026-12-06 libre : 10/100 ❌
-- 2026-12-05 pret-2026-12-05-reel-samedi : 14/100 ❌
+- 2026-12-05 pret-2026-12-05-reel-samedi : 15/100 ❌
 - 2026-12-04 incontournables-techno : 100/100 ✅
-- 2026-12-03 incontournables-tekno : 28/100 ❌
 
 ## Meilleurs posts
 
@@ -46,9 +46,9 @@ Mis à jour automatiquement chaque jour. **Note /100** : 50 = performance habitu
 
 Écart de note moyen quand le post a ce trait (heure, jour, format, type, style, lieu, ville, source, prix, hashtags, forme de la légende…), sur 2 posts minimum.
 
-**Ce qui fait monter** : hashtag:#hardtechno (+44, 4 posts) · hashtag:#acidtechno (+44, 2 posts) · hashtag:#technoparty (+44, 2 posts) · hashtag:#soiréetechno (+44, 2 posts) · lieu:green-musik (+44, 2 posts) · heure:22h (+37, 2 posts) · hashtag:#danse (+35, 3 posts) · hashtag:#sortircannes (+31, 3 posts) · hashtag:#evenement (+31, 2 posts) · hashtag:#france (+31, 2 posts) · hashtag:#sudest (+31, 2 posts) · hashtag:#fun (+31, 2 posts)
+**Ce qui fait monter** : hashtag:#acidtechno (+44, 2 posts) · hashtag:#technoparty (+44, 2 posts) · hashtag:#soiréetechno (+44, 2 posts) · lieu:green-musik (+44, 2 posts) · heure:22h (+38, 2 posts) · hashtag:#danse (+35, 3 posts) · hashtag:#sortircannes (+32, 3 posts) · hashtag:#clubfrance (+31, 2 posts) · hashtag:#realite (+31, 2 posts) · hashtag:#verite (+31, 2 posts) · hashtag:#evenement (+30, 2 posts) · hashtag:#france (+30, 2 posts)
 
-**Ce qui fait baisser** : style:annees-2000 (-47, 2 posts) · lieu:playa-chica-glass-club-cannes (-46, 2 posts) · style:latino (-46, 2 posts) · style:amapiano (-46, 2 posts) · style:tech-house (-42, 6 posts) · style:house (-40, 4 posts) · type:bonplan-a-reserver (-39, 4 posts) · style:reggaeton (-38, 6 posts) · jour:sam (-38, 7 posts) · type:reel-grand-debat (-37, 2 posts)
+**Ce qui fait baisser** : style:annees-2000 (-48, 2 posts) · lieu:playa-chica-glass-club-cannes (-46, 2 posts) · style:latino (-46, 2 posts) · style:amapiano (-46, 2 posts) · style:tech-house (-42, 6 posts) · style:house (-40, 4 posts) · type:bonplan-a-reserver (-39, 4 posts) · style:reggaeton (-38, 6 posts) · jour:sam (-38, 7 posts) · type:reel-grand-debat (-37, 2 posts)
 
 ## Analyse de la semaine du 2026-12-21
 
