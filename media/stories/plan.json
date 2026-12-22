@@ -2,13 +2,14 @@
   "jour": "2026-12-22",
   "plan": [
     {
-      "type": "astuce",
+      "type": "repost",
       "cles": [
-        "a-codes"
+        "r-18170367442470235"
       ],
       "frames": [
         {
-          "image": "2026-12-22-astuce.jpg"
+          "video": "2026-12-22-repost.mp4",
+          "local": true
         }
       ]
     }
