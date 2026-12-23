@@ -172,6 +172,12 @@
    "empreinte": "1a2b695d4d494e13",
    "raison": "Visuel « Gift guide » de la boutique (objets à vendre sur fond vert) : une publicité, pas une photo du lieu de la soirée. Reprise par le robot Lieux le 18/12.",
    "le": "2026-12-18"
+  },
+  {
+   "compte": "magnoliacafenice",
+   "empreinte": "343c2c272f0f3736",
+   "raison": "Boisson chaude en verre à pied avec crème (type irish coffee) au premier plan : alcool possible, aucun alcool mis en avant (contrôle du 23/12/2026)",
+   "le": "2026-12-23"
   }
  ],
  "validees": [
@@ -313,6 +319,20 @@
    "empreinte": "b8704c34cdc9c969",
    "raison": "DJ aux platines, sans texte ni alcool : vérifiée à l'œil le 09/12/2026 (panel tour 26), vraie photo pour une soirée",
    "le": "2026-12-09"
+  },
+  {
+   "compte": "magnoliacafenice",
+   "empreinte": "2a49c9cd9d231de3",
+   "raison": "Plat de pâtes aux palourdes du Magnolia Café (publication de son compte Instagram), vérifié à l'œil le 23/12/2026 : vraie photo du lieu pour /restaurants/, logo du lieu seulement, aucun alcool ni texte daté ; plat seulement : jamais comme visuel d'une soirée",
+   "le": "2026-12-23",
+   "soiree": false
+  },
+  {
+   "compte": "magnoliacafenice",
+   "empreinte": "0403175cde72534b",
+   "raison": "Risotto au saumon du Magnolia Café (publication de son compte Instagram), vérifié à l'œil le 23/12/2026 : vraie photo du lieu pour /restaurants/, aucun alcool ni texte ; plat seulement : jamais comme visuel d'une soirée",
+   "le": "2026-12-23",
+   "soiree": false
   }
  ]
 }

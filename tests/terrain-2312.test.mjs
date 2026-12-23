@@ -88,3 +88,9 @@ test('CL-04 : les lieux d\'été de Saint-Tropez et Ramatuelle relus ont leur sa
     const l = s.lieux.find((x) => x.nom === nom); assert.ok(l, nom); assert.match(l.source, /^https:\/\//); assert.match(l.de, /^\d\d-\d\d$/); assert.match(l.a, /^\d\d-\d\d$/);
   }
 });
+
+test('contrôle du 23/12 au soir : le fond flou d\'une fiche ne pointe jamais vers une version 480 absente', () => {
+  const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
+  const l = site.split('\n').find((x) => x.includes('<img class="fond-flou" src="${base}${s.affiche.replace'));
+  assert.ok(l && /existsSync\(path\.join\(ROOT, s\.affiche\.replace\(\/\\\.jpg\$\/, '-480\.webp'\)\)\)/.test(l), 'contrôle d\'existence absent');
+});
