@@ -7,6 +7,95 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Shotgun",
+      "name": "Caribbean Royal 2027",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "BOKA CLUB",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/caribbean-royal-2027",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
+      "price": 15,
+      "tags": [
+        "afrobeat",
+        "dancehall",
+        "shatta",
+        "zouk",
+        "kompa",
+        "amapiano",
+        "hip-hop",
+        "rnb",
+        "afrobeats",
+        "Afrobeat",
+        "Dancehall",
+        "Shatta",
+        "Zouk",
+        "Kompa",
+        "Amapiano",
+        "Hip-Hop",
+        "R&B",
+        "house",
+        "techno",
+        "afro",
+        "electro",
+        "party",
+        "dance",
+        "caribbean"
+      ],
+      "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Show live de Ziciano et plateau complet de 4 DJs caribéens renommés.",
+      "accroche": "Ziciano en live et 4 DJs pour un réveillon caribéen royal au Boka Club.",
+      "instagram": [
+        "soweto_lesprit",
+        "sowetolesprit",
+        "privilux"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/caribbean-royal-2027",
+          "prix": 15
+        },
+        {
+          "plateforme": "shotgun.co",
+          "url": "https://shotgun.co/boka-club/caribbean-royal-2027",
+          "prix": 15
+        },
+        {
+          "plateforme": "evous.fr",
+          "url": "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html",
+          "prix": 15
+        }
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938120087_17984775639134913_7555981565779174242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK0pCefRCiIQ7kNvwFWzGZz&_nc_oc=AdpfAnfWq9A_Fq5i3U_SfZvodNBej3Uud6X_V06Fc-IBIx9u_m_0l4TVwjXIA_mgQpk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1QUemNqYuS10pBzC2Mw2YQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXS5x_V-QKEI9dMrdQq8ZxkRn79ZuYv7nxKyvk0LbRzXQ&oe=6B1232A3"
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun",
+        "Instagram - sowetolesprit",
+        "evous.fr",
+        "instagram"
+      ],
+      "via_veille": true,
+      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.co/boka-club/caribbean-royal-2027",
+        "https://shotgun.live/events/caribbean-royal-2027",
+        "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html",
+        "https://shotgun.live/fr/events/caribbean-royal-2027"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/caribbean-royal-2027"
+    },
+    {
+      "source": "web",
       "source_site": "Billetweb",
       "name": "Juma's New Year (Nouvel-An-Cannes-Mougins)",
       "start": "2026-12-31T17:00:00.000Z",
@@ -2751,92 +2840,6 @@
         "Shotgun",
         "Shotgun.live"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Caribbean Royal 2027",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "BOKA CLUB",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/caribbean-royal-2027",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
-      "price": 15,
-      "tags": [
-        "afrobeat",
-        "dancehall",
-        "shatta",
-        "zouk",
-        "kompa",
-        "amapiano",
-        "hip-hop",
-        "rnb",
-        "afrobeats",
-        "Afrobeat",
-        "Dancehall",
-        "Shatta",
-        "Zouk",
-        "Kompa",
-        "Amapiano",
-        "Hip-Hop",
-        "R&B",
-        "house",
-        "techno",
-        "afro",
-        "electro",
-        "party"
-      ],
-      "description": "Le Caribbean Royal 2027 débarque le jeudi 31 décembre au Boka Club (Toulon). Au programme : ZICIANO et PERNS en tête d’affiche, CANDIE en première partie, puis les sets de DJ BADBERONE, DJ MITCH, DJ BABTOU et DJ SEVEN. Dress code obligatoire rouge & noir, restauration sur réservation à 69 €, billets 15 € en prévente (20 € sur place). L’ambiance promet d’être électro‑house avec des touches afro, idéale pour danser jusqu’au bout de la nuit et accueillir la nouvelle année.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Show live de Ziciano et plateau complet de 4 DJs caribéens renommés.",
-      "accroche": "Ziciano en live et 4 DJs pour un réveillon caribéen royal au Boka Club.",
-      "instagram": [
-        "soweto_lesprit",
-        "sowetolesprit",
-        "privilux"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/caribbean-royal-2027",
-          "prix": 15
-        },
-        {
-          "plateforme": "shotgun.co",
-          "url": "https://shotgun.co/boka-club/caribbean-royal-2027",
-          "prix": 15
-        },
-        {
-          "plateforme": "evous.fr",
-          "url": "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html",
-          "prix": 15
-        }
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/Soir%C3%A9e_Caribbean_Royal_%C3%A0_Toulon_o0dvko.png",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/938120087_17984775639134913_7555981565779174242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK0pCefRCiIQ7kNvwFWzGZz&_nc_oc=AdpfAnfWq9A_Fq5i3U_SfZvodNBej3Uud6X_V06Fc-IBIx9u_m_0l4TVwjXIA_mgQpk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1QUemNqYuS10pBzC2Mw2YQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXS5x_V-QKEI9dMrdQq8ZxkRn79ZuYv7nxKyvk0LbRzXQ&oe=6B1232A3"
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun",
-        "Instagram - sowetolesprit",
-        "evous.fr"
-      ],
-      "via_veille": true,
-      "lien_verifie": "https://www.instagram.com/p/DgVU1gWCATB/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.co/boka-club/caribbean-royal-2027",
-        "https://shotgun.live/events/caribbean-royal-2027",
-        "https://www.evous.fr/grenoble/toulon/Reveillon-Toulon-meilleurs-diners-sorties-club-1192606.html",
-        "https://shotgun.live/fr/events/caribbean-royal-2027"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/caribbean-royal-2027"
     },
     {
       "source": "web",
@@ -9143,5 +9146,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-22T22:17:32.766Z"
+  "maj_instagram": "2026-12-23T02:14:58.404Z"
 }

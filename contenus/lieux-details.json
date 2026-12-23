@@ -2257,5 +2257,39 @@
  "hotel-la-reine-jane-rooftop-hyeres": {
   "le": "2026-12-22T01:20:58.378Z",
   "vide": true
+ },
+ "alegria-saint-tropez": {
+  "le": "2026-12-23T02:14:58.404Z",
+  "styles": "Musique latine · Afro House",
+  "dress_code": "Élégance décontractée (casual chic)",
+  "horaires": "Lun–Dim · 18h30–3h (en saison) · Mar–Sam · 19h–3h",
+  "prix_verre": "cocktail dès 16 €",
+  "entree": "Gratuit",
+  "age_min": "",
+  "sources": [
+   "https://www.sainttropeztourisme.com",
+   "https://www.cotedazurfrance.fr",
+   "https://www.golfe-saint-tropez-information.com",
+   "https://www.alegriasainttropez.com"
+  ]
+ },
+ "bar-du-sube-saint-tropez": {
+  "le": "2026-12-23T02:14:58.404Z",
+  "styles": "Jazz · Musique d'ambiance · Lounge",
+  "dress_code": "Tenue correcte recommandée",
+  "horaires": "Lun–Dim · 8h–1h (en saison)",
+  "prix_verre": "soft 6–9 € · cocktail 18–25 €",
+  "entree": "Gratuit",
+  "age_min": "",
+  "sources": [
+   "https://hotelsube.com/fr/bar-restaurant/",
+   "https://www.sainttropeztourisme.com/fr/fiche/bar-du-sube_4080857/",
+   "https://www.provence-alpes-cotedazur.com/que-faire/sortir/bars-et-discotheques/bar-du-sube-saint-tropez-fr-4080857/",
+   "https://www.golfe-saint-tropez-information.com/fr/fiche/bar-du-sube_4080857/"
+  ]
+ },
+ "bumbu-saint-tropez": {
+  "le": "2026-12-23T02:14:58.404Z",
+  "vide": true
  }
 }

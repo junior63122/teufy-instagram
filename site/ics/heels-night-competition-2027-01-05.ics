@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:heels-night-competition-2027-01-05@teufy
+DTSTAMP:20261223T023627Z
+DTSTART:20270105T183000Z
+DTEND:20270105T233000Z
+SUMMARY:Heels Night Competition
+LOCATION:Urban Lab\, Toulouse
+DESCRIPTION:Billets : https://www.bizouk.com/en/whats-on/toulouse\nVia Teuf
+ y @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Heels Night Competition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Heels Night Competition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

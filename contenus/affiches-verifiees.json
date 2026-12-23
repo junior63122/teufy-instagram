@@ -12874,7 +12874,7 @@
   ]
  },
  "og|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "",
- "og-le|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "2026-12-23T02:16:19.904Z",
+ "og-le|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "2026-12-23T02:28:47.652Z",
  "v2|cdba277da95e": {
   "ok": true,
   "le": "2026-12-20T07:22:25.840Z",
@@ -13370,7 +13370,7 @@
  "v2|328e35e0445c": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-20T21:29:53.014Z",
+  "le": "2026-12-23T02:21:20.242Z",
   "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
   "lu": {
    "titre": "",
@@ -14864,5 +14864,914 @@
   "commun": [
    "fabula"
   ]
+ },
+ "v2|ca21aeadef3a": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:21:19.365Z",
+  "nom": "New Year's Eve Party au Buddha-Bar Monte-Carlo",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|3f32a2961b1a": {
+  "ok": false,
+  "le": "2026-12-23T02:21:21.555Z",
+  "nom": "Platurne – New Year Techno Blast",
+  "lu": {
+   "titre": "Nouvel An à Gare Croisette",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "SPÆCE",
+    "LOVI LUI",
+    "NO2THEG"
+   ],
+   "lieu": "Gare Maritime de Cannes"
+  },
+  "commun": []
+ },
+ "v2|77ed41b09159": {
+  "ok": false,
+  "le": "2026-12-23T02:21:44.851Z",
+  "nom": "Platurne – New Year Techno Blast",
+  "lu": {
+   "titre": "Nouvel An à Gare Croisette",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "SPÆCE",
+    "LOVI",
+    "LUI",
+    "NO2THEG"
+   ],
+   "lieu": "Gare Maritime de Cannes"
+  },
+  "commun": []
+ },
+ "v2|65d082898693": {
+  "ok": true,
+  "le": "2026-12-23T02:21:58.347Z",
+  "nom": "L'Heure Rouge",
+  "lu": {
+   "titre": "L'HEURE ROUGE",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "ALBAN DWZ",
+    "ERWAN OLNik"
+   ],
+   "lieu": "ANANTARA PLAZA NICE HOTEL"
+  },
+  "commun": [
+   "heure",
+   "rouge"
+  ]
+ },
+ "v2|ad74cb255e2f": {
+  "ok": true,
+  "le": "2026-12-23T02:22:04.915Z",
+  "nom": "New Year's Eve: Skeno / K-Net Trakkass",
+  "lu": {
+   "titre": "NEW YEAR'S EVE PARTY",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "SKENO",
+    "K-NET",
+    "LALU FEST DJS"
+   ],
+   "lieu": "L'ANTRE_TECHNO"
+  },
+  "commun": [
+   "year",
+   "skeno"
+  ]
+ },
+ "v2|848b130b7293": {
+  "ok": false,
+  "le": "2026-12-23T02:22:14.038Z",
+  "nom": "Réveillon du Nouvel An au Port Hercule",
+  "lu": {
+   "titre": "La Forêt enchantée",
+   "dates": [
+    "2026-12-04",
+    "2027-01-03"
+   ],
+   "artistes": [],
+   "lieu": "Port de Monaco"
+  },
+  "commun": []
+ },
+ "v2|42bc471c279c": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:22:18.822Z",
+  "nom": "Réveillon et DJ set Place du Casino",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|9b8b63132f41": {
+  "ok": true,
+  "le": "2026-12-23T02:22:42.504Z",
+  "nom": "Format Boiler 360° NYE 2027 - Hangar and Hard Techno",
+  "lu": {
+   "titre": "FORMAT BOILER 360°",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "DJ CONTEST",
+    "GUIZZBLANC",
+    "INSOLENTE",
+    "IZZY"
+   ],
+   "lieu": "105 RTE DE CANTA GALET ROUTE DE 06200"
+  },
+  "commun": [
+   "format",
+   "boiler"
+  ]
+ },
+ "v2|cb06dd7e319b": {
+  "ok": true,
+  "le": "2026-12-23T02:22:47.706Z",
+  "nom": "Cerrone X Jimmy'Z MC - New Year's Eve",
+  "lu": {
+   "titre": "CERRONE",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "CERRONE"
+   ],
+   "lieu": "JIMMY'Z"
+  },
+  "commun": [
+   "cerrone"
+  ]
+ },
+ "v2|0e01756d6b21": {
+  "ok": false,
+  "le": "2026-12-23T02:22:52.063Z",
+  "nom": "NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V",
+  "lu": {
+   "titre": "HOUSE MUSIC TEMPLE",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|1c1b17a56641": {
+  "ok": true,
+  "le": "2026-12-23T02:22:59.670Z",
+  "nom": "NYE · Ambre Ballester B2B Ugo / Yves.B / Sensoria Nico V",
+  "lu": {
+   "titre": "SEE YOU IN 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "YVES B.",
+    "AMBRE BALLESTER",
+    "UGO PUCCINELLI",
+    "SENSORIA",
+    "NICO V"
+   ],
+   "lieu": "GLASS CLUB"
+  },
+  "commun": [
+   "yves",
+   "ambre",
+   "ballester",
+   "sensoria",
+   "nico"
+  ]
+ },
+ "v2|72340ba10545": {
+  "ok": true,
+  "le": "2026-12-23T02:23:15.144Z",
+  "nom": "New Year Edition - Mosmoz - 6clone &More",
+  "lu": {
+   "titre": "NEW YEAR",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|9f23b7040f73": {
+  "ok": true,
+  "le": "2026-12-23T02:23:21.163Z",
+  "nom": "Mad - New Year 2k27",
+  "lu": {
+   "titre": "NEW YEAR 2K27",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "ESTAROSAS",
+    "TITO"
+   ],
+   "lieu": "K27 MAD"
+  },
+  "commun": [
+   "year",
+   "2k27"
+  ]
+ },
+ "v2|2ec4403cae72": {
+  "ok": false,
+  "le": "2026-12-23T02:23:27.588Z",
+  "nom": "La Mescla 2027 - Le 31 En Lieu Secret",
+  "lu": {
+   "titre": "1 AN CRAZY SANTA'S PARTY",
+   "dates": [
+    "2026-12-23"
+   ],
+   "artistes": [
+    "DJ ESTAROSAS",
+    "DJ YORHA",
+    "DJ TITO"
+   ],
+   "lieu": "LE BARATHYM"
+  },
+  "commun": []
+ },
+ "v2|59fdf793290f": {
+  "ok": true,
+  "le": "2026-12-23T02:23:34.504Z",
+  "nom": "Ange ou Démon ? Nouvel An 2026 au Bal Pop'",
+  "lu": {
+   "titre": "Ange ou Démon",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "Monsieur Woustache"
+   ],
+   "lieu": "Le Bal Pop"
+  },
+  "commun": [
+   "ange",
+   "demon"
+  ]
+ },
+ "v2|200cc1770628": {
+  "ok": true,
+  "le": "2026-12-23T02:23:40.799Z",
+  "nom": "Gatsby Night Réveillon",
+  "lu": {
+   "titre": "GATSBY NIGHT",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "CASA PAULA"
+  },
+  "commun": [
+   "gatsby"
+  ]
+ },
+ "v2|477f795a907f": {
+  "ok": true,
+  "le": "2026-12-23T02:23:45.618Z",
+  "nom": "NEW YEAR HIGH CLUB",
+  "lu": {
+   "titre": "NEW YEAR PARTY",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "High"
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|64e805e18bc5": {
+  "ok": true,
+  "le": "2026-12-23T02:23:53.865Z",
+  "nom": "Nouvel An : Je Dis Techno + After",
+  "lu": {
+   "titre": "JE DIS TECHNO - NOUVEL AN",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "BLAKEYS",
+    "BROWSKY",
+    "FURIOUS",
+    "GUIZZBLANC",
+    "INSOLENTE",
+    "PROST"
+   ],
+   "lieu": "KOSMA CLUB"
+  },
+  "commun": [
+   "techno",
+   "nouvel"
+  ]
+ },
+ "v2|88e9379b7c3a": {
+  "ok": true,
+  "le": "2026-12-23T02:24:01.216Z",
+  "nom": "Elva Touch · New Year's Eve Cannes",
+  "lu": {
+   "titre": "elva Touch - New Year's Eve",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "13 RUE GÉRARD MONOD"
+  },
+  "commun": [
+   "elva",
+   "touch",
+   "year"
+  ]
+ },
+ "v2|b7cb0d93cd46": {
+  "ok": true,
+  "le": "2026-12-23T02:24:06.986Z",
+  "nom": "HONEY CLUB - NEW YEAR PARTY",
+  "lu": {
+   "titre": "NEW YEAR 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "GIANNI",
+    "SHAYLAN",
+    "MIXTERIO"
+   ],
+   "lieu": "HONEY club"
+  },
+  "commun": [
+   "year"
+  ]
+ },
+ "v2|d29a3dd49d35": {
+  "ok": true,
+  "le": "2026-12-23T02:24:13.679Z",
+  "nom": "The Last Dance - Overdressed : 31.12.26",
+  "lu": {
+   "titre": "NOUVEL AN - ONE LAST NIGHT. ONE LAST DANCE. ONE LAST BAD DECISION.",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "INDA HOUSE"
+  },
+  "commun": [
+   "last",
+   "dance"
+  ]
+ },
+ "v2|d4c0444cd2b7": {
+  "ok": true,
+  "le": "2026-12-23T02:24:20.413Z",
+  "nom": "NYE 2027 – Spécial Guest « Davy »",
+  "lu": {
+   "titre": "DAVY FOR NYE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "DAVY"
+   ],
+   "lieu": "6 RUE HALEVY"
+  },
+  "commun": [
+   "davy"
+  ]
+ },
+ "v2|18529f015eef": {
+  "ok": false,
+  "le": "2026-12-23T02:24:26.244Z",
+  "nom": "Flower Power · Nouvel An",
+  "lu": {
+   "titre": "SAMEDI DISCO 70&80s",
+   "dates": [],
+   "artistes": [],
+   "lieu": "PODIUM"
+  },
+  "commun": []
+ },
+ "v2|7371f2da2087": {
+  "ok": false,
+  "le": "2026-12-23T02:24:31.048Z",
+  "nom": "NEW YEAR'S EVE 2026",
+  "lu": {
+   "titre": "DINNER & DJ SET",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": "VESTA"
+  },
+  "commun": []
+ },
+ "v2|98a87598b306": {
+  "ok": true,
+  "le": "2026-12-23T02:24:36.239Z",
+  "nom": "NEW YEAR'S EVE 2026",
+  "lu": {
+   "titre": "",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|df00fb6b8fe6": {
+  "ok": false,
+  "le": "2026-12-23T02:24:44.237Z",
+  "nom": "DAY ONE - Maison Albar - Le Victoria",
+  "lu": {
+   "titre": "ANSWR",
+   "dates": [
+    "2026-12-17"
+   ],
+   "artistes": [
+    "GUIHERMET",
+    "REZDAR"
+   ],
+   "lieu": "OMA"
+  },
+  "commun": []
+ },
+ "v2|3d7c22c8706d": {
+  "ok": false,
+  "le": "2026-12-23T02:24:50.175Z",
+  "nom": "DAY ONE - Maison Albar - Le Victoria",
+  "lu": {
+   "titre": "DAY 01 NEW YEAR CELEBRATION ALAC",
+   "dates": [
+    "2027-01-01"
+   ],
+   "artistes": [
+    "Boris Way",
+    "Sunlee",
+    "Noon"
+   ],
+   "lieu": "Taulissa Rooftop, Maison Albar - Le Victoria"
+  },
+  "commun": []
+ },
+ "v2|dbaafd00269b": {
+  "ok": false,
+  "le": "2026-12-23T02:24:56.489Z",
+  "nom": "DAY ONE - Maison Albar - Le Victoria",
+  "lu": {
+   "titre": "COACHELLITO",
+   "dates": [
+    "2026-12-19"
+   ],
+   "artistes": [
+    "MAMBASKAR",
+    "SKAR",
+    "CHAPS & FRIENDS"
+   ],
+   "lieu": "LE BLANCHON"
+  },
+  "commun": []
+ },
+ "v2|538ec572cc3c": {
+  "ok": true,
+  "le": "2026-12-23T02:25:02.511Z",
+  "nom": "Tantrüm Riviera X Playa Chica — New Year's Day",
+  "lu": {
+   "titre": "BRUNCH FESTIF",
+   "dates": [
+    "2026-01-01"
+   ],
+   "artistes": [],
+   "lieu": "Playa chica"
+  },
+  "commun": []
+ },
+ "v2|a8637dcff65f": {
+  "ok": true,
+  "le": "2026-12-23T02:25:11.173Z",
+  "nom": "Back To 2000 At Oma - By Made",
+  "lu": {
+   "titre": "BACK TO 2000",
+   "dates": [
+    "2027-01-02"
+   ],
+   "artistes": [
+    "DJ MADE"
+   ],
+   "lieu": "OMA"
+  },
+  "commun": [
+   "back",
+   "2000",
+   "made"
+  ]
+ },
+ "v2|91fa5402b92e": {
+  "ok": false,
+  "le": "2026-12-23T02:25:27.594Z",
+  "nom": "Ritual Of Bass Vol. 5 (Light Birthday Party)",
+  "lu": {
+   "titre": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "artistes": [
+    "LAUWEND",
+    "LADY RAVER",
+    "TAVO",
+    "SORRY"
+   ],
+   "lieu": "490 Rue de la Tuilerie"
+  },
+  "commun": []
+ },
+ "v2|60158e25ca8b": {
+  "ok": true,
+  "le": "2026-12-23T02:25:32.688Z",
+  "nom": "Ritual Of Bass Vol. 5 (Light Birthday Party)",
+  "lu": {
+   "titre": "RITUAL OF BASS VOL: 5",
+   "dates": [
+    "2026-01-08"
+   ],
+   "artistes": [
+    "LIGHT",
+    "LOUNJAH",
+    "MEADOWWFAIRY",
+    "MELIO",
+    "SAM"
+   ],
+   "lieu": "SECRETE PLACE"
+  },
+  "commun": [
+   "ritual",
+   "bass",
+   "light"
+  ]
+ },
+ "v2|1667df94c2f3": {
+  "ok": true,
+  "le": "2026-12-23T02:25:42.171Z",
+  "nom": "PUMP UP 3 - PAUL NAZCA / LO PAGANI",
+  "lu": {
+   "titre": "PUMP UP /03 PARTY",
+   "dates": [
+    "2027-01-08"
+   ],
+   "artistes": [
+    "PAUL NAZCA",
+    "LÖ PAGANI"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "pump",
+   "paul",
+   "nazca",
+   "pagani"
+  ]
+ },
+ "v2|9eb3b79c2c00": {
+  "ok": true,
+  "le": "2026-12-23T02:25:48.029Z",
+  "nom": "DJ Lucky (Cactus Jack DJ)",
+  "lu": {
+   "titre": "LUCKY",
+   "dates": [
+    "2027-01-08"
+   ],
+   "artistes": [
+    "LUCKY"
+   ],
+   "lieu": "OMA"
+  },
+  "commun": [
+   "lucky"
+  ]
+ },
+ "v2|6bc2851ea221": {
+  "ok": true,
+  "le": "2026-12-23T02:26:38.796Z",
+  "nom": "Anl B2B Disrupt Tchaï",
+  "lu": {
+   "titre": "B2B ALL NIGHT LONG",
+   "dates": [
+    "2026-01-10"
+   ],
+   "artistes": [
+    "DISRUPT TOKAI",
+    "SLACKREB",
+    "LE PØIZON",
+    "IZZY",
+    "SORRY"
+   ],
+   "lieu": "LE PYLONE"
+  },
+  "commun": [
+   "disrupt"
+  ]
+ },
+ "v2|477e14761379": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:26:43.735Z",
+  "nom": "Thursday Live Sessions : The Spitfires",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|076ea0970fee": {
+  "ok": true,
+  "le": "2026-12-23T02:26:48.671Z",
+  "nom": "Boomerang - La Soirée 80's & 90's (et 2000's)",
+  "lu": {
+   "titre": "BOOMERANG SOIRÉE 80'S • 90'S",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "boomerang"
+  ]
+ },
+ "v2|d551687e197d": {
+  "ok": true,
+  "le": "2026-12-23T02:26:54.474Z",
+  "nom": "Edition - Esterel Arena",
+  "lu": {
+   "titre": "XXL EDITION",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "BINARY SQUAD",
+    "DORUKSEN",
+    "HEARTREAVER",
+    "NIVK",
+    "RABTEU",
+    "REKKT"
+   ],
+   "lieu": "ESTEREL ARENA"
+  },
+  "commun": []
+ },
+ "v2|ed1732667224": {
+  "ok": false,
+  "le": "2026-12-23T02:27:10.918Z",
+  "nom": "Le Dix-Huit x Club Vivy x La Treille",
+  "lu": {
+   "titre": "Le Dix Huit",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "CHARONNE",
+    "CASWELL VERA",
+    "GIANLUCA",
+    "LAKOZO"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "huit"
+  ]
+ },
+ "v2|23501ca9216b": {
+  "ok": false,
+  "le": "2026-12-23T02:27:24.467Z",
+  "nom": "Le Dix-Huit x Club Vivy x La Treille",
+  "lu": {
+   "titre": "Le Dix Huit",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "CHARONNE",
+    "CASWELL VERA",
+    "GIANLUCA",
+    "LAKOZO"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "huit"
+  ]
+ },
+ "v2|3380a26c81e7": {
+  "ok": true,
+  "le": "2026-12-23T02:27:31.000Z",
+  "nom": "Local Présente Phase",
+  "lu": {
+   "titre": "PHASE",
+   "dates": [
+    "2027-01-16"
+   ],
+   "artistes": [
+    "JULIEN STIFLER",
+    "JOHX",
+    "ACONYT",
+    "DJ CONTEST WINNER"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "phase"
+  ]
+ },
+ "v2|b6a2d19559ac": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:27:35.591Z",
+  "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|727c3aa13932": {
+  "ok": true,
+  "le": "2026-12-23T02:27:56.125Z",
+  "nom": "Auditions Régionales iNOUïS 2027 du Printemps de Bourges",
+  "lu": {
+   "titre": "Les iNOUïS du Printemps de Bourges Crédit Mutuel - Concerts Auditions Régionales PACA - Corse",
+   "dates": [
+    "2027-01-22"
+   ],
+   "artistes": [
+    "CATCHY PERIL",
+    "BRUIT BLEU",
+    "BABY SHARON",
+    "CREAMY G",
+    "GEISTE"
+   ],
+   "lieu": "Le Live"
+  },
+  "commun": [
+   "inouis",
+   "printemps",
+   "bourges",
+   "auditions",
+   "regionales"
+  ]
+ },
+ "v2|45ddf0f63a50": {
+  "ok": true,
+  "le": "2026-12-23T02:28:09.894Z",
+  "nom": "Electric Pyramid",
+  "lu": {
+   "titre": "LOUD & CLOSE LIVE IN FRANCE",
+   "dates": [],
+   "artistes": [
+    "ELECTRIC PYRAMID"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "electric",
+   "pyramid"
+  ]
+ },
+ "v2|8cb79431e3ee": {
+  "ok": true,
+  "le": "2026-12-23T02:28:14.487Z",
+  "nom": "Blakeys Invits : So Juice, Prost, Zep. (Birthday Edition)",
+  "lu": {
+   "titre": "BLAKEYS INVITS BIRTHDAY",
+   "dates": [
+    "2026-01-23"
+   ],
+   "artistes": [
+    "SO JUICE",
+    "BLAKEYS",
+    "BROWKSY",
+    "FURIOUS",
+    "GUIZZBLANC",
+    "PROST"
+   ],
+   "lieu": "SWITCH CLUB"
+  },
+  "commun": [
+   "blakeys",
+   "invits",
+   "birthday",
+   "juice",
+   "prost"
+  ]
+ },
+ "v2|e6adfb49fca6": {
+  "ok": true,
+  "le": "2026-12-23T02:28:25.260Z",
+  "nom": "Crossover Club - Fakear",
+  "lu": {
+   "titre": "CROSSOVER CLUB",
+   "dates": [
+    "2027-01-29"
+   ],
+   "artistes": [
+    "FAKEAR"
+   ],
+   "lieu": "Frigo 16 - Le 109"
+  },
+  "commun": [
+   "crossover",
+   "fakear"
+  ]
+ },
+ "v2|a6033e2df9f0": {
+  "ok": true,
+  "le": "2026-12-23T02:28:31.805Z",
+  "nom": "So Floyd - The Pink Floyd Show",
+  "lu": {
+   "titre": "FROM POMPEII TO P.U.L.S.E",
+   "dates": [],
+   "artistes": [
+    "SO FLOYD"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "floyd"
+  ]
+ },
+ "v2|d0e95912a3db": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:28:36.652Z",
+  "nom": "AKEEM GARRISON – Live Reggae from Jamaica",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|130bcad2abe2": {
+  "ok": true,
+  "le": "2026-12-23T02:28:40.424Z",
+  "nom": "KEMMLER",
+  "lu": {
+   "titre": "FINALEMENT L'AMOUR TOUR",
+   "dates": [
+    "2027-02-05"
+   ],
+   "artistes": [
+    "KEMMLER"
+   ],
+   "lieu": "THÉÂTRE LINO VENTURA"
+  },
+  "commun": [
+   "kemmler"
+  ]
+ },
+ "og|https://www.bizouk.com/en/whats-on/toulouse": "",
+ "og-le|https://www.bizouk.com/en/whats-on/toulouse": "2026-12-23T02:29:01.002Z",
+ "og|https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta": "",
+ "og-le|https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta": "2026-12-23T02:29:02.251Z",
+ "og|https://www.tourismegard.com/agenda/festivals-dans-le-gard": "https://www.tourismegard.com/uploads/2025/05/gard-12800-festival-des-fous-chantants-ales-copyright-olivier-octobre-gard-tourisme-md.jpg",
+ "v2|fad3b221a566": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-23T02:29:28.555Z",
+  "nom": "Festival des Hémisphères 2027 – Le chemin de Marie",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
  }
 }

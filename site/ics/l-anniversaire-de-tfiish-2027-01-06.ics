@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:l-anniversaire-de-tfiish-2027-01-06@teufy
+DTSTAMP:20261223T023627Z
+DTSTART:20270106T220000Z
+DTEND:20270107T030000Z
+SUMMARY:L’Anniversaire De Tfiish
+LOCATION:NINE\, Toulouse
+DESCRIPTION:Fête d’anniversaire du collectif Tfiish\, line‑up varié.\
+ nBillets : https://www.bizouk.com/en/whats-on/toulouse\nVia Teufy @teufy_o
+ fficial
+URL:https://www.bizouk.com/en/whats-on/toulouse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : L’Anniversaire De Tfiish
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : L’Anniversaire De Tfiish
+END:VALARM
+END:VEVENT
+END:VCALENDAR
