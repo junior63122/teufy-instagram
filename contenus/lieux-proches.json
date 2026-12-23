@@ -13926,5 +13926,62 @@
    "nom": "",
    "m": 218
   }
+ },
+ "43.69512,7.26789": {
+  "le": "2026-12-23T20:07:56.746Z",
+  "parkings": [
+   {
+    "nom": "Ruhl Méridien",
+    "type": "underground",
+    "payant": true,
+    "m": 190
+   },
+   {
+    "nom": "Parking Sulzer",
+    "type": "underground",
+    "payant": true,
+    "m": 242
+   },
+   {
+    "nom": "Massena",
+    "type": "underground",
+    "payant": true,
+    "m": 325
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Jardin d'Arménie",
+    "type": "bus",
+    "m": 126,
+    "lignes": "8+;12+;630"
+   },
+   {
+    "nom": "Albert 1er",
+    "type": "bus",
+    "m": 135,
+    "lignes": "8;12;98;630;Exp3"
+   },
+   {
+    "nom": "Masséna",
+    "type": "tram",
+    "m": 381,
+    "lignes": ""
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 473,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 136
+  },
+  "taxi": {
+   "nom": "",
+   "m": 122
+  }
  }
 }

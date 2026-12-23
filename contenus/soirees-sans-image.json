@@ -1,6 +1,6 @@
 {
- "le": "2026-12-23T19:18:33.491Z",
- "total": 142,
+ "le": "2026-12-23T20:01:34.307Z",
+ "total": 143,
  "sans_image": [
   {
    "id": "les-mercredis-twist-a-podium-23-decembre-2026-12-23",
@@ -21,6 +21,15 @@
    "url": "https://www.facebook.com/events/809564431954143/"
   },
   {
+   "id": "cannes-events-pati-2026-12-25",
+   "nom": "Cannes / Рождество Вместе С Events Pati",
+   "jour": "2026-12-25",
+   "lieu": "Skyfall Cannes x Kingdom",
+   "ville": "Cannes",
+   "instagram": "",
+   "url": "https://shotgun.live/events/cannes-rozhdestvo-vmeste-s-events-pati"
+  },
+  {
    "id": "soiree-latino-avec-fito-et-latin-xperience-2026-12-25",
    "nom": "Soirée Latino avec Fito & Latin Xperience",
    "jour": "2026-12-25",
@@ -30,22 +39,13 @@
    "url": "https://www.facebook.com/events/1881880546282451/"
   },
   {
-   "id": "after-christmas-party-barracuda-cannes-2026-12-26",
-   "nom": "After Christmas Party – Barracuda Cannes",
-   "jour": "2026-12-26",
-   "lieu": "9 Rue du Batéguier",
-   "ville": "Cannes",
-   "instagram": "barracuda.cannes",
-   "url": "https://www.instagram.com/p/DhLcZV9lEak/"
-  },
-  {
-   "id": "after-christmas-party-trafalbar-nice-2026-12-26",
-   "nom": "After Christmas Party – Trafalbar Nice",
-   "jour": "2026-12-26",
-   "lieu": "3 Rue Barillerie",
-   "ville": "Nice",
-   "instagram": "trafalbarnice",
-   "url": "https://www.instagram.com/p/DhLeG_PlChm/"
+   "id": "la-sauvagerie-de-noel-2026-12-25",
+   "nom": "La Sauvagerie de Noël",
+   "jour": "2026-12-25",
+   "lieu": "Honey Club",
+   "ville": "Antibes",
+   "instagram": "sowetolesprit",
+   "url": "https://www.instagram.com/reel/DgnpDO5z1M0/"
   },
   {
    "id": "astaa-2026-12-26",
@@ -111,15 +111,6 @@
    "url": "https://www.billetweb.fr/reveillon-20262"
   },
   {
-   "id": "reveillon-du-nouvel-an-2026-12-31",
-   "nom": "Réveillon du Nouvel An",
-   "jour": "2026-12-31",
-   "lieu": "Magnolia Café",
-   "ville": "Nice",
-   "instagram": "magnoliacafenice",
-   "url": "https://www.instagram.com/p/DgF3JP3o8Nk/"
-  },
-  {
    "id": "the-last-ink-new-year-s-eve-2026-12-31",
    "nom": "The Last Ink — New Year's Eve",
    "jour": "2026-12-31",
@@ -136,6 +127,15 @@
    "ville": "Draguignan",
    "instagram": "",
    "url": "https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-soiree"
+  },
+  {
+   "id": "platurne-new-year-techno-blast-2026-12-31",
+   "nom": "Platurne – New Year Techno Blast",
+   "jour": "2026-12-31",
+   "lieu": "Gare Croisette",
+   "ville": "Cannes",
+   "instagram": "laplaturne",
+   "url": "https://shotgun.live/fr/events/nouvel-an-a-gare-croisette-by-platurne"
   },
   {
    "id": "reveillon-du-nouvel-an-au-port-hercule-2026-12-31",
