@@ -8,16 +8,16 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mansory-muzik-tech-house-techno-2026-12-28@teufy
-DTSTAMP:20261223T142223Z
-DTSTART:20261228T040000Z
-DTEND:20261228T080000Z
+UID:mansory-muzik-tech-house-techno-2026-12-27@teufy
+DTSTAMP:20261223T152051Z
+DTSTART:20261227T040000Z
+DTEND:20261227T080000Z
 SUMMARY:Mansory Muzik - Tech-House / Techno
 LOCATION:L'Antre\, Nice
 DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/mansory-muzik-
- tech-house-techno-2026-12-28/\nVia Teufy @teufy_official
+ tech-house-techno-2026-12-27/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/mansory-muzik-tech-house-techno-2026-12-2
- 8/
+ 7/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-high-club-2026-12-31@teufy
-DTSTAMP:20261223T142223Z
+DTSTAMP:20261223T152051Z
 DTSTART:20261231T220000Z
 DTEND:20270101T050000Z
 SUMMARY:NEW YEAR HIGH CLUB

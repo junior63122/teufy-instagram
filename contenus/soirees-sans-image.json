@@ -1,6 +1,6 @@
 {
- "le": "2026-12-23T14:18:39.794Z",
- "total": 141,
+ "le": "2026-12-23T15:17:44.897Z",
+ "total": 142,
  "sans_image": [
   {
    "id": "les-mercredis-twist-a-podium-23-decembre-2026-12-23",
@@ -12,18 +12,18 @@
    "url": "https://shotgun.live/fr/venues/podium-nice"
   },
   {
-   "id": "soiree-caliente-bachata-et-zouk-2026-12-23",
+   "id": "soiree-caliente-bachata-et-zouk-2026-12-24",
    "nom": "Soirée Caliente Bachata & Zouk",
-   "jour": "2026-12-23",
+   "jour": "2026-12-24",
    "lieu": "Monkeys",
    "ville": "Saint-Laurent-du-Var",
    "instagram": "",
    "url": "https://www.facebook.com/events/809564431954143/"
   },
   {
-   "id": "soiree-latino-avec-fito-et-latin-xperience-2026-12-24",
+   "id": "soiree-latino-avec-fito-et-latin-xperience-2026-12-25",
    "nom": "Soirée Latino avec Fito & Latin Xperience",
-   "jour": "2026-12-24",
+   "jour": "2026-12-25",
    "lieu": "Corsic'Havana",
    "ville": "Villeneuve-Loubet",
    "instagram": "",
@@ -66,15 +66,6 @@
    "url": "https://shotgun.live/fr/events/arrava-winter-opening"
   },
   {
-   "id": "afro-love-kizomba-4-ans-du-monkeys-2026-12-28",
-   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
-   "jour": "2026-12-28",
-   "lieu": "Monkeys",
-   "ville": "Saint-Laurent-du-Var",
-   "instagram": "",
-   "url": "https://www.facebook.com/events/1157920890251618/"
-  },
-  {
    "id": "music-live-by-kev-o-2026-12-29",
    "nom": "Music Live By Kev’O",
    "jour": "2026-12-29",
@@ -82,6 +73,15 @@
    "ville": "Menton",
    "instagram": "",
    "url": "http://www.lesincompris.com/event/music-live-by-kevo-17/"
+  },
+  {
+   "id": "afro-love-kizomba-4-ans-du-monkeys-2026-12-29",
+   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "jour": "2026-12-29",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1157920890251618/"
   },
   {
    "id": "al-vince-a-perlone-2026-12-30",
@@ -192,8 +192,8 @@
    "url": ""
   },
   {
-   "id": "showcase-le-crime-au-high-club-nice-2027-01-02",
-   "nom": "Showcase LE CRIME au High Club Nice",
+   "id": "showcase-de-le-crime-au-high-2027-01-02",
+   "nom": "Showcase de LE CRIME au High",
    "jour": "2027-01-02",
    "lieu": "45 Promenade des Anglais 06200 Nice",
    "ville": "Nice",
@@ -282,15 +282,6 @@
    "url": "https://www.highclub.fr/events/whats-up-nice/"
   },
   {
-   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-22",
-   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
-   "jour": "2027-01-22",
-   "lieu": "Salsa Nice",
-   "ville": "Nice",
-   "instagram": "",
-   "url": "https://www.facebook.com/events/4744085652535800/"
-  },
-  {
    "id": "electric-pyramid-2027-01-23",
    "nom": "Electric Pyramid",
    "jour": "2027-01-23",
@@ -298,6 +289,15 @@
    "ville": "Toulon",
    "instagram": "",
    "url": "https://www.ticketmaster.fr/fr/manifestation/electric-pyramid-billet/idmanif/673550"
+  },
+  {
+   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-23",
+   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+   "jour": "2027-01-23",
+   "lieu": "Salsa Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/4744085652535800/"
   },
   {
    "id": "good-times-2027-01-23",

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:live-music-2026-12-26@teufy
+DTSTAMP:20261223T152051Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Live Music
+LOCATION:16 rue Benoit Bunico\, 16 rue Benoit Bunico\, Vieux Nice
+DESCRIPTION:Infos : https://beehiveevents.app/fr/evenements/nice/decembre-2
+ 026\nVia Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice/decembre-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Live Music
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Live Music
+END:VALARM
+END:VEVENT
+END:VCALENDAR

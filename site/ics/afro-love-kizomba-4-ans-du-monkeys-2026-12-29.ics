@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:afro-love-kizomba-4-ans-du-monkeys-2026-12-29@teufy
+DTSTAMP:20261223T152051Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Afro Love Kizomba - 4 ans du Monkeys
+LOCATION:Monkeys\, 290 quai la Pérouse Saint-Laurent-du-Var
+DESCRIPTION:Infos : https://www.facebook.com/events/1157920890251618/\nVia 
+ Teufy @teufy_official
+URL:https://www.facebook.com/events/1157920890251618/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Afro Love Kizomba - 4 ans du Monkeys
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Afro Love Kizomba - 4 ans du Monkeys
+END:VALARM
+END:VEVENT
+END:VCALENDAR

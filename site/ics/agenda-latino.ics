@@ -8,16 +8,16 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:soiree-caliente-bachata-et-zouk-2026-12-23@teufy
-DTSTAMP:20261223T142223Z
-DTSTART:20261224T000000Z
-DTEND:20261224T050000Z
+UID:soiree-caliente-bachata-et-zouk-2026-12-24@teufy
+DTSTAMP:20261223T152051Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
 SUMMARY:Soirée Caliente Bachata & Zouk
 LOCATION:Monkeys\, Saint-Laurent-du-Var
 DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/soiree-calient
- e-bachata-et-zouk-2026-12-23/\nVia Teufy @teufy_official
+ e-bachata-et-zouk-2026-12-24/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/soiree-caliente-bachata-et-zouk-2026-12-2
- 3/
+ 4/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
@@ -25,16 +25,16 @@ DESCRIPTION:Ce soir : Soirée Caliente Bachata & Zouk
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:soiree-latino-avec-fito-et-latin-xperience-2026-12-24@teufy
-DTSTAMP:20261223T142223Z
-DTSTART:20261225T000000Z
-DTEND:20261225T050000Z
+UID:soiree-latino-avec-fito-et-latin-xperience-2026-12-25@teufy
+DTSTAMP:20261223T152051Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 SUMMARY:Soirée Latino avec Fito & Latin Xperience
 LOCATION:Corsic'Havana\, Villeneuve-Loubet
 DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/soiree-latino-
- avec-fito-et-latin-xperience-2026-12-24/\nVia Teufy @teufy_official
+ avec-fito-et-latin-xperience-2026-12-25/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/soiree-latino-avec-fito-et-latin-xperienc
- e-2026-12-24/
+ e-2026-12-25/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
@@ -43,13 +43,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:le-crime-tickets-high-club-2027-01-02@teufy
-DTSTAMP:20261223T142223Z
+DTSTAMP:20261223T152051Z
 DTSTART:20270102T230000Z
 DTEND:20270103T040000Z
 SUMMARY:LE CRIME TICKETS HIGH CLUB
 LOCATION:High Club\, Nice
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/le-crime-ticke
- ts-high-club-2027-01-02/\nVia Teufy @teufy_official
+DESCRIPTION:LE CRIME en live au High Club Nice\, samedi 2 janvier.\nFiche e
+ t billets : https://teufyparty.com/soiree/le-crime-tickets-high-club-2027-
+ 01-02/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/le-crime-tickets-high-club-2027-01-02/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -58,16 +59,16 @@ DESCRIPTION:Ce soir : LE CRIME TICKETS HIGH CLUB
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:soiree-100-salsa-guest-jacopo-et-linda-2027-01-22@teufy
-DTSTAMP:20261223T142223Z
-DTSTART:20270123T000000Z
-DTEND:20270123T050000Z
+UID:soiree-100-salsa-guest-jacopo-et-linda-2027-01-23@teufy
+DTSTAMP:20261223T152051Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
 SUMMARY:Soirée 100% Salsa - guest Jacopo & Linda
 LOCATION:Salsa Nice\, Nice
 DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/soiree-100-sal
- sa-guest-jacopo-et-linda-2027-01-22/\nVia Teufy @teufy_official
+ sa-guest-jacopo-et-linda-2027-01-23/\nVia Teufy @teufy_official
 URL:https://teufyparty.com/soiree/soiree-100-salsa-guest-jacopo-et-linda-20
- 27-01-22/
+ 27-01-23/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT3H
