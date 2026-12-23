@@ -168,6 +168,11 @@ test('ancienne adresse d\'une fiche retirée : même ville et même nuit, sinon 
   const villeDe = new Map([['high-club-nye-2026-12-31', 'Nice'], ['soiree-cannes-x-2026-12-31', 'Cannes']]);
   assert.equal(cibleRedirection('nouvel-an-mas-hiver-2026-12-31', { faites, villeDe, ville: 'Ramatuelle' }), 'nouvel-an/');
   assert.equal(cibleRedirection('nouvel-an-mas-hiver-2026-12-31', { faites, villeDe }), 'nouvel-an/'); // ville inconnue, mots génériques seulement
-  assert.equal(cibleRedirection('reveillon-cannes-2026-12-31', { faites, villeDe, ville: 'Cannes' }), 'soiree/soiree-cannes-x-2026-12-31/');
+  // Contrôle terrain du 23/12/2026 (C-09) : le nom de la ville n'est plus un mot commun (« Cannes Social Club » renvoyait vers l'After
+  // Christmas du Barracuda). « Réveillon Cannes » et « Soirée Cannes X » n'ont que la ville en commun : page Nouvel an ; avec un vrai
+  // mot du nom en commun, la fiche de la même ville et de la même nuit reste choisie.
+  assert.equal(cibleRedirection('reveillon-cannes-2026-12-31', { faites, villeDe, ville: 'Cannes' }), 'nouvel-an/');
+  assert.equal(cibleRedirection('reveillon-cannes-x-2026-12-31', { faites: [...faites, 'soiree-cannes-xmas-2026-12-31'], villeDe: new Map([...villeDe, ['soiree-cannes-xmas-2026-12-31', 'Cannes']]), ville: 'Cannes' }), 'nouvel-an/');
+  assert.equal(cibleRedirection('grande-fete-palm-beach-2026-12-31', { faites: [...faites, 'palm-beach-nye-2026-12-31'], villeDe: new Map([...villeDe, ['palm-beach-nye-2026-12-31', 'Cannes']]), ville: 'Cannes' }), 'soiree/palm-beach-nye-2026-12-31/');
   assert.equal(cibleRedirection('autre-soiree-2026-12-12', { faites, villeDe, ville: 'Toulon' }), '#agenda');
 });

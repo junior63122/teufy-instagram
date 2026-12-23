@@ -21,6 +21,7 @@ import { liensAgenda, soireesDuLieu, uneSaison } from './sites-clubs.mjs';
 import { pasUneSoireeTeufy, horsSoiree } from './filtre-agenda.mjs';
 import { PAS_SOIREE } from './recherche.mjs';
 import { gardienRobots } from './robots.mjs';
+import { dateParis } from './dates.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const FICHIER = path.join(ROOT, 'contenus', 'sources-auto.json');
@@ -115,6 +116,9 @@ export async function evenementsDeSource(c, { lireHtml = (u) => fetchHtml(u, 2),
   const vus = new Set(), evenements = [];
   for (const e0 of bruts) {
     const e = { ...e0 }; for (const k of ['name', 'venue', 'city', 'address', 'description', 'organisateur']) if (typeof e[k] === 'string') e[k] = decoderEntites(e[k]);
+    // Contrôle terrain du 23/12/2026 : salsa06 et Beehive donnent une date seule, lue « minuit UTC » (1 h à Paris) ; le site
+    // affichait « 01h00 (nuit du 23 au 24) », une heure inventée sur la mauvaise nuit. Date seule = ce jour-là, heure inconnue.
+    if (/T00:00:00(?:\.000)?Z$/.test(e.start || '')) { e.start = dateParis(String(e.start).slice(0, 10), { dateSeule: 'minuit' }).toISOString(); e.heure_inconnue = true; delete e.end; }
     const t = Date.parse(e.start);
     if (!(t > t0 && t < t0 + 90 * 864e5) || uneSaison(e)) continue;
     if (!(e.city || e.address) || !dansZoneSite(e, villes)) continue; // lieu écrit et dans notre zone : rien de deviné

@@ -459,8 +459,7 @@
   {
    "source": "source-auto",
    "name": "Live Music",
-   "start": "2026-12-26T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-26T22:59:00.000Z",
    "venue": "16 rue Benoit Bunico",
    "city": "Vieux Nice",
    "address": "16 rue Benoit Bunico, Vieux Nice",
@@ -475,13 +474,13 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "X-mas party by Nightcore",
-   "start": "2026-12-26T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-26T22:59:00.000Z",
    "venue": "22 bis Rue Benoît Bunico",
    "city": "Nice",
    "address": "22 bis Rue Benoît Bunico, 06300 Nice",
@@ -496,13 +495,13 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "22 bis Rue Benoît Bunico, 06300 Nice"
+   "_lieu_source": "22 bis Rue Benoît Bunico, 06300 Nice",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Réveillon Live & DJ",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-31T22:59:00.000Z",
    "venue": "16 rue Benoit Bunico",
    "city": "Vieux Nice",
    "address": "16 rue Benoit Bunico, Vieux Nice",
@@ -517,13 +516,13 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "2027 New Year Party",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-31T22:59:00.000Z",
    "venue": "16 Rue de l'Abbaye 06300 Nice",
    "city": "Nice",
    "address": "",
@@ -537,13 +536,13 @@
    "popularite": null,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Nouvel An : Je Dis Techno + After",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-31T22:59:00.000Z",
    "venue": "8 Rue Sacha-Guitry",
    "city": "Nice",
    "address": "8 Rue Sacha-Guitry, Nice",
@@ -558,13 +557,13 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "8 Rue Sacha-Guitry, Nice"
+   "_lieu_source": "8 Rue Sacha-Guitry, Nice",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "New Year 2027 · High Club",
-   "start": "2026-12-31T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-31T22:59:00.000Z",
    "venue": "45 Promenade des Anglais",
    "city": "Nice",
    "address": "45 Promenade des Anglais, Nice",
@@ -580,13 +579,13 @@
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "_lieu_source": "45 Promenade des Anglais, Nice",
-   "_titre_source": "New Year 2027 @ High Club"
+   "_titre_source": "New Year 2027 @ High Club",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Showcase de LE CRIME au High",
-   "start": "2027-01-02T00:00:00.000Z",
-   "end": null,
+   "start": "2027-01-02T22:59:00.000Z",
    "venue": "45 Promenade des Anglais 06200 Nice",
    "city": "Nice",
    "address": "",
@@ -600,13 +599,13 @@
    "popularite": null,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Dernière soirée avant fermeture",
-   "start": "2027-01-03T00:00:00.000Z",
-   "end": null,
+   "start": "2027-01-03T22:59:00.000Z",
    "venue": "16 rue Benoit Bunico",
    "city": "Vieux Nice",
    "address": "16 rue Benoit Bunico, Vieux Nice",
@@ -621,13 +620,13 @@
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Ladies Football Club",
-   "start": "2027-03-17T00:00:00.000Z",
-   "end": null,
+   "start": "2027-03-17T22:59:00.000Z",
    "venue": "5 Rue de la Croix 06300 Nice",
    "city": "Nice",
    "address": "",
@@ -641,7 +640,8 @@
    "popularite": null,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
@@ -685,8 +685,7 @@
   {
    "source": "source-auto",
    "name": "Soirée Caliente Bachata & Zouk",
-   "start": "2026-12-24T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-24T22:59:00.000Z",
    "venue": "Monkeys",
    "city": "Saint-Laurent-du-Var",
    "address": "290 quai la Pérouse Saint-Laurent-du-Var",
@@ -698,13 +697,13 @@
    "popularite": null,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Soirée Latino avec Fito & Latin Xperience",
-   "start": "2026-12-25T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-25T22:59:00.000Z",
    "venue": "Corsic'Havana",
    "city": "Villeneuve-Loubet",
    "address": "avenue de l'Église Saint-Christophe Villeneuve-Loubet",
@@ -721,13 +720,13 @@
     "Fito",
     "Latin Xperience"
    ],
-   "_artistes_du_titre": true
+   "_artistes_du_titre": true,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Afro Love Kizomba - 4 ans du Monkeys",
-   "start": "2026-12-29T00:00:00.000Z",
-   "end": null,
+   "start": "2026-12-29T22:59:00.000Z",
    "venue": "Monkeys",
    "city": "Saint-Laurent-du-Var",
    "address": "290 quai la Pérouse Saint-Laurent-du-Var",
@@ -739,13 +738,13 @@
    "popularite": null,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   },
   {
    "source": "source-auto",
    "name": "Soirée 100% Salsa - guest Jacopo & Linda",
-   "start": "2027-01-23T00:00:00.000Z",
-   "end": null,
+   "start": "2027-01-23T22:59:00.000Z",
    "venue": "Salsa Nice",
    "city": "Nice",
    "address": "99 route de Canta Gallet Nice",
@@ -760,7 +759,8 @@
    ],
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85
+   "confiance": 0.85,
+   "heure_inconnue": true
   }
  ],
  "sources": {

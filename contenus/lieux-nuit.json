@@ -2505,7 +2505,7 @@
    "nom": "Lilly's Club",
    "type": "club",
    "ville": "Saint-Tropez",
-   "adresse": "",
+   "adresse": "Allée du Quai de l'Epi, 83990 Saint-Tropez",
    "instagram": "",
    "site": "",
    "description": "Club situé à Saint‑Tropez.",
@@ -2515,7 +2515,10 @@
    "soirs": [],
    "insta": null,
    "slug": "lilly-s-club-saint-tropez",
-   "score": 0
+   "score": 0,
+   "sources": [
+    "https://cotedazurfrance.fr/offres/lillys-club-saint-tropez-fr-6603111/"
+   ]
   },
   {
    "nom": "NAŌ",
@@ -2537,7 +2540,7 @@
    "nom": "Noto",
    "type": "lounge",
    "ville": "Saint-Tropez",
-   "adresse": "",
+   "adresse": "17 quai Jean Jaurès, 83990 Saint-Tropez",
    "instagram": "",
    "site": "",
    "description": "Bar / lounge situé à Saint‑Tropez.",
@@ -2547,13 +2550,16 @@
    "soirs": [],
    "insta": null,
    "slug": "noto-saint-tropez",
-   "score": 0
+   "score": 0,
+   "sources": [
+    "https://cotedazurfrance.fr/offres/noto-saint-tropez-fr-4219553/"
+   ]
   },
   {
    "nom": "Raspoutine",
    "type": "lounge",
    "ville": "Saint-Tropez",
-   "adresse": "",
+   "adresse": "5 place des Lices, 83990 Saint-Tropez",
    "instagram": "",
    "site": "",
    "description": "Bar / lounge situé à Saint‑Tropez.",
@@ -2563,7 +2569,10 @@
    "soirs": [],
    "insta": null,
    "slug": "raspoutine-saint-tropez",
-   "score": 0
+   "score": 0,
+   "sources": [
+    "https://cotedazurfrance.fr/offres/raspoutine-saint-tropez-fr-6599666/"
+   ]
   },
   {
    "nom": "Sky Bar",

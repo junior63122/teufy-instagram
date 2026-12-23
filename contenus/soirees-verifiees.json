@@ -5,28 +5,37 @@
       "url": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500",
       "nom": "La Posada Mexicaine – Fiesta Latina au Quartier du Poulpe",
       "date": "2026-12-19",
-      "champs": { "price": 0, "prix_condition": "consommation obligatoire" },
+      "champs": {
+        "price": 0,
+        "prix_condition": "consommation obligatoire"
+      },
       "source": "https://www.eventbrite.com/e/la-posada-mexicaine-fiesta-latina-au-quartier-du-poulpe-tickets-2006834997500 : « Entrée libre – consommation obligatoire », samedi 19 décembre 2026, 19h00-00h30 (contrôle terrain du 19/12/2026, F-08)",
       "le": "2026-12-19"
     },
     {
       "nom": "Soirées DJ du Village de Noël de Bandol",
       "date": "2026-12-19",
-      "champs": { "end": "2026-12-19T22:00:00.000Z" },
+      "champs": {
+        "end": "2026-12-19T22:00:00.000Z"
+      },
       "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
       "le": "2026-12-19"
     },
     {
       "nom": "Soirées DJ du Village de Noël de Bandol",
       "date": "2026-12-26",
-      "champs": { "end": "2026-12-26T22:00:00.000Z" },
+      "champs": {
+        "end": "2026-12-26T22:00:00.000Z"
+      },
       "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
       "le": "2026-12-19"
     },
     {
       "nom": "Soirées DJ du Village de Noël de Bandol",
       "date": "2027-01-02",
-      "champs": { "end": "2027-01-02T22:00:00.000Z" },
+      "champs": {
+        "end": "2027-01-02T22:00:00.000Z"
+      },
       "source": "https://www.bandoltourisme.fr/agenda/soirees-dj/ : « Du 12/12/2026 au 02/01/2027, le samedi de 18h à 23h », quai Charles de Gaulle (contrôle terrain du 19/12/2026, F-09)",
       "le": "2026-12-19"
     },
@@ -34,7 +43,10 @@
       "url": "https://shotgun.live/events/dakeez-rennes",
       "nom": "Dakeez - Première Tournée Solo",
       "date": "2026-12-12",
-      "champs": { "start": "2026-12-12T19:30:00.000Z", "price": 26.9 },
+      "champs": {
+        "start": "2026-12-12T19:30:00.000Z",
+        "price": 26.9
+      },
       "source": "https://www.jds.fr/rennes/concerts/reggae/dakeez-1502846_A : « Samedi 12 Décembre 2026 à 20h30 », « A partir de 26,90 € »",
       "le": "2026-12-09"
     },
@@ -42,7 +54,9 @@
       "url": "https://www.seetickets.com/fr/d/event/piche/el-mediator/10786524",
       "nom": "Piche",
       "date": "2026-12-12",
-      "champs": { "price": 27 },
+      "champs": {
+        "price": 27
+      },
       "source": "https://www.tourisme-pyreneesorientales.com/agenda/piche-perpignan-fr-6681300/ : « Plein tarif 27,00 € Tarif réduit 24,30 € », samedi 12 décembre à 20:30 ; plein tarif affiché (directeur, 09/12/2026 : le tarif réduit a des conditions)",
       "le": "2026-12-09"
     },
@@ -50,7 +64,9 @@
       "url": "https://nouvelle-vague.com/evenement/klt-alice-chahbazian/",
       "nom": "Klt & Alice Chahbazian",
       "date": "2026-12-18",
-      "champs": { "price": 10 },
+      "champs": {
+        "price": 10
+      },
       "source": "https://www.nice.fr/agenda/klt-alice-chahbazian/20261218-2000/ : « Ven. 18 décembre 2026 20h00 », Salle Lou Mesclun, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché",
       "le": "2026-12-12"
     },
@@ -58,14 +74,18 @@
       "url": "https://nouvelle-vague.com/evenement/stella-peel-tessina-old-ships/",
       "nom": "Stella Peel, Tessina & Old Ships",
       "date": "2026-12-19",
-      "champs": { "price": 10 },
+      "champs": {
+        "price": 10
+      },
       "source": "https://www.nice.fr/agenda/stella-peel-tessina-old-ships/20261219-2030/ : « Sam. 19 décembre 2026 20h30 », Salle Blackbox, « Tarif plein : 10€ », « Tarif réduit : 7€ » (conditions) ; plein tarif affiché",
       "le": "2026-12-12"
     },
     {
       "nom": "Showcase #5 : Luzula / Venin Carmin / Code 150 / Harfaang",
       "date": "2026-12-12",
-      "champs": { "price": 0 },
+      "champs": {
+        "price": 0
+      },
       "source": "https://mjcpicaud.fr/concert/ : « Showcase #5 : LUZULA / CODE 150 / VENIN CARMIN / HARFAANG 12/12/2026 à 20h00 », « Showcase #5 : Luzula ( entrée libre ) » (aucune P.A.F., contrairement aux autres concerts de la page) ; rapprochée par nom et date car la page source est la liste générale des concerts",
       "le": "2026-12-12"
     },
@@ -73,9 +93,23 @@
       "url": "https://nouvelle-vague.com/evenement/the-dire-straits-experience-3/",
       "nom": "The Dire Straits Experience",
       "date": "2026-12-12",
-      "champs": { "price": 41 },
+      "champs": {
+        "price": 41
+      },
       "source": "https://zenith-toulon.com/programmation/the-dire-straits-experience-2/ : « Sam. 12 décembre 2026 - 20h », « À partir de 41,00€ » (confirmé par l'agenda régional provence-alpes-cotedazur.com : « De 41,00 € à 74,00 € »)",
       "le": "2026-12-12"
+    },
+    {
+      "url": "https://shotgun.live/events/shatta-paradise",
+      "nom": "SHATTA PARADISE",
+      "date": "2026-12-26",
+      "champs": {
+        "start": "2026-12-26T22:59:00.000Z",
+        "heure_inconnue": true,
+        "price": 0
+      },
+      "source": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing : « Samedi 26 décembre … 23:59 SHATTA PARADISE Club / Discothèque Gratuit Antibes · Honey Club » (liste relue le 23/12/2026 ; 23:59 = repère de la liste, heure non publiée). Affiche lue le 21/12 : 26/12. Shotgun illisible (429).",
+      "le": "2026-12-23"
     }
   ]
 }

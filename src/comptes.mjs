@@ -236,13 +236,19 @@ export function compteOrganisateur(e = {}) {
 }
 const BILLETTERIE_COMPTE = /^(?:eventbrite\w*|allevents\w*|shotgun\w*|dicefm|dice\.fm|xceed\w*|ticketmaster\w*|fnacspectacles|weezevent|billetweb|helloasso|fever_?\w*)$/i;
 
+// Contrôle terrain du 23/12/2026 : @casinodemontecarlo (« Casino de Montecarlo · Suba », site tcgroupsas.com.co, un casino de
+// Bogotá) passait pour le compte de la Place du Casino de Monaco : son nom et sa bio (« Terraza bar Mónaco ») contenaient des
+// mots d'ici. Un compte dont le site est sous le domaine d'un autre pays n'est jamais pris comme compte d'un lieu de la Côte.
+const DOMAINE_ETRANGER = /\.(?:com?\.)?(?:co|mx|ar|cl|pe|br|ve|ec|uy|py|bo|cr|pa|do|gt|hn|sv|ni|cu|es|pt|us|ca|uk|au|nz|za|de|at|nl|be|ch|lu|pl|cz|ro|ru|ua|tr|ma|tn|dz|in|cn|jp|kr|ph|id|th|vn)(?:[/:?#]|$)/i;
+export const compteEtranger = (c = {}) => { let h = ''; try { h = new URL(String(c.site || '').trim()).hostname; } catch { return false; } return DOMAINE_ETRANGER.test(h + '/'); };
+
 // Clé d'un lieu (mots significatifs de son nom) : la même partout (vérification, site, publications).
 export const cleLieu = (x) => mots(x).join(' ');
 // Compte Instagram d'un lieu, seulement s'il est confirmé (compte suivi par Teufy, client, ou vérifié par l'API et qui
 // correspond au nom du lieu). Sinon '' : le pseudo proposé est gardé à part pour la prochaine vérification.
 export function compteLieuConfirme(l, { surs = suivis(), cache = lire(CACHE, {}), lieux = lire(path.join(ROOT, 'contenus', 'comptes-lieux.json'), {}), corr = corrections() } = {}) {
   const k = cleLieu(l.nom);
-  if (k && lieux[k] && cache[lieux[k]]?.ok) return lieux[k];
+  if (k && lieux[k] && cache[lieux[k]]?.ok && !compteEtranger(cache[lieux[k]])) return lieux[k];
   const h = propre(corr[propre(l.instagram)] || l.instagram);
   if (!h) return '';
   if (surs.has(h) || l.partenaire || (cache[h]?.ok && correspond(h, cache[h], [l.nom]))) return h;

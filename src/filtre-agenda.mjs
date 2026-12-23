@@ -41,7 +41,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spectacleSansStyle } from './genres.mjs';
-import { comptesConfirmes, cleLieu } from './comptes.mjs';
+import { comptesConfirmes, cleLieu, compteEtranger } from './comptes.mjs';
 
 const sansAccent = (s) => String(s || '').replace(/[øØ]/g, 'o').replace(/[æÆ]/g, 'ae').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const lire = (rel, def) => { try { return JSON.parse(readFileSync(fileURLToPath(new URL(`../${rel}`, import.meta.url)), 'utf8')); } catch { return def; } };
@@ -1119,7 +1119,7 @@ export function siteDuLieu(e, { comptes = (COMPTES_VERIFIES ??= lire('contenus/c
   const candidats = [...new Set([k && lieux[k], ...confirmes(e).filter(auNomDuLieu)].filter(Boolean).map((h) => String(h).toLowerCase().replace(/^@/, '')))];
   const sites = new Set();
   for (const h of candidats) {
-    const x = comptes[h]; if (x?.ok !== true) continue;
+    const x = comptes[h]; if (x?.ok !== true || compteEtranger(x)) continue;
     const u = String(x.site || '').trim().replace(/^http:/, 'https:');
     let hote = ''; try { hote = new URL(u).hostname.replace(/^www\./, ''); } catch { continue; }
     if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u)) continue;
@@ -1163,7 +1163,7 @@ export function champsVerifies(e, liste = (VERIFIEES ??= lire('contenus/soirees-
   if (!v) return e;
   // Contrôle terrain du 19/12/2026 : « end » (F-09, fin des soirées DJ de Bandol, 23 h sur bandoltourisme.fr) et « prix_condition »
   // (F-08, La Posada : « Entrée libre – consommation obligatoire » sur Eventbrite) ; la page source est gardée (F-10) pour être citée.
-  const champs = Object.fromEntries(Object.entries(v.champs).filter(([k, x]) => ['start', 'end', 'price', 'venue', 'city', 'address', 'prix_condition'].includes(k) && (k !== 'prix_condition' || (typeof x === 'string' && x.trim() && x.length <= 60))));
+  const champs = Object.fromEntries(Object.entries(v.champs).filter(([k, x]) => ['start', 'end', 'price', 'venue', 'city', 'address', 'prix_condition', 'heure_inconnue'].includes(k) && (k !== 'heure_inconnue' || x === true) && (k !== 'prix_condition' || (typeof x === 'string' && x.trim() && x.length <= 60))));
   const urlSource = String(v.source).match(/https:\/\/[^\s"<>]+/)?.[0] || '';
   return { ...e, ...champs, ...('price' in champs ? { offres: (e.offres || []).map((o) => (normUrl(o?.url) === u ? { ...o, prix: champs.price } : o)), _prix_verifie: true } : {}), _champs_verifies: v.source,
     ...(urlSource ? { _verifie_sur: { url: urlSource, champs: Object.keys(champs) } } : {}) };

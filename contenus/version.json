@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.05",
+   "date": "2026-12-23",
+   "titre": "Dates et lieux corrigés",
+   "public": [
+    "Des soirées affichées à la mauvaise date ou avec une heure qui n'était pas annoncée sont corrigées, et une soirée retirée par erreur revient dans l'agenda.",
+    "Quand une page n'a plus de soirée ou que tes favoris sont vides, le message le dit clairement."
+   ],
+   "notes": "Contrôle terrain du 23/12/2026 (audits/terrain-2026-12-23.md) : C-08 compte étranger pris pour la Place du Casino (compteEtranger), C-09 redirection par le seul nom de ville, C-10 Zestbus pour Roquebrune-sur-Argens, C-12 message story traduit, F-01 after du matin décalé au lendemain (nuitDeLAffiche), F-02/F-03 date seule des sources auto lue 1 h, F-06 affiche d'une ancienne édition (dateContredite) et Shatta Paradise relue (soirees-verifiees, heure_inconnue), NAV-03/NAV-A01 message sans filtre, T-D-03 « 1 soirée », CL-04 saisons de 5 lieux, image 800 px du bandeau."
+  },
+  {
    "numero": "2.12.04",
    "date": "2026-12-23",
    "titre": "Chiffres 2026 et graphique",

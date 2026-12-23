@@ -15,7 +15,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { igConfig, businessDiscovery } from '../src/instagram.mjs';
-import { correspond, cleLieu } from '../src/comptes.mjs';
+import { correspond, cleLieu, compteEtranger } from '../src/comptes.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (f, d) => { try { return JSON.parse(readFileSync(path.join(ROOT, f), 'utf8')); } catch { return d; } };
@@ -58,7 +58,7 @@ const confirme = async (h, textes) => { const c = await lireCompte(h); return !!
 // Un LIEU doit en plus être localisé : sa ville, la Côte d'Azur ou le Var dans son pseudo, son nom, sa bio ou son site
 // (sinon « Honey Club » → @honey, une marque mondiale).
 const LOCAL = /(nice|cannes|antibes|juan|monaco|monte.?carlo|menton|cagnes|grasse|frejus|saint.?raphael|st.?raphael|toulon|hyeres|bandol|sanary|mandelieu|villefranche|beaulieu|vence|sophia|valbonne|cote.?d.?azur|riviera|french.?riviera|alpes.?maritimes|var\b|provence|06\d{3}|83\d{3}|\b06\b|\b83\b|98000|\.fr\b|\.mc\b)/;
-const local = (h, c, ville) => { const t = sansAccent(`${h} ${c?.nom} ${c?.bio} ${c?.site}`); const v = sansAccent(ville || '').replace(/[^a-z]/g, ''); return LOCAL.test(t) || (v.length >= 4 && t.replace(/[^a-z]/g, '').includes(v)); };
+const local = (h, c, ville) => { if (compteEtranger(c)) return false; const t = sansAccent(`${h} ${c?.nom} ${c?.bio} ${c?.site}`); const v = sansAccent(ville || '').replace(/[^a-z]/g, ''); return LOCAL.test(t) || (v.length >= 4 && t.replace(/[^a-z]/g, '').includes(v)); };
 const confirmeLieu = async (h, l) => { const c = await lireCompte(h); return !!(c?.ok && correspond(h, c, [l.nom]) && local(h, c, l.ville)); };
 
 // --- Candidats pour un lieu sans compte confirmé (gratuit, sans IA) -----------------------------------------------

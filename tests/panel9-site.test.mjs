@@ -84,7 +84,9 @@ test('panel9 : lien vers la page du club : libellé honnête, simple lien après
 test('panel9 : accueil : vignettes « Prochaines soirées » prioritaires, en 240 px sur écran normal', () => {
   assert.match(site, /\$\{srcsetHero\(s\.affiche, base\)\} alt="" width="64" height="80" loading="eager" fetchpriority="high" decoding="async">/);
   // 12/12/2026 (lot C) : 64 px et 31vw multipliés par le facteur de recadrage (affiche en paysage dans le cadre 4:5).
-  assert.match(site, /srcset="\$\{base\}\$\{esc\(v240\)\} 240w, \$\{base\}\$\{esc\(v480\)\} 480w" sizes="\(min-width:980px\) \$\{Math\.round\(64 \* k\)\}px, \$\{Math\.round\(31 \* k\)\}vw"/);
+  assert.match(site, /srcset="\$\{base\}\$\{esc\(v240\)\} 240w, \$\{base\}\$\{esc\(v480\)\} 480w\$\{avec800\}" sizes="\(min-width:980px\) \$\{Math\.round\(64 \* k\)\}px, \$\{Math\.round\(31 \* k\)\}vw"/);
+  // 23/12/2026 (contrôle terrain) : version 800 proposée pour une affiche en paysage (recadrage > 1,2), si elle existe.
+  assert.match(site, /avec800 = k > 1\.2 && existsSync\(path\.join\(ROOT, v800\)\)/);
   assert.match(site, /PARTAGE_ACTIF && existsSync\(path\.join\(ROOT, rel\)\)\) webp\(path\.join\(ROOT, rel\), 240\)/); // jamais pendant les tests
 });
 

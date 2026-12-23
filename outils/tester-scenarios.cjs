@@ -79,6 +79,10 @@ const B = process.env.BASE || 'http://localhost:8765/';
     await x.clock.install({ time: nuit }); await x.goto(B + 'ce-soir/', { waitUntil: 'networkidle' }); await x.waitForTimeout(300);
     const r = await x.evaluate(() => ({ p: +(document.querySelector('.nav a[href$="ce-soir/"] .nb-notif')?.textContent || 0), n: [...document.querySelectorAll('.ce-soir-liste .carte')].filter((k) => !k.hidden).length }));
     ok('Pastille « Ce soir » à 2 h = soirées encore visibles sur la page', r.p === r.n, `${r.p} / ${r.n}`); await c.close(); }
+  // 23/12/2026 (contrôle terrain, NAV-A01) : liste des favoris vide = « Aucun favori… », jamais « Aucune soirée ne correspond à ces filtres ».
+  { const x = await b.newPage(); await x.goto(B + '#favoris', { waitUntil: 'networkidle' }); await x.waitForTimeout(600);
+    const t = await x.evaluate(() => { const a = document.getElementById('aucune'); return a && !a.hidden ? a.textContent : '(caché)'; });
+    ok('Favoris vides : le message parle des favoris, pas de filtres', !/filtres/.test(t), t.slice(0, 80)); await x.close(); }
   // 03/12/2026 (contrôle terrain) : fil d'Ariane des actus avec le titre ; aucun emoji dans le menu (temps forts).
   { const x = await b.newPage(); await x.goto(B + 'actus/', { waitUntil: 'networkidle' });
     const lien = await x.evaluate(() => document.querySelector('a[href*="actus/"][href$="/"]:not([href$="actus/"])')?.getAttribute('href'));
@@ -195,8 +199,11 @@ const B = process.env.BASE || 'http://localhost:8765/';
       const finies = await x.evaluate(() => [...document.querySelectorAll('.ce-soir-liste .carte')].filter((k) => !k.hidden && k.dataset.fin && Date.parse(k.dataset.fin) <= Date.now()).map((k) => k.querySelector('h3')?.textContent.trim()));
       ok('Ce soir à 2 h : aucune soirée dont la fin est passée', !finies.length, finies.join(', '));
       await x.goto(B, { waitUntil: 'networkidle' }); await x.waitForTimeout(400);
-      const r = await x.evaluate(() => ({ hero: +((document.querySelector('[data-nb-avenir]')?.textContent || '').match(/\d+/)?.[0] || -1), nav: +(document.querySelector('a[href="#agenda"] .nb-nav, a[href$="#agenda"] .nb-nav')?.textContent || -1),
-        agenda: +((document.querySelector('.nb-res')?.dataset.base || document.querySelector('.nb-res')?.textContent || '').match(/\d+/)?.[0] || -2) }));
+      // 23/12/2026 : depuis le 20/12, l'accueil ne montre que les 60 prochaines soirées (agenda complet sur /agenda/) : le compteur de
+      // l'accueil et celui du menu (« Toute la Côte d'Azur et le Var ») suivent le nombre de soirées de /agenda/ à la même heure.
+      const r0 = await x.evaluate(() => ({ hero: +((document.querySelector('[data-nb-avenir]')?.textContent || '').match(/\d+/)?.[0] || -1), nav: +(document.querySelector('a[href$="agenda/"] .nb-nav')?.textContent || -1) }));
+      await x.goto(B + 'agenda/', { waitUntil: 'networkidle' }); await x.waitForTimeout(400);
+      const r = { ...r0, agenda: await x.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((k) => !k.hidden).length) };
       ok('Accueil à 2 h : « N soirées à venir » et le menu = le compteur de l\'agenda', r.hero === r.agenda && r.nav === r.agenda, JSON.stringify(r)); await c.close(); }
     // 13. Recherche : « drum and bass » trouve les mêmes soirées que « drum & bass ».
     { const [c, x] = await ouvrir('', { w: 1440 });

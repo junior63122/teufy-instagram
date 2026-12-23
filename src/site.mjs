@@ -464,6 +464,10 @@ async function verifierAffiche(e, fichier, cache) {
 export function dateContredite(e, lu = {}) {
   const dates = (lu.dates || []).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)); if (!dates.length) return false;
   const jour = cle(e.start);
+  // Contrôle terrain du 23/12/2026 : « Shatta Paradise » (Honey Club, 26/12) retirée parce que l'image de sa fiche était l'affiche
+  // de l'édition du 21/11. Une affiche dont toutes les dates sont passées quand la soirée est à venir est celle d'une ancienne
+  // édition : l'affiche est écartée (jugerAffiche), la date de la soirée n'est pas contredite.
+  if (dates.every((d) => d < jour) && dates.every((d) => Date.parse(`${d}T23:59:59Z`) < Date.now())) return false;
   if (datesLuesCompatibles(jour, lu)) return false; // panel tour 11 (lot données) : date à l'envers, année devinée, période, Nouvel An
   const nom = motsAffiche(`${e.name} ${(e.artistes || []).join(' ')}`), titre = motsAffiche([lu.titre, ...(lu.artistes || [])].join(' '));
   for (const m of motsAffiche(`${e.venue || ''} ${e.city || ''}`)) { nom.delete(m); titre.delete(m); }
@@ -485,7 +489,9 @@ export function nuitDeLAffiche(e, lu = {}) {
   // fiche au 27 à 23h59) : la soirée est celle de l'affiche.
   const lendemain = new Date(Date.parse(`${p.year}-${p.month}-${p.day}T12:00:00Z`) + 864e5).toISOString().slice(0, 10);
   const minuitVeille = p.hour === '23' && new Date(t).getUTCMinutes() === 59 && lendemain === dates[0];
-  if (!minuitVeille && (`${p.year}-${p.month}-${p.day}` !== dates[0] || +p.hour >= 6)) return false;
+  // Contrôle terrain du 23/12/2026 : « Mansory Muzik » (after du dimanche 27, 5 h-9 h, affiche du 27) passait au lundi 28. Une
+  // soirée qui commence à 4 h ou plus tard est un after de ce matin-là, jamais la nuit suivante.
+  if (!minuitVeille && (`${p.year}-${p.month}-${p.day}` !== dates[0] || +p.hour >= 4)) return false;
   const nom = motsAffiche(`${e.name} ${(e.artistes || []).join(' ')}`), titre = motsAffiche([lu.titre, ...(lu.artistes || [])].join(' '));
   for (const m of motsAffiche(`${e.venue || ''} ${e.city || ''}`)) { nom.delete(m); titre.delete(m); }
   return [...titre].some((m) => nom.has(m));
@@ -1285,10 +1291,15 @@ const nomPlateforme = (u) => { try { const d = new URL(u).hostname.replace(/^www
 // renvoyaient vers le High Club, sans rapport). Cible : une fiche de la même nuit dans la même ville (au nom le plus proche) ;
 // sinon, pour le 31/12, la page Nouvel an ; sinon l'agenda. Ville inconnue : seulement une fiche de la même nuit qui partage
 // au moins deux mots distinctifs du nom (jamais « nouvel », « an », « party »…).
+const VILLE_MOT = /^(?:nice|cannes|antibes|juan|monaco|monte|carlo|menton|toulon|frejus|hyeres|grasse|cagnes|mougins|mandelieu|bandol|sanary|tropez|raphael|seyne|garde|beaulieu|villefranche|vallauris|ramatuelle)$/;
 const MOTS_GENERIQUES = new Set(['nouvel', 'reveillon', 'saint', 'sylvestre', 'year', 'years', 'party', 'soiree', 'night', 'celebration', 'edition', 'special', 'speciale', 'club', 'live', 'with', 'avec']);
 export function cibleRedirection(x, { faites = [], villeDe = new Map(), ville = '', series = new Map() } = {}) {
   const jour = x.match(/-(\d{4}-\d{2}-\d{2})(?:-\d+)?$/)?.[1] || '';
-  const motsDe = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter((m) => m.length >= 4 && !MOTS_GENERIQUES.has(m) && !/^20\d\d$/.test(m)); // panel tour 17 : une année (« 2027 ») n'est pas un mot du nom
+  const motsDe0 = (id) => id.replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter((m) => m.length >= 4 && !MOTS_GENERIQUES.has(m) && !/^20\d\d$/.test(m)); // panel tour 17 : une année (« 2027 ») n'est pas un mot du nom
+  // Contrôle terrain du 23/12/2026 : « Cannes Social Club » renvoyait vers « After Christmas Party – Barracuda Cannes » : le seul mot
+  // commun était « cannes », la ville. Le nom de la ville n'est jamais un mot distinctif du nom.
+  const vv = new Set(sansAccent(ville).split(/[^a-z0-9]+/).filter(Boolean));
+  const motsDe = (id) => motsDe0(id).filter((m) => !vv.has(m) && !VILLE_MOT.test(m));
   const mots = new Set(motsDe(x)), v = sansAccent(ville).trim();
   // Lot vérité (09/12/2026 : Bandol du 19/12 « n'est plus au programme · elle a pu être annulée » alors que la fiche du 12/12 la liste
   // dans ses « autres dates ») : une date regroupée dans la fiche d'une série (même nom, même ville) renvoie vers cette fiche.
@@ -3553,7 +3564,7 @@ function agenda(soirees, { t, base, lang, filtresVille = true, filtreStyle = tru
   </div></div>
   <div class="liste" id="liste-soirees" tabindex="-1">
   ${jours || `<p class="vide">${esc(t.vide)}</p>`}
-  <p class="vide" id="aucune" hidden>${esc(t.aucune)}</p>
+  <p class="vide" id="aucune" data-vide="${esc(t.vide)}" hidden>${esc(t.aucune)}</p>
   </div>
 </section>`;
 }
@@ -3717,8 +3728,12 @@ const srcsetHero = (rel, base) => { const v240 = rel.replace(/\.(jpe?g)$/i, '-24
   if (v240 === rel || !existsSync(path.join(ROOT, v480))) return '';
   if (!existsSync(path.join(ROOT, v240)) && PARTAGE_ACTIF && existsSync(path.join(ROOT, rel))) webp(path.join(ROOT, rel), 240);
   // Cadre 4:5 recadré (cover) : une affiche en paysage demande une version plus large (12/12/2026, tablette : 240 px agrandis x1,67).
-  const k = facteurRecadrage(proportionWebp(path.join(ROOT, v480)));
-  return existsSync(path.join(ROOT, v240)) ? ` srcset="${base}${esc(v240)} 240w, ${base}${esc(v480)} 480w" sizes="(min-width:980px) ${Math.round(64 * k)}px, ${Math.round(31 * k)}vw"` : ''; };
+  // 23/12/2026 : affiche très large (480 x 190) : le facteur commun plafonné à 2 ne suffit pas pour un cadre 4:5 rempli (cover).
+  const pr = proportionWebp(path.join(ROOT, v480)), k = pr > 0 && pr < 0.625 ? Math.min(3.5, Math.ceil((1.25 / pr) * 10) / 10) : facteurRecadrage(pr);
+  // Contrôle terrain du 23/12/2026 : affiche en paysage sur tablette (31 vw x 1,6) agrandie au-delà de la version 480 : la version 800,
+  // quand elle existe, est aussi proposée.
+  const v800 = rel.replace(/\.(jpe?g)$/i, '-800.webp'), avec800 = k > 1.2 && existsSync(path.join(ROOT, v800)) ? `, ${base}${esc(v800)} 800w` : '';
+  return existsSync(path.join(ROOT, v240)) ? ` srcset="${base}${esc(v240)} 240w, ${base}${esc(v480)} 480w${avec800}" sizes="(min-width:980px) ${Math.round(64 * k)}px, ${Math.round(31 * k)}vw"` : ''; };
 // 21/12/2026 (directeur, « oui » à la maquette) : /ce-week-end/ reprend ce bloc en tête (vraies affiches liées à leur fiche) dès
 // 2 affiches (`min`), la 1re en priorité et les autres en différé (`differe`), avec le nom de la soirée en texte alternatif.
 const blocProchainesHero = (soirees, { t, tr, base, lang, now, min = 3, differe = false }) => {
@@ -4338,7 +4353,7 @@ function yAller(s, t, lieu, { sansRentrer = false } = {}) {
 export const RESEAUX_OFFICIELS = [
   { re: /monaco|monte-?carlo/i, nom: 'Compagnie des Autobus de Monaco (CAM)', url: 'https://www.cam.mc/', verifie: '2026-12-08' },
   { re: /antibes|juan|valbonne|sophia|biot|vallauris|golfe-juan|villeneuve-loubet/i, nom: 'Envibus', url: 'https://www.envibus.fr/', verifie: '2026-12-08' },
-  { re: /menton|roquebrune|cap-martin/i, nom: 'Zestbus', url: 'https://www.zestbus.fr/', verifie: '2026-12-08' },
+  { re: /menton|roquebrune(?!-sur-argens|\s+sur\s+argens)|cap-martin/i, nom: 'Zestbus', url: 'https://www.zestbus.fr/', verifie: '2026-12-08' },
   // Site protégé contre les robots : adresse confirmée par les documents officiels de la Métropole TPM (metropoletpm.fr), 08/12/2026.
   { re: /toulon|la seyne|seyne-sur-mer|six-fours|hyeres|hyères|la garde|le pradet|la valette/i, nom: 'Réseau Mistral', url: 'https://www.reseaumistral.com/', verifie: '2026-12-08' },
   // 09/12/2026 (panel tour 9 : Nice 35/35 et Cannes 2/2 n'avaient que les cars ZOU !) : adresses confirmées par les sites des
@@ -5223,7 +5238,7 @@ function pageAvantages({ lang, t, tr, base, compte, T, chemin, maj, now, lieux, 
       const nomJ = (j) => paris(`2026-11-${String(15 + j).padStart(2, '0')}T12:00:00Z`, { weekday: 'long' }, t.locale);
       return `<p class="petit av-alerte">${esc(trv(tr, 'Attention : ses horaires publiés ne mentionnent pas {jours}. Vérifie auprès du lieu avant d\'y aller.', { jours: manq.map(nomJ).join(', ') }))}</p>`; })()}
     <p class="petit av-conditions">${conditions ? `${esc(tr('Conditions'))} : ${esc(tr(conditions))}` : ''}${jusqu ? `${conditions ? ' · ' : ''}${esc(tr("jusqu'au"))} ${esc(paris(`${jusqu}T12:00:00Z`, { day: 'numeric', month: 'long', year: 'numeric' }, t.locale))}` : ''}</p>
-    <p class="fiche-liens">${adresse ? `<a class="bouton petit" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent([partenaire, adresse].join(', '))}" target="_blank" rel="noopener">${esc(tr('Itinéraire'))}</a>` : ''}${L?.slug ? `<a class="bouton petit contour" href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/">${esc(tr('Voir le lieu'))}</a>` : ''}${code && liste?.length ? `<a class="bouton petit" href="${base}${pre(lang)}avantages/${esc(slug(code))}/">${esc(trv(tr, 'Voir les {n} soirées', { n: liste.length }))}</a>` : ''}${insta ? `<a class="bouton petit contour" href="https://www.instagram.com/${esc(insta)}/" target="_blank" rel="noopener">Instagram</a>` : ''}<button type="button" class="bouton petit contour partager" data-url="${URL_SITE}${pre(lang)}${code && liste?.length ? `avantages/${esc(slug(code))}/` : `avantages/#${esc(slug(cle))}`}" data-titre="${esc(`${tr(titre)} · ${partenaire}`)}">${esc(t.partager || 'Partager')}</button></p>
+    <p class="fiche-liens">${adresse ? `<a class="bouton petit" href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent([partenaire, adresse].join(', '))}" target="_blank" rel="noopener">${esc(tr('Itinéraire'))}</a>` : ''}${L?.slug ? `<a class="bouton petit contour" href="${base}${pre(lang)}clubs-bars/${esc(L.slug)}/">${esc(tr('Voir le lieu'))}</a>` : ''}${code && liste?.length ? `<a class="bouton petit" href="${base}${pre(lang)}avantages/${esc(slug(code))}/">${esc(liste.length === 1 && t.js?.voirN1 ? t.js.voirN1 : trv(tr, 'Voir les {n} soirées', { n: liste.length }))}</a>` : ''}${insta ? `<a class="bouton petit contour" href="https://www.instagram.com/${esc(insta)}/" target="_blank" rel="noopener">Instagram</a>` : ''}<button type="button" class="bouton petit contour partager" data-url="${URL_SITE}${pre(lang)}${code && liste?.length ? `avantages/${esc(slug(code))}/` : `avantages/#${esc(slug(cle))}`}" data-titre="${esc(`${tr(titre)} · ${partenaire}`)}">${esc(t.partager || 'Partager')}</button></p>
   </div></article>`;
   };
   const cartes = [
