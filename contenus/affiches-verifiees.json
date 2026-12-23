@@ -15869,5 +15869,33 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|6ebe680602d9": {
+  "ok": true,
+  "le": "2026-12-23T14:19:10.341Z",
+  "nom": "Live Music",
+  "lu": {
+   "titre": "LIVE MUSIC",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [
+    "LES FOLIES D'EDMONDE"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|f2b8baf71b6e": {
+  "ok": false,
+  "le": "2026-12-23T14:19:32.505Z",
+  "nom": "Showcase LE CRIME au High Club Nice",
+  "lu": {
+   "titre": "LES ÉVÉNEMENTS PRÈS DE CHEZ TOI",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
  }
 }
