@@ -449,5 +449,918 @@
     "ali-cohen"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Afrochella Mountain à Isola 2000",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "L'afrobeat et le shatta débarquent en haut des pistes\n\nAfrochella Mountain Edition 2027 s’installe à Isola 2000 avec navettes directes au départ de Nice et formules packagées.\n\nFini d'attendre l'été pour danser dehors : cette fois, c’est grosse ambiance sur la neige à 2 000 mètres d'altitude.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Actus Afrochella Mountain (Isola 2000) : la légende annonce « L'afrobeat et le shatta » comme styles musicaux, or la fiche (actus_sources) ne cite que « festival afro‑caribéen » et ne mentionne ni afrobeat ni shatta. Style absent de la fiche. ; Actus Afrochella Mountain (Isola 2000) : la légende affirme « à 2 000 mètres d'altitude », or la fiche ne donne aucune altitude. Information non sourcée.",
+  "le": "2026-12-23T13:38:08.683Z",
+  "important": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 5,
+   "refuser": 13
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Actus Afrochella Mountain (Isola 2000) : la légende annonce « L'afrobeat et le shatta » comme styles musicaux, or la fiche (actus_sources) ne cite que « festival afro‑caribéen » et ne mentionne ni afrobeat ni shatta. Style absent de la fiche.",
+    "Actus Afrochella Mountain (Isola 2000) : la légende affirme « à 2 000 mètres d'altitude », or la fiche ne donne aucune altitude. Information non sourcée."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La legende cite des styles musicaux (afrobeat, shatta) absents de la fiche source, qui ne mentionne qu'un festival afro-caribeen, et ajoute une altitude (2 000 m) non sourcee. Le champ soirees est vide : aucune fiche de soiree Teufy ne valide le post, et la source provient d'un compte Instagram tiers non verifie.",
+   "corrections": [
+    "Retirer les styles afrobeat et shatta de la legende et de l'accroche, la fiche ne citant que festival afro-caribeen",
+    "Retirer l'indication d'altitude 2 000 metres, absente de la fiche",
+    "Retirer les elements non sources (navettes directes depuis Nice, formules packagees, grosse ambiance sur la neige) ou les confirmer dans une fiche",
+    "Rattacher une fiche de soiree Teufy avec champ source valide avant toute publication",
+    "Reprendre les dates (4 au 6 mars et 11 au 14 mars 2027) et les prix (90 a 550 euros) depuis la fiche source si le sujet est retenu",
+    "Remplacer la video d'une seule image par une affiche officielle ou une vraie photo identifiee de l'evenement"
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Bloquant : la légende cite les styles afrobeat et shatta, absents de la fiche source qui ne mentionne qu'un festival afro-caribéen (règle de non-invention). L'altitude de 2 000 m est aussi non sourcée. Le champ soirees est vide : aucune fiche de soirée Teufy ne valide le post, et la source est un compte Instagram tiers non vérifié. La rédaction en chef refuse également.",
+   "corrections": [
+    "Retirer les styles afrobeat et shatta de la légende et de l'accroche, la fiche ne citant que festival afro-caribéen",
+    "Retirer l'indication d'altitude 2 000 mètres, absente de la fiche",
+    "Retirer les éléments non sourcés (navettes directes depuis Nice, formules packagées, grosse ambiance sur la neige) ou les confirmer dans une fiche",
+    "Rattacher une fiche de soirée Teufy avec champ source valide avant toute publication",
+    "Reprendre les dates (4 au 6 mars et 11 au 14 mars 2027) et les prix (90 à 550 euros) depuis la fiche source si le sujet est retenu",
+    "Remplacer la vidéo d'une seule image par une affiche officielle ou une vraie photo identifiée de l'événement"
+   ]
+  },
+  "avis": [
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende cite « l'afrobeat et le shatta » alors que la source ne mentionne que « festival afro-caribéen » : c'est un style inventé, ce que la règle du directeur interdit absolument.",
+     "Le champ soirees est vide et le sujet est une actu venant d'un post Instagram tiers (sowetolesprit, non listé comme compte vérifié), sans fiche de soirée Teufy ; le post ne donne ni dates, ni prix, ni affiche officielle, alors que la source les fournit (4 au 14 mars 2027, 90 € à 550 €).",
+     "Le sujet passe le test des 15 000 : une sortie hivernale à la montagne parle aux 17-30 ans de la Côte, et le hook « Fini d'attendre l'été » fonctionne bien ; mais le format reel avec une seule image sans affiche réelle ne fait pas encore pro."
+    ],
+    "risque": "Publier un style inventé sur un sujet repris d'une source unique et non vérifiée peut donner une fausse information à 15 000 jeunes et abîmer la crédibilité de Teufy, en plus d'enfreindre une règle non négociable.",
+    "amelioration": "Retirer « afrobeat et shatta » et ne garder que « festival afro-caribéen » ; ajouter les dates (4 au 6 mars et 11 au 14 mars 2027, Isola 2000) et les prix tels qu'indiqués dans la source ; utiliser une vraie affiche officielle ou une photo réelle, pas un nom seul ; vérifier le compte sowetolesprit avant de le citer et taguer seulement les comptes vérifiés ; rattacher le sujet à une fiche de soirée Teufy avant publication."
+   },
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : le post ne repose sur aucune fiche de soirée Teufy, donc aucune date, lieu, prix ni artiste ne peut être garanti par la règle de la source.",
+     "Le contenu vient d'une actu sur un compte Instagram tiers (sowetolesprit) et non de l'agenda Teufy ; la légende reprend navettes, formules packagées et genres musicaux (afrobeat, shatta) qui n'apparaissent dans aucune fiche, ce qui viole la règle « aucune information inventée ».",
+     "Le texte promet un événement à 2 000 m d'altitude alors que la source donne des dates de 4-6 mars et 11-14 mars, sans précision dans la légende : le post ne tient pas sa promesse de période et de prix, et l'ensemble ne passe pas proprement le test des 15 000 personnes."
+    ],
+    "risque": "Publier une actu tierce sans fiche Teufy expose à diffuser des informations non vérifiées (style, transport, prix, dates) sous le nom de Teufy et à relayer le contenu d'un autre compte sans le taguer ni le vérifier, avec un risque de réputation immédiat.",
+    "amelioration": "Ne rien publier tant qu'il n'existe pas une fiche de soirée complète dans l'agenda avec son champ source ; une fois la fiche validée, n'utiliser que les dates, lieu, prix et styles de cette fiche, montrer l'affiche officielle ou une vraie photo (pas un nom seul), taguer uniquement les comptes vérifiés et respecter le délai de 10 jours entre deux passages."
+   },
+   {
+    "id": "heloise-pereira",
+    "nom": "Héloïse Pereira",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post ne repose sur aucune fiche de soirée Teufy, alors que la règle impose que date, lieu, prix, artistes et style viennent de la fiche (champ « source »). Ici la seule source est un reel Instagram du compte sowetolesprit, non vérifié et hors agenda.",
+     "La légende annonce « L'afrobeat et le shatta » alors que la source ne cite aucun de ces styles (elle parle seulement d'un festival afro-caribéen). Un style absent de la fiche ne doit pas apparaître : c'est de l'information inventée, point final.",
+     "La légende ne donne ni dates, ni prix, ni programme précis alors que le texte source en contient (4 au 6 mars, 11 au 14 mars 2027, packs de 90 € à 550 €). Le post ne tient pas la promesse de son titre sur la période et le prix, et le sujet n'est pas montré en vrai (pas d'affiche officielle identifiée pour un reel d'une seule image)."
+    ],
+    "risque": "Publier un événement externe avec des styles musicaux et des promesses non sourcés expose Teufy à une erreur factuelle publique et à un signalement de l'organisateur, en plus de décrédibiliser le compte face à Shotgun ou Dice ; et le contenu se place hors agenda alors que la vitalité de Teufy repose sur ses propres soirées.",
+    "amelioration": "Ne publier que si une fiche de soirée Teufy existe (ou si l'événement est ajouté à l'agenda avec sa fiche source complète) ; le cas échéant, reprendre uniquement les dates, lieu, prix et packs de la fiche, retirer afrobeat et shatta de la légende, montrer l'affiche officielle ou une vraie photo, et ajouter un carrousel liste des packs si la source le permet."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : il n'existe aucune fiche de soiree Teufy avec son champ source, alors que la regle impose que date, lieu, prix, artistes et style viennent de cette fiche. Le post repose uniquement sur une actu tierce (un post Instagram de sowetolesprit), ce qui le rend non publiable en l'etat.",
+     "Le style « afrobeat et shatta » apparait dans l'accroche et la legende, mais la source ne mentionne que « afro-caribeen ». Une regle non negociable interdit un style absent de la fiche : c'est une invention, meme si le sujet est proche.",
+     "Le titre promet un evenement a Isola 2000 mais ni le titre ni la legende ne donnent les dates (4 au 6 mars et 11 au 14 mars 2027) ni les prix (90 a 550 euros). Le titre ne tient donc pas sa promesse de periode et de prix, et le lecteur ne sait pas quand ni combien. Le reel n'a pas non plus d'affiche officielle ni de vraie photo identifiee, seulement une video."
+    ],
+    "risque": "Publier maintenant un post sans fiche de soiree, avec un style invente et sans dates ni prix, expose Teufy a une fausse information sur un evenement encore lointain, et a une rupture directe de la regle du directeur. Un evenement a 2 000 metres qui n'a pas encore de fiche validee peut aussi decevoir la communaute si les infos changent.",
+    "amelioration": "Creer d'abord une fiche de soiree Teufy pour Afrochella Mountain Edition 2027 avec un champ source pointant vers le post officiel, les dates, les prix des packs, le lieu Isola 2000 et les artistes confirmes. Retirer « afrobeat » et « shatta » tant qu'ils ne figurent pas dans la fiche, et ne mettre en visuel que l'affiche officielle. Ensuite, reecrire le titre avec la periode et le prix (par exemple « Afrochella Mountain 2027 a Isola 2000 : du 4 au 14 mars, des 90 euros ») et repasser le post au test des 15 000 personnes."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune soirée rattachée (champ soirees vide) : c'est une actu reprise d'un compte Instagram tiers, pas une fiche de soirée Teufy, donc il ne respecte pas la règle de la source.",
+     "Les mots afrobeat et shatta apparaissent dans l'accroche alors que la source ne mentionne aucun style musical : c'est un genre inventé, interdit par le règlement du directeur.",
+     "La légende ne donne ni dates ni lieu précis (4-14 mars 2027, Isola 2000) alors que le titre et le contenu doivent tenir la promesse. Sans visuel officiel montré, le test des 15 000 jeunes ne passe pas."
+    ],
+    "risque": "Publier un événement sans fiche, avec un style inventé et sans dates, expose Teufy à une information fausse sur un sujet vendu en billetterie, à une perte de crédibilité face à Shotgun et Fever, et à un problème avec l'organisateur qui n'a pas validé nos contenus.",
+    "amelioration": "Créer d'abord une fiche de soirée avec la source, les dates du 4 au 6 mars et du 11 au 14 mars 2027, le lieu Isola 2000, les prix et les DJs confirmés ; retirer afrobeat et shatta sauf s'ils figurent dans la fiche ; ajouter les dates dans la légende ; utiliser l'affiche officielle en vidéo ou visuel, taguer uniquement les comptes vérifiés ; puis repasser le post au test des 15 000."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post ne repose sur aucune fiche de soirée de l'agenda Teufy, alors que la règle impose que date, lieu, prix et artistes viennent de la fiche (champ « source »). Ici, tout vient d'une actu relayée d'un post Instagram d'un tiers, pas d'une fiche vérifiée.",
+     "La source est un seul post Instagram (compte sowetolesprit) avec une légende qui annonce des prix, des packs et des dates en 2027 sans affiche officielle ni vraie photo de l'événement. Je demande toujours la source, et là elle ne suffit pas : pas de site officiel, pas de compte vérifié listé, pas de visuel du sujet.",
+     "Test des 15 000 : une soirée à Isola 2000 en mars 2027, avec navettes et forfaits, n'est pas une sortie que nos 17-30 ans verront dans l'agenda de la Côte d'Azur aujourd'hui. Le format reel sans visuel officiel ne fait pas pro, à côté de Shotgun ou Dice, et la légende ne tient pas une promesse concrète et vérifiable."
+    ],
+    "risque": "Publier une annonce d'événement non fichée et sourcée sur un post tiers expose Teufy à diffuser des dates, packs ou styles faux ou périmés, avec une atteinte à la crédibilité de l'agenda et un risque de litige si l'organisateur ne confirme pas.",
+    "amelioration": "Ne pas publier ce reel. Créer d'abord une fiche soirée Teufy à partir d'une source officielle (site ou billetterie d'Afrochella, avec affiche officielle et prix confirmés), puis produire un visuel avec la vraie affiche, tagger uniquement les comptes vérifiés, et publier seulement quand l'événement est dans l'agenda et à moins de 10 jours d'une nouvelle diffusion."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende cite « shatta » et « afrobeat » alors que la source ne mentionne qu'un festival afro-caribéen avec 14 DJs : un style absent de la fiche ne doit pas apparaître, c'est une règle non négociable de Teufy.",
+     "Le champ soirees est vide : il n'existe aucune fiche Teufy avec sa source, donc le post repose uniquement sur un post Instagram tiers, sans dates, lieu ni prix vérifiés dans notre agenda, et la légende ne donne même pas les dates du 4 au 14 mars 2027.",
+     "Le titre « Afrochella Mountain à Isola 2000 » ne tient pas de promesse de période ni de prix, et le visuel est un reel de 1 image sans affiche officielle ni vraie photo identifiée, ce qui contredit l'exigence de montrer le sujet en vrai."
+    ],
+    "risque": "Publier un style inventé et un événement sans fiche vérifiée revient à diffuser une information fausse auprès de 15 000 jeunes de la Côte d'Azur, avec un risque de crédibilité pour Teufy et de relais d'une billetterie qu'on n'a pas contrôlée.",
+    "amelioration": "Créer d'abord la fiche soirée avec la source Instagram, retirer « shatta » et « afrobeat » de la légende en ne gardant que « afro-caribéen », indiquer les dates du 4 au 14 mars 2027 et le prix à partir de 90 €, puis remplacer le reel par l'affiche officielle d'Afrochella (ou une vraie photo du lieu) et tagger uniquement les comptes vérifiés."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste « soirees » est vide : l'événement n'est pas une soirée de l'agenda Teufy, donc aucune fiche source ne valide date, lieu, prix ni artistes, ce qui viole la règle de non-invention.",
+     "La légende affirme « afrobeat et shatta » alors que la source ne cite aucun de ces styles (« festival afro-caribéen »). Un style absent de la fiche ne doit pas apparaître, et c'est le premier point que je refuse.",
+     "Le seul support est un post Instagram d'un tiers (sowetolesprit) relayé par une actu, sans affiche officielle ni visuel vérifié, et sans compte vérifié tagué. Le reel n'a qu'une image et le test des 15 000 jeunes ne peut pas être validé sans un visuel officiel."
+    ],
+    "risque": "Publier un événement hors agenda, avec un style inventé et des promesses (« grosse ambiance », navettes, formules) non vérifiées sur une fiche, expose Teufy à une erreur factuelle publique sur un événement de mars 2027 annoncé en décembre 2026, et contredit la règle du directeur sur les informations inventées.",
+    "amelioration": "Ne rien publier tant que la soirée n'existe pas dans l'agenda : créer la fiche à partir de la billetterie officielle d'Afrochella (dates 4-6 mars et 11-14 mars 2027, prix des packs, lineup confirmé, lieu), n'utiliser que les styles confirmés par cette fiche, partir d'une vraie affiche officielle en format reel brut ou POV, tagger uniquement des comptes vérifiés et retirer afrobeat et shatta de la légende si la fiche ne les mentionne pas."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : cet événement n'est pas dans l'agenda Teufy et n'a aucune fiche de soirée. Les infos viennent d'un post Instagram tiers (compte sowetolesprit), alors que nos règles exigent que date, lieu, prix et style viennent de la fiche source. Ma première question reste la même : quelle est la source officielle ?",
+     "Le style « l'afrobeat et le shatta » n'apparaît nulle part dans l'actu source, qui parle d'afro-caribéen. Le shatta est donc inventé, ce qui viole la règle de non-invention. Les navettes et formules packagées sont aussi hors fiche.",
+     "Le titre « Afrochella Mountain à Isola 2000 » ne donne ni période ni prix, alors que le post doit tenir la promesse de son titre. Le format est un reel flash en vidéo sans affiche officielle ni vraie photo vérifiée, donc on ne montre pas le sujet en vrai. Et le festival est prévu en mars 2027, très loin de nos sorties en cours : ça ne passe pas le test des 15 000, et ça ne fait pas encore pro."
+    ],
+    "risque": "Publier un événement absent de l'agenda, avec un style inventé et des infos venues d'un tiers, expose Teufy à une erreur factuelle visible par des milliers de jeunes de la Côte, et ruine notre crédibilité face à Shotgun ou Dice, qui ne se trompent pas sur leurs lineups.",
+    "amelioration": "Ne rien publier tant que l'événement n'a pas une fiche de soirée complète dans l'agenda (source officielle, dates et prix dans le titre, style repris mot pour mot de la fiche, sans shatta sauf si la fiche le dit) ; ensuite, faire un reel avec la vraie affiche officielle, tagger les comptes vérifiés et attendre le délai de 10 jours entre deux posts sur la même soirée."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « afrobeat et shatta » n'apparaît nulle part dans la source : la fiche ne parle que de 14 DJs, d'une artiste non dévoilée, de ski et d'after-ski. Règle non négociable : un style absent de la fiche ne doit pas apparaître, donc on le retire.",
+     "Le post est une actu, pas une soirée de l'agenda : « soirees » est vide, aucune fiche Teufy n'existe. Aucune date (4-6 mars et 11-14 mars 2027) ni aucun prix (90 à 550 €) n'est repris dans la légende, alors que le titre et l'accroche promettent un événement précis, ce qui affaiblit le lien avec la promesse de la grille.",
+     "La légende ajoute des éléments non sourcés, comme « grosse ambiance sur la neige » ou la promesse de danser dehors. Le format reel n'a qu'une image et rien ne prouve qu'on montre l'affiche officielle ou une vraie photo du sujet, ce qui viole la règle de montrer le sujet en vrai."
+    ],
+    "risque": "Publier un contenu qui invente un style musical et qui s'appuie sur une actu sans fiche d'agenda expose Teufy à une info fausse relayée à des 17-30 ans, et à une baisse de confiance sur le compte @teufy_official ; la portée d'un sujet hors agenda reste aussi faible, comme le montrent les posts « pret » à 290 ou 346 de portée.",
+    "amelioration": "Créer d'abord la fiche de la soirée dans l'agenda avec ses vraies dates, prix et sources, puis reprendre uniquement ces infos, retirer « afrobeat et shatta » et « grosse ambiance sur la neige », et montrer l'affiche officielle ou une vraie photo du site d'Isola 2000 en ouverture de reel. Je propose aussi trois idées de plus : une coulisse de l'organisation avant / après avec les navettes depuis Nice, un sondage « ski le matin ou DJ set le soir » en story, et un carrousel « les 4 packs expliqués » tagant les comptes vérifiés."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post n'est pas adossé à une fiche de soirée Teufy avec un champ « source », alors que la règle exige que date, lieu, prix et style viennent de la fiche. On est sur une actu reprise d'un post Instagram tiers, pas sur un événement validé.",
+     "Le style « afrobeat et shatta » n'apparaît pas dans la source, qui parle seulement d'afro-caribéen. C'est une information inventée, et la règle interdit qu'un style absent de la fiche figure dans le post. Le titre et la légende ne tiennent pas la promesse de la période : aucune date n'est donnée, alors que la source indique du 4 au 6 mars et du 11 au 14 mars 2027.",
+     "Le format reel en variante flash avec une seule image et une vidéo n'indique aucune affiche officielle ni vraie photo de l'événement. Sans sujet montré en vrai, le visuel reste une ambiance vague, ce qui est contraire au principe de Teufy."
+    ],
+    "risque": "Publier un post au style inventé et sans dates, adossé à une actu tierce et sans fiche validée, expose Teufy à une erreur factuelle visible par les 15 000 jeunes de la Côte d'Azur et à une perte de crédibilité sur le compte @teufy_official.",
+    "amelioration": "Créer d'abord une fiche de soirée avec un champ source (le post Instagram de sowetolesprit ou le site officiel), y reprendre uniquement les infos vérifiables : Afrochella Mountain Edition 2027 à Isola 2000, du 4 au 6 mars (Ski Festival) et du 11 au 14 mars 2027 (Whine & Snow), navettes depuis Nice, packs de 90 € à 550 €. Retirer « afrobeat et shatta » tant que le style n'est pas confirmé par la fiche, utiliser la vraie affiche officielle comme visuel, et ne tagger que des comptes vérifiés."
+   },
+   {
+    "id": "wassim-haddad",
+    "nom": "Wassim Haddad",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune fiche de soirée Teufy ne sert de source, alors que la règle impose que date, lieu, prix et artistes viennent de la fiche. Ici le post repose sur un article Instagram externe (compte sowetolesprit), donc il ne passe pas la règle de base.",
+     "La légende annonce « L'afrobeat et le shatta », alors que la source ne parle que d'un festival « afro-caribéen » avec 14 DJs. Le shatta n'apparaît nulle part dans la source : c'est un style inventé, interdit par la règle.",
+     "Le format ne tient pas ses promesses : un reel avec une seule image, sans affiche officielle ni vraie photo du sujet, et le titre ne donne ni dates ni prix alors que la légende est censée les porter. Le test des 15 000 jeunes ne serait pas convaincu par un post aussi flou, qui ne fait pas pro."
+    ],
+    "risque": "Publier un style inventé (shatta) et un événement hors fiche Teufy expose la marque à une erreur factuelle visible par toute la communauté, à une plainte de l'organisateur et à une perte de confiance sur l'agenda, en plus de polluer la veille sur un sujet qui n'est pas dans notre agenda.",
+    "amelioration": "Ne pas publier en l'état. Si Teufy veut couvrir Afrochella Mountain, créer d'abord une fiche de soirée complète (dates 4 au 6 et 11 au 14 mars 2027, Isola 2000, prix des packs tels que publiés, style uniquement « afro-caribéen » s'il est confirmé par l'organisateur), obtenir une vraie affiche officielle, puis refaire un carrousel qui montre l'affiche et le sujet, avec les dates et les prix dans le titre, sans shatta ni afrobeat tant qu'ils ne figurent pas dans la fiche."
+   },
+   {
+    "id": "thomas-nguyen",
+    "nom": "Thomas Nguyen",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le genre « afrobeat et shatta » n'apparaît nulle part dans la source : le chapo et le texte parlent seulement d'un festival afro-caribéen, sans aucun style musical cité. C'est une invention, et la règle du directeur sur les styles absents de la fiche est non négociable.",
+     "Aucune fiche soirée n'est liée (soirees est vide) et la légende ne donne ni les dates (4 au 6 mars et 11 au 14 mars 2027), ni les prix (90 à 550 €), alors que le titre promet un événement précis. Le post ne tient donc pas sa promesse et ne passe pas le test des 15 000 : sans dates ni prix, ça n'a rien de pro à côté de Shotgun ou DICE.",
+     "Le format est un reel d'une seule image sans affiche officielle ni vraie photo du sujet identifiée, et aucun compte vérifié n'est tagué. Les règles de visuel ne sont pas respectées."
+    ],
+    "risque": "Publier un genre musical inventé sur un événement organisé par un tiers, en l'attribuant à Teufy, expose à un démenti public de l'organisateur et à une perte de crédibilité sur un compte qui vit de la confiance des 17-30 ans de la Côte d'Azur.",
+    "amelioration": "Retirer « afrobeat et shatta » de la légende et de l'accroche, ajouter les dates officielles (4 au 6 mars pour le Ski Festival, 11 au 14 mars pour le Whine & Snow, 2027, Isola 2000), les prix de 90 à 550 € et le départ en navettes depuis Nice, citer la source, utiliser l'affiche officielle Afrochella ou une vraie photo, tagger le compte officiel s'il figure dans comptes_instagram_verifies, puis repasser le post en validation ou le rattacher à une vraie fiche soirée."
+   },
+   {
+    "id": "alice-aubert",
+    "nom": "Alice Aubert",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune fiche de soirée avec champ « source » ne sert de base, donc date, lieu et prix ne sont pas sourcés, alors que la règle du directeur est non négociable.",
+     "Le style « afrobeat et shatta » n'apparaît nulle part dans la source : elle dit « afro-caribéen », ce qui est une information inventée. Le titre « Afrochella Mountain à Isola 2000 » ne donne ni période ni genre, et la légende ne donne pas les dates du 4 au 6 et du 11 au 14 mars 2027, donc la promesse du titre n'est pas tenue.",
+     "Pas de visuel réel décrit (affiche officielle ou vraie photo) pour un reel dont la vidéo n'est pas identifiée, et le compte source sowetolesprit n'est ni tagué ni mentionné alors que l'info vient de son post. Le test des 15 000 jeunes passe mal : ça peut donner envie, mais ça ne tient pas la rigueur qu'on attend de Teufy."
+    ],
+    "risque": "Publier une soirée sans fiche, avec un genre musical absent de la source (afrobeat, shatta) et sans dates vérifiées expose Teufy à une fausse information sur un événement payant, à une plainte de l'organisateur et à une sanction directe du directeur, en plus de nuire à la crédibilité de l'agenda.",
+    "amelioration": "Créer une fiche soirée complète avec champ source (le post Instagram et la page officielle d'Afrochella), puis reprendre le titre « Afrochella Mountain Edition 2027 à Isola 2000 : 4-6 et 11-14 mars 2027 », ne citer que les genres présents dans la source (afro-caribéen), mentionner les deux programmes Ski Festival et Whine & Snow et le prix de 90 € à 550 € tel que sourcé, utiliser la vraie affiche officielle, tagger les comptes vérifiés concernés, et retirer l'afrobeat et le shatta de la légende."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ \"soirees\" est vide : aucune fiche de soirée validée ne couvre ce post, alors que les infos (dates, prix, lieu, programme) doivent venir d'une fiche avec source. Ici, tout repose sur un post Instagram d'un autre compte (sowetolesprit), donc pas une source Teufy vérifiée.",
+     "La légende annonce « L'afrobeat et le shatta » alors que ni le chapô, ni le texte, ni la source ne mentionnent ces styles. La source parle seulement d'un festival afro-caribéen avec 14 DJs. Un style absent de la fiche ne doit pas apparaître, c'est une règle non négociable du directeur.",
+     "Le sujet tient le test des 15 000 : une sortie ski plus festival est pertinente pour les 17-30 ans de la Côte, et le titre est clair. Mais le post n'indique pas de visuel officiel vérifié (affiche ou vraie photo de l'événement), seulement une vidéo, et il ne montre pas le sujet en vrai."
+    ],
+    "risque": "Publier un style inventé (shatta, afrobeat) et des infos non validées par une fiche expose Teufy à une fausse information sur un événement réel, à des réservations sur la base d'un programme erroné et à un désaveu de la part de l'organisateur ou du public.",
+    "amelioration": "Créer la fiche de soirée avec la source officielle (compte Afrochella vérifié ou billetterie), retirer « afrobeat » et « shatta » de la légende sauf si la fiche les confirme, afficher l'affiche officielle dans la vidéo, tagger les comptes vérifiés concernés, et garder les prix et les dates uniquement tels qu'ils figurent dans la fiche."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : il n'existe aucune fiche de soirée Teufy avec un champ « source » pour cette date, alors que la règle non négociable impose que date, lieu, prix et artistes viennent de cette fiche. Ici, tout repose sur un article relayé d'un post Instagram d'un autre compte (sowetolesprit).",
+     "La légende annonce « L'afrobeat et le shatta » : ces styles n'apparaissent ni dans le chapo, ni dans le texte de la source, qui parle seulement d'un festival afro-caribéen et de scènes urbaines. C'est exactement le genre de style absent de la fiche qui ne doit pas apparaître.",
+     "Le post ne donne ni date, ni prix, ni programme chiffré alors que le titre et la légende parlent d'un événement à vendre (navettes, formules). Le test des 15 000 jeunes ne peut pas être passé : un lecteur ne sait ni quand, ni combien, ni où dormir, et le visuel n'est pas précisé comme affiche officielle."
+    ],
+    "risque": "Publier un reel sur un événement tiers avec des styles inventés et des informations non vérifiées (pas de fiche, pas de compte vérifié, pas d'affiche officielle) expose Teufy à une fausse information publique et à une perte de crédibilité auprès de la cible 17-30 ans, en plus de porter l'image d'une marque de soirées sur un séjour au ski vendu par un tiers.",
+    "amelioration": "Ne rien publier tant qu'il n'existe pas une fiche soirée complète (dates 4-6 mars et 11-14 mars 2027, lieu Isola 2000, prix et packs tels que donnés par la source, artistes confirmés, styles repris uniquement de la fiche). Ensuite, refaire la légende sans afrobeat ni shatta si la fiche ne les cite pas, montrer la vraie affiche officielle en visuel, tagger uniquement les comptes vérifiés et garder l'accroche « team ski ou devant le DJ set » qui fonctionne bien."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune soirée Teufy n'est liée au post, alors qu'il s'agit d'un agenda. Le sujet est une actualité d'un festival hors fiche, donc hors règle de la source vérifiée.",
+     "La légende vend des formules, des navettes et des tarifs (90 € à 550 €) qui viennent d'un post Instagram tiers, pas de la fiche Teufy : aucune date, aucun prix ni lieu ne peut être garanti par notre source, ce qui viole la règle « aucune information inventée ».",
+     "Le test des 15 000 : le titre « Afrochella Mountain à Isola 2000 » est une actu sans billetterie Teufy ni affiche officielle montrée, et la promesse « grosse ambiance sur la neige » n'est pas tenue par un visuel réel. Le format reel en flash avec une seule image et une vidéo non précisée ne permet pas de vérifier le sujet en vrai."
+    ],
+    "risque": "Publier revient à promouvoir un festival tiers sans fiche, avec des prix et dates non vérifiés, et à faire passer Teufy pour l'éditeur d'un événement qu'elle ne couvre pas. Risque de désinformation et de litige sur les tarifs, en plus d'une image de fausse exclusivité.",
+    "amelioration": "Ne pas publier ce reel. Créer d'abord une fiche soirée Teufy complète (source, date, lieu, prix, artistes, style issus de la fiche), montrer l'affiche officielle ou une vraie photo de l'événement, puis reprendre le post avec la variante actu seulement si la fiche existe. Retirer les emojis éventuels et le ton « fini d'attendre l'été » qui n'est pas sourcé."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune soirée Teufy n'est rattachée au post (champ soirees vide) : c'est un article d'actualité sur un festival à Isola 2000, hors agenda de la Côte d'Azur, donc il ne tient pas la promesse d'un post de sorties Teufy.",
+     "Le test des 15 000 personnes échoue : la légende vend un festival en altitude avec navettes et formules packagées sans fiche source validée, sans vraie affiche officielle ni photo réelle prouvée, et sans prix ni lieu vérifiés côté Teufy. Ça ne fait pas pro, ça ressemble à un relais d'information.",
+     "Règles non respectées : la légende reprend des éléments non sourcés côté fiche (« grosse ambiance », « formules packagées », « navettes directes au départ de Nice ») et le visuel est un reel unique sans affiche officielle identifiée. Je ne peux pas valider la DA ni la lisibilité d'un visuel que je n'ai pas vu en vrai."
+    ],
+    "risque": "Publier un contenu qui n'appartient pas à l'agenda Teufy et qui s'appuie sur une actualité tierce non validée : on relaie un festival sans fiche de soirée, on risque une erreur de dates, de prix ou de lieu, et on dilue l'identité de Teufy sur la Côte d'Azur. Le sujet est aussi hors de notre zone naturelle d'audience.",
+    "amelioration": "Ne pas publier ce reel. Si le sujet intéresse, créer d'abord une fiche soirée complète (dates, lieu, prix, artistes, style issus de la source officielle), obtenir l'affiche officielle et une vraie photo, vérifier les comptes à tagger parmi ceux déjà validés, puis proposer un reel de sortie Teufy avec une couverture crème ou corail lisible, sans emoji, et un titre qui tient la promesse."
+   }
+  ],
+  "debat": [
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "antoine-meziane",
+    "argument": "Antoine a raison sur la fiche vide, mais refuser en bloc serait excessif : le sujet passe le test des 15 000 et le hook fonctionne. Le problème se corrige : on retire afrobeat, shatta et navettes, on sort les dates et prix de la source, et on remplace le reel à une image par une vraie affiche. Mais je maintiens que sans fiche Teufy validée, il ne doit pas partir.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-meziane",
+    "repond_a": "mehdi-arnaud",
+    "argument": "Corriger ne suffit pas. Même nettoyé, le post reste une actu relayée depuis un compte non vérifié, et Teufy n'a aucune fiche qui garantisse les dates ni les prix. Corriger reviendrait à maquiller un contenu qui n'est pas dans notre agenda. Je reste sur refuser tant qu'il n'y a pas de fiche source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "heloise-pereira",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan dit que le visuel reste une ambiance vague, et je le rejoins. Mais le vrai souci n'est pas seulement le visuel : notre agenda ne contient aucune fiche pour cet événement. Un post sans fiche, même retravaillé, ne peut pas porter la marque Teufy face à Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison de lier la faible portée aux posts hors agenda, mais les 290 et 346 viennent de posts prêts à l'emploi sur des soirées réelles, pas d'un sujet tiers. Je ne m'appuie donc pas sur ces chiffres pour juger. Le point qui me bloque reste l'absence de fiche et de dates vérifiées, qui rend le post non publiable.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "nour-caron",
+    "argument": "Nour a raison de demander la source officielle, et il n'y en a pas : pas de site, pas de compte vérifié, pas de visuel. Je ne peux pas valider un partenariat ou une promo qui n'a pas été confirmée par l'organisateur. On ne peut donc pas relayer une billetterie qu'on n'a pas contrôlée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "thomas-nguyen",
+    "argument": "Thomas a raison : ça ne fait pas pro. Mais j'ajoute un point concret pour nos 17-30 ans : mars 2027 est trop loin pour un post d'agenda aujourd'hui. Même avec des dates et des prix justes, cette annonce ne répond à aucune sortie que notre public peut réserver maintenant. Je refuse pour cette raison.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia pose la bonne question de la source officielle, et c'est là que je tiens. Le shatta et l'afrobeat doivent sortir, mais un festival qui réunit 14 DJs et une artiste non dévoilée reste un sujet fort. Si on obtient une fiche Teufy et une affiche validée, je pourrais publier. En attendant, je corrige plutôt que je ne publie.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "alice-aubert",
+    "argument": "Alice a raison sur la rigueur attendue par Teufy, et je le souligne sur le ton : une légende qui dit grosse ambiance sans preuve sonne comme du marketing. Le ton de marque se joue sur la confiance, pas sur l'emphase. Je refuse tant que le contenu ne tient pas sa promesse factuelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "quentin-moreau",
+    "argument": "Quentin dit que le sujet passe le test des 15 000, mais je ne suis pas d'accord : un festival prévu en mars 2027 n'est pas une sortie que nos jeunes peuvent acheter aujourd'hui, et on ne montre pas le sujet en vrai. Ça ne fait pas pro, et ça ne donne pas envie tout de suite. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille a raison sur le manque de dates et de prix, qui fait que le lecteur ne sait ni quand, ni combien. Mais je réponds qu'un post corrigé avec la source vérifiée et les bons chiffres pourrait exister. Je reste sur corriger, à condition de retirer le style inventé et de poser une fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "wassim-haddad",
+    "argument": "Wassim a raison que le shatta est inventé et que la règle le proscrit. Mais le format reel n'est pas l'obstacle principal : une vidéo bien tournée d'une soirée réelle passerait. Le vrai souci est la fiche absente. Je garde corriger, en exigeant une fiche et des dates de la source.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "wassim-haddad",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le fait que le sujet est hors de notre zone naturelle, et que relayer un festival à Isola 2000 dilue l'identité de Teufy. Je n'ai rien à ajouter sur le visuel : sans fiche et sans affiche officielle, ça ne tient pas. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "repond_a": "mehdi-arnaud",
+    "argument": "Mehdi propose de corriger, mais corriger ne règle pas le fond : une fois le style et les navettes retirés, il ne reste qu'une actu tierce sans dates ni prix confirmés par l'organisateur. Je ne peux pas valider une publication sur cette base. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "alice-aubert",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo dit qu'il corrigerait si on obtient une fiche, et j'approuve cette condition. Mais tant qu'elle n'existe pas, la publication engage Teufy sur des informations non vérifiées. Je refuse maintenant, et je demanderai à l'organisateur une confirmation écrite avant de revenir.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "heloise-pereira",
+    "argument": "Héloïse a raison sur le fait que le post se place hors agenda, et je le reconnais. Je pensais qu'un sujet fort pouvait passer le test des 15 000, mais sans fiche Teufy, je ne peux pas le défendre. Je passe à corriger, à condition d'avoir une fiche source.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "amira-ricci",
+    "argument": "Amira a raison sur le risque de litige avec l'organisateur, et sur le fait que l'événement n'a pas été validé. Je retiens aussi l'argument de la perte de crédibilité face aux billetteries. Je ne vois pas comment corriger un post dont la source n'est pas confirmée. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas a raison sur l'absence de fiche et sur le fait que le post n'est pas publiable en l'état. Je rajoute que la photo ou la vidéo ne prouve rien sans affiche officielle. Un visuel de soirée réelle ferait la différence, mais ce n'est pas le cas ici. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur l'absence de visuel réel et sur le risque de faire passer Teufy pour l'éditeur d'un événement qu'elle ne couvre pas. Je maintiens que la direction artistique ne peut pas valider un reel d'une seule image sans affiche officielle. Je refuse.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "mehdi-arnaud",
+    "antoine-meziane",
+    "heloise-pereira",
+    "thomas-laurent",
+    "amira-ricci",
+    "nour-caron",
+    "enzo-conti",
+    "melissa-mercier",
+    "dounia-esposito",
+    "jade-fontaine",
+    "dylan-barbier",
+    "wassim-haddad",
+    "thomas-nguyen",
+    "alice-aubert",
+    "quentin-moreau",
+    "camille-lemoine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre",
+   "titre": "Afrochella Mountain à Isola 2000",
+   "type": "reel",
+   "variante": "flash",
+   "legende": "#\n\nAfrochella Mountain Edition 2027 s'installe à Isola 2000 avec un festival afro-caribéen.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Afrochella Mountain (actualité source) : le visuel reste une vidéo d'une seule image (video true, nb_images 1). La correction demandée au tour précédent (remplacer par une affiche officielle ou une vraie photo identifiée de l'événement) n'est pas confirmée dans le dossier, et la règle de montrer le sujet en vrai n'est donc pas vérifiable. ; Afrochella Mountain (légende) : la première ligne de la légende est un simple « # » isolé, qui ne sert à rien et fait amateur sur un post publié.",
+  "le": "2026-12-23T13:38:08.683Z",
+  "important": true,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 5,
+   "refuser": 13
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Afrochella Mountain (actualité source) : le visuel reste une vidéo d'une seule image (video true, nb_images 1). La correction demandée au tour précédent (remplacer par une affiche officielle ou une vraie photo identifiée de l'événement) n'est pas confirmée dans le dossier, et la règle de montrer le sujet en vrai n'est donc pas vérifiable.",
+    "Afrochella Mountain (légende) : la première ligne de la légende est un simple « # » isolé, qui ne sert à rien et fait amateur sur un post publié."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La legende actuelle ne cite plus afrobeat ni shatta, mais le post reste non publiable : aucune fiche de soiree Teufy n'est rattachee (champ soirees vide), la seule source est un post Instagram tiers non verifie, et le visuel est un reel d'une seule image sans affiche officielle ni vraie photo identifiee. Le titre et la legende ne reprennent aucune date ni prix de la source, et la phrase d'altitude et les elements non sources (navettes, formules, ambiance sur la neige) n'ont pas ete retires de facon verifiable.",
+   "corrections": [
+    "Rattacher une fiche de soiree Teufy avec un champ source valide avant toute publication",
+    "Reprendre les dates (4 au 6 mars et 11 au 14 mars 2027) et les prix (90 a 550 euros) depuis la fiche source dans le titre ou la legende",
+    "Retirer toute mention d'altitude, de navettes, de formules packagees et d'ambiance sur la neige tant qu'elles ne sont pas confirmees dans une fiche",
+    "Remplacer le reel d'une seule image par une affiche officielle ou une vraie photo identifiee de l'evenement",
+    "Retirer le caractere « # » isole en premiere ligne de la legende",
+    "Tagger uniquement les comptes verifies de la liste, et ne pas s'appuyer sur le compte sowetolesprit comme source"
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus confirmé par la rédaction en chef : aucune fiche de soirée Teufy n'est rattachée (champ soirees vide), la seule source est un post Instagram tiers non vérifié (sowetolesprit), et le visuel reste un reel d'une seule image sans affiche officielle ni vraie photo identifiée, ce qui viole la règle de montrer le sujet en vrai. La légende actuelle ne cite plus afrobeat ni shatta, mais elle garde la mention d'altitude et les éléments non sourcés (navettes, formules, ambiance sur la neige) sans confirmation, et ne reprend aucune date ni prix de la source.",
+   "corrections": [
+    "Rattacher une fiche de soirée Teufy avec un champ source valide avant toute publication",
+    "Reprendre les dates (4 au 6 mars et 11 au 14 mars 2027) et les prix (90 à 550 euros) depuis la fiche source dans le titre ou la légende",
+    "Retirer toute mention d'altitude, de navettes, de formules packagées et d'ambiance sur la neige tant qu'elles ne sont pas confirmées dans une fiche",
+    "Remplacer le reel d'une seule image par une affiche officielle ou une vraie photo identifiée de l'événement",
+    "Retirer le caractère « # » isolé en première ligne de la légende",
+    "Tagger uniquement les comptes vérifiés de la liste, et ne pas s'appuyer sur le compte sowetolesprit comme source"
+   ]
+  },
+  "avis": [
+   {
+    "id": "mehdi-arnaud",
+    "nom": "Mehdi Arnaud",
+    "pole": "digital",
+    "poste": "Expert TikTok",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende cite « l'afrobeat et le shatta » alors que la source ne mentionne que « festival afro-caribéen » : c'est un style inventé, ce que la règle du directeur interdit absolument.",
+     "Le champ soirees est vide et le sujet est une actu venant d'un post Instagram tiers (sowetolesprit, non listé comme compte vérifié), sans fiche de soirée Teufy ; le post ne donne ni dates, ni prix, ni affiche officielle, alors que la source les fournit (4 au 14 mars 2027, 90 € à 550 €).",
+     "Le sujet passe le test des 15 000 : une sortie hivernale à la montagne parle aux 17-30 ans de la Côte, et le hook « Fini d'attendre l'été » fonctionne bien ; mais le format reel avec une seule image sans affiche réelle ne fait pas encore pro."
+    ],
+    "risque": "Publier un style inventé sur un sujet repris d'une source unique et non vérifiée peut donner une fausse information à 15 000 jeunes et abîmer la crédibilité de Teufy, en plus d'enfreindre une règle non négociable.",
+    "amelioration": "Retirer « afrobeat et shatta » et ne garder que « festival afro-caribéen » ; ajouter les dates (4 au 6 mars et 11 au 14 mars 2027, Isola 2000) et les prix tels qu'indiqués dans la source ; utiliser une vraie affiche officielle ou une photo réelle, pas un nom seul ; vérifier le compte sowetolesprit avant de le citer et taguer seulement les comptes vérifiés ; rattacher le sujet à une fiche de soirée Teufy avant publication."
+   },
+   {
+    "id": "antoine-meziane",
+    "nom": "Antoine Meziane",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : le post ne repose sur aucune fiche de soirée Teufy, donc aucune date, lieu, prix ni artiste ne peut être garanti par la règle de la source.",
+     "Le contenu vient d'une actu sur un compte Instagram tiers (sowetolesprit) et non de l'agenda Teufy ; la légende reprend navettes, formules packagées et genres musicaux (afrobeat, shatta) qui n'apparaissent dans aucune fiche, ce qui viole la règle « aucune information inventée ».",
+     "Le texte promet un événement à 2 000 m d'altitude alors que la source donne des dates de 4-6 mars et 11-14 mars, sans précision dans la légende : le post ne tient pas sa promesse de période et de prix, et l'ensemble ne passe pas proprement le test des 15 000 personnes."
+    ],
+    "risque": "Publier une actu tierce sans fiche Teufy expose à diffuser des informations non vérifiées (style, transport, prix, dates) sous le nom de Teufy et à relayer le contenu d'un autre compte sans le taguer ni le vérifier, avec un risque de réputation immédiat.",
+    "amelioration": "Ne rien publier tant qu'il n'existe pas une fiche de soirée complète dans l'agenda avec son champ source ; une fois la fiche validée, n'utiliser que les dates, lieu, prix et styles de cette fiche, montrer l'affiche officielle ou une vraie photo (pas un nom seul), taguer uniquement les comptes vérifiés et respecter le délai de 10 jours entre deux passages."
+   },
+   {
+    "id": "heloise-pereira",
+    "nom": "Héloïse Pereira",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post ne repose sur aucune fiche de soirée Teufy, alors que la règle impose que date, lieu, prix, artistes et style viennent de la fiche (champ « source »). Ici la seule source est un reel Instagram du compte sowetolesprit, non vérifié et hors agenda.",
+     "La légende annonce « L'afrobeat et le shatta » alors que la source ne cite aucun de ces styles (elle parle seulement d'un festival afro-caribéen). Un style absent de la fiche ne doit pas apparaître : c'est de l'information inventée, point final.",
+     "La légende ne donne ni dates, ni prix, ni programme précis alors que le texte source en contient (4 au 6 mars, 11 au 14 mars 2027, packs de 90 € à 550 €). Le post ne tient pas la promesse de son titre sur la période et le prix, et le sujet n'est pas montré en vrai (pas d'affiche officielle identifiée pour un reel d'une seule image)."
+    ],
+    "risque": "Publier un événement externe avec des styles musicaux et des promesses non sourcés expose Teufy à une erreur factuelle publique et à un signalement de l'organisateur, en plus de décrédibiliser le compte face à Shotgun ou Dice ; et le contenu se place hors agenda alors que la vitalité de Teufy repose sur ses propres soirées.",
+    "amelioration": "Ne publier que si une fiche de soirée Teufy existe (ou si l'événement est ajouté à l'agenda avec sa fiche source complète) ; le cas échéant, reprendre uniquement les dates, lieu, prix et packs de la fiche, retirer afrobeat et shatta de la légende, montrer l'affiche officielle ou une vraie photo, et ajouter un carrousel liste des packs si la source le permet."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : il n'existe aucune fiche de soiree Teufy avec son champ source, alors que la regle impose que date, lieu, prix, artistes et style viennent de cette fiche. Le post repose uniquement sur une actu tierce (un post Instagram de sowetolesprit), ce qui le rend non publiable en l'etat.",
+     "Le style « afrobeat et shatta » apparait dans l'accroche et la legende, mais la source ne mentionne que « afro-caribeen ». Une regle non negociable interdit un style absent de la fiche : c'est une invention, meme si le sujet est proche.",
+     "Le titre promet un evenement a Isola 2000 mais ni le titre ni la legende ne donnent les dates (4 au 6 mars et 11 au 14 mars 2027) ni les prix (90 a 550 euros). Le titre ne tient donc pas sa promesse de periode et de prix, et le lecteur ne sait pas quand ni combien. Le reel n'a pas non plus d'affiche officielle ni de vraie photo identifiee, seulement une video."
+    ],
+    "risque": "Publier maintenant un post sans fiche de soiree, avec un style invente et sans dates ni prix, expose Teufy a une fausse information sur un evenement encore lointain, et a une rupture directe de la regle du directeur. Un evenement a 2 000 metres qui n'a pas encore de fiche validee peut aussi decevoir la communaute si les infos changent.",
+    "amelioration": "Creer d'abord une fiche de soiree Teufy pour Afrochella Mountain Edition 2027 avec un champ source pointant vers le post officiel, les dates, les prix des packs, le lieu Isola 2000 et les artistes confirmes. Retirer « afrobeat » et « shatta » tant qu'ils ne figurent pas dans la fiche, et ne mettre en visuel que l'affiche officielle. Ensuite, reecrire le titre avec la periode et le prix (par exemple « Afrochella Mountain 2027 a Isola 2000 : du 4 au 14 mars, des 90 euros ») et repasser le post au test des 15 000 personnes."
+   },
+   {
+    "id": "amira-ricci",
+    "nom": "Amira Ricci",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post n'a aucune soirée rattachée (champ soirees vide) : c'est une actu reprise d'un compte Instagram tiers, pas une fiche de soirée Teufy, donc il ne respecte pas la règle de la source.",
+     "Les mots afrobeat et shatta apparaissent dans l'accroche alors que la source ne mentionne aucun style musical : c'est un genre inventé, interdit par le règlement du directeur.",
+     "La légende ne donne ni dates ni lieu précis (4-14 mars 2027, Isola 2000) alors que le titre et le contenu doivent tenir la promesse. Sans visuel officiel montré, le test des 15 000 jeunes ne passe pas."
+    ],
+    "risque": "Publier un événement sans fiche, avec un style inventé et sans dates, expose Teufy à une information fausse sur un sujet vendu en billetterie, à une perte de crédibilité face à Shotgun et Fever, et à un problème avec l'organisateur qui n'a pas validé nos contenus.",
+    "amelioration": "Créer d'abord une fiche de soirée avec la source, les dates du 4 au 6 mars et du 11 au 14 mars 2027, le lieu Isola 2000, les prix et les DJs confirmés ; retirer afrobeat et shatta sauf s'ils figurent dans la fiche ; ajouter les dates dans la légende ; utiliser l'affiche officielle en vidéo ou visuel, taguer uniquement les comptes vérifiés ; puis repasser le post au test des 15 000."
+   },
+   {
+    "id": "nour-caron",
+    "nom": "Nour Caron",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post ne repose sur aucune fiche de soirée de l'agenda Teufy, alors que la règle impose que date, lieu, prix et artistes viennent de la fiche (champ « source »). Ici, tout vient d'une actu relayée d'un post Instagram d'un tiers, pas d'une fiche vérifiée.",
+     "La source est un seul post Instagram (compte sowetolesprit) avec une légende qui annonce des prix, des packs et des dates en 2027 sans affiche officielle ni vraie photo de l'événement. Je demande toujours la source, et là elle ne suffit pas : pas de site officiel, pas de compte vérifié listé, pas de visuel du sujet.",
+     "Test des 15 000 : une soirée à Isola 2000 en mars 2027, avec navettes et forfaits, n'est pas une sortie que nos 17-30 ans verront dans l'agenda de la Côte d'Azur aujourd'hui. Le format reel sans visuel officiel ne fait pas pro, à côté de Shotgun ou Dice, et la légende ne tient pas une promesse concrète et vérifiable."
+    ],
+    "risque": "Publier une annonce d'événement non fichée et sourcée sur un post tiers expose Teufy à diffuser des dates, packs ou styles faux ou périmés, avec une atteinte à la crédibilité de l'agenda et un risque de litige si l'organisateur ne confirme pas.",
+    "amelioration": "Ne pas publier ce reel. Créer d'abord une fiche soirée Teufy à partir d'une source officielle (site ou billetterie d'Afrochella, avec affiche officielle et prix confirmés), puis produire un visuel avec la vraie affiche, tagger uniquement les comptes vérifiés, et publier seulement quand l'événement est dans l'agenda et à moins de 10 jours d'une nouvelle diffusion."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La légende cite « shatta » et « afrobeat » alors que la source ne mentionne qu'un festival afro-caribéen avec 14 DJs : un style absent de la fiche ne doit pas apparaître, c'est une règle non négociable de Teufy.",
+     "Le champ soirees est vide : il n'existe aucune fiche Teufy avec sa source, donc le post repose uniquement sur un post Instagram tiers, sans dates, lieu ni prix vérifiés dans notre agenda, et la légende ne donne même pas les dates du 4 au 14 mars 2027.",
+     "Le titre « Afrochella Mountain à Isola 2000 » ne tient pas de promesse de période ni de prix, et le visuel est un reel de 1 image sans affiche officielle ni vraie photo identifiée, ce qui contredit l'exigence de montrer le sujet en vrai."
+    ],
+    "risque": "Publier un style inventé et un événement sans fiche vérifiée revient à diffuser une information fausse auprès de 15 000 jeunes de la Côte d'Azur, avec un risque de crédibilité pour Teufy et de relais d'une billetterie qu'on n'a pas contrôlée.",
+    "amelioration": "Créer d'abord la fiche soirée avec la source Instagram, retirer « shatta » et « afrobeat » de la légende en ne gardant que « afro-caribéen », indiquer les dates du 4 au 14 mars 2027 et le prix à partir de 90 €, puis remplacer le reel par l'affiche officielle d'Afrochella (ou une vraie photo du lieu) et tagger uniquement les comptes vérifiés."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La liste « soirees » est vide : l'événement n'est pas une soirée de l'agenda Teufy, donc aucune fiche source ne valide date, lieu, prix ni artistes, ce qui viole la règle de non-invention.",
+     "La légende affirme « afrobeat et shatta » alors que la source ne cite aucun de ces styles (« festival afro-caribéen »). Un style absent de la fiche ne doit pas apparaître, et c'est le premier point que je refuse.",
+     "Le seul support est un post Instagram d'un tiers (sowetolesprit) relayé par une actu, sans affiche officielle ni visuel vérifié, et sans compte vérifié tagué. Le reel n'a qu'une image et le test des 15 000 jeunes ne peut pas être validé sans un visuel officiel."
+    ],
+    "risque": "Publier un événement hors agenda, avec un style inventé et des promesses (« grosse ambiance », navettes, formules) non vérifiées sur une fiche, expose Teufy à une erreur factuelle publique sur un événement de mars 2027 annoncé en décembre 2026, et contredit la règle du directeur sur les informations inventées.",
+    "amelioration": "Ne rien publier tant que la soirée n'existe pas dans l'agenda : créer la fiche à partir de la billetterie officielle d'Afrochella (dates 4-6 mars et 11-14 mars 2027, prix des packs, lineup confirmé, lieu), n'utiliser que les styles confirmés par cette fiche, partir d'une vraie affiche officielle en format reel brut ou POV, tagger uniquement des comptes vérifiés et retirer afrobeat et shatta de la légende si la fiche ne les mentionne pas."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ soirees est vide : cet événement n'est pas dans l'agenda Teufy et n'a aucune fiche de soirée. Les infos viennent d'un post Instagram tiers (compte sowetolesprit), alors que nos règles exigent que date, lieu, prix et style viennent de la fiche source. Ma première question reste la même : quelle est la source officielle ?",
+     "Le style « l'afrobeat et le shatta » n'apparaît nulle part dans l'actu source, qui parle d'afro-caribéen. Le shatta est donc inventé, ce qui viole la règle de non-invention. Les navettes et formules packagées sont aussi hors fiche.",
+     "Le titre « Afrochella Mountain à Isola 2000 » ne donne ni période ni prix, alors que le post doit tenir la promesse de son titre. Le format est un reel flash en vidéo sans affiche officielle ni vraie photo vérifiée, donc on ne montre pas le sujet en vrai. Et le festival est prévu en mars 2027, très loin de nos sorties en cours : ça ne passe pas le test des 15 000, et ça ne fait pas encore pro."
+    ],
+    "risque": "Publier un événement absent de l'agenda, avec un style inventé et des infos venues d'un tiers, expose Teufy à une erreur factuelle visible par des milliers de jeunes de la Côte, et ruine notre crédibilité face à Shotgun ou Dice, qui ne se trompent pas sur leurs lineups.",
+    "amelioration": "Ne rien publier tant que l'événement n'a pas une fiche de soirée complète dans l'agenda (source officielle, dates et prix dans le titre, style repris mot pour mot de la fiche, sans shatta sauf si la fiche le dit) ; ensuite, faire un reel avec la vraie affiche officielle, tagger les comptes vérifiés et attendre le délai de 10 jours entre deux posts sur la même soirée."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le style « afrobeat et shatta » n'apparaît nulle part dans la source : la fiche ne parle que de 14 DJs, d'une artiste non dévoilée, de ski et d'after-ski. Règle non négociable : un style absent de la fiche ne doit pas apparaître, donc on le retire.",
+     "Le post est une actu, pas une soirée de l'agenda : « soirees » est vide, aucune fiche Teufy n'existe. Aucune date (4-6 mars et 11-14 mars 2027) ni aucun prix (90 à 550 €) n'est repris dans la légende, alors que le titre et l'accroche promettent un événement précis, ce qui affaiblit le lien avec la promesse de la grille.",
+     "La légende ajoute des éléments non sourcés, comme « grosse ambiance sur la neige » ou la promesse de danser dehors. Le format reel n'a qu'une image et rien ne prouve qu'on montre l'affiche officielle ou une vraie photo du sujet, ce qui viole la règle de montrer le sujet en vrai."
+    ],
+    "risque": "Publier un contenu qui invente un style musical et qui s'appuie sur une actu sans fiche d'agenda expose Teufy à une info fausse relayée à des 17-30 ans, et à une baisse de confiance sur le compte @teufy_official ; la portée d'un sujet hors agenda reste aussi faible, comme le montrent les posts « pret » à 290 ou 346 de portée.",
+    "amelioration": "Créer d'abord la fiche de la soirée dans l'agenda avec ses vraies dates, prix et sources, puis reprendre uniquement ces infos, retirer « afrobeat et shatta » et « grosse ambiance sur la neige », et montrer l'affiche officielle ou une vraie photo du site d'Isola 2000 en ouverture de reel. Je propose aussi trois idées de plus : une coulisse de l'organisation avant / après avec les navettes depuis Nice, un sondage « ski le matin ou DJ set le soir » en story, et un carrousel « les 4 packs expliqués » tagant les comptes vérifiés."
+   },
+   {
+    "id": "dylan-barbier",
+    "nom": "Dylan Barbier",
+    "pole": "polemique",
+    "poste": "Expert buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ « soirees » est vide : ce post n'est pas adossé à une fiche de soirée Teufy avec un champ « source », alors que la règle exige que date, lieu, prix et style viennent de la fiche. On est sur une actu reprise d'un post Instagram tiers, pas sur un événement validé.",
+     "Le style « afrobeat et shatta » n'apparaît pas dans la source, qui parle seulement d'afro-caribéen. C'est une information inventée, et la règle interdit qu'un style absent de la fiche figure dans le post. Le titre et la légende ne tiennent pas la promesse de la période : aucune date n'est donnée, alors que la source indique du 4 au 6 mars et du 11 au 14 mars 2027.",
+     "Le format reel en variante flash avec une seule image et une vidéo n'indique aucune affiche officielle ni vraie photo de l'événement. Sans sujet montré en vrai, le visuel reste une ambiance vague, ce qui est contraire au principe de Teufy."
+    ],
+    "risque": "Publier un post au style inventé et sans dates, adossé à une actu tierce et sans fiche validée, expose Teufy à une erreur factuelle visible par les 15 000 jeunes de la Côte d'Azur et à une perte de crédibilité sur le compte @teufy_official.",
+    "amelioration": "Créer d'abord une fiche de soirée avec un champ source (le post Instagram de sowetolesprit ou le site officiel), y reprendre uniquement les infos vérifiables : Afrochella Mountain Edition 2027 à Isola 2000, du 4 au 6 mars (Ski Festival) et du 11 au 14 mars 2027 (Whine & Snow), navettes depuis Nice, packs de 90 € à 550 €. Retirer « afrobeat et shatta » tant que le style n'est pas confirmé par la fiche, utiliser la vraie affiche officielle comme visuel, et ne tagger que des comptes vérifiés."
+   },
+   {
+    "id": "wassim-haddad",
+    "nom": "Wassim Haddad",
+    "pole": "site",
+    "poste": "Expert contenus du site",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune fiche de soirée Teufy ne sert de source, alors que la règle impose que date, lieu, prix et artistes viennent de la fiche. Ici le post repose sur un article Instagram externe (compte sowetolesprit), donc il ne passe pas la règle de base.",
+     "La légende annonce « L'afrobeat et le shatta », alors que la source ne parle que d'un festival « afro-caribéen » avec 14 DJs. Le shatta n'apparaît nulle part dans la source : c'est un style inventé, interdit par la règle.",
+     "Le format ne tient pas ses promesses : un reel avec une seule image, sans affiche officielle ni vraie photo du sujet, et le titre ne donne ni dates ni prix alors que la légende est censée les porter. Le test des 15 000 jeunes ne serait pas convaincu par un post aussi flou, qui ne fait pas pro."
+    ],
+    "risque": "Publier un style inventé (shatta) et un événement hors fiche Teufy expose la marque à une erreur factuelle visible par toute la communauté, à une plainte de l'organisateur et à une perte de confiance sur l'agenda, en plus de polluer la veille sur un sujet qui n'est pas dans notre agenda.",
+    "amelioration": "Ne pas publier en l'état. Si Teufy veut couvrir Afrochella Mountain, créer d'abord une fiche de soirée complète (dates 4 au 6 et 11 au 14 mars 2027, Isola 2000, prix des packs tels que publiés, style uniquement « afro-caribéen » s'il est confirmé par l'organisateur), obtenir une vraie affiche officielle, puis refaire un carrousel qui montre l'affiche et le sujet, avec les dates et les prix dans le titre, sans shatta ni afrobeat tant qu'ils ne figurent pas dans la fiche."
+   },
+   {
+    "id": "thomas-nguyen",
+    "nom": "Thomas Nguyen",
+    "pole": "app",
+    "poste": "Expert onboarding",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le genre « afrobeat et shatta » n'apparaît nulle part dans la source : le chapo et le texte parlent seulement d'un festival afro-caribéen, sans aucun style musical cité. C'est une invention, et la règle du directeur sur les styles absents de la fiche est non négociable.",
+     "Aucune fiche soirée n'est liée (soirees est vide) et la légende ne donne ni les dates (4 au 6 mars et 11 au 14 mars 2027), ni les prix (90 à 550 €), alors que le titre promet un événement précis. Le post ne tient donc pas sa promesse et ne passe pas le test des 15 000 : sans dates ni prix, ça n'a rien de pro à côté de Shotgun ou DICE.",
+     "Le format est un reel d'une seule image sans affiche officielle ni vraie photo du sujet identifiée, et aucun compte vérifié n'est tagué. Les règles de visuel ne sont pas respectées."
+    ],
+    "risque": "Publier un genre musical inventé sur un événement organisé par un tiers, en l'attribuant à Teufy, expose à un démenti public de l'organisateur et à une perte de crédibilité sur un compte qui vit de la confiance des 17-30 ans de la Côte d'Azur.",
+    "amelioration": "Retirer « afrobeat et shatta » de la légende et de l'accroche, ajouter les dates officielles (4 au 6 mars pour le Ski Festival, 11 au 14 mars pour le Whine & Snow, 2027, Isola 2000), les prix de 90 à 550 € et le départ en navettes depuis Nice, citer la source, utiliser l'affiche officielle Afrochella ou une vraie photo, tagger le compte officiel s'il figure dans comptes_instagram_verifies, puis repasser le post en validation ou le rattacher à une vraie fiche soirée."
+   },
+   {
+    "id": "alice-aubert",
+    "nom": "Alice Aubert",
+    "pole": "presse",
+    "poste": "Responsable relations médias",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune fiche de soirée avec champ « source » ne sert de base, donc date, lieu et prix ne sont pas sourcés, alors que la règle du directeur est non négociable.",
+     "Le style « afrobeat et shatta » n'apparaît nulle part dans la source : elle dit « afro-caribéen », ce qui est une information inventée. Le titre « Afrochella Mountain à Isola 2000 » ne donne ni période ni genre, et la légende ne donne pas les dates du 4 au 6 et du 11 au 14 mars 2027, donc la promesse du titre n'est pas tenue.",
+     "Pas de visuel réel décrit (affiche officielle ou vraie photo) pour un reel dont la vidéo n'est pas identifiée, et le compte source sowetolesprit n'est ni tagué ni mentionné alors que l'info vient de son post. Le test des 15 000 jeunes passe mal : ça peut donner envie, mais ça ne tient pas la rigueur qu'on attend de Teufy."
+    ],
+    "risque": "Publier une soirée sans fiche, avec un genre musical absent de la source (afrobeat, shatta) et sans dates vérifiées expose Teufy à une fausse information sur un événement payant, à une plainte de l'organisateur et à une sanction directe du directeur, en plus de nuire à la crédibilité de l'agenda.",
+    "amelioration": "Créer une fiche soirée complète avec champ source (le post Instagram et la page officielle d'Afrochella), puis reprendre le titre « Afrochella Mountain Edition 2027 à Isola 2000 : 4-6 et 11-14 mars 2027 », ne citer que les genres présents dans la source (afro-caribéen), mentionner les deux programmes Ski Festival et Whine & Snow et le prix de 90 € à 550 € tel que sourcé, utiliser la vraie affiche officielle, tagger les comptes vérifiés concernés, et retirer l'afrobeat et le shatta de la légende."
+   },
+   {
+    "id": "quentin-moreau",
+    "nom": "Quentin Moreau",
+    "pole": "redaction",
+    "poste": "Secrétaire de rédaction",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Le champ \"soirees\" est vide : aucune fiche de soirée validée ne couvre ce post, alors que les infos (dates, prix, lieu, programme) doivent venir d'une fiche avec source. Ici, tout repose sur un post Instagram d'un autre compte (sowetolesprit), donc pas une source Teufy vérifiée.",
+     "La légende annonce « L'afrobeat et le shatta » alors que ni le chapô, ni le texte, ni la source ne mentionnent ces styles. La source parle seulement d'un festival afro-caribéen avec 14 DJs. Un style absent de la fiche ne doit pas apparaître, c'est une règle non négociable du directeur.",
+     "Le sujet tient le test des 15 000 : une sortie ski plus festival est pertinente pour les 17-30 ans de la Côte, et le titre est clair. Mais le post n'indique pas de visuel officiel vérifié (affiche ou vraie photo de l'événement), seulement une vidéo, et il ne montre pas le sujet en vrai."
+    ],
+    "risque": "Publier un style inventé (shatta, afrobeat) et des infos non validées par une fiche expose Teufy à une fausse information sur un événement réel, à des réservations sur la base d'un programme erroné et à un désaveu de la part de l'organisateur ou du public.",
+    "amelioration": "Créer la fiche de soirée avec la source officielle (compte Afrochella vérifié ou billetterie), retirer « afrobeat » et « shatta » de la légende sauf si la fiche les confirme, afficher l'affiche officielle dans la vidéo, tagger les comptes vérifiés concernés, et garder les prix et les dates uniquement tels qu'ils figurent dans la fiche."
+   },
+   {
+    "id": "camille-lemoine",
+    "nom": "Camille Lemoine",
+    "pole": "data",
+    "poste": "Chef de pôle analyse des résultats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : il n'existe aucune fiche de soirée Teufy avec un champ « source » pour cette date, alors que la règle non négociable impose que date, lieu, prix et artistes viennent de cette fiche. Ici, tout repose sur un article relayé d'un post Instagram d'un autre compte (sowetolesprit).",
+     "La légende annonce « L'afrobeat et le shatta » : ces styles n'apparaissent ni dans le chapo, ni dans le texte de la source, qui parle seulement d'un festival afro-caribéen et de scènes urbaines. C'est exactement le genre de style absent de la fiche qui ne doit pas apparaître.",
+     "Le post ne donne ni date, ni prix, ni programme chiffré alors que le titre et la légende parlent d'un événement à vendre (navettes, formules). Le test des 15 000 jeunes ne peut pas être passé : un lecteur ne sait ni quand, ni combien, ni où dormir, et le visuel n'est pas précisé comme affiche officielle."
+    ],
+    "risque": "Publier un reel sur un événement tiers avec des styles inventés et des informations non vérifiées (pas de fiche, pas de compte vérifié, pas d'affiche officielle) expose Teufy à une fausse information publique et à une perte de crédibilité auprès de la cible 17-30 ans, en plus de porter l'image d'une marque de soirées sur un séjour au ski vendu par un tiers.",
+    "amelioration": "Ne rien publier tant qu'il n'existe pas une fiche soirée complète (dates 4-6 mars et 11-14 mars 2027, lieu Isola 2000, prix et packs tels que donnés par la source, artistes confirmés, styles repris uniquement de la fiche). Ensuite, refaire la légende sans afrobeat ni shatta si la fiche ne les cite pas, montrer la vraie affiche officielle en visuel, tagger uniquement les comptes vérifiés et garder l'accroche « team ski ou devant le DJ set » qui fonctionne bien."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le champ « soirees » est vide : aucune soirée Teufy n'est liée au post, alors qu'il s'agit d'un agenda. Le sujet est une actualité d'un festival hors fiche, donc hors règle de la source vérifiée.",
+     "La légende vend des formules, des navettes et des tarifs (90 € à 550 €) qui viennent d'un post Instagram tiers, pas de la fiche Teufy : aucune date, aucun prix ni lieu ne peut être garanti par notre source, ce qui viole la règle « aucune information inventée ».",
+     "Le test des 15 000 : le titre « Afrochella Mountain à Isola 2000 » est une actu sans billetterie Teufy ni affiche officielle montrée, et la promesse « grosse ambiance sur la neige » n'est pas tenue par un visuel réel. Le format reel en flash avec une seule image et une vidéo non précisée ne permet pas de vérifier le sujet en vrai."
+    ],
+    "risque": "Publier revient à promouvoir un festival tiers sans fiche, avec des prix et dates non vérifiés, et à faire passer Teufy pour l'éditeur d'un événement qu'elle ne couvre pas. Risque de désinformation et de litige sur les tarifs, en plus d'une image de fausse exclusivité.",
+    "amelioration": "Ne pas publier ce reel. Créer d'abord une fiche soirée Teufy complète (source, date, lieu, prix, artistes, style issus de la fiche), montrer l'affiche officielle ou une vraie photo de l'événement, puis reprendre le post avec la variante actu seulement si la fiche existe. Retirer les emojis éventuels et le ton « fini d'attendre l'été » qui n'est pas sourcé."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Aucune soirée Teufy n'est rattachée au post (champ soirees vide) : c'est un article d'actualité sur un festival à Isola 2000, hors agenda de la Côte d'Azur, donc il ne tient pas la promesse d'un post de sorties Teufy.",
+     "Le test des 15 000 personnes échoue : la légende vend un festival en altitude avec navettes et formules packagées sans fiche source validée, sans vraie affiche officielle ni photo réelle prouvée, et sans prix ni lieu vérifiés côté Teufy. Ça ne fait pas pro, ça ressemble à un relais d'information.",
+     "Règles non respectées : la légende reprend des éléments non sourcés côté fiche (« grosse ambiance », « formules packagées », « navettes directes au départ de Nice ») et le visuel est un reel unique sans affiche officielle identifiée. Je ne peux pas valider la DA ni la lisibilité d'un visuel que je n'ai pas vu en vrai."
+    ],
+    "risque": "Publier un contenu qui n'appartient pas à l'agenda Teufy et qui s'appuie sur une actualité tierce non validée : on relaie un festival sans fiche de soirée, on risque une erreur de dates, de prix ou de lieu, et on dilue l'identité de Teufy sur la Côte d'Azur. Le sujet est aussi hors de notre zone naturelle d'audience.",
+    "amelioration": "Ne pas publier ce reel. Si le sujet intéresse, créer d'abord une fiche soirée complète (dates, lieu, prix, artistes, style issus de la source officielle), obtenir l'affiche officielle et une vraie photo, vérifier les comptes à tagger parmi ceux déjà validés, puis proposer un reel de sortie Teufy avec une couverture crème ou corail lisible, sans emoji, et un titre qui tient la promesse."
+   }
+  ],
+  "debat": [
+   {
+    "id": "mehdi-arnaud",
+    "repond_a": "antoine-meziane",
+    "argument": "Antoine a raison sur la fiche vide, mais refuser en bloc serait excessif : le sujet passe le test des 15 000 et le hook fonctionne. Le problème se corrige : on retire afrobeat, shatta et navettes, on sort les dates et prix de la source, et on remplace le reel à une image par une vraie affiche. Mais je maintiens que sans fiche Teufy validée, il ne doit pas partir.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "antoine-meziane",
+    "repond_a": "mehdi-arnaud",
+    "argument": "Corriger ne suffit pas. Même nettoyé, le post reste une actu relayée depuis un compte non vérifié, et Teufy n'a aucune fiche qui garantisse les dates ni les prix. Corriger reviendrait à maquiller un contenu qui n'est pas dans notre agenda. Je reste sur refuser tant qu'il n'y a pas de fiche source.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "heloise-pereira",
+    "repond_a": "dylan-barbier",
+    "argument": "Dylan dit que le visuel reste une ambiance vague, et je le rejoins. Mais le vrai souci n'est pas seulement le visuel : notre agenda ne contient aucune fiche pour cet événement. Un post sans fiche, même retravaillé, ne peut pas porter la marque Teufy face à Shotgun ou Dice.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison de lier la faible portée aux posts hors agenda, mais les 290 et 346 viennent de posts prêts à l'emploi sur des soirées réelles, pas d'un sujet tiers. Je ne m'appuie donc pas sur ces chiffres pour juger. Le point qui me bloque reste l'absence de fiche et de dates vérifiées, qui rend le post non publiable.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amira-ricci",
+    "repond_a": "nour-caron",
+    "argument": "Nour a raison de demander la source officielle, et il n'y en a pas : pas de site, pas de compte vérifié, pas de visuel. Je ne peux pas valider un partenariat ou une promo qui n'a pas été confirmée par l'organisateur. On ne peut donc pas relayer une billetterie qu'on n'a pas contrôlée.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nour-caron",
+    "repond_a": "thomas-nguyen",
+    "argument": "Thomas a raison : ça ne fait pas pro. Mais j'ajoute un point concret pour nos 17-30 ans : mars 2027 est trop loin pour un post d'agenda aujourd'hui. Même avec des dates et des prix justes, cette annonce ne répond à aucune sortie que notre public peut réserver maintenant. Je refuse pour cette raison.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia pose la bonne question de la source officielle, et c'est là que je tiens. Le shatta et l'afrobeat doivent sortir, mais un festival qui réunit 14 DJs et une artiste non dévoilée reste un sujet fort. Si on obtient une fiche Teufy et une affiche validée, je pourrais publier. En attendant, je corrige plutôt que je ne publie.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "alice-aubert",
+    "argument": "Alice a raison sur la rigueur attendue par Teufy, et je le souligne sur le ton : une légende qui dit grosse ambiance sans preuve sonne comme du marketing. Le ton de marque se joue sur la confiance, pas sur l'emphase. Je refuse tant que le contenu ne tient pas sa promesse factuelle.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "quentin-moreau",
+    "argument": "Quentin dit que le sujet passe le test des 15 000, mais je ne suis pas d'accord : un festival prévu en mars 2027 n'est pas une sortie que nos jeunes peuvent acheter aujourd'hui, et on ne montre pas le sujet en vrai. Ça ne fait pas pro, et ça ne donne pas envie tout de suite. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "camille-lemoine",
+    "argument": "Camille a raison sur le manque de dates et de prix, qui fait que le lecteur ne sait ni quand, ni combien. Mais je réponds qu'un post corrigé avec la source vérifiée et les bons chiffres pourrait exister. Je reste sur corriger, à condition de retirer le style inventé et de poser une fiche.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-barbier",
+    "repond_a": "wassim-haddad",
+    "argument": "Wassim a raison que le shatta est inventé et que la règle le proscrit. Mais le format reel n'est pas l'obstacle principal : une vidéo bien tournée d'une soirée réelle passerait. Le vrai souci est la fiche absente. Je garde corriger, en exigeant une fiche et des dates de la source.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "wassim-haddad",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur le fait que le sujet est hors de notre zone naturelle, et que relayer un festival à Isola 2000 dilue l'identité de Teufy. Je n'ai rien à ajouter sur le visuel : sans fiche et sans affiche officielle, ça ne tient pas. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "thomas-nguyen",
+    "repond_a": "mehdi-arnaud",
+    "argument": "Mehdi propose de corriger, mais corriger ne règle pas le fond : une fois le style et les navettes retirés, il ne reste qu'une actu tierce sans dates ni prix confirmés par l'organisateur. Je ne peux pas valider une publication sur cette base. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "alice-aubert",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo dit qu'il corrigerait si on obtient une fiche, et j'approuve cette condition. Mais tant qu'elle n'existe pas, la publication engage Teufy sur des informations non vérifiées. Je refuse maintenant, et je demanderai à l'organisateur une confirmation écrite avant de revenir.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "quentin-moreau",
+    "repond_a": "heloise-pereira",
+    "argument": "Héloïse a raison sur le fait que le post se place hors agenda, et je le reconnais. Je pensais qu'un sujet fort pouvait passer le test des 15 000, mais sans fiche Teufy, je ne peux pas le défendre. Je passe à corriger, à condition d'avoir une fiche source.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-lemoine",
+    "repond_a": "amira-ricci",
+    "argument": "Amira a raison sur le risque de litige avec l'organisateur, et sur le fait que l'événement n'a pas été validé. Je retiens aussi l'argument de la perte de crédibilité face aux billetteries. Je ne vois pas comment corriger un post dont la source n'est pas confirmée. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas a raison sur l'absence de fiche et sur le fait que le post n'est pas publiable en l'état. Je rajoute que la photo ou la vidéo ne prouve rien sans affiche officielle. Un visuel de soirée réelle ferait la différence, mais ce n'est pas le cas ici. Je refuse.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim a raison sur l'absence de visuel réel et sur le risque de faire passer Teufy pour l'éditeur d'un événement qu'elle ne couvre pas. Je maintiens que la direction artistique ne peut pas valider un reel d'une seule image sans affiche officielle. Je refuse.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "elias-camara",
+    "ilyes-aubert",
+    "quentin-dupuis",
+    "clement-martin",
+    "maelys-garcia",
+    "arthur-dupuis",
+    "emma-bouzid",
+    "manon-barbier",
+    "assia-torres",
+    "dylan-lemoine",
+    "mia-hamdi",
+    "valentin-garcia",
+    "agathe-romano",
+    "tom-benali",
+    "quentin-bonnet",
+    "raphael-benali"
+   ]
+  }
  }
 ]

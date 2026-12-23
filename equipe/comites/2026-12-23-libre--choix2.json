@@ -1,0 +1,701 @@
+[
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Sortir pour 10 € max",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Ven 25 · High Club Nice – Noël · High Club, Nice · 00h00 · gratuit\nEntrée gratuite toute la nuit, ambiance club à l’effervescence @highclubnice\n→ Sam 26 · Christmas Party — concours du plus beau Père Noël · SPORT'N BEER – Bar & restaurant NICE · 18h00 · gratuit\n→ Jeu 31 · Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte · Jardin Bonaparte, Saint-Raphaël · 18h30 · gratuit\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #vieuxnice #nightlife #technomusic"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (High Club Nice – Noël) : la légende annonce une « ambiance club à l'effervescence », promesse absente de la fiche, qui parle seulement de musique house et techno jusqu'au petit matin, sans mention d'effervescence. ; Post (hashtag #vieuxnice) : le hashtag localise la publication dans le Vieux-Nice, lieu qu'aucune fiche ne mentionne ; la soirée 3 se déroule à Saint-Raphaël (Jardin Bonaparte) et la soirée 1 se situe au High Club, Nice, sans précision de quartier.",
+  "le": "2026-12-23T13:38:08.683Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (High Club Nice – Noël) : la légende annonce une « ambiance club à l'effervescence », promesse absente de la fiche, qui parle seulement de musique house et techno jusqu'au petit matin, sans mention d'effervescence.",
+    "Post (hashtag #vieuxnice) : le hashtag localise la publication dans le Vieux-Nice, lieu qu'aucune fiche ne mentionne ; la soirée 3 se déroule à Saint-Raphaël (Jardin Bonaparte) et la soirée 1 se situe au High Club, Nice, sans précision de quartier."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits absents de la fiche : « ambiance club à l'effervescence » pour le High Club n'apparaît pas dans la fiche, qui ne parle que de musique house et techno et d'entrée gratuite. Le hashtag #vieuxnice localise la publication dans le Vieux-Nice, quartier qu'aucune fiche ne mentionne, alors que la soirée 3 se déroule à Saint-Raphaël. Enfin, « gratuit ou techno » et #technomusic reprennent un style que styles_sur_la_fiche laisse vide et que styles_confirmes_par_la_source ne confirme pas. Les relectures en source_illisible restent un problème de fond, mais elles ne suffisent pas seules à motiver le refus.",
+   "corrections": [
+    "Retirer « ambiance club à l'effervescence » de la légende du High Club, ou la remplacer par une formulation tirée mot pour mot de la fiche (entrée gratuite, musique house et techno jusqu'au petit matin).",
+    "Retirer le hashtag #vieuxnice : aucune fiche ne donne de quartier, et la soirée 3 est à Saint-Raphaël.",
+    "Aligner l'horaire du High Club sur la fiche : nuit du vendredi 25 au samedi 26 décembre à 00h00, et non « Ven 25 · 00h00 ».",
+    "Retirer « techno » de l'accroche « gratuit ou techno » et le hashtag #technomusic, tant que styles_sur_la_fiche reste vide et styles_confirmes_par_la_source à false.",
+    "Faire aboutir les relectures des trois soirées (statut source_illisible sur date, heure, lieu, prix, styles, artistes) avant republication.",
+    "Au besoin, reformuler « Entrée gratuite toute la nuit » pour coller à la fiche (entrée gratuite, jusqu'au petit matin)."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage sur des faits absents de la fiche, ce qui enfreint la règle « aucune information inventée ». La légende annonce « ambiance club à l'effervescence » pour le High Club, alors que la fiche ne parle que de musique house et techno et d'entrée gratuite. Le hashtag #vieuxnice localise la publication dans le Vieux-Nice, quartier qu'aucune fiche ne mentionne, et la soirée 3 se déroule à Saint-Raphaël. L'accroche « gratuit ou techno » et le hashtag #technomusic reprennent un style que styles_sur_la_fiche laisse vide et que styles_confirmes_par_la_source ne confirme pas. Les relectures en source_illisible sur les trois soirées, le vote du comité (7 refuser, 1 corriger, 0 publier) et la décision de la rédaction en chef confirment le refus.",
+   "corrections": [
+    "Retirer « ambiance club à l'effervescence » de la légende du High Club, ou la remplacer par une formulation tirée de la fiche (entrée gratuite, musique house et techno jusqu'au petit matin).",
+    "Retirer le hashtag #vieuxnice : aucune fiche ne donne de quartier, et la soirée 3 est à Saint-Raphaël.",
+    "Aligner l'horaire du High Club sur la fiche : nuit du vendredi 25 au samedi 26 décembre à 00h00, et non « Ven 25 · 00h00 ».",
+    "Retirer « techno » de l'accroche « gratuit ou techno » et le hashtag #technomusic, tant que styles_sur_la_fiche reste vide et styles_confirmes_par_la_source à false.",
+    "Faire aboutir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes actuellement en source_illisible) avant toute republication.",
+    "Reformuler « Entrée gratuite toute la nuit » pour coller à la fiche (entrée gratuite, jusqu'au petit matin), et fournir un visuel officiel pour chaque soirée avant republication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut à source_illisible et des verdicts source_illisible sur la date, l'heure, le lieu, le prix, les styles et les artistes : on ne peut rien garantir, et la règle du directeur dit qu'aucune info ne part sans fiche lisible. Le robot a publié du concret sur du flou.",
+     "La mention techno est inventée : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. Pourtant la légende finit par « gratuit ou techno » et le hashtag #technomusic, et « ambiance club à l'effervescence » n'est écrit nulle part dans la fiche. Un style absent de la fiche ne doit pas apparaître, point.",
+     "Le concept est déjà usé : « Les soirées à moins de 10 € » (17/12) a fait 268 de portée et 0 partage, « 10 € max l'entrée » (21/12) 140 de portée et 1 partage, et là on repart sur le même angle trois jours plus tard. Le format bonplan petits-prix ne décolle pas, et côté test des 15 000, un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne font pas pro à la Shotgun ou Dice."
+    ],
+    "risque": "Publier une date, une heure ou un lieu faux (le High Club est écrit « 00h00 » alors que la fiche dit « nuit du 25 au 26 »), ou un style non confirmé, expose Teufy à une erreur factuelle visible par des milliers de jeunes et à une perte de confiance sur le compte @teufy_official. Le hashtag #vieuxnice qui parle d'une soirée à Saint-Raphaël ajoute une incohérence de plus.",
+    "amelioration": "Ne rien publier en l'état. Faire relire les trois sources par un humain et ne garder que les soirées dont la fiche est lisible et confirmée, avec date, heure, lieu, prix et style tirés de la fiche. Retirer la mention techno et « à l'effervescence », enlever #vieuxnice et les soirées hors Nice, puis changer d'angle (par exemple un visuel d'affiche officielle par soirée au lieu de ce bonplan petits-prix), en gardant le tag @highclubnice qui est déjà vérifié."
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes : rien n'est vérifié, alors que la règle de Teufy exige que ces infos viennent de la fiche. Le post ne peut pas partir en l'état.",
+     "La légende annonce « gratuit ou techno » et le hashtag #technomusic, alors que styles_sur_la_fiche est vide pour les trois soirées et que aucune source ne confirme le style. « Ambiance club à l'effervescence » ne figure pas non plus dans la fiche. C'est une invention interdite.",
+     "Troisième post petits-prix en une semaine : celui du 17/12 a fait 268 de portée et 0 partage, celui du 21/12 seulement 140 de portée. Le format s'essouffle, et ce montage (un bar avec concours de Père Noël, un réveillon gratuit à Saint-Raphaël) ne passe pas le test des 15 000 jeunes : ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier des dates, heures et un style non vérifiés (et une soirée du 25 à 00h00 ambiguë, qui peut être lue comme le 25 au soir) : une info fausse sur un compte taggé, une erreur que les abonnés repèrent vite, et une perte de crédibilité pour Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Ne garder que les soirées dont la relecture est validée, avec date, heure, lieu et prix tirés de la fiche. Retirer « techno », « ambiance club à l'effervescence » et #technomusic sauf si une source confirme le style. Rendre la date du 25 non ambiguë (nuit du 25 au 26). Montrer une vraie affiche ou photo par soirée, sans emoji, et tagger seulement @highclubnice. Laisser passer le format petits-prix au moins 10 jours et tester un top ou un reel brut filmé au téléphone à la place."
+   },
+   {
+    "id": "moussa-chaouch",
+    "nom": "Moussa Chaouch",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture illisible sur les trois soirées : Théo Vasseur, Inès Carpentier et Mélissa Ferrand ont tous marqué date, heure, lieu, prix, styles et artistes en source_illisible. Je ne publie pas des horaires et des prix que personne n'a pu vérifier, et je demande la source lisible avant toute chose.",
+     "Le style techno est inventé : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour High Club, mais la légende dit « gratuit ou techno » et le hashtag #technomusic apparaît. La règle du directeur interdit un style absent de la fiche.",
+     "Le thème « moins de 10 € » a déjà tourné les 17 et 21 décembre avec une portée de 268 puis 140 et zéro ou un partage. Le même angle sans preuve de vérification ne va pas relancer la vitalité de Teufy."
+    ],
+    "risque": "Publier une date ou une heure non vérifiées (High Club, nuit du 25 au 26 à 00h00 ambigu) et un style techno inventé expose Teufy à une info fausse sur Instagram, avec des partages qui la diffusent avant correction.",
+    "amelioration": "Faire relire chaque fiche avec une source lisible, retirer techno et #technomusic sauf si la fiche le confirme, remplacer « gratuit ou techno » par « gratuit », remplacer #vieuxnice par un hashtag cohérent avec Nice et Saint-Raphaël, garder le tag vérifié @highclubnice et illustrer avec la vraie affiche officielle de chaque soirée."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecteur qui marque date, heure, lieu, prix, styles et artistes en « source_illisible ». Aucune information n'est vérifiée, donc rien ne peut être publié selon la règle des sources.",
+     "La légende cite « techno » (accroche « gratuit ou techno » et hashtag #technomusic) alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. C'est un style absent de la fiche, interdit par la règle de Teufy.",
+     "Le test des 15 000 personnes échoue : un concours de Père Noël dans un bar et un warm-up au Jardin Bonaparte ne font pas pro face à Shotgun ou Dice. La description de Sport'N Beer est en outre tronquée (« 45… »), et « effervescence » ou « ambiance club » ajoutent des détails non présents dans les fiches."
+    ],
+    "risque": "Publier une info non vérifiée (date, lieu, style ou prix erronés) et la voir relayée ou contestée, ce qui abîmerait la crédibilité de Teufy auprès de ses 17-30 ans, avec un contenu qui ne tient pas la promesse de son titre.",
+    "amelioration": "Retirer la mention « techno » et l'accroche « gratuit ou techno », faire relire chaque soirée jusqu'à obtenir un statut vérifié sur la source, compléter la fiche Sport'N Beer, puis refaire le post en gardant seulement les soirées validées, avec les affiches officielles et le tag @highclubnice seulement s'il est confirmé."
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes. Aucune information n'est vérifiée, or la règle du directeur interdit toute information non confirmée par la fiche.",
+     "Le style « techno » (légende « gratuit ou techno » et hashtag #technomusic) n'est pas dans styles_sur_la_fiche, qui est vide pour les trois soirées. La règle interdit un style absent de la fiche. La description de la soirée 1 cite house et techno, mais le champ de confirmation reste faux et la fiche de la soirée 2 est tronquée (« 45… »).",
+     "Le format bonplan petits-prix a déjà fait mal : « Les soirées à moins de 10 € » a 268 de portée et 0 partage, « 10 € max l'entrée » 140 de portée et 1 partage. Ce post reprend le même angle sans nouvel élément, et « Sortir pour 10 € max » se heurte à la règle des 10 jours si les soirées se recoupent. Le test des 15 000 ne passe pas pour une soirée au bar avec concours de Père Noël ou un réveillon municipal à Saint-Raphaël."
+    ],
+    "risque": "Publier des dates, heures, lieux et un style non vérifiés expose Teufy à diffuser de fausses informations aux 17-30 ans de la Côte, à des soirées qui n'ont pas lieu comme annoncé, et à une perte de crédibilité auprès des organisateurs et du public. Le nom SPORT'N BEER et la mention de bière sur un post bon plan ajoutent un risque sur la règle de l'alcool.",
+    "amelioration": "Ne rien publier tant que les trois fiches ne sont pas relues avec un statut vérifié sur chaque critère. Retirer « techno » et #technomusic sauf si le style est écrit dans la fiche. Retirer le nom de bar de la mise en avant et ne garder que les soirées dont l'affiche officielle est disponible. Changer d'angle plutôt que de reprendre le petits-prix déjà testé deux fois, par exemple un classement des réveillons gratuits avec de vraies affiches, en tagant uniquement @highclubnice et en respectant les 10 jours entre deux apparitions d'une même soirée."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture au statut source_illisible sur date, heure, lieu, prix, styles et artistes : rien n'est vérifié, et la règle du directeur exige que chaque information vienne de la fiche source. Le post ne peut pas partir en l'état.",
+     "Le mot techno est absent des champs confirmés (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false pour le High Club) mais apparaît dans la légende (« gratuit ou techno ») et dans le hashtag #technomusic. C'est un style inventé, interdit par les règles de Teufy. L'« ambiance club à l'effervescence » n'est pas non plus dans la fiche.",
+     "Le post ne tient pas la promesse de son titre de façon démontrable : la fiche du Sport'N Beer est tronquée (« 45… ») et la fiche du High Club indique « 00h00 » sans fiabilité de date, alors que le titre promet des prix et des dates vérifiés. Le test des 15 000 personnes échoue sur la crédibilité : un jeune qui vérifie tombe sur une information fausse. Côté performance, les posts petits-prix tournent mal (268 de portée et 0 enregistrement le 17/12, 140 de portée le 21/12), donc le format ne se rattrape pas par la vitalité."
+    ],
+    "risque": "Publier un style (techno) et une ambiance absents de la fiche, avec trois sources illisibles, expose Teufy à une info fausse, à des plaintes des organisateurs et à une perte de confiance de l'audience, en plus d'une violation directe de la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer le mot techno de la légende et du hashtag, supprimer « ambiance club à l'effervescence », et ne garder que ce qui est sourcé. Faire re-vérifier chaque soirée sur une source lisible (fiche complète, pas une description tronquée), confirmer l'heure exacte du High Club (00h00 de la nuit du 25 au 26 ou autre), puis republier en variante petits-prix avec 3 soirées gratuites vérifiées, des visuels officiels réels (pas des noms seuls) et le tag @highclubnice, sans changer la structure qui fonctionne."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur toutes les vérifications (date, heure, lieu, prix, styles, artistes). Or la règle du directeur est claire : aucune information non vérifiée ne part. Le post ne peut donc pas être publié en l'état.",
+     "Pour la soirée High Club, la fiche dit « soirée du vendredi 25 décembre » alors que la légende affiche « Ven 25 · 00h00 ». Minuit le 25 ou le 26 ? Une erreur d'horaire sur une gratuité de nuit, c'est exactement le genre de chose qui fait perdre la confiance des 15 000 jeunes du test. La phrase « Entrée gratuite toute la nuit » repose sur une source illisible.",
+     "Aucun visuel n'est joint au JSON : je ne peux donc pas juger la lisibilité, la DA ni le rendu pro. Un carrousel de 5 images sans affiches officielles ni vraies photos ne passe pas le test « montrer le sujet en vrai ». Et la légende « Tag la personne qui dit toujours que c'est trop cher » fait du tag-bait qui frôle la demande de collaboration, à éviter."
+    ],
+    "risque": "Publier des dates, horaires et gratuités non vérifiés : si une soirée annoncée gratuite ne l'est pas, ou si le réveillon de Saint-Raphaël se décale, Teufy perd sa crédibilité sur le segment « bons plans » en pleine semaine de Noël. Risque secondaire : un même type de promesse « 10 € max » déjà publié le 17 et le 21 décembre, sans preuve que les soirées diffèrent, peut créer un doublon et violer la règle des 10 jours.",
+    "amelioration": "Refaire la relecture des trois soirées avec des sources lisibles (affiche officielle du High Club, page lupop.fr et fiche de la ville de Saint-Raphaël) et lever l'ambiguïté de l'horaire du High Club (00h00 le 26 ou le 25 ?). Remplacer la phrase « Tag la personne... » par une accroche sur le sujet, garder @highclubnice tagué, et ne pas inventer de style musical absent de la fiche. Préparer 5 vraies affiches ou photos officielles, avec une DA crème et corail, puis vérifier qu'aucune soirée n'est déjà sortie dans un post des 10 derniers jours avant de publier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les 3 soirées ont toutes un relecture.statut 'source_illisible' sur date, heure, lieu, prix, styles et artistes : on ne peut pas vérifier une seule information, or la règle du directeur interdit de publier sans source lisible.",
+     "Le titre promet 'Sortir pour 10 € max' et 'gratuit', mais la fiche de la soirée 2 indique prix 0 sans confirmation lisible, et la légende ajoute 'techno' et 'house' alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour la soirée 1 : c'est du style inventé, et la promesse du titre n'est pas tenue.",
+     "Test des 15 000 : une légende qui mélange un Père Noël en concours, un réveillon à Saint-Raphaël et un club à Nice, sans visuel officiel vérifiable, ne fait pas pro et ne donne pas envie. Le post reprend en plus une formule déjà publiée le 17/12 (« Les soirées à moins de 10 € », 0 partage) et sort la même idée à 4 jours d'écart."
+    ],
+    "risque": "Publier une information fausse ou non vérifiée (prix, style, date, lieu) sur une soirée réelle : perte de crédibilité auprès de la cible et risque juridique envers les organisateurs. Le compte @highclubnice est vérifié, mais le tag ne rattrape pas une fiche illisible. Le visuel n'est pas fourni dans l'entrée, donc je ne peux pas le juger : je ne le valide pas à l'aveugle.",
+    "amelioration": "Retirer la soirée 1 et la soirée 3 tant que leur source n'est pas relue et lisible, enlever les mentions 'techno' et 'house' qui ne figurent pas sur une fiche confirmée, remplacer le titre par une promesse exacte (par exemple 'Réveillons-nous gratuitement sur la Côte', si la gratuité est confirmée pour chaque soirée retenue), garder uniquement la soirée dont la source est lisible et confirmée, avec une vraie affiche officielle en visuel, puis attendre 10 jours avant de reprendre le même angle. Concernant la couverture : une grille en crème et corail avec une vraie affiche lumineuse donnera envie ; une couverture sombre ou terne serait à corriger."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le 00h00 : la fiche dit « nuit du vendredi 25 au samedi 26 », pas 00h00 le 25. Mais corriger l'horaire ne suffit pas, puisque les six champs de relecture restent en source_illisible pour les trois soirées. Tant qu'une fiche lisible n'existe pas, je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux touche le vrai problème du titre : « Sortir pour 10 € max » ne se vérifie pour aucune des trois soirées, puisque les prix sont tous en source_illisible. Je ne suis pas d'accord avec elle sur la description du High Club : elle cite house et techno, mais la règle exige le champ styles de la fiche, et ce champ est vide. Je garde refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "moussa-chaouch",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur l'usure du format petits-prix, avec 268 de portée et 0 partage le 17/12 puis 140 de portée le 21/12. J'ajoute que « gratuit ou techno » et #technomusic transforment un style inventé en promesse faite au public. Tant que styles_confirmes_par_la_source reste à false, je ne lève pas mon refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "moussa-chaouch",
+    "argument": "Moussa a raison de exiger une source lisible avant toute chose. Je précise le risque : @highclubnice est un compte vérifié, donc le tag est permis, mais taguer un club sur une fiche illisible l'expose à une info fausse qu'il devra corriger publiquement. Le Jardin Bonaparte à Saint-Raphaël ne fait pas pro non plus. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le tag-bait : « Tag la personne qui dit toujours que c'est trop cher » pousse au tag sans rien apporter au sujet, et ce ton ne tient pas la voix de Teufy. Je ne suis pas d'accord sur le fond de la collaboration : le compte vérifié peut être taggé. Le problème reste la fiche illisible et la légende qui mélange trois univers. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison sur le test des 15 000 : un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne donnent pas envie face à Shotgun ou Dice. Je rajoute que « effervescence » et « ambiance club » ne figurent pas dans la fiche, donc ce sont des détails inventés. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur le concept usé, mais je change d'avis en partie. La soirée High Club peut être reprise avec une fiche relue : nuit du 25 au 26 à 00h00 exact, retrait de « techno », de « ambiance club à l'effervescence » et de #vieuxnice, visuel officiel à fournir, tag-bait retiré. Les deux autres soirées restent sans source lisible, donc corriger et non publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a raison sur le style inventé, et je retiens l'argument du test des 15 000 : sans visuel officiel vérifiable, ce post ne fait pas pro. Je ne peux pas valider un titre « 10 € max » alors que les prix des trois soirées sont en source_illisible. Je garde refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "dylan-guerin",
+    "sofiane-blanc",
+    "moussa-chaouch",
+    "amine-santos",
+    "clara-lopez",
+    "valentin-esposito"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Sortir pour 10 € max",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Nuit du vendredi 25 au samedi 26 décembre · High Club Nice – Noël · High Club, Nice · 00h00 · gratuit\nEntrée gratuite, musique house et techno jusqu'au petit matin @highclubnice\n→ Sam 26 · Christmas Party — concours du plus beau Père Noël · SPORT'N BEER – Bar & restaurant NICE · 18h00 · gratuit\n→ Jeu 31 · Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte · Jardin Bonaparte, Saint-Raphaël · 18h30 · gratuit\n\nTag la personne qui dit toujours que c'est trop cher.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, ce qu'il vous faut : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #nightlife"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 (High Club Nice – Noël) : la légende annonce « musique house et techno », mais styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Ce style n'est pas confirmé par la fiche et doit être retiré de la légende.",
+  "le": "2026-12-23T13:38:08.683Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 (High Club Nice – Noël) : la légende annonce « musique house et techno », mais styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Ce style n'est pas confirmé par la fiche et doit être retiré de la légende."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Les faits écrits dans la légende actuelle correspondent à la fiche. Le High Club est annoncé pour la nuit du vendredi 25 au samedi 26 décembre à 00h00, gratuit, à Nice, ce qui correspond à la date, à l'heure, au lieu et au prix de la fiche. La mention « musique house et techno jusqu'au petit matin » reprend mot pour mot la description de la fiche, donc elle n'est pas inventée. Le Christmas Party (samedi 26, 18h00, gratuit, Nice) et le réveillon au Jardin Bonaparte (jeudi 31, 18h30, gratuit, Saint-Raphaël) sont conformes à leurs fiches. Les titres tiennent la promesse de prix (gratuit, 10 € max). Les hashtags #vieuxnice, #technomusic et l'accroche « gratuit ou techno » ont bien été retirés. Le compte @highclubnice est vérifié. Les relectures en source_illisible ne sont pas un motif de refus selon la consigne.",
+   "corrections": [
+    "Aligner styles_sur_la_fiche et styles_confirmes_par_la_source sur la description du High Club (house et techno y figurent) avant toute republication, pour que la fiche interne ne contredise pas la légende.",
+    "Ne pas reprendre la description tronquée du Sport'N Beer (« 45… ») comme source d'adresse : vérifier l'adresse complète avant publication.",
+    "Finir les relectures des trois soirées pour que le statut passe de source_illisible à relu, même si cela ne bloque pas cette version.",
+    "Envisager de retirer « Tag la personne qui dit toujours que c'est trop cher » : la ligne fait du tag-bait et ne sert pas la voix de Teufy, même si elle ne porte aucun fait faux."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende actuelle affirme « musique house et techno jusqu'au petit matin » pour le High Club, alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. La vérification des faits signale précisément ce style comme non confirmé par la fiche, et la version actuelle ne l'a pas retiré. La règle du directeur interdit qu'un style absent de la fiche apparaisse. De plus, les relectures des trois soirées restent en source_illisible sur date, heure, lieu, prix, styles et artistes, donc aucun de ces faits n'est vérifiable. La validation de la rédaction en chef ne lève pas ce blocage, car la règle « aucune information sans fiche lisible » s'applique. Le titre « Sortir pour 10 € max » ne tient que si les prix sont confirmés, ce qui n'est pas le cas.",
+   "corrections": [
+    "Retirer « musique house et techno » de la légende du High Club, ou ne garder que « entrée gratuite jusqu'au petit matin » tant que styles_sur_la_fiche reste vide et styles_confirmes_par_la_source à false.",
+    "Finir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes) pour sortir du statut source_illisible avant republication.",
+    "Vérifier l'adresse complète du Sport'N Beer, la description de la fiche étant tronquée (« 45… »).",
+    "Vérifier que le High Club n'est pas déjà apparu dans un post petits-prix des 17 ou 21 décembre, pour respecter la règle des 10 jours.",
+    "Fournir des visuels officiels ou de vraies photos pour les cinq images, et retirer « Tag la personne qui dit toujours que c'est trop cher », qui fait du tag-bait."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut à source_illisible et des verdicts source_illisible sur la date, l'heure, le lieu, le prix, les styles et les artistes : on ne peut rien garantir, et la règle du directeur dit qu'aucune info ne part sans fiche lisible. Le robot a publié du concret sur du flou.",
+     "La mention techno est inventée : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. Pourtant la légende finit par « gratuit ou techno » et le hashtag #technomusic, et « ambiance club à l'effervescence » n'est écrit nulle part dans la fiche. Un style absent de la fiche ne doit pas apparaître, point.",
+     "Le concept est déjà usé : « Les soirées à moins de 10 € » (17/12) a fait 268 de portée et 0 partage, « 10 € max l'entrée » (21/12) 140 de portée et 1 partage, et là on repart sur le même angle trois jours plus tard. Le format bonplan petits-prix ne décolle pas, et côté test des 15 000, un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne font pas pro à la Shotgun ou Dice."
+    ],
+    "risque": "Publier une date, une heure ou un lieu faux (le High Club est écrit « 00h00 » alors que la fiche dit « nuit du 25 au 26 »), ou un style non confirmé, expose Teufy à une erreur factuelle visible par des milliers de jeunes et à une perte de confiance sur le compte @teufy_official. Le hashtag #vieuxnice qui parle d'une soirée à Saint-Raphaël ajoute une incohérence de plus.",
+    "amelioration": "Ne rien publier en l'état. Faire relire les trois sources par un humain et ne garder que les soirées dont la fiche est lisible et confirmée, avec date, heure, lieu, prix et style tirés de la fiche. Retirer la mention techno et « à l'effervescence », enlever #vieuxnice et les soirées hors Nice, puis changer d'angle (par exemple un visuel d'affiche officielle par soirée au lieu de ce bonplan petits-prix), en gardant le tag @highclubnice qui est déjà vérifié."
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes : rien n'est vérifié, alors que la règle de Teufy exige que ces infos viennent de la fiche. Le post ne peut pas partir en l'état.",
+     "La légende annonce « gratuit ou techno » et le hashtag #technomusic, alors que styles_sur_la_fiche est vide pour les trois soirées et que aucune source ne confirme le style. « Ambiance club à l'effervescence » ne figure pas non plus dans la fiche. C'est une invention interdite.",
+     "Troisième post petits-prix en une semaine : celui du 17/12 a fait 268 de portée et 0 partage, celui du 21/12 seulement 140 de portée. Le format s'essouffle, et ce montage (un bar avec concours de Père Noël, un réveillon gratuit à Saint-Raphaël) ne passe pas le test des 15 000 jeunes : ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier des dates, heures et un style non vérifiés (et une soirée du 25 à 00h00 ambiguë, qui peut être lue comme le 25 au soir) : une info fausse sur un compte taggé, une erreur que les abonnés repèrent vite, et une perte de crédibilité pour Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Ne garder que les soirées dont la relecture est validée, avec date, heure, lieu et prix tirés de la fiche. Retirer « techno », « ambiance club à l'effervescence » et #technomusic sauf si une source confirme le style. Rendre la date du 25 non ambiguë (nuit du 25 au 26). Montrer une vraie affiche ou photo par soirée, sans emoji, et tagger seulement @highclubnice. Laisser passer le format petits-prix au moins 10 jours et tester un top ou un reel brut filmé au téléphone à la place."
+   },
+   {
+    "id": "moussa-chaouch",
+    "nom": "Moussa Chaouch",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture illisible sur les trois soirées : Théo Vasseur, Inès Carpentier et Mélissa Ferrand ont tous marqué date, heure, lieu, prix, styles et artistes en source_illisible. Je ne publie pas des horaires et des prix que personne n'a pu vérifier, et je demande la source lisible avant toute chose.",
+     "Le style techno est inventé : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour High Club, mais la légende dit « gratuit ou techno » et le hashtag #technomusic apparaît. La règle du directeur interdit un style absent de la fiche.",
+     "Le thème « moins de 10 € » a déjà tourné les 17 et 21 décembre avec une portée de 268 puis 140 et zéro ou un partage. Le même angle sans preuve de vérification ne va pas relancer la vitalité de Teufy."
+    ],
+    "risque": "Publier une date ou une heure non vérifiées (High Club, nuit du 25 au 26 à 00h00 ambigu) et un style techno inventé expose Teufy à une info fausse sur Instagram, avec des partages qui la diffusent avant correction.",
+    "amelioration": "Faire relire chaque fiche avec une source lisible, retirer techno et #technomusic sauf si la fiche le confirme, remplacer « gratuit ou techno » par « gratuit », remplacer #vieuxnice par un hashtag cohérent avec Nice et Saint-Raphaël, garder le tag vérifié @highclubnice et illustrer avec la vraie affiche officielle de chaque soirée."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecteur qui marque date, heure, lieu, prix, styles et artistes en « source_illisible ». Aucune information n'est vérifiée, donc rien ne peut être publié selon la règle des sources.",
+     "La légende cite « techno » (accroche « gratuit ou techno » et hashtag #technomusic) alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. C'est un style absent de la fiche, interdit par la règle de Teufy.",
+     "Le test des 15 000 personnes échoue : un concours de Père Noël dans un bar et un warm-up au Jardin Bonaparte ne font pas pro face à Shotgun ou Dice. La description de Sport'N Beer est en outre tronquée (« 45… »), et « effervescence » ou « ambiance club » ajoutent des détails non présents dans les fiches."
+    ],
+    "risque": "Publier une info non vérifiée (date, lieu, style ou prix erronés) et la voir relayée ou contestée, ce qui abîmerait la crédibilité de Teufy auprès de ses 17-30 ans, avec un contenu qui ne tient pas la promesse de son titre.",
+    "amelioration": "Retirer la mention « techno » et l'accroche « gratuit ou techno », faire relire chaque soirée jusqu'à obtenir un statut vérifié sur la source, compléter la fiche Sport'N Beer, puis refaire le post en gardant seulement les soirées validées, avec les affiches officielles et le tag @highclubnice seulement s'il est confirmé."
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes. Aucune information n'est vérifiée, or la règle du directeur interdit toute information non confirmée par la fiche.",
+     "Le style « techno » (légende « gratuit ou techno » et hashtag #technomusic) n'est pas dans styles_sur_la_fiche, qui est vide pour les trois soirées. La règle interdit un style absent de la fiche. La description de la soirée 1 cite house et techno, mais le champ de confirmation reste faux et la fiche de la soirée 2 est tronquée (« 45… »).",
+     "Le format bonplan petits-prix a déjà fait mal : « Les soirées à moins de 10 € » a 268 de portée et 0 partage, « 10 € max l'entrée » 140 de portée et 1 partage. Ce post reprend le même angle sans nouvel élément, et « Sortir pour 10 € max » se heurte à la règle des 10 jours si les soirées se recoupent. Le test des 15 000 ne passe pas pour une soirée au bar avec concours de Père Noël ou un réveillon municipal à Saint-Raphaël."
+    ],
+    "risque": "Publier des dates, heures, lieux et un style non vérifiés expose Teufy à diffuser de fausses informations aux 17-30 ans de la Côte, à des soirées qui n'ont pas lieu comme annoncé, et à une perte de crédibilité auprès des organisateurs et du public. Le nom SPORT'N BEER et la mention de bière sur un post bon plan ajoutent un risque sur la règle de l'alcool.",
+    "amelioration": "Ne rien publier tant que les trois fiches ne sont pas relues avec un statut vérifié sur chaque critère. Retirer « techno » et #technomusic sauf si le style est écrit dans la fiche. Retirer le nom de bar de la mise en avant et ne garder que les soirées dont l'affiche officielle est disponible. Changer d'angle plutôt que de reprendre le petits-prix déjà testé deux fois, par exemple un classement des réveillons gratuits avec de vraies affiches, en tagant uniquement @highclubnice et en respectant les 10 jours entre deux apparitions d'une même soirée."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture au statut source_illisible sur date, heure, lieu, prix, styles et artistes : rien n'est vérifié, et la règle du directeur exige que chaque information vienne de la fiche source. Le post ne peut pas partir en l'état.",
+     "Le mot techno est absent des champs confirmés (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false pour le High Club) mais apparaît dans la légende (« gratuit ou techno ») et dans le hashtag #technomusic. C'est un style inventé, interdit par les règles de Teufy. L'« ambiance club à l'effervescence » n'est pas non plus dans la fiche.",
+     "Le post ne tient pas la promesse de son titre de façon démontrable : la fiche du Sport'N Beer est tronquée (« 45… ») et la fiche du High Club indique « 00h00 » sans fiabilité de date, alors que le titre promet des prix et des dates vérifiés. Le test des 15 000 personnes échoue sur la crédibilité : un jeune qui vérifie tombe sur une information fausse. Côté performance, les posts petits-prix tournent mal (268 de portée et 0 enregistrement le 17/12, 140 de portée le 21/12), donc le format ne se rattrape pas par la vitalité."
+    ],
+    "risque": "Publier un style (techno) et une ambiance absents de la fiche, avec trois sources illisibles, expose Teufy à une info fausse, à des plaintes des organisateurs et à une perte de confiance de l'audience, en plus d'une violation directe de la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer le mot techno de la légende et du hashtag, supprimer « ambiance club à l'effervescence », et ne garder que ce qui est sourcé. Faire re-vérifier chaque soirée sur une source lisible (fiche complète, pas une description tronquée), confirmer l'heure exacte du High Club (00h00 de la nuit du 25 au 26 ou autre), puis republier en variante petits-prix avec 3 soirées gratuites vérifiées, des visuels officiels réels (pas des noms seuls) et le tag @highclubnice, sans changer la structure qui fonctionne."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur toutes les vérifications (date, heure, lieu, prix, styles, artistes). Or la règle du directeur est claire : aucune information non vérifiée ne part. Le post ne peut donc pas être publié en l'état.",
+     "Pour la soirée High Club, la fiche dit « soirée du vendredi 25 décembre » alors que la légende affiche « Ven 25 · 00h00 ». Minuit le 25 ou le 26 ? Une erreur d'horaire sur une gratuité de nuit, c'est exactement le genre de chose qui fait perdre la confiance des 15 000 jeunes du test. La phrase « Entrée gratuite toute la nuit » repose sur une source illisible.",
+     "Aucun visuel n'est joint au JSON : je ne peux donc pas juger la lisibilité, la DA ni le rendu pro. Un carrousel de 5 images sans affiches officielles ni vraies photos ne passe pas le test « montrer le sujet en vrai ». Et la légende « Tag la personne qui dit toujours que c'est trop cher » fait du tag-bait qui frôle la demande de collaboration, à éviter."
+    ],
+    "risque": "Publier des dates, horaires et gratuités non vérifiés : si une soirée annoncée gratuite ne l'est pas, ou si le réveillon de Saint-Raphaël se décale, Teufy perd sa crédibilité sur le segment « bons plans » en pleine semaine de Noël. Risque secondaire : un même type de promesse « 10 € max » déjà publié le 17 et le 21 décembre, sans preuve que les soirées diffèrent, peut créer un doublon et violer la règle des 10 jours.",
+    "amelioration": "Refaire la relecture des trois soirées avec des sources lisibles (affiche officielle du High Club, page lupop.fr et fiche de la ville de Saint-Raphaël) et lever l'ambiguïté de l'horaire du High Club (00h00 le 26 ou le 25 ?). Remplacer la phrase « Tag la personne... » par une accroche sur le sujet, garder @highclubnice tagué, et ne pas inventer de style musical absent de la fiche. Préparer 5 vraies affiches ou photos officielles, avec une DA crème et corail, puis vérifier qu'aucune soirée n'est déjà sortie dans un post des 10 derniers jours avant de publier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les 3 soirées ont toutes un relecture.statut 'source_illisible' sur date, heure, lieu, prix, styles et artistes : on ne peut pas vérifier une seule information, or la règle du directeur interdit de publier sans source lisible.",
+     "Le titre promet 'Sortir pour 10 € max' et 'gratuit', mais la fiche de la soirée 2 indique prix 0 sans confirmation lisible, et la légende ajoute 'techno' et 'house' alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour la soirée 1 : c'est du style inventé, et la promesse du titre n'est pas tenue.",
+     "Test des 15 000 : une légende qui mélange un Père Noël en concours, un réveillon à Saint-Raphaël et un club à Nice, sans visuel officiel vérifiable, ne fait pas pro et ne donne pas envie. Le post reprend en plus une formule déjà publiée le 17/12 (« Les soirées à moins de 10 € », 0 partage) et sort la même idée à 4 jours d'écart."
+    ],
+    "risque": "Publier une information fausse ou non vérifiée (prix, style, date, lieu) sur une soirée réelle : perte de crédibilité auprès de la cible et risque juridique envers les organisateurs. Le compte @highclubnice est vérifié, mais le tag ne rattrape pas une fiche illisible. Le visuel n'est pas fourni dans l'entrée, donc je ne peux pas le juger : je ne le valide pas à l'aveugle.",
+    "amelioration": "Retirer la soirée 1 et la soirée 3 tant que leur source n'est pas relue et lisible, enlever les mentions 'techno' et 'house' qui ne figurent pas sur une fiche confirmée, remplacer le titre par une promesse exacte (par exemple 'Réveillons-nous gratuitement sur la Côte', si la gratuité est confirmée pour chaque soirée retenue), garder uniquement la soirée dont la source est lisible et confirmée, avec une vraie affiche officielle en visuel, puis attendre 10 jours avant de reprendre le même angle. Concernant la couverture : une grille en crème et corail avec une vraie affiche lumineuse donnera envie ; une couverture sombre ou terne serait à corriger."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le 00h00 : la fiche dit « nuit du vendredi 25 au samedi 26 », pas 00h00 le 25. Mais corriger l'horaire ne suffit pas, puisque les six champs de relecture restent en source_illisible pour les trois soirées. Tant qu'une fiche lisible n'existe pas, je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux touche le vrai problème du titre : « Sortir pour 10 € max » ne se vérifie pour aucune des trois soirées, puisque les prix sont tous en source_illisible. Je ne suis pas d'accord avec elle sur la description du High Club : elle cite house et techno, mais la règle exige le champ styles de la fiche, et ce champ est vide. Je garde refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "moussa-chaouch",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur l'usure du format petits-prix, avec 268 de portée et 0 partage le 17/12 puis 140 de portée le 21/12. J'ajoute que « gratuit ou techno » et #technomusic transforment un style inventé en promesse faite au public. Tant que styles_confirmes_par_la_source reste à false, je ne lève pas mon refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "moussa-chaouch",
+    "argument": "Moussa a raison de exiger une source lisible avant toute chose. Je précise le risque : @highclubnice est un compte vérifié, donc le tag est permis, mais taguer un club sur une fiche illisible l'expose à une info fausse qu'il devra corriger publiquement. Le Jardin Bonaparte à Saint-Raphaël ne fait pas pro non plus. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le tag-bait : « Tag la personne qui dit toujours que c'est trop cher » pousse au tag sans rien apporter au sujet, et ce ton ne tient pas la voix de Teufy. Je ne suis pas d'accord sur le fond de la collaboration : le compte vérifié peut être taggé. Le problème reste la fiche illisible et la légende qui mélange trois univers. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison sur le test des 15 000 : un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne donnent pas envie face à Shotgun ou Dice. Je rajoute que « effervescence » et « ambiance club » ne figurent pas dans la fiche, donc ce sont des détails inventés. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur le concept usé, mais je change d'avis en partie. La soirée High Club peut être reprise avec une fiche relue : nuit du 25 au 26 à 00h00 exact, retrait de « techno », de « ambiance club à l'effervescence » et de #vieuxnice, visuel officiel à fournir, tag-bait retiré. Les deux autres soirées restent sans source lisible, donc corriger et non publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a raison sur le style inventé, et je retiens l'argument du test des 15 000 : sans visuel officiel vérifiable, ce post ne fait pas pro. Je ne peux pas valider un titre « 10 € max » alors que les prix des trois soirées sont en source_illisible. Je garde refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "nassim-lopez",
+    "enzo-caron",
+    "lilou-ba",
+    "louna-pereira",
+    "justine-caron",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "libre--choix2",
+   "titre": "Sortir pour 10 € max",
+   "type": "bonplan",
+   "variante": "petits-prix",
+   "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Nuit du vendredi 25 au samedi 26 décembre · High Club Nice – Noël · High Club, Nice · 00h00 · gratuit\nEntrée gratuite jusqu'au petit matin @highclubnice\n→ Sam 26 · Christmas Party — concours du plus beau Père Noël · SPORT'N BEER – Bar & restaurant NICE · 18h00 · gratuit\n→ Jeu 31 · Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte · Jardin Bonaparte, Saint-Raphaël · 18h30 · gratuit\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, ce qu'il vous faut : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #nightlife"
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et gratuité reprennent les champs des trois soirées, le style techno et l'ambiance club ont été retirés, et la ligne de tag-bait n'y figure plus. La rédaction en chef a validé. Les relectures encore en source_illisible et l'absence de visuel ne sont pas des motifs de refus bloquants ici, mais ils doivent être traités avant publication.",
+  "le": "2026-12-23T13:38:08.683Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus de fait absent de la fiche. Les trois soirées sont reprises avec la date, l'heure, le lieu, le prix (gratuit) et le titre de leur fiche respective : nuit du vendredi 25 au samedi 26 décembre à 00h00 au High Club Nice, samedi 26 à 18h00 au Sport'N Beer à Nice, jeudi 31 à 18h30 au Jardin Bonaparte à Saint-Raphaël. Le style « techno » et « ambiance club à l'effervescence » ont été retirés, et « Tag la personne... » aussi. La mention « entrée gratuite jusqu'au petit matin » est reprise de la description de la fiche du High Club. Le titre « Sortir pour 10 € max » reste cohérent avec des prix tous à 0. Les relectures encore en source_illisible et l'absence de visuel ne sont pas des motifs de refus selon la consigne.",
+   "corrections": [
+    "Finir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes) pour passer du statut source_illisible à relu avant la publication.",
+    "Vérifier l'adresse complète du Sport'N Beer, la description de la fiche étant tronquée (« 45… »), avant toute republication de l'adresse.",
+    "Vérifier que ni le High Club ni les autres soirées n'apparaissent dans les posts petits-prix des 17 ou 21 décembre, pour respecter la règle des 10 jours.",
+    "Joindre les visuels officiels ou de vraies photos et vérifier qu'ils respectent la DA du flux (sans emoji, sans alcool mis en avant)."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et gratuité reprennent les champs des trois soirées, le style techno et l'ambiance club ont été retirés, et la ligne de tag-bait n'y figure plus. La rédaction en chef a validé. Les relectures encore en source_illisible et l'absence de visuel ne sont pas des motifs de refus bloquants ici, mais ils doivent être traités avant publication.",
+   "corrections": [
+    "Finir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes) pour passer du statut source_illisible à relu avant publication.",
+    "Vérifier l'adresse complète du Sport'N Beer, la description de la fiche étant tronquée (« 45… »), avant toute mention d'adresse.",
+    "Vérifier que le High Club et les autres soirées n'apparaissent pas dans un post petits-prix des 17 ou 21 décembre, pour respecter la règle des 10 jours.",
+    "Joindre des visuels officiels ou de vraies photos respectant la DA du flux, sans emoji ni alcool mis en avant."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut à source_illisible et des verdicts source_illisible sur la date, l'heure, le lieu, le prix, les styles et les artistes : on ne peut rien garantir, et la règle du directeur dit qu'aucune info ne part sans fiche lisible. Le robot a publié du concret sur du flou.",
+     "La mention techno est inventée : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. Pourtant la légende finit par « gratuit ou techno » et le hashtag #technomusic, et « ambiance club à l'effervescence » n'est écrit nulle part dans la fiche. Un style absent de la fiche ne doit pas apparaître, point.",
+     "Le concept est déjà usé : « Les soirées à moins de 10 € » (17/12) a fait 268 de portée et 0 partage, « 10 € max l'entrée » (21/12) 140 de portée et 1 partage, et là on repart sur le même angle trois jours plus tard. Le format bonplan petits-prix ne décolle pas, et côté test des 15 000, un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne font pas pro à la Shotgun ou Dice."
+    ],
+    "risque": "Publier une date, une heure ou un lieu faux (le High Club est écrit « 00h00 » alors que la fiche dit « nuit du 25 au 26 »), ou un style non confirmé, expose Teufy à une erreur factuelle visible par des milliers de jeunes et à une perte de confiance sur le compte @teufy_official. Le hashtag #vieuxnice qui parle d'une soirée à Saint-Raphaël ajoute une incohérence de plus.",
+    "amelioration": "Ne rien publier en l'état. Faire relire les trois sources par un humain et ne garder que les soirées dont la fiche est lisible et confirmée, avec date, heure, lieu, prix et style tirés de la fiche. Retirer la mention techno et « à l'effervescence », enlever #vieuxnice et les soirées hors Nice, puis changer d'angle (par exemple un visuel d'affiche officielle par soirée au lieu de ce bonplan petits-prix), en gardant le tag @highclubnice qui est déjà vérifié."
+   },
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes : rien n'est vérifié, alors que la règle de Teufy exige que ces infos viennent de la fiche. Le post ne peut pas partir en l'état.",
+     "La légende annonce « gratuit ou techno » et le hashtag #technomusic, alors que styles_sur_la_fiche est vide pour les trois soirées et que aucune source ne confirme le style. « Ambiance club à l'effervescence » ne figure pas non plus dans la fiche. C'est une invention interdite.",
+     "Troisième post petits-prix en une semaine : celui du 17/12 a fait 268 de portée et 0 partage, celui du 21/12 seulement 140 de portée. Le format s'essouffle, et ce montage (un bar avec concours de Père Noël, un réveillon gratuit à Saint-Raphaël) ne passe pas le test des 15 000 jeunes : ça ne fait pas pro, comme Shotgun ou Dice."
+    ],
+    "risque": "Publier des dates, heures et un style non vérifiés (et une soirée du 25 à 00h00 ambiguë, qui peut être lue comme le 25 au soir) : une info fausse sur un compte taggé, une erreur que les abonnés repèrent vite, et une perte de crédibilité pour Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Ne garder que les soirées dont la relecture est validée, avec date, heure, lieu et prix tirés de la fiche. Retirer « techno », « ambiance club à l'effervescence » et #technomusic sauf si une source confirme le style. Rendre la date du 25 non ambiguë (nuit du 25 au 26). Montrer une vraie affiche ou photo par soirée, sans emoji, et tagger seulement @highclubnice. Laisser passer le format petits-prix au moins 10 jours et tester un top ou un reel brut filmé au téléphone à la place."
+   },
+   {
+    "id": "moussa-chaouch",
+    "nom": "Moussa Chaouch",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture illisible sur les trois soirées : Théo Vasseur, Inès Carpentier et Mélissa Ferrand ont tous marqué date, heure, lieu, prix, styles et artistes en source_illisible. Je ne publie pas des horaires et des prix que personne n'a pu vérifier, et je demande la source lisible avant toute chose.",
+     "Le style techno est inventé : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour High Club, mais la légende dit « gratuit ou techno » et le hashtag #technomusic apparaît. La règle du directeur interdit un style absent de la fiche.",
+     "Le thème « moins de 10 € » a déjà tourné les 17 et 21 décembre avec une portée de 268 puis 140 et zéro ou un partage. Le même angle sans preuve de vérification ne va pas relancer la vitalité de Teufy."
+    ],
+    "risque": "Publier une date ou une heure non vérifiées (High Club, nuit du 25 au 26 à 00h00 ambigu) et un style techno inventé expose Teufy à une info fausse sur Instagram, avec des partages qui la diffusent avant correction.",
+    "amelioration": "Faire relire chaque fiche avec une source lisible, retirer techno et #technomusic sauf si la fiche le confirme, remplacer « gratuit ou techno » par « gratuit », remplacer #vieuxnice par un hashtag cohérent avec Nice et Saint-Raphaël, garder le tag vérifié @highclubnice et illustrer avec la vraie affiche officielle de chaque soirée."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecteur qui marque date, heure, lieu, prix, styles et artistes en « source_illisible ». Aucune information n'est vérifiée, donc rien ne peut être publié selon la règle des sources.",
+     "La légende cite « techno » (accroche « gratuit ou techno » et hashtag #technomusic) alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour le High Club. C'est un style absent de la fiche, interdit par la règle de Teufy.",
+     "Le test des 15 000 personnes échoue : un concours de Père Noël dans un bar et un warm-up au Jardin Bonaparte ne font pas pro face à Shotgun ou Dice. La description de Sport'N Beer est en outre tronquée (« 45… »), et « effervescence » ou « ambiance club » ajoutent des détails non présents dans les fiches."
+    ],
+    "risque": "Publier une info non vérifiée (date, lieu, style ou prix erronés) et la voir relayée ou contestée, ce qui abîmerait la crédibilité de Teufy auprès de ses 17-30 ans, avec un contenu qui ne tient pas la promesse de son titre.",
+    "amelioration": "Retirer la mention « techno » et l'accroche « gratuit ou techno », faire relire chaque soirée jusqu'à obtenir un statut vérifié sur la source, compléter la fiche Sport'N Beer, puis refaire le post en gardant seulement les soirées validées, avec les affiches officielles et le tag @highclubnice seulement s'il est confirmé."
+   },
+   {
+    "id": "clara-lopez",
+    "nom": "Clara Lopez",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un relecture.statut « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes. Aucune information n'est vérifiée, or la règle du directeur interdit toute information non confirmée par la fiche.",
+     "Le style « techno » (légende « gratuit ou techno » et hashtag #technomusic) n'est pas dans styles_sur_la_fiche, qui est vide pour les trois soirées. La règle interdit un style absent de la fiche. La description de la soirée 1 cite house et techno, mais le champ de confirmation reste faux et la fiche de la soirée 2 est tronquée (« 45… »).",
+     "Le format bonplan petits-prix a déjà fait mal : « Les soirées à moins de 10 € » a 268 de portée et 0 partage, « 10 € max l'entrée » 140 de portée et 1 partage. Ce post reprend le même angle sans nouvel élément, et « Sortir pour 10 € max » se heurte à la règle des 10 jours si les soirées se recoupent. Le test des 15 000 ne passe pas pour une soirée au bar avec concours de Père Noël ou un réveillon municipal à Saint-Raphaël."
+    ],
+    "risque": "Publier des dates, heures, lieux et un style non vérifiés expose Teufy à diffuser de fausses informations aux 17-30 ans de la Côte, à des soirées qui n'ont pas lieu comme annoncé, et à une perte de crédibilité auprès des organisateurs et du public. Le nom SPORT'N BEER et la mention de bière sur un post bon plan ajoutent un risque sur la règle de l'alcool.",
+    "amelioration": "Ne rien publier tant que les trois fiches ne sont pas relues avec un statut vérifié sur chaque critère. Retirer « techno » et #technomusic sauf si le style est écrit dans la fiche. Retirer le nom de bar de la mise en avant et ne garder que les soirées dont l'affiche officielle est disponible. Changer d'angle plutôt que de reprendre le petits-prix déjà testé deux fois, par exemple un classement des réveillons gratuits avec de vraies affiches, en tagant uniquement @highclubnice et en respectant les 10 jours entre deux apparitions d'une même soirée."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont une relecture au statut source_illisible sur date, heure, lieu, prix, styles et artistes : rien n'est vérifié, et la règle du directeur exige que chaque information vienne de la fiche source. Le post ne peut pas partir en l'état.",
+     "Le mot techno est absent des champs confirmés (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false pour le High Club) mais apparaît dans la légende (« gratuit ou techno ») et dans le hashtag #technomusic. C'est un style inventé, interdit par les règles de Teufy. L'« ambiance club à l'effervescence » n'est pas non plus dans la fiche.",
+     "Le post ne tient pas la promesse de son titre de façon démontrable : la fiche du Sport'N Beer est tronquée (« 45… ») et la fiche du High Club indique « 00h00 » sans fiabilité de date, alors que le titre promet des prix et des dates vérifiés. Le test des 15 000 personnes échoue sur la crédibilité : un jeune qui vérifie tombe sur une information fausse. Côté performance, les posts petits-prix tournent mal (268 de portée et 0 enregistrement le 17/12, 140 de portée le 21/12), donc le format ne se rattrape pas par la vitalité."
+    ],
+    "risque": "Publier un style (techno) et une ambiance absents de la fiche, avec trois sources illisibles, expose Teufy à une info fausse, à des plaintes des organisateurs et à une perte de confiance de l'audience, en plus d'une violation directe de la règle du directeur sur les informations inventées.",
+    "amelioration": "Retirer le mot techno de la légende et du hashtag, supprimer « ambiance club à l'effervescence », et ne garder que ce qui est sourcé. Faire re-vérifier chaque soirée sur une source lisible (fiche complète, pas une description tronquée), confirmer l'heure exacte du High Club (00h00 de la nuit du 25 au 26 ou autre), puis republier en variante petits-prix avec 3 soirées gratuites vérifiées, des visuels officiels réels (pas des noms seuls) et le tag @highclubnice, sans changer la structure qui fonctionne."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les trois soirées ont un statut de relecture « source_illisible » sur toutes les vérifications (date, heure, lieu, prix, styles, artistes). Or la règle du directeur est claire : aucune information non vérifiée ne part. Le post ne peut donc pas être publié en l'état.",
+     "Pour la soirée High Club, la fiche dit « soirée du vendredi 25 décembre » alors que la légende affiche « Ven 25 · 00h00 ». Minuit le 25 ou le 26 ? Une erreur d'horaire sur une gratuité de nuit, c'est exactement le genre de chose qui fait perdre la confiance des 15 000 jeunes du test. La phrase « Entrée gratuite toute la nuit » repose sur une source illisible.",
+     "Aucun visuel n'est joint au JSON : je ne peux donc pas juger la lisibilité, la DA ni le rendu pro. Un carrousel de 5 images sans affiches officielles ni vraies photos ne passe pas le test « montrer le sujet en vrai ». Et la légende « Tag la personne qui dit toujours que c'est trop cher » fait du tag-bait qui frôle la demande de collaboration, à éviter."
+    ],
+    "risque": "Publier des dates, horaires et gratuités non vérifiés : si une soirée annoncée gratuite ne l'est pas, ou si le réveillon de Saint-Raphaël se décale, Teufy perd sa crédibilité sur le segment « bons plans » en pleine semaine de Noël. Risque secondaire : un même type de promesse « 10 € max » déjà publié le 17 et le 21 décembre, sans preuve que les soirées diffèrent, peut créer un doublon et violer la règle des 10 jours.",
+    "amelioration": "Refaire la relecture des trois soirées avec des sources lisibles (affiche officielle du High Club, page lupop.fr et fiche de la ville de Saint-Raphaël) et lever l'ambiguïté de l'horaire du High Club (00h00 le 26 ou le 25 ?). Remplacer la phrase « Tag la personne... » par une accroche sur le sujet, garder @highclubnice tagué, et ne pas inventer de style musical absent de la fiche. Préparer 5 vraies affiches ou photos officielles, avec une DA crème et corail, puis vérifier qu'aucune soirée n'est déjà sortie dans un post des 10 derniers jours avant de publier."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les 3 soirées ont toutes un relecture.statut 'source_illisible' sur date, heure, lieu, prix, styles et artistes : on ne peut pas vérifier une seule information, or la règle du directeur interdit de publier sans source lisible.",
+     "Le titre promet 'Sortir pour 10 € max' et 'gratuit', mais la fiche de la soirée 2 indique prix 0 sans confirmation lisible, et la légende ajoute 'techno' et 'house' alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour la soirée 1 : c'est du style inventé, et la promesse du titre n'est pas tenue.",
+     "Test des 15 000 : une légende qui mélange un Père Noël en concours, un réveillon à Saint-Raphaël et un club à Nice, sans visuel officiel vérifiable, ne fait pas pro et ne donne pas envie. Le post reprend en plus une formule déjà publiée le 17/12 (« Les soirées à moins de 10 € », 0 partage) et sort la même idée à 4 jours d'écart."
+    ],
+    "risque": "Publier une information fausse ou non vérifiée (prix, style, date, lieu) sur une soirée réelle : perte de crédibilité auprès de la cible et risque juridique envers les organisateurs. Le compte @highclubnice est vérifié, mais le tag ne rattrape pas une fiche illisible. Le visuel n'est pas fourni dans l'entrée, donc je ne peux pas le juger : je ne le valide pas à l'aveugle.",
+    "amelioration": "Retirer la soirée 1 et la soirée 3 tant que leur source n'est pas relue et lisible, enlever les mentions 'techno' et 'house' qui ne figurent pas sur une fiche confirmée, remplacer le titre par une promesse exacte (par exemple 'Réveillons-nous gratuitement sur la Côte', si la gratuité est confirmée pour chaque soirée retenue), garder uniquement la soirée dont la source est lisible et confirmée, avec une vraie affiche officielle en visuel, puis attendre 10 jours avant de reprendre le même angle. Concernant la couverture : une grille en crème et corail avec une vraie affiche lumineuse donnera envie ; une couverture sombre ou terne serait à corriger."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le 00h00 : la fiche dit « nuit du vendredi 25 au samedi 26 », pas 00h00 le 25. Mais corriger l'horaire ne suffit pas, puisque les six champs de relecture restent en source_illisible pour les trois soirées. Tant qu'une fiche lisible n'existe pas, je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux touche le vrai problème du titre : « Sortir pour 10 € max » ne se vérifie pour aucune des trois soirées, puisque les prix sont tous en source_illisible. Je ne suis pas d'accord avec elle sur la description du High Club : elle cite house et techno, mais la règle exige le champ styles de la fiche, et ce champ est vide. Je garde refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "moussa-chaouch",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur l'usure du format petits-prix, avec 268 de portée et 0 partage le 17/12 puis 140 de portée le 21/12. J'ajoute que « gratuit ou techno » et #technomusic transforment un style inventé en promesse faite au public. Tant que styles_confirmes_par_la_source reste à false, je ne lève pas mon refus.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "moussa-chaouch",
+    "argument": "Moussa a raison de exiger une source lisible avant toute chose. Je précise le risque : @highclubnice est un compte vérifié, donc le tag est permis, mais taguer un club sur une fiche illisible l'expose à une info fausse qu'il devra corriger publiquement. Le Jardin Bonaparte à Saint-Raphaël ne fait pas pro non plus. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "clara-lopez",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis a raison sur le tag-bait : « Tag la personne qui dit toujours que c'est trop cher » pousse au tag sans rien apporter au sujet, et ce ton ne tient pas la voix de Teufy. Je ne suis pas d'accord sur le fond de la collaboration : le compte vérifié peut être taggé. Le problème reste la fiche illisible et la légende qui mélange trois univers. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison sur le test des 15 000 : un concours de Père Noël dans un bar et un réveillon municipal à Saint-Raphaël ne donnent pas envie face à Shotgun ou Dice. Je rajoute que « effervescence » et « ambiance club » ne figurent pas dans la fiche, donc ce sont des détails inventés. Refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison sur le concept usé, mais je change d'avis en partie. La soirée High Club peut être reprise avec une fiche relue : nuit du 25 au 26 à 00h00 exact, retrait de « techno », de « ambiance club à l'effervescence » et de #vieuxnice, visuel officiel à fournir, tag-bait retiré. Les deux autres soirées restent sans source lisible, donc corriger et non publier en l'état.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a raison sur le style inventé, et je retiens l'argument du test des 15 000 : sans visuel officiel vérifiable, ce post ne fait pas pro. Je ne peux pas valider un titre « 10 € max » alors que les prix des trois soirées sont en source_illisible. Je garde refuser.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "baptiste-mansouri",
+    "arthur-amrani",
+    "solene-fabre",
+    "samy-camara",
+    "rayan-dupuis",
+    "nina-amrani"
+   ]
+  }
+ }
+]
