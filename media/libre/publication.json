@@ -1,38 +1,238 @@
 {
   "id": "libre",
-  "type": "reel",
-  "variante": "flash",
+  "type": "bonplan",
+  "variante": "petits-prix",
   "date": "2026-12-23",
-  "video": "reel-2026-12-23.mp4",
-  "couverture": "reel-2026-12-23-couverture.jpg",
-  "legende": "L'afrobeat et le shatta débarquent en haut des pistes\n\nAfrochella Mountain Edition 2027 s’installe à Isola 2000 avec navettes directes au départ de Nice et formules packagées.\n\nFini d'attendre l'été pour danser dehors : cette fois, c’est grosse ambiance sur la neige à 2 000 mètres d'altitude.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur",
-  "titre": "Afrochella Mountain à Isola 2000",
-  "concept": "afrochella-mountain-isola-2027",
-  "duree": 23.2,
-  "rubrique": "Actu nuit",
-  "source": "https://www.instagram.com/reel/DgvJMgsIGS9/",
-  "actus": [
+  "images": [
+    "carrousel-00.jpg",
+    "carrousel-01.jpg",
+    "carrousel-02.jpg",
+    "carrousel-03.jpg",
+    "carrousel-04.jpg"
+  ],
+  "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Nuit du vendredi 25 au samedi 26 décembre · High Club Nice – Noël · High Club, Nice · 00h00 · gratuit\nEntrée gratuite jusqu'au petit matin @highclubnice\n→ Sam 26 · Christmas Party — concours du plus beau Père Noël · SPORT'N BEER – Bar & restaurant NICE · 18h00 · gratuit\n→ Jeu 31 · Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte · Jardin Bonaparte, Saint-Raphaël · 18h30 · gratuit\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, ce qu'il vous faut : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #nightlife",
+  "titre": "Sortir pour 10 € max",
+  "soirees": [
     {
-      "titre": "Afrochella Mountain Edition 2027 : le festival s’envole à Isola 2000",
-      "chapo": "Afrochella débarque à la montagne du 4 au 14 mars 2027 à Isola 2000, proposant deux programmes : Ski Festival et Whine & Snow.",
-      "texte": "Afrochella, le festival afro‑caribéen habituellement estival, annonce sa première édition en altitude pour l’hiver 2027. Les organisateurs ont confirmé les dates du 4 au 6 mars pour le « Ski Festival » et du 11 au 14 mars pour le « Whine & Snow », toutes deux se déroulant à Isola 2000 (source : Instagram du compte sowetolesprit, 9 déc 2026).\nLe programme prévoit 14 DJs venus de toute la France, une artiste invitée encore non dévoilée, ainsi que des activités de ski, after‑ski et soirées nocturnes. Les participants pourront choisir parmi plusieurs packs : One Day, Two Days, The Week, ou le pack 4 Friends, incluant logement, forfait ski et transport depuis Nice (source : même post Instagram).\nCette initiative ouvre une nouvelle dimension aux sorties hivernales des 17‑30 ans de la Côte d’Azur, offrant une alternative aux fêtes balnéaires et créant un pont entre les scènes urbaines et les stations de ski. Les billets sont déjà en vente, avec des prix allant de 90 € à 550 € selon le pack choisi.",
-      "source": "https://www.instagram.com/reel/DgvJMgsIGS9/",
-      "date": "2026-12-09T17:46:08+00:00"
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "High Club Nice – Noël",
+      "start": "2026-12-25T23:00:00.000Z",
+      "venue": "High Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhPw6AzN1u9/",
+      "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966321142_18119468222607553_3765247348939772486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d5noHkpXawcQ7kNvwENU9qm&_nc_oc=Ado9E5AwjY87Z7bv38y4_YiURzKvnOaW6L6yYV1PBMFDkBqnkH_3qx1TA16-9rfY6WY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TZT4Zs22olPbFo3uHj4QcQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWD2vARLcMFf3yrROGICdhxXiPqPv4R0ICvzmDvTV49iQ&oe=6B305746",
+      "price": 0,
+      "tags": [
+        "house",
+        "techno"
+      ],
+      "description": "High Club Nice vous ouvre ses portes pour un Noël sans limite. Entrée gratuite, musique house et techno jusqu’au petit matin. Pas de dress code, juste l’envie de danser.",
+      "public_cible": 0.8,
+      "confiance": 0.7,
+      "buzz": 0.6,
+      "buzz_raison": "Entrée gratuite + club réputé",
+      "accroche": "Entrée gratuite toute la nuit, ambiance club à l’effervescence",
+      "instagram": [
+        "highclubnice"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhPw6AzN1u9/",
+      "lien_verifie": "https://www.instagram.com/p/DhPw6AzN1u9/",
+      "billetterie_organisateur": {
+        "url": "https://xceed.me/fr/nice/venue/high-club",
+        "compte": "highclubnice"
+      },
+      "contact_lieu": {
+        "instagram": "highclubnice"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Théo Vasseur (Relecteur)",
+        "le": "2026-12-22T12:50:11.978Z"
+      },
+      "enrichi": true,
+      "verifie": true
+    },
+    {
+      "source": "source-auto",
+      "name": "Christmas Party — concours du plus beau Père Noël",
+      "start": "2026-12-26T17:00:00.000Z",
+      "end": null,
+      "venue": "SPORT'N BEER – Bar & restaurant NICE",
+      "city": "Nice",
+      "address": "45 Rue Emmanuel Grout, 06200 Nice, France Nice",
+      "url": "https://lupop.fr/sortir/nice/evenement/christmas-party-concours-du-plus-beau-pere-noel-",
+      "image": "evenements/auto/74bef3a8c181.jpg",
+      "price": 0,
+      "tags": [],
+      "description": "Le samedi 26 décembre, viens prolonger la magie de Noël au Sport’N Beer ! Enfile ton plus beau costume de Père Noël et participe à notre concours : un cadeau attend le ou la gagnante ! Viens profiter d’une soirée festive et partager un moment convivial avec nous. 📅 Samedi 26 décembre, dès 18 h 📍 Sport’N Beer — 45…",
+      "popularite": null,
+      "disponibilite": "en_vente",
+      "source_site": "lupop.fr",
+      "source_auto": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
+      "confiance": 0.85,
+      "_lieu_source": "SPORT'N BEER - Bar & restaurant NICE",
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+        "le": "2026-12-23T12:25:39.840Z"
+      },
+      "enrichi": true,
+      "verifie": true
+    },
+    {
+      "source": "web",
+      "source_site": "ville-saintraphael.fr",
+      "name": "Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte",
+      "start": "2026-12-31T17:30:00.000Z",
+      "venue": "Jardin Bonaparte",
+      "city": "Saint-Raphaël",
+      "address": "",
+      "url": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
+      "image": "evenements/auto/5b30f1200f28.jpg",
+      "price": 0,
+      "tags": [
+        "électro",
+        "house",
+        "électro pop",
+        "clubbing"
+      ],
+      "description": "Rends-toi au Jardin Bonaparte pour clore l'année les pieds au-dessus du vieux port de Saint-Raphaël. Dès 18h30, un warm-up musical assuré par un DJ set et des artistes live fait monter l'ambiance face à la mer. Le feu d'artifice officiel est tiré dans la baie à 19h30 pour lancer le réveillon. L'accès est totalement gratuit, idéal pour démarrer la soirée avant de rejoindre les clubs.",
+      "public_cible": 0.7,
+      "confiance": 0.9,
+      "buzz": 0.65,
+      "buzz_raison": "Open air gratuit avec vue panoramique et feu d'artifice le soir du 31 décembre.",
+      "accroche": "Warm-up DJ électro et feu d'artifice face à la mer à Saint-Raphaël.",
+      "instagram": [
+        "villesaintraphael"
+      ],
+      "offres": [
+        {
+          "plateforme": "ville-saintraphael.fr",
+          "url": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
+          "prix": 0
+        }
+      ],
+      "sources_sites": [
+        "ville-saintraphael.fr",
+        "Ville de Saint-Raphaël",
+        null
+      ],
+      "images_autres": [
+        "https://www.ville-saintraphael.fr/fileadmin/_processed_/1/9/csm_Noel_Programme_b3e418089e.jpg",
+        "https://cdn-az.allevents.in/events9/banners/4abc06649f2ccbc2455aed781d5ca53068b3033100f14a929237bc4f348dc88f-rimg-w1200-h628-dc3878c8-gmir?v=1797957432"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
+      "lien_verifie": "https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/dire-au-revoir-a-2026-en-musique",
+      "_tags_retires": [
+        "pop"
+      ],
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Mélissa Ferrand (Relectrice)",
+        "le": "2026-12-21T07:17:48.098Z"
+      }
     }
   ],
+  "tags": [
+    [],
+    [
+      "highclubnice"
+    ],
+    [],
+    []
+  ],
+  "collabs": [
+    "highclubnice"
+  ],
   "heure_utc": 19,
-  "photo": null,
-  "mise": "bas",
+  "photo": "vraies/foule-13",
+  "ia": false,
+  "mise": "affiche",
   "choix": {
     "creneau": "16",
-    "rubrique-reel": "Astuce"
+    "seuil-qualite": 0.65,
+    "titre-bonplan": "1daiz3p",
+    "suivre": "tgkzd2",
+    "intro-petits-prix": "ehrl9o",
+    "fin-petits-prix": "1cprfgr",
+    "site": "v0kxs6",
+    "hashtags-local": [
+      "#cotedazurnightlife",
+      "#vieuxnice"
+    ],
+    "hashtags-general": [
+      "#nightlife",
+      "#technomusic"
+    ]
   },
-  "features": [],
-  "nb_images": 0,
-  "story_video": "reel-2026-12-23.mp4",
+  "features": [
+    "genre:techno",
+    "source:web",
+    "lieu:high-club",
+    "ville:nice",
+    "prix:gratuit",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:source-auto",
+    "lieu:sport-n-beer-bar-restaurant-nice",
+    "ville:nice",
+    "prix:gratuit",
+    "horaire:jour",
+    "genre:commercial",
+    "source:web",
+    "lieu:jardin-bonaparte",
+    "ville:saint-raphael",
+    "prix:gratuit",
+    "horaire:jour"
+  ],
+  "nb_images": 5,
+  "story": "story.jpg",
   "a_tester": [],
   "comite": {
-    "decision": "en_attente",
-    "motif": "candidat : le comité examine tous les posts préparés puis choisit"
-  }
+    "decision": "valide",
+    "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et gratuité reprennent les champs des trois soirées, le style techno et l'ambiance club ont été retirés, et la ligne de tag-bait n'y figure plus. La rédaction en chef a validé. Les relectures encore en source_illisible et l'absence de visuel ne sont pas des motifs de refus bloquants ici, mais ils doivent être traités avant publication.",
+    "votes": {
+      "publier": 0,
+      "corriger": 1,
+      "refuser": 7
+    },
+    "le": "2026-12-23T13:38:08.683Z",
+    "choix": [
+      {
+        "id": "libre",
+        "titre": "Afrochella Mountain à Isola 2000",
+        "decision": "refuse",
+        "voix": -0.583
+      },
+      {
+        "id": "choix2",
+        "titre": "Sortir pour 10 € max",
+        "decision": "valide",
+        "voix": -0.813
+      },
+      {
+        "id": "choix3",
+        "titre": "Ça tape fort du 25 décembre au 10 janvier",
+        "decision": "refuse",
+        "voix": -0.625
+      }
+    ]
+  },
+  "corrections_appliquees": [
+    "Aligner styles_sur_la_fiche et styles_confirmes_par_la_source sur la description du High Club (house et techno y figurent) avant toute republication, pour que la fiche interne ne contredise pas la légende.",
+    "Ne pas reprendre la description tronquée du Sport'N Beer (« 45… ») comme source d'adresse : vérifier l'adresse complète avant publication.",
+    "Finir les relectures des trois soirées pour que le statut passe de source_illisible à relu, même si cela ne bloque pas cette version.",
+    "Envisager de retirer « Tag la personne qui dit toujours que c'est trop cher » : la ligne fait du tag-bait et ne sert pas la voix de Teufy, même si elle ne porte aucun fait faux.",
+    "Retirer « musique house et techno » de la légende du High Club, ou ne garder que « entrée gratuite jusqu'au petit matin » tant que styles_sur_la_fiche reste vide et styles_confirmes_par_la_source à false.",
+    "Finir les relectures des trois soirées (date, heure, lieu, prix, styles, artistes) pour sortir du statut source_illisible avant republication.",
+    "Vérifier l'adresse complète du Sport'N Beer, la description de la fiche étant tronquée (« 45… »).",
+    "Vérifier que le High Club n'est pas déjà apparu dans un post petits-prix des 17 ou 21 décembre, pour respecter la règle des 10 jours."
+  ],
+  "prepare_le": "2026-12-23T13:44:22.317Z"
 }
