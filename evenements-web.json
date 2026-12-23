@@ -7,6 +7,175 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Nouvel An Cannes 2027",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhP7ETUtNwM/",
+      "image": "",
+      "price": 30,
+      "tags": [
+        "techno",
+        "trance",
+        "hard bounce",
+        "uk"
+      ],
+      "description": "Le 31 décembre, la Gare Maritime de Cannes se transforme en temple du son avec Platurne aux platines. Au programme : techno, trance, UK bass et hard bounce pour danser jusqu’au petit matin. Les places Early sont déjà sold‑out, les Regular à 30 € sont très limitées. L’accès est interdit aux mineurs, alors viens entre potes et démarre 2027 en mode rave. Réserve ta place via le lien en bio avant qu’il n’y ait plus de places.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "buzz": 0.8,
+      "buzz_raison": "Headliner Platurne, soirée NYE très attendue, places limitées.",
+      "accroche": "Platurne fait vibrer le port de Cannes du 31 déc. au son techno, trance et hard bounce, réserve vite ta place !",
+      "instagram": [
+        "garecroisette"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "Les Pépites du Midem – soirée 19 jan 2027",
+      "start": "2027-01-19T17:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhP65VWkRWQ/",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/972472539_18039648683854803_5991962509531007409_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kaj7-9fLmh0Q7kNvwH2PmQS&_nc_oc=AdrnT2hUy-MfTb4XI72xC90ORQeFmKqb3OPgFxwlHH5Oj99JlRoMZMWVBzdGKbPl4tg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dF0e_aIpq770iHJm15nTgA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVnZAfDlHle3J3ZzpZYxaJrAGojlxMejLxuFd5k4mZZJA&oe=6B315492",
+      "price": 0,
+      "tags": [
+        "electronic",
+        "techno",
+        "house"
+      ],
+      "description": "Gare Croisette accueille la première édition des Pépites du Midem du 19 au 21 janvier. Quatre nouveaux noms – Aymce Lcf, callmejeudi, ozzycafard et seanzeudog – proposent des sets électroniques mêlant techno, house et sons avant‑gardistes. L’accès est libre dès 18 h, idéal pour tester les futurs talents du festival. Pas de billetterie, juste l’envie de danser et de découvrir les sons de demain dans un cadre portuaire unique.",
+      "public_cible": 0.7,
+      "confiance": 0.8,
+      "buzz": 0.5,
+      "buzz_raison": "Première édition locale, accès libre.",
+      "accroche": "Découvre les artistes émergents du Midem au port de Cannes du 19 au 21 jan.",
+      "instagram": [
+        "garecroisette",
+        "aymce.lcf"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "New Year’s Eve at DIVA",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "DIVA, Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
+      "image": "",
+      "price": 0,
+      "tags": [
+        "dance",
+        "house"
+      ],
+      "description": "Le 31 décembre, le restaurant DIVA ouvre ses portes pour un réveillon mêlant gastronomie et dance floor. Après un dîner raffiné, le DJ prend le relais pour enflammer la piste jusqu’à minuit et au-delà. Ambiance cosy, cocktails créatifs et son house/dance pour bien commencer 2027. L’entrée est libre, mais l’ambiance est plus lounge que club, idéale pour les groupes qui veulent combiner repas et soirée.",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Dîner, DJ set et cocktails pour fêter le passage à 2027 à DIVA.",
+      "instagram": [
+        "diva__restaurant"
+      ],
+      "buzz": 0.4,
+      "buzz_raison": "Soirée mix dîner‑DJ, moins orientée club.",
+      "offres": [],
+      "sources_sites": [
+        "instagram.com",
+        "Instagram"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "X-Mas Party By Nightcore",
+      "start": "2026-12-26T20:00:00.000Z",
+      "venue": "L'Antre Bar Electro Bar à Cocktails",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
+      "price": 11,
+      "tags": [
+        "Hard Bounce",
+        "Hard Groove",
+        "Hard Techno",
+        "hard bounce",
+        "hard groove",
+        "hard techno",
+        "techno",
+        "Techno",
+        "Xmas",
+        "Hard",
+        "hardstyle",
+        "Electronic",
+        "hardgroove",
+        "hardbounce",
+        "bouncy",
+        "hardtechno",
+        "Hardgroove",
+        "Hardbounce",
+        "Bouncy",
+        "Hardtechno"
+      ],
+      "description": "Le 26 décembre, L'antre à Nice ouvre ses portes pour une nuit techno de 21h à 02h30. Le line‑up est annoncé en story, avec des stands sur place pour se rafraîchir. La billetterie se trouve dans la bio du compte Instagram, alors réserve vite. Ambiance underground, son lourd et dancefloor plein, parfait pour les 18‑30 ans qui veulent finir l'année en mode électro. Dress code libre, entrée à partir de 0 €, vérifie la billetterie avant de venir.",
+      "public_cible": 0.95,
+      "confiance": 0.95,
+      "buzz": 0.65,
+      "buzz_raison": "Soirée underground alternative du week-end de Noël dans le Vieux-Nice.",
+      "accroche": "Session hard groove et hard techno dans le Vieux-Nice avec le collectif Nightcore.",
+      "instagram": [
+        "lantretechno",
+        "nightcoremusic",
+        "nightcore_musicoff"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
+          "prix": 11
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Shotgun.live",
+        "Shotgun",
+        "instagram.com",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/PHOTO-2026-12-01-19-41-27_gykdw3.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1000049117_qswcsd.jpg",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o-dNrxspykAQ7kNvwGsI5fO&_nc_oc=AdoFg0SbWvpPO68JGvBWYIlgCoBNrT_KB8-M2Hctr9Q1VMgyO_H9Zld43pex2eFmFmU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=f8wbFh3HoiGriSmiKzjPwA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXfiDh3pBgpM64K6NBIjuyYtcUX5uABFJMOVzmrC9pQJg&oe=6B2444C6",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QNg2io-xt_gQ7kNvwG5Praf&_nc_oc=Adq18D5XrDxNbO2MyYVU1ZlfnRSGz-q3jMtreMbMz0Rd9mYf2_zYqXnH_eibd3kh5-Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qbKXsFfS8FZZXRHv1LDmMg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVoWyoCKaecqD5bJHBQKI8AEfpEsTJKim6HAxSVVvRmaA&oe=6B24ED86",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TcYQSEok18_MhpDAVJjXAg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUBtu6t1ehXq-k3lUf_l-LHZDClsOEZKmLM4BlzsZeyJQ&oe=6B2F4639",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1IzXgiGRvrzV9aoqIiMPMg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWZLGwzuzzacbp63NwYtba8JjrEpVRF2MlBGc1fItxqYw&oe=6B2F4639",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK8JgZmP2NsQ7kNvwEQYSBq&_nc_oc=Adpkc59kp9bYUTDXGrClXao97ELui4oE-pMycH5kXwjIUYvHEIfNCjRWGQCtG1xyzGk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=13acM5IcwUr3jE1rD-jpUw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVdH0WTGpetCevsCRsQ-6tkcbR-On6QSvRrUW9b-wlJzQ&oe=6B302739",
+        "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/970393317_17920201434659506_6726410940871698570_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wEYJ2niGPgsQ7kNvwEHV72X&_nc_oc=AdoL7SY4jCbmmvZ4N6svA4hJd9vlmOECIpfyqlmBmrabiPPi6gdvAeL4Ylak_s-kB9k&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5wND7BGjTcNAYxtJvvUCbQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVEzTPnjSch7o9Ry3HNW1rMRPlayS1yER_UblYOvD5EQg&oe=6B3163A4"
+      ],
+      "styles_web": true,
+      "via_veille": true,
+      "url_verifiee": "https://shotgun.live/events/x-mas-party-by-nightcore",
+      "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/",
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events",
+        "https://shotgun.live/events/x-mas-party-by-nightcore"
+      ],
+      "age_min": 18
+    },
+    {
+      "source": "web",
       "source_site": "Shotgun",
       "name": "Caribbean Royal 2027",
       "start": "2026-12-31T19:00:00.000Z",
@@ -275,56 +444,6 @@
     },
     {
       "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Mardi Comme DI-Sco",
-      "start": "2026-12-22T22:00:00.000Z",
-      "venue": "Podium Bistrot Festif",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/venues/nice-guide",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/image_bimdrt.jpg",
-      "price": 0,
-      "tags": [
-        "Disco",
-        "Variété Française",
-        "Club",
-        "disco",
-        "variété française",
-        "clubbing"
-      ],
-      "description": "Viens fêter le mardi soir au Podium Bistrot Festif dans le Vieux-Nice avec les DJs résidents aux platines. Au programme, une sélection 100 % festive entre disco intemporel et variété française culte pour chanter à tue-tête. L'ambiance est décontractée et le dancefloor ouvre dès 23h00 en entrée libre. Pense à soigner ta tenue pour passer la porte sans encombre.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.6,
-      "buzz_raison": "Entrée gratuite et spot festif branché au cœur de Nice.",
-      "accroche": "Le spot idéal pour chanter sur des classiques disco et faire la fête sans prise de tête.",
-      "instagram": [
-        "niceguide_",
-        "podium_nice",
-        "niceguide"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/venues/nice-guide",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/production/artworks/image_bimdrt.jpg"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/venues/nice-guide",
-      "lien_verifie": "https://shotgun.live/fr/venues/nice-guide"
-    },
-    {
-      "source": "web",
       "source_site": "Shotgun",
       "name": "Kaaris · Live Showcase Exclusif",
       "start": "2026-12-26T22:30:00.000Z",
@@ -438,85 +557,6 @@
       "offres_verifiees": [
         "https://shotgun.live/fr/events/merry-switch-mas-devine-la-line-up-pour-gagner-ta-place"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "shotgun.live",
-      "name": "X-Mas Party By Nightcore",
-      "start": "2026-12-26T20:00:00.000Z",
-      "venue": "L'Antre Bar Electro Bar à Cocktails",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,ar_16:9,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-      "price": 11,
-      "tags": [
-        "Hard Bounce",
-        "Hard Groove",
-        "Hard Techno",
-        "hard bounce",
-        "hard groove",
-        "hard techno",
-        "techno",
-        "Techno",
-        "Xmas",
-        "Hard",
-        "hardstyle",
-        "Electronic",
-        "hardgroove",
-        "hardbounce",
-        "bouncy",
-        "hardtechno",
-        "Hardgroove",
-        "Hardbounce",
-        "Bouncy",
-        "Hardtechno"
-      ],
-      "description": "Le 26 décembre, L'antre à Nice ouvre ses portes pour une nuit techno de 21h à 02h30. Le line‑up est annoncé en story, avec des stands sur place pour se rafraîchir. La billetterie se trouve dans la bio du compte Instagram, alors réserve vite. Ambiance underground, son lourd et dancefloor plein, parfait pour les 18‑30 ans qui veulent finir l'année en mode électro. Dress code libre, entrée à partir de 0 €, vérifie la billetterie avant de venir.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.65,
-      "buzz_raison": "Soirée underground alternative du week-end de Noël dans le Vieux-Nice.",
-      "accroche": "Session hard groove et hard techno dans le Vieux-Nice avec le collectif Nightcore.",
-      "instagram": [
-        "lantretechno",
-        "nightcoremusic",
-        "nightcore_music"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/x-mas-party-by-nightcore",
-          "prix": 11
-        }
-      ],
-      "sources_sites": [
-        "shotgun.live",
-        "Shotgun.live",
-        "Shotgun",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/PHOTO-2026-12-01-19-41-27_gykdw3.jpg",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1000049117_qswcsd.jpg",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/1000049117_qswcsd.jpg",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o-dNrxspykAQ7kNvwGsI5fO&_nc_oc=AdoFg0SbWvpPO68JGvBWYIlgCoBNrT_KB8-M2Hctr9Q1VMgyO_H9Zld43pex2eFmFmU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=f8wbFh3HoiGriSmiKzjPwA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXfiDh3pBgpM64K6NBIjuyYtcUX5uABFJMOVzmrC9pQJg&oe=6B2444C6",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958132239_17918289744659506_2218065383411206263_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QNg2io-xt_gQ7kNvwG5Praf&_nc_oc=Adq18D5XrDxNbO2MyYVU1ZlfnRSGz-q3jMtreMbMz0Rd9mYf2_zYqXnH_eibd3kh5-Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qbKXsFfS8FZZXRHv1LDmMg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVoWyoCKaecqD5bJHBQKI8AEfpEsTJKim6HAxSVVvRmaA&oe=6B24ED86",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TcYQSEok18_MhpDAVJjXAg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUBtu6t1ehXq-k3lUf_l-LHZDClsOEZKmLM4BlzsZeyJQ&oe=6B2F4639",
-        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1IzXgiGRvrzV9aoqIiMPMg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWZLGwzuzzacbp63NwYtba8JjrEpVRF2MlBGc1fItxqYw&oe=6B2F4639",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK8JgZmP2NsQ7kNvwEQYSBq&_nc_oc=Adpkc59kp9bYUTDXGrClXao97ELui4oE-pMycH5kXwjIUYvHEIfNCjRWGQCtG1xyzGk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=13acM5IcwUr3jE1rD-jpUw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVdH0WTGpetCevsCRsQ-6tkcbR-On6QSvRrUW9b-wlJzQ&oe=6B302739"
-      ],
-      "styles_web": true,
-      "via_veille": true,
-      "url_verifiee": "https://shotgun.live/events/x-mas-party-by-nightcore",
-      "lien_verifie": "https://www.instagram.com/reel/DgsodC2R8oA/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events",
-        "https://shotgun.live/events/x-mas-party-by-nightcore"
-      ],
-      "age_min": 18
     },
     {
       "source": "web",
@@ -9103,27 +9143,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "New Year’s Eve at DIVA",
-      "start": "2026-12-31T19:00:00.000Z",
-      "venue": "DIVA, Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
-      "image": "",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Dîner, DJ set et cocktails pour fêter le passage à 2027 à DIVA.",
-      "instagram": [
-        "diva__restaurant"
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée artistique – gis.l.art",
       "start": "2027-01-05T17:30:00.000Z",
       "venue": "Foam Pin Nice",
@@ -9172,5 +9191,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-23T02:14:58.404Z"
+  "maj_instagram": "2026-12-23T07:17:24.108Z"
 }
