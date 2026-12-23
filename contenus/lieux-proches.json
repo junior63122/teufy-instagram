@@ -13731,5 +13731,200 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.65725,7.18521": {
+  "le": "2026-12-23T10:26:57.177Z",
+  "parkings": [
+   {
+    "nom": "Parking P3",
+    "type": "surface",
+    "payant": null,
+    "m": 369
+   },
+   {
+    "nom": "P7",
+    "type": "surface",
+    "payant": true,
+    "m": 479
+   }
+  ],
+  "transports": [
+   {
+    "nom": "RN 98",
+    "type": "bus",
+    "m": 94,
+    "lignes": ""
+   },
+   {
+    "nom": "RN7 Les Mouettes",
+    "type": "bus",
+    "m": 343,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "VéloBleu 208",
+   "m": 127
+  },
+  "taxi": {
+   "nom": "",
+   "m": 394
+  }
+ },
+ "43.63603,7.13383": {
+  "le": "2026-12-23T10:26:59.226Z",
+  "parkings": [
+   {
+    "nom": "La Fighière",
+    "type": "surface",
+    "payant": false,
+    "m": 512
+   },
+   {
+    "nom": "Parking de la Poste",
+    "type": "surface",
+    "payant": false,
+    "m": 669
+   },
+   {
+    "nom": "Marina 7",
+    "type": "surface",
+    "payant": false,
+    "m": 803
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Loubet Marina",
+    "type": "bus",
+    "m": 37,
+    "lignes": ""
+   },
+   {
+    "nom": "Les Baumettes",
+    "type": "bus",
+    "m": 253,
+    "lignes": ""
+   },
+   {
+    "nom": "Villeneuve-Loubet",
+    "type": "train",
+    "m": 756,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
+ },
+ "43.69752,7.27688": {
+  "le": "2026-12-23T10:27:01.006Z",
+  "parkings": [
+   {
+    "nom": "Palais de Justice",
+    "type": "underground",
+    "payant": true,
+    "m": 252
+   },
+   {
+    "nom": "Parking Corvésy",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 391
+   },
+   {
+    "nom": "Promenade des Arts",
+    "type": "underground",
+    "payant": true,
+    "m": 397
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "tram",
+    "m": 105,
+    "lignes": ""
+   },
+   {
+    "nom": "Cathédrale - Vieille Ville",
+    "type": "bus",
+    "m": 108,
+    "lignes": "33;33S;98"
+   },
+   {
+    "nom": "Lycée Masséna",
+    "type": "bus",
+    "m": 218,
+    "lignes": "8+;12+;57"
+   },
+   {
+    "nom": "Opéra - Vieille Ville",
+    "type": "tram",
+    "m": 316,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "Scoty",
+   "m": 75
+  },
+  "taxi": null
+ },
+ "43.69396,7.25606": {
+  "le": "2026-12-23T10:27:02.786Z",
+  "parkings": [
+   {
+    "nom": "Parking Palais Massena",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 328
+   },
+   {
+    "nom": "Meyerbeer",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 399
+   },
+   {
+    "nom": "Parc autos Palmeira",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 492
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Gambetta / Promenade",
+    "type": "bus",
+    "m": 61,
+    "lignes": "12;23;32;Exp3;N100;230"
+   },
+   {
+    "nom": "École des Baumettes",
+    "type": "bus",
+    "m": 175,
+    "lignes": "8+"
+   },
+   {
+    "nom": "Alsace Lorraine",
+    "type": "tram",
+    "m": 424,
+    "lignes": ""
+   },
+   {
+    "nom": "Centre Universitaire Méditerranéen",
+    "type": "tram",
+    "m": 536,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 37
+  },
+  "taxi": {
+   "nom": "",
+   "m": 218
+  }
  }
 }

@@ -1566,6 +1566,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1573,6 +1578,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -3044,10 +3050,39 @@
    },
    "lat": 43.6567783,
    "lng": 7.1817218,
-   "soirees": [],
-   "stylesSoirees": [],
-   "prochaines": [],
-   "soirs": [],
+   "soirees": [
+    "soiree-caliente-bachata-et-zouk-2026-12-23",
+    "afro-love-kizomba-4-ans-du-monkeys-2026-12-28"
+   ],
+   "stylesSoirees": [
+    "shatta",
+    "latino",
+    "afro"
+   ],
+   "prochaines": [
+    {
+     "id": "soiree-caliente-bachata-et-zouk-2026-12-23",
+     "nom": "Soirée Caliente Bachata & Zouk"
+    },
+    {
+     "id": "afro-love-kizomba-4-ans-du-monkeys-2026-12-28",
+     "nom": "Afro Love Kizomba - 4 ans du Monkeys"
+    }
+   ],
+   "soirs": [
+    [
+     "2026-12-23",
+     "01:00",
+     "soiree-caliente-bachata-et-zouk-2026-12-23",
+     "Soirée Caliente Bachata & Zouk"
+    ],
+    [
+     "2026-12-28",
+     "01:00",
+     "afro-love-kizomba-4-ans-du-monkeys-2026-12-28",
+     "Afro Love Kizomba - 4 ans du Monkeys"
+    ]
+   ],
    "instagram_non_verifie": "monkeys_slv",
    "details": {
     "horaires": "lun–dim 17h–2h30",
@@ -3577,6 +3612,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -3584,6 +3624,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -4179,6 +4220,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -4186,6 +4232,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -4744,6 +4791,11 @@
      "nom": "Jimmy’z",
      "ville": "Monaco",
      "slug": "jimmy-z-monaco"
+    },
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
     }
    ],
    "noms": [
@@ -4751,6 +4803,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -5657,6 +5710,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -5664,6 +5722,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-caliente-bachata-et-zouk-2026-12-23@teufy
+DTSTAMP:20261223T102801Z
+DTSTART:20261224T000000Z
+DTEND:20261224T050000Z
+SUMMARY:Soirée Caliente Bachata & Zouk
+LOCATION:Monkeys\, 290 quai la Pérouse Saint-Laurent-du-Var
+DESCRIPTION:Infos : https://www.facebook.com/events/809564431954143/\nVia T
+ eufy @teufy_official
+URL:https://www.facebook.com/events/809564431954143/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée Caliente Bachata & Zouk
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée Caliente Bachata & Zouk
+END:VALARM
+END:VEVENT
+END:VCALENDAR

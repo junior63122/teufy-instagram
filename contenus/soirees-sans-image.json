@@ -1,6 +1,6 @@
 {
- "le": "2026-12-23T09:17:54.207Z",
- "total": 132,
+ "le": "2026-12-23T10:17:27.593Z",
+ "total": 141,
  "sans_image": [
   {
    "id": "les-mercredis-twist-a-podium-23-decembre-2026-12-23",
@@ -10,6 +10,24 @@
    "ville": "Nice",
    "instagram": "",
    "url": "https://shotgun.live/fr/venues/podium-nice"
+  },
+  {
+   "id": "soiree-caliente-bachata-et-zouk-2026-12-23",
+   "nom": "Soirée Caliente Bachata & Zouk",
+   "jour": "2026-12-23",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/809564431954143/"
+  },
+  {
+   "id": "soiree-latino-avec-fito-et-latin-xperience-2026-12-24",
+   "nom": "Soirée Latino avec Fito & Latin Xperience",
+   "jour": "2026-12-24",
+   "lieu": "Corsic'Havana",
+   "ville": "Villeneuve-Loubet",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1881880546282451/"
   },
   {
    "id": "after-christmas-party-barracuda-cannes-2026-12-26",
@@ -30,15 +48,6 @@
    "url": "https://www.instagram.com/p/DhLeG_PlChm/"
   },
   {
-   "id": "astaa-2026-12-26",
-   "nom": "Astaa",
-   "jour": "2026-12-26",
-   "lieu": "Les Incompris",
-   "ville": "Menton",
-   "instagram": "",
-   "url": "https://www.lesincompris.com/event/astaa-58/"
-  },
-  {
    "id": "arrava-winter-opening-2026-12-27",
    "nom": "Arrava Winter Opening",
    "jour": "2026-12-27",
@@ -48,13 +57,22 @@
    "url": "https://shotgun.live/fr/events/arrava-winter-opening"
   },
   {
+   "id": "afro-love-kizomba-4-ans-du-monkeys-2026-12-28",
+   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "jour": "2026-12-28",
+   "lieu": "Monkeys",
+   "ville": "Saint-Laurent-du-Var",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/1157920890251618/"
+  },
+  {
    "id": "music-live-by-kev-o-2026-12-29",
    "nom": "Music Live By Kev’O",
    "jour": "2026-12-29",
    "lieu": "Les Incompris",
    "ville": "Menton",
    "instagram": "",
-   "url": "https://www.lesincompris.com/event/music-live-by-kevo-17/"
+   "url": "http://www.lesincompris.com/event/music-live-by-kevo-17/"
   },
   {
    "id": "al-vince-a-perlone-2026-12-30",
@@ -126,7 +144,7 @@
    "lieu": "Les Incompris",
    "ville": "Menton",
    "instagram": "",
-   "url": "https://www.lesincompris.com/event/happy-new-year/"
+   "url": "http://www.lesincompris.com/event/happy-new-year/"
   },
   {
    "id": "la-mescla-2027-le-31-en-lieu-secret-2026-12-31",
@@ -163,6 +181,15 @@
    "ville": "Toulon",
    "instagram": "",
    "url": ""
+  },
+  {
+   "id": "showcase-le-crime-au-high-club-nice-2027-01-02",
+   "nom": "Showcase LE CRIME au High Club Nice",
+   "jour": "2027-01-02",
+   "lieu": "45 Promenade des Anglais 06200 Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://beehiveevents.app/fr/evenements/nice"
   },
   {
    "id": "rfm-party-80-les-20-ans-2027-01-07",
@@ -244,6 +271,15 @@
    "ville": "Nice",
    "instagram": "highclubnice",
    "url": "https://www.highclub.fr/events/whats-up-nice/"
+  },
+  {
+   "id": "soiree-100-salsa-guest-jacopo-et-linda-2027-01-22",
+   "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+   "jour": "2027-01-22",
+   "lieu": "Salsa Nice",
+   "ville": "Nice",
+   "instagram": "",
+   "url": "https://www.facebook.com/events/4744085652535800/"
   },
   {
    "id": "electric-pyramid-2027-01-23",

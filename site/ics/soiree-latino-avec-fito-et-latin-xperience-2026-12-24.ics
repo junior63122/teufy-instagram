@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-latino-avec-fito-et-latin-xperience-2026-12-24@teufy
+DTSTAMP:20261223T102801Z
+DTSTART:20261225T000000Z
+DTEND:20261225T050000Z
+SUMMARY:Soirée Latino avec Fito & Latin Xperience
+LOCATION:Corsic'Havana\, avenue de l'Église Saint-Christophe Villeneuve-Lo
+ ubet
+DESCRIPTION:Infos : https://www.facebook.com/events/1881880546282451/\nVia 
+ Teufy @teufy_official
+URL:https://www.facebook.com/events/1881880546282451/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Demain : Soirée Latino avec Fito & Latin Xperience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Dans 2 h : Soirée Latino avec Fito & Latin Xperience
+END:VALARM
+END:VEVENT
+END:VCALENDAR
