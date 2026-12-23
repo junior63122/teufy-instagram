@@ -515,7 +515,7 @@
             "Badge « Partenaire » sur ta fiche",
             "Ton logo dans la vitrine des partenaires du site"
           ],
-          "paiement": "https://buy.stripe.com/fZuaEXcuG42TfeZb9b4c801"
+          "paiement": "https://buy.stripe.com/4gM28reCO42T5Ep2CF4c805"
         },
         {
           "cle": "premium",
@@ -532,7 +532,7 @@
             "Un bilan chiffré chaque mois : portée, likes et enregistrements de tes contenus",
             "Tout ce qu'inclut Visibilité"
           ],
-          "paiement": "https://buy.stripe.com/5kQeVd66i8j9aYJ7WZ4c802"
+          "paiement": "https://buy.stripe.com/8x2fZh8eqarheaVcdf4c806"
         },
         {
           "cle": "post",
@@ -544,7 +544,7 @@
             "Publié sur @teufy_official",
             "Ton compte identifié"
           ],
-          "paiement": "https://buy.stripe.com/4gM14nbqCgPFaYJ7WZ4c803"
+          "paiement": "https://buy.stripe.com/9B66oHfGS56X8QB7WZ4c807"
         },
         {
           "cle": "story",
@@ -556,7 +556,7 @@
             "Lien vers ta billetterie",
             "Publiée le jour que tu choisis"
           ],
-          "paiement": "https://buy.stripe.com/8x200j3YadDtc2Ngtv4c804"
+          "paiement": "https://buy.stripe.com/8x25kD2U62YP5Epeln4c808"
         }
       ],
       "tva": 20,
@@ -566,7 +566,7 @@
         "Tes contenus sont publiés, et tu reçois ton bilan"
       ],
       "portail": "https://billing.stripe.com/p/login/aFa3cvdyKdDt1o93GJ4c800",
-      "_stripe": "Produits Stripe créés le 11/11/2026 (metadata teufy_formule) : prix HT, TVA calculée par Stripe Tax (ajoutée automatiquement dès qu'une immatriculation TVA est enregistrée dans Stripe). portail = page où le partenaire gère son abonnement (résiliation en fin de mois, factures)."
+      "_stripe": "Produits Stripe créés le 11/11/2026 (metadata teufy_formule) : prix HT, TVA calculée par Stripe Tax (ajoutée automatiquement dès qu'une immatriculation TVA est enregistrée dans Stripe). portail = page où le partenaire gère son abonnement (résiliation en fin de mois, factures). Liens de paiement refaits le 23/12/2026 (créés dans le tableau de bord Stripe) : acceptation obligatoire des conditions (CGV teufyparty.com/cgv/, confidentialité /confidentialite/), nom d'entreprise facultatif, numéro de TVA facultatif ; anciens liens c801 à c804 à désactiver une fois le site reconstruit."
     },
     "avantages": [
       {
