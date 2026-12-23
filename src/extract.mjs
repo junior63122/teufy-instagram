@@ -171,8 +171,13 @@ export function disponibiliteOf(o) {
   if (d.some((x) => /^(preorder|presale)$/.test(x))) return 'bientot';
   return d.every((x) => x === 'soldout') ? 'complet' : '';
 }
+// Contrôle terrain du 24/12/2026 (F-04, Xmas After Christmas sur Bizouk : seule offre « Repas » à 20,99 €) : une offre de repas,
+// de parking ou de vestiaire n'est pas une entrée ; si la page ne vend que cela, le prix d'entrée reste inconnu.
+const PAS_ENTREE = /\brepas\b|d[iî]ner|\bmenu|restauration|couscous|buffet|parking|vestiaire|navette/i;
+const offreEntree = (x) => !PAS_ENTREE.test(String(x?.name || '')) || /entr[ée]e|soir[ée]e|\+|inclus|compris/i.test(String(x?.name || ''));
 function priceOf(o) {
-  const offers = offresLd(o);
+  const tout = offresLd(o), offers = tout.filter(offreEntree);
+  if (tout.length && !offers.length) return null;
   const avecPrix = offers.map((x) => ({ p: num(x.lowPrice ?? x.price), d: dispo(x) })).filter((x) => x.p != null && x.p >= 0);
   if (avecPrix.length) {
     const enVente = avecPrix.filter((x) => x.d !== 'soldout');
