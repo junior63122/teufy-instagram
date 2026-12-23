@@ -1,306 +1,38 @@
 {
   "id": "libre",
-  "type": "bonplan",
-  "variante": "petits-prix",
-  "date": "2026-12-22",
-  "images": [
-    "carrousel-00.jpg",
-    "carrousel-01.jpg",
-    "carrousel-02.jpg",
-    "carrousel-03.jpg",
-    "carrousel-04.jpg"
-  ],
-  "legende": "Qui a dit que sortir sur la Côte coûtait une fortune ? Petits prix et entrées gratuites\n\n→ Jeu 31 · New Year's Eve : Le Grand Réveillon · O'Sullivans Mandelieu · 17h00 · gratuit\nConcert live, DJ set et entrée gratuite face a la plage du Chateau. @osullivans_mandelieu\n→ Jeu 31 · Grande Soirée du Nouvel An 2027 à Fréjus · Place Jean Camille Formigé, Fréjus · 18h00 · gratuit\n→ Jeu 31 · Elva Touch · New Year's Eve Cannes · ELVA Club – Lounge, Cannes · 23h00 · gratuit\nCélébration festive du réveillon. @elvacannes\n\nPartagez à votre pote toujours fauché.\n\nEnvoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #soireecotedazur #cotedazur #clubbing #nightclub",
-  "titre": "Les soirées à 10 € max",
-  "soirees": [
+  "type": "reel",
+  "variante": "flash",
+  "date": "2026-12-23",
+  "video": "reel-2026-12-23.mp4",
+  "couverture": "reel-2026-12-23-couverture.jpg",
+  "legende": "L'afrobeat et le shatta débarquent en haut des pistes\n\nAfrochella Mountain Edition 2027 s’installe à Isola 2000 avec navettes directes au départ de Nice et formules packagées.\n\nFini d'attendre l'été pour danser dehors : cette fois, c’est grosse ambiance sur la neige à 2 000 mètres d'altitude.\n\nT'es plutôt team ski le matin ou direct devant le DJ set ?\n\nEnvoie-le au pote qui dit toujours « on verra ».\n\n#TeufyParty #NiceSorties #Isola2000 #Afrochella #CoteDAzur",
+  "titre": "Afrochella Mountain à Isola 2000",
+  "concept": "afrochella-mountain-isola-2027",
+  "duree": 23.2,
+  "rubrique": "Actu nuit",
+  "source": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+  "actus": [
     {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "New Year's Eve : Le Grand Réveillon",
-      "start": "2026-12-31T16:00:00.000Z",
-      "venue": "O'Sullivans Mandelieu",
-      "city": "Mandelieu-la-Napoule",
-      "address": "",
-      "url": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
-      "image": "evenements/auto/bbb25785529a.jpg",
-      "price": 0,
-      "tags": [
-        "Pop rock",
-        "Hits",
-        "Club",
-        "Open-format",
-        "house",
-        "electro",
-        "pop",
-        "Live Music",
-        "DJ Set",
-        "Party",
-        "DJ"
-      ],
-      "description": "Le 31 décembre, O’Sullivans Mandelieu (en face de la plage du Château) transforme la nuit du Nouvel An en méga soirée. De 19h30 à 22h30, un live rock‑pop booste l’apéro, suivi d’un DJ set de 22h30 à 2 h avec les meilleurs hits dancefloor.",
-      "public_cible": 0.9,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Acces soiree clubbing gratuit pour le Nouvel An face a la mer.",
-      "accroche": "Concert live, DJ set clubbing et entrée gratuite face a la plage du Chateau.",
-      "instagram": [
-        "osullivans_mandelieu"
-      ],
-      "via_veille": true,
-      "url_verifiee": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
-      "lien_verifie": "https://www.instagram.com/p/Dg5ojQNDdyB/",
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Instagram",
-        "instagram.com"
-      ],
-      "images_autres": [
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952518860_18364011259264327_3186358351793745677_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FlW_eqrfoyIQ7kNvwFS7YhE&_nc_oc=AdrnDUJeHZul0HhsM6zQMG7Whk0P9ZcNEuSaQcYGixzz1rLm3RTZwwWHcBToN4P1uoE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=iYbNBWCRewlmX8eLEcadOg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU68a-ZZxQO5q9Obr34V4G80BDml9i7_6iIwR3mnYEspA&oe=6B242082",
-        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/952518860_18364011259264327_3186358351793745677_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=FlW_eqrfoyIQ7kNvwGmqTds&_nc_oc=Adpl2iz6lM3F1dCJmouUcmmjjkjX2rDs16u_1xhlsciAve4gNvIOM0uVDvw-nfVKSMs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=aY63Aus9BOrDLillAuNHdw&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQUhzNyiQNwf8DUGfY0-J1tduNx9tFNYpoE_mUZgkuNIdw&oe=6B2458C2"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sullivans"
-      ],
-      "_prix_cites": [
-        55
-      ],
-      "_titre_source": "New Year's Eve : Le Grand Réveillon @ O'Sullivans Mandelieu",
-      "_tags_retires": [
-        "techno"
-      ],
-      "contact_lieu": {
-        "instagram": "osullivans_mandelieu"
-      },
-      "_relecture": {
-        "statut": "source_illisible",
-        "par": "Yanis Boudjema (Relecteur)",
-        "le": "2026-12-21T07:17:48.098Z"
-      },
-      "enrichi": true
-    },
-    {
-      "source": "web",
-      "source_site": "esterel-cotedazur.com",
-      "name": "Grande Soirée du Nouvel An 2027 à Fréjus",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "Place Jean Camille Formigé",
-      "city": "Fréjus",
-      "address": "",
-      "url": "",
-      "image": "evenements/auto/9251a1c0d322.jpg",
-      "price": 0,
-      "tags": [
-        "électro",
-        "dance",
-        "généraliste",
-        "Electro",
-        "Clubbing",
-        "Hits dance",
-        "Généraliste"
-      ],
-      "description": "Fréjus fête le passage en 2027 avec un grand réveillon festif en plein air sur la place Formigé. Le programme annonce des DJ sets, des danseurs, des échassiers et des robots LED futuristes ainsi que des effets pyrotechniques. L'événement est en accès libre et gratuit de 18h à 2h du matin. Des bars et stands de restauration sont installés sur place pour célébrer les douze coups de minuit.",
-      "public_cible": 0.75,
-      "confiance": 0.9,
-      "buzz": 0.7,
-      "buzz_raison": "Rassemblement gratuit du réveillon en plein air avec show visuel d'envergure.",
-      "accroche": "Rave populaire de réveillon avec DJs et robots LED en plein air à Fréjus.",
-      "instagram": [
-        "villedefrejus",
-        "esterelcotedazur",
-        "frejustourisme"
-      ],
-      "offres": [],
-      "sources_sites": [
-        "esterel-cotedazur.com",
-        "AllEvents"
-      ],
-      "images_autres": [
-        "https://cdn-az.allevents.in/events5/banners/325b0a1c5b6118bcfbe523888886a22a381266a12d4d9843d73aa9ee17cbfcb8-rimg-w640-h960-dcd80818-gmir?v=1795632701"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun.live",
-      "name": "Elva Touch · New Year's Eve Cannes",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "ELVA Club – Lounge",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_jpg,q_auto/production/artworks/nye-vertical-1080x1440_cbpnf2.jpg",
-      "price": 0,
-      "tags": [
-        "House",
-        "house",
-        "electro"
-      ],
-      "description": "Le 31 décembre, l’Elva Club de Cannes ouvre ses portes pour le Elva Touch : une soirée New Year’s Eve où la house et l’électro s’enchaînent jusqu’au petit matin. Le lieu, au 13 rue Gérard Monod, propose une ambiance chic‑décontractée, réservations par SMS au +33 6 35 14 71 26. Dress‑code ? Tenue festive, pas de costume obligatoire, et l’âge minimum est de 18 ans. Une soirée idéale pour commencer 2027 en danse et bonne humeur.",
-      "public_cible": 0.85,
-      "confiance": 0.92,
-      "buzz": 0.75,
-      "buzz_raison": "Spot chic et branché à proximité immédiate de la Croisette ouvert jusqu'à 7h.",
-      "accroche": "Célébration festive du réveillon à deux pas de la Croisette sur 2 niveaux.",
-      "instagram": [
-        "elvaclubcannes",
-        "elvacannes"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
-          "prix": 0
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun",
-        "Instagram"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/production/artworks/nye-vertical-1080x1440_cbpnf2.jpg",
-        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958104257_18000727866095059_1142945827917315248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0aW1hZ2VfdXJsZ2VuLmRzMyJ9&_nc_ohc=hJEEHYGsJyUQ7kNvwFf0nB7&_nc_oc=AdpRowAHu2_79grijvf-0X8wVsI_SqukTOQoq2rRVTezaRPC0oblgR15_3smMh6sC3DCWeomBhklw&oe=6B2C6802"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes",
-      "lien_verifie": "https://www.instagram.com/p/DhGK66riPqn/",
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes"
-      ],
-      "_prix_cites": [
-        15
-      ],
-      "_lieu_source": "ELVA Club - Lounge",
-      "_tags_retires": [
-        "Hip Hop",
-        "Amapiano",
-        "hip-hop",
-        "amapiano",
-        "afrobeat"
-      ],
-      "_texte_contredit": [
-        "prix : 15 €"
-      ],
-      "contact_lieu": {
-        "instagram": "elvacannes"
-      },
-      "_relecture": {
-        "statut": "source_illisible",
-        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-        "le": "2026-12-21T13:07:01.550Z"
-      }
+      "titre": "Afrochella Mountain Edition 2027 : le festival s’envole à Isola 2000",
+      "chapo": "Afrochella débarque à la montagne du 4 au 14 mars 2027 à Isola 2000, proposant deux programmes : Ski Festival et Whine & Snow.",
+      "texte": "Afrochella, le festival afro‑caribéen habituellement estival, annonce sa première édition en altitude pour l’hiver 2027. Les organisateurs ont confirmé les dates du 4 au 6 mars pour le « Ski Festival » et du 11 au 14 mars pour le « Whine & Snow », toutes deux se déroulant à Isola 2000 (source : Instagram du compte sowetolesprit, 9 déc 2026).\nLe programme prévoit 14 DJs venus de toute la France, une artiste invitée encore non dévoilée, ainsi que des activités de ski, after‑ski et soirées nocturnes. Les participants pourront choisir parmi plusieurs packs : One Day, Two Days, The Week, ou le pack 4 Friends, incluant logement, forfait ski et transport depuis Nice (source : même post Instagram).\nCette initiative ouvre une nouvelle dimension aux sorties hivernales des 17‑30 ans de la Côte d’Azur, offrant une alternative aux fêtes balnéaires et créant un pont entre les scènes urbaines et les stations de ski. Les billets sont déjà en vente, avec des prix allant de 90 € à 550 € selon le pack choisi.",
+      "source": "https://www.instagram.com/reel/DgvJMgsIGS9/",
+      "date": "2026-12-09T17:46:08+00:00"
     }
   ],
-  "tags": [
-    [],
-    [
-      "osullivans_mandelieu"
-    ],
-    [],
-    [
-      "elvacannes"
-    ]
-  ],
-  "collabs": [
-    "elvacannes",
-    "osullivans_mandelieu"
-  ],
-  "heure_utc": 16,
-  "photo": "vraies/foule-12",
-  "ia": false,
-  "mise": "bandeau",
+  "heure_utc": 19,
+  "photo": null,
+  "mise": "bas",
   "choix": {
     "creneau": "16",
-    "seuil-qualite": 0.7,
-    "titre-bonplan": "8jjj24",
-    "suivre": "tgkzd2",
-    "intro-petits-prix": "ehrl9o",
-    "fin-petits-prix": "g23a1s",
-    "site": "v0kxs6",
-    "hashtags-local": [
-      "#soireecotedazur",
-      "#cotedazur"
-    ],
-    "hashtags-general": [
-      "#clubbing",
-      "#nightclub"
-    ]
+    "rubrique-reel": "Astuce"
   },
-  "features": [
-    "genre:commercial",
-    "source:web",
-    "lieu:o-sullivans-mandelieu",
-    "ville:mandelieu-la-napoule",
-    "prix:gratuit",
-    "horaire:jour",
-    "genre:commercial",
-    "source:web",
-    "lieu:place-jean-camille-formige",
-    "ville:frejus",
-    "prix:gratuit",
-    "horaire:jour",
-    "genre:commercial",
-    "source:web",
-    "lieu:elva-club-lounge",
-    "ville:cannes",
-    "prix:gratuit",
-    "horaire:nuit"
-  ],
-  "nb_images": 5,
-  "story": "story.jpg",
+  "features": [],
+  "nb_images": 0,
+  "story_video": "reel-2026-12-23.mp4",
   "a_tester": [],
   "comite": {
-    "decision": "valide",
-    "motif": "La redaction en chef a valide le contenu et la verification des faits confirme qu aucune donnee n est inventee. Les informations textuelles correspondent aux fiches techniques et les comptes mentionnes sont bien verifies. En l absence de regle bloquante du directeur enfreinte, le post est valide pour maintenir la continuite du fil, meme si la prudence s impose vis-a-vis de l engagement du public.",
-    "votes": {
-      "publier": 0,
-      "corriger": 0,
-      "refuser": 8
-    },
-    "le": "2026-12-22T11:27:36.843Z",
-    "choix": [
-      {
-        "id": "libre",
-        "titre": "Afrochella Mountain à Isola 2000",
-        "decision": "refuse",
-        "voix": 0.5
-      },
-      {
-        "id": "choix2",
-        "titre": "Les soirées à 10 € max",
-        "decision": "valide",
-        "voix": -1
-      },
-      {
-        "id": "choix3",
-        "titre": "4 soirées à ne pas rater",
-        "decision": "refuse",
-        "voix": -1
-      }
-    ]
-  },
-  "corrections_appliquees": [
-    "Supprimer le terme 'clubbing' de la description de la soirée à l'O'Sullivans Mandelieu et s'en tenir strictement aux faits de la fiche (live rock-pop et hits dancefloor).",
-    "Retirer impérativement les mentions inventées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour la soirée Elva Touch au Elva Club.",
-    "Harmoniser les horaires mentionnés pour O'Sullivans afin d'éviter toute confusion entre l'heure de début annoncée et le programme réel.",
-    "Supprimer de la légende les mentions non sourcées 'sur 2 niveaux' et 'à deux pas de la Croisette' pour Elva Club.",
-    "Retirer le terme 'clubbing' pour la soirée de Mandelieu et se conformer strictement aux styles et éléments vérifiés de la fiche.",
-    "Fournir des sources valides et lisibles confirmant formellement l'accès gratuit pour chaque soirée avant toute nouvelle proposition.",
-    "Ajuster la programmation éditoriale pour respecter un espacement d'au moins dix jours avec le précédent post petits prix du 17 décembre.",
-    "Soirée 1 (New Year's Eve : Le Grand Réveillon) : mention du style musical 'clubbing' dans la légende alors que le champ styles_sur_la_fiche est vide et que ce style ne figure pas sur la fiche."
-  ],
-  "prepare_le": "2026-12-22T11:35:26.225Z"
+    "decision": "en_attente",
+    "motif": "candidat : le comité examine tous les posts préparés puis choisit"
+  }
 }
