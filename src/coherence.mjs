@@ -89,7 +89,10 @@ export function controlePost({ soirees = [], legende = '', titre = '', ...opts }
 // Écarte la famille (guide / bon plan) publiée la veille ou le jour même, ou prévue le jour même ou le lendemain
 // (post ou reel guide). `slots(date)` = publications prévues ce jour-là ; `jourDe(date)` = 'AAAA-MM-JJ' à Paris.
 const familleSlot = (c) => (!c ? null : c.type === 'guide' || (c.type === 'reel' && ['viral', 'guide'].includes(c.variante)) ? 'guide' : c.type === 'bonplan' ? 'bonplan' : null);
-const familleHist = (h) => (/^guide|^reel-viral|^reel-guide/.test(h.id) ? 'guide' : /^bonplan/.test(h.id) ? 'bonplan' : null);
+// 23/12/2026 (contrôle du soir : « 10 € max » trois jours de suite, 21, 22 et 23/12) : un post « libre » est enregistré sous l'id
+// « libre » ; sa famille réelle est dans publication.type (bonplan, guide), sinon il n'était jamais reconnu.
+const familleHist = (h) => { const id = /^libre/.test(h.id || '') && h.publication?.type ? (h.publication.type === 'reel' ? `reel-${h.publication.variante || ''}` : h.publication.type) : h.id || '';
+  return /^guide|^reel-viral|^reel-guide/.test(id) ? 'guide' : /^bonplan/.test(id) ? 'bonplan' : null; };
 export function choixLibre({ now, historique = [], slots, jourDe }) {
   const j = (k) => new Date(now.getTime() + k * 864e5);
   const proches = new Set([jourDe(j(-1)), jourDe(now)]);

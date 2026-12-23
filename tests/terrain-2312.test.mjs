@@ -94,3 +94,12 @@ test('contrôle du 23/12 au soir : le fond flou d\'une fiche ne pointe jamais ve
   const l = site.split('\n').find((x) => x.includes('<img class="fond-flou" src="${base}${s.affiche.replace'));
   assert.ok(l && /existsSync\(path\.join\(ROOT, s\.affiche\.replace\(\/\\\.jpg\$\/, '-480\.webp'\)\)\)/.test(l), 'contrôle d\'existence absent');
 });
+
+test('contrôle du 23/12 au soir : un post « libre » publié en bon plan la veille écarte un 2e bon plan', async () => {
+  const { choixLibre } = await import('../src/coherence.mjs');
+  const now = new Date('2026-12-23T12:00:00Z'), jourDe = (d) => d.toISOString().slice(0, 10);
+  const historique = [{ id: 'libre', date: '2026-12-22', publication: { id: 'libre', type: 'bonplan', variante: 'petits-prix' } }];
+  assert.deepEqual(choixLibre({ now, historique, slots: () => [], jourDe }), ['guide']);
+  // Veille guide : le bon plan reste possible.
+  assert.deepEqual(choixLibre({ now, historique: [{ id: 'libre', date: '2026-12-22', publication: { type: 'guide' } }], slots: () => [], jourDe }), ['petits-prix']);
+});

@@ -1626,6 +1626,19 @@
    },
    "applique_le": "2026-12-22",
    "application": "Rien à changer : la lecture stricte de ditSoireeOuConcert (src/nouvelles-sources.mjs) reste en place."
+  },
+  {
+   "id": "libre-trois-bons-plans",
+   "posee_le": "2026-12-23",
+   "par": "Claude (contrôle du soir, 23/12)",
+   "question": "Quel post « libre » publier quand le bon plan « petits prix » est déjà sorti la veille ?",
+   "contexte": "Le fil a eu trois posts « 10 € max » de suite : 21/12 (« 10 € max l’entrée »), 22/12 (« Les soirées à 10 € max ») et 23/12 (« Sortir pour 10 € max »). La règle « jamais deux bons plans d’affilée » ne reconnaissait pas les posts « libre » : c’est corrigé ce soir. Mais l’autre choix du post libre est le guide, verrouillé tant que chaque adresse n’a pas de vraie photo et son type de cuisine. Quand le guide est refusé, le passage prend un des deux autres posts préparés, souvent encore le bon plan petits prix.",
+   "options": [
+    "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+    "Le post libre devient une sélection par style (techno, latino, rap) sur les 7 prochains jours",
+    "Garder le bon plan, mais avec un autre angle (gratuit seulement, ou une ville)",
+    "Pas de post libre ce jour-là (stories seulement)"
+   ]
   }
  ]
 }
