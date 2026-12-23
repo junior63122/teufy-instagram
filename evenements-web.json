@@ -9229,7 +9229,10 @@
       "tags": [
         "electro dirty",
         "techno",
-        "tribe"
+        "tribe",
+        "Electro",
+        "Techno",
+        "Tribe"
       ],
       "description": "",
       "public_cible": 0.6,
@@ -9240,7 +9243,8 @@
       ],
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DhRGJicxjrv/",
-      "lien_verifie": "https://www.instagram.com/reel/DhRGJicxjrv/"
+      "lien_verifie": "https://www.instagram.com/reel/DhRGJicxjrv/",
+      "offres": []
     },
     {
       "source": "web",
@@ -9264,6 +9268,78 @@
       "accroche": "Tournoi Punch Pong avec happy hour et cocktails à prix réduit",
       "instagram": [
         "barracuda.cannes"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑NET – After techno pure",
+      "start": "2027-01-16T04:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/dj-k-net-techno",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After techno pure avec DJ K‑NET, résident du club.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑NET – After techno berlinoise",
+      "start": "2027-01-10T04:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/dj-k-net-techno-berlinoise",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After techno berlinoise avec le résident DJ K‑NET.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑NET – After techno hypnotique",
+      "start": "2027-01-09T04:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/dj-k-net-techno-hypnotique",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After techno hypnotique, vinyle uniquement.",
+      "instagram": [
+        "lantretechno"
       ],
       "styles_web": true
     }
