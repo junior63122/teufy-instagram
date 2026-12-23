@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.03",
+   "date": "2026-12-23",
+   "titre": "Nos chiffres année par année",
+   "public": [
+    "La page « Qui sommes-nous » montre maintenant le chiffre d'affaires de Teufy chaque année depuis sa création en 2021."
+   ],
+   "notes": "Bloc blocHistorique (src/site.mjs, /a-propos/#chiffres) : chiffre d'affaires 2021 à 2025 et bénéfice 2025 (config.json site.entreprise.historique, source de vérité du 23/12/2026) ; 2026 non affiché (conflit ouvert) ; traductions à la main (TRAD_FIXES et cache) ; test tests/chiffres-annuels-2312.test.mjs."
+  },
+  {
    "numero": "2.12.02",
    "date": "2026-12-21",
    "titre": "Menu plus clair",

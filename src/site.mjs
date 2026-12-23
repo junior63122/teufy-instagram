@@ -6067,6 +6067,22 @@ function blocModele({ tr, T, lang = 'fr' }) {
   ${T.raison_sociale ? `<p class="petit">${esc(T.raison_sociale)}${lang === 'zh' ? '，' : lang === 'ar' ? '، ' : ', '}${esc(tr(T.forme || ''))}${lang === 'zh' ? '。' : '.'}</p>` : ''}
 </section>`;
 }
+// 23/12/2026 (fondateur, source de vérité : chiffres annuels de Teufy publiables) : chiffre d'affaires par année depuis la
+// création, et bénéfice quand il est publié (config.json, site.entreprise.historique). Ni « net », ni chiffre de 2026 ici.
+const LOC_EUR = { fr: 'fr-FR', en: 'en-GB', it: 'it-IT', es: 'es-ES', zh: 'zh-CN', ar: 'ar-u-nu-latn' };
+const eurosAnnee = (lang, v) => new Intl.NumberFormat(LOC_EUR[lang] || 'fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(v);
+function blocHistorique({ tr, T, lang = 'fr' }) {
+  const h = (T.entreprise?.historique || []).filter((x) => Array.isArray(x) && Number.isFinite(x[1]));
+  if (!h.length) return '';
+  const l = [...h.map(([an, ca]) => [eurosAnnee(lang, ca), trv(tr, "de chiffre d'affaires en {an}", { an })]),
+    ...h.filter((x) => Number.isFinite(x[2])).map(([an, , b]) => [eurosAnnee(lang, b), trv(tr, 'de bénéfice en {an}', { an })])];
+  return `<section class="qui entreprise reveal" id="chiffres">
+  <p class="etiquette">${esc(tr('Nos chiffres'))}</p>
+  <h2>${tr('Teufy, <em>année après année</em>')}</h2>
+  <p>${esc(trv(tr, "Créée en {an}, Teufy a vu son chiffre d'affaires grandir chaque année.", { an: h[0][0] }))}</p>
+  <ul class="chiffres chiffres-teufy">${l.map(([v, x], i) => `<li style="--i:${i}"><strong>${esc(v)}</strong><span>${esc(x)}</span></li>`).join('')}</ul>
+</section>`;
+}
 // Taille de l'équipe (« une dizaine de personnes ») : chiffre `publiable: false` dans la source de vérité (08/12/2026,
 // panel critique). Retirée des textes de la page « Qui sommes-nous » dans les 6 langues (bio du directeur, description).
 const RE_TAILLE_EQUIPE = /dizaine|about ten|decina|decena|约十人|عشرة/;
@@ -6113,6 +6129,7 @@ function aPropos({ lang, t, tr, base, compte, T, chemin, nb, maj, partenaires, p
   ${chiffresTeufy({ tr, T, nb })}
 </section>
 ${blocModele({ tr, T, lang })}
+${blocHistorique({ tr, T, lang })}
 <section class="qui directeur reveal">
   <div class="portrait">${T.photo_directeur ? `${image(base, T.photo_directeur, { alt: T.directeur, sizes: '(min-width:700px) 380px, 340px', attrs: 'loading="lazy" width="900" height="1125"' })}` : `<span>${esc(initiales)}</span>`}</div>
   <div>
@@ -6298,4 +6315,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy')
   .replace(/\b(verre|shooter|shot|cocktail|coupe)s? offert?s?/gi, 'entrée offerte');
 
-export const pourTests = { comptesNav: (c) => { COMPTES_NAV = c || {}; COMPTES_NAV_PRETS = c != null; }, groupesNav: (o) => groupesNav(o), pageAccueil: (o) => page(o), pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };
+export const pourTests = { blocHistorique: (o) => blocHistorique(o), comptesNav: (c) => { COMPTES_NAV = c || {}; COMPTES_NAV_PRETS = c != null; }, groupesNav: (o) => groupesNav(o), pageAccueil: (o) => page(o), pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };

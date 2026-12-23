@@ -449,6 +449,8 @@
       "chiffre_affaires_legende": "de chiffre d'affaires par an, à Monaco",
       "benefice": "≈ 160 000 €",
       "benefice_legende": "de bénéfice par an, après salaires, charges, déplacements, équipement et développement",
+      "historique": [[2021, 12231, null], [2022, 58460, null], [2023, 146480, null], [2024, 264400, null], [2025, 342800, 124980]],
+      "_historique": "23/12/2026 (source de vérité, projets/teufy/donnees/chiffres.yaml, publiables) : chiffre d'affaires et bénéfice par année [année, chiffre d'affaires, bénéfice ou null], affichés sur /a-propos/#chiffres (blocHistorique, src/site.mjs). 2026 non affiché ici (conflit ouvert : environ 400 k€ ou 384 700 €).",
       "telechargements": "",
       "_telechargements": "Masqué le 08/12/2026 : chiffre non publiable dans la source de vérité (15 000, preuve à fournir : capture de la console du store). Remettre seulement quand il sera déclaré publiable.",
       "telechargements_legende": "téléchargements de l'app en 2026",

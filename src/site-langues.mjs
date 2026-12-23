@@ -603,6 +603,12 @@ for (const l of LANGUES) Object.assign(TXT[l], PLUS_P6[l]);
 // Contrôle terrain du 09/12/2026 (/en/avantages/ : « Montre Teufy, c'est tout » traduit par « Teufy is all about it. », contresens ;
 // titre « Teufy perks » mais en-tête « Teufy Benefits ») : traductions écrites à la main, prioritaires sur le cache du robot.
 export const TRAD_FIXES = {
+  // 23/12/2026 : chiffres annuels de Teufy sur /a-propos/#chiffres (blocHistorique, src/site.mjs), traduits à la main.
+  'Nos chiffres': { en: 'Our figures', it: 'I nostri numeri', es: 'Nuestras cifras', zh: '我们的数据', ar: 'أرقامنا' },
+  'Teufy, <em>année après année</em>': { en: 'Teufy, <em>year after year</em>', it: 'Teufy, <em>anno dopo anno</em>', es: 'Teufy, <em>año tras año</em>', zh: 'Teufy，<em>逐年成长</em>', ar: 'Teufy، <em>سنة بعد سنة</em>' },
+  "Créée en {an}, Teufy a vu son chiffre d'affaires grandir chaque année.": { en: 'Founded in {an}, Teufy has grown its revenue every year.', it: 'Nata nel {an}, Teufy ha visto crescere il suo fatturato ogni anno.', es: 'Creada en {an}, Teufy ha visto crecer su facturación cada año.', zh: 'Teufy 创立于 {an} 年，营业额逐年增长。', ar: 'تأسست Teufy في {an}، ونما رقم أعمالها كل عام.' },
+  "de chiffre d'affaires en {an}": { en: 'in revenue in {an}', it: 'di fatturato nel {an}', es: 'de facturación en {an}', zh: '{an} 年营业额', ar: 'رقم الأعمال في {an}' },
+  'de bénéfice en {an}': { en: 'in profit in {an}', it: 'di utile nel {an}', es: 'de beneficio en {an}', zh: '{an} 年利润', ar: 'الأرباح في {an}' },
   // 20/12/2026 : page /agenda/ (agenda complet, l'accueil n'en montrant plus qu'une sélection), traduite à la main.
   'Agenda complet': { en: 'Full calendar', it: 'Agenda completa', es: 'Agenda completa', zh: '完整日程', ar: 'الأجندة الكاملة' },
   "Toutes les <em>soirées</em> de la Côte d'Azur": { en: "All the <em>parties</em> on the Côte d'Azur", it: "Tutte le <em>serate</em> della Costa Azzurra", es: "Todas las <em>fiestas</em> de la Costa Azul", zh: '蔚蓝海岸的全部<em>派对</em>', ar: 'كل <em>الحفلات</em> في كوت دازور' },
