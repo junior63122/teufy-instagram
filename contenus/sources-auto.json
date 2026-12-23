@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5929,7 +5929,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5999,7 +5999,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 9,
    "raison": "9 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6035,7 +6035,7 @@
      "lieu": "8 Rue Sacha-Guitry, Nice"
     }
    ],
-   "soirees_publiees": 6,
+   "soirees_publiees": 8,
    "activee_le": "2026-12-23"
   },
   {
@@ -6050,7 +6050,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 2,
    "raison": "2 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6081,7 +6081,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-23T07:18:32.582Z",
+   "teste_le": "2026-12-23T12:25:11.611Z",
    "soirees": 4,
    "raison": "4 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6107,7 +6107,7 @@
      "lieu": "Salsa Nice, Nice"
     }
    ],
-   "soirees_publiees": 0,
+   "soirees_publiees": 4,
    "activee_le": "2026-12-23"
   },
   {
@@ -6521,11 +6521,20 @@
    "rejetees": 13,
    "a_retester": 1,
    "soirees_en_plus": 38
+  },
+  {
+   "le": "2026-12-23T12:25:11.611Z",
+   "testes": 9,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 38
   }
  ],
  "tour": 280,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-23T07:18:32.582Z",
+ "maj": "2026-12-23T12:25:11.611Z",
  "resume": {
   "actives": 9,
   "rejetees": 262,

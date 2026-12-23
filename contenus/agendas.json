@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T07:20:03.609Z",
+ "maj": "2026-12-23T12:26:26.645Z",
  "rapport": [
   {
    "source": "datatourisme",
@@ -18,22 +18,23 @@
  "evenements": [
   {
    "source": "datatourisme",
-   "name": "Menu du réveillon au restaurant Chez Suzanne",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2027-01-01T18:00:00.000Z",
-   "venue": "",
-   "city": "Cahors",
-   "address": "32 Avenue André Breton, 46000, Cahors",
-   "lat": 44.44567,
-   "lng": 1.4332,
-   "url": "",
-   "image": "https://cdt46.media.tourinsoft.eu/upload/b37dcf46-da26-4394-adf2-81d41651991c.jpg",
-   "price": 130,
+   "name": "CONCER'TÔT KKC ORCHESTRA",
+   "start": "2027-01-21T18:15:00.000Z",
+   "end": "2027-01-21T20:30:00.000Z",
+   "venue": "EMERGENCE",
+   "city": "Montauban",
+   "address": "2 Place Claude Nougaro, 82000, Montauban",
+   "lat": 44.023832,
+   "lng": 1.362413,
+   "url": "https://www.rio-grande.fr/jeu-210127-concertot-kkc-orchestra-emergence/",
+   "image": "",
+   "price": null,
    "tags": [
-    "SocialEvent",
-    "TraditionalCelebration"
+    "MusicEvent",
+    "Concert",
+    "CulturalEvent"
    ],
-   "description": "<p>Menu gastronomique de fête proposé par le restaurant Chez Suzanne, composé de plusieurs plats raffinés spécialement imaginés pour célébrer la soirée de la Saint Sylvestre et le nouvel an.</p>",
+   "description": "JEUDI 21 JANVIER | ÉMERGENCE\r\n\r\n2 place Claude Nougaro – Montauban\r\n\r\nOuverture des portes 18H avec Happy Hour – Concert Debout / Assis • Placement libre – Possibilité de restauration Food-truck\r\nEntrée gratuite (pas de réservation) / Concert 19h15",
    "popularite": null
   },
   {
@@ -214,7 +215,7 @@
    "lng": 5.445906,
    "url": "https://aixbaleti.wixsite.com/aixbaleti",
    "image": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/171/50/43922091.jpg",
-   "price": 12,
+   "price": null,
    "tags": [],
    "description": "Bal Electro-Trad organisé par Aix Balèti gratuit pour le monde étudiant, afin de faire découvrir les musiques et les danses trad au plus grand nombre au cœur du campus universitaire.",
    "popularite": null
