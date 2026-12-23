@@ -25,6 +25,7 @@ const CONCEPTS_FILE = path.join(ROOT, 'contenus', 'concepts-reels.json');
 
 // Sans recherche web (pas de clé Gemini) : veille par les flux RSS officiels de Meta.
 const FLUX = ['https://about.fb.com/news/feed/', 'https://about.instagram.com/blog/rss'];
+export const HEURE_MAX_UTC = 18;
 export async function veilleRss(now = new Date(), get = fetch) {
   const lignes = [];
   for (const url of FLUX) {
@@ -126,7 +127,7 @@ export async function analyserSemaine({ now = new Date(), dryRun = false, log = 
         pourquoi_viral: { type: 'string', description: '≤ 200 caractères.' },
         test_du_partage: { type: 'string', description: 'À qui on l\'envoie et pourquoi (≤ 120 caractères).' },
       } } },
-      creneaux_utc: { type: 'array', description: 'De 3 à 5 heures UTC (entiers de 15 à 19) où publier, d\'après les chiffres du compte (heures des meilleurs posts), les autres comptes et la veille. Rends la liste actuelle si rien ne justifie un changement.', items: { type: 'integer' } },
+      creneaux_utc: { type: 'array', description: 'De 3 à 5 heures UTC (entiers de 15 à 18) où publier, d\'après les chiffres du compte (heures des meilleurs posts), les autres comptes et la veille. Rends la liste actuelle si rien ne justifie un changement.', items: { type: 'integer' } },
     },
   };
   let d;
@@ -186,8 +187,10 @@ export async function analyserSemaine({ now = new Date(), dryRun = false, log = 
       appliques.push(`sujet de reel « ${sj.titre} »`);
     }
   }
+  // 23/12/2026 : 20 h à Paris (19 h UTC) est l'heure qui touche le moins (340 comptes en moyenne contre 531 à 603 de 17 h à 19 h,
+  // ANALYSE-ENGAGEMENT.md) ; l'analyse IA l'avait remise le 23/12. Plus de créneau après 18 h UTC ; les passages jusqu'à 21 h 30 restent du rattrapage.
   // Heures de publication : seulement dans la fenêtre des passages du bot (15h-19h UTC, pour garder du rattrapage avant 21h30 à Paris), 3 à 5 créneaux, sans doublon.
-  const cr = [...new Set((d.creneaux_utc || []).map(Number))].filter((h) => Number.isInteger(h) && h >= 15 && h <= 19).sort((a, b) => a - b);
+  const cr = [...new Set((d.creneaux_utc || []).map(Number))].filter((h) => Number.isInteger(h) && h >= 15 && h <= HEURE_MAX_UTC).sort((a, b) => a - b);
   if (cr.length >= 3 && cr.length <= 5 && config.reglages?.creneaux_utc && cr.join() !== config.reglages.creneaux_utc.join()) { appliques.push(`heures de publication (UTC) ${config.reglages.creneaux_utc.join(', ')} → ${cr.join(', ')}`); config.reglages.creneaux_utc = cr; if (!dryRun) await writeFile(CONFIG_FILE, JSON.stringify(config, null, 2) + '\n'); }
   // Concepts de reels inventés par le bot (13/11/2026) : en attente de validation du directeur tant que les reels sont en pause.
   const concepts = existsSync(CONCEPTS_FILE) ? JSON.parse(readFileSync(CONCEPTS_FILE, 'utf8')) : [];

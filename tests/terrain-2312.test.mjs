@@ -103,3 +103,10 @@ test('contrôle du 23/12 au soir : un post « libre » publié en bon plan la ve
   // Veille guide : le bon plan reste possible.
   assert.deepEqual(choixLibre({ now, historique: [{ id: 'libre', date: '2026-12-22', publication: { type: 'guide' } }], slots: () => [], jourDe }), ['petits-prix']);
 });
+
+test('23/12 au soir : plus de créneau de publication à 20 h (Paris), l\'heure qui touche le moins', async () => {
+  const { HEURE_MAX_UTC } = await import('../src/cerveau.mjs');
+  assert.equal(HEURE_MAX_UTC, 18);
+  const c = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
+  assert.ok(c.reglages.creneaux_utc.length >= 3 && c.reglages.creneaux_utc.every((h) => h <= HEURE_MAX_UTC), String(c.reglages.creneaux_utc));
+});
