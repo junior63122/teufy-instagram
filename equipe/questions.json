@@ -1638,7 +1638,85 @@
     "Le post libre devient une sélection par style (techno, latino, rap) sur les 7 prochains jours",
     "Garder le bon plan, mais avec un autre angle (gratuit seulement, ou une ville)",
     "Pas de post libre ce jour-là (stories seulement)"
-   ]
+   ],
+   "reponse": {
+    "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+    "motif": "Les données récentes montrent une chute drastique de la portée pour les posts 'bons plans' consécutifs (de 268 à 140), tandis que les formats 'prêts' ou 'incontournables' maintiennent une meilleure performance. Le carrousel daté du week-end offre une utilité immédiate, casse la monotonie du prix, et respecte la règle de ne pas répéter le même type de bon plan d'affilée, tout en étant aligné avec la direction artistique et les préférences de l'équipe pour la lisibilité et l'engagement.",
+    "conditions": [
+     "Vérifier que chaque soirée listée possède une vraie photo ou l'affiche officielle (règle : montrer le sujet en vrai).",
+     "Respecter la DA du flux : utiliser les couvertures de la grille, les mises en page qui tournent, les couleurs crème et corail, et éviter les grilles noires ou tristes.",
+     "S'assurer que les dates et heures correspondent exactement à la fiche de la soirée (champ source), sans inventer d'informations.",
+     "Valider que le post ne repasse pas une soirée déjà publiée dans les 10 derniers jours.",
+     "Vérifier que le titre tient sa promesse (période du week-end) et qu'il passe le test des 15 000 personnes (pertinence et professionnalisme).",
+     "Ne pas mettre en avant l'alcool, ne pas utiliser d'emoji dans les visuels, et ne pas créer de fausse rareté."
+    ],
+    "votes": {
+     "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille": 6,
+     "Le post libre devient une sélection par style (techno, latino, rap) sur les 7 prochains jours": 2,
+     "Garder le bon plan, mais avec un autre angle (gratuit seulement, ou une ville)": 0,
+     "Pas de post libre ce jour-là (stories seulement)": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Le post libre devient une sélection par style (techno, latino, rap) sur les 7 prochains jours",
+      "argument": "Les données montrent que le format 'incontournables' (sélection thématique ou temporelle) génère le plus d'engagement (partages et enregistrements), contrairement aux 'bons plans' récents dont la portée s'effondre. Opter pour la sélection par style sur 7 jours permet de rompre la monotonie du prix tout en respectant la promesse d'information vérifiée et de régularité éditoriale."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Les données montrent que le format 'prêt' (carrousel daté) génère la plus forte portée (783) et les meilleurs engagements, contrairement aux bons plans récents qui plafonnent autour de 140-268. En tant que DA, je privilégie la lisibilité et la variété visuelle de la grille, ce que le carrousel du week-end offre parfaitement sans répéter le même angle prix."
+     },
+     {
+      "id": "yanis-bouzid",
+      "nom": "Yanis Bouzid",
+      "poste": "Expert TikTok",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Trois posts '10 € max' consécutifs tuent l'engagement (140 de portée hier) et rendent le fil prévisible, donc on casse la monotonie avec du contenu visuel et daté. Le carrousel week-end offre une vraie valeur ajoutée et du contenu 'enregistrable' que le bon plan ne permet plus."
+     },
+     {
+      "id": "baptiste-garcia",
+      "nom": "Baptiste Garcia",
+      "poste": "Expert contenus courts",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Les résultats montrent que le format 'prêt' (reels bruts) génère la plus forte portée (704 et 783), ce qui valide mon obsession pour le contenu authentique. Option 1 : Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille"
+     },
+     {
+      "id": "raphael-amrani",
+      "nom": "Raphaël Amrani",
+      "poste": "Chef de pôle experts marketing",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Trois posts à 10 € max d'affilée, c'est du cliché qui tue l'envie et la portée s'effondre (140 vs 380-780), donc on casse la monotonie avec un carrousel daté qui répond à la question 'qu'est-ce qu'on fait ce week-end' et qui pousse la décision d'achat immédiate."
+     },
+     {
+      "id": "justine-bertrand",
+      "nom": "Justine Bertrand",
+      "poste": "Expert scène techno",
+      "choix": "Le post libre devient une sélection par style (techno, latino, rap) sur les 7 prochains jours",
+      "argument": "Les données montrent que le format 'incontournables' (sélection par style) génère l'engagement le plus fort (407 portées, 6 enregistrements) contrairement aux 'bons plans' récents qui plafonnent sous les 300 portées sans interaction, ce qui valide la rotation vers une curation par genre plutôt qu'une répétition du prix."
+     },
+     {
+      "id": "inaya-ricci",
+      "nom": "Inaya Ricci",
+      "poste": "Concepteur-rédacteur",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Les résultats montrent que la variante commerciale 'incontournables' génère le plus d'engagement (6 enregistrements, 10 partages), ce qui valide l'option 1 pour casser la monotonie des petits prix. En tant que concepteur, je privilégie ce format car il est visuellement plus riche et permet de pousser les soirées commerciales sans répéter le même angle économique."
+     },
+     {
+      "id": "mia-hamdi",
+      "nom": "Mia Hamdi",
+      "poste": "Expert gestion de bad buzz",
+      "choix": "Le post libre devient la liste des soirées du week-end (carrousel daté) quand le bon plan est sorti la veille",
+      "argument": "Le bon plan petits prix sature (portée en chute libre de 268 à 140 sur 3 jours), ce qui tue l'engagement. Le carrousel daté du week-end offre une utilité immédiate et visuelle, alignée avec la DA (vraies affiches) et le besoin de fraîcheur pour la cible 25-30 ans, contrairement au guide bloqué par le manque de photos."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-23"
+   }
   }
  ]
 }
