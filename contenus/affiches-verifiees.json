@@ -15813,5 +15813,49 @@
  "og|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW": "",
  "og-le|https://7rja0efntu.ufs.sh/f/QcCJ21XlrQCapwYD28uXiArgxGlVLQ6BCvNIyqPnE2sMdzoW": "2026-12-23T10:25:26.265Z",
  "og|https://beehiveevents.app/fr/evenements/nice": "https://beehiveevents.app/fr/opengraph-image",
- "og|https://www.facebook.com/events/4744085652535800/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4744085652535800"
+ "og|https://www.facebook.com/events/4744085652535800/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4744085652535800",
+ "v2|a39519c8c22a": {
+  "ok": true,
+  "le": "2026-12-23T11:19:14.325Z",
+  "nom": "Christmas Party — concours du plus beau Père Noël",
+  "lu": {
+   "titre": "CHRISTMAS Party",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": [
+   "christmas"
+  ]
+ },
+ "v2|6253ad52c518": {
+  "ok": false,
+  "le": "2026-12-23T11:20:13.248Z",
+  "nom": "Music Live By Kev’O",
+  "lu": {
+   "titre": "Les INCOMPRIS",
+   "dates": [],
+   "artistes": [
+    "Les INCOMPRIS"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|d9d18438132b": {
+  "ok": false,
+  "le": "2026-12-23T11:20:57.137Z",
+  "nom": "Showcase LE CRIME au High Club Nice",
+  "lu": {
+   "titre": "LL CRIMZ",
+   "dates": [],
+   "artistes": [
+    "LL CRIMZ"
+   ],
+   "lieu": ""
+  },
+  "commun": []
+ }
 }
