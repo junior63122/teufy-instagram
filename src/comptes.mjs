@@ -242,6 +242,15 @@ const BILLETTERIE_COMPTE = /^(?:eventbrite\w*|allevents\w*|shotgun\w*|dicefm|dic
 const DOMAINE_ETRANGER = /\.(?:com?\.)?(?:co|mx|ar|cl|pe|br|ve|ec|uy|py|bo|cr|pa|do|gt|hn|sv|ni|cu|es|pt|us|ca|uk|au|nz|za|de|at|nl|be|ch|lu|pl|cz|ro|ru|ua|tr|ma|tn|dz|in|cn|jp|kr|ph|id|th|vn)(?:[/:?#]|$)/i;
 export const compteEtranger = (c = {}) => { let h = ''; try { h = new URL(String(c.site || '').trim()).hostname; } catch { return false; } return DOMAINE_ETRANGER.test(h + '/'); };
 
+// Contrôle terrain du 23/12/2026 (C-14 : « Site du lieu » du Monkeys Bar vers port-saint-laurent.com, le site du port) : la page
+// d'accueil d'un domaine qui ne porte aucun mot du nom du lieu (port, hôtel, annuaire de la ville) n'est pas le site du lieu.
+// Une page intérieure (montecarlosbm.com/…/jimmyz-monte-carlo) reste possible : elle est propre au lieu.
+const compactNom = (x) => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+export const accueilDUnAutre = (u, nom) => { let x; try { x = new URL(String(u || '').trim()); } catch { return false; }
+  if (!/^\/?$/.test(x.pathname) || x.search) return false;
+  const hote = compactNom(x.hostname.replace(/^www\./, '').replace(/\.[a-z]+$/, '')), m = mots(nom);
+  return m.length > 0 && !m.some((w) => hote.includes(w.length > 4 ? w.slice(0, 5) : w)) && !(hote.length >= 4 && compactNom(nom).includes(hote)); };
+
 // Clé d'un lieu (mots significatifs de son nom) : la même partout (vérification, site, publications).
 export const cleLieu = (x) => mots(x).join(' ');
 // Compte Instagram d'un lieu, seulement s'il est confirmé (compte suivi par Teufy, client, ou vérifié par l'API et qui

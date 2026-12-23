@@ -140,7 +140,7 @@ test('panel14 11 : titre court sur les cartes (Brodinski), fil d\'Ariane propre 
   assert.match(c, /<h3><a [^>]*>Brodinski<\/a><\/h3><p class="sous-titre-carte">\+ Tobhi TM &amp; Friends \/ Lariate Club<\/p>/);
   assert.match(c, /data-q="[^"]*tobhi/i, 'la recherche garde le nom entier');
   assert.equal(titreFiche(s).titre, 'Brodinski');
-  assert.match(fiche(s), /<nav class="ariane">[^]*? › <span>Brodinski<\/span><\/nav>/);
+  assert.match(fiche(s), /<nav class="ariane" aria-label="Fil d&#39;Ariane">[^]*? <bdi aria-hidden="true">›<\/bdi> <span aria-current="page">Brodinski<\/span><\/nav>/); // NAV-A02 (23/12/2026) : fil accessible
   const D = new Function(`${tete}; return { pageDecor };`)();
   const doc = (canon, saison) => ({ location: { href: canon }, querySelector: (q) => (q.startsWith('link') ? { href: canon } : q.startsWith('.bandeau-saison') && saison ? { getAttribute: () => saison } : null) });
   assert.equal(D.pageDecor(doc('https://teufyparty.com/')), true);

@@ -41,7 +41,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spectacleSansStyle } from './genres.mjs';
-import { comptesConfirmes, cleLieu, compteEtranger } from './comptes.mjs';
+import { comptesConfirmes, cleLieu, compteEtranger, accueilDUnAutre } from './comptes.mjs';
 
 const sansAccent = (s) => String(s || '').replace(/[øØ]/g, 'o').replace(/[æÆ]/g, 'ae').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const lire = (rel, def) => { try { return JSON.parse(readFileSync(fileURLToPath(new URL(`../${rel}`, import.meta.url)), 'utf8')); } catch { return def; } };
@@ -1143,7 +1143,7 @@ export function siteDeNosLieux(e = {}, fiches = fichesLieux()) {
     if (compact(String(l.nom || '').replace(/^(?:le|la|les|l['’])\s*/i, '')) !== v || (ville && l.ville && compact(l.ville).slice(0, 5) !== ville)) continue;
     const u = String(l.site || '').trim().replace(/^http:/, 'https:');
     let hote = ''; try { hote = new URL(u).hostname.replace(/^www\./, ''); } catch { continue; }
-    if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u)) continue;
+    if (!/^https:\/\/[^\s"<>]+$/.test(u) || PAS_SITE_LIEU.test(hote) || BILLETTERIES.test(u) || accueilDUnAutre(u, l.nom)) continue; // C-14 (23/12/2026)
     sites.add(u.replace(/\/$/, ''));
   }
   return sites.size === 1 ? [...sites][0] : '';
