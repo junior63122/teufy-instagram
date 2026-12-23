@@ -130,12 +130,17 @@ export function relireSoiree(e, html, url = e.url) {
   const sourceUnique = !(Array.isArray(e.sources) && e.sources.length > 1) && !(Array.isArray(e.sources_sites) && e.sources_sites.length > 1);
   // Date (la nuit de la soirée).
   const nuit = nuitParis(e.start), jour = jourParis(e.start);
-  if (fiche) { const n = nuitParis(fiche.start); v.date = n === nuit ? 'confirme' : 'contredit'; if (n !== nuit) details.date = { notre: nuit, source: n }; }
+  // Veille du 23/12/2026 : Saint-Tropez Tourisme (feu d'artifice, « Jeudi 31 décembre à partir de 19h30 ») et Xceed (Twiga) donnent
+  // une date seule, écrite minuit UTC (« 2026-12-31T01:00+01:00 ») : lue comme la nuit du 30, date et heure étaient « contredites ».
+  // Une source à minuit UTC ou minuit à Paris ne donne que le jour : on compare le jour, et l'heure se lit dans le texte.
+  const dateSeule = fiche && (Date.parse(fiche.start) % 864e5 === 0 || heureParis(fiche.start) === '00:00');
+  if (fiche && dateSeule) { const j = jourParis(fiche.start); v.date = j === jour || j === nuit ? 'confirme' : 'contredit'; if (v.date === 'contredit') details.date = { notre: jour, source: j }; }
+  else if (fiche) { const n = nuitParis(fiche.start); v.date = n === nuit ? 'confirme' : 'contredit'; if (n !== nuit) details.date = { notre: nuit, source: n }; }
   else v.date = dateEcrite(hay, jour) || dateEcrite(hay, nuit) || periodeEcrite(hay, jour) ? 'confirme' : 'absent_de_la_source';
   // Heure (seulement si elle est affichée).
   const h = heureParis(e.start);
   if (h && h !== '00:00' && h !== '23:59' && e.heure_inconnue !== true) {
-    const hs = fiche ? heureParis(fiche.start) : '';
+    const hs = fiche && !dateSeule ? heureParis(fiche.start) : '';
     if (hs && hs !== '00:00') {
       const min = (x) => { const [a, b] = x.split(':').map(Number); return a * 60 + b; };
       const ecart = Math.min(Math.abs(min(hs) - min(h)), 1440 - Math.abs(min(hs) - min(h)));

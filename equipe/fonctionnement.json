@@ -414,7 +414,9 @@
   "proposition": "Fixer systématiquement l'heure cible de publication à 17h00 Paris pour s'aligner sur le passage effectif du robot de 16h10-16h11 UTC, et imposer la clôture des approbations du comité au plus tard à 11h00 Paris pour respecter la règle des 6 heures d'avance.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu en priorité. Proposition très prudente et concrète : cibler 17h00 capitalise sur le créneau qui fonctionne réellement et fixer la validation à 11h00 sécurise mon contrôle final sans stress. Cela garantit qu'on touche nos 15 000 jeunes à l'heure de pointe sans risquer un nouveau jour blanc."
+  "critique": "Retenu en priorité. Proposition très prudente et concrète : cibler 17h00 capitalise sur le créneau qui fonctionne réellement et fixer la validation à 11h00 sécurise mon contrôle final sans stress. Cela garantit qu'on touche nos 15 000 jeunes à l'heure de pointe sans risquer un nouveau jour blanc.",
+  "fait_le": "2026-12-23",
+  "motif": "Déjà en place : l’heure cible est 17 h à Paris (créneau 16 h UTC) et les posts sortent à 17 h 10-17 h 11 depuis le 19/12. Les retards de 176 et 162 min (16 et 18/12) étaient réels mais viennent de refus du comité et de pannes réparées depuis ; ils sortent de la moyenne sur 7 jours le 25/12. Clôture du comité à 11 h : non, la règle du directeur est un comité réuni 6 h avant."
  },
  {
   "id": "fonct-axel-camara-2026-12-22",
@@ -450,6 +452,8 @@
   "proposition": "Rapprocher la fréquence des passages du robot aux heures clés de publication ou forcer un déclenchement immédiat dès que le comité a validé le post et que la durée de préparation de 35 minutes maximum est écoulée, afin de ne plus subir la latence du cron GitHub.",
   "priorite": "haute",
   "statut": "retenu",
-  "critique": "Retenu en complément technique. Forcer un déclenchement automatisé ou resserrer les crons aux heures charnières traite la racine du problème GitHub. Automatiser la sécurité technique nous évite de subir des décalages imprévisibles de deux heures qui décrédibilisent l'image pro de Teufy."
+  "critique": "Retenu en complément technique. Forcer un déclenchement automatisé ou resserrer les crons aux heures charnières traite la racine du problème GitHub. Automatiser la sécurité technique nous évite de subir des décalages imprévisibles de deux heures qui décrédibilisent l'image pro de Teufy.",
+  "fait_le": "2026-12-23",
+  "motif": "Non appliqué : un post approuvé en avance est gardé et publié à l’heure prévue (règle du directeur du 11/12, dejaPrepare) ; le publier dès la validation le sortirait à 11-12 h, hors des heures qui marchent (17-19 h). Le robot passe déjà chaque heure de 9 h à 22 h UTC (16 passages le 21/12)."
  }
 ]

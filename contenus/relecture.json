@@ -463,34 +463,6 @@
    "details": {},
    "fiche_trouvee": true
   },
-  "https://sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640#2026-12-31": {
-   "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
-   "jour": "2026-12-31",
-   "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
-   "lieu": "Port de Saint-Tropez, Saint-Tropez",
-   "relu_le": "2026-12-21T13:07:01.550Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "contredite",
-   "verdicts": {
-    "date": "contredit",
-    "heure": "contredit",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {
-    "date": {
-     "notre": "2026-12-31",
-     "source": "2026-12-30"
-    },
-    "heure": {
-     "notre": "19:30",
-     "source": "01:00"
-    }
-   },
-   "fiche_trouvee": true
-  },
   "https://allevents.in/nice/new-years-eve-la-compil-hits-90s-2000s-palais-de-la-méditerranée-nice/200031131987103#2026-12-31": {
    "nom": "NEW YEAR'S EVE La compil’ Hits 90s 2000s",
    "jour": "2026-12-31",
@@ -1429,31 +1401,6 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
-  },
-  "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955#2026-12-31": {
-   "nom": "NEW YEAR'S EVE 2026",
-   "jour": "2026-12-31",
-   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
-   "lieu": "Twiga, Monaco",
-   "relu_le": "2026-12-20T10:57:37.452Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "contredite",
-   "verdicts": {
-    "date": "contredit",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme",
-    "artistes": "confirme"
-   },
-   "details": {
-    "date": {
-     "notre": "2026-12-31",
-     "source": "2026-12-30"
-    }
-   },
-   "fiche_trouvee": true
   },
   "https://xceed.me/fr/nice/event/le-crime-tickets-high-club/257350#2027-01-02": {
    "nom": "LE CRIME TICKETS HIGH CLUB",

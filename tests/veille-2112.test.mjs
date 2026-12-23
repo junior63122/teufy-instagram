@@ -106,3 +106,17 @@ test('contrôle du 22/12 : la revue du site ne lit pas les blocs cachés (« Pas
   assert.match(v, /Plus tard ce soir/);
   assert.match(v, /carte/);
 });
+
+test('veille 23/12 : une source qui donne la date seule (minuit UTC) ne contredit ni la date ni l\'heure (Saint-Tropez, 31/12, 19 h 30)', async () => {
+  const { relireSoiree } = await import('../src/relecture.mjs');
+  const e = { name: 'La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez', venue: 'Port de Saint-Tropez', city: 'Saint-Tropez', start: '2026-12-31T18:30:00.000Z', price: 0, url: 'https://www.sainttropeztourisme.com/fr/fiche/x' };
+  const ld = { '@context': 'https://schema.org', '@type': 'Event', name: "Feu d'artifice du 31 décembre", startDate: '2026-12-31T01:00:00+01:00', location: { '@type': 'Place', name: 'Port de Saint-Tropez', address: 'Saint-Tropez' } };
+  const html = `<html><head><script type="application/ld+json">${JSON.stringify(ld)}</script></head><body><p>Jeudi 31 décembre à partir de 19h30. Gratuit.</p></body></html>`;
+  const r = relireSoiree(e, html);
+  const v = r.verdicts || r;
+  assert.notEqual(v.date, 'contredit', JSON.stringify(r));
+  assert.notEqual(v.heure, 'contredit', JSON.stringify(r));
+  // Une vraie autre date (le 30, à minuit UTC) reste contredite.
+  const autre = relireSoiree(e, html.replace('2026-12-31T01:00:00+01:00', '2026-12-29T01:00:00+01:00'));
+  assert.equal((autre.verdicts || autre).date, 'contredit');
+});

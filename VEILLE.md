@@ -4,6 +4,16 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 23/12/2026 : veille quotidienne
+
+- Technique : relevé du robot du 22/12 à 12 h 44. API Instagram v26 (v27 disponible, repli v21 jusqu'au 21/01/2027), 0 faille npm, Node 22. Gemini : modèle configuré gemini-3.8-flash, sans date d'arrêt annoncée ; la liste des modèles se règle seule. Aucun passage de robot en échec depuis le contrôle du soir.
+- Relecture : « La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez » était « contredite » (date et heure), donc retirée de l'agenda à tort. La page officielle (Saint-Tropez Tourisme) dit « Jeudi 31 décembre à partir de 19h30. Gratuit », comme notre fiche. Cause : la source donne une date seule, écrite minuit UTC (31/12 à 01:00 heure de Paris), lue comme la nuit du 30. Même erreur pour la fiche Xceed du Twiga. `relireSoiree` (src/relecture.mjs) compare maintenant le jour seul pour une source à minuit et lit l'heure dans le texte ; test ajouté. Les deux verdicts faux sont retirés de contenus/relecture.json : la relecture de demain les refait.
+- Autres contredites, à juste titre : la fiche High Club « NEW YEAR FAST PASS » (lien Xceed 149721 vers une soirée de Barcelone de 2024), la fiche Twiga Francis Key (retirée hier). La fiche High Club avec le bon lien (148674) reste.
+- Soirées : 45 dans les 7 jours (Nice 19, Cannes 4, Toulon 3, Antibes 3, La Garde 3…), 11 sans prix, 6 sans affiche, 7 sans heure, 4 sans billetterie. Week-end du 25 au 28/12 : 34 soirées.
+- Publications : 22/12 « Les soirées à 10 € max » en ligne et conforme (vérifiée hier soir). Post du 23/12 pas encore sorti (prévu à 17 h).
+- Comité (personnages simulés) : deux points de fonctionnement du 22/12 traités. Heure cible à 17 h : déjà en place. Publier dès la validation : refusé (règle du directeur, publication à l'heure prévue). Les retards de 176 et 162 min cités sont réels (16 et 18/12), réparés depuis ; ils sortent de la moyenne le 25/12. Aucune question en attente.
+- Drive : aucune nouvelle vidéo depuis le 18/12, sauvegarde à jour.
+
 ## 22/12/2026 : veille quotidienne
 
 - Technique : relevé du robot du 21/12 13 h (celui du 22 pas encore passé). API Instagram v26 (v27 disponible, repli v21 jusqu'au 21/01/2027), 0 faille npm, Node 22, pas de retrait de modèle Groq ou Gemini annoncé depuis hier. Billetteries anti-robot inchangées (Shotgun 429, Eventbrite 405 : jamais contournées).
