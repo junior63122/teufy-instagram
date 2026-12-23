@@ -9242,6 +9242,31 @@
       "styles_web": true,
       "url_verifiee": "https://www.instagram.com/reel/DhRGJicxjrv/",
       "lien_verifie": "https://www.instagram.com/reel/DhRGJicxjrv/"
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Tournoi Punch Pong",
+      "start": "2026-12-23T19:00:00.000Z",
+      "venue": "9 Rue du Batéguier - Carré d’Or, Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhQpbkwur66/",
+      "image": "",
+      "price": null,
+      "tags": [
+        "ludique",
+        "cocktail"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Tournoi Punch Pong avec happy hour et cocktails à prix réduit",
+      "instagram": [
+        "barracuda.cannes"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-23T11:18:07.609Z"
