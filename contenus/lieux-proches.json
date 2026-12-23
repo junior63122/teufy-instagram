@@ -13683,5 +13683,53 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.6854,7.21783": {
+  "le": "2026-12-23T09:15:14.222Z",
+  "parkings": [
+   {
+    "nom": "Parking Arcadia",
+    "type": "surface",
+    "payant": null,
+    "m": 415
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Azurelle",
+    "type": "bus",
+    "m": 131,
+    "lignes": ""
+   },
+   {
+    "nom": "Isabella",
+    "type": "bus",
+    "m": 197,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
+ },
+ "43.3385,6.54811": {
+  "le": "2026-12-23T09:15:15.882Z",
+  "parkings": [
+   {
+    "nom": "Parking Foch",
+    "type": "",
+    "payant": null,
+    "m": 155
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Plan-de-la-Tour - Boulodrome",
+    "type": "bus",
+    "m": 72,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
