@@ -14045,7 +14045,7 @@
  "v2|56007d856151": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-21T16:18:52.652Z",
+  "le": "2026-12-23T17:18:57.466Z",
   "nom": "La Rascasse célèbre le Nouvel An !",
   "lu": {
    "titre": "",
@@ -15923,5 +15923,23 @@
    "lieu": ""
   },
   "commun": []
+ },
+ "v2|b6496b3ccab7": {
+  "ok": true,
+  "le": "2026-12-23T17:19:07.775Z",
+  "nom": "Dernière soirée avant fermeture",
+  "lu": {
+   "titre": "DERNIERE SOIREE AVANT FERMETURE",
+   "dates": [
+    "2026-01-03"
+   ],
+   "artistes": [],
+   "lieu": "LES FOLIES D'EDMONDE"
+  },
+  "commun": [
+   "derniere",
+   "avant",
+   "fermeture"
+  ]
  }
 }
