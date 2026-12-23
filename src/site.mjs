@@ -6068,8 +6068,10 @@ function blocModele({ tr, T, lang = 'fr' }) {
 </section>`;
 }
 // 23/12/2026 (fondateur, source de vérité : chiffres annuels de Teufy publiables) : chiffre d'affaires par année depuis la
-// création, et bénéfice quand il est publié (config.json, site.entreprise.historique). Ni « net », ni chiffre de 2026 ici.
+// création, et bénéfice quand il est publié (config.json, site.entreprise.historique). Jamais « net ». 2026 ajouté le 23/12/2026
+// (fondateur : chiffre exact, sans « environ ») avec un graphique en barres CSS (masqué aux lecteurs d'écran : la liste donne les chiffres exacts).
 const LOC_EUR = { fr: 'fr-FR', en: 'en-GB', it: 'it-IT', es: 'es-ES', zh: 'zh-CN', ar: 'ar-u-nu-latn' };
+const eurosCourt = (lang, v) => new Intl.NumberFormat(LOC_EUR[lang] || 'fr-FR', { style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 0 }).format(v);
 const eurosAnnee = (lang, v) => new Intl.NumberFormat(LOC_EUR[lang] || 'fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(v);
 function blocHistorique({ tr, T, lang = 'fr' }) {
   const h = (T.entreprise?.historique || []).filter((x) => Array.isArray(x) && Number.isFinite(x[1]));
@@ -6080,6 +6082,7 @@ function blocHistorique({ tr, T, lang = 'fr' }) {
   <p class="etiquette">${esc(tr('Nos chiffres'))}</p>
   <h2>${tr('Teufy, <em>année après année</em>')}</h2>
   <p>${esc(trv(tr, "Créée en {an}, Teufy a vu son chiffre d'affaires grandir chaque année.", { an: h[0][0] }))}</p>
+  <style>.histo-teufy{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;height:220px;margin:22px 0 10px}.histo-teufy>div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}.histo-teufy i{display:block;width:100%;max-width:56px;height:calc(var(--h) * .7);background:var(--corail);border-radius:6px 6px 0 0}.histo-v{font-size:.8125rem;font-weight:700;margin-bottom:6px;white-space:nowrap;font-variant-numeric:tabular-nums}.histo-an{font-size:.8125rem;opacity:.8;margin-top:6px;padding-top:6px;border-top:1px solid #ffffff2e;width:100%;text-align:center}</style><div class="histo-teufy" aria-hidden="true">${h.map(([an, ca]) => `<div><span class="histo-v">${esc(eurosCourt(lang, ca))}</span><i style="--h:${Math.max(2, Math.round((ca / Math.max(...h.map((x) => x[1]))) * 1000) / 10)}%"></i><span class="histo-an">${an}</span></div>`).join('')}</div>
   <ul class="chiffres chiffres-teufy">${l.map(([v, x], i) => `<li style="--i:${i}"><strong>${esc(v)}</strong><span>${esc(x)}</span></li>`).join('')}</ul>
 </section>`;
 }

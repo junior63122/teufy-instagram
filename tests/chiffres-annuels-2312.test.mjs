@@ -8,11 +8,12 @@ import { TRAD_FIXES } from '../src/site-langues.mjs';
 const T = JSON.parse(readFileSync(new URL('../config.json', import.meta.url), 'utf8')).site;
 const trDe = (lang) => (x) => (lang === 'fr' ? x : TRAD_FIXES[x]?.[lang] || x);
 
-test('historique : valeurs de la source de vérité, sans 2026 ni « net »', () => {
-  assert.deepEqual(T.entreprise.historique, [[2021, 12231, null], [2022, 58460, null], [2023, 146480, null], [2024, 264400, null], [2025, 342800, 124980]]);
+test('historique : valeurs de la source de vérité (2026 exact), sans « net » ni « environ »', () => {
+  assert.deepEqual(T.entreprise.historique, [[2021, 12231, null], [2022, 58460, null], [2023, 146480, null], [2024, 264400, null], [2025, 342800, 124980], [2026, 384700, 165214]]);
   const h = P.blocHistorique({ tr: trDe('fr'), T, lang: 'fr' });
-  for (const v of ['12 231', '58 460', '146 480', '264 400', '342 800', '124 980']) assert.ok(h.replace(/[\u202f\u00a0]/g, ' ').includes(v), v);
-  assert.ok(!/2026|\bnet\b|384/.test(h));
+  for (const v of ['12 231', '58 460', '146 480', '264 400', '342 800', '124 980', '384 700', '165 214']) assert.ok(h.replace(/[\u202f\u00a0]/g, ' ').includes(v), v);
+  assert.ok(!/\bnet\b|environ|≈/.test(h));
+  assert.ok(h.includes('class="histo-teufy" aria-hidden="true"'));
   assert.ok(h.includes('id="chiffres"'));
 });
 

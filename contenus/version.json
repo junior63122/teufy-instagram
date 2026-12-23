@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.04",
+   "date": "2026-12-23",
+   "titre": "Chiffres 2026 et graphique",
+   "public": [
+    "La page « Qui sommes-nous » ajoute les chiffres de 2026 et un graphique du chiffre d'affaires année par année."
+   ],
+   "notes": "Décision du fondateur (23/12/2026, 13 h 40 : chiffre exact, plus de « environ ») : 2026 ajouté à config.json site.entreprise.historique (384 700 € et 165 214 €), chiffre_affaires et benefice de config.json passés aux valeurs exactes ; graphique en barres CSS (aria-hidden, la liste garde les chiffres exacts), style en ligne dans blocHistorique pour ne pas alourdir style.css ; test chiffres-annuels-2312 mis à jour."
+  },
+  {
    "numero": "2.12.03",
    "date": "2026-12-23",
    "titre": "Nos chiffres année par année",
