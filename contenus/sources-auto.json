@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T12:49:43.292Z",
+   "teste_le": "2026-12-23T07:18:32.582Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T12:49:43.292Z",
+   "teste_le": "2026-12-23T07:18:32.582Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T12:49:43.292Z",
+   "teste_le": "2026-12-23T07:18:32.582Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T12:49:43.292Z",
+   "teste_le": "2026-12-23T07:18:32.582Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T12:49:43.292Z",
+   "teste_le": "2026-12-23T07:18:32.582Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5811,6 +5811,480 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.charp-agency.com/calendrier/",
+   "nom": "ChaRP Agency",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.charp-agency.com/calendrier/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.le-dix-huit.com/",
+   "nom": "le-dix-huit.com",
+   "type": "billetterie-citee",
+   "vu_dans": "Laurent Barat – S’enchaîne",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
+   "statut": "a_retester",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://eventscard.fr/blog/meilleures-soirees-nice-2026",
+   "nom": "Soirées à Nice : adresses et programme | Eventscard",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://eventscard.fr/blog/meilleures-soirees-nice-2026",
+    "https://eventscard.fr/evenements/nice",
+    "https://eventscard.fr/evenement/soiree-entree-gratuite-pour-filles-opera-club-nice-nice-2026-12-23"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.juma.life",
+   "nom": "JUMA",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.juma.life",
+    "https://www.juma.life/agenda"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://onyvapp.com/concerts-spectacles-soirees/nice",
+   "nom": "Concerts, spectacles et soirées à Nice, agenda de décembre 2026 · Onyvapp",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "robots.txt : robots.txt inaccessible (HTTP 429) : lecture refusée par prudence",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://lupop.fr/sortir/nice/techno",
+   "nom": "Les meilleures soirées techno à Nice en décembre 2026",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 6,
+   "raison": "6 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T20:00:00.000Z",
+     "lieu": "Nightcore music, Nice"
+    },
+    {
+     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
+     "debut": "2026-12-26T22:55:00.000Z",
+     "lieu": "OMA, Nice"
+    },
+    {
+     "nom": "MANSORY MUZIK - Tech-House / Techno",
+     "debut": "2026-12-27T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
+     "debut": "2026-12-31T21:00:00.000Z",
+     "lieu": "Les Nuits Insolentes, Nice"
+    },
+    {
+     "nom": "Nouvel An : Je Dis Techno + After",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Je Dis Techno, Nice"
+    }
+   ],
+   "soirees_publiees": 6,
+   "activee_le": "2026-12-23"
+  },
+  {
+   "url": "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
+   "nom": "Nice - Soirées Saint-Sylvestre du 31 décembre 2026 - Réveillon du Nouvel An 2027",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (4 page(s) lue(s))",
+   "pages": [
+    "https://the-place-to-be.fr/evenement/soiree-saint-sylvestre-31-decembre-reveillon-nouvel-an-ou-sortir-nice-alpes-maritimes",
+    "https://the-place-to-be.fr/category/soiree/",
+    "https://the-place-to-be.fr/category/soiree/fete/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 9,
+   "raison": "9 soirée(s) future(s) dans la zone",
+   "pages": [
+    "https://beehiveevents.app/fr/events",
+    "https://beehiveevents.app/fr/evenements/pau",
+    "https://beehiveevents.app/fr/evenements/nice"
+   ],
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Live Music",
+     "debut": "2026-12-26T00:00:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T00:00:00.000Z",
+     "lieu": "22 bis Rue Benoît Bunico, Nice"
+    },
+    {
+     "nom": "Réveillon Live & DJ",
+     "debut": "2026-12-31T00:00:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "2027 New Year Party",
+     "debut": "2026-12-31T00:00:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    },
+    {
+     "nom": "Nouvel An : Je Dis Techno + After",
+     "debut": "2026-12-31T00:00:00.000Z",
+     "lieu": "8 Rue Sacha-Guitry, Nice"
+    }
+   ],
+   "soirees_publiees": 6,
+   "activee_le": "2026-12-23"
+  },
+  {
+   "url": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
+   "nom": "Les meilleures soirées en club de décembre 2026 dans les Alpes-Maritimes",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 2,
+   "raison": "2 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Christmas Party — concours du plus beau Père Noël",
+     "debut": "2026-12-26T17:00:00.000Z",
+     "lieu": "SPORT'N BEER – Bar & restaurant NICE, Nice"
+    },
+    {
+     "nom": "HONEY CLUB - New Year Party",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Honey Club, Antibes"
+    }
+   ],
+   "soirees_publiees": 2,
+   "activee_le": "2026-12-23"
+  },
+  {
+   "url": "https://www.salsa06.com",
+   "nom": "Salsa 06 | Soirées Salsa Bachata Kizomba sur la Côte d'Azur (06)",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 4,
+   "raison": "4 soirée(s) future(s) dans la zone",
+   "statut": "active",
+   "exemples": [
+    {
+     "nom": "Soirée Caliente Bachata & Zouk",
+     "debut": "2026-12-24T00:00:00.000Z",
+     "lieu": "Monkeys, Saint-Laurent-du-Var"
+    },
+    {
+     "nom": "Soirée Latino avec Fito & Latin Xperience",
+     "debut": "2026-12-25T00:00:00.000Z",
+     "lieu": "Corsic'Havana, Villeneuve-Loubet"
+    },
+    {
+     "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+     "debut": "2026-12-29T00:00:00.000Z",
+     "lieu": "Monkeys, Saint-Laurent-du-Var"
+    },
+    {
+     "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
+     "debut": "2027-01-23T00:00:00.000Z",
+     "lieu": "Salsa Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 0,
+   "activee_le": "2026-12-23"
+  },
+  {
+   "url": "https://nice.evous.fr/sports-et-loisirs/fetes-et-festivals/sorties-du-reveillon",
+   "nom": "31 décembre à Nice : soirées, concerts, dîners spectacles pour le nouvel an",
+   "type": "recherche-web",
+   "requete": "agenda soirées Nice décembre 2026",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://nice.evous.fr/sports-et-loisirs/fetes-et-festivals/sorties-du-reveillon",
+    "https://nice.evous.fr/sports-et-loisirs/fetes-et-festivals/agenda/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://oazis.app/en/event/soiree-kosma-live-club-2026-11-14",
+   "nom": "Kosma Live Club — programmation 11–14 novembre in Nice · Oazis",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "page illisible ou refusée (bloqué par une vérification anti-robot (HTTP 403))",
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.gpsmycity.com/attractions/high-club-60074.html",
+   "nom": "High Club, Nice",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "lena-garnier",
+    "nom": "Léna Garnier",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.gpsmycity.com/attractions/high-club-60074.html"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.nikaia.fr/programmation/jenifer-dj-tour-2027",
+   "nom": "JENIFER - DJ TOUR - samedi 6 novembre 2027 | Palais Nikaïa - Nice",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "bilal-haddouche",
+    "nom": "Bilal Haddouche",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.nikaia.fr/programmation/jenifer-dj-tour-2027",
+    "https://www.nikaia.fr/programmation"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://presseagence.fr/nice-boulisterie-club-jeudi-5-mars-2026",
+   "nom": "NICE : Boulisterie Club, jeudi 5 mars 2026 - Presse Agence",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://presseagence.fr/nice-boulisterie-club-jeudi-5-mars-2026"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.summerhotelsgroup.com/blog/articles/les-meilleurs-endroits-pour-faire-la-fete-a-nice-55271",
+   "nom": "Où faire la fête à Nice ? | Hôtel Byakko",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://www.summerhotelsgroup.com/blog/articles/les-meilleurs-endroits-pour-faire-la-fete-a-nice-55271"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://culture.univ-cotedazur.fr/sites/ucarts/files/2024-03/Brochure2324-210x240-V12-DIGIT.pdf",
+   "nom": "Saison",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://culture.univ-cotedazur.fr/sites/ucarts/files/2024-03/Brochure2324-210x240-V12-DIGIT.pdf"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.nice-premium.com/the-city-of-nice-celebrates-music",
+   "nom": "The city of Nice celebrates music. - Nice Premium EN",
+   "type": "recherche-web",
+   "requete": "programmation club Nice DJ",
+   "trouvee_le": "2026-12-23",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-23T07:18:32.582Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://www.nice-premium.com/the-city-of-nice-celebrates-music",
+    "https://www.nice-premium.com/events/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -6038,15 +6512,24 @@
    "rejetees": 2,
    "a_retester": 0,
    "soirees_en_plus": 17
+  },
+  {
+   "le": "2026-12-23T07:18:32.582Z",
+   "testes": 23,
+   "nouvelles": 18,
+   "activees": 4,
+   "rejetees": 13,
+   "a_retester": 1,
+   "soirees_en_plus": 38
   }
  ],
- "tour": 262,
+ "tour": 280,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-22T12:49:43.292Z",
+ "maj": "2026-12-23T07:18:32.582Z",
  "resume": {
-  "actives": 5,
-  "rejetees": 249,
-  "a_retester": 8,
+  "actives": 9,
+  "rejetees": 262,
+  "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
    "Clara Delorme",

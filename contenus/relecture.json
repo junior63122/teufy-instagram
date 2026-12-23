@@ -1,25 +1,5 @@
 {
  "soirees": {
-  "https://shotgun.live/fr/events/shafro-toulon-3-afro-shatta-bouyon#2026-12-20": {
-   "nom": "Shafro #3 - Afro, Shatta, Bouyon",
-   "jour": "2026-12-20",
-   "url": "https://shotgun.live/fr/events/shafro-toulon-3-afro-shatta-bouyon",
-   "lieu": "Le Factory la Farlède, La Farlède",
-   "relu_le": "2026-12-18T07:18:31.904Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://shotgun.live/fr/events/santa-s-house-party#2026-12-21": {
    "nom": "Santa's House Party — Sud'Spicious X Glass Club",
    "jour": "2026-12-21",
@@ -192,30 +172,6 @@
    },
    "details": {},
    "fiche_trouvee": true
-  },
-  "https://instagram.com/p/dg8rx-noyyu#2026-12-20": {
-   "nom": "Blindtest de Noël + matches football",
-   "jour": "2026-12-20",
-   "url": "https://www.instagram.com/p/Dg8Rx-noYYu/",
-   "lieu": "La Cale Sèche, Toulon",
-   "relu_le": "2026-12-19T07:15:08.189Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
   },
   "https://instagram.com/p/dg9kdevod7v#2026-12-22": {
    "nom": "Ladies Night",
@@ -998,52 +954,6 @@
    "relecteur_id": "ines-carpentier",
    "manquants": [
     "heure",
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dhihdtuicjk#2026-12-20": {
-   "nom": "Cafetoulonnais",
-   "jour": "2026-12-20",
-   "url": "https://www.instagram.com/p/DhIhdTuIcJK/",
-   "lieu": "Nice (lieu à préciser), Nice",
-   "relu_le": "2026-12-20T10:57:37.452Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dhgdhhlj_zn#2026-12-20": {
-   "nom": "Bal de Noël – 21e édition",
-   "jour": "2026-12-20",
-   "url": "https://www.instagram.com/p/DhGDHHlj_zn/",
-   "lieu": "Salle Empire – Hôtel de Paris Monte‑Carlo, Monaco",
-   "relu_le": "2026-12-20T10:57:37.452Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [
     "prix",
     "billetterie"
    ],
@@ -3783,6 +3693,164 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/p/dhqpus7ljqj#2026-12-23": {
+   "nom": "Fermeture de Downtown Nice",
+   "jour": "2026-12-23",
+   "url": "https://www.instagram.com/p/DhQpuS7lJQJ/",
+   "lieu": "Down Town Club, Nice",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640#2026-12-31": {
+   "nom": "La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez",
+   "jour": "2026-12-31",
+   "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
+   "lieu": "Port de Saint-Tropez, Saint-Tropez",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/reel/dhqhwu1ppbu#2026-12-31": {
+   "nom": "New Year’s Eve at DIVA",
+   "jour": "2026-12-31",
+   "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
+   "lieu": "La Diva, Nice",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955#2026-12-31": {
+   "nom": "NEW YEAR'S EVE 2026",
+   "jour": "2026-12-31",
+   "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
+   "lieu": "Twiga, Monaco",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "heure": "confirme",
+    "lieu": "confirme",
+    "prix": "confirme",
+    "artistes": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://instagram.com/p/dhnha9ulhqs#2027-01-04": {
+   "nom": "Palais Nikaia – New Year Office Break Party",
+   "jour": "2027-01-04",
+   "url": "https://www.instagram.com/p/DhNHa9UlHQS/",
+   "lieu": "Palais Nikaïa, Nice",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dhqfexhxh8c#2027-01-05": {
+   "nom": "Soirée artistique – gis.l.art",
+   "jour": "2027-01-05",
+   "url": "https://www.instagram.com/reel/DhQfexhxh8C/",
+   "lieu": "FOAM, Nice",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/reel/dgfgoggt55i#2027-01-05": {
+   "nom": "Soirée cartes de vœux",
+   "jour": "2027-01-05",
+   "url": "https://www.instagram.com/reel/DgfgoGgt55i/",
+   "lieu": "FOAM, Nice",
+   "relu_le": "2026-12-23T07:19:21.478Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -5018,17 +5086,17 @@
    }
   }
  },
- "tour": 660,
+ "tour": 667,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-22T12:50:11.978Z",
+ "maj": "2026-12-23T07:19:21.478Z",
  "resume": {
-  "soirees_a_venir": 130,
-  "relues_ce_passage": 48,
+  "soirees_a_venir": 132,
+  "relues_ce_passage": 7,
   "soirees": {
-   "source_illisible": 144,
-   "confirmee": 26,
-   "contredite": 4,
-   "non_confirmee": 3
+   "source_illisible": 145,
+   "confirmee": 28,
+   "non_confirmee": 3,
+   "contredite": 2
   },
   "actus": {
    "source_illisible": 76,
@@ -5036,10 +5104,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "billetterie": 43,
-   "affiche": 30,
-   "prix": 43,
-   "heure": 15
+   "billetterie": 47,
+   "affiche": 34,
+   "heure": 15,
+   "prix": 47
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5063,6 +5131,16 @@
    "lieu": "Podium Bistrot Disco, Nice",
    "manque": [
     "affiche"
+   ]
+  },
+  {
+   "nom": "Fermeture de Downtown Nice",
+   "jour": "2026-12-23",
+   "lieu": "Down Town Club, Nice",
+   "manque": [
+    "heure",
+    "prix",
+    "billetterie"
    ]
   },
   {
@@ -5125,7 +5203,7 @@
   {
    "nom": "Soirée Noël DIVA",
    "jour": "2026-12-25",
-   "lieu": "DIVA restaurant, Nice",
+   "lieu": "La Diva, Nice",
    "manque": [
     "affiche",
     "billetterie"
@@ -5322,19 +5400,19 @@
    ]
   },
   {
+   "nom": "Grande Soirée du Nouvel An 2027 à Fréjus",
+   "jour": "2026-12-31",
+   "lieu": "Place Jean Camille Formigé, Fréjus",
+   "manque": [
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Réveillon du Nouvel An",
    "jour": "2026-12-31",
    "lieu": "Magnolia Café, Nice",
    "manque": [
     "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Grande Soirée du Nouvel An 2027 à Fréjus",
-   "jour": "2026-12-31",
-   "lieu": "Place Jean Camille Formigé, Fréjus",
-   "manque": [
     "billetterie"
    ]
   },
@@ -5389,6 +5467,14 @@
    ]
   },
   {
+   "nom": "New Year's Eve : Prohibition Edition",
+   "jour": "2026-12-31",
+   "lieu": "Casino de Beaulieu, Beaulieu-sur-Mer",
+   "manque": [
+    "affiche"
+   ]
+  },
+  {
    "nom": "Réveillon Place de l'Équerre",
    "jour": "2026-12-31",
    "lieu": "Place de l'Équerre, Toulon",
@@ -5437,6 +5523,16 @@
    "lieu": "Nice (lieu à préciser), Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "New Year’s Eve at DIVA",
+   "jour": "2026-12-31",
+   "lieu": "La Diva, Nice",
+   "manque": [
+    "prix",
+    "affiche",
     "billetterie"
    ]
   },
@@ -5628,14 +5724,6 @@
    ]
   },
   {
-   "nom": "New Year's Eve 2026 – Francis Key",
-   "jour": "2027-01-01",
-   "lieu": "Twiga, Monaco",
-   "manque": [
-    "heure"
-   ]
-  },
-  {
    "nom": "Girls Night Bringue",
    "jour": "2027-01-01",
    "lieu": "Bringue, Nice",
@@ -5662,11 +5750,31 @@
    ]
   },
   {
-   "nom": "Réouverture du Palais Nikaïa",
+   "nom": "Palais Nikaia – New Year Office Break Party",
    "jour": "2027-01-04",
    "lieu": "Palais Nikaïa, Nice",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée artistique – gis.l.art",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée cartes de vœux",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
+   "manque": [
+    "prix",
+    "affiche",
     "billetterie"
    ]
   }
