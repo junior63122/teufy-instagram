@@ -50,7 +50,7 @@ test('panel24 1 : une soirée appartient à TOUS ses styles écrits ; le genre a
   assert.equal(A.rangStyle(style, ['techno', 'rap'], 'TECHNO · HIP HOP · RAP'), 0);
   const cs = [{ id: 'fac', rang: 0, st: 1 }, { id: 'brodinski', rang: 1, st: 0 }];
   assert.deepEqual(A.ordreRecherche(cs, true).map((c) => c.id), ['brodinski', 'fac']);
-  assert.match(app, /&& styleOkRech\(etat\.style, \(c\.dataset\.styles \|\| ''\)\.split\(' '\), texteVisible\(c\)\)/);
+  assert.match(app, /&& styleOkRech\(etat\.style, \(c\.dataset\.styles \|\| ''\)\.split\(' '\), c\.dataset\.sv \?\? texteVisible\(c\)\)/); // AG-03 (terrain 24/12) : hors du français, les styles écrits sur la carte française (data-sv)
   assert.match(app, /const compte = \(\) => cartes\.filter\(\(c\) => \{[^\n]*styleOkRech\(etat\.style,/, 'le compteur de la page suit la même règle');
 });
 

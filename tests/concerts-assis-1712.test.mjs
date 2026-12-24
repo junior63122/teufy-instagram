@@ -16,7 +16,7 @@ test('concerts en salle reconnus, soirées de club jamais', () => {
 
 test('site : « Concert » au lieu du style ; posts : concerts exclus', () => {
   const site = readFileSync(new URL('../src/site.mjs', import.meta.url), 'utf8');
-  assert.match(site, /if \(estConcertAssis\(s\)\) return trad\(lang, 'Concert'\);/);
+  assert.match(site, /if \(s\.concert \?\? estConcertAssis\(s\)\) return trad\(lang, 'Concert'\);/); // B-06 (terrain 24/12) : drapeau lu sur la soirée française
   assert.match(site, /Concert: \{ en: 'Concert'/);
   const run = readFileSync(new URL('../src/run.mjs', import.meta.url), 'utf8');
   assert.match(run, /!lieuAConfirmer\(e\) && !estConcertAssis\(e\)/);
