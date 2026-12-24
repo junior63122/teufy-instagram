@@ -80,7 +80,7 @@ const visibles = (p) => p.locator('.liste .carte:not([hidden])').count();
   await etape('lieux fermés + agenda', async () => {
     const c = await b.newContext({ viewport: { width: 1280, height: 900 } }); const p = await c.newPage(); erreurs(p, 'fermés');
     await p.goto(B.replace(/\/?$/, '/') + 'ce-soir/'); await p.waitForTimeout(600);
-    for (const v of await p.$$eval('.jc-villes [data-jc-ville]', (l) => l.map((x) => x.dataset.jcVille).filter(Boolean).slice(0, 4))) {
+    for (const v of await p.$$eval('.jc-villes [data-jc-ville]', (l) => l.filter((x) => x.offsetParent).map((x) => x.dataset.jcVille).filter(Boolean).slice(0, 4)) /* 24/12/2026 : la nuit, une ville sans rien d'ouvert a sa puce masquée (jamais cliquable) : on teste les puces visibles */) {
       await p.click(`.jc-villes [data-jc-ville="${v}"]`); await p.waitForTimeout(250);
       const btn = p.locator('.voir-fermes');
       if (await btn.isVisible()) {
