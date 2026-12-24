@@ -176,7 +176,7 @@ test('panel4 : « monaco samedi » : plus de bloc « Ouverts ce soir » avant la
   assert.match(app, /const seuleVille = etat\.ville\.size && !etat\.q && !etat\.qBrut/);
   // Panel tour 24 : le style principal (ou le genre affiché) passe en tête par le tri (rangStyle), sans perdre les autres soirées du style ;
   // les mots-clés cachés (Roller Disco, « rap » seulement dans ses tags) ne comptent toujours pas : seul le texte de la carte compte.
-  assert.match(app, /&& styleOkRech\(etat\.style, \(c\.dataset\.styles \|\| ''\)\.split\(' '\), texteVisible\(c\)\)/);
+  assert.match(app, /&& styleOkRech\(etat\.style, \(c\.dataset\.styles \|\| ''\)\.split\(' '\), c\.dataset\.sv \?\? texteVisible\(c\)\)/); // AG-03 (terrain 24/12) : hors du français, les styles écrits sur la carte française (data-sv)
   assert.match(app, /st: rangStyle\(etat\.style,/);
 });
 

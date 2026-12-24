@@ -3,7 +3,7 @@
 // site qui cacherait Teufy sous de faux boutons). GitHub Pages ne permet pas l'en-tête frame-ancestors, d'où ce garde-fou.
 try { if (window.top !== window.self) window.top.location.replace(window.location.href); } catch { document.documentElement.innerHTML = ''; }
 // Raccourcis (panel tour 32 : poids du script) : document.querySelector et document.querySelectorAll.
-const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s), PAS = { passive: true }, PSC = { preventScroll: true };
+const qs = (s) => document.querySelector(s), qsa = (s) => document.querySelectorAll(s), byId = (i) => document.getElementById(i), DE = document.documentElement, PAS = { passive: true }, PSC = { preventScroll: true };
 // Avertissement dans la console (escroquerie « colle ce code ici ») : la console ne modifie que l'écran de celui qui
 // l'ouvre, jamais le site ; on prévient quand même.
 try { console.log('%cStop !', 'color:#ff5a3c;font-size:42px;font-weight:900'); console.log('%cCette console est réservée aux développeurs. Si quelqu\'un t\'a demandé d\'y coller du code, c\'est une arnaque. Rien de ce qui est fait ici ne modifie teufyparty.com.', 'font-size:15px'); } catch {}
@@ -594,6 +594,8 @@ function pisteRecherche(q, L) {
   if (/(^| )(festiv\w*|音乐节|مهرجان\w*)/.test(` ${q}`)) return page('festivals/');
   if (RE_MARCHE_NOEL.test(q)) return page('noel/');
   if (RE_CULTURE.test(q)) return page('activites/');
+  // B-03 (terrain 24/12) : « soirée étudiante », « student party » : la page Soirées étudiantes, comme le mot seul.
+  if (String(q).split(' ').some((w) => SYN_RECHERCHE.theme[w] === 'teufyetudiant')) return page('soirees-etudiantes/');
   let m = ` ${String(q || '')} `; for (const v of Object.keys(VILLES_CLUBS).sort((a, b) => b.length - a.length)) m = m.replace(` ${v} `, ' ');
   const mots = m.trim().split(' ').filter((w) => w && !MOTS_LIEN.test(w));
   return mots.length && mots.some((w) => RE_CUISINE_MOT.test(w)) && mots.every((w) => RE_CUISINE_MOT.test(w) || /^(restos?|restaurants?)$/.test(w)) ? page('restaurants/') : null;
@@ -1461,7 +1463,8 @@ const ALIAS_RECH = [[/(^| )(le )?109(?= |$)(?! (euros?|eur|e|balles)( |$))/g, '$
 const MOTS_SORTIE = new Set('sort sors sortons bouger soire soires soiree soirees fete fetes feter teuf teufs teufer party parties fiesta fiestas festa feste serata serate danser danse dance dancing ballare bailar sortir sortie sorties guincher'.split(' '));
 const PAS_GENERIQUE = new Set('boite boites club clubs matin morning mattina'.split(' '));
 function phraseGenerique(q) { const ws = String(q || '').split(/[^a-z0-9]+/).filter(Boolean); return ws.length > 0 && ws.some((w) => MOTS_SORTIE.has(w)) && ws.every((w) => MOTS_SORTIE.has(w) || (VIDES_RECHERCHE.has(w) && !PAS_GENERIQUE.has(w))); }
-const aliasRech = (q) => { const x = ALIAS_RECH.reduce((y, [re, v]) => y.replace(re, v), String(q || '')); return phraseGenerique(x) ? 'cette semaine' : x; };
+// B-09 (terrain 24/12) : hors du site français, « free party » = soirée gratuite (en français : la rave, techno).
+const aliasRech = (q) => { const x = ALIAS_RECH.reduce((y, [re, v]) => y.replace(re, v), String(q || '').replace(globalThis.document && document.documentElement.lang !== 'fr' ? /(^| )free part(y|ies)(?= |$)/g : /$^/, '$1free entry')); return phraseGenerique(x) ? 'cette semaine' : x; };
 // Panel tour 24 : avec un mot de boîte / club, les soirées
 // dans une boîte (nom d'un club de l'index écrit sur la soirée) passent devant. noms : noms des clubs (texte a-z0-9, 4 lettres ou plus).
 const NOMS_CLUB_COMMUNS = /^(village|plage|port|quai|place|centre|garden|jardin|beach|theatre|casino|palais|club|bar|house|disco|live|loft|studio|factory|cave|caves|terrasse)$/;
@@ -1591,7 +1594,7 @@ const texteCouche = (k, L) => TEXTES_COUCHE[k][Math.max(0, ['fr', 'en', 'it', 'e
 const kmLangue = (km, L = langueCourte()) => { const t = km.toFixed(1); return /^(fr|it|es)$/.test(L) ? t.replace('.', ',') : t; };
 const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOuverts) || (` ${ds.annuaire} `.includes(` ${v} `) && ds.sansHoraires) || ds.sansLieux || avec);
 (() => {
-  const T = JSON.parse(document.getElementById('teufy-t')?.textContent || '{}');
+  const T = JSON.parse(byId('teufy-t')?.textContent || '{}');
   // Texte venu des données (nom de ville…) inséré en HTML : toujours échappé (revue de sécurité du 27/11/2026).
   const echap = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1830,7 +1833,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // Menu « Villes ▾ » : se ferme en cliquant ailleurs ou avec Échap.
   // Hauteur réelle de la barre d'onglets (zone de sécurité de l'iPhone comprise) : la barre « Billets » s'y colle.
   const ong = qs('.onglets');
-  const hOng = () => { if (ong && ong.offsetHeight) document.documentElement.style.setProperty('--h-onglets', `${ong.offsetHeight}px`); };
+  const hOng = () => { if (ong && ong.offsetHeight) DE.style.setProperty('--h-onglets', `${ong.offsetHeight}px`); };
   hOng(); addEventListener('resize', hOng, PAS);
   // 23/11/2026 (testeur visuel) : le menu des langues restait ouvert après Échap ou un clic ailleurs : même règle que les autres menus.
   qsa('.nav-groupe, details.langues').forEach((d) => {
@@ -1840,7 +1843,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Filet de sécurité : si la liste dépasse de l'écran (fenêtre étroite, langue aux mots longs), on la recale.
       const p = d.querySelector(':scope>div'); if (!p) return;
       p.style.translate = '';
-      const r = p.getBoundingClientRect(), W = document.documentElement.clientWidth;
+      const r = p.getBoundingClientRect(), W = DE.clientWidth;
       const dx = r.right > W - 12 ? W - 12 - r.right : r.left < 12 ? 12 - r.left : 0;
       if (dx) p.style.translate = `${Math.round(dx)}px 0`;
     });
@@ -2129,7 +2132,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         if (sansPos) { const h = mk('h3'); h.className = 'groupe-ville'; h.textContent = ({ fr: 'Position non connue : distance inconnue', en: 'Location unknown: distance not available', it: 'Posizione sconosciuta: distanza non disponibile', es: 'Ubicación desconocida: distancia no disponible', zh: '位置未知：无法计算距离', ar: 'الموقع غير معروف: المسافة غير متاحة' })[langueCourte()] || 'Position non connue'; g.insertBefore(h, sansPos); }
       });
       const n = qs('[data-compte-soir]'); if (n) n.textContent = '';
-      { const g = document.getElementById('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g); }
+      { const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g); }
       toast(document.documentElement.lang === 'fr' ? 'Trié du plus proche au plus loin' : 'Sorted by distance');
     });
   }
@@ -2148,7 +2151,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // chaque rubrique compte ce qu'il y a dans la ville choisie, chaque ville ce qu'il y a dans la rubrique choisie,
     // et le titre des soirées donne le nombre réellement affiché.
     const elementsDe = (r) => {
-      const gl = document.getElementById('lieux-ce-soir'), lieux = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
+      const gl = byId('lieux-ce-soir'), lieux = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
       if (r === 'soirees') return [...qsa('.ce-soir-liste .carte')].filter((c) => !c.hidden).map((c) => c.dataset.commune || '');
       // Panel tour 3 (08/12/2026) : « Boîtes de nuit · 36 », « Bars · 129 » comptaient ouverts et fermés, sous un titre « 34 ouverts
       // sur 165 » : les pastilles comptent les lieux ouverts ou qui ouvrent ce soir (même calcul que le titre de la section).
@@ -2159,7 +2162,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       return [...qsa(`section#${r} .fiche-lieu`)].filter(ouvertCeSoir).map((l) => l.dataset.ville || '');
     };
     const RUBS = [...jc.querySelectorAll('.jc-rubriques [data-rubrique]')].map((b) => b.dataset.rubrique).filter(Boolean);
-    const reouvertureClubs = (v) => { const gl = document.getElementById('lieux-ce-soir'); if (!gl) return '';
+    const reouvertureClubs = (v) => { const gl = byId('lieux-ce-soir'); if (!gl) return '';
       const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
       const saisonDe = (x) => { const s = x.dataset.saison; if (!s) return null; if (s === '1') return true; try { return JSON.parse(s); } catch { return true; } };
       const clubs = [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs'), saison: saisonDe(l) }));
@@ -2169,7 +2172,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       return tx(ROUVRENT, L)(k === 1 ? (({ fr: 'demain', en: 'tomorrow', it: 'domani', es: 'mañana', zh: '明天', ar: 'غدًا' })[L] || nom) : nom); };
     const compte = (r, v) => (r ? elementsDe(r) : RUBS.flatMap(elementsDe)).filter((x) => !v || x === v).length;
     function majComptesJc(r, v) {
-      const gl = document.getElementById('lieux-ce-soir'); if (gl && window.__majCompte) window.__majCompte(gl);
+      const gl = byId('lieux-ce-soir'); if (gl && window.__majCompte) window.__majCompte(gl);
       jc.querySelectorAll('.jc-rubriques [data-rubrique]').forEach((b) => { const k = b.dataset.rubrique; if (!k) return; const n = compte(k, v); const e = b.querySelector('.jc-n');
         // Panel tour 15 : « Boîtes de nuit · 0 » dit quand elles rouvrent (horaires relevés), sinon la rubrique se cache.
         const rouvre = !n && k === 'clubs' ? reouvertureClubs(v) : '';
@@ -2187,16 +2190,16 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (vide) { vide.hidden = !(v && !vis && qs('.ce-soir-liste .carte:not([hidden])')); vide.querySelector('b').textContent = nomV || '';
         // Ville sans aucun lieu recensé (Draguignan…) : jamais « les lieux sont juste en dessous » (contrôle terrain du 23/11).
         // terrain 12/12 (Draguignan : que des restos ; Beausoleil : « 0 ouvert sur 1 ») : « juste en dessous » s'il y a des boîtes ou bars ouverts
-        const suite = vide.querySelector('.suite'), gl = document.getElementById('lieux-ce-soir'); if (suite) { suite.dataset.avec ??= suite.textContent; suite.textContent = suiteVide(v, suite.dataset.avec, vide.dataset, compte('clubs', v) + compte('bars', v), gl && [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].some((l) => l.dataset.ville === v)); } }
+        const suite = vide.querySelector('.suite'), gl = byId('lieux-ce-soir'); if (suite) { suite.dataset.avec ??= suite.textContent; suite.textContent = suiteVide(v, suite.dataset.avec, vide.dataset, compte('clubs', v) + compte('bars', v), gl && [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].some((l) => l.dataset.ville === v)); } }
     }
     // Contrôle terrain 09/12 (Le Cannet, Hyères : « 31 boîtes et bars sont ouverts » pour toute la Côte, puis « 0 ouvert sur 0 », et des
     // soirées de Cannes ou Nice sans le dire) : avec une ville choisie, l'encadré compte les lieux de CETTE ville, la section des lieux
     // se cache si la ville n'en a aucun, et les prochaines soirées sont celles de la ville, sinon annoncées « ailleurs sur la Côte ».
     function majVilleSansSoiree(v, nomV) {
-      const L = langueCourte(), gl = document.getElementById('lieux-ce-soir');
+      const L = langueCourte(), gl = byId('lieux-ce-soir');
       const tous = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
       const deV = tous.filter((x) => !v || x.dataset.ville === v);
-      const sec = document.getElementById('lieux-ouverts'); if (sec) sec.classList.toggle('sans-lieu-ville', !!v && !deV.length);
+      const sec = byId('lieux-ouverts'); if (sec) sec.classList.toggle('sans-lieu-ville', !!v && !deV.length);
       const p = qs('.pas-ce-soir');
       if (p && p.__args) {
         const ouverts = deV.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
@@ -2242,7 +2245,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // une fois les images arrivées (23/11/2026 : « Monaco » arrivait dans Cannes, 2 365 px trop haut, sur téléphone).
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a.puce[href^="#v-"]'); if (!a) return;
-    const cible = document.getElementById(a.hash.slice(1)); if (!cible) return;
+    const cible = byId(a.hash.slice(1)); if (!cible) return;
     e.preventDefault(); history.replaceState(null, '', a.hash);
     const aller = () => cible.scrollIntoView({ behavior: 'auto', block: 'start' });
     aller(); [250, 700, 1400].forEach((t) => setTimeout(aller, t));
@@ -2253,11 +2256,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const v = b.dataset.typeLieu;
     qsa('.fiche-lieu:not(.fiche-tard)').forEach((l) => { l.classList.toggle('hors-type', horsTypeLieu(v, l.dataset)); });
     qsa('.fiches[data-max]').forEach(replier);
-    const g = document.getElementById('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
+    const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
     qsa('.bloc-large[id^="v-"]').forEach((sec) => { sec.hidden = ![...sec.querySelectorAll('.fiche-lieu')].some((x) => !x.classList.contains('hors-type')); });
     // 23/11/2026 (testeur pratique) : les puces de ville gardaient leur nombre (« Nice · 19 » pour 11 clubs) et pointaient vers
     // des sections cachées : nombre recalculé, puce cachée quand sa ville n'a plus de lieu de ce type.
-    qsa('a.puce[href^="#v-"]').forEach((a) => { const sec = document.getElementById(a.hash.slice(1)); if (!sec) return;
+    qsa('a.puce[href^="#v-"]').forEach((a) => { const sec = byId(a.hash.slice(1)); if (!sec) return;
       const n = [...sec.querySelectorAll('.fiche-lieu')].filter((x) => !x.classList.contains('hors-type')).length;
       a.dataset.nom ||= a.textContent.replace(/\s*·\s*\d+$/, ''); a.textContent = `${a.dataset.nom} · ${n}`; a.hidden = !n; });
     qsa('[data-grouper]').forEach((x) => window.__regrouper?.(x));
@@ -2273,7 +2276,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     choisirPuce(f.querySelectorAll('.puce'), b);
     qsa('#lieux-ce-soir .fiche-lieu, .lieux-fermes .fiche-lieu, .lieux-tard .fiche-lieu').forEach((l) => { l.classList.toggle('hors-ville', !!b.dataset.ville && l.dataset.ville !== b.dataset.ville); });
     qsa('#lieux-ce-soir[data-max], .lieux-tard[data-max]').forEach(replier);
-    const g = document.getElementById('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
+    const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
     qsa('[data-grouper]').forEach((x) => window.__regrouper?.(x));
   }));
 
@@ -2298,7 +2301,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // 23/11/2026 (testeur pratique) : une boulangerie qui ouvre à 5 h n'est pas « ouverte ce soir jusqu'à 5 h » : elle reste dans
       // « Toutes », pas dans les filtres d'heure (qui ne gardent que les adresses ouvertes cette nuit jusqu'à l'heure choisie).
       el.dataset.ceSoir = f || 0;
-      const fr = document.documentElement.lang === 'fr';
+      const fr = DE.lang === 'fr';
       const b = mk('p'); b.className = `tard-ce-soir${f || o ? '' : ' ferme'}`;
       const L3 = TARD || (fr ? ["Ce soir jusqu'à {h}", 'Ouvre dès {h}', 'Fermé tard ce soir'] : ['Tonight until {h}', 'Opens at {h}', 'Not open late tonight']);
       b.textContent = accMin(f ? L3[0].replace('{h}', fmt(f)) : o ? L3[1].replace('{h}', fmt(o)) : L3[2]);
@@ -2455,7 +2458,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // les lignes. Jamais sur les fiches soirée ni les pages d'info. Sans animation si « réduire les animations ».
   const mmjjSaison = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', month: '2-digit', day: '2-digit' }).format(maintenant).replace('/', '-');
   const saison = saisonDu(mmjjSaison, new URLSearchParams(location.search).get('saison'));
-  if (saison) document.documentElement.dataset.saison = saison;
+  if (saison) DE.dataset.saison = saison;
   const heroDecor = qs('main .hero');
   if (saison && MOTIFS_SAISON[saison] && heroDecor && pageAgenda(document) && pageDecor(document)) decorSaison(heroDecor, saison, reduit);
   const cartes = [...qsa('.liste .carte')];
@@ -2496,7 +2499,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   }));
 
   // --- Ce soir / En ce moment -------------------------------------------------------------------------------
-  const ceSoir = document.getElementById('ce-soir');
+  const ceSoir = byId('ce-soir');
   const soir = cartes.filter((c) => !finies.has(c) && deCeSoir(c)).sort((a, b) => enCours(b) - enCours(a) || debut(a) - debut(b));
   // plus aucune soirée ce soir à l'heure du visiteur
   if (ceSoir && !soir.length) ceSoir.hidden = true;
@@ -2527,7 +2530,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Ordinateur : grille de 8 cartes (2 rangées) puis « Voir les N autres » (style.css) ; mobile : carrousel.
       if (liste.length > 8) {
         const b = mk('button'); b.type = 'button'; b.className = 'bouton contour voir-tout-soir';
-        const fr = document.documentElement.lang === 'fr';
+        const fr = DE.lang === 'fr';
         b.textContent = fr ? `Voir les ${liste.length - 8} autres soirées` : `+ ${liste.length - 8}`;
         b.addEventListener('click', () => { rangee.classList.add('tout'); b.remove(); });
         g.append(b);
@@ -2634,6 +2637,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   document.addEventListener('click', (e) => {
     if (!e.target.closest('.reinit-filtres')) return;
     Object.assign(etat, { quand: 'tout', date: '', tri: 'date', prix: 'tout', moment: 'tout', ville: new Set(), style: new Set(), acces: new Set(), q: '', qBrut: '' });
+    compris = prixMaxTape = null; avantAuto.fait = reponseSeule = false; // B-01 (terrain 24/12)
     champs.forEach((c) => { c.value = ''; const x = c.parentElement.querySelector('.effacer'); if (x) x.hidden = true; });
     // 28/11/2026 : la recherche ne revient plus au rechargement (« ?q= » retiré de l'adresse).
     try { const u = new URL(location.href); if (u.searchParams.has('q')) { u.searchParams.delete('q'); history.replaceState(history.state, '', u.pathname + (u.search || '') + u.hash); } } catch {}
@@ -2660,7 +2664,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const ok = !(reponseSeule && etat.q) && !finies.has(c) && dansQuand(c)
         && texteOk(c)
         && (!etat.ville.size || etat.ville.has(c.dataset.ville))
-        && styleOkRech(etat.style, (c.dataset.styles || '').split(' '), texteVisible(c))
+        && styleOkRech(etat.style, (c.dataset.styles || '').split(' '), c.dataset.sv ?? texteVisible(c))
         && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10))
         && prixDansMax(p, prixMaxTape)
         && momentOk(c) && accesOk(c);
@@ -2697,7 +2701,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         qs('.liste').before(pl); }
       pl.hidden = false;
     } else if (pl) pl.hidden = true;
-    const aucune = document.getElementById('aucune');
+    const aucune = byId('aucune');
     // panel tour 19 : « museum »
     if (aucune) { aucune.hidden = visibles > 0 || !cartes.length; aucune.dataset.texte ??= aucune.textContent;
       const seulFav = etat.quand === 'favoris' && !favoris.size, sansFiltre = !filtresActifs();
@@ -2705,12 +2709,12 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     autresResultats(etat.qBrut || '', visibles);
     // 09/12/2026 (panel tour 8 : « No party for “xyzzy” yet. » puis rien) : sans aucun résultat, des pistes : Ce soir, toutes les
     // soirées (recherche effacée) et les styles les plus suivis.
-    { let pi = document.getElementById('pistes-res'); const vide = !!(etat.q && !visibles && cartes.length && aucune);
+    { let pi = byId('pistes-res'); const vide = !!(etat.q && !visibles && cartes.length && aucune);
       if (vide) {
         if (!pi) { pi = mk('p'); pi.id = 'pistes-res'; pi.className = 'liens-styles pistes-res'; aucune.after(pi); }
         const L = langueCourte(), P = PISTES_RECHERCHE[L] || PISTES_RECHERCHE.fr;
         pi.innerHTML = `<a class="bouton" href="${echap(lienLang('ce-soir/'))}">${echap(P[0])}</a><a class="bouton contour" href="${echap(lienLang(''))}#agenda" data-toutes>${echap(P[1])}</a>${[['soirees-techno/', 'Techno'], ['soirees-house/', 'House'], ['soirees-rap/', P[2]], ['soirees-latino/', P[3]]].map(([u, n]) => `<a class="puce" href="${echap(lienLang(u))}">${echap(n)}</a>`).join('')}${pistesPages(L).map(([u, n]) => `<a class="puce" href="${echap(lienLang(u))}">${echap(n)}</a>`).join('')}`;
-        pi.querySelector('[data-toutes]')?.addEventListener('click', (e) => { if (!qs('.reinit-filtres')) return; e.preventDefault(); qs('.reinit-filtres').click(); document.getElementById('agenda')?.scrollIntoView(); });
+        pi.querySelector('[data-toutes]')?.addEventListener('click', (e) => { if (!qs('.reinit-filtres')) return; e.preventDefault(); qs('.reinit-filtres').click(); byId('agenda')?.scrollIntoView(); });
         pi.hidden = false;
       } else if (pi) pi.hidden = true; }
     // rubrique qui répond (« after », « bar ouvert ») : en tête, avant les soirées
@@ -2720,17 +2724,17 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Panel tour 23 (même réponse que la couche) : « is Teufy a scam? », « kids », « spectacle cabaret » : phrase honnête + pages.
       const h = qn ? pistesHonnetes(qn, langueCourte()) : null;
       const liens = [...(r ? [[r.u, r.n]] : []), ...(h ? h.pages.filter(([u]) => !r || u !== r.u) : [])];
-      let b = document.getElementById('rac-res'); const liste = qs('.liste');
+      let b = byId('rac-res'); const liste = qs('.liste');
       if (liens.length && liste) {
         if (!b) { b = mk('p'); b.id = 'rac-res'; b.className = 'rac-res'; }
         // Panel tour 24 (curieux : « what to do with kids in Nice » : la phrase honnête était dans la liste, sous 33 soirées, à 5 700 px) :
         // juste après « Compris », sinon juste avant la liste, jamais dedans.
-        { const cp = qs('.compris'), au = document.getElementById('aucune');
+        { const cp = qs('.compris'), au = byId('aucune');
           // Panel tour 27 (curieux : « museum » : « Activities → » avant « No party for “museum” yet… » ; « is Teufy a scam? » : bonne réponse
           // suivie de « No party for “is Teufy a scam?” yet ») : la phrase d'abord, puis le bouton ; une réponse dédiée remplace « Aucune soirée ».
           if (au && !visibles && h?.info) au.hidden = true;
           if (au && !au.hidden && au.parentElement === liste.parentElement) au.after(b); else if (cp && !cp.hidden && cp.parentElement === liste.parentElement) cp.after(b); else liste.before(b); }
-        const fl = document.documentElement.dir === 'rtl' ? '←' : '→';
+        const fl = DE.dir === 'rtl' ? '←' : '→';
         b.replaceChildren(...(h?.info ? [Object.assign(mk('span'), { className: 'rac-info', textContent: h.info })] : []), ...liens.map(([u, n], i) => { const a = mk('a'); a.className = i ? 'bouton contour' : 'bouton'; a.href = `${lienLang(u)}`; a.textContent = `${n} ${fl}`; return a; })); b.hidden = false;
       } else if (b) b.hidden = true;
       // panel tour 30
@@ -2762,7 +2766,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     for (const c of cartes) { const g = c.querySelector('.genre:not(.autre-style)'); if (!g) continue; let m = c.querySelector('.autre-style');
       const t = c.hidden ? '' : texteAutreStyle(etat.style, (c.dataset.styles || '').split(' '), g.textContent, langueCourte(), c.querySelector('h3')?.textContent || '', compris?.c?.lu);
       if (!t) { m?.remove(); continue; }
-      texteVisible(c); if (!m) { m = Object.assign(mk('p'), { className: 'genre autre-style' }); g.after(m); } m.textContent = t; }
+      texteVisible(c); if (!m) { m = Object.assign(mk('p'), { className: 'genre autre-style' }); g.after(m); } m.textContent = t.replace(/\s*[(（].*$/, ''); }
   }
   // Panel tour 26 (curieux : « hip hop tonight », « live music tonight ») : pendant une recherche par style, les soirées marquées « Autre
   // style annoncé » passent en fin de liste, sous « Autres idées », quand des soirées du style sont montrées ; remises à leur place ensuite.
@@ -2777,6 +2781,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     blocAutres.append(Object.assign(mk('h2'), { textContent: (AUTRES_IDEES[langueCourte()] || AUTRES_IDEES.fr).replace(/\s*[:：]\s*$/, '') }), Object.assign(mk('div'), { className: 'grille' }));
     liste.append(blocAutres);
     for (const c of autres) { const m = document.createComment('autre'); c.replaceWith(m); placesAutres.set(c, m); blocAutres.lastChild.append(c); }
+    if (!etat.q) qsa('.nb-res').forEach((p) => { p.textContent = nb(vis.length - autres.length); }); // B-05
   }
   // Tri : par date (groupé par jour, comme la page), ou en une seule liste par prix ou par soirées les plus attendues.
   const places = new Map();
@@ -2821,9 +2826,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // Résumé du choix dans le titre du menu (« Nice, Cannes », « Techno +2 »…).
     const choix = g.closest('details')?.querySelector('.choix');
     if (choix) {
-      const actifs = [...g.querySelectorAll('button.actif')].map((b) => b.textContent.trim());
-      choix.textContent = g.dataset.filtre === 'quand' && etat.quand === 'date' ? new Intl.DateTimeFormat(T.locale, { day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : actifs.length > 2 ? `${actifs[0]} +${actifs.length - 1}` : actifs.join(', ');
-      g.closest('details').classList.toggle('filtre-actif', g.dataset.filtre === 'tri' ? etat.tri !== 'date' : g.dataset.filtre === 'quand' ? etat.quand !== 'tout' : !g.querySelector('button[data-v="tout"].actif'));
+      const pt = g.dataset.filtre === 'prix' && prixMaxTape && etat.prix === 'tout', actifs = pt ? [pucePrix(langueCourte(), prixMaxTape)] : [...g.querySelectorAll('button.actif')].map((b) => b.textContent.trim());
+      choix.textContent = g.dataset.filtre === 'quand' && etat.quand === 'date' ? new Intl.DateTimeFormat(T.locale, { day: 'numeric', month: 'short' }).format(new Date(etat.date + 'T12:00:00Z')) : actifs.length > 2 ? `${actifs[0]} +${actifs.length - 1}` : actifs.join({ zh: '、', ar: '، ' }[langueCourte()] || ', ');
+      g.closest('details').classList.toggle('filtre-actif', g.dataset.filtre === 'tri' ? etat.tri !== 'date' : g.dataset.filtre === 'quand' ? etat.quand !== 'tout' : pt || !g.querySelector('button[data-v="tout"].actif'));
     }
   });
   const demanderPosition = () => new Promise((ok) => {
@@ -2865,7 +2870,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // 23/11/2026 (testeur visuel, tablette) : la liste sortait de l'écran (« Trier » de -55 px à 339 px) : on la recale.
     const p = d.querySelector(':scope>.groupe'); if (!p) return;
     p.style.translate = '';
-    const r = p.getBoundingClientRect(), W = document.documentElement.clientWidth;
+    const r = p.getBoundingClientRect(), W = DE.clientWidth;
     const dx = r.right > W - 12 ? W - 12 - r.right : r.left < 12 ? 12 - r.left : 0;
     // 03/12/2026 (contrôle terrain, tablette 768 px) : un menu resté ouvert (choix multiples) recouvrait le titre « Trier » de la
     // ligne suivante : toucher « Trier » cochait « Tous les sons ». La liste descend sous les titres qu'elle recouvrirait.
@@ -2887,7 +2892,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // exemple court (data-ph-court) sous 480 px, l'exemple complet au-delà.
   const mqCourt = matchMedia('(max-width:480px)'), exempleCourt = () => champs.forEach((c) => { if (!c.dataset.phCourt) return; c.dataset.phLong ??= c.placeholder; c.placeholder = mqCourt.matches ? c.dataset.phCourt : c.dataset.phLong; });
   exempleCourt(); mqCourt.addEventListener?.('change', exempleCourt);
-  const aucuneP = document.getElementById('aucune'); if (aucuneP) aucuneP.dataset.texte = aucuneP.textContent;
+  const aucuneP = byId('aucune'); if (aucuneP) aucuneP.dataset.texte = aucuneP.textContent;
   let minuteur = 0;
   const qSansIntention = (q) => sansMotsIntention(q, [...cartes.map((k) => k.dataset.q), ...(INDEX || []).map((x) => x.q)])?.q ?? q;
   const chercher = (v, source) => {
@@ -2941,7 +2946,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   const SYN = { ...SYN_RECHERCHE };
   const restaurer = () => { if (!avantAuto.fait) return; Object.assign(etat, { quand: avantAuto.quand, date: avantAuto.date, prix: avantAuto.prix, moment: avantAuto.moment, ville: new Set(avantAuto.ville), style: new Set(avantAuto.style), acces: new Set(avantAuto.acces) }); avantAuto.fait = false; };
   const sauverAvant = () => { Object.assign(avantAuto, { fait: true, quand: etat.quand, date: etat.date, prix: etat.prix, moment: etat.moment, ville: [...etat.ville], style: [...etat.style], acces: [...etat.acces] }); };
-  const compte = () => cartes.filter((c) => { const p = c.dataset.prix === '' ? null : +c.dataset.prix; return !finies.has(c) && dansQuand(c) && texteOk(c) && (!etat.ville.size || etat.ville.has(c.dataset.ville)) && styleOkRech(etat.style, (c.dataset.styles || '').split(' '), texteVisible(c)) && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10)) && prixDansMax(p, prixMaxTape) && momentOk(c) && accesOk(c); }).length;
+  const compte = () => cartes.filter((c) => { const p = c.dataset.prix === '' ? null : +c.dataset.prix; return !finies.has(c) && dansQuand(c) && texteOk(c) && (!etat.ville.size || etat.ville.has(c.dataset.ville)) && styleOkRech(etat.style, (c.dataset.styles || '').split(' '), c.dataset.sv ?? texteVisible(c)) && (etat.prix === 'tout' || (etat.prix === 'gratuit' ? p === 0 : p != null && p < 10)) && prixDansMax(p, prixMaxTape) && momentOk(c) && accesOk(c); }).length;
   let compris = null;
   // Panel tour 22 : prix maximum tapé (« moins de 30 euros ») : un vrai filtre, jamais retiré quand la recherche s'élargit.
   let prixMaxTape = null;
@@ -2950,7 +2955,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // 20/11/2026 : le site charge app.min.js ; l'ancien sélecteur (« app.js ») ne le trouvait pas, et l'index de recherche était
   // demandé à côté de la page (introuvable dans /en/, /es/… : « autres résultats » absents hors du français).
   const RACINE = (qs('script[src*="site/app"]')?.src || '').replace(/site\/app(\.min)?\.js.*$/, '');
-  const LANGUE = document.documentElement.lang || 'fr', PRE = LANGUE.startsWith('fr') ? '' : `${LANGUE.slice(0, 2)}/`;
+  const LANGUE = DE.lang || 'fr', PRE = LANGUE.startsWith('fr') ? '' : `${LANGUE.slice(0, 2)}/`;
   let INDEX = null, dernierQ = null;
   // Panel tour 23 : statut d'un lieu de l'index ce soir (horaires publiés h, saison sa, soirées so) : même calcul que les fiches.
   const instantLieux = instantParis(maintenant);
@@ -2980,7 +2985,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   async function autresResultats(qBrut, visibles) {
     const q = aliasRech(norm(qBrut).replace(/[^a-z0-9]+/g, ' ').trim());
     if (q === dernierQ) return; dernierQ = q;
-    let bloc = document.getElementById('autres-res');
+    let bloc = byId('autres-res');
     if (!q || q.length < 3) { if (bloc) bloc.hidden = true; nbLieuxTete = 0; majNbRes(); organisateursListe(''); return; }
     const avaitIndex = !!INDEX;
     try { INDEX ||= indexSaison(await (await fetch(`${RACINE}site/recherche.json`)).json(), auj); } catch { return; }
@@ -3007,13 +3012,13 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (compris?.c && compris.raison === 'mots' && !compris.sansFiltres) { const h = textePasCeSoir(compris.c, compris.raison, langueCourte()) || texteSansMot(compris.c, compris.raison, langueCourte(), enTete ? trouves : [], etat.qBrut); if (h !== compris.honnete) { compris.honnete = h; majCompris(); } }
     // 08/12/2026 (panel tour 5) : un seul message « aucune soirée », puis ce que Teufy propose à la place (dessous).
     if (!bloc) { bloc = mk('div'); bloc.id = 'autres-res'; bloc.className = 'autres-res';
-      const aucune = document.getElementById('aucune'); if (aucune) aucune.after(bloc); else qs('.liste')?.before(bloc); }
+      const aucune = byId('aucune'); if (aucune) aucune.after(bloc); else qs('.liste')?.before(bloc); }
     if (!bloc) return;
     bloc.hidden = !trouves.length;
     bloc.classList.toggle('en-tete', enTete);
     // En tête : avant la rubrique, le « Compris » et la liste (jamais dans la liste, où se trouve « Aucune soirée » sur l'accueil).
     if (enTete) { const liste = document.querySelector('.liste'); const ref = liste && [...liste.parentElement.children].find((e) => e.id === 'rac-res' || e.classList.contains('compris') || e === liste); if (ref && ref !== bloc) ref.before(bloc); }
-    else { const aucune = document.getElementById('aucune'), liste = qs('.liste');
+    else { const aucune = byId('aucune'), liste = qs('.liste');
       // Panel tour 26 : des festivals hors saison seulement (« jazz » en décembre) : après les soirées à venir, jamais avant.
       if (visibles && liste && trouves.length && trouves.every((x) => festivalHorsSaison(x, auj))) { if (liste.nextElementSibling !== bloc) liste.after(bloc); }
       else if (aucune && bloc.previousElementSibling !== aucune) aucune.after(bloc); }
@@ -3109,7 +3114,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (!lu.length) etat.q = etat.q.split(' ').filter((w) => !VIDES_RECHERCHE.has(w)).join(' ') || etat.q;
     if (!lu.length) { sansFiltres(); return; }
     sauverAvant();
-    const tenter = (o) => { prixMaxTape = o.prixLibre ? null : c.prixMax || null; etat.q = o.q; etat.quand = o.quand || 'tout'; etat.date = o.date || ''; etat.jourSem = o.jourSem; etat.prix = o.prix || 'tout'; etat.ville = new Set(o.ville); etat.style = new Set(o.style); etat.acces = new Set([...o.acces].filter((a) => a !== 'pres' || position)); return compte(); };
+    const tenter = (o) => { prixMaxTape = o.prixLibre ? null : c.prixMax || null; etat.q = o.q; etat.quand = o.quand || 'tout'; etat.date = o.date || ''; etat.jourSem = o.jourSem; etat.prix = o.prix || (o.prixLibre ? 'tout' : avantAuto.prix); etat.ville = new Set(o.ville); etat.style = new Set(o.style); etat.acces = new Set([...o.acces].filter((a) => a !== 'pres' || position)); return compte(); };
     const etapes = etapesRecherche(c);
     let choisi = null;
     // Panel tour 26 : même règle que la couche (chercherSoireesRech) : une date élargie qui ne montre que des soirées d'un autre style
@@ -3163,11 +3168,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     x.addEventListener('click', () => { champs.forEach((c) => { c.value = ''; }); chercher('', null); });
     bloc.replaceChildren(p, ...puces, x);
     // panel tour 24 : « Compris », puis la piste
-    { const r = document.getElementById('rac-res'); if (r && r.parentElement === bloc.parentElement && bloc.nextElementSibling !== r) bloc.after(r); }
+    { const r = byId('rac-res'); if (r && r.parentElement === bloc.parentElement && bloc.nextElementSibling !== r) bloc.after(r); }
     if (compris.restos) { const a = Object.assign(mk('a'), { className: 'lien', href: `${T.base || '/'}${T.langue && T.langue !== 'fr' ? T.langue + '/' : ''}ce-soir/#manger-tard`, textContent: T.ouManger }); bloc.append(a); }
     bloc.hidden = false;
   }
-  const agenda = document.getElementById('agenda');
+  const agenda = byId('agenda');
   // Entrée : la rubrique qui répond (clubs d'une ville, raccourci, page pro), avec les surnoms de la couche (panel tour 31 : « un bar sympa »).
   const allerRubrique = (v) => { const q = aliasRech(norm(v).replace(/[^a-z0-9]+/g, ' ').trim()), cv = clubsDeLaVille(q), u = cv ? lienClubsVille(cv, q) : raccourciSeul(q, RACCOURCIS) || destinationEntree(norm(v)); if (u) location.href = `${RACINE}${PRE}${u}`; return !!u; };
   champs.forEach((c) => {
@@ -3284,7 +3289,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // enfants, sécurité : la phrase et sa rubrique seulement, aucune soirée listée (interpreter)
   let reponseSeule = false;
   function teteReponse() {
-    let b = document.getElementById('reponse-res');
+    let b = byId('reponse-res');
     const liste = qs('.liste'), brut = etat.qBrut || '';
     const cacher = () => { if (b && !b.hidden) { b.hidden = true; nbLieuxTete = 0; majNbRes(); } };
     if (!liste || aliasRech(norm(brut).replace(/[^a-z0-9]+/g, ' ').trim()).length < 2) { cacher(); return; }
@@ -3293,7 +3298,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (!teteActive(r)) { cacher(); return; }
     // Panel tour 29 : recherche de lieu (« bar de tapas en Niza ») : les lieux seuls, sans soirées élargies sans rapport.
     if (r.lieuSeul && !reponseSeule) { reponseSeule = true; compris = null; majCompris(); appliquer(); return; }
-    const fl = document.documentElement.dir === 'rtl' ? '←' : '→';
+    const fl = DE.dir === 'rtl' ? '←' : '→';
     const lien = (x, d) => `<a class="autre${x.i ? ' avec-vignette' : ''}${x.ro || festivalHorsSaison(x, auj) ? ' couche-ferme' : ''}" href="${echapper(`${RACINE}${PRE}${x.u}`)}">${x.i ? `<img class="couche-vignette" src="${echapper(`${RACINE}${x.i}`)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<b>${echapper(nomIndex(x.n, L))}</b><small>${echapper(d.filter(Boolean).join(' · '))}</small><span aria-hidden="true">${fl}</span></a>`;
     const bloc = (titre, info, html) => (html ? `<div class="autres-res"><p class="pied-titre">${echapper(titre)}</p>${info ? `<p class="rac-info">${echapper(info)}</p>` : ''}<div class="autres-liste">${html}</div></div>` : '');
     const jour = bloc(r.titreJour, '', r.oJ.map((o) => lien(o.x, [descIndex(o.x.d, L), `${heureLangue(o.de === '24:00' ? '00:00' : o.de, L)} – ${heureLangue(o.a, L)}`])).join(''));
@@ -3306,7 +3311,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     b.hidden = false;
     // Une seule réponse : plus de « Aucune soirée pour … », ni la piste, ni les lieux du dessous (déjà dans la tête).
     for (const id of ['aucune', 'rac-res', 'autres-res']) { const e = document.getElementById(id); if (e) e.hidden = true; }
-    if (pages || r.lieux.length || r.oJ.length) { const e = document.getElementById('pistes-res'); if (e) e.hidden = true; }
+    if (pages || r.lieux.length || r.oJ.length) { const e = byId('pistes-res'); if (e) e.hidden = true; }
     if (reponseSeule) qs('.compris')?.setAttribute('hidden', '');
     nbLieuxTete = r.lieux.length + r.oJ.length; majNbRes();
   }
@@ -3314,7 +3319,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   if (couche && champC) {
     const resC = couche.querySelector('.couche-res'), formC = couche.querySelector('form');
     let minuteurC = 0;
-    const L = langueCourte(), RTL = document.documentElement.dir === 'rtl' || L === 'ar';
+    const L = langueCourte(), RTL = DE.dir === 'rtl' || L === 'ar';
     const fmtJour = (j) => { try { return new Intl.DateTimeFormat(T.locale || 'fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${j}T12:00:00Z`)); } catch { return j; } };
     // Panel tour 23 (concurrents, autres) : prix écrits comme sur les cartes (« 15,99 € », jamais « 15.99 € ») ; en arabe, chaque morceau
     // isolé (<bdi>) pour que « 5 € · Nice » ne s'affiche pas « € Nice · 5 », et la flèche dans le sens de lecture.
@@ -3355,7 +3360,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     }
     formC.id = 'couche-form';
     // Fermeture : le script de l'en-tête rend la page de derrière active et remet le focus sur la loupe (panel tour 23, WCAG 2.4.3).
-    const fermerC = (rendreFocus = true) => { if (window.teufyFermerRecherche) window.teufyFermerRecherche(rendreFocus); else { couche.hidden = true; document.documentElement.classList.remove('rech-ouverte'); } };
+    const fermerC = (rendreFocus = true) => { if (window.teufyFermerRecherche) window.teufyFermerRecherche(rendreFocus); else { couche.hidden = true; DE.classList.remove('rech-ouverte'); } };
     window.teufyCouche = () => { rendre(); charger().then(rendre); };
     champC.addEventListener('input', () => { clearTimeout(minuteurC); minuteurC = setTimeout(rendre, 60); if (!chargement) charger().then(rendre); });
     formC.addEventListener('submit', (e) => {
@@ -3431,7 +3436,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     feuille.querySelector('.feuille-corps').append(filtres);
     filtres.querySelectorAll('details.filtre').forEach((d) => { d.open = true; });
     document.body.append(feuille);
-    document.documentElement.classList.add('bloque');
+    DE.classList.add('bloque');
     document.body.style.top = `-${scrollAvant}px`;
     flottant.hidden = true;
     feuille.querySelector('.feuille-fond').addEventListener('click', fermer);
@@ -3458,7 +3463,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     filtres.querySelectorAll('details.filtre').forEach((d) => d.removeAttribute('open'));
     place.style.minHeight = '';
     feuille.remove(); feuille = null;
-    document.documentElement.classList.remove('bloque');
+    DE.classList.remove('bloque');
     document.body.style.top = '';
     scrollTo({ top: scrollAvant, behavior: 'instant' });
     // Filtres changés : on montre le début des résultats ; sinon on reste exactement où on était.
@@ -3493,10 +3498,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const y = scrollY, d = y - dernierY;
       if (Math.abs(d) > 6) { versLeBas = d > 0; dernierY = y; }
       majFlottant(); if (haut) haut.hidden = mobile.matches || y < Math.max(900, innerHeight * 1.5);
-      document.documentElement.classList.toggle('defile-bas', versLeBas && y > 300);
+      DE.classList.toggle('defile-bas', versLeBas && y > 300);
       // Barre d'onglets : cachée en descendant (lecture), revient en remontant ou en bas de page.
-      const enBas = innerHeight + y >= document.documentElement.scrollHeight - 40;
-      document.documentElement.classList.toggle('onglets-caches', versLeBas && y > 300 && !enBas && !document.documentElement.classList.contains('menu-ouvert'));
+      const enBas = innerHeight + y >= DE.scrollHeight - 40;
+      DE.classList.toggle('onglets-caches', versLeBas && y > 300 && !enBas && !DE.classList.contains('menu-ouvert'));
     });
   }, PAS);
 
@@ -3648,7 +3653,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       return h;
     };
     const mesurer = () => {
-      const html = document.documentElement, ecran = innerHeight || 1;
+      const html = DE, ecran = innerHeight || 1;
       const [tete, ...autres] = collants[0].matches('.barre') ? collants : [null, ...collants];
       const hTete = tete ? hauteur(tete) : 0, total = hTete + autres.reduce((n, el) => n + hauteur(el), 0);
       html.classList.toggle('collants-lourds', total > ecran * 0.22);
@@ -3699,7 +3704,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // pages sans filtres (festivals, fiche soirée, lieux…)
   majFlottant();
   // 08/12/2026 : l'accueil n'a plus de champ dans l'agenda, la loupe mène au champ du haut (#recherche-hero).
-  const allerRecherche = (doux) => { const ici = document.getElementById('recherche'), c = ici || document.getElementById('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus(PSC), doux ? 350 : 80); return true; };
+  const allerRecherche = (doux) => { const ici = byId('recherche'), c = ici || byId('recherche-hero'), cible = ici ? agenda : c?.closest('form, .hero-recherche') || c; if (!c || !cible) return false; cible.scrollIntoView({ behavior: doux && !reduit ? 'smooth' : 'auto', block: ici ? 'start' : 'center' }); setTimeout(() => c.focus(PSC), doux ? 350 : 80); return true; };
   // Panel tour 22 : la loupe ouvre la couche de recherche (script de l'en-tête, SCRIPT_COUCHE de src/site.mjs) ; ces chemins ne servent
   // plus que si la couche manque (ancienne page en cache). Arrivée sur …/#recherche : la couche s'ouvre aussi.
   const ouvrirCouche = () => !!(document.getElementById('couche-rech') && window.teufyOuvrirRecherche?.());
@@ -3707,11 +3712,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   qs('a.loupe[href="#recherche"]')?.addEventListener('click', (e) => { if (allerRecherche(true)) e.preventDefault(); });
   addEventListener('hashchange', () => { if (location.hash === '#recherche' && !ouvrirCouche()) allerRecherche(true); });
   // --- Navigation mobile : menu plein écran + barre d'onglets (Agenda, Ce soir, Chercher, Favoris, Menu) ---------
-  const menu = document.getElementById('menu');
+  const menu = byId('menu');
   let avantMenu = null;
   // terrain 12/12 : le bouton Retour du téléphone ferme le menu plein écran au lieu de quitter la page
-  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; document.documentElement.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus(PSC); };
-  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; document.documentElement.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus(PSC); history.state?.menu || history.pushState({ menu: 1 }, ''); };
+  const fermerMenu = () => { if (!menu || menu.hidden) return; menu.hidden = true; DE.classList.remove('menu-ouvert'); if (history.state?.menu) history.back(); else if (location.hash === '#menu') history.replaceState(null, '', location.pathname + location.search); avantMenu?.focus(PSC); };
+  const ouvrirMenu = () => { if (!menu) return; avantMenu = document.activeElement; menu.hidden = false; DE.classList.add('menu-ouvert'); menu.querySelector('.menu-corps').scrollTop = 0; menu.querySelector('.menu-x').focus(PSC); history.state?.menu || history.pushState({ menu: 1 }, ''); };
   addEventListener('popstate', () => history.state?.menu || fermerMenu());
   // terrain 16/12 : retour sur l'entrée du menu après un lien suivi : une seule pression sur Retour
   const revenir = () => (history.state?.menu || location.hash == '#menu') && (menu?.hidden ? history.back() : fermerMenu()); addEventListener('pageshow', revenir);
@@ -3756,7 +3761,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // chinois ou arabe arrivait sur une page française sans le savoir). Petit bandeau en bas, jamais pour un visiteur dont le
   // navigateur est en français, jamais de redirection forcée ; « × » le referme pour de bon sur cet appareil.
   try {
-    const l = langueProposee(document.documentElement.lang, navigator.languages?.length ? navigator.languages : [navigator.language]);
+    const l = langueProposee(DE.lang, navigator.languages?.length ? navigator.languages : [navigator.language]);
     const alt = l && qs(`link[rel="alternate"][hreflang="${l}"]`);
     let refus = false; try { refus = !!localStorage.getItem('teufy-langue-refus'); } catch {}
     if (alt && !refus) {
@@ -3771,7 +3776,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Panel tour 5 : la place est réservée dès le premier affichage (.pl-place, classe « pl » posée dans l'en-tête) :
       // le bandeau s'y glisse sans décaler la page.
       const place = qs('.pl-place');
-      if (place) { document.documentElement.classList.add('pl'); b.classList.add('dans-page'); place.append(b); b.querySelector('button').addEventListener('click', () => { document.documentElement.classList.remove('pl'); }); }
+      if (place) { DE.classList.add('pl'); b.classList.add('dans-page'); place.append(b); b.querySelector('button').addEventListener('click', () => { DE.classList.remove('pl'); }); }
       else if (main) { b.classList.add('dans-page'); main.before(b); } else {
         // Page sans <main> (cas de secours) : fixé en bas, au-dessus des éléments fixés (onglets, barre Billets), comme avant.
         const placer = () => {
@@ -3820,7 +3825,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // Carrousels (Ce soir, photos) : flèches sur ordinateur à la place de la barre de défilement du navigateur ;
   // elles disparaissent au début et à la fin ; un fondu signale qu'il reste des cartes à droite.
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    const en = document.documentElement.lang !== 'fr';
+    const en = DE.lang !== 'fr';
     qsa('.rangee, .photos').forEach((r) => {
       if (r.parentElement.querySelector(':scope > .fleche')) return;
       r.parentElement.classList.add('a-fleches');
@@ -3874,7 +3879,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
   // fiche et revient au retour, une fine barre corail montre que la page suivante charge. Le nom « affiche-soiree » est
   // posé ici au dernier moment, sur un seul élément de la page (deux éléments du même nom annulent la transition) ;
   // les pages déjà en ligne (sans le nom dans leur style) en profitent aussi. Navigateurs sans transitions : rien ne change.
-  const html = document.documentElement, NOM = 'affiche-soiree';
+  const html = DE, NOM = 'affiche-soiree';
   const reduit = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const visuelCarte = (c) => c?.querySelector('.affiche img.principale, .affiche .vignette') || null;
   const visuelFiche = () => qs('.fiche-affiche > img:not(.fond-flou), .fiche-affiche > .affiche-fiche');

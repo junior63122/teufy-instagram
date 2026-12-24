@@ -1424,7 +1424,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       // Décision du comité du 19/12/2026 (« prix-sur-place ») : prix sur place plus bas écrit par l'organisateur, montré seulement sur la fiche.
       surPlace: typeof e.prix_sur_place === 'number' && e.prix_sur_place > 0 && e.prix_sur_place < 500 ? e.prix_sur_place : null,
       prixCondition: typeof e.prix_condition === 'string' ? e.prix_condition.trim().slice(0, 60) : '', verifieSur: /^https:\/\/[^\s"<>]+$/.test(e._verifie_sur?.url || '') ? { url: e._verifie_sur.url, champs: (e._verifie_sur.champs || []).filter((k) => typeof k === 'string') } : null,
-      festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''}`),
+      festival: RE_FESTIVAL.test(`${e.name} ${(e.tags || []).join(' ')}`), etudiant: RE_ETUDIANT.test(`${e.name} ${(e.tags || []).join(' ')} ${e.public_cible || ''} ${e.accroche || ''}`), /* B-03 (terrain 24/12) : l'accroche compte, comme sur la page Soirées étudiantes */
     };
   };
   const soirees = [];
@@ -1559,9 +1559,12 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       const tr = (x) => trad(lang, x);
       // Panel tour 32 : tutoiement des textes repris, sur le site français seulement (les traductions gardent leur clé de cache).
       const trT = (x) => (lang === 'fr' ? tutoiement(x) : tr(x));
-      const sl = soirees.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: trT(s.accroche), description: trT(s.description) })); // panel tour 14 : titres génériques traduits à la main
-      const sf = soireesFrance.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: trT(s.accroche) }));
-      const so = soireesOccitanie.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), accroche: trT(s.accroche), description: trT(s.description) }));
+      // Contrôle terrain du 24/12 (B-06, AG-03) : « Concert » et les styles écrits sur la carte sont lus sur la soirée française,
+      // jamais sur sa traduction (Keen V devenait « Fiesta » en espagnol ; « Concerts · Live » : 23 soirées en fr, 17 en es).
+      const vf = (s) => ({ concert: estConcertAssis(s), ...(lang === 'fr' ? {} : { sv: stylesEcritsFr(s) }) });
+      const sl = soirees.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), ...vf(s), accroche: trT(s.accroche), description: trT(s.description) })); // panel tour 14 : titres génériques traduits à la main
+      const sf = soireesFrance.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), ...vf(s), accroche: trT(s.accroche) }));
+      const so = soireesOccitanie.map((s) => ({ ...s, nom: titreTraduit(s.nom, lang), ...vf(s), accroche: trT(s.accroche), description: trT(s.description) }));
       const ctx = (chemin) => ({ lang, t, tr, chemin, base: '../'.repeat((lang === 'fr' ? 0 : 1) + chemin.split('/').filter(Boolean).length), compte, T, maj: majTexte(t), actus, partenaires, lieux, festivalsGuide, posts });
       const ajoute = (chemin, f) => pages.push([`${P}${chemin}`, f(ctx(chemin))]);
       ajoute('', (c) => page({ ...c, soirees: sl, posts, now }));
@@ -2112,6 +2115,22 @@ export const villeLangue = (ville, t, lang) => { if (lang !== 'ar' && lang !== '
 // Même règle pour la ligne « lieu, ville » de la carte (panel tour 30) : en arabe et en chinois, le lieu garde son nom (isolé du
 // sens de lecture) et la ville est écrite dans la langue de la page quand le site a sa traduction.
 const ouCarte = (s, t, lang) => { if (lang !== 'ar' && lang !== 'zh') return esc(lieuEtVille(s)); const v = lieuEtVille(s) === (s.lieu || '') ? '' : s.ville; const l = s.lieu ? `<bdi>${esc(s.lieu)}</bdi>` : ''; return [l, v ? esc(villeLangue(v, t, lang)) : ''].filter(Boolean).join(lang === 'ar' ? '، ' : '，'); };
+// AG-03 (terrain 24/12) : styles écrits sur la carte française (genres, titre, accroche, lieu), avec les mots du filtre de
+// site/app.js (SYN_RECHERCHE.style, lus dans le script : une seule liste). Sur les pages traduites, data-sv remplace le texte
+// traduit de la carte pour le filtre Styles (app.js, styleOkRech) : le même résultat dans les 6 langues.
+let MOTS_STYLE = null;
+export const motsStyleApp = (js = readFileSync(path.join(SITE, 'app.js'), 'utf8')) => {
+  const f = {};
+  for (const g of (js.match(/style: synFam\('([^']+)'\)/)?.[1] || '').split(';')) { const [v, l = ''] = g.split(':');
+    for (const k of l.split('|')) { const m = k.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); if (m && m !== 'electro' && m.split(' ').every((w) => w.length > 1)) (f[v] ||= []).push(m); } }
+  return f;
+};
+export const stylesEcritsFr = (s = {}) => {
+  MOTS_STYLE ||= motsStyleApp();
+  const { titre, sous } = titreFiche(s, 'fr'), ph = s.accroche || ((s.description || '').match(/^[^.!?]{12,140}[.!?]/)?.[0] || '');
+  const t = ` ${sansAccent([s.genres ? genresCarte(s.genres) : '', titre, sous, ph, lieuEtVille(s)].join(' ')).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+  return Object.entries(MOTS_STYLE).filter(([, ms]) => ms.some((m) => t.includes(` ${m} `))).map(([v]) => v).join(' ');
+};
 function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compacte = false, enListe = false }) {
   const s = sansProgramme(s0);
   const prix = prixAvecCondition(s, t);
@@ -2128,7 +2147,7 @@ function carte(s0, { t, base, lang, vedette = false, prioritaire = false, compac
   const imgP = prioritaire ? img.replace(/loading="lazy"/g, 'loading="eager" fetchpriority="high"') : img;
   const acces = accesDe(s);
   const promo = promoDe(s);
-  return `<article class="carte${vedette ? ' vedette' : ''}" data-acces="${acces.join(' ')}" data-id="${s.id}" data-jour="${s.jour}"${aVisuel(s) ? ' data-visuel="1"' : '' /* panel tour 20 : le navigateur garde « visuel d\'abord » quand il re-trie (app.js, ordreSuite) */} data-debut="${esc(debutLd(s.debut)) /* contrôle terrain 12/12 : « minuit » (23h59 des billetteries) = 00h00 partout, comme le JSON-LD et le .ics */}"${finAffichage(s) ? ` data-fin="${new Date(finAffichage(s)).toISOString()}"` : ''} data-heure="${esc(heureDe(s, t))}" data-ville="${s.filtreVille}" data-commune="${esc(slug(s.ville || ''))}" data-styles="${s.styles.join(' ')}" data-prix="${s.prix ?? ''}" data-moment="${enJournee(s) ? 'jour' : 'nuit'}" data-buzz="${s.buzz ?? ''}" data-lat="${s.lat ?? ''}" data-lng="${s.lng ?? ''}"${s.approx ? ' data-approx="1"' : ''} data-q="${esc(q)}">
+  return `<article class="carte${vedette ? ' vedette' : ''}" data-acces="${acces.join(' ')}" data-id="${s.id}" data-jour="${s.jour}"${aVisuel(s) ? ' data-visuel="1"' : '' /* panel tour 20 : le navigateur garde « visuel d\'abord » quand il re-trie (app.js, ordreSuite) */} data-debut="${esc(debutLd(s.debut)) /* contrôle terrain 12/12 : « minuit » (23h59 des billetteries) = 00h00 partout, comme le JSON-LD et le .ics */}"${finAffichage(s) ? ` data-fin="${new Date(finAffichage(s)).toISOString()}"` : ''} data-heure="${esc(heureDe(s, t))}" data-ville="${s.filtreVille}" data-commune="${esc(slug(s.ville || ''))}" data-styles="${s.styles.join(' ')}" data-prix="${s.prix ?? ''}" data-moment="${enJournee(s) ? 'jour' : 'nuit'}" data-buzz="${s.buzz ?? ''}" data-lat="${s.lat ?? ''}" data-lng="${s.lng ?? ''}"${s.approx ? ' data-approx="1"' : ''} data-q="${esc(q)}"${s.sv != null ? ` data-sv="${esc(s.sv)}"` : ''}>
   <a class="affiche${s.affiche ? '' : ' sans'}${s.affiche && s.dims && (s.dims[0] / s.dims[1] > 0.95 || s.dims[0] < 560) ? ' entiere' : ''}${estPaysage(s) ? ' paysage' : ''}${s.affiche && !compacte && (s.programme || estProgramme(s.affiche)) ? ' programme' : ''}" href="${lien}" tabindex="-1" aria-hidden="true"${(() => { const st = [s.affiche && teinte(s.affiche) ? `--teinte:${teinte(s.affiche)}` : '', ratioPaysage(s) ? `--ar:${ratioPaysage(s)}` : ''].filter(Boolean).join(';'); return st ? ` style="${st}"` : ''; })()}>${imgP}<span class="date">${esc(dateCourte(s.debut, t))}</span>${enJournee(s) ? `<span class="moment-jour">${esc(t.enJournee)}</span>` : ''}${s.ville ? `<span class="ville-tag">${esc(villeLangue(s.ville, t, lang))}</span>` : ''}</a>
   <button type="button" class="coeur"${nomAcc(t.ajouterFav, s)} aria-pressed="false"></button>
   <div class="infos">
@@ -2761,7 +2780,7 @@ const PAS_UN_STYLE = /^(club|clubbing|soir[ée]e|bar|live|f[êe]te|party|after|b
 // (s.stylePage), le mot affiché est celui du style de la page (le genre de la soirée qui lui correspond, « Trap »), jamais un autre.
 export const styleAffiche = (s, t, lang = 'fr') => {
   // 17/12/2026 (comité, « concerts-assis-agenda ») : un concert ou un spectacle en salle s'affiche « Concert », jamais comme une soirée.
-  if (estConcertAssis(s)) return trad(lang, 'Concert');
+  if (s.concert ?? estConcertAssis(s)) return trad(lang, 'Concert');
   const genres = String(s.genres || '').split(' · ').map((x) => x.trim()).filter((x) => x && !PAS_UN_STYLE.test(x));
   const traduit = (g) => (lang === 'fr' ? g : (genresLangue(g, lang) !== g ? genresLangue(g, lang) : trad(lang, g)));
   if (s.stylePage && (s.styles || []).includes(s.stylePage)) {

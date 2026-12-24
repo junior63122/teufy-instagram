@@ -275,6 +275,27 @@ const B = process.env.BASE || 'http://localhost:8765/';
       const last = [...row.querySelectorAll('a,button')].pop(); last.focus(); await new Promise((f) => setTimeout(f, 400));
       const a = last.getBoundingClientRect(), z = row.getBoundingClientRect(); return Math.round(Math.max(0, Math.min(a.right, z.right) - Math.max(a.left, z.left)) / a.width * 100); });
     ok('Clavier (arabe) : la puce qui a le focus est visible dans sa rangée', r === null || r >= 95, `${r} % visible`); await c.close(); }
+  // Contrôle terrain du 24/12/2026 (agenda et recherche) : un contexte neuf par scénario (les filtres sont gardés dans la session).
+  { const neuf = async (u) => { const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const x = await c.newPage(); await x.goto(B + u, { waitUntil: 'networkidle' }); return x; };
+    const tape = async (x, q) => { const i = x.locator('.filtres .recherche input, .hero-recherche input').first(); await i.fill(q); await i.press('Enter'); await x.waitForTimeout(900); };
+    const choix = (x, f) => x.evaluate((f) => document.querySelector(`details[data-bloc="${f}"] .choix`)?.textContent.trim(), f);
+    const ids = (x) => x.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).map((c) => c.dataset.id).sort().join(' '));
+    // B-01
+    { const x = await neuf('agenda/'); await tape(x, 'house'); await x.click('.reinit-filtres'); await x.waitForTimeout(500);
+      ok('B-01 : « Tout effacer » retire le bandeau « Compris : House »', await x.evaluate(() => !document.querySelector('.compris:not([hidden])'))); await x.context().close(); }
+    // B-02
+    { const x = await neuf('agenda/'); await x.evaluate(() => document.querySelector('.filtres .groupe[data-filtre="prix"] button[data-v="10"]')?.click()); await x.waitForTimeout(300); await tape(x, 'techno nice');
+      const p = await x.evaluate(() => [...document.querySelectorAll('.liste .carte')].filter((c) => c.offsetParent).map((c) => c.dataset.prix));
+      ok('B-02 : le filtre Prix posé à la main reste après « techno nice »', /10/.test(await choix(x, 'prix')) && p.every((v) => v !== '' && +v < 10), `${await choix(x, 'prix')} ; prix ${p.join(',')}`); await x.context().close(); }
+    // B-07 et B-08
+    { const x = await neuf('en/agenda/'); await tape(x, 'under 10 euros'); ok('B-07 : le menu Prix montre « Under €10 » tapé', /10/.test(await choix(x, 'prix') || ''), await choix(x, 'prix')); await x.context().close(); }
+    for (const [u, v] of [['ar/agenda/', 'نيس، كان'], ['zh/agenda/', '尼斯、戛纳']]) { const x = await neuf(u);
+      await x.evaluate(() => { for (const v of ['nice', 'cannes']) document.querySelector(`.filtres .groupe[data-filtre="ville"] button[data-v="${v}"]`).click(); }); await x.waitForTimeout(300);
+      ok(`B-08 : virgule de la langue (${u})`, await choix(x, 'ville') === v, await choix(x, 'ville')); await x.context().close(); }
+    // AG-03 : mêmes soirées par style dans les 6 langues
+    for (const st of ['live', 'techno', 'rap', 'commercial']) { const r = {};
+      for (const l of ['', 'en/', 'it/', 'es/', 'zh/', 'ar/']) { const x = await neuf(`${l}agenda/`); await x.evaluate((st) => document.querySelector(`.filtres .groupe[data-filtre="style"] button[data-v="${st}"]`)?.click(), st); await x.waitForTimeout(400); r[l || 'fr'] = await ids(x); await x.context().close(); }
+      ok(`AG-03 : style ${st} identique dans les 6 langues`, new Set(Object.values(r)).size === 1, Object.entries(r).map(([k, v]) => `${k} ${v ? v.split(' ').length : 0}`).join(', ')); } }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);
