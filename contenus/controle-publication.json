@@ -2,19 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-24",
-   "le": "2026-11-24T22:08:06.935Z",
-   "ok": [
-    "bonplan-a-reserver : en ligne et conforme (https://www.instagram.com/p/DgISQfaFLQC/)",
-    "reel-tague-ton-pote : en ligne et conforme (https://www.instagram.com/reel/DgIdnqmDZcw/)",
-    "story soirees : 1 image(s) en ligne",
-    "story repost : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story astuce : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-25",
    "le": "2026-11-25T22:07:49.227Z",
    "ok": [
@@ -531,6 +518,17 @@
     "story offre : 1 image(s) en ligne",
     "story question : 1 image(s) en ligne",
     "story astuce : 1 image(s) en ligne"
+   ],
+   "problemes": []
+  },
+  {
+   "jour": "2026-12-24",
+   "le": "2026-12-24T02:43:32.845Z",
+   "passages": [
+    "02:43"
+   ],
+   "ok": [
+    "incontournables-techno : pas encore publié (repris au prochain passage)"
    ],
    "problemes": []
   }
