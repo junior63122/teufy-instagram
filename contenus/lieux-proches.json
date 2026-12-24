@@ -14073,5 +14073,44 @@
    "nom": "",
    "m": 211
   }
+ },
+ "43.56558,7.08036": {
+  "le": "2026-12-24T13:19:51.966Z",
+  "parkings": [
+   {
+    "nom": "Port Camille Rayon",
+    "type": "surface",
+    "payant": true,
+    "m": 189
+   },
+   {
+    "nom": "Théatre de la Mer Jean Marais",
+    "type": "surface",
+    "payant": true,
+    "m": 402
+   },
+   {
+    "nom": "Vieux port",
+    "type": "surface",
+    "payant": true,
+    "m": 601
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Golfe Juan Gare SNCF",
+    "type": "bus",
+    "m": 476,
+    "lignes": ""
+   },
+   {
+    "nom": "Golfe-Juan Vallauris",
+    "type": "train",
+    "m": 547,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }
