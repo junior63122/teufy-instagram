@@ -4178,18 +4178,18 @@
  "barracuda.cannes": {
   "ok": true,
   "nom": "Barracuda Cannes",
-  "bio": "Rhumerie & Cie 🇫🇷\nNouvelle rhumerie dans le carré d'or à Cannes 🏴‍☠️\nOuvert 7 jours / 7• 20h - 2h30 ⚓️\n9, Rue du Batéguier 06400 Cannes 📍",
+  "bio": "Rhumerie & Cie 🇫🇷\nNouvelle rhumerie dans le carré d'or à Cannes 🏴‍☠️\nOuvert 7 jours / 7• 20h00 - 00h30 ⚓️\n9, Rue du Batéguier 06400 Cannes 📍",
   "site": "",
-  "abonnes": 1217,
-  "le": "2026-11-24T15:27:24.886Z"
+  "abonnes": 1221,
+  "le": "2026-12-24T18:08:54.601Z"
  },
  "je_dis_techno_nice": {
   "ok": true,
   "nom": "Je Dis Techno",
-  "bio": "💚Ton rendez-vous techno niçois tous les jeudis\n🔊Before: @lantretechno 21h-2h\n🔊club : @kosma.liveclub 00h00-5h00\nHard Techno/Rave/Hard bounce/Acid",
+  "bio": "💚Ton rendez-vous techno niçois tous les jeudis\n🔉 00h00-5h00\nHard Techno/Rave/Hard bounce/Acid",
   "site": "https://shotgun.live/venues/je-dis-techno",
-  "abonnes": 7964,
-  "le": "2026-11-24T15:27:26.307Z"
+  "abonnes": 8003,
+  "le": "2026-12-24T18:08:55.064Z"
  },
  "operademontecarlo": {
   "ok": false,
@@ -5433,63 +5433,67 @@
  },
  "arevsainttropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.118Z"
+  "le": "2026-12-24T18:08:56.029Z"
  },
  "arevcollection": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.224Z"
+  "le": "2026-12-24T18:08:56.231Z"
  },
  "arev_saint_tropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.410Z"
+  "le": "2026-12-24T18:09:01.342Z"
  },
  "arev.saint.tropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.558Z"
+  "le": "2026-12-24T18:09:01.522Z"
  },
  "arevsainttropez_officiel": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:01.703Z"
  },
  "arevsainttropezofficiel": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:01.900Z"
  },
  "arev_saint_tropez_officiel": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:02.086Z"
  },
  "arevsainttropez_official": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:02.272Z"
  },
  "arevsainttropezsainttropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:02.478Z"
  },
  "arevsainttropez_sainttropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:02.687Z"
  },
  "arev_saint_tropez_sainttropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:02.875Z"
  },
  "arevsainttropez.sainttropez": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:09:03.085Z"
  },
  "sainttropez.officiel": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:08:55.636Z"
  },
  "saint_tropez_tourisme": {
   "ok": false,
-  "le": "2026-12-17T18:02:31.688Z"
+  "le": "2026-12-24T18:08:55.831Z"
  },
  "portsainttropez": {
-  "ok": false,
-  "le": "2026-12-17T18:02:31.733Z"
+  "ok": true,
+  "nom": "Port De Saint-Tropez",
+  "bio": "Compte officiel du Port de #SaintTropez\nSaint-Tropez Lounge Club, le club de la capitainerie ✨\nPorts Propres & Ports Propres actifs en biodiversité 🌱",
+  "site": "https://www.portsainttropez.com/",
+  "abonnes": 20114,
+  "le": "2026-12-24T18:09:04.074Z"
  },
  "port_saint_tropez": {
   "ok": false,
@@ -5644,8 +5648,12 @@
   "le": "2026-12-03T15:09:43.556Z"
  },
  "magnoliacafenice": {
-  "ok": false,
-  "le": "2026-12-17T18:02:31.810Z"
+  "ok": true,
+  "nom": "Magnolia - Restaurant Nice",
+  "bio": "🍽️ L’ardoise du midi • cuisine de saison\n🍸Restaurant ambiance,tapas & cocktails \n🎧 DJ set vendredi & samedi\n🌺 Ouvert 7J/7 • 11h30 à 00h30",
+  "site": "https://magnolia-cafe-restaurant-nice.fr/fr/booking",
+  "abonnes": 7112,
+  "le": "2026-12-24T18:08:55.451Z"
  },
  "magnoliacafe": {
   "ok": false,
@@ -8710,7 +8718,7 @@
  },
  "www.nikaia": {
   "ok": false,
-  "le": "2026-12-17T18:02:32.167Z"
+  "le": "2026-12-24T18:08:56.643Z"
  },
  "theatrefrancisgagvieux": {
   "ok": false,
