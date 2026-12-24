@@ -2848,14 +2848,15 @@ html.rech-ouverte,html.rech-ouverte body{overflow:hidden}
    carte compacte (type, ville, nom, statut), sans faux visuel. */
 .fiche-lieu.lieu-sans-visuel{border-top:3px solid var(--corail)}
 .fiche-lieu.lieu-sans-visuel>.fiche-corps{padding-top:18px}
-/* 09/12/2026 (contrôle terrain) : en-tête de la fiche d'un lieu (sans fond ni cadre) : la bordure haute arrondie seule faisait
-   un arc orange au-dessus du titre, comme un cadre cassé. Pas de bordure ici. */
+/* 09/12/2026 (terrain) : en-tête de lieu sans cadre, donc sans bordure haute (arc orange) */
 .fiche-lieu.lieu-entete.lieu-sans-visuel{border-top:0;border-radius:0}
 .fiche-lieu.lieu-sans-visuel>.rang{display:inline-block;margin:14px 0 0 18px;background:var(--corail);color:var(--nuit);font-weight:800;font-size:0.8125rem;padding:4px 10px;border-radius:999px}
 /* Panel tour 26 (concurrents (détail : historique git) */
 .villes-suite{max-width:1240px;margin:56px auto 0;padding:0 16px}
 .villes-suite>.bloc-large{padding-inline:0}
 .fiches:not(.fiches-tendance)>.fiche-lieu{align-self:start}
+/* E-03 : tassée, jamais étirée */
+.fiches[data-tasse]>.fiche-lieu{align-self:start!important}
 /* Panel tour 26 (jeunes : « billets texte au milieu des affiches », L'Antre sur /after/, « HARD TECHNO » sur l'accueil ordinateur, « grand aplat noir »)… (détail : historique git) */
 @media(min-width:760px){
   *:not(.lieu-etroit)>.grille>.carte:not(.solo-large):not(.vedette):has(>.affiche.sans>.vtypo){display:grid;grid-template-columns:132px minmax(0,1fr);align-items:start;align-self:start}
