@@ -455,5 +455,41 @@
   "critique": "Retenu en complément technique. Forcer un déclenchement automatisé ou resserrer les crons aux heures charnières traite la racine du problème GitHub. Automatiser la sécurité technique nous évite de subir des décalages imprévisibles de deux heures qui décrédibilisent l'image pro de Teufy.",
   "fait_le": "2026-12-23",
   "motif": "Non appliqué : un post approuvé en avance est gardé et publié à l’heure prévue (règle du directeur du 11/12, dejaPrepare) ; le publier dès la validation le sortirait à 11-12 h, hors des heures qui marchent (17-19 h). Le robot passe déjà chaque heure de 9 h à 22 h UTC (16 passages le 21/12)."
+ },
+ {
+  "id": "fonct-nassim-marchetti-2026-12-24",
+  "auteur": "nassim-marchetti",
+  "nom": "Nassim Marchetti",
+  "poste": "Ancien organisateur de soirées",
+  "sujet": "Timing de validation du comité avant publication",
+  "constat": "Le comité doit approuver un post au moins 6 h avant l'heure prévue, mais les publications montrent un retard moyen de 70 min (ex. 19 h prévue → 20 h 14 le 11/12). Le retard persiste même quand le post est prévu en fin d'après‑midi, indiquant que le comité ne se réunit pas suffisamment en avance pour valider les contenus.",
+  "proposition": "Avancer la réunion du comité à 12 h (midi) chaque jour, afin de garantir une fenêtre d'au moins 8 h avant l'heure prévue de publication. Mettre en place un rappel automatisé 9 h avant la deadline pour que les créateurs soumettent leurs visuels et textes, et un tableau de suivi en temps réel pour valider chaque post avant 13 h.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
+ },
+ {
+  "id": "fonct-ali-cohen-2026-12-24",
+  "auteur": "ali-cohen",
+  "nom": "Ali Cohen",
+  "poste": "Data analyst",
+  "sujet": "Retard du comité d'approbation entraînant publication tardive",
+  "constat": "Le comité se réunit 6 h à l'avance (comite_avance_h:6) alors que le robot publie à 19 h 00 pour la plupart des posts. Le délai moyen de retard est de 70 min, avec des retards extrêmes jusqu’à 209 min (ex. 24 / 12). Cela indique que le comité n’est pas disponible à l’heure prévue, ce qui empêche la publication à l’heure initiale.",
+  "proposition": "Déplacer la réunion du comité à 18 h 30, soit 30 min avant la première publication programmée, et instaurer un rappel automatisé 15 min avant l’horaire de publication. Ainsi, le robot pourra publier à l’heure prévue sans dépendre d’une disponibilité humaine tardive.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": ""
+ },
+ {
+  "id": "fonct-quentin-bonnet-2026-12-24",
+  "auteur": "quentin-bonnet",
+  "nom": "Quentin Bonnet",
+  "poste": "Rédacteur",
+  "constat": "Le comité se réunit 6 heures avant l'heure prévue, mais la durée max de préparation est de 35 minutes. Or, le retard moyen sur les 7 derniers jours est de 62 minutes, avec un pic à 209 minutes le 24/12. Cela signifie que le comité valide souvent trop tard ou que la préparation déborde, rendant la publication à l'heure impossible.",
+  "priorite": "haute",
+  "proposition": "Avancer le comité à 8 heures avant l'heure prévue et imposer un gel du contenu 4 heures avant. Si le post n'est pas validé à ce moment, il est automatiquement décalé au créneau suivant pour éviter les retards de plus de 2 heures.",
+  "sujet": "Délai de validation du comité vs temps de préparation",
+  "statut": "refuse",
+  "critique": ""
  }
 ]

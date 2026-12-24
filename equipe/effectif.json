@@ -3081,13 +3081,18 @@
      "type": "proposition-refusee",
      "texte": "🎉 Nouvel An à Petit Prix : Les soirées qui font vibrer la Côte d'Azur : Refusé. Ton post s'intitule 'Nouvel An à Petit Prix', mais deux des soirées listées (Merry Switch'mas et Black Code) sont des événements du week-end de Noël et non du réveillon du 31 décembre. De plus, retire l'emoji du titre. Respecte scrupuleusement la promesse éditoriale.",
      "points": 0
+    },
+    {
+     "le": "2026-12-24",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "dernier_comite": "2026-12-24T19:12:55.117Z",
    "comites": 9,
    "semaines_80": 0,
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "derniere_revue_fonctionnement": "2026-12-24"
   },
   {
    "id": "louna-pereira",
@@ -5594,9 +5599,13 @@
     {
      "le": "2026-12-12",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-24",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-12",
+   "derniere_revue_fonctionnement": "2026-12-24",
    "dernier_comite": "2026-12-23T13:38:08.683Z",
    "comites": 4,
    "semaines_80": 0
@@ -6472,12 +6481,16 @@
     {
      "le": "2026-12-18",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-24",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "dernier_comite": "2026-12-23T13:23:44.448Z",
    "comites": 6,
    "semaines_80": 0,
-   "derniere_revue_fonctionnement": "2026-12-18"
+   "derniere_revue_fonctionnement": "2026-12-24"
   },
   {
    "id": "lilou-hamdi",
