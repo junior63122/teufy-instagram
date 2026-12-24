@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cours-et-soiree-latino-avec-benjamin-2026-12-30@teufy
+DTSTAMP:20261224T122355Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Cours et Soirée Latino avec Benjamin
+LOCATION:Rio's Banana Café\, Port Camille Rayon Golfe-Juan
+DESCRIPTION:Info : https://www.facebook.com/events/1152337317720864/\nVia T
+ eufy @teufy_official
+URL:https://www.facebook.com/events/1152337317720864/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Cours et Soirée Latino avec Benjamin
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Cours et Soirée Latino avec Benjamin
+END:VALARM
+END:VEVENT
+END:VCALENDAR

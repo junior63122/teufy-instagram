@@ -4,11 +4,11 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nouvel-an-je-dis-techno-after-2026-12-31@teufy
-DTSTAMP:20261224T120058Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261224T122355Z
+DTSTART:20261231T220000Z
+DTEND:20270101T100000Z
 SUMMARY:Nouvel An : Je Dis Techno + After
-LOCATION:Le Kosma\, 8 Rue Sacha-Guitry\, Nice
+LOCATION:Le Kosma\, Nice
 DESCRIPTION:购票 : https://shotgun.live/fr/events/nouvel-an-je-dis-techno
  -after\nVia Teufy @teufy_official
 URL:https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after

@@ -4,14 +4,14 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:astaa-2026-12-26@teufy
-DTSTAMP:20261224T120058Z
+DTSTAMP:20261224T122355Z
 DTSTART:20261226T210000Z
 DTEND:20261227T012000Z
 SUMMARY:Astaa
 LOCATION:Les Incompris\, Menton
-DESCRIPTION:购票 : http://www.lesincompris.com/event/astaa-58/\nVia Teufy
-  @teufy_official
-URL:http://www.lesincompris.com/event/astaa-58/
+DESCRIPTION:购票 : https://www.lesincompris.com/event/astaa-58/\nVia Teuf
+ y @teufy_official
+URL:https://www.lesincompris.com/event/astaa-58/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
