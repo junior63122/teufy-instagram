@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kemmler-finalement-l-amour-tour-2027-02-05@teufy
+DTSTAMP:20261224T102508Z
+DTSTART:20270205T193000Z
+DTEND:20270206T003000Z
+SUMMARY:Kemmler - Finalement l'amour Tour
+LOCATION:Théâtre Lino Ventura\, Nice
+DESCRIPTION:购票 : https://shotgun.live/fr/events/kemmler-theatre-lino-ve
+ ntura\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/kemmler-theatre-lino-ventura
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Kemmler - Finalement l'amour Tour
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Kemmler - Finalement l'amour Tour
+END:VALARM
+END:VEVENT
+END:VCALENDAR

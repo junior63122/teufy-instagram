@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:moussayon-baltaz-art-2027-01-02@teufy
+DTSTAMP:20261224T102508Z
+DTSTART:20270102T200000Z
+DTEND:20270103T010000Z
+SUMMARY:Moussayon Baltaz’Art
+LOCATION:L'Antre\, 22 bis rue Benoît Bunico\, 06300 Vieux‑Nice
+DESCRIPTION:Entradas : https://shotgun.live/events/moussayon-baltazart\nVia
+  Teufy @teufy_official
+URL:https://shotgun.live/events/moussayon-baltazart
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Moussayon Baltaz’Art
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Moussayon Baltaz’Art
+END:VALARM
+END:VEVENT
+END:VCALENDAR

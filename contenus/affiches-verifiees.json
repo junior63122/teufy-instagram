@@ -15961,5 +15961,53 @@
    "mescla"
   ]
  },
- "og|https://www.eventbrite.com/e/billets-live-music-aux-folies-dedmonde-2007419513804": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197418918%252F1005056076123%252F1%252Foriginal.20261106-105310%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D36f20ec020b582872bb80b9751bf7177&w=940&q=75"
+ "og|https://www.eventbrite.com/e/billets-live-music-aux-folies-dedmonde-2007419513804": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197418918%252F1005056076123%252F1%252Foriginal.20261106-105310%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D36f20ec020b582872bb80b9751bf7177&w=940&q=75",
+ "v2|f409071c6965": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-24T10:20:49.941Z",
+  "nom": "Live Music aux Folies d'Edmonde",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": ""
+  },
+  "commun": []
+ },
+ "v2|05697531de65": {
+  "ok": false,
+  "le": "2026-12-24T10:21:07.946Z",
+  "nom": "NEW YEAR'S EVE 2026 AT TWIGA MONTE CARLO",
+  "lu": {
+   "titre": "DINNER & DJ SET",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": "VESTA"
+  },
+  "commun": []
+ },
+ "v2|1bebaf52cabd": {
+  "ok": true,
+  "le": "2026-12-24T10:21:19.744Z",
+  "nom": "Kemmler - Finalement l'amour Tour",
+  "lu": {
+   "titre": "FINALEMENT L'AMOUR TOUR",
+   "dates": [
+    "2027-02-05"
+   ],
+   "artistes": [
+    "KEMMLER"
+   ],
+   "lieu": "THÉÂTRE LINO VENTURA"
+  },
+  "commun": [
+   "finalement",
+   "amour",
+   "tour",
+   "kemmler"
+  ]
+ }
 }

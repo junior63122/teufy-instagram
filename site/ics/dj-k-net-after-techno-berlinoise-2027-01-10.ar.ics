@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-k-net-after-techno-berlinoise-2027-01-10@teufy
+DTSTAMP:20261224T102508Z
+DTSTART:20270110T040000Z
+DTEND:20270110T090000Z
+SUMMARY:DJ K‑NET – After techno berlinoise
+LOCATION:L'Antre\, 22 bis rue Benoît Bunico\, 06300 Vieux‑Nice
+DESCRIPTION:التذاكر : https://shotgun.live/events/dj-k-net-techno-be
+ rlinoise\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/dj-k-net-techno-berlinoise
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : DJ K‑NET – After techno berlinoise
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : DJ K‑NET – After techno berlinoise
+END:VALARM
+END:VEVENT
+END:VCALENDAR

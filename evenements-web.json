@@ -8,6 +8,205 @@
     {
       "source": "web",
       "source_site": "Instagram",
+      "name": "Kemmler - Finalement l'amour Tour",
+      "start": "2027-02-05T19:30:00.000Z",
+      "venue": "Théâtre Lino Ventura",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhS0tqAAn5p/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958154977_18654680056014521_3698624351196450665_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7LCmjLIB22IQ7kNvwHr12R5&_nc_oc=AdqKPIOpxTlXD5AZPQxtldiCHB9x28TDFKUAKIWo2mTQub2jwUnPXwMX9zTvQ2ZqjR8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ExSKMUbJC26qmCz_mH9cwA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQURMcYqVCOTdpB6FFTMulx9rfXkDhRpIVklAxUR0MyFpA&oe=6B32B31B",
+      "price": 19,
+      "tags": [
+        "Pop",
+        "Rap",
+        "rap",
+        "hip-hop",
+        "pop urbaine"
+      ],
+      "description": "Dans le cadre de son Finalement l'amour tour, Kemmler pose ses valises à Nice pour un concert rap percutant coproduit par Panda Events. Connu pour ses textes sincères et des morceaux forts comme Rose ou Cœur Abimé, l'artiste marseillais sera précédé d'une première partie dès 20h00. Des navettes gratuites sont prévues depuis le centre-ville de Nice, avec espace snacking et bar sur place pour une place à partir de 19 euros.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.8,
+      "buzz_raison": "Artiste pop/rap très populaire auprès des 17-30 ans, événement complet (sold out).",
+      "accroche": "Concert de Kemmler avec HEYRA en première partie (Finalement l'amour Tour).",
+      "instagram": [
+        "pandaevents06",
+        "nice.musiclive",
+        "kemmler_"
+      ],
+      "offres": [
+        {
+          "plateforme": "panda-events.com",
+          "url": "https://www.panda-events.com/agenda/",
+          "prix": 19
+        },
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
+          "prix": 19
+        }
+      ],
+      "sources_sites": [
+        "provence-alpes-cotedazur.com",
+        "Panda Events"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
+        "https://www.panda-events.com/agenda/"
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DhS0tqAAn5p/",
+      "lien_verifie": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
+      "images_autres": [
+        "https://www.panda-events.com/wp-content/uploads/2026/07/TLV270502_Kemmler_portrait_1080x1440.jpg"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "DJ K-NET - House/Techno After",
+      "start": "2027-01-23T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhS9cXDRw5W/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "House",
+        "Techno"
+      ],
+      "description": "After party House/Techno avec DJ K-NET. Set sur vinyle, ambiance old school et groovy.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.5,
+      "buzz_raison": "After party de niche mais fidèle, ambiance club intimiste.",
+      "accroche": "After party House/Techno par le résident DJ K-NET, au format vinyle.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/dj-k-net-house-techno",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhS9cXDRw5W/",
+      "lien_verifie": "https://www.instagram.com/reel/DhS9cXDRw5W/",
+      "offres_verifiees": [
+        "https://shotgun.live/events/dj-k-net-house-techno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "JESS-K - Techno After",
+      "start": "2027-01-24T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhS9BeVxgQm/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno",
+        "Minimal"
+      ],
+      "description": "After party Techno Minimal/Raw avec JESS-K. Set hypnotique et brut, jusqu'au matin.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.5,
+      "buzz_raison": "After party de niche, public techno fidèle.",
+      "accroche": "After party Techno Minimal/Raw avec JESS-K, DJ expérimentée sur vinyle et numérique.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhS9BeVxgQm/",
+      "lien_verifie": "https://www.instagram.com/reel/DhS9BeVxgQm/"
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "ARKITEK - Raw Techno After",
+      "start": "2027-01-17T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhS8b6Uxy9A/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Raw Techno",
+        "Hardgroove"
+      ],
+      "description": "After party Raw Techno/Hardgroove avec ARKITEK. Set hybride avec boucles et percussions live.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.5,
+      "buzz_raison": "After party de niche, événement anniversaire d'un DJ local reconnu.",
+      "accroche": "After party Raw Techno/Hardgroove pour l'anniversaire d'ARKITEK, avec éléments live.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/reel/DhS8b6Uxy9A/",
+      "lien_verifie": "https://www.instagram.com/reel/DhS8b6Uxy9A/"
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
+      "name": "DJ K-NET - Techno After",
+      "start": "2027-01-16T04:00:00.000Z",
+      "venue": "L’Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhS60y3Rh_z/",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "Techno"
+      ],
+      "description": "After party Techno avec DJ K-NET. Set techno pur sur vinyle, héritage old school.",
+      "public_cible": 0.8,
+      "confiance": 0.95,
+      "buzz": 0.5,
+      "buzz_raison": "After party de niche, ambiance club intimiste.",
+      "accroche": "After party Techno pur avec DJ K-NET, au format vinyle old school.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "via_veille": true,
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/dj-k-net-techno",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhS60y3Rh_z/",
+      "lien_verifie": "https://www.instagram.com/reel/DhS60y3Rh_z/",
+      "offres_verifiees": [
+        "https://shotgun.live/events/dj-k-net-techno"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Instagram",
       "name": "Dîner Caribéen du Réveillon",
       "start": "2026-12-31T19:00:00.000Z",
       "venue": "3261 avenue de la Résistance",
@@ -25,7 +224,9 @@
       "accroche": "Un dîner caribéen suivi d’une soirée dansante pour finir 2026 en beauté.",
       "instagram": [
         "boka_officiel"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhTHaHrPVUp/",
+      "lien_verifie": "https://www.instagram.com/reel/DhTHaHrPVUp/"
     },
     {
       "source": "web",
@@ -117,7 +318,9 @@
       "instagram": [
         "garecroisette"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhSnpeZmsAK/",
+      "lien_verifie": "https://www.instagram.com/p/DhSnpeZmsAK/"
     },
     {
       "source": "web",
@@ -2727,59 +2930,6 @@
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true
-    },
-    {
-      "source": "web",
-      "source_site": "provence-alpes-cotedazur.com",
-      "name": "KEMMLER",
-      "start": "2027-02-05T19:00:00.000Z",
-      "venue": "Théâtre Lino Ventura",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
-      "image": "https://www.panda-events.com/wp-content/uploads/2026/07/TLV270502_Kemmler_portrait_1080x1440.jpg",
-      "price": 19,
-      "tags": [
-        "rap",
-        "hip-hop",
-        "pop urbaine"
-      ],
-      "description": "Dans le cadre de son Finalement l'amour tour, Kemmler pose ses valises à Nice pour un concert rap percutant coproduit par Panda Events. Connu pour ses textes sincères et des morceaux forts comme Rose ou Cœur Abimé, l'artiste marseillais sera précédé d'une première partie dès 20h00. Des navettes gratuites sont prévues depuis le centre-ville de Nice, avec espace snacking et bar sur place pour une place à partir de 19 euros.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Tête d'affiche rap marseillaise reconnue, date Panda Events et navettes gratuites.",
-      "accroche": "Le rappeur marseillais Kemmler enflamme le Théâtre Lino Ventura avec sa plume percutante.",
-      "instagram": [
-        "panda_events",
-        "nice.musiclive",
-        "kemmler_"
-      ],
-      "offres": [
-        {
-          "plateforme": "panda-events.com",
-          "url": "https://www.panda-events.com/agenda/",
-          "prix": 19
-        },
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
-          "prix": 20
-        }
-      ],
-      "sources_sites": [
-        "provence-alpes-cotedazur.com",
-        "Panda Events"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
-        "https://www.panda-events.com/agenda/"
-      ],
-      "url_verifiee": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura",
-      "lien_verifie": "https://shotgun.live/fr/events/kemmler-theatre-lino-ventura"
     },
     {
       "source": "web",
@@ -9120,37 +9270,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "DJ K‑NET – After techno pure",
-      "start": "2027-01-16T04:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/dj-k-net-techno",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After techno pure avec DJ K‑NET, résident du club.",
-      "instagram": [
-        "lantretechno"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/dj-k-net-techno",
-          "prix": 10
-        }
-      ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "DJ K‑NET – After techno berlinoise",
       "start": "2027-01-10T04:00:00.000Z",
       "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
@@ -9169,7 +9288,9 @@
       "instagram": [
         "lantretechno"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/dj-k-net-techno-berlinoise",
+      "lien_verifie": "https://shotgun.live/events/dj-k-net-techno-berlinoise"
     },
     {
       "source": "web",
@@ -9193,7 +9314,9 @@
       "instagram": [
         "lantretechno"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/dj-k-net-techno-hypnotique",
+      "lien_verifie": "https://shotgun.live/events/dj-k-net-techno-hypnotique"
     },
     {
       "source": "web",
@@ -9220,7 +9343,9 @@
       "instagram": [
         "jetlagang"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhTHR3RiFDU/",
+      "lien_verifie": "https://www.instagram.com/p/DhTHR3RiFDU/"
     },
     {
       "source": "web",
@@ -9246,7 +9371,9 @@
       "instagram": [
         "lantretechno"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/moussayon-baltazart",
+      "lien_verifie": "https://shotgun.live/events/moussayon-baltazart"
     },
     {
       "source": "web",
@@ -9271,33 +9398,11 @@
       "instagram": [
         "lantretechno"
       ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "DJ K‑NET",
-      "start": "2027-01-23T04:00:00.000Z",
-      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/events/dj-k-net-house-techno",
-      "image": "",
-      "price": 10,
-      "tags": [
-        "House",
-        "Techno"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "After house/techno sur vinyle.",
-      "instagram": [
-        "lantretechno"
-      ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/events/sugar-mama",
+      "lien_verifie": "https://shotgun.live/events/sugar-mama"
     }
   ],
-  "maj_instagram": "2026-12-24T10:14:56.779Z"
+  "maj_instagram": "2026-12-24T10:19:01.419Z",
+  "echec_web": "2026-12-24T10:19:01.419Z"
 }

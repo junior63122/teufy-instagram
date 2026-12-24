@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-k-net-house-techno-after-2027-01-23@teufy
+DTSTAMP:20261224T102508Z
+DTSTART:20270123T040000Z
+DTEND:20270123T090000Z
+SUMMARY:DJ K-NET - House/Techno After
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Tickets : https://shotgun.live/events/dj-k-net-house-techno\nVi
+ a Teufy @teufy_official
+URL:https://shotgun.live/events/dj-k-net-house-techno
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : DJ K-NET - House/Techno After
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : DJ K-NET - House/Techno After
+END:VALARM
+END:VEVENT
+END:VCALENDAR
