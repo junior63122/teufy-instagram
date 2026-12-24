@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-24T12:34:48.939Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-24T12:34:48.939Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-24T12:34:48.939Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-24T12:34:48.939Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5511,39 +5511,13 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
-   "soirees": 8,
-   "raison": "8 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T20:00:00.000Z",
-     "lieu": "Nightcore music, Nice"
-    },
-    {
-     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-     "debut": "2026-12-26T22:55:00.000Z",
-     "lieu": "OMA, Nice"
-    },
-    {
-     "nom": "MANSORY MUZIK - Tech-House / Techno",
-     "debut": "2026-12-27T04:00:00.000Z",
-     "lieu": "L'Antre, Nice"
-    },
-    {
-     "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
-     "debut": "2026-12-31T18:00:00.000Z",
-     "lieu": "AZTEK OFC, Mandelieu-la-Napoule"
-    },
-    {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
-    }
-   ],
-   "soirees_publiees": 8,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-22"
   },
   {
@@ -5928,39 +5902,13 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
-   "soirees": 6,
-   "raison": "6 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T20:00:00.000Z",
-     "lieu": "Nightcore music, Nice"
-    },
-    {
-     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
-     "debut": "2026-12-26T22:55:00.000Z",
-     "lieu": "OMA, Nice"
-    },
-    {
-     "nom": "MANSORY MUZIK - Tech-House / Techno",
-     "debut": "2026-12-27T04:00:00.000Z",
-     "lieu": "L'Antre, Nice"
-    },
-    {
-     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
-     "debut": "2026-12-31T21:00:00.000Z",
-     "lieu": "Les Nuits Insolentes, Nice"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Je Dis Techno, Nice"
-    }
-   ],
-   "soirees_publiees": 6,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -5998,44 +5946,18 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
-   "soirees": 12,
-   "raison": "12 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
     "https://beehiveevents.app/fr/evenements/nice"
    ],
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Live Music",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
-     "nom": "X-mas party by Nightcore",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "22 bis Rue Benoît Bunico, Nice"
-    },
-    {
-     "nom": "Réveillon Live & DJ",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
-     "nom": "2027 New Year Party",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
-    },
-    {
-     "nom": "Nouvel An : Je Dis Techno + After",
-     "debut": "2026-12-31T22:59:00.000Z",
-     "lieu": "8 Rue Sacha-Guitry, Nice"
-    }
-   ],
-   "soirees_publiees": 8,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -6049,24 +5971,13 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
-   "soirees": 2,
-   "raison": "2 soirée(s) future(s) dans la zone",
+   "vides": 1,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "robots.txt injoignable (fetch failed)",
    "statut": "active",
-   "exemples": [
-    {
-     "nom": "Christmas Party — concours du plus beau Père Noël",
-     "debut": "2026-12-26T17:00:00.000Z",
-     "lieu": "SPORT'N BEER – Bar & restaurant NICE, Nice"
-    },
-    {
-     "nom": "HONEY CLUB - New Year Party",
-     "debut": "2026-12-31T22:00:00.000Z",
-     "lieu": "Honey Club, Antibes"
-    }
-   ],
-   "soirees_publiees": 2,
+   "exemples": [],
+   "soirees_publiees": 0,
    "activee_le": "2026-12-23"
   },
   {
@@ -6081,7 +5992,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T07:17:05.628Z",
+   "teste_le": "2026-12-24T12:34:48.939Z",
    "soirees": 5,
    "raison": "5 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6329,6 +6240,58 @@
    "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
    "pages": [
     "https://www.rio-grande.fr/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://the-rooster.fr",
+   "nom": "The Rooster",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "The Rooster",
+    "ville": "Saint-Raphaël",
+    "instagram": "therooster_frenchgastropub"
+   },
+   "trouvee_le": "2026-12-24",
+   "trouvee_par": {
+    "id": "clara-delorme",
+    "nom": "Clara Delorme",
+    "poste": "Chef de pôle ingénieurs sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://the-rooster.fr"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://tabacdelaposte-draguignan.fr/",
+   "nom": "Bar Tabac de la Poste",
+   "type": "site-lieu",
+   "lieu": {
+    "nom": "Bar Tabac de la Poste",
+    "ville": "Draguignan",
+    "instagram": "tabacdelaposte.draguignan"
+   },
+   "trouvee_le": "2026-12-24",
+   "trouvee_par": {
+    "id": "hugo-mercadier",
+    "nom": "Hugo Mercadier",
+    "poste": "Ingénieur données"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-24T12:34:48.939Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (1 page(s) lue(s))",
+   "pages": [
+    "https://tabacdelaposte-draguignan.fr/"
    ],
    "statut": "rejetee",
    "exemples": [],
@@ -6587,14 +6550,23 @@
    "rejetees": 2,
    "a_retester": 2,
    "soirees_en_plus": 42
+  },
+  {
+   "le": "2026-12-24T12:34:48.939Z",
+   "testes": 11,
+   "nouvelles": 2,
+   "activees": 0,
+   "rejetees": 2,
+   "a_retester": 0,
+   "soirees_en_plus": 14
   }
  ],
- "tour": 282,
+ "tour": 284,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-24T07:17:05.628Z",
+ "maj": "2026-12-24T12:34:48.939Z",
  "resume": {
   "actives": 9,
-  "rejetees": 264,
+  "rejetees": 266,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [

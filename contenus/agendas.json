@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-24T07:18:17.118Z",
+ "maj": "2026-12-24T12:36:35.762Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 13
+   "evenements": 14
   },
   {
    "source": "openagenda",
@@ -11,7 +11,7 @@
   }
  ],
  "par_rubrique": {
-  "occitanie": 6,
+  "occitanie": 7,
   "cote": 1,
   "france": 6
  },
@@ -78,6 +78,28 @@
     "CulturalEvent"
    ],
    "description": "Venez fêter le réveillon au Bikini avec un mix pop/rock/électro/new-wave des années 70 aux années 2010 !",
+   "popularite": null
+  },
+  {
+   "source": "datatourisme",
+   "name": "SOIRÉE EXILS ET IDENTITÉS DU FESTIVAL DES IMAGES AUX MOTS",
+   "start": "2027-02-02T17:30:00.000Z",
+   "end": "2027-02-02T20:00:00.000Z",
+   "venue": "ESPACE DES DIVERSITÉS ET DE LA LAÏCITÉ",
+   "city": "Toulouse",
+   "address": "38 Rue d'Aubuisson, 31000, Toulouse",
+   "lat": 43.603174,
+   "lng": 1.4531568,
+   "url": "",
+   "image": "",
+   "price": null,
+   "tags": [
+    "Festival",
+    "MovieTheater",
+    "ScreeningEvent",
+    "Cinema"
+   ],
+   "description": "À l'occasion du retour du festival \"Des images aux mots\" pour une 20ème édition, venez participer à la soirée thématique 'Exils et Identités\".",
    "popularite": null
   },
   {

@@ -1,5 +1,5 @@
 {
- "le": "2026-12-24T07:12:23.284Z",
+ "le": "2026-12-24T12:30:13.045Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,17 +154,17 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 27,
+   "soirees": 26,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 19,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
@@ -174,7 +174,7 @@
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 14,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
@@ -189,7 +189,7 @@
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,10 +246,10 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-24T00:17:17.861Z",
-  "lus": 41,
+  "maj": "2026-12-24T12:17:45.641Z",
+  "lus": 37,
   "avec_soirees": 1,
-  "total": 51
+  "total": 52
  },
  "donnees": {
   "semaine": 46,
@@ -277,12 +277,12 @@
   }
  },
  "images": {
-  "total": 141,
-  "sans_image": 38,
-  "dans_7_jours": 9
+  "total": 147,
+  "sans_image": 40,
+  "dans_7_jours": 11
  },
  "sites_lieux": {
-  "verifies": 273,
+  "verifies": 275,
   "morts": 22,
   "ajoutes": 0
  },
@@ -293,15 +293,15 @@
   },
   {
    "sujet": "Images",
-   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée Caliente Bachata & Zouk (Monkeys, 2026-12-24) ; Soirée Latino avec Fito & Latin Xperience (Corsic'Havana, 2026-12-25) ; After Christmas Party – Barracuda Cannes (9 Rue du Batéguier, 2026-12-26) ; After Christmas Party – Trafalbar Nice (3 Rue Barillerie, 2026-12-26) ; Astaa (Les Incompris, 2026-12-26) ; Arrava Winter Opening (Station d'Auron, 2026-12-27) ; Music Live By Kev’O (Les Incompris, 2026-12-29) ; Afro Love Kizomba - 4 ans du Monkeys (Monkeys, 2026-12-29) ; Al Vince à Perlone (Perlone, 2026-12-30)"
+   "detail": "11 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée Caliente Bachata & Zouk (Monkeys, 2026-12-24) ; Soirée Latino avec Fito & Latin Xperience (Corsic'Havana, 2026-12-25) ; After Christmas Party – Barracuda Cannes (9 Rue du Batéguier, 2026-12-26) ; After Christmas Party – Trafalbar Nice (3 Rue Barillerie, 2026-12-26) ; Astaa (Les Incompris, 2026-12-26) ; Arrava Winter Opening (Station d'Auron, 2026-12-27) ; Music Live By Kev’O (Les Incompris, 2026-12-29) ; Afro Love Kizomba - 4 ans du Monkeys (Monkeys, 2026-12-29) ; Al Vince à Perlone (Perlone, 2026-12-30) ; Cours et Soirée Latino avec Benjamin (Rio's Banana Café, 2026-12-30) ; NEW YEAR'S EVE 2026 (Monte-Carlo, Monaco, 2026-12-30)"
   },
   {
    "sujet": "Relecture",
-   "detail": "2 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31)"
+   "detail": "3 soirée(s) contredite(s) par leur source (date ou lieu : retirées ; prix, heure ou style : champ retiré) : NEW YEAR'S EVE 2026 – Twiga Monte Carlo (2027-01-01) ; NEW YEAR FAST PASS HIGH CLUB (2026-12-31) ; CELESTE — New Year’s Eve · Monaco (2026-12-31)"
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-24T07:17:05.628Z",
+  "maj": "2026-12-24T12:34:48.939Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -339,32 +339,32 @@
     "url": "https://lupop.fr/sortir/departement/alpes-maritimes/techno",
     "nom": "Les meilleures soirées techno de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
-    "soirees": 8,
-    "soirees_publiees": 8,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://lupop.fr/sortir/nice/techno",
     "nom": "Les meilleures soirées techno à Nice en décembre 2026",
     "type": "recherche-web",
-    "soirees": 6,
-    "soirees_publiees": 6,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Kylian Brémond"
    },
    {
     "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
-    "soirees": 12,
-    "soirees_publiees": 8,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Bilal Haddouche"
    },
    {
     "url": "https://lupop.fr/sortir/departement/alpes-maritimes/clubbing",
     "nom": "Les meilleures soirées en club de décembre 2026 dans les Alpes-Maritimes",
     "type": "recherche-web",
-    "soirees": 2,
-    "soirees_publiees": 2,
+    "soirees": 0,
+    "soirees_publiees": 0,
     "trouvee_par": "Clara Delorme"
    },
    {
@@ -376,7 +376,7 @@
     "trouvee_par": "Hugo Mercadier"
    }
   ],
-  "rejetees": 264,
+  "rejetees": 266,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -388,35 +388,36 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-24T07:17:05.628Z",
-   "testes": 13,
+   "le": "2026-12-24T12:34:48.939Z",
+   "testes": 11,
    "nouvelles": 2,
    "activees": 0,
    "rejetees": 2,
-   "a_retester": 2,
-   "soirees_en_plus": 42
+   "a_retester": 0,
+   "soirees_en_plus": 14
   }
  },
  "relecture": {
-  "maj": "2026-12-24T07:17:42.523Z",
-  "soirees_a_venir": 140,
-  "relues_ce_passage": 7,
+  "maj": "2026-12-24T12:35:33.818Z",
+  "soirees_a_venir": 139,
+  "relues_ce_passage": 27,
   "soirees": {
-   "source_illisible": 154,
-   "confirmee": 33,
+   "source_illisible": 157,
+   "confirmee": 35,
    "non_confirmee": 3,
-   "contredite": 2
+   "contredite": 2,
+   "corrigee": 1
   },
   "actus": {
-   "source_illisible": 76,
+   "source_illisible": 77,
    "non_confirmee": 3,
    "confirmee": 1
   },
   "manquants": {
-   "prix": 55,
-   "billetterie": 51,
-   "heure": 24,
-   "affiche": 37
+   "prix": 52,
+   "billetterie": 53,
+   "heure": 17,
+   "affiche": 41
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -452,6 +453,18 @@
      }
     },
     "par": "Mélissa Ferrand (Relectrice)"
+   },
+   {
+    "nom": "CELESTE — New Year’s Eve · Monaco",
+    "jour": "2026-12-31",
+    "statut": "corrigee",
+    "details": {
+     "styles_absents": [
+      "tech house",
+      "house"
+     ]
+    },
+    "par": "Mélissa Ferrand (Relectrice)"
    }
   ],
   "infos_manquantes": [
@@ -477,17 +490,6 @@
     "nom": "Soirée Caliente Bachata & Zouk",
     "jour": "2026-12-24",
     "lieu": "Monkeys, Saint-Laurent-du-Var",
-    "manque": [
-     "heure",
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Naya Cannes Christmas Party",
-    "jour": "2026-12-24",
-    "lieu": "Naya Club Cannes, Cannes",
     "manque": [
      "heure",
      "prix",
@@ -636,7 +638,7 @@
    {
     "nom": "Solly Smith au Twiga Monte-Carlo",
     "jour": "2026-12-26",
-    "lieu": "Twiga, Monaco",
+    "lieu": "Twiga Monte-Carlo, Monaco",
     "manque": [
      "prix",
      "billetterie"
@@ -660,14 +662,6 @@
     ]
    },
    {
-    "nom": "X-Mas Party By Nightcore",
-    "jour": "2026-12-26",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "heure"
-    ]
-   },
-   {
     "nom": "Astaa",
     "jour": "2026-12-26",
     "lieu": "Les Incompris, Menton",
@@ -683,15 +677,6 @@
     "manque": [
      "prix",
      "billetterie"
-    ]
-   },
-   {
-    "nom": "Live Music",
-    "jour": "2026-12-26",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
-    "manque": [
-     "heure",
-     "prix"
     ]
    },
    {
@@ -734,6 +719,17 @@
     "nom": "Afro Love Kizomba - 4 ans du Monkeys",
     "jour": "2026-12-29",
     "lieu": "Monkeys, Saint-Laurent-du-Var",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Cours et Soirée Latino avec Benjamin",
+    "jour": "2026-12-30",
+    "lieu": "Rio's Banana Café, Golfe-Juan",
     "manque": [
      "heure",
      "prix",
@@ -814,6 +810,24 @@
     "nom": "Le nouvel an des Frenchy",
     "jour": "2026-12-31",
     "lieu": "Salons VIP Est – Stade Allianz Riviera, Nice",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Nameless LIVE",
+    "jour": "2026-12-31",
+    "lieu": "O'Sullivan Mandelieu, Nice",
+    "manque": [
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "NEW YEAR'S EVE - La compil' Hits 90s 2000s",
+    "jour": "2026-12-31",
+    "lieu": "Hyatt Regency Palais de la Méditerranée, Nice",
     "manque": [
      "prix"
     ]
