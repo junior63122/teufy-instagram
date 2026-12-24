@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soirees-dj-du-village-de-noel-de-bandol-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T170000Z
+DTEND:20261226T220000Z
+SUMMARY:Soirées DJ du Village de Noël de Bandol
+LOCATION:Quai Charles de Gaulle\, Bandol
+DESCRIPTION:Bandol港口码头的三个DJ空间，位于圣诞村的中心
+ 。\n详情 : https://www.bandoltourisme.fr/agenda/soirees-dj/\nVia Teufy 
+ @teufy_official
+URL:https://www.bandoltourisme.fr/agenda/soirees-dj/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Soirées DJ du Village de Noël de Bandol
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Soirées DJ du Village de Noël de Bandol
+END:VALARM
+END:VEVENT
+END:VCALENDAR

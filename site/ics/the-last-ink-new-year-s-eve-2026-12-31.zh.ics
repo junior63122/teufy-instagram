@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-last-ink-new-year-s-eve-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20270101T010000Z
+SUMMARY:The Last Ink — New Year's Eve
+LOCATION:La Petite Garçonnière Tattoo\, Nice
+DESCRIPTION:购票 : https://shotgun.live/fr/events/the-last-ink-new-year-s
+ -eve\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/the-last-ink-new-year-s-eve
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : The Last Ink — New Year's Eve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : The Last Ink — New Year's Eve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

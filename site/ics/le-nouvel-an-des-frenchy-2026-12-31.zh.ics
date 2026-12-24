@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-nouvel-an-des-frenchy-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T183000Z
+DTEND:20270101T003000Z
+SUMMARY:Le nouvel an des Frenchy
+LOCATION:Salons VIP Est – Stade Allianz Riviera\, Nice
+DESCRIPTION:在Allianz Riviera的VIP休息室庆祝12月31日的跨年。\n
+ 购票 : https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-rivi
+ era-nice\nVia Teufy @teufy_official
+URL:https://my.weezevent.com/le-nouvel-an-des-frenchy-a-lallianz-riviera-ni
+ ce
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Le nouvel an des Frenchy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Le nouvel an des Frenchy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

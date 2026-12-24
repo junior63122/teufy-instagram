@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:festival-des-hemispheres-2027-le-chemin-de-marie-2027-01-07@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270107T190000Z
+DTEND:20270108T000000Z
+SUMMARY:Festival des Hémisphères 2027 – Le chemin de Marie
+LOCATION:Nîmes
+DESCRIPTION:Contemporary show “Le chemin de Marie” at the heart of the 
+ Festival des Hémisphères.\nInfo : https://www.tourismegard.com/agenda/fe
+ stivals-dans-le-gard\nVia Teufy @teufy_official
+URL:https://www.tourismegard.com/agenda/festivals-dans-le-gard
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Festival des Hémisphères 2027 – Le chemin de Mar
+ ie
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Festival des Hémisphères 2027 – Le chemin de M
+ arie
+END:VALARM
+END:VEVENT
+END:VCALENDAR

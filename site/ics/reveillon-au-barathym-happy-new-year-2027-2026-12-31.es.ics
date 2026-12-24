@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-au-barathym-happy-new-year-2027-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Réveillon au Barathym - Happy New Year 2027
+LOCATION:Le Barathym\, Toulon
+DESCRIPTION:Pasa la víspera de Año Nuevo 2027 en el Mourillon con DJ Moji
+ to en las platinas y entrada gratuita.\nInfo : https://www.instagram.com/p
+ /DhIuUHuIgAz/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhIuUHuIgAz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Réveillon au Barathym - Happy New Year 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Réveillon au Barathym - Happy New Year 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

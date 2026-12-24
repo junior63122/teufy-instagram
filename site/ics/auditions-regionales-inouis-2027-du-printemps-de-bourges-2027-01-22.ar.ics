@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:auditions-regionales-inouis-2027-du-printemps-de-bourges-2027-01-22@teu
+ fy
+DTSTAMP:20261224T024124Z
+DTSTART:20270122T190000Z
+DTEND:20270123T000000Z
+SUMMARY:Auditions Régionales iNOUïS 2027 du Printemps de Bourges
+LOCATION:Le Live (Omega Live) – Zénith de Toulon
+DESCRIPTION:معلومات : https://zenith-toulon.com/evenement/auditions-
+ inouis-2027/\nVia Teufy @teufy_official
+URL:https://zenith-toulon.com/evenement/auditions-inouis-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Auditions Régionales iNOUïS 2027 du Printemps de B
+ ourges
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Auditions Régionales iNOUïS 2027 du Pri
+ ntemps de Bourges
+END:VALARM
+END:VEVENT
+END:VCALENDAR

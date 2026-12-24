@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:back-to-2000-at-oma-by-made-2027-01-02@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270102T225500Z
+DTEND:20270103T035500Z
+SUMMARY:Back To 2000 At Oma - By Made
+LOCATION:OMA\, Nice
+DESCRIPTION:Entradas : https://shotgun.live/fr/events/back-to-2000-at-oma-b
+ y-made-02-01\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/back-to-2000-at-oma-by-made-02-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Back To 2000 At Oma - By Made
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Back To 2000 At Oma - By Made
+END:VALARM
+END:VEVENT
+END:VCALENDAR

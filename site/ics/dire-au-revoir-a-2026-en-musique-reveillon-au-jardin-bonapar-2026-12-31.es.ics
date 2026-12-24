@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dire-au-revoir-a-2026-en-musique-reveillon-au-jardin-bonapar-2026-12-31
+ @teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T173000Z
+DTEND:20261231T223000Z
+SUMMARY:Dire au revoir à 2026 en musique / Réveillon au Jardin Bonaparte
+LOCATION:Jardin Bonaparte\, Saint-Raphaël
+DESCRIPTION:Info : https://www.ville-saintraphael.fr/culture-sport-loisirs/
+ agenda/detail/dire-au-revoir-a-2026-en-musique\nVia Teufy @teufy_official
+URL:https://www.ville-saintraphael.fr/culture-sport-loisirs/agenda/detail/d
+ ire-au-revoir-a-2026-en-musique
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Dire au revoir à 2026 en musique / Réveillon au Jar
+ din Bonaparte
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Dire au revoir à 2026 en musique / Réveillon au 
+ Jardin Bonaparte
+END:VALARM
+END:VEVENT
+END:VCALENDAR

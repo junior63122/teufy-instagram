@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ana-godefroy-on-s-accroche-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T190000Z
+DTEND:20270109T000000Z
+SUMMARY:Ana Godefroy – On s’accroche
+LOCATION:Théâtre Lino Ventura\, Nice
+DESCRIPTION:Stand‑up by Ana Godefroy at Théâtre Lino Ventura\, Nice\, o
+ n January 8 2027.\nTickets : https://www.ticketmaster.fr/fr/manifestat
+ ion/ana-godefroy-billet/idmanif/603417\nVia Teufy @teufy_official
+URL:https://www.ticketmaster.fr/fr/manifestation/ana-godefroy-billet/idmani
+ f/603417
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Ana Godefroy – On s’accroche
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Ana Godefroy – On s’accroche
+END:VALARM
+END:VEVENT
+END:VCALENDAR

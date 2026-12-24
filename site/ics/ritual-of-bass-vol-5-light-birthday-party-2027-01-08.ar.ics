@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ritual-of-bass-vol-5-light-birthday-party-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T183000Z
+DTEND:20270108T233000Z
+SUMMARY:Ritual Of Bass Vol. 5 (Light Birthday Party)
+LOCATION:Secret Place\, Nice
+DESCRIPTION:التذاكر : https://shotgun.live/fr/events/ritual-of-bass-
+ vol-5\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/ritual-of-bass-vol-5
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Ritual Of Bass Vol. 5 (Light Birthday Party)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Ritual Of Bass Vol. 5 (Light Birthday Par
+ ty)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

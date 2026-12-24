@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:block-edition-speciale-noel-2026-12-25@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261225T210000Z
+DTEND:20261226T020000Z
+SUMMARY:BLOCK – édition spéciale Noël
+LOCATION:116 Av. de Digne\, La Garde
+DESCRIPTION:详情 : https://www.instagram.com/p/DhLVpoLDnno/\nVia Teufy @t
+ eufy_official
+URL:https://www.instagram.com/p/DhLVpoLDnno/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : BLOCK – édition spéciale Noël
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : BLOCK – édition spéciale Noël
+END:VALARM
+END:VEVENT
+END:VCALENDAR

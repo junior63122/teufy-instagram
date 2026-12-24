@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:journee-portes-ouvertes-christmas-shopping-party-by-kim-conc-2027-01-19
+ @teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270119T090000Z
+DTEND:20270119T170000Z
+SUMMARY:Journée Portes Ouvertes Christmas Shopping Party by Kim'Concept
+LOCATION:KIM'CONCEPT VISAGE & STYLE\, VILLAGE DU LEZ 34970 LATTES
+DESCRIPTION:Biglietti : https://www.eventbrite.fr/e/journee-portes-ouvertes
+ -christmas-shopping-party-by-kimconcept-tickets-2006514849930\nVia Teufy @
+ teufy_official
+URL:https://www.eventbrite.fr/e/journee-portes-ouvertes-christmas-shopping-
+ party-by-kimconcept-tickets-2006514849930
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Journée Portes Ouvertes Christmas Shopping Party by K
+ im'Concept
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Journée Portes Ouvertes Christmas Shopping Party b
+ y Kim'Concept
+END:VALARM
+END:VEVENT
+END:VCALENDAR

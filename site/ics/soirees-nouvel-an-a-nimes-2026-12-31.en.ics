@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soirees-nouvel-an-a-nimes-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:Soirées Nouvel An à Nîmes
+LOCATION:Hôtel de Ville\, Nîmes
+DESCRIPTION:A festive New Year’s Eve in the heart of Nîmes with concerts
+ \, cabaret and fireworks.\nInfo : https://30.agendaculturel.fr/festival/fe
+ te-de-la-musique-ales.html\nVia Teufy @teufy_official
+URL:https://30.agendaculturel.fr/festival/fete-de-la-musique-ales.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Soirées Nouvel An à Nîmes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Soirées Nouvel An à Nîmes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

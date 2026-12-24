@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:zouk-and-kompa-therapy-2027-01-06@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270106T220000Z
+DTEND:20270107T030000Z
+SUMMARY:Zouk And Kompa Therapy
+LOCATION:Urban\, Toulouse
+DESCRIPTION:سهرة استرخاء Zouk‑Kompa، أجواء علاجية.
+ \nالتذاكر : https://www.bizouk.com/en/whats-on/toulouse\nVia Teufy 
+ @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Zouk And Kompa Therapy
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Zouk And Kompa Therapy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

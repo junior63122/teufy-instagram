@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
+LOCATION:Playa Chica\, Mandelieu-la-Napoule
+DESCRIPTION:Biglietti : https://shotgun.live/fr/events/aztek-x-club-sonore-
+ x-playa-chica-new-year-eve-31-12\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-ye
+ ar-eve-31-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Aztek X Club Sonore X Playa Chica - New Year Eve 31
+ .12
+END:VALARM
+END:VEVENT
+END:VCALENDAR

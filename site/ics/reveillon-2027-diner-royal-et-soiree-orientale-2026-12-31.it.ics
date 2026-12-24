@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-2027-diner-royal-et-soiree-orientale-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T190000Z
+DTEND:20270101T010000Z
+SUMMARY:RÉVEILLON 2027 – Dîner Royal & Soirée Orientale
+LOCATION:90 Rue de l'Industrie\, Fréjus
+DESCRIPTION:Grande buffet festivo e atmosfera clubbing orientale per celebr
+ are il 2027.\nBiglietti : https://www.billetweb.fr/reveillon19\nVia Teufy 
+ @teufy_official
+URL:https://www.billetweb.fr/reveillon19
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : RÉVEILLON 2027 – Dîner Royal & Soirée Orientale
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : RÉVEILLON 2027 – Dîner Royal & Soirée Oriental
+ e
+END:VALARM
+END:VEVENT
+END:VCALENDAR

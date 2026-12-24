@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-grande-nuit-de-la-saint-sylvestre-sur-le-port-de-saint-tr-2026-12-31
+ @teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T183000Z
+DTEND:20261231T233000Z
+SUMMARY:La Grande Nuit de la Saint-Sylvestre sur le Port de Saint-Tropez
+LOCATION:Port de Saint-Tropez
+DESCRIPTION:Fuegos artificiales de Año Nuevo en el puerto de Saint-Tropez\
+ , gratis\, a partir de las 19:30.\nInfo : https://www.sainttropeztourisme.
+ com/fr/fiche/feu-d-artifice-du-31-decembre-7137640\nVia Teufy @teufy_offic
+ ial
+URL:https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decem
+ bre-7137640
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : La Grande Nuit de la Saint-Sylvestre sur le Port de S
+ aint-Tropez
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : La Grande Nuit de la Saint-Sylvestre sur le Port d
+ e Saint-Tropez
+END:VALARM
+END:VEVENT
+END:VCALENDAR

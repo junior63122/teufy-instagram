@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:l-heure-rouge-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T020000Z
+SUMMARY:L'Heure Rouge
+LOCATION:Anantara Plaza Nice Hotel
+DESCRIPTION:Celebración secreta en un salón de palacio niçois con sistem
+ a de sonido potente.\nEntradas : https://shotgun.live/fr/events/lheure-rou
+ ge\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/lheure-rouge
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : L'Heure Rouge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : L'Heure Rouge
+END:VALARM
+END:VEVENT
+END:VCALENDAR

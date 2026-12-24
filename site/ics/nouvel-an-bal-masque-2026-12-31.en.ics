@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nouvel-an-bal-masque-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:NOUVEL AN - Bal Masqué
+LOCATION:514 chemin de Saint Tropez\, 554 Chemin de Saint-Tropez\, 83480 Pu
+ get-sur-Argens
+DESCRIPTION:Masked New Year's Eve on the dancefloor with confetti and DJ se
+ t until dawn.\nTickets : https://le-mas-hiver.seetickets.com/event/nouvel-
+ an-2027/le-mas-d-hiver/1691230\nVia Teufy @teufy_official
+URL:https://le-mas-hiver.seetickets.com/event/nouvel-an-2027/le-mas-d-hiver
+ /1691230
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : NOUVEL AN - Bal Masqué
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : NOUVEL AN - Bal Masqué
+END:VALARM
+END:VEVENT
+END:VCALENDAR

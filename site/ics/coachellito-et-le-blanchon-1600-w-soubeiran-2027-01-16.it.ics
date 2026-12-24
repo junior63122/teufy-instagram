@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:coachellito-et-le-blanchon-1600-w-soubeiran-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T133000Z
+DTEND:20270116T183000Z
+SUMMARY:Coachellito & Le Blanchon 1600 W/ Soubeiran
+LOCATION:Le Blanchon 1600\, Auron
+DESCRIPTION:Biglietti : https://shotgun.live/fr/events/coachellito-le-blanc
+ hon-1600-w-soubeiran-auron\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/coachellito-le-blanchon-1600-w-soubeiran
+ -auron
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Coachellito & Le Blanchon 1600 W/ Soubeiran
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Coachellito & Le Blanchon 1600 W/ Soubeiran
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:care-yourself-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T230000Z
+DTEND:20270109T040000Z
+SUMMARY:Care Yourself
+LOCATION:High Club\, Nice
+DESCRIPTION:استعد لإيقاع النوادي الليلية في ني
+ كوا لأول عطلة نهاية أسبوع كاملة في يناير.
+ \nالتذاكر : https://www.highclub.fr/events/care-yourself/\nVia Teuf
+ y @teufy_official
+URL:https://www.highclub.fr/events/care-yourself/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Care Yourself
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Care Yourself
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:care-yourself-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T230000Z
+DTEND:20270109T040000Z
+SUMMARY:Care Yourself
+LOCATION:High Club\, Nice
+DESCRIPTION:跟随尼科斯俱乐部的节拍，迎来一月的第一个完
+ 整周末。\n购票 : https://www.highclub.fr/events/care-yourself/\nVia 
+ Teufy @teufy_official
+URL:https://www.highclub.fr/events/care-yourself/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Care Yourself
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Care Yourself
+END:VALARM
+END:VEVENT
+END:VCALENDAR

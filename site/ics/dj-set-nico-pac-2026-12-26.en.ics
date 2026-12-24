@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-set-nico-pac-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T193000Z
+DTEND:20261226T230000Z
+SUMMARY:Dj Set - Nico Pac
+LOCATION:Mama Shelter Nice
+DESCRIPTION:Tickets : https://shotgun.live/events/dj-set-nico-pac\nVia Teuf
+ y @teufy_official
+URL:https://shotgun.live/events/dj-set-nico-pac
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Dj Set - Nico Pac
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Dj Set - Nico Pac
+END:VALARM
+END:VEVENT
+END:VCALENDAR

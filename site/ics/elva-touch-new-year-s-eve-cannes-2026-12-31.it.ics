@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:elva-touch-new-year-s-eve-cannes-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T030000Z
+SUMMARY:Elva Touch · New Year's Eve Cannes
+LOCATION:ELVA Club – Lounge\, Cannes
+DESCRIPTION:Celebrazione festiva del Capodanno a due passi dalla Croisette 
+ su 2 livelli.\nBiglietti : https://shotgun.live/fr/events/elva-touch-new-y
+ ear-s-eve-cannes\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/elva-touch-new-year-s-eve-cannes
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Elva Touch · New Year's Eve Cannes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Elva Touch · New Year's Eve Cannes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

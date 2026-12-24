@@ -6894,36 +6894,6 @@
     },
     {
       "source": "web",
-      "source_site": "Instagram",
-      "name": "Trafalbar Techno Session",
-      "start": "2026-12-23T19:00:00.000Z",
-      "venue": "Trafalbar – 3 Rue Barillerie",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhGTJ8EG0uk/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958331956_18171881842471955_4260117380534186314_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0aW1hZ2VfdXJsZ2VuLmRzMyJ9&_nc_ohc=hw_ay-TYv0EQ7kNvwEW2ejQ&_nc_oc=AdqiLXUIuWkNIOmWdvsMJasTSZlkLfXckvd5zAc8bGxpy3dgOGQn36pjdnLVaaIO8yU&oe=6B2C4446",
-      "price": 7,
-      "tags": [
-        "techno"
-      ],
-      "description": "Le vendredi 23 décembre, le Trafalbar de Nice (3 Rue Barillerie) propose une Techno Session qui démarre à 20 h. L’entrée est à 7 € avec un cocktail Vodka‑Redbull offert toute la soirée. Happy‑hour de 20 h à 22 h : un acheté, un offert, et tous les planteurs à 10 €. Le lieu, décoré de façon industrielle, accueille les jeunes de 17‑30 ans pour une nuit de techno pure jusqu’à 2 h 30. Dress‑code libre, âge minimum 18 ans. Réservations non nécessaires, mais arrive tôt pour profiter du happy‑hour.",
-      "public_cible": 0.85,
-      "confiance": 0.8,
-      "buzz": 0.6,
-      "buzz_raison": "Programmation locale, prix attractif, proximité du weekend",
-      "accroche": "Techno Session au cœur du Vieux‑Nice : beats lourds, happy‑hour et ambiance de fin d’année.",
-      "instagram": [
-        "trafalbarnice"
-      ],
-      "styles_web": true,
-      "url_verifiee": "https://www.instagram.com/p/DhGTJ8EG0uk/",
-      "lien_verifie": "https://www.instagram.com/p/DhGTJ8EG0uk/",
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true
-    },
-    {
-      "source": "web",
       "source_site": "ticketmaster.com",
       "name": "Keen V",
       "start": "2027-01-01T19:00:00.000Z",
@@ -9285,31 +9255,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Tournoi Punch Pong",
-      "start": "2026-12-23T19:00:00.000Z",
-      "venue": "9 Rue du Batéguier - Carré d’Or, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhQpbkwur66/",
-      "image": "",
-      "price": null,
-      "tags": [
-        "ludique",
-        "cocktail"
-      ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Tournoi Punch Pong avec happy hour et cocktails à prix réduit",
-      "instagram": [
-        "barracuda.cannes"
-      ],
-      "styles_web": true
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "DJ K‑NET – After techno pure",
       "start": "2027-01-16T04:00:00.000Z",
       "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
@@ -9379,5 +9324,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-23T22:12:32.242Z"
+  "maj_instagram": "2026-12-24T02:31:59.008Z"
 }

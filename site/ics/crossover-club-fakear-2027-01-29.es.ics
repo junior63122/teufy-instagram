@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:crossover-club-fakear-2027-01-29@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270129T190000Z
+DTEND:20270130T000000Z
+SUMMARY:Crossover Club - Fakear
+LOCATION:Frigo 16\, Nice
+DESCRIPTION:Fakear en vivo íntimo en el Frigo 16 con el equipo del Crossov
+ er Festival.\nEntradas : https://shotgun.live/fr/events/crossover-club-fak
+ ear-frigo-16\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/crossover-club-fakear-frigo-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Crossover Club - Fakear
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Crossover Club - Fakear
+END:VALARM
+END:VEVENT
+END:VCALENDAR

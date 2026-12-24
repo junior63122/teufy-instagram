@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:uptown-nice-new-year-s-eve-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:Uptown Nice New Year's Eve
+LOCATION:Town – Up Town & Down Town\, Nice
+DESCRIPTION:معلومات : https://www.instagram.com/reel/Dg-l_f2NZsV/\nV
+ ia Teufy @teufy_official
+URL:https://www.instagram.com/reel/Dg-l_f2NZsV/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Uptown Nice New Year's Eve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Uptown Nice New Year's Eve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

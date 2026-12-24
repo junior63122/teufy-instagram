@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kaaris-live-showcase-exclusif-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T223000Z
+DTEND:20261227T033000Z
+SUMMARY:Kaaris · Live Showcase Exclusif
+LOCATION:Sky Club – Casino de Beaulieu\, Beaulieu-sur-Mer
+DESCRIPTION:التذاكر : https://shotgun.live/fr/events/kaaris-live-sho
+ wcase-sky-club-casino-de-beaulieu\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-
+ beaulieu
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Kaaris · Live Showcase Exclusif
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Kaaris · Live Showcase Exclusif
+END:VALARM
+END:VEVENT
+END:VCALENDAR

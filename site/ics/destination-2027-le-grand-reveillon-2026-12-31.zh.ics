@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:destination-2027-le-grand-reveillon-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T223000Z
+DTEND:20270101T033000Z
+SUMMARY:Destination 2027 - Le grand réveillon
+LOCATION:Salle des fêtes de Tourrette-Levens
+DESCRIPTION:SBK的盛大舞会，热带节奏与免费饮品，近尼斯。
+ \n购票 : https://www.billetweb.fr/destination-2027-le-grand-reveillon\nV
+ ia Teufy @teufy_official
+URL:https://www.billetweb.fr/destination-2027-le-grand-reveillon
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Destination 2027 - Le grand réveillon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Destination 2027 - Le grand réveillon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

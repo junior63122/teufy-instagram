@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e-n-s-e-m-b-l-e-2026-12-27@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261227T110000Z
+DTEND:20261227T230000Z
+SUMMARY:E.N.S.E.M.B.L.E.
+LOCATION:Fort Napoléon\, La Seyne-sur-Mer
+DESCRIPTION:Day party gratuita all'aperto con vista panoramica sulla baia d
+ al Fort Napoléon.\nBiglietti : https://shotgun.live/fr/events/e-n-s-e-m-b
+ -l-e\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/e-n-s-e-m-b-l-e
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : E.N.S.E.M.B.L.E.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : E.N.S.E.M.B.L.E.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

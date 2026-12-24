@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-prohibition-edition-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T190000Z
+DTEND:20270101T040000Z
+SUMMARY:New Year's Eve : Prohibition Edition
+LOCATION:Casino de Beaulieu\, Beaulieu-sur-Mer
+DESCRIPTION:Fiesta de fin de año con tema Años Locos y Prohibición frent
+ e al mar en el Casino de Beaulieu.\nEntradas : https://shotgun.live/events
+ /new-year-s-eve-prohibition-edition-casino-de-beaulieu\nVia Teufy @teufy_o
+ fficial
+URL:https://shotgun.live/events/new-year-s-eve-prohibition-edition-casino-d
+ e-beaulieu
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : New Year's Eve : Prohibition Edition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : New Year's Eve : Prohibition Edition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

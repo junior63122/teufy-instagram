@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-la-compil-hits-90s-2000s-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T190000Z
+DTEND:20270101T010000Z
+SUMMARY:NEW YEAR'S EVE - La compil' Hits 90s 2000s
+LOCATION:Hyatt Regency Palais de la Méditerranée\, The Sea Side\, Rue du 
+ Congres\, 06000 Nice
+DESCRIPTION:Réveillon mascherato e retrò nel cuore di un palazzo della Pr
+ omenade des Anglais.\nBiglietti : https://my.weezevent.com/new-years-eve-l
+ a-compil-hits-90s-2000s-palais-de-la-mediterranee-nice\nVia Teufy @teufy_o
+ fficial
+URL:https://my.weezevent.com/new-years-eve-la-compil-hits-90s-2000s-palais-
+ de-la-mediterranee-nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : NEW YEAR'S EVE - La compil' Hits 90s 2000s
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : NEW YEAR'S EVE - La compil' Hits 90s 2000s
+END:VALARM
+END:VEVENT
+END:VCALENDAR

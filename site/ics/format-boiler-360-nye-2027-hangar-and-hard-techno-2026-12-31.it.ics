@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:format-boiler-360-nye-2027-hangar-and-hard-techno-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T040000Z
+SUMMARY:Format Boiler 360° NYE 2027 - Hangar and Hard Techno
+LOCATION:Altherax Music\, Nice
+DESCRIPTION:Celebra il Capodanno 2027 in hangar intorno a una DJ booth cent
+ rale a 360°.\nBiglietti : https://shotgun.live/fr/events/format-boiler-36
+ 0-nye-2027-hangar-and-hard-techno\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-ha
+ rd-techno
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Format Boiler 360° NYE 2027 - Hangar and Hard Techno
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Format Boiler 360° NYE 2027 - Hangar and Hard Tech
+ no
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:music-live-by-kev-o-2026-12-29@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261229T190000Z
+DTEND:20261229T220000Z
+SUMMARY:Music Live By Kev’O
+LOCATION:Les Incompris\, Menton
+DESCRIPTION:购票 : http://www.lesincompris.com/event/music-live-by-kevo-1
+ 7/\nVia Teufy @teufy_official
+URL:http://www.lesincompris.com/event/music-live-by-kevo-17/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Music Live By Kev’O
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Music Live By Kev’O
+END:VALARM
+END:VEVENT
+END:VCALENDAR

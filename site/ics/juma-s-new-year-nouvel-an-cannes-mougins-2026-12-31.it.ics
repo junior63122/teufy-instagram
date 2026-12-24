@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:juma-s-new-year-nouvel-an-cannes-mougins-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T170000Z
+DTEND:20261231T220000Z
+SUMMARY:Juma's New Year (Nouvel-An-Cannes-Mougins)
+LOCATION:Juma\, Mougins
+DESCRIPTION:Biglietti : https://www.billetweb.fr/nouvel-an-cannes-mougins\n
+ Via Teufy @teufy_official
+URL:https://www.billetweb.fr/nouvel-an-cannes-mougins
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Juma's New Year (Nouvel-An-Cannes-Mougins)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Juma's New Year (Nouvel-An-Cannes-Mougins)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

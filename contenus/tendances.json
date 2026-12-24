@@ -44,7 +44,8 @@
       "#cotedazurnightlife",
       "#côtedazur",
       "#nouvelancotedazur",
-      "#nice06"
+      "#nice06",
+      "#reveilloncotedazur"
     ],
     "commercial": [
       "#clubbing",
@@ -398,6 +399,16 @@
         "titre": "2 janvier : le groupe « Nouvel An » devient « Plus jamais »",
         "sous": "Envoie-le à ton groupe",
         "ajout": "2026-12-23"
+      },
+      {
+        "titre": "1er janvier : t'es rentré à quelle heure ?",
+        "sous": "Écris-la en com",
+        "ajout": "2026-12-24"
+      },
+      {
+        "titre": "Premier vendredi de 2027. « Plus jamais » a tenu 7 jours.",
+        "sous": "Envoie-le à ton groupe",
+        "ajout": "2026-12-24"
       }
     ],
     "techno": [
@@ -606,6 +617,11 @@
         "titre": "1er janvier, 9 h. Ton binôme : « on fait l'after ? »",
         "sous": "Tague ton binôme",
         "ajout": "2026-12-23"
+      },
+      {
+        "titre": "Ton binôme a dormi 3 h. Il propose déjà samedi.",
+        "sous": "Tague ton binôme",
+        "ajout": "2026-12-24"
       }
     ],
     "petits-prix": [
@@ -790,6 +806,11 @@
         "titre": "Janvier dure 31 jours. Ton compte, 10.",
         "sous": "Petits prix · Côte d'Azur",
         "ajout": "2026-12-23"
+      },
+      {
+        "titre": "Le 2 janvier tombe un samedi. Ton compte, lui, est tombé le 31.",
+        "sous": "Petits prix · Côte d'Azur",
+        "ajout": "2026-12-24"
       }
     ]
   },
@@ -871,7 +892,9 @@
       "Entre la bûche et le 31, il reste un week-end. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré.",
       "Tu sais que t'es de la Côte quand ton 31 se joue entre la Prom', la Croisette et le Rocher. Une soirée par ville. Écris la tienne en com et envoie-le au groupe qui hésite encore.",
       "Le 31 est passé, la même question revient : on sort où ce week-end ? Une soirée à Nice, une à Cannes, une à Monaco. Ta ville en com, et envoie-le au groupe qui dort encore.",
-      "Les touristes sont partis, la Côte est à nous. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui disait « en janvier je sors plus »."
+      "Les touristes sont partis, la Côte est à nous. Trois ambiances ce week-end de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui disait « en janvier je sors plus ».",
+      "Le 31 approche et le groupe pose toujours la même question : on le passe où ? Une soirée à Nice, une à Cannes, une à Monaco. Envoie-le à celui qui doit encore décider.",
+      "Le 1er janvier, tout le monde a juré « plus jamais ». Vendredi, le groupe veut ressortir. Trois ambiances de Nice à Monaco. Tague celui qui l'a juré le plus fort."
     ],
     "techno": [
       "Les caissons tremblent déjà. Ce week-end, la scène underground du 06 ne fait aucun compromis sur les BPM.",
@@ -936,11 +959,13 @@
       "Dernières nuits de 2026. Basses lourdes, lever du jour. Les soirées techno sur la Côte, à envoyer à celui qui reste jusqu'au dernier morceau.",
       "Dernière semaine de 2026. Ton binôme a sa prévente, toi pas encore. Les dates qui tapent de Nice à Toulon d'ici le 31. Envoie-le-lui et écris ton camp en un mot en com.",
       "Janvier, les nuits sont encore longues. Les sets aussi. Les dates qui tapent de Nice à Toulon, à envoyer à ton binôme. Écris juste le nom de ta date en com.",
-      "Les résolutions ont tenu trois jours. Le kick, lui, n'a jamais arrêté. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau."
+      "Les résolutions ont tenu trois jours. Le kick, lui, n'a jamais arrêté. Les soirées techno du week-end sur la Côte. Enregistre, et tague celui qui reste jusqu'au dernier morceau.",
+      "Pas juste un réveillon. Une nuit entière. Les dates qui tapent de Nice à Toulon pour passer en 2027. Envoie-le à ton binôme.",
+      "2027 commence comme 2026 a fini : au premier rang. Les dates qui tapent ce week-end de Nice à Toulon. Envoie-le à ton binôme."
     ]
   },
-  "objectif_semaine": 45,
-  "derniere_analyse": "2026-12-23T02:11:53.577Z",
+  "objectif_semaine": 40,
+  "derniere_analyse": "2026-12-24T02:28:56.653Z",
   "concurrents": {
     "_note": "Comptes concurrents ou similaires (guides de sorties, médias nightlife). Le bot regarde chaque jour ce qui marche chez eux (formats, accroches, hashtags, heures). Un nom inexistant est simplement ignoré.",
     "liste": [
@@ -969,34 +994,34 @@
   },
   "formats_a_tester": [
     {
-      "format": "Carrousel « Les types de fêtards dans la file » (5 slides, un profil par slide, appel à taguer)",
-      "pourquoi": "Chaque slide donne une raison d'envoyer le post à un pote différent. C'est un mème générique, à ancrer sur la Côte (le vent sur la Croisette, celui qui arrive à 0 h 59).",
-      "source": "Veille, section 3 (tendance déc. 2026, non officielle)",
-      "ajout": "2026-12-23"
+      "format": "Carrousel « une soirée par ville » avec une question vécue en première image (le 31, on le passe où ?)",
+      "pourquoi": "Notre meilleur score de partages hors techno : 10 partages et 5 enregistrements. Il se prête au débat Nice, Cannes, Monaco.",
+      "source": "Chiffres du compte, post du 16/12",
+      "ajout": "2026-12-24"
     },
     {
-      "format": "Carrousel « une question que tout le monde se pose » : 1 soirée par ville, vote en com",
-      "pourquoi": "C'est le modèle de nos deux posts à 100/100 : partages élevés et commentaires faciles.",
-      "source": "Chiffres du compte, posts du 16/12 et du 4/12",
-      "ajout": "2026-12-23"
-    },
-    {
-      "format": "Post « Commente ta date d'anniversaire » façon Partiful, version Côte d'Azur",
-      "pourquoi": "Un commentaire facile à écrire fait exploser l'engagement (score de 5149 chez Partiful). Le format reste transposable sans rien promettre.",
+      "format": "Reel avec une consigne de commentaire très simple (« écris ton heure de retour », « écris ta ville »)",
+      "pourquoi": "Partiful obtient un score de 5149 avec « Comment your birthday below ». Une réponse en un mot fait monter les commentaires, qui restent à 0 chez nous.",
       "source": "https://www.instagram.com/reel/DhOKHC0MGVD/",
-      "ajout": "2026-12-23"
+      "ajout": "2026-12-24"
     },
     {
-      "format": "Concours de places réelles avec un organisateur partenaire",
-      "pourquoi": "Le concours Frigo 16 a obtenu 10 likes et 2 commentaires (48/100). DICE fait 96 de score avec un concours de fin d'année.",
-      "source": "Chiffres du compte (20/11) et https://www.instagram.com/reel/DhN6rKggyYn/",
-      "ajout": "2026-12-23"
+      "format": "Reel situation à la première personne, le samedi à 17 h UTC",
+      "pourquoi": "« Moi qui avais dit je sors pas » fait 3 enregistrements et 2 partages, contre 0 pour les versions « le groupe a choisi ».",
+      "source": "Chiffres du compte, post du 19/12",
+      "ajout": "2026-12-24"
     },
     {
-      "format": "Reel POV « situation vécue » de 7 à 15 s, texte lisible sans le son",
-      "pourquoi": "Le POV autodérision est le meilleur reel récent du compte (3 enregistrements). La veille le cite aussi comme format qui garde l'attention.",
-      "source": "Chiffres du compte (19/12) et veille, section 2",
-      "ajout": "2026-12-23"
+      "format": "Trial Reel testé d'abord auprès des non-abonnés",
+      "pourquoi": "Permet de vérifier qu'une accroche déclenche des partages avant de la publier pour tous les abonnés.",
+      "source": "https://www.instagram.com/popular/instagram-reels-update-2026 (non officiel)",
+      "ajout": "2026-12-24"
+    },
+    {
+      "format": "Post techno en 2 phrases sensorielles, sans dates dans le titre, avec #hardtechno",
+      "pourquoi": "1390 de portée et 34 partages pour « Pas juste des soirées. Des nuits entières. ». #hardtechno affiche une note moyenne de 89.",
+      "source": "Chiffres du compte, post du 04/12",
+      "ajout": "2026-12-24"
     }
   ],
   "inspirations_internationales": {

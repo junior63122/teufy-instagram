@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:pump-up-3-paul-nazca-lo-pagani-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T210000Z
+DTEND:20270109T030000Z
+SUMMARY:PUMP UP 3 - PAUL NAZCA / LO PAGANI
+LOCATION:L'Antre\, Nice
+DESCRIPTION:Biglietti : https://www.helloasso.com/associations/technokronic
+ /evenements/pump-up-3-paul-nazca-lo-pagani\nVia Teufy @teufy_official
+URL:https://www.helloasso.com/associations/technokronic/evenements/pump-up-
+ 3-paul-nazca-lo-pagani
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : PUMP UP 3 - PAUL NAZCA / LO PAGANI
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : PUMP UP 3 - PAUL NAZCA / LO PAGANI
+END:VALARM
+END:VEVENT
+END:VCALENDAR

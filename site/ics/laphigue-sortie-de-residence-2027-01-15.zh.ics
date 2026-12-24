@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:laphigue-sortie-de-residence-2027-01-15@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270115T173000Z
+DTEND:20270115T223000Z
+SUMMARY:Laphigue – Sortie de résidence
+LOCATION:L’Anglicane\, Hyères
+DESCRIPTION:详情 : https://tandem83.com/evenement/laphigue-sortie_de_resi
+ dence-l_anglicane-hyeres-concerts-2027/\nVia Teufy @teufy_official
+URL:https://tandem83.com/evenement/laphigue-sortie_de_residence-l_anglicane
+ -hyeres-concerts-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Laphigue – Sortie de résidence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Laphigue – Sortie de résidence
+END:VALARM
+END:VEVENT
+END:VCALENDAR

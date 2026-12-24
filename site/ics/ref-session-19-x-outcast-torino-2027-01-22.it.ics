@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ref-session-19-x-outcast-torino-2027-01-22@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270122T190000Z
+DTEND:20270123T030000Z
+SUMMARY:REF Session #19 x Outcast Torino
+LOCATION:Frigo 16\, Nice
+DESCRIPTION:Il collettivo italiano Outcast Torino arriva al Frigo 16.\nBigl
+ ietti : https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo
+ -16\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/ref-session-19-outcast-torino-frigo-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : REF Session #19 x Outcast Torino
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : REF Session #19 x Outcast Torino
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:happy-new-year-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T012000Z
+SUMMARY:Happy New Year
+LOCATION:Les Incompris\, Menton
+DESCRIPTION:Biglietti : http://www.lesincompris.com/event/happy-new-year/\n
+ Via Teufy @teufy_official
+URL:http://www.lesincompris.com/event/happy-new-year/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Happy New Year
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Happy New Year
+END:VALARM
+END:VEVENT
+END:VCALENDAR

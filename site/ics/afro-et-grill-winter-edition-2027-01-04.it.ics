@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:afro-et-grill-winter-edition-2027-01-04@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270104T220000Z
+DTEND:20270105T030000Z
+SUMMARY:Afro&grill Winter Édition
+LOCATION:Urban Lab\, Toulouse
+DESCRIPTION:Biglietti : https://www.bizouk.com/en/whats-on/toulouse\nVia Te
+ ufy @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Afro&grill Winter Édition
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Afro&grill Winter Édition
+END:VALARM
+END:VEVENT
+END:VCALENDAR

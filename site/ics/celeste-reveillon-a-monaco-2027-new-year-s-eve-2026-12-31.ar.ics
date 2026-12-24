@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:celeste-reveillon-a-monaco-2027-new-year-s-eve-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T050000Z
+SUMMARY:Celeste — Réveillon à Monaco 2027 / New Year's Eve
+LOCATION:Le Méridien Beach Plaza\, Monaco
+DESCRIPTION:احتفل بليلة رأس السنة أمام البحر ف
+ ي موناكو مع Lindsey Matthews وعرض خريطة 360°.\nالتذ
+ اكر : https://ra.co/events/2050946\nVia Teufy @teufy_official
+URL:https://ra.co/events/2050946
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Celeste — Réveillon à Monaco 2027 / New Year's E
+ ve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Celeste — Réveillon à Monaco 2027 / N
+ ew Year's Eve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

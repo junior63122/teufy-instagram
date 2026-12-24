@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:etienne-daho-joue-pop-satori-et-eden-symphonique-2027-01-19@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270119T190000Z
+DTEND:20270120T000000Z
+SUMMARY:Étienne Daho joue Pop Satori et Eden Symphonique
+LOCATION:Palais des Festivals – Grand Auditorium Lumière\, Cannes
+DESCRIPTION:التذاكر : https://www.ticketmaster.fr/fr/manifestation/e
+ tienne-daho-billet/idmanif/674069\nVia Teufy @teufy_official
+URL:https://www.ticketmaster.fr/fr/manifestation/etienne-daho-billet/idmani
+ f/674069
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Étienne Daho joue Pop Satori et Eden Symphonique
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Étienne Daho joue Pop Satori et Eden Sym
+ phonique
+END:VALARM
+END:VEVENT
+END:VCALENDAR

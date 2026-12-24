@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nouvel-an-a-back-to-bac-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:Nouvel An À Back To Bac
+LOCATION:Back to Bac\, Toulon
+DESCRIPTION:Karaoke gigante aperto\, blind test e DJ set per il Capodanno a
+  Toulon.\nBiglietti : https://shotgun.live/events/nouvel-an-a-back-to-bac\
+ nVia Teufy @teufy_official
+URL:https://shotgun.live/events/nouvel-an-a-back-to-bac
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Nouvel An À Back To Bac
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Nouvel An À Back To Bac
+END:VALARM
+END:VEVENT
+END:VCALENDAR

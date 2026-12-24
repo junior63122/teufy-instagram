@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-du-nouvel-an-au-port-hercule-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Réveillon du Nouvel An au Port Hercule
+LOCATION:Port Hercule\, Monaco
+DESCRIPTION:Baila junto a los yates para el Año Nuevo con DJs al aire libr
+ e y fuegos artificiales gratuitos.\nInfo : https://www.mairie.mc/le-villag
+ e-de-noel\nVia Teufy @teufy_official
+URL:https://www.mairie.mc/le-village-de-noel
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Réveillon du Nouvel An au Port Hercule
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Réveillon du Nouvel An au Port Hercule
+END:VALARM
+END:VEVENT
+END:VCALENDAR

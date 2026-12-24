@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:boomerang-la-soiree-80-s-et-90-s-et-2000-s-2027-01-15@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270115T180000Z
+DTEND:20270115T230000Z
+SUMMARY:Boomerang - La Soirée 80's & 90's (et 2000's)
+LOCATION:Fort Napoléon\, La Seyne-sur-Mer
+DESCRIPTION:Rétrospective 80s\, 90s y 2000s gratuita bajo los bóvedas del
+  Fort Napoléon.\nEntradas : https://shotgun.live/events/boomerang-la-soir
+ ee-80-s-90-s\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/boomerang-la-soiree-80-s-90-s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Boomerang - La Soirée 80's & 90's (et 2000's)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Boomerang - La Soirée 80's & 90's (et 2000's)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

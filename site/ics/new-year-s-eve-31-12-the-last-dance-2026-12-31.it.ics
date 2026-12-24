@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-31-12-the-last-dance-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+SUMMARY:New Year's Eve 31/12 : The Last Dance
+LOCATION:Six Brotteaux\, Lyon
+DESCRIPTION:Gala festivo e open format nell'elegante cornice dei Brotteaux 
+ per superare il traguardo 2027.\nBiglietti : https://shotgun.live/fr/event
+ s/new-year-s-eve-31-12\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/new-year-s-eve-31-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : New Year's Eve 31/12 : The Last Dance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : New Year's Eve 31/12 : The Last Dance
+END:VALARM
+END:VEVENT
+END:VCALENDAR

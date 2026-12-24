@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cerrone-x-jimmy-z-mc-new-year-s-eve-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:Cerrone X Jimmy'Z MC - New Year's Eve
+LOCATION:Jimmy’z\, Monaco
+DESCRIPTION:Tickets : https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-n
+ ew-year-s-eve\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/cerrone-x-jimmy-z-mc-new-year-s-eve
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Cerrone X Jimmy'Z MC - New Year's Eve
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Cerrone X Jimmy'Z MC - New Year's Eve
+END:VALARM
+END:VEVENT
+END:VCALENDAR

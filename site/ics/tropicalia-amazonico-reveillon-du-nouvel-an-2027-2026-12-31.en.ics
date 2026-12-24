@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:tropicalia-amazonico-reveillon-du-nouvel-an-2027-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:Tropicalia Amazónico – Réveillon du Nouvel An 2027
+LOCATION:Amazónico Monte-Carlo\, Monaco
+DESCRIPTION:Chic jungle vibe\, live percussion and DJs on the trendiest roo
+ ftop in Monaco.\nInfo : https://www.montecarlosbm.com/fr/agenda/celebrate-
+ new-years-eve-amazonico-monte-carlo\nVia Teufy @teufy_official
+URL:https://www.montecarlosbm.com/fr/agenda/celebrate-new-years-eve-amazoni
+ co-monte-carlo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Tropicalia Amazónico – Réveillon du Nouvel An 20
+ 27
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Tropicalia Amazónico – Réveillon du Nouvel An 
+ 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:special-reveillon-2026-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:Spécial Réveillon 2026
+LOCATION:Teranima – La Dubé\, En Anjou (près de Nantes)
+DESCRIPTION:Capodanno a la Dubé\, serata speciale in Anjou.\nBiglietti : h
+ ttps://www.bizouk.com/en/whats-on/nantes\nVia Teufy @teufy_official
+URL:https://www.bizouk.com/en/whats-on/nantes
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Spécial Réveillon 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Spécial Réveillon 2026
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-de-la-saint-sylvestre-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T153000Z
+DTEND:20270101T010000Z
+SUMMARY:Réveillon de la Saint Sylvestre
+LOCATION:Front de neige du Garibeuil\, Valberg
+DESCRIPTION:تجاوز منتصف الليل وقدماك على الثلج
+  مع جلسة دي جي وجو احتفالي في المحطة.\nVia Teu
+ fy @teufy_official
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Réveillon de la Saint Sylvestre
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Réveillon de la Saint Sylvestre
+END:VALARM
+END:VEVENT
+END:VCALENDAR

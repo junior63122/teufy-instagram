@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:day-one-maison-albar-le-victoria-2027-01-01@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270101T110000Z
+DTEND:20270101T160000Z
+SUMMARY:DAY ONE - Maison Albar - Le Victoria
+LOCATION:Maison Albar – Le Victoria\, Nice
+DESCRIPTION:Day party del 1° gennaio sul rooftop con vista mare panoramica
+  e la star MoBlack.\nBiglietti : https://shotgun.live/fr/events/day-one-ma
+ ison-albar\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/day-one-maison-albar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : DAY ONE - Maison Albar - Le Victoria
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : DAY ONE - Maison Albar - Le Victoria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

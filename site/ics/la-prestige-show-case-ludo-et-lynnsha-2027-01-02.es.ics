@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-prestige-show-case-ludo-et-lynnsha-2027-01-02@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270102T220000Z
+DTEND:20270103T030000Z
+SUMMARY:La Prestige Show Case : Ludo & Lynnsha
+LOCATION:La Voile Blanche\, Toulouse
+DESCRIPTION:Entradas : https://www.bizouk.com/en/whats-on/toulouse/dancehal
+ l-shatta\nVia Teufy @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : La Prestige Show Case : Ludo & Lynnsha
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : La Prestige Show Case : Ludo & Lynnsha
+END:VALARM
+END:VEVENT
+END:VCALENDAR

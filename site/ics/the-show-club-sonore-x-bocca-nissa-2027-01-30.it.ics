@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-show-club-sonore-x-bocca-nissa-2027-01-30@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270130T203000Z
+DTEND:20270131T013000Z
+SUMMARY:The Show Club Sonore x Bocca Nissa
+LOCATION:Bocca Nissa\, Nice
+DESCRIPTION:Cena festiva immersiva e club privato limitato a 150 persone su
+ l rooftop di Bocca Nissa.\nBiglietti : https://shotgun.live/fr/events/the-
+ show-club-sonore-x-bocca-nissa-x-sam-31-janv\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/the-show-club-sonore-x-bocca-nissa-x-sam
+ -31-janv
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : The Show Club Sonore x Bocca Nissa
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : The Show Club Sonore x Bocca Nissa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

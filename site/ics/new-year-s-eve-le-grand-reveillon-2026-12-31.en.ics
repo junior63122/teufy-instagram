@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-le-grand-reveillon-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T160000Z
+DTEND:20261231T210000Z
+SUMMARY:New Year's Eve : Le Grand Réveillon
+LOCATION:O'Sullivans Mandelieu\, Mandelieu-la-Napoule
+DESCRIPTION:Live concert\, clubbing DJ set and free entry facing the Châte
+ au beach.\nTickets : https://shotgun.live/events/new-year-s-eve-le-grand-r
+ eveillon-at-o-sullivans\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/new-year-s-eve-le-grand-reveillon-at-o-sull
+ ivans
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : New Year's Eve : Le Grand Réveillon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : New Year's Eve : Le Grand Réveillon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

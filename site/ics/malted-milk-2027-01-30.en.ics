@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:malted-milk-2027-01-30@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270130T190000Z
+DTEND:20270131T000000Z
+SUMMARY:Malted Milk
+LOCATION:Théâtre l'Escale\, La Garde
+DESCRIPTION:Info : https://tandem83.com/evenement/malted_milk-theatre_l_esc
+ ale-la_garde-concerts-2027/\nVia Teufy @teufy_official
+URL:https://tandem83.com/evenement/malted_milk-theatre_l_escale-la_garde-co
+ ncerts-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Malted Milk
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Malted Milk
+END:VALARM
+END:VEVENT
+END:VCALENDAR

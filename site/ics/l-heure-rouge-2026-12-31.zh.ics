@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:l-heure-rouge-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T020000Z
+SUMMARY:L'Heure Rouge
+LOCATION:Anantara Plaza Nice Hotel
+DESCRIPTION:在尼斯豪华宫殿的客厅里，秘密的除夕派对配备
+ 强大的音响系统。\n购票 : https://shotgun.live/fr/events/lheure-r
+ ouge\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/lheure-rouge
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : L'Heure Rouge
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : L'Heure Rouge
+END:VALARM
+END:VEVENT
+END:VCALENDAR

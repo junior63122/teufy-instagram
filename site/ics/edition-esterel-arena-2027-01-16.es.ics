@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:edition-esterel-arena-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T160000Z
+DTEND:20270116T210000Z
+SUMMARY:Edition - Esterel Arena
+LOCATION:Esterel Arena\, Saint-Raphaël
+DESCRIPTION:La arena gigante de Saint-Raphaël vibra con Von Bikräv y Doru
+ ksen.\nEntradas : https://shotgun.live/fr/events/xxl-edition-esterel-arena
+ \nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/xxl-edition-esterel-arena
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Edition - Esterel Arena
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Edition - Esterel Arena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

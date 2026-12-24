@@ -1,6 +1,56 @@
 {
-  "maj": "2026-12-23T02:14:58.404Z",
+  "maj": "2026-12-24T02:31:59.008Z",
   "evenements": [
+    {
+      "source": "web",
+      "source_site": "Shotgun – \"Kaleido Bar Upcoming Events\"",
+      "name": "Bamby",
+      "start": "2027-02-06T22:00:00.000Z",
+      "venue": "Kaleido Bar",
+      "city": "Montpellier",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/kaleido-bar",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Reggaeton",
+        "Baile Funk",
+        "Latin"
+      ],
+      "description": "Le Kaleido Bar accueille la soirée Bamby le 6 février, une nuit latine mêlant reggaeton, baile funk et sons tropicaux. Aucun line‑up détaillé n’est indiqué, mais la page promet des DJ sets latinos qui feront bouger la piste. L’entrée à partir de 23 h coûte 8 € et la programmation s’étend jusqu’à l’aube. Ambiance cocktail, décor tropical et énergie festive garantissent une nuit mémorable pour les 18‑30 ans.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.6,
+      "accroche": "Une soirée latine jusqu’à l’aube avec cocktails tropicaux et DJ sets enflammés.",
+      "instagram": [],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun – \"Kaleido Bar Upcoming Events\"",
+      "name": "New Year Latino Vibes",
+      "start": "2026-12-31T20:00:00.000Z",
+      "venue": "Kaleido Bar",
+      "city": "Montpellier",
+      "address": "",
+      "url": "https://shotgun.live/en/venues/kaleido-bar",
+      "image": "",
+      "price": 8,
+      "tags": [
+        "Reggaeton",
+        "Baile Funk",
+        "Latin"
+      ],
+      "description": "Le Kaleido Bar propose le réveillon New Year Latino Vibes le 31 décembre. Deux formules sont proposées : Réveillon à 35 € incluant buffet et coupe de champagne, ou Party à 8 € pour l’accès aux DJ‑sets latinos. L’ambiance sera centrée sur les rythmes reggaeton, baile funk et autres sons latins, avec décor tropical et cocktails. Une soirée idéale pour danser jusqu’au petit matin et commencer 2027 en mode fiesta.",
+      "public_cible": 0.9,
+      "confiance": 0.9,
+      "verifie": true,
+      "buzz": 0.85,
+      "accroche": "Réveille 2027 avec des rythmes latinos, buffet et champagne au Kaleido Bar.",
+      "instagram": [],
+      "styles_web": true
+    },
     {
       "source": "web",
       "source_site": "https://www.bizouk.com/en/whats-on/toulouse",

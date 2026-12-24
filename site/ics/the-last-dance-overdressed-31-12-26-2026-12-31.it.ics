@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:the-last-dance-overdressed-31-12-26-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T223000Z
+DTEND:20270101T043000Z
+SUMMARY:The Last Dance - Overdressed : 31.12.26
+LOCATION:Inda House\, Carqueiranne
+DESCRIPTION:Biglietti : https://shotgun.live/fr/events/the-last-dance-overd
+ ressed-31-12-26\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/the-last-dance-overdressed-31-12-26
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : The Last Dance - Overdressed : 31.12.26
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : The Last Dance - Overdressed : 31.12.26
+END:VALARM
+END:VEVENT
+END:VCALENDAR

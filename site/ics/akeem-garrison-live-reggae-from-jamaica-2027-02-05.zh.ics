@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:akeem-garrison-live-reggae-from-jamaica-2027-02-05@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270205T190000Z
+DTEND:20270205T233000Z
+SUMMARY:AKEEM GARRISON – Live Reggae from Jamaica
+LOCATION:Le Quartier du Poulpe\, 34 boulevard Auguste Raynaud\, 06100 Nice
+DESCRIPTION:Jamaicain 歌手 Akeem Garrison 在 Nice 现场演唱雷鬼与
+ 音响系统表演\n购票 : https://www.eventbrite.com/e/akeem-garrison-l
+ ive-reggae-from-jamaica-tickets-2006820476066\nVia Teufy @teufy_official
+URL:https://www.eventbrite.com/e/akeem-garrison-live-reggae-from-jamaica-ti
+ ckets-2006820476066
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : AKEEM GARRISON – Live Reggae from Jamaica
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : AKEEM GARRISON – Live Reggae from Jamaica
+END:VALARM
+END:VEVENT
+END:VCALENDAR

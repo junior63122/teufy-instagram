@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:suzane-millenium-tour-2027-01-17@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270117T180000Z
+DTEND:20270117T230000Z
+SUMMARY:SUZANE – MILLENIUM TOUR
+LOCATION:Palais des Festivals – Grand Auditorium Louis Lumière\, Cannes
+DESCRIPTION:Beats percutivos y textos comprometidos con Suzane en vivo en l
+ a Croisette.\nEntradas : https://www.ticketmaster.fr/fr/manifestation/suza
+ ne-billet/idmanif/679010\nVia Teufy @teufy_official
+URL:https://www.ticketmaster.fr/fr/manifestation/suzane-billet/idmanif/6790
+ 10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : SUZANE – MILLENIUM TOUR
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : SUZANE – MILLENIUM TOUR
+END:VALARM
+END:VEVENT
+END:VCALENDAR

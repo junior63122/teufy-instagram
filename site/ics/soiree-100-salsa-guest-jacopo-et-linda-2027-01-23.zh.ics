@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-100-salsa-guest-jacopo-et-linda-2027-01-23@teufy
+DTSTAMP:20261224T024124Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Soirée 100% Salsa - guest Jacopo & Linda
+LOCATION:Salsa Nice\, 99 route de Canta Gallet Nice
+DESCRIPTION:详情 : https://www.facebook.com/events/4744085652535800/\nVia
+  Teufy @teufy_official
+URL:https://www.facebook.com/events/4744085652535800/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Soirée 100% Salsa - guest Jacopo & Linda
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Soirée 100% Salsa - guest Jacopo & Linda
+END:VALARM
+END:VEVENT
+END:VCALENDAR

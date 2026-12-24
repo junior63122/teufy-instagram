@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:after-nouvel-an-morning-club-w-zak-stevezz-b2b-emm2vn-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270101T030000Z
+DTEND:20270101T100000Z
+SUMMARY:After Nouvel An Morning Club W/ Zäk\, Stevezz B2B Emm2vn.
+LOCATION:Morning Club\, Marseille
+DESCRIPTION:Inizia il 2027 sulla pista da ballo con l'after ufficiale del M
+ orning Club già dalle 04:00 del mattino.\nBiglietti : https://shotgun.liv
+ e/fr/events/after-nouvel-an-morning-club-w-zak-stevezz-b-2-b-emm-2-vn\nVia
+  Teufy @teufy_official
+URL:https://shotgun.live/fr/events/after-nouvel-an-morning-club-w-zak-steve
+ zz-b-2-b-emm-2-vn
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : After Nouvel An Morning Club W/ Zäk\, Stevezz B2B Emm
+ 2vn.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : After Nouvel An Morning Club W/ Zäk\, Stevezz B2B 
+ Emm2vn.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

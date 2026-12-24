@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:blakeys-invits-so-juice-prost-zep-birthday-edition-2027-01-23@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270123T223000Z
+DTEND:20270124T043000Z
+SUMMARY:Blakeys Invits : So Juice\, Prost\, Zep. (Birthday Edition)
+LOCATION:Switch Club\, Roquebrune-sur-Argens
+DESCRIPTION:So Juice来自荷兰，为Blakeys的生日而来。\n购票 : h
+ ttps://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep\nVia Teufy
+  @teufy_official
+URL:https://shotgun.live/fr/events/blakeys-invits-so-juice-prost-zep
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Blakeys Invits : So Juice\, Prost\, Zep. (Birthday Edi
+ tion)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Blakeys Invits : So Juice\, Prost\, Zep. (Birthda
+ y Edition)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

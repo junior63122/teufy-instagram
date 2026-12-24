@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:what-s-up-nice-2027-01-22@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270122T230000Z
+DTEND:20270123T040000Z
+SUMMARY:What's Up Nice
+LOCATION:High Club\, Nice
+DESCRIPTION:The big student and young Nice crowd meeting on Friday evenings
+  facing the sea.\nTickets : https://www.highclub.fr/events/whats-up-nice/\
+ nVia Teufy @teufy_official
+URL:https://www.highclub.fr/events/whats-up-nice/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : What's Up Nice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : What's Up Nice
+END:VALARM
+END:VEVENT
+END:VCALENDAR

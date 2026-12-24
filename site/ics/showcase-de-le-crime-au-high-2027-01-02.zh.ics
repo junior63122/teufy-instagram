@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:showcase-de-le-crime-au-high-2027-01-02@teufy
+DTSTAMP:20261224T024124Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Showcase de LE CRIME au High
+LOCATION:45 Promenade des Anglais 06200 Nice
+DESCRIPTION:详情 : https://beehiveevents.app/fr/evenements/nice\nVia Teuf
+ y @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Showcase de LE CRIME au High
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Showcase de LE CRIME au High
+END:VALARM
+END:VEVENT
+END:VCALENDAR

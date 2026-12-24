@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-du-reveillon-avec-repas-et-dj-kln-s-au-studio-87-2026-12-31@teuf
+ y
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:Soirée du Réveillon avec Repas & DJ KLN'S au Studio 87
+LOCATION:Salle Studio 87\, 564 chemin des Incapis\, Draguignan
+DESCRIPTION:Cena de fiesta y dancefloor animado por DJ KLN'S para la nochev
+ ieja en Draguignan.\nEntradas : https://www.billetweb.fr/soiree-du-31-dece
+ mbre-2026-avec-repas-et-dj-soiree\nVia Teufy @teufy_official
+URL:https://www.billetweb.fr/soiree-du-31-decembre-2026-avec-repas-et-dj-so
+ iree
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Soirée du Réveillon avec Repas & DJ KLN'S au Studio
+  87
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Soirée du Réveillon avec Repas & DJ KLN'S au Stu
+ dio 87
+END:VALARM
+END:VEVENT
+END:VCALENDAR

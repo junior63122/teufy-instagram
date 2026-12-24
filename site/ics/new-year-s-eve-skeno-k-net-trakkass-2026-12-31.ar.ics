@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-skeno-k-net-trakkass-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:New Year's Eve: Skeno / K-Net Trakkass
+LOCATION:L'Antre\, Nice
+DESCRIPTION:ليلة جديدة 100٪ نظام صوت ومزج الفيني
+ ل في نيس القديم لتجاوز عام 2027.\nالتذاكر : ht
+ tps://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass\nVia Teufy @
+ teufy_official
+URL:https://shotgun.live/events/new-year-s-eve-skeno-k-net-trakkass
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : New Year's Eve: Skeno / K-Net Trakkass
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : New Year's Eve: Skeno / K-Net Trakkass
+END:VALARM
+END:VEVENT
+END:VCALENDAR

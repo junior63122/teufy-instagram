@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:arrava-winter-opening-2026-12-27@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261227T130000Z
+DTEND:20261227T180000Z
+SUMMARY:Arrava Winter Opening
+LOCATION:Station d'Auron
+DESCRIPTION:冬季免费户外开幕，位于Auron度假村中心。\n购
+ 票 : https://shotgun.live/fr/events/arrava-winter-opening\nVia Teufy @teu
+ fy_official
+URL:https://shotgun.live/fr/events/arrava-winter-opening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Arrava Winter Opening
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Arrava Winter Opening
+END:VALARM
+END:VEVENT
+END:VCALENDAR

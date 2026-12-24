@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:tantrum-altitude-x-aura-auron-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T120000Z
+DTEND:20261226T170000Z
+SUMMARY:Tantrüm Altitude X Aura - Auron
+LOCATION:Aura\, Auron
+DESCRIPTION:التذاكر : https://shotgun.live/fr/events/tantrum-altitud
+ e-x-aura-auron\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/tantrum-altitude-x-aura-auron
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Tantrüm Altitude X Aura - Auron
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Tantrüm Altitude X Aura - Auron
+END:VALARM
+END:VEVENT
+END:VCALENDAR

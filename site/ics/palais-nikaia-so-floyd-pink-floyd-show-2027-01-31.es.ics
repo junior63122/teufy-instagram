@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:palais-nikaia-so-floyd-pink-floyd-show-2027-01-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270131T170000Z
+DTEND:20270131T190000Z
+SUMMARY:★ Palais Nikaia : So Floyd "Pink Floyd Show"
+LOCATION:Nice
+DESCRIPTION:Info : https://www.le-mensuel.com/evenement/%e2%98%85-palais-ni
+ kaia-so-floyd-pink-floyd-show/\nVia Teufy @teufy_official
+URL:https://www.le-mensuel.com/evenement/%e2%98%85-palais-nikaia-so-floyd-p
+ ink-floyd-show/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : ★ Palais Nikaia : So Floyd "Pink Floyd Show"
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : ★ Palais Nikaia : So Floyd "Pink Floyd Show"
+END:VALARM
+END:VEVENT
+END:VCALENDAR

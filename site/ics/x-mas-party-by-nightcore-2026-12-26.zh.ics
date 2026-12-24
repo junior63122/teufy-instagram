@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:x-mas-party-by-nightcore-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:X-Mas Party By Nightcore
+LOCATION:L'Antre\, 22 bis Rue Benoît Bunico\, 06300 Nice
+DESCRIPTION:在 Vieux-Nice 与 Nightcore 集体一起进行硬摇滚与硬
+ 科技舞曲会\n购票 : https://shotgun.live/events/x-mas-party-by-night
+ core\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/x-mas-party-by-nightcore
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : X-Mas Party By Nightcore
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : X-Mas Party By Nightcore
+END:VALARM
+END:VEVENT
+END:VCALENDAR

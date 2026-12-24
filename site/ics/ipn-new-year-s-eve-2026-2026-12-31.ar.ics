@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ipn-new-year-s-eve-2026-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T030000Z
+SUMMARY:IPN : New Year’s Eve 2026
+LOCATION:IPN\, 23 Cours Sextius\, 13100 Aix‑en‑Provence
+DESCRIPTION:التذاكر : https://shotgun.live/en/events/ipn-new-year-s-
+ eve-2026\nVia Teufy @teufy_official
+URL:https://shotgun.live/en/events/ipn-new-year-s-eve-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : IPN : New Year’s Eve 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : IPN : New Year’s Eve 2026
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-bal-feerique-de-noel-le-bal-des-fous-2026-12-27@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261227T150000Z
+DTEND:20261227T224500Z
+SUMMARY:Le Bal Féérique de Noël (Le Bal des Fous)
+LOCATION:Palais des Festivals (Salon des Ambassadeurs)\, Palais des Festiva
+ ls\, entrée boulevard de la Croisette côté Casino\, 06400 Cannes
+DESCRIPTION:圣诞版《疯狂舞会》将在戛纳电影节宫殿举行，
+ 12月27日星期日16:00至23:45：18:00前入场30欧元，之后40欧元
+ 。\n详情 : https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db3
+ 4/s\nVia Teufy @teufy_official
+URL:https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Le Bal Féérique de Noël (Le Bal des Fous)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Le Bal Féérique de Noël (Le Bal des Fous)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:crossover-club-fakear-2027-01-29@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270129T190000Z
+DTEND:20270130T000000Z
+SUMMARY:Crossover Club - Fakear
+LOCATION:Frigo 16\, Nice
+DESCRIPTION:Fakear在Frigo 16以亲密现场表演，携Crossover Festival
+ 团队。\n购票 : https://shotgun.live/fr/events/crossover-club-fakear-f
+ rigo-16\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/crossover-club-fakear-frigo-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Crossover Club - Fakear
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Crossover Club - Fakear
+END:VALARM
+END:VEVENT
+END:VCALENDAR

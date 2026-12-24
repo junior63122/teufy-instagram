@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:shatta-noel-aux-couleurs-des-caraibes-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T210000Z
+DTEND:20261227T020000Z
+SUMMARY:SHATTA – Noël aux couleurs des Caraïbes
+LOCATION:116 Av. de Digne\, La Garde
+DESCRIPTION:معلومات : https://www.instagram.com/p/DhLOw-NDdNQ/\nVia 
+ Teufy @teufy_official
+URL:https://www.instagram.com/p/DhLOw-NDdNQ/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : SHATTA – Noël aux couleurs des Caraïbes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : SHATTA – Noël aux couleurs des Caraïb
+ es
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nouvel-an-halles-victoria-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20270101T020000Z
+SUMMARY:Nouvel An Halles Victoria
+LOCATION:Halles Victoria\, Hyères
+DESCRIPTION:31 日在 Hyères 的 Halles Victoria 免费入场，舞池热
+ 闹\n购票 : https://shotgun.live/fr/events/nouvel-an-halles-victoria\nVi
+ a Teufy @teufy_official
+URL:https://shotgun.live/fr/events/nouvel-an-halles-victoria
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Nouvel An Halles Victoria
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Nouvel An Halles Victoria
+END:VALARM
+END:VEVENT
+END:VCALENDAR

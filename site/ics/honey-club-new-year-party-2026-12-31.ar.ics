@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:honey-club-new-year-party-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+SUMMARY:HONEY CLUB - NEW YEAR PARTY
+LOCATION:Honey Club\, Antibes
+DESCRIPTION:الليلة الجديدة الاحتفالية والعامة
+  في خوان-لي-بن مع فريق هاني.\nالتذاكر : https:/
+ /shotgun.live/events/honey-club-new-year-party\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/honey-club-new-year-party
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : HONEY CLUB - NEW YEAR PARTY
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : HONEY CLUB - NEW YEAR PARTY
+END:VALARM
+END:VEVENT
+END:VCALENDAR

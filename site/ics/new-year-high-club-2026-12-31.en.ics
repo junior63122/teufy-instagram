@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-high-club-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T050000Z
+SUMMARY:NEW YEAR HIGH CLUB
+LOCATION:High Club\, 45 Prom. des Anglais\, 06000 Nice
+DESCRIPTION:The giant New Year’s Eve at High Club on the Promenade des An
+ glais with two rooms open.\nTickets : https://xceed.me/fr/nice/event/new-y
+ ear-high-club/252036\nVia Teufy @teufy_official
+URL:https://xceed.me/fr/nice/event/new-year-high-club/252036
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : NEW YEAR HIGH CLUB
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : NEW YEAR HIGH CLUB
+END:VALARM
+END:VEVENT
+END:VCALENDAR

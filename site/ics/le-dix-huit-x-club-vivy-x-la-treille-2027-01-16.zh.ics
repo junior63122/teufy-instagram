@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-dix-huit-x-club-vivy-x-la-treille-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T160000Z
+DTEND:20270116T223000Z
+SUMMARY:Le Dix-Huit x Club Vivy x La Treille
+LOCATION:Le Dix‑Huit\, Nice
+DESCRIPTION:在Carabacel大道，温馨的日间派对，品酒与微型俱
+ 乐部相结合。\n购票 : https://shotgun.live/events/le-dix-huit-x-clu
+ b-vivy-x-la-treille\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/le-dix-huit-x-club-vivy-x-la-treille
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Le Dix-Huit x Club Vivy x La Treille
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Le Dix-Huit x Club Vivy x La Treille
+END:VALARM
+END:VEVENT
+END:VCALENDAR

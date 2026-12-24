@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:happy-new-year-2026-12-31-2@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T213000Z
+DTEND:20270101T023000Z
+SUMMARY:Happy New Year
+LOCATION:Naho\, La Garde
+DESCRIPTION:在Naho与___ozenn___ & Dezze Recital一起庆祝跨入2027，
+ 氛围欢庆，着装时尚。\n详情 : https://www.instagram.com/p/DhOBW
+ x9Duga/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhOBWx9Duga/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Happy New Year
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Happy New Year
+END:VALARM
+END:VEVENT
+END:VCALENDAR

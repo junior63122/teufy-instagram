@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-wave-shatta-seduction-2-cannes-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T223000Z
+DTEND:20270117T033000Z
+SUMMARY:La Wave - Shatta Séduction #2 - Cannes
+LOCATION:Skyfall Cannes x Kingdom
+DESCRIPTION:التمجيد الشهير shatta و bouyon يعود لإحد
+ اث اهتزاز في كان.|\nالتذاكر : https://shotgun.live/fr/
+ events/la-wave-shatta-seduction-2-cannes\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/la-wave-shatta-seduction-2-cannes
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : La Wave - Shatta Séduction #2 - Cannes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : La Wave - Shatta Séduction #2 - Cannes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

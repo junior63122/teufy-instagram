@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dj-lucky-cactus-jack-dj-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T225500Z
+DTEND:20270109T040000Z
+SUMMARY:DJ Lucky (Cactus Jack DJ)
+LOCATION:OMA\, Nice
+DESCRIPTION:Travis Scott标签的官方DJ将在尼斯舞池上掌控全场
+ 。\n购票 : https://shotgun.live/fr/events/dj-lucky-cactus-jack-dj-oma-c
+ lub-08-01\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/dj-lucky-cactus-jack-dj-oma-club-08-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : DJ Lucky (Cactus Jack DJ)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : DJ Lucky (Cactus Jack DJ)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

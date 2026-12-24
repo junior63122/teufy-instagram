@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:after-christmas-party-barracuda-cannes-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T190000Z
+DTEND:20261227T000000Z
+SUMMARY:After Christmas Party – Barracuda Cannes
+LOCATION:9 Rue du Batéguier\, Cannes
+DESCRIPTION:بعد الحفلات، يفتح السفينة لاحتفال 
+ بعد عيد الميلاد في كان.\nمعلومات : https://www.in
+ stagram.com/p/DhLcZV9lEak/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DhLcZV9lEak/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : After Christmas Party – Barracuda Cannes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : After Christmas Party – Barracuda Canne
+ s
+END:VALARM
+END:VEVENT
+END:VCALENDAR

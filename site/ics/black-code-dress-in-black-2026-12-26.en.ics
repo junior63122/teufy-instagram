@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:black-code-dress-in-black-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T225500Z
+DTEND:20261227T035500Z
+SUMMARY:Black Code – Dress In Black
+LOCATION:OMA\, Nice
+DESCRIPTION:Tickets : https://shotgun.live/fr/events/black-code-dress-in-bl
+ ack-oma-club-26-12\nVia Teufy @teufy_official
+URL:https://shotgun.live/fr/events/black-code-dress-in-black-oma-club-26-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Black Code – Dress In Black
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Black Code – Dress In Black
+END:VALARM
+END:VEVENT
+END:VCALENDAR

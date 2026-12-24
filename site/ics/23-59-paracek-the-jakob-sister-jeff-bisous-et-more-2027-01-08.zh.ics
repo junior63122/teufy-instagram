@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:23-59-paracek-the-jakob-sister-jeff-bisous-et-more-2027-01-08@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270108T223000Z
+DTEND:20270109T053000Z
+SUMMARY:23:59 : Paraçek\, The Jakob Sister\, Jeff Bisous & More
+LOCATION:Le Petit Salon\, Lyon
+DESCRIPTION:在 Petit Salon 迎来电力十足的俱乐部新学期，Para
+ çek、The Jakob Sister 与午夜时段同台。\n购票 : https://shotgun
+ .live/fr/events/23-59-paracek-the-jakob-sister-jeff-bisous\nVia Teufy @teu
+ fy_official
+URL:https://shotgun.live/fr/events/23-59-paracek-the-jakob-sister-jeff-biso
+ us
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : 23:59 : Paraçek\, The Jakob Sister\, Jeff Bisous & Mo
+ re
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : 23:59 : Paraçek\, The Jakob Sister\, Jeff Bisous
+  & More
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:edition-esterel-arena-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T160000Z
+DTEND:20270116T210000Z
+SUMMARY:Edition - Esterel Arena
+LOCATION:Esterel Arena\, Saint-Raphaël
+DESCRIPTION:圣拉斐尔巨型竞技场与Von Bikräv和Doruksen共振。\n
+ 购票 : https://shotgun.live/fr/events/xxl-edition-esterel-arena\nVia Teu
+ fy @teufy_official
+URL:https://shotgun.live/fr/events/xxl-edition-esterel-arena
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Edition - Esterel Arena
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Edition - Esterel Arena
+END:VALARM
+END:VEVENT
+END:VCALENDAR

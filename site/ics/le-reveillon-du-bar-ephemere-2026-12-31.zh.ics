@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-reveillon-du-bar-ephemere-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T180000Z
+DTEND:20270101T010000Z
+SUMMARY:Le Réveillon du Bar Éphémère
+LOCATION:Auberge TAO\, Biot
+DESCRIPTION:在 Auberge TAO 庆祝跨年：节日晚宴 + DJ 表演至凌
+ 晨2点。\n详情 : https://www.instagram.com/p/Df7lbliDpSz/\nVia Teufy @
+ teufy_official
+URL:https://www.instagram.com/p/Df7lbliDpSz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Le Réveillon du Bar Éphémère
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Le Réveillon du Bar Éphémère
+END:VALARM
+END:VEVENT
+END:VCALENDAR

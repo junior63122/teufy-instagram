@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:showcase-stylo-g-x-generation-dancehall-2-2027-01-03@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270103T220000Z
+DTEND:20270104T030000Z
+SUMMARY:Showcase Stylo G X Génération Dancehall 2
+LOCATION:Urban Lab\, Toulouse
+DESCRIPTION:Showcase dinámico con Stylo G y la Generación Dancehall 2
+ .\nEntradas : https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta
+ \nVia Teufy @teufy_official
+URL:https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Showcase Stylo G X Génération Dancehall 2
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Showcase Stylo G X Génération Dancehall 2
+END:VALARM
+END:VEVENT
+END:VCALENDAR

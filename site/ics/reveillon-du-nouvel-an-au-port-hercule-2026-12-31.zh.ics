@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-du-nouvel-an-au-port-hercule-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:Réveillon du Nouvel An au Port Hercule
+LOCATION:Port Hercule\, Monaco
+DESCRIPTION:在游艇旁迎接新年，户外DJ表演加免费烟火秀。\
+ n详情 : https://www.mairie.mc/le-village-de-noel\nVia Teufy @teufy_offic
+ ial
+URL:https://www.mairie.mc/le-village-de-noel
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Réveillon du Nouvel An au Port Hercule
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Réveillon du Nouvel An au Port Hercule
+END:VALARM
+END:VEVENT
+END:VCALENDAR

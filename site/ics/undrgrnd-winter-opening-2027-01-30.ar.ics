@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:undrgrnd-winter-opening-2027-01-30@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270130T120000Z
+DTEND:20270130T170000Z
+SUMMARY:Undrgrnd Winter Opening
+LOCATION:Chalet Belvédère\, Isola 2000
+DESCRIPTION:مغامرة بعد التزلج المجانية في مسار
+  إيسولا 2000 مع Undrgrnd.\nالتذاكر : https://shotgun.live/e
+ vents/undrgrnd-winter-opening\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/undrgrnd-winter-opening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Undrgrnd Winter Opening
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Undrgrnd Winter Opening
+END:VALARM
+END:VEVENT
+END:VCALENDAR

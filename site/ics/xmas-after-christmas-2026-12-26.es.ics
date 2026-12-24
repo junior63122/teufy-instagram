@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:xmas-after-christmas-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T190000Z
+DTEND:20261227T020000Z
+SUMMARY:Xmas After Christmas
+LOCATION:Le Skipper\, Saint-Mandrier-sur-Mer
+DESCRIPTION:Entradas : https://bizouk.com/events/details/xmas-after-christm
+ as/136088\nVia Teufy @teufy_official
+URL:https://bizouk.com/events/details/xmas-after-christmas/136088
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Xmas After Christmas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Xmas After Christmas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

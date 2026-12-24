@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cannes-events-pati-2026-12-25@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261225T220000Z
+DTEND:20261226T040000Z
+SUMMARY:Cannes / Рождество Вместе С Events Pati
+LOCATION:Skyfall Cannes x Kingdom
+DESCRIPTION:Celebra la noche de Navidad en la Croisette en un ambiente chic
+  y cosmopolita.\nEntradas : https://shotgun.live/events/cannes-rozhdestvo-
+ vmeste-s-events-pati\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/cannes-rozhdestvo-vmeste-s-events-pati
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Cannes / Рождество Вместе С Events Pa
+ ti
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Cannes / Рождество Вместе С Events
+  Pati
+END:VALARM
+END:VEVENT
+END:VCALENDAR

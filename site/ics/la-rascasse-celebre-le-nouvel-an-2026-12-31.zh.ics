@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:la-rascasse-celebre-le-nouvel-an-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:La Rascasse célèbre le Nouvel An !
+LOCATION:La Rascasse\, Monaco
+DESCRIPTION:在赫尔库勒港庆祝新年，驻场DJ伴随烟火秀。\n
+ 详情 : https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-no
+ uvel-an\nVia Teufy @teufy_official
+URL:https://www.montecarlosbm.com/fr/agenda/la-rascasse-celebre-le-nouvel-a
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : La Rascasse célèbre le Nouvel An !
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : La Rascasse célèbre le Nouvel An !
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:skyfall-casino-royal-new-year-s-eve-2027-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+SUMMARY:Skyfall – Casino Royal New Year’s Eve 2027
+LOCATION:Skyfall\, 21 boulevard de la République\, Cannes
+DESCRIPTION:Skyfall Cannes plunges you into a glamorous and luxurious unive
+ rse to celebrate the passage to 2027.\nInfo : https://www.instagram.com/p/
+ DgxdWVSAKts/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/DgxdWVSAKts/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Skyfall – Casino Royal New Year’s Eve 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Skyfall – Casino Royal New Year’s Eve 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

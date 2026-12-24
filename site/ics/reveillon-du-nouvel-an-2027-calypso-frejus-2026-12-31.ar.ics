@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-du-nouvel-an-2027-calypso-frejus-2026-12-31@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261231T210000Z
+DTEND:20270101T020000Z
+SUMMARY:Réveillon du Nouvel An 2027 – Calypso Frejus
+LOCATION:Calypso\, 320 rue Louis Pasteur\, Fréjus
+DESCRIPTION:احتفال رأس السنة 2027: سترات، بريق وا
+ ثنان من الـ DJs للرقص حتى صبّ الليل.\nمعلوم
+ ات : https://www.instagram.com/p/Dg3A7jbMrFu/\nVia Teufy @teufy_official
+URL:https://www.instagram.com/p/Dg3A7jbMrFu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Réveillon du Nouvel An 2027 – Calypso Frejus
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Réveillon du Nouvel An 2027 – Calypso 
+ Frejus
+END:VALARM
+END:VEVENT
+END:VCALENDAR

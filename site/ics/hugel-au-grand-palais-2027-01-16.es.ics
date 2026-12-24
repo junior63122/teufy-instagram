@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hugel-au-grand-palais-2027-01-16@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270116T190000Z
+DTEND:20270117T020000Z
+SUMMARY:HUGEL au Grand Palais
+LOCATION:Nef du Grand Palais\, Paris
+DESCRIPTION:Info : https://www.sortiraparis.com/scenes/concert-musique/arti
+ cles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-hous
+ e-et-latin-house-sous-la-verriere\nVia Teufy @teufy_official
+URL:https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hug
+ el-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-hous
+ e-sous-la-verriere
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : HUGEL au Grand Palais
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : HUGEL au Grand Palais
+END:VALARM
+END:VEVENT
+END:VCALENDAR

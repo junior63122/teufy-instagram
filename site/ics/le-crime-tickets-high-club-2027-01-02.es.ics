@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:le-crime-tickets-high-club-2027-01-02@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20270102T230000Z
+DTEND:20270103T040000Z
+SUMMARY:LE CRIME TICKETS HIGH CLUB
+LOCATION:High Club\, 45 Prom. des Anglais\, 06000 Nice
+DESCRIPTION:LE CRIME en vivo en el High Club Nice\, sábado 2 de enero.\nEn
+ tradas : https://xceed.me/fr/nice/event/le-crime-tickets-high-club/257350\
+ nVia Teufy @teufy_official
+URL:https://xceed.me/fr/nice/event/le-crime-tickets-high-club/257350
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : LE CRIME TICKETS HIGH CLUB
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : LE CRIME TICKETS HIGH CLUB
+END:VALARM
+END:VEVENT
+END:VCALENDAR

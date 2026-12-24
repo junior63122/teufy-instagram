@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:after-christmas-party-trafalbar-nice-2026-12-26@teufy
+DTSTAMP:20261224T024124Z
+DTSTART:20261226T190000Z
+DTEND:20261227T013000Z
+SUMMARY:After Christmas Party – Trafalbar Nice
+LOCATION:3 Rue Barillerie\, Nice
+DESCRIPTION:نيس تحتفظ بالاحتفال حتى الساعة 2:30 
+ مع حفل بعد عيد الميلاد في ترافالبار.\nمعل
+ ومات : https://www.instagram.com/p/DhLeG_PlChm/\nVia Teufy @teufy_offi
+ cial
+URL:https://www.instagram.com/p/DhLeG_PlChm/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : After Christmas Party – Trafalbar Nice
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : After Christmas Party – Trafalbar Nice
+END:VALARM
+END:VEVENT
+END:VCALENDAR
