@@ -499,6 +499,9 @@ export function fusionner(liste) {
     // Prix laissé vide par l'équipe : les billetteries de l'autre source restent en lien, sans leur prix (jamais « dès X € »).
     const offresAutre = [...(autre.offres || []), ...offresDe([autre])].map((o) => (champSansSource('price', gardeSrc, autre) ? { ...o, prix: null, price: null } : o));
     garde.offres = offresDe([...(garde.offres || []), ...offresDe([garde]), ...offresAutre]);
+    // 24/12/2026 (organisateur de Celeste : « le bouton de billetterie renvoyait vers un autre événement ») : un lien écarté par l'équipe
+    // sur une fiche saisie (liens_ecartes, evenements-manuels.json) ne revient jamais par une autre annonce de la même soirée.
+    if (garde.manuel && garde.liens_ecartes?.length) garde.offres = garde.offres.filter((o) => !garde.liens_ecartes.includes(o.url));
     if (!fixe(garde)) prixBilletterieDabord(garde, autre); // comité, 19/12/2026 : le prix de la billetterie (frais compris) l'emporte
     if (garde.source_site !== autre.source_site) garde.sources_sites = [...new Set([...(garde.sources_sites || [garde.source_site]), autre.source_site])];
     // Annonce faite par le club lui-même sur son Instagram (20/11/2026 : « GTA 6 au High » s'appelait « Good Times » sur le

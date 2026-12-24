@@ -135,5 +135,38 @@
       "https://my.wilout-online.com/6770e73503df45051c1a37c3fa88db34/s"
     ],
     "_note": "Ajoutée le 16/12/2026 (le directeur a remarqué qu'elle manquait) : date, heures, lieu et prix relus sur la page officielle lebaldesfous.com/noel-cannes et sur la billetterie Wilout (startDate 27/12/2026 16:00, Early Pass 30 €, Regular Pass 40 €). Aucun style de musique annoncé sur ces pages : aucun style mis."
+  },
+  {
+    "name": "CELESTE — New Year’s Eve · Monaco",
+    "start": "2026-12-31T22:00:00+01:00",
+    "end": "2027-01-01T06:00:00+01:00",
+    "venue": "Le Méridien Beach Plaza",
+    "city": "Monaco",
+    "address": "Le Méridien Beach Plaza, 22 Avenue Princesse Grace, 98000 Monaco",
+    "url": "https://www.billetweb.fr/c-leste-new-year-s-eve-monaco",
+    "image": "https://www.billetweb.fr/files/page/thumb/c-leste-new-year-s-eve-monaco.png?v=1797205520",
+    "price": 30,
+    "instagram": [
+      "celeste_crew"
+    ],
+    "organisateur": "Celeste",
+    "tags": [],
+    "accroche": "Le réveillon de Celeste au Méridien Beach Plaza de Monaco, jeudi 31 décembre de 22 h à 6 h, avec Lindsey Matthews, Malone, Objectif et Twins : billets dès 30 € en arrivant avant 23 h.",
+    "description": "Celeste prend ses quartiers au Méridien Beach Plaza pour le réveillon, du 31 décembre 22 h au 1er janvier 6 h, avec une scénographie en mapping. Line-up : Lindsey Matthews, Malone, Objectif, Twins. Billets sur Billetweb, frais compris : 30 € ou 40 € avec arrivée avant 23 h, 50 € sans heure limite (Early Bird à 20 € épuisé), tables en plus.",
+    "confiance": 1,
+    "sources_officielles": [
+      "https://www.billetweb.fr/c-leste-new-year-s-eve-monaco"
+    ],
+    "_note": "Ajoutée le 24/12/2026 : l’organisateur (compte celeste_crew) a écrit au directeur que le bouton Billets renvoyait vers un autre événement et a donné ce lien officiel. Date, heures, lieu, adresse, line-up et prix relus sur la page Billetweb et sa boutique (Early Bird 20 € épuisé, Advance 30 € et 40 € avant 23 h, Standard 50 €). Aucun style de musique sur la page officielle : aucun style mis. L’annonce Resident Advisor (ra.co/events/2050946) passe après cette fiche. Seule offre gardée : Billetweb (l’organisateur indique que le lien Resident Advisor mène à un autre événement ; l’Early Bird à 20 € relevé avant est épuisé).",
+    "offres": [
+      {
+        "plateforme": "billetweb.fr",
+        "url": "https://www.billetweb.fr/c-leste-new-year-s-eve-monaco",
+        "prix": 30
+      }
+    ],
+    "liens_ecartes": [
+      "https://ra.co/events/2050946"
+    ]
   }
 ]
