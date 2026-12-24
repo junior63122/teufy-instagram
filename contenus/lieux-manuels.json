@@ -521,11 +521,13 @@
   {
    "nom": "Le Petit Bain",
    "ville": "Hyères",
-   "_verifie": "2026-11-13",
+   "_verifie": "2026-12-24",
    "_fiabilite": "moyenne",
-   "_source": "https://cotedazurfrance.fr/offres/le-petit-bain-hyeres-fr-3572561/ https://mysunbed.com/fr/plage-privee/hyeres/le-petit-bain/ https://www.provenceholidays.com/en/beach-club/hyeres-le-petit-bain",
+   "_source": "https://cotedazurfrance.fr/offres/le-petit-bain-hyeres-fr-3572561/ https://mysunbed.com/fr/plage-privee/hyeres/le-petit-bain/ https://www.provenceholidays.com/en/beach-club/hyeres-le-petit-bain https://www.lepetitbainhyeres.fr/",
    "type": "beach-club",
-   "description": "Restaurant et bar de plage sur l'Ayguade, ouvert toute l'année, avec DJ sets et soirées en saison."
+   "description": "Restaurant et bar de plage sur l'Ayguade, ouvert toute l'année, avec DJ sets et soirées en saison.",
+   "site": "https://www.lepetitbainhyeres.fr/",
+   "_site_note": "Site officiel relu le 2026-12-24 : « Restaurant - Plage - Club », « Ouvert toute l'année », formule du midi et carte du soir ; horaires seulement dans ses données structurées (jeudi 19h30–1h, vendredi et samedi 12h–1h, dimanche 10h–21h30), sans période ni saison précisée : non repris ici. Fiche unique du lieu : l'adresse « resto du soir 19h–1h » (OpenStreetMap) est retirée (contenus/nuit-tardive-manuels.json, D-09)."
   },
   {
    "nom": "Le Rooftop (Hôtel Méditerranée)",
