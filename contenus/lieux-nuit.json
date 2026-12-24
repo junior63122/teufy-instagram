@@ -328,12 +328,17 @@
     "prix_verre": "",
     "entree": "",
     "age_min": "",
-    "sources": [
-     "https://tavily.com/knowledge/company/dGt2ik3rGkKt",
-     "https://tavily.com/knowledge/company/NU7T23kNoRCz",
-     "https://www.riviera-villages.com/club-55",
-     "https://www.club55.fr/la-plage.html"
-    ]
+    "sources": [],
+    "sources_retirees": {
+     "le": "2026-12-23",
+     "raison": "Pages du Club 55 de Ramatuelle (plage de Pampelonne), pas de ce lieu de Menton : club55.fr/la-plage.html (« addressLocality »: « Ramatuelle »), riviera-villages.com/club-55 (« situé sur la célèbre plage de Pampelonne »), fiches tavily.com (« located in Pampelonne »).",
+     "urls": [
+      "https://tavily.com/knowledge/company/dGt2ik3rGkKt",
+      "https://tavily.com/knowledge/company/NU7T23kNoRCz",
+      "https://www.riviera-villages.com/club-55",
+      "https://www.club55.fr/la-plage.html"
+     ]
+    }
    }
   },
   {

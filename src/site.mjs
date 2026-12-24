@@ -6241,7 +6241,9 @@ export function soireesRetirees(soirees = [], now = new Date(), { dossier = path
   }
   return l;
 }
-export const nomDepuisId = (id = '') => { const m = String(id).replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter(Boolean).map((w) => ACCENTS_ADRESSE[w] || w);
+export const nomDepuisId = (id = '') => { const m = String(id).replace(/-\d{4}-\d{2}-\d{2}(?:-\d+)?$/, '').split('-').filter(Boolean).map((w) => ACCENTS_ADRESSE[w] || w)
+    // Contrôle terrain du 24/12/2026 (« Bonnard club club ») : un mot de type répété deux fois de suite dans l'adresse n'est écrit qu'une fois.
+    .filter((w, i, a) => !(w === a[i - 1] && /^(?:club|bar|party|soiree|night|the|le|la|les|de|du|des)$/.test(w)));
   // Panel tour 13 (« Riviera bar crawl Nice s 1 ») : un « s » seul après un mot est un possessif anglais dont l'apostrophe a été
   // perdue dans l'adresse (« nice-s » → « Nice’s », « new-year-s-eve » → « New year’s eve »).
   if (!m.length) return ''; const x = majusculesVilles(m.join(' ')).replace(/([a-z]{2,}) s(?= |$)/gi, '$1’s'); return x.charAt(0).toUpperCase() + x.slice(1); };

@@ -289,9 +289,10 @@ export function prixContreditParTexte(e) {
  *  par la recherche web ; un prix inconnu (retiré car contredit) reste inconnu, le prix sur place est seulement relevé. */
 export function prixSurPlace(e) {
   if (!e.source || e.source === 'web' || !(e.price == null || e.price > 0)) return e;
+  // F-05 (24/12/2026, Bal Féérique : « supplément de 10 € à l'entrée ») : un supplément n'est pas un prix sur place.
   // Contrôle terrain du 09/12/2026 (Roots Reggae Vibes « dès 11,85 € » en ligne, « Entrée : 10 € sur place » dans la description
   // complète de la page Eventbrite, texte_complet) : le texte complet de l'organisateur est lu aussi, ligne par ligne.
-  const l = phrasesDe(`${e.description || ''}\n${e.texte_complet || ''}`.replace(/\s+\/\s+/g, '. ').replace(/\s*\n+\s*/g, '. ')).filter((p) => /sur place|on site|[àa] l['’]entr[ée]e|at the door|\bdoor\b/i.test(p) && !/fast ?pass|pr[ée]vente|en ligne|online/i.test(p.split(/sur place|on site|at the door|\bdoor\b/i)[0].slice(-40)))
+  const l = phrasesDe(`${e.description || ''}\n${e.texte_complet || ''}`.replace(/\s+\/\s+/g, '. ').replace(/\s*\n+\s*/g, '. ')).filter((p) => /sur place|on site|[àa] l['’]entr[ée]e|at the door|\bdoor\b/i.test(p) && !/fast ?pass|pr[ée]vente|en ligne|online/i.test(p.split(/sur place|on site|at the door|\bdoor\b/i)[0].slice(-40)) && !/suppl[ée]ment|surco[uû]t|majoration/i.test(p.replace(/sans (?:aucun )?(?:suppl[ée]ment|surco[uû]t|majoration)/gi, '')))
     .flatMap(prixDuTexte).filter((x) => x > 0 && x < 500);
   if (!l.length) return e;
   const p = Math.min(...l);
@@ -602,7 +603,15 @@ export function prixDeGroupe(e) {
   const m = t.match(/\b(\d{1,2})\s*(?:people|persons|personnes|pers\.?)\s*(?:group|groupe)\b/i) || t.match(/\b(?:groupe|group|table)\s*(?:de|of|pour|for)\s*(\d{1,2})\b/i);
   // Contrôle terrain du 09/12/2026 (Jimmy'z « dès 150 € » : « booking fee de 150 € », prix d'une réservation de table) : un prix
   // écrit comme frais de réservation, de table ou minimum de consommation n'est pas le prix d'une entrée : retiré.
-  if (e.price > 0 && phrasesDe(`${e.description || ''} ${e.accroche || ''}`).some((p) => /booking fee|frais de r[ée]servation|r[ée]servation (?:de|d['’]une) table|minimum (?:spend|de consommation)|\btables? (?:vip|bouteilles?)\b/i.test(p) && prixDuTexte(p).includes(e.price))) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === e.price ? { ...o, prix: null } : o)), _prix_table: e.price };
+  // Contrôle terrain du 24/12/2026 (F-05, Bal Féérique de Noël : « Accès réservé aux détenteurs d'un pass ou d'une réservation de
+  // table : pass à 30 € ») : un montant écrit comme prix d'un pass, d'une entrée ou d'un billet n'est pas celui d'une table.
+  const ph = phrasesDe(`${e.description || ''} ${e.accroche || ''}`), entree = (p, x) => new RegExp(`(?:pass|entr[ée]e|billets?|places?)\\s*(?:[àa]|:|de|du)?\\s*${String(x).replace('.', '[.,]')}\\s*(?:€|euros?)`, 'i').test(p);
+  // F-04 (Xmas After Christmas : seul billet Bizouk « Repas 20,00 € », texte « formule repas … dès 20,99 euros ») : le prix d'un
+  // repas n'est jamais le prix d'entrée. Le prix part si le texte ne le donne que pour un repas et ne cite aucune entrée payante.
+  // « Au menu ce soir : techno… » est un programme, pas un repas ; « la place » est une entrée.
+  const repas = ph.filter((p) => /\brepas\b|d[iî]ners?\b|\bmenus?\b|restauration|couscous|\bbuffet\b/i.test(p.replace(/\bau menu\b/gi, '')) && !/soir[ée]e|entr[ée]e|acc[eè]s|compris|inclus|\bplaces?\b|\+/i.test(p)).flatMap(prixDuTexte);
+  if (e.price > 0 && repas.some((x) => Math.abs(x - e.price) < 1.5) && !ph.some((p) => prixDuTexte(p).some((x) => entree(p, x)))) return { ...e, price: null, offres: (e.offres || []).map((o) => (repas.some((x) => Math.abs(x - o?.prix) < 1.5) ? { ...o, prix: null } : o)), _prix_repas: e.price };
+  if (e.price > 0 && ph.some((p) => /booking fee|frais de r[ée]servation|r[ée]servation (?:de|d['’]une) table|minimum (?:spend|de consommation)|\btables? (?:vip|bouteilles?)\b/i.test(p) && prixDuTexte(p).includes(e.price) && !entree(p, e.price))) return { ...e, price: null, offres: (e.offres || []).map((o) => (o?.prix === e.price ? { ...o, prix: null } : o)), _prix_table: e.price };
   if (!m || !(+m[1] >= 2) || !(e.price > 0)) return e;
   return { ...e, price: null, prix_groupe: { personnes: +m[1], prix: e.price } };
 }
