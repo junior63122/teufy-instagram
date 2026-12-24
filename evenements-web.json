@@ -215,7 +215,10 @@
       "url": "https://www.instagram.com/reel/DhTHaHrPVUp/",
       "image": "",
       "price": 69,
-      "tags": [],
+      "tags": [
+        "Caribéen",
+        "Dîner"
+      ],
       "description": "Avant de rejoindre le dancefloor, profite d’un dîner aux saveurs caribéennes à 69 € sur réservation, avec une bouteille incluse. Le lieu, 3261 avenue de la Résistance à Toulon, accueille la soirée qui promet de se prolonger en musique après le repas. Idéal pour les 17‑30 ans qui veulent mêler bonne bouffe et fête du Nouvel An. Réserve vite, les places sont limitées.",
       "public_cible": 0.8,
       "confiance": 0.9,
@@ -223,10 +226,18 @@
       "buzz_raison": "Première soirée caribéenne du Nouvel An à Toulon, bonne visibilité locale.",
       "accroche": "Un dîner caribéen suivi d’une soirée dansante pour finir 2026 en beauté.",
       "instagram": [
-        "boka_officiel"
+        "boka_officiel",
+        "_boka_officiel_"
       ],
       "url_verifiee": "https://www.instagram.com/reel/DhTHaHrPVUp/",
-      "lien_verifie": "https://www.instagram.com/reel/DhTHaHrPVUp/"
+      "lien_verifie": "https://www.instagram.com/reel/DhTHaHrPVUp/",
+      "via_veille": true,
+      "offres": [],
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
+      ],
+      "styles_web": true
     },
     {
       "source": "web",
