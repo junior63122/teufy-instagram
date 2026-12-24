@@ -7,6 +7,69 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Shotgun",
+      "name": "Ritual Of Bass Vol. 5 (Light Birthday Party)",
+      "start": "2027-01-08T18:30:00.000Z",
+      "venue": "Secret Place",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/ritual-of-bass-vol-5",
+      "image": "https://assets.shotgun.live/image/upload/production/artworks/5f347ac3-f56c-4dbd-a562-326ae747d198_znovzd.jpg",
+      "price": 8.3,
+      "tags": [
+        "Acid Techno",
+        "Hardtek",
+        "Techno",
+        "Tribe",
+        "Mentalcore",
+        "Bass Music",
+        "acid techno",
+        "hardtek",
+        "techno",
+        "tribe",
+        "mentalcore",
+        "bass music",
+        "dubstep",
+        "drum and bass",
+        "uk bass",
+        "bass"
+      ],
+      "description": "Le 8 janvier 2027, le secret place de Nice accueille Ritual of Bass Vol. 5, la soirée anniversaire de LIGHT. Au programme : 15 kW de son, un line‑up lourd avec LIGHT, LOUNJAH, MEADOWWFAIRY, MELIO, SAM et le guest spécial ÂPRE. L’ambiance sera underground, techno puissante, stands, show‑light et bar / merch. L’entrée commence à 19h30 et la fête se prolonge jusqu’à 2h30. Pas de dress‑code indiqué, l’âge minimum est de 18 ans. Une soirée à ne pas manquer pour les fans de bass et de techno qui veulent commencer 2027 en force.",
+      "public_cible": 0.85,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "Gros mur de son 15 kW et concept de rave secrète pour les adeptes de tekno.",
+      "accroche": "Un soundsystem de 15 kW dans un lieu secret à Nice pour les puristes de tekno underground !",
+      "instagram": [
+        "kontakt_6tem",
+        "ritualofbass",
+        "kontakt6tem"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/ritual-of-bass-vol-5",
+          "prix": 8
+        }
+      ],
+      "sources_sites": [
+        "Shotgun",
+        "Shotgun.live",
+        "Instagram (kontakt_6tem)"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/SHOTGUN_4_ami7jb.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/5f347ac3-f56c-4dbd-a562-326ae747d198_znovzd.jpg",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966321821_17924860185541553_1254124752565394347_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BSidkPi0USIQ7kNvwH2yZvL&_nc_oc=Adptu-am4WM9tjMpi5dbPJePIRbyB4sgZ9gqjFj_jckoV-hd7uS5cAujlzK7chzUTGY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=eX6KRxboKPRiNlf7QWWK6g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQU_nAvk9ISlz2959_Nb-MzHLgqPHpbNFOI6udywQMxEVA&oe=6B32E63E"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/fr/events/ritual-of-bass-vol-5",
+      "lien_verifie": "https://shotgun.live/events/ritual-of-bass-vol-5"
+    },
+    {
+      "source": "web",
       "source_site": "Instagram",
       "name": "Kemmler - Finalement l'amour Tour",
       "start": "2027-02-05T19:30:00.000Z",
@@ -1603,66 +1666,6 @@
       "offres_verifiees": [
         "https://shotgun.live/fr/events/back-to-2000-at-oma-by-made-02-01"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Ritual Of Bass Vol. 5 (Light Birthday Party)",
-      "start": "2027-01-08T18:30:00.000Z",
-      "venue": "Secret Place",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/ritual-of-bass-vol-5",
-      "image": "https://assets.shotgun.live/image/upload/production/artworks/5f347ac3-f56c-4dbd-a562-326ae747d198_znovzd.jpg",
-      "price": 8.3,
-      "tags": [
-        "Acid Techno",
-        "Hardtek",
-        "Techno",
-        "Tribe",
-        "Mentalcore",
-        "Bass Music",
-        "acid techno",
-        "hardtek",
-        "techno",
-        "tribe",
-        "mentalcore",
-        "bass music",
-        "dubstep",
-        "drum and bass",
-        "uk bass"
-      ],
-      "description": "L'équipe Kontakt 6Tem organise sa rentrée tekno et célèbre l'anniversaire de Light dans un lieu tenu secret à Nice. Un mur de son de 15 kW est installé pour accueillir les sets de Light, Melio, Lounjah, Meadowwfairy et Sam, oscillant entre acid techno, hardtek et mentalcore. Stands de créateurs, showlights et merchandising sont aussi sur place. Rendez-vous de 19h30 à 02h30, tickets early à partir de 8,30 euros.",
-      "public_cible": 0.85,
-      "confiance": 0.9,
-      "buzz": 0.75,
-      "buzz_raison": "Gros mur de son 15 kW et concept de rave secrète pour les adeptes de tekno.",
-      "accroche": "Un soundsystem de 15 kW dans un lieu secret à Nice pour les puristes de tekno underground !",
-      "instagram": [
-        "kontakt_6tem",
-        "ritualofbass",
-        "kontakt6tem"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/ritual-of-bass-vol-5",
-          "prix": 8
-        }
-      ],
-      "sources_sites": [
-        "Shotgun",
-        "Shotgun.live"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/SHOTGUN_4_ami7jb.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/5f347ac3-f56c-4dbd-a562-326ae747d198_znovzd.jpg"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/ritual-of-bass-vol-5",
-      "lien_verifie": "https://shotgun.live/events/ritual-of-bass-vol-5"
     },
     {
       "source": "web",
@@ -9414,6 +9417,6 @@
       "lien_verifie": "https://shotgun.live/events/sugar-mama"
     }
   ],
-  "maj_instagram": "2026-12-24T12:17:30.476Z",
+  "maj_instagram": "2026-12-24T14:15:13.463Z",
   "echec_web": "2026-12-24T10:19:01.419Z"
 }
