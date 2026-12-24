@@ -521,3 +521,10 @@ Décisions :
 - Drive : plus assez de plans neufs de même qualité pour un nouveau montage (restent surtout des soirées en appartement, des plans
   sombres ou avec bouteilles et gobelets ; 3 fichiers de plus de 10 Mo illisibles par le connecteur). Pour le samedi 26/12, il
   faut de nouvelles vidéos de soirée dans le Drive.
+
+## 24/12/2026 : bilan du réel du 19/12 et réel du samedi 26/12
+
+- Réel du 19/12 « Moi qui avais dit « je sors pas » » (vraies vidéos de soirée) : 809 comptes touchés, 15 j'aime, 3 enregistrements, 2 partages (relevé du 24/12). Meilleure publication de la semaine.
+- Même semaine : liste du Nouvel An 401 comptes ; posts « 10 € max » de 127 à 158 comptes.
+- Décision : on garde le réel du samedi en vraies vidéos de soirée avec une phrase où l'on se reconnaît. Celui du 26/12 est prêt (`media/posts-prets/2026-12-26-reel-samedi/`) : plans Mixkit sous licence libre (le Drive n'a plus de nouveaux plans de même qualité), musique « A Game » (différente des trois précédentes), phrase « Après 3 jours de repas de famille / le samedi 26 au soir », couverture en mise « cadre » sur papier crème.
+- À surveiller : les « 10 € max » à répétition plafonnent sous 160 comptes ; le comité doit varier les formats en semaine.
