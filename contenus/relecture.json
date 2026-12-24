@@ -1,27 +1,5 @@
 {
  "soirees": {
-  "https://shotgun.live/fr/events/santa-s-house-party#2026-12-21": {
-   "nom": "Santa's House Party — Sud'Spicious X Glass Club",
-   "jour": "2026-12-21",
-   "url": "https://shotgun.live/fr/events/santa-s-house-party",
-   "lieu": "Glass Club Cannes, Cannes",
-   "relu_le": "2026-12-21T13:07:01.550Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
-    "affiche"
-   ],
-   "statut": "source_illisible",
-   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
   "https://instagram.com/reel/dgme7oidxmk#2026-12-25": {
    "nom": "Brunch festif",
    "jour": "2026-12-25",
@@ -154,25 +132,6 @@
     "artistes": "source_illisible"
    }
   },
-  "https://eventbrite.co.uk/e/reading-hour-nice-tickets-1995469512027#2026-12-21": {
-   "nom": "Reading hour (Nice)",
-   "jour": "2026-12-21",
-   "url": "https://www.eventbrite.co.uk/e/reading-hour-nice-tickets-1995469512027",
-   "lieu": "Jardin Albert 1er, Nice",
-   "relu_le": "2026-12-21T13:07:01.550Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
-   "manquants": [],
-   "statut": "confirmee",
-   "verdicts": {
-    "date": "confirme",
-    "heure": "confirme",
-    "lieu": "confirme",
-    "prix": "confirme"
-   },
-   "details": {},
-   "fiche_trouvee": true
-  },
   "https://instagram.com/p/dg9kdevod7v#2026-12-22": {
    "nom": "Ladies Night",
    "jour": "2026-12-22",
@@ -249,9 +208,7 @@
    "relu_le": "2026-12-23T12:25:39.840Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [
-    "prix"
-   ],
+   "manquants": [],
    "statut": "confirmee",
    "verdicts": {
     "date": "confirme",
@@ -955,28 +912,6 @@
    "manquants": [
     "heure",
     "prix",
-    "billetterie"
-   ],
-   "statut": "source_illisible",
-   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
-   "verdicts": {
-    "date": "source_illisible",
-    "heure": "source_illisible",
-    "lieu": "source_illisible",
-    "prix": "source_illisible",
-    "styles": "source_illisible",
-    "artistes": "source_illisible"
-   }
-  },
-  "https://instagram.com/p/dhjeqnfsk0-#2026-12-21": {
-   "nom": "Soirée Pull Moche de Noël – DJ TAMS",
-   "jour": "2026-12-21",
-   "url": "https://www.instagram.com/p/DhJEqnFsk0-/",
-   "lieu": "Calypso Fréjus, Fréjus",
-   "relu_le": "2026-12-20T10:57:37.452Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
-   "manquants": [
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -2097,7 +2032,9 @@
    "relu_le": "2026-12-21T07:17:48.098Z",
    "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
    "relecteur_id": "ines-carpentier",
-   "manquants": [],
+   "manquants": [
+    "heure"
+   ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -2445,8 +2382,7 @@
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
    "manquants": [
-    "heure",
-    "prix"
+    "heure"
    ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
@@ -2866,7 +2802,9 @@
    "relu_le": "2026-12-22T12:50:11.978Z",
    "relecteur": "Yanis Boudjema (Relecteur)",
    "relecteur_id": "yanis-boudjema",
-   "manquants": [],
+   "manquants": [
+    "prix"
+   ],
    "statut": "confirmee",
    "verdicts": {
     "date": "confirme",
@@ -2885,7 +2823,9 @@
    "relu_le": "2026-12-22T12:50:11.978Z",
    "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
    "relecteur_id": "ines-carpentier",
-   "manquants": [],
+   "manquants": [
+    "heure"
+   ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -4050,7 +3990,10 @@
    "relu_le": "2026-12-23T12:25:39.840Z",
    "relecteur": "Théo Vasseur (Relecteur)",
    "relecteur_id": "theo-vasseur",
-   "manquants": [],
+   "manquants": [
+    "heure",
+    "prix"
+   ],
    "statut": "confirmee",
    "verdicts": {
     "date": "confirme",
@@ -4085,6 +4028,167 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://facebook.com/events/809564431954143#2026-12-24": {
+   "nom": "Soirée Caliente Bachata & Zouk",
+   "jour": "2026-12-24",
+   "url": "https://www.facebook.com/events/809564431954143/",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://facebook.com/events/1881880546282451#2026-12-25": {
+   "nom": "Soirée Latino avec Fito & Latin Xperience",
+   "jour": "2026-12-25",
+   "url": "https://www.facebook.com/events/1881880546282451/",
+   "lieu": "Corsic'Havana, Villeneuve-Loubet",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://instagram.com/p/dhsnpezmsak#2026-12-26": {
+   "nom": "La Mescla",
+   "jour": "2026-12-26",
+   "url": "https://www.instagram.com/p/DhSnpeZmsAK/",
+   "lieu": "Gare Maritime de Cannes, Cannes",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "prix",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://beehiveevents.app/fr/evenements/nice/decembre-2026#2026-12-26": {
+   "nom": "Live Music",
+   "jour": "2026-12-26",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
+   "manquants": [
+    "heure",
+    "prix"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "lieu": "confirme",
+    "styles": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": false
+  },
+  "https://facebook.com/events/1157920890251618#2026-12-29": {
+   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "jour": "2026-12-29",
+   "url": "https://www.facebook.com/events/1157920890251618/",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://beehiveevents.app/fr/evenements/nice/decembre-2026#2026-12-31": {
+   "nom": "2027 New Year Party",
+   "jour": "2026-12-31",
+   "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+   "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "heure",
+    "prix"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "lieu": "confirme",
+    "styles": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
+  },
+  "https://beehiveevents.app/fr/evenements/nice#2027-01-03": {
+   "nom": "Dernière soirée avant fermeture",
+   "jour": "2027-01-03",
+   "url": "https://beehiveevents.app/fr/evenements/nice",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "relu_le": "2026-12-24T07:17:42.523Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
+   "manquants": [
+    "heure",
+    "prix"
+   ],
+   "statut": "confirmee",
+   "verdicts": {
+    "date": "confirme",
+    "lieu": "confirme",
+    "styles": "confirme"
+   },
+   "details": {},
+   "fiche_trouvee": true
   }
  },
  "actus": {
@@ -5321,15 +5425,15 @@
    }
   }
  },
- "tour": 700,
+ "tour": 707,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-23T12:25:39.840Z",
+ "maj": "2026-12-24T07:17:42.523Z",
  "resume": {
-  "soirees_a_venir": 143,
-  "relues_ce_passage": 24,
+  "soirees_a_venir": 140,
+  "relues_ce_passage": 7,
   "soirees": {
-   "source_illisible": 152,
-   "confirmee": 31,
+   "source_illisible": 154,
+   "confirmee": 33,
    "non_confirmee": 3,
    "contredite": 2
   },
@@ -5339,10 +5443,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "billetterie": 52,
-   "affiche": 38,
-   "heure": 15,
-   "prix": 55
+   "prix": 55,
+   "billetterie": 51,
+   "heure": 24,
+   "affiche": 37
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5352,42 +5456,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "Trafalbar Techno Session",
-   "jour": "2026-12-23",
-   "lieu": "Trafalbar, Nice",
-   "manque": [
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Les Mercredis Twist à Podium - 23 Décembre",
-   "jour": "2026-12-23",
-   "lieu": "Podium Bistrot Disco, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Fermeture de Downtown Nice",
-   "jour": "2026-12-23",
-   "lieu": "Down Town Club, Nice",
-   "manque": [
-    "heure",
-    "prix",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Soirée Caliente Bachata & Zouk",
-   "jour": "2026-12-23",
-   "lieu": "Monkeys, Saint-Laurent-du-Var",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
   {
    "nom": "Calypso Fréjus – After‑Noël",
    "jour": "2026-12-24",
@@ -5403,6 +5471,17 @@
    "lieu": "116 Av. de Digne, La Garde",
    "manque": [
     "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée Caliente Bachata & Zouk",
+   "jour": "2026-12-24",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
+   "manque": [
+    "heure",
+    "prix",
+    "affiche",
     "billetterie"
    ]
   },
@@ -5423,16 +5502,6 @@
    "lieu": "Nice, Nice",
    "manque": [
     "heure",
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Soirée Latino avec Fito & Latin Xperience",
-   "jour": "2026-12-24",
-   "lieu": "Corsic'Havana, Villeneuve-Loubet",
-   "manque": [
-    "prix",
     "affiche",
     "billetterie"
    ]
@@ -5482,6 +5551,17 @@
    ]
   },
   {
+   "nom": "Soirée Latino avec Fito & Latin Xperience",
+   "jour": "2026-12-25",
+   "lieu": "Corsic'Havana, Villeneuve-Loubet",
+   "manque": [
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
    "nom": "High Club Nice – Noël",
    "jour": "2026-12-25",
    "lieu": "High Club, Nice",
@@ -5511,17 +5591,26 @@
    ]
   },
   {
-   "nom": "Live Music",
-   "jour": "2026-12-25",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "nom": "Soirées DJ du Village de Noël de Bandol",
+   "jour": "2026-12-26",
+   "lieu": "Quai Charles de Gaulle, Bandol",
    "manque": [
     "prix"
    ]
   },
   {
-   "nom": "Soirées DJ du Village de Noël de Bandol",
+   "nom": "La Mescla",
    "jour": "2026-12-26",
-   "lieu": "Quai Charles de Gaulle, Bandol",
+   "lieu": "Gare Maritime de Cannes, Cannes",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Xmas After Christmas",
+   "jour": "2026-12-26",
+   "lieu": "Le Skipper, Saint-Mandrier-sur-Mer",
    "manque": [
     "prix"
    ]
@@ -5572,6 +5661,14 @@
    ]
   },
   {
+   "nom": "X-Mas Party By Nightcore",
+   "jour": "2026-12-26",
+   "lieu": "L'Antre, Nice",
+   "manque": [
+    "heure"
+   ]
+  },
+  {
    "nom": "Astaa",
    "jour": "2026-12-26",
    "lieu": "Les Incompris, Menton",
@@ -5590,6 +5687,15 @@
    ]
   },
   {
+   "nom": "Live Music",
+   "jour": "2026-12-26",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "manque": [
+    "heure",
+    "prix"
+   ]
+  },
+  {
    "nom": "Christmas Party",
    "jour": "2026-12-26",
    "lieu": "High Club, Nice",
@@ -5604,8 +5710,7 @@
    "jour": "2026-12-26",
    "lieu": "Honey Club, Antibes",
    "manque": [
-    "heure",
-    "prix"
+    "heure"
    ]
   },
   {
@@ -5613,24 +5718,6 @@
    "jour": "2026-12-27",
    "lieu": "Mama Claus, Nice",
    "manque": [
-    "affiche",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "Le Bal Féérique de Noël (Le Bal des Fous)",
-   "jour": "2026-12-27",
-   "lieu": "Palais des Festivals (Salon des Ambassadeurs), Cannes",
-   "manque": [
-    "prix"
-   ]
-  },
-  {
-   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
-   "jour": "2026-12-28",
-   "lieu": "Monkeys, Saint-Laurent-du-Var",
-   "manque": [
-    "prix",
     "affiche",
     "billetterie"
    ]
@@ -5645,9 +5732,9 @@
    ]
   },
   {
-   "nom": "Nouvel An",
-   "jour": "2026-12-30",
-   "lieu": "15 Rue des Frères Pradignac, Cannes",
+   "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+   "jour": "2026-12-29",
+   "lieu": "Monkeys, Saint-Laurent-du-Var",
    "manque": [
     "heure",
     "prix",
@@ -5656,19 +5743,14 @@
    ]
   },
   {
-   "nom": "2027 New Year Party",
+   "nom": "Nouvel An",
    "jour": "2026-12-30",
-   "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+   "lieu": "15 Rue des Frères Pradignac, Cannes",
    "manque": [
-    "prix"
-   ]
-  },
-  {
-   "nom": "Réveillon Live & DJ",
-   "jour": "2026-12-30",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
-   "manque": [
-    "prix"
+    "heure",
+    "prix",
+    "affiche",
+    "billetterie"
    ]
   },
   {
@@ -5914,6 +5996,14 @@
    ]
   },
   {
+   "nom": "Nouvel An : Je Dis Techno + After",
+   "jour": "2026-12-31",
+   "lieu": "Le Kosma, Nice",
+   "manque": [
+    "heure"
+   ]
+  },
+  {
    "nom": "HONEY CLUB - NEW YEAR PARTY",
    "jour": "2026-12-31",
    "lieu": "Honey Club, Antibes",
@@ -5937,6 +6027,24 @@
    "manque": [
     "prix",
     "billetterie"
+   ]
+  },
+  {
+   "nom": "2027 New Year Party",
+   "jour": "2026-12-31",
+   "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+   "manque": [
+    "heure",
+    "prix"
+   ]
+  },
+  {
+   "nom": "Réveillon Live & DJ",
+   "jour": "2026-12-31",
+   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "manque": [
+    "heure",
+    "prix"
    ]
   },
   {
@@ -6047,10 +6155,11 @@
    ]
   },
   {
-   "nom": "Dernière soirée avant fermeture",
+   "nom": "Showcase de LE CRIME au High",
    "jour": "2027-01-02",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "lieu": "45 Promenade des Anglais 06200 Nice, Nice",
    "manque": [
+    "heure",
     "prix"
    ]
   },

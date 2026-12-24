@@ -1,5 +1,5 @@
 {
- "le": "2026-12-23T12:21:04.574Z",
+ "le": "2026-12-24T07:12:23.284Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -154,27 +154,27 @@
   },
   "https://allevents.in/nice-fr/parties": {
    "http": 200,
-   "soirees": 24,
+   "soirees": 27,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 20,
+   "soirees": 19,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
    "http": 200,
-   "soirees": 9,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
    "http": 200,
-   "soirees": 12,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/frejus/parties": {
@@ -184,12 +184,12 @@
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 10,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 18,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://xceed.me/fr/nice/events": {
@@ -246,42 +246,43 @@
   }
  },
  "sites_clubs": {
-  "maj": "2026-12-23T10:23:12.636Z",
+  "maj": "2026-12-24T00:17:17.861Z",
   "lus": 41,
   "avec_soirees": 1,
   "total": 51
  },
  "donnees": {
-  "semaine": 45,
-  "sans_heure": 8,
-  "sans_prix": 11,
-  "sans_affiche": 6,
+  "semaine": 46,
+  "sans_heure": 10,
+  "sans_prix": 12,
+  "sans_affiche": 5,
   "sans_billetterie": 4,
   "par_ville": {
-   "Nice": 19,
-   "Fréjus": 2,
+   "Cannes": 5,
+   "Nice": 18,
+   "Fréjus": 3,
    "Beaulieu-sur-Mer": 1,
    "Roquebrune-sur-Argens": 1,
    "Saint-Mandrier-sur-Mer": 1,
-   "Toulon": 3,
    "Carqueiranne": 1,
    "La Seyne-sur-Mer": 1,
    "Juan-les-Pins": 1,
-   "Cannes": 4,
    "Auron": 2,
    "Antibes": 3,
    "La Garde": 3,
    "Monaco": 2,
-   "Bandol": 1
+   "Bandol": 1,
+   "Montpellier": 1,
+   "Toulon": 2
   }
  },
  "images": {
   "total": 141,
   "sans_image": 38,
-  "dans_7_jours": 8
+  "dans_7_jours": 9
  },
  "sites_lieux": {
-  "verifies": 272,
+  "verifies": 273,
   "morts": 22,
   "ajoutes": 0
  },
@@ -292,7 +293,7 @@
   },
   {
    "sujet": "Images",
-   "detail": "8 soirée(s) des 7 prochains jours sans affiche ni photo : Les Mercredis Twist à Podium - 23 Décembre (Podium Bistrot Disco, 2026-12-23) ; Soirée Caliente Bachata & Zouk (Monkeys, 2026-12-23) ; Soirée Latino avec Fito & Latin Xperience (Corsic'Havana, 2026-12-24) ; After Christmas Party – Barracuda Cannes (9 Rue du Batéguier, 2026-12-26) ; After Christmas Party – Trafalbar Nice (3 Rue Barillerie, 2026-12-26) ; Arrava Winter Opening (Station d'Auron, 2026-12-27) ; Afro Love Kizomba - 4 ans du Monkeys (Monkeys, 2026-12-28) ; Music Live By Kev’O (Les Incompris, 2026-12-29)"
+   "detail": "9 soirée(s) des 7 prochains jours sans affiche ni photo : Soirée Caliente Bachata & Zouk (Monkeys, 2026-12-24) ; Soirée Latino avec Fito & Latin Xperience (Corsic'Havana, 2026-12-25) ; After Christmas Party – Barracuda Cannes (9 Rue du Batéguier, 2026-12-26) ; After Christmas Party – Trafalbar Nice (3 Rue Barillerie, 2026-12-26) ; Astaa (Les Incompris, 2026-12-26) ; Arrava Winter Opening (Station d'Auron, 2026-12-27) ; Music Live By Kev’O (Les Incompris, 2026-12-29) ; Afro Love Kizomba - 4 ans du Monkeys (Monkeys, 2026-12-29) ; Al Vince à Perlone (Perlone, 2026-12-30)"
   },
   {
    "sujet": "Relecture",
@@ -300,7 +301,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-23T12:25:11.611Z",
+  "maj": "2026-12-24T07:17:05.628Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -354,7 +355,7 @@
     "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
-    "soirees": 9,
+    "soirees": 12,
     "soirees_publiees": 8,
     "trouvee_par": "Bilal Haddouche"
    },
@@ -370,12 +371,12 @@
     "url": "https://www.salsa06.com",
     "nom": "Salsa 06 | Soirées Salsa Bachata Kizomba sur la Côte d'Azur (06)",
     "type": "recherche-web",
-    "soirees": 4,
-    "soirees_publiees": 4,
+    "soirees": 5,
+    "soirees_publiees": 5,
     "trouvee_par": "Hugo Mercadier"
    }
   ],
-  "rejetees": 262,
+  "rejetees": 264,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
@@ -387,22 +388,22 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-23T12:25:11.611Z",
-   "testes": 9,
-   "nouvelles": 0,
+   "le": "2026-12-24T07:17:05.628Z",
+   "testes": 13,
+   "nouvelles": 2,
    "activees": 0,
-   "rejetees": 0,
-   "a_retester": 0,
-   "soirees_en_plus": 38
+   "rejetees": 2,
+   "a_retester": 2,
+   "soirees_en_plus": 42
   }
  },
  "relecture": {
-  "maj": "2026-12-23T12:25:39.840Z",
-  "soirees_a_venir": 143,
-  "relues_ce_passage": 24,
+  "maj": "2026-12-24T07:17:42.523Z",
+  "soirees_a_venir": 140,
+  "relues_ce_passage": 7,
   "soirees": {
-   "source_illisible": 152,
-   "confirmee": 31,
+   "source_illisible": 154,
+   "confirmee": 33,
    "non_confirmee": 3,
    "contredite": 2
   },
@@ -412,10 +413,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "billetterie": 52,
-   "affiche": 38,
-   "heure": 15,
-   "prix": 55
+   "prix": 55,
+   "billetterie": 51,
+   "heure": 24,
+   "affiche": 37
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -455,42 +456,6 @@
   ],
   "infos_manquantes": [
    {
-    "nom": "Trafalbar Techno Session",
-    "jour": "2026-12-23",
-    "lieu": "Trafalbar, Nice",
-    "manque": [
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Les Mercredis Twist à Podium - 23 Décembre",
-    "jour": "2026-12-23",
-    "lieu": "Podium Bistrot Disco, Nice",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
-    "nom": "Fermeture de Downtown Nice",
-    "jour": "2026-12-23",
-    "lieu": "Down Town Club, Nice",
-    "manque": [
-     "heure",
-     "prix",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée Caliente Bachata & Zouk",
-    "jour": "2026-12-23",
-    "lieu": "Monkeys, Saint-Laurent-du-Var",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
     "nom": "Calypso Fréjus – After‑Noël",
     "jour": "2026-12-24",
     "lieu": "Calypso, Fréjus",
@@ -505,6 +470,17 @@
     "lieu": "116 Av. de Digne, La Garde",
     "manque": [
      "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Soirée Caliente Bachata & Zouk",
+    "jour": "2026-12-24",
+    "lieu": "Monkeys, Saint-Laurent-du-Var",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
      "billetterie"
     ]
    },
@@ -525,16 +501,6 @@
     "lieu": "Nice, Nice",
     "manque": [
      "heure",
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Soirée Latino avec Fito & Latin Xperience",
-    "jour": "2026-12-24",
-    "lieu": "Corsic'Havana, Villeneuve-Loubet",
-    "manque": [
-     "prix",
      "affiche",
      "billetterie"
     ]
@@ -584,6 +550,17 @@
     ]
    },
    {
+    "nom": "Soirée Latino avec Fito & Latin Xperience",
+    "jour": "2026-12-25",
+    "lieu": "Corsic'Havana, Villeneuve-Loubet",
+    "manque": [
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
+    ]
+   },
+   {
     "nom": "High Club Nice – Noël",
     "jour": "2026-12-25",
     "lieu": "High Club, Nice",
@@ -613,17 +590,26 @@
     ]
    },
    {
-    "nom": "Live Music",
-    "jour": "2026-12-25",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
+    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "jour": "2026-12-26",
+    "lieu": "Quai Charles de Gaulle, Bandol",
     "manque": [
      "prix"
     ]
    },
    {
-    "nom": "Soirées DJ du Village de Noël de Bandol",
+    "nom": "La Mescla",
     "jour": "2026-12-26",
-    "lieu": "Quai Charles de Gaulle, Bandol",
+    "lieu": "Gare Maritime de Cannes, Cannes",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Xmas After Christmas",
+    "jour": "2026-12-26",
+    "lieu": "Le Skipper, Saint-Mandrier-sur-Mer",
     "manque": [
      "prix"
     ]
@@ -674,6 +660,14 @@
     ]
    },
    {
+    "nom": "X-Mas Party By Nightcore",
+    "jour": "2026-12-26",
+    "lieu": "L'Antre, Nice",
+    "manque": [
+     "heure"
+    ]
+   },
+   {
     "nom": "Astaa",
     "jour": "2026-12-26",
     "lieu": "Les Incompris, Menton",
@@ -692,6 +686,15 @@
     ]
    },
    {
+    "nom": "Live Music",
+    "jour": "2026-12-26",
+    "lieu": "16 rue Benoit Bunico, Vieux Nice",
+    "manque": [
+     "heure",
+     "prix"
+    ]
+   },
+   {
     "nom": "Christmas Party",
     "jour": "2026-12-26",
     "lieu": "High Club, Nice",
@@ -706,8 +709,7 @@
     "jour": "2026-12-26",
     "lieu": "Honey Club, Antibes",
     "manque": [
-     "heure",
-     "prix"
+     "heure"
     ]
    },
    {
@@ -715,24 +717,6 @@
     "jour": "2026-12-27",
     "lieu": "Mama Claus, Nice",
     "manque": [
-     "affiche",
-     "billetterie"
-    ]
-   },
-   {
-    "nom": "Le Bal Féérique de Noël (Le Bal des Fous)",
-    "jour": "2026-12-27",
-    "lieu": "Palais des Festivals (Salon des Ambassadeurs), Cannes",
-    "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Afro Love Kizomba - 4 ans du Monkeys",
-    "jour": "2026-12-28",
-    "lieu": "Monkeys, Saint-Laurent-du-Var",
-    "manque": [
-     "prix",
      "affiche",
      "billetterie"
     ]
@@ -747,9 +731,9 @@
     ]
    },
    {
-    "nom": "Nouvel An",
-    "jour": "2026-12-30",
-    "lieu": "15 Rue des Frères Pradignac, Cannes",
+    "nom": "Afro Love Kizomba - 4 ans du Monkeys",
+    "jour": "2026-12-29",
+    "lieu": "Monkeys, Saint-Laurent-du-Var",
     "manque": [
      "heure",
      "prix",
@@ -758,19 +742,14 @@
     ]
    },
    {
-    "nom": "2027 New Year Party",
+    "nom": "Nouvel An",
     "jour": "2026-12-30",
-    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
+    "lieu": "15 Rue des Frères Pradignac, Cannes",
     "manque": [
-     "prix"
-    ]
-   },
-   {
-    "nom": "Réveillon Live & DJ",
-    "jour": "2026-12-30",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
-    "manque": [
-     "prix"
+     "heure",
+     "prix",
+     "affiche",
+     "billetterie"
     ]
    },
    {
@@ -813,6 +792,30 @@
     "lieu": "La Petite Garçonnière Tattoo, Nice",
     "manque": [
      "affiche"
+    ]
+   },
+   {
+    "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
+    "jour": "2026-12-31",
+    "lieu": "Playa Chica, Mandelieu-la-Napoule",
+    "manque": [
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Le Réveillon du Bar Éphémère",
+    "jour": "2026-12-31",
+    "lieu": "Auberge TAO, Biot",
+    "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "Le nouvel an des Frenchy",
+    "jour": "2026-12-31",
+    "lieu": "Salons VIP Est – Stade Allianz Riviera, Nice",
+    "manque": [
+     "prix"
     ]
    }
   ]
