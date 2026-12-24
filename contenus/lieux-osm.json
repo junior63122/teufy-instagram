@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T10:55:01.946Z",
+ "maj": "2026-12-24T11:57:23.808Z",
  "source": "OpenStreetMap (ODbL), extrait Geofabrik",
  "lieux": [
   {
@@ -1603,11 +1603,11 @@
    "osm": "pub",
    "ville": "Saint-Raphaël",
    "adresse": "",
-   "site": "",
-   "instagram": "",
+   "site": "https://the-rooster.fr",
+   "instagram": "therooster_frenchgastropub",
    "horaires": "",
-   "lat": 43.4263682,
-   "lng": 6.7689371,
+   "lat": 43.4263974,
+   "lng": 6.7689586,
    "source": "https://www.openstreetmap.org/node/3538080504"
   },
   {
@@ -2751,18 +2751,6 @@
    "source": "https://www.openstreetmap.org/node/5760020253"
   },
   {
-   "nom": "La Brasserie",
-   "osm": "pub",
-   "ville": "Saint-Raphaël",
-   "adresse": "83700 Saint-Raphaël",
-   "site": "",
-   "instagram": "",
-   "horaires": "",
-   "lat": 43.4261415,
-   "lng": 6.7690076,
-   "source": "https://www.openstreetmap.org/node/5760020259"
-  },
-  {
    "nom": "Le Louisiane",
    "osm": "bar",
    "ville": "Toulon",
@@ -3462,9 +3450,9 @@
    "nom": "Bar Tabac de la Poste",
    "osm": "bar",
    "ville": "Draguignan",
-   "adresse": "32 Place René Cassin",
-   "site": "",
-   "instagram": "",
+   "adresse": "7 Boulevard Georges Clemenceau, 83300 Draguignan",
+   "site": "https://tabacdelaposte-draguignan.fr/",
+   "instagram": "tabacdelaposte.draguignan",
    "horaires": "",
    "lat": 43.537653,
    "lng": 6.4624316,
