@@ -90,7 +90,9 @@ test('panel23 5 : ordinateur : grille de soirées tassée en colonnes (plus de t
   assert.match(app, /g\.style\.gridAutoRows = '1px'; g\.style\.rowGap = '0px';/);
   // Panel tour 24 : chaque carte couvre sa hauteur réelle, placée sous la précédente de sa colonne (écart compris) par planGrille.
   assert.match(app, /c\.style\.gridRow = `\$\{t \+ 1\} \/ span \$\{h\}`; bas\[k\] = t \+ h;/);
-  assert.match(app, /const completerRangees = \(\) => \{ completerRangees0\(\); document\.querySelectorAll\('main \.grille'\)\.forEach\(tasser\); \};/);
+  // E-03 (terrain 24/12) : le sélecteur GR couvre les grilles de soirées (main .grille) et celles des lieux.
+  assert.match(app, /const GR = 'main \.grille,[^']*';/);
+  assert.match(app, /const completerRangees = \(\) => \{ completerRangees0\(\); qsa\(GR\)\.forEach\(tasser\); \};/);
   assert.match(app, /contentvisibilityautostatechange/, 'une journée hors écran est tassée quand elle s\'affiche');
   assert.doesNotMatch(app.slice(app.indexOf('const tasser'), app.indexOf('const completerRangees = ')), /alignSelf = 'stretch'/);
 });

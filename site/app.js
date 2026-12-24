@@ -1821,8 +1821,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (plan.large >= 0) { const c = vis[plan.large], t = Math.max(...bas.slice(plan.largeDe, plan.largeDe + plan.largeSur)) + ecart; c.style.gridRow = `${t + 1} / span ${Math.max(1, Math.ceil(c.offsetHeight))}`; }
     g.dataset.trou = String(Math.round(plan.trou));
   };
-  const completerRangees = () => { completerRangees0(); document.querySelectorAll('main .grille').forEach(tasser); };
-  qsa('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll('.grille').forEach(tasser); if (x.matches('.grille')) tasser(x); }); }));
+  // E-03 (terrain 24/12) : grilles de lieux des annuaires aussi (pas les listes regroupées).
+  const GR = 'main .grille,main .fiches[data-max]:not([data-grouper])';
+  const completerRangees = () => { completerRangees0(); qsa(GR).forEach(tasser); };
+  qsa('main .jour, main .bloc-large, main .bloc-large>.grille').forEach((x) => x.addEventListener('contentvisibilityautostatechange', (e) => { if (e.skipped) return; requestAnimationFrame(() => { x.querySelectorAll(GR).forEach(tasser); if (x.matches(GR)) tasser(x); }); }));
   addEventListener('resize', () => { clearTimeout(jourCourts.t); jourCourts.t = setTimeout(() => { jourCourts(); completerRangees(); completerAutres(); }, 150); }, PAS);
   const toast = (m) => { const t = qs('.toast'); if (!t || !m) return; t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); };
 
@@ -3505,14 +3507,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     });
   }, PAS);
 
-  // --- Une seule vue : la liste (la carte générale a été retirée ; chaque soirée a sa mini-carte) ----------------
-  const vue = 'liste';
-  const choisirVue = () => {};
-
   let promesse = null;
   // Carte : MapLibre (version compatible CSP, hébergée sur le site) + fonds vectoriels OpenFreeMap (gratuits, sans clé),
   // recolorés aux couleurs de Teufy (site/vendor/maplibre/teufy-style.json). Chargée seulement quand une carte s'affiche.
-  const VENDOR = T.base + 'site/vendor/maplibre/';
+  // Une seule vue : la liste.
+  const VENDOR = T.base + 'site/vendor/maplibre/', vue = 'liste';
   const chargerCarte = () => promesse ||= new Promise((ok, ko) => {
     const css = Object.assign(mk('link'), { rel: 'stylesheet', href: VENDOR + 'maplibre-gl.css' });
     const js = Object.assign(mk('script'), { src: VENDOR + 'maplibre-gl-csp.js' });
@@ -3524,11 +3523,9 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const m = new ml.Map({ container: conteneur, style: new URL(VENDOR + 'teufy-style.json', location.href).href, attributionControl: false, cooperativeGestures: false, dragRotate: false, pitchWithRotate: false, scrollZoom: false, ...opts });
     m.touchZoomRotate.disableRotation();
     m.addControl(new ml.NavigationControl({ showCompass: false }), 'top-left');
-    // mentions OpenFreeMap / OpenStreetMap fournies par le style
-    m.addControl(new ml.AttributionControl({ compact: true }), 'bottom-right');
     m.on('click', () => m.scrollZoom.enable());
-    // Petites cartes (mobile, mini-carte) : crédits repliés derrière le bouton « i ».
-    m.once('load', () => { if (conteneur.clientWidth < 720) conteneur.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'); });
+    // Mentions OpenFreeMap / OSM posées au chargement, repliées aussitôt sur petite carte (E-04 : plus de décalage).
+    m.once('load', () => { m.addControl(new ml.AttributionControl({ compact: true }), 'bottom-right'); if (conteneur.clientWidth < 720) conteneur.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'); });
     return m;
   };
   // Le conteneur est positionné par MapLibre (transform) ; la goutte tournée est à l'intérieur.
