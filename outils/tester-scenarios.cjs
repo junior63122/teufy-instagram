@@ -296,6 +296,31 @@ const B = process.env.BASE || 'http://localhost:8765/';
     for (const st of ['live', 'techno', 'rap', 'commercial']) { const r = {};
       for (const l of ['', 'en/', 'it/', 'es/', 'zh/', 'ar/']) { const x = await neuf(`${l}agenda/`); await x.evaluate((st) => document.querySelector(`.filtres .groupe[data-filtre="style"] button[data-v="${st}"]`)?.click(), st); await x.waitForTimeout(400); r[l || 'fr'] = await ids(x); await x.context().close(); }
       ok(`AG-03 : style ${st} identique dans les 6 langues`, new Set(Object.values(r)).size === 1, Object.entries(r).map(([k, v]) => `${k} ${v ? v.split(' ').length : 0}`).join(', ')); } }
+  // Contrôle terrain du 23/12/2026, lot « Ce soir et lieux » (D-07, D-08, D-10, CL-03, T-D-02) : invariants, quelles que soient les données.
+  { const aParis = (h, m = 0) => { const d = new Date(); d.setUTCHours(h - 1, m, 0, 0); if (d < new Date()) d.setUTCDate(d.getUTCDate() + 1); return d; }; // hiver : Paris = UTC+1
+    const ouvrir = async (url, heure, init) => { const c = await b.newContext({ viewport: { width: 390, height: 900 }, timezoneId: 'Europe/Paris' }); const x = await c.newPage(); if (init) await x.addInitScript(init);
+      await x.clock.install({ time: heure }); await x.goto(B + url, { waitUntil: 'networkidle' }); await x.waitForTimeout(400); return [c, x]; };
+    const OUVS = ['ouvert', 'soiree', 'bientot'];
+    // D-07 : à 2 h, aucune rubrique de /ce-soir/ affichée dont toutes les adresses sont fermées.
+    { const [c, x] = await ouvrir('ce-soir/', aParis(2));
+      const r = await x.evaluate(() => [...document.querySelectorAll('section[data-rubrique] > .lieux-tard')].filter((g) => g.parentElement.offsetParent && g.querySelector('.fiche-lieu') && !g.querySelector('.fiche-lieu:not([data-statut="ferme"])')).map((g) => g.parentElement.id));
+      ok('D-07 : à 2 h, pas de rubrique « tout fermé » affichée sur /ce-soir/', !r.length, r.join(', '));
+      // T-D-02 : après « Voir les lieux fermés », le groupe des fermés dit « maintenant » (des bars ouverts plus tôt dans la soirée y sont).
+      await x.evaluate(() => document.querySelector('.voir-fermes:not([hidden])')?.click()); await x.waitForTimeout(300);
+      const t = await x.evaluate(() => [...document.querySelectorAll('.lieux-fermes h3, .lieux-fermes .groupe-ville small')].filter((h) => h.offsetParent).map((h) => h.textContent.trim()));
+      ok('T-D-02 : à 2 h, les fermés ne sont plus titrés « ce soir »', !t.some((s) => /ce soir/i.test(s)), t.slice(0, 4).join(' | ')); await c.close(); }
+    // D-08 : à 23 h 30, /ce-soir/ et /manger-tard/ comptent les mêmes adresses (ouvertes et en tout).
+    { const compter = async (url, sel) => { const [c, x] = await ouvrir(url, aParis(23, 30)); const r = await x.evaluate(([s, o]) => { const l = [...document.querySelectorAll(s)]; return [l.length, l.filter((e) => o.includes(e.dataset.statut)).length]; }, [sel, OUVS]); await c.close(); return r; };
+      const a = await compter('ce-soir/', 'section#manger-tard .fiche-lieu'), m = await compter('manger-tard/', '.lieux-tard[data-par-ville] .fiche-lieu');
+      ok('D-08 : /ce-soir/ et /manger-tard/ comptent les mêmes adresses pour manger tard', a[0] === m[0] && a[1] === m[1], `ce-soir ${a[1]}/${a[0]}, manger-tard ${m[1]}/${m[0]}`); }
+    // CL-03 : à 15 h, un lieu qui ferme avant 20 h n'est ni rangé ni compté parmi les « ouverts ce soir ».
+    { const [c, x] = await ouvrir('ce-soir/', aParis(15));
+      const r = await x.evaluate((o) => [...document.querySelectorAll('#lieux-ce-soir .fiche-lieu')].filter((e) => o.includes(e.dataset.statut) && /jusqu'à (\d+)h/.test(e.querySelector('.lieu-statut')?.textContent || '') && +RegExp.$1 >= 6 && +RegExp.$1 < 20).map((e) => e.querySelector('h3')?.textContent.trim()), OUVS);
+      ok('CL-03 : à 15 h, aucun lieu qui ferme avant 20 h compté « ouvert ce soir »', !r.length, r.join(', ')); await c.close(); }
+    // D-10 : un favori terminé retiré est nommé dans le message, plutôt qu'« Aucun favori ».
+    { const [c, x] = await ouvrir('#favoris', aParis(15), () => { localStorage.setItem('teufy-favoris', JSON.stringify(['soiree-test-2020-01-04'])); localStorage.setItem('teufy-favoris-info', JSON.stringify({ 'soiree-test-2020-01-04': { nom: 'Soirée test', url: '/', jour: '2020-01-04' } })); });
+      await x.waitForTimeout(500); const t = await x.evaluate(() => [document.querySelector('.toast')?.textContent || '', document.getElementById('aucune')?.textContent || ''].join(' | '));
+      ok('D-10 : le favori terminé est nommé (« Soirée test » est terminée)', /Soirée test/.test(t) && /terminée/.test(t), t.slice(0, 160)); await c.close(); } }
   console.log(out.join('\n')); await b.close();
   const ko = out.filter((x) => x.startsWith('KO')).length;
   console.log(ko ? `✗ ${ko} scénario(s) en échec.` : `✓ ${out.length} scénarios rejoués, tous bons.`);

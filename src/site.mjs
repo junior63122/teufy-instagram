@@ -904,9 +904,12 @@ let AVANTAGES = []; // offres partenaires en cours (page Avantages, menu, fiches
 const MOTS_ANNUAIRE = /\s+(?:Outils|Avis|Photos|Itin[ée]raire|R[ée]server|Appeler|Enregistrer|Partager|Site\s+web|Voir\s+le\s+menu)(?=\s|$).*$/u;
 export const nomLieuPropre = (nom = '') => { const n0 = String(nom || '').replace(/\s{2,}/g, ' ').trim(), n = n0.replace(MOTS_ANNUAIRE, '').trim();
   return n.replace(/[^\p{L}]/gu, '').length >= 2 ? n : n0; };
-async function nuitTardive() {
+export async function nuitTardive() {
   const osm = (lire(NUIT_TARDIVE, { lieux: [] }).lieux || []).map((x) => (x?.nom && nomLieuPropre(x.nom) !== x.nom ? { ...x, nom: nomLieuPropre(x.nom) } : x));
-  const man = (lire(path.join(ROOT, 'contenus', 'nuit-tardive-manuels.json'), { lieux: [] }).lieux || []).filter((m) => m.nom && m.horaires && m.sources?.length);
+  const MAN = lire(path.join(ROOT, 'contenus', 'nuit-tardive-manuels.json'), { lieux: [] }), man = (MAN.lieux || []).filter((m) => m.nom && m.horaires && m.sources?.length);
+  // Terrain 23/12 (D-09, Le Petit Bain à Hyères : resto « 19h–1h » ici, beach club sans horaires sur sa fiche) : une adresse que sa
+  // source officielle contredit est retirée (« retirer », source et date de relecture dans le fichier) ; la fiche du lieu reste.
+  const retires = new Set((MAN.retirer || []).filter((r) => r.nom && r.source).map((r) => `${slug(r.nom)}|${slug(r.ville || '')}`));
   const deja = new Set(osm.map((x) => `${slug(x.nom)}|${slug(x.ville || '')}`));
   for (const m of man) {
     if (deja.has(`${slug(m.nom)}|${slug(m.ville || '')}`)) continue;
@@ -917,7 +920,7 @@ async function nuitTardive() {
   }
   // Hors saison (contenus/saisons-nuit.json, 08/12/2026) : pas affiché comme ouvert tard en hiver.
   const { horsSaison } = await import('./guide.mjs');
-  return osm.filter((x) => !horsSaison(x) && !horaireDouteux(x.horaires));
+  return osm.filter((x) => !horsSaison(x) && !horaireDouteux(x.horaires) && !retires.has(`${slug(x.nom)}|${slug(x.ville || '')}`));
 }
 async function lieuxDeNuit({ soirees, partenaires, ig, api, log, now }) {
   const cache = lire(LIEUX, { maj: null, lieux: [], insta: {} });
@@ -5410,7 +5413,9 @@ function pageCeSoir({ lang, t, tr, base, compte, T, chemin, maj, soirees, lieux,
   const villes = [...new Set(Lc.map((l) => l.ville).filter(Boolean))].sort((a, b) => Lc.filter((l) => l.ville === b).length - Lc.filter((l) => l.ville === a).length);
   const ctx = { t, tr, base, lang, leger: true }; // panel tour 23 : cartes de lieu sans « Infos pratiques » (page plus légère)
   // « Je cherche… » (13/11/2026, directeur : choisir soirée, boîte, bar, resto, manger après, after, et la ville).
-  const T_ = (type) => parVille(TARDIFS.filter((x) => x.type === type), MAX_TARD[type]);
+  // Terrain 23/12 (D-08 : 27 adresses sur 38, choisies à la construction sans l'heure, contre 18 ouvertes sur /manger-tard/) :
+  // toutes les adresses pour manger tard, comme /manger-tard/ ; le navigateur en montre 8 (ouvertes d'abord), puis « Voir les N autres ».
+  const T_ = (type) => parVille(TARDIFS.filter((x) => x.type === type), type === 'manger-tard' ? 0 : MAX_TARD[type]);
   const nbClubs = Lc.filter(EST_CLUB).length;
   const afterLieux = L.filter((l) => (lireHoraires(l.details?.horaires)?.plages || []).some((p) => p.a >= '06:00' && p.a < '12:00'));
   const PRIO = ['Nice', 'Cannes', 'Monaco', 'Antibes', 'Juan-les-Pins', 'Toulon', 'Saint-Tropez', 'Menton'];
@@ -5448,7 +5453,7 @@ ${filtreTypes(L, tr)}
 <div class="fiches lieux-ce-soir" id="lieux-ce-soir" data-replier="1" data-grouper="1" data-max="${MAX_LIEUX_CE_SOIR}">${Lc.map((l, i) => carteLieu(l, ctx, i)).join('')}</div>
 ${L.length > Lc.length ? `<p class="cta"><a class="bouton contour" href="${base}${pre(lang)}clubs-bars/">${esc(t.tousLieux(L.length))} →</a></p>` : ''}
 <p class="cta"><button type="button" class="bouton contour voir-fermes" hidden>${esc(({ fr: 'Voir les lieux fermés ou aux horaires non confirmés', en: 'See closed places and unconfirmed hours', it: 'Vedi i locali chiusi o con orari non confermati', es: 'Ver los locales cerrados o con horario sin confirmar', zh: '查看已关闭或营业时间未确认的场所', ar: 'عرض الأماكن المغلقة أو غير المؤكدة المواعيد' })[lang] || 'Voir les lieux fermés')} (<span></span>)</button></p></section>
-${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien commencer la soirée ou pour un date : ces restos servent encore à 23 h. Réserve, puis enchaîne.")], ['manger-tard', tr('3 h du mat, <em>t\'as faim</em> ?'), tr("La boîte ferme, l'estomac crie : kebabs, pizzas, snacks et boulangeries encore ouverts après 2 h, triés par ville, les ouverts en premier.")], ['after', tr('Pas fatigué ? <em>Les afters</em>'), tr("La nuit n'est pas finie : les lieux et soirées qui continuent quand les boîtes ferment.")]].map(([type, h, p]) => { const l = T_(type), total = TARDIFS.filter((x) => x.type === type).length; const clubsTard = type === 'after' ? afterLieux : []; return l.length || clubsTard.length ? `<section class="bloc-large" id="${type}" data-rubrique="${type}" style="${RENDU_DIFFERE}"><h2>${h}</h2><p class="avert">${esc(p)} ${esc(tr("Vérifie toujours avant d'y aller : les horaires de nuit changent souvent."))}</p><div class="fiches lieux-tard" data-grouper="1" data-max="${MAX_LIEUX_CE_SOIR}">${clubsTard.map((x, i) => carteLieu(x, ctx, i).replace(' id="', ' id="tard-')).join('')}${l.map((x, i) => carteTardive(x, tr, i, lang)).join('')}</div>${PAGE_TARD[type] && total > l.length ? `<p class="cta"><a class="bouton contour" href="${base}${pre(lang)}${PAGE_TARD[type]}">${esc(t.voirAdresses(total))} →</a></p>` : ''}</section>` : ''; }).join('\n')}`;
+${[['resto-soir', tr('Un resto <em>avant de sortir</em> ?'), tr("Pour bien commencer la soirée ou pour un date : ces restos servent encore à 23 h. Réserve, puis enchaîne.")], ['manger-tard', tr('3 h du mat, <em>t\'as faim</em> ?'), tr("La boîte ferme, l'estomac crie : kebabs, pizzas, snacks et boulangeries encore ouverts après 2 h, triés par ville, les ouverts en premier.")], ['after', tr('Pas fatigué ? <em>Les afters</em>'), tr("La nuit n'est pas finie : les lieux et soirées qui continuent quand les boîtes ferment.")]].map(([type, h, p]) => { const l = T_(type), total = TARDIFS.filter((x) => x.type === type).length; const clubsTard = type === 'after' ? afterLieux : []; return l.length || clubsTard.length ? `<section class="bloc-large" id="${type}" data-rubrique="${type}" style="${RENDU_DIFFERE}"><h2>${h}</h2><p class="avert">${esc(p)} ${esc(tr("Vérifie toujours avant d'y aller : les horaires de nuit changent souvent."))}</p><div class="fiches lieux-tard" data-grouper="1" data-max="${MAX_LIEUX_CE_SOIR}">${clubsTard.map((x, i) => carteLieu(x, ctx, i).replace(' id="', ' id="tard-')).join('')}${l.map((x, i) => carteTardive(x, tr, i, lang)).join('')}</div>${PAGE_TARD[type] && (total > l.length || type === 'manger-tard') ? `<p class="cta"><a class="bouton contour" href="${base}${pre(lang)}${PAGE_TARD[type]}">${esc(t.voirAdresses(total))} →</a></p>` : ''}</section>` : ''; }).join('\n')}`;
   // Les questions qu'on pose à Google ou à ChatGPT (« on fait quoi ce soir à Cannes ? », « quelle boîte est ouverte ? »,
   // « on mange où après la boîte ? ») : réponses réelles, ville par ville, tirées des données du jour (13/11/2026).
   const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(now - 6 * 3600e3))];

@@ -157,5 +157,14 @@
    "lng": 7.423186,
    "_geo": "Nominatim : adresse"
   }
+ ],
+ "retirer": [
+  {
+   "nom": "Le Petit Bain",
+   "ville": "Hyères",
+   "raison": "Doublon de la fiche lieu (beach club, contenus/lieux-manuels.json). Le site officiel (« Restaurant - Plage - Club », « Ouvert toute l'année », « formule du midi » et « carte du soir » ; horaires de ses données structurées schema.org, relues le 2026-12-24 : jeudi 19h30–1h, vendredi et samedi 12h–1h, dimanche 10h–21h30, rien pour lundi à mercredi) contredit les horaires OpenStreetMap « lun–dim 19h–1h » : adresse retirée des restos du soir, rien n'est deviné (contrôle terrain D-09).",
+   "source": "https://www.lepetitbainhyeres.fr/ https://www.lepetitbainhyeres.fr/restaurant",
+   "relu": "2026-12-24"
+  }
  ]
 }

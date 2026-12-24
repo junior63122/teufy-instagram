@@ -159,6 +159,7 @@ const MOTS_VILLE = {
   adresses: { fr: ['adresse', 'adresses'], en: ['place', 'places'], it: ['locale', 'locali'], es: ['lugar', 'lugares'], zh: ['个地点', '个地点'], ar: ['مكان', 'أماكن'] },
   ouverts: { fr: ['ouvert', 'ouverts'], en: ['open', 'open'], it: ['aperto', 'aperti'], es: ['abierto', 'abiertos'], zh: ['家营业中', '家营业中'], ar: ['مفتوح', 'مفتوحة'] },
   fermes: { fr: 'fermés ce soir', en: 'closed tonight', it: 'chiusi stasera', es: 'cerrados esta noche', zh: '今晚不营业', ar: 'مغلقة الليلة' },
+  fermesM: { fr: 'fermés maintenant', en: 'closed now', it: 'chiusi ora', es: 'cerrados ahora', zh: '现已打烊', ar: 'مغلقة الآن' },
 };
 function motVille(cle, n, L) {
   const m = MOTS_VILLE[cle][L] || MOTS_VILLE[cle].fr;
@@ -406,6 +407,9 @@ function pageDecor(doc) {
 }
 // Panel tour 13 (curieux, page « Manger tard » : « Open now · until 7 pm » sur Multari à 15 h) : sur une adresse de nuit,
 // la pastille « Ouvert » ne s'affiche qu'entre 22 h et 6 h (min = minutes depuis minuit, 1440 et plus entre minuit et 6 h).
+const VT = (x) => !x.classList.contains('hors-ville') && !x.classList.contains('hors-type');
+const lireSaison = (v) => { if (!v) return null; if (v === '1') return true; try { return JSON.parse(v); } catch { return true; } };
+const OUV = (x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut);
 function pastilleNuit(estTard, cls, min) { return !estTard || cls !== 'ouvert' || min >= 1320; }
 // Panel tour 22 (curieux, 9 h 26 : « Opens tonight at 11 am », « Ouvre ce soir à 11h ») : une ouverture avant 17 h n'est pas
 // « ce soir » : « Ouvre à 11h » (clé ouvreAJour) ; « ce soir » seulement à partir de 17 h (de = minutes depuis minuit).
@@ -461,7 +465,8 @@ function statutLieu({ plages = null, saison = null, soir = null } = {}, { jour, 
     const [de, a] = bornes(pl);
     if (pl.de === '00:00' && pl.a === '24:00') r = { cls: 'ouvert', cle: 'h24', h: '', fin: 2880 };
     else if (min < de) r = { cls: 'bientot', cle: cleOuverture(de), h: pl.de, fin: a };
-    else if (min < a) r = { cls: 'ouvert', cle: 'ouvertJusqua', h: pl.a, fin: a };
+    // T-D-01 : plages qui se suivent fusionnées
+    else if (min < a) { let p = pl, f = a, q; while (f <= 1440 && (q = plages.find((x) => x.j.includes(jour) && enMinutes(x.de) === f))) [p, f] = [q, bornes(q)[1]]; r = { cls: 'ouvert', cle: 'ouvertJusqua', h: p.a, fin: f }; }
     else r = { cls: 'ferme', cle: 'fermeMaint', h: '', fin: null };
   } else if (plages && dansSaison !== false) r = { cls: 'ferme', cle: 'fermeCeSoir', h: '', fin: null };
   // Entre minuit et 6 h, la journée d'aujourd'hui a peut-être déjà commencé (boulangerie ouverte dès 4 h le samedi :
@@ -1871,7 +1876,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       const plages = (() => { try { const v = JSON.parse(el.dataset.horaires || 'null'); return v && v.length ? v : null; } catch { return null; } })();
       // Saison (23/11/2026) : hors de la période publiée, « Fermé hors saison » ; saisonnier sans dates publiées : rien n'est
       // annoncé hors de l'été (mai à septembre), jamais « ouvre ce soir » deviné.
-      const saison = (() => { const v = el.dataset.saison; if (!v) return null; if (v === '1') return true; try { return JSON.parse(v); } catch { return true; } })();
+      const saison = lireSaison(el.dataset.saison);
       const r = statutLieu({ plages, saison, soir }, { jour, min, mmjj });
       // panel tour 25 : heure de fermeture comme dans la recherche
       let cls = r.cls, txt = texteStatutAvecFin(r, T, LG);
@@ -1883,21 +1888,22 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         if (el.dataset.saison && plages && dansSaison) txt += ` · ${T.saison}`;
         // terrain 12/12 : « ouverture non garantie » rangé avec les horaires non confirmés, pas avec les fermés
         st.textContent = txt; st.className = `lieu-statut ${cls}`; st.hidden = false; el.dataset.statut = r.cle === 'horsSaisonFlou' ? 'inconnu' : cls;
+        if (cls == 'ouvert' && r.fin >= 720 && r.fin < 1200 && el.closest('.lieux-ce-soir')) el.dataset.statut = 'ferme'; // CL-03 : ferme de 12 à 20 h
       }
     }
     // Compteur « ouverts / total » de la ville choisie (ou de partout).
     function majCompte(g) {
-      const l = [...g.querySelectorAll('.fiche-lieu'), ...(g.__fermes || [])].filter((x) => !x.classList.contains('hors-ville') && !x.classList.contains('hors-type'));
+      const l = [...g.querySelectorAll('.fiche-lieu'), ...(g.__fermes || [])].filter(VT);
       const o = qs(`[data-compte-ouverts="${g.id}"]`), tt = qs(`[data-compte-total="${g.id}"]`);
-      if (o) o.textContent = String(l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length);
+      if (o) o.textContent = String(l.filter(OUV).length);
       // « 1 ouvert sur 10 »
-      { const n = l.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length, sp = o?.parentElement?.querySelector('[data-accord-ouverts]'); if (sp) { sp.dataset.plur ||= sp.textContent; sp.textContent = n <= 1 && sp.dataset.un ? sp.dataset.un : sp.dataset.plur; } }
+      { const n = l.filter(OUV).length, sp = o?.parentElement?.querySelector('[data-accord-ouverts]'); if (sp) { sp.dataset.plur ||= sp.textContent; sp.textContent = n <= 1 && sp.dataset.un ? sp.dataset.un : sp.dataset.plur; } }
       if (tt) tt.textContent = String(l.filter((x) => x.dataset.statut != 'inconnu').length); // terrain 19/12 (D-12) : « sur N aux horaires publiés »
       // contrôle terrain 09/12 : jamais « 0 ouvert sur 0 »
       { const c = (o || tt)?.closest('.compte-ce-soir'); if (c) c.hidden = !l.length; }
       // Bouton « Voir les lieux fermés » : le nombre suit la ville et le type choisis ; caché s'il n'y en a aucun.
       const bt = g.parentElement?.querySelector('.voir-fermes');
-      if (bt && g.__fermesTous && !g.__fermes) { const n = g.__fermesTous.filter((x) => !x.classList.contains('hors-ville') && !x.classList.contains('hors-type')).length; const sp = bt.querySelector('span'); if (sp) sp.textContent = n; bt.hidden = !n; }
+      if (bt && g.__fermesTous && !g.__fermes) { const n = g.__fermesTous.filter(VT).length; const sp = bt.querySelector('span'); if (sp) sp.textContent = n; bt.hidden = !n; }
     }
     window.__majCompte = majCompte;
     // Page « Ce soir » : les lieux ouverts d'abord, puis ceux qui ouvrent, puis les inconnus ; les fermés repliés.
@@ -1914,19 +1920,21 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         // Les lieux fermés dans une section à part, juste ici (pas noyés à la fin de la liste des ouverts).
         const ville = qs('.filtre-villes [aria-pressed="true"]')?.dataset.ville;
         const sec = mk('div'); sec.className = 'lieux-fermes';
-        const groupes = [['inconnu', T.nonConfirmes || 'Horaires non confirmés'], ['ferme', T.fermesCeSoir || 'Fermés ce soir']].map(([st, titre]) => {
+        const groupes = [['inconnu', T.nonConfirmes || 'Horaires non confirmés'], ['ferme', (min < 1200 ? T.fermesCeSoir : T.fermesMaint) || 'Fermés ce soir']].map(([st, titre]) => {
           const membres = fermes.filter((x) => x.dataset.statut === st);
           const h = mk('h3'); const grille = mk('div'); grille.className = 'fiches'; grille.dataset.grouper = '1';
           membres.forEach((x) => { x.hidden = false; x.classList.remove('en-trop'); grille.append(x); });
           sec.append(h, grille); return { h, grille, membres, titre };
         });
         b.replaceWith(sec); g.__fermes = fermes;
-        const majH = () => { let total = 0; for (const x of groupes) { const n = x.membres.filter((y) => !y.classList.contains('hors-ville') && !y.classList.contains('hors-type')).length; total += n; x.h.textContent = `${x.titre} · ${n}`; x.h.hidden = x.grille.hidden = !n; } sec.hidden = !total; };
+        const majH = () => { let total = 0; for (const x of groupes) { const n = x.membres.filter(VT).length; total += n; x.h.textContent = `${x.titre} · ${n}`; x.h.hidden = x.grille.hidden = !n; } sec.hidden = !total; };
         majH(); qsa('.filtre-villes, .filtre-types').forEach((f) => f.addEventListener('click', () => setTimeout(majH, 0)));
         majCompte(g); replier(g); groupes.forEach((x) => window.__regrouper?.(x.grille));
         sec.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
       }); } }
     });
+    // D-07 : rubrique toute fermée cachée
+    qsa('section[data-rubrique] > .lieux-tard').forEach((g) => { if (!g.querySelector('.fiche-lieu:not([data-statut=ferme])')) g.parentElement.style.display = 'none'; });
   }
 
   // Annuaires de lieux : les N premiers lieux visibles, puis « Voir les N autres » (recalculé quand on change de ville).
@@ -1943,7 +1951,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const max = +g.dataset.max; if (!max) return;
     // Panel tour 20 : une liste regroupée par ville (/ce-soir/) est repliée par regrouper, dans l'ordre affiché (villes, ouverts d'abord).
     if (g.dataset.grouper && window.__regrouper) { window.__regrouper(g); return; }
-    const vis = [...g.children].filter((x) => !x.hidden && !x.classList.contains('hors-ville') && !x.classList.contains('hors-type'));
+    const vis = [...g.children].filter((x) => !x.hidden && VT(x));
     [...g.children].forEach((x) => x.classList.remove('en-trop'));
     vis.slice(max).forEach((x) => x.classList.add('en-trop'));
     boutonAutres(g, vis.length - max);
@@ -1977,7 +1985,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       // Panel critique du 08/12/2026 : « rien ce soir » ne suffit pas. On compte les boîtes et bars ouverts ou qui ouvrent ce
       // soir (statuts calculés plus haut à partir des horaires vérifiés), et on montre la prochaine soirée annoncée.
       const vide = qs('[data-aucune-soiree]');
-      const ouverts = [...qsa('#lieux-ce-soir .fiche-lieu')].filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
+      const ouverts = [...qsa('#lieux-ce-soir .fiche-lieu')].filter(OUV).length;
       const p = mk('div'); p.className = 'pas-ce-soir'; p.setAttribute('role', 'status');
       // Panel tour 9 (09/12/2026) : un soir sans soirée, la page commençait par « No party listed tonight ». Les prochaines
       // soirées annoncées (demain, ce week-end) viennent tout de suite en tête de la rubrique, le message honnête ensuite.
@@ -2011,7 +2019,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     if (g.dataset.pres) { if (max) { const vus = items.filter(vu); if (!g.dataset.deplie) vus.slice(max).forEach((x) => x.classList.add('en-trop')); boutonAutres(g, vus.length - max); } return; }
     const nb = {}; items.filter(visible).forEach((x) => { const v = x.dataset.villeNom || ''; nb[v] = (nb[v] || 0) + 1; });
     const PRIO = ['Nice', 'Cannes', 'Monaco', 'Antibes', 'Juan-les-Pins', 'Toulon', 'Saint-Tropez', 'Menton'];
-    const ouv = {}; items.filter(visible).forEach((x) => { if (['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)) ouv[x.dataset.villeNom || ''] = (ouv[x.dataset.villeNom || ''] || 0) + 1; });
+    const ouv = {}; items.filter(visible).forEach((x) => { if (OUV(x)) ouv[x.dataset.villeNom || ''] = (ouv[x.dataset.villeNom || ''] || 0) + 1; });
     const ordre = Object.keys(nb).sort((a, b) => ((PRIO.indexOf(a) + 1 || 99) - (PRIO.indexOf(b) + 1 || 99)) || (ouv[b] || 0) - (ouv[a] || 0) || nb[b] - nb[a]);
     const pos = (x) => { const k = ordre.indexOf(x.dataset.villeNom || ''); return k < 0 ? 999 : k; };
     const tardG = g.classList.contains('lieux-tard');
@@ -2023,11 +2031,11 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     for (const x of items) {
       const v = x.dataset.villeNom || '';
       if (visible(x) && v !== cur && ordre.length > 1) {
-        const ouverts = items.filter((y) => vu(y) && (y.dataset.villeNom || '') === v && ['ouvert', 'soiree', 'bientot'].includes(y.dataset.statut)).length;
+        const ouverts = items.filter((y) => vu(y) && (y.dataset.villeNom || '') === v && OUV(y)).length;
         const h = mk('h3'); h.className = 'groupe-ville';
         const tous = items.filter((y) => vu(y) && (y.dataset.villeNom || '') === v), fermes = tous.filter((y) => y.dataset.statut === 'ferme').length;
         const sansStatut = !items.some((y) => y.dataset.statut), L = langueCourte();
-        h.innerHTML = `<span>${echap(v) || ({ fr: 'Autres lieux', en: 'Other places', it: 'Altri locali', es: 'Otros lugares', zh: '其他地点', ar: 'أماكن أخرى' })[L] || 'Autres lieux'}</span><small${ouverts || sansStatut || fermes < tous.length ? '' : ' class="gris"'}>${sansStatut ? motVille('adresses', tous.length, L) : ouverts ? motVille('ouverts', ouverts, L) : fermes === tous.length ? motVille('fermes', 0, L) : motVille('adresses', tous.length, L)}</small>`;
+        h.innerHTML = `<span>${echap(v) || ({ fr: 'Autres lieux', en: 'Other places', it: 'Altri locali', es: 'Otros lugares', zh: '其他地点', ar: 'أماكن أخرى' })[L] || 'Autres lieux'}</span><small${ouverts || sansStatut || fermes < tous.length ? '' : ' class="gris"'}>${sansStatut ? motVille('adresses', tous.length, L) : ouverts ? motVille('ouverts', ouverts, L) : fermes === tous.length ? motVille(instantParis(maintenant).min < 1200 ? 'fermes' : 'fermesM', 0, L) : motVille('adresses', tous.length, L)}</small>`;
         g.append(h); cur = v;
       }
       g.append(x);
@@ -2134,7 +2142,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
         if (sansPos) { const h = mk('h3'); h.className = 'groupe-ville'; h.textContent = ({ fr: 'Position non connue : distance inconnue', en: 'Location unknown: distance not available', it: 'Posizione sconosciuta: distanza non disponibile', es: 'Ubicación desconocida: distancia no disponible', zh: '位置未知：无法计算距离', ar: 'الموقع غير معروف: المسافة غير متاحة' })[langueCourte()] || 'Position non connue'; g.insertBefore(h, sansPos); }
       });
       const n = qs('[data-compte-soir]'); if (n) n.textContent = '';
-      { const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g); }
+      majCS();
       toast(document.documentElement.lang === 'fr' ? 'Trié du plus proche au plus loin' : 'Sorted by distance');
     });
   }
@@ -2146,6 +2154,8 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
 
   // « Je cherche » (page Ce soir) : une rubrique (soirées, boîtes, bars, restos, manger après, afters) et une ville,
   // appliquées à toute la page. Le choix est retenu pour la prochaine visite.
+  function lieuxCS() { const g = document.getElementById('lieux-ce-soir'); return g ? [...g.querySelectorAll('.fiche-lieu'), ...(g.__fermes || [])] : []; }
+  function majCS() { const g = document.getElementById('lieux-ce-soir'); if (g) window.__majCompte?.(g); }
   const jc = qs('.je-cherche');
   if (jc) {
     const choixVille = () => jc.querySelector('.jc-villes .actif') || jc.querySelector('.jc-villes [data-jc-ville]');
@@ -2153,7 +2163,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     // chaque rubrique compte ce qu'il y a dans la ville choisie, chaque ville ce qu'il y a dans la rubrique choisie,
     // et le titre des soirées donne le nombre réellement affiché.
     const elementsDe = (r) => {
-      const gl = byId('lieux-ce-soir'), lieux = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
+      const lieux = lieuxCS();
       if (r === 'soirees') return [...qsa('.ce-soir-liste .carte')].filter((c) => !c.hidden).map((c) => c.dataset.commune || '');
       // Panel tour 3 (08/12/2026) : « Boîtes de nuit · 36 », « Bars · 129 » comptaient ouverts et fermés, sous un titre « 34 ouverts
       // sur 165 » : les pastilles comptent les lieux ouverts ou qui ouvrent ce soir (même calcul que le titre de la section).
@@ -2164,17 +2174,16 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       return [...qsa(`section#${r} .fiche-lieu`)].filter(ouvertCeSoir).map((l) => l.dataset.ville || '');
     };
     const RUBS = [...jc.querySelectorAll('.jc-rubriques [data-rubrique]')].map((b) => b.dataset.rubrique).filter(Boolean);
-    const reouvertureClubs = (v) => { const gl = byId('lieux-ce-soir'); if (!gl) return '';
+    const reouvertureClubs = (v) => {
       const lire = (x, a) => { try { return JSON.parse(x.dataset[a] || '[]') || []; } catch { return []; } };
-      const saisonDe = (x) => { const s = x.dataset.saison; if (!s) return null; if (s === '1') return true; try { return JSON.parse(s); } catch { return true; } };
-      const clubs = [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs'), saison: saisonDe(l) }));
+      const clubs = lieuxCS().filter((l) => l.dataset.type === 'club' && (!v || l.dataset.ville === v)).map((l) => ({ plages: lire(l, 'horaires'), soirs: lire(l, 'soirs'), saison: lireSaison(l.dataset.saison) }));
       const jsem = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 }[new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(new Date(maintenant - 216e5))];
       const k = prochainJourOuverture(clubs, jsem, auj, instantParis(maintenant).mmjj); if (!k) return '';
       const L = langueCourte(), nom = new Intl.DateTimeFormat(T.locale || 'fr-FR', { timeZone: 'Europe/Paris', weekday: 'long' }).format(new Date(maintenant - 216e5 + k * 864e5));
       return tx(ROUVRENT, L)(k === 1 ? (({ fr: 'demain', en: 'tomorrow', it: 'domani', es: 'mañana', zh: '明天', ar: 'غدًا' })[L] || nom) : nom); };
     const compte = (r, v) => (r ? elementsDe(r) : RUBS.flatMap(elementsDe)).filter((x) => !v || x === v).length;
     function majComptesJc(r, v) {
-      const gl = byId('lieux-ce-soir'); if (gl && window.__majCompte) window.__majCompte(gl);
+      majCS();
       jc.querySelectorAll('.jc-rubriques [data-rubrique]').forEach((b) => { const k = b.dataset.rubrique; if (!k) return; const n = compte(k, v); const e = b.querySelector('.jc-n');
         // Panel tour 15 : « Boîtes de nuit · 0 » dit quand elles rouvrent (horaires relevés), sinon la rubrique se cache.
         const rouvre = !n && k === 'clubs' ? reouvertureClubs(v) : '';
@@ -2192,19 +2201,18 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
       if (vide) { vide.hidden = !(v && !vis && qs('.ce-soir-liste .carte:not([hidden])')); vide.querySelector('b').textContent = nomV || '';
         // Ville sans aucun lieu recensé (Draguignan…) : jamais « les lieux sont juste en dessous » (contrôle terrain du 23/11).
         // terrain 12/12 (Draguignan : que des restos ; Beausoleil : « 0 ouvert sur 1 ») : « juste en dessous » s'il y a des boîtes ou bars ouverts
-        const suite = vide.querySelector('.suite'), gl = byId('lieux-ce-soir'); if (suite) { suite.dataset.avec ??= suite.textContent; suite.textContent = suiteVide(v, suite.dataset.avec, vide.dataset, compte('clubs', v) + compte('bars', v), gl && [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])].some((l) => l.dataset.ville === v)); } }
+        const suite = vide.querySelector('.suite'); if (suite) { suite.dataset.avec ??= suite.textContent; suite.textContent = suiteVide(v, suite.dataset.avec, vide.dataset, compte('clubs', v) + compte('bars', v), lieuxCS().some((l) => l.dataset.ville === v)); } }
     }
     // Contrôle terrain 09/12 (Le Cannet, Hyères : « 31 boîtes et bars sont ouverts » pour toute la Côte, puis « 0 ouvert sur 0 », et des
     // soirées de Cannes ou Nice sans le dire) : avec une ville choisie, l'encadré compte les lieux de CETTE ville, la section des lieux
     // se cache si la ville n'en a aucun, et les prochaines soirées sont celles de la ville, sinon annoncées « ailleurs sur la Côte ».
     function majVilleSansSoiree(v, nomV) {
-      const L = langueCourte(), gl = byId('lieux-ce-soir');
-      const tous = gl ? [...gl.querySelectorAll('.fiche-lieu'), ...(gl.__fermes || [])] : [];
+      const L = langueCourte(), tous = lieuxCS();
       const deV = tous.filter((x) => !v || x.dataset.ville === v);
-      const sec = byId('lieux-ouverts'); if (sec) sec.classList.toggle('sans-lieu-ville', !!v && !deV.length);
+      const sec = qs('#lieux-ouverts'); if (sec) sec.classList.toggle('sans-lieu-ville', !!v && !deV.length);
       const p = qs('.pas-ce-soir');
       if (p && p.__args) {
-        const ouverts = deV.filter((x) => ['ouvert', 'soiree', 'bientot'].includes(x.dataset.statut)).length;
+        const ouverts = deV.filter(OUV).length;
         p.innerHTML = htmlPasCeSoir(L, { ...p.__args, ouverts }, echap);
         // aucun lieu ouvert dans la ville : pas de lien vers une liste vide
         if (v && !ouverts) p.querySelector('.pcs-actions > .bouton')?.remove();
@@ -2258,7 +2266,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     const v = b.dataset.typeLieu;
     qsa('.fiche-lieu:not(.fiche-tard)').forEach((l) => { l.classList.toggle('hors-type', horsTypeLieu(v, l.dataset)); });
     qsa('.fiches[data-max]').forEach(replier);
-    const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
+    majCS();
     qsa('.bloc-large[id^="v-"]').forEach((sec) => { sec.hidden = ![...sec.querySelectorAll('.fiche-lieu')].some((x) => !x.classList.contains('hors-type')); });
     // 23/11/2026 (testeur pratique) : les puces de ville gardaient leur nombre (« Nice · 19 » pour 11 clubs) et pointaient vers
     // des sections cachées : nombre recalculé, puce cachée quand sa ville n'a plus de lieu de ce type.
@@ -2278,7 +2286,7 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     choisirPuce(f.querySelectorAll('.puce'), b);
     qsa('#lieux-ce-soir .fiche-lieu, .lieux-fermes .fiche-lieu, .lieux-tard .fiche-lieu').forEach((l) => { l.classList.toggle('hors-ville', !!b.dataset.ville && l.dataset.ville !== b.dataset.ville); });
     qsa('#lieux-ce-soir[data-max], .lieux-tard[data-max]').forEach(replier);
-    const g = byId('lieux-ce-soir'); if (g && window.__majCompte) window.__majCompte(g);
+    majCS();
     qsa('[data-grouper]').forEach((x) => window.__regrouper?.(x));
   }));
 
@@ -2565,8 +2573,10 @@ const suiteVide = (v, avec, ds, ouv, lx) => (!v || ouv ? avec : (lx && ds.sansOu
     fetch(`${T.base || ''}site/soirees-en-ligne.json`).then((r) => r.json()).then((x) => { I.ids = new Set(x.u); let m; for (const [o, n] of Object.entries(x.a || {})) if (favoris.delete(o)) m = favoris.add(n); m && (sauverFav(), majCoeurs()); I.suite.map((g) => g()); }).catch(Boolean); };
   const PLUS_AU_PROGRAMME = { fr: "n'est plus au programme", en: 'no longer on the schedule', it: 'non è più in programma', es: 'ya no está en el programa', zh: '已不在节目中', ar: 'لم تعد ضمن البرنامج' };
   try { favInfo = JSON.parse(localStorage.getItem('teufy-favoris-info') || '{}') || {}; } catch {}
-  const sauverFav = () => { try { localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch {} };
-  { const avant = favoris.size; for (const id of [...favoris]) { const j = (id.match(/(\d{4}-\d{2}-\d{2})(?:-\d+)?$/) || [])[1]; if (j && j < auj) favoris.delete(id); } finies.forEach((c) => favoris.delete(c.dataset.id)); if (favoris.size !== avant) sauverFav(); }
+  const sauverFav = () => { try { localStorage.removeItem('teufy-fav-finis'); localStorage.setItem('teufy-favoris', JSON.stringify([...favoris])); localStorage.setItem('teufy-favoris-info', JSON.stringify(Object.fromEntries([...favoris].filter((id) => favInfo[id]).map((id) => [id, favInfo[id]])))); } catch {} };
+  // D-10 : noms des favoris terminés gardés pour le dire
+  { const fin = [...favoris].filter((id) => (id.match(/(\d{4}-\d{2}-\d{2})(?:-\d+)?$/) || [])[1] < auj || [...finies].some((c) => c.dataset.id === id)); fin.forEach((id) => favoris.delete(id)); if (fin.length) { sauverFav(); try { localStorage.setItem('teufy-fav-finis', JSON.stringify(fin.map((id) => favInfo[id]?.nom || id.replace(/-\d{4}-\d\d-\d\d(-\d+)?$/, '').replace(/-/g, ' ')))); } catch {} } }
+  try { const f = JSON.parse(localStorage.getItem('teufy-fav-finis')); if (f?.length && T.favFini && !favoris.size) T.aucunFav = T.favFini.replace('{n}', f[0]); } catch {}
   // position du visiteur (« Près de moi »), jamais envoyée nulle part
   let position = null;
   // km

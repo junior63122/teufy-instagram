@@ -2,6 +2,16 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.06",
+   "date": "2026-12-24",
+   "titre": "Recherche plus juste",
+   "public": [
+    "La recherche donne les mêmes soirées dans toutes les langues, garde le prix que tu as choisi et efface tout quand tu le demandes.",
+    "La page Ce soir compte les mêmes lieux que les autres pages, et un favori terminé est signalé au lieu de disparaître."
+   ],
+   "notes": "Défauts restants du contrôle terrain du 23/12 corrigés le 24/12 par 5 lots relus (testeurs simulés) : B-01 à B-09, AG-03 ; D-07, D-08, D-09, D-10, CL-03, T-D-01, T-D-02 (F-07 bloqué, source Instagram) ; C-07, C-11, C-13, C-14, C-15, NAV-A02 ; E-02, E-03, E-04 ; F-04, F-05, Club 55 de Menton, mot répété. Tests tests/terrain-2412-*.test.mjs."
+  },
+  {
    "numero": "2.12.05",
    "date": "2026-12-23",
    "titre": "Dates et lieux corrigés",
