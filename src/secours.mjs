@@ -26,7 +26,9 @@ export function genresDuJour(dossierMedia, jour, saufId) {
 /** Ordre des secours à essayer pour un créneau qui a échoué. */
 export function secoursPossibles(slot, deja = new Set()) {
   return SECOURS.filter((sl) => !(sl.type === slot.type && sl.variante === slot.variante))
-    .filter((sl) => !(sl.type === 'incontournables' && slot.type === 'incontournables')) // même moteur que ce qui vient d'échouer
+    // 24/12/2026 (aucun post le soir de Noël : la liste techno n'avait que 2 affiches officielles, les petits prix 0, le guide est verrouillé)
+    // : une autre liste (techno <-> commercial) prend d'autres soirées et d'autres affiches ; seule la même liste est écartée (filtre au-dessus).
+    .filter((sl) => !(sl.type === 'incontournables' && slot.type === 'incontournables' && (sl.variante === 'techno') === ['techno', 'tekno'].includes(slot.variante)))
     .filter((sl) => !deja.has(sl.type)); // jamais deux fois le même genre le même jour
 }
 /** Nom lisible d'un format de secours pour le journal (contrôle du 09/12/2026 : « secours guide undefined » quand le format n'a pas

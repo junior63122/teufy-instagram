@@ -120,3 +120,13 @@ test('24/12 : une famille publiée la veille (bon plan) n\'est plus préparée c
   assert.ok(!secoursPossibles({ type: 'incontournables', variante: 'tekno' }, f).some((s) => s.type === 'bonplan'));
   assert.equal(famillesRecentes({ now, historique: [{ id: 'bonplan-petits-prix', date: '2026-12-23', supprime: true }], jourDe }).size, 0);
 });
+
+test('24/12 au soir : la liste techno sans assez d\'affiches laisse sa place à la liste du Nouvel An (commercial), jamais à elle-même', async () => {
+  const { secoursPossibles } = await import('../src/secours.mjs');
+  const t = secoursPossibles({ type: 'incontournables', variante: 'techno' }, new Set(['bonplan']));
+  assert.ok(t.some((s) => s.type === 'incontournables' && s.variante === 'commercial'));
+  assert.ok(!t.some((s) => s.type === 'incontournables' && s.variante === 'techno'));
+  assert.ok(secoursPossibles({ type: 'incontournables', variante: 'tekno' }).some((s) => s.variante === 'commercial'));
+  const c = secoursPossibles({ type: 'incontournables', variante: 'commercial' });
+  assert.ok(!c.some((s) => s.variante === 'commercial') && c.some((s) => s.variante === 'techno'));
+});
