@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:diner-caribeen-du-reveillon-2026-12-31@teufy
+DTSTAMP:20261224T072337Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:Dîner Caribéen du Réveillon
+LOCATION:3261 avenue de la Résistance\, Toulon
+DESCRIPTION:Una cena caraibica seguita da una serata danzante per chiudere 
+ il 2026 in bellezza.\nInfo : https://www.instagram.com/reel/DhTHaHrPVUp/\n
+ Via Teufy @teufy_official
+URL:https://www.instagram.com/reel/DhTHaHrPVUp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Domani : Dîner Caribéen du Réveillon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:Tra 2 ore : Dîner Caribéen du Réveillon
+END:VALARM
+END:VEVENT
+END:VCALENDAR

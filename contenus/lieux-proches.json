@@ -13983,5 +13983,44 @@
    "nom": "",
    "m": 122
   }
+ },
+ "43.11707,5.94668": {
+  "le": "2026-12-24T07:20:21.605Z",
+  "parkings": [
+   {
+    "nom": "Parking La Rode Colibri",
+    "type": "underground",
+    "payant": true,
+    "m": 402
+   },
+   {
+    "nom": "Parking le Colibri",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 427
+   },
+   {
+    "nom": "Parking Mayol",
+    "type": "multi-storey",
+    "payant": true,
+    "m": 785
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Audéoud",
+    "type": "bus",
+    "m": 53,
+    "lignes": "6;36A"
+   },
+   {
+    "nom": "Chênes Verts",
+    "type": "bus",
+    "m": 182,
+    "lignes": "40"
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

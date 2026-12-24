@@ -7,6 +7,91 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram",
+      "name": "Dîner Caribéen du Réveillon",
+      "start": "2026-12-31T19:00:00.000Z",
+      "venue": "3261 avenue de la Résistance",
+      "city": "Toulon",
+      "address": "",
+      "url": "https://www.instagram.com/reel/DhTHaHrPVUp/",
+      "image": "",
+      "price": 69,
+      "tags": [],
+      "description": "Avant de rejoindre le dancefloor, profite d’un dîner aux saveurs caribéennes à 69 € sur réservation, avec une bouteille incluse. Le lieu, 3261 avenue de la Résistance à Toulon, accueille la soirée qui promet de se prolonger en musique après le repas. Idéal pour les 17‑30 ans qui veulent mêler bonne bouffe et fête du Nouvel An. Réserve vite, les places sont limitées.",
+      "public_cible": 0.8,
+      "confiance": 0.9,
+      "buzz": 0.6,
+      "buzz_raison": "Première soirée caribéenne du Nouvel An à Toulon, bonne visibilité locale.",
+      "accroche": "Un dîner caribéen suivi d’une soirée dansante pour finir 2026 en beauté.",
+      "instagram": [
+        "boka_officiel"
+      ]
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Nouvel An : Je Dis Techno + After",
+      "start": "2026-12-31T22:00:00.000Z",
+      "venue": "Kosma Live Club",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+      "price": 12.99,
+      "tags": [
+        "Techno",
+        "Hard Techno",
+        "Hard Bounce",
+        "Acid Techno",
+        "Neorave",
+        "techno",
+        "hard techno",
+        "hard bounce",
+        "acid",
+        "acid techno",
+        "neorave"
+      ],
+      "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system XXL promet des basses percutantes et une ambiance ultra‑hard. La line‑up familiale réunit Prost, Blakeys, Zep, Furious, Guizzblanc, Insolente et Joshy, tous prêts à faire vibrer la piste. L’entrée est limitée, alors prends vite ta place et prépare‑toi à danser jusqu’au petit matin, after inclus. Dress code libre, soirée réservée aux 17‑30 ans.",
+      "public_cible": 0.98,
+      "confiance": 0.96,
+      "buzz": 0.9,
+      "buzz_raison": "Le rendez-vous techno de référence pour les jeunes noctambules niçois.",
+      "accroche": "9 heures de rave non-stop et after inclus pour fêter 2027 à Nice.",
+      "instagram": [
+        "kosmaliveclub",
+        "prostcrastination",
+        "je_dis_techno_nice"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+          "prix": 12.99
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun",
+        "Instagram"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A"
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/fr/cities/cote-d-azur",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "instagram.com/garecroisette",
       "name": "La Mescla @ Gare Croisette",
       "start": "2026-12-26T19:00:00.000Z",
@@ -742,68 +827,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno",
       "lien_verifie": "https://shotgun.live/fr/events/format-boiler-360-nye-2027-hangar-and-hard-techno"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Nouvel An : Je Dis Techno + After",
-      "start": "2026-12-31T22:00:00.000Z",
-      "venue": "Kosma Live Club",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_1920,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-      "price": 12.99,
-      "tags": [
-        "Techno",
-        "Hard Techno",
-        "Hard Bounce",
-        "Acid Techno",
-        "Neorave",
-        "techno",
-        "hard techno",
-        "hard bounce",
-        "acid",
-        "acid techno",
-        "neorave"
-      ],
-      "description": "Le Kosma Club te donne rendez‑vous le 31 décembre 2026 à 23 h pour fêter le Nouvel An avec 12 heures de techno non‑stop jusqu’à 11 h du matin. Le sound system XXL promet des basses percutantes et une ambiance ultra‑hard. La line‑up familiale réunit Prost, Blakeys, Zep, Furious, Guizzblanc, Insolente et Joshy, tous prêts à faire vibrer la piste. L’entrée est limitée, alors prends vite ta place et prépare‑toi à danser jusqu’au petit matin, after inclus. Dress code libre, soirée réservée aux 17‑30 ans.",
-      "public_cible": 0.98,
-      "confiance": 0.96,
-      "buzz": 0.9,
-      "buzz_raison": "Le rendez-vous techno de référence pour les jeunes noctambules niçois.",
-      "accroche": "9 heures de rave non-stop et after inclus pour fêter 2027 à Nice.",
-      "instagram": [
-        "kosmaliveclub",
-        "prostcrastination",
-        "je_dis_techno_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-          "prix": 12.99
-        }
-      ],
-      "sources_sites": [
-        "Shotgun.live",
-        "Shotgun"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A"
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/cities/cote-d-azur",
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
-      ]
     },
     {
       "source": "web",
@@ -2761,61 +2784,6 @@
     {
       "source": "web",
       "source_site": "Shotgun",
-      "name": "Mad - Crazy Santa's Party",
-      "start": "2026-12-23T21:00:00.000Z",
-      "venue": "Le Barathym",
-      "city": "Toulon",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/mad-crazy-santas-party",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/IMG_6515_ldxa0o",
-      "price": 10,
-      "tags": [
-        "rap",
-        "shatta",
-        "latino",
-        "Rap",
-        "Shatta",
-        "Latin",
-        "urban",
-        "musiques urbaines",
-        "Latino",
-        "Hits Club"
-      ],
-      "description": "MAD souffle sa toute première bougie avec sa Crazy Santa's Party au Barathym a Toulon. Au programme, la fusion de deux concepts phares : La Roulette des Défis et One Kiss One Shot, déployés sur deux étages et trois bars. Aux platines, Estarosas, Yorha et Tito DJ enchaînent rap, shatta et sons latino. Un grand jeu concours permet même de gagner GTA VI sur PS5. Rendez-vous des 22h, entrée à 10 euros.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.8,
-      "buzz_raison": "Soirée festive de pré-réveillon organisée par le collectif Mad au Barathym.",
-      "accroche": "Célèbre Noël avant l'heure sur des gros sons shatta et latino en plein coeur de Toulon.",
-      "instagram": [
-        "mad_party",
-        "lebarathymtoulon",
-        "estarosas"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/events/mad-crazy-santa-s-party",
-          "prix": 8
-        }
-      ],
-      "sources_sites": [
-        "Shotgun",
-        "Shotgun Toulon",
-        "Shotgun.live"
-      ],
-      "images_autres": [
-        "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/42226548-5161-4DB6-899D-AF0D9704F28E_gbwbvy.png"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/events/mad-crazy-santas-party",
-      "lien_verifie": "https://shotgun.live/events/mad-crazy-santa-s-party"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
       "name": "Error 404 X Velvet By Mathias D. & Bloody",
       "start": "2026-12-26T22:30:00.000Z",
       "venue": "Inda House",
@@ -4161,48 +4129,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://shotgun.live/events/undrgrnd-winter-opening",
       "lien_verifie": "https://shotgun.live/events/undrgrnd-winter-opening"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Les Mercredis Twist à Podium - 23 Décembre",
-      "start": "2026-12-23T22:00:00.000Z",
-      "venue": "Podium Bistrot Disco",
-      "city": "Nice",
-      "address": "",
-      "url": "https://shotgun.live/fr/venues/podium-nice",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "disco",
-        "twist",
-        "variété française",
-        "clubbing",
-        "Disco",
-        "Variété Française",
-        "Club"
-      ],
-      "description": "Cap sur le Vieux-Nice pour le rendez-vous rétro du mercredi au Podium Bistrot Disco. Les DJs résidents t'embarquent dans un mix dynamique de classiques des années 60, de disco et d'hymnes festifs francophones. L'esprit guinguette moderne se transforme en vrai club dès 23h00 avec une entrée totalement gratuite. Un bon plan pour décompresser entre potes juste avant le réveillon.",
-      "public_cible": 0.85,
-      "confiance": 0.95,
-      "buzz": 0.5,
-      "buzz_raison": "Spot du Vieux-Nice très prisé des 18-25 ans pour sortir le mercredi.",
-      "accroche": "Ambiance rétro décomplexée et pépites vintage au cœur du Vieux-Nice.",
-      "instagram": [
-        "podium_nice"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/venues/podium-nice",
-          "prix": 0
-        }
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://shotgun.live/fr/venues/podium-nice",
-      "lien_verifie": "https://shotgun.live/fr/venues/podium-nice"
     },
     {
       "source": "web",
@@ -5652,44 +5578,6 @@
       "offres_verifiees": [
         "https://shotgun.live/events/nouvel-an-je-dis-techno-after"
       ]
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Naya Cannes Christmas Party",
-      "start": "2026-12-23T23:00:00.000Z",
-      "venue": "Naya Cannes – 15 Rue des Frères Pradignac, Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.instagram.com/reel/DhNs8nKojph/",
-      "image": "",
-      "price": 0,
-      "tags": [
-        "house",
-        "techno"
-      ],
-      "description": "Le Naya Cannes relance sa fameuse soirée de Noël le jeudi 24 décembre 2026. Après le succès d’il y a un an, les organisateurs promettent une ambiance encore plus forte avec des tables girls en promo et une vibe festive. Réserve ta place en DM, le dress code reste libre mais prépare-toi à danser jusqu’au bout de la nuit. L’entrée est à la carte, renseigne‑toi en DM pour les tarifs et les réservations.",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Soirée de Noël au Naya Cannes, jeudi 24 décembre, de minuit à 5h.",
-      "instagram": [
-        "cdr_cannes",
-        "nayaclubcannes"
-      ],
-      "buzz": 0.7,
-      "buzz_raison": "Soirée récurrente très attendue, promotion sur Instagram, date proche du week‑end de Noël, risque de sold‑out.",
-      "par_le_lieu": true,
-      "offres": [],
-      "sources_sites": [
-        "instagram.com",
-        "Instagram (cdr_cannes)"
-      ],
-      "styles_web": true,
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://www.instagram.com/reel/DhNs8nKojph/",
-      "lien_verifie": "https://www.instagram.com/reel/DhNs8nKojph/"
     },
     {
       "source": "web",
@@ -9173,29 +9061,6 @@
       "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
-      "name": "Fermeture de Downtown Nice",
-      "start": "2026-12-23T23:00:00.000Z",
-      "venue": "Downtown Nice, 25 Rue Benoit Bunico, Vieux Nice",
-      "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhQpuS7lJQJ/",
-      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958332317_18059835377815469_2614778141810404430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xVkHNH2iIAQQ7kNvwEvGjOv&_nc_oc=AdqkftSE82LWpPRVzhwpwOb8CdUqXVPFnJrCC0oHLDeG1xHbc-c8hTvht8sbsj9nOu8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=W0jlQbv74H6ebA3MtF2i8A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXsCQ9es0VZwUN0lXT7GodQsuBre78bK9KuUyrA8c0vPw&oe=6B307B64",
-      "price": null,
-      "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Le club ferme les 24/12, 25/12 et le 1/1, aucune soirée prévue.",
-      "instagram": [
-        "downtown.nice"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhQpuS7lJQJ/",
-      "lien_verifie": "https://www.instagram.com/p/DhQpuS7lJQJ/"
-    },
-    {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
       "name": "Soirée artistique – gis.l.art",
       "start": "2027-01-05T17:30:00.000Z",
       "venue": "Foam Pin Nice",
@@ -9351,5 +9216,5 @@
       "styles_web": true
     }
   ],
-  "maj_instagram": "2026-12-24T02:31:59.008Z"
+  "maj_instagram": "2026-12-24T07:17:49.086Z"
 }
