@@ -100,6 +100,14 @@ export function choixLibre({ now, historique = [], slots, jourDe }) {
   // 20/11/2026 : guides « où manger » retirés du choix libre (15 et 16/100, aucun partage).
   // 08/12/2026 (refonte) : « À réserver » retiré (161 à 261 comptes) ; le guide revient (650 à 1 143 comptes, partages et enregistrements).
   const toutes = ['petits-prix', 'guide'];
+  // 24/12/2026 (comité, question « libre-trois-bons-plans », avis simulés) : bon plan sorti la veille ou prévu = le post libre devient
+  // la liste datée des soirées (carrousel « weekend »), plus de repli sur un 3e « 10 € max ».
+  if (prises.has('bonplan')) return ['weekend'];
   const ok = toutes.filter((o) => !prises.has(o === 'guide' ? 'guide' : 'bonplan'));
   return ok.length ? ok : toutes;
+}
+/** Familles (bonplan, guide) publiées la veille ou le jour même : jamais reprises par un candidat du comité (24/12/2026). */
+export function famillesRecentes({ now, historique = [], jourDe }) {
+  const proches = new Set([jourDe(new Date(now.getTime() - 864e5)), jourDe(now)]);
+  return new Set(historique.filter((h) => proches.has(h.date) && !h.supprime).map(familleHist).filter(Boolean));
 }

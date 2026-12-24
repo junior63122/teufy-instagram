@@ -1716,7 +1716,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-23"
-   }
+   },
+   "applique_le": "2026-12-24",
+   "application": "Bon plan sorti la veille ou prévu : le post libre devient la liste datée des soirées (carrousel des incontournables, sans techno, « Nouvel An » en décembre) ; et les candidats du comité ne reprennent plus une famille publiée la veille (src/coherence.mjs choixLibre et famillesRecentes, src/run.mjs). Les conditions restent tenues par les verrous existants (affiche officielle, 10 jours sans répétition, cohérence du titre, pas d’emoji)."
   }
  ]
 }

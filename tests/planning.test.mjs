@@ -28,7 +28,7 @@ test('post libre : pas de guide le jour du reel guide', () => {
 });
 test('post libre : pas de bon plan la veille du bon plan', () => {
   const slots = (d) => (jourDe(d) === '2026-11-24' ? [{ type: 'bonplan', variante: 'petits-prix' }] : [{ type: 'libre' }]);
-  assert.deepEqual(choixLibre({ now: J('2026-11-23'), slots, jourDe }), ['guide']); // 08/12/2026 : « À réserver » retiré, le guide revient
+  assert.deepEqual(choixLibre({ now: J('2026-11-23'), slots, jourDe }), ['weekend']); // 24/12/2026 : décision du comité « libre-trois-bons-plans » (liste datée des soirées)
 });
 test('post libre : pas de guide le lendemain d\'un guide publié', () => {
   const slots = () => [];
@@ -36,7 +36,7 @@ test('post libre : pas de guide le lendemain d\'un guide publié', () => {
 });
 test('post libre : si tout est pris, il reste un choix', () => {
   const slots = () => [{ type: 'guide' }, { type: 'bonplan' }];
-  assert.equal(choixLibre({ now: J('2026-11-23'), slots, jourDe }).length, 2);
+  assert.deepEqual(choixLibre({ now: J('2026-11-23'), slots, jourDe }), ['weekend']); // 24/12/2026 : liste datée, jamais un 2e bon plan
 });
 
 import { serieEnEchec } from '../src/reactif.mjs';

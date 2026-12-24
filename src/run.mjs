@@ -25,7 +25,7 @@ import { igConfig, publishCarousel, publishSingle, publishReel, publishStory, pe
 const jourParisDe = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
 import { TENDANCES, analyserComptes } from './tendances.mjs';
 import { buildModel, chooser, selectBest, eventFeatures, collect, hash, loadData } from './learn.mjs';
-import { filtrerCoherentes, controlePost, choixLibre } from './coherence.mjs';
+import { filtrerCoherentes, controlePost, choixLibre, famillesRecentes } from './coherence.mjs';
 import { nomDiapo, titreFrais, titreApresRetrait } from './titres.mjs';
 import { BANQUE, BANQUE_VRAIES, LUMINEUSES, MISES_VRAIES, choisirMise, choisirPhoto, misesRecentes, photosRecentes, versVraies } from './photos.mjs';
 import { lirePlan, ecrirePlan, engouements, planifierSuite, extrasDu, nettoyer, jourSource, replanifier, sectionRapport, SERIES, serieEnEchec } from './reactif.mjs';
@@ -560,6 +560,9 @@ async function choisirParComite(j, id) {
   if (prevu) candidats.push({ id, dossier: id, pub: prevu, prevu: true });
   const deja = genresDuJour(MEDIA_DIR, jourParisDe(j.now), id);
   if (prevu?.type) deja.add(prevu.type);
+  // 24/12/2026 : « 10 € max » trois jours de suite (21-23/12) car le 1er candidat de secours est le bon plan : une famille publiée la veille
+  // ou aujourd'hui (bon plan, guide) n'est plus préparée comme candidat.
+  for (const f of famillesRecentes({ now: j.now, historique: hist, jourDe: (d) => slotOfDay(d).date })) deja.add(f);
   const autres = secoursPossibles(prevu ? { type: prevu.type, variante: prevu.variante } : j.slot, deja);
   COMITE_DIFFERE = true;
   try {
@@ -684,7 +687,7 @@ async function prepare(slot, now, id) {
   // Tekno, l'apprentissage choisit entre un guide (manger tard / afters) et un bon plan, et ramène plus souvent ce qui marche.
   // Cohérence (18/11/2026, directeur : planning « plus cohérent ») : jamais deux guides ou deux bons plans d'affilée — le
   // type publié la veille, ou prévu le jour même ou le lendemain (post ou reel guide), est écarté s'il reste un autre choix.
-  if (slot.type === 'libre') { const ok = optionsLibre(now); const o = ch.pick('post-libre', ok, (x) => x); slot = o === 'guide' ? { ...slot, type: 'guide' } : { ...slot, type: 'bonplan', variante: o }; }
+  if (slot.type === 'libre') { const ok = optionsLibre(now); const o = ch.pick('post-libre', ok, (x) => x); slot = o === 'guide' ? { ...slot, type: 'guide' } : o === 'weekend' ? { ...slot, type: 'incontournables', variante: 'commercial' } : { ...slot, type: 'bonplan', variante: o }; }
   if (cible === 'auto') ch.choix.creneau = String(Math.min(Math.max(NOW.getUTCHours(), +CRENEAUX[0]), +CRENEAUX.at(-1)));
   const villes = config.villes;
   const debugDir = path.join(ROOT, 'out', 'debug');

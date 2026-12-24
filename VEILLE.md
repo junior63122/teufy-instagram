@@ -4,6 +4,16 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 24/12/2026 : veille quotidienne
+
+- Technique : dernier relevé du robot le 23/12 à 12 h 21 (celui du jour, prévu à 5 h 17 UTC, est retardé par GitHub comme chaque jour, pas en échec). API Instagram v26 (v27 sortie, v26 reste valable), 0 faille npm (racine et studio), modèles Groq et Gemini configurés tous ouverts, actions GitHub à jour. Billetteries : Shotgun 429 et Eventbrite 405, inchangés (protections anti-robot, jamais contournées).
+- Nuit du 23 au 24/12 : contrôle terrain fini et mis en ligne (version 2.12.06), CI qualité verte sur f73d0ba2613. L'échec CI de 1 h 43 venait du test « casser le site » (puce de ville masquée la nuit), corrigé.
+- Relecture : deux fiches contredites retirées automatiquement, à juste titre (« NEW YEAR'S EVE 2026 – Twiga Monte Carlo » : la source renvoie à une soirée de Barcelone de 2025 ; « NEW YEAR FAST PASS HIGH CLUB »).
+- Soirées du 24 au 27/12 : 42 (Nice 16, Cannes 5, Antibes 3, La Garde 3, Monaco 2, Toulon 2…). Prix manquants surtout sur les soirées du 116 av. de Digne et les « After Christmas Party » : non publiés par les organisateurs, rien d'inventé.
+- Publications : rien de sorti depuis le post du 23/12 (vérifié hier soir). Aujourd'hui jeudi : créneau techno.
+- Comité (personnages simulés) : décision « libre-trois-bons-plans » appliquée. Bon plan sorti la veille : le post libre devient la liste datée des soirées. Cause réelle des trois « 10 € max » : le bon plan était le premier candidat de secours du comité. Les candidats ne reprennent plus une famille publiée la veille (`famillesRecentes`). Aucun point retenu en attente dans `site.json` ni `fonctionnement.json`.
+- Drive : aucune nouvelle vidéo, sauvegarde à jour (les 8 vidéos non copiées du 21/11 ne sont pas des vidéos de soirée : cuisine, déco, recettes).
+
 ## 23/12/2026 : veille quotidienne
 
 - Technique : relevé du robot du 22/12 à 12 h 44. API Instagram v26 (v27 disponible, repli v21 jusqu'au 21/01/2027), 0 faille npm, Node 22. Gemini : modèle configuré gemini-3.8-flash, sans date d'arrêt annoncée ; la liste des modèles se règle seule. Aucun passage de robot en échec depuis le contrôle du soir.
