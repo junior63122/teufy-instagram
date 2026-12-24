@@ -79,8 +79,10 @@ test('audit 21/12 : description d\'une actu jamais trop courte quand le chapô t
   assert.ok(d.length >= 25, `${d.length} caractères`);
   assert.ok(d.startsWith('DJ Kenzo'), 'le chapô reste en tête');
   assert.doesNotMatch(d, /Glitter Party$/, 'jamais le titre ajouté');
-  // Chapô déjà assez long : inchangé.
-  const long = 'Une soirée scintillante animée par DJ Kenzo vous attend dès 21 h.';
+  // Chapô déjà assez long (110 caractères et plus, Bing 24/12/2026) : inchangé.
+  const long = 'Une soirée scintillante animée par DJ Kenzo vous attend dès 21 h au pub du port, avec entrée libre toute la nuit.';
   assert.equal(descriptionActu({ chapo: long, paragraphes: ['Autre phrase.'] }), long);
+  // Chapô court : la phrase suivante est ajoutée si elle tient sous 160 caractères.
+  assert.equal(descriptionActu({ chapo: 'Une soirée scintillante dès 21 h.', paragraphes: ['Le pub organise une Glitter Party jeudi.', 'Entrée gratuite.'] }), 'Une soirée scintillante dès 21 h. Le pub organise une Glitter Party jeudi. Entrée gratuite.');
   assert.ok(descriptionActu({ chapo: 'x', paragraphes: ['y'.repeat(300)] }).length <= 160);
 });

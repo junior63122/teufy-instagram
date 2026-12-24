@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { genresList, isTechno, spectacleSansStyle, stylesSurFiche, sansStyleNonVerifie } from './genres.mjs';
 import { LANGUES, TXT, TRAD_FIXES } from './site-langues.mjs';
+import { completerDescription, longueurDesc, phrase, minuscule, DESC_MIN, DESC_MAX } from './descriptions.mjs';
 import { robotsTxt, AI_TXT, tdmrep, RESERVE_DROITS, piedDroits } from './anti-scraping.mjs';
 import { lireHoraires } from './horaires.mjs';
 import { plageIncoherente } from './horaires-osm.mjs';
@@ -1423,7 +1424,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
       url, affiche: e.affiche_non_specifique === true ? '' : affiche, dims: e.affiche_non_specifique === true ? null : dims, afficheNonSpecifique: e.affiche_non_specifique === true, afficheProgramme: e.affiche_programme === true, ...(e.reservation_payante === true ? { reservationPayante: true } : {}), sourceSite: String(e.source_site || '').replace(/\s+/g, ' ').trim().slice(0, 120), lienVerifie: /^https:\/\/[^\s"<>]+$/.test(e.lien_verifie || '') ? e.lien_verifie : '', sourceOfficielle: sourceOfficielle(e) /* panel tour 13, lot données : { nom, url } à afficher « Source : … » (lot site) */, sourcePage: /^https:\/\/[^\s"<>]+$/.test(e.source_page || '') ? e.source_page : '', siteLieu: siteOfficielLieu({ site: e.site_lieu }) /* panel tour 20, lot données : site officiel du lieu (bio de son compte confirmé) */ /* panel tour 20, lot données : page où les infos ont été lues quand le lien de la soirée était une page générale */, autres_dates: (Array.isArray(e.autres_dates) ? e.autres_dates : []).filter((d) => typeof d === 'string' && Date.parse(d) > Date.parse(e.start)).sort(), accroche: unSeulNomDeLieu(sansRacolage(propreTexte(e.accroche)), e.venue), description: unSeulNomDeLieu(propreTexte(e.description), e.venue), /* panel tour 18 : aussi « Ailleurs en France » (pas d'alcool mis en avant) */ fin: e.end && e.heure_inconnue !== true /* panel tour 18 : jamais « – 05h00 » sans heure de début */ && !isNaN(Date.parse(e.end)) ? new Date(e.end).toISOString() : '', heureInconnue: e.heure_inconnue === true, billetterieOrga: /^https:\/\/[^\s"<>]+$/.test(e.billetterie_organisateur?.url || '') ? { url: e.billetterie_organisateur.url, compte: String(e.billetterie_organisateur.compte || '').replace(/[^\w.]/g, '') } : pageDuLieu ? { url: pageDuLieu, compte: '' } : null, age_min: ageMinSoiree(e.age_min) ?? ageDuTexte(`${e.name || ''} ${e.description || ''} ${e.accroche || ''}`), /* lot données (src/qualite-soirees.mjs) : 18 si « interdite aux mineurs » / 18+ */
       .../* panel tour 11 : jamais le lieu en organisateur d'une annonce d'agrégateur ; tour 16 : l'organisateur écrit passe devant le compte du lieu */ creditSoiree(e, zone === 'cote' ? affiche : ''), artistes: Array.isArray(e.artistes) ? e.artistes.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()) : [], buzz: e.buzz ?? null, offres: offres.length >= 2 ? offres : [],
       // 09/12/2026 (lot données, panel tour 10) : disponibilité relevée sur la billetterie (jamais supposée), contact officiel du lieu.
-      disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', contactLieu: contactLieuPropre(e.contact_lieu),
+      disponibilite: ['en_vente', 'complet', 'bientot'].includes(e.disponibilite) ? e.disponibilite : '', venteDebut: venteDebutPropre(e.vente_debut) /* Search Console 24/12/2026 : début des ventes relevé sur la billetterie (validFrom), jamais deviné */, contactLieu: contactLieuPropre(e.contact_lieu),
       // Contrôle terrain du 19/12/2026 : condition du prix relue sur la source (F-08, « consommation obligatoire ») et page où un champ a
       // été relu à la main (F-10, prix de Stella Peel lu sur nice.fr, pas sur nouvelle-vague.com) : citée sur la fiche.
       // Décision du comité du 19/12/2026 (« prix-sur-place ») : prix sur place plus bas écrit par l'organisateur, montré seulement sur la fiche.
@@ -1856,6 +1857,8 @@ export function descriptionActu(a, tr = (x) => x) {
   const morceaux = [a?.chapo, ...(a?.paragraphes || [])].map((x) => String(x || '').trim()).filter(Boolean).map((v) => String(tr(v)).trim()).filter(Boolean);
   let d = '';
   for (const m of morceaux) { d = d ? `${d} ${m}` : m; if (d.length >= 50) break; }
+  // Bing (24/12/2026) : description encore sous 110 caractères = phrase suivante de l'actu ajoutée si elle tient sous 160.
+  for (const m of morceaux) { if (longueurDesc(d) >= DESC_MIN) break; if (d.includes(m)) continue; const n = `${d} ${m}`; if (longueurDesc(n) <= DESC_MAX) d = n; }
   if (d) return coupe(d);
   const titre = String(a?.titre || '').trim();
   return titre ? coupe(String(tr(titre)).trim()) : '';
@@ -2572,6 +2575,7 @@ function pageArtiste({ lang, t, tr, base, compte, T, chemin, maj, a, soirees }) 
 <section class="bloc-large reveal" id="dates"><h2>${tr('Prochaines <em>dates</em>')}</h2>${liste.length ? `<div class="grille">${liste.map((s) => carte(s, { t, base, lang })).join('')}</div>` : `<p class="vide">${esc(tr('Pas de date annoncée pour le moment.'))}</p>`}
 <p class="petit">${esc(tr(a.insta ? 'Photo, bio et abonnés : compte Instagram officiel de l\'artiste. Line-up relevé sur les pages officielles des soirées.' : 'Line-up relevé sur les pages officielles des soirées. Une erreur ? Écris-nous sur Instagram.'))}</p></section>`;
   return gabarit({ lang, t, titre: `${({ fr: `${a.nom} : prochaines dates et soirées sur la Côte d'Azur`, en: `${a.nom}: upcoming dates and parties on the French Riviera`, it: `${a.nom}: prossime date e serate in Costa Azzurra`, es: `${a.nom}: próximas fechas y fiestas en la Costa Azul`, zh: `${a.nom}：蓝色海岸近期演出与派对`, ar: `${a.nom}: المواعيد والحفلات القادمة في الكوت دازور` })[lang] || `${a.nom} : prochaines dates et soirées sur la Côte d'Azur`} · Teufy`, description: tr(`${a.nom}${a.styles?.length ? ` (${a.styles.slice(0, 3).join(', ')})` : ''} en soirée sur la Côte d'Azur et dans le Var : ${pl(liste.length, 'date')} à venir, lieux, horaires et billets.`), chemin, base, corps, compte, maj,
+    complements: [prochaine ? phrase('prochaine', lang, [minuscule(dateLongue(prochaine.debut, t), lang), prochaine.lieu, prochaine.ville && !sansAccent(prochaine.lieu || '').toLowerCase().includes(sansAccent(prochaine.ville).toLowerCase()) ? prochaine.ville : ''].filter(Boolean).join(', ')) : ''], // Bing (24/12/2026)
     ...(img ? { image: `${URL_SITE}${img}` } : {}),
     ld: [{ '@context': 'https://schema.org', '@type': a.type === 'groupe' ? 'MusicGroup' : 'Person', name: a.nom, url: `${URL_SITE}${pre(lang)}${chemin}`, ...(img ? { image: `${URL_SITE}${img}` } : {}), ...(a.insta || a.site ? { sameAs: [a.insta && `https://www.instagram.com/${a.insta}/`, a.site].filter(Boolean) } : {}), ...(a.styles?.length ? { genre: a.styles.map((x) => genresLangue(x, lang)) } : {}) }, fil(lang, [['Teufy', ''], [tr('Artistes'), 'artistes/'], [a.nom, chemin]])] });
 }
@@ -3044,20 +3048,57 @@ export function organisateurLieuLd(s, L = null) {
   const sien = liens.some((u) => (hs && nomDomaine(u) === hs) || (ig && new RegExp(`^https?://(?:www\\.)?instagram\\.com/${ig.replace(/[.]/g, '\\.')}(?:/|$)`, 'i').test(u)));
   return sien ? { organizer: { '@type': 'Organization', name: nom, ...(/^https:\/\//.test(site) ? { url: site } : ig ? { url: `https://www.instagram.com/${ig}/` } : {}) } } : {};
 }
+// Bing (24/12/2026) : compléments réels d'une description de soirée trop courte : organisateur nommé (jamais un pseudo ni le lieu
+// lui-même), puis les artistes du line-up relevé (3 au plus).
+export function complementsSoiree(s = {}, lang = 'fr') {
+  const orga = String(s.organisateur || '').trim(), lieu = sansAccent(String(s.lieu || '')).toLowerCase();
+  const artistes = [...new Set((s.artistes || []).map((a) => String(a?.nom || a || '').trim()).filter(Boolean))].slice(0, 3);
+  return [orga && !/^@/.test(orga) && sansAccent(orga).toLowerCase() !== lieu ? phrase('orga', lang, orga) : '', artistes.length ? phrase('avec', lang, artistes.join(', ')) : ''];
+}
+// Search Console (24/12/2026 : « offers manquant », « url manquant dans offers », « validFrom manquant ») : offres données à Google
+// seulement avec ce que la billetterie a publié. Prix connu : prix et devise ; sans prix mais avec un vrai lien de billetterie : l'offre
+// avec son seul lien (jamais un prix deviné). Lien de l'offre, sinon celui de la billetterie de la soirée. Disponibilité : celle relevée
+// sur la billetterie de la soirée, seulement pour l'offre de cette billetterie. Début des ventes (validFrom) : seulement s'il a été
+// relevé sur la billetterie (champ venteDebut).
+// Date de début des ventes relevée (ISO, entre 2020 et 2035), sinon ''.
+export const venteDebutPropre = (x) => { const v = String(x || '').trim(); if (!/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?$/.test(v)) return ''; const a = +v.slice(0, 4); return a >= 2020 && a <= 2035 && !isNaN(Date.parse(v)) ? v : ''; };
+export function offresLd(s = {}) {
+  const billet = lienBilletDe(s);
+  const liste = (s.offres || []).length ? s.offres : s.prix != null || billet ? [{ url: billet || s.url, prix: s.prix, disponibilite: s.disponibilite }] : [];
+  const offers = liste.map((o) => {
+    const url = o.url && lienBillet(o.url) ? o.url : billet; // panel tour 6 : jamais un lien Instagram comme billetterie
+    const dispo = o.disponibilite || (o.url && o.url === s.url ? s.disponibilite : '');
+    if (o.prix == null && !url) return null;
+    return { '@type': 'Offer', ...(o.prix != null ? { price: o.prix, priceCurrency: 'EUR' } : {}), ...(DISPO_OFFRE[dispo] ? { availability: DISPO_OFFRE[dispo] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */,
+      ...(url ? { url } : {}), ...(s.venteDebut && (!o.url || o.url === billet) ? { validFrom: s.venteDebut } : {}) };
+  }).filter(Boolean);
+  return offers.length ? { offers } : {};
+}
+// Search Console (24/12/2026 : « url manquant dans organizer ») : compte Instagram de l'organisateur, sinon sa propre billetterie
+// (relevée avec son compte), sinon, quand l'organisateur est le lieu lui-même, le site ou le compte du lieu. Rien d'autre.
+export function urlOrganisateur(s = {}, L = null) {
+  if (s.instagram) return { url: `https://www.instagram.com/${s.instagram}/` };
+  if (s.billetterieOrga?.compte && /^https:\/\//.test(s.billetterieOrga.url || '')) return { url: s.billetterieOrga.url };
+  const n = (x) => sansAccent(String(x || '')).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  if (L && s.organisateur && n(s.organisateur) && [L.nom, s.lieu].some((x) => n(x) === n(s.organisateur))) {
+    if (/^https:\/\//.test(L.site || '')) return { url: L.site };
+    if (/^[a-z0-9._]{2,30}$/i.test(L.instagram || '')) return { url: `https://www.instagram.com/${String(L.instagram).toLowerCase()}/` };
+  }
+  return {};
+}
 function jsonEvent(s, lang, L = null) {
-  const offres = s.offres.length ? s.offres : s.prix != null ? [{ url: s.url, prix: s.prix, ...(s.disponibilite ? { disponibilite: s.disponibilite } : {}) }] : [];
   const rue0 = s.adresse || (L?.adresse && !/^\s*$/.test(L.adresse) ? L.adresse : '') || adresseDuLieu(s);
   const rue = adresseSure(rue0) || ''; // panel tour 28 : jamais « à confirmer » dans les données Google
   return {
     '@context': 'https://schema.org', '@type': 'Event', name: titreFiche(s, lang).titre || s.nom /* panel tour 32 : même nom que le H1 */, startDate: s.heureInconnue ? s.jour : debutLd(s.debut) /* panel tour 14 : « minuit » (23h59 des billetteries) = 00:00 du lendemain */, eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', url: `${URL_SITE}${pre(lang)}soiree/${s.id}/`,
-    ...(s.accroche ? { description: s.accroche } : {}),
+    ...(s.accroche || s.description ? { description: couper(s.accroche || s.description, 300) } : {}), // Search Console (24/12/2026) : la description de la fiche quand il n'y a pas d'accroche
     location: { '@type': 'Place', name: s.lieu || s.ville, address: { '@type': 'PostalAddress', ...(rue ? { streetAddress: rue } : {}), addressLocality: s.ville, ...(s.zone === 'france' || estMonaco(s) ? {} : { addressRegion: s.zone === 'occitanie' ? 'Occitanie' : "Provence-Alpes-Côte d'Azur" }), addressCountry: estMonaco(s) ? 'MC' : 'FR' }, ...(s.approx === false ? { geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng } } : {}) },
     ...(s.affiche && !afficheEstProgramme(s) ? { image: [URL_SITE + s.affiche] } : imageLdDuLieu(s)), // panel tour 16 : jamais le programme du mois du lieu donné à Google ; tour 17 : sinon la vraie photo du lieu (la même que l'image de partage)
-    ...(offres.length ? { offers: offres.filter((o) => o.prix != null).map((o) => ({ '@type': 'Offer', price: o.prix, priceCurrency: 'EUR', ...(DISPO_OFFRE[o.disponibilite] ? { availability: DISPO_OFFRE[o.disponibilite] } : {}) /* panel tour 8 : seulement si la billetterie l'a donnée */, ...(o.url && lienBillet(o.url) ? { url: o.url } : {}) /* panel tour 6 : jamais un lien Instagram comme billetterie */ })) } : {}),
+    ...offresLd(s),
     // 08/12/2026 (panel tour 6) : organisateur nommé par son nom quand on le connaît, sinon par son compte sans « @ » (49
     // fiches sur 81 avaient « @pseudo » comme nom) ; adresse du lieu reprise de sa fiche Teufy quand la soirée n'en a pas.
-    ...(s.instagram || s.organisateur ? { organizer: { '@type': 'Organization', name: s.organisateur || s.instagram, ...(s.instagram ? { url: `https://www.instagram.com/${s.instagram}/` } : {}) } } : organisateurLieuLd(s, L)),
+    ...(s.instagram || s.organisateur ? { organizer: { '@type': 'Organization', name: s.organisateur || s.instagram, ...urlOrganisateur(s, L) } } : organisateurLieuLd(s, L)),
     // 08/12/2026 (panel tour 3) : heure de fin seulement quand la billetterie la donne (jamais devinée), artistes seulement
     // ceux de la soirée (line-up relevé, page artiste quand il y en a une).
     ...(finConnue(s) ? { endDate: s.fin } : {}),
@@ -3156,7 +3197,11 @@ let VERSION = '1'; // change quand le CSS ou le JS change (le navigateur recharg
 let GOOGLE = ''; let BING = ''; // codes de vérification Search Console et Bing Webmaster (config.site) // code de vérification Google Search Console (config.site.google_verification)
 // Titres et descriptions à la bonne longueur pour Google (titre ≤ 65 caractères, description ≤ 160), coupés sur un mot.
 // Descriptions : coupées à la fin d'une phrase entière quand c'est possible, sinon au dernier mot entier, sans « … » (08/12/2026).
-const couper = (x, n) => { x = String(x || '').replace(/\s+/g, ' ').trim(); if (x.length <= n) return x; const c = x.slice(0, n); const f = Math.max(c.lastIndexOf('. '), c.lastIndexOf('! '), c.lastIndexOf('? ')); return f > n * 0.5 ? c.slice(0, f + 1) : couperMot(x, n); };
+// Bing (24/12/2026, FRIGO 16 : description coupée sur « (ex. ») : une abréviation (« ex. », « p. ej. », « e.g. », « env. ») n'est pas une fin de phrase,
+// ni un point à l'intérieur d'une parenthèse encore ouverte.
+const ABREV_FIN = /(?:^|[\s(])(?:ex|p|ej|e\.g|i\.e|env|cf|av|apr|St|Ste|Dr|M|Mme|Mr|vs|n°|no|tel|tél)$/i;
+export const finDePhraseAvant = (c) => { let f = -1; for (const m of c.matchAll(/[.!?](?= )/g)) { const avant = c.slice(0, m.index); if (m[0] === '.' && ABREV_FIN.test(avant)) continue; if ((avant.match(/\(/g) || []).length > (avant.match(/\)/g) || []).length) continue; f = m.index; } return f; };
+export const couper = (x, n) => { x = String(x || '').replace(/\s+/g, ' ').trim(); if (x.length <= n) return x; const c = x.slice(0, n); const f = finDePhraseAvant(c); return f > n * 0.5 ? c.slice(0, f + 1) : couperMot(x, n); };
 // Soirée : « Nom · date · lieu · Teufy » ; si trop long, le lieu saute puis le nom est raccourci (la date reste : deux dates d'un même événement gardent des titres différents).
 // 08/12/2026 (panel, 400 titres coupés par « … » écrit en dur) : un titre n'est plus jamais coupé au milieu avec « … ».
 // Coupe propre (au dernier mot entier, sans points de suspension) seulement au-delà de 90 caractères.
@@ -3297,7 +3342,11 @@ export function mutualiserSvg(html, { min = 3 } = {}) {
   for (const [x, id] of ids) { const [, attrs, dedans] = x.match(/^<svg\b([^>]*)>([^]*)<\/svg>$/); const g = (attrs.match(DESSIN) || []).join(''); defs.push(`<symbol id="${id}">${g ? `<g${g}>${dedans}</g>` : dedans}</symbol>`); }
   return sortie.replace('<body>', `<body><svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">${defs.join('')}</svg>`);
 }
-function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], image: imageDemandee, image = imageDemandee || IMAGE_MARQUE, compte, maj = '', agendaIci = false, rubriqueNav = null, indexer = true }) {
+function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], image: imageDemandee, image = imageDemandee || IMAGE_MARQUE, compte, maj = '', agendaIci = false, rubriqueNav = null, indexer = true, complements = [], signatureRegion = true }) {
+  // Bing (24/12/2026, « meta descriptions too short ») : moins de 110 caractères = complétée par les infos réelles de la page (src/descriptions.mjs).
+  // Coupée d'abord à 160 (fin de phrase), puis complétée : une description longue coupée court est complétée elle aussi.
+  const descMeta = completerDescription(couper(description, 160), complements, lang, { region: signatureRegion });
+  description = completerDescription(description, complements, lang, { region: signatureRegion });
   if (!indexer) HORS_INDEX.add(chemin);
   const handle = compte.replace(/^@/, '');
   const P = pre(lang);
@@ -3312,7 +3361,7 @@ function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], i
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${teteStyle(base, chemin)}
 <title>${esc(titrePage(titre))}</title>
-<meta name="description" content="${esc(couper(description, 160))}">
+<meta name="description" content="${esc(couper(descMeta, 160))}">
 <link rel="canonical" href="${URL_SITE}${P}${chemin}">
 ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${URL_SITE}${pre(l)}${chemin}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${URL_SITE}${chemin}">
@@ -4365,6 +4414,7 @@ ${mini(style, esc(t.memeStyle))}
   // TM & Friends / Lariate Club) », « PONY PONY RUN RUN ») : Google, WhatsApp et les aperçus montrent le même nom que le H1 (titreFiche).
   const nomPropre = titreFiche(s, lang).titre || s.nom;
   return gabarit({ rubriqueNav, lang, t, titre: titreCourt([nomPropre, dateCourte(s.debut, t), s.lieu || s.ville]), description: `${nomPropre}, ${dateLongue(s.debut, t)}${s.heureInconnue ? '' : ` ${heure(s.debut, t)}`}, ${lieu}. ${s.accroche || ''} ${prixTexte(s.prix, t)}`.trim().slice(0, 300), chemin, base, corps, compte, maj,
+    complements: complementsSoiree(s, lang), // Bing (24/12/2026) : organisateur et line-up réels de la fiche quand la description est courte
     indexer: !horsZoneIndex(s), image: imagePartage(s), ld: [jsonEvent(s, lang, lieuDe(s, lieux)), fil(lang, [['Teufy', ''], s.zone === 'occitanie' ? ['Occitanie', 'occitanie/'] : s.zone === 'france' ? [t.franceNav, 'france/'] : [t.agenda, '#agenda'], [nomPropre, chemin]].filter(Boolean))] }); // terrain 16/12 : même fil que la page (étape Agenda)
 }
 
@@ -4984,8 +5034,12 @@ function pageLieu({ lang, t, tr, base, compte, T, chemin, maj, l, soirees, lieux
     ...geoLd(l) /* panel tour 28 (concurrents : geo 0/154 alors que les coordonnées sont dans la page) */,
     ...(H && !H.saison ? { openingHoursSpecification: H.plages.map((p) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: p.j.map((j) => JOURS_SCHEMA[j - 1]), opens: p.de, closes: p.a })) } : {}),
     sameAs: [l.instagram && `https://www.instagram.com/${l.instagram}/`, l.site].filter(Boolean),
-    ...(soirees.length ? { event: soirees.slice(0, 10).map((x) => ({ '@type': 'Event', name: x.nom, startDate: x.debut, url: `${URL_SITE}${pre(lang)}soiree/${x.id}/`, eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: l.nom, address: { '@type': 'PostalAddress', ...(l.adresse ? { streetAddress: l.adresse } : {}), addressLocality: l.ville, addressCountry: estMonaco(l) ? 'MC' : 'FR' } } })) } : {}) };
-  return gabarit({ lang, t, titre: titreCourt([l.nom, `${tr(type)} ${PREP_A[lang] || 'à'} ${l.ville}`, tr('horaires et soirées')]), description: `${l.nom}${l.ville ? `, ${tr(type).toLowerCase()} ${PREP_A[lang] || 'à'} ${l.ville}` : ''} : ${tr('ouvert ce soir ?')} ${[(d.horaires || '').replace(/\b23h5[5-9]\b/g, 'minuit'), d.dress_code, d.entree].filter(Boolean).join(' · ') || tr('horaires, prochaines soirées et accès')}. ${soirees.length ? `${pl(soirees.length, 'soirée')} ${tr('à venir')}.` : ''}`.slice(0, 300), chemin, base, corps, compte, maj, rubriqueNav: 'clubs-bars/',
+    // Search Console (24/12/2026 : performer, offers, image, organizer, description manquants sur les Event des pages de lieu) : même
+    // Event complet que la fiche de la soirée (jsonEvent : chaque champ seulement quand la donnée réelle existe).
+    ...(soirees.length ? { event: soirees.slice(0, 10).map((x) => { const { '@context': _c, ...ev } = jsonEvent(x, lang, l); return ev; }) } : {}) };
+  return gabarit({ lang, t, titre: titreCourt([l.nom, `${tr(type)} ${PREP_A[lang] || 'à'} ${l.ville}`, tr('horaires et soirées')]), description: `${l.nom}${l.ville ? `, ${tr(type).toLowerCase()} ${PREP_A[lang] || 'à'} ${l.ville}` : ''} : ${tr('ouvert ce soir ?')} ${[d.horaires && horairesLangue(d.horaires.replace(/\b23h5[5-9]\b/g, 'minuit'), lang), d.dress_code && tr(d.dress_code), d.entree && tr(d.entree)].filter(Boolean).join(' · ') || tr('horaires, prochaines soirées et accès')}.`.slice(0, 300),
+    // Bing (24/12/2026) : nombre de soirées (dans la langue de la page, avant : « 3 soirées à venir » en français partout), présentation et adresse du lieu.
+    complements: [soirees.length ? t.villeN(soirees.length) : '', desc, l.adresse ? phrase('adresse', lang, l.adresse) : ''], chemin, base, corps, compte, maj, rubriqueNav: 'clubs-bars/',
     ld: [...ldOrganisation(T, compte, t, lang), ld, fil(lang, [['Teufy', ''], [t.lieuxNav, 'clubs-bars/'], [l.nom, chemin]])] });
 }
 
@@ -5524,7 +5578,7 @@ function pageOccitanie({ lang, t, tr, base, compte, T, chemin, maj, soirees, cle
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: soirees.filter((x) => x.affiche).map((x) => x.affiche), alt: titre, k: 5, etiquette: 'Occitanie', h1: cleVille ? tr(`Les soirées à <em>${nomVille}</em>`) : tr('Toutes les soirées d\'<em>Occitanie</em>'), p: esc(cleVille ? tr(`Les soirées à venir à ${nomVille}, avec le lien de leur billetterie.`) : tr("Teufy, c'est d'abord la Côte d'Azur. Pour quand tu bouges : Montpellier, Toulouse, Nîmes, Perpignan, Sète, Béziers… les soirées d'Occitanie au même endroit, avec le lien de leur billetterie.")) })}
 <section class="bloc-large reveal"><p class="liens-styles">${cleVille ? `<a class="puce" href="${base}${pre(lang)}occitanie/">${esc(tr('Toute l\'Occitanie'))}</a>` : ''}${puces}<a class="puce" href="${base}${pre(lang)}#agenda">${esc(tr("Côte d'Azur et Var"))}${nbPuce(NB_VILLES.cote)}</a></p>
 ${soirees.length ? [...parJour].map(([j, l]) => `<h2 class="jour-titre">${esc(jourTitre(j))} <small>${l.length}</small></h2><div class="grille">${l.map((s) => carte(s, { t, base, lang })).join('')}</div>`).join('\n') : `<p class="vide">${esc(tr('Les soirées d\'Occitanie arrivent : la recherche tourne chaque jour.'))}</p>`}</section>`;
-  return gabarit({ lang, t, titre: `${titre} · Teufy`, description: couper(cleVille ? trv(tr, soirees.length === 1 ? `Toutes les soirées à ${nomVille} : 1 soirée à venir avec date, lieu, prix et billetterie.` : `Toutes les soirées à ${nomVille} : {n} soirées à venir avec date, lieu, prix et billetterie.`, { n: soirees.length }) : trv(tr, soirees.length === 1 ? "Toutes les soirées d'Occitanie : 1 soirée à venir à Montpellier, Toulouse, Nîmes, Perpignan, Sète, Béziers et dans toute la région." : "Toutes les soirées d'Occitanie : {n} soirées à venir à Montpellier, Toulouse, Nîmes, Perpignan, Sète, Béziers et dans toute la région.", { n: soirees.length }), 160), chemin, base, corps, compte, maj, indexer: villeOccitanieIndexee(cleVille, soirees.length), image: soirees.find((x) => x.affiche)?.affiche, ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang)] });
+  return gabarit({ lang, t, signatureRegion: false /* Occitanie : pas la phrase « Côte d'Azur et Var » */, titre: `${titre} · Teufy`, description: couper(cleVille ? trv(tr, soirees.length === 1 ? `Toutes les soirées à ${nomVille} : 1 soirée à venir avec date, lieu, prix et billetterie.` : `Toutes les soirées à ${nomVille} : {n} soirées à venir avec date, lieu, prix et billetterie.`, { n: soirees.length }) : trv(tr, soirees.length === 1 ? "Toutes les soirées d'Occitanie : 1 soirée à venir à Montpellier, Toulouse, Nîmes, Perpignan, Sète, Béziers et dans toute la région." : "Toutes les soirées d'Occitanie : {n} soirées à venir à Montpellier, Toulouse, Nîmes, Perpignan, Sète, Béziers et dans toute la région.", { n: soirees.length }), 160), chemin, base, corps, compte, maj, indexer: villeOccitanieIndexee(cleVille, soirees.length), image: soirees.find((x) => x.affiche)?.affiche, ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang)] });
 }
 
 // Grandes villes de France : rubrique séparée de l'agenda de la Côte d'Azur et du Var.
@@ -5535,7 +5589,7 @@ function pageFrance({ lang, t, tr, base, compte, T, chemin, maj, soirees, cleVil
   const corps = `${heroCourt({ partage: t.partager, base, photo: null, images: soirees.filter((x) => x.affiche).map((x) => x.affiche), alt: titre, k: 4, etiquette: tr('Ailleurs en France'), h1: cleVille ? tr(`Les soirées à <em>${nomVille}</em>`) : tr('Les soirées des <em>grandes villes</em> de France'), p: esc(tr("Teufy, c'est d'abord la Côte d'Azur et le Var. Ici, les soirées les plus attendues des grandes villes étudiantes, pour quand tu bouges.")) })}
 <section class="bloc-large reveal"><p class="liens-styles">${cleVille ? `<a class="puce" href="${base}${pre(lang)}france/">${esc(tr('Toutes les villes'))}</a>` : ''}${VILLES_FRANCE.filter((v) => villes.includes(slug(v))).map((v) => `<a class="puce${slug(v) === cleVille ? ' actif' : ''}" href="${base}${pre(lang)}france/${slug(v)}/">${esc(v)}${nbPuce(NB_VILLES.france[slug(v)])}</a>`).join('')}<a class="puce" href="${base}${pre(lang)}#agenda">${esc(tr("Côte d'Azur et Var"))}${nbPuce(NB_VILLES.cote)}</a></p>
 ${soirees.length ? `<h2>${tr('Les plus <em>attendues</em>')}</h2><div class="grille">${soirees.map((s) => carte(s, { t, base, lang })).join('')}</div>` : `<p class="vide">${esc(tr('Les soirées des grandes villes arrivent : la recherche tourne tous les deux jours.'))}</p>`}</section>`;
-  return gabarit({ lang, t, titre: `${titre} · Teufy`, description: cleVille ? trv(tr, soirees.length === 1 ? `Les soirées les plus attendues à ${nomVille} : 1 soirée à venir, avec date, lieu, prix et lien de billetterie, choisies par Teufy.` : `Les soirées les plus attendues à ${nomVille} : {n} soirées à venir, avec date, lieu, prix et lien de billetterie, choisies par Teufy.`, { n: soirees.length }) : tr("Les soirées les plus attendues à Paris, Lyon, Marseille, Toulouse, Bordeaux, Lille, Nantes, Montpellier, Strasbourg, Rennes, Grenoble et Aix-en-Provence."), chemin, base, corps, compte, maj, indexer: !cleVille, image: soirees.find((x) => x.affiche)?.affiche, ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang)] });
+  return gabarit({ lang, t, signatureRegion: false /* reste de la France */, titre: `${titre} · Teufy`, description: cleVille ? trv(tr, soirees.length === 1 ? `Les soirées les plus attendues à ${nomVille} : 1 soirée à venir, avec date, lieu, prix et lien de billetterie, choisies par Teufy.` : `Les soirées les plus attendues à ${nomVille} : {n} soirées à venir, avec date, lieu, prix et lien de billetterie, choisies par Teufy.`, { n: soirees.length }) : tr("Les soirées les plus attendues à Paris, Lyon, Marseille, Toulouse, Bordeaux, Lille, Nantes, Montpellier, Strasbourg, Rennes, Grenoble et Aix-en-Provence."), chemin, base, corps, compte, maj, indexer: !cleVille, image: soirees.find((x) => x.affiche)?.affiche, ld: [...ldOrganisation(T, compte, t, lang), ...jsonld(soirees, lang)] });
 }
 
 // Pages « pros » : partenaires, ambassadeurs, BDE (texte français traduit par l'IA).

@@ -137,5 +137,6 @@ test('panel24 7 : /clubs-bars/ : un lieu sans photo validée ni logo a une carte
 });
 
 test('panel24 8 : données Google : offers.availability seulement quand la billetterie la donne', () => {
-  assert.match(site, /\.\.\.\(DISPO_OFFRE\[o\.disponibilite\] \? \{ availability: DISPO_OFFRE\[o\.disponibilite\] \} : \{\}\)/);
+  // 24/12/2026 (Search Console) : logique déplacée dans offresLd ; comportement vérifié dans tests/search-console-2412.test.mjs.
+  assert.match(site, /\.\.\.\(DISPO_OFFRE\[dispo\] \? \{ availability: DISPO_OFFRE\[dispo\] \} : \{\}\)/);
 });

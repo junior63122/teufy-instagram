@@ -148,7 +148,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : statistiques du $(date -u +%F)"
           git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
-          sleep 90; node outils/indexnow.mjs || true # pages signalées aux moteurs (Bing → ChatGPT) une fois le site publié
+          sleep 90; node outils/indexnow.mjs || true # pages CHANGÉES signalées aux moteurs (Bing → ChatGPT) une fois le site publié, en lots de 100 (Bing, 24/12/2026 : pas de gros lot)
+          git add -- contenus/indexnow-etat.json 2>/dev/null || true # empreintes des pages envoyées : sans elles, le passage suivant ne saurait pas ce qui a changé
+          git diff --cached --quiet && exit 0
+          git commit -m "Teufy : état IndexNow [skip ci]"
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
 
       - name: Planning réactif (engouement → suite dès le lendemain)
         # Sans IA : chiffres frais des publications de moins de 48 h, au plus toutes les 2 h (src/reactif.mjs).

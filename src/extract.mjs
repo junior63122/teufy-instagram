@@ -108,7 +108,8 @@ function toEvent(o, { source, baseUrl }) {
     o.likesCount ?? o.likes_count ?? o.favouritesCount ?? o.favourites_count ?? o.followersCount ?? o.ticketsSold ?? o.tickets_sold ?? o.savesCount);
 
   const disponibilite = disponibiliteOf(o);
-  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite, ...(disponibilite ? { disponibilite } : {}), ...(organisateur ? { organisateur } : {}), ...(artistes.length ? { artistes } : {}) };
+  const vente_debut = venteDebutOf(o);
+  return { source, name: clean(name), start, end, venue: clean(venue), city: clean(city), address: clean(address), url, image: bigImage(image), price, tags, description, popularite, ...(disponibilite ? { disponibilite } : {}), ...(vente_debut ? { vente_debut } : {}), ...(organisateur ? { organisateur } : {}), ...(artistes.length ? { artistes } : {}) };
 }
 
 /** Texte coupé à `max` caractères sur une fin de phrase (sinon sur un espace, avec « … ») : jamais en plein mot. */
@@ -170,6 +171,12 @@ export function disponibiliteOf(o) {
   if (d.some((x) => /^(instock|limitedavailability|onlineonly|instoreonly)$/.test(x))) return 'en_vente';
   if (d.some((x) => /^(preorder|presale)$/.test(x))) return 'bientot';
   return d.every((x) => x === 'soldout') ? 'complet' : '';
+}
+// Search Console (24/12/2026, « validFrom manquant dans offers ») : début des ventes publié par la billetterie (offers.validFrom,
+// le plus tôt des offres d'entrée), jamais supposé.
+export function venteDebutOf(o) {
+  const d = offresLd(o).filter(offreEntree).map((x) => String(x.validFrom || '').trim()).filter((v) => /^\d{4}-\d{2}-\d{2}/.test(v) && !isNaN(Date.parse(v)));
+  return d.length ? d.sort((a, b) => Date.parse(a) - Date.parse(b))[0] : '';
 }
 // Contrôle terrain du 24/12/2026 (F-04, Xmas After Christmas sur Bizouk : seule offre « Repas » à 20,99 €) : une offre de repas,
 // de parking ou de vestiaire n'est pas une entrée ; si la page ne vend que cela, le prix d'entrée reste inconnu.
