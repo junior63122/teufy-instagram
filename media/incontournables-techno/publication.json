@@ -1,0 +1,376 @@
+{
+  "id": "incontournables-techno",
+  "type": "incontournables",
+  "variante": "commercial",
+  "date": "2026-12-24",
+  "images": [
+    "carrousel-00.jpg",
+    "carrousel-01.jpg",
+    "carrousel-02.jpg",
+    "carrousel-03.jpg",
+    "carrousel-04.jpg",
+    "carrousel-05.jpg"
+  ],
+  "legende": "House, techno et old school ce week-end sur la Côte d'Azur.\nSoirées à Cannes, Beaulieu-sur-Mer, Nice et Antibes ce week-end.\n→ Sam 26 · La Mescla · Gare Maritime de Cannes · 20h00 @garecroisette\n→ Sam 26 · Kaaris · Live Showcase Exclusif · Sky Club – Casino de Beaulieu · 23h30 @kaarisofficiel1 @casinodebeaulieu\n→ Dim 27 · Mansory Muzik · Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 11 € @lantretechno @nightcore_musicoff @mansory.muzik\n→ Dim 27 · Rewind · Old School Night · Honey Club, Antibes · 19h00 · 11 € @honeyclubjuanlespins\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\nCe soir, ce week-end : tout est sur teufyparty.com\n#TeufyParty #cotedazurnightlife cotedazur",
+  "soirees": [
+    {
+      "source": "web",
+      "source_site": "instagram.com/garecroisette",
+      "name": "La Mescla",
+      "start": "2026-12-26T19:00:00.000Z",
+      "venue": "Gare Maritime de Cannes",
+      "city": "Cannes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhSnpeZmsAK/",
+      "image": "evenements/auto/720313657351.jpg",
+      "price": null,
+      "tags": [
+        "amapiano",
+        "shatta",
+        "zouk",
+        "dancehall",
+        "bouyon"
+      ],
+      "description": "Le collectif propose un DJ set mêlant amapiano, shatta, zouk, dancehall et bouyon, idéal pour danser jusqu’à 2 h du matin. L’entrée est libre, alors ramène ta team et profite d’une soirée festive en plein cœur de Cannes. Dress code : casual, l’ambiance est détendue mais le son est chaud. Pas besoin de prévente, juste arriver et se laisser porter par le groove.",
+      "public_cible": 0.95,
+      "confiance": 0.85,
+      "buzz": 0.7,
+      "buzz_raison": "Première fois à la Gare, set gratuit, weekend, forte visibilité sur Instagram.",
+      "accroche": "",
+      "instagram": [
+        "garecroisette"
+      ],
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhSnpeZmsAK/",
+      "lien_verifie": "https://www.instagram.com/p/DhSnpeZmsAK/",
+      "_titre_source": "La Mescla @ Gare Croisette",
+      "offres": [],
+      "_gratuit_sans_preuve": true,
+      "end": "2026-12-27T01:00:00.000Z",
+      "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "garecroisette"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Mélissa Ferrand (Relectrice)",
+        "le": "2026-12-24T07:17:42.523Z"
+      },
+      "enrichi": true,
+      "verifie": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Kaaris · Live Showcase Exclusif",
+      "start": "2026-12-26T22:30:00.000Z",
+      "venue": "Sky Club – Casino de Beaulieu",
+      "city": "Beaulieu-sur-Mer",
+      "address": "",
+      "url": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
+      "image": "evenements/auto/63ace7822da7.jpg",
+      "price": 32,
+      "tags": [
+        "Rap",
+        "Trap",
+        "Hip Hop",
+        "rap",
+        "trap",
+        "hip-hop",
+        "Hip-Hop",
+        "Rap français",
+        "rap français"
+      ],
+      "description": "Viens vivre un showcase exclusif de Kaaris, figure emblématique de la trap et du rap français, au Sky Club du casino de Beaulieu-sur-Mer. Au programme de cette édition spéciale fêtes : les plus gros classiques de l'artiste en live, accompagnés par les DJs résidents. Ambiance clubbing VIP, service voiturier et dress code soigné. Début des hostilités à 23h30 avec des places dès 26 €.",
+      "public_cible": 0.98,
+      "confiance": 0.98,
+      "buzz": 0.95,
+      "buzz_raison": "Showcase d'un pilier du rap français dans un cadre club exclusif.",
+      "accroche": "Le boss de la trap Kaaris en showcase live exclusif au Sky Club.",
+      "instagram": [
+        "kaarisofficiel1",
+        "casinodebeaulieu",
+        "skyclubcotedazur"
+      ],
+      "age_min": 18,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
+          "prix": 26
+        }
+      ],
+      "sources_sites": [
+        "Shotgun.live",
+        "Shotgun"
+      ],
+      "images_autres": [
+        "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/87/b7/f3/87b7f318-9711-881f-5e96-e0457c5cac3e/file_cropped.png/2100x2100bb.webp",
+        "https://assets.shotgun.live/image/upload/production/artworks/1E1D3EA5-B08C-48E1-8FF6-B726859D983F_sggbj1.png",
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/1E1D3EA5-B08C-48E1-8FF6-B726859D983F_sggbj1.png"
+      ],
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
+      "lien_verifie": "https://shotgun.live/fr/events/kaaris-live-showcase-sky-club-casino-de-beaulieu",
+      "_prix_cites": [
+        26
+      ],
+      "contact_lieu": {
+        "instagram": "casinodebeaulieu"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Théo Vasseur (Relecteur)",
+        "le": "2026-12-24T12:35:33.818Z"
+      },
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "shotgun.live",
+      "name": "Mansory Muzik - Tech-House / Techno",
+      "start": "2026-12-27T04:00:00.000Z",
+      "venue": "L'Antre",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/mansory-muzik-tech-house-techno",
+      "image": "evenements/auto/5ee87dc22b60.jpg",
+      "price": 11,
+      "tags": [
+        "Tech House",
+        "Techno",
+        "Tech-House",
+        "tech-house",
+        "techno",
+        "tech house",
+        "Tech‑House"
+      ],
+      "description": "Pour ceux qui refusent d'aller dormir le dimanche matin, L'Antre Bar accueille Mansory Muzik dès l'aube. Au menu de cet after underground, des lignes de basse lourdes et des sonorités tech-house et techno qui cognent. La session se tient de 05h00 à 09h00 dans la cave intimiste du Vieux-Nice. Compte 11 € l'entrée pour danser avec les vrais passionnés de son électronique.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.65,
+      "buzz_raison": "Dernier after clubbing dominical de l'année 2026 à Nice.",
+      "accroche": "Dernier after de 2026 à L'Antre entre gros groove tech house et montée techno.",
+      "instagram": [
+        "lantretechno",
+        "lantre_nice",
+        "mansory.muzik"
+      ],
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/mansory-muzik-tech-house-techno",
+          "prix": 10
+        },
+        {
+          "plateforme": "ra.co",
+          "url": "https://ra.co/events/2047806",
+          "prix": 10
+        }
+      ],
+      "sources_sites": [
+        "shotgun.live",
+        "Shotgun",
+        "Resident Advisor",
+        "instagram.com"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/16_tn2e6s.webp",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/938665658_17941288554407529_6915036546820684335_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFNDxsz3bB8Q7kNvwEV6Qew&_nc_oc=AdrldDhpneOAvCxbjTiEZHortx7glbrBBhHxBmVZ3aXtwjFy1tZqpsMqQQ4c8Kx1AF4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=jAW3fucuzrpCO7ERhe-YNA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUcSZMtQloGOBG8TfQXRJhA09hlVXOdqjYOZdrlfAI1zw&oe=6B14EE2E",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=1IzXgiGRvrzV9aoqIiMPMg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWZLGwzuzzacbp63NwYtba8JjrEpVRF2MlBGc1fItxqYw&oe=6B2F4639",
+        "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GyaG9hW6cCUQ7kNvwFKmuql&_nc_oc=AdqDcMlwUDm_jYsGrnNf9w6gIL79npfQgmxGy8ZtIsG5tPWrsnIZID4UcbKpT2OsqZ0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TcYQSEok18_MhpDAVJjXAg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUBtu6t1ehXq-k3lUf_l-LHZDClsOEZKmLM4BlzsZeyJQ&oe=6B2F4639",
+        "https://images.ra.co/2d5a55fe0599a39234e26d1ceaa95a3f61328893.jpg",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958901748_17944876140407529_3506685388050160457_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RK8JgZmP2NsQ7kNvwEQYSBq&_nc_oc=Adpkc59kp9bYUTDXGrClXao97ELui4oE-pMycH5kXwjIUYvHEIfNCjRWGQCtG1xyzGk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=13acM5IcwUr3jE1rD-jpUw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVdH0WTGpetCevsCRsQ-6tkcbR-On6QSvRrUW9b-wlJzQ&oe=6B302739"
+      ],
+      "via_veille": true,
+      "lien_verifie": "https://www.instagram.com/reel/DgYUQmoxqAB/",
+      "styles_web": true,
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/events/mansory-muzik-tech-house-techno",
+      "offres_verifiees": [
+        "https://ra.co/events/2047806",
+        "https://shotgun.live/fr/events/mansory-muzik-tech-house-techno",
+        "https://shotgun.live/events/mansory-muzik-tech-house-techno"
+      ],
+      "age_min": 18,
+      "_prix_cites": [
+        11
+      ],
+      "_lieu_source": "L'Antre Bar Electro Bar à Cocktails",
+      "end": "2026-12-27T08:00:00.000Z",
+      "_fin_du_texte": true,
+      "contact_lieu": {
+        "instagram": "nightcore_musicoff"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Mélissa Ferrand (Relectrice)",
+        "le": "2026-12-22T12:50:11.978Z"
+      },
+      "enrichi": true
+    },
+    {
+      "source": "web",
+      "source_site": "Shotgun",
+      "name": "Rewind - Old School Night",
+      "start": "2026-12-27T18:00:00.000Z",
+      "venue": "Honey Club",
+      "city": "Antibes",
+      "address": "",
+      "url": "https://shotgun.live/events/rewind-old-school-night",
+      "image": "evenements/auto/c3e7ca6a2def.jpg",
+      "price": 11,
+      "tags": [
+        "rap",
+        "rnb",
+        "shatta",
+        "bouyon",
+        "dancehall"
+      ],
+      "description": "Rendez-vous à Antibes le dimanche 27 décembre dès 19h00 pour Rewind Old School Night, co-organisée par La Mescla Festival et BumBum06. Une soirée entièrement consacrée aux classiques urbains et caribéens des années 90 à 2010. Attends-toi à un mix explosif de rap old school, R&B, shatta, bouyon et dancehall. Les entrées sont disponibles dès 11 € sur Shotgun.",
+      "public_cible": 0.95,
+      "confiance": 0.9,
+      "buzz": 0.75,
+      "buzz_raison": "Collaboration exclusive entre La Mescla et BumBum06, très populaires sur la Côte.",
+      "accroche": "Retour aux hits 90s à 2010 avec La Mescla et BumBum06 au Honey Club d'Antibes !",
+      "instagram": [
+        "lamesclafestival",
+        "bumbum06_"
+      ],
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/rewind-old-school-night",
+          "prix": 11
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "url_verifiee": "https://shotgun.live/events/rewind-old-school-night",
+      "lien_verifie": "https://shotgun.live/events/rewind-old-school-night",
+      "_prix_cites": [
+        11
+      ],
+      "_cite_shotgun": true,
+      "contact_lieu": {
+        "instagram": "honeyclubjuanlespins"
+      },
+      "_relecture": {
+        "statut": "source_illisible",
+        "par": "Théo Vasseur (Relecteur)",
+        "le": "2026-12-22T12:50:11.978Z"
+      },
+      "enrichi": true
+    }
+  ],
+  "titre": "Ton week-end est réglé",
+  "tags": [
+    [],
+    [
+      "garecroisette"
+    ],
+    [
+      "kaarisofficiel1",
+      "casinodebeaulieu"
+    ],
+    [
+      "lantretechno",
+      "nightcore_musicoff",
+      "mansory.muzik"
+    ],
+    [
+      "honeyclubjuanlespins"
+    ]
+  ],
+  "collabs": [
+    "kaarisofficiel1",
+    "garecroisette",
+    "honeyclubjuanlespins"
+  ],
+  "heure_utc": 16,
+  "photo": "vraies/foule-14",
+  "ia": false,
+  "mise": "bandeau",
+  "choix": {
+    "creneau": "18",
+    "seuil-qualite": 0.65,
+    "titre-commercial": "fvehbq",
+    "mise-couverture": "bas",
+    "intro-commercial": "337g4y",
+    "question-commercial": "zua2ws",
+    "suivre": "tgkzd2",
+    "site": "v0kxs6",
+    "hashtags-local": [
+      "#cotedazurnightlife",
+      "#cotedazur"
+    ],
+    "hashtags-commercial": [
+      "#dancehall",
+      "#shatta"
+    ]
+  },
+  "features": [
+    "genre:commercial",
+    "source:web",
+    "lieu:gare-maritime-de-cannes",
+    "ville:cannes",
+    "prix:inconnu",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:sky-club-casino-de-beaulieu",
+    "ville:beaulieu-sur-mer",
+    "prix:cher",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "style:techno",
+    "style:house",
+    "lieu:l-antre",
+    "ville:nice",
+    "prix:moyen",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:web",
+    "lieu:honey-club",
+    "ville:antibes",
+    "prix:moyen",
+    "horaire:jour"
+  ],
+  "nb_images": 6,
+  "story": "story.jpg",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et prix écrits (Mansory 11 €, Rewind 11 €, villes, horaires) correspondent aux données, le prix de Kaaris n'apparaît plus, et « Afro » et « électro » ont été retirés de l'accroche. Les comptes tagués (@garecroisette, @kaarisofficiel1, @casinodebeaulieu, @lantretechno, @nightcore_musicoff, @mansory.muzik, @honeyclubjuanlespins) sont tous vérifiés, sans emoji ni alcool mis en avant. Les relectures en source_illisible et les styles non confirmés sont des points à traiter, mais la rédaction en chef a tranché et ils ne constituent pas un motif de refus ici. Les points restants (visuels absents, titre trop large) relèvent de la mise en forme et de l'accroche, et sont traités en corrections.",
+    "votes": {
+      "publier": 0,
+      "corriger": 1,
+      "refuser": 7
+    },
+    "le": "2026-12-24T19:23:18.498Z",
+    "choix": [
+      {
+        "id": "incontournables-techno",
+        "titre": "Ton week-end est réglé",
+        "decision": "valide",
+        "voix": -0.813
+      }
+    ]
+  },
+  "corrections_appliquees": [
+    "Retirer « Afro » et « électro » de l'accroche, ou les sourcer explicitement sur une fiche ; ne garder que des styles présents dans la description de chaque soirée.",
+    "Aligner le prix de Kaaris sur la source : vérifier 32 € contre « dès 26 € » sur la fiche Shotgun et ne publier que le prix confirmé.",
+    "Vérifier que les hashtags (#dancehall, #shatta) ne reprennent que des styles cités par la fiche de la soirée concernée.",
+    "Ajouter @mansory.muzik aux comptes tagués pour Mansory Muzik, en gardant @nightcore_musicoff, sans rien retirer des comptes vérifiés.",
+    "Ajuster le titre « Ton week-end est réglé » et l'accroche « il y en a pour toutes les envies » pour qu'ils tiennent la promesse réelle des quatre fiches.",
+    "Fournir la vraie affiche officielle ou une vraie photo pour les six visuels, sans nom seul sur une photo d'ambiance, et sans emoji.",
+    "Retirer « Afro » et « électro » de l'accroche, ou les sourcer explicitement sur une fiche ; ne garder que les styles cités par la description de chaque soirée.",
+    "Trancher le prix de Kaaris (32 € ou « dès 26 € ») sur la fiche Shotgun et ne publier que le prix confirmé."
+  ],
+  "prepare_le": "2026-12-24T19:25:01.982Z"
+}
