@@ -9138,7 +9138,14 @@
       "instagram": [
         "lantretechno"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/events/dj-k-net-techno",
+          "prix": 10
+        }
+      ]
     },
     {
       "source": "web",
@@ -9212,6 +9219,82 @@
       "accroche": "Jetlagang vous fait danser au Petit Bain le 22 janvier 2027.",
       "instagram": [
         "jetlagang"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Moussayon Baltaz’Art",
+      "start": "2027-01-02T20:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/moussayon-baltazart",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Indie Dance",
+        "Pumping Tek",
+        "Tekno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Avant‑première after de 2027 à L’Antre.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "SUGAR MAMA",
+      "start": "2027-01-09T20:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/sugar-mama",
+      "image": "",
+      "price": null,
+      "tags": [
+        "Indie",
+        "Peak Time Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Before underground à L’Antre.",
+      "instagram": [
+        "lantretechno"
+      ],
+      "styles_web": true
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "DJ K‑NET",
+      "start": "2027-01-23T04:00:00.000Z",
+      "venue": "L’Antre – 22 bis rue Benoît Bunico – 06300 Vieux‑Nice",
+      "city": "Nice",
+      "address": "",
+      "url": "https://shotgun.live/events/dj-k-net-house-techno",
+      "image": "",
+      "price": 10,
+      "tags": [
+        "House",
+        "Techno"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "After house/techno sur vinyle.",
+      "instagram": [
+        "lantretechno"
       ],
       "styles_web": true
     }
