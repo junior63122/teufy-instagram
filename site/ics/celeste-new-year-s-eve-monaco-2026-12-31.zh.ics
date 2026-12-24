@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:celeste-new-year-s-eve-monaco-2026-12-31@teufy
+DTSTAMP:20261224T092512Z
+DTSTART:20261231T210000Z
+DTEND:20270101T050000Z
+SUMMARY:CELESTE — New Year’s Eve · Monaco
+LOCATION:Le Méridien Beach Plaza\, Le Méridien Beach Plaza\, 22 Avenue Pr
+ incesse Grace\, 98000 Monaco
+DESCRIPTION:Celeste 在摩纳哥 Méridien Beach Plaza 的新年之夜，12
+ 月31日星期四 22:00 至 06:00，嘉宾包括 Lindsey Matthews\, Malone
+ \, Objectif 和 Twins：23:00 前到场购票仅需 30 欧元。\n购票 :
+  https://www.billetweb.fr/c-leste-new-year-s-eve-monaco\nVia Teufy @teufy_
+ official
+URL:https://www.billetweb.fr/c-leste-new-year-s-eve-monaco
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : CELESTE — New Year’s Eve · Monaco
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : CELESTE — New Year’s Eve · Monaco
+END:VALARM
+END:VEVENT
+END:VCALENDAR

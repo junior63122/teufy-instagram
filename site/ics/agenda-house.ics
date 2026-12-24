@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:mansory-muzik-tech-house-techno-2026-12-27@teufy
-DTSTAMP:20261224T082101Z
+DTSTAMP:20261224T092513Z
 DTSTART:20261227T040000Z
 DTEND:20261227T080000Z
 SUMMARY:Mansory Muzik - Tech-House / Techno
@@ -25,8 +25,27 @@ DESCRIPTION:Ce soir : Mansory Muzik - Tech-House / Techno
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:celeste-new-year-s-eve-monaco-2026-12-31@teufy
+DTSTAMP:20261224T092513Z
+DTSTART:20261231T210000Z
+DTEND:20270101T050000Z
+SUMMARY:CELESTE — New Year’s Eve · Monaco
+LOCATION:Le Méridien Beach Plaza\, Monaco
+DESCRIPTION:Le réveillon de Celeste au Méridien Beach Plaza de Monaco\, j
+ eudi 31 décembre de 22 h à 6 h\, avec Lindsey Matthews\, Malone\, Object
+ if et Twins : billets dès 30 € en arrivant avant 23 h.\nFiche et billet
+ s : https://teufyparty.com/soiree/celeste-new-year-s-eve-monaco-2026-12-31
+ /\nVia Teufy @teufy_official
+URL:https://teufyparty.com/soiree/celeste-new-year-s-eve-monaco-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : CELESTE — New Year’s Eve · Monaco
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:new-year-high-club-2026-12-31@teufy
-DTSTAMP:20261224T082101Z
+DTSTAMP:20261224T092513Z
 DTSTART:20261231T220000Z
 DTEND:20270101T050000Z
 SUMMARY:NEW YEAR HIGH CLUB
