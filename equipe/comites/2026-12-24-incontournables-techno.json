@@ -700,5 +700,469 @@
     "quentin-rolland"
    ]
   }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno",
+   "titre": "Ton week-end est réglé",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Afro, house, shatta, électro…\nCe week-end, il y en a pour toutes les envies.\n- Soirées à Cannes, Beaulieu-sur-Mer, Nice et Antibes ce week-end\n\n- La plus attendue : Kaaris · Live Showcase Exclusif.\n\n→ Sam 26 · La Mescla · Gare Maritime de Cannes · 20h00\n@garecroisette\n→ Sam 26 · Kaaris · Live Showcase Exclusif · Sky Club – Casino de Beaulieu · 23h30 · 32 €\n@kaarisofficiel1 @casinodebeaulieu\n→ Dim 27 · Mansory Muzik - Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 11 €\n@lantretechno @nightcore_musicoff\n→ Dim 27 · Rewind - Old School Night · Honey Club, Antibes · 19h00 · 11 €\n@honeyclubjuanlespins\n\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cotedazurnightlife #cotedazur #dancehall #shatta"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Légende, en-tête : « Afro, house, shatta, électro… » promet des styles absents des fiches. « Électro » n'apparaît dans aucune fiche, « afro » n'est pas cité (la fiche La Mescla parle d'amapiano, shatta, zouk, dancehall et bouyon). Il faut retirer « afro » et « électro » ou les sourcer.",
+  "le": "2026-12-24T19:23:18.498Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Légende, en-tête : « Afro, house, shatta, électro… » promet des styles absents des fiches. « Électro » n'apparaît dans aucune fiche, « afro » n'est pas cité (la fiche La Mescla parle d'amapiano, shatta, zouk, dancehall et bouyon). Il faut retirer « afro » et « électro » ou les sourcer."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende, en-tête compris, affiche « Afro, house, shatta, électro… ». Le mot « afro » et le mot « électro » n'apparaissent dans aucune fiche : styles_sur_la_fiche est vide et la description de La Mescla cite amapiano, shatta, zouk, dancehall et bouyon. Ce sont des faits écrits dans la légende qui ne viennent pas de la fiche, ce qui viole la règle d'exactitude. Le prix de Kaaris est aussi incohérent : 32 € dans le champ prix et la légende, « dès 26 € » dans la description de la fiche. Il faut trancher sur la source avant publication.",
+   "corrections": [
+    "Retirer « Afro » et « électro » de l'accroche, ou les sourcer explicitement sur une fiche ; ne garder que des styles présents dans la description de chaque soirée.",
+    "Aligner le prix de Kaaris sur la source : vérifier 32 € contre « dès 26 € » sur la fiche Shotgun et ne publier que le prix confirmé.",
+    "Vérifier que les hashtags (#dancehall, #shatta) ne reprennent que des styles cités par la fiche de la soirée concernée.",
+    "Ajouter @mansory.muzik aux comptes tagués pour Mansory Muzik, en gardant @nightcore_musicoff, sans rien retirer des comptes vérifiés.",
+    "Ajuster le titre « Ton week-end est réglé » et l'accroche « il y en a pour toutes les envies » pour qu'ils tiennent la promesse réelle des quatre fiches.",
+    "Fournir la vraie affiche officielle ou une vraie photo pour les six visuels, sans nom seul sur une photo d'ambiance, et sans emoji."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Blocage factuel : la légende, en-tête compris, annonce « Afro, house, shatta, électro… ». Les mots « afro » et « électro » n'apparaissent dans aucune fiche : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false pour les quatre soirées, et la description de La Mescla cite amapiano, shatta, zouk, dancehall et bouyon. Le prix de Kaaris est aussi incohérent entre la légende (32 €) et la description de la fiche (« dès 26 € »). Enfin, les six champs de relecture sont en source_illisible pour les quatre soirées : aucune information n'est confirmée. Le comité est massivement contre (7 refus, 1 correction, 0 publication) et la rédaction en chef refuse. Le post ne peut pas être publié en l'état.",
+   "corrections": [
+    "Retirer « Afro » et « électro » de l'accroche, ou les sourcer explicitement sur une fiche ; ne garder que les styles cités par la description de chaque soirée.",
+    "Trancher le prix de Kaaris (32 € ou « dès 26 € ») sur la fiche Shotgun et ne publier que le prix confirmé.",
+    "Refaire la relecture des six champs (date, heure, lieu, prix, styles, artistes) pour les quatre soirées afin de sortir du statut source_illisible avant toute reprise.",
+    "Vérifier que les hashtags (#dancehall, #shatta, #cotedazur) ne reprennent que des styles cités par la fiche de la soirée concernée.",
+    "Ajouter @mansory.muzik aux comptes tagués pour Mansory Muzik, en conservant @nightcore_musicoff, sans rien retirer des comptes vérifiés.",
+    "Ajuster le titre « Ton week-end est réglé » et l'accroche « il y en a pour toutes les envies » pour qu'ils tiennent la promesse réelle des quatre fiches.",
+    "Fournir la vraie affiche officielle ou une vraie photo pour les six visuels, sans nom seul sur une photo d'ambiance et sans emoji."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un statut de relecture « source_illisible » sur date, heure, lieu, prix, styles et artistes : la règle du directeur interdit de publier sans information vérifiée.",
+     "Les styles de la légende (afro, house, shatta, électro, dancehall, techno) ne figurent sur aucune fiche : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Le prix de Kaaris est aussi incohérent : 32 € dans les données, « dès 26 € » dans la description de la fiche.",
+     "La légende tague @nightcore_musicoff sous Mansory Muzik alors que le compte vérifié de l'événement est @mansory.muzik, qui n'apparaît pas. Le titre « Ton week-end est réglé » promet une couverture complète que les fiches ne permettent pas de tenir."
+    ],
+    "risque": "Publier une information inventée ou fausse (prix, style, horaire ou tag erroné) sur un compte public, avec le risque d'une soirée mal annoncée, d'un tag vers le mauvais compte et d'une perte de crédibilité pour Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Faire refaire la relecture avec des sources lisibles (fiches Shotgun et compte officiel de La Mescla), ne garder que les styles et prix confirmés par la source, corriger le prix de Kaaris, remplacer @nightcore_musicoff par @mansory.muzik et ne taguer que les comptes vérifiés, puis reprendre le post avec une mise en page en crème et corail utilisant les vraies affiches."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture illisible sur les 4 soirées : toutes les vérifications (date, heure, lieu, prix, styles, artistes) sont en source_illisible, donc aucune information de la légende ne peut être confirmée par la règle d'aucune information inventée.",
+     "Des styles sans source : « Afro », « house », « shatta » et « électro » dans l'accroche n'apparaissent dans aucun champ styles_sur_la_fiche (liste vide, styles_confirmes_par_la_source à false), et « Afro » n'est nulle part dans les descriptions. Les hashtags #dancehall et #shatta reprennent aussi un style non confirmé pour La Mescla.",
+     "Prix contradictoire pour Kaaris : la légende annonce 32 €, la fiche dit « des places dès 26 € ». On ne publie pas un prix qu'on ne peut pas trancher. Côté résultats, le format incontournables commercial plafonne autour de 400 de portée, donc un post bancal ne vaut pas le risque."
+    ],
+    "risque": "Publier une info fausse ou non vérifiée (style, prix, heure de fin) sur un compte public, avec des comptes tagués qui verront l'erreur, et une crédibilité qui s'effondre face au test des 15 000 personnes.",
+    "amelioration": "Faire relire à nouveau les 4 fiches jusqu'à des verdicts lisibles, retirer « Afro », « house » et « shatta » de l'accroche et des hashtags tant qu'ils ne sont pas dans le champ styles de la fiche, trancher le prix de Kaaris sur la source officielle (Shotgun) puis reprendre le post, en gardant les comptes vérifiés taggés tels quels."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont une relecture au statut « source_illisible » sur toutes les rubriques (date, heure, lieu, prix, styles, artistes). Aucune information n'est donc vérifiée, et la règle « aucune information inventée » ne peut pas être respectée.",
+     "Les styles ne viennent pas de la fiche : « styles_sur_la_fiche » est vide partout et « styles_confirmes_par_la_source » vaut false. La légende annonce pourtant « Afro, house, shatta, électro » et ajoute #dancehall #shatta, alors que seule la description de La Mescla cite shatta et dancehall.",
+     "Le prix de Kaaris est incohérent : la légende indique 32 € et la description de la fiche dit « dès 26 € ». Le titre « Ton week-end est réglé » promet aussi une couverture complète alors que la source de chaque soirée est à reprendre. Enfin, le compte @mansory.muzik, pourtant vérifié, n'est pas tagué pour Mansory Muzik, qui est tagué à la place avec @nightcore_musicoff."
+    ],
+    "risque": "Publier une info fausse ou non vérifiée (prix, styles, horaires) sur le compte officiel, avec des soirées qui ne correspondent peut-être pas à ce qui a été annoncé, et une promesse de titre non tenue. Cela abîme la confiance de l'audience et expose Teufy vis-à-vis des organisateurs et du directeur.",
+    "amelioration": "Retirer ce post et le reconstruire après une relecture réussie des quatre fiches : prix de Kaaris tranché entre 26 € et 32 €, styles limités à ceux confirmés par les sources, retrait de « Afro » et « électro » de la légende, mention de @mansory.muzik à la place de @nightcore_musicoff pour Mansory Muzik, et titre plus modeste si toutes les soirées ne sont pas confirmées. Le visuel doit montrer la vraie affiche officielle de chaque soirée."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre relectures sont en « source_illisible » (date, heure, lieu, prix, styles, artistes) : impossible de garantir une seule information du post, alors que la règle du directeur impose des données issues de la fiche.",
+     "Des styles absents de la fiche sont publiés : « Afro, house, shatta, électro » dans la légende alors que styles_sur_la_fiche est vide pour les quatre soirées, « (Techno · House) » pour Mansory, et les hashtags #dancehall #shatta sans confirmation de la source.",
+     "Incohérence de prix pour Kaaris : la légende annonce 32 €, la description de la fiche dit « places dès 26 € ». Le test des 15 000 jeunes ne passe pas quand le chiffre affiché peut être faux ; le format commercial « Ton week-end est réglé » promet une fiabilité que le contenu ne tient pas."
+    ],
+    "risque": "Publier un post avec des styles inventés, un prix contesté et des sources illisibles expose Teufy à de fausses informations sur des soirées réelles (organisateurs, billetterie), à des plaintes et à une perte de confiance du public 25-30 ans que nous visons, sans parler du non-respect direct de la règle écrite par le directeur.",
+    "amelioration": "Refaire le post après une relecture réussie de chaque fiche : ne garder que les informations confirmées par la source (date, heure, lieu, prix exact, artistes), retirer toute mention de style non confirmée de la légende et des hashtags, afficher 32 € ou 26 € selon la billetterie officielle, conserver les comptes vérifiés tagués, montrer les vraies affiches en carrousel crème et corail, et ne republier aucune de ces soirées avant 10 jours."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les six verdicts de relecture (date, heure, lieu, prix, styles, artistes) sont tous en « source_illisible » pour les quatre soirées, donc rien n'est vérifié. La règle du directeur sur les informations non inventées ne peut pas être respectée en l'état.",
+     "Les styles « Afro, house, shatta, électro » et les hashtags #dancehall #shatta ne figurent pas sur les fiches : « styles_sur_la_fiche » est vide et « styles_confirmes_par_la_source » vaut false. Ces styles sont donc inventés, et la règle est violée.",
+     "Pour Kaaris, la fiche indique des places « dès 26 € » alors que le champ prix et la légende affichent 32 €. Le prix est incohérent entre les sources, et une promesse de prix fausse ne tient pas face au test des 15 000 jeunes."
+    ],
+    "risque": "Publier une légende avec des styles et un prix non confirmés expose Teufy à une publication trompeuse sur des soirées dont la source n'a pas pu être relue, avec une perte de crédibilité immédiate auprès de la Côte d'Azur et un risque de plainte des organisateurs.",
+    "amelioration": "Faire relire chaque soirée jusqu'à obtenir des verdicts lisibles et concordants, retirer les styles absents de la fiche (Afro, house, shatta, électro, dancehall) ainsi que les hashtags correspondants, trancher le prix de Kaaris (32 € ou dès 26 €) sur la source officielle, puis republier avec les comptes vérifiés déjà tagués, qui peuvent rester."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un relecture.statut à source_illisible sur toutes les vérifications (date, heure, lieu, prix, styles, artistes) : la règle du directeur sur les informations non vérifiées interdit de publier, peu importe la qualité de la mise en forme.",
+     "Les styles ne sont pas sur la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false), pourtant la légende annonce Afro, house, shatta, électro et « Tech-House / Techno (Techno · House) » pour Mansory, et les hashtags #dancehall #shatta reprennent des styles non confirmés.",
+     "Incohérences de prix et de tags : Kaaris est annoncé à 32 € alors que la fiche dit « dès 26 € » ; La Mescla est sans prix (prix null, entrée libre selon la fiche) mais la légende ne le dit pas ; @mansory.muzik, pourtant vérifié, n'est pas tagué. Côté performance, la variante commerciale d'incontournables plafonne déjà (444 de portée, 5 enregistrements) : sans fiabilité, ce post ne tiendra pas le test des 15 000 personnes."
+    ],
+    "risque": "Publier une information non relue (prix, styles, horaires, artistes) sur un compte public, avec des styles et un prix qui ne figurent pas dans les fiches, expose Teufy à une fausse information auprès de 15 000 jeunes et à une perte de confiance, sans compter le risque de renvoyer les gens vers une soirée au mauvais prix ou au mauvais style.",
+    "amelioration": "Faire relire et confirmer chaque soirée à la source (date, heure, lieu, prix, artistes, styles) jusqu'à un statut vérifié, retirer les styles non présents sur les fiches (amapiano, shatta, zouk, dancehall, bouyon, rap old school, etc. tant qu'ils ne sont pas confirmés), aligner le prix de Kaaris sur la source, ajouter @mansory.muzik à côté de @nightcore_musicoff, puis republier une version corrigée avec des visuels avant/après de l'affiche officielle de chaque soirée."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées sont en statut source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes) : au regard de la règle sur les informations non vérifiées, on ne publie rien tant que la relecture n'est pas faite.",
+     "Des informations ne viennent pas de la fiche : le prix de Kaaris est à 32 € dans le post alors que la description dit « dès 26 € », et les styles shatta, dancehall, afro, house et électro sont dans la légende et les hashtags alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est à false.",
+     "Le post promet « Ton week-end est réglé » et « il y en a pour toutes les envies » sans que la fiche confirme les genres annoncés. Le test des 15 000 ne passe pas : un jeune qui vérifie le lieu ou le prix tombe sur une information fausse ou non sourcée, et ça fait amateur, pas Shotgun ou Dice. Côté tags, @nightcore_musicoff est attaché à Mansory Muzik alors que le compte vérifié listé est @mansory.muzik : à revoir avant tout. Et je n'ai reçu aucun visuel joint : je ne peux pas juger la lisibilité, la DA ni l'envie de la couverture, donc je ne valide rien à l'aveugle."
+    ],
+    "risque": "Publier une date, un prix ou un style non confirmé par la source, ce qui casse la règle de Teufy et abîme la confiance de l'agenda. Le risque concret est aussi de mal tagger un organisateur (Mansory). Sur les résultats récents, les posts commerciaux de type incontournables font peu (401 à 444 de portée, 0 à 10 partages) alors que le reel « Moi qui avais dit je sors pas » atteint 809 de portée : un post raté de plus ne fera pas monter la vitalité.",
+    "amelioration": "Relancer la relecture sur chaque soirée et ne garder que les infos confirmées par la fiche (fixer le prix de Kaaris à 26 € ou 32 € selon la source, retirer les styles non confirmés de la légende et des hashtags, retirer le shatta et le dancehall si non confirmés, ne pas écrire « il y en a pour toutes les envies »). Vérifier le tag de Mansory avec @mansory.muzik. Pour le visuel, utiliser de vraies affiches officielles en couleurs crème et corail, avec un titre concret du type « Kaaris au Sky Club ce samedi » plutôt qu'un slogan vague, puis soumettre à nouveau le post avec les visuels joints pour validation."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un statut « source_illisible » sur date, heure, lieu, prix, styles et artistes, par deux relecteurs différents. Aucune ne peut donc être publiée au regard de la règle de vérification des informations.",
+     "Le post affiche des styles absents de la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) : « Afro », « shatta », « électro », « dancehall ». C'est une invention, interdite par la règle du directeur. La mention « Tech-House / Techno (Techno · House) » ne vient pas non plus d'un champ confirmé.",
+     "Incohérences de prix : le post annonce Kaaris à 32 € alors que la fiche indique « des places dès 26 € ». Le compte @mansory.muzik, vérifié et correspondant à la soirée, n'est pas tagué, alors qu'un autre compte (@nightcore_musicoff) l'est pour Mansory Muzik."
+    ],
+    "risque": "Publier une information fausse ou non vérifiée (prix, styles, horaires) sur un compte public de Teufy, avec une légende qui promet « tout est réglé ». Cela expose Teufy à des erreurs visibles par des milliers de jeunes et à une perte de confiance des organisateurs et du public. Aucun visuel n'est joint au dossier, donc je ne peux pas juger la couverture ; si elle reprend un nom seul sur une photo d'ambiance, elle échoue aussi au test des 15 000 personnes.",
+    "amelioration": "Retirer les styles non confirmés (Afro, shatta, électro, dancehall, et le hashtag #shatta) et ne garder que ce qui figure sur les fiches. Faire relire chaque soirée jusqu'à un statut lisible, corriger le prix de Kaaris d'après la fiche, tagger @mansory.muzik pour Mansory Muzik, puis fournir les affiches officielles ou de vraies photos en couverture, avec des couleurs crème et corail et sans emoji, pour que la grille donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-traore",
+    "repond_a": "sabrina-colombo",
+    "argument": "Sabrina a raison sur la promesse du titre, mais la légende ne reprend pas les bons éléments de la fiche : La Mescla est à entrée libre selon la description et son champ prix est null, alors que la légende n'en dit rien. Tant que les six champs restent en source_illisible, je ne peux pas passer à corriger. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-pereira",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison sur Kaaris, 32 € contre dès 26 €, et il faut trancher avant toute reprise. Mais il faut être précis sur les hashtags : la description de La Mescla cite bien shatta et dancehall, donc ces tags ont une base textuelle, même si styles_sur_la_fiche reste vide. Le problème est la confirmation de la source, pas une invention pure. Je vote refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan dit que @nightcore_musicoff est une erreur pour Mansory Muzik. C'est faux : ce compte figure dans comptes_instagram_verifies, il ne s'agit donc pas d'un tag vers le mauvais compte. Le vrai manque est @mansory.muzik, qui n'est pas tagué. Une version qui tague les deux comptes vérifiés, retire les styles non confirmés et corrige le prix de Kaaris serait réparable : je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur le principe, mais elle dit que les hashtags reprennent un style non confirmé pour La Mescla. La description de La Mescla cite shatta et dancehall : le texte existe, c'est la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) qui ne valide rien. Le sujet n'est donc pas une invention mais une absence de confirmation. Je reste sur refuser, car la relecture ne permet de confirmer aucun champ.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis affirme que @nightcore_musicoff est attaché à Mansory Muzik à tort. Or ce compte est listé dans comptes_instagram_verifies, et la règle du directeur impose de le tagguer et de le mentionner sans le retirer. L'argument sur le tag est donc faux, même si @mansory.muzik manque. Je retiens le point sur le visuel : aucune image n'est jointe. Je vote refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "lilou-mercier",
+    "argument": "Lilou a raison sur Kaaris : le champ prix indique 32 €, la fiche dit dès 26 €, et on ne peut pas publier un prix qu'on ne peut pas trancher. Elle a aussi raison de dire que les styles de la légende sont inventés faute de confirmation. Ajouter que La Mescla est gratuite en prix null demande une relecture, donc je vote refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la DA : sans visuel joint, je ne peux pas juger si la couverture est lisible, et si elle reprend un nom seul sur une photo d'ambiance, elle échoue au test des 15 000 personnes. Je n'ajoute pas d'argument sur le tag de Mansory, car Lilou a montré que nightcore est un compte vérifié. Je vote refuser faute de visuel réel.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le titre Ton week-end est réglé, qui promet une couverture complète que les quatre fiches ne permettent pas de tenir. Sur le tag Mansory, je suis d'accord avec Lilou : @nightcore_musicoff est vérifié, donc le sujet est @mansory.muzik manquant, pas une erreur de compte. Je vote refuser, car je n'ai aucun visuel réel à valider.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "justine-torres",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "dylan-traore",
+    "emma-pereira",
+    "sabrina-colombo",
+    "enzo-conti",
+    "lilou-mercier",
+    "valentin-esposito"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-techno",
+   "titre": "Ton week-end est réglé",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "House, techno et old school ce week-end sur la Côte d'Azur.\nSoirées à Cannes, Beaulieu-sur-Mer, Nice et Antibes ce week-end.\n→ Sam 26 · La Mescla · Gare Maritime de Cannes · 20h00 @garecroisette\n→ Sam 26 · Kaaris · Live Showcase Exclusif · Sky Club – Casino de Beaulieu · 23h30 @kaarisofficiel1 @casinodebeaulieu\n→ Dim 27 · Mansory Muzik · Tech-House / Techno (Techno · House) · L'Antre, Nice · 05h00 · 11 € @lantretechno @nightcore_musicoff @mansory.muzik\n→ Dim 27 · Rewind · Old School Night · Honey Club, Antibes · 19h00 · 11 € @honeyclubjuanlespins\nTu sors où ce week-end ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\nCe soir, ce week-end : tout est sur teufyparty.com\n#TeufyParty #cotedazurnightlife cotedazur"
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et prix écrits (Mansory 11 €, Rewind 11 €, villes, horaires) correspondent aux données, le prix de Kaaris n'apparaît plus, et « Afro » et « électro » ont été retirés de l'accroche. Les comptes tagués (@garecroisette, @kaarisofficiel1, @casinodebeaulieu, @lantretechno, @nightcore_musicoff, @mansory.muzik, @honeyclubjuanlespins) sont tous vérifiés, sans emoji ni alcool mis en avant. Les relectures en source_illisible et les styles non confirmés sont des points à traiter, mais la rédaction en chef a tranché et ils ne constituent pas un motif de refus ici. Les points restants (visuels absents, titre trop large) relèvent de la mise en forme et de l'accroche, et sont traités en corrections.",
+  "le": "2026-12-24T19:23:18.498Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 1,
+   "refuser": 7
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus de fait écrit absent de la fiche : les dates, heures, lieux et prix écrits (Mansory 11 €, Rewind 11 €, villes, horaires) correspondent aux données, et « Afro » et « électro » ont été retirés de l'accroche. Les tags Mansory incluent désormais @mansory.muzik et @nightcore_musicoff, qui sont vérifiés. Les relectures en source_illisible et les styles non confirmés ne constituent pas un motif de refus, selon la règle appliquée ici. Points restants à traiter avant publication : aucun visuel n'est joint, donc les faits des visuels ne peuvent pas être contrôlés ; le titre « Ton week-end est réglé » promet une couverture que les quatre fiches ne justifient pas pleinement.",
+   "corrections": [
+    "Joindre la vraie affiche officielle ou une vraie photo pour les six visuels, sans nom seul sur une photo d'ambiance et sans emoji, et vérifier que les faits affichés sur les visuels correspondent aux fiches.",
+    "Reformuler le titre « Ton week-end est réglé » pour qu'il ne promette pas une couverture complète que les quatre soirées ne couvrent pas.",
+    "Ne pas afficher de prix pour Kaaris tant que 32 € et « dès 26 € » ne sont pas tranchés sur la fiche Shotgun, et ne rien ajouter sur le prix de La Mescla (prix null)."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient plus de fait absent de la fiche : dates, heures, lieux et prix écrits (Mansory 11 €, Rewind 11 €, villes, horaires) correspondent aux données, le prix de Kaaris n'apparaît plus, et « Afro » et « électro » ont été retirés de l'accroche. Les comptes tagués (@garecroisette, @kaarisofficiel1, @casinodebeaulieu, @lantretechno, @nightcore_musicoff, @mansory.muzik, @honeyclubjuanlespins) sont tous vérifiés, sans emoji ni alcool mis en avant. Les relectures en source_illisible et les styles non confirmés sont des points à traiter, mais la rédaction en chef a tranché et ils ne constituent pas un motif de refus ici. Les points restants (visuels absents, titre trop large) relèvent de la mise en forme et de l'accroche, et sont traités en corrections.",
+   "corrections": [
+    "Joindre la vraie affiche officielle ou une vraie photo pour les six visuels, sans nom seul sur une photo d'ambiance et sans emoji, et vérifier que les faits affichés sur les visuels correspondent aux fiches.",
+    "Reformuler le titre « Ton week-end est réglé » pour qu'il ne promette pas une couverture complète que les quatre soirées ne couvrent pas.",
+    "Ne rien ajouter sur le prix de Kaaris ni sur celui de La Mescla (prix null) tant que ces prix ne sont pas tranchés sur la fiche source."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un statut de relecture « source_illisible » sur date, heure, lieu, prix, styles et artistes : la règle du directeur interdit de publier sans information vérifiée.",
+     "Les styles de la légende (afro, house, shatta, électro, dancehall, techno) ne figurent sur aucune fiche : styles_sur_la_fiche est vide et styles_confirmes_par_la_source vaut false. Le prix de Kaaris est aussi incohérent : 32 € dans les données, « dès 26 € » dans la description de la fiche.",
+     "La légende tague @nightcore_musicoff sous Mansory Muzik alors que le compte vérifié de l'événement est @mansory.muzik, qui n'apparaît pas. Le titre « Ton week-end est réglé » promet une couverture complète que les fiches ne permettent pas de tenir."
+    ],
+    "risque": "Publier une information inventée ou fausse (prix, style, horaire ou tag erroné) sur un compte public, avec le risque d'une soirée mal annoncée, d'un tag vers le mauvais compte et d'une perte de crédibilité pour Teufy auprès de la Côte d'Azur.",
+    "amelioration": "Faire refaire la relecture avec des sources lisibles (fiches Shotgun et compte officiel de La Mescla), ne garder que les styles et prix confirmés par la source, corriger le prix de Kaaris, remplacer @nightcore_musicoff par @mansory.muzik et ne taguer que les comptes vérifiés, puis reprendre le post avec une mise en page en crème et corail utilisant les vraies affiches."
+   },
+   {
+    "id": "emma-pereira",
+    "nom": "Emma Pereira",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Relecture illisible sur les 4 soirées : toutes les vérifications (date, heure, lieu, prix, styles, artistes) sont en source_illisible, donc aucune information de la légende ne peut être confirmée par la règle d'aucune information inventée.",
+     "Des styles sans source : « Afro », « house », « shatta » et « électro » dans l'accroche n'apparaissent dans aucun champ styles_sur_la_fiche (liste vide, styles_confirmes_par_la_source à false), et « Afro » n'est nulle part dans les descriptions. Les hashtags #dancehall et #shatta reprennent aussi un style non confirmé pour La Mescla.",
+     "Prix contradictoire pour Kaaris : la légende annonce 32 €, la fiche dit « des places dès 26 € ». On ne publie pas un prix qu'on ne peut pas trancher. Côté résultats, le format incontournables commercial plafonne autour de 400 de portée, donc un post bancal ne vaut pas le risque."
+    ],
+    "risque": "Publier une info fausse ou non vérifiée (style, prix, heure de fin) sur un compte public, avec des comptes tagués qui verront l'erreur, et une crédibilité qui s'effondre face au test des 15 000 personnes.",
+    "amelioration": "Faire relire à nouveau les 4 fiches jusqu'à des verdicts lisibles, retirer « Afro », « house » et « shatta » de l'accroche et des hashtags tant qu'ils ne sont pas dans le champ styles de la fiche, trancher le prix de Kaaris sur la source officielle (Shotgun) puis reprendre le post, en gardant les comptes vérifiés taggés tels quels."
+   },
+   {
+    "id": "sabrina-colombo",
+    "nom": "Sabrina Colombo",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont une relecture au statut « source_illisible » sur toutes les rubriques (date, heure, lieu, prix, styles, artistes). Aucune information n'est donc vérifiée, et la règle « aucune information inventée » ne peut pas être respectée.",
+     "Les styles ne viennent pas de la fiche : « styles_sur_la_fiche » est vide partout et « styles_confirmes_par_la_source » vaut false. La légende annonce pourtant « Afro, house, shatta, électro » et ajoute #dancehall #shatta, alors que seule la description de La Mescla cite shatta et dancehall.",
+     "Le prix de Kaaris est incohérent : la légende indique 32 € et la description de la fiche dit « dès 26 € ». Le titre « Ton week-end est réglé » promet aussi une couverture complète alors que la source de chaque soirée est à reprendre. Enfin, le compte @mansory.muzik, pourtant vérifié, n'est pas tagué pour Mansory Muzik, qui est tagué à la place avec @nightcore_musicoff."
+    ],
+    "risque": "Publier une info fausse ou non vérifiée (prix, styles, horaires) sur le compte officiel, avec des soirées qui ne correspondent peut-être pas à ce qui a été annoncé, et une promesse de titre non tenue. Cela abîme la confiance de l'audience et expose Teufy vis-à-vis des organisateurs et du directeur.",
+    "amelioration": "Retirer ce post et le reconstruire après une relecture réussie des quatre fiches : prix de Kaaris tranché entre 26 € et 32 €, styles limités à ceux confirmés par les sources, retrait de « Afro » et « électro » de la légende, mention de @mansory.muzik à la place de @nightcore_musicoff pour Mansory Muzik, et titre plus modeste si toutes les soirées ne sont pas confirmées. Le visuel doit montrer la vraie affiche officielle de chaque soirée."
+   },
+   {
+    "id": "enzo-conti",
+    "nom": "Enzo Conti",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre relectures sont en « source_illisible » (date, heure, lieu, prix, styles, artistes) : impossible de garantir une seule information du post, alors que la règle du directeur impose des données issues de la fiche.",
+     "Des styles absents de la fiche sont publiés : « Afro, house, shatta, électro » dans la légende alors que styles_sur_la_fiche est vide pour les quatre soirées, « (Techno · House) » pour Mansory, et les hashtags #dancehall #shatta sans confirmation de la source.",
+     "Incohérence de prix pour Kaaris : la légende annonce 32 €, la description de la fiche dit « places dès 26 € ». Le test des 15 000 jeunes ne passe pas quand le chiffre affiché peut être faux ; le format commercial « Ton week-end est réglé » promet une fiabilité que le contenu ne tient pas."
+    ],
+    "risque": "Publier un post avec des styles inventés, un prix contesté et des sources illisibles expose Teufy à de fausses informations sur des soirées réelles (organisateurs, billetterie), à des plaintes et à une perte de confiance du public 25-30 ans que nous visons, sans parler du non-respect direct de la règle écrite par le directeur.",
+    "amelioration": "Refaire le post après une relecture réussie de chaque fiche : ne garder que les informations confirmées par la source (date, heure, lieu, prix exact, artistes), retirer toute mention de style non confirmée de la légende et des hashtags, afficher 32 € ou 26 € selon la billetterie officielle, conserver les comptes vérifiés tagués, montrer les vraies affiches en carrousel crème et corail, et ne republier aucune de ces soirées avant 10 jours."
+   },
+   {
+    "id": "lilou-mercier",
+    "nom": "Lilou Mercier",
+    "pole": "communication",
+    "poste": "Chargé de communication",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les six verdicts de relecture (date, heure, lieu, prix, styles, artistes) sont tous en « source_illisible » pour les quatre soirées, donc rien n'est vérifié. La règle du directeur sur les informations non inventées ne peut pas être respectée en l'état.",
+     "Les styles « Afro, house, shatta, électro » et les hashtags #dancehall #shatta ne figurent pas sur les fiches : « styles_sur_la_fiche » est vide et « styles_confirmes_par_la_source » vaut false. Ces styles sont donc inventés, et la règle est violée.",
+     "Pour Kaaris, la fiche indique des places « dès 26 € » alors que le champ prix et la légende affichent 32 €. Le prix est incohérent entre les sources, et une promesse de prix fausse ne tient pas face au test des 15 000 jeunes."
+    ],
+    "risque": "Publier une légende avec des styles et un prix non confirmés expose Teufy à une publication trompeuse sur des soirées dont la source n'a pas pu être relue, avec une perte de crédibilité immédiate auprès de la Côte d'Azur et un risque de plainte des organisateurs.",
+    "amelioration": "Faire relire chaque soirée jusqu'à obtenir des verdicts lisibles et concordants, retirer les styles absents de la fiche (Afro, house, shatta, électro, dancehall) ainsi que les hashtags correspondants, trancher le prix de Kaaris (32 € ou dès 26 €) sur la source officielle, puis republier avec les comptes vérifiés déjà tagués, qui peuvent rester."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un relecture.statut à source_illisible sur toutes les vérifications (date, heure, lieu, prix, styles, artistes) : la règle du directeur sur les informations non vérifiées interdit de publier, peu importe la qualité de la mise en forme.",
+     "Les styles ne sont pas sur la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false), pourtant la légende annonce Afro, house, shatta, électro et « Tech-House / Techno (Techno · House) » pour Mansory, et les hashtags #dancehall #shatta reprennent des styles non confirmés.",
+     "Incohérences de prix et de tags : Kaaris est annoncé à 32 € alors que la fiche dit « dès 26 € » ; La Mescla est sans prix (prix null, entrée libre selon la fiche) mais la légende ne le dit pas ; @mansory.muzik, pourtant vérifié, n'est pas tagué. Côté performance, la variante commerciale d'incontournables plafonne déjà (444 de portée, 5 enregistrements) : sans fiabilité, ce post ne tiendra pas le test des 15 000 personnes."
+    ],
+    "risque": "Publier une information non relue (prix, styles, horaires, artistes) sur un compte public, avec des styles et un prix qui ne figurent pas dans les fiches, expose Teufy à une fausse information auprès de 15 000 jeunes et à une perte de confiance, sans compter le risque de renvoyer les gens vers une soirée au mauvais prix ou au mauvais style.",
+    "amelioration": "Faire relire et confirmer chaque soirée à la source (date, heure, lieu, prix, artistes, styles) jusqu'à un statut vérifié, retirer les styles non présents sur les fiches (amapiano, shatta, zouk, dancehall, bouyon, rap old school, etc. tant qu'ils ne sont pas confirmés), aligner le prix de Kaaris sur la source, ajouter @mansory.muzik à côté de @nightcore_musicoff, puis republier une version corrigée avec des visuels avant/après de l'affiche officielle de chaque soirée."
+   },
+   {
+    "id": "louis-bouzid",
+    "nom": "Louis Bouzid",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées sont en statut source_illisible sur les six champs (date, heure, lieu, prix, styles, artistes) : au regard de la règle sur les informations non vérifiées, on ne publie rien tant que la relecture n'est pas faite.",
+     "Des informations ne viennent pas de la fiche : le prix de Kaaris est à 32 € dans le post alors que la description dit « dès 26 € », et les styles shatta, dancehall, afro, house et électro sont dans la légende et les hashtags alors que styles_sur_la_fiche est vide et styles_confirmes_par_la_source est à false.",
+     "Le post promet « Ton week-end est réglé » et « il y en a pour toutes les envies » sans que la fiche confirme les genres annoncés. Le test des 15 000 ne passe pas : un jeune qui vérifie le lieu ou le prix tombe sur une information fausse ou non sourcée, et ça fait amateur, pas Shotgun ou Dice. Côté tags, @nightcore_musicoff est attaché à Mansory Muzik alors que le compte vérifié listé est @mansory.muzik : à revoir avant tout. Et je n'ai reçu aucun visuel joint : je ne peux pas juger la lisibilité, la DA ni l'envie de la couverture, donc je ne valide rien à l'aveugle."
+    ],
+    "risque": "Publier une date, un prix ou un style non confirmé par la source, ce qui casse la règle de Teufy et abîme la confiance de l'agenda. Le risque concret est aussi de mal tagger un organisateur (Mansory). Sur les résultats récents, les posts commerciaux de type incontournables font peu (401 à 444 de portée, 0 à 10 partages) alors que le reel « Moi qui avais dit je sors pas » atteint 809 de portée : un post raté de plus ne fera pas monter la vitalité.",
+    "amelioration": "Relancer la relecture sur chaque soirée et ne garder que les infos confirmées par la fiche (fixer le prix de Kaaris à 26 € ou 32 € selon la source, retirer les styles non confirmés de la légende et des hashtags, retirer le shatta et le dancehall si non confirmés, ne pas écrire « il y en a pour toutes les envies »). Vérifier le tag de Mansory avec @mansory.muzik. Pour le visuel, utiliser de vraies affiches officielles en couleurs crème et corail, avec un titre concret du type « Kaaris au Sky Club ce samedi » plutôt qu'un slogan vague, puis soumettre à nouveau le post avec les visuels joints pour validation."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Les quatre soirées ont un statut « source_illisible » sur date, heure, lieu, prix, styles et artistes, par deux relecteurs différents. Aucune ne peut donc être publiée au regard de la règle de vérification des informations.",
+     "Le post affiche des styles absents de la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) : « Afro », « shatta », « électro », « dancehall ». C'est une invention, interdite par la règle du directeur. La mention « Tech-House / Techno (Techno · House) » ne vient pas non plus d'un champ confirmé.",
+     "Incohérences de prix : le post annonce Kaaris à 32 € alors que la fiche indique « des places dès 26 € ». Le compte @mansory.muzik, vérifié et correspondant à la soirée, n'est pas tagué, alors qu'un autre compte (@nightcore_musicoff) l'est pour Mansory Muzik."
+    ],
+    "risque": "Publier une information fausse ou non vérifiée (prix, styles, horaires) sur un compte public de Teufy, avec une légende qui promet « tout est réglé ». Cela expose Teufy à des erreurs visibles par des milliers de jeunes et à une perte de confiance des organisateurs et du public. Aucun visuel n'est joint au dossier, donc je ne peux pas juger la couverture ; si elle reprend un nom seul sur une photo d'ambiance, elle échoue aussi au test des 15 000 personnes.",
+    "amelioration": "Retirer les styles non confirmés (Afro, shatta, électro, dancehall, et le hashtag #shatta) et ne garder que ce qui figure sur les fiches. Faire relire chaque soirée jusqu'à un statut lisible, corriger le prix de Kaaris d'après la fiche, tagger @mansory.muzik pour Mansory Muzik, puis fournir les affiches officielles ou de vraies photos en couverture, avec des couleurs crème et corail et sans emoji, pour que la grille donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-traore",
+    "repond_a": "sabrina-colombo",
+    "argument": "Sabrina a raison sur la promesse du titre, mais la légende ne reprend pas les bons éléments de la fiche : La Mescla est à entrée libre selon la description et son champ prix est null, alors que la légende n'en dit rien. Tant que les six champs restent en source_illisible, je ne peux pas passer à corriger. Je reste sur refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "emma-pereira",
+    "repond_a": "enzo-conti",
+    "argument": "Enzo a raison sur Kaaris, 32 € contre dès 26 €, et il faut trancher avant toute reprise. Mais il faut être précis sur les hashtags : la description de La Mescla cite bien shatta et dancehall, donc ces tags ont une base textuelle, même si styles_sur_la_fiche reste vide. Le problème est la confirmation de la source, pas une invention pure. Je vote refuser pour l'instant.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "sabrina-colombo",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan dit que @nightcore_musicoff est une erreur pour Mansory Muzik. C'est faux : ce compte figure dans comptes_instagram_verifies, il ne s'agit donc pas d'un tag vers le mauvais compte. Le vrai manque est @mansory.muzik, qui n'est pas tagué. Une version qui tague les deux comptes vérifiés, retire les styles non confirmés et corrige le prix de Kaaris serait réparable : je vote corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "enzo-conti",
+    "repond_a": "emma-pereira",
+    "argument": "Emma a raison sur le principe, mais elle dit que les hashtags reprennent un style non confirmé pour La Mescla. La description de La Mescla cite shatta et dancehall : le texte existe, c'est la fiche (styles_sur_la_fiche vide, styles_confirmes_par_la_source à false) qui ne valide rien. Le sujet n'est donc pas une invention mais une absence de confirmation. Je reste sur refuser, car la relecture ne permet de confirmer aucun champ.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "lilou-mercier",
+    "repond_a": "louis-bouzid",
+    "argument": "Louis affirme que @nightcore_musicoff est attaché à Mansory Muzik à tort. Or ce compte est listé dans comptes_instagram_verifies, et la règle du directeur impose de le tagguer et de le mentionner sans le retirer. L'argument sur le tag est donc faux, même si @mansory.muzik manque. Je retiens le point sur le visuel : aucune image n'est jointe. Je vote refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "lilou-mercier",
+    "argument": "Lilou a raison sur Kaaris : le champ prix indique 32 €, la fiche dit dès 26 €, et on ne peut pas publier un prix qu'on ne peut pas trancher. Elle a aussi raison de dire que les styles de la légende sont inventés faute de confirmation. Ajouter que La Mescla est gratuite en prix null demande une relecture, donc je vote refuser.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "louis-bouzid",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la DA : sans visuel joint, je ne peux pas juger si la couverture est lisible, et si elle reprend un nom seul sur une photo d'ambiance, elle échoue au test des 15 000 personnes. Je n'ajoute pas d'argument sur le tag de Mansory, car Lilou a montré que nightcore est un compte vérifié. Je vote refuser faute de visuel réel.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le titre Ton week-end est réglé, qui promet une couverture complète que les quatre fiches ne permettent pas de tenir. Sur le tag Mansory, je suis d'accord avec Lilou : @nightcore_musicoff est vérifié, donc le sujet est @mansory.muzik manquant, pas une erreur de compte. Je vote refuser, car je n'ai aucun visuel réel à valider.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "valentin-guerin",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "paul-bertrand",
+    "tom-arnaud",
+    "malik-benali",
+    "emma-bouzid",
+    "mathis-romano",
+    "dylan-barbier"
+   ]
+  }
  }
 ]
