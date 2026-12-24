@@ -886,7 +886,9 @@ export const MENU_SI_NON_VIDE = new Set(['soirees-etudiantes/']);
 let COMPTES_NAV_PRETS = false; // compteurs pas encore calculés (rendu hors construction) : on ne retire rien
 export const lienMenuVisible = (d, comptes = COMPTES_NAV_PRETS ? COMPTES_NAV : null) => !MENU_SI_NON_VIDE.has(d) || !comptes || (comptes[d] || 0) > 0;
 // Nuit d'une soirée (clé de la pastille « Ce soir ») : son jour, ou la veille si elle commence avant 6 h (heure de Paris).
-export const nuitDe = (x) => (!x.heureInconnue && heureParis(x.debut) < 6 && x.jour ? new Date(Date.parse(`${x.jour}T12:00:00Z`) - 864e5).toISOString().slice(0, 10) : x.jour);
+// 24/12/2026 (scénario « pastille Ce soir à 2 h », 3 pour 2) : la nuit se lit sur l'heure de début réelle (début - 6 h, à Paris), jamais
+// sur x.jour moins un jour : x.jour est déjà le jour de l'affiche pour un début avant 4 h (nuitDeLAffiche), d'où un jour de trop.
+export const nuitDe = (x) => (!x.heureInconnue && heureParis(x.debut) < 6 && x.jour ? new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(Date.parse(x.debut) - 6 * 3600e3)) : x.jour);
 let NAV_FINS = {}; // fins (minutes depuis 1970, séparées par des virgules) des soirées de chaque compteur qui finissent dans les 48 h
 // Fins (ms → minutes) des soirées d'une liste qui se terminent avant t + 48 h : fin publiée ou de spectacle (finAffichage), sinon début + 6 h
 // (même durée que le navigateur). Chaîne vide si aucune.

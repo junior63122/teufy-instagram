@@ -110,3 +110,10 @@ test('AG-03 : « Concerts · Live » et les autres styles donnent les mêmes soi
   assert.equal(A.styleOkRech(new Set(['live']), [], 'live'), true);
   assert.equal(A.styleOkRech(new Set(['live']), [], ''), false, 'data-sv vide : la traduction (« live wines ») ne fait plus entrer une soirée');
 });
+
+test('B-09 (fusion du 24/12) : une recherche vide reste vide sur le site français (plus de « free entry » qui cachait toutes les soirées)', () => {
+  const app = readFileSync(new URL('../site/app.js', import.meta.url), 'utf8');
+  const l = app.split('\n').find((x) => x.startsWith('const aliasRech'));
+  assert.ok(l && !l.includes('/$^/'), 'motif qui accepte une chaîne vide');
+  for (const s of ['', 'house', 'free party']) assert.equal(s.replace(/(?!)/, '$1free entry'), s);
+});

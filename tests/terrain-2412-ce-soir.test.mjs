@@ -108,3 +108,13 @@ test('terrain 24/12 : aides partagées des statuts de lieux (OUV, VT, lireSaison
   assert.equal(A.lireSaison(''), null);
   assert.equal(A.VT({ classList: { contains: (c) => c === 'hors-type' } }), false);
 });
+
+test('24/12 : la nuit d\'une soirée qui commence à minuit est celle de son affiche, jamais la veille de plus (pastille Ce soir)', async () => {
+  const { nuitDe } = await import('../src/site.mjs');
+  // La Sauvagerie de Noël : affiche du 25, début le 26 à 0 h (Paris), déjà rangée au 25 par nuitDeLAffiche.
+  assert.equal(nuitDe({ jour: '2026-12-25', debut: '2026-12-25T23:00:00.000Z' }), '2026-12-25');
+  // After du dimanche matin à 5 h, rangé à sa date : nuit du samedi.
+  assert.equal(nuitDe({ jour: '2026-12-27', debut: '2026-12-27T04:00:00.000Z' }), '2026-12-26');
+  assert.equal(nuitDe({ jour: '2026-12-24', debut: '2026-12-24T21:00:00.000Z' }), '2026-12-24');
+  assert.equal(nuitDe({ jour: '2026-12-26', debut: '2026-12-26T01:00:00.000Z', heureInconnue: true }), '2026-12-26');
+});

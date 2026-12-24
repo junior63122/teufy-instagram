@@ -1469,7 +1469,7 @@ const MOTS_SORTIE = new Set('sort sors sortons bouger soire soires soiree soiree
 const PAS_GENERIQUE = new Set('boite boites club clubs matin morning mattina'.split(' '));
 function phraseGenerique(q) { const ws = String(q || '').split(/[^a-z0-9]+/).filter(Boolean); return ws.length > 0 && ws.some((w) => MOTS_SORTIE.has(w)) && ws.every((w) => MOTS_SORTIE.has(w) || (VIDES_RECHERCHE.has(w) && !PAS_GENERIQUE.has(w))); }
 // B-09 (terrain 24/12) : hors du site français, « free party » = soirée gratuite (en français : la rave, techno).
-const aliasRech = (q) => { const x = ALIAS_RECH.reduce((y, [re, v]) => y.replace(re, v), String(q || '').replace(globalThis.document && document.documentElement.lang !== 'fr' ? /(^| )free part(y|ies)(?= |$)/g : /$^/, '$1free entry')); return phraseGenerique(x) ? 'cette semaine' : x; };
+const aliasRech = (q) => { const x = ALIAS_RECH.reduce((y, [re, v]) => y.replace(re, v), String(q || '').replace(globalThis.document && document.documentElement.lang !== 'fr' ? /(^| )free part(y|ies)(?= |$)/g : /(?!)/, '$1free entry')); return phraseGenerique(x) ? 'cette semaine' : x; };
 // Panel tour 24 : avec un mot de boîte / club, les soirées
 // dans une boîte (nom d'un club de l'index écrit sur la soirée) passent devant. noms : noms des clubs (texte a-z0-9, 4 lettres ou plus).
 const NOMS_CLUB_COMMUNS = /^(village|plage|port|quai|place|centre|garden|jardin|beach|theatre|casino|palais|club|bar|house|disco|live|loft|studio|factory|cave|caves|terrasse)$/;
