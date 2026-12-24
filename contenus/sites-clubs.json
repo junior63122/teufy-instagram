@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T10:23:12.636Z",
+ "maj": "2026-12-24T00:17:17.861Z",
  "evenements": [
   {
    "source": "site-club",
@@ -57,11 +57,6 @@
   }
  ],
  "sites": {
-  "https://nikkibeach.com/monte-carlo/": {
-   "lieu": "Nikki Beach Monte-Carlo",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://www.montecarlosbm.com/fr/nightlife/jimmyz-monte-carlo": {
    "lieu": "Jimmy’z",
    "erreur": "HTTP 403"
@@ -70,18 +65,23 @@
    "lieu": "Gustave",
    "erreur": "HTTP 403"
   },
+  "https://nikkibeach.com/monte-carlo/": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
-  },
-  "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
-   "lieu": "Club Discothèque",
-   "erreur": "HTTP 403"
   },
   "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
    "lieu": "Doppio Malto",
    "pages": 1,
    "soirees": 0
+  },
+  "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
+   "lieu": "Club Discothèque",
+   "erreur": "HTTP 403"
   },
   "https://www.highclub.fr": {
    "lieu": "High Club",
@@ -107,14 +107,19 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.waynesbar-restaurant.com": {
-   "lieu": "Wayne’s Bar",
+  "https://www.club55.fr": {
+   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
   "https://www.boccamar.com": {
    "lieu": "Bocca Mar",
    "pages": 2,
+   "soirees": 0
+  },
+  "https://www.waynesbar-restaurant.com": {
+   "lieu": "Wayne’s Bar",
+   "pages": 1,
    "soirees": 0
   },
   "https://movida.today": {
@@ -129,11 +134,6 @@
   },
   "https://quai-ouest-pub.fr": {
    "lieu": "Quai Ouest Pub",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.club55.fr": {
-   "lieu": "Club 55",
    "pages": 1,
    "soirees": 0
   },
@@ -152,37 +152,33 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.hilton.com/fr/hotels/ncecspy-canopy-cannes/": {
-   "lieu": "Canopy by Hilton Rooftop",
-   "erreur": "HTTP 403"
-  },
-  "https://www.achills.com": {
-   "lieu": "Achill’s",
-   "pages": 2,
-   "soirees": 0
-  },
   "https://hydebeachcannes.com": {
    "lieu": "Hyde Beach Cannes",
    "pages": 1,
    "soirees": 0
-  },
-  "http://www.pampam.fr": {
-   "lieu": "Le Pam Pam",
-   "erreur": "HTTP 403"
   },
   "https://www.lecigalon.com": {
    "lieu": "Le Cigalon Plage",
    "pages": 1,
    "soirees": 0
   },
-  "https://juanbynight.com": {
-   "lieu": "Zapata Mexican Bar",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://baolicannes.com": {
    "lieu": "Bâoli",
    "pages": 5,
+   "soirees": 0
+  },
+  "https://www.achills.com": {
+   "lieu": "Achill’s",
+   "pages": 2,
+   "soirees": 0
+  },
+  "http://www.pampam.fr": {
+   "lieu": "Le Pam Pam",
+   "erreur": "HTTP 403"
+  },
+  "https://juanbynight.com": {
+   "lieu": "Zapata Mexican Bar",
+   "pages": 1,
    "soirees": 0
   },
   "https://butterflymandelieu.fr": {
@@ -195,23 +191,28 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://latelierjoseph.com": {
+   "lieu": "L’Atelier Joseph",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://villadjunah.com": {
    "lieu": "Villa Djunah (Gardens & Beach)",
    "pages": 1,
    "soirees": 0
-  },
-  "https://www.larascassemontecarlo.com/": {
-   "lieu": "La Rascasse",
-   "erreur": "fetch failed"
   },
   "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/": {
    "lieu": "O’Sullivans Mandelieu (By The Beach)",
    "pages": 5,
    "soirees": 0
   },
-  "https://latelierjoseph.com": {
-   "lieu": "L’Atelier Joseph",
-   "pages": 1,
+  "https://www.larascassemontecarlo.com/": {
+   "lieu": "La Rascasse",
+   "erreur": "fetch failed"
+  },
+  "https://amazonicorestaurant.com/monaco/": {
+   "lieu": "Amazónico Monte-Carlo",
+   "pages": 3,
    "soirees": 0
   },
   "https://lanotebleue.mc": {
@@ -219,23 +220,8 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://amazonicorestaurant.com/monaco/": {
-   "lieu": "Amazónico Monte-Carlo",
-   "pages": 3,
-   "soirees": 0
-  },
   "https://zeits-bar.com": {
    "lieu": "Zeits Bar",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.rhumerieferdinand.com": {
-   "lieu": "Rhumerie Ferdinand",
-   "pages": 2,
-   "soirees": 0
-  },
-  "https://www.hotel-med-menton.com": {
-   "lieu": "Le Roof Top du Méditerranée",
    "pages": 1,
    "soirees": 0
   },
@@ -243,9 +229,9 @@
    "lieu": "Bar Américain (Hôtel de Paris)",
    "erreur": "fetch failed"
   },
-  "https://www.grandhoteldauphine.com/": {
-   "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
-   "pages": 1,
+  "https://www.rhumerieferdinand.com": {
+   "lieu": "Rhumerie Ferdinand",
+   "pages": 2,
    "soirees": 0
   },
   "https://brasseriedemonaco.com": {
@@ -255,6 +241,16 @@
   },
   "https://alfredhotels.com/basta-pinsa/": {
    "lieu": "Rooftop Basta Pinsa (Alfred Hotels)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.hotel-med-menton.com": {
+   "lieu": "Le Roof Top du Méditerranée",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.grandhoteldauphine.com/": {
+   "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
    "pages": 1,
    "soirees": 0
   },
@@ -283,17 +279,21 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.ingeprim.com/le-rooftop-hyeres/": {
-   "lieu": "Le Rooftop",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://kissclub.fr": {
    "lieu": "Kiss Club",
    "erreur": "fetch failed"
   },
   "https://lemaraisplage.com/": {
    "lieu": "Le Marais Plage",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.hilton.com/fr/hotels/ncecspy-canopy-cannes/": {
+   "lieu": "Canopy by Hilton Rooftop",
+   "erreur": "The operation was aborted due to timeout"
+  },
+  "https://www.ingeprim.com/le-rooftop-hyeres/": {
+   "lieu": "Le Rooftop",
    "pages": 1,
    "soirees": 0
   },

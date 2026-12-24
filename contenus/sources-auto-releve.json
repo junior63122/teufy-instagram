@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T10:23:29.308Z",
+ "maj": "2026-12-24T00:17:34.956Z",
  "evenements": [
   {
    "source": "source-auto",
@@ -286,14 +286,14 @@
   },
   {
    "source": "source-auto",
-   "name": "Nouvel An : Je Dis Techno + After",
+   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Je Dis Techno",
-   "city": "Nice",
+   "venue": "Casino de Beaulieu",
+   "city": "Beaulieu-sur-Mer",
    "address": "",
-   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
+   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -304,14 +304,14 @@
   },
   {
    "source": "source-auto",
-   "name": "31 · THE OTHER SIDE · NEW YEAR’S EVE · SKY CLUB",
+   "name": "Nouvel An : Je Dis Techno + After",
    "start": "2026-12-31T22:00:00.000Z",
    "end": null,
-   "venue": "Casino de Beaulieu",
-   "city": "Beaulieu-sur-Mer",
+   "venue": "Je Dis Techno",
+   "city": "Nice",
    "address": "",
-   "url": "https://lupop.fr/sortir/beaulieu-sur-mer/evenement/31-the-other-side-new-years-eve-sky-club",
-   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/4E3484E1-9F4E-46A5-9DC4-17CFF7B7A8B8_hwu4tq.png",
+   "url": "https://lupop.fr/sortir/nice/evenement/nouvel-an-je-dis-techno-after",
+   "image": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
    "price": null,
    "tags": [],
    "description": "",
@@ -471,11 +471,11 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
-   "heure_inconnue": true
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
   },
   {
    "source": "source-auto",
@@ -492,11 +492,11 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "22 bis Rue Benoît Bunico, 06300 Nice",
-   "heure_inconnue": true
+   "_lieu_source": "22 bis Rue Benoît Bunico, 06300 Nice"
   },
   {
    "source": "source-auto",
@@ -513,11 +513,11 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
-   "heure_inconnue": true
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
   },
   {
    "source": "source-auto",
@@ -534,10 +534,10 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -554,11 +554,11 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "8 Rue Sacha-Guitry, Nice",
-   "heure_inconnue": true
+   "_lieu_source": "8 Rue Sacha-Guitry, Nice"
   },
   {
    "source": "source-auto",
@@ -575,12 +575,12 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
    "_lieu_source": "45 Promenade des Anglais, Nice",
-   "_titre_source": "New Year 2027 @ High Club",
-   "heure_inconnue": true
+   "_titre_source": "New Year 2027 @ High Club"
   },
   {
    "source": "source-auto",
@@ -597,10 +597,10 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -617,11 +617,11 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
    "confiance": 0.85,
-   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
-   "heure_inconnue": true
+   "_lieu_source": "16 rue Benoit Bunico, Vieux Nice"
   },
   {
    "source": "source-auto",
@@ -638,10 +638,10 @@
    ],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "beehiveevents.app",
    "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -695,10 +695,10 @@
    "tags": [],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -713,6 +713,7 @@
    "tags": [],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
    "confiance": 0.85,
@@ -720,8 +721,7 @@
     "Fito",
     "Latin Xperience"
    ],
-   "_artistes_du_titre": true,
-   "heure_inconnue": true
+   "_artistes_du_titre": true
   },
   {
    "source": "source-auto",
@@ -736,10 +736,10 @@
    "tags": [],
    "description": "",
    "popularite": null,
+   "heure_inconnue": true,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   },
   {
    "source": "source-auto",
@@ -757,10 +757,10 @@
    "artistes": [
     "DJ Anael"
    ],
+   "heure_inconnue": true,
    "source_site": "salsa06.com",
    "source_auto": "https://www.salsa06.com",
-   "confiance": 0.85,
-   "heure_inconnue": true
+   "confiance": 0.85
   }
  ],
  "sources": {
