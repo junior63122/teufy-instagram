@@ -543,7 +543,7 @@
   },
   {
    "jour": "2026-12-25",
-   "le": "2026-12-25T21:56:21.400Z",
+   "le": "2026-12-25T22:07:53.462Z",
    "passages": [
     "02:40",
     "09:13",
@@ -560,7 +560,8 @@
     "19:13",
     "21:14",
     "21:15",
-    "21:56"
+    "21:56",
+    "22:07"
    ],
    "ok": [
     "incontournables-commercial : en ligne et conforme (https://www.instagram.com/p/DhYLTzWJYvN/)",
@@ -569,8 +570,7 @@
     "story question : 1 image(s) en ligne",
     "story coeur : 1 image(s) en ligne"
    ],
-   "problemes": [],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   "problemes": []
   }
  ]
 }
