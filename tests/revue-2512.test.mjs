@@ -13,3 +13,12 @@ test('25/12 : une soirée « source_illisible » ou pas encore relue porte dans 
   assert.match(vide.sens, /pas un motif de refus/);
   for (const t of Object.values(SENS_RELECTURE)) assert.match(t, /pas un motif de refus/);
 });
+
+test('comité du 25/12 (techno-debut-janvier, avis simulés) : liste techno le samedi 02/01 à la place du post libre, pas le jeudi 31/12', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { extrasDu } = await import('../src/reactif.mjs');
+  const plan = JSON.parse(readFileSync(new URL('../contenus/planning-auto.json', import.meta.url), 'utf8'));
+  const j2 = extrasDu(plan, '2027-01-02');
+  assert.ok(j2.some((x) => x.type === 'incontournables' && x.variante === 'techno' && x.remplace === 'post'));
+  assert.ok(extrasDu(plan, '2026-12-31').some((x) => x.type === 'libre' && x.remplace === 'post'));
+});

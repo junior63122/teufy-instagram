@@ -1808,7 +1808,9 @@
     ],
     "par": "Rayan Gomez (Direction marketing)",
     "le": "2026-12-25"
-   }
+   },
+   "applique_le": "2026-12-25",
+   "application": "Contrôle du soir (Claude) : contenus/planning-auto.json, liste techno (incontournables techno) le samedi 02/01/2027 à la place du post libre, le réel du samedi garde sa place ; le jeudi 31/12 reçoit un post libre au lieu de la liste techno, pour garder les grosses dates de début janvier pour le 02/01 (règle des 10 jours). Conditions du comité tenues par le code : 3 affiches officielles minimum, comptes vérifiés, DA, faits de la fiche seulement, comité avant publication. Test : tests/revue-2512.test.mjs."
   }
  ]
 }

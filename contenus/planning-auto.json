@@ -40,6 +40,21 @@
       "variante": "2026-12-26-reel-samedi",
       "raison": "Réel du samedi en vraies vidéos de soirée (Mixkit, licence libre), préparé le 24/12 ; soirées du 26/12 confirmées sur leur page officielle. En plus du post du jour (2 publications au plus).",
       "cree_le": "2026-12-24T13:46:26.554Z"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "incontournables",
+      "variante": "techno",
+      "raison": "Décision du comité marketing simulé du 25/12/2026 (question techno-debut-janvier) : liste « premières soirées techno de l’année » le samedi 02/01, à la place du post libre, en plus du réel du samedi (l’an dernier, le 02/01/2026 : 3 821 comptes). Au moins 3 affiches officielles, sinon le secours habituel.",
+      "cree_le": "2026-12-25T19:41:33.455Z",
+      "remplace": "post"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "libre",
+      "raison": "Même décision : la liste techno n’est pas publiée le jeudi 31/12 (soir du réveillon, public absent des réseaux) pour garder les grosses dates techno de début janvier pour le 02/01 (règle des 10 jours sans répéter une soirée). Post libre ce jour-là.",
+      "cree_le": "2026-12-25T19:41:33.455Z",
+      "remplace": "post"
     }
   ],
   "jours": {
