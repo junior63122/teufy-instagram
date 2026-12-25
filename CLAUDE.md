@@ -76,7 +76,21 @@ Pour un audit complet de ce projet : suis `../source-de-verite/prompts/crash-tes
   Groq et Tavily (gratuits) restent permis partout. Reconstruction du site : Groq d'abord, Gemini en secours secondaire ; dépense
   secondaire étalée sur la journée (15 % du budget à 8 h, 75 % à 22 h), le reste gardé pour les publications (24/11/2026).
   Rôles (directeur, 24/11/2026) : Gemini = marketing (images, scénarios et légendes des réels, option `marketing` de `json`) ;
-  Claude = analyse et stratégie ; Groq = le quotidien. Commentaires Instagram : le directeur répond lui-même pour le moment.
+  Claude = analyse et stratégie ; Groq = le quotidien. **Commentaires et messages : le robot modère et répond** (fondateur,
+  25/12/2026, 22 h 04, sur la proposition de laisser le robot lire les messages, répondre et corriger les erreurs signalées :
+  « fais-le toi-même ») : `src/moderation.mjs`, `config.json` `moderation`, état `contenus/moderation.json`. Commentaires des posts
+  Instagram (14 jours), messages privés Instagram, et page Facebook teufy_official (100254999368619, jamais 100081867996808) si
+  `facebook.actif`. Spam et insultes masqués, jamais supprimés ; plainte, litige, argent, presse, partenariat, données
+  personnelles : aucune réponse, note pour le directeur (`equipe/journal.md`, liste « directeur ») ; signalement d'erreur relu
+  contre la source (`src/relecture.mjs`) : erreur confirmée = fiche corrigée (`contenus/relecture.json`) et bonne info dans la
+  réponse, sinon « on vérifie », jamais d'affirmation ; question simple : réponse tirée de la fiche, avec le lien du site.
+  Semaine de validation jusqu'au 01/01/2027 inclus (`moderation.validation_jusqu_au`) : chaque réponse passe au comité (avis
+  simulés) et ne part que s'il la valide ; ensuite, questions simples et corrections confirmées partent seules, le reste au
+  comité. IA du comité (Gemini, puis Claude Haiku), passages automatiques seulement, **jamais Groq**. Tutoiement, 2 phrases au
+  plus, sans emoji, sans fausse rareté, sans promesse, sans tag ; messages privés seulement dans la fenêtre de 24 h de Meta.
+  Permission manquante sur le jeton : une ligne dans `contenus/controle-publication.json` (champ `moderation`), rien ne bloque.
+  `src/commentaires.mjs` s'arrête de lui-même quand la modération est active. Historique : jusqu'au 25/12/2026, « Commentaires
+  Instagram : le directeur répond lui-même pour le moment. »
 - **Les publications passent toujours** (sauf refus du comité marketing, règle du 10/12/2026 ci-dessus) : le plafond IA du jour ne doit jamais empêcher de créer ou de poster
   (TEUFY_PUBLICATION=1 : dépassement du plafond du jour en exception ; sans IA du tout, carrousel des soirées de secours).
 - **Série animée Le Grand Débat** (« Et toi, t'aurais fait quoi ? » abandonnée le 16/11/2026) : produire les épisodes avec le moteur de `riviera-studio` et

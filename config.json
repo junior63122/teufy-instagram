@@ -338,7 +338,15 @@
   },
   "commentaires": {
     "actif": false,
-    "explication": "Toutes les 30 min (workflow de veille) : réponse aux nouveaux commentaires des 14 derniers jours, dans le ton Teufy, uniquement avec les infos du post (src/commentaires.mjs). Spam et insultes ignorés. Suivi : contenus/commentaires.json. Désactivé le 8 novembre 2026 : le jeton n'a pas la permission instagram_manage_comments. Pour l'activer : ajouter cette permission à l'app Meta, régénérer IG_ACCESS_TOKEN, puis remettre actif à true."
+    "explication": "REMPLACÉ le 25/12/2026 par la modération (config moderation, src/moderation.mjs) : ne pas réactiver (src/commentaires.mjs s'arrête de lui-même quand moderation.actif est vrai, pour ne jamais répondre deux fois). Historique : toutes les 30 min (workflow de veille), réponse aux commentaires des 14 derniers jours avec les infos du post ; désactivé le 8 novembre 2026 faute de la permission instagram_manage_comments."
+  },
+  "moderation": {
+    "actif": true,
+    "validation_jusqu_au": "2027-01-01",
+    "max_reponses_passage": 10,
+    "max_messages_ia": 30,
+    "jours_posts": 14,
+    "explication": "Fondateur, 25/12/2026, 22 h 04 : « fais-le toi-même » (lire les commentaires et les messages, répondre, corriger quand des gens signalent des erreurs). À chaque passage horaire automatique (src/moderation.mjs) : commentaires des posts Instagram des 14 derniers jours, messages privés Instagram, et page Facebook teufy_official si facebook.actif. Spam et insultes masqués (jamais supprimés) ; plainte, litige, argent, presse, partenariat, données personnelles : aucune réponse, note pour le directeur (equipe/journal.md, contenus/moderation.json « directeur ») ; signalement d'erreur relu contre la source (src/relecture.mjs) : erreur confirmée = fiche corrigée (contenus/relecture.json) et bonne info dans la réponse, sinon « on vérifie » ; question simple = réponse tirée de la fiche, avec le lien du site. Jusqu'au validation_jusqu_au inclus, chaque réponse passe au comité (avis simulés) et ne part que s'il la valide ; ensuite, questions simples et corrections confirmées partent seules, le reste au comité. IA du comité (Gemini puis Claude Haiku), jamais Groq. Tutoiement, 2 phrases au plus, sans emoji, sans fausse rareté, sans promesse, sans tag ; messages privés seulement dans les 24 h. Permissions du jeton nécessaires : instagram_manage_comments, instagram_manage_messages, pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts ; s'il en manque, une ligne dans contenus/controle-publication.json (champ moderation), rien ne bloque. actif: false coupe tout."
   },
   "facebook": {
     "actif": false,

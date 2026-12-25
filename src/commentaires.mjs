@@ -23,6 +23,8 @@ const MAX = 25;
 
 const ig = igConfig();
 if (!ig) { console.log('Commentaires : IG_ACCESS_TOKEN / IG_USER_ID absents.'); process.exit(0); }
+// 25/12/2026 : remplacé par la modération (src/moderation.mjs) : jamais deux robots qui répondent aux mêmes commentaires.
+if (config.moderation?.actif === true) { console.log('Commentaires : remplacé par la modération (src/moderation.mjs, config.moderation).'); process.exit(0); }
 if (config.commentaires?.actif === false) { console.log('Commentaires : désactivé (config.commentaires.actif).'); process.exit(0); }
 
 let moi = '';
