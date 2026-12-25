@@ -325,3 +325,7 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-25 10:47 (avis simulés)
 
 - techno-debut-janvier : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
+
+## Questions tranchées par le comité, 2026-12-25 11:13 (avis simulés)
+
+- techno-debut-janvier : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
