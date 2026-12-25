@@ -14151,5 +14151,62 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.69959,7.28285": {
+  "le": "2026-12-25T15:23:39.241Z",
+  "parkings": [
+   {
+    "nom": "Parking Arson",
+    "type": "underground",
+    "payant": true,
+    "m": 336
+   },
+   {
+    "nom": "Parking Port Lympia",
+    "type": "underground",
+    "payant": true,
+    "m": 346
+   },
+   {
+    "nom": "Promenade des Arts",
+    "type": "underground",
+    "payant": true,
+    "m": 408
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Port Lympia",
+    "type": "bus",
+    "m": 167,
+    "lignes": "15;30;33;33S;38;57"
+   },
+   {
+    "nom": "Garibaldi / Le Château",
+    "type": "bus",
+    "m": 175,
+    "lignes": "98"
+   },
+   {
+    "nom": "Port Lympia",
+    "type": "tram",
+    "m": 190,
+    "lignes": ""
+   },
+   {
+    "nom": "Garibaldi - Le Château",
+    "type": "tram",
+    "m": 191,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 76
+  },
+  "taxi": {
+   "nom": "",
+   "m": 274
+  }
  }
 }
