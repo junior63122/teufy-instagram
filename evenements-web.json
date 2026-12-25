@@ -360,14 +360,16 @@
       "sources_sites": [
         "Shotgun.live",
         "Shotgun",
-        "Instagram"
+        "Instagram",
+        "instagram.com"
       ],
       "images_autres": [
         "https://assets.shotgun.live/image/upload/v1795197080/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
         "https://assets.shotgun.live/image/upload/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
         "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_auto:good/production/artworks/16.02_3_fo2znq.png",
         "https://assets.shotgun.live/image/upload/c_limit,w_384,fl_lossy,f_webp,q_5/production/artworks/D93C7F72-4212-4546-ABE6-95FAE704B1E3_rlltyd.png",
-        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A"
+        "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/933408633_18078460817766120_2684546156133153018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=52mtYo4j04gQ7kNvwE4ooLM&_nc_oc=AdqXK4BqhMXTCCS-pcoDZuwOYwfDKg8iDQ6_nyoFfJ_3NMSoQWFd4Hs6NO1iyT_y0X8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u6dBr5JOO_fYXPvSimQTuQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkG49RBH999dgVdMbYhzhrufntAuu95LWYmDpmtWGKLA&oe=6B12E43A",
+        "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958155145_18081473660766120_8921549526124224169_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u3FwtXOGIuoQ7kNvwEqc_jw&_nc_oc=Adrt7Y7-LhIPCqNoyjWGU1saoWwJnCd8wGNX58S8O2k_FqUdQcjpDBnvTJ3BJO9TMU4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8iZ_IApTfXwTklGgNhR85A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW7YadA5NA8IgjWqoFCgwpJcUNfPcA1vq9Gzjd0q_-qtw&oe=6B3445D4"
       ],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
@@ -376,7 +378,8 @@
       "url_verifiee": "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after",
       "offres_verifiees": [
         "https://shotgun.live/fr/events/nouvel-an-je-dis-techno-after"
-      ]
+      ],
+      "via_veille": true
     },
     {
       "source": "web",
