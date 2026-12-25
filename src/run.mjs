@@ -235,6 +235,20 @@ if (cible === 'controle') {
     const b = S.bilanStory(st, histo.find((x) => x.jour === jour && x.type === st.type), hPar);
     if (b.probleme) problemes.push(b.probleme); else lignes.push(b.ok);
   }
+  // Relais Facebook (25/12/2026) : reprise de chaque post des dernières 36 h pas encore en ligne et conforme sur teufy_official.
+  // Un échec Facebook ne devient un problème (étape en échec) qu'après l'heure limite ; permission manquante = simple ligne.
+  const facebook = [];
+  try {
+    const FB = await import('./facebook.mjs');
+    const fe = path.join(ROOT, 'contenus', 'facebook.json');
+    const etat = FB.lireEtat(fe);
+    for (const { cle, e } of await FB.reprendreFacebook(etat, FB.fbConfig(config), { now: NOW })) {
+      const b = FB.bilanFacebook(cle, e);
+      facebook.push(b.texte);
+      (b.probleme && passe ? problemes : lignes).push(b.texte);
+    }
+    await FB.ecrireEtat(fe, etat);
+  } catch (err) { facebook.push(`Facebook : contrôle impossible (${err.message.slice(0, 120)})`); lignes.push(facebook.at(-1)); }
   console.log(`Auto-contrôle du ${jour} (${hp[0]}h${String(hp[1]).padStart(2, '0')} à Paris) :`);
   for (const l of lignes) console.log(`  ok  ${l}`);
   for (const l of problemes) console.error(`::error::Auto-contrôle : ${l}`);
@@ -245,6 +259,7 @@ if (cible === 'controle') {
   const avant = journal.jours.find((x) => x.jour === jour);
   const passages = [...new Set([...(avant?.passages || []), NOW.toISOString().slice(11, 16)])].sort();
   journal.jours = [...journal.jours.filter((x) => x.jour !== jour), { jour, le: NOW.toISOString(), passages, ok: lignes, problemes }].slice(-30);
+  if (facebook.length) journal.jours.at(-1).facebook = facebook; // relais Facebook du passage (25/12/2026)
   await writeFile(fj, JSON.stringify(journal, null, 1) + '\n');
   if (problemes.length) process.exitCode = 1;
   else if (!ig) console.log('  Aucun manque dans le journal, mais rien n\'a été relu sur Instagram (pas d\'accès) : ce n\'est pas une preuve.');
@@ -1369,6 +1384,25 @@ async function publishPrepared(id) {
   }
   entreeHist.verifie = verif.problemes.length ? verif.problemes : true;
   await writeFile(HIST_FILE, JSON.stringify(hist.slice(-300), null, 2));
+  // Relais sur la page Facebook teufy_official (fondateur, 25/12/2026 : « à partir de maintenant il faudra publier sur ces profils
+  // Facebook des publications et tout »). Tout en dernier : Instagram (post, relecture, stories) est déjà fait ; une panne Facebook
+  // est notée dans contenus/facebook.json et reprise par l'auto-contrôle, sans doublon. Jamais d'erreur levée ici.
+  if (!imagesFausses) {
+    try {
+      const FB = await import('./facebook.mjs');
+      const cfg = FB.fbConfig(config);
+      const fe = path.join(ROOT, 'contenus', 'facebook.json');
+      const etat = FB.lireEtat(fe), cle = `${id}|${p.date}`;
+      const pub = { ig_media: res.id, type: p.video ? 'reel' : p.images.length === 1 ? 'image' : 'carrousel', urls: p.video ? [url(p.video)] : p.images.map(url), legende: p.legende };
+      if (!etat.posts?.[cle]) { etat.posts = { ...(etat.posts || {}), [cle]: { ig_media: res.id, type: pub.type, urls: pub.urls, legende: FB.legendeFacebook(pub.legende), cree_le: new Date().toISOString(), tentatives: 0, etat: 'a_reprendre' } }; await FB.ecrireEtat(fe, etat); } // trace avant l'envoi : un arrêt ici sera repris
+      const e = await FB.relayerFacebook(cle, pub, etat, cfg);
+      await FB.ecrireEtat(fe, etat);
+      const b = FB.bilanFacebook(cle, e);
+      if (e.etat === 'permission_manquante' || e.etat === 'desactive') console.log(`::warning::[${id}] ${b.texte}`);
+      else if (b.probleme) console.error(`::warning::[${id}] ${b.texte}`);
+      else console.log(`[${id}] ${b.texte}`);
+    } catch (err) { console.error(`::warning::[${id}] relais Facebook impossible (${err.message}) : repris au prochain auto-contrôle.`); }
+  }
 }
 
 // GitHub Pages met 1 à 5 min à mettre les fichiers en ligne après le push.

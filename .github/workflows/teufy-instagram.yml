@@ -66,6 +66,7 @@ jobs:
       TIKTOK_CODE: ${{ secrets.TIKTOK_CODE }} # code de la page /tiktok/ (choisi par le directeur, jamais écrit dans le dépôt)
       ANTHROPIC_API_KEY: ${{ (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire') || inputs.exception_ia) && (secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_KEY || secrets.ANTHROPIC || secrets.CLAUDE_API_KEY || secrets.CLAUDE_KEY || secrets.CLAUDE) || '' }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN || secrets.INSTAGRAM_ACCESS_TOKEN || secrets.INSTAGRAM_TOKEN || secrets.IG_TOKEN || secrets.META_ACCESS_TOKEN || secrets.FB_ACCESS_TOKEN }}
+      FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN || '' }} # facultatif : sinon le relais Facebook prend IG_ACCESS_TOKEN (25/12/2026)
       IG_USER_ID: ${{ secrets.IG_USER_ID || secrets.INSTAGRAM_USER_ID || secrets.INSTAGRAM_ID || secrets.IG_ID || secrets.IG_ACCOUNT_ID || secrets.INSTAGRAM_ACCOUNT_ID }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY || secrets.PEXELS_KEY || secrets.PEXELS }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY || secrets.PIXABAY_KEY || secrets.PIXABAY }}
@@ -298,7 +299,7 @@ jobs:
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
           git diff --name-only --diff-filter=U | xargs -r git checkout HEAD -- # 16/12/2026 : un « autostash » en conflit bloquait toutes les sauvegardes suivantes
-          git add -A -- $(ls -d historique.json contenus/comptes-verifies.json contenus/budget-ia.json equipe 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
+          git add -A -- $(ls -d historique.json contenus/facebook.json contenus/comptes-verifies.json contenus/budget-ia.json equipe 2>/dev/null) || true # seulement les chemins existants (un seul absent bloquait tout)
           git diff --cached --quiet && exit 0
           git commit -m "Teufy Instagram : publié (${{ steps.choix.outputs.quoi }})"
           bash outils/pousser-historique.sh # fusion en cas de conflit ; échec visible sinon (doublon du 25/11/2026)
@@ -352,7 +353,7 @@ jobs:
           git config user.name "teufy-bot"
           git config user.email "teufy-bot@users.noreply.github.com"
           git diff --name-only --diff-filter=U | xargs -r git checkout HEAD -- # 16/12/2026 : un « autostash » en conflit bloquait toutes les sauvegardes suivantes
-          git add -A -- contenus/controle-publication.json
+          git add -A -- contenus/controle-publication.json $(ls -d contenus/facebook.json 2>/dev/null) # relais Facebook repris (25/12/2026)
           git diff --cached --quiet || { git commit -m "Teufy : auto-contrôle des publications [skip ci]"; git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done; }
           exit $CODE
 
