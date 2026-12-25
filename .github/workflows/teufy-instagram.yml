@@ -357,6 +357,22 @@ jobs:
           git diff --cached --quiet || { git commit -m "Teufy : auto-contrôle des publications [skip ci]"; git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done; }
           exit $CODE
 
+      # Modération des commentaires et messages (fondateur, 25/12/2026, 22 h 26 : « oui tu as mon autorisation ») :
+      # src/moderation.mjs lit, masque le spam, vérifie les erreurs signalées et répond après le comité. Jamais Groq.
+      - name: Modération des commentaires et messages
+        if: always() && (github.event_name == 'schedule' || startsWith(inputs.quoi, 'horaire'))
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          node src/moderation.mjs || true
+          git config user.name "teufy-bot"
+          git config user.email "teufy-bot@users.noreply.github.com"
+          git diff --name-only --diff-filter=U | xargs -r git checkout HEAD --
+          git add -A -- $(ls -d contenus/moderation.json contenus/relecture.json contenus/veille-technique.json contenus/controle-publication.json contenus/budget-ia.json equipe 2>/dev/null)
+          git diff --cached --quiet && exit 0
+          git commit -m "Teufy : modération des commentaires et messages [skip ci]"
+          git config merge.json3.driver "node outils/fusion-json.mjs %O %A %B"; for i in 1 2 3; do git pull --rebase -X theirs --autostash && git push && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+
       # Équipe marketing (directeur, 10/12/2026) : réunion du lundi (bilan des avis d'après les résultats, primes et sanctions,
       # salle de rédaction, revue du planning, veille). Passage programmé seulement (IA réservée aux robots).
       - name: Réunion de l'équipe marketing (lundi) et questions tranchées par le comité
