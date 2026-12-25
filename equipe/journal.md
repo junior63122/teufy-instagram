@@ -321,3 +321,7 @@ Aucun point.
 - 2026-12-25 10:43 UTC · incontournables-commercial--choix9 « Où sortir ce week-end » : **refuse** (pour 0, à corriger 8, contre 0) · faits non vérifiés : Soirée n°2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Nice (Vieux-Nice). Fait de lieu faux dans la légende. · equipe/comites/2026-12-25-incontournables-commercial--choix9.json
 - 2026-12-25 10:43 UTC · incontournables-commercial--choix9 « Où sortir ce week-end » : **valide** (pour 0, à corriger 8, contre 0) · La légende actuelle ne contient que des faits repris de la fiche de la soirée n°2 : samedi 26 à 21h00, Les Folies d'Edmonde à Nice, gratuit (prix 0 sur la fiche). Le hashtag #sortirmonaco a bien disparu, la soirée n°1 (Solly Smith, source illisible) et la soirée n°3 ne sont pas citées, aucun style a · equipe/comites/2026-12-25-incontournables-commercial--choix9.json
 - 2026-12-25 10:43 UTC · choix entre 2 posts : **incontournables-commercial--choix9** « Où sortir ce week-end » retenu (incontournables-commercial--choix8 valide -0.813 ; incontournables-commercial--choix9 valide 0.5)
+
+## Questions tranchées par le comité, 2026-12-25 10:47 (avis simulés)
+
+- techno-debut-janvier : pas tranchée ce passage (Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)), reprise au suivant.
