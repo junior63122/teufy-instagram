@@ -2,7 +2,7 @@
   "id": "incontournables-commercial",
   "type": "incontournables",
   "variante": "commercial",
-  "date": "2026-12-19",
+  "date": "2026-12-25",
   "images": [
     "carrousel-00.jpg",
     "carrousel-01.jpg",
@@ -10,235 +10,212 @@
     "carrousel-03.jpg",
     "carrousel-04.jpg"
   ],
-  "legende": "Ton 31 décembre à Nice et Monaco\n\nLes soirées du 31 décembre à Nice et Monaco, à envoyer au groupe pour choisir ensemble.\n\n→ Jeu 31 · Réveillon du Nouvel An · Magnolia Café, Nice · 18h00\n@magnoliacafenice\n→ Jeu 31 · New Years on the Beach · Club Sonore, Nice · 19h00\n@clubsonore_frenchriviera\n→ Jeu 31 · New Year’s Eve at La Rascasse · La Rascasse, Monaco · 22h00\n@larascassemc\n\nLe 31, on fait laquelle ? Enregistre le post pour ne pas oublier.\n\nTu cherches autre chose ? Plus de soirées sur teufyparty.com\n\nEnvoie-le à ton binôme de soirée.\n\n#TeufyParty #nouvelannice",
+  "legende": "Sortir ce week-end sur la Côte : samedi 26, Les Folies d'Edmonde à Nice, 21h00, gratuit. Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte. Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #sortirnice #cotedazur #teuf\n\nEnvoie-le à ceux avec qui tu sors.",
   "soirees": [
     {
       "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "Réveillon du Nouvel An",
-      "start": "2026-12-31T17:00:00.000Z",
-      "venue": "Magnolia Café",
-      "city": "Nice",
+      "source_site": "Instagram",
+      "name": "Solly Smith au Twiga Monte-Carlo",
+      "start": "2026-12-26T19:00:00.000Z",
+      "venue": "Twiga",
+      "city": "Monaco",
       "address": "",
-      "url": "https://www.instagram.com/p/DgF3JP3o8Nk/",
-      "image": "evenements/auto/2abcfb2d5d8c.jpg",
+      "url": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwGP51Lu&_nc_oc=Adqk0GEnR0WJ7CnvO96S6oLOssOjimYRGhxcSOF1uBGfCqF8J1Ms7qdrv62iqGFiPRY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lJSZTOmYfdUADj1jyo7BWg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXIy6OnIJPgHOGzqwYhiRomgPCfRtDP2wJa6Fdg-Nu52g&oe=6B2EDF18",
       "price": null,
       "tags": [
-        "cocktail",
-        "dîner"
+        "clubbing",
+        "house",
+        "electro",
+        "dinner‑party"
       ],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.9,
-      "accroche": "",
+      "description": "Le Twiga Monte-Carlo t'invite à poursuivre les célébrations festives entre dîner et dancefloor le samedi 26 décembre. Rendez-vous au Grimaldi Forum à Monaco pour prolonger l'ambiance des fêtes en musique.",
+      "public_cible": 0.65,
+      "confiance": 0.8,
+      "buzz": 0.55,
+      "buzz_raison": "Lieu réputé de la vie nocturne monégasque avec Solly Smith aux platines le week-end de Noël.",
+      "accroche": "Prolonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith.",
       "instagram": [
-        "magnoliacafenice"
+        "twigamontecarlo",
+        "solly_smith"
       ],
+      "styles_web": true,
       "offres": [],
       "billetterie_cherchee": true,
       "offres_cherchees": true,
-      "lien_verifie": "https://www.instagram.com/p/DgF3JP3o8Nk/",
-      "offres_verifiees": [
-        "https://teufyparty.com/en/soiree/reveillon-du-nouvel-an-2026-12-31"
+      "url_verifiee": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "lien_verifie": "https://www.instagram.com/p/DhNL1ATAM-w/",
+      "via_veille": true,
+      "sources_sites": [
+        "Instagram",
+        "instagram.com"
       ],
-      "styles_web": true,
-      "_lieu_source": "Magnolia Café, Nice",
-      "_lien_retire": [
-        "offres"
+      "images_autres": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958155385_18669207145026487_5718232629501365322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj8QmpAIK8AQ7kNvwG6aexS&_nc_oc=Adq3Tfu53mN0Wk-ksMOk7cTx2baogBsrXBU2Q_pt8kZverZd2rAh8qW7YmkQjxjPKUc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-gAAqaWuiV9IlpvYM8dOGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVWdf4tnT_Yk2PnXASvu875iyDfq13LwJM0VWlTEx43KQ&oe=6B2F87D8"
       ],
+      "_lieu_source": "Twiga Monte-Carlo",
+      "site_lieu": "https://www.twigamontecarlo.com",
+      "contact_lieu": {
+        "site": "https://www.twigamontecarlo.com/"
+      },
       "_relecture": {
         "statut": "source_illisible",
         "par": "Mélissa Ferrand (Relectrice)",
-        "le": "2026-12-18T07:18:31.904Z"
+        "le": "2026-12-25T07:19:29.898Z"
       },
       "enrichi": true,
       "verifie": true
     },
     {
-      "source": "web",
-      "source_site": "instagram.com",
-      "via_veille": true,
-      "name": "New Years on the Beach",
-      "start": "2026-12-31T18:00:00.000Z",
-      "venue": "Club Sonore",
+      "source": "eventbrite",
+      "name": "Live Music aux Folies d'Edmonde",
+      "start": "2026-12-26T20:00:00.000Z",
+      "end": "2026-12-26T23:00:00.000Z",
+      "venue": "Les Folies d'Edmonde",
       "city": "Nice",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhBA4IXgjN7/",
-      "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954438388_17921321256505737_907174545104451562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vOZek2Wlx9IQ7kNvwFfnZEh&_nc_oc=AdrGXHGLrxpEJN3pKtmwf_xLF_qLdNzVAGUtLUgVAIDyS-ePxrxbuqac441Eud9QQnQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=awqNbt4-T8mKsDzXl7meHA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXJqxdDMl4bPIQJ6fJxVeYhAf-t58TxlcfgHmqf5irBtg&oe=6B2996EC",
-      "price": null,
+      "address": "16 Rue Benoît Bunico 06300 Nice",
+      "url": "https://www.eventbrite.com/e/billets-live-music-aux-folies-dedmonde-2007419513804",
+      "image": "evenements/auto/65f7a5156a4c.jpg",
+      "price": 0,
       "tags": [],
-      "description": "",
-      "public_cible": 0.6,
-      "confiance": 0.8,
-      "accroche": "Réveillon sur la plage avec live & light, entrée réservée au 06 70 85 56 99",
-      "instagram": [
-        "clubsonore_frenchriviera"
-      ],
-      "url_verifiee": "https://www.instagram.com/p/DhBA4IXgjN7/",
-      "lien_verifie": "https://www.instagram.com/p/DhBA4IXgjN7/",
-      "_lieu_source": "Club Sonore, Nice",
-      "billetterie_organisateur": {
-        "url": "https://shotgun.live/venues/club-sonore",
-        "compte": "clubsonore_frenchriviera"
-      },
-      "contact_lieu": {
-        "instagram": "clubsonore_frenchriviera"
-      },
+      "description": "Musique live dans notre cave voûtée du XVIIe, Vieux-Nice.",
+      "popularite": null,
+      "texte_complet": "🇫🇷 Soirée musique live dans notre cave voûtée du XVIIe siècle, au cœur du Vieux-Nice : la scène tout près du public, une écoute directe, et toute la carte servie, cocktails maison et mocktails. Réservation de table conseillée.\n🇬🇧 Live music night in our 17th-century vaulted cellar in Old Town Nice: the stage right next to the audience, and the full menu served, house cocktails and mocktails. Table booking recommended.\nRéserver une table / Book a table : https://www.lesfoliesdedmonde.com/reservation/?source=eventbrite-livemusic#reservation-form\n📍 16 rue Benoît Bunico, Vieux-Nice",
+      "pays": "FR",
+      "organisateur": "Les Folies d'Edmonde",
+      "_lieu_source": "Les folies d'Edmonde",
       "_relecture": {
-        "statut": "source_illisible",
-        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-        "le": "2026-12-18T07:18:31.904Z"
+        "statut": "confirmee",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-23T12:25:39.840Z"
       },
       "enrichi": true,
       "verifie": true
     },
     {
-      "source": "web",
-      "source_site": "Instagram",
-      "name": "New Year’s Eve at La Rascasse",
-      "start": "2026-12-31T21:00:00.000Z",
-      "venue": "La Rascasse",
-      "city": "Monaco",
-      "address": "",
-      "url": "https://www.instagram.com/p/DhGBMlTAHqZ/",
-      "image": "evenements/auto/5e9ff8307dc0.jpg",
-      "price": 25,
+      "source": "source-auto",
+      "name": "Live Music",
+      "start": "2026-12-26T22:59:00.000Z",
+      "venue": "16 rue Benoit Bunico",
+      "city": "Vieux Nice",
+      "address": "16 rue Benoit Bunico, Vieux Nice",
+      "url": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+      "image": "evenements/auto/8048d0045ac7.jpg",
+      "price": null,
       "tags": [
-        "house",
-        "electro"
+        "concert"
       ],
-      "description": "Le 31 décembre, La Rascasse t’invite à fêter le passage à 2027 face aux feux d’artifice du port Hercule. Trois DJ sets te feront danser jusqu’au petit matin. Réserve ta table à 450 € pour 4 personnes (. Lieu de Monaco, ambiance électro‑house, dress code chic‑décontracté. Ouvert jusqu’à l’aube.",
-      "public_cible": 0.95,
-      "confiance": 0.9,
-      "buzz": 0.85,
-      "buzz_raison": "Lieu prestigieux, feu d’artifice, forte visibilité et tarif table très médiatisé.",
-      "accroche": "Feux d’artifice, 3 DJ sets et vue sur le port : le Réveillon ultime à La Rascasse.",
-      "instagram": [
-        "larascassemc"
-      ],
-      "styles_web": true,
-      "offres": [],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://www.instagram.com/p/DhGBMlTAHqZ/",
-      "lien_verifie": "https://www.instagram.com/p/DhGBMlTAHqZ/",
-      "_prix_cites": [
-        450,
-        25
-      ],
-      "_tags_retires": [
-        "techno"
-      ],
-      "site_lieu": "https://www.montecarlosbm.com/en/bar-nightclub-monaco/la-rascasse",
-      "contact_lieu": {
-        "instagram": "larascassemc"
-      },
+      "description": "",
+      "popularite": null,
+      "heure_inconnue": true,
+      "source_site": "beehiveevents.app",
+      "source_auto": "https://beehiveevents.app/fr/evenements/nice/decembre-2026",
+      "confiance": 0.85,
+      "_lieu_source": "16 rue Benoit Bunico, Vieux Nice",
       "_relecture": {
-        "statut": "source_illisible",
-        "par": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-        "le": "2026-12-19T07:15:08.189Z"
+        "statut": "confirmee",
+        "par": "Yanis Boudjema (Relecteur)",
+        "le": "2026-12-24T07:17:42.523Z"
       },
       "enrichi": true,
       "verifie": true
     }
   ],
-  "titre": "Ton 31 décembre sur la Côte",
-  "theme": "nouvel-an",
+  "titre": "Où sortir ce week-end",
   "tags": [
     [],
     [
-      "magnoliacafenice"
+      "twigamontecarlo",
+      "solly_smith"
     ],
-    [
-      "clubsonore_frenchriviera"
-    ],
-    [
-      "larascassemc"
-    ]
+    [],
+    []
   ],
   "collabs": [
-    "clubsonore_frenchriviera",
-    "larascassemc",
-    "magnoliacafenice"
+    "twigamontecarlo",
+    "solly_smith"
   ],
-  "photo": "vraies/techno-11",
+  "heure_utc": 16,
+  "photo": "vraies/foule-15",
   "ia": false,
-  "mise": "bandeau",
+  "mise": "affiche-haut",
   "choix": {
     "creneau": "16",
-    "seuil-qualite": 0.55,
+    "seuil-qualite": 0.65,
+    "titre-commercial": "fvehbq",
     "mise-couverture": "bas",
-    "intro-nouvel-an": "20sn5y",
-    "question-nouvel-an": "yl3dp1",
-    "suivre": "xlf2qa",
-    "site": "1p8scyo",
+    "intro-commercial": "4zxuz1",
+    "question-commercial": "1yehf49",
+    "suivre": "15xhszt",
+    "site": "v0kxs6",
     "hashtags-local": [
-      "#nouvelannice",
-      "#technonice"
+      "#sortirmonaco",
+      "#cotedazur"
     ],
     "hashtags-commercial": [
-      "#tekno",
-      "#plageselectroniques"
-    ]
+      "#nightclub",
+      "#teuf"
+    ],
+    "debat": "ia-2026-11-28-gvvzln"
   },
   "features": [
     "genre:commercial",
     "source:web",
-    "lieu:magnolia-cafe",
-    "ville:nice",
-    "prix:inconnu",
-    "horaire:jour",
-    "genre:commercial",
-    "source:web",
-    "lieu:club-sonore",
-    "ville:nice",
-    "prix:inconnu",
-    "horaire:jour",
-    "genre:commercial",
-    "source:web",
-    "lieu:la-rascasse",
+    "lieu:twiga",
     "ville:monaco",
-    "prix:moyen",
+    "prix:inconnu",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:eventbrite",
+    "lieu:les-folies-d-edmonde",
+    "ville:nice",
+    "prix:gratuit",
+    "horaire:nuit",
+    "genre:commercial",
+    "source:source-auto",
+    "lieu:16-rue-benoit-bunico",
+    "ville:vieux-nice",
+    "prix:inconnu",
     "horaire:nuit"
   ],
   "nb_images": 5,
   "story": "story.jpg",
+  "story_debat": "story-debat.jpg",
+  "debat": "ia-2026-11-28-gvvzln",
   "a_tester": [],
   "comite": {
     "decision": "valide",
-    "motif": "La légende actuelle ne contient aucun fait absent des fiches : titre « Ton 31 décembre à Nice et Monaco », jeudi 31 décembre, 18h00 Magnolia Café Nice, 19h00 Club Sonore Nice, 22h00 La Rascasse Monaco, noms des soirées conformes aux fiches. Le prix, les styles, l'after et le réveillon sur la plage ont été retirés du texte, et les comptes vérifiés sont tagués. Les votes de refus portent surtout sur la légende précédente et sur la règle des 10 jours, que la correction au 26/12 règle. La relecture incomplète est une réserve à lever avant publication, pas un motif de refus de la légende.",
+    "motif": "La légende actuelle ne contient que des faits repris de la fiche de la soirée n°2 : samedi 26 à 21h00, Les Folies d'Edmonde à Nice, gratuit (prix 0 sur la fiche). Le hashtag #sortirmonaco a bien disparu, la soirée n°1 (Solly Smith, source illisible) et la soirée n°3 ne sont pas citées, aucun style absent de la fiche n'est annoncé, il n'y a pas d'emoji ni d'alcool, et la rédaction en chef a validé. Les visuels ne figurent pas dans le dossier et ne peuvent pas être contrôlés ici.",
     "votes": {
       "publier": 0,
-      "corriger": 1,
-      "refuser": 7
+      "corriger": 8,
+      "refuser": 0
     },
-    "le": "2026-12-19T10:42:34.955Z",
+    "le": "2026-12-25T10:43:30.261Z",
     "choix": [
       {
-        "id": "choix4",
-        "titre": "Ton 31 décembre sur la Côte",
+        "id": "choix8",
+        "titre": "Où sortir ce week-end",
         "decision": "valide",
         "voix": -0.813
       },
       {
-        "id": "choix5",
-        "titre": "Ton 31 décembre sur la Côte",
-        "decision": "refuse",
-        "voix": -1
+        "id": "choix9",
+        "titre": "Où sortir ce week-end",
+        "decision": "valide",
+        "voix": 0.5
       }
     ]
   },
   "corrections_appliquees": [
-    "Remplacer le titre « Ton 31 décembre sur la Côte » par « Ton 31 décembre à Nice et Monaco ».",
-    "Reporter la publication au 26/12/2026 au plus tôt pour respecter la règle des 10 jours.",
-    "Faire valider par la relecture, avec une source Instagram lisible, les six champs de chaque soirée (date, heure, lieu, prix, styles, artistes).",
-    "Retirer toute mention absente des fiches, notamment « réveillon sur la plage » et toute référence à un after ou au club.",
-    "Ne pas écrire le prix de La Rascasse (25 €) ni la table à 450 € dans la légende ou sur les visuels tant que la contradiction n'est pas tranchée par la relecture.",
-    "Ne citer aucun style (electro-house, dress code) absent de styles_sur_la_fiche.",
-    "Joindre les vraies affiches ou photos officielles de chaque soirée, sans emoji ni alcool mis en avant.",
-    "Retirer de la légende toute mention absente des fiches, notamment « au club ou en after » et « réveillon sur la plage »."
+    "Supprimer le hashtag #sortirmonaco de la légende, car il place la sortie à Monaco alors que la fiche indique Nice (Vieux-Nice).",
+    "Remplacer-le par un hashtag de ville exact, par exemple #sortirnice, ou ne garder que #cotedazur et #TeufyParty.",
+    "Vérifier ensuite qu'aucun autre élément écrit (visuels, titre, légende) ne situe la soirée n°2 à Monaco, puis soumettre à nouveau le post à la vérification des faits.",
+    "Supprimer le hashtag #sortirmonaco de la légende, car il place la soirée n°2 à Monaco alors que la fiche indique Nice (Vieux-Nice).",
+    "Remplacer ce hashtag par un hashtag de ville exact, par exemple #sortirnice, ou ne garder que #cotedazur et #TeufyParty.",
+    "Vérifier qu'aucun autre élément (titre, visuel, légende) ne situe la soirée n°2 à Monaco, puis soumettre à nouveau le post à la vérification des faits avant publication.",
+    "Confirmer que la soirée n°1 (Solly Smith au Twiga) n'apparaît ni dans la légende ni dans le carrousel tant que sa source Instagram n'est pas relue et lisible.",
+    "Soirée n°2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Nice (Vieux-Nice). Fait de lieu faux dans la légende."
   ],
-  "corrige_de": "incontournables-commercial--choix3",
-  "prepare_le": "2026-12-19T10:46:14.558Z"
+  "prepare_le": "2026-12-25T10:47:02.205Z"
 }
