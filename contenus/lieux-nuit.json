@@ -1736,6 +1736,11 @@
      "nom": "Poupoune Bandol",
      "ville": "Bandol",
      "slug": "poupoune-bandol-bandol"
+    },
+    {
+     "nom": "Poupoune Bandol",
+     "ville": "Bandol",
+     "slug": "poupoune-bandol-bandol"
     }
    ],
    "noms": [
@@ -1743,6 +1748,7 @@
     "Poupoune Bandol"
    ],
    "alias": [
+    "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
     "poupoune-bandol-bandol",
@@ -3006,7 +3012,7 @@
     "posts21": 8
    },
    "slug": "high-club-nice",
-   "score": 1.15
+   "score": 1.1166666666666667
   },
   {
    "nom": "Kwartz Club",
@@ -3165,7 +3171,7 @@
     "posts21": 6
    },
    "slug": "bocca-nissa-nice",
-   "score": 0.15714285714285714
+   "score": 0.15000000000000002
   },
   {
    "nom": "Bocca Mar",
@@ -3186,7 +3192,7 @@
     "posts21": 3
    },
    "slug": "bocca-mar-nice",
-   "score": 0.7142857142857143,
+   "score": 0.7,
    "photo": "site/lieux/boccamar-176.webp",
    "details": {
     "le": "2026-12-20T00:55:03.136Z",
@@ -3979,6 +3985,11 @@
      "nom": "Morrison's Irish Pub & Morrison's Lounge",
      "ville": "Cannes",
      "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
+    },
+    {
+     "nom": "Morrison's Irish Pub & Morrison's Lounge",
+     "ville": "Cannes",
+     "slug": "morrison-s-irish-pub-et-morrison-s-lounge-cannes"
     }
    ],
    "noms": [
@@ -3986,6 +3997,7 @@
     "Morrison's Irish Pub & Morrison's Lounge"
    ],
    "alias": [
+    "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
     "morrison-s-irish-pub-et-morrison-s-lounge-cannes",
@@ -4779,6 +4791,11 @@
      "nom": "O'Sullivans By The Beach",
      "ville": "Mandelieu-la-Napoule",
      "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
+    },
+    {
+     "nom": "O'Sullivans By The Beach",
+     "ville": "Mandelieu-la-Napoule",
+     "slug": "o-sullivans-by-the-beach-mandelieu-la-napoule"
     }
    ],
    "noms": [
@@ -4786,6 +4803,7 @@
     "O'Sullivans By The Beach"
    ],
    "alias": [
+    "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
     "o-sullivans-by-the-beach-mandelieu-la-napoule",
@@ -5141,8 +5159,13 @@
     "posts21": 2
    },
    "slug": "jimmy-z-monte-carlo-monaco",
-   "score": 0.8,
+   "score": 0.7833333333333334,
    "fusion": [
+    {
+     "nom": "Jimmy’z",
+     "ville": "Monaco",
+     "slug": "jimmy-z-monaco"
+    },
     {
      "nom": "Jimmy’z",
      "ville": "Monaco",
@@ -5549,6 +5572,7 @@
     "Jimmy’z"
    ],
    "alias": [
+    "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
     "jimmy-z-monaco",
@@ -6639,6 +6663,11 @@
      "nom": "Hôtel La Reine Jane – Rooftop",
      "ville": "Hyères",
      "slug": "hotel-la-reine-jane-rooftop-hyeres"
+    },
+    {
+     "nom": "Hôtel La Reine Jane – Rooftop",
+     "ville": "Hyères",
+     "slug": "hotel-la-reine-jane-rooftop-hyeres"
     }
    ],
    "noms": [
@@ -6646,6 +6675,7 @@
     "Hôtel La Reine Jane – Rooftop"
    ],
    "alias": [
+    "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
     "hotel-la-reine-jane-rooftop-hyeres",
@@ -8850,8 +8880,17 @@
    ]
   },
   "letoilecannes": {
-   "le": "2026-12-22T10:18:02.450Z",
-   "absent": true
+   "le": "2026-12-25T11:17:57.518Z",
+   "abonnes": 476,
+   "posts21": 0,
+   "likes": 0,
+   "commentaires": 0,
+   "photo": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.2885-15/474643920_4116571841921942_5940428397682175555_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=O189_CZusYUQ7kNvwH_cnRt&_nc_oc=Adr_6aylET0U-v1NtHdI1yaTR0PI6_asqYq1hbfcSOVvkjlHOypE21ygaajzQYJZpa8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJ-jyNUEAAAA&oh=00_AQU0QRDaQQNdwfmsKNqNySO_puuUcWIPoRLtb-zLUPdKRw&oe=6B342380",
+   "posts": [],
+   "couv": {
+    "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/625179917_18079903475251609_6469463554264690934_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=fEvjKcARh5QQ7kNvwGWEogV&_nc_oc=Adphi7BsVQwLneNAq-KekxI3ls_iABYq4lJSmyakJl2bm4E-fV3N-X_seRf1rOVNd8o&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=xXEbaFCSnluLnPUFu-I1IA&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQWiBS5bjvMoZKN6MggwV387ScX0W3jXzuK0yFLRLPcTvg&oe=6B340FF0",
+    "lien": "https://www.instagram.com/p/DFEIPyKt41A/"
+   }
   },
   "bulldogpompeipub": {
    "le": "2026-12-24T18:09:39.823Z",
@@ -14054,8 +14093,23 @@
    ]
   },
   "barrelcannespub": {
-   "le": "2026-12-22T10:18:02.450Z",
-   "absent": true
+   "le": "2026-12-25T11:17:57.518Z",
+   "abonnes": 2327,
+   "posts21": 2,
+   "likes": 105,
+   "commentaires": 3,
+   "photo": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/707377647_18094603454235924_3789292253142120628_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=5ELRUFmeEl8Q7kNvwE7vgyc&_nc_oc=Adp8zabRg5fF7a60RiapKHuH7jdMtCmzXZ9ZEy-Gn7WowtFksWDPc68zPPgPZf2zJlU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Nf-EsX6lLpMY-dqyWVM1gA&oh=00_AQUeNmh4s8tDok3vqmfyz8snxKIjXREX55IM-VpsVE9bMg&oe=6B343DE2",
+   "posts": [
+    {
+     "u": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/939387749_18115494512235924_5739113526234951352_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XsUBVmxIwEEQ7kNvwGFJqbZ&_nc_oc=Ado93xf0S9-sSOITgNOCQaMGoeYmXh_A2P2f0WESx7novGJ-tVaoYexK39AByibIb-U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Nf-EsX6lLpMY-dqyWVM1gA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUIs4yLuw6Bq93NiOE8-9Z2qcOG4JYOr87Je18LmGNsgA&oe=6B340D71",
+     "c": "Retrouvez-nous au Barrel Pub Cannes pour un mois de décembre plein de surprises et soirées endiablées 🔥🎄🧑‍🎄❤️🕺\n.\n.\n.\n.\n.\n.\n\n.\n#cannes #party #bar #club #december",
+     "t": "2026-12-02T20:45:22+0000"
+    }
+   ],
+   "couv": {
+    "u": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/706559648_18094603784235924_3885761749755149718_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SsZS38qRl8MQ7kNvwEpH_dJ&_nc_oc=Adqnz6dZGi1zou1kdSokUuijPzLMtiTbOtBTPSokN1ZtUNVcF8vdswo85EEVe3T97B0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Nf-EsX6lLpMY-dqyWVM1gA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXYNYjhC_VnSVhBnuOuP3C_Wt4z_-p3OmkaC9oL3ligrg&oe=6B341547",
+    "lien": "https://www.instagram.com/p/DYz699KtcbJ/"
+   }
   },
   "prostcrastination": {
    "le": "2026-12-20T00:53:52.188Z",
