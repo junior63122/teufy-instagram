@@ -4,6 +4,16 @@ Journal daté (le plus récent en premier) : changements des prestataires et des
 mises à jour, sources de soirées réparées ou ajoutées, décisions prises. Tenu par la tâche programmée quotidienne
 (demande du directeur du 20/11/2026), à partir de `contenus/veille-technique.json` et des annonces officielles.
 
+## 25/12/2026
+
+- Technique : dernier relevé du robot le 24/12 à 12 h 30 (celui du 25 tourne vers 12 h 20, retard habituel de GitHub, pas un échec). API Instagram v26 (v27 sortie, v26 reste valable), 0 faille npm (racine et studio), Gemini 3.8 Flash ouvert, modèles Groq utilisés ouverts (les listes de préférence de `src/llm.mjs` sont filtrées sur les modèles ouverts), actions GitHub à jour, Node 22 (fin de vie avril 2027).
+- Annonces officielles : rien de nouveau repéré depuis le 24/12 dans le relevé (seul l'en-tête Meta v27.0, déjà noté). Pas de lecture web complète ce matin (jour férié, pas de changelog nouveau signalé par le robot).
+- Soirées des 7 prochains jours : 121 (Nice 44, Cannes 11, Monaco 11, Toulon 10, La Garde 5, Fréjus 5) ; manquants : prix 28, affiche 18, billetterie 5, heure 0. 18 sources sans soirée lue (Shotgun 429, Eventbrite 405 : protections anti-robots, jamais contournées).
+- Relecture : Twiga NYE et High Club Fast Pass retirés (contredits par leur source) ; Celeste confirmé (date, heure, lieu) sur Billetweb, seuls les styles « house / tech house » retirés (absents de la fiche officielle).
+- Publications : le post du 24/12 (« Ton week-end est réglé », publié à 20 h 18 Paris après le correctif du secours) et ses stories sont en ligne et conformes (contrôle du soir). Aucun passage en échec depuis.
+- Comité (personnages simulés) : aucune question ni point de site ou de fonctionnement en attente.
+- Drive : aucune nouvelle vidéo ni musique (81 vidéos relevées).
+
 ## 24/12/2026 : veille quotidienne
 
 - Technique : dernier relevé du robot le 23/12 à 12 h 21 (celui du jour, prévu à 5 h 17 UTC, est retardé par GitHub comme chaque jour, pas en échec). API Instagram v26 (v27 sortie, v26 reste valable), 0 faille npm (racine et studio), modèles Groq et Gemini configurés tous ouverts, actions GitHub à jour. Billetteries : Shotgun 429 et Eventbrite 405, inchangés (protections anti-robot, jamais contournées).
