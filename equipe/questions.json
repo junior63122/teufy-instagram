@@ -1719,6 +1719,19 @@
    },
    "applique_le": "2026-12-24",
    "application": "Bon plan sorti la veille ou prévu : le post libre devient la liste datée des soirées (carrousel des incontournables, sans techno, « Nouvel An » en décembre) ; et les candidats du comité ne reprennent plus une famille publiée la veille (src/coherence.mjs choixLibre et famillesRecentes, src/run.mjs). Les conditions restent tenues par les verrous existants (affiche officielle, 10 jours sans répétition, cohérence du titre, pas d’emoji)."
+  },
+  {
+   "id": "techno-debut-janvier",
+   "posee_le": "2026-12-25",
+   "par": "Claude (revue de croissance du 25/12)",
+   "question": "Faut-il une liste « premières soirées techno de l'année » au tout début de janvier, et quel jour ?",
+   "contexte": "L'an dernier, « Les premières soirées techno de l'année » (02/01/2026) a touché 3 821 comptes (123 j'aime, 80 partages) et « Les soirées du Nouvel An arrivent » (24/12/2025) 3 900 : les deux meilleurs posts hors concours. En décembre 2026 : réel du samedi 829 comptes, listes du Nouvel An 471 et 426, liste techno 418, « 10 € max » 147 à 171. Le planning prévoit la liste techno chaque jeudi (le 31/12 tombe un jeudi, soir du réveillon) et la dernière liste du Nouvel An le 30/12. Les listes techno ont besoin d'au moins 3 affiches officielles (le 24/12, il n'y en avait que 2 et le post a basculé sur la liste du week-end).",
+   "options": [
+    "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+    "Liste techno de janvier le jeudi 31/12 comme prévu (jour du réveillon)",
+    "Liste techno de janvier le vendredi 01/01 à la place de la liste commerciale",
+    "Pas de changement"
+   ]
   }
  ]
 }

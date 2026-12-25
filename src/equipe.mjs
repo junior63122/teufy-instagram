@@ -74,7 +74,13 @@ const SCHEMA_DECISION = { type: 'object', additionalProperties: false, required:
 // Ce que le comité voit : le post tel qu'il partira, et pour chaque soirée la fiche d'où viennent les faits.
 // Relecture (directeur, 11/12/2026 : « 4 relecteurs qui relisent chaque article ou événement ») : le comité voit, pour chaque
 // soirée, le verdict des relecteurs contre la source (confirmée, contredite, corrigée, source illisible, pas encore relue).
-const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture); return r ? { statut: r.statut, verdicts: r.verdicts, par: r.relecteur, le: String(r.relu_le || '').slice(0, 10) } : { statut: 'pas_encore_relue' }; };
+// 25/12/2026 : le 24/12, 7 membres sur 8 ont voté contre parce que les quatre soirées étaient « source_illisible » (billetterie qui
+// bloque les robots) : ils y lisaient une info non vérifiée. Le sens du statut est écrit dans le dossier lu par tous les membres.
+export const SENS_RELECTURE = {
+  source_illisible: "le robot de relecture n'a pas pu relire la page (protection anti-robot de la billetterie) : ni confirmée ni contredite. La fiche vient de la page officielle relevée par la collecte. Ce n'est pas un motif de refus.",
+  pas_encore_relue: "les relecteurs passent tous les 3 jours : ni confirmée ni contredite. La fiche vient de la page officielle relevée par la collecte. Ce n'est pas un motif de refus.",
+};
+export const vueRelecture = (s, relecture) => { const r = verdictSoiree({ ...s, name: s.name || s.nom, start: s.start || s.debut }, relecture); const v = r ? { statut: r.statut, verdicts: r.verdicts, par: r.relecteur, le: String(r.relu_le || '').slice(0, 10) } : { statut: 'pas_encore_relue' }; return SENS_RELECTURE[v.statut] ? { ...v, sens: SENS_RELECTURE[v.statut] } : v; };
 /** Actus vérifiées (contenus/actus.json) dont la source est `url` : titre, chapô, texte et source, pour le comité. */
 export function actusDeSource(url, fichier = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'contenus', 'actus.json')) {
   const u = String(url || '').trim().replace(/[?#].*$/, '').replace(/\/+$/, '');

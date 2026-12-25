@@ -152,6 +152,12 @@
      "type": "avertissement",
      "texte": "vigie des publications : 4 jour(s) d'affilée sans post dans le fil (dernier : 2026-12-11) sans alerte de l'équipe",
      "points": -5
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (1er tour) : refus fondé (« afro » et « électro » absents des fiches), la légende corrigée a été publiée le soir même ; avis juste",
+     "points": 0
     }
    ],
    "supervise": [
@@ -195,6 +201,12 @@
      "type": "avertissement",
      "texte": "grille Instagram jugée « trop sombre et triste comme DA pour une app de soirée » par le directeur ; la direction artistique ne l’avait jamais signalé alors qu’elle relit chaque visuel (décision de Claude)",
      "points": -5
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
     }
    ],
    "supervise": [
@@ -967,6 +979,12 @@
      "type": "proposition-retenue",
      "texte": "Techno & Dancehall : le clash du mois : Bonne idée de clash techno/dancehall, mais l’accroche contient un emoji interdit. Supprimer l’emoji, fournir les affiches officielles et vérifier que les deux soirées ne sont pas déjà publiées dans les 10 derniers jours.",
      "points": 5
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
     }
    ],
    "propositions": 1,
@@ -1467,6 +1485,12 @@
      "type": "prime",
      "texte": "salarié de la semaine",
      "points": 5
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
     }
    ],
    "propositions": 1,
@@ -1977,7 +2001,14 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-24T19:23:18.498Z",
    "comites": 7,
    "semaines_80": 0
@@ -3209,6 +3240,12 @@
     {
      "le": "2026-12-17",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-24T19:23:18.498Z",
@@ -4659,7 +4696,14 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-24T19:23:18.498Z",
    "comites": 12,
    "semaines_80": 0
@@ -5450,6 +5494,12 @@
      "type": "proposition-refusee",
      "texte": "Techno & Trance : les must‑see de la fin d’année : Le débat est intéressant, mais l’accroche contient un emoji interdit. Supprimer l’emoji, ajouter les affiches officielles, et retirer la soirée « NEW YEAR’S EVE: MISSION 2027 UNLOCKED » qui dépasse la période de fin d’année.",
      "points": 0
+    },
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
     }
    ],
    "dernier_comite": "2026-12-24T19:23:18.498Z",
@@ -5970,7 +6020,14 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (1er tour) : refus fondé (« afro » et « électro » absents des fiches), la légende corrigée a été publiée le soir même ; avis juste",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-24T19:12:55.117Z",
    "comites": 10,
    "semaines_80": 0
@@ -6278,7 +6335,14 @@
    "statut": "actif",
    "score": 50,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-25",
+     "type": "note",
+     "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
+     "points": 0
+    }
+   ],
    "dernier_comite": "2026-12-24T19:23:18.498Z",
    "comites": 16,
    "semaines_80": 0

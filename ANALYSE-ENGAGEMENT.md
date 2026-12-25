@@ -1,5 +1,65 @@
 # Journal des revues de croissance
 
+## Revue du 25/12/2026 (vendredi, tâche programmée)
+Sources : apprentissage.json (mesures du 25/12 à 2 h 28), RAPPORT.md, historique.json, equipe/ (comités du 24/12, réunion
+d'amélioration du 24/12, questions, site, fonctionnement), tendances-auto.json (relevé du 25/12, 61 comptes).
+
+**En bref** : les abonnés ne baissent plus depuis le 22/12 (14 355 trois jours de suite). Le réel du samedi reste de loin le meilleur
+(829 comptes). Les trois « 10 € max » de suite (21-23/12) sont les plus faibles du mois (147 à 171). Le post du 24/12 n'est pas encore mesuré.
+
+| Post (date) | Comptes touchés | J'aime | Partages | Enregistrements | Abonnés gagnés | Note /100 |
+|---|---|---|---|---|---|---|
+| Liste Nouvel An 16/12 | 471 | 6 | 10 | 5 | 0 | 100 |
+| Bal des Fous (post prêt) 18/12 | 392 | 9 | 6 | 1 | 0 | 79 |
+| Liste du 31 décembre 19/12 | 426 | 3 | 0 | 1 | 0 | 17 |
+| Réel du samedi 19/12 | **829** | 16 | 2 | 3 | - | 41 |
+| Techno du 31/12 au 16/01, 20/12 | 418 | 6 | 1 | 0 | 0 | 27 |
+| 10 € max 21/12 | 170 | 2 | 1 | 0 | 0 | 28 |
+| 10 € max 22/12 | 147 | 1 | 0 | 1 | 0 | 27 |
+| 10 € max 23/12 | 171 | 4 | 0 | 0 | 0 | 30 |
+| « Ton week-end est réglé » 24/12 | pas encore mesuré | | | | | |
+
+- **Abonnés** : 14 356 (22/12) → 14 355 (23, 24 et 25/12). La baisse de 4 par jour s'est arrêtée ; −65 sur 30 jours.
+- **Points ouverts de la revue du 22/12** :
+  1. 10 € max et posts des 22-23/12 : tous sous 175 comptes. Trois bons plans d'affilée étaient une erreur du robot (posts « libre »
+     non reconnus), corrigée le 23/12, et le comité a tranché le 24/12 (`libre-trois-bons-plans`, appliqué) : plus de bon plan le
+     lendemain d'un bon plan.
+  2. Liste techno du 24/12 : **pas faite**. Seulement 2 affiches officielles valables sur 3 exigées (une affiche disparue de Shotgun,
+     une trop petite). Les secours ont échoué aussi, et la liste du week-end était exclue d'office : aucun post de 17 h à 19 h. Le
+     secours a été corrigé le 24/12 (la liste commerciale remplace la liste techno, et inversement) ; le post est sorti à 20 h 18.
+     Pas de mesure de fond de plus : baisser le seuil de 3 affiches ferait des carrousels plus pauvres ; la bascule suffit.
+  3. Le comité, avec des données justes, refait-il des constats faux ? Oui, d'un autre type : le 24/12, 7 membres sur 8 ont voté contre
+     parce que les quatre soirées étaient « source_illisible » (la relecture ne peut pas lire Shotgun). Ce statut n'est ni une
+     confirmation ni une contradiction ; le vérificateur et la rédaction le savaient, pas les autres membres.
+- **L'an dernier à la même période** : « Les soirées du Nouvel An arrivent » (24/12/2025) 3 900 comptes et « Les premières soirées
+  techno de l'année » (02/01/2026) 3 821, 80 partages : les deux meilleurs posts hors concours. Nos listes de cette année plafonnent
+  à 470.
+
+**Concurrents** (relevé du 25/12, 61 comptes) : les réels sont maintenant nettement en tête (score 201 contre 69 aux carrousels et 35
+aux images), comme chez nous. Les clubs locaux (Down Town) font leurs meilleurs scores avec l'affiche de leur grosse date et la
+programmation de fin d'année. Rien de neuf à copier sans inventer.
+
+**Mesures prises** :
+1. Le dossier lu par tous les membres du comité explique maintenant le sens des statuts de relecture « source_illisible » et
+   « pas_encore_relue » : ni confirmé ni contredit, la fiche vient de la page officielle relevée par la collecte, ce n'est pas un motif
+   de refus (`SENS_RELECTURE`, `src/equipe.mjs`, test `tests/revue-2512.test.mjs`).
+2. Question posée au comité (`techno-debut-janvier`) : faut-il une liste « premières soirées techno de l'année » au début de janvier, et
+   quel jour (le jeudi techno tombe le 31/12, soir du réveillon) ? Contexte chiffré de l'an dernier joint.
+3. Planning gardé : réel du samedi 26/12 prêt et validé ; dernière liste du Nouvel An le 30/12.
+
+**Équipe marketing** (avis simulés, pas de vraies personnes) :
+- Inaya Santos (vérification) et Diego Sow (rédaction en chef) : refus du 1er tour fondé (« afro » et « électro » absents des fiches) ;
+  noté comme avis juste dans leur historique ;
+- Dylan Traoré, Emma Pereira, Sabrina Colombo, Enzo Conti, Lilou Mercier, Valentin Esposito, Louis Bouzid et Margaux Mendy : vote
+  contre fondé sur « source_illisible » ; cause : le dossier n'expliquait pas ce statut. Noté sans pénalité ;
+- pas de prime, d'avertissement ni de licenciement : le post du 24/12 n'est pas encore mesuré.
+
+**Prochaine revue (mardi 29/12)** :
+1. « Ton week-end est réglé » (24/12), post du 25/12 et réel du samedi 26/12 (le réel reste-t-il au-dessus de 600 comptes ?) ;
+2. abonnés : la stabilité à 14 355 tient-elle ?
+3. le comité vote-t-il encore contre pour « source_illisible » ?
+4. réponse du comité sur la liste techno de début janvier, et préparation de la liste du Nouvel An du 30/12.
+
 ## Revue du 22/12/2026 (mardi, tâche programmée)
 Sources : apprentissage.json (mesures du 21 et du 22/12), historique.json, passages du robot Instagram (GitHub, 20-22/12), equipe/
 (réunion du 21/12, site.json, fonctionnement.json, propositions), tendances-auto.json (relevé du 21/12).
