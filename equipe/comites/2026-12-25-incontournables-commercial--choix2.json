@@ -1,0 +1,454 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix2",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Ce week-end, profitez de la soirée Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l'agenda complet jour par jour sur teufyparty.com.\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1: non mentionnée dans la légende ; Soirée 3: non mentionnée dans la légende",
+  "le": "2026-12-25T10:23:20.993Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1: non mentionnée dans la légende",
+    "Soirée 3: non mentionnée dans la légende"
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post contient des informations non sourcées (soirée 1 et 3) et un appel à envoyer le post à des amis, ce qui contrevient aux règles de Teufy. Il ne respecte pas la contrainte de 10 jours entre publications pour la soirée Live Music aux Folies d’Edmonde. Les visuels ne sont pas fournis et la charte graphique n’est pas appliquée.",
+   "corrections": [
+    "Supprimer les soirées 1 et 3 ou les remplacer par des événements dont toutes les données (date, heure, lieu, prix, styles) sont confirmées. Retirer la mention « Envoie‑le à ceux avec qui tu sors » de la légende et la reformuler en un CTA conforme, par exemple « Découvrez l’agenda complet sur teufyparty.com ». Ajouter les visuels officiels (affiches ou photos de foule) pour chaque soirée retenue, en respectant la palette crème/corail et sans emoji. Vérifier que la soirée Live Music aux Folies d’Edmonde n’a pas été publiée au cours des 10 jours précédents."
+   ]
+  },
+  "direction": {
+   "corrections": [
+    "Supprimer immédiatement la soirée 1 (Solly Smith au Twiga) et la soirée 3 (Live Music Vieux Nice) du carrousel : leurs sources sont illisibles ou non confirmées, ce qui viole la règle absolue d'aucune information inventée. Publier des faits non sourcés est un risque juridique et de crédibilité intolérable pour Teufy.",
+    "Retirer la soirée 2 (Live Music aux Folies d'Edmonde) si elle a été publiée dans les 10 derniers jours, conformément à la règle de non-répétition. Si elle est éligible, elle doit être la seule soirée présentée, accompagnée de son affiche officielle ou d'une vraie photo de foule, en respectant la charte graphique crème/corail sans emoji.",
+    "Réécrire la légende pour supprimer l'appel à l'action 'Envoie-le à ceux avec qui tu sors', qui est proscrit. Remplacer par un CTA clair vers le site, par exemple : 'Retrouvez l'agenda complet jour par jour sur teufyparty.com.'",
+    "Vérifier que le visuel final respecte la DA : pas de grille triste, pas de fond noir uni, utilisation des couleurs crème et corail, et présence du sujet en vrai (affiche/photo) et non d'un simple texte sur fond ambiance."
+   ],
+   "decision": "refuse",
+   "motif": "Le post est refusé car il contient des informations non sourcées (soirées 1 et 3) et un appel à l'action interdit ('Envoie-le à ceux avec qui tu sors'). La rédaction en chef a déjà refusé ce post pour ces raisons bloquantes. De plus, la présence de données non confirmées viole la règle fondamentale d'aucune information inventée."
+  },
+  "avis": [
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Seule la soirée \"Live Music aux Folies d'Edmonde\" possède des données confirmées ; les deux autres soirées ont des sources illisibles ou non confirmées, ce qui contrevient aux règles de non‑invention d’informations.",
+     "La légende incite à envoyer le post à des amis (« Envoie‑le à ceux avec qui tu sors »), ce qui est un appel à l’engagement non autorisé et ne correspond pas à la charte rédactionnelle.",
+     "Le visuel doit comporter l’affiche officielle ou une vraie photo de foule pour chaque soirée retenue, or aucune image n’est fournie et la charte graphique (crème/corail, aucune emoji) n’est pas respectée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou non conformes aux exigences légales et aux règles internes, pouvant entraîner une perte de crédibilité et des sanctions du directeur.",
+    "amelioration": "Conserver uniquement la soirée \"Live Music aux Folies d'Edmonde\" dans le carrousel, ajouter son affiche officielle en respectant la palette crème/corail, reformuler la légende pour qu’elle se limite à l’information factuelle (date, heure, lieu, gratuité) et taguer uniquement les comptes vérifiés associés, puis republier après validation."
+   },
+   {
+    "id": "sarah-ba",
+    "nom": "Sarah Ba",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Deux soirées (1 et 3) ne respectent pas la règle « aucune information inventée » : sources illisibles ou styles non confirmés, ce qui rend le post non conforme.",
+     "La légende incite à « envoyer à ceux avec qui tu sors », ce qui est un appel à taguer des amis, interdit par la charte du directeur.",
+     "Le format « incontournables » doit présenter uniquement des soirées dont toutes les données sont vérifiées ; actuellement le carrousel mélange des événements fiables et non fiables, ce qui nuit à la crédibilité et à la portée."
+    ],
+    "risque": "Publication d’informations non vérifiées pourrait entraîner une perte de confiance des 15 000 jeunes cibles et exposer Teufy à des réclamations légales ou de réputation.",
+    "amelioration": "Conserver uniquement la soirée \"Live Music aux Folies d'Edmonde\" (source confirmée) dans le carrousel, ajouter son affiche officielle, reformuler la légende sans appel à taguer des amis et en respectant la charte graphique, puis republier le post après 10 jours d’attente depuis le dernier incontournable."
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Seule la soirée \"Live Music aux Folies d'Edmonde\" possède des données confirmées ; les deux autres soirées ont des sources illisibles ou des styles non vérifiés, ce qui contrevient à la règle de non‑invention d’informations.",
+     "La légende incite à « Envoie‑le à ceux avec qui tu sors », ce qui constitue un appel à taguer des amis et ne respecte pas la charte de ton ton professionnel et sobre.",
+     "Le visuel proposé ne mentionne aucun visuel officiel (affiche ou photo de foule) et ne suit pas la charte graphique (couleurs crème/corail, absence d’emojis)."
+    ],
+    "risque": "Publication d’informations non vérifiées qui pourrait ternir la crédibilité de Teufy et entraîner des sanctions du directeur pour non‑respect des règles de source fiable.",
+    "amelioration": "Retirer les soirées 1 et 3 du carrousel, ne garder que la soirée \"Live Music aux Folies d'Edmonde\" avec son affiche officielle, reformuler la légende pour qu’elle se limite à l’information vérifiée et supprimer l’appel à taguer des amis, puis taguer uniquement les comptes vérifiés listés (@twigamontecarlo, @solly_smith) s’ils correspondent à la soirée conservée."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ La soirée 1 (Solly Smith au Twiga) est source illisible et aucune confirmation de date/heure, ce qui viole la règle d’information fiable.",
+     "2️⃣ La légende mentionne « Envoie-le à ceux avec qui tu sors », ce qui est un appel à taguer des amis, interdit par la charte.",
+     "3️⃣ Le post inclut trois soirées, dont deux (Solly Smith et Live Music Vieux Nice) ne sont pas confirmées ou ont des styles non précisés, ce qui crée une incohérence avec le format « incontournables » qui doit ne présenter que des soirées entièrement sourcées."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction pour diffusion d’informations non vérifiées, ce qui peut nuire à la réputation de Teufy.",
+    "amelioration": "Conserver uniquement la soirée Live Music aux Folies d'Edmonde, ajouter son affiche officielle, reformuler la légende pour ne mentionner que cette soirée et supprimer tout appel à taguer des amis. Taguer les comptes vérifiés @twigamontecarlo et @solly_smith uniquement si ils sont liés à la soirée retenue."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée 1 (Solly Smith au Twiga) est source illisible et non confirmée, ce qui viole la règle de non-invention d'information ; elle doit être retirée ou remplacée.",
+     "La légende invite à taguer des amis, ce qui est interdit ; il faut la reformuler pour rester neutre et conforme à la charte.",
+     "Le post ne respecte pas la contrainte de 10 jours entre publications d’une même soirée : la soirée Live Music aux Folies d’Edmonde a déjà été publiée le 19/12, donc il faut la retirer ou attendre 10 jours avant de la republier."
+    ],
+    "risque": "Publication d’informations non sourcées ou non confirmées, ce qui entache la crédibilité de Teufy et peut entraîner des sanctions internes ou externes.",
+    "amelioration": "Supprimer la soirée 1 et la soirée 3, ne garder que la soirée Live Music aux Folies d’Edmonde (si elle n’a pas été publiée récemment), reformuler la légende pour qu’elle ne contienne pas d’appel à taguer, et ajouter les visuels officiels (affiche ou photo de foule) en respectant la charte graphique."
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La soirée 1 (Solly Smith au Twiga) est non sourcée, source illisible, aucune confirmation de date/heure, donc non conforme aux règles de vérification.",
+     "2) La soirée 3 (Live Music à Vieux Nice) manque de source fiable et de confirmation de prix, et son style n’est pas explicitement mentionné dans la fiche, ce qui viole la règle de ne pas inventer de style.",
+     "3) La légende actuelle contient un appel à « Envoie-le à ceux avec qui tu sors », ce qui est une phrase inappropriée et ne respecte pas la charte de contenu de Teufy."
+    ],
+    "risque": "Publier un contenu non sourcé risque de nuire à la crédibilité de Teufy et de violer les directives internes, pouvant entraîner un blocage de compte ou une perte de confiance du public.",
+    "amelioration": "Conserver uniquement la soirée Live Music aux Folies d'Edmonde (source Eventbrite confirmée), ajouter son visuel officiel, taguer les comptes vérifiés correspondants, reformuler la légende pour qu’elle reflète exactement les infos confirmées et retirer toute phrase d’appel à partager."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Supprime les soirées 1 et 3. Garde uniquement la soirée 2 (Folies d'Edmonde). Utilise l'affiche officielle de l'Eventbrite. Change le titre pour 'Sortir à Nice ce samedi'. Retire la phrase 'Envoie-le à ceux avec qui tu sors' qui est un appel à l'action faible et non conforme à la DA. Ajoute un tag @foliesdedmonde si vérifié, sinon ne tag que les comptes validés.",
+    "arguments": [
+     "La soirée 1 (Solly Smith) a une source illisible et aucune donnée confirmée : c'est une violation directe de la règle 'Aucune information inventée'. Publier ça, c'est prendre le risque d'une erreur factuelle qui détruit la crédibilité de Teufy.",
+     "Le format 'incontournables' avec 5 images pour une seule soirée valide et deux illisables est incohérent. Si on ne peut pas sourcer, on ne publie pas. Mieux vaut un post court et fiable qu'un carrousel rempli de trous.",
+     "La légende est générique et ne pousse pas à l'action. 'Envoie-le à ceux avec qui tu sors' est un CTA faible. Il faut un CTA clair vers le site ou l'inscription, comme 'Voir le programme complet sur teufyparty.com'."
+    ],
+    "note": 2,
+    "risque": "Publier des informations non sourcées (soirée 1) peut mener à des plaintes de la part des organisateurs ou des utilisateurs, et nuire à la réputation de Teufy comme source fiable. De plus, le manque de visuels officiels rend le post peu engageant.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Supprimer immédiatement les soirées 1 et 3. Publier un post mono-soirée (Live Music aux Folies d'Edmonde) avec une vraie photo de la cave voûtée ou l'affiche officielle, en format carrousel de 3 slides max (Affiche, Infos pratiques, CTA site). C'est plus honnête et plus lisible pour l'algo que de diluer l'attention sur des infos fausses.",
+    "arguments": [
+     "La soirée 1 (Solly Smith) a une source illisible : on ne publie jamais un nom d'artiste sans confirmation de la date et du lieu, c'est un risque juridique et de crédibilité immédiat.",
+     "La soirée 3 (Live Music) est un doublon de la soirée 2 avec une heure absurde (23h59) et un lieu vague : ça fait amateur et ça dilue la portée.",
+     "Le format 'incontournables' avec 5 images où 2 sont potentiellement fausses ou vides ne respecte pas la DA : on ne met pas de la boue dans la grille juste pour faire du volume."
+    ],
+    "note": 3,
+    "risque": "Fausse information sur un artiste (Solly Smith) qui peut entraîner un signalement de la part de l'artiste ou du lieu, et une perte de confiance totale de la communauté Teufy.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "id": "amira-martin",
+    "repond_a": "sarah-ba",
+    "argument": "Sarah soulève justement le point que la légende contient un appel à envoyer le post à des amis, ce qui est interdit. Je confirme que c’est un problème majeur et je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sarah-ba",
+    "repond_a": "inaya-esposito",
+    "argument": "Inaya met en avant l’absence de visuels officiels, ce qui est crucial pour la crédibilité. Je suis d’accord, sans visuel on ne respecte pas la charte graphique. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-esposito",
+    "repond_a": "amine-santos",
+    "argument": "Amine insiste sur la source illisible de la soirée 1, un point que je partage. Sans source fiable, on ne peut pas publier. Je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "karim-torres",
+    "argument": "Karim rappelle la règle des 10 jours entre publications d’une même soirée. C’est un argument solide que je ne peux ignorer. Je change mon vote à \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "clement-diallo",
+    "argument": "Clément souligne que la soirée 3 manque de confirmation de prix et de style, ce qui est un risque de non-conformité. Je suis d’accord, je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clement-diallo",
+    "repond_a": "samy-garcia",
+    "argument": "Samy met en avant le risque juridique de publier une soirée non sourcée. C’est un argument fort que je ne peux pas négliger. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux pointe le problème de la source illisible pour Solly Smith, un point que je partage. Sans confirmation, on ne publie pas. Je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "amira-martin",
+    "argument": "Amira rappelle que la légende contient un appel à envoyer le post, ce qui est interdit. C’est un point critique que je ne peux pas ignorer. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "amira-martin",
+    "sarah-ba",
+    "inaya-esposito",
+    "amine-santos",
+    "karim-torres",
+    "clement-diallo"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix2",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l’agenda complet sur teufyparty.com.\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "rédaction en chef : La légende contient l’appel à « Envoie‑le à ceux avec qui tu sors », qui est interdit par la charte rédactionnelle. Le texte doit être limité aux informations factuelles (date, heure, lieu, gratuité) et un CTA conforme vers le site.",
+  "le": "2026-12-25T10:23:20.993Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient l’appel à « Envoie‑le à ceux avec qui tu sors », qui est interdit par la charte rédactionnelle. Le texte doit être limité aux informations factuelles (date, heure, lieu, gratuité) et un CTA conforme vers le site.",
+   "corrections": [
+    "Supprimer la phrase « Envoie‑le à ceux avec qui tu sors ».",
+    "Conserver uniquement les éléments factuels : « Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l’agenda complet sur teufyparty.com. »"
+   ]
+  },
+  "direction": {
+   "corrections": [],
+   "decision": "refuse",
+   "motif": "La décision de la rédaction en chef est un refus explicite. De plus, le post viole la règle de non-répétition (10 jours) : la soirée 'Live Music aux Folies d'Edmonde' a été publiée le 19/12/2026 (post 'Ton 31 décembre sur la Côte'), or nous sommes le 25/12/2026. La republier maintenant est interdit. Enfin, le carrousel contient des soirées non sourcées (Solly Smith, Live Music Vieux Nice) ce qui viole la règle absolue d'aucune information inventée."
+  },
+  "avis": [
+   {
+    "id": "amira-martin",
+    "nom": "Amira Martin",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Seule la soirée \"Live Music aux Folies d'Edmonde\" possède des données confirmées ; les deux autres soirées ont des sources illisibles ou non confirmées, ce qui contrevient aux règles de non‑invention d’informations.",
+     "La légende incite à envoyer le post à des amis (« Envoie‑le à ceux avec qui tu sors »), ce qui est un appel à l’engagement non autorisé et ne correspond pas à la charte rédactionnelle.",
+     "Le visuel doit comporter l’affiche officielle ou une vraie photo de foule pour chaque soirée retenue, or aucune image n’est fournie et la charte graphique (crème/corail, aucune emoji) n’est pas respectée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou non conformes aux exigences légales et aux règles internes, pouvant entraîner une perte de crédibilité et des sanctions du directeur.",
+    "amelioration": "Conserver uniquement la soirée \"Live Music aux Folies d'Edmonde\" dans le carrousel, ajouter son affiche officielle en respectant la palette crème/corail, reformuler la légende pour qu’elle se limite à l’information factuelle (date, heure, lieu, gratuité) et taguer uniquement les comptes vérifiés associés, puis republier après validation."
+   },
+   {
+    "id": "sarah-ba",
+    "nom": "Sarah Ba",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Deux soirées (1 et 3) ne respectent pas la règle « aucune information inventée » : sources illisibles ou styles non confirmés, ce qui rend le post non conforme.",
+     "La légende incite à « envoyer à ceux avec qui tu sors », ce qui est un appel à taguer des amis, interdit par la charte du directeur.",
+     "Le format « incontournables » doit présenter uniquement des soirées dont toutes les données sont vérifiées ; actuellement le carrousel mélange des événements fiables et non fiables, ce qui nuit à la crédibilité et à la portée."
+    ],
+    "risque": "Publication d’informations non vérifiées pourrait entraîner une perte de confiance des 15 000 jeunes cibles et exposer Teufy à des réclamations légales ou de réputation.",
+    "amelioration": "Conserver uniquement la soirée \"Live Music aux Folies d'Edmonde\" (source confirmée) dans le carrousel, ajouter son affiche officielle, reformuler la légende sans appel à taguer des amis et en respectant la charte graphique, puis republier le post après 10 jours d’attente depuis le dernier incontournable."
+   },
+   {
+    "id": "inaya-esposito",
+    "nom": "Inaya Esposito",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Seule la soirée \"Live Music aux Folies d'Edmonde\" possède des données confirmées ; les deux autres soirées ont des sources illisibles ou des styles non vérifiés, ce qui contrevient à la règle de non‑invention d’informations.",
+     "La légende incite à « Envoie‑le à ceux avec qui tu sors », ce qui constitue un appel à taguer des amis et ne respecte pas la charte de ton ton professionnel et sobre.",
+     "Le visuel proposé ne mentionne aucun visuel officiel (affiche ou photo de foule) et ne suit pas la charte graphique (couleurs crème/corail, absence d’emojis)."
+    ],
+    "risque": "Publication d’informations non vérifiées qui pourrait ternir la crédibilité de Teufy et entraîner des sanctions du directeur pour non‑respect des règles de source fiable.",
+    "amelioration": "Retirer les soirées 1 et 3 du carrousel, ne garder que la soirée \"Live Music aux Folies d'Edmonde\" avec son affiche officielle, reformuler la légende pour qu’elle se limite à l’information vérifiée et supprimer l’appel à taguer des amis, puis taguer uniquement les comptes vérifiés listés (@twigamontecarlo, @solly_smith) s’ils correspondent à la soirée conservée."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1️⃣ La soirée 1 (Solly Smith au Twiga) est source illisible et aucune confirmation de date/heure, ce qui viole la règle d’information fiable.",
+     "2️⃣ La légende mentionne « Envoie-le à ceux avec qui tu sors », ce qui est un appel à taguer des amis, interdit par la charte.",
+     "3️⃣ Le post inclut trois soirées, dont deux (Solly Smith et Live Music Vieux Nice) ne sont pas confirmées ou ont des styles non précisés, ce qui crée une incohérence avec le format « incontournables » qui doit ne présenter que des soirées entièrement sourcées."
+    ],
+    "risque": "Perte de crédibilité et risque de sanction pour diffusion d’informations non vérifiées, ce qui peut nuire à la réputation de Teufy.",
+    "amelioration": "Conserver uniquement la soirée Live Music aux Folies d'Edmonde, ajouter son affiche officielle, reformuler la légende pour ne mentionner que cette soirée et supprimer tout appel à taguer des amis. Taguer les comptes vérifiés @twigamontecarlo et @solly_smith uniquement si ils sont liés à la soirée retenue."
+   },
+   {
+    "id": "karim-torres",
+    "nom": "Karim Torres",
+    "pole": "communication",
+    "poste": "Chef de pôle experts communication",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée 1 (Solly Smith au Twiga) est source illisible et non confirmée, ce qui viole la règle de non-invention d'information ; elle doit être retirée ou remplacée.",
+     "La légende invite à taguer des amis, ce qui est interdit ; il faut la reformuler pour rester neutre et conforme à la charte.",
+     "Le post ne respecte pas la contrainte de 10 jours entre publications d’une même soirée : la soirée Live Music aux Folies d’Edmonde a déjà été publiée le 19/12, donc il faut la retirer ou attendre 10 jours avant de la republier."
+    ],
+    "risque": "Publication d’informations non sourcées ou non confirmées, ce qui entache la crédibilité de Teufy et peut entraîner des sanctions internes ou externes.",
+    "amelioration": "Supprimer la soirée 1 et la soirée 3, ne garder que la soirée Live Music aux Folies d’Edmonde (si elle n’a pas été publiée récemment), reformuler la légende pour qu’elle ne contienne pas d’appel à taguer, et ajouter les visuels officiels (affiche ou photo de foule) en respectant la charte graphique."
+   },
+   {
+    "id": "clement-diallo",
+    "nom": "Clément Diallo",
+    "pole": "polemique",
+    "poste": "Chef de pôle experts polémique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "1) La soirée 1 (Solly Smith au Twiga) est non sourcée, source illisible, aucune confirmation de date/heure, donc non conforme aux règles de vérification.",
+     "2) La soirée 3 (Live Music à Vieux Nice) manque de source fiable et de confirmation de prix, et son style n’est pas explicitement mentionné dans la fiche, ce qui viole la règle de ne pas inventer de style.",
+     "3) La légende actuelle contient un appel à « Envoie-le à ceux avec qui tu sors », ce qui est une phrase inappropriée et ne respecte pas la charte de contenu de Teufy."
+    ],
+    "risque": "Publier un contenu non sourcé risque de nuire à la crédibilité de Teufy et de violer les directives internes, pouvant entraîner un blocage de compte ou une perte de confiance du public.",
+    "amelioration": "Conserver uniquement la soirée Live Music aux Folies d'Edmonde (source Eventbrite confirmée), ajouter son visuel officiel, taguer les comptes vérifiés correspondants, reformuler la légende pour qu’elle reflète exactement les infos confirmées et retirer toute phrase d’appel à partager."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "amelioration": "Supprime les soirées 1 et 3. Garde uniquement la soirée 2 (Folies d'Edmonde). Utilise l'affiche officielle de l'Eventbrite. Change le titre pour 'Sortir à Nice ce samedi'. Retire la phrase 'Envoie-le à ceux avec qui tu sors' qui est un appel à l'action faible et non conforme à la DA. Ajoute un tag @foliesdedmonde si vérifié, sinon ne tag que les comptes validés.",
+    "arguments": [
+     "La soirée 1 (Solly Smith) a une source illisible et aucune donnée confirmée : c'est une violation directe de la règle 'Aucune information inventée'. Publier ça, c'est prendre le risque d'une erreur factuelle qui détruit la crédibilité de Teufy.",
+     "Le format 'incontournables' avec 5 images pour une seule soirée valide et deux illisables est incohérent. Si on ne peut pas sourcer, on ne publie pas. Mieux vaut un post court et fiable qu'un carrousel rempli de trous.",
+     "La légende est générique et ne pousse pas à l'action. 'Envoie-le à ceux avec qui tu sors' est un CTA faible. Il faut un CTA clair vers le site ou l'inscription, comme 'Voir le programme complet sur teufyparty.com'."
+    ],
+    "note": 2,
+    "risque": "Publier des informations non sourcées (soirée 1) peut mener à des plaintes de la part des organisateurs ou des utilisateurs, et nuire à la réputation de Teufy comme source fiable. De plus, le manque de visuels officiels rend le post peu engageant.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Supprimer immédiatement les soirées 1 et 3. Publier un post mono-soirée (Live Music aux Folies d'Edmonde) avec une vraie photo de la cave voûtée ou l'affiche officielle, en format carrousel de 3 slides max (Affiche, Infos pratiques, CTA site). C'est plus honnête et plus lisible pour l'algo que de diluer l'attention sur des infos fausses.",
+    "arguments": [
+     "La soirée 1 (Solly Smith) a une source illisible : on ne publie jamais un nom d'artiste sans confirmation de la date et du lieu, c'est un risque juridique et de crédibilité immédiat.",
+     "La soirée 3 (Live Music) est un doublon de la soirée 2 avec une heure absurde (23h59) et un lieu vague : ça fait amateur et ça dilue la portée.",
+     "Le format 'incontournables' avec 5 images où 2 sont potentiellement fausses ou vides ne respecte pas la DA : on ne met pas de la boue dans la grille juste pour faire du volume."
+    ],
+    "note": 3,
+    "risque": "Fausse information sur un artiste (Solly Smith) qui peut entraîner un signalement de la part de l'artiste ou du lieu, et une perte de confiance totale de la communauté Teufy.",
+    "verdict": "refuser"
+   }
+  ],
+  "debat": [
+   {
+    "id": "amira-martin",
+    "repond_a": "sarah-ba",
+    "argument": "Sarah soulève justement le point que la légende contient un appel à envoyer le post à des amis, ce qui est interdit. Je confirme que c’est un problème majeur et je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "sarah-ba",
+    "repond_a": "inaya-esposito",
+    "argument": "Inaya met en avant l’absence de visuels officiels, ce qui est crucial pour la crédibilité. Je suis d’accord, sans visuel on ne respecte pas la charte graphique. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "inaya-esposito",
+    "repond_a": "amine-santos",
+    "argument": "Amine insiste sur la source illisible de la soirée 1, un point que je partage. Sans source fiable, on ne peut pas publier. Je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "karim-torres",
+    "argument": "Karim rappelle la règle des 10 jours entre publications d’une même soirée. C’est un argument solide que je ne peux ignorer. Je change mon vote à \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "karim-torres",
+    "repond_a": "clement-diallo",
+    "argument": "Clément souligne que la soirée 3 manque de confirmation de prix et de style, ce qui est un risque de non-conformité. Je suis d’accord, je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clement-diallo",
+    "repond_a": "samy-garcia",
+    "argument": "Samy met en avant le risque juridique de publier une soirée non sourcée. C’est un argument fort que je ne peux pas négliger. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux pointe le problème de la source illisible pour Solly Smith, un point que je partage. Sans confirmation, on ne publie pas. Je reste sur \"corriger\".",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "amira-martin",
+    "argument": "Amira rappelle que la légende contient un appel à envoyer le post, ce qui est interdit. C’est un point critique que je ne peux pas ignorer. Je maintiens \"corriger\".",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "juliette-conti",
+    "elias-keita",
+    "laura-kaci",
+    "nour-caron",
+    "clara-belkacem",
+    "mia-hamdi"
+   ]
+  }
+ }
+]

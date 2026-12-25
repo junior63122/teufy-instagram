@@ -1,0 +1,245 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix5",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Ton groupe a besoin d'un plan, pas d'un sondage. Trois soirées ce week-end sur la Côte, une par ambiance. Réponds 1, 2 ou 3 en com.\n- Soirées à Nice et Vieux Nice ce week-end\n\n→ Sam 26 · Live Music aux Folies d'Edmonde · Les Folies d'Edmonde, Nice · 21h00 · gratuit\n→ Sam 26 · Live Music · 16 rue Benoit Bunico, Vieux Nice · minuit\n→ Sam 26 · Saturday Night Fever · 16 Rue de l'Abbaye 06300 Nice · minuit\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #cotedazur #oldtownnice #nightclub #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 2 (Live Music, 16 rue Benoit Bunico) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche. ; Soirée 3 (Saturday Night Fever) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche. ; Légende, accroche « Trois soirées ce week-end sur la Côte, une par ambiance » : promesse non sourcée. Les soirées 1 et 2 sont toutes deux des Live Music (concert), donc l'ambiance n'est pas une par soirée. ; Hashtag #nightclub : le lieu ou le style « nightclub » n'apparaît dans aucune fiche (la fiche de la soirée 3 indique « soiree » et celle de la soirée 2 « concert »). Affirmation non sourcée. ; Légende, pied de post « gratuit ou techno » : le style techno n'est présent dans aucune des trois fiches (styles_sur_la_fiche : aucun, concert, soiree). Style non sourcé.",
+  "le": "2026-12-25T10:32:23.828Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 2 (Live Music, 16 rue Benoit Bunico) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche.",
+    "Soirée 3 (Saturday Night Fever) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche.",
+    "Légende, accroche « Trois soirées ce week-end sur la Côte, une par ambiance » : promesse non sourcée. Les soirées 1 et 2 sont toutes deux des Live Music (concert), donc l'ambiance n'est pas une par soirée.",
+    "Hashtag #nightclub : le lieu ou le style « nightclub » n'apparaît dans aucune fiche (la fiche de la soirée 3 indique « soiree » et celle de la soirée 2 « concert »). Affirmation non sourcée.",
+    "Légende, pied de post « gratuit ou techno » : le style techno n'est présent dans aucune des trois fiches (styles_sur_la_fiche : aucun, concert, soiree). Style non sourcé."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit des faits qui ne figurent pas sur les fiches : « minuit » pour les soirées 2 et 3 alors que la fiche indique 23:59, et « techno » dans le CTA « gratuit ou techno » alors qu'aucune fiche ne porte ce style. Il y a aussi la promesse « trois soirées ce week-end » alors que les trois soirées sont le samedi 26 seulement, et « une par ambiance » qui n'est pas sourcé. Le hashtag #nightclub n'apparaît dans aucune fiche. Une seule information écrite non conforme à la fiche suffit au refus.",
+   "corrections": [
+    "Remplacer « minuit » par « 23h59 » pour les soirées 2 (Live Music, 16 rue Benoit Bunico) et 3 (Saturday Night Fever), conformément à la fiche.",
+    "Supprimer « gratuit ou techno » du pied de post et ne garder que le prix confirmé de la soirée 1 (gratuit).",
+    "Renommer le titre en « Où sortir samedi 26 à Nice » ou équivalent, puisque les trois soirées tombent le samedi 26 décembre et que le dimanche n'est pas couvert.",
+    "Retirer la formule « une par ambiance » et l'accroche « trois soirées ce week-end sur la Côte », qui ne sont pas sourcées.",
+    "Retirer le hashtag #nightclub, qui n'est confirmé par aucune fiche.",
+    "Fournir les affiches officielles des trois soirées et les joindre aux visuels, les vraies affiches remplaçant toute photo d'ambiance avec un nom seul.",
+    "Reformuler l'appel à l'action sans consigne de vote « Réponds 1, 2 ou 3 » et donner envie de sortir pour une soirée précise, avec son nom et son heure de fiche.",
+    "Soumettre à nouveau le post pour relecture après ces corrections."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus pour raisons bloquantes : la légende écrit « minuit » pour les soirées 2 (Live Music, 16 rue Benoit Bunico) et 3 (Saturday Night Fever) alors que les fiches indiquent 23:59, donc une heure qui ne vient pas de la source. Le pied de post « gratuit ou techno » fait apparaître le style techno, absent des trois fiches (styles_sur_la_fiche : vide, concert, soiree), ce qui enfreint la règle qu'un style absent de la fiche ne doit pas apparaître. L'accroche « trois soirées ce week-end sur la Côte » et « une par ambiance » ne sont pas sourcées, le titre « Où sortir ce week-end » n'est pas tenu puisque les trois soirées tombent le samedi 26 décembre, et le hashtag #nightclub n'est confirmé par aucune fiche. La rédaction en chef a refusé, et les votes du comité (8 corriger) ne lèvent pas ces écarts factuels. Le post peut être soumis à nouveau après correction.",
+   "corrections": [
+    "Remplacer « minuit » par « 23h59 » pour les soirées 2 et 3, conformément aux fiches.",
+    "Supprimer « gratuit ou techno » : ne garder que le prix confirmé de la soirée 1 (gratuit), et aucun style non présent sur les fiches.",
+    "Renommer le titre en « Où sortir samedi 26 à Nice » ou équivalent, les trois soirées tombant le samedi 26 décembre.",
+    "Retirer « trois soirées ce week-end sur la Côte » et « une par ambiance », qui ne sont pas sourcés.",
+    "Retirer le hashtag #nightclub, non confirmé par aucune fiche.",
+    "Fournir les affiches officielles des trois soirées et les joindre aux visuels à la place de toute photo d'ambiance avec un nom seul.",
+    "Reformuler l'appel à l'action sans consigne de vote « Réponds 1, 2 ou 3 » et donner envie de sortir pour une soirée précise, avec son nom et son heure de fiche.",
+    "Soumettre à nouveau le post pour relecture après ces corrections."
+   ]
+  },
+  "avis": [
+   {
+    "id": "sofiane-blanc",
+    "nom": "Sofiane Blanc",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le pied de légende dit « gratuit ou techno » alors qu'aucune des trois fiches ne porte le style techno (styles_sur_la_fiche : vide, concert, soiree). Ça viole la règle « un style absent de la fiche ne doit pas apparaître », et ce n'est pas un détail de forme.",
+     "Le test des 15 000 est fragile : deux soirées s'appellent « Live Music » sans précision de programmation, et « Saturday Night Fever » n'a qu'un style générique « soiree ». Pour un format incontournables, ça ne fait pas assez pro à côté de Shotgun ou Dice. Les horaires sont aussi arrondis : « minuit » pour des fiches qui disent 23:59.",
+     "Les résultats récents du format commercial sont faibles : le « Ton 31 décembre » a fait 426 de portée et 1 enregistrement, et ce post demande surtout des réponses en commentaire (1, 2 ou 3), ce qui ne fait pas remonter la portée. L'objectif est la vitalité, donc il faut viser enregistrements et partages."
+    ],
+    "risque": "Publier « gratuit ou techno » sur trois soirées dont aucune n'est techno, c'est induire le public en erreur sur le style, en contradiction directe avec la règle écrite par le directeur. Et si la soirée Live Music est présentée comme gratuite pour tout le monde, il faut vérifier que la fiche Eventbrite (prix 0) n'a pas de condition cachée.",
+    "amelioration": "Retirer « gratuit ou techno » et remplacer par « Ce week-end, toutes les soirées sont sur teufyparty.com ». Écrire les horaires exacts (21h00, 23h59) ou « dès 23h59 ». Remplacer « Réponds 1, 2 ou 3 en com » par un appel à enregistrer le post. Garder de vraies affiches officielles en visuels, sans emoji, et tagger uniquement les comptes vérifiés listés dans comptes_instagram_verifies."
+   },
+   {
+    "id": "samuel-chaouch",
+    "nom": "Samuel Chaouch",
+    "pole": "digital",
+    "poste": "Expert contenus courts",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le pied de post annonce « gratuit ou techno », alors qu'aucune des trois soirées n'a le style techno sur sa fiche (styles_sur_la_fiche vide pour la 1, concert pour la 2, soiree pour la 3). La règle de Teufy est claire : un style absent de la fiche ne doit pas apparaître. Je ne laisse pas passer ça.",
+     "Les horaires ne collent pas à la fiche : les soirées 2 et 3 sont à 23:59 dans la source, et le post écrit « minuit ». Ça a l'air d'un détail, mais c'est exactement le genre d'approximation qui fait perdre la confiance d'un lecteur qui se pointe à 23h59 pour une soirée qui commence à minuit.",
+     "Le post vend « Où sortir ce week-end » avec trois propositions dont deux portent le même nom générique « Live Music » sans rien qui les distingue. Au test des 15 000 jeunes de la Côte, le lecteur ne voit ni l'ambiance ni pourquoi il choisirait l'une plutôt que l'autre. Le ton « plan, pas sondage » est bon, mais la matière est trop mince pour convaincre. Et les résultats récents de ce format commercial sont faibles (426 de portée, 0 partage)."
+    ],
+    "risque": "Publier avec le mot techno et des horaires approximatifs expose Teufy à une erreur factuelle visible, qui viole la règle des informations non inventées, et une soirée qui affiche le mauvais horaire ou le mauvais style peut générer des commentaires négatifs. Il faut aussi vérifier que les 5 visuels sont bien les affiches officielles ou de vraies photos des trois lieux, et pas des photos d'ambiance avec un simple nom écrit dessus.",
+    "amelioration": "Retirer le mot techno du pied de post et le remplacer par « Ce soir, ce week-end, gratuit ou soirée : tout est sur teufyparty.com ». Remplacer minuit par 23h59 pour les soirées 2 et 3 et écrire « Live Music (concert) » pour la 2 afin de coller à la fiche. Pour la 1, préciser « musique live dans la cave voûtée du XVIIe » tiré de la description de la fiche pour différencier les trois propositions. Vérifier que chaque visuel montre l'affiche officielle ou une vraie photo du lieu, puis publier."
+   },
+   {
+    "id": "clement-martin",
+    "nom": "Clément Martin",
+    "pole": "marketing",
+    "poste": "Expert fidélisation",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet 'ce week-end' mais le post ne couvre que le samedi 26 : aucun dimanche, alors que le lecteur qui planifie son week-end attend les deux jours. Soit on renomme en 'Où sortir samedi 26 à Nice', soit on ajoute une soirée de dimanche vérifiée.",
+     "Les horaires de la légende ('minuit' pour les soirées 2 et 3) ne reprennent pas ceux de la fiche (23:59). Une règle non négociable dit que les horaires viennent de la fiche : il faut écrire 23h59 ou 'à partir de 23h', sinon on arrondit une donnée sans source.",
+     "Deux soirées sur trois s'appellent 'Live Music' et '#nightclub' ne correspond à aucun style confirmé. Visuellement, un post de trois noms sans affiche officielle ne passe pas le test des 15 000 : ça ne fait pas pro à la Shotgun, et l'historique du format commercial (426 de portée, 0 partage) montre qu'il ne décolle pas tout seul."
+    ],
+    "risque": "Publier tel quel expose à une incohérence entre titre et contenu (week-end annoncé, samedi seul) et à un horaire qui ne vient pas de la fiche, ce qui casse la règle de fidélité aux sources. Le post risque aussi de rester sous les 450 de portée des commerciaux récents, sans enregistrements ni partages.",
+    "amelioration": "Renommer le titre en 'Samedi 26 à Nice : trois plans' ou ajouter le dimanche ; reprendre les heures exactes (21h00, 23h59) ; remplacer les visuels par les vraies affiches officielles des trois soirées (une par slide des 5 images, sans emoji) ; retirer #nightclub et #teuf au profit de tags de lieux vérifiés. Idées en plus : un carrousel en liste avec une question de choix par ambiance (chill, live, dancefloor), une story interactive sondage 'tu viens quelle ambiance', et une variante techno de la même grille pour tester l'angle tekno."
+   },
+   {
+    "id": "nassim-marchetti",
+    "nom": "Nassim Marchetti",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Le format tient sa promesse : titre « Où sortir ce week-end », trois soirées du samedi 26 décembre, toutes vérifiées par relecture, et le prix gratuit de la première est bien confirmé par la fiche.",
+     "Les heures « minuit » des soirées 2 et 3 ne viennent pas de la fiche, qui indique 23:59. Selon la règle, l'heure doit être celle de la source, donc il faut écrire 23h59.",
+     "La CTA finale « gratuit ou techno » évoque un style absent de toutes les fiches de ce post (aucune soirée n'est déclarée techno). C'est exactement le cas que la règle des styles interdit, et le hashtag #nightclub reste flou."
+    ],
+    "risque": "Publier tel quel expose Teufy à une information non conforme (« minuit » et « techno ») alors que le directeur a posé des règles non négociables sur l'exactitude des données ; un lecteur qui se déplace pour une techno ou qui arrive à minuit pour une fermeture à 23:59 a de quoi se plaindre. Les cinq visuels doivent aussi montrer les vraies affiches, ce que je ne peux pas vérifier d'ici.",
+    "amelioration": "Remplacer « minuit » par « 23h59 » pour les soirées 2 et 3, supprimer « techno » de la phrase finale (par exemple « Ce soir, ce week-end, gratuit ou non : tout est sur teufyparty.com »), retirer #nightclub au profit d'un hashtag neutre, et vérifier que les cinq images sont les vraies affiches officielles avant publication."
+   },
+   {
+    "id": "dounia-esposito",
+    "nom": "Dounia Esposito",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Je demande la source avant tout : la fiche des soirées 2 et 3 indique 23:59, mais la légende écrit « minuit ». Ce n'est pas la même heure, et la règle veut que l'info vienne de la fiche. Sur un post censé faire pro, ce genre d'écart se fait repérer en deux secondes.",
+     "Test des 15 000 : deux soirées s'appellent « Live Music » et la troisième « Saturday Night Fever », un titre de film. Sans style confirmé et sans vraie affiche, ça ne fait pas Shotgun ni Dice. Le post ressemble à une liste, pas à une sélection.",
+     "Le format « Réponds 1, 2 ou 3 en com » ressemble à un sondage à bas prix, alors que le titre promet des incontournables. Le dernier post commercial a fait 426 de portée, 1 enregistrement et 0 partage : on ne gagne pas en vitalité avec ce genre d'appel."
+    ],
+    "risque": "Publier tel quel expose à une incohérence d'horaire visible par la fiche source et à des visuels non vérifiables (nom seul sur photo d'ambiance), avec une faible portée et un contenu qui ne se démarque pas des concurrents.",
+    "amelioration": "Remplacer « minuit » par l'heure exacte de la fiche (23h59 pour les soirées 2 et 3), ne mettre dans les visuels que les vraies affiches officielles de chaque soirée, retirer le « Réponds 1, 2 ou 3 » au profit d'un lien vers teufyparty.com, et ajouter un critère de choix clair (gratuit, live, techno) pour que la sélection tienne la promesse du titre."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre promet « ce week-end » et la légende annonce « trois soirées ce week-end », mais les trois soirées tombent toutes le samedi 26 décembre. Le dimanche 27 n'est pas couvert, la promesse du titre n'est pas tenue, et le test des 15 000 jeunes ne pardonne pas ce genre d'écart.",
+     "Les soirées 2 et 3 ont une heure de fiche à 23:59 et la légende écrit « minuit ». C'est un arrondi qui ne figure pas tel quel dans la source. La règle est claire : aucune information ne doit être inventée, et l'heure doit venir de la fiche. Il faut écrire 23:59 ou ne pas indiquer d'heure.",
+     "Les résultats récents sur le format incontournables sont faibles (426 de portée, 0 partage pour le commercial du 31 décembre), et le format « Live Music » apparaît deux fois sous le même nom. Sans mention du lieu complet et sans visuel officiel visible dans la légende, le lecteur ne sait pas à quoi s'attendre, et le post ressemble à une liste technique plutôt qu'à une envie de sortir."
+    ],
+    "risque": "Publier une légende qui parle de week-end alors que tout se passe le samedi, et qui arrondit « 23:59 » en « minuit », expose Teufy à une promesse non tenue et à une information qui ne correspond pas à la fiche source. Le risque de perdre la confiance des lecteurs, et de voir le post passer pour un contenu bâclé, est réel.",
+    "amelioration": "Remplacer le titre par « Ton samedi 26 décembre sur la Côte » ou ajouter les soirées du dimanche si elles existent dans la source. Écrire les heures exactement comme la fiche (21:00 et 23:59), nommer distinctement chaque « Live Music » avec son lieu, et joindre des affiches officielles ou de vraies photos des lieux sur les cinq visuels, avec le nom de chaque soirée visible à l'image."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "note": 5.5,
+    "verdict": "corriger",
+    "arguments": [
+     "Le post promet « ce week-end » et « trois soirées », mais les trois fiches sont toutes samedi 26 : dimanche n'est pas couvert. Le titre « Où sortir ce week-end » ne tient pas sa promesse, et « Samedi 26 : trois soirées à Nice » serait exact.",
+     "Les heures sont arrangées : les fiches 2 et 3 indiquent 23:59, et la légende écrit « minuit » deux fois. Dans une appli de sorties, c'est une information inventée au sens strict de nos règles. Il faut reprendre l'heure exacte de la fiche.",
+     "Le CTA final « gratuit ou techno » fait apparaître un style absent des fiches (aucune ne porte techno), et le gratuit ne vaut que pour la soirée 1. C'est une promesse non sourcée. De plus, aucun visuel n'est joint à ma lecture : je ne peux pas valider les vraies affiches, le rendu, la DA ni la couverture, et sans affiche officielle le test des 15 000 ne passe pas. Les résultats récents montrent aussi que l'incontournable commercial a fait 426 de portée pour 1 enregistrement et 0 partage, donc le format seul ne suffit pas."
+    ],
+    "risque": "Publier un post avec des horaires arrondis à minuit et un style techno non sourcé expose Teufy à une fausse information sur des soirées réelles, et une couverture sans vraie affiche ferait un post générique qui peut passer pour un flyer de bar aux yeux des 17-30 ans.",
+    "amelioration": "Titre « Samedi 26 : trois soirées à Nice » ; légende avec les heures exactes des fiches (21:00 pour la soirée 1, 23:59 pour les soirées 2 et 3, sans « minuit ») ; retirer « techno » du CTA et écrire « Ce soir, ce week-end, gratuit ou techno : » remplacé par « Toutes les soirées de la Côte sur teufyparty.com » ; joindre les vraies affiches officielles, avec une couverture crème ou corail et lumineuse, sans emoji ni nom seul sur photo d'ambiance."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "Les faits tiennent : dates, lieux et prix (gratuit pour la soirée 1, non précisé ailleurs) correspondent aux fiches relues, et aucun style n'est inventé dans le texte, donc la règle de non-invention est respectée.",
+     "Le post est faible à l'œil : « Live Music » apparaît deux fois sans distinction, « minuit » approxime 23h59 alors que la fiche l'indique, et la formule « Réponds 1, 2 ou 3 » ressemble à un sondage qui ne montre aucune affiche réelle. Aucun visuel n'est joint à mon retour, donc je ne peux pas valider la lisibilité ni la DA ; une couverture sans vraie affiche ni lumière ferait terne dans la grille.",
+     "Mes propres résultats parlent : la variante commerciale « Ton 31 décembre sur la Côte » a fait 426 de portée pour 1 enregistrement et 0 partage, et la variante techno 418 pour 1 partage. Le CTA « gratuit ou techno » évoque un style absent des fiches, ce qui est risqué au regard de nos règles."
+    ],
+    "risque": "Un style (techno) suggéré par le CTA alors qu'il n'est sur aucune fiche, et des visuels inconnus ou sans vraies affiches : le post peut être retiré ou sortir terne dans la grille, sans compter une portée qui stagne autour de 400.",
+    "amelioration": "Mettre une vraie affiche officielle par soirée sur des couvertures crème et corail, donner des titres distincts (par exemple « Live Music à la cave des Folies d'Edmonde » et « Saturday Night Fever, Vieux Nice »), écrire l'heure exacte 23h59 ou la fiche telle quelle, retirer « techno » du CTA pour le remplacer par « Tout le week-end sur teufyparty.com », et tagger les comptes vérifiés ; un hook plus concret que le sondage ferait mieux que « Réponds 1, 2 ou 3 »."
+   }
+  ],
+  "debat": [
+   {
+    "id": "sofiane-blanc",
+    "repond_a": "valentin-esposito",
+    "argument": "Je suis d'accord sur la promesse « ce week-end » : le samedi seul ne la tient pas. Le plus simple est de renommer le titre en « Où sortir samedi 26 à Nice ». Je ne lâche pas sur l'horaire : les fiches 2 et 3 indiquent 23:59, donc le texte doit écrire 23h59, pas « minuit ». Et le style techno doit disparaître du CTA.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samuel-chaouch",
+    "repond_a": "sofiane-blanc",
+    "argument": "Sofiane a raison sur le techno, je ne reviens pas dessus. Mais je demande qu'on tranche les visuels avant de parler de portée : si les cinq images ne sont pas les vraies affiches officielles des trois lieux, le test des 15 000 échoue dès la première image, quel que soit le titre.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "clement-martin",
+    "repond_a": "camille-dupuis",
+    "argument": "Camille pointe le bon risque : « ce week-end » n'est pas tenu. Je retire ma proposition d'ajouter un dimanche, parce qu'on n'a aucune fiche de dimanche vérifiée à mettre. On corrige le titre en samedi 26, on passe les horaires à 23h59 et on enlève le gratuit ou techno.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-marchetti",
+    "repond_a": "clement-martin",
+    "argument": "Clément a raison sur la fidélisation, mais je ne voudrais pas inventer un dimanche pour faire plaisir au titre. Sans fiche vérifiée, on renomme et on s'en tient au samedi. Pour le reste, la soirée 1 gratuite est confirmée, donc on peut la garder telle quelle.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dounia-esposito",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux dit que les faits tiennent, mais la formule « Réponds 1, 2 ou 3 en com » ressemble toujours à un sondage à bas prix. Je veux une phrase qui donne envie de sortir pour une soirée précise, avec le nom de la soirée et l'heure exacte de la fiche, pas une consigne de vote.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "dounia-esposito",
+    "argument": "Dounia a raison : le lecteur doit savoir pourquoi choisir chaque soirée. Mais je mets d'abord les corrections factuelles, titre samedi et horaires 23:59, avant de retravailler la légende. Un post qui a une promesse fausse ne mérite pas de discussion de style.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "samuel-chaouch",
+    "argument": "Samuel a raison : une image sans vraie affiche ferait flyer de bar aux yeux des 17-30 ans. Je demande les affiches officielles des trois soirées avant toute validation graphique, et une couverture crème ou corail avec une vraie affiche, pas un nom écrit sur une photo d'ambiance.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-marchetti",
+    "argument": "Nassim a raison sur « minuit » et sur le techno : ce sont deux écarts avec les fiches. Je valide les faits une fois corrigés, mais la DA ne passe pas tant que les visuels ne sont pas des vraies affiches. Je reste sur corriger tant que les cinq images ne sont pas fournies.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "sofiane-blanc",
+    "samuel-chaouch",
+    "clement-martin",
+    "nassim-marchetti",
+    "dounia-esposito",
+    "valentin-esposito"
+   ]
+  }
+ }
+]

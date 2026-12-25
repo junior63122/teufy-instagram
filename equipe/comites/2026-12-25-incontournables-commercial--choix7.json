@@ -1,0 +1,241 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix7",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Une tenue. Trois soirées. Un seul samedi. De Nice à Monaco, à envoyer au groupe avant le prochain « on verra ».\n- Soirées à Monaco, Nice et Vieux Nice ce week-end\n\n→ Sam 26 · Solly Smith au Twiga Monte-Carlo · Twiga, Monaco · 20h00\nProlonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith. @twigamontecarlo @solly_smith\n→ Sam 26 · Live Music aux Folies d'Edmonde · Les Folies d'Edmonde, Nice · 21h00 · gratuit\n→ Sam 26 · Live Music · 16 rue Benoit Bunico, Vieux Nice · minuit\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #monaco #cotedazur #afrohouse #nightclub"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (Live Music, 16 rue Benoit Bunico) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche. ; Hashtag #afrohouse : aucun style afrohouse n'apparaît dans les fiches (styles_sur_la_fiche vides pour les soirées 1 et 2, « concert » pour la soirée 3). Style non sourcé. ; Appel final « gratuit ou techno » : le style techno n'apparaît dans aucune fiche de soirée du post. Style non sourcé.",
+  "le": "2026-12-25T10:39:53.561Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 3,
+   "refuser": 5
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (Live Music, 16 rue Benoit Bunico) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche.",
+    "Hashtag #afrohouse : aucun style afrohouse n'apparaît dans les fiches (styles_sur_la_fiche vides pour les soirées 1 et 2, « concert » pour la soirée 3). Style non sourcé.",
+    "Appel final « gratuit ou techno » : le style techno n'apparaît dans aucune fiche de soirée du post. Style non sourcé."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "Le post écrit des faits qui ne figurent pas sur la fiche : l'horaire de la soirée 3 est indiqué « minuit » alors que la fiche donne 23:59, et les styles « afrohouse » (hashtag) et « techno » (phrase de clôture) apparaissent dans la légende sans être sur aucune fiche (styles_sur_la_fiche vide pour les soirées 1 et 2, « concert » seulement pour la 3).",
+   "corrections": [
+    "Remplacer « minuit » par 23h59 pour la soirée 3, conformément à la fiche.",
+    "Retirer le hashtag #afrohouse de la légende, aucun style afrohouse n'étant sur les fiches.",
+    "Retirer le hashtag #nightclub, qui n'est pas sourcé par une fiche.",
+    "Supprimer la phrase de clôture « Ce soir, ce week-end, gratuit ou techno » ou la réécrire sans le mot techno, puisqu'aucune soirée listée n'est techno.",
+    "Vérifier que chaque promesse du titre et de la légende (« Trois soirées », « Où sortir ce week-end ») correspond aux soirées réellement listées et confirmées, et adapter le titre en conséquence.",
+    "Pour la soirée 1, la relecture reste en source_illisible : soit la faire relire et confirmer avant publication, soit la retirer, les informations écrites (date, heure, lieu) étant sur la fiche mais non vérifiées."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Le post contient des faits absents de la fiche ou contraires à celle-ci, ce qui bloque la publication : la soirée 3 est annoncée à « minuit » alors que la fiche indique 23:59, et les styles « afrohouse » (hashtag), « nightclub » et « techno » (phrase de clôture) n'apparaissent sur aucune fiche (styles_sur_la_fiche vide pour les soirées 1 et 2, « concert » seulement pour la 3). De plus, la soirée 1 (Solly Smith au Twiga) a une relecture en source_illisible sur la date, l'heure, le lieu, le prix et les artistes, alors que la légende les affiche comme certains. La rédaction en chef a également refusé, et la règle « aucune information inventée » ne permet pas de publier ces éléments.",
+   "corrections": [
+    "Remplacer « minuit » par 23h59 pour la soirée 3, conformément à la fiche.",
+    "Retirer le hashtag #afrohouse de la légende, aucun style afrohouse n'étant présent sur les fiches.",
+    "Retirer le hashtag #nightclub, qui n'est pas sourcé par une fiche.",
+    "Supprimer la phrase de clôture « gratuit ou techno » ou la réécrire sans le mot techno, puisqu'aucune soirée listée n'est techno.",
+    "Pour la soirée 1, faire confirmer date, heure, lieu, prix et artistes par une relecture valide avant publication, ou retirer la soirée du post et ses tags @twigamontecarlo et @solly_smith.",
+    "Adapter le titre « Où sortir ce week-end » et l'accroche « Trois soirées. Un seul samedi » au nombre de soirées réellement confirmées.",
+    "Pour la soirée 3, ajouter une vraie affiche ou une vraie photo et le nom réel de l'artiste ou de l'événement, pour que le sujet ne soit pas un simple « Live Music ».",
+    "Indiquer clairement que l'entrée des Folies d'Edmonde est gratuite, puisque la fiche le confirme."
+   ]
+  },
+  "avis": [
+   {
+    "id": "enzo-caron",
+    "nom": "Enzo Caron",
+    "pole": "digital",
+    "poste": "Expert Instagram",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) a une relecture « source_illisible » sur tous les champs (date, heure, lieu, prix, styles, artistes), mais le post annonce pourtant samedi 26, 20h00, Twiga, Monaco. C'est une information non vérifiée, interdite par la règle « aucune information inventée ».",
+     "Le hashtag #afrohouse ne correspond à aucun style présent sur les fiches (styles_sur_la_fiche vide pour les soirées 1 et 2, « concert » pour la 3). C'est un style inventé, et la légende ne le justifie pas. #nightclub pose le même problème.",
+     "La soirée n°3 affiche « minuit » dans la légende alors que la fiche indique 23:59, et la légende ne donne aucun prix ni description. Les « Live Music » restent génériques : sans affiche ni vraie photo, le post ne passe pas le test des 15 000 personnes et ne fait pas pro. Côté résultats, le format commercial de ce type tourne autour de 400 de portée avec 0 à 1 enregistrement, donc rien n'indique qu'il va mieux marcher."
+    ],
+    "risque": "Publier une soirée dont la date, le lieu et l'existence ne sont pas confirmés par la source, avec un style inventé en hashtag, expose Teufy à diffuser une fausse information sur un événement réel. Cela abîme la confiance de la communauté et la crédibilité du compte, et c'est précisément ce que le directeur a interdit.",
+    "amelioration": "Retirer entièrement la soirée n°1 et la mention @solly_smith tant que la source n'est pas relue et confirmée. Supprimer #afrohouse et #nightclub, ne garder que les styles confirmés par la source. Aligner l'heure de la soirée n°3 sur la fiche (23:59 ou formulation exacte) et ajouter sa description ou son prix réel. Ajouter une vraie affiche officielle par soirée confirmée et relancer le post avec deux soirées minimum, relues et confirmées, en gardant le tag des comptes vérifiés pour celles qui en ont."
+   },
+   {
+    "id": "solene-aubert",
+    "nom": "Solène Aubert",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée Solly Smith au Twiga n'est pas vérifiée : la relecture est en « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, et la fiche n'indique ni prix ni style. Sa description parle en plus du Grimaldi Forum alors que le lieu affiché est le Twiga, donc la règle « aucune information inventée » ne passe pas.",
+     "Le hashtag #afrohouse n'apparaît dans aucune fiche : styles_sur_la_fiche est vide pour Twiga et Folies d'Edmonde, et vaut « concert » pour le Live Music. C'est un style inventé. En plus, « Live Music » rue Benoit Bunico est un nom seul sans sujet réel ni vraie affiche, et il ne passe pas le test des 15 000 personnes. L'horaire affiché « minuit » ne correspond pas non plus au 23:59 de la fiche.",
+     "Le titre promet « Trois soirées. Un seul samedi » et « Où sortir ce week-end », alors qu'une seule soirée est confirmée et qu'elle ne couvre qu'un soir. Côté chiffres, le format incontournables en version commercial a fait 426 de portée, 1 enregistrement et 0 partage, donc il ne prouve rien pour ce post."
+    ],
+    "risque": "Publier ce post mettrait en avant une soirée dont on ignore la date, le lieu et le contenu réel, avec les comptes @twigamontecarlo et @solly_smith taggés. Si l'info est fausse, Teufy répond d'une erreur publique auprès d'un partenaire et de sa communauté, et le hashtag #afrohouse ajoute un style que personne n'a confirmé.",
+    "amelioration": "Retirer la soirée Twiga tant que la relecture n'est pas confirmée, retirer #afrohouse, remplacer « Live Music » par un nom d'artiste ou d'événement réel avec la vraie affiche, et aligner l'horaire sur la fiche (23:59 ou minuit, pas les deux). Ne garder que des soirées confirmées : si on n'en a que deux, changer le titre en quelque chose comme « Ta soirée du 26 décembre sur la Côte » pour tenir la promesse."
+   },
+   {
+    "id": "thomas-laurent",
+    "nom": "Thomas Laurent",
+    "pole": "marketing",
+    "poste": "Chef de produit marketing",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée 1 (Solly Smith au Twiga) n'est pas vérifiée : la relecture de Mélissa Ferrand est « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes. La fiche indique le Grimaldi Forum alors que le lieu annoncé est le Twiga, Monaco. Le post affiche pourtant « Sam 26 · 20h00 » comme une information sûre, ce qui contrevient à la règle « aucune information inventée ».",
+     "Les hashtags #afrohouse et #nightclub ne figurent sur aucune fiche (styles_sur_la_fiche vide pour les soirées 1 et 2, seul « concert » pour la 3). Un style absent de la fiche ne doit pas apparaître. La soirée 3 est annoncée « minuit » alors que la fiche indique 23h59, et le titre « Trois soirées » ne tiendra plus si l'on retire la soirée 1.",
+     "Les soirées 2 et 3 sont confirmées par relecture (date, lieu, prix pour la 2, styles pour la 3), les comptes @twigamontecarlo et @solly_smith sont vérifiés et peuvent être tagués, et le format commercial « un samedi, plusieurs soirées » passe le test des 15 000 : c'est pertinent et ça fait pro. Mon réflexe prudent me dit de ne pas tout jeter, mais de couper proprement."
+    ],
+    "risque": "Publier en l'état expose Teufy à annoncer une soirée (Solly Smith) dont la date, l'heure et le lieu sont inconnus, avec un conflit Twiga/Grimaldi Forum, et à faire apparaître un style (afrohouse) qui n'est sur aucune fiche. Une mauvaise information sur une soirée payante ou un artiste tagué se remarque vite et abîme la confiance de l'audience.",
+    "amelioration": "Retirer la soirée 1 tant que la source n'est pas relue, changer le titre en « Deux soirées ce week-end » et la légende en « Une tenue. Deux soirées. Un seul samedi. » (ou réintégrer Solly Smith après relecture confirmée), supprimer #afrohouse et #nightclub, écrire « 23h59 » au lieu de « minuit » pour la soirée 3, garder les mentions @folies... et tags vérifiés, et ajouter une vraie affiche ou photo officielle pour chaque soirée conservée plutôt qu'une simple ambiance."
+   },
+   {
+    "id": "emma-bouzid",
+    "nom": "Emma Bouzid",
+    "pole": "evenementiel",
+    "poste": "Expert festivals",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée Solly Smith au Twiga n'a pas passé la relecture : tous ses champs (date, heure, lieu, prix, styles, artistes) sont en statut source_illisible, alors que le post l'annonce en tête avec des tags et une promesse précise. Règle non négociable : on ne publie pas ce qu'on ne peut pas vérifier.",
+     "Le hashtag #afrohouse et le « ou techno » de la conclusion inventent un style : aucune fiche ne le confirme (styles_sur_la_fiche vide pour les soirées 1 et 2, « concert » seulement pour la 3). C'est exactement l'information inventée que le directeur interdit.",
+     "La soirée « Live Music » au 16 rue Benoit Bunico n'a pas de nom d'artiste ni de visuel réel, et son horaire passe de 23:59 sur la fiche à « minuit » dans la légende. Le test des 15 000 personnes ne passe pas : ça ne donne ni envie, ni impression pro, ni repère clair. Les résultats récents des formats « incontournables » sont déjà faibles (418 à 426 de portée, 0 à 1 enregistrement) : un post flou n'a aucune chance de mieux faire."
+    ],
+    "risque": "Publier un post qui affiche une soirée non vérifiée et des styles inventés (afrohouse, techno) expose Teufy à une info fausse diffusée auprès de la Côte d'Azur, à une correction publique et à une perte de crédibilité auprès de la cible des 17-30 ans et des partenaires comme le Twiga.",
+    "amelioration": "Retirer la soirée Twiga tant que la source n'est pas relue et confirmée, supprimer #afrohouse et la mention techno, et remplacer la soirée Live Music par un nom d'artiste réel avec une vraie affiche. Garder les soirées vérifiées (Folies d'Edmonde, gratuit, 21h00) et les présenter avec leur vrai visuel, puis repasser le post en « corriger » avec un titre qui tient la promesse (deux soirées vérifiées, un samedi 26, gratuit ou live). Je veux aussi tester une variante reel brut filmé au téléphone de la soirée Folies d'Edmonde, car c'est ce format qui a le mieux marché (829 de portée, 3 enregistrements)."
+   },
+   {
+    "id": "justine-caron",
+    "nom": "Justine Caron",
+    "pole": "communication",
+    "poste": "Concepteur-rédacteur",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée 1 (Solly Smith au Twiga Monte-Carlo) a une relecture en « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes : le post l'annonce pourtant avec date, heure et artiste, ce qui viole la règle « aucune information inventée ». Il faut la retirer, et ses tags @twigamontecarlo et @solly_smith avec elle.",
+     "Le hashtag #afrohouse n'apparaît ni dans les styles de la fiche (liste vide pour les soirées 1 et 2, « concert » seulement pour la 3) ni dans la source : c'est un style inventé, interdit par la règle des styles. #nightclub pose le même problème de cohérence avec la fiche.",
+     "La soirée 3 est un « Live Music » sans artiste, sans visuel et sans prix, avec une heure annoncée « minuit » alors que la fiche indique 23:59. Au test des 15 000 personnes, un nom seul ne donne pas envie et ne fait pas pro comme Shotgun ou Dice. Le titre « Trois soirées. Un seul samedi » promet en outre trois soirées vérifiées, ce que le post ne tient pas."
+    ],
+    "risque": "Publier ce post reviendrait à annoncer une soirée dont on ne sait ni la date ni l'heure ni le lieu exacts, avec des tags vérifiés à l'appui : si le Twiga ou l'artiste découvre une erreur, c'est la crédibilité de Teufy qui est touchée, et le compte se retrouve à diffuser une information inventée sur le marché de la soirée à Monaco.",
+    "amelioration": "Reconstruire le post sur les deux soirées réellement confirmées (Folies d'Edmonde, gratuit, 21h00, et la soirée de la rue Benoit Bunico avec l'heure exacte de la fiche), en retirant le style afrohouse et le titre « Trois soirées » au profit de « Deux soirées confirmées ce samedi 26 », avec une vraie photo de l'affiche officielle ou de la cave voûtée plutôt qu'un nom seul, et ne publier Solly Smith qu'une fois sa soirée relue et confirmée par une source lisible."
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée 1 (Solly Smith au Twiga) a une relecture en statut source_illisible sur tous les champs : date, heure, lieu, prix, styles et artistes ne sont pas vérifiés, donc le post annonce une soirée qu'on ne peut pas garantir. Ça viole la règle zéro information inventée.",
+     "Le hashtag #afrohouse n'apparaît dans aucune fiche (styles_sur_la_fiche vide pour les soirées 1 et 2, « concert » pour la 3). Le style est donc inventé, et il est interdit par la règle. #nightclub n'est pas mieux justifié.",
+     "La soirée 3 est annoncée à « minuit » alors que la fiche indique 23:59. Et la promesse de fin de post « gratuit ou techno » n'est tenue par aucune soirée listée, ce qui ne respecte pas la règle qui veut que le post tienne sa promesse. Côté performance, le format commercial sur la Côte a fait 426 de portée et 1 enregistrement le 19/12, donc ce n'est pas un gabarit qui nous porte."
+    ],
+    "risque": "Publier une soirée non vérifiée avec un style inventé, en tagant un compte d'artiste, expose Teufy à une fausse information publique sur des horaires et un genre musical, ce qui détruit la crédibilité du compte auprès des 17-30 ans et peut créer des plaintes des lieux ou des artistes. Le post ferait aussi mal au test des 15 000 : « Live Music » sans nom d'artiste ne fait pas pro, et une soirée 1 douteuse le fait tomber.",
+    "amelioration": "Retirer le hashtag #afrohouse et #nightclub, mettre la soirée 3 à 23h59 (et non minuit), retirer la soirée 1 tant que la relecture n'a pas confirmé la source, et réécrire le titre sur les seules soirées confirmées (Folies d'Edmonde gratuit 21h et Vieux Nice 23h59). Ajouter une vraie affiche officielle pour chaque soirée, pas un nom seul sur une photo d'ambiance. Garder le tag @twigamontecarlo et @solly_smith seulement si la soirée 1 est reconfirmée, puis relancer le post avec une accroche plus précise que « Live Music »."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix et les artistes. Elle ne passe pas la règle « aucune information inventée » et ne peut pas être publiée en l'état, même avec un tag vérifié.",
+     "Les hashtags #afrohouse et #nightclub, et la phrase « gratuit ou techno », annoncent des styles qui n'apparaissent dans aucune fiche : la soirée 3 n'a que « concert » sur la fiche, et « techno » n'existe nulle part. C'est de l'information inventée, point final.",
+     "La soirée n°3 est annoncée à « minuit » dans la légende alors que la fiche indique 23:59 : le post ne tient pas la promesse de son titre sur l'horaire. Et « Une tenue. Trois soirées. » ne veut rien dire pour le lecteur de 17 à 30 ans."
+    ],
+    "risque": "Publier maintenant, c'est afficher une soirée non vérifiée à Monaco et des genres musicaux inventés (afrohouse, techno) sous le compte officiel de Teufy : si la fiche se révèle fausse, on perd la confiance de l'audience et on expose la marque à une correction publique. Le format « incontournables » commercial sort déjà peu (426 de portée, 1 enregistrement, 0 partage), donc on n'a pas de marge pour un post bancal.",
+    "amelioration": "Retirer la soirée n°1 tant que la source n'est pas lisible et relue, retirer #afrohouse, #nightclub et « techno », remplacer « minuit » par 23:59 (ou l'inverse selon la fiche), et ne garder que les soirées confirmées avec une affiche officielle ou une vraie photo : soirée 2 et soirée 3. Avant nouvelle relecture, je ne peux pas juger les visuels joints : aucun n'est transmis dans ce post, et si la couverture est sombre ou sans affiche réelle, ce sera un corriger immédiat."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une source illisible : relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, et la fiche ne donne aucun prix ni style. Elle ne peut pas figurer dans le post, même avec le tag du Twiga et de Solly Smith.",
+     "Le texte contient des styles absents de toutes les fiches : #afrohouse en hashtag et « techno » dans la phrase de clôture. Le champ styles_sur_la_fiche est vide pour la soirée 1 et ne contient que « concert » pour la 3 ; c'est une information inventée, interdite par le directeur.",
+     "La soirée n°3 indique « minuit » dans la légende alors que la fiche donne 23:59, et la mention « Live Music » seule ne montre aucun sujet concret. Le titre « Où sortir ce week-end » promet une sélection vérifiée, ce que le post ne tient pas en l'état."
+    ],
+    "risque": "Publier tel quel reprend une soirée non vérifiée au nom de Teufy et un style inventé (afrohouse, techno) : perte de confiance de l'audience et non-respect d'une règle non négociable. Côté performance, un post à trois entrées dont une fantôme et une incohérente ne passe pas le test des 15 000 jeunes, qui ne le trouveront ni pro ni pertinent. Les visuels joints ne figurent pas dans le dossier : je ne peux donc pas valider lisibilité, DA ni couverture ; sans vraie affiche ou vraie photo, la grille risque de paraître terne.",
+    "amelioration": "Retirer la soirée n°1 et le hashtag #afrohouse, remplacer « techno » par une formulation qui ne cite que les styles confirmés, aligner l'horaire de la soirée n°3 sur la fiche (23:59 ou « 23h59 »), garder les deux soirées vérifiées (Folies d'Edmonde gratuit à 21h, Vieux Nice) et ajouter les vraies affiches officielles dans la carrousel. Renommer le titre en quelque chose de factuel comme « Trois sorties ce samedi 26 décembre » si l'on ne garde que deux soirées. Relecture à refaire avant publication."
+   }
+  ],
+  "debat": [
+   {
+    "id": "enzo-caron",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas, couper la soirée 1 ne suffit pas : les hashtags #afrohouse et #nightclub restent dans le post, et le titre « Trois soirées. Un seul samedi » ne tient plus. Une fois la soirée 1 retirée, il ne reste que deux soirées, donc le titre et la légende doivent être réécrits, pas seulement recoupés. Je reste sur refuser tant que le post n'est pas refait et que l'horaire de la soirée 3 n'est pas aligné sur les 23:59 de la fiche.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "solene-aubert",
+    "repond_a": "thomas-laurent",
+    "argument": "Je suis d'accord pour couper la soirée 1, mais je ne suis pas convaincue que la correction se limite à cela. « Live Music » rue Benoit Bunico reste un nom seul, sans affiche ni artiste, et les Folies d'Edmonde sont gratuites, ce qui doit se dire clairement. Avec deux soirées dont une générique, le titre « Où sortir ce week-end » promet plus que ce qu'on peut tenir. Je passe à corriger seulement si le post est refait sur les soirées confirmées avec de vraies visuels.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "thomas-laurent",
+    "repond_a": "emma-bouzid",
+    "argument": "Emma, je retiens ton point sur le « ou techno » et sur les styles inventés, mais je ne vais pas refuser un post entier pour des erreurs de texte réparables. La soirée Live Music a une source relue et confirmée en date, lieu et styles (concert), donc elle peut rester une fois l'horaire aligné sur 23:59 et le nom réel rétabli. Mon vote reste corriger : rien ne sort tant que la soirée 1 n'est pas retirée, que la légende est nettoyée des hashtags sans fiche et que le titre est ramené à la réalité.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "emma-bouzid",
+    "repond_a": "thomas-laurent",
+    "argument": "Thomas, couper la soirée 1 ne rend pas le post vérifiable. Tu gardes un titre « Où sortir ce week-end » sur une soirée Live Music dont l'artiste n'est pas nommé, sans visuel réel, et tu proposes de la publier quand même. Le test des 15 000 personnes ne passe pas avec un nom seul. Je ne bouge pas : refuser tant qu'on n'a pas une soirée nommée et une affiche vraie.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "justine-caron",
+    "repond_a": "solene-aubert",
+    "argument": "Solène, je ne te suis pas sur la correction : tu parles de visuels, mais le problème n'est pas l'image, c'est l'information. Tant que la soirée Solly Smith figure dans la légende avec date, heure et tags, on diffuse une information non confirmée au nom de Teufy, et le Twiga comme Solly Smith peuvent le relever publiquement. Je reste sur refuser et demande une nouvelle version sans la soirée 1, avec un titre qui colle aux soirées réellement listées.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu écris que la soirée 1 ne peut pas figurer, mais tu ne relèves pas la promesse de fin « gratuit ou techno ». Aucune soirée listée n'est techno, et seule la soirée 2 est gratuite. Ce n'est pas une simple coquille : c'est une promesse fausse. Je reste sur refuser, parce que l'audience qui cherche un prix ou un genre précis va se retourner contre nous en commentaire.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, je te suis sur la soirée 1 et sur les styles inventés, mais tu passes à côté d'un point visuel : aucune vraie photo ni affiche n'est dans le dossier, donc on ne peut ni juger la DA ni la lisibilité. Une photo de nuit sans sujet réel donne une grille terne, et la grille de fin d'année doit rester chaleureuse, pas grise. Je vote refuser : le visuel manque autant que le texte.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "nassim-giraud",
+    "argument": "Nassim, tu soulèves l'absence de visuels, mais la DA de Teufy peut tenir avec de vraies affiches de la Côte : crème, corail, et l'affiche officielle de la soirée 2 si elle est fournie. Le blocage n'est pas l'image seule, c'est le texte qui promet une sélection que le post ne tient pas. Je vote corriger : on refait le post avec les soirées vérifiées, de vraies affiches, des horaires alignés et sans hashtags sans fiche.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "enzo-caron",
+    "solene-aubert",
+    "thomas-laurent",
+    "emma-bouzid",
+    "justine-caron",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]

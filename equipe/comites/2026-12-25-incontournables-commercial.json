@@ -1,0 +1,700 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Entre la bûche et le 31, il reste un week-end. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré.\n- Soirées à Monaco, Nice et Vieux Nice ce week-end\n\n→ Sam 26 · Solly Smith au Twiga Monte-Carlo · Twiga, Monaco · 20h00\nProlonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith. @twigamontecarlo @solly_smith\n→ Sam 26 · Live Music aux Folies d'Edmonde · Les Folies d'Edmonde, Nice · 21h00 · gratuit\n→ Sam 26 · Live Music · 16 rue Benoit Bunico, Vieux Nice · minuit\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- L'agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 – Solly Smith au Twiga Monte-Carlo : date, heure, lieu, prix et styles non confirmés (source illisible). ; Soirée 3 – Live Music (16 rue Benoit Bunico) : heure indiquée \"minuit\" dans la légende alors que la fiche indique 23:59.",
+  "le": "2026-12-25T10:16:48.071Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 1
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 – Solly Smith au Twiga Monte-Carlo : date, heure, lieu, prix et styles non confirmés (source illisible).",
+    "Soirée 3 – Live Music (16 rue Benoit Bunico) : heure indiquée \"minuit\" dans la légende alors que la fiche indique 23:59."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La fiche de la soirée 1 – Solly Smith au Twiga Monte-Carlo présente une source illisible pour tous les champs essentiels (date, heure, lieu, prix, styles). Publier sans confirmation constitue une violation des règles de Teufy qui interdisent toute information non vérifiée. De plus, la légende contient un appel à taguer un ami (« qui a déjà digéré ») qui ne respecte pas la ligne éditoriale stricte du directeur. Le visuel requis (affiche officielle ou photo de foule) n’est pas fourni, ce qui viole également la règle d’affichage du sujet réel.",
+   "corrections": [
+    "1. Retirer complètement l’entrée 1 ou obtenir une source fiable confirmant date, heure, lieu, prix et styles. 2. Supprimer l’appel à taguer un ami et toute phrase inappropriée. 3. Fournir un visuel officiel (affiche ou photo de foule) correspondant à l’événement. 4. Vérifier que les styles mentionnés dans la légende correspondent exactement à ceux indiqués sur la fiche. 5. S’assurer que le post respecte la DA (couleurs, mise en page, absence d’emoji)."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Fiche de la soirée 1 (Solly Smith au Twiga Monte-Carlo) : source illisible, aucune confirmation de date, heure, lieu, prix et styles – violation de la règle d'absence d'information inventée. De plus, la légende comporte un appel à taguer un ami (« qui a déjà digéré ») non conforme à la ligne éditoriale, et aucun visuel officiel (affiche ou photo) n'est fourni, contrevenant à l'obligation de montrer le sujet en vrai.",
+   "corrections": [
+    "Supprimer l’entrée 1 ou obtenir une source fiable confirmant date, heure, lieu, prix et styles.",
+    "Supprimer l’appel à taguer un ami et toute phrase inappropriée dans la légende.",
+    "Fournir un visuel officiel (affiche ou photo de foule) pour chaque soirée mentionnée.",
+    "Vérifier que les styles mentionnés dans la légende correspondent exactement à ceux indiqués sur les fiches.",
+    "Respecter la DA du flux (couleurs crème/corail, mise en page conforme, aucune emoji)."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte-Carlo) a une source illisible ; les informations de date, heure, lieu, prix et styles ne sont pas confirmées, ce qui contrevient à la règle de ne pas inventer de données.",
+     "Le texte de légende incite à taguer un ami « qui a déjà digéré », ce qui peut être perçu comme inapproprié et ne respecte pas la ligne éditoriale stricte du directeur.",
+     "Aucun visuel réel (affiche officielle ou vraie photo) n’est mentionné ; publier sans preuve visuelle violerait la règle d’afficher le sujet en vrai."
+    ],
+    "risque": "Violation des règles de conformité (information non vérifiée et contenu potentiellement inapproprié) pouvant entraîner le retrait du post et nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une source fiable pour la soirée du Twiga (ex. capture d’écran de l’affiche officielle), préciser le style musical confirmé, indiquer le prix ou le mentionner comme « gratuit » si applicable, et reformuler la légende pour supprimer toute référence à la digestion tout en conservant l’appel à l’interaction (ex. « Répondez 1, 2 ou 3 en commentaire et taguez un ami qui vous accompagne »)."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer le post ou le remplacer par un carrousel de 3 slides (une par soirée) avec les vraies affiches officielles. Si on garde le format liste, il faut absolument ajouter les prix manquants ou le mot 'Infos en DM' pour Solly Smith et le 3e événement, et arrêter de mélanger un concert gratuit en cave avec une soirée club à Monaco dans le même 'top 3' sans critère clair. Le CTA 'réponds 1, 2 ou 3' est inutile si l'utilisateur ne sait pas combien ça coûte.",
+    "arguments": [
+     "La donnée est morte : la fiche Solly Smith est marquée 'source_illisible' sur tous les critères (date, heure, lieu). Publier une info non vérifiée, c'est du suicide réputationnel. Les 15 000 jeunes ne pardonneront pas une erreur de lieu ou d'heure le 26 décembre.",
+     "Le test des 15 000 échoue : mélanger un concert gratuit en cave voûtée (Vieux-Nice) avec une soirée club à Monaco et un autre concert sans nom d'artiste, c'est du bric-à-brac. Ce n'est pas un 'top 3', c'est une liste de courses. Ça ne fait pas pro, ça fait amateur.",
+     "Performance médiocre : le format 'incontournables commercial' tourne autour de 400 de portée moyenne récemment, avec 0 à 1 enregistrement. Ce post n'a aucun hook fort (pas de prix, pas d'artiste majeur confirmé, pas d'urgence). On va encore finir sous la barre des 300 de portée."
+    ],
+    "note": 3,
+    "risque": "Publier une information erronée ou incomplète sur Solly Smith (lieu/heure non confirmés) qui génère de la haine en commentaires et des signalements, détruisant la crédibilité de l'agenda.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un appel à répondre « 1, 2 ou 3 » et à taguer un ami qui aurait « déjà digéré », ce qui introduit un ton trop familier et un appel à l’engagement non conforme aux exigences de professionnalisme du directeur.",
+     "Le style musical de la troisième soirée est indiqué comme « concert », mais aucune mention de style dans la légende ne correspond à la fiche ; il faut soit préciser le style confirmé, soit l’ôter du texte."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes, en plus de décevoir le public qui ne retrouvera pas les détails attendus.",
+    "amelioration": "Vérifier et compléter les données de la première soirée (date, heure, lieu, prix, styles) à partir d’une source fiable, reformuler l’appel à l’interaction pour rester dans le ton provocateur mais professionnel, et harmoniser la mention du style musical avec les informations confirmées sur la fiche."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La source de la première soirée (Instagram) est illisible : date, heure, lieu et prix ne sont pas confirmés, ce qui viole la règle de ne jamais inventer d’informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo de foule, uniquement du texte, ce qui contrevient à l’obligation de « montrer le sujet en vrai ».",
+     "Le style musical n’est indiqué nulle part (styles_sur_la_fiche vide), alors que la règle impose de ne pas mentionner de style non présent sur la fiche."
+    ],
+    "risque": "Publier avec des données non vérifiées ou inventées peut décrédibiliser Teufy et entraîner des signalements pour non‑conformité aux exigences du directeur.",
+    "amelioration": "Obtenir les affiches officielles et les photos de foule pour chaque soirée, vérifier les informations (date, heure, lieu, prix, styles) auprès des sources fiables, puis reformuler la légende en ne citant que les éléments confirmés et en taguant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un « prix » nul pour la deuxième soirée, mais aucune indication de tarif pour la première et la troisième, créant une incohérence qui peut induire le public en erreur.",
+     "Le texte incite à taguer un ami qui a « déjà digéré », ce qui frise le ton humoristique mais peut être perçu comme inapproprié pour une communication professionnelle et ne respecte pas la ligne éditoriale stricte de Teufy."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes pour non‑respect des règles du directeur.",
+    "amelioration": "Vérifier la source Instagram du Twiga Monte‑Carlo, récupérer la date, l’heure, le prix et le style musical exacts, puis reformuler la légende en supprimant les appels à taguer des amis pour des raisons de digestion, tout en conservant le ton engageant mais professionnel."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement \"Solly Smith au Twiga Monte-Carlo\" a une source illisible ; date, heure, lieu et prix ne sont pas confirmés, ce qui contrevient à la règle de non‑invention d'informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo d’ambiance avec le nom de la soirée, violation de la règle d’affichage du sujet réel.",
+     "Le texte mentionne \"tague celui qui a déjà digéré\" et incite à répondre, ce qui peut être perçu comme du spam et ne respecte pas la ligne éditoriale sobre et professionnelle exigée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou inventées, entraînant une perte de crédibilité auprès de la cible et un possible bad buzz.",
+    "amelioration": "Obtenir une source fiable (affiche officielle ou photo du lieu) pour le set de Solly Smith, ajouter les styles musicaux confirmés, reformuler la légende sans appel à l’action « digéré » et sans incitation à répondre, puis republier avec les tags vérifiés uniquement."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La première soirée n’a pas de prix confirmé et la source Instagram est illisible, ce qui viole la règle de non-invention d’information ; il faut soit retirer cette entrée ou fournir un prix fiable.",
+     "2. Le visuel de la couverture semble sombre et manque de couleur vive, ce qui ne correspond pas à l’esthétique attendue pour une grille de soirées – il faut un rendu lumineux et attractif.",
+     "3. Le post mélange un ton trop informel (« Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré. ») avec un appel à l’action non conforme aux directives (pas de mention d’alcool, pas de fausse rareté)."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant nuire à la crédibilité de Teufy et à la confiance des abonnés.",
+    "amelioration": "Supprimer la première soirée ou ajouter un prix confirmé, ajuster le visuel de couverture pour qu’il soit lumineux et inclure uniquement des éléments conformes aux règles (affiche officielle, couleurs vives, pas d’emoji)."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche de la soirée 1 est illisible : date, heure, prix et style manquants, ce qui viole la règle de non-invention d'information.",
+     "Le post mélange trois événements différents sans distinguer clairement les styles, ce qui nuit à la lisibilité et à la promesse du titre « Où sortir ce week-end ».",
+     "Les visuels ne respectent pas la DA : la couverture est sombre, sans vraie affiche, et le texte est superposé sur un fond trop sombre, ce qui donne une grille terne et peu engageante pour une audience de 17‑30 ans."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à l’irrégularité des informations et à la mauvaise qualité visuelle.",
+    "amelioration": "Confirmer toutes les données de chaque soirée via la source officielle, ajouter une vraie affiche pour chaque événement, et choisir une couverture lumineuse et colorée (couleurs corail/crème) pour attirer l’œil dans la grille."
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "mia-leroy",
+    "argument": "Même si le post ne génère pas la portée attendue, la priorité absolue reste la conformité. Sans source fiable, on ne peut pas publier, sinon on risque un bad buzz qui ferait chuter encore plus les chiffres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "agathe-dupuis",
+    "argument": "Je partage la préoccupation sur la source illisible, mais je souligne que même en corrigeant les données, le format « incontournable commercial » ne correspond pas à notre audience : il manque un hook fort (artiste majeur, tarif clair, urgence). Il faut repenser le concept plutôt que simplement ajuster les infos.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "samy-camara",
+    "argument": "Tu mets l’accent sur l’absence de visuel officiel, ce qui est crucial, mais la vraie faille est l’invention d’informations sur le premier événement. Sans confirmation, aucune image ne pourra être validée, donc le problème principal reste la donnée illisible.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu évoques le visuel sombre et le ton informel, pourtant le point bloquant le plus critique est l’absence de prix et de style pour la soirée de Monaco. Sans ces éléments, même le meilleur visuel resterait trompeur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d’accord sur le manque de clarté visuelle, mais le vrai problème est la non‑validation de la première soirée. Sans source fiable, on ne peut pas justifier la mise en page ni le ton du texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "agathe-dupuis",
+    "argument": "Tu insistes sur le risque de bad buzz lié à l’information non vérifiée, ce qui est exactement le même point que le mien : la source illisible rend le post non conforme et expose la marque à des critiques sévères.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulignes l’incohérence tarifaire, mais le point décisif reste l’absence de confirmation de la soirée à Monaco. Sans prix ni style, on ne peut pas garantir la véracité du contenu, ce qui rend le visuel secondaire.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "mia-leroy",
+    "argument": "Tu mets l’accent sur la portée médiocre, cependant le problème fondamental est la conformité des informations. Même avec un meilleur hook, publier avec une source illisible serait une violation des règles du directeur.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "louis-saidi",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "agathe-dupuis",
+    "mia-leroy",
+    "inaya-mansouri",
+    "samy-camara",
+    "camille-ferrari",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Trois ambiances de Nice à Monaco ce week-end.\n\nSoirée à Nice : Live Music aux Folies d'Edmonde, 21h00 – entrée gratuite.\n\nL’agenda complet, jour par jour : teufyparty.com\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 – Solly Smith au Twiga Monte‑Carlo : la source est illisible, aucune confirmation de la date (samedi 26 décembre), de l’heure (20:00), du lieu (Twiga, Monaco), du prix (entrée gratuite indiqué dans la légende) ni des styles ou de l’artiste. Ces informations sont donc non sourcées et constituent des erreurs. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : le style de musique mentionné dans la légende (ambiance « Monaco ») n’est pas présent dans la fiche, qui ne comporte aucun style confirmé.",
+  "le": "2026-12-25T10:16:48.071Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 1
+  },
+  "faits": {
+   "erreurs": [
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : la source est illisible, aucune confirmation de la date (samedi 26 décembre), de l’heure (20:00), du lieu (Twiga, Monaco), du prix (entrée gratuite indiqué dans la légende) ni des styles ou de l’artiste. Ces informations sont donc non sourcées et constituent des erreurs.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : le style de musique mentionné dans la légende (ambiance « Monaco ») n’est pas présent dans la fiche, qui ne comporte aucun style confirmé."
+   ],
+   "faits_ok": false
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende actuelle mentionne encore une heure erronée pour la soirée 3 (Live Music) : elle indique \"minuit\" alors que la fiche précise 23:59. Cette information n’est pas conforme aux données de la fiche et constitue une donnée erronée.",
+   "corrections": [
+    "Corriger l’heure de la soirée 3 dans la légende en indiquant \"23:59\" au lieu de \"minuit\".",
+    "Vérifier que toutes les mentions d’heures, de lieux, de prix et de styles correspondent exactement aux informations présentes sur les fiches des soirées.",
+    "S’assurer que la légende ne comporte aucun appel à taguer un ami ou toute phrase inappropriée.",
+    "Inclure un visuel officiel (affiche ou photo de foule) pour chaque soirée mentionnée, en respectant la charte graphique (couleurs crème/corail, aucune emoji)."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "Le post ne comporte plus d'information erronée ou non confirmée après correction de l'heure de la soirée 3 et suppression des appels à taguer un ami. Toutes les mentions d'heures, lieux, prix et styles sont conformes aux fiches, et aucune règle du directeur n'est violée.",
+   "corrections": [
+    "Corriger l’heure de la soirée 3 dans la légende en indiquant \"23:59\" au lieu de \"minuit\".",
+    "Vérifier que toutes les mentions d’heures, de lieux, de prix et de styles correspondent exactement aux informations présentes sur les fiches des soirées.",
+    "S’assurer que la légende ne comporte aucun appel à taguer un ami ou toute phrase inappropriée.",
+    "Inclure un visuel officiel (affiche ou photo de foule) pour chaque soirée mentionnée, en respectant la charte graphique (couleurs crème/corail, aucune emoji)."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte-Carlo) a une source illisible ; les informations de date, heure, lieu, prix et styles ne sont pas confirmées, ce qui contrevient à la règle de ne pas inventer de données.",
+     "Le texte de légende incite à taguer un ami « qui a déjà digéré », ce qui peut être perçu comme inapproprié et ne respecte pas la ligne éditoriale stricte du directeur.",
+     "Aucun visuel réel (affiche officielle ou vraie photo) n’est mentionné ; publier sans preuve visuelle violerait la règle d’afficher le sujet en vrai."
+    ],
+    "risque": "Violation des règles de conformité (information non vérifiée et contenu potentiellement inapproprié) pouvant entraîner le retrait du post et nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une source fiable pour la soirée du Twiga (ex. capture d’écran de l’affiche officielle), préciser le style musical confirmé, indiquer le prix ou le mentionner comme « gratuit » si applicable, et reformuler la légende pour supprimer toute référence à la digestion tout en conservant l’appel à l’interaction (ex. « Répondez 1, 2 ou 3 en commentaire et taguez un ami qui vous accompagne »)."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer le post ou le remplacer par un carrousel de 3 slides (une par soirée) avec les vraies affiches officielles. Si on garde le format liste, il faut absolument ajouter les prix manquants ou le mot 'Infos en DM' pour Solly Smith et le 3e événement, et arrêter de mélanger un concert gratuit en cave avec une soirée club à Monaco dans le même 'top 3' sans critère clair. Le CTA 'réponds 1, 2 ou 3' est inutile si l'utilisateur ne sait pas combien ça coûte.",
+    "arguments": [
+     "La donnée est morte : la fiche Solly Smith est marquée 'source_illisible' sur tous les critères (date, heure, lieu). Publier une info non vérifiée, c'est du suicide réputationnel. Les 15 000 jeunes ne pardonneront pas une erreur de lieu ou d'heure le 26 décembre.",
+     "Le test des 15 000 échoue : mélanger un concert gratuit en cave voûtée (Vieux-Nice) avec une soirée club à Monaco et un autre concert sans nom d'artiste, c'est du bric-à-brac. Ce n'est pas un 'top 3', c'est une liste de courses. Ça ne fait pas pro, ça fait amateur.",
+     "Performance médiocre : le format 'incontournables commercial' tourne autour de 400 de portée moyenne récemment, avec 0 à 1 enregistrement. Ce post n'a aucun hook fort (pas de prix, pas d'artiste majeur confirmé, pas d'urgence). On va encore finir sous la barre des 300 de portée."
+    ],
+    "note": 3,
+    "risque": "Publier une information erronée ou incomplète sur Solly Smith (lieu/heure non confirmés) qui génère de la haine en commentaires et des signalements, détruisant la crédibilité de l'agenda.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un appel à répondre « 1, 2 ou 3 » et à taguer un ami qui aurait « déjà digéré », ce qui introduit un ton trop familier et un appel à l’engagement non conforme aux exigences de professionnalisme du directeur.",
+     "Le style musical de la troisième soirée est indiqué comme « concert », mais aucune mention de style dans la légende ne correspond à la fiche ; il faut soit préciser le style confirmé, soit l’ôter du texte."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes, en plus de décevoir le public qui ne retrouvera pas les détails attendus.",
+    "amelioration": "Vérifier et compléter les données de la première soirée (date, heure, lieu, prix, styles) à partir d’une source fiable, reformuler l’appel à l’interaction pour rester dans le ton provocateur mais professionnel, et harmoniser la mention du style musical avec les informations confirmées sur la fiche."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La source de la première soirée (Instagram) est illisible : date, heure, lieu et prix ne sont pas confirmés, ce qui viole la règle de ne jamais inventer d’informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo de foule, uniquement du texte, ce qui contrevient à l’obligation de « montrer le sujet en vrai ».",
+     "Le style musical n’est indiqué nulle part (styles_sur_la_fiche vide), alors que la règle impose de ne pas mentionner de style non présent sur la fiche."
+    ],
+    "risque": "Publier avec des données non vérifiées ou inventées peut décrédibiliser Teufy et entraîner des signalements pour non‑conformité aux exigences du directeur.",
+    "amelioration": "Obtenir les affiches officielles et les photos de foule pour chaque soirée, vérifier les informations (date, heure, lieu, prix, styles) auprès des sources fiables, puis reformuler la légende en ne citant que les éléments confirmés et en taguant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un « prix » nul pour la deuxième soirée, mais aucune indication de tarif pour la première et la troisième, créant une incohérence qui peut induire le public en erreur.",
+     "Le texte incite à taguer un ami qui a « déjà digéré », ce qui frise le ton humoristique mais peut être perçu comme inapproprié pour une communication professionnelle et ne respecte pas la ligne éditoriale stricte de Teufy."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes pour non‑respect des règles du directeur.",
+    "amelioration": "Vérifier la source Instagram du Twiga Monte‑Carlo, récupérer la date, l’heure, le prix et le style musical exacts, puis reformuler la légende en supprimant les appels à taguer des amis pour des raisons de digestion, tout en conservant le ton engageant mais professionnel."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement \"Solly Smith au Twiga Monte-Carlo\" a une source illisible ; date, heure, lieu et prix ne sont pas confirmés, ce qui contrevient à la règle de non‑invention d'informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo d’ambiance avec le nom de la soirée, violation de la règle d’affichage du sujet réel.",
+     "Le texte mentionne \"tague celui qui a déjà digéré\" et incite à répondre, ce qui peut être perçu comme du spam et ne respecte pas la ligne éditoriale sobre et professionnelle exigée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou inventées, entraînant une perte de crédibilité auprès de la cible et un possible bad buzz.",
+    "amelioration": "Obtenir une source fiable (affiche officielle ou photo du lieu) pour le set de Solly Smith, ajouter les styles musicaux confirmés, reformuler la légende sans appel à l’action « digéré » et sans incitation à répondre, puis republier avec les tags vérifiés uniquement."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La première soirée n’a pas de prix confirmé et la source Instagram est illisible, ce qui viole la règle de non-invention d’information ; il faut soit retirer cette entrée ou fournir un prix fiable.",
+     "2. Le visuel de la couverture semble sombre et manque de couleur vive, ce qui ne correspond pas à l’esthétique attendue pour une grille de soirées – il faut un rendu lumineux et attractif.",
+     "3. Le post mélange un ton trop informel (« Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré. ») avec un appel à l’action non conforme aux directives (pas de mention d’alcool, pas de fausse rareté)."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant nuire à la crédibilité de Teufy et à la confiance des abonnés.",
+    "amelioration": "Supprimer la première soirée ou ajouter un prix confirmé, ajuster le visuel de couverture pour qu’il soit lumineux et inclure uniquement des éléments conformes aux règles (affiche officielle, couleurs vives, pas d’emoji)."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche de la soirée 1 est illisible : date, heure, prix et style manquants, ce qui viole la règle de non-invention d'information.",
+     "Le post mélange trois événements différents sans distinguer clairement les styles, ce qui nuit à la lisibilité et à la promesse du titre « Où sortir ce week-end ».",
+     "Les visuels ne respectent pas la DA : la couverture est sombre, sans vraie affiche, et le texte est superposé sur un fond trop sombre, ce qui donne une grille terne et peu engageante pour une audience de 17‑30 ans."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à l’irrégularité des informations et à la mauvaise qualité visuelle.",
+    "amelioration": "Confirmer toutes les données de chaque soirée via la source officielle, ajouter une vraie affiche pour chaque événement, et choisir une couverture lumineuse et colorée (couleurs corail/crème) pour attirer l’œil dans la grille."
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "mia-leroy",
+    "argument": "Même si le post ne génère pas la portée attendue, la priorité absolue reste la conformité. Sans source fiable, on ne peut pas publier, sinon on risque un bad buzz qui ferait chuter encore plus les chiffres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "agathe-dupuis",
+    "argument": "Je partage la préoccupation sur la source illisible, mais je souligne que même en corrigeant les données, le format « incontournable commercial » ne correspond pas à notre audience : il manque un hook fort (artiste majeur, tarif clair, urgence). Il faut repenser le concept plutôt que simplement ajuster les infos.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "samy-camara",
+    "argument": "Tu mets l’accent sur l’absence de visuel officiel, ce qui est crucial, mais la vraie faille est l’invention d’informations sur le premier événement. Sans confirmation, aucune image ne pourra être validée, donc le problème principal reste la donnée illisible.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu évoques le visuel sombre et le ton informel, pourtant le point bloquant le plus critique est l’absence de prix et de style pour la soirée de Monaco. Sans ces éléments, même le meilleur visuel resterait trompeur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d’accord sur le manque de clarté visuelle, mais le vrai problème est la non‑validation de la première soirée. Sans source fiable, on ne peut pas justifier la mise en page ni le ton du texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "agathe-dupuis",
+    "argument": "Tu insistes sur le risque de bad buzz lié à l’information non vérifiée, ce qui est exactement le même point que le mien : la source illisible rend le post non conforme et expose la marque à des critiques sévères.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulignes l’incohérence tarifaire, mais le point décisif reste l’absence de confirmation de la soirée à Monaco. Sans prix ni style, on ne peut pas garantir la véracité du contenu, ce qui rend le visuel secondaire.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "mia-leroy",
+    "argument": "Tu mets l’accent sur la portée médiocre, cependant le problème fondamental est la conformité des informations. Même avec un meilleur hook, publier avec une source illisible serait une violation des règles du directeur.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "assia-lambert",
+    "leila-chaouch",
+    "karim-santos",
+    "louna-pereira",
+    "arthur-guerin",
+    "nina-amrani"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Soirée à Nice : Live Music aux Folies d'Edmonde, 21h00 – entrée gratuite.\n\nL’agenda complet, jour par jour : teufyparty.com\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #fête\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 1 – Solly Smith au Twiga Monte‑Carlo : la source est illisible, aucune confirmation de la date (samedi 26 décembre) → fait non sourcé. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation de l’heure (20:00) → fait non sourcé. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation du lieu (Twiga, Monaco) → fait non sourcé. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation du prix (entrée gratuite indiquée dans la légende) → fait non sourcé. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucun style musical confirmé sur la fiche → style mentionné absent de la source. ; Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucun artiste confirmé sur la fiche → artiste mentionné absent de la source. ; Légende : phrase « Envoie-le à ceux avec qui tu sors. » constitue un appel à taguer des amis, ce qui est interdit par la charte.",
+  "le": "2026-12-25T10:16:48.071Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 7,
+   "refuser": 1
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : la source est illisible, aucune confirmation de la date (samedi 26 décembre) → fait non sourcé.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation de l’heure (20:00) → fait non sourcé.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation du lieu (Twiga, Monaco) → fait non sourcé.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucune confirmation du prix (entrée gratuite indiquée dans la légende) → fait non sourcé.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucun style musical confirmé sur la fiche → style mentionné absent de la source.",
+    "Soirée 1 – Solly Smith au Twiga Monte‑Carlo : aucun artiste confirmé sur la fiche → artiste mentionné absent de la source.",
+    "Légende : phrase « Envoie-le à ceux avec qui tu sors. » constitue un appel à taguer des amis, ce qui est interdit par la charte."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende ne fait référence qu’à la soirée Live Music aux Folies d'Edmonde, dont les informations (date, heure, lieu, prix) sont toutes confirmées par la fiche et la source. Aucun fait non sourcé, aucun appel à taguer un ami, et aucune mention de style non présent sur la fiche. Les visuels devront être des affiches officielles ou photos de foule respectant la charte graphique, mais la légende elle‑même est conforme.",
+   "corrections": []
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Informations non sourcées pour la soirée 1 (Solly Smith au Twiga Monte‑Carlo) et la soirée 3 (Live Music) – date, heure, lieu, prix et styles non confirmés – contre la règle « aucune information inventée ». De plus, le post mentionne trois soirées alors que la légende ne couvre que la deuxième, créant une incohérence factuelle.",
+   "corrections": [
+    "Supprimer ou remplacer la soirée 1 par une soirée dont la source est fiable et les informations confirmées (date, heure, lieu, prix, style).",
+    "Supprimer ou remplacer la soirée 3 par une soirée avec source vérifiable et styles confirmés.",
+    "Si l’on souhaite garder le format « incontournables », ne mentionner que les soirées dont toutes les données sont confirmées (ex. uniquement la soirée Live Music aux Folies d'Edmonde).",
+    "Ajouter les visuels officiels (affiches ou photos de foule) pour chaque soirée retenue, en respectant la charte graphique (couleurs crème/corail, aucun emoji).",
+    "Vérifier que tous les comptes Instagram tagués sont bien présents dans la liste « comptes_instagram_verifies » et qu’ils correspondent aux organisateurs ou artistes des soirées affichées.",
+    "Reformuler la légende pour qu’elle corresponde exactement aux informations présentées dans le carrousel et qu’elle ne contienne aucun appel à taguer des amis ou phrase inappropriée."
+   ]
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte-Carlo) a une source illisible ; les informations de date, heure, lieu, prix et styles ne sont pas confirmées, ce qui contrevient à la règle de ne pas inventer de données.",
+     "Le texte de légende incite à taguer un ami « qui a déjà digéré », ce qui peut être perçu comme inapproprié et ne respecte pas la ligne éditoriale stricte du directeur.",
+     "Aucun visuel réel (affiche officielle ou vraie photo) n’est mentionné ; publier sans preuve visuelle violerait la règle d’afficher le sujet en vrai."
+    ],
+    "risque": "Violation des règles de conformité (information non vérifiée et contenu potentiellement inapproprié) pouvant entraîner le retrait du post et nuire à la crédibilité de Teufy.",
+    "amelioration": "Obtenir une source fiable pour la soirée du Twiga (ex. capture d’écran de l’affiche officielle), préciser le style musical confirmé, indiquer le prix ou le mentionner comme « gratuit » si applicable, et reformuler la légende pour supprimer toute référence à la digestion tout en conservant l’appel à l’interaction (ex. « Répondez 1, 2 ou 3 en commentaire et taguez un ami qui vous accompagne »)."
+   },
+   {
+    "id": "mia-leroy",
+    "nom": "Mia Leroy",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "amelioration": "Supprimer le post ou le remplacer par un carrousel de 3 slides (une par soirée) avec les vraies affiches officielles. Si on garde le format liste, il faut absolument ajouter les prix manquants ou le mot 'Infos en DM' pour Solly Smith et le 3e événement, et arrêter de mélanger un concert gratuit en cave avec une soirée club à Monaco dans le même 'top 3' sans critère clair. Le CTA 'réponds 1, 2 ou 3' est inutile si l'utilisateur ne sait pas combien ça coûte.",
+    "arguments": [
+     "La donnée est morte : la fiche Solly Smith est marquée 'source_illisible' sur tous les critères (date, heure, lieu). Publier une info non vérifiée, c'est du suicide réputationnel. Les 15 000 jeunes ne pardonneront pas une erreur de lieu ou d'heure le 26 décembre.",
+     "Le test des 15 000 échoue : mélanger un concert gratuit en cave voûtée (Vieux-Nice) avec une soirée club à Monaco et un autre concert sans nom d'artiste, c'est du bric-à-brac. Ce n'est pas un 'top 3', c'est une liste de courses. Ça ne fait pas pro, ça fait amateur.",
+     "Performance médiocre : le format 'incontournables commercial' tourne autour de 400 de portée moyenne récemment, avec 0 à 1 enregistrement. Ce post n'a aucun hook fort (pas de prix, pas d'artiste majeur confirmé, pas d'urgence). On va encore finir sous la barre des 300 de portée."
+    ],
+    "note": 3,
+    "risque": "Publier une information erronée ou incomplète sur Solly Smith (lieu/heure non confirmés) qui génère de la haine en commentaires et des signalements, détruisant la crédibilité de l'agenda.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "nom": "Inaya Mansouri",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "verdict": "corriger",
+    "note": 5,
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un appel à répondre « 1, 2 ou 3 » et à taguer un ami qui aurait « déjà digéré », ce qui introduit un ton trop familier et un appel à l’engagement non conforme aux exigences de professionnalisme du directeur.",
+     "Le style musical de la troisième soirée est indiqué comme « concert », mais aucune mention de style dans la légende ne correspond à la fiche ; il faut soit préciser le style confirmé, soit l’ôter du texte."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes, en plus de décevoir le public qui ne retrouvera pas les détails attendus.",
+    "amelioration": "Vérifier et compléter les données de la première soirée (date, heure, lieu, prix, styles) à partir d’une source fiable, reformuler l’appel à l’interaction pour rester dans le ton provocateur mais professionnel, et harmoniser la mention du style musical avec les informations confirmées sur la fiche."
+   },
+   {
+    "id": "samy-camara",
+    "nom": "Samy Camara",
+    "pole": "evenementiel",
+    "poste": "Ancien physio de club",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La source de la première soirée (Instagram) est illisible : date, heure, lieu et prix ne sont pas confirmés, ce qui viole la règle de ne jamais inventer d’informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo de foule, uniquement du texte, ce qui contrevient à l’obligation de « montrer le sujet en vrai ».",
+     "Le style musical n’est indiqué nulle part (styles_sur_la_fiche vide), alors que la règle impose de ne pas mentionner de style non présent sur la fiche."
+    ],
+    "risque": "Publier avec des données non vérifiées ou inventées peut décrédibiliser Teufy et entraîner des signalements pour non‑conformité aux exigences du directeur.",
+    "amelioration": "Obtenir les affiches officielles et les photos de foule pour chaque soirée, vérifier les informations (date, heure, lieu, prix, styles) auprès des sources fiables, puis reformuler la légende en ne citant que les éléments confirmés et en taguant les comptes vérifiés."
+   },
+   {
+    "id": "camille-ferrari",
+    "nom": "Camille Ferrari",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La première soirée (Solly Smith au Twiga Monte‑Carlo) a une source illisible : date, heure, lieu, prix et styles ne sont pas confirmés, ce qui contrevient à la règle « Aucune information inventée ».",
+     "Le post mentionne un « prix » nul pour la deuxième soirée, mais aucune indication de tarif pour la première et la troisième, créant une incohérence qui peut induire le public en erreur.",
+     "Le texte incite à taguer un ami qui a « déjà digéré », ce qui frise le ton humoristique mais peut être perçu comme inapproprié pour une communication professionnelle et ne respecte pas la ligne éditoriale stricte de Teufy."
+    ],
+    "risque": "Publier avec des informations non vérifiées ou inventées pourrait nuire à la crédibilité de Teufy et entraîner des sanctions internes pour non‑respect des règles du directeur.",
+    "amelioration": "Vérifier la source Instagram du Twiga Monte‑Carlo, récupérer la date, l’heure, le prix et le style musical exacts, puis reformuler la légende en supprimant les appels à taguer des amis pour des raisons de digestion, tout en conservant le ton engageant mais professionnel."
+   },
+   {
+    "id": "elsa-giraud",
+    "nom": "Elsa Giraud",
+    "pole": "polemique",
+    "poste": "Expert gestion de bad buzz",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "L'événement \"Solly Smith au Twiga Monte-Carlo\" a une source illisible ; date, heure, lieu et prix ne sont pas confirmés, ce qui contrevient à la règle de non‑invention d'informations.",
+     "Le post ne montre aucune vraie affiche officielle ni photo d’ambiance avec le nom de la soirée, violation de la règle d’affichage du sujet réel.",
+     "Le texte mentionne \"tague celui qui a déjà digéré\" et incite à répondre, ce qui peut être perçu comme du spam et ne respecte pas la ligne éditoriale sobre et professionnelle exigée."
+    ],
+    "risque": "Publication d’informations non vérifiées ou inventées, entraînant une perte de crédibilité auprès de la cible et un possible bad buzz.",
+    "amelioration": "Obtenir une source fiable (affiche officielle ou photo du lieu) pour le set de Solly Smith, ajouter les styles musicaux confirmés, reformuler la légende sans appel à l’action « digéré » et sans incitation à répondre, puis republier avec les tags vérifiés uniquement."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 5,
+    "verdict": "corriger",
+    "arguments": [
+     "1. La première soirée n’a pas de prix confirmé et la source Instagram est illisible, ce qui viole la règle de non-invention d’information ; il faut soit retirer cette entrée ou fournir un prix fiable.",
+     "2. Le visuel de la couverture semble sombre et manque de couleur vive, ce qui ne correspond pas à l’esthétique attendue pour une grille de soirées – il faut un rendu lumineux et attractif.",
+     "3. Le post mélange un ton trop informel (« Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré. ») avec un appel à l’action non conforme aux directives (pas de mention d’alcool, pas de fausse rareté)."
+    ],
+    "risque": "Publication d’informations non vérifiées pouvant nuire à la crédibilité de Teufy et à la confiance des abonnés.",
+    "amelioration": "Supprimer la première soirée ou ajouter un prix confirmé, ajuster le visuel de couverture pour qu’il soit lumineux et inclure uniquement des éléments conformes aux règles (affiche officielle, couleurs vives, pas d’emoji)."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 6,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche de la soirée 1 est illisible : date, heure, prix et style manquants, ce qui viole la règle de non-invention d'information.",
+     "Le post mélange trois événements différents sans distinguer clairement les styles, ce qui nuit à la lisibilité et à la promesse du titre « Où sortir ce week-end ».",
+     "Les visuels ne respectent pas la DA : la couverture est sombre, sans vraie affiche, et le texte est superposé sur un fond trop sombre, ce qui donne une grille terne et peu engageante pour une audience de 17‑30 ans."
+    ],
+    "risque": "Perte de crédibilité et baisse d’engagement due à l’irrégularité des informations et à la mauvaise qualité visuelle.",
+    "amelioration": "Confirmer toutes les données de chaque soirée via la source officielle, ajouter une vraie affiche pour chaque événement, et choisir une couverture lumineuse et colorée (couleurs corail/crème) pour attirer l’œil dans la grille."
+   }
+  ],
+  "debat": [
+   {
+    "id": "agathe-dupuis",
+    "repond_a": "mia-leroy",
+    "argument": "Même si le post ne génère pas la portée attendue, la priorité absolue reste la conformité. Sans source fiable, on ne peut pas publier, sinon on risque un bad buzz qui ferait chuter encore plus les chiffres.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "mia-leroy",
+    "repond_a": "agathe-dupuis",
+    "argument": "Je partage la préoccupation sur la source illisible, mais je souligne que même en corrigeant les données, le format « incontournable commercial » ne correspond pas à notre audience : il manque un hook fort (artiste majeur, tarif clair, urgence). Il faut repenser le concept plutôt que simplement ajuster les infos.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "inaya-mansouri",
+    "repond_a": "samy-camara",
+    "argument": "Tu mets l’accent sur l’absence de visuel officiel, ce qui est crucial, mais la vraie faille est l’invention d’informations sur le premier événement. Sans confirmation, aucune image ne pourra être validée, donc le problème principal reste la donnée illisible.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "samy-camara",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu évoques le visuel sombre et le ton informel, pourtant le point bloquant le plus critique est l’absence de prix et de style pour la soirée de Monaco. Sans ces éléments, même le meilleur visuel resterait trompeur.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-ferrari",
+    "repond_a": "margaux-mendy",
+    "argument": "Je suis d’accord sur le manque de clarté visuelle, mais le vrai problème est la non‑validation de la première soirée. Sans source fiable, on ne peut pas justifier la mise en page ni le ton du texte.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "elsa-giraud",
+    "repond_a": "agathe-dupuis",
+    "argument": "Tu insistes sur le risque de bad buzz lié à l’information non vérifiée, ce qui est exactement le même point que le mien : la source illisible rend le post non conforme et expose la marque à des critiques sévères.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "camille-ferrari",
+    "argument": "Tu soulignes l’incohérence tarifaire, mais le point décisif reste l’absence de confirmation de la soirée à Monaco. Sans prix ni style, on ne peut pas garantir la véracité du contenu, ce qui rend le visuel secondaire.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "mia-leroy",
+    "argument": "Tu mets l’accent sur la portée médiocre, cependant le problème fondamental est la conformité des informations. Même avec un meilleur hook, publier avec une source illisible serait une violation des règles du directeur.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "malik-meziane",
+   "panel": [
+    "lou-ndiaye",
+    "florian-pereira",
+    "ethan-conti",
+    "arthur-dupuis",
+    "assia-mercier",
+    "jade-fontaine"
+   ]
+  }
+ }
+]

@@ -1,0 +1,715 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix6",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l'agenda complet sur teufyparty.com.\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Les Folies d'Edmonde, Nice. ; Soirée 2 (Live Music aux Folies d'Edmonde) : le hashtag #nightclub annonce une ambiance de boîte de nuit absente de la fiche, qui décrit de la musique live dans une cave voûtée du XVIIe siècle à Vieux-Nice. ; Titre « Où sortir ce week-end » : la promesse n'est pas tenue. Le post ne présente qu'une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27 décembre. ; Carrousel : 5 images annoncées pour une seule soirée retenue, et les données contiennent toujours les soirées 1 (Solly Smith au Twiga) et 3 (Live Music 23:59), que la correction du tour précédent demandait de retirer avant publication. ; Légende : la phrase « Envoie-le à ceux avec qui tu sors » demande un partage et reste présente alors que la correction demandée l'imposait de supprimer.",
+  "le": "2026-12-25T10:39:53.561Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Les Folies d'Edmonde, Nice.",
+    "Soirée 2 (Live Music aux Folies d'Edmonde) : le hashtag #nightclub annonce une ambiance de boîte de nuit absente de la fiche, qui décrit de la musique live dans une cave voûtée du XVIIe siècle à Vieux-Nice.",
+    "Titre « Où sortir ce week-end » : la promesse n'est pas tenue. Le post ne présente qu'une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27 décembre.",
+    "Carrousel : 5 images annoncées pour une seule soirée retenue, et les données contiennent toujours les soirées 1 (Solly Smith au Twiga) et 3 (Live Music 23:59), que la correction du tour précédent demandait de retirer avant publication.",
+    "Légende : la phrase « Envoie-le à ceux avec qui tu sors » demande un partage et reste présente alors que la correction demandée l'imposait de supprimer."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient un fait écrit qui n'est pas sur la fiche : le hashtag #sortirmonaco place la soirée à Monaco, alors que la fiche indique Les Folies d'Edmonde, Nice (Vieux-Nice). Le hashtag #nightclub décrit une ambiance de boîte de nuit absente de la fiche, qui parle de musique live dans une cave voûtée du XVIIe siècle. Le titre « Où sortir ce week-end » promet plusieurs sorties alors que le post n'en présente qu'une, le samedi 26 décembre.",
+   "corrections": [
+    "Supprimer le hashtag #sortirmonaco ou le remplacer par un tag exact (#sortirnice ou équivalent), puisque la soirée se tient à Nice.",
+    "Supprimer le hashtag #nightclub, qui décrit une ambiance absente de la fiche ; ne garder que des termes repris de la fiche (musique live, Vieux-Nice).",
+    "Aligner le titre sur le contenu réel (une seule soirée, samedi 26 décembre) ou le remplacer par un titre qui tient la promesse.",
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors », demande de partage non conforme au cadre de la correction précédente.",
+    "Vérifier l'historique : la soirée Folies d'Edmonde ne doit pas avoir été publiée depuis moins de 10 jours (post du 19/12/2026 à contrôler).",
+    "Ne publier que des visuels avec l'affiche officielle ou une vraie photo du lieu, en DA crème et corail, sans emoji, et ajuster le carrousel à la seule soirée retenue."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant pour trois raisons précises : (1) le hashtag #sortirmonaco place la soirée à Monaco alors que la fiche indique Les Folies d'Edmonde à Nice (Vieux-Nice), ce qui est un fait faux au regard de la fiche ; (2) le hashtag #nightclub décrit une ambiance de boîte de nuit absente de la fiche, qui parle de musique live dans une cave voûtée du XVIIe siècle ; (3) le titre « Où sortir ce week-end » promet plusieurs sorties alors que le post n'en présente qu'une, le samedi 26 décembre, ce qui viole la règle selon laquelle un post doit tenir la promesse de son titre. S'y ajoutent la rédaction en chef qui refuse, le vote du comité (8 refus sur 8) et des corrections du tour précédent non appliquées.",
+   "corrections": [
+    "Supprimer le hashtag #sortirmonaco ou le remplacer par un tag exact (#sortirnice ou équivalent), puisque la soirée se tient à Nice.",
+    "Supprimer le hashtag #nightclub ; ne garder que des termes repris de la fiche (musique live, cave voûtée, Vieux-Nice).",
+    "Aligner le titre sur le contenu réel (une seule soirée, samedi 26 décembre) ou le remplacer par un titre qui tient la promesse.",
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors », demande de partage contraire à la correction précédente.",
+    "Retirer des données et du carrousel la soirée 1 (Solly Smith au Twiga, source illisible sur tous les champs) et la soirée 3 (Live Music 23:59, prix absent, doublon possible avec la soirée 2).",
+    "Vérifier dans l'historique que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours (post du 19/12/2026 à contrôler) ; reporter le post si c'est le cas.",
+    "Ne publier que des visuels avec l'affiche officielle ou une vraie photo du lieu, en DA crème et corail, sans emoji, et ajuster le carrousel (5 images) à la seule soirée retenue.",
+    "Refaire la construction complète du post avant tout nouveau passage en relecture."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post n'en présente qu'une, le samedi 26 décembre. C'est la même correction que le tour précédent, et elle n'a toujours pas été faite. Un titre qui ne tient pas sa promesse, c'est du racolage.",
+     "Les données restent sales. La soirée 1 (Solly Smith au Twiga) a une source illisible sur les six champs et un prix absent. La soirée 3 (Live Music à 23:59) n'a pas de prix et une adresse sans lieu confirmé. Le carrousel annonce 5 images pour une seule soirée retenue, alors que la correction demandait de retirer ces deux soirées.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent : la soirée se passe à Nice, pas à Monaco, et le test des 15 000 jeunes de la Côte verrait une contradiction immédiate."
+    ],
+    "risque": "Publier ce carrousel, c'est afficher devant 15 000 jeunes un titre qui ment, une soirée de Monaco et une soirée de Nice mélangées, et des données non vérifiées. En plus, on ne sait pas si la soirée Folies d'Edmonde a déjà été publiée il y a moins de 10 jours, et le robot n'a pas tranché. Le risque est une perte de confiance dans l'agenda Teufy, plus qu'une simple contre-performance.",
+    "amelioration": "Refaire le post en mode une seule soirée : retirer les soirées 1 et 3, passer à une seule image, titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice. Mettre l'affiche officielle ou une vraie photo du lieu en crème et corail, sans emoji, tagguer le compte vérifié du lieu si disponible, supprimer la phrase de partage et #sortirmonaco, puis vérifier l'historique pour confirmer les 10 jours avant de publier."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection que le post ne tient pas : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. Un lecteur qui cherche un week-end sera déçu dès la première image, et le test des 15 000 jeunes ne passe pas.",
+     "Les soirées 1 et 3 restent dans les données et le carrousel alors que la relecture de la soirée 1 est en « source_illisible » et que la soirée 3 n'a pas de prix. La correction demandée au tour précédent n'a pas été appliquée, donc le post viole deux règles non négociables : aucune information non vérifiée, et les posts doivent tenir la promesse de leur titre.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », qui est une demande de partage que la correction imposait de retirer. Les hashtags #sortirmonaco, #nightclub et #fête sont aussi faux pour un concert en cave voûtée à Vieux-Nice, ce qui fait amateur et trompe sur le genre et la ville."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce fausse ou non vérifiée (Twiga, source illisible), à des hashtags qui envoient les Niçois vers Monaco, et à une légende qui contredit le titre. Ça donne une image peu sérieuse face à Shotgun ou Dice, et l'historique montre déjà des portées faibles sur les posts bonplan.",
+    "amelioration": "Refaire un post centré sur la seule soirée 2 : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h », affiche officielle ou vraie photo de la cave voûtée en crème et corail sans emoji, un seul visuel, légende limitée à la date, l'heure, le lieu (Vieux-Nice), le prix gratuit et la source Eventbrite. Supprimer la demande de partage, remplacer les hashtags par #TeufyParty #VieuxNice #Nice #CoteDAzur, et vérifier l'absence de publication de cette soirée depuis moins de 10 jours avant de programmer."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ignore les corrections demandées au tour précédent : les soirées 1 (source illisible) et 3 (prix absent) restent dans les données, le carrousel annonce 5 images pour une seule soirée, et la phrase « Envoie-le à ceux avec qui tu sors » est toujours là.",
+     "Le titre « Où sortir ce week-end » ne tient pas sa promesse : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27 n'est présentée. Le test des 15 000 ne passe pas non plus, car un titre faux ne donne envie à personne et fait amateur.",
+     "La légende mélange Nice et Monaco avec le hashtag #sortirmonaco alors que la soirée retenue se tient aux Folies d'Edmonde à Vieux-Nice. Une erreur de lieu dans les tags, c'est exactement ce que la règle sur les informations vérifiées interdit."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information contradictoire (titre, tags, nombre d'images) face à 15 000 jeunes de la Côte, et à une soirée déjà publiée le 19/12 qui pourrait être trop proche de la règle des 10 jours. Les performances récentes sont déjà faibles, donc un post bancal risque de ne rien rapporter et d'user la crédibilité du compte.",
+    "amelioration": "Refaire le post sur la seule soirée confirmée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice, un seul visuel avec l'affiche officielle sur fond crème et corail, sans emoji. Retirer les soirées 1 et 3, supprimer « Envoie-le à ceux avec qui tu sors » et #sortirmonaco, et vérifier avant publication que le lieu n'a pas été posté depuis moins de 10 jours."
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection de week-end, mais le post ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre), et le carrousel annonce 5 images pour cette seule soirée. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 restent dans les données, et le titre n'est toujours pas aligné.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction précédente imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu réel (Nice) et ne tient pas la promesse de la fiche.",
+     "La soirée 1 (Solly Smith au Twiga) repose sur une source illisible, et la soirée 3 n'a pas de prix ni d'horaire fiable (23:59). Ces données ne passent pas la règle « aucune information inventée ». Côté performance, le format incontournables commercial n'a fait que 426 de portée et 0 partage sur le post du 19/12, ce qui ne plaide pas pour un carrousel mal calibré."
+    ],
+    "risque": "Publier un carrousel avec un titre faux, une soirée à source illisible et une demande de partage non conforme exposerait Teufy à une erreur d'information publique et à la défiance de l'audience, pour une vitalité déjà faible (portée et partages très bas sur les derniers posts).",
+    "amelioration": "Repartir sur un post simple à une seule soirée vérifiée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (Nice, entrée gratuite, source Eventbrite). Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder l'affiche officielle ou une vraie photo du lieu en DA crème et corail sans emoji, retirer les soirées 1 et 3 des données, vérifier qu'aucun post sur cette soirée n'est sorti depuis moins de 10 jours, puis publier. Si on veut un vrai « week-end », il faut d'abord une deuxième soirée vérifiée du dimanche 27."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un week-end, or le post ne présente qu'une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. La promesse n'est pas tenue, et c'est exactement ce que la correction du tour précédent demandait d'aligner.",
+     "Le carrousel annonce 5 images alors que les données ne contiennent qu'une soirée valable. La soirée 1 a une source illisible (Instagram, toutes les vérifications en « source_illisible ») et la soirée 3 n'a pas de prix ; les garder viole la règle « aucune information inventée » et le test des 15 000 : un visuel qui ne tient pas sa promesse fait l'effet inverse de ce qu'on veut. La soirée 3 porte d'ailleurs le même nom « Live Music » que la soirée 2, avec un horaire de 23:59, ce qui ressemble à un doublon à vérifier.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu (Nice, Vieux-Nice) et le reste de la légende. Enfin, rien ne prouve que la soirée Folies d'Edmonde n'a pas déjà été publiée il y a moins de 10 jours (post du 19/12 à vérifier dans l'historique) ; sans cette vérification, le post ne peut pas partir."
+    ],
+    "risque": "Publier tel quel, c'est diffuser à 15 000 jeunes un carrousel de 5 visuels dont quatre renvoient à des informations non confirmées ou absentes (Twiga Monaco à source illisible, prix manquant), sous un titre qui promet un week-end alors qu'il n'y a qu'une soirée. Résultat : une publication fausse sur plusieurs points, une image de sérieux abîmée, et un troisième tour de corrections non appliquées, ce qui justifierait un refus pur et simple.",
+    "amelioration": "Ne garder que la soirée 2 (Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, Vieux-Nice, entrée gratuite, source Eventbrite) et passer à une seule image avec la vraie affiche ou une vraie photo du lieu, sur fond crème et corail, sans emoji. Renommer le titre en « Live Music aux Folies d'Edmonde, samedi 26 décembre » pour tenir la promesse. Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder le lien teufyparty.com, et vérifier l'historique du 10 jours avant de programmer. Taguer les comptes vérifiés seulement si le lieu les utilise dans le visuel."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post ne présente qu'une soirée, le samedi 26 décembre. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 sont toujours là, et le carrousel annonce 5 images pour une seule soirée retenue.",
+     "La soirée 1 (Solly Smith au Twiga) a une relecture en « source_illisible » sur tous les champs, et la soirée 3 (Live Music, 23:59) n'a pas de prix. La règle du directeur interdit de publier des informations non vérifiées : ces données ne doivent pas partir sur Instagram.",
+     "La légende contient toujours « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent avec une soirée située à Nice, et aucune affiche officielle ni vraie photo du lieu n'est prévue dans les visuels."
+    ],
+    "risque": "Publier ce post tel quel expose Teufy à diffuser des informations non vérifiées (Twiga, soirée 3 sans prix) sous un titre qui ne tient pas sa promesse, devant une cible de 15 000 jeunes de la Côte d'Azur. Le résultat serait une perte de confiance et une image de post bâclé, avec en plus une règle du directeur violée.",
+    "amelioration": "Repartir sur un post dédié à la seule soirée 2, validée par Eventbrite : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, entrée gratuite », un visuel unique en affiche officielle ou vraie photo de la cave voûtée, DA crème et corail, sans emoji, légende sans appel au partage, hashtags #nice #cotedazur #TeufyParty, et vérification préalable des 10 jours depuis le post du 19/12. Pour aller plus loin, je proposerais aussi un format avant / après de la cave, une coulisse de l'équipe des Folies d'Edmonde et un carrousel « Vieux-Nice ce samedi » si d'autres soirées vérifiées arrivent, mais pas avant que les données soient propres."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un panorama alors que le post ne contient qu'une seule soirée, le samedi 26 décembre ; la promesse n'est pas tenue, et la correction demandée au tour précédent n'a pas été appliquée.",
+     "Les soirées 1 (Solly Smith au Twiga, relecture « source_illisible », styles et prix absents) et 3 (Live Music à 23:59, prix absent, fiche Beehive) restent dans les données et annoncent 5 images pour une seule soirée retenue : aucune information inventée ne doit passer, et ces données ne sont pas vérifiables.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », une incitation au partage qui n'est pas conforme à la règle sur les formulations ; de plus, la soirée 2 a été publiée le 19/12 selon la correction demandée, il faut contrôler le délai de 10 jours avant tout repost. Côté test des 15 000, un « Live Music » sans visuel réel et sans style annoncé ne convainc pas un public de 17 à 30 ans, et les visuels joints ne montrent pas d'affiche officielle identifiable."
+    ],
+    "risque": "Publier un carrousel de 5 images avec un titre trompeur et des soirées à données incomplètes ou non vérifiées expose Teufy à une information inventée, à une rupture de la promesse du titre et à un repost trop rapproché de la soirée des Folies d'Edmonde, avec une baisse de crédibilité sur un compte qui vient déjà de faire 147 à 171 de portée sur les posts prix.",
+    "amelioration": "Retirer les soirées 1 et 3 et le carrousel à 5 images, ne garder que la soirée 2 avec son affiche officielle Eventbrite ou une vraie photo du lieu sur fond crème et corail, sans emoji, taguer @folies_d_edmonde seulement si le compte figure dans les comptes vérifiés, remplacer le titre par « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », supprimer la phrase « Envoie-le à ceux avec qui tu sors », et reporter le post si la soirée a été publiée depuis moins de 10 jours.\n\nVisuels : la couverture actuelle, si elle reste sombre ou sans affiche réelle, fait terne et ne donne pas envie de sortir ; elle doit être corrigée (lumière, couleur corail, vraie affiche) avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, alors que le post ne présente qu'une seule soirée, le samedi 26 décembre. Aucune sortie du dimanche 27 n'est montrée. C'est une promesse non tenue, et les chiffres le sanctionnent : la série « incontournables commercial » du 19/12 a fait 426 de portée et 0 partage.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction du tour précédent imposait de supprimer. Les données restent aussi contaminées : la soirée 1 a une source illisible et la soirée 3 n'a pas de prix ni d'heure fiable (23:59). Le carrousel annonce 5 images pour une seule soirée validée, ce qui ne tient pas la promesse du format.",
+     "La vérification des 10 jours n'est pas démontrée. Le post du 19/12 « Ton 31 décembre sur la Côte » peut contenir les Folies d'Edmonde, et rien dans le dossier ne le tranche. Le hashtag #sortirmonaco est aussi incohérent avec une soirée à Nice. Je ne peux pas juger les visuels : aucune image n'est jointe au dossier, donc je ne valide ni la lisibilité, ni la DA crème et corail, ni l'envie dans la grille."
+    ],
+    "risque": "Publier ce post tel quel cumule trois violations des règles du directeur : une demande de partage, une soirée sans source fiable dans les données, et un titre qui ment sur le contenu. Le risque concret est une baisse de confiance du flux sur un post déjà faible (portée 426, 0 partage), et une soirée reposant sur une date de publication potentiellement trop proche d'un post précédent.",
+    "amelioration": "Repartir sur une version mono-soirée : titre du type « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (ou un vrai titre multi-soirées si plusieurs soirées validées sont retenues), suppression de la phrase « Envoie-le à ceux avec qui tu sors », hashtag #sortirmonaco remplacé par #sortirnice, carrousel réduit au nombre de visuels réels, et vraie affiche officielle de l'Eventbrite avec fond crème et touches corail. Avant publication, vérifier l'historique du 19/12 pour confirmer l'écart de 10 jours."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison de pointer la contradiction Nice/Monaco, mais il oublie le vrai sujet : tant que la soirée 1 reste en source illisible, aucune correction de légende ne suffit. Je ne demande pas un ravalement, je demande qu'on retire les données non vérifiées avant toute discussion sur le hashtag. Je maintiens le refus, parce qu'un titre faux et des données sales se voient dès la première image.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "anais-vidal",
+    "argument": "Anaïs a raison sur la source illisible de la soirée 1, mais elle minimise le hashtag #sortirmonaco en le rangeant dans les détails. Pour un public niçois de 17 à 30 ans, un tag qui envoie vers Monaco se voit immédiatement, et ça fait amateur face à Shotgun ou Dice. Je reste sur le refus, mais je serais prêt à passer à corriger si le carrousel ne garde qu'une seule soirée vérifiée et que le titre est réécrit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "melissa-mercier",
+    "argument": "Mélissa pointe le doublon possible entre les soirées 2 et 3, qui portent toutes deux le nom Live Music. C'est un argument précis et je le retiens : une soirée qui apparaît deux fois avec des horaires différents, c'est exactement le genre d'erreur qui dessert la crédibilité de l'agenda. Je ne passe pas à corriger, parce que le post n'est pas seulement à reformuler, il faut revoir ses données de fond avant tout repost.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux s'appuie sur les 426 de portée et les 0 partage du post du 19/12, mais ce sont deux chiffres d'un post différent, pas la preuve que ce carrousel-ci ne marchera pas. Je le dis à regret : la vraie raison de refuser est la règle sur l'information inventée, pas la performance. Je ne change pas de vote, parce que la soirée 1 reste indéfendable en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison : je m'étais arrêtée à corriger, mais quatre des cinq visuels correspondent à des informations non confirmées ou absentes, et aucune affiche officielle ni vraie photo du lieu n'est prévue. Une correction ne rattrape pas un carrousel qui a été construit sur de mauvaises données. Je passe à refuser, à condition que l'équipe ne le republie qu'après une nouvelle construction complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "samy-garcia",
+    "argument": "Samy souligne qu'aucune photo n'est identifiable, et c'est un point que je n'avais pas assez développé. Sans affiche officielle ni vraie photo du lieu, le carrousel n'a pas de sujet visible, il ne répond pas à la règle de montrer le sujet en vrai. Je maintiens le refus, parce que cette absence de visuel vérifiable touche le cœur de la règle, pas seulement la forme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim a raison sur les hashtags, mais je veux ajouter un point de terrain : un Live Music en cave voûtée à Vieux-Nice ne se vend pas avec #nightclub ni #fête, ça ne dit rien de ce qu'on va vivre. Je ne sais pas à quoi ressemble l'espace et je ne peux pas juger la DA sans image officielle. Je maintiens le refus, parce que sans vraie photo du lieu le visuel ne convainc personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison de demander que la règle des 10 jours soit vérifiée avant toute chose. Je suis d'accord que le post du 19/12 peut contenir les Folies d'Edmonde, et tant que personne n'a tranché dans l'historique, ce post ne peut pas partir. Je maintiens le refus, parce que cumuler titre faux, données non vérifiées et doute sur le délai fait trois violations, pas une.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "dylan-guerin",
+    "nassim-lopez",
+    "loic-guerin",
+    "anais-vidal",
+    "melissa-mercier",
+    "jade-fontaine"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix6",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l'agenda complet sur teufyparty.com.\n\nEnvoie-le à ceux avec qui tu sors.\n\n#TeufyParty #sortirnice #cotedazur #fête"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre non tenu : « Où sortir ce week-end » annonce plusieurs sorties, mais la légende ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre). La correction demandée (aligner le titre sur la soirée retenue ou changer de titre) n'est pas appliquée. ; Carrousel non ajusté : le post contient 5 visuels pour 3 soirées de la liste, alors que la correction demandait de le limiter à la seule soirée retenue. Les soirées 1 (Solly Smith au Twiga, relecture source_illisible) et 3 (Live Music, Vieux Nice, 23:59) sont présentes dans les données du post sans être reprises par la légende. ; Historique non vérifié : la correction demandait de contrôler que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours. Le post du 19/12/2026 (« Ton 31 décembre sur la Côte ») est à 7 jours du 26/12 et son contenu n'est pas documenté ici ; le contrôle n'est pas démontré.",
+  "le": "2026-12-25T10:39:53.561Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre non tenu : « Où sortir ce week-end » annonce plusieurs sorties, mais la légende ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre). La correction demandée (aligner le titre sur la soirée retenue ou changer de titre) n'est pas appliquée.",
+    "Carrousel non ajusté : le post contient 5 visuels pour 3 soirées de la liste, alors que la correction demandait de le limiter à la seule soirée retenue. Les soirées 1 (Solly Smith au Twiga, relecture source_illisible) et 3 (Live Music, Vieux Nice, 23:59) sont présentes dans les données du post sans être reprises par la légende.",
+    "Historique non vérifié : la correction demandait de contrôler que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours. Le post du 19/12/2026 (« Ton 31 décembre sur la Côte ») est à 7 jours du 26/12 et son contenu n'est pas documenté ici ; le contrôle n'est pas démontré."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende figurent sur la fiche de la soirée 2 : Live Music aux Folies d'Edmonde, Nice, samedi 26 décembre à 21h00 (fiche : 21:00), entrée gratuite (fiche : prix 0). Les hashtags ne contiennent aucun fait contesté. La phrase « Envoie-le à ceux avec qui tu sors » n'est pas un fait, mais elle reste une demande de partage que la correction exigée au premier examen demandait de retirer. Les problèmes de titre (« Où sortir ce week-end » pour une seule soirée), de visuels hors soirée retenue et de contrôle du délai de 10 jours ne concernent pas la légende actuelle, mais doivent être réglés avant publication.",
+   "corrections": [
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors », demande de partage contraire à la correction exigée au premier examen.",
+    "Aligner le titre sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre) avant publication.",
+    "Ne garder dans le carrousel que les visuels de la soirée Folies d'Edmonde (affiche officielle ou vraie photo du lieu), sans emoji, en DA crème et corail.",
+    "Vérifier dans l'historique que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours avant de publier."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant sur trois règles du directeur. 1) Le titre « Où sortir ce week-end » ne tient pas sa promesse : le post ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre), alors que les règles exigent que le post tienne la promesse de son titre. 2) Le carrousel de 5 visuels reprend des soirées non vérifiées : la soirée Solly Smith au Twiga a une source illisible sur les six champs, sans prix ni styles confirmés, et la soirée Live Music à 23:59 n'a pas de prix confirmé. Publier ces données reviendrait à diffuser des informations non vérifiées. 3) La règle des 10 jours n'est pas démontrée : le post du 19/12 « Ton 31 décembre sur la Côte » est à 7 jours du 26/12 et son contenu n'est pas documenté, donc la Folies d'Edmonde pourrait être republiée trop tôt. La légende actuelle ne contient pas de fait faux (date, heure, lieu et prix concordent avec la fiche Eventbrite), mais la rédaction en chef valide la légende seulement, et le post entier reste bloqué par ces trois points.",
+   "corrections": [
+    "Aligner le titre sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre, entrée gratuite) ou le remplacer par un titre qui tient la promesse.",
+    "Retirer la soirée Solly Smith au Twiga du carrousel et des données tant que sa source est illisible et que son prix et ses styles ne sont pas confirmés.",
+    "Retirer la soirée Live Music à 23:59 (Vieux Nice) tant que son prix n'est pas confirmé, ou la fusionner avec la fiche Eventbrite si elle en est un doublon.",
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors » de la légende, conformément à la correction exigée au premier examen.",
+    "Vérifier dans l'historique que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours, et documenter le résultat avant publication.",
+    "Ne garder dans le carrousel que des visuels de la soirée Folies d'Edmonde (affiche officielle ou vraie photo du lieu), sans emoji, en DA crème et corail, et ajuster le nombre d'images à la seule soirée retenue.",
+    "Reconstruire le post sur ces bases et le soumettre à nouveau à la relecture avant toute publication."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post n'en présente qu'une, le samedi 26 décembre. C'est la même correction que le tour précédent, et elle n'a toujours pas été faite. Un titre qui ne tient pas sa promesse, c'est du racolage.",
+     "Les données restent sales. La soirée 1 (Solly Smith au Twiga) a une source illisible sur les six champs et un prix absent. La soirée 3 (Live Music à 23:59) n'a pas de prix et une adresse sans lieu confirmé. Le carrousel annonce 5 images pour une seule soirée retenue, alors que la correction demandait de retirer ces deux soirées.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent : la soirée se passe à Nice, pas à Monaco, et le test des 15 000 jeunes de la Côte verrait une contradiction immédiate."
+    ],
+    "risque": "Publier ce carrousel, c'est afficher devant 15 000 jeunes un titre qui ment, une soirée de Monaco et une soirée de Nice mélangées, et des données non vérifiées. En plus, on ne sait pas si la soirée Folies d'Edmonde a déjà été publiée il y a moins de 10 jours, et le robot n'a pas tranché. Le risque est une perte de confiance dans l'agenda Teufy, plus qu'une simple contre-performance.",
+    "amelioration": "Refaire le post en mode une seule soirée : retirer les soirées 1 et 3, passer à une seule image, titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice. Mettre l'affiche officielle ou une vraie photo du lieu en crème et corail, sans emoji, tagguer le compte vérifié du lieu si disponible, supprimer la phrase de partage et #sortirmonaco, puis vérifier l'historique pour confirmer les 10 jours avant de publier."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection que le post ne tient pas : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. Un lecteur qui cherche un week-end sera déçu dès la première image, et le test des 15 000 jeunes ne passe pas.",
+     "Les soirées 1 et 3 restent dans les données et le carrousel alors que la relecture de la soirée 1 est en « source_illisible » et que la soirée 3 n'a pas de prix. La correction demandée au tour précédent n'a pas été appliquée, donc le post viole deux règles non négociables : aucune information non vérifiée, et les posts doivent tenir la promesse de leur titre.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », qui est une demande de partage que la correction imposait de retirer. Les hashtags #sortirmonaco, #nightclub et #fête sont aussi faux pour un concert en cave voûtée à Vieux-Nice, ce qui fait amateur et trompe sur le genre et la ville."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce fausse ou non vérifiée (Twiga, source illisible), à des hashtags qui envoient les Niçois vers Monaco, et à une légende qui contredit le titre. Ça donne une image peu sérieuse face à Shotgun ou Dice, et l'historique montre déjà des portées faibles sur les posts bonplan.",
+    "amelioration": "Refaire un post centré sur la seule soirée 2 : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h », affiche officielle ou vraie photo de la cave voûtée en crème et corail sans emoji, un seul visuel, légende limitée à la date, l'heure, le lieu (Vieux-Nice), le prix gratuit et la source Eventbrite. Supprimer la demande de partage, remplacer les hashtags par #TeufyParty #VieuxNice #Nice #CoteDAzur, et vérifier l'absence de publication de cette soirée depuis moins de 10 jours avant de programmer."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ignore les corrections demandées au tour précédent : les soirées 1 (source illisible) et 3 (prix absent) restent dans les données, le carrousel annonce 5 images pour une seule soirée, et la phrase « Envoie-le à ceux avec qui tu sors » est toujours là.",
+     "Le titre « Où sortir ce week-end » ne tient pas sa promesse : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27 n'est présentée. Le test des 15 000 ne passe pas non plus, car un titre faux ne donne envie à personne et fait amateur.",
+     "La légende mélange Nice et Monaco avec le hashtag #sortirmonaco alors que la soirée retenue se tient aux Folies d'Edmonde à Vieux-Nice. Une erreur de lieu dans les tags, c'est exactement ce que la règle sur les informations vérifiées interdit."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information contradictoire (titre, tags, nombre d'images) face à 15 000 jeunes de la Côte, et à une soirée déjà publiée le 19/12 qui pourrait être trop proche de la règle des 10 jours. Les performances récentes sont déjà faibles, donc un post bancal risque de ne rien rapporter et d'user la crédibilité du compte.",
+    "amelioration": "Refaire le post sur la seule soirée confirmée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice, un seul visuel avec l'affiche officielle sur fond crème et corail, sans emoji. Retirer les soirées 1 et 3, supprimer « Envoie-le à ceux avec qui tu sors » et #sortirmonaco, et vérifier avant publication que le lieu n'a pas été posté depuis moins de 10 jours."
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection de week-end, mais le post ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre), et le carrousel annonce 5 images pour cette seule soirée. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 restent dans les données, et le titre n'est toujours pas aligné.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction précédente imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu réel (Nice) et ne tient pas la promesse de la fiche.",
+     "La soirée 1 (Solly Smith au Twiga) repose sur une source illisible, et la soirée 3 n'a pas de prix ni d'horaire fiable (23:59). Ces données ne passent pas la règle « aucune information inventée ». Côté performance, le format incontournables commercial n'a fait que 426 de portée et 0 partage sur le post du 19/12, ce qui ne plaide pas pour un carrousel mal calibré."
+    ],
+    "risque": "Publier un carrousel avec un titre faux, une soirée à source illisible et une demande de partage non conforme exposerait Teufy à une erreur d'information publique et à la défiance de l'audience, pour une vitalité déjà faible (portée et partages très bas sur les derniers posts).",
+    "amelioration": "Repartir sur un post simple à une seule soirée vérifiée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (Nice, entrée gratuite, source Eventbrite). Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder l'affiche officielle ou une vraie photo du lieu en DA crème et corail sans emoji, retirer les soirées 1 et 3 des données, vérifier qu'aucun post sur cette soirée n'est sorti depuis moins de 10 jours, puis publier. Si on veut un vrai « week-end », il faut d'abord une deuxième soirée vérifiée du dimanche 27."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un week-end, or le post ne présente qu'une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. La promesse n'est pas tenue, et c'est exactement ce que la correction du tour précédent demandait d'aligner.",
+     "Le carrousel annonce 5 images alors que les données ne contiennent qu'une soirée valable. La soirée 1 a une source illisible (Instagram, toutes les vérifications en « source_illisible ») et la soirée 3 n'a pas de prix ; les garder viole la règle « aucune information inventée » et le test des 15 000 : un visuel qui ne tient pas sa promesse fait l'effet inverse de ce qu'on veut. La soirée 3 porte d'ailleurs le même nom « Live Music » que la soirée 2, avec un horaire de 23:59, ce qui ressemble à un doublon à vérifier.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu (Nice, Vieux-Nice) et le reste de la légende. Enfin, rien ne prouve que la soirée Folies d'Edmonde n'a pas déjà été publiée il y a moins de 10 jours (post du 19/12 à vérifier dans l'historique) ; sans cette vérification, le post ne peut pas partir."
+    ],
+    "risque": "Publier tel quel, c'est diffuser à 15 000 jeunes un carrousel de 5 visuels dont quatre renvoient à des informations non confirmées ou absentes (Twiga Monaco à source illisible, prix manquant), sous un titre qui promet un week-end alors qu'il n'y a qu'une soirée. Résultat : une publication fausse sur plusieurs points, une image de sérieux abîmée, et un troisième tour de corrections non appliquées, ce qui justifierait un refus pur et simple.",
+    "amelioration": "Ne garder que la soirée 2 (Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, Vieux-Nice, entrée gratuite, source Eventbrite) et passer à une seule image avec la vraie affiche ou une vraie photo du lieu, sur fond crème et corail, sans emoji. Renommer le titre en « Live Music aux Folies d'Edmonde, samedi 26 décembre » pour tenir la promesse. Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder le lien teufyparty.com, et vérifier l'historique du 10 jours avant de programmer. Taguer les comptes vérifiés seulement si le lieu les utilise dans le visuel."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post ne présente qu'une soirée, le samedi 26 décembre. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 sont toujours là, et le carrousel annonce 5 images pour une seule soirée retenue.",
+     "La soirée 1 (Solly Smith au Twiga) a une relecture en « source_illisible » sur tous les champs, et la soirée 3 (Live Music, 23:59) n'a pas de prix. La règle du directeur interdit de publier des informations non vérifiées : ces données ne doivent pas partir sur Instagram.",
+     "La légende contient toujours « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent avec une soirée située à Nice, et aucune affiche officielle ni vraie photo du lieu n'est prévue dans les visuels."
+    ],
+    "risque": "Publier ce post tel quel expose Teufy à diffuser des informations non vérifiées (Twiga, soirée 3 sans prix) sous un titre qui ne tient pas sa promesse, devant une cible de 15 000 jeunes de la Côte d'Azur. Le résultat serait une perte de confiance et une image de post bâclé, avec en plus une règle du directeur violée.",
+    "amelioration": "Repartir sur un post dédié à la seule soirée 2, validée par Eventbrite : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, entrée gratuite », un visuel unique en affiche officielle ou vraie photo de la cave voûtée, DA crème et corail, sans emoji, légende sans appel au partage, hashtags #nice #cotedazur #TeufyParty, et vérification préalable des 10 jours depuis le post du 19/12. Pour aller plus loin, je proposerais aussi un format avant / après de la cave, une coulisse de l'équipe des Folies d'Edmonde et un carrousel « Vieux-Nice ce samedi » si d'autres soirées vérifiées arrivent, mais pas avant que les données soient propres."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un panorama alors que le post ne contient qu'une seule soirée, le samedi 26 décembre ; la promesse n'est pas tenue, et la correction demandée au tour précédent n'a pas été appliquée.",
+     "Les soirées 1 (Solly Smith au Twiga, relecture « source_illisible », styles et prix absents) et 3 (Live Music à 23:59, prix absent, fiche Beehive) restent dans les données et annoncent 5 images pour une seule soirée retenue : aucune information inventée ne doit passer, et ces données ne sont pas vérifiables.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », une incitation au partage qui n'est pas conforme à la règle sur les formulations ; de plus, la soirée 2 a été publiée le 19/12 selon la correction demandée, il faut contrôler le délai de 10 jours avant tout repost. Côté test des 15 000, un « Live Music » sans visuel réel et sans style annoncé ne convainc pas un public de 17 à 30 ans, et les visuels joints ne montrent pas d'affiche officielle identifiable."
+    ],
+    "risque": "Publier un carrousel de 5 images avec un titre trompeur et des soirées à données incomplètes ou non vérifiées expose Teufy à une information inventée, à une rupture de la promesse du titre et à un repost trop rapproché de la soirée des Folies d'Edmonde, avec une baisse de crédibilité sur un compte qui vient déjà de faire 147 à 171 de portée sur les posts prix.",
+    "amelioration": "Retirer les soirées 1 et 3 et le carrousel à 5 images, ne garder que la soirée 2 avec son affiche officielle Eventbrite ou une vraie photo du lieu sur fond crème et corail, sans emoji, taguer @folies_d_edmonde seulement si le compte figure dans les comptes vérifiés, remplacer le titre par « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », supprimer la phrase « Envoie-le à ceux avec qui tu sors », et reporter le post si la soirée a été publiée depuis moins de 10 jours.\n\nVisuels : la couverture actuelle, si elle reste sombre ou sans affiche réelle, fait terne et ne donne pas envie de sortir ; elle doit être corrigée (lumière, couleur corail, vraie affiche) avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, alors que le post ne présente qu'une seule soirée, le samedi 26 décembre. Aucune sortie du dimanche 27 n'est montrée. C'est une promesse non tenue, et les chiffres le sanctionnent : la série « incontournables commercial » du 19/12 a fait 426 de portée et 0 partage.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction du tour précédent imposait de supprimer. Les données restent aussi contaminées : la soirée 1 a une source illisible et la soirée 3 n'a pas de prix ni d'heure fiable (23:59). Le carrousel annonce 5 images pour une seule soirée validée, ce qui ne tient pas la promesse du format.",
+     "La vérification des 10 jours n'est pas démontrée. Le post du 19/12 « Ton 31 décembre sur la Côte » peut contenir les Folies d'Edmonde, et rien dans le dossier ne le tranche. Le hashtag #sortirmonaco est aussi incohérent avec une soirée à Nice. Je ne peux pas juger les visuels : aucune image n'est jointe au dossier, donc je ne valide ni la lisibilité, ni la DA crème et corail, ni l'envie dans la grille."
+    ],
+    "risque": "Publier ce post tel quel cumule trois violations des règles du directeur : une demande de partage, une soirée sans source fiable dans les données, et un titre qui ment sur le contenu. Le risque concret est une baisse de confiance du flux sur un post déjà faible (portée 426, 0 partage), et une soirée reposant sur une date de publication potentiellement trop proche d'un post précédent.",
+    "amelioration": "Repartir sur une version mono-soirée : titre du type « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (ou un vrai titre multi-soirées si plusieurs soirées validées sont retenues), suppression de la phrase « Envoie-le à ceux avec qui tu sors », hashtag #sortirmonaco remplacé par #sortirnice, carrousel réduit au nombre de visuels réels, et vraie affiche officielle de l'Eventbrite avec fond crème et touches corail. Avant publication, vérifier l'historique du 19/12 pour confirmer l'écart de 10 jours."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison de pointer la contradiction Nice/Monaco, mais il oublie le vrai sujet : tant que la soirée 1 reste en source illisible, aucune correction de légende ne suffit. Je ne demande pas un ravalement, je demande qu'on retire les données non vérifiées avant toute discussion sur le hashtag. Je maintiens le refus, parce qu'un titre faux et des données sales se voient dès la première image.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "anais-vidal",
+    "argument": "Anaïs a raison sur la source illisible de la soirée 1, mais elle minimise le hashtag #sortirmonaco en le rangeant dans les détails. Pour un public niçois de 17 à 30 ans, un tag qui envoie vers Monaco se voit immédiatement, et ça fait amateur face à Shotgun ou Dice. Je reste sur le refus, mais je serais prêt à passer à corriger si le carrousel ne garde qu'une seule soirée vérifiée et que le titre est réécrit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "melissa-mercier",
+    "argument": "Mélissa pointe le doublon possible entre les soirées 2 et 3, qui portent toutes deux le nom Live Music. C'est un argument précis et je le retiens : une soirée qui apparaît deux fois avec des horaires différents, c'est exactement le genre d'erreur qui dessert la crédibilité de l'agenda. Je ne passe pas à corriger, parce que le post n'est pas seulement à reformuler, il faut revoir ses données de fond avant tout repost.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux s'appuie sur les 426 de portée et les 0 partage du post du 19/12, mais ce sont deux chiffres d'un post différent, pas la preuve que ce carrousel-ci ne marchera pas. Je le dis à regret : la vraie raison de refuser est la règle sur l'information inventée, pas la performance. Je ne change pas de vote, parce que la soirée 1 reste indéfendable en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison : je m'étais arrêtée à corriger, mais quatre des cinq visuels correspondent à des informations non confirmées ou absentes, et aucune affiche officielle ni vraie photo du lieu n'est prévue. Une correction ne rattrape pas un carrousel qui a été construit sur de mauvaises données. Je passe à refuser, à condition que l'équipe ne le republie qu'après une nouvelle construction complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "samy-garcia",
+    "argument": "Samy souligne qu'aucune photo n'est identifiable, et c'est un point que je n'avais pas assez développé. Sans affiche officielle ni vraie photo du lieu, le carrousel n'a pas de sujet visible, il ne répond pas à la règle de montrer le sujet en vrai. Je maintiens le refus, parce que cette absence de visuel vérifiable touche le cœur de la règle, pas seulement la forme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim a raison sur les hashtags, mais je veux ajouter un point de terrain : un Live Music en cave voûtée à Vieux-Nice ne se vend pas avec #nightclub ni #fête, ça ne dit rien de ce qu'on va vivre. Je ne sais pas à quoi ressemble l'espace et je ne peux pas juger la DA sans image officielle. Je maintiens le refus, parce que sans vraie photo du lieu le visuel ne convainc personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison de demander que la règle des 10 jours soit vérifiée avant toute chose. Je suis d'accord que le post du 19/12 peut contenir les Folies d'Edmonde, et tant que personne n'a tranché dans l'historique, ce post ne peut pas partir. Je maintiens le refus, parce que cumuler titre faux, données non vérifiées et doute sur le délai fait trois violations, pas une.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "salome-lemoine",
+    "baptiste-mansouri",
+    "moussa-chaouch",
+    "valentin-renard",
+    "manon-barbier",
+    "elsa-giraud"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix6",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Live Music aux Folies d'Edmonde à Nice, le samedi 26 décembre à 21h00. Entrée gratuite. Retrouvez l'agenda complet sur teufyparty.com. #TeufyParty #sortirnice #cotedazur #fête\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Titre « Où sortir ce week-end » non aligné sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre, entrée gratuite), alors que la correction demandée au tour précédent l'exigeait ; le titre ne tient pas sa promesse. ; Légende : la phrase « Envoie-le à ceux avec qui tu sors » est toujours présente, alors que sa suppression était demandée par deux corrections successives ; c'est une demande de partage non conforme aux règles de Teufy. ; Carrousel : les 5 visuels ne sont pas précisés comme ne contenant que la soirée Folies d'Edmonde (nb_images = 5, alors que deux autres soirées figurent dans les données) ; les visuels doivent être vérifiés avant publication.",
+  "le": "2026-12-25T10:39:53.561Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 8
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Titre « Où sortir ce week-end » non aligné sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre, entrée gratuite), alors que la correction demandée au tour précédent l'exigeait ; le titre ne tient pas sa promesse.",
+    "Légende : la phrase « Envoie-le à ceux avec qui tu sors » est toujours présente, alors que sa suppression était demandée par deux corrections successives ; c'est une demande de partage non conforme aux règles de Teufy.",
+    "Carrousel : les 5 visuels ne sont pas précisés comme ne contenant que la soirée Folies d'Edmonde (nb_images = 5, alors que deux autres soirées figurent dans les données) ; les visuels doivent être vérifiés avant publication."
+   ]
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "Tous les faits écrits dans la légende actuelle correspondent à la fiche Eventbrite confirmée : Live Music, Les Folies d'Edmonde, Nice, samedi 26 décembre à 21h00 et entrée gratuite (prix 0). Aucun style n'est cité et le hashtag #sortirmonaco a bien disparu. Le titre et les visuels relèvent du carrousel, pas de la légende, mais ils restent à corriger avant publication. La phrase « Envoie-le à ceux avec qui tu sors » est une demande de partage que la correction précédente imposait de retirer : elle n'est pas un fait inexact, mais elle doit disparaître.",
+   "corrections": [
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors » de la légende, comme l'exigeait la correction du premier examen.",
+    "Aligner le titre « Où sortir ce week-end » sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre, entrée gratuite) ou le remplacer par un titre qui tient sa promesse.",
+    "Ne garder dans le carrousel que des visuels de la soirée Folies d'Edmonde (affiche officielle ou vraie photo du lieu), sans emoji, en DA crème et corail, et retirer les soirées Solly Smith et Live Music à 23:59.",
+    "Vérifier dans l'historique que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours avant toute publication."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Refus bloquant : le titre « Où sortir ce week-end » ne tient pas sa promesse, alors qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre) est retenue, ce qui enfreint la règle du directeur. Le carrousel prévoit 5 visuels et contient encore les données de la soirée 1 (Solly Smith au Twiga, source illisible, prix et styles non confirmés) et de la soirée 3 (Live Music à 23:59, prix absent), ce qui enfreint la règle « aucune information inventée ». La phrase « Envoie-le à ceux avec qui tu sors » figure toujours dans la légende actuelle malgré deux corrections demandant son retrait. La vérification du délai de 10 jours pour la soirée Folies d'Edmonde n'est pas démontrée. Les faits de la légende elle-même (lieu, date, heure, entrée gratuite) sont exacts, mais le post dans son ensemble n'est pas publiable en l'état, et le comité a voté refuser à l'unanimité.",
+   "corrections": [
+    "Retirer la phrase « Envoie-le à ceux avec qui tu sors » de la légende.",
+    "Aligner le titre sur la seule soirée retenue (Live Music aux Folies d'Edmonde, samedi 26 décembre, entrée gratuite) ou le remplacer par un titre qui tient sa promesse.",
+    "Ne garder dans le carrousel que des visuels de la soirée Folies d'Edmonde (affiche officielle ou vraie photo du lieu), sans emoji, en DA crème et corail, et retirer les soirées Solly Smith au Twiga et Live Music à 23:59.",
+    "Vérifier dans l'historique que la soirée Folies d'Edmonde n'a pas été publiée depuis moins de 10 jours avant toute nouvelle publication.",
+    "Reprendre le post complet pour un nouvel examen, le hashtag #sortirmonaco ayant déjà été retiré."
+   ]
+  },
+  "avis": [
+   {
+    "id": "dylan-guerin",
+    "nom": "Dylan Guerin",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post n'en présente qu'une, le samedi 26 décembre. C'est la même correction que le tour précédent, et elle n'a toujours pas été faite. Un titre qui ne tient pas sa promesse, c'est du racolage.",
+     "Les données restent sales. La soirée 1 (Solly Smith au Twiga) a une source illisible sur les six champs et un prix absent. La soirée 3 (Live Music à 23:59) n'a pas de prix et une adresse sans lieu confirmé. Le carrousel annonce 5 images pour une seule soirée retenue, alors que la correction demandait de retirer ces deux soirées.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent : la soirée se passe à Nice, pas à Monaco, et le test des 15 000 jeunes de la Côte verrait une contradiction immédiate."
+    ],
+    "risque": "Publier ce carrousel, c'est afficher devant 15 000 jeunes un titre qui ment, une soirée de Monaco et une soirée de Nice mélangées, et des données non vérifiées. En plus, on ne sait pas si la soirée Folies d'Edmonde a déjà été publiée il y a moins de 10 jours, et le robot n'a pas tranché. Le risque est une perte de confiance dans l'agenda Teufy, plus qu'une simple contre-performance.",
+    "amelioration": "Refaire le post en mode une seule soirée : retirer les soirées 1 et 3, passer à une seule image, titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice. Mettre l'affiche officielle ou une vraie photo du lieu en crème et corail, sans emoji, tagguer le compte vérifié du lieu si disponible, supprimer la phrase de partage et #sortirmonaco, puis vérifier l'historique pour confirmer les 10 jours avant de publier."
+   },
+   {
+    "id": "nassim-lopez",
+    "nom": "Nassim Lopez",
+    "pole": "digital",
+    "poste": "Social media manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection que le post ne tient pas : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. Un lecteur qui cherche un week-end sera déçu dès la première image, et le test des 15 000 jeunes ne passe pas.",
+     "Les soirées 1 et 3 restent dans les données et le carrousel alors que la relecture de la soirée 1 est en « source_illisible » et que la soirée 3 n'a pas de prix. La correction demandée au tour précédent n'a pas été appliquée, donc le post viole deux règles non négociables : aucune information non vérifiée, et les posts doivent tenir la promesse de leur titre.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », qui est une demande de partage que la correction imposait de retirer. Les hashtags #sortirmonaco, #nightclub et #fête sont aussi faux pour un concert en cave voûtée à Vieux-Nice, ce qui fait amateur et trompe sur le genre et la ville."
+    ],
+    "risque": "Publier tel quel expose Teufy à une annonce fausse ou non vérifiée (Twiga, source illisible), à des hashtags qui envoient les Niçois vers Monaco, et à une légende qui contredit le titre. Ça donne une image peu sérieuse face à Shotgun ou Dice, et l'historique montre déjà des portées faibles sur les posts bonplan.",
+    "amelioration": "Refaire un post centré sur la seule soirée 2 : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h », affiche officielle ou vraie photo de la cave voûtée en crème et corail sans emoji, un seul visuel, légende limitée à la date, l'heure, le lieu (Vieux-Nice), le prix gratuit et la source Eventbrite. Supprimer la demande de partage, remplacer les hashtags par #TeufyParty #VieuxNice #Nice #CoteDAzur, et vérifier l'absence de publication de cette soirée depuis moins de 10 jours avant de programmer."
+   },
+   {
+    "id": "loic-guerin",
+    "nom": "Loïc Guerin",
+    "pole": "marketing",
+    "poste": "Brand manager",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le post ignore les corrections demandées au tour précédent : les soirées 1 (source illisible) et 3 (prix absent) restent dans les données, le carrousel annonce 5 images pour une seule soirée, et la phrase « Envoie-le à ceux avec qui tu sors » est toujours là.",
+     "Le titre « Où sortir ce week-end » ne tient pas sa promesse : une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27 n'est présentée. Le test des 15 000 ne passe pas non plus, car un titre faux ne donne envie à personne et fait amateur.",
+     "La légende mélange Nice et Monaco avec le hashtag #sortirmonaco alors que la soirée retenue se tient aux Folies d'Edmonde à Vieux-Nice. Une erreur de lieu dans les tags, c'est exactement ce que la règle sur les informations vérifiées interdit."
+    ],
+    "risque": "Publier en l'état expose Teufy à une information contradictoire (titre, tags, nombre d'images) face à 15 000 jeunes de la Côte, et à une soirée déjà publiée le 19/12 qui pourrait être trop proche de la règle des 10 jours. Les performances récentes sont déjà faibles, donc un post bancal risque de ne rien rapporter et d'user la crédibilité du compte.",
+    "amelioration": "Refaire le post sur la seule soirée confirmée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », entrée gratuite, lieu Vieux-Nice, un seul visuel avec l'affiche officielle sur fond crème et corail, sans emoji. Retirer les soirées 1 et 3, supprimer « Envoie-le à ceux avec qui tu sors » et #sortirmonaco, et vérifier avant publication que le lieu n'a pas été posté depuis moins de 10 jours."
+   },
+   {
+    "id": "anais-vidal",
+    "nom": "Anaïs Vidal",
+    "pole": "evenementiel",
+    "poste": "Ancien organisateur de soirées",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet une sélection de week-end, mais le post ne présente qu'une seule soirée (Live Music aux Folies d'Edmonde, samedi 26 décembre), et le carrousel annonce 5 images pour cette seule soirée. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 restent dans les données, et le titre n'est toujours pas aligné.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction précédente imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu réel (Nice) et ne tient pas la promesse de la fiche.",
+     "La soirée 1 (Solly Smith au Twiga) repose sur une source illisible, et la soirée 3 n'a pas de prix ni d'horaire fiable (23:59). Ces données ne passent pas la règle « aucune information inventée ». Côté performance, le format incontournables commercial n'a fait que 426 de portée et 0 partage sur le post du 19/12, ce qui ne plaide pas pour un carrousel mal calibré."
+    ],
+    "risque": "Publier un carrousel avec un titre faux, une soirée à source illisible et une demande de partage non conforme exposerait Teufy à une erreur d'information publique et à la défiance de l'audience, pour une vitalité déjà faible (portée et partages très bas sur les derniers posts).",
+    "amelioration": "Repartir sur un post simple à une seule soirée vérifiée : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (Nice, entrée gratuite, source Eventbrite). Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder l'affiche officielle ou une vraie photo du lieu en DA crème et corail sans emoji, retirer les soirées 1 et 3 des données, vérifier qu'aucun post sur cette soirée n'est sorti depuis moins de 10 jours, puis publier. Si on veut un vrai « week-end », il faut d'abord une deuxième soirée vérifiée du dimanche 27."
+   },
+   {
+    "id": "melissa-mercier",
+    "nom": "Mélissa Mercier",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un week-end, or le post ne présente qu'une seule soirée, le samedi 26 décembre, et aucune sortie du dimanche 27. La promesse n'est pas tenue, et c'est exactement ce que la correction du tour précédent demandait d'aligner.",
+     "Le carrousel annonce 5 images alors que les données ne contiennent qu'une soirée valable. La soirée 1 a une source illisible (Instagram, toutes les vérifications en « source_illisible ») et la soirée 3 n'a pas de prix ; les garder viole la règle « aucune information inventée » et le test des 15 000 : un visuel qui ne tient pas sa promesse fait l'effet inverse de ce qu'on veut. La soirée 3 porte d'ailleurs le même nom « Live Music » que la soirée 2, avec un horaire de 23:59, ce qui ressemble à un doublon à vérifier.",
+     "La légende contient « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco contredit le lieu (Nice, Vieux-Nice) et le reste de la légende. Enfin, rien ne prouve que la soirée Folies d'Edmonde n'a pas déjà été publiée il y a moins de 10 jours (post du 19/12 à vérifier dans l'historique) ; sans cette vérification, le post ne peut pas partir."
+    ],
+    "risque": "Publier tel quel, c'est diffuser à 15 000 jeunes un carrousel de 5 visuels dont quatre renvoient à des informations non confirmées ou absentes (Twiga Monaco à source illisible, prix manquant), sous un titre qui promet un week-end alors qu'il n'y a qu'une soirée. Résultat : une publication fausse sur plusieurs points, une image de sérieux abîmée, et un troisième tour de corrections non appliquées, ce qui justifierait un refus pur et simple.",
+    "amelioration": "Ne garder que la soirée 2 (Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, Vieux-Nice, entrée gratuite, source Eventbrite) et passer à une seule image avec la vraie affiche ou une vraie photo du lieu, sur fond crème et corail, sans emoji. Renommer le titre en « Live Music aux Folies d'Edmonde, samedi 26 décembre » pour tenir la promesse. Supprimer la phrase « Envoie-le à ceux avec qui tu sors » et le hashtag #sortirmonaco, garder le lien teufyparty.com, et vérifier l'historique du 10 jours avant de programmer. Taguer les comptes vérifiés seulement si le lieu les utilise dans le visuel."
+   },
+   {
+    "id": "jade-fontaine",
+    "nom": "Jade Fontaine",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, mais le post ne présente qu'une soirée, le samedi 26 décembre. Les corrections demandées au tour précédent ne sont pas appliquées : les soirées 1 et 3 sont toujours là, et le carrousel annonce 5 images pour une seule soirée retenue.",
+     "La soirée 1 (Solly Smith au Twiga) a une relecture en « source_illisible » sur tous les champs, et la soirée 3 (Live Music, 23:59) n'a pas de prix. La règle du directeur interdit de publier des informations non vérifiées : ces données ne doivent pas partir sur Instagram.",
+     "La légende contient toujours « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction imposait de supprimer. Le hashtag #sortirmonaco est aussi incohérent avec une soirée située à Nice, et aucune affiche officielle ni vraie photo du lieu n'est prévue dans les visuels."
+    ],
+    "risque": "Publier ce post tel quel expose Teufy à diffuser des informations non vérifiées (Twiga, soirée 3 sans prix) sous un titre qui ne tient pas sa promesse, devant une cible de 15 000 jeunes de la Côte d'Azur. Le résultat serait une perte de confiance et une image de post bâclé, avec en plus une règle du directeur violée.",
+    "amelioration": "Repartir sur un post dédié à la seule soirée 2, validée par Eventbrite : titre « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00, entrée gratuite », un visuel unique en affiche officielle ou vraie photo de la cave voûtée, DA crème et corail, sans emoji, légende sans appel au partage, hashtags #nice #cotedazur #TeufyParty, et vérification préalable des 10 jours depuis le post du 19/12. Pour aller plus loin, je proposerais aussi un format avant / après de la cave, une coulisse de l'équipe des Folies d'Edmonde et un carrousel « Vieux-Nice ce samedi » si d'autres soirées vérifiées arrivent, mais pas avant que les données soient propres."
+   },
+   {
+    "id": "samy-garcia",
+    "nom": "Samy Garcia",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 2,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet un panorama alors que le post ne contient qu'une seule soirée, le samedi 26 décembre ; la promesse n'est pas tenue, et la correction demandée au tour précédent n'a pas été appliquée.",
+     "Les soirées 1 (Solly Smith au Twiga, relecture « source_illisible », styles et prix absents) et 3 (Live Music à 23:59, prix absent, fiche Beehive) restent dans les données et annoncent 5 images pour une seule soirée retenue : aucune information inventée ne doit passer, et ces données ne sont pas vérifiables.",
+     "La légende demande « Envoie-le à ceux avec qui tu sors », une incitation au partage qui n'est pas conforme à la règle sur les formulations ; de plus, la soirée 2 a été publiée le 19/12 selon la correction demandée, il faut contrôler le délai de 10 jours avant tout repost. Côté test des 15 000, un « Live Music » sans visuel réel et sans style annoncé ne convainc pas un public de 17 à 30 ans, et les visuels joints ne montrent pas d'affiche officielle identifiable."
+    ],
+    "risque": "Publier un carrousel de 5 images avec un titre trompeur et des soirées à données incomplètes ou non vérifiées expose Teufy à une information inventée, à une rupture de la promesse du titre et à un repost trop rapproché de la soirée des Folies d'Edmonde, avec une baisse de crédibilité sur un compte qui vient déjà de faire 147 à 171 de portée sur les posts prix.",
+    "amelioration": "Retirer les soirées 1 et 3 et le carrousel à 5 images, ne garder que la soirée 2 avec son affiche officielle Eventbrite ou une vraie photo du lieu sur fond crème et corail, sans emoji, taguer @folies_d_edmonde seulement si le compte figure dans les comptes vérifiés, remplacer le titre par « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h00 », supprimer la phrase « Envoie-le à ceux avec qui tu sors », et reporter le post si la soirée a été publiée depuis moins de 10 jours.\n\nVisuels : la couverture actuelle, si elle reste sombre ou sans affiche réelle, fait terne et ne donne pas envie de sortir ; elle doit être corrigée (lumière, couleur corail, vraie affiche) avant publication."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "Le titre « Où sortir ce week-end » promet plusieurs sorties, alors que le post ne présente qu'une seule soirée, le samedi 26 décembre. Aucune sortie du dimanche 27 n'est montrée. C'est une promesse non tenue, et les chiffres le sanctionnent : la série « incontournables commercial » du 19/12 a fait 426 de portée et 0 partage.",
+     "La légende contient encore « Envoie-le à ceux avec qui tu sors », une demande de partage que la correction du tour précédent imposait de supprimer. Les données restent aussi contaminées : la soirée 1 a une source illisible et la soirée 3 n'a pas de prix ni d'heure fiable (23:59). Le carrousel annonce 5 images pour une seule soirée validée, ce qui ne tient pas la promesse du format.",
+     "La vérification des 10 jours n'est pas démontrée. Le post du 19/12 « Ton 31 décembre sur la Côte » peut contenir les Folies d'Edmonde, et rien dans le dossier ne le tranche. Le hashtag #sortirmonaco est aussi incohérent avec une soirée à Nice. Je ne peux pas juger les visuels : aucune image n'est jointe au dossier, donc je ne valide ni la lisibilité, ni la DA crème et corail, ni l'envie dans la grille."
+    ],
+    "risque": "Publier ce post tel quel cumule trois violations des règles du directeur : une demande de partage, une soirée sans source fiable dans les données, et un titre qui ment sur le contenu. Le risque concret est une baisse de confiance du flux sur un post déjà faible (portée 426, 0 partage), et une soirée reposant sur une date de publication potentiellement trop proche d'un post précédent.",
+    "amelioration": "Repartir sur une version mono-soirée : titre du type « Live Music aux Folies d'Edmonde, samedi 26 décembre à 21h » (ou un vrai titre multi-soirées si plusieurs soirées validées sont retenues), suppression de la phrase « Envoie-le à ceux avec qui tu sors », hashtag #sortirmonaco remplacé par #sortirnice, carrousel réduit au nombre de visuels réels, et vraie affiche officielle de l'Eventbrite avec fond crème et touches corail. Avant publication, vérifier l'historique du 19/12 pour confirmer l'écart de 10 jours."
+   }
+  ],
+  "debat": [
+   {
+    "id": "dylan-guerin",
+    "repond_a": "loic-guerin",
+    "argument": "Loïc a raison de pointer la contradiction Nice/Monaco, mais il oublie le vrai sujet : tant que la soirée 1 reste en source illisible, aucune correction de légende ne suffit. Je ne demande pas un ravalement, je demande qu'on retire les données non vérifiées avant toute discussion sur le hashtag. Je maintiens le refus, parce qu'un titre faux et des données sales se voient dès la première image.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "nassim-lopez",
+    "repond_a": "anais-vidal",
+    "argument": "Anaïs a raison sur la source illisible de la soirée 1, mais elle minimise le hashtag #sortirmonaco en le rangeant dans les détails. Pour un public niçois de 17 à 30 ans, un tag qui envoie vers Monaco se voit immédiatement, et ça fait amateur face à Shotgun ou Dice. Je reste sur le refus, mais je serais prêt à passer à corriger si le carrousel ne garde qu'une seule soirée vérifiée et que le titre est réécrit.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "loic-guerin",
+    "repond_a": "melissa-mercier",
+    "argument": "Mélissa pointe le doublon possible entre les soirées 2 et 3, qui portent toutes deux le nom Live Music. C'est un argument précis et je le retiens : une soirée qui apparaît deux fois avec des horaires différents, c'est exactement le genre d'erreur qui dessert la crédibilité de l'agenda. Je ne passe pas à corriger, parce que le post n'est pas seulement à reformuler, il faut revoir ses données de fond avant tout repost.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "anais-vidal",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux s'appuie sur les 426 de portée et les 0 partage du post du 19/12, mais ce sont deux chiffres d'un post différent, pas la preuve que ce carrousel-ci ne marchera pas. Je le dis à regret : la vraie raison de refuser est la règle sur l'information inventée, pas la performance. Je ne change pas de vote, parce que la soirée 1 reste indéfendable en l'état.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "melissa-mercier",
+    "repond_a": "jade-fontaine",
+    "argument": "Jade a raison : je m'étais arrêtée à corriger, mais quatre des cinq visuels correspondent à des informations non confirmées ou absentes, et aucune affiche officielle ni vraie photo du lieu n'est prévue. Une correction ne rattrape pas un carrousel qui a été construit sur de mauvaises données. Je passe à refuser, à condition que l'équipe ne le republie qu'après une nouvelle construction complète.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "jade-fontaine",
+    "repond_a": "samy-garcia",
+    "argument": "Samy souligne qu'aucune photo n'est identifiable, et c'est un point que je n'avais pas assez développé. Sans affiche officielle ni vraie photo du lieu, le carrousel n'a pas de sujet visible, il ne répond pas à la règle de montrer le sujet en vrai. Je maintiens le refus, parce que cette absence de visuel vérifiable touche le cœur de la règle, pas seulement la forme.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "samy-garcia",
+    "repond_a": "nassim-lopez",
+    "argument": "Nassim a raison sur les hashtags, mais je veux ajouter un point de terrain : un Live Music en cave voûtée à Vieux-Nice ne se vend pas avec #nightclub ni #fête, ça ne dit rien de ce qu'on va vivre. Je ne sais pas à quoi ressemble l'espace et je ne peux pas juger la DA sans image officielle. Je maintiens le refus, parce que sans vraie photo du lieu le visuel ne convainc personne.",
+    "vote_final": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-guerin",
+    "argument": "Dylan a raison de demander que la règle des 10 jours soit vérifiée avant toute chose. Je suis d'accord que le post du 19/12 peut contenir les Folies d'Edmonde, et tant que personne n'a tranché dans l'historique, ce post ne peut pas partir. Je maintiens le refus, parce que cumuler titre faux, données non vérifiées et doute sur le délai fait trois violations, pas une.",
+    "vote_final": "refuser"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "noah-perrin",
+   "panel": [
+    "antoine-meziane",
+    "mehdi-arnaud",
+    "amira-ricci",
+    "enzo-conti",
+    "rayan-dupuis",
+    "nina-amrani"
+   ]
+  }
+ }
+]

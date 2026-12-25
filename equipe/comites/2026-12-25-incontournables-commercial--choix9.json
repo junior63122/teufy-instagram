@@ -1,0 +1,699 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix9",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Le groupe s'appelle « Nouvel An » et personne a rien décidé. Commence par ce week-end : trois soirées de Nice à Monaco. Réponds 1, 2 ou 3 en com, et envoie-le à celui qui a créé le groupe.\n- Soirées à Monaco, Nice et Vieux Nice ce week-end\n\n→ Sam 26 · Solly Smith au Twiga Monte-Carlo · Twiga, Monaco · 20h00\nProlonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith. @twigamontecarlo @solly_smith\n→ Sam 26 · Live Music aux Folies d'Edmonde · Les Folies d'Edmonde, Nice · 21h00 · gratuit\n→ Sam 26 · Live Music · 16 rue Benoit Bunico, Vieux Nice · minuit\n\nLaquelle on fait ensemble ? Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 (Live Music, 16 rue Benoit Bunico, Vieux Nice) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche.",
+  "le": "2026-12-25T10:43:30.261Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 (Live Music, 16 rue Benoit Bunico, Vieux Nice) : la légende annonce « minuit » alors que la fiche indique 23:59. L'heure ne correspond pas à la fiche."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende écrit « minuit » pour la soirée n°3 alors que la fiche indique 23:59, et annonce « gratuit ou techno » alors que le style techno n'apparaît sur aucune fiche. Ces deux faits écrits ne correspondent pas aux fiches, ce qui justifie le refus. Le récit « Nouvel An », le hashtag #nightclub et l'absence de source lisible pour la soirée n°1 sont aussi à corriger, même si la source illisible seule ne suffirait pas à refuser.",
+   "corrections": [
+    "Remplacer « minuit » par 23:59 pour la soirée n°3, conformément à la fiche.",
+    "Supprimer « gratuit ou techno » : le mot techno n'est sur aucune fiche. Ne citer que ce qui figure dans les sources, par exemple « gratuit » uniquement pour la soirée n°2.",
+    "Supprimer le récit inventé « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'appel à répondre 1, 2 ou 3 puis à envoyer le post au créateur du groupe.",
+    "Retirer le hashtag #nightclub, hors sujet pour un dîner-dancefloor au Twiga et pour des concerts en cave.",
+    "Faire relire la source de la soirée n°1 (Instagram) avant publication ; si elle reste illisible, sortir la soirée du carrousel.",
+    "Remplacer le nom générique « Live Music » de la soirée n°3 par l'intitulé réel de l'événement et utiliser une vraie affiche officielle sur le visuel, sans titre seul sur une photo d'ambiance.",
+    "Adapter le titre « Où sortir ce week-end » à une promesse exacte (lieux, date, prix tels qu'écrits dans les fiches), et retirer la formule « Laquelle on fait ensemble ? »."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "Raison bloquante : la légende annonce « minuit » pour la soirée n°3 alors que la fiche indique 23:59, et promet « gratuit ou techno » alors qu'aucune fiche ne mentionne la techno. Ce sont des faits écrits qui ne correspondent pas aux sources. S'y ajoute la soirée n°1 (Solly Smith au Twiga) dont la relecture est source_illisible sur tous les champs, donc non vérifiée au regard de la règle « aucune information inventée ». La rédaction en chef a également refusé le post. Le récit « Nouvel An », le hashtag #nightclub et le titre trop générique sont à corriger en même temps.",
+   "corrections": [
+    "Remplacer « minuit » par 23:59 pour la soirée n°3, conformément à la fiche.",
+    "Supprimer « gratuit ou techno » : le mot techno n'est sur aucune fiche. Ne citer que ce qui figure dans les sources, par exemple « gratuit » uniquement pour la soirée n°2.",
+    "Faire relire la source Instagram de la soirée n°1 avant toute publication ; si elle reste illisible, sortir la soirée du carrousel, avec ses tags @twigamontecarlo et @solly_smith.",
+    "Supprimer le récit inventé « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'appel à répondre 1, 2 ou 3 puis à envoyer le post au créateur du groupe.",
+    "Retirer le hashtag #nightclub, hors sujet pour un dîner suivi de dancefloor au Twiga et pour des concerts en cave.",
+    "Remplacer le nom générique « Live Music » de la soirée n°3 par l'intitulé réel de l'événement, avec une vraie affiche officielle, et non un titre seul sur une photo d'ambiance.",
+    "Adapter le titre « Où sortir ce week-end » à une promesse exacte (lieux, date, prix tels qu'écrits dans les fiches) et retirer la formule « Laquelle on fait ensemble ? »."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne passe pas la règle des sources : la relecture de Mélissa Ferrand est « source_illisible » sur tous les champs, le prix est null et aucun style n'est confirmé, alors que la légende parle de festivités et de dancefloor. Elle doit sortir du post tant qu'elle n'est pas vérifiée.",
+     "La légende annonce « minuit » pour la soirée n°3 alors que la fiche indique 23:59, et la conclusion promet « gratuit ou techno » sans qu'aucune fiche ne porte le mot techno ni un prix pour la soirée n°3 : la promesse du titre et du texte n'est pas tenue par les sources.",
+     "Trois « Live Music » génériques sans affiche officielle ni vraie photo ne passent pas le test des 15 000 personnes : rien ne donne envie ni ne fait pro, et l'accroche « Nouvel An » et « personne a rien décidé » est un gimmick qui ne dit pas ce qu'on va faire."
+    ],
+    "risque": "Publier la soirée Solly Smith sur une source illisible, avec un style inventé (dancefloor) et une fiche non relue, viole la règle non négociable d'absence d'information inventée et peut induire les lecteurs en erreur sur une soirée qui n'est peut-être pas confirmée.",
+    "amelioration": "Retirer la soirée n°1 ou la faire revérifier sur une source lisible, puis ne garder que les soirées 2 et 3 ou remplacer la 1 par une soirée vérifiée ; écrire 23:59 dans la légende au lieu de minuit, retirer le mot techno ou le rattacher à une fiche qui le confirme ; nommer chaque soirée avec un vrai élément d'identification (organisateur, artiste) et montrer de vraies affiches officielles sur les cinq visuels, sans emoji ni alcool ; remplacer l'accroche Nouvel An par une promesse claire du type « trois soirées ce week-end, de Nice à Monaco, dont une gratuite » avec les tags vérifiés @twigamontecarlo et @solly_smith conservés."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) ne peut pas passer : la relecture de la source est « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, et styles_confirmes_par_la_source vaut false. La règle « aucune information inventée » tombe donc sur le premier item du carrousel, et le post annonce pourtant « trois soirées » avec des tags vers @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste, sans affiche et sans photo réelle. Ce n'est ni pro ni désirable au test des 15 000 : un jeune de 17 à 30 ans ne sait pas ce qu'il va voir. La fiche ne donne aucun nom qui justifie le clic.",
+     "Le format incontournables en version commerciale a fait 426 de portée et 1 enregistrement sur la semaine, et l'accroche « Le groupe s'appelle Nouvel An et personne a rien décidé » n'explique rien sur le contenu. La demande « envoie-le à celui qui a créé le groupe » pousse au partage sans valeur réelle pour la soirée."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser une date, une heure et un lieu non vérifiés (Monaco, Twiga, samedi 26 à 20h) alors que la relecture n'a pas pu les confirmer. Si l'événement est faux ou modifié, c'est une information inventée sur un compte officiel, avec des tags vers des comptes externes.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et ne garder que les deux soirées confirmées (Folies d'Edmonde à 21h, gratuit, Vieux Nice). Corriger « trois soirées » en « deux soirées », renuméroter les réponses en « Réponds 1 ou 2 », remplacer « Live Music » par le vrai nom de l'événement tiré de l'affiche officielle, et préférer une vraie photo ou affiche à une photo d'ambiance. Garder le titre « Où sortir ce week-end » seulement si les deux soirées restantes tiennent la promesse de la période et du prix."
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, alors que la règle est claire : aucune info non vérifiée. Or c'est elle qui ouvre le post et qui porte le plus de contenu.",
+     "Incohérence sur la soirée n°3 : la fiche indique 23:59 et la légende écrit « minuit ». En plus, « Live Music » est un nom seul, sans affiche officielle ni visuel, et la soirée n°2 reprend le même intitulé vague. Ça ne passe pas le test des 15 000 jeunes de la Côte.",
+     "Le texte ajoute du fictif (« le groupe s'appelle Nouvel An et personne a rien décidé ») et demande aux lecteurs de renvoyer le post au créateur du groupe. Le titre « Où sortir ce week-end » est générique et ne tient pas de promesse précise. Sur le format commercial, le dernier résultat comparable ne fait que 426 de portée et 0 partage."
+    ],
+    "risque": "Publier une soirée dont la date, le lieu et les artistes ne sont pas vérifiés, sous le nom de Teufy et avec des comptes tagués, expose à une information fausse pour un public qui se déplace. Une erreur d'horaire sur une soirée gratuite nuit aussi à la confiance dans l'agenda.",
+    "amelioration": "Retirer la soirée n°1 tant que la source Instagram n'est pas relue et confirmée. Aligner la soirée n°3 sur la fiche (23:59, pas « minuit ») et remplacer les « Live Music » par les vraies affiches officielles, sans nom seul sur une photo. Supprimer l'histoire du groupe « Nouvel An » et la demande de renvoi. Garder les soirées confirmées (Folies d'Edmonde gratuit, concert de Vieux Nice) avec un titre qui annonce précisément ce qu'on trouve ce week-end (lieux, horaires, prix)."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix et les artistes : le post la publie pourtant avec ces informations, ce qui viole la règle « aucune information inventée ».",
+     "La légende annonce « gratuit ou techno » alors qu'aucune des trois fiches ne mentionne la techno : c'est une promesse qui ne tient pas, en plus de contredire la règle des styles absents de la fiche.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste ni organisateur, et la fiche indique 23:59 alors que la légende écrit « minuit » : le post n'est ni assez précis ni assez attractif pour passer le test des 15 000 personnes."
+    ],
+    "risque": "Publier tel quel expose Teufy à diffuser une soirée dont on ignore si elle existe au bon moment et au bon endroit, et à promettre de la techno qui n'est pas confirmée : c'est une atteinte directe à la crédibilité du compte et au règlement du directeur.",
+    "amelioration": "Retirer la soirée Solly Smith tant que la source n'est pas relue et confirmée, remplacer « gratuit ou techno » par « gratuit ou live » (ce qui est sur les fiches), et écrire l'heure exacte de la soirée n°3 (23:59) au lieu de « minuit ». Garder les Folies d'Edmonde comme point fort, en précisant « cave voûtée du XVIIe » et en montrant une vraie affiche, puis repasser le post en relecture avant publication."
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture en statut source_illisible sur toutes les données : date, heure, lieu, prix, styles et artistes. La règle du directeur interdit de publier une information non vérifiée, donc cette ligne ne sort pas en l'état, même avec les tags @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 (Live Music, Vieux Nice) est affichée à 23:59 dans la fiche mais annoncée « minuit » dans la légende. La relecture confirme la date, le lieu et le style, mais pas l'heure, et le prix est null. Tu annonces une heure que personne n'a validée, et « Live Music » sans artiste ni affiche ne passe pas le test des 15 000 : ça ne fait ni pro ni désirable.",
+     "La légende invente une histoire de groupe « Nouvel An » où « personne a rien décidé » et demande de l'envoyer à son créateur. Rien de tout ça ne vient de la fiche. Le post ne tient pas sa promesse de titre et sort du cadre factuel imposé. Le format carrousel commercial a déjà fait 426 de portée pour 1 enregistrement et 0 partage : on n'a pas besoin de gadgets, on a besoin de contenu propre."
+    ],
+    "risque": "Publier la soirée Twiga sur une source illisible, avec des informations inventées ou non confirmées, expose Teufy à une erreur factuelle publique et à une perte de confiance des organisateurs et du public. Le post mélange aussi une soirée vérifiée et deux lignes fragiles, ce qui fait baisser la crédibilité de tout le carrousel.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et n'afficher l'heure de la soirée n°3 qu'une fois validée par la source (sinon ne mettre que la date et le lieu). Supprimer l'histoire du groupe « Nouvel An » et la demande d'envoi, remplacer par un titre qui tient la promesse (par exemple « Deux soirées gratuites ou live à Nice ce samedi 26 ») et montrer la vraie affiche officielle des Folies d'Edmonde plutôt qu'un nom seul. Garder les tags vérifiés et le lien teufyparty.com."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) a une source Instagram illisible : la relecture de Mélissa Ferrand marque date, heure, lieu, prix et artistes en source_illisible, et le prix est null. Elle viole la règle « aucune information inventée » et ne peut pas sortir en l'état, même avec les tags Twiga et Solly Smith.",
+     "La soirée n°3 affiche « minuit » alors que la fiche indique 23:59, et la relecture ne valide pas l'heure. Son titre « Live Music » est générique, sans affiche officielle ni vraie photo, donc le test des 15 000 jeunes ne passe pas : rien ne donne envie ni ne fait pro.",
+     "Le hook « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'appel « envoie-le à celui qui a créé le groupe » ne viennent d'aucune fiche. Le hashtag #nightclub est hors sujet pour deux concerts en cave et un live. Le format commercial fait déjà 426 de portée et 0 partage sur le dernier passage, il ne doit pas être bricolé à la va-vite."
+    ],
+    "risque": "Publier la soirée n°1 sur une source illisible revient à annoncer un artiste, un lieu et une heure non vérifiés, avec des comptes tagués qui n'ont rien validé. Le risque est une fausse information publique et une correction embarrassante auprès de Twiga et de l'artiste.",
+    "amelioration": "Retirer la soirée n°1 tant qu'elle n'est pas relue comme confirmée. Écrire l'heure telle que la fiche la donne (23h59) ou la faire vérifier, retirer le hook inventé et l'appel à envoyer le post, remplacer #nightclub par un hashtag concert, et illustrer chaque soirée avec son affiche officielle ou une vraie photo plutôt qu'un nom seul."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée 1 (Solly Smith, Twiga) : la relecture est « source_illisible » sur date, heure, lieu, prix, styles et artistes, et la fiche n'a pas de prix ni de style. Le robot la présente quand même comme confirmée dans un post qui annonce « trois soirées ». C'est une information non vérifiée, donc interdite par la règle « aucune information inventée ». Je demande la source lisible avant toute publication, ou le retrait de cette soirée.",
+     "Le récit « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'invitation à répondre 1, 2 ou 3 puis à envoyer le post au créateur du groupe ne viennent d'aucune fiche. C'est de la mise en scène inventée, et le test des 15 000 personnes n'y gagne rien. La promesse « gratuit ou techno » n'est pas tenue : aucune soirée techno, et seule la soirée 2 est gratuite. Le titre et la légende doivent coller aux faits.",
+     "Soirée 2 (gratuite, confirmée par Eventbrite) et soirée 3 (Live Music, Vieux Nice, confirmée par relecture) sont propres, avec des comptes non tagués hors liste. Les visuels joints ne figurent pas dans le dossier : je ne peux pas juger lisibilité, DA ni couleurs de la couverture, donc je ne valide pas le rendu. Le format incontournables commercial a déjà fait 426 de portée et 0 partage, donc il faut un vrai angle et des affiches réelles, pas du texte."
+    ],
+    "risque": "Publier une soirée dont la source est illisible et un récit inventé expose Teufy à une fausse information sur date, prix ou lieu, avec des gens qui se déplacent pour une soirée qui n'existe peut-être pas. C'est le pire risque pour la confiance de l'agenda.",
+    "amelioration": "Retirer la soirée 1 tant que la source n'est pas lisible, ou la remplacer par une soirée confirmée. Réécrire le titre et la légende sans récit inventé ni promesse de techno, en gardant uniquement les faits de la fiche. Montrer les affiches officielles ou les vraies photos de chaque soirée, couleurs crème et corail, et corriger ensuite selon le test des 15 000 personnes."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne peut pas passer : toute la relecture est en « source_illisible », donc date, heure, lieu et artistes ne sont pas vérifiés, et la légende annonce 20h00 comme si c'était acquis. Elle doit sortir du post tant qu'une source lisible n'est pas confirmée.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans nom d'artiste ni d'organisateur. Ça ne passe pas le test des 15 000 : un nom générique n'donne pas envie et ne fait pas pro. Il faut le nom réel de la soirée et une vraie affiche, pas un titre seul sur une photo. Et « minuit » dans la légende ne correspond pas au 23:59 de la fiche.",
+     "Les résultats récents le confirment : les posts « incontournables commercial » ont fait 426 de portée et 0 enregistrement sur le 19/12, alors que le reel « Moi qui avais dit je sors pas » a fait 829 de portée et 3 enregistrements. La formule « Laquelle on fait ensemble ? » sonne publicitaire. Le hashtag #nightclub ne colle pas non plus à une soirée au Twiga, qui est décrite comme un dîner suivi d'un dancefloor."
+    ],
+    "risque": "Publier la soirée Twiga avec des informations non vérifiées (date, heure, artistes) et un « Live Music » sans identité réelle : ça enfreint la règle « aucune information inventée » et ça abîme la crédibilité de Teufy auprès des 15 000 jeunes de la Côte. Les visuels joints n'étaient pas fournis, donc je ne peux pas valider la couverture ; elle doit être crème ou corail avec de vraies affiches et de la lumière, pas sombre ni terne.",
+    "amelioration": "Retirer la soirée n°1 tant que la source n'est pas relue. Remplacer « Live Music » par le nom réel de la soirée, avec son affiche officielle, et aligner l'heure sur la fiche (23:59, pas minuit). Retirer #nightclub, ajouter un visuel réel pour chaque soirée (sans emoji ni alcool), garder les tags @twigamontecarlo et @solly_smith uniquement si le Twiga reste dans le post, puis renvoyer pour relecture avec une couverture claire qui donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu as raison sur le récit inventé et sur « gratuit ou techno ». Je retiens surtout que la seule soirée gratuite est la n°2 et qu'aucune fiche ne porte le mot techno. Je ne peux pas dire que la source de la n°1 est fiable tant qu'elle reste illisible, donc elle sort. Le reste se corrige : la légende doit reprendre exactement les fiches, avec 23:59 et sans promesse de style.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "lea-laurent",
+    "argument": "Léa a raison : la relecture « source_illisible » sur date, heure, lieu, prix et artistes ne laisse rien passer, et styles_confirmes_par_la_source vaut false. Je maintiens que le post ne peut pas garder la soirée n°1 avec des tags vers Twiga et Solly Smith. Je reste sur corriger parce que les soirées 2 et 3 sont confirmées et que le carrousel peut tenir sans la première.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-santos",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le format : 426 de portée et 1 enregistrement, c'est faible, et « envoie-le à celui qui a créé le groupe » ne donne aucune raison de partager. Mais un post corrigé peut tenir si on sort la n°1, si on remplace « minuit » par 23:59 et si on supprime le récit Nouvel An. Je passe donc en corriger, à condition que la version finale ne promette plus rien de non confirmé.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "laura-santos",
+    "argument": "Laura a raison sur l'incohérence entre minuit et 23:59, et sur le fait que « Live Music » seul ne donne envie à personne. Je l'ai dit aussi : pour les soirées 2 et 3, il faut le nom réel de l'événement et une vraie affiche. Mais je ne vois pas de raison de refuser tout le post si on corrige ces points et qu'on sort la n°1.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison : « gratuit ou techno » n'est tenu par aucune fiche, et la soirée 2 est la seule gratuite. Je retiens aussi la règle des styles absents de la fiche. Je propose de réécrire le titre en « Où sortir cette semaine à Nice et Monaco » ou une formule qui ne promet que ce qui est écrit dans les sources, avec un ton plus simple.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim a raison sur le mélange : une soirée vérifiée et deux lignes fragiles font baisser la crédibilité de tout le carrousel. Je m'appuie sur ton point pour dire que le hook Nouvel An et l'appel à envoyer le post ne viennent d'aucune fiche. Je retire aussi #nightclub, hors sujet pour des concerts en cave et un live, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la couverture : je n'ai pas les visuels, donc je ne peux pas valider la lisibilité, la DA ni les couleurs. Je retiens qu'elle doit être crème ou corail avec de vraies affiches, pas une photo d'ambiance sombre avec un nom seul. Je maintiens ma demande de retirer la soirée n°1 tant que sa source n'est pas lisible, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le contraste entre 426 de portée et 829 pour le reel du 19/12 avec 3 enregistrements. Je garde cette comparaison : le format qui marche est le contenu concret, pas la formule « Laquelle on fait ensemble ? ». Je demande le nom réel des soirées 2 et 3, une vraie affiche et une correction de l'heure, puis je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "antoine-ouali",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "lea-laurent",
+    "dylan-traore",
+    "laura-santos",
+    "amine-santos",
+    "nassim-brun",
+    "valentin-esposito"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix9",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Sortir ce week-end sur la Côte : samedi 26, Les Folies d'Edmonde à Nice, 21h00, gratuit. Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte. Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #sortirmonaco #cotedazur #teuf\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée n°2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Nice (Vieux-Nice). Fait de lieu faux dans la légende.",
+  "le": "2026-12-25T10:43:30.261Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée n°2 (Live Music aux Folies d'Edmonde) : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche indique Nice (Vieux-Nice). Fait de lieu faux dans la légende."
+   ]
+  },
+  "redaction": {
+   "decision": "refuse",
+   "motif": "La légende contient encore un fait de lieu faux : le hashtag #sortirmonaco place la sortie à Monaco, alors que la fiche de la soirée n°2 (Live Music aux Folies d'Edmonde) indique Nice, Vieux-Nice. C'est exactement l'erreur relevée par la vérification des faits, et elle n'a pas été corrigée dans la légende actuelle. Les autres faits écrits (samedi 26, 21h00, gratuit, Les Folies d'Edmonde à Nice) correspondent à la fiche.",
+   "corrections": [
+    "Supprimer le hashtag #sortirmonaco de la légende, car il place la sortie à Monaco alors que la fiche indique Nice (Vieux-Nice).",
+    "Remplacer-le par un hashtag de ville exact, par exemple #sortirnice, ou ne garder que #cotedazur et #TeufyParty.",
+    "Vérifier ensuite qu'aucun autre élément écrit (visuels, titre, légende) ne situe la soirée n°2 à Monaco, puis soumettre à nouveau le post à la vérification des faits."
+   ]
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La légende contient encore un fait de lieu faux : le hashtag #sortirmonaco situe la sortie à Monaco, alors que la fiche de la soirée n°2 (Live Music aux Folies d'Edmonde) indique Nice, Vieux-Nice. C'est l'erreur relevée par la vérification des faits, et la rédaction en chef confirme le refus. Les autres éléments écrits (samedi 26, 21h00, gratuit, Les Folies d'Edmonde à Nice) correspondent à la fiche.",
+   "corrections": [
+    "Supprimer le hashtag #sortirmonaco de la légende, car il place la soirée n°2 à Monaco alors que la fiche indique Nice (Vieux-Nice).",
+    "Remplacer ce hashtag par un hashtag de ville exact, par exemple #sortirnice, ou ne garder que #cotedazur et #TeufyParty.",
+    "Vérifier qu'aucun autre élément (titre, visuel, légende) ne situe la soirée n°2 à Monaco, puis soumettre à nouveau le post à la vérification des faits avant publication.",
+    "Confirmer que la soirée n°1 (Solly Smith au Twiga) n'apparaît ni dans la légende ni dans le carrousel tant que sa source Instagram n'est pas relue et lisible."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne passe pas la règle des sources : la relecture de Mélissa Ferrand est « source_illisible » sur tous les champs, le prix est null et aucun style n'est confirmé, alors que la légende parle de festivités et de dancefloor. Elle doit sortir du post tant qu'elle n'est pas vérifiée.",
+     "La légende annonce « minuit » pour la soirée n°3 alors que la fiche indique 23:59, et la conclusion promet « gratuit ou techno » sans qu'aucune fiche ne porte le mot techno ni un prix pour la soirée n°3 : la promesse du titre et du texte n'est pas tenue par les sources.",
+     "Trois « Live Music » génériques sans affiche officielle ni vraie photo ne passent pas le test des 15 000 personnes : rien ne donne envie ni ne fait pro, et l'accroche « Nouvel An » et « personne a rien décidé » est un gimmick qui ne dit pas ce qu'on va faire."
+    ],
+    "risque": "Publier la soirée Solly Smith sur une source illisible, avec un style inventé (dancefloor) et une fiche non relue, viole la règle non négociable d'absence d'information inventée et peut induire les lecteurs en erreur sur une soirée qui n'est peut-être pas confirmée.",
+    "amelioration": "Retirer la soirée n°1 ou la faire revérifier sur une source lisible, puis ne garder que les soirées 2 et 3 ou remplacer la 1 par une soirée vérifiée ; écrire 23:59 dans la légende au lieu de minuit, retirer le mot techno ou le rattacher à une fiche qui le confirme ; nommer chaque soirée avec un vrai élément d'identification (organisateur, artiste) et montrer de vraies affiches officielles sur les cinq visuels, sans emoji ni alcool ; remplacer l'accroche Nouvel An par une promesse claire du type « trois soirées ce week-end, de Nice à Monaco, dont une gratuite » avec les tags vérifiés @twigamontecarlo et @solly_smith conservés."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) ne peut pas passer : la relecture de la source est « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, et styles_confirmes_par_la_source vaut false. La règle « aucune information inventée » tombe donc sur le premier item du carrousel, et le post annonce pourtant « trois soirées » avec des tags vers @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste, sans affiche et sans photo réelle. Ce n'est ni pro ni désirable au test des 15 000 : un jeune de 17 à 30 ans ne sait pas ce qu'il va voir. La fiche ne donne aucun nom qui justifie le clic.",
+     "Le format incontournables en version commerciale a fait 426 de portée et 1 enregistrement sur la semaine, et l'accroche « Le groupe s'appelle Nouvel An et personne a rien décidé » n'explique rien sur le contenu. La demande « envoie-le à celui qui a créé le groupe » pousse au partage sans valeur réelle pour la soirée."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser une date, une heure et un lieu non vérifiés (Monaco, Twiga, samedi 26 à 20h) alors que la relecture n'a pas pu les confirmer. Si l'événement est faux ou modifié, c'est une information inventée sur un compte officiel, avec des tags vers des comptes externes.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et ne garder que les deux soirées confirmées (Folies d'Edmonde à 21h, gratuit, Vieux Nice). Corriger « trois soirées » en « deux soirées », renuméroter les réponses en « Réponds 1 ou 2 », remplacer « Live Music » par le vrai nom de l'événement tiré de l'affiche officielle, et préférer une vraie photo ou affiche à une photo d'ambiance. Garder le titre « Où sortir ce week-end » seulement si les deux soirées restantes tiennent la promesse de la période et du prix."
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, alors que la règle est claire : aucune info non vérifiée. Or c'est elle qui ouvre le post et qui porte le plus de contenu.",
+     "Incohérence sur la soirée n°3 : la fiche indique 23:59 et la légende écrit « minuit ». En plus, « Live Music » est un nom seul, sans affiche officielle ni visuel, et la soirée n°2 reprend le même intitulé vague. Ça ne passe pas le test des 15 000 jeunes de la Côte.",
+     "Le texte ajoute du fictif (« le groupe s'appelle Nouvel An et personne a rien décidé ») et demande aux lecteurs de renvoyer le post au créateur du groupe. Le titre « Où sortir ce week-end » est générique et ne tient pas de promesse précise. Sur le format commercial, le dernier résultat comparable ne fait que 426 de portée et 0 partage."
+    ],
+    "risque": "Publier une soirée dont la date, le lieu et les artistes ne sont pas vérifiés, sous le nom de Teufy et avec des comptes tagués, expose à une information fausse pour un public qui se déplace. Une erreur d'horaire sur une soirée gratuite nuit aussi à la confiance dans l'agenda.",
+    "amelioration": "Retirer la soirée n°1 tant que la source Instagram n'est pas relue et confirmée. Aligner la soirée n°3 sur la fiche (23:59, pas « minuit ») et remplacer les « Live Music » par les vraies affiches officielles, sans nom seul sur une photo. Supprimer l'histoire du groupe « Nouvel An » et la demande de renvoi. Garder les soirées confirmées (Folies d'Edmonde gratuit, concert de Vieux Nice) avec un titre qui annonce précisément ce qu'on trouve ce week-end (lieux, horaires, prix)."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix et les artistes : le post la publie pourtant avec ces informations, ce qui viole la règle « aucune information inventée ».",
+     "La légende annonce « gratuit ou techno » alors qu'aucune des trois fiches ne mentionne la techno : c'est une promesse qui ne tient pas, en plus de contredire la règle des styles absents de la fiche.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste ni organisateur, et la fiche indique 23:59 alors que la légende écrit « minuit » : le post n'est ni assez précis ni assez attractif pour passer le test des 15 000 personnes."
+    ],
+    "risque": "Publier tel quel expose Teufy à diffuser une soirée dont on ignore si elle existe au bon moment et au bon endroit, et à promettre de la techno qui n'est pas confirmée : c'est une atteinte directe à la crédibilité du compte et au règlement du directeur.",
+    "amelioration": "Retirer la soirée Solly Smith tant que la source n'est pas relue et confirmée, remplacer « gratuit ou techno » par « gratuit ou live » (ce qui est sur les fiches), et écrire l'heure exacte de la soirée n°3 (23:59) au lieu de « minuit ». Garder les Folies d'Edmonde comme point fort, en précisant « cave voûtée du XVIIe » et en montrant une vraie affiche, puis repasser le post en relecture avant publication."
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture en statut source_illisible sur toutes les données : date, heure, lieu, prix, styles et artistes. La règle du directeur interdit de publier une information non vérifiée, donc cette ligne ne sort pas en l'état, même avec les tags @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 (Live Music, Vieux Nice) est affichée à 23:59 dans la fiche mais annoncée « minuit » dans la légende. La relecture confirme la date, le lieu et le style, mais pas l'heure, et le prix est null. Tu annonces une heure que personne n'a validée, et « Live Music » sans artiste ni affiche ne passe pas le test des 15 000 : ça ne fait ni pro ni désirable.",
+     "La légende invente une histoire de groupe « Nouvel An » où « personne a rien décidé » et demande de l'envoyer à son créateur. Rien de tout ça ne vient de la fiche. Le post ne tient pas sa promesse de titre et sort du cadre factuel imposé. Le format carrousel commercial a déjà fait 426 de portée pour 1 enregistrement et 0 partage : on n'a pas besoin de gadgets, on a besoin de contenu propre."
+    ],
+    "risque": "Publier la soirée Twiga sur une source illisible, avec des informations inventées ou non confirmées, expose Teufy à une erreur factuelle publique et à une perte de confiance des organisateurs et du public. Le post mélange aussi une soirée vérifiée et deux lignes fragiles, ce qui fait baisser la crédibilité de tout le carrousel.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et n'afficher l'heure de la soirée n°3 qu'une fois validée par la source (sinon ne mettre que la date et le lieu). Supprimer l'histoire du groupe « Nouvel An » et la demande d'envoi, remplacer par un titre qui tient la promesse (par exemple « Deux soirées gratuites ou live à Nice ce samedi 26 ») et montrer la vraie affiche officielle des Folies d'Edmonde plutôt qu'un nom seul. Garder les tags vérifiés et le lien teufyparty.com."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) a une source Instagram illisible : la relecture de Mélissa Ferrand marque date, heure, lieu, prix et artistes en source_illisible, et le prix est null. Elle viole la règle « aucune information inventée » et ne peut pas sortir en l'état, même avec les tags Twiga et Solly Smith.",
+     "La soirée n°3 affiche « minuit » alors que la fiche indique 23:59, et la relecture ne valide pas l'heure. Son titre « Live Music » est générique, sans affiche officielle ni vraie photo, donc le test des 15 000 jeunes ne passe pas : rien ne donne envie ni ne fait pro.",
+     "Le hook « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'appel « envoie-le à celui qui a créé le groupe » ne viennent d'aucune fiche. Le hashtag #nightclub est hors sujet pour deux concerts en cave et un live. Le format commercial fait déjà 426 de portée et 0 partage sur le dernier passage, il ne doit pas être bricolé à la va-vite."
+    ],
+    "risque": "Publier la soirée n°1 sur une source illisible revient à annoncer un artiste, un lieu et une heure non vérifiés, avec des comptes tagués qui n'ont rien validé. Le risque est une fausse information publique et une correction embarrassante auprès de Twiga et de l'artiste.",
+    "amelioration": "Retirer la soirée n°1 tant qu'elle n'est pas relue comme confirmée. Écrire l'heure telle que la fiche la donne (23h59) ou la faire vérifier, retirer le hook inventé et l'appel à envoyer le post, remplacer #nightclub par un hashtag concert, et illustrer chaque soirée avec son affiche officielle ou une vraie photo plutôt qu'un nom seul."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée 1 (Solly Smith, Twiga) : la relecture est « source_illisible » sur date, heure, lieu, prix, styles et artistes, et la fiche n'a pas de prix ni de style. Le robot la présente quand même comme confirmée dans un post qui annonce « trois soirées ». C'est une information non vérifiée, donc interdite par la règle « aucune information inventée ». Je demande la source lisible avant toute publication, ou le retrait de cette soirée.",
+     "Le récit « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'invitation à répondre 1, 2 ou 3 puis à envoyer le post au créateur du groupe ne viennent d'aucune fiche. C'est de la mise en scène inventée, et le test des 15 000 personnes n'y gagne rien. La promesse « gratuit ou techno » n'est pas tenue : aucune soirée techno, et seule la soirée 2 est gratuite. Le titre et la légende doivent coller aux faits.",
+     "Soirée 2 (gratuite, confirmée par Eventbrite) et soirée 3 (Live Music, Vieux Nice, confirmée par relecture) sont propres, avec des comptes non tagués hors liste. Les visuels joints ne figurent pas dans le dossier : je ne peux pas juger lisibilité, DA ni couleurs de la couverture, donc je ne valide pas le rendu. Le format incontournables commercial a déjà fait 426 de portée et 0 partage, donc il faut un vrai angle et des affiches réelles, pas du texte."
+    ],
+    "risque": "Publier une soirée dont la source est illisible et un récit inventé expose Teufy à une fausse information sur date, prix ou lieu, avec des gens qui se déplacent pour une soirée qui n'existe peut-être pas. C'est le pire risque pour la confiance de l'agenda.",
+    "amelioration": "Retirer la soirée 1 tant que la source n'est pas lisible, ou la remplacer par une soirée confirmée. Réécrire le titre et la légende sans récit inventé ni promesse de techno, en gardant uniquement les faits de la fiche. Montrer les affiches officielles ou les vraies photos de chaque soirée, couleurs crème et corail, et corriger ensuite selon le test des 15 000 personnes."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne peut pas passer : toute la relecture est en « source_illisible », donc date, heure, lieu et artistes ne sont pas vérifiés, et la légende annonce 20h00 comme si c'était acquis. Elle doit sortir du post tant qu'une source lisible n'est pas confirmée.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans nom d'artiste ni d'organisateur. Ça ne passe pas le test des 15 000 : un nom générique n'donne pas envie et ne fait pas pro. Il faut le nom réel de la soirée et une vraie affiche, pas un titre seul sur une photo. Et « minuit » dans la légende ne correspond pas au 23:59 de la fiche.",
+     "Les résultats récents le confirment : les posts « incontournables commercial » ont fait 426 de portée et 0 enregistrement sur le 19/12, alors que le reel « Moi qui avais dit je sors pas » a fait 829 de portée et 3 enregistrements. La formule « Laquelle on fait ensemble ? » sonne publicitaire. Le hashtag #nightclub ne colle pas non plus à une soirée au Twiga, qui est décrite comme un dîner suivi d'un dancefloor."
+    ],
+    "risque": "Publier la soirée Twiga avec des informations non vérifiées (date, heure, artistes) et un « Live Music » sans identité réelle : ça enfreint la règle « aucune information inventée » et ça abîme la crédibilité de Teufy auprès des 15 000 jeunes de la Côte. Les visuels joints n'étaient pas fournis, donc je ne peux pas valider la couverture ; elle doit être crème ou corail avec de vraies affiches et de la lumière, pas sombre ni terne.",
+    "amelioration": "Retirer la soirée n°1 tant que la source n'est pas relue. Remplacer « Live Music » par le nom réel de la soirée, avec son affiche officielle, et aligner l'heure sur la fiche (23:59, pas minuit). Retirer #nightclub, ajouter un visuel réel pour chaque soirée (sans emoji ni alcool), garder les tags @twigamontecarlo et @solly_smith uniquement si le Twiga reste dans le post, puis renvoyer pour relecture avec une couverture claire qui donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu as raison sur le récit inventé et sur « gratuit ou techno ». Je retiens surtout que la seule soirée gratuite est la n°2 et qu'aucune fiche ne porte le mot techno. Je ne peux pas dire que la source de la n°1 est fiable tant qu'elle reste illisible, donc elle sort. Le reste se corrige : la légende doit reprendre exactement les fiches, avec 23:59 et sans promesse de style.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "lea-laurent",
+    "argument": "Léa a raison : la relecture « source_illisible » sur date, heure, lieu, prix et artistes ne laisse rien passer, et styles_confirmes_par_la_source vaut false. Je maintiens que le post ne peut pas garder la soirée n°1 avec des tags vers Twiga et Solly Smith. Je reste sur corriger parce que les soirées 2 et 3 sont confirmées et que le carrousel peut tenir sans la première.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-santos",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le format : 426 de portée et 1 enregistrement, c'est faible, et « envoie-le à celui qui a créé le groupe » ne donne aucune raison de partager. Mais un post corrigé peut tenir si on sort la n°1, si on remplace « minuit » par 23:59 et si on supprime le récit Nouvel An. Je passe donc en corriger, à condition que la version finale ne promette plus rien de non confirmé.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "laura-santos",
+    "argument": "Laura a raison sur l'incohérence entre minuit et 23:59, et sur le fait que « Live Music » seul ne donne envie à personne. Je l'ai dit aussi : pour les soirées 2 et 3, il faut le nom réel de l'événement et une vraie affiche. Mais je ne vois pas de raison de refuser tout le post si on corrige ces points et qu'on sort la n°1.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison : « gratuit ou techno » n'est tenu par aucune fiche, et la soirée 2 est la seule gratuite. Je retiens aussi la règle des styles absents de la fiche. Je propose de réécrire le titre en « Où sortir cette semaine à Nice et Monaco » ou une formule qui ne promet que ce qui est écrit dans les sources, avec un ton plus simple.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim a raison sur le mélange : une soirée vérifiée et deux lignes fragiles font baisser la crédibilité de tout le carrousel. Je m'appuie sur ton point pour dire que le hook Nouvel An et l'appel à envoyer le post ne viennent d'aucune fiche. Je retire aussi #nightclub, hors sujet pour des concerts en cave et un live, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la couverture : je n'ai pas les visuels, donc je ne peux pas valider la lisibilité, la DA ni les couleurs. Je retiens qu'elle doit être crème ou corail avec de vraies affiches, pas une photo d'ambiance sombre avec un nom seul. Je maintiens ma demande de retirer la soirée n°1 tant que sa source n'est pas lisible, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le contraste entre 426 de portée et 829 pour le reel du 19/12 avec 3 enregistrements. Je garde cette comparaison : le format qui marche est le contenu concret, pas la formule « Laquelle on fait ensemble ? ». Je demande le nom réel des soirées 2 et 3, une vraie affiche et une correction de l'heure, puis je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "karim-camara",
+   "graphiste": "samy-garcia",
+   "panel": [
+    "tom-arnaud",
+    "emma-pereira",
+    "malik-benali",
+    "nour-caron",
+    "lilou-mercier",
+    "quentin-rolland"
+   ]
+  }
+ },
+ {
+  "post": {
+   "id": "incontournables-commercial--choix9",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Sortir ce week-end sur la Côte : samedi 26, Les Folies d'Edmonde à Nice, 21h00, gratuit. Enregistre le post pour ne pas oublier. Abonne-toi pour ne rien rater de ce qui se passe sur la Côte. Ce soir, ce week-end : tout est sur teufyparty.com\n\n#TeufyParty #sortirnice #cotedazur #teuf\n\nEnvoie-le à ceux avec qui tu sors."
+  },
+  "decision": "valide",
+  "motif": "La légende actuelle ne contient que des faits repris de la fiche de la soirée n°2 : samedi 26 à 21h00, Les Folies d'Edmonde à Nice, gratuit (prix 0 sur la fiche). Le hashtag #sortirmonaco a bien disparu, la soirée n°1 (Solly Smith, source illisible) et la soirée n°3 ne sont pas citées, aucun style absent de la fiche n'est annoncé, il n'y a pas d'emoji ni d'alcool, et la rédaction en chef a validé. Les visuels ne figurent pas dans le dossier et ne peuvent pas être contrôlés ici.",
+  "le": "2026-12-25T10:43:30.261Z",
+  "important": false,
+  "revu_dans_le_tour": true,
+  "votes": {
+   "publier": 0,
+   "corriger": 8,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": true,
+   "erreurs": []
+  },
+  "redaction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient que des faits repris de la fiche de la soirée n°2 : samedi 26 à 21h00, Les Folies d'Edmonde à Nice, gratuit (prix 0 sur la fiche). Le hashtag #sortirmonaco a bien été retiré, la soirée n°1 (Solly Smith, source illisible) et la soirée n°3 ne sont pas citées, et aucun style absent de la fiche n'est annoncé. Les visuels ne figurent pas dans le dossier et ne peuvent donc pas être contrôlés ici.",
+   "corrections": [
+    "Avant publication, vérifier que les visuels ne citent ni Twiga, ni Monaco, ni la soirée n°1, ni la soirée n°3, et qu'ils montrent la vraie affiche de Live Music aux Folies d'Edmonde plutôt qu'une photo d'ambiance avec un nom seul.",
+    "Vérifier que le titre « Où sortir ce week-end » ne promet que ce que le carrousel contient réellement (une soirée à Nice, gratuite, samedi 26 à 21h00).",
+    "Ne pas réintroduire de style musical dans la légende ou les visuels tant qu'il n'est pas confirmé par la fiche."
+   ]
+  },
+  "direction": {
+   "decision": "valide",
+   "motif": "La légende actuelle ne contient que des faits repris de la fiche de la soirée n°2 : samedi 26 à 21h00, Les Folies d'Edmonde à Nice, gratuit (prix 0 sur la fiche). Le hashtag #sortirmonaco a bien disparu, la soirée n°1 (Solly Smith, source illisible) et la soirée n°3 ne sont pas citées, aucun style absent de la fiche n'est annoncé, il n'y a pas d'emoji ni d'alcool, et la rédaction en chef a validé. Les visuels ne figurent pas dans le dossier et ne peuvent pas être contrôlés ici.",
+   "corrections": [
+    "Avant publication, vérifier que les visuels ne citent ni Twiga, ni Monaco, ni la soirée n°1, ni la soirée n°3, et qu'ils montrent la vraie affiche de Live Music aux Folies d'Edmonde plutôt qu'une photo d'ambiance avec un nom seul.",
+    "Si le carrousel garde les soirées n°1 et n°3, ne publier que la soirée n°2 dans les visuels tant que la source de la n°1 n'est pas lisible et que l'heure de la n°3 (23:59 sur la fiche) n'est pas alignée avec le reste du texte.",
+    "Vérifier que le titre « Où sortir ce week-end » ne promet que ce que le carrousel contient réellement (une soirée à Nice, gratuite, samedi 26 à 21h00), et envisager un titre plus précis si le carrousel reste multi-soirées.",
+    "Ne pas réintroduire de style musical dans la légende ou les visuels tant qu'il n'est pas confirmé par la fiche."
+   ]
+  },
+  "avis": [
+   {
+    "id": "lea-laurent",
+    "nom": "Léa Laurent",
+    "pole": "digital",
+    "poste": "Expert algorithmes",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne passe pas la règle des sources : la relecture de Mélissa Ferrand est « source_illisible » sur tous les champs, le prix est null et aucun style n'est confirmé, alors que la légende parle de festivités et de dancefloor. Elle doit sortir du post tant qu'elle n'est pas vérifiée.",
+     "La légende annonce « minuit » pour la soirée n°3 alors que la fiche indique 23:59, et la conclusion promet « gratuit ou techno » sans qu'aucune fiche ne porte le mot techno ni un prix pour la soirée n°3 : la promesse du titre et du texte n'est pas tenue par les sources.",
+     "Trois « Live Music » génériques sans affiche officielle ni vraie photo ne passent pas le test des 15 000 personnes : rien ne donne envie ni ne fait pro, et l'accroche « Nouvel An » et « personne a rien décidé » est un gimmick qui ne dit pas ce qu'on va faire."
+    ],
+    "risque": "Publier la soirée Solly Smith sur une source illisible, avec un style inventé (dancefloor) et une fiche non relue, viole la règle non négociable d'absence d'information inventée et peut induire les lecteurs en erreur sur une soirée qui n'est peut-être pas confirmée.",
+    "amelioration": "Retirer la soirée n°1 ou la faire revérifier sur une source lisible, puis ne garder que les soirées 2 et 3 ou remplacer la 1 par une soirée vérifiée ; écrire 23:59 dans la légende au lieu de minuit, retirer le mot techno ou le rattacher à une fiche qui le confirme ; nommer chaque soirée avec un vrai élément d'identification (organisateur, artiste) et montrer de vraies affiches officielles sur les cinq visuels, sans emoji ni alcool ; remplacer l'accroche Nouvel An par une promesse claire du type « trois soirées ce week-end, de Nice à Monaco, dont une gratuite » avec les tags vérifiés @twigamontecarlo et @solly_smith conservés."
+   },
+   {
+    "id": "dylan-traore",
+    "nom": "Dylan Traoré",
+    "pole": "digital",
+    "poste": "Community manager",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) ne peut pas passer : la relecture de la source est « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, et styles_confirmes_par_la_source vaut false. La règle « aucune information inventée » tombe donc sur le premier item du carrousel, et le post annonce pourtant « trois soirées » avec des tags vers @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste, sans affiche et sans photo réelle. Ce n'est ni pro ni désirable au test des 15 000 : un jeune de 17 à 30 ans ne sait pas ce qu'il va voir. La fiche ne donne aucun nom qui justifie le clic.",
+     "Le format incontournables en version commerciale a fait 426 de portée et 1 enregistrement sur la semaine, et l'accroche « Le groupe s'appelle Nouvel An et personne a rien décidé » n'explique rien sur le contenu. La demande « envoie-le à celui qui a créé le groupe » pousse au partage sans valeur réelle pour la soirée."
+    ],
+    "risque": "Publier en l'état expose Teufy à diffuser une date, une heure et un lieu non vérifiés (Monaco, Twiga, samedi 26 à 20h) alors que la relecture n'a pas pu les confirmer. Si l'événement est faux ou modifié, c'est une information inventée sur un compte officiel, avec des tags vers des comptes externes.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et ne garder que les deux soirées confirmées (Folies d'Edmonde à 21h, gratuit, Vieux Nice). Corriger « trois soirées » en « deux soirées », renuméroter les réponses en « Réponds 1 ou 2 », remplacer « Live Music » par le vrai nom de l'événement tiré de l'affiche officielle, et préférer une vraie photo ou affiche à une photo d'ambiance. Garder le titre « Où sortir ce week-end » seulement si les deux soirées restantes tiennent la promesse de la période et du prix."
+   },
+   {
+    "id": "laura-santos",
+    "nom": "Laura Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "note": 3,
+    "verdict": "refuser",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix, les styles et les artistes, alors que la règle est claire : aucune info non vérifiée. Or c'est elle qui ouvre le post et qui porte le plus de contenu.",
+     "Incohérence sur la soirée n°3 : la fiche indique 23:59 et la légende écrit « minuit ». En plus, « Live Music » est un nom seul, sans affiche officielle ni visuel, et la soirée n°2 reprend le même intitulé vague. Ça ne passe pas le test des 15 000 jeunes de la Côte.",
+     "Le texte ajoute du fictif (« le groupe s'appelle Nouvel An et personne a rien décidé ») et demande aux lecteurs de renvoyer le post au créateur du groupe. Le titre « Où sortir ce week-end » est générique et ne tient pas de promesse précise. Sur le format commercial, le dernier résultat comparable ne fait que 426 de portée et 0 partage."
+    ],
+    "risque": "Publier une soirée dont la date, le lieu et les artistes ne sont pas vérifiés, sous le nom de Teufy et avec des comptes tagués, expose à une information fausse pour un public qui se déplace. Une erreur d'horaire sur une soirée gratuite nuit aussi à la confiance dans l'agenda.",
+    "amelioration": "Retirer la soirée n°1 tant que la source Instagram n'est pas relue et confirmée. Aligner la soirée n°3 sur la fiche (23:59, pas « minuit ») et remplacer les « Live Music » par les vraies affiches officielles, sans nom seul sur une photo. Supprimer l'histoire du groupe « Nouvel An » et la demande de renvoi. Garder les soirées confirmées (Folies d'Edmonde gratuit, concert de Vieux Nice) avec un titre qui annonce précisément ce qu'on trouve ce week-end (lieux, horaires, prix)."
+   },
+   {
+    "id": "amine-santos",
+    "nom": "Amine Santos",
+    "pole": "evenementiel",
+    "poste": "Expert clubbing Côte d’Azur",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture « source_illisible » sur la date, l'heure, le lieu, le prix et les artistes : le post la publie pourtant avec ces informations, ce qui viole la règle « aucune information inventée ».",
+     "La légende annonce « gratuit ou techno » alors qu'aucune des trois fiches ne mentionne la techno : c'est une promesse qui ne tient pas, en plus de contredire la règle des styles absents de la fiche.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans artiste ni organisateur, et la fiche indique 23:59 alors que la légende écrit « minuit » : le post n'est ni assez précis ni assez attractif pour passer le test des 15 000 personnes."
+    ],
+    "risque": "Publier tel quel expose Teufy à diffuser une soirée dont on ignore si elle existe au bon moment et au bon endroit, et à promettre de la techno qui n'est pas confirmée : c'est une atteinte directe à la crédibilité du compte et au règlement du directeur.",
+    "amelioration": "Retirer la soirée Solly Smith tant que la source n'est pas relue et confirmée, remplacer « gratuit ou techno » par « gratuit ou live » (ce qui est sur les fiches), et écrire l'heure exacte de la soirée n°3 (23:59) au lieu de « minuit ». Garder les Folies d'Edmonde comme point fort, en précisant « cave voûtée du XVIIe » et en montrant une vraie affiche, puis repasser le post en relecture avant publication."
+   },
+   {
+    "id": "nassim-brun",
+    "nom": "Nassim Brun",
+    "pole": "communication",
+    "poste": "Expert ton de marque",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) a une relecture en statut source_illisible sur toutes les données : date, heure, lieu, prix, styles et artistes. La règle du directeur interdit de publier une information non vérifiée, donc cette ligne ne sort pas en l'état, même avec les tags @twigamontecarlo et @solly_smith.",
+     "La soirée n°3 (Live Music, Vieux Nice) est affichée à 23:59 dans la fiche mais annoncée « minuit » dans la légende. La relecture confirme la date, le lieu et le style, mais pas l'heure, et le prix est null. Tu annonces une heure que personne n'a validée, et « Live Music » sans artiste ni affiche ne passe pas le test des 15 000 : ça ne fait ni pro ni désirable.",
+     "La légende invente une histoire de groupe « Nouvel An » où « personne a rien décidé » et demande de l'envoyer à son créateur. Rien de tout ça ne vient de la fiche. Le post ne tient pas sa promesse de titre et sort du cadre factuel imposé. Le format carrousel commercial a déjà fait 426 de portée pour 1 enregistrement et 0 partage : on n'a pas besoin de gadgets, on a besoin de contenu propre."
+    ],
+    "risque": "Publier la soirée Twiga sur une source illisible, avec des informations inventées ou non confirmées, expose Teufy à une erreur factuelle publique et à une perte de confiance des organisateurs et du public. Le post mélange aussi une soirée vérifiée et deux lignes fragiles, ce qui fait baisser la crédibilité de tout le carrousel.",
+    "amelioration": "Retirer la soirée n°1 tant que la relecture n'est pas confirmée, et n'afficher l'heure de la soirée n°3 qu'une fois validée par la source (sinon ne mettre que la date et le lieu). Supprimer l'histoire du groupe « Nouvel An » et la demande d'envoi, remplacer par un titre qui tient la promesse (par exemple « Deux soirées gratuites ou live à Nice ce samedi 26 ») et montrer la vraie affiche officielle des Folies d'Edmonde plutôt qu'un nom seul. Garder les tags vérifiés et le lien teufyparty.com."
+   },
+   {
+    "id": "valentin-esposito",
+    "nom": "Valentin Esposito",
+    "pole": "polemique",
+    "poste": "Expert débats",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga Monte-Carlo) a une source Instagram illisible : la relecture de Mélissa Ferrand marque date, heure, lieu, prix et artistes en source_illisible, et le prix est null. Elle viole la règle « aucune information inventée » et ne peut pas sortir en l'état, même avec les tags Twiga et Solly Smith.",
+     "La soirée n°3 affiche « minuit » alors que la fiche indique 23:59, et la relecture ne valide pas l'heure. Son titre « Live Music » est générique, sans affiche officielle ni vraie photo, donc le test des 15 000 jeunes ne passe pas : rien ne donne envie ni ne fait pro.",
+     "Le hook « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'appel « envoie-le à celui qui a créé le groupe » ne viennent d'aucune fiche. Le hashtag #nightclub est hors sujet pour deux concerts en cave et un live. Le format commercial fait déjà 426 de portée et 0 partage sur le dernier passage, il ne doit pas être bricolé à la va-vite."
+    ],
+    "risque": "Publier la soirée n°1 sur une source illisible revient à annoncer un artiste, un lieu et une heure non vérifiés, avec des comptes tagués qui n'ont rien validé. Le risque est une fausse information publique et une correction embarrassante auprès de Twiga et de l'artiste.",
+    "amelioration": "Retirer la soirée n°1 tant qu'elle n'est pas relue comme confirmée. Écrire l'heure telle que la fiche la donne (23h59) ou la faire vérifier, retirer le hook inventé et l'appel à envoyer le post, remplacer #nightclub par un hashtag concert, et illustrer chaque soirée avec son affiche officielle ou une vraie photo plutôt qu'un nom seul."
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "Soirée 1 (Solly Smith, Twiga) : la relecture est « source_illisible » sur date, heure, lieu, prix, styles et artistes, et la fiche n'a pas de prix ni de style. Le robot la présente quand même comme confirmée dans un post qui annonce « trois soirées ». C'est une information non vérifiée, donc interdite par la règle « aucune information inventée ». Je demande la source lisible avant toute publication, ou le retrait de cette soirée.",
+     "Le récit « Le groupe s'appelle Nouvel An et personne a rien décidé » et l'invitation à répondre 1, 2 ou 3 puis à envoyer le post au créateur du groupe ne viennent d'aucune fiche. C'est de la mise en scène inventée, et le test des 15 000 personnes n'y gagne rien. La promesse « gratuit ou techno » n'est pas tenue : aucune soirée techno, et seule la soirée 2 est gratuite. Le titre et la légende doivent coller aux faits.",
+     "Soirée 2 (gratuite, confirmée par Eventbrite) et soirée 3 (Live Music, Vieux Nice, confirmée par relecture) sont propres, avec des comptes non tagués hors liste. Les visuels joints ne figurent pas dans le dossier : je ne peux pas juger lisibilité, DA ni couleurs de la couverture, donc je ne valide pas le rendu. Le format incontournables commercial a déjà fait 426 de portée et 0 partage, donc il faut un vrai angle et des affiches réelles, pas du texte."
+    ],
+    "risque": "Publier une soirée dont la source est illisible et un récit inventé expose Teufy à une fausse information sur date, prix ou lieu, avec des gens qui se déplacent pour une soirée qui n'existe peut-être pas. C'est le pire risque pour la confiance de l'agenda.",
+    "amelioration": "Retirer la soirée 1 tant que la source n'est pas lisible, ou la remplacer par une soirée confirmée. Réécrire le titre et la légende sans récit inventé ni promesse de techno, en gardant uniquement les faits de la fiche. Montrer les affiches officielles ou les vraies photos de chaque soirée, couleurs crème et corail, et corriger ensuite selon le test des 15 000 personnes."
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "note": 3,
+    "verdict": "corriger",
+    "arguments": [
+     "La soirée n°1 (Solly Smith au Twiga) ne peut pas passer : toute la relecture est en « source_illisible », donc date, heure, lieu et artistes ne sont pas vérifiés, et la légende annonce 20h00 comme si c'était acquis. Elle doit sortir du post tant qu'une source lisible n'est pas confirmée.",
+     "La soirée n°3 s'appelle seulement « Live Music », sans nom d'artiste ni d'organisateur. Ça ne passe pas le test des 15 000 : un nom générique n'donne pas envie et ne fait pas pro. Il faut le nom réel de la soirée et une vraie affiche, pas un titre seul sur une photo. Et « minuit » dans la légende ne correspond pas au 23:59 de la fiche.",
+     "Les résultats récents le confirment : les posts « incontournables commercial » ont fait 426 de portée et 0 enregistrement sur le 19/12, alors que le reel « Moi qui avais dit je sors pas » a fait 829 de portée et 3 enregistrements. La formule « Laquelle on fait ensemble ? » sonne publicitaire. Le hashtag #nightclub ne colle pas non plus à une soirée au Twiga, qui est décrite comme un dîner suivi d'un dancefloor."
+    ],
+    "risque": "Publier la soirée Twiga avec des informations non vérifiées (date, heure, artistes) et un « Live Music » sans identité réelle : ça enfreint la règle « aucune information inventée » et ça abîme la crédibilité de Teufy auprès des 15 000 jeunes de la Côte. Les visuels joints n'étaient pas fournis, donc je ne peux pas valider la couverture ; elle doit être crème ou corail avec de vraies affiches et de la lumière, pas sombre ni terne.",
+    "amelioration": "Retirer la soirée n°1 tant que la source n'est pas relue. Remplacer « Live Music » par le nom réel de la soirée, avec son affiche officielle, et aligner l'heure sur la fiche (23:59, pas minuit). Retirer #nightclub, ajouter un visuel réel pour chaque soirée (sans emoji ni alcool), garder les tags @twigamontecarlo et @solly_smith uniquement si le Twiga reste dans le post, puis renvoyer pour relecture avec une couverture claire qui donne envie de sortir."
+   }
+  ],
+  "debat": [
+   {
+    "id": "lea-laurent",
+    "repond_a": "nassim-giraud",
+    "argument": "Tu as raison sur le récit inventé et sur « gratuit ou techno ». Je retiens surtout que la seule soirée gratuite est la n°2 et qu'aucune fiche ne porte le mot techno. Je ne peux pas dire que la source de la n°1 est fiable tant qu'elle reste illisible, donc elle sort. Le reste se corrige : la légende doit reprendre exactement les fiches, avec 23:59 et sans promesse de style.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "dylan-traore",
+    "repond_a": "lea-laurent",
+    "argument": "Léa a raison : la relecture « source_illisible » sur date, heure, lieu, prix et artistes ne laisse rien passer, et styles_confirmes_par_la_source vaut false. Je maintiens que le post ne peut pas garder la soirée n°1 avec des tags vers Twiga et Solly Smith. Je reste sur corriger parce que les soirées 2 et 3 sont confirmées et que le carrousel peut tenir sans la première.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "laura-santos",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le format : 426 de portée et 1 enregistrement, c'est faible, et « envoie-le à celui qui a créé le groupe » ne donne aucune raison de partager. Mais un post corrigé peut tenir si on sort la n°1, si on remplace « minuit » par 23:59 et si on supprime le récit Nouvel An. Je passe donc en corriger, à condition que la version finale ne promette plus rien de non confirmé.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "amine-santos",
+    "repond_a": "laura-santos",
+    "argument": "Laura a raison sur l'incohérence entre minuit et 23:59, et sur le fait que « Live Music » seul ne donne envie à personne. Je l'ai dit aussi : pour les soirées 2 et 3, il faut le nom réel de l'événement et une vraie affiche. Mais je ne vois pas de raison de refuser tout le post si on corrige ces points et qu'on sort la n°1.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-brun",
+    "repond_a": "amine-santos",
+    "argument": "Amine a raison : « gratuit ou techno » n'est tenu par aucune fiche, et la soirée 2 est la seule gratuite. Je retiens aussi la règle des styles absents de la fiche. Je propose de réécrire le titre en « Où sortir cette semaine à Nice et Monaco » ou une formule qui ne promet que ce qui est écrit dans les sources, avec un ton plus simple.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "valentin-esposito",
+    "repond_a": "nassim-brun",
+    "argument": "Nassim a raison sur le mélange : une soirée vérifiée et deux lignes fragiles font baisser la crédibilité de tout le carrousel. Je m'appuie sur ton point pour dire que le hook Nouvel An et l'appel à envoyer le post ne viennent d'aucune fiche. Je retire aussi #nightclub, hors sujet pour des concerts en cave et un live, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "nassim-giraud",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux a raison sur la couverture : je n'ai pas les visuels, donc je ne peux pas valider la lisibilité, la DA ni les couleurs. Je retiens qu'elle doit être crème ou corail avec de vraies affiches, pas une photo d'ambiance sombre avec un nom seul. Je maintiens ma demande de retirer la soirée n°1 tant que sa source n'est pas lisible, et je reste sur corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "dylan-traore",
+    "argument": "Dylan a raison sur le contraste entre 426 de portée et 829 pour le reel du 19/12 avec 3 enregistrements. Je garde cette comparaison : le format qui marche est le contenu concret, pas la formule « Laquelle on fait ensemble ? ». Je demande le nom réel des soirées 2 et 3, une vraie affiche et une correction de l'heure, puis je reste sur corriger.",
+    "vote_final": "corriger"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "inaya-santos",
+   "graphiste": "louis-bouzid",
+   "panel": [
+    "paul-bertrand",
+    "lou-ndiaye",
+    "sabrina-colombo",
+    "arthur-nguyen",
+    "mathis-romano",
+    "dylan-barbier"
+   ]
+  }
+ }
+]

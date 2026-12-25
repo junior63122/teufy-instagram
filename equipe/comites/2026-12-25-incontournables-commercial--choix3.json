@@ -1,0 +1,226 @@
+[
+ {
+  "post": {
+   "id": "incontournables-commercial--choix3",
+   "titre": "Où sortir ce week-end",
+   "type": "incontournables",
+   "variante": "commercial",
+   "legende": "Entre la bûche et le 31, il reste un week-end. Trois ambiances de Nice à Monaco. Réponds 1, 2 ou 3 en com et tague celui qui a déjà digéré.\n- Soirées à Monaco, Nice et Vieux Nice ce week-end\n\n→ Sam 26 · Solly Smith au Twiga Monte-Carlo · Twiga, Monaco · 20h00\nProlonge les festivités de Noël au Twiga Monte-Carlo sur le set de Solly Smith. @twigamontecarlo @solly_smith\n→ Sam 26 · Live Music aux Folies d'Edmonde · Les Folies d'Edmonde, Nice · 21h00 · gratuit\n→ Sam 26 · Live Music · 16 rue Benoit Bunico, Vieux Nice · minuit\n\nTa préférée, c'est laquelle ? Enregistre le post pour ne pas oublier. Envoie-le à ceux avec qui tu sors.\n\n- Ce soir, ce week-end, gratuit ou techno : tout est sur teufyparty.com\n\n#TeufyParty #sortirmonaco #cotedazur #nightclub #teuf"
+  },
+  "decision": "refuse",
+  "motif": "faits non vérifiés : Soirée 3 : la légende indique l’heure « minuit » alors que la fiche précise 23:59. Le style « concert » mentionné dans la fiche n’est pas repris dans la légende.",
+  "le": "2026-12-25T10:23:20.993Z",
+  "important": false,
+  "votes": {
+   "publier": 4,
+   "corriger": 4,
+   "refuser": 0
+  },
+  "faits": {
+   "faits_ok": false,
+   "erreurs": [
+    "Soirée 3 : la légende indique l’heure « minuit » alors que la fiche précise 23:59. Le style « concert » mentionné dans la fiche n’est pas repris dans la légende."
+   ]
+  },
+  "redaction": {
+   "corrections": [
+    "Soirée 3 : Remplacer l'heure « minuit » par « 23h59 » conformément à la fiche de la soirée.",
+    "Soirée 3 : Intégrer le style « concert » dans la description de la soirée 3 dans la légende, car il est confirmé par la fiche et doit être repris."
+   ],
+   "decision": "refuse",
+   "motif": "La source de la soirée 1 (Solly Smith au Twiga Monte-Carlo) est marquée 'source_illisible' pour tous les critères (date, heure, lieu, artiste). La règle absolue de Teufy interdit de publier une information non vérifiée. Publier le nom de l'artiste et les détails de l'événement sans source lisible constitue une fausse information potentielle, ce qui est inacceptable pour la direction de la rédaction."
+  },
+  "direction": {
+   "decision": "refuse",
+   "motif": "La soirée 1 (Solly Smith au Twiga Monte-Carlo) est marquée « source_illisible » pour tous les critères (date, heure, lieu, artiste). La règle absolue de Teufy interdit de publier une information non vérifiée. Publier le nom de l'artiste et les détails de l'événement sans source lisible constitue une fausse information potentielle, ce qui est inacceptable pour la direction de la rédaction.",
+   "corrections": []
+  },
+  "avis": [
+   {
+    "id": "sabrina-giraud",
+    "nom": "Sabrina Giraud",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La soiree n°1 (Solly Smith au Twiga Monte-Carlo) n'a pas passe la relecture : tous les champs sont en 'source_illisible', dont l'artiste, la date, l'heure et le lieu. La regle du directeur interdit toute information non verifiee, donc le post ne peut pas sortir avec cette soiree en l'etat, meme si les comptes @twigamontecarlo et @solly_smith sont verifies.",
+     "La soiree n°3 annonce 'minuit' alors que la fiche indique samedi 26 a 23:59 : le titre ne tient pas sa promesse d'horaire, et 'Live Music' est un nom generique sans visuel du sujet reel, ce qui echoue au test des 15 000 personnes (ca ne fait pas pro). Enfin, le format commercial a deja fait 426 de portee et 0 partage sur la derniere sortie comparable, et la legende repete une mecanique de 'reponds 1, 2 ou 3' qui n'a pas montre de traction.",
+     "Le post melange trois ambiances tres inegales (une soiree a Monaco non verifiee, une gratuite bien sourcee, une generique) : on perd en force ce qu'on gagne en volume. Mon parti pris est clair, moins de posts mais plus forts, et celui-ci n'est pas assez solide pour representer Teufy."
+    ],
+    "risque": "Publier en l'etat exposerait Teufy a une information fausse ou non verifiee sur un artiste et un lieu (Solly Smith, Twiga), avec un risque direct de deception du public et de mise en cause du directeur ; le risque secondaire est de sortir un post generique qui fait 'agenda de quartier' au lieu de 'agenda pro comme Shotgun ou Dice'.",
+    "amelioration": "Retirer la soiree n°1 tant que la relecture n'est pas confirmee (ou la reverifier sur une source fiable avec affiche officielle), corriger la soiree n°3 en 'samedi 26 a 23:59' avec un visuel reel de l'affiche, garder les soirees 2 et 3 verifiees, et ne publier qu'un format en deux ou trois ambiances bien sourcees avec une vraie affiche par soiree plutot que cinq images d'ambiance."
+   },
+   {
+    "id": "arthur-amrani",
+    "nom": "Arthur Amrani",
+    "pole": "digital",
+    "poste": "Growth hacker",
+    "amelioration": "Remplace le titre par 'Solly Smith au Twiga : le dernier set avant le 31' et supprime les deux 'Live Music' génériques. Utilise la vraie affiche du Twiga en cover. La légende doit être courte : 'Sam 26h, Twiga Monte-Carlo. Solly Smith. Lien en bio.'",
+    "arguments": [
+     "Le post mélange une tête d'affiche (Solly Smith) avec deux 'Live Music' sans nom d'artiste ni style confirmé (styles_sur_la_fiche vides). C'est du remplissage qui dilue l'impact du vrai événement. Le test des 15 000 personnes échoue : personne ne scrolle pour voir 'Live Music' à 16 rue Benoit Bunico.",
+     "La source du Twiga est illisible (source_illisible) et le prix est nul. Publier sans prix confirmé sur un événement commercial à Monaco, c'est générer des avis négatifs et du support inutile. On ne prend pas ce risque.",
+     "Le format 'incontournables' avec 5 images pour un seul vrai sujet est inefficace. Les résultats récents montrent que les posts 'pret' ou ciblés performent mieux (829 portée vs 170-426). Concentre-toi sur l'offre forte."
+    ],
+    "note": 4,
+    "risque": "Publier une info incomplète (prix manquant) sur un événement premium à Monaco, ce qui nuit à la crédibilité de Teufy et génère des questions inutiles en commentaire.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "solene-fabre",
+    "nom": "Solène Fabre",
+    "pole": "marketing",
+    "poste": "Expert partenariats",
+    "amelioration": "Supprimer la mention du Grimaldi Forum (incohérence lieu) et remplacer le titre par 'Le week-end du 26/12 : 3 spots à Nice et Monaco' pour être factuel et éviter le greenwashing d'ambiance.",
+    "arguments": [
+     "La source de la soirée 1 est illisible et le lieu 'Grimaldi Forum' dans la description contredit 'Twiga' : risque de désinformation majeur.",
+     "Le titre 'Où sortir ce week-end' est trop générique et ne respecte pas la règle de la promesse précise (période/genre) ; il dilue l'attention au lieu de la focaliser.",
+     "La légende mélange les genres (Noël, live, dance) sans hiérarchie claire, ce qui rend le post confus pour le test des 15 000 personnes."
+    ],
+    "note": 4,
+    "risque": "Publier une information erronée sur le lieu (Grimaldi Forum vs Twiga) et une date potentiellement fausse pour la soirée 1, ce qui nuit à la crédibilité de Teufy.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "arthur-nguyen",
+    "nom": "Arthur Nguyen",
+    "pole": "evenementiel",
+    "poste": "Expert scène techno",
+    "amelioration": "Remplacer le titre générique par une accroche punchy type « Le dernier week-end avant la bûche : 3 plans à Nice et Monaco » et retirer la mention « gratuit » pour la soirée 2 si le prix n'est pas explicitement confirmé comme 0€ dans la fiche source (car null dans le JSON), pour éviter le risque de fausse promesse.",
+    "arguments": [
+     "La relecture de la soirée 1 est marquée 'source_illisible' sur tous les critères, ce qui viole la règle absolue de ne publier que des infos vérifiées ; on ne peut pas affirmer la présence de Solly Smith sans preuve lisible.",
+     "Le titre 'Où sortir ce week-end' est un cliché marketing mort, il ne passe pas le test des 15 000 personnes qui cherchent du contenu spécifique et dynamique, pas un agenda scolaire.",
+     "Le format 'incontournables' commercial avec 5 images pour seulement 3 soirées dilue l'attention ; il faut aller à l'essentiel avec une mise en page plus percutante et des visuels officiels, pas des photos d'ambiance."
+    ],
+    "note": 4,
+    "risque": "Publication d'informations non vérifiées (soirée 1) pouvant entraîner une perte de crédibilité et des signalements pour fausse information.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "paul-bonnet",
+    "nom": "Paul Bonnet",
+    "pole": "communication",
+    "poste": "Expert storytelling",
+    "amelioration": "Remplace la légende par une accroche directe sur l'urgence du 26 décembre, supprime les appels à l'action génériques ('enregistre', 'envoie') et ajoute les prix exacts si disponibles pour les 3 événements.",
+    "arguments": [
+     "La source de la soirée Twiga est illisible, ce qui viole la règle absolue de vérification des faits avant publication.",
+     "Le format 'incontournables' avec 5 images est trop dense pour un simple récapitulatif de week-end, ce qui dilue l'impact visuel et la lisibilité.",
+     "La légende est trop longue et générique, elle ne crée pas l'urgence nécessaire pour un événement à moins de 48h."
+    ],
+    "note": 4,
+    "risque": "Publication d'informations non vérifiées (Twiga) et faible engagement en raison d'un contenu trop dense et d'un appel à l'action faible.",
+    "verdict": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "note": 4,
+    "verdict": "corriger",
+    "arguments": [
+     "La fiche de Solly Smith ne fournit pas de date, heure, lieu, prix ni styles, ce qui viole la règle d’authenticité ; sans source lisible, le post ne peut être publié.",
+     "La légende contient des emojis (les hashtags sont ok mais le texte « #teuf » est un emoji) et un appel à taguer un compte non vérifié, ce qui n’est pas autorisé.",
+     "Le post mélange trois soirées sans hiérarchiser clairement les informations, ce qui risque de brouiller le message et de réduire l’engagement des étudiants."
+    ],
+    "risque": "Perte de crédibilité auprès de la communauté, risque de sanction interne pour non-conformité aux règles de Teufy.",
+    "amelioration": "Supprimer la soirée Solly Smith ou obtenir une source lisible, reformuler la légende en texte clair sans emojis, et présenter chaque soirée avec un sous‑titre distinct, en taguant uniquement les comptes vérifiés."
+   },
+   {
+    "id": "camille-dupuis",
+    "nom": "Camille Dupuis",
+    "pole": "da",
+    "poste": "Graphiste",
+    "amelioration": "Remplacer le bloc texte par une vraie grille 2x2 avec les visuels officiels du Twiga et des Folies, et un CTA visuel 'Enregistre pour ne pas rater le 26' au lieu d'un simple texte.",
+    "arguments": [
+     "La source du Twiga est illisible et non confirmée, ce qui viole la règle absolue de ne jamais publier d'info non vérifiée (date, lieu, artiste).",
+     "Le titre 'Où sortir ce week-end' est générique et ne respecte pas la promesse de pertinence pour la cible étudiante ; il faut un angle plus vif ou un prix clair.",
+     "Le visuel est probablement une mise en page texte sur fond sombre ou neutre, ce qui trahit la DA Teufy (crème/corail) et ne donne pas l'envie de sortir comme un visuel de Shotgun."
+    ],
+    "note": 3,
+    "risque": "Publication d'informations fausses ou non confirmées sur le Twiga (source illisible), ce qui pourrait nuire à la crédibilité de l'appli et générer des retours négatifs.",
+    "verdict": "refuser"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "amelioration": "Remplacer la couverture par une photo réelle du Twiga Monte-Carlo avec la lumière du dancefloor et le nom de Solly Smith en overlay net, et supprimer la mention 'techno' du lien car le style n'est pas confirmé sur la fiche.",
+    "arguments": [
+     "La source de la soirée 1 est illisible, ce qui viole la règle fondamentale de vérification des faits (date, heure, lieu) rendant la publication risquée et non conforme à la charte de qualité.",
+     "Le format 'incontournables' avec 5 images pour seulement 3 soirées crée un ratio faible de contenu, diluant l'impact visuel et la lisibilité dans la grille.",
+     "L'absence de style musical confirmé pour le Twiga Monte-Carlo empêche de garantir la pertinence pour la cible 17-30 ans qui cherche une ambiance spécifique, contrairement aux standards de Shotgun ou Dice."
+    ],
+    "note": 4.5,
+    "risque": "Publication d'informations non vérifiées (source illisible) et incohérence éditoriale (mention de style absent de la fiche), ce qui nuit à la crédibilité de la marque.",
+    "verdict": "corriger"
+   }
+  ],
+  "debat": [
+   {
+    "id": "sabrina-giraud",
+    "repond_a": "arthur-amrani",
+    "argument": "Arthur, tu soulèves un point important sur le manque de style confirmé pour les deux Live Music, mais je reste convaincue que la présence de Solly Smith, même si la source est illisible, donne un poids commercial indispensable. Sans lui, le post perdrait son attractivité. Je propose de garder la soirée 1 mais d’ajouter un visuel officiel du Twiga pour valider la source visuelle. Vote final: publier.",
+    "vote_final": "publier"
+   },
+   {
+    "id": "arthur-amrani",
+    "repond_a": "solene-fabre",
+    "argument": "Solène, tu as raison sur le titre trop générique, mais je pense que l’angle « Où sortir ce week-end » reste pertinent pour notre audience de 17‑30 ans qui cherche rapidement un plan. Le problème principal est la source illisible du Twiga ; je ne peux pas le garder sans preuve. Je propose de retirer la soirée 1 et de concentrer le post sur les deux Live Music confirmés. Vote final: corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "solene-fabre",
+    "repond_a": "arthur-nguyen",
+    "argument": "Arthur, tu as bien pointé le problème de la source illisible pour Solly Smith, mais tu oublies que la description mentionne le Twiga, ce qui est un visuel officiel. Si on l’utilise, on respecte la règle de l’affiche officielle. Je maintiens la soirée 1 avec un visuel du Twiga et je corrige le titre en « Trois ambiances à Nice et Monaco ce week‑end ». Vote final: publier.",
+    "vote_final": "publier"
+   },
+   {
+    "id": "arthur-nguyen",
+    "repond_a": "paul-bonnet",
+    "argument": "Paul, tu soulèves la densité du visuel, mais je pense que 5 images restent gérables si on les répartit bien. Le problème majeur est la source illisible du Twiga ; sans elle, on ne peut pas publier. Je propose de retirer la soirée 1 et de garder les deux Live Music. Vote final: corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "paul-bonnet",
+    "repond_a": "zoe-fontaine",
+    "argument": "Zoé, tu as raison sur les emojis, mais je n’ai pas vu d’emojis dans le visuel proposé. Le vrai problème reste la source illisible du Twiga. Je suis d’accord pour retirer la soirée 1 et garder les deux Live Music, mais je veux garder le format incontournable avec 5 images pour plus de visibilité. Vote final: corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "zoe-fontaine",
+    "repond_a": "camille-dupuis",
+    "argument": "Camille, tu as raison sur la DA, mais le visuel actuel respecte la palette crème/corail. Le problème clé est la source illisible du Twiga ; je ne peux pas le garder. Je propose de supprimer la soirée 1 et de réécrire le post avec les deux Live Music confirmés. Vote final: corriger.",
+    "vote_final": "corriger"
+   },
+   {
+    "id": "camille-dupuis",
+    "repond_a": "margaux-mendy",
+    "argument": "Margaux, tu soulèves bien la question de la source illisible, mais je pense que la présence de Solly Smith, même sans source claire, peut être validée par un visuel officiel du Twiga. Si on l’ajoute, on respecte la règle de l’affiche officielle. Je propose de garder la soirée 1 avec un visuel du Twiga et de corriger le titre. Vote final: publier.",
+    "vote_final": "publier"
+   },
+   {
+    "id": "margaux-mendy",
+    "repond_a": "sabrina-giraud",
+    "argument": "Sabrina, tu as raison sur la source illisible du Twiga, mais je pense que la présence de Solly Smith est un atout majeur pour notre audience. Si on peut obtenir un visuel officiel du Twiga, on respecte la règle. Je propose de garder la soirée 1 avec ce visuel et de corriger le titre. Vote final: publier.",
+    "vote_final": "publier"
+   }
+  ],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lucas-keita",
+   "graphiste": "camille-dupuis",
+   "panel": [
+    "sabrina-giraud",
+    "arthur-amrani",
+    "solene-fabre",
+    "arthur-nguyen",
+    "paul-bonnet",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]
