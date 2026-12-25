@@ -283,3 +283,8 @@ Directeur, 11/12/2026 : « le comité aurait dit de lui-même que ce n’était 
 - **Refusé** · Ali Cohen (Data analyst) · Retard du comité d'approbation entraînant publication tardive (haute) : Déplacer la réunion du comité à 18 h 30, soit 30 min avant la première publication programmée, et instaurer un rappel automatisé 15 min avant l’horaire de publication. Ainsi, le robot pourra publier à l’heure prévue sans dépendre d’une disponibilité humaine tardive. 
 - **Refusé** · Quentin Bonnet (Rédacteur) · Délai de validation du comité vs temps de préparation (haute) : Avancer le comité à 8 heures avant l'heure prévue et imposer un gel du contenu 4 heures avant. Si le post n'est pas validé à ce moment, il est automatiquement décalé au créneau suivant pour éviter les retards de plus de 2 heures. 
 
+
+### 2026-12-25 · Revue du fonctionnement
+
+Aucun point.
+
