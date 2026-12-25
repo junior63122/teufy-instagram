@@ -491,5 +491,53 @@
   "sujet": "Délai de validation du comité vs temps de préparation",
   "statut": "refuse",
   "critique": ""
+ },
+ {
+  "id": "fonct-louna-pereira-2026-12-25",
+  "auteur": "louna-pereira",
+  "nom": "Louna Pereira",
+  "poste": "Expert clubbing Côte d’Azur",
+  "sujet": "Synchronisation du comité avec les passages du robot",
+  "constat": "Le comité n'est disponible qu'à 6 h d'avance (comite_avance_h = 6) alors que le robot effectue des passages dès 09:12 UTC chaque jour. Les publications montrent un retard moyen de 70 min, avec des retards importants (ex. 209 min le 24/12). Le robot passe souvent avant que le comité n'ait validé le post, entraînant des publications en retard ou non publiées.",
+  "proposition": "Reprogrammer le robot pour qu'il n'initie aucun passage avant 12 h UTC (soit 6 h après le début de la fenêtre du comité). Ajouter une étape de vérification automatique qui bloque la publication tant que le comité n'a pas validé le post dans le délai de 6 h. Ainsi le robot ne déclenchera les publications qu'après validation, réduisant les retards.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu – similaire à Lilou mais moins précis sur le rappel. Reprogrammer le robot à 12 h UTC est pertinent, même si le détail du mécanisme de blocage reste vague."
+ },
+ {
+  "id": "fonct-lilou-hamdi-2026-12-25",
+  "auteur": "lilou-hamdi",
+  "nom": "Lilou Hamdi",
+  "poste": "Data analyst",
+  "sujet": "Timing de validation du comité",
+  "constat": "Le comité ne valide les posts qu'à 6 h d'avance (comite_avance_h=6) alors que le robot publie selon un planning serré (passages du robot 7 9-22 * * *). Résultat : retard moyen de 70 min, avec 11 posts retardés de plus de 1 h sur les 11 derniers, et plusieurs échecs de publication.",
+  "proposition": "Faire passer le point de validation du comité à 12 h d'avance et automatiser un rappel 30 min avant l'heure prévue. Ainsi le robot aura le feu vert bien avant le créneau de passage, éliminant le goulot d'étranglement de la validation tardive.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu – proposition claire et réaliste : passer la validation à 12 h d'avance et ajouter un rappel automatisé. Cela résout le décalage sans bouleverser le planning du robot."
+ },
+ {
+  "id": "fonct-leila-romano-2026-12-25",
+  "auteur": "leila-romano",
+  "nom": "Leïla Romano",
+  "poste": "Rédacteur légendes",
+  "sujet": "Synchronisation du comité avec les passages du robot",
+  "constat": "Le comité se réunit à 6 h, alors que le robot ne commence ses passages qu'à 9 h (7 9-22 * * *). Les publications prévues sont donc souvent validées après le créneau de passage prévu, entraînant des retards moyens de 70 minutes et des échecs de publication.",
+  "proposition": "Avancer l'heure de réunion du comité à 8 h (ou décaler le cron du robot à 7 7-22 * * *) afin que la validation soit terminée avant le premier passage du robot, garantissant le respect des horaires prévus.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu – propose de décaler le cron du robot ou de commencer la réunion à 8 h, ce qui implique un changement de l’infrastructure technique plus lourd que nécessaire."
+ },
+ {
+  "id": "fonct-hugo-mercadier-2026-12-25",
+  "auteur": "hugo-mercadier",
+  "nom": "Hugo Mercadier",
+  "poste": "Ingénieur données",
+  "sujet": "Synchronisation du comité avec le planning du robot",
+  "constat": "Le comité se réunit à 6 h d'avance (comite_avance_h = 6) alors que le robot exécute ses passages entre 07 h et 22 h (passages_du_robot = \"7 9-22 * * *\"). Les publications montrent un retard moyen de 70 min, avec des pics de plus de 200 min, et plusieurs échecs liés à l'absence d'approbation du comité avant l'heure prévue.",
+  "proposition": "Avancer l'heure de réunion du comité à 2 h avant le créneau de publication prévu (ex. réunion à 15 h pour les posts prévus à 17 h) et automatiser un rappel de validation dès que le robot génère le post. Ainsi le comité dispose du temps nécessaire pour valider avant l'heure prévue, réduisant les retards et les non‑publications.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu – la suggestion d’avancer la réunion à 15 h pour des posts à 17 h est incohérente avec le créneau actuel (7‑22 h) et complique la synchronisation sans bénéfice clair."
  }
 ]

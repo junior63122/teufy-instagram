@@ -64,5 +64,16 @@
    "Retard moyen de 71 minutes à la publication lié aux déclenchements du robot : Appliquer rigoureusement la validation par le comité 6 heures avant l'échéance et décaler l'heure cible de programmation 45 minutes en amont du créneau visé pour absorber la durée maximale de préparation de 35 minutes et les aléas de passage du robot."
   ],
   "tenue_le": "2026-12-22T11:35:54.990Z"
+ },
+ {
+  "id": "reunion-2026-12-26",
+  "le": "2026-12-26T09:13:17.999Z",
+  "cree_le": "2026-12-25T09:13:17.999Z",
+  "convoque_par": "Direction marketing (comité)",
+  "motif": "suivi de 2 point(s) de fonctionnement urgents",
+  "ordre_du_jour": [
+   "Synchronisation du comité avec les passages du robot : Reprogrammer le robot pour qu'il n'initie aucun passage avant 12 h UTC (soit 6 h après le début de la fenêtre du comité). Ajouter une étape de vérification automatique qui bloque la publication tant que le comité n'a pas validé le post dans le délai de 6 h. Ainsi le robot ne déclenchera les publications qu'après validation, réduisant les retards.",
+   "Timing de validation du comité : Faire passer le point de validation du comité à 12 h d'avance et automatiser un rappel 30 min avant l'heure prévue. Ainsi le robot aura le feu vert bien avant le créneau de passage, éliminant le goulot d'étranglement de la validation tardive."
+  ]
  }
 ]

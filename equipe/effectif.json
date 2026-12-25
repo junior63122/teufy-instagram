@@ -3119,7 +3119,7 @@
     "Resident Advisor"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -3127,13 +3127,18 @@
      "type": "proposition-refusee",
      "texte": "Les incontournables du Nouvel An sur la Côte d'Azur : Le contenu est correct, mais l’accroche contient un emoji 🎉 qui est interdit dans les visuels et, par extension, dans le texte de publication. Supprimer l’emoji et veiller à ne pas dépasser le nombre de soirées (5 max) pour rester lisible. Le reste respecte les règles.",
      "points": 0
+    },
+    {
+     "le": "2026-12-25",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "dernier_comite": "2026-12-23T13:38:08.683Z",
    "comites": 8,
    "semaines_80": 0,
    "propositions": 1,
-   "retenues": 0
+   "retenues": 0,
+   "derniere_revue_fonctionnement": "2026-12-25"
   },
   {
    "id": "valentin-renard",
@@ -5641,11 +5646,15 @@
     {
      "le": "2026-12-13",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-25",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 4,
-   "derniere_revue_fonctionnement": "2026-12-13",
+   "derniere_revue_fonctionnement": "2026-12-25",
    "semaines_80": 0
   },
   {
@@ -6517,17 +6526,21 @@
     "Meta Business Suite"
    ],
    "statut": "actif",
-   "score": 53,
+   "score": 56,
    "embauche": "2026-12-10",
    "historique": [
     {
      "le": "2026-12-19",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-25",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
    "dernier_comite": "2026-12-20T11:41:34.079Z",
    "comites": 6,
-   "derniere_revue_fonctionnement": "2026-12-19",
+   "derniere_revue_fonctionnement": "2026-12-25",
    "semaines_80": 0
   },
   {
@@ -6866,10 +6879,14 @@
      "type": "prime-source",
      "texte": "source https://www.salsa06.com : 4 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-25",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
-   "derniere_revue_fonctionnement": "2026-12-13",
+   "derniere_revue_fonctionnement": "2026-12-25",
    "primes_sources": {
     "https://www.le-mensuel.com/agenda/hyeres": "2026-12-21",
     "https://www.salsa06.com": "2026-12-24"
