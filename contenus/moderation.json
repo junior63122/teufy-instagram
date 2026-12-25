@@ -1,0 +1,56 @@
+{
+ "_note": "Modération des commentaires et messages (src/moderation.mjs, fondateur 25/12/2026 : « fais-le toi-même »). Clé : <réseau>:<id>. Statuts : repondu, masque, au_directeur, en_attente_comite, refuse_comite, sans_reponse, fenetre_expiree, a_reessayer. Un message n'est traité qu'une fois. « directeur » : messages qui attendent le directeur (aucune réponse automatique).",
+ "messages": {
+  "instagram:18114982447900555": {
+   "reseau": "instagram",
+   "type": "commentaire",
+   "id": "18114982447900555",
+   "auteur": "fred77au",
+   "texte": "Vend une place",
+   "recu_le": "2026-12-22T20:17:55+0000",
+   "post": "pret-2026-12-20-bal-feerique-noel",
+   "traite_le": "2026-12-25T21:56:24.181Z",
+   "statut": "a_reessayer",
+   "categorie": "question",
+   "raison": "IA indisponible : réponse reportée au passage suivant",
+   "tentatives": 1
+  },
+  "instagram:18137334376802167": {
+   "reseau": "instagram",
+   "type": "commentaire",
+   "id": "18137334376802167",
+   "auteur": "kontakt_6tem",
+   "texte": "🔥🔥",
+   "recu_le": "2026-12-20T16:50:19+0000",
+   "post": "libre",
+   "traite_le": "2026-12-25T21:56:24.181Z",
+   "statut": "sans_reponse",
+   "categorie": "autre"
+  },
+  "instagram:18000371697077964": {
+   "reseau": "instagram",
+   "type": "commentaire",
+   "id": "18000371697077964",
+   "auteur": "meli_21.03",
+   "texte": "1",
+   "recu_le": "2026-12-25T00:50:52+0000",
+   "post": "libre",
+   "traite_le": "2026-12-25T21:56:24.181Z",
+   "statut": "sans_reponse",
+   "categorie": "autre"
+  }
+ },
+ "directeur": [],
+ "dernier_passage": "2026-12-25T21:56:24.181Z",
+ "bilan": {
+  "lus": 3,
+  "nouveaux": 3,
+  "repondu": 0,
+  "masque": 0,
+  "au_directeur": 0,
+  "comite": 0,
+  "corrige": 0,
+  "en_attente": 0
+ },
+ "avertissement": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+}
