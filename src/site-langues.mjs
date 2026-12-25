@@ -57,7 +57,7 @@ const fr = {
   apTitre: "Qui sommes-nous · Teufy, le guide des soirées de la Côte d'Azur", apDesc: (d, p) => `Teufy réunit les soirées de la Côte d'Azur. Dirigé par ${d}, une équipe d'une dizaine de personnes et plus de ${p} partenaires de Montpellier à Menton.`,
   pied1: "Le guide des soirées de la Côte d'Azur", pied2: 'Soirées à', pied2b: "Menton, Cagnes, Fréjus, Saint-Raphaël et toute la Côte.", et: 'et',
   pied3: 'Les informations viennent des pages officielles des soirées : vérifie toujours sur la billetterie avant de sortir.',
-  homeTitre: "Teufy · Soirées sur la Côte d'Azur : où sortir ce soir à Nice, Cannes, Monaco",
+  homeTitre: "Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy",
   homeDesc: (n) => `Toutes les soirées de la Côte d'Azur au même endroit : ${n} soirées sur la Côte d'Azur et dans le Var (Nice, Cannes, Monaco, Antibes, Toulon…), mises à jour chaque jour. Clubs, techno, afro, rooftops, soirées étudiantes.`,
   heroAlt: "Soirée sur le port de Monaco", orgDesc: "Teufy est le guide des soirées de la Côte d'Azur : un agenda mis à jour chaque jour de Montpellier à Menton, un média Instagram et un réseau de partenaires (clubs, organisateurs, collectifs).",
 };
@@ -117,7 +117,7 @@ const en = {
   apTitre: 'About us · Teufy, the French Riviera nightlife guide', apDesc: (d, p) => `Teufy gathers the parties of the French Riviera. Led by ${d}, a team of about ten people and ${p}+ partners from Montpellier to Menton.`,
   pied1: 'The French Riviera nightlife guide', pied2: 'Parties in', pied2b: 'Menton, Cagnes, Fréjus, Saint-Raphaël and the whole coast.', et: 'and',
   pied3: 'Information comes from the parties’ official pages: always check the ticket site before going out.',
-  homeTitre: 'Teufy · French Riviera parties: where to go out tonight in Nice, Cannes, Monaco',
+  homeTitre: 'French Riviera parties tonight: Nice, Cannes, Monaco · Teufy',
   homeDesc: (n) => `French Riviera parties in one place: ${n} events on the French Riviera and in the Var (Nice, Cannes, Monaco, Antibes, Toulon…), updated daily. Clubs, techno, afro, rooftops, student nights.`,
   heroAlt: 'Party in Monaco harbour', orgDesc: 'Teufy is the nightlife guide to the French Riviera: events updated every day from Montpellier to Menton, an Instagram media and a network of partners (clubs, promoters, collectives).',
 };
@@ -177,7 +177,7 @@ const it = {
   apTitre: 'Chi siamo · Teufy, la guida delle serate in Costa Azzurra', apDesc: (d, p) => `Teufy riunisce tutte le serate della Costa Azzurra. Diretto da ${d}, un team di una decina di persone e oltre ${p} partner da Montpellier a Mentone.`,
   pied1: 'La guida delle serate in Costa Azzurra', pied2: 'Serate a', pied2b: 'Mentone, Cagnes, Fréjus, Saint-Raphaël e tutta la Costa.', et: 'e',
   pied3: 'Le informazioni provengono dalle pagine ufficiali delle serate: controlla sempre la biglietteria prima di uscire.',
-  homeTitre: 'Teufy · Serate in Costa Azzurra: dove uscire stasera a Nizza, Cannes, Monaco',
+  homeTitre: 'Serate Costa Azzurra stasera: Nizza, Cannes, Monaco · Teufy',
   homeDesc: (n) => `Tutte le serate della Costa Azzurra in un solo posto: ${n} eventi in Costa Azzurra e nel Var (Nizza, Cannes, Monaco, Antibes, Tolone…), aggiornati ogni giorno. Club, techno, afro, rooftop, serate universitarie.`,
   heroAlt: 'Festa nel porto di Monaco', orgDesc: 'Teufy è la guida delle serate in Costa Azzurra: eventi aggiornati ogni giorno da Montpellier a Mentone, un media Instagram e una rete di partner (club, organizzatori, collettivi).',
 };
@@ -237,7 +237,7 @@ const es = {
   apTitre: 'Quiénes somos · Teufy, la guía de fiestas de la Costa Azul', apDesc: (d, p) => `Teufy reúne todas las fiestas de la Costa Azul. Dirigido por ${d}, un equipo de una decena de personas y más de ${p} socios de Montpellier a Menton.`,
   pied1: 'La guía de fiestas de la Costa Azul', pied2: 'Fiestas en', pied2b: 'Menton, Cagnes, Fréjus, Saint-Raphaël y toda la Costa.', et: 'y',
   pied3: 'La información procede de las páginas oficiales de las fiestas: comprueba siempre la web de entradas antes de salir.',
-  homeTitre: 'Teufy · Fiestas en la Costa Azul: dónde salir esta noche en Niza, Cannes, Mónaco',
+  homeTitre: 'Fiestas Costa Azul esta noche: Niza, Cannes, Mónaco · Teufy',
   homeDesc: (n) => `Todas las fiestas de la Costa Azul en un solo lugar: ${n} eventos en la Costa Azul y el Var (Niza, Cannes, Mónaco, Antibes, Tolón…), actualizados cada día. Clubes, techno, afro, terrazas, fiestas universitarias.`,
   heroAlt: 'Fiesta en el puerto de Mónaco', orgDesc: 'Teufy es la guía de fiestas de la Costa Azul: eventos actualizados cada día de Montpellier a Menton, un medio en Instagram y una red de socios (clubes, organizadores, colectivos).',
 };
@@ -297,7 +297,7 @@ const zh = {
   apTitre: '关于我们 · Teufy，蔚蓝海岸派对指南', apDesc: (d, p) => `Teufy 汇集蔚蓝海岸的所有派对。由 ${d} 领导，约十人团队，从蒙彼利埃到芒通拥有 ${p} 多家合作伙伴。`,
   pied1: '蔚蓝海岸派对指南', pied2: '派对城市：', pied2b: '芒通、滨海卡涅、弗雷瑞斯、圣拉斐尔及整个海岸。', et: '和',
   pied3: '信息来自派对的官方页面：出门前请务必在票务网站上确认。',
-  homeTitre: 'Teufy · 蔚蓝海岸派对：今晚在尼斯、戛纳、摩纳哥去哪里玩',
+  homeTitre: '蔚蓝海岸派对：今晚在尼斯、戛纳、摩纳哥去哪里玩 · Teufy',
   homeDesc: (n) => `蔚蓝海岸所有派对一站汇集：蔚蓝海岸和瓦尔省（尼斯、戛纳、摩纳哥、昂蒂布、土伦等）${n} 场活动，每天更新。俱乐部、Techno、Afro、屋顶酒吧、学生派对。`,
   heroAlt: '摩纳哥港口的派对', orgDesc: 'Teufy 是蔚蓝海岸的派对指南：每天更新从蒙彼利埃到芒通的活动，同时是 Instagram 媒体和合作伙伴网络（俱乐部、主办方、团体）。',
 };
@@ -357,7 +357,7 @@ const ar = {
   apTitre: 'من نحن · Teufy، دليل الحفلات على الكوت دازور', apDesc: (d, p) => `يجمع Teufy كل حفلات الكوت دازور. يديره ${d}، مع فريق من نحو عشرة أشخاص وأكثر من ${p} شريك من مونبلييه إلى مونتون.`,
   pied1: 'دليل الحفلات على الكوت دازور', pied2: 'حفلات في', pied2b: 'منتون وكاني وفريجوس وسان رافاييل وكل الساحل.', et: 'و',
   pied3: 'المعلومات مأخوذة من الصفحات الرسمية للحفلات: تحقّق دائمًا من موقع التذاكر قبل الخروج.',
-  homeTitre: 'Teufy · حفلات الكوت دازور: أين تسهر الليلة في نيس وكان وموناكو',
+  homeTitre: 'حفلات الكوت دازور الليلة: نيس وكان وموناكو · Teufy',
   homeDesc: (n) => `كل حفلات الكوت دازور في مكان واحد: ${n} فعالية مؤكدة على الكوت دازور وفي الفار (نيس وكان وموناكو وأنتيب وتولون…)، محدّثة يوميًا. نوادٍ، تكنو، أفرو، أسطح، حفلات الطلاب.`,
   heroAlt: 'حفلة في ميناء موناكو', orgDesc: 'Teufy هو دليل الحفلات على الكوت دازور: فعاليات تُحدَّث يوميًا من مونبلييه إلى مونتون، ووسيلة إعلامية على إنستغرام، وشبكة من الشركاء (نوادٍ، منظمون، مجموعات).',
 };

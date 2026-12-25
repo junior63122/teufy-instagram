@@ -2,6 +2,15 @@
  "_note": "Numéro de version affiché en pied de page du site et sur /mises-a-jour/ (directeur, 19/11/2026 : format « 1.13.02 », comme Minecraft). Règle : correction(s) seulement → dernier nombre +1 (1.13.02 → 1.13.03) ; nouvelle fonctionnalité → nombre du milieu +1 et le dernier revient à 01 (1.13.02 → 1.14.01) ; énorme fonctionnalité ou grosse refonte → premier nombre +1 (1.13.02 → 2.01.01). La plus récente en premier. Le site n'affiche que « titre » et « public » : phrases simples pour les visiteurs, sans détail technique ni nom de prestataire (directeur, 20/11/2026). « notes » reste interne. « titre » : 28 caractères au plus (il s'affiche en entier dans le bandeau « Nouveau » sur téléphone).",
  "versions": [
   {
+   "numero": "2.12.07",
+   "date": "2026-12-25",
+   "titre": "Titres plus clairs",
+   "public": [
+    "Les titres des pages commencent par ce qu'elles contiennent, et les dates de mise à jour de chaque page sont indiquées aux moteurs de recherche."
+   ],
+   "notes": "Audit SEO, GEO et sécurité du 25/12/2026 (source-de-verite/audits/audit-seo-geo-securite-2026-12-25.md), corrections validées par le fondateur le 25/12 à 19 h 57 : titrePage à 60 caractères au plus, marque à la fin (« Teufy · X » devient « X · Teufy »), homeTitre des 6 langues réécrits, « Contact us · Teufy » en anglais ; titreRetiree à 60 ; dateModified réel dans le JSON-LD de chaque page indexable (empreinte titre + description + contenu, contenus/dates-pages.json, aussi pour le lastmod du sitemap quand aucune autre date n'est connue) ; og:image:width et og:image:height (1200 x 630) pour l'image de partage de la marque ; llms.txt rétabli (factuel, sans interdiction, jamais lié) et ajouté aux fichiers committés des robots Instagram et paiements. Tests : tests/audit-seo-2512.test.mjs, anti-scraping, panel-fiches, panel11-site, panel9-site adaptés."
+  },
+  {
    "numero": "2.12.06",
    "date": "2026-12-24",
    "titre": "Recherche plus juste",

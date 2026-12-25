@@ -101,7 +101,9 @@ test('titres : jamais de « … » écrit en dur', () => {
   assert.doesNotMatch(titrePage(`${long} · Teufy`), /…/);
   assert.match(titrePage(`${long} · Teufy`), / · Teufy$/);
   assert.doesNotMatch(titreCourt([long, 'sam. 12 déc.', 'Le Club']), /…/);
-  assert.equal(titrePage("Teufy · Soirées sur la Côte d'Azur : où sortir ce soir à Nice, Cannes, Monaco"), "Teufy · Soirées sur la Côte d'Azur : où sortir ce soir à Nice, Cannes, Monaco");
+  // Audit du 25/12/2026 : sujet d'abord, marque ensuite, 60 caractères au plus.
+  assert.equal(titrePage("Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy"), "Soirées Côte d'Azur ce soir : Nice, Cannes, Monaco · Teufy");
+  assert.equal(titrePage("Teufy · Soirées à Nice"), "Soirées à Nice · Teufy");
   assert.equal(couperMot('un deux trois quatre', 12), 'un deux');
 });
 

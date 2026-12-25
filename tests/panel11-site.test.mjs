@@ -142,14 +142,14 @@ test('panel11 6 : titre des pages retirées : lieu retiré d\'abord, puis nom ra
   const nom = 'Soirée de gala exceptionnelle du Nouvel An au Palais des Festivals et des Congrès de Cannes';
   for (const l of LANGUES) {
     const x = titrePage(titreRetiree({ t: TXT[l], nom, ou: 'Palais des Festivals, Cannes' }));
-    assert.ok(x.length <= 90, `${l} ${x}`);
+    assert.ok(x.length <= 60, `${l} ${x}`); // 60 depuis l'audit du 25/12/2026 (90 avant)
     assert.match(x, / · Teufy$/, l);
     assert.ok(x.includes('…'), `${l} ${x}`);
     assert.ok(x.startsWith(TXT[l].retireeNom('X').split('X')[0]) && x.replace(/ · Teufy$/, '').endsWith(TXT[l].retireeNom('X').split('X')[1]), `${l} : phrase entière (${x})`);
     assert.doesNotMatch(x, /· Palais des · Teufy/);
   }
   assert.equal(titreRetiree({ t: TXT.fr, nom: 'Court', ou: 'Le Club, Nice' }), '« Court » n\'est plus au programme · Le Club, Nice · Teufy');
-  const moyen = 'Une soirée au nom assez long qui tient sans le lieu';
+  const moyen = 'Un nom moyen'; // 60 caractères au plus depuis le 25/12/2026
   assert.equal(titreRetiree({ t: TXT.fr, nom: moyen, ou: 'Palais des Festivals et des Congrès, Cannes' }), `« ${moyen} » n'est plus au programme · Teufy`);
   assert.doesNotMatch(titrePage('Un titre … · Teufy'), /…/, 'les « … » isolés restent retirés (tour 1)');
 });

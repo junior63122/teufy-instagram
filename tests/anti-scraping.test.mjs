@@ -71,11 +71,15 @@ test('/.well-known/tdmrep.json sans réserve et réellement publié (dossier cac
   assert.equal(lire('ai.txt'), AI_TXT);
 });
 
-test('plus de llms.txt : ni fichier, ni génération, ni lien', () => {
-  assert.equal(existsSync(new URL('../llms.txt', import.meta.url)), false);
+test('llms.txt rétabli (25/12/2026) : généré à chaque construction, factuel, sans interdiction, jamais lié depuis les pages', () => {
   const site = lire('src/site.mjs');
-  assert.doesNotMatch(site, /writeFile\([^)]*llms\.txt/);
-  for (const w of ['teufy-veille.yml', 'teufy-instagram.yml', 'teufy-paiements.yml']) assert.doesNotMatch(lire(`.github/workflows/${w}`), /llms\.txt/, w);
+  assert.match(site, /writeFile\(path\.join\(ROOT, 'llms\.txt'\), llmsTxt\(/);
+  assert.doesNotMatch(site, /rmSync\([^)]*llms\.txt/);
+  for (const w of ['teufy-instagram.yml', 'teufy-paiements.yml']) assert.match(lire(`.github/workflows/${w}`), /ai\.txt llms\.txt/, w);
+  const l = P.llmsTxt({ soirees: [], jourIso: '2026-12-25' });
+  assert.match(l, /^# Teufy\n\n> Teufy \(teufyparty\.com\)/);
+  assert.match(l, /\/faq\/\)/);
+  assert.doesNotMatch(l, /noai|interdit|Disallow|refus/i);
   const g = P.gabarit({ lang: 'fr', t: TXT.fr, titre: 'T', description: 'D', chemin: '', base: './', corps: '<p>c</p>', compte: '@teufy_official' });
   assert.doesNotMatch(g, /llms/);
 });

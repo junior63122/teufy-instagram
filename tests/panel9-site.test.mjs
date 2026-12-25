@@ -57,7 +57,10 @@ test('panel9 : page de soirée retirée : nom et lieu dans le titre et le h1, re
   const now = new Date('2026-12-10T12:00:00Z');
   const html = pageAncienneFiche({ nom: 'Kevin Saura Group en concert', ville: 'Nice', lieu: 'Le Dix-Huit', id: 'kevin-saura-group-en-concert-2026-12-11', now, soirees: [] }).replace(/\u00a0/g, ' ');
   assert.match(html, /<h1>« Kevin Saura Group en concert » n&#39;est plus au programme<\/h1>/);
-  assert.match(html, /<title>[^<]*Kevin Saura[^<]*Le Dix-Huit, Nice/);
+  // Titre de 60 caractères au plus depuis l'audit du 25/12/2026 : le lieu est retiré du titre en premier, il reste dans la page.
+  assert.match(html, /<title>[^<]*Kevin Saura[^<]*<\/title>/);
+  assert.ok(html.match(/<title>([^<]*)<\/title>/)[1].replace(/&#39;/g, "'").length <= 60);
+  assert.match(html, /Le Dix-Huit, Nice/);
   assert.match(html, /<meta name="teufy-nom" content="Kevin Saura Group en concert">/);
   assert.match(site, /info\.nom \|\|= nomDepuisId\(x\); info\.ville \|\|= villeDepuisId\(x\);/);
   // Ville sans autre soirée : le même coin d'abord, pas Toulon pour Mandelieu.

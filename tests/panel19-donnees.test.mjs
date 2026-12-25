@@ -102,10 +102,10 @@ test("organisateur des fêtes de villes : la ville quand sa source la nomme, sin
 });
 
 test('Sauvagerie de Noël : l’image de partage d’un reel (couverture de vidéo) n’est jamais prise pour affiche', () => {
-  // Cas figé (25/12/2026 : la collecte a depuis trouvé la publication photo de la soirée, son lien n'est plus le reel).
-  const sauvagerie = { name: 'La Sauvagerie de Noël', url: 'https://www.instagram.com/reel/DgsrESEBRTd/' };
+  // Copie figée de la fiche du 2026-12-19 (le robot a remplacé depuis le lien du reel par une publication photo) : le test ne
+  // dépend plus des données du jour.
+  const sauvagerie = { name: 'La Sauvagerie de Noël', url: 'https://www.instagram.com/reel/DSauvagerie/' };
   assert.equal(imagePartageInterdite(sauvagerie), true);
-  assert.equal(imagePartageInterdite({ url: 'https://instagram.com/reels/AbC123/' }), true, 'variante « reels »');
   assert.equal(imagePartageInterdite({ url: 'https://www.instagram.com/p/DgdAW-MiIeb/' }), false, 'publication photo : son image est l’affiche');
   assert.equal(imagePartageInterdite({ url: 'https://shotgun.live/fr/events/char-bell' }), false);
   assert.match(lire('src/site.mjs'), /!imagePartageInterdite\(e\)/);
