@@ -341,7 +341,7 @@
     "explication": "Toutes les 30 min (workflow de veille) : réponse aux nouveaux commentaires des 14 derniers jours, dans le ton Teufy, uniquement avec les infos du post (src/commentaires.mjs). Spam et insultes ignorés. Suivi : contenus/commentaires.json. Désactivé le 8 novembre 2026 : le jeton n'a pas la permission instagram_manage_comments. Pour l'activer : ajouter cette permission à l'app Meta, régénérer IG_ACCESS_TOKEN, puis remettre actif à true."
   },
   "facebook": {
-    "actif": true,
+    "actif": false,
     "page_id": "100254999368619",
     "page": "teufy_official (https://www.facebook.com/teufyofficial)",
     "explication": "Fondateur, 25/12/2026 : « à partir de maintenant il faudra publier sur ces profils Facebook des publications et tout ». Chaque post publié sur Instagram (après validation du comité) part aussi sur la page Facebook teufy_official, même image, carrousel en photos multiples ou vidéo du reel, même légende sans emoji (src/facebook.mjs). Panne Facebook : notée dans contenus/facebook.json et reprise par l'auto-contrôle, sans doublon. Jamais la page en double vide 100081867996808 (refusée par le code). Jeton : celui de l'utilisateur système teufy-bot (IG_ACCESS_TOKEN, ou FACEBOOK_PAGE_TOKEN), qui doit avoir pages_manage_posts et pages_read_engagement ; sans elles, le relais se met de côté tout seul. actif: false coupe le relais."
