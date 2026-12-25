@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5512,7 +5512,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 8,
    "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5929,7 +5929,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -5999,7 +5999,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 14,
    "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
@@ -6015,14 +6015,14 @@
      "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
     },
     {
-     "nom": "Live Music",
-     "debut": "2026-12-26T22:59:00.000Z",
-     "lieu": "16 rue Benoit Bunico, Vieux Nice"
-    },
-    {
      "nom": "The Serial Band",
      "debut": "2026-12-26T22:59:00.000Z",
      "lieu": "15 Rue Auguste Gal, Nice"
+    },
+    {
+     "nom": "Live Music",
+     "debut": "2026-12-26T22:59:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
     },
     {
      "nom": "X-mas party by Nightcore",
@@ -6050,7 +6050,7 @@
     "poste": "Chef de pôle ingénieurs sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 2,
    "raison": "2 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6081,7 +6081,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-25T07:18:11.857Z",
+   "teste_le": "2026-12-25T12:20:35.429Z",
    "soirees": 7,
    "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
@@ -6702,11 +6702,20 @@
    "rejetees": 2,
    "a_retester": 6,
    "soirees_en_plus": 46
+  },
+  {
+   "le": "2026-12-25T12:20:35.429Z",
+   "testes": 9,
+   "nouvelles": 0,
+   "activees": 0,
+   "rejetees": 0,
+   "a_retester": 0,
+   "soirees_en_plus": 46
   }
  ],
  "tour": 286,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-25T07:18:11.857Z",
+ "maj": "2026-12-25T12:20:35.429Z",
  "resume": {
   "actives": 9,
   "rejetees": 268,

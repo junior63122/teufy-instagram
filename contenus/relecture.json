@@ -4450,6 +4450,28 @@
     "styles": "source_illisible",
     "artistes": "source_illisible"
    }
+  },
+  "https://instagram.com/p/dgsresebrtd#2026-12-25": {
+   "nom": "La Sauvagerie de Noël",
+   "jour": "2026-12-25",
+   "url": "https://www.instagram.com/p/DgsrESEBRTd/",
+   "lieu": "Honey Club, Antibes",
+   "relu_le": "2026-12-25T12:21:03.470Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [
+    "billetterie"
+   ],
+   "statut": "source_illisible",
+   "raison": "réseau social : lecture sans compte impossible (jamais contournée)",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
   }
  },
  "actus": {
@@ -5729,14 +5751,14 @@
    }
   }
  },
- "tour": 841,
+ "tour": 842,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-25T07:19:29.898Z",
+ "maj": "2026-12-25T12:21:03.470Z",
  "resume": {
   "soirees_a_venir": 148,
-  "relues_ce_passage": 40,
+  "relues_ce_passage": 1,
   "soirees": {
-   "source_illisible": 161,
+   "source_illisible": 162,
    "confirmee": 36,
    "non_confirmee": 3,
    "contredite": 2,
@@ -5748,10 +5770,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "affiche": 42,
+   "affiche": 40,
    "billetterie": 53,
    "prix": 62,
-   "heure": 29
+   "heure": 28
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5807,6 +5829,14 @@
    ]
   },
   {
+   "nom": "La Sauvagerie de Noël",
+   "jour": "2026-12-25",
+   "lieu": "Honey Club, Antibes",
+   "manque": [
+    "billetterie"
+   ]
+  },
+  {
    "nom": "Cannes / Рождество Вместе С Events Pati",
    "jour": "2026-12-25",
    "lieu": "Skyfall Cannes x Kingdom, Cannes",
@@ -5840,16 +5870,6 @@
    "lieu": "High Club, Nice",
    "manque": [
     "heure",
-    "billetterie"
-   ]
-  },
-  {
-   "nom": "La Sauvagerie de Noël",
-   "jour": "2026-12-25",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "heure",
-    "affiche",
     "billetterie"
    ]
   },
@@ -6311,7 +6331,7 @@
   {
    "nom": "Réveillon du Nouvel An 2027 – Calypso Frejus",
    "jour": "2026-12-31",
-   "lieu": "Calypso, Fréjus",
+   "lieu": "Calypso – Fréjus-Plage, Fréjus",
    "manque": [
     "prix",
     "billetterie"
@@ -6434,7 +6454,6 @@
    "manque": [
     "heure",
     "prix",
-    "affiche",
     "billetterie"
    ]
   },
