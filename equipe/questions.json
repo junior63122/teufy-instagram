@@ -1731,7 +1731,84 @@
     "Liste techno de janvier le jeudi 31/12 comme prévu (jour du réveillon)",
     "Liste techno de janvier le vendredi 01/01 à la place de la liste commerciale",
     "Pas de changement"
-   ]
+   ],
+   "reponse": {
+    "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+    "motif": "L'option 1 est la plus pertinente car elle évite le piège du 31/12 (audience absente des réseaux, risque de manque d'affiches comme en décembre) et capitalise sur la performance historique du 02/01 (3 821 comptes touchés). Publier le samedi 02/01 permet de cibler l'audience qui revient aux réseaux après les fêtes, tout en respectant la règle des 3 affiches officielles qui était un point de blocage l'an dernier. Le réel du samedi reste également publié, ce qui maximise la présence sans cannibalisation excessive.",
+    "conditions": [
+     "Vérifier la disponibilité d'au moins 3 affiches officielles pour les soirées listées avant la publication, conformément à la règle des visuels.",
+     "S'assurer que les comptes tagués sont bien ceux listés dans 'comptes_instagram_verifies' et ne pas demander de retrait.",
+     "Respecter la DA du flux (couvertures, mises en page, couleurs crème/corail) et éviter toute grille triste ou noire.",
+     "Vérifier que les informations (date, lieu, prix, artistes) proviennent strictement de la fiche source et qu'aucun style absent de la fiche n'est mentionné.",
+     "Valider que le post passe le test des 15 000 personnes (pertinence, propreté, envie de venir) avant validation finale."
+    ],
+    "votes": {
+     "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)": 6,
+     "Liste techno de janvier le jeudi 31/12 comme prévu (jour du réveillon)": 2,
+     "Liste techno de janvier le vendredi 01/01 à la place de la liste commerciale": 0,
+     "Pas de changement": 0
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Liste techno de janvier le jeudi 31/12 comme prévu (jour du réveillon)",
+      "argument": "Le jeudi 31/12 reste cohérent avec le planning éditorial et a déjà généré 426 vues, ce qui dépasse les performances des listes techno précédentes et évite de cannibaliser le réel du samedi 02/01."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Liste techno de janvier le jeudi 31/12 comme prévu (jour du réveillon)",
+      "argument": "Le post du 31/12 a déjà généré 426 impressions, prouvant l'engagement du public le soir du réveillon ; garder la liste à cette date maximise la visibilité sans diluer l'impact avec un post supplémentaire le 02/01."
+     },
+     {
+      "id": "florian-pereira",
+      "nom": "Florian Pereira",
+      "poste": "Expert stories",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Les données montrent que le 02/01 a généré 3 821 comptes, supérieur à la liste du 31/12 (418) et comparable à la liste du 24/12 (3 900), ce qui maximise la portée auprès des 15 000 jeunes ciblés."
+     },
+     {
+      "id": "leila-chaouch",
+      "nom": "Leïla Chaouch",
+      "poste": "Community manager",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Les données montrent que le post du 02/01 a généré 3 821 comptes touchés, bien supérieur aux 418 du 31/12, ce qui indique un intérêt plus élevé et une meilleure visibilité auprès de la cible étudiante."
+     },
+     {
+      "id": "karim-santos",
+      "nom": "Karim Santos",
+      "poste": "Expert offre et prix",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Le 02/01 a déjà généré 3 821 interactions, bien au-dessus du seuil de 15 000 pour créer un buzz, alors qu’une publication le 31/12 ne dépasserait pas 418, et le 01/01 manque d’affiches officielles pour respecter la règle des 3 affiches."
+     },
+     {
+      "id": "nassim-marchetti",
+      "nom": "Nassim Marchetti",
+      "poste": "Ancien organisateur de soirées",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Les données montrent que le 02/01 atteint 3 821 comptes, supérieur aux posts de 31/12 (426) et de 24/12 (3 900), ce qui confirme son attractivité pour la cible 17‑30 ans."
+     },
+     {
+      "id": "arthur-guerin",
+      "nom": "Arthur Guerin",
+      "poste": "Expert communication jeune public",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Publier une liste le 31/12, jour du réveillon, est un suicide éditorial car l'audience est en club et non sur les réseaux, ce qui contredit l'objectif de régularité et de performance. Le 02/01 est le seul créneau pertinent : il reprend le succès de l'an dernier (3 821 comptes) et permet de publier une liste techno solide dès que les 3 affiches officielles sont disponibles, contrairement au 24/12 où le manque de visuels a forcé un basculement."
+     },
+     {
+      "id": "zoe-fontaine",
+      "nom": "Zoé Fontaine",
+      "poste": "Expert réactions et commentaires",
+      "choix": "Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)",
+      "argument": "Le réel du samedi (829 comptes) surpasse largement la liste techno (418) et le 31/12 est un jour de réveillon où l'audience est saturée par les fêtes, rendant le format liste inefficace. Le 02/01 est le premier jour ouvrable post-fêtes où l'audience est disponible et où le format 'premières dates' a déjà prouvé sa pertinence avec 3 821 comptes l'an dernier."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-25"
+   }
   }
  ]
 }
