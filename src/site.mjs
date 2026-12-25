@@ -169,6 +169,8 @@ const SITE = path.join(ROOT, 'site');
 const VERIF = path.join(ROOT, 'contenus', 'affiches-verifiees.json');
 const GEO = path.join(ROOT, 'contenus', 'lieux-geo.json');
 const TRAD = path.join(ROOT, 'contenus', 'traductions.json');
+// 25/12/2026 : profils officiels de Teufy en plus d'Instagram (config.site.reseaux_teufy : page Facebook), pour le sameAs et le pied de page.
+let RESEAUX_TEUFY = [];
 let URL_SITE = 'https://junior63122.github.io/teufy-instagram/'; // remplacé par https://<domaine>/ quand config.site.domaine est rempli
 const h = (s) => createHash('sha1').update(String(s)).digest('hex').slice(0, 12);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1537,6 +1539,7 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // lu dans config.site.partenaires. La vitrine de la page Partenaires compte, elle, les logos réellement affichés.
   { const m = String(T.partenaires || '').match(/\d+/); T.nbPartenaires = m ? m[0] : '200'; T.partenaires = `plus de ${T.nbPartenaires}`; }
   VIGNETTE_TEXTE = config.site?.vignette_texte === true;
+  RESEAUX_TEUFY = Array.isArray(config.site?.reseaux_teufy) ? config.site.reseaux_teufy : [];
   GOOGLE = (config.site?.google_verification || '').trim(); BING = (config.site?.bing_verification || '').trim();
   // Domaine propre (ex. teufyparty.com) : fichier CNAME lu par GitHub Pages ; vide = adresse GitHub Pages.
   const domaine = (config.site?.domaine || '').trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
@@ -3476,7 +3479,7 @@ ${arianeVisible({ ld, corps, base, lang })}${typo(corps, lang)}
 </main>
 <footer>
   <div class="pied-colonnes">
-    ${groupesNav({ t, lang, SA }).map(([cle, titreG, liens]) => `<div><p class="pied-titre">${esc(titreG)}</p>${liens.map(([d, n]) => `<a href="${accueil}${d}">${esc(n)}</a>`).join('')}${cle === 'teufy' ? `<a href="https://www.instagram.com/${esc(handle)}/" target="_blank" rel="noopener">${esc(compte)}</a>` : ''}</div>`).join('')}
+    ${groupesNav({ t, lang, SA }).map(([cle, titreG, liens]) => `<div><p class="pied-titre">${esc(titreG)}</p>${liens.map(([d, n]) => `<a href="${accueil}${d}">${esc(n)}</a>`).join('')}${cle === 'teufy' ? `<a href="https://www.instagram.com/${esc(handle)}/" target="_blank" rel="noopener">${esc(compte)}</a>${RESEAUX_TEUFY.filter((u) => /^https:\/\/www\.facebook\.com\//.test(u)).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">Facebook</a>`).join('')}` : ''}</div>`).join('')}
     <div><p class="pied-titre">${esc(t.langue)}</p>${LANGUES.map((l) => `<a href="${base}${pre(l)}${chemin}" hreflang="${l}" lang="${l}">${esc(TXT[l].nom)}</a>`).join('')}</div>
   </div>
   <p><strong>Teufy</strong> · ${esc(t.pied1)}${maj ? ` · ${esc(maj)}` : ''}${VERSIONS[0] ? ` · <a href="${accueil}mises-a-jour/">${esc((LIB_MAJ[lang] || LIB_MAJ.fr) + VERSIONS[0].numero)}</a>` : ''}</p>
