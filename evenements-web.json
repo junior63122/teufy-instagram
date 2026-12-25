@@ -9340,7 +9340,9 @@
       "url": "https://www.instagram.com/reel/DhVMaCiRmS5/",
       "image": "",
       "price": null,
-      "tags": [],
+      "tags": [
+        "Techno"
+      ],
       "description": "",
       "public_cible": 0.6,
       "confiance": 0.8,
@@ -9349,7 +9351,9 @@
         "lantretechno"
       ],
       "url_verifiee": "https://www.instagram.com/reel/DhVMaCiRmS5/",
-      "lien_verifie": "https://www.instagram.com/reel/DhVMaCiRmS5/"
+      "lien_verifie": "https://www.instagram.com/reel/DhVMaCiRmS5/",
+      "offres": [],
+      "styles_web": true
     },
     {
       "source": "web",
@@ -9415,6 +9419,36 @@
       "instagram": [
         "le.swingnice"
       ]
+    },
+    {
+      "source": "web",
+      "source_site": "instagram.com",
+      "via_veille": true,
+      "name": "Bringue Party Girls Only",
+      "start": "2027-02-04T23:00:00.000Z",
+      "venue": "levictorhugo, Nîmes",
+      "city": "Nîmes",
+      "address": "",
+      "url": "https://www.instagram.com/p/DhX6YntoRvG/",
+      "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/968803547_18354992842254355_2467353605671203118_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X3ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GQ4DkXvNDkEQ7kNvwGh0oBc&_nc_oc=AdpgI_ZJqgjhN-330ag_ajh9TU_Q9oCcbNked-11xCbM9beWpHkIjBrwHaSRdQFI854&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=xAKgIINqGd_9OdAlD-v-mw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW365BH4CsD13kJ6S06XtLGOTGCAfBwuLFpoaOsWjdmHA&oe=6B348214",
+      "price": null,
+      "tags": [
+        "Pop",
+        "Hip‑hop",
+        "Rap",
+        "Shatta",
+        "Dancehall",
+        "R&B",
+        "Afrobeats"
+      ],
+      "description": "",
+      "public_cible": 0.6,
+      "confiance": 0.8,
+      "accroche": "Soirée Girls Only, 5 février",
+      "instagram": [
+        "bringue_party"
+      ],
+      "styles_web": true
     }
   ],
   "maj_instagram": "2026-12-25T15:18:03.331Z"
