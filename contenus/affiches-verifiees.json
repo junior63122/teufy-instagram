@@ -15764,7 +15764,7 @@
  "v2|fad3b221a566": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:29:28.555Z",
+  "le": "2026-12-25T14:20:35.801Z",
   "nom": "Festival des Hémisphères 2027 – Le chemin de Marie",
   "lu": {
    "titre": "",
@@ -16068,6 +16068,52 @@
    "concert",
    "what",
    "elle"
+  ]
+ },
+ "v2|f6832c48f2c1": {
+  "ok": true,
+  "le": "2026-12-25T14:19:44.288Z",
+  "nom": "The Serial Band",
+  "lu": {
+   "titre": "THE SERIAL BAND",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [],
+   "lieu": "AU KET-JE"
+  },
+  "commun": [
+   "serial",
+   "band"
+  ]
+ },
+ "v2|7eae40fa67c8": {
+  "ok": false,
+  "vide": true,
+  "le": "2026-12-25T14:20:04.246Z",
+  "nom": "Soirée du 31 décembre au BDA Bar",
+  "lu": {
+   "titre": "",
+   "dates": [],
+   "artistes": [],
+   "lieu": "BRASSERIE D'AQUI"
+  },
+  "commun": []
+ },
+ "v2|5a954d7c2a7e": {
+  "ok": true,
+  "le": "2026-12-25T14:20:07.627Z",
+  "nom": "New Year 2027 · High Club",
+  "lu": {
+   "titre": "NEW YEAR 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "45 PROMENADE DES ANGLAIS"
+  },
+  "commun": [
+   "year"
   ]
  }
 }

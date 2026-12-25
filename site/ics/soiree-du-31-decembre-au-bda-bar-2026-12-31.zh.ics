@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-du-31-decembre-au-bda-bar-2026-12-31@teufy
+DTSTAMP:20261225T142330Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Soirée du 31 décembre au BDA Bar
+LOCATION:13 Rue Cassini 06300 Nice
+DESCRIPTION:详情 : https://beehiveevents.app/fr/evenements/nice/decembre-
+ 2026\nVia Teufy @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice/decembre-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天 : Soirée du 31 décembre au BDA Bar
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:2 小时后 : Soirée du 31 décembre au BDA Bar
+END:VALARM
+END:VEVENT
+END:VCALENDAR
