@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-24T12:36:35.762Z",
+ "maj": "2026-12-25T07:20:47.801Z",
  "rapport": [
   {
    "source": "datatourisme",
-   "evenements": 14
+   "evenements": 13
   },
   {
    "source": "openagenda",
@@ -12,7 +12,6 @@
  ],
  "par_rubrique": {
   "occitanie": 7,
-  "cote": 1,
   "france": 6
  },
  "evenements": [
@@ -145,26 +144,6 @@
   },
   {
    "source": "datatourisme",
-   "name": "RIFLE DES GÉANTS DE VILLEFRANCHE",
-   "start": "2026-12-24T20:00:00.000Z",
-   "end": "",
-   "venue": "",
-   "city": "Villefranche-de-Conflent",
-   "address": "21 Rue Saint-Jean, 66820, Villefranche-de-Conflent",
-   "lat": 42.5871299,
-   "lng": 2.3660757,
-   "url": "",
-   "image": "https://cdt66.media.tourinsoft.eu/upload/G2022-rifles-affiche-2.jpg",
-   "price": null,
-   "tags": [
-    "SocialEvent",
-    "LocalAnimation"
-   ],
-   "description": "Participez à la rifle organisée par l’Association des Géants de Villefranche-de-Conflent ! Au programme : lots traditionnels, lots surprises et bourriche garnie grâce aux commerçants et artisans. Une soirée conviviale pour tenter sa chance et partager un moment festif avant Noël.",
-   "popularite": null
-  },
-  {
-   "source": "datatourisme",
    "name": "SPECTACLES LES OISEAUX DE NUITS",
    "start": "2026-12-31T19:30:00.000Z",
    "end": "2026-12-31T21:00:00.000Z",
@@ -262,8 +241,8 @@
   {
    "source": "datatourisme",
    "name": "Soirée repas - Plat de résistance au 3C",
-   "start": "2026-12-24T19:00:00.000Z",
-   "end": "2026-12-24T22:00:00.000Z",
+   "start": "2026-12-25T19:00:00.000Z",
+   "end": "2026-12-25T22:00:00.000Z",
    "venue": "Le 3C - Café Culturel Citoyen",
    "city": "Aix-en-Provence",
    "address": "23 Boulevard Carnot, 13100, Aix-en-Provence",

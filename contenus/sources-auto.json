@@ -310,7 +310,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -373,7 +373,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "page illisible ou refusée (fetch failed)",
    "statut": "a_retester",
@@ -437,7 +437,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -1255,7 +1255,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T12:34:48.939Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -1326,7 +1326,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -2843,7 +2843,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T12:34:48.939Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -2897,7 +2897,7 @@
     "poste": "Développeur sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T12:34:48.939Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 1,
    "raison": "1 soirée(s) future(s) dans la zone",
    "pages": [
@@ -4151,7 +4151,7 @@
     "poste": "Développeuse sources"
    },
    "vides": 0,
-   "teste_le": "2026-12-22T07:17:57.869Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (fetch failed)",
    "statut": "a_retester",
@@ -4519,7 +4519,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T12:34:48.939Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 6,
    "raison": "6 soirée(s) future(s) dans la zone",
    "pages": [
@@ -5208,7 +5208,7 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-21T13:05:51.770Z",
+   "teste_le": "2026-12-25T07:18:11.857Z",
    "soirees": 0,
    "raison": "robots.txt injoignable (The operation was aborted due to timeout)",
    "statut": "a_retester",
@@ -5511,13 +5511,39 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-24T12:34:48.939Z",
-   "soirees": 0,
-   "raison": "robots.txt injoignable (fetch failed)",
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 8,
+   "raison": "8 soirée(s) future(s) dans la zone",
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T20:00:00.000Z",
+     "lieu": "Nightcore music, Nice"
+    },
+    {
+     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
+     "debut": "2026-12-26T22:55:00.000Z",
+     "lieu": "OMA, Nice"
+    },
+    {
+     "nom": "MANSORY MUZIK - Tech-House / Techno",
+     "debut": "2026-12-27T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
+     "debut": "2026-12-31T18:00:00.000Z",
+     "lieu": "AZTEK OFC, Mandelieu-la-Napoule"
+    },
+    {
+     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
+     "debut": "2026-12-31T21:00:00.000Z",
+     "lieu": "Les Nuits Insolentes, Nice"
+    }
+   ],
+   "soirees_publiees": 8,
    "activee_le": "2026-12-22"
   },
   {
@@ -5902,13 +5928,39 @@
     "nom": "Kylian Brémond",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-24T12:34:48.939Z",
-   "soirees": 0,
-   "raison": "robots.txt injoignable (fetch failed)",
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 6,
+   "raison": "6 soirée(s) future(s) dans la zone",
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T20:00:00.000Z",
+     "lieu": "Nightcore music, Nice"
+    },
+    {
+     "nom": "BLACK CODE - DRESS IN BLACK - OMA CLUB - 26.12",
+     "debut": "2026-12-26T22:55:00.000Z",
+     "lieu": "OMA, Nice"
+    },
+    {
+     "nom": "MANSORY MUZIK - Tech-House / Techno",
+     "debut": "2026-12-27T04:00:00.000Z",
+     "lieu": "L'Antre, Nice"
+    },
+    {
+     "nom": "FORMAT BOILER 360° NYE 2027 - HANGAR AND HARD TECHNO",
+     "debut": "2026-12-31T21:00:00.000Z",
+     "lieu": "Les Nuits Insolentes, Nice"
+    },
+    {
+     "nom": "Nouvel An : Je Dis Techno + After",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Je Dis Techno, Nice"
+    }
+   ],
+   "soirees_publiees": 6,
    "activee_le": "2026-12-23"
   },
   {
@@ -5946,18 +5998,44 @@
     "nom": "Bilal Haddouche",
     "poste": "Développeur sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-24T12:34:48.939Z",
-   "soirees": 0,
-   "raison": "robots.txt injoignable (fetch failed)",
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 14,
+   "raison": "14 soirée(s) future(s) dans la zone",
    "pages": [
     "https://beehiveevents.app/fr/events",
     "https://beehiveevents.app/fr/evenements/pau",
     "https://beehiveevents.app/fr/evenements/nice"
    ],
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "No Sleep Mode - DJ Kenzo",
+     "debut": "2026-12-25T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    },
+    {
+     "nom": "Live Music",
+     "debut": "2026-12-26T22:59:00.000Z",
+     "lieu": "16 rue Benoit Bunico, Vieux Nice"
+    },
+    {
+     "nom": "The Serial Band",
+     "debut": "2026-12-26T22:59:00.000Z",
+     "lieu": "15 Rue Auguste Gal, Nice"
+    },
+    {
+     "nom": "X-mas party by Nightcore",
+     "debut": "2026-12-26T22:59:00.000Z",
+     "lieu": "22 bis Rue Benoît Bunico, Nice"
+    },
+    {
+     "nom": "Saturday Night Fever",
+     "debut": "2026-12-26T22:59:00.000Z",
+     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice"
+    }
+   ],
+   "soirees_publiees": 11,
    "activee_le": "2026-12-23"
   },
   {
@@ -5971,13 +6049,24 @@
     "nom": "Clara Delorme",
     "poste": "Chef de pôle ingénieurs sources"
    },
-   "vides": 1,
-   "teste_le": "2026-12-24T12:34:48.939Z",
-   "soirees": 0,
-   "raison": "robots.txt injoignable (fetch failed)",
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 2,
+   "raison": "2 soirée(s) future(s) dans la zone",
    "statut": "active",
-   "exemples": [],
-   "soirees_publiees": 0,
+   "exemples": [
+    {
+     "nom": "Christmas Party — concours du plus beau Père Noël",
+     "debut": "2026-12-26T17:00:00.000Z",
+     "lieu": "SPORT'N BEER – Bar & restaurant NICE, Nice"
+    },
+    {
+     "nom": "HONEY CLUB - New Year Party",
+     "debut": "2026-12-31T22:00:00.000Z",
+     "lieu": "Honey Club, Antibes"
+    }
+   ],
+   "soirees_publiees": 2,
    "activee_le": "2026-12-23"
   },
   {
@@ -5992,16 +6081,11 @@
     "poste": "Ingénieur données"
    },
    "vides": 0,
-   "teste_le": "2026-12-24T12:34:48.939Z",
-   "soirees": 5,
-   "raison": "5 soirée(s) future(s) dans la zone",
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 7,
+   "raison": "7 soirée(s) future(s) dans la zone",
    "statut": "active",
    "exemples": [
-    {
-     "nom": "Soirée Caliente Bachata & Zouk",
-     "debut": "2026-12-24T22:59:00.000Z",
-     "lieu": "Monkeys, Saint-Laurent-du-Var"
-    },
     {
      "nom": "Soirée Latino avec Fito & Latin Xperience",
      "debut": "2026-12-25T22:59:00.000Z",
@@ -6018,12 +6102,17 @@
      "lieu": "Rio's Banana Café, Golfe-Juan"
     },
     {
-     "nom": "Soirée 100% Salsa - guest Jacopo & Linda",
-     "debut": "2027-01-23T22:59:00.000Z",
-     "lieu": "Salsa Nice, Nice"
+     "nom": "Pré-Party Réveillon",
+     "debut": "2026-12-30T22:59:00.000Z",
+     "lieu": "SBK06 Latin Dance School, Antibes"
+    },
+    {
+     "nom": "Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fiesta Totale",
+     "debut": "2026-12-31T22:59:00.000Z",
+     "lieu": "Corsic'Havana, Villeneuve-Loubet"
     }
    ],
-   "soirees_publiees": 5,
+   "soirees_publiees": 7,
    "activee_le": "2026-12-23"
   },
   {
@@ -6296,6 +6385,51 @@
    "statut": "rejetee",
    "exemples": [],
    "soirees_publiees": 0
+  },
+  {
+   "url": "https://magnolia-cafe-restaurant-nice.fr/fr/booking",
+   "nom": "Magnolia - Restaurant Nice",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-25",
+   "trouvee_par": {
+    "id": "sarah-benali",
+    "nom": "Sarah Benali",
+    "poste": "Développeuse sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (2 page(s) lue(s))",
+   "pages": [
+    "https://magnolia-cafe-restaurant-nice.fr/fr/booking",
+    "https://magnolia-cafe-restaurant-nice.fr/fr/custom/evenements"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
+  },
+  {
+   "url": "https://www.portsainttropez.com/",
+   "nom": "Port De Saint-Tropez",
+   "type": "site-organisateur",
+   "trouvee_le": "2026-12-25",
+   "trouvee_par": {
+    "id": "kylian-bremond",
+    "nom": "Kylian Brémond",
+    "poste": "Développeur sources"
+   },
+   "vides": 0,
+   "teste_le": "2026-12-25T07:18:11.857Z",
+   "soirees": 0,
+   "raison": "aucune soirée future dans notre zone (3 page(s) lue(s))",
+   "pages": [
+    "https://www.portsainttropez.com/",
+    "https://www.portsainttropez.com/evenements/",
+    "https://www.portsainttropez.com/saint-tropez-lounge-club/evenements/"
+   ],
+   "statut": "rejetee",
+   "exemples": [],
+   "soirees_publiees": 0
   }
  ],
  "passages": [
@@ -6559,14 +6693,23 @@
    "rejetees": 2,
    "a_retester": 0,
    "soirees_en_plus": 14
+  },
+  {
+   "le": "2026-12-25T07:18:11.857Z",
+   "testes": 17,
+   "nouvelles": 2,
+   "activees": 0,
+   "rejetees": 2,
+   "a_retester": 6,
+   "soirees_en_plus": 46
   }
  ],
- "tour": 284,
+ "tour": 286,
  "_note": "Nouvelles sources de soirées trouvées et testées chaque jour par les ingénieurs de l’équipe (personnages simulés, pas de vraies personnes), sans IA et sans intervention du directeur (11/12/2026). Statuts : active (lue par la collecte), rejetee (robots.txt, refus ou aucune soirée dans la zone ; retestée après 30 jours), a_retester (panne, ou 3 passages de suite sans soirée). Écrit par src/nouvelles-sources.mjs.",
- "maj": "2026-12-24T12:34:48.939Z",
+ "maj": "2026-12-25T07:18:11.857Z",
  "resume": {
   "actives": 9,
-  "rejetees": 266,
+  "rejetees": 268,
   "a_retester": 9,
   "candidats_restants": 0,
   "ingenieurs": [
