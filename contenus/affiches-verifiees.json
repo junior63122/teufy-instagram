@@ -13370,7 +13370,7 @@
  "v2|328e35e0445c": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:21:20.242Z",
+  "le": "2026-12-25T02:34:12.057Z",
   "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
   "lu": {
    "titre": "",
@@ -14470,7 +14470,7 @@
  "v2|c55da4dd4a52": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-22T15:22:17.171Z",
+  "le": "2026-12-25T02:32:15.752Z",
   "nom": "Dj Set - Nico Pac",
   "lu": {
    "titre": "",
@@ -14483,7 +14483,7 @@
  "v2|e99f64234e07": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-22T15:22:19.014Z",
+  "le": "2026-12-25T02:32:33.047Z",
   "nom": "Kaaris · Live Showcase Exclusif",
   "lu": {
    "titre": "",
@@ -14684,7 +14684,7 @@
  "v2|c4333ac07196": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-22T18:20:59.035Z",
+  "le": "2026-12-25T02:33:32.360Z",
   "nom": "New Year's Eve Party au Blue Gin",
   "lu": {
    "titre": "",
@@ -14868,7 +14868,7 @@
  "v2|ca21aeadef3a": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:21:19.365Z",
+  "le": "2026-12-25T02:33:52.142Z",
   "nom": "New Year's Eve Party au Buddha-Bar Monte-Carlo",
   "lu": {
    "titre": "",
@@ -14974,7 +14974,7 @@
  "v2|42bc471c279c": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:22:18.822Z",
+  "le": "2026-12-25T02:34:31.963Z",
   "nom": "Réveillon et DJ set Place du Casino",
   "lu": {
    "titre": "",
@@ -15499,7 +15499,7 @@
  "v2|477e14761379": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:26:43.735Z",
+  "le": "2026-12-25T02:34:51.413Z",
   "nom": "Thursday Live Sessions : The Spitfires",
   "lu": {
    "titre": "",
@@ -15610,7 +15610,7 @@
  "v2|b6a2d19559ac": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:27:35.591Z",
+  "le": "2026-12-25T02:35:10.668Z",
   "nom": "Étienne Daho joue Pop Satori et Eden Symphonique",
   "lu": {
    "titre": "",
@@ -15728,7 +15728,7 @@
  "v2|d0e95912a3db": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-23T02:28:36.652Z",
+  "le": "2026-12-25T02:35:30.585Z",
   "nom": "AKEEM GARRISON – Live Reggae from Jamaica",
   "lu": {
    "titre": "",
@@ -16014,5 +16014,60 @@
  "og-le|https://www.facebook.com/events/1152337317720864/": "2026-12-24T12:18:55.932Z",
  "og|https://www.facebook.com/events/1216613057601222/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1216613057601222",
  "og|https://www.facebook.com/events/880025428506136/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=880025428506136",
- "og|https://www.facebook.com/events/1195418685441591/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1195418685441591"
+ "og|https://www.facebook.com/events/1195418685441591/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1195418685441591",
+ "v2|e834b37ee759": {
+  "ok": true,
+  "le": "2026-12-25T02:32:12.394Z",
+  "nom": "No Sleep Mode - DJ Kenzo",
+  "lu": {
+   "titre": "NO SLEEP MODE",
+   "dates": [],
+   "artistes": [
+    "DJ KENZO"
+   ],
+   "lieu": "Bulldog Pompei - 16 rue de l'Abbaye"
+  },
+  "commun": [
+   "sleep",
+   "mode",
+   "kenzo"
+  ]
+ },
+ "v2|105c59e20b01": {
+  "ok": true,
+  "le": "2026-12-25T02:32:52.480Z",
+  "nom": "Saturday Night Fever",
+  "lu": {
+   "titre": "SATURDAY NIGHT FEVER",
+   "dates": [],
+   "artistes": [
+    "DJ KENZO"
+   ],
+   "lieu": "BULLDOG POMPEI"
+  },
+  "commun": [
+   "saturday",
+   "fever"
+  ]
+ },
+ "v2|77afe829ec15": {
+  "ok": true,
+  "le": "2026-12-25T02:33:12.908Z",
+  "nom": "Concert : What elle's",
+  "lu": {
+   "titre": "CONCERT : WHAT ELLE'S",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [
+    "WHAT ELLE'S"
+   ],
+   "lieu": "MAIRIE DE MONACO"
+  },
+  "commun": [
+   "concert",
+   "what",
+   "elle"
+  ]
+ }
 }
