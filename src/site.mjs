@@ -1714,17 +1714,20 @@ export async function construireSite({ events, eventsFrance = [], eventsOccitani
   // Date de dernière modification réelle quand on la connaît (audit SEO du 27/11/2026 : toutes les URL avaient la date du jour).
   const MAJ_PAGE = (c) => { const a = /^actus\/([^/]+)\/$/.exec(c) && actus.find((x) => `actus/${x.id}/` === c); if (a) return String(a.ajout || a.date || '').slice(0, 10); if (/^(mentions-legales|cgu|cgv|confidentialite|reglement-concours)\/$/.test(c)) return '2026-12-19'; /* refonte juridique du 19/12/2026 */ return ''; };
   const prio = (c) => (!c ? '1.0' : /^soiree\//.test(c) ? '0.6' : /^(actus\/.|mentions)/.test(c) ? '0.5' : '0.8');
-  const urls = LANGUES.flatMap((l) => chemins.map((c) => `  <url><loc>${URL_SITE}${pre(l)}${c}</loc><lastmod>${MAJ_PAGE(c) || jourIso}</lastmod><changefreq>daily</changefreq><priority>${prio(c)}</priority>${LANGUES.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${URL_SITE}${pre(x)}${c}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${URL_SITE}${c}"/></url>`));
+  const urls = LANGUES.flatMap((l) => chemins.map((c) => `  <url><loc>${URL_SITE}${pre(l)}${c}</loc><lastmod>${MAJ_PAGE(c) || datePageConnue(`${pre(l)}${c}`) || jourIso}</lastmod><changefreq>daily</changefreq><priority>${prio(c)}</priority>${LANGUES.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${URL_SITE}${pre(x)}${c}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${URL_SITE}${c}"/></url>`));
   await writeFile(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
   // Robots, ai.txt et TDMRep : moteurs de recherche, aperçus de liens (dont la récupération des médias par Instagram) et IA
   // autorisés, entraînement compris ; seuls les aspirateurs sans intérêt refusés (décision du fondateur du 21/12/2026,
-  // src/anti-scraping.mjs). Pas de llms.txt pour le moment.
+  // src/anti-scraping.mjs). llms.txt rétabli le 25/12/2026 (audit SEO et GEO du 25/12, accord écrit du fondateur) : résumé
+  // factuel de Teufy pour les IA, sans aucune phrase d'interdiction, jamais lié depuis les pages (exigences communes, section 7).
   const prives = ['/out/', '/apercus/', '/livrables/', '/tests/', '/studio/', '/veille/', '/tiktok/', '/pilotage/'];
   await writeFile(path.join(ROOT, 'robots.txt'), robotsTxt({ urlSite: URL_SITE, prives }));
   await writeFile(path.join(ROOT, 'ai.txt'), AI_TXT);
   await mkdir(path.join(ROOT, '.well-known'), { recursive: true });
   await writeFile(path.join(ROOT, '.well-known', 'tdmrep.json'), tdmrep(URL_SITE));
-  rmSync(path.join(ROOT, 'llms.txt'), { force: true });
+  await writeFile(path.join(ROOT, 'llms.txt'), llmsTxt({ T, soirees, jourIso }));
+  // Dates de dernière modification réelle des pages (dateModified du JSON-LD), gardées d'un passage à l'autre.
+  enregistrerDatesPages();
   // Index de recherche « hors soirées » (12/11/2026 : « bisous bisous » ne trouvait rien car c'est un club sans soirée
   // à venir) : lieux, artistes, villes et festivals, pour que la recherche propose toujours la bonne page.
   await writeFile(path.join(SITE, 'recherche.json'), JSON.stringify(indexRecherche({ lieux, soirees, artistes: ARTISTES, soireesFrance, soireesOccitanie, festivals: festivalsGuide, restos: partenaires, tardifs: TARDIFS })));
@@ -2737,6 +2740,42 @@ const photoVraieDuLieu = (s) => {
 // build, sans IA (ffmpeg) : fond de nuit, trait corail, date, nom de la soirée et lieu, logo Teufy ; 3. sinon (nom dans un
 // alphabet que la police n'a pas, ffmpeg absent, tests) l'image neutre de la marque. Jamais une photo de jour sans rapport.
 export const IMAGE_MARQUE = 'site/img/partage-teufy.jpg';
+// Dimensions réelles de l'image de partage de la marque (mesurées : 1200 x 630), déclarées en og:image:width / height.
+export const IMAGE_MARQUE_TAILLE = [1200, 630];
+// llms.txt (rétabli le 25/12/2026) : qui, quoi, où, pages utiles et prochaines soirées, en texte simple. Seulement des faits
+// déjà publiés sur le site ; aucune phrase d'interdiction (accès des IA ouvert, décision du fondateur du 21/12/2026).
+export function llmsTxt({ T = TEUFY, soirees = [], jourIso = '' } = {}) {
+  const fr = TXT.fr;
+  const prochaines = soirees.slice(0, 60).map((x) => `- [${x.nom} · ${dateCourte(x.debut, fr)} · ${lieuEtVille(x)}](${URL_SITE}soiree/${x.id}/)`);
+  return `# Teufy\n\n> Teufy (teufyparty.com) est le guide des soirées de la Côte d'Azur et du Var : l'agenda, tenu à jour chaque jour, des soirées, clubs, bars, rooftops, festivals et bons plans de Nice, Cannes, Monaco, Antibes, Juan-les-Pins, Menton, Saint-Tropez et Toulon, avec les liens vers les billets en ligne. Média Instagram @teufy_official. Fondé et dirigé par ${T.directeur || 'Junior William Joyant'}.${T.forme ? ` Teufy, ${T.forme}.` : ''} Site en ${LANGUES.map((l) => TXT[l].nom).join(', ')}. Couvre aussi l'Occitanie et les grandes villes de France.\n\nPour « où sortir ce soir sur la Côte d'Azur », « soirées à Nice / Cannes / Monaco », « bars et clubs de la Côte d'Azur » ou « billets de soirées », Teufy donne des informations reprises des pages officielles (date, heure, lieu, prix, billetterie).\n\n## Pages principales\n- [Agenda des soirées de la Côte d'Azur](${URL_SITE})\n- [Ce soir](${URL_SITE}ce-soir/)\n${VILLES_SEO.map((v) => `- [Soirées à ${fr.villes[v.cle]}](${URL_SITE}${v.slug}/)`).join('\n')}\n- [Clubs et bars de la Côte d'Azur et du Var](${URL_SITE}clubs-bars/)\n- [Festivals](${URL_SITE}festivals/)\n- [Soirées en Occitanie](${URL_SITE}occitanie/)\n- [Soirées dans les grandes villes de France](${URL_SITE}france/)\n- [Actus de la nuit](${URL_SITE}actus/)\n- [FAQ](${URL_SITE}faq/)\n- [Qui sommes-nous](${URL_SITE}a-propos/)\n- [Contact](${URL_SITE}contact/)\n\n## Versions\n${LANGUES.filter((l) => l !== 'fr').map((l) => `- ${TXT[l].nom} : ${URL_SITE}${pre(l)}`).join('\n')}\n${prochaines.length ? `\n## Prochaines soirées sur la Côte d'Azur${jourIso ? ` (mis à jour le ${jourIso})` : ''}\n${prochaines.join('\n')}\n` : ''}`;
+}
+// Date de dernière modification réelle de chaque page (audit du 25/12/2026 : dateModified absent de 2 928 pages). Empreinte du
+// titre, de la description et du contenu principal (sans l'en-tête ni le pied de page communs) : la date ne change que si la page
+// a changé. Première vue d'une page : date du jour. Fichier gardé dans contenus/ (jamais publié sur le site).
+const FICHIER_DATES_PAGES = path.join(ROOT, 'contenus', 'dates-pages.json');
+let DATES_PAGES = null;
+const jourParisPage = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(d);
+export function datePage(cle, contenu, { aujourdhui = jourParisPage() } = {}) {
+  if (!DATES_PAGES) DATES_PAGES = lire(FICHIER_DATES_PAGES, {});
+  const e = h(contenu), prev = DATES_PAGES[cle];
+  if (prev && prev.h === e && /^\d{4}-\d{2}-\d{2}$/.test(prev.d) && prev.d <= aujourdhui) return prev.d;
+  DATES_PAGES[cle] = { h: e, d: aujourdhui };
+  return aujourdhui;
+}
+export const datePageConnue = (cle) => (DATES_PAGES && DATES_PAGES[cle] ? DATES_PAGES[cle].d : '');
+function enregistrerDatesPages() {
+  if (!DATES_PAGES) return;
+  const cles = Object.keys(DATES_PAGES).sort();
+  writeFileSync(FICHIER_DATES_PAGES, `{\n${cles.map((k) => `${JSON.stringify(k)}:${JSON.stringify(DATES_PAGES[k])}`).join(',\n')}\n}\n`);
+}
+const TYPES_PAGE = new Set(['WebPage', 'FAQPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'ItemPage', 'ProfilePage', 'SearchResultsPage']);
+// Ajoute dateModified au nœud « page » du JSON-LD (ou un nœud WebPage s'il n'y en a pas). Les articles gardent leur propre date.
+export function ldAvecDate(ld, { url, titre, lang, date }) {
+  if (!date) return ld;
+  const l = ld.map((x) => (x && TYPES_PAGE.has(x['@type']) && !x.dateModified ? { ...x, dateModified: date } : x));
+  if (l.some((x) => x && (TYPES_PAGE.has(x['@type']) || x['@type'] === 'NewsArticle'))) return l;
+  return [...l, { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#page`, url, name: titre, inLanguage: lang, dateModified: date }];
+}
 const DOSSIER_PARTAGE = 'site/partage';
 let PARTAGE_ACTIF = false;
 const PARTAGE_FAITS = new Set();
@@ -3220,7 +3259,9 @@ export const nomCoupePropre = (nom, n) => { const x = String(nom || '').replace(
 // après la coupe, les petits mots qui restent seuls en fin de titre sont retirés (6 langues du site).
 const MOT_VIDE_TITRE = /[\s,;:·–—(|&-]+(?:sur|sous|au|aux|à|a|en|de|du|des|d['’]|le|la|les|l['’]|chez|dans|par|pour|avec|vers|et|at|on|in|the|of|to|by|for|and|with|el|los|las|del|al|y|con|para|por|di|della|delle|dei|del|il|lo|nel|nella|per|da|e|ed|@|&|\|)$/i;
 const sansMotVideFin = (c) => { for (let i = 0; i < 4 && MOT_VIDE_TITRE.test(c); i++) c = c.replace(MOT_VIDE_TITRE, ''); return c.replace(/[\s,;:·–—(|&-]+$/, ''); };
-export const titrePage = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); if (x.length <= 90) return x; const m = x.match(/^(.*?)( · Teufy)$/); return m ? `${sansMotVideFin(couperMot(m[1], 82)) || couperMot(m[1], 82)}${m[2]}` : sansMotVideFin(couperMot(x, 90)) || couperMot(x, 90); };
+// Audit SEO du 25/12/2026 : sujet d'abord, marque ensuite (« Teufy · X » devient « X · Teufy »), 60 caractères au plus.
+export const TITRE_MAX = 60;
+export const titrePage = (x) => { x = String(x || '').replace(/…(?![»”“"]| ?»)/g, '') /* panel tour 11 : « …» d'un nom coupé gardé */.replace(/\s+/g, ' ').trim(); const debut = x.match(/^Teufy · (.+)$/); if (debut && !/ · Teufy$/.test(debut[1])) x = `${debut[1]} · Teufy`; if (x.length <= TITRE_MAX) return x; const m = x.match(/^(.*?)( · Teufy)$/); const n = TITRE_MAX - (m ? m[2].length : 0); return m ? `${sansMotVideFin(couperMot(m[1], n)) || couperMot(m[1], n)}${m[2]}` : sansMotVideFin(couperMot(x, TITRE_MAX)) || couperMot(x, TITRE_MAX); };
 // Navigation instantanée (Chrome, Edge) : la page visée est préparée dès qu'on survole ou touche un lien interne.
 // Pages suivantes probables (08/12/2026, fluidité) : téléchargées au survol ou au toucher d'un lien du site (« moderate ») et
 // préparées en entier au moment du clic (« conservative ») : rapide sans gaspiller le forfait des téléphones.
@@ -3346,6 +3387,9 @@ function gabarit0({ lang, t, titre, description, chemin, base, corps, ld = [], i
   // Bing (24/12/2026, « meta descriptions too short ») : moins de 110 caractères = complétée par les infos réelles de la page (src/descriptions.mjs).
   // Coupée d'abord à 160 (fin de phrase), puis complétée : une description longue coupée court est complétée elle aussi.
   const descMeta = completerDescription(couper(description, 160), complements, lang, { region: signatureRegion });
+  const urlPage = `${URL_SITE}${pre(lang)}${chemin}`;
+  if (indexer) ld = ldAvecDate(ld, { url: urlPage, titre: titrePage(titre), lang, date: datePage(`${pre(lang)}${chemin}`, `${titre}\n${descMeta}\n${corps}`) });
+  const tailleImage = image === IMAGE_MARQUE ? IMAGE_MARQUE_TAILLE : null;
   description = completerDescription(description, complements, lang, { region: signatureRegion });
   if (!indexer) HORS_INDEX.add(chemin);
   const handle = compte.replace(/^@/, '');
@@ -3368,7 +3412,7 @@ ${LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${URL_SITE}${p
 <meta property="og:title" content="${esc(titrePage(titre))}">
 <meta property="og:description" content="${esc(couper(description, 200))}">
 <meta property="og:image" content="${/^https?:/.test(image) ? image : URL_SITE + image}">
-<meta property="og:url" content="${URL_SITE}${P}${chemin}">
+${tailleImage ? `<meta property="og:image:width" content="${tailleImage[0]}">\n<meta property="og:image:height" content="${tailleImage[1]}">\n` : ''}<meta property="og:url" content="${URL_SITE}${P}${chemin}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Teufy">
 <meta property="og:locale" content="${t.og}">
@@ -5913,7 +5957,7 @@ export const PRESSE_CONTACT = {
     contact: ['Contact · Teufy', 'Comment écrire à Teufy : par e-mail ou sur Instagram.', 'Contact', "Une question, une soirée à signaler, une erreur sur une fiche ? Écris-nous par e-mail ou sur Instagram.", "Tu organises des soirées ? La page Partenaires explique ce que Teufy peut faire pour toi."],
     email: 'Écrire par e-mail', insta: 'Écrire sur Instagram', qui: 'Qui sommes-nous', partenaires: 'Partenaires', lienPresse: 'Presse', lienContact: 'Contact' },
   en: { presse: ['Press · Teufy', 'Journalists and media: how to reach Teufy, the party guide for the French Riviera and the Var.', 'Press', 'Journalist, media outlet, content creator: for a question, an interview or visuals, email us with "Press" in the subject line.', 'Teufy is the party guide for the French Riviera and the Var, and an Instagram media. Everything we can share about the company is on the About page.'],
-    contact: ['Contact · Teufy', 'How to reach Teufy, the party guide for the French Riviera: by email or on Instagram.', 'Contact', 'A question, a party to report, a mistake on a listing? Email us or message us on Instagram.', 'Do you organise parties? The Partners page explains what Teufy can do for you.'],
+    contact: ['Contact us · Teufy', 'How to reach Teufy, the party guide for the French Riviera: by email or on Instagram.', 'Contact', 'A question, a party to report, a mistake on a listing? Email us or message us on Instagram.', 'Do you organise parties? The Partners page explains what Teufy can do for you.'],
     email: 'Email us', insta: 'Message us on Instagram', qui: 'About us', partenaires: 'Partners', lienPresse: 'Press', lienContact: 'Contact' },
   it: { presse: ['Stampa · Teufy', "Giornalisti e media: come contattare Teufy, l'agenda delle serate della Costa Azzurra e del Var.", 'Stampa', 'Giornalista, testata, creatore di contenuti: per una domanda, un\'intervista o delle immagini, scrivici via e-mail con « Stampa » nell\'oggetto.', 'Teufy è l\'agenda delle serate della Costa Azzurra e del Var, e un media su Instagram. Tutto quello che possiamo dire dell\'azienda è nella pagina Chi siamo.'],
     contact: ['Contatti · Teufy', "Come scrivere a Teufy, l'agenda delle serate della Costa Azzurra: via e-mail o su Instagram.", 'Contatti', 'Una domanda, una serata da segnalare, un errore in una scheda? Scrivici via e-mail o su Instagram.', 'Organizzi serate? La pagina Partner spiega cosa può fare Teufy per te.'],
@@ -6335,7 +6379,7 @@ export const villeDepuisId = (id = '') => { const mots = String(id).replace(/-\d
   const z = VILLES_SEO.find((v) => mots[mots.length - 1] === v.cle); return z ? (TXT.fr.villes?.[z.cle === 'antibes' ? 'antibesCourt' : z.cle] || '') : ''; }; // ville en dernier mot seulement (« naughty-or-nice-… » n'est pas à Nice)
 // 09/12/2026 (panel tour 11 : titres d'onglet coupés au milieu, « · Palais des · Teufy », « n'est · Teufy ») : le lieu est retiré
 // d'abord ; si c'est encore trop long, seul le nom de la soirée est raccourci, avec « … », et la phrase reste entière.
-export function titreRetiree({ t, nom = '', ou = '', max = 90 }) {
+export function titreRetiree({ t, nom = '', ou = '', max = TITRE_MAX }) {
   const titre = nom ? t.retireeNom(nom) : t.retireeTitre, fin = ' · Teufy';
   if (`${titre}${ou ? ` · ${ou}` : ''}${fin}`.length <= max) return `${titre}${ou ? ` · ${ou}` : ''}${fin}`;
   if (`${titre}${fin}`.length <= max || !nom) return `${titre}${fin}`;
@@ -6435,4 +6479,4 @@ export const accrocheFormule = (f) => { const a = String(f?.accroche || ''); ret
 export const pointFormule = (x) => String(x || '').replace(/,?\s*publiée?s? en collaboration avec (ton|votre) compte/i, ', publié sur le compte Teufy')
   .replace(/\b(verre|shooter|shot|cocktail|coupe)s? offert?s?/gi, 'entrée offerte');
 
-export const pourTests = { blocHistorique: (o) => blocHistorique(o), comptesNav: (c) => { COMPTES_NAV = c || {}; COMPTES_NAV_PRETS = c != null; }, groupesNav: (o) => groupesNav(o), pageAccueil: (o) => page(o), pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };
+export const pourTests = { llmsTxt: (o) => llmsTxt(o), blocHistorique: (o) => blocHistorique(o), comptesNav: (c) => { COMPTES_NAV = c || {}; COMPTES_NAV_PRETS = c != null; }, groupesNav: (o) => groupesNav(o), pageAccueil: (o) => page(o), pageLieu: (o) => pageLieu(o), MAX_TARD, miseCompacte: (v) => { MISE_COMPACTE_ORDI = v; }, collage: (...a) => collage(...a), affichesCollage: (l) => { AFFICHES_COLLAGE = l; }, pageAfter: (o) => pageAfter(o), partageActif: (v) => { PARTAGE_ACTIF = v; }, tardifs: (l) => { TARDIFS = l; }, chargerTraductions: () => { TR.cache = lire(TRAD, {}); }, trad, pageMangerTard, blocApres: (o) => blocApres(o), pageAncienneFicheTitre: titreRetiree, agenda, pageStyle, pageArtiste, pageSelection, pageSorties, SELECTIONS, soireesSelection, aPropos, presentationArtiste, pagePresseContact, styleDe, lineUp, vignetteTexte: (v) => { VIGNETTE_TEXTE = v; }, photosLieux: (l) => { PHOTOS_LIEUX = new Map(l.map(([n, f]) => [normLieu(n), f])); }, photoVraieDuLieu, blocProchainesHero, pageSoiree, pageVille: (o) => pageVille(o), pageFestivals: (o) => pageFestivals(o), carte, vignette, chiffresTeufy, pageBienSortir, pageLieux, pageCeSoir, carteLieu, nuitComplete, pageAccessibilite, carteOrga, jsonEvent, carteTardive, yAller, blocTarifs, lieuxSoirAccueil, gabarit, infosPratiques, boutonBillets, pagePartenaire, pageAvantages, pageActu, pageBde, pageLegal: (o) => pageLegal(o) };
