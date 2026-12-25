@@ -1,5 +1,5 @@
 {
- "le": "2026-12-25T19:18:12.452Z",
+ "le": "2026-12-25T20:16:27.348Z",
  "jours": [
   {
    "date": "2026-12-25",
@@ -238,9 +238,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "incontournables-techno",
-     "type": "incontournables",
-     "variante": "techno",
+     "id": "libre",
+     "type": "libre",
+     "variante": null,
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
@@ -312,9 +312,9 @@
    "pause": null,
    "publications": [
     {
-     "id": "libre",
-     "type": "libre",
-     "variante": null,
+     "id": "incontournables-techno",
+     "type": "incontournables",
+     "variante": "techno",
      "heure": "17 h 07",
      "suite": false,
      "fait": false,
