@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:christmas-party-concours-du-plus-beau-pere-noel-2026-12-26@teufy
+DTSTAMP:20261225T002600Z
+DTSTART:20261226T170000Z
+DTEND:20261226T220000Z
+SUMMARY:Christmas Party — concours du plus beau Père Noël
+LOCATION:SPORT'N BEER – Bar & restaurant NICE
+DESCRIPTION:معلومات : https://lupop.fr/sortir/nice/evenement/christm
+ as-party-concours-du-plus-beau-pere-noel-\nVia Teufy @teufy_official
+URL:https://lupop.fr/sortir/nice/evenement/christmas-party-concours-du-plus
+ -beau-pere-noel-
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : Christmas Party — concours du plus beau Père Noë
+ l
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : Christmas Party — concours du plus beau
+  Père Noël
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-live-et-dj-2026-12-31@teufy
+DTSTAMP:20261225T002600Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Live & DJ
+LOCATION:16 rue Benoit Bunico\, 16 rue Benoit Bunico\, Vieux Nice
+DESCRIPTION:Info : https://beehiveevents.app/fr/evenements/nice\nVia Teufy 
+ @teufy_official
+URL:https://beehiveevents.app/fr/evenements/nice
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Réveillon Live & DJ
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Réveillon Live & DJ
+END:VALARM
+END:VEVENT
+END:VCALENDAR

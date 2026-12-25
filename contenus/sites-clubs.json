@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T12:17:45.641Z",
+ "maj": "2026-12-25T00:21:27.700Z",
  "evenements": [
   {
    "source": "site-club",
@@ -65,14 +65,14 @@
    "lieu": "Gustave",
    "erreur": "HTTP 403"
   },
+  "https://nikkibeach.com/monte-carlo/": {
+   "lieu": "Nikki Beach Monte-Carlo",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.clublemagot.fr/club-le-magot-boite-de-nuit-w1.html": {
    "lieu": "Club Le Magot (BOKA Club)",
    "erreur": "fetch failed"
-  },
-  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
-   "lieu": "Doppio Malto",
-   "pages": 1,
-   "soirees": 0
   },
   "https://www.petitfute.com/v53800-juan-les-pins-06160/c1169-s-amuser-sortir/c1045-club-discotheque/c214-club-discotheque": {
    "lieu": "Club Discothèque",
@@ -81,6 +81,11 @@
   "https://www.highclub.fr": {
    "lieu": "High Club",
    "erreur": "HTTP 403"
+  },
+  "https://www.mapquest.com/fr/doppio-malto-nice-cap3000-792140126": {
+   "lieu": "Doppio Malto",
+   "pages": 1,
+   "soirees": 0
   },
   "https://www.lescavesduroy.com": {
    "lieu": "Les Caves du Roy",
@@ -94,10 +99,11 @@
   },
   "https://www.club55.fr": {
    "lieu": "Club 55",
-   "erreur": "HTTP 503"
+   "pages": 1,
+   "soirees": 0
   },
-  "https://nikkibeach.com/monte-carlo/": {
-   "lieu": "Nikki Beach Monte-Carlo",
+  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
+   "lieu": "La Vague",
    "pages": 1,
    "soirees": 0
   },
@@ -106,23 +112,20 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://movida.today": {
-   "lieu": "Movida",
-   "erreur": "fetch failed"
+  "https://www.boccamar.com": {
+   "lieu": "Bocca Mar",
+   "pages": 2,
+   "soirees": 0
   },
   "https://www.waynesbar-restaurant.com": {
    "lieu": "Wayne’s Bar",
    "pages": 1,
    "soirees": 0
   },
-  "https://www.boccamar.com": {
-   "lieu": "Bocca Mar",
-   "pages": 2,
+  "https://movida.today": {
+   "lieu": "Movida",
+   "pages": 1,
    "soirees": 0
-  },
-  "https://quai-ouest-pub.fr": {
-   "lieu": "Quai Ouest Pub",
-   "erreur": "fetch failed"
   },
   "https://port-saint-laurent.com": {
    "lieu": "Monkeys Bar",
@@ -153,6 +156,11 @@
    "pages": 2,
    "soirees": 0
   },
+  "https://www.lecigalon.com": {
+   "lieu": "Le Cigalon Plage",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://baolicannes.com": {
    "lieu": "Bâoli",
    "pages": 5,
@@ -165,30 +173,25 @@
   },
   "http://www.pampam.fr": {
    "lieu": "Le Pam Pam",
-   "pages": 1,
-   "soirees": 0
+   "erreur": "HTTP 403"
   },
   "https://juanbynight.com": {
    "lieu": "Zapata Mexican Bar",
    "pages": 1,
    "soirees": 0
   },
-  "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/": {
-   "lieu": "O’Sullivans Mandelieu (By The Beach)",
-   "pages": 5,
+  "https://quai-ouest-pub.fr": {
+   "lieu": "Quai Ouest Pub",
+   "pages": 1,
    "soirees": 0
   },
-  "https://villadjunah.com": {
-   "lieu": "Villa Djunah (Gardens & Beach)",
+  "https://www.lapailloteblanche.fr": {
+   "lieu": "La Paillote Blanche",
    "pages": 1,
    "soirees": 0
   },
   "https://butterflymandelieu.fr": {
    "lieu": "Butterfly Mandelieu",
-   "erreur": "fetch failed"
-  },
-  "https://www.lapailloteblanche.fr": {
-   "lieu": "La Paillote Blanche",
    "pages": 1,
    "soirees": 0
   },
@@ -197,20 +200,27 @@
    "pages": 1,
    "soirees": 0
   },
+  "https://villadjunah.com": {
+   "lieu": "Villa Djunah (Gardens & Beach)",
+   "pages": 1,
+   "soirees": 0
+  },
   "https://www.larascassemontecarlo.com/": {
    "lieu": "La Rascasse",
    "erreur": "fetch failed"
   },
-  "https://www.hoteldeparis.com/bar-americain": {
-   "lieu": "Bar Américain (Hôtel de Paris)",
-   "erreur": "fetch failed"
-  },
-  "https://www.epaillote.com/plages-privees/france/83-var/six-fours-les-plages/la-vague": {
-   "lieu": "La Vague",
-   "erreur": "fetch failed"
+  "https://www.osullivans-pubs.com/irish-pub/mandelieu-by-the-beach/": {
+   "lieu": "O’Sullivans Mandelieu (By The Beach)",
+   "pages": 5,
+   "soirees": 0
   },
   "https://lanotebleue.mc": {
    "lieu": "La Note Bleue",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://zeits-bar.com": {
+   "lieu": "Zeits Bar",
    "pages": 1,
    "soirees": 0
   },
@@ -219,23 +229,9 @@
    "pages": 3,
    "soirees": 0
   },
-  "https://www.lecigalon.com": {
-   "lieu": "Le Cigalon Plage",
-   "erreur": "fetch failed"
-  },
   "https://www.rhumerieferdinand.com": {
    "lieu": "Rhumerie Ferdinand",
    "pages": 2,
-   "soirees": 0
-  },
-  "https://zeits-bar.com": {
-   "lieu": "Zeits Bar",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.hotel-med-menton.com": {
-   "lieu": "Le Roof Top du Méditerranée",
-   "pages": 1,
    "soirees": 0
   },
   "https://brasseriedemonaco.com": {
@@ -243,13 +239,27 @@
    "pages": 3,
    "soirees": 0
   },
-  "https://alfredhotels.com/basta-pinsa/": {
-   "lieu": "Rooftop Basta Pinsa (Alfred Hotels)",
+  "https://www.hoteldeparis.com/bar-americain": {
+   "lieu": "Bar Américain (Hôtel de Paris)",
+   "erreur": "fetch failed"
+  },
+  "https://www.hotel-med-menton.com": {
+   "lieu": "Le Roof Top du Méditerranée",
    "pages": 1,
    "soirees": 0
   },
   "https://www.rivesdorhotel.com/": {
    "lieu": "Rooftop Le Georges (Hôtel Rives d'Or)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://alfredhotels.com/basta-pinsa/": {
+   "lieu": "Rooftop Basta Pinsa (Alfred Hotels)",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://www.grandhoteldauphine.com/": {
+   "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
    "pages": 1,
    "soirees": 0
   },
@@ -263,17 +273,8 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://kissclub.fr": {
-   "lieu": "Kiss Club",
-   "erreur": "fetch failed"
-  },
   "https://www.sams-klub.com/": {
    "lieu": "Sam's Klub",
-   "pages": 1,
-   "soirees": 0
-  },
-  "https://www.grandhoteldauphine.com/": {
-   "lieu": "Le Rooftop du Grand Hôtel Dauphiné",
    "pages": 1,
    "soirees": 0
   },
@@ -282,19 +283,23 @@
    "pages": 1,
    "soirees": 0
   },
-  "https://www.ingeprim.com/le-rooftop-hyeres/": {
-   "lieu": "Le Rooftop",
-   "pages": 1,
-   "soirees": 0
-  },
   "https://lemaraisplage.com/": {
    "lieu": "Le Marais Plage",
    "pages": 1,
    "soirees": 0
   },
+  "https://www.ingeprim.com/le-rooftop-hyeres/": {
+   "lieu": "Le Rooftop",
+   "pages": 1,
+   "soirees": 0
+  },
+  "https://kissclub.fr": {
+   "lieu": "Kiss Club",
+   "erreur": "fetch failed"
+  },
   "https://www.lepetitbainhyeres.fr/": {
    "lieu": "Le Petit Bain",
-   "pages": 1,
+   "pages": 2,
    "soirees": 0
   },
   "https://lesincompris.com": {

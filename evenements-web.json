@@ -1,9 +1,9 @@
 {
-  "maj": "2026-12-23T10:17:27.593Z",
-  "du": "2026-12-23",
-  "au": "2027-02-06",
+  "maj": "2026-12-25T00:12:12.429Z",
+  "du": "2026-12-25",
+  "au": "2027-02-08",
   "nb_bruts": 0,
-  "recherches_abouties": "1/12",
+  "recherches_abouties": "2/24",
   "evenements": [
     {
       "source": "web",
@@ -5031,50 +5031,6 @@
     },
     {
       "source": "web",
-      "source_site": "Cannes Agenda",
-      "name": "Gare Croisette — Pop up culturel et festif",
-      "start": "2026-12-24T17:00:00.000Z",
-      "venue": "Gare Maritime de Cannes",
-      "city": "Cannes",
-      "address": "",
-      "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html",
-      "image": "https://www.cannes.com/_richText-file/ametys-internal%253Asites/www/ametys-internal%253Acontents/l-ecole-elementaire-saint-exupery-renovee-et-embellie-actualite-2-2-3-3-3-3-3-2-2/_attribute/content/_data/gare-croisette-affiche_Max729x486_729x485.jpg",
-      "price": 0,
-      "tags": [
-        "house",
-        "electro",
-        "tech house",
-        "reggaeton",
-        "afro",
-        "amapiano",
-        "hip-hop"
-      ],
-      "description": "L'équipe des Plages Électroniques et Le Hive investissent la Gare Maritime pour un tiers-lieu festif éphémère de 800 m2. Au programme chaque semaine : afterworks et DJ sets le jeudi, stand-up puis clubbing reggaeton et perreo le vendredi, shows de danse urbaine et sets house le samedi. Rendez-vous face au Vieux-Port pour clubber sous une scénographie XXL. L'accès aux soirées régulières est totalement gratuit.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.85,
-      "buzz_raison": "Projet d'hiver officiel des fondateurs des Plages Électroniques en accès libre sur le port de Cannes.",
-      "accroche": "Le pop-up clubbing des Plages Électroniques s'installe sur le Vieux-Port de Cannes.",
-      "instagram": [
-        "plageselectro",
-        "lehivecannes",
-        "garecroisette"
-      ],
-      "styles_web": true,
-      "offres": [
-        {
-          "plateforme": "cannes.com",
-          "url": "https://www.cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html",
-          "prix": 0
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "url_verifiee": "https://www.cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html",
-      "lien_verifie": "https://www.cannes.com/fr/agenda/annee-2026/decembre/gare-croisette.html"
-    },
-    {
-      "source": "web",
       "source_site": "instagram.com",
       "via_veille": true,
       "name": "Réveillon Place de l'Équerre",
@@ -9428,7 +9384,9 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhUgxU3AL_j/",
+      "lien_verifie": "https://www.instagram.com/p/DhUgxU3AL_j/"
     },
     {
       "source": "web",
@@ -9452,7 +9410,9 @@
       "instagram": [
         "palaisnikaia"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhR8BsvDxCr/",
+      "lien_verifie": "https://www.instagram.com/p/DhR8BsvDxCr/"
     },
     {
       "source": "web",
@@ -9477,7 +9437,9 @@
       "instagram": [
         "jetlagang"
       ],
-      "styles_web": true
+      "styles_web": true,
+      "url_verifiee": "https://www.instagram.com/p/DhTHR3RiFDU/",
+      "lien_verifie": "https://www.instagram.com/p/DhTHR3RiFDU/"
     },
     {
       "source": "web",
@@ -9498,7 +9460,9 @@
       "accroche": "After matinal du 26 déc, 05h‑09h, Vieux‑Nice.",
       "instagram": [
         "lantretechno"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/reel/DhVMaCiRmS5/",
+      "lien_verifie": "https://www.instagram.com/reel/DhVMaCiRmS5/"
     },
     {
       "source": "web",
@@ -9519,9 +9483,9 @@
       "accroche": "Groovz vous ouvre ses portes le 25 déc de 17h à 2h30 pour une nuit de fête.",
       "instagram": [
         "groovzcannes"
-      ]
+      ],
+      "url_verifiee": "https://www.instagram.com/p/DhVeucNgJlX/",
+      "lien_verifie": "https://www.instagram.com/p/DhVeucNgJlX/"
     }
-  ],
-  "maj_instagram": "2026-12-24T15:10:11.574Z",
-  "echec_web": "2026-12-24T10:19:01.419Z"
+  ]
 }

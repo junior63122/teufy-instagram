@@ -14112,5 +14112,44 @@
   ],
   "velo": null,
   "taxi": null
+ },
+ "43.59939,7.08488": {
+  "le": "2026-12-25T00:24:58.525Z",
+  "parkings": [
+   {
+    "nom": "Croix Rouge",
+    "type": "surface",
+    "payant": false,
+    "m": 412
+   },
+   {
+    "nom": "Parking des Combes",
+    "type": "surface",
+    "payant": true,
+    "m": 496
+   },
+   {
+    "nom": "Martyrs de la résistance",
+    "type": "surface",
+    "payant": false,
+    "m": 723
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Olympie",
+    "type": "bus",
+    "m": 87,
+    "lignes": ""
+   },
+   {
+    "nom": "Foyer P. Merli",
+    "type": "bus",
+    "m": 159,
+    "lignes": ""
+   }
+  ],
+  "velo": null,
+  "taxi": null
  }
 }

@@ -8,25 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:soiree-caliente-bachata-et-zouk-2026-12-24@teufy
-DTSTAMP:20261224T211915Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Soirée Caliente Bachata & Zouk
-LOCATION:Monkeys\, Saint-Laurent-du-Var
-DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/soiree-calient
- e-bachata-et-zouk-2026-12-24/\nVia Teufy @teufy_official
-URL:https://teufyparty.com/soiree/soiree-caliente-bachata-et-zouk-2026-12-2
- 4/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT3H
-DESCRIPTION:Ce soir : Soirée Caliente Bachata & Zouk
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:soiree-latino-avec-fito-et-latin-xperience-2026-12-25@teufy
-DTSTAMP:20261224T211915Z
+DTSTAMP:20261225T002601Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Soirée Latino avec Fito & Latin Xperience
@@ -43,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cours-et-soiree-latino-avec-benjamin-2026-12-30@teufy
-DTSTAMP:20261224T211915Z
+DTSTAMP:20261225T002601Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Cours et Soirée Latino avec Benjamin
@@ -59,8 +42,29 @@ DESCRIPTION:Ce soir : Cours et Soirée Latino avec Benjamin
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:soiree-latino-avec-fito-et-latin-xperience-reveillon-2027-fi-2026-12-31
+ @teufy
+DTSTAMP:20261225T002601Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fie
+ sta Totale
+LOCATION:Corsic'Havana\, Villeneuve-Loubet
+DESCRIPTION:Fiche et billets : https://teufyparty.com/soiree/soiree-latino-
+ avec-fito-et-latin-xperience-reveillon-2027-fi-2026-12-31/\nVia Teufy @teu
+ fy_official
+URL:https://teufyparty.com/soiree/soiree-latino-avec-fito-et-latin-xperienc
+ e-reveillon-2027-fi-2026-12-31/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Ce soir : Soirée Latino avec Fito & Latin Xperience - Réveill
+ on 2027 · Fiesta Totale
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:le-crime-tickets-high-club-2027-01-02@teufy
-DTSTAMP:20261224T211915Z
+DTSTAMP:20261225T002601Z
 DTSTART:20270102T230000Z
 DTEND:20270103T040000Z
 SUMMARY:LE CRIME TICKETS HIGH CLUB
@@ -77,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soiree-100-salsa-guest-jacopo-et-linda-2027-01-23@teufy
-DTSTAMP:20261224T211915Z
+DTSTAMP:20261225T002601Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Soirée 100% Salsa - guest Jacopo & Linda

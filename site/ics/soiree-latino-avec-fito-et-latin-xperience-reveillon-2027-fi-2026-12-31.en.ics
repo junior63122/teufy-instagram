@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:soiree-latino-avec-fito-et-latin-xperience-reveillon-2027-fi-2026-12-31
+ @teufy
+DTSTAMP:20261225T002600Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Soirée Latino avec Fito & Latin Xperience - Réveillon 2027 · Fie
+ sta Totale
+LOCATION:Corsic'Havana\, avenue de l'Église Saint-Christophe Villeneuve-Lo
+ ubet
+DESCRIPTION:Info : https://www.facebook.com/events/880025428506136/\nVia Te
+ ufy @teufy_official
+URL:https://www.facebook.com/events/880025428506136/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow : Soirée Latino avec Fito & Latin Xperience - Réveil
+ lon 2027 · Fiesta Totale
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:In 2 hours : Soirée Latino avec Fito & Latin Xperience - Réve
+ illon 2027 · Fiesta Totale
+END:VALARM
+END:VEVENT
+END:VCALENDAR

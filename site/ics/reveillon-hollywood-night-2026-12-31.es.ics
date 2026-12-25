@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reveillon-hollywood-night-2026-12-31@teufy
+DTSTAMP:20261225T002600Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Hollywood Night
+LOCATION:SBK06 Latin Dance School\, 111 voie Marie Fischer Antibes
+DESCRIPTION:Info : https://www.facebook.com/events/1195418685441591/\nVia T
+ eufy @teufy_official
+URL:https://www.facebook.com/events/1195418685441591/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mañana : Réveillon Hollywood Night
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:En 2 horas : Réveillon Hollywood Night
+END:VALARM
+END:VEVENT
+END:VCALENDAR
