@@ -2,18 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-25",
-   "le": "2026-11-25T22:07:49.227Z",
-   "ok": [
-    "bonplan-petits-prix : en ligne et conforme (https://www.instagram.com/p/DgLJDDiE-P9/)",
-    "story soirees : 3 image(s) en ligne",
-    "story offre : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story astuce : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-26",
    "le": "2026-11-26T22:07:56.347Z",
    "ok": [
@@ -550,6 +538,17 @@
     "story repost : 1 image(s) en ligne",
     "story question : 1 image(s) en ligne",
     "story coeur : 1 image(s) en ligne"
+   ],
+   "problemes": []
+  },
+  {
+   "jour": "2026-12-25",
+   "le": "2026-12-25T02:40:04.939Z",
+   "passages": [
+    "02:40"
+   ],
+   "ok": [
+    "incontournables-commercial : pas encore publié (repris au prochain passage)"
    ],
    "problemes": []
   }
