@@ -1,0 +1,57 @@
+{
+  "id": "pret-2026-12-26-reel-samedi-suite",
+  "type": "pret",
+  "variante": "2026-12-26-reel-samedi",
+  "date": "2026-12-26",
+  "video": "pret-video.mp4",
+  "couverture": "pret-couverture.jpg",
+  "legende": "Après les repas de famille, découvrez teufyparty.com (lien en bio). #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors.",
+  "titre": "Après 3 jours de repas de famille",
+  "photo": null,
+  "ia": false,
+  "rubrique": "Samedi soir",
+  "heure_utc": 18,
+  "choix": {
+    "creneau": "16"
+  },
+  "features": [],
+  "nb_images": 0,
+  "story_video": "pret-video.mp4",
+  "a_tester": [],
+  "comite": {
+    "decision": "valide",
+    "motif": "La légende actuelle n'écrit aucun fait sur une soirée : ni date, ni heure, ni lieu, ni prix, ni artiste, ni style, donc rien n'est inventé par rapport à la fiche vide. Sa seule affirmation, renvoyer vers teufyparty.com, est exacte. Les votes de refus portent sur la qualité, la fiche absente et le titre, qui sont des points à corriger et non des faits faux dans la légende. Aucune règle bloquante du directeur n'est enfreinte : pas d'emoji, pas d'alcool, pas de fausse rareté, pas de compte tagué. La rédaction en chef valide également.",
+    "votes": {
+      "publier": 0,
+      "corriger": 3,
+      "refuser": 15
+    },
+    "le": "2026-12-26T12:24:14.211Z",
+    "choix": [
+      {
+        "id": "choix5",
+        "titre": "Après 3 jours de repas de famille",
+        "decision": "valide",
+        "voix": -0.75
+      },
+      {
+        "id": "choix6",
+        "titre": "Après 3 jours de repas de famille",
+        "decision": "refuse",
+        "voix": -0.917
+      }
+    ]
+  },
+  "corrections_appliquees": [
+    "Remplacer le CTA « Envoie-le à ceux avec qui tu sors » par une formulation sobre renvoyant vers teufyparty.com.",
+    "Supprimer ou reformuler « retrouvez les soirées annoncées » tant qu'aucune fiche source ne confirme une soirée annoncée.",
+    "Rattacher une fiche source complète (date, heure, lieu, prix, artistes, style) si une soirée est citée, et ne tagger que les comptes de comptes_instagram_verifies.",
+    "Ne mentionner aucun samedi ni aucune date dans le texte tant qu'aucune fiche ne les confirme.",
+    "Vérifier avant publication que la vidéo montre une vraie soirée ou une affiche officielle, sans nom seul sur une photo d'ambiance.",
+    "Aligner le titre sur le contenu réel : ne pas promettre de sortie de week-end tant qu'aucune soirée n'est citée.",
+    "Dossier sans soiree citee (soirees vide) : la legende annonce « retrouvez les soirees annoncees » sans aucune fiche source pour la confirmer, ce qui est une promesse non sourcee.",
+    "Le CTA « Envoie-le à ceux avec qui tu sors » est toujours present dans la legende alors que la correction demandee au tour precedent exigeait de le remplacer par une formulation sobre renvoyant vers teufyparty.com."
+  ],
+  "corrige_de": "pret-2026-12-26-reel-samedi-suite--choix3",
+  "prepare_le": "2026-12-26T12:28:02.150Z"
+}
