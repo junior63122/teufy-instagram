@@ -562,18 +562,18 @@
   },
   {
    "jour": "2026-12-26",
-   "le": "2026-12-26T11:12:48.281Z",
+   "le": "2026-12-26T12:28:21.568Z",
    "passages": [
     "02:30",
     "09:12",
     "10:12",
-    "11:12"
+    "11:12",
+    "12:28"
    ],
    "ok": [
     "pret-2026-12-26-reel-samedi-suite : pas encore publié (repris au prochain passage)"
    ],
-   "problemes": [],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   "problemes": []
   }
  ]
 }
