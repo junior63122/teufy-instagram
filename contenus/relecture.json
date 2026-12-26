@@ -749,7 +749,6 @@
    "relecteur": "Yanis Boudjema (Relecteur)",
    "relecteur_id": "yanis-boudjema",
    "manquants": [
-    "affiche",
     "billetterie"
    ],
    "statut": "source_illisible",
@@ -3444,8 +3443,7 @@
    "relecteur": "Mélissa Ferrand (Relectrice)",
    "relecteur_id": "melissa-ferrand",
    "manquants": [
-    "prix",
-    "affiche"
+    "prix"
    ],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
@@ -3507,9 +3505,9 @@
    "jour": "2026-12-31",
    "url": "https://www.sainttropeztourisme.com/fr/fiche/feu-d-artifice-du-31-decembre-7137640",
    "lieu": "Port de Saint-Tropez, Saint-Tropez",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
    "manquants": [],
    "statut": "confirmee",
    "verdicts": {
@@ -3526,9 +3524,9 @@
    "jour": "2026-12-31",
    "url": "https://www.instagram.com/reel/DhQhWu1PpBU/",
    "lieu": "La Diva, Nice",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "prix",
     "affiche",
@@ -3550,9 +3548,9 @@
    "jour": "2026-12-31",
    "url": "https://xceed.me/fr/monaco/event/new-years-eve-2026-4/253955",
    "lieu": "Twiga, Monaco",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Yanis Boudjema (Relecteur)",
-   "relecteur_id": "yanis-boudjema",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
    "manquants": [],
    "statut": "confirmee",
    "verdicts": {
@@ -3570,9 +3568,9 @@
    "jour": "2027-01-04",
    "url": "https://www.instagram.com/p/DhNHa9UlHQS/",
    "lieu": "Palais Nikaïa, Nice",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
-   "relecteur_id": "ines-carpentier",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
    "manquants": [
     "prix",
     "billetterie"
@@ -3593,9 +3591,9 @@
    "jour": "2027-01-05",
    "url": "https://www.instagram.com/reel/DhQfexhxh8C/",
    "lieu": "FOAM, Nice",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Théo Vasseur (Relecteur)",
-   "relecteur_id": "theo-vasseur",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Mélissa Ferrand (Relectrice)",
+   "relecteur_id": "melissa-ferrand",
    "manquants": [
     "prix",
     "affiche",
@@ -3617,9 +3615,9 @@
    "jour": "2027-01-05",
    "url": "https://www.instagram.com/reel/DgfgoGgt55i/",
    "lieu": "FOAM, Nice",
-   "relu_le": "2026-12-23T07:19:21.478Z",
-   "relecteur": "Mélissa Ferrand (Relectrice)",
-   "relecteur_id": "melissa-ferrand",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Yanis Boudjema (Relecteur)",
+   "relecteur_id": "yanis-boudjema",
    "manquants": [
     "prix",
     "affiche",
@@ -4572,6 +4570,46 @@
    "manquants": [
     "affiche"
    ],
+   "statut": "source_illisible",
+   "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-sonore-x-playa-chica-new-year-eve-3112#2026-12-31": {
+   "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
+   "jour": "2026-12-31",
+   "url": "https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-sonore-x-playa-chica-new-year-eve-3112",
+   "lieu": "Aztek Ofc, Mandelieu-la-Napoule",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Inès Carpentier (Relectrice (cheffe de la relecture))",
+   "relecteur_id": "ines-carpentier",
+   "manquants": [],
+   "statut": "source_illisible",
+   "raison": "robots.txt interdit cette page à notre robot",
+   "verdicts": {
+    "date": "source_illisible",
+    "heure": "source_illisible",
+    "lieu": "source_illisible",
+    "prix": "source_illisible",
+    "styles": "source_illisible",
+    "artistes": "source_illisible"
+   }
+  },
+  "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre#2026-12-31": {
+   "nom": "NYE Party – AZTEK & CLUB SONORE",
+   "jour": "2026-12-31",
+   "url": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
+   "lieu": "Playa Chica, Mandelieu-la-Napoule",
+   "relu_le": "2026-12-26T11:47:48.655Z",
+   "relecteur": "Théo Vasseur (Relecteur)",
+   "relecteur_id": "theo-vasseur",
+   "manquants": [],
    "statut": "source_illisible",
    "raison": "robots.txt inaccessible (HTTP 403) : lecture refusée par prudence",
    "verdicts": {
@@ -5876,14 +5914,14 @@
    }
   }
  },
- "tour": 896,
+ "tour": 904,
  "_note": "Relecture de chaque soirée à venir (14 jours) et de chaque actu contre sa source, par les relecteurs de l’équipe (personnages simulés, pas de vraies personnes), au plus une fois tous les 3 jours. Verdicts : confirme, contredit, absent_de_la_source, source_illisible (jamais comptée comme confirmée). Écrit par src/relecture.mjs (directeur, 11/12/2026).",
- "maj": "2026-12-26T07:17:30.579Z",
+ "maj": "2026-12-26T11:47:48.655Z",
  "resume": {
-  "soirees_a_venir": 150,
-  "relues_ce_passage": 52,
+  "soirees_a_venir": 148,
+  "relues_ce_passage": 8,
   "soirees": {
-   "source_illisible": 167,
+   "source_illisible": 169,
    "confirmee": 36,
    "non_confirmee": 3,
    "contredite": 2,
@@ -5895,10 +5933,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 60,
-   "affiche": 38,
-   "billetterie": 48,
-   "heure": 29
+   "prix": 58,
+   "billetterie": 47,
+   "affiche": 34,
+   "heure": 27
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -5908,16 +5946,6 @@
   ]
  },
  "a_completer": [
-  {
-   "nom": "After L'Antre",
-   "jour": "2026-12-25",
-   "lieu": "L'Antre, Nice",
-   "manque": [
-    "prix",
-    "affiche",
-    "billetterie"
-   ]
-  },
   {
    "nom": "Soirées DJ du Village de Noël de Bandol",
    "jour": "2026-12-26",
@@ -5985,7 +6013,6 @@
    "jour": "2026-12-26",
    "lieu": "La Diva, Nice",
    "manque": [
-    "affiche",
     "billetterie"
    ]
   },
@@ -6050,15 +6077,6 @@
    ]
   },
   {
-   "nom": "Live Music",
-   "jour": "2026-12-26",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
-   "manque": [
-    "heure",
-    "prix"
-   ]
-  },
-  {
    "nom": "Saturday Night Fever",
    "jour": "2026-12-26",
    "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
@@ -6075,14 +6093,6 @@
     "heure",
     "prix",
     "billetterie"
-   ]
-  },
-  {
-   "nom": "SHATTA PARADISE",
-   "jour": "2026-12-26",
-   "lieu": "Honey Club, Antibes",
-   "manque": [
-    "heure"
    ]
   },
   {
@@ -6185,14 +6195,6 @@
    "nom": "The Last Ink — New Year's Eve",
    "jour": "2026-12-31",
    "lieu": "La Petite Garçonnière Tattoo, Nice",
-   "manque": [
-    "affiche"
-   ]
-  },
-  {
-   "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
-   "jour": "2026-12-31",
-   "lieu": "Playa Chica, Mandelieu-la-Napoule",
    "manque": [
     "affiche"
    ]
@@ -6452,7 +6454,7 @@
   {
    "nom": "Réveillon Live & DJ",
    "jour": "2026-12-31",
-   "lieu": "16 rue Benoit Bunico, Vieux Nice",
+   "lieu": "Les folies d'Edmonde, Vieux Nice",
    "manque": [
     "heure",
     "prix"
@@ -6521,8 +6523,7 @@
    "jour": "2027-01-01",
    "lieu": "Playa Chica, Mandelieu-la-Napoule",
    "manque": [
-    "prix",
-    "affiche"
+    "prix"
    ]
   },
   {
@@ -6619,6 +6620,44 @@
    "nom": "After LYLLIAN",
    "jour": "2027-01-02",
    "lieu": "L'Antre, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Dernière soirée avant fermeture",
+   "jour": "2027-01-03",
+   "lieu": "Les folies d'Edmonde, Vieux Nice",
+   "manque": [
+    "heure",
+    "prix"
+   ]
+  },
+  {
+   "nom": "Palais Nikaia – New Year Office Break Party",
+   "jour": "2027-01-04",
+   "lieu": "Palais Nikaïa, Nice",
+   "manque": [
+    "prix",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée artistique – gis.l.art",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
+   "manque": [
+    "prix",
+    "affiche",
+    "billetterie"
+   ]
+  },
+  {
+   "nom": "Soirée cartes de vœux",
+   "jour": "2027-01-05",
+   "lieu": "FOAM, Nice",
    "manque": [
     "prix",
     "affiche",

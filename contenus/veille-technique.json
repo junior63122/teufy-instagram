@@ -1,5 +1,5 @@
 {
- "le": "2026-12-26T07:12:37.150Z",
+ "le": "2026-12-26T11:42:48.895Z",
  "instagram": {
   "utilisee": "v26.0",
   "derniere": "v27.0",
@@ -159,7 +159,7 @@
   },
   "https://allevents.in/cannes/parties": {
    "http": 200,
-   "soirees": 16,
+   "soirees": 13,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/antibes/parties": {
@@ -169,7 +169,7 @@
   },
   "https://allevents.in/monte-carlo/parties": {
    "http": 200,
-   "soirees": 13,
+   "soirees": 12,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/menton/parties": {
@@ -179,12 +179,12 @@
   },
   "https://allevents.in/frejus/parties": {
    "http": 200,
-   "soirees": 18,
+   "soirees": 21,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/saint-tropez/parties": {
    "http": 200,
-   "soirees": 14,
+   "soirees": 10,
    "mesure": "fiches de soirées de la Côte"
   },
   "https://allevents.in/la-seyne-sur-mer/parties": {
@@ -252,13 +252,14 @@
   "total": 52
  },
  "donnees": {
-  "semaine": 122,
+  "semaine": 121,
   "sans_heure": 11,
-  "sans_prix": 29,
-  "sans_affiche": 19,
+  "sans_prix": 28,
+  "sans_affiche": 18,
   "sans_billetterie": 7,
   "par_ville": {
-   "Nice": 49,
+   "Mandelieu-la-Napoule": 4,
+   "Nice": 48,
    "Toulon": 9,
    "Cannes": 9,
    "Mougins": 1,
@@ -275,7 +276,6 @@
    "Tourrette-Levens": 1,
    "Juan-les-Pins": 1,
    "Le Plan-de-la-Tour": 1,
-   "Mandelieu-la-Napoule": 4,
    "Grasse": 1,
    "Auron": 2,
    "Antibes": 1,
@@ -290,8 +290,8 @@
   }
  },
  "images": {
-  "total": 153,
-  "sans_image": 43,
+  "total": 151,
+  "sans_image": 42,
   "dans_7_jours": 23
  },
  "sites_lieux": {
@@ -314,7 +314,7 @@
   }
  ],
  "nouvelles_sources": {
-  "maj": "2026-12-26T07:17:01.858Z",
+  "maj": "2026-12-26T11:47:20.841Z",
   "actives": [
    {
     "url": "https://nouvelle-vague.com/",
@@ -369,7 +369,7 @@
     "nom": "Que faire à Nice en décembre 2026 ? | BeeHive",
     "type": "recherche-web",
     "soirees": 13,
-    "soirees_publiees": 12,
+    "soirees_publiees": 11,
     "trouvee_par": "Bilal Haddouche"
    },
    {
@@ -401,21 +401,21 @@
    "Bilal Haddouche"
   ],
   "dernier_passage": {
-   "le": "2026-12-26T07:17:01.858Z",
-   "testes": 11,
-   "nouvelles": 2,
+   "le": "2026-12-26T11:47:20.841Z",
+   "testes": 10,
+   "nouvelles": 0,
    "activees": 0,
-   "rejetees": 2,
-   "a_retester": 0,
+   "rejetees": 0,
+   "a_retester": 1,
    "soirees_en_plus": 45
   }
  },
  "relecture": {
-  "maj": "2026-12-26T07:17:30.579Z",
-  "soirees_a_venir": 150,
-  "relues_ce_passage": 52,
+  "maj": "2026-12-26T11:47:48.655Z",
+  "soirees_a_venir": 148,
+  "relues_ce_passage": 8,
   "soirees": {
-   "source_illisible": 167,
+   "source_illisible": 169,
    "confirmee": 36,
    "non_confirmee": 3,
    "contredite": 2,
@@ -427,10 +427,10 @@
    "confirmee": 1
   },
   "manquants": {
-   "prix": 60,
-   "affiche": 38,
-   "billetterie": 48,
-   "heure": 29
+   "prix": 58,
+   "billetterie": 47,
+   "affiche": 34,
+   "heure": 27
   },
   "relecteurs": [
    "Inès Carpentier",
@@ -481,16 +481,6 @@
    }
   ],
   "infos_manquantes": [
-   {
-    "nom": "After L'Antre",
-    "jour": "2026-12-25",
-    "lieu": "L'Antre, Nice",
-    "manque": [
-     "prix",
-     "affiche",
-     "billetterie"
-    ]
-   },
    {
     "nom": "Soirées DJ du Village de Noël de Bandol",
     "jour": "2026-12-26",
@@ -558,7 +548,6 @@
     "jour": "2026-12-26",
     "lieu": "La Diva, Nice",
     "manque": [
-     "affiche",
      "billetterie"
     ]
    },
@@ -623,15 +612,6 @@
     ]
    },
    {
-    "nom": "Live Music",
-    "jour": "2026-12-26",
-    "lieu": "16 rue Benoit Bunico, Vieux Nice",
-    "manque": [
-     "heure",
-     "prix"
-    ]
-   },
-   {
     "nom": "Saturday Night Fever",
     "jour": "2026-12-26",
     "lieu": "16 Rue de l'Abbaye 06300 Nice, Nice",
@@ -648,14 +628,6 @@
      "heure",
      "prix",
      "billetterie"
-    ]
-   },
-   {
-    "nom": "SHATTA PARADISE",
-    "jour": "2026-12-26",
-    "lieu": "Honey Club, Antibes",
-    "manque": [
-     "heure"
     ]
    },
    {
@@ -763,14 +735,6 @@
     ]
    },
    {
-    "nom": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
-    "jour": "2026-12-31",
-    "lieu": "Playa Chica, Mandelieu-la-Napoule",
-    "manque": [
-     "affiche"
-    ]
-   },
-   {
     "nom": "Le Réveillon du Bar Éphémère",
     "jour": "2026-12-31",
     "lieu": "Auberge TAO, Biot",
@@ -835,6 +799,41 @@
     "jour": "2026-12-31",
     "lieu": "Place de l'Équerre, Toulon",
     "manque": [
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "RÉVEILLON 2027 – Dîner Royal & Soirée Orientale",
+    "jour": "2026-12-31",
+    "lieu": "90 Rue de l'Industrie, Fréjus",
+    "manque": [
+     "prix",
+     "affiche"
+    ]
+   },
+   {
+    "nom": "Tropicalia Amazónico – Réveillon du Nouvel An 2027",
+    "jour": "2026-12-31",
+    "lieu": "Amazónico Monte-Carlo, Monaco",
+    "manque": [
+     "prix"
+    ]
+   },
+   {
+    "nom": "Nouvel An Saint-Sylvestre au Zelli's Club / AREV Saint-Tropez",
+    "jour": "2026-12-31",
+    "lieu": "AREV Saint-Tropez, Saint-Tropez",
+    "manque": [
+     "prix",
+     "billetterie"
+    ]
+   },
+   {
+    "nom": "NYE Trafalbar",
+    "jour": "2026-12-31",
+    "lieu": "3 Rue Barillerie, Nice",
+    "manque": [
+     "prix",
      "billetterie"
     ]
    }
