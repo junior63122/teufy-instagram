@@ -1,4 +1,17 @@
 {
  "_note": "Relais Facebook des posts Instagram (src/facebook.mjs, page teufy_official 100254999368619). Clé : <id du créneau>|<date>. fb_id = post Facebook (jamais renvoyé une fois connu).",
- "posts": {}
+ "posts": {
+  "pret-2026-12-26-reel-samedi-suite|2026-12-26": {
+   "ig_media": "18166501768513591",
+   "type": "reel",
+   "urls": [
+    "https://teufyparty.com/media/pret-2026-12-26-reel-samedi-suite/pret-video.mp4?v=76f228b9e3cb"
+   ],
+   "legende": "Après les repas de famille, découvrez teufyparty.com (lien en bio). #TeufyParty\n\nEnvoie-le à ceux avec qui tu sors.",
+   "cree_le": "2026-12-26T18:11:38.405Z",
+   "tentatives": 0,
+   "etat": "desactive",
+   "derniere_erreur": "désactivé (config facebook.actif)"
+  }
+ }
 }
