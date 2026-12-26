@@ -333,3 +333,12 @@ Aucun point.
 ## Questions tranchées par le comité, 2026-12-25 12:12 (avis simulés)
 
 - techno-debut-janvier : **Liste techno des premières dates de janvier le samedi 02/01 (en plus du réel)** (Rayan Gomez (Direction marketing)). L'option 1 est la plus pertinente car elle évite le piège du 31/12 (audience absente des réseaux, risque de manque d'affiches comme en décembre) et capitalise sur la performance historique du 02/01 (3 821 comptes touchés). Publier le samedi 02/01 permet de cibler l'audience qui revient aux réseaux après les fêtes, tout en respectant la règle des 3 affiches officielles qui était un point de blocage l'an dernier. Le réel du samedi reste également publié, ce qui maximise la présence sans cannibalisation excessive. Conditions : Vérifier la disponibilité d'au moins 3 affiches officielles pour les soirées listées avant la publication, conformément à la règle des visuels. ; S'assurer que les comptes tagués sont bien ceux listés dans 'comptes_instagram_verifies' et ne pas demander de retrait. ; Respecter la DA du flux (couvertures, mises en page, couleurs crème/corail) et éviter toute grille triste ou noire. ; Vérifier que les informations (date, lieu, prix, artistes) proviennent strictement de la fiche source et qu'aucun style absent de la fiche n'est mentionné. ; Valider que le post passe le test des 15 000 personnes (pertinence, propreté, envie de venir) avant validation finale..
+
+### 2026-12-26 · Revue du fonctionnement
+
+Aucun point.
+
+
+## Questions tranchées par le comité, 2026-12-26 02:30 (avis simulés)
+
+- separateur-point-median : pas tranchée ce passage (question separateur-point-median : comité impossible à réunir (0 avis)), reprise au suivant.
