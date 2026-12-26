@@ -1,40 +1,6 @@
 {
- "maj": "2026-12-26T00:01:40.751Z",
+ "maj": "2026-12-26T07:21:19.412Z",
  "evenements": [
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-25T19:30:00.000Z",
-   "end": "2026-12-26T00:30:00.000Z",
-   "venue": "27 Rue de la Huchette",
-   "city": "Paris",
-   "address": "27 Rue de la Huchette, 75005 Paris",
-   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500409508229",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
-   "price": 19.32,
-   "tags": [],
-   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl Paris"
-  },
-  {
-   "source": "eventbrite",
-   "name": "Riviera Bar Crawl Nice’s #1 Social Club for Global Travelers & Party Lovers",
-   "start": "2026-12-25T20:00:00.000Z",
-   "end": "2026-12-26T01:00:00.000Z",
-   "venue": "Hostel Villa Saint Exupery Beach",
-   "city": "Nice",
-   "address": "6 Rue Sacha Guitry, 06000 Nice",
-   "url": "https://www.eventbrite.fr/e/riviera-bar-crawl-nices-1-social-club-for-global-travelers-party-lovers-tickets-1286313210439",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F793522169%2F95356021183%2F1%2Foriginal.20240620-202552?auto=format%2Ccompress&q=75&sharp=10&s=4408259a65966c4e132b3dbac64a4bc2",
-   "price": 27.84,
-   "tags": [],
-   "description": "Experience the best of Nice nightlife with Riviera Bar Crawl Nice. Meet people worldwide, enjoy exclusive deals, create  your memories now",
-   "popularite": null,
-   "pays": "FR",
-   "organisateur": "Riviera Bar Crawl & Tours"
-  },
   {
    "source": "eventbrite",
    "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
@@ -112,6 +78,23 @@
    "city": "Paris",
    "address": "27 Rue de la Huchette, 75005 Paris",
    "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500501724049",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
+   "price": 19.32,
+   "tags": [],
+   "description": "Riviera Bar Crawl Paris presents the ultimate bar hopping in Paris Latin Quarter with a group of travelers, expats, and locals. Every Night",
+   "popularite": null,
+   "pays": "FR",
+   "organisateur": "Riviera Bar Crawl Paris"
+  },
+  {
+   "source": "eventbrite",
+   "name": "Riviera Bar Crawl Paris #1 Social Club for Global Travelers & Party Lovers",
+   "start": "2026-12-31T19:30:00.000Z",
+   "end": "2027-01-01T00:30:00.000Z",
+   "venue": "27 Rue de la Huchette",
+   "city": "Paris",
+   "address": "27 Rue de la Huchette, 75005 Paris",
+   "url": "https://www.eventbrite.fr/e/billets-riviera-bar-crawl-paris-1-social-club-for-global-travelers-party-lovers-1500407582469",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F245079809%2F95356021183%2F1%2Foriginal.20220310-180758?auto=format%2Ccompress&q=75&sharp=10&s=fd3253f5237a27442e50b11010243901",
    "price": 19.32,
    "tags": [],
@@ -226,7 +209,7 @@
  "rapport": [
   {
    "source": "eventbrite-api",
-   "evenements": 13
+   "evenements": 12
   },
   {
    "source": "ticketmaster-api",

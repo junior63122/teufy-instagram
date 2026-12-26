@@ -11459,7 +11459,7 @@
  "v2|25a233b3b392": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-24T02:39:30.795Z",
+  "le": "2026-12-26T07:23:54.192Z",
   "nom": "Gildaa (Solo) + Blandine",
   "lu": {
    "titre": "",
@@ -12331,7 +12331,7 @@
  "v2|72fda1adfa24": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-24T07:18:36.717Z",
+  "le": "2026-12-26T07:23:52.100Z",
   "nom": "Laphigue – Sortie de résidence",
   "lu": {
    "titre": "",
@@ -12368,7 +12368,7 @@
  "v2|f20cc29aff7d": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-24T07:18:39.332Z",
+  "le": "2026-12-26T07:24:01.338Z",
   "nom": "Malted Milk",
   "lu": {
    "titre": "",
@@ -12698,7 +12698,7 @@
  "v2|6fc34215cee1": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-24T07:18:46.877Z",
+  "le": "2026-12-26T07:25:12.557Z",
   "nom": "23:59 – NYE 12H MARATHON",
   "lu": {
    "titre": "",
@@ -12874,7 +12874,7 @@
   ]
  },
  "og|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "",
- "og-le|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "2026-12-23T02:28:47.652Z",
+ "og-le|https://www.sortiraparis.com/scenes/concert-musique/articles/324141-hugel-au-grand-palais-a-paris-en-janvier-2027-soiree-afro-house-et-latin-house-sous-la-verriere": "2026-12-26T07:25:14.531Z",
  "v2|cdba277da95e": {
   "ok": true,
   "le": "2026-12-20T07:22:25.840Z",
@@ -14298,7 +14298,7 @@
  "v2|6619f7b6e378": {
   "ok": false,
   "vide": true,
-  "le": "2026-12-24T02:39:32.373Z",
+  "le": "2026-12-26T07:24:33.439Z",
   "nom": "★ Palais Nikaia : So Floyd \"Pink Floyd Show\"",
   "lu": {
    "titre": "",
@@ -15757,9 +15757,9 @@
   ]
  },
  "og|https://www.bizouk.com/en/whats-on/toulouse": "",
- "og-le|https://www.bizouk.com/en/whats-on/toulouse": "2026-12-23T02:29:01.002Z",
+ "og-le|https://www.bizouk.com/en/whats-on/toulouse": "2026-12-26T07:25:29.020Z",
  "og|https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta": "",
- "og-le|https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta": "2026-12-23T02:29:02.251Z",
+ "og-le|https://www.bizouk.com/en/whats-on/toulouse/dancehall-shatta": "2026-12-26T07:25:30.483Z",
  "og|https://www.tourismegard.com/agenda/festivals-dans-le-gard": "https://www.tourismegard.com/uploads/2025/05/gard-12800-festival-des-fous-chantants-ales-copyright-olivier-octobre-gard-tourisme-md.jpg",
  "v2|fad3b221a566": {
   "ok": false,
@@ -16146,5 +16146,28 @@
   "commun": []
  },
  "og|https://www.facebook.com/events/1881880539615785/": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1881880462949126",
- "og|https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-provence-2026-12-26": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/RITUAL1_pn0k6v.png"
+ "og|https://festscanner.com/de/event/ritual-by-ipn-unfiltered-2612-aix-en-provence-2026-12-26": "https://assets.shotgun.live/image/upload/c_limit,w_1080,fl_lossy,f_webp,q_auto:good/production/artworks/RITUAL1_pn0k6v.png",
+ "v2|17e267cc0089": {
+  "ok": true,
+  "le": "2026-12-26T07:24:52.739Z",
+  "nom": "RITUAL. BY IPN : Unfiltered 26.12",
+  "lu": {
+   "titre": "RITUAL.",
+   "dates": [
+    "2026-12-26"
+   ],
+   "artistes": [
+    "RITUAL. : UNFILTERED"
+   ],
+   "lieu": "23 CR SEXTIUS, 13100"
+  },
+  "commun": [
+   "ritual",
+   "unfiltered"
+  ]
+ },
+ "og|https://www.instagram.com/entrepot.bordeaux": "",
+ "og-le|https://www.instagram.com/entrepot.bordeaux": "2026-12-26T07:24:53.157Z",
+ "og|https://www.instagram.com/osullivans_mtp": "",
+ "og-le|https://www.instagram.com/osullivans_mtp": "2026-12-26T07:25:28.429Z"
 }
