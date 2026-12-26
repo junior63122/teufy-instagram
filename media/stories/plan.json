@@ -2,21 +2,24 @@
   "jour": "2026-12-26",
   "plan": [
     {
-      "type": "soirees",
+      "type": "pret-baldesfous-rappel",
       "cles": [
-        "La Mescla",
-        "Black Code - Dress In Black - Oma Club",
-        "X-Mas Party By Nightcore"
+        "pret-baldesfous-rappel"
       ],
       "frames": [
         {
-          "image": "2026-12-26-soirees-0.jpg"
-        },
+          "image": "2026-12-26-pret-baldesfous-rappel-1.jpg"
+        }
+      ]
+    },
+    {
+      "type": "repost",
+      "cles": [
+        "q-faim-secret"
+      ],
+      "frames": [
         {
-          "image": "2026-12-26-soirees-1.jpg"
-        },
-        {
-          "image": "2026-12-26-soirees-2.jpg"
+          "image": "2026-12-26-repost.jpg"
         }
       ]
     }
