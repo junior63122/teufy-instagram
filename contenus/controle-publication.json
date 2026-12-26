@@ -2,19 +2,6 @@
  "_note": "Auto-contrôle des publications (src/run.mjs controle), à chaque passage horaire. Le plus récent en dernier.",
  "jours": [
   {
-   "jour": "2026-11-26",
-   "le": "2026-11-26T22:07:56.347Z",
-   "ok": [
-    "incontournables-techno : en ligne et conforme (https://www.instagram.com/p/DgNgGohlz6W/)",
-    "reel-viral : en ligne et conforme (https://www.instagram.com/p/DgNvF8VnIoB/)",
-    "story soirees : 3 image(s) en ligne",
-    "story repost : 1 image(s) en ligne",
-    "story question : 1 image(s) en ligne",
-    "story coeur : 1 image(s) en ligne"
-   ],
-   "problemes": []
-  },
-  {
    "jour": "2026-11-27",
    "le": "2026-11-27T22:07:59.480Z",
    "ok": [
@@ -572,6 +559,17 @@
    ],
    "problemes": [],
    "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+  },
+  {
+   "jour": "2026-12-26",
+   "le": "2026-12-26T02:30:08.759Z",
+   "passages": [
+    "02:30"
+   ],
+   "ok": [
+    "pret-2026-12-26-reel-samedi-suite : pas encore publié (repris au prochain passage)"
+   ],
+   "problemes": []
   }
  ]
 }
