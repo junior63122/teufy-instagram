@@ -562,7 +562,7 @@
   },
   {
    "jour": "2026-12-26",
-   "le": "2026-12-26T16:07:50.306Z",
+   "le": "2026-12-26T17:11:58.749Z",
    "passages": [
     "02:30",
     "09:12",
@@ -573,14 +573,16 @@
     "14:12",
     "15:12",
     "15:39",
-    "16:07"
+    "16:07",
+    "17:11"
    ],
    "ok": [
     "pret-2026-12-26-reel-samedi-suite : pas encore publié (repris au prochain passage)",
-    "story soirees : 3 image(s) en ligne"
+    "story pret-baldesfous-rappel : 1 image(s) en ligne",
+    "story soirees : 3 image(s) en ligne",
+    "story repost : 1 image(s) en ligne"
    ],
-   "problemes": [],
-   "moderation": "Modération : permission(s) manquante(s) sur le jeton de teufy-bot : pages_manage_engagement, pages_read_user_content, pages_messaging, pages_manage_posts. Rien n'est bloqué, les publications continuent."
+   "problemes": []
   }
  ]
 }
