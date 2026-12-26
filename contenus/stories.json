@@ -2878,5 +2878,39 @@
   "absentes": [],
   "manquantes": [],
   "le": "2026-12-26T15:12:04.225Z"
+ },
+ {
+  "jour": "2026-12-26",
+  "type": "pret-baldesfous-rappel",
+  "cles": [
+   "pret-baldesfous-rappel"
+  ],
+  "ids": [
+   "18112377047526756"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-26T17:11:49.400Z"
+ },
+ {
+  "jour": "2026-12-26",
+  "type": "repost",
+  "cles": [
+   "q-faim-secret"
+  ],
+  "ids": [
+   "18599712733073276"
+  ],
+  "faites": [
+   0
+  ],
+  "relue": true,
+  "absentes": [],
+  "manquantes": [],
+  "le": "2026-12-26T17:11:56.296Z"
  }
 ]
