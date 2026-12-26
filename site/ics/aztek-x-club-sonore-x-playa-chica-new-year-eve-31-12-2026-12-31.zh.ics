@@ -4,24 +4,25 @@ PRODID:-//Teufy//Agenda//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12-2026-12-31@teufy
-DTSTAMP:20261226T072729Z
+DTSTAMP:20261226T082155Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
-SUMMARY:Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
-LOCATION:Playa Chica\, Mandelieu-la-Napoule
-DESCRIPTION:购票 : https://shotgun.live/fr/events/aztek-x-club-sonore-x-p
- laya-chica-new-year-eve-31-12\nVia Teufy @teufy_official
-URL:https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-ye
- ar-eve-31-12
+SUMMARY:AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12
+LOCATION:Aztek Ofc\, Mandelieu-la-Napoule
+DESCRIPTION:详情 : https://lupop.fr/sortir/mandelieu-la-napoule/evenement
+ /aztek-x-club-sonore-x-playa-chica-new-year-eve-3112\nVia Teufy @teufy_off
+ icial
+URL:https://lupop.fr/sortir/mandelieu-la-napoule/evenement/aztek-x-club-son
+ ore-x-playa-chica-new-year-eve-3112
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:明天 : Aztek X Club Sonore X Playa Chica - New Year Eve 31.12
+DESCRIPTION:明天 : AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT2H
-DESCRIPTION:2 小时后 : Aztek X Club Sonore X Playa Chica - New Year Eve 
+DESCRIPTION:2 小时后 : AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 
  31.12
 END:VALARM
 END:VEVENT

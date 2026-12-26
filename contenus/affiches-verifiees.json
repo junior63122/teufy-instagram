@@ -16169,5 +16169,59 @@
  "og|https://www.instagram.com/entrepot.bordeaux": "",
  "og-le|https://www.instagram.com/entrepot.bordeaux": "2026-12-26T07:24:53.157Z",
  "og|https://www.instagram.com/osullivans_mtp": "",
- "og-le|https://www.instagram.com/osullivans_mtp": "2026-12-26T07:25:28.429Z"
+ "og-le|https://www.instagram.com/osullivans_mtp": "2026-12-26T07:25:28.429Z",
+ "v2|d749f9a750ab": {
+  "ok": true,
+  "le": "2026-12-26T08:16:33.750Z",
+  "nom": "AZTEK X CLUB SONORE X PLAYA CHICA - NEW YEAR EVE 31.12",
+  "lu": {
+   "titre": "NYE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [],
+   "lieu": "AZTEK X CLUB SONORE"
+  },
+  "commun": []
+ },
+ "v2|d512e5b24eb7": {
+  "ok": true,
+  "le": "2026-12-26T08:16:35.080Z",
+  "nom": "NYE Party – AZTEK & CLUB SONORE",
+  "lu": {
+   "titre": "NYE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "AZTEK X CLUB SONORE"
+   ],
+   "lieu": "PLAYA CHICA"
+  },
+  "commun": [
+   "aztek",
+   "sonore"
+  ]
+ },
+ "v2|32cadf781502": {
+  "ok": false,
+  "le": "2026-12-26T08:16:52.061Z",
+  "nom": "Tantrüm Riviera X Playa Chica — New Year's Day",
+  "lu": {
+   "titre": "NYE 2027",
+   "dates": [
+    "2026-12-31"
+   ],
+   "artistes": [
+    "AZTEK",
+    "CLUB SONORE",
+    "PLAYA CHICA"
+   ],
+   "lieu": ""
+  },
+  "commun": [
+   "playa",
+   "chica"
+  ]
+ }
 }

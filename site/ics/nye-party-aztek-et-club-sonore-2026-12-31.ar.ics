@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teufy//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nye-party-aztek-et-club-sonore-2026-12-31@teufy
+DTSTAMP:20261226T082155Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:NYE Party – AZTEK & CLUB SONORE
+LOCATION:Playa Chica\, Mandelieu-la-Napoule
+DESCRIPTION:التذاكر : https://shotgun.live/events/aztek-clubsonore-p
+ layachica-31decembre\nVia Teufy @teufy_official
+URL:https://shotgun.live/events/aztek-clubsonore-playachica-31decembre
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:غدًا : NYE Party – AZTEK & CLUB SONORE
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:بعد ساعتين : NYE Party – AZTEK & CLUB SONORE
+END:VALARM
+END:VEVENT
+END:VCALENDAR

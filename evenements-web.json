@@ -7,6 +7,60 @@
   "evenements": [
     {
       "source": "web",
+      "source_site": "Instagram (playachica_official)",
+      "name": "NYE Party – AZTEK & CLUB SONORE",
+      "start": "2026-12-31T18:00:00.000Z",
+      "venue": "Playa Chica",
+      "city": "Mandelieu-la-Napoule",
+      "address": "",
+      "url": "https://shotgun.live/events/aztek-clubsonore-playachica-31decembre",
+      "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983041053_18107210291209246_4168989181277185068_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QzOx26EmW4UQ7kNvwFWLZvT&_nc_oc=AdpnMq9zyKS3ctE2sRkjTcbk_l8VXaQJnym3XjUx4dZu7E6QmhKffK9d0tPOOe-qj0s&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=gNLrm3NqanpigrUmaXKS0g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXg-qLSVxXP8HWQtplZq29rvW8x2H7ILACkw2IwkzluJw&oe=6B35336E",
+      "price": 50,
+      "tags": [
+        "Afro House",
+        "Tech House",
+        "afro house",
+        "tech house",
+        "house",
+        "House"
+      ],
+      "description": "Le 31 décembre, Playa Chica te donne rendez‑vous pour une soirée NYE inoubliable. De 19h à 22h, profite d’un dîner de réveillon signé par le chef, puis de 22h à 2h, laisse‑toi emporter par l’Afro House et le Tech House d’AZTEK en collab avec Club Sonore. Dress‑code chic & élégant, réservations obligatoires au +33 4 92 19 74 32. Lieu en bord de mer à Mandelieu‑la‑Napoule, ambiance festive et vue sur la Méditerranée pour bien commencer 2027.",
+      "public_cible": 0.9,
+      "confiance": 0.95,
+      "buzz": 0.87,
+      "buzz_raison": "NYE, têtes d’affiche reconnues (AZTEK, Club Sonore), événement unique, risque de sold‑out, soirée week‑end.",
+      "accroche": "NYE 2027 à Playa Chica : Afro House & Tech House avec AZTEK & CLUB SONORE, dîner chic et dancefloor jusqu’à 2h du mat’ !",
+      "instagram": [
+        "playachica_official",
+        "aztekofc",
+        "clubsonore_frenchriviera"
+      ],
+      "par_le_lieu": true,
+      "offres": [
+        {
+          "plateforme": "shotgun.live",
+          "url": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
+          "prix": 50
+        }
+      ],
+      "billetterie_cherchee": true,
+      "offres_cherchees": true,
+      "lien_verifie": "https://shotgun.live/fr/organizers/club-sonore",
+      "styles_web": true,
+      "url_verifiee": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
+      "offres_verifiees": [
+        "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12"
+      ],
+      "sources_sites": [
+        "Instagram (playachica_official)",
+        "Shotgun"
+      ],
+      "images_autres": [
+        "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/2225FF9D-1678-49BD-AE9C-3254DDF3FC2B_acg0cz.png"
+      ]
+    },
+    {
+      "source": "web",
       "source_site": "Shotgun",
       "name": "Nouvel An : Je Dis Techno + After",
       "start": "2026-12-31T22:00:00.000Z",
@@ -4534,52 +4588,6 @@
       "offres_cherchees": true,
       "url_verifiee": "https://shotgun.live/fr/events/flower-power-nouvel-an-podium",
       "lien_verifie": "https://shotgun.live/fr/events/flower-power-nouvel-an-podium"
-    },
-    {
-      "source": "web",
-      "source_site": "Shotgun",
-      "name": "Aztek X Club Sonore X Playa Chica - New Year Eve 31.12",
-      "start": "2026-12-31T18:00:00.000Z",
-      "venue": "Playa Chica",
-      "city": "Mandelieu-la-Napoule",
-      "address": "",
-      "url": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
-      "image": "https://assets.shotgun.live/image/upload/c_limit,w_3840,fl_lossy,f_webp,q_auto:good/production/artworks/2225FF9D-1678-49BD-AE9C-3254DDF3FC2B_acg0cz.png",
-      "price": 50,
-      "tags": [
-        "afro house",
-        "tech house",
-        "house",
-        "House",
-        "Afro House",
-        "Tech House"
-      ],
-      "description": "Deux des plus gros collectifs de la Cote s'associent a Playa Chica pour marquer le passage a la nouvelle annee les pieds au bord de l'eau. Au programme : percussionnistes, scenographie rituelle et sets afro house et tech house percutants par les residents des deux ecuries. Apres la partie restaurant du debut de soiree, le spot se transforme en pur club jusqu'a 2h du matin. Preventes disponibles a 50 euros.",
-      "public_cible": 0.95,
-      "confiance": 0.95,
-      "buzz": 0.87,
-      "buzz_raison": "Collaboration inedite entre les collectifs Aztek et Club Sonore tres populaires aupres des 18-30 ans.",
-      "accroche": "Union des collectifs Aztek et Club Sonore pour le reveillon en bord de mer.",
-      "instagram": [
-        "aztekofc",
-        "playachicacannes",
-        "clubsonore_frenchriviera"
-      ],
-      "offres": [
-        {
-          "plateforme": "shotgun.live",
-          "url": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
-          "prix": 50
-        }
-      ],
-      "billetterie_cherchee": true,
-      "offres_cherchees": true,
-      "lien_verifie": "https://shotgun.live/fr/organizers/club-sonore",
-      "styles_web": true,
-      "url_verifiee": "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12",
-      "offres_verifiees": [
-        "https://shotgun.live/fr/events/aztek-x-club-sonore-x-playa-chica-new-year-eve-31-12"
-      ]
     },
     {
       "source": "web",
@@ -9144,6 +9152,6 @@
       "lien_verifie": "https://www.instagram.com/p/DhYSLfSjehm/"
     }
   ],
-  "maj_instagram": "2026-12-26T07:18:40.473Z",
+  "maj_instagram": "2026-12-26T08:15:43.497Z",
   "echec_web": "2026-12-26T07:18:40.473Z"
 }
