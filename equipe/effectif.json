@@ -165,8 +165,8 @@
     "verification"
    ],
    "role": "aucune fausse information ne passe : chaque fait d’un post doit venir de la fiche de la soirée",
-   "dernier_comite": "2026-12-25T10:43:30.261Z",
-   "comites": 114
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 115
   },
   {
    "id": "margaux-mendy",
@@ -193,7 +193,7 @@
     "Le Bonbon"
    ],
    "statut": "avertissement",
-   "score": 45,
+   "score": 48,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -207,14 +207,20 @@
      "type": "note",
      "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
     }
    ],
    "supervise": [
     "da"
    ],
    "role": "respect de la DA du flux, qualité visuelle, lisibilité dans la grille",
-   "dernier_comite": "2026-12-25T10:43:30.261Z",
-   "comites": 114
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 115
   },
   {
    "id": "florian-benali",
@@ -649,7 +655,7 @@
     "Instagram @creators"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -657,10 +663,16 @@
      "type": "proposition-refusee",
      "texte": "Top 3 soirées à ne pas rater en décembre : Assia Lambert : 'Top 3' avec des métriques dans l'accroche ? Les gens ne lisent pas tes KPIs. C'est nul. '30% de portée en plus' ? Qui s'en fout ? Montre les soirées. Et 'Barracuda Cannes – Open Bar Night' ? Mettre l'alcool en avant est interdit. Change le titre, enlève les stats, et vérifie que les 3 soirées sont bien sourcées. Sinon, c'est du vent.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-retenue",
+     "texte": "Top 5 des techno & hard‑techno du 31 déc. au 8 jan. sur la Côte d'Azur : Assia, ton 'Top 5' est solide et les prix sont vérifiés. C'est pro. Mais attention : tu mélanges des dates (27 déc, 8 jan) dans un titre qui parle du 31 déc au 8 jan. C'est cohérent, mais assure-toi que la DA ne soit pas 'triste' comme le directeur l'a rappelé. Le ton est un peu scolaire, rends-le plus 'Teufy'.",
+     "points": 5
     }
    ],
-   "propositions": 1,
-   "retenues": 0,
+   "propositions": 2,
+   "retenues": 1,
    "dernier_comite": "2026-12-25T10:16:48.071Z",
    "comites": 6,
    "semaines_80": 0
@@ -801,12 +813,18 @@
      "type": "proposition-refusee",
      "texte": "Débat : Le rap vs l’électro pour le Nouvel An : Refusé. Erreur factuelle majeure : la soirée X-Mas Party by Nightcore se déroule pour Noël (le 26 décembre) et non le 31 décembre. Tu ne peux pas monter un débat du Nouvel An en opposant un showcase du 31 à une soirée du 26. Règle absolue de Teufy : aucune invention sur les dates.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-refusee",
+     "texte": "NYE : Le clash des ambiances sur la Côte d'Azur : Florian, le 'clash' House vs Reggaeton est tentant, mais le reggaeton n'est pas le cœur de notre identité (on pousse la techno/tekno). De plus, mélanger Cannes et Toulon dans un même post dilue la cible locale. Et 'votez' peut être vu comme une fausse interaction si on ne gère pas les commentaires. Trop risqué pour un nouveau.",
+     "points": 0
     }
    ],
-   "propositions": 3,
+   "propositions": 4,
    "retenues": 1,
-   "dernier_comite": "2026-12-25T10:16:48.071Z",
-   "comites": 7,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 8,
    "semaines_80": 0
   },
   {
@@ -971,7 +989,7 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 58,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -985,6 +1003,12 @@
      "type": "note",
      "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
     }
    ],
    "propositions": 1,
@@ -1251,9 +1275,15 @@
      "type": "proposition-refusee",
      "texte": "5 soirées à ne pas rater ce week‑end : Mia Leroy : '2026 AFTERPARTY IS LIVE' ? C'est quoi ce titre ? Il ne correspond pas au contenu (5 soirées). C'est incohérent. Et tu mets 'Open Bar Night' dans la liste ? Interdit. Tu mélanges les réveillons et les week-ends. C'est du chaos. Un post doit avoir une promesse claire. Là, c'est une liste de courses. Refais avec une thématique unique et des infos sourcées.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-refusee",
+     "texte": "Nouvel An techno à Nice – 12,99€ : Mia, '15 000 jeunes vont en parler' est une promesse marketing, pas un fait. On ne fait pas de fausse hype. Et le titre 'Nouvel An techno à Nice – 12,99€' est trop sec. Il faut de l'émotion, de l'envie. Rework complet.",
+     "points": 0
     }
    ],
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 0,
    "dernier_comite": "2026-12-25T10:16:48.071Z",
    "comites": 6,
@@ -1459,7 +1489,7 @@
     "TikTok Creative Center"
    ],
    "statut": "actif",
-   "score": 70,
+   "score": 73,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -1491,6 +1521,12 @@
      "type": "note",
      "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
     }
    ],
    "propositions": 1,
@@ -1732,12 +1768,21 @@
     "Hootsuite blog"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 55,
    "embauche": "2026-12-10",
-   "historique": [],
-   "dernier_comite": "2026-12-25T10:16:48.071Z",
-   "comites": 6,
-   "semaines_80": 0
+   "historique": [
+    {
+     "le": "2026-12-26",
+     "type": "proposition-retenue",
+     "texte": "31/12 : 3 plans, 3 budgets, zéro regret : Agathe, ton ton est direct, c'est bien. Mais tu cites 'Nouvel An Cannes 2027' sans préciser le lieu ni le prix dans la liste des soirées, ce qui est flou. Et 'survivre' au 31/12, c'est un peu négatif. On veut de l'envie, pas de la survie. Corrige la précision des infos et adoucis le ton.",
+     "points": 5
+    }
+   ],
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 7,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 1
   },
   {
    "id": "dylan-guerin",
@@ -1999,9 +2044,16 @@
     "Fever"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-25T10:43:30.261Z",
    "comites": 8,
    "semaines_80": 0
@@ -2638,12 +2690,18 @@
      "type": "proposition-retenue",
      "texte": "Que faire le samedi 26 décembre sur la Côte : Très bon post de vigie. Cibler le samedi 26 décembre permet d'occuper le terrain entre Noël et le Nouvel An sans saturer sur le 31. La sélection est variée, cohérente avec la date et le ton est percutant sans en faire trop. Assure-toi juste que la DA sur les slides mette en avant les affiches officielles.",
      "points": 5
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-refusee",
+     "texte": "Nouvel An à la Côte : la soirée qui fait vibrer les 17‑30 : Karim, tu mets trop de soirées sans hiérarchie. 'La soirée qui fait vibrer' au singulier, mais tu en listes 4. C'est confus. Et le prix de 55€ pour du hard techno, c'est cher pour la cible 17-30. Tu dois être plus sélectif et plus clair sur la promesse.",
+     "points": 0
     }
    ],
-   "dernier_comite": "2026-12-25T10:16:48.071Z",
-   "comites": 7,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 8,
    "semaines_80": 0,
-   "propositions": 1,
+   "propositions": 2,
    "retenues": 1
   },
   {
@@ -2677,12 +2735,20 @@
     {
      "le": "2026-12-11",
      "quoi": "revue du fonctionnement : point refuse"
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-refusee",
+     "texte": "Hard Techno à la plage : Format Boiler 360° NYE 2027 : Adam, 'Réservez votre place avant qu'il ne soit trop tard' est une fausse rareté, c'est interdit. Et 'vortex de beats' est un peu trop marketing. Montre l'affiche, donne le prix, c'est tout. Pas de pression artificielle.",
+     "points": 0
     }
    ],
    "derniere_revue_fonctionnement": "2026-12-11",
-   "dernier_comite": "2026-12-25T10:32:23.828Z",
-   "comites": 10,
-   "semaines_80": 0
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 11,
+   "semaines_80": 0,
+   "propositions": 1,
+   "retenues": 0
   },
   {
    "id": "lucas-mansouri",
@@ -3227,7 +3293,7 @@
     "Tsugi"
    ],
    "statut": "actif",
-   "score": 58,
+   "score": 61,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -3245,6 +3311,12 @@
      "type": "note",
      "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
     }
    ],
    "dernier_comite": "2026-12-25T10:39:53.561Z",
@@ -4693,9 +4765,16 @@
     "Konbini"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-25T10:43:30.261Z",
    "comites": 14,
    "semaines_80": 0
@@ -4739,12 +4818,18 @@
      "type": "proposition-refusee",
      "texte": "Techno à Nice : 5 soirées incontournables : Refusé d'office. Tu as copié-collé notre consigne interne ('Testez 15 000 jeunes...') directement dans l'accroche publique, ce qui n'a aucun sens pour le lecteur. De plus, Platurne est à Cannes et non à Nice, et tu as laissé un emoji dans le texte. Vigilance et relecture obligatoires.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-refusee",
+     "texte": "NYE Party – AZTEK & CLUB SONORE : Zoé, tu cites 'trance' et 'house' pour NYE Party, mais est-ce que c'est dans la fiche ? Si ce n'est pas écrit, tu inventes. C'est la règle n°1. Et 'avant le 10 janv' est une info qui doit venir de la source, pas de ta tête. Vérifie tes sources avant de publier.",
+     "points": 0
     }
    ],
-   "propositions": 2,
+   "propositions": 3,
    "retenues": 1,
-   "dernier_comite": "2026-12-25T10:39:53.561Z",
-   "comites": 16,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 17,
    "semaines_80": 0
   },
   {
@@ -5211,7 +5296,7 @@
     "Meta for Creators"
    ],
    "statut": "actif",
-   "score": 55,
+   "score": 60,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -5225,13 +5310,19 @@
      "type": "site-refuse",
      "texte": "/soirees-rap/ : Ne pas afficher publiquement un compteur à 0 soirée associé à la mention d'horaires et billetterie dans la description et le contenu. Quand aucune date n'est sourcée, afficher un message d'attente invitant à consulter les dates à venir ou les formats hip-hop en club sans promettre une sélection active, afin de réussir le test de crédibilité auprès des 15 000 jeunes. Retenu en complément. Tu as le bon réflexe empathique pour l'expérience utilisateur : promettre billetterie et horaires pour afficher zéro résultat détruit la confiance. Le message d'attente sobre est la bonne posture.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "proposition-retenue",
+     "texte": "31/12 : La Techno ou le Dancefloor ? : Arthur, c'est le plus proche de la cible. L'angle 'choix impossible' est pertinent pour le 31/12 et le carrousel est le bon format. Attention à la DA : assure-toi que les affiches officielles sont bien visibles et que la palette crème/corail est respectée. Valide si tu confirmes que les styles cités sont bien dans les fiches.",
+     "points": 5
     }
    ],
-   "dernier_comite": "2026-12-25T10:16:48.071Z",
-   "comites": 6,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 7,
    "semaines_80": 0,
-   "propositions": 1,
-   "retenues": 1,
+   "propositions": 2,
+   "retenues": 2,
    "derniere_revue_site": "2026-12-22"
   },
   {
@@ -5478,7 +5569,7 @@
     "Stratégies"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -5492,6 +5583,12 @@
      "type": "note",
      "texte": "comité du 24/12 (2e tour) : vote contre fondé sur la relecture « source_illisible », qui n'est pas un motif de refus ; cause : le dossier n'expliquait pas ce statut (corrigé le 25/12, `SENS_RELECTURE`), sans pénalité",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
     }
    ],
    "dernier_comite": "2026-12-25T10:43:30.261Z",
@@ -5985,8 +6082,8 @@
    "score": 50,
    "embauche": "2026-12-10",
    "historique": [],
-   "dernier_comite": "2026-12-25T10:39:53.561Z",
-   "comites": 15,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 16,
    "semaines_80": 0
   },
   {
@@ -6228,8 +6325,8 @@
      "points": 3
     }
    ],
-   "dernier_comite": "2026-12-25T10:43:30.261Z",
-   "comites": 25,
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 26,
    "semaines_80": 0,
    "derniere_revue_site": "2026-12-22"
   },
@@ -6322,9 +6419,16 @@
     "Are.na"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-26",
+     "type": "bon-pronostic",
+     "texte": "contre le post « Ton week-end est réglé » (146 comptes, médiane 420) : bon pronostic",
+     "points": 3
+    }
+   ],
    "dernier_comite": "2026-12-25T10:43:30.261Z",
    "comites": 19,
    "semaines_80": 0
@@ -7119,7 +7223,7 @@
     "agendas en ligne des villes"
    ],
    "statut": "actif",
-   "score": 65,
+   "score": 68,
    "embauche": "2026-12-11",
    "historique": [
     {
@@ -7159,11 +7263,17 @@
      "type": "prime-source",
      "texte": "source https://beehiveevents.app/fr/evenements/nice/decembre-2026 : 8 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-26",
+     "type": "prime-source",
+     "texte": "source https://nouvelle-vague.com/ : 1 soirée(s) publiée(s) sur le site",
+     "points": 3
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
    "primes_sources": {
-    "https://nouvelle-vague.com/": "2026-12-20",
+    "https://nouvelle-vague.com/": "2026-12-26",
     "https://www.sortir06.fr/agenda/par-mois/du-11-au-13-decembre-2026-le-marche-de-noel-a-grasse": "2026-12-14",
     "https://beehiveevents.app/fr/evenements/nice/decembre-2026": "2026-12-24"
    },
@@ -7205,8 +7315,8 @@
     }
    ],
    "role": "Direction marketing : valide en dernier chaque post ; responsable d’un post dans le fil chaque jour (vigie des publications)",
-   "dernier_comite": "2026-12-25T10:43:30.261Z",
-   "comites": 109
+   "dernier_comite": "2026-12-26T10:12:58.434Z",
+   "comites": 110
   }
  ]
 }

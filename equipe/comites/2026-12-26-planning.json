@@ -1,0 +1,100 @@
+[
+ {
+  "post": {
+   "id": "planning",
+   "titre": "Planning de la semaine"
+  },
+  "decision": "absent",
+  "motif": "comité impossible à réunir (IA indisponible ou réponses invalides)",
+  "le": "2026-12-26T10:12:58.434Z",
+  "important": false,
+  "votes": {
+   "publier": 0,
+   "corriger": 0,
+   "refuser": 0
+  },
+  "faits": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "redaction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "direction": {
+   "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+  },
+  "avis": [
+   {
+    "id": "agathe-dupuis",
+    "nom": "Agathe Dupuis",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "florian-pereira",
+    "nom": "Florian Pereira",
+    "pole": "digital",
+    "poste": "Expert stories",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "karim-santos",
+    "nom": "Karim Santos",
+    "pole": "marketing",
+    "poste": "Expert offre et prix",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "adam-ricci",
+    "nom": "Adam Ricci",
+    "pole": "evenementiel",
+    "poste": "Chef de pôle experts événementiel",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "arthur-guerin",
+    "nom": "Arthur Guerin",
+    "pole": "communication",
+    "poste": "Expert communication jeune public",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "zoe-fontaine",
+    "nom": "Zoé Fontaine",
+    "pole": "polemique",
+    "poste": "Expert réactions et commentaires",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "nassim-giraud",
+    "nom": "Nassim Giraud",
+    "pole": "da",
+    "poste": "Photographe de nuit",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   },
+   {
+    "id": "margaux-mendy",
+    "nom": "Margaux Mendy",
+    "pole": "direction",
+    "poste": "Direction artistique",
+    "erreur": "Aucune IA disponible (secret gratuit GROQ_API_KEY ou GEMINI_API_KEY)"
+   }
+  ],
+  "debat": [],
+  "comite": {
+   "decideur": "rayan-gomez",
+   "redac": "diego-sow",
+   "da": "margaux-mendy",
+   "verificateur": "lisa-masson",
+   "graphiste": "nassim-giraud",
+   "panel": [
+    "agathe-dupuis",
+    "florian-pereira",
+    "karim-santos",
+    "adam-ricci",
+    "arthur-guerin",
+    "zoe-fontaine"
+   ]
+  }
+ }
+]
