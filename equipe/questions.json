@@ -1822,7 +1822,82 @@
     "Virgule dans les lignes de détails (« Club, Nice »), parenthèses pour les compteurs (« Bars (129) »), retour à la ligne dans le pied de page",
     "Espace plus large dessiné en CSS (aucun caractère dans le texte), mêmes compteurs entre parenthèses",
     "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs"
-   ]
+   ],
+   "reponse": {
+    "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+    "motif": "L'option 3 est la seule à garantir une fluidité linguistique naturelle qui correspond à l'empathie envers le public cible. En remplaçant les séparateurs par des mots de liaison, on élimine la friction visuelle et on renforce la lisibilité mobile, ce qui est crucial pour la conversion et le respect de la règle absolue du fondateur sans recourir à des artifices typographiques (CSS) ou à une ponctuation rigide.",
+    "conditions": [
+     "Vérifier que les mots ajoutés (à, de, etc.) ne modifient pas le sens factuel des données (lieu, prix, style) issues de la fiche source.",
+     "S'assurer que la suppression du séparateur n'entraîne pas de grilles 'tristes' ou de mises en page cassées, en respectant la DA (couleurs crème/corail, vraies affiches).",
+     "Valider que le rendu final passe le test des 15 000 personnes : le texte doit sembler naturel, pro et engageant pour un jeune de 17-30 ans, sans jargon technique ni lourdeur.",
+     "Conserver l'exception écrite pour les titres d'onglet « … · Teufy » conformément aux tests juridiques existants."
+    ],
+    "votes": {
+     "Virgule dans les lignes de détails (« Club, Nice »), parenthèses pour les compteurs (« Bars (129) »), retour à la ligne dans le pied de page": 0,
+     "Espace plus large dessiné en CSS (aucun caractère dans le texte), mêmes compteurs entre parenthèses": 0,
+     "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs": 8
+    },
+    "avis": [
+     {
+      "id": "diego-sow",
+      "nom": "Diego Sow",
+      "poste": "Rédaction en chef",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "Option 3. En tant que puriste du design, je refuse la lourdeur des parenthèses (option 2) ou la ponctuation rigide (option 1) ; utiliser des mots comme « à » ou « de » rend le texte plus fluide et humain, ce qui est essentiel pour passer le test des 15 000 personnes et maintenir l'engagement sur la Côte d'Azur."
+     },
+     {
+      "id": "margaux-mendy",
+      "nom": "Margaux Mendy",
+      "poste": "Direction artistique",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule à garantir la lisibilité et la propreté visuelle de la grille, car elle remplace le séparateur par une structure syntaxique naturelle qui évite les ruptures de ligne et les espaces inutiles. Les chiffres récents montrent que la clarté du contenu est un levier de performance, et cette méthode respecte la règle du fondateur tout en assurant une DA impeccable."
+     },
+     {
+      "id": "florian-pereira",
+      "nom": "Florian Pereira",
+      "poste": "Expert stories",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule qui respecte l'esprit de la règle du fondateur en rendant le texte naturel et lisible pour nos 15 000 cibles, ce qui est crucial pour la conversion. Les résultats récents montrent que les formats clairs et directs (comme les bons plans) performent mieux que les listes denses, donc il faut éliminer toute friction visuelle ou typographique."
+     },
+     {
+      "id": "assia-lambert",
+      "nom": "Assia Lambert",
+      "poste": "Expert contenus courts",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule à garantir un texte 100 % natif et lisible pour les 25-30 ans, éliminant le risque de fausse lecture ou de rendu cassé sur mobile, ce qui est indispensable pour passer le test des 15 000 personnes et maintenir la crédibilité pro de la marque."
+     },
+     {
+      "id": "karim-santos",
+      "nom": "Karim Santos",
+      "poste": "Expert offre et prix",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "Option 3, car les formats 'pret' et 'incontournables' qui utilisent des phrases naturelles et directes performent nettement mieux que les listes de bonplan, ce qui prouve que la fluidité du langage prime sur la structure technique."
+     },
+     {
+      "id": "lucas-mansouri",
+      "nom": "Lucas Mansouri",
+      "poste": "Expert clubbing Côte d’Azur",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule qui respecte l'esprit du fondateur en rendant le texte naturel et lisible, ce qui est crucial pour la conversion des 15 000 jeunes cibles. Les résultats récents montrent que les formats directs et sans jargon technique (comme 'pret') performent mieux, donc une syntaxe fluide ('Club à Nice') est plus pro et engageante qu'une simple virgule ou un espace CSS."
+     },
+     {
+      "id": "arthur-guerin",
+      "nom": "Arthur Guerin",
+      "poste": "Expert communication jeune public",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule qui respecte la règle du fondateur tout en optimisant la lisibilité pour le jeune public, car elle transforme les séparateurs en mots naturels (ex: '129 bars') qui renforcent la promesse de contenu, contrairement à la virgule ou l'espace CSS qui restent des artifices typographiques. Les résultats récents montrent que la clarté immédiate du format 'pret' et des titres directs génère l'engagement, donc le texte doit être aussi fluide à la lecture rapide que sur le feed."
+     },
+     {
+      "id": "zoe-fontaine",
+      "nom": "Zoé Fontaine",
+      "poste": "Expert réactions et commentaires",
+      "choix": "Mots selon la phrase (« Club à Nice », « 129 bars ») là où c'est possible, virgule ailleurs",
+      "argument": "L'option 3 est la seule qui respecte la pureté du design en éliminant le caractère superflu au profit de la grammaire naturelle, ce qui est indispensable pour un public étudiant qui scanne l'information rapidement ; les données montrent que la clarté absolue est le seul levier pour convertir les vues en enregistrements réels."
+     }
+    ],
+    "par": "Rayan Gomez (Direction marketing)",
+    "le": "2026-12-26"
+   }
   }
  ]
 }

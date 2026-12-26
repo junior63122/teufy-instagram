@@ -3189,12 +3189,18 @@
     "Boiler Room"
    ],
    "statut": "actif",
-   "score": 50,
+   "score": 53,
    "embauche": "2026-12-10",
-   "historique": [],
+   "historique": [
+    {
+     "le": "2026-12-26",
+     "quoi": "revue du fonctionnement : point retenu"
+    }
+   ],
    "dernier_comite": "2026-12-25T10:39:53.561Z",
    "comites": 10,
-   "semaines_80": 0
+   "semaines_80": 0,
+   "derniere_revue_fonctionnement": "2026-12-26"
   },
   {
    "id": "enzo-conti",
@@ -5724,11 +5730,15 @@
     {
      "le": "2026-12-17",
      "quoi": "revue du fonctionnement : point retenu"
+    },
+    {
+     "le": "2026-12-26",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "dernier_comite": "2026-12-23T13:38:08.683Z",
    "comites": 4,
-   "derniere_revue_fonctionnement": "2026-12-17",
+   "derniere_revue_fonctionnement": "2026-12-26",
    "semaines_80": 0
   },
   {
@@ -6376,7 +6386,7 @@
     "apprentissage.json de Teufy"
    ],
    "statut": "actif",
-   "score": 56,
+   "score": 59,
    "embauche": "2026-12-10",
    "historique": [
     {
@@ -6392,9 +6402,13 @@
      "type": "site-refuse",
      "texte": "/ce-soir/ : Aligner le titre, la description et le contenu de la page « Ce soir » en mettant en avant une soirée principale (ou un classement des soirées les plus attendues) et en retirant les éléments de filtre qui ne correspondent pas à l’objectif de la page. Mettre à jour le titre en « Soirée du soir : où sortir ce soir sur la Côte d’Azur » et la description en indiquant clairement qu’il s’agit d’une sélection de soirées et de boîtes ouvertes. Retenu – L’incohérence titre/contenu crée de la confusion. Aligner la page améliore le parcours utilisateur et la conversion.",
      "points": 0
+    },
+    {
+     "le": "2026-12-26",
+     "quoi": "revue du fonctionnement : point retenu"
     }
    ],
-   "derniere_revue_fonctionnement": "2026-12-20",
+   "derniere_revue_fonctionnement": "2026-12-26",
    "dernier_comite": "2026-12-23T13:38:08.683Z",
    "comites": 7,
    "semaines_80": 0,
@@ -7027,6 +7041,10 @@
      "type": "prime-source",
      "texte": "source https://lupop.fr/sortir/nice/techno : 6 soirée(s) publiée(s) sur le site",
      "points": 3
+    },
+    {
+     "le": "2026-12-26",
+     "quoi": "revue du fonctionnement : point refuse"
     }
    ],
    "role": "trouve, teste et active de nouvelles sources de soirées, sans intervention du directeur",
@@ -7036,7 +7054,7 @@
     "https://lupop.fr/sortir/departement/alpes-maritimes/techno": "2026-12-22",
     "https://lupop.fr/sortir/nice/techno": "2026-12-24"
    },
-   "derniere_revue_fonctionnement": "2026-12-18"
+   "derniere_revue_fonctionnement": "2026-12-26"
   },
   {
    "id": "lena-garnier",

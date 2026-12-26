@@ -539,5 +539,53 @@
   "priorite": "haute",
   "statut": "refuse",
   "critique": "Non retenu – la suggestion d’avancer la réunion à 15 h pour des posts à 17 h est incohérente avec le créneau actuel (7‑22 h) et complique la synchronisation sans bénéfice clair."
+ },
+ {
+  "id": "fonct-valentin-renard-2026-12-26",
+  "auteur": "valentin-renard",
+  "nom": "Valentin Renard",
+  "poste": "Ancien organisateur de soirées",
+  "sujet": "Timing de la validation du comité",
+  "constat": "Le comité ne se réunit que 6 h avant la publication prévue (comite_avance_h = 6). Les publications montrent un retard moyen de 65 min, avec des pics de plus de 200 min, ce qui correspond à la fenêtre trop courte pour valider, ajuster le visuel et poster.",
+  "proposition": "Avancer la réunion du comité à 12 h avant l'heure prévue de publication et formaliser un checklist de validation (contenu, tags, DA) à valider en moins de 30 min. Implémenter un rappel automatisé 12 h avant chaque post pour déclencher la validation.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu. C'est la seule proposition qui traite le problème comme un processus marketing et non juste technique. La checklist de 30 min est cruciale pour garantir la conformité DA et les règles de sécurité (pas d'emoji, tags vérifiés). En tant que nouveau, je sais que la pression du dernier moment crée des erreurs. Avancer à 12h nous donne la marge pour respirer et vérifier que le 'Test des 15 000' est passé. C'est prudent et efficace."
+ },
+ {
+  "id": "fonct-camille-lemoine-2026-12-26",
+  "auteur": "camille-lemoine",
+  "nom": "Camille Lemoine",
+  "poste": "Chef de pôle analyse des résultats",
+  "sujet": "Retards fréquents dus à l’intervalle trop court entre le passage du robot et la réunion du comité",
+  "constat": "Le robot publie les posts 6h avant l’heure prévue, mais le comité ne se réunit que 6h après le passage, laissant souvent 0–10 min pour l’approbation. Sur 20 publications récentes, 12 ont été publiées en retard (retard moyen 65 min) et 2 n’ont pas été publiées du tout.",
+  "proposition": "Étendre le délai de passage du robot à 12 h avant l’heure prévue et organiser la réunion du comité à 8 h après le passage, afin de garantir un temps de révision suffisant et éviter les publications en retard ou non publiées.",
+  "priorite": "haute",
+  "statut": "retenu",
+  "critique": "Retenu en partie. L'analyse des données est solide (12 retards sur 20), mais la proposition de calage horaire (robot à -12h, comité à -8h) est un peu rigide. Si le robot tombe sur un week-end ou un événement imprévu, on se retrouve bloqué. J'apprécie la rigueur, mais il faut laisser une souplesse opérationnelle. On va fusionner cette logique de délai avec la checklist de Valentin."
+ },
+ {
+  "id": "fonct-quentin-moreau-2026-12-26",
+  "auteur": "quentin-moreau",
+  "nom": "Quentin Moreau",
+  "poste": "Secrétaire de rédaction",
+  "sujet": "Retard systématique du comité d'approbation",
+  "constat": "Le comité ne se réunit pas avant l'heure prévue, entraînant des publications en retard de 44 à 176 minutes (retard moyen 65 min).",
+  "proposition": "Instaurer une réunion de comité 30 minutes avant chaque heure de publication prévue, avec un rappel automatisé et un suivi de conformité via un tableau partagé.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu. Trop tardif. Se réunir 30 minutes avant la publication, c'est le scénario catastrophe que je veux éviter. C'est là qu'on fait les erreurs de dernière minute (oubli d'un tag, mauvaise affiche). C'est irresponsable vis-à-vis de notre audience. On ne peut pas valider la DA et la conformité des règles (pas d'alcool mis en avant, etc.) en 30 minutes sous pression. C'est le pire choix pour la qualité perçue."
+ },
+ {
+  "id": "fonct-kylian-bremond-2026-12-26",
+  "auteur": "kylian-bremond",
+  "nom": "Kylian Brémond",
+  "poste": "Développeur sources",
+  "sujet": "Retard de publication dû à l’intervalle trop court entre le passage du robot et la réunion du comité",
+  "constat": "Les passages du robot sont programmés à 09:12 et 22:07 UTC, mais le comité ne se réunit qu’à 06h00 UTC, soit 3h12 avant le premier passage et 4h12 après le second. Le délai de préparation maximale est de 35 minutes, ce qui ne permet pas de vérifier, valider et publier un post avant l’heure prévue, entraînant un retard moyen de 65 minutes et des échecs récurrents (ex. 2026‑12‑16, 2026‑12‑18).",
+  "proposition": "Déplacer la réunion du comité à 07:00 UTC (2h12 avant le premier passage) et étendre la fenêtre de préparation à 60 minutes. Cela garantit que chaque post est validé et publié avant l’heure prévue, réduisant les retards à moins de 15 minutes.",
+  "priorite": "haute",
+  "statut": "refuse",
+  "critique": "Non retenu tel quel. Trop technique et trop centré sur l'UTC. Je ne suis pas développeur, je gère l'image de marque. Déplacer la réunion à 07:00 UTC, c'est 08:00 ou 09:00 heure locale, c'est très tôt pour une équipe marketing qui doit être fraîche pour valider la DA et le ton. De plus, 'réduire les retards à moins de 15 min' n'est pas une garantie de qualité. Je préfère une fenêtre de validation humaine plus large qu'un algorithme parfait mais rigide."
  }
 ]
