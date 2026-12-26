@@ -14265,5 +14265,53 @@
    "nom": "Happy Moov",
    "m": 210
   }
+ },
+ "43.73271,7.41908": {
+  "le": "2026-12-26T17:51:20.434Z",
+  "parkings": [
+   {
+    "nom": "Parking de la Colle",
+    "type": "underground",
+    "payant": true,
+    "m": 158
+   },
+   {
+    "nom": "Parking de la Condamine",
+    "type": "underground",
+    "payant": true,
+    "m": 186
+   },
+   {
+    "nom": "Parking du Square Gastaud",
+    "type": "underground",
+    "payant": true,
+    "m": 207
+   }
+  ],
+  "transports": [
+   {
+    "nom": "Place d'Armes (Charles III)",
+    "type": "bus",
+    "m": 60,
+    "lignes": "4;80;601;603;604;605;608"
+   },
+   {
+    "nom": "Place d'Armes (Monte Carlo Bar)",
+    "type": "bus",
+    "m": 64,
+    "lignes": "607"
+   },
+   {
+    "nom": "Monaco - Monte Carlo",
+    "type": "train",
+    "m": 619,
+    "lignes": ""
+   }
+  ],
+  "velo": {
+   "nom": "",
+   "m": 64
+  },
+  "taxi": null
  }
 }
